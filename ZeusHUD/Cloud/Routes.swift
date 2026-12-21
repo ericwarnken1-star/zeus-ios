@@ -183,7 +183,7 @@ struct RoutesView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("ROUTEN").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("ROUTEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -229,7 +229,7 @@ struct RoutesView: View {
             Panel {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack {
-                        Text("\(r.icon) \(r.title)").font(HUDFont.body(17, bold: true)).foregroundColor(.white).lineLimit(1)
+                        Text("\(r.icon) \(r.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text).lineLimit(1)
                         Spacer()
                         Text(String(format: "%.1f km", r.distance_m / 1000)).font(HUDFont.mono(12)).foregroundColor(pal.accent)
                     }
@@ -264,7 +264,7 @@ struct RouteDetail: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text(route.title.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(.white).lineLimit(2)
+                        Text(route.title.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text).lineLimit(2)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -295,7 +295,7 @@ struct RouteDetail: View {
                         HStack {
                             Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)
                             Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
-                                .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : .white)
+                                .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : Palette.text)
                             Spacer()
                             Text(durationText(r.best_s)).font(HUDFont.mono(13))
                             Text("\(r.attempts)×").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
@@ -337,7 +337,7 @@ struct ShareRouteView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("ROUTE TEILEN").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("ROUTE TEILEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                     }

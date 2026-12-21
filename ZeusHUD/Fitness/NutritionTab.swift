@@ -49,7 +49,7 @@ struct NutritionTab: View {
         return Panel {
         VStack(spacing: 10) {
             HStack(alignment: .firstTextBaseline) {
-                Text("\(Int(t.kcal))").font(HUDFont.display(40, black: true)).foregroundColor(.white)
+                Text("\(Int(t.kcal))").font(HUDFont.display(40, black: true)).foregroundColor(Palette.text)
                 Text("/ \(Int(n.goals.kcal)) KCAL").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                 Spacer()
                 Text("\(Int(max(0, n.goals.kcal - t.kcal))) ÜBRIG").font(HUDFont.mono(12)).foregroundColor(t.kcal > n.goals.kcal ? Palette.red : Palette.green)
@@ -73,7 +73,7 @@ struct NutritionTab: View {
                         HStack {
                             Label2(text: m.label)
                             Spacer()
-                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(.white)
+                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(Palette.text)
                             Button("+") { adding = m }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 46)
                         }
                         if items.isEmpty, hasYesterday(m) {
@@ -103,7 +103,7 @@ struct NutritionTab: View {
         return Panel {
         VStack(spacing: 8) {
             HStack {
-                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ML").font(HUDFont.display(20)).foregroundColor(.white)
+                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ML").font(HUDFont.display(20)).foregroundColor(Palette.text)
                 Spacer()
                 Text("💧").font(.system(size: 24))
             }
@@ -119,7 +119,7 @@ struct NutritionTab: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Text(n.latestKg.map { String(format: "%.1f KG", $0) } ?? "-- KG").font(HUDFont.display(24)).foregroundColor(.white)
+                    Text(n.latestKg.map { String(format: "%.1f KG", $0) } ?? "-- KG").font(HUDFont.display(24)).foregroundColor(Palette.text)
                     if let f = n.weights.last?.fatPercent { Text(String(format: "%.1f %% FETT", f)).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     Spacer()
                     if let target = n.goals.targetKg, let kg = n.latestKg {
@@ -150,7 +150,7 @@ struct NutritionTab: View {
     private func macro(_ l: String, _ v: Double, _ goal: Double, _ c: Color) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(l).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-            Text("\(Int(v)) / \(Int(goal)) g").font(HUDFont.mono(11)).foregroundColor(.white)
+            Text("\(Int(v)) / \(Int(goal)) g").font(HUDFont.mono(11)).foregroundColor(Palette.text)
             bar(v / max(1, goal), c)
         }.frame(maxWidth: .infinity)
     }
@@ -193,7 +193,7 @@ struct AddFoodView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text(meal.label).font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text(meal.label).font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("SCHLIESSEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
@@ -252,7 +252,7 @@ struct AddFoodView: View {
             picked = p; if let g { grams = String(Int(g)) }
         } label: {
             HStack {
-                Text(p.name).font(HUDFont.body(15)).foregroundColor(.white).lineLimit(1)
+                Text(p.name).font(HUDFont.body(15)).foregroundColor(Palette.text).lineLimit(1)
                 Spacer()
                 Text("\(Int(p.kcal)) kcal/100 g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             }.padding(.vertical, 6)
@@ -267,7 +267,7 @@ struct AddFoodView: View {
                 Text("Pro 100 g: \(Int(p.kcal)) kcal · E \(fmt(p.protein)) g · K \(fmt(p.carbs)) g · F \(fmt(p.fat)) g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 HStack {
                     TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(.roundedBorder).frame(width: 100)
-                    Text("g  →  \(Int(p.kcal * g / 100)) kcal").font(HUDFont.display(16)).foregroundColor(.white)
+                    Text("g  →  \(Int(p.kcal * g / 100)) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
                 }
                 HStack(spacing: 6) {
                     ForEach([50, 100, 150, 250], id: \.self) { v in Button("\(v) g") { grams = "\(v)" }.buttonStyle(HUDButtonStyle()) }

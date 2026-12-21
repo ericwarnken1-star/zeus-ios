@@ -4,28 +4,70 @@ import SwiftUI
 struct HUDBackground: View {
     @Environment(\.palette) var pal
     var body: some View {
+        let d = AppDesign.current
         ZStack {
             Palette.bg
-            GeometryReader { g in
-                let w = g.size.width, h = g.size.height
-                ZStack {
-                    Circle().fill(pal.accent.opacity(0.55)).frame(width: w * 0.9).position(x: w * 0.15, y: h * 0.12)
-                    Circle().fill(pal.accent2.opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.42)
-                    Circle().fill(pal.tint.opacity(0.40)).frame(width: w * 1.0).position(x: w * 0.25, y: h * 0.82)
-                    Circle().fill(pal.hot.opacity(0.25)).frame(width: w * 0.6).position(x: w * 0.8, y: h * 0.95)
+            switch d {
+            case .cyber, .glas:
+                GeometryReader { g in
+                    let w = g.size.width, h = g.size.height
+                    ZStack {
+                        Circle().fill(pal.accent.opacity(d == .glas ? 0.7 : 0.55)).frame(width: w * 0.9).position(x: w * 0.15, y: h * 0.12)
+                        Circle().fill(pal.accent2.opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.42)
+                        Circle().fill(pal.tint.opacity(0.40)).frame(width: w * 1.0).position(x: w * 0.25, y: h * 0.82)
+                        Circle().fill(pal.hot.opacity(d == .glas ? 0.4 : 0.25)).frame(width: w * 0.6).position(x: w * 0.8, y: h * 0.95)
+                    }
+                    .blur(radius: 90)
                 }
-                .blur(radius: 90)
+                if d == .cyber {
+                    Canvas { ctx, size in
+                        var grid = Path()
+                        stride(from: 0.0, through: size.width, by: 40).forEach { grid.move(to: CGPoint(x: $0, y: 0)); grid.addLine(to: CGPoint(x: $0, y: size.height)) }
+                        stride(from: 0.0, through: size.height, by: 40).forEach { grid.move(to: CGPoint(x: 0, y: $0)); grid.addLine(to: CGPoint(x: size.width, y: $0)) }
+                        ctx.stroke(grid, with: .color(.white.opacity(0.035)), lineWidth: 1)
+                    }
+                }
+                LinearGradient(colors: [.clear, Palette.bg.opacity(0.55)], startPoint: .top, endPoint: .bottom)
+            case .warm:
+                LinearGradient(colors: [Color(hex: 0x3a4152), Color(hex: 0x6a5560), Color(hex: 0x9a6a52), Color(hex: 0x3a2a2a), Color(hex: 0x1d1719)],
+                               startPoint: .top, endPoint: .bottom)
+                GeometryReader { g in
+                    let w = g.size.width, h = g.size.height
+                    ZStack {
+                        Circle().fill(Color(hex: 0xf3a25a).opacity(0.45)).frame(width: w * 1.1).position(x: w * 0.5, y: h * 0.42).blur(radius: 80)
+                        Mountains(seed: 1).fill(Color(hex: 0x4a3640).opacity(0.85)).frame(height: h * 0.32).position(x: w / 2, y: h * 0.62)
+                        Mountains(seed: 2).fill(Color(hex: 0x2f2329).opacity(0.95)).frame(height: h * 0.3).position(x: w / 2, y: h * 0.72)
+                    }
+                }
+                LinearGradient(colors: [.clear, Color(hex: 0x1d1719).opacity(0.9)], startPoint: .center, endPoint: .bottom)
+            case .dunkel, .hell:
+                EmptyView()
             }
-            Canvas { ctx, size in
-                var grid = Path()
-                stride(from: 0.0, through: size.width, by: 40).forEach { grid.move(to: CGPoint(x: $0, y: 0)); grid.addLine(to: CGPoint(x: $0, y: size.height)) }
-                stride(from: 0.0, through: size.height, by: 40).forEach { grid.move(to: CGPoint(x: 0, y: $0)); grid.addLine(to: CGPoint(x: size.width, y: $0)) }
-                ctx.stroke(grid, with: .color(.white.opacity(0.035)), lineWidth: 1)
-            }
-            LinearGradient(colors: [.clear, Palette.bg.opacity(0.55)], startPoint: .top, endPoint: .bottom)
         }
         .ignoresSafeArea()
         .allowsHitTesting(false)
+    }
+}
+
+/// Weiche Hügelkette für das warme Design
+struct Mountains: Shape {
+    var seed: Int
+    func path(in r: CGRect) -> Path {
+        var p = Path()
+        p.move(to: CGPoint(x: r.minX, y: r.maxY))
+        let n = 7
+        for i in 0...n {
+            let x = r.minX + r.width * CGFloat(i) / CGFloat(n)
+            let y = r.minY + r.height * (0.25 + 0.35 * CGFloat(abs(sin(Double(i * (seed + 2)) * 1.7 + Double(seed)))))
+            if i == 0 { p.addLine(to: CGPoint(x: x, y: y)) }
+            else {
+                let px = r.minX + r.width * (CGFloat(i) - 0.5) / CGFloat(n)
+                p.addQuadCurve(to: CGPoint(x: x, y: y), control: CGPoint(x: px, y: y - r.height * 0.18))
+            }
+        }
+        p.addLine(to: CGPoint(x: r.maxX, y: r.maxY))
+        p.closeSubpath()
+        return p
     }
 }
 
@@ -35,12 +77,25 @@ struct GlassBackground<S: Shape>: View {
     let shape: S
     var strength: Double = 1
     var body: some View {
-        ZStack {
-            shape.fill(.ultraThinMaterial)
-            shape.fill(LinearGradient(colors: [Color.white.opacity(0.14 * strength), pal.accent.opacity(0.06 * strength), Color.white.opacity(0.02)],
-                                      startPoint: .topLeading, endPoint: .bottomTrailing))
-            shape.stroke(LinearGradient(colors: [Color.white.opacity(0.55), pal.accent.opacity(0.35), Color.white.opacity(0.08), pal.accent.opacity(0.25)],
-                                        startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1)
+        switch AppDesign.current {
+        case .hell:
+            shape.fill(Color.white)
+        case .dunkel:
+            ZStack { shape.fill(Color(hex: 0x1c1d21)); shape.stroke(Color.white.opacity(0.06), lineWidth: 1) }
+        case .warm:
+            ZStack {
+                shape.fill(.ultraThinMaterial)
+                shape.fill(Color(hex: 0x3a2c2c).opacity(0.35))
+                shape.stroke(Color.white.opacity(0.14), lineWidth: 1)
+            }
+        default:
+            ZStack {
+                shape.fill(.ultraThinMaterial)
+                shape.fill(LinearGradient(colors: [Color.white.opacity(0.14 * strength), pal.accent.opacity(0.06 * strength), Color.white.opacity(0.02)],
+                                          startPoint: .topLeading, endPoint: .bottomTrailing))
+                shape.stroke(LinearGradient(colors: [Color.white.opacity(0.55), pal.accent.opacity(0.35), Color.white.opacity(0.08), pal.accent.opacity(0.25)],
+                                            startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1)
+            }
         }
     }
 }
@@ -49,19 +104,21 @@ struct Panel<Content: View>: View {
     @Environment(\.palette) var pal
     @ViewBuilder var content: Content
     var body: some View {
+        let d = AppDesign.current
         content
             .padding(.horizontal, 14).padding(.vertical, 12)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(GlassBackground(shape: ChamferShape()))
             .clipShape(ChamferShape())
             .overlay(alignment: .top) {
-                // Lichtreflex oben
-                LinearGradient(colors: [Color.white.opacity(0.18), .clear], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 18).clipShape(ChamferShape()).allowsHitTesting(false)
+                if d == .cyber || d == .glas {
+                    LinearGradient(colors: [Color.white.opacity(0.18), .clear], startPoint: .top, endPoint: .bottom)
+                        .frame(height: 18).clipShape(ChamferShape()).allowsHitTesting(false)
+                }
             }
-            .overlay(alignment: .topLeading) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) }
-            .overlay(alignment: .bottomTrailing) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) }
-            .shadow(color: Color.black.opacity(0.35), radius: 14, y: 8)
+            .overlay(alignment: .topLeading) { if d.techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
+            .overlay(alignment: .bottomTrailing) { if d.techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
+            .shadow(color: Color.black.opacity(d.light ? 0.08 : 0.35), radius: d.light ? 8 : 14, y: d.light ? 3 : 8)
     }
 }
 
@@ -100,7 +157,7 @@ struct StatTile: View {
                     if live { Text("LIVE").font(HUDFont.mono(8)).foregroundColor(Palette.green) }
                 }
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text(value).font(HUDFont.display(24)).foregroundColor(.white).minimumScaleFactor(0.6).lineLimit(1)
+                    Text(value).font(HUDFont.display(24)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
                     Text(unit).font(HUDFont.display(12)).foregroundColor(Palette.dim)
                 }
                 GeometryReader { g in
@@ -123,10 +180,10 @@ struct HUDButtonStyle: ButtonStyle {
     var active = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(HUDFont.display(filled ? 15 : 11))
-            .tracking(filled ? 2 : 1)
+            .font(AppDesign.current.techy ? HUDFont.display(filled ? 15 : 11) : .system(size: filled ? 16 : 14, weight: .semibold, design: .rounded))
+            .tracking(AppDesign.current.techy ? (filled ? 2 : 1) : 0)
             .multilineTextAlignment(.center)
-            .foregroundColor(filled ? Color(hex: 0x001018) : (active ? pal.accent : pal.accent.opacity(0.85)))
+            .foregroundColor(filled ? (AppDesign.current.techy ? Color(hex: 0x001018) : .white) : (active ? pal.accent : pal.accent.opacity(0.9)))
             .frame(maxWidth: .infinity, minHeight: filled ? 52 : 46)
             .padding(.horizontal, 4)
             .background {
@@ -137,7 +194,7 @@ struct HUDButtonStyle: ButtonStyle {
                     }
                 } else {
                     ZStack {
-                        Rectangle().fill(.ultraThinMaterial)
+                        if AppDesign.current == .hell { Color.white } else if AppDesign.current == .dunkel { Color(hex: 0x1c1d21) } else { Rectangle().fill(.ultraThinMaterial) }
                         (active ? pal.accent.opacity(0.18) : Color.white.opacity(0.04))
                         LinearGradient(colors: [Color.white.opacity(0.16), .clear], startPoint: .top, endPoint: .center)
                     }
@@ -146,7 +203,7 @@ struct HUDButtonStyle: ButtonStyle {
             .overlay(ChamferShape(cut: 12).stroke(LinearGradient(colors: [Color.white.opacity(filled ? 0.7 : 0.45), active || filled ? pal.accent : pal.accent.opacity(0.35)],
                                                                   startPoint: .top, endPoint: .bottom), lineWidth: 1))
             .clipShape(ChamferShape(cut: 12))
-            .shadow(color: pal.accent.opacity(filled || active ? 0.4 : 0), radius: 10)
+            .shadow(color: AppDesign.current.techy || AppDesign.current == .glas ? pal.accent.opacity(filled || active ? 0.4 : 0) : .black.opacity(AppDesign.current.light ? 0.06 : 0.2), radius: AppDesign.current.techy ? 10 : 6, y: AppDesign.current.techy ? 0 : 2)
             .opacity(configuration.isPressed ? 0.6 : 1)
     }
 }
@@ -167,7 +224,7 @@ struct StatusPill: View {
             Text(status.text).font(HUDFont.mono(12)).foregroundColor(color)
         }
         .padding(.horizontal, 12).padding(.vertical, 7)
-        .background(Capsule().fill(Color(hex: 0x020c16, alpha: 0.7)))
+        .background(Capsule().fill(AppDesign.current.light ? Color.white : Color(hex: 0x020c16, alpha: 0.7)))
         .overlay(Capsule().stroke(Palette.dim.opacity(0.3)))
     }
 }

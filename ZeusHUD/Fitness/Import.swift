@@ -271,7 +271,7 @@ struct ImportView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("DATEN IMPORTIEREN").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("DATEN IMPORTIEREN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }

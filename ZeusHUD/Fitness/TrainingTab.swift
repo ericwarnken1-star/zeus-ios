@@ -36,7 +36,7 @@ struct TrainingTab: View {
                             Panel {
                                 HStack {
                                     VStack(alignment: .leading, spacing: 3) {
-                                        Text(m.name.uppercased()).font(HUDFont.display(14)).foregroundColor(.white)
+                                        Text(m.name.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                         Text("\(m.goal) · \(m.place)").font(HUDFont.body(14)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
                                     }
                                     Spacer()
@@ -74,7 +74,7 @@ struct TabHeader: View {
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white).shadow(color: pal.accent, radius: 6)
+                Text(title).font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text).shadow(color: pal.accent, radius: 6)
                 if !subtitle.isEmpty { Text(subtitle).font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim) }
             }
             Spacer()
@@ -104,7 +104,7 @@ struct MiniPlayer: View {
             HUDBackground()
             VStack(spacing: 16) {
                 HStack {
-                    Text(workout.name.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(.white)
+                    Text(workout.name.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
                     Spacer()
                     Button(finished ? "FERTIG" : "ABBRECHEN") { stop(save: false); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                 }
@@ -116,7 +116,7 @@ struct MiniPlayer: View {
                     Spacer()
                 } else {
                     Text(ex.name.uppercased()).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
-                    Text("\(left)").font(HUDFont.display(96, black: true)).foregroundColor(.white).monospacedDigit().shadow(color: pal.accent, radius: 14)
+                    Text("\(left)").font(HUDFont.display(96, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: pal.accent, radius: 14)
                     if let b = w.bpm { Text("\(b) BPM").font(HUDFont.mono(14)).foregroundColor(pal.hot) }
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
@@ -212,7 +212,7 @@ struct GymView: View {
                 ScrollView {
                     VStack(spacing: 14) {
                         HStack {
-                            Text("GERÄTE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                            Text("GERÄTE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                             Spacer()
                             Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                         }
@@ -222,7 +222,7 @@ struct GymView: View {
                             if busy { ProgressView().tint(pal.accent) }
                             if !matches.isEmpty {
                                 Label2(text: "ERKANNT (\(source.uppercased())) – TIPPEN ZUM ÖFFNEN")
-                                if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(.white) }
+                                if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(Palette.text) }
                                 ForEach(matches) { m in
                                     Button(m.equipment.name.uppercased()) { selected = m.equipment }.buttonStyle(HUDButtonStyle(active: true))
                                 }
@@ -271,7 +271,7 @@ struct EquipmentDetail: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text(equipment.name.uppercased()).font(HUDFont.display(22, black: true)).foregroundColor(.white)
+                        Text(equipment.name.uppercased()).font(HUDFont.display(22, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -280,7 +280,7 @@ struct EquipmentDetail: View {
                         Panel {
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(ex.name.uppercased()).font(HUDFont.display(15)).foregroundColor(pal.accent)
-                                Text("MUSKELN: \(ex.muscles)").font(HUDFont.mono(11)).foregroundColor(.white)
+                                Text("MUSKELN: \(ex.muscles)").font(HUDFont.mono(11)).foregroundColor(Palette.text)
                                 Text("WOFÜR: \(ex.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
                                 ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
                                 if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }

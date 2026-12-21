@@ -1,0 +1,450 @@
+import SwiftUI
+
+/// Alle Ziele der App an einer Stelle: für Kacheln, Ordner, Suche und eigene Seiten.
+enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
+    // Ordner
+    case fAuswertung, fTraining, fWohl, fFreunde, fMehr
+    // Seiten
+    case tagesform, statistik, bericht, level, uhr
+    case gps, training, kraft, plan, geraete, atmen, routen
+    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen
+    case coach
+    case stimmung, zyklus, medis
+    case freunde, konto, wusel
+    case importieren, aussehen, alle
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .fAuswertung: return "Auswertung"
+        case .fTraining: return "Fitness"
+        case .fWohl: return "Wohlbefinden"
+        case .fFreunde: return "Freunde"
+        case .fMehr: return "Mehr"
+        case .tagesform: return "Mein Tag"
+        case .statistik: return "Statistik"
+        case .bericht: return "Bericht"
+        case .level: return "Level"
+        case .uhr: return "Uhr"
+        case .gps: return "GPS-Training"
+        case .training: return "Training"
+        case .kraft: return "Kraft"
+        case .plan: return "Pläne"
+        case .geraete: return "Geräte-Scan"
+        case .atmen: return "Atmen"
+        case .routen: return "Routen"
+        case .essen: return "Essen +"
+        case .fotoEssen: return "Essen-Foto"
+        case .wasser: return "+250 ml"
+        case .ernaehrung: return "Ernährung"
+        case .ziele: return "Ziele"
+        case .waagen: return "Waagen & Gurte"
+        case .coach: return "Coach"
+        case .stimmung: return "Stimmung"
+        case .zyklus: return "Zyklus"
+        case .medis: return "Medikamente"
+        case .freunde: return "Feed & Duelle"
+        case .konto: return "Konto"
+        case .wusel: return "Wusel"
+        case .importieren: return "Import"
+        case .aussehen: return "Aussehen"
+        case .alle: return "Alle Funktionen"
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .fAuswertung: return "chart.bar.fill"
+        case .fTraining: return "figure.run"
+        case .fWohl: return "leaf.fill"
+        case .fFreunde: return "person.2.fill"
+        case .fMehr: return "ellipsis"
+        case .tagesform: return "sun.max.fill"
+        case .statistik: return "chart.bar.xaxis"
+        case .bericht: return "stethoscope"
+        case .level: return "star.fill"
+        case .uhr: return "applewatch"
+        case .gps: return "map.fill"
+        case .training: return "stopwatch.fill"
+        case .kraft: return "dumbbell.fill"
+        case .plan: return "calendar"
+        case .geraete: return "camera.viewfinder"
+        case .atmen: return "wind"
+        case .routen: return "point.topleft.down.curvedto.point.bottomright.up"
+        case .essen: return "fork.knife"
+        case .fotoEssen: return "camera.fill"
+        case .wasser: return "drop.fill"
+        case .ernaehrung: return "carrot.fill"
+        case .ziele: return "target"
+        case .waagen: return "scalemass.fill"
+        case .coach: return "sparkles"
+        case .stimmung: return "face.smiling"
+        case .zyklus: return "circle.dotted"
+        case .medis: return "pills.fill"
+        case .freunde: return "bubble.left.and.bubble.right.fill"
+        case .konto: return "person.crop.circle"
+        case .wusel: return "link"
+        case .importieren: return "square.and.arrow.down.fill"
+        case .aussehen: return "paintbrush.fill"
+        case .alle: return "square.grid.3x3.fill"
+        }
+    }
+
+    var color: Color {
+        switch self {
+        case .tagesform, .fAuswertung: return Color(hex: 0xd99a4e)
+        case .statistik, .bericht: return Color(hex: 0x4f8fd9)
+        case .level: return Color(hex: 0xe8b830)
+        case .uhr, .waagen: return Color(hex: 0x5a6f8f)
+        case .gps, .routen: return Color(hex: 0x3fa37a)
+        case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xe06a3a)
+        case .atmen, .stimmung, .zyklus, .medis, .fWohl: return Color(hex: 0x8a6fd1)
+        case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x6aa84f)
+        case .wasser: return Color(hex: 0x3aa0e0)
+        case .coach: return Color(hex: 0x4a7fe0)
+        case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x3c9fae)
+        case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x6b6f7a)
+        }
+    }
+
+    /// Suchbegriffe
+    var keywords: String {
+        switch self {
+        case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen"
+        case .statistik: return "woche monat schritte schlaf puls diagramm"
+        case .bericht: return "gesundheit hinweise auffällig zusammenfassung"
+        case .level: return "xp abenteuer virtuelle strecke alpen jakobsweg herz stil"
+        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku"
+        case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak"
+        case .training: return "workout puls zonen sportart"
+        case .kraft: return "gewichte sätze logbuch gym"
+        case .plan: return "trainingsplan couch 5k ki wochenplan"
+        case .geraete: return "foto fitnessgerät übungen gym"
+        case .atmen: return "entspannen meditation stress"
+        case .routen: return "verzeichnis teilen bewerten rekord"
+        case .essen: return "kalorien lebensmittel barcode mahlzeit"
+        case .fotoEssen: return "kalorien schätzen ki foto"
+        case .wasser: return "trinken"
+        case .ernaehrung: return "kalorien nährwerte fasten gewicht"
+        case .ziele: return "kalorienziel wasserziel zielgewicht"
+        case .waagen: return "waage brustgurt sensoren bluetooth"
+        case .coach: return "ki fragen tipps claude"
+        case .stimmung: return "tagebuch energie laune"
+        case .zyklus: return "periode menstruation"
+        case .medis: return "tabletten supplements vitamine erinnerung"
+        case .freunde: return "feed kudos kommentare challenges live standort"
+        case .konto: return "anmelden registrieren sync freunde rangliste"
+        case .wusel: return "verbinden app"
+        case .importieren: return "apple health strava garmin gpx csv vergangenheit"
+        case .aussehen: return "design farben herz stil hell dunkel"
+        default: return ""
+        }
+    }
+
+    var children: [Dest] {
+        switch self {
+        case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
+        case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
+        case .fWohl: return [.stimmung, .zyklus, .medis, .atmen]
+        case .fFreunde: return [.freunde, .routen, .konto, .wusel]
+        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .aussehen, .konto, .alle]
+        default: return []
+        }
+    }
+    var isFolder: Bool { !children.isEmpty }
+
+    static var searchable: [Dest] { allCases.filter { !$0.isFolder } }
+}
+
+/// Steuert, wohin ein Tipp führt: Reiter wechseln, Seite öffnen, Vollbild (Training) oder Aktion.
+@MainActor
+final class Router: ObservableObject {
+    static let shared = Router()
+    @Published var tab = UserDefaults.standard.bool(forKey: "screenshots") ? UserDefaults.standard.integer(forKey: "zeus.tab") : 0
+    @Published var homePath: [Dest] = []
+    @Published var morePath: [Dest] = []
+    @Published var cover: Dest?
+    @Published var toast = ""
+
+    func open(_ d: Dest) {
+        switch d {
+        case .gps, .training, .essen, .fotoEssen: cover = d
+        case .wasser:
+            NutritionStore.shared.addWater(250)
+            flash("💧 250 ml eingetragen")
+        case .coach: tab = 3
+        case .ernaehrung: tab = 2
+        default:
+            if tab == 4 { morePath.append(d) } else { tab = 0; homePath.append(d) }
+        }
+    }
+
+    func home() {
+        if tab == 0 { homePath = [] } else { tab = 0 }
+    }
+
+    func flash(_ s: String) {
+        toast = s
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { if self.toast == s { self.toast = "" } }
+    }
+}
+
+/// Inhalt eines Ziels (für Navigation per Push)
+struct DestView: View {
+    let dest: Dest
+    @Binding var style: HeartStyle
+    var body: some View {
+        switch dest {
+        case .fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr: FolderView(folder: dest)
+        case .tagesform: ProgressTab()
+        case .statistik: StatsView()
+        case .bericht: InsightsView()
+        case .level: LevelView()
+        case .uhr: ContentView(style: $style)
+        case .kraft: StrengthView()
+        case .plan: PlanPicker()
+        case .geraete: GymView()
+        case .atmen: BreathView()
+        case .routen: RoutesView()
+        case .ziele: GoalsView()
+        case .waagen: DevicesView()
+        case .stimmung: WellnessView(tab: 0)
+        case .zyklus: WellnessView(tab: 1)
+        case .medis: WellnessView(tab: 2)
+        case .freunde: SocialView()
+        case .konto: AccountView()
+        case .wusel: WuselLinkView()
+        case .importieren: ImportView()
+        case .aussehen: DesignView(style: $style)
+        case .alle: AllFunctionsView()
+        case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
+        }
+    }
+}
+
+// MARK: - Bausteine
+
+/// Runde Kachel mit Symbol und Beschriftung (wie App-Symbole)
+struct RoundTile: View {
+    let dest: Dest
+    var size: CGFloat = 62
+    var body: some View {
+        Button { Router.shared.open(dest) } label: {
+            VStack(spacing: 6) {
+                ZStack {
+                    Circle().fill(LinearGradient(colors: [dest.color.opacity(0.95), dest.color.opacity(0.7)], startPoint: .top, endPoint: .bottom))
+                    Circle().fill(LinearGradient(colors: [Color.white.opacity(0.28), .clear], startPoint: .top, endPoint: .center))
+                    if dest.isFolder {
+                        let kids = Array(dest.children.prefix(4))
+                        LazyVGrid(columns: [GridItem(.fixed(size * 0.24)), GridItem(.fixed(size * 0.24))], spacing: size * 0.06) {
+                            ForEach(kids) { k in
+                                RoundedRectangle(cornerRadius: 4).fill(k.color).frame(width: size * 0.24, height: size * 0.24)
+                                    .overlay(Image(systemName: k.symbol).font(.system(size: size * 0.12, weight: .bold)).foregroundColor(.white))
+                            }
+                        }
+                    } else {
+                        Image(systemName: dest.symbol).font(.system(size: size * 0.4, weight: .semibold)).foregroundColor(.white)
+                    }
+                }
+                .frame(width: size, height: size)
+                .overlay(Circle().stroke(Color.white.opacity(0.25), lineWidth: 1))
+                .shadow(color: dest.color.opacity(0.45), radius: 8, y: 3)
+                Text(dest.title).font(.system(size: 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                    .lineLimit(1).minimumScaleFactor(0.75)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+struct TileGrid: View {
+    let items: [Dest]
+    var body: some View {
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 18) {
+            ForEach(items) { RoundTile(dest: $0) }
+        }
+    }
+}
+
+struct FolderView: View {
+    let folder: Dest
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    TileGrid(items: folder.children).padding(.top, 12)
+                }.padding(16)
+            }
+        }
+        .navigationTitle(folder.title)
+    }
+}
+
+struct AllFunctionsView: View {
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
+                        Text(f.title).font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(Palette.dim)
+                        TileGrid(items: f.children.filter { $0 != .alle })
+                    }
+                }.padding(16)
+            }
+        }
+        .navigationTitle("Alle Funktionen")
+    }
+}
+
+/// Suche über alle Funktionen
+struct SearchView: View {
+    @Environment(\.dismiss) var dismiss
+    @State private var q = ""
+    @FocusState private var focus: Bool
+    var results: [Dest] {
+        let t = q.lowercased().trimmingCharacters(in: .whitespaces)
+        guard !t.isEmpty else { return Dest.searchable }
+        return Dest.searchable.filter { $0.title.lowercased().contains(t) || $0.keywords.contains(t) }
+    }
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                HUDBackground()
+                VStack(spacing: 12) {
+                    HStack {
+                        Image(systemName: "magnifyingglass").foregroundColor(Palette.dim)
+                        TextField("Suchen, z. B. Schlaf, Kajak, Wasser …", text: $q).focused($focus).foregroundColor(Palette.text)
+                    }
+                    .padding(12).background(GlassBackground(shape: Capsule()))
+                    ScrollView {
+                        LazyVStack(spacing: 6) {
+                            ForEach(results) { d in
+                                Button { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } } label: {
+                                    HStack(spacing: 12) {
+                                        Circle().fill(d.color).frame(width: 36, height: 36)
+                                            .overlay(Image(systemName: d.symbol).font(.system(size: 15, weight: .semibold)).foregroundColor(.white))
+                                        Text(d.title).font(.system(size: 16, weight: .medium, design: .rounded)).foregroundColor(Palette.text)
+                                        Spacer()
+                                        Image(systemName: "chevron.right").foregroundColor(Palette.dim)
+                                    }.padding(.vertical, 6)
+                                }.buttonStyle(.plain)
+                            }
+                            if results.isEmpty { Text("Nichts gefunden.").foregroundColor(Palette.dim).padding(.top, 20) }
+                        }
+                    }
+                }.padding(16)
+            }
+            .navigationTitle("Suche").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Fertig") { dismiss() } } }
+        }
+        .onAppear { focus = true }
+    }
+}
+
+/// Aussehen: Design und Herz-Stil wählen
+struct DesignView: View {
+    @Binding var style: HeartStyle
+    init(style: Binding<HeartStyle>) { _style = style }
+    @AppStorage("zeus.design") private var design = AppDesign.warm.rawValue
+    @ObservedObject private var xp = XP.shared
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    Text("DESIGN").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                    ForEach(AppDesign.allCases) { d in
+                        Button { design = d.rawValue } label: {
+                            HStack(spacing: 12) {
+                                preview(d).frame(width: 54, height: 54).clipShape(RoundedRectangle(cornerRadius: 12))
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(d.label).font(.system(size: 17, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                                    Text(d.info).font(.system(size: 13)).foregroundColor(Palette.dim)
+                                }
+                                Spacer()
+                                if design == d.rawValue { Image(systemName: "checkmark.circle.fill").font(.title2).foregroundColor(Palette.green) }
+                            }
+                            .padding(10).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 16)))
+                        }.buttonStyle(.plain)
+                    }
+                    Text("HERZ").font(HUDFont.mono(12)).foregroundColor(Palette.dim).padding(.top, 8)
+                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
+                        ForEach(HeartStyle.allCases) { s in
+                            let free = xp.unlocked(s) || s == style
+                            Button { if free { style = s } } label: {
+                                VStack(spacing: 4) {
+                                    Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
+                                        .overlay(Circle().stroke(Color.white, lineWidth: s == style ? 3 : 0))
+                                    Text(free ? s.label.capitalized : "🔒 L\(XP.unlockLevel(s))").font(.system(size: 11, weight: .semibold)).foregroundColor(Palette.text)
+                                }.opacity(free ? 1 : 0.45)
+                            }.buttonStyle(.plain)
+                        }
+                    }
+                }.padding(16)
+            }
+        }
+        .navigationTitle("Aussehen")
+    }
+
+    @ViewBuilder private func preview(_ d: AppDesign) -> some View {
+        switch d {
+        case .cyber: ZStack { Color(hex: 0x02070f); Circle().fill(Color(hex: 0x29d9ff)).frame(width: 18).blur(radius: 6) }
+        case .glas: LinearGradient(colors: [Color(hex: 0x29d9ff), Color(hex: 0xff2e7a)], startPoint: .topLeading, endPoint: .bottomTrailing)
+        case .warm: LinearGradient(colors: [Color(hex: 0x3a4152), Color(hex: 0x9a6a52), Color(hex: 0x2a1f1c)], startPoint: .top, endPoint: .bottom)
+        case .dunkel: Color(hex: 0x1c1d21)
+        case .hell: Color(hex: 0xf2f2f7).overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.gray.opacity(0.3)))
+        }
+    }
+}
+
+/// Untere Leiste mit großem Home-Knopf in der Mitte
+struct BottomBar: View {
+    @ObservedObject var router = Router.shared
+    @Environment(\.palette) var pal
+    var body: some View {
+        HStack(alignment: .bottom, spacing: 0) {
+            item(1, "figure.run", "Training")
+            item(2, "fork.knife", "Essen")
+            Button { router.home() } label: {
+                ZStack {
+                    Circle().fill(LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom))
+                    Circle().fill(LinearGradient(colors: [Color.white.opacity(0.35), .clear], startPoint: .top, endPoint: .center))
+                    Image(systemName: "heart.fill").font(.system(size: 26, weight: .bold)).foregroundColor(.white)
+                }
+                .frame(width: 66, height: 66)
+                .overlay(Circle().stroke(Color.white.opacity(router.tab == 0 ? 0.9 : 0.3), lineWidth: 2))
+                .shadow(color: pal.accent.opacity(0.6), radius: 12)
+                .offset(y: -14)
+            }
+            .frame(maxWidth: .infinity)
+            .accessibilityLabel("Home")
+            item(3, "sparkles", "Coach")
+            item(4, "square.grid.2x2.fill", "Mehr")
+        }
+        .padding(.horizontal, 6).padding(.top, 6)
+        .background(
+            Rectangle().fill(AppDesign.current.light ? AnyShapeStyle(Color.white) : AnyShapeStyle(.ultraThinMaterial))
+                .overlay(alignment: .top) { Rectangle().fill(Color.white.opacity(0.12)).frame(height: 1) }
+                .ignoresSafeArea(edges: .bottom)
+        )
+    }
+
+    private func item(_ i: Int, _ sym: String, _ label: String) -> some View {
+        Button {
+            if router.tab == i && i == 4 { router.morePath = [] }
+            router.tab = i
+        } label: {
+            VStack(spacing: 3) {
+                Image(systemName: sym).font(.system(size: 20, weight: .semibold))
+                Text(label).font(.system(size: 11, weight: .medium, design: .rounded))
+            }
+            .foregroundColor(router.tab == i ? pal.accent : Palette.dim)
+            .frame(maxWidth: .infinity).padding(.vertical, 6)
+        }
+        .buttonStyle(.plain)
+    }
+}

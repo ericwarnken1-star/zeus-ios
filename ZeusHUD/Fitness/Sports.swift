@@ -162,7 +162,7 @@ struct SportPicker: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 10) {
                     HStack {
-                        Text("SPORTART").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("SPORTART").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -194,7 +194,7 @@ struct SportPicker: View {
                         Spacer(minLength: 0)
                         if sp.gps { Text("GPS").font(HUDFont.mono(7)).foregroundColor(Palette.dim) }
                     }
-                    .foregroundColor(selected.id == sp.id ? Color(hex: 0x001018) : .white)
+                    .foregroundColor(selected.id == sp.id ? Color(hex: 0x001018) : Palette.text)
                     .padding(.horizontal, 10).frame(height: 42)
                     .background(selected.id == sp.id ? AnyShapeStyle(pal.accent) : AnyShapeStyle(.ultraThinMaterial))
                     .overlay(ChamferShape(cut: 10).stroke(pal.accent.opacity(0.4), lineWidth: 1))

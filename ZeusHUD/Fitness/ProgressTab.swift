@@ -93,7 +93,7 @@ struct ProgressTab: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Label2(text: v.measured ? "VO₂MAX (APPLE HEALTH)" : "VO₂MAX (GESCHÄTZT)")
                     HStack(alignment: .firstTextBaseline, spacing: 3) {
-                        Text(String(format: "%.0f", v.value)).font(HUDFont.display(26)).foregroundColor(.white)
+                        Text(String(format: "%.0f", v.value)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                         Text("ml/kg/min").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
                     }
                     Text("Für dein Alter: \(Fitness.rating(v.value, age: age))").font(HUDFont.body(14)).foregroundColor(Palette.dim)
@@ -117,7 +117,7 @@ struct ProgressTab: View {
                     HStack {
                         Text(l.title).font(HUDFont.body(15))
                         Spacer()
-                        Text(l.now).font(HUDFont.mono(12)).foregroundColor(.white)
+                        Text(l.now).font(HUDFont.mono(12)).foregroundColor(Palette.text)
                         Text(l.change).font(HUDFont.mono(10))
                             .foregroundColor(l.good == nil ? Palette.dim : (l.good! ? Palette.green : Palette.amber))
                             .frame(width: 56, alignment: .trailing)
@@ -168,7 +168,7 @@ struct ProgressTab: View {
                         .rotationEffect(.degrees(-90))
                         .shadow(color: readinessColor, radius: 6)
                     VStack(spacing: 0) {
-                        Text(scores.readiness.map(String.init) ?? "--").font(HUDFont.display(30, black: true)).foregroundColor(.white)
+                        Text(scores.readiness.map(String.init) ?? "--").font(HUDFont.display(30, black: true)).foregroundColor(Palette.text)
                         Text("/100").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                     }
                 }
@@ -177,7 +177,7 @@ struct ProgressTab: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "TAGESFORM")
                     Text(scores.readiness == nil ? "Noch zu wenig Daten. Trag die Uhr eine Nacht und hol den Verlauf, dann rechnet die App deine Tagesform aus." : scores.readinessText)
-                        .font(HUDFont.body(15)).foregroundColor(.white).fixedSize(horizontal: false, vertical: true)
+                        .font(HUDFont.body(15)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
                     HStack(spacing: 10) {
                         if let r = scores.restingHR {
                             chip("RUHE \(Int(r))", base: scores.restingBase.map { "Ø \(Int($0))" })
@@ -203,7 +203,7 @@ struct ProgressTab: View {
             VStack(alignment: .leading, spacing: 6) {
                 Label2(text: "BELASTUNG")
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
-                    Text(String(format: "%.1f", scores.strain)).font(HUDFont.display(26)).foregroundColor(.white)
+                    Text(String(format: "%.1f", scores.strain)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/21").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
                 GeometryReader { g in
@@ -227,7 +227,7 @@ struct ProgressTab: View {
             VStack(alignment: .leading, spacing: 6) {
                 Label2(text: "SCHLAF-SCORE")
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
-                    Text(scores.sleepScore.map(String.init) ?? "--").font(HUDFont.display(26)).foregroundColor(.white)
+                    Text(scores.sleepScore.map(String.init) ?? "--").font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/100").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
                 Text(scores.sleepHours.map { String(format: "%.1f h geschlafen", $0) } ?? "keine Nacht")
@@ -245,7 +245,7 @@ struct ProgressTab: View {
                     Label2(text: "SCHLAFENSZEIT HEUTE")
                     Spacer()
                     Text(scores.bedtime.map { $0.formatted(date: .omitted, time: .shortened) } ?? "--:--")
-                        .font(HUDFont.display(20)).foregroundColor(.white)
+                        .font(HUDFont.display(20)).foregroundColor(Palette.text)
                 }
                 Text("Berechnet aus deiner üblichen Aufwachzeit, 8 h Schlafbedarf und deiner Schlafschuld.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -261,7 +261,7 @@ struct ProgressTab: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text("⚠️ KÖRPER UNTER STRESS").font(HUDFont.display(14)).foregroundColor(Palette.amber)
                 Text("Dein Ruhepuls liegt deutlich über deinem Schnitt und deine HRV oder Atmung ist auffällig. Das sieht man oft vor einem Infekt, nach Alkohol oder bei viel Stress. Gönn dir heute Ruhe. Wenn du dich krank fühlst oder das anhält, lass es ärztlich abklären.")
-                    .font(HUDFont.body(14)).foregroundColor(.white)
+                    .font(HUDFont.body(14)).foregroundColor(Palette.text)
             }
         }
     }
@@ -274,7 +274,7 @@ struct ProgressTab: View {
                         HStack {
                             Text(badges.icon(k)).font(.system(size: 22))
                             Spacer()
-                            Text("\(badges.streak(k))").font(HUDFont.display(24)).foregroundColor(.white)
+                            Text("\(badges.streak(k))").font(HUDFont.display(24)).foregroundColor(Palette.text)
                         }
                         Text(badges.label(k).uppercased()).font(HUDFont.mono(10)).foregroundColor(pal.accent)
                         Text("Serie · Rekord \(badges.best(k)) · gesamt \(badges.total(k))").font(HUDFont.body(12)).foregroundColor(Palette.dim)
@@ -323,7 +323,7 @@ struct ShareCard: View {
     private func item(_ t: String, _ v: String) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(t).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-            Text(v).font(HUDFont.display(24)).foregroundColor(.white)
+            Text(v).font(HUDFont.display(24)).foregroundColor(Palette.text)
         }
     }
 }

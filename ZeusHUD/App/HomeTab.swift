@@ -1,222 +1,408 @@
 import SwiftUI
+import CoreLocation
 
-/// Startseite „Heute“: das Wichtigste auf einen Blick und die häufigsten Aktionen mit einem Tipp.
-struct HomeTab: View {
+// MARK: - Eigene Seiten
+
+enum WidgetKind: String, CaseIterable, Codable, Identifiable {
+    case puls, schritte, tagesform, schlaf, gegessen, wasser, level, abenteuer, plan, gewicht
+    var id: String { rawValue }
+    var title: String {
+        [.puls: "Puls", .schritte: "Schritte", .tagesform: "Tagesform", .schlaf: "Schlaf", .gegessen: "Gegessen", .wasser: "Wasser",
+         .level: "Level", .abenteuer: "Virtuelle Strecke", .plan: "Trainingsplan", .gewicht: "Gewicht"][self]!
+    }
+    var symbol: String {
+        [.puls: "heart.fill", .schritte: "figure.walk", .tagesform: "sun.max.fill", .schlaf: "bed.double.fill", .gegessen: "fork.knife",
+         .wasser: "drop.fill", .level: "star.fill", .abenteuer: "mountain.2.fill", .plan: "calendar", .gewicht: "scalemass.fill"][self]!
+    }
+    var wide: Bool { self == .plan || self == .abenteuer }
+}
+
+struct PageItem: Codable, Identifiable, Hashable {
+    var id = UUID()
+    var widget: WidgetKind?
+    var link: Dest?
+}
+
+struct UserPage: Codable, Identifiable, Hashable {
+    var id = UUID()
+    var name: String
+    var icon: String
+    var items: [PageItem]
+}
+
+final class PageStore: ObservableObject {
+    static let shared = PageStore()
+    @Published var pages: [UserPage] = Storage.load("pages.json", as: [UserPage].self) ?? [] { didSet { Storage.save(pages, "pages.json") } }
+}
+
+/// Widget-Kachel für eigene Seiten
+struct WidgetTile: View {
+    let kind: WidgetKind
+    var scores: DayScores
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @ObservedObject private var n = NutritionStore.shared
-    @AppStorage("zeus.tab") private var tab = 0
-    @State private var scores = DayScores()
-    @State private var showRun = false
-    @State private var showWorkout = false
-    @State private var showFood = false
-    @State private var showGym = false
-    @State private var showProgress = false
-    @State private var toast = ""
-    @State private var sheet: String?
     @ObservedObject private var xp = XP.shared
     @ObservedObject private var adv = Adventures.shared
 
-    private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
+    init(kind: WidgetKind, scores: DayScores) { self.kind = kind; self.scores = scores }
 
     var body: some View {
-        ZStack {
-            HUDBackground()
-            ScrollView {
-                VStack(spacing: 14) {
-                    header
-                    readiness
-                    LazyVGrid(columns: cols, spacing: 10) {
-                        StatTile(title: "PULS", value: w.bpm.map(String.init) ?? "--", unit: "BPM", fraction: Double(w.bpm ?? 0) / 200, live: w.bpm != nil)
-                        StatTile(title: "SCHRITTE", value: (w.steps ?? 0).formatted(), unit: "/ 10.000", fraction: Double(w.steps ?? 0) / 10_000)
-                        StatTile(title: "GEGESSEN", value: "\(Int(n.totals(on: Date()).kcal))", unit: "/ \(Int(n.goals.kcal)) KCAL", fraction: n.totals(on: Date()).kcal / n.goals.kcal)
-                        StatTile(title: "WASSER", value: "\(Int(n.waterMl(on: Date())))", unit: "/ \(Int(n.goals.waterMl)) ML", fraction: n.waterMl(on: Date()) / n.goals.waterMl)
-                    }
-                    SectionTitle(text: "SCHNELL")
-                    LazyVGrid(columns: cols, spacing: 10) {
-                        Button("🏃 GPS-TRAINING") { showRun = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("⏱ TRAINING") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("🍽 ESSEN +") { showFood = true }.buttonStyle(HUDButtonStyle())
-                        Button("💧 +250 ML") { n.addWater(250); flash("250 ml eingetragen") }.buttonStyle(HUDButtonStyle())
-                        Button("📷 GERÄT SCANNEN") { showGym = true }.buttonStyle(HUDButtonStyle())
-                        Button("✨ COACH FRAGEN") { tab = 3 }.buttonStyle(HUDButtonStyle())
-                        Button("🙂 STIMMUNG") { sheet = "mood" }.buttonStyle(HUDButtonStyle())
-                        Button("👥 FREUNDE & FEED") { sheet = "social" }.buttonStyle(HUDButtonStyle())
-                    }
-                    if !toast.isEmpty { Text(toast).font(HUDFont.body(14)).foregroundColor(Palette.green) }
-                    levelCard
-                    SectionTitle(text: "HEUTE DRAN")
-                    PlanCard(readiness: scores.readiness)
-                    Button("FORTSCHRITT, SERIEN & REKORDE") { showProgress = true }.buttonStyle(HUDButtonStyle())
-                }
-                .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
+        Panel {
+            VStack(alignment: .leading, spacing: 6) {
+                Label(kind.title, systemImage: kind.symbol).font(.system(size: 13, weight: .semibold, design: .rounded)).foregroundColor(Palette.dim)
+                content
             }
-            .refreshable { recompute() }
         }
-        .onAppear { recompute() }
-        .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showFood) { AddFoodView(meal: .now(), day: Date()).environment(\.palette, pal) }
-        .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
-        .sheet(item: Binding(get: { sheet.map { SheetID(id: $0) } }, set: { sheet = $0?.id })) { s in
-            NavigationStack {
-                Group {
-                    switch s.id {
-                    case "mood": WellnessView()
-                    case "social": SocialView()
-                    default: LevelView()
-                    }
-                }
-                .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Fertig") { sheet = nil } } }
-            }
-            .environmentObject(w).environment(\.palette, pal)
-        }
-        .sheet(isPresented: $showProgress) { ProgressTab().environmentObject(w).environment(\.palette, pal) }
     }
 
-    private struct SheetID: Identifiable { let id: String }
+    @ViewBuilder private var content: some View {
+        switch kind {
+        case .puls: big(w.bpm.map(String.init) ?? "--", "bpm")
+        case .schritte: big((w.steps ?? 0).formatted(), "/ 10.000"); bar(Double(w.steps ?? 0) / 10_000)
+        case .tagesform: big(scores.readiness.map(String.init) ?? "--", "/ 100")
+        case .schlaf:
+            big(scores.sleepHours.map { String(format: "%.1f", $0) } ?? "--", "h")
+            Text(scores.sleepScore.map { "Score \($0)" } ?? "").font(.caption).foregroundColor(Palette.dim)
+        case .gegessen: big("\(Int(n.totals(on: Date()).kcal))", "/ \(Int(n.goals.kcal)) kcal"); bar(n.totals(on: Date()).kcal / max(1, n.goals.kcal))
+        case .wasser:
+            big("\(Int(n.waterMl(on: Date())))", "ml")
+            Button("+250 ml") { n.addWater(250) }.buttonStyle(HUDButtonStyle())
+        case .level: big("Level \(xp.level)", xp.title); bar(xp.progress)
+        case .abenteuer:
+            if let a = adv.active {
+                Text("\(a.icon) \(a.name)").font(.system(size: 15, weight: .semibold)).foregroundColor(Palette.text)
+                bar(adv.km / a.km)
+                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.caption).foregroundColor(Palette.dim)
+            } else { Text("Noch keine Strecke gestartet").font(.system(size: 14)).foregroundColor(Palette.dim) }
+        case .plan: PlanCard(readiness: scores.readiness)
+        case .gewicht: big(n.latestKg.map { String(format: "%.1f", $0) } ?? "--", "kg")
+        }
+    }
 
-    private var levelCard: some View {
-        Button { sheet = "level" } label: {
-            Panel {
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack {
-                        Text("⭐️ LEVEL \(xp.level) · \(xp.title.uppercased())").font(HUDFont.display(13)).foregroundColor(.white)
-                        Spacer()
-                        Text("\(xp.points) XP").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+    private func big(_ v: String, _ u: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 4) {
+            Text(v).font(.system(size: 26, weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
+            Text(u).font(.system(size: 12, weight: .medium)).foregroundColor(Palette.dim)
+        }
+    }
+    private func bar(_ f: Double) -> some View {
+        GeometryReader { g in
+            ZStack(alignment: .leading) {
+                Capsule().fill(pal.accent.opacity(0.15))
+                Capsule().fill(pal.accent).frame(width: g.size.width * min(1, max(0, f)))
+            }
+        }.frame(height: 5)
+    }
+}
+
+struct UserPageView: View {
+    let page: UserPage
+    var scores: DayScores
+    @State private var editing = false
+    @Environment(\.palette) var pal
+
+    init(page: UserPage, scores: DayScores) { self.page = page; self.scores = scores }
+
+    var body: some View {
+        let widgets = page.items.compactMap(\.widget)
+        let links = page.items.compactMap(\.link)
+        VStack(alignment: .leading, spacing: 14) {
+            HStack {
+                Text("\(page.icon) \(page.name)").font(.system(size: 22, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+                Spacer()
+                Button { editing = true } label: { Image(systemName: "slider.horizontal.3").font(.title3) }.foregroundColor(pal.accent)
+            }
+            if page.items.isEmpty {
+                Text("Diese Seite ist noch leer. Tippe oben rechts auf den Regler und füge Widgets und Symbole hinzu.")
+                    .font(.system(size: 15)).foregroundColor(Palette.dim)
+            }
+            ForEach(widgets.filter(\.wide)) { WidgetTile(kind: $0, scores: scores) }
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+                ForEach(widgets.filter { !$0.wide }) { WidgetTile(kind: $0, scores: scores) }
+            }
+            if !links.isEmpty { TileGrid(items: links) }
+        }
+        .sheet(isPresented: $editing) { PageEditor(page: page).environment(\.palette, pal) }
+    }
+}
+
+struct PageEditor: View {
+    @State var page: UserPage
+    var isNew = false
+    @ObservedObject private var store = PageStore.shared
+    @Environment(\.dismiss) var dismiss
+    @Environment(\.palette) var pal
+    private let icons = ["⭐️", "🏃", "🚴", "💪", "🍎", "😴", "🧘", "❤️", "🏔", "⛵️", "📊", "🔥"]
+
+    init(page: UserPage, isNew: Bool = false) { _page = State(initialValue: page); self.isNew = isNew }
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("Name") {
+                    TextField("Name der Seite", text: $page.name)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack {
+                            ForEach(icons, id: \.self) { i in
+                                Button(i) { page.icon = i }.font(.title2).padding(4)
+                                    .background(Circle().fill(page.icon == i ? pal.accent.opacity(0.3) : .clear))
+                            }
+                        }
                     }
-                    ProgressView(value: xp.progress).tint(pal.accent)
-                    if let a = adv.active {
-                        Text(String(format: "%@ %@: %.1f / %.0f km", a.icon, a.name, adv.km, a.km)).font(HUDFont.mono(10)).foregroundColor(pal.accent)
-                    } else {
-                        Text("Starte eine virtuelle Strecke, z. B. die Alpenüberquerung 🏔").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                }
+                Section("Auf der Seite") {
+                    if page.items.isEmpty { Text("Noch nichts. Unten hinzufügen.").foregroundColor(.secondary) }
+                    ForEach(page.items) { it in
+                        Label(it.widget?.title ?? it.link?.title ?? "", systemImage: it.widget?.symbol ?? it.link?.symbol ?? "square")
+                    }
+                    .onDelete { page.items.remove(atOffsets: $0) }
+                    .onMove { page.items.move(fromOffsets: $0, toOffset: $1) }
+                }
+                Section("Widgets hinzufügen") {
+                    ForEach(WidgetKind.allCases.filter { k in !page.items.contains { $0.widget == k } }) { k in
+                        Button { page.items.append(PageItem(widget: k)) } label: { Label(k.title, systemImage: k.symbol) }
+                    }
+                }
+                Section("Symbole hinzufügen") {
+                    ForEach(Dest.searchable.filter { d in !page.items.contains { $0.link == d } }) { d in
+                        Button { page.items.append(PageItem(link: d)) } label: { Label(d.title, systemImage: d.symbol) }
+                    }
+                }
+                if !isNew {
+                    Section {
+                        Button("Seite löschen", role: .destructive) { store.pages.removeAll { $0.id == page.id }; dismiss() }
                     }
                 }
             }
-        }.buttonStyle(.plain)
+            .navigationTitle(isNew ? "Neue Seite" : "Seite bearbeiten").navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { dismiss() } }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Sichern") {
+                        if let i = store.pages.firstIndex(where: { $0.id == page.id }) { store.pages[i] = page } else { store.pages.append(page) }
+                        dismiss()
+                    }.disabled(page.name.isEmpty)
+                }
+                ToolbarItem(placement: .bottomBar) { EditButton() }
+            }
+        }
+    }
+}
+
+// MARK: - Startseite
+
+struct HomeTab: View {
+    @EnvironmentObject var w: WatchManager
+    @Environment(\.palette) var pal
+    @Binding var style: HeartStyle
+    @ObservedObject private var router = Router.shared
+    @ObservedObject private var pages = PageStore.shared
+    @State private var scores = DayScores()
+    @State private var page = 0
+    @State private var search = false
+    @State private var newPage = false
+
+    init(style: Binding<HeartStyle>) { _style = style }
+
+    var body: some View {
+        NavigationStack(path: $router.homePath) {
+            ZStack {
+                HUDBackground()
+                VStack(spacing: 0) {
+                    header.padding(.horizontal, 16)
+                    TabView(selection: $page) {
+                        ScrollView { HomeMain(scores: scores, style: style).padding(.horizontal, 16).padding(.bottom, 24) }.tag(0)
+                        ForEach(Array(pages.pages.enumerated()), id: \.element.id) { i, p in
+                            ScrollView { UserPageView(page: p, scores: scores).padding(16) }.tag(i + 1)
+                        }
+                    }
+                    .tabViewStyle(.page(indexDisplayMode: pages.pages.isEmpty ? .never : .always))
+                }
+            }
+            .toolbar(.hidden, for: .navigationBar)
+            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).environmentObject(w).environment(\.palette, pal) }
+        }
+        .onAppear { recompute() }
+        .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
+        .sheet(isPresented: $newPage, onDismiss: { if !pages.pages.isEmpty { page = pages.pages.count } }) {
+            PageEditor(page: UserPage(name: "Meine Seite", icon: "⭐️", items: [PageItem(widget: .puls), PageItem(widget: .schritte)]), isNew: true)
+                .environment(\.palette, pal)
+        }
     }
 
     private func recompute() {
         scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
     }
 
-    private func flash(_ s: String) {
-        toast = s
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { toast = "" }
-    }
-
-    private var greeting: String {
-        let h = Calendar.current.component(.hour, from: Date())
-        return h < 11 ? "GUTEN MORGEN" : h < 18 ? "HALLO" : "GUTEN ABEND"
-    }
+    private var connected: Bool { w.status == .connected || w.demo }
 
     private var header: some View {
-        HStack {
-            VStack(alignment: .leading, spacing: 2) {
-                Text("DIGIFIT").font(HUDFont.display(20, black: true)).tracking(3).foregroundColor(.white).shadow(color: pal.accent, radius: 6)
-                Text("\(greeting) · \(Date().formatted(.dateTime.weekday(.wide).day().month()).uppercased())").font(HUDFont.mono(10, bold: false)).tracking(1).foregroundColor(Palette.dim)
+        HStack(spacing: 16) {
+            VStack(alignment: .leading, spacing: 0) {
+                Text(page == 0 ? "DigiFit" : (pages.pages[safe: page - 1]?.name ?? "DigiFit"))
+                    .font(AppDesign.current.techy ? HUDFont.display(22, black: true) : .system(size: 28, weight: .bold, design: .rounded))
+                    .foregroundColor(Palette.text)
+                Button { router.open(.uhr) } label: {
+                    HStack(spacing: 5) {
+                        Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 7, height: 7)
+                        Text(connected ? "Uhr verbunden" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr nicht verbunden")
+                            .font(.system(size: 12, weight: .medium)).foregroundColor(Palette.dim)
+                    }
+                }.buttonStyle(.plain)
             }
             Spacer()
-            Button { tab = 4 } label: {
-                VStack(alignment: .trailing, spacing: 2) {
-                    StatusPill(status: w.demo ? .connected : w.status)
-                    if let b = w.battery { Text("UHR \(b) %").font(HUDFont.mono(9)).foregroundColor(Palette.dim) }
-                }
-            }
-            .buttonStyle(.plain)
+            Button { search = true } label: { Image(systemName: "magnifyingglass") }.accessibilityLabel("Suche")
+            Button { newPage = true } label: { Image(systemName: "plus") }.accessibilityLabel("Neue Seite")
+            Button { router.open(.konto) } label: { Image(systemName: "person.crop.circle") }.accessibilityLabel("Konto")
         }
-        .padding(.top, 8)
+        .font(.system(size: 20, weight: .semibold))
+        .foregroundColor(Palette.text)
+        .padding(.top, 6).padding(.bottom, 4)
+    }
+}
+
+extension Array {
+    subscript(safe i: Int) -> Element? { indices.contains(i) ? self[i] : nil }
+}
+
+/// Erste Seite: Coach-Zeile, Herz (oder Karte beim Training), Kacheln
+struct HomeMain: View {
+    @EnvironmentObject var w: WatchManager
+    @Environment(\.palette) var pal
+    var scores: DayScores
+    let style: HeartStyle
+    @ObservedObject private var run = RunSession.shared
+    @ObservedObject private var router = Router.shared
+    @AppStorage("coach.draft") private var draft = ""
+    @AppStorage("coach.autosend") private var autosend = false
+    @State private var ask = ""
+
+    init(scores: DayScores, style: HeartStyle) { self.scores = scores; self.style = style }
+
+    var body: some View {
+        VStack(spacing: 16) {
+            coachBar
+            if run.running { runCard } else if w.workout.running { workoutCard } else { heartCard }
+            if !router.toast.isEmpty { Text(router.toast).font(.system(size: 14, weight: .medium)).foregroundColor(Palette.green) }
+            TileGrid(items: [.tagesform, .gps, .training, .essen, .wasser, .coach, .fAuswertung, .fTraining, .fWohl, .fFreunde, .uhr, .fMehr])
+                .padding(.top, 4)
+        }
     }
 
-    private var ringColor: Color {
-        guard let r = scores.readiness else { return Palette.dim }
-        return r >= 67 ? Palette.green : r >= 34 ? Palette.amber : Palette.red
-    }
-
-    private var readiness: some View {
-        Button { showProgress = true } label: {
-            Panel {
-                HStack(spacing: 14) {
-                    ZStack {
-                        Circle().stroke(ringColor.opacity(0.2), lineWidth: 8)
-                        Circle().trim(from: 0, to: CGFloat(scores.readiness ?? 0) / 100)
-                            .stroke(ringColor, style: StrokeStyle(lineWidth: 8, lineCap: .round)).rotationEffect(.degrees(-90))
-                            .shadow(color: ringColor, radius: 5)
-                        Text(scores.readiness.map(String.init) ?? "--").font(HUDFont.display(24, black: true)).foregroundColor(.white)
-                    }
-                    .frame(width: 80, height: 80)
-                    VStack(alignment: .leading, spacing: 4) {
-                        Label2(text: "TAGESFORM")
-                        Text(scores.readiness == nil ? "Trag die Uhr eine Nacht, dann siehst du hier, wie erholt du bist." : scores.readinessText)
-                            .font(HUDFont.body(14)).foregroundColor(.white).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
-                        HStack(spacing: 12) {
-                            Text(String(format: "BELASTUNG %.1f", scores.strain))
-                            if let s = scores.sleepScore { Text("SCHLAF \(s)") }
-                        }
-                        .font(HUDFont.mono(10)).foregroundColor(pal.accent)
-                    }
-                }
+    private var coachBar: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "sparkles").foregroundColor(pal.accent)
+            TextField("Frag den Coach …", text: $ask).foregroundColor(Palette.text).submitLabel(.send).onSubmit(sendAsk)
+            Button(action: sendAsk) {
+                Image(systemName: "arrow.right").font(.system(size: 16, weight: .bold)).foregroundColor(.white)
+                    .frame(width: 34, height: 34).background(Circle().fill(pal.accent))
             }
+        }
+        .padding(.leading, 14).padding(.trailing, 6).padding(.vertical, 6)
+        .background(GlassBackground(shape: Capsule()))
+    }
+
+    private func sendAsk() {
+        let t = ask.trimmingCharacters(in: .whitespaces)
+        if !t.isEmpty { draft = t; autosend = true; ask = "" }
+        router.open(.coach)
+    }
+
+    // Herz schwebt in der Mitte
+    private var heartCard: some View {
+        Button { router.open(.uhr) } label: {
+            VStack(spacing: 4) {
+                HeartView(style: style, bpm: w.bpm).frame(height: 210)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(w.bpm.map(String.init) ?? "--")
+                        .font(AppDesign.current.techy ? HUDFont.display(48, black: true) : .system(size: 52, weight: .heavy, design: .rounded))
+                        .foregroundColor(Palette.text).shadow(color: pal.accent.opacity(0.6), radius: 10)
+                    Text("BPM").font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(pal.accent)
+                }
+                HStack(spacing: 18) {
+                    mini("sun.max.fill", scores.readiness.map { "\($0)" } ?? "--", "Tagesform")
+                    mini("figure.walk", (w.steps ?? 0).formatted(), "Schritte")
+                    mini("bed.double.fill", scores.sleepHours.map { String(format: "%.1f h", $0) } ?? "--", "Schlaf")
+                }
+                .padding(.top, 4)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 8)
+        }
+        .buttonStyle(.plain)
+    }
+
+    private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
+        VStack(spacing: 2) {
+            Label(v, systemImage: sym).font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+            Text(l).font(.system(size: 11)).foregroundColor(Palette.dim)
+        }
+    }
+
+    // Beim Training: Karte schwebt an der Stelle des Herzens
+    private var runCard: some View {
+        Button { router.open(.gps) } label: {
+            VStack(spacing: 10) {
+                RouteMap(route: run.route, color: UIColor(pal.accent), guide: run.followPoints)
+                    .frame(height: 230).clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(Color.white.opacity(0.3), lineWidth: 1))
+                    .shadow(color: pal.accent.opacity(0.35), radius: 16)
+                    .allowsHitTesting(false)
+                HStack(spacing: 18) {
+                    mini("map", String(format: "%.2f km", run.meters / 1000), run.sport.name)
+                    mini("timer", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "Zeit")
+                    mini("heart.fill", w.bpm.map(String.init) ?? "--", "Puls")
+                }
+                Text(run.paused ? "Pausiert · tippen zum Öffnen" : "Läuft · tippen zum Öffnen").font(.system(size: 12, weight: .medium)).foregroundColor(Palette.green)
+            }
+        }
+        .buttonStyle(.plain)
+    }
+
+    private var workoutCard: some View {
+        Button { router.open(.training) } label: {
+            VStack(spacing: 8) {
+                HeartView(style: style, bpm: w.bpm).frame(height: 150)
+                HStack(spacing: 18) {
+                    mini("heart.fill", w.bpm.map(String.init) ?? "--", "Puls")
+                    mini("timer", String(format: "%d:%02d", Int(w.workout.elapsed) / 60, Int(w.workout.elapsed) % 60), w.workout.sport.name)
+                    mini("flame.fill", "\(Int(w.workout.kcal))", "kcal")
+                }
+                Text("Training läuft · tippen zum Öffnen").font(.system(size: 12, weight: .medium)).foregroundColor(Palette.green)
+            }.frame(maxWidth: .infinity)
         }
         .buttonStyle(.plain)
     }
 }
 
-/// „Mehr“: alles, was man seltener braucht, übersichtlich als Liste
+// MARK: - Mehr
+
 struct MoreTab: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @Binding var style: HeartStyle
-    @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var router = Router.shared
+
+    init(style: Binding<HeartStyle>) { _style = style }
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $router.morePath) {
             ZStack {
                 HUDBackground()
                 ScrollView {
-                    VStack(spacing: 10) {
-                        TabHeader(title: "MEHR", subtitle: "UHR · FORTSCHRITT · KONTO · DATEN")
-                        SectionTitle(text: "UHR")
-                        link("⌚", "Uhr & Live-Werte", "Zeus 2.0 verbinden, Herz-HUD, Schlaf, Wecker, Erinnerungen") { ContentView(style: $style) }
-                        SectionTitle(text: "AUSWERTUNG")
-                        link("📈", "Fortschritt", "Tagesform, Belastung, Schlaf-Score, Serien, Rekorde, VO₂max") { ProgressTab() }
-                        link("📊", "Statistik", "Woche und Monat, Uhr oder Apple Health") { StatsView() }
-                        link("🩺", "Gesundheits-Bericht", "Hinweise, wo etwas auffällig ist") { InsightsView() }
-                        link("⭐️", "Level & Abenteuer", "XP, Herz-Stile freischalten, virtuelle Strecken wie die Alpenüberquerung") { LevelView() }
-                        SectionTitle(text: "WOHLBEFINDEN")
-                        link("🙂", "Stimmung, Zyklus & Medikamente", "Tagebuch, Zyklus-Kalender, Einnahme-Erinnerungen") { WellnessView() }
-                        SectionTitle(text: "GEMEINSCHAFT")
-                        link("👥", cloud.loggedIn ? "Konto, Freunde & Rangliste" : "Konto erstellen", "Sichern, Freunde, Ranglisten") { AccountView() }
-                        link("💬", "Feed, Challenges & Live", "Trainings von Freunden, Kudos, Duelle, wer gerade unterwegs ist") { SocialView() }
-                        link("🗺", "Routen-Verzeichnis", "Strecken finden, nachfahren, Rekorde") { RoutesView() }
-                        SectionTitle(text: "VERBUNDENE APPS")
-                        link("🐝", "Wusel", "Tageszusammenfassung an deine Wusel-App geben") { WuselLinkView() }
-                        SectionTitle(text: "DATEN")
-                        link("📥", "Daten importieren", "Vergangenheit aus Apple Health, Strava, Garmin, MyFitnessPal …") { ImportView() }
+                    VStack(alignment: .leading, spacing: 14) {
+                        Text("Mehr").font(.system(size: 28, weight: .bold, design: .rounded)).foregroundColor(Palette.text).padding(.top, 6)
+                        ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
+                            Text(f.title).font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(Palette.dim)
+                            TileGrid(items: f.children.filter { $0 != .alle })
+                        }
                     }
-                    .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
+                    .padding(16).padding(.bottom, 20)
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
+            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).environmentObject(w).environment(\.palette, pal) }
         }
-    }
-
-    private func link<D: View>(_ icon: String, _ title: String, _ sub: String, @ViewBuilder dest: @escaping () -> D) -> some View {
-        NavigationLink {
-            dest().environmentObject(w).environment(\.palette, pal).toolbar(.visible, for: .navigationBar)
-        } label: {
-            Panel {
-                HStack(spacing: 12) {
-                    Text(icon).font(.system(size: 24))
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(title.uppercased()).font(HUDFont.display(13)).foregroundColor(.white)
-                        Text(sub).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
-                    }
-                    Spacer()
-                    Text("›").font(HUDFont.display(20)).foregroundColor(pal.accent)
-                }
-            }
-        }
-        .buttonStyle(.plain)
     }
 }

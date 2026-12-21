@@ -5,6 +5,8 @@ import AVFoundation
 
 /// GPS-Lauf / Radfahrt: Strecke, Tempo, km-Zeiten, Puls von der Uhr. Speichert Workout + Route in Apple Health.
 final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
+    /// Eine laufende Aufzeichnung für die ganze App (Startseite zeigt dann die Karte)
+    static let shared = RunSession()
     @Published var sport: Sport = Sports.recent.first { $0.gps } ?? Sports.by("run")
     @Published private(set) var running = false
     @Published private(set) var paused = false
@@ -235,7 +237,7 @@ struct RunView: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
-    @StateObject private var run = RunSession()
+    @ObservedObject private var run = RunSession.shared
     var plan: PlanSession?
     var follow: SharedRoute?
     var followPoints: [CLLocation] = []
@@ -247,7 +249,7 @@ struct RunView: View {
             ScrollView {
             VStack(spacing: 12) {
                 HStack {
-                    Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                    Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                     Spacer()
                     if !run.running { Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                 }
@@ -273,6 +275,8 @@ struct RunView: View {
             }
         }
         .onAppear {
+            guard !run.running else { return }
+            run.intervals = []; run.onSaved = nil; run.followRoute = nil; run.followPoints = []
             let wm = w
             run.bpmSource = { [weak wm] in wm?.bpm }
             run.weightKg = NutritionStore.shared.latestKg ?? 75
@@ -301,7 +305,7 @@ struct RunView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Label2(text: t)
                 HStack(alignment: .firstTextBaseline, spacing: 2) {
-                    Text(v).font(HUDFont.display(18)).foregroundColor(.white).minimumScaleFactor(0.6).lineLimit(1)
+                    Text(v).font(HUDFont.display(18)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
                     Text(u).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
                 }
             }

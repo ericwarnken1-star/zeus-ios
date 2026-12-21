@@ -14,7 +14,7 @@ struct InsightsView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("BERICHT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white)
+                        Text("BERICHT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }

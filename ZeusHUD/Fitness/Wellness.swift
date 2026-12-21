@@ -334,6 +334,7 @@ struct WellnessView: View {
     @ObservedObject private var well = Wellness.shared
     @Environment(\.palette) var pal
     @State var tab: Int = 0
+    init(tab: Int = 0) { _tab = State(initialValue: tab) }
 
     var body: some View {
         ZStack {
@@ -467,7 +468,7 @@ struct CyclePanel: View {
                                 Button { well.setFlow(f == 0 ? 2 : 0, on: d) } label: {
                                     Text(d.formatted(.dateTime.day())).font(HUDFont.mono(10)).frame(maxWidth: .infinity, minHeight: 30)
                                         .background(RoundedRectangle(cornerRadius: 8).fill(f > 0 ? Palette.red.opacity(0.25 + Double(f) * 0.2) : Color.white.opacity(0.05)))
-                                        .foregroundColor(.white)
+                                        .foregroundColor(Palette.text)
                                 }
                             }
                         }
@@ -499,7 +500,7 @@ struct MedsPanel: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 8) {
                         HStack {
-                            Text("💊 \(m.name)").font(HUDFont.body(17, bold: true)).foregroundColor(.white)
+                            Text("💊 \(m.name)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                             if !m.dose.isEmpty { Text(m.dose).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                             Spacer()
                             Button("ÄNDERN") { editing = m }.buttonStyle(HUDButtonStyle()).frame(width: 100)
@@ -534,7 +535,7 @@ struct MedEditor: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("ERINNERUNG").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("ERINNERUNG").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
@@ -583,7 +584,7 @@ struct LevelView: View {
                         VStack(alignment: .leading, spacing: 8) {
                             HStack(alignment: .firstTextBaseline) {
                                 Text("LEVEL \(xp.level)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
-                                Text(xp.title.uppercased()).font(HUDFont.display(14)).foregroundColor(.white)
+                                Text(xp.title.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                 Spacer()
                                 Text("\(xp.points) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             }
@@ -637,7 +638,7 @@ struct LevelView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Text("\(a.icon) \(a.name.uppercased())").font(HUDFont.display(15)).foregroundColor(pal.accent)
                 ProgressView(value: min(1, adv.km / a.km)).tint(pal.accent)
-                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(HUDFont.display(18)).foregroundColor(.white)
+                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(HUDFont.display(18)).foregroundColor(Palette.text)
                 if let n = next { Text(String(format: "Nächste Etappe: %@ in %.1f km", n.1, n.0 - adv.km)).font(HUDFont.body(14)) }
                 HStack(spacing: 4) {
                     ForEach(a.stops, id: \.0) { s in

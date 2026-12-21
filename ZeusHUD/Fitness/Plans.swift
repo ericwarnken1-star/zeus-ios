@@ -121,7 +121,7 @@ struct PlanCard: View {
                         Text("\(Int(plans.progress(p) * 100)) %").font(HUDFont.mono(11)).foregroundColor(pal.accent)
                     }
                     if let n = plans.next {
-                        Text(n.title.uppercased()).font(HUDFont.display(14)).foregroundColor(.white)
+                        Text(n.title.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
                         Text(n.detail).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         if let r = readiness, r < 34 {
                             Text("Deine Tagesform ist niedrig (\(r)). Heute lieber Pause, Spaziergang oder Atmen. Die Einheit wartet auf dich.")
@@ -169,7 +169,7 @@ struct PlanPicker: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("TRAININGSPLÄNE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("TRAININGSPLÄNE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }

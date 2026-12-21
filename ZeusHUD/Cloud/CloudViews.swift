@@ -21,7 +21,7 @@ struct AccountView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("KONTO & FREUNDE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("KONTO & FREUNDE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -120,7 +120,7 @@ struct AccountView: View {
                     HStack {
                         Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 30, alignment: .leading)
                         Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
-                            .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : .white)
+                            .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : Palette.text)
                         Spacer()
                         Text(format(r.total)).font(HUDFont.mono(12))
                     }
@@ -182,7 +182,8 @@ struct CoachTab: View {
     @ObservedObject private var cloud = Cloud.shared
     @Environment(\.palette) var pal
     @State private var messages: [CoachMessage] = Storage.load("coach.json", as: [CoachMessage].self) ?? []
-    @State private var input = ""
+    @AppStorage("coach.draft") private var input = ""
+    @AppStorage("coach.autosend") private var autosend = false
     @State private var sending = false
     @State private var error = ""
     @State private var showAccount = false
@@ -231,12 +232,13 @@ struct CoachTab: View {
             .padding(16).frame(maxWidth: 520).frame(maxWidth: .infinity)
         }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
+        .onAppear { if autosend { autosend = false; if cloud.loggedIn && !input.isEmpty { send(input) } } }
     }
 
     private var intro: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("Dein Coach kennt deine Werte von Uhr, Apple Health, Training, Ernährung und Tagesform und schreibt dir Pläne und Tipps.")
-                .font(HUDFont.body(15)).foregroundColor(.white)
+                .font(HUDFont.body(15)).foregroundColor(Palette.text)
             ForEach(quick, id: \.self) { q in
                 Button(q) { send(q) }.buttonStyle(HUDButtonStyle()).disabled(!cloud.loggedIn || sending)
             }
@@ -250,7 +252,7 @@ struct CoachTab: View {
         let text: Text = (try? AttributedString(markdown: m.text, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))).map { Text($0) } ?? Text(m.text)
         return HStack {
             if mine { Spacer(minLength: 40) }
-            text.font(HUDFont.body(15)).foregroundColor(.white)
+            text.font(HUDFont.body(15)).foregroundColor(Palette.text)
                 .padding(10)
                 .background(mine ? pal.accent.opacity(0.22) : Palette.panel)
                 .overlay(ChamferShape(cut: 8).stroke(pal.accent.opacity(mine ? 0.6 : 0.3), lineWidth: 1))

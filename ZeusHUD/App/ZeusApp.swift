@@ -4,43 +4,60 @@ import SwiftUI
 struct ZeusApp: App {
     @StateObject private var watch = WatchManager()
     @AppStorage("zeus.heartStyle") private var styleRaw = HeartStyle.holo.rawValue
+    @AppStorage("zeus.design") private var designRaw = AppDesign.warm.rawValue
 
     var body: some Scene {
         WindowGroup {
             let style = HeartStyle(rawValue: styleRaw) ?? .holo
+            let design = AppDesign(rawValue: designRaw) ?? .warm
+            let pal = Palette(style: style, design: design)
             RootTabs(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
+                .id(designRaw)   // bei Designwechsel alles neu zeichnen
                 .environmentObject(watch)
-                .environment(\.palette, Palette(style: style))
-                .preferredColorScheme(.dark)
-                .tint(Color(hex: style.c))
+                .environment(\.palette, pal)
+                .preferredColorScheme(design.light ? .light : .dark)
+                .tint(pal.accent)
         }
     }
 }
 
-/// Fünf Reiter: Heute, Training, Ernährung, Coach, Mehr (Uhr, Fortschritt, Konto, Routen, Import)
+/// Fünf Bereiche mit eigener Leiste unten: Training, Essen, Home (Herz), Coach, Mehr
 struct RootTabs: View {
+    @EnvironmentObject var w: WatchManager
+    @Environment(\.palette) var pal
     @Binding var style: HeartStyle
-    @AppStorage("zeus.tab") private var tab = 0
+    @ObservedObject private var router = Router.shared
 
     var body: some View {
         if let screen = Screenshots.screen { Screenshots.view(screen, style: $style) } else { tabs }
     }
 
-    private var tabs: some View {
-        TabView(selection: $tab) {
-            HomeTab()
-                .tabItem { Label("Heute", systemImage: "sun.max") }.tag(0)
-            TrainingTab()
-                .tabItem { Label("Training", systemImage: "figure.run") }.tag(1)
-            NutritionTab()
-                .tabItem { Label("Ernährung", systemImage: "fork.knife") }.tag(2)
-            CoachTab()
-                .tabItem { Label("Coach", systemImage: "sparkles") }.tag(3)
-            MoreTab(style: $style)
-                .tabItem { Label("Mehr", systemImage: "square.grid.2x2") }.tag(4)
+    @ViewBuilder private var current: some View {
+        switch router.tab {
+        case 1: TrainingTab()
+        case 2: NutritionTab()
+        case 3: CoachTab()
+        case 4: MoreTab(style: $style)
+        default: HomeTab(style: $style)
         }
-        .toolbarBackground(.visible, for: .tabBar)
-        .toolbarBackground(.ultraThinMaterial, for: .tabBar)
+    }
+
+    private var tabs: some View {
+        current
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar() }
+            .fullScreenCover(item: $router.cover) { d in
+                Group {
+                    switch d {
+                    case .gps: RunView()
+                    case .training: WorkoutView(session: w.workout)
+                    case .essen: AddFoodView(meal: .now(), day: Date())
+                    case .fotoEssen: MealPhotoView(meal: .now(), day: Date()) {}
+                    default: EmptyView()
+                    }
+                }
+                .environmentObject(w).environment(\.palette, pal)
+            }
     }
 }
 
@@ -60,6 +77,8 @@ enum Screenshots {
         case "account": AccountView()
         case "gym": GymView()
         case "stats": StatsView()
+        case "design": NavigationStack { DesignView(style: style) }
+        case "suche": SearchView()
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
         case "social": NavigationStack { SocialView() }

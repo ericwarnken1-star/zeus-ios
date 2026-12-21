@@ -239,7 +239,7 @@ struct FeedView: View {
         return Panel {
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Text("\(sp.icon) \(p.user_id == cloud.session?.userID ? "Du" : (p.name ?? "Freund"))").font(HUDFont.body(16, bold: true)).foregroundColor(.white)
+                    Text("\(sp.icon) \(p.user_id == cloud.session?.userID ? "Du" : (p.name ?? "Freund"))").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
                     Spacer()
                     Text(Social.ago(p.created_at)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 }
@@ -265,7 +265,7 @@ struct FeedView: View {
 
     private func stat(_ v: String, _ l: String) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text(v).font(HUDFont.display(14)).foregroundColor(.white)
+            Text(v).font(HUDFont.display(14)).foregroundColor(Palette.text)
             Text(l).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
         }
     }
@@ -284,7 +284,7 @@ struct CommentsView: View {
             HUDBackground()
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
-                    Text("KOMMENTARE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                    Text("KOMMENTARE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                     Spacer()
                     Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                 }
@@ -348,7 +348,7 @@ struct ChallengesView: View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Text("🏆 \(c.title)").font(HUDFont.body(17, bold: true)).foregroundColor(.white)
+                    Text("🏆 \(c.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                     Spacer()
                     Text(c.running ? "LÄUFT" : (Date() < c.start ? "STARTET BALD" : "BEENDET")).font(HUDFont.mono(10))
                         .foregroundColor(c.running ? Palette.green : Palette.dim)
@@ -361,7 +361,7 @@ struct ChallengesView: View {
                         Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 28, alignment: .leading)
                         Text(r.user_id == cloud.session?.userID ? "Du" : r.name).font(HUDFont.body(15)).lineLimit(1)
                         Spacer()
-                        Text(Social.value(r.total ?? 0, metric: c.metric)).font(HUDFont.display(14)).foregroundColor(.white)
+                        Text(Social.value(r.total ?? 0, metric: c.metric)).font(HUDFont.display(14)).foregroundColor(Palette.text)
                     }
                     GeometryReader { g in
                         Capsule().fill(pal.accent.opacity(0.7)).frame(width: max(4, g.size.width * CGFloat((r.total ?? 0) / max(top, 1))), height: 4)
@@ -391,7 +391,7 @@ struct NewChallengeView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("NEUE CHALLENGE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("NEUE CHALLENGE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
@@ -408,7 +408,7 @@ struct NewChallengeView: View {
                         } label: {
                             HStack {
                                 Text(picked.contains(f.id) ? "☑︎" : "☐").foregroundColor(pal.accent)
-                                Text(f.name).font(HUDFont.body(16)).foregroundColor(.white)
+                                Text(f.name).font(HUDFont.body(16)).foregroundColor(Palette.text)
                                 Spacer()
                             }.padding(.vertical, 4)
                         }

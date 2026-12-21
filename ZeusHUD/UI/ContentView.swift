@@ -71,7 +71,7 @@ struct ContentView: View {
     private var header: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text("DIGIFIT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white).shadow(color: pal.accent, radius: 6)
+                Text("DIGIFIT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text).shadow(color: pal.accent, radius: 6)
                 Text("UHR · ZEUS 2.0").font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim)
             }
             Spacer()
@@ -97,7 +97,7 @@ struct ContentView: View {
             VStack(spacing: 4) {
                 Spacer()
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Text(w.bpm.map(String.init) ?? "--").font(HUDFont.display(64, black: true)).foregroundColor(.white)
+                    Text(w.bpm.map(String.init) ?? "--").font(HUDFont.display(64, black: true)).foregroundColor(Palette.text)
                         .shadow(color: pal.accent.opacity(0.9), radius: 12)
                     Text("BPM").font(HUDFont.display(16)).tracking(2).foregroundColor(pal.accent2)
                 }
@@ -152,7 +152,7 @@ struct ContentView: View {
     private func mini(_ l: String, _ v: Double?) -> some View {
         HStack(spacing: 4) {
             Text(l).foregroundColor(Palette.dim)
-            Text(v.map { String(Int($0.rounded())) } ?? "--").foregroundColor(.white)
+            Text(v.map { String(Int($0.rounded())) } ?? "--").foregroundColor(Palette.text)
         }.font(HUDFont.mono(12))
     }
 
@@ -167,14 +167,14 @@ struct ContentView: View {
         let df = DateFormatter(); df.dateFormat = "HH:mm"
         return Panel {
             VStack(alignment: .leading, spacing: 10) {
-                HStack { Label2(text: "GESAMT"); Spacer(); Text(fmt(total)).font(HUDFont.display(24)).foregroundColor(.white) }
+                HStack { Label2(text: "GESAMT"); Spacer(); Text(fmt(total)).font(HUDFont.display(24)).foregroundColor(Palette.text) }
                 Hypnogram(segments: seg)
                 HStack(spacing: 10) {
                     ForEach([SleepStage.deep, .light, .rem, .awake], id: \.self) { s in
                         HStack(spacing: 4) {
                             Rectangle().fill(Hypnogram.color(s, pal)).frame(width: 10, height: 10)
                             Text(s.label).foregroundColor(Palette.dim)
-                            Text(fmt(mins[s])).foregroundColor(.white)
+                            Text(fmt(mins[s])).foregroundColor(Palette.text)
                         }.font(HUDFont.mono(10))
                     }
                 }
@@ -213,7 +213,7 @@ struct ContentView: View {
                 if w.alarms.isEmpty { Text("Keine Wecker auf der Uhr.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
                 ForEach($w.alarms) { $a in
                     HStack {
-                        Text(a.timeText).font(HUDFont.display(20)).foregroundColor(.white)
+                        Text(a.timeText).font(HUDFont.display(20)).foregroundColor(Palette.text)
                         Text(a.daysText).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                         Spacer()
                         Button(a.enabled ? "AN" : "AUS") { a.enabled.toggle() }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
@@ -345,7 +345,7 @@ struct ContentView: View {
         ZStack {
             HUDBackground()
             VStack(alignment: .leading, spacing: 12) {
-                Text("UHR SUCHEN").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                Text("UHR SUCHEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                 Text("Uhr in die Nähe legen. Die Zeus 2.0 erscheint als „Zeus 2.0“.").font(HUDFont.body(15)).foregroundColor(Palette.dim)
                 if w.status == .scanning { ProgressView().tint(pal.accent) }
                 ScrollView {

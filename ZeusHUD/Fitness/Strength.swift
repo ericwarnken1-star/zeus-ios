@@ -79,7 +79,7 @@ struct LiftLogger: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text(exercise.name.uppercased()).font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text(exercise.name.uppercased()).font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -143,7 +143,7 @@ struct LiftLogger: View {
 
     private func row(_ s: LiftSet, delete: Bool = true) -> some View {
         HStack {
-            Text(String(format: "%.1f kg × %d", s.kg, s.reps)).font(HUDFont.mono(13)).foregroundColor(.white)
+            Text(String(format: "%.1f kg × %d", s.kg, s.reps)).font(HUDFont.mono(13)).foregroundColor(Palette.text)
             Spacer()
             Text(s.date.formatted(date: .omitted, time: .shortened)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             if delete { Button("✕") { log.remove(s) }.foregroundColor(Palette.red) }
@@ -164,7 +164,7 @@ struct StrengthView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("KRAFT-LOGBUCH").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Text("KRAFT-LOGBUCH").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -206,7 +206,7 @@ struct StrengthView: View {
         Button { picked = ex } label: {
             HStack {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(ex.name).font(HUDFont.body(16, bold: true)).foregroundColor(.white)
+                    Text(ex.name).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
                     Text(ex.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
                 Spacer()

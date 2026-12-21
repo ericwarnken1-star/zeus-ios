@@ -150,7 +150,7 @@ struct FastingPanel: View {
                     Spacer()
                     if let s = f.start {
                         let h = now.timeIntervalSince(s) / 3600
-                        Text(String(format: "%d:%02d h / %d h", Int(h), Int(h * 60) % 60, f.hours)).font(HUDFont.mono(12)).foregroundColor(.white)
+                        Text(String(format: "%d:%02d h / %d h", Int(h), Int(h * 60) % 60, f.hours)).font(HUDFont.mono(12)).foregroundColor(Palette.text)
                     }
                 }
                 GeometryReader { g in
@@ -198,7 +198,7 @@ struct BreathView: View {
             HUDBackground()
             VStack(spacing: 18) {
                 HStack {
-                    Text("ATMEN").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                    Text("ATMEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                     Spacer()
                     Button("FERTIG") { stop(); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                 }
@@ -207,7 +207,7 @@ struct BreathView: View {
                     Circle().fill(pal.accent.opacity(0.12)).frame(width: 260, height: 260)
                     Circle().stroke(pal.accent, lineWidth: 3).frame(width: 260, height: 260).scaleEffect(scale).shadow(color: pal.accent, radius: 12)
                     VStack {
-                        Text(running ? pattern[phase].0 : "BEREIT").font(HUDFont.display(18)).foregroundColor(.white)
+                        Text(running ? pattern[phase].0 : "BEREIT").font(HUDFont.display(18)).foregroundColor(Palette.text)
                         Text(w.bpm.map { "\($0) BPM" } ?? "-- BPM").font(HUDFont.mono(14)).foregroundColor(pal.accent)
                         if let s = startBPM, let b = w.bpm, running { Text("Start: \(s) BPM (\(b - s >= 0 ? "+" : "")\(b - s))").font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     }

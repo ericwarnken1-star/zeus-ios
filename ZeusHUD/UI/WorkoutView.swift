@@ -16,7 +16,7 @@ struct WorkoutView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("TRAINING").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white)
+                        Text("TRAINING").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
                         Spacer()
                         if !session.running { Button("ZURÜCK") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 110) }
                     }
@@ -62,7 +62,7 @@ struct WorkoutView: View {
         let zc = Self.zoneColors[z] ?? Palette.dim
         return VStack(spacing: 14) {
             Text("\(session.sport.icon) \(session.sport.name.uppercased())").font(HUDFont.mono(12)).tracking(3).foregroundColor(Palette.dim)
-            Text(timeString(session.elapsed)).font(HUDFont.display(54, black: true)).foregroundColor(.white).monospacedDigit()
+            Text(timeString(session.elapsed)).font(HUDFont.display(54, black: true)).foregroundColor(Palette.text).monospacedDigit()
                 .shadow(color: pal.accent, radius: 10)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text(bpm > 0 ? "\(bpm)" : "--").font(HUDFont.display(64, black: true)).foregroundColor(zc).shadow(color: zc, radius: 12)

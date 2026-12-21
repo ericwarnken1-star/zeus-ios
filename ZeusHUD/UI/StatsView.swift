@@ -71,7 +71,7 @@ struct StatsView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("STATISTIK").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white)
+                        Text("STATISTIK").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
@@ -146,7 +146,7 @@ struct StatsView: View {
     private func card<C: View>(_ title: String, summary: String, @ViewBuilder chart: () -> C) -> some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
-                HStack { Label2(text: title); Spacer(); Text(summary).font(HUDFont.mono(11)).foregroundColor(.white) }
+                HStack { Label2(text: title); Spacer(); Text(summary).font(HUDFont.mono(11)).foregroundColor(Palette.text) }
                 chart()
                     .chartXAxis { AxisMarks(values: .stride(by: .day, count: days > 7 ? 5 : 1)) { _ in
                         AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
