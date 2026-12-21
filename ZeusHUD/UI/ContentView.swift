@@ -71,8 +71,8 @@ struct ContentView: View {
     private var header: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text("ZEUS").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white).shadow(color: pal.accent, radius: 6)
-                Text("HEALTH HUD · 2.0").font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim)
+                Text("DIGIFIT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(.white).shadow(color: pal.accent, radius: 6)
+                Text("UHR · ZEUS 2.0").font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim)
             }
             Spacer()
             StatusPill(status: w.demo ? .connected : w.status)

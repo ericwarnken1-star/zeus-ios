@@ -1,4 +1,4 @@
-# ZEUS HUD – Ideen aus dem Markt (Stand 21.12.2026)
+# DigiFit – Ideen aus dem Markt (Stand 21.12.2026)
 
 Vergleich mit Whoop, Oura, Apple Fitness / Apple Watch, Garmin Connect, Strava, Fitbod, Freeletics, MyFitnessPal und Yazio.
 Bedingung für jede Idee: **ohne Mac** (Build läuft über GitHub Actions) und **ohne kostenpflichtigen Server**,

@@ -294,7 +294,7 @@ struct ShareCard: View {
     let accent: Color
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("ZEUS HUD").font(HUDFont.display(14, black: true)).tracking(4).foregroundColor(accent)
+            Text("DIGIFIT").font(HUDFont.display(14, black: true)).tracking(4).foregroundColor(accent)
             Text(Date().formatted(date: .complete, time: .omitted).uppercased()).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             HStack(spacing: 18) {
                 item("TAGESFORM", scores.readiness.map(String.init) ?? "--")

@@ -1,7 +1,7 @@
 import AppIntents
 import Foundation
 
-/// Siri und Kurzbefehle: „Hey Siri, Wasser in ZeusHUD“, „Tagesform in ZeusHUD“ …
+/// Siri und Kurzbefehle: „Hey Siri, Wasser in DigiFit“, „Tagesform in DigiFit“ …
 struct AddWaterIntent: AppIntent {
     static var title: LocalizedStringResource = "Wasser eintragen"
     static var description = IntentDescription("Trägt getrunkenes Wasser ein und speichert es in Apple Health.")

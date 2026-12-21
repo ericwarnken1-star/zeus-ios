@@ -54,7 +54,7 @@ final class HealthReader: ObservableObject {
             spo2 = try await ox.map { Day(day: $0.day, value: $0.avg * 100) }
             sleep = try await sl
             info = steps.isEmpty && heart.isEmpty && sleep.isEmpty
-                ? "Keine Daten gefunden. In Health unter Profil → Apps → ZEUS HUD das Lesen erlauben."
+                ? "Keine Daten gefunden. In Health unter Profil → Apps → DigiFit das Lesen erlauben."
                 : "Aus Apple Health: alle Quellen (iPhone, Uhr, andere Apps)."
         } catch {
             info = "Apple Health: \(error.localizedDescription)"

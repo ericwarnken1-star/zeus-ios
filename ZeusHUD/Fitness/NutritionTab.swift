@@ -338,7 +338,7 @@ struct DevicesView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack { Text("GERÄTE").font(HUDFont.display(18, black: true)); Spacer(); Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
-                    Text("Direkt verbindbar: Waagen und Pulsgurte/Uhren mit Bluetooth-Standard (z. B. viele Waagen, Polar, Wahoo, Garmin mit „Puls übertragen“). Alle anderen (Withings, Garmin, Oura, Whoop, Fitbit, Xiaomi …): in deren App Apple Health einschalten, dann liest ZEUS HUD die Werte automatisch.")
+                    Text("Direkt verbindbar: Waagen und Pulsgurte/Uhren mit Bluetooth-Standard (z. B. viele Waagen, Polar, Wahoo, Garmin mit „Puls übertragen“). Alle anderen (Withings, Garmin, Oura, Whoop, Fitbit, Xiaomi …): in deren App Apple Health einschalten, dann liest DigiFit die Werte automatisch.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                     Button(s.scanning ? "SUCHE LÄUFT…" : "GERÄTE SUCHEN") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
                     if !s.info.isEmpty { Text(s.info).font(HUDFont.body(14)).foregroundColor(Palette.amber) }

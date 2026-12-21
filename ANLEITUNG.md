@@ -1,4 +1,4 @@
-# Anleitung: ZEUS HUD aufs iPhone bringen (nur mit Windows-PC)
+# Anleitung: DigiFit aufs iPhone bringen (nur mit Windows-PC)
 
 Du brauchst: Windows-PC, iPhone + Kabel, eine Apple-ID, ca. 30 Minuten.
 Kosten: keine. Mit einer kostenlosen Apple-ID läuft die App **7 Tage**, dann einfach neu installieren (Schritt 5).
@@ -48,7 +48,7 @@ Kosten: keine. Mit einer kostenlosen Apple-ID läuft die App **7 Tage**, dann ei
 2. **VERBINDEN** → „Zeus 2.0“ antippen. Nach ca. 12 Sekunden kommen Puls und SpO₂.
 3. Für Schlaf und Verlauf: **MIT UHR KOPPELN** und auf der Uhr bestätigen. Achtung: Danach muss die FitCloudPro-App die Uhr eventuell neu koppeln. Wenn du FitCloudPro weiter nutzen willst, lass das weg.
 4. **VERLAUF HOLEN**. Beim ersten Mal fragt Apple Health nach Erlaubnis: **Alle aktivieren** → **Erlauben**.
-5. In der Health-App unter **Schlaf**, **Herz**, **Aktivität** und **Atmung** siehst du die Werte. Quelle: „ZEUS HUD“.
+5. In der Health-App unter **Schlaf**, **Herz**, **Aktivität** und **Atmung** siehst du die Werte. Quelle: „DigiFit“.
 
 Die App merkt sich die Uhr und verbindet sich beim nächsten Start (auch im Hintergrund) von selbst wieder.
 

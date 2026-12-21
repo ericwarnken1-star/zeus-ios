@@ -614,7 +614,7 @@ extension WatchManager: CBCentralManagerDelegate {
             else if wantScan { startScan() }
             else { reconnectSaved() }
         case .unauthorized:
-            status = .off; message = "Bluetooth-Zugriff erlauben: Einstellungen → ZEUS HUD → Bluetooth"
+            status = .off; message = "Bluetooth-Zugriff erlauben: Einstellungen → DigiFit → Bluetooth"
         default:
             status = .off
         }

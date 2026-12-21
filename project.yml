@@ -25,7 +25,7 @@ targets:
     info:
       path: ZeusHUD/Info.plist
       properties:
-        CFBundleDisplayName: ZEUS HUD
+        CFBundleDisplayName: DigiFit
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
@@ -42,12 +42,12 @@ targets:
           - Rajdhani-Bold.ttf
           - JetBrainsMono-Regular.ttf
           - JetBrainsMono-SemiBold.ttf
-        NSBluetoothAlwaysUsageDescription: ZEUS HUD verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
+        NSBluetoothAlwaysUsageDescription: DigiFit verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
         NSCameraUsageDescription: Für Barcodes von Lebensmitteln und Fotos von Fitnessgeräten.
         NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
-        NSHealthShareUsageDescription: ZEUS HUD zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik an.
-        NSHealthUpdateUsageDescription: ZEUS HUD speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr in Apple Health.
+        NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik an.
+        NSHealthUpdateUsageDescription: DigiFit speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr in Apple Health.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: de.zeushud.app

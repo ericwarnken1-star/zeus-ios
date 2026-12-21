@@ -76,7 +76,7 @@ final class Notifier: ObservableObject {
     }
     func cancel(_ id: String) { UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["zeus.plan.\(id)"]) }
 
-    func test() { post("ZEUS HUD", "Test: So sehen Mitteilungen der App aus. Sie erscheinen auch auf der Uhr.", id: "test") }
+    func test() { post("DigiFit", "Test: So sehen Mitteilungen der App aus. Sie erscheinen auch auf der Uhr.", id: "test") }
 }
 
 /// Mitteilungen auch zeigen, während die App offen ist.

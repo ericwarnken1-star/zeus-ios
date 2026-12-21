@@ -1,4 +1,4 @@
-# ZEUS HUD – iPhone-App für die Stahlgear Zeus 2.0
+# DigiFit – iPhone-Fitness-App (für die Stahlgear Zeus 2.0 und andere Geräte)
 
 Native iPhone-App (SwiftUI) im Cyberpunk/HUD-Look der Web-Vorlage. Sie verbindet sich per Bluetooth mit der Uhr
 und schreibt die Werte in **Apple Health**.

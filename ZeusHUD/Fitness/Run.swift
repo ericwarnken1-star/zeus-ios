@@ -193,7 +193,7 @@ struct RunView: View {
                 if !run.running && plan == nil { kindPicker }
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
-                if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › ZeusHUD › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                 Spacer(minLength: 0)
             }
             .padding(16)
