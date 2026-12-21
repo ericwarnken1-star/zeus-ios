@@ -8,7 +8,19 @@ struct HUDBackground: View {
         ZStack {
             Palette.bg
             switch d {
-            case .cyber, .glas:
+            case .glas:
+                // wie ein iPhone-Hintergrund: kräftiger Verlauf, weiche Lichtflecken
+                LinearGradient(colors: [Color(hex: 0x14215a), Color(hex: 0x3b2a8c), Color(hex: 0xa8407e), Color(hex: 0xf08a5d)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing)
+                GeometryReader { g in
+                    let w = g.size.width, h = g.size.height
+                    ZStack {
+                        Circle().fill(Color(hex: 0x4fb3ff).opacity(0.55)).frame(width: w * 0.9).position(x: w * 0.1, y: h * 0.18)
+                        Circle().fill(Color(hex: 0xff6fb5).opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.55)
+                        Circle().fill(Color(hex: 0xffc36b).opacity(0.4)).frame(width: w * 0.9).position(x: w * 0.3, y: h * 0.95)
+                    }.blur(radius: 70)
+                }
+            case .cyber:
                 GeometryReader { g in
                     let w = g.size.width, h = g.size.height
                     ZStack {

@@ -36,10 +36,10 @@ enum AppDesign: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String { [.cyber: "Cyber", .glas: "Glas", .warm: "Warm", .dunkel: "Schlicht dunkel", .hell: "Schlicht hell"][self]! }
     var info: String {
-        [.cyber: "Leuchtendes HUD mit Gitter und Ecken", .glas: "Weiche Glas-Kacheln über Farbflächen",
+        [.cyber: "Leuchtendes HUD mit Gitter und Ecken", .glas: "Wie beim iPhone: Milchglas, runde Symbole",
          .warm: "Warmer Abendhimmel, runde Kacheln", .dunkel: "Ruhig, dunkel, ohne Effekte", .hell: "Hell und klar wie eine System-App"][self]!
     }
-    static var current: AppDesign { AppDesign(rawValue: UserDefaults.standard.string(forKey: "zeus.design") ?? "") ?? .warm }
+    static var current: AppDesign { AppDesign(rawValue: UserDefaults.standard.string(forKey: "zeus.design") ?? "") ?? .glas }
     var light: Bool { self == .hell }
     var techy: Bool { self == .cyber }
 }

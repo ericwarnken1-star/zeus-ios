@@ -4,12 +4,12 @@ import SwiftUI
 struct ZeusApp: App {
     @StateObject private var watch = WatchManager()
     @AppStorage("zeus.heartStyle") private var styleRaw = HeartStyle.holo.rawValue
-    @AppStorage("zeus.design") private var designRaw = AppDesign.warm.rawValue
+    @AppStorage("zeus.design") private var designRaw = AppDesign.glas.rawValue
 
     var body: some Scene {
         WindowGroup {
             let style = HeartStyle(rawValue: styleRaw) ?? .holo
-            let design = AppDesign(rawValue: designRaw) ?? .warm
+            let design = AppDesign(rawValue: designRaw) ?? .glas
             let pal = Palette(style: style, design: design)
             RootTabs(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
                 .id(designRaw)   // bei Designwechsel alles neu zeichnen
@@ -46,6 +46,7 @@ struct RootTabs: View {
         current
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar() }
+            .overlay { if router.switcher { SwitcherView().transition(.opacity) } }
             .fullScreenCover(item: $router.cover) { d in
                 Group {
                     switch d {

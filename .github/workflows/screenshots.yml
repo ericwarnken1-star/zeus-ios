@@ -50,21 +50,16 @@ jobs:
             sleep ${3:-9}
             xcrun simctl io "$UDID" screenshot "shots/$1.png"
           }
-          shot 01-home-warm "-zeus.tab 0 -zeus.design warm" 14
-          shot 02-home-cyber "-zeus.tab 0 -zeus.design cyber" 12
-          shot 03-home-glas "-zeus.tab 0 -zeus.design glas" 12
-          shot 04-home-dunkel "-zeus.tab 0 -zeus.design dunkel" 12
-          shot 05-home-hell "-zeus.tab 0 -zeus.design hell" 12
-          shot 06-training "-zeus.tab 1 -zeus.design warm"
-          shot 07-essen "-zeus.tab 2 -zeus.design warm"
-          shot 08-coach "-zeus.tab 3 -zeus.design warm"
-          shot 09-mehr "-zeus.tab 4 -zeus.design warm"
-          shot 10-suche "-screen suche -zeus.design warm"
-          shot 11-aussehen "-screen design -zeus.design warm"
-          shot 12-fortschritt "-screen progress -zeus.design warm" 12
-          shot 13-level "-screen level -zeus.design warm"
-          shot 14-uhr "-screen hud -zeus.design warm" 12
-          shot 15-gps "-screen run -zeus.design hell"
+          shot 01-home-glas "-zeus.tab 0 -zeus.design glas" 14
+          shot 02-home-seite2 "-zeus.tab 0 -zeus.design glas -home.page 1" 12
+          shot 03-bearbeiten "-zeus.tab 0 -zeus.design glas -home.edit YES" 12
+          shot 04-umschalter "-zeus.tab 0 -zeus.design glas -switcher YES" 12
+          shot 05-home-warm "-zeus.tab 0 -zeus.design warm" 12
+          shot 06-home-hell "-zeus.tab 0 -zeus.design hell" 12
+          shot 07-home-cyber "-zeus.tab 0 -zeus.design cyber" 12
+          shot 08-mehr "-zeus.tab 4 -zeus.design glas"
+          shot 09-training "-zeus.tab 1 -zeus.design glas"
+          shot 10-aussehen "-screen design -zeus.design glas"
           ls -la shots
 
       - name: Als Release veröffentlichen

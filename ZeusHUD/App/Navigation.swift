@@ -166,15 +166,47 @@ final class Router: ObservableObject {
     @Published var morePath: [Dest] = []
     @Published var cover: Dest?
     @Published var toast = ""
+    @Published var switcher = UserDefaults.standard.bool(forKey: "screenshots") && UserDefaults.standard.bool(forKey: "switcher")
+    /// Zuletzt geöffnete Bereiche für den Umschalter ("t1"…"t4" = Reiter, sonst Dest)
+    @Published var recents: [String] = UserDefaults.standard.stringArray(forKey: "recents") ?? ["t1", "statistik", "gps", "t3"] {
+        didSet { UserDefaults.standard.set(recents, forKey: "recents") }
+    }
+
+    func note(_ key: String) {
+        guard key != "t0" else { return }
+        recents.removeAll { $0 == key }
+        recents.append(key)
+        if recents.count > 10 { recents.removeFirst(recents.count - 10) }
+    }
+
+    func select(tab t: Int) { tab = t; note("t\(t)") }
+
+    func openRecent(_ key: String) {
+        if key.hasPrefix("t"), let t = Int(key.dropFirst()) { select(tab: t) }
+        else if let d = Dest(rawValue: key) { homePath = []; morePath = []; open(d) }
+    }
+
+    static func recentInfo(_ key: String) -> (title: String, symbol: String, color: Color) {
+        switch key {
+        case "t1": return ("Training", "figure.run", Color(hex: 0xe06a3a))
+        case "t2": return ("Essen", "fork.knife", Color(hex: 0x6aa84f))
+        case "t3": return ("Coach", "sparkles", Color(hex: 0x4a7fe0))
+        case "t4": return ("Mehr", "square.grid.2x2.fill", Color(hex: 0x6b6f7a))
+        default:
+            let d = Dest(rawValue: key) ?? .alle
+            return (d.title, d.symbol, d.color)
+        }
+    }
 
     func open(_ d: Dest) {
+        if !d.isFolder && d != .wasser { note(d.rawValue) }
         switch d {
         case .gps, .training, .essen, .fotoEssen: cover = d
         case .wasser:
             NutritionStore.shared.addWater(250)
             flash("💧 250 ml eingetragen")
-        case .coach: tab = 3
-        case .ernaehrung: tab = 2
+        case .coach: select(tab: 3)
+        case .ernaehrung: select(tab: 2)
         default:
             if tab == 4 { morePath.append(d) } else { tab = 0; homePath.append(d) }
         }
@@ -350,7 +382,7 @@ struct SearchView: View {
 struct DesignView: View {
     @Binding var style: HeartStyle
     init(style: Binding<HeartStyle>) { _style = style }
-    @AppStorage("zeus.design") private var design = AppDesign.warm.rawValue
+    @AppStorage("zeus.design") private var design = AppDesign.glas.rawValue
     @ObservedObject private var xp = XP.shared
     var body: some View {
         ZStack {
@@ -410,8 +442,7 @@ struct BottomBar: View {
         HStack(alignment: .bottom, spacing: 0) {
             item(1, "figure.run", "Training")
             item(2, "fork.knife", "Essen")
-            Button { router.home() } label: {
-                ZStack {
+            ZStack {
                     Circle().fill(LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom))
                     Circle().fill(LinearGradient(colors: [Color.white.opacity(0.35), .clear], startPoint: .top, endPoint: .center))
                     Image(systemName: "heart.fill").font(.system(size: 26, weight: .bold)).foregroundColor(.white)
@@ -420,14 +451,30 @@ struct BottomBar: View {
                 .overlay(Circle().stroke(Color.white.opacity(router.tab == 0 ? 0.9 : 0.3), lineWidth: 2))
                 .shadow(color: pal.accent.opacity(0.6), radius: 12)
                 .offset(y: -14)
-            }
             .frame(maxWidth: .infinity)
+            .contentShape(Rectangle())
+            .onTapGesture(count: 2) { withAnimation(.spring(response: 0.35)) { router.switcher = true } }
+            .onTapGesture { router.home() }
             .accessibilityLabel("Home")
             item(3, "sparkles", "Coach")
             item(4, "square.grid.2x2.fill", "Mehr")
         }
         .padding(.horizontal, 6).padding(.top, 6)
-        .background(
+        .modifier(BarBackground())
+    }
+}
+
+/// Glas: schwebende Leiste wie bei iOS, sonst durchgehende Leiste
+struct BarBackground: ViewModifier {
+    func body(content: Content) -> some View {
+        if AppDesign.current == .glas {
+            content
+                .padding(.bottom, 4)
+                .background(GlassBackground(shape: Capsule()).shadow(color: .black.opacity(0.25), radius: 14, y: 6).padding(.top, 14))
+                .padding(.horizontal, 12)
+                .padding(.top, 18)
+        } else {
+            content.background(
             ZStack {
                 if AppDesign.current.light { Color.white } else {
                     Rectangle().fill(.regularMaterial)
@@ -438,13 +485,17 @@ struct BottomBar: View {
             .shadow(color: .black.opacity(0.25), radius: 10, y: -2)
             .ignoresSafeArea(edges: .bottom)
         )
-        .padding(.top, 18)   // Platz für den erhöhten Home-Knopf, damit nichts darunter verschwindet
+            .padding(.top, 18)   // Platz für den erhöhten Home-Knopf, damit nichts darunter verschwindet
+        }
     }
+}
+
+extension BottomBar {
 
     private func item(_ i: Int, _ sym: String, _ label: String) -> some View {
         Button {
             if router.tab == i && i == 4 { router.morePath = [] }
-            router.tab = i
+            router.select(tab: i)
         } label: {
             VStack(spacing: 3) {
                 Image(systemName: sym).font(.system(size: 20, weight: .semibold))
