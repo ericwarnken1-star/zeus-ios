@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3",
-  "notes": "Neu: Wohlbefinden mit Stimmung, Zyklus und Medikamenten-Erinnerung. Import aus Health Connect und GPX/TCX/CSV-Dateien (Strava, Garmin, Komoot, MyFitnessPal und mehr). Gesundheitsbericht mit Hinweisen. Statistik aus allen Quellen. Level, XP und virtuelle Strecken. Sprach-Coach beim Laufen und Sprachbefehle. Option „Mehr Kontrast“ und Handy-Widget „Tagesform“. Passwort vergessen. Melden und Blockieren überall. Startseite: Symbole direkt ziehen, auch auf andere Seiten. Laufendes GPS-Training wird nach Absturz gerettet. Viele kleine Fehler behoben.",
+  "versionCode": 9,
+  "versionName": "2.3.1",
+  "notes": "KI-Wochenplan jetzt auch in Free (3 KI-Anfragen am Tag). Feste Trainingspläne bleiben Pro. Passwort vergessen: Der Link in der E-Mail öffnet jetzt eine Seite, auf der du direkt ein neues Passwort setzt. Dazu alles aus 2.3: Wohlbefinden, Import, Bericht, Level, Sprach-Coach, Kontrast und Widgets.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
