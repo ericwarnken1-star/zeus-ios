@@ -146,8 +146,11 @@ final class Cloud: ObservableObject {
 
     // MARK: Sync
 
-    private static let iso: ISO8601DateFormatter = { let f = ISO8601DateFormatter(); f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]; return f }()
-    private func ts(_ d: Date) -> String { Self.iso.string(from: d) }
+    nonisolated private func ts(_ d: Date) -> String {
+        let f = ISO8601DateFormatter()
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return f.string(from: d)
+    }
 
     private func upsert(_ table: String, conflict: String, rows: [[String: Any]]) async throws {
         var i = 0
