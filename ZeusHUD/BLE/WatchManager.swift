@@ -95,7 +95,15 @@ final class WatchManager: NSObject, ObservableObject {
                                              CBCentralManagerOptionShowPowerAlertKey: true])
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
         Notifier.shared.requestPermission()
+        // Pulsgurte und andere Standard-Pulsmesser (Bluetooth 0x180D) speisen dieselbe Anzeige
+        SensorManager.shared.onHeartRate = { [weak self] v in DispatchQueue.main.async { self?.externalBPM(v) } }
     }
+
+    /// Puls von externem Sensor (Brustgurt usw.)
+    func externalBPM(_ v: Int) { setBPM(v) }
+
+    /// Live-Pulswerte von heute (für die Tagesbelastung), höchstens einer pro Minute
+    @Published private(set) var liveHR: [Sample] = []
 
     var isConnected: Bool { status == .connected }
     /// Verbunden, auch ohne Anmeldung (Live-Werte)
@@ -274,6 +282,7 @@ final class WatchManager: NSObject, ObservableObject {
             syncFinish(d)
         case (syn, FC.Key.todayR) where d.count >= 24:
             steps = Int(FC.u32(d, 0))
+            if (steps ?? 0) >= 10_000 { Badges.shared.record(.steps) }
             if Notifier.shared.stepGoal, (steps ?? 0) >= 10_000 {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
             }
@@ -345,6 +354,10 @@ final class WatchManager: NSObject, ObservableObject {
             n.post("Hoher Puls: \(v) BPM", "Dein Puls liegt über \(n.highHRLimit). Kurz durchatmen?", id: "hr", minGap: 15 * 60)
         }
         workout.add(bpm: v)
+        if !demo, Date().timeIntervalSince(liveHR.last?.t ?? .distantPast) >= 60 {
+            liveHR.removeAll { !Calendar.current.isDateInToday($0.t) }
+            liveHR.append(Sample(t: Date(), v: Double(v)))
+        }
         hrTrace.append(Double(v))
         if hrTrace.count > 120 { hrTrace.removeFirst(hrTrace.count - 120) }
     }
@@ -516,6 +529,7 @@ final class WatchManager: NSObject, ObservableObject {
         seg.forEach { m[$0.stage, default: 0] += $0.end.timeIntervalSince($0.start) / 60 }
         let total = Int((m[.deep] ?? 0) + (m[.light] ?? 0) + (m[.rem] ?? 0))
         guard total > 60 else { return }
+        if total >= 7 * 60 { Badges.shared.record(.sleep) }
         let f = { (x: Double?) in "\(Int(x ?? 0) / 60)h \(String(format: "%02d", Int(x ?? 0) % 60))m" }
         Notifier.shared.postOncePerDay("Schlaf: \(total / 60)h \(String(format: "%02d", total % 60))m",
                                        "Tief \(f(m[.deep])) · Leicht \(f(m[.light])) · REM \(f(m[.rem])) · Wach \(f(m[.awake]))",
@@ -680,6 +694,7 @@ extension WatchManager: CBPeripheralDelegate {
             func u24(_ i: Int) -> Int { i + 2 < b.count ? Int(b[i]) | Int(b[i + 1]) << 8 | Int(b[i + 2]) << 16 : 0 }
             if b[0] & 1 != 0 {
                 steps = u24(1)
+                if u24(1) >= 10_000 { Badges.shared.record(.steps) }
                 if Notifier.shared.stepGoal, u24(1) >= 10_000 {
                     Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(u24(1).formatted()) Schritte heute. Stark!", id: "steps")
                 }

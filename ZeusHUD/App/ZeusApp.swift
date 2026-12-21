@@ -8,11 +8,32 @@ struct ZeusApp: App {
     var body: some Scene {
         WindowGroup {
             let style = HeartStyle(rawValue: styleRaw) ?? .holo
-            ContentView(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
+            RootTabs(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
                 .environmentObject(watch)
                 .environment(\.palette, Palette(style: style))
                 .preferredColorScheme(.dark)
                 .tint(Color(hex: style.c))
         }
+    }
+}
+
+/// Vier Reiter: Uhr-HUD, Training, Ernährung, Fortschritt
+struct RootTabs: View {
+    @Binding var style: HeartStyle
+    @AppStorage("zeus.tab") private var tab = 0
+
+    var body: some View {
+        TabView(selection: $tab) {
+            ContentView(style: $style)
+                .tabItem { Label("Uhr", systemImage: "heart.circle") }.tag(0)
+            TrainingTab()
+                .tabItem { Label("Training", systemImage: "figure.run") }.tag(1)
+            NutritionTab()
+                .tabItem { Label("Ernährung", systemImage: "fork.knife") }.tag(2)
+            ProgressTab()
+                .tabItem { Label("Fortschritt", systemImage: "chart.line.uptrend.xyaxis") }.tag(3)
+        }
+        .toolbarBackground(.visible, for: .tabBar)
+        .toolbarBackground(Palette.bg.opacity(0.92), for: .tabBar)
     }
 }

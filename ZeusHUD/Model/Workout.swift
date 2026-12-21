@@ -41,6 +41,8 @@ final class WorkoutSession: ObservableObject {
     private var startSteps: Int?
     private var startMeters: Double?
     private(set) var kcal: Double = 0
+    /// Kalorien-Schätzung über MET, falls kein Puls kommt (Mini-Workouts)
+    var fallbackKcal: Double = 0
 
     var maxHR: Int { 220 - age }
     func zone(_ bpm: Int) -> Int {
@@ -54,7 +56,7 @@ final class WorkoutSession: ObservableObject {
 
     func begin(steps: Int?, meters: Double?) {
         start = Date(); lastTick = Date(); elapsed = 0; pausedTotal = 0
-        samples = []; zoneSeconds = [:]; kcal = 0; result = ""
+        samples = []; zoneSeconds = [:]; kcal = 0; fallbackKcal = 0; result = ""
         startSteps = steps; startMeters = meters
         running = true; paused = false
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tickClock() }
@@ -91,6 +93,7 @@ final class WorkoutSession: ObservableObject {
             return b - a
         }()
         let hrSamples = samples
+        if kcal < 1 { kcal = fallbackKcal }
         let energy = kcal, kind = self.kind
         result = "Speichere Training…"
         Task { @MainActor in

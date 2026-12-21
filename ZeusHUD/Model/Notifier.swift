@@ -15,6 +15,7 @@ final class Notifier: ObservableObject {
     @Published var healthDone: Bool { didSet { save() } }
     @Published var restingWarn: Bool { didSet { save() } }
     @Published var weeklyReport: Bool { didSet { save() } }
+    @Published var bedtime: Bool { didSet { save(); if !bedtime { cancel("bedtime") } } }
 
     private let d = UserDefaults.standard
     private var last: [String: Date] = [:]
@@ -31,6 +32,7 @@ final class Notifier: ObservableObject {
         healthDone = b("healthDone", false)
         restingWarn = b("restingWarn", true)
         weeklyReport = b("weeklyReport", true)
+        bedtime = b("bedtime", false)
     }
 
     private func save() {
@@ -38,6 +40,7 @@ final class Notifier: ObservableObject {
         d.set(lowBattery, forKey: "zeus.n.lowBattery"); d.set(sleepReport, forKey: "zeus.n.sleepReport")
         d.set(stepGoal, forKey: "zeus.n.stepGoal"); d.set(disconnect, forKey: "zeus.n.disconnect")
         d.set(healthDone, forKey: "zeus.n.healthDone"); d.set(restingWarn, forKey: "zeus.n.restingWarn"); d.set(weeklyReport, forKey: "zeus.n.weeklyReport")
+        d.set(bedtime, forKey: "zeus.n.bedtime")
     }
 
     func requestPermission() {
@@ -61,6 +64,17 @@ final class Notifier: ObservableObject {
         d.set(Date(), forKey: key)
         post(title, body, id: id)
     }
+
+    /// Geplante Mitteilung zu einer Uhrzeit (ersetzt eine frühere mit derselben id)
+    func schedule(_ title: String, _ body: String, at date: Date, id: String) {
+        guard date > Date() else { return }
+        let c = UNMutableNotificationContent()
+        c.title = title; c.body = body; c.sound = .default
+        let comps = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: date)
+        UNUserNotificationCenter.current().add(UNNotificationRequest(identifier: "zeus.plan.\(id)", content: c,
+                                                                     trigger: UNCalendarNotificationTrigger(dateMatching: comps, repeats: false)))
+    }
+    func cancel(_ id: String) { UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["zeus.plan.\(id)"]) }
 
     func test() { post("ZEUS HUD", "Test: So sehen Mitteilungen der App aus. Sie erscheinen auch auf der Uhr.", id: "test") }
 }

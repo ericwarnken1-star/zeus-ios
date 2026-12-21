@@ -22,7 +22,15 @@ final class HealthExporter {
          q.quantityType(forIdentifier: .bloodPressureDiastolic)!,
          q.quantityType(forIdentifier: .respiratoryRate)!,
          HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!,
-         HKObjectType.workoutType()]
+         HKObjectType.workoutType(),
+         q.quantityType(forIdentifier: .dietaryEnergyConsumed)!,
+         q.quantityType(forIdentifier: .dietaryProtein)!,
+         q.quantityType(forIdentifier: .dietaryCarbohydrates)!,
+         q.quantityType(forIdentifier: .dietaryFatTotal)!,
+         q.quantityType(forIdentifier: .dietaryWater)!,
+         q.quantityType(forIdentifier: .bodyMass)!,
+         q.quantityType(forIdentifier: .bodyFatPercentage)!,
+         HKCategoryType.categoryType(forIdentifier: .mindfulSession)!]
     }
 
     func requestAuthorization() async throws {
