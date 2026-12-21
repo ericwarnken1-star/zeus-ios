@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiFit herunterladen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#030a14;--ink:#e9fbff;--dim:#8fb2c6;--cyan:#29d9ff;--pink:#ff2e7a;--green:#3dffa2;--edge:rgba(255,255,255,.16);--edge2:rgba(156,240,255,.35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rajdhani,system-ui,sans-serif;overflow-x:clip}
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5}
+.orbs i:nth-child(1){width:60vw;height:60vw;left:-20vw;top:-20vw;background:#0e7bff}
+.orbs i:nth-child(2){width:50vw;height:50vw;right:-15vw;top:30vh;background:var(--pink);opacity:.35}
+.orbs i:nth-child(3){width:50vw;height:50vw;left:20vw;bottom:-25vw;background:#00e0c6;opacity:.3}
+main{max-width:980px;margin:0 auto;padding:40px 18px 60px}
+h1,h2{font-family:Orbitron,sans-serif;margin:0;line-height:1.1}
+h1{font-size:clamp(34px,7vw,56px);font-weight:900;letter-spacing:3px;text-shadow:0 0 18px rgba(41,217,255,.6)}
+h2{font-size:22px;margin-bottom:6px}
+.lead{color:var(--dim);font-size:19px;margin:8px 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.05));border:1px solid var(--edge);border-radius:24px;padding:24px;
+  backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:16px;font:700 18px Rajdhani,sans-serif;
+  color:var(--ink);text-decoration:none;border:1px solid var(--edge2);background:rgba(41,217,255,.2);margin:10px 0 4px}
+.btn:hover{background:rgba(41,217,255,.32)} .btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.btn.off{opacity:.55;pointer-events:none}
+.meta{color:var(--dim);font-size:15px;min-height:1.4em}
+ol{padding-left:22px;margin:14px 0 0} li{margin:6px 0}
+.dim{color:var(--dim)} a{color:var(--cyan)}
+.shot{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:8px}
+.shot img{flex:none;width:170px;height:340px;object-fit:cover;object-position:top;border-radius:18px;border:1px solid var(--edge);scroll-snap-align:start}
+footer{margin-top:30px;color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+<div class="orbs"><i></i><i></i><i></i></div>
+<main>
+  <h1>DIGIFIT</h1>
+  <p class="lead">Deine Fitness-App für die Smartwatch: Puls live, Training, Schlaf, Routen und ein KI-Coach.</p>
+
+  <div class="grid">
+    <section class="glass">
+      <h2>Android</h2>
+      <a class="btn off" id="apk" href="#">Android-App laden (APK)</a>
+      <div class="meta" id="apkMeta">Suche die neueste Version …</div>
+      <ol>
+        <li>Diese Seite auf dem Handy öffnen und auf <b>Android-App laden</b> tippen.</li>
+        <li>Die Datei öffnen, wenn der Download fertig ist (oben in der Leiste oder unter Downloads).</li>
+        <li>Fragt das Handy nach „Unbekannte Apps installieren“: für den Browser bzw. die Dateien-App erlauben.</li>
+        <li>Auf <b>Installieren</b> tippen. Bei einer Warnung von Play Protect „Trotzdem installieren“ wählen.</li>
+        <li>DigiFit öffnen, Bluetooth und Benachrichtigungen erlauben, Uhr verbinden.</li>
+      </ol>
+      <p class="dim">Neue Version? Einfach die neue Datei darüber installieren, deine Daten bleiben.</p>
+    </section>
+
+    <section class="glass">
+      <h2>iPhone</h2>
+      <p>Die iPhone-Version ist noch nicht im App Store. Bald gibt es sie über <b>TestFlight</b>. Bis dahin kannst du sie am Computer selbst installieren:</p>
+      <a class="btn off" id="ipa" href="#">iPhone-Datei laden (IPA)</a>
+      <div class="meta" id="ipaMeta"></div>
+      <ol>
+        <li>Am Computer <a href="https://sideloadly.io" rel="noopener">Sideloadly</a> installieren (Windows oder Mac) und die IPA-Datei laden.</li>
+        <li>iPhone per Kabel anschließen, die IPA in Sideloadly ziehen und mit deiner Apple-ID auf <b>Start</b> klicken.</li>
+        <li>Auf dem iPhone: Einstellungen → Allgemein → VPN und Geräteverwaltung → deiner Apple-ID vertrauen.</li>
+        <li>Ab iOS 16 zusätzlich: Einstellungen → Datenschutz und Sicherheit → Entwicklermodus einschalten.</li>
+      </ol>
+      <p class="dim">Mit einer kostenlosen Apple-ID läuft die App 7 Tage, danach in Sideloadly einfach neu installieren.</p>
+    </section>
+  </div>
+
+  <div class="shot" aria-label="Bildschirmfotos">
+    <img src="screens/0-uebersicht.jpg" alt="Übersicht" loading="lazy">
+    <img src="screens/1-live-puls.jpg" alt="Live-Puls" loading="lazy">
+    <img src="screens/2-training.jpg" alt="Training" loading="lazy">
+    <img src="screens/3-verlauf-statistik.jpg" alt="Statistik" loading="lazy">
+    <img src="screens/5-herzstil-echt.jpg" alt="Herzstil" loading="lazy">
+  </div>
+
+  <footer>Lieber erst reinschauen? <a href="app/index.html#demo">Web-Version im Demo-Modus öffnen</a>.</footer>
+</main>
+<script>
+{
+// Neueste Version aus den GitHub-Releases holen (erste Quelle mit passender Datei gewinnt)
+const REPOS = ['ericwarnken1-star/zeus-android', 'ericwarnken1-star/zeus-ios'];
+const $ = id => document.getElementById(id);
+const mb = n => (n / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 }) + ' MB';
+const day = t => new Date(t).toLocaleDateString('de-DE');
+async function latest(repo) {
+  try { const r = await fetch(`https://api.github.com/repos/${repo}/releases/latest`); return r.ok ? await r.json() : null; } catch { return null; }
+}
+function show(id, rel, asset) {
+  const a = $(id); a.href = asset.browser_download_url; a.classList.remove('off');
+  $(id + 'Meta').textContent = `Version ${rel.tag_name || rel.name || ''} · ${mb(asset.size)} · vom ${day(asset.updated_at || rel.published_at)}`;
+}
+(async () => {
+  const rels = (await Promise.all(REPOS.map(latest))).filter(Boolean);
+  const find = ext => { for (const r of rels) { const a = (r.assets || []).find(x => x.name.toLowerCase().endsWith(ext)); if (a) return [r, a]; } return null; };
+  const apk = find('.apk'), ipa = find('.ipa');
+  if (apk) show('apk', ...apk); else $('apkMeta').textContent = 'Die Android-Version wird gerade veröffentlicht. Schau gleich nochmal vorbei.';
+  if (ipa) show('ipa', ...ipa); else $('ipaMeta').textContent = 'Die iPhone-Datei folgt.';
+})();
+}
+</script>
+</body>
+</html>
