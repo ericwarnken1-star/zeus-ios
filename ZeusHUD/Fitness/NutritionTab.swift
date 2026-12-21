@@ -12,9 +12,7 @@ struct NutritionTab: View {
     @State private var showDevices = false
 
     var body: some View {
-        let t = n.totals(on: day)
-        let water = n.waterMl(on: day)
-        return ZStack {
+        ZStack {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
@@ -25,79 +23,12 @@ struct NutritionTab: View {
                         Button("▶") { day = Calendar.current.date(byAdding: .day, value: 1, to: day)! }.buttonStyle(HUDButtonStyle()).frame(width: 56)
                             .disabled(Calendar.current.isDateInToday(day))
                     }
-                    Panel {
-                        VStack(spacing: 10) {
-                            HStack(alignment: .firstTextBaseline) {
-                                Text("\(Int(t.kcal))").font(HUDFont.display(40, black: true)).foregroundColor(.white)
-                                Text("/ \(Int(n.goals.kcal)) KCAL").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
-                                Spacer()
-                                Text("\(Int(max(0, n.goals.kcal - t.kcal))) ÜBRIG").font(HUDFont.mono(12)).foregroundColor(t.kcal > n.goals.kcal ? Palette.red : Palette.green)
-                            }
-                            bar(t.kcal / n.goals.kcal, pal.accent)
-                            HStack(spacing: 12) {
-                                macro("PROTEIN", t.protein, n.proteinGoal, Color(hex: 0xff2bd6))
-                                macro("KOHLENH.", t.carbs, n.goals.kcal * 0.45 / 4, Palette.amber)
-                                macro("FETT", t.fat, n.goals.kcal * 0.3 / 9, Color(hex: 0x5b3cff))
-                            }
-                        }
-                    }
-                    ForEach(FoodEntry.Meal.allCases) { m in
-                        let items = n.foods(on: day).filter { $0.meal == m }
-                        Panel {
-                            VStack(alignment: .leading, spacing: 6) {
-                                HStack {
-                                    Label2(text: m.label)
-                                    Spacer()
-                                    Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(.white)
-                                    Button("+") { adding = m }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 46)
-                                }
-                                ForEach(items) { f in
-                                    HStack {
-                                        Text(f.name).font(HUDFont.body(15)).lineLimit(1)
-                                        Spacer()
-                                        Text("\(Int(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                                        Button("✕") { n.remove(f) }.foregroundColor(Palette.red)
-                                    }
-                                }
-                            }
-                        }
-                    }
+                    summary
+                    meals
                     SectionTitle(text: "WASSER")
-                    Panel {
-                        VStack(spacing: 8) {
-                            HStack {
-                                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ML").font(HUDFont.display(20)).foregroundColor(.white)
-                                Spacer()
-                                Text("💧").font(.system(size: 24))
-                            }
-                            bar(water / n.goals.waterMl, Color(hex: 0x29d9ff))
-                            HStack(spacing: 8) {
-                                ForEach([150, 250, 330, 500], id: \.self) { ml in Button("+\(ml)") { n.addWater(Double(ml)) }.buttonStyle(HUDButtonStyle()) }
-                            }
-                        }
-                    }
+                    waterPanel
                     SectionTitle(text: "GEWICHT & WAAGE")
-                    Panel {
-                        VStack(alignment: .leading, spacing: 8) {
-                            HStack {
-                                Text(n.latestKg.map { String(format: "%.1f KG", $0) } ?? "-- KG").font(HUDFont.display(24)).foregroundColor(.white)
-                                if let f = n.weights.last?.fatPercent { Text(String(format: "%.1f %% FETT", f)).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
-                                Spacer()
-                                if let target = n.goals.targetKg, let kg = n.latestKg {
-                                    Text(String(format: "ZIEL %.1f (%+.1f)", target, kg - target)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
-                                }
-                            }
-                            WeightChart(entries: n.weights)
-                            HStack {
-                                TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(.roundedBorder)
-                                Button("EINTRAGEN") {
-                                    if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), v > 20 { n.addWeight(v); weightText = "" }
-                                }.buttonStyle(HUDButtonStyle()).frame(width: 130)
-                            }
-                            Button("BLUETOOTH-WAAGE / PULSGURT VERBINDEN") { showDevices = true }.buttonStyle(HUDButtonStyle())
-                            if !sensors.info.isEmpty { Text(sensors.info).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
-                        }
-                    }
+                    weightPanel
                     Button("ZIELE EINSTELLEN") { showGoals = true }.buttonStyle(HUDButtonStyle())
                     if !n.message.isEmpty { Text(n.message).font(HUDFont.body(13)).foregroundColor(Palette.amber) }
                     Text("Alles geht automatisch in Apple Health (Ernährung, Wasser, Gewicht). Lebensmittel-Daten: Open Food Facts (frei, ohne Konto).")
@@ -109,6 +40,93 @@ struct NutritionTab: View {
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
         .sheet(isPresented: $showGoals) { GoalsView().environment(\.palette, pal) }
         .sheet(isPresented: $showDevices) { DevicesView().environment(\.palette, pal) }
+    }
+
+    private var summary: some View {
+        let t = n.totals(on: day)
+        return Panel {
+        VStack(spacing: 10) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("\(Int(t.kcal))").font(HUDFont.display(40, black: true)).foregroundColor(.white)
+                Text("/ \(Int(n.goals.kcal)) KCAL").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                Spacer()
+                Text("\(Int(max(0, n.goals.kcal - t.kcal))) ÜBRIG").font(HUDFont.mono(12)).foregroundColor(t.kcal > n.goals.kcal ? Palette.red : Palette.green)
+            }
+            bar(t.kcal / n.goals.kcal, pal.accent)
+            HStack(spacing: 12) {
+                macro("PROTEIN", t.protein, n.proteinGoal, Color(hex: 0xff2bd6))
+                macro("KOHLENH.", t.carbs, n.goals.kcal * 0.45 / 4, Palette.amber)
+                macro("FETT", t.fat, n.goals.kcal * 0.3 / 9, Color(hex: 0x5b3cff))
+            }
+        }
+    }
+    }
+
+    private var meals: some View {
+        VStack(spacing: 14) {
+            ForEach(FoodEntry.Meal.allCases) { m in
+                let items = n.foods(on: day).filter { $0.meal == m }
+                Panel {
+                    VStack(alignment: .leading, spacing: 6) {
+                        HStack {
+                            Label2(text: m.label)
+                            Spacer()
+                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(.white)
+                            Button("+") { adding = m }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 46)
+                        }
+                        ForEach(items) { f in
+                            HStack {
+                                Text(f.name).font(HUDFont.body(15)).lineLimit(1)
+                                Spacer()
+                                Text("\(Int(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                                Button("✕") { n.remove(f) }.foregroundColor(Palette.red)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private var waterPanel: some View {
+        let water = n.waterMl(on: day)
+        return Panel {
+        VStack(spacing: 8) {
+            HStack {
+                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ML").font(HUDFont.display(20)).foregroundColor(.white)
+                Spacer()
+                Text("💧").font(.system(size: 24))
+            }
+            bar(water / n.goals.waterMl, Color(hex: 0x29d9ff))
+            HStack(spacing: 8) {
+                ForEach([150, 250, 330, 500], id: \.self) { ml in Button("+\(ml)") { n.addWater(Double(ml)) }.buttonStyle(HUDButtonStyle()) }
+            }
+        }
+    }
+    }
+
+    private var weightPanel: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    Text(n.latestKg.map { String(format: "%.1f KG", $0) } ?? "-- KG").font(HUDFont.display(24)).foregroundColor(.white)
+                    if let f = n.weights.last?.fatPercent { Text(String(format: "%.1f %% FETT", f)).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                    Spacer()
+                    if let target = n.goals.targetKg, let kg = n.latestKg {
+                        Text(String(format: "ZIEL %.1f (%+.1f)", target, kg - target)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                    }
+                }
+                WeightChart(entries: n.weights)
+                HStack {
+                    TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(.roundedBorder)
+                    Button("EINTRAGEN") {
+                        if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), v > 20 { n.addWeight(v); weightText = "" }
+                    }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                }
+                Button("BLUETOOTH-WAAGE / PULSGURT VERBINDEN") { showDevices = true }.buttonStyle(HUDButtonStyle())
+                if !sensors.info.isEmpty { Text(sensors.info).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
+            }
+        }
     }
 
     private func bar(_ f: Double, _ c: Color) -> some View {
@@ -152,7 +170,11 @@ struct AddFoodView: View {
     @State private var busy = false
     @State private var note = ""
     // manuell
-    @State private var mName = "", mKcal = "", mP = "", mC = "", mF = ""
+    @State private var mName = ""
+    @State private var mKcal = ""
+    @State private var mP = ""
+    @State private var mC = ""
+    @State private var mF = ""
 
     var body: some View {
         ZStack {
