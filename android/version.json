@@ -1,6 +1,6 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
- "notes": "Mit Wusel verbinden geht jetzt mit einem Tipp (öffnet Wusel direkt).",
- "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
+  "versionCode": 5,
+  "versionName": "2.0",
+  "notes": "Neues Design: Startseite wie beim iPhone mit Widgets, Ordnern und mehreren Seiten, 5 Designs zur Auswahl, Suche, Umschalter (Doppeltipp aufs Herz), Coach-Seite, Free/Pro, Einwilligungen, Rechtliches und Konto löschen, neues Widget „Heute“, größere Schrift als Option, automatische Datensicherung.",
+  "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
