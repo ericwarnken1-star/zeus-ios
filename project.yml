@@ -1,0 +1,57 @@
+name: ZeusHUD
+options:
+  bundleIdPrefix: de.zeushud
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  ZeusHUD:
+    type: application
+    platform: iOS
+    sources:
+      - path: ZeusHUD
+    entitlements:
+      path: ZeusHUD/ZeusHUD.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    info:
+      path: ZeusHUD/Info.plist
+      properties:
+        CFBundleDisplayName: ZEUS HUD
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiredDeviceCapabilities: [healthkit, bluetooth-le]
+        UIBackgroundModes: [bluetooth-central]
+        UIAppFonts:
+          - Orbitron-Black.ttf
+          - Orbitron-Bold.ttf
+          - Rajdhani-SemiBold.ttf
+          - Rajdhani-Bold.ttf
+          - JetBrainsMono-Regular.ttf
+          - JetBrainsMono-SemiBold.ttf
+        NSBluetoothAlwaysUsageDescription: ZEUS HUD verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
+        NSHealthShareUsageDescription: ZEUS HUD prüft, welche Werte schon in Apple Health liegen.
+        NSHealthUpdateUsageDescription: ZEUS HUD speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr in Apple Health.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.zeushud.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"
+        ENABLE_BITCODE: "NO"

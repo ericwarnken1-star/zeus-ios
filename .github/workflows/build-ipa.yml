@@ -1,0 +1,59 @@
+name: iPhone-App bauen (.ipa)
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - name: Code holen
+        uses: actions/checkout@v4
+
+      - name: Werkzeuge installieren (XcodeGen, ldid)
+        run: brew install xcodegen ldid
+
+      - name: Xcode-Version anzeigen
+        run: xcodebuild -version
+
+      - name: Xcode-Projekt erzeugen
+        run: xcodegen generate
+
+      - name: App bauen (ohne Signatur)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project ZeusHUD.xcodeproj \
+            -scheme ZeusHUD \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tee build.log | grep -E "error:|warning: .*ZeusHUD|BUILD" || true
+          test -d build/Build/Products/Release-iphoneos/ZeusHUD.app
+
+      - name: Fehlerprotokoll hochladen (nur wenn der Build scheitert)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+
+      - name: HealthKit-Berechtigung eintragen und .ipa packen
+        run: |
+          APP=build/Build/Products/Release-iphoneos/ZeusHUD.app
+          # Entitlements in die App schreiben, damit Sideloadly HealthKit mit signiert
+          ldid -SZeusHUD/ZeusHUD.entitlements "$APP/ZeusHUD"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry ZeusHUD.ipa Payload
+          ls -lh ZeusHUD.ipa
+
+      - name: .ipa zum Herunterladen bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZeusHUD-ipa
+          path: ZeusHUD.ipa

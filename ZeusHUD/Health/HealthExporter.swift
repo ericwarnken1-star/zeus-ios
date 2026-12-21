@@ -1,0 +1,111 @@
+import Foundation
+import HealthKit
+
+/// Schreibt die Daten der Uhr in Apple Health.
+/// Jede Probe bekommt eine feste Sync-ID (Typ + Zeitpunkt). Dadurch ersetzt Health eine
+/// erneut gesendete Probe, statt sie doppelt zu zählen. Man kann also gefahrlos öfter exportieren.
+final class HealthExporter {
+    static let shared = HealthExporter()
+    let store = HKHealthStore()
+
+    var isAvailable: Bool { HKHealthStore.isHealthDataAvailable() }
+
+    private let q = HKQuantityType.self
+    private var writeTypes: Set<HKSampleType> {
+        [q.quantityType(forIdentifier: .heartRate)!,
+         q.quantityType(forIdentifier: .restingHeartRate)!,
+         q.quantityType(forIdentifier: .stepCount)!,
+         q.quantityType(forIdentifier: .distanceWalkingRunning)!,
+         q.quantityType(forIdentifier: .activeEnergyBurned)!,
+         q.quantityType(forIdentifier: .oxygenSaturation)!,
+         q.quantityType(forIdentifier: .bloodPressureSystolic)!,
+         q.quantityType(forIdentifier: .bloodPressureDiastolic)!,
+         q.quantityType(forIdentifier: .respiratoryRate)!,
+         HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!]
+    }
+
+    func requestAuthorization() async throws {
+        guard isAvailable else { throw NSError(domain: "Zeus", code: 1, userInfo: [NSLocalizedDescriptionKey: "Apple Health ist auf diesem Gerät nicht verfügbar"]) }
+        try await store.requestAuthorization(toShare: writeTypes, read: [])
+    }
+
+    private var lastExportKey = "zeus.health.lastExport"
+    var lastExport: Date? {
+        get { UserDefaults.standard.object(forKey: lastExportKey) as? Date }
+        set { UserDefaults.standard.set(newValue, forKey: lastExportKey) }
+    }
+
+    private let device = HKDevice(name: "Zeus 2.0", manufacturer: "Stahlgear", model: "Zeus 2.0",
+                                  hardwareVersion: nil, firmwareVersion: nil, softwareVersion: nil,
+                                  localIdentifier: nil, udiDeviceIdentifier: nil)
+
+    private func meta(_ kind: String, _ date: Date) -> [String: Any] {
+        [HKMetadataKeySyncIdentifier: "zeus.\(kind).\(Int(date.timeIntervalSince1970))",
+         HKMetadataKeySyncVersion: 1]
+    }
+
+    private func quantity(_ id: HKQuantityTypeIdentifier, _ unit: HKUnit, _ value: Double,
+                          _ start: Date, _ end: Date? = nil, kind: String) -> HKQuantitySample {
+        HKQuantitySample(type: q.quantityType(forIdentifier: id)!, quantity: HKQuantity(unit: unit, doubleValue: value),
+                         start: start, end: end ?? start, device: device, metadata: meta(kind, start))
+    }
+
+    /// Exportiert alles, was seit dem letzten Export (minus 1 Tag Überlappung) dazugekommen ist.
+    /// - Returns: kurze Zusammenfassung für die Anzeige
+    @discardableResult
+    func export(history h: HistoryData, live: LiveLog, full: Bool = false) async throws -> String {
+        try await requestAuthorization()
+        let since: Date = full ? Date.distantPast : (lastExport ?? Date.distantPast).addingTimeInterval(-86_400)
+        let bpm = HKUnit.count().unitDivided(by: .minute())
+        var samples: [HKSample] = []
+        var counts: [String: Int] = [:]
+        func add(_ s: HKSample, _ name: String) { samples.append(s); counts[name, default: 0] += 1 }
+
+        for p in h.hr where p.t > since { add(quantity(.heartRate, bpm, p.v, p.t, kind: "hr"), "Puls") }
+        for p in live.restingHR where p.t > since { add(quantity(.restingHeartRate, bpm, p.v, p.t, kind: "rhr"), "Ruhepuls") }
+        for p in h.spo2 where p.t > since && p.v > 50 && p.v <= 100 {
+            add(quantity(.oxygenSaturation, .percent(), p.v / 100, p.t, kind: "spo2"), "SpO₂")
+        }
+        for p in live.resp where p.t > since { add(quantity(.respiratoryRate, bpm, p.v, p.t, kind: "resp"), "Atmung") }
+
+        for s in h.steps where s.t > since {
+            let end = s.t.addingTimeInterval(s.seconds)
+            add(quantity(.stepCount, .count(), Double(s.steps), s.t, end, kind: "steps"), "Schritte")
+            if s.meters > 0 { add(quantity(.distanceWalkingRunning, .meter(), s.meters, s.t, end, kind: "dist"), "Distanz") }
+            if s.kcal > 0 { add(quantity(.activeEnergyBurned, .kilocalorie(), s.kcal, s.t, end, kind: "kcal"), "Kalorien") }
+        }
+
+        for b in live.bp where b.t > since {
+            let mmHg = HKUnit.millimeterOfMercury()
+            let sys = quantity(.bloodPressureSystolic, mmHg, Double(b.sys), b.t, kind: "bpsys")
+            let dia = quantity(.bloodPressureDiastolic, mmHg, Double(b.dia), b.t, kind: "bpdia")
+            let corr = HKCorrelation(type: HKCorrelationType.correlationType(forIdentifier: .bloodPressure)!,
+                                     start: b.t, end: b.t, objects: [sys, dia], device: device, metadata: meta("bp", b.t))
+            add(corr, "Blutdruck")
+        }
+
+        let sleepType = HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!
+        for s in h.sleep where s.end > since {
+            let value: HKCategoryValueSleepAnalysis
+            switch s.stage {
+            case .deep: value = .asleepDeep
+            case .light: value = .asleepCore
+            case .rem: value = .asleepREM
+            case .awake: value = .awake
+            }
+            add(HKCategorySample(type: sleepType, value: value.rawValue, start: s.start, end: s.end,
+                                 device: device, metadata: meta("sleep", s.start)), "Schlafphasen")
+        }
+
+        // in Paketen speichern, damit große Erst-Exporte nicht scheitern
+        var i = 0
+        while i < samples.count {
+            let chunk = Array(samples[i..<min(i + 2000, samples.count)])
+            try await store.save(chunk)
+            i += chunk.count
+        }
+        lastExport = Date()
+        if counts.isEmpty { return "nichts Neues" }
+        return counts.sorted { $0.key < $1.key }.map { "\($0.value) \($0.key)" }.joined(separator: ", ")
+    }
+}

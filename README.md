@@ -1,0 +1,41 @@
+# ZEUS HUD – iPhone-App für die Stahlgear Zeus 2.0
+
+Native iPhone-App (SwiftUI) im Cyberpunk/HUD-Look der Web-Vorlage. Sie verbindet sich per Bluetooth mit der Uhr
+und schreibt die Werte in **Apple Health**.
+
+## Was die App kann
+
+| Bereich | Funktion | Geht nach Apple Health |
+|---|---|---|
+| Live | Puls (3D-Herz schlägt im Takt), SpO₂, Atmung, Blutdruck*, Stress | Atemfrequenz, Blutdruck (max. alle 5 min ein Wert) |
+| Tag | Schritte, Distanz, Kalorien, Akku, Ruhepuls | Ruhepuls |
+| Verlauf | Schritte, Puls, SpO₂, Stress, **Schlafphasen** der letzten Tage | Schritte, Distanz, Kalorien, Puls, SpO₂, Schlaf (Tief / Kern / REM / Wach) |
+| Wecker | bis zu 8 Wecker lesen, ändern, an die Uhr senden | – |
+| Erinnerungen | Bewegung, Trinken, automatische Pulsmessung | – |
+| Uhr | Uhr finden, Zeit stellen, Anheben-Aktivierung, Nicht stören, „Handy finden“ von der Uhr aus | – |
+| Mitteilungen | hoher Puls, Akku schwach, Schlafbericht, Schrittziel, Uhr getrennt, Health aktualisiert (erscheinen über iOS auch auf der Uhr) | – |
+| Sonst | 8 Herz-Stile, CSV-Export, System-Log zum Teilen, Demo-Modus | – |
+
+\* Blutdruck und Stress nur, wenn die Uhr sie im Live-Strom mitschickt.
+
+**Kopplung:** Live-Puls, SpO₂, Atmung und Akku laufen *ohne* Kopplung. Für Verlauf, Schlaf, Wecker und Einstellungen
+zeigt die App den Knopf **MIT UHR KOPPELN**. Erst dann fragt die Uhr nach einer Bestätigung. Danach kann es sein, dass
+die FitCloudPro-App die Uhr neu koppeln muss.
+
+**Doppelte Werte:** Jede Probe hat in Health eine feste ID. Wiederholtes Exportieren ersetzt Werte, statt sie doppelt zu zählen.
+
+## Aufbau
+
+```
+project.yml                     Projektbeschreibung für XcodeGen (daraus entsteht das Xcode-Projekt)
+.github/workflows/build-ipa.yml baut die .ipa auf einem Mac in der GitHub-Cloud
+ZeusHUD/BLE/                    Bluetooth + FitCloudPro-Protokoll (Gadgetbridge-kompatibel)
+ZeusHUD/Health/                 Apple-Health-Export
+ZeusHUD/Model/                  Datenmodelle, Speicherung
+ZeusHUD/UI/                     Oberfläche, 3D-Herz (SceneKit), HUD-Ringe
+ZeusHUD/Resources/              App-Icon, Schriften (Orbitron, Rajdhani, JetBrains Mono, alle OFL)
+```
+
+## Bauen ohne Mac (GitHub Actions)
+
+Siehe `ANLEITUNG.md`.
