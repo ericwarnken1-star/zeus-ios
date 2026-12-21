@@ -15,6 +15,7 @@ struct ProgressTab: View {
     @State private var vo2: (value: Double, measured: Bool)?
     @State private var shareImage: UIImage?
     @State private var showShare = false
+    @State private var showAccount = false
 
     var body: some View {
         ZStack {
@@ -22,6 +23,8 @@ struct ProgressTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     TabHeader(title: "FORTSCHRITT", subtitle: "TAGESFORM · BELASTUNG · SCHLAF · SERIEN")
+                    Button(Cloud.shared.loggedIn ? "KONTO · FREUNDE · RANGLISTE" : "KONTO ERSTELLEN · FREUNDE · RANGLISTE") { showAccount = true }
+                        .buttonStyle(HUDButtonStyle(active: true))
                     if scores.sick { sickCard }
                     readinessCard
                     HStack(spacing: 10) {
@@ -53,6 +56,7 @@ struct ProgressTab: View {
         .onReceive(w.$liveHR) { _ in recompute() }
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showShare) { if let img = shareImage { ShareSheet(items: [img]) } }
     }
 

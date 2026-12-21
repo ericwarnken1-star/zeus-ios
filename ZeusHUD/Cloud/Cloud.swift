@@ -1,0 +1,285 @@
+import Foundation
+import Security
+
+/// Verbindung zum DigiFit-Server (Supabase): Konto, Sync, Freunde, Rangliste, KI-Coach.
+/// Nur der öffentliche Schlüssel steht in der App. Alle Daten sind per Row Level Security geschützt.
+@MainActor
+final class Cloud: ObservableObject {
+    static let shared = Cloud()
+    static let url = URL(string: "https://lysvcbekyxsykoyhclse.supabase.co")!
+    static let anonKey = "sb_publishable_-tNJBQok5I9hst-mBbW3EQ_SLPAlgwG"
+
+    struct Session: Codable { var access: String; var refresh: String; var expires: Date; var userID: String; var email: String }
+    struct Profile: Codable, Hashable { var id: String; var username: String?; var display_name: String? }
+    struct Friend: Identifiable, Hashable { var id: String; var name: String; var pending: Bool; var incoming: Bool }
+    struct Rank: Codable, Identifiable, Hashable {
+        var user_id: String; var username: String?; var display_name: String?; var total: Double; var rank: Int
+        var id: String { user_id }
+        var name: String { display_name ?? username ?? "?" }
+    }
+
+    @Published private(set) var session: Session? = Keychain.load()
+    @Published var profile: Profile?
+    @Published var friends: [Friend] = []
+    @Published var status = ""
+    @Published var busy = false
+    @Published var lastSync: Date? = UserDefaults.standard.object(forKey: "cloud.lastSync") as? Date
+
+    var loggedIn: Bool { session != nil }
+
+    // MARK: HTTP
+
+    struct CloudError: LocalizedError { let message: String; var errorDescription: String? { message } }
+
+    private func request(_ path: String, method: String = "GET", body: Data? = nil, auth: Bool = true,
+                         headers: [String: String] = [:]) async throws -> Data {
+        if auth { try await refreshIfNeeded() }
+        var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
+        r.httpMethod = method
+        r.timeoutInterval = 60
+        r.setValue(Self.anonKey, forHTTPHeaderField: "apikey")
+        r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        if auth, let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }
+        headers.forEach { r.setValue($0.value, forHTTPHeaderField: $0.key) }
+        r.httpBody = body
+        let (data, resp) = try await URLSession.shared.data(for: r)
+        let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        guard (200..<300).contains(code) else {
+            let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+            let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
+                ?? (obj?["message"] as? String) ?? "Serverfehler \(code)"
+            if code == 401 && auth && path.hasPrefix("/rest") { session = nil; Keychain.save(nil) }
+            throw CloudError(message: Self.german(msg))
+        }
+        return data
+    }
+
+    private static func german(_ m: String) -> String {
+        let l = m.lowercased()
+        if l.contains("invalid login") { return "E-Mail oder Passwort falsch." }
+        if l.contains("email not confirmed") { return "Bitte erst den Link in der Bestätigungs-E-Mail antippen." }
+        if l.contains("already registered") { return "Diese E-Mail ist schon registriert. Bitte anmelden." }
+        if l.contains("password should be") { return "Das Passwort muss mindestens 6 Zeichen haben." }
+        if l.contains("duplicate key") && l.contains("username") { return "Dieser Benutzername ist schon vergeben." }
+        if l.contains("rate limit") { return "Zu viele Versuche. Bitte kurz warten." }
+        return m
+    }
+
+    private func json(_ obj: Any) -> Data { (try? JSONSerialization.data(withJSONObject: obj)) ?? Data() }
+
+    // MARK: Konto
+
+    private func takeSession(_ data: Data) throws {
+        guard let o = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any],
+              let access = o["access_token"] as? String, let refresh = o["refresh_token"] as? String,
+              let user = o["user"] as? [String: Any], let id = user["id"] as? String else {
+            throw CloudError(message: "Unerwartete Antwort vom Server")
+        }
+        let exp = (o["expires_in"] as? Double) ?? 3600
+        session = Session(access: access, refresh: refresh, expires: Date().addingTimeInterval(exp - 60), userID: id, email: user["email"] as? String ?? "")
+        Keychain.save(session)
+    }
+
+    func signUp(email: String, password: String) async {
+        await run {
+            let d = try await self.request("/auth/v1/signup", method: "POST", body: self.json(["email": email, "password": password]), auth: false)
+            if (try? self.takeSession(d)) != nil {
+                self.status = "Konto erstellt und angemeldet."
+                await self.loadProfile()
+            } else {
+                self.status = "Fast geschafft: Wir haben dir eine E-Mail geschickt. Tipp auf den Link darin und melde dich dann hier an."
+            }
+        }
+    }
+
+    func signIn(email: String, password: String) async {
+        await run {
+            let d = try await self.request("/auth/v1/token?grant_type=password", method: "POST", body: self.json(["email": email, "password": password]), auth: false)
+            try self.takeSession(d)
+            self.status = "Angemeldet."
+            await self.loadProfile()
+        }
+    }
+
+    func signOut() {
+        if let s = session {
+            var r = URLRequest(url: URL(string: "/auth/v1/logout", relativeTo: Self.url)!)
+            r.httpMethod = "POST"; r.setValue(Self.anonKey, forHTTPHeaderField: "apikey"); r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization")
+            URLSession.shared.dataTask(with: r).resume()
+        }
+        session = nil; profile = nil; friends = []
+        Keychain.save(nil)
+        status = "Abgemeldet."
+    }
+
+    private func refreshIfNeeded() async throws {
+        guard let s = session, s.expires < Date() else { return }
+        let d = try await request("/auth/v1/token?grant_type=refresh_token", method: "POST", body: json(["refresh_token": s.refresh]), auth: false)
+        try takeSession(d)
+    }
+
+    private func run(_ work: @escaping () async throws -> Void) async {
+        busy = true; status = ""
+        defer { busy = false }
+        do { try await work() } catch { status = error.localizedDescription }
+    }
+
+    func loadProfile() async {
+        guard let s = session else { return }
+        if let d = try? await request("/rest/v1/profiles?id=eq.\(s.userID)&select=id,username,display_name"),
+           let p = try? JSONDecoder().decode([Profile].self, from: d).first { profile = p }
+    }
+
+    func saveProfile(username: String, displayName: String) async {
+        guard let s = session else { return }
+        let u = username.lowercased().trimmingCharacters(in: .whitespaces)
+        guard u.range(of: "^[a-z0-9_]{3,20}$", options: .regularExpression) != nil else {
+            status = "Benutzername: 3–20 Zeichen, nur a–z, 0–9 und _."; return
+        }
+        await run {
+            _ = try await self.request("/rest/v1/profiles?id=eq.\(s.userID)", method: "PATCH",
+                                       body: self.json(["username": u, "display_name": displayName.isEmpty ? u : String(displayName.prefix(40))]))
+            await self.loadProfile()
+            self.status = "Profil gespeichert."
+        }
+    }
+
+    // MARK: Sync
+
+    private static let iso: ISO8601DateFormatter = { let f = ISO8601DateFormatter(); f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]; return f }()
+    private func ts(_ d: Date) -> String { Self.iso.string(from: d) }
+
+    private func upsert(_ table: String, conflict: String, rows: [[String: Any]]) async throws {
+        var i = 0
+        while i < rows.count {
+            let chunk = Array(rows[i..<min(i + 500, rows.count)])
+            _ = try await request("/rest/v1/\(table)?on_conflict=\(conflict)", method: "POST", body: json(chunk),
+                                  headers: ["Prefer": "resolution=merge-duplicates,return=minimal"])
+            i += 500
+        }
+    }
+
+    /// Lädt alles hoch, was seit dem letzten Sync dazugekommen ist (1 Tag Überlappung, Server verhindert Dubletten)
+    func sync(history h: HistoryData, live: LiveLog, full: Bool = false) async {
+        guard loggedIn else { return }
+        let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-86_400)
+        await run {
+            var samples: [[String: Any]] = []
+            func add(_ kind: String, _ list: [Sample]) { for p in list where p.t > since { samples.append(["kind": kind, "t": self.ts(p.t), "value": p.v]) } }
+            add("hr", h.hr); add("spo2", h.spo2); add("stress", h.stress); add("resting_hr", live.restingHR); add("resp", live.resp)
+            for b in live.bp where b.t > since { samples.append(["kind": "bp", "t": self.ts(b.t), "value": Double(b.sys), "value2": Double(b.dia)]) }
+            // Dubletten innerhalb eines Uploads entfernen (gleiche Art + Zeit)
+            var seen = Set<String>()
+            samples = samples.filter { seen.insert("\($0["kind"]!)\($0["t"]!)").inserted }
+            let steps: [[String: Any]] = h.steps.filter { $0.t > since }.map { ["t": self.ts($0.t), "seconds": $0.seconds, "steps": $0.steps, "meters": $0.meters, "kcal": $0.kcal] }
+            let sleep: [[String: Any]] = h.sleep.filter { $0.end > since }.map { ["start_at": self.ts($0.start), "end_at": self.ts($0.end), "stage": $0.stage.rawValue] }
+            try await self.upsert("health_samples", conflict: "user_id,kind,t", rows: samples)
+            try await self.upsert("step_blocks", conflict: "user_id,t", rows: steps)
+            try await self.upsert("sleep_segments", conflict: "user_id,start_at", rows: sleep)
+            self.lastSync = Date()
+            UserDefaults.standard.set(self.lastSync, forKey: "cloud.lastSync")
+            self.status = "Gesichert: \(samples.count) Messwerte, \(steps.count) Schritt-Blöcke, \(sleep.count) Schlafabschnitte."
+        }
+    }
+
+    /// Training hochladen (für Ranglisten nach Trainingsminuten und Kalorien)
+    func uploadWorkout(kind: String, start: Date, end: Date, kcal: Double, avgHR: Int?, maxHR: Int?, meters: Double?) {
+        guard loggedIn else { return }
+        var row: [String: Any] = ["client_id": "\(kind)-\(Int(start.timeIntervalSince1970))", "kind": kind,
+                                  "started_at": ts(start), "ended_at": ts(end), "duration_s": Int(end.timeIntervalSince(start)), "kcal": kcal]
+        if let avgHR { row["avg_hr"] = avgHR }
+        if let maxHR { row["max_hr"] = maxHR }
+        if let meters { row["distance_m"] = meters }
+        Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [row]) }
+    }
+
+    // MARK: Freunde
+
+    func loadFriends() async {
+        guard let s = session,
+              let d = try? await request("/rest/v1/friendships?select=requester,addressee,status"),
+              let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]] else { return }
+        let others = rows.compactMap { r -> (String, Bool, Bool)? in
+            guard let a = r["requester"] as? String, let b = r["addressee"] as? String else { return nil }
+            let other = a == s.userID ? b : a
+            return (other, (r["status"] as? String) == "pending", b == s.userID)
+        }
+        var names: [String: String] = [:]
+        if !others.isEmpty {
+            let ids = others.map(\.0).joined(separator: ",")
+            if let pd = try? await request("/rest/v1/profiles?id=in.(\(ids))&select=id,username,display_name"),
+               let ps = try? JSONDecoder().decode([Profile].self, from: pd) {
+                for p in ps { names[p.id] = p.display_name ?? p.username ?? "?" }
+            }
+        }
+        friends = others.map { Friend(id: $0.0, name: names[$0.0] ?? "?", pending: $0.1, incoming: $0.2) }
+            .sorted { ($0.pending ? 0 : 1, $0.name) < ($1.pending ? 0 : 1, $1.name) }
+    }
+
+    func addFriend(username: String) async {
+        await run {
+            let d = try await self.request("/rest/v1/rpc/find_user", method: "POST", body: self.json(["name": username.lowercased()]))
+            guard let p = try JSONDecoder().decode([Profile].self, from: d).first else { throw CloudError(message: "Niemand mit dem Benutzernamen „\(username)“ gefunden.") }
+            guard p.id != self.session?.userID else { throw CloudError(message: "Das bist du selbst 🙂") }
+            _ = try await self.request("/rest/v1/friendships", method: "POST", body: self.json(["requester": self.session!.userID, "addressee": p.id]),
+                                       headers: ["Prefer": "return=minimal"])
+            self.status = "Anfrage an \(p.display_name ?? p.username ?? "") geschickt."
+            await self.loadFriends()
+        }
+    }
+
+    func accept(_ f: Friend) async {
+        await run {
+            _ = try await self.request("/rest/v1/friendships?requester=eq.\(f.id)&addressee=eq.\(self.session!.userID)", method: "PATCH",
+                                       body: self.json(["status": "accepted", "accepted_at": self.ts(Date())]))
+            await self.loadFriends()
+        }
+    }
+
+    func remove(_ f: Friend) async {
+        guard let me = session?.userID else { return }
+        await run {
+            _ = try await self.request("/rest/v1/friendships?or=(and(requester.eq.\(me),addressee.eq.\(f.id)),and(requester.eq.\(f.id),addressee.eq.\(me)))", method: "DELETE")
+            await self.loadFriends()
+        }
+    }
+
+    func leaderboard(metric: String, from: Date, to: Date) async -> [Rank] {
+        guard loggedIn,
+              let d = try? await request("/rest/v1/rpc/friends_leaderboard", method: "POST",
+                                         body: json(["metric": metric, "from_ts": ts(from), "to_ts": ts(to)])) else { return [] }
+        return (try? JSONDecoder().decode([Rank].self, from: d)) ?? []
+    }
+
+    // MARK: KI-Coach
+
+    func coach(messages: [(role: String, text: String)], context: String) async throws -> String {
+        guard loggedIn else { throw CloudError(message: "Für den Coach bitte zuerst unter Fortschritt › Konto anmelden.") }
+        let body = json(["messages": messages.map { ["role": $0.role, "content": $0.text] }, "context": context])
+        let d = try await request("/functions/v1/coach", method: "POST", body: body)
+        let o = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any]
+        if let r = o?["reply"] as? String { return r }
+        throw CloudError(message: (o?["error"] as? String) ?? "Keine Antwort")
+    }
+}
+
+/// Anmeldedaten sicher im Schlüsselbund
+enum Keychain {
+    private static let account = "digifit.session"
+    static func save(_ s: Cloud.Session?) {
+        let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: account]
+        SecItemDelete(q as CFDictionary)
+        guard let s, let data = try? JSONEncoder().encode(s) else { return }
+        var add = q
+        add[kSecValueData as String] = data
+        add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
+        SecItemAdd(add as CFDictionary, nil)
+    }
+    static func load() -> Cloud.Session? {
+        let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: account,
+                                kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
+        var out: AnyObject?
+        guard SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess, let d = out as? Data else { return nil }
+        return try? JSONDecoder().decode(Cloud.Session.self, from: d)
+    }
+}

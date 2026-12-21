@@ -118,6 +118,9 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
                 try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts)
                 Badges.shared.record(.workout)
                 if let done = self.onSaved { done() }
+                let hrs = samples.map(\.v)
+                Cloud.shared.uploadWorkout(kind: k.rawValue, start: s, end: end, kcal: energy,
+                                           avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: dist)
                 Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
                 self.result = String(format: "Gespeichert in Apple Health: %.2f km, %d min, %d kcal, mit Karte", dist / 1000, Int(self.elapsed / 60), Int(energy))
             } catch {

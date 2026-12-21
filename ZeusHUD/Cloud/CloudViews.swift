@@ -1,0 +1,331 @@
+import SwiftUI
+
+/// Konto, Sync, Freunde und Rangliste
+struct AccountView: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @State private var email = ""
+    @State private var password = ""
+    @State private var username = ""
+    @State private var displayName = ""
+    @State private var friendName = ""
+    @State private var metric = "steps"
+    @State private var range = 7
+    @State private var ranks: [Cloud.Rank] = []
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    HStack {
+                        Text("KONTO & FREUNDE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Spacer()
+                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    }
+                    if cloud.loggedIn { loggedInContent } else { loginPanel }
+                    if cloud.busy { ProgressView().tint(pal.accent) }
+                    if !cloud.status.isEmpty { Text(cloud.status).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                    Text("Deine Daten liegen verschlüsselt übertragen auf deinem eigenen Server (EU). Freunde sehen nur Summen für die Rangliste, nie deine einzelnen Messwerte.")
+                        .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                }
+                .padding(16)
+            }
+        }
+        .task {
+            if cloud.loggedIn {
+                await cloud.loadProfile()
+                username = cloud.profile?.username ?? ""
+                displayName = cloud.profile?.display_name ?? ""
+                await cloud.loadFriends()
+                await loadRanks()
+            }
+        }
+    }
+
+    private var loginPanel: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 10) {
+                Label2(text: "ANMELDEN ODER REGISTRIEREN")
+                TextField("E-Mail", text: $email).textContentType(.emailAddress).keyboardType(.emailAddress)
+                    .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(.roundedBorder)
+                HStack(spacing: 10) {
+                    Button("ANMELDEN") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
+                        .buttonStyle(HUDButtonStyle(filled: true))
+                    Button("REGISTRIEREN") { Task { await cloud.signUp(email: email, password: password); await afterLogin() } }
+                        .buttonStyle(HUDButtonStyle())
+                }
+                .disabled(email.isEmpty || password.count < 6 || cloud.busy)
+                Text("Mit Konto werden deine Daten gesichert, du kannst Freunde hinzufügen, in Ranglisten antreten und den KI-Coach nutzen.")
+                    .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+            }
+        }
+    }
+
+    private func afterLogin() async {
+        guard cloud.loggedIn else { return }
+        username = cloud.profile?.username ?? ""
+        displayName = cloud.profile?.display_name ?? ""
+        await cloud.sync(history: w.history, live: w.live, full: true)
+        await cloud.loadFriends()
+        await loadRanks()
+    }
+
+    @ViewBuilder private var loggedInContent: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                Label2(text: "ANGEMELDET ALS")
+                Text(cloud.session?.email ?? "").font(HUDFont.body(16, bold: true))
+                TextField("Benutzername (für Freunde)", text: $username).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                TextField("Anzeigename", text: $displayName).textFieldStyle(.roundedBorder)
+                Button("PROFIL SPEICHERN") { Task { await cloud.saveProfile(username: username, displayName: displayName) } }.buttonStyle(HUDButtonStyle())
+                HStack {
+                    Text(cloud.lastSync.map { "Zuletzt gesichert: \($0.formatted(date: .abbreviated, time: .shortened))" } ?? "Noch nicht gesichert")
+                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                    Spacer()
+                }
+                HStack(spacing: 10) {
+                    Button("JETZT SICHERN") { Task { await cloud.sync(history: w.history, live: w.live) } }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("ABMELDEN") { cloud.signOut() }.buttonStyle(HUDButtonStyle())
+                }
+            }
+        }
+        if cloud.profile?.username == nil {
+            Text("Leg einen Benutzernamen fest, damit Freunde dich finden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
+        }
+        SectionTitle(text: "RANGLISTE")
+        leaderboard
+        SectionTitle(text: "FREUNDE")
+        friendsPanel
+    }
+
+    private var leaderboard: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 6) {
+                    ForEach([("steps", "SCHRITTE"), ("kcal", "KCAL"), ("workout_minutes", "TRAINING")], id: \.0) { m in
+                        Button(m.1) { metric = m.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: metric == m.0))
+                    }
+                }
+                HStack(spacing: 6) {
+                    ForEach([(1, "HEUTE"), (7, "7 TAGE"), (30, "30 TAGE")], id: \.0) { r in
+                        Button(r.1) { range = r.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: range == r.0))
+                    }
+                }
+                if ranks.isEmpty { Text("Noch keine Werte. Sichere deine Daten und lade Freunde ein.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                ForEach(ranks) { r in
+                    HStack {
+                        Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 30, alignment: .leading)
+                        Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
+                            .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : .white)
+                        Spacer()
+                        Text(format(r.total)).font(HUDFont.mono(12))
+                    }
+                }
+            }
+        }
+    }
+
+    private func format(_ v: Double) -> String {
+        switch metric {
+        case "workout_minutes": return "\(Int(v)) min"
+        case "kcal": return "\(Int(v)) kcal"
+        default: return Int(v).formatted()
+        }
+    }
+
+    private func loadRanks() async {
+        let cal = Calendar.current
+        let to = cal.date(byAdding: .day, value: 1, to: cal.startOfDay(for: Date()))!
+        let from = cal.date(byAdding: .day, value: -range, to: to)!
+        ranks = await cloud.leaderboard(metric: metric, from: from, to: to)
+    }
+
+    private var friendsPanel: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack {
+                    TextField("Benutzername des Freundes", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                    Button("HINZUFÜGEN") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
+                        .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
+                }
+                if cloud.friends.isEmpty { Text("Noch keine Freunde.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                ForEach(cloud.friends) { f in
+                    HStack {
+                        Text(f.name).font(HUDFont.body(16))
+                        if f.pending { Text(f.incoming ? "möchte dein Freund sein" : "wartet").font(HUDFont.mono(9)).foregroundColor(Palette.amber) }
+                        Spacer()
+                        if f.pending && f.incoming {
+                            Button("ANNEHMEN") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
+                        }
+                        Button("✕") { Task { await cloud.remove(f) } }.foregroundColor(Palette.red)
+                    }
+                }
+            }
+        }
+    }
+}
+
+// MARK: - KI-Coach
+
+struct CoachMessage: Codable, Identifiable, Hashable {
+    var id = UUID()
+    var role: String   // user / assistant
+    var text: String
+}
+
+struct CoachTab: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var messages: [CoachMessage] = Storage.load("coach.json", as: [CoachMessage].self) ?? []
+    @State private var input = ""
+    @State private var sending = false
+    @State private var error = ""
+    @State private var showAccount = false
+
+    private let quick = [
+        "Wie geht es mir diese Woche?",
+        "Mach mir einen Trainingsplan für die nächsten 7 Tage",
+        "Was soll ich heute trainieren?",
+        "Wie kann ich besser schlafen?",
+        "Gib mir Ernährungstipps für mein Ziel",
+    ]
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            VStack(spacing: 10) {
+                HStack {
+                    TabHeader(title: "COACH", subtitle: "DEIN KI-TRAINER · CLAUDE")
+                    if !messages.isEmpty {
+                        Button("NEU") { messages = []; save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+                    }
+                }
+                ScrollViewReader { proxy in
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 10) {
+                            if messages.isEmpty { intro }
+                            ForEach(messages) { m in bubble(m).id(m.id) }
+                            if sending { HStack { ProgressView().tint(pal.accent); Text("Coach denkt nach…").font(HUDFont.body(14)).foregroundColor(Palette.dim) }.id("typing") }
+                            if !error.isEmpty { Text(error).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                        }
+                    }
+                    .onChange(of: messages.count) { _ in
+                        if let last = messages.last { withAnimation { proxy.scrollTo(last.id, anchor: .top) } }
+                    }
+                }
+                if !cloud.loggedIn {
+                    Button("ANMELDEN, UM DEN COACH ZU NUTZEN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
+                } else {
+                    HStack {
+                        TextField("Frag deinen Coach…", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(.roundedBorder)
+                        Button("SENDEN") { send(input) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 100)
+                            .disabled(input.trimmingCharacters(in: .whitespaces).isEmpty || sending)
+                    }
+                }
+            }
+            .padding(16).frame(maxWidth: 520).frame(maxWidth: .infinity)
+        }
+        .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
+    }
+
+    private var intro: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Dein Coach kennt deine Werte von Uhr, Apple Health, Training, Ernährung und Tagesform und schreibt dir Pläne und Tipps.")
+                .font(HUDFont.body(15)).foregroundColor(.white)
+            ForEach(quick, id: \.self) { q in
+                Button(q) { send(q) }.buttonStyle(HUDButtonStyle()).disabled(!cloud.loggedIn || sending)
+            }
+            Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic) geschickt, nicht gespeichert und nicht zum Training genutzt.")
+                .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+        }
+    }
+
+    private func bubble(_ m: CoachMessage) -> some View {
+        let mine = m.role == "user"
+        let text: Text = (try? AttributedString(markdown: m.text, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))).map { Text($0) } ?? Text(m.text)
+        return HStack {
+            if mine { Spacer(minLength: 40) }
+            text.font(HUDFont.body(15)).foregroundColor(.white)
+                .padding(10)
+                .background(mine ? pal.accent.opacity(0.22) : Palette.panel)
+                .overlay(ChamferShape(cut: 8).stroke(pal.accent.opacity(mine ? 0.6 : 0.3), lineWidth: 1))
+                .clipShape(ChamferShape(cut: 8))
+                .textSelection(.enabled)
+            if !mine { Spacer(minLength: 20) }
+        }
+    }
+
+    private func save() { Storage.save(Array(messages.suffix(60)), "coach.json") }
+
+    private func send(_ q: String) {
+        let text = q.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, !sending else { return }
+        input = ""; error = ""
+        messages.append(CoachMessage(role: "user", text: text)); save()
+        sending = true
+        let history = messages.suffix(12).map { (role: $0.role, text: $0.text) }
+        let context = CoachContext.build(w)
+        Task { @MainActor in
+            defer { sending = false }
+            do {
+                let reply = try await cloud.coach(messages: history, context: context)
+                messages.append(CoachMessage(role: "assistant", text: reply)); save()
+            } catch {
+                self.error = error.localizedDescription
+            }
+        }
+    }
+}
+
+/// Fasst die Daten des Nutzers kurz als Text für den Coach zusammen (nur Summen und Durchschnitte)
+enum CoachContext {
+    @MainActor static func build(_ w: WatchManager) -> String {
+        let cal = Calendar.current
+        var out: [String] = []
+        let age = w.workout.age
+        out.append("Alter: \(age)")
+        let n = NutritionStore.shared
+        if let kg = n.latestKg { out.append(String(format: "Gewicht: %.1f kg", kg) + (n.goals.targetKg.map { String(format: ", Zielgewicht %.1f kg", $0) } ?? "")) }
+        out.append("Kalorienziel: \(Int(n.goals.kcal)) kcal")
+        let d = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: age, hrv: (today: nil, base: nil), healthResting: [:])
+        if let r = d.readiness { out.append("Tagesform heute: \(r)/100") }
+        out.append(String(format: "Belastung heute: %.1f/21, Ziel %d–%d", d.strain, Int(d.strainTarget.lowerBound), Int(d.strainTarget.upperBound)))
+        if let s = d.sleepScore { out.append("Schlaf-Score letzte Nacht: \(s)" + (d.sleepHours.map { String(format: " (%.1f h)", $0) } ?? "")) }
+        out.append(String(format: "Schlafschuld 7 Tage: %.1f h", d.sleepDebt))
+        if let r = d.restingHR { out.append("Ruhepuls: \(Int(r))" + (d.restingBase.map { " (Schnitt \(Int($0)))" } ?? "")) }
+        if d.sick { out.append("Warnzeichen: Ruhepuls deutlich erhöht und HRV/Atmung auffällig") }
+        if let b = w.bpm { out.append("Puls gerade: \(b)") }
+        if let s = w.steps { out.append("Schritte heute: \(s)") }
+        // 7 Tage
+        var lines: [String] = []
+        for i in (0..<7).reversed() {
+            let day = cal.date(byAdding: .day, value: -i, to: cal.startOfDay(for: Date()))!
+            let steps = w.history.steps.filter { cal.isDate($0.t, inSameDayAs: day) }.reduce(0) { $0 + $1.steps }
+            let sleep = w.history.sleep.filter { $0.stage != .awake && cal.isDate($0.end, inSameDayAs: day) }.reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
+            let kcal = n.totals(on: day).kcal
+            lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(String(format: "%.1f", sleep)) h Schlaf, \(Int(kcal)) kcal gegessen")
+        }
+        out.append("Letzte 7 Tage:\n" + lines.joined(separator: "\n"))
+        let t = n.totals(on: Date())
+        out.append(String(format: "Heute gegessen: %.0f kcal, Protein %.0f g (Ziel %.0f g), KH %.0f g, Fett %.0f g, Wasser %.0f ml", t.kcal, t.protein, n.proteinGoal, t.carbs, t.fat, n.waterMl(on: Date())))
+        let b = Badges.shared
+        out.append("Serien: Training \(b.streak(.workout)) Tage, Schrittziel \(b.streak(.steps)), Wasser \(b.streak(.water)), Schlaf 7h+ \(b.streak(.sleep))")
+        if let p = Plans.shared.active {
+            out.append("Trainingsplan: \(p.name), \(Int(Plans.shared.progress(p) * 100)) % erledigt" + (Plans.shared.next.map { ", nächste Einheit: \($0.title) – \($0.detail)" } ?? ""))
+        }
+        let lifts = StrengthLog.shared.sets.filter { $0.date > Date().addingTimeInterval(-14 * 86_400) }
+        if !lifts.isEmpty {
+            let byEx = Dictionary(grouping: lifts, by: \.exercise).map { ex, s in
+                "\(Catalog.exercise(ex).name): bestes \(String(format: "%.1f", s.map(\.kg).max() ?? 0)) kg, \(s.count) Sätze"
+            }
+            out.append("Krafttraining letzte 14 Tage: " + byEx.joined(separator: "; "))
+        }
+        if let f = Fasting.shared.start { out.append("Fastet gerade seit \(Int(Date().timeIntervalSince(f) / 3600)) h (Plan \(Fasting.shared.hours) h)") }
+        return out.joined(separator: "\n")
+    }
+}

@@ -511,9 +511,11 @@ final class WatchManager: NSObject, ObservableObject {
         if autoHealth { exportToHealth() }
         sleepReport()
         weeklyReport()
+        let h = history, l = live
+        Task { @MainActor in await Cloud.shared.sync(history: h, live: l) }
     }
 
-    /// Montags eine Kurzfassung des Berichts als Mitteilung
+    /// Sonntags eine Kurzfassung des Berichts als Mitteilung
     private func weeklyReport() {
         // Sonntag
         guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1 else { return }
