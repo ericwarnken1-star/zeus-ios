@@ -14,3 +14,19 @@ nav a[aria-current]{color:var(--ink);text-decoration:none;font-weight:700}
 .box{border:1px solid var(--edge);border-radius:14px;padding:12px 18px;background:rgba(255,255,255,.05);margin:12px 0}
 .miss{color:#ffc46b}
 [hidden]{display:none!important}
+form{display:grid;gap:14px;margin:18px 0}
+label{display:grid;gap:4px;font-weight:600}
+label small{font-weight:400;color:var(--dim)}
+input,select,textarea{font:inherit;color:var(--ink);background:rgba(255,255,255,.07);border:1px solid var(--edge);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+fieldset{border:1px solid var(--edge);border-radius:12px;padding:10px 14px}fieldset label{display:flex;gap:10px;align-items:center;font-weight:400;min-height:40px}
+fieldset input{width:auto;min-height:0}
+.go{font:700 18px system-ui,sans-serif;min-height:52px;border-radius:14px;border:1px solid #ff8db3;background:#ff2e7a;color:#fff;cursor:pointer;padding:0 22px}
+.go:disabled{opacity:.6;cursor:wait}
+.go:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.err{color:#ffb0c8;min-height:1.4em}
+.done{border:1px solid #3dffa2;border-radius:14px;padding:14px 18px;background:rgba(61,255,162,.07)}
+.done pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,monospace;margin:10px 0}
+.vbtn{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.vbtn a{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid #ff8db3;color:#fff;background:rgba(255,46,122,.25);text-decoration:none;font-weight:700}
+@media print{nav,.vbtn,form,.noprint{display:none!important}body{background:#fff;color:#000}.done{border-color:#000}}

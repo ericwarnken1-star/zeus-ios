@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertrag kündigen – DigiFit</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="recht.css">
+</head>
+<body>
+<main>
+<nav aria-label="Seiten"><a href="download.html">DigiFit</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+<h1>Vertrag kündigen</h1>
+<p>Hier kündigst du dein über die Webseite abgeschlossenes Abo <b>DigiFit Pro</b>. Abos aus dem App Store oder von Google Play kündigst du in den Abo-Einstellungen deines Store-Kontos.</p>
+<form id="vform" data-kind="kuendigung" novalidate>
+  <fieldset><legend>Art der Kündigung</legend>
+    <label><input type="radio" name="cancel_type" value="ordentlich" checked> Ordentliche Kündigung</label>
+    <label><input type="radio" name="cancel_type" value="ausserordentlich"> Außerordentliche (fristlose) Kündigung</label>
+  </fieldset>
+  <label id="reasonBox" hidden>Grund der fristlosen Kündigung<textarea name="reason" rows="3" maxlength="1000"></textarea></label>
+  <label>Vor- und Nachname<input name="name" autocomplete="name" required maxlength="120"></label>
+  <label>E-Mail-Adresse <small>die du beim Kauf angegeben hast. Hierhin schicken wir die Bestätigung.</small><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label>Vertrag oder Abo-Nummer <small>(freiwillig, steht in der Kauf-Mail, z. B. sub_…)</small><input name="contract" maxlength="120"></label>
+  <label>Zeitpunkt <small>Leer lassen = zum nächstmöglichen Zeitpunkt</small><input name="date" type="date"></label>
+  <p class="err" id="verr" role="alert"></p>
+  <button type="submit" class="go">jetzt kündigen</button>
+</form>
+<section class="done" id="vdone" hidden tabindex="-1" aria-live="polite">
+<h2 style="margin-top:0">Eingegangen am <span data-o="when"></span></h2>
+<p data-o="mail"></p>
+<pre></pre>
+<div class="vbtn noprint"><button type="button" class="go" id="vprint">Drucken / als PDF speichern</button><button type="button" class="go" id="vsave" style="background:transparent">Als Datei speichern</button></div>
+</section>
+<p class="note">Du kannst auch formlos per E-Mail kündigen (Adresse im <a href="impressum.html">Impressum</a>).</p>
+</main>
+<script src="vertrag.js"></script>
+</body>
+</html>
