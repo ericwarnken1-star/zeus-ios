@@ -11,6 +11,7 @@ struct TrainingTab: View {
     @State private var showRun = false
     @State private var showStrength = false
     @State private var showBreath = false
+    @State private var showRoutes = false
     @State private var readiness: Int?
 
     var body: some View {
@@ -28,6 +29,7 @@ struct TrainingTab: View {
                         Button("KRAFT-LOGBUCH") { showStrength = true }.buttonStyle(HUDButtonStyle())
                         Button("ATMEN") { showBreath = true }.buttonStyle(HUDButtonStyle())
                     }
+                    Button("ROUTEN-VERZEICHNIS · REKORDE") { showRoutes = true }.buttonStyle(HUDButtonStyle(active: true))
                     SectionTitle(text: "MINI-WORKOUTS FÜR DEN ALLTAG")
                     ForEach(Catalog.minis) { m in
                         Button { mini = m } label: {
@@ -56,6 +58,7 @@ struct TrainingTab: View {
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { StrengthView().environment(\.palette, pal) }
+        .sheet(isPresented: $showRoutes) { RoutesView().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
         .onAppear {
             readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,

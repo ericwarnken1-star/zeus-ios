@@ -65,6 +65,11 @@ final class Cloud: ObservableObject {
         return m
     }
 
+    /// Für Erweiterungen (Routen): Anfrage mit JSON-Körper
+    func raw(_ path: String, method: String = "GET", body: Any? = nil, prefer: String? = nil) async throws -> Data {
+        try await request(path, method: method, body: body.map { json($0) }, headers: prefer.map { ["Prefer": $0] } ?? [:])
+    }
+
     private func json(_ obj: Any) -> Data { (try? JSONSerialization.data(withJSONObject: obj)) ?? Data() }
 
     // MARK: Konto

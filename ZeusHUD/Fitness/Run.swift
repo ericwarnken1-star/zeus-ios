@@ -29,6 +29,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var lastInterval = -1
     var weightKg: Double = 75
     var onSaved: (() -> Void)?
+    var followRoute: SharedRoute?
+    var followPoints: [CLLocation] = []
 
     override init() {
         super.init()
@@ -118,6 +120,12 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
                 try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts)
                 Badges.shared.record(.workout)
                 if let done = self.onSaved { done() }
+                if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
+                    let avg = samples.isEmpty ? nil : samples.map(\.v).reduce(0, +) / Double(samples.count)
+                    if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { self.result += "\n" + msg }
+                } else if self.followRoute != nil {
+                    self.result += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
+                }
                 let hrs = samples.map(\.v)
                 Cloud.shared.uploadWorkout(kind: k.rawValue, start: s, end: end, kcal: energy,
                                            avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: dist)
@@ -145,26 +153,40 @@ func paceText(_ secPerKm: Double?) -> String {
 struct RouteMap: UIViewRepresentable {
     let route: [CLLocation]
     let color: UIColor
+    var guide: [CLLocation] = []     // Route zum Nachlaufen (grau) oder Vorschau
+    var follow = true
     func makeUIView(context: Context) -> MKMapView {
         let m = MKMapView()
         m.delegate = context.coordinator
-        m.showsUserLocation = true
-        m.userTrackingMode = .follow
+        m.showsUserLocation = follow
+        if follow { m.userTrackingMode = .follow }
         m.overrideUserInterfaceStyle = .dark
         return m
     }
     func updateUIView(_ m: MKMapView, context: Context) {
         context.coordinator.color = color
         m.removeOverlays(m.overlays)
+        let g = guide.map(\.coordinate)
+        if g.count > 1 {
+            let line = MKPolyline(coordinates: g, count: g.count); line.title = "guide"
+            m.addOverlay(line)
+            if !follow && context.coordinator.fittedCount != g.count {
+                context.coordinator.fittedCount = g.count
+                m.setVisibleMapRect(line.boundingMapRect, edgePadding: UIEdgeInsets(top: 30, left: 30, bottom: 30, right: 30), animated: false)
+            }
+        }
         let coords = route.map(\.coordinate)
         if coords.count > 1 { m.addOverlay(MKPolyline(coordinates: coords, count: coords.count)) }
     }
     func makeCoordinator() -> Coord { Coord() }
     final class Coord: NSObject, MKMapViewDelegate {
         var color: UIColor = .cyan
+        var fittedCount = 0
         func mapView(_ m: MKMapView, rendererFor o: MKOverlay) -> MKOverlayRenderer {
             let r = MKPolylineRenderer(overlay: o)
-            r.strokeColor = color; r.lineWidth = 5
+            let isGuide = (o as? MKPolyline)?.title == "guide"
+            r.strokeColor = isGuide ? (m.showsUserLocation ? UIColor.white.withAlphaComponent(0.45) : color) : color
+            r.lineWidth = isGuide ? 4 : 5
             return r
         }
     }
@@ -176,36 +198,49 @@ struct RunView: View {
     @Environment(\.dismiss) var dismiss
     @StateObject private var run = RunSession()
     var plan: PlanSession?
+    var follow: SharedRoute?
+    var followPoints: [CLLocation] = []
+    @State private var sharing = false
 
     var body: some View {
         ZStack {
             HUDBackground()
+            ScrollView {
             VStack(spacing: 12) {
                 HStack {
                     Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(.white)
                     Spacer()
                     if !run.running { Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                 }
-                RouteMap(route: run.route, color: UIColor(pal.accent))
+                if let f = follow { Text("\(f.icon) \(f.title.uppercased())").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints)
                     .frame(height: 260)
                     .clipShape(ChamferShape())
                     .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
                 if let p = plan { Text(p.title.uppercased()).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
-                if !run.running && plan == nil { kindPicker }
+                if !run.running && plan == nil && follow == nil { kindPicker }
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
+                if !run.running && run.route.count > 10 && follow == nil {
+                    Button("STRECKE ALS ROUTE TEILEN") { sharing = true }.buttonStyle(HUDButtonStyle(active: true))
+                }
                 if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                 Spacer(minLength: 0)
             }
             .padding(16)
+            }
         }
         .onAppear {
             let wm = w
             run.bpmSource = { [weak wm] in wm?.bpm }
             run.weightKg = NutritionStore.shared.latestKg ?? 75
             if let p = plan { run.intervals = p.intervals; run.kind = .run; run.onSaved = { Plans.shared.complete(p) } }
+            if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.kind = f.kind == "cycle" ? .cycle : f.kind == "walk" ? .walk : .run }
+        }
+        .sheet(isPresented: $sharing) {
+            ShareRouteView(path: run.route, kind: run.kind == .cycle ? "cycle" : run.kind == .walk ? "walk" : "run").environment(\.palette, pal)
         }
     }
 
