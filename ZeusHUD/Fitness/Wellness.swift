@@ -137,7 +137,7 @@ final class Wellness: ObservableObject {
             store.execute(q)
         }
         var n = 0
-        for s in samples where s.value != 5  // 5 = keine Blutung {
+        for s in samples where s.value != 5 {  // 5 = keine Blutung
             let flow: Int
             switch s.value {
             case 4: flow = 3   // stark

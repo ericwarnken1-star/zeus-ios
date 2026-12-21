@@ -26,6 +26,8 @@ targets:
       path: ZeusHUD/Info.plist
       properties:
         CFBundleDisplayName: DigiFit
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}

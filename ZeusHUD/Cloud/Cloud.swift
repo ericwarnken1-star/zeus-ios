@@ -173,7 +173,7 @@ final class Cloud: ObservableObject {
         let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-86_400)
         await run {
             var samples: [[String: Any]] = []
-            func add(_ kind: String, _ list: [Sample]) { for p in list where p.t > since { samples.append(["kind": kind, "t": self.ts(p.t), "value": p.v]) } }
+            func add(_ kind: String, _ list: [Sample]) { for p in list where p.t > since { samples.append(["kind": kind, "t": self.ts(p.t), "value": p.v, "value2": NSNull()]) } }
             add("hr", h.hr); add("spo2", h.spo2); add("stress", h.stress); add("resting_hr", live.restingHR); add("resp", live.resp)
             for b in live.bp where b.t > since { samples.append(["kind": "bp", "t": self.ts(b.t), "value": Double(b.sys), "value2": Double(b.dia)]) }
             // Dubletten innerhalb eines Uploads entfernen (gleiche Art + Zeit)
@@ -195,9 +195,10 @@ final class Cloud: ObservableObject {
         guard loggedIn else { return }
         var row: [String: Any] = ["client_id": "\(kind)-\(Int(start.timeIntervalSince1970))", "kind": kind,
                                   "started_at": ts(start), "ended_at": ts(end), "duration_s": Int(end.timeIntervalSince(start)), "kcal": kcal]
-        if let avgHR { row["avg_hr"] = avgHR }
-        if let maxHR { row["max_hr"] = maxHR }
-        if let meters { row["distance_m"] = meters }
+        // Alle Felder immer mitsenden (leer = null), sonst lehnt der Server gemischte Uploads ab
+        row["avg_hr"] = avgHR.map { $0 as Any } ?? NSNull()
+        row["max_hr"] = maxHR.map { $0 as Any } ?? NSNull()
+        row["distance_m"] = meters.map { $0 as Any } ?? NSNull()
         Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [row]) }
     }
 
