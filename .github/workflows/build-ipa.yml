@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 concurrency:
   group: build-ipa
   cancel-in-progress: true
@@ -72,3 +75,12 @@ jobs:
         with:
           name: ZeusHUD-ipa-${{ matrix.os }}
           path: ZeusHUD.ipa
+
+      - name: Als Download-Version veröffentlichen
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${{ github.run_number }}"
+          gh release create "$TAG" ZeusHUD.ipa --title "ZEUS HUD Build ${{ github.run_number }}" \
+            --notes "Automatisch gebaut aus ${{ github.sha }}. Mit Sideloadly installieren." --latest
