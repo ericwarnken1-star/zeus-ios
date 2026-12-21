@@ -25,6 +25,38 @@ struct LegalLinks: View {
     }
 }
 
+// MARK: - Fenster über allem
+
+/// Zeigt ein Fenster über dem obersten offenen Fenster (SwiftUI-Sheets an der Wurzel gehen nicht über offene Sheets)
+@MainActor
+enum TopPresenter {
+    private static weak var shown: UIViewController?
+    private static var shownTag = ""
+
+    static var isShowing: Bool { shown?.presentingViewController != nil }
+
+    static func present<V: View>(_ view: V, blocking: Bool = false, tag: String = "") {
+        guard !isShowing || tag == "alarm" else { return }
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        guard let window = scenes.flatMap(\.windows).first(where: \.isKeyWindow) ?? scenes.first?.windows.first,
+              var top = window.rootViewController else { return }
+        while let next = top.presentedViewController, !next.isBeingDismissed { top = next }
+        let style = HeartStyle(rawValue: UserDefaults.standard.string(forKey: "zeus.heartStyle") ?? "") ?? .holo
+        let pal = Palette(style: style, design: AppDesign.current)
+        var root = AnyView(view.environment(\.palette, pal).tint(pal.accent))
+        if let w = WatchManager.current { root = AnyView(root.environmentObject(w)) }
+        let hc = UIHostingController(rootView: root.preferredColorScheme(AppDesign.current.light ? .light : .dark))
+        hc.modalPresentationStyle = .pageSheet
+        hc.isModalInPresentation = blocking
+        shown = hc; shownTag = tag
+        top.present(hc, animated: true)
+    }
+
+    static func close() { shown?.dismiss(animated: true) }
+    /// Schließt nur, wenn gerade dieses Fenster offen ist
+    static func close(tag: String) { if shownTag == tag, isShowing { close() } }
+}
+
 // MARK: - Einwilligungen
 
 /// Einwilligungen: nichts ist vorangekreuzt, alles widerrufbar
@@ -37,7 +69,11 @@ final class Consent: ObservableObject {
     @Published var health: Bool { didSet { d.set(health, forKey: "consent.health"); d.set(true, forKey: "consent.health.asked") } }
     /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
     @Published var ai: Bool { didSet { d.set(ai, forKey: "consent.ai"); d.set(true, forKey: "consent.ai.asked") } }
-    @Published var ask: Kind?
+    /// Fragt über allem nach (auch wenn schon ein Fenster offen ist)
+    var ask: Kind? {
+        get { nil }
+        set { if let k = newValue, !Screenshots.active { TopPresenter.present(ConsentSheet(kind: k), blocking: true) } }
+    }
 
     private let d = UserDefaults.standard
     private init() {
@@ -49,7 +85,7 @@ final class Consent: ObservableObject {
 
     /// Angemeldet, aber noch nie gefragt (auch bestehende Konten): einmal fragen
     func askHealthIfNeeded() {
-        if Cloud.shared.loggedIn && !healthAsked && !Screenshots.active && ask == nil { ask = .health }
+        if Cloud.shared.loggedIn && !healthAsked && !Screenshots.active && !TopPresenter.isShowing { ask = .health }
     }
 
     /// Vor dem Upload: true nur mit Einwilligung
@@ -71,8 +107,8 @@ struct ConsentSheet: View {
     let kind: Consent.Kind
     @ObservedObject private var consent = Consent.shared
     @Environment(\.palette) var pal
-    @Environment(\.dismiss) var dismiss
     @State private var checked = false
+    private func dismiss() { TopPresenter.close() }
 
     var body: some View {
         ZStack {
@@ -96,12 +132,12 @@ struct ConsentSheet: View {
                     LegalLinks()
                     Button("ZUSTIMMEN") {
                         if kind == .health { consent.health = true } else { consent.ai = true }
-                        consent.ask = nil; dismiss()
+                        dismiss()
                     }
                     .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
                     Button("NICHT JETZT") {
                         if kind == .health { consent.health = false } else { consent.ai = false }
-                        consent.ask = nil; dismiss()
+                        dismiss()
                     }
                     .buttonStyle(HUDButtonStyle())
                 }
@@ -183,7 +219,7 @@ struct PrivacyView: View {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
                                 Label2(text: "KONTO LÖSCHEN")
-                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein laufendes Pro-Abo bitte vorher unter „Abo verwalten“ kündigen. Die Daten auf deinem iPhone bleiben.")
+                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein laufendes Pro-Abo wird dabei sofort beendet. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                                 Button(deleting ? "WIRD GELÖSCHT …" : "KONTO ENDGÜLTIG LÖSCHEN") { confirmDelete = true }
                                     .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
@@ -215,6 +251,8 @@ struct PrivacyView: View {
         deleting = true; msg = ""
         defer { deleting = false }
         do {
+            do { try await Backup.shared.deleteRemote() }
+            catch { msg = "Die Sicherung auf dem Server ließ sich nicht löschen, deshalb wurde abgebrochen: \(error.localizedDescription)"; return }
             _ = try await cloud.raw(Legal.deleteRPC, method: "POST", body: [String: Any]())
             cloud.signOut()
             Pro.shared.clear()

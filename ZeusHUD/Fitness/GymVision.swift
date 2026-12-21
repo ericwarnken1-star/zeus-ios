@@ -3,14 +3,12 @@ import Vision
 import UIKit
 
 /// Erkennt Fitnessgeräte auf Fotos.
-/// Standard: kostenlos auf dem iPhone (Apple Vision). Optional: Claude mit eigenem API-Schlüssel (genauer, ca. 1 Cent pro Foto).
+/// Mit Konto und KI-Einwilligung über den DigiFit-Coach, sonst kostenlos auf dem iPhone (Apple Vision).
 enum GymVision {
     struct Match: Identifiable { let equipment: Equipment; let score: Double; var id: String { equipment.id } }
 
-    static var apiKey: String {
-        get { UserDefaults.standard.string(forKey: "zeus.claudeKey") ?? "" }
-        set { UserDefaults.standard.set(newValue.trimmingCharacters(in: .whitespacesAndNewlines), forKey: "zeus.claudeKey") }
-    }
+    /// Früher konnte ein eigener Claude-Schlüssel eingetragen werden. Der wird jetzt entfernt.
+    static func removeOldKey() { UserDefaults.standard.removeObject(forKey: "zeus.claudeKey") }
 
     /// Liefert die wahrscheinlichsten Geräte aus dem Katalog.
     static func identify(_ image: UIImage) async -> (matches: [Match], source: String) {
@@ -30,9 +28,6 @@ enum GymVision {
     }
 
     private static func identifyLocal(_ image: UIImage) async -> (matches: [Match], source: String) {
-        if !apiKey.isEmpty, let id = try? await claude(image), let e = Catalog.equipment.first(where: { $0.id == id }) {
-            return ([Match(equipment: e, score: 1)], "KI-Erkennung")
-        }
         return (onDevice(image), "iPhone-Erkennung")
     }
 
@@ -53,45 +48,6 @@ enum GymVision {
         }
     }
 
-    // MARK: Claude (optional, eigener Schlüssel)
-    private static func claude(_ image: UIImage) async throws -> String? {
-        let small = image.resized(maxSide: 1024)
-        guard let jpeg = small.jpegData(compressionQuality: 0.7) else { return nil }
-        let ids = Catalog.equipment.map { "\($0.id) = \($0.name)" }.joined(separator: "\n")
-        let body: [String: Any] = [
-            "model": "claude-opus-5-5",
-            "max_tokens": 2000,
-            "output_config": [
-                "effort": "low",
-                "format": ["type": "json_schema", "schema": [
-                    "type": "object", "additionalProperties": false, "required": ["id"],
-                    "properties": ["id": ["type": "string", "enum": Catalog.equipment.map(\.id) + ["none"]]]
-                ]]
-            ],
-            "fallbacks": "default",
-            "messages": [["role": "user", "content": [
-                ["type": "image", "source": ["type": "base64", "media_type": "image/jpeg", "data": jpeg.base64EncodedString()]],
-                ["type": "text", "text": "Welches Fitnessgerät ist auf dem Foto? Antworte mit der passenden id aus dieser Liste, oder none:\n\(ids)"]
-            ]]]
-        ]
-        var r = URLRequest(url: URL(string: "https://api.anthropic.com/v1/messages")!)
-        r.httpMethod = "POST"
-        r.timeoutInterval = 60
-        r.setValue("application/json", forHTTPHeaderField: "content-type")
-        r.setValue(apiKey, forHTTPHeaderField: "x-api-key")
-        r.setValue("2026-10-21", forHTTPHeaderField: "anthropic-version")
-        r.setValue("server-side-fallback-2026-07-01", forHTTPHeaderField: "anthropic-beta")
-        r.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, resp) = try await URLSession.shared.data(for: r)
-        guard (resp as? HTTPURLResponse)?.statusCode == 200,
-              let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
-              (json["stop_reason"] as? String) != "refusal",
-              let content = json["content"] as? [[String: Any]],
-              let text = content.first(where: { $0["type"] as? String == "text" })?["text"] as? String,
-              let obj = try JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any],
-              let id = obj["id"] as? String, id != "none" else { return nil }
-        return id
-    }
 }
 
 extension UIImage {

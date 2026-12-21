@@ -99,18 +99,45 @@ final class WorkoutSession: ObservableObject {
         let energy = kcal, sp = self.sport
         result = "Speichere Training…"
         Task { @MainActor in
+            // Zuerst in der App speichern, Apple Health danach getrennt
+            WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init))
+            Badges.shared.record(.workout)
+            Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
+            Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(end.timeIntervalSince(s)), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
+            XP.shared.workout(minutes: end.timeIntervalSince(s) / 60, meters: dist ?? 0)
+            let mins = Int(self.elapsed / 60)
+            self.result = "Gespeichert: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
+            if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }
             do {
                 try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType)
-                Badges.shared.record(.workout)
-                Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
-                Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(end.timeIntervalSince(s)), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
-                XP.shared.workout(minutes: end.timeIntervalSince(s) / 60, meters: dist ?? 0)
-                let mins = Int(self.elapsed / 60)
-                self.result = "Gespeichert in Apple Health: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
-                if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }
+                self.result += ". Auch in Apple Health."
             } catch {
-                self.result = "Apple Health: \(error.localizedDescription)"
+                self.result += ". Apple Health hat es nicht angenommen (\(error.localizedDescription)), in DigiFit ist es gespeichert."
             }
         }
+    }
+}
+
+
+/// Alle beendeten Trainings in der App (unabhängig von Apple Health)
+struct LoggedWorkout: Codable, Identifiable {
+    var id: String { "\(kind)-\(Int(start.timeIntervalSince1970))" }
+    let kind: String
+    let start: Date
+    let end: Date
+    let kcal: Double
+    let meters: Double?
+    let avgHR: Double?
+    let maxHR: Double?
+}
+
+enum WorkoutLog {
+    static func all() -> [LoggedWorkout] { Storage.load("workouts.json", as: [LoggedWorkout].self) ?? [] }
+    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?) {
+        var list = all()
+        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR)
+        guard !list.contains(where: { $0.id == w.id }) else { return }
+        list.append(w)
+        Storage.save(list, "workouts.json")
     }
 }

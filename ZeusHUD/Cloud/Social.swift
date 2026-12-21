@@ -144,10 +144,10 @@ extension Cloud {
 
     // Live-Standort (nur nach Zustimmung, endet automatisch mit dem Training)
     func sendLive(_ l: CLLocation, bpm: Int?, sport: String, meters: Double, started: Date) {
-        guard loggedIn else { return }
+        guard loggedIn, Pro.shared.isPro else { return }
         var row: [String: Any] = ["lat": l.coordinate.latitude, "lon": l.coordinate.longitude, "sport": sport, "meters": meters,
                                   "started_at": Social.iso(started), "updated_at": Social.iso(Date())]
-        if let bpm { row["bpm"] = bpm }
+        if let bpm, Consent.shared.health { row["bpm"] = bpm }
         Task { _ = try? await raw("/rest/v1/live_positions?on_conflict=user_id", method: "POST", body: [row], prefer: "resolution=merge-duplicates,return=minimal") }
     }
     func stopLive() {

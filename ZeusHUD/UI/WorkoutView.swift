@@ -18,7 +18,7 @@ struct WorkoutView: View {
                     HStack {
                         Text("TRAINING").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
                         Spacer()
-                        if !session.running { Button("ZURÜCK") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 110) }
+                        Button(session.running ? "MINIMIEREN" : "ZURÜCK") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: session.running ? 130 : 110)
                     }
                     if session.running { live } else { setup }
                     if !session.result.isEmpty {

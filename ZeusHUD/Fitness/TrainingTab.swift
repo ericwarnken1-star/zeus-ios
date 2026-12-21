@@ -202,7 +202,6 @@ struct GymView: View {
     @State private var tip = ""
     @State private var busy = false
     @State private var selected: Equipment?
-    @State private var key = GymVision.apiKey
     @State private var showKey = false
 
     var body: some View {
@@ -234,14 +233,8 @@ struct GymView: View {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
                             ForEach(Catalog.equipment) { e in Button(e.name.uppercased()) { selected = e }.buttonStyle(HUDButtonStyle()) }
                         }
-                        DisclosureGroup(isExpanded: $showKey) {
-                            VStack(alignment: .leading, spacing: 8) {
-                                Text("Bist du angemeldet, erkennt der Coach das Gerät automatisch und erklärt es dir. Ohne Konto geht es kostenlos auf dem iPhone, oder genauer mit einem eigenen Claude-Schlüssel (ca. 1 Cent pro Foto).")
-                                    .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                                SecureField("sk-ant-…", text: $key).textFieldStyle(.roundedBorder)
-                                Button("SPEICHERN") { GymVision.apiKey = key }.buttonStyle(HUDButtonStyle())
-                            }
-                        } label: { Text("KI-ERKENNUNG (OPTIONAL)").font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                        Text("Bist du angemeldet und hast der KI zugestimmt, erkennt der Coach das Gerät und erklärt es dir. Sonst erkennt das iPhone es selbst, ohne dass das Foto das Gerät verlässt.")
+                            .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     }
                     .padding(16)
                 }

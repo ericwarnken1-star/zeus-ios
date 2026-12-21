@@ -26,7 +26,11 @@ final class Pro: ObservableObject {
 
     @Published private(set) var info: PlanInfo?
     @Published private(set) var checked: Date?
-    @Published var paywall = false
+    /// Pro-Seite über allem zeigen
+    var paywall: Bool {
+        get { false }
+        set { if newValue, !Screenshots.active { TopPresenter.present(ProView(showClose: true)) } }
+    }
     @Published var loading = false
 
     static let monthly = "https://buy.stripe.com/test_fZu4gs2mN8khaymdlF1Nu04"
@@ -134,7 +138,6 @@ struct ProView: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @Environment(\.openURL) private var openURL
-    @Environment(\.dismiss) private var dismiss
     @State private var showAccount = false
     var showClose = false
 
@@ -159,7 +162,7 @@ struct ProView: View {
                     HStack {
                         Text("DIGIFIT PRO").font(HUDFont.display(20, black: true)).foregroundColor(Palette.text)
                         Spacer()
-                        if showClose { Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
+                        if showClose { Button("FERTIG") { TopPresenter.close() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                     }
                     if let feature {
                         HStack(spacing: 10) {

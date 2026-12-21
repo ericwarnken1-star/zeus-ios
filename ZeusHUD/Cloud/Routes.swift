@@ -73,6 +73,8 @@ enum RouteMath {
 
 extension Cloud {
     func shareRoute(title: String, description: String, kind: String, friendsOnly: Bool, path: [CLLocation], hideEnds: Bool) async -> Bool {
+        guard Pro.shared.isPro else { status = "Routen teilen gehört zu DigiFit Pro."; return false }
+        guard Consent.shared.allowsUpload() else { status = "Ohne deine Einwilligung wird nichts hochgeladen (Mehr › Datenschutz)."; return false }
         let pts = RouteMath.trim(RouteMath.simplify(path), meters: hideEnds ? 200 : 0)
         guard pts.count > 2, let first = pts.first else { status = "Strecke zu kurz zum Teilen."; return false }
         let body: [String: Any] = [
@@ -125,6 +127,7 @@ extension Cloud {
 
     /// Versuch speichern; gibt (Platz, neuer persönlicher Rekord, Streckenrekord) zurück
     func addAttempt(route: SharedRoute, start: Date, seconds: Int, avgHR: Double?) async -> String? {
+        guard Pro.shared.isPro, Consent.shared.allowsUpload() else { return nil }
         let before = await routeLeaderboard(route.id)
         let myBest = before.first { $0.user_id == session?.userID }?.best_s
         var body: [String: Any] = ["route_id": route.id, "duration_s": seconds, "started_at": ISO8601DateFormatter().string(from: start)]

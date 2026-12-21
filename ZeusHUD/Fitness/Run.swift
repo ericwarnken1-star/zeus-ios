@@ -154,26 +154,29 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         result = "Speichere…"
         say("Training beendet")
         Task { @MainActor in
+            // Zuerst in der App speichern, Apple Health danach getrennt: lehnt Health ab, ist das Training trotzdem da
+            let hrs = samples.map(\.v)
+            let avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count)
+            WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max())
+            Badges.shared.record(.workout)
+            if let done = self.onSaved { done() }
+            var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", dist / 1000, Int(self.elapsed / 60), Int(energy))
+            if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
+                if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
+            } else if self.followRoute != nil {
+                text += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
+            }
+            Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
+                                       avgHR: avg.map(Int.init), maxHR: hrs.max().map(Int.init), meters: dist)
+            Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
+            Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(self.elapsed), meters: dist, kcal: energy, avgHR: avg)
+            XP.shared.workout(minutes: self.elapsed / 60, meters: dist)
+            self.result = text
             do {
                 try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts, distanceType: k.distanceType)
-                Badges.shared.record(.workout)
-                if let done = self.onSaved { done() }
-                if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
-                    let avg = samples.isEmpty ? nil : samples.map(\.v).reduce(0, +) / Double(samples.count)
-                    if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { self.result += "\n" + msg }
-                } else if self.followRoute != nil {
-                    self.result += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
-                }
-                let hrs = samples.map(\.v)
-                Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
-                                           avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: dist)
-                Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
-                Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(self.elapsed), meters: dist, kcal: energy,
-                                        avgHR: hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count))
-                XP.shared.workout(minutes: self.elapsed / 60, meters: dist)
-                self.result = String(format: "Gespeichert in Apple Health: %.2f km, %d min, %d kcal, mit Karte", dist / 1000, Int(self.elapsed / 60), Int(energy))
+                self.result += "\nAuch in Apple Health, mit Karte."
             } catch {
-                self.result = "Apple Health: \(error.localizedDescription)"
+                self.result += "\nApple Health hat es nicht angenommen (\(error.localizedDescription)). In DigiFit ist es gespeichert."
             }
         }
     }
@@ -251,7 +254,7 @@ struct RunView: View {
                 HStack {
                     Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
                     Spacer()
-                    if !run.running { Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
+                    Button(run.running ? "MINIMIEREN" : "FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
                 }
                 if let f = follow { Text("\(f.icon) \(f.title.uppercased())").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints)

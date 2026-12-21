@@ -55,7 +55,6 @@ struct ContentView: View {
                 .frame(maxWidth: 480)
                 .frame(maxWidth: .infinity)
             }
-            if w.phoneAlarm { phoneAlarm }
         }
         .sheet(isPresented: $showScan) { scanSheet }
         .fullScreenCover(isPresented: $showWorkout) {
@@ -368,13 +367,19 @@ struct ContentView: View {
     }
 
     // MARK: Uhr sucht Handy
-    private var phoneAlarm: some View {
+}
+
+/// „Hier bin ich!“ über allem, wenn die Uhr das iPhone sucht
+struct PhoneAlarmView: View {
+    @Environment(\.palette) var pal
+    var body: some View {
         ZStack {
-            Color.black.opacity(0.85).ignoresSafeArea()
+            Color.black.opacity(0.9).ignoresSafeArea()
             VStack(spacing: 20) {
                 Text("HIER BIN ICH!").font(HUDFont.display(30, black: true)).foregroundColor(pal.hot).shadow(color: pal.hot, radius: 12)
-                Text("Deine Uhr sucht dieses iPhone.").font(HUDFont.body(18))
-                Button("OK") { w.setPhoneAlarm(false) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 160)
+                Text("Deine Uhr sucht dieses iPhone.").font(HUDFont.body(18)).foregroundColor(.white)
+                Button("STOPP") { WatchManager.current?.setPhoneAlarm(false); TopPresenter.close(tag: "alarm") }
+                    .buttonStyle(HUDButtonStyle(filled: true)).frame(width: 160)
             }
         }
     }

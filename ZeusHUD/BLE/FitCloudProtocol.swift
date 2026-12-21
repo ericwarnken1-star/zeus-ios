@@ -184,7 +184,7 @@ enum FC {
                 let kcal = ext ? Double(Int(b[o + 4]) << 8 | Int(b[o + 5])) / 1000 : 0
                 pts.append(StepBlock(t: t, seconds: max(60, step), steps: st, meters: dist, kcal: kcal)); n += 1
             }
-            h.steps.merge(pts)
+            h.steps.merge(pts, limit: HistoryLimit.steps)
         case 2: // Schlaf
             let neu = feature(268, info: info), rem = feature(523, info: info)
             func stage(_ raw: UInt8) -> SleepStage? {
@@ -209,13 +209,13 @@ enum FC {
                 }
             }
             n = segs.count
-            h.sleep.merge(mergeAdjacent(segs))
-        case 3:   var p: [Sample] = []; iterate(b, type: 3, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.hr.merge(p)
-        case 131: var p: [Sample] = []; iterate(b, type: 131, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.hr.merge(p)
-        case 4:   var p: [Sample] = []; iterate(b, type: 4, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.spo2.merge(p)
-        case 132: var p: [Sample] = []; iterate(b, type: 132, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.spo2.merge(p)
-        case 18:  var p: [Sample] = []; iterate(b, type: 18, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.stress.merge(p)
-        case 146: var p: [Sample] = []; iterate(b, type: 146, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.stress.merge(p)
+            h.sleep.merge(mergeAdjacent(segs), limit: HistoryLimit.sleep)
+        case 3:   var p: [Sample] = []; iterate(b, type: 3, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.hr.merge(p, limit: HistoryLimit.hr)
+        case 131: var p: [Sample] = []; iterate(b, type: 131, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.hr.merge(p, limit: HistoryLimit.hr)
+        case 4:   var p: [Sample] = []; iterate(b, type: 4, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.spo2.merge(p, limit: HistoryLimit.spo2)
+        case 132: var p: [Sample] = []; iterate(b, type: 132, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.spo2.merge(p, limit: HistoryLimit.spo2)
+        case 18:  var p: [Sample] = []; iterate(b, type: 18, size: 1) { t, o, _ in if b[o] > 0 { p.append(point(t, Int(b[o]))) } }; h.stress.merge(p, limit: HistoryLimit.stress)
+        case 146: var p: [Sample] = []; iterate(b, type: 146, size: 5) { _, o, _ in if b[o + 4] > 0 { p.append(point(secondTs(b, o), Int(b[o + 4]))) } }; h.stress.merge(p, limit: HistoryLimit.stress)
         default: break
         }
         return n

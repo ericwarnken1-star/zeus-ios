@@ -105,15 +105,18 @@ final class HealthExporter {
         var samples: [HKSample] = []
         var counts: [String: Int] = [:]
         func add(_ s: HKSample, _ name: String) { samples.append(s); counts[name, default: 0] += 1 }
+        // Aus Apple Health importierte Tage nie zurückschreiben
+        let impHR = ImportedDays.get("hr"), impSpo = ImportedDays.get("spo2"), impSteps = ImportedDays.get("steps"), impSleep = ImportedDays.get("sleep")
+        func own(_ d: Date, _ set: Set<Int>) -> Bool { !set.contains(ImportedDays.key(d)) }
 
-        for p in h.hr where p.t > since { add(quantity(.heartRate, bpm, p.v, p.t, kind: "hr"), "Puls") }
+        for p in h.hr where p.t > since && own(p.t, impHR) { add(quantity(.heartRate, bpm, p.v, p.t, kind: "hr"), "Puls") }
         for p in live.restingHR where p.t > since { add(quantity(.restingHeartRate, bpm, p.v, p.t, kind: "rhr"), "Ruhepuls") }
-        for p in h.spo2 where p.t > since && p.v > 50 && p.v <= 100 {
+        for p in h.spo2 where p.t > since && own(p.t, impSpo) && p.v > 50 && p.v <= 100 {
             add(quantity(.oxygenSaturation, .percent(), p.v / 100, p.t, kind: "spo2"), "SpO₂")
         }
         for p in live.resp where p.t > since { add(quantity(.respiratoryRate, bpm, p.v, p.t, kind: "resp"), "Atmung") }
 
-        for s in h.steps where s.t > since {
+        for s in h.steps where s.t > since && own(s.t, impSteps) {
             let end = s.t.addingTimeInterval(s.seconds)
             add(quantity(.stepCount, .count(), Double(s.steps), s.t, end, kind: "steps"), "Schritte")
             if s.meters > 0 { add(quantity(.distanceWalkingRunning, .meter(), s.meters, s.t, end, kind: "dist"), "Distanz") }
@@ -130,7 +133,7 @@ final class HealthExporter {
         }
 
         let sleepType = HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!
-        for s in h.sleep where s.end > since {
+        for s in h.sleep where s.end > since && own(s.t, impSleep) {
             let value: HKCategoryValueSleepAnalysis
             switch s.stage {
             case .deep: value = .asleepDeep

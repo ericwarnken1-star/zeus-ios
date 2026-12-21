@@ -80,7 +80,16 @@ enum HealthImporter {
             ($0 as? HKQuantitySample).map { Sample(t: $0.startDate, v: $0.quantity.doubleValue(for: bpm)) }
         }
         progress("Schlaf…")
-        let sleepList = await samples(HKCategoryType(.sleepAnalysis), from: from)
+        // Mehrere Schlafquellen (Uhr, iPhone, Ringe …) nicht addieren: pro Nacht nur die Quelle mit dem meisten Schlaf
+        let allSleep = await samples(HKCategoryType(.sleepAnalysis), from: from).compactMap { $0 as? HKCategorySample }
+        func night(_ c: HKCategorySample) -> Int { ImportedDays.key(c.startDate.addingTimeInterval(12 * 3600)) }
+        var best: [Int: (String, Double)] = [:]
+        var totals: [Int: [String: Double]] = [:]
+        for c in allSleep where c.value != HKCategoryValueSleepAnalysis.inBed.rawValue {
+            totals[night(c), default: [:]][c.sourceRevision.source.bundleIdentifier, default: 0] += c.endDate.timeIntervalSince(c.startDate)
+        }
+        for (n, m) in totals { if let top = m.max(by: { $0.value < $1.value }) { best[n] = (top.key, top.value) } }
+        let sleepList = allSleep.filter { best[night($0)]?.0 == $0.sourceRevision.source.bundleIdentifier }
         h.sleep = sleepList.compactMap { s -> SleepSegment? in
             guard let c = s as? HKCategorySample else { return nil }
             let stage: SleepStage

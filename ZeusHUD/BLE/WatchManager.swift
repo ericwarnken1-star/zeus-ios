@@ -88,8 +88,12 @@ final class WatchManager: NSObject, ObservableObject {
 
     private let savedIDKey = "zeus.peripheral"
 
+    /// Für Fenster, die über allem erscheinen (Zustimmung, Pro)
+    static weak var current: WatchManager?
+
     override init() {
         super.init()
+        WatchManager.current = self
         central = CBCentralManager(delegate: self, queue: nil,
                                    options: [CBCentralManagerOptionRestoreIdentifierKey: "zeus.central",
                                              CBCentralManagerOptionShowPowerAlertKey: true])
@@ -261,7 +265,7 @@ final class WatchManager: NSObject, ObservableObject {
                 if d[o + 4] > 0 {
                     restingHR = Int(d[o + 4])
                     checkRestingHR(Int(d[o + 4]))
-                    live.restingHR.merge([Sample(t: FC.secondTs(d, o), v: Double(d[o + 4]))])
+                    live.restingHR.merge([Sample(t: FC.secondTs(d, o), v: Double(d[o + 4]))], limit: 40_000)
                     saveLive(); break
                 }
                 o -= 5
@@ -302,11 +306,11 @@ final class WatchManager: NSObject, ObservableObject {
             if d[7] > 0 { spo2 = Int(d[7]) }
             if d.count > 9, d[8] > 0, d[9] > 0 {
                 bp = (Int(d[9]), Int(d[8]))
-                logLive { $0.bp.merge([BloodPressure(t: Date(), sys: Int(d[9]), dia: Int(d[8]))]) }
+                logLive { $0.bp.merge([BloodPressure(t: Date(), sys: Int(d[9]), dia: Int(d[8]))], limit: 40_000) }
             }
             if d.count > 10, d[10] > 0 {
                 resp = Int(d[10])
-                logLive { $0.resp.merge([Sample(t: Date(), v: Double(d[10]))]) }
+                logLive { $0.resp.merge([Sample(t: Date(), v: Double(d[10]))], limit: 40_000) }
             }
             let sIdx = d.count == 12 ? 11 : d.count >= 17 ? 16 : -1
             if sIdx > 0, d[sIdx] > 0 { stress = Int(d[sIdx]) }
@@ -353,8 +357,14 @@ final class WatchManager: NSObject, ObservableObject {
     }
     private func saveLive() { Storage.save(live, "live.json") }
 
+    private var bpmStale: Timer?
     private func setBPM(_ v: Int) {
         bpm = v
+        // Kommt 45 Sekunden kein neuer Wert, gilt der Puls als unbekannt (kein alter Wert bleibt stehen)
+        bpmStale?.invalidate()
+        bpmStale = Timer.scheduledTimer(withTimeInterval: 45, repeats: false) { [weak self] _ in
+            Task { @MainActor in self?.bpm = nil }
+        }
         let n = Notifier.shared
         if !demo, n.highHR, v >= n.highHRLimit {
             n.post("Hoher Puls: \(v) BPM", "Dein Puls liegt über \(n.highHRLimit). Kurz durchatmen?", id: "hr", minGap: 15 * 60)
@@ -456,7 +466,12 @@ final class WatchManager: NSObject, ObservableObject {
     func setPhoneAlarm(_ on: Bool) {
         phoneAlarm = on
         beepTimer?.invalidate()
+        Task { @MainActor in
+            if on { TopPresenter.present(PhoneAlarmView(), blocking: true, tag: "alarm") } else { TopPresenter.close(tag: "alarm") }
+        }
         guard on else { return }
+        // Nach 30 Sekunden von selbst aufhören
+        DispatchQueue.main.asyncAfter(deadline: .now() + 30) { [weak self] in if self?.phoneAlarm == true { self?.setPhoneAlarm(false) } }
         let beep = { AudioServicesPlayAlertSound(SystemSoundID(1005)) }
         beep()
         beepTimer = Timer.scheduledTimer(withTimeInterval: 1.2, repeats: true) { _ in beep() }
@@ -514,8 +529,12 @@ final class WatchManager: NSObject, ObservableObject {
     /// Übernimmt importierte Vergangenheit (Apple Health, Dateien) in den Verlauf
     func importHistory(_ h: HistoryData, live l: LiveLog) {
         var x = history
-        x.hr.merge(h.hr, limit: 250_000); x.spo2.merge(h.spo2, limit: 100_000); x.stress.merge(h.stress)
-        x.steps.merge(h.steps, limit: 150_000); x.sleep.merge(h.sleep, limit: 100_000)
+        // Nur Tage ohne Uhrdaten übernehmen, sonst zählen Schritte und Schlaf doppelt
+        x.hr.merge(ImportedDays.fresh(h.hr, existing: x.hr, kind: "hr"), limit: HistoryLimit.hr)
+        x.spo2.merge(ImportedDays.fresh(h.spo2, existing: x.spo2, kind: "spo2"), limit: HistoryLimit.spo2)
+        x.stress.merge(ImportedDays.fresh(h.stress, existing: x.stress, kind: "stress"), limit: HistoryLimit.stress)
+        x.steps.merge(ImportedDays.fresh(h.steps, existing: x.steps, kind: "steps"), limit: HistoryLimit.steps)
+        x.sleep.merge(ImportedDays.fresh(h.sleep, existing: x.sleep, kind: "sleep"), limit: HistoryLimit.sleep)
         history = x
         Storage.save(history, "history.json")
         var y = live
@@ -710,6 +729,7 @@ extension WatchManager: CBCentralManagerDelegate {
         timers.forEach { $0.invalidate() }; timers = []
         writeChar = nil; loggedIn = false
         sync.type = -1; syncTimer?.invalidate()
+        bpmStale?.invalidate(); bpm = nil
         addLog("Getrennt")
         if UserDefaults.standard.string(forKey: savedIDKey) != nil {
             // automatisch wieder verbinden, sobald die Uhr zurück ist

@@ -50,7 +50,7 @@ extension SleepSegment: Timestamped {}
 
 extension Array where Element: Timestamped {
     /// Fügt neue Einträge ohne Dubletten (gleicher Zeitpunkt) hinzu und hält die Liste sortiert und begrenzt.
-    mutating func merge(_ items: [Element], limit: Int = 40_000) {
+    mutating func merge(_ items: [Element], limit: Int) {
         var seen = Set(map { $0.t.timeIntervalSince1970 })
         for i in items where !seen.contains(i.t.timeIntervalSince1970) {
             append(i); seen.insert(i.t.timeIntervalSince1970)
@@ -84,9 +84,38 @@ enum Storage {
         guard let d = try? Data(contentsOf: dir.appendingPathComponent(name)) else { return nil }
         return try? JSONDecoder().decode(T.self, from: d)
     }
+    /// Nach dem Wiederherstellen einer Sicherung: nichts mehr schreiben bis zum Neustart
+    static var frozen = false
     static func save<T: Encodable>(_ value: T, _ name: String) {
-        guard let d = try? JSONEncoder().encode(value) else { return }
+        guard !frozen, let d = try? JSONEncoder().encode(value) else { return }
         try? d.write(to: dir.appendingPathComponent(name), options: .atomic)
     }
     static func url(_ name: String) -> URL { dir.appendingPathComponent(name) }
+}
+
+
+/// Höchstzahl gespeicherter Werte je Datenart (eine Stelle für Uhr-Abgleich und Import)
+enum HistoryLimit {
+    static let hr = 250_000
+    static let spo2 = 100_000
+    static let stress = 100_000
+    static let steps = 150_000
+    static let sleep = 100_000
+}
+
+/// Tage, die aus Apple Health importiert wurden (je Datenart). Diese Werte werden nie zurück nach Apple Health geschrieben.
+enum ImportedDays {
+    static func key(_ d: Date) -> Int { Int(Calendar.current.startOfDay(for: d).timeIntervalSince1970) }
+    static func get(_ kind: String) -> Set<Int> { Set(UserDefaults.standard.array(forKey: "import.days.\(kind)") as? [Int] ?? []) }
+    static func add(_ kind: String, _ days: Set<Int>) {
+        UserDefaults.standard.set(Array(get(kind).union(days)), forKey: "import.days.\(kind)")
+    }
+    /// Nur Werte von Tagen übernehmen, an denen die Uhr nichts aufgezeichnet hat
+    static func fresh<T: Timestamped>(_ items: [T], existing: [T], kind: String) -> [T] {
+        let imported = get(kind)
+        let watchDays = Set(existing.map { key($0.t) }).subtracting(imported)
+        let out = items.filter { !watchDays.contains(key($0.t)) }
+        add(kind, Set(out.map { key($0.t) }))
+        return out
+    }
 }
