@@ -163,6 +163,7 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
       <button data-v="uebersicht">Übersicht</button>
       <button data-v="nutzer">Nutzer</button>
       <button data-v="routen">Routen</button>
+      <button data-v="community">Community</button>
       <button data-v="coach">Coach</button>
       <button data-v="vorschau">App-Vorschau</button>
     </nav>
@@ -193,6 +194,18 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
     <div class="card glass scroll"><h2>Bewertungen und Kommentare</h2>
       <table class="stack" style="margin-top:10px"><thead><tr><th>Route</th><th>Von</th><th>Sterne</th><th>Kommentar</th><th>Datum</th><th></th></tr></thead>
       <tbody id="tRatings"></tbody></table></div>
+  </section>
+
+  <section class="view" id="v-community">
+    <div class="head"><h1>Community</h1><button class="ghost" data-reload>Aktualisieren</button></div>
+    <div class="grid" id="comKpis"></div>
+    <div class="card glass scroll"><h2>Kommentare</h2><h3>neueste zuerst</h3>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Von</th><th>Kommentar</th><th>Zu Beitrag</th><th>Datum</th><th></th></tr></thead><tbody id="tComments"></tbody></table></div>
+    <div class="card glass scroll"><h2>Feed-Beiträge</h2>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Von</th><th>Beitrag</th><th>Werte</th><th>Kudos</th><th>Kommentare</th><th>Datum</th><th></th></tr></thead><tbody id="tPosts"></tbody></table></div>
+    <div class="card glass scroll"><h2>Challenges</h2>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Titel</th><th>Von</th><th>Wertung</th><th>Zeitraum</th><th>Teilnehmer</th><th>Status</th><th></th></tr></thead><tbody id="tChall"></tbody></table></div>
+    <p class="dim" style="margin-top:14px">Live-Positionen werden hier bewusst nicht angezeigt.</p>
   </section>
 
   <section class="view" id="v-coach">
@@ -321,7 +334,7 @@ sb.auth.onAuthStateChange(ev => {
 });
 
 // ---------- Navigation ----------
-const VIEWS = ['uebersicht','nutzer','routen','coach','vorschau'];
+const VIEWS = ['uebersicht','nutzer','routen','community','coach','vorschau'];
 function route() {
   let v = location.hash.slice(1); if (!VIEWS.includes(v)) v = 'uebersicht';
   if (!me) { if (v === 'vorschau') previewOnly(); return; }
@@ -353,11 +366,12 @@ $('zoom').addEventListener('click', e => { if (e.target.id === 'zoom') $('zoom')
 
 // ---------- Daten ----------
 async function loadAll(manual) {
-  const [s, u, r, ra] = await Promise.all([sb.rpc('admin_stats'), sb.rpc('admin_users'), sb.rpc('admin_routes'), sb.rpc('admin_ratings')]);
-  const err = [s, u, r, ra].find(x => x.error);
+  const [s, u, r, ra, s2, fp, fc, ch] = await Promise.all([sb.rpc('admin_stats'), sb.rpc('admin_users'), sb.rpc('admin_routes'), sb.rpc('admin_ratings'),
+    sb.rpc('admin_stats2'), sb.rpc('admin_feed'), sb.rpc('admin_comments'), sb.rpc('admin_challenges')]);
+  const err = [s, u, r, ra, s2, fp, fc, ch].find(x => x.error);
   if (err) return toast('Fehler beim Laden: ' + err.error.message, true);
   stats = s.data; users = u.data || [];
-  renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach();
+  renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach(); renderCommunity(s2.data || {}, fp.data || [], fc.data || [], ch.data || []);
   if (manual) toast('Aktualisiert');
 }
 
@@ -517,6 +531,42 @@ $('tRatings').addEventListener('click', async e => {
   if (!await dialog('Bewertung entfernen?', `<p>Bewertung von ${esc(x.user_name)} zu „${esc(x.route_title)}“ entfernen.</p>`, [{t:'Entfernen', cls:'danger', v:1}])) return;
   const { error } = await sb.rpc('admin_delete_rating', { r: x.route_id, u: x.user_id });
   error ? toast(error.message, true) : (toast('Bewertung entfernt'), loadAll());
+});
+
+// ---------- Community ----------
+const METRIC = { steps: 'Schritte', kcal: 'Kalorien', distance_m: 'Strecke', workout_minutes: 'Trainingsminuten' };
+let posts = [], comments = [], challs = [];
+function renderCommunity(s2, fp, fc, ch) {
+  posts = fp; comments = fc; challs = ch;
+  $('comKpis').innerHTML = [
+    kpi('Feed-Beiträge', nf.format(s2.posts || 0), `${s2.posts_7d || 0} in 7 Tagen`),
+    kpi('Kommentare', nf.format(s2.comments || 0), `${nf.format(s2.kudos || 0)} Kudos`),
+    kpi('Challenges laufend', nf.format(s2.challenges_running || 0), `${ch.length} insgesamt`),
+    kpi('Wusel-Verbindungen', nf.format(s2.wusel_links || 0), 'aktiv'),
+  ].join('');
+  const del = (k, i) => `<button class="sm danger" data-del-${k}="${i}">Entfernen</button>`;
+  $('tComments').innerHTML = fc.length ? fc.map((x, i) => `<tr><td>${esc(x.user_name || '–')}</td><td>${esc(x.body)}</td><td>${esc(x.post_title || '–')}</td><td>${fmtD(x.created_at)}</td><td>${del('comment', i)}</td></tr>`).join('')
+    : '<tr><td colspan="5" class="empty">Noch keine Kommentare.</td></tr>';
+  $('tPosts').innerHTML = fp.length ? fp.map((x, i) => `<tr><td>${esc(x.user_name || '–')}</td><td><b>${esc(x.title || x.sport)}</b><br><span class="dim">${esc(x.sport)}</span></td>
+    <td>${x.duration_s ? Math.round(x.duration_s / 60) + ' Min.' : ''}${x.distance_m ? ' · ' + (x.distance_m / 1000).toLocaleString('de-DE', {maximumFractionDigits: 1}) + ' km' : ''}${x.kcal ? ' · ' + Math.round(x.kcal) + ' kcal' : ''}</td>
+    <td>${x.kudos}</td><td>${x.comments}</td><td>${fmtD(x.created_at)}</td><td>${del('post', i)}</td></tr>`).join('')
+    : '<tr><td colspan="7" class="empty">Noch keine Beiträge.</td></tr>';
+  const now = new Date();
+  $('tChall').innerHTML = ch.length ? ch.map((x, i) => { const a = new Date(x.starts_at), b = new Date(x.ends_at);
+    const st = now < a ? '<span class="tag a">geplant</span>' : now > b ? '<span class="tag">beendet</span>' : '<span class="tag g">läuft</span>';
+    return `<tr><td><b>${esc(x.title)}</b></td><td>${esc(x.creator_name || '–')}</td><td>${esc(METRIC[x.metric] || x.metric)}</td><td>${fmtD(x.starts_at)} bis ${fmtD(x.ends_at)}</td><td>${x.members}</td><td>${st}</td><td>${del('chall', i)}</td></tr>`; }).join('')
+    : '<tr><td colspan="7" class="empty">Noch keine Challenges.</td></tr>';
+}
+$('v-community').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  let fn, arg, title, text;
+  if (b.dataset.delComment) { const x = comments[+b.dataset.delComment]; fn = 'admin_delete_comment'; arg = x.id; title = 'Kommentar entfernen?'; text = `„${esc(x.body)}“ von ${esc(x.user_name)}`; }
+  else if (b.dataset.delPost) { const x = posts[+b.dataset.delPost]; fn = 'admin_delete_post'; arg = x.id; title = 'Beitrag entfernen?'; text = `„${esc(x.title || x.sport)}“ von ${esc(x.user_name)} mit allen Kudos und Kommentaren`; }
+  else if (b.dataset.delChall) { const x = challs[+b.dataset.delChall]; fn = 'admin_delete_challenge'; arg = x.id; title = 'Challenge löschen?'; text = `„${esc(x.title)}“ mit allen ${x.members} Teilnehmern`; }
+  else return;
+  if (!await dialog(title, `<p>${text} wird gelöscht.</p>`, [{t:'Entfernen', cls:'danger', v:1}])) return;
+  const { error } = await sb.rpc(fn, { r: arg });
+  error ? toast(error.message, true) : (toast('Entfernt'), loadAll());
 });
 
 // Start
