@@ -82,6 +82,8 @@ tr:hover td{background:rgba(255,255,255,.035)}
 .tag.g{color:var(--green);border-color:rgba(61,255,162,.4)} .tag.r{color:var(--red);border-color:rgba(255,77,106,.5)}
 .tag.a{color:var(--amber);border-color:rgba(255,178,61,.45)} .tag.c{color:var(--cyan);border-color:var(--edge2)}
 .acts{display:flex;gap:6px;flex-wrap:wrap}
+.badge:empty{display:none}.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:99px;background:var(--pink);color:#fff;font-size:13px;line-height:20px;text-align:center}
+.snap{white-space:pre-wrap;font-size:14px;color:var(--dim);max-width:420px}
 .empty{padding:30px;text-align:center;color:var(--dim)}
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .tools input{width:260px}
@@ -163,6 +165,8 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
       <button data-v="nutzer">Nutzer</button>
       <button data-v="routen">Routen</button>
       <button data-v="community">Community</button>
+      <button data-v="meldungen">Meldungen <span class="badge" id="bdRep"></span></button>
+      <button data-v="vertraege">Kündigungen <span class="badge" id="bdCon"></span></button>
       <button data-v="coach">Coach</button>
       <button data-v="vorschau">App-Vorschau</button>
     </nav>
@@ -205,6 +209,22 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
     <div class="card glass scroll"><h2>Challenges</h2>
       <table class="stack" style="margin-top:10px"><thead><tr><th>Titel</th><th>Von</th><th>Wertung</th><th>Zeitraum</th><th>Teilnehmer</th><th>Status</th><th></th></tr></thead><tbody id="tChall"></tbody></table></div>
     <p class="dim" style="margin-top:14px">Live-Positionen werden hier bewusst nicht angezeigt.</p>
+  </section>
+
+  <section class="view" id="v-meldungen">
+    <div class="head"><h1>Meldungen</h1>
+      <div class="tools"><select id="repStatus" aria-label="Status" style="width:200px"><option value="open">Offen</option><option value="removed">Entfernt</option><option value="dismissed">Abgelehnt</option><option value="">Alle</option></select>
+      <button class="ghost" data-reload>Aktualisieren</button></div></div>
+    <p class="dim" style="margin-top:0">Nutzer melden Beiträge, Kommentare, Routen oder Profile. „Inhalt entfernen“ löscht den Inhalt und schließt alle Meldungen dazu. „Ablehnen“ lässt ihn stehen.</p>
+    <div class="glass card scroll" style="margin-top:0"><table class="stack"><thead><tr><th>Art</th><th>Gemeldeter Inhalt</th><th>Von / gegen</th><th>Grund</th><th>Datum</th><th>Status</th><th></th></tr></thead><tbody id="tRep"></tbody></table></div>
+  </section>
+
+  <section class="view" id="v-vertraege">
+    <div class="head"><h1>Kündigungen und Widerrufe</h1><button class="ghost" data-reload>Aktualisieren</button></div>
+    <p class="dim" style="margin-top:0">Anfragen von der Webseite. Abos mit gleicher E-Mail kündigt der Server selbst über Stripe. Bei einem Widerruf erstattest du in Stripe und markierst die Anfrage dann als erledigt.</p>
+    <div class="glass card scroll" style="margin-top:0"><table class="stack"><thead><tr><th>Art</th><th>Wer</th><th>Details</th><th>Eingang</th><th>Wirksam</th><th>Bestätigungsmail</th><th>Status</th></tr></thead><tbody id="tCon"></tbody></table></div>
+    <div class="glass card scroll"><h2>Stripe-Aufgaben</h2><h3>Kündigungen, die der Server bei Stripe ausführt</h3>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Nr.</th><th>Aktion</th><th>Abo</th><th>Notiz</th><th>Angelegt</th><th>Status</th></tr></thead><tbody id="tTasks"></tbody></table></div>
   </section>
 
   <section class="view" id="v-coach">
@@ -333,7 +353,7 @@ sb.auth.onAuthStateChange(ev => {
 });
 
 // ---------- Navigation ----------
-const VIEWS = ['uebersicht','nutzer','routen','community','coach','vorschau'];
+const VIEWS = ['uebersicht','nutzer','routen','community','meldungen','vertraege','coach','vorschau'];
 function route() {
   let v = location.hash.slice(1); if (!VIEWS.includes(v)) v = 'uebersicht';
   if (!me) { if (v === 'vorschau') previewOnly(); return; }
@@ -367,10 +387,13 @@ $('zoom').addEventListener('click', e => { if (e.target.id === 'zoom') $('zoom')
 async function loadAll(manual) {
   const [s, u, r, ra, s2, fp, fc, ch] = await Promise.all([sb.rpc('admin_stats'), sb.rpc('admin_users'), sb.rpc('admin_routes'), sb.rpc('admin_ratings'),
     sb.rpc('admin_stats2'), sb.rpc('admin_feed'), sb.rpc('admin_comments'), sb.rpc('admin_challenges')]);
-  const err = [s, u, r, ra, s2, fp, fc, ch].find(x => x.error);
+  const [rp, rpOpen, cr, st] = await Promise.all([sb.rpc('admin_reports', { p_status: $('repStatus').value || null }), sb.rpc('admin_reports', { p_status: 'open' }),
+    sb.rpc('admin_contract_requests'), sb.rpc('admin_stripe_tasks')]);
+  const err = [s, u, r, ra, s2, fp, fc, ch, rp, rpOpen, cr, st].find(x => x.error);
   if (err) return toast('Fehler beim Laden: ' + err.error.message, true);
   stats = s.data; users = u.data || [];
   renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach(); renderCommunity(s2.data || {}, fp.data || [], fc.data || [], ch.data || []);
+  renderReports(rp.data || [], (rpOpen.data || []).length); renderContracts(cr.data || [], st.data || []);
   if (manual) toast('Aktualisiert');
 }
 
@@ -593,6 +616,73 @@ $('v-community').addEventListener('click', async e => {
   if (!await dialog(title, `<p>${text} wird gelöscht.</p>`, [{t:'Entfernen', cls:'danger', v:1}])) return;
   const { error } = await sb.rpc(fn, { r: arg });
   error ? toast(error.message, true) : (toast('Entfernt'), loadAll());
+});
+
+// ---------- Meldungen ----------
+const RKIND = { post: 'Beitrag', comment: 'Kommentar', route: 'Route', user: 'Profil' };
+const RSTAT = { open: '<span class="tag a">offen</span>', removed: '<span class="tag r">entfernt</span>', dismissed: '<span class="tag">abgelehnt</span>' };
+const uname = id => { const u = users.find(x => x.id === id); return u ? (u.username ? '@' + u.username : u.email) : (id ? 'gelöscht' : '–'); };
+function snapText(s) {
+  if (!s) return '';
+  if (typeof s !== 'object') return String(s);
+  const keys = ['title', 'body', 'comment', 'description', 'sport', 'username', 'display_name'];
+  const t = keys.filter(k => s[k]).map(k => s[k]).join(' · ');
+  return t || JSON.stringify(s).slice(0, 300);
+}
+let reports = [];
+function renderReports(list, openCount) {
+  reports = list; $('bdRep').textContent = openCount || '';
+  $('tRep').innerHTML = list.length ? list.map((x, i) => `<tr><td>${esc(RKIND[x.kind] || x.kind)}</td>
+    <td><div class="snap">${esc(snapText(x.snapshot))}</div></td>
+    <td>von ${esc(uname(x.reporter))}<br><span class="dim">gegen ${esc(uname(x.target_user))}</span></td>
+    <td>${esc(x.reason)}</td><td>${fmtD(x.created_at)}</td><td>${RSTAT[x.status] || esc(x.status)}</td>
+    <td>${x.status === 'open' ? `<div class="acts">
+      ${x.kind === 'user' ? `<button class="sm danger" data-rep="ban" data-i="${i}">Nutzer sperren</button><button class="sm" data-rep="done" data-i="${i}">Erledigt</button>`
+        : `<button class="sm danger" data-rep="remove" data-i="${i}">Inhalt entfernen</button>`}
+      <button class="sm ghost" data-rep="dismiss" data-i="${i}">Ablehnen</button></div>` : ''}</td></tr>`).join('')
+    : `<tr><td colspan="7" class="empty">${$('repStatus').value === 'open' ? 'Keine offenen Meldungen.' : 'Keine Meldungen.'}</td></tr>`;
+}
+$('repStatus').addEventListener('change', () => loadAll());
+$('tRep').addEventListener('click', async e => {
+  const b = e.target.closest('[data-rep]'); if (!b) return;
+  const x = reports[+b.dataset.i], a = b.dataset.rep;
+  if (a === 'remove' && !await dialog('Inhalt entfernen?', `<p>${esc(RKIND[x.kind])} „${esc(snapText(x.snapshot))}“ wird gelöscht.</p>`, [{t:'Entfernen', cls:'danger', v:1}])) return;
+  if (a === 'ban') {
+    if (!await dialog('Nutzer sperren?', `<p>${esc(uname(x.target_user))} kann sich dann nicht mehr anmelden. Du kannst die Sperre unter „Nutzer“ wieder aufheben.</p>`, [{t:'Sperren', cls:'danger', v:1}])) return;
+    try { await adminCall({ action: 'ban', id: x.target_user }); } catch (err) { return toast(err.message, true); }
+  }
+  b.disabled = true;
+  const { error } = await sb.rpc('admin_resolve_report', { r: x.id, p_remove: a !== 'dismiss' });
+  error ? toast(error.message, true) : (toast(a === 'dismiss' ? 'Meldung abgelehnt' : 'Erledigt'), loadAll());
+});
+
+// ---------- Kündigungen und Widerrufe ----------
+const CKIND = { kuendigung: 'Kündigung', widerruf: 'Widerruf' };
+const CTYPE = { ordentlich: 'ordentlich', ausserordentlich: 'fristlos' };
+let contracts = [];
+function renderContracts(list, tasks) {
+  contracts = list; $('bdCon').textContent = list.filter(x => !x.handled_at).length || '';
+  $('tCon').innerHTML = list.length ? list.map((x, i) => `<tr>
+    <td><b>${esc(CKIND[x.kind] || x.kind)}</b>${x.cancel_type ? `<br><span class="dim">${esc(CTYPE[x.cancel_type] || x.cancel_type)}</span>` : ''}</td>
+    <td>${esc(x.name || '–')}<br><span class="dim mono">${esc(x.email)}</span></td>
+    <td>${x.contract_ref ? 'Abo-Nr. ' + esc(x.contract_ref) + '<br>' : ''}${x.wanted_date ? 'Wunsch: ' + fmtD(x.wanted_date) + '<br>' : ''}${x.reason ? `<span class="dim">${esc(x.reason)}</span><br>` : ''}
+      <span class="dim">${(x.matched_subscriptions || []).length} Abo(s) gefunden</span>${x.note ? `<br>Notiz: ${esc(x.note)}` : ''}</td>
+    <td>${x.received_at ? new Date(x.received_at).toLocaleString('de-DE', {dateStyle:'short', timeStyle:'short'}) : '–'}</td>
+    <td>${fmtD(x.effective_at)}</td>
+    <td>${x.mail_error ? `<span class="tag r">Fehler</span><br><span class="dim">${esc(x.mail_error)}</span>` : x.mail_sent_at ? '<span class="tag g">gesendet</span>' : '<span class="tag a">offen</span>'}</td>
+    <td>${x.handled_at ? `<span class="tag g">erledigt</span><br><span class="dim">${fmtD(x.handled_at)}</span>` : `<button class="sm" data-con="${i}">Erledigt</button>`}</td></tr>`).join('')
+    : '<tr><td colspan="7" class="empty">Noch keine Kündigungen oder Widerrufe.</td></tr>';
+  $('tTasks').innerHTML = tasks.length ? tasks.map(t => `<tr><td>${esc(t.id)}</td><td>${esc({ cancel_now: 'sofort kündigen', cancel_at_period_end: 'zum Laufzeitende kündigen' }[t.action] || t.action)}</td><td class="mono">${esc(t.subscription_id || '–')}</td><td>${esc(t.note || '')}</td>
+    <td>${fmtD(t.created_at)}</td><td>${t.done_at ? '<span class="tag g">erledigt</span>' : t.error ? `<span class="tag r">Fehler (${esc(t.tries)}×)</span><br><span class="dim">${esc(t.error)}</span>` : '<span class="tag a">wartet</span>'}</td></tr>`).join('')
+    : '<tr><td colspan="6" class="empty">Keine Stripe-Aufgaben.</td></tr>';
+}
+$('tCon').addEventListener('click', async e => {
+  const b = e.target.closest('[data-con]'); if (!b) return;
+  const x = contracts[+b.dataset.con];
+  const note = await dialog('Als erledigt markieren', `<p>${esc(CKIND[x.kind] || x.kind)} von ${esc(x.email)}.</p><label for="dNote">Notiz (optional, z. B. „erstattet am …“)</label><input id="dNote" autocomplete="off">`, [{t:'Erledigt', read: () => $('dNote').value.trim() || ' '}]);
+  if (!note) return;
+  const { error } = await sb.rpc('admin_contract_handled', { r: x.id, p_note: note.trim() || null });
+  error ? toast(error.message, true) : (toast('Als erledigt markiert'), loadAll());
 });
 
 // Start
