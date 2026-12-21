@@ -26,7 +26,7 @@ final class HealthReader: ObservableObject {
         let ids: [HKQuantityTypeIdentifier] = [.stepCount, .distanceWalkingRunning, .activeEnergyBurned, .heartRate,
                                                .restingHeartRate, .oxygenSaturation, .respiratoryRate,
                                                .bloodPressureSystolic, .bloodPressureDiastolic, .bodyMass, .bodyFatPercentage,
-                                               .dietaryEnergyConsumed, .heartRateVariabilitySDNN]
+                                               .dietaryEnergyConsumed, .heartRateVariabilitySDNN, .vo2Max]
         var s = Set<HKObjectType>(ids.map { HKQuantityType.quantityType(forIdentifier: $0)! })
         s.insert(HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!)
         s.insert(HKObjectType.workoutType())

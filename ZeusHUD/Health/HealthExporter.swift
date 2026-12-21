@@ -1,3 +1,4 @@
+import CoreLocation
 import Foundation
 import HealthKit
 
@@ -30,7 +31,8 @@ final class HealthExporter {
          q.quantityType(forIdentifier: .dietaryWater)!,
          q.quantityType(forIdentifier: .bodyMass)!,
          q.quantityType(forIdentifier: .bodyFatPercentage)!,
-         HKCategoryType.categoryType(forIdentifier: .mindfulSession)!]
+         HKCategoryType.categoryType(forIdentifier: .mindfulSession)!,
+         HKSeriesType.workoutRoute()]
     }
 
     func requestAuthorization() async throws {
@@ -60,11 +62,11 @@ final class HealthExporter {
     }
 
     /// Speichert ein Training aus dem Trainings-Modus als Workout.
-    func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample]) async throws {
+    func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = []) async throws {
         try await requestAuthorization()
         let conf = HKWorkoutConfiguration()
         conf.activityType = kind
-        conf.locationType = .unknown
+        conf.locationType = route.isEmpty ? .unknown : .outdoor
         let builder = HKWorkoutBuilder(healthStore: store, configuration: conf, device: device)
         try await builder.beginCollection(at: start)
         let bpm = HKUnit.count().unitDivided(by: .minute())
@@ -73,7 +75,19 @@ final class HealthExporter {
         if let meters, meters > 0 { samples.append(quantity(.distanceWalkingRunning, .meter(), meters, start, end, kind: "wdist")) }
         if !samples.isEmpty { try await builder.addSamples(samples) }
         try await builder.endCollection(at: end)
-        _ = try await builder.finishWorkout()
+        let workout = try await builder.finishWorkout()
+        if let workout, !route.isEmpty {
+            let rb = HKWorkoutRouteBuilder(healthStore: store, device: device)
+            try await rb.insertRouteData(route)
+            _ = try await rb.finishRoute(with: workout, metadata: nil)
+        }
+    }
+
+    /// Achtsamkeitsminuten (Atemübung)
+    func saveMindful(start: Date, end: Date) async throws {
+        try await requestAuthorization()
+        let s = HKCategorySample(type: HKCategoryType(.mindfulSession), value: HKCategoryValue.notApplicable.rawValue, start: start, end: end)
+        try await store.save(s)
     }
 
     /// Exportiert alles, was seit dem letzten Export (minus 1 Tag Überlappung) dazugekommen ist.

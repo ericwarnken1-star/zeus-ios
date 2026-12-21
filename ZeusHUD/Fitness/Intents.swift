@@ -1,0 +1,50 @@
+import AppIntents
+import Foundation
+
+/// Siri und Kurzbefehle: „Hey Siri, Wasser in ZeusHUD“, „Tagesform in ZeusHUD“ …
+struct AddWaterIntent: AppIntent {
+    static var title: LocalizedStringResource = "Wasser eintragen"
+    static var description = IntentDescription("Trägt getrunkenes Wasser ein und speichert es in Apple Health.")
+    @Parameter(title: "Milliliter", default: 250) var ml: Int
+
+    @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        NutritionStore.shared.addWater(Double(ml))
+        let total = Int(NutritionStore.shared.waterMl(on: Date()))
+        return .result(dialog: "\(ml) ml eingetragen. Heute bisher \(total) ml.")
+    }
+}
+
+struct ReadinessIntent: AppIntent {
+    static var title: LocalizedStringResource = "Tagesform abfragen"
+    static var description = IntentDescription("Sagt dir deine Tagesform, Belastung und deinen Schlaf-Score.")
+
+    @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        let h = Storage.load("history.json", as: HistoryData.self) ?? HistoryData()
+        let l = Storage.load("live.json", as: LiveLog.self) ?? LiveLog()
+        let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
+        let d = Recovery.compute(history: h, live: l, liveHR: [], age: age, hrv: (today: nil, base: nil), healthResting: [:])
+        guard let r = d.readiness else { return .result(dialog: "Für die Tagesform fehlen noch Daten. Trag die Uhr eine Nacht und hol den Verlauf.") }
+        let sleep = d.sleepScore.map { " Schlaf-Score \($0)." } ?? ""
+        return .result(dialog: "Tagesform \(r) von 100. \(d.readinessText)\(sleep)")
+    }
+}
+
+struct StartFastIntent: AppIntent {
+    static var title: LocalizedStringResource = "Fasten starten"
+    static var description = IntentDescription("Startet den Fasten-Timer mit deinem gewählten Plan.")
+
+    @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        let f = Fasting.shared
+        if f.start != nil { return .result(dialog: "Du fastest schon. \(f.phase).") }
+        f.begin()
+        return .result(dialog: "Fasten gestartet: \(f.hours) Stunden. Ich sag dir Bescheid, wenn es geschafft ist.")
+    }
+}
+
+struct ZeusShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        AppShortcut(intent: AddWaterIntent(), phrases: ["Wasser in \(.applicationName)", "Trinken in \(.applicationName) eintragen"])
+        AppShortcut(intent: ReadinessIntent(), phrases: ["Tagesform in \(.applicationName)", "Wie fit bin ich in \(.applicationName)"])
+        AppShortcut(intent: StartFastIntent(), phrases: ["Fasten starten in \(.applicationName)"])
+    }
+}

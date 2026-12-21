@@ -515,10 +515,13 @@ final class WatchManager: NSObject, ObservableObject {
 
     /// Montags eine Kurzfassung des Berichts als Mitteilung
     private func weeklyReport() {
-        guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 2 else { return }
+        // Sonntag
+        guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1 else { return }
+        let lines = WeeklySummary.build(history: history, live: live)
         let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
-        guard !items.isEmpty else { return }
-        Notifier.shared.postOncePerDay("Dein Wochenbericht", InsightEngine.headline(items), id: "weekly")
+        guard !lines.isEmpty || !items.isEmpty else { return }
+        let text = [WeeklySummary.notificationText(lines), items.isEmpty ? "" : InsightEngine.headline(items)].filter { !$0.isEmpty }.joined(separator: "\n")
+        Notifier.shared.postOncePerDay("Dein Wochenbericht", text, id: "weekly")
     }
 
     private func sleepReport() {

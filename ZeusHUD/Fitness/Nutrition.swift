@@ -76,6 +76,12 @@ final class NutritionStore: ObservableObject {
 
     // MARK: Hinzufügen
     func add(_ e: FoodEntry) { foods.append(e); Task { await writeFood(e) } }
+    /// Mahlzeit vom Vortag mit einem Tipp wiederholen
+    func repeatMeal(_ m: FoodEntry.Meal, to day: Date) {
+        guard let prev = cal.date(byAdding: .day, value: -1, to: day) else { return }
+        let time = cal.date(bySettingHour: cal.component(.hour, from: Date()), minute: cal.component(.minute, from: Date()), second: 0, of: day) ?? day
+        for var f in foods(on: prev).filter({ $0.meal == m }) { f.id = UUID(); f.date = time; add(f) }
+    }
     func remove(_ e: FoodEntry) { foods.removeAll { $0.id == e.id } }
     func addWater(_ ml: Double) {
         let s = Sample(t: Date(), v: ml); water.append(s)

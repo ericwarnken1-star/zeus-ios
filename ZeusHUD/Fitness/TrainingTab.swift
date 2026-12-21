@@ -8,6 +8,10 @@ struct TrainingTab: View {
     @State private var showWorkout = false
     @State private var mini: MiniWorkout?
     @State private var showGym = false
+    @State private var showRun = false
+    @State private var showStrength = false
+    @State private var showBreath = false
+    @State private var readiness: Int?
 
     var body: some View {
         ZStack {
@@ -15,7 +19,15 @@ struct TrainingTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     TabHeader(title: "TRAINING", subtitle: "PULSZONEN · MINI-WORKOUTS · GERÄTE")
-                    Button("FREIES TRAINING STARTEN") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    PlanCard(readiness: readiness)
+                    HStack(spacing: 10) {
+                        Button("GPS-LAUF / RAD") { showRun = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("FREIES TRAINING") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    }
+                    HStack(spacing: 10) {
+                        Button("KRAFT-LOGBUCH") { showStrength = true }.buttonStyle(HUDButtonStyle())
+                        Button("ATMEN") { showBreath = true }.buttonStyle(HUDButtonStyle())
+                    }
                     SectionTitle(text: "MINI-WORKOUTS FÜR DEN ALLTAG")
                     ForEach(Catalog.minis) { m in
                         Button { mini = m } label: {
@@ -42,6 +54,13 @@ struct TrainingTab: View {
         .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showStrength) { StrengthView().environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
+        .onAppear {
+            readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,
+                                         hrv: (today: nil, base: nil), healthResting: [:]).readiness
+        }
     }
 }
 
@@ -162,6 +181,7 @@ struct MiniPlayer: View {
             w.workout.fallbackKcal = kcal
             w.workout.finish(steps: w.steps, meters: nil, notify: false)
             Badges.shared.record(.workout)
+            Plans.shared.miniFinished(workout.id)
         } else {
             w.workout.finish(steps: nil, meters: nil, notify: false)  // kurzes Training trotzdem gespeichert
         }
@@ -238,6 +258,7 @@ struct GymView: View {
 struct EquipmentDetail: View {
     let equipment: Equipment
     @Environment(\.palette) var pal
+    @State private var logEx: Exercise?
     var body: some View {
         ZStack {
             HUDBackground()
@@ -254,6 +275,7 @@ struct EquipmentDetail: View {
                                 ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
                                 if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                                 Text("Empfehlung: 3 Sätze à 8–12 Wiederholungen, 60–90 s Pause.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                                Button("SÄTZE EINTRAGEN") { logEx = ex }.buttonStyle(HUDButtonStyle(active: true))
                             }
                         }
                     }
@@ -261,5 +283,6 @@ struct EquipmentDetail: View {
                 .padding(16)
             }
         }
+        .sheet(item: $logEx) { LiftLogger(exercise: $0).environment(\.palette, pal) }
     }
 }

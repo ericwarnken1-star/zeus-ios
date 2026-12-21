@@ -99,6 +99,7 @@ final class WorkoutSession: ObservableObject {
         Task { @MainActor in
             do {
                 try await HealthExporter.shared.saveWorkout(kind: kind.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples)
+                Badges.shared.record(.workout)
                 let mins = Int(self.elapsed / 60)
                 self.result = "Gespeichert in Apple Health: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
                 if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }

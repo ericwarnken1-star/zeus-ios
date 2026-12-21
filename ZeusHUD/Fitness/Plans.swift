@@ -1,0 +1,194 @@
+import SwiftUI
+
+/// Trainingspläne: mehrere Wochen, je 3 Einheiten, passen sich der Tagesform an.
+struct PlanSession: Identifiable, Hashable {
+    enum Kind: Hashable { case run, mini(String), gym([String]) }
+    let id: String
+    let week: Int
+    let title: String
+    let detail: String
+    let kind: Kind
+    var intervalsRaw: [Int] = []   // abwechselnd Laufen/Gehen in Sekunden, beginnt mit Gehen (Aufwärmen)
+
+    var intervals: [(String, Int)] {
+        intervalsRaw.enumerated().map { ($0.offset % 2 == 0 ? "Gehen" : "Laufen", $0.element) }
+    }
+}
+
+struct TrainingPlan: Identifiable {
+    let id: String
+    let name: String
+    let goal: String
+    let weeks: Int
+    let sessions: [PlanSession]
+}
+
+final class Plans: ObservableObject {
+    static let shared = Plans()
+    @Published var activeID: String? = UserDefaults.standard.string(forKey: "zeus.plan") {
+        didSet { UserDefaults.standard.set(activeID, forKey: "zeus.plan") }
+    }
+    @Published private(set) var done: Set<String> = Storage.load("plan-done.json", as: Set<String>.self) ?? []
+
+    var active: TrainingPlan? { Self.all.first { $0.id == activeID } }
+    var next: PlanSession? { active?.sessions.first { !done.contains($0.id) } }
+    func progress(_ p: TrainingPlan) -> Double { Double(p.sessions.filter { done.contains($0.id) }.count) / Double(max(1, p.sessions.count)) }
+
+    func start(_ p: TrainingPlan) {
+        activeID = p.id
+        done = done.filter { !$0.hasPrefix(p.id + ".") }
+        Storage.save(done, "plan-done.json")
+    }
+    func complete(_ s: PlanSession) {
+        done.insert(s.id); Storage.save(done, "plan-done.json")
+        if let p = active, progress(p) >= 1 {
+            Notifier.shared.post("🏁 Plan geschafft: \(p.name)", "Alle \(p.sessions.count) Einheiten erledigt. Respekt!", id: "plan")
+        }
+    }
+    /// Mini-Workout beendet: zählt, wenn es die nächste Einheit im Plan ist
+    func miniFinished(_ id: String) {
+        if let n = next, case .mini(let m) = n.kind, m == id { complete(n) }
+    }
+
+    // MARK: Pläne
+
+    static let all: [TrainingPlan] = [couchTo5k, bodyweight, gym]
+
+    static var couchTo5k: TrainingPlan {
+        // (Laufen s, Gehen s, Wiederholungen)
+        let weeks: [(Int, Int, Int)] = [(60, 90, 8), (90, 120, 6), (180, 90, 5), (300, 150, 4), (480, 180, 3), (600, 120, 3), (1200, 0, 1), (1800, 0, 1)]
+        var s: [PlanSession] = []
+        for (i, w) in weeks.enumerated() {
+            var raw = [300]   // 5 min Gehen zum Aufwärmen, dann abwechselnd Laufen/Gehen, am Ende 5 min Gehen
+            for r in 0..<w.2 { raw.append(w.0); if r < w.2 - 1 { raw.append(w.1) } }
+            raw.append(300)
+            let detail = w.1 > 0 ? "\(w.2)× \(w.0 >= 60 ? "\(w.0 / 60) min" : "\(w.0) s") laufen, \(w.1 >= 60 ? "\(w.1 / 60) min" : "\(w.1) s") gehen" : "\(w.0 / 60) min am Stück laufen"
+            for d in 1...3 {
+                s.append(PlanSession(id: "c25k.\(i + 1).\(d)", week: i + 1, title: "Woche \(i + 1) · Lauf \(d)", detail: detail + ". Davor und danach 5 min gehen. Sprachansage sagt dir, wann du wechselst.", kind: .run, intervalsRaw: raw))
+            }
+        }
+        return TrainingPlan(id: "c25k", name: "Couch zu 5 km", goal: "In 8 Wochen 30 Minuten am Stück laufen", weeks: 8, sessions: s)
+    }
+
+    static var bodyweight: TrainingPlan {
+        let rot = ["hiit7", "core", "legs"]
+        var s: [PlanSession] = []
+        for w in 1...6 {
+            for d in 0..<3 {
+                let m = rot[(d + w) % 3]
+                let mini = Catalog.minis.first { $0.id == m }!
+                let rounds = w <= 2 ? 1 : w <= 4 ? 2 : 3
+                s.append(PlanSession(id: "bw.\(w).\(d + 1)", week: w, title: "Woche \(w) · \(mini.name)", detail: "\(rounds) Runde\(rounds > 1 ? "n" : "") (nach jeder Runde 1 min Pause, dann neu starten)", kind: .mini(m)))
+            }
+        }
+        return TrainingPlan(id: "bw", name: "Fit mit Körpergewicht", goal: "6 Wochen, ohne Geräte, 3× pro Woche", weeks: 6, sessions: s)
+    }
+
+    static var gym: TrainingPlan {
+        let a = ["bb_squat", "bb_bench", "cable_row", "sp_press", "mat_crunch"]
+        let b = ["bb_dead", "lat_pull", "db_press", "lp_press", "hy_ext"]
+        var s: [PlanSession] = []
+        for w in 1...8 {
+            for d in 1...3 {
+                let ex = (w + d) % 2 == 0 ? a : b
+                let names = ex.map { Catalog.exercise($0).name }.joined(separator: ", ")
+                let reps = w <= 2 ? "3 × 12, leicht" : w <= 6 ? "3 × 8–12" : "4 × 6–8, schwer"
+                s.append(PlanSession(id: "gym.\(w).\(d)", week: w, title: "Woche \(w) · Ganzkörper \((w + d) % 2 == 0 ? "A" : "B")", detail: "\(reps): \(names). Das Logbuch schlägt dir das Gewicht vor.", kind: .gym(ex)))
+            }
+        }
+        return TrainingPlan(id: "gym", name: "Gym-Einsteiger", goal: "8 Wochen Ganzkörper, Kraft aufbauen", weeks: 8, sessions: s)
+    }
+}
+
+/// Karte im Training-Reiter: aktueller Plan und nächste Einheit
+struct PlanCard: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var plans = Plans.shared
+    @Environment(\.palette) var pal
+    @State private var showPicker = false
+    @State private var runSession: PlanSession?
+    @State private var mini: MiniWorkout?
+    @State private var gymLog = false
+    var readiness: Int?
+
+    var body: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                if let p = plans.active {
+                    HStack {
+                        Label2(text: p.name.uppercased())
+                        Spacer()
+                        Text("\(Int(plans.progress(p) * 100)) %").font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                    }
+                    if let n = plans.next {
+                        Text(n.title.uppercased()).font(HUDFont.display(14)).foregroundColor(.white)
+                        Text(n.detail).font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                        if let r = readiness, r < 34 {
+                            Text("Deine Tagesform ist niedrig (\(r)). Heute lieber Pause, Spaziergang oder Atmen. Die Einheit wartet auf dich.")
+                                .font(HUDFont.body(14)).foregroundColor(Palette.amber)
+                        }
+                        HStack(spacing: 8) {
+                            Button("STARTEN") { open(n) }.buttonStyle(HUDButtonStyle(filled: true))
+                            Button("ERLEDIGT") { plans.complete(n) }.buttonStyle(HUDButtonStyle())
+                        }
+                    } else {
+                        Text("Plan geschafft! 🏁 Such dir den nächsten aus.").font(HUDFont.body(15)).foregroundColor(Palette.green)
+                    }
+                    Button("PLAN WECHSELN") { showPicker = true }.buttonStyle(HUDButtonStyle())
+                } else {
+                    Label2(text: "TRAININGSPLAN")
+                    Text("Wähle einen Plan. Die App sagt dir jeden Tag, was dran ist, und nimmt Rücksicht auf deine Tagesform.")
+                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                    Button("PLAN AUSWÄHLEN") { showPicker = true }.buttonStyle(HUDButtonStyle(filled: true))
+                }
+            }
+        }
+        .sheet(isPresented: $showPicker) { PlanPicker().environment(\.palette, pal) }
+        .fullScreenCover(item: $runSession) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $gymLog) { StrengthView().environment(\.palette, pal) }
+    }
+
+    private func open(_ s: PlanSession) {
+        switch s.kind {
+        case .run: runSession = s
+        case .mini(let id): mini = Catalog.minis.first { $0.id == id }
+        case .gym: gymLog = true
+        }
+    }
+}
+
+struct PlanPicker: View {
+    @ObservedObject private var plans = Plans.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    HStack {
+                        Text("TRAININGSPLÄNE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Spacer()
+                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    }
+                    ForEach(Plans.all) { p in
+                        Panel {
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(p.name.uppercased()).font(HUDFont.display(15)).foregroundColor(pal.accent)
+                                Text(p.goal).font(HUDFont.body(15))
+                                Text("\(p.weeks) Wochen · \(p.sessions.count) Einheiten").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                                Button(plans.activeID == p.id ? "NEU BEGINNEN" : "DIESEN PLAN STARTEN") { plans.start(p); dismiss() }
+                                    .buttonStyle(HUDButtonStyle(active: plans.activeID == p.id))
+                            }
+                        }
+                    }
+                    if plans.activeID != nil {
+                        Button("PLAN BEENDEN") { plans.activeID = nil; dismiss() }.buttonStyle(HUDButtonStyle())
+                    }
+                }
+                .padding(16)
+            }
+        }
+    }
+}

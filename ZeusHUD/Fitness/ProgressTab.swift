@@ -12,6 +12,9 @@ struct ProgressTab: View {
     @State private var showStats = false
     @State private var showReport = false
     @State private var loaded = false
+    @State private var vo2: (value: Double, measured: Bool)?
+    @State private var shareImage: UIImage?
+    @State private var showShare = false
 
     var body: some View {
         ZStack {
@@ -26,8 +29,14 @@ struct ProgressTab: View {
                         sleepCard
                     }
                     bedtimeCard
+                    if let v = vo2 { fitnessCard(v) }
+                    SectionTitle(text: "WOCHE IM VERGLEICH")
+                    weekCard
                     SectionTitle(text: "SERIEN & ABZEICHEN")
                     badgeGrid
+                    SectionTitle(text: "PERSÖNLICHE REKORDE")
+                    recordsCard
+                    Button("TAGESKARTE TEILEN") { share() }.buttonStyle(HUDButtonStyle())
                     SectionTitle(text: "AUSWERTUNG")
                     HStack(spacing: 10) {
                         Button("STATISTIK") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
@@ -44,6 +53,7 @@ struct ProgressTab: View {
         .onReceive(w.$liveHR) { _ in recompute() }
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showShare) { if let img = shareImage { ShareSheet(items: [img]) } }
     }
 
     // MARK: Laden
@@ -52,6 +62,7 @@ struct ProgressTab: View {
         hrv = await Recovery.hrv()
         healthResting = await Recovery.healthResting()
         recompute()
+        vo2 = await Fitness.vo2max(age: w.workout.age, resting: scores.restingBase ?? scores.restingHR)
     }
 
     private func recompute() {
@@ -65,6 +76,74 @@ struct ProgressTab: View {
     }
 
     // MARK: Karten
+
+    private func fitnessCard(_ v: (value: Double, measured: Bool)) -> some View {
+        let age = w.workout.age
+        let fa = Fitness.fitnessAge(vo2: v.value)
+        return Panel {
+            HStack {
+                VStack(alignment: .leading, spacing: 4) {
+                    Label2(text: v.measured ? "VO₂MAX (APPLE HEALTH)" : "VO₂MAX (GESCHÄTZT)")
+                    HStack(alignment: .firstTextBaseline, spacing: 3) {
+                        Text(String(format: "%.0f", v.value)).font(HUDFont.display(26)).foregroundColor(.white)
+                        Text("ml/kg/min").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    }
+                    Text("Für dein Alter: \(Fitness.rating(v.value, age: age))").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                }
+                Spacer()
+                VStack(alignment: .trailing, spacing: 4) {
+                    Label2(text: "FITNESS-ALTER")
+                    Text("\(fa)").font(HUDFont.display(30, black: true)).foregroundColor(fa <= age ? Palette.green : Palette.amber)
+                    Text("echt: \(age)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                }
+            }
+        }
+    }
+
+    private var weekCard: some View {
+        let lines = WeeklySummary.build(history: w.history, live: w.live)
+        return Panel {
+            VStack(alignment: .leading, spacing: 6) {
+                if lines.isEmpty { Text("Noch keine Daten für einen Wochenvergleich.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                ForEach(lines) { l in
+                    HStack {
+                        Text(l.title).font(HUDFont.body(15))
+                        Spacer()
+                        Text(l.now).font(HUDFont.mono(12)).foregroundColor(.white)
+                        Text(l.change).font(HUDFont.mono(10))
+                            .foregroundColor(l.good == nil ? Palette.dim : (l.good! ? Palette.green : Palette.amber))
+                            .frame(width: 56, alignment: .trailing)
+                    }
+                }
+                Text("Vergleich mit der Vorwoche. Jeden Sonntag kommt der Bericht auch als Mitteilung.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+            }
+        }
+    }
+
+    private var recordsCard: some View {
+        let items = Records.shared.all(history: w.history, live: w.live)
+        return Panel {
+            VStack(alignment: .leading, spacing: 6) {
+                if items.isEmpty { Text("Noch keine Rekorde. Die kommen von selbst.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                ForEach(items) { r in
+                    HStack {
+                        Text("🏆 " + r.title).font(HUDFont.body(15))
+                        Spacer()
+                        Text(r.value).font(HUDFont.mono(12)).foregroundColor(pal.accent)
+                        if let d = r.when { Text(d.formatted(.dateTime.day().month())).font(HUDFont.mono(9)).foregroundColor(Palette.dim) }
+                    }
+                }
+            }
+        }
+    }
+
+    @MainActor private func share() {
+        let card = ShareCard(scores: scores, steps: w.steps, streak: Badges.shared.streak(.workout), accent: pal.accent)
+        let r = ImageRenderer(content: card)
+        r.scale = 3
+        shareImage = r.uiImage
+        showShare = shareImage != nil
+    }
 
     private var readinessColor: Color {
         guard let r = scores.readiness else { return Palette.dim }
@@ -203,6 +282,40 @@ struct ProgressTab: View {
                     }
                 }
             }
+        }
+    }
+}
+
+/// Bild zum Teilen im HUD-Look
+struct ShareCard: View {
+    let scores: DayScores
+    let steps: Int?
+    let streak: Int
+    let accent: Color
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("ZEUS HUD").font(HUDFont.display(14, black: true)).tracking(4).foregroundColor(accent)
+            Text(Date().formatted(date: .complete, time: .omitted).uppercased()).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+            HStack(spacing: 18) {
+                item("TAGESFORM", scores.readiness.map(String.init) ?? "--")
+                item("BELASTUNG", String(format: "%.1f", scores.strain))
+                item("SCHLAF", scores.sleepScore.map(String.init) ?? "--")
+            }
+            HStack(spacing: 18) {
+                item("SCHRITTE", steps.map { $0.formatted() } ?? "--")
+                item("TRAININGS-SERIE", "\(streak) 🔥")
+            }
+        }
+        .padding(24)
+        .frame(width: 360, alignment: .leading)
+        .background(Palette.bg)
+        .overlay(ChamferShape().stroke(accent, lineWidth: 2))
+        .clipShape(ChamferShape())
+    }
+    private func item(_ t: String, _ v: String) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(t).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+            Text(v).font(HUDFont.display(24)).foregroundColor(.white)
         }
     }
 }

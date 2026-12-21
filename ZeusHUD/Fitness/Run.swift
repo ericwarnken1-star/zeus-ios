@@ -1,0 +1,251 @@
+import SwiftUI
+import MapKit
+import CoreLocation
+import AVFoundation
+
+/// GPS-Lauf / Radfahrt: Strecke, Tempo, km-Zeiten, Puls von der Uhr. Speichert Workout + Route in Apple Health.
+final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
+    @Published var kind: WorkoutSession.Kind = .run
+    @Published private(set) var running = false
+    @Published private(set) var paused = false
+    @Published private(set) var route: [CLLocation] = []
+    @Published private(set) var meters: Double = 0
+    @Published private(set) var elapsed: TimeInterval = 0
+    @Published private(set) var splits: [TimeInterval] = []
+    @Published private(set) var hr: [Sample] = []
+    @Published var result = ""
+    @Published var authDenied = false
+
+    private let lm = CLLocationManager()
+    private var timer: Timer?
+    private var lastTick = Date()
+    private var lastSplitAt: TimeInterval = 0
+    private var start: Date?
+    private let voice = AVSpeechSynthesizer()
+    var bpmSource: () -> Int? = { nil }
+    /// Intervalle aus einem Trainingsplan, z. B. [("Laufen", 60), ("Gehen", 90), …]
+    var intervals: [(String, Int)] = []
+    @Published private(set) var intervalText = ""
+    private var lastInterval = -1
+    var weightKg: Double = 75
+    var onSaved: (() -> Void)?
+
+    override init() {
+        super.init()
+        lm.delegate = self
+        lm.activityType = .fitness
+        lm.desiredAccuracy = kCLLocationAccuracyBest
+        lm.distanceFilter = 5
+    }
+
+    func begin() {
+        if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
+        if lm.authorizationStatus == .denied || lm.authorizationStatus == .restricted { authDenied = true; return }
+        route = []; meters = 0; elapsed = 0; splits = []; hr = []; lastSplitAt = 0; result = ""
+        start = Date(); lastTick = Date()
+        running = true; paused = false
+        lm.allowsBackgroundLocationUpdates = true
+        lm.showsBackgroundLocationIndicator = true
+        lm.pausesLocationUpdatesAutomatically = false
+        lm.startUpdatingLocation()
+        timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tick() }
+        say(kind == .cycle ? "Fahrt gestartet" : "Lauf gestartet")
+    }
+
+    func togglePause() {
+        paused.toggle()
+        lastTick = Date()
+        if paused { lm.stopUpdatingLocation() } else { lm.startUpdatingLocation() }
+    }
+
+    private func tick() {
+        guard running, !paused else { return }
+        elapsed += Date().timeIntervalSince(lastTick)
+        lastTick = Date()
+        if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
+        if !intervals.isEmpty {
+            var t = 0, idx = -1
+            for (i, iv) in intervals.enumerated() { if Int(elapsed) < t + iv.1 { idx = i; break }; t += iv.1 }
+            if idx != lastInterval {
+                lastInterval = idx
+                if idx >= 0 {
+                    let iv = intervals[idx]
+                    say("\(iv.0), \(iv.1 >= 60 ? "\(iv.1 / 60) Minuten" : "\(iv.1) Sekunden")")
+                } else { say("Intervalle geschafft. Locker auslaufen.") }
+            }
+            if idx >= 0 {
+                let left = t + intervals[idx].1 - Int(elapsed)
+                intervalText = "\(intervals[idx].0.uppercased()) · noch \(left / 60):\(String(format: "%02d", left % 60)) · \(idx + 1)/\(intervals.count)"
+            } else { intervalText = "INTERVALLE FERTIG" }
+        }
+    }
+
+    func locationManager(_ manager: CLLocationManager, didUpdateLocations locs: [CLLocation]) {
+        guard running, !paused else { return }
+        for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 {
+            if let prev = route.last { meters += l.distance(from: prev) }
+            route.append(l)
+        }
+        let km = Int(meters / 1000)
+        if km > splits.count {
+            let t = elapsed - lastSplitAt
+            splits.append(t); lastSplitAt = elapsed
+            say("Kilometer \(km). Zeit für diesen Kilometer: \(Int(t) / 60) Minuten \(Int(t) % 60) Sekunden." + (bpmSource().map { " Puls \($0)." } ?? ""))
+        }
+    }
+
+    func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
+        authDenied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
+    }
+
+    /// Tempo in Sekunden pro km
+    var pace: Double? { meters > 50 ? elapsed / (meters / 1000) : nil }
+    var kcal: Double {
+        let met: Double = kind == .cycle ? 7.5 : kind == .walk ? 3.5 : 9.8
+        return met * weightKg * elapsed / 3600
+    }
+
+    func finish() {
+        timer?.invalidate(); timer = nil
+        lm.stopUpdatingLocation()
+        running = false
+        guard let s = start, elapsed > 30 else { result = "Zu kurz, nicht gespeichert."; return }
+        let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = kind
+        result = "Speichere…"
+        say("Training beendet")
+        Task { @MainActor in
+            do {
+                try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts)
+                Badges.shared.record(.workout)
+                if let done = self.onSaved { done() }
+                Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
+                self.result = String(format: "Gespeichert in Apple Health: %.2f km, %d min, %d kcal, mit Karte", dist / 1000, Int(self.elapsed / 60), Int(energy))
+            } catch {
+                self.result = "Apple Health: \(error.localizedDescription)"
+            }
+        }
+    }
+
+    private func say(_ t: String) {
+        let u = AVSpeechUtterance(string: t)
+        u.voice = AVSpeechSynthesisVoice(language: "de-DE")
+        voice.speak(u)
+    }
+}
+
+func paceText(_ secPerKm: Double?) -> String {
+    guard let p = secPerKm, p.isFinite, p < 3600 else { return "--:--" }
+    return String(format: "%d:%02d", Int(p) / 60, Int(p) % 60)
+}
+
+/// Karte mit der gelaufenen Strecke
+struct RouteMap: UIViewRepresentable {
+    let route: [CLLocation]
+    let color: UIColor
+    func makeUIView(context: Context) -> MKMapView {
+        let m = MKMapView()
+        m.delegate = context.coordinator
+        m.showsUserLocation = true
+        m.userTrackingMode = .follow
+        m.overrideUserInterfaceStyle = .dark
+        return m
+    }
+    func updateUIView(_ m: MKMapView, context: Context) {
+        context.coordinator.color = color
+        m.removeOverlays(m.overlays)
+        let coords = route.map(\.coordinate)
+        if coords.count > 1 { m.addOverlay(MKPolyline(coordinates: coords, count: coords.count)) }
+    }
+    func makeCoordinator() -> Coord { Coord() }
+    final class Coord: NSObject, MKMapViewDelegate {
+        var color: UIColor = .cyan
+        func mapView(_ m: MKMapView, rendererFor o: MKOverlay) -> MKOverlayRenderer {
+            let r = MKPolylineRenderer(overlay: o)
+            r.strokeColor = color; r.lineWidth = 5
+            return r
+        }
+    }
+}
+
+struct RunView: View {
+    @EnvironmentObject var w: WatchManager
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @StateObject private var run = RunSession()
+    var plan: PlanSession?
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            VStack(spacing: 12) {
+                HStack {
+                    Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                    Spacer()
+                    if !run.running { Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
+                }
+                RouteMap(route: run.route, color: UIColor(pal.accent))
+                    .frame(height: 260)
+                    .clipShape(ChamferShape())
+                    .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
+                if let p = plan { Text(p.title.uppercased()).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
+                stats
+                if !run.running && plan == nil { kindPicker }
+                controls
+                if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
+                if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › ZeusHUD › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                Spacer(minLength: 0)
+            }
+            .padding(16)
+        }
+        .onAppear {
+            let wm = w
+            run.bpmSource = { [weak wm] in wm?.bpm }
+            run.weightKg = NutritionStore.shared.latestKg ?? 75
+            if let p = plan { run.intervals = p.intervals; run.kind = .run; run.onSaved = { Plans.shared.complete(p) } }
+        }
+    }
+
+    private var stats: some View {
+        let cols = [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())]
+        return LazyVGrid(columns: cols, spacing: 10) {
+            tile("DISTANZ", String(format: "%.2f", run.meters / 1000), "KM")
+            tile("ZEIT", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
+            tile(run.kind == .cycle ? "KM/H" : "TEMPO", run.kind == .cycle ? String(format: "%.1f", run.elapsed > 0 ? run.meters / run.elapsed * 3.6 : 0) : paceText(run.pace), run.kind == .cycle ? "" : "/KM")
+            tile("PULS", w.bpm.map(String.init) ?? "--", "BPM")
+            tile("KCAL", "\(Int(run.kcal))", "")
+            tile("LETZTER KM", paceText(run.splits.last), "")
+        }
+    }
+
+    private func tile(_ t: String, _ v: String, _ u: String) -> some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 2) {
+                Label2(text: t)
+                HStack(alignment: .firstTextBaseline, spacing: 2) {
+                    Text(v).font(HUDFont.display(18)).foregroundColor(.white).minimumScaleFactor(0.6).lineLimit(1)
+                    Text(u).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                }
+            }
+        }
+    }
+
+    private var kindPicker: some View {
+        HStack(spacing: 8) {
+            ForEach([WorkoutSession.Kind.run, .walk, .cycle]) { k in
+                Button(k.label) { run.kind = k }.buttonStyle(HUDButtonStyle(active: run.kind == k))
+            }
+        }
+    }
+
+    @ViewBuilder private var controls: some View {
+        if run.running {
+            HStack(spacing: 10) {
+                Button(run.paused ? "WEITER" : "PAUSE") { run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("BEENDEN") { run.finish() }.buttonStyle(HUDButtonStyle(active: true))
+            }
+        } else {
+            Button("START") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
+        }
+    }
+}

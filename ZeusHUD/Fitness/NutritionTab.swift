@@ -27,6 +27,8 @@ struct NutritionTab: View {
                     meals
                     SectionTitle(text: "WASSER")
                     waterPanel
+                    SectionTitle(text: "FASTEN")
+                    FastingPanel()
                     SectionTitle(text: "GEWICHT & WAAGE")
                     weightPanel
                     Button("ZIELE EINSTELLEN") { showGoals = true }.buttonStyle(HUDButtonStyle())
@@ -74,6 +76,9 @@ struct NutritionTab: View {
                             Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(.white)
                             Button("+") { adding = m }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 46)
                         }
+                        if items.isEmpty, hasYesterday(m) {
+                            Button("WIE GESTERN") { n.repeatMeal(m, to: day) }.buttonStyle(HUDButtonStyle())
+                        }
                         ForEach(items) { f in
                             HStack {
                                 Text(f.name).font(HUDFont.body(15)).lineLimit(1)
@@ -86,6 +91,11 @@ struct NutritionTab: View {
                 }
             }
         }
+    }
+
+    private func hasYesterday(_ m: FoodEntry.Meal) -> Bool {
+        guard let prev = Calendar.current.date(byAdding: .day, value: -1, to: day) else { return false }
+        return n.foods(on: prev).contains { $0.meal == m }
     }
 
     private var waterPanel: some View {
