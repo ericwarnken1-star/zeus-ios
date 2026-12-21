@@ -252,6 +252,7 @@ struct RoundTile: View {
                 .shadow(color: dest.color.opacity(0.45), radius: 8, y: 3)
                 Text(dest.title).font(.system(size: 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
                     .lineLimit(1).minimumScaleFactor(0.75)
+                    .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.7), radius: 3, y: 1)
             }
             .frame(maxWidth: .infinity)
         }
@@ -276,7 +277,7 @@ struct FolderView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     TileGrid(items: folder.children).padding(.top, 12)
-                }.padding(16)
+                }.padding(16).padding(.bottom, 60)
             }
         }
         .navigationTitle(folder.title)
@@ -290,10 +291,10 @@ struct AllFunctionsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                        Text(f.title).font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(Palette.dim)
+                        Text(f.title).font(.system(size: 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
                         TileGrid(items: f.children.filter { $0 != .alle })
                     }
-                }.padding(16)
+                }.padding(16).padding(.bottom, 60)
             }
         }
         .navigationTitle("Alle Funktionen")
@@ -427,10 +428,17 @@ struct BottomBar: View {
         }
         .padding(.horizontal, 6).padding(.top, 6)
         .background(
-            Rectangle().fill(AppDesign.current.light ? AnyShapeStyle(Color.white) : AnyShapeStyle(.ultraThinMaterial))
-                .overlay(alignment: .top) { Rectangle().fill(Color.white.opacity(0.12)).frame(height: 1) }
-                .ignoresSafeArea(edges: .bottom)
+            ZStack {
+                if AppDesign.current.light { Color.white } else {
+                    Rectangle().fill(.regularMaterial)
+                    Palette.bg.opacity(0.55)
+                }
+            }
+            .overlay(alignment: .top) { Rectangle().fill(Color.white.opacity(0.12)).frame(height: 1) }
+            .shadow(color: .black.opacity(0.25), radius: 10, y: -2)
+            .ignoresSafeArea(edges: .bottom)
         )
+        .padding(.top, 18)   // Platz für den erhöhten Home-Knopf, damit nichts darunter verschwindet
     }
 
     private func item(_ i: Int, _ sym: String, _ label: String) -> some View {

@@ -212,9 +212,9 @@ struct HomeTab: View {
                 VStack(spacing: 0) {
                     header.padding(.horizontal, 16)
                     TabView(selection: $page) {
-                        ScrollView { HomeMain(scores: scores, style: style).padding(.horizontal, 16).padding(.bottom, 24) }.tag(0)
+                        ScrollView { HomeMain(scores: scores, style: style).padding(.horizontal, 16).padding(.bottom, 60) }.tag(0)
                         ForEach(Array(pages.pages.enumerated()), id: \.element.id) { i, p in
-                            ScrollView { UserPageView(page: p, scores: scores).padding(16) }.tag(i + 1)
+                            ScrollView { UserPageView(page: p, scores: scores).padding(16).padding(.bottom, 60) }.tag(i + 1)
                         }
                     }
                     .tabViewStyle(.page(indexDisplayMode: pages.pages.isEmpty ? .never : .always))
@@ -394,11 +394,11 @@ struct MoreTab: View {
                     VStack(alignment: .leading, spacing: 14) {
                         Text("Mehr").font(.system(size: 28, weight: .bold, design: .rounded)).foregroundColor(Palette.text).padding(.top, 6)
                         ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                            Text(f.title).font(.system(size: 15, weight: .bold, design: .rounded)).foregroundColor(Palette.dim)
+                            Text(f.title).font(.system(size: 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
                             TileGrid(items: f.children.filter { $0 != .alle })
                         }
                     }
-                    .padding(16).padding(.bottom, 20)
+                    .padding(16).padding(.bottom, 60)
                 }
             }
             .toolbar(.hidden, for: .navigationBar)

@@ -39,7 +39,7 @@ struct HUDBackground: View {
                         Mountains(seed: 2).fill(Color(hex: 0x2f2329).opacity(0.95)).frame(height: h * 0.3).position(x: w / 2, y: h * 0.72)
                     }
                 }
-                LinearGradient(colors: [.clear, Color(hex: 0x1d1719).opacity(0.9)], startPoint: .center, endPoint: .bottom)
+                LinearGradient(colors: [.clear, Color(hex: 0x2a2124).opacity(0.6)], startPoint: .center, endPoint: .bottom)
             case .dunkel, .hell:
                 EmptyView()
             }
