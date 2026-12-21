@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0",
-  "notes": "Neues Design: Startseite wie beim iPhone mit Widgets, Ordnern und mehreren Seiten, 5 Designs zur Auswahl, Suche, Umschalter (Doppeltipp aufs Herz), Coach-Seite, Free/Pro, Einwilligungen, Rechtliches und Konto löschen, neues Widget „Heute“, größere Schrift als Option, automatische Datensicherung.",
+  "versionCode": 6,
+  "versionName": "2.1",
+  "notes": "Neu: Routen wie beim iPhone (in der Nähe finden, teilen, bewerten, Bestenliste, nachlaufen mit Zeitwertung). Sicherung zurückholen nach Handywechsel. Pro wird direkt nach dem Anmelden erkannt. Einwilligungen gelten pro Konto. Alter Puls bleibt nach dem Trennen nicht mehr stehen. Sicherung und Health Connect lassen keine Tage mehr aus. Keine Google-Sicherung von Gesundheitsdaten. Sportarten passen jetzt zum iPhone.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
