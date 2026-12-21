@@ -129,7 +129,7 @@ struct ConsentSheet: View {
                     Text(kind == .health ? healthText : aiText).font(HUDFont.body(15)).foregroundColor(Palette.text)
                     Toggle(isOn: $checked) {
                         Text(kind == .health
-                             ? "Ich willige ein, dass meine Gesundheitsdaten (Puls, SpO₂, Schlaf, Schritte, Trainings) auf dem DigiFit-Server gespeichert werden."
+                             ? "Ich willige ein, dass DigiFit meine Gesundheitsdaten auf dem DigiFit-Server in der EU speichert: Puls, Ruhepuls, SpO₂, Stress, Atemfrequenz, Blutdruck, Schlaf, Schritte, Distanz, Kalorien und Trainings. Mit der automatischen Sicherung auch Kraft-Logbuch, Trainingspläne, Essen, Wasser, Gewicht, Ziele und Fasten. Zyklus, Stimmung und Medikamente werden nie hochgeladen."
                              : "Ich willige ein, dass meine Fragen, Fotos und zusammengefassten Gesundheitswerte zur Beantwortung an Anthropic in den USA übermittelt werden.")
                             .font(HUDFont.body(14, bold: true))
                     }
@@ -155,7 +155,7 @@ struct ConsentSheet: View {
     }
 
     private var healthText: String {
-        "Für Sicherung, Freunde, Ranglisten und Wusel werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklusdaten werden nie hochgeladen."
+        "Für Sicherung, Freunde, Ranglisten und Wusel werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung und Medikamente werden nie hochgeladen."
     }
     private var aiText: String {
         "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
