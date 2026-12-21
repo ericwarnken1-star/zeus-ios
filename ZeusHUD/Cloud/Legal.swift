@@ -6,6 +6,8 @@ enum Legal {
     static let impressum = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/impressum.html")!
     static let datenschutz = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/datenschutz.html")!
     static let agb = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/agb.html")!
+    static let kuendigen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/kuendigen.html")!
+    static let widerrufen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/widerrufen.html")!
     /// Server-Funktion zum Löschen des Kontos (wird vom Server-Teil bereitgestellt)
     static let deleteRPC = "/rest/v1/rpc/delete_account"
 }
@@ -122,6 +124,7 @@ struct ConsentSheet: View {
 struct PrivacyView: View {
     @ObservedObject private var consent = Consent.shared
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var confirmDelete = false
     @State private var deleting = false
@@ -139,6 +142,8 @@ struct PrivacyView: View {
                             Link(destination: Legal.datenschutz) { row("hand.raised.fill", "Datenschutzerklärung") }
                             Link(destination: Legal.agb) { row("doc.text.fill", "AGB") }
                             Link(destination: Legal.impressum) { row("building.2.fill", "Impressum") }
+                            Link(destination: Legal.kuendigen) { row("xmark.circle.fill", "Abo kündigen") }
+                            Link(destination: Legal.widerrufen) { row("arrow.uturn.backward.circle.fill", "Vertrag widerrufen") }
                         }
                     }
                     Panel {
@@ -158,6 +163,20 @@ struct PrivacyView: View {
                             }.tint(pal.accent)
                             Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")
                                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                        }
+                    }
+                    if cloud.loggedIn && !mod.blocked.isEmpty {
+                        Panel {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Label2(text: "BLOCKIERTE NUTZER")
+                                ForEach(Array(mod.blocked).sorted(), id: \.self) { u in
+                                    HStack {
+                                        Text(cloud.name(of: u)).font(HUDFont.body(15))
+                                        Spacer()
+                                        Button("AUFHEBEN") { Task { await mod.unblock(u) } }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                                    }
+                                }
+                            }
                         }
                     }
                     if cloud.loggedIn {
@@ -199,6 +218,8 @@ struct PrivacyView: View {
             _ = try await cloud.raw(Legal.deleteRPC, method: "POST", body: [String: Any]())
             cloud.signOut()
             Pro.shared.clear()
+            Moderation.shared.reset()
+            consent.health = false; consent.ai = false
             msg = "Dein Konto wurde gelöscht."
         } catch {
             msg = "Löschen ging nicht: \(error.localizedDescription)"
@@ -225,26 +246,32 @@ final class Moderation: ObservableObject {
 
     func block(_ uid: String) async {
         blocked.insert(uid); save()
-        _ = try? await Cloud.shared.raw("/rest/v1/user_blocks", method: "POST", body: ["blocked": uid], prefer: "resolution=ignore-duplicates,return=minimal")
-        Router.shared.flash("Nutzer blockiert")
+        do {
+            _ = try await Cloud.shared.raw("/rest/v1/rpc/block_user", method: "POST", body: ["u": uid])
+            Router.shared.flash("Nutzer blockiert")
+        } catch { Router.shared.flash("Blockieren ging nicht: \(error.localizedDescription)") }
     }
 
     func unblock(_ uid: String) async {
         blocked.remove(uid); save()
-        _ = try? await Cloud.shared.raw("/rest/v1/user_blocks?blocked=eq.\(uid)", method: "DELETE")
+        _ = try? await Cloud.shared.raw("/rest/v1/rpc/unblock_user", method: "POST", body: ["u": uid])
     }
 
-    func report(kind: String, targetID: String, user: String?, reason: String) async {
-        var row: [String: Any] = ["kind": kind, "target_id": targetID, "reason": reason]
-        if let user { row["target_user"] = user }
-        _ = try? await Cloud.shared.raw("/rest/v1/content_reports", method: "POST", body: row, prefer: "return=minimal")
-        Router.shared.flash("Danke, wir prüfen das")
+    /// kind: post, comment, route oder user
+    func report(kind: String, targetID: String, reason: String) async {
+        do {
+            _ = try await Cloud.shared.raw("/rest/v1/rpc/report_content", method: "POST",
+                                           body: ["kind": kind, "target_id": targetID, "reason": reason])
+            Router.shared.flash("Danke, wir prüfen das")
+        } catch { Router.shared.flash("Melden ging nicht: \(error.localizedDescription)") }
     }
+
+    func reset() { blocked = []; save() }
 
     private func save() { UserDefaults.standard.set(Array(blocked), forKey: "blocked.users") }
 }
 
-/// „…“-Menü zum Melden und Blockieren (kind: route, comment, post, name)
+/// „…“-Menü zum Melden und Blockieren (kind: post, comment, route, user)
 struct ReportMenu: View {
     let kind: String
     let targetID: String
@@ -252,7 +279,7 @@ struct ReportMenu: View {
     @State private var askReason = false
     @State private var askBlock = false
     @Environment(\.palette) var pal
-    static let reasons = ["Beleidigend oder Hass", "Spam oder Werbung", "Unangemessener Inhalt", "Falsche oder gefährliche Angaben"]
+    static let reasons = ["Spam oder Werbung", "Beleidigung oder Hass", "Unangemessener Inhalt", "Falsche oder gefährliche Angaben", "Sonstiges"]
 
     var body: some View {
         if user == nil || user != Cloud.shared.session?.userID {
@@ -266,7 +293,7 @@ struct ReportMenu: View {
             }
             .confirmationDialog("Warum meldest du das?", isPresented: $askReason, titleVisibility: .visible) {
                 ForEach(Self.reasons, id: \.self) { r in
-                    Button(r) { Task { await Moderation.shared.report(kind: kind, targetID: targetID, user: user, reason: r) } }
+                    Button(r) { Task { await Moderation.shared.report(kind: kind, targetID: targetID, reason: r) } }
                 }
                 Button("Abbrechen", role: .cancel) {}
             }

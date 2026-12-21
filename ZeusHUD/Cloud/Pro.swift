@@ -254,6 +254,10 @@ struct ProView: View {
                     Button("ANMELDEN ODER REGISTRIEREN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                 } else if pro.isPro && pro.info != nil {
                     Button("ABO VERWALTEN ODER KÜNDIGEN") { openURL(Pro.portal) }.buttonStyle(HUDButtonStyle(filled: true))
+                    HStack(spacing: 14) {
+                        Link("Kündigen ohne App", destination: Legal.kuendigen)
+                        Link("Widerrufen", destination: Legal.widerrufen)
+                    }.font(HUDFont.body(13, bold: true)).foregroundColor(pal.accent)
                 } else {
                     Label2(text: "PRO HOLEN · 7 TAGE GRATIS")
                     Button("MONATLICH · 4,99 €") { if let u = pro.buyURL(yearly: false) { openURL(u) } }.buttonStyle(HUDButtonStyle(filled: true))

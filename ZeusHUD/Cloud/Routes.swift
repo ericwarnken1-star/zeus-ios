@@ -301,7 +301,7 @@ struct RouteDetail: View {
                             Spacer()
                             Text(durationText(r.best_s)).font(HUDFont.mono(13))
                             Text("\(r.attempts)×").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-                            ReportMenu(kind: "name", targetID: r.user_id, user: r.user_id)
+                            ReportMenu(kind: "user", targetID: r.user_id, user: r.user_id)
                         }
                     }
                     if route.creator == cloud.session?.userID {
