@@ -30,3 +30,6 @@ fieldset input{width:auto;min-height:0}
 .vbtn{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .vbtn a{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid #ff8db3;color:#fff;background:rgba(255,46,122,.25);text-decoration:none;font-weight:700}
 @media print{nav,.vbtn,form,.noprint{display:none!important}body{background:#fff;color:#000}.done{border-color:#000}}
+
+/* Kalender-Symbol und Auswahlfelder auf dunklem Grund sichtbar */
+:root{color-scheme:dark}

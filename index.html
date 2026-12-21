@@ -28,6 +28,7 @@ body{background:var(--bg);color:var(--ink);font:17px/1.5 Rajdhani,system-ui,sans
 h1,h2,h3{font-family:Orbitron,sans-serif;letter-spacing:.5px;margin:0;line-height:1.1}
 h1{font-size:clamp(26px,4vw,38px)} h2{font-size:22px} h3{font-size:15px;color:var(--dim);font-family:Rajdhani,sans-serif;font-weight:600;letter-spacing:0}
 a{color:var(--cyan)}
+td,.mono{overflow-wrap:anywhere}
 .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
 .dim{color:var(--dim)}
 button,.btn{font:600 16px Rajdhani,sans-serif;color:var(--ink);min-height:44px;padding:0 16px;border-radius:14px;cursor:pointer;
@@ -51,6 +52,7 @@ label{display:block;font-weight:600;color:var(--dim);margin:12px 0 4px}
 
 /* Layout */
 #app{display:none;max-width:1280px;margin:0 auto;padding:18px 18px 60px}
+@media(max-width:700px){header.bar{position:static}nav{flex-wrap:nowrap;overflow-x:auto;width:100%;order:3}nav button{flex:none}}
 header.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 16px;position:sticky;top:12px;z-index:5}
 header .brand{font-size:20px;margin-right:auto}
 nav{display:flex;gap:6px;flex-wrap:wrap}
@@ -117,6 +119,7 @@ tr:hover td{background:rgba(255,255,255,.035)}
 code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;background:rgba(0,0,0,.35);margin-top:10px;font-size:12px}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--edge)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--dim)}.stack td:empty{display:none}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div class="orbs"><i></i><i></i><i></i></div>
@@ -231,14 +234,14 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
     <div class="head"><h1>KI-Coach</h1><button class="ghost" data-reload>Aktualisieren</button></div>
     <div class="grid" id="coachKpis"></div>
     <div class="card glass">
-      <h2>Nachrichten pro Tag</h2><h3>letzte 30 Tage · Limit 25 pro Nutzer, 200 gesamt am Tag</h3>
+      <h2>Nachrichten pro Tag</h2><h3>letzte 30 Tage · Limit pro Tag: 3 Anfragen mit Free, 25 mit Pro, 2000 für alle zusammen</h3>
       <div class="bars" id="chCoach"></div><div class="axis"><span id="axC1"></span><span>heute</span></div>
     </div>
     <div class="card glass">
-      <h2>Kosten schätzen</h2><h3>Preise in US-Dollar pro 1 Million Tokens, bitte mit der aktuellen Preisliste von Anthropic abgleichen</h3>
+      <h2>Kosten schätzen</h2><h3>Preise in US-Dollar pro 1 Million Tokens. Voreingestellt: Claude Opus 5.5 laut <a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener">Preisliste von Anthropic</a> (Stand 21.12.2026), ohne Rabatt durch Caching.</h3>
       <div class="tools" style="margin-top:10px">
-        <div><label for="pIn">Eingabe</label><input id="pIn" type="number" step="0.01" min="0" value="5" style="width:140px"></div>
-        <div><label for="pOut">Ausgabe</label><input id="pOut" type="number" step="0.01" min="0" value="25" style="width:140px"></div>
+        <div><label for="pIn">Eingabe</label><input id="pIn" type="number" step="0.01" min="0" value="4" style="width:140px"></div>
+        <div><label for="pOut">Ausgabe</label><input id="pOut" type="number" step="0.01" min="0" value="20" style="width:140px"></div>
       </div>
     </div>
     <div class="card glass scroll"><h2>Wer nutzt den Coach</h2>
@@ -270,7 +273,7 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
 <div class="modal" id="zoom" role="dialog" aria-modal="true" aria-label="Bildschirmfoto"><div class="glass"><img id="zImg" alt=""><div class="row"><button class="ghost" id="zClose">Schließen</button></div></div></div>
 <div class="toast glass" id="toast" role="status"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script src="vendor/supabase-js-2.49.4/supabase.js"></script>
 <script>
 {
 const SB_URL = 'https://lysvcbekyxsykoyhclse.supabase.co';
@@ -302,10 +305,16 @@ function dialog(title, bodyHtml, buttons) {
       const el = document.createElement('button'); el.textContent = b.t; el.className = b.cls || ''; el.type = 'button';
       el.onclick = () => close(b.v === null ? null : (b.read ? b.read() : b.v)); $('dRow').append(el);
     });
-    $('dlg').classList.add('on'); $('dRow').lastChild.focus();
+    $('dlg').classList.add('on'); ($('dBody').querySelector('input') || $('dRow').firstChild).focus();
   });
 }
-addEventListener('keydown', e => { if (e.key === 'Escape') { $('zoom').classList.remove('on'); if ($('dlg').classList.contains('on')) $('dRow').firstChild.click(); } });
+addEventListener('keydown', e => {
+  const open = ['dlg', 'zoom'].map($).find(m => m.classList.contains('on'));
+  if (open && e.key === 'Tab') {
+    const f = [...open.querySelectorAll('button,input,select,a[href]')].filter(x => !x.disabled);
+    if (f.length) { const i = f.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); (e.shiftKey ? f.at(-1) : f[0]).focus(); } else if (i < 0) { e.preventDefault(); f[0].focus(); } }
+  }
+  if (e.key === 'Escape') { $('zoom').classList.remove('on'); if ($('dlg').classList.contains('on')) $('dRow').firstChild.click(); } });
 
 // ---------- Anmeldung ----------
 async function boot() {
@@ -377,7 +386,7 @@ function mountPreview(el) {
   if (el.dataset.done) return; el.dataset.done = 1;
   el.append($('tplPreview').content.cloneNode(true));
   $('shots').innerHTML = SHOTS.map(([f, t]) => `<figure><img loading="lazy" src="screens/${f}.jpg" alt="${esc(t)}" data-f="${f}"><figcaption>${esc(t)}</figcaption></figure>`).join('');
-  $('shots').addEventListener('click', e => { const i = e.target.closest('img'); if (!i) return; $('zImg').src = i.src; $('zImg').alt = i.alt; $('zoom').classList.add('on'); });
+  $('shots').addEventListener('click', e => { const i = e.target.closest('img'); if (!i) return; $('zImg').src = i.src; $('zImg').alt = i.alt; $('zoom').classList.add('on'); $('zClose').focus(); });
   $('bDemo').addEventListener('click', () => { $('appFrame').src = 'app/index.html?r=' + Date.now() + '#demo'; });
 }
 $('zClose').onclick = () => $('zoom').classList.remove('on');
@@ -420,7 +429,7 @@ function renderCoach() {
   const s = stats, pi = +$('pIn').value || 0, po = +$('pOut').value || 0;
   const cost = (s.coach_in_30d * pi + s.coach_out_30d * po) / 1e6;
   $('coachKpis').innerHTML = [
-    kpi('Nachrichten heute', nf.format(s.coach_today), 'von 200 erlaubten'),
+    kpi('Nachrichten heute', nf.format(s.coach_today), 'von 2000 erlaubten'),
     kpi('Nachrichten 30 Tage', nf.format(s.coach_30d), ''),
     kpi('Tokens 30 Tage', nf.format(s.coach_in_30d + s.coach_out_30d), `${nf.format(s.coach_in_30d)} rein, ${nf.format(s.coach_out_30d)} raus`),
     kpi('Kosten 30 Tage (ca.)', cost.toLocaleString('de-DE', {style:'currency', currency:'USD'}), 'nach den Preisen unten'),
@@ -433,8 +442,8 @@ function renderCoach() {
     : '<tr><td colspan="3" class="empty">Noch keine Coach-Nachrichten.</td></tr>';
 }
 ['pIn','pOut'].forEach(id => {
-  try { const v = localStorage.getItem('df_' + id); if (v) $(id).value = v; } catch {}
-  $(id).addEventListener('input', () => { try { localStorage.setItem('df_' + id, $(id).value); } catch {} if (stats) renderCoach(); });
+  try { const v = localStorage.getItem('df2_' + id); if (v) $(id).value = v; } catch {}
+  $(id).addEventListener('input', () => { try { localStorage.setItem('df2_' + id, $(id).value); } catch {} if (stats) renderCoach(); });
 });
 
 // ---------- Nutzer ----------
