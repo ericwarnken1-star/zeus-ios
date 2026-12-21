@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DigiFit Backoffice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#030a14; --ink:#e9fbff; --dim:#8fb2c6; --cyan:#29d9ff; --pink:#ff2e7a; --green:#3dffa2; --amber:#ffb23d; --red:#ff4d6a;
+  --glass:rgba(255,255,255,.065); --glass2:rgba(255,255,255,.11); --edge:rgba(255,255,255,.16); --edge2:rgba(156,240,255,.35);
+  --blur:blur(22px) saturate(160%);
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Rajdhani,system-ui,sans-serif;overflow-x:clip}
+/* farbige Lichtflecken hinter dem Glas */
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:float 26s ease-in-out infinite alternate}
+.orbs i:nth-child(1){width:46vw;height:46vw;left:-10vw;top:-12vw;background:#0e7bff}
+.orbs i:nth-child(2){width:38vw;height:38vw;right:-8vw;top:18vh;background:var(--pink);opacity:.38;animation-duration:32s}
+.orbs i:nth-child(3){width:40vw;height:40vw;left:30vw;bottom:-18vw;background:#00e0c6;opacity:.35;animation-duration:38s}
+@keyframes float{to{transform:translate(6vw,4vh) scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.orbs i{animation:none}}
+.glass{background:linear-gradient(145deg,var(--glass2),var(--glass));border:1px solid var(--edge);border-radius:22px;
+  backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18)}
+h1,h2,h3{font-family:Orbitron,sans-serif;letter-spacing:.5px;margin:0;line-height:1.1}
+h1{font-size:clamp(26px,4vw,38px)} h2{font-size:22px} h3{font-size:15px;color:var(--dim);font-family:Rajdhani,sans-serif;font-weight:600;letter-spacing:0}
+a{color:var(--cyan)}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px}
+.dim{color:var(--dim)}
+button,.btn{font:600 16px Rajdhani,sans-serif;color:var(--ink);min-height:44px;padding:0 16px;border-radius:14px;cursor:pointer;
+  border:1px solid var(--edge2);background:rgba(41,217,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .2s}
+button:hover{background:rgba(41,217,255,.26)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+button.ghost{background:rgba(255,255,255,.06);border-color:var(--edge)}
+button.danger{background:rgba(255,77,106,.16);border-color:rgba(255,77,106,.5)}
+button.danger:hover{background:rgba(255,77,106,.3)}
+button.sm{min-height:36px;padding:0 10px;font-size:14px;border-radius:10px}
+input,select{font:16px Rajdhani,sans-serif;color:var(--ink);background:rgba(0,0,0,.25);border:1px solid var(--edge);border-radius:12px;min-height:44px;padding:0 12px;width:100%}
+label{display:block;font-weight:600;color:var(--dim);margin:12px 0 4px}
+
+/* Login */
+#login{min-height:100vh;display:grid;place-items:center;padding:20px}
+#login .glass{width:min(420px,100%);padding:30px}
+#login h1{text-align:center;margin-bottom:6px}
+.brand{font-family:Orbitron;font-weight:900;letter-spacing:3px;text-shadow:0 0 14px rgba(41,217,255,.7)}
+.msg{margin-top:12px;min-height:1.5em;font-weight:600}
+.msg.err{color:var(--red)} .msg.ok{color:var(--green)}
+
+/* Layout */
+#app{display:none;max-width:1280px;margin:0 auto;padding:18px 18px 60px}
+header.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 16px;position:sticky;top:12px;z-index:5}
+header .brand{font-size:20px;margin-right:auto}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{background:transparent;border-color:transparent}
+nav button[aria-current=true]{background:rgba(41,217,255,.2);border-color:var(--edge2);box-shadow:0 0 18px rgba(41,217,255,.25)}
+.who{display:flex;align-items:center;gap:10px}
+section.view{display:none;margin-top:22px}
+section.view.on{display:block}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.kpi{padding:18px 20px}
+.kpi b{display:block;font:900 34px Orbitron,sans-serif;margin-top:4px;text-shadow:0 0 18px rgba(41,217,255,.35)}
+.kpi small{color:var(--dim)}
+.card{padding:20px;margin-top:14px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:150px;margin-top:14px}
+.bars div{flex:1;background:linear-gradient(to top,rgba(41,217,255,.25),var(--cyan));border-radius:5px 5px 2px 2px;min-height:2px;position:relative}
+.bars div.p{background:linear-gradient(to top,rgba(255,46,122,.25),var(--pink))}
+.bars div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);white-space:nowrap;
+  background:rgba(0,0,0,.8);padding:2px 8px;border-radius:8px;font-size:13px;margin-bottom:4px}
+.axis{display:flex;justify-content:space-between;color:var(--dim);font-size:13px;margin-top:6px}
+
+/* Tabellen */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:600;color:var(--dim);font-size:14px;padding:10px 10px;border-bottom:1px solid var(--edge)}
+td{padding:10px;border-bottom:1px solid rgba(255,255,255,.07);vertical-align:middle}
+tr:hover td{background:rgba(255,255,255,.035)}
+.tag{display:inline-block;padding:1px 9px;border-radius:99px;font-size:13px;font-weight:700;border:1px solid}
+.tag.g{color:var(--green);border-color:rgba(61,255,162,.4)} .tag.r{color:var(--red);border-color:rgba(255,77,106,.5)}
+.tag.a{color:var(--amber);border-color:rgba(255,178,61,.45)} .tag.c{color:var(--cyan);border-color:var(--edge2)}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.empty{padding:30px;text-align:center;color:var(--dim)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tools input{width:260px}
+
+/* Routen */
+.routes{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.route{padding:16px}
+.route svg{width:100%;height:150px;border-radius:14px;background:rgba(0,0,0,.25);margin:10px 0}
+
+/* App-Vorschau */
+.preview{display:grid;gap:24px;grid-template-columns:minmax(0,auto) minmax(0,1fr);align-items:start}
+@media(max-width:900px){.preview{grid-template-columns:1fr}}
+.phone{width:min(390px,100%);aspect-ratio:390/800;border-radius:48px;padding:12px;margin:0 auto;
+  background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.05));border:1px solid var(--edge);
+  box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.06),0 0 60px rgba(41,217,255,.15)}
+.phone iframe{width:100%;height:100%;border:0;border-radius:38px;background:#02070f}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shots figure{margin:0;flex:none;width:220px;scroll-snap-align:start}
+.shots img{width:100%;height:440px;object-fit:cover;object-position:top;border-radius:20px;border:1px solid var(--edge);cursor:zoom-in;display:block}
+.shots figcaption{color:var(--dim);font-size:14px;margin-top:6px}
+
+/* Dialog */
+.modal{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:16px;background:rgba(0,4,10,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal.on{display:grid}
+.modal .glass{width:min(460px,100%);padding:24px;max-height:90vh;overflow:auto}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+#zoom .glass{width:min(560px,100%)}
+#zoom img{width:100%;border-radius:16px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;transition:.3s;z-index:30;padding:12px 20px;font-weight:600}
+.toast.on{opacity:1;transform:translateX(-50%)}
+code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;background:rgba(0,0,0,.35);margin-top:10px;font-size:12px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--edge)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--dim)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<div class="orbs"><i></i><i></i><i></i></div>
+
+<!-- Anmeldung -->
+<main id="login">
+  <div class="glass">
+    <h1 class="brand">DIGIFIT</h1>
+    <p class="dim" style="text-align:center;margin:0 0 10px">Backoffice</p>
+    <form id="fLogin">
+      <label for="lEmail">E-Mail</label>
+      <input id="lEmail" type="email" autocomplete="username" required>
+      <label for="lPass">Passwort</label>
+      <input id="lPass" type="password" autocomplete="current-password" required minlength="8">
+      <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+        <button type="submit" style="flex:1">Anmelden</button>
+        <button type="button" class="ghost" id="bSignup">Konto anlegen</button>
+      </div>
+    </form>
+    <form id="fClaim" hidden>
+      <p>Angemeldet als <b id="cWho"></b>. Dieses Konto ist noch kein Admin.</p>
+      <label for="cCode">Einrichtungs-Code</label>
+      <input id="cCode" autocomplete="off" placeholder="DF-......-......-......-......">
+      <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+        <button type="submit" style="flex:1">Admin freischalten</button>
+        <button type="button" class="ghost" data-logout>Abmelden</button>
+      </div>
+    </form>
+    <form id="fRecover" hidden>
+      <p>Neues Passwort für dein DigiFit-Konto festlegen.</p>
+      <label for="rPass">Neues Passwort</label>
+      <input id="rPass" type="password" autocomplete="new-password" minlength="8" required>
+      <button type="submit" style="width:100%;margin-top:18px">Passwort speichern</button>
+    </form>
+    <div class="msg" id="lMsg" role="status"></div>
+    <p class="dim" style="font-size:14px;margin:14px 0 0;text-align:center"><a href="#vorschau" id="lPreview">Nur die App-Vorschau ansehen</a></p>
+  </div>
+</main>
+
+<!-- Backoffice -->
+<div id="app">
+  <header class="bar glass">
+    <span class="brand">DIGIFIT</span>
+    <nav id="nav">
+      <button data-v="uebersicht">Übersicht</button>
+      <button data-v="nutzer">Nutzer</button>
+      <button data-v="routen">Routen</button>
+      <button data-v="coach">Coach</button>
+      <button data-v="vorschau">App-Vorschau</button>
+    </nav>
+    <div class="who"><span class="dim" id="me"></span><button class="ghost sm" data-logout>Abmelden</button></div>
+  </header>
+
+  <section class="view" id="v-uebersicht">
+    <div class="head"><h1>Übersicht</h1><button class="ghost" data-reload>Aktualisieren</button></div>
+    <div class="grid" id="kpis"></div>
+    <div class="card glass">
+      <h2>Neue Konten</h2><h3>letzte 30 Tage</h3>
+      <div class="bars" id="chSign"></div><div class="axis"><span id="axS1"></span><span>heute</span></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-nutzer">
+    <div class="head"><h1>Nutzer</h1>
+      <div class="tools"><input id="q" type="search" placeholder="Suchen: E-Mail oder Name" aria-label="Nutzer suchen">
+        <button id="bNew">Konto anlegen</button><button class="ghost" data-reload>Aktualisieren</button></div></div>
+    <div class="glass card scroll" style="margin-top:0"><table class="stack"><thead><tr>
+      <th>Konto</th><th>Status</th><th>Angelegt</th><th>Zuletzt da</th><th>Daten</th><th>Coach 30 T.</th><th>Aktionen</th>
+    </tr></thead><tbody id="tUsers"></tbody></table></div>
+  </section>
+
+  <section class="view" id="v-routen">
+    <div class="head"><h1>Routen</h1><button class="ghost" data-reload>Aktualisieren</button></div>
+    <div class="routes" id="lRoutes"></div>
+    <div class="card glass scroll"><h2>Bewertungen und Kommentare</h2>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Route</th><th>Von</th><th>Sterne</th><th>Kommentar</th><th>Datum</th><th></th></tr></thead>
+      <tbody id="tRatings"></tbody></table></div>
+  </section>
+
+  <section class="view" id="v-coach">
+    <div class="head"><h1>KI-Coach</h1><button class="ghost" data-reload>Aktualisieren</button></div>
+    <div class="grid" id="coachKpis"></div>
+    <div class="card glass">
+      <h2>Nachrichten pro Tag</h2><h3>letzte 30 Tage · Limit 25 pro Nutzer, 200 gesamt am Tag</h3>
+      <div class="bars" id="chCoach"></div><div class="axis"><span id="axC1"></span><span>heute</span></div>
+    </div>
+    <div class="card glass">
+      <h2>Kosten schätzen</h2><h3>Preise in US-Dollar pro 1 Million Tokens, bitte mit der aktuellen Preisliste von Anthropic abgleichen</h3>
+      <div class="tools" style="margin-top:10px">
+        <div><label for="pIn">Eingabe</label><input id="pIn" type="number" step="0.01" min="0" value="5" style="width:140px"></div>
+        <div><label for="pOut">Ausgabe</label><input id="pOut" type="number" step="0.01" min="0" value="25" style="width:140px"></div>
+      </div>
+    </div>
+    <div class="card glass scroll"><h2>Wer nutzt den Coach</h2>
+      <table class="stack" style="margin-top:10px"><thead><tr><th>Konto</th><th>Nachrichten 30 T.</th><th>Tokens 30 T.</th></tr></thead><tbody id="tCoach"></tbody></table></div>
+  </section>
+
+  <section class="view" id="v-vorschau"></section>
+</div>
+
+<!-- App-Vorschau (auch ohne Anmeldung) -->
+<template id="tplPreview">
+  <div class="head"><h1>App-Vorschau</h1>
+    <div class="tools"><button id="bDemo">Demo neu starten</button><a class="btn ghost" href="app/index.html#demo" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">In eigenem Fenster öffnen</a></div></div>
+  <div class="preview">
+    <div class="phone"><iframe id="appFrame" title="DigiFit Web-App im Demo-Modus" src="app/index.html#demo"></iframe></div>
+    <div>
+      <div class="glass card" style="margin-top:0">
+        <h2>So sieht DigiFit aus</h2>
+        <p class="dim">Links läuft die echte Web-Version der App im Demo-Modus mit erfundenen Pulswerten. Du kannst sie bedienen wie auf dem Handy. Darunter die Bildschirmfotos aus der App. Klick auf ein Bild vergrößert es.</p>
+      </div>
+      <div class="shots" id="shots" style="margin-top:16px"></div>
+    </div>
+  </div>
+</template>
+
+<div class="modal" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="glass"><h2 id="dTitle"></h2><div id="dBody" style="margin-top:12px"></div><div class="row" id="dRow"></div></div>
+</div>
+<div class="modal" id="zoom" role="dialog" aria-modal="true" aria-label="Bildschirmfoto"><div class="glass"><img id="zImg" alt=""><div class="row"><button class="ghost" id="zClose">Schließen</button></div></div></div>
+<div class="toast glass" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script>
+{
+const SB_URL = 'https://lysvcbekyxsykoyhclse.supabase.co';
+const SB_KEY = 'sb_publishable_-tNJBQok5I9hst-mBbW3EQ_SLPAlgwG'; // öffentlicher Schlüssel, Rechte regelt der Server
+const sb = supabase.createClient(SB_URL, SB_KEY);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf = new Intl.NumberFormat('de-DE');
+const fmtD = t => t ? new Date(t).toLocaleDateString('de-DE', {day:'2-digit', month:'2-digit', year:'2-digit'}) : '–';
+const ago = t => { if (!t) return 'nie'; const m = (Date.now() - new Date(t)) / 60000;
+  return m < 60 ? `vor ${Math.max(1, Math.round(m))} Min.` : m < 1440 ? `vor ${Math.round(m/60)} Std.` : `vor ${Math.round(m/1440)} T.`; };
+const SHOTS = [
+  ['0-uebersicht','Übersicht'],['1-live-puls','Live-Puls'],['2-training','Training'],['2-training-ganze-seite','Training, ganze Seite'],
+  ['3-verlauf-statistik','Verlauf und Statistik'],['3-verlauf-statistik-ganze-seite','Statistik, ganze Seite'],
+  ['4-uhr-einstellungen','Uhr-Einstellungen'],['4-uhr-einstellungen-ganze-seite','Uhr, ganze Seite'],
+  ['5-herzstil-echt','Herzstil echt'],['6-herzstil-splitter','Herzstil Splitter']];
+
+let me = null, users = [], stats = null, recovering = false;
+
+function toast(t, bad) { const e = $('toast'); e.textContent = t; e.style.color = bad ? 'var(--red)' : 'var(--green)'; e.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => e.classList.remove('on'), 3500); }
+function lmsg(t, ok) { const e = $('lMsg'); e.textContent = t || ''; e.className = 'msg ' + (ok ? 'ok' : 'err'); }
+
+// ---------- Dialog ----------
+function dialog(title, bodyHtml, buttons) {
+  $('dTitle').textContent = title; $('dBody').innerHTML = bodyHtml; $('dRow').innerHTML = '';
+  return new Promise(res => {
+    const close = v => { $('dlg').classList.remove('on'); res(v); };
+    [{t:'Abbrechen', cls:'ghost', v:null}, ...buttons].forEach(b => {
+      const el = document.createElement('button'); el.textContent = b.t; el.className = b.cls || ''; el.type = 'button';
+      el.onclick = () => close(b.v === null ? null : (b.read ? b.read() : b.v)); $('dRow').append(el);
+    });
+    $('dlg').classList.add('on'); $('dRow').lastChild.focus();
+  });
+}
+addEventListener('keydown', e => { if (e.key === 'Escape') { $('zoom').classList.remove('on'); if ($('dlg').classList.contains('on')) $('dRow').firstChild.click(); } });
+
+// ---------- Anmeldung ----------
+async function boot() {
+  const { data: { session } } = await sb.auth.getSession();
+  if (recovering) return;
+  if (!session) return showLogin();
+  me = session.user;
+  const { data: admin } = await sb.rpc('is_admin');
+  if (!admin) { showLogin(); $('fLogin').hidden = true; $('fClaim').hidden = false; $('cWho').textContent = me.email; return; }
+  $('login').style.display = 'none'; $('app').style.display = 'block'; $('me').textContent = me.email;
+  route();
+  loadAll();
+}
+function showLogin() { $('app').style.display = 'none'; $('login').style.display = ''; $('fLogin').hidden = false; $('fClaim').hidden = true; $('fRecover').hidden = true; }
+
+$('fLogin').addEventListener('submit', async e => {
+  e.preventDefault(); lmsg('Melde an …', true);
+  const { error } = await sb.auth.signInWithPassword({ email: $('lEmail').value.trim(), password: $('lPass').value });
+  if (error) return lmsg(error.message === 'Invalid login credentials' ? 'E-Mail oder Passwort falsch.' : error.message.includes('confirm') ? 'Bitte zuerst die E-Mail bestätigen (Link im Postfach).' : error.message);
+  lmsg(''); boot();
+});
+$('bSignup').addEventListener('click', async () => {
+  const email = $('lEmail').value.trim(), password = $('lPass').value;
+  if (!email || password.length < 8) return lmsg('E-Mail und Passwort (mindestens 8 Zeichen) eintragen, dann „Konto anlegen“.');
+  const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } });
+  if (error) return lmsg(error.message);
+  if (data.session) { lmsg(''); boot(); } else lmsg('Konto angelegt. Bitte den Bestätigungslink in deiner E-Mail öffnen und dann hier anmelden.', true);
+});
+$('fClaim').addEventListener('submit', async e => {
+  e.preventDefault();
+  const { data, error } = await sb.rpc('claim_admin', { code: $('cCode').value.trim() });
+  if (error || !data) return lmsg('Der Code stimmt nicht oder wurde schon benutzt.');
+  lmsg(''); boot();
+});
+$('fRecover').addEventListener('submit', async e => {
+  e.preventDefault();
+  const { error } = await sb.auth.updateUser({ password: $('rPass').value });
+  if (error) return lmsg(error.message);
+  recovering = false; lmsg('Passwort gespeichert. Du kannst dich jetzt in der App anmelden.', true); $('fRecover').hidden = true;
+  await sb.auth.signOut(); showLogin(); lmsg('Passwort gespeichert. Du kannst dich jetzt in der App anmelden.', true);
+});
+document.querySelectorAll('[data-logout]').forEach(b => b.addEventListener('click', async () => { await sb.auth.signOut(); me = null; lmsg(''); showLogin(); }));
+sb.auth.onAuthStateChange(ev => {
+  if (ev === 'PASSWORD_RECOVERY') { recovering = true; $('app').style.display = 'none'; $('login').style.display = ''; $('fLogin').hidden = true; $('fClaim').hidden = true; $('fRecover').hidden = false; }
+});
+
+// ---------- Navigation ----------
+const VIEWS = ['uebersicht','nutzer','routen','coach','vorschau'];
+function route() {
+  let v = location.hash.slice(1); if (!VIEWS.includes(v)) v = 'uebersicht';
+  if (!me) { if (v === 'vorschau') previewOnly(); return; }
+  VIEWS.forEach(x => $('v-' + x).classList.toggle('on', x === v));
+  document.querySelectorAll('#nav button').forEach(b => b.setAttribute('aria-current', b.dataset.v === v));
+  if (v === 'vorschau') mountPreview($('v-vorschau'));
+}
+addEventListener('hashchange', route);
+document.querySelectorAll('#nav button').forEach(b => b.addEventListener('click', () => { location.hash = b.dataset.v; }));
+document.querySelectorAll('[data-reload]').forEach(b => b.addEventListener('click', () => loadAll(true)));
+
+function previewOnly() {
+  $('login').style.display = 'none'; $('app').style.display = 'block';
+  document.querySelector('header .who').innerHTML = '<a class="btn ghost" href="#" style="display:inline-flex;align-items:center;text-decoration:none" id="backLogin">Zur Anmeldung</a>';
+  $('nav').style.display = 'none';
+  $('backLogin').onclick = e => { e.preventDefault(); location.hash = ''; location.reload(); };
+  VIEWS.forEach(x => $('v-' + x).classList.toggle('on', x === 'vorschau'));
+  mountPreview($('v-vorschau'));
+}
+function mountPreview(el) {
+  if (el.dataset.done) return; el.dataset.done = 1;
+  el.append($('tplPreview').content.cloneNode(true));
+  $('shots').innerHTML = SHOTS.map(([f, t]) => `<figure><img loading="lazy" src="screens/${f}.jpg" alt="${esc(t)}" data-f="${f}"><figcaption>${esc(t)}</figcaption></figure>`).join('');
+  $('shots').addEventListener('click', e => { const i = e.target.closest('img'); if (!i) return; $('zImg').src = i.src; $('zImg').alt = i.alt; $('zoom').classList.add('on'); });
+  $('bDemo').addEventListener('click', () => { $('appFrame').src = 'app/index.html?r=' + Date.now() + '#demo'; });
+}
+$('zClose').onclick = () => $('zoom').classList.remove('on');
+$('zoom').addEventListener('click', e => { if (e.target.id === 'zoom') $('zoom').classList.remove('on'); });
+
+// ---------- Daten ----------
+async function loadAll(manual) {
+  const [s, u, r, ra] = await Promise.all([sb.rpc('admin_stats'), sb.rpc('admin_users'), sb.rpc('admin_routes'), sb.rpc('admin_ratings')]);
+  const err = [s, u, r, ra].find(x => x.error);
+  if (err) return toast('Fehler beim Laden: ' + err.error.message, true);
+  stats = s.data; users = u.data || [];
+  renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach();
+  if (manual) toast('Aktualisiert');
+}
+
+const kpi = (label, val, sub) => `<div class="kpi glass"><small>${esc(label)}</small><b>${esc(val)}</b><small>${esc(sub || '')}</small></div>`;
+function bars(el, rows, key, pink, fmt) {
+  const max = Math.max(1, ...rows.map(r => r[key]));
+  $(el).innerHTML = rows.map(r => `<div class="${pink ? 'p' : ''}" style="height:${(r[key] / max * 100).toFixed(1)}%" data-t="${esc(new Date(r.d).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'}))}: ${esc(fmt ? fmt(r) : r[key])}"></div>`).join('');
+}
+function renderStats() {
+  const s = stats;
+  $('kpis').innerHTML = [
+    kpi('Konten gesamt', nf.format(s.users_total), `+${s.users_7d} in 7 Tagen, +${s.users_30d} in 30 Tagen`),
+    kpi('Aktiv (7 Tage)', nf.format(s.active_7d), `${s.signins_7d} Anmeldungen in 7 Tagen`),
+    kpi('Workouts', nf.format(s.workouts_total), `${s.workouts_7d} in 7 Tagen`),
+    kpi('Routen', nf.format(s.routes_total), `${s.ratings_total} Bewertungen, ${s.attempts_total} Läufe`),
+    kpi('Freundschaften', nf.format(s.friendships), `${s.challenges} Challenges`),
+    kpi('Coach heute', nf.format(s.coach_today), `${nf.format(s.coach_30d)} Nachrichten in 30 Tagen`),
+    kpi('Gesperrt', nf.format(s.banned), `${s.unconfirmed} E-Mails unbestätigt`),
+  ].join('');
+  const sd = s.signups_daily || [];
+  bars('chSign', sd, 'n'); $('axS1').textContent = sd[0] ? new Date(sd[0].d).toLocaleDateString('de-DE') : '';
+}
+function renderCoach() {
+  const s = stats, pi = +$('pIn').value || 0, po = +$('pOut').value || 0;
+  const cost = (s.coach_in_30d * pi + s.coach_out_30d * po) / 1e6;
+  $('coachKpis').innerHTML = [
+    kpi('Nachrichten heute', nf.format(s.coach_today), 'von 200 erlaubten'),
+    kpi('Nachrichten 30 Tage', nf.format(s.coach_30d), ''),
+    kpi('Tokens 30 Tage', nf.format(s.coach_in_30d + s.coach_out_30d), `${nf.format(s.coach_in_30d)} rein, ${nf.format(s.coach_out_30d)} raus`),
+    kpi('Kosten 30 Tage (ca.)', cost.toLocaleString('de-DE', {style:'currency', currency:'USD'}), 'nach den Preisen unten'),
+  ].join('');
+  const cd = s.coach_daily || [];
+  bars('chCoach', cd, 'n', true, r => `${r.n} Nachr., ${nf.format(r.i + r.o)} Tokens`);
+  $('axC1').textContent = cd[0] ? new Date(cd[0].d).toLocaleDateString('de-DE') : '';
+  const top = users.filter(u => u.coach_30d > 0).sort((a, b) => b.coach_30d - a.coach_30d);
+  $('tCoach').innerHTML = top.length ? top.map(u => `<tr><td>${esc(u.email)}</td><td>${nf.format(u.coach_30d)}</td><td>${nf.format(u.coach_tokens_30d)}</td></tr>`).join('')
+    : '<tr><td colspan="3" class="empty">Noch keine Coach-Nachrichten.</td></tr>';
+}
+['pIn','pOut'].forEach(id => {
+  try { const v = localStorage.getItem('df_' + id); if (v) $(id).value = v; } catch {}
+  $(id).addEventListener('input', () => { try { localStorage.setItem('df_' + id, $(id).value); } catch {} if (stats) renderCoach(); });
+});
+
+// ---------- Nutzer ----------
+function status(u) {
+  const t = [];
+  if (u.banned_until && new Date(u.banned_until) > new Date()) t.push('<span class="tag r">gesperrt</span>');
+  else if (!u.confirmed) t.push('<span class="tag a">unbestätigt</span>'); else t.push('<span class="tag g">aktiv</span>');
+  if (u.is_admin) t.push('<span class="tag c">Admin</span>');
+  return t.join(' ');
+}
+function renderUsers() {
+  const q = $('q').value.trim().toLowerCase();
+  const list = users.filter(u => !q || [u.email, u.username, u.display_name].some(x => (x || '').toLowerCase().includes(q)));
+  $('tUsers').innerHTML = list.length ? list.map(u => {
+    const banned = u.banned_until && new Date(u.banned_until) > new Date(), self = u.id === me.id;
+    return `<tr>
+      <td><b>${esc(u.display_name || u.username || u.email)}</b><br><span class="dim mono">${esc(u.email)}${u.username ? ' · @' + esc(u.username) : ''}</span></td>
+      <td>${status(u)}</td><td>${fmtD(u.created_at)}</td><td>${esc(ago(u.last_sign_in_at))}</td>
+      <td>${u.workouts} Workouts, ${u.routes} Routen<br><span class="dim">Daten ${esc(ago(u.last_data))}</span></td>
+      <td>${u.coach_30d}</td>
+      <td><div class="acts">
+        <button class="sm ghost" data-a="pw" data-id="${u.id}">Passwort</button>
+        ${u.confirmed ? '' : `<button class="sm ghost" data-a="confirm" data-id="${u.id}">Bestätigen</button>`}
+        ${self ? '' : banned ? `<button class="sm" data-a="unban" data-id="${u.id}">Entsperren</button>` : `<button class="sm danger" data-a="ban" data-id="${u.id}">Sperren</button>`}
+        ${self ? '' : `<button class="sm danger" data-a="delete" data-id="${u.id}">Löschen</button>`}
+      </div></td></tr>`; }).join('')
+    : `<tr><td colspan="7" class="empty">${users.length ? 'Kein Treffer.' : 'Noch keine Konten.'}</td></tr>`;
+}
+$('q').addEventListener('input', renderUsers);
+
+async function adminCall(body) {
+  const { data, error } = await sb.functions.invoke('admin', { body });
+  if (error) { let m = error.message; try { m = (await error.context.json()).error || m; } catch {} throw new Error(m); }
+  return data;
+}
+$('tUsers').addEventListener('click', async e => {
+  const b = e.target.closest('button[data-a]'); if (!b) return;
+  const u = users.find(x => x.id === b.dataset.id), name = esc(u.email);
+  let body = { action: b.dataset.a, id: u.id };
+  if (b.dataset.a === 'ban') { if (!await dialog('Konto sperren?', `<p><b>${name}</b> kann sich dann nicht mehr anmelden. Die Daten bleiben erhalten, du kannst die Sperre jederzeit aufheben.</p>`, [{t:'Sperren', cls:'danger', v:1}])) return; }
+  if (b.dataset.a === 'delete') {
+    const ok = await dialog('Konto endgültig löschen?', `<p><b>${name}</b> und alle Daten (Messwerte, Workouts, Routen, Freunde) werden gelöscht. Das lässt sich nicht rückgängig machen.</p><label for="dDel">Zum Bestätigen „LÖSCHEN“ eintippen</label><input id="dDel" autocomplete="off">`,
+      [{t:'Endgültig löschen', cls:'danger', read: () => $('dDel').value.trim().toUpperCase() === 'LÖSCHEN'}]);
+    if (!ok) return;
+  }
+  if (b.dataset.a === 'pw') {
+    const how = await dialog('Passwort zurücksetzen', `<p>Für <b>${name}</b>:</p><ul class="dim"><li><b>Mail schicken</b>: Nutzer bekommt eine E-Mail mit Link (Supabase schickt ohne eigenen Mailserver nur wenige Mails pro Stunde).</li><li><b>Link erzeugen</b>: du bekommst den Link und gibst ihn selbst weiter.</li><li><b>Neues Passwort</b>: du setzt es direkt.</li></ul>`,
+      [{t:'Neues Passwort', cls:'ghost', v:'set'}, {t:'Link erzeugen', cls:'ghost', v:'link'}, {t:'Mail schicken', v:'mail'}]);
+    if (!how) return;
+    const redirectTo = location.origin + location.pathname;
+    if (how === 'mail') body = { action: 'reset_mail', id: u.id, redirectTo };
+    if (how === 'link') body = { action: 'reset_link', id: u.id, redirectTo };
+    if (how === 'set') {
+      const pw = await dialog('Neues Passwort setzen', `<label for="dPw">Neues Passwort für ${name} (mindestens 8 Zeichen)</label><input id="dPw" type="text" autocomplete="off" minlength="8">`, [{t:'Speichern', read: () => $('dPw').value}]);
+      if (!pw) return; body = { action: 'set_password', id: u.id, password: pw };
+    }
+  }
+  b.disabled = true;
+  try {
+    const r = await adminCall(body);
+    if (r.link) await dialog('Reset-Link', `<p>Diesen Link an ${name} schicken. Er gilt nur kurz und nur einmal.</p><code class="link" id="dLink">${esc(r.link)}</code>`,
+      [{t:'Kopieren', v:1, read: () => { navigator.clipboard?.writeText(r.link).then(() => toast('Kopiert')).catch(() => {}); return 1; }}]);
+    toast(r.msg || 'Erledigt'); loadAll();
+  } catch (err) { toast(err.message, true); }
+  b.disabled = false;
+});
+$('bNew').addEventListener('click', async () => {
+  const v = await dialog('Konto anlegen', `<label for="nE">E-Mail</label><input id="nE" type="email" autocomplete="off"><label for="nP">Passwort (mindestens 8 Zeichen)</label><input id="nP" type="text" autocomplete="off"><p class="dim">Das Konto ist sofort bestätigt.</p>`,
+    [{t:'Anlegen', read: () => ({ email: $('nE').value.trim(), password: $('nP').value })}]);
+  if (!v) return;
+  try { const r = await adminCall({ action: 'create', ...v }); toast(r.msg); loadAll(); } catch (err) { toast(err.message, true); }
+});
+
+// ---------- Routen ----------
+const KIND = { run: 'Laufen', walk: 'Gehen', cycle: 'Rad' };
+function pts(p) {
+  let a = Array.isArray(p) ? p : (p && (p.points || p.coordinates || p.coords)) || [];
+  return a.map(x => Array.isArray(x) ? [+x[0], +x[1]] : [+(x.lat ?? x.la ?? x.latitude), +(x.lon ?? x.lng ?? x.lo ?? x.longitude)]).filter(x => isFinite(x[0]) && isFinite(x[1]));
+}
+function routeSvg(p) {
+  const a = pts(p); if (a.length < 2) return '<svg viewBox="0 0 100 50"><text x="50" y="28" fill="#8fb2c6" font-size="6" text-anchor="middle">keine Kartenpunkte</text></svg>';
+  const la = a.map(x => x[0]), lo = a.map(x => x[1]), k = Math.cos(la[0] * Math.PI / 180);
+  const minA = Math.min(...la), maxA = Math.max(...la), minO = Math.min(...lo), maxO = Math.max(...lo);
+  const w = Math.max((maxO - minO) * k, 1e-6), h = Math.max(maxA - minA, 1e-6), s = Math.min(180 / w, 80 / h);
+  const xy = a.map(([y, x]) => [10 + ((x - minO) * k * s) + (180 - w * s) / 2, 10 + (maxA - y) * s + (80 - h * s) / 2]);
+  const d = xy.map((q, i) => (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('');
+  return `<svg viewBox="0 0 200 100"><path d="${d}" fill="none" stroke="#29d9ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" style="filter:drop-shadow(0 0 4px #29d9ff)"/><circle cx="${xy[0][0]}" cy="${xy[0][1]}" r="3.5" fill="#3dffa2"/><circle cx="${xy.at(-1)[0]}" cy="${xy.at(-1)[1]}" r="3.5" fill="#ff2e7a"/></svg>`;
+}
+let routes = [], ratings = [];
+function renderRoutes(r, ra) {
+  routes = r; ratings = ra;
+  $('lRoutes').innerHTML = r.length ? r.map(x => `<article class="route glass">
+    <h2 style="font-size:17px">${esc(x.title)}</h2>
+    <span class="dim">${esc(KIND[x.kind] || x.kind)} · ${(x.distance_m / 1000).toLocaleString('de-DE', {maximumFractionDigits: 1})} km · von ${esc(x.creator_name || 'unbekannt')} · ${fmtD(x.created_at)}</span>
+    ${routeSvg(x.points)}
+    ${x.description ? `<p style="margin:0 0 8px">${esc(x.description)}</p>` : ''}
+    <div class="acts" style="align-items:center;justify-content:space-between">
+      <span><span class="tag ${x.visibility === 'public' ? 'c' : 'a'}">${x.visibility === 'public' ? 'öffentlich' : 'nur Freunde'}</span>
+      <span class="dim">${x.avg_stars ? '★ ' + esc(x.avg_stars) + ' (' + x.ratings + ')' : 'keine Bewertung'} · ${x.attempts} Läufe</span></span>
+      <button class="sm danger" data-del-route="${x.id}">Löschen</button></div></article>`).join('')
+    : '<div class="glass empty" style="grid-column:1/-1">Noch keine geteilten Routen.</div>';
+  $('tRatings').innerHTML = ra.length ? ra.map((x, i) => `<tr><td>${esc(x.route_title)}</td><td>${esc(x.user_name || '–')}</td><td>${'★'.repeat(x.stars)}</td>
+    <td>${esc(x.comment || '')}</td><td>${fmtD(x.created_at)}</td><td><button class="sm danger" data-del-rating="${i}">Entfernen</button></td></tr>`).join('')
+    : '<tr><td colspan="6" class="empty">Noch keine Bewertungen.</td></tr>';
+}
+$('lRoutes').addEventListener('click', async e => {
+  const b = e.target.closest('[data-del-route]'); if (!b) return;
+  const x = routes.find(r => r.id === b.dataset.delRoute);
+  if (!await dialog('Route löschen?', `<p>„${esc(x.title)}“ mit allen Bewertungen und Bestzeiten wird gelöscht.</p>`, [{t:'Löschen', cls:'danger', v:1}])) return;
+  const { error } = await sb.rpc('admin_delete_route', { r: x.id });
+  error ? toast(error.message, true) : (toast('Route gelöscht'), loadAll());
+});
+$('tRatings').addEventListener('click', async e => {
+  const b = e.target.closest('[data-del-rating]'); if (!b) return;
+  const x = ratings[+b.dataset.delRating];
+  if (!await dialog('Bewertung entfernen?', `<p>Bewertung von ${esc(x.user_name)} zu „${esc(x.route_title)}“ entfernen.</p>`, [{t:'Entfernen', cls:'danger', v:1}])) return;
+  const { error } = await sb.rpc('admin_delete_rating', { r: x.route_id, u: x.user_id });
+  error ? toast(error.message, true) : (toast('Bewertung entfernt'), loadAll());
+});
+
+// Start
+if (/type=recovery/.test(location.hash)) recovering = true;
+if (location.hash === '#vorschau') sb.auth.getSession().then(({ data }) => data.session ? boot() : previewOnly()); else boot();
+$('lPreview').addEventListener('click', e => { e.preventDefault(); location.hash = 'vorschau'; previewOnly(); });
+}
+</script>
+</body>
+</html>
