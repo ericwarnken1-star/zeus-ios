@@ -98,8 +98,17 @@ function show(id, rel, asset) {
 (async () => {
   const rels = (await Promise.all(REPOS.map(latest))).filter(Boolean);
   const find = ext => { for (const r of rels) { const a = (r.assets || []).find(x => x.name.toLowerCase().endsWith(ext)); if (a) return [r, a]; } return null; };
-  const apk = find('.apk'), ipa = find('.ipa');
-  if (apk) show('apk', ...apk); else $('apkMeta').textContent = 'Die Android-Version wird gerade veröffentlicht. Schau gleich nochmal vorbei.';
+  const ipa = find('.ipa');
+  // Android: APK liegt direkt auf dieser Seite (android/version.json)
+  try {
+    const v = await (await fetch('android/version.json', { cache: 'no-store' })).json();
+    const a = $('apk'); a.href = v.url || 'android/DigiFit.apk'; a.classList.remove('off');
+    $('apkMeta').textContent = `Version ${v.versionName || ''}${v.versionCode ? ' (' + v.versionCode + ')' : ''}`;
+    if (v.notes) { const n = document.createElement('p'); n.className = 'dim'; n.style.whiteSpace = 'pre-line'; n.textContent = 'Neu: ' + (Array.isArray(v.notes) ? v.notes.join('\n') : v.notes); $('apkMeta').after(n); }
+  } catch {
+    const apk = find('.apk'); const a = $('apk');
+    if (apk) show('apk', ...apk); else { a.href = 'android/DigiFit.apk'; a.classList.remove('off'); $('apkMeta').textContent = ''; }
+  }
   if (ipa) show('ipa', ...ipa); else $('ipaMeta').textContent = 'Die iPhone-Datei folgt.';
 })();
 }
