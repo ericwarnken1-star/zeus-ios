@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2",
-  "notes": "Neu: Routen wie beim iPhone (in der Nähe finden, teilen, bewerten, Bestenliste, nachlaufen mit Zeitwertung). Sicherung zurückholen nach Handywechsel. Gesundheitsdaten vom Server löschen. Einwilligungen gelten pro Konto und werden mit dem Server abgeglichen. Pro wird direkt nach dem Anmelden erkannt. Alter Puls bleibt nach dem Trennen nicht mehr stehen. Sicherung und Health Connect lassen keine Tage mehr aus. Keine Google-Sicherung von Gesundheitsdaten. Sportarten passen jetzt zum iPhone.",
+  "versionCode": 8,
+  "versionName": "2.3",
+  "notes": "Neu: Wohlbefinden mit Stimmung, Zyklus und Medikamenten-Erinnerung. Import aus Health Connect und GPX/TCX/CSV-Dateien (Strava, Garmin, Komoot, MyFitnessPal und mehr). Gesundheitsbericht mit Hinweisen. Statistik aus allen Quellen. Level, XP und virtuelle Strecken. Sprach-Coach beim Laufen und Sprachbefehle. Option „Mehr Kontrast“ und Handy-Widget „Tagesform“. Passwort vergessen. Melden und Blockieren überall. Startseite: Symbole direkt ziehen, auch auf andere Seiten. Laufendes GPS-Training wird nach Absturz gerettet. Viele kleine Fehler behoben.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
