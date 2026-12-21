@@ -32,12 +32,21 @@ ol{padding-left:22px;margin:14px 0 0} li{margin:6px 0}
 .dim{color:var(--dim)} a{color:var(--cyan)}
 .shot{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:8px}
 .shot img{flex:none;width:170px;height:340px;object-fit:cover;object-position:top;border-radius:18px;border:1px solid var(--edge);scroll-snap-align:start}
+.price{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));margin-top:18px}
+.price .glass{display:flex;flex-direction:column}
+.price .best{border-color:var(--edge2);box-shadow:0 0 30px rgba(41,217,255,.25),inset 0 1px 0 rgba(255,255,255,.18)}
+.amt{font:900 34px Orbitron,sans-serif;margin:8px 0 2px}.amt small{font:600 16px Rajdhani,sans-serif;color:var(--dim)}
+.price ul{padding-left:20px;margin:10px 0;flex:1}.price li{margin:4px 0}
+.tag{display:inline-block;font:700 13px Rajdhani,sans-serif;letter-spacing:1px;padding:2px 10px;border-radius:99px;background:var(--pink);color:#fff;margin-left:8px;vertical-align:middle}
+.test{border:1px dashed var(--pink);border-radius:16px;padding:10px 14px;color:#ffc2d6;margin-top:14px;font-size:15px}
+.ok{border:1px solid var(--green);border-radius:16px;padding:12px 16px;margin-bottom:18px;color:var(--green);display:none}
 footer{margin-top:30px;color:var(--dim);font-size:15px}
 </style>
 </head>
 <body>
 <div class="orbs"><i></i><i></i><i></i></div>
 <main>
+  <div class="ok" id="ok">Danke! Dein Pro-Testkauf hat geklappt. (Testmodus, es wurde nichts abgebucht.)</div>
   <h1>DIGIFIT</h1>
   <p class="lead">Deine Fitness-App für die Smartwatch: Puls live, Training, Schlaf, Routen und ein KI-Coach.</p>
 
@@ -71,6 +80,48 @@ footer{margin-top:30px;color:var(--dim);font-size:15px}
     </section>
   </div>
 
+  <h2 id="preise" style="margin-top:40px">Preise</h2>
+  <p class="dim" style="margin:4px 0 0">Die App mit Uhr, Live-Puls und Apple Health bleibt kostenlos. Pro schaltet die Extras frei.</p>
+  <div class="price">
+    <section class="glass">
+      <h2>Free</h2>
+      <div class="amt">0 € <small>für immer</small></div>
+      <ul>
+        <li>Uhr verbinden, Live-Puls mit Herz</li>
+        <li>SpO₂, Schritte, Schlaf, Training</li>
+        <li>Apple Health / Health Connect</li>
+        <li>Statistik der letzten 7 Tage</li>
+        <li>KI-Coach: 3 Nachrichten am Tag</li>
+      </ul>
+      <a class="btn" href="#">Oben kostenlos laden</a>
+    </section>
+    <section class="glass best">
+      <h2>Pro jährlich <span class="tag">−42 %</span></h2>
+      <div class="amt">34,99 € <small>pro Jahr</small></div>
+      <div class="dim">nur 2,92 € im Monat · 7 Tage gratis testen</div>
+      <ul>
+        <li>Alles aus Free</li>
+        <li>KI-Coach: 25 Nachrichten am Tag</li>
+        <li>Tagesform, Belastung, Schlaf-Score</li>
+        <li>Trainingspläne, Kraft-Logbuch, GPS-Routen</li>
+        <li>Ganzer Verlauf, Cloud-Backup</li>
+        <li>Freunde, Ranglisten, Challenges</li>
+      </ul>
+      <a class="btn" href="https://buy.stripe.com/test_bJe7sE7H7cAxbCqepJ1Nu05" rel="noopener">Pro jährlich holen</a>
+    </section>
+    <section class="glass">
+      <h2>Pro monatlich</h2>
+      <div class="amt">4,99 € <small>pro Monat</small></div>
+      <div class="dim">7 Tage gratis testen · jederzeit kündbar</div>
+      <ul>
+        <li>Alles aus Pro jährlich</li>
+        <li>Monatlich kündbar</li>
+      </ul>
+      <a class="btn" href="https://buy.stripe.com/test_fZu4gs2mN8khaymdlF1Nu04" rel="noopener">Pro monatlich holen</a>
+    </section>
+  </div>
+  <p class="test"><b>Testmodus:</b> Hier wird nichts echt abgebucht. Zum Ausprobieren die Testkarte <b>4242 4242 4242 4242</b>, ein Datum in der Zukunft und eine beliebige Prüfziffer nehmen.</p>
+
   <div class="shot" aria-label="Bildschirmfotos">
     <img src="screens/0-uebersicht.jpg" alt="Übersicht" loading="lazy">
     <img src="screens/1-live-puls.jpg" alt="Live-Puls" loading="lazy">
@@ -86,6 +137,7 @@ footer{margin-top:30px;color:var(--dim);font-size:15px}
 // Neueste Version aus den GitHub-Releases holen (erste Quelle mit passender Datei gewinnt)
 const REPOS = ['ericwarnken1-star/zeus-android', 'ericwarnken1-star/zeus-ios'];
 const $ = id => document.getElementById(id);
+if (new URLSearchParams(location.search).has('gekauft')) $('ok').style.display = 'block';
 const mb = n => (n / 1048576).toLocaleString('de-DE', { maximumFractionDigits: 1 }) + ' MB';
 const day = t => new Date(t).toLocaleDateString('de-DE');
 async function latest(repo) {
