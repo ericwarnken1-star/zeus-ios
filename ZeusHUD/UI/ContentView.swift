@@ -277,8 +277,8 @@ struct ContentView: View {
                 noteToggle("Uhr-Akku unter 20 %", $notes.lowBattery)
                 noteToggle("Ruhepuls auffällig", $notes.restingWarn)
                 noteToggle("Schlafbericht am Morgen", $notes.sleepReport)
-                noteToggle("Wochenbericht am Montag", $notes.weeklyReport)
-                noteToggle("Schrittziel 10.000 erreicht", $notes.stepGoal)
+                noteToggle("Wochenbericht am Sonntag", $notes.weeklyReport)
+                noteToggle("Schrittziel erreicht", $notes.stepGoal)
                 noteToggle("Uhr getrennt", $notes.disconnect)
                 noteToggle("Apple Health aktualisiert", $notes.healthDone)
                 Button("TEST-MITTEILUNG") { notes.test() }.buttonStyle(HUDButtonStyle())
@@ -319,7 +319,9 @@ struct ContentView: View {
             } else {
                 Button("VERBINDEN") { w.startScan(); showScan = true }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
             }
+            #if DEBUG
             Button(w.demo ? "DEMO AUS" : "DEMO") { w.toggleDemo() }.buttonStyle(HUDButtonStyle(active: w.demo)).frame(width: 120)
+            #endif
         }
         .padding(.top, 6)
     }

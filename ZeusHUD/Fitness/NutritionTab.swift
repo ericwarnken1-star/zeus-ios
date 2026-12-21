@@ -109,7 +109,7 @@ struct NutritionTab: View {
             }
             bar(water / n.goals.waterMl, Color(hex: 0x29d9ff))
             HStack(spacing: 8) {
-                ForEach([150, 250, 330, 500], id: \.self) { ml in Button("+\(ml)") { n.addWater(Double(ml)) }.buttonStyle(HUDButtonStyle()) }
+                ForEach([150, 250, 330, 500], id: \.self) { ml in Button("+\(ml)") { n.addWater(Double(ml), on: day) }.buttonStyle(HUDButtonStyle()) }
             }
         }
     }

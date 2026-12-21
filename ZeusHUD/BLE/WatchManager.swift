@@ -223,6 +223,7 @@ final class WatchManager: NSObject, ObservableObject {
         if FC.crc16(p) != r.crc { addLog("← CRC-Fehler \(hex(p))"); rawWrite(FC.ack(seq: r.seq, error: true)); return }
         rawWrite(FC.ack(seq: r.seq, error: false))
         addLog("← \(hex(p))")
+        guard p.count >= 2 else { return }
         let cmd = p[0]
         var o = 2
         while o + 3 <= p.count {
@@ -290,13 +291,13 @@ final class WatchManager: NSObject, ObservableObject {
             syncFinish(d)
         case (syn, FC.Key.todayR) where d.count >= 24:
             steps = Int(FC.u32(d, 0))
-            if (steps ?? 0) >= 10_000 { Badges.shared.record(.steps) }
-            if Notifier.shared.stepGoal, (steps ?? 0) >= 10_000 {
+            if (steps ?? 0) >= StepGoal.value { Badges.shared.record(.steps) }
+            if Notifier.shared.stepGoal, (steps ?? 0) >= StepGoal.value {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
             }
             meters = Double(FC.u32(d, 4))
             let st = steps, mt = meters ?? 0
-            Task { @MainActor in XP.shared.daily(steps: st, goal: 10_000); Adventures.shared.syncSteps(todayMeters: mt); WidgetBridge.push(self) }
+            Task { @MainActor in XP.shared.daily(steps: st, goal: StepGoal.value); Adventures.shared.syncSteps(todayMeters: mt); WidgetBridge.push(self) }
             let rawK = Int(FC.u32(d, 8))
             kcal = rawK > 20000 ? rawK / 1000 : rawK
             let deep = Int(FC.u32(d, 12)), light = Int(FC.u32(d, 16))
@@ -669,7 +670,11 @@ final class WatchManager: NSObject, ObservableObject {
     func toggleDemo() {
         demo.toggle()
         demoTimer?.invalidate()
-        guard demo else { return }
+        guard demo else {
+            // Demo-Werte nicht stehen lassen
+            bpm = nil; spo2 = nil; steps = nil; meters = nil; kcal = nil; bp = nil; resp = nil; stress = nil; battery = nil; restingHR = nil
+            return
+        }
         var st = 4200
         demoTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
             guard let self else { return }
@@ -784,8 +789,8 @@ extension WatchManager: CBPeripheralDelegate {
             func u24(_ i: Int) -> Int { i + 2 < b.count ? Int(b[i]) | Int(b[i + 1]) << 8 | Int(b[i + 2]) << 16 : 0 }
             if b[0] & 1 != 0 {
                 steps = u24(1)
-                if u24(1) >= 10_000 { Badges.shared.record(.steps) }
-                if Notifier.shared.stepGoal, u24(1) >= 10_000 {
+                if u24(1) >= StepGoal.value { Badges.shared.record(.steps) }
+                if Notifier.shared.stepGoal, u24(1) >= StepGoal.value {
                     Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(u24(1).formatted()) Schritte heute. Stark!", id: "steps")
                 }
             }

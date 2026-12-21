@@ -286,6 +286,6 @@ struct EquipmentDetail: View {
                 .padding(16)
             }
         }
-        .sheet(item: $logEx) { LiftLogger(exercise: $0).environment(\.palette, pal) }
+        .sheet(item: $logEx) { ex in ProGate("Kraft-Logbuch") { LiftLogger(exercise: ex) }.environment(\.palette, pal) }
     }
 }

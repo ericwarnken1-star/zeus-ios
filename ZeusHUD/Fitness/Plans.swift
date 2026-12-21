@@ -123,7 +123,7 @@ struct PlanCard: View {
                     if let n = plans.next {
                         Text(n.title.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
                         Text(n.detail).font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                        if let r = readiness, r < 34 {
+                        if Pro.shared.isPro, let r = readiness, r < 34 {
                             Text("Deine Tagesform ist niedrig (\(r)). Heute lieber Pause, Spaziergang oder Atmen. Die Einheit wartet auf dich.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.amber)
                         }

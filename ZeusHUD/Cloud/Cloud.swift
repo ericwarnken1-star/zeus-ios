@@ -23,7 +23,7 @@ final class Cloud: ObservableObject {
     @Published var friends: [Friend] = []
     @Published var status = ""
     @Published var busy = false
-    @Published var lastSync: Date? = UserDefaults.standard.object(forKey: "cloud.lastSync") as? Date
+    @Published var lastSync: Date? = Keychain.load().flatMap { UserDefaults.standard.object(forKey: "cloud.lastSync.\($0.userID)") as? Date }
 
     var loggedIn: Bool { session != nil }
 
@@ -98,6 +98,7 @@ final class Cloud: ObservableObject {
         let exp = (o["expires_in"] as? Double) ?? 3600
         session = Session(access: access, refresh: refresh, expires: Date().addingTimeInterval(exp - 60), userID: id, email: user["email"] as? String ?? "")
         Keychain.save(session)
+        lastSync = UserDefaults.standard.object(forKey: "cloud.lastSync.\(id)") as? Date
     }
 
     func signUp(email: String, password: String) async {
@@ -121,22 +122,38 @@ final class Cloud: ObservableObject {
         }
     }
 
+    /// „Passwort vergessen“: Supabase schickt einen Link zum Zurücksetzen
+    func resetPassword(email: String) async {
+        await run {
+            _ = try await self.request("/auth/v1/recover", method: "POST", body: self.json(["email": email]), auth: false)
+            self.status = "Wenn es ein Konto mit dieser E-Mail gibt, kommt gleich ein Link zum Zurücksetzen des Passworts."
+        }
+    }
+
     func signOut() {
         if let s = session {
             var r = URLRequest(url: URL(string: "/auth/v1/logout", relativeTo: Self.url)!)
             r.httpMethod = "POST"; r.setValue(Self.anonKey, forHTTPHeaderField: "apikey"); r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization")
             URLSession.shared.dataTask(with: r).resume()
         }
-        session = nil; profile = nil; friends = []
+        session = nil; profile = nil; friends = []; lastSync = nil
         Keychain.save(nil)
         Pro.shared.clear()
+        Moderation.shared.reset()
         status = "Abgemeldet."
     }
 
     private func refreshIfNeeded() async throws {
         guard let s = session, s.expires < Date() else { return }
-        let d = try await request("/auth/v1/token?grant_type=refresh_token", method: "POST", body: json(["refresh_token": s.refresh]), auth: false)
-        try takeSession(d)
+        do {
+            let d = try await request("/auth/v1/token?grant_type=refresh_token", method: "POST", body: json(["refresh_token": s.refresh]), auth: false)
+            try takeSession(d)
+        } catch let e as CloudError where ["refresh", "invalid", "not found", "expired", "revoked"].contains(where: { e.message.lowercased().contains($0) }) {
+            // Der Server lehnt die Anmeldung ab (abgelaufen oder widerrufen): abmelden statt still zu scheitern
+            signOut()
+            status = "Deine Anmeldung ist abgelaufen. Bitte melde dich neu an."
+            throw e
+        }
     }
 
     private func run(_ work: @escaping () async throws -> Void) async {
@@ -188,7 +205,8 @@ final class Cloud: ObservableObject {
         guard loggedIn else { return }
         guard Pro.shared.isPro else { status = "Die Cloud-Sicherung gehört zu DigiFit Pro."; return }
         guard Consent.shared.allowsUpload() else { status = "Ohne deine Einwilligung wird nichts hochgeladen (Mehr › Datenschutz)."; return }
-        let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-86_400)
+        // 8 Tage Überlappung: die Uhr liefert beim Abgleich Werte der letzten Woche nach. Der Server verhindert Dubletten.
+        let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-8 * 86_400)
         await run {
             var samples: [[String: Any]] = []
             func add(_ kind: String, _ list: [Sample]) { for p in list where p.t > since { samples.append(["kind": kind, "t": self.ts(p.t), "value": p.v, "value2": NSNull()]) } }
@@ -203,7 +221,7 @@ final class Cloud: ObservableObject {
             try await self.upsert("step_blocks", conflict: "user_id,t", rows: steps)
             try await self.upsert("sleep_segments", conflict: "user_id,start_at", rows: sleep)
             self.lastSync = Date()
-            UserDefaults.standard.set(self.lastSync, forKey: "cloud.lastSync")
+            if let uid = self.session?.userID { UserDefaults.standard.set(self.lastSync, forKey: "cloud.lastSync.\(uid)") }
             self.status = "Gesichert: \(samples.count) Messwerte, \(steps.count) Schritt-Blöcke, \(sleep.count) Schlafabschnitte."
         }
     }

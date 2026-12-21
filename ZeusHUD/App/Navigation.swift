@@ -224,9 +224,14 @@ final class Router: ObservableObject {
         }
     }
 
+    /// Home führt immer zur Startseite: Unterseiten und offene Ordner schließen
     func home() {
-        if tab == 0 { homePath = [] } else { tab = 0 }
+        homePath = []
+        tab = 0
+        closeFolder.toggle()
     }
+    /// Startseite beobachtet das, um einen offenen Ordner zu schließen
+    @Published var closeFolder = false
 
     func flash(_ s: String) {
         toast = s

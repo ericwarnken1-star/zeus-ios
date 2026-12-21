@@ -46,7 +46,7 @@ final class NutritionStore: ObservableObject {
     @Published var foods: [FoodEntry] = Storage.load("foods.json", as: [FoodEntry].self) ?? [] { didSet { Storage.save(foods, "foods.json") } }
     @Published var water: [Sample] = Storage.load("water.json", as: [Sample].self) ?? [] { didSet { Storage.save(water, "water.json") } }
     @Published var weights: [WeightEntry] = Storage.load("weights.json", as: [WeightEntry].self) ?? [] { didSet { Storage.save(weights, "weights.json") } }
-    @Published var goals: Goals = Storage.load("goals.json", as: Goals.self) ?? Goals() { didSet { Storage.save(goals, "goals.json") } }
+    @Published var goals: Goals = Storage.load("goals.json", as: Goals.self) ?? Goals() { didSet { Storage.save(goals, "goals.json"); UserDefaults.standard.set(Int(goals.steps), forKey: "goal.steps") } }
     @Published var message = ""
 
     struct Goals: Codable {
@@ -95,9 +95,21 @@ final class NutritionStore: ObservableObject {
         foods = (foods + new).sorted { $0.date < $1.date }
         Task { for e in new { await writeFood(e) } }
     }
-    func remove(_ e: FoodEntry) { foods.removeAll { $0.id == e.id } }
-    func addWater(_ ml: Double) {
-        let s = Sample(t: Date(), v: ml); water.append(s)
+    func remove(_ e: FoodEntry) {
+        foods.removeAll { $0.id == e.id }
+        // Auch aus Apple Health entfernen (Einträge, die DigiFit mit dieser ID geschrieben hat)
+        Task {
+            let pred = HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeyExternalUUID, allowedValues: ["\(e.id)"])
+            let types: [HKObjectType] = [HKCorrelationType(.food), HKQuantityType(.dietaryEnergyConsumed), HKQuantityType(.dietaryProtein),
+                                         HKQuantityType(.dietaryCarbohydrates), HKQuantityType(.dietaryFatTotal)]
+            for t in types { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) }
+        }
+    }
+    /// Wasser für den gewählten Tag (heute: jetzt, sonst mittags an dem Tag)
+    func addWater(_ ml: Double, on day: Date = Date()) {
+        let cal = Calendar.current
+        let t = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+        let s = Sample(t: t, v: ml); water.append(s)
         Task { await save([HKQuantitySample(type: HKQuantityType(.dietaryWater), quantity: HKQuantity(unit: .literUnit(with: .milli), doubleValue: ml), start: s.t, end: s.t)]) }
         if waterMl(on: Date()) >= goals.waterMl { Badges.shared.record(.water) }
         if waterMl(on: Date()) >= goals.waterMl, waterMl(on: Date()) - ml < goals.waterMl {
@@ -113,7 +125,7 @@ final class NutritionStore: ObservableObject {
     }
 
     private func writeFood(_ e: FoodEntry) async {
-        let meta: [String: Any] = [HKMetadataKeyFoodType: e.name]
+        let meta: [String: Any] = [HKMetadataKeyFoodType: e.name, HKMetadataKeyExternalUUID: "\(e.id)"]
         func q(_ t: HKQuantityTypeIdentifier, _ u: HKUnit, _ v: Double) -> HKQuantitySample {
             HKQuantitySample(type: HKQuantityType(t), quantity: HKQuantity(unit: u, doubleValue: v), start: e.date, end: e.date, metadata: meta)
         }
@@ -177,4 +189,14 @@ final class NutritionStore: ObservableObject {
         ("Lachs", 208, 20, 0, 13), ("Rinderhack", 250, 26, 0, 17), ("Brokkoli", 34, 2.8, 7, 0.4), ("Tomate", 18, 0.9, 3.9, 0.2),
         ("Nüsse (gemischt)", 607, 20, 21, 54), ("Käse (Gouda)", 356, 25, 2, 27), ("Olivenöl", 884, 0, 0, 100), ("Proteinshake (Pulver)", 380, 75, 8, 5),
     ].map { Product(name: $0.0, kcal: $0.1, protein: $0.2, carbs: $0.3, fat: $0.4, barcode: nil) }
+}
+
+
+/// Schrittziel überall gleich (aus den Zielen; ohne Hauptthread-Zugriff lesbar)
+enum StepGoal {
+    static var value: Int {
+        let v = UserDefaults.standard.integer(forKey: "goal.steps")
+        if v > 0 { return v }
+        return Int((Storage.load("goals.json", as: NutritionStore.Goals.self) ?? NutritionStore.Goals()).steps)
+    }
 }

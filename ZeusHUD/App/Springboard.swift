@@ -92,6 +92,11 @@ final class HomeStore: ObservableObject {
         if page < pages.count { pages[page].append(item) } else { pages.append([item]) }
     }
 
+    /// Während des Bearbeitens bleiben leere Seiten stehen (für „Neue Seite“)
+    var editing = false
+
+    func resetToDefault() { pages = HomeStore.defaults }
+
     func cleanup() {
         for p in pages.indices {
             for i in pages[p].indices where pages[p][i].kind == .folder && pages[p][i].apps.count == 1 {
@@ -99,7 +104,7 @@ final class HomeStore: ObservableObject {
             }
             pages[p].removeAll { $0.kind == .folder && $0.apps.isEmpty }
         }
-        if pages.count > 1 { pages.removeAll { $0.isEmpty } }
+        if pages.count > 1 && !editing { pages.removeAll { $0.isEmpty } }
         if pages.isEmpty { pages = [[]] }
     }
 
@@ -175,6 +180,16 @@ struct HomeTab: View {
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).environmentObject(w).environment(\.palette, pal) }
         }
+        .onChange(of: editing) { on in
+            store.editing = on
+            if !on { dragging = nil; store.cleanup(); page = min(page, store.pages.count - 1) }
+        }
+        .onChange(of: dragging) { d in
+            // Abgebrochenes Ziehen: Symbol nicht blass stehen lassen
+            guard let d else { return }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
+        }
+        .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
         .onAppear {
             scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
         }
@@ -182,7 +197,7 @@ struct HomeTab: View {
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
 
-    private var connected: Bool { w.status == .connected || w.demo }
+    private var connected: Bool { w.status == .connected || w.demo || w.bpm != nil }
 
     @ViewBuilder private var topBar: some View {
         if editing {
@@ -192,6 +207,12 @@ struct HomeTab: View {
                         .background(GlassBackground(shape: Circle()))
                 }
                 Spacer()
+                Menu {
+                    Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.resetToDefault(); page = 0 } }
+                } label: {
+                    Image(systemName: "arrow.counterclockwise").font(.system(size: TextScale.f * 15, weight: .bold)).frame(width: 36, height: 36)
+                        .background(GlassBackground(shape: Circle()))
+                }.accessibilityLabel("Startseite zurücksetzen")
                 Button("Neue Seite") { store.pages.append([]); withAnimation { page = store.pages.count - 1 } }
                     .font(.system(size: TextScale.f * 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 36)
                     .background(GlassBackground(shape: Capsule()))
@@ -560,7 +581,7 @@ struct HeartWidget: View {
                 }
                 if large {
                     HStack(spacing: 18) {
-                        mini("sun.max.fill", scores.readiness.map { "\($0)" } ?? "--", "Tagesform")
+                        mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "🔒", "Tagesform")
                         mini("figure.walk", (w.steps ?? 0).formatted(), "Schritte")
                         mini("bed.double.fill", scores.sleepHours.map { String(format: "%.1f h", $0) } ?? "--", "Schlaf")
                     }
@@ -690,15 +711,15 @@ struct WidgetTile: View {
             big(w.bpm.map(String.init) ?? "--", "bpm")
             if size != .small { HRChart(values: w.liveHR.suffix(60).map(\.v)).frame(maxHeight: size == .large ? 200 : 60) }
         case .schritte:
-            big((w.steps ?? 0).formatted(), size == .small ? "" : "von 10.000")
-            bar(Double(w.steps ?? 0) / 10_000)
+            big((w.steps ?? 0).formatted(), size == .small ? "" : "von \(StepGoal.value.formatted())")
+            bar(Double(w.steps ?? 0) / Double(StepGoal.value))
             if size == .large { weekBars { d in Double(w.history.steps.filter { Calendar.current.isDate($0.t, inSameDayAs: d) }.reduce(0) { $0 + $1.steps }) } }
         case .tagesform:
-            big(scores.readiness.map(String.init) ?? "--", "/ 100")
-            if size != .small { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
+            big(Pro.shared.isPro ? (scores.readiness.map(String.init) ?? "--") : "🔒", Pro.shared.isPro ? "/ 100" : "Pro")
+            if size != .small && Pro.shared.isPro { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
         case .schlaf:
             big(scores.sleepHours.map { String(format: "%.1f", $0) } ?? "--", "Std.")
-            Text(scores.sleepScore.map { "Score \($0)" } ?? "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+            Text(Pro.shared.isPro ? (scores.sleepScore.map { "Score \($0)" } ?? "") : "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             if size == .large, let last = lastNight { Hypnogram(segments: last) }
         case .gegessen:
             big("\(Int(n.totals(on: Date()).kcal))", "/ \(Int(n.goals.kcal)) kcal")

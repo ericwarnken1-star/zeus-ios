@@ -319,7 +319,7 @@ struct ImportView: View {
         }
         .sheet(isPresented: $shareTrack) {
             if let t = lastTrack {
-                ShareRouteView(path: t.points, kind: t.kind == .cycle ? "cycle" : t.kind == .walk ? "walk" : "run").environment(\.palette, pal)
+                ProGate("Routen teilen") { ShareRouteView(path: t.points, kind: t.kind == .cycle ? "cycle" : t.kind == .walk ? "walk" : "run") }.environment(\.palette, pal)
             }
         }
     }

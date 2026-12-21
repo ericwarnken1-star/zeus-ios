@@ -4,7 +4,7 @@ import CoreLocation
 import AVFoundation
 
 /// GPS-Lauf / Radfahrt: Strecke, Tempo, km-Zeiten, Puls von der Uhr. Speichert Workout + Route in Apple Health.
-final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
+final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, AVSpeechSynthesizerDelegate {
     /// Eine laufende Aufzeichnung für die ganze App (Startseite zeigt dann die Karte)
     static let shared = RunSession()
     @Published var sport: Sport = Sports.recent.first { $0.gps } ?? Sports.by("run")
@@ -47,10 +47,13 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     override init() {
         super.init()
         lm.delegate = self
+        voice.delegate = self
         lm.activityType = .fitness
         lm.desiredAccuracy = kCLLocationAccuracyBest
         lm.distanceFilter = 5
     }
+
+    private var afterPause = false
 
     func begin() {
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
@@ -69,6 +72,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     func togglePause() {
         paused.toggle()
         lastTick = Date()
+        if !paused { afterPause = true }
         if paused { lm.stopUpdatingLocation() } else { lm.startUpdatingLocation() }
     }
 
@@ -100,8 +104,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locs: [CLLocation]) {
         guard running, !paused else { return }
-        for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 {
-            if let prev = route.last { meters += l.distance(from: prev) }
+        // Nur frische, genaue Punkte; nach einer Pause nicht die Luftlinie mitzählen
+        for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 && Date().timeIntervalSince(l.timestamp) < 10 {
+            if let prev = route.last, !afterPause { meters += l.distance(from: prev) }
+            afterPause = false
             route.append(l)
         }
         if shareLive, let l = route.last, Date().timeIntervalSince(lastLive) > 15, let s = start {
@@ -182,6 +188,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
 
     private func say(_ t: String) {
+        // Sprachansagen auch bei gesperrtem Bildschirm, Musik wird kurz leiser
+        let a = AVAudioSession.sharedInstance()
+        try? a.setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .mixWithOthers])
+        try? a.setActive(true)
         let u = AVSpeechUtterance(string: t)
         u.voice = AVSpeechSynthesisVoice(language: "de-DE")
         voice.speak(u)
@@ -287,7 +297,7 @@ struct RunView: View {
             if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
         }
         .sheet(isPresented: $sharing) {
-            ShareRouteView(path: run.route, kind: run.sport.id).environment(\.palette, pal)
+            ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }
     }
 
@@ -369,5 +379,13 @@ struct RunView: View {
         } else {
             Button("START") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
         }
+    }
+}
+
+
+extension RunSession {
+    /// Nach der Ansage Musik wieder laut
+    func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
+        if !s.isSpeaking { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
     }
 }

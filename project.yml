@@ -40,7 +40,7 @@ targets:
         UIUserInterfaceStyle: Dark
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UIRequiredDeviceCapabilities: [healthkit, bluetooth-le]
-        UIBackgroundModes: [bluetooth-central, location]
+        UIBackgroundModes: [bluetooth-central, location, audio]
         UIAppFonts:
           - Orbitron-Black.ttf
           - Orbitron-Bold.ttf
@@ -49,7 +49,7 @@ targets:
           - JetBrainsMono-Regular.ttf
           - JetBrainsMono-SemiBold.ttf
         NSBluetoothAlwaysUsageDescription: DigiFit verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
-        NSCameraUsageDescription: Für Barcodes von Lebensmitteln und Fotos von Fitnessgeräten.
+        NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien und Fotos von Fitnessgeräten.
         NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
         NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik an.

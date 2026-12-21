@@ -167,6 +167,7 @@ extension Cloud {
 /// Gemeinsamer Bereich: Feed, Challenges, Live
 struct SocialView: View {
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var tab = 0
 
@@ -202,6 +203,7 @@ struct SocialView: View {
 
 struct FeedView: View {
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var posts: [FeedPost] = []
     @State private var share = Social.shareToFeed
@@ -275,6 +277,7 @@ struct FeedView: View {
 struct CommentsView: View {
     let post: FeedPost
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var items: [FeedComment] = []
@@ -323,6 +326,7 @@ struct CommentsView: View {
 
 struct ChallengesView: View {
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var list: [Challenge] = []
     @State private var standings: [String: [ChallengeRank]] = [:]
@@ -361,12 +365,13 @@ struct ChallengesView: View {
                 Text("\(c.metricLabel) · bis \(c.end.formatted(.dateTime.weekday(.abbreviated).day().month()))").font(HUDFont.mono(11)).foregroundColor(pal.accent)
                 let rows = standings[c.id] ?? []
                 let top = rows.first?.total ?? 0
-                ForEach(rows) { r in
+                ForEach(rows.filter { !mod.isBlocked($0.user_id) }) { r in
                     HStack(spacing: 8) {
                         Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 28, alignment: .leading)
                         Text(r.user_id == cloud.session?.userID ? "Du" : r.name).font(HUDFont.body(15)).lineLimit(1)
                         Spacer()
                         Text(Social.value(r.total ?? 0, metric: c.metric)).font(HUDFont.display(14)).foregroundColor(Palette.text)
+                        ReportMenu(kind: "user", targetID: r.user_id, user: r.user_id)
                     }
                     GeometryReader { g in
                         Capsule().fill(pal.accent.opacity(0.7)).frame(width: max(4, g.size.width * CGFloat((r.total ?? 0) / max(top, 1))), height: 4)
@@ -382,6 +387,7 @@ struct ChallengesView: View {
 
 struct NewChallengeView: View {
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var title = "Wochen-Duell"
@@ -435,6 +441,7 @@ struct NewChallengeView: View {
 
 struct LiveFriendsView: View {
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var live: [LiveFriend] = []
     @State private var region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: 51.2, longitude: 10.4), span: MKCoordinateSpan(latitudeDelta: 8, longitudeDelta: 8))
@@ -457,10 +464,11 @@ struct LiveFriendsView: View {
                 }
                 .frame(height: 300).clipShape(RoundedRectangle(cornerRadius: 18))
                 if live.isEmpty { Text("Gerade ist niemand live unterwegs.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
-                ForEach(live) { f in
+                ForEach(live.filter { !mod.isBlocked($0.user_id) }) { f in
                     Panel {
                         HStack {
                             Text("\(Sports.by(f.sport ?? "run").icon) \(f.name ?? "Freund")").font(HUDFont.body(16, bold: true))
+                            ReportMenu(kind: "user", targetID: f.user_id, user: f.user_id)
                             Spacer()
                             VStack(alignment: .trailing, spacing: 2) {
                                 if let m = f.meters { Text(String(format: "%.2f km", m / 1000)).font(HUDFont.display(14)) }

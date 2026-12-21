@@ -16,7 +16,7 @@ enum WidgetBridge {
         lastPush = Date()
         let d = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
         let n = NutritionStore.shared
-        let s = Snapshot(bpm: w.bpm, steps: w.steps, readiness: d.readiness, sleepH: d.sleepHours,
+        let s = Snapshot(bpm: w.bpm, steps: w.steps, stepGoal: StepGoal.value, readiness: Pro.shared.isPro ? d.readiness : nil, sleepH: d.sleepHours,
                          kcal: n.totals(on: Date()).kcal, kcalGoal: n.goals.kcal, water: n.waterMl(on: Date()))
         if let data = try? JSONEncoder().encode(s) { ud.set(data, forKey: "widget.snapshot") }
         WidgetCenter.shared.reloadAllTimelines()

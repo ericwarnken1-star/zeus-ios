@@ -171,6 +171,7 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
 struct RoutesView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @StateObject private var loc = OneShotLocation()
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
@@ -254,6 +255,7 @@ struct RouteDetail: View {
     let route: SharedRoute
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var points: [CLLocation] = []
@@ -330,11 +332,12 @@ struct ShareRouteView: View {
     let path: [CLLocation]
     let kind: String
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var title = ""
     @State private var desc = ""
-    @State private var friendsOnly = false
+    @State private var friendsOnly = true
     @State private var hideEnds = true
 
     var body: some View {

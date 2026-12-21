@@ -19,6 +19,7 @@ struct ReadinessIntent: AppIntent {
     static var description = IntentDescription("Sagt dir deine Tagesform, Belastung und deinen Schlaf-Score.")
 
     @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        guard Pro.shared.isPro else { return .result(dialog: "Die Tagesform gehört zu DigiFit Pro. Öffne DigiFit, um Pro anzusehen.") }
         let h = Storage.load("history.json", as: HistoryData.self) ?? HistoryData()
         let l = Storage.load("live.json", as: LiveLog.self) ?? LiveLog()
         let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30

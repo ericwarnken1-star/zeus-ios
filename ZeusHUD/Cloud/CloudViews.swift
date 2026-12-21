@@ -4,6 +4,7 @@ import SwiftUI
 struct AccountView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var email = ""
@@ -59,6 +60,8 @@ struct AccountView: View {
                         .buttonStyle(HUDButtonStyle())
                 }
                 .disabled(email.isEmpty || password.count < 6 || cloud.busy)
+                Button("PASSWORT VERGESSEN?") { Task { await cloud.resetPassword(email: email) } }
+                    .buttonStyle(HUDButtonStyle()).disabled(!email.contains("@") || cloud.busy)
                 Text("Mit Konto kannst du den KI-Coach nutzen und mit Pro deine Daten sichern, Freunde hinzufügen und in Ranglisten antreten. Mit der Registrierung akzeptierst du die AGB und hast die Datenschutzerklärung gelesen.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 LegalLinks()
@@ -171,7 +174,7 @@ struct AccountView: View {
                         .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
                 }
                 if cloud.friends.isEmpty { Text("Noch keine Freunde.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                ForEach(cloud.friends) { f in
+                ForEach(cloud.friends.filter { !mod.isBlocked($0.id) }) { f in
                     HStack {
                         Text(f.name).font(HUDFont.body(16))
                         if f.pending { Text(f.incoming ? "möchte dein Freund sein" : "wartet").font(HUDFont.mono(9)).foregroundColor(Palette.amber) }
@@ -180,6 +183,7 @@ struct AccountView: View {
                             Button("ANNEHMEN") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
                         }
                         Button("✕") { Task { await cloud.remove(f) } }.foregroundColor(Palette.red)
+                        ReportMenu(kind: "user", targetID: f.id, user: f.id)
                     }
                 }
             }
@@ -198,12 +202,14 @@ struct CoachMessage: Codable, Identifiable, Hashable {
 struct CoachTab: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
+    @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
-    @State private var messages: [CoachMessage] = Storage.load("coach.json", as: [CoachMessage].self) ?? []
+    @ObservedObject private var store = CoachStore.shared
+    private var messages: [CoachMessage] { store.messages }
+    private var sending: Bool { store.sending }
+    private var error: String { store.error }
     @AppStorage("coach.draft") private var input = ""
     @AppStorage("coach.autosend") private var autosend = false
-    @State private var sending = false
-    @State private var error = ""
     @State private var showAccount = false
 
     private let quick = [
@@ -221,7 +227,7 @@ struct CoachTab: View {
                 HStack {
                     TabHeader(title: "COACH", subtitle: "DEIN KI-TRAINER · CLAUDE")
                     if !messages.isEmpty {
-                        Button("NEU") { messages = []; save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+                        Button("NEU") { store.messages = []; store.save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
                     }
                 }
                 ScrollViewReader { proxy in
@@ -260,6 +266,9 @@ struct CoachTab: View {
             ForEach(quick, id: \.self) { q in
                 Button(q) { send(q) }.buttonStyle(HUDButtonStyle()).disabled(!cloud.loggedIn || sending)
             }
+            if cloud.loggedIn {
+                AIPlanButton { Router.shared.flash("Dein KI-Wochenplan steht im Training-Reiter") }
+            }
             Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic, USA) geschickt. Anthropic nutzt sie nicht zum Training; sie können dort bis zu 30 Tage gespeichert werden.")
                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
         }
@@ -280,25 +289,10 @@ struct CoachTab: View {
         }
     }
 
-    private func save() { Storage.save(Array(messages.suffix(60)), "coach.json") }
-
     private func send(_ q: String) {
-        let text = q.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !text.isEmpty, !sending else { return }
-        input = ""; error = ""
-        messages.append(CoachMessage(role: "user", text: text)); save()
-        sending = true
-        let history = messages.suffix(12).map { (role: $0.role, text: $0.text) }
-        let context = CoachContext.build(w)
-        Task { @MainActor in
-            defer { sending = false }
-            do {
-                let reply = try await cloud.coach(messages: history, context: context)
-                messages.append(CoachMessage(role: "assistant", text: reply)); save()
-            } catch {
-                self.error = error.localizedDescription
-            }
-        }
+        guard !q.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, !store.sending else { return }
+        input = ""
+        store.send(q, context: CoachContext.build(w))
     }
 }
 
@@ -347,5 +341,35 @@ enum CoachContext {
         }
         if let f = Fasting.shared.start { out.append("Fastet gerade seit \(Int(Date().timeIntervalSince(f) / 3600)) h (Plan \(Fasting.shared.hours) h)") }
         return out.joined(separator: "\n")
+    }
+}
+
+
+/// Coach-Verlauf außerhalb der Ansicht: eine Antwort geht nicht verloren, wenn man die Seite wechselt
+@MainActor
+final class CoachStore: ObservableObject {
+    static let shared = CoachStore()
+    @Published var messages: [CoachMessage] = Storage.load("coach.json", as: [CoachMessage].self) ?? []
+    @Published var sending = false
+    @Published var error = ""
+
+    func save() { Storage.save(Array(messages.suffix(60)), "coach.json") }
+
+    func send(_ q: String, context: String) {
+        let text = q.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, !sending else { return }
+        error = ""
+        messages.append(CoachMessage(role: "user", text: text)); save()
+        sending = true
+        let history = messages.suffix(12).map { (role: $0.role, text: $0.text) }
+        Task {
+            defer { sending = false }
+            do {
+                let reply = try await Cloud.shared.coach(messages: history, context: context)
+                messages.append(CoachMessage(role: "assistant", text: reply)); save()
+            } catch {
+                self.error = error.localizedDescription
+            }
+        }
     }
 }

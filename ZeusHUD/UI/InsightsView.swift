@@ -50,7 +50,7 @@ struct InsightsView: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Label2(text: i.area)
                     Text(i.title).font(HUDFont.body(18, bold: true)).foregroundColor(color(i.level))
-                    Text(i.text).font(HUDFont.body(15)).foregroundColor(.white.opacity(0.85))
+                    Text(i.text).font(HUDFont.body(15)).foregroundColor(Palette.text.opacity(0.85))
                 }
             }
         }

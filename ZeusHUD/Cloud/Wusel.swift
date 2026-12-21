@@ -112,8 +112,12 @@ struct WuselLinkView: View {
     }
 
     private func revoke() async {
-        _ = try? await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
-        code = ""; msg = "Getrennt. Wusel bekommt keine Werte mehr."
+        do {
+            _ = try await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
+            code = ""; msg = "Getrennt. Wusel bekommt keine Werte mehr."
+        } catch {
+            msg = "Trennen hat nicht geklappt, Wusel kann noch lesen: \(error.localizedDescription)"
+        }
         await load()
     }
 }

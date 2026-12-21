@@ -135,7 +135,6 @@ struct ProView: View {
     var feature: String?
     @ObservedObject private var pro = Pro.shared
     @ObservedObject private var cloud = Cloud.shared
-    @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @Environment(\.openURL) private var openURL
     @State private var showAccount = false
@@ -183,7 +182,7 @@ struct ProView: View {
                 .frame(maxWidth: 560).frame(maxWidth: .infinity)
             }
         }
-        .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showAccount) { if let w = WatchManager.current { AccountView().environmentObject(w).environment(\.palette, pal) } }
         .task { await pro.refresh() }
     }
 

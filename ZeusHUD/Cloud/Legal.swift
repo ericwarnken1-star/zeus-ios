@@ -65,23 +65,30 @@ final class Consent: ObservableObject {
     static let shared = Consent()
     enum Kind: String, Identifiable { case health, ai; var id: String { rawValue } }
 
+    /// Einwilligungen gelten je Konto (Nutzer-ID), damit ein anderes Konto nicht mit fremder Zustimmung sendet
+    private let d = UserDefaults.standard
+    private var uid: String { Cloud.shared.session?.userID ?? "ohne-konto" }
+
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
-    @Published var health: Bool { didSet { d.set(health, forKey: "consent.health"); d.set(true, forKey: "consent.health.asked") } }
+    var health: Bool {
+        get { d.bool(forKey: "consent.health.\(uid)") }
+        set { objectWillChange.send(); d.set(newValue, forKey: "consent.health.\(uid)"); d.set(true, forKey: "consent.health.asked.\(uid)") }
+    }
     /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
-    @Published var ai: Bool { didSet { d.set(ai, forKey: "consent.ai"); d.set(true, forKey: "consent.ai.asked") } }
+    var ai: Bool {
+        get { d.bool(forKey: "consent.ai.\(uid)") }
+        set { objectWillChange.send(); d.set(newValue, forKey: "consent.ai.\(uid)") }
+    }
+
     /// Fragt über allem nach (auch wenn schon ein Fenster offen ist)
     var ask: Kind? {
         get { nil }
         set { if let k = newValue, !Screenshots.active { TopPresenter.present(ConsentSheet(kind: k), blocking: true) } }
     }
 
-    private let d = UserDefaults.standard
-    private init() {
-        health = d.bool(forKey: "consent.health")
-        ai = d.bool(forKey: "consent.ai")
-    }
+    private init() {}
 
-    var healthAsked: Bool { d.bool(forKey: "consent.health.asked") }
+    var healthAsked: Bool { d.bool(forKey: "consent.health.asked.\(uid)") }
 
     /// Angemeldet, aber noch nie gefragt (auch bestehende Konten): einmal fragen
     func askHealthIfNeeded() {
@@ -151,7 +158,7 @@ struct ConsentSheet: View {
         "Für Sicherung, Freunde, Ranglisten und Wusel werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklusdaten werden nie hochgeladen."
     }
     private var aiText: String {
-        "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (Durchschnitte, keine Einzelmessungen) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+        "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
     }
 }
 
@@ -291,8 +298,11 @@ final class Moderation: ObservableObject {
     }
 
     func unblock(_ uid: String) async {
-        blocked.remove(uid); save()
-        _ = try? await Cloud.shared.raw("/rest/v1/rpc/unblock_user", method: "POST", body: ["u": uid])
+        do {
+            _ = try await Cloud.shared.raw("/rest/v1/rpc/unblock_user", method: "POST", body: ["u": uid])
+            blocked.remove(uid); save()
+            Router.shared.flash("Blockierung aufgehoben")
+        } catch { Router.shared.flash("Aufheben ging nicht: \(error.localizedDescription)") }
     }
 
     /// kind: post, comment, route oder user
