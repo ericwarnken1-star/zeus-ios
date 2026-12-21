@@ -181,9 +181,9 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
   <section class="view" id="v-nutzer">
     <div class="head"><h1>Nutzer</h1>
       <div class="tools"><input id="q" type="search" placeholder="Suchen: E-Mail oder Name" aria-label="Nutzer suchen">
-        <button id="bNew">Konto anlegen</button><button class="ghost" data-reload>Aktualisieren</button></div></div>
+        <button class="danger" id="bBulk" hidden>Ausgewählte löschen</button><button id="bNew">Konto anlegen</button><button class="ghost" data-reload>Aktualisieren</button></div></div>
     <div class="glass card scroll" style="margin-top:0"><table class="stack"><thead><tr>
-      <th>Konto</th><th>Status</th><th>Angelegt</th><th>Zuletzt da</th><th>Daten</th><th>Coach 30 T.</th><th>Aktionen</th>
+      <th><input type="checkbox" id="selAll" aria-label="Alle angezeigten auswählen" style="width:22px;min-height:22px"></th><th>Konto</th><th>Status</th><th>Angelegt</th><th>Zuletzt da</th><th>Daten</th><th>Coach 30 T.</th><th>Aktionen</th>
     </tr></thead><tbody id="tUsers"></tbody></table></div>
   </section>
 
@@ -428,6 +428,7 @@ function renderUsers() {
   $('tUsers').innerHTML = list.length ? list.map(u => {
     const banned = u.banned_until && new Date(u.banned_until) > new Date(), self = u.id === me.id;
     return `<tr>
+      <td>${self ? '' : `<input type="checkbox" class="sel" data-id="${u.id}" aria-label="${esc(u.email)} auswählen" style="width:22px;min-height:22px" ${picked.has(u.id) ? 'checked' : ''}>`}</td>
       <td><b>${esc(u.display_name || u.username || u.email)}</b><br><span class="dim mono">${esc(u.email)}${u.username ? ' · @' + esc(u.username) : ''}</span></td>
       <td>${status(u)}</td><td>${fmtD(u.created_at)}</td><td>${esc(ago(u.last_sign_in_at))}</td>
       <td>${u.workouts} Workouts, ${u.routes} Routen<br><span class="dim">Daten ${esc(ago(u.last_data))}</span></td>
@@ -438,9 +439,35 @@ function renderUsers() {
         ${self ? '' : banned ? `<button class="sm" data-a="unban" data-id="${u.id}">Entsperren</button>` : `<button class="sm danger" data-a="ban" data-id="${u.id}">Sperren</button>`}
         ${self ? '' : `<button class="sm danger" data-a="delete" data-id="${u.id}">Löschen</button>`}
       </div></td></tr>`; }).join('')
-    : `<tr><td colspan="7" class="empty">${users.length ? 'Kein Treffer.' : 'Noch keine Konten.'}</td></tr>`;
+    : `<tr><td colspan="8" class="empty">${users.length ? 'Kein Treffer.' : 'Noch keine Konten.'}</td></tr>`;
+  syncPick();
 }
 $('q').addEventListener('input', renderUsers);
+// Mehrfachauswahl zum Löschen (z. B. Testnutzer)
+const picked = new Set();
+function syncPick() {
+  for (const id of [...picked]) if (!users.some(u => u.id === id)) picked.delete(id);
+  $('bBulk').hidden = !picked.size; $('bBulk').textContent = `Ausgewählte löschen (${picked.size})`;
+  const boxes = [...document.querySelectorAll('#tUsers .sel')];
+  $('selAll').checked = boxes.length > 0 && boxes.every(b => b.checked);
+}
+$('tUsers').addEventListener('change', e => { const b = e.target.closest('.sel'); if (!b) return; b.checked ? picked.add(b.dataset.id) : picked.delete(b.dataset.id); syncPick(); });
+$('selAll').addEventListener('change', e => { document.querySelectorAll('#tUsers .sel').forEach(b => { b.checked = e.target.checked; e.target.checked ? picked.add(b.dataset.id) : picked.delete(b.dataset.id); }); syncPick(); });
+$('bBulk').addEventListener('click', async () => {
+  const list = users.filter(u => picked.has(u.id) && u.id !== me.id);
+  if (!list.length) return;
+  const ok = await dialog(`${list.length} Konten endgültig löschen?`, `<p>Diese Konten und alle ihre Daten werden gelöscht. Das lässt sich nicht rückgängig machen.</p><ul class="dim">${list.slice(0, 15).map(u => `<li>${esc(u.email)}</li>`).join('')}${list.length > 15 ? `<li>… und ${list.length - 15} weitere</li>` : ''}</ul><label for="dDel">Zum Bestätigen „LÖSCHEN“ eintippen</label><input id="dDel" autocomplete="off">`,
+    [{t:'Endgültig löschen', cls:'danger', read: () => $('dDel').value.trim().toUpperCase() === 'LÖSCHEN'}]);
+  if (!ok) return;
+  $('bBulk').disabled = true; let done = 0; const fails = [];
+  for (const u of list) {
+    try { await adminCall({ action: 'delete', id: u.id }); done++; picked.delete(u.id); toast(`Gelöscht: ${done} von ${list.length}`); }
+    catch (err) { fails.push(`${u.email}: ${err.message}`); }
+  }
+  $('bBulk').disabled = false;
+  fails.length ? toast(`${done} gelöscht, ${fails.length} Fehler: ${fails[0]}`, true) : toast(`${done} Konten gelöscht`);
+  loadAll();
+});
 
 async function adminCall(body) {
   const { data, error } = await sb.functions.invoke('admin', { body });
