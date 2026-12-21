@@ -13,7 +13,9 @@ und schreibt die Werte in **Apple Health**.
 | Wecker | bis zu 8 Wecker lesen, ändern, an die Uhr senden | – |
 | Erinnerungen | Bewegung, Trinken, automatische Pulsmessung | – |
 | Uhr | Uhr finden, Zeit stellen, Anheben-Aktivierung, Nicht stören, „Handy finden“ von der Uhr aus | – |
-| Mitteilungen | hoher Puls, Akku schwach, Schlafbericht, Schrittziel, Uhr getrennt, Health aktualisiert (erscheinen über iOS auch auf der Uhr) | – |
+| Mitteilungen | hoher Puls, auffälliger Ruhepuls, Akku schwach, Schlafbericht, Schrittziel, Uhr getrennt, Health aktualisiert (erscheinen über iOS auch auf der Uhr) | – |
+| Training | Joggen, Gehen, Rad, Gym, HIIT mit Pulszonen, Dauer, Kalorien | Workout mit Pulsverlauf, Kalorien, Distanz |
+| Statistik | Woche/Monat: Schritte, Schlafphasen, Puls (Min/Ø/Max), Ruhepuls | – |
 | Sonst | 8 Herz-Stile, CSV-Export, System-Log zum Teilen, Demo-Modus | – |
 
 \* Blutdruck und Stress nur, wenn die Uhr sie im Live-Strom mitschickt.

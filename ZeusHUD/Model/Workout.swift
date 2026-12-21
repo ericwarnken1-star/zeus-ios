@@ -1,0 +1,107 @@
+import Foundation
+import HealthKit
+
+/// Trainings-Modus: misst Dauer, Puls und Zonen mit dem Live-Puls der Uhr und speichert
+/// das Training als Workout in Apple Health.
+final class WorkoutSession: ObservableObject {
+    enum Kind: String, CaseIterable, Identifiable {
+        case run, walk, cycle, strength, hiit, other
+        var id: String { rawValue }
+        var label: String {
+            switch self { case .run: return "JOGGEN"; case .walk: return "GEHEN"; case .cycle: return "RAD"
+            case .strength: return "GYM"; case .hiit: return "HIIT"; case .other: return "SONSTIGES" }
+        }
+        var hk: HKWorkoutActivityType {
+            switch self { case .run: return .running; case .walk: return .walking; case .cycle: return .cycling
+            case .strength: return .traditionalStrengthTraining; case .hiit: return .highIntensityIntervalTraining; case .other: return .other }
+        }
+    }
+
+    @Published var kind: Kind = .run
+    @Published private(set) var running = false
+    @Published private(set) var paused = false
+    @Published private(set) var start: Date?
+    @Published private(set) var elapsed: TimeInterval = 0
+    @Published private(set) var samples: [Sample] = []
+    @Published private(set) var zoneSeconds: [Int: TimeInterval] = [:]
+    @Published var result = ""
+
+    /// Alter für die Pulszonen (max. Puls = 220 − Alter)
+    @Published var age: Int = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30 {
+        didSet { UserDefaults.standard.set(age, forKey: "zeus.age") }
+    }
+    /// Gewicht für die Kalorien-Schätzung
+    @Published var weight: Int = UserDefaults.standard.object(forKey: "zeus.weight") as? Int ?? 75 {
+        didSet { UserDefaults.standard.set(weight, forKey: "zeus.weight") }
+    }
+
+    private var timer: Timer?
+    private var lastTick = Date()
+    private var pausedTotal: TimeInterval = 0
+    private var startSteps: Int?
+    private var startMeters: Double?
+    private(set) var kcal: Double = 0
+
+    var maxHR: Int { 220 - age }
+    func zone(_ bpm: Int) -> Int {
+        let p = Double(bpm) / Double(maxHR)
+        switch p { case ..<0.6: return 1; case ..<0.7: return 2; case ..<0.8: return 3; case ..<0.9: return 4; default: return 5 }
+    }
+    static let zoneNames = [1: "LOCKER", 2: "FETTVERBRENNUNG", 3: "AUSDAUER", 4: "SCHWELLE", 5: "MAXIMUM"]
+
+    var avgHR: Int? { samples.isEmpty ? nil : Int(samples.map(\.v).reduce(0, +) / Double(samples.count)) }
+    var maxSeen: Int? { samples.map(\.v).max().map(Int.init) }
+
+    func begin(steps: Int?, meters: Double?) {
+        start = Date(); lastTick = Date(); elapsed = 0; pausedTotal = 0
+        samples = []; zoneSeconds = [:]; kcal = 0; result = ""
+        startSteps = steps; startMeters = meters
+        running = true; paused = false
+        timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tickClock() }
+    }
+
+    func togglePause() { paused.toggle() }
+
+    private func tickClock() {
+        let now = Date(), dt = now.timeIntervalSince(lastTick)
+        lastTick = now
+        if paused { pausedTotal += dt; return }
+        elapsed += dt
+    }
+
+    /// Vom WatchManager bei jedem Live-Puls aufgerufen
+    func add(bpm: Int) {
+        guard running, !paused, bpm > 0 else { return }
+        let now = Date()
+        let dt = samples.last.map { min(10, now.timeIntervalSince($0.t)) } ?? 0
+        samples.append(Sample(t: now, v: Double(bpm)))
+        zoneSeconds[zone(bpm), default: 0] += dt
+        // Keytel-Formel (vereinfacht, Mittelwert Mann/Frau), kcal pro Minute
+        let perMin = max(0, (-55.0969 + 0.6309 * Double(bpm) + 0.1988 * Double(weight) + 0.2017 * Double(age)) / 4.184)
+        kcal += perMin * dt / 60
+    }
+
+    func finish(steps: Int?, meters: Double?, notify: Bool) {
+        timer?.invalidate(); timer = nil
+        running = false
+        guard let s = start else { return }
+        let end = Date()
+        let dist: Double? = {
+            guard let a = startMeters, let b = meters, b > a else { return nil }
+            return b - a
+        }()
+        let hrSamples = samples
+        let energy = kcal, kind = self.kind
+        result = "Speichere Training…"
+        Task { @MainActor in
+            do {
+                try await HealthExporter.shared.saveWorkout(kind: kind.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples)
+                let mins = Int(self.elapsed / 60)
+                self.result = "Gespeichert in Apple Health: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
+                if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }
+            } catch {
+                self.result = "Apple Health: \(error.localizedDescription)"
+            }
+        }
+    }
+}

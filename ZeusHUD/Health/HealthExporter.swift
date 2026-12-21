@@ -21,7 +21,8 @@ final class HealthExporter {
          q.quantityType(forIdentifier: .bloodPressureSystolic)!,
          q.quantityType(forIdentifier: .bloodPressureDiastolic)!,
          q.quantityType(forIdentifier: .respiratoryRate)!,
-         HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!]
+         HKCategoryType.categoryType(forIdentifier: .sleepAnalysis)!,
+         HKObjectType.workoutType()]
     }
 
     func requestAuthorization() async throws {
@@ -48,6 +49,23 @@ final class HealthExporter {
                           _ start: Date, _ end: Date? = nil, kind: String) -> HKQuantitySample {
         HKQuantitySample(type: q.quantityType(forIdentifier: id)!, quantity: HKQuantity(unit: unit, doubleValue: value),
                          start: start, end: end ?? start, device: device, metadata: meta(kind, start))
+    }
+
+    /// Speichert ein Training aus dem Trainings-Modus als Workout.
+    func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample]) async throws {
+        try await requestAuthorization()
+        let conf = HKWorkoutConfiguration()
+        conf.activityType = kind
+        conf.locationType = .unknown
+        let builder = HKWorkoutBuilder(healthStore: store, configuration: conf, device: device)
+        try await builder.beginCollection(at: start)
+        let bpm = HKUnit.count().unitDivided(by: .minute())
+        var samples: [HKSample] = hr.map { quantity(.heartRate, bpm, $0.v, $0.t, kind: "whr") }
+        if kcal > 0 { samples.append(quantity(.activeEnergyBurned, .kilocalorie(), kcal, start, end, kind: "wkcal")) }
+        if let meters, meters > 0 { samples.append(quantity(.distanceWalkingRunning, .meter(), meters, start, end, kind: "wdist")) }
+        if !samples.isEmpty { try await builder.addSamples(samples) }
+        try await builder.endCollection(at: end)
+        _ = try await builder.finishWorkout()
     }
 
     /// Exportiert alles, was seit dem letzten Export (minus 1 Tag Überlappung) dazugekommen ist.

@@ -55,9 +55,10 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var drinkOn = false, drinkInterval = 60
     @Published var hrMonOn = false, hrMonInterval = 30
     @Published var demo = false
+    let workout = WorkoutSession()
 
     @Published private(set) var history: HistoryData = Storage.load("history.json", as: HistoryData.self) ?? HistoryData()
-    private(set) var live: LiveLog = Storage.load("live.json", as: LiveLog.self) ?? LiveLog()
+    @Published private(set) var live: LiveLog = Storage.load("live.json", as: LiveLog.self) ?? LiveLog()
 
     var autoHealth: Bool {
         get { UserDefaults.standard.object(forKey: "zeus.autoHealth") as? Bool ?? true }
@@ -244,6 +245,7 @@ final class WatchManager: NSObject, ObservableObject {
             while o >= 0 {
                 if d[o + 4] > 0 {
                     restingHR = Int(d[o + 4])
+                    checkRestingHR(Int(d[o + 4]))
                     live.restingHR.merge([Sample(t: FC.secondTs(d, o), v: Double(d[o + 4]))])
                     saveLive(); break
                 }
@@ -339,6 +341,7 @@ final class WatchManager: NSObject, ObservableObject {
         if !demo, n.highHR, v >= n.highHRLimit {
             n.post("Hoher Puls: \(v) BPM", "Dein Puls liegt über \(n.highHRLimit). Kurz durchatmen?", id: "hr", minGap: 15 * 60)
         }
+        workout.add(bpm: v)
         hrTrace.append(Double(v))
         if hrTrace.count > 120 { hrTrace.removeFirst(hrTrace.count - 120) }
     }
@@ -362,6 +365,19 @@ final class WatchManager: NSObject, ObservableObject {
         status = .confirmOnWatch
         message = "Bitte die Kopplung auf der Uhr bestätigen"
         send(.auth, FC.Key.bind, token())
+    }
+
+    /// Warnt, wenn der Ruhepuls deutlich vom eigenen 14-Tage-Schnitt abweicht oder außerhalb 40–100 liegt.
+    private func checkRestingHR(_ v: Int) {
+        guard Notifier.shared.restingWarn else { return }
+        let from = Date().addingTimeInterval(-14 * 86_400)
+        let past = live.restingHR.filter { $0.t > from }.map(\.v)
+        let avg = past.count >= 5 ? past.reduce(0, +) / Double(past.count) : nil
+        if v > 100 || v < 40 {
+            Notifier.shared.postOncePerDay("Ruhepuls auffällig: \(v) BPM", "Normal sind etwa 50–90. Wenn das öfter vorkommt, lass es ärztlich abklären.", id: "rhr")
+        } else if let avg, Double(v) > avg + 10 {
+            Notifier.shared.postOncePerDay("Ruhepuls erhöht: \(v) BPM", "Dein Schnitt der letzten 14 Tage liegt bei \(Int(avg)). Das kann an Stress, wenig Schlaf oder einem Infekt liegen.", id: "rhr")
+        }
     }
 
     private func onReady() {
