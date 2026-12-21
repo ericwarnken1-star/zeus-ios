@@ -17,25 +17,25 @@ struct ZeusApp: App {
     }
 }
 
-/// Fünf Reiter: Uhr-HUD, Training, Ernährung, Fortschritt, Coach
+/// Fünf Reiter: Heute, Training, Ernährung, Coach, Mehr (Uhr, Fortschritt, Konto, Routen, Import)
 struct RootTabs: View {
     @Binding var style: HeartStyle
     @AppStorage("zeus.tab") private var tab = 0
 
     var body: some View {
         TabView(selection: $tab) {
-            ContentView(style: $style)
-                .tabItem { Label("Uhr", systemImage: "heart.circle") }.tag(0)
+            HomeTab()
+                .tabItem { Label("Heute", systemImage: "sun.max") }.tag(0)
             TrainingTab()
                 .tabItem { Label("Training", systemImage: "figure.run") }.tag(1)
             NutritionTab()
                 .tabItem { Label("Ernährung", systemImage: "fork.knife") }.tag(2)
-            ProgressTab()
-                .tabItem { Label("Fortschritt", systemImage: "chart.line.uptrend.xyaxis") }.tag(3)
             CoachTab()
-                .tabItem { Label("Coach", systemImage: "sparkles") }.tag(4)
+                .tabItem { Label("Coach", systemImage: "sparkles") }.tag(3)
+            MoreTab(style: $style)
+                .tabItem { Label("Mehr", systemImage: "square.grid.2x2") }.tag(4)
         }
         .toolbarBackground(.visible, for: .tabBar)
-        .toolbarBackground(Palette.bg.opacity(0.92), for: .tabBar)
+        .toolbarBackground(.ultraThinMaterial, for: .tabBar)
     }
 }

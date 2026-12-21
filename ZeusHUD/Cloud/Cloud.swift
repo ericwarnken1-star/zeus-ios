@@ -261,6 +261,15 @@ final class Cloud: ObservableObject {
 
     // MARK: KI-Coach
 
+    func identifyEquipment(jpeg: Data) async throws -> (id: String, name: String, tip: String) {
+        let body = json(["mode": "equipment", "image": jpeg.base64EncodedString(),
+                         "ids": Catalog.equipment.map(\.id), "names": Catalog.equipment.map(\.name)])
+        let d = try await request("/functions/v1/coach", method: "POST", body: body)
+        let o = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any]
+        guard let id = o?["id"] as? String else { throw CloudError(message: (o?["error"] as? String) ?? "Keine Antwort") }
+        return (id, o?["name"] as? String ?? "", o?["tip"] as? String ?? "")
+    }
+
     func coach(messages: [(role: String, text: String)], context: String) async throws -> String {
         guard loggedIn else { throw CloudError(message: "Für den Coach bitte zuerst unter Fortschritt › Konto anmelden.") }
         let body = json(["messages": messages.map { ["role": $0.role, "content": $0.text] }, "context": context])

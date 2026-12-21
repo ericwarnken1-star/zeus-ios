@@ -17,7 +17,9 @@ final class WorkoutSession: ObservableObject {
         }
     }
 
-    @Published var kind: Kind = .run
+    @Published var kind: Kind = .run { didSet { sport = Sports.from(kind: kind) } }
+    /// Gewählte Sportart (alle Apple-Health-Sportarten)
+    @Published var sport: Sport = Sports.by("run")
     @Published private(set) var running = false
     @Published private(set) var paused = false
     @Published private(set) var start: Date?
@@ -93,14 +95,14 @@ final class WorkoutSession: ObservableObject {
             return b - a
         }()
         let hrSamples = samples
-        if kcal < 1 { kcal = fallbackKcal }
-        let energy = kcal, kind = self.kind
+        if kcal < 1 { kcal = fallbackKcal > 0 ? fallbackKcal : sport.met * Double(weight) * elapsed / 3600 }
+        let energy = kcal, sp = self.sport
         result = "Speichere Training…"
         Task { @MainActor in
             do {
-                try await HealthExporter.shared.saveWorkout(kind: kind.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples)
+                try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType)
                 Badges.shared.record(.workout)
-                Cloud.shared.uploadWorkout(kind: kind.rawValue, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
+                Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
                 let mins = Int(self.elapsed / 60)
                 self.result = "Gespeichert in Apple Health: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
                 if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }

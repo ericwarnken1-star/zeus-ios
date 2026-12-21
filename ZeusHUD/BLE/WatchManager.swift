@@ -505,6 +505,19 @@ final class WatchManager: NSObject, ObservableObject {
         nextSync()
     }
 
+    /// Übernimmt importierte Vergangenheit (Apple Health, Dateien) in den Verlauf
+    func importHistory(_ h: HistoryData, live l: LiveLog) {
+        var x = history
+        x.hr.merge(h.hr, limit: 250_000); x.spo2.merge(h.spo2, limit: 100_000); x.stress.merge(h.stress)
+        x.steps.merge(h.steps, limit: 150_000); x.sleep.merge(h.sleep, limit: 100_000)
+        history = x
+        Storage.save(history, "history.json")
+        var y = live
+        y.restingHR.merge(l.restingHR, limit: 10_000)
+        live = y
+        saveLive()
+    }
+
     private func finishHistory() {
         Storage.save(history, "history.json")
         syncInfo = "Fertig: \(history.hr.count) Pulswerte, \(history.steps.count) Schritt-Blöcke, \(history.sleep.count) Schlafabschnitte, \(history.spo2.count) SpO₂, \(history.stress.count) Stress."

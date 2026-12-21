@@ -5,7 +5,7 @@ import AVFoundation
 
 /// GPS-Lauf / Radfahrt: Strecke, Tempo, km-Zeiten, Puls von der Uhr. Speichert Workout + Route in Apple Health.
 final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
-    @Published var kind: WorkoutSession.Kind = .run
+    @Published var sport: Sport = Sports.recent.first { $0.gps } ?? Sports.by("run")
     @Published private(set) var running = false
     @Published private(set) var paused = false
     @Published private(set) var route: [CLLocation] = []
@@ -51,7 +51,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         lm.pausesLocationUpdatesAutomatically = false
         lm.startUpdatingLocation()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tick() }
-        say(kind == .cycle ? "Fahrt gestartet" : "Lauf gestartet")
+        say("\(sport.name) gestartet")
     }
 
     func togglePause() {
@@ -103,7 +103,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     /// Tempo in Sekunden pro km
     var pace: Double? { meters > 50 ? elapsed / (meters / 1000) : nil }
     var kcal: Double {
-        let met: Double = kind == .cycle ? 7.5 : kind == .walk ? 3.5 : 9.8
+        let met = sport.met
         return met * weightKg * elapsed / 3600
     }
 
@@ -112,12 +112,12 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         lm.stopUpdatingLocation()
         running = false
         guard let s = start, elapsed > 30 else { result = "Zu kurz, nicht gespeichert."; return }
-        let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = kind
+        let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport
         result = "Speichere…"
         say("Training beendet")
         Task { @MainActor in
             do {
-                try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts)
+                try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts, distanceType: k.distanceType)
                 Badges.shared.record(.workout)
                 if let done = self.onSaved { done() }
                 if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
@@ -127,7 +127,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
                     self.result += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
                 }
                 let hrs = samples.map(\.v)
-                Cloud.shared.uploadWorkout(kind: k.rawValue, start: s, end: end, kcal: energy,
+                Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
                                            avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: dist)
                 Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
                 self.result = String(format: "Gespeichert in Apple Health: %.2f km, %d min, %d kcal, mit Karte", dist / 1000, Int(self.elapsed / 60), Int(energy))
@@ -236,11 +236,11 @@ struct RunView: View {
             let wm = w
             run.bpmSource = { [weak wm] in wm?.bpm }
             run.weightKg = NutritionStore.shared.latestKg ?? 75
-            if let p = plan { run.intervals = p.intervals; run.kind = .run; run.onSaved = { Plans.shared.complete(p) } }
-            if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.kind = f.kind == "cycle" ? .cycle : f.kind == "walk" ? .walk : .run }
+            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by("run"); run.onSaved = { Plans.shared.complete(p) } }
+            if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
         }
         .sheet(isPresented: $sharing) {
-            ShareRouteView(path: run.route, kind: run.kind == .cycle ? "cycle" : run.kind == .walk ? "walk" : "run").environment(\.palette, pal)
+            ShareRouteView(path: run.route, kind: run.sport.id).environment(\.palette, pal)
         }
     }
 
@@ -249,7 +249,7 @@ struct RunView: View {
         return LazyVGrid(columns: cols, spacing: 10) {
             tile("DISTANZ", String(format: "%.2f", run.meters / 1000), "KM")
             tile("ZEIT", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
-            tile(run.kind == .cycle ? "KM/H" : "TEMPO", run.kind == .cycle ? String(format: "%.1f", run.elapsed > 0 ? run.meters / run.elapsed * 3.6 : 0) : paceText(run.pace), run.kind == .cycle ? "" : "/KM")
+            speedTile
             tile("PULS", w.bpm.map(String.init) ?? "--", "BPM")
             tile("KCAL", "\(Int(run.kcal))", "")
             tile("LETZTER KM", paceText(run.splits.last), "")
@@ -268,11 +268,21 @@ struct RunView: View {
         }
     }
 
+    @State private var picking = false
     private var kindPicker: some View {
-        HStack(spacing: 8) {
-            ForEach([WorkoutSession.Kind.run, .walk, .cycle]) { k in
-                Button(k.label) { run.kind = k }.buttonStyle(HUDButtonStyle(active: run.kind == k))
-            }
+        Button("\(run.sport.icon) \(run.sport.name.uppercased()) · ÄNDERN") { picking = true }
+            .buttonStyle(HUDButtonStyle(active: true))
+            .sheet(isPresented: $picking) { SportPicker(selected: $run.sport, gpsOnly: true).environment(\.palette, pal) }
+    }
+
+    private var speedTile: some View {
+        let mps = run.elapsed > 0 ? run.meters / run.elapsed : 0
+        switch run.sport.speed {
+        case .kmh: return tile("KM/H", String(format: "%.1f", mps * 3.6), "")
+        case .knots: return tile("KNOTEN", String(format: "%.1f", mps * 1.943844), "KN")
+        case .pace100m: return tile("TEMPO", paceText(run.pace.map { $0 / 10 }), "/100M")
+        case .pace: return tile("TEMPO", paceText(run.pace), "/KM")
+        case .none: return tile("KM/H", String(format: "%.1f", mps * 3.6), "")
         }
     }
 

@@ -14,6 +14,22 @@ enum GymVision {
 
     /// Liefert die wahrscheinlichsten Geräte aus dem Katalog.
     static func identify(_ image: UIImage) async -> (matches: [Match], source: String) {
+        let r = await identifyWithTip(image)
+        return (r.matches, r.source)
+    }
+
+    /// Mit Konto: Erkennung über den DigiFit-Coach (Server, kein eigener Schlüssel nötig), inkl. kurzer Erklärung
+    static func identifyWithTip(_ image: UIImage) async -> (matches: [Match], source: String, tip: String) {
+        if await Cloud.shared.loggedIn, let jpeg = image.resized(maxSide: 1024).jpegData(compressionQuality: 0.7),
+           let r = try? await Cloud.shared.identifyEquipment(jpeg: jpeg),
+           let e = Catalog.equipment.first(where: { $0.id == r.id }) {
+            return ([Match(equipment: e, score: 1)], "Coach-Erkennung" + (r.name.isEmpty ? "" : ": \(r.name)"), r.tip)
+        }
+        let m = await identifyLocal(image)
+        return (m.matches, m.source, "")
+    }
+
+    private static func identifyLocal(_ image: UIImage) async -> (matches: [Match], source: String) {
         if !apiKey.isEmpty, let id = try? await claude(image), let e = Catalog.equipment.first(where: { $0.id == id }) {
             return ([Match(equipment: e, score: 1)], "KI-Erkennung")
         }

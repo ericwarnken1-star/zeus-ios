@@ -35,8 +35,10 @@ Deno.serve(async (req) => {
   if (authErr || !auth?.user) return json({ error: "Bitte in der App anmelden." }, 401);
   const uid = auth.user.id;
 
-  let body: { messages?: { role: string; content: string }[]; context?: string };
+  let body: { messages?: { role: string; content: string }[]; context?: string; mode?: string; image?: string; ids?: string[]; names?: string[] };
   try { body = await req.json(); } catch { return json({ error: "Ungültige Anfrage" }, 400); }
+
+  if (body.mode === "equipment") return await equipment(body, uid, admin, apiKey);
 
   const msgs = (body.messages ?? [])
     .filter((m) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())
@@ -84,3 +86,55 @@ Deno.serve(async (req) => {
     return json({ error: msg }, 502);
   }
 });
+
+// Gerät auf dem Foto erkennen und kurz erklären
+// deno-lint-ignore no-explicit-any
+async function equipment(body: any, uid: string, admin: any, apiKey: string): Promise<Response> {
+  const ids: string[] = Array.isArray(body.ids) ? body.ids.slice(0, 80).map(String) : [];
+  const names: string[] = Array.isArray(body.names) ? body.names.slice(0, 80).map(String) : [];
+  const image = typeof body.image === "string" ? body.image : "";
+  if (!ids.length || !image || image.length > 2_000_000) return json({ error: "Ungültiges Foto" }, 400);
+  const { data: ok } = await admin.rpc("coach_take", { u: uid, per_user: PER_USER_PER_DAY, global_limit: GLOBAL_PER_DAY });
+  if (!ok) return json({ error: `Tageslimit erreicht (${PER_USER_PER_DAY}). Morgen geht es weiter.` }, 429);
+  const list = ids.map((id, i) => `${id} = ${names[i] ?? id}`).join("\n");
+  const client = new Anthropic({ apiKey });
+  try {
+    // deno-lint-ignore no-explicit-any
+    const res: any = await client.beta.messages.create({
+      model: "claude-opus-5-5",
+      max_tokens: 2000,
+      betas: ["server-side-fallback-2026-07-01"],
+      fallbacks: "default",
+      output_config: {
+        effort: "low",
+        format: {
+          type: "json_schema",
+          schema: {
+            type: "object", additionalProperties: false, required: ["id", "name", "tip"],
+            properties: {
+              id: { type: "string", enum: [...ids, "none"] },
+              name: { type: "string" },
+              tip: { type: "string" },
+            },
+          },
+        },
+      },
+      messages: [{
+        role: "user",
+        content: [
+          { type: "image", source: { type: "base64", media_type: "image/jpeg", data: image } },
+          { type: "text", text: `Welches Fitnessgerät ist auf dem Foto? Wähle die passende id aus der Liste (oder none, wenn keins passt). name: deutscher Name des Geräts, so wie du es siehst. tip: 2-3 Sätze auf Deutsch, du-Form: wofür das Gerät gut ist, worauf man bei Einstellung und Ausführung achten sollte.\n${list}` },
+        ],
+      }],
+    // deno-lint-ignore no-explicit-any
+    } as any);
+    if (res.stop_reason === "refusal") return json({ id: "none", name: "", tip: "" });
+    // deno-lint-ignore no-explicit-any
+    const text = (res.content ?? []).filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
+    await admin.rpc("coach_tokens", { u: uid, inp: res.usage?.input_tokens ?? 0, outp: res.usage?.output_tokens ?? 0 });
+    try { return json(JSON.parse(text)); } catch { return json({ id: "none", name: "", tip: "" }); }
+  } catch (e) {
+    console.error("Claude-Fehler (Gerät)", String(e));
+    return json({ error: "Erkennung gerade nicht möglich." }, 502);
+  }
+}

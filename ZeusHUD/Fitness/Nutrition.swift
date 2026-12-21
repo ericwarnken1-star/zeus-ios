@@ -82,6 +82,19 @@ final class NutritionStore: ObservableObject {
         let time = cal.date(bySettingHour: cal.component(.hour, from: Date()), minute: cal.component(.minute, from: Date()), second: 0, of: day) ?? day
         for var f in foods(on: prev).filter({ $0.meal == m }) { f.id = UUID(); f.date = time; add(f) }
     }
+    /// Import aus Apple Health oder Dateien (ohne Dubletten am selben Zeitpunkt)
+    func importWeights(_ list: [WeightEntry]) {
+        let have = Set(weights.map { Int($0.date.timeIntervalSince1970 / 60) })
+        let new = list.filter { !have.contains(Int($0.date.timeIntervalSince1970 / 60)) }
+        if !new.isEmpty { weights = (weights + new).sorted { $0.date < $1.date } }
+    }
+    func importFoods(_ list: [FoodEntry]) {
+        let have = Set(foods.map { "\(Int($0.date.timeIntervalSince1970 / 60))\($0.name)\(Int($0.kcal))" })
+        let new = list.filter { !have.contains("\(Int($0.date.timeIntervalSince1970 / 60))\($0.name)\(Int($0.kcal))") }
+        guard !new.isEmpty else { return }
+        foods = (foods + new).sorted { $0.date < $1.date }
+        Task { for e in new { await writeFood(e) } }
+    }
     func remove(_ e: FoodEntry) { foods.removeAll { $0.id == e.id } }
     func addWater(_ ml: Double) {
         let s = Sample(t: Date(), v: ml); water.append(s)

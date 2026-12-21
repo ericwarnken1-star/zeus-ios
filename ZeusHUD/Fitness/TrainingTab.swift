@@ -199,6 +199,7 @@ struct GymView: View {
     @State private var photo: UIImage?
     @State private var matches: [GymVision.Match] = []
     @State private var source = ""
+    @State private var tip = ""
     @State private var busy = false
     @State private var selected: Equipment?
     @State private var key = GymVision.apiKey
@@ -221,6 +222,7 @@ struct GymView: View {
                             if busy { ProgressView().tint(pal.accent) }
                             if !matches.isEmpty {
                                 Label2(text: "ERKANNT (\(source.uppercased())) – TIPPEN ZUM ÖFFNEN")
+                                if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(.white) }
                                 ForEach(matches) { m in
                                     Button(m.equipment.name.uppercased()) { selected = m.equipment }.buttonStyle(HUDButtonStyle(active: true))
                                 }
@@ -234,7 +236,7 @@ struct GymView: View {
                         }
                         DisclosureGroup(isExpanded: $showKey) {
                             VStack(alignment: .leading, spacing: 8) {
-                                Text("Optional: Mit einem eigenen Claude-API-Schlüssel erkennt die App Geräte deutlich genauer. Kostet etwa 1 Cent pro Foto, das Foto wird dafür an Anthropic gesendet. Ohne Schlüssel bleibt alles kostenlos auf dem iPhone.")
+                                Text("Bist du angemeldet, erkennt der Coach das Gerät automatisch und erklärt es dir. Ohne Konto geht es kostenlos auf dem iPhone, oder genauer mit einem eigenen Claude-Schlüssel (ca. 1 Cent pro Foto).")
                                     .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                                 SecureField("sk-ant-…", text: $key).textFieldStyle(.roundedBorder)
                                 Button("SPEICHERN") { GymVision.apiKey = key }.buttonStyle(HUDButtonStyle())
@@ -250,10 +252,10 @@ struct GymView: View {
     }
 
     private func analyse(_ img: UIImage) {
-        busy = true; matches = []
+        busy = true; matches = []; tip = ""
         Task { @MainActor in
-            let r = await GymVision.identify(img)
-            matches = r.matches; source = r.source; busy = false
+            let r = await GymVision.identifyWithTip(img)
+            matches = r.matches; source = r.source; tip = r.tip; busy = false
         }
     }
 }

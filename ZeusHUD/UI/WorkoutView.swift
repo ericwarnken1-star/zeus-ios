@@ -6,6 +6,7 @@ struct WorkoutView: View {
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @ObservedObject private var notes = Notifier.shared
+    @State private var pickSport = false
 
     private static let zoneColors: [Int: Color] = [1: Color(hex: 0x7fa6bd), 2: Color(hex: 0x29d9ff), 3: Color(hex: 0x3dffa2), 4: Color(hex: 0xffb23d), 5: Color(hex: 0xff2e4d)]
 
@@ -34,10 +35,12 @@ struct WorkoutView: View {
         VStack(spacing: 14) {
             SectionTitle(text: "SPORTART")
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 8) {
-                ForEach(WorkoutSession.Kind.allCases) { k in
-                    Button(k.label) { session.kind = k }.buttonStyle(HUDButtonStyle(active: session.kind == k))
+                ForEach(Sports.recent) { sp in
+                    Button("\(sp.icon) \(sp.name.uppercased())") { session.sport = sp }.buttonStyle(HUDButtonStyle(active: session.sport.id == sp.id))
                 }
             }
+            Button("ALLE SPORTARTEN (\(Sports.all.count))") { pickSport = true }.buttonStyle(HUDButtonStyle())
+                .sheet(isPresented: $pickSport) { SportPicker(selected: $session.sport).environment(\.palette, pal) }
             Panel {
                 VStack(alignment: .leading, spacing: 10) {
                     Stepper(value: $session.age, in: 10...99) { Text("Alter: \(session.age) (max. Puls \(session.maxHR))").font(HUDFont.body(16)) }
@@ -58,7 +61,7 @@ struct WorkoutView: View {
         let z = bpm > 0 ? session.zone(bpm) : 0
         let zc = Self.zoneColors[z] ?? Palette.dim
         return VStack(spacing: 14) {
-            Text(session.kind.label).font(HUDFont.mono(12)).tracking(3).foregroundColor(Palette.dim)
+            Text("\(session.sport.icon) \(session.sport.name.uppercased())").font(HUDFont.mono(12)).tracking(3).foregroundColor(Palette.dim)
             Text(timeString(session.elapsed)).font(HUDFont.display(54, black: true)).foregroundColor(.white).monospacedDigit()
                 .shadow(color: pal.accent, radius: 10)
             HStack(alignment: .firstTextBaseline, spacing: 6) {

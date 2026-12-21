@@ -1,24 +1,47 @@
 import SwiftUI
 
-/// Hintergrund: dunkles Raster, farbiger Schein, Scanlines.
+/// Hintergrund: tiefes Dunkel mit leuchtenden Farbflächen, durch die die Glas-Kacheln schimmern.
 struct HUDBackground: View {
     @Environment(\.palette) var pal
     var body: some View {
         ZStack {
             Palette.bg
-            RadialGradient(colors: [pal.tint.opacity(0.16), .clear], center: UnitPoint(x: 0.5, y: 0.3), startRadius: 0, endRadius: 420)
+            GeometryReader { g in
+                let w = g.size.width, h = g.size.height
+                ZStack {
+                    Circle().fill(pal.accent.opacity(0.55)).frame(width: w * 0.9).position(x: w * 0.15, y: h * 0.12)
+                    Circle().fill(pal.accent2.opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.42)
+                    Circle().fill(pal.tint.opacity(0.40)).frame(width: w * 1.0).position(x: w * 0.25, y: h * 0.82)
+                    Circle().fill(pal.hot.opacity(0.25)).frame(width: w * 0.6).position(x: w * 0.8, y: h * 0.95)
+                }
+                .blur(radius: 90)
+            }
             Canvas { ctx, size in
                 var grid = Path()
                 stride(from: 0.0, through: size.width, by: 40).forEach { grid.move(to: CGPoint(x: $0, y: 0)); grid.addLine(to: CGPoint(x: $0, y: size.height)) }
                 stride(from: 0.0, through: size.height, by: 40).forEach { grid.move(to: CGPoint(x: 0, y: $0)); grid.addLine(to: CGPoint(x: size.width, y: $0)) }
-                ctx.stroke(grid, with: .color(pal.accent.opacity(0.05)), lineWidth: 1)
-                var scan = Path()
-                stride(from: 0.0, through: size.height, by: 3).forEach { scan.addRect(CGRect(x: 0, y: $0, width: size.width, height: 1)) }
-                ctx.fill(scan, with: .color(.black.opacity(0.18)))
+                ctx.stroke(grid, with: .color(.white.opacity(0.035)), lineWidth: 1)
             }
+            LinearGradient(colors: [.clear, Palette.bg.opacity(0.55)], startPoint: .top, endPoint: .bottom)
         }
         .ignoresSafeArea()
         .allowsHitTesting(false)
+    }
+}
+
+/// Glas-Kachel: unscharfer, durchscheinender Hintergrund, Glanzkante oben links, farbiger Schimmer.
+struct GlassBackground<S: Shape>: View {
+    @Environment(\.palette) var pal
+    let shape: S
+    var strength: Double = 1
+    var body: some View {
+        ZStack {
+            shape.fill(.ultraThinMaterial)
+            shape.fill(LinearGradient(colors: [Color.white.opacity(0.14 * strength), pal.accent.opacity(0.06 * strength), Color.white.opacity(0.02)],
+                                      startPoint: .topLeading, endPoint: .bottomTrailing))
+            shape.stroke(LinearGradient(colors: [Color.white.opacity(0.55), pal.accent.opacity(0.35), Color.white.opacity(0.08), pal.accent.opacity(0.25)],
+                                        startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1)
+        }
     }
 }
 
@@ -29,11 +52,16 @@ struct Panel<Content: View>: View {
         content
             .padding(.horizontal, 14).padding(.vertical, 12)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Palette.panel)
-            .overlay(ChamferShape().stroke(pal.accent.opacity(0.28), lineWidth: 1))
+            .background(GlassBackground(shape: ChamferShape()))
             .clipShape(ChamferShape())
-            .overlay(alignment: .topLeading) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 4) }
-            .overlay(alignment: .bottomTrailing) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 4) }
+            .overlay(alignment: .top) {
+                // Lichtreflex oben
+                LinearGradient(colors: [Color.white.opacity(0.18), .clear], startPoint: .top, endPoint: .bottom)
+                    .frame(height: 18).clipShape(ChamferShape()).allowsHitTesting(false)
+            }
+            .overlay(alignment: .topLeading) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) }
+            .overlay(alignment: .bottomTrailing) { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) }
+            .shadow(color: Color.black.opacity(0.35), radius: 14, y: 8)
     }
 }
 
@@ -101,8 +129,22 @@ struct HUDButtonStyle: ButtonStyle {
             .foregroundColor(filled ? Color(hex: 0x001018) : (active ? pal.accent : pal.accent.opacity(0.85)))
             .frame(maxWidth: .infinity, minHeight: filled ? 52 : 46)
             .padding(.horizontal, 4)
-            .background(filled ? pal.accent : (active ? pal.accent.opacity(0.12) : Color.clear))
-            .overlay(ChamferShape(cut: 12).stroke(active || filled ? pal.accent : pal.accent.opacity(0.35), lineWidth: 1))
+            .background {
+                if filled {
+                    ZStack {
+                        LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom)
+                        LinearGradient(colors: [Color.white.opacity(0.45), .clear], startPoint: .top, endPoint: .center)
+                    }
+                } else {
+                    ZStack {
+                        Rectangle().fill(.ultraThinMaterial)
+                        (active ? pal.accent.opacity(0.18) : Color.white.opacity(0.04))
+                        LinearGradient(colors: [Color.white.opacity(0.16), .clear], startPoint: .top, endPoint: .center)
+                    }
+                }
+            }
+            .overlay(ChamferShape(cut: 12).stroke(LinearGradient(colors: [Color.white.opacity(filled ? 0.7 : 0.45), active || filled ? pal.accent : pal.accent.opacity(0.35)],
+                                                                  startPoint: .top, endPoint: .bottom), lineWidth: 1))
             .clipShape(ChamferShape(cut: 12))
             .shadow(color: pal.accent.opacity(filled || active ? 0.4 : 0), radius: 10)
             .opacity(configuration.isPressed ? 0.6 : 1)

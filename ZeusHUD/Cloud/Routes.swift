@@ -20,8 +20,8 @@ struct SharedRoute: Codable, Identifiable, Hashable {
     var attempts: Int?
     var best_s: Int?
 
-    var kindLabel: String { kind == "cycle" ? "RAD" : kind == "walk" ? "GEHEN" : "LAUFEN" }
-    var icon: String { kind == "cycle" ? "🚴" : kind == "walk" ? "🚶" : "🏃" }
+    var kindLabel: String { Sports.by(kind).name.uppercased() }
+    var icon: String { Sports.by(kind).icon }
 }
 
 struct RouteRank: Codable, Identifiable, Hashable {
@@ -192,7 +192,7 @@ struct RoutesView: View {
                         Button("ANMELDEN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
                         HStack(spacing: 6) {
-                            ForEach([(nil, "ALLE"), ("run", "LAUFEN"), ("cycle", "RAD"), ("walk", "GEHEN")] as [(String?, String)], id: \.1) { k in
+                            ForEach([(nil, "ALLE"), ("run", "LAUFEN"), ("cycle", "RAD"), ("hike", "WANDERN"), ("kayak", "PADDELN")] as [(String?, String)], id: \.1) { k in
                                 Button(k.1) { kind = k.0; Task { await load() } }.buttonStyle(HUDButtonStyle(active: kind == k.0))
                             }
                         }
@@ -277,7 +277,7 @@ struct RouteDetail: View {
                     }
                     .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                     if let d = route.description, !d.isEmpty { Text(d).font(HUDFont.body(15)) }
-                    Button(route.kind == "cycle" ? "DIESE ROUTE FAHREN" : "DIESE ROUTE LAUFEN") { go = true }
+                    Button("DIESE ROUTE STARTEN") { go = true }
                         .buttonStyle(HUDButtonStyle(filled: true)).disabled(points.count < 2)
                     SectionTitle(text: "BEWERTEN")
                     HStack(spacing: 6) {

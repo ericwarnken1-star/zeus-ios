@@ -17,6 +17,10 @@ final class HealthExporter {
          q.quantityType(forIdentifier: .restingHeartRate)!,
          q.quantityType(forIdentifier: .stepCount)!,
          q.quantityType(forIdentifier: .distanceWalkingRunning)!,
+         q.quantityType(forIdentifier: .distanceCycling)!,
+         q.quantityType(forIdentifier: .distanceSwimming)!,
+         q.quantityType(forIdentifier: .distanceDownhillSnowSports)!,
+         q.quantityType(forIdentifier: .distanceWheelchair)!,
          q.quantityType(forIdentifier: .activeEnergyBurned)!,
          q.quantityType(forIdentifier: .oxygenSaturation)!,
          q.quantityType(forIdentifier: .bloodPressureSystolic)!,
@@ -62,7 +66,8 @@ final class HealthExporter {
     }
 
     /// Speichert ein Training aus dem Trainings-Modus als Workout.
-    func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = []) async throws {
+    func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = [],
+                     distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning) async throws {
         try await requestAuthorization()
         let conf = HKWorkoutConfiguration()
         conf.activityType = kind
@@ -72,7 +77,7 @@ final class HealthExporter {
         let bpm = HKUnit.count().unitDivided(by: .minute())
         var samples: [HKSample] = hr.map { quantity(.heartRate, bpm, $0.v, $0.t, kind: "whr") }
         if kcal > 0 { samples.append(quantity(.activeEnergyBurned, .kilocalorie(), kcal, start, end, kind: "wkcal")) }
-        if let meters, meters > 0 { samples.append(quantity(.distanceWalkingRunning, .meter(), meters, start, end, kind: "wdist")) }
+        if let meters, meters > 0, let dt = distanceType { samples.append(quantity(dt, .meter(), meters, start, end, kind: "wdist")) }
         if !samples.isEmpty { try await builder.addSamples(samples) }
         try await builder.endCollection(at: end)
         let workout = try await builder.finishWorkout()
