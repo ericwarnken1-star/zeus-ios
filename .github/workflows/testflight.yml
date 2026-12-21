@@ -22,6 +22,9 @@ jobs:
       - name: Sind die Apple-Schlüssel eingetragen?
         id: check
         run: |
+          for n in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 TEAM_ID; do
+            if [ -z "${!n}" ]; then echo "fehlt: $n"; else echo "vorhanden: $n"; fi
+          done
           if [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ] || [ -z "$ASC_KEY_P8" ] || [ -z "$TEAM_ID" ]; then
             echo "Noch nicht alle vier Secrets eingetragen (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID). Überspringe TestFlight."
             echo "ok=false" >> "$GITHUB_OUTPUT"
