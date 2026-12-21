@@ -16,13 +16,17 @@ struct ProgressTab: View {
     @State private var shareImage: UIImage?
     @State private var showShare = false
     @State private var showAccount = false
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         ZStack {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    TabHeader(title: "FORTSCHRITT", subtitle: "TAGESFORM · BELASTUNG · SCHLAF · SERIEN")
+                    HStack(alignment: .top) {
+                        TabHeader(title: "FORTSCHRITT", subtitle: "TAGESFORM · BELASTUNG · SCHLAF · SERIEN")
+                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                    }
                     Button(Cloud.shared.loggedIn ? "KONTO · FREUNDE · RANGLISTE" : "KONTO ERSTELLEN · FREUNDE · RANGLISTE") { showAccount = true }
                         .buttonStyle(HUDButtonStyle(active: true))
                     if scores.sick { sickCard }

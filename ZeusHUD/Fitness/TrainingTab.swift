@@ -264,12 +264,17 @@ struct EquipmentDetail: View {
     let equipment: Equipment
     @Environment(\.palette) var pal
     @State private var logEx: Exercise?
+    @Environment(\.dismiss) private var dismiss
     var body: some View {
         ZStack {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text(equipment.name.uppercased()).font(HUDFont.display(22, black: true)).foregroundColor(.white)
+                    HStack {
+                        Text(equipment.name.uppercased()).font(HUDFont.display(22, black: true)).foregroundColor(.white)
+                        Spacer()
+                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    }
                     Text(equipment.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim)
                     ForEach(equipment.exercises) { ex in
                         Panel {
