@@ -51,9 +51,12 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var liveOn = true
     @Published var wristOn = true
     @Published var dndOn = false
-    @Published var moveOn = false, moveInterval = 60
-    @Published var drinkOn = false, drinkInterval = 60
-    @Published var hrMonOn = false, hrMonInterval = 30
+    @Published var moveOn = false
+    @Published var moveInterval = 60
+    @Published var drinkOn = false
+    @Published var drinkInterval = 60
+    @Published var hrMonOn = false
+    @Published var hrMonInterval = 30
     @Published var demo = false
     let workout = WorkoutSession()
 

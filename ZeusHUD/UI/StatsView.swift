@@ -16,14 +16,23 @@ struct StatsView: View {
     private var from: Date { cal.date(byAdding: .day, value: -(days - 1), to: cal.startOfDay(for: Date()))! }
 
     private var steps: [DayValue] {
-        Dictionary(grouping: w.history.steps.filter { $0.t >= from }) { cal.startOfDay(for: $0.t) }
-            .map { DayValue(day: $0.key, value: Double($0.value.reduce(0) { $0 + $1.steps })) }
-            .sorted { $0.day < $1.day }
+        var sum: [Date: Double] = [:]
+        for b in w.history.steps where b.t >= from {
+            sum[cal.startOfDay(for: b.t), default: 0] += Double(b.steps)
+        }
+        return sum.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
     }
     private var heart: [DayRange] {
-        Dictionary(grouping: w.history.hr.filter { $0.t >= from }) { cal.startOfDay(for: $0.t) }
-            .map { k, v in DayRange(day: k, lo: v.map(\.v).min() ?? 0, avg: v.map(\.v).reduce(0, +) / Double(v.count), hi: v.map(\.v).max() ?? 0) }
-            .sorted { $0.day < $1.day }
+        var groups: [Date: [Double]] = [:]
+        for p in w.history.hr where p.t >= from {
+            groups[cal.startOfDay(for: p.t), default: []].append(p.v)
+        }
+        var out: [DayRange] = []
+        for (day, v) in groups where !v.isEmpty {
+            let avg = v.reduce(0, +) / Double(v.count)
+            out.append(DayRange(day: day, lo: v.min() ?? 0, avg: avg, hi: v.max() ?? 0))
+        }
+        return out.sorted { $0.day < $1.day }
     }
     /// Schlaf wird der Nacht zugeordnet, an deren Morgen er endet.
     private var sleep: [SleepDay] {
@@ -34,8 +43,14 @@ struct StatsView: View {
         return out.flatMap { d, m in m.map { SleepDay(day: d, stage: $0.key, hours: $0.value) } }.sorted { $0.day < $1.day }
     }
     private var resting: [DayValue] {
-        Dictionary(grouping: w.live.restingHR.filter { $0.t >= from }) { cal.startOfDay(for: $0.t) }
-            .map { DayValue(day: $0.key, value: $0.value.last?.v ?? 0) }.sorted { $0.day < $1.day }
+        var last: [Date: Double] = [:]
+        for p in w.live.restingHR where p.t >= from { last[cal.startOfDay(for: p.t)] = p.v }
+        return last.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
+    }
+    private var sleepHoursPerNight: [Double] {
+        var per: [Date: Double] = [:]
+        for d in sleep where d.stage != .awake { per[d.day, default: 0] += d.hours }
+        return Array(per.values)
     }
 
     var body: some View {
@@ -55,7 +70,7 @@ struct StatsView: View {
                     card("SCHRITTE", summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
                         Chart(steps) { BarMark(x: .value("Tag", $0.day, unit: .day), y: .value("Schritte", $0.value)).foregroundStyle(pal.accent) }
                     }
-                    card("SCHLAF", summary: avgText(Dictionary(grouping: sleep.filter { $0.stage != .awake }, by: \.day).map { $0.value.reduce(0) { $0 + $1.hours } }, unit: "h/Nacht", digits: 1)) {
+                    card("SCHLAF", summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
                         Chart(sleep) {
                             BarMark(x: .value("Nacht", $0.day, unit: .day), y: .value("Stunden", $0.hours))
                                 .foregroundStyle(by: .value("Phase", $0.stage.label))
