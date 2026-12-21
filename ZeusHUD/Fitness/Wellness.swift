@@ -137,11 +137,11 @@ final class Wellness: ObservableObject {
             store.execute(q)
         }
         var n = 0
-        for s in samples where s.value != HKCategoryValueVaginalBleeding.none.rawValue {
+        for s in samples where s.value != 5  // 5 = keine Blutung {
             let flow: Int
             switch s.value {
-            case HKCategoryValueVaginalBleeding.heavy.rawValue: flow = 3
-            case HKCategoryValueVaginalBleeding.medium.rawValue: flow = 2
+            case 4: flow = 3   // stark
+            case 3: flow = 2   // mittel
             default: flow = 1
             }
             if self.flow(on: s.startDate) == 0 { setFlow(flow, on: s.startDate); n += 1 }

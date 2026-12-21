@@ -32,7 +32,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     var followRoute: SharedRoute?
     var followPoints: [CLLocation] = []
     /// Live-Standort für Freunde: nur wenn ausdrücklich eingeschaltet, endet mit dem Training
-    @Published var shareLive = false { didSet { if !shareLive && oldValue { Cloud.shared.stopLive() } } }
+    @Published var shareLive = false { didSet { if !shareLive && oldValue { Task { @MainActor in Cloud.shared.stopLive() } } } }
     private var lastLive = Date.distantPast
     /// Sprach-Coach: sagt Pulszonen-Wechsel an
     @Published var voiceZones = UserDefaults.standard.object(forKey: "run.voiceZones") as? Bool ?? true {
@@ -104,7 +104,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
         if shareLive, let l = route.last, Date().timeIntervalSince(lastLive) > 15, let s = start {
             lastLive = Date()
-            Cloud.shared.sendLive(l, bpm: bpmSource(), sport: sport.id, meters: meters, started: s)
+            let b = bpmSource(), sp = sport.id, m = meters
+            Task { @MainActor in Cloud.shared.sendLive(l, bpm: b, sport: sp, meters: m, started: s) }
         }
         let km = Int(meters / 1000)
         if km > splits.count {
