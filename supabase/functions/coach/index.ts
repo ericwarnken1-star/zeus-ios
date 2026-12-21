@@ -3,8 +3,9 @@ import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import Anthropic from "npm:@anthropic-ai/sdk";
 
-const PER_USER_PER_DAY = 25;   // Nachrichten pro Nutzer und Tag
-const GLOBAL_PER_DAY = 200;    // Schutz für das API-Guthaben
+const LIMIT_FREE = 3;          // Coach-Anfragen pro Tag ohne Abo
+const LIMIT_PRO = 25;          // Coach-Anfragen pro Tag mit DigiFit Pro
+const GLOBAL_PER_DAY = 2000;   // Schutz für das API-Guthaben (Haiku: ca. 1 $ pro Tag)
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -12,6 +13,10 @@ const cors = {
 };
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+
+const limitMsg = (limit: number) => limit >= LIMIT_PRO
+  ? `Tageslimit erreicht (${limit} Anfragen). Morgen geht es weiter.`
+  : `Tageslimit erreicht (${limit} Anfragen am Tag in der Free-Version). Mit DigiFit Pro sind es ${LIMIT_PRO}.`;
 
 const SYSTEM = `Du bist der Coach in der Fitness-App DigiFit. Du sprichst Deutsch, duzt, bist motivierend, ehrlich und konkret.
 Du bekommst eine Zusammenfassung der Daten des Nutzers (Uhr, Apple Health, Training, Ernährung, Gewicht, Tagesform).
@@ -34,13 +39,15 @@ Deno.serve(async (req) => {
   const { data: auth, error: authErr } = await admin.auth.getUser(token);
   if (authErr || !auth?.user) return json({ error: "Bitte in der App anmelden." }, 401);
   const uid = auth.user.id;
+  const { data: plan } = await admin.rpc("plan_of", { u: uid });
+  const limit = plan === "pro" ? LIMIT_PRO : LIMIT_FREE;
 
   // deno-lint-ignore no-explicit-any
   let body: any;
   try { body = await req.json(); } catch { return json({ error: "Ungültige Anfrage" }, 400); }
 
-  if (body.mode === "equipment") return await equipment(body, uid, admin, apiKey);
-  if (body.mode === "meal" || body.mode === "weekplan") return await structured(body, uid, admin, apiKey);
+  if (body.mode === "equipment") return await equipment(body, uid, admin, apiKey, limit);
+  if (body.mode === "meal" || body.mode === "weekplan") return await structured(body, uid, admin, apiKey, limit);
 
   const msgs = (body.messages ?? [])
     .filter((m: { role: string; content: string }) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())
@@ -49,19 +56,17 @@ Deno.serve(async (req) => {
   if (!msgs.length || msgs[msgs.length - 1].role !== "user") return json({ error: "Keine Frage gefunden" }, 400);
   while (msgs.length && msgs[0].role !== "user") msgs.shift();
 
-  const { data: ok, error: limitErr } = await admin.rpc("coach_take", { u: uid, per_user: PER_USER_PER_DAY, global_limit: GLOBAL_PER_DAY });
+  const { data: ok, error: limitErr } = await admin.rpc("coach_take", { u: uid, per_user: limit, global_limit: GLOBAL_PER_DAY });
   if (limitErr) return json({ error: "Serverfehler beim Zählen" }, 500);
-  if (!ok) return json({ error: `Tageslimit erreicht (${PER_USER_PER_DAY} Nachrichten). Morgen geht es weiter.` }, 429);
+  if (!ok) return json({ error: limitMsg(limit), plan, limit }, 429);
 
   const context = (body.context ?? "").slice(0, 8000);
   const client = new Anthropic({ apiKey });
   try {
     // deno-lint-ignore no-explicit-any
-    const res: any = await client.beta.messages.create({
-      model: "claude-opus-5-5",
+    const res: any = await client.messages.create({
+      model: "claude-haiku-5-5",
       max_tokens: 2000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
       output_config: { effort: "low" },
       system: [
         { type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } },
@@ -91,22 +96,20 @@ Deno.serve(async (req) => {
 
 // Gerät auf dem Foto erkennen und kurz erklären
 // deno-lint-ignore no-explicit-any
-async function equipment(body: any, uid: string, admin: any, apiKey: string): Promise<Response> {
+async function equipment(body: any, uid: string, admin: any, apiKey: string, limit: number): Promise<Response> {
   const ids: string[] = Array.isArray(body.ids) ? body.ids.slice(0, 80).map(String) : [];
   const names: string[] = Array.isArray(body.names) ? body.names.slice(0, 80).map(String) : [];
   const image = typeof body.image === "string" ? body.image : "";
   if (!ids.length || !image || image.length > 2_000_000) return json({ error: "Ungültiges Foto" }, 400);
-  const { data: ok } = await admin.rpc("coach_take", { u: uid, per_user: PER_USER_PER_DAY, global_limit: GLOBAL_PER_DAY });
-  if (!ok) return json({ error: `Tageslimit erreicht (${PER_USER_PER_DAY}). Morgen geht es weiter.` }, 429);
+  const { data: ok } = await admin.rpc("coach_take", { u: uid, per_user: limit, global_limit: GLOBAL_PER_DAY });
+  if (!ok) return json({ error: limitMsg(limit), limit }, 429);
   const list = ids.map((id, i) => `${id} = ${names[i] ?? id}`).join("\n");
   const client = new Anthropic({ apiKey });
   try {
     // deno-lint-ignore no-explicit-any
-    const res: any = await client.beta.messages.create({
-      model: "claude-opus-5-5",
+    const res: any = await client.messages.create({
+      model: "claude-haiku-5-5",
       max_tokens: 2000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
       output_config: {
         effort: "low",
         format: {
@@ -143,9 +146,9 @@ async function equipment(body: any, uid: string, admin: any, apiKey: string): Pr
 
 // Mahlzeit per Foto schätzen oder Wochenplan erstellen (strukturierte Antwort)
 // deno-lint-ignore no-explicit-any
-async function structured(body: any, uid: string, admin: any, apiKey: string): Promise<Response> {
-  const { data: ok } = await admin.rpc("coach_take", { u: uid, per_user: PER_USER_PER_DAY, global_limit: GLOBAL_PER_DAY });
-  if (!ok) return json({ error: `Tageslimit erreicht (${PER_USER_PER_DAY}). Morgen geht es weiter.` }, 429);
+async function structured(body: any, uid: string, admin: any, apiKey: string, limit: number): Promise<Response> {
+  const { data: ok } = await admin.rpc("coach_take", { u: uid, per_user: limit, global_limit: GLOBAL_PER_DAY });
+  if (!ok) return json({ error: limitMsg(limit), limit }, 429);
   const context = String(body.context ?? "").slice(0, 8000);
   // deno-lint-ignore no-explicit-any
   let content: any[]; let schema: any;
@@ -179,11 +182,9 @@ async function structured(body: any, uid: string, admin: any, apiKey: string): P
   const client = new Anthropic({ apiKey });
   try {
     // deno-lint-ignore no-explicit-any
-    const res: any = await client.beta.messages.create({
-      model: "claude-opus-5-5",
+    const res: any = await client.messages.create({
+      model: "claude-haiku-5-5",
       max_tokens: 4000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
       output_config: { effort: "low", format: { type: "json_schema", schema } },
       system: [{ type: "text", text: SYSTEM }],
       messages: [{ role: "user", content }],

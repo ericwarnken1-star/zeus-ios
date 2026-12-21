@@ -69,15 +69,67 @@ final class Consent: ObservableObject {
     private let d = UserDefaults.standard
     private var uid: String { Cloud.shared.session?.userID ?? "ohne-konto" }
 
+    /// Fassung der Einwilligungstexte (bei neuer Fassung ändern und erneut fragen)
+    static let version = "2026-12-21"
+
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
     var health: Bool {
         get { d.bool(forKey: "consent.health.\(uid)") }
-        set { objectWillChange.send(); d.set(newValue, forKey: "consent.health.\(uid)"); d.set(true, forKey: "consent.health.asked.\(uid)") }
+        set { setLocal("health", newValue); d.set(true, forKey: "consent.health.asked.\(uid)"); report("health", newValue) }
     }
     /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
     var ai: Bool {
         get { d.bool(forKey: "consent.ai.\(uid)") }
-        set { objectWillChange.send(); d.set(newValue, forKey: "consent.ai.\(uid)") }
+        set { setLocal("ai", newValue); report("ai", newValue) }
+    }
+
+    private func setLocal(_ kind: String, _ v: Bool) { objectWillChange.send(); d.set(v, forKey: "consent.\(kind).\(uid)") }
+
+    /// Zustimmung oder Widerruf an den Server melden. Ohne Netz gemerkt und beim nächsten Start gesendet.
+    private func report(_ kind: String, _ granted: Bool) {
+        guard Cloud.shared.loggedIn else { return }
+        d.set(granted, forKey: "consent.pending.\(uid).\(kind)")
+        Task { await sendPending(kind) }
+    }
+
+    @discardableResult
+    func sendPending(_ kind: String) async -> Bool {
+        let key = "consent.pending.\(uid).\(kind)"
+        guard Cloud.shared.loggedIn, let granted = d.object(forKey: key) as? Bool else { return true }
+        do {
+            _ = try await Cloud.shared.raw("/rest/v1/rpc/set_consent", method: "POST",
+                                           body: ["p_kind": kind, "p_version": Self.version, "p_granted": granted])
+            d.removeObject(forKey: key)
+            return true
+        } catch { return false }
+    }
+
+    /// Beim Start und nach der Anmeldung: Offenes senden, Stand vom Server übernehmen (Widerruf auf einem anderen Gerät)
+    func syncWithServer() async {
+        guard Cloud.shared.loggedIn else { return }
+        for k in ["health", "ai"] { await sendPending(k) }
+        guard let data = try? await Cloud.shared.raw("/rest/v1/consents?select=kind,version,granted&order=id.desc&limit=20"),
+              let rows = try? JSONSerialization.jsonObject(with: data) as? [[String: Any]] else { return }
+        for k in ["health", "ai"] {
+            let local = d.bool(forKey: "consent.\(k).\(uid)")
+            if let latest = rows.first(where: { $0["kind"] as? String == k }), let g = latest["granted"] as? Bool {
+                if !g && local { setLocal(k, false) }              // auf einem anderen Gerät widerrufen
+                if g && !local && k == "health" { d.set(true, forKey: "consent.health.asked.\(uid)") }
+            } else if local {
+                report(k, true)                                    // früher erteilt: einmal nachmelden
+            }
+        }
+    }
+
+    /// Gesundheitsdaten vom Server löschen: zuerst Uploads stoppen (Widerruf melden), dann löschen
+    func deleteHealthData() async throws {
+        setLocal("health", false)
+        d.set(true, forKey: "consent.health.asked.\(uid)")
+        d.set(false, forKey: "consent.pending.\(uid).health")
+        guard await sendPending("health") else { throw Cloud.CloudError(message: "Widerruf konnte nicht gemeldet werden. Bitte mit Internet erneut versuchen.") }
+        _ = try await Cloud.shared.raw("/rest/v1/rpc/delete_health_data", method: "POST", body: [String: Any]())
+        Cloud.shared.lastSync = nil
+        if let u = Cloud.shared.session?.userID { UserDefaults.standard.removeObject(forKey: "cloud.lastSync.\(u)") }
     }
 
     /// Fragt über allem nach (auch wenn schon ein Fenster offen ist)
@@ -139,7 +191,8 @@ struct ConsentSheet: View {
                     LegalLinks()
                     Button("ZUSTIMMEN") {
                         if kind == .health { consent.health = true } else { consent.ai = true }
-                        dismiss()
+                        // Zustimmung zuerst melden, dann geht der erste Upload bzw. die erste KI-Anfrage los
+                        Task { await consent.sendPending(kind.rawValue); dismiss() }
                     }
                     .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
                     Button("NICHT JETZT") {
@@ -170,6 +223,8 @@ struct PrivacyView: View {
     @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @State private var confirmDelete = false
+    @State private var confirmHealth = false
+    @State private var deletingHealth = false
     @State private var deleting = false
     @State private var msg = ""
 
@@ -225,6 +280,15 @@ struct PrivacyView: View {
                     if cloud.loggedIn {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
+                                Label2(text: "GESUNDHEITSDATEN VOM SERVER LÖSCHEN")
+                                Text("Löscht Messwerte, Schritte, Schlaf, Trainings und die Sicherungen auf dem Server und beendet das Hochladen (Widerruf). Konto, Freunde, Routen und Beiträge bleiben. Die Daten auf deinem iPhone bleiben.")
+                                    .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                                Button(deletingHealth ? "WIRD GELÖSCHT …" : "GESUNDHEITSDATEN LÖSCHEN") { confirmHealth = true }
+                                    .buttonStyle(HUDButtonStyle()).disabled(deletingHealth)
+                            }
+                        }
+                        Panel {
+                            VStack(alignment: .leading, spacing: 10) {
                                 Label2(text: "KONTO LÖSCHEN")
                                 Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein laufendes Pro-Abo wird dabei sofort beendet. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -237,6 +301,16 @@ struct PrivacyView: View {
                 }
                 .padding(16).padding(.bottom, 60)
             }
+        }
+        .confirmationDialog("Gesundheitsdaten vom Server löschen? Das Hochladen wird damit beendet.", isPresented: $confirmHealth, titleVisibility: .visible) {
+            Button("Löschen", role: .destructive) {
+                Task {
+                    deletingHealth = true; defer { deletingHealth = false }
+                    do { try await consent.deleteHealthData(); msg = "Deine Gesundheitsdaten werden vom Server gelöscht. Sicherungsdateien folgen in wenigen Minuten." }
+                    catch { msg = "Löschen ging nicht: \(error.localizedDescription)" }
+                }
+            }
+            Button("Abbrechen", role: .cancel) {}
         }
         .confirmationDialog("Konto wirklich löschen? Das gilt auch für Wusel und kann nicht rückgängig gemacht werden.",
                             isPresented: $confirmDelete, titleVisibility: .visible) {

@@ -73,6 +73,7 @@ struct AccountView: View {
         guard cloud.loggedIn else { return }
         await Pro.shared.refresh()
         await Moderation.shared.load()
+        await Consent.shared.syncWithServer()
         Consent.shared.askHealthIfNeeded()
         username = cloud.profile?.username ?? ""
         displayName = cloud.profile?.display_name ?? ""

@@ -27,10 +27,10 @@ struct ZeusApp: App {
                 .onChange(of: phase) { p in
                     if p == .active {
                         WidgetBridge.push(watch)
-                        Task { await Pro.shared.refresh(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
+                        Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
-                .task { GymVision.removeOldKey(); await Pro.shared.refresh(); await Moderation.shared.load() }
+                .task { GymVision.removeOldKey(); await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await Moderation.shared.load() }
         }
     }
 }
