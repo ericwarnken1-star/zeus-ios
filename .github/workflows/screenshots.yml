@@ -1,0 +1,72 @@
+name: Bildschirmfotos (Simulator)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: macos-15-intel
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: XcodeGen holen
+        run: |
+          curl -fsSL -o xcodegen.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip \
+            && unzip -q xcodegen.zip -d "$RUNNER_TEMP" \
+            && echo "$RUNNER_TEMP/xcodegen/bin" >> "$GITHUB_PATH"
+
+      - name: Projekt erzeugen
+        run: xcodegen generate
+
+      - name: Simulator wählen
+        run: |
+          xcrun simctl list devices available
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 16 Pro \(|iPhone 15 Pro \(|iPhone 16 \(" | head -1 | grep -oE "[0-9A-F-]{36}")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          echo "Simulator: $UDID"
+
+      - name: Für Simulator bauen
+        run: |
+          set -o pipefail
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tail -30
+
+      - name: Fotos machen
+        run: |
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryLevel 100 --batteryState charged --cellularBars 4 --wifiBars 3 || true
+          APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl privacy "$UDID" grant location de.zeushud.app || true
+          mkdir -p shots
+          shot() {
+            xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+            xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES $2
+            sleep ${3:-9}
+            xcrun simctl io "$UDID" screenshot "shots/$1.png"
+          }
+          shot 1-heute "-zeus.tab 0" 14
+          shot 2-training "-zeus.tab 1"
+          shot 3-ernaehrung "-zeus.tab 2"
+          shot 4-coach "-zeus.tab 3"
+          shot 5-mehr "-zeus.tab 4"
+          shot 6-uhr-hud "-screen hud" 12
+          shot 7-fortschritt "-screen progress" 12
+          shot 8-sportarten "-screen sports"
+          shot 9-gps "-screen run"
+          shot 10-geraete "-screen gym"
+          shot 11-import "-screen import"
+          shot 12-statistik "-screen stats"
+          ls -la shots
+
+      - name: Als Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd shots && zip -q ../screens.zip *.png && cd ..
+          gh release create "screens-${{ github.run_number }}" shots/*.png screens.zip --title "Bildschirmfotos ${{ github.run_number }}" --notes "Simulator-Bildschirmfotos mit Demo-Daten" --prerelease

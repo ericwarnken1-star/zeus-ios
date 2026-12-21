@@ -94,7 +94,11 @@ final class WatchManager: NSObject, ObservableObject {
                                    options: [CBCentralManagerOptionRestoreIdentifierKey: "zeus.central",
                                              CBCentralManagerOptionShowPowerAlertKey: true])
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
-        Notifier.shared.requestPermission()
+        if Screenshots.active {
+            seedDemo()
+        } else {
+            Notifier.shared.requestPermission()
+        }
         // Pulsgurte und andere Standard-Pulsmesser (Bluetooth 0x180D) speisen dieselbe Anzeige
         SensorManager.shared.onHeartRate = { [weak self] v in DispatchQueue.main.async { self?.externalBPM(v) } }
     }
@@ -595,6 +599,47 @@ final class WatchManager: NSObject, ObservableObject {
     }
 
     // MARK: Demo
+    /// Nur für Bildschirmfotos im Simulator: Beispieldaten für 14 Tage
+    private func seedDemo() {
+        let cal = Calendar.current
+        var h = HistoryData(), l = LiveLog()
+        let today = cal.startOfDay(for: Date())
+        for d in 0..<14 {
+            let day = cal.date(byAdding: .day, value: -d, to: today)!
+            let bed = cal.date(byAdding: .minute, value: -(75 + (d * 17) % 50), to: day)!
+            var t = bed
+            for (i, len) in [25, 50, 20, 45, 30, 55, 25, 40, 30, 35, 20].enumerated() {
+                let stage: SleepStage = [.light, .deep, .light, .rem, .light, .deep, .rem, .light, .rem, .light, .awake][i]
+                let end = t.addingTimeInterval(Double(len + (d % 3) * 3) * 60)
+                h.sleep.append(SleepSegment(start: t, end: end, stage: stage)); t = end
+            }
+            for hour in 7..<22 where d > 0 || hour <= 15 {
+                let ts = cal.date(byAdding: .hour, value: hour, to: day)!
+                let st = 300 + ((hour * 37 + d * 91) % 900)
+                h.steps.append(StepBlock(t: ts, seconds: 3600, steps: st, meters: Double(st) * 0.72, kcal: Double(st) / 25))
+                h.hr.append(Sample(t: ts, v: Double(68 + (hour * 7 + d * 3) % 30)))
+                if hour == 18 && d % 2 == 0 { for m in stride(from: 0, to: 40, by: 2) { h.hr.append(Sample(t: ts.addingTimeInterval(Double(m) * 60), v: Double(135 + m % 20))) } }
+            }
+            l.restingHR.append(Sample(t: day.addingTimeInterval(8 * 3600), v: Double(56 + d % 4)))
+            h.spo2.append(Sample(t: day.addingTimeInterval(3 * 3600), v: Double(96 + d % 3)))
+        }
+        h.sleep.sort { $0.start < $1.start }; h.hr.sort { $0.t < $1.t }; h.steps.sort { $0.t < $1.t }
+        history = h; live = l
+        status = .connected
+        toggleDemo()
+        let n = NutritionStore.shared
+        if n.foods.isEmpty {
+            n.foods = [
+                FoodEntry(date: Date(), meal: .breakfast, name: "Haferflocken mit Beeren", grams: 250, kcal100: 150, protein100: 6, carbs100: 24, fat100: 3),
+                FoodEntry(date: Date(), meal: .lunch, name: "Hähnchen, Reis, Brokkoli", grams: 420, kcal100: 140, protein100: 12, carbs100: 15, fat100: 3),
+                FoodEntry(date: Date(), meal: .snack, name: "Skyr Natur", grams: 150, kcal100: 63, protein100: 11, carbs100: 4, fat100: 0.2),
+            ]
+            n.water = [Sample(t: Date(), v: 500), Sample(t: Date(), v: 750)]
+            n.weights = (0..<20).map { WeightEntry(date: cal.date(byAdding: .day, value: -$0 * 2, to: Date())!, kg: 82.4 - Double(20 - $0) * 0.12, fatPercent: 19, source: "Demo") }
+        }
+        if Plans.shared.activeID == nil { Plans.shared.activeID = "c25k" }
+    }
+
     func toggleDemo() {
         demo.toggle()
         demoTimer?.invalidate()

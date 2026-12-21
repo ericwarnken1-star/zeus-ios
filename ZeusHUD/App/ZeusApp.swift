@@ -23,6 +23,10 @@ struct RootTabs: View {
     @AppStorage("zeus.tab") private var tab = 0
 
     var body: some View {
+        if let screen = Screenshots.screen { Screenshots.view(screen, style: $style) } else { tabs }
+    }
+
+    private var tabs: some View {
         TabView(selection: $tab) {
             HomeTab()
                 .tabItem { Label("Heute", systemImage: "sun.max") }.tag(0)
@@ -37,5 +41,26 @@ struct RootTabs: View {
         }
         .toolbarBackground(.visible, for: .tabBar)
         .toolbarBackground(.ultraThinMaterial, for: .tabBar)
+    }
+}
+
+/// Bildschirmfotos im Simulator: Start mit „-screenshots YES -screen hud“ usw.
+enum Screenshots {
+    static var active: Bool { UserDefaults.standard.bool(forKey: "screenshots") }
+    static var screen: String? { active ? UserDefaults.standard.string(forKey: "screen") : nil }
+
+    @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
+        switch s {
+        case "hud": ContentView(style: style)
+        case "progress": ProgressTab()
+        case "routes": RoutesView()
+        case "sports": SportPicker(selected: .constant(Sports.by("sail")))
+        case "run": RunView()
+        case "import": ImportView()
+        case "account": AccountView()
+        case "gym": GymView()
+        case "stats": StatsView()
+        default: Text(s)
+        }
     }
 }
