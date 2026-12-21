@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.1",
-  "notes": "Neu: Routen wie beim iPhone (in der Nähe finden, teilen, bewerten, Bestenliste, nachlaufen mit Zeitwertung). Sicherung zurückholen nach Handywechsel. Pro wird direkt nach dem Anmelden erkannt. Einwilligungen gelten pro Konto. Alter Puls bleibt nach dem Trennen nicht mehr stehen. Sicherung und Health Connect lassen keine Tage mehr aus. Keine Google-Sicherung von Gesundheitsdaten. Sportarten passen jetzt zum iPhone.",
+  "versionCode": 7,
+  "versionName": "2.2",
+  "notes": "Neu: Routen wie beim iPhone (in der Nähe finden, teilen, bewerten, Bestenliste, nachlaufen mit Zeitwertung). Sicherung zurückholen nach Handywechsel. Gesundheitsdaten vom Server löschen. Einwilligungen gelten pro Konto und werden mit dem Server abgeglichen. Pro wird direkt nach dem Anmelden erkannt. Alter Puls bleibt nach dem Trennen nicht mehr stehen. Sicherung und Health Connect lassen keine Tage mehr aus. Keine Google-Sicherung von Gesundheitsdaten. Sportarten passen jetzt zum iPhone.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
