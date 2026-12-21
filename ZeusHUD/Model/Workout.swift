@@ -103,6 +103,8 @@ final class WorkoutSession: ObservableObject {
                 try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType)
                 Badges.shared.record(.workout)
                 Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
+                Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(end.timeIntervalSince(s)), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
+                XP.shared.workout(minutes: end.timeIntervalSince(s) / 60, meters: dist ?? 0)
                 let mins = Int(self.elapsed / 60)
                 self.result = "Gespeichert in Apple Health: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
                 if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }

@@ -2,7 +2,7 @@ import SwiftUI
 
 /// Trainingspläne: mehrere Wochen, je 3 Einheiten, passen sich der Tagesform an.
 struct PlanSession: Identifiable, Hashable {
-    enum Kind: Hashable { case run, mini(String), gym([String]) }
+    enum Kind: Hashable { case run, mini(String), gym([String]), free }
     let id: String
     let week: Int
     let title: String
@@ -52,7 +52,7 @@ final class Plans: ObservableObject {
 
     // MARK: Pläne
 
-    static let all: [TrainingPlan] = [couchTo5k, bodyweight, gym]
+    static var all: [TrainingPlan] { [couchTo5k, bodyweight, gym] + (aiTraining.map { [$0] } ?? []) }
 
     static var couchTo5k: TrainingPlan {
         // (Laufen s, Gehen s, Wiederholungen)
@@ -143,7 +143,7 @@ struct PlanCard: View {
                 }
             }
         }
-        .sheet(isPresented: $showPicker) { PlanPicker().environment(\.palette, pal) }
+        .sheet(isPresented: $showPicker) { PlanPicker().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $runSession) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $gymLog) { StrengthView().environment(\.palette, pal) }
@@ -154,6 +154,7 @@ struct PlanCard: View {
         case .run: runSession = s
         case .mini(let id): mini = Catalog.minis.first { $0.id == id }
         case .gym: gymLog = true
+        case .free: plans.complete(s)
         }
     }
 }
@@ -171,6 +172,13 @@ struct PlanPicker: View {
                         Text("TRAININGSPLÄNE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
                         Spacer()
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    }
+                    Panel {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("PERSÖNLICHE WOCHE").font(HUDFont.display(15)).foregroundColor(pal.accent)
+                            Text("Der Coach plant die nächsten 7 Tage passend zu deiner Tagesform, deinem Schlaf und deinem bisherigen Training.").font(HUDFont.body(15))
+                            AIPlanButton { dismiss() }
+                        }
                     }
                     ForEach(Plans.all) { p in
                         Panel {

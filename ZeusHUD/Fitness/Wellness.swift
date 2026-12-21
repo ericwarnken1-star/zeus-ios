@@ -1,0 +1,653 @@
+import SwiftUI
+import HealthKit
+import UserNotifications
+
+// MARK: Stimmung & Energie
+
+struct MoodEntry: Codable, Identifiable, Hashable {
+    var id = UUID()
+    var date: Date
+    var mood: Int      // 1…5
+    var energy: Int    // 1…5
+    var note: String = ""
+}
+
+// MARK: Zyklus
+
+struct CycleDay: Codable, Hashable {
+    var date: Date     // Tagesbeginn
+    var flow: Int      // 1 leicht, 2 mittel, 3 stark
+}
+
+// MARK: Medikamente
+
+struct Medication: Codable, Identifiable, Hashable {
+    var id = UUID()
+    var name: String
+    var dose: String = ""
+    var minutes: [Int]          // Uhrzeiten als Minuten seit Mitternacht
+    var on = true
+}
+
+@MainActor
+final class Wellness: ObservableObject {
+    static let shared = Wellness()
+
+    @Published private(set) var moods: [MoodEntry] = Storage.load("mood.json", as: [MoodEntry].self) ?? []
+    @Published private(set) var cycle: [CycleDay] = Storage.load("cycle.json", as: [CycleDay].self) ?? []
+    @Published private(set) var meds: [Medication] = Storage.load("meds.json", as: [Medication].self) ?? []
+    @Published private(set) var taken: [String: Date] = Storage.load("meds-taken.json", as: [String: Date].self) ?? [:]
+    @Published var cycleOn: Bool = UserDefaults.standard.bool(forKey: "cycle.on") {
+        didSet { UserDefaults.standard.set(cycleOn, forKey: "cycle.on") }
+    }
+    private let cal = Calendar.current
+
+    // Stimmung
+    func addMood(_ m: Int, energy e: Int, note: String) {
+        moods.removeAll { cal.isDateInToday($0.date) }
+        moods.append(MoodEntry(date: Date(), mood: m, energy: e, note: String(note.prefix(200))))
+        moods.sort { $0.date < $1.date }
+        Storage.save(moods, "mood.json")
+        XP.shared.add(5, "Stimmung eingetragen")
+    }
+    var todayMood: MoodEntry? { moods.last { cal.isDateInToday($0.date) } }
+
+    /// Einfache Zusammenhänge: Stimmung/Energie an Tagen mit gutem vs. schlechtem Schlaf und mit/ohne Training
+    func insights(history h: HistoryData) -> [String] {
+        guard moods.count >= 5 else { return ["Trag ein paar Tage deine Stimmung ein, dann zeigt dir DigiFit Zusammenhänge mit Schlaf und Training."] }
+        var out: [String] = []
+        func sleepH(_ d: Date) -> Double {
+            h.sleep.filter { $0.stage != .awake && cal.isDate($0.end, inSameDayAs: d) }.reduce(0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
+        }
+        let good = moods.filter { sleepH($0.date) >= 7 }, bad = moods.filter { let s = sleepH($0.date); return s > 0 && s < 6.5 }
+        func avg(_ l: [MoodEntry], _ k: KeyPath<MoodEntry, Int>) -> Double { l.isEmpty ? 0 : Double(l.map { $0[keyPath: k] }.reduce(0, +)) / Double(l.count) }
+        if good.count >= 2 && bad.count >= 2 {
+            let d = avg(good, \.energy) - avg(bad, \.energy)
+            if abs(d) >= 0.4 {
+                out.append(String(format: "Nach 7+ Stunden Schlaf ist deine Energie im Schnitt %.1f Punkte %@.", abs(d), d > 0 ? "höher" : "niedriger"))
+            }
+        }
+        let trained = Badges.shared.days["workout"] ?? []
+        func k(_ d: Date) -> String { let c = cal.dateComponents([.year, .month, .day], from: d); return "\(c.year!)-\(c.month!)-\(c.day!)" }
+        let withW = moods.filter { trained.contains(k($0.date)) }, without = moods.filter { !trained.contains(k($0.date)) }
+        if withW.count >= 2 && without.count >= 2 {
+            let d = avg(withW, \.mood) - avg(without, \.mood)
+            if abs(d) >= 0.4 {
+                out.append(String(format: "An Trainingstagen ist deine Stimmung im Schnitt %.1f Punkte %@.", abs(d), d > 0 ? "besser" : "schlechter"))
+            }
+        }
+        let last7 = moods.suffix(7)
+        if last7.count >= 5 && avg(Array(last7), \.mood) <= 2.2 {
+            out.append("Deine Stimmung war die letzten Tage oft niedrig. Wenn das länger anhält, sprich gern mit jemandem, dem du vertraust, oder mit deiner Hausärztin bzw. deinem Hausarzt.")
+        }
+        return out.isEmpty ? ["Noch kein deutlicher Zusammenhang. Weiter eintragen!"] : out
+    }
+
+    // Zyklus
+    func setFlow(_ flow: Int, on day: Date) {
+        let d = cal.startOfDay(for: day)
+        cycle.removeAll { $0.date == d }
+        if flow > 0 { cycle.append(CycleDay(date: d, flow: flow)) }
+        cycle.sort { $0.date < $1.date }
+        Storage.save(cycle, "cycle.json")
+    }
+    func flow(on day: Date) -> Int { cycle.first { $0.date == cal.startOfDay(for: day) }?.flow ?? 0 }
+
+    /// Erste Tage jeder Periode (Lücke von mehr als 2 Tagen = neue Periode)
+    var periodStarts: [Date] {
+        var out: [Date] = []
+        var last: Date?
+        for c in cycle {
+            if let l = last, c.date.timeIntervalSince(l) <= 2.5 * 86_400 { last = c.date; continue }
+            out.append(c.date); last = c.date
+        }
+        return out
+    }
+    var cycleLength: Int {
+        let s = periodStarts
+        guard s.count >= 2 else { return 28 }
+        let gaps = zip(s, s.dropFirst()).map { Int($1.timeIntervalSince($0) / 86_400) }.filter { (18...45).contains($0) }
+        return gaps.isEmpty ? 28 : Int((Double(gaps.suffix(6).reduce(0, +)) / Double(gaps.suffix(6).count)).rounded())
+    }
+    var cycleDay: Int? {
+        guard let s = periodStarts.last else { return nil }
+        return Int(cal.startOfDay(for: Date()).timeIntervalSince(s) / 86_400) + 1
+    }
+    var nextPeriod: Date? { periodStarts.last.map { cal.date(byAdding: .day, value: cycleLength, to: $0)! } }
+    var phase: (name: String, tip: String)? {
+        guard let d = cycleDay else { return nil }
+        let len = cycleLength
+        switch d {
+        case ...5: return ("Menstruation", "Energie oft niedriger. Lockeres Training, Mobility und genug Eisen tun gut.")
+        case ...(len / 2 - 2): return ("Follikelphase", "Viele fühlen sich jetzt kräftig. Guter Zeitpunkt für harte Einheiten und Kraftrekorde.")
+        case ...(len / 2 + 1): return ("Eisprung (geschätzt)", "Leistung oft hoch. Achte auf gutes Aufwärmen.")
+        default: return ("Lutealphase", "Puls und Temperatur können etwas höher sein, Erholung braucht länger. Etwas mehr Schlaf einplanen.")
+        }
+    }
+
+    /// Periodentage aus Apple Health übernehmen (nur lesen)
+    func importCycleFromHealth() async -> Int {
+        guard HKHealthStore.isHealthDataAvailable(), let t = HKCategoryType.categoryType(forIdentifier: .menstrualFlow) else { return 0 }
+        let store = HealthExporter.shared.store
+        try? await store.requestAuthorization(toShare: [], read: [t])
+        let start = cal.date(byAdding: .year, value: -2, to: Date())!
+        let samples: [HKCategorySample] = await withCheckedContinuation { c in
+            let q = HKSampleQuery(sampleType: t, predicate: HKQuery.predicateForSamples(withStart: start, end: Date()),
+                                  limit: HKObjectQueryNoLimit, sortDescriptors: nil) { _, s, _ in c.resume(returning: (s as? [HKCategorySample]) ?? []) }
+            store.execute(q)
+        }
+        var n = 0
+        for s in samples where s.value != HKCategoryValueVaginalBleeding.none.rawValue {
+            let flow: Int
+            switch s.value {
+            case HKCategoryValueVaginalBleeding.heavy.rawValue: flow = 3
+            case HKCategoryValueVaginalBleeding.medium.rawValue: flow = 2
+            default: flow = 1
+            }
+            if self.flow(on: s.startDate) == 0 { setFlow(flow, on: s.startDate); n += 1 }
+        }
+        return n
+    }
+
+    // Medikamente & Supplements
+    func saveMed(_ m: Medication) {
+        if let i = meds.firstIndex(where: { $0.id == m.id }) { meds[i] = m } else { meds.append(m) }
+        Storage.save(meds, "meds.json")
+        reschedule(m)
+    }
+    func deleteMed(_ m: Medication) {
+        meds.removeAll { $0.id == m.id }
+        Storage.save(meds, "meds.json")
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: (0..<12).map { "zeus.med.\(m.id).\($0)" })
+    }
+    private func reschedule(_ m: Medication) {
+        let c = UNUserNotificationCenter.current()
+        c.removePendingNotificationRequests(withIdentifiers: (0..<12).map { "zeus.med.\(m.id).\($0)" })
+        guard m.on else { return }
+        for (i, mins) in m.minutes.prefix(12).enumerated() {
+            let content = UNMutableNotificationContent()
+            content.title = "💊 \(m.name)"
+            content.body = m.dose.isEmpty ? "Zeit für \(m.name)." : "Zeit für \(m.name): \(m.dose)"
+            content.sound = .default
+            var dc = DateComponents(); dc.hour = mins / 60; dc.minute = mins % 60
+            c.add(UNNotificationRequest(identifier: "zeus.med.\(m.id).\(i)", content: content,
+                                        trigger: UNCalendarNotificationTrigger(dateMatching: dc, repeats: true)))
+        }
+    }
+    private func key(_ m: Medication, _ mins: Int) -> String { "\(m.id)-\(mins)" }
+    func isTaken(_ m: Medication, _ mins: Int) -> Bool { taken[key(m, mins)].map { cal.isDateInToday($0) } ?? false }
+    func markTaken(_ m: Medication, _ mins: Int) {
+        let k = key(m, mins)
+        if isTaken(m, mins) { taken[k] = nil } else { taken[k] = Date() }
+        Storage.save(taken, "meds-taken.json")
+    }
+}
+
+// MARK: Level & XP
+
+@MainActor
+final class XP: ObservableObject {
+    static let shared = XP()
+    @Published private(set) var points: Int = UserDefaults.standard.integer(forKey: "xp.points")
+    @Published private(set) var log: [String] = UserDefaults.standard.stringArray(forKey: "xp.log") ?? []
+
+    /// Level n braucht insgesamt 100·n·(n−1)/2 XP (1: 0, 2: 100, 3: 300, 4: 600 …)
+    static func need(_ level: Int) -> Int { 100 * level * (level - 1) / 2 }
+    var level: Int { var l = 1; while points >= Self.need(l + 1) { l += 1 }; return l }
+    var progress: Double {
+        let a = Self.need(level), b = Self.need(level + 1)
+        return Double(points - a) / Double(max(1, b - a))
+    }
+    var title: String {
+        switch level {
+        case ..<3: return "Einsteiger"
+        case ..<6: return "Aktiv"
+        case ..<10: return "Athlet"
+        case ..<15: return "Profi"
+        case ..<25: return "Elite"
+        default: return "Legende"
+        }
+    }
+
+    func add(_ n: Int, _ why: String) {
+        let before = level
+        points += n
+        UserDefaults.standard.set(points, forKey: "xp.points")
+        log.insert("+\(n) XP · \(why)", at: 0); log = Array(log.prefix(30))
+        UserDefaults.standard.set(log, forKey: "xp.log")
+        if level > before {
+            let unlocked = HeartStyle.allCases.filter { Self.unlockLevel($0) == level }.map(\.label)
+            Notifier.shared.post("⭐️ Level \(level): \(title)", unlocked.isEmpty ? "Weiter so!" : "Neuer Herz-Stil freigeschaltet: \(unlocked.joined(separator: ", "))", id: "xp")
+        }
+    }
+
+    func workout(minutes: Double, meters: Double) {
+        let n = Int(minutes * 2) + Int(meters / 1000 * 5)
+        if n > 0 { add(min(n, 400), "Training") }
+        Adventures.shared.addMeters(meters)
+    }
+
+    /// Einmal am Tag: Ziele erreicht
+    func daily(steps: Int?, goal: Int) {
+        let key = "xp.day.\(Calendar.current.startOfDay(for: Date()).timeIntervalSince1970)"
+        guard let s = steps, s >= goal, !UserDefaults.standard.bool(forKey: key) else { return }
+        UserDefaults.standard.set(true, forKey: key)
+        add(30, "Schrittziel")
+        let streak = Badges.shared.streak(.steps)
+        if streak >= 3 { add(min(streak, 30) * 2, "Serie \(streak) Tage") }
+    }
+
+    static func unlockLevel(_ s: HeartStyle) -> Int {
+        switch s {
+        case .mech, .circuit, .real, .classic: return 1
+        case .holo: return 3
+        case .grid: return 5
+        case .neon: return 8
+        case .shatter: return 12
+        }
+    }
+    func unlocked(_ s: HeartStyle) -> Bool { level >= Self.unlockLevel(s) }
+}
+
+// MARK: Virtuelle Strecken
+
+struct Adventure: Identifiable, Hashable {
+    let id: String
+    let name: String
+    let icon: String
+    let km: Double
+    let stops: [(Double, String)]
+    static func == (a: Adventure, b: Adventure) -> Bool { a.id == b.id }
+    func hash(into h: inout Hasher) { h.combine(id) }
+}
+
+@MainActor
+final class Adventures: ObservableObject {
+    static let shared = Adventures()
+    static let all: [Adventure] = [
+        Adventure(id: "alpen", name: "Alpenüberquerung", icon: "🏔", km: 245,
+                  stops: [(0, "Oberstdorf"), (35, "Memminger Hütte"), (70, "Zams"), (110, "Braunschweiger Hütte"), (150, "Vent"), (185, "Similaunhütte"), (215, "Meran"), (245, "Bozen")]),
+        Adventure(id: "jakob", name: "Jakobsweg (Camino Francés)", icon: "🐚", km: 780,
+                  stops: [(0, "Saint-Jean-Pied-de-Port"), (70, "Pamplona"), (180, "Logroño"), (300, "Burgos"), (480, "León"), (600, "Ponferrada"), (700, "Sarria"), (780, "Santiago de Compostela")]),
+        Adventure(id: "rhein", name: "Rhein: Quelle bis Nordsee", icon: "🌊", km: 1230,
+                  stops: [(0, "Tomasee"), (180, "Bodensee"), (380, "Basel"), (560, "Mannheim"), (690, "Mainz"), (860, "Köln"), (1000, "Duisburg"), (1230, "Hoek van Holland")]),
+        Adventure(id: "zugspitze", name: "Zugspitze in Höhenmetern ×10", icon: "⛰", km: 30,
+                  stops: [(0, "Garmisch"), (10, "Partnachklamm"), (20, "Reintalangerhütte"), (30, "Gipfel 2962 m")]),
+        Adventure(id: "berlin", name: "Berlin bis München", icon: "🚴", km: 585,
+                  stops: [(0, "Berlin"), (150, "Leipzig"), (280, "Hof"), (390, "Nürnberg"), (480, "Ingolstadt"), (585, "München")]),
+    ]
+
+    @Published var activeID: String? = UserDefaults.standard.string(forKey: "adv.id") { didSet { UserDefaults.standard.set(activeID, forKey: "adv.id") } }
+    @Published private(set) var meters: Double = UserDefaults.standard.double(forKey: "adv.m")
+    @Published private(set) var done: [String] = UserDefaults.standard.stringArray(forKey: "adv.done") ?? []
+    private var stepMetersCounted: Double = UserDefaults.standard.double(forKey: "adv.steps")
+    private var stepDay: Double = UserDefaults.standard.double(forKey: "adv.stepday")
+
+    var active: Adventure? { Self.all.first { $0.id == activeID } }
+    var km: Double { meters / 1000 }
+
+    func start(_ a: Adventure) {
+        activeID = a.id; meters = 0; stepMetersCounted = 0
+        stepDay = Calendar.current.startOfDay(for: Date()).timeIntervalSince1970
+        save()
+    }
+
+    /// GPS-/Trainingsstrecke
+    func addMeters(_ m: Double) { guard m > 0, active != nil else { return }; advance(m) }
+
+    /// Schritte der Uhr: Zuwachs des Tages zählt (Meter aus den Schritt-Blöcken)
+    func syncSteps(todayMeters: Double) {
+        guard active != nil else { return }
+        let today = Calendar.current.startOfDay(for: Date()).timeIntervalSince1970
+        if today != stepDay { stepDay = today; stepMetersCounted = 0 }
+        let delta = todayMeters - stepMetersCounted
+        if delta > 0 { stepMetersCounted = todayMeters; advance(delta) }
+    }
+
+    private func advance(_ m: Double) {
+        guard let a = active else { return }
+        let before = km
+        meters += m
+        for s in a.stops where s.0 > before && s.0 <= km {
+            Notifier.shared.post("\(a.icon) \(s.1) erreicht!", String(format: "%.0f von %.0f km auf „%@“.", s.0, a.km, a.name), id: "adv")
+            XP.shared.add(25, "Etappe \(s.1)")
+        }
+        if km >= a.km && !done.contains(a.id) {
+            done.append(a.id)
+            Notifier.shared.post("🏁 \(a.name) geschafft!", "Alle \(Int(a.km)) km. Wahnsinn!", id: "adv")
+            XP.shared.add(200, a.name)
+        }
+        save()
+    }
+
+    private func save() {
+        let d = UserDefaults.standard
+        d.set(meters, forKey: "adv.m"); d.set(done, forKey: "adv.done")
+        d.set(stepMetersCounted, forKey: "adv.steps"); d.set(stepDay, forKey: "adv.stepday")
+    }
+}
+
+// MARK: Ansichten
+
+struct WellnessView: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var well = Wellness.shared
+    @Environment(\.palette) var pal
+    @State var tab: Int = 0
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            VStack(spacing: 10) {
+                Picker("", selection: $tab) {
+                    Text("Stimmung").tag(0); Text("Zyklus").tag(1); Text("Medikamente").tag(2)
+                }.pickerStyle(.segmented).padding(.horizontal, 16).padding(.top, 8)
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 12) {
+                        switch tab {
+                        case 0: MoodPanel()
+                        case 1: CyclePanel()
+                        default: MedsPanel()
+                        }
+                    }.padding(16)
+                }
+            }
+        }
+        .navigationTitle("Wohlbefinden")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+struct MoodPanel: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var well = Wellness.shared
+    @Environment(\.palette) var pal
+    @State private var mood = 3
+    @State private var energy = 3
+    @State private var note = ""
+    private let faces = ["😞", "🙁", "😐", "🙂", "😄"]
+    private let bolts = ["🪫", "😴", "⚡️", "⚡️⚡️", "🚀"]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Panel {
+                VStack(alignment: .leading, spacing: 10) {
+                    Label2(text: well.todayMood == nil ? "WIE GEHT'S DIR HEUTE?" : "HEUTE EINGETRAGEN · ÄNDERN")
+                    scale("Stimmung", faces, $mood)
+                    scale("Energie", bolts, $energy)
+                    TextField("Notiz (optional)", text: $note).textFieldStyle(.roundedBorder)
+                    Button("SPEICHERN") { well.addMood(mood, energy: energy, note: note); note = "" }.buttonStyle(HUDButtonStyle(filled: true))
+                }
+            }
+            Panel {
+                VStack(alignment: .leading, spacing: 6) {
+                    Label2(text: "LETZTE 14 TAGE")
+                    HStack(alignment: .bottom, spacing: 4) {
+                        ForEach(well.moods.suffix(14)) { m in
+                            VStack(spacing: 2) {
+                                RoundedRectangle(cornerRadius: 3).fill(pal.accent).frame(height: CGFloat(m.mood) * 12)
+                                RoundedRectangle(cornerRadius: 3).fill(Palette.amber.opacity(0.8)).frame(height: CGFloat(m.energy) * 6)
+                                Text(m.date.formatted(.dateTime.day())).font(HUDFont.mono(8)).foregroundColor(Palette.dim)
+                            }.frame(maxWidth: .infinity)
+                        }
+                    }.frame(height: 110, alignment: .bottom)
+                    Text("Blau: Stimmung · Gelb: Energie").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                }
+            }
+            Panel {
+                VStack(alignment: .leading, spacing: 6) {
+                    Label2(text: "ZUSAMMENHÄNGE")
+                    ForEach(well.insights(history: w.history), id: \.self) { Text("• " + $0).font(HUDFont.body(14)) }
+                    Text("Hinweise, keine Diagnose.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                }
+            }
+        }
+        .onAppear { if let t = well.todayMood { mood = t.mood; energy = t.energy } }
+    }
+
+    private func scale(_ title: String, _ icons: [String], _ v: Binding<Int>) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(title).font(HUDFont.body(14)).foregroundColor(Palette.dim)
+            HStack(spacing: 6) {
+                ForEach(1...5, id: \.self) { i in
+                    Button { v.wrappedValue = i } label: {
+                        Text(icons[i - 1]).font(.system(size: 24)).frame(maxWidth: .infinity, minHeight: 44)
+                            .background(RoundedRectangle(cornerRadius: 12).fill(v.wrappedValue == i ? pal.accent.opacity(0.35) : Color.white.opacity(0.06)))
+                    }
+                }
+            }
+        }
+    }
+}
+
+struct CyclePanel: View {
+    @ObservedObject private var well = Wellness.shared
+    @Environment(\.palette) var pal
+    @State private var info = ""
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Panel {
+                Toggle(isOn: $well.cycleOn) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Zyklus-Tracking nutzen").font(HUDFont.body(16))
+                        Text("Bleibt nur auf deinem iPhone. Wird nicht hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                    }
+                }.tint(pal.accent)
+            }
+            if well.cycleOn {
+                Panel {
+                    VStack(alignment: .leading, spacing: 6) {
+                        if let d = well.cycleDay, let p = well.phase {
+                            Text("Zyklustag \(d) · \(p.name)").font(HUDFont.display(16)).foregroundColor(pal.accent)
+                            Text(p.tip).font(HUDFont.body(14))
+                            if let n = well.nextPeriod {
+                                Text("Nächste Periode etwa am \(n.formatted(.dateTime.weekday(.wide).day().month())) (Ø \(well.cycleLength) Tage)")
+                                    .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
+                            }
+                        } else {
+                            Text("Trag den ersten Tag deiner Periode ein oder übernimm sie aus Apple Health.").font(HUDFont.body(14))
+                        }
+                        Text("Schätzung, keine Verhütungsmethode und keine Diagnose.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    }
+                }
+                Panel {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label2(text: "HEUTE")
+                        HStack(spacing: 6) {
+                            ForEach([(0, "Keine"), (1, "Leicht"), (2, "Mittel"), (3, "Stark")], id: \.0) { f in
+                                Button(f.1) { well.setFlow(f.0, on: Date()) }.buttonStyle(HUDButtonStyle(active: well.flow(on: Date()) == f.0))
+                            }
+                        }
+                        Label2(text: "LETZTE 5 WOCHEN")
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 4) {
+                            ForEach((0..<35).reversed(), id: \.self) { i in
+                                let d = Calendar.current.date(byAdding: .day, value: -i, to: Date())!
+                                let f = well.flow(on: d)
+                                Button { well.setFlow(f == 0 ? 2 : 0, on: d) } label: {
+                                    Text(d.formatted(.dateTime.day())).font(HUDFont.mono(10)).frame(maxWidth: .infinity, minHeight: 30)
+                                        .background(RoundedRectangle(cornerRadius: 8).fill(f > 0 ? Palette.red.opacity(0.25 + Double(f) * 0.2) : Color.white.opacity(0.05)))
+                                        .foregroundColor(.white)
+                                }
+                            }
+                        }
+                        Text("Tippe einen Tag an, um ihn als Periodentag zu markieren.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    }
+                }
+                Button("AUS APPLE HEALTH ÜBERNEHMEN") {
+                    Task { let n = await well.importCycleFromHealth(); info = n > 0 ? "\(n) Tage übernommen." : "Keine neuen Einträge in Apple Health gefunden." }
+                }.buttonStyle(HUDButtonStyle())
+                if !info.isEmpty { Text(info).font(HUDFont.body(14)).foregroundColor(Palette.green) }
+            }
+        }
+    }
+}
+
+struct MedsPanel: View {
+    @ObservedObject private var well = Wellness.shared
+    @Environment(\.palette) var pal
+    @State private var editing: Medication?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Button("＋ MEDIKAMENT ODER SUPPLEMENT") { editing = Medication(name: "", minutes: [8 * 60]) }.buttonStyle(HUDButtonStyle(filled: true))
+            if well.meds.isEmpty {
+                Text("Zum Beispiel Vitamin D, Magnesium oder deine Tabletten. DigiFit erinnert dich zur eingestellten Uhrzeit, auch auf der Uhr.")
+                    .font(HUDFont.body(15)).foregroundColor(Palette.dim)
+            }
+            ForEach(well.meds) { m in
+                Panel {
+                    VStack(alignment: .leading, spacing: 8) {
+                        HStack {
+                            Text("💊 \(m.name)").font(HUDFont.body(17, bold: true)).foregroundColor(.white)
+                            if !m.dose.isEmpty { Text(m.dose).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                            Spacer()
+                            Button("ÄNDERN") { editing = m }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        }
+                        HStack(spacing: 6) {
+                            ForEach(m.minutes.sorted(), id: \.self) { t in
+                                Button((well.isTaken(m, t) ? "✓ " : "") + String(format: "%02d:%02d", t / 60, t % 60)) { well.markTaken(m, t) }
+                                    .buttonStyle(HUDButtonStyle(active: well.isTaken(m, t)))
+                            }
+                        }
+                        if !m.on { Text("Erinnerung aus").font(HUDFont.mono(10)).foregroundColor(Palette.amber) }
+                    }
+                }
+            }
+            Text("Erinnerungen ersetzen keine ärztliche Beratung. Dosis und Einnahme bitte mit Arzt oder Apotheke abklären.")
+                .font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+        }
+        .sheet(item: $editing) { MedEditor(med: $0).environment(\.palette, pal) }
+    }
+}
+
+struct MedEditor: View {
+    @State var med: Medication
+    @ObservedObject private var well = Wellness.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @State private var newTime = Calendar.current.date(bySettingHour: 20, minute: 0, second: 0, of: Date())!
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack {
+                        Text("ERINNERUNG").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Spacer()
+                        Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                    }
+                    TextField("Name, z. B. Vitamin D", text: $med.name).textFieldStyle(.roundedBorder)
+                    TextField("Dosis, z. B. 1 Tablette", text: $med.dose).textFieldStyle(.roundedBorder)
+                    Toggle("Erinnerung an", isOn: $med.on).tint(pal.accent).font(HUDFont.body(16))
+                    Label2(text: "UHRZEITEN")
+                    ForEach(med.minutes.sorted(), id: \.self) { t in
+                        HStack {
+                            Text(String(format: "%02d:%02d Uhr", t / 60, t % 60)).font(HUDFont.display(16))
+                            Spacer()
+                            Button("ENTFERNEN") { med.minutes.removeAll { $0 == t } }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                        }
+                    }
+                    HStack {
+                        DatePicker("", selection: $newTime, displayedComponents: .hourAndMinute).labelsHidden()
+                        Button("＋ UHRZEIT") {
+                            let c = Calendar.current.dateComponents([.hour, .minute], from: newTime)
+                            let v = (c.hour ?? 0) * 60 + (c.minute ?? 0)
+                            if !med.minutes.contains(v) { med.minutes.append(v) }
+                        }.buttonStyle(HUDButtonStyle())
+                    }
+                    Button("SPEICHERN") { well.saveMed(med); dismiss() }
+                        .buttonStyle(HUDButtonStyle(filled: true)).disabled(med.name.isEmpty || med.minutes.isEmpty)
+                    if well.meds.contains(where: { $0.id == med.id }) {
+                        Button("LÖSCHEN") { well.deleteMed(med); dismiss() }.buttonStyle(HUDButtonStyle(active: true))
+                    }
+                }.padding(16)
+            }
+        }
+    }
+}
+
+struct LevelView: View {
+    @EnvironmentObject var w: WatchManager
+    @ObservedObject private var xp = XP.shared
+    @ObservedObject private var adv = Adventures.shared
+    @Environment(\.palette) var pal
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    Panel {
+                        VStack(alignment: .leading, spacing: 8) {
+                            HStack(alignment: .firstTextBaseline) {
+                                Text("LEVEL \(xp.level)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
+                                Text(xp.title.uppercased()).font(HUDFont.display(14)).foregroundColor(.white)
+                                Spacer()
+                                Text("\(xp.points) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                            }
+                            ProgressView(value: xp.progress).tint(pal.accent)
+                            Text("Noch \(XP.need(xp.level + 1) - xp.points) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                            Text("XP gibt es für Trainings (2 pro Minute, 5 pro km), erreichte Schrittziele, Serien, Stimmungseinträge und Etappen.")
+                                .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                        }
+                    }
+                    Panel {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Label2(text: "HERZ-STILE")
+                            ForEach(HeartStyle.allCases) { s in
+                                HStack {
+                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(xp.unlocked(s) ? Color(hex: s.c) : Palette.dim)
+                                    Spacer()
+                                    Text(xp.unlocked(s) ? "FREI" : "🔒 LEVEL \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
+                                }
+                            }
+                        }
+                    }
+                    Label2(text: "VIRTUELLE STRECKEN")
+                    if let a = adv.active { activeCard(a) }
+                    ForEach(Adventures.all.filter { $0.id != adv.activeID }) { a in
+                        Panel {
+                            HStack {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("\(a.icon) \(a.name)").font(HUDFont.body(16, bold: true))
+                                    Text("\(Int(a.km)) km · \(a.stops.first!.1) → \(a.stops.last!.1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                                    if adv.done.contains(a.id) { Text("✅ geschafft").font(HUDFont.mono(10)).foregroundColor(Palette.green) }
+                                }
+                                Spacer()
+                                Button("STARTEN") { adv.start(a) }.buttonStyle(HUDButtonStyle()).frame(width: 110)
+                            }
+                        }
+                    }
+                    if !xp.log.isEmpty {
+                        Label2(text: "ZULETZT")
+                        ForEach(xp.log.prefix(10), id: \.self) { Text($0).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                    }
+                }.padding(16)
+            }
+        }
+        .navigationTitle("Level & Abenteuer")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func activeCard(_ a: Adventure) -> some View {
+        let next = a.stops.first { $0.0 > adv.km }
+        return Panel {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("\(a.icon) \(a.name.uppercased())").font(HUDFont.display(15)).foregroundColor(pal.accent)
+                ProgressView(value: min(1, adv.km / a.km)).tint(pal.accent)
+                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(HUDFont.display(18)).foregroundColor(.white)
+                if let n = next { Text(String(format: "Nächste Etappe: %@ in %.1f km", n.1, n.0 - adv.km)).font(HUDFont.body(14)) }
+                HStack(spacing: 4) {
+                    ForEach(a.stops, id: \.0) { s in
+                        Circle().fill(s.0 <= adv.km ? pal.accent : Color.white.opacity(0.15)).frame(width: 10, height: 10)
+                        if s.0 != a.stops.last!.0 { Rectangle().fill(s.0 < adv.km ? pal.accent.opacity(0.6) : Color.white.opacity(0.1)).frame(height: 2) }
+                    }
+                }
+                Text("Schritte der Uhr und GPS-Trainings bringen dich voran.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                Button("ABBRECHEN") { adv.activeID = nil }.buttonStyle(HUDButtonStyle())
+            }
+        }
+    }
+}

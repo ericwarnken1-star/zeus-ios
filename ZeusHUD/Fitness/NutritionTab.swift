@@ -185,6 +185,7 @@ struct AddFoodView: View {
     @State private var mP = ""
     @State private var mC = ""
     @State private var mF = ""
+    @State private var photo = false
 
     var body: some View {
         ZStack {
@@ -201,6 +202,7 @@ struct AddFoodView: View {
                 .padding(16)
             }
         }
+        .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
                 BarcodeScanner { code in scanning = false; lookup(code) }.ignoresSafeArea()
@@ -214,6 +216,7 @@ struct AddFoodView: View {
             if BarcodeScanner.isAvailable {
                 Button("▦ BARCODE SCANNEN") { scanning = true }.buttonStyle(HUDButtonStyle(filled: true))
             }
+            Button("📸 FOTO: KALORIEN SCHÄTZEN (KI)") { photo = true }.buttonStyle(HUDButtonStyle(filled: true))
             HStack {
                 TextField("Lebensmittel suchen …", text: $query).textFieldStyle(.roundedBorder).onSubmit(search)
                 Button("SUCHEN", action: search).buttonStyle(HUDButtonStyle()).frame(width: 110)

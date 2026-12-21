@@ -60,6 +60,9 @@ enum Screenshots {
         case "account": AccountView()
         case "gym": GymView()
         case "stats": StatsView()
+        case "level": NavigationStack { LevelView() }
+        case "wellness": NavigationStack { WellnessView() }
+        case "social": NavigationStack { SocialView() }
         default: Text(s)
         }
     }

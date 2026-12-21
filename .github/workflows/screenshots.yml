@@ -62,6 +62,9 @@ jobs:
           shot 10-geraete "-screen gym"
           shot 11-import "-screen import"
           shot 12-statistik "-screen stats"
+          shot 13-level "-screen level"
+          shot 14-wohlbefinden "-screen wellness"
+          shot 15-freunde "-screen social"
           ls -la shots
 
       - name: Als Release veröffentlichen

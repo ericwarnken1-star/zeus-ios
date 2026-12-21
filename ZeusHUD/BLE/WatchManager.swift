@@ -291,6 +291,8 @@ final class WatchManager: NSObject, ObservableObject {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
             }
             meters = Double(FC.u32(d, 4))
+            let st = steps, mt = meters ?? 0
+            Task { @MainActor in XP.shared.daily(steps: st, goal: 10_000); Adventures.shared.syncSteps(todayMeters: mt) }
             let rawK = Int(FC.u32(d, 8))
             kcal = rawK > 20000 ? rawK / 1000 : rawK
             let deep = Int(FC.u32(d, 12)), light = Int(FC.u32(d, 16))
@@ -638,6 +640,11 @@ final class WatchManager: NSObject, ObservableObject {
             n.weights = (0..<20).map { WeightEntry(date: cal.date(byAdding: .day, value: -$0 * 2, to: Date())!, kg: 82.4 - Double(20 - $0) * 0.12, fatPercent: 19, source: "Demo") }
         }
         if Plans.shared.activeID == nil { Plans.shared.activeID = "c25k" }
+        Task { @MainActor in
+            if XP.shared.points == 0 { XP.shared.add(740, "Demo") }
+            if Adventures.shared.activeID == nil { Adventures.shared.start(Adventures.all[0]); Adventures.shared.addMeters(87_400) }
+            if Wellness.shared.moods.isEmpty { Wellness.shared.addMood(4, energy: 3, note: "") }
+        }
     }
 
     func toggleDemo() {

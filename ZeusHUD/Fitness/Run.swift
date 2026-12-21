@@ -31,6 +31,16 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
     var onSaved: (() -> Void)?
     var followRoute: SharedRoute?
     var followPoints: [CLLocation] = []
+    /// Live-Standort für Freunde: nur wenn ausdrücklich eingeschaltet, endet mit dem Training
+    @Published var shareLive = false { didSet { if !shareLive && oldValue { Cloud.shared.stopLive() } } }
+    private var lastLive = Date.distantPast
+    /// Sprach-Coach: sagt Pulszonen-Wechsel an
+    @Published var voiceZones = UserDefaults.standard.object(forKey: "run.voiceZones") as? Bool ?? true {
+        didSet { UserDefaults.standard.set(voiceZones, forKey: "run.voiceZones") }
+    }
+    private var zoneNow = 0
+    private var zoneSince = Date()
+    private var zoneSaid = Date.distantPast
 
     override init() {
         super.init()
@@ -65,6 +75,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         elapsed += Date().timeIntervalSince(lastTick)
         lastTick = Date()
         if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
+        if voiceZones, let b = bpmSource() { coachZone(b) }
+        if Int(elapsed) > 0 && Int(elapsed) % 600 == 0 && intervals.isEmpty {
+            say("\(Int(elapsed) / 60) Minuten. " + String(format: "%.1f Kilometer.", meters / 1000) + (bpmSource().map { " Puls \($0)." } ?? "") + " Weiter so!")
+        }
         if !intervals.isEmpty {
             var t = 0, idx = -1
             for (i, iv) in intervals.enumerated() { if Int(elapsed) < t + iv.1 { idx = i; break }; t += iv.1 }
@@ -88,6 +102,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
             if let prev = route.last { meters += l.distance(from: prev) }
             route.append(l)
         }
+        if shareLive, let l = route.last, Date().timeIntervalSince(lastLive) > 15, let s = start {
+            lastLive = Date()
+            Cloud.shared.sendLive(l, bpm: bpmSource(), sport: sport.id, meters: meters, started: s)
+        }
         let km = Int(meters / 1000)
         if km > splits.count {
             let t = elapsed - lastSplitAt
@@ -107,10 +125,27 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
         return met * weightKg * elapsed / 3600
     }
 
+    /// Pulszone ansagen, wenn sie sich 20 s lang geändert hat (höchstens alle 60 s)
+    private func coachZone(_ bpm: Int) {
+        let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
+        let p = Double(bpm) / Double(220 - age)
+        let z = p < 0.6 ? 1 : p < 0.7 ? 2 : p < 0.8 ? 3 : p < 0.9 ? 4 : 5
+        if z != zoneNow { zoneNow = z; zoneSince = Date(); return }
+        guard Date().timeIntervalSince(zoneSince) > 20, Date().timeIntervalSince(zoneSaid) > 60, zoneSaid < zoneSince else { return }
+        zoneSaid = Date()
+        let tips = [1: "Zone 1, ganz locker. Du kannst etwas zulegen.",
+                    2: "Zone 2, Grundlagenausdauer. Perfektes Tempo für lange Einheiten.",
+                    3: "Zone 3, Ausdauer. Gut so, gleichmäßig atmen.",
+                    4: "Zone 4, Schwelle. Das ist hart, halte es nicht zu lange.",
+                    5: "Zone 5, Maximum. Bitte etwas langsamer werden."]
+        say(tips[z] ?? "")
+    }
+
     func finish() {
         timer?.invalidate(); timer = nil
         lm.stopUpdatingLocation()
         running = false
+        if shareLive { shareLive = false }
         guard let s = start, elapsed > 30 else { result = "Zu kurz, nicht gespeichert."; return }
         let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport
         result = "Speichere…"
@@ -130,6 +165,9 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate {
                 Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
                                            avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: dist)
                 Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
+                Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(self.elapsed), meters: dist, kcal: energy,
+                                        avgHR: hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count))
+                XP.shared.workout(minutes: self.elapsed / 60, meters: dist)
                 self.result = String(format: "Gespeichert in Apple Health: %.2f km, %d min, %d kcal, mit Karte", dist / 1000, Int(self.elapsed / 60), Int(energy))
             } catch {
                 self.result = "Apple Health: \(error.localizedDescription)"
@@ -221,6 +259,7 @@ struct RunView: View {
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
                 if !run.running && plan == nil && follow == nil { kindPicker }
+                options
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
                 if !run.running && run.route.count > 10 && follow == nil {
@@ -283,6 +322,33 @@ struct RunView: View {
         case .pace100m: return tile("TEMPO", paceText(run.pace.map { $0 / 10 }), "/100M")
         case .pace: return tile("TEMPO", paceText(run.pace), "/KM")
         case .none: return tile("KM/H", String(format: "%.1f", mps * 3.6), "")
+        }
+    }
+
+    @ViewBuilder private var options: some View {
+        if run.running {
+            if run.shareLive {
+                HStack {
+                    Text("● LIVE FÜR FREUNDE SICHTBAR").font(HUDFont.mono(11)).foregroundColor(Palette.green)
+                    Spacer()
+                    Button("LIVE AUS") { run.shareLive = false }.buttonStyle(HUDButtonStyle()).frame(width: 110)
+                }
+            }
+        } else {
+            Panel {
+                VStack(alignment: .leading, spacing: 8) {
+                    Toggle(isOn: $run.voiceZones) { Text("Sprach-Coach: Pulszonen ansagen").font(HUDFont.body(15)) }.tint(pal.accent)
+                    if Cloud.shared.loggedIn {
+                        Toggle(isOn: $run.shareLive) {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Live mit Freunden teilen").font(HUDFont.body(15))
+                                Text("Nur für dieses Training. Freunde sehen deinen Standort, Puls und Distanz. Wird beim Beenden gelöscht.")
+                                    .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                            }
+                        }.tint(pal.accent)
+                    }
+                }
+            }
         }
     }
 

@@ -13,6 +13,9 @@ struct HomeTab: View {
     @State private var showGym = false
     @State private var showProgress = false
     @State private var toast = ""
+    @State private var sheet: String?
+    @ObservedObject private var xp = XP.shared
+    @ObservedObject private var adv = Adventures.shared
 
     private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
 
@@ -37,8 +40,11 @@ struct HomeTab: View {
                         Button("💧 +250 ML") { n.addWater(250); flash("250 ml eingetragen") }.buttonStyle(HUDButtonStyle())
                         Button("📷 GERÄT SCANNEN") { showGym = true }.buttonStyle(HUDButtonStyle())
                         Button("✨ COACH FRAGEN") { tab = 3 }.buttonStyle(HUDButtonStyle())
+                        Button("🙂 STIMMUNG") { sheet = "mood" }.buttonStyle(HUDButtonStyle())
+                        Button("👥 FREUNDE & FEED") { sheet = "social" }.buttonStyle(HUDButtonStyle())
                     }
                     if !toast.isEmpty { Text(toast).font(HUDFont.body(14)).foregroundColor(Palette.green) }
+                    levelCard
                     SectionTitle(text: "HEUTE DRAN")
                     PlanCard(readiness: scores.readiness)
                     Button("FORTSCHRITT, SERIEN & REKORDE") { showProgress = true }.buttonStyle(HUDButtonStyle())
@@ -52,7 +58,42 @@ struct HomeTab: View {
         .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showFood) { AddFoodView(meal: .now(), day: Date()).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
+        .sheet(item: Binding(get: { sheet.map { SheetID(id: $0) } }, set: { sheet = $0?.id })) { s in
+            NavigationStack {
+                Group {
+                    switch s.id {
+                    case "mood": WellnessView()
+                    case "social": SocialView()
+                    default: LevelView()
+                    }
+                }
+                .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Fertig") { sheet = nil } } }
+            }
+            .environmentObject(w).environment(\.palette, pal)
+        }
         .sheet(isPresented: $showProgress) { ProgressTab().environmentObject(w).environment(\.palette, pal) }
+    }
+
+    private struct SheetID: Identifiable { let id: String }
+
+    private var levelCard: some View {
+        Button { sheet = "level" } label: {
+            Panel {
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack {
+                        Text("⭐️ LEVEL \(xp.level) · \(xp.title.uppercased())").font(HUDFont.display(13)).foregroundColor(.white)
+                        Spacer()
+                        Text("\(xp.points) XP").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                    }
+                    ProgressView(value: xp.progress).tint(pal.accent)
+                    if let a = adv.active {
+                        Text(String(format: "%@ %@: %.1f / %.0f km", a.icon, a.name, adv.km, a.km)).font(HUDFont.mono(10)).foregroundColor(pal.accent)
+                    } else {
+                        Text("Starte eine virtuelle Strecke, z. B. die Alpenüberquerung 🏔").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                    }
+                }
+            }
+        }.buttonStyle(.plain)
     }
 
     private func recompute() {
@@ -141,9 +182,15 @@ struct MoreTab: View {
                         link("📈", "Fortschritt", "Tagesform, Belastung, Schlaf-Score, Serien, Rekorde, VO₂max") { ProgressTab() }
                         link("📊", "Statistik", "Woche und Monat, Uhr oder Apple Health") { StatsView() }
                         link("🩺", "Gesundheits-Bericht", "Hinweise, wo etwas auffällig ist") { InsightsView() }
+                        link("⭐️", "Level & Abenteuer", "XP, Herz-Stile freischalten, virtuelle Strecken wie die Alpenüberquerung") { LevelView() }
+                        SectionTitle(text: "WOHLBEFINDEN")
+                        link("🙂", "Stimmung, Zyklus & Medikamente", "Tagebuch, Zyklus-Kalender, Einnahme-Erinnerungen") { WellnessView() }
                         SectionTitle(text: "GEMEINSCHAFT")
                         link("👥", cloud.loggedIn ? "Konto, Freunde & Rangliste" : "Konto erstellen", "Sichern, Freunde, Ranglisten") { AccountView() }
+                        link("💬", "Feed, Challenges & Live", "Trainings von Freunden, Kudos, Duelle, wer gerade unterwegs ist") { SocialView() }
                         link("🗺", "Routen-Verzeichnis", "Strecken finden, nachfahren, Rekorde") { RoutesView() }
+                        SectionTitle(text: "VERBUNDENE APPS")
+                        link("🐝", "Wusel", "Tageszusammenfassung an deine Wusel-App geben") { WuselLinkView() }
                         SectionTitle(text: "DATEN")
                         link("📥", "Daten importieren", "Vergangenheit aus Apple Health, Strava, Garmin, MyFitnessPal …") { ImportView() }
                     }

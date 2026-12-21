@@ -111,8 +111,10 @@ struct ContentView: View {
     private var stylePicker: some View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
             ForEach(HeartStyle.allCases) { s in
-                Button(s.label) { withAnimation { style = s } }
+                let free = XP.shared.unlocked(s) || s == style
+                Button(free ? s.label : "🔒 \(s.label)") { if free { withAnimation { style = s } } }
                     .buttonStyle(HUDButtonStyle(active: s == style))
+                    .opacity(free ? 1 : 0.5)
             }
         }
     }

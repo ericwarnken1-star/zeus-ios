@@ -1,0 +1,479 @@
+import SwiftUI
+import CoreLocation
+import MapKit
+
+// MARK: Modelle
+
+struct Challenge: Codable, Identifiable, Hashable {
+    var id: String
+    var creator: String
+    var title: String
+    var metric: String
+    var starts_at: String
+    var ends_at: String
+
+    var start: Date { Social.date(starts_at) ?? Date() }
+    var end: Date { Social.date(ends_at) ?? Date() }
+    var metricLabel: String { Social.metrics.first { $0.0 == metric }?.1 ?? metric }
+    var running: Bool { Date() >= start && Date() < end }
+}
+
+struct ChallengeRank: Codable, Identifiable, Hashable {
+    var user_id: String; var username: String?; var display_name: String?; var total: Double?; var rank: Int
+    var id: String { user_id }
+    var name: String { display_name ?? username ?? "?" }
+}
+
+struct FeedPost: Codable, Identifiable, Hashable {
+    var id: String; var user_id: String; var name: String?; var sport: String; var title: String?
+    var duration_s: Int?; var distance_m: Double?; var kcal: Double?; var avg_hr: Double?
+    var created_at: String; var kudos: Int; var my_kudos: Bool; var comments: Int
+}
+
+struct FeedComment: Codable, Identifiable, Hashable {
+    var id: String; var user_id: String; var body: String; var created_at: String
+}
+
+struct LiveFriend: Codable, Identifiable, Hashable {
+    var user_id: String; var name: String?; var lat: Double; var lon: Double; var bpm: Int?
+    var sport: String?; var meters: Double?; var started_at: String?; var updated_at: String
+    var id: String { user_id }
+}
+
+enum Social {
+    static let metrics = [("steps", "Schritte"), ("kcal", "Kalorien (Training)"), ("distance_m", "Distanz"), ("workout_minutes", "Trainingsminuten")]
+    static func date(_ s: String) -> Date? {
+        let f = ISO8601DateFormatter()
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        if let d = f.date(from: s) { return d }
+        f.formatOptions = [.withInternetDateTime]
+        return f.date(from: s)
+    }
+    static func iso(_ d: Date) -> String {
+        let f = ISO8601DateFormatter()
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return f.string(from: d)
+    }
+    static func value(_ v: Double, metric: String) -> String {
+        switch metric {
+        case "distance_m": return String(format: "%.1f km", v / 1000)
+        case "workout_minutes": return "\(Int(v)) min"
+        case "kcal": return "\(Int(v)) kcal"
+        default: return "\(Int(v))"
+        }
+    }
+    static func ago(_ s: String) -> String {
+        guard let d = date(s) else { return "" }
+        let m = Int(Date().timeIntervalSince(d) / 60)
+        if m < 1 { return "gerade eben" }
+        if m < 60 { return "vor \(m) min" }
+        if m < 1440 { return "vor \(m / 60) h" }
+        return d.formatted(.dateTime.day().month().hour().minute())
+    }
+
+    /// Feed-Teilen ist freiwillig und standardmäßig aus
+    static var shareToFeed: Bool {
+        get { UserDefaults.standard.bool(forKey: "feed.share") }
+        set { UserDefaults.standard.set(newValue, forKey: "feed.share") }
+    }
+}
+
+// MARK: Server
+
+extension Cloud {
+    func decode<T: Decodable>(_ t: T.Type, _ path: String, method: String = "GET", body: Any? = nil) async -> T? {
+        guard loggedIn, let d = try? await raw(path, method: method, body: body) else { return nil }
+        return try? JSONDecoder().decode(T.self, from: d)
+    }
+
+    // Challenges
+    func challenges() async -> [Challenge] {
+        await decode([Challenge].self, "/rest/v1/challenges?select=id,creator,title,metric,starts_at,ends_at&order=ends_at.desc&limit=50") ?? []
+    }
+    func standings(_ c: Challenge) async -> [ChallengeRank] {
+        await decode([ChallengeRank].self, "/rest/v1/rpc/challenge_standings", method: "POST", body: ["c": c.id]) ?? []
+    }
+    func createChallenge(title: String, metric: String, days: Int, friends: [String]) async -> Bool {
+        guard loggedIn else { return false }
+        let start = Calendar.current.startOfDay(for: Date())
+        let end = Calendar.current.date(byAdding: .day, value: days, to: start)!
+        do {
+            let d = try await raw("/rest/v1/challenges", method: "POST",
+                                  body: ["title": String(title.prefix(60)), "metric": metric, "starts_at": Social.iso(start), "ends_at": Social.iso(end)],
+                                  prefer: "return=representation")
+            guard let c = try JSONDecoder().decode([Challenge].self, from: d).first else { return false }
+            if !friends.isEmpty {
+                _ = try await raw("/rest/v1/challenge_members", method: "POST",
+                                  body: friends.map { ["challenge_id": c.id, "user_id": $0] }, prefer: "return=minimal")
+            }
+            status = "Challenge „\(c.title)“ gestartet."
+            return true
+        } catch {
+            status = "Challenge: \(error.localizedDescription)"
+            return false
+        }
+    }
+    func leaveChallenge(_ c: Challenge) async {
+        guard let me = session?.userID else { return }
+        if c.creator == me { _ = try? await raw("/rest/v1/challenges?id=eq.\(c.id)", method: "DELETE") }
+        else { _ = try? await raw("/rest/v1/challenge_members?challenge_id=eq.\(c.id)&user_id=eq.\(me)", method: "DELETE") }
+    }
+
+    // Feed
+    func feed() async -> [FeedPost] { await decode([FeedPost].self, "/rest/v1/rpc/feed", method: "POST", body: ["lim": 50]) ?? [] }
+    func postToFeed(sport: String, title: String, start: Date, seconds: Int, meters: Double?, kcal: Double, avgHR: Double?) {
+        guard loggedIn, Social.shareToFeed else { return }
+        var row: [String: Any] = ["client_id": "\(sport)-\(Int(start.timeIntervalSince1970))", "sport": sport, "title": String(title.prefix(80)),
+                                  "duration_s": seconds, "kcal": kcal]
+        if let meters, meters > 0 { row["distance_m"] = meters }
+        if let avgHR { row["avg_hr"] = avgHR }
+        Task { _ = try? await raw("/rest/v1/feed_posts?on_conflict=user_id,client_id", method: "POST", body: [row], prefer: "resolution=ignore-duplicates,return=minimal") }
+    }
+    func toggleKudos(_ p: FeedPost) async {
+        guard let me = session?.userID else { return }
+        if p.my_kudos { _ = try? await raw("/rest/v1/feed_kudos?post_id=eq.\(p.id)&user_id=eq.\(me)", method: "DELETE") }
+        else { _ = try? await raw("/rest/v1/feed_kudos", method: "POST", body: ["post_id": p.id], prefer: "return=minimal") }
+    }
+    func comments(_ p: FeedPost) async -> [FeedComment] {
+        await decode([FeedComment].self, "/rest/v1/feed_comments?post_id=eq.\(p.id)&select=id,user_id,body,created_at&order=created_at.asc") ?? []
+    }
+    func comment(_ p: FeedPost, _ text: String) async {
+        _ = try? await raw("/rest/v1/feed_comments", method: "POST", body: ["post_id": p.id, "body": String(text.prefix(500))], prefer: "return=minimal")
+    }
+    func deletePost(_ p: FeedPost) async { _ = try? await raw("/rest/v1/feed_posts?id=eq.\(p.id)", method: "DELETE") }
+
+    // Live-Standort (nur nach Zustimmung, endet automatisch mit dem Training)
+    func sendLive(_ l: CLLocation, bpm: Int?, sport: String, meters: Double, started: Date) {
+        guard loggedIn else { return }
+        var row: [String: Any] = ["lat": l.coordinate.latitude, "lon": l.coordinate.longitude, "sport": sport, "meters": meters,
+                                  "started_at": Social.iso(started), "updated_at": Social.iso(Date())]
+        if let bpm { row["bpm"] = bpm }
+        Task { _ = try? await raw("/rest/v1/live_positions?on_conflict=user_id", method: "POST", body: [row], prefer: "resolution=merge-duplicates,return=minimal") }
+    }
+    func stopLive() {
+        guard let me = session?.userID else { return }
+        Task { _ = try? await raw("/rest/v1/live_positions?user_id=eq.\(me)", method: "DELETE") }
+    }
+    func liveFriends() async -> [LiveFriend] { await decode([LiveFriend].self, "/rest/v1/rpc/live_friends", method: "POST", body: [String: Any]()) ?? [] }
+
+    func name(of id: String) -> String {
+        if id == session?.userID { return "Du" }
+        return friends.first { $0.id == id }?.name ?? "Freund"
+    }
+}
+
+// MARK: Ansichten
+
+/// Gemeinsamer Bereich: Feed, Challenges, Live
+struct SocialView: View {
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var tab = 0
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            VStack(spacing: 10) {
+                Picker("", selection: $tab) {
+                    Text("Feed").tag(0); Text("Challenges").tag(1); Text("Live").tag(2)
+                }.pickerStyle(.segmented).padding(.horizontal, 16).padding(.top, 8)
+                if !cloud.loggedIn {
+                    Panel {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Für Feed, Challenges und Live bitte anmelden.").font(HUDFont.body(16))
+                            NavigationLink("ZUM KONTO") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
+                        }
+                    }.padding(16)
+                    Spacer()
+                } else {
+                    switch tab {
+                    case 0: FeedView()
+                    case 1: ChallengesView()
+                    default: LiveFriendsView()
+                    }
+                }
+            }
+        }
+        .navigationTitle("Freunde & Feed")
+        .navigationBarTitleDisplayMode(.inline)
+        .task { await cloud.loadFriends() }
+    }
+}
+
+struct FeedView: View {
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var posts: [FeedPost] = []
+    @State private var share = Social.shareToFeed
+    @State private var open: FeedPost?
+    @State private var loading = true
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Panel {
+                    Toggle(isOn: $share) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Meine Trainings im Feed zeigen").font(HUDFont.body(16))
+                            Text("Nur deine Freunde sehen Sportart, Dauer, Distanz und kcal. Keine Karte, kein Standort.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                        }
+                    }.tint(pal.accent).onChange(of: share) { Social.shareToFeed = $0 }
+                }
+                if loading { ProgressView().tint(pal.accent).frame(maxWidth: .infinity) }
+                if !loading && posts.isEmpty {
+                    Text("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.")
+                        .font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                }
+                ForEach(posts) { p in card(p) }
+            }.padding(16)
+        }
+        .refreshable { await load() }
+        .task { await load() }
+        .sheet(item: $open) { CommentsView(post: $0).environment(\.palette, pal) }
+    }
+
+    private func load() async { posts = await cloud.feed(); loading = false }
+
+    private func card(_ p: FeedPost) -> some View {
+        let sp = Sports.by(p.sport)
+        return Panel {
+            VStack(alignment: .leading, spacing: 6) {
+                HStack {
+                    Text("\(sp.icon) \(p.user_id == cloud.session?.userID ? "Du" : (p.name ?? "Freund"))").font(HUDFont.body(16, bold: true)).foregroundColor(.white)
+                    Spacer()
+                    Text(Social.ago(p.created_at)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                }
+                Text(p.title ?? sp.name).font(HUDFont.body(15)).foregroundColor(pal.accent)
+                HStack(spacing: 14) {
+                    if let s = p.duration_s { stat(durationText(s), "ZEIT") }
+                    if let m = p.distance_m, m > 0 { stat(String(format: "%.2f km", m / 1000), "DISTANZ") }
+                    if let k = p.kcal { stat("\(Int(k))", "KCAL") }
+                    if let h = p.avg_hr { stat("\(Int(h))", "Ø PULS") }
+                }
+                HStack(spacing: 10) {
+                    Button(p.my_kudos ? "👏 \(p.kudos)" : "👏 KUDOS \(p.kudos > 0 ? "\(p.kudos)" : "")") {
+                        Task { await cloud.toggleKudos(p); await load() }
+                    }.buttonStyle(HUDButtonStyle(active: p.my_kudos))
+                    Button("💬 \(p.comments)") { open = p }.buttonStyle(HUDButtonStyle())
+                    if p.user_id == cloud.session?.userID {
+                        Button("🗑") { Task { await cloud.deletePost(p); await load() } }.buttonStyle(HUDButtonStyle()).frame(width: 56)
+                    }
+                }
+            }
+        }
+    }
+
+    private func stat(_ v: String, _ l: String) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text(v).font(HUDFont.display(14)).foregroundColor(.white)
+            Text(l).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+        }
+    }
+}
+
+struct CommentsView: View {
+    let post: FeedPost
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @State private var items: [FeedComment] = []
+    @State private var text = ""
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            VStack(alignment: .leading, spacing: 10) {
+                HStack {
+                    Text("KOMMENTARE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                    Spacer()
+                    Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                }
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 8) {
+                        if items.isEmpty { Text("Noch keine Kommentare.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
+                        ForEach(items) { c in
+                            Panel {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("\(cloud.name(of: c.user_id)) · \(Social.ago(c.created_at))").font(HUDFont.mono(10)).foregroundColor(pal.accent)
+                                    Text(c.body).font(HUDFont.body(15))
+                                }
+                            }
+                        }
+                    }
+                }
+                HStack {
+                    TextField("Kommentar schreiben …", text: $text).textFieldStyle(.roundedBorder)
+                    Button("SENDEN") {
+                        let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
+                        guard !t.isEmpty else { return }
+                        text = ""
+                        Task { await cloud.comment(post, t); items = await cloud.comments(post) }
+                    }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 110)
+                }
+            }.padding(16)
+        }
+        .task { items = await cloud.comments(post) }
+    }
+}
+
+struct ChallengesView: View {
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var list: [Challenge] = []
+    @State private var standings: [String: [ChallengeRank]] = [:]
+    @State private var creating = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Button("＋ NEUE CHALLENGE") { creating = true }.buttonStyle(HUDButtonStyle(filled: true))
+                if list.isEmpty {
+                    Text("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
+                        .font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                }
+                ForEach(list) { c in card(c) }
+            }.padding(16)
+        }
+        .refreshable { await load() }
+        .task { await load() }
+        .sheet(isPresented: $creating, onDismiss: { Task { await load() } }) { NewChallengeView().environment(\.palette, pal) }
+    }
+
+    private func load() async {
+        list = await cloud.challenges()
+        for c in list { standings[c.id] = await cloud.standings(c) }
+    }
+
+    private func card(_ c: Challenge) -> some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 6) {
+                HStack {
+                    Text("🏆 \(c.title)").font(HUDFont.body(17, bold: true)).foregroundColor(.white)
+                    Spacer()
+                    Text(c.running ? "LÄUFT" : (Date() < c.start ? "STARTET BALD" : "BEENDET")).font(HUDFont.mono(10))
+                        .foregroundColor(c.running ? Palette.green : Palette.dim)
+                }
+                Text("\(c.metricLabel) · bis \(c.end.formatted(.dateTime.weekday(.abbreviated).day().month()))").font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                let rows = standings[c.id] ?? []
+                let top = rows.first?.total ?? 0
+                ForEach(rows) { r in
+                    HStack(spacing: 8) {
+                        Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 28, alignment: .leading)
+                        Text(r.user_id == cloud.session?.userID ? "Du" : r.name).font(HUDFont.body(15)).lineLimit(1)
+                        Spacer()
+                        Text(Social.value(r.total ?? 0, metric: c.metric)).font(HUDFont.display(14)).foregroundColor(.white)
+                    }
+                    GeometryReader { g in
+                        Capsule().fill(pal.accent.opacity(0.7)).frame(width: max(4, g.size.width * CGFloat((r.total ?? 0) / max(top, 1))), height: 4)
+                    }.frame(height: 4)
+                }
+                Button(c.creator == cloud.session?.userID ? "CHALLENGE LÖSCHEN" : "AUSTRETEN") {
+                    Task { await cloud.leaveChallenge(c); await load() }
+                }.buttonStyle(HUDButtonStyle())
+            }
+        }
+    }
+}
+
+struct NewChallengeView: View {
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @State private var title = "Wochen-Duell"
+    @State private var metric = "steps"
+    @State private var days = 7
+    @State private var picked = Set<String>()
+    @State private var busy = false
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack {
+                        Text("NEUE CHALLENGE").font(HUDFont.display(18, black: true)).foregroundColor(.white)
+                        Spacer()
+                        Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                    }
+                    TextField("Name", text: $title).textFieldStyle(.roundedBorder)
+                    Label2(text: "WAS ZÄHLT")
+                    Picker("", selection: $metric) { ForEach(Social.metrics, id: \.0) { Text($0.1).tag($0.0) } }.pickerStyle(.menu).tint(pal.accent)
+                    Stepper(value: $days, in: 1...60) { Text("Dauer: \(days) Tage").font(HUDFont.body(16)) }
+                    Label2(text: "FREUNDE EINLADEN")
+                    let ok = cloud.friends.filter { !$0.pending }
+                    if ok.isEmpty { Text("Füge zuerst unter Konto Freunde hinzu.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                    ForEach(ok) { f in
+                        Button {
+                            if picked.contains(f.id) { picked.remove(f.id) } else { picked.insert(f.id) }
+                        } label: {
+                            HStack {
+                                Text(picked.contains(f.id) ? "☑︎" : "☐").foregroundColor(pal.accent)
+                                Text(f.name).font(HUDFont.body(16)).foregroundColor(.white)
+                                Spacer()
+                            }.padding(.vertical, 4)
+                        }
+                    }
+                    Button(busy ? "…" : "CHALLENGE STARTEN") {
+                        busy = true
+                        Task {
+                            if await cloud.createChallenge(title: title, metric: metric, days: days, friends: Array(picked)) { dismiss() }
+                            busy = false
+                        }
+                    }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || title.isEmpty)
+                    if !cloud.status.isEmpty { Text(cloud.status).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
+                }.padding(16)
+            }
+        }
+        .task { await cloud.loadFriends() }
+    }
+}
+
+struct LiveFriendsView: View {
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var live: [LiveFriend] = []
+    @State private var region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: 51.2, longitude: 10.4), span: MKCoordinateSpan(latitudeDelta: 8, longitudeDelta: 8))
+    let timer = Timer.publish(every: 20, on: .main, in: .common).autoconnect()
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 12) {
+                Panel {
+                    Text("Hier siehst du Freunde, die gerade trainieren und ihren Standort freigegeben haben. Deinen eigenen Standort teilst du nur, wenn du beim GPS-Training „Live teilen“ einschaltest. Er wird beim Beenden gelöscht.")
+                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                }
+                Map(coordinateRegion: $region, annotationItems: live) { f in
+                    MapAnnotation(coordinate: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon)) {
+                        VStack(spacing: 2) {
+                            Text(Sports.by(f.sport ?? "run").icon).font(.system(size: 22))
+                            Text(f.name ?? "Freund").font(HUDFont.mono(10)).padding(3).background(.ultraThinMaterial, in: Capsule())
+                        }
+                    }
+                }
+                .frame(height: 300).clipShape(RoundedRectangle(cornerRadius: 18))
+                if live.isEmpty { Text("Gerade ist niemand live unterwegs.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
+                ForEach(live) { f in
+                    Panel {
+                        HStack {
+                            Text("\(Sports.by(f.sport ?? "run").icon) \(f.name ?? "Freund")").font(HUDFont.body(16, bold: true))
+                            Spacer()
+                            VStack(alignment: .trailing, spacing: 2) {
+                                if let m = f.meters { Text(String(format: "%.2f km", m / 1000)).font(HUDFont.display(14)) }
+                                Text((f.bpm.map { "♥ \($0) · " } ?? "") + Social.ago(f.updated_at)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                            }
+                        }
+                    }
+                }
+            }.padding(16)
+        }
+        .task { await load(fit: true) }
+        .onReceive(timer) { _ in Task { await load(fit: false) } }
+    }
+
+    private func load(fit: Bool) async {
+        live = await cloud.liveFriends()
+        if fit, let f = live.first {
+            region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon), span: MKCoordinateSpan(latitudeDelta: 0.08, longitudeDelta: 0.08))
+        }
+    }
+}
