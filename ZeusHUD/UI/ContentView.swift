@@ -7,6 +7,7 @@ struct ContentView: View {
     @State private var showScan = false
     @State private var showWorkout = false
     @State private var showStats = false
+    @State private var showReport = false
     @State private var shareURL: URL?
     @State private var newAlarm = Calendar.current.date(bySettingHour: 7, minute: 0, second: 0, of: Date())!
     @State private var newDays: UInt8 = 0
@@ -27,6 +28,7 @@ struct ContentView: View {
                     HStack(spacing: 10) {
                         Button("TRAINING") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
                         Button("STATISTIK") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("BERICHT") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
                     SectionTitle(text: "LIVE-WERTE")
                     liveGrid
@@ -59,6 +61,7 @@ struct ContentView: View {
         .fullScreenCover(isPresented: $showWorkout) {
             WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal)
         }
+        .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $shareURL) { ShareSheet(items: [$0]) }
         .onChange(of: w.bpm) { _ in beatToken += 1 }
@@ -273,6 +276,7 @@ struct ContentView: View {
                 noteToggle("Uhr-Akku unter 20 %", $notes.lowBattery)
                 noteToggle("Ruhepuls auffällig", $notes.restingWarn)
                 noteToggle("Schlafbericht am Morgen", $notes.sleepReport)
+                noteToggle("Wochenbericht am Montag", $notes.weeklyReport)
                 noteToggle("Schrittziel 10.000 erreicht", $notes.stepGoal)
                 noteToggle("Uhr getrennt", $notes.disconnect)
                 noteToggle("Apple Health aktualisiert", $notes.healthDone)

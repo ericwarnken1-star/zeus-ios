@@ -7,6 +7,8 @@ struct StatsView: View {
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var days = 7
+    @State private var fromHealth = false
+    @StateObject private var reader = HealthReader()
 
     struct DayValue: Identifiable { let day: Date; let value: Double; var id: Date { day } }
     struct DayRange: Identifiable { let day: Date; let lo: Double; let avg: Double; let hi: Double; var id: Date { day } }
@@ -16,6 +18,7 @@ struct StatsView: View {
     private var from: Date { cal.date(byAdding: .day, value: -(days - 1), to: cal.startOfDay(for: Date()))! }
 
     private var steps: [DayValue] {
+        if fromHealth { return reader.steps.map { DayValue(day: $0.day, value: $0.value) } }
         var sum: [Date: Double] = [:]
         for b in w.history.steps where b.t >= from {
             sum[cal.startOfDay(for: b.t), default: 0] += Double(b.steps)
@@ -23,6 +26,7 @@ struct StatsView: View {
         return sum.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
     }
     private var heart: [DayRange] {
+        if fromHealth { return reader.heart.map { DayRange(day: $0.day, lo: $0.lo, avg: $0.avg, hi: $0.hi) } }
         var groups: [Date: [Double]] = [:]
         for p in w.history.hr where p.t >= from {
             groups[cal.startOfDay(for: p.t), default: []].append(p.v)
@@ -36,6 +40,7 @@ struct StatsView: View {
     }
     /// Schlaf wird der Nacht zugeordnet, an deren Morgen er endet.
     private var sleep: [SleepDay] {
+        if fromHealth { return reader.sleep.map { SleepDay(day: $0.day, stage: $0.stage, hours: $0.hours) } }
         var out: [Date: [SleepStage: Double]] = [:]
         for s in w.history.sleep where s.end >= from {
             out[cal.startOfDay(for: s.end), default: [:]][s.stage, default: 0] += s.end.timeIntervalSince(s.start) / 3600
@@ -43,9 +48,16 @@ struct StatsView: View {
         return out.flatMap { d, m in m.map { SleepDay(day: d, stage: $0.key, hours: $0.value) } }.sorted { $0.day < $1.day }
     }
     private var resting: [DayValue] {
+        if fromHealth { return reader.resting.map { DayValue(day: $0.day, value: $0.value) } }
         var last: [Date: Double] = [:]
         for p in w.live.restingHR where p.t >= from { last[cal.startOfDay(for: p.t)] = p.v }
         return last.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
+    }
+    private var spo2: [DayValue] {
+        if fromHealth { return reader.spo2.map { DayValue(day: $0.day, value: $0.value) } }
+        var groups: [Date: [Double]] = [:]
+        for p in w.history.spo2 where p.t >= from { groups[cal.startOfDay(for: p.t), default: []].append(p.v) }
+        return groups.map { DayValue(day: $0.key, value: $0.value.reduce(0, +) / Double($0.value.count)) }.sorted { $0.day < $1.day }
     }
     private var sleepHoursPerNight: [Double] {
         var per: [Date: Double] = [:]
@@ -64,8 +76,18 @@ struct StatsView: View {
                         Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     HStack(spacing: 10) {
-                        Button("WOCHE") { days = 7 }.buttonStyle(HUDButtonStyle(active: days == 7))
-                        Button("MONAT") { days = 30 }.buttonStyle(HUDButtonStyle(active: days == 30))
+                        Button("UHR") { fromHealth = false }.buttonStyle(HUDButtonStyle(active: !fromHealth))
+                        Button("APPLE HEALTH") { fromHealth = true; reload() }.buttonStyle(HUDButtonStyle(active: fromHealth))
+                    }
+                    HStack(spacing: 10) {
+                        Button("WOCHE") { days = 7; reload() }.buttonStyle(HUDButtonStyle(active: days == 7))
+                        Button("MONAT") { days = 30; reload() }.buttonStyle(HUDButtonStyle(active: days == 30))
+                    }
+                    if fromHealth {
+                        HStack {
+                            if reader.loading { ProgressView().tint(pal.accent) }
+                            Text(reader.info).font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                        }
                     }
                     card("SCHRITTE", summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
                         Chart(steps) { BarMark(x: .value("Tag", $0.day, unit: .day), y: .value("Schritte", $0.value)).foregroundStyle(pal.accent) }
@@ -91,13 +113,30 @@ struct StatsView: View {
                         }
                         .chartYScale(domain: .automatic(includesZero: false))
                     }
-                    Text("Daten aus „VERLAUF HOLEN“. Je öfter du synchronisierst, desto vollständiger.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                    card("SPO₂ (Ø PRO TAG)", summary: avgText(spo2.map(\.value), unit: "%")) {
+                        Chart(spo2) {
+                            LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
+                            PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
+                        }
+                        .chartYScale(domain: .automatic(includesZero: false))
+                    }
+                    if fromHealth {
+                        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+                            StatTile(title: "Ø DISTANZ", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8)
+                            StatTile(title: "Ø AKTIV-KCAL", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600)
+                        }
+                    }
+                    Text(fromHealth ? "Apple Health fasst alle Quellen zusammen, z. B. Schritte vom iPhone und Werte der Uhr."
+                                    : "Daten aus „VERLAUF HOLEN“. Je öfter du synchronisierst, desto vollständiger.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
                 .padding(16)
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
     }
+
+    private func reload() { if fromHealth { Task { await reader.load(days: days) } } }
+    private func avg(_ d: [HealthReader.Day]) -> Double { d.isEmpty ? 0 : d.map(\.value).reduce(0, +) / Double(d.count) }
 
     private func avgText(_ v: [Double], unit: String, digits: Int = 0) -> String {
         guard !v.isEmpty else { return "keine Daten" }

@@ -14,6 +14,7 @@ final class Notifier: ObservableObject {
     @Published var disconnect: Bool { didSet { save() } }
     @Published var healthDone: Bool { didSet { save() } }
     @Published var restingWarn: Bool { didSet { save() } }
+    @Published var weeklyReport: Bool { didSet { save() } }
 
     private let d = UserDefaults.standard
     private var last: [String: Date] = [:]
@@ -29,13 +30,14 @@ final class Notifier: ObservableObject {
         disconnect = b("disconnect", false)
         healthDone = b("healthDone", false)
         restingWarn = b("restingWarn", true)
+        weeklyReport = b("weeklyReport", true)
     }
 
     private func save() {
         d.set(highHR, forKey: "zeus.n.highHR"); d.set(highHRLimit, forKey: "zeus.n.highHRLimit")
         d.set(lowBattery, forKey: "zeus.n.lowBattery"); d.set(sleepReport, forKey: "zeus.n.sleepReport")
         d.set(stepGoal, forKey: "zeus.n.stepGoal"); d.set(disconnect, forKey: "zeus.n.disconnect")
-        d.set(healthDone, forKey: "zeus.n.healthDone"); d.set(restingWarn, forKey: "zeus.n.restingWarn")
+        d.set(healthDone, forKey: "zeus.n.healthDone"); d.set(restingWarn, forKey: "zeus.n.restingWarn"); d.set(weeklyReport, forKey: "zeus.n.weeklyReport")
     }
 
     func requestPermission() {

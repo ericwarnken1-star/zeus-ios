@@ -497,6 +497,15 @@ final class WatchManager: NSObject, ObservableObject {
         syncInfo = "Fertig: \(history.hr.count) Pulswerte, \(history.steps.count) Schritt-Blöcke, \(history.sleep.count) Schlafabschnitte, \(history.spo2.count) SpO₂, \(history.stress.count) Stress."
         if autoHealth { exportToHealth() }
         sleepReport()
+        weeklyReport()
+    }
+
+    /// Montags eine Kurzfassung des Berichts als Mitteilung
+    private func weeklyReport() {
+        guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 2 else { return }
+        let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
+        guard !items.isEmpty else { return }
+        Notifier.shared.postOncePerDay("Dein Wochenbericht", InsightEngine.headline(items), id: "weekly")
     }
 
     private func sleepReport() {

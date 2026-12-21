@@ -43,7 +43,7 @@ targets:
           - JetBrainsMono-Regular.ttf
           - JetBrainsMono-SemiBold.ttf
         NSBluetoothAlwaysUsageDescription: ZEUS HUD verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
-        NSHealthShareUsageDescription: ZEUS HUD prüft, welche Werte schon in Apple Health liegen.
+        NSHealthShareUsageDescription: ZEUS HUD zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik an.
         NSHealthUpdateUsageDescription: ZEUS HUD speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr in Apple Health.
     settings:
       base:

@@ -27,7 +27,7 @@ final class HealthExporter {
 
     func requestAuthorization() async throws {
         guard isAvailable else { throw NSError(domain: "Zeus", code: 1, userInfo: [NSLocalizedDescriptionKey: "Apple Health ist auf diesem Gerät nicht verfügbar"]) }
-        try await store.requestAuthorization(toShare: writeTypes, read: [])
+        try await store.requestAuthorization(toShare: writeTypes, read: HealthReader.readTypes)
     }
 
     private var lastExportKey = "zeus.health.lastExport"
