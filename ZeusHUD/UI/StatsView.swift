@@ -81,7 +81,7 @@ struct StatsView: View {
                     }
                     HStack(spacing: 10) {
                         Button("WOCHE") { days = 7; reload() }.buttonStyle(HUDButtonStyle(active: days == 7))
-                        Button("MONAT") { days = 30; reload() }.buttonStyle(HUDButtonStyle(active: days == 30))
+                        Button(Pro.shared.isPro ? "MONAT" : "MONAT 🔒") { if Pro.shared.isPro { days = 30; reload() } else { Pro.shared.requirePro() } }.buttonStyle(HUDButtonStyle(active: days == 30))
                     }
                     if fromHealth {
                         HStack {

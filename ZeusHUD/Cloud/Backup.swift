@@ -20,13 +20,15 @@ final class Backup: ObservableObject {
 
     /// Beim Öffnen der App: sichern, wenn die letzte Sicherung älter als ein Tag ist
     func autoIfDue() {
-        guard auto, Cloud.shared.loggedIn, !UserDefaults.standard.bool(forKey: "screenshots") else { return }
+        guard auto, Cloud.shared.loggedIn, Pro.shared.isPro, Consent.shared.health, !UserDefaults.standard.bool(forKey: "screenshots") else { return }
         if let l = last, Date().timeIntervalSince(l) < 86_400 { return }
         Task { await backupNow() }
     }
 
     func backupNow() async {
         guard let path else { status = "Bitte zuerst anmelden."; return }
+        guard Pro.shared.isPro else { status = "Die Cloud-Sicherung gehört zu DigiFit Pro."; return }
+        guard Consent.shared.allowsUpload() else { status = "Ohne deine Einwilligung wird nichts hochgeladen (Mehr › Datenschutz)."; return }
         busy = true; defer { busy = false }
         var files: [String: String] = [:]
         let names = (try? FileManager.default.contentsOfDirectory(atPath: docs.path)) ?? []

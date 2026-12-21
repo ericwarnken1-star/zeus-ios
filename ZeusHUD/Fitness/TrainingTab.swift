@@ -57,8 +57,8 @@ struct TrainingTab: View {
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showStrength) { StrengthView().environment(\.palette, pal) }
-        .sheet(isPresented: $showRoutes) { RoutesView().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
         .onAppear {
             readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,

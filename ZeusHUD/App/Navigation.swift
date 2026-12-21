@@ -11,7 +11,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case coach
     case stimmung, zyklus, medis
     case freunde, konto, wusel
-    case importieren, aussehen, alle, backup
+    case importieren, aussehen, alle, backup, pro, datenschutz
 
     var id: String { rawValue }
 
@@ -51,6 +51,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .aussehen: return "Aussehen"
         case .alle: return "Alle Funktionen"
         case .backup: return "Sicherung"
+        case .pro: return "DigiFit Pro"
+        case .datenschutz: return "Datenschutz"
         }
     }
 
@@ -90,6 +92,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .aussehen: return "paintbrush.fill"
         case .alle: return "square.grid.3x3.fill"
         case .backup: return "arrow.clockwise.icloud.fill"
+        case .pro: return "crown.fill"
+        case .datenschutz: return "hand.raised.fill"
         }
     }
 
@@ -108,6 +112,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x3c9fae)
         case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x6b6f7a)
         case .backup: return Color(hex: 0x3a8ee6)
+        case .pro: return Color(hex: 0xe8a530)
+        case .datenschutz: return Color(hex: 0x5a6f8f)
         }
     }
 
@@ -142,6 +148,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .importieren: return "apple health strava garmin gpx csv vergangenheit"
         case .aussehen: return "design farben herz stil hell dunkel schrift größe kontrast lesbarkeit"
         case .backup: return "datensicherung backup wiederherstellen"
+        case .pro: return "abo kaufen premium preis kündigen free"
+        case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren"
         default: return ""
         }
     }
@@ -152,7 +160,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto, .alle]
+        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto, .pro, .datenschutz, .alle]
         default: return []
         }
     }
@@ -230,7 +238,12 @@ final class Router: ObservableObject {
 struct DestView: View {
     let dest: Dest
     @Binding var style: HeartStyle
+    @ObservedObject private var pro = Pro.shared
+    init(dest: Dest, style: Binding<HeartStyle>) { self.dest = dest; self._style = style }
     var body: some View {
+        if pro.allows(dest) { content } else { ProView(feature: dest.title) }
+    }
+    @ViewBuilder private var content: some View {
         switch dest {
         case .fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr: FolderView(folder: dest)
         case .tagesform: ProgressTab()
@@ -255,6 +268,8 @@ struct DestView: View {
         case .aussehen: DesignView(style: $style)
         case .alle: AllFunctionsView()
         case .backup: BackupView()
+        case .pro: ProView()
+        case .datenschutz: PrivacyView()
         case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }
@@ -286,6 +301,7 @@ struct RoundTile: View {
                 }
                 .frame(width: size, height: size)
                 .overlay(Circle().stroke(Color.white.opacity(0.25), lineWidth: 1))
+                .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
                 .shadow(color: dest.color.opacity(0.45), radius: 8, y: 3)
                 Text(dest.title).font(.system(size: TextScale.f * 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
                     .lineLimit(1).minimumScaleFactor(0.75)

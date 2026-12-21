@@ -59,14 +59,18 @@ struct AccountView: View {
                         .buttonStyle(HUDButtonStyle())
                 }
                 .disabled(email.isEmpty || password.count < 6 || cloud.busy)
-                Text("Mit Konto werden deine Daten gesichert, du kannst Freunde hinzufügen, in Ranglisten antreten und den KI-Coach nutzen.")
+                Text("Mit Konto kannst du den KI-Coach nutzen und mit Pro deine Daten sichern, Freunde hinzufügen und in Ranglisten antreten. Mit der Registrierung akzeptierst du die AGB und hast die Datenschutzerklärung gelesen.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                LegalLinks()
             }
         }
     }
 
     private func afterLogin() async {
         guard cloud.loggedIn else { return }
+        await Pro.shared.refresh()
+        await Moderation.shared.load()
+        Consent.shared.askHealthIfNeeded()
         username = cloud.profile?.username ?? ""
         displayName = cloud.profile?.display_name ?? ""
         await cloud.sync(history: w.history, live: w.live, full: true)
@@ -96,10 +100,24 @@ struct AccountView: View {
         if cloud.profile?.username == nil {
             Text("Leg einen Benutzernamen fest, damit Freunde dich finden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
         }
-        SectionTitle(text: "RANGLISTE")
-        leaderboard
-        SectionTitle(text: "FREUNDE")
-        friendsPanel
+        if Pro.shared.isPro {
+            SectionTitle(text: "RANGLISTE")
+            leaderboard
+            SectionTitle(text: "FREUNDE")
+            friendsPanel
+        } else {
+            Button { Pro.shared.requirePro() } label: {
+                Panel {
+                    HStack {
+                        Image(systemName: "lock.fill").foregroundColor(pal.accent)
+                        Text("Freunde und Ranglisten gibt es mit DigiFit Pro.").font(HUDFont.body(15)).foregroundColor(Palette.text)
+                        Spacer()
+                        Image(systemName: "chevron.right").foregroundColor(Palette.dim)
+                    }
+                }
+            }.buttonStyle(.plain)
+        }
+        LegalLinks()
     }
 
     private var leaderboard: some View {
@@ -116,7 +134,7 @@ struct AccountView: View {
                     }
                 }
                 if ranks.isEmpty { Text("Noch keine Werte. Sichere deine Daten und lade Freunde ein.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                ForEach(ranks) { r in
+                ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                     HStack {
                         Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 30, alignment: .leading)
                         Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
@@ -242,7 +260,7 @@ struct CoachTab: View {
             ForEach(quick, id: \.self) { q in
                 Button(q) { send(q) }.buttonStyle(HUDButtonStyle()).disabled(!cloud.loggedIn || sending)
             }
-            Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic) geschickt, nicht gespeichert und nicht zum Training genutzt.")
+            Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic, USA) geschickt. Anthropic nutzt sie nicht zum Training; sie können dort bis zu 30 Tage gespeichert werden.")
                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
         }
     }

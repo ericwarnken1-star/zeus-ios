@@ -1,0 +1,280 @@
+import SwiftUI
+
+// MARK: - Rechtstexte
+
+enum Legal {
+    static let impressum = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/impressum.html")!
+    static let datenschutz = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/datenschutz.html")!
+    static let agb = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/agb.html")!
+    /// Server-Funktion zum Löschen des Kontos (wird vom Server-Teil bereitgestellt)
+    static let deleteRPC = "/rest/v1/rpc/delete_account"
+}
+
+/// Drei Links in einer Zeile: Datenschutz · AGB · Impressum
+struct LegalLinks: View {
+    @Environment(\.palette) var pal
+    var body: some View {
+        HStack(spacing: 14) {
+            Link("Datenschutz", destination: Legal.datenschutz)
+            Link("AGB", destination: Legal.agb)
+            Link("Impressum", destination: Legal.impressum)
+        }
+        .font(HUDFont.body(13, bold: true)).foregroundColor(pal.accent)
+    }
+}
+
+// MARK: - Einwilligungen
+
+/// Einwilligungen: nichts ist vorangekreuzt, alles widerrufbar
+@MainActor
+final class Consent: ObservableObject {
+    static let shared = Consent()
+    enum Kind: String, Identifiable { case health, ai; var id: String { rawValue } }
+
+    /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
+    @Published var health: Bool { didSet { d.set(health, forKey: "consent.health"); d.set(true, forKey: "consent.health.asked") } }
+    /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
+    @Published var ai: Bool { didSet { d.set(ai, forKey: "consent.ai"); d.set(true, forKey: "consent.ai.asked") } }
+    @Published var ask: Kind?
+
+    private let d = UserDefaults.standard
+    private init() {
+        health = d.bool(forKey: "consent.health")
+        ai = d.bool(forKey: "consent.ai")
+    }
+
+    var healthAsked: Bool { d.bool(forKey: "consent.health.asked") }
+
+    /// Angemeldet, aber noch nie gefragt (auch bestehende Konten): einmal fragen
+    func askHealthIfNeeded() {
+        if Cloud.shared.loggedIn && !healthAsked && !Screenshots.active && ask == nil { ask = .health }
+    }
+
+    /// Vor dem Upload: true nur mit Einwilligung
+    func allowsUpload() -> Bool {
+        if Screenshots.active { return true }
+        if !health && !healthAsked { askHealthIfNeeded() }
+        return health
+    }
+
+    /// Vor Coach, Wochenplan und Foto-Erkennung
+    func allowsAI() -> Bool {
+        if ai || Screenshots.active { return true }
+        ask = .ai
+        return false
+    }
+}
+
+struct ConsentSheet: View {
+    let kind: Consent.Kind
+    @ObservedObject private var consent = Consent.shared
+    @Environment(\.palette) var pal
+    @Environment(\.dismiss) var dismiss
+    @State private var checked = false
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    Image(systemName: kind == .health ? "lock.shield.fill" : "sparkles")
+                        .font(.system(size: 44)).foregroundColor(pal.accent).padding(.top, 20)
+                    Text(kind == .health ? "Gesundheitsdaten sichern" : "KI-Coach nutzen")
+                        .font(HUDFont.display(22, black: true)).foregroundColor(Palette.text)
+                    Text(kind == .health ? healthText : aiText).font(HUDFont.body(15)).foregroundColor(Palette.text)
+                    Toggle(isOn: $checked) {
+                        Text(kind == .health
+                             ? "Ich willige ein, dass meine Gesundheitsdaten (Puls, SpO₂, Schlaf, Schritte, Trainings) auf dem DigiFit-Server gespeichert werden."
+                             : "Ich willige ein, dass meine Fragen, Fotos und zusammengefassten Gesundheitswerte zur Beantwortung an Anthropic in den USA übermittelt werden.")
+                            .font(HUDFont.body(14, bold: true))
+                    }
+                    .tint(pal.accent)
+                    Text("Du kannst die Einwilligung jederzeit unter Mehr › Datenschutz widerrufen.")
+                        .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                    LegalLinks()
+                    Button("ZUSTIMMEN") {
+                        if kind == .health { consent.health = true } else { consent.ai = true }
+                        consent.ask = nil; dismiss()
+                    }
+                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
+                    Button("NICHT JETZT") {
+                        if kind == .health { consent.health = false } else { consent.ai = false }
+                        consent.ask = nil; dismiss()
+                    }
+                    .buttonStyle(HUDButtonStyle())
+                }
+                .padding(20).frame(maxWidth: 560).frame(maxWidth: .infinity)
+            }
+        }
+        .interactiveDismissDisabled()
+    }
+
+    private var healthText: String {
+        "Für Sicherung, Freunde, Ranglisten und Wusel werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklusdaten werden nie hochgeladen."
+    }
+    private var aiText: String {
+        "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (Durchschnitte, keine Einzelmessungen) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+    }
+}
+
+// MARK: - Datenschutz-Seite
+
+struct PrivacyView: View {
+    @ObservedObject private var consent = Consent.shared
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) var pal
+    @State private var confirmDelete = false
+    @State private var deleting = false
+    @State private var msg = ""
+
+    var body: some View {
+        ZStack {
+            HUDBackground()
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    Text("DATENSCHUTZ & RECHTLICHES").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                    Panel {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Label2(text: "RECHTSTEXTE")
+                            Link(destination: Legal.datenschutz) { row("hand.raised.fill", "Datenschutzerklärung") }
+                            Link(destination: Legal.agb) { row("doc.text.fill", "AGB") }
+                            Link(destination: Legal.impressum) { row("building.2.fill", "Impressum") }
+                        }
+                    }
+                    Panel {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Label2(text: "EINWILLIGUNGEN")
+                            Toggle(isOn: $consent.health) {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("Gesundheitsdaten auf dem Server").font(HUDFont.body(15))
+                                    Text("Sicherung, Freunde, Ranglisten, Feed, Wusel. Aus = es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                }
+                            }.tint(pal.accent)
+                            Toggle(isOn: $consent.ai) {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("KI über Anthropic (USA)").font(HUDFont.body(15))
+                                    Text("Coach, Wochenplan, Essen-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                }
+                            }.tint(pal.accent)
+                            Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")
+                                .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                        }
+                    }
+                    if cloud.loggedIn {
+                        Panel {
+                            VStack(alignment: .leading, spacing: 10) {
+                                Label2(text: "KONTO LÖSCHEN")
+                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein laufendes Pro-Abo bitte vorher unter „Abo verwalten“ kündigen. Die Daten auf deinem iPhone bleiben.")
+                                    .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                                Button(deleting ? "WIRD GELÖSCHT …" : "KONTO ENDGÜLTIG LÖSCHEN") { confirmDelete = true }
+                                    .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
+                            }
+                        }
+                    }
+                    if !msg.isEmpty { Text(msg).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                }
+                .padding(16).padding(.bottom, 60)
+            }
+        }
+        .confirmationDialog("Konto wirklich löschen? Das gilt auch für Wusel und kann nicht rückgängig gemacht werden.",
+                            isPresented: $confirmDelete, titleVisibility: .visible) {
+            Button("Konto löschen", role: .destructive) { Task { await deleteAccount() } }
+            Button("Abbrechen", role: .cancel) {}
+        }
+    }
+
+    private func row(_ sym: String, _ t: String) -> some View {
+        HStack {
+            Image(systemName: sym).frame(width: 24).foregroundColor(pal.accent)
+            Text(t).font(HUDFont.body(15)).foregroundColor(Palette.text)
+            Spacer()
+            Image(systemName: "arrow.up.right.square").foregroundColor(Palette.dim)
+        }
+    }
+
+    private func deleteAccount() async {
+        deleting = true; msg = ""
+        defer { deleting = false }
+        do {
+            _ = try await cloud.raw(Legal.deleteRPC, method: "POST", body: [String: Any]())
+            cloud.signOut()
+            Pro.shared.clear()
+            msg = "Dein Konto wurde gelöscht."
+        } catch {
+            msg = "Löschen ging nicht: \(error.localizedDescription)"
+        }
+    }
+}
+
+// MARK: - Melden und Blockieren
+
+@MainActor
+final class Moderation: ObservableObject {
+    static let shared = Moderation()
+    @Published private(set) var blocked: Set<String> = Set(UserDefaults.standard.stringArray(forKey: "blocked.users") ?? [])
+
+    func isBlocked(_ uid: String?) -> Bool { uid.map { blocked.contains($0) } ?? false }
+
+    func load() async {
+        guard Cloud.shared.loggedIn,
+              let d = try? await Cloud.shared.raw("/rest/v1/user_blocks?select=blocked"),
+              let rows = try? JSONDecoder().decode([[String: String]].self, from: d) else { return }
+        blocked = Set(rows.compactMap { $0["blocked"] })
+        save()
+    }
+
+    func block(_ uid: String) async {
+        blocked.insert(uid); save()
+        _ = try? await Cloud.shared.raw("/rest/v1/user_blocks", method: "POST", body: ["blocked": uid], prefer: "resolution=ignore-duplicates,return=minimal")
+        Router.shared.flash("Nutzer blockiert")
+    }
+
+    func unblock(_ uid: String) async {
+        blocked.remove(uid); save()
+        _ = try? await Cloud.shared.raw("/rest/v1/user_blocks?blocked=eq.\(uid)", method: "DELETE")
+    }
+
+    func report(kind: String, targetID: String, user: String?, reason: String) async {
+        var row: [String: Any] = ["kind": kind, "target_id": targetID, "reason": reason]
+        if let user { row["target_user"] = user }
+        _ = try? await Cloud.shared.raw("/rest/v1/content_reports", method: "POST", body: row, prefer: "return=minimal")
+        Router.shared.flash("Danke, wir prüfen das")
+    }
+
+    private func save() { UserDefaults.standard.set(Array(blocked), forKey: "blocked.users") }
+}
+
+/// „…“-Menü zum Melden und Blockieren (kind: route, comment, post, name)
+struct ReportMenu: View {
+    let kind: String
+    let targetID: String
+    let user: String?
+    @State private var askReason = false
+    @State private var askBlock = false
+    @Environment(\.palette) var pal
+    static let reasons = ["Beleidigend oder Hass", "Spam oder Werbung", "Unangemessener Inhalt", "Falsche oder gefährliche Angaben"]
+
+    var body: some View {
+        if user == nil || user != Cloud.shared.session?.userID {
+            Menu {
+                Button { askReason = true } label: { Label("Melden", systemImage: "flag") }
+                if user != nil {
+                    Button(role: .destructive) { askBlock = true } label: { Label("Nutzer blockieren", systemImage: "hand.raised") }
+                }
+            } label: {
+                Image(systemName: "ellipsis.circle").font(.system(size: 18)).foregroundColor(Palette.dim).padding(4)
+            }
+            .confirmationDialog("Warum meldest du das?", isPresented: $askReason, titleVisibility: .visible) {
+                ForEach(Self.reasons, id: \.self) { r in
+                    Button(r) { Task { await Moderation.shared.report(kind: kind, targetID: targetID, user: user, reason: r) } }
+                }
+                Button("Abbrechen", role: .cancel) {}
+            }
+            .confirmationDialog("Diesen Nutzer blockieren? Du siehst dann keine Beiträge, Kommentare und Routen mehr von dieser Person.",
+                                isPresented: $askBlock, titleVisibility: .visible) {
+                Button("Blockieren", role: .destructive) { if let user { Task { await Moderation.shared.block(user) } } }
+                Button("Abbrechen", role: .cancel) {}
+            }
+        }
+    }
+}

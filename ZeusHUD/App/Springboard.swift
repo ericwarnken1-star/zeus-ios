@@ -432,6 +432,7 @@ struct AppIcon: View {
                     }
                 }
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
+                .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
                 if showLabel {
                     Text(dest.title).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text)
                         .lineLimit(1).minimumScaleFactor(0.75)
@@ -553,7 +554,7 @@ struct HeartWidget: View {
                 HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(w.bpm.map(String.init) ?? "--")
-                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * large ? 50 : 36, weight: .heavy, design: .rounded))
+                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 50 : 36), weight: .heavy, design: .rounded))
                         .foregroundColor(Palette.text).shadow(color: pal.accent.opacity(0.6), radius: 10)
                     Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold, design: .rounded)).foregroundColor(pal.accent)
                 }
@@ -735,7 +736,7 @@ struct WidgetTile: View {
 
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
-            Text(v).font(.system(size: TextScale.f * size == .small ? 28 : 32, weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
+            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
             Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.dim).lineLimit(1)
         }
     }

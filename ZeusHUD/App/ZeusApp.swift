@@ -24,7 +24,13 @@ struct ZeusApp: App {
                 .fullScreenCover(isPresented: Binding(get: { !onboarded && !Screenshots.active }, set: { if !$0 { onboarded = true } })) {
                     OnboardingView().environment(\.palette, pal)
                 }
-                .onChange(of: phase) { p in if p == .active { Backup.shared.autoIfDue(); WidgetBridge.push(watch) } }
+                .onChange(of: phase) { p in
+                    if p == .active {
+                        WidgetBridge.push(watch)
+                        Task { await Pro.shared.refresh(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
+                    }
+                }
+                .task { await Pro.shared.refresh(); await Moderation.shared.load() }
         }
     }
 }
@@ -35,6 +41,8 @@ struct RootTabs: View {
     @Environment(\.palette) var pal
     @Binding var style: HeartStyle
     @ObservedObject private var router = Router.shared
+    @ObservedObject private var pro = Pro.shared
+    @ObservedObject private var consent = Consent.shared
 
     var body: some View {
         if let screen = Screenshots.screen { Screenshots.view(screen, style: $style) } else { tabs }
@@ -55,6 +63,8 @@ struct RootTabs: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar() }
             .overlay { if router.switcher { SwitcherView().transition(.opacity) } }
+            .sheet(isPresented: $pro.paywall) { ProView(showClose: true).environmentObject(w).environment(\.palette, pal) }
+            .sheet(item: $consent.ask) { ConsentSheet(kind: $0).environment(\.palette, pal) }
             .fullScreenCover(item: $router.cover) { d in
                 Group {
                     switch d {

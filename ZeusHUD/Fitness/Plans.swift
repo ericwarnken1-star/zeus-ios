@@ -143,10 +143,10 @@ struct PlanCard: View {
                 }
             }
         }
-        .sheet(isPresented: $showPicker) { PlanPicker().environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showPicker) { ProGate("Trainingspläne") { PlanPicker() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $runSession) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $gymLog) { StrengthView().environment(\.palette, pal) }
+        .sheet(isPresented: $gymLog) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
     }
 
     private func open(_ s: PlanSession) {

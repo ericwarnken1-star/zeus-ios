@@ -122,7 +122,7 @@ extension Cloud {
     // Feed
     func feed() async -> [FeedPost] { await decode([FeedPost].self, "/rest/v1/rpc/feed", method: "POST", body: ["lim": 50]) ?? [] }
     func postToFeed(sport: String, title: String, start: Date, seconds: Int, meters: Double?, kcal: Double, avgHR: Double?) {
-        guard loggedIn, Social.shareToFeed else { return }
+        guard loggedIn, Social.shareToFeed, Pro.shared.isPro, Consent.shared.allowsUpload() else { return }
         var row: [String: Any] = ["client_id": "\(sport)-\(Int(start.timeIntervalSince1970))", "sport": sport, "title": String(title.prefix(80)),
                                   "duration_s": seconds, "kcal": kcal]
         if let meters, meters > 0 { row["distance_m"] = meters }
@@ -215,7 +215,7 @@ struct FeedView: View {
                     Toggle(isOn: $share) {
                         VStack(alignment: .leading, spacing: 2) {
                             Text("Meine Trainings im Feed zeigen").font(HUDFont.body(16))
-                            Text("Nur deine Freunde sehen Sportart, Dauer, Distanz und kcal. Keine Karte, kein Standort.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                            Text("Nur deine Freunde sehen Sportart, Dauer, Distanz, kcal und deinen Durchschnittspuls. Keine Karte, kein Standort.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
                     }.tint(pal.accent).onChange(of: share) { Social.shareToFeed = $0 }
                 }
@@ -224,7 +224,7 @@ struct FeedView: View {
                     Text("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.")
                         .font(HUDFont.body(15)).foregroundColor(Palette.dim)
                 }
-                ForEach(posts) { p in card(p) }
+                ForEach(posts.filter { !Moderation.shared.isBlocked($0.user_id) }) { p in card(p) }
             }.padding(16)
         }
         .refreshable { await load() }
@@ -242,6 +242,7 @@ struct FeedView: View {
                     Text("\(sp.icon) \(p.user_id == cloud.session?.userID ? "Du" : (p.name ?? "Freund"))").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
                     Spacer()
                     Text(Social.ago(p.created_at)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                    ReportMenu(kind: "post", targetID: p.id, user: p.user_id)
                 }
                 Text(p.title ?? sp.name).font(HUDFont.body(15)).foregroundColor(pal.accent)
                 HStack(spacing: 14) {
@@ -291,10 +292,14 @@ struct CommentsView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 8) {
                         if items.isEmpty { Text("Noch keine Kommentare.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
-                        ForEach(items) { c in
+                        ForEach(items.filter { !Moderation.shared.isBlocked($0.user_id) }) { c in
                             Panel {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text("\(cloud.name(of: c.user_id)) · \(Social.ago(c.created_at))").font(HUDFont.mono(10)).foregroundColor(pal.accent)
+                                    HStack {
+                                        Text("\(cloud.name(of: c.user_id)) · \(Social.ago(c.created_at))").font(HUDFont.mono(10)).foregroundColor(pal.accent)
+                                        Spacer()
+                                        ReportMenu(kind: "comment", targetID: c.id, user: c.user_id)
+                                    }
                                     Text(c.body).font(HUDFont.body(15))
                                 }
                             }

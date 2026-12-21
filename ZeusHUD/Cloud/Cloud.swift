@@ -33,6 +33,9 @@ final class Cloud: ObservableObject {
 
     private func request(_ path: String, method: String = "GET", body: Data? = nil, auth: Bool = true,
                          headers: [String: String] = [:]) async throws -> Data {
+        if path.hasPrefix("/functions/v1/coach") && !Consent.shared.allowsAI() {
+            throw CloudError(message: "Bitte zuerst der Übermittlung an Anthropic zustimmen.")
+        }
         if auth { try await refreshIfNeeded() }
         var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
         r.httpMethod = method
@@ -49,6 +52,13 @@ final class Cloud: ObservableObject {
             let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
                 ?? (obj?["message"] as? String) ?? "Serverfehler \(code)"
             if code == 401 && auth && path.hasPrefix("/rest") { session = nil; Keychain.save(nil) }
+            if code == 429 && path.hasPrefix("/functions/v1/coach") {
+                let lim = (obj?["limit"] as? Int) ?? (Pro.shared.isPro ? Pro.proCoachPerDay : Pro.freeCoachPerDay)
+                Pro.shared.coachLimitReached()
+                throw CloudError(message: Pro.shared.isPro
+                    ? "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag. Morgen geht es weiter."
+                    : "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag mit Free. Mit Pro sind es \(Pro.proCoachPerDay).")
+            }
             throw CloudError(message: Self.german(msg))
         }
         return data
@@ -119,6 +129,7 @@ final class Cloud: ObservableObject {
         }
         session = nil; profile = nil; friends = []
         Keychain.save(nil)
+        Pro.shared.clear()
         status = "Abgemeldet."
     }
 
@@ -175,6 +186,8 @@ final class Cloud: ObservableObject {
     /// Lädt alles hoch, was seit dem letzten Sync dazugekommen ist (1 Tag Überlappung, Server verhindert Dubletten)
     func sync(history h: HistoryData, live: LiveLog, full: Bool = false) async {
         guard loggedIn else { return }
+        guard Pro.shared.isPro else { status = "Die Cloud-Sicherung gehört zu DigiFit Pro."; return }
+        guard Consent.shared.allowsUpload() else { status = "Ohne deine Einwilligung wird nichts hochgeladen (Mehr › Datenschutz)."; return }
         let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-86_400)
         await run {
             var samples: [[String: Any]] = []
@@ -197,7 +210,7 @@ final class Cloud: ObservableObject {
 
     /// Training hochladen (für Ranglisten nach Trainingsminuten und Kalorien)
     func uploadWorkout(kind: String, start: Date, end: Date, kcal: Double, avgHR: Int?, maxHR: Int?, meters: Double?) {
-        guard loggedIn else { return }
+        guard loggedIn, Pro.shared.isPro, Consent.shared.allowsUpload() else { return }
         var row: [String: Any] = ["client_id": "\(kind)-\(Int(start.timeIntervalSince1970))", "kind": kind,
                                   "started_at": ts(start), "ended_at": ts(end), "duration_s": Int(end.timeIntervalSince(start)), "kcal": kcal]
         // Alle Felder immer mitsenden (leer = null), sonst lehnt der Server gemischte Uploads ab

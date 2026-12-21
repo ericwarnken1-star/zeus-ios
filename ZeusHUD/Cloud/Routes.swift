@@ -202,7 +202,7 @@ struct RoutesView: View {
                             Text("Noch keine Routen in deiner Nähe. Lauf oder fahr eine Strecke mit GPS und teile sie danach, dann bist du der Erste!")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
-                        ForEach(routes) { r in row(r) }
+                        ForEach(routes.filter { !Moderation.shared.isBlocked($0.creator) }) { r in row(r) }
                     }
                     Text("Geteilte Routen sehen alle mit DigiFit-Konto (oder nur Freunde, wenn du das wählst). Start und Ziel werden beim Teilen standardmäßig um 200 m gekürzt, damit deine Adresse geschützt bleibt.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
@@ -274,6 +274,8 @@ struct RouteDetail: View {
                         Text("\(route.icon) \(route.kindLabel)")
                         Text(String(format: "%.2f km", route.distance_m / 1000))
                         if let n = route.creator_name { Text("von \(n)") }
+                        Spacer()
+                        ReportMenu(kind: "route", targetID: route.id, user: route.creator)
                     }
                     .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                     if let d = route.description, !d.isEmpty { Text(d).font(HUDFont.body(15)) }
@@ -291,7 +293,7 @@ struct RouteDetail: View {
                     }
                     SectionTitle(text: "BESTENLISTE")
                     if ranks.isEmpty { Text("Noch keine Zeiten. Hol dir den Rekord!").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                    ForEach(ranks) { r in
+                    ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                         HStack {
                             Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)
                             Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
@@ -299,6 +301,7 @@ struct RouteDetail: View {
                             Spacer()
                             Text(durationText(r.best_s)).font(HUDFont.mono(13))
                             Text("\(r.attempts)×").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                            ReportMenu(kind: "name", targetID: r.user_id, user: r.user_id)
                         }
                     }
                     if route.creator == cloud.session?.userID {
