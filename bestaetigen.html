@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Abo sofort beenden – DigiFit</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="recht.css">
+</head>
+<body>
+<main>
+<nav aria-label="Seiten"><a href="download.html">DigiFit</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+<h1>Abo sofort beenden</h1>
+<div id="ask">
+  <p>Du hast deinen Vertrag über <b>DigiFit Pro</b> widerrufen oder fristlos gekündigt. Mit dem Knopf beendest du das Abo sofort. DigiFit Pro ist danach nicht mehr aktiv.</p>
+  <p class="err" id="verr" role="alert"></p>
+  <button type="button" class="go" id="yes">Jetzt beenden</button>
+  <p class="note">Warst du das nicht? Dann schließ diese Seite und antworte auf die E-Mail.</p>
+</div>
+<section class="done" id="vdone" hidden tabindex="-1" aria-live="polite"><h2 style="margin-top:0">Erledigt</h2><p id="msg"></p></section>
+</main>
+<script>
+(() => {
+  const token = location.hash.slice(1), btn = document.getElementById('yes'), err = document.getElementById('verr');
+  history.replaceState(null, '', location.pathname);
+  if (!/^[0-9a-f]{64}$/.test(token)) { btn.hidden = true; err.textContent = 'Der Link ist unvollständig. Bitte öffne ihn noch einmal aus der E-Mail.'; return; }
+  btn.addEventListener('click', async () => {
+    btn.disabled = true; err.textContent = '';
+    try {
+      const r = await fetch('https://lysvcbekyxsykoyhclse.supabase.co/functions/v1/contract-request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'confirm', token }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || 'Das hat gerade nicht geklappt. Bitte versuch es noch einmal.');
+      document.getElementById('ask').hidden = true;
+      document.getElementById('msg').textContent = j.message;
+      const d = document.getElementById('vdone'); d.hidden = false; d.focus();
+    } catch (x) { err.textContent = x.message; btn.disabled = false; }
+  });
+})();
+</script>
+</body>
+</html>
