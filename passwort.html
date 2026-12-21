@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Neues Passwort – DigiFit</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="recht.css">
+<style>
+form{display:grid;gap:14px;max-width:440px;margin-top:18px}
+.show{display:flex;gap:8px;align-items:center;font-weight:400}
+.show input{width:auto;min-height:0}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Seiten"><a href="download.html">DigiFit</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+<h1>Neues Passwort</h1>
+<p id="state" class="note" aria-live="polite">Link wird geprüft …</p>
+
+<form id="f" hidden>
+  <p>Für <b id="who"></b></p>
+  <label>Neues Passwort <small>mindestens 8 Zeichen</small><input id="p1" type="password" autocomplete="new-password" minlength="8" required></label>
+  <label>Noch einmal <input id="p2" type="password" autocomplete="new-password" minlength="8" required></label>
+  <label class="show"><input type="checkbox" id="sh"> Passwort anzeigen</label>
+  <p class="err" id="err" role="alert"></p>
+  <button type="submit" class="go" id="go">Passwort speichern</button>
+</form>
+
+<section class="done" id="done" hidden tabindex="-1" aria-live="polite">
+  <h2 style="margin-top:0">Gespeichert</h2>
+  <p>Dein neues Passwort gilt ab sofort. Öffne jetzt die DigiFit-App und melde dich damit an. Es gilt auch für Wusel.</p>
+</section>
+
+<section id="bad" hidden>
+  <p class="err">Der Link ist ungültig oder abgelaufen. Ein Link funktioniert nur einmal und nur etwa eine Stunde lang.</p>
+  <p>Fordere in der App unter „Passwort vergessen“ einen neuen Link an und öffne die neueste E-Mail.</p>
+</section>
+</main>
+<script src="vendor/supabase-js-2.49.4/supabase.js"></script>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const sb = supabase.createClient('https://lysvcbekyxsykoyhclse.supabase.co', 'sb_publishable_-tNJBQok5I9hst-mBbW3EQ_SLPAlgwG',
+    { auth: { detectSessionInUrl: false, persistSession: false, autoRefreshToken: false } });
+  const q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
+  history.replaceState(null, '', location.pathname);   // Token aus der Adresszeile entfernen
+  const fail = msg => { $('state').hidden = true; $('bad').hidden = false; if (msg) $('bad').firstElementChild.textContent = msg; };
+
+  let user = null;
+  try {
+    if (h.get('error') || q.get('error')) return fail();
+    if (q.get('token_hash')) {                       // Mail-Vorlage mit {{ .TokenHash }}
+      const { data, error } = await sb.auth.verifyOtp({ token_hash: q.get('token_hash'), type: q.get('type') || 'recovery' });
+      if (error) return fail(); user = data.user;
+    } else if (h.get('access_token') && h.get('refresh_token')) {   // Standard-Link (implizit)
+      const { data, error } = await sb.auth.setSession({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token') });
+      if (error) return fail(); user = data.user;
+    } else if (q.get('code')) {                      // PKCE: geht nur im selben Browser, der den Link angefordert hat
+      const { data, error } = await sb.auth.exchangeCodeForSession(q.get('code'));
+      if (error) return fail('Dieser Link lässt sich nur in der App öffnen, in der du ihn angefordert hast. Fordere bitte einen neuen Link an.');
+      user = data.user;
+    } else return fail('Der Link ist unvollständig. Bitte öffne ihn noch einmal direkt aus der E-Mail.');
+  } catch { return fail(); }
+
+  $('state').hidden = true; $('f').hidden = false; $('who').textContent = user?.email || 'dein Konto'; $('p1').focus();
+  $('sh').addEventListener('change', e => { $('p1').type = $('p2').type = e.target.checked ? 'text' : 'password'; });
+  $('f').addEventListener('submit', async e => {
+    e.preventDefault(); $('err').textContent = '';
+    if ($('p1').value.length < 8) return $('err').textContent = 'Das Passwort braucht mindestens 8 Zeichen.';
+    if ($('p1').value !== $('p2').value) return $('err').textContent = 'Die beiden Passwörter sind nicht gleich.';
+    $('go').disabled = true;
+    const { error } = await sb.auth.updateUser({ password: $('p1').value });
+    $('go').disabled = false;
+    if (error) {
+      const m = error.message || '';
+      $('err').textContent = /same|different/i.test(m) ? 'Das ist dein altes Passwort. Bitte nimm ein neues.'
+        : /weak|pwned|leaked|compromised/i.test(m) ? 'Dieses Passwort ist zu schwach oder taucht in bekannten Datenlecks auf. Bitte nimm ein anderes.'
+        : /expired|session|jwt/i.test(m) ? 'Der Link ist abgelaufen. Bitte fordere in der App einen neuen an.' : 'Das hat nicht geklappt: ' + m;
+      return;
+    }
+    await sb.auth.signOut({ scope: 'local' }).catch(() => {});
+    $('f').hidden = true; $('done').hidden = false; $('done').focus();
+  });
+})();
+</script>
+</body>
+</html>

@@ -520,7 +520,7 @@ $('tUsers').addEventListener('click', async e => {
     const how = await dialog('Passwort zurücksetzen', `<p>Für <b>${name}</b>:</p><ul class="dim"><li><b>Mail schicken</b>: Nutzer bekommt eine E-Mail mit Link (Supabase schickt ohne eigenen Mailserver nur wenige Mails pro Stunde).</li><li><b>Link erzeugen</b>: du bekommst den Link und gibst ihn selbst weiter.</li><li><b>Neues Passwort</b>: du setzt es direkt.</li></ul>`,
       [{t:'Neues Passwort', cls:'ghost', v:'set'}, {t:'Link erzeugen', cls:'ghost', v:'link'}, {t:'Mail schicken', v:'mail'}]);
     if (!how) return;
-    const redirectTo = location.origin + location.pathname;
+    const redirectTo = new URL('passwort.html', location.href).href;
     if (how === 'mail') body = { action: 'reset_mail', id: u.id, redirectTo };
     if (how === 'link') body = { action: 'reset_link', id: u.id, redirectTo };
     if (how === 'set') {
