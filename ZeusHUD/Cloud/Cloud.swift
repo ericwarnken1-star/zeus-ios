@@ -125,7 +125,7 @@ final class Cloud: ObservableObject {
     /// „Passwort vergessen“: Supabase schickt einen Link zum Zurücksetzen
     func resetPassword(email: String) async {
         await run {
-            _ = try await self.request("/auth/v1/recover", method: "POST", body: self.json(["email": email]), auth: false)
+            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fpasswort.html", method: "POST", body: self.json(["email": email]), auth: false)
             self.status = "Wenn es ein Konto mit dieser E-Mail gibt, kommt gleich ein Link zum Zurücksetzen des Passworts."
         }
     }
