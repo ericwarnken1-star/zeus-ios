@@ -10,7 +10,11 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-15]
     timeout-minutes: 40
     steps:
       - name: Code holen
@@ -43,7 +47,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log
+          name: build-log-${{ matrix.os }}
           path: build.log
 
       - name: HealthKit-Berechtigung eintragen und .ipa packen
@@ -59,5 +63,5 @@ jobs:
       - name: .ipa zum Herunterladen bereitstellen
         uses: actions/upload-artifact@v4
         with:
-          name: ZeusHUD-ipa
+          name: ZeusHUD-ipa-${{ matrix.os }}
           path: ZeusHUD.ipa
