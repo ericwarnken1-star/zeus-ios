@@ -272,7 +272,7 @@ struct ProgressTab: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 4) {
                         HStack {
-                            Text(badges.icon(k)).font(.system(size: 22))
+                            Text(badges.icon(k)).font(.system(size: TextScale.f * 22))
                             Spacer()
                             Text("\(badges.streak(k))").font(HUDFont.display(24)).foregroundColor(Palette.text)
                         }

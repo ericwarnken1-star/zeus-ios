@@ -70,6 +70,11 @@ final class Cloud: ObservableObject {
         try await request(path, method: method, body: body.map { json($0) }, headers: prefer.map { ["Prefer": $0] } ?? [:])
     }
 
+    /// Rohdaten senden (z. B. Datensicherung in den Speicher)
+    func rawData(_ path: String, method: String = "POST", data: Data? = nil, headers: [String: String] = [:]) async throws -> Data {
+        try await request(path, method: method, body: data, headers: headers)
+    }
+
     private func json(_ obj: Any) -> Data { (try? JSONSerialization.data(withJSONObject: obj)) ?? Data() }
 
     // MARK: Konto

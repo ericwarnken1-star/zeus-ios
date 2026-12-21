@@ -11,7 +11,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case coach
     case stimmung, zyklus, medis
     case freunde, konto, wusel
-    case importieren, aussehen, alle
+    case importieren, aussehen, alle, backup
 
     var id: String { rawValue }
 
@@ -50,6 +50,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .importieren: return "Import"
         case .aussehen: return "Aussehen"
         case .alle: return "Alle Funktionen"
+        case .backup: return "Sicherung"
         }
     }
 
@@ -88,6 +89,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .importieren: return "square.and.arrow.down.fill"
         case .aussehen: return "paintbrush.fill"
         case .alle: return "square.grid.3x3.fill"
+        case .backup: return "arrow.clockwise.icloud.fill"
         }
     }
 
@@ -105,6 +107,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .coach: return Color(hex: 0x4a7fe0)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x3c9fae)
         case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x6b6f7a)
+        case .backup: return Color(hex: 0x3a8ee6)
         }
     }
 
@@ -137,7 +140,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .konto: return "anmelden registrieren sync freunde rangliste"
         case .wusel: return "verbinden app"
         case .importieren: return "apple health strava garmin gpx csv vergangenheit"
-        case .aussehen: return "design farben herz stil hell dunkel"
+        case .aussehen: return "design farben herz stil hell dunkel schrift größe kontrast lesbarkeit"
+        case .backup: return "datensicherung backup wiederherstellen"
         default: return ""
         }
     }
@@ -148,7 +152,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .aussehen, .konto, .alle]
+        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto, .alle]
         default: return []
         }
     }
@@ -250,6 +254,7 @@ struct DestView: View {
         case .importieren: ImportView()
         case .aussehen: DesignView(style: $style)
         case .alle: AllFunctionsView()
+        case .backup: BackupView()
         case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }
@@ -272,17 +277,17 @@ struct RoundTile: View {
                         LazyVGrid(columns: [GridItem(.fixed(size * 0.24)), GridItem(.fixed(size * 0.24))], spacing: size * 0.06) {
                             ForEach(kids) { k in
                                 RoundedRectangle(cornerRadius: 4).fill(k.color).frame(width: size * 0.24, height: size * 0.24)
-                                    .overlay(Image(systemName: k.symbol).font(.system(size: size * 0.12, weight: .bold)).foregroundColor(.white))
+                                    .overlay(Image(systemName: k.symbol).font(.system(size: TextScale.f * size * 0.12, weight: .bold)).foregroundColor(.white))
                             }
                         }
                     } else {
-                        Image(systemName: dest.symbol).font(.system(size: size * 0.4, weight: .semibold)).foregroundColor(.white)
+                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.4, weight: .semibold)).foregroundColor(.white)
                     }
                 }
                 .frame(width: size, height: size)
                 .overlay(Circle().stroke(Color.white.opacity(0.25), lineWidth: 1))
                 .shadow(color: dest.color.opacity(0.45), radius: 8, y: 3)
-                Text(dest.title).font(.system(size: 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                Text(dest.title).font(.system(size: TextScale.f * 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
                     .lineLimit(1).minimumScaleFactor(0.75)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.7), radius: 3, y: 1)
             }
@@ -323,7 +328,7 @@ struct AllFunctionsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                        Text(f.title).font(.system(size: 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+                        Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
                         TileGrid(items: f.children.filter { $0 != .alle })
                     }
                 }.padding(16).padding(.bottom, 60)
@@ -359,8 +364,8 @@ struct SearchView: View {
                                 Button { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } } label: {
                                     HStack(spacing: 12) {
                                         Circle().fill(d.color).frame(width: 36, height: 36)
-                                            .overlay(Image(systemName: d.symbol).font(.system(size: 15, weight: .semibold)).foregroundColor(.white))
-                                        Text(d.title).font(.system(size: 16, weight: .medium, design: .rounded)).foregroundColor(Palette.text)
+                                            .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
+                                        Text(d.title).font(.system(size: TextScale.f * 16, weight: .medium, design: .rounded)).foregroundColor(Palette.text)
                                         Spacer()
                                         Image(systemName: "chevron.right").foregroundColor(Palette.dim)
                                     }.padding(.vertical, 6)
@@ -384,6 +389,8 @@ struct DesignView: View {
     init(style: Binding<HeartStyle>) { _style = style }
     @AppStorage("zeus.design") private var design = AppDesign.glas.rawValue
     @ObservedObject private var xp = XP.shared
+    @AppStorage("zeus.bigText") private var big = false
+    @AppStorage("zeus.contrast") private var contrast = false
     var body: some View {
         ZStack {
             HUDBackground()
@@ -395,8 +402,8 @@ struct DesignView: View {
                             HStack(spacing: 12) {
                                 preview(d).frame(width: 54, height: 54).clipShape(RoundedRectangle(cornerRadius: 12))
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(d.label).font(.system(size: 17, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
-                                    Text(d.info).font(.system(size: 13)).foregroundColor(Palette.dim)
+                                    Text(d.label).font(.system(size: TextScale.f * 17, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                                    Text(d.info).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim)
                                 }
                                 Spacer()
                                 if design == d.rawValue { Image(systemName: "checkmark.circle.fill").font(.title2).foregroundColor(Palette.green) }
@@ -404,6 +411,12 @@ struct DesignView: View {
                             .padding(10).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 16)))
                         }.buttonStyle(.plain)
                     }
+                    Text("LESBARKEIT").font(HUDFont.mono(12)).foregroundColor(Palette.dim).padding(.top, 8)
+                    VStack(spacing: 10) {
+                        Toggle("Größere Schrift", isOn: $big).foregroundColor(Palette.text)
+                        Toggle("Mehr Kontrast", isOn: $contrast).foregroundColor(Palette.text)
+                    }
+                    .tint(Palette.green).padding(14).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 16)))
                     Text("HERZ").font(HUDFont.mono(12)).foregroundColor(Palette.dim).padding(.top, 8)
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
                         ForEach(HeartStyle.allCases) { s in
@@ -412,7 +425,7 @@ struct DesignView: View {
                                 VStack(spacing: 4) {
                                     Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
                                         .overlay(Circle().stroke(Color.white, lineWidth: s == style ? 3 : 0))
-                                    Text(free ? s.label.capitalized : "🔒 L\(XP.unlockLevel(s))").font(.system(size: 11, weight: .semibold)).foregroundColor(Palette.text)
+                                    Text(free ? s.label.capitalized : "🔒 L\(XP.unlockLevel(s))").font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
                                 }.opacity(free ? 1 : 0.45)
                             }.buttonStyle(.plain)
                         }
@@ -445,7 +458,7 @@ struct BottomBar: View {
             ZStack {
                     Circle().fill(LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom))
                     Circle().fill(LinearGradient(colors: [Color.white.opacity(0.35), .clear], startPoint: .top, endPoint: .center))
-                    Image(systemName: "heart.fill").font(.system(size: 26, weight: .bold)).foregroundColor(.white)
+                    Image(systemName: "heart.fill").font(.system(size: TextScale.f * 26, weight: .bold)).foregroundColor(.white)
                 }
                 .frame(width: 66, height: 66)
                 .overlay(Circle().stroke(Color.white.opacity(router.tab == 0 ? 0.9 : 0.3), lineWidth: 2))
@@ -498,8 +511,8 @@ extension BottomBar {
             router.select(tab: i)
         } label: {
             VStack(spacing: 3) {
-                Image(systemName: sym).font(.system(size: 20, weight: .semibold))
-                Text(label).font(.system(size: 11, weight: .medium, design: .rounded))
+                Image(systemName: sym).font(.system(size: TextScale.f * 20, weight: .semibold))
+                Text(label).font(.system(size: TextScale.f * 11, weight: .medium, design: .rounded))
             }
             .foregroundColor(router.tab == i ? pal.accent : Palette.dim)
             .frame(maxWidth: .infinity).padding(.vertical, 6)

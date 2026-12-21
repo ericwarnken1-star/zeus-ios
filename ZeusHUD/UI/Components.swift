@@ -192,7 +192,7 @@ struct HUDButtonStyle: ButtonStyle {
     var active = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(AppDesign.current.techy ? HUDFont.display(filled ? 15 : 11) : .system(size: filled ? 16 : 14, weight: .semibold, design: .rounded))
+            .font(AppDesign.current.techy ? HUDFont.display(filled ? 15 : 11) : .system(size: TextScale.f * filled ? 16 : 14, weight: .semibold, design: .rounded))
             .tracking(AppDesign.current.techy ? (filled ? 2 : 1) : 0)
             .multilineTextAlignment(.center)
             .foregroundColor(filled ? (AppDesign.current.techy ? Color(hex: 0x001018) : .white) : (active ? pal.accent : pal.accent.opacity(0.9)))

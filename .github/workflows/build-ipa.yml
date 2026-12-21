@@ -63,6 +63,7 @@ jobs:
         run: |
           APP=build/Build/Products/Release-iphoneos/ZeusHUD.app
           # Ad-hoc-Signatur mit Entitlements, damit Sideloadly HealthKit übernimmt
+          for X in "$APP"/PlugIns/*.appex; do [ -d "$X" ] && codesign --force --sign - --entitlements ZeusWidgets/ZeusWidgets.entitlements --timestamp=none "$X"; done
           codesign --force --sign - --entitlements ZeusHUD/ZeusHUD.entitlements --timestamp=none "$APP"
           codesign -d --entitlements - "$APP"
           mkdir -p Payload

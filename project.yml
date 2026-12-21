@@ -22,6 +22,10 @@ targets:
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
+        com.apple.security.application-groups: [group.de.zeushud.app]
+    dependencies:
+      - target: DigiFitWidgets
+        embed: true
     info:
       path: ZeusHUD/Info.plist
       properties:
@@ -60,3 +64,28 @@ targets:
         CODE_SIGNING_REQUIRED: "NO"
         CODE_SIGNING_ALLOWED: "NO"
         ENABLE_BITCODE: "NO"
+  DigiFitWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ZeusWidgets
+    entitlements:
+      path: ZeusWidgets/ZeusWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.de.zeushud.app]
+    info:
+      path: ZeusWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: DigiFit
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.zeushud.app.widgets
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"
+        SKIP_INSTALL: "YES"

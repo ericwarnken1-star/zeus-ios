@@ -107,7 +107,7 @@ struct MealPhotoView: View {
                             Panel {
                                 VStack(alignment: .leading, spacing: 6) {
                                     HStack {
-                                        Button { toggle(it.id) } label: { Text(keep.contains(it.id) ? "☑︎" : "☐").font(.system(size: 22)).foregroundColor(pal.accent) }
+                                        Button { toggle(it.id) } label: { Text(keep.contains(it.id) ? "☑︎" : "☐").font(.system(size: TextScale.f * 22)).foregroundColor(pal.accent) }
                                         Text(it.name).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
                                         Spacer()
                                         Text("\(Int(it.kcal100 * it.grams / 100)) kcal").font(HUDFont.display(14)).foregroundColor(pal.accent)

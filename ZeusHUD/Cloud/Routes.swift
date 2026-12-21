@@ -283,7 +283,7 @@ struct RouteDetail: View {
                     HStack(spacing: 6) {
                         ForEach(1...5, id: \.self) { s in
                             Button { stars = s; Task { await cloud.rate(route.id, stars: s) } } label: {
-                                Text(s <= (stars ?? 0) ? "★" : "☆").font(.system(size: 30)).foregroundColor(Palette.amber)
+                                Text(s <= (stars ?? 0) ? "★" : "☆").font(.system(size: TextScale.f * 30)).foregroundColor(Palette.amber)
                             }
                         }
                         Spacer()

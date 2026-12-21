@@ -4,7 +4,7 @@ import SwiftUI
 struct WuselLinkView: View {
     @ObservedObject private var cloud = Cloud.shared
     @Environment(\.palette) var pal
-    @AppStorage("wusel.url") private var wuselURL = ""
+    @AppStorage("wusel.url") private var wuselURL = "https://wusel.netlify.app/"
     @State private var link: (created: Date?, used: Date?)? = nil
     @State private var checked = false
     @State private var consent = false

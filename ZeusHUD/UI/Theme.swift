@@ -62,7 +62,8 @@ struct Palette {
     static var bg: Color { [.cyber: Color(hex: 0x02070f), .glas: Color(hex: 0x070b18), .warm: Color(hex: 0x2a2427), .dunkel: Color(hex: 0x0f1012), .hell: Color(hex: 0xf2f2f7)][d]! }
     static var panel: Color { d.light ? .white : Color(hex: 0x081c2c, alpha: 0.55) }
     static var text: Color { d.light ? Color(hex: 0x15171a) : .white }
-    static var dim: Color { [.cyber: Color(hex: 0x7fa6bd), .glas: Color(hex: 0xa9b4c8), .warm: Color(hex: 0xcdbcb0), .dunkel: Color(hex: 0x9a9ca3), .hell: Color(hex: 0x6b6b73)][d]! }
+    static var dim: Color { TextScale.contrast ? (d.light ? Color(hex: 0x3a3a40) : Color(hex: 0xdfe3ea)) : dimBase }
+    static var dimBase: Color { [.cyber: Color(hex: 0x7fa6bd), .glas: Color(hex: 0xa9b4c8), .warm: Color(hex: 0xcdbcb0), .dunkel: Color(hex: 0x9a9ca3), .hell: Color(hex: 0x6b6b73)][d]! }
     static var green: Color { d.light ? Color(hex: 0x1f9d55) : Color(hex: 0x3dffa2) }
     static var amber: Color { d.light ? Color(hex: 0xb86e00) : Color(hex: 0xffb23d) }
     static var red: Color { d.light ? Color(hex: 0xd0182f) : Color(hex: 0xff2e4d) }
@@ -76,16 +77,16 @@ extension EnvironmentValues {
 /// Schriften der Vorlage (Orbitron, Rajdhani, JetBrains Mono) – liegen in Resources/Fonts.
 enum HUDFont {
     static func display(_ size: CGFloat, black: Bool = false) -> Font {
-        AppDesign.current.techy ? .custom(black ? "Orbitron-Black" : "Orbitron-Bold", size: size)
-                                : .system(size: size * 1.02, weight: black ? .heavy : .bold, design: .rounded)
+        AppDesign.current.techy ? .custom(black ? "Orbitron-Black" : "Orbitron-Bold", size: size * TextScale.f)
+                                : .system(size: TextScale.f * size * 1.02, weight: black ? .heavy : .bold, design: .rounded)
     }
     static func mono(_ size: CGFloat, bold: Bool = true) -> Font {
-        AppDesign.current.techy ? .custom(bold ? "JetBrainsMono-SemiBold" : "JetBrainsMono-Regular", size: size)
-                                : .system(size: size * 1.05, weight: bold ? .semibold : .regular, design: .rounded)
+        AppDesign.current.techy ? .custom(bold ? "JetBrainsMono-SemiBold" : "JetBrainsMono-Regular", size: size * TextScale.f)
+                                : .system(size: TextScale.f * size * 1.05, weight: bold ? .semibold : .regular, design: .rounded)
     }
     static func body(_ size: CGFloat, bold: Bool = false) -> Font {
-        AppDesign.current.techy ? .custom(bold ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: size)
-                                : .system(size: size * 0.92, weight: bold ? .semibold : .regular, design: .default)
+        AppDesign.current.techy ? .custom(bold ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: size * TextScale.f)
+                                : .system(size: TextScale.f * size * 0.92, weight: bold ? .semibold : .regular, design: .default)
     }
 }
 

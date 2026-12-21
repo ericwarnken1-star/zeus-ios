@@ -5,6 +5,10 @@ struct ZeusApp: App {
     @StateObject private var watch = WatchManager()
     @AppStorage("zeus.heartStyle") private var styleRaw = HeartStyle.holo.rawValue
     @AppStorage("zeus.design") private var designRaw = AppDesign.glas.rawValue
+    @AppStorage("zeus.bigText") private var big = false
+    @AppStorage("zeus.contrast") private var contrast = false
+    @AppStorage("zeus.onboarded") private var onboarded = false
+    @Environment(\.scenePhase) private var phase
 
     var body: some Scene {
         WindowGroup {
@@ -12,11 +16,15 @@ struct ZeusApp: App {
             let design = AppDesign(rawValue: designRaw) ?? .glas
             let pal = Palette(style: style, design: design)
             RootTabs(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
-                .id(designRaw)   // bei Designwechsel alles neu zeichnen
+                .id("\(designRaw)-\(big)-\(contrast)")   // bei Design- oder Schriftwechsel alles neu zeichnen
                 .environmentObject(watch)
                 .environment(\.palette, pal)
                 .preferredColorScheme(design.light ? .light : .dark)
                 .tint(pal.accent)
+                .fullScreenCover(isPresented: Binding(get: { !onboarded && !Screenshots.active }, set: { if !$0 { onboarded = true } })) {
+                    OnboardingView().environment(\.palette, pal)
+                }
+                .onChange(of: phase) { p in if p == .active { Backup.shared.autoIfDue(); WidgetBridge.push(watch) } }
         }
     }
 }

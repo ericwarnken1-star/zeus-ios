@@ -412,7 +412,7 @@ struct MoodPanel: View {
             HStack(spacing: 6) {
                 ForEach(1...5, id: \.self) { i in
                     Button { v.wrappedValue = i } label: {
-                        Text(icons[i - 1]).font(.system(size: 24)).frame(maxWidth: .infinity, minHeight: 44)
+                        Text(icons[i - 1]).font(.system(size: TextScale.f * 24)).frame(maxWidth: .infinity, minHeight: 44)
                             .background(RoundedRectangle(cornerRadius: 12).fill(v.wrappedValue == i ? pal.accent.opacity(0.35) : Color.white.opacity(0.06)))
                     }
                 }

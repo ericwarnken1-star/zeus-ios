@@ -445,7 +445,7 @@ struct LiveFriendsView: View {
                 Map(coordinateRegion: $region, annotationItems: live) { f in
                     MapAnnotation(coordinate: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon)) {
                         VStack(spacing: 2) {
-                            Text(Sports.by(f.sport ?? "run").icon).font(.system(size: 22))
+                            Text(Sports.by(f.sport ?? "run").icon).font(.system(size: TextScale.f * 22))
                             Text(f.name ?? "Freund").font(HUDFont.mono(10)).padding(3).background(.ultraThinMaterial, in: Capsule())
                         }
                     }

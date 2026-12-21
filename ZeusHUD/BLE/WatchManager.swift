@@ -292,7 +292,7 @@ final class WatchManager: NSObject, ObservableObject {
             }
             meters = Double(FC.u32(d, 4))
             let st = steps, mt = meters ?? 0
-            Task { @MainActor in XP.shared.daily(steps: st, goal: 10_000); Adventures.shared.syncSteps(todayMeters: mt) }
+            Task { @MainActor in XP.shared.daily(steps: st, goal: 10_000); Adventures.shared.syncSteps(todayMeters: mt); WidgetBridge.push(self) }
             let rawK = Int(FC.u32(d, 8))
             kcal = rawK > 20000 ? rawK / 1000 : rawK
             let deep = Int(FC.u32(d, 12)), light = Int(FC.u32(d, 16))

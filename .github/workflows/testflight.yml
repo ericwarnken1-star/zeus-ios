@@ -70,6 +70,7 @@ jobs:
           grep -q "ARCHIVE SUCCEEDED" archive.log
           APP=build/DigiFit.xcarchive/Products/Applications/ZeusHUD.app
           # Berechtigungen (HealthKit) mitgeben, Xcode signiert beim Export richtig
+          for X in "$APP"/PlugIns/*.appex; do [ -d "$X" ] && codesign --force --sign - --entitlements ZeusWidgets/ZeusWidgets.entitlements --timestamp=none "$X"; done
           codesign --force --sign - --entitlements ZeusHUD/ZeusHUD.entitlements --timestamp=none "$APP"
           echo "Build-Nummer: $BUILD_NO"
 

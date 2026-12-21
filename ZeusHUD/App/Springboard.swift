@@ -188,15 +188,15 @@ struct HomeTab: View {
         if editing {
             HStack {
                 Button { adding = true } label: {
-                    Image(systemName: "plus").font(.system(size: 17, weight: .bold)).frame(width: 36, height: 36)
+                    Image(systemName: "plus").font(.system(size: TextScale.f * 17, weight: .bold)).frame(width: 36, height: 36)
                         .background(GlassBackground(shape: Circle()))
                 }
                 Spacer()
                 Button("Neue Seite") { store.pages.append([]); withAnimation { page = store.pages.count - 1 } }
-                    .font(.system(size: 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 36)
+                    .font(.system(size: TextScale.f * 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 36)
                     .background(GlassBackground(shape: Capsule()))
                 Button("Fertig") { withAnimation { editing = false } }
-                    .font(.system(size: 15, weight: .bold)).padding(.horizontal, 16).frame(height: 36)
+                    .font(.system(size: TextScale.f * 15, weight: .bold)).padding(.horizontal, 16).frame(height: 36)
                     .background(Capsule().fill(pal.accent)).foregroundColor(.white)
             }
             .foregroundColor(Palette.text)
@@ -206,7 +206,7 @@ struct HomeTab: View {
                 Button { router.open(.uhr) } label: {
                     HStack(spacing: 6) {
                         Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 8, height: 8)
-                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(.system(size: 13, weight: .semibold))
+                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(.system(size: TextScale.f * 13, weight: .semibold))
                     }
                     .padding(.horizontal, 12).frame(height: 32).background(GlassBackground(shape: Capsule()))
                 }.buttonStyle(.plain)
@@ -214,7 +214,7 @@ struct HomeTab: View {
                 Button { search = true } label: { Image(systemName: "magnifyingglass") }.accessibilityLabel("Suche")
                 Button { router.open(.konto) } label: { Image(systemName: "person.crop.circle") }.accessibilityLabel("Konto")
             }
-            .font(.system(size: 19, weight: .semibold))
+            .font(.system(size: TextScale.f * 19, weight: .semibold))
             .foregroundColor(Palette.text)
             .padding(.vertical, 6)
         }
@@ -333,7 +333,7 @@ struct HomeCell: View {
             .overlay(alignment: .topLeading) {
                 if editing {
                     Button { withAnimation { store.remove(item.id) } } label: {
-                        Image(systemName: "minus").font(.system(size: 12, weight: .heavy)).foregroundColor(.black)
+                        Image(systemName: "minus").font(.system(size: TextScale.f * 12, weight: .heavy)).foregroundColor(.black)
                             .frame(width: 24, height: 24).background(Circle().fill(Color(white: 0.88)))
                             .shadow(radius: 2)
                     }
@@ -428,12 +428,12 @@ struct AppIcon: View {
                     ZStack {
                         LinearGradient(colors: [dest.color.opacity(1), dest.color.opacity(0.72)], startPoint: .top, endPoint: .bottom)
                         LinearGradient(colors: [Color.white.opacity(0.3), .clear], startPoint: .top, endPoint: .center)
-                        Image(systemName: dest.symbol).font(.system(size: size * 0.42, weight: .semibold)).foregroundColor(.white)
+                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.42, weight: .semibold)).foregroundColor(.white)
                     }
                 }
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
                 if showLabel {
-                    Text(dest.title).font(.system(size: 12, weight: .medium)).foregroundColor(Palette.text)
+                    Text(dest.title).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text)
                         .lineLimit(1).minimumScaleFactor(0.75)
                         .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.6), radius: 2, y: 1)
                 }
@@ -474,13 +474,13 @@ struct FolderIcon: View {
                         LazyVGrid(columns: Array(repeating: GridItem(.fixed(13), spacing: 4), count: 3), spacing: 4) {
                             ForEach(item.apps.prefix(9), id: \.self) { d in
                                 RoundedRectangle(cornerRadius: 3.5, style: .continuous).fill(d.color).frame(width: 13, height: 13)
-                                    .overlay(Image(systemName: d.symbol).font(.system(size: 6.5, weight: .bold)).foregroundColor(.white))
+                                    .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 6.5, weight: .bold)).foregroundColor(.white))
                             }
                         }
                     }
                 }
                 .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
-                Text(item.name).font(.system(size: 12, weight: .medium)).foregroundColor(Palette.text).lineLimit(1)
+                Text(item.name).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text).lineLimit(1)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.6), radius: 2, y: 1)
             }
             .frame(maxWidth: .infinity)
@@ -502,9 +502,9 @@ struct FolderOverlay: View {
             VStack(spacing: 18) {
                 if editing {
                     TextField("Ordnername", text: $item.name).multilineTextAlignment(.center)
-                        .font(.system(size: 28, weight: .bold)).foregroundColor(Palette.text)
+                        .font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text)
                 } else {
-                    Text(item.name).font(.system(size: 28, weight: .bold)).foregroundColor(Palette.text)
+                    Text(item.name).font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text)
                 }
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 18) {
                     ForEach(item.apps, id: \.self) { d in
@@ -517,7 +517,7 @@ struct FolderOverlay: View {
                                         if let loc = store.locate(item.id) { store.pages[loc.0].append(.app(d)) }
                                         store.cleanup()
                                     } label: {
-                                        Image(systemName: "minus").font(.system(size: 11, weight: .heavy)).foregroundColor(.black)
+                                        Image(systemName: "minus").font(.system(size: TextScale.f * 11, weight: .heavy)).foregroundColor(.black)
                                             .frame(width: 22, height: 22).background(Circle().fill(Color(white: 0.88)))
                                     }.offset(x: 8, y: -4)
                                 }
@@ -553,9 +553,9 @@ struct HeartWidget: View {
                 HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(w.bpm.map(String.init) ?? "--")
-                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: large ? 50 : 36, weight: .heavy, design: .rounded))
+                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * large ? 50 : 36, weight: .heavy, design: .rounded))
                         .foregroundColor(Palette.text).shadow(color: pal.accent.opacity(0.6), radius: 10)
-                    Text("BPM").font(.system(size: 14, weight: .bold, design: .rounded)).foregroundColor(pal.accent)
+                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold, design: .rounded)).foregroundColor(pal.accent)
                 }
                 if large {
                     HStack(spacing: 18) {
@@ -572,8 +572,8 @@ struct HeartWidget: View {
 
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
-            Label(v, systemImage: sym).font(.system(size: 14, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
-            Text(l).font(.system(size: 10)).foregroundColor(Palette.dim)
+            Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+            Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.dim)
         }
     }
 
@@ -604,7 +604,7 @@ struct HeartWidget: View {
                     mini("timer", String(format: "%d:%02d", Int(w.workout.elapsed) / 60, Int(w.workout.elapsed) % 60), w.workout.sport.name)
                     mini("flame.fill", "\(Int(w.workout.kcal))", "kcal")
                 }
-                Text("Training läuft · tippen zum Öffnen").font(.system(size: 12, weight: .medium)).foregroundColor(Palette.green)
+                Text("Training läuft · tippen zum Öffnen").font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.green)
             }
         }
         .buttonStyle(.plain)
@@ -622,7 +622,7 @@ struct CoachBar: View {
             Image(systemName: "sparkles").foregroundColor(pal.accent)
             TextField("Frag den Coach …", text: $ask).foregroundColor(Palette.text).submitLabel(.send).onSubmit(send)
             Button(action: send) {
-                Image(systemName: "arrow.up").font(.system(size: 15, weight: .bold)).foregroundColor(.white)
+                Image(systemName: "arrow.up").font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(.white)
                     .frame(width: 34, height: 34).background(Circle().fill(pal.accent))
             }
         }
@@ -670,7 +670,7 @@ struct WidgetTile: View {
     var body: some View {
         Button { Router.shared.open(kind.dest) } label: {
             VStack(alignment: .leading, spacing: 6) {
-                Label(kind.title, systemImage: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(pal.accent)
+                Label(kind.title, systemImage: kind.symbol).font(.system(size: TextScale.f * 13, weight: .semibold)).foregroundColor(pal.accent)
                 Spacer(minLength: 0)
                 content
             }
@@ -694,17 +694,17 @@ struct WidgetTile: View {
             if size == .large { weekBars { d in Double(w.history.steps.filter { Calendar.current.isDate($0.t, inSameDayAs: d) }.reduce(0) { $0 + $1.steps }) } }
         case .tagesform:
             big(scores.readiness.map(String.init) ?? "--", "/ 100")
-            if size != .small { Text(scores.readinessText).font(.system(size: 13)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
+            if size != .small { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
         case .schlaf:
             big(scores.sleepHours.map { String(format: "%.1f", $0) } ?? "--", "Std.")
-            Text(scores.sleepScore.map { "Score \($0)" } ?? "").font(.system(size: 12)).foregroundColor(Palette.dim)
+            Text(scores.sleepScore.map { "Score \($0)" } ?? "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             if size == .large, let last = lastNight { Hypnogram(segments: last) }
         case .gegessen:
             big("\(Int(n.totals(on: Date()).kcal))", "/ \(Int(n.goals.kcal)) kcal")
             bar(n.totals(on: Date()).kcal / max(1, n.goals.kcal))
             if size != .small {
                 let t = n.totals(on: Date())
-                Text(String(format: "Eiweiß %.0f g · KH %.0f g · Fett %.0f g", t.protein, t.carbs, t.fat)).font(.system(size: 12)).foregroundColor(Palette.dim)
+                Text(String(format: "Eiweiß %.0f g · KH %.0f g · Fett %.0f g", t.protein, t.carbs, t.fat)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             }
         case .wasser:
             big("\(Int(n.waterMl(on: Date())))", "ml")
@@ -714,15 +714,15 @@ struct WidgetTile: View {
             bar(xp.progress)
         case .abenteuer:
             if let a = adv.active {
-                Text("\(a.icon) \(a.name)").font(.system(size: 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1)
+                Text("\(a.icon) \(a.name)").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1)
                 bar(adv.km / a.km)
-                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.system(size: 12)).foregroundColor(Palette.dim)
-            } else { Text("Strecke starten").font(.system(size: 14)).foregroundColor(Palette.dim) }
+                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+            } else { Text("Strecke starten").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim) }
         case .plan:
             if let nx = Plans.shared.next {
-                Text(nx.title).font(.system(size: 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(2)
-                if size != .small { Text(nx.detail).font(.system(size: 12)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
-            } else { Text("Plan wählen").font(.system(size: 14)).foregroundColor(Palette.dim) }
+                Text(nx.title).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(2)
+                if size != .small { Text(nx.detail).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
+            } else { Text("Plan wählen").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim) }
         case .gewicht:
             big(n.latestKg.map { String(format: "%.1f", $0) } ?? "--", "kg")
         }
@@ -735,8 +735,8 @@ struct WidgetTile: View {
 
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
-            Text(v).font(.system(size: size == .small ? 28 : 32, weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
-            Text(u).font(.system(size: 12, weight: .medium)).foregroundColor(Palette.dim).lineLimit(1)
+            Text(v).font(.system(size: TextScale.f * size == .small ? 28 : 32, weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
+            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.dim).lineLimit(1)
         }
     }
     private func bar(_ f: Double) -> some View {
@@ -756,7 +756,7 @@ struct WidgetTile: View {
             ForEach(Array(days.enumerated()), id: \.offset) { i, d in
                 VStack(spacing: 3) {
                     Capsule().fill(pal.accent.opacity(i == 6 ? 1 : 0.6)).frame(height: max(4, CGFloat(vals[i] / top) * 110))
-                    Text(d.formatted(.dateTime.weekday(.narrow))).font(.system(size: 10)).foregroundColor(Palette.dim)
+                    Text(d.formatted(.dateTime.weekday(.narrow))).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.dim)
                 }.frame(maxWidth: .infinity)
             }
         }
@@ -784,7 +784,7 @@ struct AddToHomeView: View {
                             Image(systemName: "magnifyingglass").foregroundColor(Palette.dim)
                             TextField("Widgets und Symbole suchen", text: $q).foregroundColor(Palette.text)
                         }.padding(12).background(GlassBackground(shape: Capsule()))
-                        Text("Widgets").font(.system(size: 22, weight: .bold)).foregroundColor(Palette.text)
+                        Text("Widgets").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(Palette.text)
                         Picker("Größe", selection: $size) { ForEach(WidgetSize.allCases, id: \.self) { Text($0.label).tag($0) } }.pickerStyle(.segmented)
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                             if match("herz puls") {
@@ -797,7 +797,7 @@ struct AddToHomeView: View {
                                 gallery(k.title, k.symbol) { store.add(.w(k, size), page: page) }
                             }
                         }
-                        Text("Symbole").font(.system(size: 22, weight: .bold)).foregroundColor(Palette.text).padding(.top, 6)
+                        Text("Symbole").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(Palette.text).padding(.top, 6)
                         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 16) {
                             ForEach(Dest.searchable.filter { match($0.title + " " + $0.keywords) }) { d in
                                 AppIcon(dest: d) { store.add(.app(d), page: page); dismiss() }
@@ -816,9 +816,9 @@ struct AddToHomeView: View {
     private func gallery(_ t: String, _ sym: String, add: @escaping () -> Void) -> some View {
         Button { add(); dismiss() } label: {
             VStack(alignment: .leading, spacing: 8) {
-                Image(systemName: sym).font(.system(size: 22, weight: .semibold)).foregroundColor(pal.accent)
-                Text(t).font(.system(size: 15, weight: .semibold)).foregroundColor(Palette.text)
-                Text("+ \(size.label)").font(.system(size: 12)).foregroundColor(Palette.dim)
+                Image(systemName: sym).font(.system(size: TextScale.f * 22, weight: .semibold)).foregroundColor(pal.accent)
+                Text(t).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text)
+                Text("+ \(size.label)").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             }
             .padding(14).frame(maxWidth: .infinity, minHeight: 96, alignment: .topLeading)
             .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 22, style: .continuous)))
@@ -838,14 +838,14 @@ struct SwitcherView: View {
             Rectangle().fill(.ultraThinMaterial).ignoresSafeArea()
                 .onTapGesture { withAnimation(.spring(response: 0.35)) { router.switcher = false } }
             VStack(spacing: 16) {
-                Text(router.recents.isEmpty ? "Noch nichts geöffnet" : "Zuletzt geöffnet").font(.system(size: 15, weight: .semibold)).foregroundColor(Palette.dim)
+                Text(router.recents.isEmpty ? "Noch nichts geöffnet" : "Zuletzt geöffnet").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.dim)
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 16) {
                         ForEach(router.recents.reversed(), id: \.self) { key in card(key) }
                     }
                     .padding(.horizontal, 40)
                 }
-                Text("Nach oben wischen zum Schließen · tippen zum Öffnen").font(.system(size: 12)).foregroundColor(Palette.dim)
+                Text("Nach oben wischen zum Schließen · tippen zum Öffnen").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             }
         }
     }
@@ -854,17 +854,17 @@ struct SwitcherView: View {
         let info = Router.recentInfo(key)
         return VStack(spacing: 10) {
             HStack(spacing: 8) {
-                Image(systemName: info.symbol).font(.system(size: 13, weight: .bold)).foregroundColor(.white)
+                Image(systemName: info.symbol).font(.system(size: TextScale.f * 13, weight: .bold)).foregroundColor(.white)
                     .frame(width: 26, height: 26).background(RoundedRectangle(cornerRadius: 7, style: .continuous).fill(info.color))
-                Text(info.title).font(.system(size: 14, weight: .semibold)).foregroundColor(Palette.text)
+                Text(info.title).font(.system(size: TextScale.f * 14, weight: .semibold)).foregroundColor(Palette.text)
                 Spacer()
             }
             ZStack {
                 RoundedRectangle(cornerRadius: 28, style: .continuous)
                     .fill(LinearGradient(colors: [info.color.opacity(0.85), info.color.opacity(0.35), Palette.bg], startPoint: .top, endPoint: .bottom))
                 VStack(spacing: 14) {
-                    Image(systemName: info.symbol).font(.system(size: 54, weight: .semibold)).foregroundColor(.white)
-                    Text(info.title).font(.system(size: 20, weight: .bold)).foregroundColor(.white)
+                    Image(systemName: info.symbol).font(.system(size: TextScale.f * 54, weight: .semibold)).foregroundColor(.white)
+                    Text(info.title).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(.white)
                 }
             }
             .frame(width: 210, height: 400)

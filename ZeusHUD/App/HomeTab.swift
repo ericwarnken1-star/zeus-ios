@@ -16,9 +16,9 @@ struct MoreTab: View {
                 HUDBackground()
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
-                        Text("Mehr").font(.system(size: 28, weight: .bold, design: .rounded)).foregroundColor(Palette.text).padding(.top, 6)
+                        Text("Mehr").font(.system(size: TextScale.f * 28, weight: .bold, design: .rounded)).foregroundColor(Palette.text).padding(.top, 6)
                         ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                            Text(f.title).font(.system(size: 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+                            Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
                             TileGrid(items: f.children.filter { $0 != .alle })
                         }
                     }
