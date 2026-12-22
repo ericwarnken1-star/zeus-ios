@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Konto löschen – DigiFit</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="recht.css">
+<style>
+form{display:grid;gap:14px;max-width:440px;margin-top:14px}
+.show{display:flex;gap:8px;align-items:center;font-weight:400}
+.show input{width:auto;min-height:0}
+.link{background:none;border:0;color:var(--cyan);text-decoration:underline;font:inherit;cursor:pointer;padding:0;justify-self:start}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Seiten"><a href="download.html">DigiFit</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+<h1>DigiFit-Konto löschen</h1>
+<p>Hier löschst du dein Konto für die App <b>DigiFit</b> (iPhone und Android) und alle Daten dazu, auch ohne die App. Anbieter: <span data-c="name">…</span>.</p>
+
+<h2>So geht es</h2>
+<ol>
+<li>Unten mit der E-Mail-Adresse und dem Passwort deines DigiFit-Kontos anmelden.</li>
+<li>Auf <b>Konto endgültig löschen</b> tippen und bestätigen.</li>
+<li>Fertig: Das Konto ist sofort gelöscht.</li>
+</ol>
+<p class="note">In der App geht es auch: auf dem iPhone unter „Mehr › Datenschutz“, unter Android unter „Mehr › Konto“.</p>
+
+<section class="box">
+  <form id="fLogin">
+    <label>E-Mail-Adresse <input id="em" type="email" autocomplete="username" required></label>
+    <label>Passwort <input id="pw" type="password" autocomplete="current-password" required></label>
+    <label class="show"><input type="checkbox" id="sh"> Passwort anzeigen</label>
+    <p class="err" id="err" role="alert"></p>
+    <button type="submit" class="go" id="bLogin">Anmelden</button>
+    <button type="button" class="link" id="forgot">Passwort vergessen?</button>
+  </form>
+
+  <form id="fDel" hidden>
+    <p>Angemeldet als <b id="who"></b>.</p>
+    <p>Gelöscht wird alles auf einmal, das lässt sich nicht rückgängig machen.</p>
+    <label class="show"><input type="checkbox" id="ok" required> Ich möchte mein Konto mit allen Daten endgültig löschen.</label>
+    <p class="err" id="err2" role="alert"></p>
+    <button type="submit" class="go" id="bDel">Konto endgültig löschen</button>
+    <button type="button" class="link" id="out">Abbrechen und abmelden</button>
+  </form>
+
+  <section class="done" id="done" hidden tabindex="-1" aria-live="polite">
+    <h2 style="margin-top:0">Konto gelöscht</h2>
+    <p>Dein DigiFit-Konto und alle Daten dazu sind gelöscht. Ein über diese Webseite gekauftes Abo ist beendet. Auf dem Handy kannst du die App jetzt deinstallieren.</p>
+  </section>
+</section>
+
+<h2>Was gelöscht wird</h2>
+<ul>
+<li>Konto und Profil (E-Mail, Benutzername, Anzeigename)</li>
+<li>Messwerte (Puls, Ruhepuls, SpO₂, Stress, Blutdruck, Atmung), Schritte, Schlaf und Trainings</li>
+<li>Routen, Bestzeiten, Bewertungen, Feed-Beiträge, Kommentare, Kudos, Freundschaften und Challenges</li>
+<li>Komplett-Sicherung, Coach-Zähler, Nachweis der Einwilligungen und die Verbindung zu Wusel</li>
+</ul>
+<p>Die meisten Daten löschen wir sofort. Dateien der Komplett-Sicherung löscht der Server automatisch kurz danach, Server-Protokolle nach 7 Tagen.</p>
+
+<h2>Was bleibt</h2>
+<ul>
+<li>Abo- und Rechnungsdaten, die wir nach Steuer- und Handelsrecht aufbewahren müssen (bis zu 10 Jahre). Sie sind dann nicht mehr mit deinem Konto verbunden.</li>
+<li>Meldungen zu fremden Inhalten und Kündigungen, solange wir sie als Nachweis brauchen.</li>
+<li>Daten auf deinem Handy und in Apple Health oder Health Connect. Die löschst du dort selbst, zum Beispiel indem du die App deinstallierst.</li>
+</ul>
+<p class="note">Das Konto gilt auch für unsere App Wusel. Der Wusel-Zugang wird mit gelöscht. Über Apple oder Google gekaufte Abos kündigst du bitte in deinem Store-Konto.</p>
+
+<h2>Ohne Passwort?</h2>
+<p>Schreib uns von der E-Mail-Adresse deines Kontos an <span data-c="email">…</span> mit dem Betreff „DigiFit-Konto löschen“. Wir löschen dann spätestens innerhalb eines Monats und bestätigen es dir per E-Mail. Mehr dazu steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+</main>
+<script src="recht.js"></script>
+<script src="vendor/supabase-js-2.49.4/supabase.js"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const sb = supabase.createClient('https://lysvcbekyxsykoyhclse.supabase.co', 'sb_publishable_-tNJBQok5I9hst-mBbW3EQ_SLPAlgwG',
+    { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
+  $('sh').addEventListener('change', e => { $('pw').type = e.target.checked ? 'text' : 'password'; });
+  $('fLogin').addEventListener('submit', async e => {
+    e.preventDefault(); $('err').textContent = ''; $('bLogin').disabled = true;
+    const { data, error } = await sb.auth.signInWithPassword({ email: $('em').value.trim(), password: $('pw').value });
+    $('bLogin').disabled = false;
+    if (error) {
+      $('err').textContent = /invalid/i.test(error.message) ? 'E-Mail oder Passwort stimmt nicht.'
+        : /confirm/i.test(error.message) ? 'Diese E-Mail-Adresse ist noch nicht bestätigt. Schreib uns dann bitte (siehe unten).'
+        : /banned/i.test(error.message) ? 'Dieses Konto ist gesperrt. Schreib uns bitte (siehe unten), dann löschen wir es.'
+        : 'Anmelden hat nicht geklappt: ' + error.message;
+      return;
+    }
+    $('pw').value = ''; $('fLogin').hidden = true; $('fDel').hidden = false; $('who').textContent = data.user.email; $('ok').focus();
+  });
+  $('forgot').addEventListener('click', async () => {
+    const em = $('em').value.trim();
+    if (!em) { $('err').textContent = 'Trag zuerst deine E-Mail-Adresse ein.'; $('em').focus(); return; }
+    await sb.auth.resetPasswordForEmail(em, { redirectTo: new URL('passwort.html', location.href).href }).catch(() => {});
+    $('err').textContent = 'Wenn es ein Konto mit dieser Adresse gibt, kommt gleich eine E-Mail mit einem Link für ein neues Passwort.';
+  });
+  $('out').addEventListener('click', async () => { await sb.auth.signOut({ scope: 'local' }).catch(() => {}); $('fDel').hidden = true; $('fLogin').hidden = false; $('ok').checked = false; });
+  $('fDel').addEventListener('submit', async e => {
+    e.preventDefault(); $('err2').textContent = '';
+    if (!$('ok').checked) return;
+    $('bDel').disabled = true;
+    const { error } = await sb.rpc('delete_account');
+    if (error) { $('bDel').disabled = false; $('err2').textContent = 'Das hat nicht geklappt: ' + error.message + ' Bitte versuch es noch einmal oder schreib uns.'; return; }
+    await sb.auth.signOut({ scope: 'local' }).catch(() => {});
+    $('fDel').hidden = true; $('done').hidden = false; $('done').focus();
+  });
+})();
+</script>
+</body>
+</html>
