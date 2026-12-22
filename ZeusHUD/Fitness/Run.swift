@@ -275,6 +275,7 @@ struct RunView: View {
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
                 if !run.running && plan == nil && follow == nil { kindPicker }
+                if !run.running { WeatherCard(sport: run.sport) }
                 options
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }

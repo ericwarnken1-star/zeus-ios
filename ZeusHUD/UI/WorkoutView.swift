@@ -33,6 +33,7 @@ struct WorkoutView: View {
 
     private var setup: some View {
         VStack(spacing: 14) {
+            if session.sport.gps { WeatherCard(sport: session.sport) }
             SectionTitle(text: "SPORTART")
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 8) {
                 ForEach(Sports.recent) { sp in
