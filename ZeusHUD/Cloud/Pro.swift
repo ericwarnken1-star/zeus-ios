@@ -50,6 +50,7 @@ final class Pro: ObservableObject {
 
     var isPro: Bool {
         if Screenshots.active { return true }
+        if Store.shared.entitlement != nil { return true }   // Apple-Abo auf diesem Gerät
         guard Cloud.shared.loggedIn, let i = info, i.plan == "pro",
               let c = checked, Date().timeIntervalSince(c) < 7 * 86400 else { return false }
         return true
@@ -172,10 +173,6 @@ struct ProView: View {
                     statusPanel
                     comparison
                     buyPanel
-                    Text("Bezahlt wird sicher über Stripe im Browser. Kündigen geht jederzeit unter „Abo verwalten“.")
-                        .font(HUDFont.body(12)).foregroundColor(Palette.dim)
-                    Text("Mit dem Kauf gelten die AGB. Das Abo verlängert sich automatisch und ist jederzeit zum Ende der Laufzeit kündbar.")
-                        .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                     LegalLinks()
                 }
                 .padding(16).padding(.bottom, 60)
@@ -249,31 +246,7 @@ struct ProView: View {
         }
     }
 
-    @ViewBuilder private var buyPanel: some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 10) {
-                if !cloud.loggedIn {
-                    Button("ANMELDEN ODER REGISTRIEREN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
-                } else if pro.isPro && pro.info != nil {
-                    Button("ABO VERWALTEN ODER KÜNDIGEN") { openURL(Pro.portal) }.buttonStyle(HUDButtonStyle(filled: true))
-                    HStack(spacing: 14) {
-                        Link("Kündigen ohne App", destination: Legal.kuendigen)
-                        Link("Widerrufen", destination: Legal.widerrufen)
-                    }.font(HUDFont.body(13, bold: true)).foregroundColor(pal.accent)
-                } else {
-                    Label2(text: "PRO HOLEN · 7 TAGE GRATIS")
-                    Button("MONATLICH · 4,99 €") { if let u = pro.buyURL(yearly: false) { openURL(u) } }.buttonStyle(HUDButtonStyle(filled: true))
-                    Button("JÄHRLICH · 34,99 € (SPART 41 %)") { if let u = pro.buyURL(yearly: true) { openURL(u) } }.buttonStyle(HUDButtonStyle())
-                    Button("ABO VERWALTEN") { openURL(Pro.portal) }.buttonStyle(HUDButtonStyle())
-                    if pro.info?.test == true || pro.info == nil {
-                        Text("Testmodus: Es wird nichts abgebucht. Testkarte 4242 4242 4242 4242, Datum in der Zukunft, beliebige Prüfziffer.")
-                            .font(HUDFont.body(12)).foregroundColor(Palette.dim)
-                    }
-                }
-                if cloud.loggedIn {
-                    Button("STATUS AKTUALISIEREN") { Task { await pro.refresh() } }.buttonStyle(HUDButtonStyle())
-                }
-            }
-        }
+    private var buyPanel: some View {
+        StoreBuyPanel(onLogin: { showAccount = true })
     }
 }

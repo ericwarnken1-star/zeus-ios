@@ -290,7 +290,7 @@ struct PrivacyView: View {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
                                 Label2(text: "KONTO LÖSCHEN")
-                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein laufendes Pro-Abo wird dabei sofort beendet. Die Daten auf deinem iPhone bleiben.")
+                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                                 Button(deleting ? "WIRD GELÖSCHT …" : "KONTO ENDGÜLTIG LÖSCHEN") { confirmDelete = true }
                                     .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
