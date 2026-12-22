@@ -70,6 +70,9 @@ print("HealthKit:", "eingeschaltet" if st < 300 else ("schon an" if st == 409 el
 st, r = api("/v1/apps?filter[bundleId]=" + BUNDLE)
 apps = [a for a in r.get("data", []) if a["attributes"]["bundleId"] == BUNDLE]
 if not apps:
+    st2, r2 = api("/v1/apps?limit=50")
+    found = [(a["attributes"]["name"], a["attributes"]["bundleId"]) for a in r2.get("data", [])]
+    print(f"Apps in App Store Connect (Status {st}/{st2}):", found if found else "keine")
     print("::error::Die App ist in App Store Connect noch nicht angelegt. Bitte unter appstoreconnect.apple.com › Apps › + › Neue App anlegen: "
           "Plattform iOS, Name DigiFit (oder ein freier Name), Sprache Deutsch, Bundle-ID " + BUNDLE + ", SKU digifit. Danach diesen Lauf neu starten.")
     sys.exit(1)
