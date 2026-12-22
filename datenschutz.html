@@ -70,17 +70,18 @@
 <p>Unter Android kannst du für die Geräte-Erkennung einen eigenen Anthropic-Schlüssel eintragen. Dann geht das Foto direkt vom Handy an Anthropic, nach deren Bedingungen für dein eigenes Konto.</p>
 
 <h2>6. Weitere Dienste, die die App aufruft</h2>
-<p>Dabei wird technisch bedingt immer deine IP-Adresse übertragen.</p>
+<p>Dabei wird technisch bedingt deine IP-Adresse übertragen. Nur an MET Norway geht sie nicht, weil dort unser Server anfragt.</p>
 <ul>
 <li><b>Open Food Facts</b> (Frankreich): Barcode oder Suchwort, wenn du ein Lebensmittel suchst.</li>
 <li><b>Karten:</b> auf dem iPhone Apple Karten, unter Android OpenStreetMap (OpenStreetMap Foundation, Großbritannien). Übertragen wird der angezeigte Kartenausschnitt.</li>
-<li><b>Open-Meteo</b> (nur Android): der Ort, den du für das Wetter einträgst.</li>
+<li><b>Wetter zum Training:</b> Erlaubst du den Standort, schickt die App deinen Standort, auf etwa 1 km gerundet, und die Art des Trainings an unseren Server. Das passiert nur, wenn die Wetterkarte oder das Wetter-Widget in der App zu sehen ist. Unser Server fragt damit die Vorhersage bei <b>MET Norway</b> ab (Norwegisches Meteorologisches Institut, Oslo, Norwegen). Dorthin gehen nur die gerundeten Koordinaten, nicht deine IP-Adresse und nichts über dein Konto. In unserer Datenbank speichern wir den Standort dafür nicht. In den Server-Protokollen kann er bis zu 7 Tage stehen (Abschnitt 11).</li>
+<li><b>Open-Meteo</b> (nur Android, Wetter auf der Uhr): der Ort, den du für das Wetter einträgst.</li>
 <li><b>Google ML Kit</b> (nur Android): Barcodes und Fitnessgeräte erkennt das Handy selbst, die Bilder bleiben auf dem Gerät. Google erhält dabei technische Angaben zu Gerät, App und Leistung sowie Kennungen des Geräts oder der Installation.</li>
 <li><b>Update-Prüfung</b> (nur Android): Die App fragt auf dieser Webseite nach neuen Versionen.</li>
 </ul>
 
 <h2>7. Berechtigungen</h2>
-<p>Bluetooth (Uhr verbinden), Standort (GPS-Training, auch bei gesperrtem Bildschirm, und Routen in der Nähe), Kamera (Barcodes und Fotos), Mitteilungen (Erinnerungen und Hinweise). Du kannst jede Berechtigung in den Einstellungen deines Handys entziehen. Dann geht nur die jeweilige Funktion nicht mehr.</p>
+<p>Bluetooth (Uhr verbinden), Standort (GPS-Training, auch bei gesperrtem Bildschirm, Routen in der Nähe und Wetter zum Training), Kamera (Barcodes und Fotos), Mitteilungen (Erinnerungen und Hinweise). Du kannst jede Berechtigung in den Einstellungen deines Handys entziehen. Dann geht nur die jeweilige Funktion nicht mehr.</p>
 
 <h2>8. Diese Webseite und Käufe</h2>
 <ul>
@@ -96,7 +97,7 @@
 <ul>
 <li><b>Gesundheitsdaten auf dem Server, im Coach und bei Wusel:</b> nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 Buchst. a und Art. 6 Abs. 1 Buchst. a DSGVO).</li>
 <li><b>Live-Standort, Feed und Routen:</b> deine Einwilligung durch Einschalten oder Teilen (Art. 6 Abs. 1 Buchst. a DSGVO, bei Puls auch Art. 9 Abs. 2 Buchst. a DSGVO).</li>
-<li><b>Konto, App-Funktionen und Bezahlung:</b> Erfüllung des Vertrags (Art. 6 Abs. 1 Buchst. b DSGVO).</li>
+<li><b>Konto, App-Funktionen (auch Wetter zum Training) und Bezahlung:</b> Erfüllung des Vertrags (Art. 6 Abs. 1 Buchst. b DSGVO).</li>
 <li><b>Rechnungen:</b> gesetzliche Pflicht (Art. 6 Abs. 1 Buchst. c DSGVO).</li>
 <li><b>Sicherheit, Schutz vor Missbrauch und Betrieb der Webseite:</b> berechtigtes Interesse (Art. 6 Abs. 1 Buchst. f DSGVO).</li>
 </ul>
@@ -107,6 +108,7 @@
 <li><b>Supabase</b> (USA, Speicherort der Datenbank: Irland): Konto, Datenbank und Server-Funktionen, als Auftragsverarbeiter.</li>
 <li><b>Anthropic</b> (Anthropic Ireland Ltd., Irland, und Anthropic PBC, USA): KI-Funktionen, als Auftragsverarbeiter.</li>
 <li><b>Google</b> (Google Ireland Ltd., Irland, und Google LLC, USA): Versand von E-Mails über Gmail, zum Beispiel Bestätigungen von Kündigungen und Widerrufen.</li>
+<li><b>MET Norway</b> (Norwegen, Europäischer Wirtschaftsraum): Wettervorhersage, nur gerundete Koordinaten.</li>
 <li><b>GitHub</b> (USA), <b>Stripe</b> (Irland und USA), <b>Apple</b> und <b>Google</b> (Irland und USA) für die oben genannten Zwecke.</li>
 </ul>
 <p>Bei Übermittlungen in die USA stützen wir uns auf die Standardvertragsklauseln der EU-Kommission oder, wenn der Anbieter zertifiziert ist, auf das EU-US Data Privacy Framework. Für Großbritannien gibt es einen Angemessenheitsbeschluss der EU-Kommission. Von unseren Dienstleistern verlangen wir denselben Schutz für deine Daten, wie er hier beschrieben ist.</p>
@@ -115,6 +117,7 @@
 <ul>
 <li><b>Auf dem Handy:</b> bis du die Daten oder die App löschst. Einträge in Apple Health oder Health Connect löschst du dort.</li>
 <li><b>Auf dem Server:</b> bis du sie oder dein Konto löschst.</li>
+<li><b>Server-Protokolle:</b> Bei jeder Anfrage der App oder Webseite an unseren Server hält unser Anbieter Supabase technische Angaben fest: IP-Adresse, Zeitpunkt, aufgerufene Adresse mit ihren Angaben und Gerätetyp, bei angemeldeten Nutzern auch die Konto-Kennung. Wir brauchen sie für Betrieb, Fehlersuche und Schutz vor Missbrauch. Nach 7 Tagen werden sie gelöscht.</li>
 <li><b>Nur Gesundheitsdaten löschen:</b> Das geht in der App ohne Kontoverlust: auf dem iPhone unter „Mehr › Datenschutz“, unter Android unter „Mehr › Rechtliches“. Messwerte, Schritte, Schlaf und Trainings löschen wir sofort, ebenso die Pulswerte in Feed, Routen-Zeiten und Live-Standort. Die Komplett-Sicherung löscht der Server automatisch kurz danach. Konto, Freunde, Routen und Beiträge bleiben, in Beiträgen auch Dauer, Distanz und Kalorien. Du kannst uns dafür auch schreiben.</li>
 <li><b>Nachweis deiner Einwilligungen:</b> Wir speichern, wann du welcher Fassung der Einwilligungen für Server und KI zugestimmt oder sie widerrufen hast. Damit weisen wir sie nach (Art. 7 Abs. 1 DSGVO). Der Nachweis wird mit deinem Konto gelöscht.</li>
 <li><b>Konto löschen:</b> Das geht direkt in der App: auf dem iPhone unter „Mehr › Datenschutz“, unter Android unter „Mehr › Konto“. Dann löschen wir sofort Konto, Messwerte, Trainings, Routen, Feed, Kommentare, Freundschaften und Challenges und trennen die Verbindung zu Wusel. Dateien aus der Komplett-Sicherung löscht der Server automatisch kurz danach. Über die Webseite gekaufte Abos für DigiFit und Wusel beenden wir dabei. Du kannst uns auch von der E-Mail-Adresse deines Kontos schreiben, dann löschen wir spätestens innerhalb eines Monats. Weil das Konto auch für Wusel gilt, wird dein Wusel-Zugang mit gelöscht. Abo-Daten, die wir für Rechnungen aufbewahren müssen, behalten wir ohne Verbindung zu deinem Konto.</li>
@@ -133,7 +136,7 @@
 <h2>14. Änderungen</h2>
 <p>Ändert sich die App, passen wir diese Erklärung an. Brauchen wir für etwas Neues deine Einwilligung, fragen wir dich vorher.</p>
 
-<p class="note">Stand: 21. Dezember 2026</p>
+<p class="note">Stand: 22. Dezember 2026</p>
 </main>
 <noscript><p style="padding:18px">Die Anbieterangaben werden mit JavaScript geladen. Bitte JavaScript einschalten.</p></noscript>
 <script src="recht.js"></script>
