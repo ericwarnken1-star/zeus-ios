@@ -11,7 +11,13 @@ concurrency:
 
 jobs:
   upload:
-    runs-on: macos-15
+    # Mehrere Mac-Typen gleichzeitig, weil GitHub zeitweise keine Macs zuteilt. Der erste fertige lädt hoch,
+    # ein zweiter Upload mit derselben Build-Nummer wird von Apple abgelehnt (harmlos).
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, macos-14, macos-26]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
