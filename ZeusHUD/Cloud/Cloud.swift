@@ -29,7 +29,7 @@ final class Cloud: ObservableObject {
 
     // MARK: HTTP
 
-    struct CloudError: LocalizedError { let message: String; var errorDescription: String? { message } }
+    struct CloudError: LocalizedError { let message: String; var code: Int = 0; var errorDescription: String? { message } }
 
     private func request(_ path: String, method: String = "GET", body: Data? = nil, auth: Bool = true,
                          headers: [String: String] = [:]) async throws -> Data {
@@ -59,7 +59,7 @@ final class Cloud: ObservableObject {
                     ? "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag. Morgen geht es weiter."
                     : "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag mit Free. Mit Pro sind es \(Pro.proCoachPerDay).")
             }
-            throw CloudError(message: Self.german(msg))
+            throw CloudError(message: Self.german(msg), code: code)
         }
         return data
     }

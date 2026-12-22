@@ -18,6 +18,12 @@ final class Store: ObservableObject {
     @Published private(set) var entitlement: Transaction? {
         didSet { Pro.shared.objectWillChange.send() }
     }
+    /// Server sagt: dieses Apple-Abo gehört zu einem anderen DigiFit-Konto
+    @Published private(set) var foreign = false {
+        didSet { Pro.shared.objectWillChange.send() }
+    }
+    /// Zählt für dieses Konto als Pro
+    var grantsPro: Bool { entitlement != nil && !foreign }
     @Published var busy = false
     @Published var message = ""
     private var updates: Task<Void, Never>?
@@ -108,7 +114,15 @@ final class Store: ObservableObject {
     /// Signierte Transaktion an den Server, damit my_plan() Pro meldet (Coach-Limit, andere Geräte, Android)
     private func send(_ r: VerificationResult<Transaction>) async {
         guard Cloud.shared.loggedIn else { return }
-        _ = try? await Cloud.shared.raw(Self.verifyPath, method: "POST", body: ["jws": r.jwsRepresentation])
+        do {
+            _ = try await Cloud.shared.raw(Self.verifyPath, method: "POST", body: ["jws": r.jwsRepresentation])
+            foreign = false
+        } catch let e as Cloud.CloudError where e.code == 403 {
+            foreign = true
+            message = "Dieses Apple-Abo gehört zu einem anderen DigiFit-Konto. Melde dich dort an, oder kaufe Pro mit diesem Konto neu, dann zieht das Abo hierher um."
+        } catch {
+            // 400/500/kein Netz: lokal gilt das von Apple geprüfte Abo trotzdem, beim nächsten Start erneut senden
+        }
         await Pro.shared.refresh()
     }
 }
@@ -129,7 +143,7 @@ struct StoreBuyPanel: View {
                     Text("Pro gilt für dein DigiFit-Konto, also auf all deinen Geräten. Bitte zuerst anmelden.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                     Button("ANMELDEN ODER REGISTRIEREN") { onLogin() }.buttonStyle(HUDButtonStyle(filled: true))
-                } else if store.entitlement != nil {
+                } else if store.grantsPro {
                     Button("ABO VERWALTEN ODER KÜNDIGEN") { store.manage() }.buttonStyle(HUDButtonStyle(filled: true))
                     Text("Dein Abo läuft über deine Apple-ID. Kündigen geht jederzeit in den Abo-Einstellungen.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
