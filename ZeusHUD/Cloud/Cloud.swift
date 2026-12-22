@@ -80,6 +80,11 @@ final class Cloud: ObservableObject {
         try await request(path, method: method, body: body.map { json($0) }, headers: prefer.map { ["Prefer": $0] } ?? [:])
     }
 
+    /// Anfrage ohne Anmelde-Token (POST mit JSON): für Wetter und Regenradar, damit nichts mit dem Konto verknüpft ist
+    func anon(_ path: String, body: Any) async throws -> Data {
+        try await request(path, method: "POST", body: json(body), auth: false)
+    }
+
     /// Rohdaten senden (z. B. Datensicherung in den Speicher)
     func rawData(_ path: String, method: String = "POST", data: Data? = nil, headers: [String: String] = [:]) async throws -> Data {
         try await request(path, method: method, body: data, headers: headers)

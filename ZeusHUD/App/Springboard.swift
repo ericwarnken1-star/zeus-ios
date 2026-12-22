@@ -599,10 +599,12 @@ struct HeartWidget: View {
         }
     }
 
+    @AppStorage(RadarStatus.key) private var radarOn = true
+
     private var runCard: some View {
         Button { Router.shared.open(.gps) } label: {
             VStack(spacing: 8) {
-                RouteMap(route: run.route, color: UIColor(pal.accent), guide: run.followPoints)
+                RouteMap(route: run.route, color: UIColor(pal.accent), guide: run.followPoints, radar: radarOn)
                     .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(Color.white.opacity(0.35), lineWidth: 1))
                     .shadow(color: .black.opacity(0.3), radius: 14, y: 6)

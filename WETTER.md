@@ -7,8 +7,9 @@
 - Code: `zeus-ios/supabase/functions/weather/index.ts`.
 
 ## Aufruf
-`GET https://lysvcbekyxsykoyhclse.supabase.co/functions/v1/weather?lat=52.52&lon=13.40&profile=rad`
-Header: `apikey: sb_publishable_…` (bei angemeldeten Nutzern zusätzlich `Authorization: Bearer <jwt>`, schadet nicht).
+`POST https://lysvcbekyxsykoyhclse.supabase.co/functions/v1/weather`
+Inhalt (JSON): `{"lat": 52.52, "lon": 13.40, "profile": "rad"}`. Kopfzeilen: `apikey: <publishable key>`, `Content-Type: application/json`, **kein** `Authorization`-Token (auch wenn der Nutzer angemeldet ist). Die Antwort ist unverändert.
+Das alte `GET …/weather?lat=…&lon=…&profile=…` geht übergangsweise noch, soll aber nicht mehr benutzt werden (die Koordinaten stünden dann in der Adresse und damit in den Server-Protokollen).
 - `lat`/`lon` in der App schon auf **2 Nachkommastellen runden** (etwa 1 km). Der Server rundet zur Sicherheit nochmal.
 - `profile` je Sportart:
   | profile | Sportarten |
@@ -48,4 +49,17 @@ Karte vor dem Start eines Outdoor-Trainings (iOS: GPS-Training und Training mit 
 Kein Standort-Recht → Hinweis statt Wetter. Wetter ist in Free und Pro enthalten.
 
 ## Datenschutz
-Der ungefähre Standort (auf etwa 1 km gerundet) geht an den eigenen Server (Supabase, EU) und von dort an **MET Norway** (Norwegisches Meteorologisches Institut, Oslo, EWR). MET sieht nur die IP des Servers, nicht die des Nutzers. Nichts wird gespeichert (nur kurz im Arbeitsspeicher der Funktion als Cache je gerundeter Position). Die Datenschutzerklärung muss das ergänzen (Empfänger MET Norway, Zweck Wettervorhersage, Rechtsgrundlage Vertrag/Nutzung der Funktion).
+- Der ungefähre Standort (auf etwa 1 km gerundet) geht per POST im Inhalt und **ohne Anmelde-Token** an den eigenen Server (Supabase, EU) und von dort an **MET Norway** (Norwegisches Meteorologisches Institut, Oslo, EWR). MET sieht nur die IP des Servers, nicht die des Nutzers.
+- Die Funktion speichert den Standort nicht (nur kurz im Arbeitsspeicher als Cache je gerundeter Position). **Aber:** Supabase protokolliert jede Anfrage mit IP-Adresse und Zeit (Logs etwa 7 Tage). Weil die Koordinaten im Inhalt stehen und kein Token mitgeht, steht im Protokoll weder der Standort noch das Konto.
+- Text in der App (iOS): „Wetterdaten: MET Norway (CC BY 4.0). Dein Standort geht auf etwa 1 km gerundet und ohne Konto-Bezug über den DigiFit-Server an MET Norway. DigiFit speichert ihn nicht, der Server-Anbieter protokolliert Anfragen kurzzeitig. Hinweise ohne Gewähr.“
+- Datenschutzerklärung: Empfänger MET Norway, Zweck Wettervorhersage, Rechtsgrundlage Nutzung der Funktion, Server-Protokolle beim Hoster.
+
+## Regenradar (Trainingskarte)
+- **Quelle:** Deutscher Wetterdienst, WMS-Ebene `dwd:Niederschlagsradar` (maps.dwd.de/geoserver), 5-Minuten-Bild, etwa 1 km Auflösung, nur Deutschland und Grenzgebiete. Offene Daten des DWD (GeoNutzV / CC BY 4.0, Namensnennung Pflicht), damit auch in einer App mit bezahltem Pro nutzbar. RainViewer wurde verworfen: das freie Angebot ist seit 2026 nur für private und Bildungszwecke, Zoom höchstens 7, keine Vorhersage.
+- **Aufruf:** `POST https://lysvcbekyxsykoyhclse.supabase.co/functions/v1/radar` mit Inhalt `{"z": 9, "x": 272, "y": 167}` (normale Web-Kachelnummern, EPSG:3857, wie OSM). Kopfzeilen wie beim Wetter: `apikey`, kein Token.
+- **Antwort:** `200` PNG 256 × 256, durchsichtig, Regen farbig. `204` = außerhalb des Radargebiets (leer lassen). `400` falsche Kachel, `502` DWD gerade nicht erreichbar.
+- **Zoom:** der Server nimmt z 4 bis 12. Die App holt höchstens z 10 (mehr gibt das Radar nicht her) und vergrößert darüber den passenden Ausschnitt der z-10-Kachel selbst (osmdroid: `setMaximumZoomLevel` der Quelle auf 10, darüber skaliert osmdroid automatisch).
+- **Stand:** das DWD-Bild wird alle 5 Minuten neu. Die Funktion hält Kacheln 4 Minuten im Cache. Anzeige „Stand HH:MM“ = Zeit, zu der die App die Kacheln geladen hat. Die App lädt alle 5 Minuten neu, nur solange die Karte offen und das Radar an ist.
+- **Anzeige:** Deckkraft etwa 60 % über der Karte, unter der Strecke. Schalter „Regenradar“ unter der Karte, Standard an, Einstellung bleibt gespeichert (iOS: `run.radar`).
+- **Namensnennung (Pflicht, sichtbar wenn an):** „Radar: Deutscher Wetterdienst (CC BY 4.0)“.
+- **Datenschutz:** Es geht nur die Kachelnummer (also der sichtbare Kartenausschnitt, bei Zoom 10 etwa 40 × 25 km) ohne Token an den eigenen Server. Der DWD sieht nur die Server-IP. Supabase protokolliert die Anfrage mit IP kurzzeitig, die Kachelnummer steht im Inhalt, nicht im Protokoll.

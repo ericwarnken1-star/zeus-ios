@@ -1,6 +1,6 @@
 // DigiFit Wetter: Vorhersage von MET Norway (api.met.no, CC BY 4.0) mit Hinweisen je Sportart.
-// Die App schickt nur gerundete Koordinaten (2 Nachkommastellen, etwa 1 km). Nichts wird gespeichert.
-// Anfrage: GET /functions/v1/weather?lat=52.52&lon=13.40&profile=rad
+// Die App schickt nur gerundete Koordinaten (2 Nachkommastellen, etwa 1 km). Die Funktion speichert sie nicht.
+// Anfrage: POST /functions/v1/weather {"lat":52.52,"lon":13.40,"profile":"rad"} ohne Anmelde-Token (GET mit Parametern geht auch noch)
 // profile: laufen (Standard) | rad | paddeln | wind | winter
 
 const UA = "DigiFit/1.0 https://ericwarnken1-star.github.io/zeus-ios/";
@@ -150,11 +150,14 @@ Deno.serve(async (req) => {
   // Nur für die DigiFit-Apps (öffentlicher Schlüssel im Header), damit der Dienst kein offener Wetter-Proxy ist
   const key = req.headers.get("apikey") ?? "";
   if (!key.startsWith("sb_publishable_") && !key.startsWith("eyJ")) return json({ error: "Kein App-Schlüssel" }, 401);
+  // Bevorzugt POST mit den Werten im Inhalt (dann stehen sie nicht in Protokollen der Adresse). GET bleibt für ältere Versionen.
   const u = new URL(req.url);
-  const lat = Math.round(Number(u.searchParams.get("lat")) * 100) / 100;
-  const lon = Math.round(Number(u.searchParams.get("lon")) * 100) / 100;
-  const p = (["laufen", "rad", "paddeln", "wind", "winter"].includes(u.searchParams.get("profile") ?? "")
-    ? u.searchParams.get("profile") : "laufen") as Profile;
+  let q: Record<string, unknown> = Object.fromEntries(u.searchParams);
+  if (req.method === "POST") { try { q = { ...q, ...(await req.json()) }; } catch { /* leer */ } }
+  const lat = Math.round(Number(q.lat) * 100) / 100;
+  const lon = Math.round(Number(q.lon) * 100) / 100;
+  const p = (["laufen", "rad", "paddeln", "wind", "winter"].includes(String(q.profile ?? ""))
+    ? String(q.profile) : "laufen") as Profile;
   if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) {
     return json({ error: "lat und lon fehlen" }, 400);
   }

@@ -209,9 +209,11 @@ struct RouteMap: UIViewRepresentable {
     let color: UIColor
     var guide: [CLLocation] = []     // Route zum Nachlaufen (grau) oder Vorschau
     var follow = true
+    var radar = false
     func makeUIView(context: Context) -> MKMapView {
         let m = MKMapView()
         m.delegate = context.coordinator
+        context.coordinator.map = m
         m.showsUserLocation = follow
         if follow { m.userTrackingMode = .follow }
         m.overrideUserInterfaceStyle = .dark
@@ -219,7 +221,8 @@ struct RouteMap: UIViewRepresentable {
     }
     func updateUIView(_ m: MKMapView, context: Context) {
         context.coordinator.color = color
-        m.removeOverlays(m.overlays)
+        context.coordinator.setRadar(radar)
+        m.removeOverlays(m.overlays.filter { $0 is MKPolyline })
         let g = guide.map(\.coordinate)
         if g.count > 1 {
             let line = MKPolyline(coordinates: g, count: g.count); line.title = "guide"
@@ -236,7 +239,36 @@ struct RouteMap: UIViewRepresentable {
     final class Coord: NSObject, MKMapViewDelegate {
         var color: UIColor = .cyan
         var fittedCount = 0
+        weak var map: MKMapView?
+        private var radarOverlay: RadarOverlay?
+        private var timer: Timer?
+
+        /// Regenradar an/aus; solange es an ist, alle 5 Minuten neu laden
+        func setRadar(_ on: Bool) {
+            guard on != (radarOverlay != nil) else { return }
+            if on {
+                reloadRadar()
+                timer = Timer.scheduledTimer(withTimeInterval: 300, repeats: true) { [weak self] _ in self?.reloadRadar() }
+            } else {
+                timer?.invalidate(); timer = nil
+                if let o = radarOverlay { map?.removeOverlay(o) }
+                radarOverlay = nil
+            }
+        }
+        private func reloadRadar() {
+            guard let m = map else { return }
+            let new = RadarOverlay()
+            m.insertOverlay(new, at: 0, level: .aboveRoads)
+            if let old = radarOverlay { m.removeOverlay(old) }
+            radarOverlay = new
+        }
+        deinit { timer?.invalidate() }
+
         func mapView(_ m: MKMapView, rendererFor o: MKOverlay) -> MKOverlayRenderer {
+            if let t = o as? MKTileOverlay {
+                let r = MKTileOverlayRenderer(tileOverlay: t); r.alpha = 0.6
+                return r
+            }
             let r = MKPolylineRenderer(overlay: o)
             let isGuide = (o as? MKPolyline)?.title == "guide"
             r.strokeColor = isGuide ? (m.showsUserLocation ? UIColor.white.withAlphaComponent(0.45) : color) : color
@@ -255,6 +287,7 @@ struct RunView: View {
     var follow: SharedRoute?
     var followPoints: [CLLocation] = []
     @State private var sharing = false
+    @AppStorage(RadarStatus.key) private var radar = true
 
     var body: some View {
         ZStack {
@@ -267,10 +300,11 @@ struct RunView: View {
                     Button(run.running ? "MINIMIEREN" : "FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
                 }
                 if let f = follow { Text("\(f.icon) \(f.title.uppercased())").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
-                RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints)
+                RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints, radar: radar)
                     .frame(height: 260)
                     .clipShape(ChamferShape())
                     .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
+                RadarBar()
                 if let p = plan { Text(p.title.uppercased()).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats

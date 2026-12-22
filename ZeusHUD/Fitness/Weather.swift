@@ -97,7 +97,7 @@ final class WeatherStore: NSObject, ObservableObject, CLLocationManagerDelegate 
         Task {
             defer { loading = false }
             do {
-                let d = try await Cloud.shared.raw("/functions/v1/weather?lat=\(lat)&lon=\(lon)&profile=\(p)")
+                let d = try await Cloud.shared.anon("/functions/v1/weather", body: ["lat": lat, "lon": lon, "profile": p])
                 report = try JSONDecoder().decode(WeatherReport.self, from: d)
                 fetchedAt = Date()
             } catch {
@@ -205,7 +205,7 @@ struct WeatherCard: View {
                 }
             }
         }
-        Text("\(r.attribution). Dein Standort geht auf etwa 1 km gerundet über den DigiFit-Server dorthin und wird nicht gespeichert. Hinweise ohne Gewähr.")
+        Text("\(r.attribution). Dein Standort geht auf etwa 1 km gerundet und ohne Konto-Bezug über den DigiFit-Server an MET Norway. DigiFit speichert ihn nicht, der Server-Anbieter protokolliert Anfragen kurzzeitig. Hinweise ohne Gewähr.")
             .font(HUDFont.body(10)).foregroundColor(Palette.dim)
     }
 
