@@ -9,6 +9,8 @@ enum Legal {
     static let kuendigen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/kuendigen.html")!
     static let widerrufen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/widerrufen.html")!
     /// Server-Funktion zum Löschen des Kontos (wird vom Server-Teil bereitgestellt)
+    static let supportMail = "info@immocal.org"
+    static let support = URL(string: "mailto:info@immocal.org?subject=DigiFit")!
     static let deleteRPC = "/rest/v1/rpc/delete_account"
 }
 
@@ -20,6 +22,7 @@ struct LegalLinks: View {
             Link("Datenschutz", destination: Legal.datenschutz)
             Link("AGB", destination: Legal.agb)
             Link("Impressum", destination: Legal.impressum)
+            Link("Support", destination: Legal.support)
         }
         .font(HUDFont.body(13, bold: true)).foregroundColor(pal.accent)
     }

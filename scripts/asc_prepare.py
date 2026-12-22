@@ -32,7 +32,13 @@ os.makedirs(kd, exist_ok=True)
 kp = os.path.join(kd, "AuthKey_" + os.environ["ASC_KEY_ID"].strip() + ".p8")
 open(kp, "w").write(key)
 if os.environ.get("GITHUB_ENV"):
-    open(os.environ["GITHUB_ENV"], "a").write("KEY_PATH=" + kp + "\n")
+    # Bereinigte Werte (ohne Leerzeichen/Zeilenumbrüche aus dem Einfügen) für xcodebuild weitergeben
+    with open(os.environ["GITHUB_ENV"], "a") as ge:
+        ge.write("KEY_PATH=" + kp + "\n")
+        ge.write("ASC_KEY_ID=" + os.environ["ASC_KEY_ID"].strip() + "\n")
+        ge.write("ASC_ISSUER_ID=" + os.environ["ASC_ISSUER_ID"].strip() + "\n")
+        if os.environ.get("TEAM_ID"):
+            ge.write("TEAM_ID=" + os.environ["TEAM_ID"].strip() + "\n")
 token = jwt.encode({"iss": os.environ["ASC_ISSUER_ID"].strip(), "iat": int(time.time()), "exp": int(time.time()) + 1100,
                     "aud": "appstoreconnect-v1"}, key, algorithm="ES256",
                    headers={"kid": os.environ["ASC_KEY_ID"].strip(), "typ": "JWT"})
