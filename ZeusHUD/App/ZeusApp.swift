@@ -97,6 +97,7 @@ enum Screenshots {
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
         case "social": NavigationStack { SocialView() }
+        case "pro": ProView()
         default: Text(s)
         }
     }

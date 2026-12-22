@@ -49,7 +49,7 @@ final class Pro: ObservableObject {
     }
 
     var isPro: Bool {
-        if Screenshots.active { return true }
+        if Screenshots.active { return Screenshots.screen != "pro" }
         if Store.shared.grantsPro { return true }   // Apple-Abo auf diesem Gerät
         guard Cloud.shared.loggedIn, let i = info, i.plan == "pro",
               let c = checked, Date().timeIntervalSince(c) < 7 * 86400 else { return false }

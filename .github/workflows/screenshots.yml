@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   shots:
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
@@ -25,7 +25,7 @@ jobs:
       - name: Simulator wählen
         run: |
           xcrun simctl list devices available
-          UDID=$(xcrun simctl list devices available | grep -E "iPhone 16 Pro \(|iPhone 15 Pro \(|iPhone 16 \(" | head -1 | grep -oE "[0-9A-F-]{36}")
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 16 Pro Max \(|iPhone 17 Pro Max \(|iPhone 15 Pro Max \(" | head -1 | grep -oE "[0-9A-F-]{36}")
           echo "UDID=$UDID" >> "$GITHUB_ENV"
           echo "Simulator: $UDID"
 
@@ -50,19 +50,33 @@ jobs:
             sleep ${3:-9}
             xcrun simctl io "$UDID" screenshot "shots/$1.png"
           }
-          shot 01-home-glas "-zeus.tab 0 -zeus.design glas" 14
-          shot 02-home-seite2 "-zeus.tab 0 -zeus.design glas -home.page 1" 12
-          shot 03-bearbeiten "-zeus.tab 0 -zeus.design glas -home.edit YES" 12
-          shot 04-umschalter "-zeus.tab 0 -zeus.design glas -switcher YES" 12
-          shot 05-home-warm "-zeus.tab 0 -zeus.design warm" 12
-          shot 06-home-hell "-zeus.tab 0 -zeus.design hell" 12
-          shot 07-home-cyber "-zeus.tab 0 -zeus.design cyber" 12
-          shot 08-mehr "-zeus.tab 4 -zeus.design glas"
-          shot 09-training "-zeus.tab 1 -zeus.design glas"
-          shot 10-aussehen "-screen design -zeus.design glas"
+          shot 01-home-glas "-zeus.tab 0 -zeus.design glas" 20
+          shot 02-training "-screen run -zeus.design glas" 18
+          shot 03-statistik "-screen stats -zeus.design glas" 15
+          shot 04-fortschritt "-screen progress -zeus.design glas" 15
+          shot 05-routen "-screen routes -zeus.design glas" 15
+          shot 06-sportarten "-screen sports -zeus.design glas" 15
+          shot 07-gemeinsam "-screen social -zeus.design glas" 15
+          shot 08-design "-screen design -zeus.design glas" 15
+          shot 09-pro "-screen pro -zeus.design glas" 15
           ls -la shots
 
+      - name: In App Store Connect hochladen
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python3 -m pip install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || python3 -m pip install --quiet pyjwt cryptography
+          # Leere Fotos (nur eine Farbe) aussortieren
+          python3 -c "import sys,os,zlib; [print(f, os.path.getsize('shots/'+f)) for f in sorted(os.listdir('shots'))]"
+          mkdir -p store && for f in shots/*.png; do [ $(stat -f%z "$f") -gt 150000 ] && cp "$f" store/; done
+          ls store
+          python3 scripts/asc_prepare.py
+          python3 scripts/asc_screens.py store shots/09-pro.png
+
       - name: Als Release veröffentlichen
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

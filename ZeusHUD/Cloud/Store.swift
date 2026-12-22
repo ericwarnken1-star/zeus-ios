@@ -139,7 +139,14 @@ struct StoreBuyPanel: View {
     var body: some View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
-                if !cloud.loggedIn {
+                if Screenshots.screen == "pro" {
+                    // Nur für Bildschirmfotos (Simulator ohne App Store): so sieht der Kauf aus
+                    Label2(text: "PRO HOLEN")
+                    Button("MONATLICH · 4,99 € · 1 WOCHE GRATIS") {}.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("JÄHRLICH · 34,99 € · 1 WOCHE GRATIS") {}.buttonStyle(HUDButtonStyle())
+                    Button("KÄUFE WIEDERHERSTELLEN") {}.buttonStyle(HUDButtonStyle())
+                    Text(terms).font(HUDFont.body(11)).foregroundColor(Palette.dim)
+                } else if !cloud.loggedIn {
                     Text("Pro gilt für dein DigiFit-Konto, also auf all deinen Geräten. Bitte zuerst anmelden.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                     Button("ANMELDEN ODER REGISTRIEREN") { onLogin() }.buttonStyle(HUDButtonStyle(filled: true))
