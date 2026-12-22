@@ -49,6 +49,7 @@ def api(path, method="GET", body=None):
 
 st, r = api("/v1/bundleIds?filter[identifier]=" + BUNDLE + "&limit=200")
 if st == 401:
+    print("Antwort von Apple:", json.dumps(r.get("errors", r))[:400])
     print("::error::App Store Connect lehnt den API-Schlüssel ab. Bitte ASC_KEY_ID, ASC_ISSUER_ID und ASC_KEY_P8 prüfen.")
     sys.exit(1)
 match = [b for b in r.get("data", []) if b["attributes"]["identifier"] == BUNDLE]
