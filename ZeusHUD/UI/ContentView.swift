@@ -319,9 +319,10 @@ struct ContentView: View {
             } else {
                 Button("VERBINDEN") { w.startScan(); showScan = true }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
             }
-            #if DEBUG
-            Button(w.demo ? "DEMO AUS" : "DEMO") { w.toggleDemo() }.buttonStyle(HUDButtonStyle(active: w.demo)).frame(width: 120)
-            #endif
+            // Ausprobieren ohne Uhr (auch für Apples App-Prüfung): zeigt Beispielwerte, speichert nichts in Apple Health
+            if w.demo || !w.hasLink {
+                Button(w.demo ? "DEMO AUS" : "DEMO") { w.toggleDemo() }.buttonStyle(HUDButtonStyle(active: w.demo)).frame(width: 120)
+            }
         }
         .padding(.top, 6)
     }
