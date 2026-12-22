@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.3.1",
-  "notes": "KI-Wochenplan jetzt auch in Free (3 KI-Anfragen am Tag). Feste Trainingspläne bleiben Pro. Passwort vergessen: Der Link in der E-Mail öffnet jetzt eine Seite, auf der du direkt ein neues Passwort setzt. Dazu alles aus 2.3: Wohlbefinden, Import, Bericht, Level, Sprach-Coach, Kontrast und Widgets.",
+  "versionCode": 10,
+  "versionName": "2.4",
+  "notes": "Neu: Wetter zum Training. Vor jedem Outdoor-Training siehst du Temperatur, Wind mit Böen, Regen und eine Ampel mit Hinweisen passend zur Sportart (Laufen, Rad, Paddeln, Segeln und Surfen, Wintersport), dazu die nächsten 12 Stunden und die beste Zeit. Gleiche Daten wie beim iPhone (MET Norway). Neues Startseiten-Widget „Wetter zum Training“.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
