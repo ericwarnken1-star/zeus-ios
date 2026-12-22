@@ -160,13 +160,13 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto, .pro, .datenschutz, .alle]
+        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
     var isFolder: Bool { !children.isEmpty }
 
-    static var searchable: [Dest] { allCases.filter { !$0.isFolder } }
+    static var searchable: [Dest] { allCases.filter { !$0.isFolder && ($0 != .pro || Pro.salesEnabled) } }
 }
 
 /// Steuert, wohin ein Tipp führt: Reiter wechseln, Seite öffnen, Vollbild (Training) oder Aktion.

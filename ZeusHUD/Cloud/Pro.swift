@@ -29,7 +29,7 @@ final class Pro: ObservableObject {
     /// Pro-Seite über allem zeigen
     var paywall: Bool {
         get { false }
-        set { if newValue, !Screenshots.active { TopPresenter.present(ProView(showClose: true)) } }
+        set { if newValue, Self.salesEnabled, !Screenshots.active { TopPresenter.present(ProView(showClose: true)) } }
     }
     @Published var loading = false
 
@@ -48,7 +48,12 @@ final class Pro: ObservableObject {
         checked = d.object(forKey: "pro.checked") as? Date
     }
 
+    /// Version 1 im App Store ist kostenlos: kein Verkauf, alle Funktionen frei (nur der KI-Coach bleibt beim Server-Limit).
+    /// Für den Pro-Start per Update auf true setzen.
+    nonisolated static let salesEnabled = false
+
     var isPro: Bool {
+        if !Self.salesEnabled { return true }
         if Screenshots.active { return Screenshots.screen != "pro" }
         if Store.shared.grantsPro { return true }   // Apple-Abo auf diesem Gerät
         guard Cloud.shared.loggedIn, let i = info, i.plan == "pro",

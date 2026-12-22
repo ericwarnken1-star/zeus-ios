@@ -58,7 +58,6 @@ jobs:
           shot 06-sportarten "-screen sports -zeus.design glas" 15
           shot 07-gemeinsam "-screen social -zeus.design glas" 15
           shot 08-design "-screen design -zeus.design glas" 15
-          shot 09-pro "-screen pro -zeus.design glas" 15
           ls -la shots
 
       - name: In App Store Connect hochladen
@@ -73,7 +72,7 @@ jobs:
           mkdir -p store && for f in shots/*.png; do [ $(stat -f%z "$f") -gt 150000 ] && cp "$f" store/; done
           ls store
           python3 scripts/asc_prepare.py
-          python3 scripts/asc_screens.py store shots/09-pro.png
+          python3 scripts/asc_screens.py store ""
 
       - name: Als Release veröffentlichen
         if: always()

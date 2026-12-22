@@ -60,7 +60,9 @@ for f in sorted(os.listdir(folder))[:10]:
     if f.endswith(".png"):
         upload("appScreenshots", {"appScreenshotSet": {"data": {"type": "appScreenshotSets", "id": sid}}}, os.path.join(folder, f))
 
-# Abo-Prüffoto
+# Abo-Prüffoto (nur wenn eins angegeben ist)
+if not review:
+    sys.exit(0)
 st, r = api(f"/v1/apps/{app}/subscriptionGroups?include=subscriptions")
 for s in r.get("included", []):
     if s["type"] != "subscriptions":

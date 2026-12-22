@@ -55,7 +55,7 @@ final class Cloud: ObservableObject {
             if code == 429 && path.hasPrefix("/functions/v1/coach") {
                 let lim = (obj?["limit"] as? Int) ?? (Pro.shared.isPro ? Pro.proCoachPerDay : Pro.freeCoachPerDay)
                 Pro.shared.coachLimitReached()
-                throw CloudError(message: Pro.shared.isPro
+                throw CloudError(message: (Pro.shared.isPro || !Pro.salesEnabled)
                     ? "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag. Morgen geht es weiter."
                     : "Tageslimit erreicht: \(lim) KI-Anfragen pro Tag mit Free. Mit Pro sind es \(Pro.proCoachPerDay).")
             }
