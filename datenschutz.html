@@ -70,11 +70,12 @@
 <p>Unter Android kannst du für die Geräte-Erkennung einen eigenen Anthropic-Schlüssel eintragen. Dann geht das Foto direkt vom Handy an Anthropic, nach deren Bedingungen für dein eigenes Konto.</p>
 
 <h2>6. Weitere Dienste, die die App aufruft</h2>
-<p>Dabei wird technisch bedingt deine IP-Adresse übertragen. Nur an MET Norway geht sie nicht, weil dort unser Server anfragt.</p>
+<p>Dabei wird technisch bedingt deine IP-Adresse übertragen. Nur an MET Norway und den Deutschen Wetterdienst geht sie nicht, weil dort unser Server anfragt.</p>
 <ul>
 <li><b>Open Food Facts</b> (Frankreich): Barcode oder Suchwort, wenn du ein Lebensmittel suchst.</li>
 <li><b>Karten:</b> auf dem iPhone Apple Karten, unter Android OpenStreetMap (OpenStreetMap Foundation, Großbritannien). Übertragen wird der angezeigte Kartenausschnitt.</li>
-<li><b>Wetter zum Training:</b> Erlaubst du den Standort, schickt die App deinen Standort, auf etwa 1 km gerundet, und die Art des Trainings an unseren Server. Das passiert nur, wenn die Wetterkarte oder das Wetter-Widget in der App zu sehen ist. Unser Server fragt damit die Vorhersage bei <b>MET Norway</b> ab (Norwegisches Meteorologisches Institut, Oslo, Norwegen). Dorthin gehen nur die gerundeten Koordinaten, nicht deine IP-Adresse und nichts über dein Konto. In unserer Datenbank speichern wir den Standort dafür nicht. In den Server-Protokollen kann er bis zu 7 Tage stehen (Abschnitt 11).</li>
+<li><b>Wetter zum Training:</b> Erlaubst du den Standort, schickt die App deinen Standort, auf etwa 1 km gerundet, und die Art des Trainings an unseren Server. Das passiert nur, wenn die Wetterkarte oder das Wetter-Widget in der App zu sehen ist. Unser Server fragt damit die Vorhersage bei <b>MET Norway</b> ab (Norwegisches Meteorologisches Institut, Oslo, Norwegen). Dorthin gehen nur die gerundeten Koordinaten, nicht deine IP-Adresse und nichts über dein Konto. In unserer Datenbank speichern wir den Standort dafür nicht. Die iPhone-App schickt ihn ohne Bezug zu deinem Konto und so, dass er nicht in den Server-Protokollen steht. Unter Android und in älteren iPhone-Versionen kann er dort bis zu 7 Tage stehen (Abschnitt 11).</li>
+<li><b>Regenradar auf der Trainingskarte</b> (nur iPhone): Ist das Regenradar an, schickt die App die Nummern der sichtbaren Kartenausschnitte an unseren Server, ohne Bezug zu deinem Konto. Ein Ausschnitt ist in der Regel mindestens etwa 25 km breit. Dein genauer Standort wird dafür nicht übertragen. Unser Server holt die Bilder beim <b>Deutschen Wetterdienst</b> (Offenbach). Der erfährt nur den Ausschnitt, nicht deine IP-Adresse. Den Ausschnitt speichern wir nicht dauerhaft, er liegt nur wenige Minuten im Arbeitsspeicher. Das Regenradar ist am Anfang eingeschaltet. Ausschalten kannst du es unter der Karte.</li>
 <li><b>Open-Meteo</b> (nur Android, Wetter auf der Uhr): der Ort, den du für das Wetter einträgst.</li>
 <li><b>Google ML Kit</b> (nur Android): Barcodes und Fitnessgeräte erkennt das Handy selbst, die Bilder bleiben auf dem Gerät. Google erhält dabei technische Angaben zu Gerät, App und Leistung sowie Kennungen des Geräts oder der Installation.</li>
 <li><b>Update-Prüfung</b> (nur Android): Die App fragt auf dieser Webseite nach neuen Versionen.</li>
@@ -97,7 +98,7 @@
 <ul>
 <li><b>Gesundheitsdaten auf dem Server, im Coach und bei Wusel:</b> nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 Buchst. a und Art. 6 Abs. 1 Buchst. a DSGVO).</li>
 <li><b>Live-Standort, Feed und Routen:</b> deine Einwilligung durch Einschalten oder Teilen (Art. 6 Abs. 1 Buchst. a DSGVO, bei Puls auch Art. 9 Abs. 2 Buchst. a DSGVO).</li>
-<li><b>Konto, App-Funktionen (auch Wetter zum Training) und Bezahlung:</b> Erfüllung des Vertrags (Art. 6 Abs. 1 Buchst. b DSGVO).</li>
+<li><b>Konto, App-Funktionen (auch Wetter und Regenradar zum Training) und Bezahlung:</b> Erfüllung des Vertrags (Art. 6 Abs. 1 Buchst. b DSGVO).</li>
 <li><b>Rechnungen:</b> gesetzliche Pflicht (Art. 6 Abs. 1 Buchst. c DSGVO).</li>
 <li><b>Sicherheit, Schutz vor Missbrauch und Betrieb der Webseite:</b> berechtigtes Interesse (Art. 6 Abs. 1 Buchst. f DSGVO).</li>
 </ul>
@@ -109,6 +110,7 @@
 <li><b>Anthropic</b> (Anthropic Ireland Ltd., Irland, und Anthropic PBC, USA): KI-Funktionen, als Auftragsverarbeiter.</li>
 <li><b>Google</b> (Google Ireland Ltd., Irland, und Google LLC, USA): Versand von E-Mails über Gmail, zum Beispiel Bestätigungen von Kündigungen und Widerrufen.</li>
 <li><b>MET Norway</b> (Norwegen, Europäischer Wirtschaftsraum): Wettervorhersage, nur gerundete Koordinaten.</li>
+<li><b>Deutscher Wetterdienst</b> (Deutschland): Regenradar, nur Kartenausschnitte.</li>
 <li><b>GitHub</b> (USA), <b>Stripe</b> (Irland und USA), <b>Apple</b> und <b>Google</b> (Irland und USA) für die oben genannten Zwecke.</li>
 </ul>
 <p>Bei Übermittlungen in die USA stützen wir uns auf die Standardvertragsklauseln der EU-Kommission oder, wenn der Anbieter zertifiziert ist, auf das EU-US Data Privacy Framework. Für Großbritannien gibt es einen Angemessenheitsbeschluss der EU-Kommission. Von unseren Dienstleistern verlangen wir denselben Schutz für deine Daten, wie er hier beschrieben ist.</p>
