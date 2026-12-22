@@ -70,7 +70,18 @@ print("HealthKit:", "eingeschaltet" if st < 300 else ("schon an" if st == 409 el
 st, r = api("/v1/apps?filter[bundleId]=" + BUNDLE)
 apps = [a for a in r.get("data", []) if a["attributes"]["bundleId"] == BUNDLE]
 if not apps:
+    # App mit falscher Bundle-ID angelegt (z. B. die des Widgets)? Vor dem ersten Build lässt sie sich noch umstellen.
     st2, r2 = api("/v1/apps?limit=50")
+    near = [a for a in r2.get("data", []) if a["attributes"]["bundleId"].startswith(BUNDLE + ".")]
+    for a in near:
+        print("App mit anderer Bundle-ID gefunden:", a["attributes"]["name"], "| endet auf .widgets:", a["attributes"]["bundleId"].endswith(".widgets"))
+        st3, r3 = api("/v1/apps/" + a["id"], "PATCH", {"data": {"type": "apps", "id": a["id"], "attributes": {"bundleId": BUNDLE}}})
+        if st3 < 300:
+            print("Bundle-ID der App auf", BUNDLE, "umgestellt")
+            apps = [a]
+            break
+        print("Umstellen nicht möglich:", st3, json.dumps(r3)[:400])
+if not apps:
     found = [(a["attributes"]["name"], a["attributes"]["bundleId"]) for a in r2.get("data", [])]
     print(f"Apps in App Store Connect (Status {st}/{st2}):", found if found else "keine")
     print("::error::Die App ist in App Store Connect noch nicht angelegt. Bitte unter appstoreconnect.apple.com › Apps › + › Neue App anlegen: "
