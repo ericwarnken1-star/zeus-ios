@@ -4,10 +4,35 @@ import json, os, sys, time, urllib.request, urllib.error
 import jwt  # pyjwt
 
 BUNDLE = os.environ.get("BUNDLE_ID", "de.zeushud.app")
-key = os.environ["ASC_KEY_P8"].strip()
-if "BEGIN PRIVATE KEY" not in key:
-    print("::error::ASC_KEY_P8 sieht nicht wie der Inhalt der .p8-Datei aus (es fehlt -----BEGIN PRIVATE KEY-----).")
+import base64, re
+
+def normalize(raw):
+    """Nimmt den .p8-Inhalt auch ohne Kopfzeilen, in einer Zeile oder mit \\n statt Zeilenumbrüchen an."""
+    k = raw.strip().strip('"').strip("'").replace("\\n", "\n").replace("\r", "")
+    body = re.sub(r"-----(BEGIN|END) [A-Z ]*-----", "", k)
+    body = re.sub(r"\s+", "", body)
+    if not re.fullmatch(r"[A-Za-z0-9+/=]{100,}", body):
+        return None
+    try:
+        base64.b64decode(body, validate=True)
+    except Exception:
+        return None
+    lines = "\n".join(body[i:i + 64] for i in range(0, len(body), 64))
+    return "-----BEGIN PRIVATE KEY-----\n" + lines + "\n-----END PRIVATE KEY-----\n"
+
+raw = os.environ["ASC_KEY_P8"]
+key = normalize(raw)
+if key is None:
+    hint = "Dateiname statt Inhalt?" if raw.strip().lower().endswith(".p8") else f"{len(raw.strip())} Zeichen, kein gültiger Schlüssel"
+    print(f"::error::ASC_KEY_P8 ist nicht der Inhalt der .p8-Datei ({hint}). Bitte die Datei mit dem Editor öffnen und alles kopieren.")
     sys.exit(1)
+# Bereinigten Schlüssel für xcodebuild ablegen
+kd = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "keys")
+os.makedirs(kd, exist_ok=True)
+kp = os.path.join(kd, "AuthKey_" + os.environ["ASC_KEY_ID"].strip() + ".p8")
+open(kp, "w").write(key)
+if os.environ.get("GITHUB_ENV"):
+    open(os.environ["GITHUB_ENV"], "a").write("KEY_PATH=" + kp + "\n")
 token = jwt.encode({"iss": os.environ["ASC_ISSUER_ID"].strip(), "iat": int(time.time()), "exp": int(time.time()) + 1100,
                     "aud": "appstoreconnect-v1"}, key, algorithm="ES256",
                    headers={"kid": os.environ["ASC_KEY_ID"].strip(), "typ": "JWT"})

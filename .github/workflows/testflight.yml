@@ -52,9 +52,8 @@ jobs:
       - name: API-Schlüssel ablegen
         if: steps.check.outputs.ok == 'true'
         run: |
-          mkdir -p "$RUNNER_TEMP/keys"
-          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8"
-          echo "KEY_PATH=$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8" >> "$GITHUB_ENV"
+          # asc_prepare.py hat den bereinigten Schlüssel schon abgelegt (KEY_PATH)
+          test -s "$KEY_PATH" && echo "Schlüssel liegt bereit"
 
       - name: Archiv bauen
         if: steps.check.outputs.ok == 'true'
