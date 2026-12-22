@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.4",
-  "notes": "Neu: Wetter zum Training. Vor jedem Outdoor-Training siehst du Temperatur, Wind mit Böen, Regen und eine Ampel mit Hinweisen passend zur Sportart (Laufen, Rad, Paddeln, Segeln und Surfen, Wintersport), dazu die nächsten 12 Stunden und die beste Zeit. Gleiche Daten wie beim iPhone (MET Norway). Neues Startseiten-Widget „Wetter zum Training“.",
+  "versionCode": 11,
+  "versionName": "2.5",
+  "notes": "Neu: Live-Regenradar auf der Karte beim GPS-Training (Deutscher Wetterdienst), mit Knopf zum Ein- und Ausschalten. Uhr-Wetter jetzt aus derselben Quelle wie das Trainings-Wetter: braucht den Standort, aktualisiert beim Öffnen der App und beim Verbinden der Uhr (höchstens stündlich) und zeigt die Vorschau für heute.",
   "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
 }
