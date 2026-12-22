@@ -15,7 +15,7 @@ final class Store: ObservableObject {
 
     @Published private(set) var products: [Product] = []
     /// Aktives Apple-Abo auf diesem Gerät (von StoreKit geprüft)
-    @Published private(set) var entitlement: Transaction? {
+    @Published private(set) var entitlement: StoreKit.Transaction? {
         didSet { Pro.shared.objectWillChange.send() }
     }
     /// Server sagt: dieses Apple-Abo gehört zu einem anderen DigiFit-Konto
@@ -35,7 +35,7 @@ final class Store: ObservableObject {
     func start() {
         guard updates == nil else { return }
         updates = Task { [weak self] in
-            for await result in Transaction.updates {
+            for await result in StoreKit.Transaction.updates {
                 await self?.handle(result)
             }
         }
@@ -53,8 +53,8 @@ final class Store: ObservableObject {
 
     /// Aktuelle Berechtigung aus StoreKit lesen
     func refreshEntitlement(sendToServer: Bool) async {
-        var best: (Transaction, VerificationResult<Transaction>)?
-        for await r in Transaction.currentEntitlements {
+        var best: (StoreKit.Transaction, VerificationResult<StoreKit.Transaction>)?
+        for await r in StoreKit.Transaction.currentEntitlements {
             guard case .verified(let t) = r, t.productType == .autoRenewable, t.revocationDate == nil,
                   [Self.monthlyID, Self.yearlyID].contains(t.productID) else { continue }
             if let e = t.expirationDate, e < Date() { continue }
@@ -104,7 +104,7 @@ final class Store: ObservableObject {
         Task { try? await AppStore.showManageSubscriptions(in: scene) }
     }
 
-    private func handle(_ r: VerificationResult<Transaction>) async {
+    private func handle(_ r: VerificationResult<StoreKit.Transaction>) async {
         guard case .verified(let t) = r else { return }
         await send(r)
         await refreshEntitlement(sendToServer: false)
@@ -112,7 +112,7 @@ final class Store: ObservableObject {
     }
 
     /// Signierte Transaktion an den Server, damit my_plan() Pro meldet (Coach-Limit, andere Geräte, Android)
-    private func send(_ r: VerificationResult<Transaction>) async {
+    private func send(_ r: VerificationResult<StoreKit.Transaction>) async {
         guard Cloud.shared.loggedIn else { return }
         do {
             _ = try await Cloud.shared.raw(Self.verifyPath, method: "POST", body: ["jws": r.jwsRepresentation])
