@@ -80,7 +80,8 @@ workflows:
           tail -5 export.log
           IPA=$(ls build/export/*.ipa | head -1); echo "IPA: $IPA"
           mkdir -p ~/.appstoreconnect/private_keys && cp "$KEY_PATH" ~/.appstoreconnect/private_keys/
-          if xcrun altool --upload-app -f "$IPA" -t ios --apiKey "$KID" --apiIssuer "$ISS" > upload.log 2>&1; then
+          if xcrun altool --upload-app -f "$IPA" -t ios --apiKey "$KID" --apiIssuer "$ISS" --output-format json > upload.log 2>&1 \
+             && ! grep -q '"product-errors"' upload.log; then
             tail -5 upload.log
           else
             tail -30 upload.log
