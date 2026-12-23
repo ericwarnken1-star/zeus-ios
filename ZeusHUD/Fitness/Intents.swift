@@ -4,7 +4,7 @@ import Foundation
 /// Siri und Kurzbefehle: „Hey Siri, Wasser in DigiFit“, „Tagesform in DigiFit“ …
 struct AddWaterIntent: AppIntent {
     static var title: LocalizedStringResource = "Wasser eintragen"
-    static var description = IntentDescription("Trägt getrunkenes Wasser ein und speichert es in Apple Health.")
+    static var description = IntentDescription("Trägt getrunkenes Wasser ein und speichert es in der Health-App.")
     @Parameter(title: "Milliliter", default: 250) var ml: Int
 
     @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
