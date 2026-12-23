@@ -171,7 +171,7 @@ workflows:
           xcodegen generate
           UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
           echo "$UDID" > udid.txt
-          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Debug -destination "id=$UDID" \
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
             -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
           grep -E "error:|BUILD (SUCCEEDED|FAILED)" build.log | sort -u
           grep -q "BUILD SUCCEEDED" build.log
@@ -183,7 +183,7 @@ workflows:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP"
           # Testfoto aus dem frei lizenzierten Datensatz (CC BY 4.0), nicht im Repo
-          curl -fsSL -o "$CM_BUILD_DIR/foto.jpg" "$(sed -n "s/.*TESTFOTO: '\(.*\)'/\1/p" .github/workflows/blutdruck-pruefen.yml)"
+          curl -fsSL -o "$CM_BUILD_DIR/foto.jpg" "https://raw.githubusercontent.com/lixiaoqingnnz/Blood-pressure-monitor-OCR/f4b4fdf6a7c077f7a1745d6b93b8e6c405e79880/yolov8-obb/image/0002949_microlife-a2-classic-blood-pressure-monitor_510.jpeg"
           mkdir -p shots
           shot() {
             xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
@@ -192,7 +192,12 @@ workflows:
             xcrun simctl io "$UDID" screenshot "shots/$1.png"
           }
           shot tagebuch "-screen blutdruck -zeus.design glas"
-          shot foto "-screen blutdruck-foto -zeus.design glas -bp.photo $CM_BUILD_DIR/foto.jpg"
+          OUT="$CM_BUILD_DIR/gelesen.txt"; rm -f "$OUT"
+          shot foto-15s "-screen blutdruck-foto -zeus.design glas -bp.photo $CM_BUILD_DIR/foto.jpg -bp.out $OUT"
+          for i in $(seq 1 45); do [ -s "$OUT" ] && break; sleep 2; done
+          sleep 2; xcrun simctl io "$UDID" screenshot shots/foto-fertig.png
+          echo "GELESEN: $(cat "$OUT" 2>/dev/null || echo nichts nach 105 Sekunden)"
+          grep -q "^129/78/75 " "$OUT"
     artifacts:
       - shots/*.png
       - build.log

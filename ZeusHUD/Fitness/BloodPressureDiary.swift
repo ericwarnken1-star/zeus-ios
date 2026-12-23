@@ -188,6 +188,7 @@ struct BPDiaryView: View {
                 }.padding(16).padding(.bottom, 40)
             }
         }
+        .environment(\.locale, Locale(identifier: "de_DE"))
         .navigationTitle("Blutdruck")
         .navigationBarTitleDisplayMode(.inline)
         // Erst wenn die Kamera ganz zu ist, das nächste Fenster öffnen
@@ -374,6 +375,7 @@ struct BPReviewView: View {
             }
         }
         .toolbar { ToolbarItemGroup(placement: .keyboard) { Spacer(); Button("Fertig") { focus = nil } } }
+        .environment(\.locale, Locale(identifier: "de_DE"))
         .task { await start() }
     }
 
@@ -406,8 +408,13 @@ struct BPReviewView: View {
         }
         guard let img = draft.photo, sys.isEmpty, dia.isEmpty else { return }
         busy = true
+        let began = Date()
         let r = await BPPhoto.read(img)
         busy = false
+        if Screenshots.active, let out = UserDefaults.standard.string(forKey: "bp.out") {   // Prüf-Build: Ergebnis und Lesezeit
+            let v = [r?.sys.value, r?.dia.value, r?.pulse.value].map { $0.map(String.init) ?? "-" }.joined(separator: "/")
+            try? "\(v) \(Int(Date().timeIntervalSince(began) * 1000)) ms".write(toFile: out, atomically: true, encoding: .utf8)
+        }
         guard let r, !r.isEmpty else {
             info = "Ich konnte die Werte auf dem Foto nicht lesen. Trag sie bitte ein oder mach ein neues Foto, näher dran und ohne Spiegelung."
             return
