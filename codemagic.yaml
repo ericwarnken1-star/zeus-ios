@@ -94,3 +94,58 @@ workflows:
       - archive.log
       - export.log
       - upload.log
+
+  screenshots:
+    name: Bildschirmfotos (Simulator)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      groups:
+        - asc
+      xcode: latest
+    scripts:
+      - name: Projekt und Simulator-Build
+        script: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro Max \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "Simulator: $UDID"; echo "$UDID" > udid.txt
+          set -o pipefail
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tail -15
+      - name: Fotos machen
+        script: |
+          UDID=$(cat udid.txt)
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryLevel 100 --batteryState charged --cellularBars 4 --wifiBars 3 || true
+          APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl privacy "$UDID" grant location de.zeushud.app || true
+          mkdir -p shots
+          shot() {
+            xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+            xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $2
+            sleep ${3:-9}
+            xcrun simctl io "$UDID" screenshot "shots/$1.png"
+          }
+          shot 01-home-glas "-zeus.tab 0 -zeus.design glas" 20
+          shot 02-training "-screen run -zeus.design glas" 18
+          shot 03-statistik "-screen stats -zeus.design glas" 15
+          shot 04-fortschritt "-screen progress -zeus.design glas" 15
+          shot 05-routen "-screen routes -zeus.design glas" 15
+          shot 06-sportarten "-screen sports -zeus.design glas" 15
+          shot 07-gemeinsam "-screen social -zeus.design glas" 15
+          shot 08-design "-screen design -zeus.design glas" 15
+          ls -la shots
+      - name: In App Store Connect hochladen
+        script: |
+          export TEAM_ID="$APPLE_TEAM_ID" RUNNER_TEMP="$CM_BUILD_DIR/tmp" GITHUB_ENV="$CM_BUILD_DIR/cm.env"
+          mkdir -p "$RUNNER_TEMP"
+          pip3 install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || pip3 install --quiet pyjwt cryptography
+          mkdir -p store && for f in shots/*.png; do [ $(stat -f%z "$f") -gt 150000 ] && cp "$f" store/; done
+          ls store
+          python3 scripts/asc_prepare.py
+          python3 scripts/asc_screens.py store ""
+    artifacts:
+      - shots/*.png
