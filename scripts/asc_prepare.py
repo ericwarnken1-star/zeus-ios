@@ -54,10 +54,14 @@ def api(path, method="GET", body=None):
         return e.code, json.loads(e.read() or b"{}")
 
 st, r = api("/v1/bundleIds?filter[identifier]=" + BUNDLE + "&limit=200")
-if st == 401:
+if os.environ.get("ASC_DIAG"):
+    print("Apple-Antwort:", st)
+if st == 401 or os.environ.get("ASC_DIAG"):
     print("Antwort von Apple:", json.dumps(r.get("errors", r))[:400])
     # Nur öffentliche Angaben ausgeben, damit sich falsch eingefügte Werte finden lassen
     kid = os.environ["ASC_KEY_ID"].strip(); iss = os.environ["ASC_ISSUER_ID"].strip()
+    import hashlib
+    print("Prüfsummen (Key-ID / Issuer-ID):", hashlib.sha256(kid.encode()).hexdigest()[:10], "/", hashlib.sha256(iss.encode()).hexdigest()[:10])
     print("Key-ID:", kid, "(", len(kid), "Zeichen )", "| Issuer-ID:", iss, "(", len(iss), "Zeichen, UUID-Form:",
           bool(re.fullmatch(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", iss)), ")")
     try:
@@ -68,8 +72,9 @@ if st == 401:
         print("Öffentlicher Schlüssel (SHA-256, Anfang):", h.finalize().hex()[:16])
     except Exception as e:
         print("Schlüssel lässt sich nicht lesen:", type(e).__name__)
-    print("::error::App Store Connect lehnt den API-Schlüssel ab. Bitte ASC_KEY_ID, ASC_ISSUER_ID und ASC_KEY_P8 prüfen.")
-    sys.exit(1)
+    if st == 401:
+        print("::error::App Store Connect lehnt den API-Schlüssel ab. Bitte ASC_KEY_ID, ASC_ISSUER_ID und ASC_KEY_P8 prüfen.")
+    sys.exit(1 if st == 401 else 0)
 match = [b for b in r.get("data", []) if b["attributes"]["identifier"] == BUNDLE]
 if match:
     bid = match[0]["id"]
