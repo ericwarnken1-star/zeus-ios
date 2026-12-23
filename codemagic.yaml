@@ -1,0 +1,71 @@
+# DigiFit: Build und Upload zu TestFlight auf Codemagic (Ausweich-Weg, wenn GitHub keine Macs zuteilt).
+# Einmalig in Codemagic: App aus dem Repo zeus-ios hinzufügen und unter
+# „Environment variables" die Gruppe "asc" anlegen (alle als „Secure"):
+#   ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (ganzer Inhalt der .p8-Datei), APPLE_TEAM_ID
+workflows:
+  testflight:
+    name: TestFlight (App Store)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      groups:
+        - asc
+      xcode: latest
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+    scripts:
+      - name: App Store Connect vorbereiten
+        script: |
+          export TEAM_ID="$APPLE_TEAM_ID" RUNNER_TEMP="$CM_BUILD_DIR/tmp" GITHUB_ENV="$CM_BUILD_DIR/cm.env"
+          mkdir -p "$RUNNER_TEMP"
+          pip3 install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || pip3 install --quiet pyjwt cryptography
+          python3 scripts/asc_prepare.py
+      - name: XcodeGen und Projekt
+        script: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+      - name: Archiv bauen
+        script: |
+          set -o pipefail
+          TEAM=$(printf '%s' "$APPLE_TEAM_ID" | tr -d '[:space:]')
+          BUILD_NO=$((2000 + ${BUILD_NUMBER:-0}))
+          xcodebuild archive -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/DigiFit.xcarchive \
+            CURRENT_PROJECT_VERSION=$BUILD_NO DEVELOPMENT_TEAM=$TEAM \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > archive.log 2>&1 || true
+          grep -E "error:|ARCHIVE (SUCCEEDED|FAILED)" archive.log || true
+          grep -q "ARCHIVE SUCCEEDED" archive.log
+          APP=build/DigiFit.xcarchive/Products/Applications/ZeusHUD.app
+          for X in "$APP"/PlugIns/*.appex; do [ -d "$X" ] && codesign --force --sign - --entitlements ZeusWidgets/ZeusWidgets.entitlements --timestamp=none "$X"; done
+          codesign --force --sign - --entitlements ZeusHUD/ZeusHUD.entitlements --timestamp=none "$APP"
+          echo "Build-Nummer: $BUILD_NO"
+      - name: Signieren und zu TestFlight hochladen
+        script: |
+          set -o pipefail
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]'); ISS=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]'); TEAM=$(printf '%s' "$APPLE_TEAM_ID" | tr -d '[:space:]')
+          KEY_PATH="$CM_BUILD_DIR/tmp/keys/AuthKey_${KID}.p8"
+          cat > ExportOptions.plist <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${TEAM}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+            <key>uploadSymbols</key><true/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath build/DigiFit.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath build/export \
+            -allowProvisioningUpdates -authenticationKeyPath "$KEY_PATH" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" \
+            > export.log 2>&1 || { tail -60 export.log; \
+              for d in $(find "$TMPDIR" -name "*.xcdistributionlogs" -maxdepth 4 2>/dev/null); do \
+                grep -hiE "auth|401|403|forbidden|agreement|denied|unauthor|error" "$d"/*.log 2>/dev/null | tail -40; done; exit 1; }
+          tail -20 export.log
+          echo "Hochgeladen. Apple prüft den Build jetzt (meist 5–20 Minuten)."
+    artifacts:
+      - archive.log
+      - export.log
