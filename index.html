@@ -148,6 +148,15 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
         <button type="button" class="ghost" data-logout>Abmelden</button>
       </div>
     </form>
+    <form id="fCode" hidden>
+      <p>Öffne deine Authenticator-App und gib den 6-stelligen Code für DigiFit ein.</p>
+      <label for="mCode">6-stelliger Code</label>
+      <input id="mCode" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required>
+      <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
+        <button type="submit" style="flex:1">Weiter</button>
+        <button type="button" class="ghost" data-logout>Abmelden</button>
+      </div>
+    </form>
     <form id="fRecover" hidden>
       <p>Neues Passwort für dein DigiFit-Konto festlegen.</p>
       <label for="rPass">Neues Passwort</label>
@@ -173,7 +182,7 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
       <button data-v="coach">Coach</button>
       <button data-v="vorschau">App-Vorschau</button>
     </nav>
-    <div class="who"><span class="dim" id="me"></span><button class="ghost sm" data-logout>Abmelden</button></div>
+    <div class="who"><span class="dim" id="me"></span><button class="ghost sm" id="bMfa">Anmeldung absichern</button><button class="ghost sm" data-logout>Abmelden</button></div>
   </header>
 
   <section class="view" id="v-uebersicht">
@@ -321,6 +330,9 @@ async function boot() {
   const { data: { session } } = await sb.auth.getSession();
   if (recovering) return;
   if (!session) return showLogin();
+  // Zweiter Faktor eingerichtet, aber nur mit Passwort angemeldet: erst den Code abfragen
+  const f = await codeFehlt(session);
+  if (f) return codeZeigen(f, boot);
   me = session.user;
   const { data: admin } = await sb.rpc('is_admin');
   if (!admin) { showLogin(); $('fLogin').hidden = true; $('fClaim').hidden = false; $('cWho').textContent = me.email; return; }
@@ -328,7 +340,54 @@ async function boot() {
   route();
   loadAll();
 }
-function showLogin() { $('app').style.display = 'none'; $('login').style.display = ''; $('fLogin').hidden = false; $('fClaim').hidden = true; $('fRecover').hidden = true; }
+const totp = l => (l || []).filter(f => f.factor_type === 'totp' && f.status === 'verified');
+const aal = s => { try { return JSON.parse(atob(s.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).aal; } catch { return ''; } };
+let codeFaktor = null, codeDanach = null;
+async function codeFehlt(s) {   // fragt den Server, damit auch ein am anderen Gerät eingerichteter Faktor zählt
+  if (aal(s) === 'aal2') return null;
+  const { data } = await sb.auth.getUser();
+  return totp(data?.user?.factors ?? s.user.factors)[0] || null;
+}
+function codeZeigen(f, danach) {
+  codeFaktor = f; codeDanach = danach; showLogin(); $('fLogin').hidden = true; $('fCode').hidden = false; $('mCode').value = ''; $('mCode').focus();
+}
+async function codePruefen(factorId, wert) {   // Fehlertext oder ''
+  const code = String(wert || '').replace(/\D/g, '');
+  if (code.length !== 6) return 'Bitte den 6-stelligen Code eingeben.';
+  const { error } = await sb.auth.mfa.challengeAndVerify({ factorId, code });
+  return !error ? '' : /fetch|network/i.test(error.message) ? 'Keine Verbindung zum Server.' : 'Der Code stimmt nicht oder ist abgelaufen.';
+}
+$('fCode').addEventListener('submit', async e => {
+  e.preventDefault(); const t = await codePruefen(codeFaktor.id, $('mCode').value);
+  if (t) return lmsg(t);
+  lmsg(''); $('fCode').hidden = true; codeDanach();
+});
+$('bMfa').addEventListener('click', async () => {
+  const { data, error } = await sb.auth.mfa.listFactors();
+  if (error) return toast(error.message, true);
+  const an = totp(data.all);
+  if (an.length) {
+    if (!await dialog('Anmeldung ist abgesichert', '<p>Beim Anmelden wird der Code aus deiner Authenticator-App abgefragt.</p>', [{ t: 'Zweiten Faktor entfernen', cls: 'danger', v: true }])) return;
+    for (const f of an) { const r = await sb.auth.mfa.unenroll({ factorId: f.id }); if (r.error) return toast(r.error.message, true); }
+    await sb.auth.refreshSession(); return toast('Zweiter Faktor entfernt');
+  }
+  for (const f of data.all.filter(x => x.status !== 'verified')) await sb.auth.mfa.unenroll({ factorId: f.id });   // angefangene Einrichtungen
+  const n = await sb.auth.mfa.enroll({ factorType: 'totp', friendlyName: 'Authenticator', issuer: 'DigiFit' });
+  if (n.error) return toast(n.error.message, true);
+  let hinweis = '';
+  for (;;) {
+    const wert = await dialog('Anmeldung absichern', `<p>Scanne den QR-Code mit einer Authenticator-App (z. B. Google Authenticator oder die Passwörter-App vom iPhone).</p>
+      <img alt="QR-Code für die Authenticator-App" src="${esc(n.data.totp.qr_code)}" style="display:block;width:200px;height:200px;margin:10px auto;background:#fff;border-radius:12px">
+      <a href="${esc(n.data.totp.uri)}">Am Handy: in der Authenticator-App öffnen</a>
+      <p class="dim">Bewahre diesen Schlüssel sicher auf. Damit kannst du den Code auf einem neuen Handy wieder einrichten:</p><code class="link">${esc(n.data.totp.secret)}</code>
+      <label for="mNeu">6-stelliger Code</label><input id="mNeu" inputmode="numeric" autocomplete="one-time-code" maxlength="7">
+      <div class="msg err">${esc(hinweis)}</div>`, [{ t: 'Einschalten', v: true, read: () => $('mNeu').value || ' ' }]);
+    if (wert === null) { await sb.auth.mfa.unenroll({ factorId: n.data.id }); return; }
+    hinweis = await codePruefen(n.data.id, wert);
+    if (!hinweis) return toast('Fertig. Ab jetzt wird beim Anmelden der Code abgefragt.');
+  }
+});
+function showLogin() { $('app').style.display = 'none'; $('login').style.display = ''; $('fLogin').hidden = false; $('fClaim').hidden = true; $('fRecover').hidden = true; $('fCode').hidden = true; }
 
 $('fLogin').addEventListener('submit', async e => {
   e.preventDefault(); lmsg('Melde an …', true);
@@ -351,6 +410,8 @@ $('fClaim').addEventListener('submit', async e => {
 });
 $('fRecover').addEventListener('submit', async e => {
   e.preventDefault();
+  const { data: { session } } = await sb.auth.getSession(), f = session && await codeFehlt(session);
+  if (f) return codeZeigen(f, () => { $('fLogin').hidden = true; $('fRecover').hidden = false; lmsg('Code stimmt. Jetzt „Passwort speichern“ drücken.', true); });
   const { error } = await sb.auth.updateUser({ password: $('rPass').value });
   if (error) return lmsg(error.message);
   recovering = false; lmsg('Passwort gespeichert. Du kannst dich jetzt in der App anmelden.', true); $('fRecover').hidden = true;
