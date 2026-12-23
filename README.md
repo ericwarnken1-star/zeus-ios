@@ -41,3 +41,7 @@ ZeusHUD/Resources/              App-Icon, Schriften (Orbitron, Rajdhani, JetBrai
 ## Bauen ohne Mac (GitHub Actions)
 
 Siehe `ANLEITUNG.md`.
+
+## Build für TestFlight
+- GitHub Actions: `.github/workflows/testflight.yml` (bei jedem Push auf main).
+- Ausweich-Weg Codemagic: `codemagic.yaml`, Variablengruppe `asc` (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID). Startet ebenfalls bei jedem Push auf main.
