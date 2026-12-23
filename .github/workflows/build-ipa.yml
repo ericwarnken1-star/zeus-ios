@@ -8,7 +8,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-ipa
+  group: build-ipa-${{ github.ref }}   # Zweige brechen den Build von main nicht ab
   cancel-in-progress: true
 
 jobs:
