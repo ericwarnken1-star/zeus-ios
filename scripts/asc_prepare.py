@@ -78,6 +78,13 @@ if st == 401 or os.environ.get("ASC_DIAG"):
 match = [b for b in r.get("data", []) if b["attributes"]["identifier"] == BUNDLE]
 if match:
     bid = match[0]["id"]
+    seed = match[0]["attributes"].get("seedId") or ""
+    team = os.environ.get("TEAM_ID", "").strip()
+    print("Team-ID laut Apple:", seed, "| eingetragen:", (team[:2] + "…" + team[-2:]) if team else "(leer)",
+          "| passt" if team == seed else "| PASST NICHT, nehme die Team-ID von Apple")
+    if seed and team != seed and os.environ.get("GITHUB_ENV"):
+        with open(os.environ["GITHUB_ENV"], "a") as ge:
+            ge.write("TEAM_ID=" + seed + "\n")
     print("Bundle-ID vorhanden:", BUNDLE)
 else:
     st, r = api("/v1/bundleIds", "POST", {"data": {"type": "bundleIds", "attributes": {"identifier": BUNDLE, "name": "DigiFit", "platform": "IOS"}}})

@@ -30,7 +30,7 @@ workflows:
       - name: Archiv bauen
         script: |
           set -o pipefail
-          TEAM=$(printf '%s' "$APPLE_TEAM_ID" | tr -d '[:space:]')
+          TEAM=$(grep '^TEAM_ID=' "$CM_BUILD_DIR/cm.env" | tail -1 | cut -d= -f2 | tr -d '[:space:]')
           BUILD_NO=$((2000 + ${BUILD_NUMBER:-0}))
           xcodebuild archive -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release \
             -destination 'generic/platform=iOS' -archivePath build/DigiFit.xcarchive \
@@ -45,7 +45,8 @@ workflows:
       - name: Signieren und zu TestFlight hochladen
         script: |
           set -o pipefail
-          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]'); ISS=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]'); TEAM=$(printf '%s' "$APPLE_TEAM_ID" | tr -d '[:space:]')
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]'); ISS=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]'); TEAM=$(grep '^TEAM_ID=' "$CM_BUILD_DIR/cm.env" | tail -1 | cut -d= -f2 | tr -d '[:space:]')
+          echo "Team: $TEAM"
           KEY_PATH="$CM_BUILD_DIR/tmp/keys/AuthKey_${KID}.p8"
           cat > ExportOptions.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
