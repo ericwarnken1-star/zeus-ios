@@ -81,6 +81,10 @@ struct Palette {
     static var panel: Color { d.light ? .white : Color(hex: 0x081c2c, alpha: 0.55) }
     static var text: Color { d.light ? Color(hex: 0x15171a) : .white }
     static var dim: Color { TextScale.contrast ? (d.light ? Color(hex: 0x3a3a40) : Color(hex: 0xdfe3ea)) : dimBase }
+    /// Nebentext und Balken direkt auf Hintergrundbild oder Glas: dort ist Weiß (bzw. Schwarz) besser lesbar als Grau oder die Akzentfarbe
+    static var onGlass: Color { d.techy || TextScale.contrast ? dim : text.opacity(0.75) }
+    static func glassAccent(_ accent: Color) -> Color { d.techy ? accent : text.opacity(0.85) }
+    static func glassBar(_ accent: Color) -> Color { d.techy || d.light ? accent : text }
     static var dimBase: Color { [.cyber: Color(hex: 0x7fa6bd), .glas: Color(hex: 0xaeb2bf), .warm: Color(hex: 0xcdbcb0), .dunkel: Color(hex: 0x9a9ca3), .hell: Color(hex: 0x6b6b73)][d]! }
     /// Karten auf Inhaltsseiten: ruhige Fläche, Glas bleibt den Bedienelementen
     static var card: Color {

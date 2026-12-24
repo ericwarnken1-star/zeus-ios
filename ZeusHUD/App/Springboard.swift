@@ -172,12 +172,14 @@ struct HomeTab: View {
                                 ScrollView(showsIndicators: false) {
                                     PageGrid(items: store.pages[p], room: area.size.height - 8 - reserve, page: p, scores: scores, style: style,
                                              editing: $editing, dragging: $dragging, openFolder: $openFolder)
-                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve)
+                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve + area.safeAreaInsets.bottom)
                                 }
                                 .tag(p)
                             }
                         }
                         .tabViewStyle(.page(indexDisplayMode: .never))
+                        // Lange Seiten laufen unter der Leiste bis zum Rand durch
+                        .ignoresSafeArea(.container, edges: .bottom)
                     }
                 }
                 .overlay(alignment: .bottom) { dots.padding(.bottom, covered) }
@@ -619,7 +621,7 @@ struct HeartWidget: View {
                     Text(w.bpm.map(String.init) ?? "--")
                         .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 54 : 38), weight: .bold))
                         .foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.6) : .clear, radius: 10)
-                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(pal.accent)
+                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.glassAccent(pal.accent))
                 }
                 if large {
                     HStack(spacing: 18) {
@@ -637,7 +639,7 @@ struct HeartWidget: View {
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
             Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text)
-            Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.dim)
+            Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.onGlass)
         }
     }
 
@@ -736,7 +738,7 @@ struct WidgetTile: View {
     var body: some View {
         Button { Router.shared.open(kind.dest) } label: {
             VStack(alignment: .leading, spacing: 6) {
-                Label(kind.title, systemImage: kind.symbol).font(.system(size: TextScale.f * 13, weight: .semibold)).foregroundColor(pal.accent)
+                Label(kind.title, systemImage: kind.symbol).font(.system(size: TextScale.f * 13, weight: .semibold)).foregroundColor(Palette.glassAccent(pal.accent))
                 Spacer(minLength: 0)
                 content
             }
@@ -760,17 +762,17 @@ struct WidgetTile: View {
             if size == .large { weekBars { d in Double(w.history.steps.filter { Calendar.current.isDate($0.t, inSameDayAs: d) }.reduce(0) { $0 + $1.steps }) } }
         case .tagesform:
             big(Pro.shared.isPro ? (scores.readiness.map(String.init) ?? "--") : "🔒", Pro.shared.isPro ? "/ 100" : "Pro")
-            if size != .small && Pro.shared.isPro { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
+            if size != .small && Pro.shared.isPro { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.onGlass).lineLimit(size == .large ? 6 : 2) }
         case .schlaf:
             big(scores.sleepHours.map { String(format: "%.1f", $0) } ?? "--", "Std.")
-            Text(Pro.shared.isPro ? (scores.sleepScore.map { "Score \($0)" } ?? "") : "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+            Text(Pro.shared.isPro ? (scores.sleepScore.map { "Score \($0)" } ?? "") : "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
             if size == .large, let last = lastNight { Hypnogram(segments: last) }
         case .gegessen:
             big("\(Int(n.totals(on: Date()).kcal))", "/ \(Int(n.goals.kcal)) kcal")
             bar(n.totals(on: Date()).kcal / max(1, n.goals.kcal))
             if size != .small {
                 let t = n.totals(on: Date())
-                Text(String(format: "Eiweiß %.0f g · KH %.0f g · Fett %.0f g", t.protein, t.carbs, t.fat)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+                Text(String(format: "Eiweiß %.0f g · KH %.0f g · Fett %.0f g", t.protein, t.carbs, t.fat)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
             }
         case .wasser:
             big("\(Int(n.waterMl(on: Date())))", "ml")
@@ -782,13 +784,13 @@ struct WidgetTile: View {
             if let a = adv.active {
                 Text("\(a.icon) \(a.name)").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1)
                 bar(adv.km / a.km)
-                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
-            } else { Text("Strecke starten").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim) }
+                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
+            } else { Text("Strecke starten").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.onGlass) }
         case .plan:
             if let nx = Plans.shared.next {
                 Text(nx.title).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(2)
-                if size != .small { Text(nx.detail).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim).lineLimit(size == .large ? 6 : 2) }
-            } else { Text("Plan wählen").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim) }
+                if size != .small { Text(nx.detail).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass).lineLimit(size == .large ? 6 : 2) }
+            } else { Text("Plan wählen").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.onGlass) }
         case .gewicht:
             big(n.latestKg.map { String(format: "%.1f", $0) } ?? "--", "kg")
         }
@@ -802,14 +804,14 @@ struct WidgetTile: View {
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
             Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
-            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.dim).lineLimit(1)
+            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.onGlass).lineLimit(1)
         }
     }
     private func bar(_ f: Double) -> some View {
         GeometryReader { g in
             ZStack(alignment: .leading) {
-                Capsule().fill(pal.accent.opacity(0.18))
-                Capsule().fill(pal.accent).frame(width: g.size.width * min(1, max(0, f)))
+                Capsule().fill(Palette.glassBar(pal.accent).opacity(0.18))
+                Capsule().fill(Palette.glassBar(pal.accent)).frame(width: g.size.width * min(1, max(0, f)))
             }
         }.frame(height: 6)
     }
@@ -821,8 +823,8 @@ struct WidgetTile: View {
         return HStack(alignment: .bottom, spacing: 6) {
             ForEach(Array(days.enumerated()), id: \.offset) { i, d in
                 VStack(spacing: 3) {
-                    Capsule().fill(pal.accent.opacity(i == 6 ? 1 : 0.6)).frame(height: max(4, CGFloat(vals[i] / top) * 110))
-                    Text(d.formatted(.dateTime.weekday(.narrow))).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.dim)
+                    Capsule().fill(Palette.glassBar(pal.accent).opacity(i == 6 ? 1 : 0.6)).frame(height: max(4, CGFloat(vals[i] / top) * 110))
+                    Text(d.formatted(.dateTime.weekday(.narrow))).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.onGlass)
                 }.frame(maxWidth: .infinity)
             }
         }
