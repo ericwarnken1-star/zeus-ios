@@ -194,7 +194,6 @@ workflows:
           shot glas-aussehen "-zeus.tab 4 -zeus.design glas -screen design"
           shot glas-home2 "-zeus.tab 0 -zeus.design glas -home.page 1"
           shot glas-statistik "-zeus.tab 0 -zeus.design glas -screen stats" 20
-          ps -Ao pid,%cpu,time,comm | grep "ZeusHUD.app/ZeusHUD" | grep -v grep || echo "App läuft nicht mehr"
           shot glas-uhr "-zeus.tab 0 -zeus.design glas -screen hud"
           shot glas-suche "-zeus.tab 0 -zeus.design glas -screen suche"
           shot hell-home "-zeus.tab 0 -zeus.design hell"
@@ -202,24 +201,6 @@ workflows:
           shot dunkel-training "-zeus.tab 1 -zeus.design dunkel"
           shot warm-home "-zeus.tab 0 -zeus.design warm"
           shot cyber-training "-zeus.tab 1 -zeus.design cyber"
-      - name: Statistik der Version 1.0 zum Vergleich
-        script: |
-          # War das Statistik-Bild vorher nur zu früh aufgenommen oder hängt die Seite in 1.0 wirklich?
-          UDID=$(cat udid.txt); cp ZeusHUD/UI/StatsView.swift /tmp/stats-neu.swift
-          git show 76368c6:ZeusHUD/UI/StatsView.swift > ZeusHUD/UI/StatsView.swift || { git fetch -q --unshallow; git show 76368c6:ZeusHUD/UI/StatsView.swift > ZeusHUD/UI/StatsView.swift; }
-          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
-            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build2.log 2>&1 || true
-          grep -E "error:|BUILD (SUCCEEDED|FAILED)" build2.log | sort -u
-          APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
-          xcrun simctl install "$UDID" "$APP"
-          xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
-          xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE -zeus.tab 0 -zeus.design glas -screen stats
-          for i in 1 2 3; do sleep 10; xcrun simctl io "$UDID" screenshot "shots/alt-statistik-$i.png"
-            ps -Ao pid,%cpu,time,comm | grep "ZeusHUD.app/ZeusHUD" | grep -v grep || echo "App läuft nicht mehr"; done
-          P=$(ps -Ao pid,comm | grep "ZeusHUD.app/ZeusHUD" | grep -v grep | awk '{print $1}' | head -1)
-          [ -n "$P" ] && sample "$P" 2 -file /tmp/probe.txt >/dev/null 2>&1 && sed -n 1,90p /tmp/probe.txt | cut -c1-200
-          ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i zeus | head
-          cp /tmp/stats-neu.swift ZeusHUD/UI/StatsView.swift
       - name: Bilder klein ins Protokoll
         script: |
           # Kleine Fassungen als Text, damit man sie ohne Download im Protokoll ansehen kann
