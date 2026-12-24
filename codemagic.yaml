@@ -180,27 +180,23 @@ workflows:
           shot() {
             xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
             xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $2
-            sleep ${3:-8}
-            xcrun simctl io "$UDID" screenshot "shots/$1.png"
+            # Auf langsamen Macs ist das Bild anfangs noch schwarz (kleine Datei): dann warten und neu aufnehmen
+            for i in 1 2 3 4; do
+              sleep 8
+              xcrun simctl io "$UDID" screenshot "shots/$1.png" 2>/dev/null
+              [ "$(stat -f %z "shots/$1.png")" -gt 250000 ] && break
+              echo "$1: nach $((i * 8)) s noch leer"
+            done
+            ps -Ao %cpu,time,comm | grep "ZeusHUD.app/ZeusHUD" | grep -v grep | cut -c1-20 || echo "$1: App läuft nicht mehr"
           }
           # Der erste Start im frischen Simulator dauert lange, dieses Bild zählt nicht
-          shot warm "-zeus.tab 0 -zeus.design glas" 30; rm shots/warm.png
-          shot glas-home "-zeus.tab 0 -zeus.design glas" 16
-          shot glas-training "-zeus.tab 1 -zeus.design glas"
-          shot glas-essen "-zeus.tab 2 -zeus.design glas"
-          shot glas-coach "-zeus.tab 3 -zeus.design glas"
-          shot glas-mehr "-zeus.tab 4 -zeus.design glas"
-          shot glas-mehr-liste "-zeus.tab 4 -zeus.design glas -menu.list YES"
-          shot glas-aussehen "-zeus.tab 4 -zeus.design glas -screen design"
+          shot warm "-zeus.tab 0 -zeus.design glas"; sleep 15; rm shots/warm.png
+          shot glas-home "-zeus.tab 0 -zeus.design glas"
           shot glas-home2 "-zeus.tab 0 -zeus.design glas -home.page 1"
-          shot glas-statistik "-zeus.tab 0 -zeus.design glas -screen stats" 20
-          shot glas-uhr "-zeus.tab 0 -zeus.design glas -screen hud"
-          shot glas-suche "-zeus.tab 0 -zeus.design glas -screen suche"
-          shot hell-home "-zeus.tab 0 -zeus.design hell"
-          shot hell-training "-zeus.tab 1 -zeus.design hell"
-          shot dunkel-training "-zeus.tab 1 -zeus.design dunkel"
+          shot glas-training "-zeus.tab 1 -zeus.design glas"
+          shot glas-mehr "-zeus.tab 4 -zeus.design glas"
+          shot hell-home2 "-zeus.tab 0 -zeus.design hell -home.page 1"
           shot warm-home "-zeus.tab 0 -zeus.design warm"
-          shot cyber-training "-zeus.tab 1 -zeus.design cyber"
       - name: Bilder klein ins Protokoll
         script: |
           # Kleine Fassungen als Text, damit man sie ohne Download im Protokoll ansehen kann
