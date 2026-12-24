@@ -16,6 +16,7 @@ und schreibt die Werte in **Apple Health**.
 | Mitteilungen | hoher Puls, auffälliger Ruhepuls, Akku schwach, Schlafbericht, Schrittziel, Uhr getrennt, Health aktualisiert (erscheinen über iOS auch auf der Uhr) | – |
 | Training | Joggen, Gehen, Rad, Gym, HIIT mit Pulszonen, Dauer, Kalorien | Workout mit Pulsverlauf, Kalorien, Distanz |
 | Statistik | Woche/Monat: Schritte, Schlafphasen, Puls (Min/Ø/Max), Ruhepuls | – |
+| Blutdruck-Tagebuch | Foto vom Messgerät, Erkennung auf dem iPhone, Kontrolle vor dem Speichern, Übersicht mit Ø und Verlauf, CSV zum Teilen. Keine Bewertung der Werte (kein Medizinprodukt). Bleibt auf dem iPhone, nicht in Sync oder Sicherung | Blutdruck, Puls (abschaltbar) |
 | Sonst | 8 Herz-Stile, CSV-Export, System-Log zum Teilen, Demo-Modus | – |
 
 \* Blutdruck und Stress nur, wenn die Uhr sie im Live-Strom mitschickt.
@@ -45,3 +46,6 @@ Siehe `ANLEITUNG.md`.
 ## Build für TestFlight
 - GitHub Actions: `.github/workflows/testflight.yml` (bei jedem Push auf main).
 - Ausweich-Weg Codemagic: `codemagic.yaml`, Variablengruppe `asc` (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID). Startet ebenfalls bei jedem Push auf main.
+
+Die Ziffernerkennung des Blutdruck-Tagebuchs (`ZeusHUD/Fitness/BPReader.swift`, Gewichte `ZeusHUD/Resources/Models/bp-reader.bin`) wurde unter anderem mit Bildern aus
+[blood_pressure_monitors](https://universe.roboflow.com/lixiaoqing/blood_pressure_monitors) von lixiaoqing (Roboflow Universe, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) trainiert, Ziffern neu beschriftet. Die Bilder selbst sind nicht enthalten. Android nutzt dieselbe Datei.

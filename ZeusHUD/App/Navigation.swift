@@ -9,7 +9,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case gps, training, kraft, plan, geraete, atmen, routen
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen
     case coach
-    case stimmung, zyklus, medis
+    case stimmung, zyklus, medis, blutdruck
     case freunde, konto, wusel
     case importieren, aussehen, alle, backup, pro, datenschutz
 
@@ -44,6 +44,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .stimmung: return "Stimmung"
         case .zyklus: return "Zyklus"
         case .medis: return "Medikamente"
+        case .blutdruck: return "Blutdruck"
         case .freunde: return "Feed & Duelle"
         case .konto: return "Konto"
         case .wusel: return "Fluselo"
@@ -85,6 +86,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .stimmung: return "face.smiling"
         case .zyklus: return "circle.dotted"
         case .medis: return "pills.fill"
+        case .blutdruck: return "heart.text.square.fill"
         case .freunde: return "bubble.left.and.bubble.right.fill"
         case .konto: return "person.crop.circle"
         case .wusel: return "link"
@@ -105,7 +107,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
-        case .atmen, .stimmung, .zyklus, .medis, .fWohl: return Color(hex: 0x8e6bff)
+        case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .fWohl: return Color(hex: 0x8e6bff)
         case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x34b84a)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
@@ -142,6 +144,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .stimmung: return "tagebuch energie laune"
         case .zyklus: return "periode menstruation"
         case .medis: return "tabletten supplements vitamine erinnerung"
+        case .blutdruck: return "messgerät foto systolisch diastolisch mmhg rr puls tagebuch übersicht"
         case .freunde: return "feed kudos kommentare challenges live standort"
         case .konto: return "anmelden registrieren sync freunde rangliste"
         case .wusel: return "verbinden app"
@@ -158,7 +161,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         switch self {
         case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
-        case .fWohl: return [.stimmung, .zyklus, .medis, .atmen]
+        case .fWohl: return [.blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
         case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
@@ -268,6 +271,7 @@ struct DestView: View {
         case .stimmung: WellnessView(tab: 0)
         case .zyklus: WellnessView(tab: 1)
         case .medis: WellnessView(tab: 2)
+        case .blutdruck: BPDiaryView()
         case .freunde: SocialView()
         case .konto: AccountView()
         case .wusel: FluseloLinkView()

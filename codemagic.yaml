@@ -150,7 +150,7 @@ workflows:
     artifacts:
       - shots/*.png
 
-  # Nur für den Zweig menue-scheibe: übersetzen und vier Bildschirmfotos, ohne Schlüssel und ohne Upload. Von Hand starten.
+  # Prüfung der nächsten Version: übersetzen, Bildschirmfotos und Lesetest fürs Blutdruck-Tagebuch, ohne Schlüssel und ohne Upload. Von Hand starten.
   design-pruefen:
     name: Design-Zweig prüfen (Simulator)
     instance_type: mac_mini_m2
@@ -197,6 +197,15 @@ workflows:
           shot glas-mehr "-zeus.tab 4 -zeus.design glas"
           shot hell-home2 "-zeus.tab 0 -zeus.design hell -home.page 1"
           shot warm-home "-zeus.tab 0 -zeus.design warm"
+          shot glas-blutdruck "-screen blutdruck -zeus.design glas"
+          # Testfoto aus dem frei lizenzierten Datensatz (CC BY 4.0), nicht im Repo
+          curl -fsSL -o "$CM_BUILD_DIR/foto.jpg" "https://raw.githubusercontent.com/lixiaoqingnnz/Blood-pressure-monitor-OCR/f4b4fdf6a7c077f7a1745d6b93b8e6c405e79880/yolov8-obb/image/0002949_microlife-a2-classic-blood-pressure-monitor_510.jpeg"
+          OUT="$CM_BUILD_DIR/gelesen.txt"; rm -f "$OUT"
+          shot glas-blutdruck-foto "-screen blutdruck-foto -zeus.design glas -bp.photo $CM_BUILD_DIR/foto.jpg -bp.out $OUT"
+          for i in $(seq 1 45); do [ -s "$OUT" ] && break; sleep 2; done
+          sleep 2; xcrun simctl io "$UDID" screenshot shots/glas-blutdruck-foto.png
+          echo "GELESEN: $(cat "$OUT" 2>/dev/null || echo nichts)"
+          grep -q "^129/78/75 " "$OUT" || echo "Lesetest: erwartet 129/78/75"
       - name: Bilder klein ins Protokoll
         script: |
           # Kleine Fassungen als Text, damit man sie ohne Download im Protokoll ansehen kann

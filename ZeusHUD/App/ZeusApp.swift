@@ -96,6 +96,8 @@ enum Screenshots {
         case "suche": SearchView()
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
+        case "blutdruck": NavigationStack { BPDiaryView() }
+        case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         default: Text(s)
