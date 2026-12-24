@@ -661,7 +661,7 @@ function renderCommunity(s2, fp, fc, ch) {
     kpi('Feed-Beiträge', nf.format(s2.posts || 0), `${s2.posts_7d || 0} in 7 Tagen`),
     kpi('Kommentare', nf.format(s2.comments || 0), `${nf.format(s2.kudos || 0)} Kudos`),
     kpi('Challenges laufend', nf.format(s2.challenges_running || 0), `${ch.length} insgesamt`),
-    kpi('Wusel-Verbindungen', nf.format(s2.wusel_links || 0), 'aktiv'),
+    kpi('Fluselo-Verbindungen', nf.format(s2.wusel_links || 0), 'aktiv'),
   ].join('');
   const del = (k, i) => `<button class="sm danger" data-del-${k}="${i}">Entfernen</button>`;
   $('tComments').innerHTML = fc.length ? fc.map((x, i) => `<tr><td>${esc(x.user_name || '–')}</td><td>${esc(x.body)}</td><td>${esc(x.post_title || '–')}</td><td>${fmtD(x.created_at)}</td><td>${del('comment', i)}</td></tr>`).join('')

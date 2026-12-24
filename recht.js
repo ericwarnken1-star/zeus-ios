@@ -1,4 +1,4 @@
-// Füllt die Anbieterangaben aus der gemeinsamen Verwaltung (Wusel › Verwaltung › Gewerbe). Der Schlüssel ist öffentlich (publishable).
+// Füllt die Anbieterangaben aus der gemeinsamen Verwaltung (Fluselo › Verwaltung › Gewerbe). Der Schlüssel ist öffentlich (publishable).
 (async () => {
   let c = {}, failed = false;
   try {
