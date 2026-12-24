@@ -12,7 +12,7 @@ final class Backup: ObservableObject {
     @Published var status = ""
     @Published var busy = false
 
-    /// Feste Liste: nur diese Dateien gehen in die Sicherung. Nicht dabei: Zyklus, Stimmung, Medikamente, Coach-Verlauf.
+    /// Feste Liste: nur diese Dateien gehen in die Sicherung. Nicht dabei: Zyklus, Stimmung, Medikamente, Blutdruck-Tagebuch, Coach-Verlauf.
     static let allowedFiles: [String] = ["history.json", "live.json", "workouts.json", "records.json", "badges.json", "lifts.json",
                                          "plan-ai.json", "plan-done.json", "foods.json", "water.json", "weights.json",
                                          "goals.json", "fasts.json", "home.json"]
@@ -151,7 +151,7 @@ struct BackupView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             Label("Automatische Datensicherung", systemImage: "arrow.clockwise.icloud.fill").font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
-                            Text("Einmal am Tag sichert DigiFit deine Daten (Messwerte der Uhr, Trainings, Rekorde, Kraft-Logbuch, Pläne, Essen, Wasser, Gewicht, Ziele, Startseite, Level) auf deinen eigenen DigiFit-Server. Nur du kommst daran. Zyklus, Stimmung, Medikamente und der Coach-Verlauf bleiben nur auf dem iPhone. Der vorherige Stand wird zusätzlich aufbewahrt.")
+                            Text("Einmal am Tag sichert DigiFit deine Daten (Messwerte der Uhr, Trainings, Rekorde, Kraft-Logbuch, Pläne, Essen, Wasser, Gewicht, Ziele, Startseite, Level) auf deinen eigenen DigiFit-Server. Nur du kommst daran. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch und der Coach-Verlauf bleiben nur auf dem iPhone. Der vorherige Stand wird zusätzlich aufbewahrt.")
                                 .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
                             Toggle("Automatisch sichern", isOn: $b.auto).tint(pal.accent).foregroundColor(Palette.text)
                             Text(b.last.map { "Letzte Sicherung: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Noch keine Sicherung")
