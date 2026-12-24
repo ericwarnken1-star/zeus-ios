@@ -141,32 +141,32 @@ struct StoreBuyPanel: View {
             VStack(alignment: .leading, spacing: 10) {
                 if Screenshots.screen == "pro" {
                     // Nur für Bildschirmfotos (Simulator ohne App Store): so sieht der Kauf aus
-                    Label2(text: "PRO HOLEN")
-                    Button("MONATLICH · 4,99 € · 1 WOCHE GRATIS") {}.buttonStyle(HUDButtonStyle(filled: true))
-                    Button("JÄHRLICH · 34,99 € · 1 WOCHE GRATIS") {}.buttonStyle(HUDButtonStyle())
-                    Button("KÄUFE WIEDERHERSTELLEN") {}.buttonStyle(HUDButtonStyle())
+                    Label2(text: "Pro holen")
+                    Button("Monatlich · 4,99 € · 1 Woche gratis") {}.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Jährlich · 34,99 € · 1 Woche gratis") {}.buttonStyle(HUDButtonStyle())
+                    Button("Käufe wiederherstellen") {}.buttonStyle(HUDButtonStyle())
                     Text(terms).font(HUDFont.body(11)).foregroundColor(Palette.dim)
                 } else if !cloud.loggedIn {
                     Text("Pro gilt für dein DigiFit-Konto, also auf all deinen Geräten. Bitte zuerst anmelden.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                    Button("ANMELDEN ODER REGISTRIEREN") { onLogin() }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Anmelden oder registrieren") { onLogin() }.buttonStyle(HUDButtonStyle(filled: true))
                 } else if store.grantsPro {
-                    Button("ABO VERWALTEN ODER KÜNDIGEN") { store.manage() }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Abo verwalten oder kündigen") { store.manage() }.buttonStyle(HUDButtonStyle(filled: true))
                     Text("Dein Abo läuft über deine Apple-ID. Kündigen geht jederzeit in den Abo-Einstellungen.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 } else if pro.isPro {
                     // Pro über die Website gekauft (Stripe): dort verwalten
                     Text("Dein Pro-Abo hast du über die DigiFit-Website abgeschlossen. Verwalten und kündigen geht dort.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                    Button("ABO VERWALTEN") { openURL(Pro.portal) }.buttonStyle(HUDButtonStyle())
+                    Button("Abo verwalten") { openURL(Pro.portal) }.buttonStyle(HUDButtonStyle())
                 } else {
-                    Label2(text: "PRO HOLEN")
+                    Label2(text: "Pro holen")
                     if store.products.isEmpty {
                         HStack { ProgressView().tint(pal.accent); Text("Preise werden geladen …").font(HUDFont.body(13)).foregroundColor(Palette.dim) }
                     }
                     if let m = store.monthly { buyButton(m, filled: true) }
                     if let y = store.yearly { buyButton(y, filled: false) }
-                    Button("KÄUFE WIEDERHERSTELLEN") { Task { await store.restore() } }.buttonStyle(HUDButtonStyle())
+                    Button("Käufe wiederherstellen") { Task { await store.restore() } }.buttonStyle(HUDButtonStyle())
                     Text(terms).font(HUDFont.body(11)).foregroundColor(Palette.dim)
                 }
                 if store.busy { ProgressView().tint(pal.accent) }
@@ -179,7 +179,7 @@ struct StoreBuyPanel: View {
     private func buyButton(_ p: Product, filled: Bool) -> some View {
         let year = p.id == Store.yearlyID
         let trial = p.subscription?.introductoryOffer?.paymentMode == .freeTrial
-        let title = (year ? "JÄHRLICH · " : "MONATLICH · ") + p.displayPrice + (trial ? " · 1 WOCHE GRATIS" : "")
+        let title = (year ? "Jährlich · " : "Monatlich · ") + p.displayPrice + (trial ? " · 1 Woche gratis" : "")
         return Button(title) { Task { await store.buy(p) } }
             .buttonStyle(HUDButtonStyle(filled: filled))
             .disabled(store.busy)

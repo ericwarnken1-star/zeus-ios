@@ -19,7 +19,7 @@ struct WuselLinkView: View {
                 VStack(alignment: .leading, spacing: 12) {
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
-                            Label2(text: "WAS WUSEL BEKOMMT")
+                            Label2(text: "Was Wusel bekommt")
                             Text("Nur eine Tageszusammenfassung: Schlafdauer und Tiefschlaf, Aufwachzeit, Ruhepuls, Schritte heute und gestern, Trainingsminuten und ein Vorschlag, wie voll dein Tag sein darf. Keine einzelnen Messwerte, kein Standort, kein Essen.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             Text("Du kannst die Verbindung jederzeit trennen. Dann bekommt Wusel sofort nichts mehr.")
@@ -29,30 +29,30 @@ struct WuselLinkView: View {
                     if !cloud.loggedIn {
                         Text("Bitte zuerst unter Konto anmelden. Wusel liest die Zusammenfassung von deinem DigiFit-Server.")
                             .font(HUDFont.body(15)).foregroundColor(Palette.amber)
-                        NavigationLink("ZUM KONTO") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
+                        NavigationLink("Zum Konto") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
                         status
                         if let l = link, l.created != nil {
-                            Button("VERBINDUNG TRENNEN") { Task { await revoke() } }.buttonStyle(HUDButtonStyle(active: true))
-                            Button("NEUEN CODE ERZEUGEN") { Task { await connect() } }.buttonStyle(HUDButtonStyle())
+                            Button("Verbindung trennen") { Task { await revoke() } }.buttonStyle(HUDButtonStyle(active: true))
+                            Button("Neuen Code erzeugen") { Task { await connect() } }.buttonStyle(HUDButtonStyle())
                         } else {
                             Toggle(isOn: $consent) {
                                 Text("Ich bin einverstanden, dass Wusel diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
                             }.tint(pal.accent)
-                            Button(busy ? "…" : "MIT WUSEL VERBINDEN") { Task { await connect() } }
+                            Button(busy ? "…" : "Mit Wusel verbinden") { Task { await connect() } }
                                 .buttonStyle(HUDButtonStyle(filled: true)).disabled(!consent || busy)
                         }
                         if !code.isEmpty {
                             Panel {
                                 VStack(alignment: .leading, spacing: 6) {
-                                    Label2(text: "VERKNÜPFUNGS-CODE (NUR EINMAL SICHTBAR)")
+                                    Label2(text: "Verknüpfungs-Code (nur einmal sichtbar)")
                                     Text(code).font(HUDFont.mono(11)).textSelection(.enabled)
-                                    Button("CODE KOPIEREN") { UIPasteboard.general.string = code; msg = "Code kopiert. In Wusel unter DigiFit einfügen." }
+                                    Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. In Wusel unter DigiFit einfügen." }
                                         .buttonStyle(HUDButtonStyle())
                                 }
                             }
                         }
-                        Label2(text: "WUSEL-ADRESSE")
+                        Label2(text: "Wusel-Adresse")
                         TextField("https://…", text: $wuselURL).textFieldStyle(.roundedBorder)
                             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
                         Text("Wenn die Adresse eingetragen ist, öffnet DigiFit Wusel nach dem Verbinden direkt. Sonst Code kopieren und in Wusel einfügen.")
@@ -71,7 +71,7 @@ struct WuselLinkView: View {
     @ViewBuilder private var status: some View {
         Panel {
             VStack(alignment: .leading, spacing: 4) {
-                Label2(text: "STATUS")
+                Label2(text: "Status")
                 if !checked { ProgressView().tint(pal.accent) }
                 else if let l = link, let c = l.created {
                     Text("✅ Verbunden seit \(c.formatted(.dateTime.day().month().year()))").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)

@@ -20,7 +20,7 @@ struct SharedRoute: Codable, Identifiable, Hashable {
     var attempts: Int?
     var best_s: Int?
 
-    var kindLabel: String { Sports.by(kind).name.uppercased() }
+    var kindLabel: String { Sports.by(kind).name }
     var icon: String { Sports.by(kind).icon }
 }
 
@@ -187,16 +187,16 @@ struct RoutesView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("ROUTEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Routen").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     if !cloud.loggedIn {
                         Text("Melde dich an, um Routen zu sehen, zu teilen und Rekorde aufzustellen.").font(HUDFont.body(15))
-                        Button("ANMELDEN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Anmelden") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
                         HStack(spacing: 6) {
-                            ForEach([(nil, "ALLE"), ("run", "LAUFEN"), ("cycle", "RAD"), ("hike", "WANDERN"), ("kayak", "PADDELN")] as [(String?, String)], id: \.1) { k in
+                            ForEach([(nil, "Alle"), ("run", "Laufen"), ("cycle", "Rad"), ("hike", "Wandern"), ("kayak", "Paddeln")] as [(String?, String)], id: \.1) { k in
                                 Button(k.1) { kind = k.0; Task { await load() } }.buttonStyle(HUDButtonStyle(active: kind == k.0))
                             }
                         }
@@ -269,9 +269,9 @@ struct RouteDetail: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text(route.title.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text).lineLimit(2)
+                        Text(route.title).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text).lineLimit(2)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     RouteMap(route: [], color: UIColor(pal.accent), guide: points, follow: false)
                         .frame(height: 240).clipShape(ChamferShape())
@@ -284,9 +284,9 @@ struct RouteDetail: View {
                     }
                     .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                     if let d = route.description, !d.isEmpty { Text(d).font(HUDFont.body(15)) }
-                    Button("DIESE ROUTE STARTEN") { go = true }
+                    Button("Diese Route starten") { go = true }
                         .buttonStyle(HUDButtonStyle(filled: true)).disabled(points.count < 2)
-                    SectionTitle(text: "BEWERTEN")
+                    SectionTitle(text: "Bewerten")
                     HStack(spacing: 6) {
                         ForEach(1...5, id: \.self) { s in
                             Button { stars = s; Task { await cloud.rate(route.id, stars: s) } } label: {
@@ -296,7 +296,7 @@ struct RouteDetail: View {
                         Spacer()
                         if let r = route.rating { Text(String(format: "Ø %.1f", r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
                     }
-                    SectionTitle(text: "BESTENLISTE")
+                    SectionTitle(text: "Bestenliste")
                     if ranks.isEmpty { Text("Noch keine Zeiten. Hol dir den Rekord!").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
                     ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                         HStack {
@@ -310,7 +310,7 @@ struct RouteDetail: View {
                         }
                     }
                     if route.creator == cloud.session?.userID {
-                        Button("MEINE ROUTE LÖSCHEN") { Task { await cloud.deleteRoute(route.id); dismiss() } }.buttonStyle(HUDButtonStyle())
+                        Button("Meine Route löschen") { Task { await cloud.deleteRoute(route.id); dismiss() } }.buttonStyle(HUDButtonStyle())
                     }
                 }
                 .padding(16)
@@ -346,9 +346,9 @@ struct ShareRouteView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("ROUTE TEILEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Route teilen").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                        Button("Abbrechen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                     }
                     RouteMap(route: [], color: UIColor(pal.accent), guide: RouteMath.trim(path, meters: hideEnds ? 200 : 0), follow: false)
                         .frame(height: 220).clipShape(ChamferShape())
@@ -359,7 +359,7 @@ struct ShareRouteView: View {
                     if !cloud.loggedIn {
                         Text("Zum Teilen bitte unter Fortschritt › Konto anmelden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
                     }
-                    Button("TEILEN") {
+                    Button("Teilen") {
                         Task {
                             if await cloud.shareRoute(title: title, description: desc, kind: kind, friendsOnly: friendsOnly, path: path, hideEnds: hideEnds) { dismiss() }
                         }

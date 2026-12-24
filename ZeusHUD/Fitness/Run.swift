@@ -97,8 +97,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             }
             if idx >= 0 {
                 let left = t + intervals[idx].1 - Int(elapsed)
-                intervalText = "\(intervals[idx].0.uppercased()) · noch \(left / 60):\(String(format: "%02d", left % 60)) · \(idx + 1)/\(intervals.count)"
-            } else { intervalText = "INTERVALLE FERTIG" }
+                intervalText = "\(intervals[idx].0) · noch \(left / 60):\(String(format: "%02d", left % 60)) · \(idx + 1)/\(intervals.count)"
+            } else { intervalText = "Intervalle fertig" }
         }
     }
 
@@ -295,17 +295,17 @@ struct RunView: View {
             ScrollView {
             VStack(spacing: 12) {
                 HStack {
-                    Text("GPS-TRAINING").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                    Text("GPS-Training").font(HUDFont.title).foregroundColor(Palette.text)
                     Spacer()
-                    Button(run.running ? "MINIMIEREN" : "FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
+                    Button(run.running ? "Minimieren" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
                 }
-                if let f = follow { Text("\(f.icon) \(f.title.uppercased())").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                if let f = follow { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints, radar: radar)
                     .frame(height: 260)
                     .clipShape(ChamferShape())
                     .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
                 RadarBar()
-                if let p = plan { Text(p.title.uppercased()).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                if let p = plan { Text(p.title).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
                 if !run.running && plan == nil && follow == nil { kindPicker }
@@ -314,7 +314,7 @@ struct RunView: View {
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
                 if !run.running && run.route.count > 10 && follow == nil {
-                    Button("STRECKE ALS ROUTE TEILEN") { sharing = true }.buttonStyle(HUDButtonStyle(active: true))
+                    Button("Strecke als Route teilen") { sharing = true }.buttonStyle(HUDButtonStyle(active: true))
                 }
                 if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                 Spacer(minLength: 0)
@@ -339,12 +339,12 @@ struct RunView: View {
     private var stats: some View {
         let cols = [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())]
         return LazyVGrid(columns: cols, spacing: 10) {
-            tile("DISTANZ", String(format: "%.2f", run.meters / 1000), "KM")
-            tile("ZEIT", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
+            tile("Distanz", String(format: "%.2f", run.meters / 1000), "km")
+            tile("Zeit", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
             speedTile
-            tile("PULS", w.bpm.map(String.init) ?? "--", "BPM")
-            tile("KCAL", "\(Int(run.kcal))", "")
-            tile("LETZTER KM", paceText(run.splits.last), "")
+            tile("Puls", w.bpm.map(String.init) ?? "--", "BPM")
+            tile("kcal", "\(Int(run.kcal))", "")
+            tile("Letzter km", paceText(run.splits.last), "")
         }
     }
 
@@ -362,7 +362,7 @@ struct RunView: View {
 
     @State private var picking = false
     private var kindPicker: some View {
-        Button("\(run.sport.icon) \(run.sport.name.uppercased()) · ÄNDERN") { picking = true }
+        Button("\(run.sport.icon) \(run.sport.name) · ändern") { picking = true }
             .buttonStyle(HUDButtonStyle(active: true))
             .sheet(isPresented: $picking) { SportPicker(selected: $run.sport, gpsOnly: true).environment(\.palette, pal) }
     }
@@ -370,11 +370,11 @@ struct RunView: View {
     private var speedTile: some View {
         let mps = run.elapsed > 0 ? run.meters / run.elapsed : 0
         switch run.sport.speed {
-        case .kmh: return tile("KM/H", String(format: "%.1f", mps * 3.6), "")
-        case .knots: return tile("KNOTEN", String(format: "%.1f", mps * 1.943844), "KN")
-        case .pace100m: return tile("TEMPO", paceText(run.pace.map { $0 / 10 }), "/100M")
-        case .pace: return tile("TEMPO", paceText(run.pace), "/KM")
-        case .none: return tile("KM/H", String(format: "%.1f", mps * 3.6), "")
+        case .kmh: return tile("km/h", String(format: "%.1f", mps * 3.6), "")
+        case .knots: return tile("Knoten", String(format: "%.1f", mps * 1.943844), "kn")
+        case .pace100m: return tile("Tempo", paceText(run.pace.map { $0 / 10 }), "/100 m")
+        case .pace: return tile("Tempo", paceText(run.pace), "/km")
+        case .none: return tile("km/h", String(format: "%.1f", mps * 3.6), "")
         }
     }
 
@@ -382,9 +382,9 @@ struct RunView: View {
         if run.running {
             if run.shareLive {
                 HStack {
-                    Text("● LIVE FÜR FREUNDE SICHTBAR").font(HUDFont.mono(11)).foregroundColor(Palette.green)
+                    Text("● Live für Freunde sichtbar").font(HUDFont.mono(11)).foregroundColor(Palette.green)
                     Spacer()
-                    Button("LIVE AUS") { run.shareLive = false }.buttonStyle(HUDButtonStyle()).frame(width: 110)
+                    Button("Live aus") { run.shareLive = false }.buttonStyle(HUDButtonStyle()).frame(width: 110)
                 }
             }
         } else {
@@ -408,11 +408,11 @@ struct RunView: View {
     @ViewBuilder private var controls: some View {
         if run.running {
             HStack(spacing: 10) {
-                Button(run.paused ? "WEITER" : "PAUSE") { run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
-                Button("BEENDEN") { run.finish() }.buttonStyle(HUDButtonStyle(active: true))
+                Button(run.paused ? "Weiter" : "Pause") { run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("Beenden") { run.finish() }.buttonStyle(HUDButtonStyle(active: true))
             }
         } else {
-            Button("START") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
+            Button("Start") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 }

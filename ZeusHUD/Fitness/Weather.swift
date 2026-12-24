@@ -133,7 +133,7 @@ struct WeatherCard: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Label2(text: "WETTER FÜR \(sport.name.uppercased())")
+                    Label2(text: "Wetter für \(sport.name)")
                     Spacer()
                     if store.loading { ProgressView().tint(pal.accent).scaleEffect(0.8) }
                     Button { store.load(profile: WeatherProfile.of(sport), force: true) } label: { Image(systemName: "arrow.clockwise") }

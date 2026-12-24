@@ -116,30 +116,30 @@ struct PlanCard: View {
             VStack(alignment: .leading, spacing: 8) {
                 if let p = plans.active {
                     HStack {
-                        Label2(text: p.name.uppercased())
+                        Label2(text: p.name)
                         Spacer()
                         Text("\(Int(plans.progress(p) * 100)) %").font(HUDFont.mono(11)).foregroundColor(pal.accent)
                     }
                     if let n = plans.next {
-                        Text(n.title.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
+                        Text(n.title).font(HUDFont.display(14)).foregroundColor(Palette.text)
                         Text(n.detail).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         if Pro.shared.isPro, let r = readiness, r < 34 {
                             Text("Deine Tagesform ist niedrig (\(r)). Heute lieber Pause, Spaziergang oder Atmen. Die Einheit wartet auf dich.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.amber)
                         }
                         HStack(spacing: 8) {
-                            Button("STARTEN") { open(n) }.buttonStyle(HUDButtonStyle(filled: true))
-                            Button("ERLEDIGT") { plans.complete(n) }.buttonStyle(HUDButtonStyle())
+                            Button("Starten") { open(n) }.buttonStyle(HUDButtonStyle(filled: true))
+                            Button("Erledigt") { plans.complete(n) }.buttonStyle(HUDButtonStyle())
                         }
                     } else {
                         Text("Plan geschafft! 🏁 Such dir den nächsten aus.").font(HUDFont.body(15)).foregroundColor(Palette.green)
                     }
-                    Button("PLAN WECHSELN") { showPicker = true }.buttonStyle(HUDButtonStyle())
+                    Button("Plan wechseln") { showPicker = true }.buttonStyle(HUDButtonStyle())
                 } else {
-                    Label2(text: "TRAININGSPLAN")
+                    Label2(text: "Trainingsplan")
                     Text("Wähle einen Plan. Die App sagt dir jeden Tag, was dran ist, und nimmt Rücksicht auf deine Tagesform.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                    Button("PLAN AUSWÄHLEN") { showPicker = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Plan auswählen") { showPicker = true }.buttonStyle(HUDButtonStyle(filled: true))
                 }
             }
         }
@@ -169,13 +169,13 @@ struct PlanPicker: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("TRAININGSPLÄNE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Trainingspläne").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
-                            Text("PERSÖNLICHE WOCHE").font(HUDFont.display(15)).foregroundColor(pal.accent)
+                            Text("Persönliche Woche").font(HUDFont.display(15)).foregroundColor(pal.accent)
                             Text("Der Coach plant die nächsten 7 Tage passend zu deiner Tagesform, deinem Schlaf und deinem bisherigen Training.").font(HUDFont.body(15))
                             AIPlanButton { dismiss() }
                         }
@@ -183,16 +183,16 @@ struct PlanPicker: View {
                     ForEach(Plans.all) { p in
                         Panel {
                             VStack(alignment: .leading, spacing: 6) {
-                                Text(p.name.uppercased()).font(HUDFont.display(15)).foregroundColor(pal.accent)
+                                Text(p.name).font(HUDFont.display(15)).foregroundColor(pal.accent)
                                 Text(p.goal).font(HUDFont.body(15))
                                 Text("\(p.weeks) Wochen · \(p.sessions.count) Einheiten").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                                Button(plans.activeID == p.id ? "NEU BEGINNEN" : "DIESEN PLAN STARTEN") { plans.start(p); dismiss() }
+                                Button(plans.activeID == p.id ? "Neu beginnen" : "Diesen Plan starten") { plans.start(p); dismiss() }
                                     .buttonStyle(HUDButtonStyle(active: plans.activeID == p.id))
                             }
                         }
                     }
                     if plans.activeID != nil {
-                        Button("PLAN BEENDEN") { plans.activeID = nil; dismiss() }.buttonStyle(HUDButtonStyle())
+                        Button("Plan beenden") { plans.activeID = nil; dismiss() }.buttonStyle(HUDButtonStyle())
                     }
                 }
                 .padding(16)

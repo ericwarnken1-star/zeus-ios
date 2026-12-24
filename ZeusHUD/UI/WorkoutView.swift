@@ -16,9 +16,9 @@ struct WorkoutView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("TRAINING").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
+                        Text("Training").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
                         Spacer()
-                        Button(session.running ? "MINIMIEREN" : "ZURÜCK") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: session.running ? 130 : 110)
+                        Button(session.running ? "Minimieren" : "Zurück") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: session.running ? 130 : 110)
                     }
                     if session.running { live } else { setup }
                     if !session.result.isEmpty {
@@ -34,13 +34,13 @@ struct WorkoutView: View {
     private var setup: some View {
         VStack(spacing: 14) {
             if session.sport.gps { WeatherCard(sport: session.sport) }
-            SectionTitle(text: "SPORTART")
+            SectionTitle(text: "Sportart")
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 3), spacing: 8) {
                 ForEach(Sports.recent) { sp in
-                    Button("\(sp.icon) \(sp.name.uppercased())") { session.sport = sp }.buttonStyle(HUDButtonStyle(active: session.sport.id == sp.id))
+                    Button("\(sp.icon) \(sp.name)") { session.sport = sp }.buttonStyle(HUDButtonStyle(active: session.sport.id == sp.id))
                 }
             }
-            Button("ALLE SPORTARTEN (\(Sports.all.count))") { pickSport = true }.buttonStyle(HUDButtonStyle())
+            Button("Alle Sportarten (\(Sports.all.count))") { pickSport = true }.buttonStyle(HUDButtonStyle())
                 .sheet(isPresented: $pickSport) { SportPicker(selected: $session.sport).environment(\.palette, pal) }
             Panel {
                 VStack(alignment: .leading, spacing: 10) {
@@ -53,7 +53,7 @@ struct WorkoutView: View {
             if !w.hasLink && !w.demo {
                 Text("Erst mit der Uhr verbinden, damit der Live-Puls kommt.").font(HUDFont.body(15)).foregroundColor(Palette.amber)
             }
-            Button("START") { session.begin(steps: w.steps, meters: w.meters) }.buttonStyle(HUDButtonStyle(filled: true))
+            Button("Start") { session.begin(steps: w.steps, meters: w.meters) }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 
@@ -62,22 +62,22 @@ struct WorkoutView: View {
         let z = bpm > 0 ? session.zone(bpm) : 0
         let zc = Self.zoneColors[z] ?? Palette.dim
         return VStack(spacing: 14) {
-            Text("\(session.sport.icon) \(session.sport.name.uppercased())").font(HUDFont.mono(12)).tracking(3).foregroundColor(Palette.dim)
+            Text("\(session.sport.icon) \(session.sport.name)").font(HUDFont.mono(12)).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
             Text(timeString(session.elapsed)).font(HUDFont.display(54, black: true)).foregroundColor(Palette.text).monospacedDigit()
-                .shadow(color: pal.accent, radius: 10)
+                .shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 10)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(bpm > 0 ? "\(bpm)" : "--").font(HUDFont.display(64, black: true)).foregroundColor(zc).shadow(color: zc, radius: 12)
+                Text(bpm > 0 ? "\(bpm)" : "--").font(HUDFont.display(64, black: true)).foregroundColor(zc).shadow(color: AppDesign.current.techy ? zc : .clear, radius: 12)
                 Text("BPM").font(HUDFont.display(16)).foregroundColor(Palette.dim)
             }
-            Text(z > 0 ? "ZONE \(z) · \(WorkoutSession.zoneNames[z]!)" : "WARTE AUF PULS").font(HUDFont.mono(13)).tracking(2).foregroundColor(zc)
+            Text(z > 0 ? "Zone \(z) · \(WorkoutSession.zoneNames[z]!)" : "Warte auf Puls").font(HUDFont.mono(13)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(zc)
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {
-                StatTile(title: "Ø PULS", value: session.avgHR.map(String.init) ?? "--", unit: "", fraction: Double(session.avgHR ?? 0) / Double(session.maxHR))
-                StatTile(title: "MAX", value: session.maxSeen.map(String.init) ?? "--", unit: "", fraction: Double(session.maxSeen ?? 0) / Double(session.maxHR))
-                StatTile(title: "KCAL", value: "\(Int(session.kcal))", unit: "", fraction: session.kcal / 600)
+                StatTile(title: "Ø Puls", value: session.avgHR.map(String.init) ?? "--", unit: "", fraction: Double(session.avgHR ?? 0) / Double(session.maxHR))
+                StatTile(title: "Max", value: session.maxSeen.map(String.init) ?? "--", unit: "", fraction: Double(session.maxSeen ?? 0) / Double(session.maxHR))
+                StatTile(title: "kcal", value: "\(Int(session.kcal))", unit: "", fraction: session.kcal / 600)
             }
             Panel {
                 VStack(alignment: .leading, spacing: 6) {
-                    Label2(text: "ZEIT IN ZONEN")
+                    Label2(text: "Zeit in Zonen")
                     let total = max(1, session.zoneSeconds.values.reduce(0, +))
                     ForEach([5, 4, 3, 2, 1], id: \.self) { k in
                         HStack(spacing: 8) {
@@ -92,8 +92,8 @@ struct WorkoutView: View {
             }
             HRChart(values: session.samples.suffix(300).map(\.v))
             HStack(spacing: 10) {
-                Button(session.paused ? "WEITER" : "PAUSE") { session.togglePause() }.buttonStyle(HUDButtonStyle(active: session.paused))
-                Button("BEENDEN & SPEICHERN") { session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
+                Button(session.paused ? "Weiter" : "Pause") { session.togglePause() }.buttonStyle(HUDButtonStyle(active: session.paused))
+                Button("Beenden & speichern") { session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
                     .buttonStyle(HUDButtonStyle(filled: true))
             }
         }

@@ -192,13 +192,13 @@ struct ConsentSheet: View {
                     Text("Du kannst die Einwilligung jederzeit unter Mehr › Datenschutz widerrufen.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                     LegalLinks()
-                    Button("ZUSTIMMEN") {
+                    Button("Zustimmen") {
                         if kind == .health { consent.health = true } else { consent.ai = true }
                         // Zustimmung zuerst melden, dann geht der erste Upload bzw. die erste KI-Anfrage los
                         Task { await consent.sendPending(kind.rawValue); dismiss() }
                     }
                     .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
-                    Button("NICHT JETZT") {
+                    Button("Nicht jetzt") {
                         if kind == .health { consent.health = false } else { consent.ai = false }
                         dismiss()
                     }
@@ -236,10 +236,10 @@ struct PrivacyView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("DATENSCHUTZ & RECHTLICHES").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                    Text("Datenschutz & Rechtliches").font(HUDFont.title).foregroundColor(Palette.text)
                     Panel {
                         VStack(alignment: .leading, spacing: 10) {
-                            Label2(text: "RECHTSTEXTE")
+                            Label2(text: "Rechtstexte")
                             Link(destination: Legal.datenschutz) { row("hand.raised.fill", "Datenschutzerklärung") }
                             Link(destination: Legal.agb) { row("doc.text.fill", "AGB") }
                             Link(destination: Legal.impressum) { row("building.2.fill", "Impressum") }
@@ -249,7 +249,7 @@ struct PrivacyView: View {
                     }
                     Panel {
                         VStack(alignment: .leading, spacing: 10) {
-                            Label2(text: "EINWILLIGUNGEN")
+                            Label2(text: "Einwilligungen")
                             Toggle(isOn: $consent.health) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("Gesundheitsdaten auf dem Server").font(HUDFont.body(15))
@@ -269,12 +269,12 @@ struct PrivacyView: View {
                     if cloud.loggedIn && !mod.blocked.isEmpty {
                         Panel {
                             VStack(alignment: .leading, spacing: 8) {
-                                Label2(text: "BLOCKIERTE NUTZER")
+                                Label2(text: "Blockierte Nutzer")
                                 ForEach(Array(mod.blocked).sorted(), id: \.self) { u in
                                     HStack {
                                         Text(cloud.name(of: u)).font(HUDFont.body(15))
                                         Spacer()
-                                        Button("AUFHEBEN") { Task { await mod.unblock(u) } }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                                        Button("Aufheben") { Task { await mod.unblock(u) } }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                                     }
                                 }
                             }
@@ -283,19 +283,19 @@ struct PrivacyView: View {
                     if cloud.loggedIn {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
-                                Label2(text: "GESUNDHEITSDATEN VOM SERVER LÖSCHEN")
+                                Label2(text: "Gesundheitsdaten vom Server löschen")
                                 Text("Löscht Messwerte, Schritte, Schlaf, Trainings und die Sicherungen auf dem Server und beendet das Hochladen (Widerruf). Konto, Freunde, Routen und Beiträge bleiben. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button(deletingHealth ? "WIRD GELÖSCHT …" : "GESUNDHEITSDATEN LÖSCHEN") { confirmHealth = true }
+                                Button(deletingHealth ? "Wird gelöscht …" : "Gesundheitsdaten löschen") { confirmHealth = true }
                                     .buttonStyle(HUDButtonStyle()).disabled(deletingHealth)
                             }
                         }
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
-                                Label2(text: "KONTO LÖSCHEN")
+                                Label2(text: "Konto löschen")
                                 Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button(deleting ? "WIRD GELÖSCHT …" : "KONTO ENDGÜLTIG LÖSCHEN") { confirmDelete = true }
+                                Button(deleting ? "Wird gelöscht …" : "Konto endgültig löschen") { confirmDelete = true }
                                     .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
                             }
                         }

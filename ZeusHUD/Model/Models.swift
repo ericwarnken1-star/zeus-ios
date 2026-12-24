@@ -15,7 +15,7 @@ struct StepBlock: Codable, Hashable {
 enum SleepStage: String, Codable, CaseIterable {
     case deep, light, rem, awake
     var label: String {
-        switch self { case .deep: return "TIEF"; case .light: return "LEICHT"; case .rem: return "REM"; case .awake: return "WACH" }
+        switch self { case .deep: return "Tief"; case .light: return "Leicht"; case .rem: return "REM"; case .awake: return "Wach" }
     }
 }
 

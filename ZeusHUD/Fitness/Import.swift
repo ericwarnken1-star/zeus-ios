@@ -280,13 +280,13 @@ struct ImportView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("DATEN IMPORTIEREN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Daten importieren").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
-                            Label2(text: "AUS APPLE HEALTH")
+                            Label2(text: "Aus Apple Health")
                             Text("Holt deine ganze Vergangenheit: Puls, Schritte, Schlaf, SpO₂, Ruhepuls, Gewicht und Trainings, auch von Apps und Geräten, die du früher genutzt hast (Apple Watch, Fitbit, Garmin, Samsung, Mi Fit, FitCloudPro …), sofern sie in Apple Health geschrieben haben.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             HStack(spacing: 6) {
@@ -294,17 +294,17 @@ struct ImportView: View {
                                     Button("\(y) J.") { years = y }.buttonStyle(HUDButtonStyle(active: years == y))
                                 }
                             }
-                            Button("JETZT IMPORTIEREN") { importHealth() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy)
+                            Button("Jetzt importieren") { importHealth() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy)
                         }
                     }
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
-                            Label2(text: "AUS DATEIEN")
+                            Label2(text: "Aus Dateien")
                             Text("• Läufe und Radtouren als GPX oder TCX: Strava (Aktivität › Exportieren), Garmin Connect, Komoot, Polar, Runtastic, Suunto …\n• Ernährung als CSV: MyFitnessPal (Bericht exportieren), Yazio, Lifesum, FDDB …\n• Gewicht als CSV: Withings, Renpho, Fitdays und andere Waagen-Apps.\nMehrere Dateien auf einmal gehen auch.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                            Button("DATEIEN AUSWÄHLEN") { picking = true }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy)
+                            Button("Dateien auswählen") { picking = true }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy)
                             if lastTrack != nil {
-                                Button("LETZTE STRECKE ALS ROUTE TEILEN") { shareTrack = true }.buttonStyle(HUDButtonStyle(active: true))
+                                Button("Letzte Strecke als Route teilen") { shareTrack = true }.buttonStyle(HUDButtonStyle(active: true))
                             }
                         }
                     }

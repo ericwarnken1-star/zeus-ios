@@ -146,7 +146,7 @@ struct FastingPanel: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Label2(text: "FASTEN-TIMER")
+                    Label2(text: "Fasten-Timer")
                     Spacer()
                     if let s = f.start {
                         let h = now.timeIntervalSince(s) / 3600
@@ -155,10 +155,10 @@ struct FastingPanel: View {
                 }
                 GeometryReader { g in
                     ZStack(alignment: .leading) {
-                        Rectangle().fill(pal.accent.opacity(0.15))
-                        Rectangle().fill(Palette.green).frame(width: g.size.width * f.progress)
+                        Capsule().fill(Palette.fill)
+                        Capsule().fill(Palette.green).frame(width: g.size.width * f.progress)
                     }
-                }.frame(height: 4)
+                }.frame(height: 6)
                 Text(f.phase).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 if f.start == nil {
                     HStack(spacing: 6) {
@@ -166,10 +166,10 @@ struct FastingPanel: View {
                             Button(p.name) { f.hours = p.hours }.buttonStyle(HUDButtonStyle(active: f.hours == p.hours))
                         }
                     }
-                    Button("FASTEN STARTEN") { f.begin() }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Fasten starten") { f.begin() }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     if let e = f.end { Text("Ende: \(e.formatted(date: .abbreviated, time: .shortened))").font(HUDFont.body(14)) }
-                    Button("FASTEN BEENDEN") { f.stop() }.buttonStyle(HUDButtonStyle(active: true))
+                    Button("Fasten beenden") { f.stop() }.buttonStyle(HUDButtonStyle(active: true))
                 }
             }
         }
@@ -191,23 +191,23 @@ struct BreathView: View {
     @State private var minutes = 3
     @State private var timer: Timer?
     @State private var result = ""
-    private let pattern: [(String, Double)] = [("EINATMEN", 4), ("HALTEN", 2), ("AUSATMEN", 6)]
+    private let pattern: [(String, Double)] = [("Einatmen", 4), ("Halten", 2), ("Ausatmen", 6)]
 
     var body: some View {
         ZStack {
             HUDBackground()
             VStack(spacing: 18) {
                 HStack {
-                    Text("ATMEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                    Text("Atmen").font(HUDFont.title).foregroundColor(Palette.text)
                     Spacer()
-                    Button("FERTIG") { stop(); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    Button("Fertig") { stop(); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                 }
                 Spacer()
                 ZStack {
                     Circle().fill(pal.accent.opacity(0.12)).frame(width: 260, height: 260)
                     Circle().stroke(pal.accent, lineWidth: 3).frame(width: 260, height: 260).scaleEffect(scale).shadow(color: pal.accent, radius: 12)
                     VStack {
-                        Text(running ? pattern[phase].0 : "BEREIT").font(HUDFont.display(18)).foregroundColor(Palette.text)
+                        Text(running ? pattern[phase].0 : "Bereit").font(HUDFont.display(18)).foregroundColor(Palette.text)
                         Text(w.bpm.map { "\($0) BPM" } ?? "-- BPM").font(HUDFont.mono(14)).foregroundColor(pal.accent)
                         if let s = startBPM, let b = w.bpm, running { Text("Start: \(s) BPM (\(b - s >= 0 ? "+" : "")\(b - s))").font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     }
@@ -215,12 +215,12 @@ struct BreathView: View {
                 Spacer()
                 if !running {
                     HStack(spacing: 8) {
-                        ForEach([1, 3, 5, 10], id: \.self) { m in Button("\(m) MIN") { minutes = m }.buttonStyle(HUDButtonStyle(active: minutes == m)) }
+                        ForEach([1, 3, 5, 10], id: \.self) { m in Button("\(m) min") { minutes = m }.buttonStyle(HUDButtonStyle(active: minutes == m)) }
                     }
-                    Button("STARTEN") { begin() }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Starten") { begin() }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     Text(remaining).font(HUDFont.mono(14)).foregroundColor(Palette.dim)
-                    Button("BEENDEN") { stop() }.buttonStyle(HUDButtonStyle(active: true))
+                    Button("Beenden") { stop() }.buttonStyle(HUDButtonStyle(active: true))
                 }
                 if !result.isEmpty { Text(result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
                 Text("4 s ein, 2 s halten, 6 s aus. Langes Ausatmen beruhigt Puls und Nerven. Wird als Achtsamkeitsminuten in Apple Health gespeichert.")

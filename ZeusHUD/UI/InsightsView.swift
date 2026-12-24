@@ -14,9 +14,9 @@ struct InsightsView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("BERICHT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
+                        Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Toggle(isOn: $useHealth) { Text("Apple-Health-Daten mit einbeziehen").font(HUDFont.body(15)) }
                         .onChange(of: useHealth) { _ in refresh() }

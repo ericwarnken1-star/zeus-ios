@@ -162,19 +162,19 @@ struct SportPicker: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 10) {
                     HStack {
-                        Text("SPORTART").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Sportart").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     TextField("Suchen, z. B. Kajak", text: $query).textFieldStyle(.roundedBorder)
                     if query.isEmpty {
-                        SectionTitle(text: "ZULETZT")
+                        SectionTitle(text: "Zuletzt")
                         grid(Sports.recent.filter { !gpsOnly || $0.gps })
                     }
                     ForEach(Sports.groups, id: \.self) { g in
                         let list = Sports.all.filter { $0.group == g && (!gpsOnly || $0.gps) && (query.isEmpty || $0.name.localizedCaseInsensitiveContains(query)) }
                         if !list.isEmpty {
-                            SectionTitle(text: g.uppercased())
+                            SectionTitle(text: g)
                             grid(list)
                         }
                     }
@@ -194,7 +194,7 @@ struct SportPicker: View {
                         Spacer(minLength: 0)
                         if sp.gps { Text("GPS").font(HUDFont.mono(7)).foregroundColor(Palette.dim) }
                     }
-                    .foregroundColor(selected.id == sp.id ? Color(hex: 0x001018) : Palette.text)
+                    .foregroundColor(selected.id == sp.id ? pal.onAccent : Palette.text)
                     .padding(.horizontal, 10).frame(height: 42)
                     .background(selected.id == sp.id ? AnyShapeStyle(pal.accent) : AnyShapeStyle(.ultraThinMaterial))
                     .overlay(ChamferShape(cut: 10).stroke(pal.accent.opacity(0.4), lineWidth: 1))

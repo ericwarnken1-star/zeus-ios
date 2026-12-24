@@ -79,25 +79,25 @@ struct LiftLogger: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text(exercise.name.uppercased()).font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text(exercise.name).font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Text(log.suggestion(exercise.id)).font(HUDFont.body(16)).foregroundColor(Palette.green)
                     if let b = log.best(exercise.id) {
-                        Text(String(format: "REKORD (geschätztes Maximum): %.1f KG", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                        Text(String(format: "Rekord (geschätztes Maximum): %.1f kg", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
                     }
                     inputPanel
-                    SectionTitle(text: "HEUTE")
+                    SectionTitle(text: "Heute")
                     ForEach(log.today(exercise.id)) { s in row(s) }
                     let last = log.lastSession(exercise.id)
                     if !last.isEmpty {
-                        SectionTitle(text: "LETZTES MAL")
+                        SectionTitle(text: "Letztes Mal")
                         ForEach(last) { s in row(s, delete: false) }
                     }
                     let pts: [Double] = Self.dailyBest(log.history(exercise.id))
                     if pts.count > 1 {
-                        SectionTitle(text: "VERLAUF (MAXIMUM)")
+                        SectionTitle(text: "Verlauf (Maximum)")
                         HRChart(values: pts).frame(height: 90)
                     }
                 }
@@ -122,20 +122,20 @@ struct LiftLogger: View {
         Panel {
             VStack(spacing: 10) {
                 HStack {
-                    Label2(text: "GEWICHT")
+                    Label2(text: "Gewicht")
                     Spacer()
                     Button("−") { kg = max(0, kg - 2.5) }.buttonStyle(HUDButtonStyle()).frame(width: 50)
                     Text(String(format: "%.1f kg", kg)).font(HUDFont.display(18)).frame(width: 110)
                     Button("+") { kg += 2.5 }.buttonStyle(HUDButtonStyle()).frame(width: 50)
                 }
                 HStack {
-                    Label2(text: "WIEDERH.")
+                    Label2(text: "Wiederh.")
                     Spacer()
                     Button("−") { reps = max(1, reps - 1) }.buttonStyle(HUDButtonStyle()).frame(width: 50)
                     Text("\(reps)").font(HUDFont.display(18)).frame(width: 110)
                     Button("+") { reps += 1 }.buttonStyle(HUDButtonStyle()).frame(width: 50)
                 }
-                Button("SATZ SPEICHERN") { log.add(LiftSet(date: Date(), exercise: exercise.id, kg: kg, reps: reps)) }
+                Button("Satz speichern") { log.add(LiftSet(date: Date(), exercise: exercise.id, kg: kg, reps: reps)) }
                     .buttonStyle(HUDButtonStyle(filled: true))
             }
         }
@@ -164,16 +164,16 @@ struct StrengthView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("KRAFT-LOGBUCH").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Kraft-Logbuch").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     recoveryPanel
                     ForEach(Catalog.equipment) { eq in
-                        SectionTitle(text: eq.name.uppercased())
+                        SectionTitle(text: eq.name)
                         ForEach(eq.exercises) { ex in exerciseRow(ex) }
                     }
-                    SectionTitle(text: "KÖRPERGEWICHT")
+                    SectionTitle(text: "Körpergewicht")
                     ForEach(Catalog.bodyweight.filter { $0.id != "rest" && $0.id != "breath" }) { ex in exerciseRow(ex) }
                 }
                 .padding(16)
@@ -185,7 +185,7 @@ struct StrengthView: View {
     private var recoveryPanel: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: "MUSKEL-ERHOLUNG")
+                Label2(text: "Muskel-Erholung")
                 let r = log.recovery()
                 if r.isEmpty {
                     Text("Noch keine Sätze in den letzten 7 Tagen.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
@@ -210,7 +210,7 @@ struct StrengthView: View {
                     Text(ex.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
                 Spacer()
-                if let b = log.best(ex.id) { Text(String(format: "%.0f KG", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                if let b = log.best(ex.id) { Text(String(format: "%.0f kg", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
             }
             .padding(.vertical, 4)
         }

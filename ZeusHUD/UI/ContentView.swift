@@ -26,24 +26,24 @@ struct ContentView: View {
                     hero
                     stylePicker
                     HStack(spacing: 10) {
-                        Button("TRAINING") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("STATISTIK") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("BERICHT") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Training") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
-                    SectionTitle(text: "LIVE-WERTE")
+                    SectionTitle(text: "Live-Werte")
                     liveGrid
                     chart
-                    SectionTitle(text: "SCHLAF · LETZTE NACHT")
+                    SectionTitle(text: "Schlaf · letzte Nacht")
                     sleep
-                    SectionTitle(text: "VERLAUF & APPLE HEALTH")
+                    SectionTitle(text: "Verlauf & Apple Health")
                     health
-                    SectionTitle(text: "WECKER")
+                    SectionTitle(text: "Wecker")
                     alarms
-                    SectionTitle(text: "ERINNERUNGEN & MESSUNG")
+                    SectionTitle(text: "Erinnerungen & Messung")
                     reminders
-                    SectionTitle(text: "MITTEILUNGEN")
+                    SectionTitle(text: "Mitteilungen")
                     notifications
-                    SectionTitle(text: "UHR-FUNKTIONEN")
+                    SectionTitle(text: "Uhr-Funktionen")
                     functions
                     connectButtons
                     if !w.message.isEmpty {
@@ -70,8 +70,8 @@ struct ContentView: View {
     private var header: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text("DIGIFIT").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text).shadow(color: pal.accent, radius: 6)
-                Text("UHR · ZEUS 2.0").font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim)
+                Text("DigiFit").font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 6)
+                Text("Uhr · Zeus 2.0").font(HUDFont.mono(10, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
             }
             Spacer()
             StatusPill(status: w.demo ? .connected : w.status)
@@ -80,12 +80,12 @@ struct ContentView: View {
     }
 
     private var zone: (String, Color) {
-        guard let b = w.bpm else { return ("WARTE AUF SIGNAL", Palette.dim) }
+        guard let b = w.bpm else { return ("Warte auf Signal", Palette.dim) }
         switch b {
-        case ..<60: return ("RUHE", pal.accent)
-        case ..<100: return ("NORMAL", Palette.green)
-        case ..<140: return ("AKTIV", Palette.amber)
-        default: return ("HOCH", Palette.red)
+        case ..<60: return ("Ruhe", pal.accent)
+        case ..<100: return ("Normal", Palette.green)
+        case ..<140: return ("Aktiv", Palette.amber)
+        default: return ("Hoch", Palette.red)
         }
     }
 
@@ -97,10 +97,10 @@ struct ContentView: View {
                 Spacer()
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(w.bpm.map(String.init) ?? "--").font(HUDFont.display(64, black: true)).foregroundColor(Palette.text)
-                        .shadow(color: pal.accent.opacity(0.9), radius: 12)
-                    Text("BPM").font(HUDFont.display(16)).tracking(2).foregroundColor(pal.accent2)
+                        .shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.9) : .clear, radius: 12)
+                    Text("BPM").font(HUDFont.display(16)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(pal.accent2)
                 }
-                Text(zone.0).font(HUDFont.mono(12)).tracking(3).foregroundColor(zone.1)
+                Text(zone.0).font(HUDFont.mono(12)).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(zone.1)
             }
             .padding(.bottom, 4)
         }
@@ -121,15 +121,15 @@ struct ContentView: View {
     // MARK: Live
     private var liveGrid: some View {
         LazyVGrid(columns: cols, spacing: 10) {
-            StatTile(title: "SPO₂", value: w.spo2.map(String.init) ?? "--", unit: "%", fraction: Double(w.spo2 ?? 0) / 100, live: true)
-            StatTile(title: "BLUTDRUCK", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true)
-            StatTile(title: "ATMUNG", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true)
-            StatTile(title: "STRESS", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true)
-            StatTile(title: "SCHRITTE", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / stepGoal)
-            StatTile(title: "DISTANZ", value: w.meters.map { String(format: "%.2f", $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000)
-            StatTile(title: "KALORIEN", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal)
-            StatTile(title: "AKKU", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100)
-            StatTile(title: "RUHEPULS", value: w.restingHR.map(String.init) ?? "--", unit: "bpm", fraction: Double(w.restingHR ?? 0) / 100)
+            StatTile(title: "SpO₂", value: w.spo2.map(String.init) ?? "--", unit: "%", fraction: Double(w.spo2 ?? 0) / 100, live: true)
+            StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true)
+            StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true)
+            StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true)
+            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / stepGoal)
+            StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000)
+            StatTile(title: "Kalorien", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal)
+            StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100)
+            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "bpm", fraction: Double(w.restingHR ?? 0) / 100)
         }
     }
 
@@ -137,11 +137,11 @@ struct ContentView: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Label2(text: "PULS · LETZTE 2 MIN")
+                    Label2(text: "Puls · letzte 2 min")
                     Spacer()
                     let v = w.hrTrace
                     HStack(spacing: 12) {
-                        mini("MIN", v.min()); mini("Ø", v.isEmpty ? nil : v.reduce(0, +) / Double(v.count)); mini("MAX", v.max())
+                        mini("Min", v.min()); mini("Ø", v.isEmpty ? nil : v.reduce(0, +) / Double(v.count)); mini("Max", v.max())
                     }
                 }
                 HRChart(values: w.hrTrace)
@@ -166,7 +166,7 @@ struct ContentView: View {
         let df = DateFormatter(); df.dateFormat = "HH:mm"
         return Panel {
             VStack(alignment: .leading, spacing: 10) {
-                HStack { Label2(text: "GESAMT"); Spacer(); Text(fmt(total)).font(HUDFont.display(24)).foregroundColor(Palette.text) }
+                HStack { Label2(text: "Gesamt"); Spacer(); Text(fmt(total)).font(HUDFont.display(24)).foregroundColor(Palette.text) }
                 Hypnogram(segments: seg)
                 HStack(spacing: 10) {
                     ForEach([SleepStage.deep, .light, .rem, .awake], id: \.self) { s in
@@ -178,7 +178,7 @@ struct ContentView: View {
                     }
                 }
                 Text(seg.isEmpty
-                     ? (w.todaySleep == nil ? "Noch keine Schlafdaten. Tippe auf VERLAUF HOLEN." : "Summe von der Uhr. Für den Phasen-Verlauf tippe auf VERLAUF HOLEN.")
+                     ? (w.todaySleep == nil ? "Noch keine Schlafdaten. Tippe auf „Verlauf holen“." : "Summe von der Uhr. Für den Phasen-Verlauf tippe auf „Verlauf holen“.")
                      : "\(df.string(from: seg.first!.start)) – \(df.string(from: seg.last!.end)) Uhr · geht als Tief-, Kern-, REM- und Wachphasen in Apple Health")
                     .font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
@@ -190,10 +190,10 @@ struct ContentView: View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
                 LazyVGrid(columns: cols, spacing: 10) {
-                    Button("VERLAUF HOLEN") { w.startHistorySync() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
-                    Button("JETZT IN HEALTH") { w.exportToHealth() }.buttonStyle(HUDButtonStyle())
-                    Button("ALLES NEU IN HEALTH") { w.exportToHealth(full: true) }.buttonStyle(HUDButtonStyle())
-                    Button("EXPORT (CSV)") { shareURL = w.exportCSV() }.buttonStyle(HUDButtonStyle())
+                    Button("Verlauf holen") { w.startHistorySync() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
+                    Button("Jetzt in Health") { w.exportToHealth() }.buttonStyle(HUDButtonStyle())
+                    Button("Alles neu in Health") { w.exportToHealth(full: true) }.buttonStyle(HUDButtonStyle())
+                    Button("Export (CSV)") { shareURL = w.exportCSV() }.buttonStyle(HUDButtonStyle())
                 }
                 ProgressView(value: w.syncProgress).tint(pal.accent)
                 Toggle(isOn: Binding(get: { w.autoHealth }, set: { w.autoHealth = $0 })) {
@@ -215,11 +215,11 @@ struct ContentView: View {
                         Text(a.timeText).font(HUDFont.display(20)).foregroundColor(Palette.text)
                         Text(a.daysText).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                         Spacer()
-                        Button(a.enabled ? "AN" : "AUS") { a.enabled.toggle() }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
-                        Button("LÖSCHEN") { w.alarms.removeAll { $0.id == a.id } }.buttonStyle(HUDButtonStyle()).frame(width: 90)
+                        Button(a.enabled ? "An" : "Aus") { a.enabled.toggle() }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
+                        Button("Löschen") { w.alarms.removeAll { $0.id == a.id } }.buttonStyle(HUDButtonStyle()).frame(width: 90)
                     }
                 }
-                Label2(text: "NEUE ZEIT")
+                Label2(text: "Neue Zeit")
                 DatePicker("", selection: $newAlarm, displayedComponents: .hourAndMinute).labelsHidden().datePickerStyle(.compact)
                 HStack(spacing: 6) {
                     ForEach(0..<7) { i in
@@ -228,12 +228,12 @@ struct ContentView: View {
                     }
                 }
                 LazyVGrid(columns: cols, spacing: 10) {
-                    Button("HINZUFÜGEN") {
+                    Button("Hinzufügen") {
                         guard w.alarms.count < 8 else { return }
                         let c = Calendar.current.dateComponents([.hour, .minute], from: newAlarm)
                         w.alarms.append(WatchAlarm(hour: c.hour ?? 7, minute: c.minute ?? 0, enabled: true, repeatMask: newDays))
                     }.buttonStyle(HUDButtonStyle()).disabled(w.alarms.count >= 8)
-                    Button("AN UHR SENDEN") { w.sendAlarms() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
+                    Button("An Uhr senden") { w.sendAlarms() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
                 }
             }
         }
@@ -281,7 +281,7 @@ struct ContentView: View {
                 noteToggle("Schrittziel erreicht", $notes.stepGoal)
                 noteToggle("Uhr getrennt", $notes.disconnect)
                 noteToggle("Apple Health aktualisiert", $notes.healthDone)
-                Button("TEST-MITTEILUNG") { notes.test() }.buttonStyle(HUDButtonStyle())
+                Button("Test-Mitteilung") { notes.test() }.buttonStyle(HUDButtonStyle())
                 Text("Die Mitteilungen erscheinen auf dem iPhone und, wenn die Uhr iPhone-Mitteilungen anzeigen darf, auch auf der Uhr. WhatsApp, Anrufe usw. zeigt die Uhr direkt über iOS an, dafür braucht es diese App nicht.")
                     .font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
@@ -295,15 +295,15 @@ struct ContentView: View {
     private var functions: some View {
         VStack(spacing: 10) {
             LazyVGrid(columns: cols, spacing: 10) {
-                Button(w.findingWatch ? "SUCHE STOPPEN" : "UHR FINDEN") { w.toggleFindWatch() }.buttonStyle(HUDButtonStyle(active: w.findingWatch)).disabled(!w.hasLink)
-                Button("ZEIT SYNC") { w.syncTime() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
-                Button("LIVE-MESSUNG: \(w.liveOn ? "AN" : "AUS")") { w.toggleLive() }.buttonStyle(HUDButtonStyle(active: w.liveOn)).disabled(!w.hasLink)
-                Button("ANHEBEN: \(w.wristOn ? "AN" : "AUS")") { w.toggleWrist() }.buttonStyle(HUDButtonStyle(active: w.wristOn)).disabled(!w.isConnected)
-                Button("NICHT STÖREN: \(w.dndOn ? "AN" : "AUS")") { w.toggleDND() }.buttonStyle(HUDButtonStyle(active: w.dndOn)).disabled(!w.isConnected)
-                Button("WERTE HOLEN") { w.refreshValues() }.buttonStyle(HUDButtonStyle()).disabled(!w.hasLink)
+                Button(w.findingWatch ? "Suche stoppen" : "Uhr finden") { w.toggleFindWatch() }.buttonStyle(HUDButtonStyle(active: w.findingWatch)).disabled(!w.hasLink)
+                Button("Zeit abgleichen") { w.syncTime() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
+                Button("Live-Messung: \(w.liveOn ? "an" : "aus")") { w.toggleLive() }.buttonStyle(HUDButtonStyle(active: w.liveOn)).disabled(!w.hasLink)
+                Button("Anheben: \(w.wristOn ? "an" : "aus")") { w.toggleWrist() }.buttonStyle(HUDButtonStyle(active: w.wristOn)).disabled(!w.isConnected)
+                Button("Nicht stören: \(w.dndOn ? "an" : "aus")") { w.toggleDND() }.buttonStyle(HUDButtonStyle(active: w.dndOn)).disabled(!w.isConnected)
+                Button("Werte holen") { w.refreshValues() }.buttonStyle(HUDButtonStyle()).disabled(!w.hasLink)
             }
             if w.status == .needsBind {
-                Button("MIT UHR KOPPELN") { w.bindWatch() }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("Mit Uhr koppeln") { w.bindWatch() }.buttonStyle(HUDButtonStyle(filled: true))
                 Text("Nötig für Verlauf, Schlaf, Wecker und Einstellungen. Die Uhr fragt nach einer Bestätigung. Danach ist sie eventuell nicht mehr mit der FitCloudPro-App gekoppelt.")
                     .font(HUDFont.body(14)).foregroundColor(Palette.amber)
             }
@@ -315,13 +315,13 @@ struct ContentView: View {
     private var connectButtons: some View {
         HStack(spacing: 10) {
             if w.hasLink || w.status == .connecting {
-                Button("TRENNEN") { w.disconnect() }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
+                Button("Trennen") { w.disconnect() }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
             } else {
-                Button("VERBINDEN") { w.startScan(); showScan = true }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
+                Button("Verbinden") { w.startScan(); showScan = true }.buttonStyle(HUDButtonStyle(filled: true)).frame(maxWidth: .infinity)
             }
             // Ausprobieren ohne Uhr (auch für Apples App-Prüfung): zeigt Beispielwerte, speichert nichts in Apple Health
             if w.demo || !w.hasLink {
-                Button(w.demo ? "DEMO AUS" : "DEMO") { w.toggleDemo() }.buttonStyle(HUDButtonStyle(active: w.demo)).frame(width: 120)
+                Button(w.demo ? "Demo aus" : "Demo") { w.toggleDemo() }.buttonStyle(HUDButtonStyle(active: w.demo)).frame(width: 120)
             }
         }
         .padding(.top, 6)
@@ -331,14 +331,14 @@ struct ContentView: View {
         DisclosureGroup {
             VStack(alignment: .leading, spacing: 2) {
                 ForEach(Array(w.log.suffix(120).enumerated()), id: \.offset) { Text($0.element).font(HUDFont.mono(10, bold: false)).foregroundColor(Palette.dim) }
-                Button("LOG TEILEN") {
+                Button("Log teilen") {
                     let url = FileManager.default.temporaryDirectory.appendingPathComponent("zeus-log.txt")
                     try? w.log.joined(separator: "\n").write(to: url, atomically: true, encoding: .utf8)
                     shareURL = url
                 }.buttonStyle(HUDButtonStyle()).padding(.top, 8)
             }.frame(maxWidth: .infinity, alignment: .leading)
         } label: {
-            Text("SYSTEM-LOG").font(HUDFont.mono(11)).tracking(2).foregroundColor(Palette.dim)
+            Text("System-Log").font(HUDFont.mono(11)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
         }
     }
 
@@ -347,7 +347,7 @@ struct ContentView: View {
         ZStack {
             HUDBackground()
             VStack(alignment: .leading, spacing: 12) {
-                Text("UHR SUCHEN").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                Text("Uhr suchen").font(HUDFont.title).foregroundColor(Palette.text)
                 Text("Uhr in die Nähe legen. Die Zeus 2.0 erscheint als „Zeus 2.0“.").font(HUDFont.body(15)).foregroundColor(Palette.dim)
                 if w.status == .scanning { ProgressView().tint(pal.accent) }
                 ScrollView {
@@ -361,7 +361,7 @@ struct ContentView: View {
                         }
                     }
                 }
-                Button("SCHLIESSEN") { showScan = false }.buttonStyle(HUDButtonStyle())
+                Button("Schließen") { showScan = false }.buttonStyle(HUDButtonStyle())
             }
             .padding(20)
         }
@@ -379,9 +379,9 @@ struct PhoneAlarmView: View {
         ZStack {
             Color.black.opacity(0.9).ignoresSafeArea()
             VStack(spacing: 20) {
-                Text("HIER BIN ICH!").font(HUDFont.display(30, black: true)).foregroundColor(pal.hot).shadow(color: pal.hot, radius: 12)
+                Text("Hier bin ich!").font(HUDFont.display(30, black: true)).foregroundColor(pal.hot).shadow(color: pal.hot, radius: 12)
                 Text("Deine Uhr sucht dieses iPhone.").font(HUDFont.body(18)).foregroundColor(.white)
-                Button("STOPP") { WatchManager.current?.setPhoneAlarm(false); TopPresenter.close(tag: "alarm") }
+                Button("Stopp") { WatchManager.current?.setPhoneAlarm(false); TopPresenter.close(tag: "alarm") }
                     .buttonStyle(HUDButtonStyle(filled: true)).frame(width: 160)
             }
         }

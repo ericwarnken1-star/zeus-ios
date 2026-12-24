@@ -22,9 +22,9 @@ struct AccountView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("KONTO & FREUNDE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Konto & Freunde").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     if cloud.loggedIn { loggedInContent } else { loginPanel }
                     if cloud.busy { ProgressView().tint(pal.accent) }
@@ -49,18 +49,18 @@ struct AccountView: View {
     private var loginPanel: some View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
-                Label2(text: "ANMELDEN ODER REGISTRIEREN")
+                Label2(text: "Anmelden oder registrieren")
                 TextField("E-Mail", text: $email).textContentType(.emailAddress).keyboardType(.emailAddress)
                     .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
                 SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(.roundedBorder)
                 HStack(spacing: 10) {
-                    Button("ANMELDEN") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
+                    Button("Anmelden") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
                         .buttonStyle(HUDButtonStyle(filled: true))
-                    Button("REGISTRIEREN") { Task { await cloud.signUp(email: email, password: password); await afterLogin() } }
+                    Button("Registrieren") { Task { await cloud.signUp(email: email, password: password); await afterLogin() } }
                         .buttonStyle(HUDButtonStyle())
                 }
                 .disabled(email.isEmpty || password.count < 6 || cloud.busy)
-                Button("PASSWORT VERGESSEN?") { Task { await cloud.resetPassword(email: email) } }
+                Button("Passwort vergessen?") { Task { await cloud.resetPassword(email: email) } }
                     .buttonStyle(HUDButtonStyle()).disabled(!email.contains("@") || cloud.busy)
                 Text("Mit Konto kannst du den KI-Coach nutzen und mit Pro deine Daten sichern, Freunde hinzufügen und in Ranglisten antreten. Mit der Registrierung akzeptierst du die AGB und hast die Datenschutzerklärung gelesen.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -85,19 +85,19 @@ struct AccountView: View {
     @ViewBuilder private var loggedInContent: some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
-                Label2(text: "ANGEMELDET ALS")
+                Label2(text: "Angemeldet als")
                 Text(cloud.session?.email ?? "").font(HUDFont.body(16, bold: true))
                 TextField("Benutzername (für Freunde)", text: $username).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
                 TextField("Anzeigename", text: $displayName).textFieldStyle(.roundedBorder)
-                Button("PROFIL SPEICHERN") { Task { await cloud.saveProfile(username: username, displayName: displayName) } }.buttonStyle(HUDButtonStyle())
+                Button("Profil speichern") { Task { await cloud.saveProfile(username: username, displayName: displayName) } }.buttonStyle(HUDButtonStyle())
                 HStack {
                     Text(cloud.lastSync.map { "Zuletzt gesichert: \($0.formatted(date: .abbreviated, time: .shortened))" } ?? "Noch nicht gesichert")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     Spacer()
                 }
                 HStack(spacing: 10) {
-                    Button("JETZT SICHERN") { Task { await cloud.sync(history: w.history, live: w.live) } }.buttonStyle(HUDButtonStyle(filled: true))
-                    Button("ABMELDEN") { cloud.signOut() }.buttonStyle(HUDButtonStyle())
+                    Button("Jetzt sichern") { Task { await cloud.sync(history: w.history, live: w.live) } }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Abmelden") { cloud.signOut() }.buttonStyle(HUDButtonStyle())
                 }
             }
         }
@@ -105,9 +105,9 @@ struct AccountView: View {
             Text("Leg einen Benutzernamen fest, damit Freunde dich finden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
         }
         if Pro.shared.isPro {
-            SectionTitle(text: "RANGLISTE")
+            SectionTitle(text: "Rangliste")
             leaderboard
-            SectionTitle(text: "FREUNDE")
+            SectionTitle(text: "Freunde")
             friendsPanel
         } else {
             Button { Pro.shared.requirePro() } label: {
@@ -128,12 +128,12 @@ struct AccountView: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack(spacing: 6) {
-                    ForEach([("steps", "SCHRITTE"), ("kcal", "KCAL"), ("workout_minutes", "TRAINING")], id: \.0) { m in
+                    ForEach([("steps", "Schritte"), ("kcal", "kcal"), ("workout_minutes", "Training")], id: \.0) { m in
                         Button(m.1) { metric = m.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: metric == m.0))
                     }
                 }
                 HStack(spacing: 6) {
-                    ForEach([(1, "HEUTE"), (7, "7 TAGE"), (30, "30 TAGE")], id: \.0) { r in
+                    ForEach([(1, "Heute"), (7, "7 Tage"), (30, "30 Tage")], id: \.0) { r in
                         Button(r.1) { range = r.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: range == r.0))
                     }
                 }
@@ -171,7 +171,7 @@ struct AccountView: View {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
                     TextField("Benutzername des Freundes", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
-                    Button("HINZUFÜGEN") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
+                    Button("Hinzufügen") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
                         .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
                 }
                 if cloud.friends.isEmpty { Text("Noch keine Freunde.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
@@ -181,7 +181,7 @@ struct AccountView: View {
                         if f.pending { Text(f.incoming ? "möchte dein Freund sein" : "wartet").font(HUDFont.mono(9)).foregroundColor(Palette.amber) }
                         Spacer()
                         if f.pending && f.incoming {
-                            Button("ANNEHMEN") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
+                            Button("Annehmen") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
                         }
                         Button("✕") { Task { await cloud.remove(f) } }.foregroundColor(Palette.red)
                         ReportMenu(kind: "user", targetID: f.id, user: f.id)
@@ -226,9 +226,9 @@ struct CoachTab: View {
             HUDBackground()
             VStack(spacing: 10) {
                 HStack {
-                    TabHeader(title: "COACH", subtitle: "DEIN KI-TRAINER · CLAUDE")
+                    TabHeader(title: "Coach", subtitle: "Dein KI-Trainer · Claude")
                     if !messages.isEmpty {
-                        Button("NEU") { store.messages = []; store.save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+                        Button("Neu") { store.messages = []; store.save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
                     }
                 }
                 ScrollViewReader { proxy in
@@ -245,11 +245,11 @@ struct CoachTab: View {
                     }
                 }
                 if !cloud.loggedIn {
-                    Button("ANMELDEN, UM DEN COACH ZU NUTZEN") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Anmelden, um den Coach zu nutzen") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     HStack {
                         TextField("Frag deinen Coach…", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(.roundedBorder)
-                        Button("SENDEN") { send(input) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 100)
+                        Button("Senden") { send(input) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 100)
                             .disabled(input.trimmingCharacters(in: .whitespaces).isEmpty || sending)
                     }
                 }

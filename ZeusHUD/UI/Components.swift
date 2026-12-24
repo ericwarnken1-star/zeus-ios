@@ -1,43 +1,40 @@
 import SwiftUI
 
-/// Hintergrund: tiefes Dunkel mit leuchtenden Farbflächen, durch die die Glas-Kacheln schimmern.
+/// Hintergrund je nach Design. `wallpaper` = Startseite mit vollem Hintergrundbild; sonst im Glas-Design ruhig und dunkel
+/// mit einem Farbschein oben (wie in Apples Health-App), damit Inhalte gut lesbar sind.
 struct HUDBackground: View {
     @Environment(\.palette) var pal
+    var wallpaper = false
+    init(wallpaper: Bool = false) { self.wallpaper = wallpaper }
     var body: some View {
         let d = AppDesign.current
         ZStack {
             Palette.bg
             switch d {
             case .glas:
-                // wie ein iPhone-Hintergrund: kräftiger Verlauf, weiche Lichtflecken
-                LinearGradient(colors: [Color(hex: 0x14215a), Color(hex: 0x3b2a8c), Color(hex: 0xa8407e), Color(hex: 0xf08a5d)],
-                               startPoint: .topLeading, endPoint: .bottomTrailing)
-                GeometryReader { g in
-                    let w = g.size.width, h = g.size.height
-                    ZStack {
-                        Circle().fill(Color(hex: 0x4fb3ff).opacity(0.55)).frame(width: w * 0.9).position(x: w * 0.1, y: h * 0.18)
-                        Circle().fill(Color(hex: 0xff6fb5).opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.55)
-                        Circle().fill(Color(hex: 0xffc36b).opacity(0.4)).frame(width: w * 0.9).position(x: w * 0.3, y: h * 0.95)
-                    }.blur(radius: 70)
+                if wallpaper { GlassWallpaper() } else {
+                    LinearGradient(stops: [.init(color: pal.accent.opacity(0.30), location: 0), .init(color: pal.accent.opacity(0.08), location: 0.2), .init(color: .clear, location: 0.42)],
+                                   startPoint: .top, endPoint: .bottom)
+                    GeometryReader { g in
+                        RadialGradient(colors: [Color(hex: 0x6a5cff, alpha: 0.22), .clear], center: .topTrailing, startRadius: 0, endRadius: g.size.width * 0.9)
+                    }
                 }
             case .cyber:
                 GeometryReader { g in
                     let w = g.size.width, h = g.size.height
                     ZStack {
-                        Circle().fill(pal.accent.opacity(d == .glas ? 0.7 : 0.55)).frame(width: w * 0.9).position(x: w * 0.15, y: h * 0.12)
+                        Circle().fill(pal.accent.opacity(0.55)).frame(width: w * 0.9).position(x: w * 0.15, y: h * 0.12)
                         Circle().fill(pal.accent2.opacity(0.45)).frame(width: w * 0.8).position(x: w * 0.95, y: h * 0.42)
                         Circle().fill(pal.tint.opacity(0.40)).frame(width: w * 1.0).position(x: w * 0.25, y: h * 0.82)
-                        Circle().fill(pal.hot.opacity(d == .glas ? 0.4 : 0.25)).frame(width: w * 0.6).position(x: w * 0.8, y: h * 0.95)
+                        Circle().fill(pal.hot.opacity(0.25)).frame(width: w * 0.6).position(x: w * 0.8, y: h * 0.95)
                     }
                     .blur(radius: 90)
                 }
-                if d == .cyber {
-                    Canvas { ctx, size in
-                        var grid = Path()
-                        stride(from: 0.0, through: size.width, by: 40).forEach { grid.move(to: CGPoint(x: $0, y: 0)); grid.addLine(to: CGPoint(x: $0, y: size.height)) }
-                        stride(from: 0.0, through: size.height, by: 40).forEach { grid.move(to: CGPoint(x: 0, y: $0)); grid.addLine(to: CGPoint(x: size.width, y: $0)) }
-                        ctx.stroke(grid, with: .color(.white.opacity(0.035)), lineWidth: 1)
-                    }
+                Canvas { ctx, size in
+                    var grid = Path()
+                    stride(from: 0.0, through: size.width, by: 40).forEach { grid.move(to: CGPoint(x: $0, y: 0)); grid.addLine(to: CGPoint(x: $0, y: size.height)) }
+                    stride(from: 0.0, through: size.height, by: 40).forEach { grid.move(to: CGPoint(x: 0, y: $0)); grid.addLine(to: CGPoint(x: size.width, y: $0)) }
+                    ctx.stroke(grid, with: .color(.white.opacity(0.035)), lineWidth: 1)
                 }
                 LinearGradient(colors: [.clear, Palette.bg.opacity(0.55)], startPoint: .top, endPoint: .bottom)
             case .warm:
@@ -83,32 +80,89 @@ struct Mountains: Shape {
     }
 }
 
-/// Glas-Kachel: unscharfer, durchscheinender Hintergrund, Glanzkante oben links, farbiger Schimmer.
+/// Hintergrundbild der Startseite: weiche, übereinanderliegende Glaswellen in Blau und Violett
+struct GlassWallpaper: View {
+    private struct Wave { let y0, y1, bend: CGFloat; let top, bottom: UInt32 }
+    private let waves = [
+        Wave(y0: 0.34, y1: 0.10, bend: 0.16, top: 0x3f7bff, bottom: 0x1b2c86),
+        Wave(y0: 0.62, y1: 0.30, bend: 0.14, top: 0x7a63f2, bottom: 0x27216f),
+        Wave(y0: 0.86, y1: 0.56, bend: 0.12, top: 0xb765c9, bottom: 0x2a1b5c),
+        Wave(y0: 1.02, y1: 0.80, bend: 0.08, top: 0x4a3fb0, bottom: 0x0e1034),
+    ]
+    var body: some View {
+        Canvas { ctx, size in
+            let w = size.width, h = size.height
+            ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .linearGradient(
+                Gradient(colors: [Color(hex: 0x0b1b4d), Color(hex: 0x16205e), Color(hex: 0x0a0e2a)]), startPoint: .zero, endPoint: CGPoint(x: w, y: h)))
+            for v in waves {
+                var edge = Path()
+                edge.move(to: CGPoint(x: -w * 0.1, y: h * v.y0))
+                edge.addCurve(to: CGPoint(x: w * 1.1, y: h * v.y1),
+                              control1: CGPoint(x: w * 0.30, y: h * (v.y0 - v.bend)), control2: CGPoint(x: w * 0.55, y: h * (v.y1 + v.bend)))
+                var area = edge
+                area.addLine(to: CGPoint(x: w * 1.1, y: h)); area.addLine(to: CGPoint(x: -w * 0.1, y: h)); area.closeSubpath()
+                ctx.fill(area, with: .linearGradient(Gradient(colors: [Color(hex: v.top), Color(hex: v.bottom)]),
+                                                     startPoint: CGPoint(x: w, y: h * min(v.y0, v.y1)), endPoint: CGPoint(x: 0, y: h)))
+                // helle Glaskante
+                ctx.stroke(edge, with: .linearGradient(Gradient(colors: [.white.opacity(0.04), .white.opacity(0.34), .white.opacity(0.06)]),
+                                                       startPoint: .zero, endPoint: CGPoint(x: w, y: 0)), lineWidth: 1.5)
+            }
+            ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(0.16)))
+        }
+    }
+}
+
+/// Glas-Fläche für Bedienelemente und Widgets. Ab iOS 26 Apples Liquid Glass, davor Milchglas mit Lichtkante.
 struct GlassBackground<S: Shape>: View {
     @Environment(\.palette) var pal
     let shape: S
     var strength: Double = 1
     var body: some View {
-        switch AppDesign.current {
-        case .hell:
-            shape.fill(Color.white)
-        case .dunkel:
-            ZStack { shape.fill(Color(hex: 0x1c1d21)); shape.stroke(Color.white.opacity(0.06), lineWidth: 1) }
-        case .warm:
-            ZStack {
-                shape.fill(.ultraThinMaterial)
-                shape.fill(Color(hex: 0x3a2c2c).opacity(0.35))
-                shape.stroke(Color.white.opacity(0.14), lineWidth: 1)
-            }
-        default:
-            ZStack {
-                shape.fill(.ultraThinMaterial)
-                shape.fill(LinearGradient(colors: [Color.white.opacity(0.14 * strength), pal.accent.opacity(0.06 * strength), Color.white.opacity(0.02)],
-                                          startPoint: .topLeading, endPoint: .bottomTrailing))
-                shape.stroke(LinearGradient(colors: [Color.white.opacity(0.55), pal.accent.opacity(0.35), Color.white.opacity(0.08), pal.accent.opacity(0.25)],
-                                            startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1)
-            }
+        if AppDesign.current.techy { cyber } else if TextScale.contrast { solid } else { glass }
+    }
+
+    @ViewBuilder private var glass: some View {
+        #if compiler(>=6.2)
+        if #available(iOS 26.0, *) { Color.clear.glassEffect(.regular, in: shape) } else { frosted }
+        #else
+        frosted
+        #endif
+    }
+
+    private var frosted: some View {
+        let light = AppDesign.current.light
+        return ZStack {
+            shape.fill(.ultraThinMaterial)
+            shape.fill(Color.white.opacity(light ? 0.6 : 0.06 * strength))
+            shape.stroke(LinearGradient(colors: light ? [.black.opacity(0.07), .black.opacity(0.07)] : [.white.opacity(0.5), .white.opacity(0.1), .white.opacity(0.05), .white.opacity(0.28)],
+                                        startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 0.8)
         }
+    }
+
+    /// „Mehr Kontrast": deckende Fläche mit klarer Kante
+    private var solid: some View {
+        ZStack {
+            shape.fill(AppDesign.current.light ? Color.white : Color(hex: 0x1c1c1e))
+            shape.stroke(AppDesign.current.light ? Color.black.opacity(0.35) : Color.white.opacity(0.45), lineWidth: 1)
+        }
+    }
+
+    private var cyber: some View {
+        ZStack {
+            shape.fill(.ultraThinMaterial)
+            shape.fill(LinearGradient(colors: [Color.white.opacity(0.14 * strength), pal.accent.opacity(0.06 * strength), Color.white.opacity(0.02)],
+                                      startPoint: .topLeading, endPoint: .bottomTrailing))
+            shape.stroke(LinearGradient(colors: [Color.white.opacity(0.55), pal.accent.opacity(0.35), Color.white.opacity(0.08), pal.accent.opacity(0.25)],
+                                        startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1)
+        }
+    }
+}
+
+/// Karte für Inhalte: ruhige Fläche ohne Glanz. Im Cyber-Design weiter die Glas-Kachel mit Ecken.
+struct CardBackground<S: Shape>: View {
+    let shape: S
+    var body: some View {
+        if AppDesign.current.techy || TextScale.contrast { GlassBackground(shape: shape) } else { shape.fill(Palette.card) }
     }
 }
 
@@ -116,21 +170,15 @@ struct Panel<Content: View>: View {
     @Environment(\.palette) var pal
     @ViewBuilder var content: Content
     var body: some View {
-        let d = AppDesign.current
+        let techy = AppDesign.current.techy
         content
-            .padding(.horizontal, 14).padding(.vertical, 12)
+            .padding(.horizontal, 16).padding(.vertical, 14)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(GlassBackground(shape: ChamferShape()))
+            .background(CardBackground(shape: ChamferShape()))
             .clipShape(ChamferShape())
-            .overlay(alignment: .top) {
-                if d == .cyber || d == .glas {
-                    LinearGradient(colors: [Color.white.opacity(0.18), .clear], startPoint: .top, endPoint: .bottom)
-                        .frame(height: 18).clipShape(ChamferShape()).allowsHitTesting(false)
-                }
-            }
-            .overlay(alignment: .topLeading) { if d.techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
-            .overlay(alignment: .bottomTrailing) { if d.techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
-            .shadow(color: Color.black.opacity(d.light ? 0.08 : 0.35), radius: d.light ? 8 : 14, y: d.light ? 3 : 8)
+            .overlay(alignment: .topLeading) { if techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
+            .overlay(alignment: .bottomTrailing) { if techy { Rectangle().fill(pal.accent).frame(width: 22, height: 2).shadow(color: pal.accent, radius: 5) } }
+            .shadow(color: .black.opacity(techy ? 0.35 : 0), radius: 14, y: 8)
     }
 }
 
@@ -138,18 +186,25 @@ struct SectionTitle: View {
     @Environment(\.palette) var pal
     let text: String
     var body: some View {
-        HStack(spacing: 8) {
-            Rectangle().fill(pal.accent).frame(width: 14, height: 2)
-            Text(text).font(HUDFont.mono(11)).tracking(3).foregroundColor(pal.accent)
-            Rectangle().fill(pal.accent.opacity(0.25)).frame(height: 1)
+        if AppDesign.current.techy {
+            HStack(spacing: 8) {
+                Rectangle().fill(pal.accent).frame(width: 14, height: 2)
+                Text(text).font(HUDFont.mono(11)).tracking(3).textCase(.uppercase).foregroundColor(pal.accent)
+                Rectangle().fill(pal.accent.opacity(0.25)).frame(height: 1)
+            }
+            .padding(.top, 8)
+        } else {
+            // Abschnitt wie in iOS: normale Schreibweise, fett, ohne Linien
+            Text(text).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(Palette.text)
+                .frame(maxWidth: .infinity, alignment: .leading).padding(.top, 12).padding(.leading, 4)
+                .accessibilityAddTraits(.isHeader)
         }
-        .padding(.top, 8)
     }
 }
 
 struct Label2: View {
     let text: String
-    var body: some View { Text(text).font(HUDFont.mono(11)).tracking(2).foregroundColor(Palette.dim) }
+    var body: some View { Text(text).font(HUDFont.mono(11)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim) }
 }
 
 /// Wert-Kachel (SpO₂, Blutdruck, …) mit Balken.
@@ -166,57 +221,96 @@ struct StatTile: View {
                 HStack {
                     Label2(text: title)
                     Spacer()
-                    if live { Text("LIVE").font(HUDFont.mono(8)).foregroundColor(Palette.green) }
+                    if live { Circle().fill(Palette.green).frame(width: 7, height: 7).accessibilityLabel("Live") }
                 }
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(value).font(HUDFont.display(24)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
-                    Text(unit).font(HUDFont.display(12)).foregroundColor(Palette.dim)
+                    Text(unit).font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                 }
                 GeometryReader { g in
                     ZStack(alignment: .leading) {
-                        Rectangle().fill(pal.accent.opacity(0.12))
-                        Rectangle().fill(pal.accent).frame(width: g.size.width * min(1, max(0, fraction))).shadow(color: pal.accent, radius: 4)
+                        Capsule().fill(AppDesign.current.techy ? pal.accent.opacity(0.12) : Palette.fill)
+                        Capsule().fill(pal.accent).frame(width: g.size.width * min(1, max(0, fraction))).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 4)
                     }
                 }
-                .frame(height: 3).padding(.top, 4)
+                .frame(height: AppDesign.current.techy ? 3 : 6).padding(.top, 6)
                 .animation(.easeOut(duration: 0.6), value: fraction)
             }
         }
     }
 }
 
-/// Knopf im HUD-Stil.
+/// Knopf: Kapsel wie im neuen iOS (gefüllt = getöntes Liquid Glass, sonst leise graue Füllung), im Cyber-Design HUD-Stil.
 struct HUDButtonStyle: ButtonStyle {
     @Environment(\.palette) var pal
     var filled = false
     var active = false
-    func makeBody(configuration: Configuration) -> some View {
+    @ViewBuilder func makeBody(configuration: Configuration) -> some View {
+        if AppDesign.current.techy { cyber(configuration) } else { modern(configuration) }
+    }
+
+    /// Bei einer Zeile eine Kapsel, bei zwei Zeilen ein abgerundetes Rechteck
+    private var shape: RoundedRectangle { RoundedRectangle(cornerRadius: 26, style: .continuous) }
+
+    private func modern(_ configuration: Configuration) -> some View {
         configuration.label
-            .font(AppDesign.current.techy ? HUDFont.display(filled ? 15 : 11) : .system(size: TextScale.f * (filled ? 16 : 14), weight: .semibold, design: .rounded))
-            .tracking(AppDesign.current.techy ? (filled ? 2 : 1) : 0)
+            .font(.system(size: TextScale.f * (filled ? 17 : 15), weight: .semibold))
+            .multilineTextAlignment(.center).minimumScaleFactor(0.8)
+            .foregroundColor(filled ? pal.onAccent : active ? pal.accent : Palette.text)
+            .padding(.horizontal, 10).padding(.vertical, 6)
+            .frame(maxWidth: .infinity, minHeight: filled ? 52 : 46)
+            .modifier(ButtonSurface(filled: filled, active: active, shape: shape))
+            .contentShape(shape)
+            .opacity(configuration.isPressed ? 0.7 : 1)
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+    }
+
+    private func cyber(_ configuration: Configuration) -> some View {
+        configuration.label
+            .font(HUDFont.display(filled ? 15 : 11))
+            .tracking(filled ? 2 : 1).textCase(.uppercase)
             .multilineTextAlignment(.center)
-            .foregroundColor(filled ? (AppDesign.current.techy ? Color(hex: 0x001018) : .white) : (active ? pal.accent : pal.accent.opacity(0.9)))
+            .foregroundColor(filled ? pal.onAccent : (active ? pal.accent : pal.accent.opacity(0.9)))
             .frame(maxWidth: .infinity, minHeight: filled ? 52 : 46)
             .padding(.horizontal, 4)
             .background {
                 if filled {
-                    ZStack {
-                        LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom)
-                        LinearGradient(colors: [Color.white.opacity(0.45), .clear], startPoint: .top, endPoint: .center)
-                    }
+                    LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom)
+                    LinearGradient(colors: [Color.white.opacity(0.45), .clear], startPoint: .top, endPoint: .center)
                 } else {
-                    ZStack {
-                        if AppDesign.current == .hell { Color.white } else if AppDesign.current == .dunkel { Color(hex: 0x1c1d21) } else { Rectangle().fill(.ultraThinMaterial) }
-                        (active ? pal.accent.opacity(0.18) : Color.white.opacity(0.04))
-                        LinearGradient(colors: [Color.white.opacity(0.16), .clear], startPoint: .top, endPoint: .center)
-                    }
+                    Rectangle().fill(.ultraThinMaterial)
+                    active ? pal.accent.opacity(0.18) : Color.white.opacity(0.04)
+                    LinearGradient(colors: [Color.white.opacity(0.16), .clear], startPoint: .top, endPoint: .center)
                 }
             }
             .overlay(ChamferShape(cut: 12).stroke(LinearGradient(colors: [Color.white.opacity(filled ? 0.7 : 0.45), active || filled ? pal.accent : pal.accent.opacity(0.35)],
                                                                   startPoint: .top, endPoint: .bottom), lineWidth: 1))
             .clipShape(ChamferShape(cut: 12))
-            .shadow(color: AppDesign.current.techy || AppDesign.current == .glas ? pal.accent.opacity(filled || active ? 0.4 : 0) : .black.opacity(AppDesign.current.light ? 0.06 : 0.2), radius: AppDesign.current.techy ? 10 : 6, y: AppDesign.current.techy ? 0 : 2)
+            .shadow(color: pal.accent.opacity(filled || active ? 0.4 : 0), radius: 10)
             .opacity(configuration.isPressed ? 0.6 : 1)
+    }
+}
+
+/// Fläche eines Knopfes im neuen Stil
+private struct ButtonSurface: ViewModifier {
+    @Environment(\.palette) var pal
+    let filled: Bool
+    let active: Bool
+    let shape: RoundedRectangle
+    @ViewBuilder func body(content: Content) -> some View {
+        if filled {
+            #if compiler(>=6.2)
+            if #available(iOS 26.0, *) { content.glassEffect(.regular.tint(pal.accent).interactive(), in: shape) }
+            else { content.background(shape.fill(pal.accent)) }
+            #else
+            content.background(shape.fill(pal.accent))
+            #endif
+        } else if active {
+            content.background(shape.fill(pal.accent.opacity(0.22))).overlay(shape.strokeBorder(pal.accent, lineWidth: 1.5))
+        } else {
+            content.background(shape.fill(Palette.fill)).overlay(shape.strokeBorder(Palette.text.opacity(TextScale.contrast ? 0.45 : 0), lineWidth: 1))
+        }
     }
 }
 
@@ -233,11 +327,10 @@ struct StatusPill: View {
     var body: some View {
         HStack(spacing: 8) {
             Circle().fill(color).frame(width: 8, height: 8).shadow(color: color, radius: 4)
-            Text(status.text).font(HUDFont.mono(12)).foregroundColor(color)
+            Text(status.text).font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(AppDesign.current.techy ? color : Palette.text)
         }
         .padding(.horizontal, 12).padding(.vertical, 7)
-        .background(Capsule().fill(AppDesign.current.light ? Color.white : Color(hex: 0x020c16, alpha: 0.7)))
-        .overlay(Capsule().stroke(Palette.dim.opacity(0.3)))
+        .background(GlassBackground(shape: Capsule()))
     }
 }
 
@@ -258,7 +351,7 @@ struct HRChart: View {
             var fill = p
             fill.addLine(to: CGPoint(x: size.width, y: size.height)); fill.addLine(to: CGPoint(x: 0, y: size.height)); fill.closeSubpath()
             ctx.fill(fill, with: .linearGradient(Gradient(colors: [pal.accent.opacity(0.35), .clear]), startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height)))
-            ctx.stroke(p, with: .color(pal.accent), lineWidth: 2)
+            ctx.stroke(p, with: .color(pal.accent), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
         }
         .frame(height: 90)
     }
@@ -280,7 +373,8 @@ struct Hypnogram: View {
             for s in segments {
                 let x = CGFloat(s.start.timeIntervalSince(st) / span) * size.width
                 let w = max(1, CGFloat(s.end.timeIntervalSince(s.start) / span) * size.width)
-                ctx.fill(Path(CGRect(x: x, y: lane[s.stage]! * h + 1, width: w, height: h - 2)), with: .color(Self.color(s.stage, pal)))
+                let r = AppDesign.current.techy ? 0 : min(w / 2, 5)
+                ctx.fill(Path(roundedRect: CGRect(x: x, y: lane[s.stage]! * h + 1, width: w, height: h - 2), cornerRadius: r), with: .color(Self.color(s.stage, pal)))
             }
         }
         .frame(height: 90)

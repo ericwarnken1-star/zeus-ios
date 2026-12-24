@@ -156,7 +156,7 @@ struct HomeTab: View {
     var body: some View {
         NavigationStack(path: $router.homePath) {
             ZStack {
-                HUDBackground()
+                HUDBackground(wallpaper: true)
                 VStack(spacing: 0) {
                     topBar.padding(.horizontal, 16)
                     TabView(selection: $page) {
@@ -203,22 +203,22 @@ struct HomeTab: View {
         if editing {
             HStack {
                 Button { adding = true } label: {
-                    Image(systemName: "plus").font(.system(size: TextScale.f * 17, weight: .bold)).frame(width: 36, height: 36)
+                    Image(systemName: "plus").font(.system(size: TextScale.f * 17, weight: .bold)).frame(width: 44, height: 44)
                         .background(GlassBackground(shape: Circle()))
                 }
                 Spacer()
                 Menu {
                     Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.resetToDefault(); page = 0 } }
                 } label: {
-                    Image(systemName: "arrow.counterclockwise").font(.system(size: TextScale.f * 15, weight: .bold)).frame(width: 36, height: 36)
+                    Image(systemName: "arrow.counterclockwise").font(.system(size: TextScale.f * 15, weight: .bold)).frame(width: 44, height: 44)
                         .background(GlassBackground(shape: Circle()))
                 }.accessibilityLabel("Startseite zurücksetzen")
                 Button("Neue Seite") { store.pages.append([]); withAnimation { page = store.pages.count - 1 } }
-                    .font(.system(size: TextScale.f * 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 36)
+                    .font(.system(size: TextScale.f * 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 44)
                     .background(GlassBackground(shape: Capsule()))
                 Button("Fertig") { withAnimation { editing = false } }
-                    .font(.system(size: TextScale.f * 15, weight: .bold)).padding(.horizontal, 16).frame(height: 36)
-                    .background(Capsule().fill(pal.accent)).foregroundColor(.white)
+                    .font(.system(size: TextScale.f * 15, weight: .bold)).padding(.horizontal, 16).frame(height: 44)
+                    .background(Capsule().fill(pal.accent)).foregroundColor(pal.onAccent)
             }
             .foregroundColor(Palette.text)
             .padding(.vertical, 6)
@@ -227,13 +227,17 @@ struct HomeTab: View {
                 Button { router.open(.uhr) } label: {
                     HStack(spacing: 6) {
                         Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 8, height: 8)
-                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(.system(size: TextScale.f * 13, weight: .semibold))
+                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(.system(size: TextScale.f * 15, weight: .semibold))
                     }
-                    .padding(.horizontal, 12).frame(height: 32).background(GlassBackground(shape: Capsule()))
+                    .padding(.horizontal, 16).frame(height: 44).background(GlassBackground(shape: Capsule()))
                 }.buttonStyle(.plain)
                 Spacer()
-                Button { search = true } label: { Image(systemName: "magnifyingglass") }.accessibilityLabel("Suche")
-                Button { router.open(.konto) } label: { Image(systemName: "person.crop.circle") }.accessibilityLabel("Konto")
+                // Zwei Knöpfe in einer Glas-Kapsel, wie in iOS-Werkzeugleisten
+                HStack(spacing: 0) {
+                    Button { search = true } label: { Image(systemName: "magnifyingglass").frame(width: 44, height: 44) }.accessibilityLabel("Suche")
+                    Button { router.open(.konto) } label: { Image(systemName: "person.crop.circle").frame(width: 44, height: 44) }.accessibilityLabel("Konto")
+                }
+                .padding(.horizontal, 4).background(GlassBackground(shape: Capsule()))
             }
             .font(.system(size: TextScale.f * 19, weight: .semibold))
             .foregroundColor(Palette.text)
@@ -447,8 +451,7 @@ struct AppIcon: View {
             VStack(spacing: 5) {
                 IconShape(size: size) {
                     ZStack {
-                        LinearGradient(colors: [dest.color.opacity(1), dest.color.opacity(0.72)], startPoint: .top, endPoint: .bottom)
-                        LinearGradient(colors: [Color.white.opacity(0.3), .clear], startPoint: .top, endPoint: .center)
+                        IconFill(color: dest.color)
                         Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.42, weight: .semibold)).foregroundColor(.white)
                     }
                 }
@@ -470,11 +473,29 @@ struct IconShape<C: View>: View {
     let size: CGFloat
     @ViewBuilder var content: C
     var body: some View {
-        let round = AppDesign.current == .warm || AppDesign.current == .cyber
         content
             .frame(width: size, height: size)
-            .clipShape(round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: size * 0.24, style: .continuous)))
-            .overlay((round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: size * 0.24, style: .continuous))).stroke(Color.white.opacity(0.25), lineWidth: 0.8))
+            .clipShape(IconOutline(size: size))
+            .overlay(IconOutline(size: size).stroke(IconFill.edge, lineWidth: 1))
+    }
+}
+
+/// Umriss eines Symbols: rund bei Warm und Cyber, sonst das weiche iOS-Quadrat
+struct IconOutline: Shape {
+    let size: CGFloat
+    func path(in r: CGRect) -> Path {
+        AppDesign.current == .warm || AppDesign.current == .cyber ? Circle().path(in: r)
+            : RoundedRectangle(cornerRadius: size * 0.27, style: .continuous).path(in: r)
+    }
+}
+
+/// Farbfläche eines Symbols: oben etwas heller, unten etwas dunkler
+struct IconFill: View {
+    let color: Color
+    /// Lichtkante oben links und unten rechts, wie bei Liquid-Glass-Symbolen
+    static let edge = LinearGradient(colors: [.white.opacity(0.6), .white.opacity(0.05), .white.opacity(0.32)], startPoint: .topLeading, endPoint: .bottomTrailing)
+    var body: some View {
+        color.overlay(LinearGradient(colors: [.white.opacity(0.18), .clear, .black.opacity(0.10)], startPoint: .top, endPoint: .bottom))
     }
 }
 
@@ -575,9 +596,9 @@ struct HeartWidget: View {
                 HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(w.bpm.map(String.init) ?? "--")
-                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 50 : 36), weight: .heavy, design: .rounded))
-                        .foregroundColor(Palette.text).shadow(color: pal.accent.opacity(0.6), radius: 10)
-                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold, design: .rounded)).foregroundColor(pal.accent)
+                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 54 : 38), weight: .bold))
+                        .foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.6) : .clear, radius: 10)
+                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(pal.accent)
                 }
                 if large {
                     HStack(spacing: 18) {
@@ -594,7 +615,7 @@ struct HeartWidget: View {
 
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
-            Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+            Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text)
             Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.dim)
         }
     }
@@ -646,11 +667,11 @@ struct CoachBar: View {
             Image(systemName: "sparkles").foregroundColor(pal.accent)
             TextField("Frag den Coach …", text: $ask).foregroundColor(Palette.text).submitLabel(.send).onSubmit(send)
             Button(action: send) {
-                Image(systemName: "arrow.up").font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(.white)
-                    .frame(width: 34, height: 34).background(Circle().fill(pal.accent))
+                Image(systemName: "arrow.up").font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(pal.onAccent)
+                    .frame(width: 38, height: 38).background(Circle().fill(pal.accent))
             }
         }
-        .padding(.leading, 14).padding(.trailing, 6).frame(height: 48)
+        .padding(.leading, 14).padding(.trailing, 6).frame(height: 50)
         .background(GlassBackground(shape: Capsule()))
         .frame(maxHeight: .infinity)
     }
@@ -700,8 +721,8 @@ struct WidgetTile: View {
             }
             .padding(14)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-            .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 24, style: .continuous)))
-            .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+            .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 28, style: .continuous)))
+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
             .shadow(color: .black.opacity(AppDesign.current.light ? 0.08 : 0.25), radius: 10, y: 4)
         }
         .buttonStyle(PressScale())
@@ -759,7 +780,7 @@ struct WidgetTile: View {
 
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
-            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold, design: .rounded)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
+            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
             Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.dim).lineLimit(1)
         }
     }
@@ -845,7 +866,7 @@ struct AddToHomeView: View {
                 Text("+ \(size.label)").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             }
             .padding(14).frame(maxWidth: .infinity, minHeight: 96, alignment: .topLeading)
-            .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 22, style: .continuous)))
+            .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
         }.buttonStyle(PressScale())
     }
 }

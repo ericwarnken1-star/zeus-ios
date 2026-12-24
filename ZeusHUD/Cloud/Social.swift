@@ -182,7 +182,7 @@ struct SocialView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             Text("Für Feed, Challenges und Live bitte anmelden.").font(HUDFont.body(16))
-                            NavigationLink("ZUM KONTO") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
+                            NavigationLink("Zum Konto") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
                         }
                     }.padding(16)
                     Spacer()
@@ -248,13 +248,13 @@ struct FeedView: View {
                 }
                 Text(p.title ?? sp.name).font(HUDFont.body(15)).foregroundColor(pal.accent)
                 HStack(spacing: 14) {
-                    if let s = p.duration_s { stat(durationText(s), "ZEIT") }
-                    if let m = p.distance_m, m > 0 { stat(String(format: "%.2f km", m / 1000), "DISTANZ") }
-                    if let k = p.kcal { stat("\(Int(k))", "KCAL") }
-                    if let h = p.avg_hr { stat("\(Int(h))", "Ø PULS") }
+                    if let s = p.duration_s { stat(durationText(s), "Zeit") }
+                    if let m = p.distance_m, m > 0 { stat(String(format: "%.2f km", m / 1000), "Distanz") }
+                    if let k = p.kcal { stat("\(Int(k))", "kcal") }
+                    if let h = p.avg_hr { stat("\(Int(h))", "Ø Puls") }
                 }
                 HStack(spacing: 10) {
-                    Button(p.my_kudos ? "👏 \(p.kudos)" : "👏 KUDOS \(p.kudos > 0 ? "\(p.kudos)" : "")") {
+                    Button(p.my_kudos ? "👏 \(p.kudos)" : "👏 Kudos \(p.kudos > 0 ? "\(p.kudos)" : "")") {
                         Task { await cloud.toggleKudos(p); await load() }
                     }.buttonStyle(HUDButtonStyle(active: p.my_kudos))
                     Button("💬 \(p.comments)") { open = p }.buttonStyle(HUDButtonStyle())
@@ -288,9 +288,9 @@ struct CommentsView: View {
             HUDBackground()
             VStack(alignment: .leading, spacing: 10) {
                 HStack {
-                    Text("KOMMENTARE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                    Text("Kommentare").font(HUDFont.title).foregroundColor(Palette.text)
                     Spacer()
-                    Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                 }
                 ScrollView {
                     VStack(alignment: .leading, spacing: 8) {
@@ -311,7 +311,7 @@ struct CommentsView: View {
                 }
                 HStack {
                     TextField("Kommentar schreiben …", text: $text).textFieldStyle(.roundedBorder)
-                    Button("SENDEN") {
+                    Button("Senden") {
                         let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
                         guard !t.isEmpty else { return }
                         text = ""
@@ -335,7 +335,7 @@ struct ChallengesView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                Button("＋ NEUE CHALLENGE") { creating = true }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("＋ Neue Challenge") { creating = true }.buttonStyle(HUDButtonStyle(filled: true))
                 if list.isEmpty {
                     Text("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
                         .font(HUDFont.body(15)).foregroundColor(Palette.dim)
@@ -359,7 +359,7 @@ struct ChallengesView: View {
                 HStack {
                     Text("🏆 \(c.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                     Spacer()
-                    Text(c.running ? "LÄUFT" : (Date() < c.start ? "STARTET BALD" : "BEENDET")).font(HUDFont.mono(10))
+                    Text(c.running ? "Läuft" : (Date() < c.start ? "Startet bald" : "Beendet")).font(HUDFont.mono(10))
                         .foregroundColor(c.running ? Palette.green : Palette.dim)
                 }
                 Text("\(c.metricLabel) · bis \(c.end.formatted(.dateTime.weekday(.abbreviated).day().month()))").font(HUDFont.mono(11)).foregroundColor(pal.accent)
@@ -377,7 +377,7 @@ struct ChallengesView: View {
                         Capsule().fill(pal.accent.opacity(0.7)).frame(width: max(4, g.size.width * CGFloat((r.total ?? 0) / max(top, 1))), height: 4)
                     }.frame(height: 4)
                 }
-                Button(c.creator == cloud.session?.userID ? "CHALLENGE LÖSCHEN" : "AUSTRETEN") {
+                Button(c.creator == cloud.session?.userID ? "Challenge löschen" : "Austreten") {
                     Task { await cloud.leaveChallenge(c); await load() }
                 }.buttonStyle(HUDButtonStyle())
             }
@@ -402,15 +402,15 @@ struct NewChallengeView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("NEUE CHALLENGE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Neue Challenge").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("ABBRECHEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                        Button("Abbrechen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
                     TextField("Name", text: $title).textFieldStyle(.roundedBorder)
-                    Label2(text: "WAS ZÄHLT")
+                    Label2(text: "Was zählt")
                     Picker("", selection: $metric) { ForEach(Social.metrics, id: \.0) { Text($0.1).tag($0.0) } }.pickerStyle(.menu).tint(pal.accent)
                     Stepper(value: $days, in: 1...60) { Text("Dauer: \(days) Tage").font(HUDFont.body(16)) }
-                    Label2(text: "FREUNDE EINLADEN")
+                    Label2(text: "Freunde einladen")
                     let ok = cloud.friends.filter { !$0.pending }
                     if ok.isEmpty { Text("Füge zuerst unter Konto Freunde hinzu.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     ForEach(ok) { f in
@@ -424,7 +424,7 @@ struct NewChallengeView: View {
                             }.padding(.vertical, 4)
                         }
                     }
-                    Button(busy ? "…" : "CHALLENGE STARTEN") {
+                    Button(busy ? "…" : "Challenge starten") {
                         busy = true
                         Task {
                             if await cloud.createChallenge(title: title, metric: metric, days: days, friends: Array(picked)) { dismiss() }

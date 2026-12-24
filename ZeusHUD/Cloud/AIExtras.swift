@@ -92,9 +92,9 @@ struct MealPhotoView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("FOTO-SCHÄTZUNG").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                        Text("Foto-Schätzung").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("SCHLIESSEN") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                        Button("Schließen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
                     if let img = image {
                         Image(uiImage: img).resizable().scaledToFill().frame(height: 200).clipShape(RoundedRectangle(cornerRadius: 18))
@@ -119,10 +119,10 @@ struct MealPhotoView: View {
                             }
                         }
                         let total = items.filter { keep.contains($0.id) }.reduce(0.0) { $0 + $1.kcal100 * $1.grams / 100 }
-                        Button("\(keep.count) EINTRAGEN · \(Int(total)) KCAL") { save() }
+                        Button("\(keep.count) eintragen · \(Int(total)) kcal") { save() }
                             .buttonStyle(HUDButtonStyle(filled: true)).disabled(keep.isEmpty)
                     }
-                    Button("NEUES FOTO") { camera = true }.buttonStyle(HUDButtonStyle())
+                    Button("Neues Foto") { camera = true }.buttonStyle(HUDButtonStyle())
                 }.padding(16)
             }
         }
@@ -164,7 +164,7 @@ struct AIPlanButton: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Button(busy ? "COACH PLANT DEINE WOCHE …" : "✨ KI-WOCHENPLAN NACH TAGESFORM") {
+            Button(busy ? "Coach plant deine Woche …" : "✨ KI-Wochenplan nach Tagesform") {
                 busy = true; error = ""
                 Task {
                     do { try await Plans.shared.makeAIPlan(w); done() }

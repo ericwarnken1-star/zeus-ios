@@ -23,7 +23,7 @@ struct FoodEntry: Codable, Identifiable, Hashable {
     enum Meal: String, Codable, CaseIterable, Identifiable {
         case breakfast, lunch, dinner, snack
         var id: String { rawValue }
-        var label: String { [.breakfast: "FRÜHSTÜCK", .lunch: "MITTAG", .dinner: "ABEND", .snack: "SNACK"][self]! }
+        var label: String { [.breakfast: "Frühstück", .lunch: "Mittag", .dinner: "Abend", .snack: "Snack"][self]! }
         static func now() -> Meal {
             let h = Calendar.current.component(.hour, from: Date())
             return h < 11 ? .breakfast : h < 15 ? .lunch : h < 21 ? .dinner : .snack

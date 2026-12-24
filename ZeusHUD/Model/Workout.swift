@@ -8,8 +8,8 @@ final class WorkoutSession: ObservableObject {
         case run, walk, cycle, strength, hiit, other
         var id: String { rawValue }
         var label: String {
-            switch self { case .run: return "JOGGEN"; case .walk: return "GEHEN"; case .cycle: return "RAD"
-            case .strength: return "GYM"; case .hiit: return "HIIT"; case .other: return "SONSTIGES" }
+            switch self { case .run: return "Joggen"; case .walk: return "Gehen"; case .cycle: return "Rad"
+            case .strength: return "Gym"; case .hiit: return "HIIT"; case .other: return "Sonstiges" }
         }
         var hk: HKWorkoutActivityType {
             switch self { case .run: return .running; case .walk: return .walking; case .cycle: return .cycling
@@ -51,7 +51,7 @@ final class WorkoutSession: ObservableObject {
         let p = Double(bpm) / Double(maxHR)
         switch p { case ..<0.6: return 1; case ..<0.7: return 2; case ..<0.8: return 3; case ..<0.9: return 4; default: return 5 }
     }
-    static let zoneNames = [1: "LOCKER", 2: "FETTVERBRENNUNG", 3: "AUSDAUER", 4: "SCHWELLE", 5: "MAXIMUM"]
+    static let zoneNames = [1: "Locker", 2: "Fettverbrennung", 3: "Ausdauer", 4: "Schwelle", 5: "Maximum"]
 
     var avgHR: Int? { samples.isEmpty ? nil : Int(samples.map(\.v).reduce(0, +) / Double(samples.count)) }
     var maxSeen: Int? { samples.map(\.v).max().map(Int.init) }

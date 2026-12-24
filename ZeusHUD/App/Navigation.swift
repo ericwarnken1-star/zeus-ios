@@ -99,21 +99,21 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var color: Color {
         switch self {
-        case .tagesform, .fAuswertung: return Color(hex: 0xd99a4e)
-        case .statistik, .bericht: return Color(hex: 0x4f8fd9)
-        case .level: return Color(hex: 0xe8b830)
-        case .uhr, .waagen: return Color(hex: 0x5a6f8f)
-        case .gps, .routen: return Color(hex: 0x3fa37a)
-        case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xe06a3a)
-        case .atmen, .stimmung, .zyklus, .medis, .fWohl: return Color(hex: 0x8a6fd1)
-        case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x6aa84f)
-        case .wasser: return Color(hex: 0x3aa0e0)
-        case .coach: return Color(hex: 0x4a7fe0)
-        case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x3c9fae)
-        case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x6b6f7a)
-        case .backup: return Color(hex: 0x3a8ee6)
-        case .pro: return Color(hex: 0xe8a530)
-        case .datenschutz: return Color(hex: 0x5a6f8f)
+        case .tagesform, .fAuswertung: return Color(hex: 0xff9f0a)
+        case .statistik, .bericht: return Color(hex: 0x2e8bff)
+        case .level: return Color(hex: 0xffc02e)
+        case .uhr, .waagen: return Color(hex: 0x5b6b86)
+        case .gps, .routen: return Color(hex: 0x22b573)
+        case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
+        case .atmen, .stimmung, .zyklus, .medis, .fWohl: return Color(hex: 0x8e6bff)
+        case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x34b84a)
+        case .wasser: return Color(hex: 0x22a7f2)
+        case .coach: return Color(hex: 0x5e7bff)
+        case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
+        case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x7c7f8a)
+        case .backup: return Color(hex: 0x2e8bff)
+        case .pro: return Color(hex: 0xffb020)
+        case .datenschutz: return Color(hex: 0x5b6b86)
         }
     }
 
@@ -200,10 +200,10 @@ final class Router: ObservableObject {
 
     static func recentInfo(_ key: String) -> (title: String, symbol: String, color: Color) {
         switch key {
-        case "t1": return ("Training", "figure.run", Color(hex: 0xe06a3a))
-        case "t2": return ("Essen", "fork.knife", Color(hex: 0x6aa84f))
-        case "t3": return ("Coach", "sparkles", Color(hex: 0x4a7fe0))
-        case "t4": return ("Mehr", "square.grid.2x2.fill", Color(hex: 0x6b6f7a))
+        case "t1": return ("Training", "figure.run", Color(hex: 0xff5e3a))
+        case "t2": return ("Essen", "fork.knife", Color(hex: 0x34b84a))
+        case "t3": return ("Coach", "sparkles", Color(hex: 0x5e7bff))
+        case "t4": return ("Mehr", "square.grid.2x2.fill", Color(hex: 0x7c7f8a))
         default:
             let d = Dest(rawValue: key) ?? .alle
             return (d.title, d.symbol, d.color)
@@ -290,8 +290,7 @@ struct RoundTile: View {
         Button { Router.shared.open(dest) } label: {
             VStack(spacing: 6) {
                 ZStack {
-                    Circle().fill(LinearGradient(colors: [dest.color.opacity(0.95), dest.color.opacity(0.7)], startPoint: .top, endPoint: .bottom))
-                    Circle().fill(LinearGradient(colors: [Color.white.opacity(0.28), .clear], startPoint: .top, endPoint: .center))
+                    IconFill(color: dest.color).clipShape(IconOutline(size: size))
                     if dest.isFolder {
                         let kids = Array(dest.children.prefix(4))
                         LazyVGrid(columns: [GridItem(.fixed(size * 0.24)), GridItem(.fixed(size * 0.24))], spacing: size * 0.06) {
@@ -305,10 +304,10 @@ struct RoundTile: View {
                     }
                 }
                 .frame(width: size, height: size)
-                .overlay(Circle().stroke(Color.white.opacity(0.25), lineWidth: 1))
+                .overlay(IconOutline(size: size).stroke(IconFill.edge, lineWidth: 1))
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
-                .shadow(color: dest.color.opacity(0.45), radius: 8, y: 3)
-                Text(dest.title).font(.system(size: TextScale.f * 12, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
+                Text(dest.title).font(.system(size: TextScale.f * 12, weight: .semibold)).foregroundColor(Palette.text)
                     .lineLimit(1).minimumScaleFactor(0.75)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.7), radius: 3, y: 1)
             }
@@ -349,7 +348,7 @@ struct AllFunctionsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                        Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold, design: .rounded)).foregroundColor(Palette.text)
+                        Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold)).foregroundColor(Palette.text)
                         TileGrid(items: f.children.filter { $0 != .alle })
                     }
                 }.padding(16).padding(.bottom, 60)
@@ -384,9 +383,9 @@ struct SearchView: View {
                             ForEach(results) { d in
                                 Button { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } } label: {
                                     HStack(spacing: 12) {
-                                        Circle().fill(d.color).frame(width: 36, height: 36)
+                                        IconFill(color: d.color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
                                             .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
-                                        Text(d.title).font(.system(size: TextScale.f * 16, weight: .medium, design: .rounded)).foregroundColor(Palette.text)
+                                        Text(d.title).font(.system(size: TextScale.f * 16, weight: .medium)).foregroundColor(Palette.text)
                                         Spacer()
                                         Image(systemName: "chevron.right").foregroundColor(Palette.dim)
                                     }.padding(.vertical, 6)
@@ -417,28 +416,28 @@ struct DesignView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("DESIGN").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                    Text("Design").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
                     ForEach(AppDesign.allCases) { d in
                         Button { design = d.rawValue } label: {
                             HStack(spacing: 12) {
                                 preview(d).frame(width: 54, height: 54).clipShape(RoundedRectangle(cornerRadius: 12))
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(d.label).font(.system(size: TextScale.f * 17, weight: .semibold, design: .rounded)).foregroundColor(Palette.text)
+                                    Text(d.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
                                     Text(d.info).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim)
                                 }
                                 Spacer()
                                 if design == d.rawValue { Image(systemName: "checkmark.circle.fill").font(.title2).foregroundColor(Palette.green) }
                             }
-                            .padding(10).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 16)))
+                            .padding(12).background(CardBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
                         }.buttonStyle(.plain)
                     }
-                    Text("LESBARKEIT").font(HUDFont.mono(12)).foregroundColor(Palette.dim).padding(.top, 8)
+                    Text("Lesbarkeit").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).padding(.top, 8)
                     VStack(spacing: 10) {
                         Toggle("Größere Schrift", isOn: $big).foregroundColor(Palette.text)
                         Toggle("Mehr Kontrast", isOn: $contrast).foregroundColor(Palette.text)
                     }
-                    .tint(Palette.green).padding(14).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 16)))
-                    Text("HERZ").font(HUDFont.mono(12)).foregroundColor(Palette.dim).padding(.top, 8)
+                    .tint(Palette.green).padding(16).background(CardBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
+                    Text("Herz").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).padding(.top, 8)
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
                         ForEach(HeartStyle.allCases) { s in
                             let free = xp.unlocked(s) || s == style
@@ -460,84 +459,62 @@ struct DesignView: View {
     @ViewBuilder private func preview(_ d: AppDesign) -> some View {
         switch d {
         case .cyber: ZStack { Color(hex: 0x02070f); Circle().fill(Color(hex: 0x29d9ff)).frame(width: 18).blur(radius: 6) }
-        case .glas: LinearGradient(colors: [Color(hex: 0x29d9ff), Color(hex: 0xff2e7a)], startPoint: .topLeading, endPoint: .bottomTrailing)
+        case .glas: LinearGradient(colors: [Color(hex: 0x3f7bff), Color(hex: 0x7a63f2), Color(hex: 0xb765c9)], startPoint: .topLeading, endPoint: .bottomTrailing)
         case .warm: LinearGradient(colors: [Color(hex: 0x3a4152), Color(hex: 0x9a6a52), Color(hex: 0x2a1f1c)], startPoint: .top, endPoint: .bottom)
-        case .dunkel: Color(hex: 0x1c1d21)
+        case .dunkel: Color.black.overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.white.opacity(0.18)))
         case .hell: Color(hex: 0xf2f2f7).overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.gray.opacity(0.3)))
         }
     }
 }
 
-/// Untere Leiste mit großem Home-Knopf in der Mitte
+/// Untere Leiste wie im neuen iOS: schwebende Glas-Kapsel, der gewählte Reiter liegt auf einer helleren Fläche.
+/// In der Mitte das Herz (Home, Doppeltipp = Umschalter).
 struct BottomBar: View {
     @ObservedObject var router = Router.shared
     @Environment(\.palette) var pal
+    @Namespace private var ns
     var body: some View {
-        HStack(alignment: .bottom, spacing: 0) {
+        HStack(spacing: 0) {
             item(1, "figure.run", "Training")
             item(2, "fork.knife", "Essen")
-            ZStack {
-                    Circle().fill(LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom))
-                    Circle().fill(LinearGradient(colors: [Color.white.opacity(0.35), .clear], startPoint: .top, endPoint: .center))
-                    Image(systemName: "heart.fill").font(.system(size: TextScale.f * 26, weight: .bold)).foregroundColor(.white)
-                }
-                .frame(width: 66, height: 66)
-                .overlay(Circle().stroke(Color.white.opacity(router.tab == 0 ? 0.9 : 0.3), lineWidth: 2))
-                .shadow(color: pal.accent.opacity(0.6), radius: 12)
-                .offset(y: -14)
-            .frame(maxWidth: .infinity)
-            .contentShape(Rectangle())
-            .onTapGesture(count: 2) { withAnimation(.spring(response: 0.35)) { router.switcher = true } }
-            .onTapGesture { router.home() }
-            .accessibilityLabel("Home")
+            Image(systemName: "heart.fill").font(.system(size: 25, weight: .semibold)).foregroundColor(pal.onAccent)
+                .frame(width: 54, height: 54)
+                .background(Circle().fill(pal.accent.opacity(router.tab == 0 ? 1 : 0.85)))
+                .overlay(Circle().stroke(IconFill.edge, lineWidth: 1))
+                .frame(maxWidth: .infinity)
+                .contentShape(Rectangle())
+                .onTapGesture(count: 2) { withAnimation(.spring(response: 0.35)) { router.switcher = true } }
+                .onTapGesture { withAnimation(.spring(response: 0.35)) { router.home() } }
+                .accessibilityLabel("Home").accessibilityAddTraits(.isButton)
             item(3, "sparkles", "Coach")
             item(4, "square.grid.2x2.fill", "Mehr")
         }
-        .padding(.horizontal, 6).padding(.top, 6)
-        .modifier(BarBackground())
+        .padding(4)
+        .background(GlassBackground(shape: Capsule()).shadow(color: .black.opacity(AppDesign.current.light ? 0.12 : 0.3), radius: 16, y: 6))
+        .frame(maxWidth: 480)
+        .padding(.horizontal, 16).padding(.top, 8).padding(.bottom, 4)
     }
-}
-
-/// Glas: schwebende Leiste wie bei iOS, sonst durchgehende Leiste
-struct BarBackground: ViewModifier {
-    func body(content: Content) -> some View {
-        if AppDesign.current == .glas {
-            content
-                .padding(.bottom, 4)
-                .background(GlassBackground(shape: Capsule()).shadow(color: .black.opacity(0.25), radius: 14, y: 6).padding(.top, 14))
-                .padding(.horizontal, 12)
-                .padding(.top, 18)
-        } else {
-            content.background(
-            ZStack {
-                if AppDesign.current.light { Color.white } else {
-                    Rectangle().fill(.regularMaterial)
-                    Palette.bg.opacity(0.55)
-                }
-            }
-            .overlay(alignment: .top) { Rectangle().fill(Color.white.opacity(0.12)).frame(height: 1) }
-            .shadow(color: .black.opacity(0.25), radius: 10, y: -2)
-            .ignoresSafeArea(edges: .bottom)
-        )
-            .padding(.top, 18)   // Platz für den erhöhten Home-Knopf, damit nichts darunter verschwindet
-        }
-    }
-}
-
-extension BottomBar {
 
     private func item(_ i: Int, _ sym: String, _ label: String) -> some View {
-        Button {
-            if router.tab == i && i == 4 { router.morePath = [] }
-            router.select(tab: i)
+        let on = router.tab == i
+        return Button {
+            if on && i == 4 { router.morePath = [] }
+            withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { router.select(tab: i) }
         } label: {
-            VStack(spacing: 3) {
-                Image(systemName: sym).font(.system(size: TextScale.f * 20, weight: .semibold))
-                Text(label).font(.system(size: TextScale.f * 11, weight: .medium, design: .rounded))
+            VStack(spacing: 2) {
+                Image(systemName: sym).font(.system(size: 20, weight: .semibold)).frame(height: 24)
+                Text(label).font(.system(size: 11, weight: on ? .semibold : .medium))
             }
-            .foregroundColor(router.tab == i ? pal.accent : Palette.dim)
-            .frame(maxWidth: .infinity).padding(.vertical, 6)
+            .foregroundColor(on ? pal.accent : AppDesign.current.techy ? Palette.dim : Palette.text)
+            .frame(maxWidth: .infinity).frame(height: 54)
+            .background {
+                if on && !AppDesign.current.techy {
+                    Capsule().fill(Palette.text.opacity(AppDesign.current.light ? 0.07 : 0.13)).matchedGeometryEffect(id: "auswahl", in: ns)
+                }
+            }
+            .contentShape(Capsule())
         }
         .buttonStyle(.plain)
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }

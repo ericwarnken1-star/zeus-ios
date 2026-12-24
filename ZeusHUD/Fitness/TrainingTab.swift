@@ -19,34 +19,34 @@ struct TrainingTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    TabHeader(title: "TRAINING", subtitle: "PULSZONEN · MINI-WORKOUTS · GERÄTE")
+                    TabHeader(title: "Training", subtitle: "Pulszonen · Mini-Workouts · Geräte")
                     PlanCard(readiness: readiness)
                     HStack(spacing: 10) {
-                        Button("GPS-LAUF / RAD") { showRun = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("FREIES TRAINING") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("GPS-Lauf / Rad") { showRun = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Freies Training") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
                     HStack(spacing: 10) {
-                        Button("KRAFT-LOGBUCH") { showStrength = true }.buttonStyle(HUDButtonStyle())
-                        Button("ATMEN") { showBreath = true }.buttonStyle(HUDButtonStyle())
+                        Button("Kraft-Logbuch") { showStrength = true }.buttonStyle(HUDButtonStyle())
+                        Button("Atmen") { showBreath = true }.buttonStyle(HUDButtonStyle())
                     }
-                    Button("ROUTEN-VERZEICHNIS · REKORDE") { showRoutes = true }.buttonStyle(HUDButtonStyle(active: true))
-                    SectionTitle(text: "MINI-WORKOUTS FÜR DEN ALLTAG")
+                    Button("Routen-Verzeichnis · Rekorde") { showRoutes = true }.buttonStyle(HUDButtonStyle(active: true))
+                    SectionTitle(text: "Mini-Workouts für den Alltag")
                     ForEach(Catalog.minis) { m in
                         Button { mini = m } label: {
                             Panel {
                                 HStack {
                                     VStack(alignment: .leading, spacing: 3) {
-                                        Text(m.name.uppercased()).font(HUDFont.display(14)).foregroundColor(Palette.text)
+                                        Text(m.name).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                         Text("\(m.goal) · \(m.place)").font(HUDFont.body(14)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
                                     }
                                     Spacer()
-                                    Text("\(m.minutes) MIN").font(HUDFont.mono(12)).foregroundColor(pal.accent)
+                                    Text("\(m.minutes) min").font(HUDFont.mono(12)).foregroundColor(pal.accent)
                                 }
                             }
                         }.buttonStyle(.plain)
                     }
-                    SectionTitle(text: "GERÄTE & ÜBUNGEN")
-                    Button("GERÄT FOTOGRAFIEREN ODER WÄHLEN") { showGym = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    SectionTitle(text: "Geräte & Übungen")
+                    Button("Gerät fotografieren oder wählen") { showGym = true }.buttonStyle(HUDButtonStyle(filled: true))
                     Text("Mach ein Foto von einem Gerät im Studio. Die App zeigt dir passende Übungen, welche Muskeln sie trainieren und wofür sie gut sind.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
@@ -74,8 +74,9 @@ struct TabHeader: View {
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text).shadow(color: pal.accent, radius: 6)
-                if !subtitle.isEmpty { Text(subtitle).font(HUDFont.mono(10, bold: false)).tracking(2).foregroundColor(Palette.dim) }
+                Text(title).font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
+                    .shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 6)
+                if !subtitle.isEmpty && AppDesign.current.techy { Text(subtitle).font(HUDFont.mono(10, bold: false)).tracking(2).textCase(.uppercase).foregroundColor(Palette.dim) }
             }
             Spacer()
         }.padding(.top, 8)
@@ -104,23 +105,23 @@ struct MiniPlayer: View {
             HUDBackground()
             VStack(spacing: 16) {
                 HStack {
-                    Text(workout.name.uppercased()).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
+                    Text(workout.name).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
                     Spacer()
-                    Button(finished ? "FERTIG" : "ABBRECHEN") { stop(save: false); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                    Button(finished ? "Fertig" : "Abbrechen") { stop(save: false); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                 }
                 ProgressView(value: Double(index) + (step.seconds > 0 ? 1 - Double(left) / Double(step.seconds) : 0), total: Double(workout.steps.count)).tint(pal.accent)
                 if finished {
                     Spacer()
-                    Text("GESCHAFFT!").font(HUDFont.display(36, black: true)).foregroundColor(Palette.green).shadow(color: Palette.green, radius: 12)
+                    Text("Geschafft!").font(HUDFont.display(36, black: true)).foregroundColor(Palette.green).shadow(color: Palette.green, radius: 12)
                     Text(w.workout.result.isEmpty ? "\(Int(kcal)) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
                     Spacer()
                 } else {
-                    Text(ex.name.uppercased()).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
-                    Text("\(left)").font(HUDFont.display(96, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: pal.accent, radius: 14)
+                    Text(ex.name).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
+                    Text("\(left)").font(HUDFont.display(96, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 14)
                     if let b = w.bpm { Text("\(b) BPM").font(HUDFont.mono(14)).foregroundColor(pal.hot) }
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
-                            Label2(text: ex.muscles.uppercased())
+                            Label2(text: ex.muscles)
                             ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in
                                 Text("\(i + 1). \(s)").font(HUDFont.body(16))
                             }
@@ -128,13 +129,13 @@ struct MiniPlayer: View {
                         }
                     }
                     if index + 1 < workout.steps.count {
-                        Text("DANACH: \(Catalog.exercise(workout.steps[index + 1].exercise).name.uppercased())").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
+                        Text("Danach: \(Catalog.exercise(workout.steps[index + 1].exercise).name)").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                     }
                     Spacer()
                     HStack(spacing: 10) {
-                        Button(running ? "PAUSE" : (index == 0 && left == step.seconds ? "START" : "WEITER")) { running ? pause() : start() }
+                        Button(running ? "Pause" : (index == 0 && left == step.seconds ? "Start" : "Weiter")) { running ? pause() : start() }
                             .buttonStyle(HUDButtonStyle(filled: true))
-                        Button("ÜBERSPRINGEN") { next() }.buttonStyle(HUDButtonStyle())
+                        Button("Überspringen") { next() }.buttonStyle(HUDButtonStyle())
                     }
                 }
             }
@@ -211,27 +212,27 @@ struct GymView: View {
                 ScrollView {
                     VStack(spacing: 14) {
                         HStack {
-                            Text("GERÄTE").font(HUDFont.display(18, black: true)).foregroundColor(Palette.text)
+                            Text("Geräte").font(HUDFont.title).foregroundColor(Palette.text)
                             Spacer()
-                            Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                         }
-                        Button("📷 FOTO MACHEN") { camera = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("📷 Foto machen") { camera = true }.buttonStyle(HUDButtonStyle(filled: true))
                         if let photo {
                             Image(uiImage: photo).resizable().scaledToFit().frame(maxHeight: 200).clipShape(ChamferShape())
                             if busy { ProgressView().tint(pal.accent) }
                             if !matches.isEmpty {
-                                Label2(text: "ERKANNT (\(source.uppercased())) – TIPPEN ZUM ÖFFNEN")
+                                Label2(text: "Erkannt (\(source)) – tippen zum Öffnen")
                                 if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(Palette.text) }
                                 ForEach(matches) { m in
-                                    Button(m.equipment.name.uppercased()) { selected = m.equipment }.buttonStyle(HUDButtonStyle(active: true))
+                                    Button(m.equipment.name) { selected = m.equipment }.buttonStyle(HUDButtonStyle(active: true))
                                 }
                             } else if !busy {
                                 Text("Nicht sicher erkannt. Wähl das Gerät unten aus der Liste.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
                             }
                         }
-                        SectionTitle(text: "ALLE GERÄTE")
+                        SectionTitle(text: "Alle Geräte")
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
-                            ForEach(Catalog.equipment) { e in Button(e.name.uppercased()) { selected = e }.buttonStyle(HUDButtonStyle()) }
+                            ForEach(Catalog.equipment) { e in Button(e.name) { selected = e }.buttonStyle(HUDButtonStyle()) }
                         }
                         Text("Bist du angemeldet und hast der KI zugestimmt, erkennt der Coach das Gerät und erklärt es dir. Sonst erkennt das iPhone es selbst, ohne dass das Foto das Gerät verlässt.")
                             .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -264,21 +265,21 @@ struct EquipmentDetail: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text(equipment.name.uppercased()).font(HUDFont.display(22, black: true)).foregroundColor(Palette.text)
+                        Text(equipment.name).font(HUDFont.display(22, black: true)).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Text(equipment.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim)
                     ForEach(equipment.exercises) { ex in
                         Panel {
                             VStack(alignment: .leading, spacing: 6) {
-                                Text(ex.name.uppercased()).font(HUDFont.display(15)).foregroundColor(pal.accent)
-                                Text("MUSKELN: \(ex.muscles)").font(HUDFont.mono(11)).foregroundColor(Palette.text)
-                                Text("WOFÜR: \(ex.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
+                                Text(ex.name).font(HUDFont.display(15)).foregroundColor(pal.accent)
+                                Text("Muskeln: \(ex.muscles)").font(HUDFont.mono(11)).foregroundColor(Palette.text)
+                                Text("Wofür: \(ex.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
                                 ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
                                 if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                                 Text("Empfehlung: 3 Sätze à 8–12 Wiederholungen, 60–90 s Pause.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button("SÄTZE EINTRAGEN") { logEx = ex }.buttonStyle(HUDButtonStyle(active: true))
+                                Button("Sätze eintragen") { logEx = ex }.buttonStyle(HUDButtonStyle(active: true))
                             }
                         }
                     }

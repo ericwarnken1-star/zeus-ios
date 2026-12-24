@@ -74,24 +74,24 @@ enum InsightEngine {
         let nights = lastDays(d.sleepHours, 7)
         if let avg = mean(nights), nights.count >= 2 {
             if avg < 6 {
-                out.append(Insight(level: .warn, area: "SCHLAF", title: "Zu wenig Schlaf: Ø \(hm(avg))",
+                out.append(Insight(level: .warn, area: "Schlaf", title: "Zu wenig Schlaf: Ø \(hm(avg))",
                     text: "Erwachsene brauchen meist 7–9 Stunden. Versuch, 30 Minuten früher ins Bett zu gehen, und lass das Handy ab einer Stunde vorher weg."))
             } else if avg < 7 {
-                out.append(Insight(level: .info, area: "SCHLAF", title: "Schlaf knapp: Ø \(hm(avg))",
+                out.append(Insight(level: .info, area: "Schlaf", title: "Schlaf knapp: Ø \(hm(avg))",
                     text: "Etwas unter den empfohlenen 7 Stunden. Feste Schlafenszeiten helfen am meisten, auch am Wochenende."))
             } else {
-                out.append(Insight(level: .good, area: "SCHLAF", title: "Gute Schlafdauer: Ø \(hm(avg))", text: "Weiter so."))
+                out.append(Insight(level: .good, area: "Schlaf", title: "Gute Schlafdauer: Ø \(hm(avg))", text: "Weiter so."))
             }
             let deep = lastDays(d.deepHours, 7), total = nights.reduce(0, +)
             if total > 0, !deep.isEmpty {
                 let share = deep.reduce(0, +) / total
                 if share < 0.12 {
-                    out.append(Insight(level: .info, area: "SCHLAF", title: "Wenig Tiefschlaf (\(Int(share * 100)) %)",
+                    out.append(Insight(level: .info, area: "Schlaf", title: "Wenig Tiefschlaf (\(Int(share * 100)) %)",
                         text: "Üblich sind etwa 13–23 %. Alkohol, spätes Essen, Koffein nach 14 Uhr und ein warmes Schlafzimmer verkürzen den Tiefschlaf. Bewegung am Tag verlängert ihn."))
                 }
             }
             if let aw = mean(lastDays(d.awakeHours, 7)), aw > 0.75 {
-                out.append(Insight(level: .info, area: "SCHLAF", title: "Oft wach in der Nacht (Ø \(hm(aw)))",
+                out.append(Insight(level: .info, area: "Schlaf", title: "Oft wach in der Nacht (Ø \(hm(aw)))",
                     text: "Häufiges Aufwachen kann an Lärm, Licht, Stress oder spätem Trinken liegen. Ein dunkler, kühler Raum hilft."))
             }
             let cal = Calendar.current
@@ -103,29 +103,29 @@ enum InsightEngine {
             if beds.count >= 4, let bm = mean(beds) {
                 let sd = sqrt(beds.map { ($0 - bm) * ($0 - bm) }.reduce(0, +) / Double(beds.count))
                 if sd > 60 {
-                    out.append(Insight(level: .info, area: "SCHLAF", title: "Unregelmäßige Schlafenszeiten (±\(Int(sd)) min)",
+                    out.append(Insight(level: .info, area: "Schlaf", title: "Unregelmäßige Schlafenszeiten (±\(Int(sd)) min)",
                         text: "Dein Einschlafzeitpunkt schwankt stark. Ein fester Rhythmus verbessert die Schlafqualität oft mehr als zusätzliche Stunden."))
                 }
             }
         } else {
-            out.append(Insight(level: .info, area: "SCHLAF", title: "Noch zu wenige Schlafdaten",
-                text: "Trag die Uhr nachts und tippe morgens auf VERLAUF HOLEN."))
+            out.append(Insight(level: .info, area: "Schlaf", title: "Noch zu wenige Schlafdaten",
+                text: "Trag die Uhr nachts und tippe morgens auf „Verlauf holen“."))
         }
 
         // MARK: Ruhepuls
         let recent = lastDays(d.resting, 3), base = lastDays(d.resting, 14, offset: 3)
         if let r = mean(recent) {
             if r > 100 || r < 40 {
-                out.append(Insight(level: .alert, area: "HERZ", title: "Ruhepuls außerhalb des Normalbereichs (\(Int(r)))",
+                out.append(Insight(level: .alert, area: "Herz", title: "Ruhepuls außerhalb des Normalbereichs (\(Int(r)))",
                     text: "Normal sind etwa 50–90 Schläge pro Minute in Ruhe. Bleibt der Wert so, lass das bitte ärztlich abklären."))
             } else if let b = mean(base), base.count >= 4, r > b + 5 {
-                out.append(Insight(level: .warn, area: "HERZ", title: "Ruhepuls erhöht: \(Int(r)) statt Ø \(Int(b))",
+                out.append(Insight(level: .warn, area: "Herz", title: "Ruhepuls erhöht: \(Int(r)) statt Ø \(Int(b))",
                     text: "Ein steigender Ruhepuls zeigt oft Stress, Schlafmangel, Übertraining, Alkohol oder einen beginnenden Infekt. Gönn dir Erholung und trink genug."))
             } else if let b = mean(base), base.count >= 4, r < b - 3 {
-                out.append(Insight(level: .good, area: "HERZ", title: "Ruhepuls sinkt: \(Int(r)) statt Ø \(Int(b))",
+                out.append(Insight(level: .good, area: "Herz", title: "Ruhepuls sinkt: \(Int(r)) statt Ø \(Int(b))",
                     text: "Ein sinkender Ruhepuls ist meist ein Zeichen für bessere Fitness und Erholung."))
             } else {
-                out.append(Insight(level: .good, area: "HERZ", title: "Ruhepuls stabil bei \(Int(r))", text: "Keine Auffälligkeiten."))
+                out.append(Insight(level: .good, area: "Herz", title: "Ruhepuls stabil bei \(Int(r))", text: "Keine Auffälligkeiten."))
             }
         }
 
@@ -138,13 +138,13 @@ enum InsightEngine {
                 t = ch >= 0 ? " (+\(Int(ch)) % zur Vorwoche)" : " (\(Int(ch)) % zur Vorwoche)"
             }
             if s < 5000 {
-                out.append(Insight(level: .warn, area: "AKTIVITÄT", title: "Wenig Bewegung: Ø \(Int(s)) Schritte\(t)",
+                out.append(Insight(level: .warn, area: "Aktivität", title: "Wenig Bewegung: Ø \(Int(s)) Schritte\(t)",
                     text: "Ziel sind etwa 7.000–10.000 Schritte. Schon 2 kurze Spaziergänge von 15 Minuten bringen dich deutlich näher."))
             } else if s < 8000 {
-                out.append(Insight(level: .info, area: "AKTIVITÄT", title: "Ø \(Int(s)) Schritte\(t)",
+                out.append(Insight(level: .info, area: "Aktivität", title: "Ø \(Int(s)) Schritte\(t)",
                     text: "Solide. Mit Treppe statt Aufzug und einem Spaziergang nach dem Essen schaffst du die 8.000."))
             } else {
-                out.append(Insight(level: .good, area: "AKTIVITÄT", title: "Sehr aktiv: Ø \(Int(s)) Schritte\(t)", text: "Stark, weiter so."))
+                out.append(Insight(level: .good, area: "Aktivität", title: "Sehr aktiv: Ø \(Int(s)) Schritte\(t)", text: "Stark, weiter so."))
             }
         }
 
@@ -154,23 +154,23 @@ enum InsightEngine {
         if !ox.isEmpty, let m = mean(ox) {
             let low = ox.filter { $0 < 90 }.count
             if m < 94 || Double(low) / Double(ox.count) > 0.05 {
-                out.append(Insight(level: .alert, area: "SAUERSTOFF", title: "SpO₂ öfter niedrig (Ø \(Int(m)) %, \(low)× unter 90 %)",
+                out.append(Insight(level: .alert, area: "Sauerstoff", title: "SpO₂ öfter niedrig (Ø \(Int(m)) %, \(low)× unter 90 %)",
                     text: "Uhren messen ungenauer als medizinische Geräte, besonders bei lockerem Sitz. Wiederholt niedrige Nachtwerte können aber auf Atemaussetzer hindeuten. Sprich das bei einem Arzt an, vor allem bei Schnarchen oder Tagesmüdigkeit."))
             } else {
-                out.append(Insight(level: .good, area: "SAUERSTOFF", title: "SpO₂ im Normalbereich (Ø \(Int(m)) %)", text: "Keine Auffälligkeiten."))
+                out.append(Insight(level: .good, area: "Sauerstoff", title: "SpO₂ im Normalbereich (Ø \(Int(m)) %)", text: "Keine Auffälligkeiten."))
             }
         }
 
         // MARK: Stress
         if let st = mean(d.stress), d.stress.count >= 10 {
             if st > 60 {
-                out.append(Insight(level: .warn, area: "STRESS", title: "Hohes Stresslevel (Ø \(Int(st)))",
+                out.append(Insight(level: .warn, area: "Stress", title: "Hohes Stresslevel (Ø \(Int(st)))",
                     text: "Probier täglich 5 Minuten langsames Atmen (4 s ein, 6 s aus), Pausen ohne Bildschirm und Bewegung an der frischen Luft."))
             } else if st > 40 {
-                out.append(Insight(level: .info, area: "STRESS", title: "Mittleres Stresslevel (Ø \(Int(st)))",
+                out.append(Insight(level: .info, area: "Stress", title: "Mittleres Stresslevel (Ø \(Int(st)))",
                     text: "Achte auf kurze Pausen im Alltag und genug Schlaf."))
             } else {
-                out.append(Insight(level: .good, area: "STRESS", title: "Entspannt (Ø \(Int(st)))", text: "Dein Stresslevel ist niedrig."))
+                out.append(Insight(level: .good, area: "Stress", title: "Entspannt (Ø \(Int(st)))", text: "Dein Stresslevel ist niedrig."))
             }
         }
         return out
@@ -179,7 +179,7 @@ enum InsightEngine {
     /// Kurzfassung für eine Mitteilung
     static func headline(_ list: [Insight]) -> String {
         let important = list.filter { $0.level == .alert || $0.level == .warn }
-        if important.isEmpty { return "Alles im grünen Bereich. Details in der App unter BERICHT." }
+        if important.isEmpty { return "Alles im grünen Bereich. Details in der App unter „Bericht“." }
         return important.prefix(3).map(\.title).joined(separator: " · ")
     }
 }

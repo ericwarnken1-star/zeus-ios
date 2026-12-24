@@ -71,17 +71,17 @@ struct StatsView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack {
-                        Text("STATISTIK").font(HUDFont.display(18, black: true)).tracking(3).foregroundColor(Palette.text)
+                        Text("Statistik").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
                         Spacer()
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     HStack(spacing: 10) {
-                        Button("UHR") { fromHealth = false }.buttonStyle(HUDButtonStyle(active: !fromHealth))
-                        Button("APPLE HEALTH") { fromHealth = true; reload() }.buttonStyle(HUDButtonStyle(active: fromHealth))
+                        Button("Uhr") { fromHealth = false }.buttonStyle(HUDButtonStyle(active: !fromHealth))
+                        Button("Apple Health") { fromHealth = true; reload() }.buttonStyle(HUDButtonStyle(active: fromHealth))
                     }
                     HStack(spacing: 10) {
-                        Button("WOCHE") { days = 7; reload() }.buttonStyle(HUDButtonStyle(active: days == 7))
-                        Button(Pro.shared.isPro ? "MONAT" : "MONAT 🔒") { if Pro.shared.isPro { days = 30; reload() } else { Pro.shared.requirePro() } }.buttonStyle(HUDButtonStyle(active: days == 30))
+                        Button("Woche") { days = 7; reload() }.buttonStyle(HUDButtonStyle(active: days == 7))
+                        Button(Pro.shared.isPro ? "Monat" : "Monat 🔒") { if Pro.shared.isPro { days = 30; reload() } else { Pro.shared.requirePro() } }.buttonStyle(HUDButtonStyle(active: days == 30))
                     }
                     if fromHealth {
                         HStack {
@@ -89,31 +89,31 @@ struct StatsView: View {
                             Text(reader.info).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
                     }
-                    card("SCHRITTE", summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
+                    card("Schritte", summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
                         Chart(steps) { BarMark(x: .value("Tag", $0.day, unit: .day), y: .value("Schritte", $0.value)).foregroundStyle(pal.accent) }
                     }
-                    card("SCHLAF", summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
+                    card("Schlaf", summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
                         Chart(sleep) {
                             BarMark(x: .value("Nacht", $0.day, unit: .day), y: .value("Stunden", $0.hours))
                                 .foregroundStyle(by: .value("Phase", $0.stage.label))
                         }
-                        .chartForegroundStyleScale(["TIEF": Color(hex: 0x5b3cff), "LEICHT": pal.accent, "REM": Color(hex: 0xff2bd6), "WACH": Palette.amber])
+                        .chartForegroundStyleScale(["Tief": Color(hex: 0x5b3cff), "Leicht": pal.accent, "REM": Color(hex: 0xff2bd6), "Wach": Palette.amber])
                     }
-                    card("PULS (MIN · Ø · MAX)", summary: avgText(heart.map(\.avg), unit: "BPM Ø")) {
+                    card("Puls (Min · Ø · Max)", summary: avgText(heart.map(\.avg), unit: "BPM Ø")) {
                         Chart(heart) {
                             RuleMark(x: .value("Tag", $0.day, unit: .day), yStart: .value("Min", $0.lo), yEnd: .value("Max", $0.hi))
                                 .foregroundStyle(pal.accent.opacity(0.5)).lineStyle(StrokeStyle(lineWidth: 6, lineCap: .round))
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("Ø", $0.avg)).foregroundStyle(pal.hot)
                         }
                     }
-                    card("RUHEPULS", summary: avgText(resting.map(\.value), unit: "BPM Ø")) {
+                    card("Ruhepuls", summary: avgText(resting.map(\.value), unit: "BPM Ø")) {
                         Chart(resting) {
                             LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
                         }
                         .chartYScale(domain: .automatic(includesZero: false))
                     }
-                    card("SPO₂ (Ø PRO TAG)", summary: avgText(spo2.map(\.value), unit: "%")) {
+                    card("SpO₂ (Ø pro Tag)", summary: avgText(spo2.map(\.value), unit: "%")) {
                         Chart(spo2) {
                             LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
@@ -122,12 +122,12 @@ struct StatsView: View {
                     }
                     if fromHealth {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-                            StatTile(title: "Ø DISTANZ", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8)
-                            StatTile(title: "Ø AKTIV-KCAL", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600)
+                            StatTile(title: "Ø Distanz", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8)
+                            StatTile(title: "Ø Aktiv-kcal", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600)
                         }
                     }
                     Text(fromHealth ? "Apple Health fasst alle Quellen zusammen, z. B. Schritte vom iPhone und Werte der Uhr."
-                                    : "Daten aus „VERLAUF HOLEN“. Je öfter du synchronisierst, desto vollständiger.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                                    : "Daten aus „Verlauf holen“. Je öfter du synchronisierst, desto vollständiger.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
                 .padding(16)
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)

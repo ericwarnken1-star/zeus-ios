@@ -10,14 +10,14 @@ final class WatchManager: NSObject, ObservableObject {
         case off, idle, scanning, connecting, needsBind, confirmOnWatch, connected, failed(String)
         var text: String {
             switch self {
-            case .off: return "BT AUS"
-            case .idle: return "GETRENNT"
-            case .scanning: return "SUCHE…"
-            case .connecting: return "VERBINDE…"
-            case .needsBind: return "NUR LIVE"
-            case .confirmOnWatch: return "AUF UHR BESTÄTIGEN"
-            case .connected: return "VERBUNDEN"
-            case .failed: return "FEHLER"
+            case .off: return "BT aus"
+            case .idle: return "Getrennt"
+            case .scanning: return "Suche…"
+            case .connecting: return "Verbinde…"
+            case .needsBind: return "Nur live"
+            case .confirmOnWatch: return "Auf Uhr bestätigen"
+            case .connected: return "Verbunden"
+            case .failed: return "Fehler"
             }
         }
     }

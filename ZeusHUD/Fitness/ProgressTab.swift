@@ -24,10 +24,10 @@ struct ProgressTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack(alignment: .top) {
-                        TabHeader(title: "FORTSCHRITT", subtitle: "TAGESFORM · BELASTUNG · SCHLAF · SERIEN")
-                        Button("FERTIG") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                        TabHeader(title: "Fortschritt", subtitle: "Tagesform · Belastung · Schlaf · Serien")
+                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
                     }
-                    Button(Cloud.shared.loggedIn ? "KONTO · FREUNDE · RANGLISTE" : "KONTO ERSTELLEN · FREUNDE · RANGLISTE") { showAccount = true }
+                    Button(Cloud.shared.loggedIn ? "Konto · Freunde · Rangliste" : "Konto erstellen · Freunde · Rangliste") { showAccount = true }
                         .buttonStyle(HUDButtonStyle(active: true))
                     if scores.sick { sickCard }
                     readinessCard
@@ -37,17 +37,17 @@ struct ProgressTab: View {
                     }
                     bedtimeCard
                     if let v = vo2 { fitnessCard(v) }
-                    SectionTitle(text: "WOCHE IM VERGLEICH")
+                    SectionTitle(text: "Woche im Vergleich")
                     weekCard
-                    SectionTitle(text: "SERIEN & ABZEICHEN")
+                    SectionTitle(text: "Serien & Abzeichen")
                     badgeGrid
-                    SectionTitle(text: "PERSÖNLICHE REKORDE")
+                    SectionTitle(text: "Persönliche Rekorde")
                     recordsCard
-                    Button("TAGESKARTE TEILEN") { share() }.buttonStyle(HUDButtonStyle())
-                    SectionTitle(text: "AUSWERTUNG")
+                    Button("Tageskarte teilen") { share() }.buttonStyle(HUDButtonStyle())
+                    SectionTitle(text: "Auswertung")
                     HStack(spacing: 10) {
-                        Button("STATISTIK") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("BERICHT") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -91,7 +91,7 @@ struct ProgressTab: View {
         return Panel {
             HStack {
                 VStack(alignment: .leading, spacing: 4) {
-                    Label2(text: v.measured ? "VO₂MAX (APPLE HEALTH)" : "VO₂MAX (GESCHÄTZT)")
+                    Label2(text: v.measured ? "VO₂max (Apple Health)" : "VO₂max (geschätzt)")
                     HStack(alignment: .firstTextBaseline, spacing: 3) {
                         Text(String(format: "%.0f", v.value)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                         Text("ml/kg/min").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
@@ -100,7 +100,7 @@ struct ProgressTab: View {
                 }
                 Spacer()
                 VStack(alignment: .trailing, spacing: 4) {
-                    Label2(text: "FITNESS-ALTER")
+                    Label2(text: "Fitness-Alter")
                     Text("\(fa)").font(HUDFont.display(30, black: true)).foregroundColor(fa <= age ? Palette.green : Palette.amber)
                     Text("echt: \(age)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 }
@@ -175,12 +175,12 @@ struct ProgressTab: View {
                 .frame(width: 110, height: 110)
                 .animation(.easeOut(duration: 0.8), value: scores.readiness)
                 VStack(alignment: .leading, spacing: 6) {
-                    Label2(text: "TAGESFORM")
+                    Label2(text: "Tagesform")
                     Text(scores.readiness == nil ? "Noch zu wenig Daten. Trag die Uhr eine Nacht und hol den Verlauf, dann rechnet die App deine Tagesform aus." : scores.readinessText)
                         .font(HUDFont.body(15)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
                     HStack(spacing: 10) {
                         if let r = scores.restingHR {
-                            chip("RUHE \(Int(r))", base: scores.restingBase.map { "Ø \(Int($0))" })
+                            chip("Ruhe \(Int(r))", base: scores.restingBase.map { "Ø \(Int($0))" })
                         }
                         if let v = scores.hrv {
                             chip("HRV \(Int(v))", base: scores.hrvBase.map { "Ø \(Int($0))" })
@@ -201,7 +201,7 @@ struct ProgressTab: View {
     private var strainCard: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: "BELASTUNG")
+                Label2(text: "Belastung")
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
                     Text(String(format: "%.1f", scores.strain)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/21").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
@@ -209,11 +209,11 @@ struct ProgressTab: View {
                 GeometryReader { g in
                     let wd = g.size.width
                     ZStack(alignment: .leading) {
-                        Rectangle().fill(pal.accent.opacity(0.12))
-                        Rectangle().fill(Palette.green.opacity(0.35))
+                        Capsule().fill(pal.accent.opacity(0.12))
+                        Capsule().fill(Palette.green.opacity(0.35))
                             .frame(width: wd * (scores.strainTarget.upperBound - scores.strainTarget.lowerBound) / 21)
                             .offset(x: wd * scores.strainTarget.lowerBound / 21)
-                        Rectangle().fill(pal.accent).frame(width: wd * min(1, scores.strain / 21)).shadow(color: pal.accent, radius: 4)
+                        Capsule().fill(pal.accent).frame(width: wd * min(1, scores.strain / 21)).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 4)
                     }
                 }.frame(height: 6)
                 Text("Ziel heute: \(Int(scores.strainTarget.lowerBound))–\(Int(scores.strainTarget.upperBound))")
@@ -225,7 +225,7 @@ struct ProgressTab: View {
     private var sleepCard: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: "SCHLAF-SCORE")
+                Label2(text: "Schlaf-Score")
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
                     Text(scores.sleepScore.map(String.init) ?? "--").font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/100").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
@@ -242,7 +242,7 @@ struct ProgressTab: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Label2(text: "SCHLAFENSZEIT HEUTE")
+                    Label2(text: "Schlafenszeit heute")
                     Spacer()
                     Text(scores.bedtime.map { $0.formatted(date: .omitted, time: .shortened) } ?? "--:--")
                         .font(HUDFont.display(20)).foregroundColor(Palette.text)
@@ -259,7 +259,7 @@ struct ProgressTab: View {
     private var sickCard: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Text("⚠️ KÖRPER UNTER STRESS").font(HUDFont.display(14)).foregroundColor(Palette.amber)
+                Text("⚠️ Körper unter Stress").font(HUDFont.display(14)).foregroundColor(Palette.amber)
                 Text("Dein Ruhepuls liegt deutlich über deinem Schnitt und deine HRV oder Atmung ist auffällig. Das sieht man oft vor einem Infekt, nach Alkohol oder bei viel Stress. Gönn dir heute Ruhe. Wenn du dich krank fühlst oder das anhält, lass es ärztlich abklären.")
                     .font(HUDFont.body(14)).foregroundColor(Palette.text)
             }
@@ -276,14 +276,14 @@ struct ProgressTab: View {
                             Spacer()
                             Text("\(badges.streak(k))").font(HUDFont.display(24)).foregroundColor(Palette.text)
                         }
-                        Text(badges.label(k).uppercased()).font(HUDFont.mono(10)).foregroundColor(pal.accent)
+                        Text(badges.label(k)).font(HUDFont.mono(10)).foregroundColor(pal.accent)
                         Text("Serie · Rekord \(badges.best(k)) · gesamt \(badges.total(k))").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                         HStack(spacing: 3) {
                             ForEach(Badges.levels, id: \.self) { l in
                                 Text("\(l)")
                                     .font(HUDFont.mono(8))
                                     .padding(.horizontal, 3).padding(.vertical, 1)
-                                    .foregroundColor(badges.earned(k).contains(l) ? Color(hex: 0x001018) : Palette.dim)
+                                    .foregroundColor(badges.earned(k).contains(l) ? pal.onAccent : Palette.dim)
                                     .background(badges.earned(k).contains(l) ? pal.accent : Color.clear)
                             }
                         }
@@ -302,16 +302,16 @@ struct ShareCard: View {
     let accent: Color
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("DIGIFIT").font(HUDFont.display(14, black: true)).tracking(4).foregroundColor(accent)
-            Text(Date().formatted(date: .complete, time: .omitted).uppercased()).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+            Text("DigiFit").font(HUDFont.display(14, black: true)).tracking(HUDFont.wide(4)).textCase(HUDFont.textCase).foregroundColor(accent)
+            Text(Date().formatted(date: .complete, time: .omitted)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             HStack(spacing: 18) {
-                item("TAGESFORM", scores.readiness.map(String.init) ?? "--")
-                item("BELASTUNG", String(format: "%.1f", scores.strain))
-                item("SCHLAF", scores.sleepScore.map(String.init) ?? "--")
+                item("Tagesform", scores.readiness.map(String.init) ?? "--")
+                item("Belastung", String(format: "%.1f", scores.strain))
+                item("Schlaf", scores.sleepScore.map(String.init) ?? "--")
             }
             HStack(spacing: 18) {
-                item("SCHRITTE", steps.map { $0.formatted() } ?? "--")
-                item("TRAININGS-SERIE", "\(streak) 🔥")
+                item("Schritte", steps.map { $0.formatted() } ?? "--")
+                item("Trainings-Serie", "\(streak) 🔥")
             }
         }
         .padding(24)

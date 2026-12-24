@@ -164,18 +164,18 @@ struct BackupView: View {
                                 Label("Sicherung auf dem Server gefunden", systemImage: "exclamationmark.icloud.fill").font(.system(size: TextScale.f * 16, weight: .semibold)).foregroundColor(Palette.amber)
                                 Text(f == .distantPast ? "Es liegt schon eine Sicherung für dein Konto vor." : "Es liegt eine Sicherung vom \(f.formatted(.dateTime.day().month().year().hour().minute())) vor.")
                                     .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.text)
-                                Button("WIEDERHERSTELLEN") { Task { _ = await b.restore() } }.buttonStyle(HUDButtonStyle(filled: true))
-                                Button("DURCH DIESES IPHONE ERSETZEN") { replaceConfirm = true }.buttonStyle(HUDButtonStyle())
+                                Button("Wiederherstellen") { Task { _ = await b.restore() } }.buttonStyle(HUDButtonStyle(filled: true))
+                                Button("Durch dieses iPhone ersetzen") { replaceConfirm = true }.buttonStyle(HUDButtonStyle())
                             }
                         }
                     }
                     if !cloud.loggedIn {
                         Text("Zum Sichern bitte zuerst anmelden.").font(.system(size: TextScale.f * 15)).foregroundColor(Palette.amber)
-                        Button("ZUM KONTO") { Router.shared.open(.konto) }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button("Zum Konto") { Router.shared.open(.konto) }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
-                        Button(b.busy ? "…" : "JETZT SICHERN") { Task { await b.backupNow() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(b.busy)
-                        Button("WIEDERHERSTELLEN") { confirm = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
-                        Button("VORHERIGE SICHERUNG WIEDERHERSTELLEN") { confirmPrev = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
+                        Button(b.busy ? "…" : "Jetzt sichern") { Task { await b.backupNow() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(b.busy)
+                        Button("Wiederherstellen") { confirm = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
+                        Button("Vorherige Sicherung wiederherstellen") { confirmPrev = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                     }
                     if !b.status.isEmpty { Text(b.status).font(.system(size: TextScale.f * 14)).foregroundColor(Palette.green) }
                     Text("Zusätzlich sind deine Daten im normalen iPhone-Backup (iCloud oder Computer) enthalten.")
@@ -232,7 +232,7 @@ struct OnboardingView: View {
                 let p = pages[step]
                 Image(systemName: p.0).font(.system(size: TextScale.f * 70, weight: .semibold)).foregroundColor(pal.accent)
                     .frame(width: 140, height: 140).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 36, style: .continuous)))
-                Text(p.1).font(.system(size: TextScale.f * 28, weight: .bold, design: .rounded)).foregroundColor(Palette.text).multilineTextAlignment(.center)
+                Text(p.1).font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text).multilineTextAlignment(.center)
                 Text(p.2).font(.system(size: TextScale.f * 17)).foregroundColor(Palette.dim).multilineTextAlignment(.center).padding(.horizontal, 10)
                 if step == pages.count - 1 {
                     HStack(spacing: 10) {
@@ -249,7 +249,7 @@ struct OnboardingView: View {
                 HStack(spacing: 8) {
                     ForEach(pages.indices, id: \.self) { i in Circle().fill(Palette.text.opacity(i == step ? 0.95 : 0.3)).frame(width: 7, height: 7) }
                 }
-                Button(step == pages.count - 1 ? "LOS GEHT'S" : "WEITER") {
+                Button(step == pages.count - 1 ? "Los geht's" : "Weiter") {
                     if step == pages.count - 1 { onboarded = true } else { withAnimation { step += 1 } }
                 }
                 .buttonStyle(HUDButtonStyle(filled: true))

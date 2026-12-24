@@ -165,9 +165,9 @@ struct ProView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     HStack {
-                        Text("DIGIFIT PRO").font(HUDFont.display(20, black: true)).foregroundColor(Palette.text)
+                        Text("DigiFit Pro").font(HUDFont.display(20, black: true)).foregroundColor(Palette.text)
                         Spacer()
-                        if showClose { Button("FERTIG") { TopPresenter.close() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
+                        if showClose { Button("Fertig") { TopPresenter.close() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                     }
                     if let feature {
                         HStack(spacing: 10) {
@@ -191,11 +191,11 @@ struct ProView: View {
     private var statusPanel: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: "DEIN PLAN")
+                Label2(text: "Dein Plan")
                 HStack {
                     Text(pro.isPro ? "Pro" : "Free").font(HUDFont.display(26, black: true)).foregroundColor(pro.isPro ? pal.accent : Palette.text)
                     if pro.info?.test == true {
-                        Text("TESTMODUS").font(HUDFont.mono(11)).foregroundColor(.white)
+                        Text("Testmodus").font(HUDFont.mono(11)).foregroundColor(.white)
                             .padding(.horizontal, 6).padding(.vertical, 2).background(Capsule().fill(Palette.amber))
                     }
                     Spacer()
@@ -236,8 +236,8 @@ struct ProView: View {
             VStack(spacing: 8) {
                 HStack {
                     Text("").frame(maxWidth: .infinity, alignment: .leading)
-                    Text("FREE").font(HUDFont.mono(12)).foregroundColor(Palette.dim).frame(width: 64)
-                    Text("PRO").font(HUDFont.mono(12)).foregroundColor(pal.accent).frame(width: 64)
+                    Text("Free").font(HUDFont.mono(12)).foregroundColor(Palette.dim).frame(width: 64)
+                    Text("Pro").font(HUDFont.mono(12)).foregroundColor(pal.accent).frame(width: 64)
                 }
                 ForEach(rows, id: \.0) { r in
                     HStack {

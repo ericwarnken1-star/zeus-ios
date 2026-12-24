@@ -67,9 +67,9 @@ final class SensorManager: NSObject, ObservableObject {
 
     private func kind(_ adv: [String: Any]) -> String {
         let s = adv[CBAdvertisementDataServiceUUIDsKey] as? [CBUUID] ?? []
-        if s.contains(scaleService) || s.contains(bodyService) { return "WAAGE" }
-        if s.contains(hrService) { return "PULS" }
-        return "GERÄT"
+        if s.contains(scaleService) || s.contains(bodyService) { return "Waage" }
+        if s.contains(hrService) { return "Puls" }
+        return "Gerät"
     }
 }
 
