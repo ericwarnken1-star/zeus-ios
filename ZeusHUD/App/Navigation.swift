@@ -46,7 +46,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .medis: return "Medikamente"
         case .freunde: return "Feed & Duelle"
         case .konto: return "Konto"
-        case .wusel: return "Wusel"
+        case .wusel: return "Fluselo"
         case .importieren: return "Import"
         case .aussehen: return "Aussehen"
         case .alle: return "Alle Funktionen"
@@ -270,7 +270,7 @@ struct DestView: View {
         case .medis: WellnessView(tab: 2)
         case .freunde: SocialView()
         case .konto: AccountView()
-        case .wusel: WuselLinkView()
+        case .wusel: FluseloLinkView()
         case .importieren: ImportView()
         case .aussehen: DesignView(style: $style)
         case .alle: AllFunctionsView()

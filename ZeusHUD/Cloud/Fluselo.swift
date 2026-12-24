@@ -1,10 +1,10 @@
 import SwiftUI
 
-/// Verbindung mit Wusel: Wusel bekommt nur eine Tageszusammenfassung (Schlaf, Ruhepuls, Schritte, Trainingsminuten), nie Rohdaten.
-struct WuselLinkView: View {
+/// Verbindung mit Fluselo: Fluselo bekommt nur eine Tageszusammenfassung (Schlaf, Ruhepuls, Schritte, Trainingsminuten), nie Rohdaten.
+struct FluseloLinkView: View {
     @ObservedObject private var cloud = Cloud.shared
     @Environment(\.palette) var pal
-    @AppStorage("wusel.url") private var wuselURL = "https://wusel.netlify.app/"
+    @AppStorage("fluselo.url") private var fluseloURL = "https://fluselo.netlify.app/"
     @State private var link: (created: Date?, used: Date?)? = nil
     @State private var checked = false
     @State private var consent = false
@@ -19,15 +19,15 @@ struct WuselLinkView: View {
                 VStack(alignment: .leading, spacing: 12) {
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
-                            Label2(text: "Was Wusel bekommt")
+                            Label2(text: "Was Fluselo bekommt")
                             Text("Nur eine Tageszusammenfassung: Schlafdauer und Tiefschlaf, Aufwachzeit, Ruhepuls, Schritte heute und gestern, Trainingsminuten und ein Vorschlag, wie voll dein Tag sein darf. Keine einzelnen Messwerte, kein Standort, kein Essen.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                            Text("Du kannst die Verbindung jederzeit trennen. Dann bekommt Wusel sofort nichts mehr.")
+                            Text("Du kannst die Verbindung jederzeit trennen. Dann bekommt Fluselo sofort nichts mehr.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
                     }
                     if !cloud.loggedIn {
-                        Text("Bitte zuerst unter Konto anmelden. Wusel liest die Zusammenfassung von deinem DigiFit-Server.")
+                        Text("Bitte zuerst unter Konto anmelden. Fluselo liest die Zusammenfassung von deinem DigiFit-Server.")
                             .font(HUDFont.body(15)).foregroundColor(Palette.amber)
                         NavigationLink("Zum Konto") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
@@ -37,9 +37,9 @@ struct WuselLinkView: View {
                             Button("Neuen Code erzeugen") { Task { await connect() } }.buttonStyle(HUDButtonStyle())
                         } else {
                             Toggle(isOn: $consent) {
-                                Text("Ich bin einverstanden, dass Wusel diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
+                                Text("Ich bin einverstanden, dass Fluselo diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
                             }.tint(pal.accent)
-                            Button(busy ? "…" : "Mit Wusel verbinden") { Task { await connect() } }
+                            Button(busy ? "…" : "Mit Fluselo verbinden") { Task { await connect() } }
                                 .buttonStyle(HUDButtonStyle(filled: true)).disabled(!consent || busy)
                         }
                         if !code.isEmpty {
@@ -47,15 +47,15 @@ struct WuselLinkView: View {
                                 VStack(alignment: .leading, spacing: 6) {
                                     Label2(text: "Verknüpfungs-Code (nur einmal sichtbar)")
                                     Text(code).font(HUDFont.mono(11)).textSelection(.enabled)
-                                    Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. In Wusel unter DigiFit einfügen." }
+                                    Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. In Fluselo unter DigiFit einfügen." }
                                         .buttonStyle(HUDButtonStyle())
                                 }
                             }
                         }
-                        Label2(text: "Wusel-Adresse")
-                        TextField("https://…", text: $wuselURL).textFieldStyle(.roundedBorder)
+                        Label2(text: "Fluselo-Adresse")
+                        TextField("https://…", text: $fluseloURL).textFieldStyle(.roundedBorder)
                             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
-                        Text("Wenn die Adresse eingetragen ist, öffnet DigiFit Wusel nach dem Verbinden direkt. Sonst Code kopieren und in Wusel einfügen.")
+                        Text("Wenn die Adresse eingetragen ist, öffnet DigiFit Fluselo nach dem Verbinden direkt. Sonst Code kopieren und in Fluselo einfügen.")
                             .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     }
                     if !msg.isEmpty { Text(msg).font(HUDFont.body(14)).foregroundColor(Palette.green) }
@@ -63,7 +63,7 @@ struct WuselLinkView: View {
                 .padding(16)
             }
         }
-        .navigationTitle("Wusel")
+        .navigationTitle("Fluselo")
         .navigationBarTitleDisplayMode(.inline)
         .task { await load() }
     }
@@ -75,7 +75,7 @@ struct WuselLinkView: View {
                 if !checked { ProgressView().tint(pal.accent) }
                 else if let l = link, let c = l.created {
                     Text("✅ Verbunden seit \(c.formatted(.dateTime.day().month().year()))").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)
-                    Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Wusel hat noch nicht abgerufen.")
+                    Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Fluselo hat noch nicht abgerufen.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 } else {
                     Text("Nicht verbunden").font(HUDFont.body(16, bold: true))
@@ -101,7 +101,7 @@ struct WuselLinkView: View {
             guard let tok, tok.hasPrefix("dfl_") else { msg = "Unerwartete Antwort vom Server."; return }
             code = tok
             msg = "Verbunden."
-            let base = wuselURL.trimmingCharacters(in: .whitespaces)
+            let base = fluseloURL.trimmingCharacters(in: .whitespaces)
             if base.hasPrefix("https://"), let u = URL(string: base.replacingOccurrences(of: "#.*$", with: "", options: .regularExpression) + "#digifit=" + tok) {
                 await UIApplication.shared.open(u)
             }
@@ -114,9 +114,9 @@ struct WuselLinkView: View {
     private func revoke() async {
         do {
             _ = try await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
-            code = ""; msg = "Getrennt. Wusel bekommt keine Werte mehr."
+            code = ""; msg = "Getrennt. Fluselo bekommt keine Werte mehr."
         } catch {
-            msg = "Trennen hat nicht geklappt, Wusel kann noch lesen: \(error.localizedDescription)"
+            msg = "Trennen hat nicht geklappt, Fluselo kann noch lesen: \(error.localizedDescription)"
         }
         await load()
     }

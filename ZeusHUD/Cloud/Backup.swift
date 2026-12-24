@@ -16,7 +16,7 @@ final class Backup: ObservableObject {
     static let allowedFiles: [String] = ["history.json", "live.json", "workouts.json", "records.json", "badges.json", "lifts.json",
                                          "plan-ai.json", "plan-done.json", "foods.json", "water.json", "weights.json",
                                          "goals.json", "fasts.json", "home.json"]
-    private static let keyPrefixes = ["xp.", "adv.", "zeus.", "feed.", "run.", "backup.auto", "wusel.", "recents"]
+    private static let keyPrefixes = ["xp.", "adv.", "zeus.", "feed.", "run.", "backup.auto", "fluselo.", "recents"]
     private static let excludedKeys: Set<String> = ["zeus.claudeKey", "zeus.onboarded"]
 
     @Published var remoteFound: Date?   // Sicherung auf dem Server, die dieses iPhone noch nicht kennt

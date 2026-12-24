@@ -211,7 +211,7 @@ struct ConsentSheet: View {
     }
 
     private var healthText: String {
-        "Für Sicherung, Freunde, Ranglisten und Wusel werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung und Medikamente werden nie hochgeladen."
+        "Für Sicherung, Freunde, Ranglisten und Fluselo werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung und Medikamente werden nie hochgeladen."
     }
     private var aiText: String {
         "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
@@ -253,7 +253,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.health) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("Gesundheitsdaten auf dem Server").font(HUDFont.body(15))
-                                    Text("Sicherung, Freunde, Ranglisten, Feed, Wusel. Aus = es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Sicherung, Freunde, Ranglisten, Feed, Fluselo. Aus = es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Toggle(isOn: $consent.ai) {
@@ -293,7 +293,7 @@ struct PrivacyView: View {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
                                 Label2(text: "Konto löschen")
-                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Wusel, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
+                                Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Fluselo, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                                 Button(deleting ? "Wird gelöscht …" : "Konto endgültig löschen") { confirmDelete = true }
                                     .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
@@ -315,7 +315,7 @@ struct PrivacyView: View {
             }
             Button("Abbrechen", role: .cancel) {}
         }
-        .confirmationDialog("Konto wirklich löschen? Das gilt auch für Wusel und kann nicht rückgängig gemacht werden.",
+        .confirmationDialog("Konto wirklich löschen? Das gilt auch für Fluselo und kann nicht rückgängig gemacht werden.",
                             isPresented: $confirmDelete, titleVisibility: .visible) {
             Button("Konto löschen", role: .destructive) { Task { await deleteAccount() } }
             Button("Abbrechen", role: .cancel) {}
