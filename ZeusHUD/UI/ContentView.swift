@@ -111,7 +111,13 @@ struct ContentView: View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
             ForEach(HeartStyle.allCases) { s in
                 let free = XP.shared.unlocked(s) || s == style
-                Button(free ? s.label : "🔒 \(s.label)") { if free { withAnimation { style = s } } }
+                Button { if free { withAnimation { style = s } } } label: {
+                    HStack(spacing: 3) {
+                        if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)) }
+                        Text(s.label).lineLimit(1)
+                    }
+                }
+                    .accessibilityLabel(free ? s.label : "\(s.label), gesperrt")
                     .buttonStyle(HUDButtonStyle(active: s == style))
                     .opacity(free ? 1 : 0.5)
             }

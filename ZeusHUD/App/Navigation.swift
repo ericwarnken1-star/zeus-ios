@@ -178,6 +178,8 @@ final class Router: ObservableObject {
     @Published var morePath: [Dest] = []
     @Published var cover: Dest?
     @Published var toast = ""
+    /// Obere Kante der schwebenden Leiste (Fensterkoordinaten)
+    @Published var barTop: CGFloat = .infinity
     @Published var switcher = UserDefaults.standard.bool(forKey: "screenshots") && UserDefaults.standard.bool(forKey: "switcher")
     /// Zuletzt geöffnete Bereiche für den Umschalter ("t1"…"t4" = Reiter, sonst Dest)
     @Published var recents: [String] = UserDefaults.standard.stringArray(forKey: "recents") ?? ["t1", "statistik", "gps", "t3"] {
@@ -334,7 +336,7 @@ struct FolderView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     TileGrid(items: folder.children).padding(.top, 12)
-                }.padding(16).padding(.bottom, 60)
+                }.padding(16)
             }
         }
         .navigationTitle(folder.title)
@@ -351,7 +353,7 @@ struct AllFunctionsView: View {
                         Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold)).foregroundColor(Palette.text)
                         TileGrid(items: f.children.filter { $0 != .alle })
                     }
-                }.padding(16).padding(.bottom, 60)
+                }.padding(16)
             }
         }
         .navigationTitle("Alle Funktionen")
@@ -467,6 +469,18 @@ struct DesignView: View {
     }
 }
 
+/// Hält unten so viel frei, wie die schwebende Leiste verdeckt.
+/// Nötig für Seiten in einem NavigationStack, denn dort kommt der Abstand von `safeAreaInset` außen nicht an.
+struct AboveBar: ViewModifier {
+    @ObservedObject private var router = Router.shared
+    @State private var bottom: CGFloat = 0
+    func body(content: Content) -> some View {
+        content
+            .safeAreaInset(edge: .bottom, spacing: 0) { Color.clear.frame(height: max(0, bottom - router.barTop)) }
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { bottom = $0 }
+    }
+}
+
 /// Untere Leiste wie im neuen iOS: schwebende Glas-Kapsel, der gewählte Reiter liegt auf einer helleren Fläche.
 /// In der Mitte das Herz (Home, Doppeltipp = Umschalter).
 struct BottomBar: View {
@@ -490,9 +504,10 @@ struct BottomBar: View {
             item(4, "square.grid.2x2.fill", "Mehr")
         }
         .padding(4)
-        .background(GlassBackground(shape: Capsule()).shadow(color: .black.opacity(AppDesign.current.light ? 0.12 : 0.3), radius: 16, y: 6))
+        .background(GlassBackground(shape: Capsule(), veil: 0.5).shadow(color: .black.opacity(AppDesign.current.light ? 0.12 : 0.3), radius: 16, y: 6))
         .frame(maxWidth: 480)
         .padding(.horizontal, 16).padding(.top, 8).padding(.bottom, 4)
+        .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { router.barTop = $0 }
     }
 
     private func item(_ i: Int, _ sym: String, _ label: String) -> some View {

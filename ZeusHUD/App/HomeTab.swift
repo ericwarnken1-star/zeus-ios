@@ -17,7 +17,7 @@ struct MoreTab: View {
                 MenuView()
             }
             .toolbar(.hidden, for: .navigationBar)
-            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).environmentObject(w).environment(\.palette, pal) }
+            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).modifier(AboveBar()).environmentObject(w).environment(\.palette, pal) }
         }
     }
 }

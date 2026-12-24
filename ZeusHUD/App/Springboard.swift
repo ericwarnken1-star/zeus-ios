@@ -150,8 +150,13 @@ struct HomeTab: View {
     @State private var openFolder: UUID?
     @State private var adding = false
     @State private var search = false
+    /// Untere Kante der Seite, siehe `AboveBar`
+    @State private var bottom: CGFloat = 0
 
     init(style: Binding<HeartStyle>) { _style = style }
+
+    /// Was unten von der schwebenden Leiste verdeckt ist
+    private var covered: CGFloat { max(0, bottom - router.barTop) }
 
     var body: some View {
         NavigationStack(path: $router.homePath) {
@@ -160,27 +165,30 @@ struct HomeTab: View {
                 VStack(spacing: 0) {
                     topBar.padding(.horizontal, 16)
                     GeometryReader { area in
+                        // Leiste und Seitenpunkte liegen über der Seite
+                        let reserve = covered + 27
                         TabView(selection: $page) {
                             ForEach(Array(store.pages.indices), id: \.self) { p in
                                 ScrollView(showsIndicators: false) {
-                                    PageGrid(items: store.pages[p], room: area.size.height - 20, page: p, scores: scores, style: style,
+                                    PageGrid(items: store.pages[p], room: area.size.height - 8 - reserve, page: p, scores: scores, style: style,
                                              editing: $editing, dragging: $dragging, openFolder: $openFolder)
-                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, 12)
+                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve)
                                 }
                                 .tag(p)
                             }
                         }
                         .tabViewStyle(.page(indexDisplayMode: .never))
                     }
-                    dots
                 }
+                .overlay(alignment: .bottom) { dots.padding(.bottom, covered) }
                 if let f = openFolder, let loc = store.locate(f) {
                     FolderOverlay(item: $store.pages[loc.0][loc.1], editing: editing) { withAnimation(.spring(response: 0.35)) { openFolder = nil } }
                         .transition(.opacity.combined(with: .scale(scale: 0.9)))
                 }
             }
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { bottom = $0 }
             .toolbar(.hidden, for: .navigationBar)
-            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).environmentObject(w).environment(\.palette, pal) }
+            .navigationDestination(for: Dest.self) { DestView(dest: $0, style: $style).modifier(AboveBar()).environmentObject(w).environment(\.palette, pal) }
         }
         .onChange(of: editing) { on in
             store.editing = on
@@ -279,8 +287,9 @@ struct PageGrid: View {
     }
 
     var body: some View {
+        let heights = rowHeights
         GeometryReader { g in
-            let cw = g.size.width / 4, ch = rowHeight
+            let cw = g.size.width / 4
             let placed = HomeStore.layout(items)
             ZStack(alignment: .topLeading) {
                 Color.clear.contentShape(Rectangle())
@@ -288,24 +297,31 @@ struct PageGrid: View {
                     .onDrop(of: [.text], delegate: PageDrop(page: page, dragging: $dragging))
                 ForEach(placed, id: \.0.id) { it, col, row in
                     let (sw, sh) = it.span
-                    let w = CGFloat(sw) * cw, h = CGFloat(sh) * ch
+                    let w = CGFloat(sw) * cw, h = heights[row..<(row + sh)].reduce(0, +)
                     HomeCell(item: it, page: page, size: CGSize(width: w, height: h), scores: scores, style: style,
                              editing: $editing, dragging: $dragging, openFolder: $openFolder)
                         .frame(width: w, height: h)
-                        .offset(x: CGFloat(col) * cw, y: CGFloat(row) * ch)
+                        .offset(x: CGFloat(col) * cw, y: heights[..<row].reduce(0, +))
                 }
             }
             .animation(.spring(response: 0.4, dampingFraction: 0.8), value: items)
         }
-        .frame(height: CGFloat(rows) * rowHeight)
+        .frame(height: heights.reduce(0, +))
     }
 
-    private var rows: Int { max(HomeStore.layout(items).map { $0.2 + $0.0.span.h }.max() ?? 1, 5) }
-
-    /// Passt die Seite fast, rücken die Reihen etwas zusammen, damit sie ganz über der Leiste steht. Sonst wird gescrollt.
-    private var rowHeight: CGFloat {
-        let full = (UIScreen.main.bounds.width - 28) / 4 * 1.12, need = full * CGFloat(rows)
-        return need > room && need * 0.88 <= room ? room / CGFloat(rows) : full
+    /// Höhe jeder Reihe. Die Coach-Leiste ist flach und braucht keine ganze Symbolreihe.
+    /// Passt die Seite dann fast, rücken die übrigen Reihen etwas zusammen, damit sie ganz über der Leiste steht. Sonst wird gescrollt.
+    private var rowHeights: [CGFloat] {
+        let placed = HomeStore.layout(items)
+        let full = (UIScreen.main.bounds.width - 28) / 4 * 1.12
+        let flat = Set(placed.filter { $0.0.kind == .coach }.map { $0.2 })
+        let rows = max(placed.map { $0.2 + $0.0.span.h }.max() ?? 1, 5)
+        let fixed = CGFloat(flat.count) * min(full, 68)
+        // Symbol (60), Beschriftung und Ränder müssen in die Reihe passen
+        let least = max(full * 0.82, 69 + 15 * TextScale.f)
+        let fitting = (room - fixed) / CGFloat(max(1, rows - flat.count))
+        let row = fitting < full && fitting >= least ? fitting : full
+        return (0..<rows).map { flat.contains($0) ? min(full, 68) : row }
     }
 }
 

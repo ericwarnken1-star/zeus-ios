@@ -119,13 +119,15 @@ struct GlassBackground<S: Shape>: View {
     var strength: Double = 1
     /// Große oder sich drehende Flächen (Menü-Scheibe): immer Milchglas, weil Liquid Glass dafür zu viel rechnet und Deckkraft nicht mitmacht
     var moving = false
+    /// Schleier in Hintergrundfarbe (0 bis 1), damit durchlaufender Text die Beschriftung nicht stört
+    var veil: Double = 0
     var body: some View {
         if AppDesign.current.techy { cyber } else if TextScale.contrast { solid } else { glass }
     }
 
     @ViewBuilder private var glass: some View {
         #if compiler(>=6.2)
-        if #available(iOS 26.0, *), !moving { Color.clear.glassEffect(.regular, in: shape) } else { frosted }
+        if #available(iOS 26.0, *), !moving { Color.clear.glassEffect(veil > 0 ? .regular.tint(Palette.bg.opacity(veil)) : .regular, in: shape) } else { frosted }
         #else
         frosted
         #endif
@@ -135,6 +137,7 @@ struct GlassBackground<S: Shape>: View {
         let light = AppDesign.current.light
         return ZStack {
             shape.fill(.ultraThinMaterial)
+            shape.fill(Palette.bg.opacity(veil))
             shape.fill(Color.white.opacity(light ? 0.6 : 0.06 * strength))
             shape.stroke(LinearGradient(colors: light ? [.black.opacity(0.07), .black.opacity(0.07)] : [.white.opacity(0.5), .white.opacity(0.1), .white.opacity(0.05), .white.opacity(0.28)],
                                         startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 0.8)

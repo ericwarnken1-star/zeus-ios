@@ -190,7 +190,9 @@ struct HUDRings: View {
                 .rotationEffect(.degrees(spin ? -360 : 0)).animation(.linear(duration: 8).repeatForever(autoreverses: false), value: spin)
                 Circle().stroke(pal.hot, lineWidth: 2).frame(width: 300, height: 300)
                     .scaleEffect(pulse ? 1.25 : 0.7).opacity(pulse ? 0 : 0.9)
-                Text("Cardio · Scan").font(HUDFont.mono(9, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).offset(y: -164)
+                if AppDesign.current.techy {
+                    Text("Cardio · Scan").font(HUDFont.mono(9, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).offset(y: -164)
+                }
             }
             .frame(width: 400, height: 400)
             .scaleEffect(s)

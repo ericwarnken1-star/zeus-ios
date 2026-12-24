@@ -107,7 +107,7 @@ struct NutritionTab: View {
         return Panel {
         VStack(spacing: 8) {
             HStack {
-                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ML").font(HUDFont.display(20)).foregroundColor(Palette.text)
+                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ml").font(HUDFont.display(20)).foregroundColor(Palette.text)
                 Spacer()
                 Text("💧").font(.system(size: TextScale.f * 24))
             }

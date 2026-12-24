@@ -89,31 +89,31 @@ struct StatsView: View {
                             Text(reader.info).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
                     }
-                    card("Schritte", summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
+                    card("Schritte", empty: steps.isEmpty, summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
                         Chart(steps) { BarMark(x: .value("Tag", $0.day, unit: .day), y: .value("Schritte", $0.value)).foregroundStyle(pal.accent) }
                     }
-                    card("Schlaf", summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
+                    card("Schlaf", empty: sleep.isEmpty, summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
                         Chart(sleep) {
                             BarMark(x: .value("Nacht", $0.day, unit: .day), y: .value("Stunden", $0.hours))
                                 .foregroundStyle(by: .value("Phase", $0.stage.label))
                         }
                         .chartForegroundStyleScale(["Tief": Color(hex: 0x5b3cff), "Leicht": pal.accent, "REM": Color(hex: 0xff2bd6), "Wach": Palette.amber])
                     }
-                    card("Puls (Min · Ø · Max)", summary: avgText(heart.map(\.avg), unit: "BPM Ø")) {
+                    card("Puls (Min · Ø · Max)", empty: heart.isEmpty, summary: avgText(heart.map(\.avg), unit: "BPM Ø")) {
                         Chart(heart) {
                             RuleMark(x: .value("Tag", $0.day, unit: .day), yStart: .value("Min", $0.lo), yEnd: .value("Max", $0.hi))
                                 .foregroundStyle(pal.accent.opacity(0.5)).lineStyle(StrokeStyle(lineWidth: 6, lineCap: .round))
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("Ø", $0.avg)).foregroundStyle(pal.hot)
                         }
                     }
-                    card("Ruhepuls", summary: avgText(resting.map(\.value), unit: "BPM Ø")) {
+                    card("Ruhepuls", empty: resting.isEmpty, summary: avgText(resting.map(\.value), unit: "BPM Ø")) {
                         Chart(resting) {
                             LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
                         }
                         .chartYScale(domain: .automatic(includesZero: false))
                     }
-                    card("SpO₂ (Ø pro Tag)", summary: avgText(spo2.map(\.value), unit: "%")) {
+                    card("SpO₂ (Ø pro Tag)", empty: spo2.isEmpty, summary: avgText(spo2.map(\.value), unit: "%")) {
                         Chart(spo2) {
                             LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
                             PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
@@ -143,15 +143,19 @@ struct StatsView: View {
         return String(format: "%.\(digits)f", v.reduce(0, +) / Double(v.count)) + " " + unit
     }
 
-    private func card<C: View>(_ title: String, summary: String, @ViewBuilder chart: () -> C) -> some View {
+    private func card<C: View>(_ title: String, empty: Bool, summary: String, @ViewBuilder chart: () -> C) -> some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack { Label2(text: title); Spacer(); Text(summary).font(HUDFont.mono(11)).foregroundColor(Palette.text) }
-                chart()
-                    .chartXAxis { AxisMarks(values: .stride(by: .day, count: days > 7 ? 5 : 1)) { _ in
-                        AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
-                    .chartYAxis { AxisMarks { _ in AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel() } }
-                    .frame(height: 160)
+                // Ohne Werte kein Diagramm. Mit Werten steht der Zeitraum fest, sonst rät das Diagramm die Achse aus den Daten.
+                if !empty {
+                    chart()
+                        .chartXScale(domain: from...cal.date(byAdding: .day, value: days, to: from)!)
+                        .chartXAxis { AxisMarks(values: .stride(by: .day, count: days > 7 ? 5 : 1)) { _ in
+                            AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
+                        .chartYAxis { AxisMarks { _ in AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel() } }
+                        .frame(height: 160)
+                }
             }
         }
     }
