@@ -319,6 +319,36 @@ private struct ButtonSurface: ViewModifier {
     }
 }
 
+/// Eingabefeld: leise graue Füllung mit runden Ecken wie im neuen iOS (auf Android `HudField`), im Cyber-Design mit HUD-Rahmen.
+struct HUDFieldStyle: TextFieldStyle {
+    func _body(configuration: TextField<Self._Label>) -> some View { configuration.modifier(FieldSurface()) }
+}
+
+private struct FieldSurface: ViewModifier {
+    @Environment(\.palette) var pal
+    @FocusState private var focused: Bool
+    func body(content: Content) -> some View {
+        let shape = RoundedRectangle(cornerRadius: 16, style: .continuous), techy = AppDesign.current.techy
+        content
+            .textFieldStyle(.plain)
+            .font(HUDFont.body(18)).foregroundColor(Palette.text).tint(pal.accent)
+            .focused($focused)
+            .padding(.horizontal, 14).padding(.vertical, 11).frame(minHeight: 46)
+            .background {
+                if techy {
+                    ChamferShape(cut: 10).fill(Palette.panel)
+                    ChamferShape(cut: 10).stroke(pal.accent.opacity(focused ? 0.9 : 0.35), lineWidth: 1)
+                } else {
+                    shape.fill(Palette.fill)
+                    shape.strokeBorder(Palette.text.opacity(TextScale.contrast ? 0.45 : 0), lineWidth: 1)
+                }
+            }
+            // Auch ein Tipp auf den Rand soll das Feld öffnen
+            .contentShape(Rectangle())
+            .onTapGesture { focused = true }
+    }
+}
+
 struct StatusPill: View {
     let status: WatchManager.Status
     var color: Color {

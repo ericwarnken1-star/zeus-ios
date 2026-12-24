@@ -362,7 +362,7 @@ struct BPReviewView: View {
                         }
                     }
                     DatePicker("Gemessen", selection: $date, in: ...Date().addingTimeInterval(60)).font(HUDFont.body(16)).foregroundColor(Palette.text)
-                    TextField("Notiz (optional), z. B. linker Arm", text: $note).textFieldStyle(.roundedBorder)
+                    TextField("Notiz (optional), z. B. linker Arm", text: $note).textFieldStyle(HUDFieldStyle())
                     Toggle("Auch in Apple Health speichern", isOn: $toHealth).tint(pal.accent).font(HUDFont.body(16)).foregroundColor(Palette.text)
                     if !error.isEmpty { Text(error).font(HUDFont.body(15)).foregroundColor(Palette.red) }
                     if values == nil && !busy && !(sys.isEmpty && dia.isEmpty) {

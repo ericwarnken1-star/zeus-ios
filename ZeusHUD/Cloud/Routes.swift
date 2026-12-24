@@ -352,8 +352,8 @@ struct ShareRouteView: View {
                     }
                     RouteMap(route: [], color: UIColor(pal.accent), guide: RouteMath.trim(path, meters: hideEnds ? 200 : 0), follow: false)
                         .frame(height: 220).clipShape(ChamferShape())
-                    TextField("Name der Route, z. B. Seerunde", text: $title).textFieldStyle(.roundedBorder)
-                    TextField("Beschreibung (optional)", text: $desc, axis: .vertical).lineLimit(2...4).textFieldStyle(.roundedBorder)
+                    TextField("Name der Route, z. B. Seerunde", text: $title).textFieldStyle(HUDFieldStyle())
+                    TextField("Beschreibung (optional)", text: $desc, axis: .vertical).lineLimit(2...4).textFieldStyle(HUDFieldStyle())
                     Toggle(isOn: $hideEnds) { Text("Start und Ziel 200 m kürzen (schützt deine Adresse)").font(HUDFont.body(15)) }.tint(pal.accent)
                     Toggle(isOn: $friendsOnly) { Text("Nur für Freunde sichtbar").font(HUDFont.body(15)) }.tint(pal.accent)
                     if !cloud.loggedIn {

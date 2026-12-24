@@ -166,7 +166,7 @@ struct SportPicker: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
-                    TextField("Suchen, z. B. Kajak", text: $query).textFieldStyle(.roundedBorder)
+                    TextField("Suchen, z. B. Kajak", text: $query).textFieldStyle(HUDFieldStyle())
                     if query.isEmpty {
                         SectionTitle(text: "Zuletzt")
                         grid(Sports.recent.filter { !gpsOnly || $0.gps })

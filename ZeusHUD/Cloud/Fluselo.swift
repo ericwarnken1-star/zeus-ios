@@ -53,7 +53,7 @@ struct FluseloLinkView: View {
                             }
                         }
                         Label2(text: "Fluselo-Adresse")
-                        TextField("https://…", text: $fluseloURL).textFieldStyle(.roundedBorder)
+                        TextField("https://…", text: $fluseloURL).textFieldStyle(HUDFieldStyle())
                             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
                         Text("Wenn die Adresse eingetragen ist, öffnet DigiFit Fluselo nach dem Verbinden direkt. Sonst Code kopieren und in Fluselo einfügen.")
                             .font(HUDFont.body(13)).foregroundColor(Palette.dim)

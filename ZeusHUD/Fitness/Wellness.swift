@@ -376,7 +376,7 @@ struct MoodPanel: View {
                     Label2(text: well.todayMood == nil ? "Wie geht's dir heute?" : "Heute eingetragen · ändern")
                     scale("Stimmung", faces, $mood)
                     scale("Energie", bolts, $energy)
-                    TextField("Notiz (optional)", text: $note).textFieldStyle(.roundedBorder)
+                    TextField("Notiz (optional)", text: $note).textFieldStyle(HUDFieldStyle())
                     Button("Speichern") { well.addMood(mood, energy: energy, note: note); note = "" }.buttonStyle(HUDButtonStyle(filled: true))
                 }
             }
@@ -539,8 +539,8 @@ struct MedEditor: View {
                         Spacer()
                         Button("Abbrechen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
-                    TextField("Name, z. B. Vitamin D", text: $med.name).textFieldStyle(.roundedBorder)
-                    TextField("Dosis, z. B. 1 Tablette", text: $med.dose).textFieldStyle(.roundedBorder)
+                    TextField("Name, z. B. Vitamin D", text: $med.name).textFieldStyle(HUDFieldStyle())
+                    TextField("Dosis, z. B. 1 Tablette", text: $med.dose).textFieldStyle(HUDFieldStyle())
                     Toggle("Erinnerung an", isOn: $med.on).tint(pal.accent).font(HUDFont.body(16))
                     Label2(text: "Uhrzeiten")
                     ForEach(med.minutes.sorted(), id: \.self) { t in

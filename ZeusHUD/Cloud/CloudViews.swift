@@ -51,8 +51,8 @@ struct AccountView: View {
             VStack(alignment: .leading, spacing: 10) {
                 Label2(text: "Anmelden oder registrieren")
                 TextField("E-Mail", text: $email).textContentType(.emailAddress).keyboardType(.emailAddress)
-                    .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
-                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(.roundedBorder)
+                    .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
+                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(HUDFieldStyle())
                 HStack(spacing: 10) {
                     Button("Anmelden") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
                         .buttonStyle(HUDButtonStyle(filled: true))
@@ -87,8 +87,8 @@ struct AccountView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Label2(text: "Angemeldet als")
                 Text(cloud.session?.email ?? "").font(HUDFont.body(16, bold: true))
-                TextField("Benutzername (für Freunde)", text: $username).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
-                TextField("Anzeigename", text: $displayName).textFieldStyle(.roundedBorder)
+                TextField("Benutzername (für Freunde)", text: $username).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
+                TextField("Anzeigename", text: $displayName).textFieldStyle(HUDFieldStyle())
                 Button("Profil speichern") { Task { await cloud.saveProfile(username: username, displayName: displayName) } }.buttonStyle(HUDButtonStyle())
                 HStack {
                     Text(cloud.lastSync.map { "Zuletzt gesichert: \($0.formatted(date: .abbreviated, time: .shortened))" } ?? "Noch nicht gesichert")
@@ -170,7 +170,7 @@ struct AccountView: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    TextField("Benutzername des Freundes", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(.roundedBorder)
+                    TextField("Benutzername des Freundes", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
                     Button("Hinzufügen") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
                         .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
                 }
@@ -248,7 +248,7 @@ struct CoachTab: View {
                     Button("Anmelden, um den Coach zu nutzen") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     HStack {
-                        TextField("Frag deinen Coach…", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(.roundedBorder)
+                        TextField("Frag deinen Coach…", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(HUDFieldStyle())
                         Button("Senden") { send(input) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 100)
                             .disabled(input.trimmingCharacters(in: .whitespaces).isEmpty || sending)
                     }

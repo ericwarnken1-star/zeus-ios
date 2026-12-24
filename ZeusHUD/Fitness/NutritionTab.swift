@@ -132,7 +132,7 @@ struct NutritionTab: View {
                 }
                 WeightChart(entries: n.weights)
                 HStack {
-                    TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(.roundedBorder)
+                    TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Eintragen") {
                         if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), v > 20 { n.addWeight(v); weightText = "" }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
@@ -223,7 +223,7 @@ struct AddFoodView: View {
             }
             Button("📸 Foto: Kalorien schätzen (KI)") { photo = true }.buttonStyle(HUDButtonStyle(filled: true))
             HStack {
-                TextField("Lebensmittel suchen …", text: $query).textFieldStyle(.roundedBorder).onSubmit(search)
+                TextField("Lebensmittel suchen …", text: $query).textFieldStyle(HUDFieldStyle()).onSubmit(search)
                 Button("Suchen", action: search).buttonStyle(HUDButtonStyle()).frame(width: 110)
             }
             if busy { ProgressView().tint(pal.accent) }
@@ -239,10 +239,11 @@ struct AddFoodView: View {
             ForEach(Array(NutritionStore.basics.enumerated()), id: \.offset) { _, p in row(p) }
             DisclosureGroup {
                 VStack(spacing: 6) {
-                    TextField("Name", text: $mName).textFieldStyle(.roundedBorder)
-                    HStack {
-                        TextField("kcal/100 g", text: $mKcal); TextField("Eiweiß", text: $mP); TextField("Kohlenh.", text: $mC); TextField("Fett", text: $mF)
-                    }.keyboardType(.decimalPad).textFieldStyle(.roundedBorder)
+                    TextField("Name", text: $mName).textFieldStyle(HUDFieldStyle())
+                    Group {
+                        HStack { TextField("kcal/100 g", text: $mKcal); TextField("Eiweiß g", text: $mP) }
+                        HStack { TextField("Kohlenh. g", text: $mC); TextField("Fett g", text: $mF) }
+                    }.keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Weiter") {
                         let d = { (s: String) in Double(s.replacingOccurrences(of: ",", with: ".")) ?? 0 }
                         picked = .init(name: mName.isEmpty ? "Eigenes Lebensmittel" : mName, kcal: d(mKcal), protein: d(mP), carbs: d(mC), fat: d(mF), barcode: nil)
@@ -271,7 +272,7 @@ struct AddFoodView: View {
                 Text(p.name).font(HUDFont.body(18, bold: true)).foregroundColor(pal.accent)
                 Text("Pro 100 g: \(Int(p.kcal)) kcal · E \(fmt(p.protein)) g · K \(fmt(p.carbs)) g · F \(fmt(p.fat)) g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 HStack {
-                    TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(.roundedBorder).frame(width: 100)
+                    TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 100)
                     Text("g  →  \(Int(p.kcal * g / 100)) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
                 }
                 HStack(spacing: 6) {
@@ -324,7 +325,7 @@ struct GoalsView: View {
                 Stepper(value: $n.goals.steps, in: 2000...25000, step: 500) { Text("Schritte: \(Int(n.goals.steps))").font(HUDFont.body(16)) }
                 HStack {
                     Text("Wunschgewicht").font(HUDFont.body(16))
-                    TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(.roundedBorder).frame(width: 90)
+                    TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 90)
                     Button("OK") { n.goals.targetKg = Double(target.replacingOccurrences(of: ",", with: ".")) }.buttonStyle(HUDButtonStyle()).frame(width: 60)
                 }
                 Text("Tipp: Zum Abnehmen etwa 300–500 kcal unter dem Bedarf bleiben, Eiweiß hoch halten (1,6–2 g/kg).").font(HUDFont.body(14)).foregroundColor(Palette.dim)

@@ -310,7 +310,7 @@ struct CommentsView: View {
                     }
                 }
                 HStack {
-                    TextField("Kommentar schreiben …", text: $text).textFieldStyle(.roundedBorder)
+                    TextField("Kommentar schreiben …", text: $text).textFieldStyle(HUDFieldStyle())
                     Button("Senden") {
                         let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
                         guard !t.isEmpty else { return }
@@ -406,7 +406,7 @@ struct NewChallengeView: View {
                         Spacer()
                         Button("Abbrechen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
-                    TextField("Name", text: $title).textFieldStyle(.roundedBorder)
+                    TextField("Name", text: $title).textFieldStyle(HUDFieldStyle())
                     Label2(text: "Was zählt")
                     Picker("", selection: $metric) { ForEach(Social.metrics, id: \.0) { Text($0.1).tag($0.0) } }.pickerStyle(.menu).tint(pal.accent)
                     Stepper(value: $days, in: 1...60) { Text("Dauer: \(days) Tage").font(HUDFont.body(16)) }
