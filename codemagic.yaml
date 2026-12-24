@@ -185,7 +185,7 @@ workflows:
           }
           # Der erste Start im frischen Simulator dauert lange, dieses Bild zählt nicht
           shot warm "-zeus.tab 0 -zeus.design glas" 30; rm shots/warm.png
-          shot glas-home "-zeus.tab 0 -zeus.design glas"
+          shot glas-home "-zeus.tab 0 -zeus.design glas" 16
           shot glas-training "-zeus.tab 1 -zeus.design glas"
           shot glas-essen "-zeus.tab 2 -zeus.design glas"
           shot glas-coach "-zeus.tab 3 -zeus.design glas"

@@ -166,21 +166,22 @@ struct HomeTab: View {
                     topBar.padding(.horizontal, 16)
                     GeometryReader { area in
                         // Leiste und Seitenpunkte liegen über der Seite
-                        let reserve = covered + 27
+                        let reserve = covered / 2 + 27
                         TabView(selection: $page) {
                             ForEach(Array(store.pages.indices), id: \.self) { p in
                                 ScrollView(showsIndicators: false) {
                                     PageGrid(items: store.pages[p], room: area.size.height - 8 - reserve, page: p, scores: scores, style: style,
                                              editing: $editing, dragging: $dragging, openFolder: $openFolder)
-                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve + area.safeAreaInsets.bottom)
+                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve)
                                 }
                                 .tag(p)
                             }
                         }
                         .tabViewStyle(.page(indexDisplayMode: .never))
-                        // Lange Seiten laufen unter der Leiste bis zum Rand durch
-                        .ignoresSafeArea(.container, edges: .bottom)
                     }
+                    // Lange Seiten enden hinter der Mitte der Leiste. Bis zum Bildschirmrand geht nicht:
+                    // Seiten im TabView verrutschen, sobald er den sicheren Bereich verlässt.
+                    .padding(.bottom, covered / 2)
                 }
                 .overlay(alignment: .bottom) { dots.padding(.bottom, covered) }
                 if let f = openFolder, let loc = store.locate(f) {
