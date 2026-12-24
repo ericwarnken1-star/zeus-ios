@@ -149,3 +149,42 @@ workflows:
           python3 scripts/asc_screens.py store ""
     artifacts:
       - shots/*.png
+
+  # Nur für den Zweig menue-scheibe: übersetzen und vier Bildschirmfotos, ohne Schlüssel und ohne Upload. Von Hand starten.
+  menue-pruefen:
+    name: Menü-Zweig prüfen (Simulator)
+    instance_type: mac_mini_m2
+    max_build_duration: 25
+    environment:
+      xcode: latest
+    scripts:
+      - name: Projekt und Simulator-Build
+        script: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "$UDID" > udid.txt
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" build.log | sort -u
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Bildschirmfotos
+        script: |
+          UDID=$(cat udid.txt); APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p shots
+          shot() {
+            xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+            xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE -zeus.tab 4 $2
+            sleep 10
+            xcrun simctl io "$UDID" screenshot "shots/$1.png"
+          }
+          shot scheibe-glas "-zeus.design glas"
+          shot scheibe-hell "-zeus.design hell"
+          shot liste-glas "-zeus.design glas -menu.list YES"
+          shot scheibe-gross "-zeus.design glas -zeus.bigText YES"
+    artifacts:
+      - shots/*.png
+      - build.log
