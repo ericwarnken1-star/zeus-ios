@@ -117,13 +117,15 @@ struct GlassBackground<S: Shape>: View {
     @Environment(\.palette) var pal
     let shape: S
     var strength: Double = 1
+    /// Große oder sich drehende Flächen (Menü-Scheibe): immer Milchglas, weil Liquid Glass dafür zu viel rechnet und Deckkraft nicht mitmacht
+    var moving = false
     var body: some View {
         if AppDesign.current.techy { cyber } else if TextScale.contrast { solid } else { glass }
     }
 
     @ViewBuilder private var glass: some View {
         #if compiler(>=6.2)
-        if #available(iOS 26.0, *) { Color.clear.glassEffect(.regular, in: shape) } else { frosted }
+        if #available(iOS 26.0, *), !moving { Color.clear.glassEffect(.regular, in: shape) } else { frosted }
         #else
         frosted
         #endif

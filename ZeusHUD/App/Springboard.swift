@@ -159,17 +159,19 @@ struct HomeTab: View {
                 HUDBackground(wallpaper: true)
                 VStack(spacing: 0) {
                     topBar.padding(.horizontal, 16)
-                    TabView(selection: $page) {
-                        ForEach(Array(store.pages.indices), id: \.self) { p in
-                            ScrollView(showsIndicators: false) {
-                                PageGrid(items: store.pages[p], page: p, scores: scores, style: style,
-                                         editing: $editing, dragging: $dragging, openFolder: $openFolder)
-                                    .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, 40)
+                    GeometryReader { area in
+                        TabView(selection: $page) {
+                            ForEach(Array(store.pages.indices), id: \.self) { p in
+                                ScrollView(showsIndicators: false) {
+                                    PageGrid(items: store.pages[p], room: area.size.height - 20, page: p, scores: scores, style: style,
+                                             editing: $editing, dragging: $dragging, openFolder: $openFolder)
+                                        .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, 12)
+                                }
+                                .tag(p)
                             }
-                            .tag(p)
                         }
+                        .tabViewStyle(.page(indexDisplayMode: .never))
                     }
-                    .tabViewStyle(.page(indexDisplayMode: .never))
                     dots
                 }
                 if let f = openFolder, let loc = store.locate(f) {
@@ -261,6 +263,8 @@ struct HomeTab: View {
 /// Eine Seite im Raster
 struct PageGrid: View {
     let items: [HomeItem]
+    /// Platz für eine Seite, ohne zu scrollen
+    let room: CGFloat
     let page: Int
     var scores: DayScores
     let style: HeartStyle
@@ -269,14 +273,14 @@ struct PageGrid: View {
     @Binding var openFolder: UUID?
     @ObservedObject private var store = HomeStore.shared
 
-    init(items: [HomeItem], page: Int, scores: DayScores, style: HeartStyle, editing: Binding<Bool>, dragging: Binding<UUID?>, openFolder: Binding<UUID?>) {
-        self.items = items; self.page = page; self.scores = scores; self.style = style
+    init(items: [HomeItem], room: CGFloat, page: Int, scores: DayScores, style: HeartStyle, editing: Binding<Bool>, dragging: Binding<UUID?>, openFolder: Binding<UUID?>) {
+        self.items = items; self.room = room; self.page = page; self.scores = scores; self.style = style
         _editing = editing; _dragging = dragging; _openFolder = openFolder
     }
 
     var body: some View {
         GeometryReader { g in
-            let cw = g.size.width / 4, ch = cw * 1.12
+            let cw = g.size.width / 4, ch = rowHeight
             let placed = HomeStore.layout(items)
             ZStack(alignment: .topLeading) {
                 Color.clear.contentShape(Rectangle())
@@ -293,14 +297,15 @@ struct PageGrid: View {
             }
             .animation(.spring(response: 0.4, dampingFraction: 0.8), value: items)
         }
-        .frame(height: gridHeight)
+        .frame(height: CGFloat(rows) * rowHeight)
     }
 
-    private var gridHeight: CGFloat {
-        let placed = HomeStore.layout(items)
-        let rows = placed.map { $0.2 + $0.0.span.h }.max() ?? 1
-        let cw = (UIScreen.main.bounds.width - 28) / 4
-        return CGFloat(max(rows, 5)) * cw * 1.12
+    private var rows: Int { max(HomeStore.layout(items).map { $0.2 + $0.0.span.h }.max() ?? 1, 5) }
+
+    /// Passt die Seite fast, rücken die Reihen etwas zusammen, damit sie ganz über der Leiste steht. Sonst wird gescrollt.
+    private var rowHeight: CGFloat {
+        let full = (UIScreen.main.bounds.width - 28) / 4 * 1.12, need = full * CGFloat(rows)
+        return need > room && need * 0.88 <= room ? room / CGFloat(rows) : full
     }
 }
 

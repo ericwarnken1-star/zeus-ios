@@ -184,6 +184,8 @@ struct SportPicker: View {
         }
     }
 
+    private var techy: Bool { AppDesign.current.techy }
+
     private func grid(_ list: [Sport]) -> some View {
         LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
             ForEach(list) { sp in
@@ -196,9 +198,9 @@ struct SportPicker: View {
                     }
                     .foregroundColor(selected.id == sp.id ? pal.onAccent : Palette.text)
                     .padding(.horizontal, 10).frame(height: 42)
-                    .background(selected.id == sp.id ? AnyShapeStyle(pal.accent) : AnyShapeStyle(.ultraThinMaterial))
-                    .overlay(ChamferShape(cut: 10).stroke(pal.accent.opacity(0.4), lineWidth: 1))
-                    .clipShape(ChamferShape(cut: 10))
+                    .background(selected.id == sp.id ? AnyShapeStyle(pal.accent) : techy ? AnyShapeStyle(.ultraThinMaterial) : AnyShapeStyle(Palette.card))
+                    .overlay(ChamferShape(cut: 12).stroke(pal.accent.opacity(techy ? 0.4 : 0), lineWidth: 1))
+                    .clipShape(ChamferShape(cut: 12))
                 }
                 .buttonStyle(.plain)
             }

@@ -71,10 +71,14 @@ struct NutritionTab: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 6) {
                         HStack {
-                            Label2(text: m.label)
+                            Text(m.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
                             Spacer()
-                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(11)).foregroundColor(Palette.text)
-                            Button("+") { adding = m }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 46)
+                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                            Button { adding = m } label: {
+                                Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent)
+                                    .frame(width: 44, height: 44).background(Circle().fill(pal.accent)).contentShape(Circle())
+                            }
+                            .buttonStyle(PressScale()).accessibilityLabel("\(m.label) hinzufügen")
                         }
                         if items.isEmpty, hasYesterday(m) {
                             Button("Wie gestern") { n.repeatMeal(m, to: day) }.buttonStyle(HUDButtonStyle())

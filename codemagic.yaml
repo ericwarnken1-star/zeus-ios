@@ -149,3 +149,68 @@ workflows:
           python3 scripts/asc_screens.py store ""
     artifacts:
       - shots/*.png
+
+  # Nur für den Zweig menue-scheibe: übersetzen und vier Bildschirmfotos, ohne Schlüssel und ohne Upload. Von Hand starten.
+  design-pruefen:
+    name: Design-Zweig prüfen (Simulator)
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: latest
+    scripts:
+      - name: Projekt und Simulator-Build
+        script: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+          xcodebuild -version
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl list devices available | grep "$UDID"
+          echo "$UDID" > udid.txt
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" build.log | sort -u
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Bildschirmfotos
+        script: |
+          UDID=$(cat udid.txt); APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p shots
+          shot() {
+            xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+            xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $2
+            sleep 8
+            xcrun simctl io "$UDID" screenshot "shots/$1.png"
+          }
+          shot glas-home "-zeus.tab 0 -zeus.design glas"
+          shot glas-training "-zeus.tab 1 -zeus.design glas"
+          shot glas-essen "-zeus.tab 2 -zeus.design glas"
+          shot glas-coach "-zeus.tab 3 -zeus.design glas"
+          shot glas-mehr "-zeus.tab 4 -zeus.design glas"
+          shot glas-mehr-liste "-zeus.tab 4 -zeus.design glas -menu.list YES"
+          shot glas-aussehen "-zeus.tab 4 -zeus.design glas -screen design"
+          shot glas-statistik "-zeus.tab 0 -zeus.design glas -screen stats"
+          shot glas-uhr "-zeus.tab 0 -zeus.design glas -screen hud"
+          shot glas-suche "-zeus.tab 0 -zeus.design glas -screen suche"
+          shot hell-home "-zeus.tab 0 -zeus.design hell"
+          shot hell-training "-zeus.tab 1 -zeus.design hell"
+          shot dunkel-training "-zeus.tab 1 -zeus.design dunkel"
+          shot warm-home "-zeus.tab 0 -zeus.design warm"
+          shot cyber-training "-zeus.tab 1 -zeus.design cyber"
+          # Eine Übersicht für den schnellen Blick
+          python3 -m pip install -q pillow 2>/dev/null || true
+          python3 - <<'PY' || true
+          import glob
+          from PIL import Image
+          f = sorted(glob.glob('shots/*.png'))
+          im = [Image.open(x).convert('RGB') for x in f]
+          w = 420; im = [i.resize((w, i.height * w // i.width)) for i in im]
+          h = im[0].height; n = 5
+          s = Image.new('RGB', (n * (w + 10), ((len(im) + n - 1) // n) * (h + 10)), '#888')
+          for k, i in enumerate(im): s.paste(i, (k % n * (w + 10), k // n * (h + 10)))
+          s.save('shots/uebersicht.jpg', quality=88)
+          PY
+    artifacts:
+      - shots/*
+      - build.log
