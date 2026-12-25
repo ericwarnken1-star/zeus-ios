@@ -86,6 +86,39 @@ tr:hover td{background:rgba(255,255,255,.035)}
 .acts{display:flex;gap:6px;flex-wrap:wrap}
 .badge:empty{display:none}.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:99px;background:var(--pink);color:#fff;font-size:13px;line-height:20px;text-align:center}
 .snap{white-space:pre-wrap;font-size:14px;color:var(--dim);max-width:420px}
+/* Startseite: Drehscheibe wie das App-Menü */
+.wheel{position:relative;height:clamp(540px,78vh,760px);overflow:hidden;touch-action:none;user-select:none;outline:none;border-radius:28px}
+.wheel:focus-visible{box-shadow:0 0 0 2px var(--cyan)}
+.wcards{position:absolute;inset:0}
+.wcard{position:absolute;left:50%;top:var(--cy);width:min(340px,82vw);height:var(--ch);margin-left:calc(min(340px,82vw)/-2);margin-top:calc(var(--ch)/-2);
+  padding:18px;border-radius:26px;cursor:pointer;display:flex;flex-direction:column;gap:10px;will-change:transform,opacity}
+.wcard .wt{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.wcard .wt i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+.wcard .wt i svg{width:20px;height:20px}
+.wcard .wt span:first-of-type{flex:1}
+.wcard .big{font:900 34px Orbitron,sans-serif;line-height:1}
+.wcard .big small{font:500 15px Rajdhani,sans-serif;color:var(--dim);margin-left:6px}
+.wcard .sub{color:var(--dim);font-size:15px;margin-top:-4px}
+.wcard .mini{flex:1;display:flex;align-items:flex-end;gap:4px;min-height:60px}
+.wcard .mini b{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(to top,color-mix(in srgb,var(--ac) 35%,transparent),var(--ac));min-height:3px}
+.wcard .mini.rows{flex-direction:column;align-items:stretch;justify-content:flex-end;gap:6px;font-size:15px}
+.wcard .mini.rows div{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.06);overflow:hidden}
+.wcard .mini.rows div span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wcard .go2{display:flex;gap:8px;flex-wrap:wrap}
+.wcard .go2 button{min-height:38px;padding:0 12px;font-size:14px;border-radius:12px}
+.wptr{position:absolute;left:50%;width:4px;height:24px;margin-left:-2px;border-radius:4px;background:var(--ink);top:var(--pt);z-index:2;box-shadow:0 0 10px rgba(255,255,255,.6)}
+.wdisc{position:absolute;left:50%;top:var(--dt);width:var(--dd);height:var(--dd);margin-left:calc(var(--dd)/-2);border-radius:50%;
+  background:radial-gradient(circle at 50% 10%,color-mix(in srgb,var(--glow) 55%,transparent),transparent 28%),radial-gradient(circle,rgba(14,22,38,.94) 74%,rgba(255,255,255,.12) 75%,rgba(255,255,255,.02) 88%,rgba(255,255,255,.14) 100%);
+  border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 -10px 60px rgba(0,0,0,.4);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .4s}
+.wdisc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wlab{position:absolute;left:50%;top:0;width:110px;margin-left:-55px;padding-top:26px;text-align:center;transform-origin:50% calc(var(--dd)/2);font-size:15px;cursor:pointer;color:var(--ink)}
+.wlab svg{width:26px;height:26px;display:block;margin:0 auto 4px}
+.wlab.on{font-weight:700}
+.wlist{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
+.wcard .mini{max-height:150px}
+@media(max-width:600px){.wcard .big{font-size:28px}.wcard .mini{min-height:40px}}
+.wlist .wcard{position:static;margin:0;width:auto;height:auto;min-height:280px}
+@media (prefers-reduced-motion:reduce){.wdisc{transition:none}}
 .empty{padding:30px;text-align:center;color:var(--dim)}
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .tools input{width:260px}
@@ -173,6 +206,7 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
   <header class="bar glass">
     <span class="brand">DIGIFIT</span>
     <nav id="nav">
+      <button data-v="start">Start</button>
       <button data-v="uebersicht">Übersicht</button>
       <button data-v="nutzer">Nutzer</button>
       <button data-v="routen">Routen</button>
@@ -184,6 +218,17 @@ code.link{display:block;word-break:break-all;padding:10px;border-radius:12px;bac
     </nav>
     <div class="who"><span class="dim" id="me"></span><button class="ghost sm" id="bMfa">Anmeldung absichern</button><button class="ghost sm" data-logout>Abmelden</button></div>
   </header>
+
+  <section class="view" id="v-start">
+    <div class="head"><h1>DigiFit</h1>
+      <div class="tools"><button class="ghost" id="bWheelList" aria-pressed="false">Als Liste zeigen</button><button class="ghost" data-reload>Aktualisieren</button></div></div>
+    <div id="wheel" class="wheel" tabindex="0" role="group" aria-roledescription="Drehscheibe" aria-label="Bereiche, mit Pfeiltasten drehen">
+      <div class="wcards" id="wCards"></div>
+      <div class="wptr" aria-hidden="true"></div>
+      <div class="wdisc" id="wDisc" aria-hidden="true"><svg id="wTicks"></svg><div id="wLabels"></div></div>
+    </div>
+    <div id="wList" class="wlist" hidden></div>
+  </section>
 
   <section class="view" id="v-uebersicht">
     <div class="head"><h1>Übersicht</h1><button class="ghost" data-reload>Aktualisieren</button></div>
@@ -423,13 +468,14 @@ sb.auth.onAuthStateChange(ev => {
 });
 
 // ---------- Navigation ----------
-const VIEWS = ['uebersicht','nutzer','routen','community','meldungen','vertraege','coach','vorschau'];
+const VIEWS = ['start','uebersicht','nutzer','routen','community','meldungen','vertraege','coach','vorschau'];
 function route() {
-  let v = location.hash.slice(1); if (!VIEWS.includes(v)) v = 'uebersicht';
+  let v = location.hash.slice(1); if (!VIEWS.includes(v)) v = 'start';
   if (!me) { if (v === 'vorschau') previewOnly(); return; }
   VIEWS.forEach(x => $('v-' + x).classList.toggle('on', x === v));
   document.querySelectorAll('#nav button').forEach(b => b.setAttribute('aria-current', b.dataset.v === v));
   if (v === 'vorschau') mountPreview($('v-vorschau'));
+  if (v === 'start' && typeof showMode === 'function') requestAnimationFrame(showMode);
 }
 addEventListener('hashchange', route);
 document.querySelectorAll('#nav button').forEach(b => b.addEventListener('click', () => { location.hash = b.dataset.v; }));
@@ -462,8 +508,9 @@ async function loadAll(manual) {
   const err = [s, u, r, ra, s2, fp, fc, ch, rp, rpOpen, cr, st].find(x => x.error);
   if (err) return toast('Fehler beim Laden: ' + err.error.message, true);
   stats = s.data; users = u.data || [];
-  renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach(); renderCommunity(s2.data || {}, fp.data || [], fc.data || [], ch.data || []);
+  renderStats(); renderUsers(); renderRoutes(r.data || [], ra.data || []); renderCoach(); renderCommunity(s2.data || {}, fp.data || [], fc.data || [], ch.data || []); stats2 = s2.data || {};
   renderReports(rp.data || [], (rpOpen.data || []).length); renderContracts(cr.data || [], st.data || []);
+  openReports = (rpOpen.data || []).length; renderStart();
   if (manual) toast('Aktualisiert');
 }
 
@@ -754,6 +801,133 @@ $('tCon').addEventListener('click', async e => {
   const { error } = await sb.rpc('admin_contract_handled', { r: x.id, p_note: note.trim() || null });
   error ? toast(error.message, true) : (toast('Als erledigt markiert'), loadAll());
 });
+
+// ---------- Startseite: Scheibe und Liste ----------
+let stats2 = {}, openReports = 0;
+const ICON = {
+  uebersicht: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  nutzer: '<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 1 0 0-6M22 21c0-3-2-5-5-5"/>',
+  routen: '<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/>',
+  community: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/>',
+  meldungen: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+  vertraege: '<path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/>',
+  coach: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>',
+  vorschau: '<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',
+};
+const ic = (k, c) => `<svg viewBox="0 0 24 24" fill="none" stroke="${c || 'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
+const AREAS = [
+  { v: 'uebersicht', t: 'Übersicht', s: 'Übersicht', c: '#ffb23d', go: [['nutzer', 'Nutzer'], ['coach', 'Coach']] },
+  { v: 'nutzer', t: 'Nutzer', s: 'Nutzer', c: '#29d9ff', go: [['nutzer', 'Suchen'], ['nutzer#neu', 'Konto anlegen']] },
+  { v: 'routen', t: 'Routen', s: 'Routen', c: '#3dffa2', go: [['routen', 'Alle Routen']] },
+  { v: 'community', t: 'Community', s: 'Community', c: '#b28cff', go: [['community', 'Kommentare'], ['community', 'Challenges']] },
+  { v: 'meldungen', t: 'Meldungen', s: 'Meldungen', c: '#ff2e7a', go: [['meldungen', 'Offene prüfen']] },
+  { v: 'vertraege', t: 'Kündigungen und Widerrufe', s: 'Kündigungen', c: '#ff7a45', go: [['vertraege', 'Anfragen'], ['vertraege', 'Stripe']] },
+  { v: 'coach', t: 'KI-Coach', s: 'Coach', c: '#8c9eff', go: [['coach', 'Verbrauch'], ['coach', 'Kosten']] },
+  { v: 'vorschau', t: 'App-Vorschau', s: 'Vorschau', c: '#5ad1c8', go: [['vorschau', 'Demo starten']] },
+];
+const N = AREAS.length, STEP = 36, HUB = 560;
+const wrap = i => ((i % N) + N) % N, near = x => { const d = ((x % N) + N) % N; return d > N / 2 ? d - N : d; };
+function bars7(arr, key) { const a = (arr || []).slice(-7), m = Math.max(1, ...a.map(r => r[key])); return `<div class="mini">${a.map(r => `<b style="height:${Math.max(4, r[key] / m * 100)}%" title="${esc(new Date(r.d).toLocaleDateString('de-DE'))}: ${esc(r[key])}"></b>`).join('')}</div>`; }
+const rows = list => `<div class="mini rows">${list.length ? list.map(([a, b]) => `<div><span>${esc(a)}</span><span class="dim">${esc(b)}</span></div>`).join('') : '<div><span class="dim">Noch nichts da</span></div>'}</div>`;
+function cardBody(a) {
+  const s = stats || {}, s2 = stats2 || {};
+  const head = `<div class="wt"><i style="background:${a.c}">${ic(a.v, '#fff')}</i><span>${esc(a.t)}</span><span aria-hidden="true">›</span></div>`;
+  let big = '', sub = '', mini = '';
+  switch (a.v) {
+    case 'uebersicht': big = `${nf.format(s.active_7d || 0)}<small>aktiv in 7 Tagen</small>`; sub = `${nf.format(s.users_total || 0)} Konten · ${nf.format(s.workouts_7d || 0)} Workouts in 7 Tagen`; mini = bars7(s.signups_daily, 'n'); break;
+    case 'nutzer': big = `${nf.format(s.users_total || 0)}<small>Konten</small>`; sub = `+${s.users_7d || 0} in 7 Tagen · ${s.unconfirmed || 0} unbestätigt · ${s.banned || 0} gesperrt`;
+      mini = rows(users.slice(0, 3).map(u => [u.display_name || u.username || u.email, fmtD(u.created_at)])); break;
+    case 'routen': big = `${nf.format(s.routes_total || 0)}<small>Routen</small>`; sub = `${s.ratings_total || 0} Bewertungen · ${s.attempts_total || 0} Läufe`;
+      mini = rows(routes.slice(0, 3).map(r => [r.title, (r.distance_m / 1000).toLocaleString('de-DE', { maximumFractionDigits: 1 }) + ' km'])); break;
+    case 'community': big = `${nf.format(s2.posts || 0)}<small>Beiträge</small>`; sub = `${s2.comments || 0} Kommentare · ${s2.challenges_running || 0} Challenges laufen`;
+      mini = rows(comments.slice(0, 3).map(c => [c.body, c.user_name || ''])); break;
+    case 'meldungen': big = `${nf.format(openReports)}<small>offen</small>`; sub = openReports ? 'Bitte prüfen' : 'Alles erledigt';
+      mini = rows(reports.filter(r => r.status === 'open').slice(0, 3).map(r => [snapText(r.snapshot) || RKIND[r.kind], r.reason])); break;
+    case 'vertraege': { const open = contracts.filter(x => !x.handled_at); big = `${nf.format(open.length)}<small>offen</small>`; sub = `${contracts.length} ${contracts.length === 1 ? 'Anfrage' : 'Anfragen'} insgesamt`;
+      mini = rows(open.slice(0, 3).map(x => [(CKIND[x.kind] || x.kind) + ' · ' + x.email, fmtD(x.received_at)])); break; }
+    case 'coach': big = `${nf.format(s.coach_today || 0)}<small>heute</small>`; sub = `${nf.format(s.coach_30d || 0)} Nachrichten in 30 Tagen`; mini = bars7(s.coach_daily, 'n'); break;
+    case 'vorschau': big = 'Demo'; sub = 'Die Web-Version der App im Handyrahmen und alle Bildschirmfotos';
+      mini = `<div class="mini" style="gap:8px">${['0-uebersicht', '1-live-puls', '2-training'].map(f => `<img src="screens/${f}.jpg" alt="" style="flex:1;height:110px;object-fit:cover;object-position:top;border-radius:10px">`).join('')}</div>`; break;
+  }
+  return `${head}<div class="big">${big}</div><div class="sub">${esc(sub).replace(/&amp;/g, '&')}</div>${mini}<div class="go2">${a.go.map(([v, t]) => `<button class="ghost" data-go="${v}">${esc(t)}</button>`).join('')}</div>`;
+}
+let pos = 0, target = 0, anim = 0, asList = false;
+try { asList = localStorage.getItem('df_start_list') === '1'; pos = target = +localStorage.getItem('df_start_pos') || 0; } catch {}
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function layout() {
+  const W = $('wheel'), h = W.clientHeight, small = W.clientWidth < 600, rim = small ? 180 : 210, ch = Math.min(small ? 340 : 400, Math.max(280, h - rim - 20)), cy = Math.max(10, (h - rim - ch) / 2) + ch / 2;
+  const q = HUB - ch / 2 - 24, dd = q * 2, hubY = cy + HUB;
+  W.style.setProperty('--ch', ch + 'px'); W.style.setProperty('--cy', cy + 'px'); W.style.setProperty('--pt', (cy + ch / 2 + 9) + 'px');
+  W.style.setProperty('--dd', dd + 'px'); W.style.setProperty('--dt', (hubY - q) + 'px');
+  return { hubY, q };
+}
+function drawTicks() {
+  const q = $('wDisc').clientWidth / 2; let t = '';
+  for (let a = -75; a <= 75; a += 3) { const big = a % STEP === 0 || (a + 0) % 36 === 0; const r = a * Math.PI / 180, r1 = q - 8, r2 = q - (a % 36 === 0 ? 22 : 16);
+    t += `<line x1="${q + r1 * Math.sin(r)}" y1="${q - r1 * Math.cos(r)}" x2="${q + r2 * Math.sin(r)}" y2="${q - r2 * Math.cos(r)}" stroke="rgba(255,255,255,${a % 36 === 0 ? .95 : .45})" stroke-width="${a % 36 === 0 ? 2.2 : 1.2}" stroke-linecap="round"/>`; }
+  $('wTicks').innerHTML = `<g id="wTickG">${t}</g>`;
+}
+function paint() {
+  const front = wrap(Math.round(pos));
+  document.querySelectorAll('#wCards .wcard').forEach((el, i) => {
+    const d = near(i - pos), show = Math.abs(d) < 1.9; el.style.visibility = show ? '' : 'hidden';
+    if (!show) return;
+    const r = d * STEP * Math.PI / 180, sc = 1 - .2 * Math.min(1, Math.abs(d));
+    el.style.transform = `translate(${HUB * Math.sin(r)}px,${HUB * (1 - Math.cos(r))}px) rotate(${d * STEP}deg) scale(${sc})`;
+    el.style.opacity = 1 - .45 * Math.min(1, Math.abs(d)); el.style.zIndex = 10 - Math.round(Math.abs(d) * 3);
+    el.tabIndex = i === front ? 0 : -1; el.setAttribute('aria-hidden', i === front ? 'false' : 'true');
+  });
+  document.querySelectorAll('#wLabels .wlab').forEach((el, i) => {
+    const d = near(i - pos), show = Math.abs(d) < 2.4; el.style.visibility = show ? '' : 'hidden';
+    el.style.transform = `rotate(${d * STEP}deg)`; el.style.opacity = .62 + .38 * Math.max(0, 1 - Math.abs(d)); el.classList.toggle('on', i === front);
+  });
+  const g = document.getElementById('wTickG'); if (g) { const q = $('wDisc').clientWidth / 2; g.setAttribute('transform', `rotate(${(-pos * STEP) % STEP} ${q} ${q})`); }
+  $('wDisc').style.setProperty('--glow', AREAS[front].c);
+}
+function turnTo(t) {
+  target = t; cancelAnimationFrame(anim);
+  const done = () => { pos = target = wrap(Math.round(target)); paint(); try { localStorage.setItem('df_start_pos', pos); } catch {} };
+  if (still) return done();
+  const step = () => { pos += (target - pos) * .18; if (Math.abs(target - pos) < .002) return done(); paint(); anim = requestAnimationFrame(step); };
+  anim = requestAnimationFrame(step);
+}
+const bring = i => { const p = Math.round(pos); turnTo(p + near(i - p)); };
+function renderStart() {
+  if (!$('wCards')) return;
+  $('wCards').innerHTML = AREAS.map((a, i) => `<article class="wcard glass" data-i="${i}" style="--ac:${a.c}" aria-label="${esc(a.t)}">${cardBody(a)}</article>`).join('');
+  $('wList').innerHTML = AREAS.map((a, i) => `<article class="wcard glass" data-i="${i}" data-open="${a.v}" style="--ac:${a.c}" tabindex="0">${cardBody(a)}</article>`).join('');
+  $('wLabels').innerHTML = AREAS.map((a, i) => `<div class="wlab" data-i="${i}">${ic(a.v)}${esc(a.s)}</div>`).join('');
+  showMode(); 
+}
+function showMode() {
+  $('wheel').hidden = asList; $('wList').hidden = !asList;
+  $('bWheelList').textContent = asList ? 'Als Scheibe zeigen' : 'Als Liste zeigen'; $('bWheelList').setAttribute('aria-pressed', asList);
+  if (!asList) { layout(); drawTicks(); paint(); }
+}
+$('bWheelList').addEventListener('click', () => { asList = !asList; try { localStorage.setItem('df_start_list', asList ? '1' : '0'); } catch {} showMode(); });
+addEventListener('resize', () => { if (!asList && $('v-start').classList.contains('on')) { layout(); drawTicks(); paint(); } });
+function openGo(v) { if (v === 'nutzer#neu') { location.hash = 'nutzer'; setTimeout(() => $('bNew').click(), 50); } else location.hash = v; }
+// Ziehen wie an einer echten Scheibe: Winkel um die Nabe
+{
+  const W = $('wheel'); let drag = null;
+  const ang = e => { const r = W.getBoundingClientRect(), { hubY } = layout(); return Math.atan2(e.clientX - r.left - r.width / 2, r.top + hubY - e.clientY) * 180 / Math.PI; };
+  W.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; cancelAnimationFrame(anim); drag = { a0: ang(e), p0: pos, moved: false, t: performance.now(), last: pos }; W.setPointerCapture(e.pointerId); });
+  W.addEventListener('pointermove', e => { if (!drag) return; const p = drag.p0 - (ang(e) - drag.a0) / STEP; if (Math.abs(p - drag.p0) > .03) drag.moved = true; drag.v = (p - drag.last) / Math.max(1, performance.now() - drag.t) * 1000; drag.last = p; drag.t = performance.now(); pos = p; paint(); });
+  W.addEventListener('pointerup', e => {
+    if (!drag) return; const d = drag; drag = null;
+    if (!d.moved) { const c = e.target.closest('.wcard, .wlab'); if (c) { const i = +c.dataset.i; if (c.classList.contains('wcard') && i === wrap(Math.round(pos))) location.hash = AREAS[i].v; else bring(i); } return turnTo(Math.round(pos)); }
+    const v = Math.max(-14, Math.min(14, d.v || 0)); let n = Math.round(pos + Math.max(-3, Math.min(3, v * .16))); const s = Math.round(d.p0);
+    if (n === s && Math.abs(v) > 1.1) n = s + Math.sign(v); turnTo(n);
+  });
+  W.addEventListener('wheel', e => { e.preventDefault(); clearTimeout(W._w); W._acc = (W._acc || 0) + (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY); W._w = setTimeout(() => { const n = Math.sign(W._acc) * Math.max(1, Math.min(3, Math.round(Math.abs(W._acc) / 120))); W._acc = 0; turnTo(Math.round(target) + n); }, 60); }, { passive: false });
+  W.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); turnTo(Math.round(target) + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); turnTo(Math.round(target) - 1); }
+    else if (e.key === 'Enter' || e.key === ' ') { if (!e.target.closest('button')) { e.preventDefault(); location.hash = AREAS[wrap(Math.round(pos))].v; } }
+  });
+  $('v-start').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.stopPropagation(); openGo(b.dataset.go); return; } const c = e.target.closest('#wList .wcard'); if (c) location.hash = c.dataset.open; });
+  $('wList').addEventListener('keydown', e => { const c = e.target.closest('.wcard'); if (c && e.key === 'Enter' && e.target === c) location.hash = c.dataset.open; });
+}
 
 // Start
 if (/type=recovery/.test(location.hash)) recovering = true;
