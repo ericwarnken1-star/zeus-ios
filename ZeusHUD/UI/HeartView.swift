@@ -16,6 +16,7 @@ struct HeartView: UIViewRepresentable {
         v.isPlaying = true
         v.allowsCameraControl = false
         v.preferredFramesPerSecond = 60
+        context.coordinator.fadeIn(v)
         context.coordinator.apply(style)
         context.coordinator.setBPM(bpm)
         return v
@@ -27,7 +28,7 @@ struct HeartView: UIViewRepresentable {
     }
 }
 
-final class HeartScene {
+final class HeartScene: NSObject, SCNSceneRendererDelegate {
     let scene = SCNScene()
     private let pivot = SCNNode()      // dreht sich langsam
     private let beat = SCNNode()       // pulsiert
@@ -37,13 +38,20 @@ final class HeartScene {
     private let shards = SCNNode()
     private var currentStyle: HeartStyle?
     private var currentBPM = 0
+    private weak var view: SCNView?
+    private var frames = 0
+    private var shown = false
+    private var deadline = Date.distantPast
 
-    init() {
+    override init() {
+        super.init()
         scene.background.contents = UIColor.clear
 
         let cam = SCNNode(); cam.camera = SCNCamera(); cam.camera?.fieldOfView = 38
         cam.position = SCNVector3(0, 0, 7.2)
         cam.camera?.wantsHDR = true
+        // Feste Helligkeit: Die Automatik misst den durchsichtigen Hintergrund mit und macht das Herz nach und nach blass
+        cam.camera?.wantsExposureAdaptation = false
         cam.camera?.bloomIntensity = 1.2
         cam.camera?.bloomThreshold = 0.55
         cam.camera?.bloomBlurRadius = 10
@@ -80,6 +88,42 @@ final class HeartScene {
             s.runAction(.repeatForever(.rotateBy(x: 1, y: 2, z: 0.5, duration: Double.random(in: 2...5))))
             shards.addChildNode(s)
         }
+    }
+
+    /// Beim ersten Start zeichnet SceneKit manchmal kurz eine weiße Fläche statt des Herzens (der Leucht-Effekt wird noch vorbereitet).
+    /// Das Herz deshalb erst einblenden, wenn einige Bilder fertig sind und die Ecke nicht mehr weiß ist, spätestens nach 4 Sekunden.
+    func fadeIn(_ v: SCNView) {
+        view = v
+        v.delegate = self
+        v.alpha = 0.01   // nicht 0, damit SceneKit sicher weiter zeichnet
+        deadline = Date().addingTimeInterval(4)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [weak self] in self?.show() }
+    }
+
+    func renderer(_ renderer: SCNSceneRenderer, didRenderScene scene: SCNScene, atTime time: TimeInterval) {
+        guard frames < 5 else { return }
+        frames += 1
+        if frames == 5 { DispatchQueue.main.async { [weak self] in self?.show() } }
+    }
+
+    private func show() {
+        guard let v = view, !shown else { return }
+        if Date() < deadline && Self.cornerIsWhite(v.snapshot()) {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in self?.show() }
+            return
+        }
+        shown = true
+        UIView.animate(withDuration: 0.3) { v.alpha = 1 }
+    }
+
+    /// Oben links liegt nie etwas vom Herz, dort muss das Bild durchsichtig sein
+    private static func cornerIsWhite(_ image: UIImage) -> Bool {
+        guard let corner = image.cgImage?.cropping(to: CGRect(x: 2, y: 2, width: 1, height: 1)) else { return false }
+        var px = [UInt8](repeating: 0, count: 4)
+        guard let c = CGContext(data: &px, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(),
+                                bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return false }
+        c.draw(corner, in: CGRect(x: 0, y: 0, width: 1, height: 1))
+        return px.allSatisfy { $0 > 200 }
     }
 
     /// Herzform als extrudierter Bézier-Pfad mit Fase (wie die ExtrudeGeometry der Web-App).
@@ -130,7 +174,7 @@ final class HeartScene {
             m.metalness.contents = 0.85; m.roughness.contents = 0.22; m.transparency = 0.75
             w.diffuse.contents = c.withAlphaComponent(0.55); ghostAlpha = 0.18; g.diffuse.contents = a2
         case .neon:
-            m.diffuse.contents = UIColor.black; m.emission.contents = UIColor(hex: 0x19ffd1).withAlphaComponent(0.25)
+            m.diffuse.contents = UIColor.black; m.emission.contents = UIColor(hex: 0x064034)   // dunkel, sonst wird das Herz ganz weiß
             m.metalness.contents = 0.3; m.roughness.contents = 0.4
             w.diffuse.contents = c; ghostAlpha = 0.22; g.diffuse.contents = UIColor(hex: 0xff2bd6)
         case .grid:
@@ -149,7 +193,7 @@ final class HeartScene {
             w.diffuse.contents = c.withAlphaComponent(0.9)
         case .circuit:
             m.diffuse.contents = UIColor(hex: 0x14030a); m.metalness.contents = 0.6; m.roughness.contents = 0.35
-            m.emission.contents = c.withAlphaComponent(0.25)
+            m.emission.contents = UIColor(hex: 0x400a0e)
             w.diffuse.contents = c; ghostAlpha = 0.1; g.diffuse.contents = a2
         case .shatter:
             m.diffuse.contents = UIColor(hex: 0x3a0508); m.emission.contents = UIColor(hex: 0xff3a10).withAlphaComponent(0.5)
