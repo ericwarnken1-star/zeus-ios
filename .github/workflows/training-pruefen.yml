@@ -1,0 +1,72 @@
+name: Training auf dem Sperrbildschirm prüfen (Simulator)
+on:
+  push:
+    branches: [training-sperrbildschirm]
+permissions:
+  contents: read
+jobs:
+  training:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]   # GitHub teilt zeitweise nur einen der beiden zu
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Projekt und Simulator-Build
+        run: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "$UDID" > udid.txt
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" build.log | sort -u
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Training abbrechen und retten
+        run: |
+          UDID=$(cat udid.txt); APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          xcrun simctl privacy "$UDID" grant location de.zeushud.app
+          xcrun simctl location "$UDID" start --speed=5 48.1000,11.5000 48.1300,11.5000
+          xcrun simctl launch "$UDID" de.zeushud.app -rescue.test YES -zeus.onboarded YES -zeus.noprompt YES
+          DOCS="$(xcrun simctl get_app_container "$UDID" de.zeushud.app data)/Documents"
+          for i in $(seq 1 60); do [ -s "$DOCS/run-active.json" ] && [ -s "$DOCS/workout-active.json" ] && break; sleep 2; done
+          sleep 25
+          xcrun simctl launch "$UDID" com.apple.Preferences; sleep 8
+          xcrun simctl io "$UDID" screenshot insel.png
+          xcrun simctl spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS "DigiFit Sperrbildschirm"' | tail -5 || true
+          ls -la "$DOCS"
+          pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 2
+          python3 - "$DOCS" <<'PY'
+          import json,sys
+          d=sys.argv[1]
+          r=json.load(open(d+"/run-active.json")); w=json.load(open(d+"/workout-active.json"))
+          print("ZWISCHENSTAND gps %.0f s %.0f m %d Punkte, frei %.0f s" % (r["elapsed"], r["meters"], len(r["route"]), w["elapsed"]))
+          assert len(r["route"]) > 3 and r["meters"] > 50
+          PY
+          xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES -zeus.noprompt YES
+          sleep 15
+          xcrun simctl io "$UDID" screenshot gerettet.png
+          python3 - "$DOCS" <<'PY'
+          import json,os,sys
+          d=sys.argv[1]; l=json.load(open(d+"/workouts.json"))
+          for x in l: print("GERETTET", x["kind"], round(x["end"]-x["start"]), "s", x.get("meters"), "m")
+          assert len(l) == 2, len(l)
+          assert not os.path.exists(d+"/run-active.json") and not os.path.exists(d+"/workout-active.json")
+          PY
+          pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 1; xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES -zeus.noprompt YES; sleep 8
+          python3 -c "import json,sys; n=len(json.load(open(sys.argv[1]))); print('NACH NEUSTART', n); assert n == 2" "$DOCS/workouts.json"
+          xcrun simctl terminate "$UDID" de.zeushud.app || true
+          xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -screen sperrbildschirm -AppleLanguages "(de)" -AppleLocale de_DE; sleep 10
+          xcrun simctl io "$UDID" screenshot anzeige.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-${{ matrix.os }}
+          path: |
+            *.png
+            build.log
