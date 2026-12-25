@@ -30,7 +30,7 @@ struct ZeusApp: App {
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
-                .task { GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await Moderation.shared.load() }
+                .task { let rescued = WorkoutRescue.recover(); GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }
         }
     }
 }

@@ -14,7 +14,7 @@ struct ContentView: View {
     @State private var beatToken = 0
     @ObservedObject private var notes = Notifier.shared
 
-    private let stepGoal = 10_000.0, kcalGoal = 600.0
+    private let kcalGoal = 600.0
     private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
 
     var body: some View {
@@ -131,7 +131,7 @@ struct ContentView: View {
             StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true)
             StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true)
             StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true)
-            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / stepGoal)
+            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)))
             StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000)
             StatTile(title: "Kalorien", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal)
             StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100)

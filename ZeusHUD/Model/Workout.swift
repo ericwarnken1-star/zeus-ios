@@ -39,6 +39,7 @@ final class WorkoutSession: ObservableObject {
 
     private var timer: Timer?
     private var lastTick = Date()
+    private var lastSnap = Date()
     private var pausedTotal: TimeInterval = 0
     private var startSteps: Int?
     private var startMeters: Double?
@@ -57,20 +58,32 @@ final class WorkoutSession: ObservableObject {
     var maxSeen: Int? { samples.map(\.v).max().map(Int.init) }
 
     func begin(steps: Int?, meters: Double?) {
-        start = Date(); lastTick = Date(); elapsed = 0; pausedTotal = 0
+        start = Date(); lastTick = Date(); lastSnap = Date(); elapsed = 0; pausedTotal = 0
         samples = []; zoneSeconds = [:]; kcal = 0; fallbackKcal = 0; result = ""
         startSteps = steps; startMeters = meters
         running = true; paused = false
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tickClock() }
     }
 
-    func togglePause() { paused.toggle() }
+    func togglePause() { paused.toggle(); if paused { snapshot() } }
+
+    /// Zwischenstand sichern, falls iOS die App während des Trainings beendet
+    private func snapshot() {
+        guard running, let s = start else { return }
+        lastSnap = Date()
+        var dist: Double?
+        if let a = startMeters, let b = WatchManager.current?.meters, b > a { dist = b - a }
+        let id = sport.id, e = elapsed, h = samples, now = lastSnap, m = dist
+        let k = kcal < 1 ? sport.met * Double(weight) * elapsed / 3600 : kcal
+        WorkoutRescue.save(WorkoutRescue.free) { ActiveWorkout(sport: id, start: s, savedAt: now, elapsed: e, kcal: k, meters: m, hr: h) }
+    }
 
     private func tickClock() {
         let now = Date(), dt = now.timeIntervalSince(lastTick)
         lastTick = now
         if paused { pausedTotal += dt; return }
         elapsed += dt
+        if now.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
     }
 
     /// Vom WatchManager bei jedem Live-Puls aufgerufen
@@ -101,6 +114,7 @@ final class WorkoutSession: ObservableObject {
         Task { @MainActor in
             // Zuerst in der App speichern, Apple Health danach getrennt
             WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init))
+            WorkoutRescue.clear(WorkoutRescue.free)
             Badges.shared.record(.workout)
             Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
             Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(end.timeIntervalSince(s)), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))

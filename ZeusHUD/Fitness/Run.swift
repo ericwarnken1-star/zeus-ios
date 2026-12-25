@@ -54,12 +54,24 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     }
 
     private var afterPause = false
+    private var lastSnap = Date()
+
+    /// Zwischenstand sichern, falls iOS die App während des Trainings beendet
+    private func snapshot() {
+        guard running, let s = start else { return }
+        lastSnap = Date()
+        let id = sport.id, e = elapsed, k = kcal, m = meters, h = hr, r = route, sp = splits, l = shareLive, now = lastSnap
+        WorkoutRescue.save(WorkoutRescue.gps) {
+            ActiveWorkout(sport: id, start: s, savedAt: now, elapsed: e, kcal: k, meters: m, hr: h,
+                          route: r.map { ActiveWorkout.Point($0) }, splits: sp, live: l)
+        }
+    }
 
     func begin() {
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         if lm.authorizationStatus == .denied || lm.authorizationStatus == .restricted { authDenied = true; return }
         route = []; meters = 0; elapsed = 0; splits = []; hr = []; lastSplitAt = 0; result = ""
-        start = Date(); lastTick = Date()
+        start = Date(); lastTick = Date(); lastSnap = Date()
         running = true; paused = false
         lm.allowsBackgroundLocationUpdates = true
         lm.showsBackgroundLocationIndicator = true
@@ -73,6 +85,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         paused.toggle()
         lastTick = Date()
         if !paused { afterPause = true }
+        if paused { snapshot() }
         if paused { lm.stopUpdatingLocation() } else { lm.startUpdatingLocation() }
     }
 
@@ -80,6 +93,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         guard running, !paused else { return }
         elapsed += Date().timeIntervalSince(lastTick)
         lastTick = Date()
+        if lastTick.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
         if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
         if voiceZones, let b = bpmSource() { coachZone(b) }
         if Int(elapsed) > 0 && Int(elapsed) % 600 == 0 && intervals.isEmpty {
@@ -155,7 +169,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lm.stopUpdatingLocation()
         running = false
         if shareLive { shareLive = false }
-        guard let s = start, elapsed > 30 else { result = "Zu kurz, nicht gespeichert."; return }
+        guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); result = "Zu kurz, nicht gespeichert."; return }
         let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport
         result = "Speichere…"
         say("Training beendet")
@@ -164,6 +178,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             let hrs = samples.map(\.v)
             let avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count)
             WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max())
+            WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
             if let done = self.onSaved { done() }
             var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", dist / 1000, Int(self.elapsed / 60), Int(energy))
