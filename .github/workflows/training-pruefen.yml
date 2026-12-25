@@ -23,6 +23,8 @@ jobs:
       - name: Training abbrechen und retten
         run: |
           UDID=$(cat udid.txt); APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          # Ohne Signatur startet iOS die Widget-Erweiterung womöglich nicht
+          for X in "$APP"/PlugIns/*.appex; do codesign --force --sign - --timestamp=none "$X"; done; codesign --force --sign - --timestamp=none "$APP"
           xcrun simctl boot "$UDID" || true
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP"
@@ -33,7 +35,11 @@ jobs:
           for i in $(seq 1 60); do [ -s "$DOCS/run-active.json" ] && [ -s "$DOCS/workout-active.json" ] && break; sleep 2; done
           sleep 25
           xcrun simctl launch "$UDID" com.apple.Preferences; sleep 8
-          xcrun simctl io "$UDID" screenshot insel.png
+          xcrun simctl io "$UDID" screenshot insel.png; sleep 30; xcrun simctl io "$UDID" screenshot insel2.png
+          echo "== Systemprotokoll zur Anzeige"
+          xcrun simctl spawn "$UDID" log show --last 8m --style compact --info --predicate '(process IN {"chronod","liveactivitiesd","SpringBoard","DigiFitWidgets","pkd"}) AND (eventMessage CONTAINS[c] "zeushud" OR process == "DigiFitWidgets")' > anzeige.log || true
+          wc -l anzeige.log; grep -iE "error|fail|fault|denied|crash|invalid|archive" anzeige.log | cut -c1-400 | sort -u -k4 | tail -50; echo "== Ende"; tail -30 anzeige.log | cut -c1-300
+          ls -la ~/Library/Logs/DiagnosticReports | grep -iE "digifit|zeus" || echo "keine Abstürze"
           xcrun simctl spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS "DigiFit Sperrbildschirm"' | tail -5 || true
           ls -la "$DOCS"
           pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 2
@@ -61,7 +67,7 @@ jobs:
           xcrun simctl io "$UDID" screenshot anzeige.png
       - name: Bilder klein ins Protokoll
         run: |
-          for n in insel anzeige; do
+          for n in insel insel2 anzeige; do
             sips -Z 1300 -s format jpeg -s formatOptions 70 "$n.png" --out "$n.jpg" >/dev/null
             echo "@@$n"; base64 -i "$n.jpg" | fold -w 1000; echo
           done
@@ -73,3 +79,4 @@ jobs:
           path: |
             *.png
             build.log
+            anzeige.log
