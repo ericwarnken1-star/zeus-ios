@@ -100,6 +100,15 @@ struct LiftLogger: View {
                         SectionTitle(text: "Verlauf (Maximum)")
                         HRChart(values: pts).frame(height: 90)
                     }
+                    SectionTitle(text: "So geht's")
+                    Panel {
+                        VStack(alignment: .leading, spacing: 6) {
+                            ExercisePicture(exercise: exercise)
+                            Text("Wofür: \(exercise.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
+                            ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
+                            if !exercise.tip.isEmpty { Text(exercise.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                        }
+                    }
                 }
                 .padding(16)
             }
@@ -204,7 +213,8 @@ struct StrengthView: View {
 
     private func exerciseRow(_ ex: Exercise) -> some View {
         Button { picked = ex } label: {
-            HStack {
+            HStack(spacing: 12) {
+                ExerciseStill(id: ex.id).frame(width: 64)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(ex.name).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
                     Text(ex.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim)

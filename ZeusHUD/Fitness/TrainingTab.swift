@@ -117,8 +117,10 @@ struct MiniPlayer: View {
                     Spacer()
                 } else {
                     Text(ex.name).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
-                    Text("\(left)").font(HUDFont.display(96, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 14)
+                    Text("\(left)").font(HUDFont.display(64, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 14)
                     if let b = w.bpm { Text("\(b) BPM").font(HUDFont.mono(14)).foregroundColor(pal.hot) }
+                    // gibt auf kleinen iPhones als Erstes Platz ab
+                    ExercisePicture(exercise: ex).id(ex.id).frame(minHeight: 80, maxHeight: 210).layoutPriority(-1)
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: ex.muscles)
@@ -203,7 +205,7 @@ struct GymView: View {
     @State private var tip = ""
     @State private var busy = false
     @State private var selected: Equipment?
-    @State private var showKey = false
+    @State private var logEx: Exercise?
 
     var body: some View {
         Group {
@@ -221,18 +223,16 @@ struct GymView: View {
                             Image(uiImage: photo).resizable().scaledToFit().frame(maxHeight: 200).clipShape(ChamferShape())
                             if busy { ProgressView().tint(pal.accent) }
                             if !matches.isEmpty {
-                                Label2(text: "Erkannt (\(source)) – tippen zum Öffnen")
+                                Label2(text: "Erkannt (\(source))")
                                 if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(Palette.text) }
-                                ForEach(matches) { m in
-                                    Button(m.equipment.name) { selected = m.equipment }.buttonStyle(HUDButtonStyle(active: true))
-                                }
+                                if let best = matches.first?.equipment { result(best) }
                             } else if !busy {
                                 Text("Nicht sicher erkannt. Wähl das Gerät unten aus der Liste.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
                             }
                         }
                         SectionTitle(text: "Alle Geräte")
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
-                            ForEach(Catalog.equipment) { e in Button(e.name) { selected = e }.buttonStyle(HUDButtonStyle()) }
+                            ForEach(Catalog.equipment) { e in EquipmentTile(equipment: e) { selected = e } }
                         }
                         Text("Bist du angemeldet und hast der KI zugestimmt, erkennt der Coach das Gerät und erklärt es dir. Sonst erkennt das iPhone es selbst, ohne dass das Foto das Gerät verlässt.")
                             .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -242,6 +242,28 @@ struct GymView: View {
             }
             .sheet(isPresented: $camera) { CameraPicker { img in photo = img; analyse(img) }.ignoresSafeArea() }
             .sheet(item: $selected) { EquipmentDetail(equipment: $0).environment(\.palette, pal) }
+            .sheet(item: $logEx) { ex in ProGate("Kraft-Logbuch") { LiftLogger(exercise: ex) }.environment(\.palette, pal) }
+            .onAppear {
+                // Bildschirmfotos: Scan-Ergebnis ohne Kamera zeigen
+                guard Screenshots.active, matches.isEmpty, let ids = UserDefaults.standard.string(forKey: "gym.test") else { return }
+                photo = UIGraphicsImageRenderer(size: CGSize(width: 400, height: 160)).image { c in UIColor.darkGray.setFill(); c.fill(CGRect(x: 0, y: 0, width: 400, height: 160)) }
+                matches = ids.split(separator: ",").compactMap { id in Catalog.equipment.first { $0.id == id }.map { GymVision.Match(equipment: $0, score: 1) } }
+                source = "iPhone-Erkennung"
+            }
+        }
+    }
+
+    /// Wahrscheinlichstes Gerät gleich mit allen Übungen, die anderen Vorschläge darunter
+    @ViewBuilder private func result(_ best: Equipment) -> some View {
+        SectionTitle(text: best.name)
+        Text(best.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim).frame(maxWidth: .infinity, alignment: .leading)
+        PictureHint()
+        ForEach(best.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } }
+        if matches.count > 1 {
+            SectionTitle(text: "Doch ein anderes Gerät?")
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
+                ForEach(matches.dropFirst()) { m in EquipmentTile(equipment: m.equipment) { selected = m.equipment } }
+            }
         }
     }
 
@@ -270,19 +292,8 @@ struct EquipmentDetail: View {
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     Text(equipment.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim)
-                    ForEach(equipment.exercises) { ex in
-                        Panel {
-                            VStack(alignment: .leading, spacing: 6) {
-                                Text(ex.name).font(HUDFont.display(15)).foregroundColor(pal.accent)
-                                Text("Muskeln: \(ex.muscles)").font(HUDFont.mono(11)).foregroundColor(Palette.text)
-                                Text("Wofür: \(ex.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
-                                ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
-                                if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                                Text("Empfehlung: 3 Sätze à 8–12 Wiederholungen, 60–90 s Pause.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button("Sätze eintragen") { logEx = ex }.buttonStyle(HUDButtonStyle(active: true))
-                            }
-                        }
-                    }
+                    PictureHint()
+                    ForEach(equipment.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } }
                 }
                 .padding(16)
             }

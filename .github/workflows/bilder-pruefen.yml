@@ -1,0 +1,48 @@
+name: Übungsbilder prüfen (Simulator)
+on:
+  push:
+    branches: [uebungsbilder]
+permissions:
+  contents: read
+jobs:
+  bilder:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bauen
+        run: |
+          brew install xcodegen >/dev/null 2>&1 || true
+          xcodegen generate
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone 1[5-9] Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcodebuild -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release -destination "id=$UDID" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" build.log | sort -u
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Bildschirmfotos
+        run: |
+          APP=$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)
+          SMALL=$(xcrun simctl create klein "iPhone SE (3rd generation)" || true)
+          mkdir -p shots
+          for U in "$UDID" "$SMALL"; do
+            [ -n "$U" ] || continue
+            xcrun simctl boot "$U" || true; xcrun simctl bootstatus "$U" -b; xcrun simctl install "$U" "$APP"
+          done
+          shot() { # Gerät Name Argumente
+            xcrun simctl terminate "$1" de.zeushud.app 2>/dev/null || true
+            xcrun simctl launch "$1" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $3
+            for i in 1 2 3 4; do sleep 8; xcrun simctl io "$1" screenshot "shots/$2.png" 2>/dev/null; [ "$(stat -f %z "shots/$2.png")" -gt 200000 ] && break; done
+          }
+          shot "$UDID" warm "-screen gym -zeus.design glas"; sleep 15; rm shots/warm.png
+          shot "$UDID" scan "-screen gym -gym.test latpull,cable,rower -zeus.design glas"
+          shot "$UDID" scan-hell "-screen gym -gym.test rower,latpull -zeus.design hell"
+          shot "$UDID" geraete "-screen gym -zeus.design glas"
+          shot "$UDID" langhantel "-screen gym-geraet -zeus.design glas"
+          shot "$UDID" mini "-screen gym-mini -zeus.design glas"
+          [ -n "$SMALL" ] && shot "$SMALL" klein-mini "-screen gym-mini -zeus.design glas"
+          [ -n "$SMALL" ] && shot "$SMALL" klein-scan "-screen gym -gym.test latpull,cable -zeus.design cyber"
+          for f in shots/*.png; do sips -Z 1300 -s format jpeg -s formatOptions 75 "$f" --out "${f%.png}.jpg" >/dev/null; rm "$f"; done; ls -la shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: "shots/*\nbuild.log" }
