@@ -30,7 +30,16 @@ struct ZeusApp: App {
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
-                .task { let rescued = WorkoutRescue.recover(); GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }
+                .task {
+                    let rescued = WorkoutRescue.recover()
+                    #if targetEnvironment(simulator)
+                    // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
+                    if UserDefaults.standard.bool(forKey: "rescue.test") {
+                        RunSession.shared.begin()
+                        watch.workout.begin(steps: nil, meters: nil)
+                    }
+                    #endif
+                    GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }
         }
     }
 }
