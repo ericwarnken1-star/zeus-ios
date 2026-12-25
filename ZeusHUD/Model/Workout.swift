@@ -63,9 +63,14 @@ final class WorkoutSession: ObservableObject {
         startSteps = steps; startMeters = meters
         running = true; paused = false
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tickClock() }
+        LiveWorkout.free.start(sport, meters: nil)
     }
 
-    func togglePause() { paused.toggle(); if paused { snapshot() } }
+    private func showLive(now: Bool = false) {
+        LiveWorkout.free.update(elapsed: elapsed, paused: paused, bpm: WatchManager.current?.bpm, meters: nil, speed: nil, kcal: kcal, now: now)
+    }
+
+    func togglePause() { paused.toggle(); if paused { snapshot() }; if running { showLive(now: true) } }
 
     /// Zwischenstand sichern, falls iOS die App während des Trainings beendet
     private func snapshot() {
@@ -84,6 +89,7 @@ final class WorkoutSession: ObservableObject {
         if paused { pausedTotal += dt; return }
         elapsed += dt
         if now.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
+        showLive()
     }
 
     /// Vom WatchManager bei jedem Live-Puls aufgerufen
@@ -110,6 +116,7 @@ final class WorkoutSession: ObservableObject {
         let hrSamples = samples
         if kcal < 1 { kcal = fallbackKcal > 0 ? fallbackKcal : sport.met * Double(weight) * elapsed / 3600 }
         let energy = kcal, sp = self.sport
+        LiveWorkout.free.end(saved: true, elapsed: elapsed, avg: avgHR, kcal: energy)
         result = "Speichere Training…"
         Task { @MainActor in
             // Zuerst in der App speichern, Apple Health danach getrennt

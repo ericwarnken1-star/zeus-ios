@@ -30,8 +30,10 @@ struct ZeusApp: App {
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
+                .onOpenURL { openWorkout($0) }
                 .task {
                     let rescued = WorkoutRescue.recover()
+                    LiveWorkout.clearOld()
                     #if targetEnvironment(simulator)
                     // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
                     if UserDefaults.standard.bool(forKey: "rescue.test") {
@@ -42,6 +44,16 @@ struct ZeusApp: App {
                     GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }
         }
     }
+}
+
+/// Antippen der Anzeige auf dem Sperrbildschirm öffnet das laufende Training
+@MainActor private func openWorkout(_ url: URL) {
+    guard url.scheme == "digifit" else { return }
+    // Ist schon ein Fenster offen (meist das Training selbst), nichts darüberlegen
+    let root = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first { $0.isKeyWindow } }.first?.rootViewController
+    guard root?.presentedViewController == nil else { return }
+    if url.host == "gps", RunSession.shared.running { Router.shared.cover = .gps }
+    if url.host == "training", WatchManager.current?.workout.running == true { Router.shared.cover = .training }
 }
 
 /// Fünf Bereiche mit eigener Leiste unten: Training, Essen, Home (Herz), Coach, Mehr
@@ -97,6 +109,7 @@ enum Screenshots {
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
         case "run": RunView()
+        case "sperrbildschirm": LockscreenPreview()
         case "import": ImportView()
         case "account": AccountView()
         case "gym": GymView()

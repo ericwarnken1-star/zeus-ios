@@ -140,5 +140,6 @@ struct DigiFitWidgets: WidgetBundle {
     var body: some Widget {
         PulseWidget()
         StepsWidget()
+        if #available(iOSApplicationExtension 16.2, *) { WorkoutLive() }
     }
 }

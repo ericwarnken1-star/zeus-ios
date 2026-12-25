@@ -44,6 +44,7 @@ struct WorkoutView: View {
                 .sheet(isPresented: $pickSport) { SportPicker(selected: $session.sport).environment(\.palette, pal) }
             Panel {
                 VStack(alignment: .leading, spacing: 10) {
+                    LockscreenToggle()
                     Stepper(value: $session.age, in: 10...99) { Text("Alter: \(session.age) (max. Puls \(session.maxHR))").font(HUDFont.body(16)) }
                     Stepper(value: $session.weight, in: 30...200) { Text("Gewicht: \(session.weight) kg").font(HUDFont.body(16)) }
                     Text("Daraus berechnet die App Pulszonen und Kalorien. Das Training wird mit Pulsverlauf als Workout in Apple Health gespeichert.")

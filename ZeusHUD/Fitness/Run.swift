@@ -67,6 +67,22 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         }
     }
 
+    /// Tempo passend zur Sportart, für den Sperrbildschirm
+    private var speedText: String? {
+        guard meters > 50, elapsed > 0 else { return nil }
+        let mps = meters / elapsed
+        func n(_ v: Double, _ unit: String) -> String { String(format: "%.1f ", locale: Locale(identifier: "de_DE"), v) + unit }
+        switch sport.speed {
+        case .pace: return paceText(pace) + " /km"
+        case .pace100m: return paceText(pace.map { $0 / 10 }) + " /100 m"
+        case .knots: return n(mps * 1.943844, "kn")
+        case .kmh, .none: return n(mps * 3.6, "km/h")
+        }
+    }
+    private func showLive(now: Bool = false) {
+        LiveWorkout.gps.update(elapsed: elapsed, paused: paused, bpm: bpmSource(), meters: meters, speed: speedText, kcal: kcal, now: now)
+    }
+
     func begin() {
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         if lm.authorizationStatus == .denied || lm.authorizationStatus == .restricted { authDenied = true; return }
@@ -78,6 +94,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lm.pausesLocationUpdatesAutomatically = false
         lm.startUpdatingLocation()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tick() }
+        LiveWorkout.gps.start(sport, meters: 0)
         say("\(sport.name) gestartet")
     }
 
@@ -86,6 +103,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lastTick = Date()
         if !paused { afterPause = true }
         if paused { snapshot() }
+        showLive(now: true)
         if paused { lm.stopUpdatingLocation() } else { lm.startUpdatingLocation() }
     }
 
@@ -94,6 +112,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         elapsed += Date().timeIntervalSince(lastTick)
         lastTick = Date()
         if lastTick.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
+        showLive()
         if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
         if voiceZones, let b = bpmSource() { coachZone(b) }
         if Int(elapsed) > 0 && Int(elapsed) % 600 == 0 && intervals.isEmpty {
@@ -169,8 +188,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lm.stopUpdatingLocation()
         running = false
         if shareLive { shareLive = false }
-        guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); result = "Zu kurz, nicht gespeichert."; return }
+        guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false); result = "Zu kurz, nicht gespeichert."; return }
         let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport
+        let mean = samples.isEmpty ? nil : Int(samples.map(\.v).reduce(0, +) / Double(samples.count))
+        LiveWorkout.gps.end(saved: true, elapsed: elapsed, meters: dist, speed: speedText, avg: mean, kcal: energy)
         result = "Speichere…"
         say("Training beendet")
         Task { @MainActor in
@@ -405,6 +426,7 @@ struct RunView: View {
         } else {
             Panel {
                 VStack(alignment: .leading, spacing: 8) {
+                    LockscreenToggle()
                     Toggle(isOn: $run.voiceZones) { Text("Sprach-Coach: Pulszonen ansagen").font(HUDFont.body(15)) }.tint(pal.accent)
                     if Cloud.shared.loggedIn {
                         Toggle(isOn: $run.shareLive) {

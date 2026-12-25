@@ -17,6 +17,7 @@ targets:
     platform: iOS
     sources:
       - path: ZeusHUD
+      - path: Shared
     entitlements:
       path: ZeusHUD/ZeusHUD.entitlements
       properties:
@@ -35,6 +36,7 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
+        NSSupportsLiveActivities: true
         UIApplicationSupportsIndirectInputEvents: true
         UIStatusBarStyle: UIStatusBarStyleLightContent
         UIUserInterfaceStyle: Dark
@@ -72,6 +74,7 @@ targets:
     platform: iOS
     sources:
       - path: ZeusWidgets
+      - path: Shared
     entitlements:
       path: ZeusWidgets/ZeusWidgets.entitlements
       properties:
