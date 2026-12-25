@@ -21,7 +21,12 @@ final class LiveWorkout {
         guard #available(iOS 16.2, *), Self.enabled, !Screenshots.active, ActivityAuthorizationInfo().areActivitiesEnabled else { return }
         timerStart = Date(); last = Date()
         let a = WorkoutAttributes(sport: sport.name, icon: sport.icon, gps: isGPS)
-        id = try? Activity.request(attributes: a, content: content(State(timerStart: timerStart, elapsed: 0, meters: meters))).id
+        do {
+            id = try Activity.request(attributes: a, content: content(State(timerStart: timerStart, elapsed: 0, meters: meters))).id
+        } catch {
+            id = nil
+            NSLog("DigiFit Sperrbildschirm: Anzeige nicht gestartet: %@", "\(error)")
+        }
     }
 
     /// Höchstens alle 5 Sekunden, bei Pause und Weiter sofort
@@ -49,6 +54,14 @@ final class LiveWorkout {
         let old = Activity<WorkoutAttributes>.activities.filter { !keep.contains($0.id) }
         Task { for a in old { await a.end(nil, dismissalPolicy: .immediate) } }
     }
+
+    #if targetEnvironment(simulator)
+    /// Für den Prüf-Ablauf: steht im Geräteprotokoll
+    static func logState() {
+        guard #available(iOS 16.2, *) else { return }
+        NSLog("DigiFit Sperrbildschirm: erlaubt %d, aktiv %d", ActivityAuthorizationInfo().areActivitiesEnabled ? 1 : 0, Activity<WorkoutAttributes>.activities.count)
+    }
+    #endif
 
     private func state(_ elapsed: TimeInterval, _ paused: Bool, _ bpm: Int?, _ meters: Double?, _ speed: String?, _ kcal: Double) -> State {
         // Kleine Abweichungen nicht übernehmen, sonst springt die Uhr

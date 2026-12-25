@@ -37,8 +37,11 @@ struct ZeusApp: App {
                     #if targetEnvironment(simulator)
                     // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
                     if UserDefaults.standard.bool(forKey: "rescue.test") {
+                        // iOS erlaubt die Sperrbildschirm-Anzeige erst, wenn die App wirklich im Vordergrund ist
+                        try? await Task.sleep(nanoseconds: 3_000_000_000)
                         RunSession.shared.begin()
                         watch.workout.begin(steps: nil, meters: nil)
+                        LiveWorkout.logState()
                     }
                     #endif
                     GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }

@@ -44,6 +44,9 @@ final class Notifier: ObservableObject {
     }
 
     func requestPermission() {
+        #if targetEnvironment(simulator)
+        if UserDefaults.standard.bool(forKey: "zeus.noprompt") { return }   // Prüf-Ablauf: die Abfrage verdeckt sonst das Bild
+        #endif
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in }
     }
 

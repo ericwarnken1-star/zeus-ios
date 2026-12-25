@@ -246,12 +246,13 @@ workflows:
           xcrun simctl install "$UDID" "$APP"
           xcrun simctl privacy "$UDID" grant location de.zeushud.app
           xcrun simctl location "$UDID" start --speed=5 48.1000,11.5000 48.1300,11.5000
-          xcrun simctl launch "$UDID" de.zeushud.app -rescue.test YES -zeus.onboarded YES
+          xcrun simctl launch "$UDID" de.zeushud.app -rescue.test YES -zeus.onboarded YES -zeus.noprompt YES
           DOCS="$(xcrun simctl get_app_container "$UDID" de.zeushud.app data)/Documents"
           for i in $(seq 1 60); do [ -s "$DOCS/run-active.json" ] && [ -s "$DOCS/workout-active.json" ] && break; sleep 2; done
           sleep 25
           xcrun simctl launch "$UDID" com.apple.Preferences; sleep 8
           xcrun simctl io "$UDID" screenshot insel.png
+          xcrun simctl spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS "DigiFit Sperrbildschirm"' | tail -5 || true
           ls -la "$DOCS"
           pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 2
           python3 - "$DOCS" <<'PY'
@@ -261,7 +262,7 @@ workflows:
           print("ZWISCHENSTAND gps %.0f s %.0f m %d Punkte, frei %.0f s" % (r["elapsed"], r["meters"], len(r["route"]), w["elapsed"]))
           assert len(r["route"]) > 3 and r["meters"] > 50
           PY
-          xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES
+          xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES -zeus.noprompt YES
           sleep 15
           xcrun simctl io "$UDID" screenshot gerettet.png
           python3 - "$DOCS" <<'PY'
@@ -271,7 +272,7 @@ workflows:
           assert len(l) == 2, len(l)
           assert not os.path.exists(d+"/run-active.json") and not os.path.exists(d+"/workout-active.json")
           PY
-          pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 1; xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES; sleep 8
+          pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 1; xcrun simctl launch "$UDID" de.zeushud.app -zeus.onboarded YES -zeus.noprompt YES; sleep 8
           python3 -c "import json,sys; n=len(json.load(open(sys.argv[1]))); print('NACH NEUSTART', n); assert n == 2" "$DOCS/workouts.json"
           xcrun simctl terminate "$UDID" de.zeushud.app || true
           xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -screen sperrbildschirm -AppleLanguages "(de)" -AppleLocale de_DE; sleep 10
