@@ -252,8 +252,6 @@ workflows:
           sleep 25
           xcrun simctl launch "$UDID" com.apple.Preferences; sleep 8
           xcrun simctl io "$UDID" screenshot insel.png
-          osascript -e 'tell application "Simulator" to activate' -e 'delay 2' -e 'tell application "System Events" to keystroke "l" using command down' || echo "Sperren geht hier nicht"
-          sleep 5; xcrun simctl io "$UDID" screenshot sperre.png
           ls -la "$DOCS"
           pkill -9 -f "ZeusHUD.app/ZeusHUD"; sleep 2
           python3 - "$DOCS" <<'PY'
@@ -280,7 +278,7 @@ workflows:
           xcrun simctl io "$UDID" screenshot anzeige.png
       - name: Bilder klein ins Protokoll
         script: |
-          for n in insel sperre anzeige; do
+          for n in insel anzeige; do
             sips -Z 1000 -s format jpeg -s formatOptions 60 "$n.png" --out "$n.jpg" >/dev/null
             echo "@@$n"; base64 -i "$n.jpg" | fold -w 1000; echo
           done
