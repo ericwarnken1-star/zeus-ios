@@ -6,11 +6,7 @@ permissions:
   contents: read
 jobs:
   training:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-15, macos-15-intel]   # GitHub teilt zeitweise nur einen der beiden zu
-    runs-on: ${{ matrix.os }}
+    runs-on: macos-15-intel   # macos-15 wird zeitweise nicht zugeteilt
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -63,10 +59,17 @@ jobs:
           xcrun simctl terminate "$UDID" de.zeushud.app || true
           xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -screen sperrbildschirm -AppleLanguages "(de)" -AppleLocale de_DE; sleep 10
           xcrun simctl io "$UDID" screenshot anzeige.png
+      - name: Bilder klein ins Protokoll
+        run: |
+          for n in insel anzeige; do
+            sips -Z 1300 -s format jpeg -s formatOptions 70 "$n.png" --out "$n.jpg" >/dev/null
+            echo "@@$n"; base64 -i "$n.jpg" | fold -w 1000; echo
+          done
+          echo "@@ende"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: bilder-${{ matrix.os }}
+          name: bilder
           path: |
             *.png
             build.log
