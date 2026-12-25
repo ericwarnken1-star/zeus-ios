@@ -191,26 +191,43 @@ workflows:
           }
           # Der erste Start im frischen Simulator dauert lange, dieses Bild zählt nicht
           shot warm "-zeus.tab 0 -zeus.design glas"; sleep 15; rm shots/warm.png
-          shot glas-home "-zeus.tab 0 -zeus.design glas"
-          shot glas-konto "-screen account -zeus.design glas"
-          shot hell-konto "-screen account -zeus.design hell"
-          shot cyber-konto "-screen account -zeus.design cyber"
-          shot glas-essen "-zeus.tab 2 -zeus.design glas"
-          shot glas-blutdruck "-screen blutdruck -zeus.design glas"
-          # Testfoto aus dem frei lizenzierten Datensatz (CC BY 4.0), nicht im Repo
-          curl -fsSL -o "$CM_BUILD_DIR/foto.jpg" "https://raw.githubusercontent.com/lixiaoqingnnz/Blood-pressure-monitor-OCR/f4b4fdf6a7c077f7a1745d6b93b8e6c405e79880/yolov8-obb/image/0002949_microlife-a2-classic-blood-pressure-monitor_510.jpeg"
-          OUT="$CM_BUILD_DIR/gelesen.txt"; rm -f "$OUT"
-          shot glas-blutdruck-foto "-screen blutdruck-foto -zeus.design glas -bp.photo $CM_BUILD_DIR/foto.jpg -bp.out $OUT"
-          for i in $(seq 1 45); do [ -s "$OUT" ] && break; sleep 2; done
-          sleep 2; xcrun simctl io "$UDID" screenshot shots/glas-blutdruck-foto.png
-          echo "GELESEN: $(cat "$OUT" 2>/dev/null || echo nichts)"
-          grep -q "^129/78/75 " "$OUT" || echo "Lesetest: erwartet 129/78/75"
+          cat > weiss.py <<'PY'
+          import sys, struct
+          b = open(sys.argv[1], 'rb').read()
+          off = struct.unpack('<I', b[10:14])[0]; w, h = struct.unpack('<ii', b[18:26]); bpp = struct.unpack('<H', b[28:30])[0] // 8
+          st = (w * bpp + 3) // 4 * 4; n = t = 0
+          for y in range(abs(h)):
+              for x in range(w):
+                  p = off + y * st + x * bpp; t += 1; n += min(b[p:p + 3]) > 245
+          print(100 * n // t)
+          PY
+          # Je Lauf frisch installiert, damit der Speicher für fertige Grafik-Programme leer ist. Erst alle Bilder, dann auswerten.
+          for l in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            V=mit; A=""; if [ $((l % 2)) = 1 ]; then V=ohne; A="-heart.nofade YES"; fi
+            xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+            xcrun simctl uninstall "$UDID" de.zeushud.app; xcrun simctl install "$UDID" "$APP"
+            OUT="$CM_BUILD_DIR/zeiten.txt"; rm -f "$OUT" x-*.png
+            xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -zeus.tab 0 -zeus.design glas -heart.out "$OUT" $A >/dev/null
+            sleep 2
+            for i in $(seq 10 32); do xcrun simctl io "$UDID" screenshot "x-$i.png" 2>/dev/null || true; date +%S > "x-$i.txt"; done
+            Z=""
+            for i in $(seq 10 32); do
+              sips -Z 300 "x-$i.png" --out k.png >/dev/null; sips -c 52 100 --cropOffset 62 19 k.png --out h.png >/dev/null; sips -s format bmp h.png --out h.bmp >/dev/null
+              W=$(python3 weiss.py h.bmp); Z="$Z $(cat x-$i.txt):$W"
+              if [ "$W" -gt 60 ]; then cp k.png "shots/start-$V-$l-$i.png"; fi
+            done
+            echo "LAUF $l $V weiss%:$Z"; echo "  App: $(cat "$OUT" 2>/dev/null || true)"
+          done
+          xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
+          xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -screen herzen
+          sleep 35; xcrun simctl io "$UDID" screenshot "shots/herzen-neu.png" 2>/dev/null
       - name: Bilder klein ins Protokoll
         script: |
           # Kleine Fassungen als Text, damit man sie ohne Download im Protokoll ansehen kann
           for f in shots/*.png; do
             n=$(basename "$f" .png)
-            sips -Z 1000 -s format jpeg -s formatOptions 72 "$f" --out "$n.jpg" >/dev/null
+            Z=1000; case $n in start-*) Z=300;; esac
+            sips -Z $Z -s format jpeg -s formatOptions 72 "$f" --out "$n.jpg" >/dev/null
             echo "@@$n"
             base64 -i "$n.jpg" | fold -w 1000
             echo

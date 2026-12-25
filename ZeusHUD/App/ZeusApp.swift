@@ -85,6 +85,12 @@ enum Screenshots {
         switch s {
         case "hud": ContentView(style: style)
         case "progress": ProgressTab()
+        case "herzen":
+            LazyVGrid(columns: [GridItem(), GridItem()]) {
+                ForEach(HeartStyle.allCases) { h in
+                    VStack { HeartView(style: h, bpm: 60).frame(height: 160); Text(h.label).foregroundColor(.white) }
+                }
+            }.frame(maxWidth: .infinity, maxHeight: .infinity).background(LinearGradient(colors: [Color(hex: 0x0b1a55), Color(hex: 0x6a4fc4)], startPoint: .top, endPoint: .bottom))
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
         case "run": RunView()

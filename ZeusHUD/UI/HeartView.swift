@@ -16,7 +16,7 @@ struct HeartView: UIViewRepresentable {
         v.isPlaying = true
         v.allowsCameraControl = false
         v.preferredFramesPerSecond = 60
-        context.coordinator.fadeIn(v)
+        if UserDefaults.standard.bool(forKey: "heart.nofade") { v.delegate = context.coordinator; context.coordinator.probe(v) } else { context.coordinator.fadeIn(v) }
         context.coordinator.apply(style)
         context.coordinator.setBPM(bpm)
         return v
@@ -106,8 +106,24 @@ final class HeartScene: NSObject, SCNSceneRendererDelegate {
         if frames == 5 { DispatchQueue.main.async { [weak self] in self?.show() } }
     }
 
+    /// Nur Test: Ecke alle 0,2 s prüfen, ohne auszublenden
+    func probe(_ v: SCNView) {
+        view = v
+        Self.note("Start")
+        for i in 1...25 { DispatchQueue.main.asyncAfter(deadline: .now() + Double(i) * 0.2) { [weak v] in
+            guard let v else { return }
+            Self.note(Self.cornerIsWhite(v.snapshot()) ? "WEISS" : "ok")
+        } }
+    }
+    static var log: [String] = []
+    static func note(_ t: String) {
+        log.append(String(format: "%.2f:%@", Date().timeIntervalSince1970.truncatingRemainder(dividingBy: 100), t))
+        if let o = UserDefaults.standard.string(forKey: "heart.out") { try? log.joined(separator: " ").write(toFile: o, atomically: true, encoding: .utf8) }
+    }
+
     private func show() {
         guard let v = view, !shown else { return }
+        Self.note("zeigen? \(Self.cornerIsWhite(v.snapshot()) ? "WEISS" : "ok") Bilder \(frames)")
         if Date() < deadline && Self.cornerIsWhite(v.snapshot()) {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in self?.show() }
             return
