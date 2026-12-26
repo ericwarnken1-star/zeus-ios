@@ -279,12 +279,15 @@ final class MealPlans: ObservableObject {
         let units: Set<String> = ["g", "ml", "Stück", "EL", "TL"]
         let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
         let done = Set(items(w, r).filter { s.checked.contains($0.id) }.map { stem($0.name) })
-        let list = w.meals.flatMap { m in m.ingredients.map { (day: m.day, i: $0) } }
-            .filter { $0.i.amount > 0 && units.contains($0.i.unit) && !done.contains(stem($0.i.name)) }.prefix(600)
-            .map { x -> [String: Any] in
-                ["tag": f.string(from: date(w, x.day)), "name": x.i.name.trimmingCharacters(in: .whitespaces), "amount": (x.i.amount * 100).rounded() / 100, "unit": x.i.unit]
+        var list: [[String: Any]] = []
+        for m in w.meals {
+            let day = f.string(from: date(w, m.day))
+            for i in m.ingredients where i.amount > 0 && units.contains(i.unit) && !done.contains(stem(i.name)) {
+                let amount = (i.amount * 100).rounded() / 100
+                list.append(["tag": day, "name": i.name.trimmingCharacters(in: .whitespaces), "amount": amount, "unit": i.unit])
             }
-        return ["von": f.string(from: w.start), "tage": 7, "items": list]
+        }
+        return ["von": f.string(from: w.start), "tage": 7, "items": Array(list.prefix(600))]
     }
 
     #if targetEnvironment(simulator)
