@@ -1,0 +1,34 @@
+name: Wecker und Medikamente prüfen
+on:
+  push:
+    branches: [wecker-medis-pause]
+permissions:
+  contents: read
+concurrency:
+  group: wecker
+  cancel-in-progress: true
+jobs:
+  regeln:   # ohne Mac
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: swiftc -parse $(find ZeusHUD -name '*.swift')
+      - name: Wecker-Regeln
+        run: |
+          # Bluetooth gibt es unter Linux nicht, das Protokoll braucht davon nur die Kennungen
+          { echo 'struct CBUUID: Hashable { init(string: String) {} }'; sed '/^import CoreBluetooth/d' ZeusHUD/BLE/FitCloudProtocol.swift; } > FC.swift
+          swiftc FC.swift ZeusHUD/Model/Models.swift ZeusHUD/BLE/AlarmSync.swift tests/wecker/main.swift -o pruefen && ./pruefen
+  iphone:   # App bauen, Bilder machen
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: BILDER=tests/wecker/bilder.txt scripts/design-bilder.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder
+          path: |
+            shots/*.png
+            build.log

@@ -1,0 +1,2 @@
+wecker -screen hud -zeus.design glas -scroll.y 1000
+wecker-hell -screen hud -zeus.design hell -scroll.y 1000
