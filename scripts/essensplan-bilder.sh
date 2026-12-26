@@ -43,6 +43,9 @@ plan -screen essensplan -zeus.design glas
 vorlieben -screen vorlieben -zeus.design glas
 vorlieben-unten -screen vorlieben -zeus.design glas -scroll.y 1500
 einkauf -screen einkauf -zeus.design glas
+rezepte -screen rezepte -zeus.design glas
+rezepte-hell -screen rezepte -zeus.design hell
+rezepte-cyber -screen rezepte -zeus.design cyber
 plan-hell -screen essensplan -zeus.design hell
 vorlieben-cyber -screen vorlieben -zeus.design cyber
 LISTE

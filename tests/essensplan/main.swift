@@ -7,6 +7,8 @@ func check(_ ok: Bool, _ what: String) { print(ok ? "ok    \(what)" : "FEHLT \(w
     let p = MealPlans.shared, n = NutritionStore.shared
     p.demo()
     let items = MealPlans.items(p.week)
+    check(p.recipes.first?.title == "Omas Lasagne" && p.items.contains { $0.name == "Hackfleisch" && $0.amount == "500 g" }, "Rezept steht auf der Einkaufsliste")
+    p.recipes = []
     func amount(_ s: String) -> String? { items.first { $0.name == s }?.amount }
     check(amount("Hähnchenbrust") == "2,4 kg" && amount("Gurke") == "4 Stück" && amount("Olivenöl") == "7 EL" && amount("Haferdrink") == "3,5 l", "Mengen der Woche zusammengezählt")
     check(items.first?.cat == "obst" && items.last?.cat == "gewuerz", "nach Regal sortiert")
@@ -39,4 +41,42 @@ func check(_ ok: Bool, _ what: String) { print(ok ? "ok    \(what)" : "FEHLT \(w
     while !p.busy.isEmpty { try await Task.sleep(nanoseconds: 5_000_000) }
     check(p.error.contains("nicht lesen") && p.week!.note == "Neu", "alter Plan bleibt bei Fehlern")
 }
+
+@MainActor func rezepte() async throws {
+    func z(_ s: String) -> String { RecipeText.ingredient(s).map { "\($0.amount)|\($0.unit)|\($0.name)|\($0.cat)" } ?? "nichts" }
+    // Dieselben Beispiele wie auf Android (RecipeTest.kt)
+    for (k, v) in [
+        "500 g Hackfleisch": "500.0|g|Hackfleisch|fleisch", "200g Reis": "200.0|g|Reis|vorrat", "1,5 kg Kartoffeln": "1500.0|g|Kartoffeln|obst",
+        "½ Bund Petersilie": "0.5|Bund|Petersilie|obst", "1 1/2 l Milch": "1500.0|ml|Milch|kuehl", "1½ TL Zimt": "1.5|TL|Zimt|gewuerz",
+        "- 2 Eier": "2.0|Stück|Eier|kuehl", "Salz": "0.0|Stück|Salz|gewuerz", "2-3 Zwiebeln": "2.0|Stück|Zwiebeln|obst",
+        "1 EL Olivenöl": "1.0|EL|Olivenöl|gewuerz", "1 Dose gehackte Tomaten": "1.0|Dose|Gehackte Tomaten|vorrat", "ca. 100 ml Sahne": "100.0|ml|Sahne|kuehl",
+        "1 Pck. Backpulver": "1.0|Packung|Backpulver|vorrat", "Preiselbeeren": "0.0|Stück|Preiselbeeren|obst", "1 Glas": "1.0|Stück|Glas|sonst", "12": "nichts", "---": "nichts",
+    ] { check(z(k) == v, "Zutat „\(k)“ gelesen: \(z(k))") }
+    check(RecipeText.ingredients("200 g Reis, 0,5 l Milch, Salz").count == 3 && RecipeText.ingredients("2 Tomaten, gehackt\n\n100 g Reis").map(\.name) == ["Tomaten, gehackt", "Reis"], "Zeilen und Kommas getrennt")
+
+    let p = MealPlans.shared
+    let r = Recipe(title: "Lasagne", people: 2, ingredients: RecipeText.ingredients("500 g Hackfleisch\n1 Zwiebel\n1 Dose Tomaten\nSalz"), serves: 4)
+    let m = PlanMeal(day: 0, meal: "lunch", title: "x", minutes: 5, grams: 1, kcal: 1, protein: 1, carbs: 1, fat: 1,
+                     ingredients: [Ingredient(name: "Zwiebeln", amount: 2, unit: "Stück", cat: "obst"), Ingredient(name: "Hackfleisch", amount: 100, unit: "g", cat: "fleisch")], steps: "")
+    let w = MealWeek(start: Date(), people: 1, note: "", meals: [m])
+    let l = Dictionary(uniqueKeysWithValues: MealPlans.items(w, [r]).map { ($0.name, $0.amount) })
+    check(l == ["Zwiebeln": "4 Stück", "Hackfleisch": "1,1 kg", "Tomaten": "2 Dosen", "Salz": ""], "Plan und Rezept zusammengezählt")
+
+    p.week = nil; p.shop = ShoppingState(); p.recipes = []
+    p.addRecipe(r)
+    check(p.open == 4 && p.shareText.components(separatedBy: "\n").contains("- Salz"), "ohne Wochenplan auf der Liste")
+    p.check(p.items[0])
+    var off = r; off.onList = false; p.setRecipe(off)
+    check(p.open == 0, "von der Liste genommen")
+    p.setRecipe(r)
+    check(p.open == 4, "wieder auf der Liste, Haken weg")
+
+    Cloud.shared.answer = #"{"meal":{"day":0,"meal":"dinner","title":"Linsensuppe","minutes":20,"grams":400,"kcal":700,"protein":30,"carbs":90,"fat":15,"ingredients":[{"name":"Linsen","amount":200,"unit":"g","cat":"vorrat"}],"steps":"Kochen."}}"#
+    var neu: Recipe?
+    p.askRecipe(" Suppe ", .dinner, people: 3) { neu = $0 }
+    while !p.busy.isEmpty { try await Task.sleep(nanoseconds: 5_000_000) }
+    let prefs = Cloud.shared.body["prefs"] as! [String: Any]
+    check(neu?.people == 3 && p.recipes.first?.title == "Linsensuppe" && p.open == 5 && prefs["note"] as? String == "Suppe" && prefs["people"] as? Int == 3, "Rezept von der KI geholt")
+}
 try await pruefen()
+try await rezepte()

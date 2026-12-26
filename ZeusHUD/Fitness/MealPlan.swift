@@ -63,7 +63,8 @@ final class MealPlans: ObservableObject {
     @Published var prefs: MealPrefs = Storage.load("meal-prefs.json", as: MealPrefs.self) ?? MealPrefs() { didSet { Storage.save(prefs, "meal-prefs.json") } }
     @Published var week: MealWeek? = Storage.load("meal-plan.json", as: MealWeek.self) { didSet { Storage.save(week, "meal-plan.json") } }
     @Published var shop: ShoppingState = Storage.load("shopping.json", as: ShoppingState.self) ?? ShoppingState() { didSet { Storage.save(shop, "shopping.json") } }
-    /// Was gerade geplant wird: "" nichts, "week" die Woche, sonst „Tag.Mahlzeit“
+    @Published var recipes: [Recipe] = Storage.load("recipes.json", as: [Recipe].self) ?? [] { didSet { Storage.save(recipes, "recipes.json") } }
+    /// Was gerade geplant wird: "" nichts, "week" die Woche, "recipe" ein Rezept, sonst „Tag.Mahlzeit“
     @Published private(set) var busy = ""
     @Published private(set) var error = ""
 
@@ -92,10 +93,10 @@ final class MealPlans: ObservableObject {
 
     // MARK: KI
 
-    private func ask(_ extra: [String: Any], people: Int? = nil) async throws -> Data {
+    private func ask(_ extra: [String: Any], people: Int? = nil, note: String? = nil) async throws -> Data {
         guard Cloud.shared.loggedIn else { throw Cloud.CloudError(message: "Für die KI-Vorschläge bitte zuerst anmelden.") }
         let p = prefs, n = NutritionStore.shared
-        let wishes: [String: Any] = ["diet": p.diet, "people": people ?? p.people, "minutes": p.minutes, "cheap": p.cheap, "repeat": p.repeat, "note": p.note,
+        let wishes: [String: Any] = ["diet": p.diet, "people": people ?? p.people, "minutes": p.minutes, "cheap": p.cheap, "repeat": p.repeat, "note": note ?? p.note,
                                      "allergies": p.allergies, "likes": p.likes, "dislikes": p.dislikes, "meals": p.meals.map(\.rawValue)]
         let body = extra.merging(["prefs": wishes, "kcal": Int(n.goals.kcal), "protein": Int(n.proteinGoal)]) { a, _ in a }
         return try await Cloud.shared.raw("/functions/v1/coach-essen", method: "POST", body: body)
@@ -139,7 +140,7 @@ final class MealPlans: ObservableObject {
         run("\(day).\(meal.rawValue)") { [self] in
             struct R: Decodable { var meal: PlanMeal }
             guard let w = week else { return }
-            var body: [String: Any] = ["mode": "swap", "day": day, "meal": meal.rawValue, "have": Array(Set(w.meals.map(\.title))), "pantry": Self.items(w).map(\.name)]
+            var body: [String: Any] = ["mode": "swap", "day": day, "meal": meal.rawValue, "have": Array(Set(w.meals.map(\.title))), "pantry": Self.items(w, recipes).map(\.name)]
             if let kcal { body["target"] = Int(kcal) }
             let data = try await ask(body, people: w.people)
             let new = try JSONDecoder().decode(R.self, from: data).meal
@@ -149,6 +150,40 @@ final class MealPlans: ObservableObject {
             let order = FoodEntry.Meal.allCases
             now.meals.sort { ($0.day, order.firstIndex(of: $0.kind)!) < ($1.day, order.firstIndex(of: $1.kind)!) }
             week = now
+        }
+    }
+
+    // MARK: Rezepte
+
+    /// Neues Rezept: Die Zutaten stehen gleich auf der Einkaufsliste
+    func addRecipe(_ r: Recipe) { recipes.insert(r, at: 0); if r.onList { uncheck(r) } }
+    func setRecipe(_ r: Recipe) {
+        guard let i = recipes.firstIndex(where: { $0.id == r.id }) else { return }
+        let was = recipes[i].onList
+        recipes[i] = r
+        if r.onList && !was { uncheck(r) }
+    }
+    /// Kommt ein Rezept auf die Liste, braucht man seine Zutaten wieder, auch wenn sie schon einmal abgehakt waren
+    private func uncheck(_ r: Recipe) {
+        let names = Set(r.ingredients.map { Self.stem($0.name) })
+        shop.checked = shop.checked.filter { !names.contains(Self.stem($0.components(separatedBy: "|")[0])) }
+    }
+    /// Rezept aus dem Wochenplan behalten. Auf der Liste stehen die Zutaten dort schon.
+    func keep(_ m: PlanMeal, people: Int) {
+        addRecipe(Recipe(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal, onList: false))
+    }
+
+    /// Ein einzelnes Rezept nach Wunsch von der KI, mit den eingestellten Vorlieben
+    func askRecipe(_ wish: String, _ kind: FoodEntry.Meal, people: Int, done: @escaping (Recipe) -> Void = { _ in }) {
+        run("recipe") { [self] in
+            struct R: Decodable { var meal: PlanMeal }
+            let w = wish.trimmingCharacters(in: .whitespacesAndNewlines)
+            let body: [String: Any] = ["mode": "swap", "day": 0, "meal": kind.rawValue, "have": Array(Set(recipes.map(\.title)).prefix(40)), "pantry": Array(items.map(\.name).prefix(80))]
+            let data = try await ask(body, people: people, note: String((w.isEmpty ? prefs.note : w).prefix(300)))
+            let m = try JSONDecoder().decode(R.self, from: data).meal
+            let new = Recipe(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal)
+            addRecipe(new)
+            done(new)
         }
     }
 
@@ -184,28 +219,37 @@ final class MealPlans: ObservableObject {
         return r == r.rounded() ? "\(Int(r))" : String(format: "%.1f", locale: german, r)
     }
     static func amount(_ v: Double, _ unit: String) -> String {
+        if v <= 0 { return "" } // ohne Angabe, z. B. Salz
         if unit == "g" && v >= 1000 { return "\(num(v / 1000)) kg" }
         if unit == "ml" && v >= 1000 { return "\(num(v / 1000)) l" }
-        return unit == "g" || unit == "ml" ? "\(max(1, Int(v.rounded()))) \(unit)" : "\(num(v)) \(unit)"
+        return unit == "g" || unit == "ml" ? "\(max(1, Int(v.rounded()))) \(unit)" : "\(num(v)) \(RecipeText.unit(unit, v))"
     }
 
-    /// Alle Zutaten des Plans zusammengezählt, sortiert nach Regal
-    static func items(_ w: MealWeek?) -> [ShopItem] {
+    /// „Zwiebeln“ und „Zwiebel“ gehören in eine Zeile
+    static func stem(_ name: String) -> String {
+        let s = name.trimmingCharacters(in: .whitespaces).lowercased()
+        return s == "eier" ? "ei" : s.count > 4 && s.hasSuffix("n") ? String(s.dropLast()) : s
+    }
+
+    /// Alle Zutaten des Plans und der Rezepte auf der Liste zusammengezählt, sortiert nach Regal
+    static func items(_ w: MealWeek?, _ r: [Recipe] = []) -> [ShopItem] {
         var names: [String: Ingredient] = [:], sums: [String: [(unit: String, sum: Double)]] = [:]
-        for i in (w?.meals ?? []).flatMap(\.ingredients) {
-            let k = i.name.trimmingCharacters(in: .whitespaces).lowercased()
+        for i in (w?.meals ?? []).flatMap(\.ingredients) + r.filter(\.onList).flatMap(\.scaled) {
+            let k = stem(i.name)
             if names[k] == nil { names[k] = i }
             if let u = sums[k]?.firstIndex(where: { $0.unit == i.unit }) { sums[k]![u].sum += i.amount } else { sums[k, default: []].append((i.unit, i.amount)) }
         }
         func rank(_ c: String) -> Int { cats.firstIndex { $0.0 == c } ?? cats.count }
         return names.map { k, i in
-            let text = sums[k]!.map { amount($0.unit == "Stück" ? ($0.sum - 0.01).rounded(.up) : $0.sum, $0.unit) }.joined(separator: " + ")
+            let text = sums[k]!.map { amount(RecipeText.whole.contains($0.unit) ? ($0.sum - 0.01).rounded(.up) : $0.sum, $0.unit) }.filter { !$0.isEmpty }.joined(separator: " + ")
             return ShopItem(name: i.name.trimmingCharacters(in: .whitespaces), amount: text, cat: cats.contains { $0.0 == i.cat } ? i.cat : "sonst")
         }
         .sorted { (rank($0.cat), $0.name.lowercased()) < (rank($1.cat), $1.name.lowercased()) }
     }
 
-    var open: Int { Self.items(week).filter { !shop.checked.contains($0.id) }.count + shop.own.filter { !$0.done }.count }
+    /// Was gerade auf der Einkaufsliste steht, ohne die eigenen Einträge
+    var items: [ShopItem] { Self.items(week, recipes) }
+    var open: Int { items.filter { !shop.checked.contains($0.id) }.count + shop.own.filter { !$0.done }.count }
 
     func check(_ i: ShopItem) { if shop.checked.contains(i.id) { shop.checked.remove(i.id) } else { shop.checked.insert(i.id) } }
     func check(_ o: OwnItem) { if let i = shop.own.firstIndex(where: { $0.id == o.id }) { shop.own[i].done.toggle() } }
@@ -216,11 +260,11 @@ final class MealPlans: ObservableObject {
 
     /// Was noch offen ist, als Text zum Verschicken
     var shareText: String {
-        let l = Self.items(week).filter { !shop.checked.contains($0.id) }
+        let l = items.filter { !shop.checked.contains($0.id) }
         var out = ["Einkaufsliste"]
         for (id, name) in Self.cats {
             let g = l.filter { $0.cat == id }
-            if !g.isEmpty { out.append("\n\(name)"); out += g.map { "- \($0.name), \($0.amount)" } }
+            if !g.isEmpty { out.append("\n\(name)"); out += g.map { $0.amount.isEmpty ? "- \($0.name)" : "- \($0.name), \($0.amount)" } }
         }
         let own = shop.own.filter { !$0.done }
         if !own.isEmpty { out.append("\nAußerdem"); out += own.map { "- \($0.name)" } }
@@ -242,6 +286,10 @@ final class MealPlans: ObservableObject {
         ] }
         week = MealWeek(start: Calendar.current.startOfDay(for: Date()), people: 2, note: "Viel Hähnchen, Eier und Haferflocken.", meals: days)
         shop = ShoppingState(checked: Set(Self.items(week).prefix(2).map(\.id)), own: [OwnItem(name: "Kaffee")])
+        recipes = [Recipe(title: "Omas Lasagne", people: 4, ingredients: RecipeText.ingredients("500 g Hackfleisch\n1 Packung Lasagneplatten\n2 Zwiebeln\n1 Dose gehackte Tomaten\n500 ml Milch\n200 g Käse\nSalz"),
+                          steps: "Hackfleisch mit Zwiebeln anbraten, Tomaten dazugeben. Im Wechsel schichten und 40 Minuten backen.")]
+        keep(week!.meals[0], people: 2)
+        recipes.reverse()
     }
     #endif
 }

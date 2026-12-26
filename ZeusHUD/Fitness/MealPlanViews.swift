@@ -60,6 +60,7 @@ struct MealPlanCard: View {
                 } else { line("Sag, was du magst und was nicht. Die KI plant deine Woche und schreibt die Einkaufsliste.") }
                 Button(plans.week == nil ? "Woche planen" : "Plan ansehen") { Router.shared.open(.essensplan) }.buttonStyle(HeroButtonStyle())
                 if plans.open > 0 { Button("Einkaufsliste (\(plans.open) offen)") { Router.shared.open(.einkauf) }.buttonStyle(HeroButtonStyle(quiet: true)) }
+                Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HeroButtonStyle(quiet: true))
             }
         }
     }
@@ -69,7 +70,7 @@ struct MealPlanCard: View {
 }
 
 /// Seite mit Hintergrund und Titel
-private struct MealPage<C: View>: View {
+struct MealPage<C: View>: View {
     let title: String
     @ViewBuilder var content: C
     var body: some View {
@@ -84,7 +85,7 @@ private struct MealPage<C: View>: View {
     }
 }
 
-private struct Note: View {
+struct MealNote: View {
     let text: String
     var color: Color = Palette.dim
     var size: CGFloat = 14
@@ -92,7 +93,23 @@ private struct Note: View {
 }
 
 /// KI erst mit Anmeldung. Die Zustimmung fragt Cloud selbst ab.
-@MainActor private func needLogin(_ then: () -> Void) { if Cloud.shared.loggedIn { then() } else { Router.shared.open(.konto) } }
+@MainActor func needLogin(_ then: () -> Void) { if Cloud.shared.loggedIn { then() } else { Router.shared.open(.konto) } }
+
+func persons(_ n: Int) -> String { n == 1 ? "1 Person" : "\(n) Personen" }
+
+struct IngredientList: View {
+    let list: [Ingredient]
+    var body: some View {
+        VStack(spacing: 4) {
+            ForEach(Array(list.enumerated()), id: \.offset) { _, i in
+                HStack(alignment: .firstTextBaseline) {
+                    MealNote(text: i.name, color: Palette.text, size: 16); Spacer(); MealNote(text: MealPlans.amount(i.amount, i.unit), size: 16)
+                }
+                .accessibilityElement(children: .combine)
+            }
+        }
+    }
+}
 
 // MARK: Plan
 
@@ -111,12 +128,12 @@ struct MealPlanView: View {
         let meals = w.meals.filter { $0.day == day }
         return MealPage(title: "Essensplan") {
             if plans.busy == "week" { PlanningNote() }
-            if !plans.error.isEmpty { Note(text: plans.error, color: Palette.amber, size: 15) }
+            if !plans.error.isEmpty { MealNote(text: plans.error, color: Palette.amber, size: 15) }
             strip(w, day)
             HStack(alignment: .firstTextBaseline) {
                 Text(MealPlans.date(w, day).formatted(longDay)).font(HUDFont.display(17)).foregroundColor(Palette.text)
                 Spacer()
-                Note(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal })) kcal")
+                MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal })) kcal")
             }
             ForEach(meals) { MealCard(week: w, meal: $0) }
             ForEach(plans.prefs.meals.filter { k in !meals.contains { $0.kind == k } }) { k in
@@ -125,8 +142,8 @@ struct MealPlanView: View {
             }
             Button(plans.open > 0 ? "Einkaufsliste (\(plans.open) offen)" : "Einkaufsliste") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle(filled: true))
             Button("Vorlieben und neue Woche") { Router.shared.open(.essensVorlieben) }.buttonStyle(HUDButtonStyle())
-            if !w.note.isEmpty { Note(text: w.note) }
-            Note(text: "Von der KI erstellt, Nährwerte geschätzt und je Person. Bei Allergien bitte immer selbst auf die Packung schauen.", size: 13)
+            if !w.note.isEmpty { MealNote(text: w.note) }
+            MealNote(text: "Von der KI erstellt, Nährwerte geschätzt und je Person. Bei Allergien bitte immer selbst auf die Packung schauen.", size: 13)
         }
         .onChange(of: w.start) { _ in picked = nil }
     }
@@ -159,7 +176,7 @@ private struct PlanningNote: View {
                 ProgressView().tint(pal.accent)
                 VStack(alignment: .leading, spacing: 4) {
                     Text("Die KI plant deine Woche …").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
-                    Note(text: "Das dauert ein bis zwei Minuten. Lass DigiFit solange offen, du kannst die App weiter benutzen.")
+                    MealNote(text: "Das dauert ein bis zwei Minuten. Lass DigiFit solange offen, du kannst die App weiter benutzen.")
                 }
             }
         }
@@ -209,17 +226,15 @@ private struct MealCard: View {
         HStack(spacing: 14) {
             value("Eiweiß", meal.protein, Hue.protein); value("Kohlenhydrate", meal.carbs, Hue.carbs); value("Fett", meal.fat, Hue.fat)
         }
-        Label2(text: week.people == 1 ? "Zutaten für 1 Person" : "Zutaten für \(week.people) Personen")
-        VStack(spacing: 4) {
-            ForEach(Array(meal.ingredients.enumerated()), id: \.offset) { _, i in
-                HStack(alignment: .firstTextBaseline) {
-                    Note(text: i.name, color: Palette.text, size: 16); Spacer(); Note(text: MealPlans.amount(i.amount, i.unit), size: 16)
-                }
-                .accessibilityElement(children: .combine)
-            }
-        }
+        Label2(text: "Zutaten für \(persons(week.people))")
+        IngredientList(list: meal.ingredients)
         Label2(text: "So geht’s")
-        Note(text: meal.steps, color: Palette.text, size: 16)
+        MealNote(text: meal.steps, color: Palette.text, size: 16)
+        let kept = plans.recipes.contains { $0.title == meal.title }
+        Button(kept ? "✓ Bei deinen Rezepten" : "Rezept merken") {
+            if kept { Router.shared.open(.rezepte) } else { plans.keep(meal, people: week.people); Router.shared.flash("Rezept gemerkt") }
+        }
+        .buttonStyle(HUDButtonStyle(active: kept))
     }
 
     private func value(_ label: String, _ v: Double, _ c: Color) -> some View {
@@ -245,7 +260,7 @@ struct MealPrefsView: View {
     var body: some View {
         MealPage(title: plans.week == nil ? "Essensplan" : "Vorlieben") {
             SectionTitle(text: "Was magst du?")
-            Note(text: "Einmal tippen: mag ich. Zweimal: mag ich nicht. Dreimal: egal.", size: 15)
+            MealNote(text: "Einmal tippen: mag ich. Zweimal: mag ich nicht. Dreimal: egal.", size: 15)
             ForEach(MealPlans.foods, id: \.0) { group($0.0, $0.1) }
             if !plans.ownFoods.isEmpty { group("Von dir ergänzt", plans.ownFoods) }
             TextField("Etwas anderes, z. B. Rosenkohl", text: $own).textFieldStyle(HUDFieldStyle())
@@ -312,16 +327,16 @@ struct MealPrefsView: View {
     }
 
     @ViewBuilder private var planning: some View {
-        Note(text: "Geplant wird mit deinen Zielen: \(Int(food.goals.kcal)) kcal und \(Int(food.proteinGoal)) g Eiweiß am Tag.")
-        if !plans.error.isEmpty { Note(text: plans.error, color: Palette.amber, size: 15) }
+        MealNote(text: "Geplant wird mit deinen Zielen: \(Int(food.goals.kcal)) kcal und \(Int(food.proteinGoal)) g Eiweiß am Tag.")
+        if !plans.error.isEmpty { MealNote(text: plans.error, color: Palette.amber, size: 15) }
         if plans.busy == "week" { PlanningNote() } else {
             Button(!cloud.loggedIn ? "Anmelden und Woche planen" : plans.week == nil ? "Woche planen" : "Neue Woche planen") {
                 needLogin { plans.planWeek(from: start) { Router.shared.leave(.essensVorlieben) } }
             }
             .buttonStyle(HUDButtonStyle(filled: true)).disabled(!plans.busy.isEmpty)
         }
-        if plans.week != nil { Note(text: "Der neue Plan ersetzt den jetzigen. Eigene Einträge auf der Einkaufsliste bleiben.") }
-        Note(text: "Beim Planen gehen diese Angaben, auch Unverträglichkeiten, und deine Ziele über den DigiFit-Server an Claude (Anthropic, USA). Gespeichert sind sie bei DigiFit nur auf deinem iPhone.", size: 13)
+        if plans.week != nil { MealNote(text: "Der neue Plan ersetzt den jetzigen. Eigene Einträge auf der Einkaufsliste bleiben.") }
+        MealNote(text: "Beim Planen gehen diese Angaben, auch Unverträglichkeiten, und deine Ziele über den DigiFit-Server an Claude (Anthropic, USA). Gespeichert sind sie bei DigiFit nur auf deinem iPhone.", size: 13)
     }
 
     private var start: Date {
@@ -382,7 +397,7 @@ struct ShoppingView: View {
     @State private var text = ""
 
     var body: some View {
-        let items = MealPlans.items(plans.week), all = items.count + plans.shop.own.count, open = plans.open
+        let items = plans.items, all = items.count + plans.shop.own.count, open = plans.open
         MealPage(title: "Einkaufsliste") {
             if all > 0 {
                 Panel {
@@ -390,17 +405,37 @@ struct ShoppingView: View {
                         Text(open == 0 ? "Alles erledigt" : "Noch \(open) von \(all)").font(HUDFont.display(19)).foregroundColor(Palette.text)
                         ValueBar(fraction: Double(all - open) / Double(all), color: Hue.of(Hue.food, pal), height: 8)
                         if let w = plans.week {
-                            Note(text: "Für \(w.people == 1 ? "1 Person" : "\(w.people) Personen"), \(w.start.formatted(shortDay)) bis \(MealPlans.date(w, 6).formatted(shortDay)). Hake auch ab, was du schon zu Hause hast.")
+                            MealNote(text: "Wochenplan für \(persons(w.people)), \(w.start.formatted(shortDay)) bis \(MealPlans.date(w, 6).formatted(shortDay)). Hake auch ab, was du schon zu Hause hast.")
                         }
                     }
                 }
-            } else { Note(text: "Noch nichts auf der Liste. Plane eine Woche oder schreib selbst etwas dazu.", size: 15) }
+            } else { MealNote(text: "Noch nichts auf der Liste. Plane eine Woche, hol dir ein Rezept oder schreib selbst etwas dazu.", size: 15) }
             HStack(spacing: 10) {
                 TextField("Selbst etwas hinzufügen", text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.done).onSubmit(add)
                 Button(action: add) {
                     Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent).frame(width: 46, height: 46).background(Circle().fill(pal.accent))
                 }
                 .buttonStyle(SoftPress()).accessibilityLabel("Eintrag hinzufügen")
+            }
+            let cooking = plans.recipes.filter(\.onList)
+            if !cooking.isEmpty {
+                Panel {
+                    VStack(alignment: .leading, spacing: 0) {
+                        Label2(text: "Rezepte auf der Liste")
+                        ForEach(cooking) { r in
+                            HStack {
+                                Text(r.title).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                                Spacer(minLength: 8)
+                                Text(persons(r.serves)).font(HUDFont.body(16)).foregroundColor(Palette.dim)
+                                DeleteCross("\(r.title) von der Liste nehmen") {
+                                    var off = r; off.onList = false
+                                    plans.setRecipe(off)
+                                    Router.shared.flash("Von der Liste genommen") { MealPlans.shared.setRecipe(r) }
+                                }
+                            }
+                        }
+                    }
+                }
             }
             if !plans.shop.own.isEmpty {
                 Panel {
@@ -409,10 +444,11 @@ struct ShoppingView: View {
                         ForEach(plans.shop.own) { o in
                             HStack {
                                 row(o.name, "", o.done) { plans.check(o) }
-                                Button { plans.shop.own.removeAll { $0.id == o.id } } label: {
-                                    Image(systemName: "xmark").font(.system(size: 14, weight: .semibold)).foregroundColor(Palette.dim).frame(width: 44, height: 44).contentShape(Rectangle())
+                                DeleteCross("\(o.name) entfernen") {
+                                    let before = plans.shop.own
+                                    plans.shop.own.removeAll { $0.id == o.id }
+                                    Router.shared.flash("\(o.name) entfernt") { MealPlans.shared.shop.own = before }
                                 }
-                                .buttonStyle(.plain).accessibilityLabel("\(o.name) entfernen")
                             }
                         }
                     }
@@ -430,6 +466,7 @@ struct ShoppingView: View {
                 }
             }
             if open > 0 { ShareLink(item: plans.shareText) { Text("Liste teilen") }.buttonStyle(HUDButtonStyle(filled: true)) }
+            Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HUDButtonStyle())
             if plans.week == nil { Button("Woche planen") { Router.shared.open(.essensplan) }.buttonStyle(HUDButtonStyle()) }
         }
     }
