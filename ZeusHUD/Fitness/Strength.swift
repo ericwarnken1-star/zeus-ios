@@ -26,6 +26,7 @@ final class StrengthLog: ObservableObject {
         Badges.shared.record(.workout)
     }
     func remove(_ s: LiftSet) { sets.removeAll { $0.id == s.id }; Storage.save(sets, "lifts.json") }
+    func restore(_ s: LiftSet) { if !sets.contains(where: { $0.id == s.id }) { sets.append(s); Storage.save(sets, "lifts.json") } }
 
     func history(_ ex: String) -> [LiftSet] { sets.filter { $0.exercise == ex }.sorted { $0.date < $1.date } }
     func best(_ ex: String) -> Double? { history(ex).map(\.oneRM).max() }
@@ -113,6 +114,7 @@ struct LiftLogger: View {
                 .padding(16)
             }
         }
+        .flashBar()
         .onAppear {
             if let s = log.history(exercise.id).last { kg = s.kg; reps = s.reps }
         }
@@ -155,7 +157,7 @@ struct LiftLogger: View {
             Text(String(format: "%.1f kg × %d", locale: german, s.kg, s.reps)).font(HUDFont.mono(13)).foregroundColor(Palette.text)
             Spacer()
             Text(s.date.formatted(date: .omitted, time: .shortened)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-            if delete { Button("✕") { log.remove(s) }.foregroundColor(Palette.red) }
+            if delete { DeleteCross("Satz entfernen") { log.remove(s); Router.shared.flash("Satz entfernt") { log.restore(s) } } }
         }
     }
 }

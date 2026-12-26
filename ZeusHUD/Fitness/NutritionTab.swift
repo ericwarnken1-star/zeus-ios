@@ -24,6 +24,7 @@ struct NutritionTab: View {
                         dayButton("chevron.right", "Tag vor", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
+                    MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
                     waterPanel
@@ -115,8 +116,7 @@ struct NutritionTab: View {
                                     .frame(minHeight: 44).contentShape(Rectangle())
                                 }
                                 .buttonStyle(SoftPress()).accessibilityHint("Menge ändern")
-                                Button { n.remove(f) } label: { Image(systemName: "xmark").font(.system(size: 13, weight: .semibold)).frame(width: 32, height: 32).contentShape(Rectangle()) }
-                                    .foregroundColor(Palette.red).accessibilityLabel("\(f.name) entfernen")
+                                DeleteCross("\(f.name) entfernen") { n.remove(f); Router.shared.flash("\(f.name) entfernt") { n.restore(f) } }
                             }
                         }
                     }
@@ -336,10 +336,12 @@ struct GoalsView: View {
     @ObservedObject var n = NutritionStore.shared
     @Environment(\.dismiss) var dismiss
     @State private var target = ""
+    @State private var about = false
+    @Environment(\.palette) var pal
     var body: some View {
         ZStack {
             HUDBackground()
-            VStack(alignment: .leading, spacing: 14) {
+            ScrollView { VStack(alignment: .leading, spacing: 14) {
                 HStack { Text("Ziele").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                 Stepper(value: $n.goals.kcal, in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal)) kcal").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", locale: german, n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }
@@ -350,10 +352,11 @@ struct GoalsView: View {
                     TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 90)
                     Button("OK") { n.goals.targetKg = Double(target.replacingOccurrences(of: ",", with: ".")) }.buttonStyle(HUDButtonStyle()).frame(width: 60)
                 }
+                Button("Kalorienziel ausrechnen") { about = true }.buttonStyle(HUDButtonStyle(filled: true))
                 Text("Tipp: Zum Abnehmen etwa 300–500 kcal unter dem Bedarf bleiben, Eiweiß hoch halten (1,6–2 g/kg).").font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                Spacer()
-            }.padding(16)
+            }.padding(16) }
         }
+        .sheet(isPresented: $about) { BodyView().environment(\.palette, pal) }
         .onAppear { target = n.goals.targetKg.map { String(format: "%.1f", locale: german, $0) } ?? "" }
     }
 }

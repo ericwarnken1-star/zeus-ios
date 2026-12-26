@@ -51,6 +51,8 @@ final class GlucoseStore: ObservableObject {
     }
     func add(_ g: Glucose) { set(own + [g]) }
     func delete(_ g: Glucose) { if let i = own.firstIndex(of: g) { var l = own; l.remove(at: i); set(l) } }
+    /// Gerade Gelöschtes zurückholen
+    func restore(_ g: Glucose) { if !own.contains(g) { set(own + [g]) } }
     func deleteFiles() { set(own.filter { $0.src != .file }) }
 
     /// Fügt Werte aus einer Datei hinzu, ohne Dubletten. Liefert die Zahl der neuen.

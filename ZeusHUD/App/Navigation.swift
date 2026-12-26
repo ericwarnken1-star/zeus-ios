@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Seiten
     case tagesform, statistik, bericht, level, uhr
     case gps, training, kraft, plan, geraete, atmen, routen
-    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen
+    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf
     case coach
     case stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
@@ -39,6 +39,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "+250 ml"
         case .ernaehrung: return "Ernährung"
         case .ziele: return "Ziele"
+        case .essensplan: return "Essensplan"
+        case .essensVorlieben: return "Essens-Vorlieben"
+        case .einkauf: return "Einkaufsliste"
         case .waagen: return "Waagen & Gurte"
         case .coach: return "Coach"
         case .stimmung: return "Stimmung"
@@ -83,6 +86,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "drop.fill"
         case .ernaehrung: return "carrot.fill"
         case .ziele: return "target"
+        case .essensplan: return "calendar"
+        case .essensVorlieben: return "heart.fill"
+        case .einkauf: return "cart.fill"
         case .waagen: return "scalemass.fill"
         case .coach: return "sparkles"
         case .stimmung: return "face.smiling"
@@ -112,7 +118,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
-        case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x34b84a)
+        case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf: return Color(hex: 0x34b84a)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
@@ -143,6 +149,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "trinken"
         case .ernaehrung: return "kalorien nährwerte fasten gewicht"
         case .ziele: return "kalorienziel wasserziel zielgewicht"
+        case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge"
+        case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
+        case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
         case .waagen: return "waage brustgurt sensoren bluetooth"
         case .coach: return "ki fragen tipps claude"
         case .stimmung: return "tagebuch energie laune"
@@ -169,7 +178,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .einkauf, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -186,7 +195,12 @@ final class Router: ObservableObject {
     @Published var homePath: [Dest] = []
     @Published var morePath: [Dest] = []
     @Published var cover: Dest?
-    @Published var toast = ""
+    /// Kurze Meldung unten (`FlashBar`), nach dem Löschen mit „Rückgängig“
+    @Published private(set) var toast = ""
+    @Published private(set) var undo: (() -> Void)?
+    private var flashNo = 0
+    /// Die Seite „Uhr“ soll gleich nach der Uhr suchen (aus der Einführung)
+    @Published var scanWatch = false
     /// Obere Kante der schwebenden Leiste (Fensterkoordinaten)
     @Published var barTop: CGFloat = .infinity
     @Published var switcher = UserDefaults.standard.bool(forKey: "screenshots") && UserDefaults.standard.bool(forKey: "switcher")
@@ -238,6 +252,12 @@ final class Router: ObservableObject {
         }
     }
 
+    /// Schließt eine Seite, falls sie noch vorne liegt
+    func leave(_ d: Dest) {
+        if morePath.last == d { morePath.removeLast() }
+        if homePath.last == d { homePath.removeLast() }
+    }
+
     /// Home führt immer zur Startseite: Unterseiten und offene Ordner schließen
     func home() {
         homePath = []
@@ -247,9 +267,18 @@ final class Router: ObservableObject {
     /// Startseite beobachtet das, um einen offenen Ordner zu schließen
     @Published var closeFolder = false
 
-    func flash(_ s: String) {
-        toast = s
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { if self.toast == s { self.toast = "" } }
+    /// Mit `undo` bleibt die Meldung länger stehen und hat einen Knopf „Rückgängig“
+    func flash(_ s: String, undo: (() -> Void)? = nil) {
+        flashNo += 1
+        let no = flashNo
+        toast = s; self.undo = undo
+        UIAccessibility.post(notification: .announcement, argument: undo == nil ? s : s + ". Rückgängig ist möglich.")
+        DispatchQueue.main.asyncAfter(deadline: .now() + (Screenshots.active ? 60 : undo == nil ? 2 : 7)) { if self.flashNo == no { self.toast = ""; self.undo = nil } }
+    }
+    func takeBack() {
+        let u = undo
+        flashNo += 1; toast = ""; undo = nil
+        u?()
     }
 }
 
@@ -277,6 +306,9 @@ struct DestView: View {
         case .atmen: BreathView()
         case .routen: RoutesView()
         case .ziele: GoalsView()
+        case .essensplan: MealPlanView()
+        case .essensVorlieben: MealPrefsView()
+        case .einkauf: ShoppingView()
         case .waagen: DevicesView()
         case .stimmung: WellnessView(tab: 0)
         case .zyklus: WellnessView(tab: 1)

@@ -132,6 +132,7 @@ struct MiniPlayer: View {
     @State private var left = 0
     @State private var running = false
     @State private var finished = false
+    @State private var ask = false
     @State private var timer: Timer?
     @State private var kcal = 0.0
     private let voice = AVSpeechSynthesizer()
@@ -146,7 +147,14 @@ struct MiniPlayer: View {
                 HStack {
                     Text(workout.name).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
                     Spacer()
-                    Button(finished ? "Fertig" : "Abbrechen") { stop(save: false); dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                    Button(finished ? "Fertig" : "Abbrechen") {
+                        if w.workout.running && !finished { if running { pause() }; ask = true } else { stop(save: false); dismiss() }
+                    }
+                    .buttonStyle(HUDButtonStyle()).frame(width: 120)
+                    .alert("Workout beenden?", isPresented: $ask) {
+                        Button("Weitermachen", role: .cancel) { start() }
+                        Button("Beenden", role: .destructive) { stop(save: false); dismiss() }
+                    } message: { Text("Was du bis jetzt geschafft hast, wird gespeichert.") }
                 }
                 ProgressView(value: Double(index) + (step.seconds > 0 ? 1 - Double(left) / Double(step.seconds) : 0), total: Double(workout.steps.count)).tint(pal.accent)
                 if finished {

@@ -198,6 +198,7 @@ struct GuidesView: View {
                     Text("Was möchtest du verbinden? Tippe es an. Du kommst auf die richtige Seite, und die Schritte sind dort schon offen.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
                     ForEach(Guide.all) { g in AskCard(symbol: g.dest.symbol, color: g.dest.color, text: g.titel) { Guides.shared.show(g) } }
+                    Button("Einführung noch einmal zeigen") { Intro.shared.open() }.buttonStyle(HUDButtonStyle()).padding(.top, 6)
                 }.padding(16).padding(.bottom, 40)
             }
         }

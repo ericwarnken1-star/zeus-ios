@@ -556,8 +556,8 @@ struct MedEditor: View {
                     }
                     Button("Speichern") { well.saveMed(med); dismiss() }
                         .buttonStyle(HUDButtonStyle(filled: true)).disabled(med.name.isEmpty || med.minutes.isEmpty)
-                    if well.meds.contains(where: { $0.id == med.id }) {
-                        Button("Löschen") { well.deleteMed(med); dismiss() }.buttonStyle(HUDButtonStyle(active: true))
+                    if let old = well.meds.first(where: { $0.id == med.id }) {
+                        Button("Löschen") { well.deleteMed(old); dismiss(); Router.shared.flash("\(old.name) entfernt") { well.saveMed(old) } }.buttonStyle(HUDButtonStyle(active: true))
                     }
                 }.padding(16)
             }

@@ -29,7 +29,7 @@ struct ZeusApp: App {
                 .preferredColorScheme(design.light ? .light : .dark)
                 .tint(pal.accent)
                 .fullScreenCover(isPresented: Binding(get: { !onboarded && !Screenshots.active }, set: { if !$0 { onboarded = true } })) {
-                    OnboardingView().environment(\.palette, pal)
+                    IntroView(style: style).environment(\.palette, pal)
                 }
                 .onChange(of: phase) { p in
                     if p == .active {
@@ -57,6 +57,8 @@ struct ZeusApp: App {
                         try? await Task.sleep(nanoseconds: 3_000_000_000)
                         Screenshots.scroll(down)
                     }
+                    // Prüf-Ablauf „bedienung-pruefen“: erster Start und „Rückgängig“
+                    await StartTest.run(UserDefaults.standard.string(forKey: "start.test"))
                     // Prüf-Ablauf „blutdruck-pruefen“: PDF mit Beispielwerten ablegen, Erinnerung planen
                     if UserDefaults.standard.bool(forKey: "bp.test") { await BPReport.simulatorTest() }
                     #endif
@@ -99,6 +101,7 @@ struct RootTabs: View {
     private var tabs: some View {
         current
             .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .flashBar()
             .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar() }
             .overlay { if router.switcher { SwitcherView().transition(.opacity) } }
             .fullScreenCover(item: $router.cover) { d in
@@ -139,6 +142,9 @@ enum Screenshots {
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style)
+        case "start": IntroView(style: style.wrappedValue)
+        case "koerper": BodyView()
+        case "ziele": GoalsView()
         case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
         case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
         case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
@@ -168,6 +174,11 @@ enum Screenshots {
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
+        #if targetEnvironment(simulator)
+        case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        #endif
         default: Text(s)
         }
     }

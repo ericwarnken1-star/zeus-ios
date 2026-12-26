@@ -80,6 +80,13 @@ final class HomeStore: ObservableObject {
         ]
     }
 
+    /// Entfernen oder zurücksetzen, mit „Rückgängig“
+    @MainActor func undoable(_ text: String, _ change: () -> Void) {
+        let old = pages
+        change()
+        Router.shared.flash(text) { [weak self] in withAnimation { self?.pages = old } }
+    }
+
     func remove(_ id: UUID) {
         for p in pages.indices { pages[p].removeAll { $0.id == id } }
         cleanup()
@@ -247,7 +254,7 @@ struct HomeTab: View {
                 }
                 Spacer()
                 Menu {
-                    Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.resetToDefault(); page = 0 } }
+                    Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.undoable("Startseite zurückgesetzt") { store.resetToDefault() }; page = 0 } }
                 } label: {
                     Image(systemName: "arrow.counterclockwise").font(.system(size: TextScale.f * 15, weight: .bold)).frame(width: 44, height: 44)
                         .background(GlassBackground(shape: Circle()))
@@ -407,7 +414,7 @@ struct HomeCell: View {
             .padding(item.isIcon ? 2 : 6)
             .overlay(alignment: .topLeading) {
                 if editing {
-                    Button { withAnimation { store.remove(item.id) } } label: {
+                    Button { withAnimation { store.undoable("Von der Startseite entfernt") { store.remove(item.id) } } } label: {
                         Image(systemName: "minus").font(.system(size: TextScale.f * 12, weight: .heavy)).foregroundColor(.black)
                             .frame(width: 24, height: 24).background(Circle().fill(Color(white: 0.88)))
                             .shadow(radius: 2)
@@ -461,7 +468,7 @@ struct EditGestures: ViewModifier {
                 .contextMenu {
                     Button { withAnimation { editing = true } } label: { Label("Home-Bildschirm bearbeiten", systemImage: "apps.iphone") }
                     if item.kind == .widget || item.kind == .heart { sizeButtons }
-                    Button(role: .destructive) { withAnimation { store.remove(item.id) } } label: { Label("Entfernen", systemImage: "minus.circle") }
+                    Button(role: .destructive) { withAnimation { store.undoable("Von der Startseite entfernt") { store.remove(item.id) } } } label: { Label("Entfernen", systemImage: "minus.circle") }
                 }
         }
     }
