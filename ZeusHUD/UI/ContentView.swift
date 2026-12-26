@@ -13,6 +13,7 @@ struct ContentView: View {
     @State private var newDays: UInt8 = 0
     @State private var beatToken = 0
     @ObservedObject private var notes = Notifier.shared
+    @ObservedObject private var router = Router.shared
 
     private let kcalGoal = 600.0
     private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
@@ -67,6 +68,16 @@ struct ContentView: View {
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $shareURL) { ShareSheet(items: [$0]) }
         .onChange(of: w.bpm) { _ in beatToken += 1 }
+        .onAppear(perform: scanIfAsked)
+        .onChange(of: router.scanWatch) { _ in scanIfAsked() }
+    }
+
+    /// „Uhr jetzt verbinden“ aus der Einführung: gleich suchen, aber erst wenn sie ganz zu ist
+    private func scanIfAsked() {
+        guard router.scanWatch else { return }
+        router.scanWatch = false
+        guard !w.hasLink, w.status != .connecting else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { w.startScan(); showScan = true }
     }
 
     // MARK: Kopf
@@ -369,7 +380,10 @@ struct ContentView: View {
             VStack(alignment: .leading, spacing: 12) {
                 Text("Uhr suchen").font(HUDFont.title).foregroundColor(Palette.text)
                 Text("Leg die Uhr neben das iPhone. Tippe dann in der Liste auf „Zeus 2.0“ oder auf den Namen deiner Uhr.").font(HUDFont.body(15)).foregroundColor(Palette.dim)
-                if w.status == .scanning { ProgressView().tint(pal.accent) }
+                if w.status == .scanning { ProgressView().tint(pal.accent) } else {
+                    if !w.message.isEmpty { Text(w.message).font(HUDFont.body(16)).foregroundColor(Palette.amber) }
+                    Button("Noch einmal suchen") { w.startScan() }.buttonStyle(HUDButtonStyle())
+                }
                 ScrollView {
                     VStack(spacing: 8) {
                         ForEach(w.found) { f in

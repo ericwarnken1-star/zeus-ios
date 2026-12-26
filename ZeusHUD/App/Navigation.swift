@@ -195,7 +195,12 @@ final class Router: ObservableObject {
     @Published var homePath: [Dest] = []
     @Published var morePath: [Dest] = []
     @Published var cover: Dest?
-    @Published var toast = ""
+    /// Kurze Meldung unten (`FlashBar`), nach dem Löschen mit „Rückgängig“
+    @Published private(set) var toast = ""
+    @Published private(set) var undo: (() -> Void)?
+    private var flashNo = 0
+    /// Die Seite „Uhr“ soll gleich nach der Uhr suchen (aus der Einführung)
+    @Published var scanWatch = false
     /// Obere Kante der schwebenden Leiste (Fensterkoordinaten)
     @Published var barTop: CGFloat = .infinity
     @Published var switcher = UserDefaults.standard.bool(forKey: "screenshots") && UserDefaults.standard.bool(forKey: "switcher")
@@ -259,9 +264,18 @@ final class Router: ObservableObject {
     /// Startseite beobachtet das, um einen offenen Ordner zu schließen
     @Published var closeFolder = false
 
-    func flash(_ s: String) {
-        toast = s
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { if self.toast == s { self.toast = "" } }
+    /// Mit `undo` bleibt die Meldung länger stehen und hat einen Knopf „Rückgängig“
+    func flash(_ s: String, undo: (() -> Void)? = nil) {
+        flashNo += 1
+        let no = flashNo
+        toast = s; self.undo = undo
+        UIAccessibility.post(notification: .announcement, argument: undo == nil ? s : s + ". Rückgängig ist möglich.")
+        DispatchQueue.main.asyncAfter(deadline: .now() + (Screenshots.active ? 60 : undo == nil ? 2 : 7)) { if self.flashNo == no { self.toast = ""; self.undo = nil } }
+    }
+    func takeBack() {
+        let u = undo
+        flashNo += 1; toast = ""; undo = nil
+        u?()
     }
 }
 

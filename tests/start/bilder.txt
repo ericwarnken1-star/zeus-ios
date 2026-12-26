@@ -1,0 +1,12 @@
+start0 -screen start -intro.page 0 -zeus.design glas
+start1 -screen start -intro.page 1 -zeus.design glas
+start2 -screen start -intro.page 2 -zeus.design glas
+start3 -screen start -intro.page 3 -zeus.design glas
+start5 -screen start -intro.page 5 -zeus.design glas
+hell4 -screen start -intro.page 4 -zeus.design hell
+cyber1 -screen start -intro.page 1 -zeus.design cyber -zeus.bigText YES
+cyber2 -screen start -intro.page 2 -zeus.design cyber
+gross2 -screen start -intro.page 2 -zeus.design hell -zeus.bigText YES
+weg -zeus.tab 2 -zeus.design glas -scroll.y 330 -start.test loeschen
+koerper -screen koerper -zeus.design glas
+ziele -screen ziele -zeus.design hell

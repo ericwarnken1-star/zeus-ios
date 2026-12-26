@@ -17,7 +17,8 @@ final class Backup: ObservableObject {
                                          "plan-ai.json", "plan-done.json", "foods.json", "water.json", "weights.json",
                                          "goals.json", "fasts.json", "home.json"]
     private static let keyPrefixes = ["xp.", "adv.", "zeus.", "feed.", "run.", "backup.auto", "fluselo.", "recents"]
-    private static let excludedKeys: Set<String> = ["zeus.claudeKey", "zeus.onboarded"]
+    // Das Alter steht nicht in der Einwilligung, deshalb bleibt es auf dem iPhone
+    private static let excludedKeys: Set<String> = ["zeus.claudeKey", "zeus.onboarded", "zeus.age"]
 
     @Published var remoteFound: Date?   // Sicherung auf dem Server, die dieses iPhone noch nicht kennt
     private var docs: URL { FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0] }
@@ -203,58 +204,4 @@ enum TextScale {
     static var big: Bool { UserDefaults.standard.bool(forKey: "zeus.bigText") }
     static var contrast: Bool { UserDefaults.standard.bool(forKey: "zeus.contrast") }
     static var f: CGFloat { big ? 1.18 : 1 }
-}
-
-// MARK: - Kurze Einführung beim ersten Start
-
-struct OnboardingView: View {
-    @Environment(\.palette) var pal
-    @AppStorage("zeus.onboarded") private var onboarded = false
-    @AppStorage("zeus.design") private var design = AppDesign.glas.rawValue
-    @AppStorage("zeus.bigText") private var big = false
-    @State private var step = 0
-
-    private let pages: [(String, String, String)] = [
-        ("heart.fill", "Willkommen bei DigiFit", "Deine Uhr, dein Training, dein Essen und dein Coach in einer App. Das Herz auf der Startseite schlägt mit deinem Puls."),
-        ("applewatch", "Uhr verbinden", "Tippe unten auf „Mehr“, dann auf „Uhr & Live-Werte“. Dort steht Schritt für Schritt, wie du die Uhr verbindest."),
-        ("heart.text.square.fill", "Apple Health", "DigiFit schreibt Puls, Schlaf, Schritte und Trainings in Apple Health und liest frühere Daten, wenn du es erlaubst. Alles bleibt auf deinem iPhone."),
-        ("apps.iphone", "Startseite wie beim iPhone", "Lange auf ein Symbol drücken → „Bearbeiten“. Dann verschieben, Ordner bilden, Widgets hinzufügen. Wischen wechselt die Seite."),
-        ("hand.tap.fill", "Herz-Knopf unten", "Einmal tippen bringt dich nach Hause. Doppelt tippen zeigt alles, was du zuletzt offen hattest."),
-        ("paintbrush.fill", "Dein Look", "Such dir ein Design aus. Du kannst es später unter Mehr › Aussehen ändern."),
-    ]
-
-    var body: some View {
-        ZStack {
-            HUDBackground()
-            VStack(spacing: 22) {
-                HStack { Spacer(); if step < pages.count - 1 { Button("Überspringen") { onboarded = true }.foregroundColor(Palette.dim) } }
-                Spacer()
-                let p = pages[step]
-                Image(systemName: p.0).font(.system(size: TextScale.f * 70, weight: .semibold)).foregroundColor(pal.accent)
-                    .frame(width: 140, height: 140).background(GlassBackground(shape: RoundedRectangle(cornerRadius: 36, style: .continuous)))
-                Text(p.1).font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text).multilineTextAlignment(.center)
-                Text(p.2).font(.system(size: TextScale.f * 17)).foregroundColor(Palette.dim).multilineTextAlignment(.center).padding(.horizontal, 10)
-                if step == pages.count - 1 {
-                    HStack(spacing: 10) {
-                        ForEach(AppDesign.allCases) { d in
-                            Button(d.label.replacingOccurrences(of: "Schlicht ", with: "")) { design = d.rawValue }
-                                .font(.system(size: TextScale.f * 13, weight: .semibold)).padding(.horizontal, 10).frame(height: 34)
-                                .background(Capsule().fill(design == d.rawValue ? pal.accent : Color.white.opacity(0.12)))
-                                .foregroundColor(design == d.rawValue ? .white : Palette.text)
-                        }
-                    }
-                    Toggle("Größere Schrift", isOn: $big).tint(pal.accent).foregroundColor(Palette.text).padding(.horizontal, 30)
-                }
-                Spacer()
-                HStack(spacing: 8) {
-                    ForEach(pages.indices, id: \.self) { i in Circle().fill(Palette.text.opacity(i == step ? 0.95 : 0.3)).frame(width: 7, height: 7) }
-                }
-                Button(step == pages.count - 1 ? "Los geht's" : "Weiter") {
-                    if step == pages.count - 1 { onboarded = true } else { withAnimation { step += 1 } }
-                }
-                .buttonStyle(HUDButtonStyle(filled: true))
-            }
-            .padding(24)
-        }
-    }
 }

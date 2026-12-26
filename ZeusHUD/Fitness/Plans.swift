@@ -192,7 +192,7 @@ struct PlanPicker: View {
                         }
                     }
                     if plans.activeID != nil {
-                        Button("Plan beenden") { plans.activeID = nil; dismiss() }.buttonStyle(HUDButtonStyle())
+                        Button("Plan beenden") { let id = plans.activeID; plans.activeID = nil; dismiss(); Router.shared.flash("Plan beendet") { plans.activeID = id } }.buttonStyle(HUDButtonStyle())
                     }
                 }
                 .padding(16)

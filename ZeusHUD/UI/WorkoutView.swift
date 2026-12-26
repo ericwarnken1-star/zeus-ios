@@ -7,6 +7,8 @@ struct WorkoutView: View {
     @Environment(\.dismiss) var dismiss
     @ObservedObject private var notes = Notifier.shared
     @State private var pickSport = false
+    @State private var about = false
+    @ObservedObject private var me = BodyStore.shared
 
     private static let zoneColors: [Int: Color] = [1: Color(hex: 0x7fa6bd), 2: Color(hex: 0x29d9ff), 3: Color(hex: 0x3dffa2), 4: Color(hex: 0xffb23d), 5: Color(hex: 0xff2e4d)]
 
@@ -29,6 +31,7 @@ struct WorkoutView: View {
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
+        .flashBar()
     }
 
     private var setup: some View {
@@ -45,12 +48,17 @@ struct WorkoutView: View {
             Panel {
                 VStack(alignment: .leading, spacing: 10) {
                     LockscreenToggle()
+                    if me.unknown {
+                        Text("DigiFit rechnet noch mit Durchschnittswerten. Trag deine Daten ein, dann passen Pulszonen und Kalorien zu dir.").font(HUDFont.body(16)).foregroundColor(Palette.amber)
+                        Button("Daten eintragen") { about = true }.buttonStyle(HUDButtonStyle(active: true))
+                    }
                     Stepper(value: $session.age, in: 10...99) { Text("Alter: \(session.age) (max. Puls \(session.maxHR))").font(HUDFont.body(16)) }
-                    Stepper(value: $session.weight, in: 30...200) { Text("Gewicht: \(session.weight) kg").font(HUDFont.body(16)) }
+                    Stepper(value: $session.weight, in: 30...250) { Text("Gewicht: \(session.weight) kg").font(HUDFont.body(16)) }
                     Text("Daraus berechnet die App Pulszonen und Kalorien. Das Training wird mit Pulsverlauf als Workout in Apple Health gespeichert.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
             }
+            .sheet(isPresented: $about) { BodyView().environment(\.palette, pal) }
             if !w.hasLink && !w.demo {
                 Text("Erst mit der Uhr verbinden, damit der Live-Puls kommt.").font(HUDFont.body(15)).foregroundColor(Palette.amber)
             }

@@ -183,7 +183,10 @@ struct AccountView: View {
                         if f.pending && f.incoming {
                             Button("Annehmen") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
                         }
-                        Button("✕") { Task { await cloud.remove(f) } }.foregroundColor(Palette.red)
+                        AskButton(title: "\(f.name) entfernen?", text: f.pending ? "Die Anfrage wird gelöscht." : "Ihr seht euch dann nicht mehr in Feed und Rangliste.", yes: "Entfernen") {
+                            Task { await cloud.remove(f) }
+                        } label: { Image(systemName: "xmark").font(.system(size: 14, weight: .semibold)).foregroundColor(Palette.dim).frame(width: 44, height: 44).contentShape(Rectangle()) }
+                            .buttonStyle(PressScale()).accessibilityLabel("\(f.name) entfernen")
                         ReportMenu(kind: "user", targetID: f.id, user: f.id)
                     }
                 }

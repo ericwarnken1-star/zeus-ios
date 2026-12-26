@@ -259,7 +259,9 @@ struct FeedView: View {
                     }.buttonStyle(HUDButtonStyle(active: p.my_kudos))
                     Button("💬 \(p.comments)") { open = p }.buttonStyle(HUDButtonStyle())
                     if p.user_id == cloud.session?.userID {
-                        Button("🗑") { Task { await cloud.deletePost(p); await load() } }.buttonStyle(HUDButtonStyle()).frame(width: 56)
+                        AskButton(title: "Beitrag löschen?", text: "Deine Freunde sehen ihn dann nicht mehr. Dein Training bleibt gespeichert.", yes: "Löschen") {
+                            Task { await cloud.deletePost(p); await load() }
+                        } label: { Image(systemName: "trash").accessibilityLabel("Beitrag löschen") }.buttonStyle(HUDButtonStyle()).frame(width: 56)
                     }
                 }
             }
@@ -377,9 +379,11 @@ struct ChallengesView: View {
                         Capsule().fill(pal.accent.opacity(0.7)).frame(width: max(4, g.size.width * CGFloat((r.total ?? 0) / max(top, 1))), height: 4)
                     }.frame(height: 4)
                 }
-                Button(c.creator == cloud.session?.userID ? "Challenge löschen" : "Austreten") {
+                let mine = c.creator == cloud.session?.userID
+                AskButton(title: mine ? "Challenge löschen?" : "Aus der Challenge austreten?", text: mine ? "Sie verschwindet für alle, die mitmachen." : "Du stehst dann nicht mehr in der Rangliste.",
+                          yes: mine ? "Löschen" : "Austreten") {
                     Task { await cloud.leaveChallenge(c); await load() }
-                }.buttonStyle(HUDButtonStyle())
+                } label: { Text(mine ? "Challenge löschen" : "Austreten") }.buttonStyle(HUDButtonStyle())
             }
         }
     }

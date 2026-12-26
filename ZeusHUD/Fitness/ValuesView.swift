@@ -778,7 +778,7 @@ private struct SugarTab: View {
                             Note(stamp(g.t), 14)
                             Spacer()
                             Text(store.show(g.mg)).font(HUDFont.display(17)).foregroundColor(Palette.text)
-                            Button { store.delete(g) } label: { Image(systemName: "trash").foregroundColor(Palette.dim).frame(width: 40, height: 44) }.buttonStyle(.plain).accessibilityLabel("Wert löschen")
+                            Button { store.delete(g); Router.shared.flash("Wert entfernt") { store.restore(g) } } label: { Image(systemName: "trash").foregroundColor(Palette.dim).frame(width: 40, height: 44) }.buttonStyle(.plain).accessibilityLabel("Wert löschen")
                         }
                     }
                     if n > 0 {

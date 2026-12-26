@@ -121,6 +121,12 @@ final class NutritionStore: ObservableObject {
         foods.removeAll { $0.id == e.id }
         health { await self.removeFromHealth(e.id) }
     }
+    /// Gerade Gelöschtes zurückholen, auch in Apple Health
+    func restore(_ e: FoodEntry) {
+        guard !foods.contains(where: { $0.id == e.id }) else { return }
+        foods = (foods + [e]).sorted { $0.date < $1.date }
+        health { await self.writeFood(e) }
+    }
     /// Aus Apple Health entfernen (Einträge, die DigiFit mit dieser ID geschrieben hat)
     private func removeFromHealth(_ id: UUID) async {
         let pred = HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeyExternalUUID, allowedValues: ["\(id)"])
