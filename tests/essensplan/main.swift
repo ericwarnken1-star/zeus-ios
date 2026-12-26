@@ -78,5 +78,28 @@ func check(_ ok: Bool, _ what: String) { print(ok ? "ok    \(what)" : "FEHLT \(w
     let prefs = Cloud.shared.body["prefs"] as! [String: Any]
     check(neu?.people == 3 && p.recipes.first?.title == "Linsensuppe" && p.open == 5 && prefs["note"] as? String == "Suppe" && prefs["people"] as? Int == 3, "Rezept von der KI geholt")
 }
+
+/// Dieselben Beispiele wie auf Android (RecipeTest.kt, zentrale)
+@MainActor func zentrale() throws {
+    let start = Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 28))!
+    func m(_ d: Int, _ i: [Ingredient]) -> PlanMeal {
+        PlanMeal(day: d, meal: "lunch", title: "Geheimes Gericht", minutes: 5, grams: 1, kcal: 1, protein: 1, carbs: 1, fat: 1, ingredients: i, steps: "")
+    }
+    func z(_ n: String, _ a: Double, _ u: String) -> Ingredient { Ingredient(name: n, amount: a, unit: u, cat: "obst") }
+    var w = MealWeek(start: start, people: 2, note: "", meals: [m(0, [z("Reis", 180, "g"), z("Zwiebel", 1, "Stück")]), m(6, [z("Reis", 90.5, "g"), z("Zwiebeln", 2, "Stück")])])
+    func json(_ s: ShoppingState, _ r: [Recipe] = []) throws -> String {
+        String(data: try JSONSerialization.data(withJSONObject: MealPlans.shareRow(w, s, r), options: .sortedKeys), encoding: .utf8)!
+    }
+    let reis = #"{"amount":180,"name":"Reis","tag":"2026-12-28","unit":"g"}"#, reis2 = #"{"amount":90.5,"name":"Reis","tag":"2027-01-03","unit":"g"}"#
+    func row(_ l: [String]) -> String { "{\"items\":[\(l.joined(separator: ","))],\"tage\":7,\"von\":\"2026-12-28\"}" }
+    let alles = row([reis, #"{"amount":1,"name":"Zwiebel","tag":"2026-12-28","unit":"Stück"}"#, reis2, #"{"amount":2,"name":"Zwiebeln","tag":"2027-01-03","unit":"Stück"}"#])
+    check(try json(ShoppingState()) == alles, "Zentrale: eine Zeile je Zutat und Mahlzeit, sonst nichts")
+    let zwiebel = MealPlans.items(w).first { $0.name == "Zwiebel" }!.id
+    check(try json(ShoppingState(checked: [zwiebel], own: [OwnItem(name: "Kaffee")])) == row([reis, reis2]), "Zentrale: Abgehaktes und eigene Einträge fehlen")
+    check(try !json(ShoppingState(), [Recipe(title: "x", people: 1, ingredients: RecipeText.ingredients("1 l Milch"))]).contains("Milch"), "Zentrale: Rezepte bleiben auf dem iPhone")
+    w.meals[0].eaten = UUID()
+    check(try json(ShoppingState()) == alles, "Zentrale: „Gegessen“ ändert nichts")
+}
 try await pruefen()
 try await rezepte()
+try zentrale()

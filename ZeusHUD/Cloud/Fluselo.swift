@@ -21,7 +21,7 @@ struct FluseloLinkView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: "Was Fluselo bekommt")
-                            Text("Nur eine Tageszusammenfassung: Schlafdauer und Tiefschlaf, Aufwachzeit, Ruhepuls, Schritte heute und gestern, Trainingsminuten und ein Vorschlag, wie voll dein Tag sein darf. Keine einzelnen Messwerte, kein Standort, kein Essen.")
+                            Text("Nur eine Tageszusammenfassung: Schlafdauer und Tiefschlaf, Aufwachzeit, Ruhepuls, Schritte heute und gestern, Trainingsminuten und ein Vorschlag, wie voll dein Tag sein darf. Keine einzelnen Messwerte, kein Standort. Zutaten aus dem Essensplan nur, wenn du das auf der Einkaufsliste einschaltest.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             Text("Du kannst die Verbindung jederzeit trennen. Dann bekommt Fluselo sofort nichts mehr.")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
@@ -115,6 +115,7 @@ struct FluseloLinkView: View {
     private func revoke() async {
         do {
             _ = try await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
+            try? await MealShare.shared.stop()
             code = ""; msg = "Getrennt. Fluselo bekommt keine Werte mehr."
         } catch {
             msg = "Trennen hat nicht geklappt, Fluselo kann noch lesen: \(error.localizedDescription)"

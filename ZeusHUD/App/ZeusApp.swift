@@ -34,12 +34,14 @@ struct ZeusApp: App {
                     if p == .active {
                         WidgetBridge.push(watch)
                         Task { await BPReminder.shared.check() }
+                        Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
                 .onOpenURL { openWorkout($0) }
                 .task {
                     let rescued = WorkoutRescue.recover()
+                    MealShare.shared.start()
                     LiveWorkout.clearOld()
                     #if targetEnvironment(simulator)
                     // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
