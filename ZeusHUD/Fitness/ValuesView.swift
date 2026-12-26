@@ -411,7 +411,6 @@ struct LabReviewView: View {
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var camera = false
-    @FocusState private var focus: Bool
 
     var body: some View {
         let built = d.rows.map { $0.build() }, unsure = d.rows.filter(\.unsure).count
@@ -433,10 +432,10 @@ struct LabReviewView: View {
                     DatePicker("Blutabnahme", selection: Binding(get: { d.date }, set: { d.date = Calendar.current.startOfDay(for: $0); d.dateKnown = true }), in: ...Date(), displayedComponents: .date)
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
                     if !d.dateKnown { Note("Das Datum stand nicht lesbar auf dem Befund. Stimmt der Tag?", 13, Palette.amber) }
-                    TextField("Notiz, z. B. Hausarzt", text: $d.title).textFieldStyle(HUDFieldStyle()).focused($focus)
+                    TextField("Notiz, z. B. Hausarzt", text: $d.title).textFieldStyle(HUDFieldStyle())
                     ForEach($d.rows) { $e in
                         let v = e.build(), id = e.id
-                        LabEditRow(e: $e, bad: v == nil, twice: v.map { doubles.contains($0.series) } ?? false, focus: $focus) { d.rows.removeAll { $0.id == id } }
+                        LabEditRow(e: $e, bad: v == nil, twice: v.map { doubles.contains($0.series) } ?? false) { d.rows.removeAll { $0.id == id } }
                     }
                     HStack(spacing: 10) {
                         Button { d.rows.append(LabEdit()) } label: { Label("Wert", systemImage: "plus") }.buttonStyle(HUDButtonStyle())
@@ -450,7 +449,7 @@ struct LabReviewView: View {
             }
         }
         .interactiveDismissDisabled(!d.rows.isEmpty)   // nicht aus Versehen wegwischen
-        .toolbar { ToolbarItemGroup(placement: .keyboard) { Spacer(); Button("Fertig") { focus = false } } }
+        .toolbar { ToolbarItemGroup(placement: .keyboard) { Spacer(); Button("Fertig") { UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil) } } }
         .environment(\.locale, german)
         .sheet(isPresented: $camera) { CameraPicker { d.read($0) }.ignoresSafeArea() }
     }
@@ -468,14 +467,13 @@ private struct LabEditRow: View {
     @Binding var e: LabEdit
     let bad: Bool
     let twice: Bool
-    var focus: FocusState<Bool>.Binding
     let onDelete: () -> Void
 
     var body: some View {
         let warn = e.unsure || twice
         VStack(alignment: .leading, spacing: 8) {
             HStack(spacing: 4) {
-                TextField("Name, z. B. Ferritin", text: $e.name).textFieldStyle(HUDFieldStyle()).focused(focus).accessibilityLabel("Name")
+                TextField("Name, z. B. Ferritin", text: $e.name).textFieldStyle(HUDFieldStyle()).accessibilityLabel("Name")
                 Button(action: onDelete) { Image(systemName: "xmark").foregroundColor(Palette.red).frame(width: 40, height: 44) }
                     .buttonStyle(.plain).accessibilityLabel("\(e.name.isEmpty ? "Wert" : e.name) entfernen")
             }
@@ -522,7 +520,7 @@ private struct LabEditRow: View {
                 if c != v.wrappedValue { v.wrappedValue = String(c); e.unsure = false }   // von Hand geändert = geprüft
             }))
             .keyboardType(allowed == nil ? .default : label == "Wert" ? .numbersAndPunctuation : .decimalPad)
-            .autocorrectionDisabled().textInputAutocapitalization(.never).focused(focus)
+            .autocorrectionDisabled().textInputAutocapitalization(.never)
             .font(HUDFont.body(16)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.7)
             .padding(.horizontal, 8).frame(height: 44)
             .background(RoundedRectangle(cornerRadius: 12).fill(Palette.fill))
@@ -543,7 +541,7 @@ struct LabDetailView: View {
                 VStack(alignment: .leading, spacing: 12) {
                     SheetHead(title: v.name, button: "Fertig")
                     BigNumber(value: LabStore.text(v), unit: v.unit, color: v.outside ? Palette.amber : Palette.text)
-                    Note(place.isEmpty ? "Befund vom \(dayText(s.last.date))" : place.prefix(1).uppercased() + place.dropFirst() + ", laut Befund vom \(dayText(s.last.date))", 15)
+                    Note(place.isEmpty ? "Befund vom \(dayText(s.last.date))" : "\(place.prefix(1).uppercased())\(place.dropFirst()), laut Befund vom \(dayText(s.last.date))", 15)
                     if s.points.count > 1 {
                         Panel {
                             VStack(alignment: .leading, spacing: 8) {
@@ -605,7 +603,7 @@ private struct Trend: View {
             }
             if showDots {
                 ForEach(Array(dots.enumerated()), id: \.offset) { _, d in
-                    PointMark(x: .value("Zeit", d.t), y: .value("Wert", d.v)).foregroundStyle(d.out ? Palette.amber : color).symbol(d.out ? .diamond : .circle).symbolSize(d.out ? 80 : 40)
+                    PointMark(x: .value("Zeit", d.t), y: .value("Wert", d.v)).foregroundStyle(d.out ? Palette.amber : color).symbol(d.out ? BasicChartSymbolShape.diamond : BasicChartSymbolShape.circle).symbolSize(d.out ? 80 : 40)
                 }
             }
         }
@@ -727,12 +725,18 @@ private struct SugarTab: View {
                     }
                 }
                 if let r = store.range {
-                    let o = s.below + s.above, p = Double(o) * 100 / Double(s.count)
-                    Note("Dein Bereich \(store.show(r.lowerBound))–\(store.show(r.upperBound)): "
-                         + (o == 0 ? "alle Werte darin" : "\(s.below) Werte darunter, \(s.above) darüber (\(p < 1 ? "unter 1" : "\(Int(p.rounded()))") % außerhalb)"), 15, o == 0 ? Palette.text : Palette.amber)
+                    let outside = s.below + s.above
+                    Note("Dein Bereich \(store.show(r.lowerBound))–\(store.show(r.upperBound)): \(outsideText(s))", 15, outside == 0 ? Palette.text : Palette.amber)
                 }
             }
         }
+    }
+
+    private func outsideText(_ s: GlucoseStore.Stats) -> String {
+        let n = s.below + s.above, p = Double(n) * 100 / Double(s.count)
+        if n == 0 { return "alle Werte darin" }
+        let share = p < 1 ? "unter 1" : "\(Int(p.rounded()))"
+        return "\(s.below) Werte darunter, \(s.above) darüber (\(share) % außerhalb)"
     }
 
     private var connect: some View {
