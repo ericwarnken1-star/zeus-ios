@@ -14,11 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swiftc -parse $(find ZeusHUD -name '*.swift')
+      - run: |
+          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift tests/laborwerte/main.swift -o pruefen
+          ./pruefen tests/laborwerte
   iphone:   # App bauen, Bilder machen
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-26, macos-15, macos-15-intel]   # GitHub teilt nicht immer jede Mac-Art zu, eine reicht
+        os: [macos-15-intel]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:

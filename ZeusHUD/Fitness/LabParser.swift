@@ -321,10 +321,16 @@ enum LabParser {
     /// dass jedes Wort mit seinem linken Nachbarn verglichen wird und nicht mit der ganzen Zeile.
     static func rows(_ words: [OcrWord]) -> [String] {
         guard !words.isEmpty else { return [] }
-        struct P { let w: OcrWord, x: Double, y: Double }
+        struct P { let w: OcrWord, x: Double, y: Double; var left: Double { x - w.w / 2 } }
         let a = -tilt(words) * .pi / 180, c = cos(a), s = sin(a)
-        let pts = words.filter { !$0.text.trimmingCharacters(in: .whitespaces).isEmpty }
-            .map { P(w: $0, x: $0.cx * c - $0.cy * s, y: $0.cx * s + $0.cy * c) }.sorted { $0.x - $0.w.w / 2 < $1.x - $1.w.w / 2 }
+        // In Schritten mit festen Typen, sonst bricht der Swift-Compiler auf langsamen Macs ab
+        let filled = words.filter { !$0.text.trimmingCharacters(in: .whitespaces).isEmpty }
+        let turned = filled.map { (w: OcrWord) -> P in
+            let x: Double = w.cx * c - w.cy * s
+            let y: Double = w.cx * s + w.cy * c
+            return P(w: w, x: x, y: y)
+        }
+        let pts = turned.sorted { $0.left < $1.left }
         var rows: [[P]] = []
         for p in pts {
             var best: Int?, dist = Double.infinity
