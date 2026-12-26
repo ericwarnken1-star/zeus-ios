@@ -12,6 +12,7 @@ final class LiveWorkout {
     private var id: String?
     private var timerStart = Date()
     private var last = Date.distantPast
+    private var shown: State?   // zuletzt geschickter Stand
     private var chain: Task<Void, Never>?   // hält die Reihenfolge der Aktualisierungen ein
     private init(gps: Bool) { isGPS = gps }
 
@@ -19,7 +20,7 @@ final class LiveWorkout {
 
     func start(_ sport: Sport, meters: Double?) {
         guard #available(iOS 16.2, *), Self.enabled, !Screenshots.active, ActivityAuthorizationInfo().areActivitiesEnabled else { return }
-        timerStart = Date(); last = Date()
+        timerStart = Date(); last = Date(); shown = nil
         let a = WorkoutAttributes(sport: sport.name, icon: sport.icon, gps: isGPS)
         do {
             id = try Activity.request(attributes: a, content: content(State(timerStart: timerStart, elapsed: 0, meters: meters))).id
@@ -29,11 +30,25 @@ final class LiveWorkout {
         }
     }
 
-    /// Höchstens alle 5 Sekunden, bei Pause und Weiter sofort
+    private static var interval: TimeInterval {
+        #if targetEnvironment(simulator)
+        // Prüf-Ablauf: auf langsamen Test-Macs bricht jede Aktualisierung das Zeichnen der vorigen ab
+        let t = UserDefaults.standard.double(forKey: "lockscreen.interval"); if t > 0 { return t }
+        #endif
+        return 5
+    }
+
+    /// Höchstens alle 5 Sekunden und nur bei sichtbaren Änderungen, bei Pause und Weiter sofort.
+    /// Spätestens nach einer Minute trotzdem, sonst gilt die Anzeige als veraltet.
     func update(elapsed: TimeInterval, paused: Bool, bpm: Int?, meters: Double?, speed: String?, kcal: Double, now force: Bool = false) {
-        guard #available(iOS 16.2, *), let id, force || Date().timeIntervalSince(last) >= 5 else { return }
-        last = Date()
+        guard #available(iOS 16.2, *), let id else { return }
+        let gap = Date().timeIntervalSince(last)
+        guard force || gap >= Self.interval else { return }
         let s = state(elapsed, paused, bpm, meters, speed, kcal)
+        var visible = s
+        visible.elapsed = 0   // die Uhr zählt iOS selbst
+        guard force || gap >= 60 || visible != shown else { return }
+        last = Date(); shown = visible
         push { await Self.find(id)?.update(self.content(s)) }
     }
 
@@ -70,7 +85,8 @@ final class LiveWorkout {
         let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
         let p = Double(bpm ?? 0) / Double(max(1, 220 - age))
         let z = bpm == nil ? 0 : p < 0.6 ? 1 : p < 0.7 ? 2 : p < 0.8 ? 3 : p < 0.9 ? 4 : 5
-        return State(timerStart: timerStart, elapsed: elapsed, paused: paused, bpm: bpm, zone: z, meters: meters, speed: speed, kcal: Int(kcal))
+        return State(timerStart: timerStart, elapsed: elapsed, paused: paused, bpm: bpm, zone: z,
+                     meters: meters.map { ($0 / 10).rounded(.down) * 10 }, speed: speed, kcal: Int(kcal))
     }
 
     @available(iOS 16.2, *)
