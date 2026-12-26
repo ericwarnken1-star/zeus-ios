@@ -67,15 +67,37 @@ final class NutritionStore: ObservableObject {
         let f = foods(on: day)
         return (f.reduce(0) { $0 + $1.kcal }, f.reduce(0) { $0 + $1.protein }, f.reduce(0) { $0 + $1.carbs }, f.reduce(0) { $0 + $1.fat })
     }
-    /// Zuletzt gegessene Lebensmittel zum schnellen Wiederholen
-    var recents: [FoodEntry] {
+    /// Zuletzt gegessene Lebensmittel zum schnellen Wiederholen. Was es bei dieser Mahlzeit schon gab, steht zuerst.
+    func recents(for meal: FoodEntry.Meal) -> [FoodEntry] {
         var seen = Set<String>(); var out: [FoodEntry] = []
-        for f in foods.sorted(by: { $0.date > $1.date }) where !seen.contains(f.name) { seen.insert(f.name); out.append(f); if out.count >= 12 { break } }
+        let sorted = foods.sorted { ($0.meal == meal) != ($1.meal == meal) ? $0.meal == meal : $0.date > $1.date }
+        for f in sorted where !seen.contains(f.name) { seen.insert(f.name); out.append(f); if out.count >= 12 { break } }
         return out
     }
 
     // MARK: Hinzufügen
-    func add(_ e: FoodEntry) { foods.append(e); Task { await writeFood(e) } }
+    func add(_ e: FoodEntry) { foods.append(e); health { await self.writeFood(e) } }
+    /// Dasselbe Lebensmittel mit derselben Menge noch einmal eintragen
+    func addAgain(_ f: FoodEntry, meal: FoodEntry.Meal, day: Date) -> FoodEntry {
+        var e = f
+        e.id = UUID(); e.meal = meal
+        e.date = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+        add(e)
+        return e
+    }
+    /// Menge eines Eintrags ändern, auch in Apple Health
+    func setGrams(_ e: FoodEntry, _ grams: Double) {
+        guard let i = foods.firstIndex(where: { $0.id == e.id }) else { return }
+        foods[i].grams = grams
+        let new = foods[i]
+        health { await self.removeFromHealth(new.id); await self.writeFood(new) }
+    }
+    private var lastHealth: Task<Void, Never>?
+    /// Apple Health der Reihe nach, damit schnelles Eintragen, Ändern und Löschen keine doppelten Einträge hinterlässt
+    private func health(_ work: @escaping () async -> Void) {
+        let before = lastHealth
+        lastHealth = Task { await before?.value; await work() }
+    }
     /// Mahlzeit vom Vortag mit einem Tipp wiederholen
     func repeatMeal(_ m: FoodEntry.Meal, to day: Date) {
         guard let prev = cal.date(byAdding: .day, value: -1, to: day) else { return }
@@ -97,13 +119,14 @@ final class NutritionStore: ObservableObject {
     }
     func remove(_ e: FoodEntry) {
         foods.removeAll { $0.id == e.id }
-        // Auch aus Apple Health entfernen (Einträge, die DigiFit mit dieser ID geschrieben hat)
-        Task {
-            let pred = HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeyExternalUUID, allowedValues: ["\(e.id)"])
-            let types: [HKObjectType] = [HKCorrelationType(.food), HKQuantityType(.dietaryEnergyConsumed), HKQuantityType(.dietaryProtein),
-                                         HKQuantityType(.dietaryCarbohydrates), HKQuantityType(.dietaryFatTotal)]
-            for t in types { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) }
-        }
+        health { await self.removeFromHealth(e.id) }
+    }
+    /// Aus Apple Health entfernen (Einträge, die DigiFit mit dieser ID geschrieben hat)
+    private func removeFromHealth(_ id: UUID) async {
+        let pred = HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeyExternalUUID, allowedValues: ["\(id)"])
+        let types: [HKObjectType] = [HKCorrelationType(.food), HKQuantityType(.dietaryEnergyConsumed), HKQuantityType(.dietaryProtein),
+                                     HKQuantityType(.dietaryCarbohydrates), HKQuantityType(.dietaryFatTotal)]
+        for t in types { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) }
     }
     /// Wasser für den gewählten Tag (heute: jetzt, sonst mittags an dem Tag)
     func addWater(_ ml: Double, on day: Date = Date()) {

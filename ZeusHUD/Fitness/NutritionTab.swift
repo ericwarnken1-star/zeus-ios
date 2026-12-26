@@ -7,6 +7,7 @@ struct NutritionTab: View {
     @Environment(\.palette) var pal
     @State private var day = Date()
     @State private var adding: FoodEntry.Meal?
+    @State private var editing: FoodEntry?
     @State private var weightText = ""
     @State private var showGoals = false
     @State private var showDevices = false
@@ -39,6 +40,7 @@ struct NutritionTab: View {
             }
         }
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
+        .sheet(item: $editing) { EditFoodView(food: $0).environment(\.palette, pal) }
         .sheet(isPresented: $showGoals) { GoalsView().environment(\.palette, pal) }
         .sheet(isPresented: $showDevices) { DevicesView().environment(\.palette, pal) }
     }
@@ -102,9 +104,17 @@ struct NutritionTab: View {
                         }
                         ForEach(items) { f in
                             HStack {
-                                Text(f.name).font(HUDFont.body(15)).lineLimit(1)
-                                Spacer()
-                                Text("\(Int(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                                // Tippen auf Name oder Menge öffnet „Menge ändern“
+                                Button { editing = f } label: {
+                                    HStack {
+                                        Text(f.name).font(HUDFont.body(15)).foregroundColor(Palette.text).lineLimit(1)
+                                        Spacer()
+                                        Text("\(fmtGrams(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.body(13)).foregroundColor(Palette.text).lineLimit(1).fixedSize()
+                                            .padding(.horizontal, 10).padding(.vertical, 5).background(Capsule().fill(Palette.fill))
+                                    }
+                                    .frame(minHeight: 44).contentShape(Rectangle())
+                                }
+                                .buttonStyle(SoftPress()).accessibilityHint("Menge ändern")
                                 Button { n.remove(f) } label: { Image(systemName: "xmark").font(.system(size: 13, weight: .semibold)).frame(width: 32, height: 32).contentShape(Rectangle()) }
                                     .foregroundColor(Palette.red).accessibilityLabel("\(f.name) entfernen")
                             }
@@ -201,6 +211,9 @@ struct AddFoodView: View {
     @State private var mC = ""
     @State private var mF = ""
     @State private var photo = false
+    // Reihenfolge beim Öffnen festhalten, sonst springen die Zeilen nach jedem Eintragen
+    @State private var recents: [FoodEntry] = []
+    @State private var added: [UUID: FoodEntry] = [:]
 
     var body: some View {
         ZStack {
@@ -210,13 +223,14 @@ struct AddFoodView: View {
                     HStack {
                         Text(meal.label).font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()
-                        Button("Schließen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
+                        Button(added.isEmpty ? "Schließen" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
                     if let p = picked { amount(p) } else { chooser }
                 }
                 .padding(16)
             }
         }
+        .onAppear { if recents.isEmpty { recents = n.recents(for: meal) } }
         .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
@@ -228,6 +242,12 @@ struct AddFoodView: View {
 
     private var chooser: some View {
         VStack(alignment: .leading, spacing: 12) {
+            if results.isEmpty, !recents.isEmpty {
+                RecentFoods(meal: meal, day: day, added: $added, list: recents) { f in
+                    picked = .init(name: f.name, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode)
+                    grams = fmtGrams(f.grams)
+                }
+            }
             if BarcodeScanner.isAvailable {
                 Button("▦ Barcode scannen") { scanning = true }.buttonStyle(HUDButtonStyle(filled: true))
             }
@@ -239,12 +259,6 @@ struct AddFoodView: View {
             if busy { ProgressView().tint(pal.accent) }
             if !note.isEmpty { Text(note).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
             ForEach(Array(results.enumerated()), id: \.offset) { _, p in row(p) }
-            if !n.recents.isEmpty {
-                Label2(text: "Zuletzt")
-                ForEach(n.recents) { f in
-                    row(NutritionStore.Product(name: f.name, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode), grams: f.grams)
-                }
-            }
             Label2(text: "Grundnahrungsmittel")
             ForEach(Array(NutritionStore.basics.enumerated()), id: \.offset) { _, p in row(p) }
             DisclosureGroup {
@@ -263,10 +277,8 @@ struct AddFoodView: View {
         }
     }
 
-    private func row(_ p: NutritionStore.Product, grams g: Double? = nil) -> some View {
-        Button {
-            picked = p; if let g { grams = String(Int(g)) }
-        } label: {
+    private func row(_ p: NutritionStore.Product) -> some View {
+        Button { picked = p } label: {
             HStack {
                 Text(p.name).font(HUDFont.body(15)).foregroundColor(Palette.text).lineLimit(1)
                 Spacer()

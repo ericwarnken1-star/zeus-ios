@@ -1,0 +1,5 @@
+essen -zeus.tab 2 -zeus.design glas -scroll.y 330
+neu -screen essen-neu -zeus.design glas
+menge -screen essen-menge -zeus.design glas
+neu-hell -screen essen-neu -zeus.design hell
+menge-cyber -screen essen-menge -zeus.design cyber
