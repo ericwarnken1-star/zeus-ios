@@ -67,14 +67,16 @@ final class HomeStore: ObservableObject {
         } }
     }
 
+    /// Standard für neue Nutzer. Training, Essen, Coach und Mehr stehen immer in der Leiste unten und deshalb nicht noch einmal hier.
+    /// Oben die schnellen Griffe, darunter die Ordner; Seite 2 zeigt nur Werte.
     static var defaults: [[HomeItem]] {
         [
             [HomeItem(kind: .coach), HomeItem(kind: .heart, size: .large),
-             .app(.tagesform), .app(.gps), .app(.training), .app(.essen),
-             .app(.wasser), .app(.coach), .folder("Auswertung", Dest.fAuswertung.children), .folder("Fitness", Dest.fTraining.children),
-             .folder("Wohlbefinden", Dest.fWohl.children), .folder("Freunde", Dest.fFreunde.children), .app(.uhr), .app(.alle)],
+             .app(.tagesform), .app(.gps), .app(.wasser), .app(.uhr),
+             .folder("Auswertung", Dest.fAuswertung.children), .folder("Fitness", Dest.fTraining.children.filter { $0 != .training }),
+             .folder("Wohlbefinden", Dest.fWohl.children), .folder("Freunde", Dest.fFreunde.children)],
             [.w(.herz, .medium), .w(.schritte, .small), .w(.schlaf, .small), .w(.gegessen, .medium), .w(.tagesform, .small), .w(.wasser, .small),
-             .app(.stimmung), .app(.routen), .app(.freunde), .app(.aussehen), .w(.level, .small), .w(.abenteuer, .small), .w(.plan, .medium)],
+             .w(.level, .small), .w(.abenteuer, .small), .w(.plan, .medium)],
         ]
     }
 
