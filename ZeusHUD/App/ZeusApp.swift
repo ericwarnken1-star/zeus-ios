@@ -50,6 +50,12 @@ struct ZeusApp: App {
                         watch.workout.begin(steps: nil, meters: nil)
                         LiveWorkout.logState()
                     }
+                    // Bildschirmfotos: Seite nach unten schieben, damit auch der untere Teil zu sehen ist
+                    let down = UserDefaults.standard.double(forKey: "scroll.y")
+                    if down > 0 {
+                        try? await Task.sleep(nanoseconds: 3_000_000_000)
+                        Screenshots.scroll(down)
+                    }
                     // Prüf-Ablauf „blutdruck-pruefen“: PDF mit Beispielwerten ablegen, Erinnerung planen
                     if UserDefaults.standard.bool(forKey: "bp.test") { await BPReport.simulatorTest() }
                     #endif
@@ -81,9 +87,9 @@ struct RootTabs: View {
 
     @ViewBuilder private var current: some View {
         switch router.tab {
-        case 1: TrainingTab()
-        case 2: NutritionTab()
-        case 3: CoachTab()
+        case 1: TrainingTab().environment(\.pageTint, Dest.training.pageTint)
+        case 2: NutritionTab().environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case 3: CoachTab().environment(\.pageTint, Dest.coach.pageTint)
         case 4: MoreTab(style: $style)
         default: HomeTab(style: $style)
         }
@@ -104,7 +110,7 @@ struct RootTabs: View {
                     default: EmptyView()
                     }
                 }
-                .environmentObject(w).environment(\.palette, pal)
+                .environmentObject(w).environment(\.palette, pal).environment(\.pageTint, d.pageTint)
             }
     }
 }
@@ -114,10 +120,24 @@ enum Screenshots {
     static var active: Bool { UserDefaults.standard.bool(forKey: "screenshots") }
     static var screen: String? { active ? UserDefaults.standard.string(forKey: "screen") : nil }
 
+    #if targetEnvironment(simulator)
+    /// Schiebt die erste hohe Seite im Fenster nach unten
+    @MainActor static func scroll(_ y: Double) {
+        func find(_ v: UIView) -> UIScrollView? {
+            if let s = v as? UIScrollView, s.contentSize.height > s.bounds.height + 20 { return s }
+            for c in v.subviews { if let s = find(c) { return s } }
+            return nil
+        }
+        let window = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first }.first
+        guard let s = window.flatMap(find) else { return }
+        s.setContentOffset(CGPoint(x: 0, y: min(y, s.contentSize.height - s.bounds.height + s.adjustedContentInset.bottom)), animated: false)
+    }
+    #endif
+
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style)
-        case "progress": ProgressTab()
+        case "progress": ProgressTab().environment(\.pageTint, Dest.tagesform.pageTint)
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
         case "run": RunView()
@@ -127,7 +147,7 @@ enum Screenshots {
         case "gym": GymView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
-        case "stats": StatsView()
+        case "stats": StatsView().environment(\.pageTint, Dest.statistik.pageTint)
         case "design": NavigationStack { DesignView(style: style) }
         case "suche": SearchView()
         case "level": NavigationStack { LevelView() }

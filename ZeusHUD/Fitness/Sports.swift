@@ -190,14 +190,14 @@ struct SportPicker: View {
         LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
             ForEach(list) { sp in
                 Button { selected = sp; Sports.used(sp); dismiss() } label: {
-                    HStack(spacing: 6) {
-                        Text(sp.icon)
+                    HStack(spacing: 8) {
+                        if techy { Text(sp.icon) } else { IconChip(symbol: sp.symbol, color: sp.colors[1], size: 28) }
                         Text(sp.name).font(HUDFont.body(14, bold: true)).lineLimit(1).minimumScaleFactor(0.7)
                         Spacer(minLength: 0)
                         if sp.gps { Text("GPS").font(HUDFont.mono(7)).foregroundColor(Palette.dim) }
                     }
                     .foregroundColor(selected.id == sp.id ? pal.onAccent : Palette.text)
-                    .padding(.horizontal, 10).frame(height: 42)
+                    .padding(.horizontal, 10).frame(height: techy ? 42 : 48)
                     .background(selected.id == sp.id ? AnyShapeStyle(pal.accent) : techy ? AnyShapeStyle(.ultraThinMaterial) : AnyShapeStyle(Palette.card))
                     .overlay(ChamferShape(cut: 12).stroke(pal.accent.opacity(techy ? 0.4 : 0), lineWidth: 1))
                     .clipShape(ChamferShape(cut: 12))

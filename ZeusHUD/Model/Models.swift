@@ -91,6 +91,7 @@ enum Storage {
         try? d.write(to: dir.appendingPathComponent(name), options: .atomic)
     }
     static func url(_ name: String) -> URL { dir.appendingPathComponent(name) }
+    static func modified(_ name: String) -> Date? { (try? FileManager.default.attributesOfItem(atPath: url(name).path))?[.modificationDate] as? Date }
 }
 
 

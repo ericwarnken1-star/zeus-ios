@@ -18,10 +18,9 @@ struct NutritionTab: View {
                 VStack(spacing: 14) {
                     TabHeader(title: "Ernährung", subtitle: "Kalorien · Nährwerte · Wasser · Gewicht")
                     HStack {
-                        Button("◀") { day = Calendar.current.date(byAdding: .day, value: -1, to: day)! }.buttonStyle(HUDButtonStyle()).frame(width: 56)
-                        Text(Calendar.current.isDateInToday(day) ? "Heute" : day.formatted(.dateTime.weekday(.abbreviated).day().month())).font(HUDFont.display(14)).frame(maxWidth: .infinity)
-                        Button("▶") { day = Calendar.current.date(byAdding: .day, value: 1, to: day)! }.buttonStyle(HUDButtonStyle()).frame(width: 56)
-                            .disabled(Calendar.current.isDateInToday(day))
+                        dayButton("chevron.left", "Tag zurück", -1)
+                        Text(Calendar.current.isDateInToday(day) ? "Heute" : day.formatted(.dateTime.weekday(.wide).day().month())).font(HUDFont.display(16)).foregroundColor(Palette.text).frame(maxWidth: .infinity)
+                        dayButton("chevron.right", "Tag vor", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
                     meals
@@ -44,24 +43,41 @@ struct NutritionTab: View {
         .sheet(isPresented: $showDevices) { DevicesView().environment(\.palette, pal) }
     }
 
+    private func dayButton(_ symbol: String, _ label: String, _ step: Int) -> some View {
+        Button { day = Calendar.current.date(byAdding: .day, value: step, to: day) ?? day } label: {
+            Image(systemName: symbol).font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.text).frame(width: 44, height: 44)
+                .background(GlassBackground(shape: Circle())).contentShape(Circle())
+        }
+        .buttonStyle(PressScale()).accessibilityLabel(label)
+    }
+
     private var summary: some View {
-        let t = n.totals(on: day)
+        let t = n.totals(on: day), left = n.goals.kcal - t.kcal, over = left < 0
         return Panel {
-        VStack(spacing: 10) {
-            HStack(alignment: .firstTextBaseline) {
-                Text("\(Int(t.kcal))").font(HUDFont.display(40, black: true)).foregroundColor(Palette.text)
-                Text("/ \(Int(n.goals.kcal)) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
-                Spacer()
-                Text("\(Int(max(0, n.goals.kcal - t.kcal))) übrig").font(HUDFont.mono(12)).foregroundColor(t.kcal > n.goals.kcal ? Palette.red : Palette.green)
-            }
-            bar(t.kcal / n.goals.kcal, pal.accent)
-            HStack(spacing: 12) {
-                macro("Protein", t.protein, n.proteinGoal, Color(hex: 0xff2bd6))
-                macro("Kohlenh.", t.carbs, n.goals.kcal * 0.45 / 4, Palette.amber)
-                macro("Fett", t.fat, n.goals.kcal * 0.3 / 9, Color(hex: 0x5b3cff))
+            VStack(spacing: 12) {
+                HStack(spacing: 20) {
+                    GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
+                        RingValue(value: "\(Int(abs(left)))", label: over ? "kcal drüber" : "kcal übrig", size: 32)
+                    }
+                    .frame(width: 136, height: 136)
+                    VStack(spacing: 11) {
+                        MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, showGoal: true)
+                        MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, showGoal: true)
+                        MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, showGoal: true)
+                    }
+                }
+                Text("\(Int(t.kcal)) von \(Int(n.goals.kcal)) kcal gegessen").font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
         }
     }
+
+    private func mealLook(_ m: FoodEntry.Meal) -> (symbol: String, color: Color) {
+        switch m {
+        case .breakfast: return ("sun.max.fill", Hue.day)
+        case .lunch: return ("fork.knife", Hue.food)
+        case .dinner: return ("moon.fill", Hue.sleep)
+        case .snack: return ("carrot.fill", Hue.pulse)
+        }
     }
 
     private var meals: some View {
@@ -70,7 +86,8 @@ struct NutritionTab: View {
                 let items = n.foods(on: day).filter { $0.meal == m }
                 Panel {
                     VStack(alignment: .leading, spacing: 6) {
-                        HStack {
+                        HStack(spacing: 12) {
+                            IconChip(symbol: mealLook(m).symbol, color: Hue.of(mealLook(m).color, pal), size: 36)
                             Text(m.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
                             Spacer()
                             Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
@@ -88,7 +105,8 @@ struct NutritionTab: View {
                                 Text(f.name).font(HUDFont.body(15)).lineLimit(1)
                                 Spacer()
                                 Text("\(Int(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                                Button("✕") { n.remove(f) }.foregroundColor(Palette.red)
+                                Button { n.remove(f) } label: { Image(systemName: "xmark").font(.system(size: 13, weight: .semibold)).frame(width: 32, height: 32).contentShape(Rectangle()) }
+                                    .foregroundColor(Palette.red).accessibilityLabel("\(f.name) entfernen")
                             }
                         }
                     }
@@ -103,20 +121,30 @@ struct NutritionTab: View {
     }
 
     private var waterPanel: some View {
-        let water = n.waterMl(on: day)
-        return Panel {
-        VStack(spacing: 8) {
-            HStack {
-                Text("\(Int(water)) / \(Int(n.goals.waterMl)) ml").font(HUDFont.display(20)).foregroundColor(Palette.text)
+        let water = n.waterMl(on: day), f = water / max(1, n.goals.waterMl)
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(comma1(water / 1000)).font(HUDFont.display(36)).foregroundColor(Palette.text)
+                Text("von \(comma1(n.goals.waterMl / 1000)) l").font(HUDFont.body(16)).foregroundColor(Palette.text.opacity(0.85))
                 Spacer()
-                Text("💧").font(.system(size: TextScale.f * 24))
+                Text("\(Int(f * 100)) %").font(HUDFont.display(17)).foregroundColor(Palette.text)
             }
-            bar(water / n.goals.waterMl, Color(hex: 0x29d9ff))
+            Spacer(minLength: 22)
             HStack(spacing: 8) {
-                ForEach([150, 250, 330, 500], id: \.self) { ml in Button("+\(ml)") { n.addWater(Double(ml), on: day) }.buttonStyle(HUDButtonStyle()) }
+                ForEach([150, 250, 330, 500], id: \.self) { ml in
+                    Button { withAnimation { n.addWater(Double(ml), on: day) } } label: {
+                        Text("+\(ml)").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text)
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .background(ChamferShape(cut: 12).fill(AppDesign.current.light ? Color.white.opacity(0.75) : Color.white.opacity(0.20))).contentShape(Rectangle())
+                    }
+                    .buttonStyle(SoftPress()).accessibilityLabel("\(ml) Milliliter Wasser eintragen")
+                }
             }
         }
-    }
+        .padding(16).frame(maxWidth: .infinity, minHeight: 150)
+        .background(WaterWaves(fraction: f))
+        .background(CardBackground(shape: ChamferShape()))
+        .clipShape(ChamferShape())
     }
 
     private var weightPanel: some View {
@@ -142,31 +170,13 @@ struct NutritionTab: View {
             }
         }
     }
-
-    private func bar(_ f: Double, _ c: Color) -> some View {
-        GeometryReader { g in
-            ZStack(alignment: .leading) {
-                Capsule().fill(c.opacity(0.18))
-                Capsule().fill(f > 1 ? Palette.red : c).frame(width: g.size.width * min(1, max(0, f)))
-                    .shadow(color: AppDesign.current.techy ? c : .clear, radius: 4)
-            }
-        }.frame(height: 6)
-    }
-    private func macro(_ l: String, _ v: Double, _ goal: Double, _ c: Color) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(l).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-            Text("\(Int(v)) / \(Int(goal)) g").font(HUDFont.mono(11)).foregroundColor(Palette.text)
-            bar(v / max(1, goal), c)
-        }.frame(maxWidth: .infinity)
-    }
 }
 
 struct WeightChart: View {
-    @Environment(\.palette) var pal
     let entries: [WeightEntry]
     var body: some View {
         let pts = entries.sorted { $0.date < $1.date }.suffix(60).map(\.kg)
-        return HRChart(values: Array(pts)).frame(height: pts.count > 1 ? 90 : 0).opacity(pts.count > 1 ? 1 : 0)
+        return HRChart(values: Array(pts), color: Hue.weight, height: pts.count > 1 ? 90 : 0).opacity(pts.count > 1 ? 1 : 0)
     }
 }
 

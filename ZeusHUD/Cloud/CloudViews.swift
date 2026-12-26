@@ -213,12 +213,12 @@ struct CoachTab: View {
     @AppStorage("coach.autosend") private var autosend = false
     @State private var showAccount = false
 
-    private let quick = [
-        "Wie geht es mir diese Woche?",
-        "Mach mir einen Trainingsplan für die nächsten 7 Tage",
-        "Was soll ich heute trainieren?",
-        "Wie kann ich besser schlafen?",
-        "Gib mir Ernährungstipps für mein Ziel",
+    private let quick: [(symbol: String, color: Color, text: String)] = [
+        ("chart.line.uptrend.xyaxis", Hue.day, "Wie geht es mir diese Woche?"),
+        ("flame.fill", Hue.calories, "Was soll ich heute trainieren?"),
+        ("moon.fill", Hue.sleep, "Wie kann ich besser schlafen?"),
+        ("fork.knife", Hue.food, "Gib mir Ernährungstipps für mein Ziel"),
+        ("calendar", Hue.training, "Mach mir einen Trainingsplan für die nächsten 7 Tage"),
     ]
 
     var body: some View {
@@ -262,16 +262,30 @@ struct CoachTab: View {
 
     private var intro: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Dein Coach kennt deine Werte von Uhr, Apple Health, Training, Ernährung und Tagesform und schreibt dir Pläne und Tipps.")
-                .font(HUDFont.body(15)).foregroundColor(Palette.text)
-            ForEach(quick, id: \.self) { q in
-                Button(q) { send(q) }.buttonStyle(HUDButtonStyle()).disabled(!cloud.loggedIn || sending)
+            VStack(spacing: 6) {
+                CoachOrb()
+                Text(greeting).font(HUDFont.display(26)).foregroundColor(Palette.text)
+                Text("Dein Coach kennt deine Werte von Uhr, Apple Health, Training, Ernährung und Tagesform und schreibt dir Pläne und Tipps.")
+                    .font(HUDFont.body(16)).foregroundColor(Palette.dim).multilineTextAlignment(.center)
+            }
+            .frame(maxWidth: .infinity).padding(.bottom, 8)
+            ForEach(quick, id: \.text) { q in
+                AskCard(symbol: q.symbol, color: q.color, text: q.text) { send(q.text) }.disabled(!cloud.loggedIn || sending)
             }
             if cloud.loggedIn {
                 AIPlanButton { Router.shared.flash("Dein KI-Wochenplan steht im Training-Reiter") }
             }
             Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic, USA) geschickt. Anthropic nutzt sie nicht zum Training; sie können dort bis zu 30 Tage gespeichert werden.")
                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+        }
+    }
+
+    private var greeting: String {
+        switch Calendar.current.component(.hour, from: Date()) {
+        case ..<5: return "Noch wach?"
+        case ..<11: return "Guten Morgen!"
+        case ..<18: return "Hallo!"
+        default: return "Guten Abend!"
         }
     }
 

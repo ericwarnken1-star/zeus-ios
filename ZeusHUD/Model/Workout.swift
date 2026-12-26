@@ -154,6 +154,16 @@ struct LoggedWorkout: Codable, Identifiable {
 
 enum WorkoutLog {
     static func all() -> [LoggedWorkout] { Storage.load("workouts.json", as: [LoggedWorkout].self) ?? [] }
+    /// Trainings von heute. Wird bei jedem Pulswert gebraucht, deshalb nur neu gelesen, wenn sich die Datei oder der Tag geändert hat.
+    static func today() -> [LoggedWorkout] {
+        let changed = Storage.modified("workouts.json"), day = Calendar.current.startOfDay(for: Date())
+        if let c = cache, c.changed == changed, c.day == day { return c.list }
+        let list = all().filter { $0.start >= day }
+        cache = (changed, day, list)
+        return list
+    }
+    private static var cache: (changed: Date?, day: Date, list: [LoggedWorkout])?
+
     static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?) {
         var list = all()
         let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR)

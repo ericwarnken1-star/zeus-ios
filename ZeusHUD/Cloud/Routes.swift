@@ -357,7 +357,7 @@ struct ShareRouteView: View {
                     Toggle(isOn: $hideEnds) { Text("Start und Ziel 200 m kürzen (schützt deine Adresse)").font(HUDFont.body(15)) }.tint(pal.accent)
                     Toggle(isOn: $friendsOnly) { Text("Nur für Freunde sichtbar").font(HUDFont.body(15)) }.tint(pal.accent)
                     if !cloud.loggedIn {
-                        Text("Zum Teilen bitte unter Fortschritt › Konto anmelden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
+                        Text("Zum Teilen bitte unter Mehr › Konto anmelden.").font(HUDFont.body(14)).foregroundColor(Palette.amber)
                     }
                     Button("Teilen") {
                         Task {

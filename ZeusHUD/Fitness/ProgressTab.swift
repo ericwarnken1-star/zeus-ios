@@ -4,7 +4,6 @@ import SwiftUI
 struct ProgressTab: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
-    @ObservedObject private var badges = Badges.shared
     @ObservedObject private var notes = Notifier.shared
     @State private var scores = DayScores()
     @State private var hrv: (Double?, Double?) = (nil, nil)
@@ -24,12 +23,11 @@ struct ProgressTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     HStack(alignment: .top) {
-                        TabHeader(title: "Fortschritt", subtitle: "Tagesform · Belastung · Schlaf · Serien")
+                        TabHeader(title: "Mein Tag", subtitle: "Tagesform · Belastung · Schlaf · Serien")
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
                     }
-                    Button(Cloud.shared.loggedIn ? "Konto · Freunde · Rangliste" : "Konto erstellen · Freunde · Rangliste") { showAccount = true }
-                        .buttonStyle(HUDButtonStyle(active: true))
                     if scores.sick { sickCard }
+                    HeartGoalsPanel(goals: DayGoals.build(w))
                     readinessCard
                     HStack(spacing: 10) {
                         strainCard
@@ -49,6 +47,8 @@ struct ProgressTab: View {
                         Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
                         Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
+                    Button(Cloud.shared.loggedIn ? "Konto · Freunde · Rangliste" : "Konto erstellen · Freunde · Rangliste") { showAccount = true }
+                        .buttonStyle(HUDButtonStyle())
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
@@ -135,9 +135,10 @@ struct ProgressTab: View {
                 if items.isEmpty { Text("Noch keine Rekorde. Die kommen von selbst.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
                 ForEach(items) { r in
                     HStack {
-                        Text("🏆 " + r.title).font(HUDFont.body(15))
+                        Image(systemName: "trophy.fill").font(.system(size: 14)).foregroundColor(Hue.of(Hue.level, pal)).frame(width: 24)
+                        Text(r.title).font(HUDFont.body(15))
                         Spacer()
-                        Text(r.value).font(HUDFont.mono(12)).foregroundColor(pal.accent)
+                        Text(r.value).font(HUDFont.mono(12)).foregroundColor(Palette.text)
                         if let d = r.when { Text(d.formatted(.dateTime.day().month())).font(HUDFont.mono(9)).foregroundColor(Palette.dim) }
                     }
                 }
@@ -155,25 +156,18 @@ struct ProgressTab: View {
 
     private var readinessColor: Color {
         guard let r = scores.readiness else { return Palette.dim }
-        return r >= 67 ? Palette.green : r >= 34 ? Palette.amber : Palette.red
+        if AppDesign.current.techy { return r >= 67 ? Palette.green : r >= 34 ? Palette.amber : Palette.red }
+        // Für den Ring kräftige Farben in allen Designs, die dunkleren Töne von „hell“ sind für Text gedacht
+        return r >= 67 ? Color(hex: 0x30c55a) : r >= 34 ? Hue.day : Hue.pulse
     }
 
     private var readinessCard: some View {
         Panel {
             HStack(spacing: 16) {
-                ZStack {
-                    Circle().stroke(readinessColor.opacity(0.18), lineWidth: 10)
-                    Circle().trim(from: 0, to: CGFloat(scores.readiness ?? 0) / 100)
-                        .stroke(readinessColor, style: StrokeStyle(lineWidth: 10, lineCap: .round))
-                        .rotationEffect(.degrees(-90))
-                        .shadow(color: readinessColor, radius: 6)
-                    VStack(spacing: 0) {
-                        Text(scores.readiness.map(String.init) ?? "--").font(HUDFont.display(30, black: true)).foregroundColor(Palette.text)
-                        Text("/100").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                    }
+                GradientRing(fraction: Double(scores.readiness ?? 0) / 100, color: readinessColor, width: 11) {
+                    RingValue(value: scores.readiness.map(String.init) ?? "--", label: "von 100", size: 30)
                 }
                 .frame(width: 110, height: 110)
-                .animation(.easeOut(duration: 0.8), value: scores.readiness)
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Tagesform")
                     Text(scores.readiness == nil ? "Noch zu wenig Daten. Trag die Uhr eine Nacht und hol den Verlauf, dann rechnet die App deine Tagesform aus." : scores.readinessText)
@@ -207,15 +201,14 @@ struct ProgressTab: View {
                     Text("/21").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
                 GeometryReader { g in
-                    let wd = g.size.width
+                    let wd = g.size.width, low = scores.strainTarget.lowerBound / 21, high = scores.strainTarget.upperBound / 21, c = Hue.of(Hue.calories, pal)
                     ZStack(alignment: .leading) {
-                        Capsule().fill(pal.accent.opacity(0.12))
-                        Capsule().fill(Palette.green.opacity(0.35))
-                            .frame(width: wd * (scores.strainTarget.upperBound - scores.strainTarget.lowerBound) / 21)
-                            .offset(x: wd * scores.strainTarget.lowerBound / 21)
-                        Capsule().fill(pal.accent).frame(width: wd * min(1, scores.strain / 21)).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 4)
+                        Capsule().fill(Palette.fill)
+                        // Bereich, der heute gut wäre
+                        Capsule().fill(Palette.green.opacity(0.40)).frame(width: wd * (high - low)).offset(x: wd * low)
+                        Capsule().fill(LinearGradient(colors: [c, Hue.light(c)], startPoint: .leading, endPoint: .trailing)).frame(width: wd * min(1, scores.strain / 21), height: 6)
                     }
-                }.frame(height: 6)
+                }.frame(height: 10)
                 Text("Ziel heute: \(Int(scores.strainTarget.lowerBound))–\(Int(scores.strainTarget.upperBound))")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
             }
@@ -268,28 +261,7 @@ struct ProgressTab: View {
 
     private var badgeGrid: some View {
         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-            ForEach(Badges.Kind.allCases, id: \.self) { k in
-                Panel {
-                    VStack(alignment: .leading, spacing: 4) {
-                        HStack {
-                            Text(badges.icon(k)).font(.system(size: TextScale.f * 22))
-                            Spacer()
-                            Text("\(badges.streak(k))").font(HUDFont.display(24)).foregroundColor(Palette.text)
-                        }
-                        Text(badges.label(k)).font(HUDFont.mono(10)).foregroundColor(pal.accent)
-                        Text("Serie · Rekord \(badges.best(k)) · gesamt \(badges.total(k))").font(HUDFont.body(12)).foregroundColor(Palette.dim)
-                        HStack(spacing: 3) {
-                            ForEach(Badges.levels, id: \.self) { l in
-                                Text("\(l)")
-                                    .font(HUDFont.mono(8))
-                                    .padding(.horizontal, 3).padding(.vertical, 1)
-                                    .foregroundColor(badges.earned(k).contains(l) ? pal.onAccent : Palette.dim)
-                                    .background(badges.earned(k).contains(l) ? pal.accent : Color.clear)
-                            }
-                        }
-                    }
-                }
-            }
+            ForEach(Badges.Kind.allCases, id: \.self) { StreakTile(kind: $0) }
         }
     }
 }

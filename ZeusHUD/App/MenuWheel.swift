@@ -404,8 +404,7 @@ private struct MenuCard: View {
 
     @ViewBuilder private func bars(_ v: MenuValue, _ color: Color, height: CGFloat) -> some View {
         if v.trace.count > 1 {
-            // HRChart ist fest 90 Punkt hoch
-            HRChart(values: v.trace).scaleEffect(y: height / 90, anchor: .top).frame(height: height, alignment: .top)
+            HRChart(values: v.trace, color: color, height: height)
         } else {
             let top = max(v.week.max() ?? 1, 1)
             HStack(alignment: .bottom, spacing: 8) {

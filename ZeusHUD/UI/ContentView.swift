@@ -126,16 +126,21 @@ struct ContentView: View {
 
     // MARK: Live
     private var liveGrid: some View {
+        VStack(spacing: 10) {
+            tiles
+            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "bpm", fraction: Double(w.restingHR ?? 0) / 100, symbol: "heart.fill", color: Hue.pulse)
+        }
+    }
+    private var tiles: some View {
         LazyVGrid(columns: cols, spacing: 10) {
-            StatTile(title: "SpO₂", value: w.spo2.map(String.init) ?? "--", unit: "%", fraction: Double(w.spo2 ?? 0) / 100, live: true)
-            StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true)
-            StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true)
-            StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true)
-            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)))
-            StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000)
-            StatTile(title: "Kalorien", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal)
-            StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100)
-            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "bpm", fraction: Double(w.restingHR ?? 0) / 100)
+            StatTile(title: "SpO₂", value: w.spo2.map(String.init) ?? "--", unit: "%", fraction: Double(w.spo2 ?? 0) / 100, live: true, symbol: "lungs.fill", color: Hue.oxygen)
+            StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true, symbol: "waveform.path.ecg", color: Hue.pressure)
+            StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true, symbol: "wind", color: Hue.breath)
+            StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true, symbol: "brain.head.profile", color: Hue.stress)
+            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
+            StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000, symbol: "point.topleft.down.curvedto.point.bottomright.up", color: Hue.distance)
+            StatTile(title: "Kalorien", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal, symbol: "flame.fill", color: Hue.calories)
+            StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100, symbol: "battery.75", color: Hue.battery)
         }
     }
 
@@ -150,7 +155,7 @@ struct ContentView: View {
                         mini("Min", v.min()); mini("Ø", v.isEmpty ? nil : v.reduce(0, +) / Double(v.count)); mini("Max", v.max())
                     }
                 }
-                HRChart(values: w.hrTrace)
+                HRChart(values: w.hrTrace, color: Hue.pulse)
             }
         }
     }
@@ -174,13 +179,16 @@ struct ContentView: View {
             VStack(alignment: .leading, spacing: 10) {
                 HStack { Label2(text: "Gesamt"); Spacer(); Text(fmt(total)).font(HUDFont.display(24)).foregroundColor(Palette.text) }
                 Hypnogram(segments: seg)
-                HStack(spacing: 10) {
+                HStack(alignment: .top, spacing: 6) {
                     ForEach([SleepStage.deep, .light, .rem, .awake], id: \.self) { s in
-                        HStack(spacing: 4) {
-                            Rectangle().fill(Hypnogram.color(s, pal)).frame(width: 10, height: 10)
-                            Text(s.label).foregroundColor(Palette.dim)
-                            Text(fmt(mins[s])).foregroundColor(Palette.text)
-                        }.font(HUDFont.mono(10))
+                        VStack(alignment: .leading, spacing: 2) {
+                            HStack(spacing: 5) {
+                                Circle().fill(Hypnogram.color(s, pal)).frame(width: 8, height: 8)
+                                Text(s.label).font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                            }
+                            Text(fmt(mins[s])).font(HUDFont.body(15, bold: true)).foregroundColor(Palette.text)
+                        }
+                        .lineLimit(1).minimumScaleFactor(0.7).frame(maxWidth: .infinity, alignment: .leading)
                     }
                 }
                 Text(seg.isEmpty

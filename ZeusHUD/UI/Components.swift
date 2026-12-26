@@ -1,22 +1,24 @@
 import SwiftUI
 
 /// Hintergrund je nach Design. `wallpaper` = Startseite mit vollem Hintergrundbild; sonst im Glas-Design ruhig und dunkel
-/// mit einem Farbschein oben (wie in Apples Health-App), damit Inhalte gut lesbar sind.
+/// mit einem Farbschein oben (wie in Apples Health-App), damit Inhalte gut lesbar sind. Die Farbe kommt vom Bereich (`pageTint`).
 struct HUDBackground: View {
     @Environment(\.palette) var pal
+    @Environment(\.pageTint) private var pageTint
     var wallpaper = false
     init(wallpaper: Bool = false) { self.wallpaper = wallpaper }
     var body: some View {
-        let d = AppDesign.current
+        let d = AppDesign.current, top = pageTint ?? pal.accent
         ZStack {
             Palette.bg
             switch d {
             case .glas:
                 if wallpaper { GlassWallpaper() } else {
-                    LinearGradient(stops: [.init(color: pal.accent.opacity(0.30), location: 0), .init(color: pal.accent.opacity(0.08), location: 0.2), .init(color: .clear, location: 0.42)],
+                    LinearGradient(stops: [.init(color: top.opacity(0.34), location: 0), .init(color: top.opacity(0.10), location: 0.24), .init(color: .clear, location: 0.48)],
                                    startPoint: .top, endPoint: .bottom)
                     GeometryReader { g in
-                        RadialGradient(colors: [Color(hex: 0x6a5cff, alpha: 0.22), .clear], center: .topTrailing, startRadius: 0, endRadius: g.size.width * 0.9)
+                        RadialGradient(colors: [top.opacity(0.42), .clear], center: UnitPoint(x: 0.12, y: -0.04), startRadius: 0, endRadius: g.size.width * 0.95)
+                        RadialGradient(colors: [Color(hex: 0x6a5cff, alpha: 0.26), .clear], center: .topTrailing, startRadius: 0, endRadius: g.size.width * 0.9)
                     }
                 }
             case .cyber:
@@ -49,7 +51,13 @@ struct HUDBackground: View {
                     }
                 }
                 LinearGradient(colors: [.clear, Color(hex: 0x2a2124).opacity(0.6)], startPoint: .center, endPoint: .bottom)
-            case .dunkel, .hell:
+            case .hell:
+                LinearGradient(stops: [.init(color: top.opacity(0.30), location: 0), .init(color: top.opacity(0.10), location: 0.22), .init(color: .clear, location: 0.44)],
+                               startPoint: .top, endPoint: .bottom)
+                GeometryReader { g in
+                    RadialGradient(colors: [Color(hex: 0x6a5cff, alpha: 0.16), .clear], center: .topTrailing, startRadius: 0, endRadius: g.size.width * 0.8)
+                }
+            case .dunkel:
                 EmptyView()
             }
         }
@@ -212,7 +220,7 @@ struct Label2: View {
     var body: some View { Text(text).font(HUDFont.mono(11)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim) }
 }
 
-/// Wert-Kachel (SpO₂, Blutdruck, …) mit Balken.
+/// Wert-Kachel (SpO₂, Blutdruck, …) mit Balken. Mit `symbol` steht ein farbiges Zeichen vor dem Namen, `color` färbt es und den Balken.
 struct StatTile: View {
     @Environment(\.palette) var pal
     let title: String
@@ -220,26 +228,24 @@ struct StatTile: View {
     let unit: String
     let fraction: Double
     var live = false
+    var symbol: String?
+    var color: Color?
     var body: some View {
+        let c = color.map { Hue.of($0, pal) } ?? pal.accent
         Panel {
             VStack(alignment: .leading, spacing: 4) {
-                HStack {
-                    Label2(text: title)
-                    Spacer()
+                HStack(spacing: 8) {
+                    if let symbol { IconChip(symbol: symbol, color: c, size: 26) }
+                    Label2(text: title).lineLimit(1).minimumScaleFactor(0.7)
+                    Spacer(minLength: 0)
                     if live { Circle().fill(Palette.green).frame(width: 7, height: 7).accessibilityLabel("Live") }
                 }
+                .padding(.bottom, symbol == nil ? 0 : 4)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(value).font(HUDFont.display(24)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
                     Text(unit).font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                 }
-                GeometryReader { g in
-                    ZStack(alignment: .leading) {
-                        Capsule().fill(AppDesign.current.techy ? pal.accent.opacity(0.12) : Palette.fill)
-                        Capsule().fill(pal.accent).frame(width: g.size.width * min(1, max(0, fraction))).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 4)
-                    }
-                }
-                .frame(height: AppDesign.current.techy ? 3 : 6).padding(.top, 6)
-                .animation(.easeOut(duration: 0.6), value: fraction)
+                ValueBar(fraction: fraction, color: c, height: AppDesign.current.techy ? 3 : 6).padding(.top, 6)
             }
         }
     }
@@ -369,26 +375,51 @@ struct StatusPill: View {
     }
 }
 
-/// Pulsverlauf der letzten Messwerte.
+/// Weiche Linie durch alle Punkte, ohne über die Werte hinauszuschießen
+func smoothPath(_ pts: [CGPoint]) -> Path {
+    var p = Path()
+    guard let first = pts.first else { return p }
+    p.move(to: first)
+    for (a, b) in zip(pts, pts.dropFirst()) {
+        let mid = (a.x + b.x) / 2
+        p.addCurve(to: b, control1: CGPoint(x: mid, y: a.y), control2: CGPoint(x: mid, y: b.y))
+    }
+    return p
+}
+
+/// Verlauf der letzten Messwerte (Puls, Gewicht) als Linie mit Punkt am neuesten Wert.
 struct HRChart: View {
     @Environment(\.palette) var pal
     let values: [Double]
+    var color: Color?
+    /// nil = so hoch wie der Platz
+    var height: CGFloat? = 90
     var body: some View {
+        let c = color.map { Hue.of($0, pal) } ?? pal.accent, techy = AppDesign.current.techy
         Canvas { ctx, size in
             guard values.count > 1 else { return }
-            let lo = (values.min() ?? 40) - 5, hi = (values.max() ?? 120) + 5
-            var p = Path()
-            for (i, v) in values.enumerated() {
-                let pt = CGPoint(x: size.width * CGFloat(i) / CGFloat(values.count - 1),
-                                 y: size.height * (1 - CGFloat((v - lo) / max(1, hi - lo))))
-                i == 0 ? p.move(to: pt) : p.addLine(to: pt)
+            let lo = values.min() ?? 40, hi = values.max() ?? 120
+            let dot: CGFloat = 4.5, w = size.width - dot * 1.6, h = size.height - 2 * dot
+            let step = w / CGFloat(values.count - 1), span = max(1, hi - lo)
+            let pts = values.enumerated().map { i, v -> CGPoint in
+                let up = CGFloat((v - lo) / span)
+                return CGPoint(x: step * CGFloat(i), y: dot + h * (0.86 - 0.80 * up))
             }
-            var fill = p
-            fill.addLine(to: CGPoint(x: size.width, y: size.height)); fill.addLine(to: CGPoint(x: 0, y: size.height)); fill.closeSubpath()
-            ctx.fill(fill, with: .linearGradient(Gradient(colors: [pal.accent.opacity(0.35), .clear]), startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height)))
-            ctx.stroke(p, with: .color(pal.accent), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+            let end = pts[pts.count - 1]
+            var line = Path()
+            if techy { line.addLines(pts) } else { line = smoothPath(pts) }
+            var fill = line
+            fill.addLine(to: CGPoint(x: end.x, y: size.height)); fill.addLine(to: CGPoint(x: 0, y: size.height)); fill.closeSubpath()
+            ctx.fill(fill, with: .linearGradient(Gradient(colors: [c.opacity(0.38), c.opacity(0)]), startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height)))
+            ctx.stroke(line, with: .linearGradient(Gradient(colors: [Hue.light(c), c]), startPoint: .zero, endPoint: CGPoint(x: size.width, y: 0)),
+                       style: StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round))
+            func spot(_ r: CGFloat) -> Path { Path(ellipseIn: CGRect(x: end.x - r, y: end.y - r, width: 2 * r, height: 2 * r)) }
+            ctx.fill(spot(dot * 1.6), with: .color(c.opacity(0.28)))
+            ctx.fill(spot(dot), with: .color(.white))
+            ctx.fill(spot(dot * 0.62), with: .color(c))
         }
-        .frame(height: 90)
+        .frame(height: height)
+        .accessibilityHidden(true)
     }
 }
 
@@ -396,22 +427,38 @@ struct HRChart: View {
 struct Hypnogram: View {
     @Environment(\.palette) var pal
     let segments: [SleepSegment]
+    /// nil = so hoch wie der Platz
+    var height: CGFloat? = AppDesign.current.techy ? 90 : 120
     static func color(_ s: SleepStage, _ pal: Palette) -> Color {
-        switch s { case .awake: return Palette.amber; case .rem: return Color(hex: 0xff2bd6); case .light: return pal.accent; case .deep: return Color(hex: 0x5b3cff) }
+        if AppDesign.current.techy {
+            switch s { case .awake: return Palette.amber; case .rem: return Color(hex: 0xff2bd6); case .light: return pal.accent; case .deep: return Color(hex: 0x5b3cff) }
+        }
+        switch s { case .awake: return Color(hex: 0xff9f5a); case .rem: return Color(hex: 0x7fc4ff); case .light: return Color(hex: 0x6c8cff); case .deep: return Color(hex: 0x5a45e0) }
     }
     var body: some View {
+        let techy = AppDesign.current.techy
         Canvas { ctx, size in
             guard let st = segments.first?.start, let en = segments.last?.end, en > st else { return }
             let span = en.timeIntervalSince(st)
             let lane: [SleepStage: CGFloat] = [.awake: 0, .rem: 1, .light: 2, .deep: 3]
             let h = size.height / 4
+            func x(_ t: Date) -> CGFloat { CGFloat(t.timeIntervalSince(st) / span) * size.width }
+            func mid(_ s: SleepStage) -> CGFloat { ((lane[s] ?? 0) + 0.5) * h }
+            // Feine Verbindungen zwischen den Phasen
+            if !techy {
+                for (a, b) in zip(segments, segments.dropFirst()) where a.stage != b.stage {
+                    var l = Path()
+                    l.move(to: CGPoint(x: x(b.start), y: mid(a.stage))); l.addLine(to: CGPoint(x: x(b.start), y: mid(b.stage)))
+                    ctx.stroke(l, with: .linearGradient(Gradient(colors: [Self.color(a.stage, pal).opacity(0.55), Self.color(b.stage, pal).opacity(0.55)]),
+                                                        startPoint: CGPoint(x: 0, y: mid(a.stage)), endPoint: CGPoint(x: 0, y: mid(b.stage))), lineWidth: 2)
+                }
+            }
             for s in segments {
-                let x = CGFloat(s.start.timeIntervalSince(st) / span) * size.width
-                let w = max(1, CGFloat(s.end.timeIntervalSince(s.start) / span) * size.width)
-                let r = AppDesign.current.techy ? 0 : min(w / 2, 5)
-                ctx.fill(Path(roundedRect: CGRect(x: x, y: lane[s.stage]! * h + 1, width: w, height: h - 2), cornerRadius: r), with: .color(Self.color(s.stage, pal)))
+                let w = max(techy ? 1 : 5, x(s.end) - x(s.start))
+                let r = techy ? 0 : min(w / 2, 7)
+                ctx.fill(Path(roundedRect: CGRect(x: min(x(s.start), size.width - w), y: (lane[s.stage] ?? 0) * h + 1, width: w, height: h - 2), cornerRadius: r), with: .color(Self.color(s.stage, pal)))
             }
         }
-        .frame(height: 90)
+        .frame(height: height)
     }
 }

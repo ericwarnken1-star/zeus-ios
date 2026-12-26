@@ -251,7 +251,8 @@ struct DestView: View {
     @ObservedObject private var pro = Pro.shared
     init(dest: Dest, style: Binding<HeartStyle>) { self.dest = dest; self._style = style }
     var body: some View {
-        if pro.allows(dest) { content } else { ProView(feature: dest.title) }
+        Group { if pro.allows(dest) { content } else { ProView(feature: dest.title) } }
+            .environment(\.pageTint, dest.pageTint)
     }
     @ViewBuilder private var content: some View {
         switch dest {

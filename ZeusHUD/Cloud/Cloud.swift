@@ -313,7 +313,7 @@ final class Cloud: ObservableObject {
     }
 
     func coach(messages: [(role: String, text: String)], context: String) async throws -> String {
-        guard loggedIn else { throw CloudError(message: "Für den Coach bitte zuerst unter Fortschritt › Konto anmelden.") }
+        guard loggedIn else { throw CloudError(message: "Für den Coach bitte zuerst unter Mehr › Konto anmelden.") }
         let body = json(["messages": messages.map { ["role": $0.role, "content": $0.text] }, "context": context])
         let d = try await request("/functions/v1/coach", method: "POST", body: body)
         let o = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any]

@@ -13,6 +13,10 @@ struct TrainingTab: View {
     @State private var showBreath = false
     @State private var showRoutes = false
     @State private var readiness: Int?
+    @State private var sport = Sports.recent.first ?? Sports.by("run")
+    @State private var picking = false
+    @ObservedObject private var run = RunSession.shared
+    @ObservedObject private var pro = Pro.shared
 
     var body: some View {
         ZStack {
@@ -20,33 +24,24 @@ struct TrainingTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     TabHeader(title: "Training", subtitle: "Pulszonen · Mini-Workouts · Geräte")
+                    hero
+                    HStack(spacing: 10) {
+                        ForEach(quick) { sp in SportIconTile(sport: sp, active: sp.id == sport.id) { withAnimation(.easeOut(duration: 0.25)) { sport = sp } } }
+                    }
                     PlanCard(readiness: readiness)
+                    SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
-                        Button("GPS-Lauf / Rad") { showRun = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("Freies Training") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        ToolTile(symbol: "dumbbell.fill", color: Hue.stress, text: "Kraft-Logbuch", locked: !pro.isPro) { showStrength = true }
+                        ToolTile(symbol: "wind", color: Hue.breath, text: "Atmen") { showBreath = true }
+                        ToolTile(symbol: "map.fill", color: Hue.distance, text: "Routen", locked: !pro.isPro) { showRoutes = true }
                     }
-                    HStack(spacing: 10) {
-                        Button("Kraft-Logbuch") { showStrength = true }.buttonStyle(HUDButtonStyle())
-                        Button("Atmen") { showBreath = true }.buttonStyle(HUDButtonStyle())
-                    }
-                    Button("Routen-Verzeichnis · Rekorde") { showRoutes = true }.buttonStyle(HUDButtonStyle(active: true))
                     SectionTitle(text: "Mini-Workouts für den Alltag")
-                    ForEach(Catalog.minis) { m in
-                        Button { mini = m } label: {
-                            Panel {
-                                HStack {
-                                    VStack(alignment: .leading, spacing: 3) {
-                                        Text(m.name).font(HUDFont.display(14)).foregroundColor(Palette.text)
-                                        Text("\(m.goal) · \(m.place)").font(HUDFont.body(14)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
-                                    }
-                                    Spacer()
-                                    Text("\(m.minutes) min").font(HUDFont.mono(12)).foregroundColor(pal.accent)
-                                }
-                            }
-                        }.buttonStyle(.plain)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 12) { ForEach(Catalog.minis) { m in MiniCard(workout: m) { mini = m } } }.padding(.horizontal, 16)
                     }
+                    .padding(.horizontal, -16)
                     SectionTitle(text: "Geräte & Übungen")
-                    Button("Gerät fotografieren oder wählen") { showGym = true }.buttonStyle(HUDButtonStyle(filled: true))
+                    AskCard(symbol: "camera.viewfinder", color: Hue.calories, text: "Gerät fotografieren oder wählen") { showGym = true }
                     Text("Mach ein Foto von einem Gerät im Studio. Die App zeigt dir passende Übungen, welche Muskeln sie trainieren und wofür sie gut sind.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
@@ -63,6 +58,50 @@ struct TrainingTab: View {
         .onAppear {
             readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,
                                          hrv: (today: nil, base: nil), healthResting: [:]).readiness
+        }
+        .sheet(isPresented: $picking) { SportPicker(selected: $sport).environment(\.palette, pal) }
+    }
+
+    /// Vier Sportarten zum schnellen Wechseln: die zuletzt genutzten, aufgefüllt mit beliebten
+    private var quick: [Sport] {
+        var out: [Sport] = []
+        for s in Sports.recent + ["run", "cycle", "strength", "walk"].map(Sports.by) where !out.contains(where: { $0.id == s.id }) { out.append(s) }
+        return Array(out.prefix(4))
+    }
+
+    /// Große Karte: Sportart wählen und loslegen. Läuft schon ein Training, führt sie dorthin zurück.
+    private var hero: some View {
+        let free = w.workout.running, busy = run.running || free
+        let sp = run.running ? run.sport : free ? w.workout.sport : sport
+        return HeroCard(colors: AppDesign.current.techy ? [pal.accent.opacity(0.55), Color(hex: 0x041420)] : sp.colors, symbol: sp.symbol) {
+            VStack(alignment: .leading, spacing: 10) {
+                Button { picking = true } label: {
+                    Label("Alle \(Sports.all.count) Sportarten", systemImage: "square.grid.2x2.fill").font(.system(size: TextScale.f * 14, weight: .semibold))
+                        .padding(.horizontal, 14).frame(minHeight: 38)
+                        .background(Capsule().fill(.white.opacity(0.22))).overlay(Capsule().strokeBorder(.white.opacity(0.28), lineWidth: 1))
+                }
+                .buttonStyle(SoftPress()).disabled(busy).opacity(busy ? 0 : 1)
+                Spacer(minLength: 34)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(sp.name).font(.system(size: TextScale.f * 34, weight: .bold)).lineLimit(1).minimumScaleFactor(0.5)
+                    Text(busy ? "Dein Training läuft" : sp.gps ? "Mit Karte, Strecke und Puls" : "Mit Pulszonen und Kalorien").font(.system(size: TextScale.f * 15, weight: .medium)).opacity(0.85)
+                }
+                Button(busy ? "Zum Training" : "Los geht’s") { start(sp, gps: run.running || (!free && sp.gps)) }.buttonStyle(HeroButtonStyle())
+                if !busy && sp.gps { Button("Ohne GPS, nur mit Puls") { start(sp, gps: false) }.buttonStyle(HeroButtonStyle(quiet: true)) }
+            }
+            .foregroundColor(.white)
+        }
+    }
+
+    /// Öffnet die Vorbereitung mit der gewählten Sportart
+    private func start(_ sp: Sport, gps: Bool) {
+        Sports.used(sp)
+        if gps {
+            if !run.running { run.sport = sp }
+            showRun = true
+        } else {
+            if !w.workout.running { w.workout.sport = sp }
+            showWorkout = true
         }
     }
 }

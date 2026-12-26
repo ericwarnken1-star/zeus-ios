@@ -61,8 +61,8 @@ final class HomeStore: ObservableObject {
              .app(.tagesform), .app(.gps), .app(.training), .app(.essen),
              .app(.wasser), .app(.coach), .folder("Auswertung", Dest.fAuswertung.children), .folder("Fitness", Dest.fTraining.children),
              .folder("Wohlbefinden", Dest.fWohl.children), .folder("Freunde", Dest.fFreunde.children), .app(.uhr), .app(.alle)],
-            [.w(.schritte, .small), .w(.schlaf, .small), .w(.gegessen, .medium), .w(.tagesform, .small), .w(.wasser, .small),
-             .w(.abenteuer, .medium), .app(.level), .app(.stimmung), .app(.routen), .app(.freunde)],
+            [.w(.herz, .medium), .w(.schritte, .small), .w(.schlaf, .small), .w(.gegessen, .medium), .w(.tagesform, .small), .w(.wasser, .small),
+             .app(.stimmung), .app(.routen), .app(.freunde), .app(.aussehen), .w(.level, .small), .w(.abenteuer, .small), .w(.plan, .medium)],
         ]
     }
 
@@ -637,16 +637,33 @@ struct HeartWidget: View {
                     Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.glassAccent(pal.accent))
                 }
                 if large {
-                    HStack(spacing: 18) {
-                        mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "🔒", "Tagesform")
-                        mini("figure.walk", (w.steps ?? 0).formatted(), "Schritte")
-                        mini("bed.double.fill", scores.sleepHours.map { String(format: "%.1f h", $0) } ?? "--", "Schlaf")
+                    HStack(spacing: 0) {
+                        mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "Pro", "Tagesform", Hue.day)
+                        mini("figure.walk", w.steps.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
+                        mini("moon.fill", scores.sleepHours.map { "\(comma1($0)) h" } ?? "--", "Schlaf", Hue.sleep)
                     }
+                    .padding(.vertical, 7).padding(.horizontal, 6)
+                    .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 24, style: .continuous)))
+                    .padding(.horizontal, 6).padding(.top, 4)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .buttonStyle(.plain)
+    }
+
+    /// Farbiges Symbol, Wert und Name nebeneinander (in der Glas-Kapsel unter dem Herz)
+    private func mini(_ sym: String, _ v: String, _ l: String, _ c: Color) -> some View {
+        HStack(spacing: 7) {
+            IconChip(symbol: sym, color: Hue.of(c, pal), size: 26)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(v).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
+                Text(l).font(.system(size: TextScale.f * 11)).foregroundColor(Palette.onGlass)
+            }
+            .lineLimit(1).minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .combine)
     }
 
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
@@ -719,19 +736,23 @@ struct CoachBar: View {
 }
 
 enum WidgetKind: String, CaseIterable, Codable, Identifiable {
-    case puls, schritte, tagesform, schlaf, gegessen, wasser, level, abenteuer, plan, gewicht
+    case herz, puls, schritte, tagesform, schlaf, gegessen, wasser, level, abenteuer, plan, gewicht
     var id: String { rawValue }
     var title: String {
-        [.puls: "Puls", .schritte: "Schritte", .tagesform: "Tagesform", .schlaf: "Schlaf", .gegessen: "Gegessen", .wasser: "Wasser",
-         .level: "Level", .abenteuer: "Virtuelle Strecke", .plan: "Trainingsplan", .gewicht: "Gewicht"][self]!
+        [.herz: "Dein Tag", .puls: "Puls", .schritte: "Schritte", .tagesform: "Tagesform", .schlaf: "Schlaf", .gegessen: "Gegessen", .wasser: "Wasser",
+         .level: "Level", .abenteuer: "Strecke", .plan: "Trainingsplan", .gewicht: "Gewicht"][self]!
     }
     var symbol: String {
-        [.puls: "heart.fill", .schritte: "figure.walk", .tagesform: "sun.max.fill", .schlaf: "bed.double.fill", .gegessen: "fork.knife",
+        [.herz: "heart.fill", .puls: "waveform.path.ecg", .schritte: "figure.walk", .tagesform: "sun.max.fill", .schlaf: "moon.fill", .gegessen: "fork.knife",
          .wasser: "drop.fill", .level: "star.fill", .abenteuer: "mountain.2.fill", .plan: "calendar", .gewicht: "scalemass.fill"][self]!
     }
     var dest: Dest {
-        [.puls: .uhr, .schritte: .statistik, .tagesform: .tagesform, .schlaf: .tagesform, .gegessen: .ernaehrung, .wasser: .ernaehrung,
+        [.herz: .tagesform, .puls: .uhr, .schritte: .statistik, .tagesform: .tagesform, .schlaf: .tagesform, .gegessen: .ernaehrung, .wasser: .ernaehrung,
          .level: .level, .abenteuer: .level, .plan: .plan, .gewicht: .ernaehrung][self]!
+    }
+    var color: Color {
+        [.herz: Hue.pulse, .puls: Hue.pulse, .schritte: Hue.steps, .tagesform: Hue.day, .schlaf: Hue.sleep, .gegessen: Hue.food, .wasser: Hue.water,
+         .level: Hue.level, .abenteuer: Hue.distance, .plan: Hue.calories, .gewicht: Hue.weight][self]!
     }
 }
 
@@ -745,67 +766,129 @@ struct WidgetTile: View {
     @ObservedObject private var n = NutritionStore.shared
     @ObservedObject private var xp = XP.shared
     @ObservedObject private var adv = Adventures.shared
+    @ObservedObject private var plans = Plans.shared
 
     init(kind: WidgetKind, scores: DayScores, size: WidgetSize = .small) { self.kind = kind; self.scores = scores; self.size = size }
 
+    private var c: Color { kind == .wasser ? kind.color : Hue.of(kind.color, pal) }
+
     var body: some View {
+        let shape = RoundedRectangle(cornerRadius: 28, style: .continuous)
         Button { Router.shared.open(kind.dest) } label: {
-            VStack(alignment: .leading, spacing: 6) {
-                Label(kind.title, systemImage: kind.symbol).font(.system(size: TextScale.f * 13, weight: .semibold)).foregroundColor(Palette.glassAccent(pal.accent))
-                Spacer(minLength: 0)
-                content
+            VStack(alignment: .leading, spacing: 0) {
+                HStack(spacing: 7) {
+                    if AppDesign.current.techy { Image(systemName: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(c) } else { IconChip(symbol: kind.symbol, color: c, size: 24) }
+                    Text(kind.title).font(.system(size: TextScale.f * 14, weight: .semibold)).foregroundColor(AppDesign.current.techy ? c : Palette.text.opacity(0.92))
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                }
+                if kind == .tagesform && !Pro.shared.isPro { locked } else { content }
             }
             .padding(14)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-            .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 28, style: .continuous)))
-            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-            .shadow(color: .black.opacity(AppDesign.current.light ? 0.08 : 0.25), radius: 10, y: 4)
+            .background { if kind == .wasser { WaterWaves(fraction: n.waterMl(on: Date()) / max(1, n.goals.waterMl)) } }
+            .background(GlassBackground(shape: shape))
+            .clipShape(shape)
+            // Im dunklen Design braucht Glas keinen Schatten, er würde nur die Kante verschmutzen
+            .shadow(color: .black.opacity(AppDesign.current.light ? 0.08 : 0), radius: 10, y: 4)
         }
         .buttonStyle(PressScale())
     }
 
+    private var locked: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Spacer(minLength: 0)
+            Label { Text("Mit Pro").foregroundColor(Palette.text) } icon: { Image(systemName: "lock.fill").foregroundColor(Color(hex: 0xe8b830)) }
+                .font(.system(size: TextScale.f * 17, weight: .bold))
+            small("Tippen für mehr")
+        }
+    }
+
     @ViewBuilder private var content: some View {
         switch kind {
+        case .herz: hearts
         case .puls:
+            Spacer(minLength: 0)
             big(w.bpm.map(String.init) ?? "--", "bpm")
-            if size != .small { HRChart(values: w.liveHR.suffix(60).map(\.v)).frame(maxHeight: size == .large ? 200 : 60) }
+            HRChart(values: w.liveHR.suffix(60).map(\.v), color: c, height: size == .large ? 200 : size == .medium ? 56 : 40)
         case .schritte:
-            big((w.steps ?? 0).formatted(), size == .small ? "" : "von \(StepGoal.value.formatted())")
-            bar(Double(w.steps ?? 0) / Double(StepGoal.value))
-            if size == .large { weekBars { d in Double(w.history.steps.filter { Calendar.current.isDate($0.t, inSameDayAs: d) }.reduce(0) { $0 + $1.steps }) } }
+            MiniBars(values: weekSteps, color: c, goal: Double(StepGoal.value)).padding(.top, 10).padding(.bottom, 6)
+            big(w.steps.map { $0.formatted() } ?? "--", size == .small ? "" : "von \(StepGoal.value.formatted())")
         case .tagesform:
-            big(Pro.shared.isPro ? (scores.readiness.map(String.init) ?? "--") : "🔒", Pro.shared.isPro ? "/ 100" : "Pro")
-            if size != .small && Pro.shared.isPro { Text(scores.readinessText).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.onGlass).lineLimit(size == .large ? 6 : 2) }
+            ringRow(Double(scores.readiness ?? 0) / 100, scores.readiness.map(String.init) ?? "--", "von 100") { small(scores.readinessText, size == .large ? 8 : 4) }
         case .schlaf:
-            big(scores.sleepHours.map { String(format: "%.1f", $0) } ?? "--", "Std.")
-            Text(Pro.shared.isPro ? (scores.sleepScore.map { "Score \($0)" } ?? "") : "").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
-            if size == .large, let last = lastNight { Hypnogram(segments: last) }
+            if let last = lastNight { Hypnogram(segments: last, height: nil).padding(.top, 10).padding(.bottom, 6) }
+            else { Image(systemName: "moon.zzz.fill").font(.system(size: 34)).foregroundColor(Hue.light(c).opacity(0.55)).frame(maxWidth: .infinity, maxHeight: .infinity) }
+            if let h = scores.sleepHours { big(comma1(h), "Std." + (Pro.shared.isPro ? (scores.sleepScore.map { " · Score \($0)" } ?? "") : "")) } else { small("Noch keine Nacht") }
         case .gegessen:
-            big("\(Int(n.totals(on: Date()).kcal))", "/ \(Int(n.goals.kcal)) kcal")
-            bar(n.totals(on: Date()).kcal / max(1, n.goals.kcal))
-            if size != .small {
-                let t = n.totals(on: Date())
-                Text(String(format: "Eiweiß %.0f g · KH %.0f g · Fett %.0f g", t.protein, t.carbs, t.fat)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
+            let t = n.totals(on: Date())
+            ringRow(t.kcal / max(1, n.goals.kcal), "\(Int(t.kcal))", size == .small ? "kcal" : "von \(Int(n.goals.kcal))") {
+                VStack(spacing: 9) {
+                    MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, dim: Palette.onGlass)
+                    MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, dim: Palette.onGlass)
+                    MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, dim: Palette.onGlass)
+                }
             }
         case .wasser:
-            big("\(Int(n.waterMl(on: Date())))", "ml")
-            bar(n.waterMl(on: Date()) / max(1, n.goals.waterMl))
+            Spacer(minLength: 0)
+            big(comma1(n.waterMl(on: Date()) / 1000), "von \(comma1(n.goals.waterMl / 1000)) l")
         case .level:
-            big("Level \(xp.level)", size == .small ? "" : xp.title)
-            bar(xp.progress)
+            ringRow(xp.progress, "\(xp.level)", size == .small ? xp.title : "Level") {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(xp.title).font(.system(size: TextScale.f * 19, weight: .bold)).foregroundColor(Palette.text)
+                    small("\(xp.points) XP · noch \(XP.need(xp.level + 1) - xp.points) bis Level \(xp.level + 1)")
+                }
+            }
         case .abenteuer:
+            Trail(fraction: adv.active.map { adv.km / $0.km } ?? 0.62, color: c).padding(.vertical, 8)
             if let a = adv.active {
-                Text("\(a.icon) \(a.name)").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1)
-                bar(adv.km / a.km)
-                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
-            } else { Text("Strecke starten").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.onGlass) }
+                big("\(Int(adv.km))", "von \(Int(a.km)) km")
+                if size != .small { small("\(a.icon) \(a.name)" + (a.stops.first { $0.0 > adv.km }.map { " · nächste Etappe \($0.1)" } ?? "")) }
+            } else { small("Lauf über die Alpen, Etappe für Etappe") }
         case .plan:
-            if let nx = Plans.shared.next {
-                Text(nx.title).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text).lineLimit(2)
-                if size != .small { Text(nx.detail).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass).lineLimit(size == .large ? 6 : 2) }
-            } else { Text("Plan wählen").font(.system(size: TextScale.f * 14)).foregroundColor(Palette.onGlass) }
+            if size == .small { Spacer(minLength: 0) } else { WeekDots(color: c).frame(maxHeight: .infinity) }
+            if let nx = plans.next {
+                Text(nx.title).font(.system(size: TextScale.f * 17, weight: .bold)).foregroundColor(Palette.text).lineLimit(2).minimumScaleFactor(0.8)
+                if size != .small { small(nx.detail, size == .large ? 6 : 2) }
+                if let p = plans.active { ValueBar(fraction: plans.progress(p), color: c).padding(.top, 8) }
+            } else {
+                Text("Was trainierst du diese Woche?").font(.system(size: TextScale.f * (size == .small ? 15 : 17), weight: .bold)).foregroundColor(Palette.text).lineLimit(3).minimumScaleFactor(0.8)
+                if size != .small { small("Such dir einen Plan aus, passend zu dir.") }
+            }
         case .gewicht:
-            big(n.latestKg.map { String(format: "%.1f", $0) } ?? "--", "kg")
+            let kg = n.weights.sorted { $0.date < $1.date }.suffix(30).map(\.kg)
+            if kg.count > 1 { HRChart(values: Array(kg), color: c, height: nil).padding(.vertical, 6) } else { Spacer(minLength: 0) }
+            big(n.latestKg.map(comma1) ?? "--", "kg")
+        }
+    }
+
+    @ViewBuilder private var hearts: some View {
+        let g = DayGoals.build(w)
+        switch size {
+        case .small: HeartRings(goals: g).padding(.top, 6)
+        case .medium:
+            HStack(spacing: 20) {
+                HeartRings(goals: g).aspectRatio(1.05, contentMode: .fit)
+                VStack(alignment: .leading, spacing: 9) { ForEach(g) { GoalLine(goal: $0, dim: Palette.onGlass) } }
+                Spacer(minLength: 0)
+            }
+            .frame(maxHeight: .infinity)
+        case .large:
+            HeartRings(goals: g).padding(.vertical, 6)
+            HStack { ForEach(g) { GoalLine(goal: $0, dim: Palette.onGlass).frame(maxWidth: .infinity, alignment: .leading) } }
+        }
+    }
+
+    /// Klein: nur der Ring in der Mitte. Sonst Ring links und Details daneben.
+    @ViewBuilder private func ringRow<D: View>(_ f: Double, _ value: String, _ label: String, @ViewBuilder detail: () -> D) -> some View {
+        if size == .small {
+            GradientRing(fraction: f, color: c, width: 10) { RingValue(value: value, label: label, size: 23, dim: Palette.onGlass) }
+                .frame(maxWidth: 104, maxHeight: .infinity).frame(maxWidth: .infinity).padding(.top, 8)
+        } else {
+            HStack(spacing: 18) {
+                GradientRing(fraction: f, color: c, width: 11) { RingValue(value: value, label: label, dim: Palette.onGlass) }.frame(maxWidth: size == .large ? 150 : 104)
+                detail().frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .frame(maxHeight: .infinity).padding(.top, 6)
         }
     }
 
@@ -814,33 +897,27 @@ struct WidgetTile: View {
         return s.isEmpty ? nil : s
     }
 
+    /// Schritte der letzten 7 Tage, heute zuletzt
+    private var weekSteps: [Double] {
+        let cal = Calendar.current, today = cal.startOfDay(for: Date())
+        guard let from = cal.date(byAdding: .day, value: -6, to: today) else { return [] }
+        var days = [Double](repeating: 0, count: 7)
+        for b in w.history.steps where b.t >= from {
+            let i = cal.dateComponents([.day], from: from, to: cal.startOfDay(for: b.t)).day ?? 0
+            if days.indices.contains(i) { days[i] += Double(b.steps) }
+        }
+        days[6] = w.demo ? Double(w.steps ?? 0) : max(days[6], Double(w.steps ?? 0))
+        return days
+    }
+
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
-            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold)).foregroundColor(Palette.text).minimumScaleFactor(0.5).lineLimit(1)
-            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.onGlass).lineLimit(1)
+            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold)).foregroundColor(Palette.text).monospacedDigit().minimumScaleFactor(0.5).lineLimit(1)
+            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.onGlass).lineLimit(1).minimumScaleFactor(0.7)
         }
     }
-    private func bar(_ f: Double) -> some View {
-        GeometryReader { g in
-            ZStack(alignment: .leading) {
-                Capsule().fill(Palette.glassBar(pal.accent).opacity(0.18))
-                Capsule().fill(Palette.glassBar(pal.accent)).frame(width: g.size.width * min(1, max(0, f)))
-            }
-        }.frame(height: 6)
-    }
-    private func weekBars(_ value: @escaping (Date) -> Double) -> some View {
-        let cal = Calendar.current
-        let days = (0..<7).reversed().map { cal.date(byAdding: .day, value: -$0, to: cal.startOfDay(for: Date()))! }
-        let vals = days.map(value)
-        let top = max(vals.max() ?? 1, 1)
-        return HStack(alignment: .bottom, spacing: 6) {
-            ForEach(Array(days.enumerated()), id: \.offset) { i, d in
-                VStack(spacing: 3) {
-                    Capsule().fill(Palette.glassBar(pal.accent).opacity(i == 6 ? 1 : 0.6)).frame(height: max(4, CGFloat(vals[i] / top) * 110))
-                    Text(d.formatted(.dateTime.weekday(.narrow))).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.onGlass)
-                }.frame(maxWidth: .infinity)
-            }
-        }
+    private func small(_ t: String, _ lines: Int = 2) -> some View {
+        Text(t).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass).lineLimit(lines).multilineTextAlignment(.leading)
     }
 }
 
@@ -869,13 +946,13 @@ struct AddToHomeView: View {
                         Picker("Größe", selection: $size) { ForEach(WidgetSize.allCases, id: \.self) { Text($0.label).tag($0) } }.pickerStyle(.segmented)
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                             if match("herz puls") {
-                                gallery("Herz", "heart.fill") { store.add(HomeItem(kind: .heart, size: size == .small ? .medium : size), page: page) }
+                                gallery("Herz", "heart.fill", Hue.pulse) { store.add(HomeItem(kind: .heart, size: size == .small ? .medium : size), page: page) }
                             }
                             if match("coach frag") {
-                                gallery("Coach-Leiste", "sparkles") { store.add(HomeItem(kind: .coach), page: page) }
+                                gallery("Coach-Leiste", "sparkles", Dest.coach.color) { store.add(HomeItem(kind: .coach), page: page) }
                             }
                             ForEach(WidgetKind.allCases.filter { match($0.title) }) { k in
-                                gallery(k.title, k.symbol) { store.add(.w(k, size), page: page) }
+                                gallery(k.title, k.symbol, k.color) { store.add(.w(k, size), page: page) }
                             }
                         }
                         Text("Symbole").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(Palette.text).padding(.top, 6)
@@ -894,10 +971,10 @@ struct AddToHomeView: View {
 
     private func match(_ s: String) -> Bool { q.isEmpty || s.lowercased().contains(q.lowercased()) }
 
-    private func gallery(_ t: String, _ sym: String, add: @escaping () -> Void) -> some View {
+    private func gallery(_ t: String, _ sym: String, _ color: Color, add: @escaping () -> Void) -> some View {
         Button { add(); dismiss() } label: {
             VStack(alignment: .leading, spacing: 8) {
-                Image(systemName: sym).font(.system(size: TextScale.f * 22, weight: .semibold)).foregroundColor(pal.accent)
+                IconChip(symbol: sym, color: Hue.of(color, pal), size: 34)
                 Text(t).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text)
                 Text("+ \(size.label)").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
             }

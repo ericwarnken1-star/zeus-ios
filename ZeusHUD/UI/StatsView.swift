@@ -75,55 +75,50 @@ struct StatsView: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
-                    HStack(spacing: 10) {
-                        Button("Uhr") { fromHealth = false }.buttonStyle(HUDButtonStyle(active: !fromHealth))
-                        Button("Apple Health") { fromHealth = true; reload() }.buttonStyle(HUDButtonStyle(active: fromHealth))
-                    }
-                    HStack(spacing: 10) {
-                        Button("Woche") { days = 7; reload() }.buttonStyle(HUDButtonStyle(active: days == 7))
-                        Button(Pro.shared.isPro ? "Monat" : "Monat 🔒") { if Pro.shared.isPro { days = 30; reload() } else { Pro.shared.requirePro() } }.buttonStyle(HUDButtonStyle(active: days == 30))
-                    }
+                    Segmented(options: [(false, "Uhr"), (true, "Apple Health")], selection: Binding(get: { fromHealth }, set: { fromHealth = $0; reload() }))
+                    Segmented(options: [(7, "Woche"), (30, Pro.shared.isPro ? "Monat" : "Monat 🔒")], selection: Binding(get: { days }, set: { d in
+                        if d == 7 || Pro.shared.isPro { days = d; reload() } else { Pro.shared.requirePro() }
+                    }))
                     if fromHealth {
                         HStack {
                             if reader.loading { ProgressView().tint(pal.accent) }
                             Text(reader.info).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
                     }
-                    card("Schritte", empty: steps.isEmpty, summary: avgText(steps.map(\.value), unit: "Schritte/Tag")) {
-                        Chart(steps) { BarMark(x: .value("Tag", $0.day, unit: .day), y: .value("Schritte", $0.value)).foregroundStyle(pal.accent) }
-                    }
-                    card("Schlaf", empty: sleep.isEmpty, summary: avgText(sleepHoursPerNight, unit: "h/Nacht", digits: 1)) {
-                        Chart(sleep) {
-                            BarMark(x: .value("Nacht", $0.day, unit: .day), y: .value("Stunden", $0.hours))
-                                .foregroundStyle(by: .value("Phase", $0.stage.label))
-                        }
-                        .chartForegroundStyleScale(["Tief": Color(hex: 0x5b3cff), "Leicht": pal.accent, "REM": Color(hex: 0xff2bd6), "Wach": Palette.amber])
-                    }
-                    card("Puls (Min · Ø · Max)", empty: heart.isEmpty, summary: avgText(heart.map(\.avg), unit: "BPM Ø")) {
-                        Chart(heart) {
-                            RuleMark(x: .value("Tag", $0.day, unit: .day), yStart: .value("Min", $0.lo), yEnd: .value("Max", $0.hi))
-                                .foregroundStyle(pal.accent.opacity(0.5)).lineStyle(StrokeStyle(lineWidth: 6, lineCap: .round))
-                            PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("Ø", $0.avg)).foregroundStyle(pal.hot)
+                    card("Schritte", "figure.walk", Hue.steps, empty: steps.isEmpty, average: avgText(steps.map(\.value)), unit: "Schritte am Tag",
+                         best: steps.map(\.value).max().map { ("Bester Tag", number($0)) }) {
+                        Chart {
+                            ForEach(steps) { d in
+                                BarMark(x: .value("Tag", d.day, unit: .day), y: .value("Schritte", d.value), width: .ratio(0.62))
+                                    .foregroundStyle(fill(Hue.steps)).cornerRadius(days > 7 ? 3 : 7).opacity(strength(d))
+                            }
+                            RuleMark(y: .value("Ziel", Double(StepGoal.value))).lineStyle(StrokeStyle(lineWidth: 1.5, dash: [5, 5])).foregroundStyle(Palette.text.opacity(0.55))
                         }
                     }
-                    card("Ruhepuls", empty: resting.isEmpty, summary: avgText(resting.map(\.value), unit: "BPM Ø")) {
-                        Chart(resting) {
-                            LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
-                            PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("BPM", $0.value)).foregroundStyle(pal.accent)
+                    card("Schlaf", "moon.fill", Hue.sleep, empty: sleep.isEmpty, average: avgText(sleepHoursPerNight, digits: 1), unit: "Stunden pro Nacht",
+                         best: sleepHoursPerNight.max().map { ("Längste Nacht", number($0, 1) + " h") }) {
+                        Chart(sleep) { d in
+                            BarMark(x: .value("Nacht", d.day, unit: .day), y: .value("Stunden", d.hours), width: .ratio(0.62))
+                                .foregroundStyle(by: .value("Phase", d.stage.label)).cornerRadius(days > 7 ? 1 : 3)
                         }
-                        .chartYScale(domain: .automatic(includesZero: false))
+                        .chartForegroundStyleScale(["Tief": Hypnogram.color(.deep, pal), "Leicht": Hypnogram.color(.light, pal), "REM": Hypnogram.color(.rem, pal), "Wach": Hypnogram.color(.awake, pal)])
                     }
-                    card("SpO₂ (Ø pro Tag)", empty: spo2.isEmpty, summary: avgText(spo2.map(\.value), unit: "%")) {
-                        Chart(spo2) {
-                            LineMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
-                            PointMark(x: .value("Tag", $0.day, unit: .day), y: .value("%", $0.value)).foregroundStyle(pal.accent)
+                    card("Puls", "heart.fill", Hue.pulse, empty: heart.isEmpty, average: avgText(heart.map(\.avg)), unit: "BPM im Schnitt",
+                         best: heart.map(\.hi).max().map { ("Höchster", number($0)) }) {
+                        Chart(heart) { d in
+                            RuleMark(x: .value("Tag", d.day, unit: .day), yStart: .value("Min", d.lo), yEnd: .value("Max", d.hi))
+                                .foregroundStyle(fill(Hue.pulse)).lineStyle(StrokeStyle(lineWidth: days > 7 ? 5 : 11, lineCap: .round)).opacity(0.75)
+                            PointMark(x: .value("Tag", d.day, unit: .day), y: .value("Ø", d.avg)).foregroundStyle(.white).symbolSize(days > 7 ? 14 : 34)
                         }
-                        .chartYScale(domain: .automatic(includesZero: false))
                     }
+                    card("Ruhepuls", "bed.double.fill", Hue.pressure, empty: resting.isEmpty, average: avgText(resting.map(\.value)), unit: "BPM im Schnitt",
+                         best: resting.map(\.value).min().map { ("Tiefster", number($0)) }) { line(resting, Hue.pressure) }
+                    card("SpO₂", "lungs.fill", Hue.oxygen, empty: spo2.isEmpty, average: avgText(spo2.map(\.value)), unit: "% im Schnitt",
+                         best: spo2.map(\.value).min().map { ("Tiefster", number($0) + " %") }) { line(spo2, Hue.oxygen) }
                     if fromHealth {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-                            StatTile(title: "Ø Distanz", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8)
-                            StatTile(title: "Ø Aktiv-kcal", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600)
+                            StatTile(title: "Ø Distanz", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8, symbol: "map.fill", color: Hue.distance)
+                            StatTile(title: "Ø Aktiv-kcal", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600, symbol: "flame.fill", color: Hue.calories)
                         }
                     }
                     Text(fromHealth ? "Apple Health fasst alle Quellen zusammen, z. B. Schritte vom iPhone und Werte der Uhr."
@@ -138,23 +133,64 @@ struct StatsView: View {
     private func reload() { if fromHealth { Task { await reader.load(days: days) } } }
     private func avg(_ d: [HealthReader.Day]) -> Double { d.isEmpty ? 0 : d.map(\.value).reduce(0, +) / Double(d.count) }
 
-    private func avgText(_ v: [Double], unit: String, digits: Int = 0) -> String {
-        guard !v.isEmpty else { return "keine Daten" }
-        return String(format: "%.\(digits)f", v.reduce(0, +) / Double(v.count)) + " " + unit
+    private func avgText(_ v: [Double], digits: Int = 0) -> String? { v.isEmpty ? nil : number(v.reduce(0, +) / Double(v.count), digits) }
+    private func number(_ v: Double, _ digits: Int = 0) -> String { v.formatted(.number.precision(.fractionLength(digits)).locale(Locale(identifier: "de_DE"))) }
+
+    /// Tage mit erreichtem Schrittziel und heute leuchten voll, die anderen sind blasser
+    private func strength(_ d: DayValue) -> Double { d.value >= Double(StepGoal.value) || cal.isDateInToday(d.day) ? 1 : 0.5 }
+
+    private var axisFormat: Date.FormatStyle { days > 7 ? Date.FormatStyle().day().month(.defaultDigits) : Date.FormatStyle().weekday(.abbreviated) }
+
+    /// Balkenfüllung: oben heller
+    private func fill(_ c: Color) -> LinearGradient {
+        let c = Hue.of(c, pal)
+        return LinearGradient(colors: [Hue.light(c), c], startPoint: .top, endPoint: .bottom)
     }
 
-    private func card<C: View>(_ title: String, empty: Bool, summary: String, @ViewBuilder chart: () -> C) -> some View {
+    /// Weiche Linie mit Fläche darunter
+    private func line(_ v: [DayValue], _ color: Color) -> some View {
+        let c = Hue.of(color, pal), lo = v.map(\.value).min() ?? 0, hi = v.map(\.value).max() ?? 1, pad = max(1, (hi - lo) * 0.3)
+        return Chart(v) { d in
+            AreaMark(x: .value("Tag", d.day, unit: .day), yStart: .value("Boden", lo - pad), yEnd: .value("Wert", d.value))
+                .foregroundStyle(LinearGradient(colors: [c.opacity(0.35), c.opacity(0)], startPoint: .top, endPoint: .bottom)).interpolationMethod(.monotone)
+            LineMark(x: .value("Tag", d.day, unit: .day), y: .value("Wert", d.value))
+                .foregroundStyle(c).lineStyle(StrokeStyle(lineWidth: 3, lineCap: .round)).interpolationMethod(.monotone)
+            PointMark(x: .value("Tag", d.day, unit: .day), y: .value("Wert", d.value)).foregroundStyle(c).symbolSize(days > 7 ? 12 : 36)
+        }
+        .chartYScale(domain: (lo - pad)...(hi + pad))
+    }
+
+    private func card<C: View>(_ title: String, _ symbol: String, _ color: Color, empty: Bool, average: String?, unit: String, best: (String, String)?, @ViewBuilder chart: () -> C) -> some View {
         Panel {
-            VStack(alignment: .leading, spacing: 8) {
-                HStack { Label2(text: title); Spacer(); Text(summary).font(HUDFont.mono(11)).foregroundColor(Palette.text) }
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(spacing: 9) {
+                    IconChip(symbol: symbol, color: Hue.of(color, pal), size: 28)
+                    Text(title).font(HUDFont.body(18, bold: true)).foregroundColor(Palette.text)
+                }
+                if let average {
+                    HStack(alignment: .bottom) {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text(average).font(HUDFont.display(30)).foregroundColor(Palette.text)
+                            Text(unit).font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                        }
+                        Spacer()
+                        if let best {
+                            VStack(alignment: .trailing, spacing: 0) {
+                                Text(best.1).font(HUDFont.display(17)).foregroundColor(Palette.text)
+                                Text(best.0).font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                            }
+                        }
+                    }
+                    .lineLimit(1).minimumScaleFactor(0.7)
+                } else { Text("Noch keine Daten").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
                 // Ohne Werte kein Diagramm. Mit Werten steht der Zeitraum fest, sonst rät das Diagramm die Achse aus den Daten.
                 if !empty {
                     chart()
                         .chartXScale(domain: from...cal.date(byAdding: .day, value: days, to: from)!)
                         .chartXAxis { AxisMarks(values: .stride(by: .day, count: days > 7 ? 5 : 1)) { _ in
-                            AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
+                            AxisValueLabel(format: axisFormat, centered: days == 7) } }
                         .chartYAxis { AxisMarks { _ in AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel() } }
-                        .frame(height: 160)
+                        .frame(height: 170)
                 }
             }
         }

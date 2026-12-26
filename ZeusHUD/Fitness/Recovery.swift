@@ -184,6 +184,7 @@ final class Badges: ObservableObject {
         while s.contains(key(d)) { n += 1; d = Calendar.current.date(byAdding: .day, value: -1, to: d)! }
         return n
     }
+    func has(_ k: Kind, on d: Date) -> Bool { days[k.rawValue]?.contains(key(d)) ?? false }
     func total(_ k: Kind) -> Int { days[k.rawValue]?.count ?? 0 }
 
     func label(_ k: Kind) -> String { [.steps: "Schrittziel", .water: "Wasserziel", .workout: "Training", .sleep: "7 h+ Schlaf"][k]! }

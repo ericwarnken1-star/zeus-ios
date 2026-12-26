@@ -145,27 +145,25 @@ struct FastingPanel: View {
     var body: some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
-                HStack {
-                    Label2(text: "Fasten-Timer")
-                    Spacer()
-                    if let s = f.start {
-                        let h = now.timeIntervalSince(s) / 3600
-                        Text(String(format: "%d:%02d h / %d h", Int(h), Int(h * 60) % 60, f.hours)).font(HUDFont.mono(12)).foregroundColor(Palette.text)
-                    }
-                }
-                GeometryReader { g in
-                    ZStack(alignment: .leading) {
-                        Capsule().fill(Palette.fill)
-                        Capsule().fill(Palette.green).frame(width: g.size.width * f.progress)
-                    }
-                }.frame(height: 6)
-                Text(f.phase).font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                if f.start == nil {
-                    HStack(spacing: 6) {
-                        ForEach(Fasting.plans, id: \.hours) { p in
-                            Button(p.name) { f.hours = p.hours }.buttonStyle(HUDButtonStyle(active: f.hours == p.hours))
+                if let s = f.start {
+                    let h = now.timeIntervalSince(s) / 3600
+                    HStack(spacing: 18) {
+                        GradientRing(fraction: f.progress, color: Hue.of(Hue.breath, pal), width: 11) {
+                            RingValue(value: String(format: "%d:%02d", Int(h), Int(h * 60) % 60), label: "von \(f.hours) h", size: 24)
+                        }
+                        .frame(width: 112, height: 112)
+                        VStack(alignment: .leading, spacing: 5) {
+                            Label2(text: "Fasten-Timer")
+                            Text(f.phase).font(HUDFont.body(15)).foregroundColor(Palette.text)
                         }
                     }
+                    .padding(.bottom, 4)
+                } else {
+                    Label2(text: "Fasten-Timer")
+                    Text(f.phase).font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                }
+                if f.start == nil {
+                    Segmented(options: Fasting.plans.map { ($0.hours, $0.name) }, selection: $f.hours)
                     Button("Fasten starten") { f.begin() }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     if let e = f.end { Text("Ende: \(e.formatted(date: .abbreviated, time: .shortened))").font(HUDFont.body(14)) }

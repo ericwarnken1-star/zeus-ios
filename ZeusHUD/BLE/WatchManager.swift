@@ -626,6 +626,16 @@ final class WatchManager: NSObject, ObservableObject {
         let cal = Calendar.current
         var h = HistoryData(), l = LiveLog()
         let today = cal.startOfDay(for: Date())
+        // Serien liest `Badges` beim ersten Zugriff aus dieser Datei
+        if Storage.modified("badges.json") == nil {
+            func days(_ back: [Int]) -> Set<String> {
+                Set(back.compactMap { cal.date(byAdding: .day, value: -$0, to: today) }.map { d in
+                    let c = cal.dateComponents([.year, .month, .day], from: d)
+                    return "\(c.year ?? 0)-\(c.month ?? 0)-\(c.day ?? 0)"
+                })
+            }
+            Storage.save(["steps": days([1, 2, 3, 4, 5]), "water": days([1, 2]), "workout": days([0, 1, 2, 3]), "sleep": days(Array(0..<9))], "badges.json")
+        }
         for d in 0..<14 {
             let day = cal.date(byAdding: .day, value: -d, to: today)!
             let bed = cal.date(byAdding: .minute, value: -(75 + (d * 17) % 50), to: day)!
@@ -660,6 +670,10 @@ final class WatchManager: NSObject, ObservableObject {
             n.weights = (0..<20).map { WeightEntry(date: cal.date(byAdding: .day, value: -$0 * 2, to: Date())!, kg: 82.4 - Double(20 - $0) * 0.12, fatPercent: 19, source: "Demo") }
         }
         if Plans.shared.activeID == nil { Plans.shared.activeID = "c25k" }
+        if WorkoutLog.all().isEmpty {
+            let start = Date().addingTimeInterval(-40 * 60)
+            WorkoutLog.add(kind: "run", start: start, end: start.addingTimeInterval(24 * 60), kcal: 262, meters: 4100, avgHR: 142, maxHR: 168)
+        }
         Task { @MainActor in
             if XP.shared.points == 0 { XP.shared.add(740, "Demo") }
             if Adventures.shared.activeID == nil { Adventures.shared.start(Adventures.all[0]); Adventures.shared.addMeters(87_400) }
