@@ -336,7 +336,7 @@ struct MealPrefsView: View {
             .buttonStyle(HUDButtonStyle(filled: true)).disabled(!plans.busy.isEmpty)
         }
         if plans.week != nil { MealNote(text: "Der neue Plan ersetzt den jetzigen. Eigene Einträge auf der Einkaufsliste bleiben.") }
-        MealNote(text: "Beim Planen gehen diese Angaben, auch Unverträglichkeiten, und deine Ziele über den DigiFit-Server an Claude (Anthropic, USA). Gespeichert sind sie bei DigiFit nur auf deinem iPhone.", size: 13)
+        MealNote(text: "Beim Planen gehen diese Angaben, auch Unverträglichkeiten, und deine Ziele über den DigiFit-Server an Claude (Anthropic, USA). Gespeichert sind sie bei DigiFit nur auf deinem iPhone. Die Zutaten kannst du auf der Einkaufsliste für die Zentrale freigeben.", size: 13)
     }
 
     private var start: Date {
@@ -390,6 +390,24 @@ private struct Chip: View {
 }
 
 // MARK: Einkaufsliste
+
+/// Schalter: Zutaten des Wochenplans für die Einkaufsliste der Zentrale hochladen
+private struct ShareToZentrale: View {
+    @ObservedObject private var share = MealShare.shared
+    @ObservedObject private var cloud = Cloud.shared
+    @Environment(\.palette) private var pal
+    var body: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 10) {
+                Toggle(isOn: $share.on) { Text("Zutaten an die Einkaufsliste der Zentrale geben").font(HUDFont.body(16)).foregroundColor(Palette.text) }
+                    .tint(pal.accent).disabled(!cloud.loggedIn)
+                MealNote(text: "Zutat, Menge und Tag liegen dann auf dem DigiFit-Server. Wer deinen Verknüpfungs-Code hat, kann sie lesen. Rezepte und eigene Einträge gehen nicht mit.", size: 13)
+                if !cloud.loggedIn { Button("Anmelden") { Router.shared.open(.konto) }.buttonStyle(HUDButtonStyle()) }
+                else if share.on { Button("Verknüpfungs-Code") { Router.shared.open(.wusel) }.buttonStyle(HUDButtonStyle()) }
+            }
+        }
+    }
+}
 
 struct ShoppingView: View {
     @ObservedObject private var plans = MealPlans.shared
@@ -468,6 +486,7 @@ struct ShoppingView: View {
             if open > 0 { ShareLink(item: plans.shareText) { Text("Liste teilen") }.buttonStyle(HUDButtonStyle(filled: true)) }
             Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HUDButtonStyle())
             if plans.week == nil { Button("Woche planen") { Router.shared.open(.essensplan) }.buttonStyle(HUDButtonStyle()) }
+            ShareToZentrale()
         }
     }
 

@@ -1,7 +1,8 @@
 import SwiftUI
 
 // Essens-Wochenplan mit Vorlieben und Einkaufsliste (Android: fitness/MealPlan.kt).
-// Alles liegt nur auf dem iPhone. An den Server (coach-essen) gehen die Vorlieben erst, wenn man planen lässt.
+// Alles liegt auf dem iPhone. An den Server gehen die Vorlieben erst, wenn man planen lässt (coach-essen),
+// und die Zutaten nur mit eingeschaltetem Schalter für die Zentrale (Cloud/MealShare.swift).
 
 struct MealPrefs: Codable, Equatable {
     var diet = "all"
@@ -269,6 +270,24 @@ final class MealPlans: ObservableObject {
         let own = shop.own.filter { !$0.done }
         if !own.isEmpty { out.append("\nAußerdem"); out += own.map { "- \($0.name)" } }
         return out.joined(separator: "\n")
+    }
+
+    // MARK: Einkaufsliste der Zentrale
+
+    /// Eine Zeile je Zutat und Mahlzeit. Was auf der Einkaufsliste abgehakt ist, fehlt.
+    static func shareRow(_ w: MealWeek, _ s: ShoppingState, _ r: [Recipe]) -> [String: Any] {
+        let units: Set<String> = ["g", "ml", "Stück", "EL", "TL"]
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
+        let done = Set(items(w, r).filter { s.checked.contains($0.id) }.map { stem($0.name) })
+        var list: [[String: Any]] = []
+        for m in w.meals {
+            let day = f.string(from: date(w, m.day))
+            for i in m.ingredients where i.amount > 0 && units.contains(i.unit) && !done.contains(stem(i.name)) {
+                let amount = (i.amount * 100).rounded() / 100
+                list.append(["tag": day, "name": i.name.trimmingCharacters(in: .whitespaces), "amount": amount, "unit": i.unit])
+            }
+        }
+        return ["von": f.string(from: w.start), "tage": 7, "items": Array(list.prefix(600))]
     }
 
     #if targetEnvironment(simulator)

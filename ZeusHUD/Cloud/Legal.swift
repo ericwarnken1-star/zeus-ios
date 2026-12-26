@@ -130,6 +130,8 @@ final class Consent: ObservableObject {
         d.set(true, forKey: "consent.health.asked.\(uid)")
         d.set(false, forKey: "consent.pending.\(uid).health")
         guard await sendPending("health") else { throw Cloud.CloudError(message: "Widerruf konnte nicht gemeldet werden. Bitte mit Internet erneut versuchen.") }
+        // Die Zutatenliste für die Zentrale kennt delete_health_data nicht, sie wird extra gelöscht
+        try await MealShare.shared.stop()
         _ = try await Cloud.shared.raw("/rest/v1/rpc/delete_health_data", method: "POST", body: [String: Any]())
         Cloud.shared.lastSync = nil
         if let u = Cloud.shared.session?.userID { UserDefaults.standard.removeObject(forKey: "cloud.lastSync.\(u)") }
@@ -284,7 +286,7 @@ struct PrivacyView: View {
                         Panel {
                             VStack(alignment: .leading, spacing: 10) {
                                 Label2(text: "Gesundheitsdaten vom Server löschen")
-                                Text("Löscht Messwerte, Schritte, Schlaf, Trainings und die Sicherungen auf dem Server und beendet das Hochladen (Widerruf). Konto, Freunde, Routen und Beiträge bleiben. Die Daten auf deinem iPhone bleiben.")
+                                Text("Löscht Messwerte, Schritte, Schlaf, Trainings, die Sicherungen und die Zutatenliste für die Zentrale auf dem Server und beendet das Hochladen (Widerruf). Konto, Freunde, Routen und Beiträge bleiben. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                                 Button(deletingHealth ? "Wird gelöscht …" : "Gesundheitsdaten löschen") { confirmHealth = true }
                                     .buttonStyle(HUDButtonStyle()).disabled(deletingHealth)
