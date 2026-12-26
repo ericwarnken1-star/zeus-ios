@@ -4,12 +4,21 @@ on:
     branches: [essensplan]
 permissions:
   contents: read
+concurrency:
+  group: essensplan
+  cancel-in-progress: true
 jobs:
+  logik:   # ohne Mac: Schreibweise und Rechnen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: tests/essensplan/pruefen.sh
   bilder:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15-intel, macos-15]   # GitHub teilt nicht immer jede Mac-Art zu
+        os: [macos-26, macos-15, macos-15-intel]   # GitHub teilt nicht immer jede Mac-Art zu
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
