@@ -116,6 +116,8 @@ enum Screenshots {
         case "import": ImportView()
         case "account": AccountView()
         case "gym": GymView()
+        case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
+        case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "stats": StatsView()
         case "design": NavigationStack { DesignView(style: style) }
         case "suche": SearchView()
