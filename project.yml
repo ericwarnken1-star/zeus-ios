@@ -4,6 +4,8 @@ options:
   deploymentTarget:
     iOS: "16.0"
   createIntermediateGroups: true
+  # Die App gibt es nur auf Deutsch: so sprechen auch Datum, Zahlen und Fenster von iOS deutsch
+  developmentLanguage: de
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -31,6 +33,7 @@ targets:
       path: ZeusHUD/Info.plist
       properties:
         CFBundleDisplayName: DigiFit
+        CFBundleLocalizations: [de]
         ITSAppUsesNonExemptEncryption: false
         LSApplicationCategoryType: public.app-category.healthcare-fitness
         CFBundleShortVersionString: $(MARKETING_VERSION)

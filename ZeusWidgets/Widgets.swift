@@ -67,7 +67,7 @@ struct PulseView: View {
             VStack(alignment: .leading, spacing: 1) {
                 Label("DigiFit", systemImage: "heart.fill").font(.system(size: 12, weight: .semibold))
                 Text("\(e.s.bpm.map(String.init) ?? "--") bpm").font(.system(size: 18, weight: .bold, design: .rounded))
-                Text("Tagesform \(e.s.readiness.map(String.init) ?? "--") · Schlaf \(e.s.sleepH.map { String(format: "%.1f h", $0) } ?? "--")")
+                Text("Tagesform \(e.s.readiness.map(String.init) ?? "--") · Schlaf \(e.s.sleepH.map { String(format: "%.1f h", locale: german, $0) } ?? "--")")
                     .font(.system(size: 11)).lineLimit(1)
             }
         default:
@@ -76,7 +76,7 @@ struct PulseView: View {
                 Text(e.s.bpm.map(String.init) ?? "--").font(.system(size: 40, weight: .heavy, design: .rounded)).foregroundColor(.white)
                 Spacer(minLength: 0)
                 Text("Tagesform \(e.s.readiness.map(String.init) ?? "--")").font(.system(size: 13, weight: .semibold)).foregroundColor(.white.opacity(0.85))
-                Text("Schlaf \(e.s.sleepH.map { String(format: "%.1f h", $0) } ?? "--")").font(.system(size: 12)).foregroundColor(.white.opacity(0.7))
+                Text("Schlaf \(e.s.sleepH.map { String(format: "%.1f h", locale: german, $0) } ?? "--")").font(.system(size: 12)).foregroundColor(.white.opacity(0.7))
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
@@ -102,7 +102,7 @@ struct StepsView: View {
         switch family {
         case .accessoryCircular:
             Gauge(value: min(1, frac)) { Image(systemName: "figure.walk") } currentValueLabel: {
-                Text(e.s.steps.map { $0 >= 1000 ? String(format: "%.1fk", Double($0) / 1000) : "\($0)" } ?? "--").font(.system(size: 12, weight: .bold))
+                Text(e.s.steps.map { $0 >= 1000 ? String(format: "%.1fk", locale: german, Double($0) / 1000) : "\($0)" } ?? "--").font(.system(size: 12, weight: .bold))
             }
             .gaugeStyle(.accessoryCircular)
         case .accessoryInline:

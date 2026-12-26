@@ -1,6 +1,9 @@
 import SwiftUI
 import ActivityKit
 
+/// Zahlen und Daten stehen überall in deutscher Schreibweise, egal wie das iPhone eingestellt ist
+let german = Locale(identifier: "de_DE")
+
 /// Laufendes Training auf dem Sperrbildschirm und in der Dynamic Island (App und Widget benutzen dieselbe Datei)
 struct WorkoutAttributes: Codable {
     struct ContentState: Codable, Hashable {
@@ -29,7 +32,7 @@ extension WorkoutAttributes.ContentState {
     static let zoneColors: [Color] = [Color(red: 0.50, green: 0.65, blue: 0.74), Color(red: 0.16, green: 0.85, blue: 1), Color(red: 0.24, green: 1, blue: 0.64),
                                       Color(red: 1, green: 0.70, blue: 0.24), Color(red: 1, green: 0.30, blue: 0.40)]
     var zoneColor: Color { (1...5).contains(zone) ? Self.zoneColors[zone - 1] : .white }
-    var km: String? { meters.map { String(format: "%.2f", locale: Locale(identifier: "de_DE"), $0 / 1000) } }
+    var km: String? { meters.map { String(format: "%.2f", locale: german, $0 / 1000) } }
     var clock: String {
         let s = Int(elapsed)
         return s >= 3600 ? String(format: "%d:%02d:%02d", s / 3600, s / 60 % 60, s % 60) : String(format: "%d:%02d", s / 60, s % 60)

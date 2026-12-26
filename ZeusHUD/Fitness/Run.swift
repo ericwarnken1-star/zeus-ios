@@ -71,7 +71,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private var speedText: String? {
         guard meters > 50, elapsed > 0 else { return nil }
         let mps = meters / elapsed
-        func n(_ v: Double, _ unit: String) -> String { String(format: "%.1f ", locale: Locale(identifier: "de_DE"), v) + unit }
+        func n(_ v: Double, _ unit: String) -> String { String(format: "%.1f ", locale: german, v) + unit }
         switch sport.speed {
         case .pace: return paceText(pace) + " /km"
         case .pace100m: return paceText(pace.map { $0 / 10 }) + " /100 m"
@@ -116,7 +116,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
         if voiceZones, let b = bpmSource() { coachZone(b) }
         if Int(elapsed) > 0 && Int(elapsed) % 600 == 0 && intervals.isEmpty {
-            say("\(Int(elapsed) / 60) Minuten. " + String(format: "%.1f Kilometer.", meters / 1000) + (bpmSource().map { " Puls \($0)." } ?? "") + " Weiter so!")
+            say("\(Int(elapsed) / 60) Minuten. " + String(format: "%.1f Kilometer.", locale: german, meters / 1000) + (bpmSource().map { " Puls \($0)." } ?? "") + " Weiter so!")
         }
         if !intervals.isEmpty {
             var t = 0, idx = -1
@@ -202,7 +202,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
             if let done = self.onSaved { done() }
-            var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", dist / 1000, Int(self.elapsed / 60), Int(energy))
+            var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(self.elapsed / 60), Int(energy))
             if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
                 if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
             } else if self.followRoute != nil {
@@ -375,7 +375,7 @@ struct RunView: View {
     private var stats: some View {
         let cols = [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())]
         return LazyVGrid(columns: cols, spacing: 10) {
-            tile("Distanz", String(format: "%.2f", run.meters / 1000), "km")
+            tile("Distanz", String(format: "%.2f", locale: german, run.meters / 1000), "km")
             tile("Zeit", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
             speedTile
             tile("Puls", w.bpm.map(String.init) ?? "--", "BPM")
@@ -406,11 +406,11 @@ struct RunView: View {
     private var speedTile: some View {
         let mps = run.elapsed > 0 ? run.meters / run.elapsed : 0
         switch run.sport.speed {
-        case .kmh: return tile("km/h", String(format: "%.1f", mps * 3.6), "")
-        case .knots: return tile("Knoten", String(format: "%.1f", mps * 1.943844), "kn")
+        case .kmh: return tile("km/h", String(format: "%.1f", locale: german, mps * 3.6), "")
+        case .knots: return tile("Knoten", String(format: "%.1f", locale: german, mps * 1.943844), "kn")
         case .pace100m: return tile("Tempo", paceText(run.pace.map { $0 / 10 }), "/100 m")
         case .pace: return tile("Tempo", paceText(run.pace), "/km")
-        case .none: return tile("km/h", String(format: "%.1f", mps * 3.6), "")
+        case .none: return tile("km/h", String(format: "%.1f", locale: german, mps * 3.6), "")
         }
     }
 

@@ -437,7 +437,7 @@ private struct MenuCard: View {
             let steps = w.steps ?? 0, goal = StepGoal.value
             var sub: [String] = []
             if Pro.shared.isPro, let r = scores.readiness { sub.append("Tagesform \(r)") }
-            if let s = scores.sleepHours { sub.append(String(format: "Schlaf %.1f Std.", locale: Locale(identifier: "de_DE"), s)) }
+            if let s = scores.sleepHours { sub.append(String(format: "Schlaf %.1f Std.", locale: german, s)) }
             return MenuValue(value: w.steps == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
                              fraction: Double(steps) / Double(max(1, goal)), week: weekSteps)
         case .training:

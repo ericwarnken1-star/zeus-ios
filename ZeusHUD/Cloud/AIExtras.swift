@@ -113,7 +113,7 @@ struct MealPhotoView: View {
                                         Text("\(Int(it.kcal100 * it.grams / 100)) kcal").font(HUDFont.display(14)).foregroundColor(pal.accent)
                                     }
                                     Stepper(value: $it.grams, in: 5...1500, step: 10) { Text("\(Int(it.grams)) g").font(HUDFont.body(15)) }
-                                    Text(String(format: "E %.0f g · K %.0f g · F %.0f g", it.protein100 * it.grams / 100, it.carbs100 * it.grams / 100, it.fat100 * it.grams / 100))
+                                    Text(String(format: "E %.0f g · K %.0f g · F %.0f g", locale: german, it.protein100 * it.grams / 100, it.carbs100 * it.grams / 100, it.fat100 * it.grams / 100))
                                         .font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                                 }
                             }

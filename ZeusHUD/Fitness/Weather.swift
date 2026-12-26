@@ -171,7 +171,7 @@ struct WeatherCard: View {
                     Text("\(Int(now.wind)) km/h" + (now.gust.map { " · Böen \(Int($0))" } ?? ""))
                 }
                 .font(HUDFont.body(13)).foregroundColor(Palette.text)
-                Text(now.precip > 0 ? String(format: "%.1f mm Regen", now.precip) : "kein Regen").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Text(now.precip > 0 ? String(format: "%.1f mm Regen", locale: german, now.precip) : "kein Regen").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 if let uv = now.uv, uv >= 3 { Text("UV \(Int(uv.rounded()))").font(HUDFont.body(12)).foregroundColor(Palette.dim) }
             }
         }

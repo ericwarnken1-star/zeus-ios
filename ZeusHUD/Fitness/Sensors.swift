@@ -119,7 +119,7 @@ extension SensorManager: CBCentralManagerDelegate, CBPeripheralDelegate {
             lastWeight = kg
             NutritionStore.shared.addWeight((kg * 10).rounded() / 10, fat: pendingFat, source: p.name ?? "Waage")
             pendingFat = nil
-            info = String(format: "Gewogen: %.1f kg – in Apple Health gespeichert", kg)
+            info = String(format: "Gewogen: %.1f kg – in Apple Health gespeichert", locale: german, kg)
         default: break
         }
     }

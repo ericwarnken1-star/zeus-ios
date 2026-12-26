@@ -64,7 +64,7 @@ final class Wellness: ObservableObject {
         if good.count >= 2 && bad.count >= 2 {
             let d = avg(good, \.energy) - avg(bad, \.energy)
             if abs(d) >= 0.4 {
-                out.append(String(format: "Nach 7+ Stunden Schlaf ist deine Energie im Schnitt %.1f Punkte %@.", abs(d), d > 0 ? "höher" : "niedriger"))
+                out.append(String(format: "Nach 7+ Stunden Schlaf ist deine Energie im Schnitt %.1f Punkte %@.", locale: german, abs(d), d > 0 ? "höher" : "niedriger"))
             }
         }
         let trained = Badges.shared.days["workout"] ?? []
@@ -73,7 +73,7 @@ final class Wellness: ObservableObject {
         if withW.count >= 2 && without.count >= 2 {
             let d = avg(withW, \.mood) - avg(without, \.mood)
             if abs(d) >= 0.4 {
-                out.append(String(format: "An Trainingstagen ist deine Stimmung im Schnitt %.1f Punkte %@.", abs(d), d > 0 ? "besser" : "schlechter"))
+                out.append(String(format: "An Trainingstagen ist deine Stimmung im Schnitt %.1f Punkte %@.", locale: german, abs(d), d > 0 ? "besser" : "schlechter"))
             }
         }
         let last7 = moods.suffix(7)
@@ -309,7 +309,7 @@ final class Adventures: ObservableObject {
         let before = km
         meters += m
         for s in a.stops where s.0 > before && s.0 <= km {
-            Notifier.shared.post("\(a.icon) \(s.1) erreicht!", String(format: "%.0f von %.0f km auf „%@“.", s.0, a.km, a.name), id: "adv")
+            Notifier.shared.post("\(a.icon) \(s.1) erreicht!", String(format: "%.0f von %.0f km auf „%@“.", locale: german, s.0, a.km, a.name), id: "adv")
             XP.shared.add(25, "Etappe \(s.1)")
         }
         if km >= a.km && !done.contains(a.id) {
@@ -638,8 +638,8 @@ struct LevelView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Text("\(a.icon) \(a.name)").font(HUDFont.display(15)).foregroundColor(pal.accent)
                 ProgressView(value: min(1, adv.km / a.km)).tint(pal.accent)
-                Text(String(format: "%.1f von %.0f km", adv.km, a.km)).font(HUDFont.display(18)).foregroundColor(Palette.text)
-                if let n = next { Text(String(format: "Nächste Etappe: %@ in %.1f km", n.1, n.0 - adv.km)).font(HUDFont.body(14)) }
+                Text(String(format: "%.1f von %.0f km", locale: german, adv.km, a.km)).font(HUDFont.display(18)).foregroundColor(Palette.text)
+                if let n = next { Text(String(format: "Nächste Etappe: %@ in %.1f km", locale: german, n.1, n.0 - adv.km)).font(HUDFont.body(14)) }
                 HStack(spacing: 4) {
                     ForEach(a.stops, id: \.0) { s in
                         Circle().fill(s.0 <= adv.km ? pal.accent : Color.white.opacity(0.15)).frame(width: 10, height: 10)

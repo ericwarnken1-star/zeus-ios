@@ -117,7 +117,7 @@ struct StatsView: View {
                          best: spo2.map(\.value).min().map { ("Tiefster", number($0) + " %") }) { line(spo2, Hue.oxygen) }
                     if fromHealth {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
-                            StatTile(title: "Ø Distanz", value: String(format: "%.1f", avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8, symbol: "map.fill", color: Hue.distance)
+                            StatTile(title: "Ø Distanz", value: String(format: "%.1f", locale: german, avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8, symbol: "map.fill", color: Hue.distance)
                             StatTile(title: "Ø Aktiv-kcal", value: "\(Int(avg(reader.energy)))", unit: "kcal/Tag", fraction: avg(reader.energy) / 600, symbol: "flame.fill", color: Hue.calories)
                         }
                     }
@@ -139,7 +139,7 @@ struct StatsView: View {
     /// Tage mit erreichtem Schrittziel und heute leuchten voll, die anderen sind blasser
     private func strength(_ d: DayValue) -> Double { d.value >= Double(StepGoal.value) || cal.isDateInToday(d.day) ? 1 : 0.5 }
 
-    private var axisFormat: Date.FormatStyle { days > 7 ? Date.FormatStyle().day().month(.defaultDigits) : Date.FormatStyle().weekday(.abbreviated) }
+    private var axisFormat: Date.FormatStyle { days > 7 ? Date.FormatStyle(locale: german).day().month(.defaultDigits) : Date.FormatStyle(locale: german).weekday(.abbreviated) }
 
     /// Balkenfüllung: oben heller
     private func fill(_ c: Color) -> LinearGradient {

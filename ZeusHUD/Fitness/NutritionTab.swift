@@ -151,11 +151,11 @@ struct NutritionTab: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Text(n.latestKg.map { String(format: "%.1f kg", $0) } ?? "-- kg").font(HUDFont.display(24)).foregroundColor(Palette.text)
-                    if let f = n.weights.last?.fatPercent { Text(String(format: "%.1f %% Fett", f)).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                    Text(n.latestKg.map { String(format: "%.1f kg", locale: german, $0) } ?? "-- kg").font(HUDFont.display(24)).foregroundColor(Palette.text)
+                    if let f = n.weights.last?.fatPercent { Text(String(format: "%.1f %% Fett", locale: german, f)).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     Spacer()
                     if let target = n.goals.targetKg, let kg = n.latestKg {
-                        Text(String(format: "Ziel %.1f (%+.1f)", target, kg - target)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                        Text(String(format: "Ziel %.1f (%+.1f)", locale: german, target, kg - target)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
                     }
                 }
                 WeightChart(entries: n.weights)
@@ -299,7 +299,7 @@ struct AddFoodView: View {
             }
         }
     }
-    private func fmt(_ v: Double) -> String { String(format: "%.1f", v) }
+    private func fmt(_ v: Double) -> String { String(format: "%.1f", locale: german, v) }
 
     private func search() {
         guard query.count >= 2 else { return }
@@ -330,7 +330,7 @@ struct GoalsView: View {
             VStack(alignment: .leading, spacing: 14) {
                 HStack { Text("Ziele").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                 Stepper(value: $n.goals.kcal, in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal)) kcal").font(HUDFont.body(16)) }
-                Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }
+                Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", locale: german, n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.waterMl, in: 1000...5000, step: 250) { Text("Wasser: \(Int(n.goals.waterMl)) ml").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.steps, in: 2000...25000, step: 500) { Text("Schritte: \(Int(n.goals.steps))").font(HUDFont.body(16)) }
                 HStack {
@@ -342,7 +342,7 @@ struct GoalsView: View {
                 Spacer()
             }.padding(16)
         }
-        .onAppear { target = n.goals.targetKg.map { String(format: "%.1f", $0) } ?? "" }
+        .onAppear { target = n.goals.targetKg.map { String(format: "%.1f", locale: german, $0) } ?? "" }
     }
 }
 

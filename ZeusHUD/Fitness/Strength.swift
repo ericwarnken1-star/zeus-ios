@@ -21,7 +21,7 @@ final class StrengthLog: ObservableObject {
         sets.append(s); Storage.save(sets, "lifts.json")
         if let b = before, s.oneRM > b + 0.01 {
             Notifier.shared.post("🏆 Neuer Rekord: \(Catalog.exercise(s.exercise).name)",
-                                 String(format: "%.1f kg × %d (geschätztes Maximum %.1f kg)", s.kg, s.reps, s.oneRM), id: "pr")
+                                 String(format: "%.1f kg × %d (geschätztes Maximum %.1f kg)", locale: german, s.kg, s.reps, s.oneRM), id: "pr")
         }
         Badges.shared.record(.workout)
     }
@@ -44,10 +44,10 @@ final class StrengthLog: ObservableObject {
         guard let top = last.map(\.kg).max() else { return "Erstes Mal: wähle ein Gewicht, mit dem du 10 saubere Wiederholungen schaffst." }
         let atTop = last.filter { $0.kg == top }
         if atTop.count >= 2, atTop.allSatisfy({ $0.reps >= 12 }) {
-            return String(format: "Steigern: %.1f kg × 8–10 (letztes Mal %.1f kg × 12+)", top + 2.5, top)
+            return String(format: "Steigern: %.1f kg × 8–10 (letztes Mal %.1f kg × 12+)", locale: german, top + 2.5, top)
         }
         let minReps = atTop.map(\.reps).min() ?? 8
-        return String(format: "Heute: %.1f kg, versuche %d+ Wiederholungen pro Satz", top, min(12, minReps + 1))
+        return String(format: "Heute: %.1f kg, versuche %d+ Wiederholungen pro Satz", locale: german, top, min(12, minReps + 1))
     }
 
     /// Muskelgruppen und Stunden seit dem letzten Training
@@ -85,7 +85,7 @@ struct LiftLogger: View {
                     }
                     Text(log.suggestion(exercise.id)).font(HUDFont.body(16)).foregroundColor(Palette.green)
                     if let b = log.best(exercise.id) {
-                        Text(String(format: "Rekord (geschätztes Maximum): %.1f kg", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
+                        Text(String(format: "Rekord (geschätztes Maximum): %.1f kg", locale: german, b)).font(HUDFont.mono(11)).foregroundColor(pal.accent)
                     }
                     inputPanel
                     SectionTitle(text: "Heute")
@@ -134,7 +134,7 @@ struct LiftLogger: View {
                     Label2(text: "Gewicht")
                     Spacer()
                     Button("−") { kg = max(0, kg - 2.5) }.buttonStyle(HUDButtonStyle()).frame(width: 50)
-                    Text(String(format: "%.1f kg", kg)).font(HUDFont.display(18)).frame(width: 110)
+                    Text(String(format: "%.1f kg", locale: german, kg)).font(HUDFont.display(18)).frame(width: 110)
                     Button("+") { kg += 2.5 }.buttonStyle(HUDButtonStyle()).frame(width: 50)
                 }
                 HStack {
@@ -152,7 +152,7 @@ struct LiftLogger: View {
 
     private func row(_ s: LiftSet, delete: Bool = true) -> some View {
         HStack {
-            Text(String(format: "%.1f kg × %d", s.kg, s.reps)).font(HUDFont.mono(13)).foregroundColor(Palette.text)
+            Text(String(format: "%.1f kg × %d", locale: german, s.kg, s.reps)).font(HUDFont.mono(13)).foregroundColor(Palette.text)
             Spacer()
             Text(s.date.formatted(date: .omitted, time: .shortened)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             if delete { Button("✕") { log.remove(s) }.foregroundColor(Palette.red) }
@@ -220,7 +220,7 @@ struct StrengthView: View {
                     Text(ex.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
                 Spacer()
-                if let b = log.best(ex.id) { Text(String(format: "%.0f kg", b)).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                if let b = log.best(ex.id) { Text(String(format: "%.0f kg", locale: german, b)).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
             }
             .padding(.vertical, 4)
         }

@@ -235,11 +235,11 @@ struct RoutesView: View {
                     HStack {
                         Text("\(r.icon) \(r.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text).lineLimit(1)
                         Spacer()
-                        Text(String(format: "%.1f km", r.distance_m / 1000)).font(HUDFont.mono(12)).foregroundColor(pal.accent)
+                        Text(String(format: "%.1f km", locale: german, r.distance_m / 1000)).font(HUDFont.mono(12)).foregroundColor(pal.accent)
                     }
                     HStack(spacing: 10) {
-                        if let a = r.away_km { Text(String(format: "%.1f km entfernt", a)) }
-                        if let rt = r.rating { Text(String(format: "★ %.1f (%d)", rt, r.ratings ?? 0)) }
+                        if let a = r.away_km { Text(String(format: "%.1f km entfernt", locale: german, a)) }
+                        if let rt = r.rating { Text(String(format: "★ %.1f (%d)", locale: german, rt, r.ratings ?? 0)) }
                         if let b = r.best_s { Text("🏆 \(durationText(b))") }
                         if r.visibility == "friends" { Text("👥") }
                     }
@@ -277,7 +277,7 @@ struct RouteDetail: View {
                         .frame(height: 240).clipShape(ChamferShape())
                     HStack(spacing: 14) {
                         Text("\(route.icon) \(route.kindLabel)")
-                        Text(String(format: "%.2f km", route.distance_m / 1000))
+                        Text(String(format: "%.2f km", locale: german, route.distance_m / 1000))
                         if let n = route.creator_name { Text("von \(n)") }
                         Spacer()
                         ReportMenu(kind: "route", targetID: route.id, user: route.creator)
@@ -294,7 +294,7 @@ struct RouteDetail: View {
                             }
                         }
                         Spacer()
-                        if let r = route.rating { Text(String(format: "Ø %.1f", r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
+                        if let r = route.rating { Text(String(format: "Ø %.1f", locale: german, r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
                     }
                     SectionTitle(text: "Bestenliste")
                     if ranks.isEmpty { Text("Noch keine Zeiten. Hol dir den Rekord!").font(HUDFont.body(14)).foregroundColor(Palette.dim) }

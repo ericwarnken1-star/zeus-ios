@@ -360,7 +360,7 @@ struct ImportView: View {
                                                    avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: t.meters)
                         w.importHistory(HistoryData(hr: t.hr), live: LiveLog())
                         lastTrack = t.points.count > 10 ? t : lastTrack
-                        notes.append(String(format: "%@: %.2f km, %d min gespeichert", t.name, t.meters / 1000, Int(e.timeIntervalSince(s) / 60)))
+                        notes.append(String(format: "%@: %.2f km, %d min gespeichert", locale: german, t.name, t.meters / 1000, Int(e.timeIntervalSince(s) / 60)))
                     } catch { notes.append("\(t.name): \(error.localizedDescription)") }
                 } else if ext == "fit" {
                     notes.append("\(url.lastPathComponent): FIT-Dateien bitte in Garmin Connect oder Strava als GPX/TCX exportieren.")

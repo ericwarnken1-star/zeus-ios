@@ -16,7 +16,7 @@ final class Records: ObservableObject {
             Notifier.shared.post("🏆 Neuer Rekord: schnellster Kilometer", paceText(f) + " min", id: "pr.km")
         }
         if meters > r.longestMeters {
-            if r.longestMeters > 0 { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", meters / 1000), id: "pr.dist") }
+            if r.longestMeters > 0 { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
             r.longestMeters = meters
         }
         if splits.count >= 5 {
@@ -39,16 +39,16 @@ final class Records: ObservableObject {
         if let r = live.restingHR.min(by: { $0.v < $1.v }) { out.append(Item(title: "Tiefster Ruhepuls", value: "\(Int(r.v)) BPM", when: r.t)) }
         var sleepByNight: [Date: Double] = [:]
         for s in h.sleep where s.stage != .awake { sleepByNight[cal.startOfDay(for: s.end), default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
-        if let m = sleepByNight.max(by: { $0.value < $1.value }) { out.append(Item(title: "Längster Schlaf", value: String(format: "%.1f h", m.value), when: m.key)) }
+        if let m = sleepByNight.max(by: { $0.value < $1.value }) { out.append(Item(title: "Längster Schlaf", value: String(format: "%.1f h", locale: german, m.value), when: m.key)) }
         if let f = run.fastestKm { out.append(Item(title: "Schnellster km", value: paceText(f) + " min", when: nil)) }
         if let f = run.fastest5k { out.append(Item(title: "Schnellste 5 km", value: String(format: "%d:%02d min", Int(f) / 60, Int(f) % 60), when: nil)) }
-        if run.longestMeters > 0 { out.append(Item(title: "Längste GPS-Strecke", value: String(format: "%.2f km", run.longestMeters / 1000), when: nil)) }
-        if run.meters > 0 { out.append(Item(title: "GPS-Kilometer gesamt", value: String(format: "%.1f km", run.meters / 1000), when: nil)) }
+        if run.longestMeters > 0 { out.append(Item(title: "Längste GPS-Strecke", value: String(format: "%.2f km", locale: german, run.longestMeters / 1000), when: nil)) }
+        if run.meters > 0 { out.append(Item(title: "GPS-Kilometer gesamt", value: String(format: "%.1f km", locale: german, run.meters / 1000), when: nil)) }
         let lifts = StrengthLog.shared.sets
         let byEx = Dictionary(grouping: lifts, by: \.exercise)
         for (ex, sets) in byEx.sorted(by: { $0.key < $1.key }) {
             if let b = sets.max(by: { $0.oneRM < $1.oneRM }) {
-                out.append(Item(title: Catalog.exercise(ex).name, value: String(format: "%.1f kg × %d", b.kg, b.reps), when: b.date))
+                out.append(Item(title: Catalog.exercise(ex).name, value: String(format: "%.1f kg × %d", locale: german, b.kg, b.reps), when: b.date))
             }
         }
         return out
@@ -286,9 +286,9 @@ enum WeeklySummary {
         var out: [Line] = []
         func add(_ title: String, _ a: Double?, _ b: Double?, fmt: String, higherIsGood: Bool?) {
             guard let a else { return }
-            let ch: String = b.map { String(format: "%+.1f", a - $0) } ?? "neu"
+            let ch: String = b.map { String(format: abs(a - $0) >= 100 ? "%+.0f" : "%+.1f", locale: german, a - $0) } ?? "neu"
             let good: Bool? = { guard let b, let hig = higherIsGood, abs(a - b) > 0.01 else { return nil }; return (a > b) == hig }()
-            out.append(Line(title: title, now: String(format: fmt, a), change: ch, good: good))
+            out.append(Line(title: title, now: String(format: fmt, locale: german, a), change: ch, good: good))
         }
         add("Schritte / Tag", perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w1, to: today.addingTimeInterval(86_400)),
             perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w2, to: w1), fmt: "%.0f", higherIsGood: true)

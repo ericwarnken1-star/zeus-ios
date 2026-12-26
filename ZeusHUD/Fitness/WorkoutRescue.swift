@@ -62,7 +62,7 @@ enum WorkoutRescue {
         Badges.shared.record(.workout)
         XP.shared.workout(minutes: a.elapsed / 60, meters: a.meters ?? 0)
         if name == gps { Records.shared.noteRun(meters: a.meters ?? 0, seconds: a.elapsed, splits: a.splits) }
-        let dist = a.meters.map { String(format: "%.2f km, ", locale: Locale(identifier: "de_DE"), $0 / 1000) } ?? ""
+        let dist = a.meters.map { String(format: "%.2f km, ", locale: german, $0 / 1000) } ?? ""
         let text = "\(sp.name): \(dist)\(Int(a.elapsed / 60)) min. DigiFit wurde währenddessen beendet, gespeichert ist der letzte Zwischenstand."
         Notifier.shared.post("Training gerettet", text, id: "rescue")
         Router.shared.flash("Training gerettet: \(sp.name), \(dist)\(Int(a.elapsed / 60)) min")

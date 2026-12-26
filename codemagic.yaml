@@ -153,7 +153,7 @@ workflows:
   # Prüfung der nächsten Version: übersetzen, Bildschirmfotos und Lesetest fürs Blutdruck-Tagebuch, ohne Schlüssel und ohne Upload. Von Hand starten.
   # Bilder der wichtigsten Seiten mit Beispieldaten, dazu dieselben vom Stand davor. Ohne Schlüssel und ohne Upload. Von Hand starten.
   design-bilder:
-    name: Design-Bilder vorher und nachher (Simulator)
+    name: Design-Bilder (Simulator)
     instance_type: mac_mini_m2
     max_build_duration: 45
     environment:
@@ -161,8 +161,8 @@ workflows:
     scripts:
       - name: Bauen und Bilder machen
         script: |
-          git fetch origin naechste-version
-          scripts/design-bilder.sh FETCH_HEAD
+          # Zum Vergleich mit einem älteren Stand: git fetch origin <Zweig> && scripts/design-bilder.sh FETCH_HEAD
+          scripts/design-bilder.sh
     artifacts:
       - shots/*
       - build.log

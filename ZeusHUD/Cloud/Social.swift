@@ -56,7 +56,7 @@ enum Social {
     }
     static func value(_ v: Double, metric: String) -> String {
         switch metric {
-        case "distance_m": return String(format: "%.1f km", v / 1000)
+        case "distance_m": return String(format: "%.1f km", locale: german, v / 1000)
         case "workout_minutes": return "\(Int(v)) min"
         case "kcal": return "\(Int(v)) kcal"
         default: return "\(Int(v))"
@@ -249,7 +249,7 @@ struct FeedView: View {
                 Text(p.title ?? sp.name).font(HUDFont.body(15)).foregroundColor(pal.accent)
                 HStack(spacing: 14) {
                     if let s = p.duration_s { stat(durationText(s), "Zeit") }
-                    if let m = p.distance_m, m > 0 { stat(String(format: "%.2f km", m / 1000), "Distanz") }
+                    if let m = p.distance_m, m > 0 { stat(String(format: "%.2f km", locale: german, m / 1000), "Distanz") }
                     if let k = p.kcal { stat("\(Int(k))", "kcal") }
                     if let h = p.avg_hr { stat("\(Int(h))", "Ø Puls") }
                 }
@@ -471,7 +471,7 @@ struct LiveFriendsView: View {
                             ReportMenu(kind: "user", targetID: f.user_id, user: f.user_id)
                             Spacer()
                             VStack(alignment: .trailing, spacing: 2) {
-                                if let m = f.meters { Text(String(format: "%.2f km", m / 1000)).font(HUDFont.display(14)) }
+                                if let m = f.meters { Text(String(format: "%.2f km", locale: german, m / 1000)).font(HUDFont.display(14)) }
                                 Text((f.bpm.map { "♥ \($0) · " } ?? "") + Social.ago(f.updated_at)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                             }
                         }

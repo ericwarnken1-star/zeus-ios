@@ -684,7 +684,7 @@ struct HeartWidget: View {
                     .shadow(color: .black.opacity(0.3), radius: 14, y: 6)
                     .allowsHitTesting(false)
                 HStack(spacing: 18) {
-                    mini("map", String(format: "%.2f km", run.meters / 1000), run.sport.name)
+                    mini("map", String(format: "%.2f km", locale: german, run.meters / 1000), run.sport.name)
                     mini("timer", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "Zeit")
                     mini("heart.fill", w.bpm.map(String.init) ?? "--", "Puls")
                 }

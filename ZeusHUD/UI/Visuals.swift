@@ -184,7 +184,6 @@ enum DayGoals {
     }
 }
 
-private let german = Locale(identifier: "de_DE")
 /// Eine Nachkommastelle mit Komma
 func comma1(_ v: Double) -> String { String(format: "%.1f", locale: german, v) }
 

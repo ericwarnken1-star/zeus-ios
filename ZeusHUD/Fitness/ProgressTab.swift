@@ -93,7 +93,7 @@ struct ProgressTab: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Label2(text: v.measured ? "VO₂max (Apple Health)" : "VO₂max (geschätzt)")
                     HStack(alignment: .firstTextBaseline, spacing: 3) {
-                        Text(String(format: "%.0f", v.value)).font(HUDFont.display(26)).foregroundColor(Palette.text)
+                        Text(String(format: "%.0f", locale: german, v.value)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                         Text("ml/kg/min").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
                     }
                     Text("Für dein Alter: \(Fitness.rating(v.value, age: age))").font(HUDFont.body(14)).foregroundColor(Palette.dim)
@@ -197,7 +197,7 @@ struct ProgressTab: View {
             VStack(alignment: .leading, spacing: 6) {
                 Label2(text: "Belastung")
                 HStack(alignment: .firstTextBaseline, spacing: 3) {
-                    Text(String(format: "%.1f", scores.strain)).font(HUDFont.display(26)).foregroundColor(Palette.text)
+                    Text(String(format: "%.1f", locale: german, scores.strain)).font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/21").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
                 GeometryReader { g in
@@ -223,9 +223,9 @@ struct ProgressTab: View {
                     Text(scores.sleepScore.map(String.init) ?? "--").font(HUDFont.display(26)).foregroundColor(Palette.text)
                     Text("/100").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
-                Text(scores.sleepHours.map { String(format: "%.1f h geschlafen", $0) } ?? "keine Nacht")
+                Text(scores.sleepHours.map { String(format: "%.1f h geschlafen", locale: german, $0) } ?? "keine Nacht")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                Text(String(format: "Schlafschuld 7 T: %.1f h", scores.sleepDebt))
+                Text(String(format: "Schlafschuld 7 T: %.1f h", locale: german, scores.sleepDebt))
                     .font(HUDFont.body(13)).foregroundColor(scores.sleepDebt > 5 ? Palette.amber : Palette.dim)
             }
         }
@@ -278,7 +278,7 @@ struct ShareCard: View {
             Text(Date().formatted(date: .complete, time: .omitted)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
             HStack(spacing: 18) {
                 item("Tagesform", scores.readiness.map(String.init) ?? "--")
-                item("Belastung", String(format: "%.1f", scores.strain))
+                item("Belastung", String(format: "%.1f", locale: german, scores.strain))
                 item("Schlaf", scores.sleepScore.map(String.init) ?? "--")
             }
             HStack(spacing: 18) {
