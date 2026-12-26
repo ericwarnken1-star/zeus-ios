@@ -79,7 +79,7 @@ LISTE
 fi
 for f in shots/*.png; do
   n=$(basename "$f" .png)
-  sips -Z 1300 -s format jpeg -s formatOptions 78 "$f" --out "$n.jpg" >/dev/null
+  sips -Z 1100 -s format jpeg -s formatOptions 70 "$f" --out "$n.jpg" >/dev/null
   echo "@@$n"; base64 -i "$n.jpg" | fold -w 1000; echo
 done
 echo "@@ende"
