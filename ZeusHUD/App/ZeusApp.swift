@@ -113,7 +113,7 @@ enum Screenshots {
     static var active: Bool { UserDefaults.standard.bool(forKey: "screenshots") }
     static var screen: String? { active ? UserDefaults.standard.string(forKey: "screen") : nil }
 
-    @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
+    @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style)
         case "progress": ProgressTab()
