@@ -1,0 +1,4 @@
+start-glas -zeus.tab 0 -zeus.design glas
+start-glas-2 -zeus.tab 0 -home.page 1 -zeus.design glas
+start-hell -zeus.tab 0 -zeus.design hell
+start-gross -zeus.tab 0 -zeus.design glas -zeus.bigText YES
