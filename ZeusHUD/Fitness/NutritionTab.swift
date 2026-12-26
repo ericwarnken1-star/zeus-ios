@@ -355,11 +355,11 @@ struct DevicesView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            ScrollView {
+            GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack { Text("Geräte").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
-                    Text("Direkt verbindbar: Waagen und Pulsgurte/Uhren mit Bluetooth-Standard (z. B. viele Waagen, Polar, Wahoo, Garmin mit „Puls übertragen“). Alle anderen (Withings, Garmin, Oura, Whoop, Fitbit, Xiaomi …): in deren App Apple Health einschalten, dann liest DigiFit die Werte automatisch.")
-                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                    Text("Hier verbindest du Waagen und Pulsgurte mit Bluetooth. Schalte das Gerät ein und tippe auf „Geräte suchen“.")
+                        .font(HUDFont.body(16)).foregroundColor(Palette.text)
                     Button(s.scanning ? "Suche läuft…" : "Geräte suchen") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
                     if !s.info.isEmpty { Text(s.info).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     ForEach(s.found) { d in
@@ -367,6 +367,7 @@ struct DevicesView: View {
                             HStack { Text(d.name); Spacer(); Text(d.kind).font(HUDFont.mono(10)) }.padding(.horizontal, 8)
                         }.buttonStyle(HUDButtonStyle(active: s.connected[d.id] != nil))
                     }
+                    GuideCard("waage", "gurt")
                     if !s.connected.isEmpty {
                         Label2(text: "Verbunden")
                         ForEach(Array(s.connected.keys), id: \.self) { id in

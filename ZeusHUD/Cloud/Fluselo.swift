@@ -15,8 +15,9 @@ struct FluseloLinkView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            ScrollView {
+            GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
+                    GuideCard("fluselo")
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: "Was Fluselo bekommt")
@@ -27,7 +28,7 @@ struct FluseloLinkView: View {
                         }
                     }
                     if !cloud.loggedIn {
-                        Text("Bitte zuerst unter Konto anmelden. Fluselo liest die Zusammenfassung von deinem DigiFit-Server.")
+                        Text("Melde dich zuerst an. Fluselo liest die Zusammenfassung von deinem DigiFit-Server.")
                             .font(HUDFont.body(15)).foregroundColor(Palette.amber)
                         NavigationLink("Zum Konto") { AccountView() }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
@@ -47,7 +48,7 @@ struct FluseloLinkView: View {
                                 VStack(alignment: .leading, spacing: 6) {
                                     Label2(text: "Verknüpfungs-Code (nur einmal sichtbar)")
                                     Text(code).font(HUDFont.mono(11)).textSelection(.enabled)
-                                    Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. In Fluselo unter DigiFit einfügen." }
+                                    Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. Füge ihn in Fluselo ein (Profil › DigiFit)." }
                                         .buttonStyle(HUDButtonStyle())
                                 }
                             }

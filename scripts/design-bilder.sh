@@ -37,6 +37,9 @@ xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --ba
 build .
 # Der erste Start im frischen Simulator dauert lange, dieses Bild zählt nicht
 shot warm "-zeus.tab 0 -zeus.design glas"; sleep 15; rm "$SHOTS/warm.png"
+if [ -n "$BILDER" ]; then   # eigene Liste aus einer Datei, @ steht für den Ordner des Repos
+  while read -r name args; do [ -n "$name" ] && shot "$name" "$args" </dev/null; done < <(sed "s|@|$PWD|g" "$BILDER")
+else
 while read -r name args; do [ -n "$name" ] && shot "$name" "$args" </dev/null; done <<'LISTE'
 glas-start -zeus.tab 0 -zeus.design glas
 glas-seite2 -zeus.tab 0 -home.page 1 -zeus.design glas
@@ -62,6 +65,7 @@ dunkel-tag -screen progress -zeus.design dunkel
 cyber-seite2 -zeus.tab 0 -home.page 1 -zeus.design cyber
 cyber-training -zeus.tab 1 -zeus.design cyber
 LISTE
+fi
 if [ -n "$OLD" ]; then
   git worktree add -f ../alt "$OLD" && build ../alt
   shot warm "-zeus.tab 0 -zeus.design glas"; rm "$SHOTS/warm.png"

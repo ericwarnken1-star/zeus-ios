@@ -9,9 +9,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case gps, training, kraft, plan, geraete, atmen, routen
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf
     case coach
-    case stimmung, zyklus, medis, blutdruck
+    case stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
-    case importieren, aussehen, alle, backup, pro, datenschutz
+    case importieren, aussehen, alle, backup, pro, datenschutz, anleitung
 
     var id: String { rawValue }
 
@@ -48,6 +48,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .zyklus: return "Zyklus"
         case .medis: return "Medikamente"
         case .blutdruck: return "Blutdruck"
+        case .werte: return "Meine Werte"
         case .freunde: return "Feed & Duelle"
         case .konto: return "Konto"
         case .wusel: return "Fluselo"
@@ -57,6 +58,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .backup: return "Sicherung"
         case .pro: return "DigiFit Pro"
         case .datenschutz: return "Datenschutz"
+        case .anleitung: return "Anleitungen"
         }
     }
 
@@ -93,6 +95,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .zyklus: return "circle.dotted"
         case .medis: return "pills.fill"
         case .blutdruck: return "heart.text.square.fill"
+        case .werte: return "testtube.2"
         case .freunde: return "bubble.left.and.bubble.right.fill"
         case .konto: return "person.crop.circle"
         case .wusel: return "link"
@@ -102,6 +105,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .backup: return "arrow.clockwise.icloud.fill"
         case .pro: return "crown.fill"
         case .datenschutz: return "hand.raised.fill"
+        case .anleitung: return "questionmark"
         }
     }
 
@@ -113,13 +117,13 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
-        case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .fWohl: return Color(hex: 0x8e6bff)
+        case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
         case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf: return Color(hex: 0x34b84a)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
         case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x7c7f8a)
-        case .backup: return Color(hex: 0x2e8bff)
+        case .backup, .anleitung: return Color(hex: 0x2e8bff)
         case .pro: return Color(hex: 0xffb020)
         case .datenschutz: return Color(hex: 0x5b6b86)
         }
@@ -154,6 +158,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .zyklus: return "periode menstruation"
         case .medis: return "tabletten supplements vitamine erinnerung"
         case .blutdruck: return "messgerät foto systolisch diastolisch mmhg rr puls tagebuch übersicht"
+        case .werte: return "labor laborwerte befund blutbild blutwerte blutzucker glukose sensor cgm libre dexcom cholesterin verlauf übersicht"
         case .freunde: return "feed kudos kommentare challenges live standort"
         case .konto: return "anmelden registrieren sync freunde rangliste"
         case .wusel: return "verbinden app"
@@ -162,6 +167,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .backup: return "datensicherung backup wiederherstellen"
         case .pro: return "abo kaufen premium preis kündigen free"
         case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren"
+        case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
         default: return ""
         }
     }
@@ -170,9 +176,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         switch self {
         case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
-        case .fWohl: return [.blutdruck, .stimmung, .zyklus, .medis, .atmen]
+        case .fWohl: return [.werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.uhr, .ernaehrung, .essensplan, .einkauf, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .einkauf, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -291,6 +297,7 @@ struct DestView: View {
         case .zyklus: WellnessView(tab: 1)
         case .medis: WellnessView(tab: 2)
         case .blutdruck: BPDiaryView()
+        case .werte: ValuesView()
         case .freunde: SocialView()
         case .konto: AccountView()
         case .wusel: FluseloLinkView()
@@ -300,6 +307,7 @@ struct DestView: View {
         case .backup: BackupView()
         case .pro: ProView()
         case .datenschutz: PrivacyView()
+        case .anleitung: GuidesView()
         case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }

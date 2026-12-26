@@ -12,7 +12,7 @@ final class HealthExporter {
     var isAvailable: Bool { HKHealthStore.isHealthDataAvailable() }
 
     private let q = HKQuantityType.self
-    private var writeTypes: Set<HKSampleType> {
+    var writeTypes: Set<HKSampleType> {
         [q.quantityType(forIdentifier: .heartRate)!,
          q.quantityType(forIdentifier: .restingHeartRate)!,
          q.quantityType(forIdentifier: .stepCount)!,

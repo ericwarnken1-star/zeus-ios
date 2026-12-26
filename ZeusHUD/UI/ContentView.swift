@@ -20,10 +20,16 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            ScrollView {
+            GuideScroll {
                 VStack(spacing: 14) {
                     header
                     hero
+                    connectButtons
+                    if !w.message.isEmpty {
+                        Text(w.message).font(HUDFont.body(15)).foregroundColor(Palette.amber).multilineTextAlignment(.center)
+                    }
+                    if w.status == .needsBind { bind }
+                    GuideCard("uhr", "koppeln", "mitteilungen")
                     stylePicker
                     HStack(spacing: 10) {
                         Button("Training") { showWorkout = true }.buttonStyle(HUDButtonStyle(filled: true))
@@ -36,6 +42,7 @@ struct ContentView: View {
                     SectionTitle(text: "Schlaf · letzte Nacht")
                     sleep
                     SectionTitle(text: "Verlauf & Apple Health")
+                    GuideCard("health")
                     health
                     SectionTitle(text: "Wecker")
                     alarms
@@ -45,10 +52,6 @@ struct ContentView: View {
                     notifications
                     SectionTitle(text: "Uhr-Funktionen")
                     functions
-                    connectButtons
-                    if !w.message.isEmpty {
-                        Text(w.message).font(HUDFont.body(15)).foregroundColor(Palette.amber).multilineTextAlignment(.center)
-                    }
                     logView
                 }
                 .padding(.horizontal, 16).padding(.bottom, 30)
@@ -316,13 +319,16 @@ struct ContentView: View {
                 Button("Nicht stören: \(w.dndOn ? "an" : "aus")") { w.toggleDND() }.buttonStyle(HUDButtonStyle(active: w.dndOn)).disabled(!w.isConnected)
                 Button("Werte holen") { w.refreshValues() }.buttonStyle(HUDButtonStyle()).disabled(!w.hasLink)
             }
-            if w.status == .needsBind {
-                Button("Mit Uhr koppeln") { w.bindWatch() }.buttonStyle(HUDButtonStyle(filled: true))
-                Text("Nötig für Verlauf, Schlaf, Wecker und Einstellungen. Die Uhr fragt nach einer Bestätigung. Danach ist sie eventuell nicht mehr mit der FitCloudPro-App gekoppelt.")
-                    .font(HUDFont.body(14)).foregroundColor(Palette.amber)
-            }
-            Text("Benachrichtigungen, Anrufe und Musik laufen über die direkte Bluetooth-Verbindung der Uhr mit dem iPhone (Einstellungen → Bluetooth), nicht über diese App.")
+            Text("Nachrichten und Anrufe schickt das iPhone selbst an die Uhr. Wie du das einschaltest, steht oben in „Nachrichten auf der Uhr sehen“.")
                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+        }
+    }
+
+    private var bind: some View {
+        VStack(spacing: 10) {
+            Button("Mit Uhr koppeln") { w.bindWatch() }.buttonStyle(HUDButtonStyle(filled: true))
+            Text("Für Schlaf, Verlauf und Wecker. Bestätige danach die Frage auf der Uhr. Nutzt du auch FitCloudPro, musst du die Uhr dort vielleicht neu koppeln.")
+                .font(HUDFont.body(14)).foregroundColor(Palette.amber)
         }
     }
 
@@ -362,7 +368,7 @@ struct ContentView: View {
             HUDBackground()
             VStack(alignment: .leading, spacing: 12) {
                 Text("Uhr suchen").font(HUDFont.title).foregroundColor(Palette.text)
-                Text("Uhr in die Nähe legen. Die Zeus 2.0 erscheint als „Zeus 2.0“.").font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                Text("Leg die Uhr neben das iPhone. Tippe dann in der Liste auf „Zeus 2.0“ oder auf den Namen deiner Uhr.").font(HUDFont.body(15)).foregroundColor(Palette.dim)
                 if w.status == .scanning { ProgressView().tint(pal.accent) }
                 ScrollView {
                     VStack(spacing: 8) {

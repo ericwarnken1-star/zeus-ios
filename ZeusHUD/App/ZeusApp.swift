@@ -138,6 +138,9 @@ enum Screenshots {
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style)
+        case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
+        case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
+        case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
         case "progress": ProgressTab().environment(\.pageTint, Dest.tagesform.pageTint)
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
@@ -157,6 +160,9 @@ enum Screenshots {
         case "blutdruck-pdf": BPPDFView(list: BPDiary.shared.entries)
         case "blutdruck-erinnerung": ZStack { HUDBackground(); BPReminderPanel().padding(16) }
         case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
+        case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
+        case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
+        case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
