@@ -41,7 +41,9 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var restingHR: Int?
     @Published var hrTrace: [Double] = []
     @Published var todaySleep: (deep: Int, light: Int)? // Minuten, aus dem Tageswert der Uhr
-    @Published var alarms: [WatchAlarm] = []
+    @Published private(set) var alarms: [WatchAlarm] = []
+    @Published private(set) var alarmNote = AlarmNote.none
+    private let alarmSync = AlarmSync()
     @Published var syncProgress: Double = 0
     @Published var syncInfo = "Holt Schritte, Schlaf, Puls, SpO₂ und Stress der letzten Tage von der Uhr und speichert alles in Apple Health."
     @Published var healthInfo = ""
@@ -98,6 +100,7 @@ final class WatchManager: NSObject, ObservableObject {
                                    options: [CBCentralManagerOptionRestoreIdentifierKey: "zeus.central",
                                              CBCentralManagerOptionShowPowerAlertKey: true])
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
+        startAlarmSync()
         if Screenshots.active {
             seedDemo()
         } else {
@@ -274,7 +277,7 @@ final class WatchManager: NSObject, ObservableObject {
         case (set, FC.Key.configR):
             parseConfig(d)
         case (set, FC.Key.alarmsR):
-            alarms = FC.decodeAlarms(d)
+            alarmSync.fromWatch(FC.decodeAlarms(d))
         case (set, FC.Key.alarmPush):
             send(.settings, FC.Key.alarms)
         case (set, FC.Key.cfgPush):
@@ -424,7 +427,7 @@ final class WatchManager: NSObject, ObservableObject {
         send(.settings, FC.Key.batt)
         send(.sync, FC.Key.today)
         send(.settings, FC.Key.rhr)
-        send(.settings, FC.Key.alarms)
+        alarmSync.connected()
         DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [weak self] in self?.startHistorySync() }
         timers.forEach { $0.invalidate() }
         timers = [
@@ -456,7 +459,21 @@ final class WatchManager: NSObject, ObservableObject {
     func sendDrink() { send(.settings, FC.Key.drinkW, [UInt8(drinkOn ? 1 : 0)] + FC.be16(drinkInterval) + FC.be16(480) + FC.be16(1200) + [0, 0]) }
     func sendHrMon() { send(.settings, FC.Key.hrMonW, [UInt8(hrMonOn ? 1 : 0), 0, 0] + FC.be16(1439) + (feat(274) ? FC.be16(hrMonInterval) : [])) }
 
-    func sendAlarms() { send(.settings, FC.Key.alarmsW, FC.encodeAlarms(alarms)); flash("Wecker an die Uhr gesendet") }
+    // MARK: Wecker
+    private func startAlarmSync() {
+        let s = alarmSync
+        s.online = { [weak self] in self.map { $0.isConnected && $0.loggedIn } ?? false }
+        s.send = { [weak self] in self?.send(.settings, FC.Key.alarmsW, FC.encodeAlarms($0)) }
+        s.read = { [weak self] in self?.send(.settings, FC.Key.alarms) }
+        s.save = { Storage.save($0, "alarms.json") }
+        s.show = { [weak self] list, note in
+            guard let self, !self.demo else { return }
+            self.alarms = list; self.alarmNote = note
+        }
+        s.load(Storage.load("alarms.json", as: AlarmStore.self) ?? AlarmStore())
+    }
+    /// Wecker geändert: geht von selbst an die Uhr. Im Demo-Modus bleibt alles nur auf dem Bildschirm.
+    func setAlarms(_ a: [WatchAlarm]) { if demo { alarms = a } else { alarmSync.edit(a) } }
 
     private func flash(_ s: String) {
         message = s
@@ -659,6 +676,7 @@ final class WatchManager: NSObject, ObservableObject {
         history = h; live = l
         status = .connected
         toggleDemo()
+        alarms = [WatchAlarm(hour: 6, minute: 30, enabled: true, repeatMask: 31)]; alarmNote = .saved
         let n = NutritionStore.shared
         if n.foods.isEmpty {
             n.foods = [
@@ -687,8 +705,10 @@ final class WatchManager: NSObject, ObservableObject {
         guard demo else {
             // Demo-Werte nicht stehen lassen
             bpm = nil; spo2 = nil; steps = nil; meters = nil; kcal = nil; bp = nil; resp = nil; stress = nil; battery = nil; restingHR = nil
+            alarmSync.publish()
             return
         }
+        alarmNote = .none
         var st = 4200
         demoTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
             guard let self else { return }
@@ -722,6 +742,7 @@ extension WatchManager: CBCentralManagerDelegate {
             status = .off; message = "Bluetooth-Zugriff erlauben: Einstellungen → DigiFit → Bluetooth"
         default:
             status = .off
+            alarmSync.offline()
         }
     }
 
@@ -747,6 +768,7 @@ extension WatchManager: CBCentralManagerDelegate {
     func centralManager(_ central: CBCentralManager, didDisconnectPeripheral p: CBPeripheral, error: Error?) {
         timers.forEach { $0.invalidate() }; timers = []
         writeChar = nil; loggedIn = false
+        alarmSync.offline()
         sync.type = -1; syncTimer?.invalidate()
         bpmStale?.invalidate(); bpm = nil
         addLog("Getrennt")

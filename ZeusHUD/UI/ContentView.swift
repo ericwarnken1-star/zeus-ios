@@ -226,14 +226,14 @@ struct ContentView: View {
     private var alarms: some View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
-                if w.alarms.isEmpty { Text("Keine Wecker auf der Uhr.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                ForEach($w.alarms) { $a in
+                if w.alarms.isEmpty { Text("Noch keine Wecker.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                ForEach(w.alarms) { a in
                     HStack {
                         Text(a.timeText).font(HUDFont.display(20)).foregroundColor(Palette.text)
                         Text(a.daysText).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                         Spacer()
-                        Button(a.enabled ? "An" : "Aus") { a.enabled.toggle() }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
-                        Button("Löschen") { w.alarms.removeAll { $0.id == a.id } }.buttonStyle(HUDButtonStyle()).frame(width: 90)
+                        Button(a.enabled ? "An" : "Aus") { w.setAlarms(w.alarms.map { var x = $0; if x.id == a.id { x.enabled.toggle() }; return x }) }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
+                        Button("Löschen") { w.setAlarms(w.alarms.filter { $0.id != a.id }) }.buttonStyle(HUDButtonStyle()).frame(width: 90)
                     }
                 }
                 Label2(text: "Neue Zeit")
@@ -244,16 +244,23 @@ struct ContentView: View {
                         Button(WatchAlarm.dayNames[i]) { newDays ^= (1 << i) }.buttonStyle(HUDButtonStyle(active: on))
                     }
                 }
-                LazyVGrid(columns: cols, spacing: 10) {
-                    Button("Hinzufügen") {
-                        guard w.alarms.count < 8 else { return }
-                        let c = Calendar.current.dateComponents([.hour, .minute], from: newAlarm)
-                        w.alarms.append(WatchAlarm(hour: c.hour ?? 7, minute: c.minute ?? 0, enabled: true, repeatMask: newDays))
-                    }.buttonStyle(HUDButtonStyle()).disabled(w.alarms.count >= 8)
-                    Button("An Uhr senden") { w.sendAlarms() }.buttonStyle(HUDButtonStyle()).disabled(!w.isConnected)
+                Button("Hinzufügen") { addAlarm() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(w.alarms.count >= AlarmSync.max)
+                if w.alarmNote != .none {
+                    Text(w.alarmNote.text).font(HUDFont.body(14))
+                        .foregroundColor(w.alarmNote == .saved ? Palette.green : w.alarmNote == .sending ? Palette.dim : Palette.amber)
                 }
+                Text("Jede Änderung geht von selbst an die Uhr.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
             }
         }
+    }
+
+    private func addAlarm() {
+        let c = Calendar.current.dateComponents([.hour, .minute], from: newAlarm)
+        let a = WatchAlarm(hour: c.hour ?? 7, minute: c.minute ?? 0, enabled: true, repeatMask: newDays)
+        // Denselben Wecker gibt es nur einmal: noch einmal hinzufügen schaltet ihn ein
+        if let i = w.alarms.firstIndex(where: { AlarmSync.key($0) == AlarmSync.key(a) }) {
+            var l = w.alarms; l[i].enabled = true; w.setAlarms(l)
+        } else { w.setAlarms(w.alarms + [a]) }
     }
 
     // MARK: Erinnerungen

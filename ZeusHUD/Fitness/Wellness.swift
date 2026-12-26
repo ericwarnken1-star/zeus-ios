@@ -151,34 +151,30 @@ final class Wellness: ObservableObject {
 
     // Medikamente & Supplements
     func saveMed(_ m: Medication) {
+        // Entfernte Uhrzeiten oder ausgeschaltete Erinnerung: nichts Offenes stehen lassen
+        if let old = meds.first(where: { $0.id == m.id }) { old.minutes.filter { !m.on || !m.minutes.contains($0) }.forEach { MedReminder.clear(old, $0) } }
         if let i = meds.firstIndex(where: { $0.id == m.id }) { meds[i] = m } else { meds.append(m) }
         Storage.save(meds, "meds.json")
-        reschedule(m)
+        MedReminder.plan(m)
     }
     func deleteMed(_ m: Medication) {
         meds.removeAll { $0.id == m.id }
         Storage.save(meds, "meds.json")
-        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: (0..<12).map { "zeus.med.\(m.id).\($0)" })
-    }
-    private func reschedule(_ m: Medication) {
-        let c = UNUserNotificationCenter.current()
-        c.removePendingNotificationRequests(withIdentifiers: (0..<12).map { "zeus.med.\(m.id).\($0)" })
-        guard m.on else { return }
-        for (i, mins) in m.minutes.prefix(12).enumerated() {
-            let content = UNMutableNotificationContent()
-            content.title = "💊 \(m.name)"
-            content.body = m.dose.isEmpty ? "Zeit für \(m.name)." : "Zeit für \(m.name): \(m.dose)"
-            content.sound = .default
-            var dc = DateComponents(); dc.hour = mins / 60; dc.minute = mins % 60
-            c.add(UNNotificationRequest(identifier: "zeus.med.\(m.id).\(i)", content: content,
-                                        trigger: UNCalendarNotificationTrigger(dateMatching: dc, repeats: true)))
-        }
+        MedReminder.remove(m)
     }
     private func key(_ m: Medication, _ mins: Int) -> String { "\(m.id)-\(mins)" }
     func isTaken(_ m: Medication, _ mins: Int) -> Bool { taken[key(m, mins)].map { cal.isDateInToday($0) } ?? false }
-    func markTaken(_ m: Medication, _ mins: Int) {
+    func markTaken(_ m: Medication, _ mins: Int) { setTaken(m, mins, !isTaken(m, mins)) }
+
+    /// `due`: für wann die Einnahme geplant war. Liegt das am Vortag, bleibt die Einnahme von heute offen.
+    func setTaken(_ m: Medication, _ mins: Int, _ on: Bool, due: Date = Date()) {
         let k = key(m, mins)
-        if isTaken(m, mins) { taken[k] = nil } else { taken[k] = Date() }
+        if on {
+            let at = cal.isDateInToday(due) ? Date() : due
+            // Eine spätere Einnahme nicht mit einer älteren überschreiben
+            if (taken[k] ?? .distantPast) < at { taken[k] = at }
+            MedReminder.clear(m, mins)
+        } else { taken[k] = nil }
         Storage.save(taken, "meds-taken.json")
     }
 }

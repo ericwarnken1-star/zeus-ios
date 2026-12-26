@@ -209,6 +209,9 @@ final class Router: ObservableObject {
         else if let d = Dest(rawValue: key) { homePath = []; morePath = []; open(d) }
     }
 
+    /// Aus einer Mitteilung heraus öffnen. Ist die Seite schon offen, bleibt sie stehen.
+    func show(_ d: Dest) { if (tab == 4 ? morePath : tab == 0 ? homePath : []).last != d { open(d) } }
+
     static func recentInfo(_ key: String) -> (title: String, symbol: String, color: Color) {
         switch key {
         case "t1": return ("Training", "figure.run", Color(hex: 0xff5e3a))

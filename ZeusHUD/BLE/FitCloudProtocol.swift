@@ -97,7 +97,7 @@ enum FC {
     }
 
     // MARK: Wecker
-    static func decodeAlarms(_ d: [UInt8]) -> [WatchAlarm] {
+    static func decodeAlarms(_ d: [UInt8], now: Date = Date()) -> [WatchAlarm] {
         var out: [WatchAlarm] = []
         var o = 0
         while o < d.count {
@@ -105,7 +105,12 @@ enum FC {
             if len < 5 || o + 1 + len > d.count { break }
             let h = Int(d[o + 2] & 1) << 4 | Int((d[o + 3] & 0xF0) >> 4)
             let m = Int(d[o + 3] & 0x0F) << 2 | Int((d[o + 4] & 0xC0) >> 6)
-            out.append(WatchAlarm(hour: h, minute: m, enabled: d[o + 5] & 0x80 != 0, repeatMask: d[o + 5] & 0x7F))
+            let mask = d[o + 5] & 0x7F
+            // Einmaliger Wecker mit vergangenem Datum hat schon geklingelt. Als „aus“ zeigen, sonst schaltet ihn das nächste Übertragen wieder ein.
+            let mo = Int(d[o + 1] & 3) << 2 | Int(d[o + 2] >> 6), day = Int(d[o + 2] >> 1 & 31)
+            let over = mask == 0 && (1...12).contains(mo) && day > 0 &&
+                (Calendar.current.date(from: DateComponents(year: 2000 + Int(d[o + 1] >> 2), month: mo, day: day, hour: h, minute: m)) ?? .distantFuture) <= now
+            out.append(WatchAlarm(hour: h, minute: m, enabled: d[o + 5] & 0x80 != 0 && !over, repeatMask: mask))
             o += 1 + len
         }
         return out

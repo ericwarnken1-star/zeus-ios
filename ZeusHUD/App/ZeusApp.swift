@@ -14,6 +14,7 @@ struct ZeusApp: App {
     init() {
         // So früh wie möglich, sonst geht das Antippen einer Mitteilung verloren, wenn die App noch nicht lief
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
+        MedReminder.start()
     }
 
     var body: some Scene {
