@@ -1,0 +1,247 @@
+import SwiftUI
+
+// Essens-Wochenplan mit Vorlieben und Einkaufsliste (Android: fitness/MealPlan.kt).
+// Alles liegt nur auf dem iPhone. An den Server (coach-essen) gehen die Vorlieben erst, wenn man planen lässt.
+
+struct MealPrefs: Codable, Equatable {
+    var diet = "all"
+    var allergies: [String] = []
+    var likes: [String] = []
+    var dislikes: [String] = []
+    var people = 1
+    var minutes = 30
+    var meals: [FoodEntry.Meal] = [.breakfast, .lunch, .dinner]
+    var cheap = false
+    var `repeat` = false
+    var note = ""
+}
+
+struct Ingredient: Codable, Hashable { var name: String; var amount: Double; var unit: String; var cat: String }
+
+/// Nährwerte und `grams` gelten für eine Person, die Zutaten für alle zusammen.
+struct PlanMeal: Codable, Hashable, Identifiable {
+    var day: Int; var meal: String; var title: String; var minutes: Int; var grams: Double
+    var kcal: Double; var protein: Double; var carbs: Double; var fat: Double
+    var ingredients: [Ingredient]; var steps: String
+    /// Eintrag im Ernährungstagebuch, wenn als gegessen markiert
+    var eaten: UUID?
+    var slot: String { "\(day).\(meal)" }
+    var id: String { "\(slot).\(title)" }
+    var kind: FoodEntry.Meal { FoodEntry.Meal(rawValue: meal) ?? .snack }
+}
+
+struct MealWeek: Codable, Equatable { var start: Date; var people: Int; var note: String; var meals: [PlanMeal] }
+
+struct OwnItem: Codable, Hashable, Identifiable { var id = UUID(); var name: String; var done = false }
+struct ShoppingState: Codable, Equatable { var checked: Set<String> = []; var own: [OwnItem] = [] }
+
+/// Zeile der Einkaufsliste. Der Schlüssel enthält die Menge: Ändert sie sich, ist der Haken wieder weg.
+struct ShopItem: Hashable, Identifiable {
+    var name: String; var amount: String; var cat: String
+    var id: String { "\(name.lowercased())|\(amount)" }
+}
+
+@MainActor
+final class MealPlans: ObservableObject {
+    static let shared = MealPlans()
+
+    static let diets = [("all", "Alles"), ("vegetarian", "Vegetarisch"), ("vegan", "Vegan"), ("pescetarian", "Fisch, kein Fleisch")]
+    static let allergies = [("gluten", "Gluten"), ("lactose", "Laktose"), ("nuts", "Nüsse"), ("peanuts", "Erdnüsse"), ("egg", "Ei"), ("fish", "Fisch"),
+                            ("shellfish", "Meeresfrüchte"), ("soy", "Soja"), ("celery", "Sellerie"), ("mustard", "Senf"), ("sesame", "Sesam")]
+    static let foods: [(String, [String])] = [
+        ("Gemüse", ["Brokkoli", "Tomaten", "Paprika", "Karotten", "Spinat", "Zucchini", "Pilze", "Zwiebeln", "Gurke", "Blumenkohl", "Avocado", "Süßkartoffeln"]),
+        ("Fleisch und Fisch", ["Hähnchen", "Pute", "Rind", "Schwein", "Lachs", "Thunfisch", "Garnelen"]),
+        ("Beilagen", ["Reis", "Nudeln", "Kartoffeln", "Vollkornbrot", "Haferflocken", "Linsen", "Kichererbsen", "Bohnen", "Quinoa"]),
+        ("Milch, Ei und Tofu", ["Eier", "Quark", "Joghurt", "Käse", "Feta", "Mozzarella", "Tofu"]),
+        ("Obst und Nüsse", ["Bananen", "Äpfel", "Beeren", "Orangen", "Nüsse", "Erdnussbutter"]),
+        ("Geschmack", ["Curry", "Knoblauch", "Koriander", "Oliven", "Chili", "Honig"]),
+    ]
+    static let cats = [("obst", "Obst und Gemüse"), ("kuehl", "Kühlregal"), ("fleisch", "Fleisch und Fisch"), ("brot", "Brot"), ("vorrat", "Nudeln, Reis, Vorrat"),
+                       ("tk", "Tiefkühl"), ("gewuerz", "Öl, Gewürze, Soßen"), ("sonst", "Sonstiges")]
+    private static let known = foods.flatMap(\.1)
+
+    @Published var prefs: MealPrefs = Storage.load("meal-prefs.json", as: MealPrefs.self) ?? MealPrefs() { didSet { Storage.save(prefs, "meal-prefs.json") } }
+    @Published var week: MealWeek? = Storage.load("meal-plan.json", as: MealWeek.self) { didSet { Storage.save(week, "meal-plan.json") } }
+    @Published var shop: ShoppingState = Storage.load("shopping.json", as: ShoppingState.self) ?? ShoppingState() { didSet { Storage.save(shop, "shopping.json") } }
+    /// Was gerade geplant wird: "" nichts, "week" die Woche, sonst „Tag.Mahlzeit“
+    @Published private(set) var busy = ""
+    @Published private(set) var error = ""
+
+    // MARK: Vorlieben
+
+    /// 1 mag ich, -1 mag ich nicht, 0 egal
+    func taste(_ food: String) -> Int { prefs.likes.contains(food) ? 1 : prefs.dislikes.contains(food) ? -1 : 0 }
+    /// Antippen wechselt: egal, mag ich, mag ich nicht, egal
+    func nextTaste(_ food: String) { setTaste(food, taste(food) == 0 ? 1 : taste(food) == 1 ? -1 : 0) }
+    func setTaste(_ food: String, _ t: Int) {
+        var p = prefs
+        p.likes.removeAll { $0 == food }; p.dislikes.removeAll { $0 == food }
+        if t > 0 { p.likes.append(food) }
+        if t < 0 { p.dislikes.append(food) }
+        prefs = p
+    }
+    /// Selbst eingetragene Lebensmittel, die nicht in der Auswahl stehen
+    var ownFoods: [String] { (prefs.likes + prefs.dislikes).filter { !Self.known.contains($0) } }
+    /// Eigenes Lebensmittel; steht es schon in der Auswahl, wird dieses markiert
+    func addFood(_ text: String, _ t: Int) {
+        let s = String(text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(40))
+        guard s.count > 1 else { return }
+        let old = (Self.known + ownFoods).first { $0.lowercased() == s.lowercased() }
+        setTaste(old ?? String(s.prefix(1)).uppercased() + String(s.dropFirst()), t)
+    }
+
+    // MARK: KI
+
+    private func ask(_ extra: [String: Any], people: Int? = nil) async throws -> Data {
+        guard Cloud.shared.loggedIn else { throw Cloud.CloudError(message: "Für die KI-Vorschläge bitte zuerst anmelden.") }
+        let p = prefs, n = NutritionStore.shared
+        let wishes: [String: Any] = ["diet": p.diet, "people": people ?? p.people, "minutes": p.minutes, "cheap": p.cheap, "repeat": p.repeat, "note": p.note,
+                                     "allergies": p.allergies, "likes": p.likes, "dislikes": p.dislikes, "meals": p.meals.map(\.rawValue)]
+        let body = extra.merging(["prefs": wishes, "kcal": Int(n.goals.kcal), "protein": Int(n.proteinGoal)]) { a, _ in a }
+        return try await Cloud.shared.raw("/functions/v1/coach-essen", method: "POST", body: body)
+    }
+
+    private func run(_ what: String, _ block: @escaping () async throws -> Void) {
+        guard busy.isEmpty else { return }
+        busy = what; error = ""
+        // Wer kurz die App wechselt, soll den Plan trotzdem bekommen
+        var task = UIBackgroundTaskIdentifier.invalid
+        let end = { if task != .invalid { UIApplication.shared.endBackgroundTask(task); task = .invalid } }
+        task = UIApplication.shared.beginBackgroundTask(expirationHandler: end)
+        Task {
+            do { try await block() }
+            catch let e as Cloud.CloudError { error = e.message }
+            catch is DecodingError { error = "Der Plan ließ sich nicht lesen. Bitte noch einmal versuchen." }
+            catch { self.error = "Keine Verbindung. Bitte noch einmal versuchen." }
+            busy = ""
+            end()
+        }
+    }
+
+    /// Neue Woche ab `start`. Der alte Plan bleibt stehen, bis der neue da ist.
+    func planWeek(from start: Date, done: @escaping () -> Void = {}) {
+        run("week") { [self] in
+            struct R: Decodable { var note: String?; var meals: [PlanMeal] }
+            let people = prefs.people
+            let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
+            let titles = Array(Set((week?.meals ?? []).map(\.title))).prefix(40)
+            let data = try await ask(["mode": "plan", "start": f.string(from: start), "avoid": Array(titles)])
+            let r = try JSONDecoder().decode(R.self, from: data)
+            week = MealWeek(start: start, people: people, note: r.note ?? "", meals: r.meals)
+            // Gleiche Mengen in der neuen Woche sollen nicht schon abgehakt sein
+            shop.checked = []
+            done()
+        }
+    }
+
+    /// Eine Mahlzeit gegen einen anderen Vorschlag tauschen oder eine Lücke im Plan füllen
+    func swap(day: Int, meal: FoodEntry.Meal, kcal: Double? = nil) {
+        run("\(day).\(meal.rawValue)") { [self] in
+            struct R: Decodable { var meal: PlanMeal }
+            guard let w = week else { return }
+            var body: [String: Any] = ["mode": "swap", "day": day, "meal": meal.rawValue, "have": Array(Set(w.meals.map(\.title))), "pantry": Self.items(w).map(\.name)]
+            if let kcal { body["target"] = Int(kcal) }
+            let data = try await ask(body, people: w.people)
+            let new = try JSONDecoder().decode(R.self, from: data).meal
+            guard var now = week, now.start == w.start else { return }
+            now.meals.removeAll { $0.slot == new.slot }
+            now.meals.append(new)
+            let order = FoodEntry.Meal.allCases
+            now.meals.sort { ($0.day, order.firstIndex(of: $0.kind)!) < ($1.day, order.firstIndex(of: $1.kind)!) }
+            week = now
+        }
+    }
+
+    // MARK: Tagebuch
+
+    static func date(_ w: MealWeek, _ i: Int) -> Date { Calendar.current.date(byAdding: .day, value: i, to: w.start) ?? w.start }
+    /// Heutiger Tag im Plan oder nil, wenn der Plan heute nicht gilt
+    static func todayIndex(_ w: MealWeek) -> Int? { (0..<7).first { Calendar.current.isDateInToday(date(w, $0)) } }
+
+    /// Im Tagebuch gelöscht zählt nicht mehr als gegessen
+    func isEaten(_ m: PlanMeal) -> Bool { m.eaten != nil && NutritionStore.shared.foods.contains { $0.id == m.eaten } }
+
+    /// Als gegessen ins Ernährungstagebuch eintragen oder wieder herausnehmen
+    func toggleEaten(_ m: PlanMeal) {
+        guard var w = week, let i = w.meals.firstIndex(where: { $0.slot == m.slot }) else { return }
+        let n = NutritionStore.shared
+        if let old = n.foods.first(where: { $0.id == m.eaten }) {
+            n.remove(old); w.meals[i].eaten = nil
+        } else {
+            let d = Self.date(w, m.day), f = 100 / max(1, m.grams)
+            let hour = [.breakfast: 8, .lunch: 12, .dinner: 19, .snack: 16][m.kind] ?? 12
+            let when = Calendar.current.isDateInToday(d) ? Date() : Calendar.current.date(bySettingHour: hour, minute: 0, second: 0, of: d) ?? d
+            let e = FoodEntry(date: when, meal: m.kind, name: m.title, grams: m.grams, kcal100: m.kcal * f, protein100: m.protein * f, carbs100: m.carbs * f, fat100: m.fat * f, barcode: nil)
+            n.add(e); w.meals[i].eaten = e.id
+        }
+        week = w
+    }
+
+    // MARK: Einkaufsliste
+
+    private static func num(_ v: Double) -> String {
+        let r = (v * 10).rounded() / 10
+        return r == r.rounded() ? "\(Int(r))" : String(format: "%.1f", locale: german, r)
+    }
+    static func amount(_ v: Double, _ unit: String) -> String {
+        if unit == "g" && v >= 1000 { return "\(num(v / 1000)) kg" }
+        if unit == "ml" && v >= 1000 { return "\(num(v / 1000)) l" }
+        return unit == "g" || unit == "ml" ? "\(max(1, Int(v.rounded()))) \(unit)" : "\(num(v)) \(unit)"
+    }
+
+    /// Alle Zutaten des Plans zusammengezählt, sortiert nach Regal
+    static func items(_ w: MealWeek?) -> [ShopItem] {
+        var names: [String: Ingredient] = [:], sums: [String: [(unit: String, sum: Double)]] = [:]
+        for i in (w?.meals ?? []).flatMap(\.ingredients) {
+            let k = i.name.trimmingCharacters(in: .whitespaces).lowercased()
+            if names[k] == nil { names[k] = i }
+            if let u = sums[k]?.firstIndex(where: { $0.unit == i.unit }) { sums[k]![u].sum += i.amount } else { sums[k, default: []].append((i.unit, i.amount)) }
+        }
+        func rank(_ c: String) -> Int { cats.firstIndex { $0.0 == c } ?? cats.count }
+        return names.map { k, i in
+            let text = sums[k]!.map { amount($0.unit == "Stück" ? ($0.sum - 0.01).rounded(.up) : $0.sum, $0.unit) }.joined(separator: " + ")
+            return ShopItem(name: i.name.trimmingCharacters(in: .whitespaces), amount: text, cat: cats.contains { $0.0 == i.cat } ? i.cat : "sonst")
+        }
+        .sorted { (rank($0.cat), $0.name.lowercased()) < (rank($1.cat), $1.name.lowercased()) }
+    }
+
+    var open: Int { Self.items(week).filter { !shop.checked.contains($0.id) }.count + shop.own.filter { !$0.done }.count }
+
+    func check(_ i: ShopItem) { if shop.checked.contains(i.id) { shop.checked.remove(i.id) } else { shop.checked.insert(i.id) } }
+    func check(_ o: OwnItem) { if let i = shop.own.firstIndex(where: { $0.id == o.id }) { shop.own[i].done.toggle() } }
+    func addOwn(_ t: String) {
+        let s = String(t.trimmingCharacters(in: .whitespacesAndNewlines).prefix(80))
+        if !s.isEmpty { shop.own.append(OwnItem(name: s)) }
+    }
+
+    /// Was noch offen ist, als Text zum Verschicken
+    var shareText: String {
+        let l = Self.items(week).filter { !shop.checked.contains($0.id) }
+        var out = ["Einkaufsliste"]
+        for (id, name) in Self.cats {
+            let g = l.filter { $0.cat == id }
+            if !g.isEmpty { out.append("\n\(name)"); out += g.map { "- \($0.name), \($0.amount)" } }
+        }
+        let own = shop.own.filter { !$0.done }
+        if !own.isEmpty { out.append("\nAußerdem"); out += own.map { "- \($0.name)" } }
+        return out.joined(separator: "\n")
+    }
+
+    #if targetEnvironment(simulator)
+    /// Beispielwoche für die Bildschirmfotos
+    func demo() {
+        func m(_ d: Int, _ k: String, _ t: String, _ min: Int, _ kcal: Double, _ p: Double, _ c: Double, _ f: Double, _ i: [Ingredient], _ s: String) -> PlanMeal {
+            PlanMeal(day: d, meal: k, title: t, minutes: min, grams: 450, kcal: kcal, protein: p, carbs: c, fat: f, ingredients: i, steps: s)
+        }
+        func z(_ n: String, _ a: Double, _ u: String, _ c: String) -> Ingredient { Ingredient(name: n, amount: a, unit: u, cat: c) }
+        prefs = MealPrefs(allergies: ["lactose"], likes: ["Hähnchen", "Reis", "Brokkoli", "Eier", "Bananen"], dislikes: ["Pilze", "Thunfisch", "Koriander", "Rosenkohl"], people: 2)
+        let days = (0..<7).flatMap { d in [
+            m(d, "breakfast", "Haferbrei mit Banane und Zimt", 10, 540, 18, 84, 14, [z("Haferflocken", 160, "g", "vorrat"), z("Haferdrink", 500, "ml", "kuehl"), z("Bananen", 2, "Stück", "obst")], "Haferflocken im Haferdrink aufkochen. Banane in Scheiben dazugeben."),
+            m(d, "lunch", "Hähnchen-Reis-Pfanne mit Brokkoli", 25, 780, 56, 92, 18, [z("Hähnchenbrust", 340, "g", "fleisch"), z("Reis", 180, "g", "vorrat"), z("Brokkoli", 300, "g", "obst"), z("Olivenöl", 1, "EL", "gewuerz")], "Reis garen. Hähnchen würfeln und anbraten. Brokkoli dazugeben und alles mischen."),
+            m(d, "dinner", "Rührei auf Vollkornbrot mit Gurke", 10, 560, 32, 48, 25, [z("Eier", 4, "Stück", "kuehl"), z("Vollkornbrot", 160, "g", "brot"), z("Gurke", 0.5, "Stück", "obst")], "Eier verquirlen und stocken lassen. Mit Gurke auf dem Brot anrichten."),
+        ] }
+        week = MealWeek(start: Calendar.current.startOfDay(for: Date()), people: 2, note: "Viel Hähnchen, Eier und Haferflocken.", meals: days)
+        shop = ShoppingState(checked: Set(Self.items(week).prefix(2).map(\.id)), own: [OwnItem(name: "Kaffee")])
+    }
+    #endif
+}

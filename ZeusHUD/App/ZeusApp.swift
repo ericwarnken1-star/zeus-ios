@@ -167,6 +167,11 @@ enum Screenshots {
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
+        #if targetEnvironment(simulator)
+        case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        #endif
         default: Text(s)
         }
     }
