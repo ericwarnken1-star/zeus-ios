@@ -195,32 +195,32 @@ enum LabCatalog {
     private static let usual: [String: [String]] = {
         var m: [String: [String]] = [:]
         for l in """
-    /nl /µl|leuko,thrombo
-    /pl|ery
-    g/dl mmol/l g/l|hb
-    % l/l|hkt
-    fl|mcv,mpv
-    pg fmol|mch
-    g/dl g/l mmol/l|mchc
-    % /nl /µl|neutro,lympho,mono,eos,baso
-    mg/dl mmol/l|glukose,chol,hdl,ldl,nonhdl,tg,harnstoff
-    % mmol/mol|hba1c
-    mg/dl µmol/l|krea,bili,bilid,harnsaeure
-    ml/min|egfr
-    U/l|got,gpt,ggt,ap,lipase,amylase,ck,ldh
-    mU/l|tsh
-    pg/ml ng/l pmol/l|ft3
-    ng/dl ng/l pg/ml pmol/l|ft4
-    mg/l mg/dl|crp
-    mmol/l|na,k,cl
-    mmol/l mg/dl|ca,mg,phos
-    µg/dl µmol/l|fe
-    µg/l ng/ml|ferritin
-    mg/dl g/l|transferrin
-    %|tfs,quick
-    ng/l pg/ml pmol/l|b12
-    ng/ml µg/l nmol/l|fol,vitd
-    s|ptt
+        /nl /µl|leuko,thrombo
+        /pl|ery
+        g/dl mmol/l g/l|hb
+        % l/l|hkt
+        fl|mcv,mpv
+        pg fmol|mch
+        g/dl g/l mmol/l|mchc
+        % /nl /µl|neutro,lympho,mono,eos,baso
+        mg/dl mmol/l|glukose,chol,hdl,ldl,nonhdl,tg,harnstoff
+        % mmol/mol|hba1c
+        mg/dl µmol/l|krea,bili,bilid,harnsaeure
+        ml/min|egfr
+        U/l|got,gpt,ggt,ap,lipase,amylase,ck,ldh
+        mU/l|tsh
+        pg/ml ng/l pmol/l|ft3
+        ng/dl ng/l pg/ml pmol/l|ft4
+        mg/l mg/dl|crp
+        mmol/l|na,k,cl
+        mmol/l mg/dl|ca,mg,phos
+        µg/dl µmol/l|fe
+        µg/l ng/ml|ferritin
+        mg/dl g/l|transferrin
+        %|tfs,quick
+        ng/l pg/ml pmol/l|b12
+        ng/ml µg/l nmol/l|fol,vitd
+        s|ptt
         """.split(separator: "\n") {
             let p = l.trimmingCharacters(in: .whitespaces).components(separatedBy: "|")
             for id in p[1].components(separatedBy: ",") { m[id] = p[0].components(separatedBy: " ") }
