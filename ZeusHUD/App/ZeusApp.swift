@@ -121,15 +121,16 @@ enum Screenshots {
     static var screen: String? { active ? UserDefaults.standard.string(forKey: "screen") : nil }
 
     #if targetEnvironment(simulator)
-    /// Schiebt die erste hohe Seite im Fenster nach unten
+    /// Schiebt die sichtbare Seite nach unten
     @MainActor static func scroll(_ y: Double) {
+        guard let window = UIApplication.shared.connectedScenes.compactMap({ ($0 as? UIWindowScene)?.windows.first }).first else { return }
+        let middle = CGPoint(x: window.bounds.midX, y: window.bounds.midY)
         func find(_ v: UIView) -> UIScrollView? {
-            if let s = v as? UIScrollView, s.contentSize.height > s.bounds.height + 20 { return s }
+            if let s = v as? UIScrollView, s.contentSize.height > s.bounds.height + 20, s.convert(s.bounds, to: nil).contains(middle) { return s }
             for c in v.subviews { if let s = find(c) { return s } }
             return nil
         }
-        let window = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first }.first
-        guard let s = window.flatMap(find) else { return }
+        guard let s = find(window) else { return }
         s.setContentOffset(CGPoint(x: 0, y: min(y, s.contentSize.height - s.bounds.height + s.adjustedContentInset.bottom)), animated: false)
     }
     #endif

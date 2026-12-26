@@ -151,6 +151,22 @@ workflows:
       - shots/*.png
 
   # Prüfung der nächsten Version: übersetzen, Bildschirmfotos und Lesetest fürs Blutdruck-Tagebuch, ohne Schlüssel und ohne Upload. Von Hand starten.
+  # Bilder der wichtigsten Seiten mit Beispieldaten, dazu dieselben vom Stand davor. Ohne Schlüssel und ohne Upload. Von Hand starten.
+  design-bilder:
+    name: Design-Bilder vorher und nachher (Simulator)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      xcode: latest
+    scripts:
+      - name: Bauen und Bilder machen
+        script: |
+          git fetch origin naechste-version
+          scripts/design-bilder.sh FETCH_HEAD
+    artifacts:
+      - shots/*
+      - build.log
+
   design-pruefen:
     name: Design-Zweig prüfen (Simulator)
     instance_type: mac_mini_m2
