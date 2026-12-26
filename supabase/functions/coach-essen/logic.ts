@@ -54,17 +54,20 @@ function hit(name: string, list: string[], ok: string[] = []): boolean {
 /** Grundform für den Vergleich: „Tomaten“ und „Tomate“, „Pilze“ und „Pilz“ */
 function stem(w: string): string { return w.length > 4 ? w.replace(/(en|n|e|s)$/, "") : w; }
 
+const flat = (t: string) => t.toLowerCase().replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u");
+
 /** Kommt etwas vor, das die Person nicht mag? Eier, Nüsse und Fisch meinen die ganze Gruppe. */
 function disliked(d: string, names: string[]): boolean {
   const w = d.toLowerCase().trim();
   const group = { ei: "egg", eier: "egg", nüsse: "nuts", fisch: "fish" }[w];
   if (group && names.some((n) => hit(n, ALLERGENS[group].words, ALLERGENS[group].ok))) return true;
-  const s = stem(w);
+  // „Äpfel“ soll auch „Apfel“ finden
+  const s = flat(stem(w)); names = names.map(flat);
   // Wer keine Paprika mag, darf trotzdem Paprikapulver bekommen
   if (!w.includes("pulver")) names = names.filter((n) => !/pulver/i.test(n));
   // Lange Wörter überall suchen, kurze nur am Anfang oder Ende eines Wortes („Reis“ steckt auch in „Preiselbeeren“)
   if (w.length >= 5) return names.some((n) => n.toLowerCase().includes(s));
-  return names.some((n) => n.toLowerCase().split(/[^a-zäöüßéè]+/).some((x) => x.startsWith(w) || (w.length >= 4 && x.endsWith(w))));
+  return names.some((n) => n.toLowerCase().split(/[^a-zäöüßéè]+/).some((x) => x.startsWith(flat(w)) || (w.length >= 4 && x.endsWith(flat(w)))));
 }
 
 /** Was an der Mahlzeit gegen die Vorgaben verstößt (leer = in Ordnung) */
