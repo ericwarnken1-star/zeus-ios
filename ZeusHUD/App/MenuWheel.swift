@@ -60,7 +60,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         switch self {
         case .tag: return [.statistik, .bericht, .level]
         case .training: return [.gps, .kraft, .plan, .geraete, .routen]
-        case .essen: return [.essen, .fotoEssen, .wasser, .ziele]
+        case .essen: return [.essensplan, .einkauf, .essen, .fotoEssen, .wasser, .ziele]
         case .uhr: return [.waagen, .importieren]
         case .wohl: return Array(Dest.fWohl.children.prefix(6))
         case .coach: return [.plan, .fotoEssen, .bericht]

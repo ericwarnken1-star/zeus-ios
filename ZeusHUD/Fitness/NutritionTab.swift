@@ -23,6 +23,7 @@ struct NutritionTab: View {
                         dayButton("chevron.right", "Tag vor", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
+                    MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
                     waterPanel

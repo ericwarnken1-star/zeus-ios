@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Seiten
     case tagesform, statistik, bericht, level, uhr
     case gps, training, kraft, plan, geraete, atmen, routen
-    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen
+    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf
     case coach
     case stimmung, zyklus, medis, blutdruck
     case freunde, konto, wusel
@@ -39,6 +39,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "+250 ml"
         case .ernaehrung: return "Ernährung"
         case .ziele: return "Ziele"
+        case .essensplan: return "Essensplan"
+        case .essensVorlieben: return "Essens-Vorlieben"
+        case .einkauf: return "Einkaufsliste"
         case .waagen: return "Waagen & Gurte"
         case .coach: return "Coach"
         case .stimmung: return "Stimmung"
@@ -81,6 +84,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "drop.fill"
         case .ernaehrung: return "carrot.fill"
         case .ziele: return "target"
+        case .essensplan: return "calendar"
+        case .essensVorlieben: return "heart.fill"
+        case .einkauf: return "cart.fill"
         case .waagen: return "scalemass.fill"
         case .coach: return "sparkles"
         case .stimmung: return "face.smiling"
@@ -108,7 +114,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .fWohl: return Color(hex: 0x8e6bff)
-        case .essen, .fotoEssen, .ernaehrung, .ziele: return Color(hex: 0x34b84a)
+        case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf: return Color(hex: 0x34b84a)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
@@ -139,6 +145,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return "trinken"
         case .ernaehrung: return "kalorien nährwerte fasten gewicht"
         case .ziele: return "kalorienziel wasserziel zielgewicht"
+        case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge"
+        case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
+        case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
         case .waagen: return "waage brustgurt sensoren bluetooth"
         case .coach: return "ki fragen tipps claude"
         case .stimmung: return "tagebuch energie laune"
@@ -163,7 +172,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.uhr, .ernaehrung, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.uhr, .ernaehrung, .essensplan, .einkauf, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -229,6 +238,12 @@ final class Router: ObservableObject {
         }
     }
 
+    /// Schließt eine Seite, falls sie noch vorne liegt
+    func leave(_ d: Dest) {
+        if morePath.last == d { morePath.removeLast() }
+        if homePath.last == d { homePath.removeLast() }
+    }
+
     /// Home führt immer zur Startseite: Unterseiten und offene Ordner schließen
     func home() {
         homePath = []
@@ -268,6 +283,9 @@ struct DestView: View {
         case .atmen: BreathView()
         case .routen: RoutesView()
         case .ziele: GoalsView()
+        case .essensplan: MealPlanView()
+        case .essensVorlieben: MealPrefsView()
+        case .einkauf: ShoppingView()
         case .waagen: DevicesView()
         case .stimmung: WellnessView(tab: 0)
         case .zyklus: WellnessView(tab: 1)

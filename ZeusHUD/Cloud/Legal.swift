@@ -214,7 +214,7 @@ struct ConsentSheet: View {
         "Für Sicherung, Freunde, Ranglisten und Fluselo werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung, Medikamente und das Blutdruck-Tagebuch werden nie hochgeladen."
     }
     private var aiText: String {
-        "Coach, KI-Wochenplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto und eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+        "Coach, KI-Wochenplan, Essensplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
     }
 }
 
@@ -259,7 +259,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.ai) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("KI über Anthropic (USA)").font(HUDFont.body(15))
-                                    Text("Coach, Wochenplan, Essen-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Coach, Wochenplan, Essensplan, Essen-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")
