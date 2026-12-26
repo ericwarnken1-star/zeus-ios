@@ -1,0 +1,39 @@
+name: Gemeinsamen Stand prüfen
+on:
+  push:
+    branches: [gemeinsam]
+permissions:
+  contents: read
+concurrency:
+  group: gemeinsam
+  cancel-in-progress: true
+jobs:
+  logik:   # ohne Mac: Schreibweise und alle Rechen-Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: swiftc -parse $(find ZeusHUD -name '*.swift')
+      - name: Laborwerte
+        if: '!cancelled()'
+        run: |
+          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift tests/laborwerte/main.swift -o labor
+          ./labor tests/laborwerte
+      - name: Kalorienziel
+        if: '!cancelled()'
+        run: swiftc ZeusHUD/Fitness/Body.swift tests/start/main.swift -o /tmp/start && /tmp/start
+      - name: Essensplan
+        if: '!cancelled()'
+        run: tests/essensplan/pruefen.sh
+      - name: Wecker-Regeln
+        if: '!cancelled()'
+        run: |
+          { echo 'struct CBUUID: Hashable { init(string: String) {} }'; sed '/^import CoreBluetooth/d' ZeusHUD/BLE/FitCloudProtocol.swift; } > FC.swift
+          swiftc FC.swift ZeusHUD/Model/Models.swift ZeusHUD/BLE/AlarmSync.swift tests/wecker/main.swift -o wecker && ./wecker
+  iphone:   # App bauen, Bilder machen, echten ersten Start durchspielen
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: BILDER=tests/gemeinsam/bilder.txt scripts/design-bilder.sh
+      - run: tests/start/simulator.sh
