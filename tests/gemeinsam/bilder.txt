@@ -1,35 +1,55 @@
-start-glas -zeus.tab 0 -zeus.design glas
-start-glas-2 -zeus.tab 0 -home.page 1 -zeus.design glas
-start-hell -zeus.tab 0 -zeus.design hell
-start-gross -zeus.tab 0 -zeus.design glas -zeus.bigText YES
-essen-oben -zeus.tab 2 -zeus.design glas
-essen -zeus.tab 2 -zeus.design glas -scroll.y 330
+start-start-glas -zeus.tab 0 -zeus.design glas
+start-start-glas-2 -zeus.tab 0 -home.page 1 -zeus.design glas
+start-start-hell -zeus.tab 0 -zeus.design hell
+start-start-gross -zeus.tab 0 -zeus.design glas -zeus.bigText YES
+essen-essen -zeus.tab 2 -zeus.design glas -scroll.y 330
 essen-neu -screen essen-neu -zeus.design glas
 essen-menge -screen essen-menge -zeus.design glas
 essen-neu-hell -screen essen-neu -zeus.design hell
 essen-menge-cyber -screen essen-menge -zeus.design cyber
-essen-weg -zeus.tab 2 -zeus.design glas -scroll.y 330 -start.test loeschen
-plan -screen essensplan -zeus.design glas
-vorlieben -screen vorlieben -zeus.design glas
-einkauf -screen einkauf -zeus.design glas
-rezepte -screen rezepte -zeus.design glas
-rezepte-cyber -screen rezepte -zeus.design cyber
-intro0 -screen start -intro.page 0 -zeus.design glas
-intro1 -screen start -intro.page 1 -zeus.design glas
-intro2 -screen start -intro.page 2 -zeus.design glas
-intro3 -screen start -intro.page 3 -zeus.design glas
-intro4-hell -screen start -intro.page 4 -zeus.design hell
-intro5 -screen start -intro.page 5 -zeus.design glas
-intro1-cyber -screen start -intro.page 1 -zeus.design cyber -zeus.bigText YES
-koerper -screen koerper -zeus.design glas
-ziele -screen ziele -zeus.design hell
-wecker -screen hud -zeus.design glas -scroll.y 1000
-wecker-hell -screen hud -zeus.design hell -scroll.y 1000
-anleitungen -screen anleitungen -zeus.design glas
-uhr -screen hud -anleitung uhr -zeus.design glas
-zucker-anleitung -screen werte -anleitung zucker -zeus.design warm
-werte -screen werte -zeus.design glas
-werte-labor -screen werte -werte.tab 1 -zeus.design glas
-werte-zucker -screen werte -werte.tab 2 -zeus.design glas
-werte-zucker-7 -screen werte -werte.tab 2 -sugar.days 7 -zeus.design hell
-werte-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design glas
+plan-essen -zeus.tab 2 -zeus.design glas
+plan-plan -screen essensplan -zeus.design glas
+plan-vorlieben -screen vorlieben -zeus.design glas
+plan-vorlieben-unten -screen vorlieben -zeus.design glas -scroll.y 1500
+plan-einkauf -screen einkauf -zeus.design glas
+plan-rezepte -screen rezepte -zeus.design glas
+plan-rezepte-hell -screen rezepte -zeus.design hell
+plan-rezepte-cyber -screen rezepte -zeus.design cyber
+plan-plan-hell -screen essensplan -zeus.design hell
+plan-vorlieben-cyber -screen vorlieben -zeus.design cyber
+intro-start0 -screen start -intro.page 0 -zeus.design glas
+intro-start1 -screen start -intro.page 1 -zeus.design glas
+intro-start2 -screen start -intro.page 2 -zeus.design glas
+intro-start3 -screen start -intro.page 3 -zeus.design glas
+intro-start5 -screen start -intro.page 5 -zeus.design glas
+intro-hell4 -screen start -intro.page 4 -zeus.design hell
+intro-cyber1 -screen start -intro.page 1 -zeus.design cyber -zeus.bigText YES
+intro-cyber2 -screen start -intro.page 2 -zeus.design cyber
+intro-gross2 -screen start -intro.page 2 -zeus.design hell -zeus.bigText YES
+intro-weg -zeus.tab 2 -zeus.design glas -scroll.y 330 -start.test loeschen
+intro-koerper -screen koerper -zeus.design glas
+intro-ziele -screen ziele -zeus.design hell
+uhr-wecker -screen hud -zeus.design glas -scroll.y 1000
+uhr-wecker-hell -screen hud -zeus.design hell -scroll.y 1000
+anl-liste -screen anleitungen -zeus.design glas
+anl-uhr -screen hud -anleitung uhr -zeus.design glas
+anl-uhr-oben -screen hud -zeus.design glas
+anl-health -screen hud -anleitung health -zeus.design glas
+anl-gurt -screen geraete -anleitung gurt -zeus.design glas
+anl-import -screen import -anleitung andere -zeus.design hell
+anl-zucker -screen werte -anleitung zucker -zeus.design warm
+anl-fluselo -screen fluselo -anleitung fluselo -zeus.design cyber
+werte-glas-uebersicht -screen werte -zeus.design glas
+werte-glas-uebersicht-unten -screen werte -zeus.design glas -scroll.y 700
+werte-glas-labor -screen werte -werte.tab 1 -zeus.design glas
+werte-glas-labor-unten -screen werte -werte.tab 1 -zeus.design glas -scroll.y 1400
+werte-glas-zucker -screen werte -werte.tab 2 -zeus.design glas
+werte-glas-zucker-7 -screen werte -werte.tab 2 -sugar.days 7 -zeus.design glas
+werte-glas-zucker-90 -screen werte -werte.tab 2 -sugar.days 90 -zeus.design glas -scroll.y 500
+werte-glas-verlauf -screen werte-verlauf -zeus.design glas
+werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design glas
+werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.jpg -zeus.design glas -scroll.y 900
+werte-hell-labor -screen werte -werte.tab 1 -zeus.design hell
+werte-hell-zucker -screen werte -werte.tab 2 -zeus.design hell
+werte-cyber-uebersicht -screen werte -zeus.design cyber
+werte-cyber-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design cyber -scroll.y 500

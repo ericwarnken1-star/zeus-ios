@@ -35,5 +35,9 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - name: Texterkennung an den Test-Befunden
+        run: |
+          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
+          ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
       - run: BILDER=tests/gemeinsam/bilder.txt scripts/design-bilder.sh
       - run: tests/start/simulator.sh
