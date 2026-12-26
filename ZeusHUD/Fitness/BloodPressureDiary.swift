@@ -165,6 +165,7 @@ struct BPDiaryView: View {
     @State private var loadError = false
     @State private var days = 30
     @State private var toDelete: BPEntry?
+    @State private var pdf = false
 
     var body: some View {
         ZStack {
@@ -181,6 +182,7 @@ struct BPDiaryView: View {
                     if diary.entries.isEmpty {
                         Panel { Text("Noch keine Messung. Mach ein Foto von der Anzeige, dann übernimmt DigiFit die Werte.").font(HUDFont.body(16)).foregroundColor(Palette.text) }
                     } else { overview }
+                    BPReminderPanel()
                     Text("Tagebuch deiner eigenen Messungen. DigiFit bewertet die Werte nicht und ersetzt keine ärztliche Beratung.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                     Text("Ziffernerkennung trainiert mit Bildern aus „blood_pressure_monitors“ von lixiaoqing (Roboflow Universe, CC BY 4.0).")
@@ -195,6 +197,7 @@ struct BPDiaryView: View {
         .sheet(isPresented: $camera, onDismiss: { if let p = pending { pending = nil; draft = BPDraft(photo: p) } }) {
             CameraPicker { pending = $0 }.ignoresSafeArea()
         }
+        .sheet(isPresented: $pdf) { BPPDFView(list: diary.last(days)).environment(\.palette, pal) }
         .sheet(item: $draft) { BPReviewView(draft: $0).environment(\.palette, pal) }
         .onChange(of: picked) { item in
             guard let item else { return }
@@ -247,12 +250,13 @@ struct BPDiaryView: View {
                 }
             }
             if list.count > 1 { Panel { VStack(alignment: .leading, spacing: 8) { Label2(text: "Verlauf (mmHg)"); chart(list) } } }
+            Button("PDF für die Arztpraxis") { pdf = true }.buttonStyle(HUDButtonStyle())
             Panel {
                 VStack(alignment: .leading, spacing: 0) {
                     HStack {
                         Label2(text: "Messungen")
                         Spacer()
-                        if let u = diary.csv(list) { ShareLink(item: u) { Label("Teilen", systemImage: "square.and.arrow.up").font(HUDFont.mono(11)) } }
+                        if let u = diary.csv(list) { ShareLink(item: u) { Label("Tabelle", systemImage: "square.and.arrow.up").font(HUDFont.mono(11)) } }
                     }.padding(.bottom, 6)
                     LazyVStack(spacing: 0) { ForEach(list.reversed()) { row($0) } }
                 }

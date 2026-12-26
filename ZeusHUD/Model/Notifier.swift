@@ -89,4 +89,15 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
                                 withCompletionHandler done: @escaping (UNNotificationPresentationOptions) -> Void) {
         done([.banner, .sound, .list])
     }
+
+    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen
+    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive r: UNNotificationResponse, withCompletionHandler done: @escaping () -> Void) {
+        if r.notification.request.identifier.hasPrefix(BPReminder.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            Task { @MainActor in
+                let router = Router.shared
+                if (router.tab == 4 ? router.morePath : router.tab == 0 ? router.homePath : []).last != .blutdruck { router.open(.blutdruck) }
+            }
+        }
+        done()
+    }
 }

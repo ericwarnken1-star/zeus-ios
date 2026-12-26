@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 
 @main
 struct ZeusApp: App {
@@ -9,6 +10,11 @@ struct ZeusApp: App {
     @AppStorage("zeus.contrast") private var contrast = false
     @AppStorage("zeus.onboarded") private var onboarded = false
     @Environment(\.scenePhase) private var phase
+
+    init() {
+        // So früh wie möglich, sonst geht das Antippen einer Mitteilung verloren, wenn die App noch nicht lief
+        UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -43,6 +49,8 @@ struct ZeusApp: App {
                         watch.workout.begin(steps: nil, meters: nil)
                         LiveWorkout.logState()
                     }
+                    // Prüf-Ablauf „blutdruck-pruefen“: PDF mit Beispielwerten ablegen, Erinnerung planen
+                    if UserDefaults.standard.bool(forKey: "bp.test") { await BPReport.simulatorTest() }
                     #endif
                     GymVision.removeOldKey(); if Pro.salesEnabled { Store.shared.start() }; await Pro.shared.refresh(); await Consent.shared.syncWithServer(); await WorkoutRescue.publish(rescued); await Moderation.shared.load() }
         }
@@ -124,6 +132,8 @@ enum Screenshots {
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
         case "blutdruck": NavigationStack { BPDiaryView() }
+        case "blutdruck-pdf": BPPDFView(list: BPDiary.shared.entries)
+        case "blutdruck-erinnerung": ZStack { HUDBackground(); BPReminderPanel().padding(16) }
         case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
