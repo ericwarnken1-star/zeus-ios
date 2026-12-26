@@ -138,6 +138,9 @@ enum Screenshots {
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style)
+        case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
+        case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
+        case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
         case "progress": ProgressTab().environment(\.pageTint, Dest.tagesform.pageTint)
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))

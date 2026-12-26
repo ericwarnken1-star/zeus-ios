@@ -61,11 +61,11 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .tag: return [.statistik, .bericht, .level]
         case .training: return [.gps, .kraft, .plan, .geraete, .routen]
         case .essen: return [.essen, .fotoEssen, .wasser, .ziele]
-        case .uhr: return [.waagen, .importieren]
+        case .uhr: return [.waagen, .importieren, .anleitung]
         case .wohl: return Array(Dest.fWohl.children.prefix(6))
         case .coach: return [.plan, .fotoEssen, .bericht]
         case .freunde: return [.routen, .konto, .wusel]
-        case .app: return [.aussehen, .konto, .importieren, .backup] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
+        case .app: return [.aussehen, .konto, .importieren, .backup, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
         }
     }
 }

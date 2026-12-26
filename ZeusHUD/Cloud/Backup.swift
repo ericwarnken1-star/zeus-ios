@@ -216,7 +216,7 @@ struct OnboardingView: View {
 
     private let pages: [(String, String, String)] = [
         ("heart.fill", "Willkommen bei DigiFit", "Deine Uhr, dein Training, dein Essen und dein Coach in einer App. Das Herz auf der Startseite schlägt mit deinem Puls."),
-        ("applewatch", "Uhr verbinden", "Tippe oben links auf „Uhr“. DigiFit sucht deine Zeus 2.0 per Bluetooth. Bestätige die Kopplung auf der Uhr."),
+        ("applewatch", "Uhr verbinden", "Tippe unten auf „Mehr“, dann auf „Uhr & Live-Werte“. Dort steht Schritt für Schritt, wie du die Uhr verbindest."),
         ("heart.text.square.fill", "Apple Health", "DigiFit schreibt Puls, Schlaf, Schritte und Trainings in Apple Health und liest frühere Daten, wenn du es erlaubst. Alles bleibt auf deinem iPhone."),
         ("apps.iphone", "Startseite wie beim iPhone", "Lange auf ein Symbol drücken → „Bearbeiten“. Dann verschieben, Ordner bilden, Widgets hinzufügen. Wischen wechselt die Seite."),
         ("hand.tap.fill", "Herz-Knopf unten", "Einmal tippen bringt dich nach Hause. Doppelt tippen zeigt alles, was du zuletzt offen hattest."),

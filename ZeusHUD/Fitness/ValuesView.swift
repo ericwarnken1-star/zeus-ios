@@ -22,7 +22,7 @@ struct ValuesView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            ScrollView {
+            GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
                     Segmented(options: [(0, "Übersicht"), (1, "Labor"), (2, "Zucker")], selection: $tab)
                     switch tab {
@@ -33,6 +33,7 @@ struct ValuesView: View {
                 }.padding(16).padding(.bottom, 40)
             }
         }
+        .onAppear { if ["zucker", "zuckerdatei"].contains(Guides.shared.jump ?? "") { tab = 2 } }
         .environment(\.locale, german)
         .navigationTitle("Meine Werte")
         .navigationBarTitleDisplayMode(.inline)
@@ -659,7 +660,7 @@ private struct SugarTab: View {
                 Button("Von Hand") { add = true }.buttonStyle(HUDButtonStyle())
             }
             if !info.isEmpty { Note(info, 15, Palette.text) }
-            Note("Als Datei gehen die CSV-Exporte aus LibreView und Dexcom Clarity.", 12)
+            GuideCard("zucker", "zuckerdatei")
             settings
             saved
             Note("Nicht für Entscheidungen über Insulin oder Essen gedacht. Dafür gilt die App deines Sensors.", 13, Palette.text)
