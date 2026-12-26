@@ -244,11 +244,7 @@ struct ContentView: View {
                         Text(a.daysText).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                         Spacer()
                         Button(a.enabled ? "An" : "Aus") { w.setAlarms(w.alarms.map { var x = $0; if x.id == a.id { x.enabled.toggle() }; return x }) }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
-<<<<<<< .merge_file_s0odef
-                        Button("Löschen") { w.setAlarms(w.alarms.filter { $0.id != a.id }) }.buttonStyle(HUDButtonStyle()).frame(width: 90)
-=======
                         Button("Löschen") { removeAlarm(a) }.buttonStyle(HUDButtonStyle()).frame(width: 90)
->>>>>>> .merge_file_IDZLvu
                     }
                 }
                 Label2(text: "Neue Zeit")
@@ -269,15 +265,12 @@ struct ContentView: View {
         }
     }
 
-<<<<<<< .merge_file_s0odef
-=======
     private func removeAlarm(_ a: WatchAlarm) {
         w.setAlarms(w.alarms.filter { $0.id != a.id })
         Router.shared.flash("Wecker \(a.timeText) gelöscht") {
             if w.alarms.count < AlarmSync.max, !w.alarms.contains(where: { AlarmSync.key($0) == AlarmSync.key(a) }) { w.setAlarms(w.alarms + [a]) }
         }
     }
->>>>>>> .merge_file_IDZLvu
     private func addAlarm() {
         let c = Calendar.current.dateComponents([.hour, .minute], from: newAlarm)
         let a = WatchAlarm(hour: c.hour ?? 7, minute: c.minute ?? 0, enabled: true, repeatMask: newDays)
