@@ -693,10 +693,19 @@ private struct SugarTab: View {
     private func bars(_ l: [Glucose], _ from: Date) -> some View {
         struct Day: Identifiable { let id: Date, lo: Double, hi: Double, avg: Double }
         let cal = Calendar.current, end = cal.date(byAdding: .day, value: days, to: from)!
-        let d = Dictionary(grouping: l) { cal.startOfDay(for: $0.t) }.map { k, v in
-            Day(id: k, lo: conv(v.map(\.mg).min()!), hi: conv(v.map(\.mg).max()!), avg: conv(v.reduce(0) { $0 + $1.mg } / Double(v.count)))
-        }.sorted { $0.id < $1.id }
-        let r = store.range, a = min(d.map(\.lo).min() ?? 0, r.map { conv($0.lowerBound) } ?? .infinity) * 0.9, b = max(d.map(\.hi).max() ?? 1, r.map { conv($0.upperBound) } ?? 0) * 1.06
+        // In Schritten mit festen Typen, sonst bricht der Swift-Compiler auf langsamen Macs ab
+        let groups: [Date: [Glucose]] = Dictionary(grouping: l) { cal.startOfDay(for: $0.t) }
+        var d: [Day] = groups.map { (k: Date, v: [Glucose]) -> Day in
+            let mg: [Double] = v.map { $0.mg }
+            let mean: Double = mg.reduce(0, +) / Double(mg.count)
+            return Day(id: k, lo: conv(mg.min()!), hi: conv(mg.max()!), avg: conv(mean))
+        }
+        d.sort { $0.id < $1.id }
+        let r = store.range
+        let lows: [Double] = d.map { $0.lo }, highs: [Double] = d.map { $0.hi }
+        let rLow: Double = r.map { conv($0.lowerBound) } ?? .infinity, rHigh: Double = r.map { conv($0.upperBound) } ?? 0
+        let a: Double = min(lows.min() ?? 0, rLow) * 0.9
+        let b: Double = max(highs.max() ?? 1, rHigh) * 1.06
         let w: CGFloat = days == 7 ? 14 : days == 30 ? 6 : 2.5
         return Chart {
             if let r {
