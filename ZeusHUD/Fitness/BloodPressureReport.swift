@@ -40,8 +40,14 @@ final class BPReminder: ObservableObject {
     }
 
     /// Sind Mitteilungen in den iPhone-Einstellungen ausgeschaltet?
+    /// iOS verwirft Erinnerungen, die vor der Erlaubnis geplant werden. Fehlen welche, werden sie hier nachgeholt.
     func check() async {
-        denied = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus == .denied
+        let c = UNUserNotificationCenter.current()
+        let status = await c.notificationSettings().authorizationStatus
+        denied = status == .denied
+        guard on, status != .denied, status != .notDetermined else { return }
+        let planned = await c.pendingNotificationRequests().filter { $0.identifier.hasPrefix(Self.prefix) }.count
+        if on, planned != minutes.count { schedule() }
     }
 
     private func schedule() {
@@ -347,7 +353,10 @@ extension BPReport {
         }
         let r = BPReport(list, name: "Erika Mustermann", birth: "01.02.1960", notes: true)
         if let u = r?.write(), let d = try? Data(contentsOf: u) { try? d.write(to: Storage.url("bp-test.pdf")) }
+        // Wie beim ersten Einschalten: erst planen, dann kommt die Erlaubnis (still, ohne Abfrage), dann nachholen
         BPReminder.shared.set(on: true, minutes: [1200, 480, 480])
+        _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .provisional])
+        await BPReminder.shared.check()
         try? await Task.sleep(nanoseconds: 2_000_000_000)
         let p = await UNUserNotificationCenter.current().pendingNotificationRequests().filter { $0.identifier.hasPrefix(BPReminder.prefix) }
         let t = p.compactMap { ($0.trigger as? UNCalendarNotificationTrigger).map { "\($0.dateComponents.hour ?? -1):\($0.dateComponents.minute ?? -1) \($0.repeats)" } }.sorted()

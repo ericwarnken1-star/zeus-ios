@@ -33,6 +33,7 @@ struct ZeusApp: App {
                 .onChange(of: phase) { p in
                     if p == .active {
                         WidgetBridge.push(watch)
+                        Task { await BPReminder.shared.check() }
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
