@@ -119,7 +119,7 @@ struct ExercisePicture: View {
                         still(true, move.loops ? "Bild 2" : "Ende")
                     }
                 } else {
-                    TimelineView(.animation) { time in
+                    TimelineView(.animation(minimumInterval: 1.0 / 30)) { time in  // 30 Bilder pro Sekunde reichen und schonen den Akku
                         Canvas { ctx, size in
                             MoveBook.draw(exercise.id, frame: move.frame(at: max(0, time.date.timeIntervalSince(start))), in: ctx, size: size)
                         }
