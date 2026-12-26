@@ -40,12 +40,17 @@ struct StatsView: View {
     }
     /// Schlaf wird der Nacht zugeordnet, an deren Morgen er endet.
     private var sleep: [SleepDay] {
-        if fromHealth { return reader.sleep.map { SleepDay(day: $0.day, stage: $0.stage, hours: $0.hours) } }
+        if fromHealth { return stacked(reader.sleep.map { SleepDay(day: $0.day, stage: $0.stage, hours: $0.hours) }) }
         var out: [Date: [SleepStage: Double]] = [:]
         for s in w.history.sleep where s.end >= from {
             out[cal.startOfDay(for: s.end), default: [:]][s.stage, default: 0] += s.end.timeIntervalSince(s.start) / 3600
         }
-        return out.flatMap { d, m in m.map { SleepDay(day: d, stage: $0.key, hours: $0.value) } }.sorted { $0.day < $1.day }
+        return stacked(out.flatMap { d, m in m.map { SleepDay(day: d, stage: $0.key, hours: $0.value) } })
+    }
+    /// Jeder Balken stapelt gleich: Tief unten, darüber Leicht, REM und Wach
+    private func stacked(_ days: [SleepDay]) -> [SleepDay] {
+        let order = SleepStage.allCases
+        return days.sorted { a, b in a.day != b.day ? a.day < b.day : order.firstIndex(of: a.stage)! < order.firstIndex(of: b.stage)! }
     }
     private var resting: [DayValue] {
         if fromHealth { return reader.resting.map { DayValue(day: $0.day, value: $0.value) } }

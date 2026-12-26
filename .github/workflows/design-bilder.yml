@@ -1,0 +1,25 @@
+name: Design prüfen (Simulator)
+on:
+  push:
+    branches: [noch-schoener]
+permissions:
+  contents: read
+jobs:
+  bilder:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-15]   # GitHub teilt nicht immer jede Mac-Art zu
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bauen und Bilder machen
+        run: scripts/design-bilder.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder-${{ matrix.os }}
+          path: |
+            shots/*.png
+            build.log
