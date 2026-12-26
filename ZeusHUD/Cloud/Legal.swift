@@ -72,8 +72,9 @@ final class Consent: ObservableObject {
     private let d = UserDefaults.standard
     private var uid: String { Cloud.shared.session?.userID ?? "ohne-konto" }
 
-    /// Fassung der Einwilligungstexte (bei neuer Fassung ändern und erneut fragen)
-    static let version = "2026-12-21"
+    /// Fassung der Einwilligungstexte, muss auf Android gleich sein. Bei einer neuen KI-Fassung wird vor der nächsten KI-Anfrage neu gefragt.
+    /// 27.12.: Beim Essensplan gehen auch Vorlieben und Unverträglichkeiten an die KI.
+    static let versions = ["health": "2026-12-21", "ai": "2026-12-27"]
 
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
     var health: Bool {
@@ -82,8 +83,8 @@ final class Consent: ObservableObject {
     }
     /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
     var ai: Bool {
-        get { d.bool(forKey: "consent.ai.\(uid)") }
-        set { setLocal("ai", newValue); report("ai", newValue) }
+        get { d.bool(forKey: "consent.ai.\(uid)") && d.string(forKey: "consent.ai.version.\(uid)") == Self.versions["ai"] }
+        set { d.set(Self.versions["ai"], forKey: "consent.ai.version.\(uid)"); setLocal("ai", newValue); report("ai", newValue) }
     }
 
     private func setLocal(_ kind: String, _ v: Bool) { objectWillChange.send(); d.set(v, forKey: "consent.\(kind).\(uid)") }
@@ -99,9 +100,11 @@ final class Consent: ObservableObject {
     func sendPending(_ kind: String) async -> Bool {
         let key = "consent.pending.\(uid).\(kind)"
         guard Cloud.shared.loggedIn, let granted = d.object(forKey: key) as? Bool else { return true }
+        // Eine noch nicht gemeldete Zustimmung zur alten Fassung nicht als neue melden
+        if kind == "ai" && granted && !ai { d.removeObject(forKey: key); return true }
         do {
             _ = try await Cloud.shared.raw("/rest/v1/rpc/set_consent", method: "POST",
-                                           body: ["p_kind": kind, "p_version": Self.version, "p_granted": granted])
+                                           body: ["p_kind": kind, "p_version": Self.versions[kind] ?? "", "p_granted": granted])
             d.removeObject(forKey: key)
             return true
         } catch { return false }
@@ -114,7 +117,7 @@ final class Consent: ObservableObject {
         guard let data = try? await Cloud.shared.raw("/rest/v1/consents?select=kind,version,granted&order=id.desc&limit=20"),
               let rows = try? JSONSerialization.jsonObject(with: data) as? [[String: Any]] else { return }
         for k in ["health", "ai"] {
-            let local = d.bool(forKey: "consent.\(k).\(uid)")
+            let local = k == "ai" ? ai : health
             if let latest = rows.first(where: { $0["kind"] as? String == k }), let g = latest["granted"] as? Bool {
                 if !g && local { setLocal(k, false) }              // auf einem anderen Gerät widerrufen
                 if g && !local && k == "health" { d.set(true, forKey: "consent.health.asked.\(uid)") }
