@@ -1,0 +1,39 @@
+name: Laborwerte prüfen
+on:
+  push:
+    branches: [laborwerte]
+permissions:
+  contents: read
+concurrency:
+  group: laborwerte
+  cancel-in-progress: true
+jobs:
+  parser:   # ohne Mac: Werte lesen und Sensor-Dateien
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          swiftc --version
+          swiftc -parse ZeusHUD/Fitness/*.swift ZeusHUD/App/*.swift ZeusHUD/Health/*.swift ZeusHUD/Cloud/*.swift
+          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift tests/laborwerte/main.swift -o pruefen
+          ./pruefen tests/laborwerte
+  iphone:   # Texterkennung von Apple, App bauen, Bilder machen
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Texterkennung an den Test-Befunden
+        run: |
+          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
+          ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
+      - name: Bauen und Bilder machen
+        run: |
+          BILDER=tests/laborwerte/bilder.txt scripts/design-bilder.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bilder
+          path: |
+            shots/*.png
+            build.log

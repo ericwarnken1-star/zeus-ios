@@ -157,6 +157,9 @@ enum Screenshots {
         case "blutdruck-pdf": BPPDFView(list: BPDiary.shared.entries)
         case "blutdruck-erinnerung": ZStack { HUDBackground(); BPReminderPanel().padding(16) }
         case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
+        case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
+        case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
+        case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         default: Text(s)

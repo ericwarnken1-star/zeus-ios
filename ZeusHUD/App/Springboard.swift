@@ -42,6 +42,18 @@ final class HomeStore: ObservableObject {
         pages = Storage.load("home.json", as: [[HomeItem]].self) ?? HomeStore.defaults
         if pages.isEmpty { pages = HomeStore.defaults }
         addBloodPressureOnce()
+        addValuesOnce()
+    }
+
+    /// Wer schon eine eigene Startseite hat, bekommt „Meine Werte“ einmalig in den Ordner mit Blutdruck oder Medikamenten
+    private func addValuesOnce() {
+        guard !UserDefaults.standard.bool(forKey: "home.werte") else { return }
+        UserDefaults.standard.set(true, forKey: "home.werte")
+        guard !pages.joined().contains(where: { $0.dest == .werte || $0.apps.contains(.werte) }) else { return }
+        for p in pages.indices { for i in pages[p].indices where pages[p][i].kind == .folder && (pages[p][i].apps.contains(.blutdruck) || pages[p][i].apps.contains(.medis)) {
+            pages[p][i].apps.insert(.werte, at: 0)
+            return
+        } }
     }
 
     /// Wer schon eine eigene Startseite hat, bekommt „Blutdruck“ einmalig in den Ordner mit den Medikamenten
