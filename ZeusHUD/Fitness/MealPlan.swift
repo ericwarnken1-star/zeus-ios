@@ -63,7 +63,7 @@ final class MealPlans: ObservableObject {
 
     @Published var prefs: MealPrefs = Storage.load("meal-prefs.json", as: MealPrefs.self) ?? MealPrefs() { didSet { Storage.save(prefs, "meal-prefs.json") } }
     @Published var week: MealWeek? = Storage.load("meal-plan.json", as: MealWeek.self) { didSet { Storage.save(week, "meal-plan.json") } }
-    @Published var shop: ShoppingState = Storage.load("shopping.json", as: ShoppingState.self) ?? ShoppingState() { didSet { Storage.save(shop, "shopping.json") } }
+    @Published var shop: ShoppingState = Storage.load("shopping.json", as: ShoppingState.self) ?? ShoppingState() { didSet { Storage.save(shop, "shopping.json"); Pantry.shared.forget(shop) } }
     @Published var recipes: [Recipe] = Storage.load("recipes.json", as: [Recipe].self) ?? [] { didSet { Storage.save(recipes, "recipes.json") } }
     /// Was gerade geplant wird: "" nichts, "week" die Woche, "recipe" ein Rezept, sonst „Tag.Mahlzeit“
     @Published private(set) var busy = ""
@@ -120,6 +120,12 @@ final class MealPlans: ObservableObject {
         }
     }
 
+    /// Was im Vorrat bald weg muss, soll zuerst auf den Tisch. Der Server liest höchstens 300 Zeichen.
+    static func withPantry(_ note: String, _ items: [PantryItem]) -> String {
+        let l = Pantry.useUp(items).map(\.name).once().prefix(8)
+        return l.isEmpty ? note : String((String("Bald aufbrauchen, am besten in den ersten Tagen: \(l.joined(separator: ", ")). ".prefix(150)) + note).prefix(300))
+    }
+
     /// Neue Woche ab `start`. Der alte Plan bleibt stehen, bis der neue da ist.
     func planWeek(from start: Date, done: @escaping () -> Void = {}) {
         run("week") { [self] in
@@ -127,7 +133,7 @@ final class MealPlans: ObservableObject {
             let people = prefs.people
             let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
             let titles = Array(Set((week?.meals ?? []).map(\.title))).prefix(40)
-            let data = try await ask(["mode": "plan", "start": f.string(from: start), "avoid": Array(titles)])
+            let data = try await ask(["mode": "plan", "start": f.string(from: start), "avoid": Array(titles)], note: Self.withPantry(prefs.note, Pantry.shared.state.items))
             let r = try JSONDecoder().decode(R.self, from: data)
             week = MealWeek(start: start, people: people, note: r.note ?? "", meals: r.meals)
             // Gleiche Mengen in der neuen Woche sollen nicht schon abgehakt sein
@@ -250,6 +256,10 @@ final class MealPlans: ObservableObject {
 
     /// Was gerade auf der Einkaufsliste steht, ohne die eigenen Einträge
     var items: [ShopItem] { Self.items(week, recipes) }
+    /// Was offen auf der Liste steht, Name ohne Menge
+    var openNames: [String] {
+        (items.filter { !shop.checked.contains($0.id) }.map(\.name) + shop.own.filter { !$0.done }.map { RecipeText.ingredient($0.name)?.name ?? $0.name }).once()
+    }
     var open: Int { items.filter { !shop.checked.contains($0.id) }.count + shop.own.filter { !$0.done }.count }
 
     func check(_ i: ShopItem) { if shop.checked.contains(i.id) { shop.checked.remove(i.id) } else { shop.checked.insert(i.id) } }

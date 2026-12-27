@@ -56,7 +56,7 @@ targets:
           - JetBrainsMono-Regular.ttf
           - JetBrainsMono-SemiBold.ttf
         NSBluetoothAlwaysUsageDescription: DigiFit verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
-        NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien, Fotos von Fitnessgeräten sowie Fotos vom Blutdruckmessgerät und von Laborbefunden, um die Werte zu übernehmen.
+        NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien, Fotos von Fitnessgeräten sowie Fotos vom Blutdruckmessgerät und von Laborbefunden, um die Werte zu übernehmen, und Fotos von Supermarkt-Prospekten und Haltbarkeitsdaten.
         NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
         NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik und deinen Blutzucker unter „Meine Werte“ an.

@@ -34,7 +34,8 @@ struct ZeusApp: App {
                 .onChange(of: phase) { p in
                     if p == .active {
                         WidgetBridge.push(watch)
-                        Task { await BPReminder.shared.check() }
+                        Task { await BPReminder.shared.check(); await Pantry.shared.check() }
+                        Offers.shared.prune()
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
@@ -181,6 +182,12 @@ enum Screenshots {
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "angebote": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
+        case "angebote-pruefen": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { Offers.shared.demo(draft: true) }
+        case "angebote-maerkte": NavigationStack { OffersView(choose: true) }.environment(\.pageTint, Dest.angebote.pageTint)
+        case "angebote-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo(); Pantry.shared.demo() }
+        case "vorrat": NavigationStack { PantryView() }.environment(\.pageTint, Dest.vorrat.pageTint).onAppear { MealPlans.shared.demo(); Pantry.shared.demo() }
+        case "vorrat-datum": PantryItemView(item: Pantry.suggest("Milch", "2 l", "kuehl"))
         #endif
         default: Text(s)
         }

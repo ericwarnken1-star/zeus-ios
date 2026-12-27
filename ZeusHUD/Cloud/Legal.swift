@@ -73,7 +73,7 @@ final class Consent: ObservableObject {
     private var uid: String { Cloud.shared.session?.userID ?? "ohne-konto" }
 
     /// Fassung der Einwilligungstexte, muss auf Android gleich sein. Bei einer neuen KI-Fassung wird vor der nächsten KI-Anfrage neu gefragt.
-    /// 27.12.: Beim Essensplan gehen auch Vorlieben und Unverträglichkeiten an die KI.
+    /// 27.12.: Beim Essensplan gehen auch Vorlieben, Unverträglichkeiten und bald ablaufende Lebensmittel an die KI, beim Prospekt-Foto die gewählten Ketten.
     static let versions = ["health": "2026-12-21", "ai": "2026-12-27"]
 
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
@@ -219,7 +219,7 @@ struct ConsentSheet: View {
         "Für Sicherung, Freunde, Ranglisten und Fluselo werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte und Blutzucker werden nie hochgeladen."
     }
     private var aiText: String {
-        "Coach, KI-Wochenplan, Essensplan, Essen-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+        "Coach, KI-Wochenplan, Essensplan, Essen-Foto, Prospekt-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine gewählten Supermarkt-Ketten, was bald aufgebraucht werden soll, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
     }
 }
 
@@ -264,7 +264,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.ai) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("KI über Anthropic (USA)").font(HUDFont.body(15))
-                                    Text("Coach, Wochenplan, Essensplan, Essen-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Coach, Wochenplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")

@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Seiten
     case tagesform, statistik, bericht, level, uhr
     case gps, training, kraft, plan, geraete, atmen, routen
-    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte
+    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
     case stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
@@ -43,6 +43,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensVorlieben: return "Essens-Vorlieben"
         case .einkauf: return "Einkaufsliste"
         case .rezepte: return "Rezepte"
+        case .angebote: return "Angebote"
+        case .vorrat: return "Vorrat"
         case .waagen: return "Waagen & Gurte"
         case .coach: return "Coach"
         case .stimmung: return "Stimmung"
@@ -91,6 +93,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensVorlieben: return "heart.fill"
         case .einkauf: return "cart.fill"
         case .rezepte: return "book.fill"
+        case .angebote: return "tag.fill"
+        case .vorrat: return "refrigerator.fill"
         case .waagen: return "scalemass.fill"
         case .coach: return "sparkles"
         case .stimmung: return "face.smiling"
@@ -120,7 +124,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
-        case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte: return Color(hex: 0x34b84a)
+        case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
@@ -155,6 +159,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
         case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
         case .rezepte: return "rezept kochen kochbuch gerichte zutaten einkaufsliste"
+        case .angebote: return "supermarkt prospekt sparen einkaufen plz markt rewe edeka lidl aldi netto penny kaufland preis"
+        case .vorrat: return "mhd mindesthaltbarkeit haltbar kühlschrank ablaufen verbrauchsdatum lebensmittel aufbrauchen einfrieren"
         case .waagen: return "waage brustgurt sensoren bluetooth"
         case .coach: return "ki fragen tipps claude"
         case .stimmung: return "tagebuch energie laune"
@@ -181,7 +187,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -313,6 +319,8 @@ struct DestView: View {
         case .essensVorlieben: MealPrefsView()
         case .einkauf: ShoppingView()
         case .rezepte: RecipesView()
+        case .angebote: OffersView()
+        case .vorrat: PantryView()
         case .waagen: DevicesView()
         case .stimmung: WellnessView(tab: 0)
         case .zyklus: WellnessView(tab: 1)

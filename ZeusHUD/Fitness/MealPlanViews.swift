@@ -347,7 +347,7 @@ struct MealPrefsView: View {
     }
 }
 
-private struct ChipSurface: ViewModifier {
+struct ChipSurface: ViewModifier {
     let color: Color?
     func body(content: Content) -> some View {
         let shape = RoundedRectangle(cornerRadius: AppDesign.current.techy ? 6 : 22, style: .continuous)
@@ -377,7 +377,7 @@ private struct TasteChip: View {
     }
 }
 
-private struct Chip: View {
+struct Chip: View {
     let text: String
     let on: Bool
     var color: Color?
@@ -411,6 +411,8 @@ private struct ShareToZentrale: View {
 
 struct ShoppingView: View {
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var offers = Offers.shared
+    @ObservedObject private var pantry = Pantry.shared
     @Environment(\.palette) private var pal
     @State private var text = ""
 
@@ -461,7 +463,7 @@ struct ShoppingView: View {
                         Label2(text: "Von dir")
                         ForEach(plans.shop.own) { o in
                             HStack {
-                                row(o.name, "", o.done) { plans.check(o) }
+                                CheckRow(name: o.name, done: o.done, note: o.done ? "" : hint(RecipeText.ingredient(o.name)?.name ?? o.name)) { plans.check(o) }
                                 DeleteCross("\(o.name) entfernen") {
                                     let before = plans.shop.own
                                     plans.shop.own.removeAll { $0.id == o.id }
@@ -478,11 +480,17 @@ struct ShoppingView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 0) {
                             Label2(text: c.1)
-                            ForEach(l) { i in row(i.name, i.amount, plans.shop.checked.contains(i.id)) { plans.check(i) } }
+                            ForEach(l) { i in
+                                let done = plans.shop.checked.contains(i.id)
+                                CheckRow(name: i.name, amount: i.amount, done: done, note: done ? "" : hint(i.name)) { plans.check(i) }
+                            }
                         }
                     }
                 }
             }
+            let fresh = Pantry.fresh(items, plans.shop, pantry.state).count
+            if fresh > 0 { Button("Eingekauftes in den Vorrat (\(fresh))") { Router.shared.open(.vorrat) }.buttonStyle(HUDButtonStyle(filled: true)) }
+            Button(offers.list.isEmpty ? "Angebote aus deinen Märkten" : "Wo was kaufen") { Router.shared.open(.angebote) }.buttonStyle(HUDButtonStyle())
             if open > 0 { ShareLink(item: plans.shareText) { Text("Liste teilen") }.buttonStyle(HUDButtonStyle(filled: true)) }
             Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HUDButtonStyle())
             if plans.week == nil { Button("Woche planen") { Router.shared.open(.essensplan) }.buttonStyle(HUDButtonStyle()) }
@@ -492,15 +500,35 @@ struct ShoppingView: View {
 
     private func add() { plans.addOwn(text); text = "" }
 
-    private func row(_ name: String, _ amount: String, _ done: Bool, action: @escaping () -> Void) -> some View {
+    /// Was davon noch im Vorrat ist und wo es gerade im Angebot ist
+    private func hint(_ name: String) -> String {
+        let have = Pantry.has(name, pantry.state).map { $0.amount.isEmpty ? "Noch im Vorrat" : "Noch im Vorrat: \($0.amount)" }
+        return [have, Offers.best(name, offers.list).map { Offers.line($0) }].compactMap { $0 }.joined(separator: "\n")
+    }
+}
+
+/// Zeile zum Abhaken. `note`: zweite, kleinere Zeile. `strike`: Erledigtes durchstreichen, bei einer Auswahl nicht.
+struct CheckRow: View {
+    let name: String
+    var amount = ""
+    let done: Bool
+    var note = ""
+    var strike = true
+    let action: () -> Void
+    @Environment(\.palette) private var pal
+    var body: some View {
         Button(action: action) {
             HStack(spacing: 12) {
                 Image(systemName: done ? "checkmark.circle.fill" : "circle").font(.system(size: 23)).foregroundColor(done ? Hue.of(Hue.food, pal) : Palette.dim)
-                Text(name).font(HUDFont.body(17)).foregroundColor(Palette.text).strikethrough(done).multilineTextAlignment(.leading)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(name).font(HUDFont.body(17)).foregroundColor(Palette.text).strikethrough(done && strike).multilineTextAlignment(.leading)
+                    if !note.isEmpty { Text(note).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true) }
+                }
+                .padding(.vertical, note.isEmpty ? 0 : 6)
                 Spacer(minLength: 8)
                 if !amount.isEmpty { Text(amount).font(HUDFont.body(16)).foregroundColor(Palette.dim) }
             }
-            .frame(minHeight: 48).opacity(done ? 0.5 : 1).contentShape(Rectangle())
+            .frame(minHeight: 48).opacity(done && strike ? 0.5 : 1).contentShape(Rectangle())
         }
         .buttonStyle(.plain).accessibilityAddTraits(done ? .isSelected : [])
     }

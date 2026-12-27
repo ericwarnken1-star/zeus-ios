@@ -90,13 +90,16 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         done([.banner, .sound, .list])
     }
 
-    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. Medikamente: Seite öffnen, abhaken oder später erinnern
+    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. „Bald aufbrauchen“: den Vorrat. Medikamente: Seite öffnen, abhaken oder später erinnern
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive r: UNNotificationResponse, withCompletionHandler done: @escaping () -> Void) {
         let id = r.notification.request.identifier
         // Erst fertig melden, wenn das Abhaken gespeichert ist: iOS beendet die App sonst womöglich vorher
         if MedReminder.handles(id) { Task { @MainActor in await MedReminder.handle(r); done() }; return }
         if id.hasPrefix(BPReminder.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
             Task { @MainActor in Router.shared.show(.blutdruck) }
+        }
+        if id.hasPrefix(Pantry.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            Task { @MainActor in Router.shared.show(.vorrat) }
         }
         done()
     }

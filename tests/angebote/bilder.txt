@@ -1,0 +1,11 @@
+angebote-maerkte -screen angebote-maerkte -angebote.plz 99423 -zeus.design glas
+angebote-pruefen -screen angebote-pruefen -zeus.design glas
+angebote-wo -screen angebote -zeus.design glas
+angebote-wo-unten -screen angebote -zeus.design glas -scroll.y 900
+angebote-einkauf -screen angebote-einkauf -zeus.design glas
+angebote-vorrat -screen vorrat -zeus.design glas
+angebote-vorrat-unten -screen vorrat -zeus.design glas -scroll.y 900
+angebote-datum -screen vorrat-datum -zeus.design glas
+angebote-wo-hell -screen angebote -zeus.design hell
+angebote-vorrat-hell -screen vorrat -zeus.design hell
+angebote-vorrat-cyber -screen vorrat -zeus.design cyber
