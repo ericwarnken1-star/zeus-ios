@@ -273,8 +273,10 @@ final class Router: ObservableObject {
         else if let d = Dest(rawValue: key) { homePath = []; morePath = []; open(d) }
     }
 
-    /// Aus einer Mitteilung heraus öffnen. Ist die Seite schon offen, bleibt sie stehen.
-    func show(_ d: Dest) { if (tab == 4 ? morePath : tab == 0 ? homePath : []).last != d { open(d) } }
+    /// Aus einer Mitteilung heraus öffnen. Ist die Seite schon offen, bleibt sie stehen. Eine offene Wochen-Story läge darüber, darum geht sie zuerst zu.
+    func show(_ d: Dest) {
+        WeekUi.shared.close { if (self.tab == 4 ? self.morePath : self.tab == 0 ? self.homePath : []).last != d { self.open(d) } }
+    }
 
     static func recentInfo(_ key: String) -> (title: String, symbol: String, color: Color) {
         switch key {

@@ -185,9 +185,20 @@ final class WeekUi: ObservableObject {
     /// Mitteilung angetippt
     nonisolated static func handles(_ id: String) -> Bool { id == "zeus.plan." + noteId }
     func fromNote() {
-        // Während eines Trainings nichts darüberlegen, die Seite wartet dahinter
-        play = Router.shared.cover == nil
-        Router.shared.show(.woche)
+        close {
+            // Während eines Trainings nichts darüberlegen, die Seite wartet dahinter
+            self.play = Router.shared.cover == nil
+            Router.shared.show(.woche)
+        }
+    }
+    /// Offene Story schließen und erst danach weitermachen: iOS zeigt nichts Neues, solange sie noch hinausgleitet
+    func close(_ then: @escaping @MainActor () -> Void) {
+        guard open != nil else { then(); return }
+        open = nil
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 600_000_000)
+            then()
+        }
     }
 
     // MARK: Rechnen

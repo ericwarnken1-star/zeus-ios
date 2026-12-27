@@ -145,11 +145,13 @@ extension Cloud {
         if p.my_kudos { _ = try? await raw("/rest/v1/feed_kudos?post_id=eq.\(p.id)&user_id=eq.\(me)", method: "DELETE") }
         else { _ = try? await raw("/rest/v1/feed_kudos", method: "POST", body: ["post_id": p.id], prefer: "return=minimal") }
     }
-    func comments(_ p: FeedPost) async -> [FeedComment] {
-        await decode([FeedComment].self, "/rest/v1/feed_comments?post_id=eq.\(p.id)&select=id,user_id,body,created_at&order=created_at.asc") ?? []
+    /// nil: Der Server war nicht zu erreichen
+    func comments(_ p: FeedPost) async -> [FeedComment]? {
+        await decode([FeedComment].self, "/rest/v1/feed_comments?post_id=eq.\(p.id)&select=id,user_id,body,created_at&order=created_at.asc")
     }
-    func comment(_ p: FeedPost, _ text: String) async {
-        _ = try? await raw("/rest/v1/feed_comments", method: "POST", body: ["post_id": p.id, "body": String(text.prefix(500))], prefer: "return=minimal")
+    /// false: nicht angekommen
+    func comment(_ p: FeedPost, _ text: String) async -> Bool {
+        (try? await raw("/rest/v1/feed_comments", method: "POST", body: ["post_id": p.id, "body": String(text.prefix(500))], prefer: "return=minimal")) != nil
     }
     func deletePost(_ p: FeedPost) async { _ = try? await raw("/rest/v1/feed_posts?id=eq.\(p.id)", method: "DELETE") }
 
@@ -300,6 +302,8 @@ struct CommentsView: View {
     @Environment(\.dismiss) var dismiss
     @State private var items: [FeedComment] = []
     @State private var text = ""
+    @State private var note = ""
+    @State private var sending = false
 
     var body: some View {
         ZStack {
@@ -312,7 +316,7 @@ struct CommentsView: View {
                 }
                 ScrollView {
                     VStack(alignment: .leading, spacing: 8) {
-                        if items.isEmpty { EmptyNote("Noch keine Kommentare.") }
+                        if items.isEmpty && note.isEmpty { EmptyNote("Noch keine Kommentare.") }
                         ForEach(items.filter { !Moderation.shared.isBlocked($0.user_id) }) { c in
                             Panel {
                                 VStack(alignment: .leading, spacing: 2) {
@@ -327,18 +331,34 @@ struct CommentsView: View {
                         }
                     }
                 }
+                if !note.isEmpty { Text(note).font(HUDFont.body(14)).foregroundColor(Palette.amber).fixedSize(horizontal: false, vertical: true) }
                 HStack {
                     TextField("Kommentar schreiben …", text: $text).textFieldStyle(HUDFieldStyle())
-                    Button("Senden") {
-                        let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
-                        guard !t.isEmpty else { return }
-                        text = ""
-                        Task { await cloud.comment(post, t); items = await cloud.comments(post) }
-                    }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 110)
+                    Button("Senden") { Task { await send() } }
+                        .buttonStyle(HUDButtonStyle(filled: true)).frame(width: 110).disabled(sending)
                 }
             }.padding(16)
         }
-        .task { items = await cloud.comments(post) }
+        .task { await load() }
+    }
+
+    private func load() async {
+        if let new = await cloud.comments(post) { items = new; note = "" }
+        else { note = "Die Kommentare ließen sich nicht laden. Prüfe deine Internetverbindung." }
+    }
+
+    /// Der Text bleibt stehen, bis der Kommentar wirklich angekommen ist
+    private func send() async {
+        let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !t.isEmpty, !sending else { return }
+        sending = true
+        defer { sending = false }
+        guard await cloud.comment(post, t) else {
+            note = "Der Kommentar ist nicht angekommen. Dein Text steht noch da. Prüfe deine Internetverbindung oder kürze ihn etwas."
+            return
+        }
+        text = ""
+        await load()
     }
 }
 
