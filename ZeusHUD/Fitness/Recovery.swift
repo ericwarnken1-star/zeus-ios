@@ -49,7 +49,9 @@ enum Recovery {
 
     /// Belastung nach TRIMP: Minuten pro Pulszone gewichtet, auf 0–21 skaliert (wie bei Whoop)
     static func strain(hr: [Sample], on day: Date, maxHR: Int) -> Double {
-        let pts = hr.filter { cal.isDate($0.t, inSameDayAs: day) }.sorted { $0.t < $1.t }
+        // Mit festen Grenzen statt Kalender je Wert: der Verlauf kann Hunderttausende Werte haben
+        let from = cal.startOfDay(for: day), to = cal.date(byAdding: .day, value: 1, to: from)!
+        let pts = hr.filter { $0.t >= from && $0.t < to }.sorted { $0.t < $1.t }
         guard pts.count > 1 else { return 0 }
         var trimp = 0.0
         for i in 1..<pts.count {
@@ -65,7 +67,7 @@ enum Recovery {
         var d = DayScores()
         let today = cal.startOfDay(for: Date())
         // Schlaf: Nacht, die heute endet
-        let nights = Dictionary(grouping: h.sleep, by: \.night)
+        let nights = Dictionary(grouping: h.sleep.filter { $0.end > today.addingTimeInterval(-20 * 86_400) }, by: \.night)
         let beds = nights.filter { $0.key < today && $0.key > today.addingTimeInterval(-14 * 86_400) }
             .compactMap { $0.value.filter { $0.stage != .awake }.map(\.start).min() }.map(minutes)
         let usualBed = beds.count >= 3 ? beds.reduce(0, +) / Double(beds.count) : nil

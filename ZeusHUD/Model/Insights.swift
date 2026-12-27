@@ -56,6 +56,7 @@ enum InsightEngine {
                 d.sleepHours[night] = (m[.deep] ?? 0) + (m[.light] ?? 0) + (m[.rem] ?? 0)
                 d.deepHours[night] = m[.deep]; d.remHours[night] = m[.rem]; d.awakeHours[night] = m[.awake]
             }
+            if d.spo2.isEmpty { d.spo2 = health.spo2.map { ($0.day, $0.value) } }
         }
         return d
     }
@@ -137,14 +138,15 @@ enum InsightEngine {
                 let ch = (s - p) / p * 100
                 t = ch >= 0 ? " (+\(Int(ch)) % zur Vorwoche)" : " (\(Int(ch)) % zur Vorwoche)"
             }
+            let n = Int(s).formatted(.number.locale(german))
             if s < 5000 {
-                out.append(Insight(level: .warn, area: "Aktivität", title: "Wenig Bewegung: Ø \(Int(s)) Schritte\(t)",
+                out.append(Insight(level: .warn, area: "Aktivität", title: "Wenig Bewegung: Ø \(n) Schritte\(t)",
                     text: "Ziel sind etwa 7.000–10.000 Schritte. Schon 2 kurze Spaziergänge von 15 Minuten bringen dich deutlich näher."))
             } else if s < 8000 {
-                out.append(Insight(level: .info, area: "Aktivität", title: "Ø \(Int(s)) Schritte\(t)",
+                out.append(Insight(level: .info, area: "Aktivität", title: "Ø \(n) Schritte\(t)",
                     text: "Solide. Mit Treppe statt Aufzug und einem Spaziergang nach dem Essen schaffst du die 8.000."))
             } else {
-                out.append(Insight(level: .good, area: "Aktivität", title: "Sehr aktiv: Ø \(Int(s)) Schritte\(t)", text: "Stark, weiter so."))
+                out.append(Insight(level: .good, area: "Aktivität", title: "Sehr aktiv: Ø \(n) Schritte\(t)", text: "Stark, weiter so."))
             }
         }
 

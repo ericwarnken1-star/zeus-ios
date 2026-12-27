@@ -94,6 +94,7 @@ struct MenuView: View {
     @Environment(\.palette) var pal
     @AppStorage("menu.list") private var asList = false
     @State private var scores = DayScores()
+    @State private var trainings: [LoggedWorkout] = []
     @State private var search = false
 
     var body: some View {
@@ -103,10 +104,11 @@ struct MenuView: View {
             let list = asList || !fits
             VStack(spacing: 0) {
                 header(list: list, toggle: fits).frame(height: 60)
-                if list { MenuList(scores: scores) } else { MenuWheel(scores: scores) }
+                if list { MenuList(scores: scores, trainings: trainings) } else { MenuWheel(scores: scores, trainings: trainings) }
             }
         }
         .onAppear {
+            trainings = WorkoutLog.all().filter { $0.start > Date().addingTimeInterval(-7 * 86_400) }
             scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
         }
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
@@ -138,11 +140,12 @@ struct MenuView: View {
 
 private struct MenuList: View {
     let scores: DayScores
+    let trainings: [LoggedWorkout]
     var body: some View {
         ScrollView {
             VStack(spacing: 14) {
                 ForEach(MenuArea.allCases) { a in
-                    MenuCard(area: a, scores: scores, fill: false)
+                    MenuCard(area: a, scores: scores, trainings: trainings, fill: false)
                         .background(GlassBackground(shape: menuCardShape, moving: true))
                         .contentShape(menuCardShape)
                         .onTapGesture { Router.shared.open(a.open) }
@@ -161,6 +164,7 @@ private final class DialNow { var pos = 0.0 }
 
 private struct MenuWheel: View {
     let scores: DayScores
+    let trainings: [LoggedWorkout]
     /// Welche Karte vorn steht, bleibt beim Wechsel des Reiters erhalten
     @SceneStorage("menu.pos") private var saved = 0
     @Environment(\.accessibilityReduceMotion) private var still
@@ -171,12 +175,12 @@ private struct MenuWheel: View {
     @State private var tick = 0
     private let haptic = UISelectionFeedbackGenerator()
 
-    init(scores: DayScores) { self.scores = scores }
+    init(scores: DayScores, trainings: [LoggedWorkout]) { self.scores = scores; self.trainings = trainings }
 
     var body: some View {
         GeometryReader { g in
             let hubY = Self.hubY(g.size)
-            DialStage(pos: pos, size: g.size, scores: scores, now: now, turnTo: bring)
+            DialStage(pos: pos, size: g.size, scores: scores, trainings: trainings, now: now, turnTo: bring)
                 .contentShape(Rectangle())
                 .highPriorityGesture(drag(width: g.size.width, hubY: hubY))
                 .accessibilityElement(children: .contain)
@@ -225,6 +229,7 @@ private struct DialStage: View, Animatable {
     var pos: Double
     let size: CGSize
     let scores: DayScores
+    let trainings: [LoggedWorkout]
     let now: DialNow
     let turnTo: (Int) -> Void
 
@@ -278,7 +283,7 @@ private struct DialStage: View, Animatable {
 
     private func card(_ a: MenuArea, d: Double, front: Bool, height: CGFloat) -> some View {
         let r = d * Dial.step * .pi / 180, side = min(1, abs(d))
-        return MenuCard(area: a, scores: scores, fill: true)
+        return MenuCard(area: a, scores: scores, trainings: trainings, fill: true)
             .allowsHitTesting(front)       // seitliche Karten drehen sich beim Antippen nur nach vorn
             .frame(width: Dial.cardW, height: height)
             .background(GlassBackground(shape: menuCardShape, moving: true))
@@ -357,8 +362,11 @@ private struct MenuCard: View {
     @ObservedObject private var plans = Plans.shared
     @ObservedObject private var cloud = Cloud.shared
     @ObservedObject private var mood = Wellness.shared
+    @ObservedObject private var bp = BPDiary.shared
+    /// Trainings der letzten 7 Tage
+    private let trainings: [LoggedWorkout]
 
-    init(area: MenuArea, scores: DayScores, fill: Bool) { self.area = area; self.scores = scores; self.fill = fill }
+    init(area: MenuArea, scores: DayScores, trainings: [LoggedWorkout], fill: Bool) { self.area = area; self.scores = scores; self.trainings = trainings; self.fill = fill }
 
     var body: some View {
         let v = value
@@ -442,8 +450,12 @@ private struct MenuCard: View {
             return MenuValue(value: w.steps == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
                              fraction: Double(steps) / Double(max(1, goal)), week: weekSteps)
         case .training:
-            if let n = plans.next { return MenuValue(value: n.title, sub: "Als Nächstes in deinem Plan", fraction: plans.active.map { plans.progress($0) }) }
-            return MenuValue(value: "Loslegen", sub: "Sportart wählen oder Plan starten")
+            let week = trainings, min = Int(week.reduce(0) { $0 + $1.seconds } / 60)
+            // Der Plan gehört zu Pro, ohne steht hier nur, was schon trainiert ist
+            let next = Pro.shared.allows(.plan) ? plans.next?.title : nil
+            return MenuValue(value: "\(week.count)", unit: week.count == 1 ? "Training in 7 Tagen" : "Trainings in 7 Tagen",
+                             sub: next.map { "Als Nächstes: \($0)" } ?? (min > 0 ? "\(min / 60) Std. \(min % 60) Min. insgesamt" : "Tippen und loslegen"),
+                             week: perDay(week.map { ($0.start, $0.seconds / 60) }))
         case .essen:
             let k = food.totals(on: Date()).kcal
             return MenuValue(value: Int(k).formatted(), unit: "von \(Int(food.goals.kcal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, food.goals.kcal))
@@ -455,7 +467,8 @@ private struct MenuCard: View {
             return MenuValue(value: w.bpm.map(String.init) ?? "--", unit: "bpm", sub: sub.joined(separator: " · "), trace: w.liveHR.suffix(60).map(\.v))
         case .wohl:
             if let m = mood.todayMood { return MenuValue(value: ["😞", "🙁", "😐", "🙂", "😄"][min(4, max(0, m.mood - 1))], sub: "Deine Stimmung heute") }
-            return MenuValue(value: "Wie geht’s dir?", sub: "Stimmung eintragen")
+            if let e = bp.entries.last { return MenuValue(value: "\(e.sys)/\(e.dia)", unit: "mmHg", sub: "Blutdruck vom \(e.date.formatted(.dateTime.day().month(.wide).locale(german)))") }
+            return MenuValue(value: "Wie geht’s dir?", sub: "Stimmung oder Blutdruck eintragen")
         case .coach:
             return MenuValue(value: "Frag den Coach", sub: "Training, Schlaf und Ernährung")
         case .freunde:
@@ -463,18 +476,26 @@ private struct MenuCard: View {
             let n = cloud.friends.filter { !$0.pending }.count, open = cloud.friends.filter { $0.pending && $0.incoming }.count
             return MenuValue(value: "\(n)", unit: n == 1 ? "Freund" : "Freunde", sub: open > 0 ? "\(open) offene Anfrage\(open > 1 ? "n" : "")" : "Feed, Duelle und Live")
         case .app:
-            return MenuValue(value: AppDesign.current.label, unit: "Design", sub: "Konto, Sicherung und Datenschutz")
+            // Ohne Verkauf auf dem iPhone wäre „DigiFit Free“ nur verwirrend
+            return MenuValue(value: AppDesign.current.label, unit: "Design", sub: !Pro.salesEnabled ? "Konto, Sicherung und Datenschutz" : Pro.shared.isPro ? "DigiFit Pro ist aktiv" : "Du nutzt DigiFit Free")
         }
     }
 
     private var weekSteps: [Double] {
+        var out = perDay(w.history.steps.map { ($0.t, Double($0.steps)) })
+        out[6] = max(out[6], Double(w.steps ?? 0))
+        return out
+    }
+
+    /// Summe je Tag für die letzten 7 Tage, heute zuletzt
+    private func perDay(_ items: [(Date, Double)]) -> [Double] {
         let cal = Calendar.current, today = cal.startOfDay(for: Date())
         var out = [Double](repeating: 0, count: 7)
-        for b in w.history.steps {
-            let ago = cal.dateComponents([.day], from: cal.startOfDay(for: b.t), to: today).day ?? 99
-            if (0...6).contains(ago) { out[6 - ago] += Double(b.steps) }
+        // Älteres gleich weglassen, der Verlauf kann lang sein
+        for (t, v) in items where t > today.addingTimeInterval(-8 * 86_400) {
+            let ago = cal.dateComponents([.day], from: cal.startOfDay(for: t), to: today).day ?? 99
+            if (0...6).contains(ago) { out[6 - ago] += v }
         }
-        out[6] = max(out[6], Double(w.steps ?? 0))
         return out
     }
 }

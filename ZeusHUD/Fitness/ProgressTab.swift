@@ -15,6 +15,8 @@ struct ProgressTab: View {
     @State private var shareImage: UIImage?
     @State private var showShare = false
     @State private var showAccount = false
+    @State private var week: [WeeklySummary.Line] = []
+    @State private var records: [Records.Item] = []
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -76,6 +78,9 @@ struct ProgressTab: View {
     private func recompute() {
         scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,
                                   hrv: (today: hrv.0, base: hrv.1), healthResting: healthResting)
+        // Einmal je Minute reicht, beide gehen durch den ganzen Verlauf
+        week = WeeklySummary.build(history: w.history, live: w.live)
+        records = Records.shared.all(history: w.history, live: w.live)
         if (scores.sleepHours ?? 0) >= 7 { Badges.shared.record(.sleep) }
         if notes.bedtime, let b = scores.bedtime {
             let remind = b.addingTimeInterval(-30 * 60)
@@ -109,7 +114,7 @@ struct ProgressTab: View {
     }
 
     private var weekCard: some View {
-        let lines = WeeklySummary.build(history: w.history, live: w.live)
+        let lines = week
         return Panel {
             VStack(alignment: .leading, spacing: 6) {
                 if lines.isEmpty { Text("Noch keine Daten für einen Wochenvergleich.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
@@ -129,7 +134,7 @@ struct ProgressTab: View {
     }
 
     private var recordsCard: some View {
-        let items = Records.shared.all(history: w.history, live: w.live)
+        let items = records
         return Panel {
             VStack(alignment: .leading, spacing: 6) {
                 if items.isEmpty { Text("Noch keine Rekorde. Die kommen von selbst.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }

@@ -141,6 +141,12 @@ final class HomeStore: ObservableObject {
         if pages.isEmpty { pages = [[]] }
     }
 
+    /// Zugriff über die Kennung: der Platz kann sich ändern oder wegfallen, während der Ordner noch zu sehen ist
+    func binding(_ item: HomeItem) -> Binding<HomeItem> {
+        Binding(get: { self.locate(item.id).map { self.pages[$0.0][$0.1] } ?? item },
+                set: { v in if let l = self.locate(item.id) { self.pages[l.0][l.1] = v } })
+    }
+
     func locate(_ id: UUID) -> (Int, Int)? {
         for p in pages.indices { if let i = pages[p].firstIndex(where: { $0.id == id }) { return (p, i) } }
         return nil
@@ -218,7 +224,7 @@ struct HomeTab: View {
                 }
                 .overlay(alignment: .bottom) { dots.padding(.bottom, covered) }
                 if let f = openFolder, let loc = store.locate(f) {
-                    FolderOverlay(item: $store.pages[loc.0][loc.1], editing: editing) { withAnimation(.spring(response: 0.35)) { openFolder = nil } }
+                    FolderOverlay(item: store.binding(store.pages[loc.0][loc.1]), editing: editing) { withAnimation(.spring(response: 0.35)) { openFolder = nil } }
                         .transition(.opacity.combined(with: .scale(scale: 0.9)))
                 }
             }
@@ -251,7 +257,7 @@ struct HomeTab: View {
                 Button { adding = true } label: {
                     Image(systemName: "plus").font(.system(size: TextScale.f * 17, weight: .bold)).frame(width: 44, height: 44)
                         .background(GlassBackground(shape: Circle()))
-                }
+                }.accessibilityLabel("Etwas hinzufügen")
                 Spacer()
                 Menu {
                     Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.undoable("Startseite zurückgesetzt") { store.resetToDefault() }; page = 0 } }
@@ -419,6 +425,7 @@ struct HomeCell: View {
                             .frame(width: 24, height: 24).background(Circle().fill(Color(white: 0.88)))
                             .shadow(radius: 2)
                     }
+                    .accessibilityLabel("Von der Startseite entfernen")
                     .offset(x: item.isIcon ? 6 : 0, y: -4)
                     .transition(.scale)
                 }
@@ -619,7 +626,7 @@ struct FolderOverlay: View {
                                     } label: {
                                         Image(systemName: "minus").font(.system(size: TextScale.f * 11, weight: .heavy)).foregroundColor(.black)
                                             .frame(width: 22, height: 22).background(Circle().fill(Color(white: 0.88)))
-                                    }.offset(x: 8, y: -4)
+                                    }.accessibilityLabel("\(d.title) aus dem Ordner nehmen").offset(x: 8, y: -4)
                                 }
                             }
                     }

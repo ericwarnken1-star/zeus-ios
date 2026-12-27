@@ -460,7 +460,7 @@ struct ReportMenu: View {
                     Button(role: .destructive) { askBlock = true } label: { Label("Nutzer blockieren", systemImage: "hand.raised") }
                 }
             } label: {
-                Image(systemName: "ellipsis.circle").font(.system(size: 18)).foregroundColor(Palette.dim).padding(4)
+                Image(systemName: "ellipsis.circle").font(.system(size: 18)).foregroundColor(Palette.dim).padding(4).accessibilityLabel("Melden oder blockieren")
             }
             .confirmationDialog("Warum meldest du das?", isPresented: $askReason, titleVisibility: .visible) {
                 ForEach(Self.reasons, id: \.self) { r in
