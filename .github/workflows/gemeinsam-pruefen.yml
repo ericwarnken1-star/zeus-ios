@@ -67,10 +67,17 @@ jobs:
           { echo 'struct CBUUID: Hashable { init(string: String) {} }'; sed '/^import CoreBluetooth/d' ZeusHUD/BLE/FitCloudProtocol.swift; } > FC.swift
           swiftc FC.swift ZeusHUD/Model/Models.swift ZeusHUD/BLE/AlarmSync.swift tests/wecker/main.swift -o wecker && ./wecker
   iphone:   # App bauen, Bilder machen, echten ersten Start durchspielen
+    name: iphone ${{ matrix.art }} (${{ matrix.os }})
     strategy:
       fail-fast: false
-      matrix:
-        os: [macos-15, macos-15-intel]   # GitHub teilt nicht immer jede Mac-Art zu, eine reicht
+      matrix:   # GitHub teilt nicht immer jede Mac-Art zu. Von „neu“ und „alt“ arbeitet je der erste, der einen Mac bekommt.
+        include:
+          # neu: Xcode 26 oder 27 wie bei Codemagic für den App Store, mit dem Glas-Aussehen von iOS 26
+          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
+          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
+          # alt: Xcode 16.4 mit iOS 18
+          - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder-neu.txt}
+          - {os: macos-15-intel, art: alt, bilder: tests/gemeinsam/bilder-neu.txt}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 200
     permissions:
@@ -81,7 +88,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '[.jobs[] | select((.name | startswith("iphone")) and (.name | contains("(${{ matrix.os }})") | not) and (.steps | length > 1) and (.status == "in_progress" or .conclusion == "success"))] | length' || echo 0)
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '[.jobs[] | select((.name | startswith("iphone ${{ matrix.art }} (")) and (.name | contains("(${{ matrix.os }})") | not) and (.steps | length > 1) and (.status == "in_progress" or .conclusion == "success"))] | length' || echo 0)
           echo "andere Macs bei der Arbeit: $n"
           if [ "$n" != 0 ]; then echo "SCHON=ja" >> "$GITHUB_ENV"; fi
       - uses: actions/checkout@v4
@@ -91,7 +98,7 @@ jobs:
         run: |
           swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
           ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
-      - run: BILDER=tests/gemeinsam/bilder-neu.txt scripts/design-bilder.sh   # nur die neuen Seiten, alle stehen in bilder.txt
+      - run: BILDER=${{ matrix.bilder }} scripts/design-bilder.sh   # alle Seiten stehen in bilder.txt
         if: env.SCHON != 'ja'
       - run: tests/start/simulator.sh
         if: env.SCHON != 'ja'
