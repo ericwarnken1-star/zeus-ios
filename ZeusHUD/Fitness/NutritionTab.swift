@@ -249,18 +249,17 @@ struct AddFoodView: View {
                 }
             }
             if BarcodeScanner.isAvailable {
-                Button("▦ Barcode scannen") { scanning = true }.buttonStyle(HUDButtonStyle(filled: true))
+                Button { scanning = true } label: { Label("Barcode scannen", systemImage: "barcode.viewfinder") }.buttonStyle(HUDButtonStyle(filled: true))
             }
-            Button("📸 Foto: Kalorien schätzen (KI)") { photo = true }.buttonStyle(HUDButtonStyle(filled: true))
+            Button { photo = true } label: { Label("Foto: Kalorien schätzen (KI)", systemImage: "camera.fill") }.buttonStyle(HUDButtonStyle(filled: true))
             HStack {
                 TextField("Lebensmittel suchen …", text: $query).textFieldStyle(HUDFieldStyle()).onSubmit(search)
                 Button("Suchen", action: search).buttonStyle(HUDButtonStyle()).frame(width: 110)
             }
             if busy { ProgressView().tint(pal.accent) }
             if !note.isEmpty { Text(note).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-            ForEach(Array(results.enumerated()), id: \.offset) { _, p in row(p) }
-            Label2(text: "Grundnahrungsmittel")
-            ForEach(Array(NutritionStore.basics.enumerated()), id: \.offset) { _, p in row(p) }
+            if !results.isEmpty { foods("Gefunden", results) }
+            foods("Grundnahrungsmittel", NutritionStore.basics)
             DisclosureGroup {
                 VStack(spacing: 6) {
                     TextField("Name", text: $mName).textFieldStyle(HUDFieldStyle())
@@ -274,6 +273,18 @@ struct AddFoodView: View {
                     }.buttonStyle(HUDButtonStyle())
                 }
             } label: { Text("Selbst eingeben").font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+        }
+    }
+
+    private func foods(_ title: String, _ list: [NutritionStore.Product]) -> some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 4) {
+                Label2(text: title)
+                ForEach(Array(list.enumerated()), id: \.offset) { i, p in
+                    if i > 0 { Divider().opacity(0.5) }
+                    row(p)
+                }
+            }
         }
     }
 

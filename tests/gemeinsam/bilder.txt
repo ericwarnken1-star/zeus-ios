@@ -7,6 +7,9 @@ essen-neu -screen essen-neu -zeus.design glas
 essen-menge -screen essen-menge -zeus.design glas
 essen-neu-hell -screen essen-neu -zeus.design hell
 essen-menge-cyber -screen essen-menge -zeus.design cyber
+design-gym -screen gym -zeus.design glas
+design-herzen -screen design -zeus.design hell -scroll.y 900
+anl-liste-hell -screen anleitungen -zeus.design hell
 plan-essen -zeus.tab 2 -zeus.design glas
 plan-plan -screen essensplan -zeus.design glas
 plan-vorlieben -screen vorlieben -zeus.design glas

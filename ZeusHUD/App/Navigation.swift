@@ -516,7 +516,10 @@ struct DesignView: View {
                                 VStack(spacing: 4) {
                                     Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
                                         .overlay(Circle().stroke(Color.white, lineWidth: s == style ? 3 : 0))
-                                    Text(free ? s.label.capitalized : "🔒 L\(XP.unlockLevel(s))").font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
+                                    HStack(spacing: 3) {
+                                        if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)).accessibilityLabel("Gesperrt bis") }
+                                        Text(free ? s.label.capitalized : "L\(XP.unlockLevel(s))")
+                                    }.font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
                                 }.opacity(free ? 1 : 0.45)
                             }.buttonStyle(.plain)
                         }

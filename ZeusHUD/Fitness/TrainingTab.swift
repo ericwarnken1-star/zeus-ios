@@ -265,7 +265,7 @@ struct GymView: View {
                             Spacer()
                             Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                         }
-                        Button("📷 Foto machen") { camera = true }.buttonStyle(HUDButtonStyle(filled: true))
+                        Button { camera = true } label: { Label("Foto machen", systemImage: "camera.fill") }.buttonStyle(HUDButtonStyle(filled: true))
                         if let photo {
                             Image(uiImage: photo).resizable().scaledToFit().frame(maxHeight: 200).clipShape(ChamferShape())
                             if busy { ProgressView().tint(pal.accent) }
