@@ -181,6 +181,8 @@ final class Pantry: ObservableObject {
         if Task.isCancelled { return }
         c.removePendingNotificationRequests(withIdentifiers: (0..<Self.ahead).map { "\(Self.prefix)\($0)" })
         for (i, r) in list.enumerated() {
+            // Hat sich der Vorrat inzwischen geändert, plant schon der nächste Durchlauf mit dem neuen Stand
+            if Task.isCancelled { return }
             guard let p = IsoDay.parts(r.day) else { continue }
             let when = DateComponents(year: p.y, month: p.m, day: p.d, hour: remindMinute / 60, minute: remindMinute % 60)
             guard let at = Calendar(identifier: .gregorian).date(from: when), at > Date() else { continue }
