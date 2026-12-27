@@ -300,6 +300,7 @@ struct MealPrefsView: View {
                         }
                     }
                 }
+                MealNote(text: "Davor warnt DigiFit auch, wenn du Produkte scannst oder suchst.", size: 13)
             }
         }
     }

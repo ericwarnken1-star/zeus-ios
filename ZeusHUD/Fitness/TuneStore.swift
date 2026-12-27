@@ -37,14 +37,14 @@ final class TuneStore: ObservableObject {
         return Tune.training(hours: d.sleepHours, usual: Tune.usual(nights), score: d.sleepScore, readiness: d.readiness, sick: d.sick)
     }
 
-    /// Was am Tag `day` wegen harten Trainings mehr gegessen werden darf
-    func food(on day: Date = Date()) -> Tune.Extra? {
+    /// Was am Tag `day` wegen harten Trainings mehr gegessen werden darf. `log`: schon gelesene Trainings, wenn es um viele Tage geht
+    func food(on day: Date = Date(), _ log: [LoggedWorkout]? = nil) -> Tune.Extra? {
         guard saved.food else { return nil }
         let cal = Calendar.current, w = WatchManager.current?.workout, n = NutritionStore.shared
         #if targetEnvironment(simulator)
         if Self.demo, cal.isDateInToday(day) { return Tune.food([.init(start: day.addingTimeInterval(-4000), end: day, minutes: 60, kcal: 640, avgHR: 152, met: 9.8)], kg: 75, perKg: 1.6, activity: 1, age: 35) }
         #endif
-        let list = (cal.isDateInToday(day) ? WorkoutLog.today() : WorkoutLog.all()).filter { cal.isDate($0.start, inSameDayAs: day) }
+        let list = (log ?? (cal.isDateInToday(day) ? WorkoutLog.today() : WorkoutLog.all())).filter { cal.isDate($0.start, inSameDayAs: day) }
         return Tune.food(list.map { .init(start: $0.start, end: $0.end, minutes: Int($0.seconds / 60), kcal: $0.kcal, avgHR: $0.avgHR ?? 0, met: Sports.by($0.kind).met) },
                          kg: n.latestKg ?? Double(w?.weight ?? 75), perKg: n.goals.proteinPerKg, activity: BodyStore.shared.info.activity, age: w?.age ?? 30)
     }

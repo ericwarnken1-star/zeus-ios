@@ -111,7 +111,7 @@ final class BodyStore: ObservableObject {
             // Als erstes Gewicht im Verlauf, damit dort nicht „--“ steht
             if n.latestKg.map({ abs($0 - k) >= 0.1 }) ?? true { n.importWeights([WeightEntry(date: Date(), kg: k, source: "Über dich")]) }
         }
-        if take, let kcal = i.goal?.kcal { n.goals.kcal = Double(kcal) }
+        if take, let kcal = i.goal?.kcal { n.goals.kcal = Double(kcal); KcalStore.shared.answered() }
         info = BodyInfo(cm: i.cmN, male: i.male, activity: i.activity >= 0 ? i.activity : nil, aim: i.aim <= 1 ? i.aim : nil,
                         asked: info.asked || i.ageN != nil || i.kgN != nil)
         Storage.save(info, "body.json")

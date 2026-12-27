@@ -395,6 +395,7 @@ struct MoodPanel: View {
                     else { MoodChart(moods: well.moods) }
                 }
             }
+            GoodPanel()
             Panel {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Zusammenhänge")
