@@ -238,10 +238,61 @@ struct SectionTitle: View {
             .padding(.top, 8).accessibilityElement(children: .combine).accessibilityAddTraits(.isHeader)
         } else {
             // Abschnitt wie in iOS: normale Schreibweise, fett, ohne Linien
-            Text(text).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(Palette.text)
+            Text(text).font(HUDFont.ui(20, .bold)).foregroundColor(Palette.text)
                 .frame(maxWidth: .infinity, alignment: .leading).padding(.top, 12).padding(.leading, 4)
                 .accessibilityAddTraits(.isHeader)
         }
+    }
+}
+
+/// Kurzer Tipp zum Fühlen beim Eintragen und Abhaken, deutlicher beim Starten und Beenden eines Trainings.
+/// Mehrere Einträge auf einmal (z. B. eine ganze Mahlzeit) geben nur einen Tipp.
+enum Haptic {
+    private static var last = Date.distantPast
+    static func tap() { play { UIImpactFeedbackGenerator(style: .light).impactOccurred() } }
+    static func firm() { play { UIImpactFeedbackGenerator(style: .medium).impactOccurred() } }
+    static func success() { play { UINotificationFeedbackGenerator().notificationOccurred(.success) } }
+    private static func play(_ feel: @escaping @MainActor () -> Void) {
+        Task { @MainActor in
+            guard Date().timeIntervalSince(last) > 0.3 else { return }
+            last = Date()
+            feel()
+        }
+    }
+}
+
+/// Beschriftung mit Haken davor, solange `on` gilt. Als Symbol statt „✓“ im Text, damit VoiceOver nicht „Häkchen“ vorliest.
+struct CheckLabel: View {
+    let text: String
+    let on: Bool
+    init(_ text: String, _ on: Bool) { self.text = text; self.on = on }
+    var body: some View {
+        HStack(spacing: 6) {
+            if on { Image(systemName: "checkmark").accessibilityHidden(true) }
+            Text(text)
+        }
+    }
+}
+
+/// Suchfeld mit Lupe und Knopf zum Leeren
+struct SearchField: View {
+    let hint: String
+    @Binding var text: String
+    let focus: FocusState<Bool>.Binding?
+    init(_ hint: String, text: Binding<String>, focus: FocusState<Bool>.Binding? = nil) { self.hint = hint; _text = text; self.focus = focus }
+    var body: some View {
+        HStack {
+            Image(systemName: "magnifyingglass").foregroundColor(Palette.dim).accessibilityHidden(true)
+            if let focus { field.focused(focus) } else { field }
+            if !text.isEmpty {
+                Button { text = "" } label: { Image(systemName: "xmark.circle.fill").foregroundColor(Palette.dim).frame(width: 24, height: 24).contentShape(Rectangle().inset(by: -10)) }
+                    .buttonStyle(.plain).accessibilityLabel("Suche leeren")
+            }
+        }
+        .padding(12).background(GlassBackground(shape: Capsule()))
+    }
+    private var field: some View {
+        TextField(hint, text: $text).font(HUDFont.body(17)).foregroundColor(Palette.text).autocorrectionDisabled().submitLabel(.search)
     }
 }
 
@@ -295,7 +346,7 @@ struct HUDButtonStyle: ButtonStyle {
 
     private func modern(_ configuration: Configuration) -> some View {
         configuration.label
-            .font(.system(size: TextScale.f * (filled ? 17 : 15), weight: .semibold))
+            .font(HUDFont.ui(filled ? 17 : 15, .semibold))
             .multilineTextAlignment(.center).minimumScaleFactor(0.8)
             .foregroundColor(filled ? pal.onAccent : active ? pal.accent : Palette.text)
             .padding(.horizontal, 10).padding(.vertical, 6)

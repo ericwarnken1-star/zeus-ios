@@ -140,7 +140,7 @@ struct ContentView: View {
     private var liveGrid: some View {
         VStack(spacing: 10) {
             tiles
-            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "bpm", fraction: Double(w.restingHR ?? 0) / 100, symbol: "heart.fill", color: Hue.pulse)
+            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "BPM", fraction: Double(w.restingHR ?? 0) / 100, symbol: "heart.fill", color: Hue.pulse)
         }
     }
     private var tiles: some View {
@@ -185,7 +185,7 @@ struct ContentView: View {
         seg.forEach { mins[$0.stage, default: 0] += $0.end.timeIntervalSince($0.start) / 60 }
         if seg.isEmpty, let t = w.todaySleep { mins[.deep] = Double(t.deep); mins[.light] = Double(t.light) }
         let total = (mins[.deep] ?? 0) + (mins[.light] ?? 0) + (mins[.rem] ?? 0)
-        let fmt: (Double?) -> String = { m in guard let m, m > 0 else { return "--" }; return "\(Int(m) / 60)h \(String(format: "%02d", Int(m) % 60))m" }
+        let fmt: (Double?) -> String = { m in guard let m, m > 0 else { return "--" }; return sleepTime(m) }
         let df = DateFormatter(); df.dateFormat = "HH:mm"
         return Panel {
             VStack(alignment: .leading, spacing: 10) {
@@ -285,7 +285,7 @@ struct ContentView: View {
                 reminderRow("Bewegungs-Erinnerung", on: $w.moveOn, interval: $w.moveInterval, options: [30, 60, 90, 120]) { w.sendSedentary() }
                 reminderRow("Trink-Erinnerung", on: $w.drinkOn, interval: $w.drinkInterval, options: [30, 60, 90, 120]) { w.sendDrink() }
                 reminderRow("Automatische Pulsmessung", on: $w.hrMonOn, interval: $w.hrMonInterval, options: [5, 10, 30, 60]) { w.sendHrMon() }
-                Text("Aktiv von 08:00 bis 20:00 (Pulsmessung rund um die Uhr). Änderungen gehen sofort an die Uhr.")
+                Text("Die Erinnerungen laufen von 8 bis 20 Uhr, die Pulsmessung rund um die Uhr. Änderungen gehen sofort an die Uhr.")
                     .font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
         }

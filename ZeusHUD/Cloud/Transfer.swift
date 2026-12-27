@@ -220,7 +220,7 @@ private struct TransferSave: View {
                 Label2(text: "Auf dem alten iPhone: sichern")
                 PasswordField(hint: "Passwort ausdenken", text: $pw, show: show)
                 PasswordField(hint: "Passwort wiederholen", text: $again, show: show)
-                Toggle("Passwort zeigen", isOn: $show).tint(Palette.green).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                Toggle("Passwort zeigen", isOn: $show).tint(pal.accent).font(HUDFont.body(17)).foregroundColor(Palette.text)
                 if let hint { Text(hint).font(HUDFont.body(16)).foregroundColor(Palette.amber) }
                 Text("Merk dir das Passwort gut. Ohne das Passwort kommt niemand an die Daten, auch wir nicht.").font(HUDFont.body(16)).foregroundColor(Palette.text)
                 Button(busy ? "Einen Moment …" : "Datei sichern oder senden") { make() }
@@ -265,6 +265,7 @@ private struct TransferShare: UIViewControllerRepresentable {
 
 /// Datei wählen, Passwort eingeben, Inhalt bestätigen. Auch in der Einführung beim ersten Start zu sehen.
 struct TransferLoad: View {
+    @Environment(\.palette) private var pal
     @State private var file: Data?
     @State private var pw = ""
     @State private var show = false
@@ -290,7 +291,7 @@ struct TransferLoad: View {
         } else {
             Text("Datei gefunden. Gib jetzt das Passwort ein, das du dir auf dem alten iPhone ausgedacht hast.").font(HUDFont.body(16)).foregroundColor(Palette.text)
             PasswordField(hint: "Passwort", text: $pw, show: show)
-            Toggle("Passwort zeigen", isOn: $show).tint(Palette.green).font(HUDFont.body(17)).foregroundColor(Palette.text)
+            Toggle("Passwort zeigen", isOn: $show).tint(pal.accent).font(HUDFont.body(17)).foregroundColor(Palette.text)
             Button(busy ? "Einen Moment …" : "Öffnen") { open() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || pw.isEmpty)
         }
         Button(file == nil ? "Datei auswählen" : "Andere Datei auswählen") { hideKeyboard(); error = ""; picking = true }.buttonStyle(HUDButtonStyle(filled: file == nil)).disabled(busy)
@@ -333,7 +334,7 @@ struct TransferFinished: View {
             HUDBackground()
             VStack(spacing: 16) {
                 Image(systemName: "checkmark.circle.fill").font(.system(size: 64)).foregroundColor(Palette.green).accessibilityHidden(true)
-                Text("Fast fertig").font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
+                Text("Fast fertig").font(HUDFont.ui(28, .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
                 Text("Schließ DigiFit jetzt ganz und öffne es neu. Danach sind deine Daten da.").font(HUDFont.body(19)).foregroundColor(Palette.text)
                 Text("So geht es: Wisch vom unteren Rand nach oben, halte kurz an und schieb DigiFit nach oben weg. Hat dein iPhone einen runden Knopf, drück ihn zweimal.").font(HUDFont.body(17)).foregroundColor(Palette.dim)
             }

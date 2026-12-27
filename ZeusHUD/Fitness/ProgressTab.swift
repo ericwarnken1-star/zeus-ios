@@ -33,6 +33,7 @@ struct ProgressTab: View {
                         strainCard
                         sleepCard
                     }
+                    .fixedSize(horizontal: false, vertical: true)   // beide Kacheln gleich hoch
                     bedtimeCard
                     if let v = vo2 { fitnessCard(v) }
                     SectionTitle(text: "Woche im Vergleich")
@@ -87,7 +88,7 @@ struct ProgressTab: View {
         let age = w.workout.age
         let fa = Fitness.fitnessAge(vo2: v.value)
         return Panel {
-            HStack {
+            HStack(alignment: .top) {
                 VStack(alignment: .leading, spacing: 4) {
                     Label2(text: v.measured ? "VO₂max (Apple Health)" : "VO₂max (geschätzt)")
                     HStack(alignment: .firstTextBaseline, spacing: 3) {
@@ -113,9 +114,9 @@ struct ProgressTab: View {
                 if lines.isEmpty { Text("Noch keine Daten für einen Wochenvergleich.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
                 ForEach(lines) { l in
                     HStack {
-                        Text(l.title).font(HUDFont.body(15))
+                        Text(l.title).font(HUDFont.body(15)).lineLimit(1).minimumScaleFactor(0.8)
                         Spacer()
-                        Text(l.now).font(HUDFont.mono(12)).foregroundColor(Palette.text)
+                        Text(l.now).font(HUDFont.mono(12)).foregroundColor(Palette.text).lineLimit(1).fixedSize()
                         Text(l.change).font(HUDFont.mono(10))
                             .foregroundColor(l.good == nil ? Palette.dim : (l.good! ? Palette.green : Palette.amber))
                             .frame(width: 56, alignment: .trailing)
@@ -173,7 +174,7 @@ struct ProgressTab: View {
                         .font(HUDFont.body(15)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
                     HStack(spacing: 10) {
                         if let r = scores.restingHR {
-                            chip("Ruhe \(Int(r))", base: scores.restingBase.map { "Ø \(Int($0))" })
+                            chip("Ruhepuls \(Int(r))", base: scores.restingBase.map { "Ø \(Int($0))" })
                         }
                         if let v = scores.hrv {
                             chip("HRV \(Int(v))", base: scores.hrvBase.map { "Ø \(Int($0))" })
@@ -210,6 +211,7 @@ struct ProgressTab: View {
                 }.frame(height: 10)
                 Text("Ziel heute: \(Int(scores.strainTarget.lowerBound))–\(Int(scores.strainTarget.upperBound))")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                Spacer(minLength: 0)
             }
         }
     }
@@ -224,8 +226,9 @@ struct ProgressTab: View {
                 }
                 Text(scores.sleepHours.map { String(format: "%.1f h geschlafen", locale: german, $0) } ?? "keine Nacht")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                Text(String(format: "Schlafschuld 7 T: %.1f h", locale: german, scores.sleepDebt))
+                Text(String(format: "%.1f h Schlafschuld", locale: german, scores.sleepDebt))
                     .font(HUDFont.body(13)).foregroundColor(scores.sleepDebt > 5 ? Palette.amber : Palette.dim)
+                Spacer(minLength: 0)
             }
         }
     }
@@ -239,7 +242,7 @@ struct ProgressTab: View {
                     Text(scores.bedtime.map { $0.formatted(date: .omitted, time: .shortened) } ?? "--:--")
                         .font(HUDFont.display(20)).foregroundColor(Palette.text)
                 }
-                Text("Berechnet aus deiner üblichen Aufwachzeit, 8 h Schlafbedarf und deiner Schlafschuld.")
+                Text("Berechnet aus deiner üblichen Aufwachzeit, 8\u{00A0}h Schlafbedarf und deiner Schlafschuld der letzten 7 Tage.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 Toggle(isOn: $notes.bedtime) { Text("30 Minuten vorher erinnern").font(HUDFont.body(15)) }
                     .tint(pal.accent)

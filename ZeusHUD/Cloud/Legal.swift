@@ -288,7 +288,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.health) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("Gesundheitsdaten auf dem Server").font(HUDFont.body(15))
-                                    Text("Sicherung, Freunde, Ranglisten, Feed, Fluselo. Aus = es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Sicherung, Freunde, Ranglisten, Feed, Fluselo. Aus: Es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Toggle(isOn: $consent.ai) {

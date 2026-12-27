@@ -669,8 +669,8 @@ final class WatchManager: NSObject, ObservableObject {
         guard total > 60 else { return }
         if total >= 7 * 60 { Badges.shared.record(.sleep) }
         guard Notifier.shared.sleepReport else { return }
-        let f = { (x: Double?) in "\(Int(x ?? 0) / 60)h \(String(format: "%02d", Int(x ?? 0) % 60))m" }
-        Notifier.shared.postOncePerDay("Schlaf: \(total / 60)h \(String(format: "%02d", total % 60))m",
+        let f = { (x: Double?) in sleepTime(x ?? 0) }
+        Notifier.shared.postOncePerDay("Schlaf: \(sleepTime(Double(total)))",
                                        "Tief \(f(m[.deep])) · Leicht \(f(m[.light])) · REM \(f(m[.rem])) · Wach \(f(m[.awake]))",
                                        id: "sleep")
     }

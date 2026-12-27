@@ -306,8 +306,8 @@ struct FluseloWidget: View {
             VStack(spacing: 4) { figure.frame(maxHeight: .infinity); title(d, 22); line(says, 15) }.frame(maxWidth: .infinity)
         }
     }
-    private func title(_ d: FluseloDay, _ s: CGFloat) -> some View { Text(d.mood.title).font(.system(size: TextScale.f * s, weight: .bold)).foregroundColor(Palette.text) }
-    private func line(_ t: String, _ s: CGFloat) -> some View { Text(t).font(.system(size: TextScale.f * s)).foregroundColor(Palette.onGlass).multilineTextAlignment(.leading) }
+    private func title(_ d: FluseloDay, _ s: CGFloat) -> some View { Text(d.mood.title).font(HUDFont.ui(s, .bold)).foregroundColor(Palette.text) }
+    private func line(_ t: String, _ s: CGFloat) -> some View { Text(t).font(HUDFont.ui(s)).foregroundColor(Palette.onGlass).multilineTextAlignment(.leading) }
 }
 
 /// Großer Fluselo zum Antippen: hüpft, jubelt und sagt etwas

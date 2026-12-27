@@ -10,7 +10,11 @@ struct WorkoutView: View {
     @State private var about = false
     @ObservedObject private var me = BodyStore.shared
 
-    private static let zoneColors: [Int: Color] = [1: Color(hex: 0x7fa6bd), 2: Color(hex: 0x29d9ff), 3: Color(hex: 0x3dffa2), 4: Color(hex: 0xffb23d), 5: Color(hex: 0xff2e4d)]
+    /// Im hellen Design kräftigere Töne, das Neon ist auf Weiß nicht zu lesen
+    private static var zoneColors: [Int: Color] {
+        AppDesign.current.light ? [1: Color(hex: 0x5c6f7d), 2: Color(hex: 0x0071e3), 3: Palette.green, 4: Palette.amber, 5: Palette.red]
+                                : [1: Color(hex: 0x7fa6bd), 2: Color(hex: 0x29d9ff), 3: Color(hex: 0x3dffa2), 4: Color(hex: 0xffb23d), 5: Color(hex: 0xff2e4d)]
+    }
 
     var body: some View {
         ZStack {
@@ -62,7 +66,7 @@ struct WorkoutView: View {
             if !w.hasLink && !w.demo {
                 Text("Erst mit der Uhr verbinden, damit der Live-Puls kommt.").font(HUDFont.body(15)).foregroundColor(Palette.amber)
             }
-            Button("Start") { session.begin(steps: w.steps, meters: w.meters) }.buttonStyle(HUDButtonStyle(filled: true))
+            Button("Start") { Haptic.firm(); session.begin(steps: w.steps, meters: w.meters) }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 
@@ -101,8 +105,8 @@ struct WorkoutView: View {
             }
             HRChart(values: session.samples.suffix(300).map(\.v))
             HStack(spacing: 10) {
-                Button(session.paused ? "Weiter" : "Pause") { session.togglePause() }.buttonStyle(HUDButtonStyle(active: session.paused))
-                Button("Beenden & speichern") { session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
+                Button(session.paused ? "Weiter" : "Pause") { Haptic.firm(); session.togglePause() }.buttonStyle(HUDButtonStyle(active: session.paused))
+                Button("Beenden & speichern") { Haptic.success(); session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
                     .buttonStyle(HUDButtonStyle(filled: true))
             }
             AskButton(title: "Training verwerfen?", text: "Das laufende Training wird nicht gespeichert.", yes: "Verwerfen") { session.discard() } label: { Text("Verwerfen") }

@@ -678,12 +678,7 @@ struct SettingsView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    HStack {
-                        Image(systemName: "magnifyingglass").foregroundColor(Palette.dim).accessibilityHidden(true)
-                        TextField("Einstellung suchen, z. B. Schrift", text: $q).font(HUDFont.body(17)).foregroundColor(Palette.text).autocorrectionDisabled()
-                        if !q.isEmpty { Button { q = "" } label: { Image(systemName: "xmark.circle.fill").foregroundColor(Palette.dim) }.buttonStyle(.plain).accessibilityLabel("Suche leeren") }
-                    }
-                    .padding(12).background(GlassBackground(shape: Capsule()))
+                    SearchField("Einstellung suchen, z. B. Schrift", text: $q)
                     if q.trimmingCharacters(in: .whitespaces).isEmpty { areas } else { hits }
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)

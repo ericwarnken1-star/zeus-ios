@@ -104,7 +104,7 @@ struct NutritionTab: View {
                     VStack(alignment: .leading, spacing: 6) {
                         HStack(spacing: 12) {
                             IconChip(symbol: mealLook(m).symbol, color: Hue.of(mealLook(m).color, pal), size: 36)
-                            Text(m.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
+                            Text(m.label).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                             Spacer()
                             Text("\(Int(items.reduce(0) { $0 + $1.kcal }).formatted()) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             Button { adding = m } label: {
@@ -147,16 +147,16 @@ struct NutritionTab: View {
         let water = n.waterMl(on: day), f = water / max(1, n.goals.waterMl)
         return VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(comma1(water / 1000)).font(HUDFont.display(36)).foregroundColor(Palette.text)
-                Text("von \(comma1(n.goals.waterMl / 1000)) l").font(HUDFont.body(16)).foregroundColor(Palette.text.opacity(0.85))
+                Text(liters(water)).font(HUDFont.display(36)).foregroundColor(Palette.text).monospacedDigit().contentTransition(.numericText())
+                Text("von \(liters(n.goals.waterMl)) l").font(HUDFont.body(16)).foregroundColor(Palette.text.opacity(0.85))
                 Spacer()
-                Text("\(Int(f * 100)) %").font(HUDFont.display(17)).foregroundColor(Palette.text)
+                Text("\(Int(f * 100)) %").font(HUDFont.display(17)).foregroundColor(Palette.text).monospacedDigit().contentTransition(.numericText())
             }
             Spacer(minLength: 22)
             HStack(spacing: 8) {
                 ForEach([150, 250, 330, 500], id: \.self) { ml in
-                    Button { withAnimation { n.addWater(Double(ml), on: day) } } label: {
-                        Text("+\(ml)").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text)
+                    Button { Haptic.tap(); withAnimation { n.addWater(Double(ml), on: day) } } label: {
+                        Text("+\(ml)").font(HUDFont.ui(15, .semibold)).foregroundColor(Palette.text)
                             .frame(maxWidth: .infinity, minHeight: 44)
                             .background(ChamferShape(cut: 12).fill(AppDesign.current.light ? Color.white.opacity(0.75) : Color.white.opacity(0.20))).contentShape(Rectangle())
                     }
@@ -165,7 +165,7 @@ struct NutritionTab: View {
             }
             if water > 0 {
                 Button("Letzten Eintrag entfernen") { withAnimation { n.undoWater(on: day) } }
-                    .font(.system(size: TextScale.f * 15, weight: .medium)).foregroundColor(Palette.text).frame(maxWidth: .infinity, minHeight: 36).contentShape(Rectangle())
+                    .font(HUDFont.ui(15, .medium)).foregroundColor(Palette.text).frame(maxWidth: .infinity, minHeight: 36).contentShape(Rectangle())
                     .buttonStyle(SoftPress())
             }
         }
@@ -336,7 +336,7 @@ struct AddFoodView: View {
                 Text("Pro 100 g: \(Int(p.kcal)) kcal · E \(fmt(p.protein)) g · K \(fmt(p.carbs)) g · F \(fmt(p.fat)) g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 HStack {
                     TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 100)
-                    Text("g  →  \(Int(p.kcal * g / 100).formatted()) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
+                    Text("g  =  \(Int(p.kcal * g / 100).formatted()) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
                 }
                 HStack(spacing: 6) {
                     ForEach([50, 100, 150, 250], id: \.self) { v in Button("\(v) g") { grams = "\(v)" }.buttonStyle(HUDButtonStyle()) }
@@ -346,7 +346,7 @@ struct AddFoodView: View {
                     Button("Hinzufügen") {
                         let date = Calendar.current.isDateInToday(day) ? Date() : Calendar.current.date(bySettingHour: 12, minute: 0, second: 0, of: day)!
                         n.add(FoodEntry(date: date, meal: meal, name: p.name, grams: g, kcal100: p.kcal, protein100: p.protein, carbs100: p.carbs, fat100: p.fat, barcode: p.barcode))
-                        dismiss()
+                        Haptic.success(); dismiss()
                     }.buttonStyle(HUDButtonStyle(filled: true)).disabled(g <= 0)
                 }
             }

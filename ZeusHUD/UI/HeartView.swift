@@ -217,6 +217,7 @@ struct HUDRings: View {
     let beatToken: Int
     @State private var spin = false
     @State private var pulse = false
+    @Environment(\.accessibilityReduceMotion) private var calm
 
     var body: some View {
         GeometryReader { geo in
@@ -233,7 +234,7 @@ struct HUDRings: View {
                 }
                 .rotationEffect(.degrees(spin ? -360 : 0)).animation(.linear(duration: 8).repeatForever(autoreverses: false), value: spin)
                 Circle().stroke(pal.hot, lineWidth: 2).frame(width: 300, height: 300)
-                    .scaleEffect(pulse ? 1.25 : 0.7).opacity(pulse ? 0 : 0.9)
+                    .scaleEffect(pulse ? 1.25 : 0.7).opacity(pulse || calm ? 0 : 0.9)
                 if AppDesign.current.techy {
                     Text("Cardio · Scan").font(HUDFont.mono(9, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).offset(y: -164)
                 }
@@ -243,8 +244,9 @@ struct HUDRings: View {
             .frame(width: geo.size.width, height: geo.size.height)
             .shadow(color: pal.accent.opacity(0.6), radius: 3)
         }
-        .onAppear { spin = true }
+        .onAppear { spin = !calm }   // „Bewegung reduzieren“: Ringe stehen still
         .onChange(of: beatToken) { _ in
+            guard !calm else { return }
             pulse = false
             withAnimation(.easeOut(duration: 0.9)) { pulse = true }
         }

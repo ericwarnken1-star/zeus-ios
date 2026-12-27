@@ -497,8 +497,8 @@ struct WeekBanner: View {
                     HStack(spacing: 12) {
                         StoryPicture(ops: s.scenes[0], worn: buddy.worn).frame(width: 36, height: 64).clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("Deine Woche ist da").font(.system(size: TextScale.f * 17, weight: .bold))
-                            Text("\(s.cards.count) Bilder zum Ansehen und Teilen").font(.system(size: TextScale.f * 14)).opacity(0.92).lineLimit(2).multilineTextAlignment(.leading)
+                            Text("Deine Woche ist da").font(HUDFont.ui(17, .bold))
+                            Text("\(s.cards.count) Bilder zum Ansehen und Teilen").font(HUDFont.ui(14)).opacity(0.92).lineLimit(2).multilineTextAlignment(.leading)
                         }
                         Spacer(minLength: 0)
                     }

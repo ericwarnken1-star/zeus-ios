@@ -182,7 +182,7 @@ struct FoodVoiceView: View {
     }
 
     private func big(_ t: String) -> some View {
-        Text(t).font(.system(size: TextScale.f * 18, weight: .semibold)).foregroundColor(Palette.text).multilineTextAlignment(.center).frame(maxWidth: .infinity)
+        Text(t).font(HUDFont.ui(18, .semibold)).foregroundColor(Palette.text).multilineTextAlignment(.center).frame(maxWidth: .infinity)
     }
     private func note(_ t: String, _ color: Color = Palette.dim, _ size: CGFloat = 15) -> some View {
         Text(t).font(HUDFont.body(size)).foregroundColor(color).multilineTextAlignment(.center).frame(maxWidth: .infinity)
@@ -279,7 +279,7 @@ struct FoodVoiceView: View {
         return HStack(spacing: 8) {
             Button { edit = x } label: {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(x.name).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
+                    Text(x.name).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                     Text(x.amount + (x.water ? ", zählt zur Trinkmenge" : " · \(Int(x.kcal.rounded()).formatted()) kcal")).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                     if !x.likeName.isEmpty { Text("Gerechnet wie \(x.likeName)").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
                     if !x.heard.isEmpty { Text("Gesagt: „\(x.heard)“").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
@@ -310,7 +310,7 @@ struct FoodVoiceView: View {
         Panel {
             HStack(spacing: 6) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("„\(u.name)“").font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
+                    Text("„\(u.name)“").font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                     Text("Kenne ich nicht, wird nicht eingetragen").font(HUDFont.body(14)).foregroundColor(Palette.amber)
                 }.frame(maxWidth: .infinity, alignment: .leading)
                 Button("Suchen") { search = Search(id: u.id, text: u.name) }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 100)

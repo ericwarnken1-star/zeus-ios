@@ -21,7 +21,7 @@ struct RecentFoods: View {
     var body: some View {
         Panel {
             VStack(alignment: .leading, spacing: 2) {
-                Text("Zuletzt gegessen").font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
+                Text("Zuletzt gegessen").font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                 Text("Plus trägt die gleiche Menge noch einmal ein.").font(HUDFont.body(13)).foregroundColor(Palette.dim).padding(.bottom, 4)
                 ForEach(all ? list : Array(list.prefix(5))) { row($0) }
                 if list.count > 5 {

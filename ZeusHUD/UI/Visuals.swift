@@ -144,7 +144,7 @@ struct MacroBar: View {
                 Text("\(Int(value))").fontWeight(.semibold).foregroundColor(Palette.text)
                 Text(showGoal ? " / \(Int(goal)) g" : " g").foregroundColor(showGoal ? dim : Palette.text)
             }
-            .font(.system(size: TextScale.f * 12)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
+            .font(HUDFont.ui(12)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7)
             ValueBar(fraction: value / max(1, goal), color: color, height: 5)
         }
         .accessibilityElement(children: .ignore)
@@ -178,13 +178,23 @@ enum DayGoals {
         return [
             HeartGoal(label: "Schritte", value: steps.formatted(.number.locale(german)), fraction: Double(steps) / Double(max(1, StepGoal.value)), color: Hue.steps),
             HeartGoal(label: "Training", value: "\(Int(minutes)) / \(Int(trainingMinutes)) min", fraction: minutes / trainingMinutes, color: Hue.training),
-            HeartGoal(label: "Trinken", value: "\(comma1(ml / 1000)) / \(comma1(n.goals.waterMl / 1000)) l", fraction: ml / max(1, n.goals.waterMl), color: Hue.water),
+            HeartGoal(label: "Trinken", value: "\(liters(ml)) / \(liters(n.goals.waterMl)) l", fraction: ml / max(1, n.goals.waterMl), color: Hue.water),
         ]
     }
 }
 
 /// Eine Nachkommastelle mit Komma
+/// Hält „28. Dezember“ zusammen, damit ein Datum nach dem Wochentag umbricht und nicht mittendrin
+func glued(_ date: String) -> String { date.replacingOccurrences(of: ". ", with: ".\u{00A0}") }
+/// Schlafdauer überall gleich: „7 h 5 min“, unter einer Stunde „45 min“
+func sleepTime(_ minutes: Double) -> String {
+    let m = max(0, Int(minutes.rounded()))
+    return m < 60 ? "\(m) min" : "\(m / 60) h \(m % 60) min"
+}
 func comma1(_ v: Double) -> String { String(format: "%.1f", locale: german, v) }
+
+/// Milliliter als Liter: „1,2“, und wenn es genauer ist „1,25“. Sonst stünde bei 1.250 ml „1,2“ und daneben 50 %.
+func liters(_ ml: Double) -> String { let c = Int((ml / 10).rounded()); return String(format: c % 10 == 0 ? "%.1f" : "%.2f", locale: german, Double(c) / 100) }
 
 /// Herz als offene Linie: beginnt in der Kerbe oben und läuft im Uhrzeigersinn. `ring` 0 außen, 1, 2 innen.
 struct HeartLine: Shape {
@@ -239,8 +249,8 @@ struct GoalLine: View {
         HStack(spacing: 10) {
             Capsule().fill(LinearGradient(colors: [Hue.light(goal.color), goal.color], startPoint: .top, endPoint: .bottom)).frame(width: 4, height: 32 * TextScale.f)
             VStack(alignment: .leading, spacing: 1) {
-                Text(goal.label).font(.system(size: TextScale.f * 12)).foregroundColor(dim)
-                Text(goal.value).font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
+                Text(goal.label).font(HUDFont.ui(12)).foregroundColor(dim)
+                Text(goal.value).font(HUDFont.ui(15, .bold)).foregroundColor(Palette.text).monospacedDigit()
             }
             .lineLimit(1).minimumScaleFactor(0.7)
         }
@@ -279,7 +289,7 @@ struct GradientRing<C: View>: View {
                 }
                 .animation(.easeOut(duration: 0.7), value: fraction)
             }
-            center.padding(width + 3)
+            center.padding(width + 7)
         }
     }
 }
@@ -292,8 +302,8 @@ struct RingValue: View {
     var dim = Palette.dim
     var body: some View {
         VStack(spacing: 0) {
-            Text(value).font(AppDesign.current.techy ? HUDFont.display(size * 0.8, black: true) : .system(size: TextScale.f * size, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
-            if !label.isEmpty { Text(label).font(.system(size: TextScale.f * max(11, size * 0.4))).foregroundColor(dim) }
+            Text(value).font(AppDesign.current.techy ? HUDFont.display(size * 0.8, black: true) : .system(size: TextScale.f * size, weight: .bold)).foregroundColor(Palette.text).monospacedDigit().contentTransition(.numericText())
+            if !label.isEmpty { Text(label).font(HUDFont.ui(max(11, size * 0.4))).foregroundColor(dim) }
         }
         .lineLimit(1).minimumScaleFactor(0.5)
     }
@@ -464,7 +474,7 @@ struct HeroButtonStyle: ButtonStyle {
     var quiet = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.system(size: TextScale.f * (quiet ? 15 : 18), weight: quiet ? .semibold : .bold))
+            .font(HUDFont.ui(quiet ? 15 : 18, quiet ? .semibold : .bold))
             .foregroundColor(quiet ? .white : Color(hex: 0x15171a))
             .frame(maxWidth: .infinity, minHeight: quiet ? 46 : 54)
             .background(Color.white.opacity(quiet ? 0.18 : 1)).clipShape(ChamferShape(cut: 14.5))
@@ -483,7 +493,7 @@ struct SportIconTile: View {
         Button(action: action) {
             VStack(spacing: 7) {
                 IconChip(symbol: sport.symbol, color: Hue.of(sport.colors[1], pal), size: 38)
-                Text(sport.name).font(.system(size: TextScale.f * 13, weight: active ? .bold : .medium)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.6)
+                Text(sport.name).font(HUDFont.ui(13, active ? .bold : .medium)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.6)
             }
             .padding(.vertical, 12).padding(.horizontal, 5).frame(maxWidth: .infinity)
             .modifier(TileSurface())
@@ -509,7 +519,7 @@ struct ToolTile: View {
                     Spacer(minLength: 0)
                     if locked { Image(systemName: "lock.fill").font(.system(size: 13, weight: .semibold)).foregroundColor(Color(hex: 0xe8b830)).accessibilityLabel("Pro") }
                 }
-                Text(text).font(.system(size: TextScale.f * 13, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.65)
+                Text(text).font(HUDFont.ui(13, .semibold)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.65)
             }
             .padding(12).frame(maxWidth: .infinity, alignment: .leading).modifier(TileSurface())
         }
@@ -540,11 +550,11 @@ struct MiniCard: View {
         let l = workout.look, techy = AppDesign.current.techy
         Button(action: action) {
             VStack(alignment: .leading, spacing: 3) {
-                Text("\(workout.minutes) min").font(.system(size: TextScale.f * 12, weight: .bold))
+                Text("\(workout.minutes) min").font(HUDFont.ui(12, .bold))
                     .padding(.horizontal, 10).padding(.vertical, 4).background(Capsule().fill(.white.opacity(0.24)))
                 Spacer(minLength: 0)
-                Text(workout.name).font(.system(size: TextScale.f * 17, weight: .bold)).lineLimit(1).minimumScaleFactor(0.6)
-                Text(workout.goal).font(.system(size: TextScale.f * 12)).opacity(0.92).lineLimit(3).multilineTextAlignment(.leading).minimumScaleFactor(0.8)
+                Text(workout.name).font(HUDFont.ui(17, .bold)).lineLimit(1).minimumScaleFactor(0.6)
+                Text(workout.goal).font(HUDFont.ui(12)).opacity(0.92).lineLimit(3).multilineTextAlignment(.leading).minimumScaleFactor(0.8)
             }
             .foregroundColor(.white).padding(14).frame(width: 158, height: 178, alignment: .leading)
             .background(alignment: .topTrailing) {
@@ -618,7 +628,7 @@ struct WeekDots: View {
                         Circle().strokeBorder(Palette.text.opacity(now ? 0.85 : 0), lineWidth: 2)
                     }
                     .frame(width: 32, height: 32)
-                    Text(n).font(.system(size: TextScale.f * 12, weight: now ? .bold : .regular)).foregroundColor(now ? Palette.text : Palette.onGlass)
+                    Text(n).font(HUDFont.ui(12, now ? .bold : .regular)).foregroundColor(now ? Palette.text : Palette.onGlass)
                 }
                 .frame(maxWidth: .infinity)
                 .accessibilityElement(children: .ignore).accessibilityLabel(on ? "\(n): trainiert" : n)

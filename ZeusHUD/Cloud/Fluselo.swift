@@ -43,7 +43,7 @@ struct FluseloLinkView: View {
                             Toggle(isOn: $consent) {
                                 Text("Ich bin einverstanden, dass Fluselo diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
                             }.tint(pal.accent)
-                            Button(busy ? "…" : "Mit Fluselo verbinden") { askConnect() }
+                            Button(busy ? "Einen Moment …" : "Mit Fluselo verbinden") { askConnect() }
                                 .buttonStyle(HUDButtonStyle(filled: true)).disabled(!consent || busy)
                         }
                         if !code.isEmpty {
