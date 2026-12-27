@@ -55,6 +55,9 @@ jobs:
       - name: Essen ansagen
         if: '!cancelled()'
         run: tests/essen-sprache/pruefen.sh
+      - name: Essen eintragen und Einkaufen im Alltag
+        if: '!cancelled()'
+        run: tests/essen-einkauf/pruefen.sh
       - name: Schlaf, Training und Essen
         if: '!cancelled()'
         run: tests/zusammenspiel/pruefen.sh

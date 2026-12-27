@@ -42,3 +42,4 @@ final class NutritionStore {
     func add(_ e: FoodEntry) { foods.append(e) }
     func remove(_ e: FoodEntry) { foods.removeAll { $0.id == e.id } }
 }
+struct Sample: Codable, Hashable { var t: Date; var v: Double }

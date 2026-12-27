@@ -1,0 +1,8 @@
+essen-seite -zeus.tab 2 -zeus.design glas -scroll.y 600
+essen-hinzufuegen -screen essen-neu -zeus.design glas
+essen-hinzufuegen-gross -screen essen-neu -zeus.design hell -zeus.bigText YES
+essen-satz -screen essen-ansagen-liste -zeus.design glas
+essen-liste -screen einkauf -zeus.design glas
+essen-familie -screen familie-einkauf -zeus.design cyber
+essen-plan -screen essensplan -zeus.design hell
+essen-vorrat -screen vorrat -zeus.design hell -zeus.bigText YES

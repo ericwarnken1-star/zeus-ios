@@ -65,8 +65,7 @@ struct MealPhotoView: View {
     @Environment(\.dismiss) var dismiss
     @State private var camera = true
     @State private var image: UIImage?
-    @State private var items: [MealGuess] = []
-    @State private var keep = Set<UUID>()
+    @State private var items: [SpokenItem] = []
     @State private var busy = false
     @State private var error = ""
 
@@ -86,26 +85,9 @@ struct MealPhotoView: View {
                     if busy { HStack { ProgressView().tint(pal.accent); Text("Coach schaut sich dein Essen an …").font(HUDFont.body(15)) } }
                     if !error.isEmpty { Text(error).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     if !items.isEmpty {
-                        Text("Geschätzt. Bitte Mengen prüfen und anpassen.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                        ForEach($items) { $it in
-                            Panel {
-                                VStack(alignment: .leading, spacing: 6) {
-                                    HStack {
-                                        Button { toggle(it.id) } label: { Image(systemName: keep.contains(it.id) ? "checkmark.square.fill" : "square").font(.system(size: TextScale.f * 22)).foregroundColor(pal.accent).frame(minWidth: 40, minHeight: 40) }
-                                            .accessibilityLabel("\(it.name) eintragen").accessibilityValue(keep.contains(it.id) ? "ausgewählt" : "nicht ausgewählt")
-                                        Text(it.name).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text)
-                                        Spacer()
-                                        Text("\(Int(it.kcal100 * it.grams / 100)) kcal").font(HUDFont.display(14)).foregroundColor(pal.accent)
-                                    }
-                                    Stepper(value: $it.grams, in: 5...1500, step: 10) { Text("\(Int(it.grams)) g").font(HUDFont.body(15)) }
-                                    Text(String(format: "E %.0f g · K %.0f g · F %.0f g", locale: german, it.protein100 * it.grams / 100, it.carbs100 * it.grams / 100, it.fat100 * it.grams / 100))
-                                        .font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                                }
-                            }
-                        }
-                        let total = items.filter { keep.contains($0.id) }.reduce(0.0) { $0 + $1.kcal100 * $1.grams / 100 }
-                        Button("\(keep.count) eintragen · \(Int(total).formatted()) kcal") { save() }
-                            .buttonStyle(HUDButtonStyle(filled: true)).disabled(keep.isEmpty)
+                        FoodReview(items: $items)
+                        Text("Geschätzt. Stimmt etwas nicht? Tippe auf den Namen, um das Lebensmittel oder die Menge zu ändern.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                        Button(items.count == 1 ? "Eintragen" : "Alle \(items.count) eintragen") { Haptic.success(); dismiss(); onDone(); items.enter(open: day) }.buttonStyle(HUDButtonStyle(filled: true))
                     }
                     Button("Neues Foto") { camera = true }.buttonStyle(HUDButtonStyle())
                 }.padding(16)
@@ -113,8 +95,6 @@ struct MealPhotoView: View {
         }
         .sheet(isPresented: $camera) { CameraPicker { img in analyze(img) }.ignoresSafeArea() }
     }
-
-    private func toggle(_ id: UUID) { if keep.contains(id) { keep.remove(id) } else { keep.insert(id) } }
 
     private func analyze(_ img: UIImage) {
         image = img; items = []; error = ""
@@ -128,20 +108,12 @@ struct MealPhotoView: View {
         busy = true
         Task {
             do {
-                items = try await Cloud.shared.mealPhoto(jpeg: jpeg)
-                keep = Set(items.map(\.id))
+                items = try await Cloud.shared.mealPhoto(jpeg: jpeg).map {
+                    SpokenItem(name: $0.name, grams: FoodSpeech.round($0.grams), kcal100: $0.kcal100, protein100: $0.protein100, carbs100: $0.carbs100, fat100: $0.fat100, meal: meal)
+                }
                 if items.isEmpty { error = "Auf dem Foto wurde kein Essen erkannt." }
             } catch { self.error = (error as? Cloud.CloudError)?.message ?? error.localizedDescription }
             busy = false
         }
-    }
-
-    private func save() {
-        let cal = Calendar.current
-        let date = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day)!
-        for it in items where keep.contains(it.id) {
-            n.add(FoodEntry(date: date, meal: meal, name: it.name, grams: it.grams, kcal100: it.kcal100, protein100: it.protein100, carbs100: it.carbs100, fat100: it.fat100, barcode: nil))
-        }
-        Haptic.success(); dismiss(); onDone()
     }
 }
