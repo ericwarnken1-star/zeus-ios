@@ -73,7 +73,8 @@ struct BPReport {
     static let size = CGSize(width: 595, height: 842)
     private static let m: CGFloat = 42, head: CGFloat = 18, limit: CGFloat = 842 - 48, nextTable: CGFloat = 60
     private static let xTime: CGFloat = 128, xSys: CGFloat = 178, xDia: CGFloat = 238, xPulse: CGFloat = 304, xNote: CGFloat = 346
-    private static let gray = UIColor(red: 95 / 255, green: 99 / 255, blue: 108 / 255, alpha: 1), rule = UIColor(red: 205 / 255, green: 208 / 255, blue: 214 / 255, alpha: 1)
+    static let gray = UIColor(red: 95 / 255, green: 99 / 255, blue: 108 / 255, alpha: 1)
+    private static let rule = UIColor(red: 205 / 255, green: 208 / 255, blue: 214 / 255, alpha: 1)
     private static let blue = UIColor(red: 20 / 255, green: 70 / 255, blue: 160 / 255, alpha: 1), orange = UIColor(red: 205 / 255, green: 85 / 255, blue: 15 / 255, alpha: 1)
 
     private let list: [BPEntry]
@@ -204,7 +205,7 @@ struct BPReport {
         if a != b { Self.text(b, r - Self.width(b, Self.font(8)), bottom + 13, Self.font(8), Self.gray) }
     }
 
-    // MARK: Hilfen
+    // MARK: Hilfen, auch für `DoctorReport`
 
     private static func formatter(_ f: String) -> DateFormatter {
         let d = DateFormatter()
@@ -213,11 +214,11 @@ struct BPReport {
     }
     private static let day = formatter("dd.MM.yyyy"), rowDay = formatter("EEE dd.MM.yyyy"), clock = formatter("HH:mm")
 
-    private static func font(_ s: CGFloat, _ bold: Bool = false) -> UIFont { .systemFont(ofSize: s, weight: bold ? .bold : .regular) }
-    private static func width(_ s: String, _ f: UIFont) -> CGFloat { (s as NSString).size(withAttributes: [.font: f]).width }
+    static func font(_ s: CGFloat, _ bold: Bool = false) -> UIFont { .systemFont(ofSize: s, weight: bold ? .bold : .regular) }
+    static func width(_ s: String, _ f: UIFont) -> CGFloat { (s as NSString).size(withAttributes: [.font: f]).width }
 
     /// `y` ist die Grundlinie der Schrift
-    private static func text(_ s: String, _ x: CGFloat, _ y: CGFloat, _ f: UIFont, _ color: UIColor = .black, fit: CGFloat? = nil) {
+    static func text(_ s: String, _ x: CGFloat, _ y: CGFloat, _ f: UIFont, _ color: UIColor = .black, fit: CGFloat? = nil) {
         var t = s
         if let w = fit, width(s, f) > w {
             while !t.isEmpty, width(t + "…", f) > w { t.removeLast() }
@@ -225,13 +226,13 @@ struct BPReport {
         }
         (t as NSString).draw(at: CGPoint(x: x, y: y - f.ascender), withAttributes: [.font: f, .foregroundColor: color])
     }
-    private static func line(_ c: CGContext, _ x1: CGFloat, _ y1: CGFloat, _ x2: CGFloat, _ y2: CGFloat) {
+    static func line(_ c: CGContext, _ x1: CGFloat, _ y1: CGFloat, _ x2: CGFloat, _ y2: CGFloat) {
         c.setStrokeColor(rule.cgColor); c.setLineWidth(0.6)
         c.move(to: CGPoint(x: x1, y: y1)); c.addLine(to: CGPoint(x: x2, y: y2)); c.strokePath()
     }
 
     /// Zeilenumbruch an Leerzeichen, überlange Wörter werden getrennt
-    private static func wrap(_ s: String, _ f: UIFont, _ w: CGFloat) -> [String] {
+    static func wrap(_ s: String, _ f: UIFont, _ w: CGFloat) -> [String] {
         var out: [String] = [], cur = ""
         for word in s.split(separator: " ").map(String.init) {
             let next = cur.isEmpty ? word : cur + " " + word

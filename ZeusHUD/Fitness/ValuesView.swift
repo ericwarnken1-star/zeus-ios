@@ -93,22 +93,17 @@ private struct ValuesOverview: View {
     @ObservedObject private var labs = LabStore.shared
     @ObservedObject private var sugar = GlucoseStore.shared
     @ObservedObject private var bp = BPDiary.shared
+    @ObservedObject private var food = NutritionStore.shared
+    @Environment(\.palette) private var pal
+    @State private var doctor = false
     @StateObject private var reader = HealthReader()
     @State private var health: [Glucose] = []
     @State private var watch = DailyInput()
 
     var body: some View {
-        let series = labs.series, out = series.map(\.last).filter(\.v.outside)
+        let series = labs.series, out = series.map(\.last).filter(\.v.outside), all = tiles, full = all.filter { $0.value != nil }
         VStack(alignment: .leading, spacing: 12) {
-            if labs.reports.isEmpty {
-                Panel {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("Alle Werte an einem Ort").font(HUDFont.display(19)).foregroundColor(Palette.text)
-                        Note("Fotografiere deinen Laborbefund. DigiFit liest Werte und Referenzbereiche und zeigt dir den Verlauf.", 16, Palette.text)
-                        Button("Ersten Befund erfassen") { tab = 1 }.buttonStyle(HUDButtonStyle(filled: true))
-                    }
-                }
-            } else {
+            if !labs.reports.isEmpty {
                 Panel {
                     VStack(alignment: .leading, spacing: 4) {
                         Label2(text: out.isEmpty ? "Letzte Laborwerte" : "Außerhalb des Bereichs auf dem Befund")
@@ -119,10 +114,21 @@ private struct ValuesOverview: View {
                         Note("Die Bereiche stammen von deinem Befund. Was ein Wert für dich bedeutet, klärt deine Arztpraxis.", 12).padding(.top, 4)
                     }
                 }
+            } else if full.isEmpty { first }
+            // Was Werte hat, steht oben. Die Reihenfolge bleibt sonst gleich.
+            ForEach(full) { view($0) }
+            Panel {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack(spacing: 12) { IconChip(symbol: "square.and.pencil", color: labColor, size: 36); Text("Für den Arzttermin").font(HUDFont.display(18)).foregroundColor(Palette.text) }
+                    Note("Deine Fragen, Medikamente und die wichtigsten Werte auf einem Blatt, als PDF zum Zeigen oder Ausdrucken.", 16, Palette.text)
+                    Button("Blatt vorbereiten") { doctor = true }.buttonStyle(HUDButtonStyle())
+                }
             }
-            tiles
+            if labs.reports.isEmpty && !full.isEmpty { first }
+            ForEach(all.filter { $0.value == nil }) { view($0) }
             Privacy()
         }
+        .sheet(isPresented: $doctor) { DoctorView().environmentObject(w).environment(\.palette, pal) }
         .task {
             watch = InsightEngine.input(history: w.history, live: w.live, health: nil)
             health = await sugar.readHealth(days: 7)
@@ -134,16 +140,44 @@ private struct ValuesOverview: View {
         }
     }
 
-    @ViewBuilder private var tiles: some View {
-        let list = GlucoseStore.merged(sugar.own, health, from: Date().addingTimeInterval(-7 * 86_400)), s = GlucoseStore.Stats(list, nil)
-        tile("Blutzucker", "drop.fill", sugarColor, s.map { sugar.show($0.avg) }, sugar.unit, s == nil ? "Sensor verbinden oder Datei öffnen" : "Durchschnitt in 7 Tagen", list.map(\.mg)) { tab = 2 }
-        let b = bp.entries.last
-        tile("Blutdruck", "heart.fill", Hue.pressure, b.map { "\($0.sys)/\($0.dia)" }, "mmHg", b.map { "Gemessen am \(dayText($0.date))" } ?? "Messgerät fotografieren",
-             bp.entries.suffix(20).map { Double($0.sys) }) { Router.shared.open(.blutdruck) }
-        let rest = week(watch.resting), sleep = week(watch.sleepHours), steps = week(watch.steps)
-        tile("Ruhepuls", "waveform.path.ecg", Hue.pulse, avg(rest).map { "\(Int($0.rounded()))" }, "BPM", rest.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt in 7 Tagen", rest) { Router.shared.open(.statistik) }
-        tile("Schlaf", "moon.fill", Hue.sleep, avg(sleep).map { sleepTime($0 * 60) }, "", sleep.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt pro Nacht in 7 Tagen", sleep) { Router.shared.open(.statistik) }
-        tile("Schritte", "figure.walk", Hue.steps, avg(steps).map { Int($0.rounded()).formatted(.number.locale(german)) }, "", steps.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt pro Tag in 7 Tagen", steps) { Router.shared.open(.statistik) }
+    private var first: some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Alle Werte an einem Ort").font(HUDFont.display(19)).foregroundColor(Palette.text)
+                Note("Fotografiere deinen Laborbefund. DigiFit liest Werte und Referenzbereiche und zeigt dir den Verlauf.", 16, Palette.text)
+                Button("Ersten Befund erfassen") { tab = 1 }.buttonStyle(HUDButtonStyle(filled: true))
+            }
+        }
+    }
+
+    /// `value` nil = noch keine Werte
+    private struct Tile: Identifiable {
+        let id: String, symbol: String, color: Color, value: String?, unit: String, sub: String, curve: [Double], go: () -> Void
+    }
+
+    private var tiles: [Tile] {
+        let list = GlucoseStore.merged(sugar.own, health, from: Date().addingTimeInterval(-7 * 86_400)), s = GlucoseStore.Stats(list, nil), b = bp.entries.last
+        let rest = week(watch.resting), sleep = week(watch.sleepHours), steps = week(watch.steps), weights = food.weights.sorted { $0.date < $1.date }, w = weights.last, none = "Noch keine Werte von der Uhr"
+        func stats(_ card: String) { StatsStart.card = card; Router.shared.open(.statistik) }
+        var out: [Tile] = []
+        out.append(Tile(id: "Blutzucker", symbol: "drop.fill", color: sugarColor, value: s.map { sugar.show($0.avg) }, unit: sugar.unit,
+                        sub: s == nil ? "Sensor verbinden oder Datei öffnen" : "Durchschnitt in 7 Tagen", curve: list.map(\.mg)) { tab = 2 })
+        out.append(Tile(id: "Blutdruck", symbol: "heart.fill", color: Hue.pressure, value: b.map { "\($0.sys)/\($0.dia)" }, unit: "mmHg",
+                        sub: b.map { "Gemessen am \(near($0.date))" } ?? "Messgerät fotografieren", curve: bp.entries.suffix(20).map { Double($0.sys) }) { Router.shared.open(.blutdruck) })
+        out.append(Tile(id: "Ruhepuls", symbol: "waveform.path.ecg", color: Hue.pulse, value: avg(rest).map { "\(Int($0.rounded()))" }, unit: "BPM",
+                        sub: rest.isEmpty ? none : "Durchschnitt in 7 Tagen", curve: rest) { stats("Ruhepuls") })
+        out.append(Tile(id: "Schlaf", symbol: "moon.fill", color: Hue.sleep, value: avg(sleep).map { sleepTime($0 * 60) }, unit: "",
+                        sub: sleep.isEmpty ? none : "Durchschnitt pro Nacht in 7 Tagen", curve: sleep) { stats("Schlaf") })
+        out.append(Tile(id: "Schritte", symbol: "figure.walk", color: Hue.steps, value: avg(steps).map { Int($0.rounded()).formatted(.number.locale(german)) }, unit: "",
+                        sub: steps.isEmpty ? none : "Durchschnitt pro Tag in 7 Tagen", curve: steps) { stats("Schritte") })
+        out.append(Tile(id: "Gewicht", symbol: "scalemass.fill", color: Hue.weight, value: w.map { comma1($0.kg) }, unit: "kg",
+                        sub: w.map { "Gewogen am \(near($0.date))" } ?? "Unter Ernährung eintragen", curve: weights.suffix(20).map(\.kg)) { Router.shared.open(.ernaehrung) })
+        return out
+    }
+
+    /// Das Jahr nur, wenn es nicht das laufende ist
+    private func near(_ d: Date) -> String {
+        Calendar.current.isDate(d, equalTo: Date(), toGranularity: .year) ? d.formatted(Date.FormatStyle(locale: german).day().month(.abbreviated)) : dayText(d)
     }
 
     private func week(_ m: [Date: Double]) -> [Double] {
@@ -152,18 +186,18 @@ private struct ValuesOverview: View {
     }
     private func avg(_ l: [Double]) -> Double? { l.isEmpty ? nil : l.reduce(0, +) / Double(l.count) }
 
-    private func tile(_ title: String, _ symbol: String, _ color: Color, _ value: String?, _ unit: String, _ sub: String, _ curve: [Double], _ go: @escaping () -> Void) -> some View {
-        Button(action: go) {
+    private func view(_ t: Tile) -> some View {
+        Button(action: t.go) {
             Panel {
                 HStack(spacing: 12) {
-                    IconChip(symbol: symbol, color: color, size: 36)
+                    IconChip(symbol: t.symbol, color: t.color, size: 36)
                     VStack(alignment: .leading, spacing: 2) {
-                        Label2(text: title)
-                        BigNumber(value: value ?? "–", unit: unit, size: 22)
-                        Note(sub, 12)
+                        Label2(text: t.id)
+                        if let v = t.value { BigNumber(value: v, unit: t.unit, size: 22) }
+                        Note(t.sub, 12)
                     }
                     Spacer(minLength: 0)
-                    if curve.count > 1 { Spark(values: curve, color: color).frame(width: 92, height: 46) }
+                    if t.curve.count > 1 { Spark(values: t.curve, color: t.color).frame(width: 92, height: 46) }
                 }
             }
         }.buttonStyle(SoftPress())
