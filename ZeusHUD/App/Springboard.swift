@@ -249,7 +249,7 @@ struct HomeTab: View {
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
 
-    private var connected: Bool { w.status == .connected || w.demo || w.bpm != nil }
+    private var connected: Bool { w.linked }
 
     @ViewBuilder private var topBar: some View {
         if editing {

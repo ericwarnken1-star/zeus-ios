@@ -415,7 +415,7 @@ extension SettingsArea {
         // Ohne Suchwörter: gehört nur auf die Seite, nicht in die Suche
         let ohne = row("Uhr nicht verbunden", "") {
             WithWatch { w in
-                if !w.isConnected { Text("Verbinde zuerst deine Uhr, dann kannst du diese Schalter ändern.").font(HUDFont.body(15)).foregroundColor(Palette.amber) }
+                if !w.isConnected { Text(w.linked ? "Kopple DigiFit zuerst mit der Uhr, dann kannst du diese Schalter ändern. Das geht auf der Seite „Uhr“." : "Verbinde zuerst deine Uhr, dann kannst du diese Schalter ändern.").font(HUDFont.body(15)).foregroundColor(Palette.amber) }
             }
         }
         let wecker = row("Wecker", "alarm aufwachen klingeln") {
@@ -568,8 +568,11 @@ extension SettingsArea {
                 return url
             }
         }
+        let verbindung = row("Verbindungs-Protokoll senden", "uhr trennt getrennt abbruch verbindung bluetooth log") {
+            SetShare("Verbindungs-Protokoll senden", "Zeigt, wann und warum die Uhr getrennt war. Ohne Messwerte.") { $0.linkReport() }
+        }
         let recht = link("Impressum, Datenschutz und AGB", "rechtliches abo kündigen widerruf", .datenschutz)
-        return [SettingsBlock(title: "Version", items: [stand]), SettingsBlock(title: "Hilfe", items: [hilfe, alle, mail, log]), SettingsBlock(title: "Rechtliches", items: [recht])]
+        return [SettingsBlock(title: "Version", items: [stand]), SettingsBlock(title: "Hilfe", items: [hilfe, alle, mail, verbindung, log]), SettingsBlock(title: "Rechtliches", items: [recht])]
     }
 
     /// Alle Einstellungen für die Suche: Bereich, Einstellung und die Wörter, die auch zählen

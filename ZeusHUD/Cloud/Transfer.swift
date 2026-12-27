@@ -16,7 +16,7 @@ enum Transfer {
                        "import.days.", "intro.page", "lab.photo", "lockscreen.interval", "pro.", "rescue.test", "screen", "scroll.y", "speech.", "start.test", "suche.text", "sugar.days", "switcher", "transfer.", "tune.demo", "werte.tab", "woche.",
                        "widget.snapshot", "zeus.autoHealth", "zeus.central", "zeus.claudeKey", "zeus.health.", "zeus.med.actions", "zeus.noprompt", "zeus.peripheral", "zeus.sensors", "zeus.tab", "zeus.token"]
     /// Wecker stehen auf der Uhr und werden von dort gelesen, laufende Trainings bleiben hier
-    static let stayFiles: Set<String> = ["alarms.json", "run-active.json", "workout-active.json", "start-test.json", "family-list.json"]
+    static let stayFiles: Set<String> = ["alarms.json", "run-active.json", "workout-active.json", "start-test.json", "family-list.json", "link-log.json"]
 
     private static var undoURL: URL { Storage.url("vor-umzug.bin") }
     private static var version: String { Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "" }
