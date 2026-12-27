@@ -509,6 +509,9 @@ extension SettingsArea {
         let ki = row("KI-Funktionen", "einwilligung coach claude anthropic foto widerrufen") {
             Following(Consent.shared) { c in SetSwitch("KI-Funktionen (Coach, Pläne, Fotos)", "Läuft über Anthropic (USA). Daten können dort bis zu 30 Tage gespeichert werden.", on: Binding(get: { c.ai }, set: { c.ai = $0 })) }
         }
+        let stimme = row("Apple-Spracherkennung für „Essen ansagen“", "mikrofon sprache spracherkennung aufnahme stimme einwilligung diktieren") {
+            Following(SpeechService.shared) { s in SetSwitch("Apple bei „Essen ansagen“ zuhören lassen", "Nur wenn dein iPhone Deutsch nicht selbst erkennt. Die Aufnahme geht dann an Apple.", on: Binding(get: { s.allowed == true }, set: { s.allowed = $0 })) }
+        }
         let wort = link("Wortlaut lesen und Daten löschen", "einwilligung server löschen datenschutz", .datenschutz)
         let feed = row("Trainings im Feed teilen", "freunde beitrag") {
             StoredSwitch("Meine Trainings im Feed zeigen", "Nur deine Freunde sehen Sportart, Dauer, Distanz, Kalorien und deinen Durchschnittspuls. Keine Karte, kein Standort.", key: "feed.share", standard: false)
@@ -517,7 +520,7 @@ extension SettingsArea {
             SetLink("Live-Standort beim Training", "Schaltest du vor jedem Training neu ein, danach ist er wieder aus") { Router.shared.open(.gps) }
         }
         let name = link("Name und Freunde verwalten", "benutzername profil anzeigename blockieren", .konto)
-        return [SettingsBlock(title: "Deine Einwilligungen", items: [server, ki, wort]), SettingsBlock(title: "Freunde", items: [feed, live, name])]
+        return [SettingsBlock(title: "Deine Einwilligungen", items: [server, ki, stimme, wort]), SettingsBlock(title: "Freunde", items: [feed, live, name])]
     }
 
     private static func daten() -> [SettingsBlock] {

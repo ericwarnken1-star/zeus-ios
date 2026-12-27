@@ -129,6 +129,7 @@ struct RootTabs: View {
                     case .gps: RunView()
                     case .training: WorkoutView(session: w.workout)
                     case .essen: AddFoodView(meal: .now(), day: Date())
+                    case .essenSprache: FoodVoiceView(day: Date())
                     case .fotoEssen: MealPhotoView(meal: .now(), day: Date()) {}
                     default: EmptyView()
                     }
@@ -180,6 +181,8 @@ enum Screenshots {
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case "essen-ansagen": FoodVoiceView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), demo: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-menge": EditFoodView(food: NutritionStore.shared.foods[0]).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "stats": StatsView().environment(\.pageTint, Dest.statistik.pageTint)
         case "design": NavigationStack { DesignView(style: style) }

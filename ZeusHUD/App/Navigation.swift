@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Seiten
     case tagesform, woche, statistik, bericht, level, uhr
     case gps, training, nachtragen, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
-    case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
+    case essen, essenSprache, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
@@ -45,6 +45,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .routen: return "Routen"
         case .entdecken: return "Entdecken"
         case .essen: return "Essen +"
+        case .essenSprache: return "Essen ansagen"
         case .fotoEssen: return "Essen-Foto"
         case .wasser: return "+250 ml"
         case .ernaehrung: return "Ernährung"
@@ -104,6 +105,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .routen: return "point.topleft.down.curvedto.point.bottomright.up"
         case .entdecken: return "mappin.and.ellipse"
         case .essen: return "fork.knife"
+        case .essenSprache: return "mic.fill"
         case .fotoEssen: return "camera.fill"
         case .wasser: return "drop.fill"
         case .ernaehrung: return "carrot.fill"
@@ -149,7 +151,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .training, .nachtragen, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .buddy: return Color(hex: 0xf0503f)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
-        case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
+        case .essen, .essenSprache, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
         case .entdecken: return Color(hex: 0x1db8a0)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
@@ -183,6 +185,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .routen: return "verzeichnis teilen bewerten rekord bestenliste strecke nachlaufen"
         case .entdecken: return "suche arzt ärzte zahnarzt physio physiotherapie fitnessstudio sport verein hobby hobbys aktivitäten ausflug freizeit in der nähe umkreis merkliste wunschliste möchte ich machen ideen kurs yoga klettern schwimmbad"
         case .essen: return "kalorien lebensmittel barcode mahlzeit eintragen"
+        case .essenSprache: return "sprache sprechen sagen diktieren mikrofon stimme kalorien lebensmittel mahlzeit eintragen satz"
         case .fotoEssen: return "kalorien schätzen ki foto mahlzeit"
         case .wasser: return "trinken wasser"
         case .ernaehrung: return "kalorien nährwerte fasten gewicht"
@@ -285,7 +288,7 @@ final class Router: ObservableObject {
     func open(_ d: Dest) {
         if !d.isFolder && d != .wasser { note(d.rawValue) }
         switch d {
-        case .gps, .training, .essen, .fotoEssen: cover = d
+        case .gps, .training, .essen, .essenSprache, .fotoEssen: cover = d
         case .wasser:
             NutritionStore.shared.addWater(250)
             flash("250 ml Wasser eingetragen") { NutritionStore.shared.undoWater() }
@@ -387,7 +390,7 @@ struct DestView: View {
         case .anleitung: GuidesView()
         case .einstellungen: SettingsView()
         case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: SettingsAreaView(area: dest.area ?? .setApp)
-        case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
+        case .gps, .training, .essen, .essenSprache, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }
 }

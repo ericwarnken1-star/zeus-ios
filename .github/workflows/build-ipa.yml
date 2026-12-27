@@ -2,7 +2,7 @@ name: iPhone-App bauen (.ipa)
 
 on:
   push:
-    branches-ignore: [gemeinsam]   # der gemeinsame Stand baut schon in gemeinsam-pruefen.yml
+    branches-ignore: [gemeinsam, essen-sprache]   # der gemeinsame Stand baut schon in gemeinsam-pruefen.yml
   workflow_dispatch:
 
 permissions:

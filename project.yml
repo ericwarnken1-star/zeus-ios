@@ -62,6 +62,8 @@ targets:
           - JetBrainsMono-SemiBold.ttf
         NSBluetoothAlwaysUsageDescription: DigiFit verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
         NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien, Fotos von Fitnessgeräten sowie Fotos vom Blutdruckmessgerät und von Laborbefunden, um die Werte zu übernehmen, und Fotos von Supermarkt-Prospekten und Haltbarkeitsdaten.
+        NSMicrophoneUsageDescription: Damit du sagen kannst, was du gegessen hast. DigiFit speichert die Aufnahme nicht.
+        NSSpeechRecognitionUsageDescription: DigiFit macht aus deinem gesprochenen Satz Text, um dein Essen einzutragen. Das passiert auf dem iPhone. Kann es das nicht selbst, fragt DigiFit dich vorher, ob Apple zuhören darf.
         NSPhotoLibraryAddUsageDescription: Damit du ein geteiltes Bild, zum Beispiel aus deiner Wochen-Story, in deinen Fotos sichern kannst.
         NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health, für das Wetter und den Regenradar vor dem Training sowie um Routen und unter „Entdecken“ Orte in deiner Nähe zu zeigen.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
