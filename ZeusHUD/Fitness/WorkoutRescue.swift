@@ -64,6 +64,7 @@ enum WorkoutRescue {
         guard a.elapsed > 30, !WorkoutLog.all().contains(where: { $0.kind == a.sport && Int($0.start.timeIntervalSince1970) == Int(a.start.timeIntervalSince1970) }) else { return nil }
         let hrs = a.hr.map(\.v), sp = Sports.by(a.sport)
         WorkoutLog.add(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters, avgHR: average(hrs), maxHR: hrs.max(), paused: a.paused ?? 0)
+        WorkoutTraces.keep(kind: a.sport, start: a.start, hr: a.hr, route: a.route.map { TrackPoint($0.location, s: $0.s) })
         Badges.shared.record(.workout)
         XP.shared.workout(minutes: a.elapsed / 60, meters: a.meters ?? 0)
         if name == gps {

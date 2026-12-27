@@ -42,9 +42,6 @@ struct WatchAlarm: Codable, Hashable, Identifiable {
 
     static let dayNames = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
     var timeText: String { String(format: "%02d:%02d", hour, minute) }
-    var daysText: String {
-        repeatMask == 0 ? "einmalig" : Self.dayNames.enumerated().filter { repeatMask & (1 << $0.offset) != 0 }.map(\.element).joined(separator: " ")
-    }
 }
 
 protocol Timestamped { var t: Date { get } }

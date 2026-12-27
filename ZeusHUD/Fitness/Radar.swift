@@ -59,6 +59,8 @@ final class RadarOverlay: MKTileOverlay {
 
 /// Schalter und Quellenangabe unter der Karte
 struct RadarBar: View {
+    /// Beim Laufen nur Quelle und Stand, die ganze Erklärung steht vor dem Start
+    var short = false
     @AppStorage(RadarStatus.key) private var radar = true
     @ObservedObject private var st = RadarStatus.shared
     @Environment(\.palette) var pal
@@ -76,9 +78,9 @@ struct RadarBar: View {
     }
 
     private var caption: String {
-        var s = "Radar: Deutscher Wetterdienst (CC BY 4.0), nur Deutschland und Grenzgebiete"
+        var s = "Radar: Deutscher Wetterdienst (CC BY 4.0)" + (short ? "" : ", nur Deutschland und Grenzgebiete")
         if st.failed { s += ". Gerade nicht erreichbar" }
         else if let t = st.loadedAt { s += ". Stand \(t.formatted(date: .omitted, time: .shortened))" }
-        return s + ". Es geht nur der Kartenausschnitt, nicht dein Standort, ohne Konto-Bezug über den DigiFit-Server."
+        return short ? s : s + ". Es geht nur der Kartenausschnitt, nicht dein Standort, ohne Konto-Bezug über den DigiFit-Server."
     }
 }

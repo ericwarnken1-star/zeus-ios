@@ -30,6 +30,8 @@ struct TrainingTab: View {
                     }
                     AfterTrainingLink()
                     PlanCard()
+                    SectionTitle(text: "Letzte Trainings")
+                    RecentWorkouts()
                     AskCard(symbol: Dest.nachtragen.symbol, color: Hue.steps, text: "Training vergessen? Hier nachtragen") { late = true }
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
