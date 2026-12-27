@@ -7,53 +7,6 @@ func fmtGrams(_ g: Double) -> String {
 }
 func parseGrams(_ s: String) -> Double { Double(s.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")) ?? 0 }
 
-/// „Zuletzt gegessen“ oben beim Hinzufügen: Plus trägt sofort mit der letzten Menge ein, ein Tipp auf den Namen öffnet die Mengen-Auswahl.
-struct RecentFoods: View {
-    let meal: FoodEntry.Meal
-    let day: Date
-    /// Was hier schon eingetragen wurde (Zeile → neuer Eintrag). Liegt außen, damit es beim Wechsel zur Mengen-Auswahl erhalten bleibt.
-    @Binding var added: [UUID: FoodEntry]
-    let list: [FoodEntry]
-    let pick: (FoodEntry) -> Void
-    @Environment(\.palette) var pal
-    @State private var all = false
-
-    var body: some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 2) {
-                Text("Zuletzt gegessen").font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
-                Text("Plus trägt die gleiche Menge noch einmal ein.").font(HUDFont.body(13)).foregroundColor(Palette.dim).padding(.bottom, 4)
-                ForEach(all ? list : Array(list.prefix(5))) { row($0) }
-                if list.count > 5 {
-                    Button(all ? "Weniger anzeigen" : "Mehr anzeigen") { withAnimation { all.toggle() } }.buttonStyle(HUDButtonStyle()).padding(.top, 6)
-                }
-            }
-        }
-    }
-
-    private func row(_ f: FoodEntry) -> some View {
-        let e = added[f.id], n = NutritionStore.shared
-        return HStack(spacing: 10) {
-            Button { pick(f) } label: {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(f.name).font(HUDFont.body(16)).foregroundColor(Palette.text).lineLimit(1)
-                    Text((e != nil ? "Eingetragen · " : "") + "\(fmtGrams(f.grams)) g · \(Int(f.kcal).formatted()) kcal").font(HUDFont.body(13)).foregroundColor(e != nil ? Palette.green : Palette.dim)
-                }
-                .frame(maxWidth: .infinity, minHeight: 54, alignment: .leading).contentShape(Rectangle())
-            }
-            .buttonStyle(SoftPress()).accessibilityHint("Menge wählen")
-            Button {
-                if let e { n.remove(e); added[f.id] = nil } else { added[f.id] = n.addAgain(f, meal: meal, day: day) }
-            } label: {
-                Image(systemName: e != nil ? "checkmark" : "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(e != nil ? .white : pal.onAccent)
-                    .frame(width: 44, height: 44).background(Circle().fill(e != nil ? Palette.green : pal.accent)).contentShape(Circle())
-            }
-            .buttonStyle(PressScale())
-            .accessibilityLabel(e != nil ? "\(f.name) ist eingetragen, wieder entfernen" : "\(f.name), \(fmtGrams(f.grams)) Gramm hinzufügen")
-        }
-    }
-}
-
 /// Menge eines Eintrags nachträglich ändern
 struct EditFoodView: View {
     let food: FoodEntry

@@ -56,14 +56,14 @@ final class Pantry: ObservableObject {
 
     struct Bought: Identifiable, Equatable { let id: String; let item: PantryItem }
 
-    /// Abgehakt, aber noch nicht im Vorrat
+    /// Abgehakt, aber noch nicht im Vorrat. Klopapier und Spülmittel gehören nicht dorthin.
     static func fresh(_ items: [ShopItem], _ shop: ShoppingState, _ s: PantryState, _ today: String = IsoDay.today) -> [Bought] {
         let list = items.filter { shop.checked.contains($0.id) }.map { Bought(id: $0.id, item: suggest($0.name, $0.amount, $0.cat, today)) }
         let own = shop.own.filter(\.done).map { o -> Bought in
             let i = RecipeText.ingredient(o.name)
             return Bought(id: "own:\(o.id)", item: suggest(i?.name ?? o.name, i.map { MealPlans.amount($0.amount, $0.unit) } ?? "", RecipeText.shelf(o.name), today))
         }
-        return (list + own).filter { !s.stocked.contains($0.id) }
+        return (list + own).filter { !s.stocked.contains($0.id) && Everyday.aisle($0.item.name, $0.item.cat) != "haus" }
     }
 
     /// `take` kommt in den Vorrat, `all` wird nicht noch einmal angeboten

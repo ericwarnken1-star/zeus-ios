@@ -9,8 +9,8 @@ struct FoodVoiceView: View {
     /// Mahlzeit, aus der heraus geöffnet wurde; nil = passend zur Uhrzeit
     var meal: FoodEntry.Meal?
     let day: Date
-    /// Beispielsatz für Bildschirmfotos
-    var demo = ""
+    /// Satz aus der Suche, der gleich ausgewertet wird, statt zuzuhören
+    var text = ""
     var onDone: () -> Void = {}
     @StateObject private var ear = Dictation()
     @ObservedObject private var service = SpeechService.shared
@@ -68,23 +68,12 @@ struct FoodVoiceView: View {
 
     private func open() {
         guard speech == nil else { return }
-        speech = Self.load()
+        speech = .load()
         ear.onText = { add($0) }
-        if !demo.isEmpty { add([demo]) }
+        if !text.isEmpty { add([text]) }
         // Wer hierher tippt, will sprechen: gleich zuhören. Nicht mit VoiceOver, das redet sonst dazwischen.
         guard !Screenshots.active, !UIAccessibility.isVoiceOverRunning, service.allowed != false else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { if isEmpty, typed.isEmpty { ear.start() } }
-    }
-
-    private static func load() -> FoodSpeech {
-        let data = Bundle.main.url(forResource: "lebensmittel", withExtension: "json").flatMap { try? Data(contentsOf: $0) } ?? Data()
-        // Schon Eingetragenes geht vor, mit seinen Nährwerten und der letzten Menge
-        var seen = Set<String>(), own: [OwnFood] = []
-        for f in NutritionStore.shared.foods.sorted(by: { $0.date > $1.date }) where seen.insert(f.name).inserted {
-            own.append(OwnFood(name: f.name, grams: f.grams, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode))
-            if own.count >= 300 { break }
-        }
-        return FoodSpeech(json: data, own: own)
     }
 
     // MARK: Satz auswerten
@@ -124,29 +113,8 @@ struct FoodVoiceView: View {
         }
     }
 
-    private func date(_ x: SpokenItem) -> Date {
-        let cal = Calendar.current
-        guard let ago = x.daysAgo else { return cal.startOfDay(for: day) }
-        return cal.startOfDay(for: cal.date(byAdding: .day, value: -ago, to: Date()) ?? Date())
-    }
-
-    private func save() {
-        let cal = Calendar.current, store = NutritionStore.shared
-        var foods: [FoodEntry] = [], water: [Date] = []
-        for x in items {
-            let d = date(x)
-            if x.water { store.addWater(x.grams, on: d); water.append(d); continue }
-            let time = cal.isDateInToday(d) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: d) ?? d
-            let e = FoodEntry(date: time, meal: x.meal ?? .now(), name: x.name, grams: x.grams, kcal100: x.kcal100, protein100: x.protein100, carbs100: x.carbs100, fat100: x.fat100, barcode: x.barcode)
-            store.add(e); foods.append(e)
-        }
-        let text = items.count == 1 ? "\(FoodSpeech.plain(items[0].name)) eingetragen" : "\(items.count) Einträge gespeichert"
-        ear.cancel(); dismiss(); onDone()
-        Router.shared.flash(text) {
-            for e in foods { store.remove(e) }
-            for d in water.reversed() { store.undoWater(on: d) }
-        }
-    }
+    private func date(_ x: SpokenItem) -> Date { x.date(open: day) }
+    private func save() { ear.cancel(); dismiss(); onDone(); items.enter(open: day) }
 
     // MARK: Mikrofon
     @ViewBuilder private var microphone: some View {
@@ -272,39 +240,7 @@ struct FoodVoiceView: View {
         }
     }
 
-    private func row(_ x: SpokenItem) -> some View {
-        // Schrittweite: ein Stück, eine Scheibe …, sonst glatte Gramm
-        let step: Double = x.step > 0 ? x.step : x.grams < 30 ? 5 : x.grams < 100 ? 10 : 50
-        let last = x.grams - step < 0.5
-        return HStack(spacing: 8) {
-            Button { edit = x } label: {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(x.name).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
-                    Text(x.amount + (x.water ? ", zählt zur Trinkmenge" : " · \(Int(x.kcal.rounded()).formatted()) kcal")).font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                    if !x.likeName.isEmpty { Text("Gerechnet wie \(x.likeName)").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
-                    if !x.heard.isEmpty { Text("Gesagt: „\(x.heard)“").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
-                }
-                .multilineTextAlignment(.leading).frame(maxWidth: .infinity, minHeight: 62, alignment: .leading).contentShape(Rectangle())
-            }
-            .buttonStyle(SoftPress()).accessibilityHint("Menge oder Lebensmittel ändern")
-            round(last ? "xmark" : "minus", last ? "\(x.name) entfernen" : "\(x.name): weniger") { set(x, last ? nil : x.grams - step) }
-            round("plus", "\(x.name): mehr") { set(x, min(9_999, x.grams + step)) }
-        }
-    }
-    private func set(_ x: SpokenItem, _ grams: Double?) {
-        guard let grams else { change(x, nil); return }
-        var new = x
-        new.grams = FoodSpeech.round(grams)
-        change(x, new)
-    }
-
-    private func round(_ symbol: String, _ label: String, _ action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: symbol).font(.system(size: 17, weight: .semibold)).foregroundColor(Palette.text).frame(width: 44, height: 44)
-                .background(Circle().fill(Palette.fill)).contentShape(Circle())
-        }
-        .buttonStyle(PressScale()).accessibilityLabel(label)
-    }
+    private func row(_ x: SpokenItem) -> some View { SpokenRow(x: x, edit: { edit = x }) { change(x, $0) } }
 
     private func missing(_ u: UnknownFood) -> some View {
         Panel {
@@ -320,7 +256,15 @@ struct FoodVoiceView: View {
     }
 }
 
-private extension SpokenItem {
+extension FoodSpeech {
+    /// Mit der Liste aus der App. Schon Eingetragenes geht vor, mit seinen Nährwerten und der letzten Menge.
+    static func load() -> FoodSpeech {
+        let data = Bundle.main.url(forResource: "lebensmittel", withExtension: "json").flatMap { try? Data(contentsOf: $0) } ?? Data()
+        return FoodSpeech(json: data, own: NutritionStore.shared.ownFoods())
+    }
+}
+
+extension SpokenItem {
     /// „2 Scheiben, 100 g“; krumme Zahlen nach einer Änderung in Gramm weglassen
     var amount: String {
         let g = "\(fmtGrams(grams)) \(drink ? "ml" : "g")", n = (count * 4).rounded() / 4
@@ -329,6 +273,108 @@ private extension SpokenItem {
         while s.hasSuffix("0") { s.removeLast() }
         if s.hasSuffix(",") { s.removeLast() }
         return "\(s) \(FoodSpeech.unitName(unit, n)), \(g)"
+    }
+
+    /// Tag des Eintrags: genannt („gestern“) oder der offene Tag
+    func date(open: Date) -> Date {
+        let cal = Calendar.current
+        guard let ago = daysAgo else { return cal.startOfDay(for: open) }
+        return cal.startOfDay(for: cal.date(byAdding: .day, value: -ago, to: Date()) ?? Date())
+    }
+}
+
+extension [SpokenItem] {
+    /// Prüfliste eintragen, mit Hinweis und „Rückgängig“
+    @MainActor func enter(open: Date) {
+        let n = NutritionStore.shared
+        var foods: [FoodEntry] = [], water: [Sample] = []
+        for x in self {
+            let d = x.date(open: open)
+            if x.water { water.append(n.addWater(x.grams, on: d)) } else { foods.append(n.enter(x, meal: x.meal ?? .now(), day: d)) }
+        }
+        Router.shared.flash(count == 1 ? "\(FoodSpeech.plain(self[0].name)) eingetragen" : "\(count) Einträge gespeichert") {
+            foods.forEach { n.remove($0) }
+            water.reversed().forEach { n.removeWater($0) }
+        }
+    }
+}
+
+/// Zeile der Prüfliste: Name und Menge ändern, weniger, mehr oder entfernen
+private struct SpokenRow: View {
+    let x: SpokenItem
+    let edit: () -> Void
+    let change: (SpokenItem?) -> Void
+
+    var body: some View {
+        // Schrittweite: ein Stück, eine Scheibe …, sonst glatte Gramm
+        let step: Double = x.step > 0 ? x.step : x.grams < 30 ? 5 : x.grams < 100 ? 10 : 50
+        let last = x.grams - step < 0.5
+        HStack(spacing: 8) {
+            Button(action: edit) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(x.name).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
+                    Text(x.amount + (x.water ? ", zählt zur Trinkmenge" : " · \(Int(x.kcal.rounded()).formatted()) kcal")).font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                    if !x.likeName.isEmpty { Text("Gerechnet wie \(x.likeName)").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
+                    if !x.heard.isEmpty { Text("Gesagt: „\(x.heard)“").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
+                }
+                .multilineTextAlignment(.leading).frame(maxWidth: .infinity, minHeight: 62, alignment: .leading).contentShape(Rectangle())
+            }
+            .buttonStyle(SoftPress()).accessibilityHint("Menge oder Lebensmittel ändern")
+            round(last ? "xmark" : "minus", last ? "\(x.name) entfernen" : "\(x.name): weniger") { set(last ? nil : x.grams - step) }
+            round("plus", "\(x.name): mehr") { set(min(9_999, x.grams + step)) }
+        }
+    }
+
+    private func set(_ grams: Double?) { change(grams.map { var new = x; new.grams = FoodSpeech.round($0); return new }) }
+
+    private func round(_ symbol: String, _ label: String, _ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 17, weight: .semibold)).foregroundColor(Palette.text).frame(width: 44, height: 44)
+                .background(Circle().fill(Palette.fill)).contentShape(Circle())
+        }
+        .buttonStyle(PressScale()).accessibilityLabel(label)
+    }
+}
+
+/// Prüfliste nach einem Foto: Mahlzeit, Mengen und Lebensmittel ändern
+struct FoodReview: View {
+    @Binding var items: [SpokenItem]
+    @Environment(\.palette) private var pal
+    @State private var speech: FoodSpeech?
+    @State private var edit: SpokenItem?
+    @State private var search: SpokenItem?
+    @State private var next: SpokenItem?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Segmented(options: FoodEntry.Meal.allCases.map { ($0, $0.label) }, selection: Binding(get: { items.first?.meal ?? .now() }, set: { m in for i in items.indices { items[i].meal = m } }))
+            Panel {
+                VStack(spacing: 0) {
+                    ForEach(items) { x in SpokenRow(x: x, edit: { edit = x }) { change(x, $0) } }
+                    if items.count > 1 {
+                        HStack {
+                            Text("Zusammen").font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                            Spacer()
+                            Text("\(Int(items.reduce(0.0) { $0 + $1.kcal }.rounded()).formatted()) kcal").font(HUDFont.display(17)).foregroundColor(Palette.text)
+                        }.padding(.top, 8)
+                    }
+                }
+            }
+        }
+        .onAppear { if speech == nil { speech = .load() } }
+        .sheet(item: $edit, onDismiss: { if let n = next { next = nil; search = n } }) { x in
+            SpokenEditView(item: x, other: { next = x }) { change(x, $0) }.environment(\.palette, pal)
+        }
+        .sheet(item: $search) { old in
+            if let speech {
+                FoodPickView(text: FoodSpeech.plain(old.name), speech: speech) { f in var x = f; x.id = old.id; x.meal = old.meal; x.grams = old.grams; change(old, x) }.environment(\.palette, pal)
+            }
+        }
+    }
+
+    private func change(_ x: SpokenItem, _ new: SpokenItem?) {
+        guard let i = items.firstIndex(where: { $0.id == x.id }) else { return }
+        if let new { items[i] = new } else { items.remove(at: i) }
     }
 }
 
@@ -402,7 +448,7 @@ private struct FoodPickView: View {
                         if web.isEmpty { Text("Nichts gefunden (oder keine Internetverbindung).").font(HUDFont.body(15)).foregroundColor(Palette.amber) }
                         else {
                             Label2(text: "Aus dem Internet")
-                            Panel { VStack(spacing: 0) { ForEach(Array(web.enumerated()), id: \.offset) { _, p in line(p.name, p.kcal) { pick(item(p)); dismiss() } } } }
+                            Panel { VStack(spacing: 0) { ForEach(Array(web.enumerated()), id: \.offset) { _, p in line(p.name, p.kcal) { pick(SpokenItem(p)); dismiss() } } } }
                         }
                     }
                     Button { look(word) } label: { Label(busy ? "Suche läuft …" : "Im Internet suchen", systemImage: "magnifyingglass") }
@@ -416,9 +462,6 @@ private struct FoodPickView: View {
         .onChange(of: q) { _ in web = nil }
     }
 
-    private func item(_ p: NutritionStore.Product) -> SpokenItem {
-        SpokenItem(name: p.name, grams: 100, kcal100: p.kcal, protein100: p.protein, carbs100: p.carbs, fat100: p.fat, barcode: p.barcode)
-    }
     private func look(_ word: String) {
         hideKeyboard(); busy = true
         Task { @MainActor in

@@ -80,13 +80,20 @@ final class NutritionStore: ObservableObject {
         return out
     }
 
+    /// Alles schon einmal Eingetragene, das Letzte zuerst: geht beim Suchen und Ansagen vor, mit seinen Nährwerten und der letzten Menge
+    func ownFoods() -> [OwnFood] {
+        var seen = Set<String>(), out: [OwnFood] = []
+        for f in foods.sorted(by: { $0.date > $1.date }) where seen.insert(f.name).inserted { out.append(OwnFood(f)); if out.count >= 300 { break } }
+        return out
+    }
+
     // MARK: Hinzufügen
     func add(_ e: FoodEntry) { foods.append(e); health { await self.writeFood(e) } }
-    /// Dasselbe Lebensmittel mit derselben Menge noch einmal eintragen
-    func addAgain(_ f: FoodEntry, meal: FoodEntry.Meal, day: Date) -> FoodEntry {
-        var e = f
-        e.id = UUID(); e.meal = meal
-        e.date = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+    /// Heute jetzt, an einem anderen Tag mittags
+    private func time(_ day: Date) -> Date { cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day }
+    /// Etwas aus der Suche, von der Prüfliste oder ein Rezept eintragen
+    @discardableResult func enter(_ x: SpokenItem, meal: FoodEntry.Meal, day: Date) -> FoodEntry {
+        let e = FoodEntry(date: time(day), meal: meal, name: x.name, grams: x.grams, kcal100: x.kcal100, protein100: x.protein100, carbs100: x.carbs100, fat100: x.fat100, barcode: x.barcode)
         add(e)
         return e
     }
@@ -103,11 +110,11 @@ final class NutritionStore: ObservableObject {
         let before = lastHealth
         lastHealth = Task { await before?.value; await work() }
     }
-    /// Mahlzeit vom Vortag mit einem Tipp wiederholen
-    func repeatMeal(_ m: FoodEntry.Meal, to day: Date) {
-        guard let prev = cal.date(byAdding: .day, value: -1, to: day) else { return }
-        let time = cal.date(bySettingHour: cal.component(.hour, from: Date()), minute: cal.component(.minute, from: Date()), second: 0, of: day) ?? day
-        for var f in foods(on: prev).filter({ $0.meal == m }) { f.id = UUID(); f.date = time; add(f) }
+    /// Dieselben Einträge an einem anderen Tag noch einmal; liefert, wie sie wieder verschwinden
+    func again(_ items: [FoodEntry], on day: Date) -> () -> Void {
+        let new = items.map { var e = $0; e.id = UUID(); e.date = time(day); return e }
+        new.forEach { add($0) }
+        return { [weak self] in new.forEach { self?.remove($0) } }
     }
     /// Import aus Apple Health oder Dateien (ohne Dubletten am selben Zeitpunkt)
     func importWeights(_ list: [WeightEntry]) {
@@ -140,9 +147,8 @@ final class NutritionStore: ObservableObject {
         for t in types { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) }
     }
     /// Wasser für den gewählten Tag (heute: jetzt, sonst mittags an dem Tag)
-    func addWater(_ ml: Double, on day: Date = Date()) {
-        let cal = Calendar.current
-        var t = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+    @discardableResult func addWater(_ ml: Double, on day: Date = Date()) -> Sample {
+        var t = time(day)
         // Jeder Eintrag braucht seine eigene Sekunde, sonst löscht „Rückgängig“ in Apple Health alle vom selben Mittag
         if !cal.isDateInToday(day) { while water.contains(where: { abs($0.t.timeIntervalSince(t)) < 1 }) { t += 1 } }
         let s = Sample(t: t, v: ml); water.append(s)
@@ -151,10 +157,12 @@ final class NutritionStore: ObservableObject {
         if waterMl(on: Date()) >= goals.waterMl, waterMl(on: Date()) - ml < goals.waterMl {
             Notifier.shared.postOncePerDay("Wasserziel erreicht 💧", "\(Int(goals.waterMl).formatted()) ml heute getrunken.", id: "water")
         }
+        return s
     }
     /// Letzten Wasser-Eintrag des Tages wieder entfernen, auch aus Apple Health
-    func undoWater(on day: Date = Date()) {
-        guard let i = water.indices.filter({ cal.isDate(water[$0].t, inSameDayAs: day) }).max(by: { water[$0].t < water[$1].t }) else { return }
+    func undoWater(on day: Date = Date()) { if let last = water.filter({ cal.isDate($0.t, inSameDayAs: day) }).max(by: { $0.t < $1.t }) { removeWater(last) } }
+    func removeWater(_ s: Sample) {
+        guard let i = water.lastIndex(of: s) else { return }
         let t = water.remove(at: i).t
         // iOS löscht damit nur, was DigiFit selbst geschrieben hat
         let pred = HKQuery.predicateForSamples(withStart: t.addingTimeInterval(-0.5), end: t.addingTimeInterval(0.5))
@@ -204,10 +212,14 @@ final class NutritionStore: ObservableObject {
     }
 
     // MARK: Open Food Facts (kostenlose, offene Lebensmittel-Datenbank, kein Konto nötig)
-    struct Product { let name: String; let kcal: Double; let protein: Double; let carbs: Double; let fat: Double; let barcode: String? }
+    struct Product {
+        let name: String; let kcal: Double; let protein: Double; let carbs: Double; let fat: Double; let barcode: String?
+        /// Portion und Packung in Gramm oder Milliliter, 0 = unbekannt
+        var serving = 0.0, pack = 0.0
+    }
 
     func lookup(barcode: String) async -> Product? {
-        guard let url = URL(string: "https://world.openfoodfacts.org/api/v2/product/\(barcode).json?fields=product_name,product_name_de,brands,nutriments") else { return nil }
+        guard let url = URL(string: "https://world.openfoodfacts.org/api/v2/product/\(barcode).json?fields=product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity") else { return nil }
         var r = URLRequest(url: url); r.setValue("ZeusHUD-iOS/1.0", forHTTPHeaderField: "User-Agent")
         guard let (data, _) = try? await URLSession.shared.data(for: r),
               let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
@@ -218,7 +230,7 @@ final class NutritionStore: ObservableObject {
     func search(_ text: String) async -> [Product] {
         var c = URLComponents(string: "https://world.openfoodfacts.org/cgi/search.pl")!
         c.queryItems = [.init(name: "search_terms", value: text), .init(name: "search_simple", value: "1"), .init(name: "json", value: "1"),
-                        .init(name: "page_size", value: "25"), .init(name: "fields", value: "code,product_name,product_name_de,brands,nutriments"), .init(name: "lc", value: "de")]
+                        .init(name: "page_size", value: "25"), .init(name: "fields", value: "code,product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity"), .init(name: "lc", value: "de")]
         guard let url = c.url else { return [] }
         var r = URLRequest(url: url); r.setValue("ZeusHUD-iOS/1.0", forHTTPHeaderField: "User-Agent")
         guard let (data, _) = try? await URLSession.shared.data(for: r),
@@ -240,19 +252,23 @@ final class NutritionStore: ObservableObject {
         guard !name.isEmpty else { return nil }
         var kcal = num(n, "energy-kcal_100g")
         if kcal == 0 { kcal = num(n, "energy_100g") / 4.184 }
-        return Product(name: name, kcal: kcal, protein: num(n, "proteins_100g"), carbs: num(n, "carbohydrates_100g"), fat: num(n, "fat_100g"), barcode: barcode)
+        return Product(name: name, kcal: kcal, protein: num(n, "proteins_100g"), carbs: num(n, "carbohydrates_100g"), fat: num(n, "fat_100g"), barcode: barcode,
+                       serving: Everyday.size(num(p, "serving_quantity"), 1, 2000), pack: Everyday.size(num(p, "product_quantity"), 10, 5000))
     }
-
-    /// Einige Grundnahrungsmittel offline (Werte pro 100 g, gerundete Durchschnittswerte)
-    static let basics: [Product] = [
-        ("Apfel", 52, 0.3, 14, 0.2), ("Banane", 89, 1.1, 23, 0.3), ("Haferflocken", 372, 13.5, 59, 7), ("Vollkornbrot", 220, 8, 40, 2),
-        ("Ei (gekocht)", 155, 13, 1.1, 11), ("Hähnchenbrust", 110, 23, 0, 1.5), ("Reis (gekocht)", 130, 2.7, 28, 0.3), ("Nudeln (gekocht)", 158, 5.8, 31, 0.9),
-        ("Kartoffeln (gekocht)", 77, 2, 17, 0.1), ("Magerquark", 67, 12, 4, 0.2), ("Joghurt 1,5 %", 47, 3.4, 4.7, 1.5), ("Milch 1,5 %", 46, 3.4, 4.8, 1.5),
-        ("Lachs", 208, 20, 0, 13), ("Rinderhack", 250, 26, 0, 17), ("Brokkoli", 34, 2.8, 7, 0.4), ("Tomate", 18, 0.9, 3.9, 0.2),
-        ("Nüsse (gemischt)", 607, 20, 21, 54), ("Käse (Gouda)", 356, 25, 2, 27), ("Olivenöl", 884, 0, 0, 100), ("Proteinshake (Pulver)", 380, 75, 8, 5),
-    ].map { Product(name: $0.0, kcal: $0.1, protein: $0.2, carbs: $0.3, fat: $0.4, barcode: nil) }
 }
 
+extension OwnFood {
+    init(_ f: FoodEntry) { self.init(name: f.name, grams: f.grams, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode) }
+    init(_ x: SpokenItem) { self.init(name: x.name, grams: x.grams, kcal: x.kcal100, protein: x.protein100, carbs: x.carbs100, fat: x.fat100, barcode: x.barcode, step: x.step, unit: x.unit) }
+}
+
+extension SpokenItem {
+    /// Ein Produkt von Open Food Facts mit seiner Portion, sonst 100 Gramm
+    init(_ p: NutritionStore.Product) {
+        self = Everyday.item(OwnFood(name: p.name, grams: p.serving > 0 ? p.serving : 100, kcal: p.kcal, protein: p.protein, carbs: p.carbs, fat: p.fat, barcode: p.barcode), nil)
+        serving = p.serving; pack = p.pack
+    }
+}
 
 /// Schrittziel überall gleich (aus den Zielen; ohne Hauptthread-Zugriff lesbar)
 enum StepGoal {

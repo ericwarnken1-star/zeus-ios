@@ -65,6 +65,8 @@ final class MealPlans: ObservableObject {
     @Published var week: MealWeek? = Storage.load("meal-plan.json", as: MealWeek.self) { didSet { Storage.save(week, "meal-plan.json") } }
     @Published var shop: ShoppingState = Storage.load("shopping.json", as: ShoppingState.self) ?? ShoppingState() { didSet { Storage.save(shop, "shopping.json"); Pantry.shared.forget(shop) } }
     @Published var recipes: [Recipe] = Storage.load("recipes.json", as: [Recipe].self) ?? [] { didSet { Storage.save(recipes, "recipes.json") } }
+    /// Was oft von Hand auf die Liste kommt (Everyday.swift)
+    @Published var often: [OftenBought] = Storage.load("shop-often.json", as: [OftenBought].self) ?? [] { didSet { if often != oldValue { Storage.save(often, "shop-often.json") } } }
     /// Was gerade geplant wird: "" nichts, "week" die Woche, "recipe" ein Rezept, sonst „Tag.Mahlzeit“
     @Published private(set) var busy = ""
     @Published private(set) var error = ""
@@ -177,7 +179,7 @@ final class MealPlans: ObservableObject {
     }
     /// Rezept aus dem Wochenplan behalten. Auf der Liste stehen die Zutaten dort schon.
     func keep(_ m: PlanMeal, people: Int) {
-        addRecipe(Recipe(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal, onList: false))
+        addRecipe(Recipe(m, people: people, onList: false))
     }
 
     /// Ein einzelnes Rezept nach Wunsch von der KI, mit den eingestellten Vorlieben
@@ -188,7 +190,7 @@ final class MealPlans: ObservableObject {
             let body: [String: Any] = ["mode": "swap", "day": 0, "meal": kind.rawValue, "have": Array(recipes.map(\.title).once().prefix(40)), "pantry": Array(items.map(\.name).prefix(80))]
             let data = try await ask(body, people: people, note: String((w.isEmpty ? prefs.note : w).prefix(300)))
             let m = try JSONDecoder().decode(R.self, from: data).meal
-            let new = Recipe(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal)
+            let new = Recipe(m, people: people, onList: true)
             addRecipe(new)
             done(new)
         }
@@ -199,6 +201,21 @@ final class MealPlans: ObservableObject {
     static func date(_ w: MealWeek, _ i: Int) -> Date { Calendar.current.date(byAdding: .day, value: i, to: w.start) ?? w.start }
     /// Heutiger Tag im Plan oder nil, wenn der Plan heute nicht gilt
     static func todayIndex(_ w: MealWeek) -> Int? { (0..<7).first { Calendar.current.isDateInToday(date(w, $0)) } }
+
+    /// Ist die Woche vorbei, kauft niemand mehr dafür ein
+    static func current(_ w: MealWeek?, now: Date = Date()) -> MealWeek? { w.flatMap { Calendar.current.startOfDay(for: now) <= date($0, 6) ? $0 : nil } }
+
+    /// Gericht auf einen anderen Tag legen; steht dort schon eins zur selben Mahlzeit, tauschen beide. Die Einkaufsliste bleibt gleich.
+    func move(_ m: PlanMeal, to day: Int) { if m.day != day, var w = week { w.meals = Self.moved(w.meals, m, to: day); week = w } }
+    static func moved(_ l: [PlanMeal], _ m: PlanMeal, to day: Int) -> [PlanMeal] {
+        let order = FoodEntry.Meal.allCases
+        return l.map { x in
+            var x = x
+            if x.kind == m.kind { if x.day == m.day { x.day = day } else if x.day == day { x.day = m.day } }
+            return x
+        }
+        .sorted { ($0.day, order.firstIndex(of: $0.kind)!) < ($1.day, order.firstIndex(of: $1.kind)!) }
+    }
 
     /// Im Tagebuch gelöscht zählt nicht mehr als gegessen
     func isEaten(_ m: PlanMeal) -> Bool { m.eaten != nil && NutritionStore.shared.foods.contains { $0.id == m.eaten } }
@@ -221,11 +238,11 @@ final class MealPlans: ObservableObject {
 
     // MARK: Einkaufsliste
 
-    private static func num(_ v: Double) -> String {
+    nonisolated private static func num(_ v: Double) -> String {
         let r = (v * 10).rounded() / 10
         return r == r.rounded() ? "\(Int(r))" : String(format: "%.1f", locale: german, r)
     }
-    static func amount(_ v: Double, _ unit: String) -> String {
+    nonisolated static func amount(_ v: Double, _ unit: String) -> String {
         if v <= 0 { return "" } // ohne Angabe, z. B. Salz
         if unit == "g" && v >= 1000 { return "\(num(v / 1000)) kg" }
         if unit == "ml" && v >= 1000 { return "\(num(v / 1000)) l" }
@@ -255,31 +272,43 @@ final class MealPlans: ObservableObject {
     }
 
     /// Was gerade auf der Einkaufsliste steht, ohne die eigenen Einträge
-    var items: [ShopItem] { Self.items(week, recipes) }
-    /// Was offen auf der Liste steht, Name ohne Menge
-    var openNames: [String] {
-        (items.filter { !shop.checked.contains($0.id) }.map(\.name) + shop.own.filter { !$0.done }.map { RecipeText.ingredient($0.name)?.name ?? $0.name }).once()
+    var items: [ShopItem] { Self.items(Self.current(week), recipes) }
+    /// Eigene Liste als Zeilen: erst die Zutaten aus Plan und Rezepten, dann von Hand Geschriebenes
+    var rows: [ShopRow] {
+        items.map { ShopRow(id: $0.id, name: $0.name, amount: $0.amount, done: shop.checked.contains($0.id), cat: $0.cat) }
+            + shop.own.map { ShopRow(id: $0.id.uuidString, name: $0.name, amount: "", done: $0.done, cat: RecipeText.shelf(Everyday.entry($0.name).name), own: true) }
     }
+    /// Was offen auf der Liste steht, Name ohne Menge
+    var openNames: [String] { rows.filter { !$0.done }.map { $0.own ? Everyday.entry($0.name).name : $0.name }.once() }
     var open: Int { items.filter { !shop.checked.contains($0.id) }.count + shop.own.filter { !$0.done }.count }
 
-    func check(_ i: ShopItem) { if shop.checked.contains(i.id) { shop.checked.remove(i.id) } else { shop.checked.insert(i.id) } }
-    func check(_ o: OwnItem) { if let i = shop.own.firstIndex(where: { $0.id == o.id }) { shop.own[i].done.toggle() } }
+    private func check(key: String) { if shop.checked.contains(key) { shop.checked.remove(key) } else { shop.checked.insert(key) } }
+    private func check(own: String) { if let i = shop.own.firstIndex(where: { $0.id.uuidString == own }) { shop.own[i].done.toggle() } }
+    func check(_ i: ShopItem) { check(key: i.id) }
+    func check(_ o: OwnItem) { check(own: o.id.uuidString) }
+    func check(_ r: ShopRow) { if r.own { check(own: r.id) } else { check(key: r.id) } }
+    /// Getipptes auf die Liste, auch mehreres auf einmal. Doppeltes kommt nicht dazu, Abgehaktes ist wieder offen. Liefert, was passiert ist.
+    @discardableResult func add(_ text: String) -> ShopTake {
+        let t = Everyday.take(text, rows)
+        if !t.add.isEmpty || !t.open.isEmpty {
+            var s = shop
+            s.own.removeAll { t.drop.contains($0.id.uuidString) }
+            for i in s.own.indices where t.open.contains(s.own[i].id.uuidString) { s.own[i].done = false }
+            s.own += t.add.map { OwnItem(name: $0) }
+            shop = s
+        }
+        if !t.add.isEmpty { often = Everyday.bought(often, t.add, Date()) }
+        return t
+    }
+    /// Genau so auf die Liste, ohne nach Doppeltem zu schauen
     func addOwn(_ t: String) {
         let s = String(t.trimmingCharacters(in: .whitespacesAndNewlines).prefix(80))
         if !s.isEmpty { shop.own.append(OwnItem(name: s)) }
     }
 
-    /// Was noch offen ist, als Text zum Verschicken
+    /// Was noch offen ist, als Text zum Verschicken, nach Regalen wie auf der Seite
     var shareText: String {
-        let l = items.filter { !shop.checked.contains($0.id) }
-        var out = ["Einkaufsliste"]
-        for (id, name) in Self.cats {
-            let g = l.filter { $0.cat == id }
-            if !g.isEmpty { out.append("\n\(name)"); out += g.map { $0.amount.isEmpty ? "- \($0.name)" : "- \($0.name), \($0.amount)" } }
-        }
-        let own = shop.own.filter { !$0.done }
-        if !own.isEmpty { out.append("\nAußerdem"); out += own.map { "- \($0.name)" } }
-        return out.joined(separator: "\n")
+        (["Einkaufsliste"] + Everyday.shelves(rows.filter { !$0.done }).flatMap { title, l in ["\n\(title)"] + l.map { $0.amount.isEmpty ? "- \($0.name)" : "- \($0.name), \($0.amount)" } }).joined(separator: "\n")
     }
 
     // MARK: Einkaufsliste der Zentrale
