@@ -13,10 +13,12 @@ struct InsightsView: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    HStack {
-                        Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
-                        Spacer()
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    PageHead {
+                        HStack {
+                            Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
+                            Spacer()
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        }
                     }
                     if reader.loading { ProgressView().tint(pal.accent) }
                     // Was mehr Aufmerksamkeit braucht, steht oben. Die Einstufung selbst kommt aus `InsightEngine`.

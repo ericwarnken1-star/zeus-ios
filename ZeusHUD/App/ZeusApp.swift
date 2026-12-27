@@ -168,13 +168,14 @@ enum Screenshots {
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style).clockVeil()
+        case "uhr-protokoll": ZStack { HUDBackground(); ScrollView { LinkPanel(open: true, send: {}).padding(16) } }
         case "start": IntroView(style: style.wrappedValue)
         case "koerper": BodyView()
         case "ziele": GoalsView()
         case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
         case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
         case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
-        case "progress": ProgressTab().environment(\.pageTint, Dest.tagesform.pageTint)
+        case "progress": NavigationStack { TabbedPage(.tagesform) { _ in ProgressTab() } }
         case "routes": RoutesView()
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
         case "run": RunView().clockVeil()
@@ -190,7 +191,7 @@ enum Screenshots {
         case "essen-ansagen": FoodVoiceView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), demo: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-menge": EditFoodView(food: NutritionStore.shared.foods[0]).environment(\.pageTint, Dest.ernaehrung.pageTint)
-        case "stats": StatsView().environment(\.pageTint, Dest.statistik.pageTint)
+        case "stats": NavigationStack { TabbedPage(.statistik) { _ in StatsView() } }
         case "design": NavigationStack { DesignView(style: style) }
         case "suche": SearchView()
         case "einstellungen": NavigationStack { SettingsView() }
@@ -210,28 +211,28 @@ enum Screenshots {
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
-        case "woche": NavigationStack { WeekView() }.environment(\.pageTint, Dest.woche.pageTint).onAppear { WeekUi.shared.demo() }
+        case "woche": NavigationStack { TabbedPage(.woche) { _ in WeekView() } }.onAppear { WeekUi.shared.demo() }
         case "woche-hinweis": HomeTab(style: style).onAppear { WeekUi.shared.demo() }
         case "woche-bild": if let s = Story(.sample) { WeekStoryView(.init(story: s, at: UserDefaults.standard.integer(forKey: "woche.bild"))) }
         case "rennen": RunView().clockVeil().onAppear { RunSession.shared.demoRace() }
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
-        case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
+        case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }
         case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
         case "trainingsplan-satz": TrainPlayerView(ref: TrainPlans.shared.demoDay, light: false).onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { TrainRun.shared.demo() } }
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
-        case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "einkauf": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo() }
         case "familie": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demo() }
         case "familie-anlegen": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demoOut() }
-        case "familie-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
-        case "familie-dabei": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
+        case "familie-einkauf": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
+        case "familie-dabei": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
-        case "angebote": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
-        case "angebote-pruefen": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { Offers.shared.demo(draft: true) }
-        case "angebote-maerkte": NavigationStack { OffersView(choose: true) }.environment(\.pageTint, Dest.angebote.pageTint)
-        case "angebote-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo(); Pantry.shared.demo() }
-        case "vorrat": NavigationStack { PantryView() }.environment(\.pageTint, Dest.vorrat.pageTint).onAppear { MealPlans.shared.demo(); Pantry.shared.demo() }
+        case "angebote": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
+        case "angebote-pruefen": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { Offers.shared.demo(draft: true) }
+        case "angebote-maerkte": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: true) } }
+        case "angebote-einkauf": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); Offers.shared.demo(); Pantry.shared.demo() }
+        case "vorrat": NavigationStack { TabbedPage(.vorrat) { _ in PantryView() } }.onAppear { MealPlans.shared.demo(); Pantry.shared.demo() }
         case "entdecken": NavigationStack { DiscoverView() }.environment(\.pageTint, Dest.entdecken.pageTint).onAppear { Wishes.shared.demo() }
         case "entdecken-ort": PlaceView(place: Place(name: "Physiotherapie Beispiel", kind: "Physiotherapie", street: "Beispielstraße 1", city: "Berlin", lat: 52.53, lon: 13.38, phone: "+49 30 1234567", web: "example.org", hours: "Mo–Fr 8–18 Uhr; Sa 9–12 Uhr")).environment(\.pageTint, Dest.entdecken.pageTint)
         case "vorrat-datum": PantryItemView(item: Pantry.suggest("Milch", "2 l", "kuehl"))

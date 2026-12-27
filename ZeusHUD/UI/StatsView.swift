@@ -90,10 +90,12 @@ struct StatsView: View {
             HUDBackground()
             ScrollViewReader { proxy in ScrollView {
                 VStack(spacing: 14) {
-                    HStack {
-                        Text("Statistik").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
-                        Spacer()
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    PageHead {
+                        HStack {
+                            Text("Statistik").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
+                            Spacer()
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        }
                     }
                     Segmented(options: [(false, "Uhr"), (true, "Apple Health")], selection: Binding(get: { fromHealth }, set: { fromHealth = $0; reload() }))
                     Segmented(options: [(7, "Woche"), (30, Pro.shared.isPro ? "Monat" : "Monat 🔒")], selection: Binding(get: { days }, set: { d in

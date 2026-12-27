@@ -92,6 +92,7 @@ struct AccountView: View {
                 }
                 Text("Blutdruck-Tagebuch, Laborwerte, Medikamente, Stimmung und Rezepte sind dort nicht dabei. Die nimmst du mit „Umzug aufs neue iPhone“ mit.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                page("Mit Fluselo verbinden", "link", .wusel)
                 page("Umzug aufs neue iPhone", "iphone.and.arrow.forward", .umzug)
                 page("Datensicherung", "externaldrive.fill", .backup)
                 page("Datenschutz & Konto löschen", "hand.raised.fill", .datenschutz)

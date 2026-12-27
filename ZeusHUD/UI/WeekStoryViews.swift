@@ -525,6 +525,7 @@ struct WeekView: View {
     @ObservedObject private var notes = Notifier.shared
     @ObservedObject private var pro = Pro.shared
     @ObservedObject private var buddy = FluseloBuddy.shared
+    @Environment(\.pageTab) private var tab
 
     var body: some View {
         let weeks = WeekStories.shown(), s = ui.stories[WeekStories.key(weeks[0])], old = weeks.dropFirst().compactMap { ui.stories[WeekStories.key($0)] }
@@ -532,6 +533,7 @@ struct WeekView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PageHead { EmptyView() }
                     newest(s, WeekStories.key(weeks[0]))
                     if !old.isEmpty {
                         SectionTitle(text: "Frühere Wochen")
@@ -550,7 +552,7 @@ struct WeekView: View {
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
-        .navigationTitle("Deine Woche")
+        .navigationTitle(tab == nil ? "Deine Woche" : "")
         .task {
             await ui.refresh(w)
             if ui.play { ui.play = false; if let s = ui.stories[WeekStories.key(WeekStories.latest())] { ui.show(s) } }

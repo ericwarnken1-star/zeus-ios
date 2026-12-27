@@ -73,6 +73,12 @@ jobs:
       - name: Öffnungszeiten, Packungsvorrat und Coach-Antwort
         if: '!cancelled()'
         run: tests/gesundheit/pruefen.sh
+      - name: Meine Bereiche und zusammengelegte Seiten
+        if: '!cancelled()'
+        run: tests/bereiche/pruefen.sh
+      - name: Verbindung zur Uhr
+        if: '!cancelled()'
+        run: tests/verbindung/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py
