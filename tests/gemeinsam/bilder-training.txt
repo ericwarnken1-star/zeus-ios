@@ -1,0 +1,8 @@
+training-liste-tab -zeus.tab 1 -zeus.design glas -scroll.y 420
+training-seite -screen training-seite -zeus.design glas
+training-seite-unten -screen training-seite -zeus.design hell -zeus.bigText YES -scroll.y 620
+training-gps -screen rennen -zeus.design glas
+training-kraft -screen kraft-satz -zeus.design cyber
+training-statistik -screen stats -zeus.design hell -scroll.y 300
+training-wecker -screen hud -anleitung wecker -zeus.design glas
+training-wecker-neu -screen wecker -zeus.design glas -zeus.bigText YES
