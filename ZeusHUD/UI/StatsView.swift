@@ -152,7 +152,13 @@ struct StatsView: View {
     private func reload() {
         compute()
         guard fromHealth else { return }
-        Task { await reader.load(days: days); compute() }
+        Task { await loadHealth() }
+    }
+    private func loadHealth() async {
+        let n = days
+        await reader.load(days: n)
+        // Inzwischen den Zeitraum gewechselt: Diese Werte passen nicht mehr, also noch einmal lesen
+        if n == days { compute() } else { await loadHealth() }
     }
     private func avg(_ d: [HealthReader.Day]) -> Double { d.isEmpty ? 0 : d.map(\.value).reduce(0, +) / Double(d.count) }
 

@@ -375,8 +375,7 @@ struct ChallengesView: View {
             VStack(alignment: .leading, spacing: 12) {
                 Button { creating = true } label: { Label("Neue Challenge", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: true))
                 if list.isEmpty {
-                    Text("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
-                        .font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                    EmptyNote("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
                 }
                 ForEach(list) { c in card(c) }
             }.padding(16)
@@ -387,7 +386,10 @@ struct ChallengesView: View {
     }
 
     private func load() async {
-        list = await cloud.challenges().filter { !mod.isBlocked($0.creator) }
+        let new = await cloud.challenges()
+        // Ohne Verbindung bleibt stehen, was schon da ist
+        guard !new.isEmpty || !cloud.unreachable else { return }
+        list = new.filter { !mod.isBlocked($0.creator) }
         for c in list { standings[c.id] = await cloud.standings(c) }
     }
 
@@ -525,7 +527,9 @@ struct LiveFriendsView: View {
     }
 
     private func load(fit: Bool) async {
-        live = await cloud.liveFriends().filter { !mod.isBlocked($0.user_id) }
+        let new = await cloud.liveFriends()
+        // Ohne Verbindung bleibt stehen, was schon da ist (die Uhrzeit steht dabei)
+        if !new.isEmpty || !cloud.unreachable { live = new.filter { !mod.isBlocked($0.user_id) } }
         if fit, let f = live.first {
             region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon), span: MKCoordinateSpan(latitudeDelta: 0.08, longitudeDelta: 0.08))
         }

@@ -97,7 +97,7 @@ enum Sports {
         s("volleyball", "Volleyball", "🏐", "Ballsport", .volleyball, met: 4),
         s("handball", "Handball", "🤾", "Ballsport", .handball, met: 8),
         s("tennis", "Tennis", "🎾", "Ballsport", .tennis, met: 7),
-        s("padel", "Padel", "🎾", "Ballsport", .paddleSports, met: 6),
+        s("padel", "Padel", "🎾", "Ballsport", .tennis, met: 6),   // Apple kennt kein Padel, .paddleSports ist Paddeln im Boot
         s("squash", "Squash", "🟢", "Ballsport", .squash, met: 9),
         s("badminton", "Badminton", "🏸", "Ballsport", .badminton, met: 5.5),
         s("tabletennis", "Tischtennis", "🏓", "Ballsport", .tableTennis, met: 4),

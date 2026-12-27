@@ -99,12 +99,16 @@ final class WeatherStore: NSObject, ObservableObject, CLLocationManagerDelegate 
         let p = profile
         loading = true; error = ""
         Task {
-            defer { loading = false }
+            // Inzwischen eine andere Sportart gewählt: Dann zählt nur noch deren Antwort
+            defer { if p == profile { loading = false } }
             do {
                 let d = try await Cloud.shared.anon("/functions/v1/weather", body: ["lat": lat, "lon": lon, "profile": p])
-                report = try JSONDecoder().decode(WeatherReport.self, from: d)
+                let r = try JSONDecoder().decode(WeatherReport.self, from: d)
+                guard p == profile else { return }
+                report = r
                 fetchedAt = Date()
             } catch {
+                guard p == profile else { return }
                 self.error = "Wetter gerade nicht erreichbar."
             }
         }

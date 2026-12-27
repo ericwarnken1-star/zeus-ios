@@ -215,7 +215,10 @@ struct RoutesView: View {
                         if loading { ProgressView().tint(pal.accent) }
                         if loc.denied { Text("Standort ist aus. Bitte in den Einstellungen erlauben, um Routen in der Nähe zu sehen.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                         if failed { Text("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung und zieh die Seite nach unten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                        if routes.isEmpty && !loading && !failed && !loc.denied {
+                        if loc.coord == nil && !loc.denied {
+                            Text(loc.failed ? "Dein Standort ließ sich nicht bestimmen. Zieh die Seite nach unten, um es noch einmal zu versuchen." : "Dein Standort wird gesucht …")
+                                .font(HUDFont.body(14)).foregroundColor(loc.failed ? Palette.amber : Palette.dim)
+                        } else if routes.isEmpty && !loading && !failed && !loc.denied {
                             Text("Noch keine Routen in deiner Nähe. Lauf oder fahr eine Strecke mit GPS und teile sie danach, dann bist du der Erste!")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
@@ -226,7 +229,7 @@ struct RoutesView: View {
                 }
                 .padding(16)
             }
-            .refreshable { await load() }
+            .refreshable { if loc.coord == nil, cloud.loggedIn { loc.request() } else { await load() } }
         }
         .onAppear { if cloud.loggedIn { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
         .onChange(of: cloud.loggedIn) { on in if on { loc.request() } }

@@ -249,6 +249,7 @@ struct CoachTab: View {
                     TabHeader(title: "Coach", subtitle: "Dein KI-Trainer · Claude")
                     if !messages.isEmpty {
                         Button("Neu") { store.messages = []; store.save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+                            .disabled(sending)   // sonst landet die Antwort im leeren Gespräch
                     }
                 }
                 ScrollViewReader { proxy in
@@ -357,9 +358,10 @@ enum CoachContext {
         for i in (0..<7).reversed() {
             let day = cal.date(byAdding: .day, value: -i, to: cal.startOfDay(for: Date()))!
             let steps = w.history.steps(on: day)
-            let sleep = nights[day] ?? 0
+            // Fehlt etwas, soll der Coach nicht „0 Stunden geschlafen“ daraus machen
+            let sleep = nights[day].map { String(format: "%.1f h Schlaf", $0) } ?? "Schlaf nicht gemessen"
             let kcal = n.totals(on: day).kcal
-            lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(String(format: "%.1f", sleep)) h Schlaf, \(Int(kcal)) kcal gegessen")
+            lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(sleep), " + (kcal > 0 ? "\(Int(kcal)) kcal gegessen" : "kein Essen eingetragen"))
         }
         out.append("Letzte 7 Tage:\n" + lines.joined(separator: "\n"))
         let recent = WorkoutLog.all().filter { $0.start > cal.startOfDay(for: Date()).addingTimeInterval(-14 * 86_400) }

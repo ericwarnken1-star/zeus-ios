@@ -142,7 +142,9 @@ final class NutritionStore: ObservableObject {
     /// Wasser für den gewählten Tag (heute: jetzt, sonst mittags an dem Tag)
     func addWater(_ ml: Double, on day: Date = Date()) {
         let cal = Calendar.current
-        let t = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+        var t = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+        // Jeder Eintrag braucht seine eigene Sekunde, sonst löscht „Rückgängig“ in Apple Health alle vom selben Mittag
+        if !cal.isDateInToday(day) { while water.contains(where: { abs($0.t.timeIntervalSince(t)) < 1 }) { t += 1 } }
         let s = Sample(t: t, v: ml); water.append(s)
         health { await self.save([HKQuantitySample(type: HKQuantityType(.dietaryWater), quantity: HKQuantity(unit: .literUnit(with: .milli), doubleValue: ml), start: s.t, end: s.t)]) }
         if waterMl(on: Date()) >= goals.waterMl { Badges.shared.record(.water) }
@@ -194,7 +196,7 @@ final class NutritionStore: ObservableObject {
 
     @MainActor private func setMessage(_ s: String) { message = s }
     private func save(_ s: [HKSample]) async {
-        do { try await HealthExporter.shared.requestAuthorization(); try await HealthExporter.shared.store.save(s) }
+        do { try await HealthExporter.shared.save(s) }
         catch {
             // Wer Apple Health nicht erlaubt hat, will das nicht nach jedem Eintrag lesen
             if !HealthExporter.denied(error) { await setMessage("Apple Health: \(HealthExporter.text(error))") }
