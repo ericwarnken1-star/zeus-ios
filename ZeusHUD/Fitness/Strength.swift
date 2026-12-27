@@ -10,6 +10,9 @@ struct LiftSet: Codable, Identifiable, Hashable {
     var reps: Int
     /// Geschätztes Maximalgewicht für eine Wiederholung (Epley)
     var oneRM: Double { reps <= 1 ? kg : kg * (1 + Double(reps) / 30) }
+}
+
+extension LiftSet {
     var work: LiftRules.Work { LiftRules.Work(kg: kg, reps: reps) }
 }
 
