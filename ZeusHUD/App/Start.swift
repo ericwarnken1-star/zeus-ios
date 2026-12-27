@@ -196,7 +196,7 @@ private struct BodyAim: View {
             HStack(spacing: 10) {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(levels[i].0).font(HUDFont.body(18, bold: true)).foregroundColor(Palette.text)
-                    Text(levels[i].1).font(HUDFont.body(15)).foregroundColor(on ? Palette.text : Palette.dim).multilineTextAlignment(.leading)
+                    Text(levels[i].1).font(HUDFont.body(15)).foregroundColor(on ? Palette.text : Palette.dim).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 Image(systemName: on ? "checkmark.circle.fill" : "circle").font(.system(size: 24)).foregroundColor(on ? pal.accent : Palette.dim)
