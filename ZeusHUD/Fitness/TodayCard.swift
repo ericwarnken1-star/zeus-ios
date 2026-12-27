@@ -5,20 +5,21 @@ import SwiftUI
 enum TodayList {
     static func items(_ now: Date = Date()) -> [Today.Item] {
         if Screenshots.active { return demo }
-        let cal = Calendar.current, wellness = Wellness.shared, bp = BPReminder.shared, plans = MealPlans.shared
+        // Medikamente und Blutdruck stehen immer da, auch wenn ihr Bereich ausgeblendet ist
+        let cal = Calendar.current, wellness = Wellness.shared, bp = BPReminder.shared, plans = MealPlans.shared, areas = Areas.shared
         func minute(_ d: Date) -> Int { cal.component(.hour, from: d) * 60 + cal.component(.minute, from: d) }
         let meds = wellness.meds.filter(\.on).flatMap { m in m.minutes.map { Today.Dose(name: m.name, dose: m.dose, minute: $0, taken: wellness.isTaken(m, $0)) } }
         let measured = BPDiary.shared.entries.filter { cal.isDateInToday($0.date) }.map { minute($0.date) }
         var unit: Today.Unit?
-        if let n = Plans.shared.next, let d = n.date, d <= now {
+        if let n = Plans.shared.next, let d = n.date, d <= now, !areas.hidden(.kiplan) {
             unit = Today.Unit(title: n.title, late: cal.dateComponents([.day], from: cal.startOfDay(for: d), to: cal.startOfDay(for: now)).day ?? 0)
         }
         var dishes: [Today.Dish] = []
-        if let w = plans.week, let i = MealPlans.todayIndex(w) {
+        if let w = plans.week, let i = MealPlans.todayIndex(w), !areas.hidden(.essensplan) {
             dishes = w.meals.filter { $0.day == i }.map { Today.Dish(meal: $0.kind.rawValue, title: $0.title, eaten: plans.isEaten($0)) }
         }
         return Today.items(now: minute(now), meds: meds, bp: bp.on ? Today.Pressure(minutes: bp.minutes, done: measured) : nil, train: unit, meals: dishes,
-                           pantry: Pantry.shared.state.items.map { Today.Stock(name: $0.name, left: Pantry.left($0)) })
+                           pantry: areas.hidden(.vorrat) ? [] : Pantry.shared.state.items.map { Today.Stock(name: $0.name, left: Pantry.left($0)) })
     }
 
     /// Beispiel nur für Bildschirmfotos im Simulator
@@ -53,6 +54,7 @@ private struct TodayReader<Content: View>: View {
     @ObservedObject private var meals = MealPlans.shared
     @ObservedObject private var food = NutritionStore.shared
     @ObservedObject private var pantry = Pantry.shared
+    @ObservedObject private var areas = Areas.shared
     private let content: ([Today.Item]) -> Content
     init(@ViewBuilder _ content: @escaping ([Today.Item]) -> Content) { self.content = content }
     var body: some View {

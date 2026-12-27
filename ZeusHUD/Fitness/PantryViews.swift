@@ -31,7 +31,7 @@ struct PantryView: View {
             PantryReminder()
             MealNote(text: "Geschätzte Daten sind nur ein grober Richtwert. Es zählt, was auf der Packung steht. Nach dem Mindesthaltbarkeitsdatum ist vieles noch gut, nach dem Verbrauchsdatum bitte nicht mehr essen. Dein Vorrat bleibt auf diesem iPhone.", size: 13)
         }
-        .sheet(item: $edit) { PantryItemView(item: $0).environment(\.palette, pal) }
+        .sheet(item: $edit) { PantryItemView(item: $0).environment(\.palette, pal).environment(\.pageTab, nil) }
         // Erst wenn der Scanner ganz zu ist, das nächste Fenster öffnen
         .sheet(isPresented: $scanning, onDismiss: lookup) {
             ZStack(alignment: .top) {

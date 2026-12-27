@@ -8,19 +8,20 @@ import UserNotifications
 
 /// Die Bereiche der Einstellungen. Der Name ist gleich dem in `Dest`, damit jede Seite normal geöffnet werden kann.
 enum SettingsArea: String, CaseIterable, Identifiable {
-    case setIch, setAussehen, setHinweise, setUhr
+    case setIch, setAussehen, setBereiche, setHinweise, setUhr
     case setTraining, setEssen, setGesundheit
     case setPrivat, setDaten, setApp
 
     var id: String { rawValue }
     var dest: Dest { Dest(rawValue: rawValue) ?? .einstellungen }
 
-    static let groups: [[SettingsArea]] = [[.setIch, .setAussehen, .setHinweise, .setUhr], [.setTraining, .setEssen, .setGesundheit], [.setPrivat, .setDaten, .setApp]]
+    static let groups: [[SettingsArea]] = [[.setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr], [.setTraining, .setEssen, .setGesundheit], [.setPrivat, .setDaten, .setApp]]
 
     var title: String {
         switch self {
         case .setIch: return "Körper und Ziele"
         case .setAussehen: return "Aussehen"
+        case .setBereiche: return "Meine Bereiche"
         case .setHinweise: return "Mitteilungen und Erinnerungen"
         case .setUhr: return "Uhr und Geräte"
         case .setTraining: return "Training"
@@ -43,6 +44,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch: return "Alter, Gewicht, Schritte, Kalorien, Wasser"
         case .setAussehen: return "Design, Schrift, Farben, Startseite"
+        case .setBereiche: return "Ausblenden, was du nicht brauchst"
         case .setHinweise: return "Puls, Schlaf, Schrittziel, Blutdruck, Vorrat"
         case .setUhr: return "Verbinden, Wecker, Erinnerungen, Sensoren"
         case .setTraining: return "Sprach-Coach, Rennen, Regenradar, Plan"
@@ -57,6 +59,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch: return "target"
         case .setAussehen: return "paintbrush.fill"
+        case .setBereiche: return "square.grid.2x2.fill"
         case .setHinweise: return "bell.fill"
         case .setUhr: return "applewatch"
         case .setTraining: return "figure.run"
@@ -71,6 +74,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch, .setEssen: return Hue.food
         case .setAussehen: return Hue.stress
+        case .setBereiche: return Color(hex: 0x8e6bff)
         case .setHinweise: return Hue.pulse
         case .setUhr: return Hue.weight
         case .setTraining: return Hue.steps
@@ -266,6 +270,7 @@ extension SettingsArea {
         switch self {
         case .setIch: return Self.ich()
         case .setAussehen: return Self.aussehen()
+        case .setBereiche: return Self.bereiche()
         case .setHinweise: return Self.hinweise()
         case .setUhr: return Self.uhr()
         case .setTraining: return Self.training()
@@ -331,6 +336,11 @@ extension SettingsArea {
         return [SettingsBlock(title: "Design", items: [design, herz]),
                 SettingsBlock(title: "Lesbarkeit", items: [gross, kontrast]),
                 SettingsBlock(title: "Startseite und Menü", items: [bauen, figur, liste, zurueck, tour])]
+    }
+
+    private static func bereiche() -> [SettingsBlock] {
+        let wahl = row("Meine Bereiche", "ausblenden einblenden verstecken menü aufräumen weniger übersichtlich anpassen training essen coach freunde zyklus medikamente fluselo") { AreaSwitches() }
+        return [SettingsBlock(title: "Das brauche ich", note: "Was du ausschaltest, verschwindet aus dem Menü und von der Startseite. Deine Daten bleiben, Erinnerungen laufen weiter, und über die Suche findest du alles wieder.", items: [wahl])]
     }
 
     private static func note(_ title: String, _ words: String, _ key: ReferenceWritableKeyPath<Notifier, Bool>) -> Setting {

@@ -6,8 +6,6 @@ struct ProgressTab: View {
     @Environment(\.palette) var pal
     @ObservedObject private var notes = Notifier.shared
     @State private var scores = DayScores()
-    @State private var showStats = false
-    @State private var showReport = false
     @State private var loaded = false
     @State private var vo2: (value: Double, measured: Bool)?
     @State private var shareImage: UIImage?
@@ -21,9 +19,11 @@ struct ProgressTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    HStack(alignment: .top) {
-                        TabHeader(title: "Mein Tag", subtitle: "Tagesform · Belastung · Schlaf · Serien")
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                    PageHead {
+                        HStack(alignment: .top) {
+                            TabHeader(title: "Mein Tag")
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                        }
                     }
                     TodayCard()
                     if scores.sick { sickCard }
@@ -43,11 +43,6 @@ struct ProgressTab: View {
                     SectionTitle(text: "Persönliche Rekorde")
                     recordsCard
                     Button("Tageskarte teilen") { share() }.buttonStyle(HUDButtonStyle())
-                    SectionTitle(text: "Auswertung")
-                    HStack(spacing: 10) {
-                        Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
-                    }
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
@@ -57,8 +52,6 @@ struct ProgressTab: View {
         }
         .task { if !loaded { loaded = true; await load() } }
         .onReceive(w.$liveHR) { _ in recompute() }
-        .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showShare) { if let img = shareImage { ShareSheet(items: [img]) } }
     }
 

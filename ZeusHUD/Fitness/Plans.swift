@@ -202,10 +202,12 @@ struct PlanPicker: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    HStack {
-                        Text("Trainingspläne").font(HUDFont.title).foregroundColor(Palette.text)
-                        Spacer()
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    PageHead {
+                        HStack {
+                            Text("Trainingspläne").font(HUDFont.title).foregroundColor(Palette.text)
+                            Spacer()
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        }
                     }
                     TrainPlanCard { if sheet { dismiss() } }
                     SectionTitle(text: "Fertige Pläne")

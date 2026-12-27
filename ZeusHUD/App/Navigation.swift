@@ -1,3 +1,4 @@
+import Combine
 import SwiftUI
 
 /// Alle Ziele der App an einer Stelle: für Kacheln, Ordner, Suche und eigene Seiten.
@@ -14,7 +15,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung
     case einstellungen
     // Bereiche der Einstellungen (`SettingsArea`, gleiche Namen)
-    case setIch, setAussehen, setHinweise, setUhr, setTraining, setEssen, setGesundheit, setPrivat, setDaten, setApp
+    case setIch, setAussehen, setBereiche, setHinweise, setUhr, setTraining, setEssen, setGesundheit, setPrivat, setDaten, setApp
 
     var id: String { rawValue }
     /// Bereich der Einstellungen, falls dieses Ziel einer ist
@@ -52,7 +53,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .ziele: return "Ziele"
         case .essensplan: return "Essensplan"
         case .essensVorlieben: return "Essens-Vorlieben"
-        case .einkauf: return "Einkaufsliste"
+        case .einkauf: return "Einkaufen"
         case .familie: return "Gemeinsame Liste"
         case .rezepte: return "Rezepte"
         case .angebote: return "Angebote"
@@ -77,7 +78,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .datenschutz: return "Datenschutz"
         case .anleitung: return "Anleitungen"
         case .einstellungen: return "Einstellungen"
-        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.head ?? "Einstellungen"
+        case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.head ?? "Einstellungen"
         }
     }
 
@@ -138,7 +139,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .datenschutz: return "hand.raised.fill"
         case .anleitung: return "questionmark"
         case .einstellungen: return "gearshape.fill"
-        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.symbol ?? "gearshape.fill"
+        case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.symbol ?? "gearshape.fill"
         }
     }
 
@@ -162,7 +163,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .backup, .umzug, .anleitung: return Color(hex: 0x2e8bff)
         case .pro: return Color(hex: 0xffb020)
         case .datenschutz: return Color(hex: 0x5b6b86)
-        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.color ?? Color(hex: 0x7c7f8a)
+        case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.color ?? Color(hex: 0x7c7f8a)
         }
     }
 
@@ -194,7 +195,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .ziele: return "kalorienziel wasserziel zielgewicht schrittziel"
         case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge vorlieben allergie mag ich nicht"
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
-        case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
+        case .einkauf: return "einkaufsliste einkaufszettel zutaten supermarkt wochenplan"
         case .familie: return "einkaufsliste teilen familie gemeinsam einladen code partner wg"
         case .rezepte: return "rezept kochen backen kochbuch gerichte zutaten einkaufsliste ki idee"
         case .angebote: return "supermarkt prospekt sparen einkaufen plz markt rewe edeka lidl aldi netto penny kaufland preis"
@@ -222,13 +223,14 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         }
     }
 
+    /// Inhalt der Ordner. Was als Reiter auf einer anderen Seite steht (`AreaRules`), steht hier nicht noch einmal.
     var children: [Dest] {
         switch self {
-        case .fAuswertung: return [.tagesform, .woche, .statistik, .bericht, .level]
-        case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
+        case .fAuswertung: return [.tagesform, .level]
+        case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .geraete, .routen, .entdecken, .atmen]
         case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
-        case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.einstellungen, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fFreunde: return [.freunde, .routen, .konto]
+        case .fMehr: return [.einstellungen, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -249,6 +251,8 @@ final class Router: ObservableObject {
     @Published private(set) var toast = ""
     @Published private(set) var undo: (() -> Void)?
     private var flashNo = 0
+    /// Reiter auf der offenen Seite wechseln (`TabbedPage`)
+    let turn = PassthroughSubject<Dest, Never>()
     /// Die Seite „Uhr“ soll gleich nach der Uhr suchen (aus der Einführung)
     @Published var scanWatch = false
     /// Obere Kante der schwebenden Leiste (Fensterkoordinaten)
@@ -286,8 +290,10 @@ final class Router: ObservableObject {
 
     /// Aus einer Mitteilung heraus öffnen. Ist die Seite schon offen, bleibt sie stehen. Eine offene Wochen-Story läge darüber, darum geht sie zuerst zu.
     func show(_ d: Dest) {
-        WeekUi.shared.close { if (self.tab == 4 ? self.morePath : self.tab == 0 ? self.homePath : []).last != d { self.open(d) } }
+        WeekUi.shared.close { if self.top != d || d.tabs != nil { self.open(d) } }
     }
+    /// Oberste Seite im offenen Reiter der Leiste
+    private var top: Dest? { tab == 4 ? morePath.last : tab == 0 ? homePath.last : nil }
 
     static func recentInfo(_ key: String) -> (title: String, symbol: String, color: Color) {
         switch key {
@@ -312,6 +318,11 @@ final class Router: ObservableObject {
         case .coach: select(tab: 3)
         case .ernaehrung: select(tab: 2)
         default:
+            if d.tabs != nil {
+                turn.send(d)
+                // Liegt die Seite schon vorn, wechselt nur ihr Reiter
+                if top?.main == d.main { return }
+            }
             if tab == 4 { morePath.append(d) } else { tab = 0; homePath.append(d) }
         }
     }
@@ -378,12 +389,12 @@ struct DestView: View {
     @ObservedObject private var pro = Pro.shared
     init(dest: Dest, style: Binding<HeartStyle>) { self.dest = dest; self._style = style }
     var body: some View {
-        Group { if pro.allows(dest) { content } else { ProView(feature: dest.title) } }
-            .environment(\.pageTint, dest.pageTint)
+        if dest.tabs == nil { page(dest).environment(\.pageTint, dest.pageTint) } else { TabbedPage(dest) { page($0) }.id(dest) }
     }
-    @ViewBuilder private var content: some View {
-        switch dest {
-        case .fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr: FolderView(folder: dest)
+    @ViewBuilder private func page(_ d: Dest) -> some View { if pro.allows(d) { content(d) } else { ProView(feature: d.title) } }
+    @ViewBuilder private func content(_ d: Dest) -> some View {
+        switch d {
+        case .fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr: FolderView(folder: d)
         case .tagesform: ProgressTab()
         case .woche: WeekView()
         case .statistik: StatsView()
@@ -426,7 +437,7 @@ struct DestView: View {
         case .datenschutz: PrivacyView()
         case .anleitung: GuidesView()
         case .einstellungen: SettingsView()
-        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: SettingsAreaView(area: dest.area ?? .setApp)
+        case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: SettingsAreaView(area: d.area ?? .setApp)
         case .gps, .training, .essen, .essenSprache, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }
@@ -444,7 +455,7 @@ struct RoundTile: View {
                 ZStack {
                     IconFill(color: dest.color).clipShape(IconOutline(size: size))
                     if dest.isFolder {
-                        let kids = Array(dest.children.prefix(4))
+                        let kids = Array(Areas.shared.menu(dest.children).prefix(4))
                         LazyVGrid(columns: [GridItem(.fixed(size * 0.24)), GridItem(.fixed(size * 0.24))], spacing: size * 0.06) {
                             ForEach(kids) { k in
                                 RoundedRectangle(cornerRadius: 4).fill(k.color).frame(width: size * 0.24, height: size * 0.24)
@@ -480,12 +491,14 @@ struct TileGrid: View {
 
 struct FolderView: View {
     let folder: Dest
+    @ObservedObject private var areas = Areas.shared
+    init(folder: Dest) { self.folder = folder }
     var body: some View {
         ZStack {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    TileGrid(items: folder.children).padding(.top, 12)
+                    TileGrid(items: areas.menu(folder.children)).padding(.top, 12)
                 }.padding(16)
             }
         }
@@ -494,19 +507,26 @@ struct FolderView: View {
 }
 
 struct AllFunctionsView: View {
+    @ObservedObject private var areas = Areas.shared
     var body: some View {
+        // Ein Abschnitt, von dem nur noch steht, was auch woanders steht, fällt weg, wie ein Ordner auf der Startseite
+        let folders = areas.home([[Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr].map { HomeItem.folder($0.title, $0.children) }])[0]
+        let gone = Dest.searchable.filter { $0.main == $0 && areas.hidden($0) }
         ZStack {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                        Text(f.title).font(HUDFont.ui(17, .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
-                        TileGrid(items: f.children.filter { $0 != .alle })
-                    }
+                    ForEach(folders) { section($0.name, $0.apps) }
+                    if !gone.isEmpty { section("Ausgeblendet", gone) }
+                    Button("Meine Bereiche") { Router.shared.open(.setBereiche) }.buttonStyle(HUDButtonStyle())
                 }.padding(16)
             }
         }
         .navigationTitle("Alle Funktionen")
+    }
+    @ViewBuilder private func section(_ title: String, _ pages: [Dest]) -> some View {
+        Text(title).font(HUDFont.ui(17, .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
+        TileGrid(items: pages)
     }
 }
 
@@ -520,7 +540,7 @@ struct SearchView: View {
     /// Funktionen und Einstellungen zusammen. Gibt es bei einem davon genaue Treffer, zählen Tippfehler nirgends.
     private var results: (pages: [Dest], settings: [(area: SettingsArea, item: Setting, words: String)]) {
         let pages = Dest.searchable
-        if empty { return (pages, []) }
+        if empty { return (Areas.shared.menu(pages), []) }
         let all = q.trimmingCharacters(in: .whitespaces).count < 2 ? [] : SettingsArea.searchable
         var list: [(title: String, words: String)] = pages.map { (title: $0.title, words: $0.keywords) }
         list += all.map { (title: $0.item.title, words: $0.words) }
@@ -562,7 +582,7 @@ struct SearchView: View {
                                 }
                                 SectionTitle(text: "Alle Funktionen")
                             }
-                            ForEach(found.pages) { d in line(d.title, d.symbol, d.color) { go(d) } }
+                            ForEach(found.pages) { d in line(d.title, d.symbol, d.color, hint: Areas.shared.note(d)) { go(d) } }
                             ForEach(found.settings, id: \.item.title) { f in line(f.item.title, f.area.symbol, f.area.color, hint: "Einstellungen › \(f.area.title)") { go(f.area.dest) } }
                             if found.pages.isEmpty && found.settings.isEmpty {
                                 Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Rezepte“.").font(HUDFont.body(16)).foregroundColor(Palette.dim)
@@ -665,22 +685,32 @@ struct AboveBar: ViewModifier {
 /// In der Mitte das Herz (Home, Doppeltipp = Umschalter).
 struct BottomBar: View {
     @ObservedObject var router = Router.shared
+    @ObservedObject private var areas = Areas.shared
     @Environment(\.palette) var pal
     @Namespace private var ns
+    init() {}
     var body: some View {
+        // Beide Hälften sind gleich breit, damit das Herz auch mit ausgeblendeten Bereichen in der Mitte bleibt
         HStack(spacing: 0) {
-            item(1, "figure.run", "Training")
-            item(2, "fork.knife", "Essen")
+            HStack(spacing: 0) {
+                if !areas.hidden(.training) { item(1, "figure.run", "Training") }
+                if !areas.hidden(.ernaehrung) { item(2, "fork.knife", "Essen") }
+                if areas.hidden(.training) && areas.hidden(.ernaehrung) { myDay }
+            }
+            .frame(maxWidth: .infinity)
             Image(systemName: "heart.fill").font(.system(size: 25, weight: .semibold)).foregroundColor(pal.onAccent)
                 .frame(width: 54, height: 54)
                 .background(Circle().fill(pal.accent.opacity(router.tab == 0 ? 1 : 0.85)))
                 .overlay(Circle().stroke(IconFill.edge, lineWidth: 1))
-                .frame(maxWidth: .infinity)
+                .padding(.horizontal, 7)
                 .contentShape(Rectangle())
                 .onTapGesture { withAnimation(.spring(response: 0.35)) { router.heart() } }
                 .accessibilityLabel("Startseite").accessibilityAddTraits(router.tab == 0 ? [.isButton, .isSelected] : .isButton)
-            item(3, "sparkles", "Coach")
-            item(4, "square.grid.2x2.fill", "Mehr")
+            HStack(spacing: 0) {
+                if !areas.hidden(.coach) { item(3, "sparkles", "Coach") }
+                item(4, "square.grid.2x2.fill", "Mehr")
+            }
+            .frame(maxWidth: .infinity)
         }
         .padding(4)
         .background(GlassBackground(shape: Capsule(), veil: 0.5).shadow(color: .black.opacity(AppDesign.current.light ? 0.12 : 0.3), radius: 16, y: 6))
@@ -691,10 +721,20 @@ struct BottomBar: View {
 
     private func item(_ i: Int, _ sym: String, _ label: String) -> some View {
         let on = router.tab == i
-        return Button {
+        return button(sym, label, on: on) {
             if on && i == 4 { router.morePath = [] }
             withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { router.select(tab: i) }
-        } label: {
+        }
+    }
+
+    /// Sind Training und Essen ausgeblendet, steht links „Mein Tag“
+    private var myDay: some View {
+        let on = router.tab == 0 && router.homePath.last?.main == .tagesform
+        return button(Dest.tagesform.symbol, Dest.tagesform.title, on: on) { if !on { router.home(); router.open(.tagesform) } }
+    }
+
+    private func button(_ sym: String, _ label: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
             VStack(spacing: 2) {
                 Image(systemName: sym).font(.system(size: 20, weight: .semibold)).frame(height: 24)
                 Text(label).font(.system(size: 11, weight: on ? .semibold : .medium))
