@@ -387,18 +387,7 @@ struct MoodPanel: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Letzte 14 Tage")
                     if well.moods.isEmpty { Text("Noch keine Einträge. Ein Tipp am Tag reicht.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
-                    else { HStack(alignment: .bottom, spacing: 4) {
-                        ForEach(well.moods.suffix(14)) { m in
-                            VStack(spacing: 2) {
-                                RoundedRectangle(cornerRadius: 3).fill(pal.accent).frame(height: CGFloat(m.mood) * 12)
-                                RoundedRectangle(cornerRadius: 3).fill(Palette.amber.opacity(0.8)).frame(height: CGFloat(m.energy) * 6)
-                                Text(m.date.formatted(.dateTime.day())).font(HUDFont.mono(8)).foregroundColor(Palette.dim)
-                            }.frame(maxWidth: .infinity)
-                                .accessibilityElement(children: .ignore)
-                                .accessibilityLabel("\(m.date.formatted(.dateTime.day().month(.wide))): Stimmung \(m.mood) von 5, Energie \(m.energy) von 5")
-                        }
-                    }.frame(height: 110, alignment: .bottom) }
-                    Text("Farbe: Stimmung · Gelb: Energie").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    else { MoodChart(moods: well.moods) }
                 }
             }
             Panel {
@@ -492,6 +481,49 @@ struct CyclePanel: View {
                 if !info.isEmpty { Text(info).font(HUDFont.body(14)).foregroundColor(Palette.green) }
             }
         }
+    }
+}
+
+/// Stimmung und Energie der letzten 14 Tage: je Tag zwei schmale Balken von 1 bis 5, Tage ohne Eintrag bleiben als Punkt sichtbar
+private struct MoodChart: View {
+    let moods: [MoodEntry]
+    @Environment(\.palette) private var pal
+    private var days: [(date: Date, mood: MoodEntry?)] {
+        let cal = Calendar.current, today = cal.startOfDay(for: Date())
+        return (0..<14).compactMap { cal.date(byAdding: .day, value: $0 - 13, to: today) }
+            .map { d in (d, moods.last { cal.isDate($0.date, inSameDayAs: d) }) }
+    }
+    var body: some View {
+        let mood = Hue.of(Hue.stress, pal), energy = Hue.day
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .bottom, spacing: 2) {
+                ForEach(days, id: \.date) { day in
+                    VStack(spacing: 6) {
+                        HStack(alignment: .bottom, spacing: 2) {
+                            if let m = day.mood { bar(m.mood, mood); bar(m.energy, energy) }
+                            else { Circle().fill(Palette.fill).frame(width: 6, height: 6) }
+                        }
+                        .frame(height: 80, alignment: .bottom)
+                        Text(day.date.formatted(.dateTime.day().locale(german))).font(HUDFont.mono(8)).foregroundColor(Palette.dim).lineLimit(1).minimumScaleFactor(0.7)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(spoken(day.date, day.mood))
+                }
+            }
+            HStack(spacing: 16) { key("Stimmung", mood); key("Energie", energy) }
+        }
+        .padding(.top, 4)
+    }
+    private func bar(_ v: Int, _ c: Color) -> some View {
+        Capsule().fill(LinearGradient(colors: [Hue.light(c), c], startPoint: .top, endPoint: .bottom)).frame(width: 7, height: CGFloat(v) * 16)
+    }
+    private func key(_ t: String, _ c: Color) -> some View {
+        HStack(spacing: 6) { Circle().fill(c).frame(width: 8, height: 8); Text(t).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
+    }
+    private func spoken(_ d: Date, _ m: MoodEntry?) -> String {
+        let day = d.formatted(.dateTime.day().month(.wide).locale(german))
+        return m.map { "\(day): Stimmung \($0.mood) von 5, Energie \($0.energy) von 5" } ?? "\(day): kein Eintrag"
     }
 }
 
