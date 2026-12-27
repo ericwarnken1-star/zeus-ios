@@ -330,8 +330,8 @@ struct PrivacyView: View {
                                 Label2(text: "Konto löschen")
                                 Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Fluselo, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button(deleting ? "Wird gelöscht …" : "Konto endgültig löschen") { confirmDelete = true }
-                                    .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
+                                Button { confirmDelete = true } label: { Text(deleting ? "Wird gelöscht …" : "Konto endgültig löschen").foregroundColor(Palette.red) }
+                                    .buttonStyle(HUDButtonStyle()).disabled(deleting)
                             }
                         }
                     }
