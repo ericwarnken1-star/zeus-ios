@@ -1,0 +1,1424 @@
+{
+ "usual": [
+  {
+   "nights": [],
+   "out": null
+  },
+  {
+   "nights": [
+    7,
+    8
+   ],
+   "out": null
+  },
+  {
+   "nights": [
+    7,
+    8,
+    6.5
+   ],
+   "out": 7.166666666666667
+  },
+  {
+   "nights": [
+    7,
+    0.5,
+    8,
+    0.2,
+    6
+   ],
+   "out": 7
+  },
+  {
+   "nights": [
+    5.5,
+    5.75,
+    6,
+    5.25,
+    5.5
+   ],
+   "out": 5.6
+  }
+ ],
+ "training": [
+  {
+   "in": {
+    "hours": null,
+    "usual": null,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": 7.5,
+    "usual": 7.4,
+    "score": 82,
+    "readiness": 71,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": 5.1666,
+    "usual": 7.2,
+    "score": 61,
+    "readiness": 55,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 5 Std. 10 Min. geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast nur 5 Std. 10 Min. geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast nur 5 Std. 10 Min. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 5 Std. 10 Min. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast nur 5 Std. 10 Min. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast nur 5 Std. 10 Min. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast nur 5 Std. 10 Min. geschlafen. Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 6,
+    "usual": 7,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 6 Std. geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast nur 6 Std. geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast nur 6 Std. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 6 Std. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast nur 6 Std. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast nur 6 Std. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast nur 6 Std. geschlafen. Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 6,
+    "usual": 6.9,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": 6,
+    "usual": null,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 6 Std. geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast nur 6 Std. geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast nur 6 Std. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 6 Std. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast nur 6 Std. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast nur 6 Std. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast nur 6 Std. geschlafen. Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 6.01,
+    "usual": null,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": 5.5,
+    "usual": 5.6,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": 4.99,
+    "usual": 5.2,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 4 Std. 59 Min. geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast nur 4 Std. 59 Min. geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast nur 4 Std. 59 Min. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 4 Std. 59 Min. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast nur 4 Std. 59 Min. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast nur 4 Std. 59 Min. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast nur 4 Std. 59 Min. geschlafen. Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 3.99,
+    "usual": 7,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 3 Std. 59 Min. geschlafen.",
+    "rest": true
+   },
+   "plan": "Du hast nur 3 Std. 59 Min. geschlafen. Die leichte Fassung ist schon eingestellt. Pause machen ist auch gut.",
+   "easy": "Du hast nur 3 Std. 59 Min. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut. Pause machen ist auch gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 3 Std. 59 Min. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen. Pause machen ist auch gut.",
+    "Du hast nur 3 Std. 59 Min. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt. Pause machen ist auch gut.",
+    "Du hast nur 3 Std. 59 Min. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht. Pause machen ist auch gut.",
+    "Du hast nur 3 Std. 59 Min. geschlafen. Mach es heute ruhiger. Pause machen ist auch gut."
+   ]
+  },
+  {
+   "in": {
+    "hours": 1.02,
+    "usual": null,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 1 Std. 1 Min. geschlafen.",
+    "rest": true
+   },
+   "plan": "Du hast nur 1 Std. 1 Min. geschlafen. Die leichte Fassung ist schon eingestellt. Pause machen ist auch gut.",
+   "easy": "Du hast nur 1 Std. 1 Min. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut. Pause machen ist auch gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 1 Std. 1 Min. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen. Pause machen ist auch gut.",
+    "Du hast nur 1 Std. 1 Min. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt. Pause machen ist auch gut.",
+    "Du hast nur 1 Std. 1 Min. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht. Pause machen ist auch gut.",
+    "Du hast nur 1 Std. 1 Min. geschlafen. Mach es heute ruhiger. Pause machen ist auch gut."
+   ]
+  },
+  {
+   "in": {
+    "hours": 7,
+    "usual": 7.5,
+    "score": 49,
+    "readiness": 60,
+    "sick": false
+   },
+   "out": {
+    "kind": "restless",
+    "title": "Unruhige Nacht",
+    "why": "Du hast heute Nacht unruhig geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast heute Nacht unruhig geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast heute Nacht unruhig geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Unruhige Nacht: heute in der leichten Fassung.",
+    "Unruhige Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast heute Nacht unruhig geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast heute Nacht unruhig geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast heute Nacht unruhig geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast heute Nacht unruhig geschlafen. Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 7,
+    "usual": null,
+    "score": 50,
+    "readiness": 34,
+    "sick": false
+   },
+   "out": null,
+   "plan": null,
+   "easy": null,
+   "card": null,
+   "fixed": null
+  },
+  {
+   "in": {
+    "hours": null,
+    "usual": null,
+    "score": null,
+    "readiness": 33,
+    "sick": false
+   },
+   "out": {
+    "kind": "form",
+    "title": "Niedrige Tagesform",
+    "why": "Deine Tagesform ist heute niedrig (33).",
+    "rest": false
+   },
+   "plan": "Deine Tagesform ist heute niedrig (33). Die leichte Fassung ist schon eingestellt.",
+   "easy": "Deine Tagesform ist heute niedrig (33). Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Niedrige Tagesform: heute in der leichten Fassung.",
+    "Niedrige Tagesform: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Deine Tagesform ist heute niedrig (33). Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Deine Tagesform ist heute niedrig (33). Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Deine Tagesform ist heute niedrig (33). Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Deine Tagesform ist heute niedrig (33). Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 8,
+    "usual": null,
+    "score": 90,
+    "readiness": 12,
+    "sick": false
+   },
+   "out": {
+    "kind": "form",
+    "title": "Niedrige Tagesform",
+    "why": "Deine Tagesform ist heute niedrig (12).",
+    "rest": false
+   },
+   "plan": "Deine Tagesform ist heute niedrig (12). Die leichte Fassung ist schon eingestellt.",
+   "easy": "Deine Tagesform ist heute niedrig (12). Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Niedrige Tagesform: heute in der leichten Fassung.",
+    "Niedrige Tagesform: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Deine Tagesform ist heute niedrig (12). Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Deine Tagesform ist heute niedrig (12). Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Deine Tagesform ist heute niedrig (12). Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Deine Tagesform ist heute niedrig (12). Mach es heute ruhiger."
+   ]
+  },
+  {
+   "in": {
+    "hours": 4,
+    "usual": null,
+    "score": null,
+    "readiness": 20,
+    "sick": true
+   },
+   "out": {
+    "kind": "sick",
+    "title": "Zeit für Ruhe",
+    "why": "Ruhepuls und Atmung sind höher als sonst.",
+    "rest": true
+   },
+   "plan": "Ruhepuls und Atmung sind höher als sonst. Die leichte Fassung ist schon eingestellt. Pause machen ist auch gut.",
+   "easy": "Ruhepuls und Atmung sind höher als sonst. Die Einheit heute ist ohnehin locker, das passt gut. Pause machen ist auch gut.",
+   "card": [
+    "Zeit für Ruhe: heute in der leichten Fassung.",
+    "Zeit für Ruhe: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Ruhepuls und Atmung sind höher als sonst. Leichter heißt heute: kürzer laufen, gleich lange gehen. Pause machen ist auch gut.",
+    "Ruhepuls und Atmung sind höher als sonst. Mach heute nur so viele Übungen, wie sich gut anfühlt. Pause machen ist auch gut.",
+    "Ruhepuls und Atmung sind höher als sonst. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht. Pause machen ist auch gut.",
+    "Ruhepuls und Atmung sind höher als sonst. Mach es heute ruhiger. Pause machen ist auch gut."
+   ]
+  },
+  {
+   "in": {
+    "hours": 5,
+    "usual": 6,
+    "score": null,
+    "readiness": null,
+    "sick": false
+   },
+   "out": {
+    "kind": "short",
+    "title": "Kurze Nacht",
+    "why": "Du hast nur 5 Std. geschlafen.",
+    "rest": false
+   },
+   "plan": "Du hast nur 5 Std. geschlafen. Die leichte Fassung ist schon eingestellt.",
+   "easy": "Du hast nur 5 Std. geschlafen. Die Einheit heute ist ohnehin locker, das passt gut.",
+   "card": [
+    "Kurze Nacht: heute in der leichten Fassung.",
+    "Kurze Nacht: Die Einheit heute ist ohnehin locker."
+   ],
+   "fixed": [
+    "Du hast nur 5 Std. geschlafen. Leichter heißt heute: kürzer laufen, gleich lange gehen.",
+    "Du hast nur 5 Std. geschlafen. Mach heute nur so viele Übungen, wie sich gut anfühlt.",
+    "Du hast nur 5 Std. geschlafen. Mach heute einen Satz weniger je Übung und nimm etwa 10 % weniger Gewicht.",
+    "Du hast nur 5 Std. geschlafen. Mach es heute ruhiger."
+   ]
+  }
+ ],
+ "easier": [
+  {
+   "iv": [],
+   "out": []
+  },
+  {
+   "iv": [
+    300
+   ],
+   "out": [
+    300
+   ]
+  },
+  {
+   "iv": [
+    300,
+    60,
+    90,
+    60,
+    90,
+    60,
+    300
+   ],
+   "out": [
+    300,
+    40,
+    90,
+    40,
+    90,
+    40,
+    300
+   ]
+  },
+  {
+   "iv": [
+    300,
+    1500,
+    300
+   ],
+   "out": [
+    300,
+    1050,
+    300
+   ]
+  },
+  {
+   "iv": [
+    120,
+    25,
+    120,
+    15,
+    60
+   ],
+   "out": [
+    120,
+    20,
+    120,
+    15,
+    60
+   ]
+  }
+ ],
+ "food": [
+  {
+   "in": {
+    "list": [],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 38880000,
+      "minutes": 48,
+      "kcal": 520,
+      "avgHr": 150,
+      "met": 9.8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 48,
+    "kcal": 250,
+    "protein": 15,
+    "carbs": 50,
+    "water": 500
+   },
+   "text": "Du hast heute 48 Min. trainiert. Dafür sind heute etwa 250 kcal mehr eingeplant, das sind 50 g Kohlenhydrate und 15 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 38880000,
+      "minutes": 48,
+      "kcal": 520,
+      "avgHr": 0,
+      "met": 9.8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 2,
+    "age": 30
+   },
+   "out": {
+    "minutes": 48,
+    "kcal": 150,
+    "protein": 10,
+    "carbs": 30,
+    "water": 500
+   },
+   "text": "Du hast heute 48 Min. trainiert. Dafür sind heute etwa 150 kcal mehr eingeplant, das sind 30 g Kohlenhydrate und 10 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 37800000,
+      "minutes": 30,
+      "kcal": 367,
+      "avgHr": 0,
+      "met": 9.8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 37800000,
+      "minutes": 30,
+      "kcal": 375,
+      "avgHr": 0,
+      "met": 9.8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 30,
+    "kcal": 200,
+    "protein": 15,
+    "carbs": 35,
+    "water": 250
+   },
+   "text": "Du hast heute 30 Min. trainiert. Dafür sind heute etwa 200 kcal mehr eingeplant, das sind 35 g Kohlenhydrate und 15 g Eiweiß. Trink auch etwa 250 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 36960000,
+      "minutes": 16,
+      "kcal": 180,
+      "avgHr": 152,
+      "met": 8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 16,
+    "kcal": 100,
+    "protein": 5,
+    "carbs": 20,
+    "water": 250
+   },
+   "text": "Du hast heute 16 Min. trainiert. Dafür sind heute etwa 100 kcal mehr eingeplant, das sind 20 g Kohlenhydrate und 5 g Eiweiß. Trink auch etwa 250 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 36840000,
+      "minutes": 14,
+      "kcal": 180,
+      "avgHr": 170,
+      "met": 8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 36960000,
+      "minutes": 16,
+      "kcal": 180,
+      "avgHr": 151,
+      "met": 8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 30000000,
+      "end": 35400000,
+      "minutes": 90,
+      "kcal": 390,
+      "avgHr": 100,
+      "met": 3.5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 24000000,
+      "end": 33600000,
+      "minutes": 160,
+      "kcal": 610,
+      "avgHr": 100,
+      "met": 3.5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 160,
+    "kcal": 300,
+    "protein": 20,
+    "carbs": 55,
+    "water": 1000
+   },
+   "text": "Du hast heute 2 Std. 40 Min. trainiert. Dafür sind heute etwa 300 kcal mehr eingeplant, das sind 55 g Kohlenhydrate und 20 g Eiweiß. Trink auch etwa 1000 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 39600000,
+      "minutes": 60,
+      "kcal": 540,
+      "avgHr": 0,
+      "met": 9.8
+     },
+     {
+      "start": 36300000,
+      "end": 39300000,
+      "minutes": 50,
+      "kcal": 500,
+      "avgHr": 140,
+      "met": 9.8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 60,
+    "kcal": 250,
+    "protein": 15,
+    "carbs": 50,
+    "water": 500
+   },
+   "text": "Du hast heute 1 Std. trainiert. Dafür sind heute etwa 250 kcal mehr eingeplant, das sind 50 g Kohlenhydrate und 15 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 39600000,
+      "minutes": 60,
+      "kcal": 540,
+      "avgHr": 0,
+      "met": 9.8
+     },
+     {
+      "start": 39600000,
+      "end": 43200000,
+      "minutes": 60,
+      "kcal": 300,
+      "avgHr": 0,
+      "met": 5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 120,
+    "kcal": 400,
+    "protein": 20,
+    "carbs": 80,
+    "water": 1000
+   },
+   "text": "Du hast heute 2 Std. trainiert. Dafür sind heute etwa 400 kcal mehr eingeplant, das sind 80 g Kohlenhydrate und 20 g Eiweiß. Trink auch etwa 1000 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 36000000,
+      "end": 37200000,
+      "minutes": 20,
+      "kcal": 200,
+      "avgHr": 0,
+      "met": 9.8
+     },
+     {
+      "start": 36600000,
+      "end": 40200000,
+      "minutes": 60,
+      "kcal": 620,
+      "avgHr": 0,
+      "met": 9.8
+     },
+     {
+      "start": 39600000,
+      "end": 41400000,
+      "minutes": 30,
+      "kcal": 260,
+      "avgHr": 0,
+      "met": 5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 60,
+    "kcal": 300,
+    "protein": 20,
+    "carbs": 55,
+    "water": 500
+   },
+   "text": "Du hast heute 1 Std. trainiert. Dafür sind heute etwa 300 kcal mehr eingeplant, das sind 55 g Kohlenhydrate und 20 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 46800000,
+      "minutes": 300,
+      "kcal": 2600,
+      "avgHr": 140,
+      "met": 7.5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 300,
+    "kcal": 800,
+    "protein": 20,
+    "carbs": 180,
+    "water": 1000
+   },
+   "text": "Du hast heute 5 Std. trainiert. Dafür sind heute etwa 800 kcal mehr eingeplant, das sind 180 g Kohlenhydrate und 20 g Eiweiß. Trink auch etwa 1000 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 31500000,
+      "minutes": 45,
+      "kcal": 480,
+      "avgHr": 0,
+      "met": 8
+     }
+    ],
+    "kg": 75,
+    "perKg": 2.2,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 45,
+    "kcal": 250,
+    "protein": 0,
+    "carbs": 65,
+    "water": 500
+   },
+   "text": "Du hast heute 45 Min. trainiert. Dafür sind heute etwa 250 kcal mehr eingeplant, am besten als Kohlenhydrate. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 31500000,
+      "minutes": 45,
+      "kcal": 480,
+      "avgHr": 0,
+      "met": 8
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.9,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 45,
+    "kcal": 250,
+    "protein": 10,
+    "carbs": 55,
+    "water": 500
+   },
+   "text": "Du hast heute 45 Min. trainiert. Dafür sind heute etwa 250 kcal mehr eingeplant, das sind 55 g Kohlenhydrate und 10 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 31500000,
+      "minutes": 45,
+      "kcal": 480,
+      "avgHr": 0,
+      "met": 8
+     }
+    ],
+    "kg": 130,
+    "perKg": 1,
+    "activity": 1,
+    "age": 30
+   },
+   "out": null,
+   "text": null
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 31500000,
+      "minutes": 45,
+      "kcal": 700,
+      "avgHr": 0,
+      "met": 8
+     }
+    ],
+    "kg": 130,
+    "perKg": 1,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 45,
+    "kcal": 350,
+    "protein": 25,
+    "carbs": 65,
+    "water": 500
+   },
+   "text": "Du hast heute 45 Min. trainiert. Dafür sind heute etwa 350 kcal mehr eingeplant, das sind 65 g Kohlenhydrate und 25 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 30300000,
+      "minutes": 25,
+      "kcal": 210,
+      "avgHr": 0,
+      "met": 8
+     }
+    ],
+    "kg": 42,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 30
+   },
+   "out": {
+    "minutes": 25,
+    "kcal": 100,
+    "protein": 5,
+    "carbs": 20,
+    "water": 250
+   },
+   "text": "Du hast heute 25 Min. trainiert. Dafür sind heute etwa 100 kcal mehr eingeplant, das sind 20 g Kohlenhydrate und 5 g Eiweiß. Trink auch etwa 250 ml mehr als sonst."
+  },
+  {
+   "in": {
+    "list": [
+     {
+      "start": 28800000,
+      "end": 32400000,
+      "minutes": 60,
+      "kcal": 400,
+      "avgHr": 132,
+      "met": 7.5
+     }
+    ],
+    "kg": 75,
+    "perKg": 1.6,
+    "activity": 1,
+    "age": 55
+   },
+   "out": {
+    "minutes": 60,
+    "kcal": 200,
+    "protein": 15,
+    "carbs": 35,
+    "water": 500
+   },
+   "text": "Du hast heute 1 Std. trainiert. Dafür sind heute etwa 200 kcal mehr eingeplant, das sind 35 g Kohlenhydrate und 15 g Eiweiß. Trink auch etwa 500 ml mehr als sonst."
+  }
+ ],
+ "snack": [
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20814,
+   "turn": 0,
+   "kcal": 300,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen",
+    "brot-erdnuss"
+   ],
+   "out": {
+    "id": "skyr-beeren",
+    "grams": 360,
+    "kcal": 322,
+    "protein": 27,
+    "carbs": 42,
+    "fat": 3,
+    "amounts": [
+     200,
+     120,
+     30,
+     10
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20815,
+   "turn": 0,
+   "kcal": 100,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen",
+    "brot-erdnuss"
+   ],
+   "out": {
+    "id": "reis-thunfisch",
+    "grams": 173,
+    "kcal": 220,
+    "protein": 18,
+    "carbs": 33,
+    "fat": 1,
+    "amounts": [
+     40,
+     60,
+     75
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20816,
+   "turn": 3,
+   "kcal": 800,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen",
+    "brot-erdnuss"
+   ],
+   "out": {
+    "id": "brot-erdnuss",
+    "grams": 289,
+    "kcal": 553,
+    "protein": 18,
+    "carbs": 81,
+    "fat": 16,
+    "amounts": [
+     125,
+     25,
+     140
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "vegan",
+    "allergies": [],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20814,
+   "turn": 1,
+   "kcal": 450,
+   "ids": [
+    "linsen-reis",
+    "nudeln-tofu",
+    "hafer-soja",
+    "kartoffel-kichererbsen",
+    "brot-erdnuss"
+   ],
+   "out": {
+    "id": "linsen-reis",
+    "grams": 345,
+    "kcal": 450,
+    "protein": 23,
+    "carbs": 81,
+    "fat": 2,
+    "amounts": [
+     70,
+     55,
+     225
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "vegan",
+    "allergies": [
+     "gluten",
+     "soy"
+    ],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20814,
+   "turn": 0,
+   "kcal": 250,
+   "ids": [
+    "linsen-reis",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "linsen-reis",
+    "grams": 173,
+    "kcal": 225,
+    "protein": 11,
+    "carbs": 41,
+    "fat": 1,
+    "amounts": [
+     35,
+     25,
+     115
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "pescetarian",
+    "allergies": [],
+    "likes": [],
+    "dislikes": [
+     "Quark",
+     "Brot"
+    ]
+   },
+   "day": 20817,
+   "turn": 2,
+   "kcal": 350,
+   "ids": [
+    "linsen-reis",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "kartoffel-kichererbsen",
+    "grams": 400,
+    "kcal": 318,
+    "protein": 13,
+    "carbs": 56,
+    "fat": 3,
+    "amounts": [
+     200,
+     120,
+     80
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "vegetarian",
+    "allergies": [
+     "lactose"
+    ],
+    "likes": [
+     "Eier"
+    ],
+    "dislikes": []
+   },
+   "day": 20818,
+   "turn": 0,
+   "kcal": 400,
+   "ids": [
+    "brot-ei",
+    "linsen-reis",
+    "nudeln-tofu",
+    "hafer-soja",
+    "kartoffel-kichererbsen",
+    "brot-erdnuss"
+   ],
+   "out": {
+    "id": "brot-ei",
+    "grams": 363,
+    "kcal": 428,
+    "protein": 25,
+    "carbs": 45,
+    "fat": 14,
+    "amounts": [
+     100,
+     3,
+     125
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [
+     "Bananen",
+     "Reis"
+    ],
+    "dislikes": []
+   },
+   "day": 20819,
+   "turn": 0,
+   "kcal": 300,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "reis-thunfisch",
+    "brot-erdnuss",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "brot-erdnuss",
+    "grams": 165,
+    "kcal": 316,
+    "protein": 10,
+    "carbs": 46,
+    "fat": 9,
+    "amounts": [
+     70,
+     15,
+     80
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [
+     "Bananen",
+     "Reis"
+    ],
+    "dislikes": []
+   },
+   "day": 20819,
+   "turn": 5,
+   "kcal": 300,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "reis-thunfisch",
+    "brot-erdnuss",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "hafer-soja",
+    "grams": 390,
+    "kcal": 318,
+    "protein": 16,
+    "carbs": 37,
+    "fat": 9,
+    "amounts": [
+     40,
+     250,
+     100
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "all",
+    "allergies": [],
+    "likes": [],
+    "dislikes": [
+     "ei",
+     "Banane"
+    ]
+   },
+   "day": 20820,
+   "turn": 11,
+   "kcal": 500,
+   "ids": [
+    "reis-haehnchen",
+    "linsen-reis",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "reis-thunfisch",
+    "grams": 403,
+    "kcal": 513,
+    "protein": 42,
+    "carbs": 77,
+    "fat": 2,
+    "amounts": [
+     90,
+     140,
+     175
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "unbekannt",
+    "allergies": [
+     "nuts"
+    ],
+    "likes": [],
+    "dislikes": []
+   },
+   "day": 20821,
+   "turn": 0,
+   "kcal": 600,
+   "ids": [
+    "quark-banane",
+    "reis-haehnchen",
+    "linsen-reis",
+    "brot-ei",
+    "kartoffel-quark",
+    "nudeln-tofu",
+    "skyr-beeren",
+    "reis-thunfisch",
+    "hafer-soja",
+    "brot-frischkaese",
+    "kartoffel-kichererbsen"
+   ],
+   "out": {
+    "id": "brot-frischkaese",
+    "grams": 490,
+    "kcal": 550,
+    "protein": 37,
+    "carbs": 70,
+    "fat": 11,
+    "amounts": [
+     140,
+     210,
+     140
+    ]
+   }
+  },
+  {
+   "prefs": {
+    "diet": "vegan",
+    "allergies": [
+     "gluten"
+    ],
+    "likes": [],
+    "dislikes": [
+     "Linsen",
+     "Kartoffeln"
+    ]
+   },
+   "day": 20814,
+   "turn": 0,
+   "kcal": 300,
+   "ids": [],
+   "out": null
+  }
+ ]
+}

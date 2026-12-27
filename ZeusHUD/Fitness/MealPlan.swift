@@ -233,7 +233,7 @@ final class MealPlans: ObservableObject {
     }
 
     /// „Zwiebeln“ und „Zwiebel“ gehören in eine Zeile
-    static func stem(_ name: String) -> String {
+    nonisolated static func stem(_ name: String) -> String {
         let s = name.trimmingCharacters(in: .whitespaces).lowercased()
         return s == "eier" ? "ei" : s.count > 4 && s.hasSuffix("n") ? String(s.dropLast()) : s
     }

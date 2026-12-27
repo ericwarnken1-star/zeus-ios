@@ -457,8 +457,8 @@ private struct MenuCard: View {
                              sub: next.map { "Als Nächstes: \($0)" } ?? (min > 0 ? "\(min / 60) Std. \(min % 60) Min. insgesamt" : "Tippen und loslegen"),
                              week: perDay(week.map { ($0.start, $0.seconds / 60) }))
         case .essen:
-            let k = food.totals(on: Date()).kcal
-            return MenuValue(value: Int(k).formatted(), unit: "von \(Int(food.goals.kcal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, food.goals.kcal))
+            let k = food.totals(on: Date()).kcal, goal = TuneStore.shared.goals().kcal
+            return MenuValue(value: Int(k).formatted(), unit: "von \(Int(goal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, goal))
         case .uhr:
             guard w.status == .connected || w.demo || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
             var sub: [String] = []

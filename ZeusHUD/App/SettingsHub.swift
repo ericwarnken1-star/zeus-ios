@@ -451,8 +451,13 @@ extension SettingsArea {
         let zonen = row("Alter und Gewicht für Pulszonen", "körperdaten maximalpuls") {
             WithBody { s in SetLink("Alter und Gewicht für Pulszonen", "\(s.age) Jahre, \(s.weight) kg") { Router.shared.open(.setIch) } }
         }
+        let schlaf = row("Nach schlechter Nacht leichter trainieren", "schlaf tagesform müde erholung leichte fassung") {
+            Following(TuneStore.shared) { t in
+                SetSwitch("Nach schlechter Nacht leichter trainieren", "Stellt die Einheit nach wenig Schlaf oder bei niedriger Tagesform leichter ein. Umschalten geht immer.", on: Binding(get: { t.trainingOn }, set: { t.trainingOn = $0 }))
+            }
+        }
         let nach = link("Training nachtragen", "vergessen eintragen manuell", .nachtragen)
-        return [SettingsBlock(title: "Beim Training", items: [stimme, radar, rennen, sperre]), SettingsBlock(title: "Planen", items: [plan, zonen, nach])]
+        return [SettingsBlock(title: "Beim Training", items: [stimme, radar, rennen, sperre]), SettingsBlock(title: "Planen", items: [plan, schlaf, zonen, nach])]
     }
 
     private static func essen() -> [SettingsBlock] {
@@ -462,6 +467,11 @@ extension SettingsArea {
         }
         let vor = row("Vorkochen für zwei Tage", "meal prep reste") {
             Following(MealPlans.shared) { p in SetSwitch("Vorkochen für zwei Tage", on: Binding(get: { p.prefs.repeat }, set: { p.prefs.repeat = $0 })) }
+        }
+        let sport = row("Nach hartem Training mehr essen", "sport kalorien eiweiß kohlenhydrate snack verbrauch") {
+            Following(TuneStore.shared) { t in
+                SetSwitch("Nach hartem Training mehr essen", "Erhöht das Kalorienziel für diesen Tag und schlägt dir etwas Passendes vor.", on: Binding(get: { t.foodOn }, set: { t.foodOn = $0 }))
+            }
         }
         let plz = link("Postleitzahl und Märkte", "plz supermarkt angebote prospekt rewe edeka lidl aldi", .angebote)
         let teilen = row("Zutaten an die Zentrale", "einkaufsliste teilen fluselo") {
@@ -475,7 +485,7 @@ extension SettingsArea {
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor]), SettingsBlock(title: "Einkaufen", items: [plz, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport]), SettingsBlock(title: "Einkaufen", items: [plz, teilen, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {

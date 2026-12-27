@@ -4,6 +4,7 @@ import SwiftUI
 struct NutritionTab: View {
     @ObservedObject var n = NutritionStore.shared
     @ObservedObject var sensors = SensorManager.shared
+    @ObservedObject private var tune = TuneStore.shared
     @Environment(\.palette) var pal
     @State private var day = Date()
     @State private var adding: FoodEntry.Meal?
@@ -24,6 +25,7 @@ struct NutritionTab: View {
                         dayButton("chevron.right", "Ein Tag weiter", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
+                    if Calendar.current.isDateInToday(day) { AfterTrainingCard() }
                     MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
@@ -59,21 +61,25 @@ struct NutritionTab: View {
     }
 
     private var summary: some View {
-        let t = n.totals(on: day), left = Int(n.goals.kcal) - Int(t.kcal), over = left < 0
+        let t = n.totals(on: day), g = tune.goals(on: day), left = Int(g.kcal) - Int(t.kcal), over = left < 0
         return Panel {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
-                    GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
+                    GradientRing(fraction: t.kcal / max(1, g.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
                         RingValue(value: abs(left).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
                     }
                     .frame(width: 136, height: 136)
                     VStack(spacing: 11) {
-                        MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, showGoal: true)
-                        MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, showGoal: true)
-                        MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, showGoal: true)
+                        MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, showGoal: true)
+                        MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, showGoal: true)
+                        MacroBar(label: "Fett", value: t.fat, goal: g.fat, color: Hue.fat, showGoal: true)
                     }
                 }
-                Text("\(Int(t.kcal).formatted()) von \(Int(n.goals.kcal).formatted()) kcal gegessen").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                VStack(spacing: 2) {
+                    Text("\(Int(t.kcal).formatted()) von \(Int(g.kcal).formatted()) kcal gegessen")
+                    if let x = g.extra { Text("Ziel: \(Int(g.base).formatted()) + \(x.kcal) fürs Training") }
+                }
+                .font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
         }
     }
