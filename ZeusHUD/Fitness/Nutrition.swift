@@ -142,7 +142,7 @@ final class NutritionStore: ObservableObject {
         Task { await save([HKQuantitySample(type: HKQuantityType(.dietaryWater), quantity: HKQuantity(unit: .literUnit(with: .milli), doubleValue: ml), start: s.t, end: s.t)]) }
         if waterMl(on: Date()) >= goals.waterMl { Badges.shared.record(.water) }
         if waterMl(on: Date()) >= goals.waterMl, waterMl(on: Date()) - ml < goals.waterMl {
-            Notifier.shared.postOncePerDay("Wasserziel erreicht 💧", "\(Int(goals.waterMl)) ml heute getrunken.", id: "water")
+            Notifier.shared.postOncePerDay("Wasserziel erreicht 💧", "\(Int(goals.waterMl).formatted()) ml heute getrunken.", id: "water")
         }
     }
     func addWeight(_ kg: Double, fat: Double? = nil, source: String = "Manuell") {

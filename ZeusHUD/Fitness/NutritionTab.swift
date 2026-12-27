@@ -60,7 +60,7 @@ struct NutritionTab: View {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
                     GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
-                        RingValue(value: "\(Int(abs(left)))", label: over ? "kcal drüber" : "kcal übrig", size: 32)
+                        RingValue(value: Int(abs(left)).formatted(), label: over ? "kcal drüber" : "kcal übrig", size: 32)
                     }
                     .frame(width: 136, height: 136)
                     VStack(spacing: 11) {
@@ -69,7 +69,7 @@ struct NutritionTab: View {
                         MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, showGoal: true)
                     }
                 }
-                Text("\(Int(t.kcal)) von \(Int(n.goals.kcal)) kcal gegessen").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                Text("\(Int(t.kcal).formatted()) von \(Int(n.goals.kcal).formatted()) kcal gegessen").font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
         }
     }
@@ -343,10 +343,10 @@ struct GoalsView: View {
             HUDBackground()
             ScrollView { VStack(alignment: .leading, spacing: 14) {
                 HStack { Text("Ziele").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
-                Stepper(value: $n.goals.kcal, in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal)) kcal").font(HUDFont.body(16)) }
+                Stepper(value: $n.goals.kcal, in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal).formatted()) kcal").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", locale: german, n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }
-                Stepper(value: $n.goals.waterMl, in: 1000...5000, step: 250) { Text("Wasser: \(Int(n.goals.waterMl)) ml").font(HUDFont.body(16)) }
-                Stepper(value: $n.goals.steps, in: 2000...25000, step: 500) { Text("Schritte: \(Int(n.goals.steps))").font(HUDFont.body(16)) }
+                Stepper(value: $n.goals.waterMl, in: 1000...5000, step: 250) { Text("Wasser: \(Int(n.goals.waterMl).formatted()) ml").font(HUDFont.body(16)) }
+                Stepper(value: $n.goals.steps, in: 2000...25000, step: 500) { Text("Schritte: \(Int(n.goals.steps).formatted())").font(HUDFont.body(16)) }
                 HStack {
                     Text("Wunschgewicht").font(HUDFont.body(16))
                     TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 90)

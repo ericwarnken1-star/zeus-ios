@@ -327,7 +327,7 @@ struct MealPrefsView: View {
     }
 
     @ViewBuilder private var planning: some View {
-        MealNote(text: "Geplant wird mit deinen Zielen: \(Int(food.goals.kcal)) kcal und \(Int(food.proteinGoal)) g Eiweiß am Tag.")
+        MealNote(text: "Geplant wird mit deinen Zielen: \(Int(food.goals.kcal).formatted()) kcal und \(Int(food.proteinGoal)) g Eiweiß am Tag.")
         if !plans.error.isEmpty { MealNote(text: plans.error, color: Palette.amber, size: 15) }
         if plans.busy == "week" { PlanningNote() } else {
             Button(!cloud.loggedIn ? "Anmelden und Woche planen" : plans.week == nil ? "Woche planen" : "Neue Woche planen") {
