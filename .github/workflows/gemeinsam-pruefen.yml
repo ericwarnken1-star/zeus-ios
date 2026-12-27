@@ -43,6 +43,9 @@ jobs:
       - name: Wochen-Story
         if: '!cancelled()'
         run: tests/wochenstory/pruefen.sh
+      - name: Rennen gegen sich selbst
+        if: '!cancelled()'
+        run: tests/rennen/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

@@ -121,3 +121,6 @@ woche-strecke -screen woche-bild -woche.bild 4
 woche-schlaf -screen woche-bild -woche.bild 6
 woche-trinken -screen woche-bild -woche.bild 7
 woche-finale -screen woche-bild -woche.bild 12
+rennen-wahl -screen run -zeus.design glas -scroll.y 420
+rennen -screen rennen -zeus.design glas
+rennen-hell-gross -screen rennen -zeus.design hell -zeus.bigText YES
