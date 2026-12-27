@@ -181,6 +181,8 @@ enum Screenshots {
         case "sperrbildschirm": LockscreenPreview()
         case "import": ImportView()
         case "account": AccountView()
+        case "account-post": AccountView().onAppear { Cloud.shared.waiting = .init(mail: "anna@example.org", sent: Date()) }
+        case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])

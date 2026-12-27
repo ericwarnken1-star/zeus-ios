@@ -583,7 +583,7 @@ struct DesignView: View {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
                         ForEach(HeartStyle.allCases) { s in
                             let free = xp.unlocked(s) || s == style
-                            Button { if free { style = s } } label: {
+                            Button { if free { style = s } else { xp.tellLocked(s) } } label: {
                                 VStack(spacing: 4) {
                                     Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
                                         .overlay(Circle().inset(by: -4).stroke(Palette.text, lineWidth: s == style ? 2.5 : 0)).padding(4)
