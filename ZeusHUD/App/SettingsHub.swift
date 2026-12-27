@@ -475,6 +475,11 @@ extension SettingsArea {
             }
         }
         let plz = link("Postleitzahl und Märkte", "plz supermarkt angebote prospekt rewe edeka lidl aldi", .angebote)
+        let familie = row("Gemeinsame Einkaufsliste", "familie teilen einladen code zusammen einkaufen partner wg") {
+            Following(FamilyList.shared) { f in
+                SetLink("Gemeinsame Einkaufsliste", !f.state.on ? "Mit der Familie einkaufen, alle sehen dieselbe Liste" : f.state.others.isEmpty ? "Noch ist niemand dabei" : "Mit \(FamilyRules.names(f.state.others.map(\.name)))") { Router.shared.open(.familie) }
+            }
+        }
         let teilen = row("Zutaten an die Zentrale", "einkaufsliste teilen fluselo") {
             Following(Cloud.shared) { c in
                 Following(MealShare.shared) { s in
@@ -486,7 +491,7 @@ extension SettingsArea {
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport]), SettingsBlock(title: "Einkaufen", items: [plz, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {

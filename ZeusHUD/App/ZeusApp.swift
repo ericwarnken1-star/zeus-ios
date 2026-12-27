@@ -44,6 +44,7 @@ struct ZeusApp: App {
                         Nudges.shared.refresh(watch, force: true)
                         Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
+                        FamilyList.shared.syncIfOn()
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -58,6 +59,7 @@ struct ZeusApp: App {
                     if Transfer.start() { welcome = true }
                     let rescued = WorkoutRescue.recover()
                     MealShare.shared.start()
+                    FamilyList.shared.start()
                     LiveWorkout.clearOld()
                     #if targetEnvironment(simulator)
                     // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
@@ -216,6 +218,10 @@ enum Screenshots {
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "familie": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demo() }
+        case "familie-anlegen": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demoOut() }
+        case "familie-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
+        case "familie-dabei": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "angebote": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
         case "angebote-pruefen": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { Offers.shared.demo(draft: true) }

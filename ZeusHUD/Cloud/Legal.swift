@@ -373,6 +373,7 @@ struct PrivacyView: View {
             do { try await Backup.shared.deleteRemote() }
             catch { msg = "Die Sicherung auf dem Server ließ sich nicht löschen, deshalb wurde abgebrochen: \(error.localizedDescription)"; return }
             _ = try await cloud.raw(Legal.deleteRPC, method: "POST", body: [String: Any]())
+            FamilyList.shared.clear()
             cloud.signOut()
             Pro.shared.clear()
             Moderation.shared.reset()
@@ -468,7 +469,7 @@ struct ReportMenu: View {
                 }
                 Button("Abbrechen", role: .cancel) {}
             }
-            .confirmationDialog("Diesen Nutzer blockieren? Du siehst dann keine Beiträge, Kommentare und Routen mehr von dieser Person.",
+            .confirmationDialog("Diesen Nutzer blockieren? Du siehst dann keine Beiträge, Kommentare und Routen mehr von dieser Person. Eine gemeinsame Einkaufsliste endet damit.",
                                 isPresented: $askBlock, titleVisibility: .visible) {
                 Button("Blockieren", role: .destructive) { if let user { Task { await Moderation.shared.block(user) } } }
                 Button("Abbrechen", role: .cancel) {}
