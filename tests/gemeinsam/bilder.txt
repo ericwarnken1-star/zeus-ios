@@ -68,3 +68,8 @@ umzug-glas -screen umzug -zeus.design glas
 umzug-unten -screen umzug -zeus.design glas -scroll.y 900
 umzug-hell -screen umzug -zeus.design hell
 umzug-cyber-gross -screen umzug -zeus.design cyber -zeus.bigText YES
+fluselo-seite -screen buddy -zeus.design glas
+fluselo-schrank -screen buddy -zeus.design glas -scroll.y 620
+fluselo-seite-hell -screen buddy -zeus.design hell
+fluselo-schrank-cyber -screen buddy -zeus.design cyber -scroll.y 620
+fluselo-gross -screen buddy -zeus.design glas -zeus.bigText YES
