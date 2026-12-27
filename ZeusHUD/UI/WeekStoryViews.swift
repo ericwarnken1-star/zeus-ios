@@ -248,9 +248,12 @@ final class WeekUi: ObservableObject {
     #if targetEnvironment(simulator)
     /// Beispielwoche für die Bilder im Simulator
     func demo() {
-        guard let s = Story(.sample) else { return }
-        let m = WeekStories.shown()
-        stories = [WeekStories.key(m[0]): s, WeekStories.key(m[1]): s, WeekStories.key(m[2]): s]; ready = true
+        for m in WeekStories.shown().prefix(3) {
+            var d = WeekData.sample
+            d.monday = WeekStories.key(m)
+            stories[d.monday] = Story(d)
+        }
+        ready = true
     }
     #endif
 }

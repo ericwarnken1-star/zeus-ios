@@ -384,6 +384,14 @@ struct RouteMap: UIViewRepresentable {
         }
         let coords = route.map(\.coordinate)
         if coords.count > 1 { m.addOverlay(MKPolyline(coordinates: coords, count: coords.count)) }
+        #if targetEnvironment(simulator)
+        // Prüfbilder: Der Simulator hat keinen Standort, darum einmal auf die Beispielstrecke zoomen
+        if Screenshots.active, follow, coords.count > 1, context.coordinator.fittedCount == 0 {
+            context.coordinator.fittedCount = coords.count
+            m.userTrackingMode = .none
+            m.setVisibleMapRect(MKPolyline(coordinates: coords, count: coords.count).boundingMapRect, edgePadding: UIEdgeInsets(top: 30, left: 30, bottom: 30, right: 30), animated: false)
+        }
+        #endif
     }
     func makeCoordinator() -> Coord { Coord() }
     final class Coord: NSObject, MKMapViewDelegate {
