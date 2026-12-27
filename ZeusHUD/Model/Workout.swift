@@ -202,4 +202,19 @@ enum WorkoutLog {
         list.append(w)
         Storage.save(list, "workouts.json")
     }
+
+    /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
+    /// Gibt zurück, was wirklich neu war.
+    @discardableResult static func addMany(_ new: [LoggedWorkout]) -> [LoggedWorkout] {
+        let list = all()
+        var starts = Dictionary(grouping: list.map(\.start)) { Int($0.timeIntervalSince1970 / 60) }
+        let fresh = new.sorted { $0.start < $1.start }.suffix(2000).filter { w in
+            let m = Int(w.start.timeIntervalSince1970 / 60)
+            guard !(m - 1...m + 1).contains(where: { starts[$0]?.contains { abs($0.timeIntervalSince(w.start)) < 60 } ?? false }) else { return false }
+            starts[m, default: []].append(w.start)
+            return true
+        }
+        if !fresh.isEmpty { Storage.save((list + fresh).sorted { $0.start < $1.start }, "workouts.json") }
+        return Array(fresh)
+    }
 }

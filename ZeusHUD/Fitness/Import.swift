@@ -60,10 +60,10 @@ enum HealthImporter {
         var r = Result()
         let bpm = HKUnit.count().unitDivided(by: .minute())
 
-        progress("Puls…")
+        progress("Puls")
         let hrList = await hourly(.heartRate, unit: bpm, from: from, sum: false)
         h.hr = hrList.map { Sample(t: $0.0, v: $0.1.rounded()) }
-        progress("Schritte…")
+        progress("Schritte")
         let distList = await hourly(.distanceWalkingRunning, unit: .meter(), from: from, sum: true)
         let kcalList = await hourly(.activeEnergyBurned, unit: .kilocalorie(), from: from, sum: true)
         let stepList = await hourly(.stepCount, unit: .count(), from: from, sum: true)
@@ -71,15 +71,15 @@ enum HealthImporter {
         for x in distList { dist[x.0] = x.1 }
         for x in kcalList { kcal[x.0] = x.1 }
         h.steps = stepList.map { StepBlock(t: $0.0, seconds: 3600, steps: Int($0.1), meters: dist[$0.0] ?? 0, kcal: kcal[$0.0] ?? 0) }
-        progress("Sauerstoff…")
+        progress("Sauerstoff")
         let spoList = await hourly(.oxygenSaturation, unit: .percent(), from: from, sum: false)
         h.spo2 = spoList.map { Sample(t: $0.0, v: ($0.1 * 100).rounded()) }
-        progress("Ruhepuls…")
+        progress("Ruhepuls")
         let restList = await samples(HKQuantityType(.restingHeartRate), from: from)
         live.restingHR = restList.compactMap {
             ($0 as? HKQuantitySample).map { Sample(t: $0.startDate, v: $0.quantity.doubleValue(for: bpm)) }
         }
-        progress("Schlaf…")
+        progress("Schlaf")
         // Mehrere Schlafquellen (Uhr, iPhone, Ringe …) nicht addieren: pro Nacht nur die Quelle mit dem meisten Schlaf
         let allSleep = await samples(HKCategoryType(.sleepAnalysis), from: from).compactMap { $0 as? HKCategorySample }
         func night(_ c: HKCategorySample) -> Int { ImportedDays.key(c.startDate.addingTimeInterval(12 * 3600)) }
@@ -102,25 +102,35 @@ enum HealthImporter {
             }
             return SleepSegment(start: c.startDate, end: c.endDate, stage: stage)
         }
-        progress("Gewicht…")
+        progress("Gewicht")
         let weightList = await samples(HKQuantityType(.bodyMass), from: from)
         let weights = weightList.compactMap { s -> WeightEntry? in
             guard let q = s as? HKQuantitySample else { return nil }
             return WeightEntry(date: q.startDate, kg: q.quantity.doubleValue(for: .gramUnit(with: .kilo)), fatPercent: nil, source: s.sourceRevision.source.name)
         }
         NutritionStore.shared.importWeights(weights)
-        progress("Trainings…")
+        progress("Trainings")
         let workoutList = await samples(HKObjectType.workoutType(), from: from)
         let workouts = workoutList.compactMap { $0 as? HKWorkout }
-        for wo in workouts where wo.workoutActivityType == .running || wo.workoutActivityType == .cycling || wo.workoutActivityType == .walking {
-            if let m = wo.totalDistance?.doubleValue(for: .meter()), m > 0 { Records.shared.noteRun(meters: m, seconds: wo.duration, splits: []) }
-            if wo.endDate > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: wo.startDate) }
+        let kg = NutritionStore.shared.latestKg ?? 75
+        let logged = workouts.filter { $0.duration >= 60 }.map { wo -> LoggedWorkout in
+            let sport = Sports.from(hk: wo.workoutActivityType), pulse = wo.statistics(for: HKQuantityType(.heartRate))
+            let burned = (wo.statistics(for: HKQuantityType(.activeEnergyBurned))?.sumQuantity() ?? wo.totalEnergyBurned)?.doubleValue(for: .kilocalorie()) ?? 0
+            let pause = wo.endDate.timeIntervalSince(wo.startDate) - wo.duration
+            return LoggedWorkout(kind: sport.id, start: wo.startDate, end: wo.endDate, kcal: burned > 0 ? burned : sport.met * kg * wo.duration / 3600,
+                                 meters: wo.totalDistance?.doubleValue(for: .meter()),
+                                 avgHR: pulse?.averageQuantity()?.doubleValue(for: bpm), maxHR: pulse?.maximumQuantity()?.doubleValue(for: bpm), paused: pause >= 1 ? pause : nil)
+        }
+        // Nur neue zählen, sonst wüchsen Rekorde und Kilometer mit jedem Import
+        let fresh = WorkoutLog.addMany(logged)
+        for x in fresh {
+            if let m = x.meters, m > 0, ["run", "cycle", "walk"].contains(x.kind) { Records.shared.noteRun(meters: m, seconds: x.seconds, splits: [], quiet: true) }
+            if x.end > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: x.start) }
         }
 
         r.hr = h.hr.count; r.steps = h.steps.count; r.sleep = h.sleep.count; r.spo2 = h.spo2.count
-        r.resting = live.restingHR.count; r.weights = weights.count; r.workouts = workouts.count
+        r.resting = live.restingHR.count; r.weights = weights.count; r.workouts = fresh.count
         r.firstDate = [h.hr.first?.t, h.steps.first?.t, h.sleep.first?.t].compactMap { $0 }.min()
-        progress("Speichern…")
         w.importHistory(h, live: live)
         await Cloud.shared.sync(history: w.history, live: w.live, full: true)
         return r
@@ -133,7 +143,7 @@ struct ImportedTrack {
     var points: [CLLocation] = []
     var hr: [Sample] = []
     var name = ""
-    var kind: WorkoutSession.Kind = .run
+    var sport: Sport = Sports.by("run")
     var meters: Double { RouteMath.length(points) }
     var start: Date? { points.first?.timestamp ?? hr.first?.t }
     var end: Date? { points.last?.timestamp ?? hr.last?.t }
@@ -153,6 +163,8 @@ final class TrackParser: NSObject, XMLParserDelegate {
         let p = TrackParser()
         let x = XMLParser(data: data); x.delegate = p
         guard x.parse(), !(p.track.points.isEmpty && p.track.hr.isEmpty) else { return nil }
+        p.track.points.sort { $0.timestamp < $1.timestamp }
+        p.track.hr.sort { $0.t < $1.t }
         return p.track
     }
 
@@ -165,9 +177,7 @@ final class TrackParser: NSObject, XMLParserDelegate {
         if n == "trkpt" || n == "trackpoint" {
             inPoint = true; lat = a["lat"].flatMap(Double.init); lon = a["lon"].flatMap(Double.init); time = nil; hr = nil; ele = nil
         }
-        if n == "activity", let sport = a["Sport"]?.lowercased() {
-            track.kind = sport.contains("bik") ? .cycle : sport.contains("walk") ? .walk : .run
-        }
+        if n == "activity", let sport = a["Sport"] { track.sport = Sports.from(text: sport) }
     }
 
     func parser(_ parser: XMLParser, foundCharacters s: String) { text += s }
@@ -186,19 +196,19 @@ final class TrackParser: NSObject, XMLParserDelegate {
             case "longitudedegrees": lon = Double(v)
             case "trkpt", "trackpoint":
                 inPoint = false
-                let t = time ?? Date()
+                // Geplante Strecken ohne Zeiten sind kein Training
+                guard let t = time else { break }
                 if let lat, let lon {
                     track.points.append(CLLocation(coordinate: CLLocationCoordinate2D(latitude: lat, longitude: lon), altitude: ele ?? 0,
                                                    horizontalAccuracy: 5, verticalAccuracy: 5, timestamp: t))
                 }
-                if let hr, let time { track.hr.append(Sample(t: time, v: hr)) }
+                if let hr, hr > 20 { track.hr.append(Sample(t: t, v: hr)) }
             default: break
             }
         } else if n == "name" && track.name.isEmpty && path.contains("trk") {
             track.name = v
         } else if n == "type" && path.contains("trk") {
-            let l = v.lowercased()
-            track.kind = l.contains("rid") || l.contains("cycl") || l.contains("bik") ? .cycle : l.contains("walk") || l.contains("hik") ? .walk : .run
+            track.sport = Sports.from(text: v)
         }
     }
 }
@@ -217,9 +227,10 @@ enum CSVImporter {
     static func number(_ s: String) -> Double? { Double(s.replacingOccurrences(of: ",", with: ".").filter { "0123456789.-".contains($0) }) }
 
     static func date(_ s: String) -> Date? {
-        let fs = ["yyyy-MM-dd HH:mm:ss", "yyyy-MM-dd'T'HH:mm:ss", "yyyy-MM-dd HH:mm", "yyyy-MM-dd", "dd.MM.yyyy HH:mm", "dd.MM.yyyy", "MM/dd/yyyy", "dd/MM/yyyy"]
+        let fs = ["yyyy-MM-dd HH:mm:ss", "yyyy-MM-dd'T'HH:mm:ss", "yyyy-MM-dd HH:mm", "yyyy-MM-dd", "dd.MM.yyyy HH:mm", "dd.MM.yyyy", "MM/dd/yyyy HH:mm", "MM/dd/yyyy", "dd/MM/yyyy"]
         let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX")
-        for x in fs { f.dateFormat = x; if let d = f.date(from: s) { return d } }
+        // Nur ein Tag ohne Uhrzeit: mittags eintragen
+        for x in fs { f.dateFormat = x; if let d = f.date(from: s) { return x.contains("HH") ? d : d.addingTimeInterval(12 * 3600) } }
         return ISO8601DateFormatter().date(from: s)
     }
 
@@ -321,7 +332,7 @@ struct ImportView: View {
         }
         .sheet(isPresented: $shareTrack) {
             if let t = lastTrack {
-                ProGate("Routen teilen") { ShareRouteView(path: t.points, kind: t.kind == .cycle ? "cycle" : t.kind == .walk ? "walk" : "run") }.environment(\.palette, pal)
+                ProGate("Routen teilen") { ShareRouteView(path: t.points, kind: t.sport.id) }.environment(\.palette, pal)
             }
         }
     }
@@ -331,9 +342,9 @@ struct ImportView: View {
         Task { @MainActor in
             defer { busy = false }
             do {
-                let r = try await HealthImporter.importAll(into: w, years: years) { status = "Lese \($0)" }
+                let r = try await HealthImporter.importAll(into: w, years: years) { status = "Lese \($0) …" }
                 let since = r.firstDate.map { " seit \($0.formatted(date: .abbreviated, time: .omitted))" } ?? ""
-                status = "Fertig\(since): \(r.hr) Stunden Puls, \(r.steps) Stunden Schritte, \(r.sleep) Schlafabschnitte, \(r.spo2) SpO₂, \(r.resting) Ruhepuls, \(r.weights) Gewichtswerte, \(r.workouts) Trainings."
+                status = "Fertig\(since): \(r.hr) Stunden Puls, \(r.steps) Stunden Schritte, \(r.sleep) Schlafabschnitte, \(r.spo2) SpO₂, \(r.resting) Ruhepuls, \(r.weights) Gewichtswerte, \(r.workouts) neue Trainings."
             } catch { status = "Apple Health: \(error.localizedDescription)" }
         }
     }
@@ -347,25 +358,28 @@ struct ImportView: View {
                 let ok = url.startAccessingSecurityScopedResource()
                 defer { if ok { url.stopAccessingSecurityScopedResource() } }
                 guard let data = try? Data(contentsOf: url) else { notes.append("\(url.lastPathComponent): nicht lesbar"); continue }
+                guard data.count <= 40_000_000 else { notes.append("\(url.lastPathComponent): zu groß"); continue }
                 let ext = url.pathExtension.lowercased()
                 if ext == "gpx" || ext == "tcx" || (ext == "xml") {
                     guard var t = TrackParser.parse(data), let s = t.start, let e = t.end, e > s else { notes.append("\(url.lastPathComponent): keine Strecke gefunden"); continue }
                     if t.name.isEmpty { t.name = url.deletingPathExtension().lastPathComponent }
-                    let met: Double = t.kind == .cycle ? 7.5 : t.kind == .walk ? 3.5 : 9.8
-                    let kcal = met * (NutritionStore.shared.latestKg ?? 75) * e.timeIntervalSince(s) / 3600
+                    if t.points.count > 10 { lastTrack = t }
+                    let kcal = t.sport.met * (NutritionStore.shared.latestKg ?? 75) * e.timeIntervalSince(s) / 3600
+                    let hrs = t.hr.map(\.v), avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count), meters = t.meters
+                    guard !WorkoutLog.addMany([LoggedWorkout(kind: t.sport.id, start: s, end: e, kcal: kcal, meters: meters > 0 ? meters : nil, avgHR: avg, maxHR: hrs.max())]).isEmpty else {
+                        notes.append("\(t.name): war schon da"); continue
+                    }
+                    if meters > 0, ["run", "cycle", "walk"].contains(t.sport.id) { Records.shared.noteRun(meters: meters, seconds: e.timeIntervalSince(s), splits: [], quiet: true) }
+                    if e > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: s) }
+                    Cloud.shared.uploadWorkout(kind: t.sport.id, start: s, end: e, kcal: kcal, avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: meters)
+                    w.importHistory(HistoryData(hr: t.hr), live: LiveLog())
+                    var note = String(format: "%@: %.2f km, %d min gespeichert", locale: german, t.name, meters / 1000, Int(e.timeIntervalSince(s) / 60))
                     do {
-                        try await HealthExporter.shared.saveWorkout(kind: t.kind.hk, start: s, end: e, kcal: kcal, meters: t.meters, hr: t.hr, route: t.points,
-                                                                   distanceType: Sports.from(kind: t.kind).distanceType)
-                        Records.shared.noteRun(meters: t.meters, seconds: e.timeIntervalSince(s), splits: [])
-                        let hrs = t.hr.map(\.v)
-                        Cloud.shared.uploadWorkout(kind: t.kind.rawValue, start: s, end: e, kcal: kcal,
-                                                   avgHR: hrs.isEmpty ? nil : Int(hrs.reduce(0, +) / Double(hrs.count)), maxHR: hrs.max().map(Int.init), meters: t.meters)
-                        w.importHistory(HistoryData(hr: t.hr), live: LiveLog())
-                        lastTrack = t.points.count > 10 ? t : lastTrack
-                        notes.append(String(format: "%@: %.2f km, %d min gespeichert", locale: german, t.name, t.meters / 1000, Int(e.timeIntervalSince(s) / 60)))
-                    } catch { notes.append("\(t.name): \(error.localizedDescription)") }
+                        try await HealthExporter.shared.saveWorkout(kind: t.sport.hk, start: s, end: e, kcal: kcal, meters: meters, hr: t.hr, route: t.points, distanceType: t.sport.distanceType)
+                    } catch { note += ", aber nicht in Apple Health (\(error.localizedDescription))" }
+                    notes.append(note)
                 } else if ext == "fit" {
-                    notes.append("\(url.lastPathComponent): FIT-Dateien bitte in Garmin Connect oder Strava als GPX/TCX exportieren.")
+                    notes.append("\(url.lastPathComponent): FIT-Dateien bitte in Garmin Connect oder Strava als GPX oder TCX exportieren.")
                 } else if let text = String(data: data, encoding: .utf8) ?? String(data: data, encoding: .isoLatin1) {
                     notes.append("\(url.lastPathComponent): " + CSVImporter.importCSV(text))
                 }

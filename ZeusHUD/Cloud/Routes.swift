@@ -90,10 +90,11 @@ extension Cloud {
         } catch { status = error.localizedDescription; return false }
     }
 
-    func routesNear(_ c: CLLocationCoordinate2D, kind: String?) async -> [SharedRoute] {
+    /// nil, wenn der Server nicht geantwortet hat
+    func routesNear(_ c: CLLocationCoordinate2D, kind: String?) async -> [SharedRoute]? {
         var body: [String: Any] = ["lat": c.latitude, "lon": c.longitude, "radius_km": 100]
         if let kind { body["k"] = kind }
-        guard let d = try? await raw("/rest/v1/rpc/routes_near", method: "POST", body: body) else { return [] }
+        guard let d = try? await raw("/rest/v1/rpc/routes_near", method: "POST", body: body) else { return nil }
         return (try? JSONDecoder().decode([SharedRoute].self, from: d)) ?? []
     }
 
@@ -121,8 +122,11 @@ extension Cloud {
                            body: ["route_id": id, "user_id": session?.userID ?? "", "stars": stars], prefer: "resolution=merge-duplicates,return=minimal")
     }
 
-    func deleteRoute(_ id: String) async {
-        _ = try? await raw("/rest/v1/routes?id=eq.\(id)", method: "DELETE")
+    /// Wahr, wenn die Route wirklich weg ist
+    func deleteRoute(_ id: String) async -> Bool {
+        do { _ = try await raw("/rest/v1/routes?id=eq.\(id)", method: "DELETE"); return true } catch {
+            Router.shared.flash("Löschen ging nicht: \(error.localizedDescription)"); return false
+        }
     }
 
     /// Versuch speichern; gibt (Platz, neuer persönlicher Rekord, Streckenrekord) zurück
@@ -183,6 +187,7 @@ struct RoutesView: View {
     @State private var kind: String? = nil
     @State private var routes: [SharedRoute] = []
     @State private var loading = false
+    @State private var failed = false
     @State private var selected: SharedRoute?
     @State private var showAccount = false
 
@@ -207,14 +212,15 @@ struct RoutesView: View {
                         }
                         if loading { ProgressView().tint(pal.accent) }
                         if loc.denied { Text("Standort ist aus. Bitte in den Einstellungen erlauben, um Routen in der Nähe zu sehen.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                        if routes.isEmpty && !loading {
+                        if failed { Text("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung und zieh die Seite nach unten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                        if routes.isEmpty && !loading && !failed && !loc.denied {
                             Text("Noch keine Routen in deiner Nähe. Lauf oder fahr eine Strecke mit GPS und teile sie danach, dann bist du der Erste!")
                                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                         }
                         ForEach(routes.filter { !Moderation.shared.isBlocked($0.creator) }) { r in row(r) }
                     }
                     Text("Geteilte Routen sehen alle mit DigiFit-Konto (oder nur Freunde, wenn du das wählst). Start und Ziel werden beim Teilen standardmäßig um 200 m gekürzt, damit deine Adresse geschützt bleibt.")
-                        .font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
                 .padding(16)
             }
@@ -222,14 +228,17 @@ struct RoutesView: View {
         }
         .onAppear { loc.request() }
         .onChange(of: loc.coord?.latitude) { _ in Task { await load() } }
-        .sheet(item: $selected) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
+        .sheet(item: $selected, onDismiss: { Task { await load() } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
     }
 
     private func load() async {
         guard let c = loc.coord, cloud.loggedIn else { return }
         loading = true
-        routes = await cloud.routesNear(c, kind: kind)
+        let k = kind, found = await cloud.routesNear(c, kind: k)
+        guard k == kind else { return }   // inzwischen eine andere Sportart gewählt
+        failed = found == nil
+        if let found { routes = found }
         loading = false
     }
 
@@ -320,7 +329,9 @@ struct RouteDetail: View {
                         }
                     }
                     if route.creator == cloud.session?.userID {
-                        Button("Meine Route löschen") { Task { await cloud.deleteRoute(route.id); dismiss() } }.buttonStyle(HUDButtonStyle())
+                        AskButton(title: "Route löschen?", text: "„\(route.title)“ verschwindet aus dem Verzeichnis, mit Bewertungen und Bestenliste.", yes: "Löschen") {
+                            Task { if await cloud.deleteRoute(route.id) { dismiss() } }
+                        } label: { Text("Meine Route löschen") }.buttonStyle(HUDButtonStyle())
                     }
                 }
                 .padding(16)

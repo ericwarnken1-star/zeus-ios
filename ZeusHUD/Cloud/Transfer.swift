@@ -299,7 +299,7 @@ struct TransferLoad: View {
     @ViewBuilder private func confirm(_ c: TransferFile.Content) -> some View {
         Text("Diese Daten zurückholen?").font(HUDFont.body(19, bold: true)).foregroundColor(Palette.text)
         Text("Gesichert am \(c.created.formatted(date: .long, time: .shortened)) Uhr" + (c.summary.isEmpty ? "." : ":\n" + c.summary.joined(separator: "\n"))).font(HUDFont.body(17)).foregroundColor(Palette.text)
-        Text("Alles, was jetzt in DigiFit auf diesem iPhone steht, wird ersetzt. 30 Tage lang kannst du unter „Umzug“ zum jetzigen Stand zurück.").font(HUDFont.body(16)).foregroundColor(Palette.text)
+        Text("Alles, was jetzt in DigiFit auf diesem iPhone steht, wird ersetzt. Danach schließt du DigiFit einmal und öffnest es neu. 30 Tage lang kannst du unter „Umzug“ zum jetzigen Stand zurück.").font(HUDFont.body(16)).foregroundColor(Palette.text)
         Button("Zurückholen") {
             do { try Transfer.restore(c) } catch { content = nil; self.error = error.localizedDescription }
         }

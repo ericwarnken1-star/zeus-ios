@@ -108,6 +108,10 @@ final class WatchManager: NSObject, ObservableObject {
         }
         // Pulsgurte und andere Standard-Pulsmesser (Bluetooth 0x180D) speisen dieselbe Anzeige
         SensorManager.shared.onHeartRate = { [weak self] v in DispatchQueue.main.async { self?.externalBPM(v) } }
+        NotificationCenter.default.addObserver(forName: .NSCalendarDayChanged, object: nil, queue: .main) { [weak self] _ in
+            guard let self, !self.demo else { return }
+            self.newDay()
+        }
     }
 
     /// Puls von externem Sensor (Brustgurt usw.)
@@ -134,22 +138,32 @@ final class WatchManager: NSObject, ObservableObject {
         found = []
         wantScan = true
         guard central.state == .poweredOn else { message = "Bluetooth ist aus"; return }
-        status = .scanning
+        message = ""
+        if !hasLink { status = .scanning }
+        scanNo += 1
+        let no = scanNo
         // Bereits mit iOS verbundene Uhr gleich anbieten
         for p in central.retrieveConnectedPeripherals(withServices: [FC.service, FC.wechatService]) {
             found.append(Found(id: p.identifier, name: p.name ?? "Zeus", rssi: 0, peripheral: p))
         }
         central.scanForPeripherals(withServices: nil, options: [CBCentralManagerScanOptionAllowDuplicatesKey: false])
         DispatchQueue.main.asyncAfter(deadline: .now() + 20) { [weak self] in
-            guard let self, self.status == .scanning else { return }
-            self.central.stopScan(); self.status = .idle
+            guard let self, no == self.scanNo else { return }
+            self.central.stopScan()
+            guard self.status == .scanning else { return }
+            self.status = .idle
             if self.found.isEmpty { self.message = "Keine Uhr gefunden. Ist sie in der Nähe und geladen?" }
         }
     }
+    /// Damit das Ende einer alten Suche keine neue abbricht
+    private var scanNo = 0
 
     func connect(_ p: CBPeripheral) {
         central.stopScan()
+        scanNo += 1
         wantScan = false
+        // Eine andere Uhr gewählt: die alte Verbindung (auch eine wartende) beenden, sonst melden sich beide
+        if let old = peripheral, old.identifier != p.identifier { cleanup(); central.cancelPeripheralConnection(old) }
         peripheral = p
         p.delegate = self
         UserDefaults.standard.set(p.identifier.uuidString, forKey: savedIDKey)
@@ -160,9 +174,21 @@ final class WatchManager: NSObject, ObservableObject {
 
     func disconnect() {
         UserDefaults.standard.removeObject(forKey: savedIDKey)
+        cleanup()
         if let p = peripheral { central.cancelPeripheralConnection(p) }
         peripheral = nil
+        message = ""
         status = .idle
+    }
+
+    /// Alles, was nur mit bestehender Verbindung gilt
+    private func cleanup() {
+        timers.forEach { $0.invalidate() }; timers = []
+        writeChar = nil; loggedIn = false; rx = nil; writeQueue = []; waitingForWrite = false
+        alarmSync.offline()
+        sync.type = -1; syncTimer?.invalidate()
+        findingWatch = false
+        if !SensorManager.shared.hasPulse { bpmStale?.invalidate(); bpm = nil }
     }
 
     private func reconnectSaved() {
@@ -259,7 +285,7 @@ final class WatchManager: NSObject, ObservableObject {
         case (set, FC.Key.battR) where d.count >= 3:
             battery = Int(d[2]); charging = d[0] == 1
             if Notifier.shared.lowBattery, !charging, d[2] > 0, d[2] <= 20 {
-                Notifier.shared.post("Uhr-Akku schwach", "Deine Zeus 2.0 hat noch \(d[2]) %. Zeit zum Laden.", id: "batt", minGap: 6 * 3600)
+                Notifier.shared.post("Uhr-Akku schwach", "Deine Uhr hat noch \(d[2]) %. Zeit zum Laden.", id: "batt", minGap: 6 * 3600)
             }
         case (set, FC.Key.battPush):
             send(.settings, FC.Key.batt)
@@ -306,7 +332,7 @@ final class WatchManager: NSObject, ObservableObject {
             let deep = Int(FC.u32(d, 12)), light = Int(FC.u32(d, 16))
             if deep > 0 || light > 0 { todaySleep = (deep, light) }
         case (syn, FC.Key.realtimeR) where d.count >= 8:
-            if d[6] > 0 { setBPM(Int(d[6])) }
+            if d[6] > 0, !SensorManager.shared.hasPulse { setBPM(Int(d[6])) }
             if d[7] > 0 { spo2 = Int(d[7]) }
             if d.count > 9, d[8] > 0, d[9] > 0 {
                 bp = (Int(d[9]), Int(d[8]))
@@ -370,9 +396,11 @@ final class WatchManager: NSObject, ObservableObject {
             Task { @MainActor in self?.bpm = nil }
         }
         let n = Notifier.shared
-        if !demo, n.highHR, v >= n.highHRLimit {
+        // Im Training ist hoher Puls gewollt: dann nicht melden
+        if !demo, n.highHR, v >= n.highHRLimit, !training {
             n.post("Hoher Puls: \(v) BPM", "Dein Puls liegt über \(n.highHRLimit). Kurz durchatmen?", id: "hr", minGap: 15 * 60)
         }
+        checkSustained(v)
         workout.add(bpm: v)
         if !demo, Date().timeIntervalSince(liveHR.last?.t ?? .distantPast) >= 60 {
             liveHR.removeAll { !Calendar.current.isDateInToday($0.t) }
@@ -380,6 +408,36 @@ final class WatchManager: NSObject, ObservableObject {
         }
         hrTrace.append(Double(v))
         if hrTrace.count > 120 { hrTrace.removeFirst(hrTrace.count - 120) }
+    }
+
+    /// Läuft gerade ein Training, egal ob mit oder ohne GPS?
+    private var training: Bool { workout.running || RunSession.shared.running }
+
+    // Puls 10 Minuten lang auffällig (außer im Training)
+    private var highSince: Date?
+    private var lowSince: Date?
+    private var lastBPM = Date.distantPast
+    private func checkSustained(_ v: Int) {
+        let n = Notifier.shared, now = Date()
+        // Nach einer Messlücke (über 2 Minuten ohne Wert) beginnt die Zählung neu
+        if now.timeIntervalSince(lastBPM) > 120 { highSince = nil; lowSince = nil }
+        lastBPM = now
+        guard n.restingWarn, !demo, !training else { highSince = nil; lowSince = nil; return }
+        highSince = v >= n.restHigh ? highSince ?? now : nil
+        lowSince = v > 0 && v < n.restLow ? lowSince ?? now : nil
+        if let h = highSince, now.timeIntervalSince(h) > 600 {
+            n.post("Puls dauerhaft hoch", "Seit über 10 Minuten über \(n.restHigh) BPM, ohne Training. Alles okay?", id: "sustHigh", minGap: 3 * 3600)
+        }
+        if let l = lowSince, now.timeIntervalSince(l) > 600 {
+            n.post("Puls dauerhaft niedrig", "Seit über 10 Minuten unter \(n.restLow) BPM.", id: "sustLow", minGap: 3 * 3600)
+        }
+    }
+
+    /// Neuer Tag: die Uhr zählt wieder ab null. Ohne Verbindung blieben sonst die Werte von gestern stehen.
+    private func newDay() {
+        steps = nil; meters = nil; kcal = nil; todaySleep = nil
+        liveHR.removeAll { !Calendar.current.isDateInToday($0.t) }
+        send(.sync, FC.Key.today)
     }
 
     /// Ohne Anmeldung liefert die Uhr Live-Messung, Akku und Tageswerte.
@@ -403,16 +461,17 @@ final class WatchManager: NSObject, ObservableObject {
         send(.auth, FC.Key.bind, token())
     }
 
-    /// Warnt, wenn der Ruhepuls deutlich vom eigenen 14-Tage-Schnitt abweicht oder außerhalb 40–100 liegt.
+    /// Warnt, wenn der Ruhepuls deutlich über dem eigenen 14-Tage-Schnitt oder außerhalb der eingestellten Grenzen liegt.
     private func checkRestingHR(_ v: Int) {
-        guard Notifier.shared.restingWarn else { return }
+        let n = Notifier.shared
+        guard n.restingWarn else { return }
         let from = Date().addingTimeInterval(-14 * 86_400)
         let past = live.restingHR.filter { $0.t > from }.map(\.v)
         let avg = past.count >= 5 ? past.reduce(0, +) / Double(past.count) : nil
-        if v > 100 || v < 40 {
-            Notifier.shared.postOncePerDay("Ruhepuls auffällig: \(v) BPM", "Normal sind etwa 50–90. Wenn das öfter vorkommt, lass es ärztlich abklären.", id: "rhr")
+        if v > n.restHigh || v < n.restLow {
+            n.postOncePerDay("Ruhepuls auffällig: \(v) BPM", "Dein Ruhepuls liegt \(v > n.restHigh ? "über \(n.restHigh)" : "unter \(n.restLow)") BPM. Beobachte das und sprich bei Beschwerden mit einer Ärztin oder einem Arzt.", id: "rhr")
         } else if let avg, Double(v) > avg + 10 {
-            Notifier.shared.postOncePerDay("Ruhepuls erhöht: \(v) BPM", "Dein Schnitt der letzten 14 Tage liegt bei \(Int(avg)). Das kann an Stress, wenig Schlaf oder einem Infekt liegen.", id: "rhr")
+            n.postOncePerDay("Ruhepuls erhöht: \(v) BPM", "Dein Schnitt der letzten 14 Tage liegt bei \(Int(avg.rounded())). Das kann an Stress, wenig Schlaf oder einem Infekt liegen.", id: "rhr")
         }
     }
 
@@ -495,7 +554,7 @@ final class WatchManager: NSObject, ObservableObject {
         beepTimer = Timer.scheduledTimer(withTimeInterval: 1.2, repeats: true) { _ in beep() }
         if UIApplication.shared.applicationState != .active {
             let c = UNMutableNotificationContent()
-            c.title = "Hier bin ich!"; c.body = "Deine Zeus 2.0 sucht dein iPhone."; c.sound = .default
+            c.title = "Hier bin ich!"; c.body = "Deine Uhr sucht dieses iPhone."; c.sound = .default
             UNUserNotificationCenter.current().add(UNNotificationRequest(identifier: "findphone", content: c, trigger: nil))
         }
     }
@@ -738,10 +797,11 @@ extension WatchManager: CBCentralManagerDelegate {
             else if wantScan { startScan() }
             else { reconnectSaved() }
         case .unauthorized:
-            status = .off; message = "Bluetooth-Zugriff erlauben: Einstellungen → DigiFit → Bluetooth"
+            status = .off; message = "Bitte Bluetooth erlauben: Einstellungen › DigiFit › Bluetooth"
         default:
+            // Ohne Bluetooth meldet iOS die Trennung nicht einzeln
+            cleanup()
             status = .off
-            alarmSync.offline()
         }
     }
 
@@ -760,28 +820,23 @@ extension WatchManager: CBCentralManagerDelegate {
     }
 
     func centralManager(_ central: CBCentralManager, didFailToConnect p: CBPeripheral, error: Error?) {
+        guard p.identifier == peripheral?.identifier else { return }
         status = .failed("Verbindung")
         message = "Verbindung fehlgeschlagen: \(error?.localizedDescription ?? "unbekannt")"
     }
 
     func centralManager(_ central: CBCentralManager, didDisconnectPeripheral p: CBPeripheral, error: Error?) {
-        timers.forEach { $0.invalidate() }; timers = []
-        writeChar = nil; loggedIn = false
-        alarmSync.offline()
-        sync.type = -1; syncTimer?.invalidate()
-        bpmStale?.invalidate(); bpm = nil
         addLog("Getrennt")
-        if UserDefaults.standard.string(forKey: savedIDKey) != nil {
-            // automatisch wieder verbinden, sobald die Uhr zurück ist
-            status = .connecting
-            message = "Verbindung verloren, verbinde automatisch neu…"
-            if Notifier.shared.disconnect {
-                Notifier.shared.post("Uhr getrennt", "Die Zeus 2.0 ist nicht mehr verbunden. Die App verbindet sich neu, sobald sie in der Nähe ist.", id: "disc", minGap: 1800)
-            }
-            central.connect(p, options: nil)
-        } else {
-            status = .idle
+        // Selbst getrennt oder inzwischen eine andere Uhr gewählt: da ist schon aufgeräumt
+        guard p.identifier == peripheral?.identifier else { return }
+        cleanup()
+        // Automatisch wieder verbinden, sobald die Uhr zurück ist
+        status = .connecting
+        message = "Verbindung verloren. DigiFit verbindet sich von selbst neu."
+        if Notifier.shared.disconnect {
+            Notifier.shared.post("Uhr getrennt", "Die Uhr ist nicht mehr verbunden. Die App verbindet sich neu, sobald sie in der Nähe ist.", id: "disc", minGap: 1800)
         }
+        central.connect(p, options: nil)
     }
 }
 

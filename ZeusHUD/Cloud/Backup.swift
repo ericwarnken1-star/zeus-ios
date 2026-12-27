@@ -10,6 +10,7 @@ final class Backup: ObservableObject {
     }
     @Published private(set) var last: Date? = UserDefaults.standard.object(forKey: "backup.last") as? Date
     @Published var status = ""
+    var good: Bool { status.hasPrefix("Gesichert") || status.hasPrefix("Wiederhergestellt") }
     @Published var busy = false
 
     /// Feste Liste: nur diese Dateien gehen in die Sicherung. Nicht dabei: Zyklus, Stimmung, Medikamente, Blutdruck-Tagebuch, Laborwerte, Blutzucker, Coach-Verlauf.
@@ -120,7 +121,9 @@ final class Backup: ObservableObject {
                 UserDefaults.standard.set(v, forKey: k)
             }
             deviceOK = true; remoteFound = nil
-            status = "Wiederhergestellt (\(files.count) Dateien). Bitte DigiFit jetzt ganz schließen und neu öffnen. Bis dahin speichert die App nichts, damit nichts überschrieben wird."
+            status = "Wiederhergestellt (\(files.count) Dateien)."
+            // Bis zum Neustart speichert die App nichts mehr. Der Hinweis liegt deshalb über allem, sonst ginge verloren, was man jetzt noch einträgt.
+            TransferState.shared.finished = true
             return true
         } catch {
             status = "Wiederherstellen fehlgeschlagen: \(error.localizedDescription)"
@@ -152,7 +155,7 @@ struct BackupView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             Label("Automatische Datensicherung", systemImage: "arrow.clockwise.icloud.fill").font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
-                            Text("Einmal am Tag sichert DigiFit deine Daten (Messwerte der Uhr, Trainings, Rekorde, Kraft-Logbuch, Pläne, Essen, Wasser, Gewicht, Ziele, Startseite, Level) auf deinen eigenen DigiFit-Server. Nur du kommst daran. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte, Blutzucker und der Coach-Verlauf bleiben nur auf dem iPhone. Der vorherige Stand wird zusätzlich aufbewahrt.")
+                            Text("Einmal am Tag sichert DigiFit deine Daten (Messwerte der Uhr, Trainings, Rekorde, Kraft-Logbuch, Pläne, Essen, Wasser, Gewicht, Ziele, Startseite, Level) auf dem DigiFit-Server in der EU. Nur du kommst daran. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte, Blutzucker, Rezepte, Essens- und KI-Trainingsplan und der Coach-Verlauf bleiben nur auf dem iPhone. Der vorherige Stand wird zusätzlich aufbewahrt.")
                                 .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
                             Toggle("Automatisch sichern", isOn: $b.auto).tint(pal.accent).foregroundColor(Palette.text)
                             Text(b.last.map { "Letzte Sicherung: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Noch keine Sicherung")
@@ -174,12 +177,12 @@ struct BackupView: View {
                         Text("Zum Sichern bitte zuerst anmelden.").font(.system(size: TextScale.f * 15)).foregroundColor(Palette.amber)
                         Button("Zum Konto") { Router.shared.open(.konto) }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
-                        Button(b.busy ? "…" : "Jetzt sichern") { Task { await b.backupNow() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(b.busy)
+                        Button(b.busy ? "Einen Moment …" : "Jetzt sichern") { Task { await b.backupNow() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(b.busy)
                         Button("Wiederherstellen") { confirm = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                         Button("Vorherige Sicherung wiederherstellen") { confirmPrev = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                     }
-                    if !b.status.isEmpty { Text(b.status).font(.system(size: TextScale.f * 14)).foregroundColor(Palette.green) }
-                    Text("Blutdruck, Laborwerte, Medikamente, Stimmung und Rezepte nimmst du mit „Umzug“ in einer eigenen Datei mit aufs neue iPhone.")
+                    if !b.status.isEmpty { Text(b.status).font(.system(size: TextScale.f * 14)).foregroundColor(b.good ? Palette.green : Palette.amber) }
+                    Text("Blutdruck, Laborwerte, Medikamente, Stimmung, Rezepte, Essens- und Trainingsplan nimmst du mit „Umzug“ in einer eigenen Datei mit aufs neue iPhone.")
                         .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
                     Button("Umzug aufs neue iPhone") { Router.shared.open(.umzug) }.buttonStyle(HUDButtonStyle())
                     Text("Zusätzlich sind deine Daten im normalen iPhone-Backup (iCloud oder Computer) enthalten.")

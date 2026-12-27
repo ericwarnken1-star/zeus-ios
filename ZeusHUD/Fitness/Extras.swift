@@ -8,7 +8,8 @@ final class Records: ObservableObject {
     struct Run: Codable { var meters: Double = 0; var fastestKm: Double?; var longestMeters: Double = 0; var fastest5k: Double? }
     @Published private(set) var run: Run = Storage.load("records.json", as: Run.self) ?? Run()
 
-    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval]) {
+    /// `quiet`: ohne Mitteilung, für importierte Trainings von früher
+    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval], quiet: Bool = false) {
         var r = run
         r.meters += meters
         if let f = splits.min(), f < (r.fastestKm ?? .infinity) {
@@ -16,7 +17,7 @@ final class Records: ObservableObject {
             Notifier.shared.post("🏆 Neuer Rekord: schnellster Kilometer", paceText(f) + " min", id: "pr.km")
         }
         if meters > r.longestMeters {
-            if r.longestMeters > 0 { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
+            if r.longestMeters > 0, !quiet { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
             r.longestMeters = meters
         }
         if splits.count >= 5 {

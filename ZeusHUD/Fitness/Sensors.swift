@@ -12,6 +12,9 @@ final class SensorManager: NSObject, ObservableObject {
 
     @Published var found: [Device] = []
     @Published var connected: [UUID: String] = [:]
+    /// Gemerkte Geräte, auch wenn sie gerade schlafen (Waagen wachen nur beim Wiegen auf)
+    @Published private(set) var saved: [Saved] = []
+    struct Saved: Identifiable { let id: UUID; let name: String }
     @Published var scanning = false
     @Published var lastWeight: Double?
     @Published var lastFat: Double?
@@ -19,6 +22,9 @@ final class SensorManager: NSObject, ObservableObject {
 
     /// Wird mit jedem Puls eines externen Sensors aufgerufen
     var onHeartRate: ((Int) -> Void)?
+    private var lastPulse = Date.distantPast
+    /// Ein Pulsgurt misst gerade. Er ist genauer als die Uhr und geht deshalb vor.
+    var hasPulse: Bool { Date().timeIntervalSince(lastPulse) < 10 }
 
     private var central: CBCentralManager!
     private var peripherals: [UUID: CBPeripheral] = [:]
@@ -26,7 +32,8 @@ final class SensorManager: NSObject, ObservableObject {
     private let scaleService = CBUUID(string: "181D"), weightChar = CBUUID(string: "2A9D")
     private let bodyService = CBUUID(string: "181B"), bodyChar = CBUUID(string: "2A9C")
     private let savedKey = "zeus.sensors"
-    private var pendingFat: Double?
+    private var pendingFat: (value: Double, at: Date)?
+    private var lastWeightAt = Date.distantPast
 
     override init() {
         super.init()
@@ -36,7 +43,7 @@ final class SensorManager: NSObject, ObservableObject {
     func scan() {
         guard central.state == .poweredOn else { info = "Bluetooth ist aus"; return }
         found = []; scanning = true
-        info = "Suche… Waage: einmal draufstellen. Pulsgurt: anlegen. Uhr: Puls-Übertragung einschalten."
+        info = "Suche läuft. Waage: einmal draufstellen. Pulsgurt: anlegen. Uhr: Puls-Übertragung einschalten."
         central.scanForPeripherals(withServices: [hrService, scaleService, bodyService], options: nil)
         DispatchQueue.main.asyncAfter(deadline: .now() + 25) { [weak self] in self?.central.stopScan(); self?.scanning = false }
     }
@@ -46,6 +53,7 @@ final class SensorManager: NSObject, ObservableObject {
         if !ids.contains(d.id.uuidString) { ids.append(d.id.uuidString) }
         UserDefaults.standard.set(ids, forKey: savedKey)
         peripherals[d.id] = d.peripheral
+        saved = saved.filter { $0.id != d.id } + [Saved(id: d.id, name: d.name)]
         d.peripheral.delegate = self
         central.connect(d.peripheral)
     }
@@ -56,11 +64,14 @@ final class SensorManager: NSObject, ObservableObject {
         UserDefaults.standard.set(ids, forKey: savedKey)
         if let p = peripherals[id] { central.cancelPeripheralConnection(p) }
         peripherals[id] = nil; connected[id] = nil
+        saved.removeAll { $0.id == id }
     }
 
     private func reconnectSaved() {
         let ids = (UserDefaults.standard.stringArray(forKey: savedKey) ?? []).compactMap(UUID.init)
-        for p in central.retrievePeripherals(withIdentifiers: ids) {
+        let known = central.retrievePeripherals(withIdentifiers: ids)
+        saved = known.map { Saved(id: $0.identifier, name: $0.name ?? "Gerät") }
+        for p in known {
             peripherals[p.identifier] = p; p.delegate = self; central.connect(p)  // wartet, bis das Gerät aktiv ist
         }
     }
@@ -74,7 +85,9 @@ final class SensorManager: NSObject, ObservableObject {
 }
 
 extension SensorManager: CBCentralManagerDelegate, CBPeripheralDelegate {
-    func centralManagerDidUpdateState(_ c: CBCentralManager) { if c.state == .poweredOn { reconnectSaved() } }
+    func centralManagerDidUpdateState(_ c: CBCentralManager) {
+        if c.state == .poweredOn { reconnectSaved() } else { connected = [:]; scanning = false }   // Bluetooth aus: iOS meldet die Trennung nicht einzeln
+    }
 
     func centralManager(_ c: CBCentralManager, didDiscover p: CBPeripheral, advertisementData adv: [String: Any], rssi: NSNumber) {
         guard !found.contains(where: { $0.id == p.identifier }) else { return }
@@ -106,20 +119,24 @@ extension SensorManager: CBCentralManagerDelegate, CBPeripheralDelegate {
         switch c.uuid {
         case hrChar:
             let bpm = v[0] & 1 != 0 && v.count >= 3 ? Int(v[1]) | Int(v[2]) << 8 : Int(v[1])
-            if bpm > 0 { onHeartRate?(bpm) }
+            if bpm > 0 { lastPulse = Date(); onHeartRate?(bpm) }
         case bodyChar where v.count >= 4:
             // Flags (16 bit), dann Körperfett in 0,1 %
             let fat = Double(Int(v[2]) | Int(v[3]) << 8) / 10
-            if fat > 0 && fat < 70 { pendingFat = fat; lastFat = fat }
+            if fat > 0 && fat < 70 { pendingFat = (fat, Date()); lastFat = fat }
         case weightChar where v.count >= 3:
             let imperial = v[0] & 1 != 0
             let raw = Double(Int(v[1]) | Int(v[2]) << 8)
             let kg = imperial ? raw * 0.01 * 0.45359237 : raw * 0.005
             guard kg > 2 && kg < 300 else { return }
             lastWeight = kg
-            NutritionStore.shared.addWeight((kg * 10).rounded() / 10, fat: pendingFat, source: p.name ?? "Waage")
+            // Waagen schicken den Endwert oft mehrfach: nur einmal pro Minute speichern
+            guard Date().timeIntervalSince(lastWeightAt) >= 60 else { return }
+            lastWeightAt = Date()
+            // Der Fettwert gehört nur zu dieser Messung, nicht zur nächsten in ein paar Tagen
+            NutritionStore.shared.addWeight((kg * 10).rounded() / 10, fat: pendingFat.flatMap { Date().timeIntervalSince($0.at) < 120 ? $0.value : nil }, source: p.name ?? "Waage")
             pendingFat = nil
-            info = String(format: "Gewogen: %.1f kg – in Apple Health gespeichert", locale: german, kg)
+            info = String(format: "Gewogen: %.1f kg, gespeichert", locale: german, kg)
         default: break
         }
     }

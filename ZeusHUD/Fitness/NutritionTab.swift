@@ -393,13 +393,16 @@ struct DevicesView: View {
                         }.buttonStyle(HUDButtonStyle(active: s.connected[d.id] != nil))
                     }
                     GuideCard("waage", "gurt")
-                    if !s.connected.isEmpty {
-                        Label2(text: "Verbunden")
-                        ForEach(Array(s.connected.keys), id: \.self) { id in
+                    if !s.saved.isEmpty {
+                        Label2(text: "Deine Geräte")
+                        ForEach(s.saved) { d in
                             HStack {
-                                Text(s.connected[id] ?? "").font(HUDFont.body(16))
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(d.name).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                                    Text(s.connected[d.id] != nil ? "Verbunden" : "Verbindet sich, sobald das Gerät an ist").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                                }
                                 Spacer()
-                                Button("Entfernen") { s.forget(id) }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                                Button("Entfernen") { s.forget(d.id) }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                             }
                         }
                     }
