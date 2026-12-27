@@ -59,7 +59,7 @@ const HeroButton = (t, onclick, quiet) => h('button.herobtn', { type: 'button', 
 /** Seite, die ein Konto braucht: worum es geht und der Weg zur Anmeldung */
 const SignIn = (ic, color, title, text) => Card({ class: 'signin' }, IconChip(ic, color, 64), h('h2', title), P(text), Btn('Anmelden oder Konto erstellen', () => Router.open('KONTO'), { filled: true }));
 /** Lange Sportarten nur an der Wortfuge trennen */
-const soft = t => t.replace(/^(Rad|Treppen|Wellen|Gewicht|Mountain|Schnee|Eigen|Gleit|Wind|Kite|Frei|Schwimm|Wasser|Snow|Trail|Roll|Eis|Fitness|Ruder|Cross|Basket|Volley|Tisch|Kampf|Garten)(?=(ergometer|steigen|reiten|heben|bike|schuh|gewicht|schirm|surfen|wasser-Schwimmen|bad|ball|board|lauf|stuhl|laufen|hockey|kurs|gerät|trainer|tennis|sport|arbeit)$)/, '$1\u00ad');
+const soft = t => t.replace(/^(Rad|Treppen|Wellen|Gewicht|Mountain|Schnee|Eigen|Gleit|Wind|Kite|Frei|Schwimm|Wasser|Snow|Trail|Roll|Eis|Fitness|Ruder|Cross|Basket|Volley|Tisch|Kampf|Garten)(?=(ergometer|steigen|reiten|heben|bike|schuh|gewicht|schirm|surfen|wasser-Schwimmen|bad|ball|board|lauf|stuhl|laufen|hockey|kurs|gerät|trainer|tennis|sport|arbeit)$)/, '$1\u00ad').replace('-Schwimmen', '-Schwim\u00admen');
 const persons = n => n === 1 ? '1 Person' : n + ' Personen';
 /** KI erst mit Anmeldung und Zustimmung */
 const needAi = then => Cloud.me ? Consent.need('ai', then) : Router.open('KONTO');
