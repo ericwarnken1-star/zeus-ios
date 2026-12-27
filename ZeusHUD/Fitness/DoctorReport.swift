@@ -38,7 +38,7 @@ struct DoctorPart: Identifiable {
         }
         let list = bp.filter { $0.date >= from }
         if let all = BPStats(list) {
-            func row(_ t: String, _ l: [BPEntry]) -> [String]? { BPStats(l).map { [t, "\($0.count)", "\($0.sys)/\($0.dia)", $0.pulse.map(String.init) ?? "–"] } }
+            func row(_ t: String, _ l: [BPEntry]) -> [String]? { BPStats(l).map { [t, "\($0.count)", "\($0.sys)/\($0.dia)", $0.pulse.map { "\($0)" } ?? "–"] } }
             func hour(_ e: BPEntry) -> Int { cal.component(.hour, from: e.date) }
             let s = all.sysRange, d = all.diaRange
             let rows: [[String]?] = [row("Alle Messungen", list), row("Vormittags (vor 12 Uhr)", list.filter { hour($0) < 12 }), row("Nachmittags und abends", list.filter { hour($0) >= 12 }),

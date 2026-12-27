@@ -19,5 +19,9 @@ for v in f.vorrat {
     let s = MedStock.info(stock: v.stueck, per: v.je, times: v.amTag, open: v.heuteOffen, today: date(v.heute, "yyyy-MM-dd"))
     check("\(v.stueck) Stück am \(v.heute)", "\(s.days) \(s.text) \(s.low)", "\(v.tage) \(v.anzeige) \(v.knapp)")
 }
-print(bad == 0 ? "Alle \(f.zeiten.count + f.vorrat.count) Fälle zu Öffnungszeiten und Vorrat stimmen" : "\(bad) Fälle falsch")
+// Antwort des Coachs, gleiche Zeilen wie in GesundheitTest.coachZeilen auf Android
+let coach = "## Dein **Schlaf**\n\nDu hast **7 h** geschlafen, gut.\n- Früher ins **Bett**\n  - ohne Handy\n1. Trinken\n---\n2) *Ruhe* und 3 * 4 = 12\n-5 Grad"
+let want = ["true||0|Dein Schlaf", "false||0|Du hast **7 h** geschlafen, gut.", "false|•|0|Früher ins **Bett**", "false|•|1|ohne Handy", "false|1.|0|Trinken", "false|2.|0|*Ruhe* und 3 * 4 = 12", "false||0|-5 Grad"]
+check("Coach", CoachLine.read(coach).map { "\($0.head)|\($0.mark)|\($0.level)|\($0.text)" }.joined(separator: "\n"), want.joined(separator: "\n"))
+print(bad == 0 ? "Alle \(f.zeiten.count + f.vorrat.count) Fälle zu Öffnungszeiten und Vorrat stimmen, der Coach auch" : "\(bad) Fälle falsch")
 exit(bad == 0 ? 0 : 1)
