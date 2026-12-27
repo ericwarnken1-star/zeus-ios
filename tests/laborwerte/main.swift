@@ -39,6 +39,15 @@ let lines: [(String, String?)] = [
     ("Tel. 0221 123456", nil),
     ("Seite 1 von 2", nil),
     ("Kaliumreiche Kost", nil),
+    // So hat die Texterkennung von Apple Einheiten verlesen
+    ("Glucose 5,9 + mmolll 3,9 - 5,5", "glukose|5.9||mmol/l|3.9|5.5|+|HIGH"),
+    ("Lipoprotein (a) <7 nmolll <75", "lpa|7|<|nmol/l||75||IN"),
+    ("Lipoprotein (a) 12 nrnoi <75", "lpa|12||||75||IN|?"),
+    ("Thrombocyten 143 Tsd./pl 150 - 400", "thrombo|143||/nl|150|400||LOW"),
+    ("LDH 211 UII bis 250", "ldh|211||U/l||250||IN"),
+    ("Ferritin 18 Hg/l 30 - 400", "ferritin|18||µg/l|30|400||LOW"),
+    ("Non-HDL-Cholesterin 163 mg/dll <130", "nonhdl|163||mg/dl||130||HIGH"),
+    ("INR 1,02 0,85 - 1,15", "inr|1.02|||0.85|1.15||IN"),
     ("TSH 0,O5 mU/l 0,27 - 4,20", "tsh|0.05||mU/l|0.27|4.2||LOW"),
 ]
 for (l, want) in lines {
@@ -46,6 +55,12 @@ for (l, want) in lines {
     check(got == want, "Zeile \(l)\n   soll \(want ?? "-")\n   ist  \(got ?? "-")")
 }
 print("Zeilen geprüft:", lines.count)
+
+// Fehlt das Ergebnis und nur der Vorwert ist lesbar, darf er nicht unmarkiert als neuer Wert erscheinen
+func words(_ l: [String]) -> [OcrWord] { l.enumerated().map { OcrWord(text: $1, cx: 200, cy: Double($0) * 30, w: 400, h: 12) } }
+let table = ["CRP mg/l <5,0 0,6", "Kalium 4,3 mmol/l 3,5 - 5,1 4,1", "Natrium mmol/l 136 - 145 140"]
+check(LabParser.parse(words(["Untersuchung Ergebnis Einheit Referenzbereich Vorwert"] + table)).values.map(\.unsure) == [true, true, true], "Vorwert-Spalte")
+check(LabParser.parse(words(["Untersuchung Einheit Referenzbereich Ergebnis", table[0], table[2]])).values.map(\.unsure) == [false, false], "ohne Vorwert-Spalte")
 
 var cal = Calendar(identifier: .gregorian)
 cal.timeZone = .current
@@ -84,6 +99,7 @@ func reports(_ title: String, _ words: (String) -> [OcrWord]?) {
         extra.forEach { print("   statt", key($0.value), $0.unsure ? "(markiert)" : "(NICHT MARKIERT)") }
     }
     print("\(title) GESAMT \(ok)/\(all), falsch und nicht markiert: \(silent)")
+    check(silent == 0, "\(title): falsche Werte ohne Markierung")
     check(ok * 100 >= all * 80, "\(title): zu wenig richtig gelesen")
 }
 
@@ -95,12 +111,12 @@ reports("Tesseract") { base in
     }
 }
 #if canImport(Vision)
-reports("Vision") { base in
+for tiles in [false, true] { reports(tiles ? "Vision mit Ausschnitten" : "Vision") { base in
     guard let img = NSImage(contentsOfFile: base + ".jpg"), let cg = img.cgImage(forProposedRect: nil, context: nil, hints: nil) else { return nil }
-    let w = LabVision.words(cg)
+    let w = LabVision.words(cg, tiles: tiles)
     if ProcessInfo.processInfo.environment["ZEILEN"] != nil, let w { LabParser.rows(w).forEach { print("      >", $0) } }
     return w
-}
+} }
 #endif
 print(failed == 0 ? "ALLES IN ORDNUNG" : "\(failed) FEHLER")
 exit(failed == 0 ? 0 : 1)

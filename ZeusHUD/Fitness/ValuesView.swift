@@ -432,7 +432,7 @@ struct LabReviewView: View {
                     }
                     DatePicker("Blutabnahme", selection: Binding(get: { d.date }, set: { d.date = Calendar.current.startOfDay(for: $0); d.dateKnown = true }), in: ...Date(), displayedComponents: .date)
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
-                    if !d.dateKnown { Note("Das Datum stand nicht lesbar auf dem Befund. Stimmt der Tag?", 13, Palette.amber) }
+                    if !d.dateKnown, d.busy == 0 { Note("Das Datum stand nicht lesbar auf dem Befund. Stimmt der Tag?", 13, Palette.amber) }
                     TextField("Notiz, z. B. Hausarzt", text: $d.title).textFieldStyle(HUDFieldStyle())
                     ForEach($d.rows) { $e in
                         let v = e.build(), id = e.id
@@ -577,6 +577,15 @@ struct LabDetailView: View {
 
 // MARK: - Diagramme
 
+/// Zeitachse ohne Beschriftung kurz vor dem rechten Rand, dort würde sie abgeschnitten
+private func timeAxis(until last: Date) -> some AxisContent {
+    AxisMarks { v in
+        AxisGridLine()
+        AxisTick()
+        if let t = v.as(Date.self), t < last { AxisValueLabel() }
+    }
+}
+
 /// Bereich als grüne Fläche, Punkte außerhalb als Raute in Bernstein
 private struct Trend: View {
     /// `part`: Zwischen verschiedenen Teilen (Messlücken) wird keine Linie gezogen
@@ -609,6 +618,7 @@ private struct Trend: View {
             }
         }
         .chartXScale(domain: x).chartYScale(domain: bottom...top).chartLegend(.hidden)
+        .chartXAxis { timeAxis(until: x.lowerBound.addingTimeInterval(x.upperBound.timeIntervalSince(x.lowerBound) * 0.92)) }
         .chartYAxis { AxisMarks(position: .leading) }
         .frame(height: 190)
     }
@@ -718,6 +728,7 @@ private struct SugarTab: View {
             }
         }
         .chartXScale(domain: from...end).chartYScale(domain: a...b)
+        .chartXAxis { timeAxis(until: from.addingTimeInterval(end.timeIntervalSince(from) * 0.85)) }
         .chartYAxis { AxisMarks(position: .leading) }
         .frame(height: 190)
     }
@@ -746,7 +757,7 @@ private struct SugarTab: View {
         let n = s.below + s.above, p = Double(n) * 100 / Double(s.count)
         if n == 0 { return "alle Werte darin" }
         let share = p < 1 ? "unter 1" : "\(Int(p.rounded()))"
-        return "\(s.below) Werte darunter, \(s.above) darüber (\(share) % außerhalb)"
+        return "\(s.below) Werte darunter, \(s.above) darüber (\(share)\u{00A0}%\u{00A0}außerhalb)"
     }
 
     private var connect: some View {
