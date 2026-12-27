@@ -207,11 +207,16 @@ struct RoutesView: View {
                         Text("Melde dich an, um Routen zu sehen, zu teilen und Rekorde aufzustellen.").font(HUDFont.body(15))
                         Button("Anmelden") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
-                        HStack(spacing: 6) {
-                            ForEach([(nil, "Alle"), ("run", "Laufen"), ("cycle", "Rad"), ("hike", "Wandern"), ("kayak", "Paddeln")] as [(String?, String)], id: \.1) { k in
-                                Button(k.1) { kind = k.0; Task { await load() } }.buttonStyle(HUDButtonStyle(active: kind == k.0))
-                            }
+                        // Fünf Knöpfe nebeneinander sind zu eng für „Wandern“, deshalb lässt sich die Reihe schieben
+                        ScrollView(.horizontal, showsIndicators: false) {
+                            HStack(spacing: 6) {
+                                ForEach([(nil, "Alle"), ("run", "Laufen"), ("cycle", "Rad"), ("hike", "Wandern"), ("kayak", "Paddeln")] as [(String?, String)], id: \.1) { k in
+                                    Button(k.1) { kind = k.0; Task { await load() } }.buttonStyle(HUDButtonStyle(active: kind == k.0)).frame(minWidth: 68)
+                                        .accessibilityAddTraits(kind == k.0 ? .isSelected : [])
+                                }
+                            }.padding(.horizontal, 16)
                         }
+                        .padding(.horizontal, -16)
                         if loading { ProgressView().tint(pal.accent) }
                         if loc.denied { Text("Standort ist aus. Bitte in den Einstellungen erlauben, um Routen in der Nähe zu sehen.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                         if failed { Text("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung und zieh die Seite nach unten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
@@ -314,7 +319,7 @@ struct RouteDetail: View {
                     SectionTitle(text: "Bewerten")
                     HStack(spacing: 6) {
                         ForEach(1...5, id: \.self) { s in
-                            Button { stars = s; Task { await cloud.rate(route.id, stars: s) } } label: {
+                            Button { Haptic.tap(); stars = s; Task { await cloud.rate(route.id, stars: s) } } label: {
                                 Image(systemName: s <= (stars ?? 0) ? "star.fill" : "star").font(.system(size: TextScale.f * 24)).foregroundColor(Palette.amber).frame(minWidth: 40, minHeight: 44).accessibilityLabel("\(s) von 5 Sternen")
                             }
                         }

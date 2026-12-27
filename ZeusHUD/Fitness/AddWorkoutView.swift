@@ -141,10 +141,10 @@ struct AddWorkoutView: View {
         Panel {
             VStack(spacing: 12) {
                 HStack(spacing: 10) {
-                    Button("−") { step(-5) }.buttonStyle(HUDButtonStyle()).frame(width: 52).accessibilityLabel("5 Minuten weniger")
+                    Button { step(-5) } label: { Image(systemName: "minus") }.buttonStyle(HUDButtonStyle()).frame(width: 52).accessibilityLabel("5 Minuten weniger")
                     TextField("45", text: $length).keyboardType(.numberPad).textFieldStyle(HUDFieldStyle()).accessibilityLabel("Dauer in Minuten")
                     Text("Minuten").font(HUDFont.body(17)).foregroundColor(Palette.dim)
-                    Button("+") { step(5) }.buttonStyle(HUDButtonStyle()).frame(width: 52).accessibilityLabel("5 Minuten mehr")
+                    Button { step(5) } label: { Image(systemName: "plus") }.buttonStyle(HUDButtonStyle()).frame(width: 52).accessibilityLabel("5 Minuten mehr")
                 }
                 HStack(spacing: 8) {
                     ForEach([20, 30, 45, 60, 90], id: \.self) { m in

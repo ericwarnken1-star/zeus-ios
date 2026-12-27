@@ -75,7 +75,7 @@ struct AfterTrainingCard: View {
                     let n = tune.snack(x)
                     if let e = tune.eaten {
                         MealNote(text: "Gegessen: \(e.name), \(Int(e.kcal.rounded())) kcal", color: Palette.green, size: 15)
-                        if let n { Button("✓ Im Tagebuch") { tune.toggleEaten(n) }.buttonStyle(HUDButtonStyle(active: true)) }
+                        if let n { Button { Haptic.tap(); tune.toggleEaten(n) } label: { CheckLabel("Im Tagebuch", true) }.buttonStyle(HUDButtonStyle(active: true)) }
                     } else if let n { suggestion(n) } else {
                         MealNote(text: "Zu deinen Vorlieben passt keiner unserer Vorschläge. Iss einfach etwas mehr von dem, was du magst.", size: 15)
                     }

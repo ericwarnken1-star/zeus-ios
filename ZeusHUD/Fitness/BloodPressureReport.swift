@@ -285,10 +285,10 @@ struct BPReminderPanel: View {
         if r.minutes.count < BPReminder.maxTimes {
             HStack {
                 DatePicker("Neue Uhrzeit", selection: $newTime, displayedComponents: .hourAndMinute).labelsHidden()
-                Button("＋ Uhrzeit") {
+                Button {
                     let c = Calendar.current.dateComponents([.hour, .minute], from: newTime)
                     r.set(on: true, minutes: r.minutes + [(c.hour ?? 0) * 60 + (c.minute ?? 0)])
-                }.buttonStyle(HUDButtonStyle())
+                } label: { Label("Uhrzeit", systemImage: "plus") }.accessibilityLabel("Uhrzeit hinzufügen").buttonStyle(HUDButtonStyle())
             }
         }
         if r.denied {

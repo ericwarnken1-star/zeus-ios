@@ -60,11 +60,11 @@ struct PulseView: View {
                 }
             }
         case .accessoryInline:
-            Label("\(e.s.bpm.map(String.init) ?? "--") bpm · Form \(e.s.readiness.map(String.init) ?? "--")", systemImage: "heart.fill")
+            Label("\(e.s.bpm.map(String.init) ?? "--") BPM · Form \(e.s.readiness.map(String.init) ?? "--")", systemImage: "heart.fill")
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 1) {
                 Label("DigiFit", systemImage: "heart.fill").font(.system(size: 12, weight: .semibold))
-                Text("\(e.s.bpm.map(String.init) ?? "--") bpm").font(.system(size: 18, weight: .bold, design: .rounded))
+                Text("\(e.s.bpm.map(String.init) ?? "--") BPM").font(.system(size: 18, weight: .bold, design: .rounded))
                 Text("Tagesform \(e.s.readiness.map(String.init) ?? "--") · Schlaf \(e.s.sleepH.map { String(format: "%.1f h", locale: german, $0) } ?? "--")")
                     .font(.system(size: 11)).lineLimit(1)
             }

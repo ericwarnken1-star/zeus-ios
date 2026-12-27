@@ -139,3 +139,13 @@ familie-anlegen-cyber -screen familie-anlegen -zeus.design cyber
 familie-einkauf -screen familie-einkauf -zeus.design hell
 familie-einkauf-gross -screen familie-einkauf -zeus.design glas -zeus.bigText YES
 familie-dabei -screen familie-dabei -zeus.design glas
+feinschliff-mehr -zeus.tab 4 -zeus.design glas
+feinschliff-coach -zeus.tab 3 -zeus.design glas
+feinschliff-wasser -zeus.tab 2 -zeus.design glas -scroll.y 1300
+feinschliff-aussehen -screen design -zeus.design hell -scroll.y 500
+feinschliff-suche -screen suche -zeus.design glas
+feinschliff-level -screen level -zeus.design glas
+feinschliff-tag -screen trainingsplan-tag -zeus.design glas
+feinschliff-start-cyber -zeus.tab 0 -zeus.design cyber
+feinschliff-einstellungen-cyber -screen setTraining -zeus.design cyber
+feinschliff-nachtragen-cyber -screen nachtragen -zeus.design cyber -scroll.y 400

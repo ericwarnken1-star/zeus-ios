@@ -101,7 +101,7 @@ struct LiftLogger: View {
                         SectionTitle(text: "Verlauf (Maximum)")
                         HRChart(values: pts).frame(height: 90)
                     }
-                    SectionTitle(text: "So geht's")
+                    SectionTitle(text: "So geht’s")
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             ExercisePicture(exercise: exercise)
@@ -135,18 +135,18 @@ struct LiftLogger: View {
                 HStack {
                     Label2(text: "Gewicht")
                     Spacer()
-                    Button("−") { kg = max(0, kg - 2.5) }.buttonStyle(HUDButtonStyle()).frame(width: 50)
-                    Text(String(format: "%.1f kg", locale: german, kg)).font(HUDFont.display(18)).frame(width: 110)
-                    Button("+") { kg += 2.5 }.buttonStyle(HUDButtonStyle()).frame(width: 50)
+                    Button { kg = max(0, kg - 2.5) } label: { Image(systemName: "minus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("2,5 Kilo weniger")
+                    Text(String(format: "%.1f kg", locale: german, kg)).font(HUDFont.display(18)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7).frame(width: 110)
+                    Button { kg += 2.5 } label: { Image(systemName: "plus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("2,5 Kilo mehr")
                 }
                 HStack {
                     Label2(text: "Wiederh.")
                     Spacer()
-                    Button("−") { reps = max(1, reps - 1) }.buttonStyle(HUDButtonStyle()).frame(width: 50)
+                    Button { reps = max(1, reps - 1) } label: { Image(systemName: "minus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("Eine Wiederholung weniger")
                     Text("\(reps)").font(HUDFont.display(18)).frame(width: 110)
-                    Button("+") { reps += 1 }.buttonStyle(HUDButtonStyle()).frame(width: 50)
+                    Button { reps += 1 } label: { Image(systemName: "plus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("Eine Wiederholung mehr")
                 }
-                Button("Satz speichern") { log.add(LiftSet(date: Date(), exercise: exercise.id, kg: kg, reps: reps)) }
+                Button("Satz speichern") { Haptic.success(); log.add(LiftSet(date: Date(), exercise: exercise.id, kg: kg, reps: reps)) }
                     .buttonStyle(HUDButtonStyle(filled: true))
             }
         }

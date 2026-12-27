@@ -154,39 +154,39 @@ struct BackupView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
-                            Label("Automatische Datensicherung", systemImage: "arrow.clockwise.icloud.fill").font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
+                            Label("Automatische Datensicherung", systemImage: "arrow.clockwise.icloud.fill").font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                             Text("Einmal am Tag sichert DigiFit deine Daten (Messwerte der Uhr, Trainings, Rekorde, Kraft-Logbuch, Pläne, Essen, Wasser, Gewicht, Ziele, Startseite, Level) auf dem DigiFit-Server in der EU. Nur du kommst daran. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte, Blutzucker, Rezepte, Essens- und KI-Trainingsplan und der Coach-Verlauf bleiben nur auf dem iPhone. Der vorherige Stand wird zusätzlich aufbewahrt.")
-                                .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
+                                .font(HUDFont.ui(14)).foregroundColor(Palette.dim)
                             Toggle("Automatisch sichern", isOn: $b.auto).tint(pal.accent).foregroundColor(Palette.text)
                             Text(b.last.map { "Letzte Sicherung: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Noch keine Sicherung")
-                                .font(.system(size: TextScale.f * 13, weight: .medium)).foregroundColor(Palette.dim)
+                                .font(HUDFont.ui(13, .medium)).foregroundColor(Palette.dim)
                         }
                     }
                     if let f = b.remoteFound {
                         Panel {
                             VStack(alignment: .leading, spacing: 8) {
-                                Label("Sicherung auf dem Server gefunden", systemImage: "exclamationmark.icloud.fill").font(.system(size: TextScale.f * 16, weight: .semibold)).foregroundColor(Palette.amber)
+                                Label("Sicherung auf dem Server gefunden", systemImage: "exclamationmark.icloud.fill").font(HUDFont.ui(16, .semibold)).foregroundColor(Palette.amber)
                                 Text(f == .distantPast ? "Es liegt schon eine Sicherung für dein Konto vor." : "Es liegt eine Sicherung vom \(f.formatted(.dateTime.day().month().year().hour().minute())) vor.")
-                                    .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.text)
+                                    .font(HUDFont.ui(14)).foregroundColor(Palette.text)
                                 Button("Wiederherstellen") { Task { _ = await b.restore() } }.buttonStyle(HUDButtonStyle(filled: true))
                                 Button("Durch dieses iPhone ersetzen") { replaceConfirm = true }.buttonStyle(HUDButtonStyle())
                             }
                         }
                     }
                     if !cloud.loggedIn {
-                        Text("Zum Sichern bitte zuerst anmelden.").font(.system(size: TextScale.f * 15)).foregroundColor(Palette.amber)
+                        Text("Zum Sichern bitte zuerst anmelden.").font(HUDFont.ui(15)).foregroundColor(Palette.amber)
                         Button("Zum Konto") { Router.shared.open(.konto) }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
                         Button(b.busy ? "Einen Moment …" : "Jetzt sichern") { Task { await b.backupNow() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(b.busy)
                         Button("Wiederherstellen") { confirm = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                         Button("Vorherige Sicherung wiederherstellen") { confirmPrev = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                     }
-                    if !b.status.isEmpty { Text(b.status).font(.system(size: TextScale.f * 14)).foregroundColor(b.good ? Palette.green : Palette.amber) }
+                    if !b.status.isEmpty { Text(b.status).font(HUDFont.ui(14)).foregroundColor(b.good ? Palette.green : Palette.amber) }
                     Text("Blutdruck, Laborwerte, Medikamente, Stimmung, Rezepte, Essens- und Trainingsplan nimmst du mit „Umzug“ in einer eigenen Datei mit aufs neue iPhone.")
-                        .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
+                        .font(HUDFont.ui(14)).foregroundColor(Palette.dim)
                     Button("Umzug aufs neue iPhone") { Router.shared.open(.umzug) }.buttonStyle(HUDButtonStyle())
                     Text("Zusätzlich sind deine Daten im normalen iPhone-Backup (iCloud oder Computer) enthalten.")
-                        .font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+                        .font(HUDFont.ui(12)).foregroundColor(Palette.dim)
                 }
                 .padding(16).padding(.bottom, 60)
             }
