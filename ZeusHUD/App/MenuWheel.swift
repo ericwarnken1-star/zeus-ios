@@ -375,16 +375,16 @@ private struct MenuCard: View {
             HStack(spacing: 10) {
                 RoundedRectangle(cornerRadius: 11, style: .continuous).fill(color).frame(width: 34, height: 34)
                     .overlay(Image(systemName: area.face.symbol).font(.system(size: 16, weight: .semibold)).foregroundColor(.white))
-                Text(area.title).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text).lineLimit(1)
+                Text(area.title).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text).lineLimit(1)
                 Spacer(minLength: 0)
                 Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundColor(Palette.dim)
             }
             HStack(alignment: .firstTextBaseline, spacing: 5) {
-                Text(v.value).font(.system(size: TextScale.f * (v.value.count > 9 ? 22 : 34), weight: .bold)).foregroundColor(Palette.text)
-                if !v.unit.isEmpty { Text(v.unit).font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim) }
+                Text(v.value).font(HUDFont.ui(v.value.count > 9 ? 22 : 34, .bold)).foregroundColor(Palette.text)
+                if !v.unit.isEmpty { Text(v.unit).font(HUDFont.ui(14)).foregroundColor(Palette.dim) }
             }
             .lineLimit(1).minimumScaleFactor(0.7).padding(.top, 8)
-            if !v.sub.isEmpty { Text(v.sub).font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim).lineLimit(1) }
+            if !v.sub.isEmpty { Text(v.sub).font(HUDFont.ui(14)).foregroundColor(Palette.dim).lineLimit(1) }
             if let f = v.fraction {
                 GeometryReader { g in
                     ZStack(alignment: .leading) {
@@ -427,8 +427,8 @@ private struct MenuCard: View {
     }
 
     private var grid: some View {
-        // In der Liste ist Platz für vier in einer Reihe, auf der Scheibe für drei. Mehr als sechs stehen auch dort zu viert, sonst wird die Karte zu hoch.
-        let many = area.items.count > 6
+        // In der Liste ist Platz für vier in einer Reihe, auf der Scheibe für drei. Mehr als sechs stehen auch dort zu viert, sonst wird die Karte zu hoch, und vier, damit keins allein bleibt.
+        let many = area.items.count > 6 || area.items.count == 4
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: fill && !many ? 3 : 4), spacing: 10) {
             ForEach(area.items) { d in AppIcon(dest: d, size: fill ? 44 : 50) { Router.shared.open(d) } }
         }
@@ -464,7 +464,7 @@ private struct MenuCard: View {
             var sub: [String] = []
             if let s = w.spo2 { sub.append("SpO₂ \(s) %") }
             if let b = w.battery { sub.append("Akku \(b) %") }
-            return MenuValue(value: w.bpm.map(String.init) ?? "--", unit: "bpm", sub: sub.joined(separator: " · "), trace: w.liveHR.suffix(60).map(\.v))
+            return MenuValue(value: w.bpm.map(String.init) ?? "--", unit: "BPM", sub: sub.joined(separator: " · "), trace: w.liveHR.suffix(60).map(\.v))
         case .wohl:
             if let m = mood.todayMood { return MenuValue(value: ["😞", "🙁", "😐", "🙂", "😄"][min(4, max(0, m.mood - 1))], sub: "Deine Stimmung heute") }
             if let e = bp.entries.last { return MenuValue(value: "\(e.sys)/\(e.dia)", unit: "mmHg", sub: "Blutdruck vom \(e.date.formatted(.dateTime.day().month(.wide).locale(german)))") }

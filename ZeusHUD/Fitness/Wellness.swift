@@ -372,7 +372,7 @@ struct MoodPanel: View {
         VStack(alignment: .leading, spacing: 12) {
             Panel {
                 VStack(alignment: .leading, spacing: 10) {
-                    Label2(text: well.todayMood == nil ? "Wie geht's dir heute?" : "Heute eingetragen · ändern")
+                    Label2(text: well.todayMood == nil ? "Wie geht’s dir heute?" : "Heute eingetragen · ändern")
                     scale("Stimmung", faces, $mood)
                     scale("Energie", bolts, $energy)
                     TextField("Notiz (optional)", text: $note).textFieldStyle(HUDFieldStyle())
@@ -394,7 +394,7 @@ struct MoodPanel: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Zusammenhänge")
                     ForEach(well.insights(history: w.history), id: \.self) { Text("• " + $0).font(HUDFont.body(14)) }
-                    Text("Hinweise, keine Diagnose.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    Text("Hinweise, keine Diagnose.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
             }
         }
@@ -407,7 +407,7 @@ struct MoodPanel: View {
             HStack(spacing: 6) {
                 ForEach(1...5, id: \.self) { i in
                     Button { v.wrappedValue = i } label: {
-                        Text(icons[i - 1]).font(.system(size: TextScale.f * 24)).frame(maxWidth: .infinity, minHeight: 44)
+                        Text(icons[i - 1]).font(HUDFont.ui(24)).frame(maxWidth: .infinity, minHeight: 44)
                             .background(RoundedRectangle(cornerRadius: 12).fill(v.wrappedValue == i ? pal.accent.opacity(0.35) : Palette.fill))
                     }
                     .buttonStyle(SoftPress()).accessibilityLabel("\(title) \(i) von 5").accessibilityAddTraits(v.wrappedValue == i ? .isSelected : [])
@@ -443,12 +443,12 @@ struct CyclePanel: View {
                                     .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             } else if let n = well.nextPeriod {
                                 Text("Nächste Periode etwa am \(n.formatted(.dateTime.weekday(.wide).day().month())) (Ø \(well.cycleLength) Tage)")
-                                    .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
+                                    .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             }
                         } else {
                             Text("Trag den ersten Tag deiner Periode ein oder übernimm sie aus Apple Health.").font(HUDFont.body(14))
                         }
-                        Text("Schätzung, keine Verhütungsmethode und keine Diagnose.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                        Text("Schätzung, keine Verhütungsmethode und keine Diagnose.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     }
                 }
                 Panel {
@@ -472,7 +472,7 @@ struct CyclePanel: View {
                                 .buttonStyle(SoftPress()).accessibilityLabel(d.formatted(.dateTime.day().month(.wide))).accessibilityValue(f > 0 ? "Periodentag" : "")
                             }
                         }
-                        Text("Tippe einen Tag an, um ihn als Periodentag zu markieren.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                        Text("Tippe einen Tag an, um ihn als Periodentag zu markieren.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     }
                 }
                 Button("Aus Apple Health übernehmen") {
@@ -534,7 +534,7 @@ struct MedsPanel: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Button("＋ Medikament oder Supplement") { editing = Medication(name: "", minutes: [8 * 60]) }.buttonStyle(HUDButtonStyle(filled: true))
+            Button { editing = Medication(name: "", minutes: [8 * 60]) } label: { Label("Medikament oder Supplement", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: true))
             if well.meds.isEmpty {
                 Text("Zum Beispiel Vitamin D, Magnesium oder deine Tabletten. DigiFit erinnert dich zur eingestellten Uhrzeit, auch auf der Uhr.")
                     .font(HUDFont.body(15)).foregroundColor(Palette.dim)
@@ -551,7 +551,8 @@ struct MedsPanel: View {
                         }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 6)], spacing: 6) {
                             ForEach(m.minutes.sorted(), id: \.self) { t in
-                                Button((well.isTaken(m, t) ? "✓ " : "") + String(format: "%02d:%02d", t / 60, t % 60)) { well.markTaken(m, t) }
+                                Button { Haptic.tap(); well.markTaken(m, t) } label: { CheckLabel(String(format: "%02d:%02d", t / 60, t % 60), well.isTaken(m, t)) }
+                                    .accessibilityLabel(String(format: "%02d:%02d Uhr, ", t / 60, t % 60) + (well.isTaken(m, t) ? "genommen" : "noch nicht genommen"))
                                     .buttonStyle(HUDButtonStyle(active: well.isTaken(m, t)))
                             }
                         }
@@ -560,7 +561,7 @@ struct MedsPanel: View {
                 }
             }
             Text("Erinnerungen ersetzen keine ärztliche Beratung. Dosis und Einnahme bitte mit Arzt oder Apotheke abklären.")
-                .font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                .font(HUDFont.body(13)).foregroundColor(Palette.dim)
         }
         .sheet(item: $editing) { MedEditor(med: $0).environment(\.palette, pal) }
     }
@@ -596,11 +597,11 @@ struct MedEditor: View {
                     }
                     HStack {
                         DatePicker("", selection: $newTime, displayedComponents: .hourAndMinute).labelsHidden()
-                        Button("＋ Uhrzeit") {
+                        Button {
                             let c = Calendar.current.dateComponents([.hour, .minute], from: newTime)
                             let v = (c.hour ?? 0) * 60 + (c.minute ?? 0)
                             if !med.minutes.contains(v) { med.minutes.append(v) }
-                        }.buttonStyle(HUDButtonStyle())
+                        } label: { Label("Uhrzeit", systemImage: "plus") }.accessibilityLabel("Uhrzeit hinzufügen").buttonStyle(HUDButtonStyle())
                     }
                     let ready = !med.name.trimmingCharacters(in: .whitespaces).isEmpty && !med.minutes.isEmpty
                     Button("Speichern") {
@@ -621,6 +622,7 @@ struct LevelView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var xp = XP.shared
     @ObservedObject private var adv = Adventures.shared
+    @AppStorage("zeus.heartStyle") private var heart = HeartStyle.holo.rawValue
     @Environment(\.palette) var pal
 
     var body: some View {
@@ -634,10 +636,10 @@ struct LevelView: View {
                                 Text("Level \(xp.level)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
                                 Text(xp.title).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                 Spacer()
-                                Text("\(xp.points) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                                Text("\(xp.points.formatted()) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             }
                             ProgressView(value: xp.progress).tint(pal.accent)
-                            Text("Noch \(XP.need(xp.level + 1) - xp.points) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                            Text("Noch \((XP.need(xp.level + 1) - xp.points).formatted()) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                             Text("XP gibt es für Trainings (2 pro Minute, 5 pro km), erreichte Schrittziele, Serien, Stimmungseinträge und Etappen.")
                                 .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
@@ -646,16 +648,18 @@ struct LevelView: View {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: "Herz-Stile")
                             ForEach(HeartStyle.allCases) { s in
+                                // Ein Herz, das schon benutzt wird, bleibt auch unter seinem Level benutzbar
+                                let used = s.rawValue == heart, free = used || xp.unlocked(s)
                                 HStack {
-                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(xp.unlocked(s) ? Color(hex: s.c) : Palette.dim)
+                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(free ? Color(hex: s.c) : Palette.dim)
                                     Spacer()
-                                    if !xp.unlocked(s) { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
-                                    Text(xp.unlocked(s) ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
+                                    if !free { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
+                                    Text(used ? "Aktiv" : free ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(free ? Palette.green : Palette.dim)
                                 }
                             }
                         }
                     }
-                    Label2(text: "Virtuelle Strecken")
+                    SectionTitle(text: "Virtuelle Strecken")
                     if let a = adv.active { activeCard(a) }
                     ForEach(Adventures.all.filter { $0.id != adv.activeID }) { a in
                         Panel {
@@ -674,7 +678,7 @@ struct LevelView: View {
                         }
                     }
                     if !xp.log.isEmpty {
-                        Label2(text: "Zuletzt")
+                        SectionTitle(text: "Zuletzt")
                         ForEach(Array(xp.log.prefix(10).enumerated()), id: \.offset) { Text($0.element).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     }
                 }.padding(16)
@@ -698,7 +702,7 @@ struct LevelView: View {
                         if s.0 != a.stops.last!.0 { Rectangle().fill(s.0 < adv.km ? pal.accent.opacity(0.6) : Palette.dim.opacity(0.2)).frame(height: 2) }
                     }
                 }
-                Text("Schritte der Uhr und GPS-Trainings bringen dich voran.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                Text("Schritte der Uhr und GPS-Trainings bringen dich voran.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 Button(adv.km >= a.km ? "Fertig" : "Abbrechen") {
                     let id = adv.activeID
                     adv.activeID = nil; Router.shared.flash("Strecke beendet") { adv.activeID = id }

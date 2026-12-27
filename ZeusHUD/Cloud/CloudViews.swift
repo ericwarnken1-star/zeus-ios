@@ -58,7 +58,7 @@ struct AccountView: View {
                 Label2(text: "Anmelden oder registrieren")
                 TextField("E-Mail", text: $email).textContentType(.emailAddress).keyboardType(.emailAddress)
                     .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
-                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(HUDFieldStyle())
+                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(HUDFieldStyle()).submitLabel(.done)
                 HStack(spacing: 10) {
                     Button("Anmelden") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
                         .buttonStyle(HUDButtonStyle(filled: true))
@@ -144,16 +144,9 @@ struct AccountView: View {
     private var leaderboard: some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
-                HStack(spacing: 6) {
-                    ForEach([("steps", "Schritte"), ("kcal", "kcal"), ("workout_minutes", "Training")], id: \.0) { m in
-                        Button(m.1) { metric = m.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: metric == m.0))
-                    }
-                }
-                HStack(spacing: 6) {
-                    ForEach([(1, "Heute"), (7, "7 Tage"), (30, "30 Tage")], id: \.0) { r in
-                        Button(r.1) { range = r.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: range == r.0))
-                    }
-                }
+                Segmented(options: [("steps", "Schritte"), ("kcal", "Kalorien"), ("workout_minutes", "Training")],
+                          selection: Binding(get: { metric }, set: { metric = $0; Task { await loadRanks() } }))
+                Segmented(options: [(1, "Heute"), (7, "7 Tage"), (30, "30 Tage")], selection: Binding(get: { range }, set: { range = $0; Task { await loadRanks() } }))
                 if ranks.isEmpty { EmptyNote("Noch keine Werte. Sichere deine Daten und lade Freunde ein.") }
                 ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                     HStack {
@@ -195,7 +188,7 @@ struct AccountView: View {
                 ForEach(cloud.friends.filter { !mod.isBlocked($0.id) }) { f in
                     HStack {
                         Text(f.name).font(HUDFont.body(16))
-                        if f.pending { Text(f.incoming ? "möchte dein Freund sein" : "wartet").font(HUDFont.mono(9)).foregroundColor(Palette.amber) }
+                        if f.pending { Text(f.incoming ? "möchte dein Freund sein" : "wartet").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
                         Spacer()
                         if f.pending && f.incoming {
                             Button("Annehmen") { Task { await cloud.accept(f); await loadRanks() } }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 110)
@@ -248,7 +241,11 @@ struct CoachTab: View {
                 HStack {
                     TabHeader(title: "Coach", subtitle: "Dein KI-Trainer · Claude")
                     if !messages.isEmpty {
-                        Button("Neu") { store.messages = []; store.save() }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+                        Button("Neu") {
+                            let old = store.messages
+                            store.messages = []; store.save()
+                            Router.shared.flash("Neues Gespräch begonnen") { store.messages = old + store.messages; store.save() }
+                        }.buttonStyle(HUDButtonStyle()).frame(width: 70).accessibilityLabel("Neues Gespräch")
                             .disabled(sending)   // sonst landet die Antwort im leeren Gespräch
                     }
                 }
@@ -260,7 +257,11 @@ struct CoachTab: View {
                             if sending { HStack { ProgressView().tint(pal.accent); Text("Coach denkt nach …").font(HUDFont.body(14)).foregroundColor(Palette.dim) }.id("typing") }
                             if !error.isEmpty { Text(error).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                         }
+                        .padding(.bottom, 16)
                     }
+                    .scrollDismissesKeyboard(.interactively)
+                    // Läuft unten weich aus, statt am Knopf hart abzubrechen
+                    .mask(VStack(spacing: 0) { Color.black; LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom).frame(height: 20) })
                     .onChange(of: messages.count) { _ in
                         if let last = messages.last { withAnimation { proxy.scrollTo(last.id, anchor: .top) } }
                     }
@@ -291,7 +292,7 @@ struct CoachTab: View {
             }
             .frame(maxWidth: .infinity).padding(.bottom, 8)
             ForEach(quick, id: \.text) { q in
-                AskCard(symbol: q.symbol, color: q.color, text: q.text) { send(q.text) }.disabled(!cloud.loggedIn || sending)
+                AskCard(symbol: q.symbol, color: q.color, text: q.text) { if cloud.loggedIn { send(q.text) } else { showAccount = true } }.disabled(sending)
             }
             AskCard(symbol: "dumbbell.fill", color: Hue.training, text: "KI-Trainingsplan für dein Ziel erstellen") { Router.shared.open(.kiplan) }
             Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic, USA) geschickt. Anthropic nutzt sie nicht zum Training; sie können dort bis zu 30 Tage gespeichert werden.")

@@ -288,7 +288,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.health) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("Gesundheitsdaten auf dem Server").font(HUDFont.body(15))
-                                    Text("Sicherung, Freunde, Ranglisten, Feed, Fluselo. Aus = es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Sicherung, Freunde, Ranglisten, Feed, Fluselo. Aus: Es wird nichts mehr hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Toggle(isOn: $consent.ai) {
@@ -330,8 +330,8 @@ struct PrivacyView: View {
                                 Label2(text: "Konto löschen")
                                 Text("Löscht dein DigiFit-Konto mit allen Daten auf dem Server: Messwerte, Trainings, Routen, Feed, Freunde und Sicherungen. Das Konto gilt auch für Fluselo, dort ist es danach ebenfalls weg. Ein über die Website abgeschlossenes Pro-Abo wird dabei sofort beendet. Ein Abo über Apple kündigst du bitte vorher selbst in den Abo-Einstellungen deiner Apple-ID, das kann DigiFit nicht für dich tun. Die Daten auf deinem iPhone bleiben.")
                                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                                Button(deleting ? "Wird gelöscht …" : "Konto endgültig löschen") { confirmDelete = true }
-                                    .buttonStyle(HUDButtonStyle()).foregroundColor(Palette.red).disabled(deleting)
+                                Button { confirmDelete = true } label: { Text(deleting ? "Wird gelöscht …" : "Konto endgültig löschen").foregroundColor(Palette.red) }
+                                    .buttonStyle(HUDButtonStyle()).disabled(deleting)
                             }
                         }
                     }

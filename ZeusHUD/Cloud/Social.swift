@@ -231,7 +231,7 @@ struct FeedView: View {
                     Toggle(isOn: $share) {
                         VStack(alignment: .leading, spacing: 2) {
                             Text("Meine Trainings im Feed zeigen").font(HUDFont.body(16))
-                            Text("Nur deine Freunde sehen Sportart, Dauer, Distanz, kcal und deinen Durchschnittspuls. Keine Karte, kein Standort.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                            Text("Nur deine Freunde sehen Sportart, Dauer, Distanz, Kalorien und deinen Durchschnittspuls. Keine Karte, kein Standort.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
                     }.tint(pal.accent).onChange(of: share) { Social.shareToFeed = $0 }
                 }
@@ -375,7 +375,7 @@ struct ChallengesView: View {
             VStack(alignment: .leading, spacing: 12) {
                 Button { creating = true } label: { Label("Neue Challenge", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: true))
                 if list.isEmpty {
-                    EmptyNote("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
+                    EmptyNote("Fordere deine Freunde heraus: Wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
                 }
                 ForEach(list) { c in card(c) }
             }.padding(16)
@@ -464,10 +464,10 @@ struct NewChallengeView: View {
                                 Image(systemName: picked.contains(f.id) ? "checkmark.square.fill" : "square").foregroundColor(pal.accent)
                                 Text(f.name).font(HUDFont.body(16)).foregroundColor(Palette.text)
                                 Spacer()
-                            }.padding(.vertical, 4)
-                        }
+                            }.padding(.vertical, 4).frame(minHeight: 44).contentShape(Rectangle())
+                        }.buttonStyle(SoftPress()).accessibilityAddTraits(picked.contains(f.id) ? .isSelected : [])
                     }
-                    Button(busy ? "…" : "Challenge starten") {
+                    Button(busy ? "Einen Moment …" : "Challenge starten") {
                         busy = true
                         Task {
                             if await cloud.createChallenge(title: title, metric: metric, days: days, friends: Array(picked)) { dismiss() }
@@ -500,7 +500,7 @@ struct LiveFriendsView: View {
                 Map(coordinateRegion: $region, annotationItems: live) { f in
                     MapAnnotation(coordinate: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon)) {
                         VStack(spacing: 2) {
-                            Text(Sports.by(f.sport ?? "run").icon).font(.system(size: TextScale.f * 22))
+                            Text(Sports.by(f.sport ?? "run").icon).font(HUDFont.ui(22))
                             Text(f.name ?? "Freund").font(HUDFont.mono(10)).padding(3).background(.ultraThinMaterial, in: Capsule())
                         }
                     }

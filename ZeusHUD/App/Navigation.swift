@@ -330,8 +330,11 @@ final class Router: ObservableObject {
         flashNo += 1
         let no = flashNo
         toast = s; self.undo = undo
+        Haptic.tap()
         UIAccessibility.post(notification: .announcement, argument: undo == nil ? s : s + ". Rückgängig ist möglich.")
-        DispatchQueue.main.asyncAfter(deadline: .now() + (Screenshots.active ? 60 : undo == nil ? 2 : 7)) { if self.flashNo == no { self.toast = ""; self.undo = nil } }
+        // Lange Sätze bleiben länger stehen, sonst sind sie nicht zu schaffen
+        let seconds = undo == nil ? min(6, max(2.2, 1 + Double(s.count) * 0.06)) : 7
+        DispatchQueue.main.asyncAfter(deadline: .now() + (Screenshots.active ? 60 : seconds)) { if self.flashNo == no { self.toast = ""; self.undo = nil } }
     }
     func takeBack() {
         let u = undo
@@ -428,13 +431,13 @@ struct RoundTile: View {
                 .overlay(IconOutline(size: size).stroke(IconFill.edge, lineWidth: 1))
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
                 .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
-                Text(dest.title).font(.system(size: TextScale.f * 12, weight: .semibold)).foregroundColor(Palette.text)
+                Text(dest.title).font(HUDFont.ui(12, .semibold)).foregroundColor(Palette.text)
                     .lineLimit(1).minimumScaleFactor(0.75)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.7), radius: 3, y: 1)
             }
             .frame(maxWidth: .infinity)
         }
-        .buttonStyle(.plain)
+        .buttonStyle(PressScale())
     }
 }
 
@@ -469,7 +472,7 @@ struct AllFunctionsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     ForEach([Dest.fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr]) { f in
-                        Text(f.title).font(.system(size: TextScale.f * 17, weight: .bold)).foregroundColor(Palette.text)
+                        Text(f.title).font(HUDFont.ui(17, .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
                         TileGrid(items: f.children.filter { $0 != .alle })
                     }
                 }.padding(16)
@@ -497,11 +500,7 @@ struct SearchView: View {
             ZStack {
                 HUDBackground()
                 VStack(spacing: 12) {
-                    HStack {
-                        Image(systemName: "magnifyingglass").foregroundColor(Palette.dim)
-                        TextField("Suchen, z. B. Schlaf, Kajak, Wasser …", text: $q).focused($focus).foregroundColor(Palette.text)
-                    }
-                    .padding(12).background(GlassBackground(shape: Capsule()))
+                    SearchField("Suchen, z. B. Schlaf, Kajak, Wasser …", text: $q, focus: $focus)
                     ScrollView {
                         LazyVStack(spacing: 6) {
                             ForEach(results) { d in
@@ -509,7 +508,7 @@ struct SearchView: View {
                                     HStack(spacing: 12) {
                                         IconFill(color: d.color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
                                             .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
-                                        Text(d.title).font(.system(size: TextScale.f * 16, weight: .medium)).foregroundColor(Palette.text)
+                                        Text(d.title).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
                                         Spacer()
                                         Image(systemName: "chevron.right").foregroundColor(Palette.dim)
                                     }.padding(.vertical, 6)
@@ -520,17 +519,21 @@ struct SearchView: View {
                                     HStack(spacing: 12) {
                                         IconChip(symbol: "gearshape.fill", color: f.area.color, size: 36)
                                         VStack(alignment: .leading, spacing: 2) {
-                                            Text(f.items.prefix(3).map(\.title).joined(separator: ", ")).font(.system(size: TextScale.f * 16, weight: .medium)).foregroundColor(Palette.text)
-                                            Text("Einstellungen › \(f.area.title)").font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim)
+                                            Text(f.items.prefix(3).map(\.title).joined(separator: ", ")).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
+                                            Text("Einstellungen › \(f.area.title)").font(HUDFont.ui(13)).foregroundColor(Palette.dim)
                                         }.multilineTextAlignment(.leading)
                                         Spacer()
                                         Image(systemName: "chevron.right").foregroundColor(Palette.dim)
                                     }.padding(.vertical, 6)
                                 }.buttonStyle(.plain)
                             }
-                            if results.isEmpty && settings.isEmpty { Text("Nichts gefunden.").foregroundColor(Palette.dim).padding(.top, 20) }
+                            if results.isEmpty && settings.isEmpty {
+                                Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Rezepte“.").font(HUDFont.body(16)).foregroundColor(Palette.dim)
+                                    .multilineTextAlignment(.center).padding(.top, 20)
+                            }
                         }
                     }
+                    .scrollDismissesKeyboard(.interactively)
                 }.padding(16)
             }
             .navigationTitle("Suche").navigationBarTitleDisplayMode(.inline)
@@ -542,6 +545,7 @@ struct SearchView: View {
 
 /// Aussehen: Design und Herz-Stil wählen
 struct DesignView: View {
+    @Environment(\.palette) private var pal
     @Binding var style: HeartStyle
     init(style: Binding<HeartStyle>) { _style = style }
     @AppStorage("zeus.design") private var design = AppDesign.glas.rawValue
@@ -553,41 +557,42 @@ struct DesignView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("Design").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
+                    SectionTitle(text: "Design")
                     ForEach(AppDesign.allCases) { d in
                         Button { design = d.rawValue } label: {
                             HStack(spacing: 12) {
                                 preview(d).frame(width: 54, height: 54).clipShape(RoundedRectangle(cornerRadius: 12))
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(d.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
-                                    Text(d.info).font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim)
+                                    Text(d.label).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
+                                    Text(d.info).font(HUDFont.ui(13)).foregroundColor(Palette.dim)
                                 }
                                 Spacer()
-                                if design == d.rawValue { Image(systemName: "checkmark.circle.fill").font(.title2).foregroundColor(Palette.green) }
+                                if design == d.rawValue { Image(systemName: "checkmark.circle.fill").font(.title2).foregroundColor(pal.accent) }
                             }
+                            .multilineTextAlignment(.leading)
                             .padding(12).background(CardBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
-                        }.buttonStyle(.plain)
+                        }.buttonStyle(PressScale()).accessibilityAddTraits(design == d.rawValue ? .isSelected : [])
                     }
-                    Text("Lesbarkeit").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).padding(.top, 8)
+                    SectionTitle(text: "Lesbarkeit")
                     VStack(spacing: 10) {
                         Toggle("Größere Schrift", isOn: $big).foregroundColor(Palette.text)
                         Toggle("Mehr Kontrast", isOn: $contrast).foregroundColor(Palette.text)
                     }
-                    .tint(Palette.green).padding(16).background(CardBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
-                    Text("Herz").font(HUDFont.mono(12)).textCase(HUDFont.textCase).foregroundColor(Palette.dim).padding(.top, 8)
+                    .font(HUDFont.body(17)).tint(pal.accent).padding(16).background(CardBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
+                    SectionTitle(text: "Herz")
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
                         ForEach(HeartStyle.allCases) { s in
                             let free = xp.unlocked(s) || s == style
                             Button { if free { style = s } } label: {
                                 VStack(spacing: 4) {
                                     Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
-                                        .overlay(Circle().stroke(Color.white, lineWidth: s == style ? 3 : 0))
+                                        .overlay(Circle().inset(by: -4).stroke(Palette.text, lineWidth: s == style ? 2.5 : 0)).padding(4)
                                     HStack(spacing: 3) {
                                         if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)).accessibilityLabel("Gesperrt bis") }
                                         Text(free ? s.label.capitalized : "L\(XP.unlockLevel(s))")
-                                    }.font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
-                                }.opacity(free ? 1 : 0.45)
-                            }.buttonStyle(.plain)
+                                    }.font(HUDFont.ui(12, .semibold)).foregroundColor(Palette.text)
+                                }.frame(maxWidth: .infinity).contentShape(Rectangle()).opacity(free ? 1 : 0.45)
+                            }.buttonStyle(PressScale()).accessibilityAddTraits(s == style ? .isSelected : [])
                         }
                     }
                 }.padding(16)
@@ -637,7 +642,7 @@ struct BottomBar: View {
                 .contentShape(Rectangle())
                 .onTapGesture(count: 2) { withAnimation(.spring(response: 0.35)) { router.switcher = true } }
                 .onTapGesture { withAnimation(.spring(response: 0.35)) { router.home() } }
-                .accessibilityLabel("Home").accessibilityAddTraits(.isButton)
+                .accessibilityLabel("Startseite").accessibilityAddTraits(router.tab == 0 ? [.isButton, .isSelected] : .isButton)
             item(3, "sparkles", "Coach")
             item(4, "square.grid.2x2.fill", "Mehr")
         }

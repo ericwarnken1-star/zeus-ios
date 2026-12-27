@@ -118,6 +118,21 @@ enum HUDFont {
         AppDesign.current.techy ? .custom(bold ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: max(size, 13) * TextScale.f)
                                 : .system(size: TextScale.f * max(size * 0.92, 13), weight: bold ? .semibold : .regular, design: .default)
     }
+    /// Größe wie im System, im Cyber-Design aber Rajdhani statt San Francisco (läuft schmaler, deshalb etwas größer)
+    static func ui(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
+        AppDesign.current.techy ? .custom(weight == .bold || weight == .heavy ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: size * 1.08 * TextScale.f)
+                                : .system(size: TextScale.f * size, weight: weight)
+    }
+    /// Seitentitel in der Leiste oben: im Cyber-Design Orbitron wie die übrigen Titel, sonst wie im System
+    @MainActor static func applyToNavigationBar() {
+        let bar = UINavigationBar.appearance()
+        func attributes(_ name: String, _ size: CGFloat) -> [NSAttributedString.Key: Any]? {
+            guard AppDesign.current.techy, let font = UIFont(name: name, size: size * TextScale.f) else { return nil }
+            return [.font: font]
+        }
+        bar.titleTextAttributes = attributes("Orbitron-Bold", 14)
+        bar.largeTitleTextAttributes = attributes("Orbitron-Black", 22)
+    }
     /// Titel einer Seite, die als Blatt oder Vollbild aufgeht
     static var title: Font { AppDesign.current.techy ? display(18, black: true) : .system(size: TextScale.f * 28, weight: .bold) }
     /// Großer Titel eines Reiters (34 pt wie in iOS)

@@ -535,10 +535,10 @@ struct RunView: View {
         let cols = [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())]
         return LazyVGrid(columns: cols, spacing: 10) {
             tile("Distanz", String(format: "%.2f", locale: german, run.meters / 1000), "km")
-            tile("Zeit", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "")
+            tile("Zeit", durationText(Int(run.elapsed)), "")
             speedTile
             tile("Puls", w.bpm.map(String.init) ?? "--", "BPM")
-            tile("kcal", "\(Int(run.kcal))", "")
+            tile("Kalorien", "\(Int(run.kcal))", "kcal")
             tile("Letzter km", paceText(run.splits.last), "")
         }
     }
@@ -548,8 +548,8 @@ struct RunView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Label2(text: t)
                 HStack(alignment: .firstTextBaseline, spacing: 2) {
-                    Text(v).font(HUDFont.display(18)).foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
-                    Text(u).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    Text(v).font(HUDFont.display(18)).monospacedDigit().foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
+                    Text(u).font(HUDFont.mono(10)).foregroundColor(Palette.dim).lineLimit(1).fixedSize()
                 }
             }
         }
@@ -565,11 +565,11 @@ struct RunView: View {
     private var speedTile: some View {
         let mps = run.elapsed > 0 ? run.meters / run.elapsed : 0
         switch run.sport.speed {
-        case .kmh: return tile("km/h", String(format: "%.1f", locale: german, mps * 3.6), "")
-        case .knots: return tile("Knoten", String(format: "%.1f", locale: german, mps * 1.943844), "kn")
+        case .kmh: return tile("Tempo", String(format: "%.1f", locale: german, mps * 3.6), "km/h")
+        case .knots: return tile("Tempo", String(format: "%.1f", locale: german, mps * 1.943844), "kn")
         case .pace100m: return tile("Tempo", paceText(run.pace.map { $0 / 10 }), "/100 m")
         case .pace: return tile("Tempo", paceText(run.pace), "/km")
-        case .none: return tile("km/h", String(format: "%.1f", locale: german, mps * 3.6), "")
+        case .none: return tile("Tempo", String(format: "%.1f", locale: german, mps * 3.6), "km/h")
         }
     }
 
@@ -577,7 +577,7 @@ struct RunView: View {
         if run.running {
             if run.shareLive {
                 HStack {
-                    Text("● Live für Freunde sichtbar").font(HUDFont.mono(11)).foregroundColor(Palette.green)
+                    Text("● Live für Freunde sichtbar").font(HUDFont.body(14)).foregroundColor(Palette.green)
                     Spacer()
                     Button("Live aus") { run.shareLive = false }.buttonStyle(HUDButtonStyle()).frame(width: 110)
                 }
@@ -591,7 +591,7 @@ struct RunView: View {
                         Toggle(isOn: $run.shareLive) {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text("Live mit Freunden teilen").font(HUDFont.body(15))
-                                Text("Nur für dieses Training. Freunde sehen deinen Standort, Puls und Distanz. Wird beim Beenden gelöscht.")
+                                Text("Nur für dieses Training. Freunde sehen deinen Standort, deinen Puls und die Distanz. Beim Beenden wird alles gelöscht.")
                                     .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                             }
                         }.tint(pal.accent)
@@ -604,13 +604,13 @@ struct RunView: View {
     @ViewBuilder private var controls: some View {
         if run.running {
             HStack(spacing: 10) {
-                Button(run.paused ? "Weiter" : "Pause") { run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
-                Button("Beenden") { run.finish() }.buttonStyle(HUDButtonStyle(active: true))
+                Button(run.paused ? "Weiter" : "Pause") { Haptic.firm(); run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("Beenden") { Haptic.success(); run.finish() }.buttonStyle(HUDButtonStyle(active: true))
             }
             AskButton(title: "Training verwerfen?", text: "Strecke und Zeit werden nicht gespeichert.", yes: "Verwerfen") { run.discard() } label: { Text("Verwerfen") }
                 .buttonStyle(HUDButtonStyle())
         } else {
-            Button("Start") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
+            Button("Start") { Haptic.firm(); run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 }

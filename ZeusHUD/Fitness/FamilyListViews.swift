@@ -68,7 +68,7 @@ struct FamilyShopping: View {
         .followFamily(every: 3)
         AddField(hint: "Für alle dazuschreiben") { family.add($0) }
         ForEach(MealPlans.cats, id: \.0) { c in
-            let g = l.filter { x in x.cat == c.0 || (c.0 == "sonst" && !MealPlans.cats.contains { $0.0 == x.cat }) }.sorted { ($0.name.lowercased(), $0.id) < ($1.name.lowercased(), $1.id) }
+            let g = l.filter { x in x.cat == c.0 || (c.0 == "sonst" && !MealPlans.cats.contains { $0.0 == x.cat }) }.sorted { ($0.name.abcKey, $0.id) < ($1.name.abcKey, $1.id) }
             if !g.isEmpty {
                 Panel {
                     VStack(alignment: .leading, spacing: 0) {

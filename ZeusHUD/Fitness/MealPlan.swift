@@ -251,7 +251,7 @@ final class MealPlans: ObservableObject {
             let text = sums[k]!.map { amount(RecipeText.whole.contains($0.unit) ? ($0.sum - 0.01).rounded(.up) : $0.sum, $0.unit) }.filter { !$0.isEmpty }.joined(separator: " + ")
             return ShopItem(name: i.name.trimmingCharacters(in: .whitespaces), amount: text, cat: cats.contains { $0.0 == i.cat } ? i.cat : "sonst")
         }
-        .sorted { (rank($0.cat), $0.name.lowercased()) < (rank($1.cat), $1.name.lowercased()) }
+        .sorted { (rank($0.cat), $0.name.abcKey) < (rank($1.cat), $1.name.abcKey) }
     }
 
     /// Was gerade auf der Einkaufsliste steht, ohne die eigenen Einträge
@@ -321,4 +321,9 @@ final class MealPlans: ObservableObject {
         recipes.reverse()
     }
     #endif
+}
+
+extension String {
+    /// Zum Sortieren nach dem Alphabet wie im Deutschen: „Äpfel“ steht bei A und nicht hinter „Zwiebeln“
+    var abcKey: String { folding(options: [.caseInsensitive, .diacriticInsensitive], locale: german) }
 }

@@ -25,6 +25,7 @@ struct ZeusApp: App {
             let style = HeartStyle(rawValue: styleRaw) ?? .holo
             let design = AppDesign(rawValue: designRaw) ?? .glas
             let pal = Palette(style: style, design: design)
+            let _ = HUDFont.applyToNavigationBar()   // vor dem Aufbau, sonst gilt es erst beim nächsten Öffnen
             RootTabs(style: Binding(get: { style }, set: { styleRaw = $0.rawValue }))
                 .id("\(designRaw)-\(big)-\(contrast)")   // bei Design- oder Schriftwechsel alles neu zeichnen
                 .environmentObject(watch)

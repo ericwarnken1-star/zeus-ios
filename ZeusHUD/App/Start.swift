@@ -186,7 +186,7 @@ private struct BodyAim: View {
                             Text("Das ist ein Richtwert und keine ärztliche Empfehlung. Du kannst ihn jederzeit unter Essen › Ziele einstellen ändern.")
                                 .font(HUDFont.body(15)).foregroundColor(Palette.dim)
                             if let own = d.own {
-                                Toggle("Mein bisheriges Ziel (\(dots(own)) kcal) ersetzen", isOn: $d.take).tint(Palette.green).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                                Toggle("Mein bisheriges Ziel (\(dots(own)) kcal) ersetzen", isOn: $d.take).tint(pal.accent).font(HUDFont.body(16)).foregroundColor(Palette.text)
                             }
                         } else {
                             Text("Unter 18 rechnet DigiFit kein Kalorienziel aus, weil dein Körper noch wächst.").font(HUDFont.body(17)).foregroundColor(Palette.text)
@@ -375,14 +375,15 @@ private struct IntroContent: View {
         case 4:
             title("Wie soll DigiFit aussehen?", "Du kannst das jederzeit unter Mehr › Aussehen ändern.")
             ForEach(AppDesign.allCases) { x in
-                Button(x.label + (design == x.rawValue ? "  ✓" : "")) { design = x.rawValue }.buttonStyle(HUDButtonStyle(active: design == x.rawValue))
+                Button { design = x.rawValue } label: { CheckLabel(x.label, design == x.rawValue) }
+                    .buttonStyle(HUDButtonStyle(active: design == x.rawValue)).accessibilityAddTraits(design == x.rawValue ? .isSelected : [])
             }
             Panel {
                 VStack(spacing: 10) {
                     Toggle("Größere Schrift", isOn: $big)
                     Toggle("Mehr Kontrast", isOn: $contrast)
                 }
-                .tint(Palette.green).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                .tint(pal.accent).font(HUDFont.body(17)).foregroundColor(Palette.text)
             }
         default:
             Image(systemName: "applewatch").font(.system(size: 52, weight: .medium)).foregroundColor(pal.onAccent).frame(width: 112, height: 112).background(Circle().fill(pal.accent))
@@ -392,7 +393,7 @@ private struct IntroContent: View {
     }
 
     @ViewBuilder private func title(_ t: String, _ text: String = "") -> some View {
-        Text(t).font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text).multilineTextAlignment(.center).accessibilityAddTraits(.isHeader)
+        Text(t).font(HUDFont.ui(28, .bold)).foregroundColor(Palette.text).multilineTextAlignment(.center).accessibilityAddTraits(.isHeader)
         if !text.isEmpty { Text(text).font(HUDFont.body(19)).foregroundColor(Palette.text).multilineTextAlignment(.center) }
     }
     private func tip(_ symbol: String, _ t: String, _ text: String) -> some View {

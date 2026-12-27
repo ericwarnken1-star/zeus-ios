@@ -141,8 +141,8 @@ private struct ValuesOverview: View {
         tile("Blutdruck", "heart.fill", Hue.pressure, b.map { "\($0.sys)/\($0.dia)" }, "mmHg", b.map { "Gemessen am \(dayText($0.date))" } ?? "Messgerät fotografieren",
              bp.entries.suffix(20).map { Double($0.sys) }) { Router.shared.open(.blutdruck) }
         let rest = week(watch.resting), sleep = week(watch.sleepHours), steps = week(watch.steps)
-        tile("Ruhepuls", "waveform.path.ecg", Hue.pulse, avg(rest).map { "\(Int($0.rounded()))" }, "bpm", rest.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt in 7 Tagen", rest) { Router.shared.open(.statistik) }
-        tile("Schlaf", "moon.fill", Hue.sleep, avg(sleep).map { "\(Int(($0 * 60).rounded()) / 60) h \(Int(($0 * 60).rounded()) % 60) min" }, "", sleep.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt pro Nacht in 7 Tagen", sleep) { Router.shared.open(.statistik) }
+        tile("Ruhepuls", "waveform.path.ecg", Hue.pulse, avg(rest).map { "\(Int($0.rounded()))" }, "BPM", rest.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt in 7 Tagen", rest) { Router.shared.open(.statistik) }
+        tile("Schlaf", "moon.fill", Hue.sleep, avg(sleep).map { sleepTime($0 * 60) }, "", sleep.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt pro Nacht in 7 Tagen", sleep) { Router.shared.open(.statistik) }
         tile("Schritte", "figure.walk", Hue.steps, avg(steps).map { Int($0.rounded()).formatted(.number.locale(german)) }, "", steps.isEmpty ? "Noch keine Werte von der Uhr" : "Durchschnitt pro Tag in 7 Tagen", steps) { Router.shared.open(.statistik) }
     }
 
@@ -516,7 +516,7 @@ private struct LabEditRow: View {
             }
         }
         .padding(10)
-        .overlay(RoundedRectangle(cornerRadius: 18).stroke(warn ? Palette.amber : Palette.dim.opacity(0.25), lineWidth: warn ? 2 : 1))
+        .overlay(ChamferShape(cut: 9.7).stroke(warn ? Palette.amber : Palette.dim.opacity(0.25), lineWidth: warn ? 2 : 1))
     }
 
     private var suggestions: [LabCatalog.Item] {
@@ -536,7 +536,7 @@ private struct LabEditRow: View {
             .autocorrectionDisabled().textInputAutocapitalization(.never)
             .font(HUDFont.body(16)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.7)
             .padding(.horizontal, 8).frame(height: 44)
-            .background(RoundedRectangle(cornerRadius: 12).fill(Palette.fill))
+            .background(ChamferShape(cut: 6.5).fill(Palette.fill))
             .accessibilityLabel(label)
         }
         .frame(width: width)

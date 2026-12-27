@@ -266,10 +266,10 @@ struct HomeTab: View {
                         .background(GlassBackground(shape: Circle()))
                 }.accessibilityLabel("Startseite zurücksetzen")
                 Button("Neue Seite") { store.pages.append([]); withAnimation { page = store.pages.count - 1 } }
-                    .font(.system(size: TextScale.f * 15, weight: .semibold)).padding(.horizontal, 14).frame(height: 44)
+                    .font(HUDFont.ui(15, .semibold)).padding(.horizontal, 14).frame(height: 44)
                     .background(GlassBackground(shape: Capsule()))
                 Button("Fertig") { withAnimation { editing = false } }
-                    .font(.system(size: TextScale.f * 15, weight: .bold)).padding(.horizontal, 16).frame(height: 44)
+                    .font(HUDFont.ui(15, .bold)).padding(.horizontal, 16).frame(height: 44)
                     .background(Capsule().fill(pal.accent)).foregroundColor(pal.onAccent)
             }
             .foregroundColor(Palette.text)
@@ -279,7 +279,7 @@ struct HomeTab: View {
                 Button { router.open(.uhr) } label: {
                     HStack(spacing: 6) {
                         Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 8, height: 8)
-                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(.system(size: TextScale.f * 15, weight: .semibold))
+                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(HUDFont.ui(15, .semibold))
                     }
                     .padding(.horizontal, 16).frame(height: 44).background(GlassBackground(shape: Capsule()))
                 }.buttonStyle(.plain)
@@ -360,7 +360,7 @@ struct PageGrid: View {
         let rows = max(placed.map { $0.2 + $0.0.span.h }.max() ?? 1, 5)
         let fixed = CGFloat(flat.count) * min(full, 68)
         // Symbol (60), Beschriftung und Ränder müssen in die Reihe passen
-        let least = max(full * 0.82, 69 + 15 * TextScale.f)
+        let least = max(full * 0.82, 69 + (AppDesign.current.techy ? 17 : 15) * TextScale.f)
         let fitting = (room - fixed) / CGFloat(max(1, rows - flat.count))
         let row = fitting < full && fitting >= least ? fitting : full
         return (0..<rows).map { flat.contains($0) ? min(full, 68) : row }
@@ -408,6 +408,7 @@ struct HomeCell: View {
     @Binding var dragging: UUID?
     @Binding var openFolder: UUID?
     @State private var wiggle = false
+    @Environment(\.accessibilityReduceMotion) private var calm
     @ObservedObject private var store = HomeStore.shared
 
     init(item: HomeItem, page: Int, size: CGSize, scores: DayScores, style: HeartStyle, editing: Binding<Bool>, dragging: Binding<UUID?>, openFolder: Binding<UUID?>) {
@@ -430,10 +431,10 @@ struct HomeCell: View {
                     .transition(.scale)
                 }
             }
-            .rotationEffect(.degrees(editing ? (wiggle ? 1.6 : -1.6) * (item.isIcon ? 1 : 0.35) : 0))
+            .rotationEffect(.degrees(editing && !calm ? (wiggle ? 1.6 : -1.6) * (item.isIcon ? 1 : 0.35) : 0))
             .animation(editing ? .easeInOut(duration: 0.13).repeatForever(autoreverses: true).delay(Double(abs(item.id.hashValue % 7)) * 0.02) : .default, value: wiggle)
-            .onChange(of: editing) { e in wiggle = e }
-            .onAppear { if editing { wiggle = true } }
+            .onChange(of: editing) { e in wiggle = e && !calm }
+            .onAppear { if editing && !calm { wiggle = true } }
             .opacity(dragging == item.id ? 0.35 : 1)
             .onDrop(of: [.text], delegate: CellDrop(target: item, size: size, dragging: $dragging))
             .modifier(EditGestures(item: item, page: page, editing: $editing, dragging: $dragging))
@@ -522,7 +523,7 @@ struct AppIcon: View {
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
                 if showLabel {
-                    Text(dest.title).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text)
+                    Text(dest.title).font(HUDFont.ui(12, .medium)).foregroundColor(Palette.text)
                         .lineLimit(1).minimumScaleFactor(0.75)
                         .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.6), radius: 2, y: 1)
                 }
@@ -587,7 +588,7 @@ struct FolderIcon: View {
                     }
                 }
                 .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
-                Text(item.name).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.75)
+                Text(item.name).font(HUDFont.ui(12, .medium)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.75)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.6), radius: 2, y: 1)
             }
             .frame(maxWidth: .infinity)
@@ -609,9 +610,9 @@ struct FolderOverlay: View {
             VStack(spacing: 18) {
                 if editing {
                     TextField("Ordnername", text: $item.name).multilineTextAlignment(.center)
-                        .font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text)
+                        .font(HUDFont.ui(28, .bold)).foregroundColor(Palette.text)
                 } else {
-                    Text(item.name).font(.system(size: TextScale.f * 28, weight: .bold)).foregroundColor(Palette.text)
+                    Text(item.name).font(HUDFont.ui(28, .bold)).foregroundColor(Palette.text)
                 }
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 18) {
                     ForEach(item.apps, id: \.self) { d in
@@ -677,7 +678,7 @@ struct HeartWidget: View {
                 Text(w.bpm.map(String.init) ?? "--")
                     .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 54 : 38), weight: .bold))
                     .foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.6) : .clear, radius: 10)
-                Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.glassAccent(pal.accent))
+                Text("BPM").font(HUDFont.ui(14, .bold)).foregroundColor(Palette.glassAccent(pal.accent))
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -700,8 +701,8 @@ struct HeartWidget: View {
         HStack(spacing: 7) {
             IconChip(symbol: sym, color: Hue.of(c, pal), size: 26)
             VStack(alignment: .leading, spacing: 0) {
-                Text(v).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
-                Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
+                Text(v).font(HUDFont.ui(14, .bold)).foregroundColor(Palette.text).monospacedDigit()
+                Text(l).font(HUDFont.ui(12)).foregroundColor(Palette.onGlass)
             }
             .lineLimit(1).minimumScaleFactor(0.7)
         }
@@ -711,8 +712,8 @@ struct HeartWidget: View {
 
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
-            Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text)
-            Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
+            Label(v, systemImage: sym).font(HUDFont.ui(14, .bold)).foregroundColor(Palette.text)
+            Text(l).font(HUDFont.ui(12)).foregroundColor(Palette.onGlass)
         }
     }
 
@@ -728,7 +729,7 @@ struct HeartWidget: View {
                     .allowsHitTesting(false)
                 HStack(spacing: 18) {
                     mini("map", String(format: "%.2f km", locale: german, run.meters / 1000), run.sport.name)
-                    mini("timer", String(format: "%d:%02d", Int(run.elapsed) / 60, Int(run.elapsed) % 60), "Zeit")
+                    mini("timer", durationText(Int(run.elapsed)), "Zeit")
                     mini("heart.fill", w.bpm.map(String.init) ?? "--", "Puls")
                 }
             }
@@ -742,10 +743,10 @@ struct HeartWidget: View {
                 HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
                 HStack(spacing: 18) {
                     mini("heart.fill", w.bpm.map(String.init) ?? "--", "Puls")
-                    mini("timer", String(format: "%d:%02d", Int(w.workout.elapsed) / 60, Int(w.workout.elapsed) % 60), w.workout.sport.name)
+                    mini("timer", durationText(Int(w.workout.elapsed)), w.workout.sport.name)
                     mini("flame.fill", "\(Int(w.workout.kcal))", "kcal")
                 }
-                Text("Training läuft · tippen zum Öffnen").font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.green)
+                Text("Training läuft · tippen zum Öffnen").font(HUDFont.ui(12, .medium)).foregroundColor(Palette.green)
             }
         }
         .buttonStyle(.plain)
@@ -824,7 +825,7 @@ struct WidgetTile: View {
             VStack(alignment: .leading, spacing: 0) {
                 HStack(spacing: 7) {
                     if AppDesign.current.techy { Image(systemName: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(c) } else { IconChip(symbol: kind.symbol, color: c, size: 24) }
-                    Text(kind.title).font(.system(size: TextScale.f * 14, weight: .semibold)).foregroundColor(AppDesign.current.techy ? c : Palette.text.opacity(0.92))
+                    Text(kind.title).font(HUDFont.ui(14, .semibold)).foregroundColor(AppDesign.current.techy ? c : Palette.text.opacity(0.92))
                         .lineLimit(1).minimumScaleFactor(0.8)
                 }
                 if kind == .tagesform && !Pro.shared.isPro { locked } else { content }
@@ -844,7 +845,7 @@ struct WidgetTile: View {
         VStack(alignment: .leading, spacing: 3) {
             Spacer(minLength: 0)
             Label { Text("Mit Pro").foregroundColor(Palette.text) } icon: { Image(systemName: "lock.fill").foregroundColor(Color(hex: 0xe8b830)) }
-                .font(.system(size: TextScale.f * 17, weight: .bold))
+                .font(HUDFont.ui(17, .bold))
             small("Tippen für mehr")
         }
     }
@@ -854,7 +855,7 @@ struct WidgetTile: View {
         case .herz: hearts
         case .puls:
             Spacer(minLength: 0)
-            big(w.bpm.map(String.init) ?? "--", "bpm")
+            big(w.bpm.map(String.init) ?? "--", "BPM")
             HRChart(values: w.liveHR.suffix(60).map(\.v), color: c, height: size == .large ? 200 : size == .medium ? 56 : 40)
         case .schritte:
             MiniBars(values: weekSteps, color: c, goal: Double(StepGoal.value)).padding(.top, 10).padding(.bottom, 6)
@@ -876,12 +877,12 @@ struct WidgetTile: View {
             }
         case .wasser:
             Spacer(minLength: 0)
-            big(comma1(n.waterMl(on: Date()) / 1000), "von \(comma1(n.goals.waterMl / 1000)) l")
+            big(liters(n.waterMl(on: Date())), "von \(liters(n.goals.waterMl)) l")
         case .level:
             ringRow(xp.progress, "\(xp.level)", size == .small ? xp.title : "Level") {
                 VStack(alignment: .leading, spacing: 3) {
-                    Text(xp.title).font(.system(size: TextScale.f * 19, weight: .bold)).foregroundColor(Palette.text)
-                    small("\(xp.points) XP · noch \(XP.need(xp.level + 1) - xp.points) bis Level \(xp.level + 1)")
+                    Text(xp.title).font(HUDFont.ui(19, .bold)).foregroundColor(Palette.text)
+                    small("\(xp.points.formatted()) XP · noch \((XP.need(xp.level + 1) - xp.points).formatted()) bis Level \(xp.level + 1)")
                 }
             }
         case .abenteuer:
@@ -893,11 +894,11 @@ struct WidgetTile: View {
         case .plan:
             if size == .small { Spacer(minLength: 0) } else { WeekDots(color: c).frame(maxHeight: .infinity) }
             if let nx = plans.next {
-                Text(nx.title).font(.system(size: TextScale.f * 17, weight: .bold)).foregroundColor(Palette.text).lineLimit(2).minimumScaleFactor(0.8)
+                Text(nx.title).font(HUDFont.ui(17, .bold)).foregroundColor(Palette.text).lineLimit(2).minimumScaleFactor(0.8)
                 if size != .small { small(nx.detail, size == .large ? 6 : 2) }
                 if let p = plans.active { ValueBar(fraction: plans.progress(p), color: c).padding(.top, 8) }
             } else {
-                Text("Was trainierst du diese Woche?").font(.system(size: TextScale.f * (size == .small ? 15 : 17), weight: .bold)).foregroundColor(Palette.text).lineLimit(3).minimumScaleFactor(0.8)
+                Text("Was trainierst du diese Woche?").font(HUDFont.ui(size == .small ? 15 : 17, .bold)).foregroundColor(Palette.text).lineLimit(3).minimumScaleFactor(0.8)
                 if size != .small { small("Such dir einen Plan aus, passend zu dir.") }
             }
         case .gewicht:
@@ -962,12 +963,12 @@ struct WidgetTile: View {
 
     private func big(_ v: String, _ u: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
-            Text(v).font(.system(size: TextScale.f * (size == .small ? 28 : 32), weight: .bold)).foregroundColor(Palette.text).monospacedDigit().minimumScaleFactor(0.5).lineLimit(1)
-            Text(u).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.onGlass).lineLimit(1).minimumScaleFactor(0.7)
+            Text(v).font(HUDFont.ui(size == .small ? 28 : 32, .bold)).foregroundColor(Palette.text).monospacedDigit().minimumScaleFactor(0.5).lineLimit(1)
+            Text(u).font(HUDFont.ui(12, .medium)).foregroundColor(Palette.onGlass).lineLimit(1).minimumScaleFactor(0.7)
         }
     }
     private func small(_ t: String, _ lines: Int = 2) -> some View {
-        Text(t).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass).lineLimit(lines).multilineTextAlignment(.leading)
+        Text(t).font(HUDFont.ui(12)).foregroundColor(Palette.onGlass).lineLimit(lines).multilineTextAlignment(.leading)
     }
 }
 
@@ -988,45 +989,55 @@ struct AddToHomeView: View {
                 HUDBackground()
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
-                        HStack {
-                            Image(systemName: "magnifyingglass").foregroundColor(Palette.dim)
-                            TextField("Widgets und Symbole suchen", text: $q).foregroundColor(Palette.text)
-                        }.padding(12).background(GlassBackground(shape: Capsule()))
-                        Text("Widgets").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(Palette.text)
-                        Picker("Größe", selection: $size) { ForEach(WidgetSize.allCases, id: \.self) { Text($0.label).tag($0) } }.pickerStyle(.segmented)
-                        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
-                            if match("herz puls") {
-                                gallery("Herz", "heart.fill", Hue.pulse) { store.add(HomeItem(kind: .heart, size: size == .small ? .medium : size), page: page) }
-                            }
-                            if match("coach frag") {
-                                gallery("Coach-Leiste", "sparkles", Dest.coach.color) { store.add(HomeItem(kind: .coach), page: page) }
-                            }
-                            ForEach(WidgetKind.allCases.filter { match($0.title) }) { k in
-                                gallery(k.title, k.symbol, k.color) { store.add(.w(k, size), page: page) }
+                        SearchField("Widgets und Symbole suchen", text: $q)
+                        let widgets = WidgetKind.allCases.filter { match($0.title) }, icons = Dest.searchable.filter { match($0.title + " " + $0.keywords) }
+                        let heart = match("herz puls"), coach = match("coach frag"), hits = heart || coach || !widgets.isEmpty
+                        if !hits && icons.isEmpty {
+                            Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Wasser“.").font(HUDFont.body(16)).foregroundColor(Palette.dim).padding(4)
+                        }
+                        if hits {
+                            Text("Widgets").font(HUDFont.ui(22, .bold)).foregroundColor(Palette.text).accessibilityAddTraits(.isHeader)
+                            Picker("Größe", selection: $size) { ForEach(WidgetSize.allCases, id: \.self) { Text($0.label).tag($0) } }.pickerStyle(.segmented)
+                            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                                if heart {
+                                    gallery("Herz", "heart.fill", Hue.pulse) { store.add(HomeItem(kind: .heart, size: size == .small ? .medium : size), page: page) }
+                                }
+                                if coach {
+                                    gallery("Coach-Leiste", "sparkles", Dest.coach.color) { store.add(HomeItem(kind: .coach), page: page) }
+                                }
+                                ForEach(widgets) { k in
+                                    gallery(k.title, k.symbol, k.color) { store.add(.w(k, size), page: page) }
+                                }
                             }
                         }
-                        Text("Symbole").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(Palette.text).padding(.top, 6)
-                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 16) {
-                            ForEach(Dest.searchable.filter { match($0.title + " " + $0.keywords) }) { d in
-                                AppIcon(dest: d) { store.add(.app(d), page: page); dismiss() }
+                        if !icons.isEmpty {
+                            Text("Symbole").font(HUDFont.ui(22, .bold)).foregroundColor(Palette.text).padding(.top, 6).accessibilityAddTraits(.isHeader)
+                            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 16) {
+                                ForEach(icons) { d in
+                                    AppIcon(dest: d) { store.add(.app(d), page: page); dismiss() }
+                                }
                             }
                         }
                     }.padding(16)
                 }
+                .scrollDismissesKeyboard(.interactively)
             }
             .navigationTitle("Hinzufügen").navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Schließen") { dismiss() } } }
         }
     }
 
-    private func match(_ s: String) -> Bool { q.isEmpty || s.lowercased().contains(q.lowercased()) }
+    private func match(_ s: String) -> Bool {
+        let t = q.lowercased().trimmingCharacters(in: .whitespaces)
+        return t.isEmpty || s.lowercased().contains(t)
+    }
 
     private func gallery(_ t: String, _ sym: String, _ color: Color, add: @escaping () -> Void) -> some View {
         Button { add(); dismiss() } label: {
             VStack(alignment: .leading, spacing: 8) {
                 IconChip(symbol: sym, color: Hue.of(color, pal), size: 34)
-                Text(t).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.text)
-                Text("+ \(size.label)").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+                Text(t).font(HUDFont.ui(15, .semibold)).foregroundColor(Palette.text)
+                Text("+ \(size.label)").font(HUDFont.ui(12)).foregroundColor(Palette.dim)
             }
             .padding(14).frame(maxWidth: .infinity, minHeight: 96, alignment: .topLeading)
             .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 26, style: .continuous)))
@@ -1046,14 +1057,14 @@ struct SwitcherView: View {
             Rectangle().fill(.ultraThinMaterial).ignoresSafeArea()
                 .onTapGesture { withAnimation(.spring(response: 0.35)) { router.switcher = false } }
             VStack(spacing: 16) {
-                Text(router.recents.isEmpty ? "Noch nichts geöffnet" : "Zuletzt geöffnet").font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(Palette.dim)
+                Text(router.recents.isEmpty ? "Noch nichts geöffnet" : "Zuletzt geöffnet").font(HUDFont.ui(15, .semibold)).foregroundColor(Palette.dim)
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 16) {
                         ForEach(router.recents.reversed(), id: \.self) { key in card(key) }
                     }
                     .padding(.horizontal, 40)
                 }
-                Text("Nach oben wischen zum Schließen · tippen zum Öffnen").font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
+                Text("Nach oben wischen zum Schließen · tippen zum Öffnen").font(HUDFont.ui(12)).foregroundColor(Palette.dim)
             }
         }
     }
@@ -1064,7 +1075,7 @@ struct SwitcherView: View {
             HStack(spacing: 8) {
                 Image(systemName: info.symbol).font(.system(size: TextScale.f * 13, weight: .bold)).foregroundColor(.white)
                     .frame(width: 26, height: 26).background(RoundedRectangle(cornerRadius: 7, style: .continuous).fill(info.color))
-                Text(info.title).font(.system(size: TextScale.f * 14, weight: .semibold)).foregroundColor(Palette.text)
+                Text(info.title).font(HUDFont.ui(14, .semibold)).foregroundColor(Palette.text)
                 Spacer()
             }
             ZStack {
@@ -1072,7 +1083,7 @@ struct SwitcherView: View {
                     .fill(LinearGradient(colors: [info.color.opacity(0.85), info.color.opacity(0.35), Palette.bg], startPoint: .top, endPoint: .bottom))
                 VStack(spacing: 14) {
                     Image(systemName: info.symbol).font(.system(size: TextScale.f * 54, weight: .semibold)).foregroundColor(.white)
-                    Text(info.title).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(.white)
+                    Text(info.title).font(HUDFont.ui(20, .bold)).foregroundColor(.white)
                 }
             }
             .frame(width: 210, height: 400)
@@ -1090,9 +1101,14 @@ struct SwitcherView: View {
                     withAnimation(.spring()) { drag[key] = 0 }
                 }
         )
-        .onTapGesture {
-            withAnimation(.spring(response: 0.35)) { router.switcher = false }
-            router.openRecent(key)
-        }
+        .onTapGesture { open(key) }
+        .accessibilityElement(children: .ignore).accessibilityLabel(info.title).accessibilityAddTraits(.isButton)
+        .accessibilityAction { open(key) }
+        .accessibilityAction(named: "Aus der Liste nehmen") { withAnimation { router.recents.removeAll { $0 == key } } }
+    }
+
+    private func open(_ key: String) {
+        withAnimation(.spring(response: 0.35)) { router.switcher = false }
+        router.openRecent(key)
     }
 }

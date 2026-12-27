@@ -121,7 +121,7 @@ private struct RecipeCard: View {
                 }
                 .buttonStyle(.plain).accessibilityHint(more ? "Rezept schließen" : "Rezept öffnen")
                 if more { details }
-                Button(recipe.onList ? "✓ Auf der Einkaufsliste" : "Auf die Einkaufsliste") { change { $0.onList.toggle() } }.buttonStyle(HUDButtonStyle(active: recipe.onList))
+                Button { Haptic.tap(); change { $0.onList.toggle() } } label: { CheckLabel(recipe.onList ? "Auf der Einkaufsliste" : "Auf die Einkaufsliste", recipe.onList) }.buttonStyle(HUDButtonStyle(active: recipe.onList))
             }
         }
     }
