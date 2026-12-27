@@ -17,7 +17,7 @@ jobs:
       - if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py
   mac:   # nur ob alles zusammenpasst; App und Bilder baut „Gemeinsamen Stand prüfen“
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
