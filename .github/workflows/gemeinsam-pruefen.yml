@@ -74,6 +74,7 @@ jobs:
         include:
           # neu: Xcode 26 oder 27 wie bei Codemagic für den App Store, mit dem Glas-Aussehen von iOS 26
           - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
+          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
           - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
           # alt: Xcode 16.4 mit iOS 18
           - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder-neu.txt}
@@ -88,7 +89,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '[.jobs[] | select((.name | startswith("iphone ${{ matrix.art }} (")) and (.name | contains("(${{ matrix.os }})") | not) and (.steps | length > 1) and (.status == "in_progress" or .conclusion == "success"))] | length' || echo 0)
+          # Zählt Macs, die schon fertig sind oder früher angefangen haben. Bei Gleichstand arbeitet so immer genau einer.
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '
+            (.jobs[] | select(.name == "iphone ${{ matrix.art }} (${{ matrix.os }})")) as $ich | [.jobs[] | select(.id != $ich.id and (.name | startswith("iphone ${{ matrix.art }} (")))
+            | select(any(.steps[]?; .name == "Umzugsdatei" and .conclusion == "success")
+                     or (.status == "in_progress" and [.started_at, .id] < [$ich.started_at, $ich.id]))] | length' || echo 0)
           echo "andere Macs bei der Arbeit: $n"
           if [ "$n" != 0 ]; then echo "SCHON=ja" >> "$GITHUB_ENV"; fi
       - uses: actions/checkout@v4
