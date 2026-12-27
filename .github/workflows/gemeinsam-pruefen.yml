@@ -67,7 +67,7 @@ jobs:
           { echo 'struct CBUUID: Hashable { init(string: String) {} }'; sed '/^import CoreBluetooth/d' ZeusHUD/BLE/FitCloudProtocol.swift; } > FC.swift
           swiftc FC.swift ZeusHUD/Model/Models.swift ZeusHUD/BLE/AlarmSync.swift tests/wecker/main.swift -o wecker && ./wecker
   iphone:   # App bauen, Bilder machen, echten ersten Start durchspielen
-    runs-on: macos-15-intel
+    runs-on: macos-15   # wird keiner zugeteilt: macos-15-intel
     timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
