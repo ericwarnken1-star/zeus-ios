@@ -893,7 +893,8 @@ struct WidgetTile: View {
     }
 
     private var lastNight: [SleepSegment]? {
-        let s = w.history.sleep.filter { $0.end > Date().addingTimeInterval(-18 * 3600) }
+        // Dieselbe Nacht wie bei der Stundenzahl (`Recovery.compute`): alles, was heute geendet hat
+        let s = w.history.sleep.filter { Calendar.current.isDateInToday($0.end) }
         return s.isEmpty ? nil : s
     }
 
