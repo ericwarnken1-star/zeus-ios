@@ -45,7 +45,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         case .setAussehen: return "Design, Schrift, Farben, Startseite"
         case .setHinweise: return "Puls, Schlaf, Schrittziel, Blutdruck, Vorrat"
         case .setUhr: return "Verbinden, Wecker, Erinnerungen, Sensoren"
-        case .setTraining: return "Sprach-Coach, Regenradar, Trainingsplan"
+        case .setTraining: return "Sprach-Coach, Rennen, Regenradar, Plan"
         case .setEssen: return "Vorlieben, Märkte, Vorrat, Zutaten teilen"
         case .setGesundheit: return "Apple Health, Zyklus, Blutzucker"
         case .setPrivat: return "Einwilligungen, KI, Feed, Live"
@@ -438,13 +438,21 @@ extension SettingsArea {
             }
         }
         let radar = row("Regenradar auf der Karte", "wetter regen karte") { StoredSwitch("Regenradar auf der Karte", key: RadarStatus.key, standard: true) }
+        let rennen = row("Rennen gegen dich selbst", "bestzeit letztes mal strecke vergleich schneller") {
+            Following(RunSession.shared) { r in
+                VStack(alignment: .leading, spacing: 8) {
+                    SetText(title: "Rennen gegen dich selbst")
+                    Segmented(options: RaceMode.allCases.map { ($0, $0.label) }, selection: Binding(get: { r.raceMode }, set: { r.raceMode = $0 }))
+                }
+            }
+        }
         let sperre = row("Training auf dem Sperrbildschirm", "live aktivität dynamic island anzeige") { StoredSwitch("Training auf dem Sperrbildschirm", "Zeit, Puls und Strecke, ohne das iPhone zu entsperren", key: LiveWorkout.key, standard: true) }
         let plan = link("Vorlieben für den Trainingsplan", "ziel tage geräte schonen ki", .trainVorlieben)
         let zonen = row("Alter und Gewicht für Pulszonen", "körperdaten maximalpuls") {
             WithBody { s in SetLink("Alter und Gewicht für Pulszonen", "\(s.age) Jahre, \(s.weight) kg") { Router.shared.open(.setIch) } }
         }
         let nach = link("Training nachtragen", "vergessen eintragen manuell", .nachtragen)
-        return [SettingsBlock(title: "Beim Training", items: [stimme, radar, sperre]), SettingsBlock(title: "Planen", items: [plan, zonen, nach])]
+        return [SettingsBlock(title: "Beim Training", items: [stimme, radar, rennen, sperre]), SettingsBlock(title: "Planen", items: [plan, zonen, nach])]
     }
 
     private static func essen() -> [SettingsBlock] {
