@@ -1,6 +1,6 @@
 #!/bin/bash
 # Baut die App für den Simulator und macht Bildschirmfotos der wichtigsten Seiten mit Beispieldaten.
-# Kleine Fassungen stehen danach als Text im Protokoll. Ohne Schlüssel, ohne Upload. Aufruf auf einem Mac im Repo.
+# Kleine Fassungen stehen als Text im Protokoll. Ohne Schlüssel, ohne Upload. Aufruf auf einem Mac im Repo.
 # Mit einem älteren Stand als Angabe (z. B. origin/main) entstehen dieselben Seiten zum Vergleich auch davon (Vorsilbe „alt-“).
 set -e
 OLD="$1"
@@ -32,6 +32,10 @@ shot() {
     echo "$1: nach $((i * 9)) s noch leer"
   done
   pgrep -f "ZeusHUD.app/ZeusHUD" >/dev/null || echo "$1: App läuft nicht mehr"
+  [ "$1" = warm ] && return
+  # Gleich ins Protokoll, damit die Bilder da sind, auch wenn der Lauf am Zeitlimit abbricht
+  sips -Z 1100 -s format jpeg -s formatOptions 70 "$SHOTS/$1.png" --out "$SHOTS/$1.jpg" >/dev/null
+  echo "@@$1"; base64 -i "$SHOTS/$1.jpg" | fold -w 1000; echo; echo "@@ende"
 }
 xcrun simctl boot "$UDID" || true
 xcrun simctl bootstatus "$UDID" -b
@@ -83,9 +87,3 @@ glas-uhr -screen hud -zeus.design glas
 hell-seite2 -zeus.tab 0 -home.page 1 -zeus.design hell
 LISTE
 fi
-for f in shots/*.png; do
-  n=$(basename "$f" .png)
-  sips -Z 1100 -s format jpeg -s formatOptions 70 "$f" --out "$n.jpg" >/dev/null
-  echo "@@$n"; base64 -i "$n.jpg" | fold -w 1000; echo
-done
-echo "@@ende"

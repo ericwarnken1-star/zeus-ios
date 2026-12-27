@@ -29,7 +29,7 @@ security import "$SIGN_DIR/dist.p12" -k "$KC" -P "$(cat "$SIGN_DIR/p12pass")" -T
 security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KCPW" "$KC" >/dev/null
 # shellcheck disable=SC2046
 security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
-security find-identity -v -p codesigning "$KC"
+security find-identity -v -p codesigning "$KC" | tail -1   # ohne den Namen, das Protokoll auf GitHub ist öffentlich
 IDENT=$(cat "$SIGN_DIR/identity")
 PROFILES=$(python3 -c "import json,sys;print(''.join('<key>%s</key><string>%s</string>'%kv for kv in json.load(open(sys.argv[1])).items()))" "$SIGN_DIR/profiles.json")
 # Was von testversion kommt, nimmt Apple nur für interne Tests an, es kann nicht in den App Store

@@ -1,0 +1,8 @@
+bereiche-menue -zeus.tab 4 -zeus.design glas
+bereiche-menue-weniger -zeus.tab 4 -areas.off (training,friends,cycle,buddy) -zeus.design hell
+bereiche-wahl -screen setBereiche -zeus.design glas
+bereiche-wahl-gross -screen setBereiche -zeus.design hell -zeus.bigText YES
+bereiche-verlauf -screen stats -zeus.design glas
+bereiche-einkauf -screen einkauf -zeus.design hell -zeus.bigText YES
+bereiche-plan-cyber -screen trainingsplan -zeus.design cyber
+bereiche-start-weniger -zeus.tab 0 -areas.off (training,food,coach,cycle) -zeus.design glas

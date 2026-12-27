@@ -246,6 +246,11 @@ final class XP: ObservableObject {
         }
     }
     func unlocked(_ s: HeartStyle) -> Bool { level >= Self.unlockLevel(s) }
+    /// Tipp auf ein gesperrtes Herz: sagen, wie weit es noch ist
+    func tellLocked(_ s: HeartStyle) {
+        let need = Self.unlockLevel(s)
+        Router.shared.flash("Ab Level \(need). Dir fehlen noch \((Self.need(need) - points).formatted(.number.locale(german))) XP.")
+    }
 }
 
 // MARK: Virtuelle Strecken
@@ -390,6 +395,7 @@ struct MoodPanel: View {
                     else { MoodChart(moods: well.moods) }
                 }
             }
+            GoodPanel()
             Panel {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Zusammenhänge")
@@ -622,6 +628,7 @@ struct LevelView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var xp = XP.shared
     @ObservedObject private var adv = Adventures.shared
+    @AppStorage("zeus.heartStyle") private var heart = HeartStyle.holo.rawValue
     @Environment(\.palette) var pal
 
     var body: some View {
@@ -635,10 +642,10 @@ struct LevelView: View {
                                 Text("Level \(xp.level)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
                                 Text(xp.title).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                 Spacer()
-                                Text("\(xp.points.formatted()) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                                Text("\(xp.points.formatted(.number.locale(german))) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             }
                             ProgressView(value: xp.progress).tint(pal.accent)
-                            Text("Noch \((XP.need(xp.level + 1) - xp.points).formatted()) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                            Text("Noch \((XP.need(xp.level + 1) - xp.points).formatted(.number.locale(german))) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                             Text("XP gibt es für Trainings (2 pro Minute, 5 pro km), erreichte Schrittziele, Serien, Stimmungseinträge und Etappen.")
                                 .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
@@ -646,14 +653,8 @@ struct LevelView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: "Herz-Stile")
-                            ForEach(HeartStyle.allCases) { s in
-                                HStack {
-                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(xp.unlocked(s) ? Color(hex: s.c) : Palette.dim)
-                                    Spacer()
-                                    if !xp.unlocked(s) { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
-                                    Text(xp.unlocked(s) ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
-                                }
-                            }
+                            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) { ForEach(HeartStyle.allCases) { heartButton($0) } }
+                            Text("Tipp auf ein Herz, um es zu nehmen.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
                     }
                     SectionTitle(text: "Virtuelle Strecken")
@@ -683,6 +684,21 @@ struct LevelView: View {
         }
         .navigationTitle("Level & Abenteuer")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Ein Herz, das schon benutzt wird, bleibt auch unter seinem Level benutzbar
+    private func heartButton(_ s: HeartStyle) -> some View {
+        let used = s.rawValue == heart, free = used || xp.unlocked(s), need = XP.unlockLevel(s)
+        return Button {
+            if free { heart = s.rawValue } else { xp.tellLocked(s) }
+        } label: {
+            VStack(spacing: 4) {
+                Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34).opacity(free ? 1 : 0.35)
+                    .overlay { if !free { Image(systemName: "lock.fill").font(.system(size: 13)).foregroundColor(Palette.text).accessibilityLabel("Gesperrt") } }
+                    .overlay(Circle().inset(by: -4).stroke(Palette.text, lineWidth: used ? 2.5 : 0)).padding(4)
+                Text(free ? s.label.capitalized : "Level \(need)").font(HUDFont.ui(12, .semibold)).foregroundColor(free ? Palette.text : Palette.dim).lineLimit(1).minimumScaleFactor(0.7)
+            }.frame(maxWidth: .infinity).contentShape(Rectangle())
+        }.buttonStyle(PressScale()).accessibilityAddTraits(used ? .isSelected : [])
     }
 
     private func activeCard(_ a: Adventure) -> some View {

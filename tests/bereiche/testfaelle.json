@@ -1,0 +1,1594 @@
+{
+ "bereiche": [
+  {
+   "k": "training",
+   "name": "Training",
+   "was": "Trainingsplan, GPS, Kraft, Geräte-Scan, Routen",
+   "seiten": [
+    "TRAINING",
+    "KIPLAN",
+    "PLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN"
+   ]
+  },
+  {
+   "k": "food",
+   "name": "Essen und Einkaufen",
+   "was": "Ernährung, Wasser, Essensplan, Rezepte, Einkaufsliste, Vorrat",
+   "seiten": [
+    "ERNAEHRUNG",
+    "ESSEN",
+    "ESSEN_SPRACHE",
+    "FOTO_ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "ANGEBOTE",
+    "VORRAT"
+   ]
+  },
+  {
+   "k": "coach",
+   "name": "Coach",
+   "was": "Fragen an die KI",
+   "seiten": [
+    "COACH"
+   ]
+  },
+  {
+   "k": "values",
+   "name": "Blutdruck und Werte",
+   "was": "Blutdruck, Laborwerte, Blutzucker",
+   "seiten": [
+    "WERTE",
+    "BLUTDRUCK"
+   ]
+  },
+  {
+   "k": "mood",
+   "name": "Stimmung und Atmen",
+   "was": "Stimmung, Was tut mir gut, Atemübungen",
+   "seiten": [
+    "STIMMUNG",
+    "ATMEN"
+   ]
+  },
+  {
+   "k": "meds",
+   "name": "Medikamente",
+   "was": "Einnahme und Vorrat im Blick",
+   "seiten": [
+    "MEDIS"
+   ]
+  },
+  {
+   "k": "cycle",
+   "name": "Zyklus",
+   "was": "Periode und Vorhersage",
+   "seiten": [
+    "ZYKLUS"
+   ]
+  },
+  {
+   "k": "friends",
+   "name": "Freunde",
+   "was": "Feed, Duelle und Challenges",
+   "seiten": [
+    "FREUNDE"
+   ]
+  },
+  {
+   "k": "buddy",
+   "name": "Mein Fluselo",
+   "was": "Deine Figur und ihr Kleiderschrank",
+   "seiten": [
+    "BUDDY"
+   ]
+  }
+ ],
+ "reiter": [
+  [
+   {
+    "d": "TAGESFORM",
+    "name": "Heute"
+   },
+   {
+    "d": "WOCHE",
+    "name": "Woche"
+   },
+   {
+    "d": "STATISTIK",
+    "name": "Verlauf"
+   },
+   {
+    "d": "BERICHT",
+    "name": "Bericht"
+   }
+  ],
+  [
+   {
+    "d": "EINKAUF",
+    "name": "Liste"
+   },
+   {
+    "d": "ANGEBOTE",
+    "name": "Angebote"
+   },
+   {
+    "d": "VORRAT",
+    "name": "Vorrat"
+   }
+  ],
+  [
+   {
+    "d": "KIPLAN",
+    "name": "Mein Plan"
+   },
+   {
+    "d": "PLAN",
+    "name": "Fertige Pläne"
+   }
+  ]
+ ],
+ "haupt": {
+  "TRAINING": "TRAINING",
+  "KIPLAN": "KIPLAN",
+  "PLAN": "KIPLAN",
+  "GPS": "GPS",
+  "NACHTRAGEN": "NACHTRAGEN",
+  "KRAFT": "KRAFT",
+  "GERAETE": "GERAETE",
+  "ROUTEN": "ROUTEN",
+  "ERNAEHRUNG": "ERNAEHRUNG",
+  "ESSEN": "ESSEN",
+  "ESSEN_SPRACHE": "ESSEN",
+  "FOTO_ESSEN": "ESSEN",
+  "WASSER": "WASSER",
+  "ZIELE": "ZIELE",
+  "ESSENSPLAN": "ESSENSPLAN",
+  "REZEPTE": "REZEPTE",
+  "EINKAUF": "EINKAUF",
+  "ANGEBOTE": "EINKAUF",
+  "VORRAT": "EINKAUF",
+  "COACH": "COACH",
+  "WERTE": "WERTE",
+  "BLUTDRUCK": "BLUTDRUCK",
+  "STIMMUNG": "STIMMUNG",
+  "ATMEN": "ATMEN",
+  "MEDIS": "MEDIS",
+  "ZYKLUS": "ZYKLUS",
+  "FREUNDE": "FREUNDE",
+  "BUDDY": "BUDDY",
+  "TAGESFORM": "TAGESFORM",
+  "WOCHE": "TAGESFORM",
+  "STATISTIK": "TAGESFORM",
+  "BERICHT": "TAGESFORM",
+  "WUSEL": "KONTO",
+  "UHR": "UHR",
+  "LEVEL": "LEVEL",
+  "KONTO": "KONTO",
+  "ENTDECKEN": "ENTDECKEN"
+ },
+ "menue": [
+  {
+   "aus": [],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "training"
+   ],
+   "zeigt": [
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "food"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "cycle"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "friends"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "friends"
+   ],
+   "zeigt": [
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "cycle"
+   ],
+   "zeigt": [
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "mood",
+    "meds",
+    "values",
+    "cycle"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "mood",
+    "meds",
+    "values",
+    "cycle",
+    "buddy"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "ERNAEHRUNG",
+    "ESSEN",
+    "WASSER",
+    "ZIELE",
+    "ESSENSPLAN",
+    "REZEPTE",
+    "EINKAUF",
+    "COACH",
+    "FREUNDE",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "coach",
+    "food"
+   ],
+   "zeigt": [
+    "TRAINING",
+    "KIPLAN",
+    "GPS",
+    "NACHTRAGEN",
+    "KRAFT",
+    "GERAETE",
+    "ROUTEN",
+    "WERTE",
+    "BLUTDRUCK",
+    "STIMMUNG",
+    "ATMEN",
+    "MEDIS",
+    "ZYKLUS",
+    "FREUNDE",
+    "BUDDY",
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "food",
+    "coach",
+    "values",
+    "mood",
+    "meds",
+    "cycle",
+    "friends",
+    "buddy"
+   ],
+   "zeigt": [
+    "TAGESFORM",
+    "UHR",
+    "LEVEL",
+    "KONTO",
+    "ENTDECKEN"
+   ]
+  }
+ ],
+ "alle": [
+  "TRAINING",
+  "KIPLAN",
+  "PLAN",
+  "GPS",
+  "NACHTRAGEN",
+  "KRAFT",
+  "GERAETE",
+  "ROUTEN",
+  "ERNAEHRUNG",
+  "ESSEN",
+  "ESSEN_SPRACHE",
+  "FOTO_ESSEN",
+  "WASSER",
+  "ZIELE",
+  "ESSENSPLAN",
+  "REZEPTE",
+  "EINKAUF",
+  "ANGEBOTE",
+  "VORRAT",
+  "COACH",
+  "WERTE",
+  "BLUTDRUCK",
+  "STIMMUNG",
+  "ATMEN",
+  "MEDIS",
+  "ZYKLUS",
+  "FREUNDE",
+  "BUDDY",
+  "TAGESFORM",
+  "WOCHE",
+  "STATISTIK",
+  "BERICHT",
+  "WUSEL",
+  "UHR",
+  "LEVEL",
+  "KONTO",
+  "ENTDECKEN"
+ ],
+ "start": [
+  [
+   {
+    "kind": "coach"
+   },
+   {
+    "kind": "heart"
+   },
+   {
+    "kind": "app",
+    "dest": "TAGESFORM"
+   },
+   {
+    "kind": "app",
+    "dest": "GPS"
+   },
+   {
+    "kind": "app",
+    "dest": "WASSER"
+   },
+   {
+    "kind": "app",
+    "dest": "UHR"
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "TAGESFORM",
+     "LIVE",
+     "LEVEL"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "GPS",
+     "NACHTRAGEN",
+     "KIPLAN",
+     "KRAFT",
+     "GERAETE",
+     "ROUTEN",
+     "ENTDECKEN",
+     "ATMEN"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "BUDDY",
+     "WERTE",
+     "BLUTDRUCK",
+     "STIMMUNG",
+     "ZYKLUS",
+     "MEDIS",
+     "ENTDECKEN",
+     "ATMEN"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "FREUNDE",
+     "ROUTEN",
+     "KONTO"
+    ]
+   }
+  ],
+  [
+   {
+    "kind": "widget",
+    "dest": "TAGESFORM"
+   },
+   {
+    "kind": "widget",
+    "dest": "STATISTIK"
+   },
+   {
+    "kind": "widget",
+    "dest": "ERNAEHRUNG"
+   },
+   {
+    "kind": "widget",
+    "dest": "LEVEL"
+   },
+   {
+    "kind": "widget",
+    "dest": "PLAN"
+   }
+  ]
+ ],
+ "seiten": [
+  {
+   "aus": [],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "training"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "food"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "cycle"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "friends"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "friends"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "cycle"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "mood",
+    "meds",
+    "values",
+    "cycle"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "ENTDECKEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "mood",
+    "meds",
+    "values",
+    "cycle",
+    "buddy"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "coach"
+     },
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "WASSER"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "ERNAEHRUNG"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "coach",
+    "food"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "GPS"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "GPS",
+       "NACHTRAGEN",
+       "KIPLAN",
+       "KRAFT",
+       "GERAETE",
+       "ROUTEN",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "BUDDY",
+       "WERTE",
+       "BLUTDRUCK",
+       "STIMMUNG",
+       "ZYKLUS",
+       "MEDIS",
+       "ENTDECKEN",
+       "ATMEN"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "FREUNDE",
+       "ROUTEN",
+       "KONTO"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     },
+     {
+      "kind": "widget",
+      "dest": "PLAN"
+     }
+    ]
+   ]
+  },
+  {
+   "aus": [
+    "training",
+    "food",
+    "coach",
+    "values",
+    "mood",
+    "meds",
+    "cycle",
+    "friends",
+    "buddy"
+   ],
+   "zeigt": [
+    [
+     {
+      "kind": "heart"
+     },
+     {
+      "kind": "app",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "app",
+      "dest": "UHR"
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "TAGESFORM",
+       "LIVE",
+       "LEVEL"
+      ]
+     },
+     {
+      "kind": "folder",
+      "apps": [
+       "ENTDECKEN"
+      ]
+     }
+    ],
+    [
+     {
+      "kind": "widget",
+      "dest": "TAGESFORM"
+     },
+     {
+      "kind": "widget",
+      "dest": "STATISTIK"
+     },
+     {
+      "kind": "widget",
+      "dest": "LEVEL"
+     }
+    ]
+   ]
+  }
+ ],
+ "alt": [
+  [
+   {
+    "kind": "app",
+    "dest": "STATISTIK"
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "TAGESFORM",
+     "WOCHE",
+     "STATISTIK",
+     "BERICHT",
+     "LIVE",
+     "LEVEL"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "ANGEBOTE",
+     "VORRAT"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "KONTO",
+     "WUSEL",
+     "PLAN",
+     "FOTO_ESSEN"
+    ]
+   }
+  ],
+  []
+ ],
+ "neu": [
+  [
+   {
+    "kind": "app",
+    "dest": "STATISTIK"
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "TAGESFORM",
+     "LIVE",
+     "LEVEL"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "EINKAUF"
+    ]
+   },
+   {
+    "kind": "folder",
+    "apps": [
+     "KONTO",
+     "KIPLAN",
+     "ESSEN"
+    ]
+   }
+  ],
+  []
+ ]
+}

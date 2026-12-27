@@ -134,7 +134,6 @@ struct TrainPlanView: View {
             if plans.activeID != "kt" && !over { Button("Diesen Plan fortsetzen") { plans.activeID = "kt" }.buttonStyle(HUDButtonStyle(filled: true)) }
             Group {
                 Button("Vorlieben und neuer Plan") { Router.shared.open(.trainVorlieben) }.buttonStyle(HUDButtonStyle())
-                Button("Andere Trainingspläne") { Router.shared.open(.plan) }.buttonStyle(HUDButtonStyle())
                 SafetyNote()
             }
         }

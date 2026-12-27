@@ -8,19 +8,20 @@ import UserNotifications
 
 /// Die Bereiche der Einstellungen. Der Name ist gleich dem in `Dest`, damit jede Seite normal geöffnet werden kann.
 enum SettingsArea: String, CaseIterable, Identifiable {
-    case setIch, setAussehen, setHinweise, setUhr
+    case setIch, setAussehen, setBereiche, setHinweise, setUhr
     case setTraining, setEssen, setGesundheit
     case setPrivat, setDaten, setApp
 
     var id: String { rawValue }
     var dest: Dest { Dest(rawValue: rawValue) ?? .einstellungen }
 
-    static let groups: [[SettingsArea]] = [[.setIch, .setAussehen, .setHinweise, .setUhr], [.setTraining, .setEssen, .setGesundheit], [.setPrivat, .setDaten, .setApp]]
+    static let groups: [[SettingsArea]] = [[.setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr], [.setTraining, .setEssen, .setGesundheit], [.setPrivat, .setDaten, .setApp]]
 
     var title: String {
         switch self {
         case .setIch: return "Körper und Ziele"
         case .setAussehen: return "Aussehen"
+        case .setBereiche: return "Meine Bereiche"
         case .setHinweise: return "Mitteilungen und Erinnerungen"
         case .setUhr: return "Uhr und Geräte"
         case .setTraining: return "Training"
@@ -43,6 +44,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch: return "Alter, Gewicht, Schritte, Kalorien, Wasser"
         case .setAussehen: return "Design, Schrift, Farben, Startseite"
+        case .setBereiche: return "Ausblenden, was du nicht brauchst"
         case .setHinweise: return "Puls, Schlaf, Schrittziel, Blutdruck, Vorrat"
         case .setUhr: return "Verbinden, Wecker, Erinnerungen, Sensoren"
         case .setTraining: return "Sprach-Coach, Rennen, Regenradar, Plan"
@@ -57,6 +59,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch: return "target"
         case .setAussehen: return "paintbrush.fill"
+        case .setBereiche: return "square.grid.2x2.fill"
         case .setHinweise: return "bell.fill"
         case .setUhr: return "applewatch"
         case .setTraining: return "figure.run"
@@ -71,6 +74,7 @@ enum SettingsArea: String, CaseIterable, Identifiable {
         switch self {
         case .setIch, .setEssen: return Hue.food
         case .setAussehen: return Hue.stress
+        case .setBereiche: return Color(hex: 0x8e6bff)
         case .setHinweise: return Hue.pulse
         case .setUhr: return Hue.weight
         case .setTraining: return Hue.steps
@@ -266,6 +270,7 @@ extension SettingsArea {
         switch self {
         case .setIch: return Self.ich()
         case .setAussehen: return Self.aussehen()
+        case .setBereiche: return Self.bereiche()
         case .setHinweise: return Self.hinweise()
         case .setUhr: return Self.uhr()
         case .setTraining: return Self.training()
@@ -331,6 +336,11 @@ extension SettingsArea {
         return [SettingsBlock(title: "Design", items: [design, herz]),
                 SettingsBlock(title: "Lesbarkeit", items: [gross, kontrast]),
                 SettingsBlock(title: "Startseite und Menü", items: [bauen, figur, liste, zurueck, tour])]
+    }
+
+    private static func bereiche() -> [SettingsBlock] {
+        let wahl = row("Meine Bereiche", "ausblenden einblenden verstecken menü aufräumen weniger übersichtlich anpassen training essen coach freunde zyklus medikamente fluselo") { AreaSwitches() }
+        return [SettingsBlock(title: "Das brauche ich", note: "Was du ausschaltest, verschwindet aus dem Menü und von der Startseite. Deine Daten bleiben, Erinnerungen laufen weiter, und über die Suche findest du alles wieder.", items: [wahl])]
     }
 
     private static func note(_ title: String, _ words: String, _ key: ReferenceWritableKeyPath<Notifier, Bool>) -> Setting {
@@ -415,7 +425,7 @@ extension SettingsArea {
         // Ohne Suchwörter: gehört nur auf die Seite, nicht in die Suche
         let ohne = row("Uhr nicht verbunden", "") {
             WithWatch { w in
-                if !w.isConnected { Text("Verbinde zuerst deine Uhr, dann kannst du diese Schalter ändern.").font(HUDFont.body(15)).foregroundColor(Palette.amber) }
+                if !w.isConnected { Text(w.linked ? "Kopple DigiFit zuerst mit der Uhr, dann kannst du diese Schalter ändern. Das geht auf der Seite „Uhr“." : "Verbinde zuerst deine Uhr, dann kannst du diese Schalter ändern.").font(HUDFont.body(15)).foregroundColor(Palette.amber) }
             }
         }
         let wecker = row("Wecker", "alarm aufwachen klingeln") {
@@ -474,6 +484,11 @@ extension SettingsArea {
                 SetSwitch("Nach hartem Training mehr essen", "Erhöht das Kalorienziel für diesen Tag und schlägt dir etwas Passendes vor.", on: Binding(get: { t.foodOn }, set: { t.foodOn = $0 }))
             }
         }
+        let ziel = row("Kalorienziel jede Woche prüfen", "kcal anpassen gewicht abnehmen verbrauch vorschlag") {
+            Following(KcalStore.shared) { k in
+                SetSwitch("Kalorienziel jede Woche prüfen", "Rechnet aus Essen und Gewicht nach und schlägt dir ein neues Ziel vor. Geändert wird nur, was du annimmst.", on: Binding(get: { k.on }, set: { k.on = $0 }))
+            }
+        }
         let plz = link("Postleitzahl und Märkte", "plz supermarkt angebote prospekt rewe edeka lidl aldi", .angebote)
         let familie = row("Gemeinsame Einkaufsliste", "familie teilen einladen code zusammen einkaufen partner wg") {
             Following(FamilyList.shared) { f in
@@ -491,7 +506,7 @@ extension SettingsArea {
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {
@@ -568,24 +583,26 @@ extension SettingsArea {
                 return url
             }
         }
+        let verbindung = row("Verbindungs-Protokoll senden", "uhr trennt getrennt abbruch verbindung bluetooth log") {
+            SetShare("Verbindungs-Protokoll senden", "Zeigt, wann und warum die Uhr getrennt war. Ohne Messwerte.") { $0.linkReport() }
+        }
         let recht = link("Impressum, Datenschutz und AGB", "rechtliches abo kündigen widerruf", .datenschutz)
-        return [SettingsBlock(title: "Version", items: [stand]), SettingsBlock(title: "Hilfe", items: [hilfe, alle, mail, log]), SettingsBlock(title: "Rechtliches", items: [recht])]
+        return [SettingsBlock(title: "Version", items: [stand]), SettingsBlock(title: "Hilfe", items: [hilfe, alle, mail, verbindung, log]), SettingsBlock(title: "Rechtliches", items: [recht])]
     }
 
-    /// Treffer der Suche: nur Zeilen, in denen jedes Wort vorkommt
+    /// Alle Einstellungen für die Suche: Bereich, Einstellung und die Wörter, die auch zählen
+    static var searchable: [(area: SettingsArea, item: Setting, words: String)] {
+        allCases.flatMap { a in a.blocks.flatMap { b in b.items.filter { !$0.words.isEmpty }.map { (area: a, item: $0, words: "\($0.words) \(b.title) \(a.title)") } } }
+    }
+
+    /// Treffer der Suche nach Bereichen, der beste zuerst
     static func find(_ q: String) -> [(area: SettingsArea, items: [Setting])] {
-        let words = q.lowercased().split(separator: " ").map(String.init)
-        guard !words.isEmpty else { return [] }
-        return allCases.compactMap { a -> (area: SettingsArea, items: [Setting])? in
-            var hits: [Setting] = []
-            for b in a.blocks {
-                for s in b.items where !s.words.isEmpty {
-                    let text = "\(s.title) \(s.words) \(b.title) \(a.title)".lowercased()
-                    if words.allSatisfy({ text.contains($0) }) { hits.append(s) }
-                }
-            }
-            return hits.isEmpty ? nil : (area: a, items: hits)
+        let all = searchable
+        var out: [(area: SettingsArea, items: [Setting])] = []
+        for i in Finder.find(q, in: all.map { (title: $0.item.title, words: $0.words) }) {
+            if let n = out.firstIndex(where: { $0.area == all[i].area }) { out[n].items.append(all[i].item) } else { out.append((area: all[i].area, items: [all[i].item])) }
         }
+        return out
     }
 }
 

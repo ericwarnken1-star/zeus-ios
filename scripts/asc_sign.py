@@ -146,7 +146,7 @@ else:
     print("Vertriebszertifikat angelegt:", cert_id)
 cert = x509.load_der_x509_certificate(cert_der)
 common_name = cert.subject.get_attributes_for_oid(NameOID.COMMON_NAME)[0].value
-print("Zertifikat:", common_name, "gültig bis", cert.not_valid_after_utc.date() if hasattr(cert, "not_valid_after_utc") else cert.not_valid_after.date())
+print("Zertifikat gültig bis", cert.not_valid_after_utc.date() if hasattr(cert, "not_valid_after_utc") else cert.not_valid_after.date())
 
 # --- p12 für den Schlüsselbund (altes Format, das macOS sicher lesen kann) ------------------------------------
 pw = base64.urlsafe_b64encode(os.urandom(18)).decode()
