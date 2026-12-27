@@ -108,7 +108,7 @@ private struct StopPanel: View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
                 Text(stop.market).font(HUDFont.display(18)).foregroundColor(Palette.text)
-                MealNote(text: "\(stop.items.count) von \(all) auf deiner Liste sind hier im Angebot", size: 13)
+                MealNote(text: "\(stop.items.count) von \(all) auf deiner Liste \(stop.items.count == 1 ? "ist" : "sind") hier im Angebot", size: 13)
                 ForEach(stop.items) { i in
                     OfferRow(title: i.name, note: [i.offer.name.lowercased() == i.name.lowercased() ? "" : i.offer.name, Offers.size(i.offer), Offers.time(i.offer), i.offer.app ? Offers.appOnly : ""], offer: i.offer)
                 }
