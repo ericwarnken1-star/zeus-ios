@@ -1,0 +1,75 @@
+neu-start -zeus.tab 0 -zeus.design glas
+neu-start-2 -zeus.tab 0 -home.page 1 -zeus.design glas
+neu-start-gross -zeus.tab 0 -home.page 1 -zeus.design glas -zeus.bigText YES
+neu-menue -zeus.tab 4 -zeus.design glas
+neu-menue-hell -zeus.tab 4 -zeus.design hell
+neu-training -zeus.tab 1 -zeus.design glas
+neu-training-unten -zeus.tab 1 -zeus.design hell -scroll.y 620
+neu-essen -zeus.tab 2 -zeus.design glas -scroll.y 700
+neu-coach -zeus.tab 3 -zeus.design glas
+neu-tag -screen progress -zeus.design glas
+neu-statistik -screen stats -zeus.design hell
+neu-uhr -screen hud -zeus.design glas -scroll.y 900
+neu-konto -screen account -zeus.design hell
+neu-wohl -screen wellness -zeus.design hell
+neu-level -screen level -zeus.design glas
+neu-routen -screen routes -zeus.design glas
+neu-koerper -screen koerper -zeus.design hell
+neu-vorrat -screen vorrat -zeus.design glas
+design-gym -screen gym -zeus.design glas
+design-herzen -screen design -zeus.design hell -scroll.y 900
+anl-liste-hell -screen anleitungen -zeus.design hell
+fluselo-seite -screen buddy -zeus.design glas
+fluselo-schrank -screen buddy -zeus.design glas -scroll.y 620
+fluselo-gross -screen buddy -zeus.design hell -zeus.bigText YES
+entdecken-start -screen entdecken -entdecken.plz 80331 -zeus.design glas
+entdecken-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design hell
+entdecken-klettern -screen entdecken -entdecken.plz 80331 -entdecken.suche klettern -zeus.design glas
+entdecken-merkliste -screen entdecken -entdecken.tab 2 -zeus.design glas
+entdecken-ort -screen entdecken-ort -zeus.design glas
+training-neu -screen trainingsplan-neu -zeus.design glas
+training-neu-unten -screen trainingsplan-neu -zeus.design glas -scroll.y 900
+training-plan -screen trainingsplan -zeus.design glas
+training-plan-hell -screen trainingsplan -zeus.design hell
+training-tag -screen trainingsplan-tag -zeus.design glas
+training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
+training-satz -screen trainingsplan-satz -zeus.design glas
+training-satz-cyber -screen trainingsplan-satz -zeus.design cyber
+werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.tsv -zeus.design glas
+werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.tsv -zeus.design glas -scroll.y 900
+werte-cyber-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design cyber -scroll.y 500
+einstellungen -screen einstellungen -zeus.design glas
+einstellungen-suche -screen einstellungen -einstellungen.suche schrift -zeus.design glas
+einstellungen-koerper -screen setIch -zeus.design glas
+einstellungen-mitteilungen -screen setHinweise -zeus.design glas
+anstupser-einstellungen -screen setHinweise -zeus.design glas -scroll.y 600
+anstupser-fluselo -screen buddy -zeus.design hell -scroll.y 1500
+einstellungen-uhr -screen setUhr -zeus.design glas
+einstellungen-training -screen setTraining -zeus.design cyber
+einstellungen-datenschutz -screen setPrivat -zeus.design glas -zeus.bigText YES
+nachtragen -screen nachtragen -zeus.design glas
+nachtragen-unten -screen nachtragen -zeus.design glas -scroll.y 700
+nachtragen-gross -screen nachtragen -zeus.design hell -zeus.bigText YES
+nachtragen-cyber -screen nachtragen -zeus.design cyber
+woche-seite -screen woche -zeus.design glas
+woche-seite-cyber -screen woche -zeus.design cyber -zeus.bigText YES
+woche-hinweis -screen woche-hinweis -zeus.design glas
+woche-schritte -screen woche-bild -woche.bild 1
+woche-strecke -screen woche-bild -woche.bild 4
+woche-finale -screen woche-bild -woche.bild 12
+rennen-wahl -screen run -zeus.design glas -scroll.y 420
+rennen -screen rennen -zeus.design glas
+rennen-hell-gross -screen rennen -zeus.design hell -zeus.bigText YES
+essen-ansagen -screen essen-ansagen -zeus.design glas
+essen-ansagen-liste -screen essen-ansagen-liste -zeus.design glas
+essen-ansagen-hell-gross -screen essen-ansagen-liste -zeus.design hell -zeus.bigText YES
+essen-ansagen-cyber -screen essen-ansagen-liste -zeus.design cyber
+schlaf-training -zeus.tab 1 -zeus.design glas -tune.demo YES -scroll.y 260
+schlaf-einheit -screen trainingsplan-tag -zeus.design hell -tune.demo YES
+nach-training -zeus.tab 2 -zeus.design glas -tune.demo YES -scroll.y 260
+nach-training-cyber-gross -zeus.tab 2 -zeus.design cyber -zeus.bigText YES -tune.demo YES -scroll.y 420
+familie -screen familie -zeus.design glas
+familie-anlegen-cyber -screen familie-anlegen -zeus.design cyber
+familie-einkauf -screen familie-einkauf -zeus.design hell
+familie-einkauf-gross -screen familie-einkauf -zeus.design glas -zeus.bigText YES
+familie-dabei -screen familie-dabei -zeus.design glas
