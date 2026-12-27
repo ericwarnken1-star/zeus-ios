@@ -292,11 +292,17 @@ enum LabParser {
         if out.filter({ !$0.value.mark.isEmpty }).count >= 2 {
             for i in out.indices where out[i].value.outside && out[i].value.mark.isEmpty { out[i].unsure = true }
         }
+        // Gibt es eine Spalte mit Vorwerten und fehlt das Ergebnis, stünde sonst der alte Wert als neuer da
+        if lines.contains(where: { previousHead.has($0) && (refHead.has($0) || valueHead.has($0)) }) {
+            for i in out.indices { out[i].unsure = true }
+        }
         return LabPage(date: date(lines, today: today), values: out)
     }
     private static let urineHead = Rx("^(urin|harn)")
     private static let bloodHead = Rx("blutbild|klinische chemie|serum|plasma|gerinnung|hormone|schilddr|vitamine|elektrolyte|fettstoffwechsel|lipide|enzyme")
     private static let refHead = Rx("referenz|normal|norm-|richtwert|sollwert", ignoreCase: true)
+    private static let previousHead = Rx(#"vorwert|vorbefund|vorergebnis|letzter wert|früher"#, ignoreCase: true)
+    private static let unread = Rx(#"\p{L}{2,}"#)
     private static let valueHead = Rx(#"ergebnis|messwert|resultat|(?<!\p{L})werte?(?!\p{L})"#, ignoreCase: true)
 
     /// Steht der Referenzbereich vor dem Ergebnis? Erst die Spaltenköpfe fragen, sonst die Zeilen abstimmen lassen.
@@ -380,7 +386,8 @@ enum LabParser {
         (#"mmol/mol(?:\s*hb)?"#, "mmol/mol"),
         (#"(?:10\^?9|10⁹|10\*9)/@"#, "/nl"),
         (#"(?:10\^?12|10¹²|10\*12)/@"#, "/pl"),
-        (#"(?:10\^?3|10³|tsd\.?|x10\^?3)\s*/[µμu]@"#, "/nl"),
+        (#"tsd\.?\s*/[µμupM]@"#, "/nl"),
+        (#"(?:10\^?3|10³|x10\^?3)\s*/[µμu]@"#, "/nl"),
         (#"(?:10\^?6|10⁶|mio\.?|x10\^?6)\s*/[µμu]@"#, "/pl"),
         (#"G/@"#, "/nl"),
         (#"T/@"#, "/pl"),
@@ -389,28 +396,29 @@ enum LabParser {
         (#"/[µμu]@"#, "/µl"),
         (#"[I1|]?n@"#, "/nl"),
         (#"[I1|]?p@"#, "/pl"),
-        (#"mgj?/d[lLI1|i]"#, "mg/dl"),
+        (#"mgj?/d[lLI1|i]{1,2}"#, "mg/dl"),
         (#"g/d[lLI1|i]"#, "g/dl"),
         (#"[µμuH]g/d@"#, "µg/dl"),
         (#"ng/d@"#, "ng/dl"),
         (#"mg/@"#, "mg/l"),
-        (#"[µμu]g/@"#, "µg/l"),
+        (#"[µμuHНнy]g/@"#, "µg/l"),
         (#"g/@"#, "g/l"),
         (#"ng/m@"#, "ng/ml"),
         (#"pg/m@"#, "pg/ml"),
         (#"[µμu]g/m@"#, "µg/ml"),
         (#"ng/@"#, "ng/l"),
         (#"pg/@"#, "pg/l"),
-        (#"mmo@/@"#, "mmol/l"),
-        (#"[µμuHA]mo@/@"#, "µmol/l"),
-        (#"nmo@/@"#, "nmol/l"),
-        (#"pmo@/@"#, "pmol/l"),
+        (#"mmo@[/lI1|]@"#, "mmol/l"),
+        (#"[µμuHA]mo@[/lI1|]@"#, "µmol/l"),
+        (#"nmo@[/lI1|]@"#, "nmol/l"),
+        (#"pmo@[/lI1|]@"#, "pmol/l"),
         (#"m(?:I?U|IE|E)/@"#, "mU/l"),
         (#"[µμu](?:I?U|IE|E)/m@"#, "mU/l"),
         (#"m(?:I?U|IE|E)/m@"#, "U/l"),
         (#"k(?:U|IE|E)/@"#, "kU/l"),
         (#"(?:IU|IE|U|E)/m@"#, "U/ml"),
         (#"(?:IU|IE|U|E)/@"#, "U/l"),
+        (#"U[lI1|]@"#, "U/l"),
         (#"@/@"#, "l/l"),
         (#"mm/h"#, "mm/h"),
         (#"f@"#, "fl"),
@@ -555,7 +563,8 @@ enum LabParser {
         if let item = hit?.item, !inUrine, !ratioWord.has(before + raw.prefix(40)) {
             let usual = LabCatalog.usualUnits(item.id)
             if unit.isEmpty {
-                unsure = unsure || usual != nil || (lo == nil && hi == nil)
+                // Steht hinter dem Wert noch Text, war das wohl eine Einheit, die nicht lesbar ist
+                unsure = unsure || usual != nil || (lo == nil && hi == nil) || unread.has(after)
                 if let usual, usual.count == 1 { unit = usual[0] }
             } else if let usual, !usual.contains(unit) { unsure = true }
             value = LabValue(id: item.id, name: item.name, value: v.value, sign: sign, unit: unit, lo: lo, hi: hi, mark: mark)

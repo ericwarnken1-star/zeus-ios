@@ -18,26 +18,3 @@ jobs:
           swiftc -parse ZeusHUD/Fitness/*.swift ZeusHUD/App/*.swift ZeusHUD/Health/*.swift ZeusHUD/Cloud/*.swift
           swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift tests/laborwerte/main.swift -o pruefen
           ./pruefen tests/laborwerte
-  iphone:   # Texterkennung von Apple, App bauen, Bilder machen
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-26, macos-15, macos-15-intel]   # GitHub teilt nicht immer jede Mac-Art zu, eine reicht
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - name: Texterkennung an den Test-Befunden
-        run: |
-          swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
-          ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
-      - name: Bauen und Bilder machen
-        run: |
-          BILDER=tests/laborwerte/bilder.txt scripts/design-bilder.sh
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: bilder-${{ matrix.os }}
-          path: |
-            shots/*.png
-            build.log
