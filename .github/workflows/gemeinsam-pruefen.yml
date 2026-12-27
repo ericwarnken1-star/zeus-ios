@@ -28,6 +28,9 @@ jobs:
       - name: Angebote und Vorrat
         if: '!cancelled()'
         run: tests/angebote/pruefen.sh
+      - name: Umzug, jede Einstellung eingeordnet
+        if: '!cancelled()'
+        run: python3 tests/umzug/schluessel.py
       - name: Wecker-Regeln
         if: '!cancelled()'
         run: |
@@ -44,3 +47,7 @@ jobs:
           ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
       - run: BILDER=tests/gemeinsam/bilder.txt scripts/design-bilder.sh
       - run: tests/start/simulator.sh
+      - name: Umzugsdatei
+        if: '!cancelled()'
+        run: swiftc ZeusHUD/Cloud/TransferFile.swift tests/umzug/main.swift -o umzug && ./umzug tests/umzug
+      - run: tests/umzug/simulator.sh

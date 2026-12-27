@@ -277,6 +277,7 @@ private struct IntroContent: View {
     @AppStorage("zeus.design") private var design = AppDesign.glas.rawValue
     @AppStorage("zeus.bigText") private var big = false
     @AppStorage("zeus.contrast") private var contrast = false
+    @State private var move = false
 
     private var last: Bool { intro.page == Intro.pages - 1 }
     /// Ungültige Eingaben erst berichtigen, dann weiter
@@ -326,6 +327,20 @@ private struct IntroContent: View {
         }
         .id("\(design)-\(big)-\(contrast)")   // Farben und Schrift gelten sofort
         .preferredColorScheme((AppDesign(rawValue: design) ?? .glas).light ? .light : .dark)
+        .sheet(isPresented: $move) {
+            ZStack {
+                HUDBackground()
+                ScrollView {
+                    VStack(spacing: 14) {
+                        TransferLoad()
+                        Button("Abbrechen") { move = false }.buttonStyle(HUDButtonStyle())
+                    }
+                    .padding(16).padding(.top, 12)
+                }
+                .scrollDismissesKeyboard(.interactively)
+            }
+            .environment(\.palette, pal)
+        }
     }
 
     @ViewBuilder private var page: some View {
@@ -333,6 +348,7 @@ private struct IntroContent: View {
         case 0:
             HeartView(style: style, bpm: 72).frame(width: 230, height: 230).accessibilityHidden(true)
             title("Willkommen bei DigiFit", "Puls, Schlaf, Training und Essen an einem Ort. Ein paar kurze Fragen, dann passt die App zu dir.")
+            Button("Daten vom alten iPhone holen") { move = true }.buttonStyle(HUDButtonStyle())
         case 1:
             title("Über dich", "Damit rechnet DigiFit deine Pulszonen und Kalorien richtig aus. Du kannst Felder leer lassen.")
             BodyAbout(d: d)
@@ -395,6 +411,7 @@ enum StartTest {
         if what == "loeschen", let f = today() {   // fürs Bild: wie ein Tipp auf das Kreuz
             n.remove(f); Router.shared.flash("\(f.name) entfernt") { n.restore(f) }
         }
+        if what == "umzug" { await Transfer.simulatorTest() }
         guard what == "alles" else { return }
         // Echter erster Start: Einführung ist offen, Angaben eintragen, bis zur Uhr gehen
         var out: [String: Any] = ["einfuehrung": !UserDefaults.standard.bool(forKey: "zeus.onboarded")]

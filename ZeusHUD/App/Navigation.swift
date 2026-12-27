@@ -11,7 +11,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case coach
     case stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
-    case importieren, aussehen, alle, backup, pro, datenschutz, anleitung
+    case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung
 
     var id: String { rawValue }
 
@@ -59,6 +59,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .aussehen: return "Aussehen"
         case .alle: return "Alle Funktionen"
         case .backup: return "Sicherung"
+        case .umzug: return "Umzug"
         case .pro: return "DigiFit Pro"
         case .datenschutz: return "Datenschutz"
         case .anleitung: return "Anleitungen"
@@ -109,6 +110,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .aussehen: return "paintbrush.fill"
         case .alle: return "square.grid.3x3.fill"
         case .backup: return "arrow.clockwise.icloud.fill"
+        case .umzug: return "iphone"
         case .pro: return "crown.fill"
         case .datenschutz: return "hand.raised.fill"
         case .anleitung: return "questionmark"
@@ -129,7 +131,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
         case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x7c7f8a)
-        case .backup, .anleitung: return Color(hex: 0x2e8bff)
+        case .backup, .umzug, .anleitung: return Color(hex: 0x2e8bff)
         case .pro: return Color(hex: 0xffb020)
         case .datenschutz: return Color(hex: 0x5b6b86)
         }
@@ -174,6 +176,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .importieren: return "apple health strava garmin gpx csv vergangenheit"
         case .aussehen: return "design farben herz stil hell dunkel schrift größe kontrast lesbarkeit"
         case .backup: return "datensicherung backup wiederherstellen"
+        case .umzug: return "handywechsel neues iphone altes handy übertragen mitnehmen sichern zurückholen datei passwort export"
         case .pro: return "abo kaufen premium preis kündigen free"
         case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren"
         case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
@@ -187,7 +190,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
         case .fWohl: return [.werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -334,6 +337,7 @@ struct DestView: View {
         case .aussehen: DesignView(style: $style)
         case .alle: AllFunctionsView()
         case .backup: BackupView()
+        case .umzug: TransferView()
         case .pro: ProView()
         case .datenschutz: PrivacyView()
         case .anleitung: GuidesView()

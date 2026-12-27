@@ -44,6 +44,16 @@ enum MedReminder {
         }
     }
 
+    /// Beim Zurückkehren in die App: Auf einem neuen iPhone sind die geplanten Mitteilungen nicht dabei. Fehlen welche, werden sie hier nachgeholt.
+    static func check(ask: Bool = false) async {
+        let want = Wellness.shared.meds.filter(\.on).reduce(0) { $0 + min(12, $1.minutes.count) }
+        guard want > 0, !Screenshots.active else { return }
+        if ask, !UserDefaults.standard.bool(forKey: "zeus.noprompt"), await center.notificationSettings().authorizationStatus == .notDetermined { _ = try? await center.requestAuthorization(options: [.alert, .sound, .badge]) }
+        let status = await center.notificationSettings().authorizationStatus
+        guard status != .denied, status != .notDetermined else { return }
+        if await center.pendingNotificationRequests().filter({ $0.identifier.hasPrefix(prefix) }).count != want { Wellness.shared.meds.forEach(plan) }
+    }
+
     static func remove(_ m: Medication) {
         center.removePendingNotificationRequests(withIdentifiers: (0..<12).map { "\(prefix)\(m.id).\($0)" })
         m.minutes.forEach { clear(m, $0) }

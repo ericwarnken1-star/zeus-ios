@@ -64,3 +64,7 @@ angebote-datum -screen vorrat-datum -zeus.design glas
 angebote-wo-hell -screen angebote -zeus.design hell
 angebote-vorrat-hell -screen vorrat -zeus.design hell
 angebote-vorrat-cyber -screen vorrat -zeus.design cyber
+umzug-glas -screen umzug -zeus.design glas
+umzug-unten -screen umzug -zeus.design glas -scroll.y 900
+umzug-hell -screen umzug -zeus.design hell
+umzug-cyber-gross -screen umzug -zeus.design cyber -zeus.bigText YES

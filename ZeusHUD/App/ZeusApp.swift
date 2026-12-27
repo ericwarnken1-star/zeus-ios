@@ -10,8 +10,11 @@ struct ZeusApp: App {
     @AppStorage("zeus.contrast") private var contrast = false
     @AppStorage("zeus.onboarded") private var onboarded = false
     @Environment(\.scenePhase) private var phase
+    @ObservedObject private var transfer = TransferState.shared
+    @State private var welcome = false
 
     init() {
+        Transfer.prepare()   // zuerst, bevor jemand Einstellungen liest
         // So früh wie möglich, sonst geht das Antippen einer Mitteilung verloren, wenn die App noch nicht lief
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
         MedReminder.start()
@@ -34,14 +37,21 @@ struct ZeusApp: App {
                 .onChange(of: phase) { p in
                     if p == .active {
                         WidgetBridge.push(watch)
-                        Task { await BPReminder.shared.check(); await Pantry.shared.check() }
+                        Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
                 .onOpenURL { openWorkout($0) }
+                .overlay { if transfer.finished { TransferFinished().environment(\.palette, pal) } }
+                .onChange(of: welcome) { if !$0 { Task { await MedReminder.check(ask: true); await BPReminder.shared.check() } } }
+                .alert("Deine Daten sind da", isPresented: $welcome) {
+                    Button("Uhr verbinden") { Router.shared.open(.uhr) }
+                    Button("Später", role: .cancel) {}
+                } message: { Text("Verbinde jetzt noch deine Uhr. Wenn du ein Konto hast, melde dich unter Mehr › Konto wieder an.") }
                 .task {
+                    if Transfer.start() { welcome = true }
                     let rescued = WorkoutRescue.recover()
                     MealShare.shared.start()
                     LiveWorkout.clearOld()
@@ -178,6 +188,7 @@ enum Screenshots {
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
+        case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }

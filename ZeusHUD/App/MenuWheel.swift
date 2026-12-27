@@ -65,7 +65,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return Array(Dest.fWohl.children.prefix(6))
         case .coach: return [.plan, .fotoEssen, .bericht]
         case .freunde: return [.routen, .konto, .wusel]
-        case .app: return [.aussehen, .konto, .importieren, .backup, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
+        case .app: return [.aussehen, .konto, .importieren, .backup, .umzug, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
         }
     }
 }

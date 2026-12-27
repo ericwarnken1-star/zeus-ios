@@ -179,6 +179,9 @@ struct BackupView: View {
                         Button("Vorherige Sicherung wiederherstellen") { confirmPrev = true }.buttonStyle(HUDButtonStyle()).disabled(b.busy)
                     }
                     if !b.status.isEmpty { Text(b.status).font(.system(size: TextScale.f * 14)).foregroundColor(Palette.green) }
+                    Text("Blutdruck, Laborwerte, Medikamente, Stimmung und Rezepte nimmst du mit „Umzug“ in einer eigenen Datei mit aufs neue iPhone.")
+                        .font(.system(size: TextScale.f * 14)).foregroundColor(Palette.dim)
+                    Button("Umzug aufs neue iPhone") { Router.shared.open(.umzug) }.buttonStyle(HUDButtonStyle())
                     Text("Zusätzlich sind deine Daten im normalen iPhone-Backup (iCloud oder Computer) enthalten.")
                         .font(.system(size: TextScale.f * 12)).foregroundColor(Palette.dim)
                 }
