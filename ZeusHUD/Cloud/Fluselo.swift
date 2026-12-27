@@ -35,7 +35,7 @@ struct FluseloLinkView: View {
                     } else {
                         status
                         if let l = link, l.created != nil {
-                            Button("Verbindung trennen") { Task { await revoke() } }.buttonStyle(HUDButtonStyle(active: true))
+                            AskButton(title: "Von Fluselo trennen?", text: "Fluselo bekommt dann keine Tageszusammenfassung mehr. Du kannst dich jederzeit neu verbinden.", yes: "Trennen") { Task { await revoke() } } label: { Text("Verbindung trennen") }.buttonStyle(HUDButtonStyle(active: true))
                             Button("Neuen Code erzeugen") { askConnect() }.buttonStyle(HUDButtonStyle())
                         } else if offline {
                             Button("Noch einmal versuchen") { Task { await load() } }.buttonStyle(HUDButtonStyle())
