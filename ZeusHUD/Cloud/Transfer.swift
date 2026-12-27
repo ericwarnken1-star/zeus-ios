@@ -13,7 +13,7 @@ enum Transfer {
                        "zeus.age", "zeus.bigText", "zeus.contrast", "zeus.design", "zeus.fast.", "zeus.heartStyle", "zeus.n.", "zeus.onboarded", "zeus.plan", "zeus.sports.", "zeus.weight"]
     /// Bleibt auf dem alten iPhone: Anmeldung, Einwilligungen, eigene Schlüssel, Pro, gekoppelte Geräte, Merker dieses iPhones und Schalter der Prüf-Abläufe
     static let stay = ["anleitung", "backup.last", "backup.ok.", "blocked.users", "bp.out", "bp.photo", "bp.test", "cloud.", "coach.", "consent.", "einstellungen.suche", "entdecken.", "glucose.asked", "gym.test", "home.edit", "home.page",
-                       "import.days.", "intro.page", "lab.photo", "lockscreen.interval", "pro.", "rescue.test", "screen", "scroll.y", "start.test", "sugar.days", "switcher", "transfer.", "werte.tab", "woche.",
+                       "import.days.", "intro.page", "lab.photo", "lockscreen.interval", "pro.", "rescue.test", "screen", "scroll.y", "speech.", "start.test", "sugar.days", "switcher", "transfer.", "werte.tab", "woche.",
                        "widget.snapshot", "zeus.autoHealth", "zeus.central", "zeus.claudeKey", "zeus.health.", "zeus.med.actions", "zeus.noprompt", "zeus.peripheral", "zeus.sensors", "zeus.tab", "zeus.token"]
     /// Wecker stehen auf der Uhr und werden von dort gelesen, laufende Trainings bleiben hier
     static let stayFiles: Set<String> = ["alarms.json", "run-active.json", "workout-active.json", "start-test.json"]

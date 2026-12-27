@@ -10,6 +10,7 @@ struct NutritionTab: View {
     @State private var editing: FoodEntry?
     @State private var weightText = ""
     @State private var showGoals = false
+    @State private var talking = false
     @State private var showDevices = false
 
     var body: some View {
@@ -24,6 +25,7 @@ struct NutritionTab: View {
                         dayButton("chevron.right", "Ein Tag weiter", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
+                    Button { talking = true } label: { Label("Essen ansagen", systemImage: "mic.fill") }.buttonStyle(HUDButtonStyle(filled: true))
                     MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
@@ -44,6 +46,7 @@ struct NutritionTab: View {
         .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
             if Calendar.current.isDateInYesterday(day) { day = Date() }
         }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(day: day).environment(\.palette, pal) }
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
         .sheet(item: $editing) { EditFoodView(food: $0).environment(\.palette, pal) }
         .sheet(isPresented: $showGoals) { GoalsView().environment(\.palette, pal) }
@@ -225,6 +228,7 @@ struct AddFoodView: View {
     @State private var mC = ""
     @State private var mF = ""
     @State private var photo = false
+    @State private var talking = false
     // Reihenfolge beim Öffnen festhalten, sonst springen die Zeilen nach jedem Eintragen
     @State private var recents: [FoodEntry] = []
     @State private var added: [UUID: FoodEntry] = [:]
@@ -246,6 +250,7 @@ struct AddFoodView: View {
         }
         .onAppear { if recents.isEmpty { recents = n.recents(for: meal) } }
         .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
                 BarcodeScanner { code in scanning = false; lookup(code) }.ignoresSafeArea()
@@ -256,6 +261,7 @@ struct AddFoodView: View {
 
     private var chooser: some View {
         VStack(alignment: .leading, spacing: 12) {
+            Button { talking = true } label: { Label("Essen ansagen", systemImage: "mic.fill") }.buttonStyle(HUDButtonStyle())
             if results.isEmpty, !recents.isEmpty {
                 RecentFoods(meal: meal, day: day, added: $added, list: recents) { f in
                     picked = .init(name: f.name, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode)
