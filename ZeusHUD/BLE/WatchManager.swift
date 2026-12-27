@@ -636,15 +636,17 @@ final class WatchManager: NSObject, ObservableObject {
         Task { @MainActor in await Cloud.shared.sync(history: h, live: l) }
     }
 
-    /// Sonntags eine Kurzfassung des Berichts als Mitteilung
+    /// Neue Werte für die Wochen-Story. Hat die Woche dafür zu wenig, kommt sonntags wie bisher die Kurzfassung des Berichts.
     private func weeklyReport() {
-        // Sonntag
-        guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1 else { return }
-        let lines = WeeklySummary.build(history: history, live: live)
-        let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
-        guard !lines.isEmpty || !items.isEmpty else { return }
-        let text = [WeeklySummary.notificationText(lines), items.isEmpty ? "" : InsightEngine.headline(items)].filter { !$0.isEmpty }.joined(separator: "\n")
-        Notifier.shared.postOncePerDay("Dein Wochenbericht", text, id: "weekly")
+        Task { @MainActor in
+            await WeekUi.shared.refresh(self)
+            guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1, WeekUi.shared.ready, !WeekUi.shared.hasStory else { return }
+            let lines = WeeklySummary.build(history: history, live: live)
+            let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
+            guard !lines.isEmpty || !items.isEmpty else { return }
+            let text = [WeeklySummary.notificationText(lines), items.isEmpty ? "" : InsightEngine.headline(items)].filter { !$0.isEmpty }.joined(separator: "\n")
+            Notifier.shared.postOncePerDay("Dein Wochenbericht", text, id: "weekly")
+        }
     }
 
     private func sleepReport() {

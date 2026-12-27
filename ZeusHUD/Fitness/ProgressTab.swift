@@ -121,7 +121,8 @@ struct ProgressTab: View {
                             .frame(width: 56, alignment: .trailing)
                     }
                 }
-                Text("Vergleich mit der Vorwoche. Jeden Sonntag kommt der Bericht auch als Mitteilung.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Text("Vergleich mit der Vorwoche. Jeden Sonntag um 19 Uhr kommt deine Woche als Story.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Button { Router.shared.open(.woche) } label: { Label("Woche als Story", systemImage: "play.fill") }.buttonStyle(HUDButtonStyle())
             }
         }
     }

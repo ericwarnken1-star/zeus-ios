@@ -351,7 +351,7 @@ extension SettingsArea {
                 }
             }
         }
-        let woche = note("Wochenbericht am Sonntag", "woche rückblick", \.weeklyReport)
+        let woche = note("Wochenrückblick am Sonntag", "woche rückblick wochenbericht story bilder", \.weeklyReport)
         let druck = row("Blutdruck messen", "messgerät erinnerung uhrzeit") {
             Following(BPReminder.shared) { r in
                 VStack(alignment: .leading, spacing: 8) {

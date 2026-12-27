@@ -238,6 +238,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             let hrs = samples.map(\.v)
             let avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count)
             WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max(), paused: off)
+            WeekStories.keep(pts.map { ($0.coordinate.latitude, $0.coordinate.longitude) }, of: s)
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
             var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(secs / 60), Int(energy))

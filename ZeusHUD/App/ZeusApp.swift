@@ -41,6 +41,7 @@ struct ZeusApp: App {
                         Task { await RecoveryHealth.shared.load(); WidgetBridge.push(watch, force: true) }
                         Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
+                        Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
@@ -100,6 +101,7 @@ struct RootTabs: View {
     @Environment(\.palette) var pal
     @Binding var style: HeartStyle
     @ObservedObject private var router = Router.shared
+    @ObservedObject private var week = WeekUi.shared
 
     var body: some View {
         if let screen = Screenshots.screen { Screenshots.view(screen, style: $style) } else { tabs }
@@ -134,6 +136,7 @@ struct RootTabs: View {
                 .clockVeil()
                 .environmentObject(w).environment(\.palette, pal).environment(\.pageTint, d.pageTint)
             }
+            .fullScreenCover(item: $week.open) { WeekStoryView($0) }
     }
 }
 
@@ -197,6 +200,9 @@ enum Screenshots {
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
+        case "woche": NavigationStack { WeekView() }.environment(\.pageTint, Dest.woche.pageTint).onAppear { WeekUi.shared.demo() }
+        case "woche-hinweis": HomeTab(style: style).onAppear { WeekUi.shared.demo() }
+        case "woche-bild": if let s = Story(.sample) { WeekStoryView(.init(story: s, at: UserDefaults.standard.integer(forKey: "woche.bild"))) }
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
