@@ -17,6 +17,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     @Published private(set) var hr: [Sample] = []
     @Published var result = ""
     @Published var authDenied = false
+    /// „Genauer Standort“ ist aus: iOS meldet dann nur die ungefähre Gegend, daraus wird keine Strecke
+    @Published private(set) var roughOnly = false
     /// Wie gut das GPS-Signal gerade ist
     @Published private(set) var gpsInfo = ""
 
@@ -173,7 +175,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         // Nur frische, genaue Punkte; nach einer Pause nicht die Luftlinie mitzählen
         if let l = locs.last, l.horizontalAccuracy >= 0 {
             let m = "\(Int(l.horizontalAccuracy.rounded())) m"
-            gpsInfo = l.horizontalAccuracy < 30 ? "GPS gut (\(m))" : "GPS ungenau (\(m)), warte …"
+            gpsInfo = roughOnly ? "" : l.horizontalAccuracy < 30 ? "GPS gut (\(m))" : "GPS ungenau (\(m)), warte …"
         }
         var raceSays: [String] = []
         for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 && Date().timeIntervalSince(l.timestamp) < 10 {
@@ -240,6 +242,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
 
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         authDenied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
+        roughOnly = !authDenied && m.authorizationStatus != .notDetermined && m.accuracyAuthorization == .reducedAccuracy
     }
 
     /// Tempo in Sekunden pro km
@@ -501,6 +504,7 @@ struct RunView: View {
                     Button("Strecke als Route teilen") { sharing = true }.buttonStyle(HUDButtonStyle(active: true))
                 }
                 if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                if run.roughOnly { Text("„Genauer Standort“ ist für die App aus, so lässt sich keine Strecke messen. Bitte in Einstellungen › DigiFit › Standort einschalten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                 Spacer(minLength: 0)
             }
             .padding(16)

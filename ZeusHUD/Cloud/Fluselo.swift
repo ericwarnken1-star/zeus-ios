@@ -7,6 +7,7 @@ struct FluseloLinkView: View {
     @AppStorage("fluselo.url") private var fluseloURL = "https://fluselo.netlify.app/"
     @State private var link: (created: Date?, used: Date?)? = nil
     @State private var checked = false
+    @State private var offline = false
     @State private var consent = false
     @State private var code = ""
     @State private var msg = ""
@@ -36,6 +37,8 @@ struct FluseloLinkView: View {
                         if let l = link, l.created != nil {
                             Button("Verbindung trennen") { Task { await revoke() } }.buttonStyle(HUDButtonStyle(active: true))
                             Button("Neuen Code erzeugen") { askConnect() }.buttonStyle(HUDButtonStyle())
+                        } else if offline {
+                            Button("Noch einmal versuchen") { Task { await load() } }.buttonStyle(HUDButtonStyle())
                         } else {
                             Toggle(isOn: $consent) {
                                 Text("Ich bin einverstanden, dass Fluselo diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
@@ -80,6 +83,8 @@ struct FluseloLinkView: View {
                     Label("Verbunden seit \(c.formatted(.dateTime.day().month().year()))", systemImage: "checkmark.circle.fill").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)
                     Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Fluselo hat noch nichts abgerufen.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                } else if offline {
+                    Text("Der Server ist gerade nicht erreichbar. Prüf deine Internetverbindung.").font(HUDFont.body(15)).foregroundColor(Palette.amber)
                 } else {
                     Text("Nicht verbunden").font(HUDFont.body(16, bold: true))
                 }
@@ -89,9 +94,11 @@ struct FluseloLinkView: View {
 
     private func load() async {
         defer { checked = true }
-        guard cloud.loggedIn,
-              let d = try? await cloud.raw("/rest/v1/app_links?app=eq.wusel&revoked_at=is.null&select=created_at,last_used_at&order=created_at.desc&limit=1"),
-              let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]] else { link = nil; return }
+        guard cloud.loggedIn else { link = nil; offline = false; return }
+        // Ohne Antwort ist offen, ob die Verbindung besteht. Dann bleibt der letzte Stand stehen.
+        guard let d = try? await cloud.raw("/rest/v1/app_links?app=eq.wusel&revoked_at=is.null&select=created_at,last_used_at&order=created_at.desc&limit=1"),
+              let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]] else { offline = true; return }
+        offline = false
         UserDefaults.standard.set(!rows.isEmpty, forKey: "cloud.fluselo")
         guard let r = rows.first else { link = nil; return }
         link = ((r["created_at"] as? String).flatMap(Social.date), (r["last_used_at"] as? String).flatMap(Social.date))
@@ -127,7 +134,7 @@ struct FluseloLinkView: View {
             _ = try await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
             try? await MealShare.shared.stop()
             UserDefaults.standard.set(false, forKey: "cloud.fluselo")
-            code = ""; msg = "Getrennt. Fluselo bekommt keine Werte mehr."
+            link = nil; code = ""; msg = "Getrennt. Fluselo bekommt keine Werte mehr."
         } catch {
             msg = "Trennen hat nicht geklappt, Fluselo kann noch lesen: \(error.localizedDescription)"
         }

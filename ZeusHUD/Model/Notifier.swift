@@ -82,7 +82,10 @@ final class Notifier: ObservableObject {
 
     /// 30 Minuten vor der Schlafenszeit erinnern (`b` kommt aus `Recovery.today`)
     func scheduleBedtime(_ b: Date?) {
-        guard bedtime, let b else { return }
+        guard bedtime, var b else { return }
+        // Wer erst nach Mitternacht schlafen soll: Die Uhrzeit von heute früh ist schon vorbei, gemeint ist die kommende Nacht
+        let cal = Calendar.current
+        if b.addingTimeInterval(-30 * 60) <= Date(), cal.component(.hour, from: b) < 12 { b = cal.date(byAdding: .day, value: 1, to: b) ?? b }
         schedule("Bald Schlafenszeit 🌙", "Für volle Erholung heute um \(b.formatted(date: .omitted, time: .shortened)) ins Bett.", at: b.addingTimeInterval(-30 * 60), id: "bedtime")
     }
 

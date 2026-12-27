@@ -55,7 +55,9 @@ extension UIImage {
         let s = max(size.width, size.height)
         guard s > maxSide else { return self }
         let f = maxSide / s, ns = CGSize(width: size.width * f, height: size.height * f)
-        return UIGraphicsImageRenderer(size: ns).image { _ in draw(in: CGRect(origin: .zero, size: ns)) }
+        // Ohne festen Maßstab zeichnet iOS in Bildschirm-Auflösung (3-fach), dann ist das Foto dem Server oft zu groß
+        let fmt = UIGraphicsImageRendererFormat(); fmt.scale = 1
+        return UIGraphicsImageRenderer(size: ns, format: fmt).image { _ in draw(in: CGRect(origin: .zero, size: ns)) }
     }
     /// Hochkant-Fotos liegen im Speicher quer. Für die Erkennung wirklich aufrecht drehen.
     func upright(maxSide: CGFloat) -> UIImage {

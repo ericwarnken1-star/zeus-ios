@@ -56,11 +56,38 @@ final class HealthExporter {
     }
     static func denied(_ e: Error) -> Bool { (e as? HKError)?.code == .errorAuthorizationDenied }
 
+    // Apple Health speichert ein Paket ganz oder gar nicht. Ist auch nur ein Wert darin nicht erlaubt (z. B. Blutdruck),
+    // käme sonst nichts an. Deshalb vorher aussortieren, was nicht erlaubt ist.
+
+    /// Arten, die DigiFit nicht schreiben darf
+    private func refusedTypes() -> Set<HKSampleType> { writeTypes.filter { store.authorizationStatus(for: $0) != .sharingAuthorized } }
+
+    /// Was von einem Eintrag gespeichert werden darf. Bei Essen bleiben die erlaubten Nährwerte übrig, Blutdruck geht nur mit beiden Werten.
+    private func permitted(_ s: HKSample, _ refused: Set<HKSampleType>) -> HKSample? {
+        guard let c = s as? HKCorrelation else { return refused.contains(s.sampleType) ? nil : s }
+        let ok = c.objects.filter { !refused.contains($0.sampleType) }
+        if ok.count == c.objects.count { return c }
+        guard !ok.isEmpty, c.correlationType == HKCorrelationType(.food) else { return nil }
+        return HKCorrelation(type: c.correlationType, start: c.startDate, end: c.endDate, objects: ok, metadata: c.metadata)
+    }
+
+    /// Speichert alles, was erlaubt ist. Ist gar nichts davon erlaubt, kommt der Fehler „Erlaubnis fehlt“.
+    func save(_ list: [HKSample]) async throws {
+        try await requestAuthorization()
+        let refused = refusedTypes()
+        let ok = list.compactMap { permitted($0, refused) }
+        if ok.isEmpty { throw HKError(.errorAuthorizationDenied) }
+        try await store.save(ok)
+    }
+
     private var lastExportKey = "zeus.health.lastExport"
     var lastExport: Date? {
         get { UserDefaults.standard.object(forKey: lastExportKey) as? Date }
         set { UserDefaults.standard.set(newValue, forKey: lastExportKey) }
     }
+
+    /// Was beim letzten Export nicht erlaubt war. Wird es später erlaubt, kommen auch die älteren Werte nach.
+    private var refusedKey = "zeus.health.refused"
 
     private let device = HKDevice(name: "Zeus 2.0", manufacturer: "Stahlgear", model: "Zeus 2.0",
                                   hardwareVersion: nil, firmwareVersion: nil, softwareVersion: nil,
@@ -81,6 +108,7 @@ final class HealthExporter {
     func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = [],
                      distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning, pauses: [DateInterval] = [], manual: Bool = false) async throws {
         try await requestAuthorization()
+        let refused = refusedTypes()
         let conf = HKWorkoutConfiguration()
         conf.activityType = kind
         conf.locationType = route.isEmpty ? .unknown : .outdoor
@@ -92,6 +120,7 @@ final class HealthExporter {
         var samples: [HKSample] = hr.map { quantity(.heartRate, bpm, $0.v, $0.t, kind: "whr") }
         if kcal > 0 { samples.append(quantity(.activeEnergyBurned, .kilocalorie(), kcal, start, end, kind: "wkcal")) }
         if let meters, meters > 0, let dt = distanceType { samples.append(quantity(dt, .meter(), meters, start, end, kind: "wdist")) }
+        samples = samples.compactMap { permitted($0, refused) }
         if !samples.isEmpty { try await builder.addSamples(samples) }
         // Pausen mitgeben, sonst zählt Apple Health sie zur Trainingszeit
         let events = pauses.filter { $0.start >= start && $0.end <= end && $0.duration >= 1 }.flatMap {
@@ -101,10 +130,10 @@ final class HealthExporter {
         if !events.isEmpty { try? await builder.addWorkoutEvents(events) }
         try await builder.endCollection(at: end)
         let workout = try await builder.finishWorkout()
-        if let workout, !route.isEmpty {
+        // Das Training ist hier schon gespeichert. Klappt nur die Strecke nicht, ist das kein Fehler.
+        if let workout, !route.isEmpty, !refused.contains(HKSeriesType.workoutRoute()) {
             let rb = HKWorkoutRouteBuilder(healthStore: store, device: device)
-            try await rb.insertRouteData(route)
-            _ = try await rb.finishRoute(with: workout, metadata: nil)
+            if (try? await rb.insertRouteData(route)) != nil { _ = try? await rb.finishRoute(with: workout, metadata: nil) }
         }
     }
 
@@ -131,11 +160,17 @@ final class HealthExporter {
     @discardableResult
     func export(history h: HistoryData, live: LiveLog, full: Bool = false) async throws -> String {
         try await requestAuthorization()
-        let since: Date = full ? Date.distantPast : (lastExport ?? Date.distantPast).addingTimeInterval(-86_400)
+        let refused = refusedTypes(), refusedIDs = Set(refused.map(\.identifier))
+        let newlyAllowed = !Set(UserDefaults.standard.stringArray(forKey: refusedKey) ?? []).isSubset(of: refusedIDs)
+        let since: Date = full || newlyAllowed ? Date.distantPast : (lastExport ?? Date.distantPast).addingTimeInterval(-86_400)
         let bpm = HKUnit.count().unitDivided(by: .minute())
         var samples: [HKSample] = []
         var counts: [String: Int] = [:]
-        func add(_ s: HKSample, _ name: String) { samples.append(s); counts[name, default: 0] += 1 }
+        var left = false   // etwas blieb liegen, weil es nicht erlaubt ist
+        func add(_ s: HKSample, _ name: String) {
+            guard let s = permitted(s, refused) else { left = true; return }
+            samples.append(s); counts[name, default: 0] += 1
+        }
         // Aus Apple Health importierte Tage nie zurückschreiben
         let impHR = ImportedDays.get("hr"), impSpo = ImportedDays.get("spo2"), impSteps = ImportedDays.get("steps"), impSleep = ImportedDays.get("sleep")
         func own(_ d: Date, _ set: Set<Int>) -> Bool { !set.contains(ImportedDays.key(d)) }
@@ -176,6 +211,8 @@ final class HealthExporter {
                                  device: device, metadata: meta("sleep", s.start)), "Schlafphasen")
         }
 
+        if samples.isEmpty && left { throw HKError(.errorAuthorizationDenied) }
+
         // in Paketen speichern, damit große Erst-Exporte nicht scheitern
         var i = 0
         while i < samples.count {
@@ -184,6 +221,7 @@ final class HealthExporter {
             i += chunk.count
         }
         lastExport = Date()
+        UserDefaults.standard.set(refusedIDs.sorted(), forKey: refusedKey)
         if counts.isEmpty { return "nichts Neues" }
         return counts.sorted { $0.key < $1.key }.map { "\($0.value) \($0.key)" }.joined(separator: ", ")
     }

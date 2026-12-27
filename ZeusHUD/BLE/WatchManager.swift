@@ -342,13 +342,15 @@ final class WatchManager: NSObject, ObservableObject {
         case (syn, FC.Key.realtimeR) where d.count >= 8:
             if d[6] > 0, !SensorManager.shared.hasPulse { setBPM(Int(d[6])) }
             if d[7] > 0 { spo2 = Int(d[7]) }
-            if d.count > 9, d[8] > 0, d[9] > 0 {
-                bp = (Int(d[9]), Int(d[8]))
-                logLive { $0.bp.merge([BloodPressure(t: Date(), sys: Int(d[9]), dia: Int(d[8]))], limit: 40_000) }
-            }
-            if d.count > 10, d[10] > 0 {
-                resp = Int(d[10])
-                logLive { $0.resp.merge([Sample(t: Date(), v: Double(d[10]))], limit: 40_000) }
+            let hasBP = d.count > 9 && d[8] > 0 && d[9] > 0, hasResp = d.count > 10 && d[10] > 0
+            if hasBP { bp = (Int(d[9]), Int(d[8])) }
+            if hasResp { resp = Int(d[10]) }
+            // Beides in einem Zug merken, sonst sperrt der Blutdruck die Atmung für 5 Minuten
+            if hasBP || hasResp {
+                logLive { log in
+                    if hasBP { log.bp.merge([BloodPressure(t: Date(), sys: Int(d[9]), dia: Int(d[8]))], limit: 40_000) }
+                    if hasResp { log.resp.merge([Sample(t: Date(), v: Double(d[10]))], limit: 40_000) }
+                }
             }
             let sIdx = d.count == 12 ? 11 : d.count >= 17 ? 16 : -1
             if sIdx > 0, d[sIdx] > 0 { stress = Int(d[sIdx]) }
