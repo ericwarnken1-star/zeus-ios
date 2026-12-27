@@ -35,12 +35,13 @@ struct ZeusApp: App {
                     IntroView(style: style).environment(\.palette, pal)
                 }
                 .onChange(of: phase) { p in
-                    if p == .background { WidgetBridge.push(watch, force: true) }
+                    if p == .background { WidgetBridge.push(watch, force: true); Nudges.shared.refresh(watch, force: true) }
                     if p == .active {
                         WidgetBridge.push(watch)
                         Task { await RecoveryHealth.shared.load(); WidgetBridge.push(watch, force: true) }
                         Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
+                        Nudges.shared.refresh(watch, force: true)
                         Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }

@@ -34,6 +34,8 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var resp: Int?
     @Published var stress: Int?
     @Published var steps: Int?
+    /// Wann der Schrittstand zuletzt von der Uhr kam
+    private(set) var stepsAt: Date?
     /// Schritte von heute: live von der Uhr. Ist sie nicht verbunden, zählt der Verlauf (nil = noch keine)
     var stepsToday: Int? {
         if demo { return steps }
@@ -325,7 +327,7 @@ final class WatchManager: NSObject, ObservableObject {
         case (syn, FC.Key.syncFin):
             syncFinish(d)
         case (syn, FC.Key.todayR) where d.count >= 24:
-            steps = Int(FC.u32(d, 0))
+            steps = Int(FC.u32(d, 0)); stepsCame()
             if (steps ?? 0) >= StepGoal.value { Badges.shared.record(.steps) }
             if Notifier.shared.stepGoal, (steps ?? 0) >= StepGoal.value {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
@@ -437,6 +439,12 @@ final class WatchManager: NSObject, ObservableObject {
         if let l = lowSince, now.timeIntervalSince(l) > 600 {
             n.post("Puls dauerhaft niedrig", "Seit über 10 Minuten unter \(n.restLow) BPM.", id: "sustLow", minGap: 3 * 3600)
         }
+    }
+
+    /// Neuer Schrittstand: Fluselos Anstupser für heute Abend neu rechnen
+    private func stepsCame() {
+        stepsAt = Date()
+        Task { @MainActor in Nudges.shared.refresh(self) }
     }
 
     /// Neuer Tag: die Uhr zählt wieder ab null. Ohne Verbindung blieben sonst die Werte von gestern stehen.
@@ -628,6 +636,7 @@ final class WatchManager: NSObject, ObservableObject {
 
     private func finishHistory() {
         Storage.save(history, "history.json")
+        stepsCame()
         syncInfo = "Fertig: \(history.hr.count) Pulswerte, \(history.steps.count) Schritt-Blöcke, \(history.sleep.count) Schlafabschnitte, \(history.spo2.count) SpO₂, \(history.stress.count) Stress."
         if autoHealth { exportToHealth() }
         sleepReport()
@@ -886,7 +895,7 @@ extension WatchManager: CBPeripheralDelegate {
             // WeChat-Format: Flags, dann je 3 Byte Little Endian (Schritte, Meter, Kalorien in cal)
             func u24(_ i: Int) -> Int { i + 2 < b.count ? Int(b[i]) | Int(b[i + 1]) << 8 | Int(b[i + 2]) << 16 : 0 }
             if b[0] & 1 != 0 {
-                steps = u24(1)
+                steps = u24(1); stepsCame()
                 if u24(1) >= StepGoal.value { Badges.shared.record(.steps) }
                 if Notifier.shared.stepGoal, u24(1) >= StepGoal.value {
                     Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(u24(1).formatted()) Schritte heute. Stark!", id: "steps")
