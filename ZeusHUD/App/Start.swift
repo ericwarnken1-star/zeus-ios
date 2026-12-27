@@ -95,6 +95,12 @@ final class BodyStore: ObservableObject {
         return i
     }
 
+    /// Aus den Einstellungen: nur das Geschlecht ändern
+    func setMale(_ m: Bool?) {
+        info.male = m
+        Storage.save(info, "body.json")
+    }
+
     /// Leere Felder ändern nichts. `take` = das ausgerechnete Kalorienziel übernehmen
     func save(_ i: BodyInput, take: Bool) {
         guard i.problem == nil else { return }

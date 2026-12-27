@@ -79,12 +79,14 @@ final class HealthExporter {
 
     /// Speichert ein Training aus dem Trainings-Modus als Workout.
     func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = [],
-                     distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning, pauses: [DateInterval] = []) async throws {
+                     distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning, pauses: [DateInterval] = [], manual: Bool = false) async throws {
         try await requestAuthorization()
         let conf = HKWorkoutConfiguration()
         conf.activityType = kind
         conf.locationType = route.isEmpty ? .unknown : .outdoor
-        let builder = HKWorkoutBuilder(healthStore: store, configuration: conf, device: device)
+        let builder = HKWorkoutBuilder(healthStore: store, configuration: conf, device: manual ? nil : device)
+        // Von Hand eingetragen: so gekennzeichnet, und mit fester Kennung zum Löschen
+        if manual { try await builder.addMetadata(meta("workout", start).merging([HKMetadataKeyWasUserEntered: true]) { a, _ in a }) }
         try await builder.beginCollection(at: start)
         let bpm = HKUnit.count().unitDivided(by: .minute())
         var samples: [HKSample] = hr.map { quantity(.heartRate, bpm, $0.v, $0.t, kind: "whr") }
@@ -103,6 +105,17 @@ final class HealthExporter {
             let rb = HKWorkoutRouteBuilder(healthStore: store, device: device)
             try await rb.insertRouteData(route)
             _ = try await rb.finishRoute(with: workout, metadata: nil)
+        }
+    }
+
+    /// Von Hand eingetragenes Training wieder aus Apple Health entfernen (nur, was DigiFit selbst geschrieben hat)
+    func deleteManual(start: Date, distanceType: HKQuantityTypeIdentifier?) async {
+        guard isAvailable else { return }
+        let t = Int(start.timeIntervalSince1970)
+        var jobs: [(HKSampleType, String)] = [(HKObjectType.workoutType(), "zeus.workout.\(t)"), (q.quantityType(forIdentifier: .activeEnergyBurned)!, "zeus.wkcal.\(t)")]
+        if let distanceType { jobs.append((q.quantityType(forIdentifier: distanceType)!, "zeus.wdist.\(t)")) }
+        for (type, id) in jobs {
+            _ = try? await store.deleteObjects(of: type, predicate: HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeySyncIdentifier, operatorType: .equalTo, value: id))
         }
     }
 

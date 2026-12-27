@@ -78,10 +78,7 @@ struct ProgressTab: View {
         week = WeeklySummary.build(history: w.history, live: w.live)
         records = Records.shared.all(history: w.history, live: w.live)
         if (scores.sleepHours ?? 0) >= 7 { Badges.shared.record(.sleep) }
-        if notes.bedtime, let b = scores.bedtime {
-            let remind = b.addingTimeInterval(-30 * 60)
-            Notifier.shared.schedule("Bald Schlafenszeit 🌙", "Für volle Erholung heute um \(b.formatted(date: .omitted, time: .shortened)) ins Bett.", at: remind, id: "bedtime")
-        }
+        notes.scheduleBedtime(scores.bedtime)
     }
 
     // MARK: Karten

@@ -41,7 +41,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return .fWohl
         case .coach: return .coach
         case .freunde: return .fFreunde
-        case .app: return .aussehen
+        case .app: return .einstellungen
         }
     }
     var open: Dest {
@@ -53,13 +53,13 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return .fWohl
         case .coach: return .coach
         case .freunde: return .freunde
-        case .app: return .fMehr
+        case .app: return .einstellungen
         }
     }
     var items: [Dest] {
         switch self {
         case .tag: return [.statistik, .bericht, .level]
-        case .training: return [.gps, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken]
+        case .training: return [.gps, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken]
         case .essen: return [.essensplan, .einkauf, .angebote, .vorrat, .essen, .fotoEssen, .wasser, .ziele]
         case .uhr: return [.waagen, .importieren, .anleitung]
         case .wohl: return Array(Dest.fWohl.children.prefix(8))

@@ -298,7 +298,8 @@ final class Cloud: ObservableObject {
             let steps: [[String: Any]] = h.steps.filter { $0.t > since }.map { ["t": self.ts($0.t), "seconds": $0.seconds, "steps": $0.steps, "meters": $0.meters, "kcal": $0.kcal] }
             let sleep: [[String: Any]] = h.sleep.filter { $0.end > since }.map { ["start_at": self.ts($0.start), "end_at": self.ts($0.end), "stage": $0.stage.rawValue] }
             // Trainings, deren Hochladen beim Beenden nicht geklappt hat (z. B. ohne Netz)
-            let trainings = WorkoutLog.all().filter { $0.end > since }.map {
+            // Nachgetragene liegen oft weiter zurück und sind nur wenige: immer mitschicken
+            let trainings = WorkoutLog.all().filter { $0.end > since || ($0.manual == true && $0.end > floor) }.map {
                 self.row(kind: $0.kind, start: $0.start, end: $0.end, seconds: $0.seconds, kcal: $0.kcal, avgHR: $0.avgHR.map { Int($0) }, maxHR: $0.maxHR.map { Int($0) }, meters: $0.meters)
             }
             try await self.upsert("health_samples", conflict: "user_id,kind,t", rows: samples)
@@ -316,6 +317,13 @@ final class Cloud: ObservableObject {
         guard loggedIn, uploadPaid, Consent.shared.allowsUpload() else { return }
         let r = row(kind: kind, start: start, end: end, seconds: seconds ?? end.timeIntervalSince(start), kcal: kcal, avgHR: avgHR, maxHR: maxHR, meters: meters)
         Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [r]) }
+    }
+
+    /// Von Hand eingetragenes Training auch auf dem Server und im Feed löschen
+    func deleteWorkout(kind: String, start: Date) {
+        guard let me = session?.userID else { return }
+        let id = "\(kind)-\(Int(start.timeIntervalSince1970))"
+        Task { for t in ["workouts", "feed_posts"] { _ = try? await raw("/rest/v1/\(t)?user_id=eq.\(me)&client_id=eq.\(id)", method: "DELETE") } }
     }
 
     /// `seconds`: Trainingszeit ohne Pausen

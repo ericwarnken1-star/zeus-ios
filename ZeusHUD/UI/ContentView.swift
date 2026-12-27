@@ -12,7 +12,6 @@ struct ContentView: View {
     @State private var newAlarm = Calendar.current.date(bySettingHour: 7, minute: 0, second: 0, of: Date())!
     @State private var newDays: UInt8 = 0
     @State private var beatToken = 0
-    @ObservedObject private var notes = Notifier.shared
     @ObservedObject private var router = Router.shared
 
     private let kcalGoal = 600.0
@@ -45,12 +44,11 @@ struct ContentView: View {
                     SectionTitle(text: "Verlauf & Apple Health")
                     GuideCard("health")
                     health
-                    SectionTitle(text: "Wecker")
+                    SectionTitle(text: "Wecker").id("anleitung-wecker")
                     alarms
                     SectionTitle(text: "Erinnerungen & Messung")
                     reminders
-                    SectionTitle(text: "Mitteilungen")
-                    notifications
+                    AskCard(symbol: SettingsArea.setHinweise.symbol, color: SettingsArea.setHinweise.color, text: "Mitteilungen einstellen") { Router.shared.open(.setHinweise) }
                     SectionTitle(text: "Uhr-Funktionen")
                     functions
                     logView
@@ -303,43 +301,6 @@ struct ContentView: View {
             }.pickerStyle(.menu)
             Toggle("", isOn: Binding(get: { on.wrappedValue }, set: { on.wrappedValue = $0; send() })).labelsHidden()
         }
-    }
-
-    // MARK: Mitteilungen
-    private var notifications: some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 10) {
-                noteToggle("Hoher Puls", $notes.highHR)
-                if notes.highHR {
-                    Stepper(value: $notes.highHRLimit, in: 90...200, step: 5) {
-                        Text("Grenze: \(notes.highHRLimit) BPM").font(HUDFont.body(15)).foregroundColor(Palette.dim)
-                    }
-                }
-                noteToggle("Uhr-Akku unter 20 %", $notes.lowBattery)
-                noteToggle("Ruhepuls auffällig", $notes.restingWarn)
-                if notes.restingWarn {
-                    Stepper(value: $notes.restHigh, in: 70...150, step: 5) {
-                        Text("Obergrenze: \(notes.restHigh) BPM").font(HUDFont.body(15)).foregroundColor(Palette.dim)
-                    }
-                    Stepper(value: $notes.restLow, in: 30...60, step: 5) {
-                        Text("Untergrenze: \(notes.restLow) BPM").font(HUDFont.body(15)).foregroundColor(Palette.dim)
-                    }
-                    Text("Meldet einen Ruhepuls außerhalb der Grenzen und einen Puls, der 10 Minuten lang ohne Training darüber oder darunter liegt. Ersetzt keine ärztliche Untersuchung.")
-                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                }
-                noteToggle("Schlafbericht am Morgen", $notes.sleepReport)
-                noteToggle("Wochenbericht am Sonntag", $notes.weeklyReport)
-                noteToggle("Schrittziel erreicht", $notes.stepGoal)
-                noteToggle("Uhr getrennt", $notes.disconnect)
-                noteToggle("Apple Health aktualisiert", $notes.healthDone)
-                Button("Test-Mitteilung") { notes.test() }.buttonStyle(HUDButtonStyle())
-                Text("Die Mitteilungen erscheinen auf dem iPhone und, wenn die Uhr iPhone-Mitteilungen anzeigen darf, auch auf der Uhr. WhatsApp, Anrufe usw. zeigt die Uhr direkt über iOS an, dafür braucht es diese App nicht.")
-                    .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-            }
-        }
-    }
-    private func noteToggle(_ t: String, _ b: Binding<Bool>) -> some View {
-        Toggle(isOn: b) { Text(t).font(HUDFont.body(16)) }
     }
 
     // MARK: Uhr-Funktionen

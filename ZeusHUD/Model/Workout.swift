@@ -179,6 +179,8 @@ struct LoggedWorkout: Codable, Identifiable {
     let maxHR: Double?
     /// Pausen in Sekunden (ältere Einträge: nicht aufgezeichnet)
     var paused: Double?
+    /// Von Hand nachgetragen
+    var manual: Bool?
     /// Trainingszeit ohne Pausen
     var seconds: Double { max(0, end.timeIntervalSince(start) - (paused ?? 0)) }
 }
@@ -195,13 +197,17 @@ enum WorkoutLog {
     }
     private static var cache: (changed: Date?, day: Date, list: [LoggedWorkout])?
 
-    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?, paused: Double = 0) {
+    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?, paused: Double = 0, manual: Bool = false) {
         var list = all()
-        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR, paused: paused > 0 ? paused : nil)
+        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR, paused: paused > 0 ? paused : nil, manual: manual ? true : nil)
         guard !list.contains(where: { $0.id == w.id }) else { return }
         list.append(w)
+        // Nachgetragenes liegt zwischen den anderen
+        if manual { list.sort { $0.start < $1.start } }
         Storage.save(list, "workouts.json")
     }
+
+    static func remove(_ w: LoggedWorkout) { Storage.save(all().filter { $0.id != w.id }, "workouts.json") }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.

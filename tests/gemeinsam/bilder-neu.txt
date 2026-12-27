@@ -38,3 +38,14 @@ training-satz-cyber -screen trainingsplan-satz -zeus.design cyber
 werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.tsv -zeus.design glas
 werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.tsv -zeus.design glas -scroll.y 900
 werte-cyber-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design cyber -scroll.y 500
+einstellungen -screen einstellungen -zeus.design glas
+einstellungen-suche -screen einstellungen -einstellungen.suche schrift -zeus.design glas
+einstellungen-koerper -screen setIch -zeus.design glas
+einstellungen-mitteilungen -screen setHinweise -zeus.design glas
+einstellungen-uhr -screen setUhr -zeus.design glas
+einstellungen-training -screen setTraining -zeus.design cyber
+einstellungen-datenschutz -screen setPrivat -zeus.design glas -zeus.bigText YES
+nachtragen -screen nachtragen -zeus.design glas
+nachtragen-unten -screen nachtragen -zeus.design glas -scroll.y 700
+nachtragen-gross -screen nachtragen -zeus.design hell -zeus.bigText YES
+nachtragen-cyber -screen nachtragen -zeus.design cyber

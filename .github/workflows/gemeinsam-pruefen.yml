@@ -37,6 +37,9 @@ jobs:
       - name: Trainingsplan
         if: '!cancelled()'
         run: tests/trainingsplan/pruefen.sh
+      - name: Training nachtragen
+        if: '!cancelled()'
+        run: tests/nachtragen/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

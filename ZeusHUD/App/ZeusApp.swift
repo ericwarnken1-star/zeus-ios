@@ -181,6 +181,9 @@ enum Screenshots {
         case "stats": StatsView().environment(\.pageTint, Dest.statistik.pageTint)
         case "design": NavigationStack { DesignView(style: style) }
         case "suche": SearchView()
+        case "einstellungen": NavigationStack { SettingsView() }
+        case let a where SettingsArea(rawValue: a) != nil: NavigationStack { SettingsAreaView(area: SettingsArea(rawValue: a) ?? .setApp) }
+        case "nachtragen": NavigationStack { AddWorkoutView() }.environment(\.pageTint, Dest.nachtragen.pageTint)
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
         case "blutdruck": NavigationStack { BPDiaryView() }

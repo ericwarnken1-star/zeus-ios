@@ -15,6 +15,7 @@ struct TrainingTab: View {
     @State private var readiness: Int?
     @State private var sport = Sports.recent.first ?? Sports.by("run")
     @State private var picking = false
+    @State private var late = false
     @ObservedObject private var run = RunSession.shared
     @ObservedObject private var pro = Pro.shared
 
@@ -29,6 +30,7 @@ struct TrainingTab: View {
                         ForEach(quick) { sp in SportIconTile(sport: sp, active: sp.id == sport.id) { withAnimation(.easeOut(duration: 0.25)) { sport = sp } } }
                     }
                     PlanCard(readiness: readiness)
+                    AskCard(symbol: Dest.nachtragen.symbol, color: Hue.steps, text: "Training vergessen? Hier nachtragen") { late = true }
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
                         ToolTile(symbol: "dumbbell.fill", color: Hue.stress, text: "Kraft-Logbuch", locked: !pro.isPro) { showStrength = true }
@@ -50,6 +52,7 @@ struct TrainingTab: View {
         }
         .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $late) { NavigationStack { AddWorkoutView(asSheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
