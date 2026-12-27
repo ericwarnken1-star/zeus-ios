@@ -288,28 +288,28 @@ enum WeeklySummary {
             return avg(Array(d.values))
         }
         var out: [Line] = []
-        func add(_ title: String, _ a: Double?, _ b: Double?, fmt: String, higherIsGood: Bool?) {
+        func add(_ title: String, _ unit: String, _ a: Double?, _ b: Double?, fmt: String, higherIsGood: Bool?) {
             guard let a else { return }
             let ch: String = b.map { String(format: abs(a - $0) >= 100 ? "%+.0f" : "%+.1f", locale: german, a - $0) } ?? "neu"
             let good: Bool? = { guard let b, let hig = higherIsGood, abs(a - b) > 0.01 else { return nil }; return (a > b) == hig }()
-            out.append(Line(title: title, now: fmt == "%.0f" ? Int(a.rounded()).formatted(.number.locale(german)) : String(format: fmt, locale: german, a), change: ch, good: good))
+            out.append(Line(title: title, now: (fmt == "%.0f" ? Int(a.rounded()).formatted(.number.locale(german)) : String(format: fmt, locale: german, a)) + (unit.isEmpty ? "" : " " + unit), change: ch, good: good))
         }
-        add("Schritte / Tag", perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w1, to: today.addingTimeInterval(86_400)),
+        add("Schritte pro Tag", "", perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w1, to: today.addingTimeInterval(86_400)),
             perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w2, to: w1), fmt: "%.0f", higherIsGood: true)
         let asleep = h.sleep.filter { $0.stage != .awake }
-        add("Schlaf h / Nacht", perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
+        add("Schlaf pro Nacht", "h", perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
             perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w2, to: w1), fmt: "%.1f", higherIsGood: true)
-        add("Ruhepuls", avg(live.restingHR.filter { $0.t >= w1 }.map(\.v)), avg(live.restingHR.filter { $0.t >= w2 && $0.t < w1 }.map(\.v)), fmt: "%.0f", higherIsGood: false)
+        add("Ruhepuls", "BPM", avg(live.restingHR.filter { $0.t >= w1 }.map(\.v)), avg(live.restingHR.filter { $0.t >= w2 && $0.t < w1 }.map(\.v)), fmt: "%.0f", higherIsGood: false)
         let n = NutritionStore.shared
         let k1 = (0..<7).map { n.totals(on: cal.date(byAdding: .day, value: -$0, to: today)!).kcal }.filter { $0 > 0 }
         let k2 = (7..<14).map { n.totals(on: cal.date(byAdding: .day, value: -$0, to: today)!).kcal }.filter { $0 > 0 }
-        add("Gegessen kcal / Tag", avg(k1), avg(k2), fmt: "%.0f", higherIsGood: nil)
+        add("Gegessen pro Tag", "kcal", avg(k1), avg(k2), fmt: "%.0f", higherIsGood: nil)
         let wt1 = avg(n.weights.filter { $0.date >= w1 }.map(\.kg)), wt2 = avg(n.weights.filter { $0.date >= w2 && $0.date < w1 }.map(\.kg))
         let losing = (n.goals.targetKg ?? 0) < (n.latestKg ?? 0)
-        add("Gewicht kg", wt1, wt2, fmt: "%.1f", higherIsGood: n.goals.targetKg == nil ? nil : !losing)
+        add("Gewicht", "kg", wt1, wt2, fmt: "%.1f", higherIsGood: n.goals.targetKg == nil ? nil : !losing)
         let b = Badges.shared
         let trainDays = (0..<7).filter { b.days[Badges.Kind.workout.rawValue]?.contains(dayKey(cal.date(byAdding: .day, value: -$0, to: today)!)) ?? false }.count
-        out.append(Line(title: "Trainingstage", now: "\(trainDays) / 7", change: "", good: trainDays >= 3))
+        out.append(Line(title: "Trainingstage", now: "\(trainDays) von 7", change: "", good: trainDays >= 3))
         return out
     }
 

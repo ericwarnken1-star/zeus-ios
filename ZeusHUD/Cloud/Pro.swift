@@ -132,6 +132,7 @@ struct ProLockBadge: View {
                 .background(Circle().fill(Color.black.opacity(0.55)))
                 .overlay(Circle().stroke(Color.white.opacity(0.5), lineWidth: 1))
                 .offset(x: size * 0.08, y: -size * 0.08)
+                .accessibilityLabel("Gehört zu Pro")
         }
     }
 }
@@ -151,7 +152,7 @@ struct ProView: View {
     private let rows: [(String, String, String)] = [
         ("Uhr, Live-Puls, SpO₂, Schritte, Schlaf, Training", "✓", "✓"),
         ("Apple Health", "✓", "✓"),
-        ("Verlauf und Statistik", "7 Tage", "alles"),
+        ("Verlauf und Statistik", "7 Tage", "Alles"),
         ("KI-Coach (Chat, Fotos, Pläne)", "3 / Tag", "25 / Tag"),
         ("Tagesform, Belastung, Schlaf-Score", "–", "✓"),
         ("Trainingspläne, Kraft-Logbuch, Routen", "–", "✓"),

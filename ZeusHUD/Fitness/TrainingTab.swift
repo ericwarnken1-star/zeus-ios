@@ -75,15 +75,15 @@ struct TrainingTab: View {
         return HeroCard(colors: AppDesign.current.techy ? [pal.accent.opacity(0.55), Color(hex: 0x041420)] : sp.colors, symbol: sp.symbol) {
             VStack(alignment: .leading, spacing: 10) {
                 Button { picking = true } label: {
-                    Label("Alle \(Sports.all.count) Sportarten", systemImage: "square.grid.2x2.fill").font(.system(size: TextScale.f * 14, weight: .semibold))
+                    Label("Alle \(Sports.all.count) Sportarten", systemImage: "square.grid.2x2.fill").font(HUDFont.ui(14, .semibold))
                         .padding(.horizontal, 14).frame(minHeight: 38)
                         .background(Capsule().fill(.white.opacity(0.22))).overlay(Capsule().strokeBorder(.white.opacity(0.28), lineWidth: 1))
                 }
                 .buttonStyle(SoftPress()).disabled(busy).opacity(busy ? 0 : 1)
                 Spacer(minLength: 34)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(sp.name).font(.system(size: TextScale.f * 34, weight: .bold)).lineLimit(1).minimumScaleFactor(0.5)
-                    Text(busy ? "Dein Training läuft" : sp.gps ? "Mit Karte, Strecke und Puls" : "Mit Pulszonen und Kalorien").font(.system(size: TextScale.f * 15, weight: .medium)).opacity(0.85)
+                    Text(sp.name).font(HUDFont.ui(34, .bold)).lineLimit(1).minimumScaleFactor(0.5)
+                    Text(busy ? "Dein Training läuft" : sp.gps ? "Mit Karte, Strecke und Puls" : "Mit Pulszonen und Kalorien").font(HUDFont.ui(15, .medium)).opacity(0.85)
                 }
                 Button(busy ? "Zum Training" : "Los geht’s") { start(sp, gps: run.running || (!free && sp.gps)) }.buttonStyle(HeroButtonStyle())
                 if !busy && sp.gps { Button("Ohne GPS, nur mit Puls") { start(sp, gps: false) }.buttonStyle(HeroButtonStyle(quiet: true)) }

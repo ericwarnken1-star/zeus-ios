@@ -40,7 +40,7 @@ private struct HeroLine: View {
     let text: String
     var dim = false
     var body: some View {
-        Text(text).font(.system(size: TextScale.f * 15, weight: .medium)).foregroundColor(.white.opacity(dim ? 0.85 : 1)).fixedSize(horizontal: false, vertical: true)
+        Text(text).font(HUDFont.ui(15, .medium)).foregroundColor(.white.opacity(dim ? 0.85 : 1)).fixedSize(horizontal: false, vertical: true)
     }
 }
 private struct SafetyNote: View {
@@ -66,7 +66,7 @@ struct TrainPlanCard: View {
         let p = train.plan, over = p.map { TrainRules.over($0) } ?? false, n = plans.activeID == "kt" ? plans.next : nil
         HeroCard(colors: flame, symbol: "dumbbell.fill") {
             VStack(alignment: .leading, spacing: 10) {
-                Text("KI-Trainingsplan").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(.white)
+                Text("KI-Trainingsplan").font(HUDFont.ui(22, .bold)).foregroundColor(.white)
                 if train.busy == "plan" { HeroLine(text: "Die KI stellt gerade deinen Plan zusammen …") }
                 else if p == nil { HeroLine(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht: Die KI baut deinen Plan für 58 Ziele, von Bodybuilding bis Halbmarathon.") }
                 else if over { HeroLine(text: "Dein Plan ist vorbei. Zeit für einen neuen.") }
@@ -246,10 +246,10 @@ struct TrainDayView: View {
         let key = TrainPlans.key(p, ref.week, ref.day), done = plans.done.contains(key), adj = TrainPlans.adj(p, s)
         let iv = TrainRules.intervals(s, week: ref.week, weeks: p.weeks, adj: adj, light: light)
         let min = TrainRules.minutes(TrainPlans.steps(p, s, ref.week, light: light).filter { !s.gps || $0.kind == .cardio })
-        header(TrainRules.date(p, ref.week, ref.day).formatted(longDate))
+        header(glued(TrainRules.date(p, ref.week, ref.day).formatted(longDate)))
         HeroCard(colors: Sports.by(TrainPlans.sport(s)).colors, symbol: icon(s)) {
             VStack(alignment: .leading, spacing: 8) {
-                Text(s.title).font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(.white).fixedSize(horizontal: false, vertical: true)
+                Text(s.title).font(HUDFont.ui(22, .bold)).foregroundColor(.white).fixedSize(horizontal: false, vertical: true)
                 HeroLine(text: "\(TrainPlans.areaName(s.area)) · \(min) min · \(s.hard)", dim: true)
                 if !s.why.isEmpty { HeroLine(text: s.why) }
                 if s.gps {

@@ -45,13 +45,13 @@ struct MealPlanCard: View {
     var body: some View {
         HeroCard(colors: [Color(hex: 0x5fd068), Color(hex: 0x16805a)], symbol: "fork.knife") {
             VStack(alignment: .leading, spacing: 10) {
-                Text("Essensplan").font(.system(size: TextScale.f * 22, weight: .bold)).foregroundColor(.white)
+                Text("Essensplan").font(HUDFont.ui(22, .bold)).foregroundColor(.white)
                 if plans.busy == "week" { line("Die KI plant gerade deine Woche …") }
                 else if let w = plans.week {
                     if let today = MealPlans.todayIndex(w) {
                         ForEach(w.meals.filter { $0.day == today }) { m in
                             HStack(alignment: .firstTextBaseline) {
-                                Text(m.kind.label).font(.system(size: TextScale.f * 15)).foregroundColor(.white.opacity(0.85)).frame(width: TextScale.f * 78, alignment: .leading)
+                                Text(m.kind.label).font(HUDFont.ui(15)).foregroundColor(.white.opacity(0.85)).frame(width: TextScale.f * 78, alignment: .leading)
                                 line(m.title)
                             }
                             .accessibilityElement(children: .combine)
@@ -66,7 +66,7 @@ struct MealPlanCard: View {
         }
     }
     private func line(_ t: String) -> some View {
-        Text(t).font(.system(size: TextScale.f * 15, weight: .medium)).foregroundColor(.white).fixedSize(horizontal: false, vertical: true)
+        Text(t).font(HUDFont.ui(15, .medium)).foregroundColor(.white).fixedSize(horizontal: false, vertical: true)
     }
 }
 
@@ -133,7 +133,7 @@ struct MealPlanView: View {
             if !plans.error.isEmpty { MealNote(text: plans.error, color: Palette.amber, size: 15) }
             strip(w, day)
             HStack(alignment: .firstTextBaseline) {
-                Text(MealPlans.date(w, day).formatted(longDay)).font(HUDFont.display(17)).foregroundColor(Palette.text)
+                Text(glued(MealPlans.date(w, day).formatted(longDay))).font(HUDFont.display(17)).foregroundColor(Palette.text)
                 Spacer()
                 MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal }).formatted(.number.locale(german))) kcal")
             }
@@ -214,7 +214,7 @@ private struct MealCard: View {
                 if more { recipe }
                 HStack(spacing: 10) {
                     if MealPlans.date(week, meal.day) <= Date() {
-                        Button(eaten ? "✓ Im Tagebuch" : "Gegessen") { plans.toggleEaten(meal) }.buttonStyle(HUDButtonStyle(active: eaten))
+                        Button { Haptic.tap(); plans.toggleEaten(meal) } label: { CheckLabel(eaten ? "Im Tagebuch" : "Gegessen", eaten) }.buttonStyle(HUDButtonStyle(active: eaten))
                     }
                     if !eaten {
                         Button(plans.busy == meal.slot ? "Sucht …" : "Anderer Vorschlag") { needLogin { plans.swap(day: meal.day, meal: meal.kind, kcal: meal.kcal) } }
@@ -234,9 +234,9 @@ private struct MealCard: View {
         Label2(text: "So geht’s")
         MealNote(text: meal.steps, color: Palette.text, size: 16)
         let kept = plans.recipes.contains { $0.title == meal.title }
-        Button(kept ? "✓ Bei deinen Rezepten" : "Rezept merken") {
+        Button {
             if kept { Router.shared.open(.rezepte) } else { plans.keep(meal, people: week.people); Router.shared.flash("Rezept gemerkt") }
-        }
+        } label: { CheckLabel(kept ? "Bei deinen Rezepten" : "Rezept merken", kept) }
         .buttonStyle(HUDButtonStyle(active: kept))
     }
 
@@ -535,7 +535,7 @@ struct CheckRow: View {
     let action: () -> Void
     @Environment(\.palette) private var pal
     var body: some View {
-        Button(action: action) {
+        Button { Haptic.tap(); withAnimation(.easeOut(duration: 0.2)) { action() } } label: {
             HStack(spacing: 12) {
                 Image(systemName: done ? "checkmark.circle.fill" : "circle").font(.system(size: 23)).foregroundColor(done ? Hue.of(Hue.food, pal) : Palette.dim)
                 VStack(alignment: .leading, spacing: 2) {

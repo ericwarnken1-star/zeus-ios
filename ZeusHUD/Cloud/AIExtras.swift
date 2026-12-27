@@ -142,6 +142,6 @@ struct MealPhotoView: View {
         for it in items where keep.contains(it.id) {
             n.add(FoodEntry(date: date, meal: meal, name: it.name, grams: it.grams, kcal100: it.kcal100, protein100: it.protein100, carbs100: it.carbs100, fat100: it.fat100, barcode: nil))
         }
-        dismiss(); onDone()
+        Haptic.success(); dismiss(); onDone()
     }
 }

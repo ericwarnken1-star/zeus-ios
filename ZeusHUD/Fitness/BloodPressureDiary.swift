@@ -222,17 +222,13 @@ struct BPDiaryView: View {
                         Text("\(l.sys)/\(l.dia)").font(HUDFont.display(34, black: true)).foregroundColor(Palette.text)
                         Text("mmHg").font(HUDFont.display(13)).foregroundColor(Palette.dim)
                         Spacer()
-                        if let p = l.pulse { Text("♥ \(p)").font(HUDFont.display(20)).foregroundColor(pal.accent) }
+                        if let p = l.pulse { Text("♥ \(p)").font(HUDFont.display(20)).foregroundColor(pal.accent).accessibilityLabel("Puls \(p)") }
                     }
                     Text(Self.when(l.date)).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                 }
             }
         }
-        HStack(spacing: 8) {
-            ForEach([(7, "7 Tage"), (30, "30 Tage"), (90, "90 Tage"), (0, "Alle")], id: \.0) { d, t in
-                Button(t) { days = d }.buttonStyle(HUDButtonStyle(active: days == d))
-            }
-        }
+        Segmented(options: [(7, "7 Tage"), (30, "30 Tage"), (90, "90 Tage"), (0, "Alle")], selection: $days)
         if let s = BPStats(list) {
             Panel {
                 VStack(alignment: .leading, spacing: 8) {
@@ -298,7 +294,8 @@ struct BPDiaryView: View {
                     }
                     Spacer()
                     Text("\(e.sys)/\(e.dia)").font(HUDFont.display(18)).foregroundColor(Palette.text)
-                    Text(e.pulse.map { "♥ \($0)" } ?? "").font(HUDFont.mono(12)).foregroundColor(Palette.dim).frame(width: 52, alignment: .trailing)
+                    Text(e.pulse.map { "♥ \($0)" } ?? "").font(HUDFont.mono(12)).foregroundColor(Palette.dim).lineLimit(1).minimumScaleFactor(0.8).frame(width: 52, alignment: .trailing)
+                        .accessibilityLabel(e.pulse.map { "Puls \($0)" } ?? "")
                 }.contentShape(Rectangle())
             }.buttonStyle(.plain).accessibilityHint("Messung ändern")
             Button { toDelete = e } label: { Image(systemName: "trash").foregroundColor(Palette.dim).frame(width: 40, height: 44) }

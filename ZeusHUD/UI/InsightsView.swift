@@ -46,7 +46,7 @@ struct InsightsView: View {
     private func card(_ i: Insight) -> some View {
         Panel {
             HStack(alignment: .top, spacing: 12) {
-                Rectangle().fill(color(i.level)).frame(width: 3).shadow(color: color(i.level), radius: 4)
+                Capsule().fill(color(i.level)).frame(width: 3).shadow(color: AppDesign.current.techy ? color(i.level) : .clear, radius: 4)
                 VStack(alignment: .leading, spacing: 4) {
                     Label2(text: i.area)
                     Text(i.title).font(HUDFont.body(18, bold: true)).foregroundColor(color(i.level))

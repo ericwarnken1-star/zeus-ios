@@ -66,7 +66,7 @@ enum InsightEngine {
         return (offset..<(offset + n)).compactMap { m[cal.date(byAdding: .day, value: -$0, to: today)!] }
     }
     private static func mean(_ v: [Double]) -> Double? { v.isEmpty ? nil : v.reduce(0, +) / Double(v.count) }
-    private static func hm(_ h: Double) -> String { "\(Int(h))h \(String(format: "%02d", Int((h - Double(Int(h))) * 60)))m" }
+    private static func hm(_ h: Double) -> String { sleepTime(h * 60) }
 
     static func build(_ d: DailyInput) -> [Insight] {
         var out: [Insight] = []
