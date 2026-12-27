@@ -357,7 +357,7 @@ final class Cloud: ObservableObject {
             }
         }
         friends = others.map { Friend(id: $0.0, name: names[$0.0] ?? "?", pending: $0.1, incoming: $0.2) }
-            .sorted { ($0.pending ? 0 : 1, $0.name) < ($1.pending ? 0 : 1, $1.name) }
+            .sorted { ($0.pending ? 0 : 1, $0.name.abcKey) < ($1.pending ? 0 : 1, $1.name.abcKey) }
     }
 
     func addFriend(username: String) async {

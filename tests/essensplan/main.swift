@@ -12,6 +12,7 @@ func check(_ ok: Bool, _ what: String) { print(ok ? "ok    \(what)" : "FEHLT \(w
     func amount(_ s: String) -> String? { items.first { $0.name == s }?.amount }
     check(amount("Hähnchenbrust") == "2,4 kg" && amount("Gurke") == "4 Stück" && amount("Olivenöl") == "7 EL" && amount("Haferdrink") == "3,5 l", "Mengen der Woche zusammengezählt")
     check(items.first?.cat == "obst" && items.last?.cat == "gewuerz", "nach Regal sortiert")
+    check(["Zwiebeln", "apfel", "Öl", "Äpfel", "Nudeln"].sorted { $0.abcKey < $1.abcKey } == ["apfel", "Äpfel", "Nudeln", "Öl", "Zwiebeln"], "Umlaute richtig einsortiert")
     check(p.open == items.count - 2 + 1 && p.shareText.contains("- Kaffee"), "offene Einträge und Text zum Teilen")
 
     p.addFood("  brokkoli ", -1)

@@ -69,7 +69,7 @@ struct OffersView: View {
         scan
         if !offers.list.isEmpty {
             SectionTitle(text: "Alle Angebote")
-            ForEach(offers.list.map(\.market).once().sorted(), id: \.self) { m in MarketOffers(market: m, list: offers.list.filter { $0.market == m }) }
+            ForEach(offers.list.map(\.market).once().sorted { $0.abcKey < $1.abcKey }, id: \.self) { m in MarketOffers(market: m, list: offers.list.filter { $0.market == m }) }
             MealNote(text: "Die KI hat die Preise von deinem Foto abgelesen. Es gilt immer der Preis im Markt.", size: 13)
         }
     }
@@ -167,7 +167,7 @@ private struct MarketOffers: View {
     }
 
     @ViewBuilder private var rows: some View {
-        ForEach(list.sorted { $0.name.lowercased() < $1.name.lowercased() }) { o in
+        ForEach(list.sorted { $0.name.abcKey < $1.name.abcKey }) { o in
             let word = o.keys.first ?? o.name
             HStack(spacing: 10) {
                 OfferRow(title: o.name, note: [Offers.size(o), Offers.perText(o), Offers.time(o), o.app ? Offers.appOnly : ""], offer: o)

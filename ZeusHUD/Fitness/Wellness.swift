@@ -622,6 +622,7 @@ struct LevelView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var xp = XP.shared
     @ObservedObject private var adv = Adventures.shared
+    @AppStorage("zeus.heartStyle") private var heart = HeartStyle.holo.rawValue
     @Environment(\.palette) var pal
 
     var body: some View {
@@ -647,11 +648,13 @@ struct LevelView: View {
                         VStack(alignment: .leading, spacing: 6) {
                             Label2(text: "Herz-Stile")
                             ForEach(HeartStyle.allCases) { s in
+                                // Ein Herz, das schon benutzt wird, bleibt auch unter seinem Level benutzbar
+                                let used = s.rawValue == heart, free = used || xp.unlocked(s)
                                 HStack {
-                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(xp.unlocked(s) ? Color(hex: s.c) : Palette.dim)
+                                    Text(s.label).font(HUDFont.display(13)).foregroundColor(free ? Color(hex: s.c) : Palette.dim)
                                     Spacer()
-                                    if !xp.unlocked(s) { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
-                                    Text(xp.unlocked(s) ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
+                                    if !free { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
+                                    Text(used ? "Aktiv" : free ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(free ? Palette.green : Palette.dim)
                                 }
                             }
                         }
