@@ -41,6 +41,9 @@ final class WorkoutSession: ObservableObject {
     private var lastTick = Date()
     private var lastSnap = Date()
     private var pausedTotal: TimeInterval = 0
+    private var pauseStart: Date?
+    private var pauses: [DateInterval] = []
+    private var male: Bool?
     private var startSteps: Int?
     private var startMeters: Double?
     private(set) var kcal: Double = 0
@@ -48,10 +51,8 @@ final class WorkoutSession: ObservableObject {
     var fallbackKcal: Double = 0
 
     var maxHR: Int { 220 - age }
-    func zone(_ bpm: Int) -> Int {
-        let p = Double(bpm) / Double(maxHR)
-        switch p { case ..<0.6: return 1; case ..<0.7: return 2; case ..<0.8: return 3; case ..<0.9: return 4; default: return 5 }
-    }
+    /// 0 = noch unter Zone 1
+    func zone(_ bpm: Int) -> Int { PulseMath.zone(bpm, age: age) }
     static let zoneNames = [1: "Locker", 2: "Fettverbrennung", 3: "Ausdauer", 4: "Schwelle", 5: "Maximum"]
 
     var avgHR: Int? { samples.isEmpty ? nil : Int(samples.map(\.v).reduce(0, +) / Double(samples.count)) }
@@ -59,6 +60,8 @@ final class WorkoutSession: ObservableObject {
 
     func begin(steps: Int?, meters: Double?) {
         start = Date(); lastTick = Date(); lastSnap = Date(); elapsed = 0; pausedTotal = 0
+        pauses = []; pauseStart = nil
+        male = Storage.load("body.json", as: BodyInfo.self)?.male
         samples = []; zoneSeconds = [:]; kcal = 0; fallbackKcal = 0; result = ""
         startSteps = steps; startMeters = meters
         running = true; paused = false
@@ -70,7 +73,18 @@ final class WorkoutSession: ObservableObject {
         LiveWorkout.free.update(elapsed: elapsed, paused: paused, bpm: WatchManager.current?.bpm, meters: nil, speed: nil, kcal: kcal, now: now)
     }
 
-    func togglePause() { paused.toggle(); if paused { snapshot() }; if running { showLive(now: true) } }
+    func togglePause() {
+        guard running else { return }
+        tickClock()   // bis hierher abrechnen
+        paused.toggle()
+        if paused { pauseStart = Date(); snapshot() } else { endPause() }
+        showLive(now: true)
+    }
+
+    private func endPause() {
+        guard let p = pauseStart else { return }
+        pauses.append(DateInterval(start: p, end: max(p, Date()))); pauseStart = nil
+    }
 
     /// Zwischenstand sichern, falls iOS die App während des Trainings beendet
     private func snapshot() {
@@ -79,8 +93,8 @@ final class WorkoutSession: ObservableObject {
         var dist: Double?
         if let a = startMeters, let b = WatchManager.current?.meters, b > a { dist = b - a }
         let id = sport.id, e = elapsed, h = samples, now = lastSnap, m = dist
-        let k = kcal < 1 ? sport.met * Double(weight) * elapsed / 3600 : kcal
-        WorkoutRescue.save(WorkoutRescue.free) { ActiveWorkout(sport: id, start: s, savedAt: now, elapsed: e, kcal: k, meters: m, hr: h) }
+        let k = kcal, p = pausedTotal
+        WorkoutRescue.save(WorkoutRescue.free) { ActiveWorkout(sport: id, start: s, savedAt: now, elapsed: e, kcal: k, meters: m, hr: h, paused: p) }
     }
 
     private func tickClock() {
@@ -88,6 +102,14 @@ final class WorkoutSession: ObservableObject {
         lastTick = now
         if paused { pausedTotal += dt; return }
         elapsed += dt
+        // Mit Puls: Zonen und Kalorien aus dem Puls. Ohne Puls oder nach einer Lücke: Schätzung über den MET-Wert der Sportart.
+        if let b = WatchManager.current?.bpm, b > 0, dt < 15 {
+            let z = zone(b)
+            if z > 0 { zoneSeconds[z, default: 0] += dt }
+            kcal += PulseMath.kcalPerMin(bpm: b, kg: Double(weight), age: age, male: male) * dt / 60
+        } else {
+            kcal += sport.met * Double(weight) * dt / 3600
+        }
         if now.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
         showLive()
     }
@@ -95,50 +117,47 @@ final class WorkoutSession: ObservableObject {
     /// Vom WatchManager bei jedem Live-Puls aufgerufen
     func add(bpm: Int) {
         guard running, !paused, bpm > 0 else { return }
-        let now = Date()
-        let dt = samples.last.map { min(10, now.timeIntervalSince($0.t)) } ?? 0
-        samples.append(Sample(t: now, v: Double(bpm)))
-        zoneSeconds[zone(bpm), default: 0] += dt
-        // Keytel-Formel (vereinfacht, Mittelwert Mann/Frau), kcal pro Minute
-        let perMin = max(0, (-55.0969 + 0.6309 * Double(bpm) + 0.1988 * Double(weight) + 0.2017 * Double(age)) / 4.184)
-        kcal += perMin * dt / 60
+        samples.append(Sample(t: Date(), v: Double(bpm)))
     }
 
     /// Abbrechen, ohne das Training zu speichern
     func discard() {
         timer?.invalidate(); timer = nil
-        running = false; start = nil
+        running = false; paused = false; start = nil; result = ""
         LiveWorkout.free.end(saved: false)
         WorkoutRescue.clear(WorkoutRescue.free)
     }
 
     func finish(steps: Int?, meters: Double?, notify: Bool) {
+        guard running, let s = start else { return }
+        tickClock()
+        endPause()
+        guard elapsed >= 60 else { discard(); result = "Training verworfen (kürzer als 1 Minute)."; return }
         timer?.invalidate(); timer = nil
-        running = false
-        guard let s = start else { return }
+        running = false; paused = false
         let end = Date()
         let dist: Double? = {
             guard let a = startMeters, let b = meters, b > a else { return nil }
             return b - a
         }()
         let hrSamples = samples
-        if kcal < 1 { kcal = fallbackKcal > 0 ? fallbackKcal : sport.met * Double(weight) * elapsed / 3600 }
-        let energy = kcal, sp = self.sport
+        if fallbackKcal > 0 && kcal < fallbackKcal / 2 { kcal = fallbackKcal }
+        let energy = kcal, sp = self.sport, secs = elapsed, breaks = pauses, off = pausedTotal
         LiveWorkout.free.end(saved: true, elapsed: elapsed, avg: avgHR, kcal: energy)
-        result = "Speichere Training…"
+        result = "Speichere Training …"
         Task { @MainActor in
             // Zuerst in der App speichern, Apple Health danach getrennt
-            WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init))
+            WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init), paused: off)
             WorkoutRescue.clear(WorkoutRescue.free)
             Badges.shared.record(.workout)
-            Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist)
-            Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(end.timeIntervalSince(s)), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
-            XP.shared.workout(minutes: end.timeIntervalSince(s) / 60, meters: dist ?? 0)
-            let mins = Int(self.elapsed / 60)
+            Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist, seconds: secs)
+            Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
+            XP.shared.workout(minutes: secs / 60, meters: dist ?? 0)
+            let mins = Int(secs / 60)
             self.result = "Gespeichert: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
             if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }
             do {
-                try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType)
+                try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType, pauses: breaks)
                 self.result += ". Auch in Apple Health."
             } catch {
                 self.result += ". Apple Health hat es nicht angenommen (\(error.localizedDescription)), in DigiFit ist es gespeichert."
@@ -158,6 +177,10 @@ struct LoggedWorkout: Codable, Identifiable {
     let meters: Double?
     let avgHR: Double?
     let maxHR: Double?
+    /// Pausen in Sekunden (ältere Einträge: nicht aufgezeichnet)
+    var paused: Double?
+    /// Trainingszeit ohne Pausen
+    var seconds: Double { max(0, end.timeIntervalSince(start) - (paused ?? 0)) }
 }
 
 enum WorkoutLog {
@@ -172,9 +195,9 @@ enum WorkoutLog {
     }
     private static var cache: (changed: Date?, day: Date, list: [LoggedWorkout])?
 
-    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?) {
+    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?, paused: Double = 0) {
         var list = all()
-        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR)
+        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR, paused: paused > 0 ? paused : nil)
         guard !list.contains(where: { $0.id == w.id }) else { return }
         list.append(w)
         Storage.save(list, "workouts.json")

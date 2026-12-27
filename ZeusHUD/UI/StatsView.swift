@@ -42,8 +42,8 @@ struct StatsView: View {
     private var sleep: [SleepDay] {
         if fromHealth { return stacked(reader.sleep.map { SleepDay(day: $0.day, stage: $0.stage, hours: $0.hours) }) }
         var out: [Date: [SleepStage: Double]] = [:]
-        for s in w.history.sleep where s.end >= from {
-            out[cal.startOfDay(for: s.end), default: [:]][s.stage, default: 0] += s.end.timeIntervalSince(s.start) / 3600
+        for s in w.history.sleep where s.night >= from {
+            out[s.night, default: [:]][s.stage, default: 0] += s.end.timeIntervalSince(s.start) / 3600
         }
         return stacked(out.flatMap { d, m in m.map { SleepDay(day: d, stage: $0.key, hours: $0.value) } })
     }

@@ -172,7 +172,7 @@ enum DayGoals {
         let cal = Calendar.current, n = NutritionStore.shared, run = RunSession.shared
         let stored = w.demo ? 0 : w.history.steps.filter { cal.isDateInToday($0.t) }.reduce(0) { $0 + $1.steps }
         let steps = max(w.steps ?? 0, stored)
-        var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) / 60 }
+        var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.seconds / 60 }
         if run.running { minutes += run.elapsed / 60 }
         if w.workout.running { minutes += w.workout.elapsed / 60 }
         let ml = n.waterMl(on: Date())
@@ -619,7 +619,7 @@ struct WeekDots: View {
                         Circle().strokeBorder(Palette.text.opacity(now ? 0.85 : 0), lineWidth: 2)
                     }
                     .frame(width: 32, height: 32)
-                    Text(n).font(.system(size: TextScale.f * 11, weight: now ? .bold : .regular)).foregroundColor(now ? Palette.text : Palette.onGlass)
+                    Text(n).font(.system(size: TextScale.f * 12, weight: now ? .bold : .regular)).foregroundColor(now ? Palette.text : Palette.onGlass)
                 }
                 .frame(maxWidth: .infinity)
                 .accessibilityElement(children: .ignore).accessibilityLabel(on ? "\(n): trainiert" : n)

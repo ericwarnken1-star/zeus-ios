@@ -57,7 +57,7 @@ final class Wellness: ObservableObject {
         guard moods.count >= 5 else { return ["Trag ein paar Tage deine Stimmung ein, dann zeigt dir DigiFit Zusammenhänge mit Schlaf und Training."] }
         var out: [String] = []
         func sleepH(_ d: Date) -> Double {
-            h.sleep.filter { $0.stage != .awake && cal.isDate($0.end, inSameDayAs: d) }.reduce(0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
+            h.sleep.filter { $0.stage != .awake && cal.isDate($0.night, inSameDayAs: d) }.reduce(0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
         }
         let good = moods.filter { sleepH($0.date) >= 7 }, bad = moods.filter { let s = sleepH($0.date); return s > 0 && s < 6.5 }
         func avg(_ l: [MoodEntry], _ k: KeyPath<MoodEntry, Int>) -> Double { l.isEmpty ? 0 : Double(l.map { $0[keyPath: k] }.reduce(0, +)) / Double(l.count) }

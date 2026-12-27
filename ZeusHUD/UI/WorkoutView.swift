@@ -78,7 +78,7 @@ struct WorkoutView: View {
                 Text(bpm > 0 ? "\(bpm)" : "--").font(HUDFont.display(64, black: true)).foregroundColor(zc).shadow(color: AppDesign.current.techy ? zc : .clear, radius: 12)
                 Text("BPM").font(HUDFont.display(16)).foregroundColor(Palette.dim)
             }
-            Text(z > 0 ? "Zone \(z) · \(WorkoutSession.zoneNames[z]!)" : "Warte auf Puls").font(HUDFont.mono(13)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(zc)
+            Text(z > 0 ? "Zone \(z) · \(WorkoutSession.zoneNames[z]!)" : bpm > 0 ? "Unter Zone 1" : "Warte auf Puls").font(HUDFont.mono(13)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(zc)
             LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {
                 StatTile(title: "Ø Puls", value: session.avgHR.map(String.init) ?? "--", unit: "", fraction: Double(session.avgHR ?? 0) / Double(session.maxHR))
                 StatTile(title: "Max", value: session.maxSeen.map(String.init) ?? "--", unit: "", fraction: Double(session.maxSeen ?? 0) / Double(session.maxHR))
@@ -105,6 +105,8 @@ struct WorkoutView: View {
                 Button("Beenden & speichern") { session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
                     .buttonStyle(HUDButtonStyle(filled: true))
             }
+            AskButton(title: "Training verwerfen?", text: "Das laufende Training wird nicht gespeichert.", yes: "Verwerfen") { session.discard() } label: { Text("Verwerfen") }
+                .buttonStyle(HUDButtonStyle())
         }
     }
 

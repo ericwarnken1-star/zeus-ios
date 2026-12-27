@@ -211,7 +211,7 @@ final class FluseloBuddy: ObservableObject {
     func day(_ w: WatchManager, _ scores: DayScores) -> FluseloDay {
         let cal = Calendar.current, now = Date(), run = RunSession.shared, goal = StepGoal.value
         let stored = w.demo ? 0 : w.history.steps.filter { cal.isDateInToday($0.t) }.reduce(0) { $0 + $1.steps }
-        var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) / 60 }
+        var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.seconds / 60 }
         if run.running { minutes += run.elapsed / 60 }
         if w.workout.running { minutes += w.workout.elapsed / 60 }
         let c = cal.dateComponents([.hour, .minute], from: now)
@@ -225,7 +225,7 @@ final class FluseloBuddy: ObservableObject {
     private func week(_ h: HistoryData, _ goal: Int, _ now: Date) -> [Double]? {
         let key = WeekKey(day: Calendar.current.startOfDay(for: now), goal: goal, blocks: h.steps.count, last: h.steps.last?.t, log: Storage.modified("workouts.json"), badges: Badges.shared.total(.workout))
         if let c = weekCache, c.key == key { return c.week }
-        let list = WorkoutLog.all().map { ($0.start, Int($0.end.timeIntervalSince($0.start) / 60)) }
+        let list = WorkoutLog.all().map { ($0.start, Int($0.seconds / 60)) }
         let v = FluseloRules.week(steps: h.steps.map { ($0.t, $0.steps) }, workouts: list, stepGoal: goal, now: now) { Badges.shared.has(.workout, on: $0) }
         weekCache = (key, v)
         return v

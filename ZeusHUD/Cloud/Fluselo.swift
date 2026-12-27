@@ -35,12 +35,12 @@ struct FluseloLinkView: View {
                         status
                         if let l = link, l.created != nil {
                             Button("Verbindung trennen") { Task { await revoke() } }.buttonStyle(HUDButtonStyle(active: true))
-                            Button("Neuen Code erzeugen") { Task { await connect() } }.buttonStyle(HUDButtonStyle())
+                            Button("Neuen Code erzeugen") { askConnect() }.buttonStyle(HUDButtonStyle())
                         } else {
                             Toggle(isOn: $consent) {
                                 Text("Ich bin einverstanden, dass Fluselo diese Tageszusammenfassung abrufen darf.").font(HUDFont.body(15))
                             }.tint(pal.accent)
-                            Button(busy ? "…" : "Mit Fluselo verbinden") { Task { await connect() } }
+                            Button(busy ? "…" : "Mit Fluselo verbinden") { askConnect() }
                                 .buttonStyle(HUDButtonStyle(filled: true)).disabled(!consent || busy)
                         }
                         if !code.isEmpty {
@@ -48,6 +48,8 @@ struct FluseloLinkView: View {
                                 VStack(alignment: .leading, spacing: 6) {
                                     Label2(text: "Verknüpfungs-Code (nur einmal sichtbar)")
                                     Text(code).font(HUDFont.mono(11)).textSelection(.enabled)
+                                    Text("Derselbe Code gilt auch für unsere App „Die Zentrale“. Wer ihn hat, kann die Zusammenfassung lesen. Gib ihn deshalb nur in diesen beiden Apps ein.")
+                                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                                     Button("Code kopieren") { UIPasteboard.general.string = code; msg = "Code kopiert. Füge ihn in Fluselo ein (Profil › DigiFit)." }
                                         .buttonStyle(HUDButtonStyle())
                                 }
@@ -75,7 +77,7 @@ struct FluseloLinkView: View {
                 Label2(text: "Status")
                 if !checked { ProgressView().tint(pal.accent) }
                 else if let l = link, let c = l.created {
-                    Text("✅ Verbunden seit \(c.formatted(.dateTime.day().month().year()))").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)
+                    Label("Verbunden seit \(c.formatted(.dateTime.day().month().year()))", systemImage: "checkmark.circle.fill").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)
                     Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Fluselo hat noch nicht abgerufen.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 } else {
@@ -89,9 +91,14 @@ struct FluseloLinkView: View {
         defer { checked = true }
         guard cloud.loggedIn,
               let d = try? await cloud.raw("/rest/v1/app_links?app=eq.wusel&revoked_at=is.null&select=created_at,last_used_at&order=created_at.desc&limit=1"),
-              let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]], let r = rows.first else { link = nil; return }
+              let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]] else { link = nil; return }
+        UserDefaults.standard.set(!rows.isEmpty, forKey: "cloud.fluselo")
+        guard let r = rows.first else { link = nil; return }
         link = ((r["created_at"] as? String).flatMap(Social.date), (r["last_used_at"] as? String).flatMap(Social.date))
     }
+
+    /// Ohne gespeicherte Werte hätte Fluselo nichts zum Lesen, deshalb zuerst die Einwilligung dafür
+    private func askConnect() { Consent.shared.withHealth { Task { await connect() } } }
 
     private func connect() async {
         busy = true; defer { busy = false }
@@ -102,6 +109,9 @@ struct FluseloLinkView: View {
             guard let tok, tok.hasPrefix("dfl_") else { msg = "Unerwartete Antwort vom Server."; return }
             code = tok
             msg = "Verbunden."
+            UserDefaults.standard.set(true, forKey: "cloud.fluselo")
+            // Werte gleich mitsichern, damit Fluselo sofort etwas zum Lesen hat
+            if let w = WatchManager.current { Task { await cloud.sync(history: w.history, live: w.live) } }
             let base = fluseloURL.trimmingCharacters(in: .whitespaces)
             if base.hasPrefix("https://"), let u = URL(string: base.replacingOccurrences(of: "#.*$", with: "", options: .regularExpression) + "#digifit=" + tok) {
                 await UIApplication.shared.open(u)
@@ -116,6 +126,7 @@ struct FluseloLinkView: View {
         do {
             _ = try await cloud.raw("/rest/v1/rpc/revoke_app_link", method: "POST", body: ["p_app": "wusel"])
             try? await MealShare.shared.stop()
+            UserDefaults.standard.set(false, forKey: "cloud.fluselo")
             code = ""; msg = "Getrennt. Fluselo bekommt keine Werte mehr."
         } catch {
             msg = "Trennen hat nicht geklappt, Fluselo kann noch lesen: \(error.localizedDescription)"

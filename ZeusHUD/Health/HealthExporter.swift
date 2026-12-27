@@ -67,7 +67,7 @@ final class HealthExporter {
 
     /// Speichert ein Training aus dem Trainings-Modus als Workout.
     func saveWorkout(kind: HKWorkoutActivityType, start: Date, end: Date, kcal: Double, meters: Double?, hr: [Sample], route: [CLLocation] = [],
-                     distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning) async throws {
+                     distanceType: HKQuantityTypeIdentifier? = .distanceWalkingRunning, pauses: [DateInterval] = []) async throws {
         try await requestAuthorization()
         let conf = HKWorkoutConfiguration()
         conf.activityType = kind
@@ -79,6 +79,12 @@ final class HealthExporter {
         if kcal > 0 { samples.append(quantity(.activeEnergyBurned, .kilocalorie(), kcal, start, end, kind: "wkcal")) }
         if let meters, meters > 0, let dt = distanceType { samples.append(quantity(dt, .meter(), meters, start, end, kind: "wdist")) }
         if !samples.isEmpty { try await builder.addSamples(samples) }
+        // Pausen mitgeben, sonst zählt Apple Health sie zur Trainingszeit
+        let events = pauses.filter { $0.start >= start && $0.end <= end && $0.duration >= 1 }.flatMap {
+            [HKWorkoutEvent(type: .pause, dateInterval: DateInterval(start: $0.start, duration: 0), metadata: nil),
+             HKWorkoutEvent(type: .resume, dateInterval: DateInterval(start: $0.end, duration: 0), metadata: nil)]
+        }
+        if !events.isEmpty { try? await builder.addWorkoutEvents(events) }
         try await builder.endCollection(at: end)
         let workout = try await builder.finishWorkout()
         if let workout, !route.isEmpty {

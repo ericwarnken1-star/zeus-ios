@@ -694,7 +694,7 @@ struct HeartWidget: View {
             IconChip(symbol: sym, color: Hue.of(c, pal), size: 26)
             VStack(alignment: .leading, spacing: 0) {
                 Text(v).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
-                Text(l).font(.system(size: TextScale.f * 11)).foregroundColor(Palette.onGlass)
+                Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
             }
             .lineLimit(1).minimumScaleFactor(0.7)
         }
@@ -705,7 +705,7 @@ struct HeartWidget: View {
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
             Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text)
-            Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.onGlass)
+            Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
         }
     }
 
@@ -932,8 +932,8 @@ struct WidgetTile: View {
     }
 
     private var lastNight: [SleepSegment]? {
-        // Dieselbe Nacht wie bei der Stundenzahl (`Recovery.compute`): alles, was heute geendet hat
-        let s = w.history.sleep.filter { Calendar.current.isDateInToday($0.end) }
+        // Dieselbe Nacht wie bei der Stundenzahl (`Recovery.compute`)
+        let s = w.lastNight
         return s.isEmpty ? nil : s
     }
 

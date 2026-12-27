@@ -25,6 +25,8 @@ struct ActiveWorkout: Codable {
     var route: [Point] = []
     var splits: [TimeInterval] = []
     var live = false
+    /// Pausen in Sekunden (fehlt bei älteren Zwischenständen)
+    var paused: TimeInterval?
 }
 
 /// Sichert laufende Trainings alle 30 Sekunden. Beendet iOS die App mittendrin,
@@ -58,7 +60,7 @@ enum WorkoutRescue {
         // Zu kurz, oder beim Beenden schon gespeichert und nur die Datei blieb liegen
         guard a.elapsed > 30, !WorkoutLog.all().contains(where: { $0.kind == a.sport && Int($0.start.timeIntervalSince1970) == Int(a.start.timeIntervalSince1970) }) else { return nil }
         let hrs = a.hr.map(\.v), sp = Sports.by(a.sport)
-        WorkoutLog.add(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters, avgHR: average(hrs), maxHR: hrs.max())
+        WorkoutLog.add(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters, avgHR: average(hrs), maxHR: hrs.max(), paused: a.paused ?? 0)
         Badges.shared.record(.workout)
         XP.shared.workout(minutes: a.elapsed / 60, meters: a.meters ?? 0)
         if name == gps { Records.shared.noteRun(meters: a.meters ?? 0, seconds: a.elapsed, splits: a.splits) }
@@ -75,7 +77,7 @@ enum WorkoutRescue {
             let hrs = a.hr.map(\.v), avg = average(hrs), sp = Sports.by(a.sport)
             if a.live { Cloud.shared.stopLive() }
             Cloud.shared.uploadWorkout(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal,
-                                       avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: a.meters)
+                                       avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: a.meters, seconds: a.elapsed)
             Cloud.shared.postToFeed(sport: a.sport, title: sp.name, start: a.start, seconds: Int(a.elapsed), meters: a.meters, kcal: a.kcal, avgHR: avg)
             try? await HealthExporter.shared.saveWorkout(kind: sp.hk, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters,
                                                          hr: a.hr, route: a.route.map(\.location), distanceType: sp.distanceType)

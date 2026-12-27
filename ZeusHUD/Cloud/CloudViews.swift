@@ -29,11 +29,17 @@ struct AccountView: View {
                     if cloud.loggedIn { loggedInContent } else { loginPanel }
                     if cloud.busy { ProgressView().tint(pal.accent) }
                     if !cloud.status.isEmpty { Text(cloud.status).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                    Text("Deine Daten liegen verschlüsselt übertragen auf deinem eigenen Server (EU). Freunde sehen nur Summen für die Rangliste, nie deine einzelnen Messwerte.")
+                    Text("Deine Daten liegen auf dem DigiFit-Server in der EU und werden verschlüsselt übertragen. Freunde sehen nur Summen für die Rangliste, Fluselo nur eine Tageszusammenfassung, nie deine einzelnen Messwerte.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 }
                 .padding(16)
             }
+        }
+        .alert("Anderes Konto", isPresented: $cloud.accountSwitch) {
+            Button("Nur neue") { cloud.takeOldData(false); Task { await secure() } }
+            Button("Alles übernehmen") { cloud.takeOldData(true); Task { await secure() } }
+        } message: {
+            Text("Auf diesem iPhone war zuletzt ein anderes Konto angemeldet. Die Messwerte, Trainings und Mahlzeiten hier können von dieser Person stammen. Sollen sie auch in dieses Konto gesichert werden? Mit „Nur neue“ sichert die App nur, was ab jetzt dazukommt.")
         }
         .task {
             if cloud.loggedIn {
@@ -59,7 +65,7 @@ struct AccountView: View {
                     Button("Registrieren") { Task { await cloud.signUp(email: email, password: password); await afterLogin() } }
                         .buttonStyle(HUDButtonStyle())
                 }
-                .disabled(email.isEmpty || password.count < 6 || cloud.busy)
+                .disabled(!email.contains("@") || password.count < 6 || cloud.busy)
                 Button("Passwort vergessen?") { Task { await cloud.resetPassword(email: email) } }
                     .buttonStyle(HUDButtonStyle()).disabled(!email.contains("@") || cloud.busy)
                 Text("Mit Konto kannst du den KI-Coach nutzen und mit Pro deine Daten sichern, Freunde hinzufügen und in Ranglisten antreten. Mit der Registrierung akzeptierst du die AGB und hast die Datenschutzerklärung gelesen.")
@@ -74,12 +80,21 @@ struct AccountView: View {
         await Pro.shared.refresh()
         await Moderation.shared.load()
         await Consent.shared.syncWithServer()
-        Consent.shared.askHealthIfNeeded()
         username = cloud.profile?.username ?? ""
         displayName = cloud.profile?.display_name ?? ""
-        await cloud.sync(history: w.history, live: w.live, full: true)
         await cloud.loadFriends()
         await loadRanks()
+        // Nach einem Kontowechsel erst fragen, wem die Daten auf diesem iPhone gehören
+        if !cloud.accountSwitch { await secure() }
+    }
+
+    /// Nach dem Anmelden: Einwilligung klären, dann alles sichern
+    private func secure() async {
+        let w = w
+        if Consent.shared.health { await cloud.sync(history: w.history, live: w.live, full: true) }
+        else if !Consent.shared.healthAsked {
+            Consent.shared.withHealth { Task { await Cloud.shared.sync(history: w.history, live: w.live, full: true) } }
+        }
     }
 
     @ViewBuilder private var loggedInContent: some View {
@@ -99,6 +114,8 @@ struct AccountView: View {
                     Button("Jetzt sichern") { Task { await cloud.sync(history: w.history, live: w.live) } }.buttonStyle(HUDButtonStyle(filled: true))
                     Button("Abmelden") { cloud.signOut() }.buttonStyle(HUDButtonStyle())
                 }
+                Text("Blutdruck-Tagebuch, Laborwerte, Medikamente, Stimmung und Rezepte sind dort nicht dabei. Die nimmst du mit „Umzug aufs neue iPhone“ mit.")
+                    .font(HUDFont.body(13)).foregroundColor(Palette.dim)
             }
         }
         if cloud.profile?.username == nil {
@@ -155,7 +172,7 @@ struct AccountView: View {
         switch metric {
         case "workout_minutes": return "\(Int(v)) min"
         case "kcal": return "\(Int(v)) kcal"
-        default: return Int(v).formatted()
+        default: return Int(v).formatted(.number.locale(german))
         }
     }
 
@@ -239,7 +256,7 @@ struct CoachTab: View {
                         VStack(alignment: .leading, spacing: 10) {
                             if messages.isEmpty { intro }
                             ForEach(messages) { m in bubble(m).id(m.id) }
-                            if sending { HStack { ProgressView().tint(pal.accent); Text("Coach denkt nach…").font(HUDFont.body(14)).foregroundColor(Palette.dim) }.id("typing") }
+                            if sending { HStack { ProgressView().tint(pal.accent); Text("Coach denkt nach …").font(HUDFont.body(14)).foregroundColor(Palette.dim) }.id("typing") }
                             if !error.isEmpty { Text(error).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                         }
                     }
@@ -251,7 +268,7 @@ struct CoachTab: View {
                     Button("Anmelden, um den Coach zu nutzen") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                 } else {
                     HStack {
-                        TextField("Frag deinen Coach…", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(HUDFieldStyle())
+                        TextField("Frag deinen Coach …", text: $input, axis: .vertical).lineLimit(1...4).textFieldStyle(HUDFieldStyle())
                         Button("Senden") { send(input) }.buttonStyle(HUDButtonStyle(filled: true)).frame(width: 100)
                             .disabled(input.trimmingCharacters(in: .whitespaces).isEmpty || sending)
                     }
@@ -307,8 +324,11 @@ struct CoachTab: View {
 
     private func send(_ q: String) {
         guard !q.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, !store.sending else { return }
-        input = ""
-        store.send(q, context: CoachContext.build(w))
+        // Fragt beim ersten Mal nach der Einwilligung und schickt die Frage danach gleich los
+        Consent.shared.withAI {
+            input = ""
+            store.send(q, context: CoachContext.build(w))
+        }
     }
 }
 
@@ -336,11 +356,15 @@ enum CoachContext {
         for i in (0..<7).reversed() {
             let day = cal.date(byAdding: .day, value: -i, to: cal.startOfDay(for: Date()))!
             let steps = w.history.steps.filter { cal.isDate($0.t, inSameDayAs: day) }.reduce(0) { $0 + $1.steps }
-            let sleep = w.history.sleep.filter { $0.stage != .awake && cal.isDate($0.end, inSameDayAs: day) }.reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
+            let sleep = w.history.sleep.filter { $0.stage != .awake && $0.night == day }.reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
             let kcal = n.totals(on: day).kcal
             lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(String(format: "%.1f", sleep)) h Schlaf, \(Int(kcal)) kcal gegessen")
         }
         out.append("Letzte 7 Tage:\n" + lines.joined(separator: "\n"))
+        let recent = WorkoutLog.all().filter { $0.start > cal.startOfDay(for: Date()).addingTimeInterval(-14 * 86_400) }
+        if !recent.isEmpty {
+            out.append("Trainings letzte 14 Tage: " + recent.suffix(20).map { "\($0.start.formatted(.dateTime.day().month().locale(german))) \(Sports.by($0.kind).name) \(Int($0.seconds / 60)) min" }.joined(separator: "; "))
+        }
         let t = n.totals(on: Date())
         out.append(String(format: "Heute gegessen: %.0f kcal, Protein %.0f g (Ziel %.0f g), KH %.0f g, Fett %.0f g, Wasser %.0f ml", t.kcal, t.protein, n.proteinGoal, t.carbs, t.fat, n.waterMl(on: Date())))
         let b = Badges.shared

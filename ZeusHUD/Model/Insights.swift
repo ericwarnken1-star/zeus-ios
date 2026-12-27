@@ -31,7 +31,7 @@ enum InsightEngine {
         var d = DailyInput()
         for b in h.steps { d.steps[cal.startOfDay(for: b.t), default: 0] += Double(b.steps) }
         for s in h.sleep {
-            let night = cal.startOfDay(for: s.end), hrs = s.end.timeIntervalSince(s.start) / 3600
+            let night = s.night, hrs = s.end.timeIntervalSince(s.start) / 3600
             switch s.stage {
             case .awake: d.awakeHours[night, default: 0] += hrs
             default:

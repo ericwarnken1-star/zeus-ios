@@ -411,7 +411,7 @@ private struct MenuCard: View {
                 ForEach(Array(v.week.enumerated()), id: \.offset) { i, x in
                     VStack(spacing: 3) {
                         RoundedRectangle(cornerRadius: 5).fill(color.opacity(i == v.week.count - 1 ? 1 : 0.5)).frame(height: max(4, (height - 17) * CGFloat(x / top)))
-                        Text(Self.day(v.week.count - 1 - i)).font(.system(size: 11)).foregroundColor(Palette.dim).frame(height: 14)
+                        Text(Self.day(v.week.count - 1 - i)).font(.system(size: 12)).foregroundColor(Palette.dim).frame(height: 14)
                     }.frame(maxWidth: .infinity)
                 }
             }.frame(height: height, alignment: .bottom)

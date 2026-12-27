@@ -24,6 +24,10 @@ struct SleepSegment: Codable, Hashable {
     var end: Date
     var stage: SleepStage
     var t: Date { start }
+    /// Tag, zu dem diese Nacht gehört: der, an dem man aufwacht. Plus 6 Stunden, damit Abschnitte vor Mitternacht
+    /// zur selben Nacht zählen (wie auf Android).
+    var night: Date { Self.night(end) }
+    static func night(_ end: Date) -> Date { Calendar.current.startOfDay(for: end.addingTimeInterval(6 * 3600)) }
 }
 
 struct WatchAlarm: Codable, Hashable, Identifiable {

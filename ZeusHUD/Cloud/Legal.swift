@@ -79,7 +79,10 @@ final class Consent: ObservableObject {
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
     var health: Bool {
         get { d.bool(forKey: "consent.health.\(uid)") }
-        set { setLocal("health", newValue); d.set(true, forKey: "consent.health.asked.\(uid)"); report("health", newValue) }
+        set { setLocal("health", newValue); d.set(true, forKey: "consent.health.asked.\(uid)")
+            if !newValue { RunSession.shared.shareLive = false }   // Standort und Puls sofort nicht mehr live
+            report("health", newValue)
+        }
     }
     /// Daten an Anthropic (USA) für Coach, Pläne, Fotos
     var ai: Bool {
@@ -119,7 +122,7 @@ final class Consent: ObservableObject {
         for k in ["health", "ai"] {
             let local = k == "ai" ? ai : health
             if let latest = rows.first(where: { $0["kind"] as? String == k }), let g = latest["granted"] as? Bool {
-                if !g && local { setLocal(k, false) }              // auf einem anderen Gerät widerrufen
+                if !g && local { setLocal(k, false); if k == "health" { RunSession.shared.shareLive = false } }   // auf einem anderen Gerät widerrufen
                 if g && !local && k == "health" { d.set(true, forKey: "consent.health.asked.\(uid)") }
             } else if local {
                 report(k, true)                                    // früher erteilt: einmal nachmelden
@@ -168,6 +171,21 @@ final class Consent: ObservableObject {
         ask = .ai
         return false
     }
+
+    /// Was nach der Zustimmung weitergehen soll
+    private var pending: (kind: Kind, then: () -> Void)?
+
+    /// Fragt wenn nötig nach und macht nach der Zustimmung gleich weiter
+    func withAI(_ then: @escaping () -> Void) {
+        if ai || Screenshots.active { then() } else { pending = (.ai, then); ask = .ai }
+    }
+    func withHealth(_ then: @escaping () -> Void) {
+        if health || Screenshots.active { then() } else { pending = (.health, then); ask = .health }
+    }
+    fileprivate func answered(_ kind: Kind, _ yes: Bool) {
+        let p = pending; pending = nil
+        if yes, let p, p.kind == kind { p.then() }
+    }
 }
 
 struct ConsentSheet: View {
@@ -184,13 +202,13 @@ struct ConsentSheet: View {
                 VStack(alignment: .leading, spacing: 14) {
                     Image(systemName: kind == .health ? "lock.shield.fill" : "sparkles")
                         .font(.system(size: 44)).foregroundColor(pal.accent).padding(.top, 20)
-                    Text(kind == .health ? "Gesundheitsdaten sichern" : "KI-Coach nutzen")
+                    Text(kind == .health ? "Gesundheitsdaten sichern" : "KI-Funktionen nutzen")
                         .font(HUDFont.display(22, black: true)).foregroundColor(Palette.text)
                     Text(kind == .health ? healthText : aiText).font(HUDFont.body(15)).foregroundColor(Palette.text)
                     Toggle(isOn: $checked) {
                         Text(kind == .health
                              ? "Ich willige ein, dass DigiFit meine Gesundheitsdaten auf dem DigiFit-Server in der EU speichert: Puls, Ruhepuls, SpO₂, Stress, Atemfrequenz, Blutdruck, Schlaf, Schritte, Distanz, Kalorien und Trainings. Mit der automatischen Sicherung auch Kraft-Logbuch, Trainingspläne, Essen, Wasser, Gewicht, Ziele und Fasten. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte und Blutzucker werden nie hochgeladen."
-                             : "Ich willige ein, dass meine Fragen, Fotos und zusammengefassten Gesundheitswerte zur Beantwortung an Anthropic in den USA übermittelt werden.")
+                             : "Ich willige ein, dass DigiFit diese Angaben, auch Gesundheitsdaten, zur Beantwortung an Anthropic in den USA übermittelt.")
                             .font(HUDFont.body(14, bold: true))
                     }
                     .tint(pal.accent)
@@ -200,12 +218,12 @@ struct ConsentSheet: View {
                     Button("Zustimmen") {
                         if kind == .health { consent.health = true } else { consent.ai = true }
                         // Zustimmung zuerst melden, dann geht der erste Upload bzw. die erste KI-Anfrage los
-                        Task { await consent.sendPending(kind.rawValue); dismiss() }
+                        Task { await consent.sendPending(kind.rawValue); dismiss(); consent.answered(kind, true) }
                     }
                     .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
                     Button("Nicht jetzt") {
                         if kind == .health { consent.health = false } else { consent.ai = false }
-                        dismiss()
+                        dismiss(); consent.answered(kind, false)
                     }
                     .buttonStyle(HUDButtonStyle())
                 }
@@ -219,7 +237,19 @@ struct ConsentSheet: View {
         "Für Sicherung, Freunde, Ranglisten und Fluselo werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte und Blutzucker werden nie hochgeladen."
     }
     private var aiText: String {
-        "Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine gewählten Supermarkt-Ketten, was bald aufgebraucht werden soll, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen, dein Alter und deine Trainings-Vorlieben samt dem, was du schonen möchtest, oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+        """
+        Coach, Trainingsplan, Essensplan und die Fotos von Essen, Fitnessgeräten und Prospekten beantwortet die KI Claude. Dafür gehen an Anthropic in den USA immer nur die Angaben für die Funktion, die du gerade nutzt:
+
+        • Coach: deine Nachrichten und eine Zusammenfassung deiner Werte, zum Beispiel Alter, Gewicht, Tagesform, Schlaf, Puls, Schritte, Essen und Training
+
+        • Trainingsplan: dein Ziel, deine Vorlieben, was du schonen möchtest, dein Wunsch, dein Alter und dieselbe Zusammenfassung
+
+        • Essensplan: deine Vorlieben und Unverträglichkeiten, dein Kalorien- und Eiweißziel, vorhandene Zutaten und was bald aufgebraucht werden soll
+
+        • Fotos: das Foto, beim Prospekt auch deine Supermarkt-Ketten
+
+        Darunter sind Gesundheitsdaten. Blutdruck-Tagebuch, Laborwerte, Blutzucker, Medikamente, Stimmung und Zyklus schickt DigiFit nie an die KI. Anthropic nutzt die Daten nicht zum Training der KI und kann sie bis zu 30 Tage speichern, bei Verdacht auf Missbrauch auch länger. Die Antworten können falsch sein und ersetzen keine ärztliche Beratung.
+        """
     }
 }
 
@@ -267,7 +297,7 @@ struct PrivacyView: View {
                                     Text("Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
-                            Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")
+                            Text("Nach dem Widerruf lädt DigiFit nichts mehr hoch. Was schon auf dem Server liegt, löschst du weiter unten mit „Gesundheitsdaten löschen“.")
                                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                         }
                     }
@@ -367,8 +397,10 @@ final class Moderation: ObservableObject {
         guard Cloud.shared.loggedIn,
               let d = try? await Cloud.shared.raw("/rest/v1/user_blocks?select=blocked"),
               let rows = try? JSONDecoder().decode([[String: String]].self, from: d) else { return }
-        blocked = Set(rows.compactMap { $0["blocked"] })
+        blocked = Set(rows.compactMap { $0["blocked"] }).union(unsent)
         save()
+        // Sperren, die ohne Netz nicht beim Server ankamen, nachsenden
+        for u in unsent where (try? await Cloud.shared.raw("/rest/v1/rpc/block_user", method: "POST", body: ["u": u])) != nil { unsent.remove(u) }
     }
 
     func block(_ uid: String) async {
@@ -376,13 +408,16 @@ final class Moderation: ObservableObject {
         do {
             _ = try await Cloud.shared.raw("/rest/v1/rpc/block_user", method: "POST", body: ["u": uid])
             Router.shared.flash("Nutzer blockiert")
-        } catch { Router.shared.flash("Blockieren ging nicht: \(error.localizedDescription)") }
+        } catch {
+            unsent.insert(uid)
+            Router.shared.flash("Auf diesem iPhone blockiert. Der Server war nicht erreichbar, die Sperre wird nachgesendet.")
+        }
     }
 
     func unblock(_ uid: String) async {
         do {
             _ = try await Cloud.shared.raw("/rest/v1/rpc/unblock_user", method: "POST", body: ["u": uid])
-            blocked.remove(uid); save()
+            blocked.remove(uid); unsent.remove(uid); save()
             Router.shared.flash("Blockierung aufgehoben")
         } catch { Router.shared.flash("Aufheben ging nicht: \(error.localizedDescription)") }
     }
@@ -396,7 +431,13 @@ final class Moderation: ObservableObject {
         } catch { Router.shared.flash("Melden ging nicht: \(error.localizedDescription)") }
     }
 
-    func reset() { blocked = []; save() }
+    func reset() { blocked = []; unsent = []; save() }
+
+    /// Noch nicht beim Server angekommene Sperren
+    private var unsent: Set<String> {
+        get { Set(UserDefaults.standard.stringArray(forKey: "blocked.users.unsent") ?? []) }
+        set { UserDefaults.standard.set(Array(newValue), forKey: "blocked.users.unsent") }
+    }
 
     private func save() { UserDefaults.standard.set(Array(blocked), forKey: "blocked.users") }
 }

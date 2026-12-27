@@ -65,7 +65,7 @@ enum Recovery {
         var d = DayScores()
         let today = cal.startOfDay(for: Date())
         // Schlaf: Nacht, die heute endet
-        let nights = Dictionary(grouping: h.sleep) { cal.startOfDay(for: $0.end) }
+        let nights = Dictionary(grouping: h.sleep, by: \.night)
         let beds = nights.filter { $0.key < today && $0.key > today.addingTimeInterval(-14 * 86_400) }
             .compactMap { $0.value.filter { $0.stage != .awake }.map(\.start).min() }.map(minutes)
         let usualBed = beds.count >= 3 ? beds.reduce(0, +) / Double(beds.count) : nil

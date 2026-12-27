@@ -27,6 +27,14 @@ final class Cloud: ObservableObject {
 
     var loggedIn: Bool { session != nil }
 
+    /// Vorher war ein anderes Konto angemeldet: erst fragen, ob ältere Daten von diesem iPhone in das neue Konto sollen
+    @Published var accountSwitch = false
+
+    private init() { if let uid = session?.userID { UserDefaults.standard.set(uid, forKey: "cloud.lastUser") } }
+
+    /// Hochladen dürfen Pro und wer Fluselo verbunden hat, immer nur mit Einwilligung
+    private var uploadPaid: Bool { Pro.shared.isPro || UserDefaults.standard.bool(forKey: "cloud.fluselo") }
+
     // MARK: HTTP
 
     struct CloudError: LocalizedError { let message: String; var code: Int = 0; var errorDescription: String? { message } }
@@ -38,6 +46,19 @@ final class Cloud: ObservableObject {
             throw CloudError(message: "Bitte zuerst der Übermittlung an Anthropic zustimmen.")
         }
         if auth { try await refreshIfNeeded() }
+        let used = session?.access
+        do { return try await send(path, method: method, body: body, auth: auth, headers: headers) } catch let e as CloudError where e.code == 401 && auth && session != nil && path.hasPrefix("/rest") {
+            // Ein einzelnes 401 meldet nicht gleich ab: erst die Anmeldung erneuern und einmal wiederholen
+            try await refreshIfNeeded(rejected: used)
+            do { return try await send(path, method: method, body: body, auth: auth, headers: headers) } catch let e2 as CloudError where e2.code == 401 {
+                expired()
+                throw e2
+            }
+        }
+    }
+
+    private func send(_ path: String, method: String, body: Data?, auth: Bool, headers: [String: String]) async throws -> Data {
+        let ai = path.hasPrefix("/functions/v1/coach") || path == "/functions/v1/angebote"
         var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
         r.httpMethod = method
         r.timeoutInterval = ["/functions/v1/coach-essen", "/functions/v1/coach-training", "/functions/v1/angebote"].contains(path) ? 160 : 60 // ein ganzer Plan oder Prospekt braucht länger
@@ -46,13 +67,15 @@ final class Cloud: ObservableObject {
         if auth, let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }
         headers.forEach { r.setValue($0.value, forHTTPHeaderField: $0.key) }
         r.httpBody = body
-        let (data, resp) = try await URLSession.shared.data(for: r)
+        let data: Data, resp: URLResponse
+        do { (data, resp) = try await URLSession.shared.data(for: r) } catch let e as URLError where e.code != .cancelled {
+            throw CloudError(message: e.code == .timedOut ? "Der Server antwortet gerade nicht. Bitte später noch einmal versuchen." : "Keine Verbindung zum Server. Ist Internet an?")
+        }
         let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
         guard (200..<300).contains(code) else {
             let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
             let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
                 ?? (obj?["message"] as? String) ?? "Serverfehler \(code)"
-            if code == 401 && auth && path.hasPrefix("/rest") { session = nil; Keychain.save(nil) }
             if code == 429 && ai {
                 let lim = (obj?["limit"] as? Int) ?? (Pro.shared.isPro ? Pro.proCoachPerDay : Pro.freeCoachPerDay)
                 Pro.shared.coachLimitReached()
@@ -102,14 +125,29 @@ final class Cloud: ObservableObject {
             throw CloudError(message: "Unerwartete Antwort vom Server")
         }
         let exp = (o["expires_in"] as? Double) ?? 3600
+        let d = UserDefaults.standard
+        if let last = d.string(forKey: "cloud.lastUser"), last != id, d.object(forKey: "cloud.uploadFrom.\(id)") == nil {
+            // Anderes Konto als zuletzt: ältere Daten auf dem iPhone erst nach Rückfrage in dieses Konto
+            d.set(Date(), forKey: "cloud.uploadFrom.\(id)")
+            accountSwitch = true
+        }
+        d.set(id, forKey: "cloud.lastUser")
         session = Session(access: access, refresh: refresh, expires: Date().addingTimeInterval(exp - 60), userID: id, email: user["email"] as? String ?? "")
         Keychain.save(session)
         lastSync = UserDefaults.standard.object(forKey: "cloud.lastSync.\(id)") as? Date
     }
 
+    /// Antwort auf die Kontowechsel-Frage: ja = auch ältere Daten von diesem iPhone in dieses Konto sichern
+    func takeOldData(_ yes: Bool) {
+        accountSwitch = false
+        if yes, let uid = session?.userID { UserDefaults.standard.set(Date.distantPast, forKey: "cloud.uploadFrom.\(uid)") }
+    }
+
+    private static func trim(_ s: String) -> String { s.trimmingCharacters(in: .whitespacesAndNewlines) }
+
     func signUp(email: String, password: String) async {
         await run {
-            let d = try await self.request("/auth/v1/signup", method: "POST", body: self.json(["email": email, "password": password]), auth: false)
+            let d = try await self.request("/auth/v1/signup", method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
             if (try? self.takeSession(d)) != nil {
                 self.status = "Konto erstellt und angemeldet."
                 await self.loadProfile()
@@ -121,7 +159,7 @@ final class Cloud: ObservableObject {
 
     func signIn(email: String, password: String) async {
         await run {
-            let d = try await self.request("/auth/v1/token?grant_type=password", method: "POST", body: self.json(["email": email, "password": password]), auth: false)
+            let d = try await self.request("/auth/v1/token?grant_type=password", method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
             try self.takeSession(d)
             self.status = "Angemeldet."
             await self.loadProfile()
@@ -131,17 +169,23 @@ final class Cloud: ObservableObject {
     /// „Passwort vergessen“: Supabase schickt einen Link zum Zurücksetzen
     func resetPassword(email: String) async {
         await run {
-            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fpasswort.html", method: "POST", body: self.json(["email": email]), auth: false)
+            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fpasswort.html", method: "POST", body: self.json(["email": Self.trim(email)]), auth: false)
             self.status = "Wenn es ein Konto mit dieser E-Mail gibt, kommt gleich ein Link zum Zurücksetzen des Passworts."
         }
     }
 
     func signOut() {
         if let s = session {
-            var r = URLRequest(url: URL(string: "/auth/v1/logout", relativeTo: Self.url)!)
-            r.httpMethod = "POST"; r.setValue(Self.anonKey, forHTTPHeaderField: "apikey"); r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization")
-            URLSession.shared.dataTask(with: r).resume()
+            let h = ["Authorization": "Bearer \(s.access)"]
+            Task {
+                // Laufendes „Live mit Freunden“ beenden, bevor die Anmeldung weg ist
+                _ = try? await self.send("/rest/v1/live_positions?user_id=eq.\(s.userID)", method: "DELETE", body: nil, auth: false, headers: h)
+                _ = try? await self.send("/auth/v1/logout", method: "POST", body: nil, auth: false, headers: h)
+            }
         }
+        RunSession.shared.shareLive = false
+        UserDefaults.standard.removeObject(forKey: "cloud.fluselo")
+        accountSwitch = false
         session = nil; profile = nil; friends = []; lastSync = nil
         Keychain.save(nil)
         Pro.shared.clear()
@@ -149,17 +193,40 @@ final class Cloud: ObservableObject {
         status = "Abgemeldet."
     }
 
-    private func refreshIfNeeded() async throws {
-        guard let s = session, s.expires < Date() else { return }
+    /// Läuft gerade eine Erneuerung? Zwei gleichzeitig würden sich gegenseitig ungültig machen.
+    private var refreshing: Task<Void, Error>?
+
+    /// Anmeldung erneuern, wenn sie abläuft. Mit `rejected` (Zugang, den der Server gerade mit 401 abgelehnt hat)
+    /// sofort, außer ein anderer Aufruf hat das inzwischen schon getan.
+    private func refreshIfNeeded(rejected: String? = nil) async throws {
+        if let t = refreshing { try await t.value }
+        guard let s = session else { return }
+        guard rejected == nil ? s.expires < Date() : s.access == rejected else { return }
+        if let t = refreshing { return try await t.value }
+        let t = Task { @MainActor in
+            defer { self.refreshing = nil }
+            try await self.renew(s)
+        }
+        refreshing = t
+        try await t.value
+    }
+
+    private func renew(_ s: Session) async throws {
         do {
-            let d = try await request("/auth/v1/token?grant_type=refresh_token", method: "POST", body: json(["refresh_token": s.refresh]), auth: false)
+            let d = try await send("/auth/v1/token?grant_type=refresh_token", method: "POST", body: json(["refresh_token": s.refresh]), auth: false, headers: [:])
+            // Inzwischen abgemeldet: nicht wieder anmelden
+            guard session?.refresh == s.refresh else { return }
             try takeSession(d)
-        } catch let e as CloudError where ["refresh", "invalid", "not found", "expired", "revoked"].contains(where: { e.message.lowercased().contains($0) }) {
+        } catch let e as CloudError where (400...403).contains(e.code) {
             // Der Server lehnt die Anmeldung ab (abgelaufen oder widerrufen): abmelden statt still zu scheitern
-            signOut()
-            status = "Deine Anmeldung ist abgelaufen. Bitte melde dich neu an."
+            if session?.refresh == s.refresh { expired() }
             throw e
         }
+    }
+
+    private func expired() {
+        signOut()
+        status = "Deine Anmeldung ist abgelaufen. Bitte melde dich neu an."
     }
 
     private func run(_ work: @escaping () async throws -> Void) async {
@@ -176,13 +243,13 @@ final class Cloud: ObservableObject {
 
     func saveProfile(username: String, displayName: String) async {
         guard let s = session else { return }
-        let u = username.lowercased().trimmingCharacters(in: .whitespaces)
+        let u = Self.trim(username).lowercased(), name = Self.trim(displayName)
         guard u.range(of: "^[a-z0-9_]{3,20}$", options: .regularExpression) != nil else {
             status = "Benutzername: 3–20 Zeichen, nur a–z, 0–9 und _."; return
         }
         await run {
             _ = try await self.request("/rest/v1/profiles?id=eq.\(s.userID)", method: "PATCH",
-                                       body: self.json(["username": u, "display_name": displayName.isEmpty ? u : String(displayName.prefix(40))]))
+                                       body: self.json(["username": u, "display_name": name.isEmpty ? u : String(name.prefix(40))]))
             await self.loadProfile()
             self.status = "Profil gespeichert."
         }
@@ -209,10 +276,12 @@ final class Cloud: ObservableObject {
     /// Lädt alles hoch, was seit dem letzten Sync dazugekommen ist (1 Tag Überlappung, Server verhindert Dubletten)
     func sync(history h: HistoryData, live: LiveLog, full: Bool = false) async {
         guard loggedIn else { return }
-        guard Pro.shared.isPro else { status = "Die Cloud-Sicherung gehört zu DigiFit Pro."; return }
+        guard uploadPaid else { status = "Die Cloud-Sicherung gehört zu DigiFit Pro."; return }
         guard Consent.shared.allowsUpload() else { status = "Ohne deine Einwilligung wird nichts hochgeladen (Mehr › Datenschutz)."; return }
         // 8 Tage Überlappung: die Uhr liefert beim Abgleich Werte der letzten Woche nach. Der Server verhindert Dubletten.
-        let since = full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-8 * 86_400)
+        // Nach einem Kontowechsel: Daten von vor der Anmeldung nur, wenn die Person zugestimmt hat.
+        let floor = session.flatMap { UserDefaults.standard.object(forKey: "cloud.uploadFrom.\($0.userID)") as? Date } ?? .distantPast
+        let since = max(floor, full ? .distantPast : (lastSync ?? .distantPast).addingTimeInterval(-8 * 86_400))
         await run {
             var samples: [[String: Any]] = []
             func add(_ kind: String, _ list: [Sample]) { for p in list where p.t > since { samples.append(["kind": kind, "t": self.ts(p.t), "value": p.v, "value2": NSNull()]) } }
@@ -223,25 +292,36 @@ final class Cloud: ObservableObject {
             samples = samples.filter { seen.insert("\($0["kind"]!)\($0["t"]!)").inserted }
             let steps: [[String: Any]] = h.steps.filter { $0.t > since }.map { ["t": self.ts($0.t), "seconds": $0.seconds, "steps": $0.steps, "meters": $0.meters, "kcal": $0.kcal] }
             let sleep: [[String: Any]] = h.sleep.filter { $0.end > since }.map { ["start_at": self.ts($0.start), "end_at": self.ts($0.end), "stage": $0.stage.rawValue] }
+            // Trainings, deren Hochladen beim Beenden nicht geklappt hat (z. B. ohne Netz)
+            let trainings = WorkoutLog.all().filter { $0.end > since }.map {
+                self.row(kind: $0.kind, start: $0.start, end: $0.end, seconds: $0.seconds, kcal: $0.kcal, avgHR: $0.avgHR.map { Int($0) }, maxHR: $0.maxHR.map { Int($0) }, meters: $0.meters)
+            }
             try await self.upsert("health_samples", conflict: "user_id,kind,t", rows: samples)
             try await self.upsert("step_blocks", conflict: "user_id,t", rows: steps)
             try await self.upsert("sleep_segments", conflict: "user_id,start_at", rows: sleep)
+            try await self.upsert("workouts", conflict: "user_id,client_id", rows: trainings)
             self.lastSync = Date()
             if let uid = self.session?.userID { UserDefaults.standard.set(self.lastSync, forKey: "cloud.lastSync.\(uid)") }
-            self.status = "Gesichert: \(samples.count) Messwerte, \(steps.count) Schritt-Blöcke, \(sleep.count) Schlafabschnitte."
+            self.status = "Gesichert: \(samples.count) Messwerte, \(steps.count) Schritt-Blöcke, \(sleep.count) Schlafabschnitte, \(trainings.count) Trainings."
         }
     }
 
     /// Training hochladen (für Ranglisten nach Trainingsminuten und Kalorien)
-    func uploadWorkout(kind: String, start: Date, end: Date, kcal: Double, avgHR: Int?, maxHR: Int?, meters: Double?) {
-        guard loggedIn, Pro.shared.isPro, Consent.shared.allowsUpload() else { return }
+    func uploadWorkout(kind: String, start: Date, end: Date, kcal: Double, avgHR: Int?, maxHR: Int?, meters: Double?, seconds: Double? = nil) {
+        guard loggedIn, uploadPaid, Consent.shared.allowsUpload() else { return }
+        let r = row(kind: kind, start: start, end: end, seconds: seconds ?? end.timeIntervalSince(start), kcal: kcal, avgHR: avgHR, maxHR: maxHR, meters: meters)
+        Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [r]) }
+    }
+
+    /// `seconds`: Trainingszeit ohne Pausen
+    private func row(kind: String, start: Date, end: Date, seconds: Double, kcal: Double, avgHR: Int?, maxHR: Int?, meters: Double?) -> [String: Any] {
         var row: [String: Any] = ["client_id": "\(kind)-\(Int(start.timeIntervalSince1970))", "kind": kind,
-                                  "started_at": ts(start), "ended_at": ts(end), "duration_s": Int(end.timeIntervalSince(start)), "kcal": kcal]
+                                  "started_at": ts(start), "ended_at": ts(end), "duration_s": Int(seconds), "kcal": kcal]
         // Alle Felder immer mitsenden (leer = null), sonst lehnt der Server gemischte Uploads ab
         row["avg_hr"] = avgHR.map { $0 as Any } ?? NSNull()
         row["max_hr"] = maxHR.map { $0 as Any } ?? NSNull()
         row["distance_m"] = meters.map { $0 as Any } ?? NSNull()
-        Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [row]) }
+        return row
     }
 
     // MARK: Freunde
@@ -271,7 +351,7 @@ final class Cloud: ObservableObject {
         await run {
             let d = try await self.request("/rest/v1/rpc/find_user", method: "POST", body: self.json(["name": username.lowercased()]))
             guard let p = try JSONDecoder().decode([Profile].self, from: d).first else { throw CloudError(message: "Niemand mit dem Benutzernamen „\(username)“ gefunden.") }
-            guard p.id != self.session?.userID else { throw CloudError(message: "Das bist du selbst 🙂") }
+            guard p.id != self.session?.userID else { throw CloudError(message: "Das bist du selbst.") }
             _ = try await self.request("/rest/v1/friendships", method: "POST", body: self.json(["requester": self.session!.userID, "addressee": p.id]),
                                        headers: ["Prefer": "return=minimal"])
             self.status = "Anfrage an \(p.display_name ?? p.username ?? "") geschickt."

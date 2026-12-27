@@ -59,7 +59,7 @@ enum Social {
         case "distance_m": return String(format: "%.1f km", locale: german, v / 1000)
         case "workout_minutes": return "\(Int(v)) min"
         case "kcal": return "\(Int(v)) kcal"
-        default: return "\(Int(v))"
+        default: return Int(v).formatted(.number.locale(german))
         }
     }
     static func ago(_ s: String) -> String {
@@ -147,7 +147,8 @@ extension Cloud {
         guard loggedIn, Pro.shared.isPro else { return }
         var row: [String: Any] = ["lat": l.coordinate.latitude, "lon": l.coordinate.longitude, "sport": sport, "meters": meters,
                                   "started_at": Social.iso(started), "updated_at": Social.iso(Date())]
-        if let bpm, Consent.shared.health { row["bpm"] = bpm }
+        // Ohne frischen Puls leeren, sonst sehen Freunde den alten Wert weiter
+        row["bpm"] = bpm.flatMap { Consent.shared.health ? $0 as Any : nil } ?? NSNull()
         Task { _ = try? await raw("/rest/v1/live_positions?on_conflict=user_id", method: "POST", body: [row], prefer: "resolution=merge-duplicates,return=minimal") }
     }
     func stopLive() {
@@ -339,7 +340,7 @@ struct ChallengesView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                Button("＋ Neue Challenge") { creating = true }.buttonStyle(HUDButtonStyle(filled: true))
+                Button { creating = true } label: { Label("Neue Challenge", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: true))
                 if list.isEmpty {
                     Text("Fordere deine Freunde heraus: wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
                         .font(HUDFont.body(15)).foregroundColor(Palette.dim)
@@ -353,7 +354,7 @@ struct ChallengesView: View {
     }
 
     private func load() async {
-        list = await cloud.challenges()
+        list = await cloud.challenges().filter { !mod.isBlocked($0.creator) }
         for c in list { standings[c.id] = await cloud.standings(c) }
     }
 
@@ -425,7 +426,7 @@ struct NewChallengeView: View {
                             if picked.contains(f.id) { picked.remove(f.id) } else { picked.insert(f.id) }
                         } label: {
                             HStack {
-                                Text(picked.contains(f.id) ? "☑︎" : "☐").foregroundColor(pal.accent)
+                                Image(systemName: picked.contains(f.id) ? "checkmark.square.fill" : "square").foregroundColor(pal.accent)
                                 Text(f.name).font(HUDFont.body(16)).foregroundColor(Palette.text)
                                 Spacer()
                             }.padding(.vertical, 4)
@@ -491,7 +492,7 @@ struct LiveFriendsView: View {
     }
 
     private func load(fit: Bool) async {
-        live = await cloud.liveFriends()
+        live = await cloud.liveFriends().filter { !mod.isBlocked($0.user_id) }
         if fit, let f = live.first {
             region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: f.lat, longitude: f.lon), span: MKCoordinateSpan(latitudeDelta: 0.08, longitudeDelta: 0.08))
         }

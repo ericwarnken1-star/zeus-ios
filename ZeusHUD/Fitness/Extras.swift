@@ -38,7 +38,7 @@ final class Records: ObservableObject {
         if let m = stepsByDay.max(by: { $0.value < $1.value }) { out.append(Item(title: "Meiste Schritte", value: m.value.formatted(), when: m.key)) }
         if let r = live.restingHR.min(by: { $0.v < $1.v }) { out.append(Item(title: "Tiefster Ruhepuls", value: "\(Int(r.v)) BPM", when: r.t)) }
         var sleepByNight: [Date: Double] = [:]
-        for s in h.sleep where s.stage != .awake { sleepByNight[cal.startOfDay(for: s.end), default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
+        for s in h.sleep where s.stage != .awake { sleepByNight[s.night, default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
         if let m = sleepByNight.max(by: { $0.value < $1.value }) { out.append(Item(title: "Längster Schlaf", value: String(format: "%.1f h", locale: german, m.value), when: m.key)) }
         if let f = run.fastestKm { out.append(Item(title: "Schnellster km", value: paceText(f) + " min", when: nil)) }
         if let f = run.fastest5k { out.append(Item(title: "Schnellste 5 km", value: String(format: "%d:%02d min", Int(f) / 60, Int(f) % 60), when: nil)) }
@@ -293,8 +293,8 @@ enum WeeklySummary {
         add("Schritte / Tag", perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w1, to: today.addingTimeInterval(86_400)),
             perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w2, to: w1), fmt: "%.0f", higherIsGood: true)
         let asleep = h.sleep.filter { $0.stage != .awake }
-        add("Schlaf h / Nacht", perDay(asleep, date: { $0.end }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
-            perDay(asleep, date: { $0.end }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w2, to: w1), fmt: "%.1f", higherIsGood: true)
+        add("Schlaf h / Nacht", perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
+            perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w2, to: w1), fmt: "%.1f", higherIsGood: true)
         add("Ruhepuls", avg(live.restingHR.filter { $0.t >= w1 }.map(\.v)), avg(live.restingHR.filter { $0.t >= w2 && $0.t < w1 }.map(\.v)), fmt: "%.0f", higherIsGood: false)
         let n = NutritionStore.shared
         let k1 = (0..<7).map { n.totals(on: cal.date(byAdding: .day, value: -$0, to: today)!).kcal }.filter { $0 > 0 }

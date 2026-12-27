@@ -584,13 +584,13 @@ final class WatchManager: NSObject, ObservableObject {
 
     private func sleepReport() {
         let seg = lastNight
-        guard Notifier.shared.sleepReport, !seg.isEmpty, let end = seg.last?.end,
-              Calendar.current.isDateInToday(end) else { return }
+        guard !seg.isEmpty, let end = seg.last?.end, Calendar.current.isDateInToday(end) else { return }
         var m: [SleepStage: Double] = [:]
         seg.forEach { m[$0.stage, default: 0] += $0.end.timeIntervalSince($0.start) / 60 }
         let total = Int((m[.deep] ?? 0) + (m[.light] ?? 0) + (m[.rem] ?? 0))
         guard total > 60 else { return }
         if total >= 7 * 60 { Badges.shared.record(.sleep) }
+        guard Notifier.shared.sleepReport else { return }
         let f = { (x: Double?) in "\(Int(x ?? 0) / 60)h \(String(format: "%02d", Int(x ?? 0) % 60))m" }
         Notifier.shared.postOncePerDay("Schlaf: \(total / 60)h \(String(format: "%02d", total % 60))m",
                                        "Tief \(f(m[.deep])) · Leicht \(f(m[.light])) · REM \(f(m[.rem])) · Wach \(f(m[.awake]))",
@@ -629,12 +629,11 @@ final class WatchManager: NSObject, ObservableObject {
         return url
     }
 
-    /// Schlafabschnitte der letzten Nacht (ab 18 Uhr gestern)
+    /// Schlafabschnitte der Nacht, aus der man heute aufgewacht ist (ab 18 Uhr gestern)
     var lastNight: [SleepSegment] {
-        let cal = Calendar.current
-        let y = cal.date(byAdding: .day, value: -1, to: Date())!
-        let from = cal.date(bySettingHour: 18, minute: 0, second: 0, of: y)!
-        return history.sleep.filter { $0.end > from }
+        let today = Calendar.current.startOfDay(for: Date())
+        // Von hinten suchen: der Verlauf ist sortiert und kann sehr lang sein
+        return Array(history.sleep.suffix(400)).filter { $0.night == today }
     }
 
     // MARK: Demo

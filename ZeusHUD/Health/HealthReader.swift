@@ -117,7 +117,7 @@ final class HealthReader: ObservableObject {
             default: stage = nil
             }
             guard let stage else { continue }
-            let night = cal.startOfDay(for: s.endDate)
+            let night = SleepSegment.night(s.endDate)
             guard night >= start else { continue }
             let src = s.sourceRevision.source.bundleIdentifier
             nights[night, default: [:]][src, default: [:]][stage, default: 0] += s.endDate.timeIntervalSince(s.startDate) / 3600
