@@ -157,9 +157,11 @@ enum Recovery {
         return (await avg(from: day, to: now), await avg(from: now.addingTimeInterval(-30 * 86_400), to: day))
     }
 
-    static func healthResting() async -> [Date: Double] {
+    /// nil: Apple Health ließ sich gerade nicht lesen
+    static func healthResting() async -> [Date: Double]? {
         let r = HealthReader()
         await r.load(days: 30)
+        guard r.complete else { return nil }
         var out: [Date: Double] = [:]
         for x in r.resting { out[x.day] = x.value }
         return out
@@ -183,7 +185,9 @@ final class RecoveryHealth: ObservableObject {
         busy = true; defer { busy = false }
         if !ask { guard await HealthExporter.shared.permissionSettled else { return } }
         // Zuerst der Ruhepuls: dabei fragt iOS nach der Erlaubnis
-        let r = await Recovery.healthResting(), v = await Recovery.hrv()
+        // Ging das Lesen nicht (Siri bei gesperrtem iPhone), bleiben die alten Werte, und der nächste Aufruf versucht es wieder
+        guard let r = await Recovery.healthResting() else { return }
+        let v = await Recovery.hrv()
         resting = r; hrv = (today: v.0, base: v.1)
         loaded = Date()
     }

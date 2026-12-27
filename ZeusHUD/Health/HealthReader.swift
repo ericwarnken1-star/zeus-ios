@@ -17,6 +17,8 @@ final class HealthReader: ObservableObject {
     @Published var sleep: [SleepDay] = []
     @Published var loading = false
     @Published var info = ""
+    /// false: Das Lesen brach ab, zum Beispiel weil das iPhone gesperrt war. Leere Werte heißen dann nicht „keine Daten“.
+    private(set) var complete = false
 
     private var store: HKHealthStore { HealthExporter.shared.store }
     private let cal = Calendar.current
@@ -35,7 +37,7 @@ final class HealthReader: ObservableObject {
 
     @MainActor
     func load(days: Int) async {
-        loading = true; info = "Lese Apple Health …"
+        loading = true; complete = false; info = "Lese Apple Health …"
         defer { loading = false }
         do {
             try await HealthExporter.shared.requestAuthorization()
@@ -53,6 +55,7 @@ final class HealthReader: ObservableObject {
             resting = try await rh.map { Day(day: $0.day, value: $0.avg) }
             spo2 = try await ox.map { Day(day: $0.day, value: $0.avg * 100) }
             sleep = try await sl
+            complete = true
             info = steps.isEmpty && heart.isEmpty && sleep.isEmpty
                 ? "Keine Daten gefunden. Erlaube das Lesen in der App Health unter Profil › Apps › DigiFit."
                 : "Aus Apple Health: alle Quellen (iPhone, Uhr, andere Apps)."

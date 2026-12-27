@@ -185,9 +185,20 @@ final class WeekUi: ObservableObject {
     /// Mitteilung angetippt
     nonisolated static func handles(_ id: String) -> Bool { id == "zeus.plan." + noteId }
     func fromNote() {
-        // Während eines Trainings nichts darüberlegen, die Seite wartet dahinter
-        play = Router.shared.cover == nil
-        Router.shared.show(.woche)
+        close {
+            // Während eines Trainings nichts darüberlegen, die Seite wartet dahinter
+            self.play = Router.shared.cover == nil
+            Router.shared.show(.woche)
+        }
+    }
+    /// Offene Story schließen und erst danach weitermachen: iOS zeigt nichts Neues, solange sie noch hinausgleitet
+    func close(_ then: @escaping @MainActor () -> Void) {
+        guard open != nil else { then(); return }
+        open = nil
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 600_000_000)
+            then()
+        }
     }
 
     // MARK: Rechnen
@@ -203,6 +214,7 @@ final class WeekUi: ObservableObject {
         guard await HealthExporter.shared.permissionSettled else { return }
         let r = HealthReader()
         await r.load(days: 7 * (WeekStories.earlier + 2))
+        guard r.complete else { return }
         var h = WeekStories.Health()
         for d in r.steps { h.steps[d.day] = d.value }
         for d in r.resting { h.resting[d.day] = d.value }
@@ -248,9 +260,12 @@ final class WeekUi: ObservableObject {
     #if targetEnvironment(simulator)
     /// Beispielwoche für die Bilder im Simulator
     func demo() {
-        guard let s = Story(.sample) else { return }
-        let m = WeekStories.shown()
-        stories = [WeekStories.key(m[0]): s, WeekStories.key(m[1]): s, WeekStories.key(m[2]): s]; ready = true
+        for m in WeekStories.shown().prefix(3) {
+            var d = WeekData.sample
+            d.monday = WeekStories.key(m)
+            stories[d.monday] = Story(d)
+        }
+        ready = true
     }
     #endif
 }
