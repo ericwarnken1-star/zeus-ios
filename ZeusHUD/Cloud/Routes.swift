@@ -160,9 +160,11 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
     @Published var denied = false
     @Published var failed = false
     private let lm = CLLocationManager()
+    /// Erst nach `request`. iOS meldet die Erlaubnis schon beim Öffnen der Seite, dann soll noch niemand geortet werden.
+    private var wanted = false
     override init() { super.init(); lm.delegate = self; lm.desiredAccuracy = kCLLocationAccuracyHundredMeters }
     func request() {
-        failed = false
+        failed = false; wanted = true
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         lm.requestLocation()
     }
@@ -173,7 +175,7 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         denied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
         if denied { failed = true }
-        if m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways { m.requestLocation() }
+        if wanted, m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways { m.requestLocation() }
     }
 }
 
@@ -226,7 +228,8 @@ struct RoutesView: View {
             }
             .refreshable { await load() }
         }
-        .onAppear { loc.request() }
+        .onAppear { if cloud.loggedIn { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
+        .onChange(of: cloud.loggedIn) { on in if on { loc.request() } }
         .onChange(of: loc.coord?.latitude) { _ in Task { await load() } }
         .sheet(item: $selected, onDismiss: { Task { await load() } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
