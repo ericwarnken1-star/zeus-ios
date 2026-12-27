@@ -14,17 +14,21 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
+<script src="js/boot.js"></script>
+<link rel="preload" href="fonts/inter_regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/inter_bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/train.css">
 </head>
 <body>
 <div id="bg" aria-hidden="true"></div>
+<div id="boot"><img src="icons/icon-192.png" width="96" height="96" alt="DigiFit wird geladen"></div>
 <div id="view"></div>
 <div id="bar"></div>
 <div id="layers"></div>
 <div id="notes" role="status" aria-live="polite"></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<noscript><p style="position:relative;z-index:9;padding:24px">DigiFit braucht JavaScript. Bitte schalte es im Browser ein.</p></noscript>
+<noscript><style>#boot{display:none}</style><p style="position:relative;z-index:9;padding:24px">DigiFit braucht JavaScript. Bitte schalte es im Browser ein.</p></noscript>
 <script defer src="js/data.js"></script>
 <script defer src="js/train-daten.js"></script>
 <script defer src="js/core.js"></script>

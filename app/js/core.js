@@ -39,11 +39,13 @@ function every(ms, f) { const i = setInterval(f, ms); onOff(() => clearInterval(
 
 // ------------------------------------------------------------ DOM
 const SVGNS = 'http://www.w3.org/2000/svg';
+/** Zahl und Einheit, Tag und Monat, „z. B.“ und „Ø 97“ gehören zusammen: dort bricht keine Zeile um */
+const together = t => t.replace(/(\d) (?=(?:h|min|Min\.|Std\.|Uhr|kcal|km|km\/h|m|cm|mm|g|kg|mg|ml|l|%|°C|€|XP|BPM|bpm|mmHg|mg\/dl|mmol\/l)(?![\wäöüß]))|(\d\.) (?=(?:Jan|Feb|Mär|Apr|Mai|Jun|Jul|Aug|Sep|Okt|Nov|Dez))|([zZ]\.) (?=B\.)|(Ø) (?=\d)/g, (_, a, b, c, d) => (a || b || c || d) + '\u00a0');
 function _add(el, c) {
   if (c == null || c === false || c === true) return;
   if (Array.isArray(c)) return c.forEach(x => _add(el, x));
   if (typeof c === 'function') return el.append(dyn(c));
-  el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  el.append(c instanceof Node ? c : document.createTextNode(together(String(c))));
 }
 /** h('div.klasse', {onclick, style:{}, …}, Kinder…). Text landet immer als Text im Dokument, nie als HTML. */
 function h(tag, props, ...kids) {
@@ -133,7 +135,9 @@ const avg = l => l.length ? sum(l) / l.length : null;
 const by = (l, f) => { const m = new Map(); l.forEach(x => { const k = f(x); m.has(k) ? m.get(k).push(x) : m.set(k, [x]); }); return m; };
 const mmss = s => `${Math.floor(s / 60)}:${p2(s % 60)}`;
 const hms = s => s >= 3600 ? `${Math.floor(s / 3600)}:${p2(s % 3600 / 60)}:${p2(s % 60)}` : mmss(s);
-const fmtMin = m => (m == null || m <= 0) ? '--' : `${Math.floor(m / 60)}h ${p2(m % 60)}m`;
+const fmtMin = v => { const m = Math.round(v || 0); return v == null || v <= 0 ? '--' : m < 60 ? `${m}\u00a0min` : `${Math.floor(m / 60)}\u00a0h\u00a0${m % 60}\u00a0min`; };
+/** 1.250 ml sind „1,25“, 1.300 ml „1,3“ */
+const liters = ml => { const c = Math.round(ml / 10); return nf(c / 100, c % 10 ? 2 : 1); };
 const pace = s => (s == null || !isFinite(s) || s >= 3600) ? '--:--' : mmss(s);
 const num = s => { const v = parseFloat(String(s ?? '').trim().replace(',', '.')); return isFinite(v) ? v : null; };
 const dt = (t, o) => new Date(t).toLocaleString('de-DE', o);
@@ -289,10 +293,12 @@ function Hypno(seg, height = 90) {
     seg.forEach(s => { const x = (s.start - st) / (en - st) * w, ww = Math.max(1, (s.end - s.start) / (en - st) * w), y = STAGES[s.stage][2] * hh / 4 + 1; g.fillStyle = stageColor(s.stage); g.beginPath(); g.roundRect(x, y, ww, hh / 4 - 2, Math.min(5, ww / 2)); g.fill(); });
   });
 }
+/** Fenster kurz ausblenden und dann entfernen */
+const leave = el => { if (matchMedia('(prefers-reduced-motion:reduce)').matches) return el.remove(); el.inert = true; el.classList.add('out'); setTimeout(() => el.remove(), 170); };
 /** Dialog; body(schließen) liefert den Inhalt */
 function dialog(title, body, o = {}) {
   let off; const back = document.activeElement;
-  const close = () => { off(); wrap.remove(); removeEventListener('keydown', key, true); Dialogs.delete(close); back?.focus?.(); };
+  const close = () => { if (!Dialogs.has(close)) return; off(); leave(wrap); removeEventListener('keydown', key, true); Dialogs.delete(close); back?.focus?.(); };
   const key = e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
   const wrap = h('div.modal', { class: o.sheet ? 'sheet' : '', onclick: e => { if (e.target === wrap) close(); } }); let n;
   [n, off] = scope(() => h('div.dlg', { role: 'dialog', 'aria-modal': 'true', 'aria-label': title, tabindex: '-1' }, h('div.dlgh', h('h3', title), RoundBtn('close', 'Schließen', close)), body(close)));

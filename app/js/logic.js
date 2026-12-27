@@ -62,10 +62,10 @@ const XP = {
   open: id => XP.level() >= HEARTS[id].lvl,
 };
 const ADVENTURES = [
-  ['alpen', 'Alpenüberquerung', '🏔', 245, [[0, 'Oberstdorf'], [35, 'Memminger Hütte'], [70, 'Zams'], [110, 'Braunschweiger Hütte'], [150, 'Vent'], [185, 'Similaunhütte'], [215, 'Meran'], [245, 'Bozen']]],
+  ['alpen', 'Alpen\u00adüberquerung', '🏔️', 245, [[0, 'Oberstdorf'], [35, 'Memminger Hütte'], [70, 'Zams'], [110, 'Braunschweiger Hütte'], [150, 'Vent'], [185, 'Similaunhütte'], [215, 'Meran'], [245, 'Bozen']]],
   ['jakob', 'Jakobsweg (Camino Francés)', '🐚', 780, [[0, 'Saint-Jean-Pied-de-Port'], [70, 'Pamplona'], [180, 'Logroño'], [300, 'Burgos'], [480, 'León'], [600, 'Ponferrada'], [700, 'Sarria'], [780, 'Santiago de Compostela']]],
-  ['rhein', 'Rhein: Quelle bis Nordsee', '🌊', 1230, [[0, 'Tomasee'], [180, 'Bodensee'], [380, 'Basel'], [560, 'Mannheim'], [690, 'Mainz'], [860, 'Köln'], [1000, 'Duisburg'], [1230, 'Hoek van Holland']]],
-  ['zugspitze', 'Zugspitze in Höhenmetern ×10', '⛰', 30, [[0, 'Garmisch'], [10, 'Partnachklamm'], [20, 'Reintalangerhütte'], [30, 'Gipfel 2962 m']]],
+  ['rhein', 'Rhein: Quelle bis Nordsee', '🌊', 1230, [[0, 'Tomasee'], [180, 'Bodensee'], [380, 'Basel'], [560, 'Mannheim'], [690, 'Mainz'], [860, 'Köln'], [1000, 'Duisburg'], [1230, 'Hoek\u00a0van\u00a0Holland']]],
+  ['zugspitze', 'Zugspitze in Höhenmetern\u00a0×10', '⛰️', 30, [[0, 'Garmisch'], [10, 'Partnachklamm'], [20, 'Reintalangerhütte'], [30, 'Gipfel 2.962 m']]],
   ['berlin', 'Berlin bis München', '🚴', 585, [[0, 'Berlin'], [150, 'Leipzig'], [280, 'Hof'], [390, 'Nürnberg'], [480, 'Ingolstadt'], [585, 'München']]],
 ].map(([id, name, icon, km, stops]) => ({ id, name, icon, km, stops }));
 const Adv = {
@@ -358,19 +358,19 @@ function lastNight(hd, now = Date.now()) { const c = Day.at(Day.add(now, -1), 18
 function weekly(hd, live) {
   const t = Day.today(), w1 = Day.add(t, -7), w2 = Day.add(t, -14), e = Day.add(t, 1), out = [];
   const per = (l, d, v, a, b) => { const m = {}; l.forEach(x => { const q = d(x); if (q >= a && q < b) m[Day.start(q)] = (m[Day.start(q)] || 0) + v(x); }); return avg(Object.values(m)); };
-  const add = (n, a, b, dg, up) => { if (a == null) return; const d = b == null ? null : a - b; out.push({ title: n, now: nf(a, dg), change: d == null ? 'neu' : (d >= 0 ? '+' : '−') + nf(Math.abs(d), dg), good: d == null || up == null || Math.abs(d) <= .01 ? null : (d > 0) === up }); };
+  const add = (n, u, a, b, dg, up) => { if (a == null) return; const d = b == null ? null : a - b; out.push({ title: n, now: nf(a, dg) + (u && ' ' + u), change: d == null ? 'neu' : (d >= 0 ? '+' : '−') + nf(Math.abs(d), dg), good: d == null || up == null || Math.abs(d) <= .01 ? null : (d > 0) === up }); };
   const st = (a, b) => per(hd.steps, x => x.t, x => x.steps, a, b), sl = (a, b) => per(hd.sleep.filter(s => s.stage !== 'AWAKE'), nightOf, s => (s.end - s.start) / H, a, b), rg = (l, k, v, a, b) => avg(l.filter(x => x[k] >= a && x[k] < b).map(x => x[v]));
-  add('Schritte / Tag', st(w1, e), st(w2, w1), 0, true); add('Schlaf h / Nacht', sl(w1, e), sl(w2, w1), 1, true); add('Ruhepuls', rg(live.restingHR, 't', 'v', w1, e), rg(live.restingHR, 't', 'v', w2, w1), 0, false);
-  const kc = a => avg([0, 1, 2, 3, 4, 5, 6].map(i => Food.totals(Day.add(t, -i - a)).kcal).filter(x => x > 0)); add('Gegessen kcal / Tag', kc(0), kc(7), 0, null);
-  const tg = Food.goals().targetKg; add('Gewicht kg', rg(Food.weights(), 'date', 'kg', w1, e), rg(Food.weights(), 'date', 'kg', w2, w1), 1, tg == null ? null : !(tg < (Food.kg() || 0)));
-  const n = [0, 1, 2, 3, 4, 5, 6].filter(i => Badges.has('WORKOUT', Day.add(t, -i))).length; out.push({ title: 'Trainingstage', now: `${n} / 7`, change: '', good: n >= 3 }); return out;
+  add('Schritte pro Tag', '', st(w1, e), st(w2, w1), 0, true); add('Schlaf pro Nacht', 'h', sl(w1, e), sl(w2, w1), 1, true); add('Ruhepuls', 'BPM', rg(live.restingHR, 't', 'v', w1, e), rg(live.restingHR, 't', 'v', w2, w1), 0, false);
+  const kc = a => avg([0, 1, 2, 3, 4, 5, 6].map(i => Food.totals(Day.add(t, -i - a)).kcal).filter(x => x > 0)); add('Gegessen pro Tag', 'kcal', kc(0), kc(7), 0, null);
+  const tg = Food.goals().targetKg; add('Gewicht', 'kg', rg(Food.weights(), 'date', 'kg', w1, e), rg(Food.weights(), 'date', 'kg', w2, w1), 1, tg == null ? null : !(tg < (Food.kg() || 0)));
+  const n = [0, 1, 2, 3, 4, 5, 6].filter(i => Badges.has('WORKOUT', Day.add(t, -i))).length; out.push({ title: 'Trainingstage', now: `${n} von 7`, change: '', good: n >= 3 }); return out;
 }
 /** Bericht: verständliche Hinweise aus den Trends, keine Diagnose */
 function insights(hd, live) {
   const out = [], add = (level, area, title, text) => out.push({ level, area, title, text }), today = Day.today(), M = { steps: {}, sleep: {}, deep: {}, awake: {}, bed: {}, rest: {} };
   hd.steps.forEach(b => { const d = Day.start(b.t); M.steps[d] = (M.steps[d] || 0) + b.steps; });
   hd.sleep.forEach(s => { const n = nightOf(s), x = (s.end - s.start) / H, k = s.stage === 'AWAKE' ? 'awake' : 'sleep'; M[k][n] = (M[k][n] || 0) + x; if (s.stage === 'DEEP') M.deep[n] = (M.deep[n] || 0) + x; if (k === 'sleep' && !(M.bed[n] < s.start)) M.bed[n] = s.start; }); live.restingHR.forEach(r => M.rest[Day.start(r.t)] = r.v);
-  const last = (m, n, o = 0) => Array.from({ length: n }, (_, i) => m[Day.add(today, -i - o)]).filter(x => x != null), hm = x => `${Math.trunc(x)}h ${p2(x % 1 * 60)}m`;
+  const last = (m, n, o = 0) => Array.from({ length: n }, (_, i) => m[Day.add(today, -i - o)]).filter(x => x != null), hm = x => fmtMin(x * 60);
   const n7 = last(M.sleep, 7), a = avg(n7);
   if (a != null && n7.length >= 2) {
     if (a < 6) add('warn', 'Schlaf', `Zu wenig Schlaf: Ø ${hm(a)}`, 'Erwachsene brauchen meist 7–9 Stunden. Versuch, 30 Minuten früher ins Bett zu gehen, und lass das Handy ab einer Stunde vorher weg.'); else if (a < 7) add('info', 'Schlaf', `Schlaf knapp: Ø ${hm(a)}`, 'Etwas unter den empfohlenen 7 Stunden. Feste Schlafenszeiten helfen am meisten, auch am Wochenende.'); else add('good', 'Schlaf', `Gute Schlafdauer: Ø ${hm(a)}`, 'Weiter so.');
@@ -381,7 +381,7 @@ function insights(hd, live) {
   const r = avg(last(M.rest, 3)), bl = last(M.rest, 14, 3), b = avg(bl);
   if (r != null) { if (r > 100 || r < 40) add('alert', 'Herz', `Ruhepuls außerhalb des Normalbereichs (${Math.trunc(r)})`, 'Normal sind etwa 50–90 Schläge pro Minute in Ruhe. Bleibt der Wert so, lass das bitte ärztlich abklären.'); else if (bl.length >= 4 && r > b + 5) add('warn', 'Herz', `Ruhepuls erhöht: ${Math.trunc(r)} statt Ø ${Math.trunc(b)}`, 'Ein steigender Ruhepuls zeigt oft Stress, Schlafmangel, Übertraining, Alkohol oder einen beginnenden Infekt. Gönn dir Erholung und trink genug.'); else if (bl.length >= 4 && r < b - 3) add('good', 'Herz', `Ruhepuls sinkt: ${Math.trunc(r)} statt Ø ${Math.trunc(b)}`, 'Ein sinkender Ruhepuls ist meist ein Zeichen für bessere Fitness und Erholung.'); else add('good', 'Herz', `Ruhepuls stabil bei ${Math.trunc(r)}`, 'Keine Auffälligkeiten.'); }
   const wk = last(M.steps, 7, 1), pv = last(M.steps, 7, 8), s = avg(wk);
-  if (s != null && wk.length >= 3) { const p = avg(pv), c = pv.length >= 3 && p > 0 ? Math.trunc((s - p) / p * 100) : null, t = c == null ? '' : ` (${c >= 0 ? '+' : ''}${c} % zur Vorwoche)`, n = nf(Math.trunc(s)); if (s < 5000) add('warn', 'Aktivität', `Wenig Bewegung: Ø ${n} Schritte${t}`, 'Ziel sind etwa 7.000–10.000 Schritte. Schon 2 kurze Spaziergänge von 15 Minuten bringen dich deutlich näher.'); else if (s < 8000) add('info', 'Aktivität', `Ø ${n} Schritte${t}`, 'Solide. Mit Treppe statt Aufzug und einem Spaziergang nach dem Essen schaffst du die 8.000.'); else add('good', 'Aktivität', `Sehr aktiv: Ø ${n} Schritte${t}`, 'Stark, weiter so.'); }
+  if (s != null && wk.length >= 3) { const p = avg(pv), c = pv.length >= 3 && p > 0 ? Math.trunc((s - p) / p * 100) : null, t = c == null ? '' : !c ? ' (wie in der Vorwoche)' : ` (${c > 0 ? '+' : '−'}${Math.abs(c)}\u00a0% zur Vorwoche)`, n = nf(Math.trunc(s)); if (s < 5000) add('warn', 'Aktivität', `Wenig Bewegung: Ø ${n} Schritte${t}`, 'Ziel sind etwa 7.000–10.000 Schritte. Schon 2 kurze Spaziergänge von 15 Minuten bringen dich deutlich näher.'); else if (s < 8000) add('info', 'Aktivität', `Ø ${n} Schritte${t}`, 'Solide. Mit Treppe statt Aufzug und einem Spaziergang nach dem Essen schaffst du die 8.000.'); else add('good', 'Aktivität', `Sehr aktiv: Ø ${n} Schritte${t}`, 'Stark, weiter so.'); }
   const ox = hd.spo2.filter(x => x.t > Date.now() - 14 * DAY && x.v >= 70).map(x => x.v), om = avg(ox); if (om != null) { const lw = ox.filter(x => x < 90).length; if (om < 94 || lw / ox.length > .05) add('alert', 'Sauerstoff', `SpO₂ öfter niedrig (Ø ${Math.trunc(om)} %, ${lw}× unter 90 %)`, 'Uhren messen ungenauer als medizinische Geräte, besonders bei lockerem Sitz. Wiederholt niedrige Nachtwerte können aber auf Atemaussetzer hindeuten. Sprich das bei einem Arzt an, vor allem bei Schnarchen oder Tagesmüdigkeit.'); else add('good', 'Sauerstoff', `SpO₂ im Normalbereich (Ø ${Math.trunc(om)} %)`, 'Keine Auffälligkeiten.'); }
   const sl = hd.stress.filter(x => x.t > Date.now() - 7 * DAY).map(x => x.v), sm = avg(sl); if (sl.length >= 10) { if (sm > 60) add('warn', 'Stress', `Hohes Stresslevel (Ø ${Math.trunc(sm)})`, 'Probier täglich 5 Minuten langsames Atmen (4 s ein, 6 s aus), Pausen ohne Bildschirm und Bewegung an der frischen Luft.'); else if (sm > 40) add('info', 'Stress', `Mittleres Stresslevel (Ø ${Math.trunc(sm)})`, 'Achte auf kurze Pausen im Alltag und genug Schlaf.'); else add('good', 'Stress', `Entspannt (Ø ${Math.trunc(sm)})`, 'Dein Stresslevel ist niedrig.'); }
   return out;

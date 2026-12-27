@@ -35,8 +35,11 @@ function WaterWaves(f, color = Hue.water) {
 /** Kleine Balken ohne Beschriftung: der letzte Tag leuchtet */
 const MiniBars = (vals, color, goal = 0) => { const mx = Math.max(...vals, goal, 1); return h('span.minibars', { style: { '--c': color, '--l': lighter(color) }, 'aria-hidden': 'true' }, vals.map((v, i) => h('i', { style: { height: v / mx * 100 + '%', opacity: v <= 0 ? .18 : i === vals.length - 1 ? 1 : .42 } }))); };
 /** Auswahl nebeneinander wie in iOS: eine Leiste, der gewählte Teil liegt als Kapsel darauf. In Cyber bleiben es einzelne Knöpfe. list: Texte, sel: Stelle, lock: Stelle mit Schloss */
+let _segMove = null;
 function Segmented(list, sel, pick, lock = -1) {
-  return h('div.seg', { role: 'group', class: list.length === 4 ? 'four' : '', style: { '--n': list.length, '--i': sel } }, sel >= 0 ? h('i') : null, list.map((t, i) => h('button', { type: 'button', class: i === sel ? 'on' : '', 'aria-pressed': String(i === sel), onclick: () => pick(i) }, h('span', t), i === lock ? icon('lock', 14) : null)));
+  /* Nach einem Tipp entsteht die Leiste neu: die Kapsel gleitet dann von der alten Stelle los */
+  const key = list.join('|'), m = _segMove, from = m && m.key === key && m.from >= 0 && m.from !== sel && performance.now() - m.t < 300 ? m.from : -1; if (from >= 0) _segMove = null;
+  return h('div.seg', { role: 'group', class: list.length === 4 ? 'four' : '', style: { '--n': list.length, '--i': sel, '--l': Math.max(...list.map((t, i) => Math.max(...t.split(/[ -]/).map(w => w.length)) + (i === lock ? 2 : 0))) } }, sel >= 0 ? h('i', from >= 0 ? { class: 'go', style: { '--from': from } } : null) : null, list.map((t, i) => h('button', { type: 'button', class: i === sel ? 'on' : '', 'aria-pressed': String(i === sel), onclick: () => { _segMove = { key, from: sel, t: performance.now() }; pick(i); } }, h('span', t), i === lock ? icon('lock', 14) : null)));
 }
 /** Auswahl zum Ankreuzen; color für „Vertrage ich nicht“ in Rot */
 const Chip = (t, on, onclick, color) => h('button.chip', { type: 'button', role: 'checkbox', 'aria-checked': String(!!on), onclick, class: on ? 'on' : '', style: color ? { '--c': color } : null }, t);
@@ -53,6 +56,10 @@ const HeroCard = (colors, ic, ...kids) => h('section.hero', { style: { '--a': co
 const HeroChip = (t, ic, onclick) => h('button.herochip', { type: 'button', onclick }, icon(ic, 16), t), HeroText = (t, cls = '') => h('p.herotext', { class: cls }, t);
 /** Knopf auf einer Farbkarte: weiß gefüllt oder leise durchscheinend */
 const HeroButton = (t, onclick, quiet) => h('button.herobtn', { type: 'button', class: quiet ? 'quiet' : '', onclick }, t);
+/** Seite, die ein Konto braucht: worum es geht und der Weg zur Anmeldung */
+const SignIn = (ic, color, title, text) => Card({ class: 'signin' }, IconChip(ic, color, 64), h('h2', title), P(text), Btn('Anmelden oder Konto erstellen', () => Router.open('KONTO'), { filled: true }));
+/** Lange Sportarten nur an der Wortfuge trennen */
+const soft = t => t.replace(/^(Rad|Treppen|Wellen|Gewicht|Mountain|Schnee|Eigen|Gleit|Wind|Kite|Frei|Schwimm|Wasser|Snow|Trail|Roll|Eis|Fitness|Ruder|Cross|Basket|Volley|Tisch|Kampf|Garten)(?=(ergometer|steigen|reiten|heben|bike|schuh|gewicht|schirm|surfen|wasser-Schwimmen|bad|ball|board|lauf|stuhl|laufen|hockey|kurs|gerät|trainer|tennis|sport|arbeit)$)/, '$1\u00ad');
 const persons = n => n === 1 ? '1 Person' : n + ' Personen';
 /** KI erst mit Anmeldung und Zustimmung */
 const needAi = then => Cloud.me ? Consent.need('ai', then) : Router.open('KONTO');
@@ -63,7 +70,7 @@ const sportIcon = id => ({ WALK: 'directions_walk', HIKE: 'directions_walk', NOR
 /** Verlauf der großen Trainingskarte, je Art von Sport eine eigene Stimmung */
 const sportColors = id => ['WALK', 'HIKE', 'NORDIC', 'TRAIL'].includes(id) ? ['#3FCF8E', '#0F8A6D'] : ['BIKE', 'MTB', 'EBIKE', 'ERGO'].includes(id) ? ['#4FA8FF', '#4A4FE0'] : { OUTDOOR: ['#FF8A3D', '#EE2F5E'], WATER: ['#36C8E8', '#1767C9'], WINTER: ['#8FC7F5', '#4A6FD0'], FITNESS: ['#FF6A5E', '#B02A7C'], INDOOR: ['#B06CF5', '#5E3FD0'], BALL: ['#7CCB45', '#1E8E5A'], FIGHT: ['#FF8A4A', '#C4233B'] }[SPORTS[id]?.cat] || ['#8A93A8', '#4B5470'];
 /** Zuletzt gemachte Sportart als Kachel mit Symbol */
-const SportIconTile = (id, active, pick) => h('button.panel.stile', { type: 'button', class: active ? 'active' : '', 'aria-pressed': String(active), style: { '--c': hue(sportColors(id)[0]) }, onclick: () => pick(id) }, IconChip(sportIcon(id), sportColors(id)[1], 38), h('span', sport(id).label));
+const SportIconTile = (id, active, pick) => h('button.panel.stile', { type: 'button', class: active ? 'active' : '', 'aria-pressed': String(active), style: { '--c': hue(sportColors(id)[0]) }, onclick: () => pick(id) }, IconChip(sportIcon(id), sportColors(id)[1], 38), h('span', soft(sport(id).label)));
 /** Werkzeug als Kachel: Symbol oben, Name darunter */
 const ToolTile = (ic, color, text, onclick, locked) => h('button.panel.ttile', { type: 'button', onclick }, h('span', IconChip(ic, color, 38), locked ? () => locked() ? icon('lock', 16, '#E8B830') : null : null), h('b', text));
 const MINI_LOOK = { morning: ['wb_sunny', '#FFB63D', '#F26A3D'], office: ['self_improvement', '#45B8F0', '#2E6BD9'], hiit7: ['local_fire_department', '#FF6A5E', '#C4245C'], core: ['fitness_center', '#B06CF5', '#6A3FD0'], legs: ['directions_run', '#3FCF8E', '#138A72'], calm: ['bedtime', '#6E7BFF', '#3A3AA8'] };
@@ -91,7 +98,7 @@ const TRAINING_GOAL = 30;
 /** Die drei Tagesziele für die Herz-Ringe: Schritte, Trainingsminuten und Wasser */
 function heartGoals() {
   const t = Day.today(), g = Food.goals(), steps = stepsToday() || 0, run = Workouts.run(), min = sum(Workouts.list().filter(w => w.start >= t), durMin) + (run ? Math.trunc(Workouts.secs(run) / 60) : 0), ml = Food.ml(Date.now());
-  return [['Schritte', nf(steps), steps / Math.max(1, g.steps), Hue.steps], ['Training', `${min} / ${TRAINING_GOAL} min`, min / TRAINING_GOAL, Hue.training], ['Trinken', `${nf(ml / 1000, 1)} / ${nf(g.waterMl / 1000, 1)} l`, ml / Math.max(1, g.waterMl), Hue.water]];
+  return [['Schritte', nf(steps), steps / Math.max(1, g.steps), Hue.steps], ['Training', `${min} / ${TRAINING_GOAL} min`, min / TRAINING_GOAL, Hue.training], ['Trinken', `${liters(ml)} / ${liters(g.waterMl)} l`, ml / Math.max(1, g.waterMl), Hue.water]];
 }
 /** Schritte der letzten 7 Tage, heute zuletzt */
 function stepsWeek() { const t = Day.today(), d = by(Watch.history().steps.filter(b => b.t >= Day.add(t, -6)), b => Day.start(b.t)), v = Array.from({ length: 7 }, (_, i) => sum(d.get(Day.add(t, i - 6)) || [], b => b.steps)); v[6] = Math.max(v[6], Watch.live().steps || 0); return v; }
