@@ -1,0 +1,1824 @@
+56	Ullas Reiterhof			39	256
+41	Sportplatz Kofferen			45	3182
+40	Hallenbad Titz	Schulstraße	Titz	13	4259
+46				12	4262
+39	Spielvereinigung Kirch-Grottenherten 1945			10	4836		sv-kirchherten.de
+56	Fjordhof Heuter	Hauptstraße 37	Gangelt	54	270	02454 8282	http://www.fjordhof-heuter.de
+60	Schützenhalle			138	369
+0,11	Gemeinschaftspraxis an der Linde	Starzend 37	Gangelt	128	490	02454 6600		Mo–Fr 7:30–12:00; Mo, Di, Do 14:30–18:00
+23	Praxis - Dr.Christa Schirdewahn	Bahnhofstraße 7	Gangelt	56	493	02454 937317	www.sonnenscheinpraxis.de	Mo–Di, Do 8:00–18:00, Mi 7:30–12:00, Fr 8:00–12:00
+1	Birg.dent	Geilenkirchener Straße 73	Gangelt	52	599	02454 8580	birgdent.de	Mo–Di, Do 8:00–12:30, 14:00–18:00; Mi, Fr 8:00–12:30
+86	Begegnungsstätte Waldenrath	Corneliusstraße	Heinsberg	141	720
+86	Jugendtreff Waldenrath	Kirchstraße	Heinsberg	134	734
+0				146	752		www.allgemeinmedizin-heinsberg.de	Mo–Di 8:00–15:00; Mi 8:00–13:00; Do 8:00–16:00; Fr 8:00–14:30; Sa–So, Feiertag zu
+24	Praxis für Physiotherapie Felix Schneider	Hauptstraße 142	Hückelhoven	80	2377	02462 74418	praxis.physio-schneider-brachelen.de	Termine nach Vereinbarung
+10	Gemeinschaftspraxis Schneider, Müller	Hauptstraße 142	Hückelhoven	80	2377	02433 4404		Mo–Fr 8:30–11:00; Mo, Di, Do, Fr 15:00–19:00
+1	Praxis Dr. Stefan Jansen	Hauptstraße 79	Hückelhoven	60	2398	02462 5441		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00, Mi 12:30–16:00
+39	SV Brachelen 1920 e.V.			92	2416		www.sv1910brachelen.com
+67	Drei Linden			135	2935
+36				63	4255
+1	Sebastian Kinny	Linnicher Straße 5	Titz	65	4275		www.zahnarzt-titz.de	Mo 8:00–13:00, 14:00–18:00; Di 8:00–12:30, 13:00–16:00; Do 9:00–13:00, 14:00–19:00; Fr 8:00–12:30
+56	Capitelshof			121	4430	02463 7136	www.capitelshof.de
+42	Tennisanlage Im Erlenbruch			217	124		tc-langbroich.de
+86	Bürgertreff Langbroich	Schulsteg 1	Gangelt	213	191		buergertreff-langbroich.weebly.com
+56	Reitsportzentrum Pütt	Pütt 12	Heinsberg	230	635	02452 159303	www.reitsportzentrum-puett.de
+1	Praxis Dr. Mona Marconi	Birgdener Straße 17D	Heinsberg	153	710	02452 101618	zahnaerztin-heinsberg.de	Mo 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Fr 8:00–13:00
+0	Gemeinschaftspraxis Gellissen, Koss	Birgdener Straße 19	Heinsberg	155	713	02452 23574		Mo–Fr 8:00–12:00; Di, Do 17:00–18:00
+0	Praxis Dr. med. Bernhard Bongartz	Am Hellenkamp 21	Heinsberg	192	1724	02453 1212		Mo–Fr 8:00–12:00; Mo, Di, Do 17:00–19:00
+46				162	2273
+86	Bürgerhaus	Scheifendahl 65	Heinsberg	329	746
+56	Donseler Hof			268	1135
+86	Bürgerhalle Horst	Rickenbacher Weg 1	Heinsberg	279	1782
+41	TuS Jahn Hilfarth			317	2097
+0	Praxis Dr. med. Heinrich Ullrich	Tannenstraße 38	Hückelhoven	335	2135	02433 41766		Mo–Fr 9:00–11:00; Di, Do 14:30–16:30
+1	Gemeinschaftspraxis Esser, Grates	Aachener Straße 89	Hückelhoven	301	2775	02435 3300
+1	Praxis Dr. Henry Schneider	Aachener Straße 38	Hückelhoven	335	2786	02435 448362	www.zahnarzt-baal.de
+11	Kardiologie Hückelhoven			347	2788		www.xn--kardiologie-hckelhoven-4lc.de	Mo–Do 8:00–13:00, 14:00–17:00; Mi, Fr 8:00–13:00
+0	Hausarztpraxis Baal - Golovko und Simon	Aachener Straße 32	Hückelhoven	339	2793	02435 467		Mo–Do 8:00–12:00; Mo, Di 16:00–18:00; Fr 16:00–19:00
+66	Rheinisches Feuerwehrmuseum e.V.	Hauptstraße 23	Erkelenz	321	3230	02435 3971		Sa 14:00–17:00; So 11:00–17:00
+24	Physiotherapie Schindeldecker	Hauptstraße 18a	Erkelenz	324	3231	02435 1777	physiotherapie-schindeldecker.de	Nach Vereinbarung
+0	Praxis Ayman Hasanain	Hauptstraße 3	Erkelenz	324	3244	02435 1433
+1	Zahnarzt Marius Wego	Kirchplatz 20	Erkelenz	322	3264	02435 3000	www.zahnarzt-loevenich.de	Nach Vereinbarung
+24	Physiotherapie Noll	Kirchplatz 20	Erkelenz	322	3265	02435 6429644	www.noll-physiotherapie.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–20:00
+38	Vereinsheim STV Lövenich 1919 e.V.	Toni-Zündorf-Weg 1	Erkelenz	340	3328		www.stv-loevenich.de	Fr 19:00–23:00
+44				331	3618
+56	Sievers Performance Horses	Schleiden 38	Heinsberg	371	1073	02452 1550363	http://www.tivio-jessie-james.de
+1	Gemeinschaftspraxis Grittern, Grafen	Glockenlandstraße 18	Heinsberg	378	1448	02452 61749
+75	Ars Vivendi	Jägerstraße 16	Heinsberg	408	1468	02452 25364
+1	Praxis Dr. Stefan Maubach	Erkelenzer Straße 19	Heinsberg	427	1487	02452 931314	www.zahnarztpraxis-dr-maubach.de	Mo 8:30–12:30, 14:00–18:30; Di 8:30–12:30, 14:00–19:00; Mi, Fr 8:30–13:00; Do 8:30–12:30, 14:00–18:00
+10	Praxis Dr.med. Annette Grittern	Falderstraße 21	Heinsberg	390	1528	02452 61166		Mo, Do 9:00–11:00, 17:30–18:30; Di–Fr 9:00–11:00
+52				353	2089
+1	Praxis Dr. med. dent. Lovorka Schreiber	Am Grüngürtel 12	Hückelhoven	371	2176	02433 42668
+45				434	2185
+66	Korbmachermuseum	Nohlmannstraße 22	Hückelhoven	369	2193
+80	Corso Filmpalast	Breite Straße 3	Hückelhoven	428	2221	02433 42026	www.kino-hueckelhoven.de
+63	Ultraleicht Flugplatz Heinsberg Selfkant			507	532		www.ul-hs.de
+86	Bürgerhaus Aphoven	Heideweg 38	Heinsberg	461	694		aphoven.wixsite.com/buergerhaus
+56	Pferdesportzentrum "Willy Laprell"			525	898		http://www.reit-und-fahrverein-heinsberg.de/verein_pferdesportzentrum.php
+0	Praxis Dr.med. Margretjohanna Lukowniak	Grebbener Straße 12	Heinsberg	541	1371	02452 64044		Mo, Di, Do 8:00–13:00; Mi, Fr 8:00–12:00; Mo, Di, Do 15:00–18:00; Sa 9:00–10:00
+1	Gemeinschaftspraxis Husung,Husung-Kunert	Grebbener Straße 6	Heinsberg	548	1390	02452 2747
+45				465	1464
+33,50	Jugend- und Sportpark „Halden Heights“ Hückelhoven			545	2164
+51				544	2165
+24	Markus Hellmich	Rheinstraße 40	Hückelhoven	478	2211	02433 938784	www.markus-hellmich.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+6	Praxis Dr. med. Karl-Josef Pfennigs	Haagstraße 34	Hückelhoven	521	2223	02433 1672		Mo–Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 15:00–17:00
+11,10,21	Praxis Dr. med. Jens Benders	Haagstraße 34	Hückelhoven	520	2224	02433 1773	www.deine-hausarztpraxis.de	Mo–Di 9:00–12:00, 15:00–17:30; Mi 9:00–12:00; Do 9:00–12:00, 15:00–17:30; Fr 9:00–12:00
+1	Praxis Dr. Rob Sluyter	Haagstraße 37	Hückelhoven	516	2224	02433 2557
+10	Praxis Dr. med. Berthold Mandel			516	2225	02433 84866		Mo–Fr 10:00–12:00; Di, Do 10:00–12:00, 16:00–18:00
+19,8	Praxis für Chirurgie und Ästhetik			517	2225	02433 8091	chirurgie-hueckelhoven.de	Mo–Do 8:00–18:00; Mi 8:00–15:00; Fr 8:00–13:00; Sa–So, Feiertag zu
+6	Praxis Dr. med. Thomas Neuhaus			517	2225	02433 85967		Mo–Fr 8:00–12:00; Mo–Fr 15:00–18:00
+15	Gemeinschaftspraxis Kuypers, Schlemper			516	2225	02433 86071		Mo–Do 8:30–11:30, 14:00–17:00; Mi, Fr 8:30–11:30
+6	Praxis Dr. med. Roman May			539	2229	02433 526852		Mo–Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–16:00
+3	Praxis Dr. med. Claus Moll			539	2229	02433 85152		Mo–Fr 9:00–12:00; Di, Do 15:00–18:00
+10	Gemeinschaftspraxis Krämer, Großmann-Rademakers			539	2229	02433 913030		Mo–Do 8:00–11:00, 15:30–17:00; Mi, Fr 8:00–11:00
+10	Gemeinschaftspraxis Lamberti, Herz			525	2231	02433 8041		Mo–Do 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00
+1	Praxis Dr. Andreas Kowallik			525	2231	02433 442852	zahnarztpraxis-hueckelhoven.de	Mo–Do 8:00–20:00; Fr 8:00–14:00
+0	Privat- und Kassenpraxis für Allgemeinmedizin Axel Kuchem			533	2232	02433 444736	www.allgemeinmedizin-kuchem.de	Mo–Do 8:00–12:00, 15:30–17:30; Mi 8:00–11:00; Fr 8:00–11:00, 14:00–19:00; Mehr Details: Siehe Webseite
+8	MVZ-Zweigpraxis Hückelhoven	Jülicher Straße 8	Hückelhoven	499	2234	02433 1771	mvz-uebach.de/orthopaedie-und-unfallchirurgie/mvz-zweigpraxis-hueckelhoven/	Mo 8:00–14:00; Di, Do 8:00–13:00, 14:00–19:00; Mi, Fr 8:00–13:00; Do 8:00–13:00, 16:00–20:00
+10	Praxis Dr. med. Gernot Sachs	Parkhofstraße 64	Hückelhoven	541	2236	02433 2992		Mo 9:00–11:00
+1	Praxis Dr. Brigitte Beumers	Parkhofstraße 36	Hückelhoven	520	2239	02433 86470	www.dr-beumers.de	Mo 8:00–12:00, 14:30–18:00; Di, Do 8:00–12:00, 14:30–19:00; Mi 8:00–12:00; Fr 8:00–13:30, 14:00–18:00
+1	Praxis Dr. Norbert Meuser	Parkhofstraße 17	Hückelhoven	507	2241	02433 2535
+36				537	2244
+8	MVZ ZenTrOS	Vielhauerweg 1	Hückelhoven	521	2250	02433 918861	www.mvz-zentros.de	Mo 8:00–13:00, 15:00–18:00; Di, Do–Fr 8:00–13:00
+72	Stadtbücherei Hückelhoven			544	2254		www.stadtbuecherei-hueckelhoven.de	Mo 13:00–15:00; Di 10:00–12:00, 13:00–17:00; Mi 10:00–19:00; Do 10:00–12:00, 13:00–17:00; Fr–Sa 10:00–12:00; So, Feiertag zu
+0	Praxis Dr. med. Peter Schwark-Busch	Vielhauerweg 4	Hückelhoven	518	2255	02433 2560		Mo–Fr 9:00–11:00; Mo, Di, Do 17:30–18:30
+10	Praxis Dr. med. Wolfram Hesselbarth	Jülicher Straße 13	Hückelhoven	498	2257	02433 912411		Mo, Di 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 15:00–18:30
+39	Turnhalle			539	2259
+72	Kath. Bücherei			505	2263
+1	Praxis Dr. Carsten J. Richter	Dinstühlerstraße 69	Hückelhoven	514	2264	02433 85111	www.ihr-zahnarzt-hueckelhoven.de	Mo, Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–20:00; Mi 8:00–12:00; Fr 8:00–13:00
+33	Wellyou			545	2271	02433 5266550	wellyou.eu/studio/hueckelhoven	Mo–Fr 6:00–23:00; Sa–So 8:00–23:00; Feiertag 9:00–21:00
+0	Gemeinschaftspraxis für Allgemeinmedizin	Dinstühlerstraße 28	Hückelhoven	496	2293	02433 84866	praxis-schopphoven.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–12:00
+42	Tennisclub Blau-Weiß Hückelhoven			546	2343
+1	Praxis Dr. Burkhard Lenz	Holzapfelstraße 37	Hückelhoven	476	2428	02433 959741	www.praxis-lenz.de	Mo–Do 8:00–12:30, 14:30–19:00; Mi 8:00–12:30; Fr 8:00–14:00
+38,60	Bruderschaft Doveren			509	2479
+0	Praxis Dr. med. Franz Reiners	Mölleberg 13	Hückelhoven	459	2490	02433 4049		Mo–Fr 9:00–12:00; Mo, Di, Do, Fr 18:00–19:00
+44				523	2935
+63	Flugsport und Modellbauverein Erkelenz e.V..			485	3635
+39	SV Holzweiler 1920 e. V.			520	3923
+67	Aussichtspunkt Skywalk Jackerath			457	4646		www.rwe.com/nachbarschaft/rwe-erleben/unsere-aussichtspunkte/aussichtspunkt-skywalk/
+16	Praxis Dr. med. Joachim Mikolas	Sittarder Straße 1	Heinsberg	591	912	02452 187637
+6	Praxis Dr. med. Dirk-Bijan Zarrinnam	Geilenkirchener Straße 13-15	Heinsberg	581	916	02452 4244	www.zarrinnam.de	Mo–Fr 8:00–12:00; Mo 15:00–17:30; Di, Do 15:00–18:30
+23	Praxis Dr. med. Richarda Claßen	Westpromenade 90	Heinsberg	643	917	02452 22119
+10	Gemeinschaftspraxis Kolen, von Sachs	Westpromenade 90	Heinsberg	643	917	02452 3055		Mo, Do 8:00–18:00; Di–Fr 8:00–12:00
+23	Praxis Dr. med. dent. Wolfgang Zant	Hochstraße 2	Heinsberg	592	918	02452 24018		Mo 8:00–12:00, 13:00–16:00; Di 8:00–15:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–17:00
+3	Praxis Dr. med. Julia Reeve	Hochstraße 2	Heinsberg	593	919	02452 91110	www.frauenarzt-heinsberg.de	Mo, Fr 8:00–18:00; Di, Do 8:45–20:00; Mi 8:00–12:00; Mo 14:00–19:00; Di 14:00–17:00; Do 15:00–17:00
+23	Gemeinschaftspraxis Zirfas, Schröder	Hochstraße 8	Heinsberg	596	920	02452 21751
+8	Gemeinschaftspraxis Frost, Niedhart	Liecker Straße 23	Heinsberg	646	925	02452 900010		Mo–Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00
+66	BEGAS HAUS	Hochstraße 21	Heinsberg	602	925		http://www.limburg-bernd.de	Di–Sa 14:00–17:00; So 11:00–17:00
+8	Dr. med. Christoph Lentz	Gangolfusstraße 42	Heinsberg	618	926	02452 21021		Mo, Di 9:00–12:00, 15:00–17:30; Mi 9:00–13:00; Do 9:00–12:00, 15:00–18:30; Fr 9:00–12:00
+0	Praxis Dr.med. Ute Krüppel-Mainka	Gangolfusstraße 34	Heinsberg	625	928	02452 9774970		Mo–Fr 9:00–11:00; Di, Do 16:00–18:00
+1	Praxis Dr. Alexander Esser	Rathausstraße 1	Heinsberg	624	929	02452 2747
+4	Praxis Dr. med. Andreas Ganser	Rathausstraße 1	Heinsberg	624	930	02452 978200		Mo, Do 8:30–12:00, 15:00–17:30; Di 8:30–12:00, 15:00–18:30; Mi, Fr 8:30–12:00
+10	Gemeinschaftspraxis Kluth, Holtey-Küppers	Rathausstraße 1	Heinsberg	624	930	02452 4040		Mo, Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–19:00
+3	Dr. med. Lohse-Bister	Rathausstraße 1	Heinsberg	623	931	02452 3436		Mo–Fr 8:30–12:00; Mo, Di, Do 15:00–18:00
+1	Praxis Dr. Emunds-Riemkasten	Rathausstraße 2	Heinsberg	621	931	02452 21477
+10	Gemeinschaftspraxis Lipinski	Rathausstraße 1	Heinsberg	623	931	02452 4040		Mo, Di 9:00–12:00, 16:30–18:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 17:00–19:00
+6	Dr. med. Gernot Heußen	Liecker Straße 22	Heinsberg	640	932			Mo–Sa 9:00–7:00
+7	Praxis Dr. med. Dieter Röttger	Liecker Straße 22	Heinsberg	640	932	02452 22655		Mo–Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–12:00
+79	Freilichtbühne			602	934
+72	Stadtbücherei Heinsberg	Patersgasse 6	Heinsberg	617	938	02452 14113	http://www.heinsberg.de/leben-arbeiten/buecherei/	Di 10:00–17:00; Mi 15:00–18:00; Do 10:00–18:00; Fr 10:00–14:00; Sa 10:00–13:00
+1	Gemeinschaftspraxis Beckers und Dohmen	Apfelstraße 38	Heinsberg	632	940	02452 21915	www.zahnarztpraxis-heinsberg.de	Mo–Do 8:00–20:00; Fr 8:00–16:00
+15	Praxis Dr. med. Konrad Amery	Liecker Straße 7	Heinsberg	642	940	02452 3848		Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+1	Praxis Dr. Basim Nassar	Liecker Straße 7	Heinsberg	643	940	02452 22400
+10	Praxis Dr. med. Peter Rose	Auf dem Brand 2	Heinsberg	644	942	02452 22999	http://www.dr-peter-rose.de	Mo, Do 8:30–12:00, 16:00–18:00; Di, Mi 8:30–12:00
+67	Am Himmelsgärtchen			590	944
+10	Med. Versorgungszentrum Diaverum Heinzberg GbR	Stiftsstraße 21	Heinsberg	641	947	02452 2790		Mo–Fr 9:00–12:00; Di zu; Do zu
+11	Praxis Dr. med. Willibert von Berg	Stiftsstraße 21	Heinsberg	641	947	02452 101883	www.kardiologie-heinsberg.de	Mo, Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+3	Gemeinschaftspraxis Noll, Schüttert, Weitz	Stiftsstraße 21	Heinsberg	642	947	02452 909828	www.gynpraxis-heinsberg.de	Mo, Mi 8:00–12:00; Di 8:00–13:00; Do 8:00–16:00; Fr 8:00–14:00; Mo 13:00–18:00; Di 15:00–20:00; Do 14:00–20:00
+17	Gemeinschaftspraxis Kretz, Lappenküper	Stiftsstraße 21	Heinsberg	641	949	02452 3113	www.urologie-heinsberg.de	Mo, Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–20:00; Fr 7:30–14:00
+20	Gemeinschaftspraxis Honinx, Ihm, Breitkopf, Steidle	Stiftsstraße 21	Heinsberg	641	949	02452 924450	www.radiologie-heinsberg.de/de	Mo–Do 8:00–17:00; Mi, Fr 8:00–13:00
+4	Gemeinschaftspraxis Abou Lebdi, Hagedorn, Jülicher	Stiftsstraße 21	Heinsberg	641	949	02452 4818	www.kinderarztpraxis-mit-herz.de	Mo–Fr 9:00–12:00; Mo, Di, Do 14:00–17:00
+15	Praxis Dr. med. Philipp Verbeek	Erzbischof-Philipp-Straße 6	Heinsberg	609	950	02452 25336		Mo, Do 9:00–12:00, 14:00–16:00; Di 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–14:00
+0	Praxis Dr.med. Hans-Juergen Nütten	Erzbischof-Philipp-Straße 8	Heinsberg	606	950	02452 61770		Mo–Fr 9:00–12:30; Di, Do 16:30–18:30
+80	Roxy	Hochstraße 95	Heinsberg	619	950		roxy-hs.de
+1	Praxis Dr. N. Malekpour	Hochstraße 105	Heinsberg	623	952	02452 22863	drmalekpour.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–20:00; Fr 8:00–15:00
+10	Praxis Dr. med. Bernhard Stelzer	Ostpromenade 106	Heinsberg	648	973	02452 5045		Mo–Do 10:00–12:00, 17:00–19:00; Mi, Fr 10:00–12:00
+10	Praxis Dr. med. Reinhard Kusiek	Ostpromenade 106	Heinsberg	649	973	02452 1565491		Mo, Di, Do 10:00–12:00, 17:00–19:00; Mi, Fr 10:00–12:00
+1	Praxis Dr. Maher Saad	Ostpromenade 89	Heinsberg	647	980	02452 909030
+1,2	Praxis Dr. Bianca Naderimehr	Ostpromenade 89	Heinsberg	647	980	02452 5088
+1,2	Praxis Dr. April Müller	Ostpromenade 85	Heinsberg	645	983	02452 4414
+19	Gemeinschaftspraxis Jörling, Schmidt	Schafhausener Straße 11	Heinsberg	604	991	02452 3101	www.praxisklinik-hs.de	Mo–Do 8:00–18:00; Fr 8:00–17:00; Sa 8:00–12:00
+0	Praxis Dr.med. Christiane Schmitz	Valkenburger Straße 11a	Heinsberg	624	997	02452 3166		Mo–Fr 8:00–12:00; Mo, Di, Do 16:00–18:00
+4	Gemeinschaftspraxis Becker, Borchard	Haagweiher 26	Heinsberg	607	1008	02452 91070		Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+46				586	1008
+16	Praxis Dr. med. Hajo Di Landro	Valkenburger Straße 35E	Heinsberg	620	1036	02452 1809500		Mo–Fr 9:00–12:30
+40	Hallenbad Heinsberg	Schafhausener Straße 39	Heinsberg	586	1042
+45				578	1046
+50				580	1048
+0	Praxis Dr. med. Elisabeth Hermanns	Robert-Bosch-Straße 1	Heinsberg	591	1083	02452 9770830	http://www.bd-dr-hermanns.de
+8	Praxisklinik am Park - Heinsberg	Boos-Fremery-Straße 33	Heinsberg	593	1440	02452 64774	praxisklinikampark-heinsberg.de	Mo, Di, Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–13:00
+3	Praxis Dr. med. Joaquin Hoffmeister	Boos-Fremery-Straße 28	Heinsberg	600	1445	02452 65070		Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00; Di 15:00–20:00
+1	Zahnarztpraxis Arslan Nilgün	Parkstraße 9	Heinsberg	582	1449	02452 64900		Mo, Di 8:00–11:30, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–11:30, 14:00–19:00
+0	Praxis Dr.med. Ernst Lennartz jun.	Boos-Fremery-Straße 27	Heinsberg	599	1449	02452 61770		Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 17:00–18:00
+1	Praxis Dr. Norbert Walters	Graf-von-Galen-Straße 81	Heinsberg	593	1504	02452 61777
+67	Wasser.Blick 25 - Adolfosee			564	1678		www.npsn.de/index/lang/de/artikel/1372
+16	Praxis Dr. med. Hildegard Bliersbach-Blank	Burgstraße 31A	Hückelhoven	626	1781	02433 959435		Mo–Do 8:00–12:00; Di 10:00–12:00, 16:00–21:00; Fr 10:00–12:00
+0	Gemeinschaftspraxis Lehnen-Holtum, Etzbach, Pelzer	Burgstraße 49	Hückelhoven	613	1783	02433 52723		Mo, Mi, Fr 8:00–12:00, 15:30–18:00; Do 15:30–18:00
+4	Gemeinschaftspraxis Dominick, Kox	Schmitterstraße 24	Hückelhoven	645	1887	02433 958041		Mo–Do 8:00–12:30, 14:30–17:00; Mi, Fr 8:00–12:30
+1	Dr. med. dent. Werner Jansen	Schmitterstraße 27	Hückelhoven	649	1889	02433 60677
+10	Gemeinschaftspraxis Eßer, Wozelka	Am Haller 2	Hückelhoven	638	1901	02433 51677		Mo, Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–19:00
+1	Praxis Dr. Mohamed Daowd	Albert-Schweitzer-Straße 2	Hückelhoven	639	1935	02433 51676
+0	Praxis Dr. med. Wilhelm Oberbusch	Gronewaldstraße 15	Hückelhoven	589	1953	02433 5041		Mo–Fr 8:00–13:00; Mo, Di, Do 16:00–19:00
+33	Ivo’s Fitness World	Jacobastraße 82		616	2056	02433 1800	www.ivosfitnessworld.de	Mo–Fr 6:00–0:00; Sa–So 8:00–19:00
+67	Millicher Halde			569	2073
+67	Weinbergplatz			556	2107
+67	Himmelstreppe			553	2127
+66	Bergbaumuseum Schacht 3			577	2159
+86	Begegnungszentrum Friedrichplatz			592	2172		quartier-schacht3.de/lebenimquartier/begegnungszentrum/
+20	Radiologie Erkelenz			558	2178	02431 973690	www.radiologie-erkelenz.de	Mo–Do 8:00–17:00; Fr 8:00–13:00
+1	Zahnarztpraxis Dr. Hemsig			558	2180	02433 904830	www.zahnarzt-hemsing.de	Mo 9:00–12:00; Di 9:00–12:00, 15:00–18:00; Mi 12:00–16:00; Do 9:00–12:00, 15:00–18:00
+26	Ergotherapie van Thoor			559	2181
+3	Gynaecolution			559	2182	02433 2332	www.gynpraxis-online.de	Mo, Do 9:00–12:30, 15:30–19:00; Di 9:00–12:30; Mi 9:00–12:00; Do 9:00–12:30, 15:00–17:00; Fr 9:00–15:00
+1	Praxis Dr. Harun Atakul	Parkhofstraße 107	Hückelhoven	563	2219	02433 918666
+86	Türkischer Kulturverein Merkez Camii			596	2220
+66	Mineralien- und Bergbaufreunde	Ludovicistraße 1	Hückelhoven	602	2227	02433 2627	www.museum-hueckelhoven.de	So 12:00–17:00; Mi 18:00–21:00
+44				610	2232
+40	Hübad	Martin-Luther-Straße 22	Hückelhoven	561	2246		huebad.de
+44				642	2256
+78	Aula des Gymnasiums Hückelhoven	Hartlepooler Platz 9	Hückelhoven	555	2257
+45				648	2265
+4	Praxis Dr.med. Thomas Seidel	Doktor-Ruben-Straße 30	Hückelhoven	553	2266	02433 86656		Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+3	Praxis Dr. med. Andreas Heimann	Doktor-Ruben-Straße 32	Hückelhoven	557	2266	02433 86433	http://www.xn--frauenarzt-homopathie-hckelhoven-xgd7s.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 15:00–17:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 9:00–12:00
+23	Praxis Dr. med. Alfred Holle	Berresheimring 42	Hückelhoven	552	2269	02433 2080		Mo, Do 9:00–12:00, 14:30–18:30; Di 9:00–12:00, 15:00–20:00; Mi, Fr 9:00–12:00
+39	Mehrzweckhalle Hetzerath			578	2733
+30	Tierwell	Leinröste 37	Erkelenz	596	2733		http://tierwell.de
+38,60	Schützenhalle			578	2739
+86	Jugendheim			581	2741
+44				620	3370
+52				635	3469
+1	Birgit Haase	Kirchweg 33	Erkelenz	577	3502	02431 76276		Mo 9:00–12:00, 14:00–18:00; Di, Do 9:00–12:00, 14:00–20:00; Mi, Fr 7:00–12:00
+39	Ultraleichtflugplatz Kückhoven			648	3585
+63	Am Wackerather Nußbäumchen			745	419
+0	Praxis Dr.med. Bernhard Prinz	Tülmerstraße 17	Heinsberg	727	736	02452 8545		Mo–Fr 8:00–12:00; Di 16:00–18:00; Do 16:30–20:00
+38,60	Sportschützen Heinsberg 1955	Kirchhover Bruch	Heinsberg	742	835	02452 2089727	www.ssh1955.de
+42	TennisTreff Heinsberg GbR	Horster Weg 43	Heinsberg	744	853		www.tennistreff-heinsberg.de
+0	Gemeinschaftspraxis Trevisan, Thissen, Bongartz	Liecker Straße 42	Heinsberg	650	904	02452 22916		Mo–Fr 8:00–12:00; Di, Do 16:00–18:00
+1	Praxis Dr. Heinrich Wolters	Gerberstraße 22	Heinsberg	658	939	02452 21155
+22	Städtisches Krankenhaus Heinsberg			651	949	02452 1880	www.krankenhaus-heinsberg.com	Immer offen
+1	Praxis Dr. Wilhelm Baltes	Genneper Straße 3	Heinsberg	654	966	02452 22727		Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Fr 8:00–14:00
+1,2	Dr. med. dent. M. Eren	Humboldtstraße 18	Heinsberg	669	1098
+33	Active	Josef-Melchers-Straße 4	Heinsberg	703	1110	02452 155980
+1	Praxis Dr. Anka Mühlstroh	Küpper 7	Heinsberg	678	1329	02452 931181
+0	Praxis am Ratheimer Mühlenbach	Mühlenstraße 2	Hückelhoven	670	1778	02433 51615		Mo 7:45–13:00, 15:00–18:00; Di, Do 7:45–13:00, 15:30–18:00; Mi, Fr 7:45–12:00
+39	Mehrzwecksporthalle			679	1829
+45				675	1831
+44				678	1832
+4	Labormedizin Dr. Hanno Kehren	Hermann-Janßen-Straße 26	Hückelhoven	670	1851	02433 952872
+45				679	1853
+1	Praxis Dr. Ralf Wolter	Bahnhofstraße 70	Hückelhoven	660	1866	02433 5263515
+1	Praxis Dr. Wolfgang Ruhnau	Bahnhofstraße 68	Hückelhoven	660	1867	02433 5098
+1	Praxis Dr. Norbert Wasch	Gendorfer Straße 25	Hückelhoven	684	1868	02433 958880
+1,2	Mundraum 32	Heerstraße 12a	Hückelhoven	661	1885	02433 9642470	mundraum32.de	Mo 8:30–12:30, 13:30–16:45; Di 8:30–12:30, 13:30–19:30; Mi 8:30–12:30, 13:30–17:45; Do 8:30–12:30, 13:30–18:00
+3	Praxis Dr. med. Jürgen Legewie	Buscher Straße 33	Hückelhoven	671	1919	02433 959155	http://www.frauenarzt-ratheim.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+0	Praxis Dr. med. Lutz Cleophas	Buscher Straße 47	Hückelhoven	678	1924	02433 51062		Mo–Fr 8:00–12:00; Di, Fr 16:00–19:00
+0	Gemeinschaftspraxis Mertens, Schendt	Meurerstraße 49	Hückelhoven	659	1946	02433 5498		Mo–Fr 9:00–11:00, Mo 17:00–19:00, Do 15:00–17:30
+56	RufV-Ratheim	Schulte-Braucks-Straße	Hückelhoven	720	2039	02433 1550363	www.rufv-ratheim.de
+63	Modellflugverein LSV Rurtal e.V.			710	2103
+1	Zahnarztpraxis Christian Paulußen	Eschenbroich 20	Hückelhoven	725	2257	02433 903601	www.zahnarztpraxis-paulussen.de	Mo 8:00–16:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 7:00–13:00; Fr 7:00–12:00
+44				652	2268
+33	i2pro fitness	Aachener Straße 123	Erkelenz	710	3019	02431 9724656	i2pro-fitness.de	Immer offen
+28	Praxis Hofer	Gewerbestraße Süd 41		692	3082		http://www.praxis-hofer.com
+7	Bernd Achim Esser	Theodor-Heuss-Straße 15	Erkelenz	714	3102	02431 96280	www.hno-erkelenz.de	Mo, Di, Do 8:00–11:30, 15:00–17:30; Mi 8:00–11:30; Fr 8:00–12:30
+3	Praxis Dr. med. Karl-Josef Küppers	Theodor-Heuss-Straße 15	Erkelenz	714	3102	02431 70668		Mo, Di 7:30–12:30, 15:00–18:00; Mi–Fr 7:30–12:30
+1	Praxis Dr. Johannes Deriks	Theodor-Heuss-Straße 15	Erkelenz	715	3102	02431 81037	www.praxis-deriks.de	Mo, Do 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 14:30–17:30; Mi, Fr 8:00–14:00
+33	Fitness Hall Erkelenz	Gewerbestraße Süd 52A	Erkelenz	678	3103	02431 9745020	http://fitnesshall.de	Mo–Fr 7:00–23:00; Sa, So 8:00–20:00
+10	Gemeinschaftpraxis Dr. med. Linden, Reiners, Humperdink-Viethen	Theodor-Heuss-Straße 19	Erkelenz	716	3103	02431 76768	praxis-theodor-heuss.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+22	Hermann-Josef Krankenhaus			745	3126	02431 890	www.hjk-erkelenz.de
+10,12	Lungenzentrum Erkelenz	Tenholter Straße 43a	Erkelenz	740	3127	02431 81560	www.lungenzentrum-erkelenz.de	Mo–Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+10	Medizinisches Versorgungszentrum Diaverum Erkelenz	Tenholter Straße 43a	Erkelenz	739	3129	02431 81560		Mo–Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+3	Dr. med. Barmak Adhami	Tenholter Straße 43a	Erkelenz	739	3132	02431 5131		Mo–Fr 8:00–12:00; Mo, Di 15:00–18:00; Do 15:00–19:00
+11	Kardiologische Praxis Erkelenz	Tenholter Straße 43a	Erkelenz	738	3135	02431 2050	www.kardiologie-erkelenz.de	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do, Fr 8:00–12:00, 14:00–17:00
+1	Dr. med. Gregor Wagner	Tenholter Straße 43a	Erkelenz	738	3137	02431 946151		Mo, Do 9:00–13:00, 14:00–17:00; Di 9:00–13:00, 14:00–18:00; Mi, Fr 9:00–13:00
+24	Medifit Erkelenz	Alfred-Wirth-Straße 8	Erkelenz	728	3295	02431 9744500	www.medifit-erkelenz.de	Mo 8:00–20:00; Di 8:00–20:00; Mi 8:00–20:00; Do 8:00–20:00; Fr 8:00–20:00; Sa 9:00–15:00; So zu
+75	The CREW	Alfred-Wirth-Straße 8	Erkelenz	729	3296	02431 9480431	http://www.thecrew-erkelenz.de
+56	Pferdehof Meurer	Am Liesenfeld 28A	Erkelenz	662	3311	02431 3663
+0	Hausärzte Heinsberg			787	636		www.hausaerzte-heinsberg.de
+17	Urologische Privatpraxis im Mühlencampus	Zur Kornmühle 2	Heinsberg	785	638	02452 9963840	www.uro-praxen.de	Mo–Fr 9:00–12:00
+1	Praxis Dr. Wim van Thoor	Waldfeuchter Straße 301	Heinsberg	784	645	02452 989200	http://dr-van-thoor.com	Mo 8:00–17:00; Di, Do 8:00–18:30; Mi 8:00–17:00; Fr 8:00–14:30; Sa–So, Feiertag zu
+40	Freibad Kirchhoven	Schwimmbadstraße 57	Heinsberg	783	777		www.freibadkirchhoven.de	Mo–Fr 11:00–19:00; Sa–So, Feiertag 10:00–19:00
+84	AC Horster See 1964 e.V.	Horster Weg	Heinsberg	778	879		horster-see.de
+46				785	929
+85	SH Dogsport Arena	Zechenring 56	Hückelhoven	782	1834	02433 51331	www.sh-dogsport.de
+30,25	Heilpraktikerin Iris Forster	Palandstraße 16	Hückelhoven	780	2179	02433 9031444	www.osteopathie-forster.de
+52				761	2228
+0	Praxis Dr. med. Heinz-Josef Vergoßen	Erkelenzer Straße 2	Hückelhoven	764	2230	02433 918855		Sprechstunden ab 7:00 Uhr nur nach Termin
+29	Fußpflege Studio	Im Bissen 21	Hückelhoven	789	2278	02433 3008542		Nach Vereinbarung
+75	Gaspers - Taddey	Adam-Opel-Straße 5	Erkelenz	761	3031	02431 70052	www.tanzschule-gaspers.de
+53	Hyper Event Center	Adam-Stegerwald-Hof 1	Erkelenz	778	3053		hyper-erkelenz.de/hec/	Mo–Do 15:00–23:00; Fr ab 15:00; Sa ab 12:00; So, Feiertag 12:00–23:00
+50,51	Pump Track Anlage			788	3054
+39	Karl-Fischer Halle	Schulring 4a	Erkelenz	815	3063
+73	Musikschule des Kreises Heinsberg	Schulring 38	Erkelenz	796	3074	02431 5067
+46				798	3080
+33	Basic Fit	Krefelder Straße 2	Erkelenz	770	3081			Immer offen
+44				814	3087
+39	Erka-Sporthalle	Krefelder Straße 8a	Erkelenz	811	3087
+80	Gloria Filmpalast	Aachener Straße 57	Erkelenz	779	3100	02431 75858	kino-erkelenz.de
+40	ERKA-Bad	Krefelder Straße 1b	Erkelenz	807	3104	02431 942845	erka-bad.de	Mo 10:00–13:00; Di, Do 6:00–21:00; Mi, Fr 6:30–21:00; Sa 8:00–21:00; So 9:00–21:00
+39	Berufsschulhalle			793	3108
+50	Skaterpark Erkelenz			800	3112
+20	Gemeinschaftspraxis Esser, Kick, Mauer, Urban, Schmitz	Am Schneller 13	Erkelenz	752	3121	02431 74061	www.radiologie-erkelenz.de	Mo, Di 8:30–13:00, 13:30–16:30; Mi 8:30–12:00; Do 8:30–13:00, 13:30–18:00; Fr 8:30–13:00, 13:30–15:30
+44				802	3126
+36				810	3128
+1	Praxis Dr. Bernd Beek	Krefelder Straße 24	Erkelenz	837	3129	02431 9743542	www.zahnheilkunde-beek.de	Mo, Di 8:00–17:00; Mi, Do 12:00–20:00; Fr 8:00–12:00
+23	Notdienstpraxis Erkelenz am Hermann-Josef-Krankenhaus	Tenholter Straße 43	Erkelenz	750	3129			Mo–Do 18:00–23:00; Mi, Fr 13:00–23:00; Sa, So, Feiertag 8:00–23:00
+15	Neurozentrum Erkelenz			778	3129	02431 9551020	www.neurozentrum-erkelenz.de	Mo 8:00–14:30, 8:00–9:30; Di 8:00–13:00; Mi 8:00–14:00, 8:00–9:00; Do 8:00–13:00; Fr zu
+15	Praxis Dr. med. Dipl.-Ing. Manfred Gesch	Südpromenade 13	Erkelenz	776	3132	02431 6910		Mo–Fr 9:00–12:00, 14:00–16:00; Mi 9:00–12:00
+72	Stadtbücherei	Gasthausstraße 7	Erkelenz	804	3134		www.erkelenz.de/leben-in-erkelenz/stadtbuecherei/
+4	Praxis Dursunlar	Krefelder Straße 5	Erkelenz	835	3136	02431 6018		Mo–Do 8:15–12:00, 14:15–17:00; Mi, Fr 8:15–12:00
+1	Praxis Dr. Axel Schlicht	Südpromenade 25	Erkelenz	778	3140	02431 70755
+7	Praxis Dr. med. Matthias Voigt	Südpromenade 25	Erkelenz	778	3140	02431 2533		Mo, Do 8:15–14:00, 15:30–18:00; Di, Fr 10:00–14:00, 15:30–18:00
+3	Praxis Dr. med. Thomas Offermanns	Südpromenade 25	Erkelenz	778	3140	02431 70717	www.offermanns.net	Mo–Fr 7:30–12:30; Mo, Do 14:00–16:00; Di 14:00–18:00
+42	Tennisclub Blau-Weiß Erkelenz 1912 e.V.			839	3148
+0	Gemeinschaftspraxis Kußmaul, Roye, Jütten	Markt 9	Erkelenz	793	3161	02431 80850		Mo–Fr 8:00–12:00; Mo 16:00–18:00; Di 16:00–19:00; Do 17:00–20:00; Fr 12:00–14:00
+1	Praxis Dr. Dergaan Mansour	Markt 11A	Erkelenz	793	3162	02431 972811
+1	Praxis Dr. Siegried Honold-Jansen	Brückstraße 2	Erkelenz	801	3162	02431 5300	www.praxis-am-alten-rathaus.de	Mo, Mi 8:30–12:00, 14:00–17:00; Di, Do 8:30–12:00, 14:00–18:30; Fr 8:30–13:00
+4	Gemeinschaftspraxis Eschweiler, Roth	Marktgasse 3	Erkelenz	790	3163	02431 4766		Mo–Fr 8:00–12:00, 13:30–17:30; Mi 8:00–12:00
+3	Praxis Dr. med. Josef Joerißen	Markt 23	Erkelenz	799	3165	02431 3227		Mo, Mi, Fr 8:15–12:30; Di 7:00–15:00; Mo 15:00–19:00; Di 13:00–15:00; Do 14:00–19:00
+28	Praxis Hofer	Heinrich-Jansen-Weg 21a		768	3166		http://www.praxis-hofer.com
+0	Praxis Dr. med. Guido van Gumpel	Heinrich-Jansen-Weg 21	Erkelenz	769	3167	02431 2596		Mo–Fr 9:00–12:00; Di, Do 17:00–18:00
+1,2	Praxis Dr. Miriam Mischo	Heinrich-Jansen-Weg 18	Erkelenz	767	3168	02431 3337
+34,33	Mariposa Studios	Südpromenade 28b		788	3169
+1	Praxis Dr. Bernhard Roidl	Kölner Straße 11	Erkelenz	791	3172	02431 72188
+19	Gemeinschaftspraxis Thevissen, Herzog	Heinrich-Jansen-Weg 12	Erkelenz	770	3173	02431 4047	www.chirurgie-erkelenz.de	Mo–Fr 8:00–12:30; Mo, Di, Do, Fr 14:00–17:00
+24,25	Ambulantes Centrum Erkelenz	Heinrich-Jansen-Weg 12	Erkelenz	771	3174	02431 5349	ac-erkelenz-physiotherapie.de
+15	Praxis Dr.med. Marianne Ober	Kölner Straße 8	Erkelenz	792	3175	02431 946549
+1,2	Praxis Dr. Waltraud Bauer	Nordpromenade 5A	Erkelenz	818	3178	02431 972871	www.dr-bauer-kfo.de	Mo, Mi 8:30–12:00, 14:00–17:00; Di, Do 8:30–12:00, 14:00–18:30; Fr 8:30–13:00
+1	Praxis Dr. Michael Stoltenburg	Atelierstraße 5	Erkelenz	772	3179	02431 6556
+3	Praxis Dr. med. Jutta Petit	Nordpromenade 1	Erkelenz	814	3185	02431 70717		Mo–Fr 9:00–11:00
+8	Praxis Dr. med. Hans-Werner Wergers	Kölner Straße 20	Erkelenz	781	3187	02431 4344		Mo 9:00–15:00; Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 9:00–13:00
+3	Praxis Dr. med. Heinz-Josef Greven	Kölner Straße 20	Erkelenz	781	3187	02431 980098		Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00; Di 15:00–19:00; Fr 14:00–16:00
+1	Praxis Dr. Johannes Lennartz	Hermann-Josef-Gormanns-Straße 6	Erkelenz	789	3188	02431 76474		Mo–Do 7:00–22:00; Fr 8:00–14:00
+6	OSG Augenzentrum Erkelenz	Hermann-Josef-Gormanns-Straße 8	Erkelenz	790	3189	02431 96620	www.osg.de/augenzentrum-moenchengladbach-erkelenz/	Mo–Fr 8:00–13:00, 14:00–19:00
+0	Praxis Dr. med. Edith Brüssermann	Kölner Straße 32	Erkelenz	774	3193	02431 2855		Mo–Fr 8:30–11:00, Mo, Di, Do 16:00–18:00
+0		Kölner Straße 57	Erkelenz	767	3194	02431 2469	www.allgemeinmedizin-erkelenz.de	Mo, Do 8:00–12:00, 16:00–18:00; Di–Fr 8:00–12:00
+0	Praxis Dr. med. Ulrich Feder			790	3196	02431 4668		Mo–Fr 8:00–12:00; Di, Do 16:30–18:30
+5	Roderma Praxis für Dermatologie			790	3198	02431 9550750	www.dermatologie-roderma-erkelenz.de	Mo, Mi–Fr 8:30–12:30, 13:00–15:30; Di 8:30–12:30, 13:00–15:30, 17:00–20:00
+24	Praxis für Physiotherapie	Brückstraße 66	Erkelenz	823	3204	02431 6345	www.physiopraxis.team	Mo–Do 8:00–18:00; Fr zu
+1	Zahnarztpraxis Bothung & Neuhof	Theodor-Körner-Straße 29A	Erkelenz	790	3209	02431 1874	www.zahnarztpraxis-erkelenz.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+10	Praxis Dr. med. Volker Stechern			833	3210	02431 3221		Mo–Do 9:00–12:00; Di, Fr 9:00–12:00, 17:30–19:00
+86	Jugendzentrum ZaK			799	3215		zak-erkelenz.ekir.de
+1	Praxis Dr. Thomas Segschneider	Baumschulweg 37	Erkelenz	841	3219	02431 3212	zahnarztpraxis-segschneider.de.tl
+29	Podologiepraxis Reicherdt	Mühlenstraße 13	Erkelenz	793	3222	02431 9452945	podologie-reicherdt.de	Nach Vereinbarung
+42	Tennisclub 81 e.V. Erkelenz			753	3232		http://www.tc81erkelenz.de
+29	Dy's professionelle Fußpflege			794	3234			Di–Fr 9:00–18:30
+30	Kreis für natürliche Lebenshilfe e.V.	Bernhard-Hahn-Straße 30	Erkelenz	826	3313		www.bruno-groening.org
+41,42	Sportpark Erkelenz	Neusser Straße 20	Erkelenz	801	3324	02431 3703	sportpark-erkelenz.de
+38	Postsportverein 1972 e.V.	Ferdinand-Clasen-Straße 32	Erkelenz	834	3337	02431 71112	http://www.post-sport-erkelenz.de
+52				832	3338
+56	Freizeitstall Kaulhausen			806	3701
+72	Kunstbuch Kirche	Kuckumer Dorfstraße 62	Erkelenz	833	3918		landfolge.de/projekt/kunst-kulturlandschaft/
+67	Aussichtsturm Tagebau Garzweiler			772	4184
+67	Aussichtsturm Tagebau Garzweiler			750	4936
+40	Hallenbad Haaren	Alter Klauser Kirchweg 18	Waldfeucht	907	240	02455 624	http://www.hallenbad-haaren.de	Mo 14:00–17:00; Di–Do 6:45–21:15; Fr 8:00–21:15; Sa 11:00–16:00; So 9:00–13:00
+45				915	247
+39	Sportzentrum Haaren			913	252
+0	Praxis Dr. med. Bernhard Prinz	Erlenstraße 16	Waldfeucht	885	361	02452 87007		Mo–Fr 8:00–12:00; Di 16:30–20:00
+1	Gemeinschaftspraxis Diewitz, Missong	Brauereistraße 15	Waldfeucht	907	373	02452 87011
+29	Goldige Füße	Weilerstraße 14A	Wassenberg	880	1507
+44				851	2446
+3	Mücella Türker Fachärztin für Gynäkologie & Geburtshilfe	Karolingerring 4	Erkelenz	898	3195	02431 70717	www.gyn-tuerker.de
+1	Praxis am Karolingerring	Karolingerring 18-20	Erkelenz	902	3197	02431 9442654	www.praxis-am-karolingerring.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+0	Praxis Dr. med. Wolfgang Kempen	Anton-Heinen-Straße 79	Erkelenz	851	3198	02431 3320		Mo–Fr 8:30–12:00; Di, Do 16:30–18:00
+23	Ärztehaus Karo			901	3205
+10	MVZ West	Karolingerring 30	Erkelenz	900	3205	02431 806907	onkologie-erkelenz.de	Mo, Di 8:30–12:00, 14:30–17:00; Mi, Fr 8:30–12:00; Do 8:30–12:00, 14:30–18:00
+0	Praxis Dr. med. Helmut Hermanns	Karolingerring 200-210	Erkelenz	891	3207	02431 3179		Mo–Fr 9:00–11:00; Di, Do 17:00–18:00
+30	Axel Froneberg Heilpraktiker			877	3259
+38,41	SV Niersquelle Kuckum 1927 e.V.			938	3371		niersquelle.de
+38	TuS Keyenberg			937	3372		www.tus-keyenberg.de
+39	Niersstadion im Sportpark Keyenberg			934	3375
+44				923	3711
+39	Sportplatz Venrath			945	3723
+38,41	SV Schwarz-Gelb Venrath 1932 e.V.			943	3727		http://sv-venrath.de
+55	Golfclub MG-Wanlo e.V.			935	3916
+55	Golfclub MG-Wanlo e.V.			912	4036
+67	Aussichtspunkt Tagebau Garzweiler			929	4473
+78	Bürgerhaus Karken			1008	720
+1	Praxis Dr. Klaus Kranz	Roermonder Straße 117	Heinsberg	1008	740	02452 989230	www.zahnarzt-kranz.de	Mo–Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+24	Gesundheitszentrum Karken			1036	750		www.gesundheits-zentrum-karken.de	Mo–Fr 9:00–12:00; Mo, Do, Fr 14:00–19:00; Di, Mi 14:00–18:00
+1	Praxis Dr. Andrea Heinrichs-Huben	Haarener Straße 1	Heinsberg	967	785	02452 7214		Mo, Di, Do 8:30–12:30, Mo 14:30–18:00, Di, Do 14:30–18:30, Mi 8:30–13:00
+0	Praxis Dr.med. Thomas Steinforth	Mühlenstraße 28	Heinsberg	1004	840	02452 989098		Mo–Fr 8:00–11:00, Di, Fr 17:30–18:30, Sa 8:00–10:00
+67	Wasser.Blick 24 Rur			971	1155		www.npsn.de/index/lang/de/artikel/1371
+33	ananas Gym Wassenberg	Auf dem Taubenkamp 4	Wassenberg	972	1440	02432 907447	www.ananasgym.de/wassenberg/	Mo–Fr 7:30–21:00; Sa, So 9:00–16:00
+46				961	1457
+45				955	1459
+40	Parkbad Wassenberg			963	1463		http://www.parkbad-wassenberg.de
+72	Bücherkiste Wassenberg	Am Roßtor 14	Wassenberg	1000	1550	02432 9338414	http://www.buecherkiste-wassenberg.de	Di, Fr 15:00–17:00; Do 10:00–12:00; Sa [1] 10:00–12:00; Feiertag zu
+1	Gemeinschaftspraxis Marohn-Stahl, Janßen	Roermonder Straße 23	Wassenberg	1016	1550	02432 3502
+3	Praxis Dr. med. Achim Blaeser	Roermonder Straße 23	Wassenberg	1016	1550	02432 933888	www.gynpraxis-online.de	Mo, Di, Do 8:30–12:00; Mi 7:30–12:00; Mo, Do 14:30–18:00; Di 16:00–20:00
+66	Leo Küppers Haus	Roermonder Straße 5	Wassenberg	1005	1554			So 15:00–17:00
+24	Physio-Vision, Physiotherapie u. Sport	Am Roßtor 1	Wassenberg	999	1554		www.physio-vision.com
+10	Praxis Dr. med. Nabil Wardeh & Kollegen:innen	Graf-Gerhard-Straße 41	Wassenberg	973	1555	02432 490805	www.hausarzt-wassenberg.de/startseite.html	Mo–Fr 9:00–12:00
+8	Praxis Dr. med. Peter Beckers und Kollegen	Graf-Gerhard-Straße 45-51	Wassenberg	969	1556	02432 49933	op-wassenberg.de	Mo 8:00–13:00, 14:00–18:00; Di, Do 8:00–13:00, 14:00–20:00; Mi, Fr 8:00–12:30
+4	Gemeinschaftspraxis Fuchs			979	1556	02432 939966		Mo–Fr 9:00–12:00, 15:00–17:00; Mi 9:00–12:00
+8,0,10	Gemeinschaftspraxis Dr. med. S. Beckers, Dr. med. A. Wardeh	Roermonder Straße 20	Wassenberg	1005	1556	02432 2323	www.hausarzt-beckers.com	Mo–Fr 8:00–11:00, Mo, Do 16:00–18:00
+8	Orthopädische unfallchirugische Praxisklinik Wassenberg			969	1557			Mo, Mi 8:00–13:00, 14:00–18:00; Di, Do 8:00–13:00, 14:00–20:00; Fr 8:00–13:00
+1	Zahnvilla Wassenberg	Kirchstraße 23	Wassenberg	1007	1595	02432 969622	www.zahnvilla-wassenberg.de	Mo–Fr 8:00–18:00; Fr 8:00–15:00
+1	Zahnarztpraxis Beuran	Kirchstraße 30	Wassenberg	1006	1605	02432 2365	www.zahnarztpraxis-beuran.de	Mo, Di, Do 8:30–12:30, 14:30–18:30; Mi, Fr 8:00–13:00
+36				999	1606
+52				994	1609
+50				1038	1711
+64	Wildgehege			1007	1736
+1	Zahnarzt Dr. Jansen Hoffman	Gladbacher Straße 2	Wassenberg	1045	1755	02432 908383	www.ihre-praxis-fuer-zahnmedizin-in-wassenberg.de	Mo, Di 8:30–12:30, 14:00–18:00; Mi 8:30–13:30; Do 8:30–12:30, 15:00–20:00; Fr 8:30–12:30
+14,0	Hausarztpraxis und Diabetologie	Gladbacher Straße 4	Wassenberg	1047	1759	02432 5252	www.hoeppener-becker.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+0	Praxis Dr. Dommermuth	An der Rennbahn 6	Wassenberg	1040	1759	02432 7061		Mo–Fr 8:00–11:00, Mo, Do 15:00–17:30
+33	i2 Fitness Wassenberg	Brabanter Straße 48	Wassenberg	1016	1829		http://www.i2-wassenberg.de	Mo–Fr 7:00–22:00; Sa 8:00–20:00; So 8:00–17:00; Feiertag 8:00–15:00
+41	Grün-Weiß Sparta Gerderath 1923 e.V.			990	2091
+1	Praxis Dr. Karl Bieger	Am Bildchen 4	Erkelenz	972	2135	02432 7484
+30	Naturheilzentrum Schnitzler	Friedhofstraße 10	Erkelenz	952	2145	02432 9049459	www.naturheilzentrum-schnitzler.de	Mo–Do 9:00–13:00, 14:00–18:00; Fr 10:00–13:00
+30	Praxis für Naturheilverfahren Sonja Kling	Vossemer Straße 12-14	Erkelenz	979	2152		http://www.praxis-hp.de
+24	Physiotherapie Michael Henrichs			983	2153
+78	Evangelisches Jugendheim "Cirkel"			1013	2161
+86	Bürgerhaus	Van-Wiggen-Platz 1	Erkelenz	958	2166			Nach Vereinbarung
+1	Praxis Kowalik und Kollegen	Lauerstraße 21	Erkelenz	960	2181	02432 6867	zahnarztpraxis-gerderath.de	Mo–Mi 8:30–18:30; Do 7:30–20:00; Fr 7:30–13:00
+0	Hausarztpraxis Gerderath	Schulstraße 17	Erkelenz	951	2184	02432 8918020	praxis-gerderath.de	Mo–Fr 8:00–12:00, Di, Do 15:00–18:30
+40	Turn- und Schwimmhalle	Hermann-Josef-Straße 23	Erkelenz	973	2186			Di–Fr 16:00–20:00; So 7:00–12:00
+24	Physiohof Landmesser			1001	2592	02431 3719	physiohof-landmesser.de
+78	Atelier Lauta-Helene Förster			968	2697		www.laura-helene-foerster.de
+86	Jugendscheune			1029	2750
+75	Ballett-Studio Schwanensee	Lindches Weg 41	Erkelenz	985	2753	02431 944828	www.ballett-studio-schwanensee.de
+0	Praxis Dr. med. Daniel Perrau	Rheinweg 139	Erkelenz	1017	2784	02431 3226	www.hausarzt-perreau.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+39	Mehrzweckhalle Borschemich	St.-Martinus-Straße 21	Erkelenz	952	3285
+86	Begegnungszentrum St. Petrus			990	3349
+56	Reitstall Schuh	Seidenweberstraße 9		1048	3618	02166 58473	http://www.stallschuh.de
+86	Pfarrheim/Jungschützenkeller			955	4116
+39	Mehrzweckhalle			962	4116
+0	Gemeinschaftspraxis Hochneukirch	Rathausstraße 5	Jüchen	1014	4561	02164 7821	praxishochneukirch.de	Mo, Di, Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00
+66	Hausmuseum Otzenrath	Hochstraße 39	Jüchen	1005	4566		http://www.hausmuseum.de
+39	Peter Bamm Halle	Mühlenstraße 19	Jüchen	1014	4609
+39	Turnhalle Gartenstraße			1005	4610
+40	Schwimmhalle			1004	4652		hochneukirch.dlrg.de
+46				979	4676
+45				980	4680
+33	CORe			1033	4973	02165 8713820	core-fit.de
+0	Gemeinschaftspraxis Geraths, Düren	Roermonder Straße 189	Heinsberg	1064	655	02452 8486		Mo–Fr 7:30–12:00; Di, Do 17:00–19:00
+31	Watpo Thai Massage			1064	793
+0	Praxis Dr. Ulla Maus			1123	1452	02432 890908	http://www.ulla-maus.de	Di, Mi, Fr 8:00–12:00; Mo 8:00–12:00, 15:00–17:00; Do 8:00–12:00, 16:00–18:00
+24,26	Physiotherapie & Ergotherapie Vernon Francot	Mühlenstraße 8	Wassenberg	1132	1527	02432 890101	http://www.physio-francot.com	Mo–Do 8:00–19:00; Fr 8:00–14:00
+29	Podologie Carmen Lüpertz	Gladbacher Straße 5a	Wassenberg	1051	1755		podologie-carmen.de
+15	Arrian Wazman Gottland			1062	1769	02432 954300	neuro-wassenberg.de	Mo 9:00–11:00, 14:30–16:00; Di–Mi 9:00–11:00; Do 9:00–11:00, 14:30–16:00; Fr 9:00–11:00
+38	Boxer Club Wassenberg	Heesweg 1		1123	1835		www.boxerklub-wassenberg.de
+30,25	Praxis für Naturheilkunde	Rheinweg 38	Erkelenz	1065	2891	02431 9743422
+52				1103	3337
+86	Begegnungsstätte Christus König			1055	3702
+39	Sportanlage Beckrath			1119	3866
+39	Turnhalle Beckrather Dorfstraße			1108	3871
+45				1149	4043
+44				1149	4046
+56	Broicher Hof	Broicher Hofweg 35		1097	4091		www.broicherhof.net
+52				1141	4131
+87	Pfadfinder Otzenrath	Jahnstraße 50	Jüchen	1092	4590		pfadfinder-otzenrath.de
+24	Evers-Krankengymnastik	Zum Regiopark 53	Jüchen	1059	4604	02164 950555	evers-krankengymnastik.de	Nach Vereinbarung
+0	Hausarztpraxis Otzenrath	Braunstraße 3a	Jüchen	1105	4634	02165 8795798	www.dr-dieterbrueckner.de
+74	Trommler- und Pfeiferkorps Effeld e.V.			1249	981		tkeffeld.jimdofree.com
+86	Bürgerhaus	Kreuzstraße 1	Wassenberg	1232	1007
+44				1244	1046
+45				1180	1527
+41	Sportplatz Birgelen			1195	1530
+67	Haus Wildenrath			1195	1904		www.npsn.de
+29	Kosmetik- und Fußpflegestudio			1206	1919
+41	Profisec Arena			1205	2010
+55	Golfclub Wildenrath e.V.	Am Golfplatz 1	Wegberg	1177	2349	02432 81500	www.gc-wildenrath.de
+56	Alexas Ponyparadies	In Tüschenbroich 41	Wegberg	1172	2525	02434 925665
+44				1190	2527
+54	Kleingolfanlage			1227	2636	0174 3982926	http://minigolf-wegberg.de	Apr–Okt: Di–Fr 10:00–18:00; Apr–Okt: Feiertag, So 10:00–19:00
+57	Bootsverleih Schlossweiher			1228	2640		http://minigolf-wegberg.de
+38,41	Sportlerheim Uevekoven - Sportpark "En de Meer"			1245	2945
+52				1236	3845
+44				1213	3943
+40	Schlossbad Niederrhein			1219	4115
+46				1211	4120
+50	Skateboardpark			1235	4131
+45				1222	4391
+45				1249	4539
+39	Bezirkssportanlage Odenkirchen-Süd			1238	4540
+52				1209	4612
+38,57	Segelclub Wassenberg Roermond			1297	981		segelclubwassenbergroermond.jimdo.com
+29	Praxis für medizinische Fußtherapie	Auf dem Kuhberg 1	Wegberg	1266	1892	02432 491874	www.podologe-wegberg.de
+29	Fußpflege-Lounge	Heinsberger Straße 37	Wegberg	1266	1922
+38	Verein der Aerobic-Freunde Wildenrath e.V.	Heinsberger Straße 41	Wegberg	1260	1925		http://www.aerobic-verein-wildenrath.de
+29	Fußpflege Sonja Königs			1343	2545
+44				1304	2690
+24	Praxis für Krankengymnastik			1334	2710	02434 5658		Nach Vereinbarung
+45				1341	2871
+50	Skaterbahn			1346	2872
+36				1348	2878			Immer offen
+51	Dirtbike-Bahn			1346	2881
+30,25	Praxis für Osteopathie	In Gerichhausen 64	Wegberg	1335	2973	02434 929199	www.chiropraxis-osteopathie.de	Nach Vereinbarung
+32	Liebe im Bauch	Prämienstraße 54	Wegberg	1340	3023		www.hebammenpraxis-wegberg.de
+44				1346	3052
+52				1315	3059
+72	Pfarrbücherei Beeck			1323	3061			Do 16:30–18:00; Mo–Mi, Fr, Sa, Feiertag zu; So 10:30–12:00
+35	Sportkarate Wegberg			1326	3064		www.sportkarate-wegberg-wassenberg.de
+66	Museum für Europäische Volkstrachten	Kirchplatz 7	Wegberg	1320	3066	02434 927615	beecker-erlebnismuseen.de	So 14:00–17:00
+29	Fußpflege am Kirchplatz			1323	3071	02161 4772947		Nach telefonischer Vereinbarung
+66	Flachsmuseum	Holtumer Straße 19a	Wegberg	1317	3074	02434 927614	beecker-erlebnismuseen.de	So 14:00–17:00
+1	Praxis Dr. Jürgen Berns	Prämienstraße 82	Wegberg	1324	3085	02434 5651		Nach Vereinbarung
+6	Gemeinschaftspraxis Dr. med. Rainer Stilling, Dr. med. Carin Flensberg-Dalichow	Schützenberg 4	Wegberg	1309	3087	02434 24304	http://www.augenarzt-wegberg.de	Mo, Do 8:00–18:00; Di 8:00–19:00; Mi, Fr 8:00–12:00 Termine nach Vereinbarung
+24	Praxis für Keankengymnastike und Physiotherapie			1308	3110
+29	Medizinische Fußpflege und Kosmetik	Am Vogelsang 41		1317	3287	02161 9373933
+44				1300	3318
+52				1281	3577
+39	Waldstadion FC Blau-Weiß Wickrathhahn 07/29 e.V.			1256	3833
+44				1280	4011
+0	Praxis Martin Gerst			1280	4022	02166 5061	www.praxis-gerst.de	Mo–Fr 8:30–11:00, 16:00–18:00; Sa–So, Feiertag zu
+39	Sporthalle Voigtshofer Allee			1299	4035
+24	Müller	Vereinsstraße 22	Mönchengladbach	1294	4049	0216 6952550
+33	Clever fit	Rheindahlener Straße 6	Mönchengladbach	1319	4095
+8	T. Kolbusz	Beckrather Straße 47	Mönchengladbach	1266	4112
+4	Kinderarztpraxis Dr. Marion Paland-Huckemann	Wickrathberger Straße 14a	Mönchengladbach	1268	4113		www.kinderaerzte-im-netz.de/aerzte/m%C3%B6nchengladbach/paland-huckemann/hauptseite.html	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–17:00; sowie nach Vereinbarung
+23	Dr. B. Weis			1275	4116			Mo–Fr 9:00–12:00, Mo, Di 15:00–17:00, Do 16:00–19:00
+23	Dr. med. H. Bloemer			1280	4122
+1	Dr. med. dent. Silvia Teutsch			1280	4122			Mo–Do 8:00–13:00, Fr 8:00–12:00, Mo, Di, Do 15:00–19:00
+33	Körper Formen	Quadtstraße 27	Mönchengladbach	1311	4124			Nur nach Terminvereinbarung
+33	Like a Woman	Quadtstraße 30	Mönchengladbach	1313	4125		http://www.like-a-woman.de/standorte/m%C3%B6nchengladbach-wickrath/
+13,0	Gemeinschaftspraxis Drs. D. & L. Kurtsiefer			1319	4140	02166 51031	www.dres-kurtsiefer.de	Mo–Di 7:30–12:00, 15:00–18:00; Mi 7:30–13:00; Do 7:30–12:00, 15:00–18:00; Fr 7:30–13:00; Sa–So, Feiertag zu
+39	Bezirkssportanlage Wickrath			1346	4154
+1	Dr. Christiana Walter	Hochstadenstraße 142a	Mönchengladbach	1305	4156	02166 58883	www.zahnarzt-team-walter.de
+23	Ärztehaus op de Fleet	Op de Fleet 7	Mönchengladbach	1312	4161			Mo–Fr 7:00–20:00; Sa 9:00–12:00
+42	TC Blau-Weiß Wickrath e.V.			1346	4162
+39	Adolf-Kempken-Halle	Poststraße 6	Mönchengladbach	1339	4165
+52	Boulodrome			1286	4172
+39	Turnhalle			1312	4292
+39	Sportanlage Güdderath			1285	4360
+28	Kassandra Richert	Hoemenstraße 13	Mönchengladbach	1332	4495		www.kassandra-richert.de	Termine nach Vereinbarung
+29	Praxis für Podologie und Fußpflege	Burgfreiheit 100	Mönchengladbach	1327	4514	02166 2955185	http://podologie-mg.net
+31	Körpergefühl			1334	4518
+31	Sabai Dee			1347	4529
+52				1339	4529
+75	Ballettschule Valérie Ghiglione			1340	4540	02161 640115	http://www.ballettschule-moenchengladbach.de
+23	Gesundheitszentrum für Diagnostik und Therapie			1338	4542
+11	Herzquartier MG Odenkirchen	Pastorsgasse 24	Mönchengladbach	1336	4545	02166 1267921	www.herzquartier.de/herzquartier-odenkirchen/	Mo–Fr 8:00–17:00
+23	Ärztehaus	Pastorsgasse 24	Mönchengladbach	1337	4546
+55	Golfpark Rothenbach			1372	1315	02432 902209	www.golfpark-rothenbach.de
+31	VS Thaimassage & Wellness			1426	2027	02434 6034600	vs-thaimassage.de	Mo–Mi, Fr 10:00–20:00, 9:00–18:00; Sa, So 10:00–19:00
+29	med. Fußpflege Marion Gisbertz			1423	2033
+1	Praxis Dr. Leon Vos, Lasch	Heuchterstraße 64	Wegberg	1426	2035	02436 2000		Nach Vereinbarung
+74	Trommelcorps Arsbeck			1420	2087
+39	Mehrzweckhalle Arsbeck			1415	2093
+1	Praxis Dr. Christoph Stehle	Endstraße 3	Wegberg	1422	2107	02436 1020	www.implantate-wegberg.de	Mo, Di, Do 8:30–12:00, 14:30–17:00; Mi, Fr 8:30–12:00
+24	Praxis für Physiotherapie Svenja Pielen	Endstraße 3	Wegberg	1422	2111	02436 2211	physiopraxis-arsbecker-hof.de	Mo–Do 7:30–18:30; Fr 8:00–16:00
+75	Grand Sato	Alte Landstraße 130-132	Wegberg	1361	2483	02434 9935087	http://www.grandsato.de
+1	Dental Zentrum Wegberg	Alte Landstraße 104	Wegberg	1359	2511	02434 6552	dz-wegberg.de	Mo, Di, Do 8:00–18:00; Mi 8:00–14:00; Fr 8:00–13:00
+1	Praxis Dr. Lothar Schmitz	Alte Landstraße 30	Wegberg	1369	2588	02434 20881		Nach Vereinbarung
+28,16	Praxis Vanselow Kinder- und Jugendlichenpsychotheraupeutin			1395	2611
+24	Physioplan	Fußbachstraße 42	Wegberg	1398	2694	02434 240250	www.physioplan.com	Mo–Do 7:00–21:00; Fr 7:00–16:00
+33	20 minutes	Fußbachstraße 42	Wegberg	1399	2696		20-minutes.de
+24,25	Praxis für Osteopathie & Schmerztherapie Wegberg	Fußbachstraße 44	Wegberg	1398	2698	02434 927927	www.praxis-wegberg.de	Nach Vereinbarung
+1	Daniela Schreiber	Burgstraße 14	Wegberg	1425	2737	02434 3330	www.zahnarztpraxisschreiber.de	Mo, Do 8:00–12:30, 14:00–18:00; Di 9:00–12:30, 14:00–18:30; Mi 8:00–13:00; Fr 8:00–12:00
+36				1409	2739
+5	Hautarztpraxis Billmann	Burgstraße 12	Wegberg	1425	2740	02434 808048	www.billmamed-derm.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–16:00
+1	ZZI Wegberg	Tüschenbroicher Straße 17	Wegberg	1379	2748	02434 3250	zzi-wegberg.de	Mo, Di, Do 8:00–13:30, 14:30–18:00; Mi 8:00–14:00; Fr 8:00–12:00
+67	Wasser.Blick 21 - Wassererlebnis Schwalm			1410	2760		www.npsn.de/wb/21
+6	Dr. med. Bianka Strunck-Kortenbusch	An der Gracht 7	Wegberg	1392	2760	02434 800614	http://auge-wegberg.de	Mo, Mi 9:00–13:00, Mo 14:30–17:00, Di, Fr 8:00–13:00, Mi 9:00–13:00, Do 13:30–17:00
+24	PhysioMed	An der Gracht 5	Wegberg	1393	2761			Nach Vereinbarung
+31	Siam Yim Thai-Massage	Hauptstraße 28	Wegberg	1400	2763	02434 9926794	http://www.siam-yim-thaimassage.de	Mo–So 10:00–20:00; Termine nach Vereinbarung. Auch an Feiertagen.
+28,16	Praxis für Kinder- und Jugendpsychotherapie			1392	2764	02434 6034500		Nach Vereinbarung
+26	Ergo Med Praxis für Ergotheraphie	Hauptstraße 31	Wegberg	1396	2765	02434 926737	www.physiomed-wegberg.de
+29	Podologie Koerfer	Hauptstraße 22	Wegberg	1400	2766	02434 9929008	xn--podologie-krfer-jtb.de	Mo–Fr 8:00–13:00
+17	Hazem Otman	Hauptstraße 18	Wegberg	1401	2768	02434 20977	urologie-wegberg.de	Mo–Fr 8:00–12:00
+4	Praxis Dr.med. Peter Gerhards	Rathausplatz 13,15	Wegberg	1410	2770	02434 1883	www.doc-gerhards.de	Mo–Do 8:00–12:00; Fr 8:00–15:00
+86	KATHO Jugendzentrum St. Martin	Rathausplatz 27	Wegberg	1421	2770	02434 24469
+0	Gemeinschaftspraxis Karmelitergasse	Karmelitergasse 2	Wegberg	1404	2778	02434 979110	karmelitergasse.de	Mo–Fr 8:00–14:00; Mo, Di, Do 15:00–18:00
+1	Praxis Dr. Maria Winkler	Karmelitergasse 2	Wegberg	1405	2779	02434 4225	praxis-olivia-winkler.de
+10	Praxis am Rathausplatz			1418	2784	02434 993050	praxis-am-rathausplatz.de	Mo, Di 9:00–11:30, 15:30–17:00; Mi, Fr 9:00–11:30; Do 9:00–11:30, 16:00–18:00
+31	Thantong Thaimassage			1431	2786	02434 8080381	http://thanthong-thaimassage.de	Mo–Sa 10:00–20:00
+19	Praxis Dr. med. Ralf Klose	Bahnhofstraße 22	Wegberg	1425	2787	02434 20303	http://www.klose-chirurgie.de	Mo 9:00–12:00, 14:00–16:00; Di, Do 9:00–12:00, 15:00–17:00; Fr 9:00–12:00
+39	Sporthalle	Maaseiker Straße 43	Wegberg	1370	2787
+1,2	Praxis Dr. Elfateh	Karmelitergasse 14	Wegberg	1405	2787	02434 98880	kfo-schwalmtal.de	Mo, Mi 8:30–12:00, 13:00–15:00; Di, Do 8:30–12:00, 13:00–18:00; Fr zu
+24	ErgoMed	Bahnhofstraße 28	Wegberg	1427	2788	02434 9931770	www.physiomed-wegberg.de	Nach Vereinbarung
+30	Naturheilpraxis Melanie Wilms	Bahnhofstraße 34	Wegberg	1431	2789	02161 4986607	www.melaniewilms.de	Nach Vereinbarung
+44				1351	2790
+24	PhysioTeam Wegberg	Bahnhofstraße 34	Wegberg	1432	2790	02434 5090374	www.physioteam-wegberg.com	Mo–Fr 8:00–17:00
+34,33	Yogaworld by Birgit Mager			1410	2790	0170 6924187
+29	Podologische Fachpraxis Frank Juwer	Kreuzherrenstraße 6A	Wegberg	1408	2790	02434 9925025	www.podologie-frankjuwer.de
+33	Wegberg-Fitness.Club powered by Easyfitness	Bahnhofstraße 42	Wegberg	1437	2793	02434 9934030	wegberg-fitness.club	Mo–Fr 8:00–22:00; Sa–So 9:00–17:00
+4	D.F. Ohlig - Facharzt für Kinder- und Jugendheilkunde	Bahnhofstraße 46	Wegberg	1442	2796	02434 979790		Sa, Feiertag zu; Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+29	Praxis für Podologie	Bahnhofstraße 46	Wegberg	1443	2796	02434 9933950	www.podologie-wegberg.de
+10	Praxis für Innere Medizin Shirin Naderi	Bahnhofstraße 46	Wegberg	1444	2797	02434 25215	praxis-naderi.jimdofree.com	Mo–Di, Do 8:00–12:00, 15:00–17:00; Fr, Mi 8:00–12:00; Sa nach Vereinbarung; So, Feiertag zu
+35	Karate Akademie Hoster	Bahnhofstraße 42	Wegberg	1437	2797		www.karateakademiehoster.de
+44				1361	2799
+23	MVZ ZenTrOS			1425	2801	02434 9933293	www.mvz-zentros.de	Mo–Fr 9:00–13:00; Sa–So zu; Feiertag zu
+86	Ev. Jugendheim "Haus Schalom/EvHa"	Martin-Luther-Straße 13	Wegberg	1432	2802	02434 809589	www.evha-wegberg.de	Flexible Öffnungszeiten
+27	Praxis für Logopädie Sonja Nießen			1416	2803
+25	Gesundheitszentrum Wegberg	Birkenallee 11	Wegberg	1412	2805	02434 8099770		Mo–Do 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+24	Physiotherapie Birkenallee	Birkenallee 2	Wegberg	1406	2805	02434 5092374	http://physiotherapie-birkenallee.de	Mo–Fr 8:00–20:00; Sa 8:00–20:00 Nach Vereinbarung; Feiertag zu
+10,0	Hausarztzentrum Birkenallee	Birkenallee 2	Wegberg	1407	2805	02434 993150	http://www.hzb-wegberg.de	Mo–Fr 8:00–12:00, Mo, Di, Do 8:00–12:00, 15:00–18:00; Feiertag zu
+27	Paraxis für Logopädie			1427	2806	02434 928010		Nach telefonischer Vereinbarung
+7	Praxis Dr. med. Berit Verspohl	Birkenallee 4	Wegberg	1408	2807	02434 979200	www.hno-praxis-verspohl.de	Mo, Do 8:00–11:30, 15:00–17:30; Di 8:00–11:30, 16:00–19:00; Mi Nach telefonischer Vereinbarung; Fr 8:00–11:30
+44				1373	2810
+39	Sporthalle	Maaseiker Straße 65	Wegberg	1352	2818
+15	Praxis K. Rabe & E. Kortenhaus	Beecker Straße 50a	Wegberg	1395	2820	02434 91729	die-nervenaerzte-wegberg.de	Mo 8:00–12:30, 14:00–17:30; Di, Mi 8:00–12:30; Do 9:00–13:00, 14:30–18:00; Fr 7:45–10:15; Sa–So, Feiertag zu
+44				1354	2821
+31	Aequilibrium Statera	Beecker Straße 52		1394	2822	0176 47108644
+8	Orthopädie Buschmeyer	Beecker Straße 54c	Wegberg	1389	2822	02434 6262	http://orthopaedie-buschmeyer.de	Mo–Fr 8:30–12:30
+3	Gynäkologische Praxis Wegberg			1388	2825	02434 4012	http://www.gynpraxis-wegberg.de	Mo, Do 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–12:00; Di 16:00–18:00 Mädchensprechstunde
+24	Physiotherapie Hand in Hand	Beecker Straße 56-62	Wegberg	1389	2826	02434 6091228	physio-handinhand.de	Mo–Mi 8:00–18:00; Do 8:00–20:00; Fr 8:00–14:00; Feiertag, So zu; Sa Nach Vereinbarung
+30,25	Körperkraft	Beecker Straße 60	Wegberg	1387	2827		koerperkraft-osteo.de
+1	Praxis Sahinbas	Beecker Straße 56	Wegberg	1387	2828	02434 7939	mein-zahnarzt-wegberg.de	Mo–Do 8:00–13:00, 14:30–17:00; Mi, Fr 8:00–13:00; Sa–So, Feiertag zu
+29	Fußkompetenz Wegberg	Beecker Straße 57	Wegberg	1390	2837	02434 800705	fusskompetenz-wegberg.de	Nach Vereinbarung
+24	Rein de Jong	Beecker Straße 57	Wegberg	1391	2839	02434 3210	physiopraxisdejong.de	Mo–Do 8:00–19:00; Fr 8:00–15:00; Sa zu
+29	Fußpflege Lounge	Beecker Straße 63	Wegberg	1386	2846	0174 6792270
+87	Alexander Lion Haus	In Gerichhausen 6	Wegberg	1370	2907		www.dpsgwegberg.de
+28	Praxis für Gesundheit und Stresslösungen			1368	2910			Nach Vereinbarung
+30	Renate Witte Heilpraktikerin			1385	2917
+30	Naturheilpraxis Zeitenwende	Beecker Straße 115	Wegberg	1376	2948	02434 9688048	www.zeiten-wende.com
+44				1381	2961
+87	Vereinsheim WG-Beeckerwald	Tannenweg 1A	Wegberg	1417	2983		beeckerwald.de
+28,16	Praxis für Kinder - und Jugendlichenpsychotherapie			1374	3014		decker-psychotherapie.de	Nach Vereinbarung
+30	Naturheilpraxis Abrahams			1358	3058	02434 6064965	www.naturheilpraxis-abrahams.de	Termine nach Vereinbarung
+38,60	Sportschützenheim			1372	3077
+78	Schriefersmühle			1362	3405		www.schriefersmuehle.de
+66	Archäologisches Museum im Wasserturm			1415	3671		www.steinzeit-in-rheindahlen.de	März–Nov:1. Sa im Monat 14:00–17:00
+39	Bezirkssportanlage Rheindahlen			1445	3717
+44				1377	3826
+39	Sportanlage Mennrath			1379	3836
+60	Schiessclub-Mönchengladbach			1420	4158
+23	Ärztehaus	Karlstraße 17	Mönchengladbach	1356	4463
+23	Praxis LODERMA Ahmad Tariq Lodin			1354	4473		www.hautarzt-online.de
+0,10,18	Praxis an der Niers	Ruhrfelder Straße 10	Mönchengladbach	1355	4493		www.praxisanderniers.de	Mo, Di, Do, Fr 7:00–12:00, 15:00–18:00; Mi 7:00–12:00
+50	Skatepark Odenkirchen			1371	4506
+36				1369	4506
+39	Hans und Hermann Trützschler Sportanlage			1409	4514
+78	Burggrafenhalle	Zur Burgmühle 33	Mönchengladbach	1360	4516
+44				1440	4535
+23	Ärztehaus	Mülgaustraße 81	Mönchengladbach	1407	4556
+45				1395	4562
+44				1395	4563
+38,45	Raiders 05/07 Odenkirchen			1407	4568		http://www.0507odenkirchen.de
+64	Tiergarten Mönchengladbach	Am Pixbusch 22	Mönchengladbach	1394	4585	02166 601474	www.tiergarten-moenchengladbach.de	März–Mai, Jun–Aug Mo–So, Feiertag 9:00–18:00; Dez–Feb, Sep–Nov Mo–So, Feiertag 9:00–16:00
+44				1546	1852
+72	Pfarrbücherei St. Rochus			1452	1877			Di, Do 15:30–18:30; Mi, Fr–Mo, Feiertag zu
+67	Wasser.Blick 22 Anton-Raky-Weiher			1468	1922		www.npsn.de/wb-anton-raky-weiher
+60	Schützenheim	An der Landwehr 7	Wegberg	1530	2015
+74	Vereinsheim Spielmannszug Büch e.V.	Burghofweg 4	Wegberg	1507	2024		www.spzg-buech.de	Fr ab 19:30
+28	Psychologische Praxis Michaela Schuhmacher	Bücher Straße 63	Wegberg	1493	2037	02436 3823999	www.diepraxis.de
+52				1475	2040
+42	Vereinsheim Tennisclub Grün-Weiss Arsbeck e.V.	Bücher Straße 45	Wegberg	1475	2042		www.tennisclub-arsbeck.de
+0	Gemeinschaftspraxis Dr. Melechin	Auf dem Kamp 2	Wegberg	1454	2105	02436 1515		Mo–Fr 8:00–12:00; Mo 16:00–18:00; Di 17:00–19:00; Do 16:00–18:00; Nach Vereinbarung
+44				1462	2697
+34,33	Yoga- und Bewegungs-Coach Nadine Kosak	Dorper Straße 27	Wegberg	1517	2789		nadinekosak.com
+75	Studio 1a			1509	2816	02163 5721169	studio-1a.de
+42	Tenniscenter Bennemann	Große Riet 3	Wegberg	1508	2820	02434 6611	http://www.tenniscenter-wegberg.de	21. Apr–9. Sep: Mo, Fr 16:00–20:00; 21. Apr–9. Sep: Do 20:00–22:00; 10. Sep–20. Apr:Mo–So 9:00–21:00
+33	Activ Centrum Wegberg	Spielburgweg 26	Wegberg	1489	2845	02434 240024	activ-centrum.de/locations/fitness-studio-wegberg/	Mo–Do 8:00–22:00, Fr 8:00–21:00, Sa 9:30–17:00, So 22:00–17:00
+33	Caribian Sun / Fit For Life	Spielburgweg 28-30	Wegberg	1485	2847	02434 926161	www.caribian-sun-wegberg.de
+39	Wushu Akademie Wegberg	Siemensweg 29	Wegberg	1494	2856	02434 925924	www.wushu-wegberg.de
+67	Wasser.Blick 20 - Holtmühle			1524	3001		www.npsn.de/wb-holtmuehle
+48	Rheindahlener Reha-Zentre e.V.	An der Bahn 19	Mönchengladbach	1499	3580	02161 570472	http://www.gesundheitssport-reha-ev.de	Mo–Do 9:00–20:00; Fr 9:00–18:00; So 9:00–15:00; So, Feiertag zu
+29	Lily Laenen Praxis für Podologie	Mühlenwallstraße 46	Mönchengladbach	1479	3594	02161 5483103	www.lily-laenen.de
+24	Praxis für Physiotherapie Sirp K. Lübbers			1478	3595
+24	Praxis für Physiotherapie Sylvia Strich			1478	3598
+60	St.-Helena-Schützenbruderschaft Rheindahlen und Kirchspiel e.V.	Mühlenwallstraße 4	Mönchengladbach	1492	3606		www.st-helena-bruderschaft.de
+33	actiwita Vitalstudio	Gladbacher Straße 5	Mönchengladbach	1503	3608	02161 5754526	actiwita-mg.de	Mo, Mi 8:00–20:00; Di 8:00–10:00, 15:30–21:00; Do 8:00–13:00, 15:30–20:00; Fr 8:00–13:00, 14:45–18:00; Sa 10:00–13:00; So 8:00–11:00
+30	Naturheilpraxis am Mühlentor	Am Mühlentor 28-30	Mönchengladbach	1493	3618	02161 4670093	www.naturheilpraxis-muehlentor.de
+52	Bügelbahn			1492	3626
+0	Dr. Helmut Schnürer	Plektrudisstraße 17	Mönchengladbach	1484	3631
+11,0,10	Die Rheindahlener Gemeinschaftspraxis	Max-Reger-Straße 37	Mönchengladbach	1498	3636	02161 684550	die-rheindahlener-gemeinschaftspraxis.de	Mo–Di, Do 8:00–12:30, 15:00–18:00; Mi, Fr 8:00–12:30
+72	Schul- und Stadtteilbibliothek Rheindahlen			1502	3675	02161 581394	www.moenchengladbach.de/de/leben-in-mg/stadtbibliothek/	Mo–Fr 9:30–12:30, 14:00–16:00; Di 14:00–18:00; So, Feiertag zu
+39	Sporthalle Rheindahlen			1496	3679
+45				1498	3686
+42	Tennisclub Rheindahlen e.V. 1914			1457	3694
+55	DiscGolfPark - Rheindahlen			1451	3735
+24	Physiotherapie André Segatz			1532	4207	02166 1339090	www.physiotherapie-segatz.de	Mo 8:00–18:00; Di, Do 8:30–20:00; Mi, Fr 8:00–16:00
+39	Sporthalle Rheydt-West			1532	4278
+39	Sportanlage Eisenbahnstraße			1526	4290
+39	Bezirkssportanlage Geistenbeck			1514	4368
+1	Zahnarzt Hans-Wolfgang Göttges	Steinsstraße 137	Mönchengladbach	1489	4424	02166 15001	www.zahnarzt-dr-goettges.de	Mo, Di, Do 9:00–12:00, 14:00–17:30; Mi, Fr 9:00–12:00
+39	Turnhalle TV Geistenbeck			1495	4427
+33	Ahtelon Fitness			1462	4509		www.athleon-fitness.de
+42	Odenkirchener Tennis-Club			1457	4510
+42	Matchpoint MG			1466	4510		www.matchpoint-mg.de
+44				1462	4530
+50				1537	4578
+39	Sporthalle Mülfort	Realschulstraße 8		1517	4579
+45				1537	4585
+52				1539	4595		tv-muelfort.de
+86	BÜZ (Bürgerzentrum Römerbrunnen)			1496	4697		http://buez-rb.de
+44				1533	4763
+55	Golf- und Landclub Schmitzhof			1580	2215
+34,33	Shivas Garten	Arsbecker Straße 159	Wegberg	1580	2274	02436 3839146	www.shivas-garten.de
+56	Reitanlage Merbeck	Arsbecker Straße 133	Wegberg	1600	2350		http://www.reitanlage-merbeck.de
+67	Wasser.Blick 19 - Molzmühle			1621	2746		www.npsn.de/wb-molzmuehle
+66	Mühlenmuseum Schrofmühle	Schrofmühle 2	Wegberg	1587	2825	02431 2642	www.schrofmuehle.de
+63	LSV Airstrip - Wegberg e.V.			1637	3102
+75	TC Grün-Weiß-Rot			1580	3316	02161 582660
+54	Kiddypark Monte Clamotte			1625	4033		kiddypark.de	Mi–Fr 13:00–19:00 wenn es nicht regnet; Sa, So, Feiertag 12:00–19:00 wenn es nicht regnet; Nov–Feb zu
+46				1590	4059
+44				1589	4074
+44				1576	4086
+31	Focus4you Heide Brakel	Forststraße 3d	Mönchengladbach	1638	4101			Mo–Fr 9:00–18:00; Sa 9:00–12:00
+33	Fitness First	Dahlener Straße 570	Mönchengladbach	1587	4126			Mo–Do 7:00–22:30; Fr 7:00–21:00; Sa, So 8:00–21:00
+22	Elisabeth-Krankenhaus Rheydt	Hubertusstraße 100	Mönchengladbach	1581	4186	02166 3940	www.sk-mg.de
+3	Klinik für Frauenheilkunde & Geburtshilfe			1572	4190
+23	Zentrum für Geriatrie			1589	4191
+52				1588	4195
+23	Klinik für Kinder & Jugendliche			1575	4201
+39	Bezirkssportanlage Morr			1648	4212
+30	Privatpraxis Dr. med. Marie Wittmann	Bolksbuscherstraße 110	Mönchengladbach	1595	4263	02166 9347912	dr-marie-wittmann.de	Nach Vereinbarung
+86	Begegnungszentrum Hannes			1575	4282		gdg-rheydt-west.de/index.php/begegnungszentrum-hannes-in-der-gemeinde-st-johannes
+24	Physiotherapie Am Schmölderpark	Urftstraße 208	Mönchengladbach	1581	4285	02166 8551360	www.physiotherapie-schmoelderpark.de	Mo–Fr 7:30–19:30
+54	Minigolf im Schmölderpark			1614	4325	0176 57770294		Mo–Fr 13:30–20:00; Sa, So 11:30–20:00
+52				1605	4347
+44				1608	4349
+39	Elan Sports	Wickrather Straße 163a		1561	4385
+86	Core Gamer Treff	Wilhelm-Schiffer-Straße 57		1640	4403		coregamertreff.de
+1	Zahnärztliche Gemeinschaftspraxis C. Nöcker / Dr. J. Schindler	Bahnhofstraße 48	Mönchengladbach	1636	4409		www.zahnarzt-moenchengladbach.de
+36	Parcours-Anlage			1616	4415
+79	Theater Mönchengladbach	Odenkirchener Straße 78	Mönchengladbach	1621	4429		www.theater-kr-mg.de
+19,8,3,13,7,4	Ambulantes Medizinisches Zentrum Rheydt	Odenkirchener Straße 43a	Mönchengladbach	1636	4434
+11,10,14,0	Hausärzte am Theaterpark	Odenkirchener Straße 85	Mönchengladbach	1621	4443	02166 40143	www.gemeinschaftspraxis-busch.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 7:00–12:00
+66	Modellbahnausstellung			1613	4446		www.lgb-rheinsieg.de
+24	Praxis für Physiotherapie Wohlfahrt	Waisenhausstraße 35-37	Mönchengladbach	1648	4449	02166 9987694		Mo, Mi 8:00–16:00; Di, Do 8:00–18:00; Feiertag zu; Fr 8:00–13:00
+20	Gemeinschaftspraxis J. Fervers / S. Hirsch / K. Kley	Waisenhausstraße 35-37	Mönchengladbach	1648	4449			Mo, Di, Do, Fr 8:00–13:00; Mi 8:00–14:00; Mo–Di, Fr 14:00–17:00; Feiertag zu; Do 14:00–17:30
+50	Rollbrett Union			1594	4459		rollbrettunion.de
+23	Ärztehaus MEDICI			1634	4461
+33	FitX			1607	4468	02166 3105877	www.fitx.de	Immer offen
+78	Jugendfreizeitheim Pe 12	Pestalozzistraße 12	Mönchengladbach	1638	4479
+39	Turnhalle			1625	4482
+78	Haus Ur - Gregor Schneider			1567	4492
+23	Dr. Breuckmann	Keplerstraße 69	Mönchengladbach	1623	4510
+44				1582	4520
+39	Sportanlage Schlachthofstraße			1560	4558
+44				1552	4622
+45				1554	4624
+39	Turnhalle Am Torfbend			1599	4665
+39	Saphir - Das Sportstudio	Konstantinstraße 2-16		1595	4781
+72	Schul- und Stadtteilbibliothek Giesenkirchen			1570	4855	02166 86286	www.stadtbibliothek-mg.de	Mo, Mi, Do 9:30–12:30, 14:00–16:00; Di 9:30–12:30, 14:00–18:00; Fr 9:30–12:30; Sa–So, Feiertag zu
+40	Turn- und Schwimmhalle			1579	4860
+39	Dreifach-Sporthalle			1588	4865
+45				1613	4867
+39	Sportanlage Asternweg			1607	4869
+39	Bezirkssportanlage Puffkohlen			1639	4876
+46				1573	4888
+45				1572	4890
+50				1571	4892
+4	Dr. Renate Harnacke	Konstantinplatz 10	Mönchengladbach	1552	4902	02166 982300	http://www.dr-harnacke.de	Mo–Di, Do 8:00–17:00; Mi 8:00–12:00; Fr 8:00–15:00; nach Vereinbarung
+46				1573	4902
+0,11	Dr. med. Martin Wiebel	Konstantinplatz 10	Mönchengladbach	1552	4903	02166 81313	www.praxis-wiebel.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+86	Jugendfreizeitheim K5	Kleinenbroicher Straße 5	Mönchengladbach	1572	4913		www.k5-giesenkirchen.de
+86	Begegnungszentrum Erna Borgs			1555	4917
+24	CWtherapie	Nellessenweg 10	Mönchengladbach	1556	4938	02166 2162798	www.cwtherapie.de/praxen/moenchengladbach/praxis-in-giesenkirchen-nellessenweg/	Mo–Fr 8:00–18:30; Feiertag zu
+23	Privatklinik Merbeck	Hallerstraße 17	Wegberg	1730	2425	02434 9239930	www.privatklinik-merbeck.de	Mo–Fr 8:00–17:30
+24	Physiotherapie Merbeck			1718	2480	02434 9277182	www.physio-merbeck.de
+72	Pfarrbücherei Merbeck			1731	2493		sanktmartinwegberg.de	So 10:00–12:00
+38,41	SV Merbeck 1912 e.V.			1739	2523		www.svm-familie.de/f
+56	Nomaden zu Pferd	Zum Thomeshof 27	Wegberg	1692	2749		http://www.nomaden-zu-pferd.de
+28	Praxis für Systemische Einzel-, Paar- und Familientherapie			1700	2838		www.angelika-baeumer.de
+56	Reitanlage Metsches			1662	3309			Mo–Fr 8:00–21:30; Sa–So 8:00–20:30
+78	Gerkerather Kulturkapelle	Gerkerath 170	Mönchengladbach	1653	3588
+39	Trainingsplätze Borussia Mönchengladbach			1744	3801
+23	Dr. Renate Budde			1747	3903	02161 18760	www.hno-budde.de	Mo–Fr 8:30–12:00, Mo, Di, Do 14:00–18:00
+44				1653	4096
+86	Jugendhaus			1661	4202
+44				1667	4244
+50				1745	4306
+39	Sporthalle Dahlener Straße			1663	4308
+24	CWsportive			1652	4333
+35	Kampfkunstschule Mönchengladbach			1655	4342
+24	Physiotherapie Kurbad-Wachtling	Eisenbahnstraße 8	Mönchengladbach	1653	4345	0216 63525	http://www.kurbad-wachtling.de	Mo–Do 8:00–12:00, 13:30–18:00; Fr 8:30–12:00, 13:30–16:00
+17	Urologie Mönchengladbach	Dahlener Straße 69	Mönchengladbach	1655	4365		www.urologie-mg.de
+11,12	Gemeinschaftspraxis für Kardiologie und Pneumologie	Dahlener Straße 69-77	Mönchengladbach	1655	4367	02166 43077	kardio-ry.de	Mo–Fr 8:00–12:00; Mo 13:00–17:30; Di, Do 13:00–16:30
+23	Medicentrum	Dahlener Straße 69-77	Mönchengladbach	1655	4369		www.medicentrum.de
+15	Neuropraxis Medicentrum	Dahlener Straße 69	Mönchengladbach	1655	4369	02166 189940	www.neuropraxis-mg.de	Mo–Fr 8:00–12:30; Mo, Di, Do 14:30–17:30; Sa–So, Feiertag zu
+22	LVR Klinik Mönchengladbach			1712	4372		klinik-moenchengladbach.lvr.de/de/nav_main/startseite.html
+73	Musikschule Mönchengladbach, Zweigstelle Rheydt	Friedrich-Ebert-Straße 61	Mönchengladbach	1677	4404		www.moenchengladbach.de/musikschule-mg/
+77	Volkshochschule Mönchengladbach	Friedrich-Ebert-Straße 61	Mönchengladbach	1677	4404		www.vhs-mg.de
+1	Dr. Hueren und Partner			1660	4432
+29	Podologie Zentrum Ajmida			1674	4436	02166 2799619		Nach Vereinbarung
+11	Herzquartier MG Rheydt	Stresemannstraße 44	Mönchengladbach	1661	4443	02166 1239080	www.herzquartier.de/herzquartier-rheydt/	Mo–Fr 8:00–17:00
+23	Ärztehaus	Stresemannstraße 44	Mönchengladbach	1660	4443
+1	Fair Doctors	Marktstraße 31	Mönchengladbach	1676	4445	02166 9899860	fair-doctors.de/zahnarzt-in-moenchengladbach/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+86	Quartierswohnzimmer			1689	4448
+73	Musikschule Müßeler	Stresemannstraße 52	Mönchengladbach	1661	4448	02161 541946	www.musikschule-muesseler.de	Nach Vereinbarung
+44				1709	4449
+72	Stadtteilbibliothek Rheydt			1674	4453	02161 258281	www.moenchengladbach.de/de/leben-in-mg/stadtbibliothek/	Di–Sa 10:00–18:00; So 13:00–17:00; Mo, Feiertag zu
+38	Rheydter Hockey Club	Hauptstraße 79		1685	4455		rheydter-hc.de
+1	Zahnarztpraxis Matthias Wysocki	Mühlenstraße 79	Mönchengladbach	1691	4456	02166 613083	wysocki-dent.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+40	Stadtbad Rheydt	Pahlkestraße 10	Mönchengladbach	1718	4459	02166 147000	www.new-baeder.de/stadtbad-rheydt/	Di 6:00–21:00; Mi–Fr 9:00–19:00; Sa, So 9:00–14:00; Mo, Feiertag zu
+44				1712	4463
+78	Der Paritätische	Friedhofstraße 37	Mönchengladbach	1703	4491
+45				1740	4494
+50				1744	4495
+44				1701	4554
+33	Fit Gym 24	Friedensstraße 145	Mönchengladbach	1675	4613		http://www.fitgym24.de
+86	Jugendheim St. Franziskus			1744	4620
+52				1731	4650
+1	Praxis für Zahnheilkunde und Oralchirurgie Peer Schilbach	Geneickener Straße 44	Mönchengladbach	1707	4651	02166 24333	schilbach-zahnarzt.de
+56	Ponyhof und Maislabyrinth Bongartz			1819	2759	02163 888871	www.ponyhofundmaislabyrinth.de	Mo–Fr 13:00–18:00; Sa, So 11:00–18:00
+39	Turnhalle Hehn			1805	3734
+39	Sportanlage Hehn			1776	3741
+20	MRT Zentrum Dr. med. Truc Tan und Dr. med. Ralf Doyscher			1769	3847		www.mrt-borussia-park.de
+33	Oxyroom			1768	3849
+79	NEW Box			1809	3865		new-box.de
+24	Nextevo			1785	3940		www.nextevo.de
+45				1822	4077
+39	Haus des Sports	Aachener Straße 418	Mönchengladbach	1835	4094		www.mg-sport.de
+1	Zahnarztpraxis Borchardt			1806	4274		www.zahnarztpraxis-borchardt.de
+44				1754	4287
+49	Monkeyspot	Ohlerkirchweg 39	Mönchengladbach	1845	4308	02161 3027240	www.monkeyspot.de	Mo–Sa 9:00–23:00; So 9:00–22:00
+44				1805	4321
+44				1789	4404
+36				1783	4413
+72	Bibliothek HS Niederrhein Campus Mönchengladbach			1785	4418		www.hs-niederrhein.de/bibliothek/
+52				1766	4471
+39	Return Sportpark			1794	4473
+42	Rheydter Tennisverein Schwarz-Weiß e.V.			1773	4474
+66	Textiltechnikum	Schwalmstraße 301		1829	4486	02166 928900	textiltechnikum.de	Mo–Fr 11:00–15:00; So [3] 11:00–15:00; Feiertag zu
+39	Sportanlage Grenzland-Stadion			1768	4489
+46				1779	4496
+39	Campuspark Rheydt			1752	4514
+36	Fitnesshügel			1756	4523
+39	Turnhalle Dohler Straße			1758	4653
+36				1801	4701			Immer offen
+44				1802	4702
+0	Dr.med. B. Hoff, Dr.med. B. Hüttenbrink			1797	4713	02166 2996
+46				1766	4750
+45				1767	4753
+39	Bezirkssportanlage Geneicken			1768	4756
+66	Städtisches Museum Schloss Rheydt	Schlossstraße 508	Mönchengladbach	1820	4813	02166 928900	schlossrheydt.de	Di–Fr 11:00–17:00; Sa–So 11:00–18:00
+36				1803	4820
+67	Wasser.Blick 13 Lüsekamp und Boschbeektal			1920	721		www.npsn.de/wb-luesekamp-und-boschbeektal
+38,55	Europäischer Golfclub Elmpter Wald e.V.			1885	1080		www.golf-in-elmpt.eu
+55	Europäischer Golfclub Elmpter Wald e.V.			1866	1080	02163 4996131	www.golf-in-elmpt.eu
+34,33	Yoga am Meinweg	Lamertzweg 53	Niederkrüchten	1870	1797		www.yoga-ammeinweg.de
+56	Ponyhof Hardter Wald	Schlaaweg 78		1930	3314
+39	Bezirkssportanlage Hardt			1942	3562
+22	Herzpark Hardterwald Kardiologische Rehabilitation			1891	3616		www.herzpark-mg.de
+56	ZRFV St. Martinus Beltinghoven e. V.			1935	4023		www.reitverein-beltinghoven.de
+42	Sportanlage Gladbacher Hockey- und Tennis-Club e. V.			1880	4025
+46				1880	4032
+39	Sportanlage Holt			1902	4038
+38,41	Vereinshaus B.V. Grün Weiß Mönchengladbach 1926 e.V.	An den Holter Sportstätten 9		1903	4045		www.gruenweissholt.de
+46				1906	4051
+39	Sportpark West			1904	4059
+69	Hi-Fly Trampolin Park	An den Holter Sportstätten 1	Mönchengladbach	1903	4063	02161 353970	www.hi-fly.de/trampolinpark-moenchengladbach/standort-moechengladbach/
+33	Kraftkultur Gym			1877	4096	02161 833345
+42	Rima Sporthalle	Waldnieler Straße 145		1946	4151		http://rima-sporthalle.de
+86	Treff am Kapellchen			1939	4163		www.treff-am-kapellchen.de
+44				1903	4173
+45				1901	4175
+33	FitX	Waldnieler Straße 50	Mönchengladbach	1946	4217	02161 8306184	www.fitx.de/fitnessstudios/moenchengladbach-waldhausen	Immer offen
+44				1896	4227
+45				1936	4258
+39	Turnhalle			1943	4266
+81	CodeClubMG			1937	4270	02161 810990	codeclubmg.de	Fr 14:30–17:00
+50				1930	4277
+44				1929	4280
+45				1931	4281
+70	Timebreak			1949	4292		www.timebreak-mg.de
+66	Karnevalsmuseum			1931	4304
+87	E.V. Altes Zeughaus			1931	4304		altes-zeughaus.de
+39	Bezirkssportanlage Ernst Reuter			1884	4305
+38,42	TG Blau-Weiss Meer e.V.			1856	4306		www.blau-weiss-meer.de/wordpress/
+38,41	Clubheim 1.FC Mönchengladbach 1894 e.V.			1896	4308
+86	Kolpingjugend			1944	4311
+72	LeseCafe			1933	4317		pfarre-sankt-vitus.de/pfarre-einrichtungen/einrichtungen/lesecafe/
+86	Begegnungsstätte für Senioren in St. Mariä Himmelfahrt			1931	4320		pfarre-sankt-vitus.de/pfarre-einrichtungen/einrichtungen/begegnungsstaette-fuer-senioren/
+87	Münster-Bauverein e.V.			1929	4325		muenster-bauverein-mg.de
+66	Museum Abteiberg			1929	4334		museum-abteiberg.de
+87	Kulturlöwen			1942	4342		kulturloewe.de
+33,34	Giliyoga			1945	4344
+33,34	Ewa Riedel Pilates			1945	4346		www.ewariedel.com
+45				1926	4351
+36				1925	4352
+86	Chapeau Kultur			1942	4355		www.tkv-mg.com/chapeau-kultur/
+77	VHS Mönchengladbach			1925	4374
+23	MY HEALTH & BEAUTY	Am Minto 3	Mönchengladbach	1947	4375	02161 4633773	www.myhealthandbeauty.com/standorte/moenchengladbach/minto	Mo–Sa 10:00–20:00
+31	MassageWereld	Fliethstraße 68		1903	4376	02161 12428	www.massagewereld.com	Mo–Fr 10:00–22:00; Sa, So 10:00–20:00
+78	Jugendzentrum STEP			1931	4378
+44				1892	4380
+31	Massagepraxis A. Hellbach			1933	4385
+44				1885	4388
+66	Stars of the Galaxy			1918	4394		www.starsofthegalaxy.de	Do–Sa 12:00–18:00; So 12:00–17:00
+86	True Colours			1926	4395		truecolours-mg.de/#Kurzinfo
+1	Dr. Dr. Lange & Weyel	Fliethstraße 67	Mönchengladbach	1910	4396		www.lange-weyel.de	Mo–Do 8:00–18:00; Fr 8:00–17:00; nach Vereinbarung
+6	Praxis Dr. Susanne Angel	Fliethstraße 67	Mönchengladbach	1909	4396	02161 832595		Mo, Mi, Fr 9:00–13:00; Di 9:00–14:00; Do 9:00–12:00
+1	Zahnarztpraxis Dr. Moritz Meentken			1914	4400	02161 16040	www.dr-meentken.de	Mo–Do 8:00–12:30, 13:30–17:30; Fr 8:00–13:00
+33	MedAix			1913	4400		www.medaix.de
+5	Dermatologie am Berliner Platz			1919	4407		drventen.de
+87	DPSG Bundesbüro	Bismarckplatz 7	Mönchengladbach	1947	4426	02161 91823810	dpsg.de
+23	Ärztehaus			1927	4426
+87	DARC Ortsverband Mönchengladbach (R10)	Sophienstraße 35	Mönchengladbach	1937	4476		www.darc.de/der-club/distrikte/r/ortsverbaende/10/	1. und 3. Fr im Monat 20:00–21:00
+24	Physio Heisters	Erzbergerstraße 115	Mönchengladbach	1904	4500	02161 480725	physio-heisters.de	Mo 8:00–18:30; Di, Do 8:00–19:00; Mi 8:00–14:00; Fr 8:00–13:00; Feiertag zu
+86	Das Dock	Pescher Straße 146		1932	4521			Di–Mi 13:00–20:15
+39	Turnhalle			1896	4530
+44	Sporthalle Realschule Volksgarten			1885	4545
+39	Sportanlage Eintrachtplatz			1914	4551
+36				1901	4626
+54	Kleingolfanlage			1950	4632
+39	Sportanlage Radrennbahn			1903	4639
+45				1903	4643
+50				1902	4650
+44				1928	4660
+60	Schützengesellschaft Bungt MG e.V.			1932	4752
+86	Begegnungsstätte Niederkrüchten			1968	2130
+39	Doppelsporthalle			1972	2134
+1	Zahnarztpraxis S. Ganes			2014	2165
+33	Mrs.Sporty			2011	2180	02163 3414683	www.mrssporty.de
+72	Heimatverein			2007	2181	0171 6982790	http://www.heimatverein-niederkruechten.de	1. Sa im Monat 11:00–13:00
+29	Fußpflege Kindler	Brempter Weg 26	Niederkrüchten	2035	2190	02163 987827
+86	Kinder- & Jugendtreff doc5	Dr.-Lindemann-Straße 5	Niederkrüchten	1983	2208	02163 32589	http://www.doc-five.de
+0	Hausärzte Niederkrüchten Dr. Mitsch, Dr. Pohl und Thio	Friedhofsallee 2a	Niederkrüchten	1958	2222			Mo–Fr 8:00–12:00, Di, Do 15:30–18:00
+32	Hebammenpraxis Niederkrüchten			1957	2222		heba-niederkruechten.de
+86	Pfadfinderzentrum Exploris, Pfadfinderheim Hehler			2023	3101
+46				1954	3257
+44				2030	3386
+1	Praxis Drs. Riemer			2049	3405			Mo, Mi–Fr 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 15:00–19:00
+2,1	Gemeinschaftspraxis Baatz	Gartenkamp 4		2043	3407	02161 5764747	www.baatz-zahnaerzte.de	Nach Vereinbarung
+52				2009	3445
+45				1990	3481
+44				1988	3497
+42	Tennisclub Hardt e.V.			1951	3556
+50				1952	3576
+86	Belting-Treff			2006	3849	02161 4762177	beltingtreff.wordpress.com
+0	Hausarztpraxis Venn	Hermann-Hesse-Straße 106	Mönchengladbach	2006	3859	02161 531391	praxis-venn.de	Mo–Di 8:00–11:30, 15:00–17:00; Mi 8:00–11:30; Do 8:00–11:30, 15:00–17:00; Fr 8:00–12:00; Sa zu; So zu; Feiertag zu
+73	Musikschule Müßeler	Grottenweg 13	Mönchengladbach	2026	3871	02161 541946	musikschule-muesseler.de
+24	Physiotherapie J. Segieth (Praxis Venn)	Moosheide 111	Mönchengladbach	2017	3872		www.physio-segieth.de	Mo–Do 8:00–20:00; Fr 8:00–17:00
+39	Turnhalle Venn			2013	3874
+3	Dr. Winfried Sonntag	Moosheide 113	Mönchengladbach	2017	3877	02161 52071		Mo, Di, Do 8:00–12:00, Mi, Fr 8:00–14:00, Mo, Do 15:00–18:00, Di 15:00–19:00
+1	Dr. Stephan Jurisch	Moosheide 113	Mönchengladbach	2018	3877	02161 52066		Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo 14:00–19:00, Di, Do 14:00–18:00
+4	Kinderarztpraxis Dr. med. Kurt Welters	Moosheide 113	Mönchengladbach	2017	3878			Mo, Di, Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–13:00
+4	Kinder- und Jugendarztpraxis am Venner Markt	Mürrigerstraße 21	Mönchengladbach	2034	3882	02161 953330	www.kinderaerzte-im-netz.de	Mo–Fr 9:00–12:00, Mo, Di, Do 14:00–17:00; nach Vereinbarung
+52				2029	3887
+44				1955	4016
+45				1953	4024
+39	Turnhalle			2015	4070
+0,10,11	WIP Windberger internistische hausärztliche Praxis	Annakirchstraße 29	Mönchengladbach	2043	4102	02161 85038	hausarzt-mg.de	Mo–Fr 8:00–11:00, Mo, Di 15:00–17:00, Do 16:00–18:00
+33	McFit	Waldnieler Straße 225		1952	4103	02161 568111	www.mcfit.com/studio/moenchengladbach	Immer offen
+24	Physiopark MG	Waldnieler Straße 225	Mönchengladbach	1953	4103	02161 2471901	physiopark-mg.de	Mo 7:30–19:00; Di 7:30–20:00; Mi 7:30–19:00; Do 7:30–19:00; Fr 7:30–15:00
+3	Dr. Karl Schulze-Hagen	Annakirchstraße 33	Mönchengladbach	2045	4104	02161 895003	schulze-hagen.de	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00
+1	Zahnarztpraxis Eckstein	Venner Straße 17	Mönchengladbach	2035	4104	02161 897313	www.zahnmedizin-eckstein.de	Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–12:00; Feiertag Sa zu
+24	Osteowerk Praxis für Physiotherapie	Annakirchstraße 33	Mönchengladbach	2045	4104	02161 3049300	osteowerk.de	Mo–Fr 8:00–20:00
+1	Dr. Eva Apfelthaler	Annakirchstraße 35	Mönchengladbach	2046	4106	02161 86808		Mo–Fr 8:30–12:00, Mo, Di, Do 14:30–17:00
+49	Kletterkirche	Nicodemstraße 36		1958	4110	02161 4613960	kletterkirche.de	Mo 16:00–22:00; Di–Fr 12:00–22:00; Sa, So, Feiertag 9:00–20:00
+0	Margret Neuenhofer	Lindenstraße 260	Mönchengladbach	2039	4129	02161 89150		Mo–Fr 9:00–11:30, Di 17:00–18:30, Do 16:30–17:30; nach Vereinbarung
+28	Ahmed Al-Mrayati	Lindenstraße 260	Mönchengladbach	2039	4129	02161 896640		Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00, Do–Fr 15:00–18:00
+7	Wolfram P. Kühn	Lindenstraße 260	Mönchengladbach	2039	4129	02161 980890		Mo–Fr 9:00–12:00, Mo, Do 15:00–17:00, Di 15:00–18:30, Fr 15:00–16:30
+5	Gudrun Ludwig			2039	4129	02161 476868	http://hautarzt-moenchengladbach.de	Mo–Fr 8:00–12:00, Di, Do 16:00–19:00
+30,24	Gerd. G. Deußen	Lindenstraße 260	Mönchengladbach	2039	4129	02161 897572		Nach Vereinbarung
+1	Zahnarztpraxis Dr. Philipp Broecker	Lindenstraße 262	Mönchengladbach	2040	4130	02161 85949	www.dr-broecker.de
+39	Sporthalle Am Ringerberg			1988	4133
+39	Bezirkssportanlage Bergerfeld			2019	4148
+1	Jalil Kiann	Lindenstraße 171	Mönchengladbach	2028	4156	02161 894414	http://kiann.de
+53	Bowling XXL by Sport Arena Factory			1959	4189		www.bowlingxxl.de
+38,41	Fortuna Mönchengladbach	Am Steinberg 67	Mönchengladbach	2012	4193	02161 896670	www.fortuna-mg.de
+29	Podologische Praxis	Lindenstraße 148	Mönchengladbach	2024	4195	02161 5764454	www.podologie-noth.de	Mo, Do 8:30–18:00, Di, Mi 8:30–14:00, Fr 8:30–13:30
+78	Linde 98			2020	4218		www.linde98.de/index.htm
+44				2027	4219
+4	Gemeinschaftspraxis für Kinder- und Jugendmedizin Lisa Kühn, Dr. Wolfgang Biskup und …	Ludwig-Weber-Straße 14a	Mönchengladbach	1990	4244	02161 12040	www.kuehn-biskup.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00; sowie nach Vereinbarung
+22	Evangelisches Krankenhaus Bethesda	Ludwig-Weber-Straße 15		1991	4247	02161 9810	www.johanniter.de/johanniter-kliniken/ev-krankenhaus-bethesda-moenchengladbach/
+8	Praxisklinik am Wasserturm			2024	4248		praxisklinik-am-wasserturm.de/orthopaedie-unfallchirurgie-sportmedizin-in-moenchengladbach
+33	SRC Medical Physio Fitness			2025	4262		xn--src-sport-reha-mnchengladbach-v5c.de
+52				1956	4271
+79	Schrei auf e.V.	Waldhausener Straße 62	Mönchengladbach	1955	4277		schreiauf.de
+28	Logi			2036	4278		www.loginstitut.de
+10	Fachärztliche Gemeinschaftspraxis Am Bunten Garten			2030	4281		praxisbuntergarten.de
+17	Zenturo- Zentrum für ambulante Urologie			1983	4298	02161 462720	www.zenturo-mg.de	Mo, Di, Do 8:00–12:00, 14:00–17:00, Mi 8:00–13:00, Fr 8:00–12:30
+28	Praxis für Psychotherapie			1983	4298	02161 4627222
+1	Zahnarztpraxis Neumann Coros			1983	4299	02161 183616	neumann-coros.de	Mo–Do 8:30–19:00; Fr 8:30–13:00; Sa–So zu
+8	Facharztpraxis für Orthopädie			1983	4299	02161 12478	www.ortho-mg.de	Mo–Fr 8:30–12:00; Mo, Do 14:30–17:00
+19	Facharztpraxis für Chirurgie			1982	4300	02161 462230	plastischechirurgie-mg.de	Mo–Fr 8:00–13:00, Mo, Di 15:00–17:30, Do 15:00–18:00
+5	Dermatologie-ZENTderma			1982	4300	02161 182475	zentderma.de	Mo 7:30–18:00; Di 8:30–19:00; Mi 7:30–15:00; Do 8:30–19:00; Fr 7:30–16:00
+0,10	Internistisches Hausärzliches Zentrum			1982	4300	02161 953300	ihz-mg.de	Mo–Fr 8:00–12:30, Mo, Di, Do 15:00–17:30
+23	Ambulantes OP-Zentrum der Kliniken Maria Hilf			1981	4300
+34,33	Sand 21			1964	4304		www.sand21.de
+33	Efact Fitness			2018	4304
+31	Essencial Brasil Massage			1968	4304		www.brasil-massage.de
+72	Bibliothek Wissenschaft und Weisheit			2024	4307	02161 89910		Nach Vereinbarung; So, Feiertag zu
+27	Susanne Laub			1970	4307		www.sprachtherapie-laub.de
+0	Dr. Aretz + Partner			1970	4307		www.draretz.de
+24	Kettler Physio			1969	4308		kettlerphysio.de
+86	Treffpunkt MG+			1962	4313		www.moenchengladbach.de/de/leben-in-mg/orte/ort/treffpunkt-mg/
+44				2035	4317
+45				2034	4321
+24	Richter & Lopez			1952	4322		http://www.richterlopez.de
+31	Songpinong Thaimassage			1961	4325
+1,2	Dr. Engelbert MVZ			1960	4327	02161 181808	kfo-engelbert.de	Mo–Fr 8:00–12:00, 13:00–18:00; Sa–So, Feiertag zu
+80	Cinefactory im Haus Zoar			1955	4330	02161 8301623	www.cinefactorymg.de
+76	Haus Zoar			1957	4330		kochschule-mg.de/index.php/ueber-die-kochschule
+27	Margo Boekema			1982	4331		logopaedie-boekema.de
+24	Praxis für Physiotherapie Prinzen Weber			2006	4332	02161 4696653	http://www.prinzen-weber.de
+24,26	Paxis für Ergotherapie Rainer Wassong			2008	4332		www.ergopraxis-mg.de
+23	Therapiehaus am Bunten Garten	Mozartstraße 22	Mönchengladbach	2007	4332		http://www.therapiehausambuntengarten.de
+27	Sprachheilpädagogische Praxis Palm-Bauer			2007	4333	02161 206623	palm-bauer.de
+87	Johanna Höters Haus			1992	4333		bsv-mg.de
+80	Comet Cine Center			1954	4350	02161 81440	www.comet-cine-center.de
+79	Kaiser-Friedrich-Halle			2005	4367	02161 10094	www.kaiser-friedrich-halle.de
+72	Zentralbibliothek Carl-Brandts-Haus			1973	4369	02161 256345	http://www.stadtbibliothek-mg.de	Di–Fr 10:00–18:00; Sa 10:00–14:00; Mo, Feiertag zu; zu RÜCKGABE rund um die Uhr
+0	Praxis für Allgemeinmedizin			1984	4375		http://www.praxis-regentenstrasse.de
+45				2046	4376
+23	Ärztehaus Bismarkstraße			1987	4390		http://www.aerztehaus-bismarckstrasse.de
+15	Christoph Kreuzer			1978	4390	02161 183010
+30	Akupunkturpraxis Zentrum für chinesische Medizin			1986	4391	02161 9995059	http://zentrum-chinesischemedizin-mg.de
+23	Barbara Kott			1982	4397	02161 41089
+0,25,8,10,7,20	Albertus Zentrum Empfang	Albertusstraße 18	Mönchengladbach	1962	4397	02161 54930	www.albertuszentrum.de	Mo–Do 8:00–18:00; Fr 8:00–16:00; Sa–So, Feiertag zu
+28	LVR Tagesklinik			2000	4399
+23	Ärztehaus			1956	4401
+29	Violetta Steinbock			1959	4402		podologie-steinbock.de
+31	Thida			1955	4402		thaimassage-moenchengladbach.de
+7	HNO-Gemeinschaftspraxis			1966	4403	02161 4624750	www.ihre-hno.de	Mo 7:00–12:00, 14:00–18:00, Di 8:00–13:30, Mi 8:00–12:00, 14:00–17:00, Do 8:00–18:00, Fr 7:00–13:00, Di 15:00–18:00
+23	SoBest Zentrum für Gewichtsreduktion			1966	4403	02161 5676630	www.sobest.de	Mo, Mi, Fr 8:00–12:00, 14:00–18:00; Di 8:00–11:00; Do 14:00–18:00
+5	Dr. med. Claus Nüchel / Dr. med. Silja Hengge			1966	4403		drnuechel.de	Mo, Di, Do 8:00–13:00, 15:00–18:00, Mi 8:00–13:00; Fr 8:00–13:00, 14:00–17:00
+23	Dr. med. Diego Padilla Galvez / Savino Di Gennaro / Christoph Brune			1966	4403
+20	Radiologie Radnet Care			1967	4403	02161 495189500	mvz-radnet-care.de
+28	Ahmad Bayat			1988	4404	02161 2475779
+28	Dipl.-Psych. Kirsten Klomp			1982	4404	02161 461475
+23	Ärztehaus Albertuszentrum	Steinmetzstraße 45	Mönchengladbach	1966	4404
+52				1986	4404
+33	Terra Sports			1963	4404		www.terra-sports.de/ems-training-moenchengladbach/
+1	Praxisklinik Thomas Eckstein			2039	4406	02161 4622891	mkg-praxisklinik-mg.de	Mo–Di, Do 8:00–17:00; Mi, Fr 8:00–14:00
+11,10	Dr. med. Jürgen Peter Ohler	Steinmetzstraße 47	Mönchengladbach	1968	4407	02161 5670670	www.kardiologie-az.de
+24	Praxis für Physiotherapie Heinz Busche / Robert Erbers	Albertusstraße 18	Mönchengladbach	1968	4407	02161 5493200	albertuszentrum.de/fachbereiche/Physio-Therapie-Massage.html	Mo–Fr 7:00–20:00; Sa 9:00–14:00; nach Vereinbarung
+1	Zentrum für Zahnheilkunde	Bismarckstraße 57	Mönchengladbach	1968	4407	02161 406460	www.zahnaerztemg.de
+19	Elam & Hinz	Steinmetzstraße 47	Mönchengladbach	1968	4407	02161 247460	elam-hinz.de
+17	Dr. med. Hans-Joachim Morell	Steinmetzstraße 47	Mönchengladbach	1968	4408	02161 23871	urologe-morell.de	Mo–Fr 8:00–12:00; Mo, Do 14:30–17:00; Dienstag nachmittag nur nach Vereinbarung
+28	Dr. rer. nat. Tim Buddenberg			2005	4409	02161 6538926
+24	Gesundheitsschmiede MG			2043	4410		www.gesundheitsschmiede-mg.de
+28,16	Ferda Özcivelek			1988	4410	0157 57129179
+37	BabyBeach			1970	4411		www.babybeach.de
+28,15	Dr. med. Bernd Wolfgang Kötter			1989	4411	02161 14987
+30	Naturel	Kaiserstraße 96	Mönchengladbach	1987	4413	02161 479065	naturheilpraxis-pott.de
+23	Ärztehaus Bismarck			1962	4414
+23	Zentrum meine Gesundheit			1988	4415		www.zentrum-meine-gesundheit.de
+1	Dr. Frank Pollmannns			1991	4421		www.zahnarzt-pollmanns.de
+29	Dr. Ivan Janosik			1991	4422	02161 13839
+73	Music Today			1965	4423		musictoday-mg.de
+23	Svetlana Orlova			1953	4425	02161 15069
+73	Music Today			1985	4430		musictoday-mg.de
+75	Ballettschule Happydance			2001	4431		http://www.happydance.de
+1	Soer			1988	4432		www.zahnarzt-moenchengladbach.info
+28	Frank Schmitz			1997	4432	02161 10123
+24	Thissiadis			1987	4432		http://www.physiotherapie-thissiadis.de
+0	Dr. Dimitri Sviderski			1997	4433	02161 15284		Mo–Fr 8:30–12:30, Mo, Di, Do 15:30–17:30; Feiertag, Sa, So zu
+30	Claudia Heinzel			1990	4433		naturheilpraxis-heinzel.de
+28	Dipl.-Psych. Labusga Ulrich			2019	4437	02161 308033
+28	Dipl.-Psych. Bettina Grede-Badra			2002	4437	02161 8278890
+72	Stadtarchiv Mönchengladbach			1966	4442	02161 2553511		Mo 13:30–17:00; Di–Do 9:00–17:00
+86	ver&bindung			2043	4447		http://www.ver-bindung.de/startseite.html
+28	Ulrike Steppat			1985	4447
+23	Die Praxis			1984	4448		www.die-praxis-mg.de/Zusatzangebote/zusatzangebote-der-praxis-mg.html
+1	Dr. Jörg Vetterlein			2016	4453		www.dr-vetterlein.de
+1	Dr. Jan Kurtok			2028	4455		www.jan-kurtok.de/defaultsite
+24	K. Schmidt			2023	4456
+79	TIG Theater im Gründungshaus			2027	4456		dein-tig.de
+24	Physiotherapie Plum			2023	4456
+30,25	Maike Moerschen			1999	4456		www.chiropraxis-mg.de
+13,10	Gemeinschaftspraxis an der Eickener Kirche			2006	4458	02161 17007	dr-hecht-jacobs.de	Mo–Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00; Feiertag, Sa, So zu
+23	Kathrin Hecht			2006	4458	02161 17007
+4	Valbona Bufi			2045	4458	02161 3033715		Mo–Fr 8:30–11:00, Mo, Di, Do 15:00–17:00
+38	Cafe 55			1985	4460
+24	Ibrahim Peker			1996	4460			Mo, Di, Do 8:30–18:30; Mi, Fr 8:00–14:30
+26	Ergotherapie Buschhaus			2049	4466		http://ergotherapie-buschhaus.de
+0	Hausarzt am Eickener Markt			2047	4468		http://www.doc-eicken.de/sportmedizin/
+33	EasyFitness	Lürriper Straße 17	Mönchengladbach	1960	4477	02161 8281972		Mo–Fr 7:00–23:00; Sa, So, Feiertag 9:00–19:00
+1	Klaus Büssenschütt			2002	4484	02161 181706	www.praxis-buessenschuett.de
+36				1965	4489
+50	Platz der Republik			1967	4491
+3	MVZ	Hindenburgstraße 296-298	Mönchengladbach	2004	4499	02161 4677134	www.duesseldorf-mvz.de
+40	Vitusbad	Breitenbachstraße 52	Mönchengladbach	1968	4508	02161 6980487	www.new.de/baeder/baeder-uebersicht/vitusbad	Mo, Mi–Fr 6:00–21:00; Sa, So 8:00–20:00; Di zu
+33	Injoy			1969	4508		www.injoy-gym-swim.de/moenchengladbach
+38,35	WingTsun-Schule			2037	4511		http://www.wingtsun-schule-moenchengladbach.de
+23	Die Familienpraxis	Reyerhütter Straße 58	Mönchengladbach	1952	4585
+54	Glow Zone			1965	4599		glowzone.de/schwarzlicht-minigolf-moenchengladbach/
+33	McFit	Korschenbroicher Straße 178	Mönchengladbach	1967	4601		www.mcfit.com/studio/moenchengladbach-pesch	Immer offen
+62	LaserZone	Korschenbroicher Straße 172	Mönchengladbach	1963	4603	02161 6834710	www.laserzone.de/nrw/moenchengladbach/lasertag-moenchengladbach/	Mo–Do 15:00–22:00; Fr 15:00–24:00; Sa 10:00–24:00; So 10:00–22:00
+39	TUS Jahn 1893 e.V.			1956	4639
+40	Volksbad	Peter-Krall-Straße	Mönchengladbach	1961	4750
+86	AWO Begegnungsstätte Volksgarten			2028	4819		awo.mg
+56	Reitstall Zollerhof	Zollhausstraße 74a	Korschenbroich	1998	4960	02161 9370970	http://reitstall-zollerhof.de
+34,33	Iyengar Yoga Korschenbroich	Gilleshütte 99	Korschenbroich	1951	4966	02161 2992084	www.iyoga.schule
+86	Bürgerhaus Elmpt			2113	1586
+28,24	Gemeinschaftspraxis für Physiotherapie van Ham, Dalmeijer & Hudson			2118	1618	02163 89355	http://www.physio-elmpt.de
+0	Gemeinschaftspraxis Elmpt			2118	1669
+72	Gemeindebibliothek Niederkrüchten	Adam-Houx-Straße 36	Niederkrüchten	2121	1673		www.niederkruechten.de/leben-niederkruechten/gemeindebibliothek
+56	Ponyhof Heynckes			2093	1722	02163 8711	www.ponyhof-heynckes.com
+33	Body Island			2108	1786	02163 7626	bodyisland.de	Mo–Fr 9:00–22:00 , Sa 10:00–17:00 , So 10:00–15:00
+0	Gemeinschaftspraxis Gützenrath			2145	2135			Mo–Fr 8:00–13:00, Mo, Mi, Do 15:00–18:00
+8	MVZ OGPaedicum			2107	2670	02163 32167	ogpaedicum.de	Mo 7:30–16:45; Di 7:45–13:15, 15:00–17:30; Mi 7:45–13:00; Do 7:00–12:00, 12:30–16:15; Fr 7:00–12:00, 12:30–14:00; Sa–So, Feiertag zu
+36				2134	2682
+86	EFFA Waldniel Kinder- und Jugendzentrum & Pfadiheim VCP Waldniel	Lange Straße 48-50	Schwalmtal	2131	2706		www.effa-waldniel.de	Mo 12:00–17:00; Di 14:00–19:00; Mi–Do 13:00–18:00; Fr 14:00–19:00
+66	Museum Heimatstube			2123	2713		www.museum.de/museen/heimatstube-in-waldniel
+86	Bürgerhaus Schwalmtal (Rathaus)			2129	2722
+72	Bibliothek am Markt	Markt 2	Schwalmtal	2134	2726	02163 946202	www.schwalmtal.de/gemeindebibliothek	Di, Do 14:00–18:00; Mi 10:00–13:00; Fr 10:00–18:00; 2. und 4. Sa im Monat 10:00–13:00
+0	Praxis Christian Hollenbach			2149	2745
+17	Urologische Praxis Schwalmtal-Waldniel	Gladbacher Straße 17	Schwalmtal	2125	2749		www.urologie-schwalmtal.de
+30,25	HP Dominik Wagner - Fachbereich Osteopathie			2125	2751		www.hp-wagner.com
+67	Wasser.Blick 18 Kopfweiden in Waldniel			2103	2756		www.npsn.de/wb-opfweiden-in-waldniel
+42	TG Waldniel 1952 e.V.			2104	2763
+40	Solar Bad			2145	2821	02163 45794
+86	AWO Begegnungsstätte Hardt			2066	3417		www.awomg-nord.de/begegnungsst%C3%A4tten/begegnungsst%C3%A4tte-hardt-angebote-veranstaltungen/
+0	Praxisgemeinschaft Dr. Bihn & Dr. Busch			2055	3425			Mi, Fr 8:00–12:00; Mo–Di, Do 8:00–12:00, 16:00–18:00
+28	Praxis Bettina Vos			2051	3914
+39	Bezirkssportanlage Venn			2059	3933
+42	TC Venn e.V.			2073	3944
+44				2082	4033
+7	HNO Hören	Bleichgrabenstraße 3	Mönchengladbach	2053	4122	02161 8499530	hno-hoeren.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00; Sa 10:00–12:00
+31	Samai Thai und Wellness Massage			2067	4202		samai-studio.de
+39	Sporthalle Viersener Straße			2050	4230
+3	Dr. Janine Salehin	Peter-Nonnenmühlen-Allee 60		2078	4299	02161 6607800	www.privatpraxis-salehin.de	Mo 8:30–12:30, 15:00–18:00; Di–Fr 8:30–12:30; So, Feiertag zu
+42	TG Rot-Weiss e.V.			2125	4320		www.tg-rotweiss.de
+54	Minigolf			2109	4333	02161 200500		Mo–So 11:00–21:00
+46				2050	4384
+1	Dr. Dominic Sprothen			2111	4424		www.zahnarzt-dr-sprothen.de
+35,33	Bujin Gym MG e.V			2051	4430		bujingym-mg.de
+24	Praxis am Bökelberg			2108	4437		praxis-hempel-fitzen.de
+1	Hülya Keskin			2054	4455	02161 207667	www.zahnarzt-eicken.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:30–18:00; nach Vereinbarung
+33	Attewell			2053	4459		www.attewell.de
+21	Nephrocare			2069	4459		www.nephrocare-moenchengladbach.de/nephrologische-praxis/
+39	Turnhalle Untereicken			2113	4463
+1	Nawid Ebadi	Eickener Straße 282		2111	4484	02161 12730	zahnarztpraxis-ebadi.de	Mo–Fr 8:00–13:00, Mo 14:00–17:30, Di 14:00–17:00, Do 14:00–18:00
+78	MMIII Kunstverein MG			2097	4584		mmiii.de
+33	Fitness First	Süchtelner Straße 21	Mönchengladbach	2118	4598			Mo–So 9:00–21:00
+45				2138	4629
+46				2130	4632
+69	Ballorig			2150	4684	02161 2956150	www.ballorig.de/moenchengladbach	Mo–So, Feiertag 10:00–19:00
+42	Turnerschaft Lürrip e.V.			2072	4754
+39	Bezirkssportanlage Lürrip-Uedding			2082	4759
+39	Turnhalle Uedding	Weiersweg 8		2076	4791
+44				2080	4795
+78	Atelier Heinz Mack	Ueddinger Straße 232		2143	4848
+55	Golfclub Schloss Myllendonk e.V.	Myllendonker Straße 113	Korschenbroich	2074	4944		www.gcsm.de	Mo–Fr 10:00–17:00; Sa, So, Feiertag 10:00–14:00
+67	Wasser.Blick 14 Elmpter Schwalmbruch			2239	1019		www.npsn.de/wb-elmpter-schwalmbruch
+40	Hallenbad Elmpt			2164	1534		www.niederkruechten.de/de/inhalt/hallenbad-elmpt/
+51	Dirtbike Lehmkul-Trails Elmpt BMX Elmpt			2158	1535
+86	Treff13	Lehmkul 13	Niederkrüchten	2161	1543	02163 984587	http://www.treff13.de	Mo–Fr 15:00–18:30; Mi, Do 15:00–20:00; Sa 14:00–20:00
+57	Blindenwassersportverein MG			2242	2189
+57	Bootsverleih Marina			2194	2258	02163 579840		März–Okt Mo–Fr 10:30–19:00; Feiertag, So 9:30–19:00
+67	Wasser.Blick 17 - Hariksee und Inselschlösschen			2188	2267		www.npsn.de/wb/17
+54	Minigolf Hariksee			2201	2284			März–Okt 11:00–19:00
+39	SC Waldniel 1911 e.V.			2156	2644
+0	Praxis Dr. med. Michael Fritz			2166	2732
+33	Reha-Waldniel	Hühnerkamp 6	Schwalmtal	2209	2735	02163 8885904	reha-waldniel.de
+0	Praxis Dr. Dahmen			2152	2742			Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+0	MVZ Hausärzte Schwalm-Nette			2160	2761
+38,60	Kleinkaliber Schützenvereim Birgen e.V.			2200	2997	02163 31346	www.kks-birgen.de
+39	Sportgemeinschaft 1926 Mönchengladbach e.V.			2210	4123
+22	Kliniken Maria Hilf GmbH			2190	4203	02161 8920	mariahilf.de
+24	Physiopark MG	Von-Groote-Straße 175	Mönchengladbach	2238	4478	02161 2472900	physiopark-mg.de	Mo, Di, Do 7:30–19:00; Mi, Fr 7:30–15:00
+39	Turnhalle			2196	4496
+39	Sportanlage Am Haus Lütz			2202	4508
+6	Dr. Maureen Reinartz			2240	4559		www.dr-maureen-reinartz.de
+10	Dr. medic Michalitsa Christoforatou			2240	4559
+0	Dr. med Ute Lindemann			2240	4560
+44				2160	4627
+45				2197	4649
+39	Turnhalle			2200	4650
+44				2210	4657
+44				2200	4660
+54	Putt Club			2154	4684		teamsport-ekarting.de/standorte/moenchengladbach/mgb-putt-club
+0	Ärztehaus Praxis Neuwerk			2247	4686		www.praxis-neuwerk.de
+38,62	TeamSport E-Karting	Kardingerweg		2153	4686		teamsport-ekarting.de/standorte/moenchengladbach
+32	Bäuchlings	Liebfrauenstraße 42		2237	4691		http://www.baeuchlings.de
+22	Krankenhaus Neuwerk "Maria von den Aposteln"	Dünner Straße 214-216	Mönchengladbach	2243	4705	02161 6680	www.kh-neuwerk.de
+23	Adipositas- und Reflux-Zentrum Niederrhein			2243	4725		www.kh-neuwerk.de/expertise/zentren/adipositas-und-reflux-zentrum
+66	Museum Priorhaus			2237	4725		www.heimatfreunde-neuwerk.de/oeffnungszeiten/
+87	Heimatfreunde Neuwerk e.V.			2237	4725		www.heimatfreunde-neuwerk.de
+24	Savita Rehabilitations- und Gesundheitszentrum			2239	4740	02166 277350
+26	Praxis für Ergotherapie Susanne Thielen			2235	4748	02161 6884470	www.ergo-neuwerk.de
+56	Niershof			2184	4861
+56	Reitanlage Venekotensee			2332	1405	02163 5752797	http://www.reitanlage-venekotensee.de
+0	Gemeinschaftspraxis Dr. Heike Pörtner & Annegret Schnitzler			2292	1539
+44				2342	1645
+60	Schützenheim SSV Niederkrüchten			2287	2185		http://www.ssv-niederkruechten.de
+1	Praxis für Zahnmedizin Amini & Lee			2334	2395	02163 2924	amini-lee.de	Mo–Do 8:00–19:00; Fr 8:00–17:00
+86	Jugendzentrum Chilly	Geneschen 30	Schwalmtal	2289	2425		www.chilly-amern.de	Mo–Fr 14:30–19:30
+39	Rösler Stadion			2315	2443
+0	Gemeinschaftspraxis Amern			2337	2486
+39	TV 1894 Helenabrunn e.V.			2289	4169
+31	Gesundheitsberatung Marx			2281	4215	0151 64623564	www.gesundheitsberatung-marx.de
+56	Reitverein Sankt Georg			2308	4535
+44				2266	4545
+39	Open Air Sportpark Neuwerk GmbH			2279	4670
+39	Bezirkssportanlage Neuwerk			2274	4702
+69	Bero's Kinderwelt	Broichmühlenweg 40-44	Mönchengladbach	2296	4852	02161 4765050	beros-kinderwelten.de/beros-kinderwelt-moenchengladbach/	Mo–Fr 14:00–19:00; Sa, So 10:00–19:00
+42,38	Elmpter Tennis Club e.V.			2356	1378		elmpter-tc.de
+50				2357	1792
+45				2355	1794
+0	Praxis Dr. med. Christian Platzer			2411	1824
+86	SecondHome	Klosterstraße 38	Brüggen	2405	1831			Di–Do 16:00–21:00; Fr 15:00–21:00
+72	Gemeindebücherei Brüggen			2395	1834	02163 5701555	www.brueggen.de/tourismus-kultur/buecherei	Mo 11:00–13:00, 15:00–18:00; Di 16:00–19:00; Do 11:00–13:00, 15:00–19:00
+40	Hallenbad Brüggen			2448	1841	02163 7444	http://www.hallenbad-brueggen.de
+30	Naturheilpraxis Stefan Wermke			2403	1847	02163 7717		Mo–Fr 9:00–13:00
+31	Luh Bali Spa			2397	1848			Di–Sa 10:00–20:00; So 10:00–16:00
+0	Hausarztzentrum Brüggen			2425	1854	02163 5749100	http://www.hausarztzentrum-brueggen.de	Mo–Do 7:30–19:00; Mi, Fr 7:30–13:00
+1	Thomas Buscher			2395	1855	02163 7080
+66	Museum Mensch und Jagd			2404	1861		http://menschundjagd.de	März–Okt: Di–So 10:00–16:00; Nov–Feb: Di–Fr, So 10:00–16:00; Mo zu
+52				2416	1862
+1	ihr zahnarzt in Brüggen			2389	1865	02163 578046	www.ihr-zahnarzt-brueggen.de
+67	Wasser.Blick 15 - Brüggener Mühle			2397	1867		www.npsn.de/index/lang/de/artikel/1362
+45				2432	1869
+33	Bobbels Brüggen			2449	1892	02163 8883747
+33	Clever fit			2446	1943	0216 35720701	www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-brueggen/
+46				2430	1983
+50				2448	1993
+39	Sportpark Vennberg			2439	2002
+36				2422	2107
+52				2425	2120
+67	Wasser.Blick 16 - Borner See			2418	2123		www.npsn.de/wb/16
+86	Jugendtreff Born	Schwalmweg 16	Brüggen	2443	2129		www.jugendtreff-born.de	Mo zu; Di 15:00–18:00; Mi 15:00–22:00; Do 15:00–18:00; Fr 15:00–22:00
+40,68	Strandbad Am Heidweiher			2421	2361		http://www.heidweiher.de/strandbad.html
+0	Hausarztpraxis Cordula Krause			2354	2476
+86	Seniorenbegegnungsstätte St. Peter			2378	3810			Öffnet bei Bedarf
+86	Schützentreff St. Peter			2378	3811			Öffnet bei Bedarf
+52	Boulodrome			2416	3964		www.viersen-petanque.de
+35	Shadi´s Sportcenter Viersen			2375	3966	02162 3605839	sportcenter-viersen.de
+24	VieFit Tijssen-Barbier	Gladbacher Straße 189	Viersen	2445	3972	02162 502540	www.tijssen-barbier.de	Mo–Fr 8:00–20:00; Sa 9:00–13:00
+42	Viersener Tennis und Hockey Club 1896			2380	3985		http://www.vthc.de
+86	Die Insel	Pestalozziweg 1	Viersen	2405	4017	02162 1017110	younglife-viersen.de/locations/
+87	Naturfreundejugendheim »Bebericher Grund«			2416	4026
+56	Reitschule Genengerhof			2398	4171
+67	Nordkanal			2411	4615
+50	snby Skateyard			2492	1864		snby-skateyard.de	15:00–22:00; Mi zu
+60	SV GUT SCHUSS Brüggen-Born 1960 e.V.			2489	2044		www.gut-schuss.de
+87	Stamm Adler Dülken			2498	3062
+60	St. Mathias Schützenbruderschaft			2539	3088
+33	Fitness-Line			2518	3281
+0	Praxis Christian Wolf			2502	3322
+0	Dr. Ariane Bride			2512	3326	02162 51927	sites.google.com/view/drbride/startseite	Mo, Mi 7:30–12:00; Di, Do 7:30–12:00, 15:00–17:00; Fr 7:30–11:00
+72	Familienbibliothek Dülken			2510	3332	02162 101640	www.viersen.de/C125704A004B545A/html/FA15E11EA5583959C1257162001DCFC5?opendocument	Mo, Di, Fr 15:00–18:00; Mi 10:00–12:00
+4	Alexandra Sell			2509	3334	02162 51888	www.kinderaerztin-duelken.de	Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+30,16,28	Heilpraktikerpraxis für Psychotherapie			2519	3354	02162 949465	http://praxis-viersen.com
+0	Praxis Dr. Helga Holtz			2509	3369
+0	Bride-Praxis			2500	3371
+40	Schwimmbad Ransberg			2503	3512
+46				2496	3515
+39	SG Dülken			2494	3518
+39	Sportzentrum Ransberg			2505	3520
+23	DaVita Nierenzentrum			2521	3525
+49	Clip 'n Climb Niederrhein			2531	3528	02162 8177988	clipnclimb.de	Check website
+52				2544	3770
+22	Allgemeines Krankenhaus Viersen			2508	3817		www.kinderhaus-viersen.de
+23	Notdienstpraxis Westkreis			2508	3826	0180 2 112333		Mo, Di, Do 18:00–8:00; Mi, Fr 13:00–8:00; Sa, So 8:00–8:00
+0	Thomas Olk			2507	3860	02162 15555		Mo, Do 9:00–12:00, 16:00–18:00; Di–Fr 9:00–12:00
+1	Fachzahnarzt für Oralchirurgie Holger Kaufmann			2546	3875	02162 355060	www.xn--implantat-zhne-gib.de
+30	Praxis für angewandte Hypnose			2532	3897	02162 8906404	hypnose-in-viersen.de	Termine nach Vereinbarung
+4	Hans-Joachim Henseler			2533	3898	02162 13074		Mo–Fr 8:00–11:00; Mo, Di, Do 14:00–17:00; nach Vereinbarung
+24	Praxis für ganzheitliche Physiotherapie			2533	3899	02162 3988406	http://www.physiotherapie-kitzen.de	Mo–Fr 8:00–12:00; Di–Do 15:00–18:00
+33	K1 Fightclub 4 All			2494	3908
+87	Deutsche Pfadfinderschaft St. Georg - Stamm St. Remigius Viersen			2504	3911	02162 8103469	www.dpsg-viersen.de
+31	Thai Elephants			2550	3912	02162 8184499	www.natsha-thaimassage.de	Mo–So 10:00–20:00
+73	Kreismusikschule			2533	3912		www.kreis-viersen.de/themen/bildung/kreismusikschule
+33	Bodystreet			2544	3921	02162 5606606	www.bodystreet.com/standorte/deutschland/duesseldorf/bodystreet-viersen-suedstadt/	Mo–Fr 10:00–20:00; Sa 10:00–14:00
+28	Psychosoziale Praxis Niederrhein			2530	3946		www.psychosoziale-praxis.com
+73	Tommy's Workshop			2532	3948	02162 1029507	tommys-ws.de	Mo–Fr 13:00–18:00
+0	Hausarztpraxis Viersen	Große Bruchstraße 14	Viersen	2537	3948	02162 29058	hausarztpraxis-viersen.de	Mo, Di, Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00
+29	Johannes Hofmann			2545	3949	02162 12214
+30,25				2531	3955	02162 9185599
+30	TCM Petra Stolle			2546	3965	02162 354217
+31	Duanggamon Thai Massage			2527	3966	02162 8168571
+23	Tierarztpraxis Boldt			2533	3994	02162 8191500	www.tierarztpraxis-in-viersen.de	Mo–Fr 9:00–11:00, Mo–Fr 16:00–18:00
+39	Aikido Kensho Ryu			2541	4005	0160 97914881
+39	Turnhalle Viersener Turnverein 1848			2491	4021
+31	Thai Massage			2496	4037	02162 7246508		Mo–So 10:00–20:00
+33	WOF 17 – Viersen	Freiheitsstraße 252	Viersen	2487	4041	02162 503990	www.wof-fitness.de/anlagen/wof-17/	Mo–Fr 7:00–22:30; Feiertag, Sa, So 8:00–20:00
+35,33	Selbstverteidigungsschule			2520	4077
+24	LettsFit			2474	4101		lettsfit.de/home.html
+20	Praxis für Radiologie			2504	4105		www.radiologie-viersen.de
+86	Blaues Haus - Kinder- & Jugendtreff	Stadtwaldallee 50	Viersen	2545	4175		diakonie-krefeld-viersen.de/unsere-angebote/familie-jugend/blaues-haus/	Mo–Di 13:00–18:00; Mi 9:30–11:30, 13:00–20:00; Do 15:00–18:00
+67	Nierssee			2470	4650
+24	Praxis für Physiotherapie Marc Braunger			2531	4705	02156 4889303	www.physiobraunger.de
+1	Zahnärztliche Gemeinschaftspraxis Dr. Klaus Schippers, Dr. Marisa Schippers, J.M. …			2548	4735	02156 6619	drschippers-zahnaerzte.de
+86	Kinder- und Jugendtreff No. 7	Virmondstraße 7	Willich	2511	4760		http://number-7.de	Mo–Fr 15:00–20:00
+1	Zahnärzte Neersen			2504	4764	02156 952959
+79	Schlossfestspiele Neersen			2499	4777		www.festspiele-neersen.de
+72	Katholische öffentliche Bücherei Neersen			2517	4778			Di 18:00–19:30; Mi 15:00–17:00; Fr 10:00–12:00; Sa 11:00–13:00; So 11:00–12:30
+0	Praxis Westermeier			2522	4790	02156 951995		Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–17:30; Feiertag, Sa, So zu
+0	Facharztpraxis für Allgemeinmedizin Thater, Reuter			2535	4791		http://www.praxis-thater.de
+24	Physiotherapie Potebaum			2521	4792	02156 4889444
+1	Dr. Petra Furth			2534	4794	02156 5071
+46				2457	4828
+42	Neersener Turnerbund 1894 e.V., TA			2459	4833
+41	SV Niersia 1919 Neersen e.V.			2459	4852
+50				2535	4882
+67	Aussichtsplattform			2575	1454
+64	Natur- und Tierpark Brüggen			2620	1830	02163 5447	natur-und-tierpark-brueggen.de	9:00–18:00
+45				2607	2024
+63	Luftsportverein Brüggen Schmwalmtal e.V.			2636	2196
+38	Vereinsheim DJK Fortuna Dilkrath			2588	2561
+24	Physiotherapie Daniela Heck	Tilburger Straße 32a	Viersen	2563	3349	02162 1020979	www.physiotherapie-heck.de
+0	Praxis Volker Schmitz			2619	3382
+23	REHA-Zentrum			2617	3388
+0	Götz, Draschoff u. Clauss			2614	3390
+33	World Gym			2552	3438
+42	Dülkener Tennis-Club e.V.			2577	3496
+39	Stadion Stadtgarten			2585	3522
+36				2571	3526
+45				2590	3666
+46				2589	3669
+50	Skate Plaza Viersen			2583	3679
+50				2561	3791
+5	Hautarzt Praxis Viersen	Willy-Brandt-Ring 29	Viersen	2581	3836	02162 14105	www.hautarztpraxis-viersen.de	Mo–Di, Do 8:00–11:30, 15:00–17:30; Mi, Fr 8:00–11:30
+0	Praxis Birgit Koenen			2579	3838
+1	Dr. N. Wellens			2588	3844	02162 10955	www.drwellens.de	Mo–Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00
+1	Dr. Holger Maßen	Remigiusstraße 1a	Viersen	2585	3848	02162 20756	http://zahnarzt-in-viersen.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+0	Praxis Dr. Özen			2585	3848
+3	Löhpraxis			2567	3852	02162 21122		Mo–Do 8:00–17:30; Mi, Fr 8:00–13:00
+4	Dr. Bettina Krings			2584	3873	02162 16099		Mo, Di 8:00–11:30, 14:15–17:30; Mi, Fr 8:00–11:30; Do 8:00–11:30, 14:30–17:30
+0	Praxis Dr. med. Daniel Ludwig			2563	3875	02162 266480
+24	Praxis für Physiotherapie Mazaris – Panagiotis Mazaris	Remigiusplatz 16	Viersen	2592	3875	02162 21021	www.mazaris.de
+23	Facharzt-Zentrum Viersen			2593	3876			Mo–Fr 9:00–13:00, Mo, Mi, Fr 14:00–16:00; Di, Do 14:00–18:00
+8,19	MVZ Viersen für Chirurgie	Remigiusplatz 16	Viersen	2592	3876	02162 31001	chirurgie.mvz-viersen.de	Mo, Di, Do 8:00–13:00, 13:30–16:00; Mi, Fr 8:00–13:00
+27	Logopädische Praxis Inga Sterken			2564	3877	02162 5024500
+8	Dr. med. Erhard Müller - Orthopäde			2591	3879
+28	Monika Erkens			2564	3882	02162 9191006
+0	Praxis Reisen und Dr. Rietzler			2582	3883
+24	Natural Move			2573	3885
+38,61	Dart Club Viersen e.V. - Spielgaststätte			2564	3885		dc-viersen.de
+30,24	Privatpraxis H.-R. Boeken			2566	3890	02162 13408	www.privatpraxis-boeken.de	Mo–Fr 8:00–12:00, 15:00–18:00
+0	Praxis Hoa Tran-Tien			2557	3895
+72	Albert-Vigoleis-Thelen-Stadtbibliothek			2589	3897		www.viersen.de/de/inhalt/stadtbibliothek-viersen	Di 11:00–18:00; Do–Fr 11:00–13:00, 14:30–18:00; Sa 10:00–13:00
+78	Städtische Galerie im Park			2584	3916	02162 101160		Di–Sa 15:00–18:00; So 13:00–18:00
+33	EMS Lounge			2553	3917
+44				2564	3917
+6	Vision 100 - Die Augenärzte	Bahnhofstraße 1b	Viersen	2553	3919	02162 24505	vision-100.de/standorte/viersen/	Mo 8:00–12:00, 14:00–18:30; Di–Mi 8:00–12:00, 14:00–17:30; Do 8:00–12:00, 14:00–17:30; Fr 8:00–13:00
+0	Dr. med. Martin Fleischhauer			2593	3921
+44				2649	3921
+0	GP Schmitz, Stiels-Prechtel u. Engels			2575	3922
+24	Katja Wüsten			2554	3924	0216 21028031
+52				2566	3928
+3	Dr. med. Bettina Maus			2555	3929	02162 21565		Mo 8:30–15:30; Di 8:30–12:30, 15:00–17:00; Mi, Fr 8:30–12:30; Do 8:30–12:30, 16:00–18:00
+28	Praxis f. Kinder&Jugendlichenpsychotherapie			2574	3930	02162 1022492		Mo–Do 9:00–12:00, 12:45–20:00; Fr 10:00–12:00, 12:45–20:00
+40	Stadtbad			2596	3932			Mo–Do 9:00–17:30; Fr 9:00–13:00
+24	Praxis für Physiotherapie KÖ 29			2563	3938	02162 22442
+1	Praxis Dres. medic stom. (RO) Roxana & Gabriel Tulus			2577	3938	02162 12904	www.dente.de	Mo, Di, Do 8:30–12:00, 14:00–17:00; Mi, Fr 8:30–13:00
+0,10,13,30	Gemeinschaftspraxis Dr. med. Susanne Frasch und Dr. med. Walter Frasch			2578	3939	02162 30006	www.praxis-frasch.de	Mo–Fr 9:00–11:00, Mo, Do 16:00–18:00
+75	Tanzschule Eugen Fauth			2550	3951	02162 35751	www.tanzschule-fauth.de
+35	Iron Gym			2554	4005
+24	Fysio Frings			2582	4047	02162 3605394	www.fysiofrings.com
+33	FitX			2627	4053		www.fitx.de	Immer offen
+86	Hubert-Vootz-Haus Jugendtreff			2585	4062		www.viersen.de/de/freizeit/hubert-vootz-haus-e.v./
+33	Fitness Gym			2608	4103	02162 8184656	www.fitnessgym-viersen.de	Mo–Fr 7:30–22:00; Sa, So 10:00–20:00; Feiertag 10:00–16:00
+56	Reitanlage Gering	Grenzweg 44	Willich	2602	4396		www.reitanlage-gering.de
+44				2558	4687
+67	ex Feuerwachturm			2746	1419
+67	Aussichtsplattform			2744	1452
+56	Reitstall Corsten			2709	2010
+52				2725	2476
+1	Zahnarztpraxis Boisheim Dr. Tina Postertz			2696	2698
+0	HAZ Brüggen, Nebenstelle Boisheim			2694	2728
+44				2699	2763
+54	Minigolf			2709	3601
+64	Wildgehege			2694	3652			Mo–So 10:00–19:00
+28,16	Gerontopsychiatrische Ambulanz			2669	3821
+16	Gerontopsychiatrisches Zentrum			2671	3822
+0	Praxis Dr. Hinkel			2675	3877
+86	Jugendheim Trichter			2681	3917
+35	Budo-Club-Viersen e.V.	Clörather Straße 3	Viersen	2663	4022		www.budoclubviersen.de
+75	Tanzschule Happy Dance			2843	1738
+66	Heimatmuseum Brachter Mühle			2796	1923	02163 57014711
+52				2830	1957
+0	Hausarztzentrum Brüggen Zweigstelle Bracht			2820	1960
+39	Sporthalle Alster Kirchweg			2789	1970
+0	Gemeinschaftspraxis Bracht			2841	1970
+86	Jugendzentrum Kolibri	Altkevelaer Straße 12	Brüggen	2832	1975	02157 90678	http://www.jugendzentrum-kolibri.de
+39	TSF Bracht			2778	1997
+60	Schießstand Börholz			2784	2228
+37	Return Saunapark			2796	2271		http://www.myreturn.de/saunapark.html	Mo–Sa 10:00–23:00; So 10:00–21:00
+39	Sportanlage SuS Schaag			2756	2435
+45				2763	2441
+39	Sporthalle Happelter Straße			2786	2453
+24	Physiotherapie Pilmeyer	Lötscher Weg 106a		2840	2606	02153 739205	physio-pilmeyer.de	Mo–Fr 8:00–18:00; Sa–So zu
+86	Kulturscheune			2813	3333
+67	Kreiskriegerdenkmal			2834	3528		http://www.denkmalprojekt.org/dkm_deutschland/viersen-suechteln_kreiskdkm_nrw.htm
+42	Tennisclub Rot-Weiss Süchteln			2809	3537
+39	Sportpark Süchtelner Höhen			2784	3542
+39	ASV Einigkeit Süchteln			2805	3566		www.asv-suechteln.de
+45				2788	3666
+45				2846	3681
+1	Guen			2845	3721	02162 77801		Mo–Fr 8:00–18:00
+31	Chan Dee Thaimassage			2835	3722	02162 2669353	chan-dee-viersen.de	Di–Sa 10:00–20:00; So 11:00–18:00
+0	Hausarztzentrum-Viersen			2832	3722		www.hausarztzentrum-viersen.de	Mo, Di 8:00–12:00, 15:30–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:30–18:00
+4	Christiane Thiele			2801	3730	02162 548470	kinderaerztin-viersen.de	Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+24	Praxis für physikalische Therapie			2825	3732	02162 8633		Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+0	Gesundheitszentrum Högeshof			2800	3735	02162 77977	hoegeshof.de	Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+44				2815	3796
+57	Hammans			2848	3867		www.hammans-freizeit.de
+39	Gottfried-Kricker-Halle			2763	4512
+0	Praxis Dr. Molls			2813	4517	02156 3110	www.aerzte-willich.de/team.html
+33	Stark Fitness + Lifestyle	Jakob-Krebs-Straße 124d	Willich	2845	4517	02156 4967347	www.stark-sein.eu	Mo–Fr 8:00–22:00; Sa 9:00–18:00; So 9:00–16:00
+66	Historisches Gefängnismuseum Niederrhein			2848	4542		www.jva-willich1.nrw.de/behoerde/museum/index.php
+39	Leonardo-da-Vinci-Gesamtschule-Anrath-1fach Sporthalle			2767	4563
+3	Dr. med. Isabella-Eva Piecinska-Dudek			2812	4585	02156 3925
+1	Dr. Holger Psenicka			2811	4586	02156 491990
+8	Dr. med. Manfred Söhling			2812	4587	02156 3031
+5	Dr. Brigitte Brockmanns-Pelss			2815	4590	02156 911999
+1	Dr. Hans Lütters			2800	4598	02156 911567
+24,26	Ergotherapie für Kinder & Erwachsene	Jakob-Krebs-Straße 34	Willich	2793	4603	02156 9981060
+72	Katholische öffentliche Bücherei	Auf dem Sand 2	Willich	2790	4614	02156 41129
+86	Jugendtreff Titanic			2761	4616
+10	Dr. Harald Mühmer			2779	4620	02156 911939
+4	Kinderarzt Dr. Annette Bock	Berliner Straße 7a	Willich	2775	4623	02156 4849506	kinderarzt-bock.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+72	Kath. Öffentliche Bücherei			2766	4626
+0	Praxis Dr. Huth			2782	4628	02156 911515	www.drhuth.de
+1	Janina Rosentrit			2789	4631	02156 4594
+10	Gemeinschaftspraxis Prof.Dr.Ludwig & Dr.Honl			2772	4631	02156 3015
+44				2830	4632
+1	Andreas Zöhner			2789	4648	02156 4200
+72	Bibliothek Lise-Meitner-Gymnasium			2777	4683
+56	Dressurstall Pappelhof			2865	2303
+60	Schießstand St. Lambertus Breyell			2907	2388
+0	Hausarzt - Zentrum Breyell / Schaag			2921	2438
+50				2854	2499
+45				2854	2500
+83	Vereinsheim Kleingartenanlage			2899	2536
+72	KÖB St. Maria Hilfe der Christen			2889	3211			1. So im Monat10:00–11:30
+44				2943	3484
+45				2943	3485
+22	Kinder- und Jugendpsychiatrie			2943	3494
+22	LVR-Klinik für Orthopädie Viersen			2911	3499		http://www.orthopaedie-viersen.lvr.de
+22	LVR Verbund Heilpädagogischer Hilfen (HPH)			2868	3512
+22	LVR-Klinik Viersen			2911	3550		http://www.klinik-viersen.lvr.de
+45	Streetball			2942	3596
+39	Karl-Rieger-Halle			2859	3630
+33	Clever fit			2944	3639	02162 8180820		Mo–Fr 6:00–23:00; Sa, So 8:00–21:00
+0	Hausarztpraxis Dr. Raupach	Erich-Sanders-Weg 1a	Viersen	2943	3660	02162 5472480	www.hausarztpraxis-dr-raupach.de	Mo 8:00–16:30; Di 8:00–13:00, 16:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+31	Xiang Xiang Massage			2916	3666	0178 6859685	www.xiangxiangmassage.com	Mo–Sa 10:00–20:00; So 10:00–18:00
+0	Ärzte am Stadtgarten			2903	3666
+75	Studio M Ballett, Tanz & Bewegung			2945	3674	01575 4713529
+86	EVVE Ev. Jugendheim Süchteln			2852	3689	02162 67887	www.evve-suechteln.de
+1	Dr. med. dent. Birgit Hellwig			2869	3691	02162 7190	www.viersen-zahnarztpraxis.de	Mo, Mi, Fr 8:30–12:00; Di 8:30–12:00, 15:00–20:00; Do 8:30–12:00, 15:00–20:00; Sa 8:30–12:00
+23	Sabine Straeten			2865	3693
+66	Süchtelner Heimatmuseum			2862	3703	02162 7354	www.suechteln-hvv.de	1. So im Monat 11:00–12:30
+72	Stadtbibliothek Zweigstelle Süchteln			2860	3704	02162 101755	www.viersen.de/C125704A004B545A/html/FA15E11EA5583959C1257162001DCFC5?opendocument	Mo, Mi, Do 15:00–18:00; Fr 10:00–12:00
+80	Königsburg 2.0			2852	3709	02162 102336	koenigsburg.org
+1	Zahnärzte Dr. Lamers	Ratsallee 45	Viersen	2895	3710
+24	Physiotherapie			2856	3711	02162 5015577
+86	Kinder- und Jugendzentrum Josefshaus	Ostring 33	Viersen	2870	3714	02162 70255	josefshaus-viersen.de	Mo–Fr 14:00–18:00
+30	Michael Schwarzbach			2855	3719
+38	ASV Einigkeit Süchteln	Tönisvorster Straße 1	Viersen	2857	3720	02162 979731	www.asv-suechteln.de	Mo 16:00–18:00; Di 10:00–12:00; Mi 16:00–18:00; Do 16:00–18:00; Fr 10:00–12:00
+0	Gemeinschaftspraxis Dr. Breuksch u. Kossowsky			2859	3722
+86	Stadtteilbüro Süchteln			2856	3724			Di 10:00–13:00; Do 14:00–17:00
+7	Prasch-Beginen			2854	3724	02162 6176		Mo, Di 8:00–11:30, 14:00–17:00; Mi 8:00–11:30; Do 14:00–17:00; Fr 8:00–12:00
+22	St. Irmgardis-Krankenhaus			2857	3753	02162 8990
+24	Praxis für Physiotherapie			2866	3758	02162 77041	http://www.physiopraxis-viersen.de	Mo–Do 7:00–19:00; Fr 8:00–16:00
+30	Naturheilpraxis			2867	3758	02162 5607786
+24,25	Privatpraxis für Osteopathie und Physiotherapie			2851	3865	02162 77873	www.osteopathie-lotze.de	By_appointment
+46				2852	3873
+67	GeschichtsLandschaften Station 5			2939	4269
+50				2857	4516
+45				2859	4520
+46				2860	4522
+35	WingTsun Schule Willich			2851	4522	0172 2647591	www.wt-willich.de
+44				2861	4523
+55	Golfpark Renneshof			2901	4872		gc-renneshof.de
+56	Reitstall Kloten			2866	4957
+87	dpsg Stamm Forstwald			2940	4974		dpsg-forstwald.de
+63	Modellflug Club Grenzland Nettetal 1956 e.V.			2994	2141
+66	Feuerwehrmuseum Nettetal			2991	2476	02157 3026680		Apr–Okt: So 10:30–12:30
+0	Praxis Dr. Kempkes und Dr. Glitz			2978	2477
+72	Stadtbücherei Nettetal			2977	2479	02153 72031	www.nettetal.de/de/kultur/stadtbuecherei/	Mo 10:00–13:00, 14:00–18:00; Di, Fr 14:00–18:00; Do 10:00–13:00, 14:00–19:00
+86	Katholische Jugendzentrum OASE			2993	2490	02153 71733	www.sankt-lambertus-breyell.de/index.php?article_id=407
+4	Kinder- und Jugendarztpraxis PinGOiN	Lobbericher Straße 23	Nettetal	2969	2500	02153 739173	www.kinderarztpraxis-pingoin.de	Mo–Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+39	SC Union Nettetal 1996 e.V.			2964	2583
+45				2967	2600
+57	Ruder- und Kanuclub Lobberich 1949 e.V.			2979	2705		rkc-lobberich.de
+33	Grenzland-Fitness Nettetal			3026	2811	02153 2207	grenzland-fitness.de	Mo–Fr 7:00–22:30; Sa–So 7:00–20:00
+45				2955	3449
+22	Kinder- und Jugendpsychiatrie			2956	3461
+67	Niers-Renaturierung Fritzbruch			3043	3760
+36				3011	4062
+36				3039	4086
+36				3016	4108
+42	Tennisclub Vorst 1973 e.V.			3004	4172
+36				3044	4205		calisthenics-parks.com/spots/5997-en-vorst-calisthenics-equipment-an-dommeshof
+66	Vorster Heimathaus			3042	4276			Mo 15:00–19:00
+24	Physioteam Winz			3028	4280	02156 972297
+0	Arztpraxis Stottrop			3044	4283
+0	Gemeinschaftspraxis Dr. Boekels	Hauptstraße 11	Tönisvorst	3033	4310	02156 7111	naturheilpraxis-boekels.de
+45				3042	4330
+86	Das Wohnzimmer – Kinder- & Jugendtreff	Gerkeswiese 40	Tönisvorst	3045	4334		www.daswohnzimmer-toenisvorst.de	Di 13:30–19:00; Mi–Do 13:30–20:00; Fr 14:30–21:00
+56	Reitanlage Fruhen			2966	4523	0172 2037944	reitanlage-fruhen.de
+67	Wasser.Blick 12 Galgenvenn			3063	1666		www.npsn.de/index/lang/de/artikel/1359
+45				3104	1866
+50	Skatepark Nettetal			3107	1874
+41	BSV Leutherheide 1920 e.V.			3143	2440		www.bsv1920.de
+44				3104	2678
+22	Städtisches Krankenhaus Nettetal			3090	2709	02153 1250	www.krankenhaus-nettetal.de	Immer offen
+16	Tagesklinik Nettetal	Sassenfelder Kirchweg 10	Nettetal	3101	2711			Mo–Do 8:00–16:00; Fr 8:00–15:00
+79	Werner-Jaeger-Forum			3125	2712
+39	Werner-Jaeger-Zentrum			3134	2716
+79	Theater unterm Dach			3117	2717		www.theateruntermdach.de
+86	Generationentreff Doerkesstuben			3083	2725
+86	Jugendheim TOT "Arche"			3083	2727
+72	Bücherei St. Sebastian			3081	2736		buecherei-lobberich.de
+0	Praxis Dr. Schraven			3104	2741
+17	Urologische Praxis Nettetal	Wevelinghover Straße 24	Nettetal	3095	2748			Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+0	Praxis Dr. Bömer			3102	2752
+1	Zahnarzt Dr. Plettscher	Hochstraße 24	Nettetal	3059	2760	02153 8441	dr-plettscher.de
+1,2	Orthodentix			3062	2760		www.orthodentix.de
+8	Orthopädie Ralf Liebhold	Bongartzstraße 18		3120	2765	02153 89935	www.orthopaedie-liebhold.de
+0	Gemeinschaftspraxis Dr. F.-J. Willkomm & J. Thönes			3094	2771
+52				3055	2779
+23	Dr. med. Klaus Halfmann			3065	2782
+50				3094	2901
+0	Allgemeinarztpraxis Schmitz und Partner			3053	4241
+67	GeschichtsLandschaften Station 9			3112	4314
+45				3085	4369
+33	SOMA Körperschule			3124	4443	0159 01065869	soma-koerperschule.de	Mo–Fr 9:00–20:00; Sa 9:00–16:00
+38,85	Verein f. Deutsche Schäferhunde e.V.			3056	4941	02151 797720
+39	Jahn Kampfbahn			3152	1858
+39	Hölle West			3185	1887
+37	Finlantis			3170	1902		www.finlantis.de
+72	Stadtbücherei			3208	1965		www.nettetal.de/de/kultur/stadtbuecherei/	Di 15:00–18:00; Do 14:00–18:00
+80	Corso Filmcasino			3172	1973
+0	Praxis Andreas Schäffer			3177	1987			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+0	Praxis Dr. Steinhausen, Dr. Ostendarp			3221	1990
+0	Praxis Dr. Fernandopulle			3238	1998
+0	Hausarztpraxis Dr. Thomas Höffner			3171	2034
+54	Tortuga Adventure Golf			3246	2377	01573 6215857	tortuga-adventure-golf.de	Mo–So 11:00–20:00
+38,57	Wassersportfreunde Am de Witt See 1946 e.V.			3245	2390
+67	Wasser.Blick 11 De Wittsee			3211	2432		www.npsn.de/index/lang/de/artikel/1358
+42	T.V. Lobberich 1861 e.V.			3172	2634
+41	Union Nettetal			3156	2666
+39	Sportplatz Grefrath			3216	3734
+42	Tennis Club 1955 Oedt e.V.			3220	3750		www.tc-oedt.de
+67	Wasser.Blick 04 Niersauenprojekt Burgbenden			3178	3761		www.npsn.de/wb-niersauenprojekt-burgbenden
+50	Skaterbahn			3237	3773
+67	Burg Uda			3222	3782
+0	Praxis Niedertor			3249	3803
+29	Niki Könes			3214	3828	02158 8099699
+0	Gemeinschaftspraxis Dr.Winkels, Hermann, Dr. Raupach			3204	3867			Mo–Fr 8:00–13:00, Mo, Di, Do 15:30–19:00
+1	Die Zahnspezialisten			3165	4791	02151 366960	www.die-zahnspezialisten.eu	Mo–Fr 8:00–13:00, 14:00–20:00
+24,26	Gorissen Felix Praxis für Ergotherapie			3165	4791	02151 1502666		Mo–Fr 9:00–18:00
+24	Salzgrotte am Wasserturm			3166	4791	02151 1503234	http://www.salzgrotte-am-wasserturm.de	Mo–Do 10:00–19:00; Fr–So 12:00–17:00
+0	Gemeinschaftspraxis Dr.med. Cornelius Vogl und Viktor Habermehl			3166	4792			Mo–Do 8:00–12:30, 13:30–17:30; Mi, Fr 8:00–12:30
+40	H2Oh!	Schelthofer Straße 80	Tönisvorst	3219	4807	02151995499	www.new-baeder.de/h2oh	Mo 9:30–16:30; Di, Fr 6:30–21:30; Mi–Do 8:00–21:30; Sa 8:00–19:45; So, Feiertag 9:00–17:45; Schulferien Mo 9:30–21:30
+0	Gemeinschaftspraxis zur alten Weberei			3194	4807
+44				3212	4826
+78	Akkordeon-Orchester 1957 e.V.			3179	4829		akkordeon-orchester-st-toenis.de
+39	Turnerschaft St. Tönis 1861			3174	4831
+39	Sporthalle Corneliusfeld			3174	4844
+0	MVZ Tönisvorst			3227	4883	02151 3341610		Mo–Fr 8:00–18:00
+67	GeschichtsLandschaften Station 11			3241	4889
+73	Flotte Finger			3211	4914
+45				3171	4920
+0	Gemeinschaftspraxis Dr. Borgmann und Cornelius			3221	4921
+66	Heimathaus Antonius			3216	4924			Sa 10:00–12:00
+54	Minigolf St. Pavillon im Park			3193	4924
+0	MVZ Tönisvorst			3212	4931
+72	Stadtbücherei Tönisvorst	Hochstraße 20a	Tönisvorst	3214	4934		www.toenisvorst.de/de/buecherei/stadtbuecherei/
+1	Sari			3209	4947
+0	Praxis Heinrich Gertoberens			3210	4948			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00
+67	Wasser.Blick 10 Rohrdommelfläche			3330	2410		www.npsn.de/index/lang/de/artikel/1357
+65	NABU Naturschutzhof Nettetal	Sassenfeld 200	Nettetal	3251	2505	02153 89374	naturschutzhof-nettetal.de
+0	Praxis Dr. Lückertz-Jost			3308	2789
+17	Gemeinschaftspraxis für Urologie			3319	2802	02153 800101	urologie-kempen.de	Mo–Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+86	Jugendheim Hinsbeck			3348	2811	02153 4985		Mi 15:00–21:00; Fr 17:00–21:00
+0	Praxis am Marienheim			3319	2826	02153 8478	praxis-am-marienheim.de	Mo–Do 9:00–13:00, 16:00–18:00; Mi, Fr 9:00–13:00
+86	Katholisches Jugendheim			3347	3389
+86	Jugendzentrum Dingens	Rathausplatz 5	Grefrath	3341	3476			Mi, Do 14:00–20:00; Fr 18:30–22:30; Sa 15:00–19:00
+42	Tennisclub Rot-Weiss			3300	3479
+39	Fallschirmsport Grefrath			3346	3584		fsgrefrath.de/de
+57	KWC Grefrath			3255	3746		www.kwc-grefrath.de
+66	Heimatmuseum			3286	3778		www.heimatverein-oedt.de
+72	St. Vitusbücherei	Kirchplatz 16	Grefrath	3265	3783		www.st-benedikt-grefrath.de/pfarre/pfarrbuechereien/koeb-oedt/	Mi 17:00–18:00; 2. So im Monat, 4. So im Monat 10:00–11:00
+52	Niers-Bouler Oedt			3290	3791
+67	Am Baggersee			3283	3978		rp-online.de/nrw/staedte/toenisvorst/ruhebaenke-am-alten-baggersee-in-vorst_aid-9487671
+48	TC Tönisvorst			3284	4833
+42	Tenniscenter Lohrheide			3284	4840
+1	Zahnarztpraxis Dr. med. dent. Bärbel Hintzen			3253	4861		zahngut-toenisvorst.de
+39	Jahn Sportanlage			3273	4871
+38	Spielverein 1911 e.V. St.Tönis			3276	4876
+47	Rosentalhalle			3259	4883
+86	JugendFreizeitZentrum „Treffpunkt JFZ“	Gelderner Straße 61	Tönisvorst	3253	4884	02151 994855	treffpunktjfz.wordpress.com
+52	Bouleplatz			3267	4890
+38	DJK Teutonia Clubhaus			3268	4894
+87	Pfadfinderhaus „Rotzenburg“			3272	4903		www.dpsg-st-toenis.de
+46				3261	4973
+39	DJK Sportfreunde Leuth 1920			3383	2162
+0	Praxis Tim Michels			3355	2230
+72	Neyenhof			3357	2264
+1	Zahnarzt Carsten John			3368	2276
+66	Textilmuseum Die Scheune			3447	2610	02153 8984104	http://www.textilmuseum-die-scheune.de	Mai–Okt: So 11:00–18:00
+55	Golfclub Haus Bey e.V.			3375	2619		www.hausbey.de
+55	Golfanlage Haus Bey			3360	2626
+55	Golfanlage Haus Bey			3390	2665
+42	Tennisclub Hinsbeck 1949 e.V.			3408	2766		www.tc-hinsbeck.de
+39	SC Rhenania Hinsbeck 1919 e.V.			3402	2774		www.rhenaniahinsbeck.de
+45				3438	2789
+44				3444	2789
+49	Kletterwald Niederrhein	Heide 2d	Nettetal	3425	2790	02153 1219019	kletterwald.net	Jul–Aug: Mo–So 9:30–19:00; Nov–März: Mo–So zu; Apr–Jun, Sep–Okt: Mo–Mi zu, Do, Fr 13:00–19:00, Sa, So 9:30–19:00
+44				3436	2790
+39	Sport- und Erlebnisdorf Hinsbeck			3438	2793		http://www.sportunderlebnis-hinsbeck.de
+45				3403	2800
+44				3407	2801
+79	Zirkuszelt der Jugendherberge Nettetal-Hinsbeck			3408	2808
+24	Physio Grefrath	An der Plüschweberei 52	Grefrath	3416	3320	02158 4399	www.physio-grefrath.de	Mo–Fr 8:00–21:00; Sa 9:00–13:00; So zu
+33	CrossFit	An der Plüschweberei 52	Grefrath	3418	3322	+31 640 582397	www.crossfitgrefrath.com
+0	Gemeinschaftspraxis Helmut und Monika Retzer	Schwartzstraße 2	Grefrath	3385	3370		www.grefrath.de/media/company/280#	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:30–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+0	Hausärzte mit Herz Dr. Sabine Kollbach & Dr. Valeska Lipke			3361	3389
+39	Halle am Schwingbodenpark			3427	3393
+4	Dr. med. Andrea Dickmanns	Hohe Straße 33	Grefrath	3357	3411	02158 801780	www.kinderaerzte-grefrath.de	Mo–Fr 8:00–11:30; Mo, Di, Do 14:00–17:30
+72	Laurentiusbücherei			3367	3412		www.st-benedikt-grefrath.de/pfarre/pfarrbuechereien/koeb-grefrath/	So 10:00–12:00; Do 17:00–18:30 außer Ferien
+40	Hallenbad			3424	3419			Mo–Mi 6:30–20:00; Do 6:30–13:00; Fr 15:00–20:00; Sa 13:00–20:00; So 9:00–13:00
+33	Theater des Sports			3355	3436
+39	Alte Turnhalle			3429	3640
+39	Neue Turnhalle			3430	3648
+87	Quad-Freunde Rheinland			3354	4573		http://www.quad-freunde-rheinland.eu
+78	Atelier van Eyk			3466	2269
+56	Gestüt Seehof			3503	2392
+67	Aussichtspunkt Infozentrum			3464	2588
+67	Wasser.Blick 09 Krickenbecker Seen			3484	2589		www.npsn.de/index/lang/de/artikel/1356
+54	Minigolf Klitsie			3452	2592	0174 8888810		Sa, So 11:00–18:00; Mo–Fr wetterabhängig
+67	Gagelhangmoor			3481	2723
+67	Aussichtsturm Taubenberg			3473	2725
+65	Niederrheinisches Freilichtmuseum	Am Freilichtmuseum 1	Grefrath	3465	3381	02158 91730	www.niederrheinisches-freilichtmuseum.de	Apr–Okt: Di–So 10:00–18:00; Nov–März: Di–So 10:00–16:00
+46				3451	3393
+40	Freibad Dorenburg			3458	3399
+59	Eisstadion Grefrath			3479	3400
+53	Cosmic Bowling			3506	3430	02158 801263	http://www.cosmicgrefrath.de	Mo–So 15:00–24:00
+67	Wasser.Blick 03 Langendonker Mühle			3540	3521
+26	Ergotherapie Hand und Herz	Nelkenstraße 1a	Kempen	3544	4215	02152 9808428	ergo-kempen.de
+45				3510	4277
+67	Gewässer an der Flootsmühle			3550	2759		www.npsn.de/index/lang/de/artikel/1354
+67	Wasser.Blick 06 Schürkesbach			3600	2798
+56	Hulingshof			3648	3760
+42	Tennis-Klub Rot-Weiss Kempen 1950 e.V.			3565	4074		www.rot-weiss-kempen.de
+27	Praxis für Sprachtherapie			3646	4082	02152 899431	www.sprachtherapie-kempen.de	Termine nach Vereinbarung
+23	Das Ärztehaus am Hospital			3631	4094
+8,19	Orthopädie und Unfallchirurgie Dr. Michael Vogel			3631	4094	02152 52452		Mo, Di, Do 15:00–17:30, Mo–Fr 8:00–11:30
+8	OrthoMaxx Kempen			3633	4101	02152 4839	orthomaxx-kempen.info	Mo–Fr 7:30–13:00, Mo, Do 14:00–18:30, Di, Fr 14:00–16:30, Mi 14:00–18:00
+3	Dr. med. Thomas Szentandrasi			3620	4111	02152 51585	www.frauenarzt-kempen.de	Mo–Fr 8:30–12:00, Mo, Do 15:00–18:00, Di 15:30–18:30
+22	Hospital zum Hl. Geist			3630	4117
+39	Alte Sporthalle			3650	4136			Halle nur für Schul- und Vereinssport
+45				3571	4151
+28	Jakob Klass			3641	4151	02152 894959	jakobklass.de	Nur nach Vereinbarung
+28,16	Psychotherapie Daniela Liffers-Kamp	Marie-Juchacz-Straße 1	Kempen	3567	4159
+52				3626	4167
+10,0	Hausärztliche Gemeinschaftspraxis Dr. Arndt Berson, Margot Kops und Dr. Gudrun Wirtz			3650	4180	02152 51211	hausarztpraxis-kempen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; Feiertag, Sa, So zu
+80	Kempener Lichtspiele			3644	4180	02152 54141	www.kempenerlichtspiele.de	Mo–Fr 16:00–24:00; Sa–So 13:30–24:00
+72	JUMA-Haus, DRK-Jugendhilfe			3636	4187
+1	Dr. Frank Buschhoff			3637	4196	02152 52523		Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+29	Podologie am Hessenring			3614	4196			Nach Vereinbarung
+31	Lotus Thaimassage	Umstraße 29	Kempen	3631	4203	02152 8969816	www.lotus-kempen.de	Mo–Sa 10:00–19:00
+33	sporty woman			3636	4222	02152 9591956	sporty-woman.de	Mo–Fr 8:00–20:00; Sa 9:00–16:00
+86	Haltestelle Kempen			3635	4259	0171 6441214	www.haltestelle-kempen.de
+1	Zahnarzt Dr. Vos			3608	4272
+44				3649	4278
+87	Heimatverein Schmalbroich			3717	3833		heimatverein-schmalbroich.de
+83	Kleingartenverein "Haushecke Kempen 1971 e.V."			3709	3996
+46				3682	4042
+50				3679	4046
+86	Jugendtreff Gleis 3 Projekt			3681	4048
+38	Vereinslokal DJK-SV Thomasstadt 09/24 e.V. Kempen			3682	4057		thomasstadt-kempen.de
+46				3685	4059
+46				3696	4059
+45				3677	4060
+38	Vereinsheim der DLRG			3686	4083
+40	AquaSol Kempen	Berliner Allee 53	Kempen	3679	4083		aqua-sol.de
+0	Gemeinschaftspraxis Dr. med. Markus Cuypers und Matthias Stops			3670	4087	02152 5789		Mo–Do 9:00–11:00, Fr 8:00–11:00, Mo, Di, Do 15:00–17:00
+86	Quartiersbüro Hagelkreuz			3707	4106	02152 4201	unser-quartier.de/hagelkreuz/
+41,48	Ludwig-Jahn-Platz			3658	4116
+0	Praxis Dr. Becker	Stresemannstraße 1a	Kempen	3732	4119
+44				3684	4121
+24	Physiopraxis van den Boom + Kallen			3731	4144		www.physio-kempen.de
+0	MVZ Rheinlandärzte			3671	4170	02152 50001	www.rheinlandaerzte.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+23	Behmenburg und Metten			3655	4170	02152 52762	www.behmenburg-metten.de
+33,34	TC Training Center	Kleinbahnstraße 32	Kempen	3740	4176		www.tc-kempen.de	Mo, Mi, Fr 8:00–22:30; Di, Do 7:00–22:30; Sa, So 9:00–18:00; Feiertag 10:00–14:00
+0	Praxis am Kuhtor			3667	4179	02152 894670	www.hausaerzte-kempen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+5	Dermatologische Praxis Kempen			3667	4180	02152 1060	www.hautarzt-praxis-kempen.de/startseite/	Mo–Fr 8:00–12:00, Di, Do 14:30–18:00, Mo 14:30–17:00
+44				3660	4189
+26	Zentrum für Ergotherapie Kempen			3679	4192	02152 551621	www.kempen-ergotherapie.de	Termine nach Vereinbarung
+27	Logopädische Praxis			3678	4192	02152 910798		Mo–Fr 8:00–18:00, Feiertag zu
+4	Kinderarzt K. Geuchen/F.Brenner			3680	4196
+7	HNO Kempen - Ohrenarztpraxis			3672	4202	02152 4575	www.hno-kempen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 15:00–17:00
+0	Praxis am Klosterhof			3650	4204	02152 3888	allgemeinaerztin-kempen.de/Startseite	Mo, Mi 8:30–13:30, Di 8:00–12:00, Di 15:00–18:00, Do 8:30–12:00, Do 15:00–18:30, Fr 9:00–13:00
+86	Kulturforum			3659	4207
+66	Städtisches Kramer-Museum			3658	4207			Di, Mi, Fr–So 11:00–17:00, Do 11:00–18:00
+66	Museum für Niederrheinische Sakralkunst			3657	4208			Di, Mi, Fr–So 11:00–17:00, Do 11:00–18:00
+72	Stadtbibliothek			3656	4208		bibliothek.kempen.de	Do 14:00–18:00; Sa 11:00–13:00; Di, Fr 11:00–17:00; Mi 14:00–17:00
+0	Praxis für Allgemeinmedizin			3660	4217	02152 3888		Di–Fr 8:00–12:00, Mo 8:00–13:00, Di, Do 15:00–18:00
+29	Podologie Kempen	Kleinbahnstraße 20	Kempen	3697	4231
+24	PhysiX Physiotherapie			3697	4232			Mo–Do 7:40–18:00; Fr 7:00–11:00
+73	Musikhaus Funken			3696	4232	02152 517763	musikhausfunken.de	Mo–Fr 11:00–13:00, 15:00–18:30; und nach telefonischer Vereinbarung
+0	Gemeinschaftspraxis Dr. Prießen und Dr. Wollschläger			3669	4235	02152 4064	www.priessenundwollschlaeger.de	Mo–Do 8:00–12:00, Mo, Do 15:00–17:00, Di 15:00–18:00, Fr 8:00–14:30; Feiertag, Sa, So zu
+1	Zahnärztin Jana Fromm	Kurfürstenstraße 19	Kempen	3680	4236
+1	Gemeinschaftspraxis Dr. Kok-Paus & Kok	Thomasstraße 11	Kempen	3669	4242	02152 3099	http://www.praxis-kok.de	Mo, Di 7:30–19:00; Mi, Do 7:30–17:00; Fr 7:30–12:00
+2	Kieferorthopädie Barck			3674	4245	02152 559450	www.dr-barck.com	Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+1	Praxis für Oralchirurgie und Implantologie Dr. Niklas Stockmann	Thomasstraße 1	Kempen	3671	4251	02152 550888	www.oralchirurgie-kempen.de
+3	Privat Praxis Kempen	Schorndorfer Straße 17	Kempen	3680	4258	02152 8986268	frauenaerztin-kempen.de
+0	Praxis Falkenberg	Schorndorfer Straße 17	Kempen	3679	4259	02152 9929470	www.praxis-falkenberg.de
+24	Ambulantes Gesundheitszentrum Stefelmans	Schorndorfer Straße 15	Kempen	3674	4262	02152 518113	www.ags-kempen.de
+33	Fit and Joy			3663	4280	02152 510355	www.fit-and-joy.de	Mo, Mi 8:00–22:00; Di, Fr 9:00–22:00; Do 16:00–22:00; Sa, So 10:00–16:00
+0	Hausärztliche Gemeinschaftspraxis Dr. Arndt Berson, Margot Kops und Dr. Gudrun Wirtz			3692	4281			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+38,35	Karate Dojo Kempen e.V.			3666	4295		www.karate-kempen.de
+33	AthletiX Fitness	St.Huberter Straße 84	Kempen	3690	4326	02152 2048528	www.athletixfitness.de	Mo–Do 9:00–23:00; Fr 9:00–22:00; Sa 10:00–18:00; So 10:00–16:00
+33	Grenzland Fitness			3739	4332	02152 9809988	www.grenzland-fitness.de	Mo–Fr 7:00–22:30; Sa, So 9:00–18:00
+77	VHS Viersen			3728	4339		www.kreis-viersen-vhs.de
+38,57,58	SSCK Segel-Surf-Club Kempen e.V.			3700	4482		www.ssck.de
+58	SSCK e.V. - Tauchabteilung			3705	4484		www.ssck.de/index.php/de/tauchen
+52				3702	4488
+38,84	SSCK e.V. - Angelabteilung			3676	4494
+63	Modellflugplatz			3704	4765		mffniederrhein.wordpress.com
+39	Sportplatz Reepenweeg			3713	4945
+45				3708	4948
+86	Jugendtreff "Open Huus" der Stadt Straelen	Carl-Kühne-Straße 5	Straelen	3820	2497
+45	Basketballfeld Leuther Straße			3836	2499
+67	Wasser.Blick 05 Schleuse Louisenburg			3767	2511		www.npsn.de/index/lang/de/artikel/1352
+46				3800	2554
+39	Am Buschberg			3791	2555
+49	Hochseilgarten			3793	2690
+46				3811	2693
+40	Blaue Lagune/ Freizeitanlage Wankumer Heidesee GmbH			3809	2713
+56	Reitschule Team Caro			3781	3558	0176 47719658	reitschule-team-caro.de
+39	VT Kempen e.V.			3787	3856
+24	Physiopraxis van den Boom + Kallen	Paul-Ehrlich-Straße 61	Kempen	3758	4102	02152 9149717	physio-kempen.de
+38,35	Box-Club Kempen 04 e.V.	Otto-Schott-Straße 10	Kempen	3756	4187	02152 9594414	boxclub-kempen.squarespace.com
+0	Privatpraxis G. Willmen			3849	4465
+24	Mario Greuel			3798	4471	02152 9572629	therapiezentrum-st-hubert.de	Mo–Fr 8:00–21:00; Sa 9:00–13:00; So 9:00–12:00
+86	Städtische Jugendfreizeiteinrichtung Calimero	Aldekerker Straße 19	Kempen	3842	4481	02152 6349
+0	Gemeinschaftspraxis Drs. (NL) Janssen-Hinz, Dr. Tillmann			3847	4491
+24	van Kempen			3844	4494	02152 6437	physiopraxis-kempen.de	Mo–Fr 7:00–19:00
+34,33	Sandro’s Mandala			3830	4508	02152 8096035	http://www.sandrosmandala.de	Mo–Fr 9:00–17:00; Sa 10:00–14:00
+0	Praxis Bernhard Heithoff			3830	4516	02152 7258		Mo–Fr 9:00–12:30; Mo, Di, Do 17:00–18:30
+87	DARC Ortsverband Kempen R05	Königsstraße 14	Kempen	3830	4517		www.darc.de/der-club/distrikte/r/ortsverbaende/05/	1. Mi im Monat 19:00–20:00
+0	Hans Carls	Liebfrauenfeld 22	Straelen	3859	2493
+72	Katholische öffentliche Bücherei	Bergstraße 11	Straelen	3906	2533
+1	Dr. med. dent. Jörg Strotmann			3911	2545	02839 560075	www.dr-strotmann.de
+45				3853	4576
+86	Jugendtreff Wankum der Gemeinde Wachtendonk	Schulhof 3	Wachtendonk	3998	3060
+66	Dorfstube Wankum			3999	3072		www.wachtendonk.de/tourismus-freizeit/veranstaltungen/dorfstube-wankum/
+72	Kath. öffentliche Bücherei Wankum			3998	3076
+46				4042	3335
+45				4041	3341
+50	Skaterplatz			4039	3344
+86	JuRa der Gemeinde Wachtendonk	Schoelkensdyck 1	Wachtendonk	4047	3349
+39	Turnhalle an der Gemeinschaftshauptschule			4042	3354
+39	Sportplatz Laerheide			4021	3360
+44				4036	3373
+67	Wasser.Blick 02 Ruine Wachtendonk			4035	3385		www.npsn.de/index/lang/de/artikel/1335
+63	Modellsportclub '75 Straelen e.V.			4124	2321		http://www.msc75-straelen.de
+67	Wasser.Blick 01 Nette trifft Niers			4145	3237		www.npsn.de/index/lang/de/artikel/1334
+67	Niersfähre AIWA			4134	3253
+40	Naturfreibad Wachtendonk			4075	3287	02836 900062	naturbadwachtendonk.de
+42	TC Wachtendonk 1978 e. V.			4078	3303
+0	Dr. med. Detlev Kiss	Laerheider Weg 2	Wachtendonk	4057	3320	02836 8380	dr-kiss.de	Mo–Fr 8:00–12:00; Mo 16:00–19:00; Do 16:00–18:00
+0	Hausarztpraxis Wachtendonk,			4065	3336	02836 7030		Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+78	Bürgerhaus "Altes Kloster"			4073	3340	02836 915565	www.wachtendonk.de
+72	Kath. Öffentliche Bücherei St. Michael			4071	3340	02836 919946	www.koeb-st-michael-wachtendonk.de
+72	öffentliche katholische Bibliothek			4067	3340	02836 919946	www.koeb-st-michael-wachtendonk.de
+66	Naturparkzentrum Wachtendonk "Haus Püllen"	Feldstraße 35	Wachtendonk	4071	3359	02162 81709430	www.npsn.de/index/lang/de/artikel/12
+66	Das kleine Friseurmuseum			4080	3359
+1	Dr. med. dent. Nina Moll			4094	3366	02836 1385
+52				4089	3369
+33	Schacht4 Fitness			4092	3391	02836 9726410	schacht4-fitness.de	Mo–Fr 9:00–22:00; Sa, So 8:00–16:00
+86	Jona-Kirche der EKG Straelen-Wachtendonk	Berliner Straße 12	Wachtendonk	4102	3431
+1	Zahnarztpraxis Drs. van Lith & Kollegen			4138	3456	02836 93100	www.lith.de	Mo 8:00–20:00; Di–Do 7:30–20:00; Fr 7:30–15:00
+56	Lea's Reitschule			4202	2651		leas-reitschule.de
+52				4187	4351
+45				4187	4352
+44				4186	4352
+45				4162	4989
+39	VfL Tönisberg 1928			4159	4992
+46				4346	3764
+42	Tennisclub Grün-Weiß-Rot Aldekerk e.V.			4311	4111
+46				4310	4113
+56	Turnierplatz Obereyll			4298	4130
+36				4346	4132
+51				4343	4135
+45				4345	4199
+50				4347	4200
+39	FC Aldekerk 1928/52 e.V.			4256	4221
+34,33	Yoga & Pilates Studio Kerken	Hörnenweg 13	Kerken	4311	4277	02833 573523	www.pilates-kerken.de
+67	Aussichtspunkt Kiesabbau			4289	4290
+75	Tanzschule Beckers	Hülser Straße 41	Kerken	4325	4352	0176 72628584	tanzschule-beckers.com	So 15:30–21:00; Mi 17:00–21:00; Do 18:30–22:00
+60	Schützenhaus Straelen			4442	2428
+39	Sportplatz Römerstraße			4384	2541
+3	Dr. med. Christopher Blanck	Lessingstraße 3	Straelen	4446	2601
+23	PD Dr. med. Rainer Zotz	Alter Venloer Weg 65	Straelen	4360	2611
+0	Dr. med. Georg Kaser	Alter Venloer Weg 65	Straelen	4360	2612
+17	Matthias Küch	Venloer Straße 85	Straelen	4391	2617
+4	Dr. med. Ursula Paas	Tulpenstraße 3	Straelen	4416	2634			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+86	Jugendzentrum Straelen (JuSt) der Stadt Straelen	Marienstraße 2	Straelen	4449	2637
+7	Dr. med. Martin Reich und Dr. med. Irini Voßmeyer	Venloer Straße 20	Straelen	4438	2665			Mo–Fr 9:00–12:00, Mo, Do 15:00–18:00, Di 15:00–17:30
+10	Dr. med. Isabelle Eckel	Hans-Tenhaeff-Straße 10	Straelen	4422	2676
+23	Dr. Ingo Drage	Hans-Tenhaeff-Straße 10	Straelen	4422	2676
+0,30	Dr. med. univ. Eva Beniers	Hans-Tenhaeff-Straße 10	Straelen	4422	2676
+0	Drs. Thomas van Megen	Hans-Tenhaeff-Straße 10	Straelen	4422	2676
+72	Europäisches Übersetzer-Kollegium	Kuhstraße 15-19	Straelen	4443	2681
+23	Facharztpraxis K22	Kromsteg 22	Straelen	4441	2834
+46				4365	3835
+40	Strandbad Eyller See			4356	3847	02833 601779	www.eyllersee.de	Mo–So 10:00–20:00
+0	Frau Shqipe Zeneli	Hochstraße 150	Kerken	4413	4117
+0	Herr Mark von der Reith	Hochstraße 150	Kerken	4413	4117
+10	Praxis Starschinova	Wachtendonker Straße 18b	Kerken	4398	4128	02833 5742191	www.praxis-starschinova.de
+16	Frau Daniela Herold	Marktstraße 19	Kerken	4391	4167
+29	Fusswerk Kerken	Bruchstraße 2	Kerken	4379	4171		www.fusswerk-kerken.de
+24	Physiotherapie Anne Platzer	Klosterstraße 14	Kerken	4383	4179	02833 7332	physio-platzer.de	Mo–Do 8:00–20:00; Fr 8:00–18:00
+1	Zahnarztpraxis Dr. Titulaer	Hochstraße 55	Kerken	4390	4189	02833 4071	dr-titulaer.de
+33	Fitness Punkt	Von-Galen-Straße 6	Kerken	4367	4231	02833 5721126	fitnesspunkt-kerken.de	Mo–Fr 8:00–22:00; Sa, So 9:00–16:00
+39	UL Flugplatz Kerken			4400	4459	02845 60292	www.ul-kerken.de
+87	Heimatstube			4422	4824
+66	Heimatmuseum Schaephuysen			4422	4824			Nach Vereinbarung
+23	Beate Maleyka	Hauptstraße 19	Rheurdt	4423	4845
+72	Katholische Bücherei Schaephuysen	Pastoratstraße 1	Rheurdt	4418	4856
+42	TC Schaephuysen, Tennisplatz	Am Sportplatz 10	Rheurdt	4381	4960		tc-schaephuysen.de
+56	Reit- und Fahrverein Tönisberg-Schaephuysen			4377	4979		http://www.rufvtoenisberg-schaephuysen.de
+41	Sportplatz Schaephuysen			4390	4985
+33	Krügerhof			4464	2360	02834 4438050	krueger-hof.de
+40	wasserstraelen	Lingsforter Straße 100	Straelen	4525	2584			Di, Do 9:00–21:00; Mi, Fr 7:00–21:00; Sa, So, Feiertag 9:00–18:00; Mo zu
+33	wasserstraelen - das Fitnessbad			4524	2585
+36				4518	2588
+38,60	Bogensportplatz			4525	2592
+38,42	Blau Weiß Gold Tennis Club 1945 e.V.			4522	2595		www.tennisclub-straelen.de
+39	Gymnasiumhalle	Fontanestraße 8	Straelen	4459	2597
+78	Stadthalle Straelen	Fontanestraße 6	Straelen	4454	2604
+39	Halle 2	Fontanestraße 2	Straelen	4456	2624
+39	Halle 1	Fontanestraße 1	Straelen	4453	2633
+1	Zahnarztpraxis Dorothee Willers	Albert-Steeger-Straße 14	Straelen	4463	2660
+45				4498	2668
+8	Arztpraxis für Orthopädie	Walbecker Straße 5	Straelen	4469	2669
+39	PHYFIT	Gelderner Straße 48	Straelen	4479	2686		http://www.phyfit.de
+10		Viktorweg 1a	Straelen	4458	2707
+33	Home of Sports	An der Oelmühle 15	Straelen	4454	2760	02834 7091570	www.homeofsports-mitspasszudeinemziel.de
+50				4515	3665
+39	Städtische Turnhalle	Dennemarkstraße 11	Kerken	4549	3724
+47	Vogteihalle	Slousenweg 12	Kerken	4520	3804
+63	MFC Saturn Kerken e. V.			4503	4005
+41	S.C. Blau-Weiß Auwel-Holt 1946			4566	2364
+86	Sunshine der Gemeinde Kerken	Dennemarkstraße 30	Kerken	4571	3703
+87	Haus Lawaczeck	Krefelder Straße 35	Kerken	4578	3715
+0	Dr. med. Dieter Gerbecks und Heike Reumann Praxisgemeinschaft	Friedensstraße 1	Kerken	4572	3738			Mo–Fr 8:00–13:00, Mo 15:00–18:00, Di, Do 16:00–18:00
+5	Dermatologen Dr. Antea Rehfus und Dr. David Strohmeier	Krefelder Straße 1a	Kerken	4563	3740
+44				4577	3777
+38,60	Sportschützenverein Rheurdt 1968 e.V.	St. Nikolausweg 20	Rheurdt	4631	4660		http://www.sportschuetzen-rheurdt.de
+39	Sportplatz Rheurdt			4626	4682
+39	Sportplatz			4628	4687
+40	Hallenbad Rheurdt	Am Hallenbad 7	Rheurdt	4633	4699			Mo–Sa 6:00–8:00
+86	Jugendtreff "Gleis X" der Stadt Straelen	Schulweg 4	Straelen	4655	2447
+45				4695	4671
+0	Dr. med. Katrin Hesters	Wallstraße 2	Rheurdt	4664	4701
+10	Dr. med. Sonja Vogel	Wallstraße 2	Rheurdt	4664	4701
+72	Kath. Bücherei			4695	4707
+1	Zahnarztpraxis Dr. Rodenberg	Rathausstraße 10	Rheurdt	4664	4710
+86	AWO Bahnhof AWO Kreisverband Kleve	Bahnstraße 39	Rheurdt	4664	4769
+56	Reit- und Fahrverein Rheurdt	Kirchstraße 49	Rheurdt	4736	4772		www.rufv-rheurdt.de
+56	Pferdebetrieb Pieler	Moerser Straße 53	Rheurdt	4706	4967	02845 96793
+56	Druyen			4818	3515
+63	Modellflug-Gemeinschaft Kamp-Lintfort e.V.			4811	4645
+66	Naturkundliche Sammlung Niederrhein			4823	4701
+23	Dr.med. Meinrad Klein-Walbeck			4946	2416
+39	Turnhalle	Ponter Dorfstraße 21	Geldern	4905	2943
+52	Boulebahn			4913	2953
+45				4886	3127
+42	Tennisplatz Hartefeld			4923	3725
+45				4895	4281
+72	Bücherei Sevelen	Marienstraße 21	Sevelen	4947	4293
+44				4860	4638
+46				4971	2229
+40	Waldfreibad Walbeck			4973	2235		www.waldfreibad-walbeck.de
+23	Dr. med. Annette Schultz			4970	2384
+72	Katholische öffentliche Bücherei Sankt Nikolaus Walbeck	Boursstraße 4	Geldern	4966	2431		www.st-mariamagdalena-geldern.de/buechereien/	Mi 15:30–16:30; Do 17:00–18:00; So 10:00–11:30
+1	Heiko Dummann			4964	2437
+56	Vellmans			4989	2849
+38	Vereinsheim Vfl Pont	Bruchweg 62	Geldern	4990	2905
+87	Tolkien Stammtisch Linke Niederrhein - Vereinsheim	Bruchweg 58	Geldern	4984	2914
+44				4956	3553
+39	SV GW Vernum			4998	3564
+45				4980	3727
+86	Jugendheim Hartefeld	Hartefelder Dorfstraße 71	Geldern	4964	3770
+50	Skatepark			4999	4338
+42	Sportpark Sevelen			4991	4356
+44				4991	4386
+40	Hexenlandbad			4994	4386
+46				4999	4394
+52				4950	4549

@@ -1,0 +1,2318 @@
+50				47	8
+52				45	12
+38,41	FSV 1917 Winkel e.V.	Kirchstraße 114	Oestrich-Winkel	48	13	067231555	www.fsv-winkel.de
+34	Weingut und Yogastudio Prana	Kirchstraße 61	Oestrich-Winkel	28	25	0177 2552991	www.weingutprana.de/weingut
+44				30	83
+45	Bolzplatz Rieslingstraße			34	120
+52				3	179
+36	Bewegungsparcour Aktivpark Rheingold			23	227		www.sofa-rheingau.de/veranstaltung/bewegungsparcours-aktivpark-rheingold-3334/
+39	IBM Klub Mainz e.V.			26	1434
+65	Westernstadt			50	1810
+37	Sauna am Lenneberg	Finther Landstraße 24		3	1988		www.gesundheitssauna.com	Di–Fr 9:00–22:00; Sa, So 12:00–22:00; Mo zu
+35	WingTsun-Schule Mainz			1	2016		www.wingtsun-schule-mainz.de
+16	Praxis Dipl.-Päd. Kathrin Bach	Jahnstraße 43	Mainz	48	2026	06131 6176935		Termine nach Vereinbarung
+4,28	Gemeinschaftspraxis für Kinder- und Jugendmedizin Psychotherapie	Heidesheimer Straße 26	Mainz	11	2030	06131 42000	www.kinderaerzte-im-netz.de/aerzte/mainz-gonsenheim/franke-schmitz/startseite.html	Mo–Fr 9:00–12:00; Mo, Di, Do 15:00–17:00
+0,10	Gemeinschaftspraxis Butz Schorrlepp	Kapellenstraße 7	Mainz	17	2037	06131 43936	www.butz-schorrlepp.de	Mi, Fr 8:00–12:00; Mo, Di, Do 8:00–12:00, 15:00–18:00
+3	Frauenarzt-Praxis Sanden Oehlke	Kapellenstraße 7	Mainz	16	2038	061 31 23 77 27	www.gynpraxis.de	Mo–Fr 9:30–13:00; Mo, Di, Do 15:00–19:00
+0	Gesundheitszentrum am Juxplatz	Kapellenstraße 7	Mainz	16	2038		www.gesundheitszentrum-am-juxplatz.de	Immer offen
+24	Praxengemeinschaft Gonsenheim	Kapellenstraße 7	Mainz	16	2038	06131 9060141	http://www.praxengemeinschaft-gonsenheim.de/Startseite/	Termine nach Vereinbarung
+23	Dr. Lang Arbeitsmedizin	Finther Landstraße 1	Mainz	11	2040	06131791520	www.arbeitsmedizin-mainz-bingen.de	Mo–Do 8:00–12:00
+38,39	Turngesellschaft 1899 Gonsenheim	Jahnstraße 8		28	2056	06131 45217	tgs-gonsenheim.de
+45				15	2056
+46				49	2057
+39	Turngemeinde Mainz-Gonsenheim	Kirchstraße 45	Mainz	22	2063	06131 41106	tgm-gonsenheim.de	8:00–23:00
+72	Bibliotheken der Stadt Mainz - Stadtteilbücherei Gonsenheim			20	2088			Mo, Mi–Do 15:00–18:30; Di 10:00–12:30; Sa 10:00–13:00
+0,10	Praxis Dr. Best	Gerhart-Hauptmann-Straße 22	Mainz	35	2098	06131 44145	http://www.praxis-dr-best.de/4466.html	Mo–Fr 8:00–11:30, Mo, Di, Do 15:00–18:00
+24	Praxis Wolf	Breite Straße 29	Mainz	30	2102	06131 2400580	www.psychotherapeutische-praxis-wolf.de	Termine nach Vereinbarung
+3	Fachärztinnen für Frauenheilkunde, Akupunktur Dr. med S. Helling, Dr. med. A. Imhof			30	2103
+0	Dr. med. Daniela Rübsam & Kollegen			30	2104
+5	Fachärztin für Dermatologie Ulrike Kilo			30	2104
+29	Medizinische Fußpflege Ute Uhrig			24	2104			Nach Vereinbarung
+1	Gemeinschaftspraxis Willrich & Dr. Astheimer	Gerhart-Hauptmann-Straße 10	Mainz	39	2111			Mo–Mi, Fr 8:00–12:00, Mo–Mi 14:00–18:00, Do 8:00–15:00
+8	Praxis für Orthopädie	Breite Straße 36	Mainz	30	2115	06131 911 010	www.orthopaedie-mz.de	Termine nach Vereinbarung
+17	Urologische Praxis Drs. med. R. Jakobi & Dr. med. M. Neuhäuser	Waldstraße 6	Mainz	34	2116	06131 46036	www.urologie-gonsenheim.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–13:00; Do 8:00–13:00, 14:00–17:00
+31	Ming Ming Sabah Thai Massage & Yoga			31	2118			Mo–Sa 10:00–18:00
+28,16	Facharzt für Psychiatrie und Psychotherapie Florentin Obier			31	2118
+30	Heilpraktikerin Annette Koch			31	2118		www.koch-heilpraktikerin.de
+24	Praxis Dr. phil. Ulrike Bastian	Schulstraße 58	Mainz	25	2119	06131 44179		Termine nach Vereinbarung
+0	Facharzt für Allgemeinmedizin Dr. med. Dierk Heimann			31	2120			Mo–Fr 8:00–12:00
+28	Praxis für ärztliche Psychotherapie Antje Sachweh-Heimann	Breite Straße 40	Mainz	31	2120	06131 498 38 16	psychotherapie-sachweh-heimann.de	Termine nach Vereinbarung
+4	Praxis Dr. med. Stephan Buchner	Kurt-Schumacher-Straße 41 b	Mainz	43	2122	06131 688434	www.stephanbuchner.de	Termine nach Vereinbarung
+30	Naturheilpraxis Sarolta Müller-Karpe			29	2123	06131 466966	www.naturheilpraxis-sarolta-mueller-karpe.de
+26	Praxis für Ergotherapie Sylvie Weidemann	Kurt-Schumacher-Straße 41b	Mainz	42	2124	06131 941122	ergopraxis-mainz.de
+28	Sabine Kraushaar-Bormuth	Breite Straße 53	Mainz-Gonsenheim	35	2125	06131 5763782	kraushaar-integrativ.de
+1	Zahnärztin Dr. med. dent. Randa Scharhag			36	2126			Mo, Di, Do 8:30–12:00, 14:00–17:00; Mi, Fr 8:30–12:00
+0	Praxis Dr. med. Jürgen Braun	Breite Straße 48	Mainz	33	2126	06131 941411	www.dr-juergen-braun.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di 16:00–18:00, Do 15:00–17:00
+24	Praxis für Krankengymnastik Kolb & Schlich			37	2139		www.krankengymnastik-kolb-schlich.de
+1	Zahnarztpraxis Stoll & Sänger	Breite Straße 56-58		37	2139			Nach Vereinbarung
+6	Praxis Dr.med. Klaus Rosbach	Breite Straße 60	Mainz	37	2141	06131 46187	www.augenarzt-mainz.de	Mo–Fr 8:00–13:00, Mo, Di, Do, Fr 15:00–18:00
+6	Ärztehaus Gonsenheim			38	2142
+30	Naturheilpraxis Dr. Heike Schneider-Klein			37	2142			Nach Vereinbarung
+5	Praxis Dr. Klein	Breite Straße 62	Mainz	38	2142	06131 42015	www.dr-heinz-klein.de	Mo–Mi 8:30–12:00, Mo, Do 14:00–17:00
+0	Gemeinschaftspraxis Dr. C. Dixon-Cole und A. Klärner	Breite Straße 62	Mainz	37	2142	061 31 4 21 22		Mo–Do 8:00–13:00; Mo, Di, Do 16:00–19:00
+8	Privatpraxis Sadik Dogan			38	2143		www.orthopaede-gonsenheim.de	Mi, Fr, Sa nach Vereinbarung
+33	Bodystreet	Breite Straße 64	Mainz	38	2145	06131 5542849	www.bodystreet.de	Mo–Fr 9:00–20:00; Sa 9:00–16:00
+24	Praxis für Einzel-, Paar- und Gruppentherapie	Kurt-Schumacher-Straße 23	Mainz	33	2152	061 31 94 553 94	sebastian-murken.de/de/	Termine nach Vereinbarung
+26	Praxis für Ergotherapie & Handtherapie			48	2181			Nach Vereinbarung
+31	Ruan Thai - Traditionelle Thai-Massage			47	2189		www.ruan-thai.com	Mo–Fr 10:00–20:00; Sa 10:00–18:00; nach Vereinbarung
+27	Logopädie Kutting			47	2190	06131 8867945	www.logopaedie-kutting.de	Nach Vereinbarung
+44				46	2274
+42	Tennis-Verein Grün-Weiß	Gleisbergweg	Mainz	42	2296	06131 689182	www.tvgruenweissmainz.de
+42	Tennisclub Gonsbachmühle	An der Nonnenwiese 61	Mainz	22	2296		tcgonsbachmuehle.de
+44				33	2298
+44				42	2306
+44				49	2318
+44				39	2325
+45				41	2326
+24	Psychoanalytische Praxis Dr. Porsch	Am Fort Gonsenheim 61a	Mainz	18	2347	06131 93 20 200	www.u-porsch.de	Termine nach Vereinbarung
+86	Jugendhaus & Jugendbildungsstätte Don Bosco	Am Fort Gonsenheim 54	Mainz	12	2373	06131 253600	http://donbosco-mainz.de
+28	Praxis für Psychotherapie und Beratung in Mainz Dr. Sigrid Schiller	Ida-von-Hahn-Straße 1	Mainz	0	2376	0179 5191712	http://www.psychotherapie-dr-sigrid-schiller.de	Termine nach Vereinbarung
+41	Bezirkssportanlage Mainz-Mitte			4	2421		www.mainz.de/verzeichnisse/sportstaetten/Bezirkssportanlage-Mainz-Mitte
+38,60	Schützengesellschaft zu Mainz 1862 e.V.	Am Fort Gonsenheim 90	Mainz	23	2422		www.msg1862.de
+59	Eishalle am Bruchweg	Dr.-Martin-Luther-King-Weg 19	Mainz	1	2441	06131 320050	eishalleambruchweg.de
+38	Vereinsheim Mainz 05			11	2446
+41	Wolfgang Frank Campus am Bruchweg			15	2450		www.mainz05.de/wolfgang-frank-campus-am-bruchweg
+26	Villa Flora Ergotherapie			18	2469
+24	Physiotherapie Centrum	Dr.-Martin-Luther-King-Weg 22	Mainz	18	2471	06131 35800	www.physiotherapiecentrum.de	Terminvereinbarung
+10	Dr. med Kurt Pfeiffer - Internist			21	2496			Mo–Fr 7:00–13:00
+24	Ulla Kramer-Pfeiffer			21	2497
+45				4	2531
+52				6	2531
+44				8	2532
+74	Fanfarenzug "Die Lerchen" e.V.	Johann-Maria-Kertell-Platz 1	Mainz	9	2535
+87	Martin-Luther-King-Park e.V.		Mainz	7	2538		king-park-verein.de
+87	Mainzer Ranzengarde von 1837 e.V.		Mainz	8	2544		mainzer-ranzengarde.de
+72	Bereichsbibliothek Theologie			4	2562	06131 39 22633	www.ub.uni-mainz.de/de/standorte#theologie	Mo–Fr 10:00–22:00; Sa–So 10:00–21:00
+20	Bioscientia Nuklearmedizin Mainz im MED Facharztzentrum	Wallstraße	Mainz	1	2564	06131 28250	www.bioscientia.de/nuklearmedizin-mainz/	Mo–Di 8:00–12:00, 13:30–16:00; Fr 8:00–12:00
+0,11	Cardiopraxis Mainz	Wallstraße	Mainz	2	2567	06131 62926 0	http://www.cardiocentrum-mainz.de	Mo–Fr 8:00–17:00
+24,0	Physiotherapiepraxis Mainz Bianca Kiefer	Wallstraße 3-5	Mainz	2	2567	061312173805	physiotherapiemainz.de	Terminvereinbarung
+3	Dr. Roswitha Imhof | Birgit Aßmann Reuter	Wallstraße	Mainz	3	2569	06131 221133	www.frauenaerztinnen-mainz.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:30–19:00
+23	Hormon & Stoffwechselzentrum Mainz	Wallstraße 3-5		2	2570
+13	Gastroenterologische Gemeinschaftspraxis in der MED	Wallstraße 3-5		3	2570	06131 240430	www.gastropraxis-mainz.de	Mo–Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+8	Orthopaedicum Mainz	Wallstraße 3-5	Mainz	1	2572	06131 6006690	http://www.orthopaedicum-mainz.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00
+87	Modellbahn Club Mainz MCM 70			29	2578		www.mcm70.com
+1,2	Dr. Seifert und Kollegen			31	2590		www.kieferorthopaedie-mainz.com
+72	Öffentliche Bücherei – Anna Seghers		Mainz	34	2591	06131 12 26 59	www.bibliothek.mainz.de	Do 10:00–19:00; Sa 10:00–13:00; Di, Mi, Fr 10:00–18:00
+1	Praxis für Zahnmedizin und Oralchirurgie Dr. Maximilian Blume	Erthalstraße 1	Mainz	31	2591	06131 678181	zahnmedizin-blume.de
+24	Physio-Team Boppstraße	Boppstraße 20-24	Mainz	48	2594	06131 619866	http://www.physioteam-boppstrasse.de
+7	HNO-Praxis Dr. Karaiskaki	Boppstraße 20-24	Mainz	48	2594	06131 613150		Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–16:00
+5	Dermatologe & Venerologe Lars Köhler	Boppstraße 20	Mainz	48	2595	061 31 622 65 22	http://www.hautarzt-koehler.de	Mo–Fr 9:00–12:00, Mo, Di 14:30–16:30, Do 14:30–18:00
+0,10	Bonifaziuspraxis Anke Andreas & Dr. Eva Theisen-Giesecke	Erthalstraße 1	Mainz	32	2597	06131 674011	http://www.bonifaziuspraxis.de	Termine nach Vereinbarung
+16	Praxisgemeinschaft Maria Rebmann | Dr. Gundolf Berg	Rhabanusstraße 3	Mainz	33	2598	06131 2141430	zap-mainz.de	Mo–Fr 9:00–16:00
+33	McFit	Bonifaziusplatz 3	Mainz	30	2598	061312143504	www.mcfit.com/studio/mainz-neustadt	Mo–So 6:00–24:00
+1	ProDent Mainz			37	2602	06131 611961	www.prodent-mainz.de	Mo 8:30–17:00; Di, Do 8:30–18:00; Mi 8:30–16:00; Fr 8:30–15:30
+1	Tooth Club by Dr. Sabrina Reitz			6	2606			Mo–Fr 10:00–22:00
+70	Secret Escape Game			7	2607	0172 909 679 8	secretescapegame.com/mainz/	Mo–Fr 14:00–23:00 offen, Sa–So 11:00–23:00 offen
+3	Gynäkologische Gemeinschaftspraxis Dr. med. Susanne Warken Dr. med. Kathrin Luais Dr. …	Boppstraße 8 a	Mainz	42	2610	06131 677733	frauenaerztinnen-in-mainz.de	Mo, Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–14:00
+1,2	Dr. Markus Steppan			19	2611	06131231603	dr-steppan.de	Mo–Do 8:00–12:00, 13:00–17:30
+28,16	Dr. med. Katharina Schmidt	Bonifaziusplatz 4a	Mainz	34	2612	06131 494 9431		Termine nach Vereinbarung
+24	Praxis für Physiotherapie Bettina Müller	Bahnhofstraße 13	Mainz	11	2615	06131 224406
+17	Praxis Die Urologen Mainz	Bahnhofstraße 13	Mainz	11	2615	06131 270480	www.urologen-mainz.de	Mo–Di 8:00–18:00; Fr 7:30–13:00
+28	Privatpraxis für Kinder & Jugendlichenpsychotherapie			10	2616	06131 3078168	www.psychotherapie-flashaar-leo.de	Nach Vereinbarung
+24	B.A. Anne-Wiebke Bretz			10	2617	06131 6085092		Nach Vereinbarung
+7	HNO Praxis Mainz	Parcusstraße 10	Mainz	15	2618	06131 227550	www.hnomainz.de/Startseite	Termine nach Vereinbarung
+27	Reimund Bongartz			12	2619	015901718462		Nach Vereinbarung
+27	Uwe Lendle			12	2620	06131 557656		Nach Vereinbarung
+28	Psychologische Psychotherapie			12	2620			Nach Vereinbarung
+28	Dipl.-Psych. Vanessa Ferrat			12	2620	0163 5791968		Nach Vereinbarung
+28,16	Dr. med. Alexander Nerlinger			12	2620	01578 0802343
+3	Praxis Dr. med. Thüroff	Kaiserstraße 10	Mainz	20	2621	06131220690		Mo–Fr 8:00–11:30; Mo, Di, Do 15:00–18:00
+0,10	Praxis Dr. med. Reinhold Wünstel	Kaiserstraße 12	Mainz	22	2622	06131 223034		Mo–Fr 8:00–12:00; Mo–Di, Do–Fr 15:00–17:00
+0	Praxis Dr. Gisela Lachman	Adam-Karrillon-Straße 14	Mainz	49	2622	06131 674501		Mo 9:00–12:00; Di–Fr 8:00–12:00; Mo, Di 15:00–18:00; Do 16:00–19:00
+36				31	2624
+1	Dr. med. Dennis Lipp	Bahnhofstraße 2		8	2628	06131 9720730	www.zahnexperten.de
+17	Praxis Dr. Kaya	Bahnhofstraße 2	Mainz	8	2628	06131 228802	www.dr-kaya.de	Mo–Fr 8:00–12:00, 13:00–17:00
+28	Praxis Dipl.-Psych. Claudia Wachtarz	Kaiserstraße 18	Mainz	28	2629	06131 4689 516	www.praxis-wachtarz.de	Termine nach Vereinbarung
+28	Dipl.-Psych. Björn Bottler	Kaiserstraße 18	Mainz	28	2629	0176 43364658	www.psychotherapie-bottler.de	Termine nach Vereinbarung
+16,28	Praxis Dr. med. Sonja von Rimscha	Kaiserstraße 18	Mainz	27	2630	01523 2793534	praxis-vonrimscha.de	Termine nach Vereinbarung
+10,0	Praxis Dr. Juraj Galan	Bahnhofstraße 2	Mainz	7	2631	06131 280696	www.arzt-mainz.de/startseite/	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00
+12,10	Die Pneumologen am Münsterplatz	Bahnhofstraße 2	Mainz	6	2633	06131 232971	pneumologen.net
+33	Fitness First			6	2633			Mo–Fr 7:00–23:00; Sa, So 8:00–20:00; Feiertag 9:00–20:00
+6	Praxis Peter Gedsur	Neubrunnenstraße 14	Mainz	32	2635	061 31 2 77 03 34		Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–16:30
+4	Dr. Sigrid Weikel & Dr. Simone Seelig			49	2635			Mo–Fr 8:00–12:15; Mo–Di, Do 14:00–18:00; Fr 13:00–17:00; Feiertag zu
+31	Chao Phraya Thaimassage	Hintere Bleiche 12		18	2637	061319205525		Mo–Sa 10:00–20:00
+0	Gemeinschaftspraxis Dr. med. Elisabeth Syhr-Schmitt und Anna Bergner Fachärzte für …	Neubrunnenstraße 10	Mainz	30	2638	06131 226503		Fr 8:00–11:00; Mo 8:00–11:00, 14:00–17:00; Di 8:00–11:00, 15:00–18:00; Do 8:00–11:00, 16:00–19:00; Mi 9:00–11:00
+24	Praxis Dr. Nadine Trautmann	Neubrunnenstraße 8	Mainz	29	2641	06131 46 37 987	www.psychotherapie-trautmann.de	Termine nach Vereinbarung
+34,33	TELO Pilates	Neubrunnenstraße 13	Mainz	26	2642	0163 7393 633	www.telopilates.com
+1	Blum zahn.ärzte			14	2642			Nach Vereinbarung
+80	Capitol	Neubrunnenstraße 9	Mainz	25	2647	06131 8382131	www.arthouse-mainz.de	Offen bei Vorführungen (Kino)
+87	Associação Luso-Alemã	Hintere Bleiche 53	Mainz	39	2649
+74	Bleiche Club 17	Große Bleiche 17		13	2649		www.instagram.com/bleiche.club.17/
+5	Praxis Dr. med. Sara Glatz	Große Bleiche 17-21	Mainz	12	2650	06131 234599	www.gesunde-haut.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:00
+75	Manfred S	Große Bleiche 15	Mainz	12	2650
+10	Praxis Dr. med. Wolfgang Boedecker	Große Bleiche 17-23	Mainz	14	2651	06131 225794		Mo, Di, Do 9:00–11:00, 15:00–18:00; Fr 15:30–17:00
+6	Dr. med. Cahit Bozkus	Große Bleiche	Mainz	9	2651	06131 236045		Mo–Fr 9:00–12:00, 14:00–17:00
+33	Clever fit	Große Bleiche 23	Mainz	16	2652	061312407588	www.clever-fit.com/de/	Mo–Fr 6:00–0:00; Sa–So 8:00–22:00; Feiertag 8:00–22:00
+33	Kieser Training	Große Bleiche 14-16	Mainz	11	2653		www.kieser-training.de/studios/mainz/	Mo–Fr 7:30–21:30; Sa, So, Feiertag 9:00–18:00
+6	Dr. Jörg Bauer & Kollegen Fachärzte für Augenheilkunde	Umbach 8	Mainz	9	2653	06131 221995	augenchirurgie-mainz.de	Termine nach Vereinbarung
+24,25	home of vitality	Große Bleiche 18-20	Mainz	13	2656	06131 3273737	www.home-of-vitality.de/standorte/mainz-bleiche.html	Mo–Fr 7:30–20:00
+77	Verband der Volkshochschulen von Rheinland-Pfalz e.V.	Hintere Bleiche 38	Mainz	37	2656		www.vhs-rlp.de
+1	Dr. Heidi Scarlat	Schießgartenstraße 7	Mainz	39	2660	06131 143474	www.zahnarzt-in-mainz.de	Termine nach Vereinbarung
+3	Frauenarztpraxis Dr. med. Michael Babucke	Große Bleiche 29	Mainz	23	2662	06131 237676	www.frauenarzt-babucke.de	Termine nach Vereinbarung
+0	Praxis Yeter Eroglu	Große Bleiche 30	Mainz	20	2664	061 31 46 58 25		Mo, Do 8:00–15:00; Di 14:00–19:00; Mi 8:00–14:00
+31	Hattawej	Steingasse 19	Mainz	10	2668	06131 1442730	www.hattawej.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+66	Landesmuseum Mainz	Große Bleiche 49-51	Mainz	37	2680	06131 28570	www.landesmuseum-mainz.de	Di 10:00–20:00; Mi–So 10:00–17:00
+1	M. A. Hanel			6	2685			Mo–Fr 8:30–12:00, Mo–Do 14:00–18:00
+3	Praxis Dr. med. Henriette Hamm-Harzer und Dr. med. Barbara Bernd	Emmeransstraße 27	Mainz	14	2689	06131 600680	frauenaerztinnen-roemerpassage.de	Termine nach Vereinbarung
+16	Jochen Petersen			14	2689	06131 14 44 744		Nach Vereinbarung
+87	Mainzer Carneval-Verein 1838 e.V.	Emmeransstraße 29		15	2690		www.mainzer-carneval-verein.de	Mo–Fr 9:00–15:00
+66	Haus des Erinnerns – für Demokratie und Akzeptanz	Flachsmarktstraße 36	Mainz	39	2694	06131 6177447	www.haus-des-erinnerns-mainz.de	Mo–Mi 10:00–13:00, 14:00–16:00; Do 10:00–13:00, 14:00–18:00; nach Vereinbarung
+24	Praxis Dr. med. Friedhelm Plümer	Emmeransstraße 34	Mainz	15	2694	06131 235923	praxis-dr-pluemer.de	Termine nach Vereinbarung
+66	Naturhistorisches Museum	Reichklarastraße 1	Mainz	36	2708			Mo–Mi, Fr–So 9:00–18:00; Do 9:00–20:00
+66	Gutenberg-Museum	Reichklarastraße 1	Mainz	37	2709		www.gutenberg-museum.de	Di–Sa 9:00–17:00; So 11:00–17:00
+0	Praxis Dr. med. Ulrich Eiden	Christofsstraße 2	Mainz	16	2716	06131 220600	www.praxis-dr-eiden.de	Mo–Fr 8:00–10:45; Mo, Di, Do 15:00–18:00
+10,12	Lungenfacharztpraxis Gall	Christofsstraße 2	Mainz	17	2716	06131 23 38 68	lungenfacharztpraxis-gall.de	Mo–Fr 8:00–12:00
+1	Zahnarztpraxis Helena Montasem	Schusterstraße 50	Mainz	13	2717	06131 5868311	http://zahnarztpraxis-montasem.de	Mo–Mi 14:00–20:00; Di–Fr 8:00–14:00
+78	M8			40	2720		www.m8-mainz.de
+86	HDJ - Haus der Jugend	Mitternachtsgasse 8	Mainz	40	2720	06131 228442	www.hdj-mainz.de	Mo, Fr 13:00–19:00; Di 13:00–21:00; Mi 15:00–21:00; Do 13:00–20:00
+31	Chiang Mai - Traditionelle Thaimassage			24	2721	06131 5538455	thaimassage-chiang-mai.de	Sa 10:00–17:00; Mo–Fr 10:00–19:00
+45				39	2723
+77	Volkshochschule Mainz	Karmeliterplatz 1	Mainz	30	2725	06131 26250	www.vhs-mainz.de
+24	M. Brunswig Physiotherapie	Karmeliterplatz 4	Mainz	24	2726	06131 5544844	http://www.gesundheitspraxen-am-karmeliterplatz.de/uli.html
+1,2	Brand Orthodontics, Kieferortopädische Praxis	Quintinsstraße 4	Mainz	5	2728	06131 6177744	brandorthodontics.de
+1	Zahnarztpraxis Katrin Wernstedt	Am Brand 6	Mainz	3	2729	06131 222882	zahnarztpraxis-wernstedt.de	Mo 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 13:30–17:00; Mi, Fr 8:00–13:00; Do 10:00–14:00, 15:00–19:00
+15,19	Praxis Dr.med. Alireza Aghchi Facharzt für Neurochirurgie	Quintinsstraße 6	Mainz	5	2730	06131 619400		Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+75	Clubtanzschule Willius-Senzer	Karmeliterplatz 6	Mainz	24	2731		www.willius-senzer.de
+21	Dialysezentrum am Brand	Am Brand 12	Mainz	5	2734	06131 280660	http://dialyse-mainz.de
+0	Allgemeinmedizinische Praxis Prof. Dr. Burkhard Schappert und Olga Gangaev	Am Brand 12	Mainz	3	2735	06131 28120	www.allgemeinmedizin-in-mainz.de	Mo–Fr 7:00–19:00
+10,21	Nierenzentrum am Brand	Am Brand 12	Mainz	5	2736	06131 280660	www.niere-mainz.org	Mo–Fr 8:00–13:00
+6	Artemis Augenärzte Am Brand	Am Brand 12	Mainz	3	2736	06131 97229 0	www.tagesklinik-mainz.de	Termine nach Vereinbarung
+31	LANNA Thai-Massage	Am Brand 25	Mainz	7	2740	06131 5869052	www.lannamainz.de	Mo–Sa 10:00–20:00
+10	Dr. med. Sebastian Schmidtke	Am Brand 31	Mainz	7	2742	06131 229888	http://www.gefaesspraxis-schmidtke.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+8	Praxis Dr. med Marc Oliver Schellinski	Am Brand 31	Mainz	6	2742	06131 234350	www.schellinski.de	Termine nach Vereinbarung
+3	Praxis Dres. med. Doris Flick und Nina Grintschuk	Am Brand 22	Mainz	3	2750	06131 614711	http://www.frauenaerzte-in-mainz.de	Mo–Fr 8:00–12:00
+24,25	home of vitality	Am Brand 41	Mainz	7	2751	06131 3273737	www.home-of-vitality.de/standorte/mainz-ambrand.html	Mo–Fr 7:30–20:00
+8	Orthopädisches Zentrum Mainz	Am Brand 41		6	2752		orthopaedie-mainz.com
+78	Zentrum Baukultur	Rheinstraße 55	Mainz	8	2756	06131 3274210	www.zentrumbaukultur.de/veranstaltungen/aktuelle-veranstaltungen.html	Mi–So 14:00–18:00
+28	Psychotherapeutische Praxis Edith Eller-Gläßel			4	2779
+23	Dr. med Ulrike Kahl			4	2780
+38,57	Kasteler Ruder- und Kanu-Gesellschaft 1880 e.V.	Maaraue 48	Mainz	9	2861		krkg-mainz-kastel.jimdo.com
+50	Kastelfornia DIY			35	2873
+44				48	2916
+24,25	Osteopathiepraxis Mainspitze		Mainz-Kostheim	27	2972	06134 6013020	www.osteopathiepraxis-mainspitze.de
+24,25	Ilse Muth		Mainz-Kostheim	16	2999	06134187781
+1		Taunusstraße 32		28	3049	061344106		Mo, Di, Do 9:00–13:00, 15:00–18:00; Mi 9:00–14:30; Fr 8:00–13:00; Feiertag zu
+66	Heimatmuseum	Hauptstraße 137	Wiesbaden	1	3058		heimatmuseum-kostheim.de	1. und 3. So im Monat 10:00–12:00, 15:00–17:00
+72	Stadtteilbibliothek Kostheim			18	3063			Di, Do 9:00–12:30, 14:30–18:00
+86	Bürgerhaus Mainz-Kostheim	Winterstraße 20	Mainz-Kostheim	19	3066		www.wiesbaden.de/leben-in-wiesbaden/freizeit/buergerhaeuser/buergerhaus-kostheim.php
+39	Turnverein Kostheim 1877 e.V.	Hauptstraße 12	Mainz	49	3070
+24	PhysioFit & Balance			23	3072
+49	Kletterwand			48	3085
+73	Musikschule Dreikönigshof			13	3092
+30,0	Hausarztpraxis Kostheim	Hauptstraße 99		9	3094	06134 62124	www.hausarztpraxis-kostheim.de	Mo–Fr 7:00–13:00, Mo 14:00–18:00, Di, Do 14:00–19:00
+30	Naturheilpraxis Sonja Neuhaus	Vordere Kirschgartenstraße 10	Wiesbaden	28	3098	06134 508996	www.heil-werden.info	Nur nach Vereinbarung
+36	Fitness im Flößerpark			30	3109			Immer offen
+67	Aussichtsturm am Mainhafen			18	3118
+38,57	Hochheimer Kanuverein			11	3521		www.hochheimerkanuverein.de
+38,57	Segelclub Hochheim			10	3524		www.segelclubhochheim.de
+67	Schöne Aussicht			39	3851
+56	Reitsportzentrum Falkenberg	Am Falkenberg	Flörsheim am Main	45	3934		reitsportzentrum-falkenberg.de
+45				36	4028
+38,41	SC Opel 06 Rüsselsheim e.V.	Am Sommerdamm 8	Rüsselsheim am Main	23	4229	06142 8343926	www.scopel.de
+38,57	Wassersportverein Undine 1952 e.V.	Außerhalb an der Opelbrücke 101	Rüsselsheim am Main	36	4234		www.kanu-undine.de
+50	Skatepark an der Opelbrücke			22	4252
+16	SPV Gemeindepsychiatrische Angebote	Georg-Treber-Straße 59	Rüsselsheim am Main	9	4274
+44				31	4524
+45				33	4527
+36				33	4531
+42	TK Raunheim			45	4587
+39	Sportpark der Stadt Raunheim			35	4588
+64	Wildgehege Raunheim			33	4638
+38,42	TC Oestrich-Winkel e.V.	Kirchstraße 120	Oestrich-Winkel	52	1	067237476	tc-oestrich-winkel.de
+39	Fritz-Allendorf-Halle	Kirchstraße 116	Oestrich-Winkel	56	8
+39	Sportanlagen Winkel			56	15
+38	TV Oestrich	Paul-Gerhardt-Weg 1	Oestrich-Winkel	85	192		www.turnverein-oestrich.de
+45				80	193
+23	Martin Eckhardt	Rheingaustraße 58	Oestrich-Winkel	61	298	06723 3744	www.praxis-eckhardt.de
+38,41	Vereinsheim FC Oestrich 1920 e.V.	Sportplatzweg 3	Oestrich-Winkel	73	370		fc-oestrich1920.com/vereinsheim/
+50				79	394
+35	Black Belt Center Rheingau	Hauptstraße 60	Eltville am Rhein	135	569	06723 9988606	www.winyourfight.de
+1	Dr. Rolf Basting	Hauptstraße 58	Eltville am Rhein	136	580
+42	TC Blau-Weiß 1976 Hattenheim e.V.			143	671
+56	Reitsportanlage Uhlerborn			57	1358
+56	Reitschule Schäfer			81	1678
+67	Lenneberg Turm			100	1805
+36				83	1872
+87	Kinderwaldakademie Waldwunder	Kapellenstraße 99	Mainz	109	1907		kinderwaldakademie.de
+36				68	1994
+45				62	2008
+39,38	Sportverein 1919 Gonsenheim	Kapellenstraße	Mainz	59	2013		sv-gonsenheim.de
+64	Wildpark Mainz-Gonsenheim	Kirchstraße 107	Mainz	70	2024		www.wildpark-mainz.de	Immer offen
+86	Stadtteiltreff Gonsenheim	Am Sportfeld 7g		82	2086	06131 687501	stadtteiltreff-gonsenheim.de	Mo–Do 14:00–17:00
+44				83	2105
+44				104	2108
+0	Praxis Heidemarie Heinz-Dowling	Kurt-Schumacher-Straße 95 a	Mainz	74	2121	06131 465825		Termine nach Vereinbarung
+28,16	Dipl.-Psych. Christine Best	Immelmannstraße 5a	Mainz	76	2135	06131 465822		Mo–Fr 9:00–12:00; Mo, Di, Do, Fr 14:00–18:00; Feiertag zu
+42	DJK Tennisverein Mainzer Sand			119	2144		www.djk-tmm.de
+33	Aktiv und Gesund - Mainz Gonsenheim	An der Krimm 21	Mainz	101	2148	06131 683008	aktiv-gesund-fitness.de	Mo–Fr 8:00–21:00; Sa–So 9:00–15:00
+0	Praxis Ahmed Elghool	An der Krimm 19B	Mainz	95	2153	061 31 22 57 94		Mo–Fr 8:00–11:00
+16,28	Gemeinschaftspraxis für Kinder- und Jugendpsychiatrie und -psychotherapie	An der Krimm 19b	Mainz	94	2153	06131 215700	www.praxis-hueterpfannkuch.de	Mo–Fr 9:00–13:00; Mo, Di, Do 14:00–16:30; Feiertag zu
+42	Sportpark Mainz-Mombach			124	2161	06131 687000	sportparkmz.wordpress.com
+39	Turngemeinde 1861 Mainz-Gonsenheim	Rektor-Forestier-Straße 2	Mainz	75	2161		tgm-gonsenheim.de
+33	Locomotion			120	2164	06131 9061245	http://www.locomotion-mainz.de	Mo–Do 7:00–22:00; Fr 7:00–21:00; Sa–So 8:00–16:00; Feiertag 10:00–16:00
+50				122	2188
+47,46,45,43	Sporthalle Am Großen Sand	Obere Kreuzstraße 9-13	Mainz	121	2192			Nach Vereinbarung
+38,40,58	Mainzer Schwimmverein 1901	Obere Kreuzstraße 11-13	Mainz	126	2192		www.mainzersv01.de
+40	Olympicpool			127	2200
+35	Black Belt Center Headquarters			56	2206		http://www.taekwondo-mainz.de
+40	Mombacher Schwimmbad	Obere Kreuzstraße 11-13	Mainz	128	2206	06131 629990	www.schwimmbad-mainz.de	Mo–Sa 6:10–20:00; So 7:00–20:00
+44				148	2209
+44				137	2213
+46				120	2220
+45				121	2220
+44				113	2221
+45				113	2224
+42	Mombacher Turnverein Tennisabteilung	Auf der Langen Lein 1a	Mainz	136	2226		www.mtv-tennisabteilung.de
+23	Arztpraxis Dr. Mike Janz	Elbestraße 90		56	2227	06131689616	dr-mike-janz.de
+82	Jugendförderzentrum/Schachhaus			102	2249
+46,41,48	Bezirkssportanlage Mainz-Mombach	Auf der Langen Lein 2A	Mainz	134	2254		www.mainz.de/verzeichnisse/sportstaetten/Bezirkssportanlage-Mainz-Mombach
+39	TSV Schott Mainz e.V.			108	2260		tsvschott.de
+44				76	2261
+46				121	2263
+39	Erich-Schott-Halle			115	2274
+39	Otto-Schott-Halle			112	2277
+38	Vereinsheim TSV Schott Mainz e.V.	Karlsbader Straße 23	Mainz	107	2279
+46				99	2280
+23	Praxis Dr. med. Bernadette Gresch-Merz	An der Brunnenstube 17	Mainz	148	2294	06131466742	www.praxis-gresch-merz.de	Termine nach Vereinbarung
+44				109	2308
+49				110	2316
+78	Atelierhaus Waggonfabrik	Hauptstraße 17-19	Mainz	149	2342		www.mainz.de/angebote-entdecken/kultur/kunst/atelierhaus-waggonfabrik
+39	Baseball- und Softball-Club Mainz Athletics	Hartmühlenweg 3	Mainz	116	2344		www.mainz-athletics.de/mainz-athletics-ballpark/
+23	Praxis Dr. Jahnke	Jakob-Steffan-Straße 57		74	2387	06131 320039
+54	Minigolf MGC Mainz			113	2395		mgc-mainz.de
+79	Freilichttheater			129	2398
+50,45				103	2412
+70	ExitZone	Mombacher Straße 76a	Mainz	135	2432		www.exitzone.de/mainz/
+54	GlowZone - 4D Schwarzlicht Minigolf	Mombacher Straße 76a	Mainz	135	2433		www.glowzone.de/mainz/
+69	Kinderspielparadies Rambazamba	Mombacher Straße 76a	Mainz	130	2439	06131 5701770	www.rambazamba-mainz.de
+34	Movimento (Yoga)			106	2441		http://www.movimento-mainz.de
+33	feelfit – das Gesundheitsloft			104	2445	06131 6299505	feelfit-mainz.de
+44				60	2447
+87	Mainzer Ranzengarde von 1837 e.V.	Mombacher Straße 50	Mainz	96	2458		mainzer-ranzengarde.de
+1	Dr. Charlotte Schneer			134	2495			Mo–Fr 8:00–13:00
+67	SchUM-Stätte Alter Jüdischer Friedhof Mainz			57	2495
+24	K & K Physiotherapie	Moselstraße 1	Mainz	136	2503		kk-physiotherapie.de
+44				126	2509
+45				124	2509
+33	FITSEVENELEVEN	Anni-Eisler-Lehmann-Straße 3	Mainz	71	2511	06131 9010555	fitseveneleven.de	Mo–Fr 6:00–23:00; Sa–So 8:00–22:00
+44				142	2536
+38,82	ESV Inliner Skaterhockey	Goethestraße 16	Mainz	104	2540		www.esv-mainz.de/inline-skaterhockey/
+38	Vereinsgebäude	Goethestraße 16	Mainz	105	2541
+44				103	2541
+38	ARSV Mainz	Goethestraße 16	Mainz	105	2541		arsv-mainz.de
+50				103	2544
+45				101	2545
+86	Quartiersräume	Scheffelstraße 2	Mainz	94	2546			Quartiersräumen sind nach Vereinbarung vergeben
+86	KULTURBÄCKEREI Zentrum für Kunst, Kultur und Begegnung	Rheinallee 111a	Mainz	146	2548		kulturbaeckerei-mainz.de
+86	Stadtteilbüro	Sömmerringstraße 35	Mainz	124	2555	06131 60 29 840	www.soziale-stadt-mainz.de	Nach Vereinbarung unter 49 6131 12 41 15
+44				76	2557
+66	Atelier Pralinenfabrik	Boppstraße 66 Im Hinterhof		66	2557	06131 2057449	www.pralinenfabrik.com	Mo–So 10:00–0:00
+52				99	2557
+33	Bewegungszentrum			140	2573		bewegungszentrum-mainz.de	Mo, Mi, Fr 9:00–22:00; Di, Do 6:30–22:00; Sa 12:00–20:00; Feiertag, So 9:00–20:00
+60	Mainzer Freischützen-Garde e.V.	Boppstraße 46	Mainz	56	2573	06131 676293	mainzer-freischuetzen-garde.de
+81	Offene Werkstatt Mainz	Boppstraße 42		59	2578		offenewerkstattmainz.de	Immer offen
+0	Gemeinschaftspraxis Boppstraße 38	Boppstraße 38	Mainz	54	2580	06131 613753	boppstrasse38.de	Mo–Fr 8:00–11:00
+81	N50 (Chaostreff Mainz)	Boppstraße 38	Mainz	56	2582		n50.lat	Mi 19:00–22:00
+33	Kraftladen	Wallaustraße 78	Mainz	125	2583		kraftladen-mainz.de	Kurssystem
+1	Dr. Gregor Weißenstein & Dr. Isabel Landvogt			85	2586			Nach Vereinbarung
+35	Kick-Point			135	2594	0800 1801809	www.kick-point.eu	Di 15:00–17:45, 19:00–19:45; Do 15:00–16:45, 18:00–19:45; Fr 16:00–19:45
+0	Dr. Alexander Heinl	Hindenburgstraße 35	Mainz	79	2598
+0	Neustadtpraxis	Wallaustraße 31	Mainz	100	2611	06131 963131	www.neustadtpraxis.de	Mo–Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+0	Praxis Dr. med. Malte Hinzpeter	Frauenlobstraße 45	Mainz	63	2611	06131 611202	www.praxis-hinzpeter.de	Mo–Fr 8:00–12:00; Mo 14:00–17:00; Di, Do 16:00–18:00, Sa, So zu
+87	Garde der Prinzessin e.V.	Forsterstraße 16	Mainz	87	2613	06131 676111	garde-der-prinzessin.de
+29	Med. Fußpflege Italo			85	2613			Di 8:00–13:00; Mi 8:00–13:00, 15:00–18:00; Do 8:00–13:00; Sa 8:00–12:00
+1	Zahnärztliche Tagesklinik	Rheinallee 53	Mainz	117	2616	06131 275440	www.ztk-zahngesundheit.de/standort/zahnarzt-mainz/	Mo–Di 7:30–16:00; Mi 12:00–20:00; Do 7:30–16:00; Fr 12:00–20:00; Sa 9:00–15:00
+78,66	Kunsthalle Mainz	Am Zollhafen 3-5	Mainz	121	2624	06131 126936	www.kunsthalle-mainz.de	Di–Fr 10:00–18:00; Mi 10:00–21:00; Sa, So 11:00–18:00
+1	Dres. med. dent. Lukas Scholz M. Sc. Hermann Scholz	Hindenburgstraße 9	Mainz	66	2625
+4	Gemeinschaftspraxis Dres. Markus Schaefer und Marion Fritsche	Hindenburgstraße 9	Mainz	67	2625	06131 961496		Mo–Di, Do 9:30–11:30, 14:30–17:30; Mi, Fr 9:30–12:00; Feiertag zu
+0	Betriebsarztpraxis Deutsche Post AG	Hindenburgstraße 9	Mainz	66	2625			Termine nach Vereinbarung
+29,10,14	Dr. med. Marc Morgenstern Internist & Diabetologe	Hindenburgstraße 9	Mainz	67	2626	061 31 576 81 40	www.diabetes-morgenstern.de	Mo, Mi, Fr 9:00–12:00; Di, Do 9:00–12:00, 16:00–18:00
+44				82	2626
+34,33	Moya Yoga	Frauenlobstraße 59	Mainz	76	2626
+33	Körperformen	Rheinallee 49	Mainz	113	2626	06131 3079280	www.xn--krperformen-rfb.com	Mo–Fr 10:00–19:00; Sa 10:00–14:00
+1	Zahnärzte Kranig & Hangen	Leibnizstraße 10	Mainz	60	2626		www.zahnaerzte-kranig-hangen.de	Mo–Fr 8:00–19:00
+45				81	2628
+33	TRANS4MER-SPORTS	Adam-Karrillon-Straße 18A		52	2628	0174 3408965	trans4mer-sports.de
+24	Reha-Zentrum Andreas Rizzi	Adam-Karrillon-Straße 13	Mainz	63	2631		www.reharizzi.de
+44				114	2636
+14	Praxis Dr. med. Adel Zayadeh	Adam-Karrillon-Straße 23	Mainz	72	2639	06131 612055	www.diabetologe-dr-zayadeh-mainz.de	Mo–Fr 7:00–12:30; Mo, Di, Do 14:00–17:00
+0,25	Quartierpraxis Mainz	Wallaustraße 6	Mainz	80	2641	06131 611123		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+31	Chiang Rai	Frauenlobstraße 69	Mainz	87	2641	06131 6296136	http://www.chiangrai-mainz.de	Mo–Fr 9:00–19:00; Sa 10:00–16:00
+28	Psychotherapie Gamp	Kaiserstraße 35	Mainz	56	2641	06131 553 368 1	http://www.psychotherapie-gamp.de	Termine nach Vereinbarung
+3	Dr. med. Uve Büttner	Kaiserstraße 39	Mainz	62	2647	06131 46560	endoskopiezentrum.de	Mo, Do 9:00–12:00, 12:30–17:00; Di 8:00–13:00; Mi 12:30–15:30, 16:00–19:00; Fr 8:00–12:00
+24	Physio Bergmann	Taunusstraße 45a		128	2648	06131 5538080	physio-bergmann.de	Mo–Fr 7:30–19:30
+44				75	2651
+28	Praxis für Psychotherapie Michael Spielmann	Kaiserstraße 55	Mainz	81	2668	06131 61 44 81	www.psychotherapie-spielmann.de	Termine nach Vereinbarung
+28	Psychotherapeutische Praxis Sandra Koehn	Kaiserstraße 55	Mainz	82	2669	06131 614481	www.pt-koehn.de
+24	Praxis Dr. med. Löwenstein	Kaiserstraße 96	Mainz	86	2682	06131 6693401	www.praxis-loewenstein.de	Mo–Fr 9:00–12:30, Mi, Do 14:00–16:00
+28	Lisa Reinhold - Praxis für Kinder- & Jugendlichenpsychotherapie	Kaiserstraße 96	Mainz	88	2683		reinhold-psychotherapie.de
+45				93	2691
+72	Wissenschaftliche Stadtbibliothek	Rheinallee 3b	Mainz	85	2693		www.mainz.de/microsite/bibliotheken/wissenschaftliche-stadtbibliothek/	Mo, Mi 10:00–12:30, 14:00–18:00; Fr 10:00–13:00
+50				91	2694
+44				57	2699
+66	Römisch-Germanisches Zentralmuseum	Peter-Altmeier-Allee 9		68	2705		web.rgzm.de
+64	Schauaquarium der Rheinwasser-Untersuchungsstation Mainz-Wiesbaden	Adenauer-Ufer 10	Mainz	55	2733			Immer offen
+38	Capricorns Mainz			121	2776		www.instagram.com/capricorns_mainz/
+1	Praxis an den Rheinwiesen	Eleonorenstraße 6	Mainz-Kastel	124	2788	06134 18080		Mo–Do 8:00–13:00, Mo–Do 14:00–19:00, Fr 8:00–14:00
+50,51	Skatepark Wiesbaden Kransand			92	2794			Immer offen
+36	Calisthenics Park am Kransand			88	2795			Immer offen
+78	Deutsch-Albanisches Kulturzentrum			104	2797
+49	Kletterwand			86	2797
+44				85	2797
+45				131	2804
+45,50	Messerschmittgelände			74	2805
+68	Strand Bastion von Schönborn			65	2805
+44				73	2806
+50	Halfpipe Kastel			74	2808
+66	Flößermuseum	Kasteler Museumsufer	Mainz-Kastel	56	2812			Mo–So ab 11:00
+6	Gemeinschaftspraxis Jost und Brigitta Elborg	Ludwigsrampe 4	Mainz-Kastel	108	2815	0611 372645		Mo–Do 9:00–13:00; Fr 9:00–12:00
+0	Gemeinschaftspraxis Dr. med. C. Dorn	Ludwigsrampe 4	Mainz-Kastel	108	2815	0172 722 68 98	praxis-dorn-appel.de	Mo 8:00–18:00; Di, Do 8:00–12:00, 15:00–18:00; Mi 9:00–13:00; Fr 8:00–13:00
+28,16	Praxis Dorn & Appel	Ludwigsplatz 2-4	Mainz-Kastel	108	2815	06134 221 57	praxis-dorn-appel.de	Termine nach Vereinbarung
+25,10	Gemeinschaftspraxis Karin & Stefan Bastisch	Ludwigsplatz 4	Mainz-Kastel	108	2816	06134 64155	www.praxis-bastisch.de	Mo–Do 8:30–12:30, Mo 15:00–19:00, Di, Do 15:00–18:00, Fr 8:30–14:00
+24,30	Eugen Fröhlich - Heilpraktiker, Manuelle Therapie			98	2817	0613423297
+28	Karolina Fröhlich-Mai - Praxis für Psychotherapie			98	2818	015204148246	http://www.prais-froehlich-mai.de
+66	Museum Castellum	Rheinufer	Mainz-Kastel	63	2819		museum-castellum.de	So 10:30–12:30
+3	Gemeinschaftspraxis Dr. Klinzing-Brand, Dr. Scheit	In der Witz 32-24	Mainz-Kastel	109	2822	06134 21 115	www.frauenaerzte-kastel.de	Mo–Fr 8:00–12:00, Mo, Mi 15:00–18:00, Do 14:00–17:00
+1	R. Kacnik			98	2826	0613461484		Mo–Fr 8:00–12:30, Mo, Di, Do 15:00–19:00
+24	Praxis für Krankengymnastik - Sibylle Nuber - Bobath-Therapeutin			80	2828	06134180466		Nach Vereinbarung nach Vereinbarung
+24,25,30	Nicola Braßat - Osteopathie / Heilpraktikerin			80	2828	01701974707		Nach Vereinbarung nach Vereinbarung
+86	Bürgerhaus Kastel	Zehnthofstraße 41		93	2829
+0	Praxis Dr. med. Christian Hartung	Rathausstraße 8	Mainz-Kastel	79	2830	06134 22 800	http://www.dr-christian-hartung.de	Mo–Fr 9:00–11:30, Mo, Do 16:00–18:00
+77	VHS AKK	Zehnthofstraße 41	Mainz-Kastel	92	2830	06134 729300	www.vhs-akk.de	Di–Do 9:00–12:00
+66	Römischer Ehrenbogen			88	2839		museum-castellum.de/museum-roemischer-ehrenbogen/	So 10:30–12:30
+33	Prime Time Fitness			70	2841	017631607200		Mo–Fr 6:00–24:00, Sa, So 8:00–22:00
+66	römischer Meilenstein			91	2842
+7	HNO-Praxis Marc Christian Cichy	Kloberstraße 2	Wiesbaden	68	2845	06134 1888000	www.hno-kastel.de	Mo–Do 8:00–12:00, 14:30–17:30; Fr 8:00–12:00
+72	Stadtteilbibliothek Mainz-Kastel			85	2854	0611319094	www.wiesbaden.de/kultur/kultur-erleben/bibliotheken-literatur/bibliotheken/stadtteilbibliothek-kastel	Mi, Fr 9:00–12:30, 14:30–18:00
+44				75	2858
+85	Verein der Hundefreunde 1961 Kastel e.V.	Ludwig-Wolker-Straße 4	Mainz-Kastel	148	2859		www.vdhkastel.de
+44				53	2870
+0	Praxis Dr. Anschau	Admiral-Scheer-Straße 4	Mainz-Kastel	74	2886	06134 63131	www.praxis-anschau.de	Mo 8:30–12:30, 15:00–17:30; Di, Do 8:30–13:00; Mi, Fr 8:30–12:00
+32	Der Hebammenladen			61	2939	06134722267	www.derhebammenladen-kostheim.de
+24	ZAR Physiotherapie Mainz-Kastel	Steinern Straße 23	Mainz-Kastel	127	2940		www.zar.de/mainz-kastel/
+27	Karin Heller und Claudia Hinterthür			63	2940	0613421974
+28	Julia Schewitza			63	2940	061342803950
+30	Naturheilpraxis Deiana			62	2940	06134 2709145		Mo–Fr 9:00–13:00, Mo–Fr 14:00–17:00, Sa 10:00–13:00; So zu
+1	Yeboah Zahnarztpraxis	Steinern Straße 25		129	2943			Nach Vereinbarung
+0	Praxis Dr. Seemann	Salzburger Straße 33	Mainz-Kostheim	71	2943	06134 18250	praxis-dr-seemann.de	Mo–Fr 8:00–12:00; Mo–Di 15:30–18:00; Do 15:30–19:00; Fr 16:00–17:00; Feiertag zu
+44				145	2944
+0	Praxis am Königsfloß	Am Königsfloß 1	Mainz-Kastel	132	2947	06134 3738		Mo–Fr 8:00–11:00; Mo, Di 15:00–17:30; Do 15:00–18:00
+44				106	2966
+44				55	2967
+1	Dres. Scharriär			80	2973	06134 4884	zahnarzt-kostheim.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00
+3	Die Gyn-Praxis	Hochheimer Straße 51	Mainz-Kostheim	80	2973	06134 64411	www.diegyn-praxis.de/frauenarzt-mainz-kostheim.html	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00, Fr 8:00–14:00; Feiertag zu
+77	VHS AKK	Steinern Straße 65d	Mainz-Kastel	145	2974	06134 5668091	www.vhs-akk.de
+86	Jugendpavillon Krautgärten			145	2977			Di 15:00–21:00; Mi 16:00–19:00; Do, Fr 14:30–18:00
+27	Praxis für Logopädie Anke Ulrich			79	2978	06134 256953	logopaedie-ulrich.de
+25	Medizinisches Versorgungszentrum AKK	Hochheimer Straße 53	Mainz	79	2981	06134 640161	www.osteopathie-kostheim.de	Immer offen
+44				130	3000
+24	Physiotherapie Marie Baunach-Schicker / Marita Klaus-Baunach Mainz-Kostheim	Anton-Hehn-Straße 1a		94	3005
+10	Praxis Karola Spiegelhoff	Rüsselsheimer Straße 37	Mainz	68	3007	06134 62114		Di, Do 9:00–12:00, 15:00–18:00; Mo, Mi, Fr 9:00–12:00; Feiertag zu
+44				149	3019
+1	Zahnärzte Dres. De Sanctis und Deitermann	Anton-Hehn-Straße 17		94	3034	06134 62254	http://www.zahnaerzte-mainz.net	Mo–Do 8:00–13:00, 14:30–18:30; Fr 8:00–16:00; Sa nach Vereinbarung
+5	Dr. med. Nina Ressel			71	3045	06134 4049	www.haut-spezialist.de	Mo, Mi, Fr 8:00–14:00; Di, Do 13:00–18:00; Feiertag zu
+45				82	3076
+44				79	3078
+56	Reitsportgemeinschaft Mainz-Kostheim 1972 e.V.	Bruchstück 1	Mainz-Kostheim	52	3309		www.rsg-kostheim.de
+66	Hochheimer Kunstsammlung	Mainzer Straße 23	Hochheim am Main	110	3457		www.hochheim-tourismus.de/erleben/kunst-kultur/hochheimer-kunstsammlung	Mi, So 15:00–17:00; Fr 17:00–19:00
+66	Hochheimer Weinbaumuseum	Wiesbadener Straße 1	Hochheim am Main	118	3473		www.hochheim-tourismus.de/wein-und-genuss/hochheimer-weinbaumuseum	Sa 14:00–16:00; So 15:00–17:00
+86	Haus der Vereine	Wiesbadener Straße 1	Hochheim am Main	117	3473
+31	Royal Thai Massage	Mainzer Straße 23a	Hochheim	109	3485	06146 9073567	http://www.royalthai-hochheim.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+1	A. Protsch von Zieten	Mainzer Straße 13	Hochheim am Main	112	3496			Mo, Do 8:00–16:00; Di 11:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00
+78	Kolping Haus (KBB)	Wilhelmstraße 4	Hochheim	137	3504
+73	Musikschule Volk			98	3505		www.musikschulevolk.de
+3	Dr. Hunsicker / Frauenarzt			110	3506
+72	Stadtbibliothek			95	3509			Mo, Mi 14:00–18:00; Do 10:00–18:00; Sa 10:00–12:00
+1	fzz Hochheim	Burgeffstraße 20	Hochheim am Main	124	3510	06146 601120	www.fzz-hochheim.de
+23	Dr. Polsak	Burgeffstraße 7	Hochheim am Main	122	3511
+1	Dr. Ole Schmitt - Praxis für moderne Zahnheilkunde und Oralchirurgie	Frankfurter Straße 3	Hochheim am Main	110	3512
+23	Dr. Meaubert / Dr. Westphal			111	3516
+33	FITOMAT	Weiherstraße 17	Hochheim am Main	125	3518		fitomat.club
+31	Hofmanns Relax-Oase	Frankfurter Straße 14	Hochheim am Main	110	3520	0170 10 56 847	www.hofmanns-relax-oase.com
+67	Belvedere			83	3523
+23	Matthias Hebel	Frankfurter Straße 16	Hochheim am Main	111	3524	06146 9660
+1	Dr. Herovi	Burgeffstraße 3	Hochheim am Main	118	3529
+33	INFORM	Delkenheimer Straße 8	Hochheim am Main	123	3533	06146 5885	www.fitness-inform-moehn.de
+30	Christian Fritz			125	3536
+23	Dr. med. Fischer	Flörsheimer Straße 4	Hochheim am Main	109	3544	06146 2732	dr-fischer-hochheim.de
+34	Julianne Yoga Centrum			126	3546	06146 8171288	julianne-yoga-centrum.de
+1	Dr. Glenz	Altkönigstraße 12	Hochheim am Main	113	3659
+23	Dr. med. Eva Dreyer	Altkönigstraße 12	Hochheim am Main	114	3662			Mo 9:00–12:00, 16:00–18:00; Di 16:00–18:00; Do 9:00–12:00, 16:00–18:00; Fr 9:00–14:00
+31	Phen Thai Massage	Herderstraße 9-19	Hochheim	84	3695	06146 8493099	www.phenthaimassage.de	Di–Fr 10:00–19:00; Sa 10:00–17:00
+67	Eisenbaum			105	3955			Immer offen
+39	Sportplatz an der Opelbrücke			78	4200
+46	Beachvolleyballfeld an der Mainbrücke			66	4205
+72	Stadtbücherei			121	4220			Di 9:00–12:00, Di 14:00–18:00, Sa 10:00–12:30, Mi–Fr 14:00–18:00
+39	Schulzentrum		Flörsheim am Main	139	4222
+45				140	4229
+3	Frauenarztpraxis Kharmich	Grabenstraße 40	Flörsheim am Main	117	4263	06145 4414		Mo, Di, Do 8:30–12:30, 15:00–18:00; Mi, Fr 8:30–13:00
+78	Kulturscheune			142	4302
+1	Dr. Hosang	Rathausplatz 7	Flörsheim am Main	147	4305
+38,57	Flörsheimer Ruderverein 1908			117	4311		floersheimerruderverein.de
+33	Fitness First	Flörsheimer Straße 3	Raunheim	95	4364	061427964640		Mo–So 6:00–0:00
+45				61	4377
+38,57	Kanu Club Raunheim e.V. (KCW)	Anton-Flettner-Straße 20	Raunheim	110	4392	06142 44169	restaurant-zum-holzwurm.de	11:30–14:30, 17:30–23:00
+38,57	Yachtclub Untermain e.V. im ADAC			133	4413
+33	Fitness Time	Anton-Flettner-Straße 5	Raunheim	117	4415	06142 42746	fitness-time.de
+52				128	4454
+38,79	Heinrich Press Halle	Mainzer Straße 53	Raunheim	130	4457	06142 998765	tsvraunheim.de
+38	TSV Raunheim	Mainzer Straße 53	Raunheim	129	4457	06142 998765	tsvraunheim.de
+40	Hallenbad	Forsthausstraße 13	Raunheim	103	4506
+0	Dr. med Elias El Fechtali	Am Stadtzentrum 2a	Raunheim	88	4507
+16	Sevda Gürses	Am Stadtzentrum 2a	Raunheim	89	4508
+45				130	4555
+44				129	4555
+24	Mees Fritz Physiotherapie u. Lymphdrainage	Karl-Liebknecht-Straße 28	Raunheim	122	4557
+87	Geflügel- und Vogelzuchtverein			116	4728
+40	Pinta Beach	Aschaffenburger Straße 2	Raunheim	127	4758	06142 8739601	pinta-beach.de	Mo–Fr 10:00–20:00; Sa, So 8:00–20:00
+68	Strandbar Wakeport			120	4770
+57	Wakeport			122	4772
+44				230	511
+45				228	511
+67	Aussichtspunkt Hattenheimer Fahne			178	621
+28	Psychotherapeutische Praxis J. Böhm	Eberbacher Straße 82		227	852	06123 928 900	www.psychotherapie-rheingau-boehm.de	Nach Vereinbarung
+45				229	888
+34,48,75	Turngesellschaft Erbach 1888 e.V.	Bachhöller Weg 7	Eltville am Rhein	230	899		www.tgs-erbach.de
+39	Turnhalle Erbach	Bachhöller Weg 5	Eltville am Rhein	234	903
+24,19,8	Physiomedic Eltville	Ringstraße 33	Eltville am Rhein	232	926	06123 794920	www.physiomediceltville.de
+0	Dr. Kaulfuß & Dr. Gärtner	Ringstraße 33		232	927	06123 902910	www.facharztpraxis-fuer-allgemeinmedizin.de
+24,19,8	Physiomedic Eltville	Sofienstraße 2	Eltville am Rhein	220	964	06123 794920	www.physiomediceltville.de
+30	Naturheilpraxis am Park	Sofienstraße 2	Eltville am Rhein	219	965	0178 1445574		Nach Vereinbarung
+38,57	Rheingauer Kanu-Club 1951 e.V. Erbach			198	980		www.rkc-erbach.de
+50				205	1052
+45				206	1055
+46				208	1062
+44				211	1069
+40	Rosenbad	Erbacher Straße 22	Eltville am Rhein	214	1080		www.eltville.de/freizeit-tourismus/aktiv-vital/freibad-rosenbad/	Di, Do 7:30–9:30 offen Frühschwimmen, Mo–So 9:30–17:30, Mo–So 17:30–20:00 offen Spätschwimmen; Sep 3. So im Monat-1. Mai zu
+36				155	1573
+40	Waldschwimmbad		Budenheim	177	1575		www.hallenbad-budenheim.de	Mo, So zu; Di–Mi 14:00–20:00; Do 7:00–17:30; Fr 13:00–18:30; Sa 8:30–14:30
+86	Budenheimer Bürgerhaus			186	1595	06139 299141	www.budenheim.de/gv_budenheim/
+52				204	1605
+23	Praxisgemeinschaft Fluhr, Thielen, Voigtländer			201	1643	06139 415		Di–Fr 8:00–11:30; Mo 16:00–18:00
+1	Heike Sticher			205	1648	06139 5987
+33	"Ambulante Reha Budenheim" Roland Schweisfurth			202	1649	06139 292677	http://physio-schweisfurth.de	Mo–Do 8:00–20:00; Fr 8:00–19:00; So 9:00–13:00
+23	Dr. med. Martin H.G. Wolf			205	1660	06139 6029		Mo, Fr 8:00–11:00; Di, Do 16:00–18:00
+1	Dr. med. dent. Helmut Hartmann			229	1669	06139 5879
+39	FV Budenheim			169	1672
+1	Franz-Christoph Neumann			202	1685	06139 2164
+23	Dr. med. Helga Duscha & Dr. med. Irmela Brand			223	1686	06139 9200		Mo–Di, Do 8:00–13:00, 14:00–17:00; Mi, Fr 8:00–13:00
+44,33,35,61	Turngemeinde Budenheim	Binger Straße 52a	Budenheim	207	1701		tgm-budenheim.de
+23	Dr. med. Stefan Prüfert	Schulstraße 10	Budenheim	221	1719	06139 310		Di, Do 7:30–11:00, 14:00–16:00; Mo 7:30–11:00, 14:00–18:00; Mi 7:30–11:00; Fr 7:30–11:00, 12:00–14:00
+87	AllerWeltsTreff	Binger Straße 16	Budenheim	233	1720		www.miteinanderderkulturen.de/allerweltstreff
+1	Dr. Dirk Wölfinger, MSc.	Erwin-Renth-Straße 1		241	1732	06139 960431	www.dr-woelfinger.de
+87	Naubergplatz			219	1801	061393369807	www.pfadfinder-budenheim.de
+55	Mainzer Golfclub	Oberer Mombacher Weg 4	Budenheim	218	1883	06139 29300	www.mainzer-golfclub.de
+0	Praxis Matthias Diehl	Am Lemmchen 31 b	Mainz	199	2168	06131 683000		Mo–Do 8:00–12:00; Mo, Di, Do 16:00–18:00, Fr 14:00–17:00
+1	Dr. med. dent. Sandra Layla Sulaiman	Am Lemmchen 31B	Mainz	199	2168	06131 681138	http://www.zahnarztpraxis-sulaiman.de
+28	Praxis Dipl.-Psychologin Marion Schwarz	Westring 17	Mainz	155	2180	06131 215 78 22	www.schwarz-praxis.de	Termine nach Vereinbarung
+66	Museum für Mombacher Ortsgeschichte	Emrichruhstraße 70	Mainz	202	2216
+23	Dr. med Markus Koch			194	2224			Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+39	Sportzentrum Mombacher Turnverein	Turnerstraße 31-33	Mainz	215	2237
+45				188	2249
+52				183	2264
+72	Bücherei DAV Sektion Mainz			194	2267			Mi 18:00–19:30; Do 18:00–19:00
+49	Kletterkiste - DAV Kletterzentrum Mainz	Turmstraße 85	Mainz	193	2268		kletterkiste-mainz.de	Mo–Do 17:00–22:00; So 14:00–19:00; Fr 14:00–20:00
+49	Kletterkiste DAV Mainz	Turmstraße 85	Mainz	193	2269	06131 688829	kletterkiste-mainz.de
+75	SaltoSandra - Sport mit Sti(e)l!			246	2280
+72	Stadtteilbücherei Mombach	Hauptstraße 94	Mainz	218	2283	06131 123415		Mo, Do 15:00–18:30
+30,25	Kolb-Schlicht			153	2295
+33	McFit	Rheinallee 191	Mainz	247	2300	06131 2189 433	www.mcfit.com/de/studiodetail/info/mainz.html	Immer offen
+0,10	Praxis Mombach	Hauptstraße 73	Mainz	204	2301	06131 693140	www.praxis-mombach.de	Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+49	Blockwerk	Hauptstraße 17-19	Mainz	156	2346		www.blockwerk.info	Mo–Fr 10:30–23:00; Sa, So, Feiertag 9:00–21:00
+33	Outback Gym			166	2351		http://outback-gym.com	Mo–Fr 6:00–23:00; Sa, So 8:00–21:00
+22	Rheinhessen-Fachklinik Mainz	Hartmühlenweg 2-4	Mainz	154	2391		www.landeskrankenhaus.de/rheinhessen-fachklinik-mainz
+22	Kinderneurologisches Zentrum Mainz	Hartmühlenweg 2-4	Mainz	154	2398
+33	Crossfit Zollhafen			191	2515	06131 2679637	crossfitzollhafen.de
+70	Exitmission			183	2734		www.exitmission.com	Mo–Do 10:00–22:00; Fr–So 9:00–22:00
+44				155	2916
+45				160	2972
+44				179	2980
+42	Hochheimer Ski- und Tennisverein			184	3440		hstv.de
+23	Kreckel & Widera			168	3446	06146 4848	www.internisten-hochheim.de
+45				181	3446
+33	FlixForms	Königsberger Ring 2a	Hochheim am Main	171	3458		www.flixforms.de	Mo–Fr 8:00–13:00, 15:00–20:00; Sa 8:00–13:00
+30,25,24	Das TherapieZentrum	Königsberger Ring 2a	Hochheim am Main	174	3462		http://www.das-therapiezentrum.com	Mo–Do 7:30–19:00; Fr 7:30–13:00
+30	Gabriele Wilhelm-Pehnelt			223	3470
+24,25	Benny Lang			215	3510
+86	Jugendhaus	Am Weiher 1	Hochheim am Main	175	3520
+39	Turnhalle			164	3530
+53	Kegelbahn TG Hochheim			164	3531
+40	Hochheimer Hallenbad	Breslauer Ring 19b	Hochheim am Main	179	3563
+39	Richard-Basting-Sportanlage			177	3599
+31	Saranrom	Rüdesheimer Straße 11	Hochheim	156	3623	06146 8493770	http://www.saranrom-thaimassage.de
+27	Praxis für Logopädie Wortschatz	Rüdesheimer Straße 40	Hochheim am Main	180	3681	06146 8160857	http://www.wortschatz-hochheim.de
+26	Growing UP American Occupational Therapy Services	Rüdesheimer Straße 40	Hochheim am Main	180	3682	0163 6035115	www.growingup-ot.com
+42	Boris Becker International Tennis Academy			160	3712
+28	Sandra Walther			186	3727	06146 7115	http://www.physiotherapiepraxis-walther.de
+0,10	Carola Scherbaum-Hobler, Clemens Scherbaum & Kollegen			187	3729	06146 835047		Mo, Di, Do 7:30–18:00; Mi 7:30–14:00; Fr 7:30–15:00
+24,25	home of vitality	Frankfurter Straße 94	Hochheim am Main	188	3729	06146 83130029	www.home-of-vitality.de/standorte/hochheim.html	Mo–Fr 7:30–20:30; Sa 8:00–13:00
+3	Dr. med. Martin Hunsicker			187	3730	06146 3061	dr-hunsicker.de	Mo–Do 8:00–12:30, Mo, Di, Do 14:30–18:00, Fr 8:00–13:00
+24	Heike Schulz - Praxis für Physiotherapie	Hajo-Rüter-Straße 19	Hochheim am Main	160	3731
+33	SportsUp	Hajo-Rüter-Straße 17	Hochheim am Main	158	3732	06146 846587	sportsup.net
+49	Kletterwand am Biomassekraftwerk			225	3766		kletterfreunde-wicker.de	Mo–So 7:00–22:00
+67	Flörsheimer Warte			199	4036
+45				191	4259
+36				199	4266
+24	Sport und Gymnastik PhysioVit GmbH	Dalbergstraße 4	Flörsheim am Main	167	4267	06145 596261	zentrum.physiovit.de
+86	Kinder- und Jugendtreff Güterschuppen			169	4311
+87	Stern des Südens e.V.	Weilbacher Straße 23	Flörsheim am Main	211	4329
+66	Heimatmuseum	Mainstraße 23	Raunheim	167	4524		www.raunheim.de/leben/kultur/heimatmuseum/	1. So im Monat, 1. Do im Monat 14:00–17:00
+39	Kick-Point	Industriestraße 7	Raunheim	171	4606	06142 176693	www.kick-point.eu
+63	Aero-Club Oestrich-Winkel e. V.			263	83		aeroclub-oestrich-winkel.de
+38,41	SV 1934 Hallgarten e.V.	Taunusstraße 58	Oestrich-Winkel	330	255	067237878	http://sv-hallgarten.de
+40	Freibad			324	281
+42	Tennisplätze			325	288
+24	Physioteam Rheingau			260	353
+39	Winfried-Steinmacher-Sportanlage			340	808
+38,41	1.FC Kiedrich 1922 e.V.			343	813		fc-kiedrich.de
+38,48	Turnerschaft Kiedrich e.V.			342	814		ts-kiedrich.de
+45				262	1020
+24	Homo naturalis	Wilhelm-Kreis-Straße 19	Eltville am Rhein	304	1085	0160 908 552 45	homo-naturalis.de
+33	New Life Fitness & Wellness Club	H.J.-Müller-Straße 1	Eltville am Rhein	255	1106	06123 61818	www.newlife-eltville.de	Mo 8:00–22:30; Di 9:00–22:30; Mi 8:00–22:30; Do–Fr 9:00–22:30; Sa 10:00–19:00; So 10:00–18:00
+23	Franca Roth			335	1148	06123 61137		Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+39	Turnhalle			295	1153
+86	JugendTreff	Schwalbacher Straße 40	Eltville am Rhein	297	1174	06123 697265	www.eltville.de/leben-wohnen/familienstadt/kinder-und-jugendliche/jugendzentrum/	Mo–Do 18:00–22:00
+23	Ärztehaus Killiansring	Kiliansring 7	Eltville am Rhein	259	1177		www.facharzt-team-eltville.de
+12	Dr. med. Matthias Zöller	Kiliansring 7	Eltville am Rhein	259	1177		privatpraxis-pneumologie.de
+0	Familienpraxis Eltville	Schwalbacher Straße 39	Eltville am Rhein	305	1179	06123 2489	familienpraxis-eltville.de	Di–Mi, Fr 7:30–11:00; Mo, Do 7:30–11:00, 16:30–18:00
+2	Kieferorthopädie	Schwalbacher Straße 13a	Eltville am Rhein	269	1187	06123 5078		Mo–Do 8:00–12:30, 13:30–17:00; Fr 8:30–13:00
+23	Dr. med. Christoph Hartl			265	1189	06123 61599		Mo 8:00–12:00, 15:00–18:30; Di 8:00–12:00; Mi 7:30–12:00; Do 8:00–12:00, 14:00–17:30; Fr 7:00–12:00
+23	Gesundheitszentrum Orth & Orth	Wilhelmstraße 5	Eltville am Rhein	272	1196	06123 705090	http://www.dr-orth.de	Mo–Do 7:30–18:30; Mi, Fr 7:30–14:00
+8	Orthopädisch - Chirugische Gemeinschaftspraxis	Gutenbergstraße 3		266	1196	06123 60190	http://www.chirurgie-eltville.de	Mo–Do 8:00–18:00; Fr 8:00–15:00
+72	Mediathek Eltville	Rheingauer Straße 28	Eltville am Rhein	260	1199	06123 697 550	www.eltville.de/freizeit-tourismus/mediathek/	Mo 10:00–13:00, 15:00–18:00; Mi, Fr 15:00–18:00; Do 10:00–13:00, 15:00–19:00; Sa 10:00–13:00; Feiertag zu
+6	Augenpraxis Eltville	Gutenbergstraße 5	Eltville am Rhein	266	1200	06123 6013910	augenpraxis-eltville.de	Mo, Mi 8:00–13:00, 14:00–16:00; Di, Do, Fr 8:00–13:00
+7	HNO-Facharztpraxis Taxeidis	Gutenbergstraße 5	Eltville am Rhein	265	1200	06123 1853090	hno-taxeidis.de	Mo–Mi 8:15–17:00; Do 11:00–19:00
+2	Kieferorthopädie Dr. Kim	Gutenbergstraße 5	Eltville am Rhein	265	1200	06123 7404799
+72	Stadtarchiv Eltville	Taunusstraße 3a	Eltville am Rhein	281	1201			Mi 16:00–18:00
+31	Time Out	Rheingauer Straße 31	Eltville am Rhein	259	1207
+33	Body Shape Fitness	Gutenbergstraße 19a	Eltville am Rhein	267	1227	06123 6771577	www.bodyshape-fitness.de/eltville/	Mo 9:00–20:00; Di, Do 8:00–13:00, 17:00–20:00; Mi 12:00–20:00; Fr 9:00–18:00; Sa 9:00–15:00
+66	Kurfürstliche Burg Eltville			250	1230		www.eltville.de/unsere_stadt/kurfuerstliche_burg.html
+38,57	Ruderverein Eltville 1919 e.V.	Freygäßchen 3	Eltville am Rhein	261	1243		ruderverein-eltville.de
+75	Tanzschule Haas	Wallufer Straße 10	Eltville am Rhein	276	1271	06123 79 39 99	www.tanzhaas.de
+86	Mehrgenerationenhaus 2			277	1273	06123 697402	www.eltville.de/leben-wohnen/familienstadt/mehrgenerationenhaus-familienzentrum/
+72	Gemeindebücherei			341	1610	06123 704 962	www.walluf.de/leben-in-walluf/familie/buecherei/	Mo, Do 10:00–12:30, 16:00–19:00; Mi 16:00–19:00; Sa 10:00–12:30
+66	Heimatarchiv			341	1612		www.walluf.de/leben-in-walluf/heimatarchiv/	Mi 15:00–18:00
+38,57	Kanu-Club Budenheim 1930 e.V.	Isola-della-Scala-Platz 11	Budenheim	289	1652		kanuclub-budenheim.de
+1	Mezger Dental Technik			279	1740
+37	Saunaanlage Schwitzkasten	Mainzer Straße 98	Budenheim	306	1840	06139 6666	www.schwitzkasten.de	Mi–Sa 10:00–23:00; So 10:00–20:00
+33	Aktiv & Gesund	In den Vierzehn Morgen 9		264	1985	06139 9628844	http://www.mainz-bleibt-fit.de	Mo–Do 9:00–22:00; Fr 9:00–20:30; Sa 10:00–15:00; So 10:00–17:00
+70	exit experience 2			257	2162		www.exit-experience.de
+38,57	Kanufreunde Mainz-Mombach 1929 e.V.	Rheinallee 128 B	Mainz	304	2200	06131 683772	kanufreunde-mainz.de
+33	FitX	Am Mombacher Kreisel 2	Mainz	260	2219	06131 5537753	www.fitx.de/fitnessstudios/mainz-mombach
+45				347	2244
+38,84	Verein der Sportangler Mainz 1 e.V. 1895	Gaßnerallee 97	Mainz	306	2245		www.verein-der-sportangler-mainz1.de
+38	Polizei-Sportverein Mainz e.V.	Gaßnerallee 95	Mainz	306	2255		www.psv-mainz.de
+38,57	Mainzer Rudergesellschaft 1898 e.V.	Gaßnerallee 93	Mainz	305	2263		mainzerrg.de
+38,40	Schwimm Sport Verein Undine 08 e.V.	Gaßnerallee 59	Mainz	301	2269		www.ssvu-mainz.de
+39	Sportanlage an der Kaiserbrücke			272	2610
+75	Tanzschule Shima Arian - house of dance	Anton-Zeeh-Straße 10	Wiesbaden	260	2690	06134 2709942	www.house-of-dance.de
+38	Wiesbadener Minicar Club			321	2707		www.wmc-ev.de
+56	Hessler Hof			347	2754
+64	Tierpark Mainz-Kastel	Unterer Zwerchweg	Mainz-Kastel	340	2795	0611 607736	www.facebook.com/TierparkKastel	Apr–Okt: Di–Sa 10:00–17:00; So 11:00–17:00; Nov–März: Di–Sa 10:00–16:00; So 11:00–16:00
+67	Vogelnest			306	3458
+39	Goldbornhalle	Prälat-Müller-Weg 4	Flörsheim am Main	311	4081
+50				303	4092
+38,48	Turnverein Wicker 1848 e.V.			307	4092
+74	Vereinsheim Sängerlust			305	4097
+1	Dr. med. dent. Christa Faber / Dr. med. dent. Annett Wessel	Odenwaldstraße 13	Flörsheim am Main	292	4117	06145 7511
+38,60	Schützenfreunde Hattenheim 1958 e.V.	Kloster Eberbach 16	Eltville am Rhein	402	486	06723 4398	schuetzenfreunde.de	Mi 19:00–21:00; Fr 18:00–20:00 Jugendtraining; Fr 20:00–22:00; So 9:30–12:30
+16	Haus 4 - Klinik für Psychosomatik			395	594
+16	Kinder- und Jugendpsychiatrie			400	597
+22	Psychiatrisches Zentrum für den Rheingau-Taunus-Kreis und Wiesbaden	Kloster-Eberbach-Straße 4	Eltville am Rhein	388	600	06123 6020	www.vitos.de/gesellschaften/vitos-rheingau/
+86	Jugendtreff	Platz der Kinderrechte		371	807		http://www.kiedrich.de/jugendtreff.html
+45				372	809
+38,42	Tennis-Club Kiedrich 1977	Hochfeld	Kiedrich	373	824		tc-kiedrich.de
+23	Dr. med. Corina-Ofelia Hella	Hinter den Zäunen 21	Kiedrich	387	878	06123 2339		Mo 8:00–11:30; Di, Do 8:00–10:30, 16:30–18:00; Mi 8:00–10:30
+38,60	KK Schützenverein Eltville 1930 e.V.	Am Hollerstrauch 1	Eltville am Rhein	359	1107	06123 2384	www.kksv-eltville.de	Mo 20:00–22:00; Di 20:00–22:00; Fr 20:00–22:00
+39	Spvgg 1922 Eltville			402	1131		http://www.spvgg-eltville.de
+45				399	1137
+39	Sporthalle Schulzentrum			373	1139
+44				358	1145
+45				354	1148
+67	Sonnenberg			376	1283
+42	Tennis Sport Walluf	Schachtweg 5	Walluf	447	1427			Mo–So 7:00–23:00
+48	Sportplatz Wallufthalschule			417	1533
+33	Vitafit	Im Grohenstück 5	Walluf	441	1581
+38,57	Segelclub Rheingau, Walluf			352	1637
+30,25	Osteopathie Praxis Andreas Beher und Kollegen	Am Klingenweg 12		450	1641	06123 9741197	www.osteopathie-beher.de	Mo, Mi–Do 9:00–13:00, 15:00–21:00; Di, Fr 9:00–13:00; Sa–So zu
+45				373	1657
+38,57	Wassersport Verein Schierstein 1921 e.V.	Christian-Bücher-Straße 16	Wiesbaden	419	1932		www.wvschierstein.de
+66	Schiersteiner Heimatmuseum	Zehntenhofstraße 6	Wiesbaden	436	1949			So 10:30–12:30
+67	Dyckerhoff-Brücke			393	1952
+4	Praxis Dr. Margret Nafziger-Straub	Reichsapfelstraße 29	Wiesbaden	449	1959	0611 9200700		Mo, Mi, Fr 9:00–12:00; Di, Do 15:00–18:00; nach Vereinbarung
+84	Angelsportverein	Hafenweg 15	Wiesbaden	397	2000		www.asv-schierstein.de
+33	Georg-Lang-Halle			434	2018
+57	actionboot.de - Event Services			420	2020	0170 2284669	www.actionboot.de
+50				408	2126
+38,57	Wiesbadener Kanu-Verein			393	2212	0611 15748447	www.wkv-wiesbaden.de
+33	David Fitness & Health	Rheingaustraße 94	Wiesbaden	407	2219
+38,57	Sportgemeinschaft Biebrich 04 e.V.	Uferstraße 4	Wiesbaden	389	2236
+1	Steffen Steinkopff	Adolf-Todt-Straße 1	Wiesbaden	371	2376			Termine nach Vereinbarung
+33	Fitness am Schlosspark			422	2386			Mo–Fr 9:00–22:30; Sa 10:00–18:00; So 10:00–15:00
+0	Gemeinschaftspraxis Dr. med. Julia Langguth und Dr. med. Stephanie Bach	Wilhelm-Tropp-Straße 7	Wiesbaden	417	2388	0611 61302	www.praxis-wiesbaden.de	Mo–Fr 8:00–13:00; Di, Do 15:30–18:00
+31	Bergsoase			368	2393	0611 94691478	www.bergsoase.de	Termine nach Vereinbarung
+27	Katja Gaubatz Logopädie und Kommunikation	Rathausstraße 49	Wiesbaden	405	2394		www.katja-gaubatz.de
+0	Praxis F.G. Brass	Adolf-Todt-Straße 11	Wiesbaden	366	2396	0611 66787	http://www.praxis-brass.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00, Mo, Di, Do 17:00–19:00
+20	Radiologische Praxis Dr. Grebe (Radiologie Rhein-Nahe)	Straße der Republik 17-19	Wiesbaden	437	2415			Mo–Do 8:00–17:00, Fr 8:00–16:00
+39	Turnverein Biebrich			410	2417
+66	Heimatmuseum	Rudolf-Dyckerhoff-Straße 4	Wiesbaden	444	2419		www.wiesbaden.de/kultur/museen/stadtteilmuseen/heimatmuseum-biebrich_.php	Mi, Do 16:00–19:00; Di 10:00–12:00
+0	Gemeinschaftspraxis			450	2421	0611 66498	allgemeinmedizin-wiesbaden.de	Mo–Do 8:00–20:00; Fr 8:00–14:00; Sa 9:00–12:00
+44				424	2444
+72	Stadtteilbibliothek Biebrich	Rudolf-Dyckerhoff-Straße 10		444	2444	0611317535	www.wiesbaden.de/kultur/kultur-erleben/bibliotheken-literatur/bibliotheken/stadtteilbibliothek-biebrich	Di, Do 9:00–12:30, 14:30–18:00; Feiertag, Schulferien zu
+86	Quartierszentrum BauHof	Andreasstraße 32	Wiesbaden	405	2446
+39	Dyckerhoff Sporthalle	Bergmannstraße 3		448	2462
+46				444	2732
+23	Wiesbaden Army Health Clinic			415	3268
+45				383	3270
+45				388	3281
+33	Wiesbaden Sports and Fitness Center			440	3295		wiesbaden.armymwr.com/programs/clay-kaserne-fitness-center
+46				414	3301
+0	Hausarztpraxis am Pfarrmorgen			372	3561
+86	Bürgerhaus Delkenheim	Münchener Straße 2	Wiesbaden	439	3598
+55	Golf-Club Main-Taunus e.V.			357	3637
+86	Sport- und Kulturhalle Massenheim	Untergasse 17	Hochheim am Main	383	3816
+23	Wernicke, Rogoisch			394	3870
+23	Dr. Erdmann			420	3871
+86	Haus der Vereine	Faulbrunnenweg 4	Flörsheim am Main	422	4317
+87	Pfadfinder Weilbach (VCP)	Dorothee-Sölle-Weg 1	Flörsheim am Main	423	4322
+0,14	Gemeinschaftspraxis in Weilbach	Wiesenstraße 4	Flörsheim am Main	432	4333	06145 321710	www.gemeinschaftspraxis-weilbach.de	Mo, Do 7:30–12:30, 15:00–18:30; Di 7:30–12:30, 15:00–19:00; Mi 7:30–12:30; Fr 7:30–12:30, 14:00–17:00; Feiertag zu
+39	Vida Vital Zentrum	Wiesenstraße 10	Flörsheim am Main	428	4342		www.vida-vital-zentrum.de
+78	Kindertagespflege Sonnensterne	Propsteistraße 12	Hattersheim am Main	394	4718
+44				391	4729
+36				374	4780
+39	Seilgarten			490	140
+49	Hallgarter Zange			490	143
+60	Schützenverein Kiedrich 1930 e.V.	Waldstraße 22a	Kiedrich	529	750		sv-kiedrich.de
+45				539	1134
+44				514	1228
+36	Gymnastikgeräteplatz			514	1231
+24,17	Dipl. med. päd. Ute Schmuck	Im Grohenstück 13	Walluf	451	1567	06123 7032818	uteschmuck.de
+0,30	Hausarztpraxis Dr. Mainka & Schauer	Oderstraße 2	Wiesbaden	452	1871	0611 21405	www.mainka-schauer.de	Mo, Di, Do 8:00–12:00; Mi 7:00–12:30; Fr 8:00–14:00; Mo, Do 15:30–19:00; Di 15:30–17:00
+77	Volkshochschule Schierstein	Karl-Lehr-Straße 6	Wiesbaden	457	1956	0611 29711	www.vhs-schierstein.de
+0,10	Hausärztlich-internistische Praxis, Raisa Roitman, Allgemein- und Unfallmedizin, Dr. …	Karl-Lehr-Straße 21	Wiesbaden	457	1983	0611 21516	praxis-roitman-reichwagen.de	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–14:00
+1	Zahnärztin Ellen Krüger	Karl-Lehr-Straße 26	Wiesbaden	459	1984	0611 22979
+34	Studio 39 Hot Yoga & Wellness	Zeilstraße 1	Wiesbaden	452	1996
+44				455	2039
+50				454	2041
+45				455	2044
+49	Wiesbadener Nordwand	Hagenauer Straße 49	Wiesbaden	498	2143	0611 98896244	wiesbadener-nordwand.de	Mo–Fr 9:00–23:00; Sa, So 9:00–22:00
+22	Atos Klinik Wiesbaden	Hagenauer Straße 47	Wiesbaden	488	2145		atos-kliniken.com/de/wiesbaden/
+33	Halle 46	Hagenauer Straße 46	Wiesbaden	473	2147		www.fitness-halle46.de	Mo–Fr 7:00–22:30; Sa, So 9:00–20:00
+40	Kallebad	Wörther-See-Straße 14	Wiesbaden	549	2152	0611 312524	www.wiesbaden.de/microsite/mattiaqua/frei-hallenbaeder/freibad-kallebad/index.php	Mai–Jun Mo–Fr 10:00–20:00; Sa, So 9:00–20:00; Jul–Aug 9:00–20:00; Sep Mo–Fr 10:00–20:00; Sa, So 9:00–20:00
+33	all inclusive Fitness	Hagenauer Straße 40d	Wiesbaden	481	2156		www.ai-fitness.de/studios/wiesbaden	Mo–Fr 6:00–24:00; Sa, So, Feiertag 7:00–22:00
+33	Xtra Fit			458	2158			Mo–So 6:00–24:00
+69	Captain Fun			459	2162
+44				548	2178
+45				548	2179
+86	Stadtteilzentrum Gräselberg	Villacher Straße 3	Wiesbaden	547	2180	0611 312456	www.wiesbaden.de/vv/oe/06/51/jugendarbeit/jugend-gemeinschaftszentren/141010100000006046.php
+60	Schützenverein Biebrich 1864 e.V.	Erich-Ollenhauer-Straße 30	Wiesbaden	546	2289
+53	Fun Fabrik GmbH	Hagenauer Straße 9	Wiesbaden	486	2305	0611 602729	www.funfabrik.de	Mo–Do 10:00–0:30, Fr–Sa 10:00–1:30, So 10:00–0:30
+33	Clever fit	Hagenauer Straße 1	Wiesbaden	479	2306
+33	Kieser	Äppelallee 35	Wiesbaden	484	2316		www.kieser-training.de/studios/wiesbaden-biebrich/	Mo–Fr 7:30–21:30; Sa, So, Feiertag 9:00–18:00
+69	Masulino			488	2317	015563 000255	indoorspielplatz-wiesbaden.de	Mo–Fr 14:00–19:00; Feiertag, Sa–So 10:00–19:00
+75	Tanz-Club Blau-Orange e.V.	Erich-Ollenhauer-Straße 6a	Wiesbaden	510	2326
+44				450	2328
+36				463	2341
+3	Frauenarztpraxis am Henkellpark	Gabelsbornstraße 21	Wiesbaden	545	2379	0611 809396	www.frauenaerzte-im-netz.de/aerzte/wiesbaden/arnold/startseite.html	Mo 8:00–13:00, 14:00–17:00; Di, Do 7:00–12:00, 13:00–16:00; Mi 7:00–13:00; Fr 8:00–13:00; Feiertag zu
+33	Bodystreet			460	2409
+0,10	MVZ Dr. med. Zöller	Bahnstraße 8	Wiesbaden	547	2963	0611 719848	www.dr-med-zoeller.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+66	Heimatmuseum Erbenheim			546	3029		www.heimatmuseum-erbenheim.de	4. So im Monat 14:00–17:00
+44				503	3652
+56	Ponyschule Wallau	Sonnenhof	Hofheim am Taunus	520	3658	0177 8458040	ponyschule-wallau.de
+63	Modellflugplatz des Frankfurter Vereins für Luftfahrt			493	4202		www.modell-fvl.de
+38	SV			501	4207
+1	Dirk Heyen	Burgstraße 2	Flörsheim am Main	463	4350
+23	Dr. med. Jochen Himsel	Burgstraße 2	Flörsheim am Main	463	4351	06145 32933		Mo, Do 8:00–11:30, 17:00–18:30; Di, Fr 8:00–11:30, 15:00–17:00; Mi 8:00–11:30
+67	Regionalpark-Turm Weilbacher Kiesgruben			515	4452		www.regionalpark-rheinmain.de/portfolio-item/regionalpark-aussichtsturm/
+36				507	4461			Immer offen
+67	Aussichtsturm 2			512	4552
+67	Aussichtsturm 1			484	4557
+67	Aussichtsturm 4			501	4621
+38	ASV Vereinsheim			522	4890
+39	TUS 1883 Rauenthal	Kloderwand 13a	Eltville am Rhein	594	1090
+79	Kultur- und Tagungshaus	Hauptstraße 6	Eltville am Rhein-Rauenthal	585	1108		www.kuta-rauenthal.de
+42	TuS Eintracht Wiesbaden Abt. Tennis			640	1828
+45				636	1847
+16	Psychatrie			641	1927
+3	Gemeinschaftspraxis Dr.med.Frauke Schmidt und Heike Sturm	Heinrich-Zille-Straße 29	Wiesbaden	553	1937	0611 25700	http://www.schmidt-sturm.com	Mo 9:00–13:00, 14:30–17:30; Di 8:00–12:00, 15:30–18:30; Mi 8:00–13:00, Do 8:00–12:00, 13:00–17:00, Fr 8:00–13:00
+0	Praxis Andrea Wenz	Heinrich-Zille-Straße 25	Wiesbaden	554	1938	0611 25287	www.praxisandreawenz.de	Mo 9:00–12:00, 15:00–18:00; Di–Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00, Fr 9:00–14:00
+87	Deutsche Pfadfinderschaft Sankt Georg			571	1983
+44				649	2047
+36				648	2059
+44				650	2074
+45				639	2096
+44				640	2097
+86	Jugendzentrum Trafohaus	Langeooger Straße 43	Wiesbaden	627	2106	0611 1842441	kbs-wiesbaden.de/cms/?page_id=53	Mo, Mi 13:00–21:00; Di, Do 13:00–19:00; Fr 13:00–18:00
+44				640	2111
+39	Turnhalle TV Waldstraße	Buchenstraße 2	Wiesbaden	623	2289
+46,43,44	Sporthalle "2. Stadtring"	Konrad-Adenauer-Ring 55	Wiesbaden	638	2343
+44				604	2352
+38	Vereinsheim SV Blau Gelb Wiesbaden		Wiesbaden	608	2365
+44				626	2381
+45				626	2383
+42	BTC Grün-Weiß			555	2408
+24	Beweggrund	Biebricher Allee 53	Wiesbaden	642	2409
+1	die Zahnärzte	Biebricher Allee 97	Wiesbaden	594	2423	0611 85032		Mo–Fr 7:30–20:30, Sa 7:30–14:00
+0	Gemeinschaftspraxis Dres. med. Tobias und Anette Stirn, Udo Emmrich	Biebricher Allee 107	Wiesbaden	586	2425	0611 843025	www.praxis-stirn-emmrich.de	Mo 8:00–12:00, 17:00–19:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00
+51	Pumptrack			647	2489
+33	McFit	Mainzer Straße 133	Wiesbaden	569	2553		www.mcfit.com
+40	Freizeitbad Mainzer Straße	Mainzer Straße 144	Wiesbaden	588	2556
+79	Velvets - Black & Light Theater			576	2564	0611 719971	www.velvets-theater.de
+1	Zahnarztpraxis Carsten Lamster	Hasengartenstraße 14		649	2567	0611718171	www.lamster.de	Mo 8:00–12:00, 14:00–19:30; Di, Do 8:00–12:00, 13:00–17:00; Mi 8:00–16:00
+23	Panmedical MVZ	Weglache 52		592	2909		pan-medical.de/praxen/hausarzt/wiesbaden-erbenheim
+87	Pfadfinder Erbenheim (VCP)	Spandauer Straße 4	Wiesbaden	600	2916		http://www.stamm-franken.de
+1	Profident Zahnarztpraxis	Berliner Straße 246	Wiesbaden	568	2951	0611 74175	profident-zahnarzt.de
+46				605	2978
+86	Bürgerhaus Erbenheim	Am Bürgerhaus 3		585	2993
+0,10	Praxis Dr. med Dietmar Becker	Buschungstraße 37	Wiesbaden	592	3022	0611 712540	www.drbecker-wiesbaden.de	Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+86	Offener Jugendtreff Maria Aufnahme e.V.			586	3022
+66	Harlikeneum	Wandersmannstraße 39	Wiesbaden	552	3056
+56	Reithalle Storchenhof			620	3062
+56	Storchenhof			623	3068		http://www.reitanlage-storchenhof.de
+60	Schützenverein Erbenheim 1981 e.V.	Oberfeld 5	Wiesbaden	564	3079
+81	Makerspace Wiesbaden e. V.	Wandersmannstraße 60	Wiesbaden	553	3085		makerspace-wi.de
+39	Sportplatz Erbenheim			573	3086
+56	R. u. F. Erbenheim			579	3104
+56	Reitanlage Merten			585	3130
+27	Sprechzeit			605	3343	06122 7 07 70 46	www.sprechzeit-wiesbaden.de
+30,25	Structural Chiropractic Wiesbaden			605	3344	0176 84956967	www.structuralchiro.de	Mo, Mi 14:00–20:00; Di, Do 8:00–12:30; Fr 8:00–18:00
+3	Dr. med. Marion Mendoza			605	3344	06122 504871
+1	Gabriele Schilling	Borsigstraße 7	Wiesbaden	570	3355		http://www.zahnaerztin-schilling.de
+75	Tanzschule-Hohmann			575	3365		www.tanzschule-hohmann.com
+6	Dr. med. Stefan Uhrig			574	3365
+24	Praxis für Physiotherapie und Krankengymnastik Petra Steinheuser	Hessenring 23	Wiesbaden	621	3395			Nach Vereinbarung
+0	DTZN Hausärztliche Gemeinschaftspraxis	Borsigstraße 2	Wiesbaden	573	3401	06122 13016	www.dtzn.de	Mo–Do 8:00–12:00, 14:00–17:30; Mi 8:00–13:30; Fr 8:00–12:30
+8,17	Medical Center Nordenstadt	Borsigstraße 2-4	Wiesbaden	573	3402
+52				623	3410
+1	Zanker			644	3412		www.zahnarzt-zanker.com
+0	Dr. Nebras Neynawa	An der Schule 4	Wiesbaden	615	3415	06122 2552	www.dr-neynawa.de	Mo–Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–19:00; Fr 7:30–13:00
+4	Dr. med. Elmar Schaefer	An der Schule 6	Wiesbaden	615	3417	06122 98250
+1	Praxis Dr. med. dent. Eva Rebecca Gerling	An der Schule 6	Wiesbaden	615	3418	06122 65 16	http://www.evadent.de	Mo, Mi 8:00–13:00, 15:00–18:00; Di 8:00–14:00, Do 8:00–14:00, 16:00–20:00; Fr 8:00–12:00
+66	Heimatmuseum Nordenstadt	Turmstraße 11	Wiesbaden	629	3427
+86	Jugendzentrum Nordenstadt			627	3427			Di, Do 15:30–18:00, Di, Do 18:00–21:00
+86	Bürgerzentrum Nordenstadt	Turmstraße 11		628	3427
+69	Superfly Wiesbaden	Ostring 6a		594	3472		superfly.de/wiesbaden/	Mo zu; Di 14:00–21:00; Feiertag, Mi, Do, Sa, So 10:00–21:00; Fr, Sa 10:00–23:00
+39	Neue Ländcheshalle	Am Rheingauer Weg 16b	Hofheim am Taunus	642	3659
+39	Vereinsgelände TV Wallau 1861 e.V.			647	3664
+38,41	Vereinsheim TV Wallau - Abteilung Fußball			639	3665
+50				634	3746
+44				636	3749
+67	Wandersmann			564	3839
+44				598	4127
+1	Dr. Thomas Opferkuch	Wickerer Weg 21	Hofheim am Taunus	585	4133	06192 36490
+44				591	4167
+0	Praxis Christiane Schirduan	Odenwaldstraße 1	Hofheim am Taunus	599	4169			Sprechzeiten nach Vereinbarung
+44				621	4178
+23	Dr. Dettmer	Weilbacher Straße 4	Hofheim am Taunus	612	4199	06192 3041		Mo, Di, Do 8:00–11:00, 15:00–17:00; Mi 8:00–11:00; Fr 8:00–12:30
+28	Ulrike Kusserow			601	4203
+45				571	4218
+45				628	4751
+35	TV 1883 e.V. Hattersheim Judo	Schulstraße 100	Hattersheim	627	4764		www.tvhattersheim.de/Judo/	Immer offen
+66	Stadtmuseum Hattersheim	Platz der Deutschen Einheit 1	Hattersheim am Main	648	4918
+67	Walkenbach-Blick			687	617
+66	Erfahrungsfeld zur Entfaltung der Sinne und des Denkens			655	1807		www.schlossfreudenberg.de
+66	Schloss Freudenberg	Schloss Freudenberg 1	Wiesbaden	662	1808	0611 4110141	www.schlossfreudenberg.de	Sa, So 11:00–18:00; Di–Fr 9:00–16:00; Mo zu
+36				717	1895
+0	Malteser Medizin für Menschen ohne Krankenversicherung			659	1895		www.malteser.de/standorte/wiesbaden/	Di 15:00–17:00
+44				709	1909
+22	Dr. Horst Schmidt Kliniken	Ludwig-Erhard-Straße 90	Wiesbaden	652	1917	0611 430	www.helios-gesundheit.de/kliniken/wiesbaden-hsk/	Immer offen
+66	Dotzheimer Museum			739	1940	0611 4280988		Mi 17:00–19:00; So 10:00–12:00; Schulferien zu
+39	FC 1950 Wiesbaden-Freudenberg e.V.			656	1977		www.sc-freudenberg.de
+30,25	Praxis für Osteopathie Matthias Klotzbach			661	2065
+44				676	2066
+49	Studio Bloc Wiesbaden	Holzstraße 11	Wiesbaden	748	2075	0611 97490059	wiesbaden.studiobloc.de	Mo–So 10:00–23:00
+54	Miniatur-Golf Straßenmühle	Straßenmühlweg 3b	Wiesbaden	678	2108		www.minigolf-wiesbaden.de	Mo–Fr 14:00–19:00; Sa–So 11:00–19:00
+44				710	2163
+45				723	2178
+24	Praxis Fachinger			679	2216			Mo–Fr 7:00–20:00
+39	Camp Lindsey			730	2221
+44				689	2224
+33	Bodystreet			671	2234
+77	VHS	Alcide-de-Gasperi-Straße 5		696	2256		www.vhs-wiesbaden.de
+0	Ärztlicher Bereitschaftsdienst	Geisenheimer Straße 10	Wiesbaden	725	2266		www.bereitschaftsdienst-hessen.de	Mo, Di, Do 20:00–23:00; Mi, Fr 16:00–23:00; Sa, So, Feiertag 8:00–23:00
+22	Asklepios-Paulinen-Klinik	Geisenheimer Straße 10	Wiesbaden	718	2270	0611 847 0	www.asklepios.com/wiesbaden/	Immer offen
+1	Zahnmedizinisches Versorgungszentrum "Schöner Mund"			718	2283	06115657030	zahnarzt-schoener-mund.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+0,10	Internistische Hausarztpraxis Dr. med. Lutz Lührs	Schiersteiner Straße 42	Wiesbaden	712	2284	0611 847 272 10	www.hausarztpraxis-wiesbaden.de
+10,0	Praxis für Innere Medizin (Hausärztliche Praxis)	Schiersteiner Straße 42		713	2284	061184727500		Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+44				738	2286
+45				735	2287
+0	Gemeinschaftspraxis Dres. Scholz-Wagner und Dr. Josten	Schiersteiner Straße 36	Wiesbaden	723	2296	0611 8110511		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00
+23	Dr.Christoph Berger			728	2302
+33	Körperformen	Schiersteiner Straße 13	Wiesbaden	738	2305
+24	Kloft			743	2321
+7	Dr. med. M. Gieringer & Dr. med. R. Otto	Kaiser-Friedrich-Ring 47	Wiesbaden	734	2323	0611 986330	hno-gieringer.de	Mo–Fr 7:30–12:00, Mo 14:00–18:00, Di 14:00–17:00, Do 14:00–18:00
+86	Moja	Karlstraße 35	Wiesbaden	749	2353	017631413507	www.moja-wiesbaden.de	Mo 18:00–20:00; Di 15:00–22:00; Mi 16:00–20:00; Do, Fr 15:00–22:00
+36				705	2360
+45				703	2360
+1	Zahnarztpraxis Wunschzahn	Albrechtstraße 34	Wiesbaden	742	2375	0611302970	www.wunsch-zahn.de	Mo 8:00–13:00, 14:00–16:00; Di 8:00–14:00; Mi 10:00–13:00, 14:00–18:00; Do 11:00–13:00, 14:00–19:00; Fr 8:00–14:00
+31	Harmony Hands Wellness - und Thaimassage			733	2375			Mo–Fr 10:00–20:00; Sa 10:00–17:00
+31	Institut Kühn	Matthias-Claudius-Straße 27		731	2378	0611 303372		Mo–Di, Do–Fr 9:00–18:00
+31	Royal Princess Thai Spa & Wellness	Moritzstraße 31	Wiesbaden	733	2387	061123697144	http://royalprincess-thaispa.de	Mo–Fr 10:00–19:00; Sa 10:00–17:00
+24	Static Physiotherapie	Moritzstraße 37	Wiesbaden	728	2387			Nach Vereinbarung
+29	7 Heaven Kosmetik Fußpflege Waxing	Albrechtstraße 25	Wiesbaden	745	2391	0611 5102901		Mo–Fr 10:00–18:00
+6	Arzt für Augenheilkunde Dr. med. Christoph Beiter	Adolfsallee 27-29	Wiesbaden	738	2398	0611 37 45 49	wiesbadenaugenarzt.de	Mo–Fr 8:00–12:00, 15:00–17:00
+44				719	2406
+1	Ihre Zahnärzte in Wiesbaden – Dr. Stefan Lorenz & Kollegen	Biebricher Allee 2		700	2406		ihre-zahnaerzte-wiesbaden.de	Mo, Mi, Fr 8:00–18:00; Di, Do 8:00–19:00
+28	Praxis für Psychotherapie Anna Sophie Schramm	Adolfsallee 12		750	2406	0611 16870061	psychotherapie-praxis-schramm.de
+33	Fitness First	Bahnhofsplatz 3	Wiesbaden	707	2413	0611341060	www.fitnessfirst.de/clubs/wiesbaden-bahnhofsplatz
+75	WestSide-Studio			750	2414	0611 307144	http://www.tanzschule-westside.de
+23	Pädagogische Praxis Reinhart Tesch			744	2421	0611 370574
+24	Die Körperei			733	2421
+38,34	Monki Yoga	Untere Albrechtstraße 2		745	2423		www.monkiyoga.de
+1	Marius Roznowski			744	2424	0611 373635
+52				672	2467
+46				676	2469
+50				676	2473
+36				674	2477			Immer offen
+44				666	2481
+52				664	2484
+45				663	2484
+50				654	2485			Immer offen
+50	Skatehalle	Murnaustraße 2	Wiesbaden	666	2487		www.skatehalle-wiesbaden.com
+78	Kreativfabrik	Murnaustraße 2	Wiesbaden	667	2488
+80	Murnau-Filmtheater	Murnaustraße 6	Wiesbaden	662	2489	0611 9770841	www.murnau-stiftung.de/filmtheater
+23	Medical Point Chirugie Wiesbaden	Mainzer Straße 98-102	Wiesbaden	671	2502
+23	Facharztzentrum MEDIKUM II	Frankfurter Straße 42	Wiesbaden	744	2549
+20	Prof.Dr.med. Bauer, Dr.Lünstroth-Lenk, Dr.Gralla, Dr.Park			744	2549
+8	Drs.med. Dietz, Bunnengräber, Ploux			744	2549
+1	Drs.med.dent. Bennek und Schmidt			744	2549
+15	Drs.med. Burkhardt und Sextro			744	2549	0611 44754280	www.medicum-neurologie.de	Mo–Fr 8:00–13:00, Mo, Di, Do 14:00–17:00; Feiertag zu
+38	Wiesbadener Leichtathletik Verein e. V. - Trainings- und Wettkampf Gelände im …	Wettinerstraße 4	Wiesbaden	696	2564		www.wiesbadener-lv.de
+39	Sporthalle Wettinerstraße	Wettinerstraße 6	Wiesbaden	683	2572
+38,41	SV Wehen 1926 Wiesbaden	Berliner Straße 9		714	2573	0611504010	svww.de
+39	Helmut-Schön-Sportpark	Berliner Straße	Wiesbaden	696	2580
+42	TC 94 Tennisclub 1994	Brunhildenstraße 59	Wiesbaden	686	2582		www.tc94.de
+60	Interessengemeinschaft Wiesbadener Schützen e.V.	Brunhildenstraße 55	Wiesbaden	684	2583			Mo 19:30–20:30; Do 19:30–21:30; Winter Mo 15:45-; Di 17:00–20:30
+80	Taunus Theater	Washingtonstraße 7	Wiesbaden	717	2595
+44				652	2608
+45				715	2646
+45				709	2675
+45				725	2687
+45				745	2701
+53	Wiesbaden Entertainment Center	Mississippistraße 21	Wiesbaden	746	2718
+39	Vitis Sportzentrum	Oppelner Straße	Wiesbaden	708	3351
+45				662	3362
+73	Musikschule Leo Löwenstar	Friedhofstraße 7	Wiesbaden	658	3422	0163 3669523	www.musikschule-leoloewenstar.de
+0	Dr. med. Jürgen Meyer			655	3442			Mo, Do 8:00–11:00, 16:00–18:00; Di, Mi, Fr 8:00–11:00
+75	Dobermann Training			743	3643
+56	Reiterhof Weiherhof Wallau	Weiherhof 1	Hofheim am Taunus	674	3650		http://www.weiherhof.de
+33	purFitness			705	3826
+39	Padel Wallau			708	3826		padel-wallau.de
+60	Schützenverein 1958 Diedenbergen e.V.			680	4098
+39,38	MSC Diedenbergen e.V.			682	4163
+60	Schützenhaus			728	4226
+86	Bürgerhaus Marxheim	Ahornstraße 11	Hofheim am Taunus	671	4309
+72	Marxheimer Bücherei	Ahornstraße 11	Hofheim am Taunus	671	4311
+44				657	4789
+45				658	4792
+45				745	4794
+40	Freibad Hattersheim			749	4804
+23	Ärztezentrum			693	4865
+86	Grünes Haus	Untergärtenweg 1	Hattersheim am Main	709	4865		www.gruenes-haus-hattersheim.de
+52				709	4872
+50			Hattersheim am Main	683	4912
+36				681	4912
+36				655	4921
+64	Tierpark Hattersheim			676	4932			Immer offen
+23	Nink			821	421			Mo–Fr 8:00–11:30
+55	Rheinblick Golf Course			775	1627
+67	Steinkopf			754	1890
+36				833	1999
+38,42	Tennis Academy.			763	2121
+45				789	2127
+59	Henkell-Kunsteisbahn			775	2132		www.mattiaqua.de/freizeit/henkell-kunsteisbahn/
+40	Frei- und Hallenbad Kleinfeldchen	Hollerbornstraße 9	Wiesbaden	788	2144		www.mattiaqua.de/baeder/kleinfeldchen/	Mo, Di, Do, Fr 7:00–21:45; Sa 10:00–18:00; So 8:00–10:00, 14:00–18:00
+46				806	2145
+40	Kleinfeldchen Hallenbad	Hollerbornstraße 9	Wiesbaden	787	2146		www.mattiaqua.de/baeder/kleinfeldchen
+36				803	2147
+6	AUGENHEILZENTRUM Im Rad			767	2157	0611 47323	augenheilzentrum.de/kontakt	Mo, Di, Do 8:00–16:30; Mi 8:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+38	Turnerbund Wiesbaden (TBW)	Kurt-Schumacher-Ring		796	2197
+78	Kinder- & Jugendgalerie			775	2197
+39	Peter-Schick-Hallen			797	2197
+45				843	2201
+39	Leibniz-Diltheyhalle			843	2208
+44				760	2209
+39	Sporthalle am Elsässer Platz	Klarenthaler Straße 28	Wiesbaden	800	2211
+38,39	Nordwest Sportanlage			842	2212
+31	Ruean Thai Massage			824	2232	0611 7244119		Mo–Fr 10:00–20:00; Sa 10:00–18:00
+4	Dr. Wulf Schwerdtfeger			754	2233			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+49	Cave 2000	Blücherstraße 46	Wiesbaden	804	2238	017622837205	cave2000.blogspot.com
+34	Yogaraum Wiesbaden			792	2259	0611 5900377	http://www.yogaraum-wiesbaden.de
+31	Montra Thai Massage			778	2266			Mo–Sa 10:00–19:00
+72	Stadtteilbibliothek Westend	Blücherplatz 1		813	2268			Di 15:00–17:30; Do 15:00–17:30
+24	Krankengymnastik			782	2270
+44				808	2271
+45				809	2273
+0	Hausarztpraxis am Blücherplatz	Blücherplatz 2		806	2277	0611 407171	www.hausarztpraxis-bluecherplatz.de	Mo 8:00–12:00, 15:00–18:00; Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+26	Die Praxis Ergothetapie			806	2277			Termine nach Vereinbarung
+15,17	Dr. Thomas Weinandi Neurologie	Blücherplatz 2		806	2277	0611 9003890	www.neurologiepraxis-wiesbaden.de	Mo–Di, Do 9:00–12:30, 13:00–17:00; Mi, Fr 9:00–12:30
+3	Gynäkologin Dr. Paola Sina	Blücherplatz 2		806	2278	0611 404323	www.praxis-sina.de
+23	Dr. Sera Krieger	An der Ringkirche 1	Wiesbaden	776	2293	0611 440843	www.dr-sera-krieger.de/hausarzt-wiesbaden.html	Mo, Di, Mi 9:00–12:00; Do 15:00–19:00; Fr 10:00–13:00; Sa, So, Feiertag zu
+7	HNO-Praxis An der Ringkirche	An der Ringkirche 4	Wiesbaden	768	2293	0611 443424	hno-ringkirche.de	Mo, Di, Do 8:00–16:30; Mi 8:00–14:30; Fr 8:00–14:30; Sa, So, Feiertag zu
+1	Zahnarztpraxis Dr. Bernd Henrich	Bismarckring 18	Wiesbaden	800	2293	0611 440019	www.zahnundlachen.de	Mo–Di 8:00–17:00, Mi 8:00–20:00, Do 8:00–17:00, Fr 8:00–13:00
+81	cccwi	Sedanplatz 7	Wiesbaden	832	2295		www.cccwi.de	Di ab 19:00
+1	Dr. Beatrix Turner-Schubert			785	2296	0611 442228	http://www.dr-turner.de
+39	Turnhalle Riederbergschule			849	2299
+38	Kneipp-Verein Wiesbaden e.V.	Bismarckring 3	Wiesbaden	788	2301	0611 370705	www.kneipp-wiesbaden.de	Mo 10:00–11:30, Mi 16:30–18:00
+73	Stage Ahead. The School for Popular Music	Bismarckring 3	Wiesbaden	787	2301	0611 3086196	stage-ahead.de
+30	Heilpraktiker			781	2302
+80	Arcaden	Bleichstraße 45	Wiesbaden	807	2304
+72	Bibliothek Wiesbaden Business School		Wiesbaden	799	2305	0611 94953133		Mo–Fr 8:30–20:00, Sa 9:00–19:00
+87	Kubis e.V. für Kultur, Bildung und Sozialmanagement	Wellritzstraße 49	Wiesbaden	827	2308	0611 7247963	www.kubis-wiesbaden.de
+44				799	2310
+28	Dipl.-Psych. Maria Zia	Adelheidstraße 103	Wiesbaden	758	2313	0611 88000544
+31	Five Elephants Thai-Massage	Zimmermannstraße 9	Wiesbaden	795	2315	0611 45049627	www.five-elephants.de	Mo–Sa 10:00–20:00; Feiertag zu
+1	Zahnarztpraxis Dr. Zahnarztpraxis Dr. Hofmann & Kollegen	Adelheidstraße 92	Wiesbaden	755	2318	0611 374653	www.zahnarzt-hofmann-wiesbaden.de	Mo–Do 8:00–12:00, 13:00–18:00; Mi 8:00–12:30, 13:30–16:00; Fr 8:00–13:00
+73	Hinterhof-Palazzo	Walramstraße 35	Wiesbaden	835	2319	0611 403464
+66	Frauen Museum Wiesbaden	Wörthstraße 5	Wiesbaden	781	2321	0611 3081763	www.frauenmuseum-wiesbaden.de	Mi–Do 12:00–17:00; Sa–So 12:00–17:00
+5	Dermatologie Wiesbaden - Prof. Dr. Markus Meissner	Rheinstraße 103	Wiesbaden	776	2322			Mo, Di, Do 8:00–13:00, 14:00–18:00 offen, Mi, Fr 8:00–13:00 offen; Feiertag zu
+31	Wanlai's Traditionelle Thai Massage	Wörthstraße 3		782	2324	0611 6097622		Mo–Sa 10:00–19:00
+78	Kunstwerkstatt Wiesbaden			769	2326		www.kunstwerkstatt-wiesbaden.de
+38	TuS Eintracht Wiesbaden J.P.	Hellmundstraße 25	Wiesbaden	812	2332	0611 407922	eintracht-wiesbaden.de	Mo 17:00–19:00, Do 17:00–19:00
+79	Wiesbaden Performing Arts Center	Hellmundstraße 33	Wiesbaden	818	2335	0611 71028811	www.wiesbaden-performing-arts-center.org
+38,35	Golding Boxing Club Wiesbaden e.V.	Hellmundstraße 13	Wiesbaden	802	2335	0162 9041307	golden-boxing-gym.com/Startseite/
+86	Wellritzhof Kinder- und Jugendzentrum	Wellritzstraße 21	Wiesbaden	831	2336		www.wiesbaden.de/leben-in-wiesbaden/gesellschaft/jugend/content/kijuz-westend-kinder.php	Mo 14:00–17:00; Di 16:00–18:00; Mi 15:00–18:00; Do 15:00–17:00; Fr 15:00–18:00
+87	Kolping Wiesbaden Zentral	Dotzheimer Straße 26A	Wiesbaden	780	2336	0611 36009797	www.kolping-wiesbaden.de
+24	Saif Physio	Dotzheimer Straße 20	Wiesbaden	784	2339	0611 1575108	www.saif-physio.de/index.html
+1	Zahnarzt Hagen Richter	Rheinstraße 86	Wiesbaden	772	2340	0611 9010956	http://zahnarzt-hagen-richter.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+75	Lalit Tanzstudio	Schwalbacher Straße 36	Wiesbaden	816	2354	0611 523255	lalit-tanzstudio.de	Mo–Fr 15:00–18:00
+39	Halle am Platz der Deutschen Einheit			805	2354
+1	Zahnarzt Erich P. Murmann	Schwalbacher Straße 38-42	Wiesbaden	822	2356
+23	Medical Point	Schwalbacher Straße 38-42	Wiesbaden	821	2356
+1	Dr. Ingeborg Aurich			773	2357			Sprechstunden nach Vereinbarung
+0	Dr. Cengiz Güler & Kollegen	Schwalbacher Straße 28	Wiesbaden	806	2359	0611440700	www.drgueler.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+1	MICA Zahnarztpraxis für Kinder und Jugendliche - Dr. Melek Ince	Schwalbacher Straße 26		804	2360	0611 16889431	http://zahn-mica.de	Mo 8:30–13:00, 14:00–18:00; Di 8:30–16:00; Mi 8:30–16:00; Do 13:35–18:00; Fr 8:30–16:00
+86	Jugend-Info-Zentrum	Schwalbacher Straße 6	Wiesbaden	781	2363	0611 318300	www.jiz-wiesbaden.de	Mo–Fr 13:00–18:00, Sa 13:00–16:00
+79	Akzent Theater	Rheinstraße 60	Wiesbaden	773	2365	0611 9749 3055	akzent-theater.de
+79	Wartburg			821	2366
+31	Yings Thaimassage			819	2367			Mo–Fr 10:00–20:00; Sa 10:00–18:00
+19,5	Ärzte- und Laserzentrum	Friedrichstraße 57	Wiesbaden	803	2368	0611 3601022
+1	Zahnarztpraxis Dr. Alexander Engel	Rheinstraße 59	Wiesbaden	778	2369	0611 306869	www.dr-alexander-engel.de	Mo 8:00–14:00, Di 8:30–20:00, Mi 8:00–14:00, Do 8:30–30:00, Fr 8:00–14:00
+45				846	2370
+75	OAD	Oranienstraße 22	Wiesbaden	756	2372		www.openaerial.dance
+38	VC Wiesbaden	Kleine Schwalbacher Straße 7	Wiesbaden	817	2373		www.vc-wiesbaden.de
+72	Mauritius-Mediathek mit Stadt- und Musikbibliothek Wiesbaden sowie Medienzentrum	Hochstättenstraße 6-10	Wiesbaden	826	2373	0611 312381	http://www.wiesbaden.de/kultur/bibliotheken/stadtbibliotheken/index.php	Di–Fr 10:00–18:00; Sa 10:00–14:00
+72	Hochschul- und Landesbibliothek Wiesbaden	Rheinstraße 55-57	Wiesbaden	779	2375	0611 94951820	www.hs-rm.de/de/service/hochschul-und-landesbibliothek/	Mo–So 10:00–22:00
+78	Kulturstätte Monta			848	2377		www.kulturstaette-montabaur.de
+23	Dr. med. Ursula Nickel			772	2377			Mo, Mi 9:00–13:00; Di, Do 15:00–19:00
+26	Ergotherapiepraxis Epione Herget & Wegeleben GbR			794	2379
+1	Gemeinschaftspraxis Jens Lehmann, Anna Becker, Matthias Becker	Kleine Schwalbacher Straße 2	Wiesbaden	815	2379	0611 304674	http://pfeifenhaus-docs.de/startseite.html	Nach Vereinbarung
+5	Hautzentrum Dres. med. Broichmann/Jetter	Kirchgasse 42-44	Wiesbaden	809	2379	0611 305110	www.hautcentrum-wiesbaden.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–13:00
+1	Art Dental Wiesbaden	Kirchgasse 58	Wiesbaden	817	2380	0611 303601	www.zahnarzt-wiesbaden.eu	Mo–Do 8:00–13:00, 13:45–18:15
+33	ActivSports	Moritzstraße 5	Wiesbaden	771	2382	0611 378221	www.activ-fitness-deutschland.de/wiesbaden.html	Mo, Mi, Fr 9:00–22:00, Sa 10:00–19:00, So 11:00–19:00, Di, Do 7:00–22:00
+15	Praxis Osman	Friedrichstraße 40	Wiesbaden	802	2382	0611 4506840	praxis-osman.de	Mo, Di, Mi, Do 10:00–17:00; Fr, Sa, So, Feiertag zu
+34,33	Yoga Stern			804	2385
+80	Apollo Kinocenter	Moritzstraße 6	Wiesbaden	770	2386		www.cineplex.de/kino/home/city53/
+6	Dr.Med.Ursula G. Häfner-Junior			779	2388
+3	Dr.Med.I. Feredoaru			780	2390			Mo 8:30–12:00, 14:30–18:00; Di 8:30–12:00, 14:30–19:00; Do 7:30–12:00, 14:30–17:00; Fr 8:30–15:00
+27	Adelheid Ewen			779	2390
+75	TS Dance Line	Luisenstraße 35	Wiesbaden	794	2391		www.danceonline.de	Mo–Fr 16:00–21:30; Sa 11:30–16:00
+33	FITSEVENELEVEN	Friedrichstraße 34-36	Wiesbaden	802	2392
+0	Praxis Dr.Frank Jaschke	Friedrichstraße 34	Wiesbaden	802	2393	0611 601516	dr-jaschke.de	Mo, Di, Do 8:00–13:00, 15:00–19:00; Mi, Fr 8:00–13:00
+0	Gemeinschaftspraxis Sommerbrodt & Kollegen	Friedrichstraße 34-36	Wiesbaden	802	2393	0611 30 07 79	www.sommerbrodt.de	Mo, Di, Do 8:00–13:00, 15:00–17:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+6	LZW LaserZentrumWiesbaden Privatklinik für Sehkorrekturen			802	2393			Nach Vereinbarung
+6	Fachärztin für Augenheilkunde Dr. med. Beate Steinhorst			801	2393
+7,19	PRAXIS AM SCHLOSSPLATZ	Marktstraße 32	Wiesbaden	825	2395	0611 372210	www.praxis-schlossplatz.de	Mo, Di, Mi, Fr 8:00–13:00, Mo, Di, Do 15:00–18:00; Feiertag zu
+6	Augenarzt Dr.med. Marcus Herr	Langgasse 13	Wiesbaden	835	2395	0611 374022
+40	Kaiser-Friedrich-Therme			849	2396
+8	Otto Müller	Friedrichstraße 39	Wiesbaden	805	2397			Mo–Fr 9:00–13:00, 14:00–18:00
+31	Thai Massage			763	2398
+10,0	Internistin und Hausärztin Dr. Kilburg	Neugasse 11	Wiesbaden	813	2398	0611 36082084	http://www.dr-kilburg.de/Start.html	Mo–Fr 8:00–13:00, Di 14:00–16:45, Do 14:00–18:15
+1	Zahnarztpraxis Heike Treppschuh	Neugasse 11	Wiesbaden	813	2398	0611 301677	www.zahnarztpraxis-treppschuh.de/praxis/	Termine nach Vereinbarung, Tel. 0611–301677
+0	Hausärztin Wiesbaden Sara Prengel-Baumgartner, Fachärztin für Allgemeinmedizin	Neugasse 9	Wiesbaden	812	2398
+15,16,17	Dr. Grabow Neurologe Psychiatrie	Langgasse 25	Wiesbaden	843	2401	0611 302778		Mo, Di 9:00–12:00, Mi 9:00–12:00, Do 9:00–12:00, 15:00–18:00, Fr 9:00–12:00, Mo, Di 15:00–17:00
+28	Psychotherapeutische Praxisgemeimschaft am Luisenplatz			782	2403
+30	Ammaji’s Ayurveda Zentrum	Adolfsallee 10	Wiesbaden	754	2405	0611 6898161	www.wiesbaden-ayurveda-massage.de	Mo–Fr 9:00–20:00, Sa 9:00–15:00
+30	Fiona Hunter			763	2406	0611 5808983	www.fiona-hunter.de
+2	Kieferorthopädische Fachpraxis für unsichtbare Zahnkorrekturen Dr. med. dent. Christian …			781	2407
+35	Tai Chi Schule Wiesbaden			764	2407	0611 1721065	http://www.tai-chi-wiesbaden.de
+35	Aikido Dojo Wiesbaden e.V.			764	2407	0611 14748450	http://www.adw-ev.de
+1	Dr. med. dent. Bettina Seidel MSc Zahnärztin Master of Science für …			781	2408
+24	Physiotherapeutische Fachpraxis für Kiefergelenkserkrankungen Dr. rer. nat. Nicola A. …			781	2408
+8	Ortho-Nova			805	2409			Mo–Do 9:00–14:00, Mo–Do 15:00–18:00, Fr 9:00–14:00
+61	Wiesbadener Billardclub 1952 e.V.			767	2409	0611 502544	http://www.billardclub-wiesbaden.de	Mo–Fr ab 18:00; Di zu; Do zu
+79	Galli Theater			766	2409	0611 3418999	galli-wiesbaden.de
+28	Bachmann			766	2410	0611 36085683
+1	Dr. Thomas Schneucker	Goldgasse 1-3		839	2412	0611 309030
+1	Zahngenial	Goldgasse 2		837	2415	0611 3413410
+10	Holger Michaelsen			760	2415	0611 371963		Mo, Di 9:00–12:00, 15:00–17:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 9:00–12:00, 14:00–16:00
+1	Andreas Stein			764	2415	0611 3075353	www.dr-a-stein.de	Mo–Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00
+31	Massage Maniya			795	2420			Mo–Fr 10:00–19:00; Sa 11:00–18:00
+23	CMC City Medical Center			783	2420		www.city-arbeitsmedizin.de/home.html
+28	Institut für Kognitive Verhaltenstherapie Hessen	Bahnhofstraße 27-33	Wiesbaden	772	2421	0611 447 692 00	http://www.ikvt.de
+23	Hans-Joachim Krause			775	2421	0611 372210		Mo, Di 7:30–11:00, 14:30–18:00; Do 7:30–11:00, 14:15–18:00; Fr 7:30–11:00, 14:15–17:00
+1	Gundi Ullrich			774	2421	0611 303290
+10,0	Yvonne Heldmann			774	2421	0611 372444		Sprechstunden nach Vereinbarung
+4	Kinderärztin Dr. Seyyedi			781	2421
+28	Gemeinschaftspraxis Heike & Kai Born	Bahnhofstraße 27-33	Wiesbaden	769	2421	0611 447 692 02	http://www.born-psychotherapie.de
+39	Wu-Te			767	2422	0611 9259696	www.wute.de
+1	Otto Erdbrink			764	2422	0611 9100151	http://www.erdbrink.de	Mo–Do 8:00–12:30, 14:30–18:00; Mi 8:00–12:30; Fr 8:00–12:30, 14:30–17:00
+23	Juvital Medical Center			764	2422	0611 301215	http://www.juvital.de
+10	Siegfried Suda, Claudia Scheidt			756	2423	0611 305425	www.internist-wiesbaden.de	Mo, Do 10:00–12:00, 16:00–18:00; Di–Fr 10:00–12:00
+32	Praxis Hebamme König			760	2423	0611 4504703
+4	Dr. med. Rehbein & Dr. med. v. Stuckrad-Barre	Bahnhofstraße 45	Wiesbaden	756	2424	0611 372211		Mo–Do 8:30–12:00, 14:00–17:00; Mi, Fr 8:30–12:00
+19,17	Darko Milat			756	2425	0611 4504871	http://www.milat.de	Mo–Fr 9:00–12:00; Di, Do 9:00–12:00, 16:00–18:00
+23	Allergiezentrum Wiesbaden			840	2426
+17	Urologie Dr. Magnus Volk	An den Quellen 1	Wiesbaden	832	2427
+6	Augenzentrum an den Quellen	An den Quellen 1		833	2429	0611 304437
+66	Stadtmuseum am Markt	Marktplatz	Wiesbaden	815	2430		www.wiesbaden.de/microsite/sam	Di, Mi, Fr–So 11:00–17:00; Do 11:00–20:00; Mo zu
+0	Zimmer-Propst	Bahnhofstraße 34	Wiesbaden	761	2432	0611 47616	www.praxis-zimmer-probst.de	Mo–Fr 8:30–12:00, Do 15:00–19:00
+23	Radiomed	Friedrichstraße 12	Wiesbaden	804	2433	0611 900170	radiomed-praxis.de	Mo–Di 8:00–17:00; Mi 8:00–15:00; Do 8:00–17:00; Fr 8:00–16:00; Feiertag zu
+11	Kardiologische Gemeinschaftspraxis Burgstraße	Burgstraße 6-8	Wiesbaden	835	2435	0611 335990	http://kardio-wiesbaden.de/page/	Mo–Fr 8:00–16:00
+80	Caligari	Marktplatz 9	Wiesbaden	822	2436		www.wiesbaden.de/caligari	Mo–So, Feiertag 17:00–20:30; 15. Jul–22. Aug zu
+23	Schlaflabor Wiesbaden			839	2437
+19	Prof. Dr. med. Dr. med. dent. Felix P. Koch			816	2438
+31	Calm Traditionelle Thailändische Massage Wiesbaden	Friedrichstraße 8	Wiesbaden	805	2438	0611 98715924	www.calmspawiesbaden.de	Mo–Sa 10:00–20:00
+23	Gastro-Praxis Wiesbaden	Rheinstraße 19		782	2441
+24,15	Therapie Kompetenzzentrum Weiten	Marktplatz 13	Wiesbaden	828	2441	0611 1705 999 9	www.therapie-wiesbaden.de	Mo–Fr 7:00–20:00; Feiertag zu
+1	MKG Wiesbaden Gemeinschaftspraxis	Friedrichstraße 6	Wiesbaden	805	2441	0611 3083834		Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+75	Tanzschule Weber			823	2443
+10,0	Praxis am Museum	Rheinstraße 17-21	Wiesbaden	782	2443	0611 8809330	http://www.praxisammuseum.de
+33	FitSevenEleven Women			832	2444			Mo–Fr 6:00–23:00; Feiertag, Sa, So 8:00–22:00
+23	Gelenkzentrum Rhein-Main			817	2446		gelenkzentrum-rheinmain.de	Mo–Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+4	Dr. med. Songül Föllmer			800	2448	0611 301837		Mo–Fr 8:00–12:00, 14:00–18:00; Mi 8:00–14:00
+17	Urologen an der rue			785	2448	0611306314	www.urologen-an-der-rue.de	Mi, Fr 8:30–13:30; Mo–Di, Do 8:30–13:30, 16:00–18:00
+66	Museum Reinhard Ernst	Wilhelmstraße 1	Wiesbaden	785	2459		www.museum-re.de	Di, Do, Fr, Sa, So 12:00–18:00; Mi 12:00–20:00
+79	Hessisches Staatstheater	Christian-Zais-Straße 3	Wiesbaden	838	2460		http://www.staatstheater-wiesbaden.de
+6	Augenärzte Elborg	Christian-Zais-Straße 3		841	2461	0611 372645
+79	Kleines Haus			841	2462
+79	Studio			841	2462
+66	Museum Wiesbaden	Friedrich-Ebert-Allee 2	Wiesbaden	775	2462		www.museum-wiesbaden.de	Mo zu; Di, Do 10:00–20:00; Mi, Fr–So 10:00–17:00
+1	Praxis am Kureck			792	2463	0611 990370	praxis-am-kureck.de	Mo–Do 7:00–21:00; Fr 7:00–18:30; Sa 9:00–16:30
+36				809	2473
+14,10	endokrinologikum	Paulinenstraße 4	Wiesbaden	808	2475		www.endokrinologikum-wiesbaden.de	Mo–Fr 8:00–12:30; Mo, Di, Do 14:00–17:00
+17	Dr. med. Udo R. Bermes	Rheinstraße 4	Wiesbaden	780	2484		http://www.maennermediziner.de
+57	Bootsverleih Schmitz			849	2489	01522 6213899	kurhaus.wiesbaden.de/kurpark/erholung-freizeit
+53	City Bowling	Frankfurter Straße 30	Wiesbaden	772	2510
+23	Medicum	Langenbeckplatz 2	Wiesbaden	755	2543		www.medicum-wiesbaden.de
+22	Sankt-Josefs-Hospital	Beethovenstraße 20	Wiesbaden	764	2545	0611 177 0	www.joho.de
+45				826	2746
+45				793	2778
+4	Kinderärzte Dr. Mirgel und Schlee-Böckh	Hügelstraße 6	Wiesbaden	839	2783	0611 560000		Mo–Di, Do 9:00–17:00; Mi 9:00–12:00; Feiertag zu; Fr 9:00–16:00
+72	Stadtteilbibliothek			792	2803
+1	Zahnarztpraxis Gheorghiu	Poststraße 34	Wiesbaden	835	2814
+73	Musikschule Hornung			835	2829	06115000600
+33	Bewegend - einfach Frau sein	Raiffeisenstraße 28	Wiesbaden	843	2835	0611 97155917	www.bewegend-sein.de
+31	Arunee’s Thaimassage und Fusspflege	Raiffeisenstraße 1a	Wiesbaden	824	2843	0611 88043954	thaimassageportal.de/hessen/wiesbaden/arunees-thaimassage-und-fusspflege-wiesbaden/	Mo–Fr 9:00–18:00
+87	Kleintierzuchtverein Bierstadt			782	2858
+1	Zahnarztpraxis Nassauer	Ländchenweg 2a	Wiesbaden	810	2872
+28	Bernd Wulf - Psychotherapeutische Praxis	Am Wiesenhang 8	Wiesbaden	814	3237		berndwulf.de
+79	Scheunentheater Igstadt	Altmünsterstraße 8	Igstadt	825	3284		www.wiesbaden.de/kultur/kultur-erleben/theater/scheunentheater
+39	Sporthalle Igstadt	Hauptstraße 15	Wiesbaden	794	3292
+1	Petra Achenbach			817	3294	0611 5315215
+39	Hans-Jürgen Portmann Halle	Am Alten Weinberg 48	Wiesbaden	843	3632
+38,42	Vereinsheim Tennisclub am Pfingstborn	Pfingstbornstraße 22-24	Wiesbaden	840	3733
+39	Zollhof			782	3916
+38	Grill Hütte	Schloßstraße 27 B	Hofheim am Taunus	792	4155			Immer offen
+45	Basketball			778	4172
+41,45,46,33,47	Sportpark Heide	Schloßstraße 72	Hofheim am Taunus	788	4182			Mo–So 7:00–22:00
+42	Tennishalle	Schloßstraße 70	Hofheim am Taunus	774	4195
+38,41	FC 1957 Marxheim e.V.	Schloßstraße 72c	Hofheim am Taunus	780	4205	0176 31341338	fcmarxheim.de	Immer offen
+42	Hofheimer Tennis-Club e. V.			808	4296
+87	Pfadfinder Hofheim (VCP)	Herderstraße 25a	Hofheim am Taunus	787	4346		www.vcphofheim.de
+0	Dr.med.Oster			760	4372
+0	Dr. med. Dieter Löhndorf	Rheingaustraße 89	Hofheim am Taunus	750	4375			Mo, Do 9:00–12:00, 16:00–19:00; Di 9:00–12:00, 16:00–18:00; Mi 9:00–12:00; Fr 9:00–11:30; Feiertag zu
+1	Zahnmedizin Hofheim			772	4375
+45				769	4438
+86	Familientreff Hofheim	Hattersheimer Straße 1	Hofheim am Taunus	846	4454		www.familientreff-hofheim.de
+44				771	4454
+73	Musikschule Hofheim	Hattersheimer Straße 1	Hofheim am Taunus	845	4455			Mo–Do 9:00–13:00, 14:30–16:00
+52				846	4474
+44				843	4480
+45				779	4487
+16	Gemeinschaftspraxis Main-Taunus für Psychiatrie			790	4491	06192 2002023	www.gp-mt.de
+7	HNO Hofheim			790	4491	06192 965555	www.hno-hofheim.de
+50	Skatepark			792	4505
+44				844	4510
+79	ShowSpielhaus	Hattersheimer Straße 31	Hofheim am Taunus	825	4548
+56	Reit- und Fahrverein Kriftel			796	4553		www.rufkriftel.de
+33	Vital Center Kriftel GmbH	Kapellenstraße 48	Kriftel	818	4573	06192 9562144	www.vitalcenter-kriftel.de	Mo–Fr 9:00–21:30; Sa–So 9:00–17:00
+39	Konrad-Adenauer-Halle			778	4576
+36				817	4599
+44				823	4614
+24,25	Osteopathie Am Freizeitpark	Am Freizeitpark 5	Kriftel	796	4615	06192 9616777	www.osteopathie-freizeitpark.com
+40	Parkbad			825	4615			Mo 8:00–20:00; Di 10:00–20:00, Mi–Fr 8:00–20:00, Sa 8:00–21:00, So 8:00–20:00
+66	Heimatmuseum Kriftel	Schulstraße 2	Kriftel	832	4641		www.kriftel.de/kultur-freizeit/gesellschaft-kultur/heimatmuseum/	1. So im Monat 10:00–12:00; nach telefonischer Absprache
+1	Oliver Spindler			848	4704
+72	Gemeindebücherei Kriftel			825	4755			Di–Do 15:00–18:00; Fr 10:00–12:00
+44				831	4778
+46				756	4796
+30	Praxis Suzanne Beck			760	4946	06190 9262694	www.wegdernatur.de
+86	Bürgerhaus	Feldstraße	Schlangenbad	884	150			Muss/Kann bei der Gemeinde gebucht werden.
+40	Thermal-Freibad			923	968
+22	Oberberg Parkklinik Wiesbaden Schlangenbad	Rheingauer Straße 47	Schlangenbad	934	984	06129 1819260	oberbergkliniken.de/fachkliniken/oberberg-parkklinik-wiesbaden-schlangenbad
+67	An der schönen Aussicht			896	1004
+24	Praxis für ganzheitliche Bewegungstherapie			937	1007	06124 7249960
+30	Novosana Naturheilpraxis			930	1014	06129 489650	http://www.novosana.de
+10	Faust-Tinnefeldt			930	1014	06129 502885
+31	Jasmin			930	1015	06129 4896123		Di–Fr 10:00–12:00, 13:00–19:00; Sa 10:00–16:00
+10	Wolfgang Valentin			929	1015	06129 8142
+10	Birgit Birkhölzer			930	1015	06129 8142		Mo, Fr 9:00–11:00, 16:00–18:00; Di–Do 9:00–11:00
+40	Aeskulap Therme	Rheingauer Straße 18	Schlangenbad	936	1017	06129 4858	http://staatsbad.schlangenbad.de/thermalbaeder.html	Mo, Mi, Fr 11:00–21:00; Di, Do 11:00–18:00; Sa, So 9:00–21:00
+1	Petry	Mühlstraße 22	Schlangenbad	938	1038	06129 502277		Mo, Mi 8:30–12:30, 14:30–18:00; Di, Do 11:00–19:00; Fr 9:00–16:00
+26	Praxis für Ergotherapie Claudia Kirchner	Mühlstraße 13	Schlangenbad	926	1045	06129 502 23 40		Nach Vereinbarung
+10,18,12	Praxis Schlangenbad			928	1046	06129 2403	www.praxis-schlangenbad.de	Mo–Fr 8:00–13:00
+30	Praxis für Gesund-Sein	Mühlstraße 6	Schlangenbad	917	1051	06129 502223	http://www.brigitte-hahl.de
+67	Pavillon am Wilhelmsfelsen			940	1078
+1	Zahnarztpraxis Georgenborn			886	1199	06129 8300
+79	Junge Bühne	Mainstraße 34	Georgenborn	886	1210		guckkasten.de
+60	Nationales olympisches und paralympisches Trainingszentrum für Schieß- und Bogensport	Lahnstraße 120	Wiesbaden	934	1949
+87	Queeres Zentrum Wiesbaden	Bornhofenweg 7a	Wiesbaden	937	2166	0611 36083442	qzwi.de	Mo, Fr 12:00–18:00
+45				864	2172
+44				919	2177
+41,42	FTW 1896	Lahnstraße 35	Wiesbaden	879	2186		http://www.ftw1896.com
+1	Eichenlaub			863	2201
+52				905	2253
+1	Zahnarztpraxis Gyapong	Emser Straße 75	Wiesbaden	858	2257			Nach Vereinbarung
+66	Museum Nerobergbahn			948	2258			Während der Betriebszeiten der Nerobergbahn
+45				896	2260
+44				874	2295
+50				895	2322
+44				901	2322
+45				901	2325
+79	Thalhaus Theater	Nerotal 18	Wiesbaden	925	2337		www.thalhaus.de
+31	SPAOASE FASZIEN MASSAGE			869	2362			Keine festen Öffnungszeiten. Massagen nur mit Termin. Terminvereinbarung tel. 0611–89056744 oder online www.spaoase.com
+75	Ayouva Island			871	2365
+79	Kammerspiele Wiesbaden	Lehrstraße 6	Wiesbaden	869	2393		www.kammerspiele-wiesbaden.de
+0	Medici / Dr. med. Christian Leistner			893	2395
+16	Dr. med. Günter Storch			893	2396
+3	Dr. Daniela Wunderlich			892	2396
+78	kuenstlerhaus43			857	2398
+78	Walhalla im Exil	Nerostraße 24	Wiesbaden	876	2403		www.walhalla-im-exil.de
+16	Kinder- und Jugendpsychiatrische Praxis Dr. Rossol	Langgasse 42	Wiesbaden	850	2405	0611 98720989	www.hilfe-fuer-euch.de
+23	Venenzentrum Wiesbaden	Taunusstraße 37	Wiesbaden	883	2410		www.venenzentrum-wiesbaden.de
+0	Dr. Bauer			878	2412			Mo 10:00–12:00, 15:00–17:30; Di, Mi 8:00–12:00, 15:00–17:30; Do 8:00–14:00
+78	Kulturpalast	Saalgasse 36	Wiesbaden	867	2414		www.kulturpalast-wiesbaden.de
+33,34	Studio Pilates international	Taunusstraße 13	Wiesbaden	874	2423
+79	Theater im Pariser Hof			853	2427	0611 44764644	www.theaterimpariserhof.de
+33	Körperformen	Taunusstraße 7	Wiesbaden	869	2431	061133479614	www.koerperformen-wiesbaden.de	Mo, Di 9:00–20:00; Mi 9:00–18:00; Do 9:00–20:00; Fr 10:00–20:00; Sa 10:00–16:00
+35,33,34	Pilatesstudio Wiesbaden			860	2437	0611 94692742	http://pilatesstudio-wiesbaden.de
+1	Zahnärzte am Kurhaus	Wilhelmstraße 60	Wiesbaden	857	2441
+39	Robert-Schumann-Schule			918	2489
+23	DRK Gesundheitszentrum Wiesbaden	Schöne Aussicht 41	Wiesbaden	870	2497			Kein Publikumsverkehr
+1	Zahnarzt Podhraski	Sonnenberger Straße 40	Wiesbaden	856	2523	0611 598165		Mo, Mi, Do 8:00–13:00, Mo, Mi, Do 15:00–18:00, Di, Fr 8:00–14:00
+1	Praxis am Sonnenberg			862	2556	061198828804	praxis-am-sonnenberg.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+42	Tennisclub Blau-Weiss	Parkstraße 42a	Wiesbaden	866	2593		www.tennis-wiesbaden.de
+40	Thermalbad Aukammtal	Leibnizstraße 7	Wiesbaden	890	2635		www.wiesbaden.de/microsite/mattiaqua/thermalbad-aukammtal/index.php	Feiertag, Mo–So 8:00–21:30
+40	Außenpool Saunabereich			892	2643
+19	Klinik am Sonnenberg	Leibnizstraße 19	Wiesbaden	909	2651	0611 1858 0	klinikamsonnenberg.de
+22	MEDIAN Rehazentrum Wiesbaden-Sonnenberg	Leibnizstraße 23	Wiesbaden	915	2662	0611 5750	www.median-kliniken.de/de/median-klaus-miehlke-klinik-wiesbaden/
+22	DKD HELIOS Klinik Wiesbaden	Aukammallee 33	Wiesbaden	866	2699	0611 577 0	www.helios-gesundheit.de/kliniken/wiesbaden-dkd/
+22	Wilhelm Fresenius Klinik	Aukammallee 39	Wiesbaden	874	2747	0611 436161
+45				934	2747
+22	Median Klinik NRZ Wiesbaden	Aukammallee 39		875	2747
+45				902	2767
+60	Schützenverein Wiesbaden Bierstadt e. V.	Nauroder Straße 52	Wiesbaden	879	2808
+1	Zahnarztpraxis Dr. Grocholski		Wiesbaden	884	2856			Mo 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 13:30–19:00; Mi 8:00–12:00, 13:30–17:00; Do 8:00–12:00, 13:30–18:00; Fr 7:30–14:00
+45				851	3638
+44				863	3757
+56	Laurentiushof			948	3962
+67	Blick in die Ebene			945	4043
+33	Sportstudio Kornblum	Lorsbacher Straße 56a	Hofheim am Taunus	914	4303		gesundheitszentrum-kornblum.de
+41	Soccer Park Hofheim	Lorsbacher Straße 58	Hofheim am Taunus	922	4307	06192 9519440	www.soccerpark-taunus-hills.de
+1,2	Montserrat Wechs			867	4402
+29	Fußpflegepraxis Razi			859	4412
+1	Dr.med.dent. Corinna Gasparini			854	4418
+23	Ärztezentrum Wilhelmstraße	Wilhelmstraße 2a	Hofheim am Taunus	860	4425		aerztezentrum-wilhelmstrasse.de
+44				879	4425
+33	FITSEVENELEVEN	Lorsbacher Straße 1a	Hofheim am Taunus	852	4427			Mo–Fr 6:00–23:00; Feiertag, Sa, So 8:00–22:00
+6	Görlitz / von Langenthal			865	4436			Termine nach Vereinbarung
+45				915	4437
+31	Laki Thaimassage			888	4447
+31	Kanjana Massage Studio			880	4450	06192 8077122	thaimassage-hofheim.de	Mo–Fr 10:00–18:30; Sa 10:00–16:30
+25	Chiropractic Constable			878	4452			Mo–Fr 8:00–12:00, Di, Do 15:00–19:00
+0,5,3	Jutta Schuster-Mayer, Diana Böhm, Jaana Lenz, Annette Kirchgessner, Nils Bremermann			852	4452
+31	Phensris Massage			875	4454			Mo–Fr 10:00–20:00; Sa 10:00–18:00
+1	Dr. med. dent. Petra Söhngen			855	4455
+22	Krankenhaus Hofheim	Lindenstraße 10	Hofheim am Taunus	903	4457	06192 980	www.kliniken-mtk.de	Immer offen
+0	Michael Irani			917	4459
+21	KfH Nierenzentrum	Friedensstraße 12	Hofheim am Taunus	898	4460	06192 293130	www.kfh.de/hofheim
+86	Jugendheim			871	4461
+86	Haus der Jugend			862	4465
+66	Stadtmuseum Hofheim	Burgstraße 11	Hofheim am Taunus	871	4466		stadtmuseum.hofheim.de	Mo zu; Di 11:00–13:00, 14:00–17:00; Mi–Fr 14:00–17:00; Sa–So 11:00–18:00
+87	Bürgervereinigung Hofheimer Altstadt	Bärengasse 17	Hofheim am Taunus	870	4474		historisches-hofheim.de/Buergervereinigung-Hofheimer-Altstadt-e-V/
+31	Malai			886	4475			Mo–Fr 10:00–20:00; Sa 10:00–16:00
+80	Filmpalast	Chinonplatz 6	Hofheim am Taunus	858	4477		www.filmpalast-hofheim.de
+72	Stadtbücherei Hofheim	Kellereiplatz 2	Hofheim am Taunus	868	4477		stadtbuecherei.hofheim.de	Mo zu; Di, Do, Fr 13:00–18:00; Mi, Sa 9:00–13:00
+53	Kegelbahn			852	4480
+39	TV 1860 Hofheim	Zeilsheimer Straße 2	Hofheim am Taunus	889	4491
+31	Lan Na Thai Massage			888	4510
+16	Kliniken des Main-Taunus-Kreises - Psychiatrische Kliniksambulanz			948	4535		kliniken-mtk.de
+39	Kreissporthalle	Schmelzweg 2-4		860	4553
+39	Sportplatz Zeilsheimer Straße			886	4570
+23	Tagesklinik Hofheim und Ärztezentrum	Reifenberger Straße 6	Hofheim am Taunus	947	4572	06192 5061	www.tagesklinik-hofheim.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+42	Tennisclub Kriftel			868	4575
+33	Body-Fit-Center	Nordring 22	Hofheim am Taunus	938	4611	06192 22262	hofheim.body-fit-center.de	Mo, Mi, Fr 7:00–22:00; Di, Do 9:00–22:00; Sa, So 9:00–18:00; Feiertag 9:00–14:00; 25. Dez, 1. Jan zu
+23	Ärztehaus Kriftel			854	4619
+45				868	4666
+39	Weingartenhalle			874	4674
+1	Zahnzauberland			856	4723	06192 9596781	www.zahnzauberland.de
+10,11	Tu-Linh Wengrzik			937	4945			Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–14:30; Mi, Fr 8:00–13:00
+4	Alexandra Kern			948	4946			Mo–Fr 9:00–13:00, Mo, Di, Do 14:00–18:30
+1	Evrianthi Vassiliou			937	4947			Mo, Di, Do 8:00–13:00, Mo, Do 13:00–18:30, Mi 8:00–14:00, Fr 8:00–13:00, 14:00–16:00
+38,60	Schützenverein 1960 Zeilsheim			903	4991
+50				1012	694
+30	Privatpraxis für Gesund-Sein	Schieferstraße 13	Schlangenbad	1027	782	06129 502223	www.brigitte-hahl.de
+67	Musensitz			951	1018
+66	Mühlenmuseum			1023	1042
+55	Wiesbadener Golf-Club	Chauseehaus 17	Wiesbaden	995	1726	0611 460238	www.wiesbadener-golfclub.de
+67	Fledermäuse			1027	1914
+44				1004	2168
+46				1000	2169
+79	Kultur Dschungel	Unter den Eichen 1		970	2184		kultur-dschungel.de
+67	Speierskopf			1027	2240
+49	Kletterwald Neroberg			992	2314	0611 580 22 46	www.kletterwald-neroberg.de
+40,37	Opelbad	Neroberg 2	Wiesbaden	975	2315
+49	Parcoursübersicht			989	2315
+44				1050	2443
+45				1050	2448
+24	Physiotherapie-Praxis	Marschnerweg 2	Wiesbaden	981	2481	061123861444		Nach Vereinbarung
+1	Zahnarztpraxis Dr Rau			975	2604
+1	Dr. Kostric			1021	2636			Termine nach Vereinbarung
+36				989	2637
+23	Dr. med. Kohl			1020	2651	06119545858	www.praxis-hofgartenplatz.de	Mo 9:00–13:00, 16:00–18:00; Di, Fr 9:00–12:00; Mi 9:00–13:00; Do 9:00–12:00, 17:00–19:00
+23	Dr. T. Lührs			1016	2657
+67	Burgturm Sonnenberg			1031	2658
+39	Sporthalle TSG Sonnenberg	Am Schlossberg 24	Wiesbaden	1035	2663
+74	Sinfonieorchester Rhein-Main e.V.	Graf-Gerlach-Straße 5	Wiesbaden	963	2693		sinfonieorchester-rhein-main.de
+1	Zahnarztparxis R. Rezvan	Fenchelring 25	Wiesbaden	963	2752	0611 23885018	zahnarzt-wiesbaden-rezvan.de	Mo, Fr 8:30–15:00; Di, Do 8:30–12:00, 13:00–18:00; Sa–So zu
+23	Dr. M. A. Scholl			960	2754
+42	Tennisclub am Bingert			1011	2766
+42	Tennisclub Bierstadt			1020	2772
+56	Lindenthaler Hof			1043	2846
+44				984	3096
+66	Heimatmuseum Medenbach			1045	3396
+87	Heimat- und Geschichtsverein Langenhain			1028	3948	06192 928014	www.langenhain.com/hgv	1. So im Monat 15:00–18:00
+66	Heimatmuseum Langenhain			1028	3948		www.langenhain.com/hgv	1. So im Monat 15:00–18:00
+10	Dr.med. Stefan Weier			1032	3954
+1	Warnke			1045	3974
+56	Reiterhof Vietzke	Im Birkenfeld 76	Hofheim am Taunus	979	4016
+39	Wilhelm-Busch-Halle	Sportplatzstraße 11	Hofheim am Taunus	1033	4018
+56	Reiterhof Kettenbach	Im Birkenfeld 78	Hofheim am Taunus	970	4027
+56	Reiterhof Roth			953	4058
+38	Vereinshaus	Lorsbacher Straße 25a	Hofheim am Taunus	968	4265
+39	Wintersportverein Lorsbach			967	4269
+87	Naturfreunde Hofheim			986	4332
+67	Meisterturm			983	4368			Immer offen
+64	Wildgehege			977	4410
+39	Sporthalle Steinbergschule			951	4521
+75,33	Metropol Dance- und Fitnessstudios	Im Langgewann 10	Hofheim am Taunus	960	4548	0172 8169686	www.tscmetropolhofheim.de
+75	Tanzschule Taeschner	Nordring 32	Hofheim am Taunus	955	4609	06192 21 454	tanzschule-taeschner.de
+40	Rhein-Main-Therme	Niederhofheimer Straße 67	Hofheim am Taunus	975	4613		www.rhein-main-therme.de	Mo–So 9:00–22:00
+39	VitaSPA	Niederhofheimer Straße 67	Hofheim am Taunus	975	4613			Mo–So 9:00–21:00
+1	Dr. med. dent. Ernst Puchta			953	4887			Mo, Mi, Do 8:30–12:00, 14:30–18:00; Fr 8:30–12:00
+31	Nittaya's Thaimassage			966	4895			Mo–Fr 10:00–20:00
+66	Heimatmuseum			966	4909		zhgv.de
+86	Nachbarschaftsbüro			970	4927
+23	Kunz	Saalfelder Straße 13	Frankfurt am Main	954	4936	069 364513		Mo, Do 9:00–12:00, 15:00–17:00; Di 9:00–12:00, 14:30–16:00; Mi, Fr 9:00–13:00
+38,60	Wiesbadener Schützengesellschaft 1843 – 1860 e.V.	Schützenhausweg 1	Wiesbaden	1057	1879	0611 46 64 36	wsg-ev.de
+67	Rot- und Damwild			1053	1929
+64	Tier- und Pflanzenpark Fasanerie	Wilfried-Ries-Straße 22	Wiesbaden	1051	1941		www.wiesbaden.de/fasanerie	Apr–Okt 9:00–18:00; Nov–März 9:00–16:00
+67	Wölfe			1069	1965
+67	Blick zur 'Hohen Wurzel'			1050	2278
+36				1110	2396
+36				1066	2437
+38,49	DAV - Deutscher Alpenverein Sektion Wiesbaden	In der Lach 4	Wiesbaden	1135	2739
+39	Turnhalle TuS Heßloch			1117	2974
+45				1110	3356
+42	Medenhalle	Am Medenbach 10	Wiesbaden	1072	3414
+56	Reiterhof Fischer			1105	3632	06198 8220	http://www.reiterhof-fischer.com
+50				1126	3995
+67	Melibocusblick			1080	4199
+38	Vereinsheim	Bornstraße 74	Hofheim am Taunus	1120	4243
+39	Turnhalle Lorsbach	Bornstraße 77	Hofheim am Taunus	1129	4243
+56	Reiterhof Georg	Lorsbacher Straße 66c	Hofheim am Taunus	1105	4282	06192 23212	http://www.reiterhof-georg.de
+55	Hof Hausen vor der Sonne Golf Club		Hofheim am Taunus	1115	4616	06192 2099 0003	http://www.hofhausengolf.de
+63	Modellflugplatz			1123	4682
+66	Alte Schmiede			1209	70
+66	Heimatmuseum			1209	72
+86	Bürgerhaus Langenseifen	Fischbacher Weg 7	Bad Schwalbach	1193	92
+65	Taunus Wunderland	Zur Schanze 1	Schlangenbad	1151	1114		taunuswunderland.de
+36				1209	2686			Immer offen
+44				1236	3216
+69	Meerida	Am Hinkelhaus 1	Wiesbaden-Auringen	1163	3324
+72	Bücherei Wildsachsen			1164	3617			Di 17:00–18:30; Mi 16:00–17:30; Do 17:30–18:30; 1. Sa im Monat 11:00–12:00; 1. Mi im Monat 19:45–20:45
+0	Angela Wolff			1165	3617
+67	Turm am Ringwall			1189	4135
+79	Schule für Clowns, Komik und Comedy	Hofheimer Straße 3	Hofheim am Taunus	1170	4213		www.clownschule.de
+72	Bücherei des Heimat-u. Geschichtsvereins Lorsbach			1174	4222
+56	Reit- und Fahrverein Kelkheim e.V.			1216	4493		http://www.rfv-kelkheim.de
+86	Kulturbahnhof Kelkheim	Zeilsheimer Straße 8a	Kelkheim (Taunus)	1248	4622
+33	WingTsun Concepts			1220	4628		www.wingtsunconcepts.de/training/kelkheim/
+61,33	Century Snooker			1219	4630		centurysnooker.com
+33	FIThoch2			1221	4630	06195 89 89	www.fithoch2.de
+75	Motsi Mabuse – Die Taunus-Tanzschule	Margarete-von-Wrangell-Straße 15	Kelkheim (Taunus)	1178	4698		www.motsimabuse-dietanzschule.de
+86	Kulturscheune	Feldstraße 4	Liederbach am Taunus	1229	4802
+56	Taunusblickpferde Liederbach			1154	4843		taunusblickpferdeliederbach.jimdofree.com
+44				1238	4852
+36				1230	4853
+39	In der Grünen Mitte			1237	4853			8:00–22:00
+41	Sportpark Liederbach			1235	4876		www.liederbach.eu/seite/de/gemeinde/139/-/Sportpark.html
+1	Dr. Böting			1250	4899	06196 643268	www.zahnarztpraxis-liederbach.de	Mo–Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+24	Physiotherapie R. Laufer			1250	4901			Mo–Fr 9:00–13:00, 14:00–18:00
+23	Strahlentherapie MTK			1204	4905	069 300652790	www.strahlentherapie-mtk.de
+24	Physiotherapie G. Ackermann			1205	4913
+23	Milena Milošević			1197	4927	069 302027	www.praxis-milosevic.de
+1	Zahnarztpraxis Zappey			1196	4929	069 306230	www.zahnarztzappey.de
+67	Schwalbacher Höhe			1337	471
+22,23	Klinikzentrum Lindenallee	Martha-von-Opel-Weg 42-46	Bad Schwalbach	1339	576		www.klinikzentrum-lindenallee.de
+22	Otto-Fricke-Krankenhaus			1349	605	06124 5060	www.otto-fricke-krankenhaus.de
+55,54	Mini-Golf			1324	618
+67	Waldseeblick			1311	699
+41	1. FC Hettenhain	Schwalbacher Straße 43	Bad Schwalbach	1345	812		fc-hettenhain.de
+86	Bürgerhaus	Talstraße 20	Bad Schwalbach	1342	883
+86	Bürgerhaus	Eltviller Straße 20	Taunusstein	1262	1239
+1	Andreas Just			1336	1380
+28	Annkathrin Daake			1301	1428
+30,25	Bianka Christ			1310	1479
+45				1349	1520
+50				1335	1522
+67	Spitzenstein			1327	1781
+54	Jagdschloss Platte			1339	2192			Mi–So 11:00–17:30; Mo, Di zu
+44				1284	2731
+10	Praxis Dr.med. Marcel Reichardt Facharzt für Innere Medizin			1337	2996	06127 4051
+4	Gemeinschaftspraxis für Kinder- und Jugendmedizin Brigitte Schranz & Dr.med. Stefanie …	Auf dem Bangert 41	Wiesbaden	1338	2996	06127 62828	www.kinderaerztin-wiesbaden.de
+23	Dr. Joanna Strutz	Auringer Straße 7a	Wiesbaden	1346	3019	06127 967933	dr-strutz.net	Mo–Fr 8:30–12:00, Mo, Do 15:00–17:00
+39	Kellerskopfhalle	Laurentiusstraße 36-38	Wiesbaden	1339	3051
+44				1337	3055
+52				1333	3056
+39	Kellerskopfsportplatz			1335	3064
+38,41,42	Vereinsheim TSV Auringen			1289	3301
+63	Modelfluggelände			1262	4228
+86	Dt. Waldjugend e.V.	Gundelhardtstraße 51	Kelkheim (Taunus)	1307	4369		waldjugend-kelkheim.de
+38	SG Kelkheim	Gundelhardtstraße 49	Kelkheim (Taunus)	1317	4375		www.sg-kelkheim.de
+39	Sportanlage Taunusblick			1320	4385
+60	Schützenhaus	Lorsbacher Straße 43	Kelkheim (Taunus)	1279	4441
+46				1264	4469
+42	Kelkheimer Tennisfreunde 77 e.V.			1302	4471
+40	Freibad Kelkheim			1273	4480
+39	Eichendorffhalle	Waldwiese 3	Kelkheim	1299	4485
+45				1296	4489
+47	Waldsporthalle	Lorsbacher Straße 39b	Kelkheim	1280	4500
+39	Turnhalle	Lorsbacher Straße 39	Kelkheim (Taunus)	1284	4503
+39	TSG Münster e.V			1280	4508
+72	Stadtbibliothek	Am Marktplatz 1	Kelkheim (Taunus)	1343	4528		opac.winbiap.net/kelkheim/
+44				1289	4532
+1	Dr. Monien u. Dr. Becker	Frankenallee 14	Kelkheim (Taunus)	1338	4535		www.zahnheilkunde-kelkheim.de
+20	radiomedicum		Kelkheim (Taunus)	1346	4537	06195 6772870		Mo–Fr 8:00–16:00; Sa, So, Feiertag zu
+22	Vitos Kinder- und Jugendtagesklinik für psychische Gesundheit Kelkheim			1320	4539	06195 97652100
+3	Frauenheilkunde und Geburtshilfe in Kelkheim	Frankenallee 1	Kelkheim (Taunus)	1346	4543	06195 6773520	www.best-frauenarzt.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–14:00; Feiertag zu
+19	OP Zentrum Kelkheim	Frankenallee 1	Kelkheim (Taunus)	1345	4543	06195 6773 280	op-kelkheim.de	Mo–Fr 7:00–16:00; Feiertag zu
+19	Praxis für Chirurgie & Hernienzentrum Kelkheim	Frankenallee 1	Kelkheim (Taunus)	1346	4543	06195 6772200	www.chirurgie-hessen.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Feiertag zu
+8	Orthopädische Praxisklinik	Frankenallee 1	Kelkheim (Taunus)	1347	4544	06195 6772400	orthopaeden-zentrum.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+10	Varisano Innere Medizin - MVZ Kelkheim	Frankenallee 1	Kelkheim (Taunus)	1346	4544	06195 6772100	www.varisano.de/mvz-kelkheim	Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00; Feiertag zu
+1	Praxis für ZahnGesundheit	Frankenallee 1	Kelkheim (Taunus)	1345	4545	06195 6772500	zahnarzt-kelkheim.com	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+5	hautmedizin Kelkheim	Frankenallee 1	Kelkheim (Taunus)	1345	4545	06195 6772300	www.hautmedizin-kelkheim.de	Mo, Di, Do 8:00–12:00, 14:30–18:30; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–16:00; Feiertag zu
+33	Hobler Fitness & Präventionszentrum			1308	4548
+52	Bouleplatz			1309	4578
+39	Sporthalle in den Sindlinger Wiesen			1301	4591
+61	Bei Hannelore	Frankfurter Straße 164		1257	4641
+72	Kath. Pfarrbücherei			1263	4642			Di 16:00–18:00; Mi 15:30–17:30
+24	Physiotherapie K. Hillmann			1264	4854	06196 63921	www.hillmann-physiotherapie.de
+78	Doris' Miniatelier			1264	4886
+72	Bücherei Liederbach	Im Kohlruß 2	Liederbach am Taunus	1261	4893		www.liederbach.eu/seite/de/gemeinde/115/-/Buecherei.html	Di 10:00–12:00, 15:00–19:00; Mi 15:00–19:00; Do 10:00–12:00, 15:00–18:00; Fr 15:00–18:00; Sa 11:00–13:00
+56	Reit- und Fahrverein Bad Soden e.V.			1343	4896		www.reitschule-badsoden.de
+23	Dr. C. Rüsing			1250	4897			Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi 8:00–11:00; Fr 8:00–11:00, 15:00–17:00
+0,10	Dr. Eppink			1250	4898	06196 528452	www.dr-eppink.de	Mo, Do 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 15:00–17:00; Mi, Fr 8:00–13:00
+44				1306	4900
+56	Reithalle			1340	4905
+67	Wasserturm			1337	4955
+33,40	TG Bad Soden			1339	4985		tg-badsoden.de/abteilungen/fitnesstraining/
+45				1364	343
+67	Spiel- und Picknickwiese			1372	423
+22	Montanus-Klinik			1361	586	06124 580	www.montanus-klinik.de
+23	Ärztehaus	Martha-von-Opel-Weg 34c	Bad Schwalbach	1353	602
+4	Niesterok			1431	622			Mo–Fr 8:30–11:00, 14:00–18:00; Mi 8:30–11:00
+39	Sportbox			1395	630
+8	Klinik am Park - Hauptgebäude	Parkstraße 7	Bad Schwalbach	1363	638	06124 517 0	www.reha-klinik-am-park.de
+24	Praxis für ganzheitliche Bewegungstherapie			1381	648	06124 7249960
+0	Sturm			1411	675	06124 3570
+17	Praxis für Urologie			1379	679	06124 6059830	urologie-bad-schwalbach.de	Mo, Di 7:00–12:00, 15:00–17:00; Mi, Fr 7:00–12:00; Do 7:00–12:00, 15:00–18:00
+1	Dr. Wüst & Dr. Wich-Schwarz			1380	680	06124 8304		Mo–Do 8:00–19:00; Fr 8:00–17:00
+24	Physiotherapiezentrum Remmers			1382	681	06124 4080	www.bad-schwalbach.de/kur-gesundheit/natuerliche-heilmittel/physiotherapiezentrum-remmers/	Mo–Fr 7:30–20:30
+0	Tolksdorff, Löffke			1383	682	06124 2169		Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+72	Stadtbücherei			1389	682	06124 4148		Di–Fr 15:30–18:00; Mi zu; Sa 9:30–12:00
+23	Praxis für Schmerztherapie			1384	683	06124 1677
+1	Jörn Wenzel			1394	686	06124 1380
+1	Norbert Dahm			1375	688	06124 60011
+28,24	Physiotherapie am Kurpark	Am Kurpark 6	Bad Schwalbach	1392	688	06124 7254104	www.physiotherapieamkurpark.de	Mo, Di 8:00–14:00; Mi, Do 8:00–12:00
+1	Die Zahnpraxis	Rheinstraße 1	Bad Schwalbach	1370	688	06124 2289	www.diezahnpraxis.com
+29	Podologie-Praxis Melissa	Brunnenstraße 11	Bad Schwalbach	1399	696	06124 6090388
+0	Tolksdorff Löffke			1415	697	06124 2169		Mo 8:00–12:00, 17:00–19:00; Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+40	Pfadfinder Bad Schwalbach (VCP)	Adolfstraße 34	Bad Schwalbach	1406	714		vcp-badschwalbach.de
+31	Thai massage			1419	720
+3	Dr. Christina Gollan-Dönges	Schmidtberg 19	Bad Schwalbach	1436	721	06124 12066	www.frauenarztpraxis-bad-schwalbach.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00
+39	Jahn Turnhalle	Pestalozzistraße 16	Bad Schwalbach	1406	722
+1	Dr. Marsaille			1425	726	06124 724546	www.zahnarzt-badschwalbach.de	Mo–Do 8:30–13:00, 14:00–18:00; Mi 8:30–13:00; Fr 8:30–12:00
+0	Ziegler-Hermenstein, Koster	Adolfstraße 71	Bad Schwalbach	1426	727	06124 77080		Mo, Do 8:30–11:00, 15:00–18:00; Di–Fr 8:30–11:00
+7	Spiekermann	Adolfstraße 71	Bad Schwalbach	1426	727	06124 3330		Mo–Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+26	Praxis für Ergotherapie	Adolfstraße 71	Bad Schwalbach	1426	727	06124 7273200
+66	Kur- Stadt- und Apothekenmuseum	Pestalozzistraße 16a	Bad Schwalbach	1412	727		www.museum-bad-schwalbach.de	Mi–So 14:00–18:00
+39	Sportsclub			1437	743		http://www.sportsclub-badschwalbach.de	Mo–Fr 10:00–21:30; Sa 12:00–18:00; So 10:00–15:00
+30	Dr. Bringmann Naturheilpraxis			1428	752	06124 7789615	http://www.dr-bringmann.info
+80	Bambi/Cinema	Adolfstraße 120	Bad Schwalbach	1446	762		http://www.kino-swa.de
+46	Rabenkopf			1354	808
+36				1356	812
+87	Pfadfinder Taunusstein (VCP)	Theodor-Heuss-Straße 4	Taunusstein	1372	1386		www.vcp-taunusstein.de
+1	Jennifer Gerlach			1392	1387	06128 42286		Mo–Fr 8:30–13:00, Mo, Di, Do 14:30–19:00; nach Vereinbarung
+39,86	Sport- und Jugendzentrum Bleidenstadt	Taunusstraße 32	Taunusstein	1353	1396
+31	Massage- und Wellnesspraxis			1404	1421
+30	Alexsandra Hodgson, Franz Lang			1358	1424
+33	Woman's Curve Studio			1400	1429
+31	Janya Thai-Massage			1406	1431	06128 757727		Mo–Fr 10:00–20:00; Sa 10:00–17:00
+23	Dr. Magdalena Spielhaupter			1405	1432
+27	Logopädische Praxis			1400	1433
+33	Fitness PUR	Aarstraße 96	Taunusstein	1408	1436
+72	Stadtbücherei Taunusstein	Aarstraße 96	Taunusstein	1403	1437
+30	Anke Brocksieper			1392	1454
+86	Jugendclub Bleidenstadt			1351	1457
+33	Fitness-Factory	Konrad-Adenauer-Straße 13	Taunusstein	1376	1472	06128 44622	www.ff-taunusstein.de	Mo–Fr 7:00–22:00; Di, Do 9:00–22:00; Sa, So 10:00–19:00
+39	Sportplatz Röderweg			1375	1492
+39	Socc4Fun	Kurt-Schumacher-Straße	Taunusstein	1366	1502		www.socc4fun.de	Mo–Fr 13:00–23:00, Sa, So 10:00–23:00
+1	Petrynowski			1409	1503
+23	Herz-Kreislauf-Praxis Taunusstein			1434	1523
+23	Louisa Hinterberger			1434	1523
+23	H. Hoffmann			1433	1523
+33	free Gesundheitszentrum			1438	1529		www.free-taunusstein.fitness
+8	ZOSU			1440	1533		http://zosu.eu	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; nach Vereinbarung
+7	HNO Zentrum Taunus			1440	1534	06128 21204	www.hno-zentrum-taunus.de
+23	Ärztehaus	Mühlfeldstraße 22	Taunusstein	1439	1538
+24	PhysioTherapie Zell	Mühlfeldstraße 22	Taunusstein	1440	1538
+28	Anatoli Pimenidou			1423	1546	06128 3524
+3	Estrella Müller	Aarstraße 110	Taunusstein	1422	1548	06128 935907		Mo, Di 9:00–12:00, 14:00–17:00; Mi 9:00–13:00; Do 9:00–12:00, 14:00–18:00; Fr 9:00–14:00
+1	Tangerding		Taunusstein	1386	1556
+77	vhs Rheingau-Taunus	Erich-Kästner-Straße 5	Taunusstein	1364	1558	06128 92770	www.vhs-rtk.de	Mo 9:00–14:00; Di 9:00–14:00; Mi 9:00–16:00; Do 9:00–14:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+31	Ruan Thai Massage			1426	1563	06128 9683901
+24	Carina Kohlborn			1419	1606
+24,26	Ergotherapie M. Gutal			1400	1607
+31	Rhon-Kaen Thai-Massage			1421	1607
+38,60	Schützenverein Hahn			1419	1621
+1	Dr. Peter Fabian	Aarstraße 141	Taunusstein	1433	1622	06128 44664	http://www.zahnarztpraxis-fabian.de
+30	Andrea Pfeffermann			1409	1653
+28	Das Seelenhäuschen			1448	1784
+67	Hoerwald			1370	2835
+1	Dr. Christiane Ehlgen	Jasminstraße 9	Wiesbaden	1355	2949	06127 61468	www.zahnarztpraxis-ehlgen.de	Mo–Fr 8:00–12:00; Mo–Mi 15:00–18:00
+30	Heilpraktikerin Ilse Oheme-Hartfiel	Stormstraße 2	Wiesbaden	1363	3078	06127 660388
+39	alte Turnhalle			1362	3091
+63	Modellflugplatz			1379	3440		http://www.mfcbremthal.de
+23	Schahin Schamlu	Pommernring 38	Eppstein	1415	3484	061988040
+52				1357	3546
+45				1354	3547
+50	Skateboard Festplatz			1352	3547
+67	Clara-Hilda-Felsen			1411	3816
+67	Pioniertempel			1420	3850
+73	Musikschule Eppstein-Rossert	Am Herrngarten 12	Eppstein	1415	3865	06198 8990	musikschule-er.de
+67	Neufville-Turm			1376	3894
+1	Zahnarztpraxis Dr. Ulf Kerkhecker	Poststraße 5	Eppstein	1397	3896	06198 577700	zahnarzt-eppstein.de	Mo, Di, Do 9:00–13:00, Mo, Do 14:00–19:00, Di 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+3	Dr. med. Ann-Kathrin Reiß Fachärztin für Frauenheilkunde und Geburtshilfe	Rossertstraße 7	Eppstein	1404	3924	06198 32324
+86	Familienzentrum Eppstein			1398	3924		www.familienzentrum-eppstein.de
+67	Georg-Sparwasser-Tempel			1386	3924
+67	Concordia-Tempel			1377	3927
+66	Burgmuseum Eppstein		Eppstein	1405	3936			Apr–Okt: Mi 16:00–18:00; Apr–Okt: Sa 14:00–17:00; Apr–Okt: So, Feiertag 11:00–17:00; Nov–März: So, Feiertag 12:00–15:00
+67	Männerchor-Tempel			1383	3940
+72	Stadtbücherei Eppstein			1415	3951	06198 32438		Di, Fr 15:00–19:00; Mi, Sa 10:00–12:00
+86	Bürgerhaus Eppstein			1415	3954
+0	Praxis Frau Dr. Berger	Mendelssohnstraße 1	Eppstein	1416	3959	06198 2523	praxis-eppstein.de	Mo, Mi, Fr 8:30–11:30; Di 8:30–11:30, Di 16:00–19:00 Nach Terminvereinbarung; Do 8:30–11:30, Do 15:00–17:00 Nach Terminvereinbarung; Feiertag zu
+44				1403	3989
+67	Kaisertempel			1402	4038
+67	Großer Mannstein			1419	4185
+67	Kleiner Mannstein			1414	4226
+44				1415	4463
+7	HNO Praxis Frank Gröger	Altkönigstraße 30	Kelkheim (Taunus)	1380	4468	06195 900337	www.hno-groeger.de	Mo, Di 9:00–11:30, 15:00–17:00; Mi, Fr 9:00–11:30; Do 9:00–11:30, 14:00–16:00; Feiertag zu
+39	Kick-Point	Gagernring 5	Kelkheim (Taunus)	1410	4471
+36				1373	4472
+39	SG Kelkheim e.V.			1419	4484
+45				1417	4486
+34,33	Yogaraum Kelkheim	Friedrichstraße 6	Kelkheim	1374	4489		http://yogaraum-kelkheim.de	Nach Vereinbarung
+10	Internist Kirsten	Friedrichstraße 4	Kelkheim	1375	4492		www.arzt-auskunft.de/arzt/innere-medizin/kelkheim-taunus/dr-daniel-kirsten-2363273
+32	Hebammenpraxis Koru	Frankfurter Straße 10		1368	4503		www.hebammenpraxis-koru.de
+66	Museum Kelkheim			1361	4516		www.museum-kelkheim.de	Sa, So 15:00–18:00
+24	Physiotherapie DHFlex	Bahnstraße 3	Kelkheim (Taunus)	1380	4520	06195 3239	physio-dhflex.de	Mo–Fr 8:00–20:00; Feiertag zu
+31	Sched Schaiy	Mühlstraße 16	Kelkheim (Taunus)	1381	4539	06195 9692232	www.sched-schaiy-thaimassage.de
+60,43,49,42,55	Sportpark Kelkheim	Mainblick 51a	Kelkheim	1383	4589		www.sportpark-kelkheim.de	Mo–Fr 7:00–23:00; Sa 7:00–21:00; So, Feiertag 9:00–21:00; 24. Dez, 31. Dez 9:00–18:00
+49	Hochseilkletterparcour			1384	4597
+41	Sportanlage im Altenhainer Tal			1430	4866
+38,40	SG Bad Soden e.V.	Kelkheimer Straße 74	Bad Soden am Taunus	1423	4870
+38	ESSC e.V	Kelkheimer Straße 72	Bad Soden am Taunus	1420	4870
+44				1421	4873
+46				1423	4874
+40	Wasserspielplatz			1416	4876
+40	FreiBadSoden	Kelkheimer Straße 74	Bad Soden am Taunus	1417	4881		www.bad-soden.de/zum-entdecken-erleben/sport-freizeit/freibadsoden/
+44				1413	4949
+45				1411	4949
+67	Schöner Ausblick vom Dachberg über Bad Soden			1431	4951
+78	Kulturscheune	Zum Quellenpark 42	Bad Soden am Taunus	1414	4969
+75	Tanzschule Pelzer in ehem. Wandel- und Trinkhalle	Zum Quellenpark 31	Bad Soden am Taunus	1416	4978
+86	Jugendcafé	An der Trinkhalle 12	Bad Soden am Taunus	1413	4979		jugendcafe-badsoden.de
+86	ev. Gemeindehaus	Zum Quellenpark 54	Bad Soden am Taunus	1398	4983
+75	Ballettschule Ulrike Niederreiter			1422	4987
+1	Henrik Becker			1405	4992			N.Vb
+23	Dr. Hagelgans			1405	4993			Mo–Fr 8:30–16:30
+11	Kardiologie Arabatzis	Alleestraße 24	Bad Soden am Taunus	1402	4994	06196 641703	www.kardiologie-arabatzis.de	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–14:00
+1	Kinderzahnarztpraxis Dres. Rößler Landgraf Beck			1404	4994			Nach Vereinbarung
+39	soccer-box			1478	409
+40	Freibad			1487	716
+50				1473	761
+8	Wille			1464	782	06124 4645		Mo, Do 14:00–19:00; Di 8:00–13:00; Mi 8:00–14:00; Fr 13:00–16:00
+24	Vogel			1465	783	06124 4204
+27	Therapiezentrum Bunjes			1464	790	06124 7277020	http://www.therapiezentrum-bunjes.de	Mo–Fr 9:00–15:00
+27	Lendle			1464	791	06124 724624
+45				1455	1443
+46				1458	1443
+40	Freibad Taunusstein	Zum Schwimmbad 60	Taunusstein	1450	1454	06128 934695	www.taunusstein.de
+27	Lernekreativ	Schillerstraße 6	Taunusstein	1482	1503	06128 8605980	http://lernekreativ.de	Nach Vereinbarung
+30,25	Britta Merkt			1500	1509
+30	Ute Knoll			1484	1516
+39	Halle 1-3			1504	1562
+39	Halle 4-6			1511	1568
+39	Jahnhalle	Pestalozzistraße 1a	Taunusstein	1492	1568
+45				1494	1573
+50				1494	1574
+44				1494	1575
+86	koop. Jugendzentrum	Pestalozzistraße 1c	Taunusstein	1494	1578
+38	Sportlerheim TuS Hahn 1926 e.V.	Pestalozzistraße 7a	Taunusstein	1514	1598
+45				1507	1610
+56	Reiterhof Müller			1492	1672
+56	Reiterhof Großmann			1531	1732
+66	Museum im Wehener Schloss			1547	1854			Di 10:00–13:00; Mi 10:00–20:00; Sa, So 14:00–17:00; Feiertag zu
+45				1535	1879
+52				1485	1886
+39	Silberbachhalle	Platter Straße 13b	Taunusstein	1541	1888
+56	Reitstall Presber	Am Pfingstborn	Taunusstein	1539	1896		http://www.gratkraxler.de
+31	Phanumat Thai-Massagen	Platter Straße 74	Taunusstein	1522	1947
+44				1532	2151
+1,2	Dr. M. Tegtmeyer	Schöne Aussicht 21	Niedernhausen	1546	3135	06127 9868774
+24,26	Fath Victoria Praxis für Ergotherapie			1547	3137
+4	Dr. Scheele, Dr. Schraut - Fachärzte für Kinder- und Jugendmedizin	Schöne Aussicht 23	Niedernhausen	1545	3140	06127 23 45		Mo–Fr 9:00–12:00
+27	Zeuner Bruni Praxis für Logopädie	Schöne Aussicht 21	Niedernhausen	1544	3140	06127 997254
+87	Vereinssaal	Bezirksstraße 42	Eppstein	1529	3507
+10	Anas Safaras, Facharzt für Innere Medizin, Notfallmedizin und Präventionsmedizin	Oranienstraße 1	Eppstein	1541	3536	06198 8081		Mo, Mi, Fr 9:00–13:00, Mo, Di, Do 16:30–18:30, Nach Vereinbarung
+39	Comenius-Halle			1461	3543
+0	Allgemeinarztpraxis Dr. Doll	Hauptstraße 97	Eppstein	1486	3772	06198 9092	praxis-drdoll.de	Mo 9:00–17:00; Di 9:00–11:00, 15:30–19:00; Mi 9:00–11:00; Do 16:00–19:00; Fr 9:00–16:00; Feiertag zu
+1	Zahnarztpraxis Kanngießer	Hauptstraße 69.1	Eppstein	1470	3802	06198 1865	www.zahnarztpraxis-kanngiesser.de	Mo, Mi 8:30–14:00; Di, Do, Fr 8:30–13:00, Di, Do 14:00–18:00; Feiertag zu
+0	Praxis Dr.med. Frank Conrady Facharzt für Allgemeinmedizin	Hauptstraße 67	Eppstein	1469	3804	06198 1869		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+33	Fitness Eppstein	Hauptstraße 29.1	Eppstein	1451	3846	06198 588466	fitness-eppstein.de	Mo–Fr 10:00–12:00, 17:00–20:00; Sa 10:00–14:00; Feiertag zu
+86	Bürgerhaus Fischbach	Rathausplatz 5	Kelkheim (Taunus)	1516	4250
+39	Staufenhalle	Rathausplatz 7	Kelkheim (Taunus)	1520	4254
+39	Sportverein Fischbach 1912 e. V.			1522	4311
+42	Kelkheimer Tennis und Eissportverein e.V.			1538	4404
+45				1533	4410
+38	TuS Hornau e.V.			1535	4414
+39	Sportanlage "Am Reis"			1534	4415
+46				1537	4426
+66	technikum29 Computer Museum	Am Flachsland 29	Kelkheim	1451	4462		www.technikum29.de
+4,1	Praxis Löwenzahn	Am Flachsland 12	Kelkheim	1463	4481	06195 64681		Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–16:00
+44				1504	4488
+45				1506	4494
+80	Kino Kelkheim			1465	4505	06195 65577	kino-kelkheim.de
+74	Vereinshaus Hornau Jazzclub	Rotlintallee 2	Kelkheim (Taunus)	1464	4505
+39	BSC Altenhain 1980 e.V.			1507	4725
+24	Praxis für Physiotherapie Oldenburg	Königsteiner Straße 107		1483	4972		www.oldenburg-physio.de	Mo–Fr 9:00–19:00
+10	Dr. med. Jasna Osojnicki und Kay-Uwe Lysk	Springener Straße 4a	Heidenrod	1647	154	06124 70680		Mo–Fr 8:00–12:00, Mo–Di 15:00–18:00, Do 16:00–19:00
+86	Bürgerhaus	Am Sonnenhang 2	Bad Schwalbach	1550	466
+67	Blick auf Adolfseck			1616	797
+86	Bürgerhaus	Burgweiher 1	Bad Schwalbach	1611	800
+52				1608	801
+44				1607	803
+36				1644	976
+52				1616	1022
+39	Sport- und Kulturhalle	An der Steinkaut 1	Taunusstein	1648	1475
+38	Vereinsheim SV Wehen/Aarfalke Wehen	Auf dem Halberg	Taunusstein	1598	1828
+23	Dr. med. Thomas Weygand	Wilhelmstraße 6	Taunusstein	1562	1835	06128 9376100	www.praxis-weygand.de
+41	Nachwuchsleistungszentrum auf dem Halberg	Am Halberg	Taunusstein	1607	1849		www.svwehen-wiesbaden.de/nachwuchs/nlz/
+24	Therapiezentrum Taunusstein			1556	1853	06128 936270	www.tzt-taunusstein.de
+32	Mehta-Kroha Maya Hebamme	Trompeterstraße 39	Niedernhausen	1623	2411	06128 8572939
+32	Fleischberger Martina Hebamme	Lucas-Cranach-Straße 9a	Niedernhausen	1612	3057	06127 991901
+1	Dr. Silvia Karger	Niederseelbacher Straße 10	Niedernhausen	1625	3058	06127 5855
+32	Lindauer Katharina Hebamme	Platter Straße 8	Niedernhausen	1584	3104	06127 993720
+86	FRITZ Familienzentrum	Fritz-Gontermann-Straße 4	Niedernhausen	1616	3120
+87	Pfadfinder Niedernhausen (VCP)	Fritz-Gontermann-Straße 2	Niedernhausen	1612	3127		vcp-niedernhausen.de
+1	Zahnärztinnen Winsmann und Bietau	Bahnhofstraße 31	Niedernhausen	1605	3134
+6	Dr. med. Kerstin Scharwey Augenärztin	Bahnhofstraße 25	Niedernhausen	1603	3139
+39	Theißtalhalle			1650	3151
+1	Richard El-Duweik			1601	3156	06127 1894	www.elduweik.de	Termine nach Vereinbarung
+29	Med. Fußpflege Popovic			1603	3159			Mo–Fr 9:00–14:00, 15:00–18:00
+1	Zahnarztpraxis am Rathaus			1621	3161	06127 5290	www.zahnarztpraxis-am-rathaus-niedernhausen.de	Mo 8:00–13:00, 14:00–18:30; Di 8:00–13:00, 14:00–18:00; Mi, Do 8:00–13:00; Fr 8:00–12:00
+48	Turngemeinde Niedernhausen 1896 e.V. (Gebr. Bund-Halle)	Taunusstraße 10-12	Niedernhausen	1644	3162
+31	Chang Surin			1602	3163		changsurin.de	Di–Fr 8:00–19:00; Sa 10:00–16:00
+23	Praxis Drs. Ihm und Dr. Bernhard	Goethestraße 4	Niedernhausen	1566	3164	06127 80 42
+39	Sportgelände Turngemeinde Niedernhausen 1896 e.V.			1648	3164
+86	Jugendzentrum Schlachthaus i4	Idsteiner Straße 4	Niedernhausen	1617	3169
+0	Renate Lorbach			1607	3171	061279991027	dr-med-univ-lorbach.de	Mo, Di 8:00–11:00, 14:30–17:00; Mi, Fr 8:00–11:00; Do 8:00–11:00, 14:30–19:00
+24	Martin Kunst			1605	3174	06127 1343	www.martinkunst.de
+31	Massagepraxis Ullrich			1633	3175
+33	Vitova Medifit	Lenzhahner Weg 2	Niedernhausen	1624	3176		www.vitova-medifit.de/niedernhausen/	Mo–Fr 9:00–21:30; Sa–So 10:00–16:00, Feiertag 10:00–14:00
+1	Dr. Dirk Friedrich	Lenzhahner Weg 2	Niedernhausen	1624	3177	06127 5512
+24	Praxis für Physiotherapie Handarbeit			1624	3178	06127 9868981
+0	Dr. Gerd Vossschulte	Lenzhahner Weg 2	Niedernhausen	1624	3178	06127 7002200
+78	Alte Kirche	Wiesbadener Straße 15	Niedernhausen	1602	3190		http://www.zak-niedernhausen.de
+44				1631	3245
+24	Riley Heike	Sachsenweg 8		1643	3263
+51	Dirtpark (Radcross-Anlage) Niedernhausen			1633	3275
+28	Schmidt-Rechau Anna Dipl.-Psych. Psychotherapie	Gotenweg 9		1646	3275
+42	Tennisclub Fischbach			1594	4303
+87	Clubhaus	Eichenstraße 4	Kelkheim (Taunus)	1596	4308
+67	Wuzzepass			1572	4808
+87	Pfadfinder Neuenhain (VCP)	Herrngasse 7	Bad Soden am Taunus	1559	4911		vcp-neuenhain.de
+10	Dr. med Anisha Kumar			1553	4920			Mo, Di 8:00–13:00, 15:00–17:00; Mi 8:00–13:00; Do 10:00–13:00, 15:00–17:00; Fr 8:00–13:00
+1	Kharyna Iryna Zahnarztpraxis			1659	117
+67	Römerturm			1683	160
+44				1666	176
+45				1667	177
+56	Aussiedlerhof am Bergweg			1734	2012
+24	Marion Kliem			1679	2030
+45				1718	2137
+1	Praxis 32 - Dr. Danny Schulze	Georg-Ohm-Straße 1	Taunusstein	1655	2160	06128 72260	www.taunusstein-zahnarztpraxis.de
+0,10	Gemeinschaftspraxis Dr. Dvir, Dr. Heuberger	Georg-Ohm-Straße 1	Taunusstein	1656	2162	06128 970041	www.praxis-heuberger-dvir.de
+30	Naturheilpraxis Martina Bopp			1697	2184
+31	body & soul			1707	2196
+27	Dolfinahaus			1699	2203
+86	Bürgerhaus Engenhahn	Talstraße 23	Niedernhausen	1736	2518
+60	Schützenverein Königshofen 1959 e.V.	Waldstraße 22	Niedernhausen	1658	2967
+75	Dancemotion Tanzschule Niedernhausen	An der Queckenmühle 1c	Niedernhausen	1686	3041	06127 991535	www.dancemotion-tanzschule.de	Mo–So 14:30–22:30
+42	Tennisclub Niedernhausen			1686	3066
+42,33	Top-Sport-Center	Idsteiner Straße 98	Niedernhausen	1697	3074
+39	Autalhalle	Idsteiner Straße 59	Niedernhausen	1654	3090
+24	Handarbeit Praxis für Physiotherapie	Lenzhahner Weg 37		1697	3134
+16	Reimann Anna Dipl.-Psych	Fichtenstraße 26	Niedernhausen	1688	3134
+10	Gemeinschaftspraxis Karin Kampfenkel + Britta Deiters	Ulmenstraße 7	Niedernhausen	1669	3157	06127 9970990	praxis-ulmenstrasse.de	Mo, Di, Do, Fr 8:00–13:00, Mi 8:00–12:00, Mo 14:00–16:00, Di 14:00–17:00, Do 16:00–19:00
+44				1697	3212
+50	Skatepark Niedernhausen			1683	3215
+40	Waldschwimmbad	Quellenweg 11	Niedernhausen	1696	3218	06127 903155	www.niedernhausen.de/kultur-vereine-freizeit/waldschwimmbad/
+46				1700	3220
+16,28	Haisch Susanne Dr.med. Ärztin für Psychiatrie und Psychotherapie	Zur Steinritz 77	Niedernhausen	1659	3261
+0	Frau Annette Maikranz-Roder	Doktor-Jakob-Wittemann-Straße 4	Niedernhausen	1688	3315
+24	Praxis für ganzheitliche Physiotherapie Thomas Zeiger	Limburger Straße 42c	Niedernhausen	1692	3328		http://ojomed-zeiger.de
+24	myPhysio	Finkenweg 2a		1731	3357
+67	Dachsbau			1657	3836
+22	Wolfgang-Winckler-Haus			1712	3909	06198 574720	wwh-entgiftung.jj-ev.de
+42	Tennisverein Ruppertshain e.V.			1739	4125
+39	SV Ruppertshain e.V.			1731	4136
+63	Modelflugplatz			1669	4162
+56	Reithalle	Am Sportplatz 11	Kelkheim (Taunus)	1745	4201
+45				1698	4324
+41	Sportanlage Braubachtal			1700	4440
+45				1701	4449
+39	Heinrich-Dorn-Halle	Am Hohlberg 15	Königstein im Taunus	1741	4489
+23	Dr. Farahmandi			1748	4542			Mo, Di, Do, Fr 9:00–11:00, 17:00–18:00
+45				1747	4737
+52				1743	4752
+22	Klinik Königstein der KVB	Sodener Straße 43	Königstein im Taunus	1732	4757	06174 2040	www.kvb-klinik.de
+67	Cityblick			1651	4935
+48	Turnhalle Mammolshain	Schulstraße 5	Königstein	1694	4942
+55	Golfplatz Hofgut Georgenthal	Georgenthal 1	Hohenstein	1839	1496		http://www.golf-im-georgenthal.de
+44				1806	1886
+44				1775	2158
+38	Vereinsheim SV Neuhof	Im Maisel	Taunusstein	1777	2164
+0	Hausarztpraxis Niederseelbach	Brückenstraße 21a	Niedernhausen	1812	2836		www.hausarztpraxis-niederseelbach.de
+3	Wegner Tatjana Fachärzte für Frauenheilkunde und Geburtshilfe	Brückenstraße 18	Niedernhausen	1801	2837
+33	Vitova Fitness			1762	2967		www.vitova-fitness.de	Mo–Fr 8:00–22:00; Sa–So 9:00–18:00, Feiertag 10:00–16:00
+35	JKA Karate Dojo Niedernhausen			1762	2971
+49	Hohler Stein			1834	3120
+67	Atzelbergturm			1751	3880
+87	Entomologischer Verein Apollo e. V.			1798	4519		www.apollo-frankfurt.de
+40	Freibad Königstein	Forellenweg 31	Königstein im Taunus	1838	4522		www.koenigstein.de/leben-wohnen/freibad/	5. Mai–15. Sep: Mo–Fr 7:00–20:00; Sa, So 8:00–20:00
+67	Liederbachtal			1790	4590
+67	Pulverturm			1825	4597
+67	Neue Bastion			1818	4602
+67	Äußeres Rondell			1829	4610
+67	Burgturm - Burg Königstein			1822	4610
+67	Rondell am Scharfen Eck			1822	4618
+67	Scharfes Eck			1820	4622
+22	St. Josef Krankenhaus	Woogtalstraße 7	Königstein im Taunus	1840	4622	06174 2080	www.hochtaunus-kliniken.de/die-hochtaunus-kliniken/standorte/koenigstein
+86	Seniorentreff	Kugelherrnstraße 6	Königstein im Taunus	1832	4627		http://drk-koenigstein.de/unser-ortsverein/gemeinschaften/wohlfahrt-und-sozialarbeit/seniorentreff.html
+44				1813	4628
+66	Stadtmuseum Königstein	Kugelherrnstraße 1	Königstein im Taunus	1832	4633
+44				1817	4642
+50	Skatepark Königstein			1818	4644
+86	I-Punkt	Hauptstraße 26	Königstein im Taunus	1829	4648
+6	Dr. med. Mareike Lenga;Lucrezia Langbein	Hauptstraße 21	Königstein im Taunus	1825	4659	06174 22410	www.augenpraxiskoenigstein.de	Nach Vereinbarung
+86	Jugendhaus	Schneidhainer Straße 2	Königstein im Taunus	1787	4663
+72	Stadtbibliothek Königstein	Wiesbadener Straße 6	Königstein im Taunus	1815	4680		www.koenigstein.de/leben-wohnen/stadtbibliothek/	Di–Do 12:00–18:00; Fr 10:00–16:00; Sa 10:00–13:00
+22	Klinik Dr. Steib			1843	4708	06174 93880	www.klinik-steib.de
+0		Frankfurter Straße 24	Königstein im Taunus	1806	4723
+4		Frankfurter Straße 24	Königstein im Taunus	1806	4723	06174 21711	http://www.kinderaerzte-im-netz.de/aerzte/goepel-krause/startseite.html	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–15:30; Sa, So zu
+86	Haus der Begegnung	Bischof-Kaller-Straße 3	Königstein im Taunus	1784	4735		hdb-koenigstein.de
+23	Facharztzentrum Königstein	Bischof-Kaller-Straße 1a	Königstein im Taunus	1786	4750
+24	Kuprian Institut			1797	4768
+38,41	Vereinsheim FC Königstein			1809	4768
+45				1823	4773
+39	Sporthalle Taunusgymnasium			1817	4775
+38	Vereinsheim TSG Falkenstein	Falkensteiner Straße 26	Königstein im Taunus	1830	4784
+33	Sportpark Königstein			1838	4787
+42	Sportpark Königstein - Tennis			1833	4789
+42	Tennisclub Königstein e.V.			1836	4801		tc-koenigstein.de
+67	Hardtbergturm			1762	4829		www.hardtbergturm.de
+64	Opel-Zoo			1843	4884		www.opel-zoo.de	Mo–So 9:00–19:00
+67	Hirschblick			1834	4892
+45				1884	2336
+44				1864	2981
+28	Psychologische Psychotherapeutin Grieser	An der Kreuzheck 20	Glashütten	1941	3812
+67	Atzelbergblick			1915	3953
+22	Migräne- und Kopfschmerzklinik	Ölmühlweg 31	Königstein im Taunus	1865	4561		www.migraene-klinik.de
+22	Klinik Dr. Amelung			1895	4688	06174 2980	www.klinik-amelung.de
+40	Kurbad Königstein	Le-Cannet-Rocheville-Straße 1	Königstein im Taunus	1861	4700		kurbad-koenigstein.de	Mo 16:00–21:30; Di, Mi 9:00–21:30; Do–Sa 9:00–23:00; Feiertag, So 9:00–20:00
+67	Hildablick			1868	4718
+67	Dettweiler Tempel			1891	4764
+86	Bürgerhaus Falkenstein	Scharderhohlweg 1	Königstein im Taunus	1950	4796
+22	Asklepios Neurologische Klinik Falkenstein	Asklepiosweg 15	Königstein im Taunus	1912	4831		www.asklepios.com/falkenstein/
+67	Kocherfels			1928	4873
+67	Malerblick			1856	4876
+67	Panoramablick			1851	4891
+67	Aussichtsfels			1996	519
+63	Modellflugclub Mach 1 Idstein e. V.			1985	2755
+23	Dr. Kirsten Richter	Dattenbachstraße 1	Glashütten	2006	3789			Mo–Fr 9:00–12:00, Mo, Di 16:00–18:00, Do 16:00–19:00
+1	Dr. Schallmayer	Kröfteler Straße 23	Glashütten	2039	3791			Nach Vereinbarung
+44				2011	3803
+40	Freibad Schloßborn	Caromber Platz	Glashütten	2016	3820
+66	Heimatmuseum (Alte Schule/Altes Rathaus)	Langstraße 11	Glashütten	1995	3827
+39	Mehrzweckhalle Schloßborn	Ringstraße 32	Glashütten	1962	3844
+39	TV und FC Schloßborn			1962	3852
+67	Lips-Tempel			2016	4748
+39	Kleinsportfeld Falkenstein			1956	4801
+41	Sportplatz Laufenselden			2085	119
+86	Jugendclub Holzhausen über Aar	Am Kindergarten 3	Hohenstein	2116	880
+56	Reitzentrum Hohenstein			2079	968
+86	Jugendclub			2064	1342
+45				2067	1344
+66	Kunsthaus Taunusstein	Hauptstraße 1a	Taunusstein	2094	1739		kunsthaus-taunusstein.de
+1	A. Voigtmann			2084	1896	06128 247080
+52				2055	1957
+34,33	Yoga Treff Idstein	Hermannsweg 2	Idstein	2126	2379		www.muthig-idstein.de
+39	Sportcenter Idstein	Black-und-Decker-Straße 15	Idstein	2121	2537		www.sportcenter-idstein.de
+33	Sport-Center Idstein	Am Wörtzgarten 3	Idstein	2066	2561
+24	Bianca Brachmann	Am Wörtzgarten 3	Idstein	2065	2563
+0	Ärztlicher Bereitschaftsdienst	Robert-Koch-Straße 2		2087	2632		www.bereitschaftsdienst-hessen.de	Mo–Di, Do 19:30–22:30; Mi, Fr 15:00–22:30; Sa–So, Feiertag 9:00–22:30
+10	Dr. med. Jansen	Rudolf-Virchow-Straße 3	Idstein	2079	2636
+22	Helios Klinik Idstein	Robert-Koch-Straße 2	Idstein	2087	2639	06126 99590	www.helios-gesundheit.de/standorte-angebote/kliniken/idstein/
+45				2086	2651
+39	Taubenberghalle			2144	2732
+45				2088	2779
+56	Hollerwiese			2086	3745	06174 63594	hollerwiese.de
+56	Islandpferde Kastanienwald			2070	3758		www.kastanienwald.de
+56	Islandpferde Fairytale			2056	3769		http://www.fairytale-reiten-heilen.de
+41,45,48	Sportpark			2243	1988
+67	Philippsruh			2214	2350
+40	Tournesol Idstein			2211	2542	06126 505770	www.tournesol-idstein.de
+40	Tournesolbad Idstein	Weldertstraße 7	Idstein	2208	2546		www.tournesol-idstein.de
+78	Kulturbahnhof Idstein	Am Güterbahnhof 2	Idstein	2168	2569		www.kulturbahnhof-idstein.de
+1	medicodent	Rudolfstraße 2-4	Idstein	2237	2576	06126 9289380	www.medicodent.net	Mo–Do 7:00–20:00; Fr 7:00–19:00
+0	Dr. Marion Drüke	Am Bahnhof 1	Idstein	2176	2586		dr-drueke.de	Mo, Di 8:30–12:30, 15:00–17:00; Mi, Fr 8:30–12:30; Do 8:30–12:30, 16:00–18:00
+17	Gunaraj Pathak	Bahnhofstraße 45		2183	2616		urologie-pathak.de
+1	Engel-Arndt			2227	2616	06126 1369	www.engel-arndt.de
+1	Dr. Müller, Dr. Hohmann, Häcker			2194	2633
+11	Stefan Kersting		Idstein	2217	2639
+10	Dr. Freimut Ludewig		Idstein	2217	2640
+4	Dr. Ralph Jakobi	Rudolphstraße 2-4	Idstein	2221	2643	06126 1542	www.kinderaerzte-im-netz.de/aerzte/idstein/jakobi/startseite.html	Mo–Di, Do 8:00–16:00; Mi, Fr 8:00–12:00
+7	Dr. Reinhold Striedter	Gerichtsstraße 9		2215	2650
+2	Sandra Dinca Sandru			2226	2654
+31	Piromruk Thai Massage			2197	2658			Mo–Do 10:00–18:00; Fr–Sa 10:00–20:00
+24	Physiotherapie-Praxis		Idstein	2178	2661
+6	Dr. med. Matthias Herfurth		Idstein	2178	2663			Mo, Di 8:00–11:00, Mi 8:00–12:00, Mo, Do, Fr 14:00–17:00, Do, Fr 8:30–12:00, Di 14:00–18:00, Mi 15:00–17:00
+72	Bücherei Hochschule Fresenius			2214	2668
+39	Sporthalle am Hexenturm	Am Hexenturm 17	Idstein	2223	2669
+44				2231	2672
+19	Dr. Ragnar Winkelmann		Idstein	2189	2672			Mo–Do 8:00–11:00, Mo, Di 14:00–17:00, Do 15:00–18:00, Fr 8:00–12:00
+16	Dr. Notheisen		Idstein	2206	2686			Mo–Mi, Fr 9:00–12:00, Mo, Di 14:30–17:00, Do 8:00–14:00
+1	Dr. Kim Katja Brade			2206	2686
+1	Dr. Lorenz		Idstein	2213	2691
+0	Dr. Lundstedt		Idstein	2212	2691
+5	Dr. Klaus Dieter Schütz		Idstein	2213	2691
+72	Stadtbücherei	Löherplatz 1	Idstein	2202	2695			Di, Mi, Fr 10:00–13:00, Sa 10:00–14:00, Di–Fr 15:00–18:00
+1	Dr. Eugen Thieskes			2207	2700			Behandlungszeiten nach Vereinbarung
+24	Physiotherapie dolfus & labermeier			2214	2711
+32,3	Geburtshaus Idstein e.V.	Weiherwiese 38	Idstein	2206	2730
+39	Erivan-Haub-Halle	Himmelsbornweg 7		2174	2798
+49	Idsteiner Hochseilgarten	Himmelsbornweg 5	Idstein	2166	2800		www.idworx.de
+39	TV 1844 Idstein			2174	2801		www.tv1844idstein.de
+56	Otto Stricker Reithalle		Idstein	2169	2830
+39	Reit-und Fahrverein Idstein e.V			2167	2835		www.reitverein-idstein.de
+67	Struwwel Plätzje			2157	3184
+60	Schützenhaus - TV 1903 Heftrich e.V			2159	3290
+45				2181	3342
+52				2190	3351
+67	Limes-Aussichtsturm			2180	3909
+39	Kleinsportfeld			2196	4010
+46				2199	4011
+39	Sporthalle	Am Brünnchen 3	Glashütten	2192	4015
+86	Bürgerhaus	Schloßborner Weg 2	Glashütten	2157	4017
+45				2191	4020
+1	Klöppel Ulrich Dr.med.dent. Zahnarzt			2306	588
+0	Dr. med. Elke Klöppel			2304	588
+40	Passavant Bad			2277	683
+39	Mehrzweckhalle			2262	2052
+26	Praxis Ergotherapie und Atemtherapie S. Loggen	Saarbrücker Platz 5	Idstein	2254	2624			Nach Anmeldung
+50				2293	2649
+46				2302	2659
+44				2274	2673
+38	Turnhalle Bermbach	Idsteiner Weg 46	Waldems	2330	3069
+60	Schützenverein			2349	4046
+67	Kleiner Zacken			2303	4209
+67	Beilstein			2335	4214
+67	Aussichtspunkt Großer Zacken			2296	4233
+64	Falkenhof Großer Feldberg	Großer Feldberg 7	Schmitten im Taunus	2313	4575	06174 7545	www.falknerei-feldberg.de
+67	Nordbahnblick			2340	4575
+67	Brunhildisfelsen			2342	4579
+67	Aussichtsturm Großer Feldberg			2320	4581
+44				2370	1506
+39	Baseballanlage Hünstetten STORM			2413	1863		www.stormbaseball.de
+39	Windhund-Arena Hünstetten			2386	1874		http://www.windhund-arena.de
+0,15,17	Dr. Schulteheis / Neurologie Dr. Schlereth	Am Hohlrain 1a		2434	2553
+45				2387	4017
+1	Markus Remde	Haidgesweg 3	Schmitten im Taunus	2402	4305
+1	Dr. Susanne Ohl	Brunhildestraße 40	Schmitten im Taunus	2411	4311	06082 1670		Mo, Di, Do 9:00–13:00, 14:00–18:00; Mi, Fr 9:00–13:00
+34,33	Wohlfühlraum Yoga & Klang	Brunhildestraße 39	Schmitten im Taunus	2418	4314	0172 1091257	taunus-yoga.de/impressum.html
+39	Hochtaunushalle	Brunhildestraße 68	Schmitten im Taunus	2371	4331
+0	Praxis Dr. Wahl	Brunhildestraße 69	Schmitten im Taunus	2389	4333	06082 39199	http://www.praxis-wahl.de
+79	KammerMusik & Literatur am Feldberg	Brunhildensteg 30	Schmitten im Taunus	2428	4397		www.kultur-feldberg.de
+45,44	Freizeitanlage Oberreifenberg			2439	4414
+45				2364	4421
+49,65	Klettergarten			2364	4427		www.tauna-tours.de
+45				2486	110
+56	Reiterhof Nicole			2465	691
+86	Bürgerhaus	Schulstraße 8		2513	1093
+52				2465	2477
+1	Olaf Karp	Reichenberger Straße 61		2471	2526
+23	Inge Stoll			2485	2532
+44				2484	2538
+31	TouchLife Massage Thea Prinzbach	Bornwiese 14	Idstein	2480	2558	06126 54287		Mo–Fr 9:00–19:00
+1	Said Djassemy			2460	2560
+39	Motocross			2581	892
+45	Basketballkorb			2578	1260
+44				2574	1272
+56	Pferdesportanlage Hoffmann			2610	1561
+38	SV 1921 Wallrabenstein e.V.	Am Forsthaus	Hünstetten	2613	2194		http://sv-wallrabenstein.de
+56	Reit- und Fahrverein Wallrabenstein 1975 e.V.	Am Forsthaus 27	Hünstetten	2604	2224		http://www.ruf-wallrabenstein.de
+56	Henriettenthaler Mühle			2611	2439
+55	Golfpark Idstein	Am Nassen Berg 1	Idstein	2628	2612	06126 93220	www.golfpark-idstein.de
+31	Aroma Veda	Am Wäldchen 5	Waldems	2560	3612
+39	Hattsteinhalle			2647	4525
+54	Golfgreen Aarbergen			2692	561		www.golfgreen-aarbergen.de	Di–Do 11:00–22:00; Fr 11:00–23:00; Sa 10:00–23:00; So 9:00–22:00
+86	Bürgerhaus Rückershausen		Aarbergen	2683	577
+39	Dorfgemeinschaftshaus			2657	1530
+46				2685	1762
+86	Pfarrscheune			2740	1858
+86	Bürgerhaus	Bürgerhausstraße 18	Hünstetten	2727	1878
+45				2661	2254
+3	Frauenarztpraxis Sauer	Steinkaut 4	Hünstetten	2655	2267	06126 51707	www.frauenaerztin-sauer.de
+66	Bagges	Usinger Straße 2	Waldems	2743	3430
+86	Kulturhalle	Reichenbacher Weg 1	Waldems	2744	3482
+67	Wiegerhütte			2719	4440
+40	Freibad Schmitten	Wiegerstraße 1	Schmitten im Taunus	2671	4518
+86	JUZ Beuerbach			2804	2097
+44				2808	2099
+34	Yoga Oase Steinfischbach	Ringstraße 20	Waldems	2775	3405		www.yoga-oase.com
+72	Evangelische Bücherei			2752	3410			Mo 15:00–18:00 offen
+28	Praxis Petra Hammer	Berliner Straße 4	Waldems	2757	3477		http://petrahammer.de
+38	Steinfischbar	Industriestraße 1	Waldems	2756	3529		www.tus-steinfischbach.de/?page_id=312
+44				2830	4530
+40	Schwimmbad der Familienferienstätte Dorfweil			2833	4536
+46				2842	4537
+52				2840	4545
+67	Blick auf Mudershausen			2879	436
+67	Blick auf Zollhaus			2905	603
+78	KREML	Burgschwalbacher Straße 8	Hahnstätten	2895	635		kreml-kulturhaus.de
+23	Johannes Blickle	Emsstraße 19	Bad Camberg	2947	2612
+40	DLRG Ortsgruppe Bad Camberg e.V.	Mühlweg 20b	Bad Camberg	2949	2670
+73	Musikschule Piccolo	Höhenstraße 23	Bad Camberg	2883	2796		www.musikschule-bad-camberg.de
+67	Aussichtsturm Pferdskopf			2902	4345			Immer offen
+40	Waldschwimmbad Neu-Anspach			2865	4890
+46	Beachvolleyball			2866	4906
+56	Hof Hohlenfels			2968	364
+42	Tennishalle	Jahnstraße 29	Hahnstätten	2997	646
+50				3009	662
+23	Mounzer Youssef	Mühlgasse 5	Hahnstätten	3044	673	06430 7552		Mo, Do 8:00–12:00, 16:30–18:00; Di–Fr 8:00–12:00
+23	Wladimir Neiwert	Mühlgasse 5	Hahnstätten	3045	673	06430 7552		Mo, Do 8:00–12:00, 16:30–18:00; Di–Fr 8:00–12:00
+1	Jürgen Asmußen	Kirchgasse		3045	693	064306600
+23	Dr. med. Anna Sliwa, Anke Urban	Kirchgasse		3045	693	0643091006		Mo–Fr 8:30–13:00; Mo 14:00–17:00; Di 14:00–18:00; Do 15:00–19:00
+86	Bürgerhaus Hahnstätten	Austraße 5	Hahnstätten	3033	696
+72	Bibliothek der Ortsgemeinde Hahnstätten	Kirchgasse 20	Hahnstätten	3033	702			Mo 15:00–18:00; Do 16:00–19:00; Feiertag zu
+42	TC Kirberg			3050	1596
+60	schiesssportverein Kirberg			3030	1688
+1	FZM | Fachzahnärztliches Zentrum Bad Camberg	Otto-Hahn-Straße 24	Bad Camberg	2974	2488			Mo, Di 8:00–18:00; Mi, Do 8:00–19:00; Fr 8:00–14:00
+73	Piccolo Musikschule	Dieselstraße 7	Bad Camberg	2993	2527
+44				2972	2557
+24	Marlies Greipel			2956	2599
+23	Ärztehaus Pommernstraße	Pommernstraße 47	Bad Camberg	3029	2609
+30	HYPNOSAN Praxis für Hypnose	Limburger Straße 26	Bad Camberg	3003	2633		hypnosan.com
+40	Freizeit- und Erholungsbad Bad Camberg	Am Eltwerk	Bad Camberg	2957	2648
+46				2954	2658
+40	Marinekameradschaft Bad Camberg	Frankfurter Straße 8a	Bad Camberg	2976	2661		www.marinekameradschaft-badcamberg.de
+48	Kreissporthalle	Pommernstraße 2	Bad Camberg	3030	2662
+39	Sportzentrum			3045	2667
+48	TG Camberg 1848	Jahnstraße 1	Bad Camberg	2957	2671
+33	Clever Fit	Frankfurter Straße 60-62		2950	2693			Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+1	Zahnmedizinisches Zentrum Bad Camberg	Neumarkt 2a	Bad Camberg	2967	2694		dr-dietrich-camberg.de	Mo 8:00–18:30; Di 8:30–18:30; Mi 9:30–14:00; Do 8:30–18:00; Fr 8:00–16:00
+31	Thang			2983	2703	01514 4964751		Nach Vereinbarung
+66	Heimatmuseum			2982	2716
+67	Obertorturm			2983	2716		http://www.obertorturm.de
+36				2972	2733
+44				2972	2734
+54	Minigolf/Boule			2970	2739
+22	Hohenfeldklinik	Hohenfeldstraße 12-14	Bad Camberg	2956	2758
+22	Medical Park Bad Camberg	Obertorstraße 100	Bad Camberg	2975	2828		badcamberg.medicalpark.de
+60	Schützenverein Bad Camber 1863		Bad Camberg	2994	2868		www.schuetzenverein-badcamberg.de
+60	Schützenhaus	Im Gründchen 1	Schmitten im Taunus	3030	4582	06084 959222
+67	Aussichtspunkt Merschelbruch			3080	591
+30,25	Osteopathie Hahnstätten - Ramona Schwarz	Am Hang 4	Hahnstätten	3076	642	06430 9278484	http://www.schmerztherapie-osteopathie.de
+24,26	Physio-und Ergotherapie Dillenberger	Pitzgasse 6	Hahnstätten	3055	674		http://www.dillenberger-praxis.de
+63	Vereinsheim	Modellflugplatz Goldener Grund 1	Hünfelden	3120	1330		www.mfg-goldener-grund.de
+63	Modellflugplatz Goldener Grund			3120	1339
+30,25		Wassergasse 24		3095	1568
+39	Weiherfloß			3064	1593
+40	Freibad Kirberg			3078	1600
+44				3058	2556
+45				3092	2621
+38	Sportplatz Dombach	Forsthausstraße	Bad Camberg	3087	3265		www.scdombach.de
+67	Hundert Stufen			3088	4290
+39	TuS Merzhausen Sportlerheim			3133	4617
+39	Sporthalle am Hasenberg			3070	4979
+45				3074	4998
+39	Mehrzweckhalle			3193	457
+72	Bücherei Lohrheim	Schulstraße 9	Lohrheim	3191	486
+66	Initium et Finis	Bartelstraße 2	Lohrheim	3185	488		www.initium-et-finis.de	Nach Vereinbarung
+72	Gemeindebücherei Oberneisen	Hauptstraße 28	Oberneisen	3242	751		www.oberneisen.de/verzeichnis/visitenkarte.php?mandat=90515	Mi 17:00–20:00, Fr 16:00–19:00
+60	Schießsportverein 1973 Netzbach e.V.		Netzbach	3207	910		ssvnetzbach.de/HOME
+45				3247	1708
+42	Tennisplätze			3231	1732
+67	Kreuzkapellen-Blick			3228	2956
+44				3180	4064
+86	JuZ Altweilnau			3162	4193
+67	Burgruine Altweilnau			3156	4201		www.schloesser-hessen.de/de/burgruine-altweilnau
+38	Sportheim TuS Weilnau 1957 e.V.	Merzhäuser Straße 32	Weilrod	3181	4230
+55	Golfklub Taunus Weilrod e.V.			3228	4309
+66	Heimatmuseum im Backes			3190	4644
+39	Rauschpennhalle	An der Sporthalle 11	Usingen	3177	4691
+52				3176	4697
+46				3261	1741
+87	Pfadfinder Dauborn (VCP)	Rheinstraße 3a	Hünfelden	3278	1746		vcp-dauborn.de
+40	Schwimmbad Dauborn			3267	1748
+1	Zahnarztpraxis Dr. med. dent. Karen Krix	Alte Selterser Straße 3	Hünfelden	3327	1803	06438 2364	www.zahnarzt-dauborn.de	Mo 8:00–12:00, 14:00–18:00, Di 8:00–12:00, 14:00–17:00, Mi 8:00–12:00, 15:00–19:00, Do 8:00–12:00, 14:00–18:00, Fr 8:00–14:00
+39	TV Niederselters	An den Birken 1	Selters (Taunus)	3326	2237
+66	Selterswassermuseum	Am Urseltersbrunnen 5		3318	2295	06483 91220
+40	Freibad Niederselters			3341	2325
+38,60	Schützenverein "Roland" 1927 e.V. Eisenbach			3342	2533
+67	Eisenbachblick			3322	2765
+64	Vogelburg Weilrod	Vogelburg 1	Weilrod	3311	3440	06083 1040	www.vogelburg.de
+67	Weiltalblick			3339	4053
+86	Bürgerhaus	Schulstraße 1	Flacht	3447	483
+0	Praxis Dres. med. Wegmann	Kirchweg 34	Niederneisen	3392	546
+39	Fussballplatz Flacht			3431	555
+49	Kletterscheune Friends	Sonntagsstraße 25	Hünfelden	3442	1052
+45				3398	1079
+78	Kulturzentrum "Alte Kirche"	Alois-Born-Straße 22	Selters (Taunus)	3351	2269
+33	Fit und Fun Folda	Goethestraße 2a		3400	2311	017634958259	http://fitundfun-folda.de	Mo–Di, Do–Fr 8:00–22:00; Mi 13:00–22:00; Sa–So 10:00–20:00
+17	Dr. Mohamed Waddah Kabbani	Am Schwimmbad 5a	Selters (Taunus)	3350	2321
+39	Sporthalle	Goethestraße 8	Selters (Taunus)	3384	2393
+1	Dr. Lieber Zahnheilkunde	Hohlweg 12	Selters (Taunus)	3386	2520		www.lieber-zahnheilkunde.de
+39	TV Eisenbach	Jahnstraße 3	Selters (Taunus)	3378	2543
+38,41	Sportheim SG Weilrod e.V.	Rennstraße 1	Weilrod	3437	3352
+44				3419	3413
+86	Alte Schule / Jugendzentrum / DGH	Limburger Straße 29	Weilrod	3404	3428
+86	JuZ Hasselbach			3404	3429
+79	Kulturforum Hochtaunus	Vorm Tor 1	Weilrod	3380	3440		www.kulturforum-hochtaunus.de
+67	Kaisereiche			3412	3767
+23	Ärztehaus Weilrod	Birkenweg 1-3	Weilrod	3375	3807		www.aerztehaus-weilrod.de
+86	JuZ Rod an der Weil			3378	3810
+87	Modelleisenbahnclub Limburg Hadamar	Mühlstraße 1	Holzheim	3510	489		www.mec-limburg-hadamar.de
+72	Bücherei	Hessenstraße 8	Brechen	3470	1636
+39	Vereinsheim Werschauer SV			3504	1714
+66	Heimatmuseum			3535	1937
+56	Hof Hirtenberg			3521	3861		hof-hirtenberg.de
+86	Bürgerhaus Wilhelmsdorf	Jägerwiese 14	Usingen	3536	4726
+44				3576	23
+39	Zentrale Sportanlage Diez			3642	99
+67	Katzenstein			3645	118
+60	Schützenverein			3594	320
+0	Hausarztpraxis Fachinger	Gartenstraße 32	Brechen	3608	1633			Mo 7:45–12:00, 16:00–18:00; Di 7:45–12:00, 16:00–19:00; Mi 7:45–12:00; Do 7:45–12:00, 15:00–17:00; Fr 7:45–12:00; Sa–So zu
+0	Hausarztpraxis Niederbrechen	Obertorstraße 14	Brechen	3641	1637	06438 2344	www.hausarztpraxis-niederbrechen.de	Mo 8:00–12:00, 15:00–18:30; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–14:00; Sa, So, Feiertag zu
+1	Dr. med Mehrak Mahmoodi, Zahnarzt	Bahnhofstraße 4	Brechen	3610	1644			Mo–Fr 8:30–12:00, 15:00–18:00; Mi 8:30–12:00
+1	Zahnarztpraxis Schneider & Höhler	Dirichsstraße 2	Brechen	3650	1660
+39	Emstalhalle			3555	1942
+60	Schützenhaus	Markweg		3557	3227
+39	Tus Haintchen	Hessenstraße	Selters (Taunus)	3616	3242		http://www.tus-haintchen.de/index.html
+46				3628	3708
+66	Heimatmuseum Gemünden			3591	4059	06083 1060		Nach Vereinbarung
+39	Sportplatz FC Laubach			3583	4253
+67	Forstlay			3662	32
+57	Bootsverleih und Imbiss Buch			3709	54
+57	Bootsverleih Buch			3692	65
+66	Museum im Grafenschloss	Schloßberg 8	Diez	3720	71	06432 507467	http://www.museumdiez.de	Di–Fr 9:00–12:00, 14:00–17:00; Sa, So 14:00–17:00
+22	St. Vincenz-Krankenhaus			3747	89	06432 506 0	www.vincenz-diez.de	Immer offen
+39	Zentrale Sportanlage			3652	89
+23	Dr. Herbert Lammert	Wilhelmstraße 9	Diez	3719	100			Mo 8:00–11:00; Di 8:00–11:00, 16:00–18:00; Mi 9:00–11:00; Do 8:15–11:00, 16:00–18:00; Fr 8:15–11:00
+75	Ballettschule Marielle			3715	108
+31	Luna Spa & Massage	Wilhelmstraße 20	Diez	3714	111		massage-diez.de
+1	Dr. Alexander Scherzer	Wilhelmstraße 35	Diez	3714	117	06432 5299
+1	Schönhardt			3705	133
+1	Dr. Markus Esch			3705	137			Nach Vereinbarung
+33	Diez Vital	Wilhelmstraße 44	Diez	3704	138			So 10:00–15:00; Mo–Fr 7:30–19:00
+72	Stadtbibliothek Diez	Wilhelmstraße 48	Diez	3703	148		http://www.stadtbibliothek-diez.de	Mo–Fr 14:00–18:00; Do 14:00–19:00
+23	Arbeitsmedizinisches Zentrum Diez	Wilhelmstraße 50	Diez	3701	152	06432 953 900 0	www.arbeitsmedizin-diez.de	Je nach Praxis unterschiedlich
+44				3680	214
+52				3689	222
+39	Sportanlage Auf dem Wirth			3676	229
+50				3665	243
+39,40	Oranienbad	Am Hallenbad 1	Diez	3748	331	06432 62626	www.oranienbad.de
+33	DIEz ARENA	Industriestraße 12	Diez	3734	405
+44				3722	668
+39	Kreissporthalle Limburg	Zeppelinstraße 37	Limburg an der Lahn	3739	755
+54	Adventure-Golf			3721	824		www.sportpark-linter.de/sportangebote/adventuregolf/
+0	Hausarzt Dr.med. Sigrid Valeske-Winkler	Mainzer Straße 15		3699	872	06431 94214
+86	Bürgerhaus Linter	Jahnstraße 3	Limburg an der Lahn	3680	934
+52				3682	937
+36				3684	938
+53	Kegelsportzentrum Limburg Linter	Olympiastraße 4	Limburg an der Lahn	3690	939
+74	Cäcilia Vereinsheim	Im Kleinfeld 2	Limburg an der Lahn	3743	1254		www.caecilia.eu	Mo 20:00–22:00
+72	Pfarrbücherei			3749	1256
+82	Schachclub Königsflügel Lindenholzhausen 1979 e.V.	Am Wingert 2	Limburg	3745	1257		scklindenholzhausen.de	Fr 19:30–24:00
+39	Turnhalle			3740	1263
+39	Sportplatz - TUS Lindenholzhausen			3718	1275
+41	Sportplatz			3671	2631
+56	Hof Welsbach		Weilrod	3672	3745		www.doppellongenkurs.de
+86	Bürgerhaus Emmershausen	Schulstraße 4c	Weilrod	3659	3766
+52				3816	2
+39	Sportzentrum Oranienstein			3793	84
+44				3764	104
+46				3829	124
+36				3787	142
+54	Minigolf			3754	145
+67	Teufelskanzel			3814	172
+42	Tennishalle Diez OHG	Am Hallenbad 6	Diez	3762	325		www.courtsdiez.de
+33	JUKA Boutique Gym	Diezer Straße 115	Limburg an der Lahn	3795	470
+78	Kulturzentrum Kalkwerk	Schaumburger Straße	Limburg a. d. Lahn	3775	487
+38,42	ESV Vereinsheim	Stephanshügel 24-26		3782	529		www.esv-limburg.de
+11	Cardiologisches Centrum Limburg-Diez			3849	568
+67	Hochbunker Limburg			3847	573
+69	JUMP’N FUN ARENA	Bahnhofsplatz 2d	Limburg an der Lahn	3841	590			Mo–Fr 9:00–20:00; Sa 9:00–18:00
+23	Nierenzentrum	Im Großen Rohr 14	Limburg an der Lahn	3754	605
+33	Meine Sportzeit	Bahnhofsplatz 2b		3848	608		www.sportzeit-limburg.de	Mo–Fr 7:00–22:00; Sa–So 9:00–19:00; Feiertag 10:00–16:00
+1	Praxis Horn			3808	725
+73	Kreismusikschule Limburg	In den Klostergärten 11	Limburg an der Lahn	3808	730
+24	PEP am Hockeyplatz	Wiesbadener Straße 7		3778	747		pep-hockeyplatz.de
+44				3792	770
+42	TC Rot-Weiß Limburg			3759	812
+33	Fitness pur			3810	928
+1	Zahnklinik Dr. Speicher			3818	956
+67	Beobachtungskanzel Struth			3756	3790
+45				3892	48
+39	TUS Staffel			3907	436
+22	St. Vincenz-Krankenhaus Limburg			3881	514			Immer offen
+6	Radwan Yousef	Beethovenstraße 1a		3887	538	06431 8090	www.augenarzt-yousef-limburg.de/start/	Mo, Di, Do, Fr 8:00–12:00, Mo, Di, Do 14:00–17:30, Mi 9:00–12:30
+86	CROSSOVER, Kath. Jugendkirche Limburg	Tilemannstraße 5	Limburg an der Lahn	3856	548
+16	Vitos Kinder- und Jugendambulanz für psychische Gesundheit	Saarlandstraße 2	Limburg an der Lahn	3878	574
+16	Vitos Psychiatrische Tagesklinik	Saarlandstraße 2	Limburg an der Lahn	3877	574
+38,34,46	Turnverein 1848 Limburg/Lahn e.V.	Ste.-Foy-Straße 16	Limburg an der Lahn	3899	574	0643122507	tv-limburg.de
+39	Sporthalle Marienschule	An der Lahnkampfbahn 3	Limburg an der Lahn	3942	606
+80	Cineplex	Dr.-Wolff-Straße 1a	Limburg an der Lahn	3886	609	06431 2811128	www.cineplex.de/limburg/	Mo–Do 12:00–21:00; Fr–So 12:00–23:15
+1	Praxis für moderne Zahnmedizin	Diezer Straße 14		3876	610			Mo 7:30–12:30, 13:30–18:00; Di 8:00–12:00, 14:00–18:00; Mi 7:30–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:30, 13:30–17:00
+5	Dr.med.Markus Palle	Diezer Straße 14		3876	610			Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–13:00
+1	happy dent glückliche Kinderzähne	Diezer Straße 14		3876	610		www.kinderzahnarzt-zunke.de	Mo 7:30–12:30, 13:30–18:00; Di 8:00–12:00, 14:00–18:00; Mi 7:30–12:00, 14:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:30, 13:30–17:00
+24,25	Praxis-Team Marcus Klämt	Diezer Straße 14		3876	611	0643126738
+0	Klaus Lanio	Diezer Straße 10		3879	615	06431 5905500	www.praxis-lanio.de	Mo 7:30–11:00, Mo 15:00–18:00, Di 7:30–11:00, Mi 7:30–10:00, Do 7:30–11:00, Do 15:00–18:00, Fr 8:00–11:00
+0	Hausarztpraxis Limburg	Diezer Straße 13		3877	616	06431 24497	www.medicum-mittelhessen.de/?storid=7&name=Limburg-Hausarztpraxis#storModal	Mo–Fr 7:30–13:00, Mo–Di 14:00–18:00, Do 14:00–18:00
+53	Bowlhouse	Hospitalstraße 4	Limburg an der Lahn	3869	619		www.bowlhouse-limburg.de
+79	Thing	Hospitalstraße 4		3871	620		thing-ev.de
+29	Fußkundig	Sackgasse 6		3888	628
+72	Dombibliothek			3880	628			Mo, Di 14:30–18:00; Mi 10:00–18:00; Do 14:30–18:00; Fr 10:00–14:00; Sa 10:00–12:00; Feiertag zu
+86	Jugendfreizeitstätte			3854	629
+1	Valeri Bayer	Westerwaldstraße 48		3941	632			Mo–Fr 8:30–12:30, 14:00–18:00
+1	Zahnarztpraxis Neissen	Neumarkt 3-5	Limburg an der Lahn	3863	634	0643123450	www.zahnarzt-in-limburg.de	Mo–Do 8:30–12:30, 14:00–18:00, Fr 8:30–14:00
+31	Pens Thaimassage	Westerwaldstraße 46		3936	638
+66	Kunstsammlungen der Stadt Limburg			3887	639			Di, Mi 8:30–14:00; Do–So, Feiertag 12:30–18:00
+6	Augenklinik Limburg			3858	642
+1	Dres. Serbesis			3858	642			Mo, Di, Mi 9:00–12:30; Mo, Di 13:30–17:00; Do 12:30–19:00; Fr 8:00–14:00
+20	RNL Gemeinschaftspraxis für Radiologie am Neumarkt Limburg	Bahnhofstraße 8-10		3868	642			Mo–Fr 7:30–11:00; Mo, Di, Do, Fr 13:00–15:30
+28	Praxis Bianca Petri	Brückengasse 15		3895	646			Nach Vereinbarung
+67	Alte Lahnbrücke			3907	648
+66	Diözesanmuseum			3887	652			Di–Sa 10:00–13:00, 14:00–17:00; So, Feiertag 11:00–17:00
+82	Schachverein Lahn	Inselweg 2	Limburg an der Lahn	3910	659		http://www.sv-lahn-limburg.de
+38,57	KC Limburg	Eschhöfer Weg 2	Limburg an der Lahn	3882	700		www.kc-limburg.de/Joomla/index.php
+67	Blick auf Schloss und Dom			3866	702
+57	Limburger Club für Wassersport von 1895/1907 e.V.	Eschhöfer Weg 3	Limburg an der Lahn	3881	703
+45				3920	705
+50				3851	707
+45				3852	710
+75	Tanzschule Josat-Dörr	Eschhöfer Weg 9	Limburg an der Lahn	3879	717
+45				3900	733
+46				3903	733
+40	Parkbad Limburg	Am Haustein 1	Limburg an der Lahn	3899	740
+67	Unter den Linden			3905	924
+39	Sporthalle Eschhofen	Sportplatzstraße 11	Limburg an der Lahn	3922	1032
+23	Praxis Dr. Lenfers	Limburger Straße 101	Limburg an der Lahn	3908	1070	06431 72072	http://www.dr-lenfers.de
+38,60	Schützenverein Diana Ennerich 1969 e.V.			3915	1239
+67	König-Konrad-Denkmal			3919	1772
+67	Blick auf König Konrad Denkmal			3933	1781
+67	Blick auf Villmar			3946	1835
+39	Turnhalle			3937	1890
+72	Bücherei Villmar			3925	1893
+23	Gemeinschaftspraxis Dr. Steinsdörfer, Schneider			3919	1904
+1	Zahnarzt Dr. Reichwein			3919	1911
+56	Klausenhof			3917	2145
+40	Freibad Wolfenhausen			3855	3209
+1,2	Usident MVZ Grävenwiesbach	Frankfurter Straße 41	Grävenwiesbach	3862	4568	06086 9699270		Mo–Fr 8:00–16:00
+62,41	LimPark	Elzer Straße 2-4	Limburg	4020	490		www.limpark.de	Mi–Fr 16:00–22:00, Sa–So 12:00–22:00
+33	Kraftwerk			3987	579
+39	Fitfun			4025	591
+44				3956	678
+45				3957	678
+39	Sportanlage Leo-Sternberg-Schule			3965	717
+45				3964	724
+41,46	Sportanlage Dietkirchen			3990	887
+38	TUS Dietkirchen	Koberner Straße 1	Limburg an der Lahn	3991	888
+72	Katholische Bücherei			4030	954
+67	Bilderrahmen 'St.Lubentius Dietkirchen'			4008	956
+85	Verein für deutsche Schäferhunde Ortsgruppe Runkel/Limburg e.V.			3971	1195
+23	Thomas Zimmermann	Bahnhofstraße 14	Runkel	4047	1593			Di, Fr 8:00–11:00; Mo, Do 8:00–11:00, 16:30–18:30
+66	Lahn-Marmor-Museum	Oberau 4	Villmar	3960	1866	06482 60 75 588	www.lahn-marmor-museum.de	März–Okt Di–Fr 14:00–17:00; März–Okt Sa, So 10:00–17:00
+0	Hausarztpraxis Scheu	Brotweg 3c	Villmar	3952	2004	06482 3773458	www.hausarztpraxis-scheu.de/index.html	Mo 8:30–12:30, 16:00–18:00, Di, Mi, Fr 8:30–12:30, Do 8:30–10:00, 16:00–18:00
+60	Schützenhaus	Leistenbachstraße 14	Villmar	4003	2562
+24	Volker Möltgen - Physiotherapeut	Weberstraße 26	Elz	4104	323
+86	Bürgerhaus Elz	Lehrgasse 19	Elz	4120	348
+39	Erlenbachhalle	Hadamarer Straße 13	Elz	4144	356
+72	Katholische öffentliche Bücherei			4131	357
+38,75	Tanzsport-Verein Atc Oranien	Rathausstraße 52	Elz	4131	366
+56	Reit- und Fahrverein Elz			4095	413		ruf-elz.de
+50	Skateanlage und Basketballplatz			4098	425
+87	Pfadfinder Elz (VCP)	Walderdorffstraße 2	Elz	4144	483		opilio-elz.de
+23	Francisco Conrad			4132	610			Mo, Do, Fr 8:00–11:00, 16:00–18:00; Di 16:00–18:00; Mi 8:00–11:00; Feiertag zu
+41	SC 1919 Offheim			4149	660		http://www.sc-offheim.de
+57	Lahntours			4064	1518		www.lahntours.de
+23	Ärztezentrum			4059	1524
+66	Burg Runkel			4053	1558
+40	Badeinsel Runkel			4051	1584
+44				4126	1595
+45				4127	1596
+87	Grill- und Umwelthütte Elz			4190	52		www.elz.de/leben-in-elz/einrichtungen/grillpatz-und-umwelthuette/
+60	Schützenverein Elz			4187	55
+38	Ski-Club Elz e.V. 1949			4203	224
+39	Sportpark Elz			4161	239		www.sportpark-elz.de	Mo–Fr 8:00–22:00; Di, Do 7:00–22:00; Sa, So 9:00–18:00
+40	Freibad Elz	Sandweg 30	Elz	4194	241			Mai–Aug: Mo, Di, Do, Fr 10:00–19:30; Mai–Aug: Mi 10:00–20:30; Mai–Aug: Sa–So 9:00–19:00; Mai–Aug Feiertag 9:00–19:00; Sep–Apr zu
+41,42	SV Elz			4207	243
+39	Turnverein 1898 e.V. Elz	Alter Straßenberg 32	Elz	4163	311
+54	Minigolfbahn			4170	331
+48	Turnhalle Offheim	Backhausstraße 9	Limburg an der Lahn	4181	614
+40	Hallenbad Offheim			4161	658
+0	Dr. med. Johannes Löw	Steingasse 23a	Runkel	4193	966		www.dr-loew-dehrn.de
+1	Zahnarztpraxis Dr. Lickvers	Burgfriedenstraße 45	Runkel	4175	974		www.zahnarztpraxis-lickvers.de	Nach Vereinbarung
+36				4162	979
+39	Sportanlage Dehrn			4151	980
+39	Seelbachtalhalle	Bahnhofstraße 16	Villmar	4159	2272
+22	Krankenhaus Weilburg - Klinik für Neurologie	Weilstraße 10	Weilmünster	4241	3904	06472 600
+66	Lern- und Erinnerungsort Weilmünster			4248	3920	06471 4299113	www.erinnerungsort-weilmuenster.de	1. Sa im Monat 14:00–18:00
+57	Kanu-Tours Paradieso			4308	2532		www.kanu-tours-paradieso.de
+57	Willi's Bootsverleih			4308	2536		www.willis-bootsverleih.de
+40	Freibad			4265	3679
+80	Pastori - das historische Lichtspielgasthaus	Hauptstraße 29	Weilmünster	4333	3701		www.pastori.de
+66	Heimatmuseum			4324	3716
+86	Bürgerhaus	Hauptstraße 19	Weilmünster	4321	3719
+0	Medizinisches Versorgungszentrum Weilmünster	Mühlweg 2a	Weilmünster	4309	3770
+39	Sporthalle Weiltalschule			4286	3799
+38,41	Vereinsheim SV Rot-Weiß Hadamar			4406	275		www.sportverein-hadamar.de
+45	FJLS Basketballplatz			4436	325
+39	FJLS Turnhalle 1			4434	329
+39	FJLS Turnhalle 2			4432	336
+48	Atlas	Mainzer Landstraße 19	Hadamar	4417	405
+44				4382	914
+86	Bürgerhaus Niedertiefenbach	Grabenstraße 43		4447	1390			Nur bei Veranstaltungen, wird dafür vermietet
+40	Freibad Weinbach	Weiherstraße 18	Weinbach	4427	2918		www.gemeinde-weinbach.de/freizeit-tourismus/schwimmbad/
+38,42	Tennisclub Weilmünster 1971 e.V.	Hauptstraße 48	Weilmünster	4355	3688
+42,38	TC Hadamar	Hexenschlucht	Hadamar	4459	328
+46				4464	365
+40	Schwimmbad Hadamar	Hexenschlucht 9	Hadamar	4467	366	06433 3939	www.hadamar.de/index.php?show=1&h1=7&h2=208&h3=192	Mai–Sep: 10:00–20:00, Mai–Sep Di, Do 7:00–8:00
+22	Vitos Klinik Hadamar			4505	404	06433 9170		Immer offen
+66	Gedenkstätte Hadamar	Mönchberg 8	Hadamar	4503	425	06433 9184501	www.gedenkstaette-hadamar.de	Mo–Do 9:00–16:00; Fr 9:00–13:00
+66	Stadtmuseum Hadamar			4470	448			Sa, So 14:00–17:00
+33	Clever fit			4465	459
+24	Krankengymnastik Olaf Jung	Franz-Gensler-Straße 9	Hadamar	4487	495	06433 876563
+0,21,10,15,8,17	St. Anna Gesundheitszentrum	Franz-Gensler-Straße 9	Hadamar	4488	495		www.anna-hadamar.de
+38,60	Schützenverein ‘Hubertus’ e.V.		Hadamar	4524	646
+38,41	Vereinsheim VfR Niedertiefenbach			4454	1349		vfrniedertiefenbach.de
+86	Bürgerhaus	In der Bitz	Beselich	4537	1724
+38,42	Tennis-Club Gräveneck 1981 e.V.	Am Aukopf	Weinbach	4505	2555
+44,45	Kirmesplatz			4494	2599
+52,44				4554	961
+86	Bürgerhaus Obertiefenbach	Steinbacher Straße 10	Beselich	4587	1231		www.beselich.de/beselich-entdecken/in-beselich-leben/buergerhaeuser/buergerhaus-obertiefenbach/
+0	Gemeinschaftspraxis Beselich	Hauptstraße 45	Beselich	4598	1271	06484 247
+66	Deutsches Baumaschinen-Modell-Museum	Brückenstraße 46	Weilburg	4649	2007
+67	Aussichtsfelsen			4567	2537
+39	SG Weiltal e.V.			4563	3540
+86	(neues) Bürgerhaus Gaudernbach	Am Wingertsberg 3	Weilburg	4667	2026
+86	(altes) Bürgerhaus Gaudernbach	Am Wingertsberg 2	Weilburg	4668	2034		www.weilburg.de/de/leben-in-weilburg/buergerhaeuser/item/68-b%C3%BCrgerhaus-gaudernbach.html
+68	Kirschhöfer Kies			4747	2356
+86	Jugendraum			4742	2375
+86	Bürgerhaus Kirschhofen	Roßsteinstraße 2	Weilburg	4738	2414		www.weilburg.de/de/leben-in-weilburg/buergerhaeuser.html
+66	Höhlenmuseum			4683	3025		www.kubacherkristallhoehle.de	Mo–Fr 15:00–17:00; Sa, So 10:00–17:00; Feiertag 10:00–17:00
+56	Waldhof-Ranch	Waldhof 1	Weilmünster	4662	3600	06472 4099974	www.waldhof-ranch.de
+67	Guck ins Loch			4706	3867
+38,60	Schützenverein Braunfels-Altenkirchen e.V.	Im Neßling 18	Braunfels	4716	4051	06472 8310320	schuetzenverein-altenkirchen.de
+60	Schützenhaus Altenkirchen	Zum Schöffengrund 2	Braunfels	4686	4101		schuetzenverein-altenkirchen.de
+56	Reit- und Fahrverein 1926 Niederzeuzheim e.V.	Kapellenstraße 50	Hadamar	4751	325		www.ruf-niederzeuzheim.com
+60	Schützenhaus Oberzeuzheim			4786	684
+86	Bürgerhaus Hasselbach	Zum Wasen 27	Weilburg	4822	2084
+40	Schwimmbad Odersbach			4757	2404			Mo–Fr 14:00–19:00; Sa, So 10:00–12:00, 14:00–19:00
+86	Bürgerhaus Odersbach	Albert-Schweitzer-Straße 16	Weilburg	4811	2436		www.weilburg.de/de/leben-in-weilburg/buergerhaeuser/item/73-burgerhaus-odersbach.html
+87	Bund der Pfadfinderinnen und Pfadfinder - Stamm Konradstein Weilburg	Am Steinbühl 15	Weilburg	4840	2439		http://konradstein.de
+87	Stammesheim BdP Stamm Konradstein Weilburg			4840	2440		www.konradstein.de
+45				4837	2441
+0	Ärztlicher Bereitschaftsdienst			4846	2519		www.bereitschaftsdienst-hessen.de	Mo, Di, Do 19:00–22:00; Mi, Fr 14:00–22:00; Sa, So, Feiertag 8:00–22:00
+23	Ärztehaus	Am Steinbühl 4b	Weilburg	4844	2523
+56	Reithalle			4771	2547
+67	Tempelchen			4821	2589
+57	Kanu-Tours "Paradieso" (Einstiegstelle Weilburg)	Bahnhofstraße 2A	Weilburg	4850	2647		kanu-tours-weilburg.de
+57	Kanubasis Residenztours			4839	2656
+3	Dr. med. Christian Großmann (Frauenarzt)			4819	2672	06221 39349
+75	TC Blau Orange Weilburg			4780	2680		tc-blau-orange-weilburg.de
+67	Lahnblick			4753	2680
+33	pur-life GmbH	Viehweg 6	Weilburg	4797	2969	06471 1410	pur-life-weilburg.de
+39	Mehrweckhalle Thalheim	Wirtshof 4	Dornburg	4864	141
+60	Schützenverein "Hubertus" 1908 Dornburg-Thalheim e.V.	Frickhöfer Straße	Dornburg	4921	177		xn--schtzenverein-thalheim-ulc.de	Fr ab 18:00
+45				4919	2484
+22	Kreiskrankenhaus Weilburg	Am Steinbühl 2	Weilburg	4854	2527	06471 313 0	www.krankenhaus-weilburg.de	Immer offen
+67	Kanapee			4863	2556
+65	Modellbau-Park 1:8	Im Bangert 7	Weilburg	4851	2576		www.weilburger-modellbau-team.de	Mai - Oktober an 1 Wochenende pro Monat
+26	Claudia Münker Westerwaldpraxis für Ergotherapie	Am Kirmesplatz 9b	Weilburg	4910	2580
+80	Delphi Filmtheater			4865	2584	06471 922600
+72	Kreis- und Stadtbücherei Weilburg	Mauerstraße 1	Weilburg	4851	2592
+61	High Life Cafe Bar			4871	2600
+86	Alte Reitschule (Stadthalle)	Langgasse 25	Weilburg	4862	2606
+66	Bergbau- und Stadtmuseum	Schloßplatz 1	Weilburg	4859	2606		http://www.museum-weilburg.de	1. Apr–31. Okt Di–So, Feiertag 10:00–17:00; 1. Nov–23. Dez Di–So, Feiertag 10:00–16:00; 1. Feb–31. März Di–So, Feiertag 10:00–16:00
+23	Praxis für Allgemein- und Arbeitsmedizin	Kirchweg 12	Weilburg	4924	2614
+38,57	Weilburger Ruderverein von 1905	Am Bootshaus 1	Weilburg	4853	2644
+57	Bootsverleih			4850	2647
+40	Oberlahnbad			4851	2656	06471 9271920	www.oberlahnbad.de	Mo 8:00–21:00; Di 6:30–21:00; Mi 8:00–21:00; Do 6:30–21:00; Fr–So 8:00–21:00
+66	Rosenhang Galerie	Ahäuser Weg 8-10	Weilburg	4873	2701	06471 39081	www.rosenhangmuseum.de	Di–So 10:00–18:00
+67	Tempelchen am Schellhofskopf			4904	2744
+45				4898	2795
+36				4875	2850
+39	Sportpark Weilburg			4878	2859
+64	Wildpark Tiergarten Weilburg			4864	3337		www.wildpark-weilburg.de	März–Okt Mo–So, Feiertag 9:00–18:00; Nov–Feb Mo–So, Feiertag 9:00–16:30
+30	Cura Lumina Praxis für ganzheitliche Medizin	Möttauer Straße 50	Braunfels	4867	3766	06442 962 90 91	http://www.cura-lumina.de
+23	Gemeinschaftspraxis Leimbeck und Klapsch	Lindenstraße 2	Braunfels	4914	3815	06442 6208	hausarzt-braunfels.de	Mo, Mi, Fr 8:30–11:00; Di, Do 15:30–18:00
+79	Freilichtbühne Bonbaden e.V.			4926	4127	06442 22195	freilichtbuehne-bonbaden.de
+79	Freilichtbühne Bonbaden			4922	4130	06442 22211	http://www.freilichtbuehne-bonbaden.de
+52				4851	4310
+31	Thailändische Massage Rungtawan	Frauenreuther Straße 25	Braunfels	4948	4324	06442 954 9749
+38	Vereinsheim	Neukirchener Straße 7	Schöffengrund	4947	4682
+56	Reit- und Fahrverein Schwalbach			4897	4692		www.ruf-schwalbach.de
+86	Bürgerhaus Schwalbach	Neukirchener Straße 5	Schöffengrund	4946	4693	06445 9244 25
+24	Physiotherapie-Praxis Irg Bernhardt	Steinstraße 13	Schöffengrund	4911	4751	06445 600140
+38,41,48	SV 1922 Niederwetz e. V.	Bergstraße 9	Schöffengrund	4909	4990		www.sv-niederwetz.de
+23	Dres.Schmitt und Fröhlich			4987	1186
+1	Zahnarzt Frank Hebgen			4983	1187
+45				4983	2439
+0	Hausarztpraxis Weilburg-Beselich	Hochstraße 4	Weilburg	4954	2520		weilburg-beselich.de/#weilburg
+66	Erzverladeanlage Ahausen			4958	2726			Immer offen
+39	Turnhalle	Pfannenstielstraße 5	Weilburg	4982	3100
+86	Bürgerhaus Hirschhausen	Drommershäuser Straße 21	Weilburg	4967	3295		www.weilburg.de/de/leben-in-weilburg/buergerhaeuser/item/70-b%C3%BCrgerhaus-hirschhausen.html
+38,42	TC Bonbaden	Waldstraße	Braunfels	4999	4177
+60	Schützenverein 1910 e.V. Bonbaden	Philippsteiner Weg 8	Braunfels	4991	4238	06642 927603	http://www.sv-bonbaden.de
+27	Logopädische Praxis Franziska Spanger	Hauptstraße 6	Braunfels	4996	4282	06442 953 900		Mo–Fr 8:00–19:00
+1	Zahnarztpraxis Schöffengrund	Vogelsang 14	Schöffengrund	4999	4666	06445 922929	www.zahnarzt-schoeffengrund.de	Mo–Do 8:00–12:30, Mo, Do 14:00–18:00; Fr 8:00–12:00; Di 14:00–19:00
+74	Blasorchester der Freiwilligen Feuerwehr Bonbaden	Am Römlingsbaum 5	Schöffengrund	4988	4667	06445 7949	www.feuerwehr-bonbaden.de/blasorchester
+31	Fußpflege Ursula Hecker	Am Wingert 18	Schöffengrund	4976	4671	06445 7527	fusspflege-podologie.com/schoeffengrund.200407.html
+23	Jürgen Friedrich	Neukirchener Straße 10	Schöffengrund	4954	4689
+35	Kampfkunstschule Budo Leo	Schulstraße 2a	Schöffengrund	4982	4701	06445 923200	budo-leo.de	Mo, Mi 15:00–22:00; Di, Do, Fr 15:00–21:00
+0	Gesundheitszentrum Schwalbach	Hauptstraße 33	Schöffengrund	4951	4715
+24	Gesund & Co	Hauptstraße 33	Schöffengrund	4951	4715	06445 9239600	gesund-co.de
+10,0	Hausarztpraxis Schöffengrund	Hauptstraße 33	Schöffengrund	4952	4715	06445 877	www.hausarzt-schoeffengrund.de	Mo–Fr 7:00–11:00; Mo, Di, Do 16:00–18:00

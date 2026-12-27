@@ -1,0 +1,631 @@
+60	Schützenhaus			13	326
+38	SSV Buntstruth	Sehlener Straße 1a	Gemünden (Wohra)	42	4478
+41	Festhalle / Sportlerheim	Am Sportplatz 3	Hatzfeld (Eder)	91	934
+56	Reithalle			62	939
+28	Psychotherapie Konschu			127	1332	06452 9379975
+24,26	Physio - und Ergotherapie Schirru			126	1336	06452 9110014
+0	Gemeinschaftspraxis Frank & Philippi			126	1336	06452 8011		Mo–Fr 7:30–11:30; Mo, Di, Do
+74	Musikzug 1950 e.V. Battenberg	Senonchesstraße 7	Battenberg (Eder)	122	1343		www.musikzug-battenberg.de	Fr 18:00–22:00
+40	Bärenbad Battenberg	Senonchesstraße 2	Battenberg (Eder)	130	1362		www.baerenbad-battenberg.de
+46				132	1366
+72	Stadtbücherei Battenberg			131	1422			Mi 14:00–19:00
+0	Gemeinschaftspraxis Frank/Philippi			103	1511	06452 5011
+44				248	106
+67	Bergfried Kellerburg			159	1382
+67	Burgberg			160	1383
+66	Stadtmuseum	Hauptstraße 46	Battenberg (Eder)	183	1441	06452 8133	http://www.stadtmuseum-battenberg.de
+23	Landarztpraxis Sigrid Scheller & Maurice Müller	Hauptstraße 2	Battenberg (Eder)	153	1446
+67	Hügelchen			191	1461
+46				226	1713
+38	Sportverein 1924 Allendorf (Eder)	Beetwiese 1	Allendorf (Eder)	241	1735		www.sportverein-allendorf-eder.de
+38	Sporthäuschen	Jahnstraße 9	Allendorf (Eder)	226	1912
+60	Schützenhaus	Jahnstraße 9a	Allendorf (Eder)	217	1916
+66	Bunker der Geschichte			182	2636		www.bunkerdergeschichte.de
+64	Wildgehege Dodenau			315	749
+40	Freibad Dodenau			274	864
+0	Gemeinschaftspraxis Drs. Michael u. Stephan Waßmuth	Heinrich-Heine-Weg 2	Allendorf (Eder)	266	1671
+86	Jugendclub Rennertehausen	Hauptstraße 16	Allendorf (Eder)	255	1873			Fr ab 20:00; Sa ab 20:00
+66	Heimatmuseum			262	1917
+41	Sportplatz TSV Haina			265	4637
+38	Sportlerheim TSV Haina	Goethestraße 32		256	4640
+44				251	4680
+0	Dr. Uffelmann und Stenner	Poststraße 9		261	4721	06456 92 90007	arztpraxis-uffelmann-stenner.de	Mo–Di 8:00–13:00; Mi zu; Do–Fr 8:00–13:00
+22	Vitos Haina	Landgraf-Philipp-Platz 3		292	4760	06456 910
+66	Psychiatriemuseum	Landgraf-Philipp-Platz 12	Haina (Kloster)	296	4767
+67	Knebelsrod			375	3702
+86	Jugendclub Röddenau			451	2541
+66	Thonet Museum			514	2873		www.thonet.de/de/unternehmen/museum	Mo–Fr 9:00–12:30, 13:00–16:00; 1. Sa im Monat 14:00–16:00; Feiertag zu
+0	Praxis Thomas Wünsch	Marburger Straße 28	Frankenberg (Eder)	522	2925	06451 8009	praxis-wuensch.de	Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di 15:00–17:00; Do 16:00–18:30
+44				548	2940
+40	Ederberglandbad			542	3011	06451 755484	www.egf-frankenberg.de/de/Baeder/
+46				562	2797
+45				570	2799
+50				566	2805
+26	Ergotherapie-Praxis Anja Eckel-Gerlach			552	2839	06451718500
+56	Reithalle			579	2849
+10,0	Hausarztpraxis Eisfeld/ Sarac	Röddenauer Straße 12	Frankenberg (Eder)	566	2873	06451 9851	www.praxis-eisfeld-sarac.de
+24	Physio Lounge			568	2891
+23	Dr. Eidenmüller			563	2896
+29	FußBewusstsein Carola Meister			564	2897
+34,33	do true Pilates			566	2897
+0,10	Dr. Engelhard u. Dr. Wihl	Stapenhorststraße 7	Frankenberg (Eder)	579	2904	06451 6036	engelhard-wihl.de
+23	Dr. Himmel	Stapenhorststraße 9	Frankenberg (Eder)	580	2909
+1	Dr. Ulrich Becker			556	2913
+22	Kreiskrankenhaus Frankenberg	Forststraße 9	Frankenberg (Eder)	618	2920	06451 550	www.krankenhaus-frankenberg.de
+23	Dialysis Dr. Gouw			627	2920
+0	Ärztlicher Bereitschaftsdienst	Forststraße 9		622	2924		www.bereitschaftsdienst-hessen.de	Mo–Di, Do zu; Mi, Fr 20:00–21:00; Sa–So, Feiertag 10:00–14:00
+66	Museum im Kloster Frankenberg	Bahnhofstraße 8-12	Frankenberg (Eder)	575	2924	0151 20551597	www.landkreis-waldeck-frankenberg.de/museumimkloster	Mi, Sa 14:00–17:00; So 11:00–17:00
+7	Bodien & Kollegen	Bahnhofstraße 17	Frankenberg (Eder)	566	2936	06451 9553
+45				550	2943
+1	Stephan Bitter	Bahnhofstraße 28	Frankenberg (Eder)	576	2944	06451 9000
+1	Dr. med. dent. Hermann Stahl			590	2945	06451 71201		Mo–Fr 8:00–12:30; Mo 14:00–17:30, Di 14:00–18:30, Do 14:00–17:30
+1	Dr. med. dent. Ulrich Sieber	Neustädter Straße 25	Frankenberg (Eder)	589	2961	06451 23272
+1	Za Breidenbach-Pohlmann/Faulhaber			568	2976
+33	corpus pro	Illersteg 7	Frankenberg (Eder)	614	2995	06451 4089150	www.corpus-pro.com	Mo–So 6:00–0:00
+1	Gofran Dali			587	3007		www.zahnarzt-am-obermarkt.de
+72	Stadtbücherei	Pferdemarkt 20	Frankenberg (Eder)	586	3031			Mo 10:00–13:00, 15:00–18:30; Di 14:00–17:00; Mi 10:00–13:00, 15:00–18:30; Fr 14:00–17:00; Sa 10:00–12:00
+23	Dr. med. Jochen Keute			642	4764			Mo–Fr 8:00–17:00
+86	Bürgerhaus Löhlbach	Armsfelder Weg 1	Haina (Kloster)	635	4831		www.haina.de/seite/348503/b%C3%BCrgerhaus-l%C3%B6hlbach.html
+40,46,44	Waldschwimmbad Löhlbach	Armsfelder Weg 15	Haina (Kloster)	618	4871	064569289003	www.haina.de/verzeichnis/visitenkarte.php?mandat=167289
+64	Wildpark Frankenberg			679	2972		www.frankenberg.de/wildpark.html	Immer offen
+66	Heimatmuseum Geismar	Wildunger Straße 17a	Frankenberg (Eder)	736	3600		http://www.spinnen-weben.de
+33	Sportscheune	Nordstraße 46		661	4738	06455 7558166		Mo–Fr 7:00–22:00; Sa 8:00–18:00; So, Feiertag 8:00–16:00
+39	TSV Löhlbach			660	4899
+39	TSV Löhlbach			666	4930
+38,60	Schützenverein Löhlbach e.V.			733	4953
+44				794	896
+63	Modellflugplatz Bromskirchen			814	1429
+34,33	Profitness-Coaching Ricarda Sieber	Sachsenberger Straße 3	Frankenberg (Eder)	799	3058	06451716733	www.profitness-coaching.de
+1,0	Dr. Jürgen Wieland	Ehlingshäuser Straße 1	Frankenau	921	4316
+23	Gemeinschaftspraxis Dr. Mark Uffelmann u. Julia Dobry	Ehlingshäuser Straße 1a	Frankenau	924	4321	06455 237
+24	Physio-Praxis Pape	Ehlingshäuser Straße	Frankenau	925	4324	06455 911707		Mo–Do 7:00–19:30, Fr 7:00–13:30
+66	Kulturarche Frankenau			947	4414
+0	Praxis Scheller Müller	Sauerlandstraße 12a	Allendorf (Eder)	953	1246	02984 777	www.praxis-scheller.de	Mo 15:00–18:00; Mi 8:00–12:00
+29	Med. Fußpflege Sigrid Müller	Sauerlandstraße 22	Allendorf (Eder)	963	1246	02984 8595
+33	Trainingslager Bromskirchen	Unterm Stein 1	Allendorf (Eder)	961	1255	0170 2123519		Immer offen
+46				994	4407
+42	Squash & Tennishalle Frankenau			992	4422
+56	Reit- und Fahrverein Frankenau e.V.		Frankenau	994	4437		http://www.ruf-frankenau.de
+87	Oldtimerfreunde Hallenberg e.V.	Weiferweg 15	Hallenberg	1079	1206	0151 51193487	www.oldtimerfreunde-hallenberg.de	Keine regelmäßigen Öffnungszeichen
+0	Arztpraxis Paffe/Impelmann	Nuhnestraße 5	Hallenberg	1127	1210	02984 92100	http://www.hausarzt-hallenberg.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+78	Infozentrum Kump	Petrusstraße 2	Hallenberg	1101	1218
+66	Eishäuschen	Merklinghauser Straße 34	Hallenberg	1080	1269
+46				1074	2066
+40	Freibad Rengershausen			1078	2086
+67	Heidkopfturm			1161	906
+79	Freilichtbühne Hallenberg			1197	1124		www.freilichtbuehne-hallenberg.de
+39	Naturbad	Nuhnestraße 40	Hallenberg	1203	1156
+40	Hallenbad Hallenberg	Elbersbach 20	Hallenberg	1159	1157
+39	Dreifachturnhalle			1156	1158
+40	Naturbad Hallenberg			1205	1165
+44				1154	1848
+86	Bürgerhaus Sachsenberg			1240	2887
+67	Ziegenhelleturm			1257	294
+50,51				1258	1120
+44				1325	1147
+66	Heimatmuseum			1255	2862
+64	Lama- und Ziegengehege			1328	3402
+37	Lettische Blockhaussauna			1349	3463
+64	Wildgehege			1320	3468
+44				1285	3667
+67	"Aussichts-Bilderrahmen"			1424	538
+67	Sauerland-Stabil-Panorama-Stuhl			1355	1264
+38,60	Schützenverein Orketal 1960 Oberorke e.V.			1370	3454
+67	Burg-Kanzel			1544	618
+67	Aussichtsplattform am Hilmesberg			1490	1108
+67	Hohe Schlade			1522	1123
+44				1490	1244
+66	Schwerspatmuseum Dreislar	Am Scheidt 2	Medebach	1499	1893	02982 92985924	schwerspatmuseum.de	Do–So 14:00–17:00
+44				1491	1894
+60	Schützenhalle Züschen	An der Knüle 8	Winterberg	1553	645
+67	Bollerbergturm	Bollerbergstraße 100	Hallenberg	1590	1108			Immer offen
+44				1597	3700
+36				1597	3826
+67	Hagenstein			1632	4086
+66	Langen Scheune			1674	2119
+44				1675	2148
+45				1710	2964
+44				1711	2966
+67	Schöne Aussicht			1670	3401
+46				1735	3925
+46				1723	4381
+44				1722	4383
+67	Christian's Eck			1667	4828
+67	Fünfseenblick Edersee			1685	4917
+52				1747	4962
+44				1723	4979
+51	MTB Übungsparcours			1848	51
+39	Veltins EisArena			1835	107		www.veltins-eisarena.de
+67	NaturWerkStatt Medelon			1805	1755
+67	Sauerlandblick			1785	3396
+44				1755	3882
+46				1819	4275
+57	TSV Hessen - Frankenberg	Hohe Fahrt 4	Vöhl	1766	4417
+57	Fähre Asel Boote&Kanus			1824	4540			Di–Sa 10:00–17:00; So 10:00–16:00; Mo zu
+46				1814	4576
+44				1812	4576
+52				1844	4789
+57	Gabi's Strandcafé			1801	4954
+38,57	SSGE Segelsportgemeinschaft Edersee e.V.	Knippenberg 39	Edertal	1809	4978		http://www.ssge.de
+49	Kletterwald Winterberg			1863	24		http://www.kletterwald-winterberg.de
+39	Kleinkaliber Schießstand			1877	31
+39	Freestyle Area			1879	40		www.freestyle-area.de
+51	The Mother Bikepark Winterberg	Kapperundweg 3	Winterberg	1852	46	02981 9199909	bikepark-winterberg.de
+44				1882	156
+67	St. Georg-Sprungschanze			1940	167
+37	Der Brabander Sauna & Spa			1924	203		brabander.de/wellness/
+33	Pulsschlag Fitness-Studio	Am Waltenberg 49	Winterberg	1927	242		pulsschlag-training.de	Mo–Fr 18:00–21:30
+69	Monkey Island	Im Mühlengrund 25	Winterberg	1908	260		monkeyislandwinterberg.de
+31	Udompai - Thai Massage	Am Waltenberg 50	Winterberg	1928	266			Mo–Fr 10:30–18:30; Sa 10:30–20:00; So 12:30–17:30
+33	Sporthalle Geschwister Scholl Gymnasium Winterberg			1886	276
+80	Filmtheater Winterberg	Nuhnestraße 13	Winterberg	1930	301		www.filmtheater-winterberg.de
+1	Zahnarztpraxis Dr. Med. Dent. Daniel Castillo-Chevallier	Poststraße 1	Winterberg	1939	331	02981 2708	www.winterberg-zahnarzt.de
+1	Grickschat	Marktstraße 9	Winterberg	1947	349			Mo–Do 8:00–12:00; Mo, Di, Do 14:00–18:00; Fr 8:00–12:00, 14:00–16:00
+23	Dr. med. Erich Schuster	Marktstraße 9	Winterberg	1947	350			Mo–Fr 7:30–12:00; Mo–Di, Do–Fr 16:00–18:00
+23	Sauerlandpraxis			1944	357
+29	Podologische Praxis Christina Trippe	Hauptstraße 15	Winterberg	1942	358
+31	Ooy Lumtong Thai Massage	Hauptstraße 29	Winterberg	1941	373	02981 9285611		Mo, Di, Do–Sa 10:00–19:00
+22	St. Franziskus-Hospital Winterberg	Franziskusstraße 2	Winterberg	1933	374	02981 802 0	gesundheitszentrum-winterberg.de	Immer offen
+39	Geschwister Scholl Gymnasium	St.Sebastianus Weg 4	Medebach	1941	1980
+46				1918	1996
+45				1922	2002
+40	Hallenbad Medebach			1947	2007
+33	Reha-Vital Jochen Wolf	Ringstraße 6	Vöhl	1851	3976	05635 993757
+67	Hochstein			1929	4247
+44				1950	4439
+67	Katzenstein			1865	4496
+46				1870	4819
+57	DKV Campingplatz Edersee		Vöhl	1859	4822	05635 202	dkv-campingplatz-edersee.de
+44				1872	4822
+67	Schöne Aussicht Kahle Haardt			1910	4941
+67	Kahle Haardt			1898	4961
+55	Golfclub Winterberg			2030	90
+39	corpus pro Winterberg	Am Hagenblech 73	Winterberg	2003	320	029819199837	corpus-pro.com	Mo, Fr 6:00–0:00; Sa, So 6:00–0:00
+53	Bowlhaus	Orkestraße 2	Winterberg	2003	338		http://bowling-winterberg.de
+54	Minigolf & Billardgolf			1961	346
+36				1972	368
+40,37	Schwimmbad Winterberg			1968	377		www.winterberg.de/aktivitaeten-wohlfuehlen/freizeitangebote/schwimmbaeder-seen/schwimmbad-winterberg/	Mo–So 11:00–22:00
+69	Cool Club			2007	417
+67	Aussichtspunkt am Gipfel von Burg			1964	717
+67	Naturkino			1997	723
+52				2020	724
+44				2018	724
+66	Städtisches Museum Medebach	Oberstraße 26	Medebach	2003	2013			Mi 15:00–17:00; Do, So 10:00–12:00
+52				2005	2017
+0	med2 Medebach	Oberstraße 27	Medebach	1996	2021
+1	Dr. Peter Ricken & Marco Betros			1992	2023			Termine nach Vereinbarung
+23	Sauerlandpraxis			1978	2041
+1	Komischke & Kollegen			2006	2072
+45				1988	2132
+50				1991	2133
+44				1992	2134
+53	Sportlertreff	Nordstraße 2	Lichtenfels	2015	3004
+45	Ascheplatz			2028	3009
+66	Museumsscheune			2003	3087
+66	Dorfmuseum Goddelsheim	Kirchweg 10	Lichtenfels	2005	3089
+67	Wildbeobachungshütte			1998	4018
+42	TC Vöhl			1996	4320
+56	Reithalle Vöhl			1981	4332
+56	Reit- und Fahrverein Vöhl			1985	4335		rfv-voehl.jimdofree.com
+38	T.S.V. Vöhl			2042	4462
+40	Henkel-Erlebnisbad Vöhl			2043	4470	05635 370	www.freibaeder-voehl.de
+46				2108	1873
+44				2105	1874
+54	Mountain Golf			2079	1925
+40,37	Aqua Mundo			2069	1938			Mo–So, Feiertag 10:00–21:00
+46				2073	1943
+67	Hasenkammerblick			2123	1990
+36				2075	3496
+40	Waldschwimmbad Marienhagen			2107	4073
+44				2130	4125
+33	FunFitness24			2051	4440		funfitness24.de
+49	Hochseilgarten			2227	1137		aktiv-im-sauerland.de/tour/teamparcours/
+67	Ringwall			2207	1183
+44				2165	3917
+51				2164	3919
+67	Schaukanzel			2266	220
+44				2282	624
+56	Tannenhof			2289	2435
+38	SSG Ense-Nordenbeck e.V. 1966			2334	3537
+44				2335	3541
+45				2333	3541
+86	Jugendraum			2333	3635
+54	Adventure Golf Winterberg			2396	602		www.adventuregolf-winterberg.de
+39	Hochsauerlandhalle	Hildfelder Straße 18	Winterberg	2422	614
+44				2399	1631
+45				2384	3906
+44				2378	3907
+67	Stele höchster Punkt Meineringhausen			2396	4181
+67	Rollborner Warte			2400	4901			Immer offen
+39	Kartbahn Niedersfeld			2477	264		www.kartbahn-winterberg.de/Index.html
+36				2543	336
+39	High Five	Grönebacher Straße 100	Winterberg	2530	390		http://www.wakeandwaterwinterberg.de
+45				2525	402
+46				2518	405
+44				2536	1538
+52				2489	1788
+36				2502	3239
+67	Georg-Viktor-Turm			2512	3275			März–Okt: 9:00–19:00
+36				2521	3285
+67	Dalwigker Warte			2511	4138
+36				2545	4395
+56	Reithalle Sachsenhausen			2479	4989
+44				2588	272
+33	Fitnessclub Niedersfeld e.V.	Alter Schulweg 10	Winterberg	2593	293		www.fitnessclub-niedersfeld.de
+72	Touristinformation	Josefsweg 1	Winterberg	2599	298			Mo–Fr 10:00–12:00, 14:00–16:00; Sa 10:00–12:00
+36	Kneippanlagen Neuerhagen			2620	394
+39	Düdinghausen Rennstrecke			2649	2200
+67	Totholz / dood hout			2607	3172
+67	Klusenberg			2583	3274
+56	Reitanlage Am Ellerbruch			2606	3637		www.reiten-korbach.de
+55,46,52,39	Laola Sport- und Funpark	Am Ellerbruch 8		2637	3639	01515 9954724	www.laola-korbach.de	Fr 15:00–22:00; Sa–So 11:00–22:00
+44				2628	3646
+52				2629	3646
+66	Korbacher Spalte			2619	3803
+66	GeoFoyer Kalkturm Korbach			2630	3820
+67	Friedrich's Blick			2596	4410
+39	EWF Biathlon Sportarena			2741	1361
+42	Tennis-Center Korbach	Westring 46	Korbach	2723	3544
+72	Medienzentrum Korbach			2691	3565	05631 954105	http://www.medienzentrum-korbach.de/kontakt/index.htm
+39	Hauerstadion			2724	3582
+38,35	TSV Korbach - Abteilung Boxen	Südring 12	Korbach	2681	3584
+46				2733	3585
+38,33	Fitness Vitalfarm	Südring 12	Korbach	2681	3587	05631 63018
+36				2691	3588
+38	Vereinsheim TSV Korbach			2731	3595
+39	Kreissporthalle II			2730	3604			Nach Bedarf
+44				2732	3614
+40	Goldbad	Medebacher Landstraße 10	Korbach	2722	3629	05631 5689960	www.hallenbad-korbach.de	Mo 10:00–22:00, Di–Fr 6:00–22:00, Sa–So 9:00–22:00
+25,8	Hans-Joachim Stroth			2748	3654	05631501490		Nach Vereinbarung
+24	Schröder			2749	3655	05631503518		Nach Vereinbarung
+1	Denticum			2749	3655	05631604041		Nach Vereinbarung
+28,16	Vitos Psychiatrische Tagesklinik Korbach	Friedrich-Bangert-Straße 18	Korbach	2696	3668	05631 505790
+28,16	Vitos psychiatrische Ambulanz Korbach	Enser Straße 50	Korbach	2655	3675	05631 9532 0
+73	Musikschule Korbach			2723	3680		www.musikschule-korbach.de/index.php
+36				2736	3680			Immer offen
+52				2742	3685
+28	Dr. med. Julia Günther-Pusch			2732	3692	05631 914500		Nach Vereinbarung
+75	Tanzschule Julia Müller			2737	3697	06451 24637	www.tanz-mueller.de
+86	Jugendhaus	Kirchstraße 20	Korbach	2737	3700		www.korbach.de/Die-Stadt/Rathaus-Service/Stadtverwaltung/Au%C3%9Fenstellen/Jugendhaus	Nov–März: Sa 15:00–20:00; Di–Fr 15:00–20:00
+0	Antje Brand			2733	3700	05631 3160		Mo–Di 8:00–13:00, 15:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 15:00–18:00
+72	Stadtbücherrei Korbach	Professor-Kümmell-Straße 14	Korbach	2726	3701			Di–Fr 11:00–18:00
+79	Freilichtbühne Korbach e.V.			2711	3702
+78	Kunstverein Hansestadt Korbach e.V.			2735	3703			Di–Fr 16:00–18:00; Sa, So, Feiertag 15:00–17:00
+44				2654	3704
+86	Bürgerhaus	Kirchstraße 7	Korbach	2736	3704		www.korbach.de/index.php?object=tx%7c2452.10&ModID=9&FID=1491.1167.1
+75	Kinder-Tanzwelten			2729	3706		www.kinder-tanzwelten.de
+39	Turnhalle Westwallschule			2697	3707
+1,2	Inga Rössler	Kirchstraße 6	Korbach	2750	3708	05631 62200	www.kfo-korbach.de	Mo–Do 8:00–12:00; Mo, Do 13:30–17:00; Di 13:30–18:00
+27	Heike Vogel			2722	3708	056314600
+22	Hessenklinik Stadtkrankenhaus Korbach	Enser Straße 19	Korbach	2674	3710	05631 5690	www.krankenhaus-korbach.de
+10	Andreas Rauscher	Dr.-Hartwig-Straße 15-19	Korbach	2682	3711	05631 503480		Mo–Fr 8:00–12:00; Feiertag zu; Nach Vereinbarung
+17	Urologie Korbach	Dr.-Hartwig-Straße 15-19	Korbach	2682	3712	05631 988910	urologiekorbach.de	Mo–Fr 9:00–12:00; Mo–Di, Do 15:00–17:00; Feiertag zu; Nach Vereinbarung
+15,19	Praxis für Neurochirurgie Guido Hoffmann	Dr.-Hartwig-Straße 15-19	Korbach	2682	3713	05631 6205180		Mo, Do 9:00–12:00, 13:00–15:00; Feiertag zu; Nach Vereinbarung
+24,16,26	Praxis für Physiotherapie und Ergotherapie Schmitz, Zentrum für Kindertherapie	Stechbahn 18	Korbach	2718	3713	05631 5061699	www.schmitz-physiotherapie.de/index.php
+0	Hausärztliche Praxis Kaplienko-Wolff, Adwan, Wolff	Stechbahn 18	Korbach	2718	3714	05631 4007
+19,8	Chirurg Lamprousis			2717	3714	05631 61001		Mo, Di, Do, Fr 8:00–11:00, Mo, Do 15:00–17:00
+29	Praxis für Podologie	Professor-Bier-Straße 10	Korbach	2745	3714
+28	Dipl.-Psych. Szilvia Wagner	Professor-Bier-Straße 10	Korbach	2744	3714
+15,16	Gemeinschaftspraxis Brüggemann	Dr.-Hartwig-Straße 15-19	Korbach	2682	3714			Mo–Fr 8:30–12:30; Mo, Do 16:00–18:00; Feiertag zu; Nach Vereinbarung
+20	Radiologische Gemeinschaftspraxis Korbach	Dr.-Hartwig-Straße 15	Korbach	2683	3715			Mo–Fr 8:00–19:00; Feiertag zu; Nach Vereinbarung
+19	Medica Aesthetica			2749	3717
+0	Ärztlicher Bereitschaftsdienst Korbach	Dr.-Hartwig-Straße 13a	Korbach	2681	3718			Mo–Fr zu; Sa–So, Feiertag 11:00–15:00
+10,11,13	MVZ Korbach			2681	3719	05631 650920	mvz-korbach.de	Mo–Di 8:00–18:00; Mi 8:00–14:00; Do 8:00–16:00; Fr 8:00–12:00; Feiertag zu
+36				2702	3720
+66	Wolfgang-Bonhage-Museum	Kirchplatz 2	Korbach	2714	3724			Di–So, Feiertag 12:00–16:30
+0	Hausarztpraxis Susanne Haupt	Klosterstraße 14a	Korbach	2733	3732	05631 8186	www.hausarzt-korbach.de	Mo 8:00–12:30, 16:00–18:00; Di–Fr 8:00–12:30; Do 8:00–11:30, 16:00–19:00
+44				2698	3733
+24	Physiotherapie Goos	Marktplatz 4a	Korbach	2709	3739	05631 60629		Nach Vereinbarung
+30	Praxis für Gestaltherapie			2716	3741	05631 920143		Nach telefonischer Vereinbarung
+64	Horst-Sude-Voliere			2702	3752			Immer offen
+45				2727	3755
+44				2727	3758
+30,25	Gesundheits- und Therapiezentrum			2738	3760	056315011300
+0	Joachim Kühlwein			2668	3788
+1	Wilke			2667	3792
+75	Tanzschule Mundhenke	Frankenberger Landstraße 3	Korbach	2670	3802		tanzschule-mundhenke.de
+45				2662	3851
+24	Physiotherapie De Bruyn			2709	3892	05631 505 1283	www.physio-korbach.de
+24,26	Praxis Für Ergotherapie			2711	3894	05631 98400		Nach Vereinbarung
+39	Kreissporthalle II			2732	3936
+4	Kinderarzt Dr. Bökemeier	Fröbelstraße 27	Korbach	2738	3951	05631 60360	http://www.kinderarzt-boekemeier.de	Mo–Fr 8:00–12:30, Mo, Di, Do 14:30–17:30
+36				2725	4878
+52				2725	4878
+24	811 Physio by Thomas Schmidt	Hauptstraße 27a	Waldeck	2733	4880	05634 285 9922	www.811-physio.de
+86	Bürgerhaus	Kübenborn 1	Waldeck	2720	4889
+66	Heimatmuseum Höringhausen	Hauptstraße 39	Waldeck	2725	4902	05634 91233		Nach Vereinbarung
+49				2785	997		www.ettelsberg-seilbahn.de/ettelsberg/klettern/
+67	Hochheideturm			2785	998		www.ettelsberg-seilbahn.de/page/turm.php
+66	Jagdporzellan-Museum und Falknerausstellung			2848	1095
+39	Mühlenkopfschanze			2750	1146
+49	Naturhochseilgarten Willingen			2756	1150		www.kombinatour.de/#pane-4
+46				2813	1592
+40	Freizeit-Freibad Usseln			2816	1604
+66	Heimatmuseum Usseln	Ringstraße 52	Willingen (Upland)	2833	1636		http://www.usseln.de/freizeiteinrichtungen/heimatmuseum/	Mi, Sa 16:00–18:00
+66	Upländer Milchmuhseum	Korbacher Straße 6	Willingen (Upland)	2822	1650	05632 922222	www.muhseum.de	So–Mo zu; Di–Sa 11:00–17:00
+66	Curioseum			2801	1793		www.curioseum-willingen.de
+66	Geo-Infostube "Im Ohl"	Im Ohl 42	Willingen-Usseln	2785	1963
+33	NewFit24	Briloner Landstraße 87	Korbach	2826	3483	05631 5017383	www.newfit-24.de/korbach/	Immer offen
+0	Gemeinschaftspraxis Dr. Gouw und Dr. Ehret	Weizackerstraße 20	Korbach	2815	3484
+80	Cine K			2830	3496	05631 56895 0	kinokorbach.de
+53	Stars & Strikes Bowlingcenter			2831	3499	05631 56895 20	bowling-korbach.de
+24,25	Karoline Potthoff			2848	3572
+44				2769	3591
+33	Clever fit	Am Mühlengraben 2	Korbach	2811	3591
+45				2768	3593
+36				2754	3599
+30	Cryo Center Korbach			2789	3601	056315039703
+86	Stadtteiltreff Johannes			2759	3602
+30	Entdecke Yoga & Ayurveda	Schlesische Straße 26	Korbach	2763	3607		entdeckeyoga.com
+24,25	maik oeldemann			2772	3638	05631 6209777	www.physiowelt-korbach.de
+39	ProBody			2771	3639
+6	Najjar			2770	3639			Mo, Di, Do 8:00–18:00; Mi 8:00–14:00
+0	Gemeinschaftspraxis Fritzsche, Cyrus			2770	3640	05631 8173	www.hausarztpraxis-korbach.de	Mo, Di, Do 7:30–18:00; Feiertag zu; Mi 7:30–11:30; Fr 7:30–13:00
+1,2	Dr. M. Heidel	Louis-Peter-Straße 5	Korbach	2768	3643
+24	Physiotherapie De Bruyn			2777	3651		physio-korbach.de	Nach Vereinbarung
+24,25	Katja Langerzik	Hagenstraße 32	Korbach	2773	3652		www.osteopathie-korbach.de	Montag bis Freitag nach Vereinbarung
+16	Vitos Kinder- und Jugendambulanz für psychische Gesundheit Korbach	Skagerrakstraße 4	Korbach	2805	3671
+3	Karin Rein	Ermighäuser Weg 3	Korbach	2783	3694	05631 501 000 1	www.gyn-rein-korbach.de
+1	Gemeinschaftspraxis Schüttler Büchsenschütz-Göbeler			2760	3700	05631 3199
+10,0	Gemeinschaftspraxis Weidemann Eigenbrodt			2761	3700	05631 2994
+24	PhysioFit Schattschneider	Briloner Landstraße 4-6	Korbach	2765	3702	05631 9372626	www.physiofit-korbach.de
+28	Dr. Med. Monika Paternoster	Flechtdorfer Straße 3a	Korbach	2771	3704	05631 6200335
+13,14	Dr. Med. Gerhard Eschenhagen	Flechtdorfer Straße 3a	Korbach	2770	3704	05631 4045		Mo–Fr 9:00–12:00; nach Absprache
+10	Dr. med. Helmut Goldhofer			2766	3704	05631 5063692		Mo–Fr 8:00–11:00; Mo–Di, Do 15:00–17:00; Feiertag zu
+24	Krankengymnastikpraxis Med Aktiv	Flechtdorfer Straße 3a	Korbach	2771	3704	05631 4100
+29	Podologische Praxis Gudula Giefers-Seiwert			2767	3705	056315799306
+0	Hausarztpraxis Kandizora	Flechtdorfer Straße 3a	Korbach	2770	3705	05631 5041280		Mo–Fr 8:00–12:00; Mo, Di, Do 16:00–18:00
+24	TK Physio	Nordwall 1	Korbach	2755	3705	05631 5063390	www.tk-physio.de	Mo–Do 8:00–20:00; Fr 8:00–17:00; Feiertag zu; Nach Vereinbarung
+1	Praxis Tristan Jäger	Nordwall 1	Korbach	2755	3705	05631 63990	zahnarzt-korbach.info
+6	Lichtblick MVZ	Am Berndorfer Tor 5	Korbach	2759	3706	05631 63068	www.lichtblick-nordhessen.de/standorte/korbach.html
+16,28	Praxis für Psychologische Psychotherapie			2759	3706	05631 9214060	www.psychotherapie-korbach.de	Nur nach telefonischer Vereinbarung
+1	Zahnarzt Mike Salzer			2763	3710	05631 66700	http://zahnarzt-salzer.de
+33	REHA FIT	Am Hauptbahnhof 13	Korbach	2790	3710
+26	PEP - Praxis für Ergotherapie und Prävention	Flechtdorfer Straße 4	Korbach	2766	3711	05631 9378266	www.ergo-korbach.de
+24	Praxis für Physiotherapie & Yoga	Flechtdorfer Straße 4	Korbach	2766	3712	05631 9377055	www.physio-yoga-korbach.de
+10	Onkologische Praxis Waldeck-Frankenberg	Flechtdorfer Straße 4	Korbach	2766	3712	05631 9373900	www.onkologie-wf.de
+35	WingTsun Akademie Aslan	Am Berndorfer Tor 2	Korbach	2762	3713		http://ewto-akademie-aslan.de/index.php/2012-11-20-02-38-33/korbach
+28	Pyschotherapeutische Praxis für Kinder, Jugendliche und Eltern	Am Berndorfer Tor 2	Korbach	2761	3714		www.psychotherapie-lueders.de
+75	Tanz Etage	Am Berndorfer Tor 2	Korbach	2761	3714		http://www.tanzetage-korbach.de
+24,25	Juliane Wittmer-Eigenbrodt	Auf dem Kampe 1b	Korbach	2778	3715	05631 4948		Nach Vereinbarung
+30	Praxis Für Akupressur			2767	3719		www.praxislehr.de	Mo–Fr 10:00–18:00; Sa 10:00–14:00; Feiertag zu
+3	Bettina Albrecht			2751	3719
+7,19	Gemeinschaftspraxis Kurt Bodien Dr. Med. Guido Hoffmann Dr. Med. Klaus Filipponi	Bahnhofstraße 11	Korbach	2774	3724	05631 3008		Mo–Fr 8:00–11:00, Mo, Di, Do 14:30–17:00
+1	Zahn Zentrum Korbach	Am Hauptbahnhof 7	Korbach	2782	3729	05631 63950	zahn-zentrum-korbach.de	Nach Vereinbarung
+8	Dr. Arno Morgenstern	Arolser Landstraße 9	Korbach	2768	3735	056312546		Mo–Di, Do–Fr 8:00–12:00, 14:00–17:00; Mi 8:00–13:00; Feiertag zu
+33	EMS Plus			2780	3737			Nach Vereinbarung
+27	Praxis für Sprachtherapie	Am Hauptbahnhof 6	Korbach	2780	3738
+30	Familienpraxis Plotz-Potthoff & Werning	Am Hauptbahnhof 6	Korbach	2781	3738	05631 8617	familienpraxis-korbach.de/index.php	Mo–Fr 8:00–13:00, Mo 15:00–19:00, Di, Do 15:00–18:00
+1	Martina Pfannkuche			2777	3742	05631 50 676 22
+1	Dr. Christiane Figge			2785	3751	05631 7524	www.zahnarztpraxis-korbach.de	Mo 8:00–12:00, 14:00–18:00; Di 7:00–12:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 13:00–16:00
+1	Oralchirurgie Freiling	Hopfenberger Weg 12	Korbach	2793	3766	05631 64346	www.oralchirurgie-freiling.de
+36				2797	3776
+34,33	FlowerYoga	Waldmannsbreite 16	Korbach	2790	3787		floweryoga.eu
+39	Paul-Zimmermann-Sportplatz			2792	3855
+39	Kreissporthalle I	Solinger Straße 56	Korbach	2750	3893
+44				2878	79
+51	MTB ZONE Bikepark Willingen	Zur Ruthenaar 2	Willingen (Upland)	2896	933	05632 969820	mtbzone-bikepark.com/willingen
+49,60	Kletterhalle & Bogenschießen Willingen	Zur Hoppecke 9	Willingen (Upland)	2923	967
+65	Fantastic Rooms	Zur Hoppecke 6	Willingen (Upland)	2927	1053	05632 9664655	www.fantastic-rooms.de	Mo–So, Feiertag 10:00–18:00
+46				2910	1065
+36	Corpus Fitness			2918	1073
+66	Jagd-Museum			2852	1085
+51	Mountainbike-Fun-Parcours			2863	1090
+64	Wild- und Freizeitpark Willingen	Am Ettelsberg 2	Willingen (Upland)	2851	1101		www.wildpark-willingen.de
+23	Ärztehaus	Neuer Weg 7	Willingen (Upland)	2946	1109
+23	Dr. Bender, Dr. Flake, Dr. Woywod	Neuer Weg 7	Willingen (Upland)	2946	1110	05632 6576	http://www.gemeinschaftspraxis-willingen.de
+80	Kino Willingen	Am Hagen 10	Willingen (Upland)	2901	1114	05632 4141	kino-willingen.de
+40	Lagunenbad Willingen	Am Hagen 9 - 10	Willingen (Upland)	2908	1119	05632 969430	www.kurbetrieb-willingen.de/lagunen-erlebnisbad	9:00–23:00
+39	TH1			2926	1125
+31	Lay Thai Traditionelle Thaimassage	Waldecker Straße 23	Willingen (Upland)	2933	1159		www.lay-thai.de	Mo–Sa 10:00–18:30
+54	Abenteuergolf am Viadukt	Am Golfplatz 4	Willingen (Upland)	2894	1170	05632 968190	abenteuergolf-willingen.de
+86	Jugendclub Rhena			2911	2903
+44				2911	2904
+24	TK Physio & Wellness			2915	3282
+39	Homberg-Halle Lelbach	Richtsweg 10	Korbach	2880	3309
+69	La Le Lu Abenteuerland	Raiffeisenstraße 9	Korbach	2917	3558		www.lalelu-korbach.de
+45				3047	19
+44				3046	20
+53,60,62	Kart- & Bowlingcenter Willingen	Am Hoppern 4	Willingen (Upland)	2951	981		www.kartbahn-willingen.de
+75	C'est la vie			2952	1074	05632 987 0	http://www.goebel-hotels.com/willingen/landhotel/	Do, Fr ab 19:30
+24	Therapie Plus Willingen	Zum Kurgarten 11	Willingen (Upland)	2952	1094	056329669840	www.therapieplus-willingen.de
+67	Ehrenmal			2990	1140
+36				2951	1958
+44				2952	1960
+38	Vereinsheim Eimelrod	Am Mühlenbach 20	Willingen (Upland)	2996	1999
+40	Freibad Berndorf			3034	4102		www.twistetal.de/freizeit-aktivitaeten/freibaeder/
+44				3036	4104
+44				3245	293
+66	Kutschenmuseum			3208	306			Auf Anfrage
+67	Schwalenburg			3157	1250
+50				3251	307
+67	Dommelturm			3318	1696
+44				3312	2883
+44				3320	4079
+86	jugendclub 1990			3316	4080
+67	Olsberg			3428	30
+23	Klinik Brilon-Wald	Friedrich-Köster-Weg 2	Brilon	3356	835		www.reha-kbw.de
+67	Klippe			3363	2911
+60	Schützengesellschaft 1567 Mühlhausen e.V.			3354	4054
+40	Freibad Twiste			3371	4564
+45				3370	4569
+35	Taiji-Kungfu Schule			3374	4634
+79	Freilichtbühne Twiste	Freilichtbühne Twiste 1	Twistetal	3437	4660	05695 8135	freilichtbuehne-twiste.de
+24	Kleine Turnhalle			3370	4710
+60	Schützenhalle			3465	2018
+39	Wirmetalhalle	Hinterm Gürenberg 8	Diemelsee	3510	3230
+38,41	SV Gembeck 1960			3537	3930
+66	Phillipsstollen - Briloner Eisenberg			3641	178		heimatbund-olsberg.de/philippstollen/	Apr–Okt: Fr ab 16:00
+67	Borberg			3552	290
+46				3628	2193
+46				3648	2267
+36				3648	2271
+40	Familien- und Erlebnisbad Heringhausen	Kirchstraße 6	Diemelsee	3635	2288		diemelsee.de/schwimmbad-heringhausen/	Mo, Do 13:00–21:00; Di, Mi, Fr 9:00–21:00; Sa 9:00–19:00; Feiertag, So 9:00–18:00
+66	Visionarium			3635	2289			Mo–Fr 9:00–19:00, Sa, So 22:00–18:00
+55	Golfpark Diemelsee (Adventure Golf)	Siekes Weg 1	Diemelsee	3649	2342
+1	Zahnarztpraxis Martin Dröge			3606	3004
+1	Dentalwerkstatt			3607	3006
+0	Herr Dr. med. Claus Haeser			3600	3031
+28	Heilkundliche Praxis für Psychotherapie und Hypnose			3633	3044
+24	de bruyn			3601	3046	056338499922
+0	Herr Dr. med. Mahmoud Alsallal			3610	3060
+24	Krankengymnastik Heidrun Steinhard			3592	3060
+46				3634	3069
+53	Waldkegelbahn Adorf			3577	3141
+67	Bismarckwarte Mengeringhausen			3564	4734		http://www.warttuerme.de/Hessen/RB_Kassel/LK_Waldeck_Frankenberg/Bad_Arolsen/bad_arolsen.html
+46				3633	4819
+40	Walmebad			3637	4825
+0	Gemeinschaftspraxis Hahn	Landstraße 61	Bad Arolsen	3634	4875	05691 3704	http://www.arztpraxis-strohbach-hahn.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00, Di 16:00–18:00
+39	TuSpo Mengeringhausen			3578	4952
+44				3685	705
+45				3705	720
+67	kleiner Poppenberg			3717	762
+40	Waldfreibad Gudenhagen			3724	930	02961 8627	www.brilon.de/kultur-freizeit-tourismus/hallen-und-freibaeder/waldfreibad-gudenhagen/
+36				3735	1424
+40	Hallenbad Hoppecke	Berliner Straße 12	Brilon	3749	1426
+68	Hundestrand			3656	2216
+57	Koch			3738	2228
+67	Sankt Muffert			3713	2298
+38,57	Sport Segelclub Diemelsee			3659	2300
+38	Sportlerheim Adorf			3656	3084
+1	von der Emde	Landstraße 39	Bad Arolsen	3661	4864			Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–18:00
+79	Statt Theater			3654	4894		statt-theater.net
+6	Dr. Kusber			3657	4904	05691 3135
+66	Museum Haus und Handwerk	Hintere Straße 7	Bad Arolsen	3653	4912
+39	Sporthalle	Schulstraße 1	Bad Arolsen	3666	4917
+39	Turnhalle	Schulstraße 2	Bad Arolsen	3665	4926
+56	Reitanlage Neue Herrlichkeit			3826	178		www.neue-herrlichkeit.com
+40	Hotel am Kurpark	Hellehohlweg 40	Brilon	3839	750	02961 9830	www.haus-am-kurpark-sauerland.de
+67	Alte Skisprungschanze			3785	755
+36				3832	764
+6	MVZ und Augenklinik Brilon	Am Schönschede 5	Brilon	3842	834	02961 966220	www.augenklinik-brilon.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+55	Golfclub Brilon e.V.			3845	896		http://www.golfclub-brilon.de
+67	Aussichtsturm			3778	1030
+67	Rundblick-Fernrohr			3812	1074
+67	Fernrohr			3823	1120
+67	Bilstein-Aussichtsplattform			3811	1193
+86	Bürgerhaus Alte Schule	Bontkirchener Straße 16	Brilon	3760	1402
+36				3829	2310
+54	Pit-Pat Minigolf			3831	2312			Mo–So 0:00–24:00
+44				3827	2313
+67	Oberer DiemelseeAusblick			3779	2331
+46				3835	2352
+67	Weisses Kreuz			3842	2416
+24	Krankengymnastik Cleff	Waldstraße 11	Bad Arolsen	3840	4962	05691 806077
+45				3871	112
+51				3872	115
+39	Sportanlage "Zur Jakobuslinde"			3918	499
+50				3908	507
+39	Kreissporthalle Brilon	Zur Jakobuslinde 36	Brilon	3921	510
+42	Tennishalle			3935	553
+60	Die St. Hubertus-Schützenbruderschaft 1417 Brilon			3939	570		www.schuetzen-brilon.de
+33	HSK Performance Center	Strackestraße 22	Brilon	3947	646	0160 90285812	hsk.fitness	Mo–So 6:00–0:00
+40	Hallenbad Brilon	Derkere Mauer 19	Brilon	3929	658	02961 987913	www.brilon.de/kultur-freizeit-tourismus/hallen-und-freibaeder/hallenbad-brilon
+31	Saya Thaimassage			3934	678	02961 985626
+0	MVZ Am Schönschede - Allgemeinmedizin	Derkere Straße 24		3931	680	02961 7807200	www.mvz-brilon.de	Mo–Di, Do 8:00–12:30, 14:00–17:30; Mi, Fr 8:00–12:30
+0	Andreas Witteler			3949	690	02961 963480		Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+10	Dr. Döbbeler			3949	697	02961 3656	www.dr-doebbeler.de	Mo–Di, Do 8:00–11:30, 15:00–17:30; Mi, Fr 8:00–11:30
+4	Michael Ecken, Facharzt für Kinder- und Jugendmedizin			3943	719	02961 1393	www.kinderaerzte-im-netz.de/aerzte/brilon/ecken/hauptseite.html	Mo–Di, Do 7:30–12:00, 14:30–17:00; Mi, Fr 7:30–12:00
+72	Stadtbibliothek Brilon			3939	725	02961 794460	www.stadtbibliothek-brilon.de	So, Di 10:00–18:00; Mi–Fr 10:00–13:00, 14:30–18:00; Sa 10:00–13:00
+1,0,2	Praxis für Zahnerhaltung Dr. Simone Kraft & Henrik Busch	Gartenstraße 3a	Brilon	3949	727	02961 6667	www.praxisfuerzahnerhaltung.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+1	Zahnmedizinisches Zentrum Am Rothaarsteig			3935	735	02961 966330	www.zmz-rothaarsteig.de	Mo, Di, Do 8:00–18:00; Mi 8:00–17:00; Fr 8:00–16:00
+86	Familienzentrum Leuchtturm			3929	740		familienzentrumleuchtturm.de/Start/
+73	Haus der Musik (Musikschule Hochsauerlandkreis)	Heinrich-Jansen-Weg 8		3937	747	02961 94 3220	www.musikschule-hochsauerlandkreis.de/angebote/vor-ort/brilon	Mo, Mi, Fr 9:00–12:00; Di, Do 9:00–12:00, 14:00–16:00
+54	Minigolf Sport Freunde Brilon	Heinrich-Jansen-Weg		3933	751		minigolf-brilon.com
+44				3857	758
+64	Ziegengehege			3855	781
+22	Städtisches Krankenhaus Maria-Hilf	Am Schönschede 1	Brilon	3860	820	02961 780 0	www.krankenhaus-brilon.de	Immer offen
+36				3930	1741
+44				3931	1749
+40	Freibad Vasbeck			3880	3889
+39	Walmestadion			3896	3911
+60	Schützen-Halle	Nordstraße 1	Bad Arolsen	3909	4492
+66	Waldecker Spielzeugmuseum	Ringstraße 15	Bad Arolsen	3886	4518	05691 2925	spielzeugmuseum.net	Mi, So 14:00–16:00
+67	Ratmerstein			4029	566
+36				4015	613
+19	MVZ Am Schönschede - Chirurgie	Schützengraben 21		3973	650	02961 7807000	www.mvz-brilon.de	Mo–Di, Do 8:00–12:30, 14:00–17:30; Mi, Fr 8:00–12:30
+44				4015	656
+29	Schönheitsmanufaktur	Strackestraße 7	Brilon	3954	663	0176 61816229
+33	New Fit 24			3960	675		http://newfit24.de/fitnessstudio/brilon/
+66	Museum Haus Hövener	Am Markt 14	Brilon	3957	683		http://www.haus-hoevener.de	Di–So 11:00–17:00
+1	Joachim Weigel			3960	689	02961 6569
+24	Ergo & Physio Aktiv	Steinweg 15	Brilon	3980	689	02961 9110049	www.ergo-aktiv.com
+0	Dr. med. Thomas Kretzschmar			3959	696		dr-th-kretzschmar.de	Mo–Fr 8:45–13:00; Mo, Do 15:30–18:00
+5	Robert Oebbecke	Bahnhofstraße 12	Brilon	3960	703	02961 9117882		Mo, Do 8:30–13:00, 13:30–17:00; Di 8:30–13:00, 13:30–16:00; Mi, Fr 8:30–13:00
+0	Dr. med. Albrecht Schweizer & Dr. med. Stefan Schauerte	Bahnhofstraße 12	Brilon	3959	703	02961 4248		Mo, Mi 8:00–12:30, 16:00–18:00; Di, Fr 8:00–12:30; Do 8:00–12:30, 16:00–19:00
+1	Dr. med. dent. Eckart Schmidt-Prestin			3964	704
+10,14	Dr. med. W. Redenbach	Keffelker Straße 4	Brilon	3960	756		dr-redenbach.de	Mo, Di, Do 8:00–13:00, 15:00–17:00; Mi, Fr 8:00–13:00
+36				4031	784
+44				4029	785
+39	Well Vita	Almerfeldweg 35	Brilon	4048	809		well-vita.info
+33	Die Fitness Box	Keffelker Straße 45		3981	841		die-fitnessbox.de	Immer offen
+36				3958	858
+80	Cineplex Brilon	Keffelker Straße 62	Brilon	4017	937		www.cineplex.de/brilon/	Mo–Fr 16:00–21:00; Sa–So 14:00–21:00; 24., 31. Dez zu
+44				4050	2676
+36				3982	4219
+44				3981	4221
+33	Gym B7	Ostring 2	Brilon	4072	778	02961 9878309	www.gym-b7.de	Mo, Mi, Do 8:00–21:00; Di 6:30–21:00; Fr 6:30–20:00; Sa, So 9:00–16:00
+36				4064	1842
+67	Forstenberg			4144	2572
+42	Tennishalle Bredelar			4131	2652
+36				4179	1419
+44				4191	1439
+78	Kunstraum Sauerland			4176	2723
+44				4219	2754
+0	Praxis für Allgemeinmedizin Dr. Fang-Müller	Sauerlandstraße 104	Marsberg	4200	2754	02991 334	www.fang-mueller.de	Mo 8:30–12:30, 15:00–17:30; Di 8:30–12:30, 15:00–17:30; Mi, Fr 8:30–12:30; Do 8:30–12:30, 15:00–17:30
+44				4229	2766
+86	Jugendheim	Am Junker 3	Brilon	4255	270			Zu Events
+44				4258	279
+36				4259	280
+63	Modellflugplatz des MFC-Brilon e.V.			4261	1058
+36				4346	1690
+40	Hallenbad Madfeld	Bruchstraße 15	Brilon	4330	2203
+67	Mäuseturm (Donnersberger Warte)			4251	3455
+36				4355	2187
+63	MFC-Marsberg e.V.			4401	3746		http://www.mfc-marsberg.de
+39	Hans Watzke Stadion			4435	3986
+60	Schützenhalle			4355	4484
+33	PRO FORMA	Dütlingstalweg 10	Marsberg	4547	3361		www.proforma-marsberg.de	Mo–Fr 7:30–21:00, Sa 12:00–17:00
+33	KRAFTWERK Fitnessclub Marsberg	Dütlingstalweg 8		4545	3367		www.kraftwerk-fitnessclub.de	Mo–Fr 6:00–0:00; Sa–So 8:00–20:00
+36				4502	3389
+44				4502	3390
+67	Rittersprung			4483	3478
+67	Mödersklippe			4515	3488
+67	Buttenturm			4542	3511
+22	LWL-Klinik Marsberg			4542	3599
+78	Let's go eV Jugendhilfe	Untere Bahnhofstraße 32a	Brilon	4553	1203
+40	Freibad "Badcelona" Alme			4585	1209		www.badcelona-alme.de
+39	Gemeindehalle	Graf-von-Spee-Straße 4	Brilon	4578	1215
+45				4555	1221
+36				4552	1223
+44				4554	1225
+66	Historisches Grubenhaus			4560	1232
+66	Lambachpumpe			4589	1255
+22	LWL-Klinik Marsberg			4577	3397		www.lwl-klinik-marsberg.de
+44				4593	3407
+45				4592	3413
+61	Spieker's Corner	Westheimer Straße 4	Marsberg	4627	3473	02992 3554
+50				4577	3480
+40	Hallenbad und Saunalandschaft Diemeltal	Jahnstraße 9	Marsberg	4600	3502	02992 3078	tourismus-marsberg.de/index.php/aktiv/sport-freizeit/hallenbad-saunalandschaft-diemeltal-marsberg/	Mo 7:00–8:00; Di, Do 7:00–9:30, 15:00–21:00; Mi, Fr 7:00–8:00, 15:00–21:00; Sa–So 8:00–17:00
+72	Stadtbibliothek Marsberg	Trift 2	Marsberg	4613	3509	02992 3077	tourismus-marsberg.de/index.php/entdecken/kultur/
+23	Dr. Betzel & Dr. Söllner	Hauptstraße 6	Marsberg	4619	3526
+75	Saras Tanzstudio	Bäckerstraße 4	Marsberg	4607	3539	0175 7269369	www.saras-tanzstudio.de
+33	KÖRPERFORMEN	Hauptstraße 25	Marsberg	4600	3555			Mo–Fr 10:00–19:00
+22	LWL-Klinik Marsberg			4564	3555
+0	Hausarztpraxis in Marsberg	Hauptstraße 30	Marsberg	4603	3556	02992 97020	www.hausarztpraxis-marsberg.de
+67	Bilsteinturm			4606	3618
+22	Sankt Marien Hospital	Marienstraße 2	Marsberg	4650	3441	02992 605 0	www.bk-marsberg.de/mhm/
+38,41,61	Sportlerheim Hesperinghausen	Birkenkamp 4	Diemelstadt	4713	4071		hesperinghausen.de/sportverein/
+46				4808	3232
+23	Landarztpraxis Mies	Am Bruch 23b		4797	3254	029926569380	www.landarztpraxis-mies.de	Mo 7:00–13:00, 14:00–17:00; Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–12:00
+64	Essenthoer Mühle			4836	3508
+67	Blick ins "Westfälische"			4770	4021
+41,42	Sportplatz Helmighausen	Eichholz	Diemelstadt	4757	4249
+1	Gemeinschaftspraxis Thiele & Bunse-Schmidt	Steinweg 5	Marsberg	4936	4074	02994 323		Mo 8:30–12:00; 14:30–18:00; Di 8:30–12:00; 14:30–18:00; Mi 8:30–12:00; Do 8:30–12:00; 14:30–18:00; Fr 8:30–14:00
+87	Eisenbahnfreunde Marsberg e.V.			4927	4078		www.eisenbahnfreundemarsberg.de	Zeiten online abrufbar
+66	Oldtimer Museum Westheim	Im Winkel 4	Marsberg	4930	4087		westheim.nrw/Vereine/Oldtimer-Museum/	So 14:00–17:00
+86	Haus der Vereine			4932	4097
+44				4991	15
+46				4990	17
+79	Waldarena			4995	650
+23	MVZ Westheim	Kasseler Straße 37	Marsberg	4951	4087		www.mvz-westheim.de/mvzw/

@@ -1,0 +1,945 @@
+11	Nachsorgeklinik Tannheim	Gemeindewaldstraße 75		1	3911	07705 9200	www.tannheim.de
+40	Freibad Tannheim			40	4088
+38,42	Tennisclub Brigachtal e.V.			26	4736		http://tcbrigachtal.de
+45				29	4744
+46				44	4759
+38,60	SSVg Brigachtal			37	4766		www.sportschuetzen-brigachtal.de
+38,41	FC Brigachtal e.V.			41	4767		www.fc-brigachtal.de
+87	Landschafts- und Naturschutzinitiative Schwarzwald e.V.	Kirchplatz 10		66	910		www.lana-schwarzwald.de/impressum/
+0	Dr. med. Friedrich von Flotow & Dr. Petra Robben-Bathe			71	915			Mo–Fr 8:00–12:00; Feiertag zu, Di, Do 16:00–19:00
+66	Klostermuseum St. Märgen			62	924		www.kloster-museum.de
+86	Jugendraum der KLJB St. Märgen			56	926
+67	St. Märgen Feldberg			150	954
+66	Rankmühle	Landfeldweg 25	St. Märgen	146	990
+40	Naturfreibad Sankt Märgen	Sportplatz 4		117	1009	0766991180	www.hochschwarzwald.de/attraktionen/naturfreibad-am-pfisterwald-4b2b430634	Mo–So 10:00–18:00
+46	Beachvolleyball Platz			120	1012
+66	Heimatmuseum	Bondelstraße 25	Brigachtal	115	4539	07721 2066000	museum-brigachtal.de	2. So im Monat 14:00–17:00
+45				113	4665
+74	Musikverein Brigachtal e.V.	St.-Blasius-Straße 5	Brigachtal	125	4678		mv-brigachtal.de
+67	Uhufelsen			216	190
+66	Mediathek „Haus der Zähringer“			159	322		http://www.die-zaehringer.eu	Mai–Okt Di–So 9:00–18:00; Nov–Apr Di–So 10:00–17:00
+72	Arbeitsbibliothek			167	325
+72	Historische Bibliothek			166	326
+86	Pfarrheim/Jugendclub			172	341
+23	Medizin im Zentrum			157	342	07660 920 89 89	www.miz-st-peter.de	Mo–Fr 8:30–12:30, Mo, Do 17:00–19:00, Di 18:00–20:00, Mi 8:30–12:30, Fr 13:00–15:00
+52				166	342
+40,41	Elzmatten-Halle	Mühlegraben 4	St. Peter	179	350
+40	Hallenbad			178	350
+46				193	406
+84	ASV Petri			183	516
+67	Aussichtspunkt ohne Aussicht			172	1489
+38,41	SV Überauchen			156	4519		www.sv-ueberauchen.de
+83	Acker der SoLaWi	Steigstraße	Brigachtal	156	4552		baarfood.de
+39	Froschberghalle Kirchdorf			171	4757
+67	Birkfelsen			277	1030
+44				309	4019
+24,25	Praxis für Physiotherapie und Osteopathie Marcel Schuller			332	4701	07721 30800		Nach Vereinbarung
+36				329	4702
+0	Hausärztliche Gemeinschaftspraxis Dr. med. Armin Faas & Christoph Haas	Straßburger Straße 12		331	4702	07721 4222		Mo–Fr 8:00–11:00 offen offene Sprechstunde; Mo, Di, Do 16:00–19:00 offen Terminsprechstunde
+67	Hohwartfelsen			381	959
+42,41	Freizeitcenter Furtwangen	Hinterbreg 15	Furtwangen im Schwarzwald	395	1914		freizeitcenter-furtwangen.de
+44				393	3014
+23	Dr. med. Michalski	Neubrunnenring 2	Villingen-Schwenningen	362	4133
+38	Vereinsheim	Gierhalde 1	Villingen-Schwenningen	404	4245
+1	Ingrid Bartels	Rutentalstraße 14	Villingen-Schwenningen	386	4709	07721 30606		Mo–Fr 8:00–12:00, Mo, Do 13:00–17:00, Di 14:30–18:30
+52				363	4734
+44				369	4754
+67	Heideck			469	1069
+67	Dreitälerblick			463	1145
+4	Kinderärzte	Bregstraße 36/1	Furtwangen im Schwarzwald	475	1980
+23	Dr. med. Besenfelder			475	1980
+67	Furtwangen / Oberes Bregtal			541	1995
+46				467	1997
+40	Bregtalbad	Jahnstraße 11	Furtwangen im Schwarzwald	470	2007	07723 9149710	http://www.bregtalbad.de	Mo–So 10:00–19:00
+44				473	2011
+39	Jahnhalle			475	2012
+78	Städtische Festhalle	Friedrichstraße 19	Furtwangen im Schwarzwald	546	2042
+26	Praxis für Ergotherapie Peter Paeschke	Wilhelmstraße 14	Furtwangen im Schwarzwald	500	2043	07723 5042094	http://www.ergopaeschke.de	Mo–Fr 8:00–17:30
+79	Kulturfabrik Furtwangen	Bismarckstraße 9	Furtwangen im Schwarzwald	523	2045
+33	Beri Fitness	Kirnerstraße 14	Furtwangen im Schwarzwald	548	2048	07723 4455	www.beri-fitness.de	Mo–Mi, Fr 9:00–21:00; Sa–So 10:00–13:00; Do 14:00–21:00
+29	Fußpflege Späth	Wilhelmstraße 11b	Furtwangen im Schwarzwald	498	2048	07723 50003
+72	Pfarrbücherei im Pfarrzentrum			512	2049			Mo, Mi 15:00–18:00
+1	Dr. Joachim Goerke	Wilhelmstraße 7	Furtwangen im Schwarzwald	502	2051	07723 3777
+24	Physiotherapie Müller		Furtwangen im Schwarzwald	529	2054
+66	StattMuseum			526	2054	07723 920 2800	www.deutsches-uhrenmuseum.de
+33	Fit+	Friedrichstraße 3	Furtwangen im Schwarzwald	525	2055		furtwangen.fitplus-club.de	6:00–23:00; Feiertag offen
+50	Jugendtreff	Grieshaberstraße 19	Furtwangen im Schwarzwald	535	2058
+77	Volkshochschule	Grieshaberstraße 19	Furtwangen im Schwarzwald	534	2059
+0,25	Dr. B. Weis (Allgemeinmedizin)	Friedrichstraße 2	Furtwangen im Schwarzwald	525	2059	07723 7814	hausarztpraxis-dr-weis-furtwangen.de	Mo–Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+80	Guckloch-Kino	Grieshaberstraße 19a	Furtwangen im Schwarzwald	533	2062	076814945040	www.guckloch-furtwangen.de
+24,25	Markus Dold	Bahnhofstraße 14	Furtwangen im Schwarzwald	494	2062	07723 929140	osteopathie-schwarzwald.de
+66	Kunstmuseum	Gerwigstraße 6	Furtwangen im Schwarzwald	514	2064			Sa, So 14:00–17:00
+1	Praxis Dr. Dirk Wöhrle	Rößleplatz 2	Furtwangen im Schwarzwald	529	2069	07723 7238
+23	Ärztehaus	Lindenstraße 3	Furtwangen im Schwarzwald	508	2069
+27	B. Laule	Rößleplatz 2	Furtwangen im Schwarzwald	530	2069
+24		Rößleplatz 2	Furtwangen im Schwarzwald	529	2069
+34,33	M1	Marktplatz 1	Furtwangen im Schwarzwald	524	2069
+28	Beratungsstelle - iFF	Rößleplatz 2	Furtwangen im Schwarzwald	530	2069
+38,82	SF Furtwangen-Vöhrenbach			498	2074		sf-furtwangen-voehrenbach.de
+1,2	Robert Morutzan	Baumannstraße 27	Furtwangen im Schwarzwald	500	2076		http://www.zahnarzt-morutzan.de
+66	Deutsches Uhrenmuseum	Robert-Gerwig-Platz 1	Furtwangen im Schwarzwald	510	2077	07723 9202800	www.deutsches-uhrenmuseum.de	Apr–Okt Feiertag, Di–So 9:00–18:00; Nov–März Feiertag, Di–So 10:00–17:00
+72	Hochschul-Bibliothek	Robert-Gerwig-Platz 1	Furtwangen im Schwarzwald	508	2084	07723 9202207	www.hs-furtwangen.de/en/central-services/libraries/	Mo–Fr 9:00–19:00; Sa, So 11:00–17:00
+28	Kinder-und Jugendtherapie	Baumannstraße 34	Furtwangen im Schwarzwald	501	2087
+36	Sportpark			495	2109
+40	Freibad Vöhrenbach			453	2982			Mo–Sa 11:00–19:00; So 10:00–19:00
+38,82	SF Furtwangen-Vöhrenbach			461	3034		sf-furtwangen-voehrenbach.de
+0	Hausarztpraxis	Villinger Straße 17	Vöhrenbach	472	3051		hausarzt-voehrenbach.de
+66	Uhrmacherhäusle	Silbergrubenweg 1	Vöhrenbach	475	3056
+60	Schießplatz Pfaffw.			463	4154
+38	Vereinsheim HCV	Im Friedengrund 7	Villingen-Schwenningen	542	4283		http://www.hc-villingen.de/impressum
+44				549	4462
+45				500	4493
+24	Physio Team Südstadt	Herdstraße 15/1	Villingen-Schwenningen	532	4535	07721 2062753	xn--physioteam-sdstadt-x6b.de	Mo–Do 8:00–12:00; Di, Do 14:00–16:00
+0,30	Praxis Dorothea Heinrich	Herdstraße 5	Villingen-Schwenningen	535	4575	07721 24831	hausarztpraxis-vs.de	Mo 15:00–18:00, 8:00–12:00; Di 8:00–13:00; Mi 8:30–11:30, 16:30–19:30; Do 8:00–12:00, 16:00–18:00; Fr 8:30–13:00
+1	Drs. Patrick Scholten			546	4596	07721 903235		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+44				512	4596
+31	Eva Brunnhuber-Wabig			543	4613			Nach Vereinbarung
+44				527	4614
+1	Dr. Joachim Heinz	General-Horn-Straße 11	Villingen-Schwenningen	540	4615	07721 22551		Mo, Di, Do 8:30–11:00, 14:30–17:00; Mi 8:30–10:00; Fr 8:30–14:00
+33	easy Fit	Niederwiesenstraße 36	Villingen-Schwenningen	457	4633	07721 9983017	easyfit-villingen.de	8:00–22:00
+28	Ulrich Rehbinder			540	4636
+44				523	4769
+67	Großer Kandelfelsen			650	72
+67	Hessfelsen			642	90
+67	Kandel			625	113
+67	Unterer Spitzer Stein			574	1119
+66	Museum Gasthaus Arche	Katzensteigstraße	Furtwangen im Schwarzwald	564	2026	07723 505762	www.museum-gasthaus-arche.de	So 14:00–17:00; nach Vereinbarung
+33	easy Fit			570	4286	07721 509276	easyfit-villingen.de	8:00–22:00
+44				600	4409
+45				626	4430
+5	Frau Prof. Dr. med. Martina Gatzka	Saarlandstraße 67	Villingen-Schwenningen	574	4449	07721 55411		Mo–Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00
+27	NEURO(w)ORT	Carlo-Schmid-Straße 9	Villingen-Schwenningen	623	4450	0179 1497768	www.neurowort.de
+5	Prof. Dr. med. Wolfgang Czech	Saarlandstraße 67	Villingen-Schwenningen	574	4450	07721 55411	www.hautarztpraxis-villingen.de	Mo–Fr 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+24	Dr. med. Sandra Kovačević	Carlo-Schmid-Straße 9	Villingen-Schwenningen	622	4451	077216821881	www.praxis-kovacevic.de
+23	Frau Dipl.-Psych. Ulrika Wagner-Baumann	Carlo-Schmid-Straße 9	Villingen-Schwenningen	623	4451	07721 9979300		Mo 8:00–10:00, 15:00–18:00; Di 8:00–9:00, 14:00–17:00; Mi 8:00–10:00, 14:00–17:00; Do 8:00–10:00, 15:00–17:00; Fr 8:00–10:00, 16:00–20:00
+16	Dr. med. Roswitha Maier	Carlo-Schmid-Straße 9	Villingen-Schwenningen	624	4451	07721 2065089	roswitha-maier.de
+50				581	4461
+40	Hallenbad Villingen	Saarlandstraße 50	Villingen-Schwenningen	573	4469	07721 40504350	www.baeder-vs.de/hallenbad/das-bad.html
+30	Heilpraxis Sandra Klafky-Winter			563	4470	077209160467	www.heilpraxis-vs.de/willkommen/
+4	Dr. med. Mercan Özcan	Lindenstraße 3	Villingen-Schwenningen	563	4483	07721 24614		Mo–Fr 9:00–12:00, Mo, Di, Do, Fr 15:00–17:00
+44				628	4503
+23	Dr. med. Michael Rautmann			646	4505	07721 54166		Termine nach Vereinbarung.
+36				579	4505
+44				580	4505
+24	Physio-Bicker	Saarlandstraße 30		557	4509	07721 4043678	physio-bicker.de	Mo–Do 7:00–18:00; Fr 7:00–14:00; Sa–So zu
+23	Dr. med. Wolfgang Schnee			624	4515			Mo 8:30–11:00, 16:00–17:30; Di 8:30–11:00; Mi 8:30–11:00, 16:00–17:30; Do 8:30–11:00; Fr 8:30–11:00; Sa 9:00–10:00
+1	Dr. Frank Scott & Dr. Dietlinde Scott	Vöhrenbacher Straße 13	Villingen-Schwenningen	594	4528	07721 990018		Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+67	Aussichtsturm Hubenloch			584	4533	07721 822340
+1	Dr. Wiessner	Vöhrenbacher Straße 6/2	Villingen-Schwenningen	596	4533			Nach Vereinbarung
+1	Dr. Michael Kloos			620	4540
+1	Dr. med. dent. Ursula Geisinger			604	4540
+1	Dr. med. Dr. med. dent. Martin Geisinger			604	4541
+28	Dr. med. Ines Mäulen			598	4548	07721 50 25 72		Nach Vereinbarung
+24	Praxis Schirmaier			598	4548	07721 5 81 76	http://www.praxis-schirmaier.de
+28	Dr. Bernhard Mäulen			598	4548	07721 50 87 04		Nach Vereinbarung
+79	Theater am Ring	Romäusring 1	Villingen-Schwenningen	590	4552
+45				613	4559
+80	Kommunales Kino Guckloch	Kalkofenstraße 3/1	Villingen-Schwenningen	561	4562	07721 509744	www.guckloch-kino.de
+49	Upjoy Boulderhalle Villingen	Wilhelm-Binder-Straße 15	Villingen-Schwenningen	645	4564	07721 95190	upjoy.de	Mo, Mi 6:00–22:00; Di, Do 8:00–22:00; Fr 6:00–22:30; Sa 9:00–22:00; So, Feiertag 9:00–21:00
+86	Jugendhaus K3			561	4564		www.k3-vs.de
+7	HNO Privatpraxis Dr. med. Caroline Haxel			562	4565	07721 9984797	www.haxel-hno.de	Mo–Do 8:00–12:00, Mo 14:00–16:00, Di 15:00–18:00
+66	Franziskanermuseum	Rietgasse 2	Villingen-Schwenningen	591	4568	07720822352	www.villingen-schwenningen.de	Di–Sa 13:00–17:00; So 11:00–17:00
+1	Zahnarzt Hans-Peter Dold	Rietstraße 28	Villingen-Schwenningen	599	4571	07721 52000
+36				572	4573
+44				569	4576			Mo–So 7:00–19:00; Feiertag zu
+66	Altes Rathaus			601	4579			Mo, Di, Do 8:00–16:00, Mi 8:00–18:00, Fr 8:00–12:00; Feiertag zu
+23	Dr. med. univ. A. Schuster			591	4581	07721 55438		Nach Vereinbarung
+0	Dr. med. Lohrer und Wir	Bleichestraße 4	Villingen-Schwenningen	556	4583	07721 25222		Mo 8:00–11:30, 15:00–18:00; Di 8:00–11:30, 16:30–18:00; Mi 8:00–11:30; Do 8:00–11:30, 15:00–18:00; Fr 8:00–11:30
+0	Herr Dr. med. Andreas Luig	Rietstraße 15	Villingen-Schwenningen	596	4584	07721 26255		Mo–Fr 10:00–20:00; Sa 10:00–19:00; Feiertag zu
+3	Praxis Adriana Heinrich	Bleichestraße 31	Villingen-Schwenningen	551	4586	0772198190
+77	Volkshochschule			607	4587			Mo, Di 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 14:00–18:00 Anmeldung/Information
+38,82	SC Villingen			607	4587		www.schachclub-villingen.de
+72	Stadtbibliothek am Münsterplatz	Kanzleigasse 4	Villingen-Schwenningen	608	4589	07721 822262	www.villingen-schwenningen.de/bildung/stadtbibliothek.html	Di–Mi 10:00–18:00; Do–Fr 12:00–18:00; Sa 10:00–14:00
+23	Dr. med. Johann-Michael Bothmer	Obere Straße 19	Villingen-Schwenningen	607	4594	07721 25740		Mo–Di 8:00–12:00, 15:00–18:00; Mi–Fr 8:00–12:00; Sa–So zu
+61	s'Hüttle	Färberstraße 48	Villingen-Schwenningen	573	4595			Di, Do 17:00–1:00; Fr 17:00–4:00; Sa 16:00–4:00
+30	Palma			590	4595	0179 703 5173		Nach Vereinbarung
+0	Dr. med. Klaus Dold	Rietstraße 3	Villingen-Schwenningen	596	4596	07721 908686		Mo, Di 9:00–12:00, 16:00–18:00; Mi 9:00–12:00; Do 18:00–20:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+23	Ärztehaus	Klosterring 15		622	4596
+30,25,31	VS-Osteo | Osteopathie & Faszienmassagen	Klosterring 15	Villingen-Schwenningen	621	4596	07721 9463874	vs-osteo.de	Mo–Do 8:30–18:00, Fr 8:30–13:00
+31	Thai Massage By Mona	Brunnenstraße 5		588	4596	07721 9944575	www.thaimassagebymona.de	Mo–Fr 10:00–18:00; Sa 10:00–17:00
+30	Naturheilpraxis Anke Grauer	Mönchweilerstraße 8	Villingen-Schwenningen	631	4597	07721 916 32 40	naturheilpraxis-grauer.de	Nach Vereinbarung
+61	Glunkenhaus	Färberstraße 64	Villingen-Schwenningen	565	4597			Mo–Do 18:00–1:00; Fr, Sa 20:00–4:00
+28	Dipl.-Psych. Andrea Bommas	Obere Straße 6	Villingen-Schwenningen	602	4599	0151 21882031
+31	Malee's Thaimassage und Spa	Rosengasse 22		571	4603	07721 9938600		Mo–Fr 10:00–19:00; Sa 10:00–18:00
+1	Zahnarztpraxis Camelia Wiedenmann	Niedere Straße 44-46	Villingen-Schwenningen	580	4604	07721 30500	www.zahnarzt-wiedenmann.de
+1	Dr. (Univ. Belg.) Davor Glamočak	Niedere Straße 86	Villingen-Schwenningen	568	4607	07721 42 44		Mo, Di, Do 8:00–12:00, Mi 8:00–15:00, Fr 8:00–14:00, Mo, Do 14:30–18:30, Di 14:30–18:00
+2	Praxis für Kieferorthopädie Dr. Bettina Strobl und Ulrich Strobl	Niedere Straße 90	Villingen-Schwenningen	566	4609		http://www.xn--kieferorthopdie-villingen-wec.de	Nach Vereinbarung
+61	Schlössle	Schlösslegasse 9	Villingen-Schwenningen	589	4610
+61	Gerber Eck	Gerberstraße 14/1	Villingen-Schwenningen	588	4613	07721 9168 300		Di–Do 18:00–1:00; Fr, Sa 18:00–4:00
+31	NOI'S THAI MASSAGE			592	4613	07721 9448012	www.thaimassagebynoi.de	Mo, Di, Do, Fr 10:00–18:00; Mi 13:00–18:00; Sa 10:00–16:00
+80	BlueBoxx	Bertholdstraße 11	Villingen-Schwenningen	553	4615		blueboxx-kino.de	Täglich 30 Minuten vor Beginn der ersten Vorstellung
+1	Daniela Schneider; Karl Schneider			575	4617			Nach Vereinbarung
+23	Dr. med. Peter Pfaff; Dr. ned. Kristina Ackermann			575	4617			Nach Vereinbarung
+79	Theater am Turm	Schaffneigasse	Villingen-Schwenningen	584	4623		theater-am-turm.de
+44				584	4626
+1	Zahnmedizinische Praxisklinik Implantologie	Brigachstraße 4	Villingen-Schwenningen	586	4636	077 212 2591	www.derzahnarzt.de
+15	Nervenarztpraxis am Bickeberg	Am Bickeberg 6	Villingen-Schwenningen	636	4666			Mo–Fr 8:00–12:00, 15:00–18:00; Feiertag zu
+45				649	4671
+39	Sporthalle am Hoptbühl			574	4698
+36				570	4703
+1	Dr.med.dent. Artem Ehrlich			635	4722	07721 63060
+30	Praxis für Energetische Medizin	Auf der Wanne 67	Villingen-Schwenningen	571	4752	07721 4048099	www.aldo-berti.de
+67	Aussichtsturm Wanne			580	4778
+81	Kreismedienzentrum	Auf der Steig 6	Villingen-Schwenningen	617	4793		www.kmz-sbk.de
+5		Albert-Schweitzer-Straße 14	Villingen-Schwenningen	635	4961		hautarzt-villingen-schwenningen.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di 15:00–18:00, Do 15:30–17:00
+23	Onkologie Schwarzwald Alb Dr. Georg Köchling	Albert-Schweitzer-Straße 14		633	4961		www.onkologie-villingen.de
+46				681	4314
+40,44,46	Kneippbad Villingen			678	4328	07721 40504350	www.baeder-vs.de/kneippbad/	Mo–Fr 6:30–7:30, 9:00–20:00; Sa, So 8:00–20:00
+44				673	4343
+37	Finnische Sauna			679	4351			Mo–So 16:00–22:00
+23	Dr. med. Susanne Göppinger	Obere Waldstraße 27	Villingen-Schwenningen	700	4367
+44				668	4382
+66	MPS Studio e.V.			654	4469
+28	Dipl.-Psych. Martina Bernsee	Waldstraße 28	Villingen-Schwenningen	656	4486	07721 508805
+34	Yogi Natur	Sebastian-Kneipp-Straße	Villingen-Schwenningen	661	4504		www.yoginatur.de
+75	Xenia Tanzschule	Sebastian-Kneipp-Straße	Villingen-Schwenningen	663	4506
+44				729	4509
+23	Dr. Med. H.-P. Krontal	Karlsruher Straße	Villingen-Schwenningen	691	4556			Mo 8:00–11:00, 16:00–18:00; Di, Mi 8:00–11:00; Do 9:00–11:00, 15:00–19:00; Fr 8:00–11:00, 14:30–16:30
+23	Dr. Med. Ziefle	Karlsruher Straße	Villingen-Schwenningen	694	4562	07721 53355		Mo–Do 8:00–11:30, 15:00–18:00; Fr 8:00–13:00
+24	PhysioWatchers	Karlsruher Straße	Villingen-Schwenningen	694	4566	07721 53705		Mo–Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00
+23	Dr. med. Berger	Karlsruher Straße	Villingen-Schwenningen	694	4566			Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00; und nach Vereinbarung
+61	BV Villingen-Schwenningen			671	4576
+62	Lasermaxx			674	4576	07721 6821562	lasermaxx-villingen.de
+75	ADTV Tanzschulen Christian Seidel	Vorderer Eckweg 26	Villingen-Schwenningen	720	4645	07721 2 86 87	villingen.tanz-seidel.de
+45				748	4646
+45				661	4665
+46				712	4688
+46				705	4715
+38,60	Schützengesellschaft Villingen 1910 e.V.			667	4785
+50				749	4926
+49	Blocwald	Am Klosterhof 5	Villingen-Schwenningen	748	4936		www.blocwald.de	Mo–Fr 11:30–23:00; Sa, So 9:00–21:00
+22	Schwarzwald-Baar Klinikum			652	4968		www.sbk-vs.de
+38,82	SC Simonswald			808	925
+67	Naturpark Südschwarzwald			795	1566
+67	Brendturm			792	1576			Immer offen
+44				815	1596
+79	Waldbühne (OpenAir Theatre)			755	3596
+39	Schlossberghalle	Schlossbergweg 6	Unterkirnach	767	3611
+40	Aqualino		Unterkirnach	766	3612		foerderverein-aqualino.de
+44				823	3613
+72	KÖB (Kath.Bibliothek)			768	3646			Di 15:30–17:00; Mi 17:30–18:30
+48	Lauftreff			818	3663		www.lauftreff-unterkirnach.de
+64	Wildgehege Salvest			770	3936		www.villingen-schwenningen.de/verkehr-umwelt/stadtwald/informationen-und-dienstleistungen/wildgehege/
+67	Uhufelsen			758	4156
+36				753	4163
+33	IZUMI			781	4537	07721 9169223
+0	Arztpraxis S. Shirazi	Breslauer Straße 14	Villingen-Schwenningen	823	4561	07721 722 13	praxis-shirazi-vs.de	Mo 8:00–12:00, 15:00–19:00; Di, Do 8:00–12:00, 15:00–18:00, 9:00–18:00; Mi, Fr 8:00–12:00
+86	Jugendtreff „Chilly“	Vor Haslen 5	Villingen-Schwenningen	777	4576
+56	Krieg Sportpferde			841	4754
+66	historische Ölmühle	Talstraße 55	Simonswald	918	677	07683 909257		Do, Sa 10:00–15:00; nach Vereinbarung
+22	Katharinenhöhe			928	1889	07723 65030	www.katharinenhoehe.de
+45				920	1897
+67	Stöcklewaldturm			916	2537
+45				861	4595
+36				860	4609
+78	Kulturhaus Simonswald	Talstraße 1	Simonswald	1002	545
+54	Minigolf Simonswald			996	546
+46	Beachvolleyballfeld			1021	547
+40	Freibad Simonswald			1026	551		http://www.freibad-simonswald.de
+0	Dr Erbes			988	585
+67	Gummeneck			1028	670
+36				1006	1934
+54	Minigolf Schönwald			992	1991
+1	Dr. Karin Spreter			1002	2028			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+55	Golfplatz Hotel Ochsen			1015	2081
+38,51	Radsportverein RSV 03 Mönchweiler e.V.			1013	4229		rsv-moenchweiler.de
+1	Gudrun Revellio	Albert-Schweitzer-Straße 9	Mönchweiler	980	4242			Mo–Fr 8:00–12:00, Mo, Do 17:00–20:00, Di 14:00–18:00
+23	Dr. Löttrich			990	4243			Mo–Fr 8:00–11:00, Mo–Mi 14:00–16:00
+56	Pferdehof Schütz			994	4529
+67	Panoramablick Schönwald			1053	2210
+83	Obst- und Gartenbauverein Mönchweiler			1084	4168		ogv-moenchweiler.de
+56	Reitstall Mönchweiler	Brunnenstraße 1	Mönchweiler	1121	4184
+38,41	Vereinsheim FC Mönchweiler	Brunnenstraße 7	Mönchweiler	1078	4194
+87	Vereinsheim Motorradclub Mönchweiler	Brunnenstraße 11	Mönchweiler	1098	4194
+60	Vereinsheim Eisstockschützen	Brunnenstraße 9	Mönchweiler	1082	4201
+38	TCO Vereinsheim	Gehrenstraße 100	Villingen-Schwenningen	1059	4605		www.tc-obereschach.de
+38,82	SV Obereschach Vereinsheim	Gehrenstraße 10	Villingen-Schwenningen	1050	4612
+23	Dr. Andreas Erdel			1065	4696
+45				1188	1
+86	Bürgersaal im Bahnhof Bleibach	Bahnhofstraße 1	Gutach im Breisgau	1239	50		www.schwarzwald-tourismus.info/attraktionen/buergersaal-bleibach-20442a7f6f	Nach Vereinbarung
+66	Reinertonishof			1204	1963
+67	Sturmbühl			1178	2826
+85	Verein der Hundefreunde 1954 St.Georgen			1236	3174
+67	Kohlbühl			1203	3182
+44				1204	3287
+44				1240	3302
+23	Dr. med. Georg Schiestl	Hauptstraße 24	St. Georgen	1249	3303			Mo–Di 7:30–12:30, 15:00–18:00; Mi 7:30–12:30; Do 7:30–12:30, 15:00–18:00; Fr 7:30–12:30, 15:00–16:00
+54	Minigolf St. Georgen			1237	3307			So–Do, Feiertag 13:00–19:00, Sa, So 13:00–21:00
+23	Drs. med. Johannes und Charlotte Probst & Hertha Maria Potschaske	Gerwigstraße 31	St. Georgen	1248	3320	07724 94300	www.praxis-probst.de	Mo–Fr 8:00–12:00, Mo, Mi 15:00–17:00, Di, Do 16:00–20:00
+10	Oliver Freischlader	Gerwigstraße 31	St. Georgen	1249	3320	07724 7379		Mo 7:00–12:00, Di 8:00–12:00, Mi 8:00–12:00, 15:00–18:00, Do 16:00–20:00, Fr 8:00–12:00
+27	Logopädische Praxis Scheithauer	Gerwigstraße 31	St. Georgen	1250	3320	07724 916817	http://www.logopaedie-scheithauer.de	Mo–Fr 8:00–18:00
+23	Ärztehaus	Gerwigstraße 31	St. Georgen	1249	3320
+50				1218	3321
+75	TKS TanzKunstSchule	Rosenweg 16	St. Georgen	1188	3325		www.tanzkunstschule.de
+8	Micael Lopes Videira und Michael Zimmerer	Bahnhofstraße 5	St. Georgen	1246	3406	07724 1480	www.otc-stg.de	Mo 8:00–12:00, 15:00–19:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+6	Dr. med. Kathrin Dorothee Rapp und Dirk Rettenmaier	Bahnhofstraße 5	St. Georgen	1246	3408	07724 7770	augenpraxis-stgeorgen.de
+38,60	Schützenhaus	Seilerberg 6	St. Georgen	1211	3434
+0	Hausarztpraxis Gutach-Bleibach			1258	37	07685 1611	hausarzt-bleibach.de	Mo 8:30–19:00; Di 8:30–14:00; Mi 8:30–13:00; Do 8:30–12:00, 16:00–19:00; Fr 8:30–12:00
+24	Physiopraxis Zweitäler	Dorfstraße 32/1	Gutach im Breisgau	1251	55	07685 9084414	physio-zweitaeler.de
+67	Braunhörnle			1308	970
+67	Yacher Höhe			1279	1162
+66	Schwarzwaldmuseum	Wallfahrtstraße 4	Triberg	1292	2298			Mo–Do 10:30–17:00; Fr–So, Feiertag 11:00–17:00
+66	Triberg-Fantasy	Hauptstraße 76	Triberg im Schwarzwald	1292	2303	07722 866490		Mo–So 10:30–18:00
+22	Asklepios Klinik Triberg			1280	2316	07722 9550	www.asklepios.com/triberg
+23	Dr. med. Markus Ruch	Hauptstraße 61	Triberg im Schwarzwald	1303	2321	07722 4380	arztpraxis-triberg.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo 15:00–18:00, Di 14:00–18:00, Do 15:00–19:00
+66	Triberg-Land			1315	2325
+31	Saowenna			1318	2331
+39	Jahnsporthalle	Luisenstraße 10	Triberg	1285	2332
+31	Chi-Oui Thai Massage			1322	2332
+1	Dr. Eszter Meszaros Zahnarztpraxis	Hauptstraße 28	Triberg im Schwarzwald	1323	2333			Mo 8:00–15:00; Do 8:00–12:00; Di, Mi 10:30–18:00
+80	Kronenlichtspiele	Schulstraße 37a	Triberg	1288	2342	07722 5078	http://www.kronenlichtspiele.de
+46				1257	2347
+40	Waldsportbad			1258	2352
+23	Hahn-Springmann	Bergstraße 36		1327	2354	077229517453	www.tierarzt-onlineverzeichnis.de/tierarztpraxis/78098-triberg/heike-hahn-springmann/9299/	Mi 16:00–18:00; Mo 9:30–11:00; Fr 9:30–11:00
+67	Dreikaiserfelsen			1317	2383
+67	Hubertus-Felsen			1330	2575
+36				1328	3172
+36				1299	3193
+42	Tennisclub St. Georgen			1304	3193		tcsg.de
+23	Praxis Dr. Isak	Sommerauer Straße 51 A	St. Georgen	1256	3206	07724 6268	praxis-isak.de	Mo 8:00–12:30, 14:30–18:30; Di 8:00–12:30, 14:30–19:00; Mi 8:00–12:30; Do 8:00–12:30, 14:30–18:30; Fr 8:00–13:00, 14:00–16:00
+44				1252	3225
+40	Rossberg-Sporthalle und Hallenbad	Im Hochwald 6	St. Georgen	1287	3246	07724 870	www.st-georgen.de/adresse/Rossbergstadion-address2488
+67	Roßberg			1269	3277
+66	Deutsches Phono Museum	Bärenplatz 1	St. Georgen	1263	3328	07724 8599138	www.st-georgen.de/,Lde/10817733.html	Di–So, Feiertag 11:00–17:00; 1. Jan zu; 1. Nov zu; 25. Dez zu; Ostern -2 Tage zu
+72	Stadtbibliothek St. Georgen			1251	3329			Di, Do 15:00–18:00; Mi 12:00–18:00; Sa 9:30–11:00
+39	Gönner Gesundheitszentrum	Weidenbächlestraße 6	St. Georgen	1273	3331		http://www.goenner-gesundheitszentrum.de	Mo–Fr 7:00–21:00; Sa 14:00–17:00; Feiertag zu
+66	Heimatmuseum Schwarzes Tor	Bahnhofstraße 37	St. Georgen	1263	3345			Mai–Sep: So 14:00–17:00
+45				1310	3351
+66	Kunstraum Grässlin	Museumstraße 2	St. Georgen	1269	3357	07724 9161805	www.sammlung-graesslin.eu	Nach Absprache (siehe Internet)
+33	mein-gym	Ludwig-Weisser-Straße 38	St. Georgen	1317	3390	07724 8569454	mein-gym-stgeorgen.com
+66	Forum am Bahnhof	Industriestraße 7	St. Georgen	1251	3429		www.tm-stg.de
+66	Technik Museum St. Georgen			1254	3440	07724 9160595	www.tm-stg.de	März–Dez Do 17:00–19:00
+46				1349	4129
+40	Solara	Schwimmbad 2	Königsfeld im Schwarzwald	1346	4150		www.koenigsfeld.de/Freizeit-Kultur-Natur/Freibad-solara	16. Mai–15. Sep 10:00–20:00
+55	Black Forest DiscGolf Beavers e.V.	Schwimmbad 2	Königsfeld im Schwarzwald	1348	4154		blackforest-discgolf.de	Immer offen
+50				1343	4159
+45				1343	4162
+38,41	Vereinsheim FC Neuhausen	Forststraße 86	Königsfeld im Schwarzwald	1341	4402
+38,82	Schachclub Oberwinden			1415	202		http://www.schachclub-oberwinden.de
+40	Naturschwimmbad			1436	1847
+0	Hausärzte Schonach	Turntalstraße 2		1421	1947	077229384500	hausaerzte-schonach.de	Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+23	KidsDoc Schonach	Schulstraße 2		1421	1948	077229384443	www.kidsdocschonach.de	Di–Do 8:00–12:00, 14:00–16:30
+72	KöBücherei	Winterbergstraße 4	Schonach	1430	1955		buecherei-schonach.de	Mi 16:00–19:00
+1	Kutscher			1449	1966			Mo–Do 8:00–20:00; Fr 8:00–12:00
+54	Minigolf Schonach			1423	1972			Mo–So 9:00–20:00
+46	Beachvolleyballfeld im Kurpark			1426	1986
+87	Tour Konzept AG	Schwarzwaldstraße 6		1412	1997	07722 917848	tour-konzept.de	Mo–Fr 9:00–17:00
+39	Langenwaldschanze			1357	2034
+66	Museum - Klaus Ringwald Stiftung	Alfred-Feudel-Weg 12	Schonach im Schwarzwald	1447	2067
+67	Tribergblick			1367	2317
+67	Bahnblick			1382	2366
+66	Bahnhof Triberg - Ausstellung			1400	2372	07722 8664 90	www.triberg.de/english/sights/schwarzwaldbahn	Mo–So, Feiertag 6:15–20:00
+67	Panoramen - Energie, Landschaft			1423	2437
+36				1355	3160
+38	Vereinsheim	Ob dem Wald 17	St. Georgen	1358	3805
+37	Bregnitzhof Sauna			1405	4067
+44				1400	4074
+42	Tennispark Koenigsfeld			1370	4082
+42	Soccer Center VS	Klimschpark 11		1369	4082	015902381442	soccercenter-vs.de	Di–Fr 16:00–0:00; Sa, So 13:00–0:00
+30	Naturheilpraxis Heilsam Leben	Weitbrechtweg 3		1401	4089	07725 2156	www.hl-hypnose.de
+46				1431	4136
+54	Minigolf am Kurpark			1368	4149	01703125760	www.minigolf-koenigsfeld.de	Mo–Fr 14:00–19:00; Sa, So 10:30–19:00
+79	Haus des Gastes			1387	4149
+22	Klinik am Doniswald	Hermann-Voland-Straße 10	Königsfeld im Schwarzwald	1398	4168	077259320	doniswaldklinik.de
+33	studio k	Rathausstraße 9		1404	4184	07725 915656	www.std-k.de
+1	Kostic			1389	4190
+72	Bibliothek der Gemeinde	Friedrichstraße 5	Königsfeld im Schwarzwald	1389	4199	07725 8009 42		Di 15:30–17:00; Do 17:00–18:30; Fr 10:00–11:30
+23	Klaus-Dieter Neuer			1391	4204			Di, Do 16:00–18:00, Mo, Di, Do, Fr 9:00–11:00
+66	Albert Schweitzer Haus	Schramberger Straße 5	Königsfeld im Schwarzwald	1423	4216
+44				1380	4221
+44				1411	4495
+0	Arztpraxis Dr. Manke	Ortinstraße 29/1	Königsfeld im Schwarzwald	1425	4501	077254949866	www.drmanke.de	Mo–Fr 7:46–12:00, Mo, Do 15:00–18:00, Mi 15:00–17:00
+30	Dr. med. Katharina Königsberger	Holunderweg 14	Königsfeld im Schwarzwald	1409	4502	07725919500
+38,82	SC e1 Königsfeld			1445	4550		http://sc-e1-koenigsfeld.bsv-schach.de
+38,82	Schachclub Oberwinden			1543	427		http://www.schachclub-oberwinden.de
+38,82	SK Schonach			1456	1971
+66	Kuckucksuhrmuseum	Schonachbach 27	Schonach im Schwarzwald	1474	2412		www.uhren-park.de/shop_content.php/coID/24/content/1000qm-of-exhibition-space
+67	Großvaterstuhl			1543	2442
+67	Vierbahnenblick			1481	2459
+67	Dreibahnenblick			1466	2472
+67	Gremmelsbacher Tunnel			1483	2488
+44				1479	2860
+55	Golf & Country Club			1454	4159		www.golfclub-koenigsfeld.de
+30	Naturheilpraxis Heidi Brodbeck			1522	4893		www.naturheilpraxis-brodbeck.com
+66	Heimatmuseum Fischbach	Sinkinger Straße 2	Niedereschach	1531	4939
+39	Bodenackerhalle	Bodenacker 7	Niedereschach	1523	4960
+86	Bürgerhaus Katzenmoos	Unterspitzenbacher Straße 10	Elzach	1639	165
+39	SF Elzach-Yach e.V.			1638	632
+36		Schwarzwaldstraße 6	Elzach	1649	642	07682 6070	informa-elzach.de	Mo–Fr 9:00–12:00, 15:00–21:30, Sa 12:00–18:00, So 9:00–14:00
+66	Heimatmuseum Yach	Dorfstraße 57	Elzach	1593	908		heimatvereinyach.de/startseite/	So, Feiertag 15:00–17:00
+67	Hohenstein			1646	1102
+66	Dorfmuseum Buchenberg			1614	3779		www.geschichtsverein-buchenberg.de/museum	Mai–Okt: 1. So im Monat 14:00–17:00
+60	SSV Weiler			1646	4674
+24,29,31	Physiotherapie- und Massagepraxis, Fußpflegestudio Klausmann und Melzer	Kirchplatz 2	Elzach	1734	711		http://www.physiotherapie-elzach.de
+66	Heimatmuseum Elzach	Hauptstraße 39	Elzach	1740	714			Sa 10:00–13:00
+0	Mund Joachim Dr. med., Gorenflos Frank Dr. med. Allgemeinärzte	Hauptstraße 37	Elzach	1739	714
+67	Teufelsfelsen			1655	2532
+40	Wassertretanlage			1755	675
+40	Schwimmbad			1771	744
+40	Schwimmbad Elzach	Schwimmbadstraße 4	Elzach	1775	754
+46				1775	760
+67	Gschasifelsen			1765	1257
+67	Unterer Schlossfelsen			1789	2398
+67	Oberer Schloßfelsen			1777	2410
+67	Rappenfelsen			1773	2419
+67	Obersteighöhe			1762	2687
+0	Hausarztpraxis Regiodocs	Feldbergstraße 7	Hardt	1829	4080	07422 21344	www.regiodocs.de/hardt	Mo–Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–18:00; Fr 7:30–12:00
+0	RegioDocs	Schramberger Straße 4	Hardt	1836	4105
+39	FC Prechtal e.V.	Eilet 6	Elzach	1874	864
+67	Sandbühl			1864	2299
+67	Kanzel			1926	2361
+67	Feierabendfelsen			1882	2367
+67	Philippsruhe			1918	2455
+39	Minigolf			1906	3444
+66	Tennenbronner Heimathaus			1901	3499		heimathaus-tennenbronn.de	1. So im Monat 14:00–17:00
+24,25	Praxis für Physiotherapie - Marianne Weißer	Schramberger Straße 48	Hardt	1863	4046	074 22 2 17 94		Mo–Fr 8:00–12:00, 14:00–20:30; Feiertag zu
+39	Arthur-Bantle-Halle	Ostlandstraße 10	Hardt	1853	4102
+46				1854	4109
+54	Freizeitpark Hardt	Pfarrer-Langenbacher-Straße 22	Hardt	1869	4126		www.freizeitpark-hardt.de/minigolf.html	Mo–Sa zu; So 10:00–19:00
+83	Obst und Gartenbauverein Eschbronn			1921	4640
+42	TC Eschbronn			1863	4715
+72	Moos			2013	632
+60	Bogenparcous Biederbach	Pelzmühle 1		2009	822		bogenparcours-biederbach.eu
+67	Kapffelsen			2017	1456
+67	Karlstein			1970	1848
+40	Beheiztes Freibad Hornberg	Frombachstraße 51	Hornberg	1961	2325
+46				1954	2327
+44				1956	2328
+44				1973	2365
+46				2023	3546
+40	Badschnass Freibad	Remsbach 159/2	Schramberg	2017	3554	0772 99195577	www.badschnass.de/de/Freibad
+56	BUBA Freizeitreiten			1962	4581
+38	Sportheingaststätte Locherhof	Schönbronner Straße 80	Eschbronn	1962	4693			Fr 18:00–22:00; Sa 15:00–21:00; So 10:30–13:00, 17:00–21:00
+39	Turnhalle Locherhof	Schulweg 4	Eschbronn	1960	4774
+23	RegioDocs	Mariazeller Straße 6	Eschbronn	1956	4794	074039129000		Mo–Fr 7:30–12:00, Mo, Di, Do 15:00–18:00
+87	Clubheim MSC Locherhof e.V.	Geigenrain 7	Eschbronn	1983	4813
+39	FSV Oberprechtal e.V.			2138	1342
+40	Freibad Operprechtal			2149	1388
+66	Hammerschmiede Museum			2131	1431		www.hammerschmiede-oberprechtal.de
+54	Minigolf	Triberger Straße 10A	Elzach	2128	1456
+67	Huberfelsen			2104	1719
+67	Uhu Felsen			2108	2164
+79	Freilichtbühne		Hornberg	2094	2278		www.freilichtbuehne-hornberg.de
+44				2099	2280
+38,82	SC Hornberg			2129	2285
+67	Schlossturm			2113	2285
+23	Ärzte am Bärenplatz	Hauptstraße 85	Hornberg	2124	2305	07833 965980	www.aerzte-am-baerenplatz.de
+0	Allgemeinpraxis	Werderstraße 13	Hornberg	2108	2321	07833 298
+66	Stadtmuseum	Werderstraße 15	Hornberg	2105	2321		www.stadtmuseum-hornberg.de	1. So im Monat 14:00–17:00; nach Voranmeldung bei Tourist–Info
+72	Mediathek Hornberg	Werderstraße 15	Hornberg	2105	2321	07833 955947	www.hornberg.de/de/Heimat-Hornberg/Bildung/Mediathek	1. Di im Monat 15:30–18:30; 3. Fr im Monat 16:00–18:30; Di 15:30–17:30; Mi 9:30–11:30; Fr 16:00–17:30; Schulferien Mi, Fr zu
+67	Windeckfelsen			2095	2441
+67	Apfelfelsen			2138	2811
+67	Naturpark-AugenBlick Schramberg			2104	3557
+41,48	Waldsportplatz Schramberg			2084	3820
+67	AugenBlick Schramberg-Sulgen			2089	4098		www.naturpark-augenblicke.de/augenblicke/sulgen.html
+44				2247	702
+46				2153	1387
+67	Pfauen			2170	1549
+67	Teufelstritt			2181	2321
+67	Elisabethenfelsen			2246	3672
+66	Junghans Terrassenbau Museum	Lauterbacher Straße 68	Schramberg	2222	3761	07422560050	www.junghans-terrassenbau-museum.de	Di–So 10:00–16:00
+10,11	Facharzt für Innere Medizin Schwerpunkt Kardiologie	Lauterbacher Straße 18	Schramberg	2224	3823	07422 3424		Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00; Mi 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00, 13:00–16:00
+0	RegioDocs			2224	3823	07422 4277
+39	Tösberghalle	Uhlandstraße 59	Schramberg	2211	3840
+72	Mediathek Schramberg			2235	3853
+6	Schwarzwald Augenklinik			2232	3858
+39	Gymnasiumhalle	Berneckstraße 32	Schramberg	2208	3864
+41	Bernecksportplatz			2166	3877
+67	Fünftälerblick			2247	3904
+67	Dreiburgenblick			2182	3951
+44				2231	4026
+44				2244	4126
+0	RegioDocs	Kirchplatz 10	Schramberg	2223	4161	07422 9909000
+8	Orthoklinik Schramberg-Sulgen	Kirchplatz 6	Schramberg	2225	4163		www.maybachmedical.com
+66	Alte St.-Laurentius-Kirche			2230	4174
+42	Kuret Hans Tennishalle	Danziger Weg 30	Schramberg	2220	4245	074226885
+50				2219	4254
+67	auf dem Flachenberg			2327	806
+54	Adventuregolf	Steingrün 20		2334	2163		www.adventuregolf-gutach.de	Mi–Fr 13:00–18:00; Sa, So, Feiertag 10:00–18:00
+67	Schloss Hornberg-Blick			2327	2220
+67	Hornberger Blick			2262	2732
+45				2286	3412
+67	Pavillon			2302	3464
+67	Kreuzfelsen			2287	3479
+45				2346	3785
+80	Subiaco Kino			2298	3825
+66	Stadtmuseum Schramberg			2284	3840		www.stadtmuseum-schramberg.de	Di–Sa 13:00–17:00; So 11:00–17:00; 1. Jan zu; 24. Dez zu; 31. Dez zu
+69	Kindermania	Hauptstraße 8	Schramberg	2267	3846	07422 2577067		Mo–Mi, Fr 9:00–18:00; Sa 10:30–18:00; So 12:00–18:00; Do zu
+77	Volkshochschule Schramberg			2280	3848
+39	Karl-Diehl-Halle	Bahnhofstraße 2	Schramberg	2286	3849
+33	ProSana	Oberndorfer Straße 7	Schramberg	2261	3859
+39	Athletenhalle	Amselstraße 11	Schramberg	2267	3895
+66	Autosammlung Steim	Göttelbachstraße 49	Schramberg	2290	3923		www.autosammlung-steim.de	März–Okt: Di–So 10:00–18:00; Nov–Feb: Sa–So 10:00–17:00
+66	Dieselmuseum			2292	3940		auto-und-uhrenwelt.de	März–Okt: Di–So 10:00–18:00; Nov–Feb: Di–So 10:00–17:00
+66	Auto- und Uhrenwelt - Erfinderzeiten			2301	3942	07422 29300	auto-und-uhrenwelt.de	März–Okt: Di–So 10:00–18:00; Nov–Feb: Di–So 10:00–17:00
+66	Eisenbahnmuseum Schwarzwald			2297	3951	074 22 29 300	www.eisenbahnmuseum-schwarzwald.de	März–Okt: Di–So 10:00–18:00; Nov–Feb: Di–So 10:00–17:00
+72	Mediathekzweigstelle Sulgen			2262	4211
+39	Turn- und Festhalle Schramberg-Sulgen	Sulgauer Straße 7/1	Schramberg	2264	4217
+40	Badschnass Hallenbad	Wittumweg 7	Schramberg	2253	4221	07422 9898854	www.badschnass.de/de/Hallenbad
+45				2268	4242
+39	Kreissporthalle	Rottweiler Straße 30	Schramberg	2263	4249
+67	Fohrenbühlturm			2408	3013
+67	Rappenfelsen			2433	3809
+0,10	Arztpraxis	Hochwiesenstraße 22	Dunningen	2448	4876	074027157
+72	Gemeindebücherei			2518	1119		www.schwarzwald-kinzigtal.info/attraktionen/buecherei-d58f432310
+0	Hausarztpraxis Gutach	Hauptstraße 33	Gutach (Schwarzwaldbahn)	2477	2113	07833 2399866	hausarztpraxis-gutach.de	Mo–Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Fr 7:30–12:00
+66	Museum Hasemann-Liebich			2487	2125		kunstmuseum-hasemann-liebich.de	Sa, So, Feiertag 14:00–17:00
+45	Streetball			2465	2125
+39	Curt-Liebich-Sporthalle	Hauptstraße 16	Gutach (Schwarzwaldbahn)	2459	2127
+44				2465	2127
+67	Moserstein			2528	2180
+39	FIT.S Sportpark			2466	4903
+39	Turn-und Festhalle			2462	4905
+40	Hallenbad Seedorf			2463	4905
+67	Tschäg			2617	370
+40	Hofstetter Freibad			2599	721	07832 5612		Mo–So 10:00–12:00, 13:30–19:30
+41	S.C. Hofstetten 1956			2606	722
+38	Eugen-Klaussner-Vereinsheim	Waldseeweg 3	Hofstetten	2606	724
+38,82	SC Freibauer Hofstetten e.V.			2606	725
+60	Vereinsheim Schützenklause			2634	817	07832 8620	http://www.schvhaslach.de
+67	Pavillon			2575	1125
+67	Uhlseppe-Eck			2647	1407
+67	Farrenkopf			2567	1814
+45				2598	4452
+41	DJK Welschensteinach			2742	208
+56	Reithof Am Schänzle			2718	792		www.reithof.de
+39	Schulsporthalle			2733	819
+77	VHS Kursräume	Königsberger Straße 3	Haslach im Kinzigtal	2750	837
+86	Jugendhaus Haslach	Mühlenbacher Straße 14	Haslach im Kinzigtal	2746	898		www.haslach.de/leben-in-haslach/jugend--soziales/kommunale-jugend---sozialarbeit/offene-jugendarbeit
+66	Hansjakob-Haus	Hansjakobstraße 17	Haslach im Kinzigtal	2749	937	07832 4715		Mi 10:00–12:30, 15:00–17:00; Fr 15:00–17:00; Apr–Okt So 10:00–12:30, 15:00–17:00
+67	Urenkopfturm			2723	1121		info.haslach.de/familien-freizeit/aussichtsturm-urenkopf/zahlen-daten-fakten
+67	Überm Sulzbach			2689	1383
+67	Mühlenweiher			2735	1567
+66	Schwarzwälder Freilichtmuseum Vogtsbauernhof	Wählerbrücke 1	Gutach	2719	1975	07831 93560	www.vogtsbauernhof.de	März vorletzter So im Monat-Nov 1. So im Monat 9:00–18:00
+67	Morgendeckle			2707	2487
+0	RegioDocs	Kirchplatz 3	Aichhalden	2681	3991
+39	Athletenhalle			2686	3999
+40	Schwimmbad Aichhalden			2687	4003
+0	Arzt	Burgstraße 3	Schramberg	2680	4851		www.praxis-waldmoessingen.de
+87	Radfahrerverein "Wanderlust" e.V. 1921 Waldmössingen	Kastellstraße 1	Schramberg	2706	4865		rv-waldmoessingen.de
+44				2711	4888
+38	Sportverein 1921 Waldmössingen e. V.	Weiherwasenstraße 52	Schramberg	2716	4905		www.svwaldmoessingen.de
+64	Schul- und Erlebnisbauernhof Schmid			2745	4921		http://erlebnis-bauernhof.de
+66	Museumsspeicher			2764	203
+39	Allmendhalle	Am Sportplatz 15	Steinach	2762	215	07832 8582
+31	Schnaitter			2832	693
+87	Vereinsheim Kleintierzuchtverein C70	Strickerweg 20	Haslach	2817	723
+39	TC Haslach			2811	765
+46				2808	786
+44				2808	793
+40	Freibad Haslach			2802	794			Mo–Fr 6:30–8:00, 9:00–20:00; Feiertag, So 8:00–20:00
+39	Eichenbach-Sporthalle	Strickerweg 6	Haslach im Kinzigtal	2789	795
+39	Jahnhalle	Strickerweg 4	Haslach im Kinzigtal	2787	805
+28	Praxis Dipl. Psychologe Thomas Kind	Steinacher Straße 1	Haslach im Kinzigtal	2774	847
+66	Schwarzwälder Trachtenmuseum	Klosterstraße 1	Haslach im Kinzigtal	2760	851	07832 706 172	www.haslach.de/startseite/tourismus/Trachtenmuseum.html	1. Apr–15. Okt Di–So 10:00–12:30, 13:30–17:00; 16. Okt–31. März Di–Fr 10:00–12:30, 13:30–16:00
+87	touristinformation			2759	851
+73	Musikschule	Hofstetter Straße 3	Haslach im Kinzigtal	2759	864
+80	Rio, Scala und Hali	Neue Eisenbahnstraße 8	Haslach im Kinzigtal	2782	867	07832 8247	http://www.kinohaslach.de
+1	Praxis am Stadtpark, Zahnarztpraxis Dr. Markus Neumaier	Innerer Graben 6	Haslach im Kinzigtal	2757	871			Mo–Fr 7:30–13:00, 14:00–18:00
+22	KINZIGDENTAL	Hauptstraße 26	Haslach im Kinzigtal	2767	876
+33	Fitness Turm	Gerbergasse 5a	Haslach im Kinzigtal	2786	879
+23	Praxis Dr. med. Tillack	Gerbergasse 5	Haslach im Kinzigtal	2786	883		www.dr-tillack-haslach.de
+30	Kordula Kaiser, Heilpraktikerin	Pfarrgasse 11	Haslach i.K.	2763	884	07832 9940083	www.kordula-kaiser.de
+23	Gemeinschaftspraxis Dres. Kirchner/Ziehms	Lindenstraße 3	Haslach im Kinzigtal	2776	978	07832 979737	www.gesundes-kinzigtal.de/partner/profilseite.html?partnerid=65	Mo–Fr 8:00–12:00; Mo, Di 16:00–19:00; Fr 14:00–16:00
+67	Teufelskanzel			2787	1152
+67	Hausach-Dorf			2811	1512
+66	Bergbaumuseum Erzpoche			2784	1561		www.dorfer-erzbrueder-hausach.de
+73	Musikschule Offenburg/Ortenau	Hauptstraße 36	Hausach	2840	1706
+44				2807	1717
+7	HNO-Praxis Dr. Ture Frommer	Klosterplatz 10	Hausach	2834	1722	07831 220
+72	Mediathek Hausach	Klosterplatz 1	Hausach	2837	1724	07831 8931	www.mediathek-hausach.de	Mo 15:00–20:00; Di 9:00–12:00; Mi, Fr 15:00–18:00; Do 12:00–14:00; Sa 10:00–12:00
+44				2837	1740
+66	Museum Molerhisli	Breitenbachstraße 36	Hausach	2814	1742
+66	Museum im Herrenhaus	Hauptstraße 1	Hausach	2842	1749		museum-herrenhaus.com	Mi 14:00–17:00; 4. So im Monat 14:00–17:00
+48	Tannenwald Halle	Waldstraße 6	Hausach	2809	1783
+67	Hexentanzplatz			2835	2094
+67	Fuchsfelsen			2825	2235
+46	Waldsportplatz			2775	3910
+39	Sporthalle Winzeln	Obere Lehrstraße 24	Fluorn-Winzeln	2849	4866
+67	Heidenschlössle am Artenberg			2896	550
+38,82	SC Haslach von 1927			2915	726		http://www.schachclub-haslach.de
+46				2866	1632
+40	Kinzigtalbad Ortenau			2872	1641
+44				2852	1726
+52				2854	1734
+0	Arztpraxis Martin Volk	Eisenbahnstraße 17	Hausach	2858	1774	07831 256	www.gesundes-kinzigtal.de/leistungspartner/listing/martin-volk
+33	Gesund und aktiv - Rehasportverein Hausach e.V.	Eisenbahnstraße 17	Hausach	2857	1776	0176 53161935	www.rehasportverein-hausach.de
+6	Augenheilkunde Wilfried Busse	Eisenbahnstraße 13	Hausach	2857	1781	07831 276
+67	Hausachblick			2897	1920
+67	Spitzfelsen			2928	2024
+33	Training Center Wolfach	Untere Zinne 4	Wolfach	2882	2118
+66	Glasmuseum-Dorotheenhütte	Glashüttenweg 4	Wolfach	2903	2140	07834 83980	http://www.dorotheenhuette.info	Mi–So, Feiertag 10:00–16:00; Mo, Di zu
+38,82	SF Wolfach 1977			2912	2151
+22	Parkinson-Klinik Wolfach	Kreuzbergstraße 12-16	Wolfach	2933	2171
+39	Sporthalle	Herlinsbachweg 2	Wolfach	2944	2199
+73	Musikschule Offenburg/Ortenau	Bahnhofstraße 7	Wolfach	2935	2216	07834 4948	musikschule-offenburg.de
+74	Stadtkapelle Wolfach			2933	2216
+67	Berghexenlandeplatz			2947	2286
+66	Schüttesäge-Museum	Hauptstraße 1	Schiltach	2905	3406			Apr–Okt: Mo–So 11:00–17:00
+66	Museum am Markt	Marktplatz 13	Schiltach	2904	3434	07836 5875		Apr–Okt: Mo–So 11:00–17:00
+66	Apothekenmuseum	Marktplatz 5	Schiltach	2899	3435	07836 360
+67	Naturpark-AugenBlick Schiltach Schlossberg			2886	3456
+66	Aquademie Erlebniszentrum / Museum für Wasser, Bad und Design			2911	3480
+23	Ärtzezentrum			2906	3498
+45				2924	3532
+42	Tennisclub Steinach			2955	459
+36				2971	487
+46				2970	488
+40	Schwimmbad Steinach-Welschensteinach			2972	495			Di–So 9:00–20:00
+67	Kreuzbühl			3011	532
+67	Felsenkanzel			3022	2169
+66	Heimatmuseum Wolfach und Flößermuseum		Wolfach	2981	2210
+22	Ortenau Klinikum Wolfach			3031	2227
+67	Käpflefelsen			2966	2238
+0	Christoph Brunner			2993	2244			Mo, Mi, Fr 9:00–13:00; Di, Do 15:00–19:00
+38,82	SF Wolfach 1977			3001	2268
+67	Rappenfelsen			2976	2280
+39	Sportplatz Wolfach			2976	2381
+39	Am Kaibach	Schenkenzeller Straße 200	Schiltach	2988	3597
+40	Freibad Schiltach-Schenkenzell			2998	3624
+46				2999	3631
+38	Sportverein Rötenberg SVR Vereinsheim	Schulstraße 13	Aichhalden	3005	4202
+39	Mehrzweckhalle	Schulstraße 10	Aichhalden	3014	4204
+45				3007	4212
+36				3014	4225
+39	Mehrzweckhalle Fluorn			3015	4813
+44				3014	4822
+87	Narrenzunft "Klein Bayern"	Tennisplatzweg 3	Fluorn-Winzeln	2972	4945
+67	Stoßburg			3134	234			Rund um die Uhr; rund um die Uhr
+67	Katzenstein			3113	780
+67	Verschnufer-Hiesle			3066	1171		rechtgrabenhof.de/erlebnis-bauernhof.html
+67	Guck ins Tal			3101	1969
+87	Bergtal-Hexen Schenkenzell eV.			3127	3673			0:00
+24	Körperwerkstatt	Landstraße 6	Schenkenzell	3106	3723	07836 3780210	www.kw-schenkenzell.de
+33	Smartgym	Landstraße 8	Schenkenzell	3108	3725		schenkenzell.smart-gyms.com	Mo–So 6:00–23:00
+67	Pfarrberg			3133	3725
+67	Berghof Pavillon			3209	606
+67	Musikpavillon			3180	2145
+72	Katholische Öffentliche Bücherei			3159	2159			Di, Do 16:00–17:30
+1	Dr. med. dent. Hubert Uhl			3173	2171			Termine nach Vereinbarung
+44				3170	2183
+66	Brunos Motorradbühne	Sportplatzstraße 9	Oberwolfach	3159	2192			Mo–Fr 9:00–18:00; Sa 9:00–12:00
+66	Museum für Mineralien und Mathematik	Sportplatzstraße 5	Oberwolfach	3156	2192		http://www.mima.museum	Mo–So 9:00–17:00
+67	Elmle			3155	2254
+67	Teisenkopf			3178	3346
+45				3300	2906
+23	Fachklinik Wittichen	Vorder-Wittichen 137	Schenkenzell	3343	3483	07444 4086
+40	Freibad Alpirsbach			3294	4092		www.freibad-alpirsbach.de
+46				3292	4098
+66	Heimatmuseum	Hauptstraße 34	Biberach (Baden)	3393	268
+66	Kirchenmühle			3408	273
+52				3395	326
+40	Waldterrassenbad			3436	441		www.biberach-baden.de/pb/freizeit/Waldterrassenbad.html
+46				3439	448
+39	Beachfootball			3436	449
+67	Bürgermeister August Lehmann-Pavillon			3376	463
+55	Golfclub Gröbernhof			3369	534		www.gc-groebernhof.de
+66	Breig's Motorrad- und Spielzeugmuseum	Hauptstraße 2		3448	553
+55	Golfclub Gröbernhof			3357	593
+60	Schützenhaus - SSV Zell			3379	671
+67	Brandenkopfturm			3387	1540
+67	Blick ins Mitteltal			3378	2183
+39	Fußballplatz			3440	2236
+42	Tennisplätze			3436	2237
+66	Klostermuseum	Vorder-Wittichen 142/1	Schenkenzell	3353	3465	07836 939751	schenkenzell.de/sehenswertes/klostermuseum-in-wittichen/	Nach Vereinbarung
+23	AGZ Alpirsbacher Gesundheitszentrum	Bahnhofstraße 21	Alpirsbach	3428	3976
+87	DRK Ortsverein Alpirsbach e.V.	Krähenbadstraße 21	Alpirsbach	3439	3979
+72	Stadtbücherei		Alpirsbach	3443	3999	07444 9516 288		Mi 9:00–11:00, 15:00–18:00; Fr 15:00–19:00
+33	Move Apartment	Lange Straße 107	Alpirsbach	3430	4606		www.move-apartment.de
+56	ISI Reiterhof	Lange Straße 98	Alpirsbach	3420	4609
+55	Golfclub Alpirsbach			3365	4771
+42	Tennisverein Biberach	Am Forst 44	Biberach	3453	419
+1	Zahnarzt Allgeier	Unter den Eichen 1F	Zell am Harmersbach	3487	594	07835549494
+39	Sportpark Zell			3531	597		www.zell.de/4068414.html
+40	Familienbad Zell am Harmersbach			3512	601
+46				3518	602
+44				3494	637
+66	Storchenturm-Museum	Kanzleiplatz 1	Zell am Harmersbach	3463	642			Apr–Okt: Di, Fr, So 14:00–17:00, Feiertag zu
+78	Rundofen	Fabrikstraße 5a	Zell am Harmersbach	3482	644
+23	Dr.med. Bernhard Büchler			3455	646	07835 8785
+44				3497	653
+45				3490	655
+66	Villa Haiss - Museum für zeitgen. Kunst	Am Park 1	Zell am Harmersbach	3478	669		www.artbischoff.com	Do–So 13:00–18:00
+66	Harmonika-Museum	Wiesenfeldstraße 1	Zell am Harmersbach	3479	743
+38,82	SC Schwarz-Weiss Zell			3476	771		www.schachclub-zell.de
+66	Fürstenberger Hof	Steinrücken 8	Zell am Harmersbach	3510	794		www.fuerstenberger-hof-museum.de
+23	Dr. Dentler	Am Rathaus 2	Zell am Harmersbach	3521	812
+41	FV Unterharmersbach e.V.			3540	850
+41	SC Kaltbrunn			3470	3512		www.sckaltbrunn.de
+23	Kurhaus			3548	3714
+41	SV Alpirsbach-Rötenbach 1925			3456	3925		www.sv-alpirsbach.de
+39	Sporthalle Sulzberg	Sulzberg 52	Alpirsbach	3452	3948
+78	Stadt Info			3455	4026
+66	Offizin(Druckerei)	Ambrosius-Blarer-Platz 1	Alpirsbach	3463	4029	07444 917180	www.alpirsbacher-offizin.de
+66	Brauereimuseum			3461	4033		alpirsbacher.de/unsere-brauwelt/
+1	Dr. Daniel Wiener			3452	4034
+66	Museum für Stadtgeschichte	Ambrosius-Blarer-Platz 10	Alpirsbach	3466	4034		www.alpirsbach.de/kultur-sehenswertes/museum-fuer-stadtgeschichte/
+66	St. Benedikt	Klosterplatz 2	Alpirsbach	3461	4040			Apr–Nov Di–Sa 10:00–17:00; Apr–Nov Feiertag, So 11:00–17:00; Dez–März Do–So 13:00–15:00
+23	Dr.Fischer	Karlstraße 9	Alpirsbach	3452	4043
+45				3467	4060
+66	Schindel- und Heimatstüble			3503	4940			Mai–Okt: 1. So im Monat offen
+67	Eichgraben-Eck			3584	473
+67	Hangererstein			3564	484
+67	Zeller Bänkle			3618	736
+67	Eckwald-Pavillon			3556	796
+67	Michaelsfelsen	Reichstalpfad		3638	1046
+67	Vogesenblick			3614	1720
+74	Musikerheim			3569	4741
+39	Heimbachhalle			3632	4816
+0	Dr. Hermann Glück	Peterzeller Straße 9	Loßburg	3607	4824	07455 8916	praxis-hermann-glueck.de	Mo, Do 8:00–12:00, 16:00–19:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Fr 9:00–12:00, 15:00–17:00
+66	Alter Kesselwagen			3735	1246			Immer offen
+66	Brotbackhaus			3727	1260			Immer offen
+66	Alte Mühle			3727	1261
+66	Historischer Speicher	Dorf 26	Oberharmersbach	3726	1264
+46				3748	1308
+44				3802	386
+56	Reiterhof Schwarz	Bergach 35a	Gengenbach	3760	407		http://www.reiterhof-schwarz.de
+67	Mosteiche / Mostbänkle			3822	888
+67	Blick aufs Pörgemörge			3821	1048
+67	Katzenstein			3753	1230
+54	Adventure Mini.Golf.Park			3813	1415
+67	Gütschkopf			3783	2523
+46				3760	2873
+40	Wolftal-Erlebnis-Waldfreibad			3758	2876
+39	Grundschule Schapbach	Schulstraße 7	Bad Rippoldsau-Schapbach	3757	2907
+60	Schützenhaus SSV Gengenbach e. V.			3923	105			Di, Fr 19:00–21:00
+41,39	Sportplatz			3906	315
+67	Maileseckle			3944	706
+67	Haldeneck			3904	1025
+67	AugenBlick Wolftal			3938	2853		www.naturpark-augenblicke.de/augenblicke/wolftal.html
+64	Alternativer Wolf- und Bärenpark Schwarzwald	Rippoldsauer Straße 36/1	Bad Rippoldsau-Schapbach	3915	3111		www.baer.de/projekte/alternativer-wolf-und-baerenpark-schwarzwald	März–Okt: 10:00–18:00; Nov–Feb: 10:00–16:00; 24. Dez, 31. Dez 10:00–13:00
+67	Baumhaus			3961	21
+56	Reit- und Fahrverein Gengenbach e.V.			3963	51
+40	Die Insel			4021	102		www.stadt-gengenbach.de/leben-wohnen/freizeitbad-die-insel
+27	Logopädie Aberle-Sester	Bahnhofstraße 8		4048	110
+46				4017	122
+1	Zahnarztpraxis Christina Hude	Leutkirchstraße 24	Gengenbach	4050	122	07803 3319
+31	Ma Nee Ma	Leutkirchstraße 12	Gengenbach	4044	124
+1	Zahnarztpraxis Schenker	Gartenstraße 1	Gengenbach	4049	132	07803 3473	www.zahnarztpraxis-schenker.de/index.html
+67	Niggelturm			4037	133			Mi, Fr, Sa 14:00–17:00, So, Feiertag 11:00–17:00
+66	Narrenmuseum	Hauptstraße 39	Gengenbach	4037	133		www.narrenmuseum-niggelturm.de	Mi, Fr, Sa 14:00–17:00, So, Feiertag 11:00–17:00
+23	Dr. med. Franz R. Kern			4040	139	07803 980700
+66	Museum Haus Löwenberg	Hauptstraße 13	Gengenbach	4036	156	07803 930141	www.museum-haus-loewenberg.de	Di–Fr 11:00–17:00; Sa, So, Feiertag 13:00–18:00
+66	Wehrgeschichtliches Museum			4030	160			Feiertag, So 10:00–12:00, 14:00–17:00; Mai–Okt: Sa 14:00–17:00
+0	Dr. med. Jochen Müller	Hauptstraße 6	Gengenbach	4034	160
+72	Hochschule Offenburg - Bibliothek Gengenbach	Klosterstraße 9	Gengenbach	4043	161	07803 96984413	www.hs-offenburg.de
+66	Flößerei- und Verkehrsmuseum	Grünstraße 1	Gengenbach	4026	164	07803 3764	http://www.floesserei-museum.de	Apr–Okt: Sa 14:00–17:00; Apr–Okt: So 10:00–12:00, 14:00–17:00
+50				3956	177
+36				4035	184
+72	Stadtbücherei	Brückenhäuserstraße 26	Gengenbach	3961	195	07803 930148		Mo, Do 14:00–16:00; Di 14:00–19:00; Mi 10:00–12:00, 14:00–16:00; Fr 13:00–18:00
+64	Schneckenmatt			4030	211			Immer offen
+39	SV Gengenbach 1920 e.V.			3997	218		www.sv-gengenbach.de
+39	Kinzigtalhalle	Brambachstraße 1	Gengenbach	3985	219
+52				4026	224
+54	Minigolfanlage			4021	234
+23	Winkelwaldklinik	Winkelwald 3	Nordrach	3968	727	07838 83 0	www.winkelwaldklinik.de
+23	Dr. Ingo-Frithjof Zürn			3985	774
+53	Kegelstüble Nordrach	Im Dorf 29	Nordrach	3988	795	07838 511
+22	Franz-Alexander-Klinik	Im Dorf 44	Nordrach	3999	821	07838 929100
+66	Puppen- und Spielzeugmusem	Im Dorf 76	Nordrach	4013	847	07838 1225		Sa, So, Feiertag 14:00–17:00; 24. Dez, 31. Dez zu; Für Gruppen nach Vereinbarung geöffnet
+66	Gallus Säge	Zuwald 2	Oberharmersbach	4028	1593	07837922871
+67	Wolftalblick			3992	2189
+1	Dr. von Boetticher	Schillerstraße 8-10	Gengenbach	4079	80		www.zahnarzt-gengenbach.de
+10	Internist Dr. med. Ulrike Diener			4099	84
+8	Dr. med. Arthur Feyrer (Orthopädie)			4099	85
+22	Celenus Klinik Kinzigtal	Wolfsweg 12	Gengenbach	4127	185	07803 8080	www.klinik-kinzigtal.de	Mo–Fr 8:00–16:00; Sa 9:00–12:00
+67	Rempeneck			4065	282
+67	Teufelskanzel			4083	361
+67	Katzenstein			4063	725
+67	Burgbachfelsen			4110	3349
+30	Evangelische Mutter-Kind-Kurklinik	Pflegersäcker 21	Loßburg	4149	4406		www.muettergenesung-kur.de
+50				4131	4433
+40	Hallenbad			4135	4450
+44				4099	4470
+40	Loßburger Freibad			4099	4473	07446 3625	www.lossburger-baeder.de/freibad	Mai–Sep: Mo–So, Feiertag 11:00–19:00
+52				4112	4512
+66	Heimatmuseum Altes Rathaus	Hauptstraße 15	Loßburg	4123	4522		www.heimatmuseum-lossburg.de	Mi 14:00–16:30; So 14:00–17:00; in den Wintermonaten nur Sonntags
+31	Spa Wellness Thaimassage Vanessa			4121	4524
+44				4234	86
+40	Freibad Bad Peterstal			4248	2115
+67	Seeblick			4237	3616
+67	Alpenblick			4181	4107
+36				4207	4264
+67	Vogteiturm			4209	4378
+1	Bodammer & Partner Zahnärzte			4159	4503	07446 8934949	zahnaerzte-lossburg.de	Mo, Mi 7:00–18:00; Di, Do 7:00–19:00; Fr 7:00–13:00
+67	Gemarkungsgrenze Reichenbach am unteren Wolfshag			4269	22
+52				4313	35
+15,8	Rehaklinik Klausenbach	Klausenbach 1	Nordrach	4310	1250	07838 820	www.rehaklinik-klausenbach.de
+22	Mediclin Schlüsselbad Klinik			4297	2055	07806 860	www.schluesselbad-klinik.de
+23	Dr. Bayer			4289	2068
+54	Minigolf Bad Peterstal			4254	2105
+46				4251	2108
+67	Badkanzel			4334	2215
+67	Paradiesfelsen			4271	2377
+67	Glaswaldseeblick			4268	2591
+67	Annahütte			4336	3025
+46				4261	3290
+54	Minigolfanlage			4256	3290			Sa, So, Feiertag 11:00–19:00
+44				4259	3291
+67	Kleine Aussicht			4368	1313
+67	Marienruhe			4415	2519
+67	Teufelskanzel			4363	2578
+67	Martinstein			4470	416
+67	Lothar Denkmal			4479	924
+67	Moosturm			4528	935
+67	Straßburger Blick			4458	1962
+67	Ibacher Schliff			4530	2014
+67	Panoramablick Renchtal			4545	2090
+66	Brennerei-Museum	Döttelbach 5	Bad Peterstal-Griesbach	4492	2309
+60	SurviCamp Schwarzwald			4468	2323		survicamp.de/standorte/schwarzwald/
+42	Tennishütte Huber			4480	2387		http://www.tennishuette.de
+39	Kreuzkopfschanzen			4485	2396		skizunft-badgriesbach.de/?option=com_content&task=view&id=18&Itemid=39
+67	Habererturm			4476	2438
+67	Talblick			4532	2974
+67	Aussicht ins Wolftal			4493	3213
+67	Friedrichsturm			4532	4105			Mai–Okt 0:00–24:00
+86	Grandhotel Waldlust	Lauterbadstraße 92	Freudenstadt	4545	4173		waldlust-denkmal.de
+67	Skihang Stokinger			4457	4248
+67	Zollernblick			4462	4294
+55	Golf-Club Freudenstadt e.V.			4543	4322
+66	Dorfmuseum			4511	4711	07441 869781	dorfmuseum-dietersweiler.de
+46				4506	4743
+67	Fritscheneck			4613	232
+66	Hofmuseum			4607	461
+67	Wassereck			4574	1998
+44				4592	3719
+36				4593	3720			Immer offen
+40,37	Schwimmbad			4589	3731
+23	Praxis Dr. Bombel	Murgtalstraße 10	Freudenstadt	4640	4082			Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–17:00
+1	Zahnzentrum Freudenstadt - Dr. Bernhardt & Kollegen	Straßburger Straße 57	Freudenstadt	4578	4085	07441 520 4100	www.zahnzentrum-freudenstadt.de
+8	Orthopädische Praxis Dr. med. Walter Seegelken	Straßburger Straße 57	Freudenstadt	4582	4085	07441 95098300	http://www.seegelken-freudenstadt.de
+17	Urologen im Facharztzentrum Dr. med. Michael Wernet Ulrich Breitkopf Dr. med. Gregor …	Straßburger Straße 57	Freudenstadt	4577	4088	07441 950 98 200	www.urologie-fds.de
+23	Facharztzentrum Freudenstadt GbR	Straßburger Straße 57	Freudenstadt	4579	4088
+20	Elsner Horst Dr. med. Radiologie	Straßburger Straße 57	Freudenstadt	4579	4088	07441 82081	www.roentgen-freudenstadt.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–17:00
+6	Augenarztpraxis Anita Lis-Kowalczyk	Straßburger Straße 57	Freudenstadt	4581	4088	07441 95098400	www.fz-fds.de
+23	Ambulantes Operationszentrum	Straßburger Straße 57	Freudenstadt	4579	4088
+19	Chirurgische Praxis Dr. Hadry	Straßburger Straße 57	Freudenstadt	4576	4089	07441 520 42 11	www.fz-fds.de
+54	Minigolfpark-Kienberg	Herzog-Friedrich-Straße 13	Freudenstadt	4562	4090	07441 952660
+52				4641	4105
+66	Stadthaus	Marktplatz 65	Freudenstadt	4642	4114			Mo, Di, Do, Fr 14:30–18:00; Mi zu; Di, Fr 10:00–12:00
+72	Stadtbücherei	Marktplatz 65	Freudenstadt	4643	4116			Mo 14:30–18:00; Di 10:00–12:00, 14:30–18:00; Mi zu; Do 14:30–18:00; Fr 10:00–12:00, 14:30–18:00
+31	KIM'S SPA			4609	4119
+23	Ärztehaus			4607	4122
+80	Subiaco im Kurhaus Freudenstadt		Freudenstadt	4606	4134	07441 536824	www.subiaco.de
+77	Volkshochschule Freudenstadt	Landhausstraße 4	Freudenstadt	4618	4152
+39	Turn- und Festhalle	Turnhallestraße 39	Freudenstadt	4616	4161
+66	Experimenta Freudenstadt	Musbacher Straße 6	Freudenstadt	4649	4161	07441 89 29 23	http://www.experimenta-freudenstadt.de	Mo–So 10:00–18:00
+39	David-Fahrner-Halle	Landhausstraße 3	Freudenstadt	4612	4164
+45				4614	4164
+50	Skatepark Freundenstadt			4618	4174			Mo–So 8:00–22:00
+75	Tanzzentrum Hermann		Freudenstadt	4644	4174	07441 82800	www.tanzzentrum-hermann.de
+87	Schwarzwaldverein Zell-Weierbach	Talweg 82	Offenburg	4661	27
+67	Brandeckkopf			4674	262
+67	Brandeckturm			4674	262
+30	Naturheilpraxis Monika Schlemelch	Dreikönigweg 2	Oppenau	4737	1599	07804 911559	schlemelch.de
+10	Arztpraxis Oppenau Olga Hättig	Dreikönigweg 2	Oppenau	4737	1599	07804 3095	hausarztpraxis-oppenau-haettig.de	Mo, Di 8:00–11:30, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–13:00
+27	Logopädie Monika Kimmig	Dreikönigweg 2	Oppenau	4736	1600
+1	Zahnarzt Dr. Oberle	Dreikönigweg 2	Oppenau	4736	1600		zahnarzt-oberle.de	Mo, Do 8:00–12:00, 14:00–19:00; Di, Mi 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+72	Bücherei Oppenau			4736	1609		www.oppenau.de/1731129.html	Mi 15:00–17:30, So 9:00–11:00
+38,82	SF Oppenau			4737	1610		www.sfoppenau.de.tl
+45				4727	1642
+79	Open Air Bühne			4746	1679
+44				4698	2896
+39	Skilift Lamm			4726	2931
+67	Wolftalblick			4678	3000
+39	Skihütte Kniebis	Alter Weg 62	Freudenstadt	4742	3002
+39	Rodelbahn			4744	3029
+42	Tennishalle	Kohlwaldweg 26	Freudenstadt	4738	3112
+40	Schwimmbad Kniebis			4703	3154
+67	Seeger Ruhe			4709	3689
+60	Jägerloch	Jägerlochweg 10	Freudenstadt	4732	3693	07442848258	jaegerloch.de
+67	Ausblick auf Freudenstadt			4699	3975
+23	Dr. med. Margarethe Grieshaber			4686	4067	07441 53 66 66		Mo, Mi, Fr 9:00–11:00; Di 16:00–18:00
+1	Dr. Kugler / Dr. Wurm			4669	4073			Mo–Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Do–Fr 8:00–12:00, 14:00–19:00
+30,25	Mirko Schauer			4667	4078
+4	Dr. Langrehr	Karl-von-Hahn-Straße 28	Freudenstadt	4706	4084
+0	Dr. Schmidt	Karl-von-Hahn-Straße 28	Freudenstadt	4705	4084			Di, Do 8:00–12:00, Mo–Fr 16:30–19:00, Mo, Mi, Fr 8:00–12:00
+5	Dr. Schneider/Dr. Krüger	Karl-von-Hahn-Straße 28	Freudenstadt	4706	4084
+3	Valsamidis			4656	4092			Mo 9:00–18:00; Di, Do 7:00–16:00; Mi 7:00–18:00; Fr 8:00–12:00
+3	Sazonov			4656	4092			Mo–Do 8:00–18:00
+28	Dr. med. Priska Ostermoor			4658	4093	07441 950 80 49
+61	Zur Arche			4665	4093
+31	Thai Thai Massage			4695	4095			Mo–Sa 9:00–20:00; So zu
+1	Zahnarztpraxis Ladar	Hindenburgstraße 2	Freudenstadt	4679	4101	07441 4222	www.praxis-ladar.de
+81	swablab e.V.	Friedrichstraße 17	Freudenstadt	4655	4111		swablab.de	Mi 18:00–22:30; Sa nach Vereinbarung; Feiertag zu
+45				4731	4137
+44				4734	4138
+41,48	Hermann-Saam-Stadion			4719	4143
+80	Central Kino	Blaicherstraße 1	Freudenstadt	4651	4145	07441 9171614	http://www.kino-freudenstadt.de
+40,37	Panorama-Bad	Ludwig-Jahn-Straße 60	Freudenstadt	4733	4146	07441 921300	www.panoramabad-freudenstadt.de	Mo 10:00–22:00; Di–Sa 8:00–22:00; Feiertag, So 8:00–20:00
+39	Stadionhalle	Ludwig-Jahn-Straße 56	Freudenstadt	4738	4149
+1	Zahnarztpraxis Kurt Egon Barbie	Ludwig-Jahn-Straße 21		4679	4150	07441 6024	praxis-barbie.de	Mo–Mi 8:30–12:00, 14:00–18:00; Do 8:30–12:00
+39	Landkreishalle	Ludwig-Jahn-Straße 58	Freudenstadt	4736	4155
+40	Panorama Freibad	Ludwig-Jahn-Straße 60	Freudenstadt	4725	4169	07441 921 300	www.panorama-bad.de/de/sport-freizeitbad	Mo 10:00–20:00; Di–Sa 6:00–20:00; So 8:00–20:00
+46				4722	4172
+39	Sporthalle der Luise-Büchner-Schule (Berufsschulzentrum)			4685	4190
+48	Vitaclub			4650	4241
+33	Spice Fitness	Robert-Bürkle-Straße 32/1		4679	4253	074418638241	spice-fitness.de	Mo–Fr 8:00–22:00; Sa 13:00–18:00; So 9:00–14:00
+72	Stadtteilbücherei Wittlensweiler			4708	4491			Di 16:00–18:00; Mi–Mo, Feiertag, Schulferien zu
+40	Schwimmbad Wittlensweiler	Höhenweg 9	Freudenstadt	4701	4492			Mo 18:30–21:00; Di 6:45–7:45, 14:30–20:00; Mi 17:00–20:30; Do 6:45–8:45, 17:00–20:00; Fr 16:30–19:30; Sa 7:00–16:00; So 8:00–12:00
+10	Dr. med. Heike Falk	Ortsstraße 13	Freudenstadt	4720	4498			Mo, Mi, Fr 8:30–12:00; Di 8:30–12:00, 16:00–18:30; Do 8:30–12:00, 16:00–19:00; nach Vereinbarung; Feiertag zu
+87	Deutsches Rotes Kreuz Ortsverein Dornstetten	Bachhalden 4/1	Dornstetten	4724	4929
+46				4685	4973
+39	Stadthalle Dornstetten	Turnhalleplatz 1	Dornstetten	4688	4996			Nach Vereinbarung
+64	Tiergehege			4765	17
+38,60	Vereinsheim KK-Schützenverein Zell-Weierbach			4769	23
+36				4774	27
+36				4804	42
+36				4780	71
+36				4775	120
+67	Himmelsschaukel			4821	146
+38	TUS Oppenau	Haldenhof 3	Oppenau	4844	1496
+46				4839	1516
+67	Fotofenster Kinderpfad			4784	1612
+45				4788	1652
+66	Renchtäler Heimatmuseum	Rathausplatz 2	Oppenau	4751	1660	07804 4820	www.oppenau.de/1789468.html	Apr–Okt: Do 14:00–17:00
+86	TreffPunkt Vielfalt			4754	1669			Di 17:00–19:00; Mi 10:00–14:00
+45				4771	1705
+40	Freibad Oppenau	Einmatt 4	Oppenau	4764	1706	07804 4838	www.oppenau.de/tourismus/freizeit/baeder.html
+39	Günter-Bimmerle-Halle	Einmatt 6	Oppenau	4766	1721	07804 910830
+67	Maisacher Grat			4757	2024
+67	3-Turmblick			4839	2341
+67	Buchkopfturm			4774	2365		buchkopfturm.renchtal.de
+67	Alpenblick			4754	2939
+67	Ellbachseeblick			4807	3032
+67	Hornisgrindeblick			4802	3040
+46				4768	3064
+23	Fachklinik Wiesengrund	Ellbachseeweg 1	Freudenstadt	4771	3068	07442 837860
+66	Königshammer	Am Königshammer 6	Baiersbronn	4838	3760		www.shw-fr.de/museum/
+56	Schwarzwälder Reiterverein Freudenstadt e.V.	Karl-von-Hahn-Straße 137	Freudenstadt	4804	4016		http://www.srv-fds.com
+22	Klinikum Freudenstadt	Karl-von-Hahn-Straße 100	Freudenstadt	4761	4053
+21	Dialyse	Karl-von-Hahn-Straße 116	Freudenstadt	4768	4062
+46				4764	4079
+60	Schützengilde Grüntal-Frutenhof	Sommerhaldenweg 80	Freudenstadt	4843	4543		www.sgi-gruental-frutenhof.de
+38	Motorradfreunde Grüntal	Haldenstraße 14	Freudenstadt	4811	4690
+86	Förderverein Bürgertreff Grüntal-Frutenhof e.V.	Haldenstraße 14	Freudenstadt	4813	4691		foerderverein.gruental-frutenhof.de
+44				4814	4691
+67	Königskanzel			4776	4996
+29	Fußpflege Monika Schareck	Müller-Thurgau-Straße 6	Durbach	4910	28	0781 39367
+87	Wildsaue vum Klingelberg	Bühlmatte 20	Durbach	4940	40		www.wildsaue-durbach.de
+38,42	TC Rot-Gold Durbach	Grol 19	Durbach	4943	121
+42	Tennis-Club Rot-Gold			4941	122
+45				4945	125
+1	Zahnarztpraxis am Durbach	Kirchgässle 1	Durbach	4947	173		www.zahnarzt-durbach.de
+1	Zahnarztpraxis Dr. Sommer	Tal 12	Durbach	4939	178		www.doktorsommer-durbach.de
+44				4929	183
+0	Dr. Drees	Laubengasse 6	Durbach	4932	203	0781 41444	www.hausarztpraxis-drees.de
+66	Durbacher Wein- u. Heimatmuseum	Tal 36	Durbach	4937	205	0781 42153
+44				4929	206
+66	Mühlenhaus			4938	208
+0	Hausarztzentrum Reiche	Tal 38	Durbach	4937	211		hausarztzentrum-reiche.de
+39	Steinberghalle	Tal 40	Durbach	4931	213
+40	Schwimmbad Durbach	Lindenplatz 2	Durbach	4932	246
+54	Adventure-Golf			4939	249
+56	Durbach Ranch	Obertal 6	Durbach	4864	372		www.durbach-ranch.de
+67	Durbacher Talblick			4864	429
+67	Lahnfelsen			4937	1993
+67	Roßbühl / Zuflucht			4868	2397
+67	Zimmerholz			4902	2842
+64	Wildgehege Sankenbach			4903	3579
+46				4932	4928
+64	Falknerei und Beizjagdbetrieb Berl	Hespengrund	Durbach	4986	211		www.falknerei-berl.de
+38,60	Kleinkaliber-Schützenverein 1932 Durbach e.V.	Hespengrund 18	Durbach	4980	219		www.kksv-durbach.de
+67	Moosturmblick			4997	733
+67	Otschenschrofen			4969	1206
+67	Blick auf Lotharpfad			4979	2259

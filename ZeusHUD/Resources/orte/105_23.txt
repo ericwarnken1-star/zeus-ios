@@ -1,0 +1,420 @@
+63	Modellflugplatz Bölsdorf			22	4180
+67	Naturbeobachtungsturm Bölsdorfer Haken			37	4576
+40	Freibad Lüderitz	MAS-Hof 8	Tangerhütte	57	2441		www.tangerhuette.de/de/kulturstaetten.html	Mo–So 10:00–20:00
+0	Hausarztpraxis	Mühlenweg 9B	Tangerhütte	64	2502	039361 969727		Mi, Fr 8:30–12:00; Mo, Di, Do 8:30–12:00, 14:30–17:00
+39	Sporthalle Groß Schwarzlosen			70	2523
+39	Sportanlage Akazienweg	Akazienweg 6	Tangerhütte	70	2540
+60	Bogenclub Bellingen	Dorfstraße 3A	Tangerhütte	130	3379		http://www.bogenclub-bellingen.de
+56	Merenshof Hintze			74	3545		http://www.merenshof-hintze.de
+86	Bürgerhaus Windberge	Friedhofsweg 3	Tangerhütte	221	2160
+38,41	Sportlerheim Hottendorf			302	419
+60	USB Altmark e.V. Landwehrschützen			307	1261
+39	Heinz-Förster Sportanlage	Wilhelmshofer Straße 10	Stendal	410	929
+22	Maßregelvollzug Uchtspringe	Schnöggersburger Weg 1	Stendal	353	958	039325 705501
+22	Salus Fachklinikum Uchtspringe	Emil-Kraepelin-Straße 6	Stendal	391	972	039325 700	www.uchtspringe.de
+66	Vom Gut Modderkuhl zum Fachklinikum		Stendal	401	997
+38,60	Landwehrschützen USB Altmark			407	1363
+86	Kunsthof Dahrenstedt	Dahrenstedter Dorfstraße 6	Stendal	428	3317	03931 419760	www.kunsthof-dahrenstedt.de
+86	Jugendclub Heeren	Westheerener Straße 21	Stendal	405	3858
+44				438	3880
+26	Praxis für Ergotherapie Vinzelberg & Kujawski	Magdeburger Straße 59	Tangermünde	375	4647	039322 717150	www.ergotherapie-tangermuende.de
+50	Skatepark Tangermünde			365	4659
+45				368	4667
+27	Sprachtherapeutin Wolf	Lindenstraße 93	Tangermünde	415	4676	039322 735649
+87	DARC Ortsverband Tangermünde			409	4677
+1	Fachwerk-Implantologie	Lange Straße 79	Tangermünde	401	4684			Mo–Fr 8:00–12:00; Di, Do 9:00–12:00, 14:00–18:00
+0	Hausarztpraxis Jungnickel	Friedrich-Ebert-Straße 110	Tangermünde	441	4698
+72	Stadtbibliothek Tangermünde	Scheunenstraße 2	Tangermünde	418	4700	039322 93274	http://www.tangermuende.de/de/bibliothek.html	Mo, Do 10:00–12:00, 13:00–16:00; Di 10:00–12:00, 13:00–18:00
+66	Stadtgeschichtliches Museum Tangermünde		Tangermünde	408	4707	039322 93260	www.tangermuende.de/de/museen/stadtgeschichtliches-museum.html	Di–So 13:00–17:00
+66	Kupferschmiedemuseum Tangermünde	Kirchstraße 17	Tangermünde	407	4713	039322 2529
+29	Podologische Praxis Endreß	Lange Straße 58	Tangermünde	415	4715
+26	Ergotherapie Sewina	Lange Straße 57	Tangermünde	415	4715	039322 73137	www.seelensport.at/stores/annett-sewina/
+38,57	Bootshaus			378	4717
+39	Sportzentrum Tangermünde	Albrechtstraße 1	Tangermünde	441	4719
+1	Neumann	Kirchstraße 24	Tangermünde	412	4722	039322 42212		Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+38,57	Tangermünder Ruderclub von 1906 e.V.	Am Hafen 2	Tangermünde	378	4724
+24	Physiotherapie Antje Rudolph	Kirchstraße 32	Tangermünde	418	4731	039322 2513
+37	Aqua Fun Erholungscenter	Kirchstraße 31	Tangermünde	416	4731	039322 2513	www.aquafun-sauna.de
+86	Schülerclub im Shalomhaus	Grete-Minde-Straße 1	Tangermünde	448	4745	039322 72376	shalomhaus.de/kalender/schuelerclub/	Mo–Fr 11:00–18:30
+86	Jugendclub im Shalomhaus	Grete-Minde-Straße 1	Tangermünde	448	4747	039322 2331	shalomhaus.de/kalender/jugendclub/	Mo–Fr 12:00–20:00
+66	Schulzens Zeitreise	Lange Straße 34	Tangermünde	429	4758	039322 44145	www.schulzens.info/zeitreise/	Di–Do 10:00–17:00; Fr–So, Feiertag 10:00–18:00
+66	Burgmuseum Schloßfreiheit	Schloßfreiheit 5	Tangermünde	437	4765	039322 92844		Jul–Okt: Di, Fr–So 13:00–17:00
+21	Dialyse Tangermünde	Schloßfreiheit 7	Tangermünde	441	4782	039322 221321	http://www.dialyse-tangermuende.de/wnf/navbar/wnf.php?oid=8
+10	Apheresezentrum Tangermünde	Zollensteig 13A	Tangermünde	446	4784	039322 221315	http://www.dialyse-tangermuende.de/wnf/navbar/wnf.php?oid=12
+67	Feuerwachturm			471	714
+24		Theodor-Fontane-Straße 23	Tangermünde	518	4647
+0,10	Praxisgemeinschaft Tangermünde	Kirschallee 40	Tangermünde	486	4713	039322 3440		Mo, Do 7:30–11:00, 16:30–19:00; Di–Fr 7:30–11:00
+44				541	4736
+40	Freibad Tangermünde	Friedensstraße 24	Tangermünde	542	4736	039322 73084	www.tangermuende.de/de/freibad.html	Jun–Aug: Di–So, Feiertag 13:00–20:00; Jun–Aug: Schulferien 11:00–20:00
+24	Physio4you	Fritz-Schulenburg-Straße 20	Tangermünde	473	4737	039322 225839
+24	Physio Aktiv Tangermünde	Arneburger Straße 53	Tangermünde	511	4788	039322 399934	www.fitness-tangermuende.de
+24,29	Physiotherapie & Fußpflege Schmalz	Vinzelberger Weg 28	Stendal	616	2500
+39	Sportplatz Am Dreesch	Am Dreesch 13A	Stendal	636	2571
+39	Stadion am Wäldchen	Schwarzer Weg 1	Tangermünde	559	4707
+46				564	4716
+39	TSV Tangermünde von 1990	Tannenstraße 1	Tangermünde	555	4733
+33	PureFitness Tangermünde	Arneburger Straße 37O	Tangermünde	555	4796	039322 723437	www.purefitness-online.de
+46				704	852
+85	Verein für Deutsche Schäferhunde Ortsgruppe Tangermünder Elbbrücke			661	4801		www.schaeferhunde.de/ortsgruppen/og-tangermuender-elbbruecke_2447
+39,35	Jiu-Jitsu Dojo Stendal	Lemgoer Straße 38	Stendal	845	3528		www.jiu-jitsu-dojo-stendal.de
+53,43,49,33,41,44	T & B Freizeit Tennis Center GmbH	Industriestraße 22A	Stendal	833	3803	03931 211518	www.freizeitcenter-stendal.de
+35	Hellwings Fit&Fight	Industriestraße 30B	Stendal	840	3847		http://www.hellwings.de
+40	ehm. Waldbad Lindstedt			884	339
+39	Sporthalle Möringen			912	2415
+39	Pappelarena	Zum Sportplatz 1	Stendal	858	2454
+32	Hebammenstube Anna Kerkow			910	3291
+39	Sportplatz Röxe	Lüderitzer Straße 130	Stendal	866	3409
+38,41	Vereinshaus Fußball Post			872	3417
+24	Physiotherapie Ines Junghans	Schulstraße 5	Stendal	897	3427	03931 4924930	www.physiotherapie-junghans.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+23	ICH Medlab Stendal	Lübecker Straße 10	Stendal	864	3529	03931 4921727	ich-hamburg-stendal.de
+44				904	4017
+24	Physiotherapie Kerstin Seliger	Schernikauer Straße 4	Stendal	955	2462	039329 313	pt-seliger.de
+86	Lernförder- und Nachhilfeclub Eckstein			988	3290		www.eckstein-stendal.de/bildung/
+86	KidsClub Eckstein			982	3305		www.eckstein-stendal.de/kidsclub/
+86	Jugendclub Eckstein			984	3308		www.eckstein-stendal.de/jugendclub/
+86	Bildungs- und Begegnungsstätte Amicus	Stadtseeallee 106	Stendal	982	3324	03931 519887	www.drk-stendal.de/angebote/kinder-jugend-und-familie/bildungs-und-begegnungsstaette-amicus.html
+4	Dr. med. Nina Zaharieva	Dr.-Kurt-Schumacher-Straße 23	Stendal	1026	3352	03931 491256
+1	Dr. med. dent. Antje Hachmeier	Dr.-Kurt-Schumacher-Straße 23	Stendal	1026	3352	03931 491233	www.zahnarzt-hachmeier.de
+3	Dipl.-Med. J. Kouaya Teguia	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3352	03931 5448336
+0	Steffen Männche	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3352	03931 491244
+5	Abdallah Takash	Dr.-Kurt-Schumacher-Straße 23	Stendal	1026	3352	03931 491249
+12	Lungenarztpraxis Stendal	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3352	03931 491282	www.lungenarztstendal.de
+0	stadt land praxis	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3352	03931 491229	http://www.arztbitte.de
+26	Theravital	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3353	03931 491115	www.theravital-altmark.de/stendal-1/
+0	Münchhoff Ganzheitsmedizin	Dr.-Kurt-Schumacher-Straße 1-5	Stendal	995	3355	03931 417000	www.muenchhoff-ganzheitsmedizin.de
+23	Roland-Ärztehaus	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3356
+19	Chirurgische Praxis Baschar Totonji	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3356	03931 5758137	www.chirurgische-praxis-totonji.de
+23	Praxis Katja Becker	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3356	03931 2518021	www.praxis-stendal.de
+17	Neue urologische Praxis	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3357	03931 4969974	neue-urologische-praxis.de
+6	OSG Augenpraxis Stendal	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3357	03931 3533000	www.osg.de/augenpraxis-stendal/
+23	Nierenzentrum Stendal - Gardelegen	Dr.-Kurt-Schumacher-Straße 23	Stendal	1024	3358	03931 419960	www.nierenzentrum-stendal.de
+24	Baetke / Hübener Physiotherapie	Dr.-Kurt-Schumacher-Straße 23	Stendal	1027	3358	03931 491262	www.physiotherapie-stendal.de
+17	Dr. med. univ. Zwanzig	Dr.-Kurt-Schumacher-Straße 23	Stendal	1023	3358	03931 491220
+24,26	Physiotherapie und Ergotherapie Junghans	Dr.-Kurt-Schumacher-Straße 1-5	Stendal	995	3359	03931 490905	www.physiotherapie-junghans.de
+29	Andrea Köther	Dr.-Kurt-Schumacher-Straße 23	Stendal	1028	3360	03931 491114
+86	Familientreff Elternwohnung			1002	3368		www.eckstein-stendal.de/elternarbeit/
+39	Sporthalle Erich-Weinert-Straße	Erich-Weinert-Straße	Stendal	984	3379
+1	Dr. med. dent. Oliver Hennig	Scharnhorststraße 72A	Stendal	1049	3390	03931 313130
+7	Dr. med.Katrin Hennig	Scharnhorststraße 72A	Stendal	1049	3391	03931 313137
+33	Galaxy	Erich-Weinert-Straße 21	Stendal	977	3395
+86	MAD-Club	Wahrburger Straße 130	Stendal	982	3396	03931 313792	www.stendal.de/de/mad-club.html	Mo–Fr 14:30–20:00
+46				968	3404
+45				967	3409
+50				970	3415
+46				1024	3431
+64	Tiergarten Stendal	Uchtewall 13	Stendal	983	3454	03931 417846	tiergarten.stendal.de	Nov–Feb Mo–So 9:00–16:00; März–Apr, Okt Mo–So 9:00–17:00; Mai–Sep Mo–So 9:00–18:00
+86	Mehrgenerationenhaus "Am Stadtsee"	Alfred-Brehm-Straße 1A	Stendal	1009	3473
+0	Praxis Bethge	Stadtseeallee 27B	Stendal	1025	3481	03931 416038
+10,0	Med:on MVZ Hausarztpraxis Stendal	Stadtseeallee 27A	Stendal	1026	3482	03931 417950	med-on-mvz.de/standorte/hausarzt-stendal
+10	Salam Ajami	Stadtseeallee 27A	Stendal	1025	3482	03931 6594053
+0,10	Medizinisches Versorgungszentrum für Allgemeinmedizin Stendal	Stadtseeallee 27	Stendal	1027	3483	03931 314808	mvz-stendal.org
+10	Dr. med. Claudia Wasmund	Stadtseeallee 25B	Stendal	1027	3485	03931 212630
+0	Dipl.-Med. Gabi Vinzelberg	Stadtseeallee 25A	Stendal	1027	3486	03931 212180
+1	Zahnarztpraxis Manecke-Pauls	Stadtseeallee 25A	Stendal	1027	3487	03931 416079	www.zahnarztpraxis-manecke.de
+0	Gemeinschaftspraxis Soliga/Hofmann/Soliga/Gebauer	Moltkestraße 6	Stendal	1048	3502	03931 219314
+24	Physiotherapie Simone Günther	Moltkestraße 31	Stendal	1050	3506	03931 215151
+46				1025	3512
+39	Sporthalle Winckelmann-Gymnasium			1030	3516
+66	Sportmuseum Stendal	Stadtseeallee 1	Stendal	1040	3523	03931 4901933	www.stendal-tourist.de/kultureinrichtungen/museen
+16,15	Salus-Praxis Gesundheitszentrum Stadtsee	Stadtseeallee 1	Stendal	1042	3529	03931 715446	www.salus-lsa.de/kliniken-einrichtungen-leistungen/salus-praxis/stendal
+87	BdP Stamm Albrecht der Bär	Mönchskirchhof 4	Stendal	1028	3554		sachsen-anhalt.pfadfinden.de
+1	Zahnarztpraxis am Westwall	Frommhagenstraße 30	Stendal	1018	3554	03931 2574850
+32	Hebammenpraxis Wittek und Sültmann	Frommhagenstraße 48	Stendal	1000	3558	03931 718363	www.hebammejulianestendal.de
+72	Stadtbibliothek "Anna Seghers" Stendal		Stendal	1040	3560	03931 712009	serviceportal.stendal.de/de/bibliothek.html	Mo, Di, Do 10:00–18:00, Fr 10:00–15:00, Sa 9:00–12:00
+11,3,17	Johanniter-Zentren für Medizinische Versorgung in der Altmark	Bahnhofstraße 24	Stendal	958	3568	03931 661588
+24	Physiotherapie Anke Habermann	Weberstraße 49	Stendal	1034	3570	03931 714949	physio-habermann.de
+2	Kieferorthopädie Ulrich	Deichstraße 19	Stendal	1030	3581	03931 4106688	kieferorthopaedie-ulrich.de
+27	Kerstin Off	Weberstraße 32	Stendal	1018	3583	03931 717229
+2	BISS45 - Kieferorthopädie Stendal	Weberstraße 26	Stendal	1012	3586	03931 794046	www.biss45.de/wir/standort-stendal
+5	Dr.med. Carsten Adomeit		Stendal	1050	3588	03931 215520
+0	Dr. med. Martin Kalisch		Stendal	1049	3588	03931 213057
+30	Ute Glöckner	Schönbeckstraße 16		978	3591	0176 24162906		Nach Vereinbarung
+16,28	Salus Tagesklinik für Kinder- und Jugendpsychiatrie/-psychosomatik/-psychotherapie Stendal	Westwall 44-45	Stendal	997	3591	03931 21540
+7	Urban, Dr. Alexander	Am Dom 16	Stendal	1002	3595	03931 699214		Mo, Do 8:00–12:30, 13:00–17:00; Di–Mi 8:00–12:00
+13	Johnniter MVZ Altmark Gastroenterologische Praxis	Am Dom 16	Stendal	1002	3596	03931 5757890		Mo 9:00–12:00, 13:00–16:00; Di 8:00–12:00, 14:00–20:00; Mi 8:00–14:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–10:00
+8	Dr. med. Gabriele Müller	Am Dom 16	Stendal	1002	3596	03931 700107		Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 14:30–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00
+28	Marena Ibeth Borchert	Hallstraße 4	Stendal	1044	3598
+16	Dr. med. Bettina Brebenariu	Nicolaistraße 35		992	3605	03931 4181545		Nach Vereinbarung
+27	Gunther Wagenmann	Am Pulverturm 2		997	3606	03931 257068		Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00
+87	Freiwilligen-Agentur Altmark	Hallstraße 49	Stendal	1020	3613	03931 5656320	www.fa-altmark.de	Mo–Do 9:00–12:00, 13:00–16:00
+79	Theater der Altmark	Karlstraße 6	Stendal	1030	3615	03931 6356	www.tda-stendal.com
+73	adam-ileborgh-haus	Poststraße 4-5	Stendal	1038	3615	03931 651710	www.adam-ileborgh-haus.de	Öffnungszeiten je nach Veranstaltung oder Unterricht anders
+1	Dr. med. dent. Frommhagen	Bahnhofstraße 9A	Stendal	975	3615	03931 217169
+31	Doppelpraxis Osterburg	Breite Straße 71	Stendal	1050	3620	03931257496		Termine nach Vereinbarung
+77	Städtische Volkshochschule Stendal	Hallstraße 35	Stendal	1004	3621	03931 651620	vhs.stendal.de
+1	Zahnarztpraxis Gäde	Breite Straße 76	Stendal	1045	3624	03931 700040	zahnarztpraxis-gaede.de
+73	Musikerfabrik	Schadewachten 40	Stendal	1020	3624	03931 216695	www.musikerfabrik.de
+1,2	Praxisklinik Mohs	Karlstraße 16	Stendal	1024	3624	03931 2517555	www.praxisklinik-mohs.de	Mo, Do 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–13:00
+28,16	Peggy Gabriel	Karlstraße 19	Stendal	1027	3625	03931 6578056		Nach Vereinbarung
+28,16	Psychotherapeutische Praxis Fladerer	Karlstraße 21	Stendal	1029	3628	03931 6897345	www.psychotherapie-fladerer.de/praxis-stendal.html
+66	Altmärkisches Museum	Schadewachten 48	Stendal	1006	3632	03931 651700	museum.stendal.de
+4	Kinderarztpraxis Dr. Sperling	Schadewachten 47	Stendal	1012	3636	03931 5758234	www.doktorsperling.de
+33	GYM.NOW Store lll	Rathenower Straße 20	Stendal	1036	3648		gymnow.de
+53	Kegelsportanlage ESV Lokomotive Stendal	Südwall 60	Stendal	1019	3649
+28	Praxis Christine Demmer	Rathenower Straße 29	Stendal	1039	3662	03931 215137
+75	ADTV Tanzschule Schier-Rösel Standort Stendal	Fabrikstraße 8	Stendal	1020	3674		www.tanzcentrum.com
+39	Bernd Huth Sportfeld			1049	4581
+40	Altmark Oase	Schillerstraße 2	Stendal	1128	3294		www.altoa.de	Di 6:30–8:00, 10:00–22:00; Mi, Fr–So 10:00–22:00; Do 6:30–8:00, 10:00–22:00
+46				1125	3297
+45				1052	3395
+33	wellyou Stendal	Gneisenaustraße 2D	Stendal	1091	3404	03931 5864422	wellyou.eu/fitnessstudio-stendal/	Mo–Fr 6:00–23:00; Sa, So 8:00–23:00; Feiertag: 9:00–21:00
+33	Old Monkey Gym	Tauentzienstraße 1	Stendal	1054	3408
+34	Yoga Ananda	Uenglinger Straße 48	Stendal	1094	3457		www.xn--beratung-fr-krper-geist-seele-s5c6p.de
+1	Zahnärztliche Gemeinschaftspraxis Mehlkopf & Michelmann	Uenglinger Straße 9	Stendal	1093	3478	03931 5897828	xn--zahnrzte-stendal-ynb.de
+1	Andreas Seidel	Moltkestraße 18	Stendal	1058	3504	03931 41 10 10	www.seidel-stendal.de
+20	Nuklearmedizin Stendal	Nordwall 30	Stendal	1091	3509	03931 4105960	www.radiologie-sudenburg.de/standort/nuklearmedizin-stendal/
+23	Praxis für Pathologie Stendal	Straße der Demokratie 1	Stendal	1136	3520	03931 684690	mvzdessau.de/fachbereiche/fachbereiche/pathologie/stendal-strasse-der-demokratie-1
+24	Praxis für Physiotherapie Weis	Altes Dorf 1	Stendal	1078	3524	03931 218511
+0	Gemeinschaftspraxis Jacob, Böhme und Böhme	Altes Dorf 1	Stendal	1079	3525	03931 216063
+10,14	Johanniter-Zentren für Medizinische Versorgung in der Altmark - Diabetologische …	Wendstraße 30	Stendal	1127	3530	03931 216062
+22	Johanniter-Krankenhaus Stendal	Wendstraße 31	Stendal	1119	3531	03931 660	www.johanniter.de/johanniter-kliniken/stendal
+28,16	Margaret Pardo-Puhlmann	Winckelmannstraße 12	Stendal	1068	3538
+32	Hebammenpraxis Elsner	Altes Dorf 4	Stendal	1079	3538	03931 657033
+24	Physiotherapie Steffi Krzizak	Winckelmannstraße 30	Stendal	1065	3543	03931 712454
+66	Winckelmann Museum	Winckelmannstraße 36-38	Stendal	1075	3544	03931 215226	www.winckelmann-gesellschaft.com/winckelmann-museum/	Do–So 10:00–17:00
+32	Gesine Thom	Winckelmannstraße 18	Stendal	1060	3544		www.gesine-thom.de
+86	Jugend-Freizeit-Zentrum "Mitte"	Altes Dorf 22	Stendal	1092	3554	03931 258166	serviceportal.stendal.de/de/jfz-mitte.html
+29	Podologische Praxis Klitsch	Altes Dorf 13	Stendal	1082	3554
+66	Nordwall Classic Garage	Nordwall 13	Stendal	1111	3561	03937 8 35 62	www.nordwall-classic.de	Nach Vereinbarung
+24,25	Aestetica Vitalcentrum	Breite Straße 41A	Stendal	1079	3563	03931 251741	www.aestetica-vitalcentrum.de
+34	Yoga-Zentrum Stendal	Wüste Worth 9	Stendal	1052	3564		http://www.yoga-in-stendal.de
+1	Michael Freyse	Bismarckstraße 27A	Stendal	1089	3567	03931 214060		Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+29	Der Gesunder Fuß	Breite Straße 41	Stendal	1083	3571	03931 493850
+19	Chirurgische Praxis D. Shyshchuk	Breite Straße 43	Stendal	1082	3572	03931 713204	chirurgiestendal.de
+33	Sport & Therapie Zentrum Stendal	Nordwall 11	Stendal	1124	3575	03931 2527930	www.sport-therapie-zentrum-stendal.de	Mo–Fr 8:00–21:00; Sa, So 10:00–14:00
+46				1107	3576
+1	Dipl.-Stom. Uth	Hohe Bude 9	Stendal	1060	3577	03931 212044	www.zahnarztpraxis-uth.de
+27	Logopädie Blank	Breite Straße 53	Stendal	1072	3583	03931 5449585	logopaedie-blank.de
+1	Sindy Nahrstedt	Bergstraße 55A	Stendal	1133	3585	03931 214563
+1	Zahnarztpraxis am Jacobikirchhof	Jacobikirchhof 4	Stendal	1086	3585	03931 213102	www.zapaja.de
+29	Kathrin Baier	Bergstraße 56	Stendal	1131	3588
+24,8	Orthopädisches Rücken- und Gelenkzentrum	Bismarckstraße 12-14	Stendal	1099	3588	03931 4181781	www.rueckenzentrum-stendal.de
+80	Uppstall Kinos	Uppstall 4	Stendal	1079	3588	03931 795138	stendal.cinemotion-kino.de
+3	Johanniter-Zentren für Medizinische Versorgung in der Altmark - gynäkologische Praxis	Bismarckstraße 12-14	Stendal	1097	3589	03931 5758024		Mo 8:00–12:00, 13:00–15:00; Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–14:00; Fr 8:00–12:00
+0	Dipl.-Med. Birgit Rethfeld	Bismarckstraße 12-14	Stendal	1098	3590	03931 216064		Mo 8:00–11:00; Di 8:00–11:00, 16:00–18:00; Mi 8:00–11:00, 15:00–17:00; Fr 8:00–10:00
+24	Physio Mobil & Alltagshilfe	Breite Straße 59	Stendal	1066	3590
+4	Kinderarztpraxis Stendal	Bismarckstraße 12-14	Stendal	1098	3591	03931 714921	www.kinderaerzte-im-netz.de/aerzte/stendal/wiedemhoeft/startseite.html
+16	Psychoanalytische Praxis Jaspers	Upstall 4A	Stendal	1074	3593		http://www.louisejaspers.de
+28	Psychotherapie Kamlah	Breite Straße 68	Stendal	1055	3612	03931 6579090	psychotherapie-kamlah.de
+74	Stendaler Rolandmusikanten	Bruchstraße 1	Stendal	1063	3616
+87	Wahrburger Carneval Club	Bruchstraße 1	Stendal	1064	3617	03931 6895489	www.wccsdl.de
+86	Haus der Vereine	Bruchstraße 1	Stendal	1064	3617
+38,53,75,48,40	Behinderten-, Rehabilitations- und Seniorensportverein Stendal	Bruchstraße 1	Stendal	1064	3617	03931 213405		Di 10:00–11:00
+1	Dipl.-Stom. Schäfer	Bruchstraße 22	Stendal	1067	3618	03931 213887
+38,41	ASV Weiß-Blau 01 Stendal			1141	3618
+84	Stendaler Anglerverein	Bruchstraße 1	Stendal	1064	3619	03931 707346	www.stendaler-anglerverein.de	Do 18:00–19:00
+3	Dipl.-med. Judith & Thomas Blume	Breite Straße 14	Stendal	1054	3620	03931 794208
+24	Physiotherapie Sprawe & Herms	Bruchstraße 18	Stendal	1070	3623	03931 210970	physio-spraweherms.de
+8	Orthopädische Praxis Dr. med. Baule	Bruchstraße 5-6	Stendal	1068	3625	03931 219308	http://www.orthopaedie-baule.de
+41	Sportplatz Preußenstraße	Preußenstraße	Stendal	1147	3625
+6	Augenarztpraxis Landmann	Bruchstraße 5-6	Stendal	1069	3626	03931 212690
+66	Landesfeuerwehrmuseum Sachsen Anhalt	Arneburger Straße 146A	Stendal	1142	3636	03931 21 25 75	http://www.feuerwehrmuseum-stendal.de	Di, Do, Sa 9:00–16:00
+39	Sporthalle Haferbreite	Haferbreiter Weg 137	Stendal	1124	3657
+23	Arztpraxis Dr. Gabriele Sörgel & Dr. Frank Sörgel	Arneburger Straße 23	Stendal	1145	3663			Mo–Fr 8:00–12:00, Mo, Do 14:00–16:00
+24	Physiotherapie "Am Schwanenteich"	Fabrikstraße 5	Stendal	1053	3673	03931 6891889
+24	PhysioDrei	Arneburger Straße 24	Stendal	1149	3679	03931 4929090	physio-drei-stendal.de
+36				1068	3683
+38	Vereinshaus SV Viktoria Uenglingen	Belkauer Weg 4	Stendal	1205	3066
+24	Physiotherapie Rothenbeck	Osterburger Straße 69	Stendal	1184	3462	03931 2514889	physiotherapie-rothenbeck.de
+41	Sportplatz Osterburger Straße	Osterburger Straße 47	Stendal	1205	3480
+42	Tennispark Stendal	Pappelweg 1	Stendal	1206	3501
+46				1162	3507
+44				1160	3508
+38	Stendaler Leichtathletikverein '92 e.V.	Osterburger Straße 40	Stendal	1192	3509	03931 215878	www.slv92.de
+45				1163	3512
+36				1150	3513
+46				1188	3513
+39	Stadion "Am Galgenberg"	Osterburger Straße 40	Stendal	1191	3518
+39	Stadion Am Hölzchen	Arneburger Straße 83	Stendal	1234	3749
+39	Sportplatz Haferbreite			1156	3848
+39	Hundesportverein Stendal- Haferbreite			1161	3859
+41	Parkstadion			1304	1615
+45				1284	2690
+39	Moto-Cross-Strecke Borstel			1338	3540
+45				1252	3560
+46				1251	3565
+60	Schießanlage Bismark			1428	528	039089 2516	schuetzengilde-bismark.page4.com/25/50/
+46				1364	4511
+87	Technik-Park Altmark	Am Campinglatz 10	Hassel	1396	4544		http://www.technikpark-altmark.de
+46				1427	4620
+56	Bismarker Reit- und Turnierplatz			1521	341
+39	Waldstadion	Wartenberger Chaussee 16	Bismark (Altmark)	1525	440
+39	Moto-Cross-Strecke Bismark	Holzhausener Straße 51	Bismark (Altmark)	1490	596
+87	Schinner Carneval Club	Hauptstraße 8a	Bismark (Altmark)	1539	2309		www.schinner-carneval-club.de
+40	Freibad Kolk	Döllnitzer Straße 22A	Bismark (Altmark)	1632	448	039089 2045	www.stadt-bismark.de/de/schwimmbaeder/freibad-kolk-in-der-ortschaft-bismark.html
+46				1635	462
+0,10	Gemeinschaftspraxis Bismark	Döllnitzer Straße 25A	Bismark (Altmark)	1621	474	039089 989808	www.praxis-bismark.de
+1	Dipl. med. dent. Irena Tinzmann	Döllnitzer Straße 26	Bismark (Altmark)	1620	477	039089 2079
+6	Dr. med. Heidrun Kellner	Wartenberger Chaussee 7	Bismark (Altmark)	1585	488	039089 3598
+0	Thomas Kellner	Wartenberger Chaussee 7	Bismark (Altmark)	1586	490	039089 90011
+1	Zahnarztpraxis Dr. Krämer	Straße der Einheit 21A	Bismark (Altmark)	1590	508	039089 3220	kraemer-zahnarzt.de
+86	Jugendfreizeitzentrum Bismark	Straße der Einheit 22B	Bismark (Altmark)	1578	509	039089 984970	ib-mitte.de/standort/212351
+1	Zahnarztpraxis van Rennings	Straße der Einheit 22A	Bismark (Altmark)	1588	526	039089 3224	www.zahnarztpraxis-vanrennings.de
+86	Bürgerhaus	Breite Straße 49	Bismark (Altmark)	1613	540
+39	Mehrzweckhalle	Priesterstraße 1	Bismark (Altmark)	1625	540
+72	Bücherei Bismark	Breite Straße 49	Bismark (Altmark)	1613	541	039089 2193	www.stadt-bismark.de/de/bibliothek.html
+27	grammaticus	Bahnhofstraße 20	Bismark (Altmark)	1626	613	039089 999555	logopaedie-grammaticus.de
+26	Ergo- & Lerntherapie Behnert	Bahnhofstraße 20	Bismark (Altmark)	1626	614	039089 999551	www.ergotherapiebehnert.de
+15	Dr. med. Gerald Bauer	Stendaler Straße 31	Bismark (Altmark)	1598	616	039089 985036
+24	Physiotherapie Kersten	Stendaler Straße 31	Bismark (Altmark)	1598	618	039089 2192
+27	Sprachimpuls - Praxis für Logopädie	Stendaler Straße 31	Bismark (Altmark)	1598	620		www.sprachimpuls-carolinschulz.de
+66	Koslowski's Familienmuseum	Grünenwulscher Straße 6A	Bismark (Altmark)	1554	2293	039320 988537
+39	Pappelarena Schinne			1555	2338
+38,56	Pferde- und Touristikverein Rudolphital e.V.		Hassel	1645	4598		http://hof-tannhaeuser.de/?page_id=228
+56	Schimmel- und Scheckenhof Tannhäuser		Hassel	1643	4613	039321 2362	http://hof-tannhaeuser.de
+39	Sportplatz Arneburg	Stendaler Straße 83	Arneburg	1748	4944
+39	Motocross-Strecke Schorstedt			2020	1629
+46				2089	1188
+40	Waldschwimmbad Möllenbeck		Bismark (Altmark)	2090	1193		www.stadt-bismark.de/de/waldschwimmbad.html
+39	Heidesportplatz	Dorfstraße 2A	Rochau	2111	3140
+38,41	SV Heide Klein Schwechten	Dorfstraße 2A	Rochau	2114	3145		svheidekleinschwechten.de
+54	Minigolfanlage			2107	3230
+39	Sportplatz Goldbeck	Friedrich-Ebert-Straße 22	Goldbeck	2137	3649
+86	Bürgerhaus Meßdorf	Meßdorfer Hauptstraße 27	Bismark (Altmark)	2200	544
+67	Festwiese			2225	594
+39	Reitplatz Meßdorf			2235	663
+33,53	Gose's Farm	Unter den Linden 2		2243	2791	039328 51418	www.hotel-freizeit-gose.de/sport-und-fitness/
+56	Reiterhof Uwe Trumpf	Friedensstraße 7	Hohenberg-Krusemark	2211	4456	039394 81454	www.reiterhof-trumpf.de/reiterhof.html
+38,56	Pferdesportverein "1881" Hohenberg-Krusemark	Friedensstraße 7	Hohenberg-Krusemark	2208	4458	039394 81147	www.pferdesport-krusemark.de
+39	Fußballplatz Meßdorf			2257	541
+53	Kegelbahn	Schmersauer Straße 7	Bismark (Altmark)	2369	764
+39	Sportplatz Späningen	Natterheider Straße 42	Bismark (Altmark)	2377	816
+56	Pferdesport Timmreck	Dorfstraße 37A	Hohenberg-Krusemark	2484	4801
+1	Zahnarztpraxis Mertens			2559	21	039030 2203		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+24	Lisa Markholz	Dorfstraße 11	Osterburg (Altmark)	2610	1709	039392 916222
+38,56	Reitwerkstatt Düsedau	Alte Düsedauer Dorfstraße 27	Osterburg (Altmark)	2634	2974		reitwerkstatt-duesedau.jimdofree.com
+36				2618	3040
+39	Sportplatz Eichengrund		Osterburg (Altmark)	2597	3513
+46				2605	3522
+46				2730	636
+56	Four Side Ranch	Gladigauer Dorfstraße 43	Osterburg (Altmark)	2736	739	039392 917729	www.four-side-ranch.de
+46				2697	3776
+75	Tanzschule Müller	Fröbelstraße 12B	Osterburg (Altmark)	2839	2432	03901 36832	www.tanzschule-mueller.com
+46				2837	2454
+24	Physiotherapie Mauer	August-Bebel-Straße 25	Osterburg (Altmark)	2839	2534	03937 250794	physiotherapie-mauer.de
+0	Hausarztpraxis Hoppe & Kissener	August-Bebel-Straße 25	Osterburg (Altmark)	2839	2536	03937 899942	www.hausaerztinnen-obg.de
+86	Jugendfreizeitzentrum Osterburg	Stendaler Straße 33	Osterburg (Altmark)	2839	2566		www.internationaler-bund.de/standort/202840
+45				2785	4065
+39	Sporthalle Iden			2821	4077
+57	Bootsstation Rossau	Alte Dorfstraße 27	Osterburg (Altmark)	2868	1311
+46				2885	1401
+44				2882	1405
+0				2876	2475	03937 82106		Mo–Di, Do 7:00–11:00, 16:00–18:00; Mi, Fr 7:00–11:00
+13,10	Gemeinschaftspraxis Dr. Tiberiu Parosanu	Bismarker Straße 36	Osterburg (Altmark)	2888	2477	03937 81620
+23	Ärztehaus	Bismarker Straße 36	Osterburg (Altmark)	2887	2477
+24	physio punkt	Bismarker Straße 36	Osterburg (Altmark)	2887	2478	03937 2929223	physiopunkt-osterburg.de
+8	KMG Praxis für Orthopädie Osterburg	Bismarker Straße 26	Osterburg (Altmark)	2886	2478	03937 82129	kmg-kliniken.de/arztpraxen/osterburg-orthopaedie
+46				2914	2503
+38,61	Dart Club WHITE DRAGONS	Nordpromenade 7	Osterburg (Altmark)	2913	2508			Di, Do 17:00–20:00
+1	Dipl.-Stom. Elke Wichmann	Blumenstraße 15	Osterburg (Altmark)	2892	2512	03937 80268
+10		Ballerstedter Straße 5	Osterburg (Altmark)	2873	2512	03937 83200		Mo–Mi, Fr 8:00–11:00; Do 8:00–11:00, 16:00–18:00; Sa, So, Feiertag zu
+1	PRAXIS WERDERWIESE	Poststraße 4	Osterburg (Altmark)	2897	2517	03937 82553	www.praxiswerderwiese.de
+33	TheosGym Osterburg			2878	2521		www.theosgym.de/osterburg
+6	MVZ UKMD - Praxis für Augenheilkunde	Breite Straße 29	Osterburg (Altmark)	2892	2526	03937 82951	mvz.med.ovgu.de/MVZ_Augenheilkunde.html
+28	Praxis für Psychotherapie Michael Matthes	Breite Straße 13	Osterburg (Altmark)	2883	2530	03937 2922914
+24	Physiotherapie Sandra Flödl	Breite Straße 22	Osterburg (Altmark)	2887	2532	03937 82750		Mo–Do 7:00–18:00; Fr 7:00–12:00
+0	Praxis Furdui	Breite Straße 26	Osterburg (Altmark)	2889	2533	03937 49460
+1,2	Gemeinschaftspraxis Groß	Breite Straße 16	Osterburg (Altmark)	2884	2534	03937 83186		Mo–Fr 8:00–12:00; Mo, Do 14:00–18:00; Di 14:00–16:00
+1	Paraxis Milchert und Schumann	Breite Straße 6	Osterburg (Altmark)	2876	2539	03937 895591
+72	Stadtbibliothek "Walter Baumgart"	Großer Markt 10	Osterburg (Altmark)	2915	2543	03937 82974	bibliothek.osterburg.de	Mo–Di 10:00–17:00; Do 10:00–18:00; Fr 10:00–16:00; 2. Sa im Monat 10:00–12:00; Feiertag, Mi, So zu
+66	Kreismuseum Osterburg	Platz des Friedens 3	Osterburg (Altmark)	2866	2546	03937 83730	www.osterburg.de/tourismus-kultur/kreismuseum/
+0,10	Hausarztpraxis Schröter	Kirchstraße 28	Osterburg (Altmark)	2903	2548	03937 82002	www.arztpraxis-schroeter.de
+24	Physiotherapie Claudia Wagner	Großer Markt 6-8	Osterburg (Altmark)	2913	2550	03937 2927445
+0	Hausarztpraxis Dobberkau	Kirchstraße 28	Osterburg (Altmark)	2902	2550	03937 84777	hausarztpraxis-dobberkau.de
+1	Zahnarztpraxis Dobberkau	Großer Markt 6-8	Osterburg (Altmark)	2912	2551	03937 82188
+29	Podologie Hohmeyer	Naumannstraße 43	Osterburg (Altmark)	2890	2561	03937 2927995
+24	Physiotherapie Wieprecht&Hohmeyer	Naumannstraße 43	Osterburg (Altmark)	2890	2563	03937 82632
+86	Bürgertreff Osterburg	Gartenstraße 32	Osterburg (Altmark)	2924	2567
+3	Johanniter MVZ - Gynäkologische Praxis	Kirchstraße 21	Osterburg (Altmark)	2903	2573	03937 81635		Mo 8:00–11:30; Di 8:00–11:30, 14:00–16:00; Mi 8:00–11:30; Do 10:00–11:30, 15:00–17:00; Fr 8:00–11:30
+73	Kreismusikschule Stendal Außenstelle Osterburg	Bahnhofstraße 3	Osterburg (Altmark)	2859	2574	03937 84432	musikschule.landkreis-stendal.de
+39	Sportzentrum Bleiche	Werbener Straße 5B	Osterburg (Altmark)	2945	2576
+39	Lindensporthalle	Lindenstraße 16	Osterburg (Altmark)	2882	2577
+50				2890	2590
+67	Biese			2952	2169
+72	Steinkabinett			2981	2194
+56	Reitsportzentrum Krumke	Lutherallee 5	Osterburg (Altmark)	2994	2220		www.rftv-krumke.de
+39	Hundesportverein Osterburg			2988	2356		hsvosterburg.jimdofree.com
+46				3005	2386
+40	Schwimmbad „Am Fuchsbau“			3005	2390	03937 2929790
+44				3005	2408
+45				3011	2411
+46				3012	2415
+39	Altmarkhalle		Altmärkische Höhe	3231	912
+46				3240	946
+66	Heimatmuseum Bretsch	Ahornweg 1	Altmärkische Höhe	3420	1312		http://www.heimatverein-bretsch.de/seite/219237/heimatmuseum.html
+56	Reitplatz Prietsch			3613	1360
+39	Sporthalle Lichterfelde			3572	3754
+40	Freibad Werben	Am Schwimmbad 1	Werben (Elbe)	3619	4625		www.arneburg-goldbeck.de/freizeit-tourismus/freibad-werben/
+66	Elbtor			3617	4842			Nach Vereinbarung
+66	RundfunkMuseum	Räbelsche Straße 21	Werben (Elbe)	3575	4860	039393 448		Nach telefonischer Vereinbarung...oder die Tür steht offen
+56	Reiterhof Neulingen			3731	1700		www.reiterhof-losse.de
+64	Wildgehege Barsberge			3678	2121
+85	Hundesportverein Seehausen			3723	2456
+36				3844	33
+39	Sportplatz am Fangelturm			3771	2438
+0	Dr. Anja Mersiowski	Lindenstraße 48	Seehausen (Altmark)	3801	2464	039386 795949
+22	Krankenhaus Seehausen	Dr. Albert Steinert Platz 1	Seehausen (Altmark)	3821	2466	039386 60	www.krankenhaus-seehausen.de
+17	Dr. Uwe Tiedemann Nebenpraxis Seehausen	Dr. Albert Steinert Platz 1	Seehausen (Altmark)	3820	2471	039386 580968	urologewittenberge.jimdofree.com
+16	Tagesklinik für Erwachsenenpsychiatrie Seehausen	Dr. Albert Steinert Platz 1	Seehausen (Altmark)	3822	2472	039386 752120
+0,10	KVSA Filialpraxis Seehausen	Dr. Albert Steinert Platz 1	Seehausen (Altmark)	3820	2472	039386 759000
+40	Waldbad Seehausen/Altmark	Im Schillerhain 1	Seehausen (Altmark)	3806	2491	039386 52576	www.waldbadseehausen.de
+1	Zahnarztpraxis Wagener	Lindenstraße 41	Seehausen (Altmark)	3841	2500	039386 52155	www.zahnarztpraxis-wagener.de
+46				3824	3260
+39	Sportplatz Schönberg	Am Sportplatz 5	Seehausen (Altmark)	3826	3268
+40	Strandbad			3911	5
+49	Klettergarten			3903	7
+80	Jugendfilmcamp	Lindenstraße 42	Arendsee (Altmark)	3950	29		www.jugendfilmcamp.de
+38	Vereinsheim	Lindenstraße 32	Arendsee (Altmark)	3902	33
+46	Beachsoccer und Beachvolleyball			3893	34
+46				3868	48
+80	Camping-Kino			3919	56		web.archive.org/web/20100129085751/http://campingkino-arendsee.de:80/
+33	fit+ Seehausen	Arendseer Straße 51	Seehausen (Altmark)	3882	2328		seehausen.fitplus-club.de
+0	Dr. med. Gaby Bremer	Goethestraße 3	Seehausen (Altmark)	3863	2457	039386 52032
+33	Fitness-Gym Seehausen	Bahnstraße 28A	Seehausen (Altmark)	3859	2461	039386 79979
+86	DRK Mehrgenerationenhaus Seehausen			3897	2475	039386 75525	www.drk-stendal.de/angebote/senioren/begegnungsstaetten.html
+4	Kinderärztliche Gemeinschaftspraxis Anna Prax & Sarah Normann	Bahnstraße 18	Seehausen (Altmark)	3864	2480	039386 75748	kinderarztpraxis-seehausen.de
+72	Stadtbibliothek Seehausen	Arendseer Straße 6	Seehausen (Altmark)	3905	2509
+66	Turmuhrenmuseum	Mühlenstraße 48	Seehausen (Altmark)	3917	2542	039386 51006	http://www.turmuhrenmuseum-seehausen.de	Sa 10:00–12:00, 14:00–16:00, So 14:00–16:00
+46				3856	3222
+68	FKK-Strand			3953	2
+21	Nierenzentrum Altmark Standort Seehausen	Die langen Stücken 12	Seehausen (Altmark)	4012	2458	039386 9780	nierenzentrum-altmark.de
+67	Walter-Fritze-Fotopunkt			4194	3691
+45				4189	3711
+44				4189	3712
+39	Sportplatz Groß Garz	Hauptstraße 15	Zehrental	4313	1149
+66	Blaulichtmuseum Beuster	Am Burggraben 1	Seehausen (Altmark)	4387	2814	039397 97444	http://www.blaulichtmuseum-beuster.de	Nov–Apr: Mo–Fr 10:00–16:00; Mai–Okt: Mi–So 10:00–16:00
+24	Praxis für Physiotheraphie Beier	Breite Straße 18	Seehausen (Altmark)	4399	2846	039397 41269
+10,0	Praxisgemeinschaft Debnar & Zell	An der Trift 20	Bad Wilsnack	4530	4504			Mo–Mi 7:30–12:00; Mo 16:00–19:00; Di 14:00–16:00; Do 7:30–11:00; Fr 7:30–12:00
+39	Waldstadion			4486	4651
+68	Badestelle			4648	3441
+72	Bücherstube			4564	4198
+39	Karthanehalle	Mühlenstraße 23	Bad Wilsnack	4611	4421
+72	Bibliothek			4558	4441			Mo, Di 13:00–17:00, Di 10:00–12:00, Do 10:00–12:00, 14:00–17:00
+1	ZA: DR: Lausmann			4551	4463
+40	Kristall Therme Bad Wilsnack	Am Kähling 1	Bad Wilsnack	4636	4477	038791 80880	kristalltherme-bad-wilsnack.de	Mo–So 9:00–22:00; Fr, Sa 9:00–23:00
+22	KMG Elbtalklinik	Dr.-Wilhelm-Külz-Straße 9b	Bad Wilsnack	4636	4518	038791 30	www.kmg-kliniken.de
+38	Bootshaus WSV Wittenberge OT Garsedow	Garsedower Dorfstraße 12	Wittenberge	4830	2747		http://wsv-wittenberge.de
+57	Kanustation Elbtalaue			4856	1770	039397 974892	www.kanustation-elbe.de
+33	Kraftraum Dein Gym			4939	2324		www.kraftraum-deingym.de
+66	Stadtmuseum "Alte Burg"	Putlitzstraße 2	Wittenberge	4930	2491		www.wittenberge.de/verzeichnis/visitenkarte.php?mandat=50286	Di, Mi, Sa zu; Mo, Do, Fr, So, Feiertag 11:00–16:00
+66	Steintorturm	Am Steintor 2	Wittenberge	4932	2509
+1	Natalie Groß	Steinstraße 36	Wittenberge	4925	2509
+1	Dr. med. dent. Wienke Münster	Bahnstraße 104	Wittenberge	4932	2522
+1	Nadine Kostrzewa und Sascha Berger			4910	2543	03877 5667667	www.xn--zahnrzte-in-wittenberge-y7b.de	Mo, Di, Do 8:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+49	Kletterturm			4904	2589
+58	Tauchturm			4905	2590	03877 56799410	www.tauchturm-wittenberge.de
+37	Loft Spa Alte Öhlmühle			4904	2597	03877 567994600		Mo–So 10:00–21:00
+48	Sporthalle OSZ	Bad Wilsnacker Straße 40	Wittenberge	4931	2682
+45				4932	2688
+53	Inside Bowling Center	Bad Wilsnacker Straße 40a	Wittenberge	4928	2703			Mi–Do 17:00–23:00; Fr–Sa 17:00–2:00
+44				4924	3401
+1	Dr. Irmgard Bagdassarov			4983	2474
+23	Thomas Martens			4954	2527
+79	Kultur- und Festspielhaus			4961	2546
+80	Movie Star	Friedrich-Ebert-Straße 15	Wittenberge	4983	2572	03877 405691	www.moviestarkino.de/wittenberge
+0	Dr. med. Bernita Broza			4991	2577	03877 403636	http://broza.de
+1	Dr. Andrea Rogner			4994	2585			Mo, Do 14:00–18:00; Di, Mi, Fr 8:00–12:00
+1	Dr. Margitta Bosselmann			4976	2592
+86	Bürgerzentrum			4997	2599
+75	Tanzcentrum Wittenberge			4980	2608
+66	Historischer Lokschuppen Wittenberge			4966	2642		www.lokschuppen-wittenberge.de

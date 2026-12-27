@@ -1,0 +1,648 @@
+83	Kleingärtnerverein "Koschensee"			21	703
+46	Volleyballfeld Gartenanlage			5	714
+44				141	19
+57	Voigt Marine	Am Stadthafen 4	Senftenberg	131	76	03573 3692537	www.bootsvermietung-senftenberger-see.de	1. Jun–31. Aug: Mo–Fr 10:00–18:00; Sa–So, Feiertag 10:00–18:00
+68	Strandhotel Senftenberger See			123	162
+44				121	243
+40,68	Textil-Strand Buchwalde			116	270			Immer offen
+40,68	FKK-Strand Buchwalde			115	294			Immer offen
+46	Beachvolleyball			122	298
+85	Gebrauchshundeverein Senftenberg			143	370
+39	Kleinkoschen			112	820	03573 796661
+33	Vital Gesundheitsclub			202	14
+28	Silke Felgentreff, Arnfried Heine			196	14
+1	Zahnärztin Laura Schmiegel-Obermann			244	16	03573 2355	zahnarztpraxis-sfb.de	Mo, Mi, Fr 8:00–13:00; Di 8:00–12:30, 13:30–18:00; Do 13:00–18:00
+86	Kultur- und Freizeitzentrum "Pegasus"	Rudolf-Breitscheid-Straße 17	Senftenberg	233	19	03573 2472	www.pegasus-senftenberg.de
+44				230	19
+45				234	21
+10	Dr. med. Anette Hübner			188	26	03573 3675583
+10	Dr. med. Stefanie Hildebrandt			192	27	03573 3639186
+31	Julie's Asiatische Wellnessmassagen & Spa			191	27
+24	sakura Physiotherapie, Rücken- & Gelenkzentrum			188	30
+23	Dr. med. Ingo Görner			188	30
+1	Dr. med. dent. Ina Hartmann			186	32	03573 791422
+26	Interdisziplinäre Praxis			219	40	03573 810616	twsd-wohnenplus.de/therapie/praxis-senftenberg.html
+7	Dipl. med. Veit Jakof			233	42	03573 796677
+1	Heiko Laurisch			202	42	03573 790497	www.zahnarztpraxis-senftenberg.de/praxis.html
+1	MVZ Zahnärzte Senftenberg			215	50	03573 809600
+1	Bettina Stelzer, Zahnärztin			173	51			Mo–Do 8:00–12:00, Mo 13:00–16:00, Di, Do 14:00–18:00, Fr 8:00–14:00; Sa, So, Feiertag zu
+1	Dr. med. Katja Müller			207	52	03573 798692
+24	Physiotheraphie 'Am Altmarkt'			188	53
+23	Pflegedienst Schernick	Steindamm 2	Senftenberg	206	57
+1	Sonja Busko, Fachzahnärztin			208	60
+79	Neue Bühne Senftenberg			243	61		www.theater-senftenberg.de
+86	Bürgerhaus Wendische Kirche			199	62	03573 363394	www.evangelischekirche-senftenberg.de/kirchen-orte/kirchen/buergerhaus-wendische-kirche/	Mo, Di, Do, Fr 9:00–11:00
+8	Dr. med. Christoph Lehmann			183	63
+19	Dr. med. Matthias Lehmann			183	63
+1	Zahnarztpraxis Ute-Riccarda Schwarz	Steindamm 4	Senftenberg	204	65	03573 2578		Mo–Di, Do 7:30–12:00; Mi, Fr 7:30–12:00
+28	Dr. phil. Petjo Bangeow			218	68	03573 9347059
+64	Tierpark Senftenberg			151	69	03573 3674860	www.tierpark-senftenberg.de	Jan–März, Nov–Dez: Mo–Fr 9:00–15:30; Sa, So 9:00–16:00; Apr, Mai, Sep, Okt: Mo–Fr 9:00–17:00; Sa, So 9:00–18:00; Jun–Aug: 9:00–18:00
+24,25,26	Physio- und Ergotherapie Marlen Woßlick	Burglehnstraße 6	Senftenberg	188	69	03573 385512	http://www.physio-wosslick.de
+66	Schloss und Festung Senftenberg	Schlossstraße	Senftenberg	164	69	03573 8702400	museums-entdecker.de/schloss-und-festung-senftenberg/	Di–Fr 12:00–17:00, Sa, So 10:30–17:30
+28	Anja Ziemann			217	73
+28	Dr. rer. nat. Renè Rutzka			218	73
+45				244	77
+73	Musikschule des Landkreises Oberspreewald-Lausitz	Joachim-Gottschalk-Straße 22	Senftenberg	226	80	03573 870 1561	www.musikschule-osl.de
+64	Wildgehege			152	86			Immer offen
+83	Kleingärtnerverein "Neue Erde"			232	102
+83	Am Wasserwerk VI			161	470
+83	Am Wasserwerk			150	553
+57	1. SCP Segelclub Partwitzer See			232	1742
+56	Reiterhof „Partwitzer Hof“			242	1772		partwitzer-hof.de
+66	Konsum Museum			170	1890
+40	Freibad Schwarze Pumpe			222	3257	03564 22037	www.schwimmbad-schwarze-pumpe.de	Mo–So 11:00–19:00
+24	Physiotherapie Wenzel	Ernst-Thälmann-Straße 1	Spremberg	215	3321			Mo 7:30–12:00, 12:30–17:00; Di 7:30–12:00, 12:30–18:00; Mi, Do 8:00–12:00, 12:30–18:00; Fr 7:30–12:00
+21	Nephrologicum Lausitz			298	0		www.dialyse-cottbus.de	Mo–Fr 10:00–13:00, Mi 15:00–18:00
+4	Andrea Bethke			299	2		www.kinderaerzte-im-netz.de/aerzte/senftenberg/bethke/startseite.html	Mo, Di, Do, Fr 8:00–12:00, Mo, Do 14:00–18:00
+22	Sana Kliniken Niederlausitz			274	7	03573 750	www.sana.de/niederlausitz
+16	Psychiatrische Institutsambulanz	Krankenhausstraße 13	Senftenberg	268	11
+16	Zentrum für Psychosoziale Gesundheit	Calauer Straße 4	Senftenberg	282	12	03573 753001	www.sana.de/niederlausitz/medizin-pflege/psychosoziale-gesundheit
+16	Tagesklinik für Psychatrie	Calauer Straße 3	Senftenberg	296	12	03573753001	www.sana.de/niederlausitz/medizin-pflege/psychosoziale-gesundheit
+11	Praxisklinik Herz und Gefäße	Bahnhofstraße 53	Senftenberg	278	21	03573 67299 0	www.praxisklinik-dresden.de/praxisklinik/zweigpraxis-brandenburg
+53	Strike Bowling & Bar			258	31			Di 10:00–14:00; Mo zu; Mi 16:00–22:00; Do zu; Fr 15:00–22:00; Sa, So zu
+33	EWTO Schule Senftenberg			286	32		http://kampfkunst-senftenberg.de
+33	Bewegungsstudio Dolce Vita			285	33	0176 8063 254	www.dolcevitabewegung.de	Nach Vereinbarung
+75	Tanzschule Scharfe			260	68		www.tanzschule-scharfe.de
+3	Dr. med. P. Helbig			262	71
+6	Przemyslaw Andrzej Naturski			259	71	03573 3633435
+14	Dr. med. Beate Behne-Rödiger			261	72
+10	Gisela Rödiger			260	73
+26	Andrea Gagelmann - Praxis für Physikalische Theraphie und Ergotheraphie			262	73
+67	Landmarke Lausitzer Seenland "Rostiger Nagel"			273	991
+40,68	Partwitzer Strand			253	1709
+67	Besucherplattform			349	3523
+83	Kleingärtnerverein "Frohe Zukunft"			413	3806
+67	Feuerwachturm			469	408
+45				486	521
+86	Jugendclub Sedlitz	Friedhofsweg 1	Senftenberg	475	570
+66	„Alte Mühle“ Proschim			542	1996
+67	Tagebau Welzow Süd - Aussichtspunkt Süd			518	2299
+86	Jugendclub Erebos	Kraftwerkstraße 62	Spremberg	450	3814
+53	Schmiedestübchen			498	3822
+38,60	Schützenverein Schleife			481	4951	035773 71442	http://www.sv-schleife.de
+60	Schießsportanlage des Schützenverein Schleife e.V.			494	4954		www.sv-schleife.de
+56	Reiterhof Wuttke			569	3188
+41	FSV			577	3414
+83	Kleingärtnerverein "Eigener Aufbau"			611	3681
+83	Kleingärtnerverein "Rudolf-Axen-Straße"			596	3736
+87	Spremberger Kulturbund	Karl-Marx-Straße 60	Spremberg	616	3742
+38	Vereinsheim 'Ilse Seesportverein'			738	16		www.ilseseesport.de
+67	Victoriahöhe			743	38
+67	IBA-Terrassen			746	79
+46				748	1767
+44				678	1823
+83	Kleingärtnerverein "Wasserturm"			670	3571
+38,42	SG Einheit Spremberg	Drebkauer Straße 12c	Spremberg	746	3577	03563 2075	tennis-spremberg.de
+44				731	3587
+38	Spremberger SV 1862	Drebkauer Straße 13	Spremberg	740	3604
+39	Bolzplatz			716	3713
+33	MY GYM			697	3728			Mo–So, Feiertag ab 0:00
+23	Medizinisches Versorgungszentrum Spremberg	Fröbelstraße 1	Spremberg	658	3740		poliklinik-spremberg.de
+22	Krankenhaus Spremberg	Karl-Marx-Straße 80	Spremberg	650	3740	03563 520	krankenhaus-spremberg.de
+80	Spreekino			717	3799		www.spreekino.de	1/2 Stunde vor Vorstellungsbeginn
+39	SG Einheit Spremberg Bootshaus	Zum Weißen Wehr 1	Spremberg	662	3818	03563 92589	http://www.kanu-spremberg.de
+79	Freilichtbühne Spremberg			730	3832
+66	Niederlausitzer Heidemuseum Spremberg	Schloßbezirk 3	Spremberg	703	3834	03563 59334032	www.heidemuseum.de	Di–Fr 9:00–17:00; Sa, So, Feiertag 14:00–17:00; Mo zu
+73	Musik- und Kunstschule „Johann Theodor Römhild“ des Landkreises Spree-Neiße …	Schloßbezirk 3	Spremberg	707	3838	03563 59334012	www.musikschule-spn.de	Di 9:00–11:00, 13:00–18:00; Do 9:00–11:00, 13:00–16:00; Feiertag zu
+72	Kreisbibliothek des Landkreises Spree-Neiße	Schloßbezirk 3	Spremberg	705	3840	03563 59334022	spn.bibliotheca-open.de	Mo, Do 10:00–18:00; Di, Fr 13:00–18:00; Mi, Feiertag zu
+39	Sportplatz des SC Spremberg 1896			653	4029
+24	Genesio Physiotherapie	Almastraße 35c	Großräschen	784	46	035753 691040	www.physiotherapie-senftenberg.de	Mo 7:00–18:00; Di 7:00–18:00; Mi 7:00–18:00; Do 7:00–15:30; Fr 7:00–13:00
+46				759	77
+45				797	89
+44				800	89
+39	Seesporthalle			761	111
+66	Flugplatzmuseum Welzow	Flugplatzmuseum	Welzow	792	1515	035751 13833	www.lausitzer-museenland.de/museen/flugplatzmuseum-welzow/
+16	Dr. med. Dieter H. Sikorski	Dresdener Straße 23	Welzow	832	1709
+24	Physiotherapie Grüne Mitte	Marktplatz 2	Welzow	814	1716	035751 173895	www.pt-gruenemitte.de/home-welzow.html	Mo, Mi 8:00–19:00; Di, Do, Fr 8:00–15:30; Sa 8:00–12:00
+0	Bert Riedel	Poststraße 8	Welzow	839	1725	035751 286138		Mo–Di 8:00–12:00, 13:30–15:00; Mi 8:00–12:00; Do 13:00–18:00; Fr 8:00–12:00
+87	Heimatstube Welzow			820	1742	035751 20424
+1	Dr. med. Ulrich Barth	Spremberger Straße 85	Welzow	825	1744	035751 2290	www.dr-barth.de	Mo, Do 7:30–12:30, 13:30–18:30; Di, Fr 7:30–13:00; Mi 7:30–12:30, 13:30–19:00
+40	Schwimmbad Welzow			752	1761
+66	Feuerwehrmuseum Welzow	Schachtbauring 5	Welzow	801	1801			Apr–Okt: Sa–So 13:00–16:00
+67	Aussichtspunkt Welzow Stadt "Tagebau Welzow-Süd"			815	1863
+38,39	Moto-Cross-Club Spremberg	Drebkauer Straße 9b	Spremberg	847	3280		http://www.mcc-spremberg.de
+46				769	3521
+40	Erlebnisbad Kochsagrund			759	3527
+83	Kleingärtnerverein "Abendfreuden"			796	3649
+44				907	52
+50				950	58
+72	Stadtbibliothek	Seestraße 1	Großräschen	877	104
+1	Dr. med. Heike Pfalz	Spremberger Straße 74	Welzow	860	1763	035751 2248		Mo 8:00–12:00, 13:30–15:00; Di 8:00–12:00, 13:30–17:30; Mi 8:00–12:00; Do 10:00–12:00, 13:30–16:30; Fr 8:00–11:00
+38,53	Kegelsportverein Borussia 55 Welzow	Spremberger Straße 70	Welzow	858	1769
+45				965	28
+46				992	34
+39	Kultur- und Freizeitzentrum			1024	1638
+67	Feuerwachturm			1003	3426
+67	Aussichtsturm Haidemühl			1038	4076			Immer offen
+67	Aussichtspunkt Wolkenberg			1098	2588
+83	Freizeitvereinigung Bühlow-Nord			1129	3821
+67	Aussichtspunkt			1231	1459
+67	Steinitzer Treppe			1225	2213
+67	Buckwitzberg			1343	3033
+67	Gelbe Rampe			1432	780		www.pritzen.de/pritzen.landschaft/ibaflyerkunstlandschaftpritzen.pdf
+84	Vereinshaus des Anglervereins Drenkau e.V.	Lindenstraße 2	Drebkau	1440	2242
+44				1380	2547
+46				1441	3773
+46				1497	176
+72	Gemeindebibliothek			1510	190
+32	Lichtblicke			1528	254
+19	Dr. Dannies			1511	288
+40	Gemeindebad Altdöbern			1487	331		www.gemeindebad-altdoebern.de
+46				1482	332
+79	Naturbühne			1534	344
+46				1458	3845
+68	Nordstrand			1529	3850
+68	Südstrand			1457	3852
+68	Bagenzer Strand			1452	4111
+23	Arztehaus	Forststraße 3	Drebkau	1568	2338
+55	Lausitzer Golfclub	Am Golfplatz 3	Neuhausen/Spree	1598	4732
+60	Landwehrschützengilde Klein Döbbern 2007 e.V.			1669	3447		www.landwehrschuetzen.de
+60	Landwehrschützengilde Klein Döbbern 2007 e.V.	Gaglower Straße 3	Neuhausen/Spree	1690	3457		www.landwehrschuetzen.de
+60	Niederlausitzer Grenzwallschützen 1995 e.V.			1722	4361	035605 42707
+24	Physiotherapie Laubsdorf	Laubsdorfer Hauptstraße 8a	Neuhausen/Spree	1744	4422
+46				1826	251
+87	Schlepperbuben Groß Oßnig e. V.	Oßniger Dorfstraße 54	Neuhausen/Spree	1789	3570
+60	Niederlausitzer Grenzwallschützen e.V.	Bahnhofstraße 29	Neuhausen/Spree	1780	4162
+45				1756	4183
+64	Wildgehege			1894	306
+38	Vereinshaus	Straße der Jugend 5	Drebkau	1878	2726
+67	Cottbus-Blick			1868	3073
+38	Cottbuser Fallschirmsportclub			1854	4160
+46				1853	4812
+39	SV Leuthen/Klein Oßnig e.V.			1974	2276
+54	Spielgolfplatz			2030	3520
+39	Sportpark Cottbus			2030	3526
+66	Bunker Leuthen / Richtfunkbetriebsstelle 1			2080	2438
+86	Bürgerhaus	Chausseestraße 53	Cottbus	2137	3230
+38	SG Groß Gaglow			2136	3325
+66	Stadtteilmuseum "Alte Dorfschule" Gallinchen			2088	3578	0355 537119	www.stadtteilmuseumgallinchen.de	Mi 15:00–18:00
+38,56	Reit- und Fahrverein Cottbus			2072	3684	0355 5901418	www.rfvcottbus.de
+56	Zur Kutzeburger Mühle - Bio Landhof			2080	3687		www.zur-kutzeburger-muehle.de
+44				2183	1224
+45				2169	2842
+46				2167	2851
+44				2171	2857
+65	JumpUp TrampolinPark Cottbus			2186	3098	0355 75577600	www.trampolinpark-lausitz.de	10:00–20:00 Uhr in den Schulferien
+80	UCI Kinowelt Am Lausitzpark	Am Seegraben 22	Cottbus	2187	3129			Ab 15 Minuten vor der ersten Vorstellung geöffnet
+26	JUH Ergotherapiepraxis			2223	3218			Mo–Fr 8:30–14:30; Hausbesuche
+23	Klamroth			2238	3241
+23	BEGESU	Werner-Seelenbinder-Ring 4a	Cottbus	2240	3241	0355 532525		Mo–Fr 8:00–15:00
+86	JUKS	Kantstraße 34b	Cottbus	2223	3277	0355 29021835	juks-cottbus.de
+45				2191	3284
+39	Sport- und Freizeitanlage Hegelstraße			2191	3293		www.ssb-cottbus.de/sportstaetten/hegelstrasse/
+46				2194	3297
+23	Dipl.- Med. Katrin Schwanitz			2240	3390	0355 585 070 61		Mo 14:00–18:00; Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+1	Dr. med. dent. Kerstin Köhler			2239	3391	0355 541924		Mo, Do 8:00–12:00, 14:00–18:00; Di, Mi 8:00–13:00; Fr zu
+23	Ute Thomas			2241	3391	0355 2 89 10 92		Mo–Fr 7:30–11:30, Mo, Fr 14:30–17:00, Do 15:00–17:00
+86	Bürgerzentrum Kahren			2227	4104		www.bv-kahren.de
+56	Cattlemans Ranch	Forsthausweg 2	Kolkwitz	2284	1512		cattlemansranch.de
+66	Bunkermuseum			2311	2202
+68	FKK-Strand			2295	2899
+60,61,41	Manfred Buder Sportpark - Sportplatz SG-Sachsendorf 1904 e. V.	Lerchenstraße 26	Cottbus	2323	3067		http://www.sgsachsendorf.de
+45				2306	3168
+50				2306	3172
+72	Bibliothek der Hochschule Lausitz, Benutzungsbereich Cottbus			2257	3182	0355 5818304	http://www.hs-lausitz.de/hochschulbibliothek.html	Mo–Do 9:00–18:00; Fr 9:00–13:00; Sa–So zu
+39	Fußballnachwuchsleistungszentrum			2295	3185		www.ssb-cottbus.de/sportstaetten/poznanerstrasse/
+23	Dr. Vogel	Jänschwalder Straße 15	Cottbus	2323	3209			Mo, Di 8:00–11:00, 15:00–17:00; Mi–Fr 8:00–11:00
+41	Trainingsgelände FC Energie Cottbus			2346	3229
+78	Kulturzentrum Bunte Welt	Thierbacher Straße 21	Cottbus	2280	3240	035529065386	www.buntewelt-cb.de
+87	Regenbogenkombinat Cottbus	Thierbacher Straße 21	Cottbus	2281	3241	0355 29065387	regenbogenkombinat-cottbus.de
+23	Gemeinschaftspraxis Sasse	Thierbacher Straße 1	Cottbus	2301	3253	0355 533515		Mo–Sa 8:00–18:00
+1	Dr. med. Gabriela Kröning			2280	3256	0355 530799		Mo 9:30–11:30, 13:00–15:00; Di 9:00–13:00, 15:00–18:00; Mi 9:00–13:00; Do 8:00–12:00; Fr 8:00–10:00
+23	Dr.med. Sigrun Kokott			2280	3258	0355 541836		Mo 13:00–18:00; Di, Mi, Do 7:00–12:00; Fr 7:00–11:00
+45				2316	3263
+86	Stadtteilladen Sachsendorf-Madlow	Heinrich-Mann-Straße 11	Cottbus	2278	3312	0355 58507955	www.sachsendorf-madlow.de/seite/398739/der-stadtteilladen-sachsendorf-madlow.html	Mo–Mi 13:00–17:00; Fr 12:00–14:00
+45				2288	3312
+39	FSC Fechtsportclub Cottbus			2302	3316
+45				2292	3343
+46				2337	3368
+6	Augenarztpraxis Cottbus Priormühle			2287	3402	0355 4309100	www.augen-cottbus.de	Mo–Do 8:00–12:00, 13:00–15:00; Di 13:00–18:00; Fr Sondersprechzeit
+23	Gemeinschaftspraxis Anästhesie			2288	3402	0355 4858678	zao-cottbus.com	Mo–Do 14:00–18:00; Mi zu
+3	Gynäkologische Gemeinschaftspraxis			2289	3405	0355 541835	www.gyn-cottbus.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+68	FKK-Strand			2298	3707
+10,0,18	Arztpraxis Sutowicz	Pücklerstraße 49	Cottbus	2349	3714	0355 712389	http://www.arztpraxis-cottbus.de	Mo 8:00–12:00, 15:00–18:00; Di 15:00–20:00; Mi, Do 9:00–12:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+49	Braschelstein			2383	2545		www.alpenverein-cottbus.de
+46	Beachvollyballplatz			2434	2852
+42	Cottbuser Tennissport-Verein 1992 e.V.			2433	3070		cottbuser-tv92.de
+39	Sporthalle der Schule			2435	3116
+45				2432	3116
+11	Sana-Herzzentrum Cottbus	Leipziger Straße 50	Cottbus	2439	3194	0355 4800	www.hz-cottbus.de
+23	MVZ Antikörpertherapie des CTK			2438	3206	0355 4679997	www.ctk.de/poliklinik/startseite.html
+0	Kassenärztlicher Bereitschaftsdienst			2437	3215			Mo, Di, Do 18:00–22:00; Mi, Fr 13:00–22:00; Sa, So 8:00–20:00; Feiertag 8:00–20:00
+72	Medizinische Bibliothek im Carl-Thiem-Klinikum			2409	3219
+22	Medizinische Universität Lausitz – Carl Thiem	Thiemstraße 111	Cottbus	2425	3223	0355 460	www.mul-ct.de
+0,10	CTK Poliklinik (MVZ)			2438	3226	0355 463344	mul-poliklinik.de	Mo–Do 8:00–16:00; Fr 8:00–12:00
+1	CTK Poliklinik (Zahn-MVZ)			2438	3226	0355 463355	mul-poliklinik.de/unsere-praxen/zentrum-fuer-zahn--mund-und-kieferheilkunde.php	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+53	ESV Lok Cottbus, Abteilung Kegeln	Saarbrücker Straße 1c	Cottbus	2356	3227	0355 544222	www.esv-lok-cottbus.de
+24	Haus 7 (Physiotherapie/Klinikambulanzen/MVZ)			2438	3229
+23	DRK-Blutspendedienst Nord-Ost	Thiemstraße 105	Cottbus	2419	3245	0355 49950	www.blutspende-nordost.de
+28	Praxis für Psychologische Psychotherapie			2446	3248	0355 5296796	psychotherapie-in-cottbus.de	Mo–Mi 9:00–12:00
+27	Das Cottbusser Sprechzimmer	Leipziger Straße 45a	Cottbus	2446	3250	0355 29073305	www.dascottbussersprechzimmer.de	Mo–Fr 7:00–18:00
+23	Ärztehaus	Thiemstraße 112	Cottbus	2439	3251
+10	Praxis Dr. med. Uwe Göbel			2448	3251	0355 421017	gastropraxis-cottbus.de	Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00
+1	Henry Schein Dental			2401	3252	0355 793979
+39	Sporthalle B	Drebkauer Straße 43a	Cottbus	2423	3276
+87	Verkehrswacht Cottbus e.V.			2408	3277	0355 861940	www.verkehrswacht-cottbus.de
+46				2412	3277
+39	Sporthalle A	Drebkauer Straße 42a	Cottbus	2415	3278
+28,16	Facharzt für Kinder-/Jugendpsychiatrie und -psychotherapie			2449	3281			Mo–Fr 9:00–17:00
+24	provita physio			2443	3284	0355 52962814	provita-physio.net	Mo–Do 7:00–20:00, Fr 7:00–18:00
+5	Dr. med. Bernd Jantsch			2376	3284			Mo–Fr 8:30–11:30, Do 14:00–17:00; Mo 15:00–18:00
+5	Dr. med. Susanne Gast			2376	3284	0355 421440		Mo 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 13:00–14:00; Mi 8:00–11:00, Do 8:00–12:00, 13:00–16:00; Fr 8:00–11:00
+1	Dr. med. dent. Constanze Nitsche			2443	3288	0355 421148		Mo–Fr 8:00–12:00; Mo, Do 14:00–18:00
+26	Praxis für Ergotherapie Susann Fiebig			2443	3290	0355 4867024	http://ergotherapie-fiebig.de	Mo–Fr 8:00–17:00
+1	Carsten Stutzmann			2369	3299	0355 43 00 244	www.zahnarzt-stutzmann.de	Mo, Do 8:00–18:30; Di 8:00–15:30; Mi 8:00–12:00
+1	Dipl. Stom. Roland Kobel			2406	3300	0355 422149	http://www.zahnarztpraxis-rolandkobel.de/start.htm
+31	Philippinische Massage			2430	3308			Mo–Fr 9:00–18:00; Sa 10:00–17:00; Feiertag zu
+24,25	Sascha Kaergel Physiotherapie			2443	3313	0355 29022444	www.praxis-kaergel.de	Mo 7:30–16:00; Di 8:30–16:00; Mi, Do 7:30–15:30; Fr 9:00–13:00
+23	Dipl.med. Kirstin Günther			2447	3318	0355 424040
+45				2446	3353
+51	Lausitz Velodrom Cottbus			2408	3370
+39	Sportzentrum Cottbus			2402	3388
+48	Leichtathletikhalle			2395	3403		www.ssb-cottbus.de/sportzentrum/leichtathletikhalle/
+0,10	Hausarztpraxis Weber und Peter	Bautzener Straße 112	Cottbus	2443	3408	0355 423198	http://www.praxis-weber-peter.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Stefanie Ruschenski			2442	3409	0355 423000		Mo–Fr 8:00–12:00, Mo–Do 15:00–17:30; Feiertag, Sa, So zu
+39	Kraft- und Gymnastikhalle			2406	3418
+46				2407	3424
+39	Chakra	Bautzener Straße 91	Cottbus	2394	3431
+33	"Chakra" Fitnesstudio			2394	3432
+42	Tennisclub Cottbus			2359	3485
+64	Tierpark Cottbus	Kiekebuscher Straße 5	Cottbus	2432	3503	0355 7296006	www.tierparkcottbus.de
+66	Schloss Branitz	Zum Kavalierhaus 11	Cottbus	2421	3690		www.pueckler-museum.de	Apr–Okt: Mi–Mo 10:00–17:00; Nov–Dez: Mi–Mo 10:00–16:00; Jan–März zu
+24	Mobile Hundeschule & Hundephysiotherapeutin	Zum Kavalierhaus 1	Cottbus	2390	3693		hundephysiotherapiebudde-cottbus.de
+38,41,61,48	SV Eiche Branitz	Pücklerstraße 53	Cottbus	2351	3723		sv-eiche-branitz.de
+66	Parkschmiede	Kastanienallee 11	Cottbus	2401	3748
+56	Ponyhof Forest Hill			2505	2245		www.forest-hill.de
+10,0	Internistische Hausarztpraxis	Florian-Geyer-Straße 88	Kolkwitz	2504	2428	03552884858	http://xn--praxis-metzler-strhnz-n2b.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–17:00
+26	Praxis f. Ergotherapie Anne Kaim	Florian-Geyer-Straße 33	Kolkwitz	2503	2430	035578427722
+28	Psychotherapeutische Praxisfür Kinder und Jugendliche M. A. Mandy Schulz			2506	2466
+45				2511	2489
+53	Bowlingbahn Kolkwitz	Karl-Liebknecht-Straße 10	Kolkwitz	2508	2491
+50	Skatepark			2520	2496
+83	An der Neuen Werkstatt			2516	2939		www.blw-aktuell.de
+30	Heilpraktikerin Ines Hentschel			2512	2971	0355 796384
+86	Begegnungstreff Ströbitz			2542	3033		regionalwerkstatt-brandenburg.de	Mo–Fr 9:00–13:00; Mi 11:00–15:00
+87	Regionalwerkstatt Brandenburg e.V.			2543	3034		regionalwerkstatt-brandenburg.de	Mo–Fr 9:00–13:00; Mi 11:00–15:00
+87	Miteinander GmbH			2545	3045	0355 21412	www.miteinander-gmbh.de
+11	DM Liane Lausch, Marcin Widawski	Senftenberger Straße 66	Cottbus	2455	3212	0355 427214		Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–12:00
+24	Lebenszeit Physiotherapie			2459	3215	0355 48870384	http://www.physio-lebenszeit.de	Mo, Mi 7:30–19:00; Di 7:30–16:00; Do 7:30–13:30, 15:00–19:00; Fr 7:30–13:00
+6	Augen-MVZ Lausitz GmbH Cottbus	Vetschauer Straße 17	Cottbus	2490	3224	03571 4348210	www.amvz-lausitz.de	Mo 7:30–12:00, 13:00–16:30; Mi 7:30–12:00, 13:00–17:30; Do 7:30–12:00, 13:00–17:00; Fr 7:30–12:00
+28	Dipl.-Psych Michael Riedelberger			2482	3247
+28	Dipl.-Psych Susanne Pieper			2482	3247
+28	Dipl.-Psych Lars Mayer			2482	3247
+38	My Happy Body	Vetschauer Straße 70	Cottbus	2504	3248	0176 577 99 581	my-happy-body.de	Mo–Sa 8:00–18:00
+20	Gemeinschaftspraxis für Radiologische Diagnostik	Vetschauer Straße 11a	Cottbus	2488	3261	0355 478180	www.radiologie-im-turm-cottbus.de	Mo–Fr 8:00–11:00; Mo, Di, Do 13:00–16:00; Feiertag zu
+8	Dr.med.H.Enke			2488	3262	0355 8626651		Mo–Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00
+24	Physiotherapie Denise Ruhle-Strenzke			2489	3262	0355 3553838		Mo–Do 7:00–12:25, 13:00–19:00; Fr 7:00–14:00
+24	Physiotherapie Petra Bunke			2489	3262	0355 533802		Mo 8:00–13:00; Di 7:00–17:00; Mi 7:00–12:00; Do 7:00–17:00
+27	Logopädie Andrea Petrick			2488	3262	0355 75212570	logopaedie-petrick.de	Mo, Do 9:00–12:00, 13:30–17:30; Di 8:00–10:30, 14:30–17:00; Mi, Fr 8:00–14:00
+23	F. Kühn			2488	3262	0355 425059		Mo, Do 8:00–12:00, 14:30–17:00; Di 8:00–12:00, 13:00–15:00; Mi, Fr 8:00–11:00
+28	Dr. med. Roger Kirchner			2464	3268	0355 472828	roger-kirchner.de/psychotherapie-cottbus-behandlungen.php	Di 13:00–18:00
+12	Atemcenter Cottbus	Thiemstraße 124	Cottbus	2455	3269	0355 49947575	www.vivisol.de	Mo–Do 8:00–12:00; Di, Do 14:00–16:00
+1	Dr. Rokita	Thiemstraße 124	Cottbus	2456	3269			Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 14:30–18:30; Fr 8:00–12:00
+1	Just Oralchirurgie	Thiemstraße 124	Cottbus	2456	3269			Mo 7:30–13:00, 14:00–18:00; Di 7:30–13:00, 14:00–16:00; Mi 7:30–13:00; Do 7:30–13:00, 14:00–18:00; Fr 7:30–13:00
+23	Ärztehaus Thiemstraße 124	Thiemstraße 124	Cottbus	2454	3269
+12	Ambulantes Zentrum für Lungenkrankheiten und Schlafmedizin	Thiemstraße 124	Cottbus	2452	3270	0355 543922	www.lunge-schlaf.de	Mo, Di, Do, Fr 8:00–12:00; Mi 8:00–13:00; Mo, Di, Do 14:00–18:00
+10	MVZ Dr. Braun GmbH	Thiemstraße 124	Cottbus	2453	3270	0355 424062	allgemeinmedizin-cottbus.com/thiemstrasse-124/	Mo, Di, Do 8:00–18:00; Mi 8:00–12:00; Fr 8:00–16:00
+24	Physiotherapie vom Spreeufer			2453	3270	0355 25011	www.vom-spreeufer.de	Mo, Mi 7:30–20:00; Di, Do 7:30–19:00; Fr 7:30–14:00
+45				2454	3283
+1	Zahnarztpraxis Zaruba & Hinze	Weinbergstraße 10	Cottbus	2482	3291	0355 791841	www.oralchirurgie-cottbus.de	Mo–Do 8:00–18:00; Fr 8:00–14:30
+39	15	Lutherstraße 15	Cottbus	2473	3294
+24	Physiotherapie Rico Nitsche			2510	3309
+24	provita Physio - Praxis für Physiotherapie			2547	3316	0355 52928530	provita-physio.net	Mo–Do 7:00–20:00; Fr 7:00–18:00
+86	Seniorentreff			2478	3316
+1	Dipl. Stom. Jacqueline Franzke			2485	3317	0355 425094		Mo–Do 8:00–12:00; Mo, Mi 14:00–18:00; Di 12:30–14:30
+26	pontis ERGOTHEAPIE			2471	3320	0172 7931621	www.pontis-ergotherapie.de
+31	Studio Anna Le			2474	3322
+38,35	Doitsu-Budo-Kwai e.V.			2477	3323		http://budokwai-cottbus.de	Mo 17:00–20:00; Di 17:00–19:15; Mi 16:30–19:30; Do 17:00–19:30; Fr 16:30–19:15; Sa 9:30–11:30
+28	Psych. Manuela Werner			2483	3332	0355 49454202	paarberatung-manuela-werner.de
+28	BG Katrin Muschter, Marina Jank			2484	3332
+28	Psych. DM Angelika Bulst			2483	3333	0160 7826099
+28	Psychotherapeutische Praxisfür Kinder und Jugendliche M. A. Mandy Schulz			2505	3333			Termine nach Vereinbarung
+1	Zahnarzt Frank Golembus	Straße der Jugend 33	Cottbus	2485	3334	0355 421118		Mo–Fr 7:30–12:00, Mo, Di 13:30–18:00, Do 13:30–15:30; Sa, So, Feiertag zu
+28	Dipl.Psych. Roman Bas			2485	3334	0355 48573636
+24	Physiotherapie Frenzel			2487	3335	0355 472049	www.physiotherapie-frenzel.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+78	Glad-House Jugendkulturzentrum	Straße der Jugend 16	Cottbus	2544	3337		www.gladhouse.de
+80	Obenkino			2543	3337
+78	Kulturwerkstatt P12 - Literaturwerkstatt			2542	3338
+23	Dr. med. Maria Klemm			2538	3342			Mo, Di 8:00–12:00, 14:00–16:00, Mi 8:00–10:00, Do 14:00–18:00, Fr 8:00–12:00
+75	Femella Studio	Bautzener Straße 14	Cottbus	2523	3356
+66	Gedenkstätte Zuchthaus Cottbus			2474	3358
+66	Menschenrechtszentrum	Bautzener Straße 140		2475	3360		www.menschenrechtszentrum-cottbus.de/en/	Di–Fr 10:00–17:00; Sa–So 13:00–18:00
+45				2469	3361
+44				2472	3362
+29	Medizinische Fußpflege G. Gabler			2464	3399	0355 5296205
+23	Regionale Schwerpunktpraxis für Hämatologie und Onkologie, Gudrun Schüler und Lidia Gaier			2517	3400	0355 797170	onkologie-cottbus.de/onkologie/	Mo, Di, Do 7:30–12:30, 14:00–16:00; Mi, Fr 7:30–13:00; Feiertag zu
+49	Klunker Cottbus			2515	3402	0355 12110572	www.klunkercottbus.de	Mo–Fr 14:00–22:00; Sa, So 10:00–22:00; Feiertag 10:00–22:00
+33	Sportsaal			2485	3403
+24	MediFit Cottbus			2484	3405	0355 48573765	medi-fit-cottbus.de/reha-sport/rehasport/
+75	Tanzschule Daniel Kara	Parzellenstraße 69-70	Cottbus	2486	3405	0355 48557855	www.tanzschule-daniel-kara.de
+75	Tanzsaal			2486	3406
+78	Alte Chemiefabrik	Parzellenstraße 21	Cottbus	2485	3424		www.alte-chemiefabrik.de
+78	Strombad			2509	3429		www.strombad-cottbus.de
+38	Vereinshaus (ESV Lok Raw Cottbus e.V.)	Lindenplatz 20	Cottbus	2536	3430
+38,41	FC Energie Cottbus			2528	3450
+24	Lebensfreude			2548	3497	0172 7982954	www.lebensfreude-cottbus.de	Nach Vereinbarung
+33	Sport-Freigang			2513	3517	0355 75 57 746	http://www.sport-frei-gang.de
+24,26,25	curatio Gesundheitszentrum			2514	3518	0355 54788507	curatio-cottbus.de	Mo–Do 7:00–20:00; Fr 7:00–15:00
+30	Naturheilpraxis Konstanze Heinze			2533	3546	0355 3817099
+67	111521			2547	3550
+67	Aussichtspunkt Südkap			2497	4466
+39	Sporthalle Grundschule Krieschow			2576	1449
+46				2554	1864
+79	Theaterscheune Ströbitz	Ströbitzer Hauptstraße 39	Cottbus	2589	3005
+24	Anke Scharf	Lortzingstraße 32A	Cottbus	2624	3028
+38,61	1. Cottbuser Snookerclub e.V.			2558	3126		www.cottbuser-snookerclub.de
+1	Roschke&Zittlau			2580	3132			Mo–Fr 7:00–19:00
+1	Karina Raddatz			2590	3149	035549493616	www.zahnarzt-cottbus-zentrum.de
+24	Physiotherapie Patsch			2601	3173	0355 3554990		Mo–Do 6:30–13:00, 13:30–18:00; Fr 6:30–12:30
+10,0	Hausarztpraxis Drs. L.-Y. &L. Lehnig			2601	3173	0355 3817770	hausarzt-lehnig.de	Mo 8:00–13:30; Di 8:00–11:30, 15:00–17:30; Mi 8:00–11:30; Do 13:00–17:30; Fr 9:00–11:30
+3	Frauenarztpraxis für Gynäkologie, Geburtshilfe und Pränataldiagnostik			2600	3173	0355 793 436	www.frauenaerzte-im-netz.de/aerzte/cottbus/lusansky-rodehau/startseite.html	Mo, Di, Do 7:30–18:30, Mi 7:30–12:30; Fr 8:00–12:00
+1	Zahnarztpraxis MVZ Dr. Weßlau & Kollegen			2600	3173	0355 4945220	www.wesslau-zahnaerzte.de/die-praxis-cottbus/	Mo–Mi 8:00–18:00; Do, Fr 8:00–13:00
+24	Physiotherapie Balzer	Schweriner Straße 3	Cottbus	2616	3173	0355 24587	praxisbalzer.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+10,14	FÄ für Innere Medizin M.-D. Gereke			2600	3173			Mo 7:30–13:00, 14:00–18:00; Di–Do 7:30–12:30
+7	HNO Dr. med. Peter-Alexander Mai			2600	3173	0355 23363		Mo 7:30–12:00, 13:00–16:00; Di–Do 7:30–12:00
+28	Verkehrspsychologische Praxis Dr. Peter Klepzig			2600	3173		www.verkehrspsychologie-berlin.com	Nach Vereinbarung
+15,17	FÄ für Neurologie Grazyna-Maria Piotrwska-Arlt			2599	3173			Mo, Di, Do 8:00–12:00, 14:00–17:00
+1	Dr. Krautz & Kollegen			2583	3194	035523100	zahnarzt-krautz.de
+79	Staatstheater Cottbus (Probenzentrum)			2552	3208
+24	Physiotherapie Meldevilla "Haus Bismark"			2584	3218	0355 75239207	www.bprsv-online.de/bprsv/vereinsverzeichnis/vereine-bb-sachsen/Physiotherapie-Meldevilla.php	Di–Do 8:00–19:30; Mo 8:00–18:30; Fr 8:00–18:00
+45				2627	3221
+24	Börner & Mahling	Karl-Liebknecht-Straße 29	Cottbus	2561	3233	0355 21140
+33	Jamaika Sun	Schillerstraße 44	Cottbus	2557	3244	0355 3819888	http://www.jamaika-sun.de	Mo–Fr 9:00–22:00; Sa 10:00–20:00; So, Feiertag 10:00–18:00
+72	Niedersorbische Bibliothek			2589	3248			Di–Do 10:00–16:30; Fr 10:00–12:00
+15	Dr. med. A. Linke			2563	3249	0355 49496144	neurologie-linke.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu; nach Vereinbarung
+79	BÜHNE acht			2645	3255
+79	Staatstheater Cottbus	Schillerplatz 1	Cottbus	2575	3255	0355 78240	www.staatstheater-cottbus.de
+79	Kammerbühne	Wernerstraße 60	Cottbus	2596	3256
+30	Naturheilpraxis Uwe Proft	Wernerstraße 62	Cottbus	2603	3262	0355 33875		Mo–Do 9:00–13:00, 15:00–18:00
+13	Gastroenterologische Praxis Dr. med. Matthias Lößner			2624	3265	0355 24347	http://gastropraxis-loessner.de	Mo–Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00
+0,10,5	MVZ Dr. Braun GmbH	Lieberoser Straße 35/36	Cottbus	2625	3265	0355 25138	mvz-braun.com	Mo–Do 8:00–18:00, Fr 8:00–12:00
+24	Physiotherapie Grit Gärtner	Lieberoser Straße 35/36	Cottbus	2624	3266	0355 8625000	physio-cottbus.de	Mo–Do 7:30–20:00, Fr 7:30–14:30
+3	Frauenarztpraxis Dr. Stephanie Dietterle			2625	3266	0355 24794	www.dr-dietterle.de	Mo, Fr 7:30–13:00; Di, Do 12:00–18:00; Mi 9:00–13:00
+5,10,0	KPmedics MVZ	Lieberoser Straße 35/36	Cottbus	2625	3267	0355 424062	mvz-braun.com/kpmedics-mvz/	Mo, Do 9:00–12:30, 14:00–18:00; Di–Fr 9:00–12:30
+2	Kieferorthopädie Steinmetz			2625	3267	0355 4936690	kieferorthopaedie-steinmetz.de	Mo, Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00
+28	Praxis für Psychotherapie & Supervision	Karl-Liebknecht-Straße 20	Cottbus	2568	3268		http://www.vtpraxis-cottbus.de/index.html
+1	DM U. Klingberg, DM dent. M. Klingberg			2622	3269	0355 23204	zahnarzt-cottbus.com	Mo 9:00–18:00; Di 9:00–15:00; Mi, Do 9:00–16:00; Fr 9:00–13:00
+77	Volkshochschule Cottbus	Berliner Straße 13/14	Cottbus	2609	3270	0355 380 60 50	vhskurse.cottbus.de/index.html
+77	Stadt- und Regionalbibliothek Volkshochschule	Berliner Straße 13-14	Cottbus	2609	3270	0355 380600	www.bibliothek-cottbus.de	Di–Do 10:00–18:00; Fr 10:00–19:00; Sa 10:00–14:00
+38,35	TAEGUK			2618	3271
+0	Dipl.-Med. Kerstin Fellenberg			2584	3274			Mo–Fr 8:00–12:00; Mo, Di 14:00–15:00; Do 14:00–17:00
+1	Zahnarztpraxis A. Exner			2576	3274	0355 23081	www.aerzte-bahnhofstrasse-cottbus.de/61/gemeinschaftspraxis_exner.html	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+17	Gemeinschaftspraxis für Urologie Dr. Fenske & Dr. Seehafer			2581	3275	0355 22963	www.urologe-cottbus.de	Mo–Fr 8:00–12:00, Di, Do 14:00–18:00
+23	SAPV-Team Cottbus/Spree-Neiße			2578	3276		cottbuspflege.de/palliativteam-cottus-spree-neisse
+15,16	DM Müller, DM Wanka			2579	3277	0355 21698		Mo 8:00–12:00, 14:00–18:00; Di, Mi 8:00–13:00; Do 8:00–12:00, 14:00–17:00
+12	Gereke, DM Schneider			2578	3277	0355 21698		Mo–Do 8:00–13:00; Di, Do 14:00–18:30; Fr 8:00–12:00
+7	Dr. Immer			2577	3277	0355 700744
+16	Schmerzzentrum Cottbus			2575	3277	0355 2890785	www.schmerztherapie-cottbus.de
+21	Apherese / Peritonealdialyse			2562	3284
+79	TheaterNative C	Petersilienstraße 24	Cottbus	2635	3286	0355 22024	www.theaternative-cottbus.de
+66	Stadtmuseum Cottbus	Bahnhofstraße 22	Cottbus	2559	3286	0355 6122450	www.stadtmuseum-cottbus.de/Start.html	Di–Fr 10:00–17:00; Sa–So 13:00–17:00
+21	Dialyse-II / Verwaltung			2563	3287
+31	Goldene Hände Massage & spa			2572	3288			Mo–Fr 10:00–20:00
+79	Piccolo Theater und Puppenbühne Cottbus	Erich-Kästner-Platz 2	Cottbus	2597	3288	0355 23687	www.piccolo-cottbus.de	Mo–Do 10:00–12:00, 13:00–17:00; Fr 10:00–12:00
+21	Nephrologicum Lausitz	Schwanstraße 10	Cottbus	2565	3290		www.dialyse-cottbus.de
+21	Dialyse-I / Ambulanz			2566	3291
+77	VHS Cottbus			2604	3294
+23	Dipl.-Med. Martina Hanusch			2598	3298
+34,33	Pilates Yoga Lounge	Virchowstraße 44	Cottbus	2642	3311		www.pilates-yoga-lounge.com
+31	Phon - Traditionelle Thaimassage	Friedrich-Ebert-Straße 14		2633	3315
+24	PhysioPuschkinPromenade			2626	3316	0355 22322	www.physio-puschkinpromenade.de	Mo–Do 7:00–20:00; Di 7:00–18:00; Fr 7:00–14:00
+33	Fit T9 Premiumclub			2576	3317
+1	Zahnarztpraxis Dr.med. Ulfilas Rühtz	Friedrich-Ebert-Straße 44	Cottbus	2633	3318	0355 797777	zahndock.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+80	Weltspiegel	Rudolf-Breitscheid-Straße 78	Cottbus	2563	3319		www.weltspiegel-cottbus.de
+31	Tara Thai Massage	Friedrich-Ebert-Straße 39		2638	3322		tara-cottbus.de	Mo–Fr 9:00–18:00; Sa 10:00–16:00; So, Feiertag zu
+3	Dr. Gabriela Willbold			2628	3324	0355 21122	frauenaerztin-willbold.info	Mo–Do 8:30–12:00; Mo 15:00–19:00; Di 15:00–18:00
+31	RAK NUAD – Thaimassage & Wellness	Berliner Straße 2	Cottbus	2608	3326		rak-nuad-thaimassage.de	Mo–Fr 10:00–15:30
+6	Gemeinschaftspraxis Augenärzte Dr. med. S. Fuhrmann & Dipl.-Med. B. Rinnert			2566	3329	0355 21112		Mo, Di 8:00–18:00, Mi, Fr 8:00–13:00; Do 13:00–18:00
+10,0	Hausarztpraxis am Altmarkt			2606	3333	0355 702110	http://hausarzt-cottbus.info	Mo 8:00–11:30, 14:00–18:00; Di 8:00–11:30, 16:00–18:00; Mi 10:00–12:30; Do 8:00–11:30, 16:00–18:00; Fr 8:00–12:00
+67	Spremberger Turm			2578	3333		www.cottbus.de/gaeste/wissenswertes/altstadtrundgang/spremberger_turm,255011183.html
+21	Nierenzentrum			2642	3336	0355 780930	www.nierenzentrum-cottbus.de	Mo, Mi, Fr 10:00–12:00; Di, Do 10:00–12:00, 14:00–17:00
+66	Apothekenmuseum	Altmarkt 24	Cottbus	2605	3344	0355 23997	brandenburgisches-apothekenmuseum.de	Di–Fr 11:00–15:00; Sa, So 14:00–16:00
+66	Wendisches Museum	Mühlenstraße 12	Cottbus	2599	3345	0355 794930	wendisches-museum.de
+33	skyfit-Women Cottbus	Schloßkirchstraße 1	Cottbus	2592	3348	035548643160	www.skyfit-women.de/cottbus/
+51	LRV Lausitzer Radsportverein Cottbus e.V.			2648	3348	0355 525450	www.radball-cottbus.de
+87	Losmachen e. V.	Brandenburger Platz 11	Cottbus	2583	3350		losmachen.jetzt	Mo–Fr 9:00–14:30
+45				2636	3356
+73	academy of music	Sandower Straße 56-58	Cottbus	2608	3360	0355 700800	www.academy-of-music.de	Mo–Fr 13:30–18:30
+39	Skyfit Cottbus	Brandenburger Platz 49	Cottbus	2577	3360	0355 49360680	www.skyfit-club.de	Mo, Mi, Fr 7:00–22:00; Di, Do 9:00–22:00; Sa–So 9:00–19:00
+87	Niedersorbische Kulturakademie	Sandower Straße 56	Cottbus	2607	3364	0355 7521 8007	niedersorbische-kulturakademie.de
+38,35	Kampfkünste "TOKUGAWA"			2643	3365		www.kampfsport-cottbus.de
+73	Konservatorium Cottbus/Chóśebuz			2636	3372	0355 6122530	konservatorium-cottbus.de
+4	Kinderarztpraxis Musikowski / Rosenberger / Berndt			2556	3372	0355 532525	www.kinderarzt-mrb-cottbus.de	Mo, Di, Do 8:00–9:00, 14:30–15:30; Mi, Fr 8:00–9:00
+24	provita Physio			2584	3372	0355 52928530	provita-physio.net	Mo–Do 7:00–20:00; Fr 7:00–18:00
+50	Skatepark Puschkinpark			2630	3380
+2	Kieferorthopädische Praxis Ralf Kimpel			2642	3387	0355 8230 32	www.ralfkimpel.de	Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+33	Gym Lounge			2578	3387	0355 3830043	www.gym-lounge.de	Mo–Fr 6:00–22:00; Sa, So 9:00–18:00
+66	Kunstmuseum Dieselkraftwerk Cottbus	Am Amtsteich 15	Cottbus	2595	3389	0355 49494040	www.blmk.de	Di–So 11:00–19:00
+1	Dr.med. Monika Franke / Dipl.-Stom. Marita Sobczak			2578	3394	0355 5792348		Mo–Fr 8:00–12:00; Mo, Mi, Do 13:00–18:00; Di 13:00–20:00
+30,25	Naturheilpraxis "Insula"			2559	3398	0355 29020594
+86	Familienhaus Cottbus (Jugendhilfe Cottbus e.V.)			2633	3401	0355 4786110	http://www.familienhaus-cottbus.de
+0	Dr. med. Christian Kieslich	Ostrower Damm 10A	Cottbus	2561	3401	0355 425414	www.cottbus-hausarzt.de	Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+6	Operatives Zentrum für Augenheilkunde Wachsbleiche	An der Wachsbleiche 1A	Cottbus	2590	3406	0355 4309100	www.augen-cottbus.de
+24	BMFP Physiotherapie			2588	3408	0355 78439505	http://www.bmfp-physiotherapie.de	Mo–Fr 7:00–20:00
+10	Praxis für Angiologie und Gefäßmedizin	Franz-Mehring-Straße 12	Cottbus	2588	3409	0355 49493600	www.angiologie-dolge-reetz.de	Mo, Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+24	Physiotherapie Ellen Kettlitz			2585	3409	0355 724533	www.physio-kettlitz.de	Mo–Do 7:00–19:00; Fr 7:00–14:00; Sa, So zu; Feiertag zu
+19	Chirurgische Gemeinschaftspraxis am Goethepark	Franz-Mehring-Straße 12	Cottbus	2590	3410	0355 535453	www.chirurgie-am-goethepark.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+1	Matthias Jurke			2580	3433	0355 7296475
+1	Heike Walter			2644	3436	0355 715064		Mo–Do 8:00–11:30, Mo, Do 13:30–17:00; Sa, So, Feiertag zu, Fr 8:00–11:00, Di 13:30–15:30
+86	SOS Familientreff B.I.S.S.			2643	3436	0355 869587480		Di 16:00–18:00
+0	DM Schumann			2597	3439	0355 720944		Mo–Fr 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Mi nach Vereinbarung
+31	Mada Thaimassage			2626	3441	0151 65177996	www.madathaimassage.de	Nach Vereinbarung
+86	Carpe Diem Family - Familientreff Cottbus	Sandower Hauptstraße 11	Cottbus	2627	3447	0151 15502468	http://www.diakonie-nl.de/familientreffcarpediemfamily	Mo, Di zu; Mi 13:00–17:00; Do 9:30–13:00; Fr 13:00–17:00
+44				2552	3447
+1	Dipl.-Stom. Marina Richter			2627	3448	0355 714181		Mo, Di 9:00–12:00, 13:00–18:30; Mi 13:00–18:30; Do, Fr 8:00–12:00
+24	Physioterapie Jörg Dehlan			2625	3453	0355 7299886
+1	Dr. Kirsten Gissel, Sven Kalberlah			2629	3455
+45				2607	3456
+23	Dr. Isabel Bayer, Dr. Eyke-H. Bayer			2629	3457	0355 710444
+86	Quartiersläufer Sandow	Hermannstraße 7	Cottbus	2629	3465	0176 46536784	jhcb.de/projekte/quartierslaeufer-sandow/
+44				2569	3467
+1	Dipl.-Stom. Toralf Müller			2638	3468	0355 720544		Mo, Di 9:00–12:00, 13:00–18:30; Mi 13:00–18:30; Do, Fr 8:00–12:00
+44				2597	3469
+23	Dipl.-Med. Jens Neumann			2645	3469	0355 713187		Sa, So, Feiertag zu, Mo 10:00–16:00, Di, Do 8:00–13:00, Mi, Fr 8:00–12:00, Do 15:30–17:30
+86	Stadtteilladen Sandow	Hermannstraße 13	Cottbus	2633	3470	015758096179	stm.humaju.de	Di, Do 10:00–14:00; Mi 14:00–18:00
+44				2568	3482
+45				2568	3483
+72	Bücherei Sandow e.V.			2595	3500			Mo 13:00–17:00; Mi 9:00–13:00; Fr 13:00–17:00
+44				2646	3521
+33	Fitness First	Bodelschwinghstraße 48	Cottbus	2605	3582	0355 49378321	www.fitnessfirst.de/clubs/cottbus	Mo–Fr 7:00–22:00, Sa, So 9:00–19:00
+39	Sportplatz Dissenchen			2612	3893
+45				2605	3895
+67	Schlichower Höhe			2645	4074
+46				2732	649
+40	Sommerbad Vetschau			2731	657
+66	Flugplatzmuseum Cottbus			2657	2949		www.flugplatzmuseumcottbus.de
+67	chesko Center for Hybrid Electric Systems Cottbus			2710	3076
+44	Campus-Tischtennisplatte	Siemens-Halske-Ring 6	Cottbus	2682	3190
+81	FabLab Cottbus e. V.	Walther-Pauer-Straße 7	Cottbus	2690	3222		fablab-cottbus.de
+36	Bewegungsparcours "Fit@Campus"			2675	3236
+46				2693	3242
+44				2654	3246
+39	Sporthalle 1	Walther-Pauer-Straße 3	Cottbus	2690	3248
+44				2653	3267
+40	Lagune	Sielower Landstraße 19	Cottbus	2710	3274	0355 49498410	www.lagune-cottbus.de	Mo–Fr 9:00–21:00; Sa, So, Feiertag 10:00–20:00
+72	Informations-, Kommunikations- und Medienzentrum der BTU Cottbus-Senftenberg	Platz der Deutschen Einheit 2	Cottbus	2672	3294	0355 692373	www.b-tu.de/ikmz/	Mo–Fr 9:00–22:00, Sa 9:00–13:00; So 17:00–22:00
+4	P. Nordus	Universitätsplatz 1	Cottbus	2697	3299
+1	Zahnarzt Toralf Müller	Sielower Straße 13	Cottbus	2686	3303			Di 9:00–12:00, Di–Do 14:00–18:00, Mi, Do 8:00–12:00
+77	VHS Cottbus			2673	3309
+24	Physiotherapie Madlen Hengmith			2660	3319	0355 75235979
+31	Orchid Thai Massage			2660	3319	0355 52972277	www.orchid-thai-massage-cottbus.de	Mo–Fr 9:00–18:30; Sa 9:00–16:00
+1	Zahnarztpraxis Dr. Berg	Karlstraße 7	Cottbus	2664	3335		www.zahnarztberg.de	Nach Vereinbarung
+78	Galerie Fango			2665	3340	0176 23122885	www.fango.org
+27	Logopädie Marcus Schomann			2671	3345	0355 86914328	www.xn--cottbus-logopdie-7nb.de
+24	Physiotherapie Stiffel & Schaulies	Karlstraße 60	Cottbus	2723	3357	0355821558
+16	Praxis für seelische Gesundheit im Kindes- und Jugendalter			2673	3367	0355 784 06 60	psg-kj.de
+36				2658	3393
+17	Dr med. Michel Bock	Gerhart-Hauptmann-Straße 15		2731	3405	0355 7811155		Mo–Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–13:00; Sa–So, Feiertag zu
+30	Marita Helterhoff Heilpraktikerin	Gerhart-Hauptmann-Straße 15		2731	3410	0355 29021883	marita-helterhoff.de
+29	Fuss Balance	Gerhart-Hauptmann-Straße 15		2732	3411	0172 3500391
+38	Entspannungszeit	Gerhart-Hauptmann-Straße 15		2744	3411
+38	Ballsportverein Cottbus			2744	3412	0160 2538775	www.ballsport-cottbus.de
+36				2673	3435
+39	Sportanlage Schlachthofstraße			2690	3436		www.ssb-cottbus.de/sportstaetten/schlachthofstrasse/
+86	SandowKahn	Elisabeth-Wolf-Straße 40a	Cottbus	2662	3482
+36				2668	3482
+46				2665	3489
+44				2663	3513
+45				2660	3534
+46				2659	3538
+24	ambulant physio			2654	3546	0355 32115	www.ambulant-physio.de
+66	Spreewehrmühle	Am Großen Spreewehr 3	Cottbus	2721	3552	0355 4945950	www.spreewehrmuehle.de
+66	Wassermühle am Großen Spreewehr			2721	3555	0355 474745	www.spreewehrmuehle-cottbus.de	Immer offen
+45				2676	3844
+36				2650	4072
+31	Ann's Wellness Shop	Richard-Hellmann-Straße 8	Vetschau/Spreewald	2839	747
+50				2774	818
+1	Mogel			2797	832
+72	Bibliothek Lübbenau - Vetschau			2779	842
+45				2825	852
+23	Ärztehaus			2799	858
+0	Allgemeinarztpraxis Dr. med. Annette Kopf	Rennbahnweg 8	Cottbus	2766	3150
+4	Kinder- und Jugendarztpraxis Dr. med. Ina Metag	Sielower Landstraße 67	Cottbus	2793	3190	0355 533010
+29	House Of Beauty	Schmellwitzer Straße 22		2781	3351	0355 872015	www.wellphysiko.de
+29	Fußpflege & Kosmetik Salon			2804	3353	0355 4857871
+33	Crossfit Cottbus	Gerhart-Hauptmann-Straße 15		2753	3455	01577 5789837	www.crossfitcottbus.com
+46				2798	3463
+45				2805	3464
+44				2807	3466
+39	Schulsportanlage Schmellwitz			2838	3524		www.ssb-cottbus.de/sportstaetten/schmellwitz/
+45				2839	3531
+23	Dr. med. Betty Ritter			2794	3794
+67	Aussichtspunkt Cottbuser Ostsee			2819	3900
+67	Aussichtsturm Merzdorf	Am Stadthafen 1	Cottbus	2777	3927
+53	Bowlingbahn Märkischheide			2871	984
+38,60	Schützengilde Cottbus 1471 e.V.			2884	2962		http://sgicottbus.de	Di, Do 14:00–19:00; Sa 9:00–13:00; Feiertag zu
+60	Bogencentrum Cottbus-Briesen			2869	2971		http://sgicottbus.de/index.php?id=327
+45				2854	3398
+24	Praxis für Physiotherapie	Zuschka 39		2862	3419	0178 6538144	physiotherapie-quetk.de
+86	Jugendclub Second Home	Zuschka 36		2861	3424	0355 4838580
+67	Flutungspunkt Tagebau Cottbus Nord			2944	3820
+67	Aussichtspunkt			2948	3824
+67	Vogelbeobachtungsturm			2860	4375
+66	Slawenburg Raddusch - Słowjański gród w Radušu	Zur Slawenburg 1	Vetschau/Spreewald	3049	304	035433 55522	www.slawenburg-raddusch.de	Mi 10:00–18:00
+56	Reit- & Springsport Zentrum Sielow	Briesener Weg 12	Cottbus	3020	2937		reit-und-springsport-zentrum.de
+39	Sportgemeinschaft Sielow			3028	3050
+45				3032	3072
+67	Aussichtspunkt Cottbuser Ostsee bei Lakoma			2957	3825
+23	Anna-Maria Schiemenz			3123	1959
+86	Jugendclub			3128	2323
+1	Horst Exner Zahnarzt	Friedhofsweg 6	Briesen	3140	2473	035606362
+46				3122	3897
+67	Tagebau Cottbus-Nord, Aussichtspunkt West			3091	4057
+36				3118	4166
+86	Haus der Vereine	Hauptstraße 35	Teichland	3107	4211
+36				3135	4384
+67	Aussichtsturm Teichland			3143	4408
+36				3114	4466			Immer offen
+36				3125	4688			Immer offen
+66	Trafoturm Raddusch			3174	388			Immer offen
+1	Dr. Enrico Semmer			3152	1860			Mo–Fr 8:00–12:30, Mo 13:00–16:00, Di, Do 13:30–18:00
+39	Sporthalle	Schulstraße 25a	Briesen	3182	2404
+60	Schützenverein Briesen e.V.	Schulstraße 5	Briesen	3185	2415
+0	Margit Becker Ärztin für Allgemeinmedizin	Dorfstraße 28	Briesen	3176	2447
+86	Jugendclub			3242	2934
+72	Bücherstube Döbbrick	Döbbricker Dorfstraße 17a		3200	3408
+46				3156	3413
+44				3223	4001
+62	Kinderkart			3153	4352
+54	Minigolf			3159	4363
+60	Schützengilde Peitz von 1673 e.V.			3220	4521
+44				3270	993
+57	Paddelbootverleih Andrea Kullowatz	Naundorfer Straße 8	Burg (Spreewald)	3311	1033
+57	Bootsverleih Anette Duschka	Naundorfer Straße 11	Burg (Spreewald)	3322	1061
+23	MediClin Reha-Zentrum Spreewald	Zur Spreewaldklinik 14	Burg (Spreewald)	3329	1399	035603 63 0	www.reha-zentrum-spreewald.de
+57	Bootshaus am Leineweber			3270	1438	03560360096	www.spreewald-paddeln.de	Mo–So, Feiertag ab 9:00
+72	Spreewaldbibliothek "Mina Witkojc"	Am Bahndamm 12b	Burg (Spreewald)	3327	1448			Mo–Fr 9:00–18:00
+24	Praxis für Physiotherapie René Würfel	Lindenstraße 9	Burg (Spreewald)	3317	1492	035603 754250
+86	Jugendclub			3272	2514
+66	Heimatmuseum Dissen	Hauptstraße 32	Dissen-Striesow	3264	2909	035606 256	http://www.dissen-striesow.de/verzeichnis/objekt.php?mandat=68104	Di–Do 9:00–16:00, Ostern–31. Okt: Fr, Sa 11:00–15:00, Ostern–31. Okt: So 11:00–15:00, Ostern–31. Okt: So, Feiertag 13:00–17:00
+66	Freilichtkomplex Stary Lud	Hauptstraße 32	Dissen-Striesow	3272	2912
+36				3283	4132
+57	Bootshaus Conrad			3436	1039	035603 341	www.bootshaus-conrad.de	Mo–Fr 9:30–17:30
+46				3422	1253
+40	Landtherme			3430	1263
+40	Spreewald Therme	Ringchaussee 152	Burg (Spreewald)	3380	1359	035603 18850	spreewald-therme.de	Sa–Do 9:00–22:00; Fr 9:00–24:00
+39	SG Burg	Jugendherbergsweg 9	Burg (Spreewald)	3415	1379		www.sg-burg.de
+66	Alte Ladenstraße	Am Bahnhof 1	Burg (Spreewald)	3358	1451		http://www.spreewaldbahnhofburg.de	Mi–So 13:00–18:00
+57	Spreehafen Burg			3373	1479	035603 75800	www.spreehafen-burg.de	10:00–18:00, Fr, Sa 10:00–19:30
+66	Heimatstube Burg (Spreewald)			3369	1481	035603 75729		Di–So 12:00–17:00
+36				3358	4197
+46				3473	981
+44				3471	982
+37	Wellnessdorf der "Arche Noah"			3544	1440			Mo–So 10:00–22:00
+67	Bismarckturm Burg Spreewald			3460	1571			Apr–Jun 10:00–18:00; Jul–Aug 10:00–19:00; Sep–Okt 10:00–18:00
+79	Freilichtbühne Schmogrow			3496	2064
+87	Alte Schule, Mietwohnungen und Vereinsräume	Dorfstraße 27	Schmogrow-Fehrow	3511	2160			Mietswohnungen
+46				3548	2498
+57	Bootshaus Peitz			3512	4044
+79	Freilufttheater			3536	4127
+66	Eisenhütten- und Fischereimuseum	Hüttenwerk 1	Peitz	3482	4225		www.peitzer-huettenwerk.de	Apr–Okt 10:00–17:00; Apr–Okt Fr zu; Nov–März Mo–Do 10:00–16:00; Nov–März Sa, So 13:00–16:00
+38,85	Hundesportclub Peitz e.V.			3548	4429		http://hundesport-peitz.npage.de
+57	Spreewaldhof Leipe			3573	385
+66	Heimatstube			3557	442
+57	Konzack			3585	446
+57	Jürgens Freizeithof	Leiper Dorfstraße 39	Lübbenau/Spreewald	3551	505
+57	Bootshaus Rehnus	Waldschlößchenstraße 39	Burg (Spreewald)	3638	841	035603 366	http://www.bootshaus-rehnus.de
+57	Hafen Waldschlösschen			3639	900	035603 536
+57	Grüne Ecke			3619	936	035603 61798
+57	Kleiner Spreewaldhafen	Waldschlößchenstraße 3	Burg (Spreewald)	3611	1001	035603 61300	kleinerspreewaldhafen.de
+37	Eventsauna			3555	1079
+64	Streichelzoo vom Landhotel Burg			3554	1099
+57	Biberhof	Nordweg 49	Burg (Spreewald)	3594	1545	035603 753232	www.biberhof-spreewald.de
+68	FKK-Strand			3562	3869
+66	Fischereimuseum	Festungsweg 9	Peitz	3585	4092		www.fischereimuseum.de
+6	Augenärztin Dr. Korb			3579	4121	035601 803599	http://www.augentagesklinik-online.de
+66	Malzhausbastei			3592	4122
+72	Amtsbibliothek			3578	4152			Mo 10:00–16:00; Di 10:00–18:00; Do 9:00–17:00; Fr 9:00–14:00
+45				3581	4187
+39	Schul- und Vereinsgelände			3588	4288
+66	Wendisch-Deutsches Heimatmuseum Jänschwalde			3612	4978			Mi, Fr, Sa 10:00–15:00; Do 10:00–17:00
+57	Spreewaldhof Lukas			3686	1296
+56	Reiterhof Jerol			3902	1390		http://reiterhof-jerol.de
+57	Kahnhafen Alt Zauche			4096	205
+57	Kahnfarten Landhaus Brodack			4095	208	03546 2652	http://www.landhaus-brodack.de	Mo–So 9:00–18:00
+67	Neuzaucher Weinberg			4132	1009
+23	Ärztehaus	Kirchstraße 10	Straupitz (Spreewald)	4103	1207
+0	Simone Seeliger	Kirchstraße 10	Straupitz (Spreewald)	4104	1207			Mo 8:00–13:00; Di, Do 13:00–18:00; Mi, Fr 8:00–12:00
+23	Katharina Lux			4126	1235			Mo, Mi, Fr 8:00–12:00; Di 8:00–10:00, 14:00–18:00; Do 8:00–10:00, 14:00–16:00
+66	Interessengemeinschaft Spreewaldbahn e.V.			4145	1314		www.ig-spreewaldbahn.de	Immer offen
+87	Hanschkow Haus	Hauptstraße 6	Alt Zauche-Wußwerk	4180	159
+67	Solarpark			4277	3992
+68	Badestrand Am Großsee			4338	4752
+46				4349	4776
+67	Ehemaliger Generalshügel			4436	3325
+67	Panoramasteg Lieberoser Wüste			4385	3878
+67	Feuerwachturm Schönhöhe			4382	4476
+46	Beachvolleyballfeld			4551	62
+44				4625	1326
+67	Feuerwachturm Groß Liebitz			4653	2633
+56	Reiterhof			4773	1906
+68	Badestelle Mochow			4815	2069
+38,60	Schützenverein Lieberose e.V.			4769	2882		http://www.schuetzenverein-lieberose.de
+86	Kulturhaus			4811	2883
+29	Beautysalon by MaJa			4883	2996	0173 9476524
+66	Zur Darre			4872	3018
+0	Dr. med. Philipp-Paul Lummer	Mühlenstraße 20	Lieberose	4892	3051	033671 327493		Mo, Di, Do 8:00–9:00, 14:00–15:00; Mi 8:00–9:00 und Terminvereinbarung; Fr–So, Feiertag zu
+67	Feuerwachturm			4911	3107
+60	Schützenvereinigung Leibchel	Gartengasse 4a	Märkische Heide	4967	659

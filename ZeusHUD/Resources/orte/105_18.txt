@@ -1,0 +1,576 @@
+67	Leeser Höhe			11	1020
+86	Sport- und Kulturzentrum	Friedrich-Ludwig-Jahn-Straße 9	Leese	42	1194
+42	Tennisverein Blau-Weiß	Im Bürgermoor 2	Neustadt am Rübenberge	19	4266
+46				5	4353
+39	Turnhalle der Hans Böckler Grundschule	Kornstraße 19	Neustadt am Rübenberge	23	4470
+75	TanzCentrum Kressler			47	4585		kressler.de/neustadt/
+39	Sporthalle Stockhausenstraße			18	4585
+33	Fitness Future	Marktstraße 26	Neustadt am Rübenberge	47	4585	050329646166	fitness-future.de	Mo–Fr 7:30–23:00; Sa, So 10:00–20:00
+73	Musikschule Neustadt	Lindenstraße 13	Neustadt am Rübenberge	27	4592
+17	Georg Chimkowski			48	4607	05032 939108	http://www.urologe-chimkowski.de
+0,10	Praxis an der Liebfrauenkirche			44	4610	05032 61311	www.praxis-an-der-liebfrauenkirche.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa, So zu
+16,28	ELPIS			45	4610	05032 9637359	www.elpis-psychotherapie.de
+66	Museum zur Stadtgeschichte	An der Liebfrauenkirche 7	Neustadt am Rübenberge	38	4611		www.neustadt-a-rbge.de/leben-in-neustadt/kultur/kunst-kultur/museum-zur-stadtgeschichte/	Fr 10:00–12:00, So 15:00–17:00; nach Vereinbarung
+66	Ikonenmuseum	An der Liebfrauenkirche 8	Neustadt am Rübenberge	39	4613
+45				36	4624
+77	vhs			25	4626
+33	Körperformen			49	4675	05032 9635299	www.xn--krperformen-rfb.com/studios/ems-training-neustadt/
+75	Tanzakademie Hannover-Neustadt	Wiesenstraße 4	Neustadt am Rübenberge	49	4707
+39	Wacker Neustadt			24	4755
+33	hexagon Fitness			41	4790		www.hexagon-fitness.de/standort-neustadt/
+24,30	Krankengymnastik und Naturheilpraxis Martin Bartsch			117	574
+24	Wadim Marx	Holländische Straße 1	Stolzenau	124	626
+44				74	682
+39	Dreifachsporthalle Stolzenau	Zum Ravensberg 5	Stolzenau	91	696
+33	MFit Smart	Unter den Friedenseichen 1B	Stolzenau	116	697		mfit-smart.de/stolzenau
+44				90	701
+45				99	710
+1	Dr. Hoppe und Partner	Dielenstraße 1	Stolzenau	146	715	05761 907077	www.zahnarztpraxis-stolzenau.de
+42	Tennishalle Stolzenau	Hinterm Damme	Stolzenau	72	721
+3	Frauenärztin Anne Heidtmann	Kohlgeest 22	Stolzenau	120	723	05761 3675	www.frauenaerzte.de/anneheidtmann
+10	Internistische Gemeinschaftspraxis Stolzenau	Lange Straße 37a	Stolzenau	104	725	05761 7345	www.mueller-joop.de
+40,46	Freibad Stolzenau	Schlüsselburger Straße	Stolzenau	67	734
+82	Schachklub			111	743
+66	Heimatmuseum	Schulstraße 5	Stolzenau	111	745	05761 1541	www.heimatmuseumstolzenau.de
+50	Skatepark Stolzenau			75	750
+60	Schießstand	Schlüsselburger Straße	Stolzenau	60	751
+6	Dr. med. Peter Heiden	Hohe Straße 17	Stolzenau	114	752	05761 1051
+23	Gesundheitszentrum Stolzenau	Lange Straße 9	Stolzenau	105	756	05761 2745	http://www.gemeinschaftspraxis-stolzenau.de
+45				70	757
+39	Weserkampfbahn			61	763
+31	Sukho Thai			134	767
+1	Dr. med dent A. Reichel, D. von Wenzel	Am Markt	Stolzenau	120	772	05761 3514
+57	Vereinshaus Kanu und Segel Klub Stolzenau e.V.			139	792
+67	Historischer Ziehbrunnen			54	1131
+86	Leeser Treff.	Loccumer Straße 6	Leese	61	1143		wipin.de/angebote/leeser-jugendtreff/
+66	Heimathaus Leese	Zappenberg	Leese	138	1144		www.heimatverein-leese.de
+67	Alte Brennerei mit Storchennest			57	1150
+24		Elsbeth-Hotes-Weg 13	Neustadt am Rübenberge	121	4495
+0	Praxisgemeinscher Dres. Bieck & Neumann-Grieme			107	4495
+4	Kinderarztpraxis Marina Suslovych	Königsberger Straße 43	Neustadt am Rübenberge	107	4495	05032 63923	kinderarzt-suslovych.de
+26	Ergotherapie Marlies Fus			106	4495
+3	Dr. Conrad			106	4495
+24	Praxis für Physiotherapie Terjung			106	4495
+1	Zahnarztpraxis Dr. Rosemeyer			106	4495
+1	Dr. Gunnar Gode			78	4575
+1	Dr. Helga & Thorsten Schochterus MSc			95	4584
+2	Kieferorthopäde Jan-Sören Steuber	Wallstraße 1	Neustadt am Rübenberge	53	4593
+67	Erichsberg			71	4595
+5	Hautarzt Opitz	Wallstraße 8-10	Neustadt am Rübenberge	62	4596		www.hautarzt-opitz.de	Mo, Di 9:00–12:00; Mi 9:00–12:00, 14:00–18:00; Do 14:00–18:00; Fr 14:00–18:00
+1	Dr. Eckard Weber Zahnarzt			64	4607
+1	Jost-Peter Brasch / Cornelia Winter			57	4612
+86	Stadtjugendpflege	Großer Weg 3	Neustadt am Rübenberge	98	4617		http://www.jugendpflege-neustadt.de	Mo–Fr 9:00–18:00
+24	Hillmann Krankengymnasik			97	4633	05032 66268	www.kg-hillmann.de	Mo–Do 8:00–20:00; Fr 8:00–18:00; Sa 9:00–14:00
+77	vhs Hannover Land			61	4670		www.vhs-hannover-land.de
+46				74	4672
+77	vhs-Kino Leinepark			58	4672
+72	Stadtbibliothek Neustadt			60	4673
+41	Fußballplatz Mecklenhorst			69	4945
+22	HELIOS Kliniken Mittelweser Stolzenau	Holzhäuser Weg 28	Stolzenau	153	686	05761 9007 0	www.helios-gesundheit.de/kliniken/mittelweser/
+86	Jugendhaus WIp In	Kleine Geest 26	Stolzenau	174	701		wipin.de
+33	GYM! Das Fitness Studio	Kleine Geest 15	Stolzenau	170	710	05761 9019955	www.gym-dasfitnessstudio.de	Mo–So 6:30–23:30
+8	Orthopädische Gemeinschaftspraxis Stolzenau			174	732	05761 92140
+24	Praxis für Physiotherapie Erich Kirchmeier			184	751
+5	Praxis Dr. med. Torsten Opitz	Schinnaer Landstraße 44	Stolzenau	182	752	05761 7886	www.hautarzt-opitz.de
+5	Hautzentrum	Schinnaer Landstraße 44	Stolzenau	182	753
+57	Ruderclub Stolzenau	Am Weserufer 27	Stolzenau	179	764		www.ruderclub-stolzenau.de
+67	Eiche Naturdenkmal			209	1313
+40,33	Balneon	Leinstraße 87	Neustadt am Rübenberge	152	4631	05032 912770	www.balneon.de	Do–Di 10:00–21:00; Mi 7:00–21:00
+33	Actic Fitness			153	4632	05032 9633548	www.balneon.de/balneonentdecken/fitnessstudio
+50				172	4634
+46	Beachvolleyballplatz			171	4638
+39	Sporthalle Waldschule			335	3265
+56	Brokeloher Moorhof			433	2035		www.brokelohermoorhof.de/index.html
+23	Dr. Kass/Greb	Rötzberg 9	Neustadt am Rübenberge	359	3337	05036 346		Mo–Fr 7:30–11:00
+24	Praxis für Physio | Yoga			382	4688
+72	öffentlicher Bücherschrank im alten Trafohäuschen	Brokeloher Hauptstraße 14	Landesbergen	484	2104			Immer offen
+30,25,28	Praxis für Osteopathie u. Psychotherapie			461	4092
+23	Praxis Thomas Perau	Kleeblattstraße 8	Neustadt am Rübenberge	479	4226	05034 92400	www.hausarztpraxis-thomas-perau.de
+8	Dr. Firat Vural	Am Bahnhof 3	Steyerberg	648	261	05764 96030		Mo–Fr 9:00–13:00; Mo, Di, Do 14:00–17:00
+0,10	Dr. Frank-Dieter Volkmann	Am Bahnhof 3	Steyerberg	648	263	05764 96030		Mo–Fr 9:00–13:00, Mo, Di 16:00–18:00
+86	Jugendhaus Steyerberg	Stolzenauer Straße 7	Steyerberg	642	293	05764 941714	http://house-of-life-steyerberg.de
+86	CVJM Landesbergen e.V.			593	1196
+1	Zahnarztpraxis Dr. Hoppe & Partner			582	1205	05025 6885	www.zahnarztpraxis-landesbergen.de	Mo 8:30–13:00, 14:00–18:00; Di, Fr 8:00–13:00; Mi, Do, Sa, So zu
+87	DRK Ortsverein Landesbergen			581	1228	05025 6526	drk-landesbergen.de
+0	Hausärztliche Gemeinschaftspraxis			591	1235	050 25 6221	www.praxisloccum.de/23landesbergen/	Mo–Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr–So zu
+41	Landesberger SV von 1971 e.V. - Sparte Fußball	Ludwig-Jahn-Straße 14	Landesbergen	595	1258
+38,60	Schützenverein Landesbergen			566	1267
+56	Reitanlage			621	1299
+60	Schützenverein	Zum Sportplatz 49	Husum	605	2580
+41,42	Sportheim	Zum Sportplatz	Husum	604	2582
+30,25	Osteopathie Bauchgefühl			612	4865		www.xn--osteopathie-bauchgefhl-cmc.de
+0	Privatärztliche Praxis Dr. Henrik Schmitz			623	4872		www.dr-schmitz-muehlenfeld.de/index.php/praxis/praxis-mariensee
+66	Meyersieksche Wasser-Mühle			688	225
+33	Das Fitness Studio			699	244
+1	Zahnarztpraxis Dirk W. Reiter	Am Markt 4	Steyerberg	672	258	05764 9412266		Mo, Di, Do 8:00–12:30, 14:30–18:00; Mi 8:00–13:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+24	Praxis für Krankengymnastik Evelyn Büsching	Am Markt 4	Steyerberg	670	260	05764 942550	www.krankengymnastiksteyerberg.de
+33	Balance			670	264
+40	Waldbad Steyerberg			738	364
+56	Reithalle	Sportzentrum, Anfahrt über Sportallee	Steyerberg	740	379	05764 1046
+40	Freibad Landesbergen			675	1225
+30	Ursula Grieser			661	2419	05027 9494144	osteopathiepraxis-grieser.de
+39	Sporthalle	Dorfstraße 7c	Husum	669	2456
+60	Schützenhaus Hagen			676	4259
+39	Sporthalle	An der Beeke 18	Neustadt am Rübenberge	653	4850
+39	TSV Mariensee / Wulfelade			659	4853
+24	Physiotherapie Wojcicki	Hagener Straße 54a	Neustadt am Rübenberge	764	4190
+1	Dr. Kleinert	Hagener Straße 43	Neustadt am Rübenberge	756	4256
+46				772	4268
+23	Arzt Dr. Schmitz	Am Anger 18	Neustadt am Rübenberge	793	4277
+1	Dr. Walter	Am Osterberg 1	Neustadt am Rübenberge	753	4278
+39	Sportheim TSV Mühlenfeld	Am Stadion 1A		773	4278
+3	Frauenärztin Dr. Becke	Hagener Straße 24A	Neustadt am Rübenberge	764	4305
+67	Schöne Aussicht			936	798
+72	Gemeindebücherei Estorf			896	1397		www.sg-mittelweser.de/portal/seiten/gemeindebuecherei-estorf-907000019-21550.html?rubrik=907000001
+39	TuS Estorf-Leeseringen			865	1442
+67	Aussichtsturm Januarsberg			991	152		www.steyerberg.de/tourismus-kultur/sehenswertes/januarsberg/
+1	Boje Pohlmann	Lönsweg 7	Liebenau	1034	831	05023 988934	www.zahnarzt-pohlmann.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:30, Fr 15:00–17:00
+40	Hallenbad Liebenau	Schulstraße 13	Liebenau	1007	873			Okt–Apr Mo zu; Di 15:00–19:00; Mi 15:00–20:00; Do zu; Fr 15:30–20:00; Sa 7:30–12:00, 15:00–17:00; So 8:00–13:00
+66	Witten Hus, Heimatverein		Liebenau	1041	905
+33	Fitomat			1029	978
+39	SV Schessinghausen			952	2443		http://www.sv-schessinghausen.com
+46				1002	3817
+40	Freibad Nöpke			998	3823
+0	Landarztpraxis Dudensen	Dudenser Straße 41A	Neustadt am Rübenberge	989	4440	05034 9592040	www.landarztpraxis-dudensen.de
+44				984	4454
+46				978	4457
+66	Bockwindmühle Dudensen			1044	4564		www.muehle-dudensen.de
+60	Schießstand LJN			1087	611
+61	Zur Siedler-Klause	Breslauer Straße 4	Nienburg/Weser	1144	2720	05021 8600409		Di–Sa 18:00–22:30; Mo 18:00–20:00
+67	Blick auf Nienburg			1181	1373
+50				1224	2216
+39	Mai-Sports			1233	2333
+75	Tanz Center Bormann			1224	2381
+33	Peter's Gym	Ostlandstraße 6	Nienburg/Weser	1193	2548	05021 925664
+61	Sporthalle Langendamm			1198	2581
+38,60	Schützenhalle			1214	2599
+86	Jugendhaus Langendamm			1168	2634
+1	Zahnarztpraxis Simone Dudek	Danziger Straße 25	Nienburg/Weser	1156	2654	05021 16633	http://www.zahnarztteam-nienburg.de	Mo 8:00–19:00; Di 8:00–18:00; Mi 8:00–17:00; Do 8:00–19:00; Fr 8:00–13:00; Feiertag, Sa, So zu
+85	Verein für Deutsche Schäferhunde OG Nienburg	Am Brink		1258	1959
+39	Stadion	Mindener Landstraße 22	Nienburg/Weser	1345	2069
+23	Dr. Ralf Gade	Mindener Landstraße 24	Nienburg/Weser	1317	2088			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+1	Gemeinschaftspraxis Lehrke, Shabazi			1316	2153
+23	Ärztezentrum Ziegelkampstraße	Ziegelkampstraße 35	Nienburg/Weser	1349	2218
+39	Leintorhalle	Hannoversche Straße 75	Nienburg/Weser	1290	2221
+11	Kardiologische Praxis Kahtan Alkoppa, Mohammad Al Khawaldeh		Nienburg/Weser	1350	2226	05021 977444	www.kardiologie-nienburg.de	Mo–Di, Do 8:00–16:00; Mi 8:00–14:00; Fr 8:00–13:00
+1	Zahnarztpraxis Inga Spenst		Nienburg/Weser	1348	2226	05021 926235	www.zahnarztpraxis-spenst.de	Mo–Di 8:00–13:00, 15:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–15:00
+23	Praxis am Meerbachbogen, Dr. Daniel Cording, Dr. Jens Preinfalk, Dr. Magnus Otto, Dr. …		Nienburg/Weser	1349	2226	05021 63006	www.gastroenterologie-nienburg.de	Mo–Di, Do 8:00–12:00, 12:45–17:00; Mi, Fr 8:00–13:00
+24	Olaf Joswig Praxis für Physiotherapie		Nienburg/Weser	1349	2227	05021 605756		Mo 8:00–19:30; Di–Mi 8:00–19:00; Do 8:00–18:30; Fr 8:00–16:00
+7	HNO am Meerbachbogen, P. Abrahams, Dr. med. W. Burke, Dr. med. S. Grigoleit		Nienburg/Weser	1348	2227	05021 61419	www.hno-praxis-nienburg.de	Mo–Di, Do 8:00–13:00, 15:00–17:00; Mi, Fr 8:00–13:00
+45				1292	2228
+11	Praxis für Kardiologie Dr. med. Klaus Schmidt-Petersen	Ziegelkampstraße 37	Nienburg/Weser	1349	2231	050219249222	www.herzpraxis-nienburg.de	Mo–Di, Do 8:00–17:00; Mi, Fr 8:00–13:00
+24	Medimaxx Physiotherapie Marc Traphagen	Am Bürgerpark 52	Nienburg/Weser	1344	2290	05021 924022	http://www.medimaxx-praxis.de
+86	ZidA - Zuhause in der Alpheide	Dürerring	Nienburg (Weser)	1308	2334		zida.nienburg.de	Mo–Mi, Fr 9:00–12:30; Do 9:00–17:00
+45				1316	2340
+86	Mehrgenerationenhaus familienhORT	Dürerring	Nienburg (Weser)	1307	2342	05021 6000808	das-sprotte.de/das-mgh-familienhort/	Mo–Mi, Fr 8:00–17:00; Do 9:30–12:30
+23	Jens Büchse & Johannes Haßlinger	Ziegelkampstraße 76	Nienburg/Weser	1340	2380	05021 14466		Mo–Fr 8:00–12:00, Mo, Di 16:00–18:00, Do 16:00–20:00
+56	Reitsportverein Alpheide Nienburg e.V.			1310	2403		http://nienburger-reiterfest.de/14rreitsportverein/
+41	Stöckser Fußballplatz			1313	3194
+56	Reitverein Klein Vahrlingen			1283	4263
+66	Wassermühle Laderholz	An der Alpe 2	Neustadt am Rübenberge	1265	4879
+40	Naturbad Pennigsehl	Übern Braken 22	Pennigsehl	1381	298		http://www.naturbad-pennigsehl.de	Mai–Sep 14:00–19:00, Schulferien 10:00–19:00
+63	Modellflugplatz Oyle			1388	1166		http://www.mfg-nienburg.de
+23	Dr. med. Jürgen Regul			1418	1402
+36				1421	2037			Immer offen
+23	Gesundheitspraxis Nienburg Karl Menger	Weserstraße 11	Nienburg/Weser	1394	2042	05021 9229595		Nach Vereinbarung
+15,17	Neurologische Praxis Kieltyka	Lange Straße 9	Nienburg/Weser	1380	2042	05021 8600988		Mo, Di, Do 8:00–15:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Praxis Dr. Simon Ziesmann	Lange Straße 9	Nienburg/Weser	1380	2042	05021 5963		Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–15:00; Fr 8:00–14:00
+29	Praxis für Podologie Sandra Steiner	Wallstraße 2a	Nienburg/Weser	1386	2043	05021 3455		Nach Vereinbarung
+24	Die Praxis Nienburg			1380	2047			Mo–Do 7:00–19:00; Fr 7:00–16:00; Sa, So, Feiertag zu
+70	Escape Nienburg VR	Lange Straße 27	Nienburg/Weser	1386	2048	05021 8641040	escape-nienburg.de	Termine nach Vereinbarung
+1	Klinik am Weserbogen	Mühlenstraße 2	Nienburg/Weser	1374	2048			Nach Vereinbarung
+33	BodyImpuls	Mühlenstraße 20	Nienburg/Weser	1364	2049	05021 8660728	bodyimpuls-ems.de/nienburg/	Mo–Fr 8:00–21:00; Sa, So 9:00–15:00
+66	Polizeimuseum Niedersachsen	Lange Straße 20-22	Nienburg/Weser	1384	2050			Mi, Do 10:00–17:00; So 14:00–17:00; Mai–Aug Fr 10:00–13:00; Mai–Aug Sa 11:00–14:00; Feiertag zu
+84	Angler-Verein Nienburg/Weser e. V.	Brückenstraße 14	Nienburg/Weser	1438	2050	05021 912882	http://www.angler-verein-nienburg.de	Mi 8:00–12:30; Di 15:00–19:00; Do 15:00–19:00; 1. Sa im Monat 9:00–12:00
+27	Logopäde			1392	2051			Nach Vereinbarung
+26	Ergotherapist			1391	2051			Mo–Do 9:00–12:00; Feiertag zu
+57	Ruderverein Nienburg	Mühlentorsweg 2A	Nienburg/Weser	1355	2052
+28	Karin Ilsemann Psychotherapeutin	Neue Straße 6	Nienburg/Weser	1374	2057			Termine nur nach Vereinbarung
+79	Theater auf dem Hornwerk	Mühlentorsweg 2	Nienburg/Weser	1360	2057		theater.nienburg.de
+80	FilmPalast am Hafen	Brückenstraße 10	Nienburg/Weser	1434	2058		kino-nienburg.de
+0	Hausarztpraxis am Schlossplat - Godehart - Hecht	Schloßplatz 11	Nienburg/Weser	1414	2060	05021 912127	www.hausarztpraxis-am-schlossplatz.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+40,37	Wesavi	Mindener Landstraße 22a	Nienburg/Weser	1351	2062	050219053460	www.wesavi-nienburg.de	Mo–Fr 7:00–20:00; Sa 11:00–19:00; So, Feiertag 8:00–18:00
+6	Augen Zentrum Nienburg	Burgmannshof 11	Nienburg/Weser	1397	2071			Mo–Fr 8:00–12:00, 15:00–18:00; Feiertag, Sa, So zu
+45				1354	2075
+36	Calisthenics Park			1353	2075
+86	Jugendhaus Nienburg	Mühlentorsweg 6	Nienburg/Weser	1356	2077		www.nienburg.de/portal/seiten/jugendhaus-nienburg-2000045-21501.html	Di, Do ab 15:00
+72	Stadtbibliothek	Georgstraße 22	Nienburg/Weser	1390	2077			Di, Do 11:00–16:00; Mi 10:00–13:00; Fr 12:00–17:00; Sa 10:00–13:00; So, Mo, Feiertag zu
+78	Kulturwerk	Mindener Landstraße 20	Nienburg/Weser	1352	2078		www.nienburger-kulturwerk.de
+28,16	Peter Bormann und Guido Holzem	Friedrich-Ludwig-Jahn-Straße 14	Nienburg/Weser	1405	2079	05021 92 40 300	http://www.kjp-praxis-nienburg.de	Mo–Fr 9:00–15:00
+28	G. Beier			1357	2080			Nach Vereinbarung
+28	Dr. med. Wolf-Dieter Herzog			1382	2082		www.psychopraxisdrherzog.de	Nach Vereinbarung
+31	Thai-Massage	Friedrich-Ludwig-Jahn-Straße 19	Nienburg/Weser	1405	2082	05021 88 92 899		Mo–Sa 10:00–18:00; So, Feiertag zu
+24	Schachler	Verdener Straße 9	Nienburg/Weser	1442	2084	05021 924949	www.physiofit-schachler.de
+66	Quaet-Faslem-Haus	Leinstraße 4	Nienburg/Weser	1377	2085		http://www.museum-nienburg.de	Di–Do 10:00–17:00; Fr 10:00–13:00; So 14:00–17:00
+86	GBN Mietertreff			1400	2088
+24	Violetta Barbara Müller			1367	2088
+66	Spargelmuseum			1377	2092
+1	Dr. Jan Brinkhoff und Kollegen	Bismarckstraße 3	Nienburg (Weser)	1428	2099	05021 17222	www.zahnarzt-dr-brinkhoff.de	Mo, Di, Do, Fr 8:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+23	Bastami	Marienstraße 2	Nienburg (Weser)	1413	2100	05021 62288		Mo–Do 8:30–12:30, Mo, Di, Do 14:30–18:00, 8:30–14:30
+70	Escape Nienburg	Goetheplatz 2	Nienburg/Weser	1421	2101	05021 8641040	escape-nienburg.de	Nach Vereinbarung
+31	Sabai Sabai			1368	2101			Mo–Fr 10:00–18:00; Sa 11:00–15:00; Feiertag, So zu
+52				1374	2102
+0	Jens Büchse & Johannes Haßlinger	Bismarckstraße 4	Nienburg (Weser)	1429	2103			Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00; Di 16:00–20:00; Sa, So, Feiertag zu
+27	Tanja Plate			1385	2106			Mo–Do 8:00–13:00; Fr 7:30–12:00; Feiertag, Sa, So zu
+73	Musikschule Nienburg	Leinstraße 48	Nienburg/Weser	1393	2106
+66	Fresenhof	Leinstraße 48	Nienburg/Weser	1392	2106		http://www.museum-nienburg.de	Di–Do 10:00–17:00; Fr 10:00–13:00; So 14:00–17:00; Mai–Aug Sa 14:00–17:00
+39	MTV Altstadt Halle			1386	2106
+27	Irmtraud Grebowicz	Bismarckstraße 23	Nienburg (Weser)	1446	2108
+23	Praxisgemeinschaft Barnautzki / Klingmann	Bismarckstraße 27	Nienburg (Weser)	1450	2110	05021 2006		Mo–Fr 8:00–11:30, Mo, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+29	Fachpraxis für Podologie Mareike Förster			1366	2112	05021 9229130	www.podologie-nienburg.de	Mo, Di, Do 8:00–12:00, Fr 8:00–13:00, Mo, Di 13:00–18:00, Do 13:00–19:00; Sa, So, Feiertag zu
+0	Andreas Wede			1368	2113		http://praxis-wede.de	Mo–Fr 8:00–12:00; Sa, So, Feiertag zu
+20	Zentrum Radiologie/Nuklearmedizin, Alexander Sonnow und Dr. med. Isabel Schroeder	Marienstraße 13	Nienburg/Weser	1412	2113	05021 888 518		Mo–Do 8:00–18:00; Fr 8:00–14:00; sowie nach Vereinbarung
+23	Esmaeel Heggy	Wilhelmstraße	Nienburg/Weser	1430	2115			Mo, Di 8:00–16:00; Do 8:00–17:30; Fr 8:00–12:00; Feiertag, Sa, So zu
+17	Dr. med. Stefan Pelz			1425	2125
+1	Dr. Franke	Hannoversche Straße 17	Nienburg/Weser	1361	2127	05021 887345		Nach Vereinbarung
+2	Kieferorthopädie Nienburg	Hannoversche Straße 17	Nienburg/Weser	1361	2127	05021 63091		Mo–Fr 8:00–12:00, 13:30–18:30; Sa, So, Feiertag zu
+1	Dr. Stephan Vogt			1355	2129		http://www.zahnaerzte-vogt.de
+1	Dr. med. dent. Anke Süchting und Heiner Süchting	Wilhelmstraße 22	Nienburg/Weser	1435	2134			Mo–Do 8:00–12:30, 14:30–19:00; Fr 8:00–17:00
+28	Psychotherapeutische Praxis	Wilhelmstraße 19	Nienburg/Weser	1438	2135
+30,8	Orthopädie / Schuhtechnik Linderkamp	Friedrichstraße 23	Nienburg/Weser	1427	2140			Mo–Fr 8:00–18:00
+77	Volkshochschule	Rühmkorffstraße 12	Nienburg/Weser	1376	2142	05021 967 600	www.vhs-nienburg.de
+31	Massagepraxis Eike David	Wilhelmstraße 28	Nienburg/Weser	1439	2144			Mo–Fr 8:00–12:00, 14:00–18:00
+1	Sven Koegel			1399	2148	05021 3291	www.zahn-koegel.com	Mo–Fr 8:00–13:00, Mo, Di, Do 14:30–18:00; Sa, So, Feiertag zu
+1	Detlef Reinhard Dental Technik	Wilhelmstraße 30 A	Nienburg/Weser	1440	2151
+7	Dr. med. H. Kraft-Lannewehr			1446	2152			Mo, Di 8:00–16:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+39	Meerbachhalle			1390	2191
+39	Budox Sport Park e.V.	Im Meerbachbogen 8	Nienburg/Weser	1372	2211			Mo–Do 16:00–20:00; Fr 17:00–20:00
+20	Radiologie Nienburg			1350	2217	05021 8877665
+15,16,17	Neurologisch-Psychiatrische Gemeinschaftspraxis Marx, Pabst, Böhm-Behrend	Ziegelkampstraße 35	Nienburg/Weser	1350	2219	05021 97440
+86	Arabisch Deutsches Zentrum	Im Meerbachbogen 16	Nienburg/Weser	1366	2236
+1	Dr. med. dent. Hadja Katerji	Im Meerbachbogen 18	Nienburg/Weser	1366	2239	05021 9222445		Mo–Fr 8:30–12:00; Mo–Di 15:00–18:00; Do 15:00–18:00
+39	Aktiva Gesundheitszentrum Nienburg	Im Meerbachbogen 28	Nienburg/Weser	1381	2240	05021 922975	www.aktiva-nienburg.de	Mo, Mi, Fr 8:00–21:30; Di, Do 7:00–21:30; Sa 12:00–18:00; So 10:00–16:00
+22	Helios Kliniken Mittelweser Nienburg	Ziegelkampstraße 39	Nienburg/Weser	1355	2245	05021 9210 0	www.helios-gesundheit.de/kliniken/mittelweser/
+39	Sporthalle der Berufsbildenden Schulen des Landkreises Nienburg	Berliner Ring 45	Nienburg/Weser	1377	2265	05021 609252
+44				1382	2280
+39	IGS Nienburg Sportplatz			1377	2284
+33	Medi-Fit			1426	2344			Mo–Fr 8:00–22:00; Sa, So 10:00–18:00
+48	Medi-Fit Nienburg	Rudolf-Diesel-Straße 8	Nienburg/Weser	1424	2344
+29	Podologische Praxis			1410	2352			Mo–Fr 8:00–13:15, 14:15–18:00
+33	Easy Fitness Nienburg	Kräher Weg 35	Nienburg/Weser	1417	2360	05021 9225020		Mo–Fr 7:00–22:00; Sa–So 10:00–18:00
+33	Easy Fitness			1403	2376			Mo–Fr 7:00–22:00; Sa, So 10:00–18:00; Feiertag 10:00–13:00
+79	Freilichtbühne Stöckse			1359	3264
+0	Die Landärzte Rodewald	Nienburger Straße 27	Stöckse	1379	3306		www.landaerzte-rodewald.de	Mo–Fr 8:00–12:00; Di 15:00–18:00; Sa–So, Feiertag zu
+27	Anke von Nostitz-Wallwitz	Bismarckstraße 32	Nienburg (Weser)	1452	2115			Termine nach Vereinbarung
+24,25	Osteopathiepraxis Imke Reinke	Bahnhofstraße 1a	Nienburg/Weser	1467	2127	05021 9244224
+27	Atem-,Sprech und Stimmtherapie	Bahnhofstraße 1A	Nienburg/Weser	1466	2129
+73	Music-Art Nienburg	Bahnhofstraße 1A	Nienburg/Weser	1466	2129	05021 9032120
+26	Ergotherapie Schindler	Bahnhofstraße 1A	Nienburg/Weser	1465	2130	05032 1288	ergotherapie-schindler.de
+56	Horse Company Glashof			1507	4185		www.horse-company-glashof.de
+39	Turnhalle Gundschule Lemke			1611	1472
+27	Logopädische Praxis Annette Weyer	Hoyaer Straße 14	Marklohe	1621	1569	05021 899902		Termin nach Vereinbarung
+24,33	My Physio	Hoyaer Straße 32	Marklohe	1649	1583	05021 65563	http://www.my-physio.de	Mo–Do 8:00–20:30; Fr 8:00–15:00; Sa, So, Feiertag zu
+1	Dr. H. Brinkhoff und Partner	Rathausstraße 16	Marklohe	1624	1590			Termin nach Vereinbarung
+0	Dr. med. D. Katerji	Rathausstraße 4	Marklohe	1605	1592	05021 3344		Mo, Di, Do 7:30–12:00, 15:00–18:00; Mi, Fr 7:30–12:00; Sa, So, Feiertag zu
+0	Die Hausärzte Nienburg Nord	Verdener Landstraße 123	Nienburg/Weser	1613	2207	05021 968610	hausaerzt-nienburg.de	Mo–Fr 7:00–12:00, Mo, Di, Do 17:00–18:00; Feiertag, Sa, So zu
+24	Wolfgang Grünberg	Celler Straße 62	Nienburg/Weser	1557	2267			Nach Vereinbarung
+40	Hallenbad Steimbke	Schulstraße 6	Steimbke	1605	3830	05026 8656	www.steimbke.de/portal/seiten/hallenbad-steimbke-910000232-21580.html	Di, Mi, Fr 14:30–20:00; Sa 14:00–19:00; So 8:00–13:30
+50	Skaterbahn			1574	3843
+60	Schützenhaus Steimbke	Klostergarten		1593	3852
+40	NaturWaldBad Steimbke	Klostergarten 2a	Steimbke	1607	3869		www.freibad-steimbke.de
+86	Haus der Begegnung	Kirchstraße 1	Steimbke	1560	3891
+1	Khafi-Krumwiede & Kollegen	Buchenring 5	Steimbke	1578	3918		www.hkk-zahnaerztin.de
+41	Sportplatz Im Zentrum			1633	4752
+40	Naturbad Rodewald			1637	4775
+39	Multifunktionshalle Rodewald			1641	4786
+42	TG Rodewald			1642	4793
+79	Bühne 3			1634	4808
+79	Bühne 4			1635	4811
+79	Bühne 2			1635	4818
+79	Bühne 5			1638	4820
+23	Winkel			1649	4824
+79	Bühne 1			1637	4824
+66	Heimatmuseum Rodewald			1634	4830
+29	Podologie Rodwald	Hauptstraße 45	Rodewald	1572	4836		http://podologie-rodewald.de
+0	Dipl. med. Uwe Hirsch	An den Teichen 6	Marklohe	1701	1404	05021 97270
+38,60	Schützenhaus Marklohe	Am Schiefen Berg 31	Marklohe	1658	1499
+39	Sporthalle Marklohe	Am Schiefen Berg 27	Marklohe	1664	1512
+78	Jugend Arbeit Marklohe			1652	1519
+50				1652	1520
+46				1651	1521
+44				1660	1522
+28,30	Naturheilpraxis Jennifer Heinz			1653	1581			Termin nach Vereinbarung
+29	Tiana Janoschka			1651	1582
+40	Freibad Marklohe	An der Beeke 12	Marklohe	1679	1625	05021 66340	www.marklohe.de/portal/seiten/freibad-marklohe-909000100-21570.html	Mo–So 9:00–11:00, 15:00–18:00 bei gutem Wetter
+46				1677	1629
+39	Sporthalle Holtorf	Dobben 25	Nienburg/Weser	1706	2300
+46				1692	2309
+40	Freibad am Dobben	Dobben 27	Nienburg/Weser	1685	2310		freibad-am-dobben.de
+79	Freilichtbühne Marklohe			1757	1579		http://www.heimatspiele-marklohe.de
+0	Dr. med. Oliver Lange			2045	2638
+8	Orthopädie in Heemsen			2043	2640		www.orthopaedie-heemsen.de
+0	Dr. Karl-Heinz Aeffner	Bremer Straße 43	Wietzen	2101	726			Mo, Do–Fr 8:30–13:00; Di 8:30–13:00, 17:00–19:00; Feiertag zu
+50				2143	852
+40	Freibad Wietzen	Am Sportplatz	Wietzen	2141	862	05022 8230
+79	Mühlbachbühne Wietzen	Graf-Stumpenhusen-Weg	Wietzen	2135	973		www.dorfkulturkreis-wietzen.de
+1	Dr. Löhr	Hofstraße 1	Rohrsen	2113	2318	05024 94142
+56	Pferdehof Lohmann			2081	3972	0173 2007713	http://www.lohmann-hannoveraner.de
+23	Arzt-Praxis			2249	2311
+86	Kunstwerkstatt Artenreich			2273	289	05022 8321	artenreich.com
+56	Reithalle Osterberg			2252	1139
+41	Pappelkampfbahn			2369	2455
+66	Heimatstube Schweringen		Schweringen	2467	1853		www.schweringen.de	Nach Vereinbarung
+39	Sporthalle Schweringen	Dorfstraße 6	Schweringen	2466	1856
+52	Bouleplatz Holtrup	Holtrup	Schweringen	2566	1588
+45				2563	4541
+1	Zahnarztpraxis Tanja Tinnemeier			2743	28
+23	Dr. med. Wilfried Rosenstein			2722	59
+1	Zahnarztpraxis Dr. med. dent. H. Rohloff	Alte Heerstraße 18	Asendorf	2701	65
+24,31	Physiotherapie, Krankengymnastik und Massagenpraxis Jörn M. Tessmann	Alte Heerstraße 10	Asendorf	2689	68	04253 800940
+86	Eichenhof Asendorf			2748	71		www.eichenhof-asendorf.de
+72	Bücherei Asendorf			2725	74
+86	Jugendhaus			2722	79
+0	Hausarztpraxis Dr. Müller	St. Marcellusstraße 6	Asendorf	2720	87	04253 448	http://praxis-mueller-asendorf.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+60	Schützenhaus Bücken			2718	1236
+45				2689	4281
+52	Bouleplatz Bücken	Am Markt	Bücken	2791	1299
+39	Sportplatz Bücken	Am Dieckacker 6	Bücken	2837	1360
+46				2845	1363
+40	Naturfreibad Eystrup			2817	1934	04254 467	naturfreibad-eystrup.de
+87	Agesthorp e. V.			2756	2066
+0	Axel Kuhlmann	Bahnhofstraße 36	Eystrup	2800	2195	04254 802560		Mo–Fr 9:00–11:00, Mo 15:00–17:00, Do 16:00–18:00
+66	Industriedenkmal Senffabrik Leman	Alexanderweg 75	Eystrup	2836	2297		http://www.industriedenkmal-senffabrik-leman.de	Mo–Do 8:00–15:45, Fr 8:00–12:00
+78	Güterschuppen, Heimatverein Eystrup Grafschaft Hoya e.V.	Am Bahnhof 8	Eystrup	2839	2310	04254 8440	heimatverein-eystrup.de
+56	Reithalle Reitverein Hämelhausen			2805	2772
+33	Fitness Factory	Stöckener Straße 10	Rethem (Aller)	2814	3733	05165 4769857	www.fitnessfactory-rethem.de	Mo, Mi, Fr 9:00–21:00; Di, Do 9:00–12:00, 15:00–21:00; Sa 14:00–18:00; So 10:00–15:00
+23	Dr. Dellbrügge, Dr. Camphausen	Rodewalder Straße 7	Rethem (Aller)	2839	3764			Mo–Fr 8:00–11:00, Mo, Do 16:00–18:00; Sa, So zu
+38	Vereinsheim SV Viktoria Rethem e. V.	Londystraße 11	Rethem (Aller)	2823	3854
+55,54	Minigolfanlage Rethem			2839	3864
+60	Schützenverein Dudenhausen von 1901 e.V.			2870	931
+42	Mittelweser-Halle			2855	1326
+33	Physio Fitnesstudio + Solarium			2857	1327
+23	Praxis Dr. med. Zink	Mittelhäußerstraße 23	Rethem (Aller)	2873	3740
+24		Lange Straße 21	Rethem (Aller)	2855	3817	05165 1780
+1	Zahnarztpraxis Vollmer	Kirchstraße 4	Rethem (Aller)	2861	3829
+42	Turn- und Sportverein Hoya	Promenade 12	Hoya	3039	1374		http://www.tus-hoya-weser.de
+52	Pétanque Hoya			3042	1376
+42	Tennisanlage an der Promenade			3040	1380
+23	Therapiezentrum Siemers	Promenade 15	Hoya	3047	1402
+57	Ruderverein Hoya			3050	1468
+60	Schützenkorps Hoya v. 1856 e.V.	Scheibenwiese 1	Hoya	3055	1150
+56	Reiterhof Dannenbring	Scheibenwiese 2		3053	1167		http://www.reiterhof-dannenbring.de
+26	Praxis für Ergotherapie			3073	1303	04251 9839380	ergotherapie-hoya.de
+46				3108	1318
+39	Sportzentrum Hoya	Rudolf-Harbig-Straße 5		3103	1332		http://www.grafschaft-hoya.de
+39	Sporthalle des Schulzentrums	Rudolf-Harbig-Straße 5	Hoya	3107	1333
+33	Invivo			3128	1334			Mo–Fr 8:00–21:00; Sa 14:00–18:00; So 10:00–14:00
+44				3100	1349
+44				3089	1350
+40	Freizeitbad Hoya	Rudolf-Harbig-Straße 4	Hoya	3130	1358	04251 3591
+39	Sporthalle der Gutenbergschule	Rudolf-Harbig-Straße 1	Hoya	3112	1362
+23	Gemeinschaftspraxis Binnewies & Ernst	Von-Staffhorst-Straße 5	Hoya	3073	1368	04251 2318	binnewies-roybarman.de	Mo–Do 8:00–12:00, Di, Do 15:00–18:30, Fr 8:00–12:30
+46				3128	1368
+50				3124	1370
+27	Logopädische Praxis Hermanns-Hünecke & Wendt	Lange Straße 56	Hoya	3055	1381	04251 983226	www.die-logopaedinnen.de	Nach Vereinbarung
+0	Arztpraxis Hilger			3055	1396	04251 9289920	arztpraxis-hilger.de
+1	Zahnärzte Hoya	Lange Straße 23	Hoya	3052	1411		zahnaerzte-hoya.de
+3	Marlies Sextro			3060	1422	04251 2746	www.frauenaerzte.de/marliessextro	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So zu
+66	Museumsdruckerei Hoya	Lindenallee 2	Hoya	3072	1430	01520 1826903	www.museumsdruckerei-hoya.de	So 14:00–17:00
+86	Conexxxx	Lindenallee 2	Hoya	3071	1434		jugendzentrum-hoya.de	Di–Mi 14:30–17:30, 18:00–20:00; Do 14:30–18:30; Fr 14:00–19:00
+0	Gemeinschaftspraxis Weserbrücke			3062	1439	04251 673 8020	www.praxis-weserbruecke.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00; Sa, So, Feiertag zu
+66	Treffpunkt Trefurt	Deichstraße 3	Hoya	3065	1439			Do 10:00–12:30
+24	Physio Aktiv Hoya	Deichstraße 52-56	Hoya	3087	1447	04251 1460	physioaktivhoya.de	Mo–Fr 8:00–20:00; So 9:00–13:00; Sa zu
+80	Filmhof Hoya	Deichstraße 80	Hoya	3100	1455		filmhofhoya.de	Wöchentlicher Spielplan
+86	Kulturzentrum Martinskirche	Kirchstraße 29	Hoya	3083	1488		www.grafschaft-hoya.de/freizeit-tourismus/kulturelles/kulturzentrum-martinskirche/	Nach Vereinbarung
+36				3068	1501
+44				3080	1516
+39	SV Vorwärts Hülsen			3113	3249
+60	Schützenverein Hülsen e.V.	Schützenweg 22	Dörverden	3117	3259
+66	Schulmuseum Klein Eilstorf		Walsrode	3144	4766
+23	Therapie-Zentrum			3316	7
+50				3279	28
+86	Jugendhaus Broksen	Am Marktplatz 9	Bruchhausen-Vilsen	3284	50	04252 3694
+66	THW - Historische Sammlung			3280	2013		http://www.thwhs.de	Auf Anfrage
+64	Wolfcenter			3274	2127	04234 934402	www.wolfcenter.de	Nov–März Sa–So 10:00–17:00; Apr–Okt Mi–So 10:00–18:00
+38	TSV "Jahn" Westen	Zum Sportplatz 29	Dörverden	3290	3072		www.jahn-westen.de
+39	Sportplatz Westen	Zum Sportplatz 29	Dörverden	3290	3082
+6	Augenärzte Bruchhausen-Vilsen			3363	88
+80,79	Koch's Hof			3438	2269
+60	Schützenverein Dörverden	In der Worth 21a	Dörverden	3434	2283
+40	Hallenbad Dörverden	In der Worth	Dörverden	3420	2290
+38	TSV Dörverden	Am Sünderberg 23	Dörverden	3418	2311	04234 943071	tsv-doerverden.de
+41	Sportplatz Dörverden	Am Sünderberg	Dörverden	3413	2325
+86	Mehrgenerationenhaus	Amtsstraße	Dörverden	3406	3062	04239 943313	www.mehrgenerationenhaus-doerverden.de
+57	DKV Kanustation Westen			3413	3064
+38,57	Wassersportclub Westen e.V.	Amtsstraße 10	Dörverden	3407	3068		wsc-westen.de
+60	Schießstand Wechold		Hilgermissen	3514	1289
+38	Sporthaus Wechold		Hilgermissen	3464	1336		tsv-wechold-magelsen.de
+39	Sporthalle Wechold		Hilgermissen	3461	1337
+0,8,19	Arztpraxis Dörverden	Große Straße 63	Dörverden	3488	2303		www.arztpraxisdoerverden.de	Mo 8:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag, Sa, So zu
+23	Ärztehaus	Große Straße 63	Dörverden	3488	2303			Mo–Fr 8:00–12:00, Mo 12:00–16:00, Di, Do 15:00–18:00; Feiertag, Sa, So zu
+0	Vesela Lazarova	Diensthoper Straße 13	Dörverden	3472	2344	042346329940		Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00; Feiertag, So zu
+24	Physiotherapie Dörverden			3470	2345	04234 9425770	www.physiotherapie-doerverden.de	Termine nach Vereinbarung
+27	Logopädische Praxis Hermanns-Hünecke & Wendt	Große Straße 79c	Dörverden	3525	2348	04234 943887	www.die-logopaedinnen.de
+72	Gemeindebücherei Dörverden	Berliner Straße 1A	Dörverden	3473	2361		www.doerverden.de/info/poi/gemeindebuecherei-doerverden-903000021-20620.html	Mi 10:00–11:30, Do 15:30–17:00, Fr 18:00–19:30
+77	Volkshochschule des Landkreises Diepholz	Kleinenborstel 53	Martfeld	3590	261	04255 983663	http://www.vhs-diepholz.de
+67	Schleusenblick			3649	2132
+60	Schützenverein Stedorf	Neue Reihe 27	Dörverden	3562	2460
+60	Schützenverein Nordkampen e.V.			3649	4305
+56	Pferdegesundheitszentrum"Equo-Vadis"			3571	4641
+60	Schießhalle Eitzendorf			3711	1367
+1	Zahnarztpraxis Anuth & Felstehausen	An der Rietlake 2	Martfeld	3787	590
+40	Hallenbad			3754	640
+23	Praxis Martfeld	Hauptstraße 47	Martfeld	3761	683	04255 400	www.praxis-martfeld.de
+60	Schützenverein Schwarme			3926	163
+60	Schießstand Kleinkaliber			3932	1982
+52				3869	2273
+50				3906	3054
+38,60	Schützenverein Hohenaverbergen e.V.	Verdener Straße 9	Kirchlinteln	3878	3086		http://sv-hohenaverbergen.de
+28	Praxis J. Hoffmann	Kirchstraße 12	Schwarme	4043	214
+40	Freibad Schwarme	Mühlenweg 14	Schwarme	4029	251	04258 444	www.schwarme.de/verein/ueber_uns/33.html
+39	Hustedt Beckmann-Stadion			3971	949
+60	Schützenverein Hustedt			3977	956
+0	Dr. med. Henning Holzhausen			3987	3026	04231 7024
+38,60	Schützenverein Holtum-Marsch			4105	744
+38,57	Wassersportverein Verden e.V.	Am Dithmarsberg 1	Verden (Aller)	4138	2278		wsv-verden.de
+20	Zentrum für Radiologie und Nuklearmedizin	Eitzer Straße 20	Verden (Aller)	4140	2319	04231 930777	www.radiologie-verden.de
+57	Verdener Ruderverein			4114	2320		www.verdener-rv.de
+3	Dr. Hansemann & Dr. Köhler			4143	2320		frauenarzt-verden.de
+17	Dr. Johnsen & Dr. Pfeifer			4143	2320
+23	Dr. Freerk Müller			4144	2320		www.onkologie-verden.de
+10	Dr. Havers / Dr. Gehre			4144	2320
+7	Dr. Fryen			4144	2320
+22	Aller-Weser-Klinik Verden	Eitzer Straße 20	Verden (Aller)	4139	2323	04231 103 0	http://www.aller-weser-klinik.de/klinik-verden/
+1	Ipse Zahnarztpraxis	Eitzer Straße 18	Verden (Aller)	4144	2326	04231 9821579	www.zahnarztpraxis-in-verden.de
+8	ORTHOpädicum-Verden	Eitzer Straße 18	Verden (Aller)	4144	2328	04231 6650410		Mo–Fr 8:30–12:00, Mo, Di 15:00–17:00
+74	Verdener Männerchor	Burgberg 50	Verden (Aller)	4108	2347	04231 84474	http://www.kreis-chorverband-verden.de/unsere-choere/vmc-verdener-maennerchor/
+33	Highlight Verden	Siemensstraße 14	Verden (Aller)	4096	2508		mein-highlight.de/studios-verden
+56	Reitclub Verden			4056	2762
+60	Schützenhaus Idsingen	Idsingen 31	Walsrode	4057	4796
+38,41,48	Sportverein Hönisch	Kohweidsweg 2A	Verden (Aller)	4216	2015
+39	SV Hönisch			4229	2031
+38,60	Schützenverein Hönisch e.V.			4174	2151
+67	Panoramablick Verden			4190	2214
+46				4217	2263
+0	Dr. med. Natalie Schipper-Braun	Reeperbahn 6	Verden (Aller)	4216	2271			Mo, Mi, Fr 7:00–11:30; Di, Do 8:00–12:00, 15:00–17:00
+4	Kinder- und Jugendarztpraxis Dres med. Jens Schlenker und Sylvia Masurat			4201	2276	04231 3394	http://www.kinderarzt-verden.de	Mo, Di, Do 9:00–12:00, Mi, Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+66	Domherrenhaus	Untere Straße 13	Verden (Aller)	4184	2278	04231 2169	www.domherrenhaus.de
+8	Gemeinschaftspraxis Marie Keitsch und Dr. med. Armin R. Denda			4199	2278
+0	Sergey Petrosov	Große Straße 4	Verden (Aller)	4242	2278	04231 92100		Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+8	Praxis Dr. Seidel / Dr. Reinecke			4241	2282	04231 81018	www.drthomasseidel.de
+28,16	Praxis am Lugenstein	Lugenstein 12	Verden (Aller)	4175	2284	04231 9823888	www.praxis-am-lugenstein.de	Termine nur nach Vereinbarung
+31	Nara Thai Massage			4232	2284	042316621686		Mo–Sa 10:00–19:00
+86	Aller-Treff			4195	2289
+10	Dr. med. Ackermann / Dr. med. Dinkler			4237	2291
+86	KulturRaum 113			4186	2291
+6	Smarteye Laser			4179	2292
+6	Die Augenpartner			4178	2295	04231 9706007	www.smarteye.de/kontakt/#dws-tabs-kontakt-1
+1	Dr.dr.sc.med.(HR) Ivan Bokan			4229	2318	04231 83330
+19	Gemeinschaftspraxis Skorka & Sleyman	Andreaswall 4	Verden (Aller)	4178	2318	04231 3535	http://www.chirurgie-verden.com
+12	Dr. med. Hans-Walter Fischer			4201	2326	04231 3169		Mo–Fr 8:00–12:30
+1	Dr.Klein,Schnell,Gutzeit			4182	2326	04231 2460		Termine nach Vereinbarung
+23	Gesundheitspraxis Georgstraße			4182	2327			Mo 7:30–12:00, 13:00–18:00; Di, Do 7:30–18:00; Mi, Fr 7:30–12:00
+1	Dr. med. dent. Hans-Jörg Volkmann Dr. med. dent. Petra Rasch Zahnärztin Julia Hüttner			4186	2332	04231 2753	http://www.zahn-ver.de
+80	Cinecity			4222	2335	04231 9529709	cine-city.de
+5	H. Koch			4187	2340
+5	Hautarztpraxis Glang-Vetter			4202	2345	04231 6621588	www.praxis-glang-vetter.de	Nach Vereinbarung
+72	Stadtbibliothek Verden			4224	2350			Di–Fr 10:00–17:00; Sa 10:00–13:00
+66	Deutsches Pferdemuseum	Holzmarkt 9	Verden (Aller)	4226	2350		http://www.dpm-verden.de	Di–So 10:00–17:00
+1	Zahnarztpraxis Bethke und Lippke			4202	2351	04231 3933		Mo–Do 9:00–13:00, 15:00–18:00; Fr 9:00–13:00
+0	Dr. med. Antje & Katrin Schulz	Holzmarkt 13	Verden (Aller)	4231	2356	04231 4762		Mo–Fr 8:30–12:00, Mo, Di, Do 16:30–18:00
+1	Praxis für Zahnmedizin Stender			4195	2357
+1,2	Micha Loewe			4192	2358	04231 937744		Mo, Mi 10:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 13:00–17:00
+1	Dr. Kristof Austein, Axel Witte, Dr. Martin Herlinghaus	Windmühlenstraße 28	Verden (Aller)	4204	2362	04231 2490	www.zahnmedizin-verden.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+5	Dr. med. Patricia Funck			4215	2364	04231 931400		Mo–Fr 8:00–13:30
+27	sprachwerk			4214	2364	0160 2976383		Nach Vereinbarung
+0	Dr. Unger			4209	2365	04231 2435		Mo, Di, Do 8:00–12:00, 17:00–19:00; Mi, Fr 8:00–12:00
+30,25	Chiropraktik Behrendt			4209	2365	04231 9700790		Nach Vereinbarung
+33	Easy Fitness			4245	2367	04231 9046674	easyfitness.club	Mo–So 5:00–24:00
+73	Kreismusikschule	Marienstraße 19	Verden (Aller)	4179	2368	04231 15 363
+61,78	Jugendzentrum	Lindhooper Straße 7	Verden (Aller)	4230	2383	04231 12448	www.jugendzentrum-verden.de
+0,11	Praxis Am Meldauer Berg			4186	2508	04231 96550	www.praxis-meldauer-berg.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+46				4218	2520
+41	FC Verden 04 e.V.			4232	2521	04231 72947
+40	Verwell Erlebnisbad	Saumurplatz	Verden (Aller)	4236	2562	04231 9566655	www.verwell.de
+49	Kletterpark Verden	Saumurplatz 2	Verden (Aller)	4248	2578	04231 9566 566	www.kletterpark-verden.de
+54	Minigolf			4244	2583
+85	Verein für deutsche Schäferhunde SV e.V. Ortsgruppe Verden	Max-Planck-Straße 84	Verden (Aller)	4208	2845
+46				4164	2892
+60	Schützenverein Beppen	Beppener Heide 1	Thedinghausen	4254	619
+24	PHYSIO + FIT Krause im Therapiezentrum Blender	Blender Hauptstraße 28	Blender	4272	1335			Mo–Do 7:00–20:00; Fr 7:00–15:00
+27	Anja Winter			4272	1336			Termine nach Vereinbarung
+1	Zahnarztpraxis Dr. Lorenz	Meierkamp 1	Blender	4277	1345	04233 1603	www.drlorenz-zahnarzt.de	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00
+0,14	Diabetologische Schwerpunktpraxis	Hauptstraße 10	Blender	4281	1365		www.schwerpunktpraxis-diabetologie.de	Mo–Fr 8:00–12:30, Mo, Di, Do 16:00–18:00
+44				4254	2116
+0	Dr. med. Thorsten Schmidt			4267	2276	04231 77400		Mo, Di, Do 8:00–12:30, 14:00–16:00; Mi, Fr 8:00–13:30
+3	Frauenarztpraxis Leithoff			4263	2289	04231 3006	www.frauenaerztin-verden.de	Mo–Do 8:00–13:00; Mi 8:00–18:00; und nach Vereinbarung
+44				4321	2315
+38,42	Tennis Club Verden			4321	2324	04231 2314	www.tc-verden.de
+50				4281	2486
+39	Niedersachsenhalle			4264	2554
+36				4323	2575
+56	Verdener Schleppjagdverein e.V.			4295	2616
+65	Magic Park Verden	Heideweg 3-7	Verden	4349	2702	04231 661110	www.magicpark-verden.de
+87	Dörphus Wulmstorf	Marschstraße 2	Thedinghausen	4422	968		www.wulmstorf.net
+60	Verdener Schützenverein e.V.	Am Stadtwald 2	Verden (Aller)	4360	2348
+64	Wildgehege			4355	2693
+38	Vereinsheim TSV Kirchlinteln	Zum Lindhoop 15	Kirchlinteln	4408	3105	04236 1599	www.tsv-kirchlinteln.de
+36				4437	3106
+52				4411	3207
+60	Scützenverein Kirchlinteln e.V.von 1880	Alter Kohlenförder Weg 2	Kirchlinteln	4402	3213
+1	Zahnarztpraxis Fritzsch			4418	3218	04236 1680	www.zahnarzt-fritzsch.de	Mo 7:30–18:30, Di–Fr 7:30–13:00, Di, Do 14:00–19:00, Mi, Fr 14:00–18:00
+1	Ute Kracke			4521	2284	04231 970166
+24	Nordlicht Physiotherapie Verden			4476	2336	04231 9712277
+1	Dr. Kai Reichert und Birte Reichert			4548	2365	04231 7071	www.zahnarzt-reichert-verden.de
+46				4510	2423
+45				4510	2426
+38,60	Schützenverein Scharnhorst v.1895			4510	2744
+60	Schützenverein Klein-Linteln e.V.			4546	3794
+39	TSV Brunsbrock			4451	3852
+50				4616	132
+33	Gesundheitspunkt Thedinghausen			4618	203
+72	Bücherei Thedinghausen			4638	205			Di 15:00–17:30; Mi 9:00–10:30; Do 15:30–18:30; Schulferien zu in den Ferien ist die Bücherei geschlossen
+33	Fitness Fellows	Syker Straße 3-5	Thedinghausen	4616	211	042043 669983	www.fitness-fellows.de
+23	Fröhlich			4618	245
+23	Röpke			4619	246
+86	Jugendzentrum	Am Burgplatz 6	Thedinghausen	4602	284
+44				4601	285
+45				4601	286
+39	TG Thedinghausen			4597	295
+52				4612	321
+60	Gemeinschaftssportanlage Intschede	Am Sportplatz	Blender	4580	1291
+38,60	Schützenverein Dauelsen	Bettenbruch 7	Verden	4577	2386	04231 77 323	sv-dauelsen.jimdofree.com
+46				4558	2393
+53,42,41,44,48,46	TSV Dauelsen			4566	2402	04231 72855	www.tsv-dauelsen.de
+78	Müllerhaus	Schmomühlener Straße 9	Kirchlinteln	4564	3787	04237 512
+39	Sportplatz Thedinghausen			4671	155
+86	Die Bürgerei			4650	262
+40	Burgbad Langwedel	Burgweg 4	Langwedel	4733	2002		www.burgbad-langwedel.de	Mai–Aug: Mo–Fr 14:00–21:00, Sa–So, Schulferien 10:00–21:00
+42	Nindorfer Tennis-Club e.V.			4693	2279
+79	Waller Dörpshus	Am Schulberg 3	Verden (Aller)	4741	2549		www.waller-heimatverein.de
+52				4731	2572
+43,42	Sportpark Walle	Achtern Hoff 42	Verden (Aller)	4750	2578
+39	Sportplatz Walle	Achtern Hoff 18	Verden (Aller)	4732	2581
+46				4727	2585
+38	Verdener Luftfahrt-Verein e.V.			4657	2836	04230 264	www.flugplatz-verden.de
+38	Polo Club Hagen Grinden	Hagener Straße 8	Langwedel	4822	1073		www.poloclub-bremen.de
+38,60	Schützenverein Daverden			4806	1591
+79	Freilichtbühne Daverden			4788	1601
+39	LaFIt			4795	1698
+3	Frauenzeit			4792	1699	04232 3453	www.praxis-frauenzeit.de
+45				4750	1822
+44				4755	1830
+1	Dr. Vogeler			4770	1919
+24	Physiotherapie Tanja Sucholinski			4756	1931	04232 8283	physio-sucholinski.de
+79	Freilichtbühne Holtebüttel			4799	2335
+44				4762	2445
+36				4763	2446
+60	Schützenverein Walle e. V.			4761	2546
+55	Golf Club Verden			4764	2752	04230 1470	www.gc-verden.de
+67	Alte Aller			4894	1171
+60	Schützenhalle			4949	1195
+45				4950	1338
+39	Sporthalle Cluvenhagen	Daverdener Straße 19	Langwedel	4944	1341
+46				4863	2186
+56	Reithalle			4944	2979
+56	Schmeers-Hoff			4947	2987
+87	Haus Hünenburg	Schwedenschanze 39	Achim	4980	638	04202 7741	www.huenenburg.de
+60	Schützenverein Baden	Am Sportplatz 13	Achim	4998	735
+23	Solegrotte Achim			4979	748
+45				4964	790
+45				4991	948
+50				4991	954
+39	Sportzentrum Lahof	Verdener Straße	Achim	4997	957
+10	Dr. med. Heinrich Meyer			4958	1166	04235 93010		Mo–Do 7:30–11:00, 17:00–19:00; Mi, Fr 7:30–11:00
+0	Praxis am Dorfland	Schulstraße 4	Langwedel	4957	1181			Mo–Fr 7:30–12:00, Mo, Di, Do 15:30–18:00
+42	Tennis Club Völkersen e.V.			4986	2356	04232 7076

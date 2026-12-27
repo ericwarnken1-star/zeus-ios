@@ -1,0 +1,1523 @@
+67	Älbe			101	167
+67	Römersteinturm			104	435
+78	Freie Kunstakademie Römerstein	Steimerstraße 27	Römerstein	116	629	07382 7182	www.kunstakademie-roemerstein.de
+54	Adventure Golf 817			115	1084
+40	Alb-Bad	Beim Sportplatz 1	Westerheim	89	1165
+72	Gemeindebücherei			147	1242
+1	Zahnarztpraxis Dr. Kaiser	Laichinger Straße 15	Westerheim	141	1278	07333 9502690	www.zahnarzt-westerheim.de
+50	Inliner-Platz			105	1280
+39	Alb-Halle	Beurer Weg 4	Westerheim	112	1281
+60	Schützenhaus			87	1957
+23	Dr. Soria			98	2511	07337 922020
+72	Gemeindebücherei Merklingen			102	2560		www.merklingen.de/de/freizeit/buecherei	Di, Do 16:00–18:00
+24	Physiohuman	Panoramaweg 5	Merklingen	70	2581
+54	Minigolf			145	4634
+66	Mühlenmuseum			144	4995
+24	Physiotherapie Schönleber	Uhlandstraße 23	Römerstein	153	648	07382 941575	www.physio-schoenleber.de
+67	Musikerbänkle			160	747
+74	Musikverein Scharenstetten e.V. 1925			150	3573		mv-scharenstetten.de
+38,48,41	SV Scharenstetten 1946 e.V.	Heideweg 26	Dornstadt	151	3578	07336 5229	http://www.sv-scharenstetten.de
+0,30	Allgemeinarztpraxis BAG	Kirchstraße 6		188	4543	07348 5252		Mo, Di, Mi, Do, Fr 8:00–12:00; Mo, Di, Do, Fr 15:30–18:00
+1	Dr. Andreas Klaus	Kirchstraße 6	Westerstetten	189	4544	07348 5566
+72	Katholische öffentliche Bücherei	Lonetalstraße 2	Westerstetten	191	4548			Di, Do 16:30–19:30
+24	LonetalPhysio			189	4560
+46				151	4650
+86	Bürgersaal	Neenstetter Straße 19		176	4933
+23	Bergwacht Stuttgart	Heimenwiesen 1	Lenningen	332	338	07026 2110	http://www.bergwacht-stuttgart.de
+44				343	4316
+67	Wasserfels			385	173
+50				383	372
+56	Reithalle			436	2845
+56	Reit- und Fahrverein Nellingen/Alb			436	2849
+66	Heimatmuseum			422	2906
+72	Gemeindebücherei			424	2910
+1	Dr. Eckert	Schulplatz 14	Nellingen	423	2916	07337 923030	www.zahnarztpraxis-nellingen.de	Mo–Di, Do 8:00–18:00; Mi 8:00–16:00; Fr 8:00–12:00
+23	Privatpraxis Beckers / Buck-Beckers			384	2939
+72	Gemeindebücherei Lonsee			434	4167
+23	Dr. Leeser			425	4193
+46				397	4196
+50				402	4198
+45				398	4198
+39	Mühlbachhalle	Mühlweg 3	Lonsee	405	4203
+53	Kegelzentrum Lonsee	Mühlweg 4	Lonsee	404	4205	07336 345115	www.ekc-lonsee.de
+67	Vogelbeobachtungsturm			371	4218
+0	Praxis Zwerg	Sinabronner Straße 8		412	4219	07336 5817	http://www.praxiszwerg.de	Mo 8:00–18:30; Di–Do 8:00–17:30; Fr 8:00–11:30; Sa, So, Feiertag zu
+66	Naturschutzzentrum Schopflocher Alb		Lenningen	503	309	07026 950120		1. Jan–30. Apr, 2. Nov–31. Dez Di–Fr 13:00–16:00; 1. Mai–1. Nov Di–Fr, Sa 10:00–17:00; So, Feiertag 11:00–17:00; Mo zu
+56	Tribussers			527	1840		www.tribussers.de
+56	Pensionsstall Wiedmann			478	3850	07336 5375	http://pensionsstall-wiedmann.de
+44				480	3933
+67	Salachberg			501	4157
+38,41	SV Lonsee Vereinsheim	Salachberg 2		498	4172		www.sv-lonsee.de
+45				499	4995
+67	Heimenstein			595	540
+46				624	1097
+40	Wiesensteiger Tälesbad			624	1104
+67	Ebele			631	1227
+72	Evangelische Gemeindebücherei			644	1293		www.wiesensteig-evangelisch.de/gruppen-und-kreise/gemeindebuecherei	Di 17:30–19:30; Fr 14:00–16:00
+39	Alte Turnhalle	Hauptstraße 69	Wiesensteig	646	1297
+67	Steinernes Weib			575	1308
+60	Schützenhaus			557	2746
+60	Schützenverein Weidenstetten 1965	Am Jungfernbühl 3	Weidenstetten	573	4871
+53	Kegelbahn SV Sportverein Weidenstetten	Am Jungfernbühl 1	Weidenstetten	571	4877
+41	Sportheim Weidenstetten	Am Jungfernbühl 1	Weidenstetten	570	4878
+38,46	Summervibrations e.V.	Am Jungfernbühl 4	Weidenstetten	565	4885	07340 91867	weidenstetten.de/vereine/vereine_summervibrations
+86	Summervibrations Vereinsheim	Am Jungfernbühl 4	Weidenstetten	565	4886			Fr, Sa 20:00–24:00
+67	Knaupenfels			726	774
+38,60	Schützenverein Wiesensteig 1907 e.V.	Schöntalweg	Wiesensteig	747	1254		www.xn--schtzenverein-wiesensteig-hwc.de
+0	Dr. Röll - Filstäler Hausarzt Zentrum Wiesensteig	Bergstraße 7	Wiesensteig	657	1284	07335 96900	f-hz.de	Mo 7:00–12:00, 14:00–18:00; Mi 7:00–12:00, 14:00–16:00; Fr 7:00–12:00; Di zu; Do zu; Sa, So, Feiertag zu
+1	Zahnarztpraxis Mirk	Bergstraße 41	Wiesensteig	672	1311		http://www.zahnarztpraxis-mirk.de
+33	fit+ Gosbach	Neue Steige 2	Bad Ditzenbach	741	1787			Mo–So 6:00–23:00
+35	Karateschule Taikikan	Neue Steige 2	Bad Ditzenbach	741	1787		taikikan.de	Mo–Fr 18:00–21:00
+60	Schützengesellschaft Gosbach e.V.	Neue Steige 39	Bad Ditzenbach	703	1816
+67	Badfelsen			726	2101
+60	Schützenheim Ettlenschieß			700	4252
+67	Breitenstein			834	15
+66	Mörikehaus Ochsenwang	Eduard-Mörike-Straße 15	Bissingen an der Teck	785	107	07023 2304	http://www.moerikehaus-ochsenwang.de	Am 1. Sonntag des Monats von 11:30 bis 17:00
+67	Mörikefels			811	237
+39	TV Neidlingen e.V.	Schönbuchstraße 12	Neidlingen	839	568		www.tv-neidlingen.de
+60	Schützenverein Neidlingen e.V.	Falkenstraße 15	Neidlingen	755	715		www.sv-neidlingen.de
+63	Landeplatz DGCW			795	776
+63	Landeplatz DGCW			773	815
+67,63	Startplatz DGCW			775	931
+63	Landeplatz DGCW			781	932
+38	Skiclub Wiesensteig e.V.			779	1164		http://www.sc-wiesensteig.de
+42,40	FTSV Bad Ditzenbach-Gosbach e.V.	Hiltentalstraße 13	Bad Ditzenbach	795	1847	07335 7795
+50				807	1864
+39	FiTal-Park			838	1971
+36				842	1978
+66	Geschichte Im Turm			796	2004	07334 6911	hiltenburg.de/index.php/geschichte-im-turm	Apr–Okt: So, Feiertag 11:00–17:00
+67	Aussichtsplattform Hiltenburg			802	2006
+63	Modellflugplatz			849	2395
+41,42,48	SV Amstetten 1946 e.V.			757	3658		sv-amstetten.de
+72	Gemeindebücherei			781	3717		www.amstetten.de/buecherei.html	Mo 14:00–19:00; Di 14:00–18:00; Mi 9:30–12:00; Feiertag zu
+45				764	3736
+23	Dr. med. Johannes Rösch	Hauptstraße 103	Amstetten	796	3739	07331 7888
+29	Praxis für Podologie Grau	Hauptstraße 91	Amstetten	785	3744	073319459444	podologie-grau.de	Termine nach Vereinbarung
+1	Dres. med. dent. Weida	Panoramastraße 54	Amstetten	807	3752	07331 7227		Mo–Do 7:00–12:00, 14:00–17:00; Fr 7:00–13:00; Sa, So, Feiertag zu
+45				881	419
+39	TC Neidlingen e.V.			853	570
+41,42,48	Mittelbronnenteich			918	1288
+38,42	TC Gruibingen	Mittlerer Brunnenteich 1	Gruibingen	914	1292		http://www.tc-gruibingen.de
+44				928	1295
+48	Sickenbühlhalle	Mittlerer Brunnenteich 2	Gruibingen	916	1297
+50				929	1299
+52				938	1361
+38,60	Schützenverein Gruibingen 1906 e.V.	Schützenweg 22	Gruibingen	912	1362		www.sv-gruibingen1906.de
+40	Lehrschwimmbecken Gruibingen			950	1377
+51	Bikepark Gruibingen			864	1540
+67	Weißjura Felsen			938	1950
+67	Brunnbühlfels			918	1974
+40	Vinzenz Therme	Kurhausstraße 18	Bad Ditzenbach	875	2001		www.vinzenztherme.de	Feiertag, Mo–So 9:00–21:00; 31. Dez, 24. Dez zu; 1. Jan 14:00–21:00
+22	Vinzenzklinik			887	2020	07334 76 0	http://www.vinzenzklinik.de
+86	Kulturzentrum Alte Dorfkirche			869	2040
+24	Physiowerk			883	2044
+38,42	Tennisclub Deggingen			922	2120
+67	Oberbergfels			859	2129
+0	Medizinischen Versorgungszentrum Jung - Deggingen	Ditzenbacher Straße 33	Deggingen	942	2131			Mo, Di, Do 8:00–12:00, Mo 14:00–19:00, Mi 7:30–12:00, 15:30–19:00, Do 14:00–17:00, Fr 8:00–15:00; Sa, So, Feiertag zu
+83	Obst- und Gartenbauverein Türkheim - Vereinswiese			854	2958
+40	Skihütte TSV Bad Überkingen			889	3001
+67	Burgstall			882	3036
+67	Mühltalfels			923	3587
+44				880	4886
+67	Häringer Steig			976	926
+34,33	Alb Yoga	Hauptstraße 71/1	Gruibingen	973	1400	01577 2779088	albyoga.de	Di 17:30–20:00; Do 11:00–12:00
+1	Zahnärzte Dr. Koch, Dr. Goth & Partner	Hauptstraße 49	Gruibingen	958	1410	07335 922134		Mo–Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00; Fr 8:00–13:00
+0	Dr. Christoph Röll - Filstäler Hausarzt Zentrum Gruibingen	Königstraße 4	Gruibingen	959	1427	07335 96900	f-hz.de	Mo zu; Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr, Sa, So zu
+67	Rufsteinfels			962	1511
+38,60	Schützengesellschaft e.V.			959	2068
+56	Reiterhof Sauter			1020	2073		reiterhof-sauter.de
+29	Magdalena Harloff Praxis für Podologie	Friedhofstraße 2	Deggingen	960	2161	07334 9598440	podologie-harloff.de	Mo–Mi 8:00–12:15, 13:15–16:00; Do 8:00–12:15, 13:15–16:00 nach Vereinbarung
+28	Philipp Opitz	Oberer Ölbachweg 1	Deggingen	955	2169		philipp-opitz.de	Nach Vereinbarung
+26		Kaplaneigasse 4	Deggingen	962	2195
+27	Logopädie im Täle Matthias Hackmann	Kaplaneigasse 4	Deggingen	961	2195
+44				977	2204
+3	Frauenärztliches Zentrum Dr. Windstoßer	Hauptstraße 20	Deggingen	963	2209			Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 16:00–19:00; Sa, So, Feiertag zu
+72	Bücherei Deggingen			980	2213		wwwopac.komm.one/deggingen/index.asp?DB=deggingen	Mo–Mi 14:00–18:00
+0,30	Täles-Praxen Dr. med. Hansjörg Winker - Deggingen	Königstraße 2a	Deggingen	977	2215	07334 5857	www.drwinker.de	Mo 7:30–12:00; Di 16:00–19:00; Mi 10:30–13:00; Do 15:00–17:30; Fr 7:30–12:00
+1	Ehmann	Mühlstraße 5	Deggingen	972	2231	07334 5108		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00; Sa, So, Feiertag zu
+24	Heike Schweizer Krankengymnastik-Praxis	Gartenstraße 13	Deggingen	995	2234	07334 920950
+46	Beachvolleyballfeld			951	2240
+40	Hallenbad Deggingen			952	2252
+24		Gartenstraße 33	Deggingen	1009	2255
+30,28	Claudia Czech | Praxis für Psychotherapie nach Heilpraktikergesetz | Systemische Beratung	Schönblickstraße 36/1	Deggingen	960	2281	07334 6099849	www.systemische-gesundheitsberatung.de	Nach Vereinbarung
+1	Angelus Zahnärztliche Gemeinschaftspraxis im Filstal	Wacholderweg 11	Deggingen	1010	2316	073348144		Mo–Mi, Fr 8:00–12:00, Do 8:30–12:00, Mo–Do 13:00–18:00; Sa, So, Feiertag zu
+85	Schäferhundeverein Ortsgruppe Oberes Filstal			1012	2341	07334 5669	www.sv-og-oberesfilstal.de
+38,60	BSC Deggingen			1032	2406		www.bsc-deggingen.de
+66	Museum "Altes Pumpwerk"	Hausener Straße 100	Bad Überkingen	1003	2814	07323 96320	www.wasser-ostalb.de/museum.html
+22	Luise von Marillac Klinik	Elly-Heuss-Knapp-Weg 7	Bad Überkingen	972	2918
+46				998	2923
+40	Thermalbad Überkingen	Am Kurpark 1	Bad Überkingen	1014	2961	07331 61087	www.thermalbad-ueberkingen.de	Mo 8:30–14:00; Di–Sa 8:30–22:00; So, Feiertag 8:30–21:00
+66	Heimatmuseum			996	2981
+67	Kahlenstein			1013	3074
+49	Kahlenstein Südfels			1011	3080
+67	Hungerberg			969	3266
+85	VdH Verein der Hundefreunde Geislingen			1037	3326		www.hundefreunde-geislingen.de
+67	Tiroler Fels			1028	3364
+67	Aussichtsplattform am naturnahen Fischteich			966	3413
+67	Wittinger Fels			954	3460
+63	MFG Weilheim			1060	197
+1	Dr. Jüngling	Bissinger Straße 11	Weilheim an der Teck	1145	357	07023908590		Mo 7:00–11:30, 13:00–17:00; Di, Fr 7:00–12:00; Mi 7:00–11:30, 14:00–18:00; Do 7:00–11:30, 14:30–18:30
+24	Physio Center Weilheim	Untere Grabenstraße 17	Weilheim an der Teck	1144	387
+1	Zahnarztpraxis Dres. Ursula und Dieter Werner	Marktstraße 16	Weilheim an der Teck	1141	396	07023 8611	http://www.xn--zahnrzte-weilheim-tqb.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+61	Pulverfass	Scholderstraße 5	Weilheim an der Teck	1127	399	07023 8658
+46				1122	401
+40	Freibad Weilheim			1119	403
+3	Frauenarztpraxis Weilheim	Obere Grabenstraße 5	Weilheim an der Teck	1145	404			Mo, Mi, Do 8:00–12:00, 14:30–17:00; Di 8:00–12:00, 16:00–19:00; Fr 8:00–13:00
+67	Gruibinger Wiesle			1064	918
+67	Boßler			1117	959
+63	Startplatz Sommerberg Deggingen			1127	2242
+63	Landeplatz Sommerberg Deggingen			1050	2272
+41	Spvgg Reichenbach			1119	2358
+67	Jungfraufels			1059	2851
+63	Startplatz Rabenfelsen			1138	2963
+67	Rabenfelsen			1140	2966
+63	Landeplatz Rabenfelsen			1122	3021
+67	Eichhölzle			1079	3170
+87	Geislinger Motorradfreunde 1992 e.V.	Zillerstallstraße 62/1	Geislingen an der Steige	1103	3174
+85	Schäferhundeverein Ortsgruppe Geislingen/Steige			1136	3294
+67	Geiselstein			1051	3376
+33	Fitness First	Gartenstraße 30	Geislingen an der Steige	1116	3418	07331 301780	www.fitnessfirst.de/clubs/geislingen	Mo–Fr 6:00–23:00; Sa–So 8:00–20:00
+24	Fit&Fun (Hunde)			1138	3427
+72	Stadtbücherei in der MAG	Schillerstraße 2	Geislingen an der Steige	1124	3429	07331 24 37 2		Di, Mi 10:00–12:00; Di–Fr 14:00–18:00; Sa 10:00–12:00
+29	Sonja Krötz			1149	3429
+78	MieV	Hauptstraße 134	Geislingen an der Steige	1078	3431		www.miev.info
+16,28	Psychiatrisch-psychotherapeutische Tagesklinik und Institutsambulanz Geislingen	Schillerstraße 31	Geislingen an der Steige	1109	3433	07161 6010	www.christophsbad.de	Mo–Fr 7:30–16:00
+27	Lisa Damaschke			1144	3441
+33	TopFit	Hauptstraße 43		1129	3443		www.topfit.fitness/geislingen/	Immer offen
+67	Ödenturm			1127	3494		www.geislingen.de/de/gaeste/tourismus-freizeit/sehenswertes/der-oedenturm	Mai–Okt: So 10:00–17:00
+66	Landtechnik-Museum	Haustraße 4	Amstetten	1142	4129
+67	Tuchbleiche			1199	156
+50				1221	209
+45				1199	322
+39	Sporthalle Wühle	Hegelstraße 12	Weilheim an der Teck	1195	333
+24	Physiowerkstatt Angelika Höger	Lindachstraße 51	Weilheim	1168	354			Mo–Do 7:30–20:00; Fr 7:30–18:00
+40	Lehrschwimmhalle			1212	356
+33	FITNESS AND GO!	Bissinger Straße 6	Weilheim an der Teck	1150	362			Mo–Fr 8:00–22:00; Sa, So 9:00–19:00; Feiertag 9:00–16:00
+87	Portugiesischer Verein e.V.	Bissinger Straße 6	Weilheim an der Teck	1151	364
+4	KidsMed Dr. med. Sebastian Schneider-Wirth	Bissinger Straße 2	Weilheim an der Teck	1152	364			Mo–Fr 8:00–12:00, Mo, Mi 14:00–17:00, Fr 14:00–16:00
+23	Dres. Christoph Weber und Jutta Preissing	Lindachstraße 19	Weilheim an der Teck	1157	366			Mo, Mi 7:30–12:00, 15:00–18:00; Di 7:30–12:00; Do 7:30–12:00, 13:30–18:00; Fr 7:30–12:00, 15:00–16:00
+1	Sören Keuch			1153	376	07023 2500		Mo, Di 8:00–12:00, 14:00–18:00; Mi 10:00–14:00, 16:00–20:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Hausarztpraxis Gernot Wichert	Bahnhofstraße 11	Weilheim	1185	381	07023909533		Mo–Do 8:00–12:00; Mo, Do 16:00–18:00; Di 16:00–19:00; Fr 8:00–15:00
+0	Hausarztpraxis Dr. Driesel & Kollegen			1173	388			Mo 8:00–12:00, 16:00–20:00; Di 8:00–12:00, 14:00–18:00; Mi 7:00–12:00, 14:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+72	Stadtbücherei			1153	388			Di, Do, Fr 14:30–18:30; Mi 10:30–16:30; Sa 10:00–13:00; So, Mo zu
+36	Evopad Park			1163	395			Sonnenaufgang–Sonnenuntergang
+0,10	Praxis Dr. Miehe & Dr. Wolff	Obere Grabenstraße 18	Weilheim an der Teck	1152	406	07023 6226	www.miehe-wolff.de
+32	Hebammenpraxis Kugelrund	Fischbachstraße 15	Deggingen	1169	2345	07334 924909	www.hebamme-kugel-rund.de
+60	Schützenverein Reichenbach im Täle			1215	2370
+38	Sportverein Oberböhringen e.V.	Burrenstraße 13	Oberböhringen	1155	2849		www.sv-oberboehringen.de
+55	Golfers Club Bad Überkingen			1205	2869
+67	Dreimännersitz			1199	3068
+45				1168	3149
+39	Michelberghalle	Staubstraße 30	Geislingen an der Steige	1220	3189
+36	Bewegungspark an der Fils			1238	3191
+46				1228	3198
+50	Skatepark Geislingen			1242	3199
+45	5-Valley-Court			1220	3260			Mo–Sa 14:00–21:00; So 14:00–19:00
+45				1191	3380
+45				1206	3390
+44				1202	3396
+39	Daniel-Straub-Realschulhalle			1167	3401
+72	Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen, Bibliothek Geislingen			1219	3404	07331 22 495		Mo–Do 9:00–20:00; Fr 9:00–18:00; Sa 9:00–20:00
+1	Dr. Severin Holl			1214	3405
+45				1166	3405
+73	Musikschule Geislingen			1153	3413
+66	Schatztruhenmuseum			1164	3415
+66	Galerie im Alten Bau			1165	3415			Di–So 14:00–17:00; Mo zu
+66	Museum im Alten Bau			1166	3415			Di–So 15:00–17:00; Mo zu
+80	Gloria Kino Center	Steingrubestraße 7	Geislingen an der Steige	1175	3417	07331 931779	www.gloria-geislingen.de
+44				1218	3420
+23	Dr. med. Beate Grupp			1189	3442			Mo–Fr 8:00–12:00, Mo, Mi 15:00–16:00, Di, Do 15:00–17:00
+67	Lindele			1153	3463
+67	Bismarckfelsen			1247	3501
+63	Vorbereitungsraum			1236	4355
+38,63	Fliegergruppe Geislingen e.V. - Modellflug			1234	4355		www.fliegergruppe-geislingen-modellflug.de
+78	Atelier Fleischmann	Bahnhofstraße 6	Holzmaden	1333	145	07023 742337	http://www.terramata.de
+67	Hörnle			1295	946
+60	Schützengesellschaft Bad Boll 1912 e.V.			1314	1009		http://www.sgbadboll.de
+65	Start Sinneswandel			1344	1033			Immer offen
+65	Traumoase			1327	1040
+65	Klanghölzer			1312	1045			Immer offen
+65	Rote Baumwelt			1327	1048			Immer offen
+46				1296	1171
+40	Freibad Bad Boll			1305	1172	07164 5294
+67	Rottelstein			1330	1814
+67	Aussichtspunkt auf den Gairenhof/Schlat			1269	1959
+67	Haarberg			1259	2361
+67	Dalisberg			1309	2512
+67	Ramsfelsen			1264	2918
+86	Evangelisches Jugendwerk Bezirk Geislingen	Am Karlstollen 9	Geislingen an der Steige	1286	3123
+39	TVA Halle	Filsstraße 51	Geislingen an der Steige	1252	3191	07331 60372	www.tvaltenstadt.de
+29	Mendau Fußpflege			1263	3222	07331 63368		Mo–Fr 8:30–12:00; Mo, Di, Fr 13:30–18:00
+23	Dr. Med. Georg Phleps			1262	3223	07331 95900	www.dr-phleps.de
+1	Dr. Philipp Mezger	Stockstraße 2	Geislingen an der Steige	1261	3225	07331 65286	www.zahnarzt-in-geislingen.de	Mo, Do 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00
+0	Hausarztpraxis U. Schertlin			1262	3225	07331 984870	www.hausarzt-geislingen.de/home.html	Mo–Fr 7:30–12:00, Mo, Di, Do 14:00–18:00
+23	Dr. Stolz			1262	3225	07331 63494	http://www.urologie-geislingen.de	Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 15:00–18:00
+39	Wölkhalle			1275	3238
+78	Rätsche			1275	3257		http://www.raetsche.de
+86	Stadtjugendring Geislingen e.V.	Schlachthausstraße 22	Geislingen an der Steige	1273	3259	07331 61360	sjr-geislingen.de
+40	5-Täler-Bad	Schlachthausstraße 30	Geislingen an der Steige	1281	3274		5-taeler-bad.de/start.html	Mo–Di zu; Mi 8:00–21:30; Do 6:30–20:00; Fr 8:00–20:00; Sa–So 9:00–20:00; Feiertag 9:00–20:00
+40	Wölkbad Freibad/Hallenbad			1274	3279
+46				1268	3289
+54	Minigolf am Wölkbad			1275	3299
+39	Tegelberg Sporthalle	Anton-Ilg-Straße 4	Geislingen an der Steige	1288	3327
+42	Tennishalle	Voßstraße 1	Geislingen an der Steige	1280	3407	07331 65912	www.tv-geislingen.de
+53	Bowling & Kegelcenter	Heidenheimer Straße 87	Geislingen an der Steige	1282	3417	07331 303830	www.bkc-geislingen.de
+60	Schützengesellschaft Geislingen			1348	3421
+22	Helfensteinklinik			1259	3426
+0	fünf täler praxis - Zentrum für Allgemeinmedizin - Praxisgemeinschaft			1261	3435
+66	DRK-Landesmuseum Baden-Württemberg	Heidenheimer Straße 72	Geislingen an der Steige	1272	3451		rotkreuz-landesmuseum.de	Sa [1] 13:00–17:00; So [2] 13:00–17:00
+87	DRK-Ortsverein Geislingen	Heidenheimer Straße 72	Geislingen an der Steige	1275	3452		drk-geislingen.de
+39	Respofit			1302	3479
+67	Anwandfelsen 632 m			1331	3481
+38,42	Tennisverein Geislingen			1289	3517
+39	SC Geislingen			1304	3541
+38	Gaststätte	Jürgen-Klinsmann-Weg 20	Geislingen an der Steige	1309	3568		www.tg-geislingen.de
+39	Stadion der TG Geislingen	Jürgen-Klinsmann-Weg 20	Geislingen an der Steige	1315	3569		www.tg-geislingen.de
+39	TG Geislingen Geschäftsstelle	Jürgen-Klinsmann-Weg 20	Geislingen an der Steige	1311	3571	07331 9611150	www.tg-geislingen.de
+45				1320	3578
+56	Reiterverein Geislingen			1322	3593		http://www.reiterverein-geislingen.de/reitbetrieb/anlage/
+50	Skaterplatz Holzmaden			1383	180
+66	Urweltmuseum Hauff	Aichelberger Straße 90	Holzmaden	1354	284		www.urweltmuseum.de	Di–So 9:00–17:00
+60	Schützengilde Holzmaden 1957 e.V.	Wasen 2	Holzmaden	1396	287
+46				1392	526
+40	MineralTherme Bad Boll			1390	988		rehaklinik-bad-boll.de/therapie-erholung/mineraltherme/
+8	Kurhaus Bad Boll	Am Kurpark 1	Bad Boll	1392	998	07164 81 0	kurhaus-bad-boll.de
+56	Reitclub Badhof Bad Boll e.V.	Gerhard-Heyde-Weg 10	Bad Boll	1422	1005		www.badhof.de
+46				1406	1072
+39	Turnhalle			1411	1074
+86	Jugendhaus Bo	Schulweg 4	Bad Boll	1409	1075		http://jugendhaus-bo.de	Mo 15:00–18:00; Di 14:00–19:00; Mi 15:00–21:00; Do 14:00–19:00; Fr 14:00–22:00
+39	Neue Turnhalle			1416	1084
+1	Zahnarzt Dr. Pelz	Hauptstraße 80	Bad Boll	1409	1155	07164 5062	http://zahnarzt-bad-boll.de	Mo 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Fr 8:00–13:30
+4,10	Dres. Rostan — Kinder- & Jugendmedizin - Innere Medizin			1415	1157
+29	Praxis für Podologie Hand & Fuß Nicoletta Pinar	Klinge 10	Bad Boll	1398	1157	07164 2916		Nach Vereinbarung
+72	Bücherturm			1430	1315
+66	Gralglas Museum			1419	1345
+40	Kneipanlage			1409	1355
+50				1426	1429
+67	Traufzimmer			1363	1559
+67	Fuchseck			1374	1867
+67	Wasserberg			1400	2197
+86	Bürgerhaus	Hafengasse 20	Kuchen	1369	2991
+46				1363	3019
+40	Freibad Kuchen			1367	3026
+39	Bahnhofsturnhalle	Bahnhofstraße 76	Kuchen	1403	3029
+39	Ankenhalle	Jahnstraße 30	Kuchen	1370	3050
+67	Kuhfelsen			1384	3191
+67	Kleiner Himmelsfelsen			1381	3716
+66	Museum im Ursula-Stift			1411	4577		www.museum-gussenstadt.de
+39	Turn- und Festhalle	An der Turnhalle 4	Gerstetten	1416	4619	07323 921063
+74	Vereinsheim Musikerhäusle Ohmden			1497	437
+55	Golf Club Teck e.V.			1520	484
+87	Motorradfreunde Zell u.A			1497	660
+39	Turnhalle	Schulstraße 19	Zell unter Aichelberg	1499	741
+23	Letsch Ronald M.	Göppinger Straße 57	Zell unter Aichelberg	1468	788	07164 909790		Mo, Di, Do, Fr 8:00–11:00, Mo 15:00–18:00, Mi 16:00–19:00, Fr 14:00–17:00
+23	Dr.med. Sabine Wehde			1455	1127	07164 903088		Di–Mi, Fr 8:30–11:30; Do 15:30–17:30; Mo 8:30–17:30
+33	Fitness First	Jurastraße 13	Bad Boll	1458	1135	07164130317	www.fitnessfirst.de/clubs/bad-boll	Mo–Fr 6:00–23:00, Sa, So 8:00–21:00
+56	Stauferhof			1494	1259		stauferhof-duernau.de
+45				1453	1522
+1	Dr. med. Stavenow	Brunnengasse 10	Eschenbach	1521	1745	07161 40081
+60	Schützenverein Eschenbach e.V.			1537	1769		http://www.sv-eschenbach.de
+87	Vereinsheim Schwäbischer Albverein Fils-Gau			1455	2034
+86	Bürgersaal	Hauptstraße 4	Schlat	1527	2055
+39	Turnhalle TV Schlat	Turnhallenstraße 18	Schlat	1526	2090
+39	Hohensteinhalle	Lindenstraße 65	Gingen an der Fils	1527	2876
+51				1516	2879
+67	Klepperfels			1540	3100
+44				1536	3610
+60	Schützenheim Stötten			1527	3738
+1	Zahnarzt Dr. M. Friton	Mörikestraße 72	Heiningen	1640	1400	07161 4875
+61	Waldkönigstüble	Dürnauer Weg 24	Heiningen	1558	1418	07161 945425	http://wks.wk.funpic.de
+0	Hausarzt Marc Lux			1604	1502
+52				1580	1505
+40	Voralbbad	Krautgarten 2	Heiningen	1560	1530	07161 49933		Di 7:00–21:00, Mi 14:00–21:00, Do 8:00–21:00, Fr 14:00–21:00, Sa 10:00–19:00, So 9:00–19:00
+39	Voralbhalle	Krautgarten 1	Heiningen	1559	1537	07161 40917
+24	Physio Plus	Theodor-Engel-Straße 2		1582	1721	071619881770	physioplusweb.de
+36				1637	2777
+52				1632	2786
+24,31	AktiVitas Physiotherapie & Massagen			1554	2807	07162 945590	www.physiotherapie-aktivitas.de	Mo–Do 8:00–19:00; Fr 8:00–12:00
+1	Dr. med. dent. Axel Leutner			1575	2811	07162 8723
+23	Dr. med. Stefan Feyerabend			1560	2815	07162 5757
+72	Ortsbücherei Gingen			1584	2817	07162 9606 45	www.ortsbuecherei-gingen.de	Mo, Fr 15:30–17:30, Mi 16:30–18:30
+24	Physiotherapiezentrum Eger			1577	2819	07162 8069439	www.ptz-gingen.de
+23	Claudia Biese-Schrag			1582	2843	07162 5539
+67	Hohenstein			1589	3028
+67	Maierhalde			1614	3133
+36	Bewegungsparcour Schlierbach			1724	156
+45				1705	167
+1	Zahnarzt Dr. Schramm			1733	191
+38,60	Schützenhaus Lindenhof	Schützenstraße 50	Hattenhofen	1685	608
+67	Lindele			1734	668
+86	Bürgerhaus Farrenstall			1671	713
+0,10	Dr. med. Ralph Mattes	Hauptstraße 34	Hattenhofen	1668	720	07164 5432	www.arztpraxis-mattes.de	Mo–Di, Do–Fr 8:00–12:00, Mo–Di 15:00–17:00, Do 16:00–19:00, Fr 15:00–16:00; nach Vereinbarung; Feiertag zu
+1	Praxis Dr. Hopf			1670	727	07164 5599		Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+45				1677	733
+72	Stadbibliothek Göppingen - Kinderbibliothek	Badstraße 30	Göppingen	1677	1156			Di 14:30–16:30; Fr 14:30–16:30
+23	Dr. med Wulf Rodenbeck (Praxis am Heimbach)	Badstraße 30	Göppingen	1677	1156	07161 49974		Mo–Di 8:00–11:00, 16:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 16:00–19:00; Fr 8:00–13:30
+45				1679	1923
+50				1678	1925
+46				1676	1931
+38,42	Tennisverein Gingen	Grabenstraße 97	Gingen an der Fils	1657	2742	07162 42174	www.tv-gingen.de
+74	Musikverein Gingen	Grabenstraße 95	Gingen an der Fils	1656	2743		http://www.mv-gingen.de
+38,60	Schützenhaus Zimmerstutzengesellschaft Gingen	Fehlwiese 2	Gingen an der Fils	1704	2767		www.zsg-gingen.de	Mi ab 18:00; So 9:30–12:30; Feiertag zu
+39	Seeberghalle Söhnstetten	Turnstraße 2	Steinheim am Albuch	1725	4835
+50				1762	384
+85	Verein für Deutsche Schäferhunde (SV) e.V. Ortsgruppe Albershausen e.V.			1801	547
+66	Naturkundliches Museum	Boller Straße 102	Göppingen	1825	1260	07161 979522	www.goeppingen.de/,Lde/start/Kultur/Naturkundemuseum.html
+66	Jüdisches Museum	Boller Straße 82	Göppingen	1830	1276	07161 6509911	www.edjewnet.de
+56	Reiterhof Rügner	Tintenbachstraße 56	Göppingen	1789	1328		www.reiterhof-ruegner.de
+85	Hundesportverein Göppingen	Iltishofweg 33	Heiningen	1847	1720
+61	Adler	Schlater Straße 10	Göppingen	1850	1869	07161 4018262
+42	Tennishalle Holzheim	Steinstraße 26	Göppingen	1813	1887
+38,43,48,47,52	TSV Waldheim			1768	2047	07161 20812568	www.tsg-eislingen.de/seite/703734/waldheim.html	Di–Sa 9:00–18:00; So, Feiertag 0:11–22:00
+72	Städtische Bücherei	Marktstraße 13	Süßen	1794	2555
+28	Tiefenpsychologie Krähenmann			1817	2590
+0	Praxis Dres. Horn	Bahnhofstraße 17	Süßen	1831	2594		aerzte-am-bahnhof.de	Mo–Di 8:00–11:00, 14:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 14:00–18:00; Fr 8:00–11:00, 14:00–16:00
+40	Hallenbad Süßen			1809	2630		www.suessen.de/home/kultur+und+freizeit/hallenbad.html	Di, Do 6:00–11:00, 16:00–21:00; Mi, Fr 8:00–16:00; Sa, So 10:00–15:00; Mo zu
+39	Bizethalle	Schulstraße 11	Süßen	1810	2633
+33	FITplus	Jahnstraße 57	Süßen	1777	2637		fitplus.de
+54	1. Minigolfclub Süßen			1804	2702
+50				1816	2937
+33	fit+			1844	2967			Mo–So, Feiertag 6:00–23:00
+0	Dr. Mangold Allgemeinmedizin			1842	3048			Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 18:00–20:00; Do 8:30–12:00, 17:00–19:00
+0	Dr. Barth Allgemeinmedizin			1849	3118
+60	Schützengesellschaft 1560 e.V., Donzdorf	In der Pfaffenhalde 3	Donzdorf	1822	3326
+67	Rötelsteine			1773	3376
+72	Bibliothek Im Kronenhof	Hauptstraße 98/1	Böhmenkirch	1843	4330
+60	Schützenverein HUBERTUS e.V. Böhmenkirch	Benzenhauser Teich 2	Böhmenkirch	1760	4476
+55	Disc Golf Kurs Söhnstetten			1760	4856
+24,31	Spürbar Massagen	Kirchstraße 14	Albershausen	1922	640
+72	Ortsbücherei Albershausen	Kirchstraße 6	Albershausen	1918	644
+38	Skizunft Uhingen			1872	831
+39	Filseckhalle	Holbeinstraße 28	Uhingen	1876	866
+67	Sparwieser Seniorenschaukel			1903	913
+0,10	Internistische Praxis Jebenhausen	Vorderer Berg 10	Göppingen	1875	1288			Mo 7:30–12:00, 13:00–18:00; Di 7:30–12:00, 15:30–19:00; Mi 7:30–12:00, 15:00–18:00; Do 7:00–12:00; Fr 7:30–12:00, 13:00–16:00
+24	Praxis für Physiotherapie Baumann	Vorderer Berg 10	Göppingen	1874	1291	07161 12455
+23	Dr. med. Tatzel	Herdweg 18	Göppingen	1875	1305	07161 49021
+1	Zahnarzt Dr. Frey	Herdweg 29	Göppingen	1864	1314	07161 41557
+40	Waldeckbad			1906	1362
+45				1860	1409
+36				1925	1454
+45				1924	1455
+19,3,1	Ärztehaus			1915	1517
+36				1894	1704
+40	Freibad Göppingen	Ulmer Straße 50	Göppingen	1950	1705	07161 6101650	freibad-goeppingen.de
+46				1941	1708
+46				1851	1714
+33	NIPPON FITNESS GmbH	Heilbronner Straße 12	Göppingen	1943	1823	07161 686810	nippon-fitness.de	Apr–Sep: Mo–Fr 8:00–22:30, Sa–So 9:00–16:00; Okt–März: Mo–Fr 8:00–22:30, Sa–So 9:00–18:00
+66	Milchhäusle	Eislinger Straße 10/1	Göppingen	1863	1895
+40	Freibad			1897	1925
+49	NICE to Move - Boulderhalle Eislingen	Kornbergstraße 6	Eislingen/Fils	1949	1927		boulderhalle-eislingen.de	Mo–Fr 14:00–22:00; Sa, So 10:00–20:00
+46				1898	1934
+39	KSG Eislingen	Albstraße 69	Eislingen/Fils	1918	1955		ksg-eislingen.de
+73	Städtische Musikschule Eislingen	Rückertstraße 2	Eislingen/Fils	1899	2042	07161 804271	www.eislingen.de/musikschule
+33	Functional Strength Club	Stuttgarter Straße 16	Eislingen/Fils	1944	2046	0177 4145413	www.functional-strength.club
+19	Praxis Dr. med. Beata Olejnik-Kurz	Stuttgarter Str. 1	Eislingen/Fils	1941	2053		www.chirurgie-eislingen.de	Mo 7:30–11:00, 13:30–17:00; Di 7:30–11:00, 13:15–16:00; Mi 7:30–11:30, 13:30–17:00, Do 7:30–11:00; Fr 7:30–11:00, 12:00–13:00; Feiertag zu
+6	Dres. med. Kienhöfer	Stuttgarter Str. 1	Eislingen/Fils	1941	2053		www.praxis-kienhoefer.de	Mo–Mi 7:30–11:30, 14:00–17:00; Do 7:30–11:30; Fr 7:30–10:30; Feiertag zu
+40	Hallenbad	Scheerstraße 15	Eislingen/Fils	1928	2062	07161 984530	www.eislingen.de/ceasy/modules/cms/main.php5?cPageId=86	Di, Mi 9:00–21:00; Do 9:00–18:00; Fr 12:30–21:00; Sa 9:00–17:00; So 8:30–13:00
+1	Dr. Bühler & Kollegen	Hauptstraße 4	Eislingen/Fils	1947	2064	07161 814347	www.bruecken-apotheke-eislingen.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+42	TC Blau-Weiß Eislingen e.V.			1877	2199
+39	Sportzentrum Eichenbach			1875	2211
+1	Zahnarztpraxis Dr.M.Porsche & H. Schällig	Schulstraße 10	Salach	1912	2399	07162 5180
+24	Dietmar Ruff	Hauptstraße 92	Salach	1937	2402	07162 944066	www.physiotherapie-ruff.de
+40	Schachenmayr-Freibad			1949	2456		www.salach.de/de/Freizeit+Gastronomie/Schachenmayr-Freibad/Unser-Freibad
+44				1943	2458
+39	Staufeneckhalle	Staufenecker Straße 42	Salach	1934	2476
+39	Lautertalhalle	Süßener Straße 20	Donzdorf	1871	2950
+46				1885	2978
+40	Freibad Donzdorf			1880	2990		www.mamilade.de/freibad/donzdorf/2006620-donzdorf_freibad.html
+1	Dr. Drechsel			1857	3054
+8	Deinfelder Orthopädie			1868	3074
+72	Stadtbücherei Donzdorf	Hauptstraße 44	Donzdorf	1863	3081			Mo 15:00–18:00; Di 10:00–12:00, 15:00–18:00; Mi 15:00–19:00; Do 15:00–18:00; Fr 10:00–12:00
+23	Dr. Roth Innere Krankheiten			1872	3104
+39	TC Donzdorf	An der Rindsteig 1	Donzdorf	1937	3245		www.tc-donzdorf.de
+67	Messelstein			1910	3315
+39	Alb-Sporthalle	Jahnstraße 10	Böhmenkirch	1865	4264
+45				1858	4269
+86	Bürgerhaus Ebersbach-Weiler	Weiler Straße 35	Ebersbach an der Fils	2041	64
+36				1952	509
+44				1951	510
+38,42	TC Albershausen e.V.			1960	516
+38,60	Schützenkameradschaft			1991	656		www.sk-albershausen.de
+48	Schulturnhalle	Schulstraße 33	Albershausen	1963	666
+44				1956	672
+74	Musikverein Frohsinn Albershausen e.V.	Uhinger Straße 54	Albershausen	1955	685	0716132212	www.mv-albershausen.de
+1		Uhinger Straße 70	Albershausen	1974	697
+31	Masagepraxis Willi Kälberer	Stuttgarter Straße 35	Uhingen	2048	814	07161 37176
+24,26	Ergotherapie			2046	825	07161 9874555
+0	Hausarztzentrum Uhingen	Stuttgarter Straße 9	Uhingen	2047	838	07161 32107	doc-da.com/praxen/doc-da-hausarztzentrum-uhingen/
+86	Jugendhaus			2049	857		www.uhingen.de/jugendhaus
+40	Schwimmsportzentrum Achim Gall			2046	886		www.schwimmsport-zentrum.de
+67	Uhinger Aussicht			1996	945
+67	Panoramablick			2001	1049
+60	Schützenverein Faurndau 1927 e.V.			2016	1119		www.schuetzenverein-faurndau.de
+38,41	Fußballverein "Vorwärts" Faurndau e.V.			2037	1258
+85	Verein der Hundefreunde	Beim Ödegarten 6	Göppingen	2027	1300
+39	Sporthallen Berufsschulzentrum	Christian-Grüninger-Straße 12	Göppingen	2032	1318
+22	Christophsbad	Faurndauer Straße 6-28	Göppingen	2005	1441	07161 601 0	christophsbad.de
+33,34	Yogalove			2040	1483		www.yogalove-neuemitte.de
+20	Radiologie am Schillerplatz			2035	1483
+1,2	M. + D. Dannenbaum			2037	1492	07161 77230	www.zahnspange-dannenbaum.de
+6	Hans Hettesheimer			2038	1499	07161 959395	augenarztpraxis-am-schillerplatz.de
+66	Schönhengster Heimatmuseum			2035	1501		http://www.schoenhengstgau.eu/verein/	Mo–Fr 8:00–12:00
+66	Museum im Storchen	Wühlestraße 36	Göppingen	2029	1504		www.goeppingen.de/,Lde/start/Kultur/Museum+im+Storchen.html	Di–Sa 13:00–17:00; So 11:00–17:00
+39	ZAR Göppingen Zentrum für ambulante Rehabilitation			2010	1506		zar.de
+87	Kreisbehindertenring Göppingen	Kirchstraße 31	Göppingen	2044	1519		www.kreisbehindertenring-goeppingen.de
+6	Augenarzt Dr. med. Christian Frey	Marktstraße 14	Göppingen	2023	1530		www.drmedfrey.de	Mo–Do 8:00–12:00, 15:00–18:00; Feiertag, So zu
+6	Dr. med. Stefan Moldaschel	Marktstraße 16	Göppingen	2024	1533	07161 684490	www.augenarzt-goeppingen.eu	Mo–Fr 8:30–11:00, Mo, Mi, Do 14:00–16:00
+4	Kinder- und Jugendarztpraxis Dr. med. Kai Berg	Marktstraße 16	Göppingen	2024	1533	0716152048		Mo–Mi, Fr 8:00–12:00, 14:30–18:00; Do 8:00–12:00
+66	Friederike-Wackler-Museum			2001	1539		www.friederike-wackler-museum.de
+39	Freihof-Turnhalle			2046	1539
+75	Tanzschule Bartholomay			2030	1550	07161 77727	www.ts-bartholomay.de
+72	Stadtbibliothek	Kornhausplatz 1	Göppingen	2033	1552		stadtbibliothek.goeppingen.de	Di–Fr 10:00–19:00; Sa 10:00–13:00
+3	Frauenarztpraxis Dr. med. Elisabeth Deberding	Marktstraße 25	Göppingen	2046	1552		deberding.com
+33,69	Jumpers			2042	1553
+7	HNO-Praxis Dr. Jozsef Peszleg	Marktstraße 25	Göppingen	2047	1553	07161 9879477	goeppingen-hno.de	Mo 14:00–17:30; Di 8:00–12:00, 14:00–17:30; Mi–Fr 7:30–12:30; Sa, So, Feiertag zu
+72	Hochschulbibliothek Göppingen			1969	1557	07161 679 1191	www.hs-esslingen.de/hochschule/service/bibliotheken/	Mo–Do 9:00–16:00
+31	Miko traditionelle Thaimassage	Bleichstraße 6		2018	1562
+80	Staufen-Movieplex	Poststraße 36	Göppingen	2025	1563	07161 73620	www.staufen-movieplex.de
+1	Dr. Med. Dent. Klaus Vollmer			2021	1568
+33	TopFit	Poststraße 22-24		2022	1582		www.topfit.fitness/goeppingen-poststrasse/	Immer offen
+77	Volkshochschule Göppingen	Mörikestraße 16	Göppingen	2039	1589	07161 650800	www.vhs-goeppingen.de
+52				2049	1591
+78	Altes E-Werk	Mörikestraße 18	Göppingen	2044	1591		www.odeon-goeppingen.de
+23	Dr. Med. Hans-Peter Weiss	Poststraße 14A		2020	1595	07161 684747		Mo 14:00–17:00; Di, Mi 9:00–12:00, 14:00–17:00; Do 9:00–12:00, 14:00–16:45
+50	Skateranlage | Ort der Vielfalt			2043	1600
+44				2011	1602
+33	Fitness First			2039	1634
+36				2031	1686
+61	Billard Sport-Center	Maybachstraße 19	Göppingen	1976	1689		http://www.xn--bsc-gppingen-8ib.de	Mo 18:00–1:00, Di–Do 17:00–1:00, Fr–Sa 17:00–3:00, So 16:00–1:00
+87	Haus Linde e.V.	Brückenstraße 40	Göppingen	1990	1691		www.linde-gp.de/unsere-hilfen/aufnahmehaus
+40	Göppingen, HoGy-Bad			2038	1693
+39	Schulsporthalle			2041	1697
+24	Physioconcept	Rembrandtstraße 27	Göppingen	2048	1708	07161 8087790	physioconcept-gp.de
+33	TopFit	Esslinger Straße 1		1972	1779	07161 6539460	www.topfit.fitness/goeppingen-esslinger-strasse/	Mo–Fr 6:00–0:00; Sa–So 9:00–21:00
+67	Landschaftspark Fils: Filsbalkon/Am Filswehr			1995	1809
+33	NICE Fitness & Spa			1974	1924
+33	Gympanzee	Kornbergstraße 4-6	Eislingen/Fils	1951	1928	07161 9873142	www.gympanzee.de
+33	Fitness Forum Eislingen	Stuttgarter Straße 122	Eislingen/Fils	1963	1938	07161 814836	www.fitness-forum-eislingen.de
+44				1957	1978
+36				1959	1978
+52				1960	1982
+39	TSG 1873 Eislingen e.V.	Weingartenstraße 93	Eislingen/Fils	2008	1993	07161 984600	www.tsg-eislingen.de
+86	Treff im Löwen	Bahnhofstraße 9	Eislingen/Fils	1954	2057
+3	Frauenärztin Dr.Bauer	Schlossplatz 5	Eislingen/Fils	1974	2060	07161 88595		Mo 8:00–12:00, 14:00–17:00; Di–Mi 8:00–13:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+24	Physiomed	Schlossplatz 5	Eislingen/Fils	1973	2060	07161 6515480	physiomed-eislingen.de	Mo–Fr 8:00–20:00; Sa 9:00–13:00
+0	Gemeinschaftspraxis Höpfner, Schelian, Bachmaier	Schlossplatz 5	Eislingen/Fils	1974	2060	07161 815452	www.hausarzt-eislingen.de	Mo 7:00–11:30, 14:30–16:30; Di 8:00–11:30, 16:00–20:00; Mi 8:00–11:30, 16:00–18:00; Do 7:00–11:30; Fr 8:00–11:30, 16:00–18:00
+26,24	Praxis Schleicher - Krankengymnastik und Ergotherapie	Hauptstraße 39	Eislingen/Fils	1983	2064	07161 88480		Mo–Do 7:00–20:00; Fr 7:00–13:00
+61	Bistro Scheuer	Ebertstraße 22b	Eislingen/Fils	2002	2068	07161 83344
+72	Stadtbücherei	Schlossplatz 2	Eislingen/Fils	1967	2068	07161 804 275	www.eislingen.de/de/Freizeit-Kultur/Lernen-Lesen/Stadtbuecherei	Mo zu; Di 15:00–19:00; Mi 10:00–12:00, 14:00–17:00; Do 15:00–19:00; Fr 10:00–12:00, 14:00–17:00; Sa 10:00–13:00
+86	Jugendhaus "Talx"	Schloss-Straße 4	Eislingen/Fils	1969	2074		http://www.jugendhaus-talx.de
+50				1968	2076
+23	Alisa Ambulanter Pflegedienst GmbH	Salacher Straße 20	Eislingen/Fils	1980	2086
+73	Musikschule Piano Forte			1978	2095
+53,61	Kronprinz	Kronprinzstraße 54	Eislingen/Fils	2005	2100	07161 821702
+45				2004	2200
+39	Sportzentrum Ösch			2001	2201
+55	Golfclub Hohenstaufen			1950	2927
+46,48	TV Weißenstein	Am Sportplatz 8	Lauterstein	2033	3889		tv-weissenstein.de
+40	Freibad Lauterstein			2007	3988
+46				2008	3997
+60	Schießhaus			2012	4028
+1	EGGENWEILER A.	Stuttgarter Straße 35	Ebersbach an der Fils	2143	203	07163 910400
+0	Gemeinschaftspraxis Dr.med.Antje Schühle und Walter Greiner	Hauptstraße 1	Ebersbach an der Fils	2142	248	07163 7006		Mo–Fr 8:00–11:00, 16:00–18:00
+31	Nakarin Thai Massage	Kirchheimer Straße 3	Ebersbach an der Fils	2138	250	07163 9089348	nakarinthaimassage.com	Mo–Sa 10:00–20:00; So, Feiertag zu
+26	Ergotherapie im Zentrum	Kirchheimer Straße 5	Ebersbach an der Fils	2136	251	07163 4071487	www.ergotherapie-im-zentrum.de
+3		Hauptstraße 19	Ebersbach an der Fils	2144	265	07163 8288	frau-arizanovic.edan.io	Mo, Fr 9:00–15:30; Di, Mi 9:00–13:00; Do 14:00–19:30
+24	Physio-Fit Massimo Masi	Hauptstraße 21	Ebersbach an der Fils	2144	266	07163 2350
+1	Dr. med. dent. Marcus Schurr	Hauptstraße 21	Ebersbach an der Fils	2144	266	07163 7449
+39	Raichbergsporthalle	Bünzwanger Straße 37	Ebersbach an der Fils	2084	275
+39	Turn- und Festhalle	Friedrichstraße 20	Ebersbach an der Fils	2147	301
+42	TV Uhingen			2135	712		tv-uhingen.de/tennis-tvu
+33	Azzurro			2095	741	07161 9112233	www.azzurro.de
+46				2140	789
+40	Freibad Uhingen			2147	797
+50,51				2098	798
+23	Handke Horst	Stuttgarter Straße 43	Uhingen	2056	807	07161 31055
+23	Dr. med. Martin Henzler	Stuttgarter Straße 49	Uhingen	2061	807	07161 37258		Mo–Do 8:00–11:30, 15:00–17:30; Fr 8:00–11:30; Feiertag zu
+24	Physio Filstal			2051	821
+66	Heimatmuseum im Berchtoldshof			2053	836	07161 50318 0	www.uhingen.de/,Lde/start/kirchen_+bildung_+kultur/heimatmuseum+berchtoldshof.html	1. So im Monat 10:30–13:00
+72	Bücherei im Berchtoldshof	Friedrichstraße 2	Uhingen	2055	837			Di, Do 15:00–19:00; Mi 10:00–15:00; Sa 9:30–12:30
+1	Zahnheilkunde am Haldenberg	Haldenbergstraße 1	Uhingen	2096	843		http://www.zahnheilkunde-am-haldenberg.de	Mo, Do 8:00–16:00; Di–Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+78	Uditorium	Ulmer Straße 7	Uhingen	2059	845	07161 9380 127	www.uditorium.de
+23	Dimitr-Alexander Jontschew			2080	845	07161 933370		Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+6	Michaela Koitzsch & Valerica Prostean			2079	845	07161 31061		Mo, Di 8:00–12:00, 14:00–17:30; Mi 8:00–12:00, 14:00–18:30; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00; Feiertag zu
+23	Hans-Jürgen Sonnenfroh	Schorndorfer Straße 2	Uhingen	2067	846	07161 9388313
+33	Fitness First	Bahnhofstraße 10	Uhingen	2079	847	07161 5070030	www.fitnessfirst.de
+31	Roll in	Schorndorfer Straße 2	Uhingen	2067	848	07161 812057
+23	Manuel Magistro	Ulmer Straße 13	Uhingen	2068	850	07161 930100	www.praxisweilerhof.de	Mo 8:00–12:00, 15:00–19:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+23	Michael Ihli	Ulmer Straße 13	Uhingen	2068	850	07161 930100
+23	Bernhard Hammer	Ulmer Straße 13	Uhingen	2068	851	07161 32696		Mo–Fr 8:00–12:00, 15:00–17:00; Do 8:00–12:00; Feiertag zu
+31	Kinnaree			2067	853	07161 9833544	www.kinnaree-thai-massage.de
+45				2127	855
+23	Christina und Hansjörg Bohn	Poststraße 8	Uhingen	2075	856	07161 37379		Mo, Di 8:30–11:30, 15:30–18:00; Mi 8:30–11:30; Do 8:30–11:30, 15:00–18:30; Fr 8:00–15:30; Feiertag zu
+27	Kruckenberg			2074	858	07161 9457095
+23	Astrid Erhard & Kathrin Meyer			2073	859	07161 32444	www.kinderarzt-uhingen.de	Mo–Do 8:30–11:30, Mo, Di, Do 14:00–17:00; Fr 8:30–15:00; Feiertag zu
+1	Alexander Baku & Christine Kaiser-Baku			2073	859	07161 31104
+24	P+F Ende			2073	860	07162 97 62 257
+24	Schempp & Magerl			2090	863			Mo–Do 7:00–20:00; Fr 7:00–12:00
+40	Haldenberg-Sporthalle	Panoramastraße 10	Uhingen	2123	872	07161 9387140
+86	CVJM Uhingen			2142	899		cvjm-uhingen.de
+44	TTC Uhingen 1962 e. V.			2061	908		ttc-uhingen.de
+42	Tennis-Verein Faurndau			2145	1032
+38,42	Vereinsheim TCF	Opelstraße 60	Göppingen	2143	1036
+38	Vereinsheim FSV Uhingen	Römerstraße 99	Uhingen	2058	1060
+39	Turn- und Festhalle Turnverein Faurndau 1883 eV			2089	1133
+41,45,48	Sportplatz Faurndau			2096	1140
+24	Ingrid Laukemper-Bader		Göppingen	2067	1160
+29	Kosmetikstudio Zauberelfe			2102	1161			Termine nach Vereinbarung
+0	Hausärztliche Gemeinschaftspraxis Faurndau	Hintere Mühlstraße 2	Göppingen	2085	1162		www.xn--hausrztliche-gemeinschaftspraxis-faurndau-epd.de/wordpress/
+38,82	Schachverein Faurndau e.V.			2074	1164		www.svfaurndau.schachvereine.de	Fr 19:00–21:00
+0,10	Bernadett Vinczi	Stiftstraße 10	Göppingen	2070	1165	07161 24899	praxis-faurndau.de
+44				2074	1166
+1	Franziska Israel	Rathausstraße 6	Göppingen	2096	1175
+24	Beatrice Schurr		Göppingen	2096	1183
+24	aktiv MED		Göppingen	2110	1185		www.aktivmed-physiotherapie.de
+31	Bua Buddha			2106	1195		www.buabuddha.de
+67	Faurndauer Linde			2061	1246
+81	Schafferei - Offene Werkstatt Göppingen e.V.	Hermannstraße 4	Göppingen	2060	1400		schafferei.org	1. und 3. Mi im Monat ab 19:00
+66	Märklineum	Reuschstraße 6	Göppingen	2069	1411	07161 608289	www.maerklineum.de	Di–So 10:00–18:00
+38,39	EWS Arena (Hohenstaufenhalle)	Nördliche Ringstraße 87	Göppingen	2107	1480		ews-arena.de
+40	Barbarossa-Thermen	Lorcher Straße 44	Göppingen	2095	1487	07161 6101 630	barbarossa-thermen.de	Mo 6:30–16:00; Di 6:30–18:30; Mi–So, Feiertag 6:30–22:00
+64	Tierpark Göppingen	Schickhardtstraße 25	Göppingen	2148	1490	07161 25760	www.tierpark-goeppingen.de	Nov–Jan: Mo–So, Feiertag 10:00–17:00; Feb–März: Mo–So, Feiertag 10:00–18:00; Apr–Okt: Mo–So, Feiertag 10:00–19:00
+2	Dr. Hans-Joachim Schwarz Praxis für Kieferorthopädie	Nördliche Ringstraße 51	Göppingen	2098	1539
+75	Tanzschule Schwehr	Nördliche Ringstraße 47	Göppingen	2096	1549
+77	Volkshochschule (Räumlichkeiten der VHS)	Marstallstraße	Göppingen	2101	1558
+78	Kunsthalle	Marstallstraße 55	Göppingen	2101	1561		www.kunsthalle-goeppingen.de
+7	HNO-Praxis Dr. Erwin Münch	Wolfstraße 10	Göppingen	2096	1601	07161 4049222	hno-muench.de	Mo zu; Di 8:00–13:00; Mi 8:00–12:00; Do 8:00–12:00; Fr–So zu; Feiertag zu
+23	DOC-da! am Nordring	Nördliche Ringstraße 3	Göppingen	2088	1608
+44				2054	1649
+45				2054	1654
+49	GriP Kletterzentrum	John-F.-Kennedy-Straße 3	Göppingen	2092	1751		www.dav-gp.de/grip-kletterzentrum	Mo, Mi, Fr 13:00–22:30; Di, Do 9:00–22:30; Sa–So 10:00–20:00; Feiertag 10:00–22:00
+39	Behinderten-Sportgemeinschaft Göppingen 1952 e.V.	John-F.-Kennedy-Straße 9	Göppingen	2098	1762	07332 5409	www.reha-bsg.de
+45				2148	1818
+55	Golfclub Göppingen			2071	1886	07161 96414 0	http://www.golf-gp.de
+33	In Shape	Manfred-Wörner-Straße 109	Göppingen	2135	1894		www.inshape.de
+78	Fabrik für Kunst und Kultur e.V.	Karl-Frasch-Straße 29	Göppingen	2143	1895		www.fabrikev.de
+45				2103	2140
+60	Schützenhaus Eislingen	Im Brenntenholz 4	Eislingen/Fils	2094	2190		sgi-eislingen.de	Mi 18:00–22:00
+56	Waldenhof Reitstall			2137	2583	07162 29886
+46	Markus-Rehm-Halle	Dobelstraße 20	Donzdorf	2130	2959
+46				2137	2973
+39	Kreuzberghalle	Donzdorfer Straße 3	Lauterstein	2083	3553
+56	Wanderreitstation "Im Heges"			2127	3850		www.wanderreiten-schwaebische-alb.de
+67	Aussichtspunkt Städtlesblick			2055	3893
+66	Alte Post	Martinstraße 10	Ebersbach an der Fils	2151	208		www.ebersbach.de/museum.html	Di 14:00–18:00; So 14:00–17:00; Feiertag zu
+72	Stadtbibliothek	Kirchbergstraße 2	Ebersbach an der Fils	2155	212	07163 161160	http://www.ebersbach.de/stadtbibliothek.html	Do 15:00–18:00; Sa 9:00–13:00; Fr 9:00–13:00, 15:00–19:00
+56	Reittherapieanlage Sonnenhof Ebersbach			2221	235	0172 6257657	http://www.sonnenhof-ebersbach.de
+73	Musikschule Ebersbach	Fritz-Kauffmann-Straße 4	Ebersbach an der Fils	2150	248		www.musikschule-ebersbach.de
+0	Dr.med. Elisabeth Hock Fachärztin f. Allgemeinmedizin	Blumenstraße 10	Ebersbach an der Fils	2162	248	07163 35 11
+1	Gabriele Kohler-Hüttenberger	Im Tiefentobel 62	Ebersbach an der Fils	2224	253	07163 929444
+26	Ergotherapie Groh	Im Tiefentobel 17	Ebersbach an der Fils	2221	260	07163 533715
+0	Hausarztpraxis Patrick Brandenburger und Meike Haiplik	Bahnhofstraße 12	Ebersbach an der Fils	2152	266	07163 4681	www.hausarztpraxis-ebersbach.de	Mo 8:00–11:00 n.V.; Di–Mi 8:00–11:00, 15:00–18:00; Do n.V.; Fr 8:00–11:00, 15:00–18:00
+39	Hardtschulsporthalle			2193	287
+39	Sporthalle Hardtschule	Zeppelinstraße 5	Ebersbach an der Fils	2198	294
+44				2199	296
+46				2199	302
+33	Fitness and Go!	Hauptstraße 75	Ebersbach an der Fils	2168	327		fitnessandgo.de
+28	Cornelia Sommer-Zabel	Landhausstraße 11/1	Ebersbach an der Fils	2193	337	07163 9955171	www.psychotherapie-sommerzabel.de
+40,45,46	Waldhöhenfreibad	Dickneweg 33	Ebersbach an der Fils	2217	344
+24	Esencial	Landhausstraße 3	Ebersbach an der Fils	2194	349	07163 1550390	esencial-praxis.de
+46				2223	355
+79	Theaterscheuer	Fabrikstraße 5	Ebersbach an der Fils	2161	369	07163 94110	theaterscheuer.com
+66	Museum Patina	Hauptstraße 52-54		2168	379	017615557463	museum-patina.de
+39	Sportverein Ebersbach 1910 e.V.			2199	390
+84	Fischereiverein Uhingen e.V.			2159	613	0157 76030561
+23	Dr. Alexander Kaiser	Am Dorfplatz 4	Uhingen	2196	870	07161 34664		Mo 8:00–12:00, 14:30–18:00; Di, Fr 8:00–12:00; Mi 8:00–12:00, 15:30–19:00; Do 8:00–12:00, 13:00–16:00
+38,42	Vereinsheim TC Uhingen			2152	880		www.tc-uhingen.de
+39	Turnhalle TGV Holzhausen	Fichtenstraße 3	Uhingen	2209	895
+67	Wangener Linde			2238	1208
+44				2153	1253
+39	Lindach			2225	1361
+1	Hedda Schmid			2155	1447
+39	Turn- und Festhalle Bartenbach	Lerchenberger Straße 20	Göppingen	2233	1543			Nach Vereinbarung
+46				2248	1671
+60	SGi Bartenbach - Schützenhaus			2244	1692
+45				2153	1807
+44				2152	1809
+38	DJK Vereinsheim am Bürgerhölzle		Göppingen	2157	1815	07161 27587	djk-gp.de
+39	DJK-Sportplatz			2159	1819
+39	Degenfeld-Schanzen			2236	3674
+39	Kalte-Feld-Schanze K75			2238	3678
+39	Winterhalder-Schanze K88			2230	3749
+48	Turnverein Diegelsberg			2309	495		tv-diegelsberg.de
+87	Vereinsheim	Wiesenstraße 2/1	Uhingen	2256	597
+31,34,33	Samyalaya	Nassachtalstraße 74	Uhingen	2262	607	07163 533 444	www.samyalaya.de
+39	Forstberghalle	Schorndorfer Straße 44	Wangen	2303	1034
+44				2302	1039
+24	Physio-Vital Hofmann	Hauptstraße 35	Wangen	2267	1084	07161 6390150	http://www.physio-vital-hofmann.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00, 13:00–16:00
+1	Thomas Schleihauf	Hauptstraße 38	Wangen	2265	1090	07161 929399
+0	Andreas Bruder	Pfarrberg 3	Wangen	2297	1110	07161 8083902		Mo–Fr 8:00–11:00; Mo, Di 15:00–18:00; Do 16:00–19:00
+72	Ortsbücherei Wangen	Hauptstraße	Wangen	2311	1164
+44	TVR Turnhalle	Hallenstraße 9	Rechberghausen	2315	1403
+0	Gemeinschaftspraxis Mehner & Jäckel			2330	1415	07161 953550	www.praxis-rechberghausen.de
+24	Schweizer und Voß			2277	1418	07161 9866566	schweizer-und-voss.de	Nach Vereinbarung
+1	3H - A.Hantes R. Hantes R. Heinzelmann			2278	1419
+72	Schloßmarkt Bücherei	Schloßmarkt 5	Rechberghausen	2324	1419		http://www.schlossmarktbuecherei.de	Di–Fr 14:00–17:00; Mi 15:00–19:00; Sa 17:30–18:30; So 10:00–11:00
+79	Theater im Bahnhof	Bahnhofstraße 30	Rechberghausen	2280	1420
+23	Mutschler			2325	1423
+3	Rogg Frauenarzt			2325	1424
+74	1. Musikverein Rechberghausen e.V.	Im Töbele 3	Rechberghausen	2302	1480
+45				2283	1486
+46				2277	1496
+36				2323	1496
+67	Aussichtsturm "Luftikus"			2301	1524
+84	1. Fischereiverein Ottenbach e.V.			2279	2431		fischereiverein-ottenbach.de
+64	Streichelzoo			2276	2713
+56	Pass- / Töltbahn Schurrenhof			2330	2780
+50				2282	3066
+39	Kaiserberghalle	Schillerstraße 20	Waldstetten	2284	3071
+72	Bücherei Wißgoldingen			2309	3122		se-unterm-hohenrechberg.de/b%C3%BCcherei-245.html	Di 16:00–18:00
+67	Christentalfels			2303	3450
+44				2374	104
+44				2387	1058
+44				2355	1521
+38,42	Tennisclub Rechberghausen-Birenbach	Krettenbachweg 10	Rechberghausen	2445	1642
+38,60	Schützenverein Hohenstaufen			2397	2131	07165 509	www.schuetzenverein-hohenstaufen.de	Mo 16:00–18:00; Mi 18:30–22:00; Fr 17:30–22:00; So 9:30–14:00; Di, Do, Sa, Feiertag zu
+38	TSV Hohenstaufen			2383	2180
+78	Galerie Immig	Kaiserbergsteige 15	Göppingen	2411	2188
+66	Dokumentationsraum für staufische Geschichte	Kaiserbergsteige 22	Göppingen	2418	2190
+56	Hanik Ranch			2442	2793		www.hanik-ranch.de
+40	Lehrschwimmbad Börtlingen			2538	1367		www.boertlingen.de/lehrschwimmbad.html
+0	Franz-Josef Müller (Allgemeinmedizin)	Hauptstraße 13/1	Birenbach	2472	1615
+24	Physiotherapie & Pilates Kieß	Hauptstraße 13	Birenbach	2473	1616	07161 2900761	www.physiokiess.de
+38	Turnhalle TV Birenbach	Turnhallenweg 10	Birenbach	2451	1664
+39	Sportplatz Im Horb			2478	2215
+44				2465	2220
+73	Musikkapelle Hohenstaufen	Schottengasse 47	Göppingen	2469	2221
+72	Katholische öffentliche Bücherei			2544	2865
+56	Edelhof			2487	3362
+67	Drei-Kaiserberge-Blick			2523	3506
+48	TSV Halle			2498	4861
+72	Gemeindebücherei			2544	4887			Mo, Fr 16:00–18:00
+23	Dr. med. Nicole Hauptmann	Marktwiese 3	Bartholomä	2541	4892
+30	Naturheilpraxis Elisabeth Pfau			2530	4907
+46				2531	4995
+52				2554	160
+39	TSV Baiereck	Köhlerstraße 13	Uhingen	2576	213		http://www.tsvbaiereck-nassach.de
+36				2558	321
+46				2627	739
+60	Schützengilde Adelberg			2608	936
+54	Minigolfplatz Adelberg			2604	972
+0	Hausarztpraxis Schallhorn	Kloster 5	Adelberg	2575	973	07166 2010114	www.hausarztpraxis-schalhorn.de
+66	Klostervilla Adelberg			2575	975
+10	Dr. Leonard van Der Meide	Schorndorfer Straße 2	Adelberg	2620	997
+39	Turn- und Festhalle	Hauptstraße 114	Börtlingen	2588	1330
+60	Schützengilde Wäschenbeuren, DRK Bereitschaft Schurwald	Geißrain 9	Wäschenbeuren	2553	1808
+44				2609	1840
+72	Bibliothek am Rathaus			2598	1856
+33	In Shape Pure Xpress	Lorcher Straße 2		2593	1857		inshape.de
+23	Hohenstaufenpraxis			2600	1894	07172 7046	dr-stefan-vollmer.de
+52				2573	1903
+60	Schützenverein Metlangen-Reitprechts			2626	2688		http://www.schuetzenverein-metlangen-reitprechts.de
+60	Schützenhaus Rechberg			2555	2748
+66	Heimatmuseum	Hauptstraße 56	Waldstetten	2624	3210	07171 1042296	www.museum-waldstetten.de	1. So im Monat 14:00–17:00; 3. So im Monat 14:00–17:00; Mo–Sa und auf Anfrage, Führungen nach Vereinbarung
+45				2644	3243
+40	Freibad Waldstetten	Freibadweg 7	Waldstetten	2606	3268	07171 44670	waldstetten.de	Mai–Aug: 9:00–20:00; Sep: 9:00–19:00
+46				2608	3277
+60	Schützenverein Waldstetten e.V.			2576	3307		http://www.schuetzenverein-waldstetten.de
+40	Allwetterbad Schlichten	Baierecker Straße 25	Schorndorf	2694	39		baederbetriebe.stadtwerke-schorndorf.de/freibaeder/allwetterbad-schlichten/
+44				2697	41
+39	Sporthalle	Rathausstraße 36	Schorndorf	2691	42
+45				2679	75
+38,46,43,34	BSC Oberberken			2742	565
+52				2713	572
+87	Heimatverein Breech e.V.	Steigäcker 2	Börtlingen	2721	1242
+67	Reinhold-Maier-Turm			2712	1413		www.boertlingen.de/reinhold-maier-turm.html	Immer offen
+60	Schützenhaus Straßdorf	Am Gießbach 1	Schwäbisch Gmünd	2720	2865		sv-strassdorf-1897.de
+38,60	Clubhaus Bogensportclub Straßdorf e.V.			2688	2944		http://www.bsc-strassdorf.de
+31	Thai Lotus Massage	Auf der Höhe 15	Schwäbisch Gmünd	2710	2952		thai-lotus-massage.de	Mo–Fr 10:00–20:00; Sa 10:00–15:00
+1	Dr. med. dent. Tobias	Am Bahndamm 10	Schwäbisch Gmünd	2746	2968		www.zahnarzt-tobias.de
+56	Reitstall am Tobel	Alemannenstraße 120	Schwäbisch Gmünd	2702	3016		www.reitstall-am-tobel.de
+44				2689	3113
+51	Stuifen-Bikepark			2696	3119		www.tsgv-waldstetten.de/bikepark
+38,41	TSGV Waldstetten 1847 e. V.	Brunnengasse 41	Waldstetten	2691	3129		www.tsgv-fussball.de
+41,48,51	Auf der Höhe			2694	3131
+45				2698	3132
+39	Schwarzhorn-Sporthalle	Brunnengasse 34	Waldstetten	2706	3156
+39	Stuifenhalle	Brunnengasse 30	Waldstetten	2693	3166
+40	Hallenbad Waldstetten			2691	3169	07171 42743	waldstetten.de	Sep–Mai: Di 9:00–11:00, 17:00–21:00, Mi 15:00–20:00, Do 17:00–20:00, Fr 9:00–11:00, 17:00–20:00, Sa 8:00–12:00; So, Mo zu
+44				2685	3175
+73	Musikschule Waldstetten			2670	3202	0717 144 941	www.musikschule-waldstetten.de/startseite
+72	Bücherei Waldstetten			2669	3206		se-unterm-hohenrechberg.de/buecherei.html	Mo, Mi 16:00–18:00
+52				2673	3212
+36				2675	3214
+24	Physiotherapie Hollas	Gmünder Straße 15	Waldstetten	2673	3220
+42	Tennisclub Waldstetten e.V. 1976	Wolfsgasse	Waldstetten	2657	3339	0717144889	tc-waldstetten.de
+37	Waldsauna Waldstetten			2718	3347	07171 499029	waldsauna-waldstetten.de	Mo 14:00–21:00; Di–Fr 14:00–22:30; Sa 10:00–22:30; So, Feiertag 10:00–21:00
+39	Soma Sports			2715	3348
+46				2712	3350
+67	Bargauer Horn			2655	4014
+42,43	Tennishalle			2844	1312		http://tennisschule-schmeiler.de
+38,42	Tennisverein Waldhausen 2010 e.V.	Reinhold-Maier-Straße 16	Lorch	2843	1322		http://tv-waldhausen.de
+74	H.H.C. Waldhausen e.V.	Lammgasse 7	Lorch	2837	1369	07172 1849476	hhc-waldhausen.de
+84	Fischerei- und Hegeverein Lorch-Waldhausen e.V.	Narzissenweg 4	Lorch	2841	1399	07544 9497841	fhv-waldhausen.de
+39	TSV Rattenharz			2775	1537
+55	Golfclub Hetzenhof			2802	1907		www.golfclub-hetzenhof.de
+60	Schützenhaus Hölltal	Neidling 8	Schwäbisch Gmünd	2796	2626		www.sv1906.de
+86	Bürgertreff Straßdorf	Einhornstraße 24	Schwäbisch Gmünd	2793	2961
+72	Katholische Bücherei	Pfarrer-Hieber-Platz 1	Schwäbisch Gmünd	2759	2963
+39	Gemeindehalle	Jurastraße 9	Schwäbisch Gmünd	2784	2965
+23	Dr. med. Richard Fath	Marienstraße 23	Schwäbisch Gmünd	2751	2968			Mo 8:00–12:00, 16:00–18:00; Di–Do 8:00–12:00; Fr 8:00–12:00, 16:00–18:00
+39	Römersporthalle	Wallenstraße 29	Schwäbisch Gmünd	2792	2990			Die Halle wird nach Bedarf verwendet und entsprechend auch geöffnet.
+46				2810	3002
+54	simigolf			2841	3396	07171 8090350	http://simigolf-gmuend.de
+67	Hoher Felsen			2784	4036
+67	Ostfels			2832	4226
+60	Schützenverein Lauterburg 1922 e.V.			2784	4740
+39	TSV-Halle	Panoramastraße 10	Essingen	2812	4803		http://www.tsv-lauterburg.com
+50	Skateboardanlage			2795	4808
+44				2829	4840
+46				2950	174
+45				2948	179
+1,2	Fischer-Lokowandt	Rehhaldenweg 58	Schorndorf	2905	305		fischer-lokowandt.de	Mo–Fr 9:00–12:00, 13:00–18:00
+45				2935	316
+39	Sporthalle Grauhalde	Rehhaldenweg 10	Schorndorf	2937	324
+54	Minigolfplatz			2893	342
+86	Christl. Begegnungszentrum Aichenbach	Christian-Friedrich-Werner-Straße 57	Schorndorf	2867	418	07181 5536	http://www.msoe-aichenbach.de/home.htm
+56	Reitanlage Thudium			2883	942
+38,60	Schützenverein Plüderhausen e.V.			2858	986
+38	Skihütte Boppenrain			2864	994
+46				2861	996
+72	Gemeindebücherei	Hauptstraße 33	Plüderhausen	2947	1012			Di, Do 15:00–18:00; Mi 10:00–13:00; Mo 14:00–18:00; Fr 13:00–16:00
+1,23	Dr. Öhlund	Hauptstraße 33	Plüderhausen	2947	1013	07181 833 83	dr-oehlund.de	Mo 8:00–13:00, 14:00–19:00; Di, Do 8:00–18:00; Mi 9:00–13:00, 14:00–18:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+38	SV Plüderhausen e.V.	Brückenstraße 16	Plüderhausen	2929	1018	07181 482688	svpluederhausen.de	Mo–Mi 8:00–12:00; Do 16:00–18:30; nach Vereinbarung
+33	Bestlife Fitness			2947	1022
+31	Bambus Traditionelle Thaimassage	Am Marktplatz 6	Plüderhausen	2939	1027	07181 2022318	www.bambusthaimassage.de	Mo–Fr 11:00–19:00; Sa 10:00–15:00
+79	Theater hinterm Scheuerntor			2942	1028		www.theater-hinterm-scheuerntor.de
+54	Minigolf Seestüble			2856	1087	07181 84617	seestueble.eu/freizeitangebot/minigolf	Di–Fr ab 14:30; Sa–So ab 10:00, 26. Jul–9. Sep Mo ab 14:30
+39	Hohbergsporthalle	Kantstraße 22	Plüderhausen	2899	1098
+49	Kletterturm			2901	1112
+83	Obst- und Gartenbauverein Plüderhausen e.V.			2876	1117
+40,68	Badestelle Plüderhäuser See			2858	1174		www.pluederhausen.de/freizeiteinrichtungen/badestelle-id_198/
+84	Fischereiverein Plüderhausen e.V.			2867	1197		www.fv-p.de
+45				2866	1333
+38,60	Schützengilde Waldhausen 1969 e. V.			2869	1334		http://rk-waldhausen.de	Mi 19:00–23:00; Fr 19:00–23:00
+44				2861	1334
+39	Remstalhalle			2863	1339			Vereine, Schulen und öffentliche Veranstaltungen
+38,41,47,48	TSV Waldhausen 1900 e.V.			2861	1339		tsv-waldhausen.de
+72	Ortsbücherei Waldhausen			2862	1371	07172 22166		Mo–Di 16:00–18:00; Do 9:00–11:00, 16:00–19:00; Feiertag zu
+74	Heimatverein Schafhof-Waldhausen e.V.			2910	1373
+33	yas barry			2887	1378	0174 7368265	yas-barry.com	Nach Vereinbarung
+24	Thera Z			2895	1397	07172 4044	http://thera-z.de	Mo, Mi 7:00–12:30, 14:00–19:00; Di, Do 7:20–19:00; Fr 7:40–12:00, 14:00–18:00; Sa, So, Feiertag zu
+60	Reservisten und Schützenkameradschaft Waldhausen e.V.		Lorch	2944	1448		www.reservistenverband.de/baden-wuerttemberg/waldhausen/
+87	Schwäbischer Albverein e.V. - Ortsgruppe Waldhausen/Rems			2861	1457	07172 914696	waldhausenrems.albverein.eu
+24	Dorothea Medinger Krankengymnastik			2942	2042	07172 3297262	uferstrasse-online.de/physiotherapie_lorch.html	Nach Vereinbarung
+33	Fit & Fun Fitnessstudio			2940	2043	07172 5424	http://fit-fun-lorch.de
+56	Reitsportzentrum in der Krähe	Krähe 5/1	Schwäbisch Gmünd	2862	2569		www.hess-mueller.de
+56	Reit- und Fahrverein Schwäbisch Gmünd e.V.	Neidling 5	Schwäbisch Gmünd	2854	2662		www.rufv-schwaebisch-gmuend.de
+33	Sportcenter Hurricane	Eutighofer Straße 132	Schwäbisch Gmünd	2866	2676
+38	Fliegerheim	Hirschbrunnenweg 33	Schwäbisch Gmünd	2929	2719		flg-gd.de
+40	Gmünder Hallenbad	Goethestraße 47	Schwäbisch Gmünd	2935	2868	07171 9271532	gmuender-baeder.de/gmuender-hallenbad.html	Di 7:30–21:30; Mi 6:30–19:00; Do 7:30–20:30; Fr 9:30–21:30; Sa 9:00–19:00; So 9:00–18:00
+60	Schützengilde 1470 e.V. Schwäbisch Gmünd		Schwäbisch Gmünd	2925	2882			Mi 16:00–19:00; So 10:00–14:00
+2	Dr. Chris Loeffler	Einhornstraße 113	Schwäbisch Gmünd	2859	2981	07171 4309409	www.drloeffler.de
+29	Professionelle Fuß- und Nagelpflege	Einhornstraße 104	Schwäbisch Gmünd	2852	2987	07171 62259
+33	Christof Elser Personal Training	Einhornstraße 120	Schwäbisch Gmünd	2864	2990
+39	Franziskus-Sporthalle	Heugenstraße 5	Schwäbisch Gmünd	2948	2994
+24	rehapoint	Einhornstraße 110/1	Schwäbisch Gmünd	2851	3002	07171 8748748	rehapoint-haag.de	Mo–Do 7:00–20:00; Fr 7:30–17:00; Sa, So, Feiertag zu
+51				2861	3008
+33	AOK Gesundheitszentrum Schwäbisch Gmünd			2930	3027
+3	Dr. med. Thomas Heigel			2931	3027	07171 30431	www.dr-heigel-praxis.de
+32,3	Geburtshaus und Hebammenpraxis Margaritenheim			2933	3034		www.geburtshaus-margaritenheim.de
+6	Augen-Praxis Schwäbisch Gmünd Dr. med. C. Bogdan Dr. med. M. Buxbaum			2933	3035
+4	Gemeinschaftspraxis für Kinder- und Jugendmedizin Dr. Spengler-Gräbner & Dr. Bihler			2931	3037
+23	Haus der Gesundheit Margaritenheim	Weißensteiner Straße 33	Schwäbisch Gmünd	2930	3037		http://www.hdg-gmuend.de
+16	Kinder- und Jugendpsychiatrische Institutsambulanz (PIA)			2930	3041
+20	MRT & NUK Schwäbisch Gmünd	Weißensteiner Straße 33	Schwäbisch Gmünd	2927	3044
+50				2942	3244
+45				2944	3245
+46				2921	3269
+50	Skatepark Schwäbisch Gmünd Bettringen			2855	3271
+39	Sporthalle	Oberbettringer Straße 188	Schwäbisch Gmünd	2915	3274
+46				2868	3277
+44				2926	3335
+1	Dr. Keller			2905	3339
+33	CrossFit	Rheinstraße 21	Schwäbisch Gmünd	2920	3341
+0	Dr. med. Andreas Marius Kamionek			2927	3347
+44				2925	3361
+52				2930	3383
+1,2	Gemeinschaftspraxis Dr. Constance Schwarzkopf-Streit, Dr. Georg Feuerle	Neue Straße 63	Schwäbisch Gmünd	2872	3422	07171 83233	schwarzkopfstreit-feuerle.de
+46				2864	3445
+40	Bettringer Freibad			2863	3452
+39	Uhlandhalle	Wolf-Hirth-Straße 50	Schwäbisch Gmünd	2876	3456
+44				2865	3458
+72	Katholische Öffentliche Bücherei	In der Vorstadt 34	Schwäbisch Gmünd	2903	3461			Do 15:30–17:30
+1	Zahnarzt Tobias			2914	3502	07171 88799		Mo–Fr 7:00–12:30; Mo, Di, Do 14:00–18:00
+87	Vereinsheim Kleintierzuchtverein			2876	3532		kleintierzuechter-gmuend.jimdofree.com/vereine/
+33	Deininger Training	Reutestraße 21	Schwäbisch Gmünd	2929	3593		www.deininger-training.de
+46				2891	3810
+38,41	Vereinsheim FC Bargau	Stauferstraße 60	Schwäbisch Gmünd	2884	3811		www.fcbargau.de
+0	Matthias Michel			2883	3885	07173 6787		Mo–Fr 7:30–11:00, Mo–Di 15:00–18:00, Do–Fr 15:00–18:00
+39	FEIN-Halle	Himmelreichstraße 7	Schwäbisch Gmünd	2875	3909
+45				2864	3921
+52				2854	3924
+83	Vereinsheim			2909	4261	0172 8365685	www.gartenfreunde-schwaebisch-gmuend.de	So 9:00–12:00
+0,10	Gemeinschaftspraxis Dr. med. C. Knodel Dr. med. F. Bessler			2920	4312	07173 929181		Mo–Fr 8:00–12:00, Mo 15:00–19:00, Di 15:00–17:30, Do–Fr 15:00–17:30
+39	Deininger Training			2938	4329		www.deininger-training.de
+66	Haus von Anna Vetter			2884	4339
+10,0	Dr. med. Bernd Hartig			2927	4349	07173 4250		Mo–Fr 8:00–12:00, Mo–Di 15:30–18:00, Do 14:30–17:00
+66	Heimatmuseum			2892	4355
+66	Miedermuseum			2893	4356			Di 9:00–13:00, 15:00–18:30; Mi 9:00–12:00, 15:00–18:00; Do 9:00–12:00; Fr 9:00–12:00, 13:00–17:00; Sa 9:00–13:00; So 14:00–17:00
+66	Historisches Klassenzimmer			2891	4357
+72	Stadtbibliothek	Schloßstraße 9	Heubach	2891	4358	07173 929820	www.heubach.de/,Lde/start/bildung_familie/findus.html	Di 9:00–13:00, 15:00–18:30; Mi 9:00–12:00, 15:00–18:00; Do 9:00–12:00; Fr 9:00–12:00, 13:00–17:00; Sa 9:00–13:00
+73	Kulturhaus Silberwarenfabrik	Hauptstraße 63	Heubach	2880	4360
+52	BC Happy Metal Heubach e.V.			2861	4440
+67	Lärmfels			2898	4453
+60	Schützengesellschaft 1832 e.V. Heubach	Bärenhalde 1	Heubach	2918	4459
+67	Panoramablick auf Essingen			2863	4843
+0	Hausarztpraxis Weiler			2976	17			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–14:00
+44				2955	113
+36				2954	113
+87	Berg- und Wanderfreunde Schorndorf u. Umgebung e.V.	Lortzingstraße 42	Schorndorf	2959	115	07181 44078
+87	DRK-Ortsverein Schorndorf	Lortzingstraße 48	Schorndorf	2960	128		www.drkschorndorf.de
+38,56	Reit- und Fahrverein Schorndorf e.V.	Lortzingstraße 50	Schorndorf	2960	136		reitverein-schorndorf.de
+40,37	Oskar Frech SeeBad	Lortzingstraße 56	Schorndorf	2966	158		baederbetriebe.stadtwerke-schorndorf.de	Mo 10:00–21:00; Di–Do 6:30–21:00; Fr–Sa 8:00–22:00; So, Feiertag 8:00–21:00
+38	Vereinsheim DLRG			2971	166
+42	TC Schorndorf 1902 e.V.			2973	172
+44				2952	173
+42	Tennishalle			2973	188
+80	Traumpalast Schorndorf	Rosenstraße 49	Schorndorf	3047	216	0711 55090770	schorndorf.traumpalast.de	Mo–Do ab 15:30; Fr–So ab 13:30; Feiertag, Schulferien ab 13:30; 28. Jul–9. Sep: ab 14:30
+23	Dr. Martin Heinle			3050	220	07181 21031
+1	Dr. Neli Kelm			3036	220
+31	ByTong Thaimassage	Künkelinstraße 2	Schorndorf	3050	222		http://bytong-thaimassage.de	Mo–Fr 10:30–20:00; Sa 11:00–18:00
+5	Hautzentrum Dr. Pfeifer	Künkelinstraße 4	Schorndorf	3048	223	07181 62970	www.hautzentrum-pfeifer.de	Mo 8:00–12:30, 14:00–17:30; Di 8:00–12:30, 14:00–17:30; Mi 8:00–12:30; Do 8:00–12:30, 14:00–17:30; Fr 8:00–12:30
+39	Fuchshofturnhalle	Silcherstraße 93	Schorndorf	2968	224
+34	Yoga Priya	Werderstraße 25	Schorndorf	3033	227		www.yogaundklang.info
+24	Athera			3032	227
+8	Remstal-Praxis			3031	228		www.remstal-praxis.de	Mo–Di, Do 8:00–12:30, 13:30–17:00; Mi, Fr 8:00–12:30
+24	Heidrun Vorkefeld-Profeta	Künkelinstraße 28	Schorndorf	3036	237
+39	Albert-Schweitzer-Turnhalle	Burgstraße 67	Schorndorf	3026	239
+1	Dr. Michael Schneider & Kollegen	Werderstraße 54/1	Schorndorf	3006	243	07181 252 525	http://zahnarzt-schneider.de	Mo, Di, Do 8:00–12:30, 13:30–17:30; Mi 8:00–13:00, 14:00–19:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+79	Figurentheater Phoenix			3035	248		www.figuren-theater-phoenix.de
+13	Praxis für Gastroenterologie Schorndorf	Burgstraße 57	Schorndorf	3030	251	07181 992 866	www.gastroenterologe-schorndorf.de	Mo–Fr 9:00–12:00; Mo, Mi, Do 13:00–15:00
+44				2975	253
+1	Dr. Andrea Steinmann			3032	256
+23	Dr. med. Rüdiger Wildt	Schlichtener Straße 17	Schorndorf	3042	258			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+66	Stadtmuseum	Kirchplatz 7-9	Schorndorf	3048	259		www.schorndorf.de/de/Kultur/Museen+Galerien/Stadtmuseum	Di–Sa 10:00–12:00, 14:00–17:00; So, Feiertag 10:00–17:00
+78	KunstRaum Nannette Hanke	Künkelinstraße 70		3002	260		www.kunstraum-hanke.de
+23	Arztpraxis für ganzheitliche Medizin Dr. Andreas Balthasar			3020	265	07181 253749	www.drandreasbalthasar.de	Mo–Fr 9:00–11:30, Mo, Di, Do 16:00–18:00
+45				3030	266
+39	Karl-Wahl-Sporthalle	Schlichtener Straße 37	Schorndorf	3026	267
+39	Burgturnhalle	Burgstraße 35	Schorndorf	3034	269
+44				3032	271
+0	Drs. med. Klaus Mannschreck, Dr. med Heike Sam	Oberer Marktplatz 9	Schorndorf	3047	275	07181 66301		Mo 8:00–12:00; 15:00–17:00, Di 7:00–13:00; 16:00–18:00, Mi 8:00–12:00, Do 8:00–16:00, Fr 8:00–12:00
+23	Dres. Ingeborg und Bodo Böttger			3017	276
+1	Dres. Gaa			3039	289	07181 62125	dresgaa.de	Mo–Fr 8:00–13:00; Mo 14:00–19:00; Di, Fr 14:00–18:00; Mi, Do 14:00–19:00
+23	Fieberambulanz / Corona-Ambulanz			2969	289	07181 673124	rems-murr-kliniken.de/service/im-notfall.html
+1	Dr. Stieven			3045	290
+22	Rems-Murr-Klinik Schorndorf			2975	293	07181 67 0	rems-murr-kliniken.de
+0	Dr. med. Karl von Baravalle			3006	299			Mo–Fr 8:30–12:30, Mo, Di 16:00–18:30, Do 16:00–19:00; Feiertag zu
+21	Dialysezentrum	Daniel-Steinbock-Straße 33	Schorndorf	2986	300		nephrologie-schorndorf.de
+44				2956	313
+39	Philipp-Palm-Sporthalle	Rehhaldenweg 2	Schorndorf	2955	325
+1	Dr. Armin Schultz	Uhlandstraße 58	Schorndorf	3020	328	07181 63066	drschultz.de
+23	Dr. med. Ralf Brügel	Schillerstraße 63	Schorndorf	3031	341			Mo–Fr 8:00–11:30, Mo, Di, Do, Fr 14:30–17:00
+14	Dr. med. Thomas Hensel	Uhlandstraße 88	Schorndorf	3002	344	07181 24523	http://www.diabetespraxis-schorndorf.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+6	Dr. med. Dorothea Fehrle	Uhlandstraße 112	Schorndorf	2996	346	07181 63616
+36				3048	347
+52				3009	352
+1	Zahnarztpraxis Dr. Stefan Heide	Uhlandstraße 99	Schorndorf	2997	355	07181 5152	www.zahnarztpraxisheide.de
+56	Hegnauhof-Ranch			2996	569		www.hegnauhof-ranch.de
+87	Rot-Weiße-Welle Urbach e.V.			3017	710
+79	Theaterbrettle Plüderhausen			3010	873
+53	Kegeltreff	Im Rank 20	Plüderhausen	3006	894
+23	Dr. Matthias Arzt			2965	969
+73	Musikschule Egelhof			2962	979	07181 81193
+2	Kieferorthopädische Praxis Dr. Fischer-Lokowandt	Hauptstraße 63	Plüderhausen	2960	983	07181 488550
+0	Onkologische Hausarztpraxis Brettschneider, Wöhr, Müller, Bürkle			2950	989
+23	Praxisgemeinschaft Häusermann und Völske			2955	995
+86	Evangelisches Jugendhaus	Hauptstraße 36	Plüderhausen	2951	1009
+44				2966	1025
+1	Ann-Bettine Calenius			2954	1053
+45				3036	1520
+39	Hohberghalle	Schulberg 24	Lorch	3017	1566
+38,63	Fliegergruppe Lorch e.V.			2957	1736
+35	Lion's Gym	Maierhofstraße 20	Lorch	2981	1777		lionsgym-lorch.de	Di 19:00–21:00; Do 19:00–20:30; Sa 10:00–11:00; Mo, Mi, Fr, So, Feiertag zu
+0	Arztpraxis im GeLo			2981	1779	07172 5880	praxis-hefele.de	Mo–Di 7:30–16:00; Mi, Fr 7:30–12:00; Do 7:30–19:00; Sa, So, Feiertag zu
+0	Haggenmüller			2982	1779	07172 4141		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00; Feiertag, Sa, So zu
+0,10	Praxis Dr. Maier	Maierhofstraße 20	Lorch	2981	1780	07172 6655	www.hausarzt-lorch.de	Mo–Do 8:00–12:00, Mo, Mi 15:00–18:00, Do 16:00–19:00, Fr 8:00–13:00; Feiertag, So zu
+1	Dietmar Hermann Zahnarzt	Schulstraße 6	Lorch	2980	1876	07172 6140		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 13:00–19:00; Fr 8:00–12:00; Feiertag zu
+1	Dr. Marc Eichhorn			2976	1889	07172 7659	http://zahnarzt-eichhorn.de	Mo, Di 8:00–18:00; Mi, Do 10:00–20:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+24	Thera Z	Hauptstraße 11/1	Lorch	2976	1891	07172 21820	www.thera-z.de	Mo 9:00–11:00, 14:00–17:00; Di 8:00–13:00, 14:00–19:00; Mi 8:00–11:00, 14:00–17:00; Do 8:00–13:00, 14:00–19:00; Fr 7:00–10:00, 15:00–17:00
+4	Kinderarztpraxis Fr. Weißer			3041	1900	07172 4021	http://praxisweisser.de
+1	Dr. Bühner			2975	1907			Mo–Fr 8:30–12:30; Mo, Di, Fr 14:30–18:00; Do 15:00–19:00
+73	Musikschule Lorch			2970	1911		http://musikschule-lorch.de
+72	Stadtbücherei Lorch	Schulplatz 3	Lorch	2969	1913			Di 8:30–11:30, 13:00–16:00; Mi 16:00–19:00; Do 15:00–18:00; Fr 8:30–11:30, 15:00–18:00; Feiertag zu
+73	Engelsklang Studio	Karlsplatz 4	Lorch	2985	1913	0151 22060554	engelsklangstudio.com
+31	Masajista	Hauptstraße 37	Lorch	2981	1915			Termine nur nach telefonischer Vereinbarung unter 49 15731332278
+1	Bernd Single & Partner			2978	1933	07172 7209	http://zahnaerzte-lorch.de
+33	fit+ Lorch	Gmünder Straße 2	Lorch	2975	1934		lorch.fitplus-club.de	Mo–So 6:00–23:00
+52	Boule-Platz			2979	1946			Mo–So 8:00–21:30
+45				3005	1968
+45				3004	1982
+44				3008	1987
+39	Mehrzweckhalle	Auf dem Schäfersfeld 5	Lorch	3007	2000
+39	TSV 1884 Lorch			3015	2008		www.tsv-lorch.de
+42	TC Lorch			3021	2047		tc-lorch.de
+64	Stauferfalknerei Kloster Lorch	Klosterstraße 6	Lorch	2994	2052	07172 928497	http://stauferfalknerei.de
+87	Kleintierzuchtverein Lorch Z97 e.V.			2971	2101		http://s658070760.website-start.de
+56	Reitverein Lorch e.V.	Goldwasen 99	Lorch	2955	2136		www.reitverein-lorch.de
+78	Villa Seiz	Nepperberg 4	Schwäbisch Gmünd	3008	2821		http://www.kpg.de/seiz/
+49	Kletterschmiede	Nepperbergstraße 21	Schwäbisch Gmünd	2997	2833		http://kletterschmiede.com	Mo–Mi 14:00–23:00; Do, Fr 10:00–23:00; Sa, So, Feiertag 10:00–22:00
+39	Schwerzerhalle	Schwerzerallee 8	Schwäbisch Gmünd	2959	2847
+67	St. Salvator			3017	2847
+46				3004	2849
+39	Jugend - und Sportpark Schwäbisch Gmünd			3006	2854
+36				3006	2855
+33	TopFit	Hauffstraße 2	Schwäbisch Gmünd	2997	2855	07171 9966772	topfit.fitness	Mo–Fr 6:00–24:00; Sa, So, Feiertag 9:00–21:00
+75	KULTURwerk	Hauffstraße 2	Schwäbisch Gmünd	2994	2859		http://kulturwerk.me
+41	WWG Sportpark			2950	2865		fc-normannia.de/wwgsportpark/
+39	Große Sporthalle	Katharinenstraße 33	Schwäbisch Gmünd	2961	2875
+45				3014	2879
+44				3015	2880
+39	Jugend-, Spiel- und Sportpark			3015	2881			Mo–Sa 7:00–21:00; So, Feiertag 8:00–13:00, 14:00–21:00
+48	Relex			3025	2885	07171 66143	http://relex-aktiv.de	Mo–Fr 9:00–22:00; Sa 10:00–17:00; So 9:00–14:00, 17:00–20:00; Feiertag 9:00–14:00
+24,25	in Vivo			3024	2887	07171 931213	www.praxis-invivo.de
+39	Hans-Baldung-Halle	Mörikestraße 5	Schwäbisch Gmünd	2962	2903
+1	Dr. Bernd Walter			3000	2909
+23	Dr. med. Alexander Ehrhart	Katharinenstraße 9	Schwäbisch Gmünd	2978	2909
+23	Gemeinschaftspraxis Dr. med. Klaus Riede Dr. med. Gerhard Medinger	Mörikestraße 3	Schwäbisch Gmünd	2971	2917			Mo–Fr 9:30–12:30; Di 16:00–19:30; Fr 16:00–19:30
+33	Clever fit	Ledergasse 44	Schwäbisch Gmünd	3012	2924	07171 9987913	clever-fit.com	Mo–Fr 6:00–24:00; Sa, So 9:00–21:00
+19	Praxis Ricker	Uferstraße 26	Schwäbisch Gmünd	2971	2925		www.praxis-ricker.de	Mo 14:00–17:00; Di 8:00–13:00, 14:00–17:00; Mi 8:00–13:00; Do 14:00–17:00; Fr 8:00–13:00
+2	Kieferorthopädische Praxis Dr. Wagenmann & Dr. Schiller	Parlerstraße 10	Schwäbisch Gmünd	2976	2932		www.praxis-wagenmann.de
+36				2973	2934
+73	Musikschule Udo Penz			2989	2934	07171 64 567		Mo 11:00–19:00; Di 10:00–17:00; Mi 9:00–17:00; Do 8:00–18:00; Fr 9:00–19:00; Sa, So zu
+1	Augusta Cornea & Dragos Cornea	Parlerstraße 5/1	Schwäbisch Gmünd	2979	2934	07171 62191	zahnarztpraxis-cornea.de	Mo–Do 8:30–12:00, 14:00–18:00; Fr 8:30–12:00
+1	ImplantSmile			2961	2935	07171 63840	implant-smile.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+31	Nett Thaimassage	Bocksgasse 30	Schwäbisch Gmünd	2988	2935
+1,2	Dr. med. dent. Alexandra Brauer			2981	2936	07171 189911
+80	Traumpalast	Türlensteg 29	Schwäbisch Gmünd	3000	2936		schwaebisch-gmuend.traumpalast.de
+33	Mrs. Sporty			2976	2936		www.mrssporty.de/club/schwaebisch-gmuend/
+31	Baan Sukniran	Ackergasse 6	Schwäbisch Gmünd	2983	2937	07171 8054973	thaimassage-baansukniran.de	Mo–Fr 10:00–19:00; Sa 10:00–16:00; So, Feiertag zu
+61	Abwärts			2977	2938	07171 8090120		Mo–Do 17:00–3:00; Fr, Sa 17:00–5:00; So zu
+1	Dr. Dosch	Ledergasse 28	Schwäbisch Gmünd	3012	2939
+1	Dr. K	Bocksgasse 39	Schwäbisch Gmünd	2987	2940	07171 5222	zahnaerzte-gmuend.de	Mo–Do 7:30–19:00; Fr 7:30–17:00; Sa, So, Feiertag zu
+13,10	Dr. med. Jörg Metzler	Traubengäßle 8	Schwäbisch Gmünd	2981	2942	07171 65820		Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Sa, So, Feiertag zu
+10	Dr. Jochen Schöntag	Traubengäßle 8	Schwäbisch Gmünd	2980	2943	07171 65820		Mo–Fr 9:00–11:00, 15:00–18:00; Mi 9:00–11:00; Sa, So, Feiertag zu
+24	Myoreflex Eyrainer	Uhlandstraße 1	Schwäbisch Gmünd	2955	2944		www.eyrainer-physio.de
+1	Gemeinschaftspraxis Dr. Magnus Sorg Dr. Tina Sorg	Parlerstraße 20	Schwäbisch Gmünd	2965	2948
+24	Marc Lakner Praxis für Physiotherapie und Atlaslogie	Parlerstraße 24	Schwäbisch Gmünd	2961	2953		www.lakner-physio.de
+19,8	Facharztpraxis Dr. med Jürgen Wacker - Dr. med. Stefan Vogt	Bocksgasse 2	Schwäbisch Gmünd	2997	2953
+19,8	Facharztpraxis Dr. med. Andreas Kiebler	Bocksgasse 2	Schwäbisch Gmünd	2996	2954	07171 61415
+19	Facharztpraxis Dr. med. András Farkas	Bocksgasse 2	Schwäbisch Gmünd	2996	2954	07171 9350296
+78	Atelier im Freudental	Freudental 22	Schwäbisch Gmünd	3003	2955
+39	Johann-Buhl-Turnhalle	Turniergraben 15	Schwäbisch Gmünd	2980	2956
+31	Thai Smile	Freudental 20	Schwäbisch Gmünd	3003	2956		thai-smile-massage-gd.de
+78	Prediger	Johannisplatz 3	Schwäbisch Gmünd	2999	2958		www.schwaebisch-gmuend.de/galerie-im-prediger.html
+77	VHS Jugendkunstschule			2984	2960
+66	Museum im Prediger			2999	2960		www.schwaebisch-gmuend.de/museum-im-prediger.html	Di, Mi, Fr 14:00–17:00; Do 14:00–19:00; Feiertag, Sa, So 11:00–17:00; Mo zu
+66	Schwäbisch Gmünder Schulmuseum			2979	2961		http://www.schulmuseum-gd.de	Letztes Wochenende im Monat Sa & So 10–17 Uhr
+66	Internationales Schattentheater Museum	Mohrengäßle 6	Schwäbisch Gmünd	3008	2962	07171 603 4109	www.schattentheater.de	So 14:00–17:00; Okt–März Sa 14:00–17:00
+79	Theaterwerkstatt			3015	2963		www.schwaebisch-gmuend.de/6048-Theaterwerkstatt.html
+52	Boccia-Platz			2983	2963
+77	VHS-Zentrum	Münsterplatz 15	Schwäbisch Gmünd	2981	2963
+77	Schwäbisch Gmünder Volkshochschule	Münsterplatz 15	Schwäbisch Gmünd	2981	2963
+78	Galerie am Johannisplatz			3002	2968
+72	Stadtbücherei			3017	2968			Di–Fr 10:00–18:00, Sa 9:30–14:00
+31	Ayothaya Thai Massage	Münstergasse 11	Schwäbisch Gmünd	2979	2972
+28	EUTB Ostalb	Hofstatt 7	Schwäbisch Gmünd	2989	2975	07171 38680	gemeindepsychiatrie-ostalb.de/eutb
+66	Museum Panoramamuseum und Epos zur Stadtgeschichte	Marktplatz 7	Schwäbisch Gmünd	2996	2977	0171 3257195		Sa–So 13:00–17:00; Mo–Fr nach telefonischer Vereinbarung
+23	Dr. Dolderer	Hofstatt 5	Schwäbisch Gmünd	2991	2977			Di 9:00–12:00; Mi 8:00–13:00; Do 9:00–12:00, 18:00–19:00; Fr 9:00–12:00
+29	Medizinische Fußpflege Kathi Altrichter	Waldstetter Gasse 12	Schwäbisch Gmünd	2963	2979
+66	Silberwaren- und Bijouteriemuseum Ott-Pausersche Fabrik	Milchgäßle 10	Schwäbisch Gmünd	2986	2983	07171 38910
+61	Irish Pub Fässle			3002	2983	07171 1819540	http://faessle-gd.de	Mo–Do 11:00–3:00, Fr 11:00–5:00, Sa 10:00–5:00, So 14:00–3:00
+7	Praxis Buchsteiner			3022	2983
+24	physio am Kalten Markt			3016	2984
+20	Radiologische Gemeinschaftspraxis	Mühlbergle 16	Schwäbisch Gmünd	3010	2987		radiologie-mutlangen.de	Mo–Fr 8:00–17:00; Sa, So, Feiertag zu
+78	Galerie im Kornhaus			2984	2988
+24	reaktiv. Physio- und Myoreflextherapie Hollas & Müller			3013	2989		www.reaktiv-gd.de	Mo–Do 7:00–19:00; Fr 7:00–13:00
+5	Dr. med. Birgit Winker	Kornhausstraße 3	Schwäbisch Gmünd	2995	2989	07171 927210		Mo 7:30–12:00, 13:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 7:30–15:00; Do 8:00–12:00, 14:00–18:00; Fr 7:30–14:00; Sa, So, Feiertag zu
+23	Praxis Stumpe			2994	2989	07171 67972	praxis-stumpe.de
+3	Dr. med. Brigitte Rothaupt	Kalter Markt 27	Schwäbisch Gmünd	3011	2990	07171 2434	frauenarztpraxis-rothaupt.de	Mo 8:00–17:00; Di 8:00–18:00; Mi, Do 8:00–17:30; Fr 8:00–13:00; Sa, So, Feiertag zu; nach Vereinbarung
+3	Praxis Chr. Gehrmann	Parlerstraße 44	Schwäbisch Gmünd	2958	2990	07171 64410	frauenarztpraxis-gehrmann.de	Mo–Mi 7:00–12:00, 14:00–18:00; Do 7:00–12:00; nach Vereinbarung; Fr 7:00–13:00; Sa, So, Feiertag zu
+5	MVZ Dermatologie Dr. Weller & Prof. Dr. Faulhaber	Kalter Markt 27	Schwäbisch Gmünd	3012	2991	07171 5144	hautarzt-gmuend.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+1	Zahnheilkunde Dr. Waller	Kornhausstraße 17	Schwäbisch Gmünd	2989	2991	07171 1049038	http://karstenwaller.de
+3	Frauenarztpraxis Dr. med. Heike Thimm	Sebaldstraße 19	Schwäbisch Gmünd	2970	2992	07171 1046740	dr-thimm.com	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–14:00
+11	Praxis Dr. med. Tanja Kaiser Dr. med. Steffen Kaiser	Imhofstraße 13	Schwäbisch Gmünd	2989	2995	07171 5788	www.kaiserkardio.de	Mo–Di 8:00–17:00; Mi 8:00–13:00; Do 8:00–17:00; Fr 8:00–15:00
+73	Städtische Musikschule			3002	2997		www.schwaebisch-gmuend.de/musikschule.html
+31	Ayothaya	Vordere Schmiedgasse 16	Schwäbisch Gmünd	3017	2999
+0	Dr. medic. (IMF Klausenburg) Mariora Opris			2981	2999	0717139103
+17	Dr. med. Bogdan Rosca			2980	3000	07171 9453731
+23	Dr. med. dent. Gerd Hokenmaier	Kalter Markt 16	Schwäbisch Gmünd	3008	3001
+23	Dr. med. Birgit Stahl	Achilles-von-Stahl-Weg 1	Schwäbisch Gmünd	2992	3002			Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi, Do 8:00–13:00; Fr 8:00–12:00
+33	Diana's QuickFit	Rosenstraße 1	Schwäbisch Gmünd	2999	3007		dianasquickfit.de
+80	Brazil	Hirschgäßle 7	Schwäbisch Gmünd	3006	3008	07171 925520	brazilkino.de
+17	Dr. med. Christof Kastner	Höferlesbach 9	Schwäbisch Gmünd	3012	3011	07171 61020		Mo, Di, Do 8:00–13:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–12:30, 13:30–16:00; Sa, So, Feiertag zu
+0,11,10	Dr. med. Josef Simon			3012	3012
+23	Dr. E. Simon			3012	3013	07171 2685		Mo–Fr 7:30–12:00, 14:00–19:00; Mi 7:30–12:00, 14:00–18:00; Sa, So, Feiertag zu
+1	Dr. M. Stockhammer			3013	3014	07171 5262		Mo–Do 8:00–11:45, 13:30–17:30; Fr 8:00–11:45; Sa, So, Feiertag zu
+23	Neukamm	Königsturmstraße 18	Schwäbisch Gmünd	2991	3015	07171 8 1819	www.dr-bernd-neukamm.de
+78	Atelier Scheffler	Rinderbacher Gasse 32	Schwäbisch Gmünd	3002	3018			Fr 14:00–18:00; Sa 10:00–18:00
+4	Kinderarztpraxis Dr. med. Anna Lakner	Vordere Schmiedgasse 45	Schwäbisch Gmünd	3024	3018	07171 1835131	http://www.kinderarzt-lakner.de	Mo 8:00–12:00, 14:00–17:30; Di 8:00–12:00, 13:30–17:30; Mi 8:00–15:30; Do 8:00–12:00; Fr 8:00–12:00, 14:00–17:30
+39	Rauchbeinturnhalle	Rauchbeinstraße 6	Schwäbisch Gmünd	2991	3039
+86	Südstadttreff	Klarenbergstraße 33	Schwäbisch Gmünd	2951	3040
+23	Palfi Mihai			2998	3053	07171 65752		Mo, Di, Do 8:00–12:00, 16:00–18:30; Mi 8:00–12:00; Fr 8:00–12:00, 15:00–17:00
+66	Campusmuseum	Universitätspark 20	Schwäbisch Gmünd	3003	3122		www.lgh-gmuend.de/default.aspx?H=522
+39	Sporthalle im Universitätspark	Universitätspark 22	Schwäbisch Gmünd	3009	3148
+46				3011	3157
+77	VHS Kurszentrum	Universitätspark 10	Schwäbisch Gmünd	3015	3159
+45				3022	3180
+86	Esperanza			3004	3213
+44				2950	3221
+87	Verein Staufersaga e.V.			3036	3227		www.staufersaga.de
+86	JuFuN Jugendtreff			2960	3236		www.jufun.de
+33	Level One	Benzholzstraße 18	Schwäbisch Gmünd	3004	3240		http://www.levelonefitness.de
+45				2960	3241
+86	Jugendtreff Ost	Werrenwiesenstraße 82	Schwäbisch Gmünd	2993	3275		www.schwaebisch-gmuend.de/jugendtreff-ost-1834.html
+62	DSP Drift- und Spielepark UG	Benzholzstraße 44	Schwäbisch Gmünd	3004	3288
+45				2955	3292
+66	Toastermuseum			2981	3328		http://www.toasters.de
+63	Modellflugplatz Schwäbisch Gmünd			3011	3872		mfc-gd.de
+40	Freibad Heubach			2979	4365		freibad-heubach.ebusy.de
+45				2999	4406
+50				3001	4407
+46				2999	4411
+67	Schöne Aussicht			2967	4601
+67	Sedelfelsen			2958	4670
+86	Jugendinitiative Lautern			3009	4710
+67	Pfaffensturz			2971	4810
+58	Vereinsheim TC Bonito	Grafenhalde 69	Schorndorf	3135	139
+24	ARUNDIO	Grafenbergweg 5	Schorndorf	3110	161	07181 7868	www.arundio.de	Mo 7:00–12:00, 14:00–21:30; Di, Do 8:30–21:30; Mi, Fr 7:00–21:30; Sa 13:00–17:00; So 9:00–13:00
+33	Clever fit	Stuttgarter Straße 11	Schorndorf	3051	179
+45				3148	216
+39	Turnhalle Olgastraße	Olgastraße 17	Schorndorf	3083	244
+31	WiangDee	Rosenstraße 25	Schorndorf	3060	248	07181 9946820	www.wiangdee-thaimassage.de	Mo–Fr 10:30–20:00; Sa 10:00–17:00
+61	Engel	Gottlieb-Daimler-Straße 26	Schorndorf	3053	249		http://musikbar-engel.de	Mo–Do 16:00–3:00, Fr 16:00–5:00, Sa 16:00–5:00, So 17:00–3:00
+66	Sehen und Staunen			3059	255
+33	Kongs Gym	Gottlieb-Daimler-Straße	Schorndorf	3053	257			Verschiedene Kurse
+39	Sporthalle	Grabenstraße 8	Schorndorf	3082	265
+1,2	Dr. Claudia Zeyher			3066	275
+0	Dr. med. Christian Grimm	Marktplatz 2	Schorndorf	3053	275		http://www.drgrimm.de/startseite/	Mo, Do 8:00–14:00, 15:30–18:00, Di–Mi 8:00–13:00; Fr 8:00–13:00
+6	Augenärztliche Gemeinschaftspraxis	Marktplatz 8	Schorndorf	3054	277	07181 61571		Mo–Fr 8:00–12:00, Sa, So, Feiertag zu
+1	Zahnufaktur	Schulstraße 4	Schorndorf	3066	278
+17	Urologische Gemeinschaftspraxis Schorndorf			3065	279	07181 920990	www.urologie-schorndorf.de
+66	Gottlieb-Daimler-Geburtshaus	Höllgasse 7	Schorndorf	3063	279		www.schorndorf.de/de/Kultur/Museen+Galerien/Gottlieb-Daimler-Geburtshaus	Di–Fr 14:00–17:30; Sa, So, Feiertag 10:45–17:00
+24	COMEBACK Physiotherapie & Medizinisches Training			3076	284
+34,33	studio five	Moserstraße 5		3058	286	01511 2006908	www.studio-five.de
+86	ZiB Zentrum für internationale Begegnungen	Schlachthausstraße 5	Schorndorf	3125	286
+23	Dr. med. Endre Szantay	Welzheimer Straße 15	Schorndorf	3142	292	07181 42044	http://www.praxis-szantay.de	Mo 8:00–12:00, 16:00–18:00; Di 9:00–12:00, 17:00–19:00; Mi 8:00–12:00; Do 9:00–12:00, 16:00–18:00; Fr 9:00–12:00; Feiertag, Sa, So zu
+1	Dr. Armin Prosenbauer	Johann-Philipp-Palm-Straße 24	Schorndorf	3051	296	07181 5371		Nach Vereinbarung
+3	FZ Frauenärzte im Zentrum Schorndorfs			3054	298			Mo, Di, Do, Fr 8:00–12:00, Mi 9:00–12:00, Mo–Do 14:00–17:00
+23	Dr. Herbst			3068	299
+3	Intisar Aogastin	Karlstraße 17	Schorndorf	3065	307	07181 61522
+86	Familienzentrum	Karlstraße 19	Schorndorf	3064	309
+73	Jugendmusikschule Schorndorf und Umgebung e.V.			3062	314
+33	fitforless	Arnoldstraße 5	Schorndorf	3070	315	07181 482666	fitforless.me	Immer offen
+66	Forscherfabrik Schorndorf	Arnoldstraße 1	Schorndorf	3063	317	07181 6026004	www.forscherfabrik-schorndorf.de	Di–Fr 14:00–17:00; Sa, So 10:00–17:00
+33	TopFit	Nicolaus-Otto-Straße 8		3085	328		www.topfit.fitness/schorndorf/	Immer offen
+72	Stadtbücherei Schorndorf	Augustenstraße 4	Schorndorf	3059	333	07181 6026006	http://www.stadtbuecherei-schorndorf.de	Di, Do 10:00–19:00; Mi, Fr 14:00–19:00; Sa 10:00–13:00
+49	DAV Alpinzentrum	Richard-Kapphan-Straße 10	Schorndorf	3143	365	0718121999	www.dav-schorndorf.de	Mo–Fr 14:00–23:00, Sa–So 10:00–20:00
+86	Jugendzentrum Hammerschlag	Hammerschlag 6	Schorndorf	3081	376		juze-hammerschlag.de	Di–Do 16:00–22:30; Fr 16:00–23:30; Sa 17:00–24:00
+86,80	Club Manufaktur	Hammerschlag 8	Schorndorf	3078	378		club-manufaktur.de
+50	Skatepark			3150	401
+53	Kalaluna Bowling			3078	404		kalaluna.de/bowling
+33	Ulrich-Schatz-Sportzentrum	Richard-Kapphan-Straße 39	Schorndorf	3141	404		sg-schorndorf.de	Mo–Fr 7:00–22:00; Sa–So 9:00–18:00
+53,61	Sportbar Kalaluna	Hammerschlag 26	Schorndorf	3079	407	07181 64477	http://kalaluna.de	Mo–Do 18:00–23:00; Fr, Sa 18:00–1:00
+46				3145	408
+38	Vereinsheim A.S.G.I. Schorndorf e.V.			3125	427
+33	fitforless	Daimlerstraße 4	Urbach	3087	709	07181 7066511	fitforless.me	Immer offen
+87	Kleintierzuchtverein Urbach			3055	711
+86	JuZe Urbach	Seebrunnenweg 25	Urbach	3060	713
+50	Skatepark Urbach			3063	715
+38,35	Judoverein Urbach e.V.	Seebrunnenweg 17	Urbach	3058	730		www.urbach.de/site/Urbach-2023/node/21431944/zmdetail_523026303028/JudovereinUrbach.html
+63	Fliegergruppe Urbach e.V.	Neumühleweg 28	Urbach	3085	743
+24	Vitalis	Mühlstraße 96	Urbach	3109	763	07181 485660	www.vitalis-therapie.de
+23	Dr. med. Michael Prekas	Gartenstraße 59	Urbach	3128	767	07181 83004	www.kinderaerzte-im-netz.de/aerzte/urbach/urbach/startseite.html
+1	Zahnarztpraxis Dr. Carolin Eichler	Mühlstraße 101	Urbach	3105	770	0718187268	www.zahnarzt-schorndorf-urbach.de	Termin nach Vereinbarung
+1	Dr. Luz	Gartenstraße 61	Urbach	3127	772	07181 81211	www.dr-luz.de	Mo–Mi 8:00–12:00, 14:00–18:00; Do–Fr 8:00–12:00; Sa–So zu
+23	Dr. Scherer, Dr. Kraiß	Friedhofstraße 116	Urbach	3109	790	07181 81166	hausarzt-urbach.de
+50				3112	806
+66	Museum Farrenstall	Polarstraße 1	Urbach	3100	816		www.urbach.de/,Lde/start/Gemeinde/Museum+Farrenstall.html
+52				3137	822
+1	Zahnheilkunde Klink	Lortzingstraße 7	Urbach	3069	873	07181 86666	zahnarzt-urbach-schorndorf.de	Mo–Fr 8:00–12:00; Mo, Mi 14:00–18:00; Di, Do 15:00–19:00
+42	Tennisclub Urbach e.V.			3140	1049
+85	Verein der Hundefreunde Lorch			3065	1487		vdh-lorch.de
+38,60	Schützenhaus			3067	1810
+72	Schmökerei Kinder- und Jugendbücherei			3118	2535
+45				3059	2656
+87	Imkerpavillon mit Ausstellung	Himmelsgarten 2	Schwäbisch Gmünd	3149	2741
+54	Spiel!Golf am Himmelsstürmer			3142	2742	07171 779642	www.spielgolf-wetzgau.de	Mo–Fr 14:00–20:30; Sa, So, Feiertag 10:00–20:30
+49	Skypark Hochseilgarten		Schwäbisch Gmünd	3123	2757	07176 4544474	www.skypark.de
+49	Geschicklichkeitspfad			3075	2792
+67	Waldschlucht			3091	2799
+40	Schwimmbad			3126	2807
+46				3132	2825
+67	Aussichtspunkt Lindenfirst Station 4			3052	2929
+75	Tanzschule Knoll			3051	3015	07171 66156	http://www.tanzschule-knoll.de
+45				3068	3141
+44				3067	3142
+46				3066	3145
+40	Bud Spencer Bad			3084	3157	07171 6038540	gmuender-baeder.de/bud-spencer-bad.html
+40	Schwimm- und Turmhalle			3058	3163
+42	Tennisverein Schwäbisch Gmünd	Richard-Bullinger-Straße 70	Schwäbisch Gmünd	3133	3229
+51	Dirtbahn Hussenhofen			3064	3475
+75	Tanzschule Heinz Kunick	Im Benzfeld 39	Schwäbisch Gmünd	3064	3487		http://www.tanzschule-heinzkunick.de
+33	TopFit	Im Benzfeld 51	Schwäbisch Gmünd	3054	3498		http://www.topfit-gmuend.de	Immer offen
+39	Mozarthalle	Steinweg 1	Schwäbisch Gmünd	3116	3607
+46				3115	3632
+87	Motorradfreunde Böbingen e.V.			3117	4140
+60	Schützenhaus Böbingen	Bucher Straße 98	Böbingen an der Rems	3053	4184
+52	Boccia-Bahn			3148	4217
+46				3134	4221
+67	Blick zum Rosenstein			3123	4243
+67	Grafenberg			3156	92
+39	Sporthalle Rainbrunnen	Stöhrerweg 15	Schorndorf	3152	230
+45				3155	410
+87	Linsenberghütte			3166	596		urbach.albverein.eu/linsenberghuette/
+56	Pferdehof Rube			3231	684
+46				3162	692
+39	Wittumhalle	Linsenbergweg 2	Urbach	3154	719
+23	Dr. med. Hemeling	Beckengasse 40	Urbach	3177	731	07181 81540	firmenmap.com/business/dr-med-bernt-hemeling-cDan2vM	Mo 8:00–12:00, 16:00–19:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–20:00
+72	Mediathek Urbach	Kirchplatz 1	Urbach	3164	752	07181 993337	www.urbach.de/,Lde/start/Gemeinde/Mediathek.html	Mo zu, Di 14:00–18:00, Mi 10:00–14:00, Do 14:00–19:00, Fr 14:00–18:00, Sa–So zu
+66	Geschichte Urbachs			3164	753
+44				3249	755
+38,61	Dart Club Urbach 1991 e.V.	Schloßstraße 11	Urbach	3180	756		www.dc-urbach.de
+40	Freibad Hagsteige	Hagsteige 1	Urbach	3250	758
+24	Kuppinger Physiotherapie	Beckengasse 12	Urbach	3169	761	07181 4964884
+66	Museum am Widumhof	Mühlstraße 11	Urbach	3161	761		www.urbach.de/start/Gemeinde/Museum+am+Widumhof.html
+61	Gasthaus Lamm	Beckengasse 10	Urbach	3169	764	07181 82550
+23	Dr. med. Kirsten Kleemann	Gartenstraße 17	Urbach	3156	778	07181 886788	www.arztpraxis-urbach.de
+67	Burg Urbach			3229	821
+67	Aussichtspunkt Gänsberg			3182	867
+56	Schölleshof		Alfdorf	3232	2234
+0	Dr. Katja Wahl			3151	2565	07171979033		Mo–Fr 8:00–13:00, Mo 16:00–18:00, Do 17:00–19:00
+52				3177	2571
+39	Koloman-Halle			3159	2736
+1	Zahnarztpraxis Dr. Markus Kraus	Deinbacher Straße 27	Schwäbisch Gmünd	3164	2759	07171 75020	www.drkraus.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+23	Dr. med. Andreas Trautmann			3183	2773
+21	Dialyse - Praxis Schwäbisch Gmünd			3172	2790
+39	Friedensturnhalle			3167	2794
+50				3216	2796
+24	Valeo Gesundheitszentrum	Im Laichle 1-3	Schwäbisch Gmünd	3184	2804		valeo-gesundheitszentrum.de
+4	Praxis Dr. Böttinger			3182	2806		www.xn--kinderarzt-dr-bttinger-8hc.de
+72	Bücherei Wetzgau			3163	2816		www.seelsorge-limeshoehe.de/index.php?option=com_content&view=article&id=73&Itemid=84	Do 15:30–17:00, So 11:30–12:00, Schulferien zu
+1	MediCenter			3193	2845
+75	Tanzsportzentrum Disam			3184	2853		http://www.ts-first-step.de
+22	Stauferklinikum Schwäbisch Gmünd	Wetzgauer Straße 85	Mutlangen	3197	2871	07171 701 0	www.stauferklinikum.de/de/index.php	Immer offen
+21	Dialyse Stauferklinikum Mutlangen			3195	2883
+21	Dialysezentrum Schwäbisch Gmünd	Wetzgauer Straße 79	Mutlangen	3198	2892
+19	Praxisklinik-MKG Dr. Dr. Keweloh und Partner			3220	2906	07171 999774	praxisklinik-mkg.com	Mo 7:45–19:00, Di–Mi 7:45–18:00, Do 7:45–19:00, Fr 7:45–15:00
+72	Bücherei Mutlangen			3238	2945		www.mutlangen.de/Home/leben+_+wohnen/buecherei.html	Mi 16:00–17:30, Do 9:00–10:30, 16:00–17:00; Schulferien zu
+0	Gemeinschaftspraxis Steffen Franz Hein - Anna Hein			3200	2955	07171 977710		Mo–Fr 9:00–10:00, Mo 15:00–18:00, Di 15:30–18:00, Do 15:00–18:00, Fr 17:00–18:30
+23	Dr. Thomas Schiebel			3231	2960			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 7:30–16:00; Fr 7:30–13:00
+1	Dr. Matthias Kemmer			3213	2964
+39	Mutlanger Forum	Hornbergstraße 17	Mutlangen	3198	3005			Öffentlicher Veranstaltungsort
+39	Hornbergschule Haus 2	Hornbergstraße 19	Mutlangen	3199	3011
+39	Hornberghalle	Hornbergstraße 21	Mutlangen	3194	3015			Öffentlicher Veranstaltungsort
+40	Mutlantis	Feldstraße 36	Mutlangen	3190	3031
+52				3194	3033
+46				3194	3034
+50				3196	3037
+39	Heidehalle	Feldstraße 42	Mutlangen	3184	3049
+46				3181	3080
+36				3193	3085
+23	Sanitätsstation 247			3176	3259
+56	Be Allaround	Burgholzstraße 30	Schwäbisch Gmünd	3205	3539		http://www.beallaround.de
+72	Bücherei			3221	4207
+1	Dr. Tobias Günter	Custiner Platz 1	Böbingen an der Rems	3189	4211	07173 8541
+10,0,4	Die Praxis am Custiner Platz	Custiner Platz 1	Böbingen an der Rems	3189	4212	07173 4014	arzt-boebingen.de	Mo 8:00–11:30, 15:00–17:30; Di 8:00–11:30, 15:00–18:00; Mi 8:00–12:30; Do 8:00–11:30, 15:00–17:30; Fr 8:00–11:30
+86	Bürgersaal	Römerstraße 2	Böbingen an der Rems	3181	4218
+39	Sportgelände Bürgle			3184	4256
+46				3191	4256
+46				3183	4257
+50				3183	4263
+45				3183	4266
+86	JuCa Westside-Park	Bahnhofstraße 46	Mögglingen	3235	4553
+56	Reithalle	Rossweg 15	Mögglingen	3188	4571
+38,42	Vereinsheim Tennisabteilung TV Mögglingen	Heubacher Straße 38/1	Mögglingen	3180	4580	07174 6106	tvm-online.de
+50				3167	4581
+39	Mackilo-Halle	Heubacher Straße 38	Mögglingen	3172	4583
+46				3176	4588
+1	Zahnarztpraxis Dr. Spießhofer & Partner	Bahnhofstraße 24	Mögglingen	3250	4598	07174 6191	www.zahnaerzte-moegglingen.de	Mo, Do 8:00–12:00, 14:00–18:00; Di, Mi 8:00–12:00, 15:00–19:00; Fr 8:00–12:00, 13:00–17:00
+0	Die Hausärzte	Bahnhofstraße 21	Mögglingen	3248	4604	07174 805999 0	jerak-seitzer.de
+66	Micheleshaus			3216	4617
+24	Reha & Med. Fitness Julius Schirle	Linkengasse 9	Mögglingen	3225	4618	071746672	www.schirle-physio.de	Mo 8:00–12:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00
+24	Manufaktur Katja Klotzbücher	Brühlstraße 4	Mögglingen	3250	4621	07174 803008	manufaktur-klotzbuecher.de	Mo–Fr 8:00–19:00 Termine nach Vereinbarung
+66	Museumsinsel Pfarrscheuer-Micheleshaus	Pfarrgasse 6	Mögglingen	3215	4622		http://webmuseen.de/pfarrscheuer-moegglingen.html
+0,6	Praxis Dr. med. Hans-Georg Herbst u. Eva-Maria Herbst	Römerweg 21	Mögglingen	3158	4623	07174 291
+72	Bücherei Mögglingen			3225	4630		www.moegglingen.de/start/Bildung+-+Betreuung+-+Soziales/Buecherei.html	Di 15:30–17:30; Do 16:30–18:30
+86	Dorf- und Kulturhaus "Altes Schulhaus"	Schulstraße 3	Mögglingen	3225	4630
+39	TVM Turnhalle	Heubacher Straße 3	Mögglingen	3190	4635
+45				3331	69
+52				3332	71
+39	Brühlhalle	Weißbucher Straße 47	Schorndorf	3331	75
+60	Schützengilde Haubersbronn e.V.			3273	443
+50				3324	449
+39	Lauswiesenhalle		Schorndorf	3321	450
+0	Dr. med. Thomas Freund	Wieslauftalstraße 30	Schorndorf	3292	500	07181 21122		Mo, Di, Do, Fr 8:00–12:00, Mo, Do 16:00–18:00, Mi 13:30–18:00
+24	Physiotherapie Schorndorf - Kabbara PHYSIOfit & THERAPIE	Wieslauftalstraße 30	Schorndorf	3293	500	07181 257766	www.physiofit-kabbara.de
+31	Nana's Thaimassage	Wieslauftalstraße 30	Schorndorf	3292	500	07181 9852793	nanas-thaimassage.net	Mo–Fr 10:30–19:00; Sa, So, Feiertag zu
+0	Praxis Dr. Finkenthei	Bronnwasenstraße 3	Schorndorf	3258	502			Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di, Do 16:00–19:00
+1	Dr. Stredicke & Kollegen	Wieslauftalstraße 58	Schorndorf	3280	503	07181 68885	www.drstredicke-kollegen-haubersbronn.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+23	Dr. med. Thomas Zeyher	Kirchhofstraße 4	Schorndorf	3297	508
+67	Bergrutsch Urbach			3289	844
+67	Nasslagerturm			3322	869
+83	Vereinsheim der Gartenfreunde Pfahlbronn			3336	1823
+1	Dr. Michael Hrusa	Siemensring 13	Mutlangen	3321	2954	01575 9325708	www.zahnaerzte-mutlangen.de	Mo 8:00–12:00, 13:00–17:00, Di 10:00–14:00, 15:00–17:00, Mi 7:00–13:00, Do 8:00–12:00, 13:00–18:00, Fr 8:00–13:00
+0,25	Praxis für Allgemeinmedizin Dr. med. Nicole Kopp & Katharina Sybel	Spraitbacher Straße 9	Mutlangen	3261	2959	07171 1044910		Mo–Fr 8:00–13:00
+0	Koroush Birami			3296	3166	07171 979597		Mo–Fr 9:00–11:00, Mo 15:00–17:00, Di 16:00–18:30, Do–Fr 15:00–17:00
+31	Conny's Wellnestle	Robert-Koch-Straße 34	Schwäbisch Gmünd	3290	3212		www.connys-wellnesstle.de/home.html
+39	Eichenrainhalle			3325	3218
+0				3256	3522	07171 83828		Mo, Do 8:00–12:30, Di, Mi 8:00–12:00, Fr 9:00–11:00, Sa 8:00–11:00, Mo, Di, Fr 15:00–18:00, Mi 16:00–18:00; Feiertag zu
+24	Gulz & Fath	Hohenstaufenstraße 14	Iggingen	3310	3741	07175 8228	www.physiopraxis-gulz.de
+46				3269	3749
+30	Praxis für Naturheilkunde Hildegard Arweiler			3272	4692	071 74 80 38 20	www.ah-naturheilpraxis.de
+40	Freibad Buhlbronn			3432	166
+60	Schützenhaus Walkersbach	Talstraße 59	Plüderhausen	3396	1336
+86	Bürgerhaus Walkersbach	Sonnenhalde 1	Plüderhausen	3370	1394
+38	Vereinsheim SV Pfahlbronn	Haubenwasen 6	Alfdorf	3448	1744
+50	Skatepark Pfahlbronn			3435	1750
+86	Bürgerzentrum Pfahlbronn			3415	1832
+1	Dr. Klink			3393	1846
+84	Vereinsheim des Fischereivereins Leineck		Alfdorf	3430	1920
+0	Dr.med. Jan Kadlubiec	Obere Schloßstraße 6	Alfdorf	3440	2194	07172 3546		Mo–Fr 8:00–12:00; Mo–Di, Do 16:00–18:30
+23	Gemeinschaftspraxis Behrendt	Untere Schloßstraße 40	Alfdorf	3425	2211	07172 329900		Mo–Fr 8:00–13:00, Mo–Mi, Fr 16:00–18:00
+38,41	Vereinsheim FC Alfdorf	Obere Schloßstraße 71	Alfdorf	3449	2266
+39	Sporthalle Alfdorf	Obere Schloßstraße 74	Alfdorf	3446	2285
+46				3439	2290
+42	Tennisplatz Alfdorf			3448	2292
+53,60,52,40,44,42	Familiensportgemeinschaft Alfdorf, FKK	Im Greut 1	Alfdorf	3372	2653
+60	Schützenverein Leinzell			3446	3763
+67	Hinkelsteine			3444	3849
+67	Aussichtsturm am Grubenholz			3367	4505
+46				3526	176
+23	Gesundheitszentrum Wieslauftal	Schorndorfer Straße 69	Rudersberg	3529	461		gesundheitszentrum-wieslauftal.de
+55	Golfplatz Haghof			3533	1392
+56	Haghof			3478	1451	07182 92760	http://glc-haghof.de
+38	Golf- und Landclub Haghof e.V.	Haghof 6	Alfdorf	3491	1456	0718292760	glc-haghof.de	Di–So 9:00–17:00; Mo 9:00–12:00
+56	Showdown Ranch			3474	1470	07182 804405	http://showdownranch.de
+56	Strübelmüllers Alpenranch			3508	2365
+63	Modellflugplatz			3477	2965
+39	Werner-Bruckmeier-Halle	Schulweg 6	Täferrot	3527	3343
+60	Schützenverein Täferrot e.V.	Banzenriedweg 15	Täferrot	3454	3393
+78,66	Atelier Stöcker	Götzenacker 1	Leinzell	3513	3698		www.atelier-stoecker.de	Mo–So 10:00–18:00
+0	Praxis Katrin Schubert	Hardtstraße 9	Leinzell	3499	3751	07175 999220		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00; Fr 14:00–18:00 nur nach Vereinbarung; Feiertag zu
+87	Kleintierzuchtverein Leinzell			3492	3756
+40	Hallenbad Leinzell			3485	3765
+33	Verdura Fitness			3489	3775
+38	TV Halle	Mühlweg 15	Heuchlingen	3494	4409		www.turnverein-heuchlingen.de
+52				3507	4422
+46				3513	4422
+40	Freibad Steinenberg			3647	468	07183 8008	www.freibad-steinenberg.de
+87	Verein für Behinderte	Wiesenstraße 19	Rudersberg	3637	487
+52				3589	498
+44				3588	498
+87	Stürzenhütte	Obersteinenberger Straße	Rudersberg	3633	558
+87	Kleintierzuchtverein Durlangen Z 459 e.V.			3594	2791		kleintierzuchtverein-durlangen.jimdofree.com
+46				3602	2860
+50				3588	2866
+39	Gemeindehalle Durlangen	Schulstraße 35	Durlangen	3594	2884
+0	Dr. med. Heiner Steinat			3627	2910
+60	Schützenhaus			3615	3027
+42	Tennisverein Göggingen			3577	3745
+41	SV Göggingen			3572	3746
+39	KTZV Göggingen			3582	3752
+0	Volker Scharffenberg			3582	3775	07175 7408	www.praxis-scharffenberg.de	Mo–Fr 8:30–12:00, Mo–Di 16:00–18:00, Do 16:00–18:00
+53	SV Göggingen Abt. Sportkegeln			3628	3899
+60	Schützenverein Laubach e.V.			3572	4652
+86	Bürgerhaus Schlechtbach	Heilbronner Straße 20	Rudersberg	3738	290
+44				3723	297
+0,10	Praxis Dr. med. Achim Klenk	Hundsberger Straße 6	Welzheim	3730	1283	07182 8914	www.praxis-klenk.de
+19,8	Chirurgisch Orthopädische Praxis Dr. Haag	Kurze Straße 15	Welzheim	3734	1315	07182 8787	www.chirurgie-haag-welzheim.de	Mo 8:00–11:00, 14:00–17:00; Di 14:00–19:00 nach Vereinbarung; Mi, Fr 8:00–13:00; Do 14:00–17:00 nach Vereinbarung
+54	miniGolf am Biergarten			3677	1316
+44				3675	1319
+22	Geriatrische Reha-Klinik Bethel Welzheim			3695	1323
+52				3664	1328
+39	Stadtpark-Bouler Welzheim			3664	1328
+4	Kinderarztpraxis Dr. Speidel	Christian-Bauer-Straße 5	Welzheim	3724	1334	07182 3535	http://kinderarzt-welzheim.com
+72	Stadtbücherei			3745	1347
+39	Justinus-Kerner-Halle	Rienharzer Straße 51	Welzheim	3738	1387
+1	Zahnärztliche Praxis Martin Feifel	Hauptstraße 44	Täferrot	3680	3501			Mo–Fr 8:00–12:00; Mo–Do 13:00–18:00
+40	Freibad Schechingen	Langenstraße 18	Schechingen	3741	4145
+38,41	Vereinsheim FC Schechingen	Hirtenweg 10	Schechingen	3690	4188
+79	Käser’s Stall	Leintalstraße 23	Abtsgmünd	3665	4675
+40	Freibad Rudersberg			3844	213
+46				3842	219
+50				3791	306
+67	Aussichtspunkt Lettenstich			3766	962
+65	EINS + ALLES Erfahrungsfeld der Sinne	Laufenmühle 8	Welzheim	3829	1056		www.eins-und-alles.de
+46				3835	1312
+45				3841	1316
+36				3840	1318
+50	Skateboard			3840	1320
+66	Städtisches Museum Welzheim	Pfarrstraße 8	Welzheim	3754	1332		www.museumwelzheim.de	So 11:00–17:00
+66	Gedenk- und Dokumentationsstätte Konzentrationslager Welzheim	Hermann-Schlotterbeck-Platz 1	Welzheim	3777	1344	07182 800815	www.museumwelzheim.de/gedenkstaetten/	Nach Vereinbarung
+56	Reitstall Eisenmann	Gschwender Straße 5	Welzheim	3782	1351
+60	Olympiastützpunkt Stuttgart Bogenschießen Welzheim			3777	1424
+46				3822	2599
+39	Kohlsporthalle	Schillerstraße 11	Spraitbach	3830	2600
+72	Gemeindebücherei			3797	2617
+0	Hausarztpraxis Löb			3840	3163	07176 3400	www.praxis-loeb.de
+63	Modellflugplatz Utzstetten			3765	3416
+66	Lingelbachs Scheune der optischen Phänomene			3798	4938		www.die-scheune.info	Nach Vereinbarung
+23	Gemeinschaftspraxis Beck und Dr. Walter			3851	300	07183 6125	abeck-und-dr-med-walter.netlify.app	Mo–Fr 7:30–12:30, Mo, Mi, Fr 15:00–18:00
+80	Löwen-Lichtspiele	Welzheimer Straße 33	Rudersberg	3867	317	07183 9316067	www.loewenlichtspiele.de	Mo–So 15:00–22:30
+39	Schulturnhalle	Schulstraße 49	Rudersberg	3889	339
+40	Kleinschwimmhalle im Schulzentrum			3889	340
+39	Turn- und Sportverein Oberndorf 1924 e.V.	Steingasse 21	Rudersberg	3935	416	07183 3220	www.tsv-oberndorf-1924.de
+56	Reiterhof Burghöfle	Burghöfle 3	Rudersberg	3936	596		www.reiterhof-burghoefle.de
+56	Reitanlage Hohe Tanne	Halde 1	Welzheim	3858	1233
+56	Leintalhof	Aichstruter Sägmühle 11	Welzheim	3943	1445
+63	Modellflugplatz Welzheim			3879	1581
+23	Dr. med. Ulrich Knaus			3891	2600
+46				3868	3118
+39	Kultur und Sportzentrum Jägerfeld	Erlenstraße 13	Ruppertshofen	3862	3124
+72	Gemeindebücherei im Rathaus			3886	3694		www.eschach.de/de/leben-freizeit/einrichtungen/buecherei	Di, Do 16:00–18:00
+46				3924	3705
+86	Jugendzentrum - Youth factory	Brühl 2	Abtsgmünd	3937	4979
+39	Motocross-Strecke Rudersberg			3971	7
+67	Panorama-Plattform am Strümpfelbachviadukt			3975	862
+67	Strümpfelbachviadukt			3964	876
+67	Feenblick			4028	959
+46				4015	1373
+87	Vereinsheim FZVA	Kaisersbacher Straße 30	Welzheim	3986	1515
+54	Dschungel-Golf			4030	1554
+79	Kasperletheater			4021	1557
+65	Schwabenpark	Hofwiesen 11	Kaisersbach	4023	1560	07182 936100	www.schwabenpark.de	Mo–So 10:00–18:00
+64	Streichelzoo			4027	1563
+79	Dschungel-Show			4024	1565
+60	Bogenparcours Jakobsberg			4020	2902		http://www.saurier-park.de/bogenparcours.html
+83	Obst- und Gartenbauverein Oberweissach e.V.			4131	27	07191 57804
+87	Ski & Wanderclub Cronhütte e.V.	Panoramaweg 18	Kaisersbach	4126	1874		www.swc-cronhuette.de
+56	Scheerhof	Wolfsmühle 1	Gschwend	4121	2846		scheerhof.de
+66	Museum Kiemele	Marktstraße 5	Eschach	4081	3392		museum-kiemele.de	Sa–So 11:00–17:00; Feiertag 11:00–17:00
+74	Sängerlust Oberweissach e.V.			4225	63
+86	Bürgerbegegnungsstätte Oberweissach			4233	85
+38	Radsportverein Unterweissach 1905 e.V.			4234	157
+83	Verein der Gartenfreunde Oberweißach/Bruch e.V.			4227	168
+39	Am Brucher Hang			4239	234
+66	Rechenspitzermuseum	Rathausplatz 3	Althütte	4181	704		www.althuette.de
+61	Eddi´s Biker-Residenz	Ebniseestraße 27	Althütte	4198	741	07183 42460	http://biker-residenz.de	Mi, So; Mo–Do 15:00–2:00; Fr 14:00–5:00; Sa 10:00–5:00; So 10:00–1:00
+23	Sprechdachs			4237	1000
+57	Bootsverleih Rader	Winnender Straße	Kaisersbach	4197	1110		www.biergarten-ebnisee.de
+66	Museum der Mittelsteinzeit & Geschichtenmuseum			4162	3908
+66	Kunst im Schloss			4163	3910		www.kiss-untergroeningen.de
+24	Physiopraxis im Gröninger Markt Ebert, Roth u. Kliemann	Aalener Straße 30	Abtsgmünd	4173	3939
+39	Turn- und Sporthalle Untergröningen	Rötenbergstraße 29	Abtsgmünd	4160	3980
+87	LandFrauenverein			4252	16
+23	Praxis Dr. med. K.S. Kussmann	Rathausstraße 2	Auenwald	4313	237	07191 58898	http://www.venolymph.de	Mo–Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00; Fr 9:00–12:00
+52				4318	270
+45				4316	271
+86	Jugendzeltlager Salbengehren	Salbengehren 1	Kaisersbach	4268	1064
+45				4280	1595
+56	Reiterhof Fritz	Mönchhof 49	Kaisersbach	4343	1647		www.reiterhof-fritz.de
+78	Bilderhaus e.V.	Brunnengässle 4	Gschwend	4339	2422		www.bilderhaus.de
+26	Praxis für Ergotherapie	Gmünder Straße 10	Gschwend	4331	2432	07972 9119560	http://www.ergotherapie-keefer.de
+1	Dr. D. Schüttler			4340	2432
+23	Arnold			4337	2436
+10	Praxis Dr. Maria Simon del Rio, Fachärztin für Innere Medizin	Schlechtbacher Straße 2	Gschwend	4338	2443	07972 411
+38,41	SV Frickenhofen Vereinsheim	Im Holzgehren 1	Gschwend	4255	2966		http://www.sv-frickenhofen.de
+39	Turn- und Festhalle Pommertsweiler	Obere Straße 23	Abtsgmünd	4339	4887
+2	Gemeinschaftspraxis für Kieferorthopädie und Zahnheilkunde Dres. Heike und Axel Laub	Lippoldsweiler Straße 3	Auenwald	4374	5		www.dreslaub.de
+44				4355	7
+0	Dr. med. Helmtrud Schindele und Ulf Dalkowski	Holzbachweg 4	Auenwald	4376	8	0719153181	hausarzt-auenwald.de	Mo–Sa 8:00–12:00
+87	Kleintierzuchtverein Weissacher Tal	Grasmulde 2	Auenwald	4361	91
+66	Museum Gschwend	Hagbergstraße 27	Gschwend	4419	2040
+67	Hagbergturm			4399	2111
+39	Sportgelände Gschwend			4362	2366
+39	Mehrzweckhalle Gschwend	Hagstraße 26	Gschwend	4368	2383		www.gschwend.de/de/gemeinde-gschwend/gemeindehallen/mehrzweckhalle-gschwend
+72	Öffentliche Bücherei Gschwend	Steingasse 15/2	Gschwend	4364	2397		www.gschwend.de/Mein-Gschwend/Kinder-Jugend-Bildung/Buecherei	Di 9:00–11:00, 15:00–17:30; Fr 15:00–17:30
+40	Wasserreich Gschwend	Steingasse 15	Gschwend	4363	2400		www.gschwend.de
+40,68	Naturbadesee Gschwend			4377	2496
+46				4382	2507
+67	Hohe Tannen			4400	2877
+74	Musikverein Oberbrüden	Bruckwiesen 15	Auenwald	4516	17		http://www.mv-oberbrueden.de
+41,42	Sportplatz TSV Sechselberg			4484	589
+38	TSV Sechselberg			4481	595
+44				4523	1793
+66	Historisches Molkereimuseum			4515	1818
+60	Schützenverein Horlachen			4459	2031		www.sv-horlachen.de
+78	Tanguda			4527	2116
+84	Angelsport & Fischzucht Neumühle	Neumühle 4	Gschwend	4502	2148	07972 912507	www.facebook.com/AngelsportFischzuchtNeumuhle/
+39	Sportgelände SpVgg Kirchenkirnberg			4600	1813
+87	Vereinsheim Dorfgemeinschaft	Dorfheimstraße 36	Gschwend	4569	2327		http://www.dg-honkling.de
+39	Bikepark			4615	3390
+45				4608	3482
+50				4608	3486
+46				4593	3508
+67	Altenbergturm			4629	4021			Immer offen
+67	Riesbergturm			4717	839
+67	Aussichtspunkt Hunnenburg			4750	1276
+65	Wasserwelt			4661	3437
+60	Schützenverein Sulzbach/Kocher			4716	3463		http://www.sv-sulzbach.de
+56	Reithalle	Schwarzenmühle 4	Murrhardt	4773	589
+45				4817	610
+44				4817	614
+44				4799	664
+45	Stadthalle Kleinspielfeld			4800	747
+86	Jugendzentrum Murrhardt	Oetingerstraße 3	Murrhardt	4796	765		http://www.dasjuze.de
+0	Dr. Dähmlow			4819	767
+72	Stadtbücherei	Oetingerstraße 1	Murrhardt	4795	769
+36				4771	782
+27	Diakonie - Logopädische Praxis	Karlstraße 6	Murrhardt	4806	784
+66	Carl-Schweizer-Museum	Seegasse 36	Murrhardt	4781	790		www.carl-schweizer-museum.de
+80	Klosterscheuer	Klosterhof 2	Murrhardt	4786	791		www.murrhardt.de/de/Kulturstadt/Murrlichtspiele
+31	Baan Bua	Rathausgasse 1	Murrhardt	4794	796
+50	Skaterpark			4821	800
+1,2	Dr. Eva Töckelt	Hauptstraße 46	Murrhardt	4784	805
+77	Volkshochschule	Obere Schulgasse 7	Murrhardt	4797	808	07192 935811	www.vhs-murrhardt.de
+38,41	Vereinsheim TSC Murrhardt	Fritz-Schweizer-Straße 34	Murrhardt	4805	821
+6	Dr. med. Maria-Cristina David	Theodor-Heuss-Straße 1	Murrhardt	4788	824	07192 7920
+0	Dres. Mariola & Magnus Pawelczyk	Theodor-Heuss-Straße 1	Murrhardt	4788	825	07192 8048
+8	Dres. med. Andreas Nadler / Claus F. Bonner	Theodor-Heuss-Straße 1	Murrhardt	4786	826	07192 7071
+23	Ärztehaus am Römerbad	Theodor-Heuss-Straße 1	Murrhardt	4787	826
+24	Physioprofil	Theodor-Heuss-Straße 1	Murrhardt	4789	826
+3	Dr. Mark Merfort	Theodor-Heuss-Straße 1	Murrhardt	4786	826
+4	Dr. med. Efstratios A. Kotziabassis	Theodor-Heuss-Straße 1	Murrhardt	4788	827	07192 2172860
+8	Dr. med. Bernd Ebner	Theodor-Heuss-Straße 1	Murrhardt	4787	827	07192 6516
+1	Zahnmedizin Murrhardt (MVZ)	Theodor-Heuss-Straße 1	Murrhardt	4787	828	07192 9363900
+24,26	Ergotherapie Heeb	Theodor-Heuss-Straße 1	Murrhardt	4786	828	07192 9360965	www.ergotherapie-murrhardt.de
+33	Momentum Fitness	Fornsbacher Straße 69	Murrhardt	4781	869	071929358511	www.momentum-fitness.de	Mo–So 5:00–23:00
+39	Gemeindehalle Fornsbach	Emil-Kasper-Straße 1	Murrhardt	4769	1517
+54	Minigolf am Waldsee	Am Waldsee 9	Murrhardt	4769	1634
+57	Bootsverleih Waldsee	Am Waldsee	Murrhardt	4767	1640
+68	Waldsee			4758	1661
+44				4754	1672
+56	Pferdehof Langert GbR	Langert 50	Fichtenberg	4794	1913		pferdehof-langert.beepworld.de
+60	Sportschützenverein Fichtenberg e.V.			4814	2033		ssvfichtenberg.de
+39	Sportkameradschaft Fichtenberg e.V.			4838	2137
+61	Taverne ETNA Retsina Bar	Wirkerstraße 19	Gaildorf	4827	2736	07971 919296
+24	Physiotherapie Sanamotion	Hauptstraße 45	Gaildorf	4784	2743	07971 260067	physiotherapie-sanamotion.de
+31	Elke Feistel - Massage Reiki	Wirkerstraße 6	Gaildorf	4843	2746		www.massagen-reiki-elkefeistel.de
+39	Spielvereinigung Unterrot e.V.			4799	2812		www.spielvereinigung-unterrot.de
+39	VdH Sulzbach-Laufen			4757	3522
+55	Golfclub Grafenhof			4805	4851
+56	Reitsportanlage Grafenhof			4842	4888		www.link-grafenhof.de
+33	Sportschule Asahi			4870	591
+36				4931	770
+38,60	TV Murrhardt Bogenschützen			4929	791
+36				4910	803
+39	VfR Murrhardt			4915	811
+40,46	Freibad Trauzenbachtal	Rudi-Gehring-Straße 18	Murrhardt	4922	821
+46				4915	830
+49				4886	842
+39	Trauzenbachhalle			4882	843
+24	Physiotherapie Lug-Weller & Pfalzer	Lindenstraße 39	Fichtenberg	4899	2066		www.praxis-lugweller.de
+44				4941	2085
+46				4914	2094
+68	Diebach-Stausee			4942	2095
+38,42	Vereinsheim Tennisclub Fichtenberg e.V.	Am Diebachsee 10	Fichtenberg	4939	2118		www.tc-fichtenberg.de
+1	Zahnarztpraxis Jörg Weissinger	Kirchweg 2	Fichtenberg	4856	2126			Termine nach Vereinbarung
+0	Praxis Dr. Schütt	Am Viechberg 6/1	Fichtenberg	4889	2129	07971 4142
+38	Vereinsheim SK Fichtenberg	Eichelhaldenweg 7	Fichtenberg	4881	2154		sk-fichtenberg.de
+39	Sportkameradschaft Fichtenberg e.V.			4877	2155
+32	Hebamme Franziska Steigerwald	Zum Bühl 7	Fichtenberg	4870	2364		www.franziskasteigerwald-hebamme.de
+66	Altes Schulgebäude	Fichtenberger Straße 14	Fichtenberg	4861	2391
+33	Fitnessclub Dynamic			4861	2414
+67	Kernerturm			4939	2583
+33	Athletic Fitness	Steinbeisstraße 6	Gaildorf	4863	2752		www.athleticfitness-gaildorf.de
+39	Bootshaus			4851	2826
+46				4870	2885
+40	Mineralfreibad Gaildorf	Kieselbergstraße 12	Gaildorf	4860	2888		www.gaildorf.de
+36				4968	764
+36				4950	800
+56	Reiterhof - CV Ponyfarm	Hinterbüchelberg 46	Murrhardt	4994	1289
+32	Hebamme Jana-Katrin Kleinhans	Gartenstraße 18	Gaildorf	4976	2662		www.hebamme-jana-kleinhans.de
+33	Comin Fitnessclub	Fraschstraße 25	Gaildorf	4986	2668		comin-fitnessclub.de	Mo–Fr 6:00–24:00; Sa, So 6:00–18:00
+23	CentrumMensch	Kochstraße 19	Gaildorf	4963	2681		www.centrum-mensch.de
+24	Physiotherapiepraxis Bader&Pfüller	Kanzleistraße 10	Gaildorf	4990	2689		www.praxis-bader-pfueller.de
+73	Musikschule On Stage Music	Karlstraße 32	Gaildorf	4992	2701		www.musikschule-osm.de
+73	Musikhaus Paul Urban	Karlstraße 22	Gaildorf	4995	2704			Mo–Fr 9:00–11:00, 12:00–19:00; Sa 10:00–13:00
+80	Sonnenlichtspiele Gaildorf e.V.	Karlstraße 13	Gaildorf	4998	2711	07971 978610	www.sonnenlichtspiele.de
+31	Tipp thai Massage	Schmiedstraße 3	Gaildorf	4999	2711
+39	Reha in Gaildorf	Karlstraße 19	Gaildorf	4993	2711	07971 9123174	gesundheitsrondell.de/standorte/gaildorf
+0,4	Zentrum Familienmedizin	Karlstraße 19	Gaildorf	4993	2711	07971 9697 0	familienmedizin-gaildorf.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00

@@ -1,0 +1,1145 @@
+67	Berghotel Bärenstein			81	197
+39	skiing arena			58	248
+67	Zigeunerfelsen			104	639
+66	Preßnitztalbahn			105	989		www.pressnitztalbahn.de
+66	Preßnitztalbahn Austellungs- und Fahrzeughalle			141	1035		www.pressnitztalbahn.de
+40	Freibad OT Sehma			319	55	0152 53 20 37 78
+45				322	58
+40	Freibad Schmalzgrube			276	1333	03734389808		Jun–Aug: Mo–So 10:00–19:00
+46				279	1333
+39	Sporthalle Satzung	Straße der Jugend 3	Marienberg	256	1969
+75	Liviland Marienberg Tanzinsel für allemit und ohne Behinderung		Marienberg	335	2100
+56	Pferdehof Satzung	Satzunger Hauptstraße 6	Marienberg	342	2118	0176 46602368	www.pferdehof-satzung.de
+72	Gemeindebücherei Königswalde	Jöhstädter Straße 10	Königswalde	447	505			Mo 15:00–17:00; Do 14:30–16:30; Di, Mi, Fr–So, Feiertag zu
+44				503	43
+87	Erzgebirgischer Modelleisenbahnclub Cunersdorf / Crottendorf e.V.			503	55		emec-cc.de
+86	Haus der Vereine - Alte Schule	August-Bebel-Straße 46	Annaberg-Buchholz	503	55
+38,48,46,44	Sportverein Pöhlatal	Lindenstraße 18A	Königswalde	489	459	03733 44584	http://www.sv-poehlatal-koenigswalde.de
+0		Annaberger Straße 3	Königswalde	468	469
+40	Freibad Steinbach			519	1687
+66	Besucherbergwerk Dorothea Stolln	Dorotheenstraße 8	Annaberg-Buchholz	582	17	0373 366218	www.dorotheastollen.de	Mo–Fr 9:00–14:00; Sa 10:00–14:00
+67	Lerchenhübel			599	177
+24	Praxis für Physiotherapie Brunner	Schmalzgrubner Straße 5	Jöhstadt	555	1489	037343 88368
+38,85	Hundesportverein Pressnitztal	Hauptstraße 1a	Jöhstadt	620	1492			Mi 16:00–20:00; Sa 14:00–20:00; Mo, Di, Do, Fr, So, Feiertag zu
+74	Schalmeienkapelle Steinbach	Hauptstraße 93	Jöhstadt	554	1648	037343 88804	www.schalmei-steinbach-erzgebirge.de
+45				696	8
+79	Eduard-von-Winterstein-Theater	Buchholzer Straße 67	Annaberg-Buchholz	749	33		www.erzgebirgische.theater
+24	Physiotherapie Riedel			744	74
+67	Erzgebirgsblick			730	266
+67	Aussichtsturm Pöhlberg			741	301			So, Mo 11:30–21:00; Di–Sa 11:30–22:00
+63	Landeplatz Pöhlberg Paraglider			661	322
+60	Schützenhof Preßnitztal			698	1461	037343 2047	www.schuetzenhof-erzgebirge.de	Nach Absprache
+33	Injoy	Karlsplatz 2	Annaberg-Buchholz	793	9		www.injoy-annaberg.de	Mo, Di, Do 8:00–22:00; Mi, Fr 7:00–22:00; So 10:00–15:00; Sa 10:00–15:00
+66	Adam-Ries-Museum	Johannisgasse 23	Annaberg-Buchholz	791	14		www.adam-ries-museum.de	Di–Fr 10:00–16:00; Sa 12:00–16:00; So, Mo zu
+66	Studienraum Carlfriedrich Claus	Johannisgasse 10	Annaberg-Buchholz	788	16		www.carlfriedrich-claus.de	Mi–Sa 12:00–17:00 in der Regel
+87	Anna+Sascha			770	17	03733671417	www.annasascha.de
+72	Stadtbibliothek			808	17
+24	KuraVital Physiotherapie			786	20
+1	Zahnarztpraxis Dimitrov			786	20			Mo–Fr 7:15–11:00, Mo, Mi 13:00–17:30
+33	Injoy Kurszentrum			786	20
+80	Gloria	Buchholzer Straße 10	Annaberg-Buchholz	788	21	03733 23126	filmbuehne-mittweida.de/kino/home/city163	Öffnet 30 Minuten vor Start des ersten Filmes
+66	Manufaktur der Träume	Buchholzer Straße 2	Annaberg-Buchholz	795	21		www.manufaktur-der-traeume.de	Mo–So 10:00–18:00; 24. Dez 10:00–14:00; 31. Dez 10:00–14:00
+7	HNO			783	22
+23	Dr. Kanzler			802	29
+1	Dr. Schlenz	Große Kartengasse	Annaberg-Buchholz	800	43
+66	Im Gößner			783	43		www.annaberg-buchholz.de/de/kultur/erzgebirgsmuseum.php
+66	Erzgebirgsmuseum			784	46		www.annaberg-buchholz.de/erzgebirgsmuseum/index.php	Di–So 10:00–17:00
+67	Kirchturm St. Annenkirche			784	50
+1	Schneider			811	56
+0	Dr.med. Andreas Schuster	Am Michaelisstollen 2	Annaberg-Buchholz	752	59	03733 2 35 33
+24		Adam-Ries-Straße 11	Annaberg-Buchholz	832	84
+24	Praxis für Physiotherapie Alter			831	89
+1	Zahnarztpraxis Zimmermann			831	89
+39	Kurt-Löser-Sportplatz	Parkstraße 4	Annaberg-Buchholz	781	129
+86	"Alte Brauerei" Jugend- und Kulturzentrum	Geyersdorfer Straße 34	Annaberg-Buchholz	846	139
+64	Wildtiergehege			781	173
+67	Aussichtsplattform			756	2162
+22	Erzgebirgsklinikum Annaberg			926	57	03733 800	http://www.erzgebirgsklinikum.de
+0,10	dieErzte - Gemeinschaftspraxis Gimbir & Schönherr	Barbara-Uthmann-Ring 131	Annaberg-Buchholz	933	89	03733 1434300	die-erzte.de
+33	All Time	Wiesaer Straße 2c	Annaberg-Buchholz	878	115	0174 9186718	all-time-fitness.de/studios/annaberg-buchholz	Immer offen
+27				878	120	03733289168
+14,10	Dr. med. J. Baumann	Adam-Ries-Straße 57b	Annaberg-Buchholz	879	120	03733 429287	dspp-baumann.de	Mo, Do 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 15:00–17:00; Fr 8:00–12:00
+23	B. Großmann			880	121	01603309212
+0	Dipl.-Med. J. Hammerschmidt			880	121	03733429284
+8,25	Dr. Czech / Dr. Waller / FA Leutert			881	121	0373314020
+17	Dr. Rudolph			881	121	0373324141
+11,10	Dr. med. J. Bernhardt			881	122	0373324149
+40	Schwimmhalle Atlantis	Chemnitzer Straße 30	Annaberg-Buchholz	906	127	03733 678939	www.sf-ana.de
+86	CVJM Jugendhaus "Alter Schafstall"	Am Wiesaer Weg 11a	Annaberg-Buchholz	948	147
+48	Turnhalle Geyersdorf	Geyersdorfer Hauptstraße 72	Annaberg-Buchholz	891	361
+46				953	149
+45				955	150
+50				956	154
+24	Physiotherapie Müller	Gewerbegebiet Nord 15	Mildenau	1012	653	03733 556617	http://physiotherapie-mildenau.de	Mo, Di, Do 7:00–18:30; Mi 7:00–15:00; Fr 7:00–12:00; Sa, So, Feiertag zu
+1	Zahnärztliche Gemeinschaftspraxis	Plattenthaler Weg 3	Mildenau	1003	657	03733 53458	www.zahnarzt-mildenau.de	Mo–Do 7:30–12:00, 13:30–18:00; Sa 7:30–12:00
+1	Zahnärztliche Gemeinschaftspraxis Horwath	Eisenstraße 20	Mildenau	971	660	03733 53936	www.zahnarztpraxis-horwath.de	Mi, Fr 8:30–13:00
+23	Dr. med. Gisbert Meyer	Annaberger Straße 12A	Mildenau	994	682	03733 53600		Mo, Di, Do 7:30–12:00, 14:30–17:30; Mi, Fr 7:30–12:00
+38,41,46	Sportlerheim Mildenau	Am Sportplatz 1	Mildenau	982	732	03733 58049	www.tsv-mildenau.de
+66	Preßnitztalmuseum			983	1233			So 13:30–16:30
+86	Haus der Kammbegegnungen	In der Gasse 3	Marienberg	984	2986	03735 6681251	kammbegegnungen.de	Herberge - nach Vereinbarung
+66	Heimatmuseum „Haus der erzgebirgischen Tradition“	Alte Brandleite 5	Deutschneudorf	1042	4633	037368 68899
+38,60	1. Schützenverein zu Wiesa	Am Christelfelsen 3	Thermalbad Wiesenbad	1128	56	03733 58120
+30	Klassische Homöopathie	Talstraße 30	Thermalbad Wiesenbad	1118	163	03733 419616	www.homoeopathie-unger.de
+45				1106	173
+39	Eisstadion			1105	175
+24	Physiotherapie Vogel	Wiesenbader Straße 3	Thermalbad Wiesenbad	1128	243	03733 555086	www.physio-luisenhof.de
+30,25	Die Osteopathin	Wiesenbader Straße 10	Thermalbad Wiesenbad	1126	252	03733 679627	http://www.osteo-wiesa.de
+66	Mauersberger-Museum	Hauptstraße 22	Großrückerswalde	1069	889
+44				1065	915
+66	Fortuna-Stolln	Deutschkatharinenberg 14	Deutschneudorf	1116	4390	03 73 68 1 29 42	http://www.fortunastollen.de
+30	Naturheilpraxis Richter	Bergstraße 25	Deutschneudorf	1051	4626		http://www.naturheilpraxis-richter.com
+23	Dipl.-Med. Martina Kaden	Bergstraße 8	Deutschneudorf	1051	4640	037368 428
+67	Schokoladefelsen			1220	358
+67	Bastei			1154	393
+67	Bismarckturm Thermalbad Wiesenbad			1182	412		www.bismarcktuerme.net/thermalbad-wiesenbad
+0	Arztpraxis Ahner	Mühle 12	Thermalbad Wiesenbad	1217	420
+44				1218	430
+40	Thermalbad Therme Miriquidi	Freiberger Straße 33	Thermalbad Wiesenbad	1186	431	03733 5041290	wiesenbad.de/thermalbad-und-rehaklinik/thermalbad	Mo, Fr 14:00–20:00; Di–Do 16:00–20:00; Sa, So, Feiertag 9:00–20:00
+22	Rehabilitationsklinik Miriquidi	Freiberger Straße 33	Thermalbad Wiesenbad	1182	448	03733 504 1103	wiesenbad.de/thermalbad-und-rehaklinik/rehaklinik
+79	Thermalbad Wiesenbad			1189	474
+44				1197	483
+36				1191	502
+67	Altes Gericht			1170	1527
+38	Vereinsheim ATSV	Gelobtland 27c	Marienberg	1243	1793
+40	Naturbad Rätzteich			1214	1817		www.aquamarien.de/raetzteich/
+44				1210	1824
+46				1210	1827
+67	Kleiner Stößerfelsen			1175	3551
+67	Stößerfelsen			1217	3603
+40	Freibad Neundorf	Am Sportplatz 5	Thermalbad Wiesenbad	1333	91		www.erzgebirge.de/freizeit/freibad-neundorf-freizeit2697
+24	Praxis für Physiotherapie Rühlow	Hauptstraße 76a	Thermalbad Wiesenbad	1332	144	03733 5005839
+1	Zahnarztpraxis Gärtner	Am Sportzentrum 2	Großrückerswalde	1284	1047	03735 682030
+72	Die Gemeindebibliothek	Marienberger Straße 72	Großrückerswalde	1284	1140	03735 2679874		Di 10:00–18:00; Do 10:00–16:00; Mo, Mi, Fr–So, Feiertag zu
+86	Kultur- und Begegnungszentrum (KuBZ)	Marienberger Straße 72	Großrückerswalde	1284	1141
+56	Wanderreitstation Reiterhof Schaarschmidt	Marienberger Straße 98	Großrückerswalde	1275	1183	03735 64579	www.reiterhof-schaarschmidt.de
+24	Praxis für Physiotherapie Linke	Marienberger Straße 139	Großrückerswalde	1301	1206	03735 609555
+66	Göpel			1295	2080
+66	Pochwerk			1303	2083
+67	Aussichtsfelsen Katzenstein			1327	2374
+67	Raubschlossberg			1302	2398
+67	Sophienstein			1304	3685
+78	Haus der Begegnung	Talstraße 47	Olbernhau	1313	3741	037360 20051	www.olbernhau.de/olbernhau/kultur/kult-hdb.htm
+24	Britt Reuter			1440	454
+67	Zeisigstein			1379	741
+67	Blauer Stein			1366	2128
+66	Molchner Stolln	Amtsseite-Dorfstraße 69	Marienberg	1371	2170		http://www.molchner-stolln.de
+86	Jugendclub Schießhäus'l			1435	2172
+45				1395	2185
+64	Lamagehege			1435	2327
+54	Minigolfanlage Lamaranch			1437	2338
+67	Stiftskanzel			1444	2374
+67	Vogeltoffelfelsen			1384	2459
+39	MSC Schwartenberg			1380	4417
+66	Erzgebirgisches Freilichtmuseum Seiffen	Hauptstraße 203	Seiffen/Erzgebirge	1395	4774	037362 8388	www.spielzeugmuseum-seiffen.de	Mo–So, Feiertag 10:00–12:30, 13:00–17:00
+46				1471	407
+78	Ambrossgut			1535	492
+67	Ziegenfelsen			1550	597
+66	Schloss- und Stadtmuseum			1548	649
+67	Sommerhalde			1465	870
+36				1481	1412
+66	Museum sächsisch-böhmisches Erzgebirge	Am Kaiserteich 3	Marienberg	1494	1557		www.marienberg.de/bergstadtkultur/museen/museum-saechsisch-boehmisches-erzgebirge/	Mo–So 10:00–18:00
+78	Stadthalle Marienberg	Walter-Mehnert-Straße 3		1527	1588
+23	Ärztehaus	Töpferstraße 1	Marienberg	1502	1598
+1	Dr.med B. Roßner			1504	1648
+80	Movie Kinocenter	Freiberger Straße 14	Marienberg	1515	1659
+78	Kultur- & Freizeitzentrum			1540	1672
+23	MVZ	Freiberger Straße	Marienberg	1545	1704
+24	Physiotherapie Uhlig			1484	1742			Mo–Mi 7:00–20:00; Fr 7:00–18:00
+67	Frankwarte			1509	3343
+38	Skihütte "Frankwarte"	Rübenauer Weg	Olbernhau	1526	3377		www.skiclub-olbernhau.de/huette.de
+67	Bilderrahmen Olbernhau Süd			1507	3401
+40	Hallen- und Freibad Olbernhau			1495	3533
+44				1497	3534
+46				1496	3538
+24	Physiotherapie Gründig	Grünthaler Straße 202	Olbernhau	1507	3633	037360 66041
+77	AZ Industrietechnik/ Volkshochschule	Jagdweg 1	Olbernhau	1487	3642
+66	Saigerhütte Grünthal	In der Hütte 2	Olbernhau	1496	3687		www.olbernhau.de/saigerhuette-gruenthal
+53	Kegelhalle Matthes	In der Hütte 12	Olbernhau	1496	3692	037360 71505
+66	Kupferhammer Museum Saigerhütte	An der Natzschung 5		1501	3701			Di–So 9:30–16:30
+67	Hexentanzplatz			1518	3725
+66	Modellbahnmuseum			1539	4450
+1	Zahnarztpraxis Budai	Feldweg 23	Seiffen/Erzgeb.	1500	4453	037362 7272		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Do 14:00–18:00; Fr 8:00–12:00; Mi zu
+66	Erzgebirgisches Spielzeugmuseum	Hauptstraße 73	Seiffen/Erzgeb.	1482	4484	037362 8239	www.spielzeugmuseum-seiffen.de	Mo–So 10:00–17:00
+66	Schauwerkstatt Seiffener Volkskunst	Bahnhofstraße 12	Seiffen/Erzgeb.	1509	4498	037362 7740	www.schauwerkstatt.de	Mo–So 10:00–17:00
+23	Dipl.-Med. Jürgen Dietze	Am Rathaus 3	Seiffen/Erzgeb.	1477	4511	037362 8241	http://www.arztpraxis-dietze.de	Mo, Mi, Do 7:30–12:30; Di 14:00–19:00
+72	Bibliothek Seiffen	Hauptstraße 95	Seiffen/Erzgeb.	1483	4527	037362 8288	seiffen.de/ort/bibliothek-seiffen/	Mo, Do 12:00–17:00; Di 13:00–18:00; Mi, Fr, Sa, So, Feiertag zu
+67	Bingenblick			1470	4537
+79	Freilichtbühne			1463	4538
+0	Facharzt für Allgemeinmedizin	Schwartenbergweg 7	Seiffen/Erzgeb.	1461	4626	037362 8314		Mo 7:00–12:00, 16:00–18:00; Di, Mi, Fr 8:00–12:00; Do 14:00–18:00
+67	Brückenklippe			1650	619
+72	Stadtbibliothek Wolkenstein			1557	661	037369 131 27		Mo, Di, Do 13:00–18:00
+1	Zahnarztpraxis Dr. Nolte			1571	691
+23	Heike Bruchhold			1570	693			Mo–Do 7:00–18:00; Fr 7:00–14:00
+40	Silber-Therme Warmbad	An der Silber-Therme 1	Wolkenstein	1633	810		www.warmbad.de	9:00–22:00
+67	Aussichtsturm Drei-Brüder-Höhe			1567	1246		drei-brueder-hoehe.de
+39	Offroadclub Hilmersdorf			1633	1278
+1	Oralchirurgie Marienberg			1569	1562
+33	Alltime Fitness Marienberg	Am Lautengrund 2	Marienberg	1593	1584		all-time-fitness.de	Mo–So 0:00–24:00
+40	Freizeitbad AQUA MARIEN	Am Lautengrund 5	Marienberg	1592	1606		www.aquamarien.de	Mo–So 10:00–22:00
+24	Marena Physio Aktiv			1580	1610	03735266741	www.marena-physio-aktiv.de	Mo–Do 8:00–20:00; Fr 8:00–16:00
+40	Erlebnisbecken			1589	1611			Mo–So 10:00–22:00
+40	Solebecken			1591	1611			Mo–So 10:00–22:00
+38,42	Tennisclub Marienberg 1969 e.V.			1578	1611	01729329406	www.tc-marienberg.de
+60	Rosenberg 1			1584	1762		http://www.mek-schuetzen.de/HTML/rosenberg.html
+67	Löwenkopf			1617	2175
+66	Serpentin- und Heimatmuseum	Bahnhofstraße 1	Marienberg	1585	2306	037363 7704	www.zoeblitz.eu/museen.php	Mo–Mi 11:00–15:30; Sa, So 13:00–16:00; Feiertag zu
+0	Arztpraxis Nikolaus Peltner (Susann Albrecht)	Zöblitzer Schulstraße 7	Marienberg	1579	2317			Mo 8:00–11:30, 14:30–17:00; Di, Do 10:00–10:30, 14:30–17:00; Mi, Fr 8:00–11:30
+44				1575	2317
+72	Stadtbibliothek Zöblitz			1578	2318			Di 9:00–12:00; Do 13:00–17:00
+0	Praxis Monika Fritzsch (Praktischer Arzt)	Johannisstraße 119	Marienberg	1567	2357			Mo 8:00–11:00, 14:00–18:00; Di 9:00–11:00; Mi, Fr 8:00–11:00; Do 8:00–11:00, 14:00–19:00
+86	Jugendklub Halb Sechse	Serpentinstraße 181a	Marienberg	1559	2394
+54	Minigolf Olbernhau			1641	3265			Mo–So 13:00–19:00
+1	Zahnarzt Köhler, Gerhard	Finkenaue 17	Olbernhau	1559	3288	037360 73460
+79	Jugend- und Kulturzentrum Theater Variabel	Markt 5	Olbernhau	1603	3349	037360 75797	www.theater-olbernhau.de/haus/raeume
+66	Museum Olbernhau	Markt 7	Olbernhau	1610	3350	037360 72180	http://www.museum-olbernhau.de	Mo, Do–So, Feiertag 10:00–17:00; 24. Dez, 25. Dez, 31. Dez zu; 10. Jan–31. Jan: zu
+10,11	MR Dr. med. Joachim Weißflog - Internist, Kardiologe	Markt 14	Olbernhau	1615	3354
+2	Praxis für Kieferorthopädie	Bahnhofstraße 5	Olbernhau	1597	3360		http://www.renner-kfo.de
+15	Dr. med. Lars Treffkorn	Albertstraße 2	Olbernhau	1601	3363
+23	Poliklinik Olbernhau	Albertstraße 2	Olbernhau	1600	3364		www.mvz-mek.de
+1	Dres. Kleemann	Grünthaler Straße 5	Olbernhau	1610	3371
+67	Historische Kulisse Ballhaus Tivoli			1612	3371
+1	Kaden Mario	Albertstraße 17	Olbernhau	1593	3381	037360 75282
+39	Turnhalle Goethestraße	Goethestraße 3	Olbernhau	1602	3383
+23	Dr.med. Andreas Weigel			1580	3405	037360 72556		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 9:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 14:00–16:00
+23	Arztpraxis für ganzheitliche Schmerztherapie	Saydaer Straße 3a	Olbernhau	1600	3417	037360 73313
+39	Sportkomplex Thomas-Mann-Straße	Thomas-Mann-Straße 9	Olbernhau	1550	3422	037360 79840
+45				1552	3433
+66	Hand Gottes Stollen			1608	3661	037360 35036	www.bergbau-live.de
+66	Schaubergwerk Gnade Gottes Erbstollen	Forstgartenweg 1b	Olbernhau	1602	3670	037360 35036	www.bergbau-live.de
+1	Gemeinschaftspraxis Preissler	Mortelbachstraße 15	Heidersdorf	1632	4164	037361 159938	heidersdorf.de/gewerbe/gemeinschaftpraxis-preissler/	Mo, Do 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 13:00–16:00
+50				1631	4192
+67	Kellerlochfelsen			1711	663
+67	Falkenhorstwand			1686	673
+23	Knappschafts-Klinik Warmbad	Am Kurpark 10	Wolkenstein	1652	800	037369 830	www.kbs.de/DE/05_medizinisches_netz/2_reha-kliniken/33_warmbad/InhaltsNav.html
+23	Frieder Fischer	An der Gärtnerei 71	Wolkenstein	1665	803
+44				1728	961
+39	Turnhalle Niederlauterstein	Schloßberg 28	Marienberg	1719	2004
+87	Vereinshaus Niederlauterstein	Schloßberg 25	Marienberg	1710	2007
+56	Pferdehof "Zur Annahöhe"	Vorwerk 209	Marienberg	1692	2386		www.pferdehof-annahoehe.de
+39	Turnhalle Blumenau	Kohlhaustraße 45	Olbernhau	1749	2887
+78	JUZ Kleinneuschönberg	Kleinneuschönberger Straße 54	Olbernhau	1722	3149	037360 66813	http://www.ex-school.de
+39	Sporthalle Kleinneuschönberg			1722	3153
+23	Dipl.-Med. Sabine Zimmermann	Heuweg 9	Olbernhau	1696	3219	037360 72605
+23	Dipl.-Med. Jens Schönfelder	Freiberger Straße 117	Olbernhau	1682	3225	037360 72591		Mo, Di, Mi, Fr 8:00–11:00; Do 10:00–12:00; Mo 15:00–17:00; Di, Do 14:00–18:00
+23	Arztpraxis	Alte Straße 16	Heidersdorf	1662	4179	037361 4103	http://www.arztpraxis-dietze.de	Mo, Do 15:00–18:00; Di, Fr 9:00–12:00
+24	Praxis für Physiotherapie Thierfelder-Weber	Alte Straße 15	Heidersdorf	1665	4180	037361 4451	http://www.physio-thierfelder.de	Mo–Fr 7:00–20:00; Sa, So, Feiertag zu
+24	Physiotherapie Edda Schneider	Brüxer Straße 15	Neuhausen/Erzgeb.	1742	4687
+39	Turnhalle Brüxer Straße	Brüxer Straße 22d	Neuhausen/Erzgeb.	1735	4691
+67	Buschecke			1747	4842
+67	Uvex-Ruh			1801	584
+67	Grelle-Blick			1791	599
+67	Sophie-Blick			1812	613
+56	Pferdezucht- und Reitanlage Groß	Warmbadstraße 20	Großolbersdorf	1818	824	037369 9251	www.reiterhof-erzgebirge.de
+29	Medizinische Fußpflege Anett Schreiter			1820	1222
+0	Dr. med. Ellen Schönherr			1791	1740	03735 61026		Mo, Fr 8:00–12:00; Di, Do 15:00–18:00; Mi 14:00–17:30
+38,41	SV Lauterbach			1801	1783
+41	Spielfeld Niederdorf			1798	1788
+49	Kletterwelt Erzgebirge	Marienberger Straße 36	Pockau-Lengefeld	1814	2108	0373566016	www.kletterwelt-erzgebirge.de	Di–Do 17:00–21:00, Fr–So 14:00–21:00
+46				1810	2109
+44				1805	2114
+67	Talkanzel			1845	2115
+45				1802	2117
+49				1797	2127		www.kletterwelt-erzgebirge.de
+56	Friesenhof Herrmann	Sorgauer Dorfstraße 19	Sorgau	1809	2481	037363 18670	friesenhof-herrmann.de
+46				1765	4078
+66	Glashüttenmuseum	Freiberger Straße 10	Neuhausen/Erzgeb.	1775	4622	037361 50999
+66	Nußknackermuseum	Bahnhofstraße 20-24	Neuhausen/Erzgeb.	1768	4671	037361 4161	http://www.nussknackermuseum-neuhausen.de	Mo–Fr 9:00–18:00; Sa, So, Feiertag 9:00–17:00
+66	technisches Museum "Alte Stuhlfabrik" Möbelausstellung	Bahnhofstraße 20-24	Neuhausen/Erzgeb.	1770	4673	037361 4161	http://www.nussknackermuseum-neuhausen.de/techn.-museum--alte-stuhlfabrik-.html	Mo–Fr 9:00–18:00; Sa, So, Feiertag 9:00–17:00
+66	Motorradausstellung Nussknackermuseum			1770	4677
+39	Schwartenbergstadion			1825	4755
+40	Frei- und Erlebnisbad Neuhausen			1834	4764
+46				1828	4768
+64	Wildgehege Goldhübel			1795	4844
+39	Trainingsstrecke MC Mittleres Erzgebirge e.V.			1930	41		www.mc-mek.de/de/
+67	Schöne Aussicht			1904	179
+0	Praxis für Allgemeinmedizin Löschner	Scharfensteiner Straße 9	Großolbersdorf	1945	877	037369 874240	hausarzt-loeschner.de	Mo 7:30–11:30, 14:00–17:30; Di, Fr 7:30–12:00; Mi 7:30–10:00; Do 7:30–11:30, 15:30–18:30; Sa, So, Feiertag zu
+66	Nummernschildmuseum			1910	887
+27	Praxis für Logopädie Stimmklang	Seilergasse 1	Großolbersdorf	1932	888	037369 876050	www.logopaedie-stimmklang.de
+66	Dorfmuseum "Sättlerhaus"	Schulstraße 16	Großolbersdorf	1916	906
+67	Martinsruhe			1933	1071
+67	Judeichhöhe			1868	2038
+44				1945	3211
+1	Zahnarztpraxis Pfaffroda	Am Kulturpark 2	Olbernhau	1924	3515	037360 6232		Mo 8:00–12:00, 15:00–18:00; Di 7:30–12:00, 13:00–18:00; Mi 7:00–12:00; Do 7:30–12:00, 13:00–17:00; Fr 7:30–12:00
+66	Polizeihistorisches Museum Schönfeld	Schönfelder Straße 12	Olbernhau	1913	3614
+67	Frohwalds Ruh, Pflanzgarten Dittmannsdorfer Höh			1931	3838
+39	Skilift Sayda im Mortelgrund			1887	4318
+67	Steinberg			1954	71
+46				1955	128
+40	Freibad Venusberg	Badstraße 26	Drebach	1952	135		www.gemeinde-drebach.de/tourismus/freibad.html	Mo–Fr 13:00–20:00; Sa–So 10:00–20:00; Schulferien Mo–So 10:00–20:00
+44				1951	137
+1	Dr. med. dent. Birgit Rother	Am Erlengrund 1	Drebach	1968	197	03725 77244
+67	Reinhardtsruh			1955	246
+66	Kleinkältemuseum			2040	505
+67	Heimatblick			2014	551
+67	Bergfried			2047	554
+44				2035	574
+44				1986	574
+1	Dr.Carola Lehnguth	Am Plan 38h		2005	583	0372577401
+24	Physiotherapie Lötzsch			2005	585
+33	Fitomat			1993	585
+46				1996	594
+1	Zahnarzt Beyer			2016	652
+24	Praxis für Physiotherapie Arnold	Hauptstraße 43	Großolbersdorf	1984	902	037369 88808	www.physiotherapie-arnold-gornau.de	Mo–Do 8:00–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+67	Schöne Aussicht an der Lindner-Villa			1957	925
+66	Museum Kalkwerk Lengefeld	Kalkwerk 4A	Pockau-Lengefeld	2008	1747
+3	Dagmar Richter	Flöhatalstraße 26	Pockau-Lengefeld	2048	2239	037367 9612
+1	Zahnarztpraxis Niedergesäß	Flöhatalstraße 29	Pockau-Lengefeld	2042	2254
+72	Bibliothek Pockau	Rathausstraße 10	Pockau-Lengefeld	2050	2255			Mo 13:00–16:30
+26	Ergotherapie Meier Cornelia	Flöhatalstraße 31	Pockau-Lengefeld	2041	2259	037367 86222
+24	Physiotherapeutische Praxis Ina Eckert	Lindenstraße 4A	Pockau-Lengefeld	2049	2262	037367 87952	http://www.pt-ina-eckert.de
+66	Technisches Museum Ölmühle Pockau	Mühlenweg 5b	Pockau-Lengefeld	1994	2288	037367 31319	pockau-lengefeld.de/profile/technisches-museum-oelmuehle/	15. Mai–15. Okt: Sa 13:00–17:00
+66	Museum Kurfürstliche Amtsfischerei Pockau	Fischereiweg 35	Pockau-Lengefeld	2048	2324		pockau-lengefeld.de/profile/museum-kurfuerstliche-amtsfischerei/
+67	Morgensterns Höhe			2004	2612
+83	Kleingärtnerverein "Kaiserallee"		Pockau-Lengefeld	1981	2659
+86	Jugendclub Wernsdorf			2001	2685
+24	Praxis für Physiotherapie Karla Erler			1957	3205	037360 72872		Mo–Do 7:30–19:30; Fr 7:30–16:00
+45				1994	3533
+67	Weber-Hans-Felsen			2137	551
+67	Hoher Schuss			2073	601
+67	Scharfensteiner Kanzel			2141	652
+23	Dipl.-Med. Sabine Blätterlein			2057	955
+0	Gemeinschaftspraxis Dr. med. G. Schröder / S. Schröder / R. Löser	Lengefelder Straße 3	Pockau-Lengefeld	2096	2188
+0	Hausarztpraxis MUDr. Zofia Marcisova	Rathausstraße 7	Pockau-Lengefeld	2053	2253
+67	Obere Aussicht Mehnerberg			2084	2379
+0	FA für Allgemeinmedizin	Lutherplatz 9	Sayda	2114	4187
+0	Gemeinschaftspraxis für Allgemeinmedizin	Lutherplatz 9	Sayda	2114	4187	037365 1325		Mo, Di, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+72	Bücherei Sayda	Am Markt 2	Sayda	2119	4204			Do 15:00–17:00; Mo, Di, Mi, Fr, Sa, So, Feiertag zu
+24	Physiotherapie Müller	Lange Gasse 3	Sayda	2109	4219	037365 1327		Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do 13:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Kleemann	Dresdner Straße 53	Sayda	2119	4220	037365 61666		Mo, Fr 8:00–12:30, 13:30–18:00; Di, Mi 8:00–12:00, 15:00–19:00; Do 8:00–13:00
+66	Feuerwehrmuseum			2110	4233
+86	Jugendverein Sayda	Roßplatz 1	Sayda	2115	4236		http://www.jvs-ev.de
+66	Erzgebirgisches Heimatmuseum „Hospital zu St. Johannis“	Dresdner Straße 78	Sayda	2100	4252	037365 97222	www.sayda.eu/tourismus/ausflugtipps/heimatmuseum-sayda/	So 9:00–12:00
+3	Frauenarztpraxis Dr. Silvia Kopra	Gartenstraße 13	Sayda	2097	4287	037365 1316	www.frauenaerzte-im-netz.de/aerzte/sayda/kopra/startseite.html	Mo, Mi 7:00–12:00; Di, Do 7:00–12:00, 13:00–17:30
+66	Straßenbaumaschinenmuseum			2108	4289
+67	Talblick			2108	4592
+44				2112	4665
+67	Affenstein			2236	539
+67	Fuchshöhe			2225	602
+67	Teufelsnase			2174	640
+67	Ebsens-Ruh			2235	727
+87	Kulturcafé	Lehngasse 2	Pockau-Lengefeld	2193	1916	037367 2490	pockau-lengefeld.de/profile/kulturverein-pockau-lengefeld-e-v-2/
+0	MUDr. Branislav Krošlák	Markt 2	Pockau-Lengefeld	2198	1927	037367 2214	www.arztpraxis-lengefeld.de
+53	Kegelbahn Lengefeld	Feldstraße 44	Pockau-Lengefeld	2234	1928
+72	Bibliothek Lengefeld	Kirchgasse 3	Pockau-Lengefeld	2200	1936
+24	Physiotherapie Claudia Findeisen	Freiberger Straße 9	Pockau-Lengefeld	2185	1944
+45				2177	1982
+40	Freibad Lengefeld	Schwimmbadstraße 31	Pockau-Lengefeld	2196	2008
+67	Karls Ruhe			2217	2101
+67	Oberammergauer Blick			2186	2186
+67	Jüdenstein			2191	2242
+1	Zahnarztpraxis Elena Buschmann	George-Bähr-Str. 1	Pockau-Lengefeld	2249	2671
+38	SV Blau-Weiß Schlößchen e.V.	Oberer Weg 79	Amtsberg	2316	501
+67	Reinhardshöhe			2299	513
+67	Zschimmerhoehe			2292	607
+67	Maxensruh			2260	822
+67	Flöhatal mit Burg Rauenstein			2336	2055
+24	Praxis für Physiotherapie Grzeschik	Rauenstein 14	Pockau-Lengefeld	2290	2066	037367 84330	www.physiotherapie-grzeschik.de	Mo, Mi, Do 8:00–19:00; Di 8:00–16:30; Fr 8:00–12:00; Sa, So, Feiertag zu
+67	Deschi Ruh			2324	2337
+38,60	Schützenverein Mittleres Erzgebirge e. V.			2288	2662		http://www.mek-schuetzen.de/index.html
+38,60	Schützenverein Dörnthal-Haselbach	Dörnthal 8	Olbernhau	2293	3173	037360 6271
+66	Heimatmuseum Dörnthal	Freiberger Straße 516	Olbernhau	2342	3367	037360 60239	www.olbernhau.de/heimatmuseum-doernthal-1	Do, So 14:00–17:00; Mo, Mi–Sa, Feiertag zu
+66	Kaltofenmühle	Freiberger Straße 55	Sayda	2299	4571			Di 9:00–16:00; Do 9:00–16:00; Sa–So 10:00–17:00
+44				2373	77
+1	Dr. Med. Joachim Fritzsche	Gerichtswiese 11	Amtsberg	2361	206
+67	Bodemerkanzel			2414	602
+67	Seminaristen Kanzel-Egers Rast			2363	632
+67	Mosens Ruh			2361	640
+66	Deutsches Enduro Museum	Neue Marienberger Straße 189b	Zschopau	2386	650		http://www.deutschesenduromuseum.de/index.html	Fr–So 10:00–18:00
+67	Heyde-Blick			2384	785
+22	Kreiskrankenhaus Zschopau	Alte Marienberger Straße 52	Zschopau	2352	794	03725 400
+38,57	Kanu Sport Verein Zschopau			2421	800
+86	Begegnungszentrum De Schul'	Schulstraße 1	Zschopau	2370	1013		de-schul.de
+39	Stadion der Bauarbeiter			2402	1015
+38	Vereinshaus	Siedlungsstraße 1	Zschopau	2376	1032
+73	Kreismusikschule Erzgebirgskreis			2453	677	03725 22 60 9	www.kreismusikschule-erzgebirgskreis.de
+40	Schwimmhalle Zschopau	Launer Ring 9	Zschopau	2545	681			Mo, Mi 6:30–21:00; Di 8:00–16:30; Do 8:00–17:00; Fr 6:30–22:00; Sa 8:00–22:00; So 8:00–21:00
+72	Stadtbibliothek „Jacob Georg Bodemer“ Zschopau	Schloss Wildeck 1	Zschopau	2459	684	03725 287190	sb-zschopau.lmscloud.net	Mo, Fr 12:00–18:00; Di, Do 10:00–18:00; letzter Sa im Monat 9:00–12:00; Mi, Feiertag zu
+24	Physiotherapie Vieweger & Förster	An der Kirche 2	Zschopau	2478	686
+67	Dicker Heinrich			2460	687
+66	Motorradmuseum	Schloss Wildeck 1	Zschopau	2459	689	03725 287170	www.schloss-wildeck.de/museum-0	Apr–Okt Mo, Do–So 10:00–17:00; Nov–März Mo, Do–So 10:00–16:00
+23	Dr. med. Barbara Härtwig	Altmarkt 6	Zschopau	2465	696			Mo 7:30–12:00, 13:00–18:00; Di, Do 7:30–12:00, 13:00–17:00; Mi 7:30–13:00
+23	Dr. med. Birger Path	Brühl 9	Zschopau	2491	708
+5	Dr. med. Andreas Rudolph	Waldkirchener Straße 2	Zschopau	2477	751
+7	Dr. med. Alexander Thiele	Beethovenstraße 16	Zschopau	2485	787
+23	Ärztehaus Haus A	Beethovenstraße 16	Zschopau	2484	788	03725 21107
+10	Dr. med. Ines Schmidt	Beethovenstraße 16	Zschopau	2484	789
+19	Dr. med. Torsten Dietrich	Beethovenstraße 16	Zschopau	2485	789
+4	Dipl.-Med. Günter Schössow	Beethovenstraße 16	Zschopau	2485	790
+4	Dr. med. Carola Herbst	Beethovenstraße 16	Zschopau	2484	790
+17	Dr. med. David Wahl	Robert-Koch-Straße 1	Zschopau	2479	790
+67	Auenblick			2526	823
+46				2476	855
+67	Teufelsnase			2546	936
+40	Freibad Krumhermersdorf			2461	1143
+46				2459	1152
+56	Reiterhof Kage	Hauptstraße 18	Börnichen/Erzgeb.	2476	1344		www.reiterhof-kage.de
+24	Physiotherapie Börnichen Jeffrey Backhaus	Dorfstraße 22a	Börnichen	2529	1396	037294 240093
+0	Praxis für Allgemeinmedizin Busik	Stülpnerweg 32	Börnichen	2474	1437	037294 240088	allgemeinmedizin-busik.de	Mo 8:00–12:00, 14:00–17:00; Di, Mi, Fr 8:00–12:00; Do 14:00–18:00; Sa, So, Feiertag zu
+87	Heimatfestverein Voigtsdorf	Erbgericht 2	Dorfchemnitz	2517	4051		www.voigtsdorf.de
+24	Physiotherapie Müller	Hauptstraße 204a	Dorfchemnitz	2496	4237	037365 175111	www.physiotherapiemirabellamueller.de
+56	Wanderreiterhof Dittersdorfer Höhe	Höhenweg 2	Amtsberg	2620	63	037209 2512	www.landgasthof-dittersdorferhoehe.de
+67	Dittersdorfer Höhe			2627	74
+46				2590	226
+36				2585	272
+44				2585	274
+75	Tanzschule Riedel	Ringstraße 1	Gornauon=dancing_school	2592	372	0173 3650759	tanzen-riedel.de	Mo–Fr 10:00–22:00
+27	Lisa Tröger			2588	374	015224775663
+24	Physiotherapie Andreas Uhlig	Straubeweg 6		2568	688	03725 20775	www.physiotherapieandreasuhlig.de	Mo–Do 7:30–19:00; Fr 7:30–12:00; Feiertag zu
+45				2557	751
+39	Sporthalle Grünhainichen	Chemnitzer Straße 67b	Grünhainichen	2649	1438		grundschule-im-gruenen.net
+67	Fuchsturm			2605	1654		gruenhainichen.com
+72	Gemeindebücherei Lippersdorf			2585	2570			Do 15:00–18:00; Feiertag zu
+67	Schützenberg			2648	3825
+67	Blick ins Zschopautal			2703	1020
+38,41	Grünhainichner BC "Blau-Weiß"	Chemnitzer Straße	Grünhainichen	2651	1462
+24,0	Physiotherapie Ines Holler	Grete-Wendt-Straße 42	Grünhainichen	2669	1478	037294 1650	gruenhainichen.com/profil/Physiotherapie-holler	Mo–Mi 7:30–18:30; Do–Fr 7:30–15:30
+0	Arztpraxis Gunar Gläser	Hohe Straße 6	Grünhainichen	2652	1517	037294 1250	http://www.praxisggg.de
+29	Podlogische Praxis Carmen Ullmann	Schulplatz	Grünhainichen	2666	1532
+87	Heimatverein Grünhainichen	Chemnitzer Straße	Grünhainichen	2676	1532		gruenhainichener-heimatverein.de
+1	Dr. Anke Nüßler	Chemnitzer Straße 45	Grünhainichen	2674	1533	037294 1207		Mo 9:00–11:00, 14:00–18:00; Di 8:00–12:00; Mi 14:00–19:00; Do 9:00–11:00, 14:00–18:00; Fr 8:00–12:00
+86	Jugendclub Grünhainichen	Nordstraße 10	Grünhainichen	2717	1578
+46				2721	1580
+66	Museum Erzgebirgische Volkskunst Grünhainichen	Chemnitzer Straße 20 a	Grünhainichen	2702	1583	037294 170 0	gruenhainichen.com/tourismus/museum-erzgebirgische-volkskunst-2/
+1	Dr. Heinz-Peter Krause	August-Bebel-Straße 58	Grünhainichen	2724	1776	037294 7180		Mo 7:30–11:00, 13:00–18:00; Di 7:30–11:00, 13:00–18:00; Mi 7:30–11:00; Do 7:30–11:00, 13:00–18:00; Fr 7:30–11:00, 13:00–15:00
+40	Freibad Borstendorf	August-Bebel-Straße	Grünhainichen	2725	1804
+63	MfV-Lippersdorf e.V.			2733	2500
+66	Eisenhammer Dorfchemnitz	Hauptstraße 11	Dorfchemnitz	2708	4306		http://www.eisenhammer-dorfchemnitz.de	Mai–Okt: Do–So 13:00–16:00; Nov–Apr zu
+67	Hahnhöhe			2846	672
+56	Pferdehof	Rochhausmühle 1	Grünhainichen	2760	1508
+56	Reitanlage"Hennersdorfer Sportverein e.V"			2881	939
+67	Teufelskanzel			2858	1580
+33	fit+ Eppendorf	Borstendorfer Straße 80	Eppendorf	2906	2295		eppendorf.fitplus-club.de	Mo–So, Feiertag 6:00–22:00
+38	SV Blau-Weiß Dittersbach	Bergstraße	Frauenstein	2924	4867
+67	Meridiansäule K13			3010	11
+0	Dr. med. Claudia Brauns	Zum Adelsberg 2	Chemnitz	3004	81	0371 56077130	praxis-kleinolbersdorf.de
+24	Physium Kleinolbersdorf			3004	81
+87	Wanderlatsch e.V.	Höllmühle 14a	Leubsdorf	3031	1369	037291 20323
+64	Wildgehege			2962	1631			Immer offen
+26	Ergotherapie Rahel Stephani	Hauptstraße 82	Leubsdorf	3003	1653		www.ergotherapie-stephani.de
+0,10	uhligpaxis	Borstendorfer Straße 3	Leubsdorf	2998	1670			Mo 8:00–12:00; Di 14:00–19:00; Mi 7:00–12:00; Do 14:00–19:00; Fr 8:00–11:00
+86	Kultur- und Dorfgemeinschaftszentrum Eppendorf	Bahnhofstraße 2a	Eppendorf	2991	2250
+1	Zahnarztpraxis Dabrowski	Leubsdorfer Straße 1c	Eppendorf	2962	2270	037293 506
+0	Praxis für Allgemeinmedizin Hertel	Borstendorfer Straße 2	Eppendorf	2988	2271	037293 799955		Mo, Di, Fr 8:00–11:00; Mi 8:00–12:00; Do 14:00–17:00; Sa, So, Feiertag zu
+26,27	BK Förderzentrum Ergotherapie, Logopädie, Frühförderung	Borstendorfer Straße 4	Eppendorf	2985	2274	037293 796990	www.ibk-sachsen.de	Mo–Fr 7:00–18:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Becker	Karl-Liebknecht-Straße 1	Eppendorf	2992	2278	037293 259	zahnarztpraxisbecker.de	Mo, Mi 11:00–19:00; Di, Do 8:00–15:00; Fr–So, Feiertag zu
+10,0	Facharztpraxis Ihle	Oederaner Straße 1	Eppendorf	3010	2288	037293 292		Mo, Do 8:00–11:00, 15:00–18:00; Di, Mi, Fr 8:00–11:00; Sa, So, Feiertag zu
+36				3000	2311
+44				2958	2315
+50				2959	2315
+46				2955	2330
+87	Vereinsheim Gränitz	Hofberg 1	Brand-Erbisdorf	3043	2861		www.brand-erbisdorf.de
+39	Sportlerheim Großhartmannsdorf			2992	3190
+1	Zahnarztpraxis Dipl.Stom. Thomas Kiel	Hauptstraße 161b	Großhartmannsdorf	3000	3195			Mo 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 13:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:30–18:00; Fr 8:00–12:00
+66	Mayoratsgut	Hofbuschweg 1	Großhartmannsdorf	2978	3204		www.grosshartmannsdorf.de/galerie/33295/ausstellung-museum.html	So 14:00–17:00
+29		Hauptstraße 203	Großhartmannsdorf	3034	3214
+86	Jugendclub Großhartmannsdorf	Hofbuschweg 11	Großhartmannsdorf	2994	3228
+46				2986	4256
+40	Erlebnisbad Mulda	Eppenflußweg 1	Mulda/Sa.	2990	4265	037320 8720	www.erlebnisbad-mulda.de
+39	Schulbuschschanze Dittersbach			2964	4860
+67	Blick auf Augustusburg			3060	551
+67	Kunnerstein			3052	862
+79	Waldbühne			3063	975
+66	Jagdtier- und Vogelkundemuseum			3125	992
+1	Zahnarztpraxis	Am Kurplatz 6	Augustusburg	3066	992	037291 6262	www.moser-augustusburg.de	Mo 7:00–19:00; Di, Mi, Fr 7:00–12:00; Do 13:00–19:00
+79	Schlosstheater			3126	994	037291 69254	www.schlosstheater-augustusburg.de
+66	Kutschenmuseum			3123	994
+66	Motorradmuseum			3127	999
+66	Brunnenhaus			3120	1000
+33	FITOMAT Augustusburg			3082	1012		fitomat.club/de/studios/augustusburg	Mo–So 6:00–22:00
+24	Physiotherapeutische Praxis Fordan	Marienberger Straße 40c	Augustusburg	3072	1013	037291 61155		Mo–Fr 8:00–12:00, 13:00–18:00; Sa, So, Feiertag zu
+24	Physiotherapie & Physio Fit	Marienberger Straße 25A	Augustusburg	3099	1023	037291 20208	http://www.physio-gerstmann-augustusburg.de/cms/index.php?id=701417	Mo–Fr 8:00–20:00; Sa 9:00–12:00; So, Feiertag zu
+1	Zahnärztliche Gemeinschaftspraxis	Querstraße 4	Augustusburg	3070	1035	037291 38080	http://www.augustusburger-zahnarzt.de	Mo–Do 7:30–13:00, 14:00–20:00; Fr 7:30–13:00
+0	Gemeinschaftspraxis	Morgensternstraße 1A	Augustusburg	3066	1054	037291 6401	http://hausarzt-augustusburg.de	Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–14:00
+67	Olymp			3070	1332
+46				3106	1339
+39	RC-Strecke Schellenberg			3112	1343
+67	Harthefelsen			3127	1453
+46				3059	3175
+44				3055	3182
+40	Naturbad "Neuer Teich"			3054	3182
+40	FKK-Strand			3080	3194
+87	Drei weiße Birken			3110	3662
+56	Reiterhof Eger - Arabergestüt Ramyr,Mulda	Gutsweg 1	Mulda/Sa.	3139	3974		reiterhof-eger.de
+0	Stefan Gneipel		Mulda/Sa.	3095	4057			Mo, Do 8:00–12:00; Di, Mi, Fr 11:00–12:00; Di, Do 16:00–18:00
+0	Dipl. Med. Lutz Kuhnert		Mulda/Sa.	3094	4058			Mo, Di, Do, Fr 8:00–12:00; Di 16:00–18:00; Do 15:00–17:00; Mi 8:00–10:30
+39	Muldentalhalle		Mulda/Sa.	3092	4071
+56	Bergbauernhof "Am heiteren Blick"	Oststraße 40	Mulda/Sa.	3080	4242	0173 3740532	www.bergbauernhof-mulda.de
+67	Burgberg			3130	4611
+56	Ponyhof Jägersruh	Augustusburger Straße 499	Chemnitz	3218	274	0174 9844 977	www.ponyhof-chemnitz.de
+64	Wildgehege			3244	320
+67	Pilz			3247	670
+0,10	Gemeinschaftspraxis Wenzel			3199	769	03729 1121840	www.praxis-wenzel.com	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Do 8:00–12:00, 14:00–18:00
+67	Drahtseilbahnblick			3191	910
+67	Drei-Berge-Blick (Fichtelberg, Keilberg, Pöhlberg)			3205	963
+39	Augustusburger Freizeitzentrum Rost´s Wiesen	An der Rodelbahn 1	Augustusburg	3182	971	037291 12451	www.rosts-wiesen.de	Mai–Okt 10:00–20:00; Nov–Apr 9:00–21:00
+67	Kantors Ruh			3156	986
+67	Pfaffstein			3159	1007
+56	Reitverein Flöha	Alte Augustusburger Straße 1	Leubsdorf	3190	1317		http://www.reitverein-floeha.de
+44				3244	1424
+38,63	Flugmodellsportverein "Otto Lilienthal" Langenau e.V.			3232	3061		http://www.fmsv-langenau.de
+44				3211	4879
+50				3348	150
+38	Walden e.V.	Eubaer Straße 233		3348	159		abenteuer-walden.de
+56	Reiterhof Morgenstern	Plauer Straße 30	Chemnitz	3348	307	0372 678 235 4	www.reiterhof-morgenstern.de
+46				3340	794
+66	Zeitreise Hohenfichte	Fabrikweg 1	Leubsdorf	3256	1297	037291 139791	www.zeitreise-hohenfichte.de
+55	Golfclub Erzgebirge - Golfpark Gahlenz			3317	2067
+38,60	Schützengesellschaft Gahlenz	Zum Schützenhaus 10	Oederan	3256	2138		http://www.sg-gahlenz.de
+24	Praxis für Physiotherapie Friedrich	Gahlenzer Straße 42	Oederan	3280	2163	037292 651016
+44				3290	3259
+33	Fitnessworld			3297	3263
+66	Trau auf Gott Erbstolln			3264	4349
+46				3353	204
+0	Hausarztpraxis Euba			3377	279	03726 788490	arztpraxis-euba.de/home.html	Mo, Do 8:00–11:30, 16:00–18:00; Di 8:00–11:30, 15:00–17:00; Mi, Fr 8:00–11:30
+44				3417	744
+45				3406	782
+39	Turnhalle Flöha-Plaue	Friedrich-Ludwig-Jahn-Straße 6		3409	784
+67	Bastei			3408	1342
+39	Sportverein „Grün-Weiß" Breitenau			3419	1607
+66	Dorfmuseum Gahlenz	Gahlenzer Straße 105	Oederan	3368	2223	037292 20975		Di–Do 9:00–16:00; So 14:00–17:00; Fr, Sa, Mo zu
+0	Dr. Weihnert- Müller	Hofpark 1a	Brand-Erbisdorf	3415	2922	037322 2947	www.arztpraxislangenau.de	Mo 8:00–11:00, 16:00–18:00; Di 8:00–11:00, 15:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–11:00
+1	Dr. med. S. Vogelsang	Hofpark 1a	Brand-Erbisdorf	3415	2923	037322 3864
+82	Jugendclub Alte Schule			3361	2943
+39	Central			3350	2954
+86	Bürger- und Vereinshaus Langenau	Neue Hauptstraße 127	Brand-Erbisdorf	3352	2955
+41	Sportlerheim SV Fortuna	Brander Straße 14	Brand-Erbisdorf	3402	2985	037322 2954
+46				3397	3047
+68	Pochwerkteich			3398	3049
+68	Unterer Pochwerkteich			3406	3062
+40	FKK-Strand			3396	3063
+43	Sportscheune	Hauptstraße 39	Lichtenberg/Erzgeb.	3391	3814		www.sportscheune.de
+73	Musikschule Lichtenberg			3424	4050		www.musikschule-lichtenberg.de
+1	Dr. Peter Franke	Alte Dorfstraße 12b	Lichtenberg/Erzgeb.	3435	4129			Mo–Fr 7:00–12:00; Mo, Do 13:00–18:00; Di 13:00–15:00
+39	Erzgebirgsring Lichtenberg	Mittelgebirgsstraße 1	Lichtenberg/Erzgeb.	3382	4437		www.erzgebirgsring.de
+56	Ferienhof “Kröhnertmühle”	Frauensteiner Straße 2	Frauenstein	3401	4817	03732684127	http://xn--ferienhof-krhnertmhle-sec8l.de
+24	Physiotherapie am Sattelgut			3480	692	03726 7907750	www.physio-floeha.de	Mo, Mi 8:00–19:00; Fr 8:00–17:00; Do 7:00–19:00; Di 7:00–18:00
+67	Am Fluss			3534	692
+44				3542	696
+86	Jugendzentrum "UFO"	Zur Baumwolle 39	Flöha	3494	717	03726 784080	http://www.jz-ufo.de	Mo–Fr 10:30–21:00
+72	Stadtbibliothek			3527	730	03726 2438		Mo–Fr 10:00–18:00
+26,25,30	Therapie mit Herz			3515	732	0176 81391424	therapieherz.de	Mo, Di, Do 8:00–18:00; Mi, Fr nach Vereinabrung
+1	Zahnarztpraxis Dr. Katharina Kandt	Augustusburger Straße 60	Flöha	3534	733	03726 2938	zahnarztpraxis-dr-kant.de	Mo–Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 14:00–16:00
+1	Zahnbrillant Praxis Dr. Annekathrin Bruder	Zur Baumwolle 26	Flöha	3509	734	03726 72950	http://zahnbrillant.de	Mo 7:30–17:30; Di, Do 8:00–18:00; Mi 7:30–14:00; Fr–So, Feiertag zu
+36				3506	737
+24	Physiotherape in motion			3528	743	03726 700866		Mo–Do 7:30–19:00; Fr 7:30–16:00
+24	Physioteam Schweigert	Zur Baumwolle 29	Flöha	3481	753	03726 710765	http://www.physioteam-schweigert.de/rahmen.htm
+0	Dr. med. Ihab Rangous			3513	756	03726 2280		Mo–Fr 8:00–12:00, Mo, Do 14:30–17:30
+86	Treffpunkt am Park	Augustusburger Straße 71	Flöha	3509	758		www.volkssolidaritaet.de/rv-freiberg-ev/soziale-angebote/begegnungsstaetten/hochhaus-floeha/	Mo–Do 9:00–16:00; Fr 9:00–15:00; nach Vereinbarung
+29	Friseur Fischer			3503	759			Mo 9:00–15:00; Di–Fr 7:30–18:00; Sa 7:00–13:00
+44				3486	776
+24	Physiotherapie Stopat	Zur Baumwolle 15	Flöha	3468	782	03726 2209		Mo, Mi 7:30–18:00; Di, Do 7:30–18:30; Fr 7:30–14:30
+4	Kinderarzt-Praxis Cornelia Katzorke			3467	804	03726 7890970	www.kinderarzt-floeha.de	Mo, Di, Do 8:00–11:00, 14:00–15:30; Mi 8:00–11:00; Fr 8:00–11:00, 14:00–15:00
+30,25	Villa mit Herz			3462	833	0176 81391424	therapieherz.de	Nach Vereinbarung
+10,0	Andreas Jähnichen			3528	1126	03726 2279		Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Do 10:00–12:00, 16:00–18:00; Sa, So, Feiertag zu
+72	Zweigbibliothek Falkenau			3526	1127			Di 10:00–17:00
+1	Dr. med Jörg Pastrnek	Straße der Einheit 7	Flöha	3544	1142	03726 4871		Mo, Do 8:30–12:00, 13:30–19:00; Di 13:00–18:00; Mi, Fr 8:00–13:00
+39	Sport- und Freizeitanlage Edmund Lehmann			3544	1161
+24	PlusPhysio			3545	1179	03726 792445		Mo–Fr 8:00–19:00
+0	Dipl.-Med. Gabriele Rochlitzer-Mattern	Augustusburger Straße 43	Oederan	3506	1613	037292 39620
+24	Physiotherapie Glück Auf	Schafweg 1	Brand-Erbisdorf	3462	2928		http://www.physiotherapie-glueck-auf.de
+38,60	Schützenverein Einheit Brand-Langenau 1844 e.V.			3466	2994	037322 521947	http://www.sv-langenau1844.de
+64	Damwildgehege Auerbach			3495	3082
+38,60	Schützengilde zu Brand 1835 e.V.	Kohlenstraße 49	Brand-Erbisdorf	3501	3278	037322 39014	www.sgi1835.de	Di 15:00–19:00
+40,68	Naturbad "Erzengler Teich"			3521	3413		http://www.erzengler.de	Mo–So, Feiertag 9:00–20:00
+40	FKK-Strand			3516	3417
+44				3529	3418
+46				3525	3422
+67	Aussichtspunkt Gerichtsstraße			3507	3721
+24	Praxis für Physiotherapie Susan Kempe	Lichtenberger Straße 1	Bobritzsch-Hilbersdorf	3547	4694	037325 139682
+66	Feuerwehrmuseum Niederwiesa	Chemnitzer Straße 1a	Niederwiesa	3631	184
+10,0	Irina Tarassenko	Dresdner Straße 7	Niederwiesa	3636	203	03726 7907613		Mo–Do 8:00–12:00; Di, Do 16:00–18:00
+27	Thera Med Plus	Dresdner Straße 7	Niederwiesa	3635	203	03726 716256		Di, Do 8:00–18:00
+23	Ärztehaus	Dresdner Straße 7	Niederwiesa	3636	204
+23	Caterina Enger	Dresdner Straße 7	Niederwiesa	3636	204	03726 2858		Mo–Fr 8:00–12:00; Di–Do 14:00–18:00
+3	Katja Tittmann	Dresdner Straße 7	Niederwiesa	3635	204	03726 2019		Mo, Mi 8:30–13:00; Di 8:30–12:30, 14:00–18:00; Do 8:30–12:30, 14:00–17:00; Fr 8:30–12:30
+1	Praxis Dr.med.dent. Susanne Möckel	Bahnhofstraße 5	Niederwiesa	3648	216	03726 6074		Mo, Do 8:00–12:30, 14:00–19:00; Di 8:00–12:30, 14:00–17:00; Mi 8:00–12:30; Fr 8:00–12:00
+33	Sportpark Flöha	Turnerstraße 15	Flöha	3620	627	03726 6585	sportpark-floeha.de	Mo–Do 7:00–21:00; Fr 7:00–20:00; Sa–So 9:00–18:00; Feiertag 9:00–18:00
+54	City Golf Flöha			3601	628	0177 4366448		Sa, So, Feiertag 13:00–18:00
+32	Kirsten Zeil			3581	657
+0,4	Gemeinschaftspraxis Dr.med. Gudrun Schirmer und Dipl.-Med. U. Schirmer			3581	659	03726 2851		Mo–Fr 8:00–12:00; Mo 15:00–18:00; Di 15:00–19:00; Do 15:00–17:00
+33	Lila Fitness 24h	Augustusburger Straße 23	Flöha	3582	659	0800 7003040	www.lila-fitness.de	Immer offen
+29	Quecki's flinke Füße			3581	662	03726792679		Mo, Di 8:00–11:30; Do 12:00–18:00; Sa nach Vereinbarung
+26	Ergotherapie Peggy Dömel			3578	667	03726 789945		Mo–Do 8:00–18:00; Fr 8:00–12:00
+28	Praxis für Psychotherapie Hartwig	Rudolf-Breitscheid-Straße 4A	Flöha	3586	693	03726 7926650	www.psychotherapie-hartwig.de	Nach Vereinbarung
+44				3598	694
+24,29	Fußpflegerin und Physiotherapeutin Katrin Wewetzer			3618	701	03726 788508
+3	Dr. med. Kerstin Garbe			3551	714	03726 44300		Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 14:00–17:00; Do 15:00–19:00; 1. und 3. Sa im Monat 9:00–11:00
+30	Pilzsachverständige W. & S. Friese			3578	715
+30,28	Heilpraktikerin für Psychotherapie Helga Friese			3578	716	03726 3941652
+24	Physiotherapie Ina Richter			3578	716	03726 3941651
+32	Janine Horn			3578	716	0172 3417593	http://www.xn--hebammenpraxis-flha-66b.de
+6	Dr. med. Stephanie Sieber			3583	719	03726 2534	www.augenarzt-floeha.de	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 13:00–16:00; Do 8:00–12:00, 13:00–15:00
+26,24	Gesundheitszentrum Einheit			3579	749	03726 7679583	gesundheitszentrum-einheit.de
+7	Dr. med. Fawad Samad			3561	750	03726 6165		Mo 8:00–12:00, 14:30–18:00; Di–Fr 8:00–12:00; Feiertag zu
+3	Dr. med. Ulrike Roscher			3561	752	03726 6197	www.lmkgmbh.de/LMK/mvzs/floeha/	Mo 8:00–12:00, 13:30–18:00; Di, Mi 8:00–13:00; Do 13:30–18:00; Fr 8:00–12:00; Feiertag zu
+0	Dr. med. Philipp Uhlmann			3561	753	03726 6164		Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:30; Mi 8:30–12:00; Fr 8:30–12:00; Feiertag zu
+23	Ärztehaus	Bahnhofstraße 9	Flöha	3562	753
+10	Irina Heinze			3563	753	03726 6198	www.lmkgmbh.de/LMK/mvzs/floeha/	Mo 7:00–11:00, 14:00–17:00; Di 7:00–11:00, 13:00–14:00; Mi 7:00–12:00 Hausbesuche; Do 7:00–11:00, 14:00–16:00; Fr 7:00–11:00
+8	OA Carsten Naß			3563	753	03726 6190	www.lmkgmbh.de/LMK/mvzs/floeha/	Di, Do 9:00–12:00 Schwestern anwesend; Mi 8:00–12:00, 13:00–17:00 Sprechzeit Herr Naß
+20	Röntgen Apparategemeinschaft			3562	754			Mo–Fr 7:30–12:00, 14:30–17:30; Feiertag zu
+15,16,25	Dipl.-Med. Bodo Böhme			3564	754	03726 6193		Mo–Fr 7:30–12:30; Feiertag zu
+19	Dipl.-Med. Undine Wolfrum			3563	754	03726 6109		Mo–Fr 8:00–11:00, 14:30–18:00; Feiertag zu
+24	Physiotherapie Landgraf			3563	755			Mo–Fr 7:00–21:00; Sa 8:00–12:00
+27	Logpädische Praxis Jana Kieser			3570	759	037206 893465		Mo–Do 8:00–17:00; Fr 8:00–13:00
+44				3603	763
+29	Fußpflege Andreas Giebe			3565	767	0173 8179053		Nach Vereinbarung
+36				3601	768
+24	Marie-Louise Martin			3562	768			Mo 8:00–16:00; Di–Do 8:00–18:00; Fr 8:00–15:00
+73	Musikschule Flöha	Bahnhofstraße 8a	Flöha	3574	774	03726 4832	www.kultur-mittelsachsen.de/musikschule.html
+86	Jugendclub Flöha	Kohlenstraße	Flöha	3552	822
+40	Freibad Falkenau			3616	1107	03726 2460	www.floeha.de/kultur-sport/freibad-falkenau/	Mo–So, Feiertag 10:00–20:00
+46				3616	1115
+72	Zweigbibliothek Falkenau	An der Aue 1	Flöha	3554	1122			Di 10:00–17:00
+62	Paintball-Sportclub Falkenau			3558	1192		www.paint-ball-arena.de
+67	Blick auf Augustusburg			3584	1260
+30,25	Luisa Simolka			3607	1621	0174 2659797	www.osteopathie-luisa-simolka.de	Di 9:00–19:00; Mi 8:00–15:00; Do 16:30–19:30
+4	Fachärztin für Kinder und Jugendmedizin Hönig	Chemnitzer Straße 39	Oederan	3609	1626	037292 21170		Mo, Mi 8:00–13:00; Di, Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+86	FreiRaum - Jugendhaus Oederan	Frankenberger Straße 20	Oederan	3637	1644
+24	Physio-vital Bahndorf & Lehnert	Dr.-Hermann-Schleenbecker-Straße 10	Oederan	3602	1649	037292 30144	http://physio-oederan.de
+24	Physiotherapie Gerlach & Forberg Oederan	Markt 12	Oederan	3615	1667	037292 21914	www.physiotherapie-gerlach-forberg.de	Mo, Mi 7:00–19:00; Di, Do 7:00–12:00; Fr–So, Feiertag zu
+26	Praxis für Ergotherapie Dömel	Markt 9	Oederan	3616	1676	037292 289944	www.ergotherapie-doemel.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+30	Naturheilpraxis Martina Lindner			3577	1677
+66	Die Weberei - Museum Oederan			3618	1679		www.oederan.de/tourismus-kultur/attraktionen-museen/die-weberei-museum-oederan	Di–Fr 12:00–17:00; Sa–So 12:00–17:00
+72	Stadtbibliothek Oederan	Markt 7	Oederan	3617	1679	037292 27120	oederan.bbopac.de	Di, Do, Fr 9:00–18:00; Mo, Mi, Sa, So, Feiertag zu
+86	Bürgersaal Oederan			3617	1682
+1	Dipl.-Stom. Thomas Held			3626	1684	0372924125
+1	MR Dr. med. dent. Wolfram Engelmann			3626	1685	03729260394
+1	Dipl.-Stom. Ilona Held			3626	1685	0372924220
+1	Dipl.-Stom. Christine Kindermann			3626	1685	0372924220
+28	Psychotherapeutin Sarah Günther			3612	1714	037292180229
+78	Volkskunstschule Im Spital	Freiberger Straße 29	Oederan	3624	1723		www.volkskunstschule.de
+0	Praxisgemeinschaft Colin John und Dr. Dirk Aurich	Fiedlerstraße 2	Oederan	3594	1736	037292 60267	http://praxis-dr-aurich.de	Mo 8:30–11:30, 14:00–18:00; Di 8:30–12:30, 16:00–18:00; Mi–Fr 8:30–12:30
+0	Arztpraxis Dipl.-Med. Jutta Gühler	Fiedlerstraße 5	Oederan	3599	1737	037292 4189
+33	Fitnessclub Oederan	Gerichtsstraße 23	Oederan	3585	1745	037292 28891	fitnessclub-oederan.de
+65	Miniaturpark „Klein-Erzgebirge“		Oederan	3620	1749	037292 5990	http://www.klein-erzgebirge.de
+24	Praxis für Physiotherapie Schimanski	Poststraße 9	Oederan	3590	1751	037292 20881	http://www.physio-schimanski.de	Mo–Do 7:00–19:00; Fr 7:00–15:30; Sa, So, Feiertag zu
+30	Ines-para-ti			3574	1757		ines-para-ti.de
+0	Praxis für Allgemeinmedizin	Lessingstraße 38	Oederan	3647	1808	037292 60231		Mo 8:00–13:00; Di 14:00–18:00; Mi 8:30–11:30; Do, Fr 8:00–12:00
+39	Hovawart Zuchtgemeinschaft			3572	1815		www.hovawarte.com/ost/index.php?id=35type=1
+67	Mopedtreff am Ranis			3559	2098
+44				3574	2430
+66	Bartholomäusschacht			3603	3194
+26	Stiehl	Großhartmannsdorfer Straße 11a	Brand-Erbisdorf	3581	3200	037322 51880
+39	SSV 91			3637	3256
+39	Bergstadthalle	Brandsteig 4	Brand-Erbisdorf	3639	3268
+45				3600	3284
+0	Dipl.-Med. U. Kreutzmann	Ring der Einheit 7a	Brand-Erbisdorf	3575	3287	037322 2243		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+44				3599	3288
+56	Süßenbachhof Familie Richter	Süßenbach 1C	Weißenborn/Erzgeb.	3594	4280	0172 4743430	www.suessenbachhofrichter.de
+10	Internist Dr.med. Arno Kobler			3589	4663	037325 6284
+1	Zahnarzt Dipl.med. E.-Chr. Kobler			3588	4663	037325 6472
+50	Skaterpark Braunsdorf			3743	171
+44				3678	190
+39	Walter-Reichert-Stadion			3694	212
+66	Bauernmuseum			3662	552
+39	Motorsportgelände "Vogeltal"			3719	579		www.mc-floeha.de	Di, Do 14:00–18:00; Sa 11:00–18:00
+45				3680	872
+67	Erzgebirgsblick			3669	1408
+87	Vereinshaus Börnichen	Frankenberger Straße 38	Oederan	3691	1586
+79	Waldbühne			3713	1604
+46				3674	1723
+52				3672	1732
+40	Erlebnisbad Oederan	Hainichener Straße 45	Oederan	3672	1733	037292 4407	http://erlebnisbad-oederan.de	Mo–So, Feiertag 8:00–20:00
+44				3673	1740
+46				3676	1746
+30	Heilpraktikerin Antje Matthes			3660	1840	037292283188
+39	Sportlerheim	Am Sportlerheim 6	Brand-Erbisdorf	3716	2777			Mo, Do 17:00–22:00; Di zu; Mi 16:00–22:00; Fr, Sa 17:00–24:00; So, Feiertag 11:00–14:00, 17:00–22:00
+46				3719	2779
+0	Dipl.-Med. K. Heisig	Talstraße 81	Brand-Erbisdorf	3697	2961	037322 2494
+1	Dipl.-Stom. I. Zimmermann	Talstraße 8	Brand-Erbisdorf	3682	3115	037322 2855
+29	Fußpflege Jutta Wagner	St. Michaeliser Straße 28	Brand-Erbisdorf	3670	3157
+19	Dipl.-Med. Billhardt	August-Bebel-Straße 42	Brand-Erbisdorf	3653	3168	037322 39758
+19	Dr. med. U. Schneider	August-Bebel-Straße 42	Brand-Erbisdorf	3653	3168	037322 39758
+42	Tennisverein Brand-Erbisdorf 92 e.V.	Jahnstraße 11	Brand-Erbisdorf	3702	3174		www.tvbrand-erbisdorf92.de.tl
+72	Stadtbibliothek	August-Bebel-Straße 29	Brand-Erbisdorf	3657	3175	0373 222246	brand-erbisdorf.bbopac.de/index	Mo, Fr 9:00–12:00, 13:00–18:00; Di, Do 13:00–18:00; Mi zu
+4	Henrietta Fernikova	Sonnenwirbel 1	Brand-Erbisdorf	3653	3181	037322 3660		Mo, Di, Do 8:00–11:00, 14:00–17:00; Mi, Fr 8:00–11:00
+3	Dr. Niese-Anke	Sonnenwirbel 1	Brand-Erbisdorf	3691	3190	037322 2587
+66	Huthaus Einigkeit	Jahnstraße 14	Brand-Erbisdorf	3717	3195	037322 50699		Di–So 7:00–12:00, 13:00–17:00
+24	Physiotherapie Oehme	Turnerstraße 6	Brand-Erbisdorf	3711	3210	037322 3802
+30	Heilpraktikerin Kerstin Meyer	Hauptstraße 8	Brand-Erbisdorf	3684	3216	037322 520152		Mo, Do 10:00–18:00
+24	B. Holze	Heinrich-Heine-Straße 3	Brand-Erbisdorf	3681	3224	037322 3470
+27	Logopädische Praxis R. Eike	Markt 9	Brand-Erbisdorf	3695	3225	037322 120016	logopaedie-eike.de/PraxisBrandErbisdorf.html
+10	Dr. med. Holderied	Markt 9	Brand-Erbisdorf	3695	3227	037322 2427		Mo–Fr 8:00–11:00; Di 15:30–17:30; Do 14:30–16:30
+1	Dipl.-Stom. H. Gehrhardt	Freiberger Straße 17	Brand-Erbisdorf	3720	3228	037322 3657
+1	Dipl.-Stom. A. Mäder	Freiberger Straße 17	Brand-Erbisdorf	3720	3228	037322 3657
+23	Dipl.-Med. M. Hofmann	Freiberger Straße 19	Brand-Erbisdorf	3725	3231	037322 2455
+6	Augenarztpraxis Boryana Krasteva	Freiberger Straße 19	Brand-Erbisdorf	3724	3231	037322 2428
+15	Praxis Ortuta	Freiberger Straße 19	Brand-Erbisdorf	3725	3231	037322 2429
+0	Praxis Dipl.-Med. Meyer	Freiberger Straße 19	Brand-Erbisdorf	3725	3232	037322 2558
+1	Dipl.-Stom. Chr. Jänig	Gartenweg 8	Brand-Erbisdorf	3664	3242	037322 2735
+0	Dr. med. Anna Prkno			3734	3269		www.kkh-freiberg.com/mvz/praxis-fuer-allgemeinmedizin-brand-erbisdorf/
+24	Physiotherapie Praxis Seidel	Berthelsdorfer Straße 1a	Brand-Erbisdorf	3698	3272	037322 81948	http://pt-seidel.de	Mo–Do 7:00–19:00; Fr 7:00–15:30
+86	Kinder- und Jugendfreizeitzentrum "Haasenweg"	Haasenweg 1a	Brand-Erbisdorf	3680	3291	037322 51122
+44				3740	3293
+44				3673	3303
+86	Jugendclub Brand-Erbisdorf			3678	3359
+38,75	Tanzsportverein Elixier	Hauptstraße 15	Weißenborn/Erzgeb.	3659	3567		http://www.tsvelixier.de
+50				3689	3942
+45				3690	3945
+39	Felix-Schoeller-Sporthalle	Lichtenberger Straße 6	Weißenborn/Erzgeb.	3701	3963
+46				3704	3967
+40	Freibad Weißenborn			3710	3974	03731 203891		Mo–So 10:00–19:00; Okt–Apr zu
+39	Heinz-Stange-Stadion			3714	4545
+79	Musikpavillon			3823	90
+38,57	Sportverein Grün-Weiß Niederwiesa e.V. Kanuabteilung	An der Zschopau 10	Niederwiesa	3813	127		http://www.kanu.de/_dbe,vereine,15-001.xhtml
+66	Historische Schauweberei Braunsdorf	Inselsteig 16	Niederwiesa	3751	268	037206 899800	historische-schauweberei-braunsdorf.de	Sa–So 10:00–16:00; Fr nach Vereinbarung
+67	Drei-Schlösser-Blick			3790	418
+67	Fichtelbergblick			3788	963
+44				3804	1433
+86	Jugendclub Schönerstadt			3804	1436
+54	Adventure Golf			3759	2064
+45				3758	3250
+53	Konstantin	Am Konstantin 40	Freiberg	3772	3386	03731 74634		Di 15:00–0:00; Mi–So 11:00–24:00; Mo zu
+56	Offenstall Weißenborn	Forstweg 21m	Weißenborn/Erzgeb.	3804	3996	0176 81560584	http://www.offenstall-weissenborn.de
+56	Reiterhof			3801	4001
+63	Modellflugplatz Weißenborn			3770	4206		www.mfc-freiberg.de
+30,25	Praxis für Osteopathie Grit Spittel	Am Kunstgraben 1	Bobritzsch-Hilbersdorf	3822	4485	037325 249489	www.osteopathie-bobritzsch.de	Mo–Fr nach Vereinbarung
+45				3856	56
+67	Hend's Blick			3925	225
+67	Wolfgangsruh			3918	232
+67	Harrasfelsen			3884	241
+40	FKK-Strand			3941	3164
+66	WassErleben			3868	3322	03731 74369	www.drei-brueder-schacht.de	Nach Vereinbarung (Anmeldung unter 49 3731 74369)
+8,25	Dr. med. Weiser	Am Daniel 7c	Brand-Erbisdorf	3912	3419	037322 2079		Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Claudia Fischer	Hauptstraße 134A	Freiberg	3901	3435	03731 76223	www.therapie-wellness-fischer.de
+53	Bowling-Café am Stollnhaus	Hauptstraße 139	Freiberg	3904	3439	03731 768250	http://www.new-strike.de/index1.html	Okt–Apr: Mo 14:00–21:00; Di 16:00–22:00; Mi–Do 14:00–21:00; Fr 14:00–23:00; Sa 14:00–24:00; So 14:00–20:00
+29	Podologie im Stollnhaus	Hauptstraße 149	Freiberg	3918	3441	03731 203283	www.fusspflege-freiberg.de
+0	Ulrike Meyer	Hauptstraße 149	Freiberg	3917	3442	03731 74783
+1	Karsten Rech	Hauptstraße 149	Freiberg	3917	3442	03731 76336
+24	Marita Pampus	Hauptstraße 149	Freiberg	3918	3442	03731 76223
+86	Bürgerhaus Sohra	Ortsstraße 26b	Bobritzsch-Hilbersdorf	3855	4807
+56	Reit- und Pensionsstall Recht	Hermann-Fischer-Straße 19	Frankenberg/Sa.	4016	223	0172 3714245	reitstall-recht.de
+56	Reitstall Wiesener	Frankenberger Straße 43	Frankenberg/Sa.	3995	670	01522 9206280
+39	Sport- und Kulturhalle Frankenstein	Am Kemnitzbach 29	Oederan	4008	2089
+39	Sporthalle Oberschöna			3957	2568
+50				4049	3162
+40,68	Waldbad "Großer Teich"			3951	3175			Mo–So 7:00–21:00
+44				4036	3202
+21	Dr.med Christian Süß	Franz-Kögler-Ring 135	Freiberg	4041	3211	03731 787524		Mo–Fr 8:00–12:00; Mo 14:00–18:00; Mi 14:00–18:00
+21	Dr.med Roland Haßelbacher	Franz-Kögler-Ring 135	Freiberg	4041	3211	03731 787524		Mo–Fr 8:00–12:00; Mo 14:00–18:00; Mi 14:00–18:00
+14	Dr.med Katrin Haßelbacher	Franz-Kögler-Ring 135	Freiberg	4041	3211	03731 787524		Mo–Fr 8:00–12:00; Mo 14:00–18:00; Mi 14:00–18:00
+3	Praxis mit Tagesklinik Lutz Naumann und Andrea Heller	Franz-Kögler-Ring 135	Freiberg	4042	3212	03731 73253		Mo 7:30–18:00; Di 7:30–18:00; Mi 7:30–12:00; Do 7:30–18:00; Fr 7:30–18:00
+1	Dr. Kujat			4044	3273	0373123252	www.zahnarztpraxis-am-forstweg.de
+4	Dr.med Kathrin Schmidt	Forstweg 27	Freiberg	4045	3293	03731 76069		Mo, Do 8:00–12:00, 15:00–18:00; Di–Fr 8:00–12:00
+1	Dr. med Carmen Paul	Forstweg 27	Freiberg	4046	3294	03731 76047		Mo–Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00
+23	Ärztehaus am Unicent	Karl-Kegel-Straße 71	Freiberg	4045	3295
+24	Physiotherapie Ulrike Schieferbein	Forstweg 27	Freiberg	4045	3296	03731 76427		Mo, Mi 8:00–18:30; Di, Do 8:00–15:30; Fr 8:00–13:00
+0	Dr.med Kathrin Göbel	Forstweg 27	Freiberg	4044	3296	03731 76003		Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Dr. med Barbara Klähr	Forstweg 27	Freiberg	4045	3296	03731 212525
+3	Dipl.med Sabine Forsthoffer	Forstweg 27	Freiberg	4045	3297	03731 765357		Mo–Fr 8:00–12:00; Mo, Di, Do 13:00–18:00
+38	Kreissportbund Mittelsachsen e.V.			4036	3297	037311633340	www.ksb-mittelsachsen.de
+23	Ärztehaus Wasserberg	Tschaikowskistraße 57a	Freiberg	4038	3325
+14	Diabetes-Schwerpunktpraxis Dipl.-Med. Christiane Roesler	Tschaikowskistraße 57A	Freiberg	4039	3327	03731 34754		Mo, Di, Do, Fr 7:00–12:00, Mo, Di 14:00–18:00
+45				4022	3353
+39	ITCCA Freiberg Schule für Tai Chi Chuan und Ch'i Kung	Brander Straße 39	Freiberg	4047	3384	0173 3876655	www.itcca-freiberg.de
+44				3983	3426
+61	Gartengaststätte Einigkeit	Berthelsdorfer Straße 110	Freiberg	4003	3508	03731 696805	http://www.sachsen-dart.de/index.htm
+62	Saxoniaring Kartclub Freiberg e.V.			4044	3831	01744028716	www.saxoniaring-freiberg.de
+79	Freilichtbühne Niederbobritzsch			3998	4312
+44				4003	4358
+1				3985	4369	037325 6523		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+23	Dr. med. Helmut Lutter			3987	4376	037325 6521		Mo–Fr 8:00–12:00, Mo 16:00–18:00; Sa, So, Feiertag zu
+39	Sportplatz Niederbobritzsch			4000	4383
+45				3987	4399
+46				4079	221
+45				4079	243
+66	Zeit-Werk-Stadt	Chemnitzer Straße 64	Frankenberg/Sa.	4085	248		www.zeit-werk-stadt.de	Mi–Fr 10:00–15:00; Sa–So 10:00–16:30; Feiertag offen
+38	Beatz - Broken Beat Crew	Chemnitzer Straße 21	Frankenberg/Sa.	4100	310	01749328613	brokenbeatcrew.com	Do 16:00–18:30
+30,25	Mohr			4110	317
+72	Stadt- und Kinderbibliothek			4118	325			Mo, Di, Do, Fr 9:00–12:00, Di, Do 13:00–17:30, Mo 13:00–16:00; Feiertag, Mi, Sa, So zu
+33	K5 Sports & Lifestyle			4120	336			Mo, Mi 9:00–12:00; Di, Do 16:00–20:00; offen rund um die Uhr für Mitglieder
+19	Dr. Olaf Schirmer			4108	349	037208 3331	www.poliklinik-chemnitz.de/aerzte/chirurgie/dr-med-olaf-schirmer.html	Mo 8:00–13:00, 14:00–18:00; Di 11:00–12:30, 13:30–17:00; Mi 8:00–14:00; Fr 8:00–13:00; Do, Sa, So, Feiertag zu
+7	dr. med. Lukas Grän			4108	349	037208 3333	www.poliklinik-chemnitz.de/aerzte/hno-heilkunde/dr-lukas-graen.html	Mo 8:00–13:00, 14:00–18:00; Di, Mi, Do 8:30–14:00; Fr, Sa, So, Feiertag zu
+16	Ulrike Mittelbach			4108	349	037206 892858	www.kjp-mittelbach.de	Nach Vereinbarung
+26	Ergotherapie Christin Lohmann			4110	350	037206 895521		Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 13:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+39	KKT Dojo	Lutherplatz 1	Frankenberg/Sa.	4120	354		www.kampfkunstteam.de
+79	Tribühne im Park			4120	356
+1	Dr. Ralf Heusinger			4136	358	037206 2141
+24	Physiotherapie Franziska Endt			4125	364	037206 568151	www.physiotherapie-endt.de	Nach Vereinbarung
+28	Dr.med. Antje Keller			4126	365	037206 84005		Mo, Do 8:00–12:00; Di 13:00–18:00; Fr 8:00–10:00; Sa, So, Feiertag zu
+4	Dr.med. Weinhold			4112	377
+1	Zahnarztpraxis Ines Kumpf	August-Bebel-Straße 6	Frankenberg/Sa.	4112	378
+3	Frauenärztin Dipl.-Med. Erdmann			4128	387
+1	Dr. Michael Helas			4121	394
+23	MVZ	Humboldtstraße 30	Frankenberg/Sa.	4116	396
+11,10	Dr. Andrea Völker	Humboldtstraße 30	Frankenberg/Sa.	4115	397
+6	Dr. Susann Elitzer			4119	397
+33	Fitness-Club Frankenberg Peter Klug	Humboldtstraße 28		4112	405
+23	Dres. Ellen Barth und Dirk Harlos			4092	416
+0,10,25	Gemeinschaftspraxis Dr. Brigitte Knüpfer, Dr. Franziska Seiß	Humboldtstraße 25	Frankenberg/Sa.	4114	420			Mo 8:00–11:30, 13:30–18:00; Di 8:00–11:30, 13:30–17:00; Mi 8:00–11:30, 13:30–15:00; Do 8:00–11:30, 13:30–17:00; Fr 8:00–11:30; Feiertag zu
+48,41	Jahnkampfbahn			4137	428
+86	Haus der Vereine	Bahnhofstraße 1	Frankenberg/Sa.	4114	431
+86	Kulturinsel			4121	442			Mo–Mi, Fr 14:00–18:00; Do zu
+39	Sportzentrum Frankenberg	Max-Kästner-Straße 16	Frankenberg/Sa.	4140	451
+21	Dialysezentrum Frankenberg	Max-Kästner-Straße 32	Frankenberg/Sa.	4136	476		www.dialyse-chemnitz.de
+26	Ergotherapie Peggy Dömmel			4076	521	037206 899644		Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+27	Logopäde Jana Kieser			4076	522	037206 73915	www.logopaediejanakieser.de	Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–14:00; Sa, So, Feiertag zu
+24	Physiotherapie Heike Bahndorf			4061	525	015223205466
+0,10	Dr. Rüdiger Milde			4145	543
+0	Dipl-Med. Jochen Vogelsang	Beethovenstraße 7a		4146	553	037206 2825		Mo 7:30–11:00, 16:00–19:00; Di–Mi 7:30–11:00; Do 7:30–11:00, 16:00–18:00; Fr 7:30–11:00
+46				4097	561
+31	Wellness	Kirschallee 2	Frankenberg/Sa.	4077	1200	037206 81502	http://www.kutscherstube-altmann.de/wellness/
+38,41,61,44,82,46	Langenstriegiser SV Grün-Weiß	An der Kleinen Striegis 52	Frankenberg/Sa.	4066	1214	037206 71869	www.langenstriegiser-sv.de
+45				4051	3156
+39	Platz der Einheit			4062	3162
+39	Mumm Sport- und Gesundheitszentrum	Chemnitzer Straße 133	Freiberg	4076	3170	03731 698986
+44				4121	3171
+46				4118	3172
+80	Kinopolis Freiberg			4079	3177
+45				4115	3203
+24	Heike Springhetti	Straße der Einheit 29	Freiberg	4079	3204	03731 74202	http://www.physio-springhetti.de	Mo–Do 7:00–18:00; Fr 7:00–12:00
+30	Dr. med. Ursula Walter	Straße der Einheit 29	Freiberg	4079	3205	03731 74169	www.praxis-dr-ursula-walter.de
+10	Dr. med. Susanne Bock	Straße der Einheit 29	Freiberg	4079	3205	03731 7753820	http://praxis-bock-freiberg.de	Mo 8:00–11:00; Di 8:00–12:00; Mi 8:00–11:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+1	Gisela Matthes	Straße der Einheit 29	Freiberg	4080	3205	03731 2070220		Mo, Do 8:00–12:30, 13:30–18:00; Di 8:00–13:00; Mi 8:00–14:30; Fr 8:00–11:00
+10	Dr. Susanne Bock	Straße der Einheit 29	Freiberg	4079	3205	03731 72202
+1	Dipl.-Med. Eva-Maria Mieth	Straße der Einheit 29	Freiberg	4078	3206	03731 73125
+23	Ärztehaus Am Mühlteich	Straße der Einheit 29	Freiberg	4079	3206
+48	Glückauf-Stadion			4117	3209
+46				4114	3209
+23	Dr. med. A. Schellenberg	Am Mühlteich 18	Freiberg	4070	3219
+73	Musikschule Mittelsachsen	Brückenstraße 3	Freiberg	4123	3222	03731 798130	www.kultur-mittelsachsen.de/musikschule.html
+48	Rehabilitationspraxis Karina Sonntag	Karl-Kegel-Straße 20A	Freiberg	4051	3232	03731 1636944
+45				4058	3250
+44				4057	3252
+23	Dr. Sigurd Bochmann	Obergasse 24	Freiberg	4117	3271	03731 774 292	http://www.pensionen-mit-charme.de/pension/bed-breakfast-freiberg	Mo 8:00–12:00, 16:00–18:00; Di 9:00–15:00; Mi–Fr 8:00–12:00
+1	Zahnärztliche Gemeinschaftspraxis Dr. med. Frank Meier und Dr. med. dent. Kai Dämmig	Obergasse 16	Freiberg	4121	3298	03731 220 66	http://www.zahnarzt-freiberg.homepage.t-online.de	Mo 7:30–12:00, 14:00–19:00; Di 7:30–12:00, 14:00–18:00; Mi 7:30–13:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–13:00
+64	Tierpark	Chemnitzer Straße 8T	Freiberg	4139	3312		fv-freiberger-tierpark.de	16. Apr–15. Okt: 9:00–17:00; 16. Okt–15. Apr: 9:00–15:30; Mo zu
+44				4059	3316
+1	Zahnarztpraxis Dr. Kujat	Forstweg 49	Freiberg	4069	3318	03731 23252	www.zahnarztpraxis-am-forstweg.de	Mo, Di, Do 7:45–19:00; Mi, Fr 7:45–13:00; Feiertag zu
+45				4067	3328
+39	Ernst-Grube-Sporthalle	Tschaikowskistraße 2	Freiberg	4064	3332
+30	Naturheilpraxis im Hospitalgut	Lessingstraße 53	Freiberg	4139	3337	03731 202147	www.drlang-qigong.de
+7	Dr. Med. Anne Helm	Forstweg 27	Freiberg	4089	3341		www.hno.praxis-helm.de
+0	Therese Nepp	Forstweg 27	Freiberg	4089	3341	03731 765188		Mo 8:00–12:00, 16:00–18:00; Di, Do, Fr 8:00–12:00; Mi 8:00–10:00
+40	Johannisbad Freiberg	Johann-Sebastian-Bach-Straße 1A	Freiberg	4148	3344			Di, Do 11:00–21:45; Mi, Fr 7:00–21:45; Sa, So 9:00–21:45
+40	Johannisbad			4147	3352	03731 20020	www.johannisbad-freiberg.de	Di, Do 10:00–22:00; Mi, Fr 7:00–22:00; Sa, So, Feiertag 9:00–22:00
+38,75	Tanzsportverein Schwarz-Weiß Freiberg e. V.	Olbernhauer Straße 17	Freiberg	4110	3374	0162 4790008	www.schwarz-weiss-freiberg.de
+24	Physiotherapie Annett Große	Brander Straße 11b	Freiberg	4070	3393	03731 691565	http://www.annett-grosse.de	Mo–Fr 8:00–18:00
+44				4094	3395
+45				4095	3397
+6	Augenarztpraxis Dr. med. univ. Alexander Mette	Turnerstraße 8	Freiberg	4131	3400	03731 7985850	http://www.augenarzt-freiberg.de	Mo, Di, Do 14:00–16:00; Mi, Fr 8:00–12:00
+45				4121	3403
+2	Kieferorthopäde Dipl.-Stom. Holger Schulz	Annaberger Straße 19	Freiberg	4109	3403	03731 22897		Mo–Mi 8:00–12:00, 13:00–17:00
+87	Mütter- und Begegnungszentrum			4149	3408	03731 22010
+49	Kletterwand des SMF e.V.			4129	3409		www.smf-ev.de
+44				4130	3410
+24	Physiotherapie Silke Tasler	Körnerstraße 4	Freiberg	4139	3413	03731 775246	www.physio-tasler.de	Mo–Mi 7:00–18:00, Do 7:00–12:00, 14:00–17:00; Fr 7:00–12:00; nach Vereinbarung
+45				4130	3422
+0	Allgemeinärztin Dr. med. Uta Knauf	Dörnerzaunstraße 1	Freiberg	4123	3422	03731 464464		Mo 8:00–12:00, 16:00–19:00; Di 8:00–15:00; Mi, Fr 8:00–12:00; Do 16:00–19:00
+8,9	TESCHE Orthopädie Sportmedizin Kinesiologie	Dörnerzaunstraße 1	Freiberg	4122	3423	03731 464408
+23	Ärztehaus	Dörnerzaunstraße 1	Freiberg	4122	3423
+8	Lutz Päßler	Dörnerzaunstraße 1	Freiberg	4122	3424	03731 464100
+6	Augenzentrum Freiberg			4108	3427	03731 3000422	www.augen-freiberg.de	Mo–Do 8:00–17:00; Fr 8:00–13:00
+24	Physiotherapie Melanie Weiß	Körnerstraße 17	Freiberg	4132	3427	03731 213933	www.physiomelanieweiss.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+0	Dr. med. Michaela Hanausek			4108	3427	03731 31266	hausarztpraxis-hanausek.de	Mo, Fr 7:00–12:00, Do 16:00–18:00, Mo 13:00–18:00, Di 7:00–10:00
+24	Physiotherapeutische Praxis Nora Friedrich	Roter Weg 41/43	Freiberg	4108	3427	03731 210199	www.norafriedrich.de	Mo–Do 7:00–19:00; Fr 7:00–14:00
+8	Dr. med. J. Staubach	Roter Weg 41/43	Freiberg	4106	3427	03731 4196090	www.ortho-freiberg.de
+23	Gesundheitszentrum Roter Weg	Roter Weg 41	Freiberg	4108	3428		wohnungsgesellschaft.de/roterweg/
+0	Dr. med. Flamann			4144	3431	03731 76016	http://www.hausarztpraxis-freiberg.de	Mo, Fr 8:00–12:00, Di, Do 8:00–12:00, 16:00–18:00, Mi 8:00–10:00
+33	Fitness Club Klemm	Bahnhofstraße 58	Freiberg	4108	3440			Mo–Do 10:00–12:00, 15:30–21:30; Fr 11:00–21:00; Sa, So 10:00–12:30; Feiertag zu; für Club–Card–Mitglieder 24h geöffnet
+26,24	Ergotherapie & Physiotherapie Isabel Fuchs-Fischer	Humboldtstraße 1	Freiberg	4105	3442	03731 168181		Mo–Fr 8:00–18:00; nach Vereinbarung
+61	Silver-City-Saloon			4148	3443			Di–Do, So 18:00–1:00, Fr–Sa 18:00–3:00
+24	Praxis für Therapie und Prävention			4102	3444	03731168181		Mo–Fr 8:00–18:00
+39	Gesundheits- & Kampfkunstschule Freiberg	Bahnhofstraße 36	Freiberg	4116	3449	03731 167210
+28	Praxis für Psychotherapie Maletz	Humboldtstraße 9	Freiberg	4103	3450	01756090719	www.dmaletz.de	Termine nur nach Vereinbarung
+31	Helena Kosmetik und Massage.			4121	3453			Mo–Fr 10:00–19:00; Sa 10:00–15:00
+30,28	Naturheilpraxis Dieter Schneider	Buchstraße 18	Freiberg	4104	3454	0373133865	www.heilpraktiker-fg.de	Nach Vereinbarung
+34,33	Yogastudio Gesine Adam	Platz der Oktoberopfer 1B	Freiberg	4149	3457	0171 4684708	www.gesineadam.de
+3	Frauenärztin Heike Teresa	Bahnhofstraße 18	Freiberg	4128	3462	03731355284	www.frauenarztpraxis-heike-terasa.de	Mo, Do 7:30–12:30, 13:30–18:00; Di, Mi, Fr 7:30–12:30
+0	Allgemeinarzt Frank Landgraf	Bahnhofstraße 16	Freiberg	4129	3462			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Antje Schliemann	Bahnhofstraße 16a	Freiberg	4129	3462	03731 22883	www.physiotherapie-schliemann.de	Mo–Do 7:00–18:00; Fr 7:00–14:00
+24	Praxis für Physiotherapie Dagmar Scharf	Bahnhofstraße 8	Freiberg	4138	3470	03731 200609		Mo–Fr 7:00–12:00, Mo–Do 12:00–18:00
+24	Physiotherapie Straube	Poststraße 7	Freiberg	4148	3470	03731 213999		Mo–Do 8:00–20:00; Fr 8:00–14:00
+24	Physiotherapie Am Wernerplatz	Bahnhofstraße 8	Freiberg	4138	3470	03731 165100	www.physiotherapie-wittkus.de	Mo 12:00–18:00, Di–Do 15:00–18:00, Di, Mi 8:00–13:00, Do 10:00–13:00, Fr 8:00–9:30
+15,17	Mareike Nöbel Fachärztin für Neurologie	Bahnhofstraße 8	Freiberg	4138	3470	03731 356773		Mo, Di, Do, Fr 8:00–12:00, Di 13:00–17:00
+1	Lohmann & Groß	Wernerplatz 15	Freiberg	4132	3471			Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+39	Mehrzweckraum Freiberg			4146	3472			Nach Vereinbarung
+0	Hausarztpraxis Stephanie Warnecke	Bahnhofstraße 4	Freiberg	4140	3473		ihr-hausarzt-freiberg.de	Mo, Mi 9:00–11:00; Di, Do 15:00–17:00
+30	Manfred Lohmann Medizinische Hypnosen	Bahnhofstraße 2	Freiberg	4141	3474			Nach Vereinbarung
+39	Academy of Martial Arts	Frauensteiner Straße 23c	Freiberg	4145	3524		http://www.bjj-freiberg.de
+1	Ronald Dorniok	Frauensteiner Straße 23c	Freiberg	4148	3524	03731 212944		Mo–Do 8:00–12:00, Di 14:00–18:00, Fr 8:00–12:30, Mo, Mi, Do 13:00–18:00
+86	Jugendtechnikhaus Freiberg	Dammstraße	Freiberg	4080	3557	03731 6920404	http://www.techno-nalogisch.de	Mo–Fr 13:30–18:00
+0	Dr. med. Viola Stephan	Gabelsbergerstraße 45	Freiberg	4108	3560			Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00
+1	Fachzahnarzt für Allgemeine Stomatologie Dr. med. Steffen Focke	Heinrich-Zille-Weg 23	Freiberg	4093	3576	03731 31035	http://www.zahnarztpraxis-focke.de	Mo–Do 8:00–12:00, 14:00–18:00
+58	Druckausgleich	Silberhofstraße 82	Freiberg	4060	3578	03731 443382	http://www.tauchteam-druckausgleich.de
+1	Oralchirurgische Praxis Dr. Dr. Jürgen Schreiber	Frauensteiner Straße 59	Freiberg	4103	3589	03731775551	www.oralchirurgie-freiberg.de	Mo, Do 8:00–12:30, 14:00–18:00; Di 8:00–11:30, 13:00–15:00; Mi 8:00–13:00; Fr 8:00–12:30
+53	Kegelbahn ESV Lok Freiberg			4071	3590
+50				4072	3885
+45				4087	3910
+39	Vereinsraum	Schulberg	Bobritzsch-Hilbersdorf	4091	3913
+10	Arztpraxis Sophia Klinger	Dorfstraße 3a	Bobritzsch-Hilbersdorf	4105	3936
+86	Bürgerhaus „Flora”	Hüttensteig 56	Bobritzsch-Hilbersdorf	4084	4001
+56	Zucht- und Pensionsstall Bischoff			4079	4375	037325 92695	www.babettbischoff.de
+56	64-Ranch	Martinstraße 64	Lichtenau	4228	215		www.64-ranch-merzdorf.de
+45				4154	300
+50				4156	303
+1	Frau Dr. med. dent. Sybille Wetzig			4164	389
+79	Holzoper	Meltzerstraße 6	Frankenberg/Sa.	4152	420		www.holzoper-frankenberg.de
+67	Pavillon			4192	584
+67	Alberthöhe			4184	596
+56	Ferienhof zum Lützelthal	Dorfstraße 2	Frankenberg/Sa.	4208	688	037206 2443	www.ferienhof-bischoff.de
+75	ADTV - Tanzcenter Kiessling	An der Kleinen Striegis 23	Frankenberg/Sa.	4184	1214	037206 89775	http://www.tanzcenter-kiessling.de
+45				4212	2417
+27	Grit Bachmann			4179	3204	03731 200752		Termine nach telefonischer Vereinbarung. Tel.: 03731/200752
+29	Anneliese Naumann Medizinische Fußpflege			4247	3223	03731 311 56		Mo–Do 9:00–18:00; Fr 9:00–13:00
+39	Sportanlage und Verkehrsübungsplatz Hainichener Straße			4211	3226
+29	Fußpflege Anne-Katrin Pratsch			4241	3226	03731 212 454		Termine nach Vereinbarung
+44				4206	3234
+44				4217	3235
+45				4217	3239
+33	Lady Center Fitness für Frauen	Hainichener Straße 77a	Freiberg	4221	3243		www.fitness-freiberg.de	Mo–Fr 9:30–22:00; So 9:30–15:00
+39	Hypoxi			4216	3257
+73	Akademie zur Wahrung musikhistorisch angewandter Kunst e. V.			4200	3258	037311682546
+15	Dr. med. Moritz Fischer			4179	3271	0371 7732555		Di, Do 8:30–13:00, 14:00–18:00; Mi 9:00–14:00; Fr 9:00–12:00
+8	Dr. med. Olaf Fischer	Friedeburger Straße 13	Freiberg	4179	3271	03731 34687	www.dr-fischer-freiberg.de	Mo 8:00–12:00; Di, Do 8:00–12:00, 16:00–19:00
+10	Dr. Gyula Varró			4179	3271	03731 34688		Mo–Fr 8:00–12:00, Mo, Di 17:00–19:00
+1	Gemeinschaftspraxis Riediger	Friedeburger Straße 13	Freiberg	4179	3271	03731 34686		Mo 8:00–12:00, 13:00–17:30; Di, Fr 7:00–12:00; Mi 10:00–12:00, 13:00–17:30; Do 7:00–12:00, 13:00–14:30
+24	Praxis für Physiotherapie Peter Funke und Katrin Gläßer	Friedeburger Straße 13	Freiberg	4179	3271	03731 346 83	http://www.physiotherapie-funke-glaesser.de	Mo–Do 7:00–18:30; Fr 7:00–12:00
+10	Internist Dr. med. Frank Neuber	Claußallee 14	Freiberg	4176	3288	03731 245172		Mo–Fr 8:00–11:30, Mo 14:00–17:00, Di 14:00–16:00, Do 14:00–16:00; Feiertag zu
+33	GYM10			4178	3295		gym10.de/de/fitnessstudio-freiberg	6:00–23:00
+30	HerzZeitRaum	Hainichener Straße 49	Freiberg	4223	3302			Nach Vereinbarung
+30,25	Praxis für Osteopathie Katja Tscherny	Friedeburger Straße 8c	Freiberg	4179	3306	037329 5034	www.osteopathie-freiberg.de	Nach Vereinbarung
+1	Dr. med. dent. Ines Werner	Bernhard-Kellermann-Straße 22	Freiberg	4209	3307			Mo, Do 8:00–12:00, Mo, Mi, Do 13:00–18:00
+29	Podologin C. Räpke	Friedeburger Straße 8b	Freiberg	4179	3308	03731 3003649
+66	Kustodie	Lessingstraße 45	Freiberg	4159	3345	03731 393476	tu-freiberg.de/universitaet/einrichtungen/sammlungen-tubaf
+6	Dr. med. Markus Lammert	Parkstraße 7	Freiberg	4198	3348	03731 34749		Mo–Do 7:30–12:30; Di 7:30–12:30, 14:00–15:30; Fr 7:30–11:00
+7	Daniel May	Parkstraße 7	Freiberg	4198	3348	03731 34742		Mo–Do 7:30–12:00; Mo, Mi 16:00–18:00; Fr 7:30–11:30
+6	Dr. med. Kerstin Wünsche	Parkstraße 3	Freiberg	4195	3349	03731 34750		Di, Do, Fr 8:00–12:00; Mi 8:00–12:00, 14:00–16:30
+3	Dr. Stefanie Engler	Parkstraße 5	Freiberg	4197	3349	03731 23600	www.frauenaerztin-engler.de	Mo, Mi, Fr 8:00–13:00; Di, Do 13:00–18:00
+23	Dipl.-Med. Annegret Dietz	Parkstraße 5	Freiberg	4196	3349	03731 34752		Mo, Di, Do 8:00–12:00; Mo, Di 14:00–17:00; Fr 8:00–10:00
+44				4176	3350
+10,0	Dr. med. Matthias Müller	Parkstraße 2	Freiberg	4195	3354	03731 34753		Mo–Do 7:30–12:00, Fr 7:30–10:00, Di 14:00–17:00
+24	Physiotherapie Nickerl-Löbel und Budach	Parkstraße 2	Freiberg	4195	3354	03731 31788	http://www.xn--physiotherapie-nickerl-lbel-und-budach-g1d.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+23	Ärztehaus	Parkstraße 2	Freiberg	4195	3355
+28	InVivo Praxis für Verhaltenstherapie Dipl.-Psych. J. Mätzold & Team	Parkstraße 2	Freiberg	4195	3355	03731 7832388	www.psychologen-freiberg.de	Mo–Do 14:00–16:00, 10:00–13:00
+0	Anne-Katrin Winkler	Parkstraße 2	Freiberg	4196	3355			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 14:00–17:00
+0	Dr. Med. Sabine Dittrich FÄ für Allgemeinmedizin	Parkstraße 2	Freiberg	4195	3355	03731 34745
+10,18	Dr. med. Michael Müller	Parkstraße 2	Freiberg	4195	3356	03731 35800		Mo 8:00–14:30; Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–16:00
+46				4150	3359
+44				4151	3365
+86	Tivoli	Dr.-Külz-Straße 3	Freiberg	4191	3367	03731 267890	www.tivolifreiberg.de	Mo, Mi 9:00–12:00, Mi 14:00–17:00, Fr 14:00–17:00
+86	Pi-Haus Kinder- und Jugendzentrum	Beethovenstraße 5	Freiberg	4159	3368
+1	Zahnärztliche Gemeinschaftspraxis Sigrid Gärtner und Uwe Irrgang	Dr.-Külz-Straße 2	Freiberg	4197	3374	03731 212525	http://www.zahnarztpraxis-irrgang.de	Mo–Fr 8:00–12:00, Di, Do 13:00–18:00
+3	Frauenarztpraxis Sandy Beyer	Leipziger Straße 20	Freiberg	4232	3390	03731 7758008	frauenarztpraxis-beyer.de	Mo–Fr 7:30–12:30, Di 13:30–17:30, Do 13:30–16:30
+1	Zahnarztpraxis Patricia Lange	Petersstraße 48	Freiberg	4153	3393	03731 23972		Mo–Fr 8:00–12:00, Di, Mi 13:00–18:00, Do 13:00–15:00
+24	Physiotherapie Ulrike Günther	Petersstraße 48	Freiberg	4153	3393	03731 6914010		Mo, Mi 10:30–18:00; Di, Do 8:00–14:00; Fr 8:00–12:00; Feiertag zu
+17	Gemeinschaftspraxis Fahland, Schönherr, Wünsche	Petersstraße 35	Freiberg	4151	3395	03731 26850		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+57	Schwanenschlößchen			4213	3395			Di–So 11:30–22:00, Fr, Sa 11:30–23:00
+30,25	Osteopathie Kammlodt	Wallstraße 18	Freiberg	4161	3396			Nach Vereinbarung
+28,16	Kinder- und Jugendtherapie Grit Simon	Petersstraße 42	Freiberg	4155	3398
+30	Naturheilpraxis Köcher	Petersstraße 36	Freiberg	4158	3399	03731 1680070		Nach Vereinbarung
+66	terra mineralia Mineralienausstellung	Schloßplatz 4	Freiberg	4206	3400	03731 394654	www.terra-mineralia.de	Mo–Fr 10:00–17:00; Sa–So, Feiertag 10:00–18:00
+72	Bergarchiv	Schloßplatz 4	Freiberg	4206	3401	03731 394 610	www.archiv.sachsen.de/3664.htm	Mo, Mi 8:30–18:00; Di, Do 8:30–16:00
+31	Thai Massage & Spa			4154	3401
+33	Fitnessstudio "Aktiv am Dom"	Petersstraße 27	Freiberg	4154	3402	03731 1636463	www.aktiv-am-dom.de	Mo–Fr 8:00–20:00; Sa 9:00–13:00
+28	Arndt Sterba			4194	3403			Nach Vereinbarung
+28	Diplompsychotherapeut Elena Ziller	Schloßplatz 2	Freiberg	4194	3403
+28	Ulrike Weyse	Prüferstraße 8	Freiberg	4188	3403	03731 201192
+77	Volkshochschule Mittelsachsen			4165	3405	03731 1613060		Mo, Mi 9:00–12:00, 13:00–16:00; Di, Do 9:00–12:00, 13:00–18:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+27	Logopädische Praxis Laugwitz	Petriplatz 2	Freiberg	4164	3406	03731 2062246	www.praxis-laugwitz.de	Mo 15:00–18:00; nach Vereinbarung
+66	Historicum	Nonnengasse 22	Freiberg	4181	3409	03731 393491	http://tu-freiberg.de/fakult6/technikgeschichte-und-industriearchaeologie/zentrale-einrichtungen/historicum	1. Fr im Monat 14:00–17:00
+39	Sporthalle "Ulrich Rülein von Calw"	Meißner Ring 20c	Freiberg	4228	3410			Gemäß Vereinbarung
+1,2	Juliane Bochmann	Prüferstraße 1a	Freiberg	4190	3412	03731 34875		Nach Vereinbarung
+45				4221	3412
+1	Dr. med. Wolfgang Sonntag FZA für allg. Stomatologie	Brennhausgasse 1	Freiberg	4203	3414	03731 212879	http://www.drsonntag.de	Mo–Fr 7:30–12:00, Mo, Do 13:00–17:00
+72	Universitätsbibliothek "Georgius Agricola"			4234	3414	03731 394360	tu-freiberg.de/ub	Mo–Fr 7:00–22:00; Sa 10:00–20:00; Feiertag zu
+28	Praxis am Schloss	Burgstraße 40	Freiberg	4193	3415	03731 1650978	http://www.praxis-am-schloss.eu	Nach Vereinbarung
+31	Mana Sense Massage	Nonnengasse 2	Freiberg	4173	3417			Mo–Fr 10:00–20:00; Sa 10:00–15:00
+28	Praxis für Psychotherapie Carolin Herklotz	Moritzstraße 1	Freiberg	4193	3417	03731 210010	www.psychotherapie-herklotz.de	Termine nach Vereinbarung
+78	Plan B Rückzugsort Kunst	Burgstraße 17	Freiberg	4187	3419		lydiafenzel.de
+66	Clemens-Winkler-Gedenkstätte			4204	3419		tu-freiberg.de/fakultaet6/wirtschaftsgeschichte/iwtg/historicum
+0	Dr. med. Susanne Schlinge	Burgstraße 7	Freiberg	4181	3426	03731 22290		Mo, Mi–Fr 8:00–12:00; Di 13:00–17:30
+10	Internistin Dr. med. Romy Kaulen	Obermarkt 23	Freiberg	4175	3429	03731 22276		Mo–Fr 8:00–12:00; Di 15:00–18:00
+70	Escape Adventure Freiberg	Thielestraße 1	Freiberg	4188	3430			Mo–So 10:30–22:30
+28	Dipl.- Psych. Yvonne Kurzbuch			4180	3432	03731 218670	http://www.psychotherapie-kurzbuch.de
+66	Institut für Mineralogie	Brennhausgasse 14	Freiberg	4209	3434	03731 392839	tu-freiberg.de/fakultaet3	Mo–Do 9:00–12:00, 13:00–16:00
+1	Zahnärztliche Gemeinschaftspraxis Dr. med. dent. Rolf Mette und Katrin Mette	Moritzstraße 18	Freiberg	4196	3435	03731 232 73		Nach Vereinbarung
+31	Headspa by Suzi	Korngasse 8	Freiberg	4156	3436			Nur mit Termin vorbeikommen.
+24	PhysioLogisch! Praxis für Physiotherapie Sylvia Steinberg	Korngasse 7	Freiberg	4158	3436	03731 207997	www.physiologisch-freiberg.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+72	Stadtbibliothek Freiberg	Korngasse 14	Freiberg	4151	3438	03731 23477	www.bibliothek-freiberg.de	Di 10:00–18:00; Do 10:00–18:00; Fr 10:00–18:00; Sa 10:00–13:00
+66	Stadt- und Bergbaumuseum Freiberg	Am Dom 1	Freiberg	4205	3438		www.museum-freiberg.de
+72	Kinderbibliothek	Korngasse 14	Freiberg	4152	3439	03731 23477	www.bibliothek-freiberg.de/index/Index/showPage/Kinderbibliothek	Di 10:00–18:00; Do 10:00–18:00; Fr 10:00–18:00; Sa 10:00–13:00
+86	Kinder- und Jugendtreff "Tee-Ei"	Untermarkt 5	Freiberg	4212	3440		www.tee-ei-freiberg.com
+24	Bewegungskurse Diplom-Bewegungspädagogin Ingunn Abraham	Enge Gasse 5a	Freiberg	4178	3441	03731 210090	ingunn-abraham.de
+28	Psychotherapie Dipl.-Psych. Ingo Großmann	Erbische Straße 17/19	Freiberg	4166	3441	03731 167793	http://www.psychotherapie-grossmann.de	Nach Vereinbarung
+28	Praxis für Psychotherapie & Hypnose Marcus Donath	Untermarkt 6	Freiberg	4212	3441	03731 2729188	www.marcusdonath.de
+3	Dr. med. Uwe Klopfer	Untermarkt 2	Freiberg	4208	3442	03731 34 624		Mo 7:45–12:30, 13:30–18:00; Di 7:45–12:30, 13:30–16:30; Mi 7:45–12:30; Do 7:45–12:30, 13:30–18:00; Fr 7:45–12:30
+44				4201	3442
+79	BiB - Bühne in der Borngasse	Borngasse 1	Freiberg	4182	3445		www.mittelsaechsisches-theater.de/spielstaetten/bib-freiberg
+2	Kieferorthopädische Praxis Dr. Gudrun Poser	Platz der Oktoberopfer 5	Freiberg	4155	3447	03731 775535	www.kieferorthopaedie-freiberg.de	Mo, Di, Do 9:00–12:00, 13:00–18:00
+1	Dr. med. dent. Heike Flamann	Untermarkt 20	Freiberg	4202	3448	03731 23091		Mo, Do, Fr 8:00–12:00, Mo 14:00–16:00, Mi 13:00–19:00, Do 14:00–16:00
+26	Ergotherapie am Dom	Untermarkt 20	Freiberg	4202	3448	03731 7747700	www.ergotherapie-weigoldt.de	Mo, Di, Do, Fr 8:00–12:00, Mo, Di, Do 13:00–17:00, Mi 10:00–12:00, Mi 13:00–18:00
+37	Salzgrotte am Dom	Untermarkt 18	Freiberg	4202	3450	03731 2060545	www.salzgrotteamdom.de
+31	Einfühlsame Massage & Kosmetik	Untermarkt 18	Freiberg	4203	3451	0173 2694084	www.massage-prana.de
+31	Shiatsu-Tao	Untermarkt 18	Freiberg	4203	3451	0151 56682147	www.shiatsu-tao.de
+79	Mittelsächsisches Theater	Borngasse 1	Freiberg	4183	3451	03731 35820	www.mittelsaechsisches-theater.de
+1	Petra Vogel	Kesselgasse 9c	Freiberg	4175	3451	03731 22678	http://www.dr-petra-vogel.de	Mo–Fr 8:00–20:00
+5	Paula Kage	Enge Gasse 30	Freiberg	4181	3452	03731 7747227	www.dermatologie-kage.de	Mo 8:00–13:00, 14:00–17:00; Do 8:15–12:15, 14:00–16:30; Mi–Fr 8:00–11:30
+0	Allgemeinärztin Dipl.-Med. Meike Schindler	Mönchsstraße 17	Freiberg	4220	3453	03731 31145		Mo, Do 8:00–11:00, 15:00–18:00; Di 8:00–11:00, 13:00–15:00; Mi, Fr 8:00–11:00; Sa, So, Feiertag zu
+24	montanis physiotherapie	Theatergasse 7a	Freiberg	4180	3453	03731 1696992		Mo, Mi 8:00–14:30; Di, Do 10:00–18:30; Fr 8:00–13:30
+10	Internist Dipl.-Med. Falk Schindler	Mönchsstraße 17	Freiberg	4220	3454	03731 31145		Mo, Do 8:00–11:00, 15:00–18:00; Di 8:00–11:00, 13:00–15:00; Mi, Fr 8:00–11:00; Sa, So, Feiertag zu
+24	Anke Lehnhardt	Theatergasse 10	Freiberg	4181	3456	03731 1696602		Mo, Mi 7:30–15:00; Di 13:30–19:00; Do 13:00–19:00; Fr 8:00–12:00
+30	Naturheilpraktikerin Sabine Weber	Mönchsstraße 23	Freiberg	4221	3458	03731 35299
+30	Rindfleisch & Herrmann	Aschegasse 2	Freiberg	4181	3459	03731 35763		Nach Vereinbarung
+27	Logopädische Praxis Regina Gründer	Meißner Gasse 19	Freiberg	4216	3461	03731 214020		Mo, Mi, Fr 8:00–12:00, Mo, Mi 14:00–19:00, Di, Do 14:00–18:00, Fr 12:00–15:00
+1	Dipl.-Stom. Heike Martienßen	Meißner Gasse 19	Freiberg	4217	3461	03731 34078		Mo, Di, Do, Fr 8:00–12:00, Mo 13:30–16:00, Mi 13:00–19:00, Do 14:00–18:00
+1	Zahnästhetik Freiberg - Zahnärztliche Gemeinschaftspraxis	Poststraße 2a	Freiberg	4151	3461	03731 355212		Mo–Mi 8:00–12:00, 14:00–18:00; Do, Fr 7:00–12:00
+24	Physiotherapie Ines Mühl und Katrin Bretschneider	Meißner Gasse 19	Freiberg	4216	3461	03731 31451		Mo–Fr 8:00–12:00, Mo, Mi 12:00–19:00, Di, Do 12:00–14:00
+33	Fitnessinsel	Helmertplatz 1	Freiberg	4167	3461	03731 22979	www.fitnessinsel-freiberg.de
+24	Praxis für Physiotherapie Susanne Hopf	Hornstraße 7	Freiberg	4162	3463	03731 206664		Mo–Fr 8:00–12:00, Mo 15:00–19:00, Di 13:00–16:00, Mi 15:00–18:00, Do 13:00–16:00
+3	Frauenarztpraxis Dipl-Med. Sabine Hopf	Hornstraße 7	Freiberg	4162	3463	03731 23600		Mo–Fr 7:00–12:00, Mo–Do 15:00–18:00
+26	Ergotherapie Claudia Küttner	Hornstraße 7	Freiberg	4162	3463	03731167675	ergotherapie-kuettner.com	Mo–Do 8:00–18:00; Fr 8:00–14:00
+12,10	Pneumologisch-Internistische Praxis Dr. med. Thomas Morgner	Hornstraße 7	Freiberg	4162	3464			Mo 7:30–18:30, Mi 7:30–16:30, Fr 7:30–17:00
+30,25	Osteopathie Göhler	Nikolaigasse 15	Freiberg	4188	3466	03731 7988328	osteopathie-goehler.de	Mo–Fr 12:30–13:00 Terminvereinbarung telefonisch oder AB
+6	Sigrid Hauser	Wasserturmstraße 1	Freiberg	4166	3466	03731 216135		Mo 8:00–12:00, Mo 14:00–18:00, Di 8:00–12:00, Mi 8:00–12:00, Mi 14:00–16:00, Do 8:00–12:00, Do 14:00–18:00, Fr 8:00–12:00
+4	Sebastian Weise	Meißner Gasse 24	Freiberg	4214	3468	03731 248456		Mo–Fr 7:30–12:30, Mo, Di, Do 13:00–18:00
+0,4	Praxis Münch	Mönchsstraße 36	Freiberg	4216	3472	03731 7751755	hausarzt-freiberg.de	Mo–Fr 8:00–12:00; Mo 14:00–18:00; Di, Do 14:00–17:00
+1	Susanne Seiffert			4216	3472	03731 33786	www.praxisseiffert.de/kontakt.html	Mo 8:00–12:00, 14:00–19:00; Di, Do 8:00–13:00; Mi 13:00–19:00; Fr 8:00–12:00
+10,11	Simone Göritz			4217	3473	03731 2068885	http://www.xn--gritz-jua.com	Mo 8:00–18:00; Di, Do 7:30–14:00; Mi 7:30–15:00; Fr 7:30–13:00
+28	Hypnosezentrum Freiberg	Nikolaigasse 8	Freiberg	4191	3474		www.hypnose-center-freiberg.net	Nur nach Vereinbarung
+28	Praxis für Psychotherapie Dipl.-Psych. Franziska Oehmig	Hornstraße 11	Freiberg	4167	3474	03731 200646	www.psychotherapie-oehmig.de	Termine nach Absprache
+28	Marie-Luise Kreher	Nikolaigasse 8	Freiberg	4191	3474		ml-kreher.de	Nur nach Veteinbarung
+33	MUMM Fitnesscenter	Meißner Ring 6	Freiberg	4222	3476		http://www.mumm-fitness.de	Mo–Fr 8:00–22:00; Sa 14:00–18:00; So 10:00–18:00; Feiertag 10:00–14:00
+73	Gitarrenschule blue music	Meißner Ring 5	Freiberg	4211	3482	03731 445861	www.gitarrenschule-blue-music.de
+23	Dr. med. Anja Hessel	Terrassengasse 2a	Freiberg	4196	3483	01577 5167070	http://www.dr-hessel-freiberg.de	Termine auf Wunsch ( laut Schild).
+28	Praxis für Verhaltenstherapie Dipl.-Psych. Christoph-M. Neumann	Pfarrgasse 40	Freiberg	4195	3484	03731 2595699
+44				4151	3496
+27	Logopädische Praxis R. Eike GmbH	Donatsring 20	Freiberg	4203	3507	03731 355677		Nach Vereinbarung
+6	Augenarztpraxis Dr. med. J. Bertau	Donatsring 20	Freiberg	4203	3507	03731 772698	augenarzt-bertau.de	Mo–Do 7:30–13:30
+32,3	Freiberger Geburtenhaus	Oststraße 5	Freiberg	4157	3516	03731 206137	www.geburtenhaus.de
+22	Kreiskrankenhaus Freiberg	Donatsring 20	Freiberg	4208	3516	03731 770	www.kkh-freiberg.com
+7	Praxis für Hals-Nasen-Ohren-Heilkunde Dr. med. Oboril	Elisabethstraße 5	Freiberg	4200	3518		http://www.mvz-kkh-freiberg.de/bereiche/hno/	Mo 7:00–17:00; Di 8:30–17:00; Mi 9:00–17:00; Do 8:30–17:00; Fr 8:30–15:00
+0	Praxis für Allgemeinmedizin Alexandra Kunath und Dr. med. Roxana Kunze	Donatsring 20	Freiberg	4199	3518	03731 77 2860	www.kkh-freiberg.com/mvz/praxis-fuer-allgemeinmedizin/
+3	Facharztpraxis für Frauenheilkunde und Geburtshilfe Sandy Beyer	Elisabethstraße 5	Freiberg	4199	3519	03731 772873	http://www.mvz-kkh-freiberg.de/bereiche/frauenheilkunde-und-geburtshilfe/	Mo 7:30–12:00; Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:00–12:00, 14:00–17:00; Fr 8:00–12:00
+23	Onkozentrum Freiberg	Elisabethstraße 5	Freiberg	4199	3519	03731 7756740		Mo 8:00–12:00; Di 8:00–12:00, 14:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+8	Praxis für Orthopädie Dr.med. Werner Lautenbach	Elisabethstraße 5	Freiberg	4199	3520	03731 772860	http://www.mvz-kkh-freiberg.de/bereiche/chirurgische-praxis/	Mo 7:00–17:00; Mi 8:00–10:00; Do 8:00–17:00
+8	Praxis für Orthopädie Dr. med Knauf	Elisabethstraße 5	Freiberg	4199	3520	03731 218171		Di 7:00–13:00, 14:00–18:00; Mi 7:30–13:00; Fr 8:00–13:00
+4	Jenny Heinrich	Elisabethstraße 9	Freiberg	4200	3527	03731 772446	http://www.mvz-kkh-freiberg.de/bereiche/praxis-fuer-kinder-und-jugendheilkunde/	Mo–Do 8:00–12:00, Mo, Di, Do 13:00–17:00
+24	Physiotherapie Therapie Plus	Dresdner Straße 28	Freiberg	4167	3542	03731 773135		Mo, Di, Do, Fr 7:00–15:00
+67	Halde Alte Elisabeth			4209	3556
+56	Rosentalhof Niederbobritzsch	Im Rosental 13	Bobritzsch-Hilbersdorf	4175	4328	037325 240 97	www.rosentalhof.de
+67	Tännichtblick			4223	4723
+40	Freibad Sachsenburg	An der Zschopau 12	Frankenberg/Sa.	4338	229	037206 64148	frankenberg-sachsen.de/Bildung-Kultur/Sportstaetten/freibad_sachsenburg/	10:00–20:00
+66	Gedenkstätte Konzentrationslager Sachsenburg			4325	263		gedenkstaette-sachsenburg.de
+67	Steinerner Tisch			4331	279
+30,16,28	Nicole Hoppe – Heilpraktikerin für Psychotherapie			4341	356	0155 66449895	heilpraxis-hoppe.de
+78	Johanneshof	Hauptstraße 29	Hainichen	4274	1620
+56	Reit- und Pensionsstall Kleine Reitmeister	Schäfereistraße 3	Hainichen	4293	1639	0174 3288399
+56	Reiterhof Lange	Waldweg 15	Freiberg	4270	2714	03731 440554	http://reit-und-fahrverein-freiberg.de
+24	Physiotherapie Simon	Walterstal 76B	Freiberg	4324	3018	03731 773197
+86	Bürgerhaus Kleinwaltersdorf	Walterstal 76	Freiberg	4321	3022
+5	Dr. med. Eva Kämmerer	Obermarkt 23	Freiberg	4294	3313	03731 22289	http://www.hautarzt-freiberg.de	Mo–Fr 7:30–12:00; Mo–Di 14:00–18:00
+0	Kerstin Meyer			4301	3339	03731 3009424	arztpraxis-kerstin-meyer.de	Mo 8:00–14:00; Di–Mi 8:00–13:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–10:00
+0	Dipl.-Med. Beate Herrmann, Fachärztin für Allgemein- und Arbeitsmedizin	Herzog-Heinrich-Ring 17	Freiberg	4293	3354			Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 15:00–17:00
+44				4261	3412
+56	Reiterhof SV Oberschöna 1902 e.V.	Münzbachtal 64	Freiberg	4284	3419
+38,56	Reitanlage Münzbachtal - SV Oberschöna 1902	Münzbachtal 64	Freiberg	4287	3422	03731 215544	www.sv-oberschoena.de/reitanlage-muenzbachtal/
+50	Rolling Bonez			4268	3577
+44				4281	3614
+46				4285	3615
+46				4310	4355
+46				4311	4402
+40	Freibad Naundorf			4314	4403
+67	Tännicht-Blick			4271	4579
+67	Lips-Tullian Felsen			4281	4673
+24	Pysiotherapie Sylvia Reinhardt			4413	397		physiotherapie-sylvia-reinhardt.de
+40	Schwimmschule Hoffmann			4402	507
+67	Silberblick			4383	2076
+87	Kulturverein Schul-und Bethaus Bräunsdorf Erz. e.V.	Romanus-Teller-Straße 18	Oberschöna	4401	2193	01625615432	www.kulturverein-braeunsdorf.de	Nach Absprache
+56	Pension Fischer	Walterstal 57	Freiberg	4396	3030	03731 247812	www.pension-fischer-freiberg.de
+86	Bürgerhaus Irbersdorf			4496	484
+86	Jugend-Club Berthelsdorf			4515	1094		http://www.jc-b.de
+67	Metzlers Ruh			4484	2060
+56	Reit- und Pensionsstall Halsbrücke e.V.	Loßnitzer Weg 1	Halsbrücke	4476	3364	0172 3763788
+44				4529	3425
+39	Sportpark Halsbrücke			4505	3444
+24		Albert-Funk-Straße 7	Halsbrücke	4528	3444	03731 216121
+46				4501	3453
+1	Praxis für Zahnheilkunde	Am Schulberg 22	Halsbrücke	4529	3460	0373133640		Mo 8:00–12:00; Di 7:00–12:30; Mi 13:00–18:00; Do 7:00–11:30, 14:00–18:00; Fr 7:00–12:00
+0	Dr. med. Michael Kohlstock	Nußbaumweg 2	Halsbrücke	4518	3463	03731 246109	http://praxis-dr-kohlstock.de	Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00
+87	HCC	Zur Schule 5	Halsbrücke	4534	3463
+36				4536	3515
+44				4536	3520
+72	Bücherei Halsbrücke	Am Steigerturm 2a	Halsbrücke	4534	3521		www.halsbruecke.de/verzeichnis/visitenkarte.php?mandat=271718	KW 2–52/2 Mo 14:00–17:00; KW 1–53/2 Do 14:00–17:00
+39	Conradsdorfer Sportverein 61			4482	3856
+45				4478	3859
+67	Steyers Blick			4606	8
+26	Praxis für Ergotherapie Kerstin Lötzsch	Ziegelstraße 25	Hainichen	4628	1198	037207 99249		Mo 10:00–18:00; Di–Do 8:00–18:00; Fr 8:00–14:00
+32,3	Herr Dr. med. Peer Wolf – Facharzt für Frauenheilkunde und Geburtshilfe	Ziegelstraße 25	Hainichen	4628	1198	037207 46241	www.lmkgmbh.de/LMK/mvzs/hainichen/
+27	Logopädie Sprechkäfer	Ziegelstraße 25	Hainichen	4628	1198	037207 656145	http://xn--logopdie-sprechkfer-kwbl.de	Mo 10:00–18:00; Di–Do 8:00–18:00; Fr 8:00–12:00
+23	Ärztehaus Hainichen			4628	1200
+10,0	Praxis Heike Weniger	Ziegelstraße 25a	Hainichen	4628	1201	037207 46291		Mo–Mi, Fr 8:00–12:00, Di 15:30–18:00, Do 13:00–18:00
+24	Praxis für Physiotherapie Silvia Reinhardt	Ziegelstraße 25a	Hainichen	4628	1201	037207 46201	www.physiotherapie-sylvia-reinhardt.de	Mo–Mi 8:00–18:00; Do 8:00–20:00; Fr 8:00–14:00
+8	Dr. med. Thorsten Koch	Ziegelstraße 25a	Hainichen	4628	1201	037207 46251	physiotherapie-sylvia-reinhardt.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–17:00
+6	Medizinisches Versorgungszentrum Hainichen Praxis für Augenheilkunde	Ziegelstraße 25a	Hainichen	4628	1202	037207 995667		Di, Do 7:00–17:00
+23	Dr. med. Urs Patrick Frey	Ziegelstraße 25a	Hainichen	4628	1202	037207 994250		Mo 8:00–12:00; Do 7:30–9:00
+0	Praxis Robert Enderle	Ziegelstraße 25a	Hainichen	4628	1202	037207 657140		Mo, Fr 8:00–11:00, Di, Do 8:00–12:00, Mo, Mi, Fr 14:00–17:00
+87	Mittelsächsischer Kultursommer e.V.	Georgenstraße 19	Hainichen	4650	1202		www.miskus.de
+40	Freibad Hainichen			4576	1236			25. Mai 13:00–19:00; 26. Mai–20. Jun, 26. Aug–30. Sep 10:00–19:00; 21. Jun–25. Aug 10:00–20:00
+44				4576	1237
+67	Teufelskanzel			4576	1942
+41,48	Sportpark Großschirma			4618	2645
+87	Erzwäsche	Krummenhennersdorfer Straße 2a	Halsbrücke	4566	3532		http://www.unbekannter-bergbau.de/inhalte/spot_13_006_roterGraben.html#einfachnuroben
+44				4638	4231
+23	Dipl.-Stom. Kathrin Vogler	Obere Dorfstraße 1	Halsbrücke	4620	4239			Mo 7:30–12:00, 13:00–16:00; Di 13:00–19:00; Mi 7:30–12:00; Do 7:30–12:00, 13:00–18:00; Sa, So zu
+46				4646	4251
+44				4646	4252
+45				4670	107
+23	Dipl.-Med. Heike Knebel			4745	370
+60	SV 1809 Seifersbach e.V.			4704	457		sv1809-seifersbach.de
+1		Frankenberger Straße 20	Hainichen	4696	1159
+39	Rehabil			4689	1168
+22	Deutsches Rotes Kreuz			4742	1186
+23	Dipl.-Med. Matthias Roth			4680	1204			Mo–Fr 7:30–11:30, Mo 16:00–18:00, Do 15:00–18:00
+1	Zahnarztpraxis Schmiedekampf			4730	1214	037207 2580
+4	Kinderarztpraxis Pötzsch			4712	1218
+23	Dr. med. Lutz Stollberg			4728	1220			Mo–Do 7:30–11:00, Fr 10:00–12:00, Mo, Do 15:00–18:00
+72	Stadtbibliothek	Markt 9	Hainichen	4727	1226	037207 53076	www.hainichen.de/wohnen-leben/bildung-und-soziales/stadtbibliothek	Di, Do 10:00–12:00, 13:00–18:00; Mi 13:00–18:00; Fr 10:00–14:00; Sa 9:00–11:00; Mo, So, Feiertag zu
+33	Fitness-Studio			4666	1227	0176 32862296	http://www.fitnessstudio-hainichen.de
+44				4705	1236
+66	Tuchmacherhaus			4720	1243			Mo–Do 9:00–14:00
+27	Logopädie Sprechkäfer Inh. Simone Mörtl			4693	1253	037207 656145		Mo 10:00–18:00; Di–Do 8:00–18:00; Fr 8:00–12:00
+79	Freilichtbühne im Stadtpark Hainichen			4683	1273
+66	Gellert-Museum	Oederaner Straße 10	Hainichen	4689	1281	037207 2498	www.gellert-museum.de	Mo–Do 13:00–17:00; So 13:00–17:00
+40	Öffentliches Lehrschwimmbecken			4740	1292
+48,41,46,39	Sportanlage Pflaumenallee	Am Sportforum 2	Hainichen	4737	1292
+87	Modelleisenbahn Vereinsgebäude			4709	1293
+87	Hainichener Karnevals Klub	Oederaner Straße 14c	Hainichen	4669	1301			Je nach Veranstaltung
+45				4736	1311
+86	Jugendclub Mobendorf			4716	1864
+1	ZAP Ruto	Hauptstraße 178A	Großschirma	4669	2770
+56	Reitverein "Schwalbennest"	Hauptstraße 44	Großschirma	4665	3039	0152 214 542 35	www.rv-schwalbennest.de
+56	Chaco Horse Ranch	Untere Dorfstraße 43	Halsbrücke	4691	4148	0174 6558591	http://pferdehof-niederschoena.de
+78	Malort in der Scheune	Untere Dorfstraße 52	Halsbrücke	4712	4148		www.malort-scheune.de
+40	Freizeit- und Erlebnisbad Sumpfmühle	Sumpfmühlenweg 14	Halsbrücke	4689	4544	035209 20358		Mo–Fr 11:00–19:00; Sa–So 10:00–19:00; Schulferien Mo–So 10:00–20:00
+44				4682	4544
+46				4694	4545
+45				4683	4546
+41,48	Hetzdorfer SV 1990 e.V.	Am Bergschlößchen 18	Halsbrücke	4678	4624		www.hetzdorfer-sv.de
+24	Physiotherapie Silke Schützenmeister			4713	4639		schuetzenmeister-physiotherapie.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–14:00
+44				4782	1255
+86	Bürgerhaus Reichenbach	Zur Aue 33	Großschirma	4849	2344
+67	Hermannklippe			4814	3094
+44				4793	4084
+45				4811	4147
+86	Jugendclub "Alter Bahnhof"	Haidaer Straße 12	Halsbrücke	4817	4150
+44				4818	4152
+45				4907	1165
+40	Freibad Pappendorf			4866	1748
+67	Caspar-David-Friedrich-Blick			4923	1805
+39	Sporthalle Pappendorf	Schulstraße 1a	Striegistal	4868	1846		www.kampfkunstteam.de
+56	Pferdepension Heymann	Mühlstraße 11	Pappendorf	4928	1949	037207 50963	http://www.pferde-heymann.de
+56	Pferdepension P. Tanner	Reichenbacher Straße 7		4885	2087
+87	Rassegeflügelzuchtverein Reichenbach 1940 e.V.			4870	2404
+44				4912	2763
+66	Museumsbahnhof Großvoigtsberg			4935	2764
+67	Blick auf Hängebrücke			4980	38
+45				4995	630
+56	Reit.- & Sportbetrieb Sina Wick	Sonnenblick 2	Schlegel	4950	1291	0175 20 25 34 8	www.reiterhof-sina-wick.de
+44				4953	1313
+67	Entenschnabel Aussichtspunkt			4989	1670
+34	Yoga Studio Ananda Hof			4981	3337	037324 822600	www.ananda-hof.de
+67	Tausendtalersprung			4964	3586
+46				4974	4736
+40	Waldbad Mohorn Grund	Am Tharandter Wald 4	Wilsdruff	4979	4744			Mo–So 10:00–20:00
+38	SV Wacker Mohorn e.V.	Am Tharandter Wald 2	Wilsdruff	4982	4756		http://sv-wacker-mohorn.de

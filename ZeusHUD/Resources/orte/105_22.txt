@@ -1,0 +1,262 @@
+42	Platzanlage "Am Erlebnisbad"			133	4171
+40	Erlebnisbad Gardelegen			142	4188
+46				147	4191
+66	Museum Wurzelsepp	Waldsiedlung 1	Gardelegen	189	1751		www.wurzelsepp-peckfitz.de
+22	Altmark-Klinikum Gardelegen	Ernst-von-Bergmann-Straße 22	Gardelegen	224	3816	03907 790	www.altmark-klinikum.de/krankenhaus-gardelegen
+21	Nierenzentrum Stendal - Gardelegen			233	3819
+8,10,4,17,19	Fachärztliches Zentrum am Altmark-Klinikum			223	3829			Mo, Do 8:00–16:00; Di 8:00–18:00; Mi, Fr 8:00–12:00
+33	fit+	Ernst-Thälmann-Straße 36	Gardelegen	241	3942		gardelegen.fitplus-club.de	Mo–So 6:00–23:00
+30,25	Chiropraktik Altmark	Philipp-Müller-Straße 6	Gardelegen	243	3951	03907 7797097	www.chiropraktik-altmark.de
+45				237	3972
+23	Dr. Mühe			230	3986			Mo 7:30–11:00; Di 7:30–11:00, 15:00–17:00; Mi 7:30–10:30; Do 7:30–11:00, 16:00–17:00; Fr 7:30–9:00
+39	Schiller-Sporthalle			241	3992
+72	Stadt-, Kreis- und Gymnasialbibliothek	Im Schlüsselkorb 16	Gardelegen	222	3995		www.bibliothek-gardelegen.de	Mo 10:00–16:00; Di, Do 13:00–18:00; Mi zu; Fr 10:00–16:00; 1. Sa im Monat 10:00–12:00; Feiertag zu
+45				244	4013
+23	Dr. Bittner			223	4036
+46				178	4083
+24	Physiotherapie Andrea Straatmann	Am Sankt Georg 1c		261	3844
+64	Tiergehege Gardelegen			291	3890			Immer offen
+1	Dr. Kerstin Linow			265	3902
+44				325	3909
+50				334	3913
+36	Calisthenics-Anlage			314	3917
+45				319	3922
+44				296	3924
+33	Fitness-Point Gardelegen			275	3945
+39	Sporthalle "Willi Friedrichs"			315	4061
+45,46	Sportplatz Karl-Marx Schule			311	4069
+66	Gedenkstätte Gardelegen	An der Gedenkstätte 1	Hansestadt Gardelegen	382	4217	03907 775 908 12	gedenkstaette-gardelegen.sachsen-anhalt.de	Sonnenaufgang–Sonnenuntergang
+66	Dokumentationszentrum	An der Gedenkstätte 1	Hansestadt Gardelegen	374	4221	03907 775 908 12	gedenkstaette-gardelegen.sachsen-anhalt.de	Di–Do 9:00–15:30, Fr 9:00–13:00, letzter So im Monat 11:00–17:00; Feiertag zu
+67	Brockenblick			443	4508
+67	Klosterblick			431	4539
+60	Schießpark "Am Kahnberg"			538	3345
+46				533	3603
+45				530	3607
+67	Aussicht Ochsenkeller			902	2997
+67	Burkhardts Blick			896	3232
+40	Waldbad Zichtau			1044	2970
+46				1047	2975
+67	Brockenblick			1163	369
+45				1160	3391
+56	Reit und Fahrverein Kremkau u. Umgebung			1247	4483
+28	Dipl.-Psych. Annette Lemme	Triftstraße 1	Klötze	1284	1548
+1	Zahnarztpraxis Abshagen			1272	1584
+3	Dipl.-Med. Bernd Ulrich	Bahnhofstraße 76	Klötze	1274	1587
+23	Dr. med. Andrea Kausche	Bahnhofstraße 77		1272	1592	039092628	hausaerztin-kloetze.de
+24	Fabius Liesche	Hagenstraße 1	Klötze	1273	1602
+8	Praxis Leon Klassen	Hagenstraße 1	Klötze	1274	1602	03909 2130
+3	Frauenarztpraxis Antje Fischer	Hagenstraße 1	Klötze	1274	1602	03909 3060
+72	Stadt- und Kreisbibliothek Klötze	Breite Straße 12	Klötze	1254	1645	03909 2178
+39	Sporthalle "Zinnberghalle"	Geschwister-Scholl-Straße 17		1251	1739
+50				1262	1756
+39	Sporthalle "Am Hegefeld"	Straße der Jugend 3		1271	1769
+64	Tierpark Arche Noah			1307	1854
+40	Waldbad Klötze			1287	1864
+67	Orchideenwiese			1254	1902
+40	Wassertretstelle			1291	2581
+44	Jahnstadion am Dudel	Wartenberger Dudel 13	Bismark (Altmark)	1373	4979
+45				1522	3821
+86	Jugendclub Kroko			1538	3886
+0	Praxis für Allgemeinmedizin Graf	Ernst-Thälmann-Straße 40	Kalbe (Milde)	1545	3904	039080 729924	www.praxisteam-kalbe.de	Mo 8:00–11:30, 15:00–17:00; Di, Mi, Fr 8:00–11:30; Do 8:00–11:30, 14:00–16:00; Sa–So zu
+40	Freibad Kalbe (Milde)			1527	3933		www.stadt-kalbe-milde.de
+39	Kalbenser Angelsportverein „Mildeufer 1935“ e.V.			1536	3942
+66	Altes Wachhaus	Burg 1	Kalbe (Milde)	1546	3967
+22	Median Klinik	Straße der Jugend 2	Kalbe (Milde)	1514	3970	039080 71 0	www.median-kliniken.de/median-kliniken/rehabilitationskliniken/median-klinik-kalbe
+44				1644	1776
+72	Stadtbibliothek	Alte Bahnhofstraße 28	Kalbe (Milde)	1581	3916	0390803609		Di 9:00–11:00, 14:00–19:00; Do 14:00–16:00; Fr 9:00–11:00
+86	Kulturhaus Kalbe (Milde)	Alte Bahnhofstraße 28	Kalbe (Milde)	1580	3920		www.stadt-kalbe-milde.de/verzeichnis/visitenkarte.php?mandat=239772
+44				1895	1427
+79	Amphitheater			1892	1441
+40	Stölpenbad	Lindenstraße	Beetzendorf	1954	834	039000 90964	www.beetzendorf.net/einrichtungen-der-gemeinde-beetzendorf/stoelpenbad-beetzendorf	Mo–So, Feiertag 10:00–19:00
+1	Zahnarztpraxis Schaar	Friedensstraße 9	Beetzendorf	2012	874	039000 397
+1	Zahnarztpraxis Jäger	Marschweg 7a	Beetzendorf	2034	898	039000 246		Mo, Do 8:00–13:00, 14:00–18:00; Di, Mi 8:00–13:00; Fr–So, Feiertag zu
+1	Zahnarztpraxis Petereit	Bahnhofstraße 4	Beetzendorf	2016	901	039000 210
+23	Gemeinschaftspraxis Dr. Rosenbaum & Dr. Haase	Steinweg 24	Beetzendorf	2027	929
+66	Langobardenwerkstatt	Dorfstraße 16a	Kalbe (Milde)	2033	2803			Jul–Sep Sa–So 13:00–17:00; Okt–Dez zu; Jan–Jun zu
+46				2056	373
+44				2056	376
+39	Walter Tepelmann Halle			2056	382		www.sv04-rohrberg.de
+72	Bibliothek Beetzendorf	Marschweg 3	Beetzendorf	2051	950	039000 757	www.beetzendorf.net/einrichtungen-der-gemeinde-beetzendorf/bibliothek-beetzendorf	Di 14:00–18:00; Do 10:00–14:00; Mo, Mi, Fr–So, Feiertag zu
+39	Motocross-Strecke Apenburg	Cheinitzer Straße 175a	Apenburg-Winterfeld	2121	2320		web.archive.org/web/20180824153756/http://www.msc-apenburg.de/index1.php
+56	Reiterhof Mehlhorn	Dorfstraße 17	Beetzendorf	2292	1224	039000 443
+0		Parchenweg Badel 50	Kalbe (Milde)	2313	3122
+1,0		Bahnhofstraße Badel 46a	Kalbe (Milde)	2307	3134
+56	Reiterhof Dammkrug-Grüsselfeld		Kalbe (Milde)	2269	3748	039680 40496	dammkrug.de
+0	Gesundheitszentrum	An der B 71 100b	Apenburg-Winterfeld	2368	2446	039009 903642	www.hausarzt-stuhec.de/start.html	Mo 14:00–18:00; Di 13:00–17:00
+56	Backup Ranch	Im Hagen 21		2558	1599	0152 3402915
+87	Rote Füchse			2814	3780		gardelegen.adventist.eu/pfadfinder
+40	Waldbad Liesten			2926	2878
+67	Bismarckturm Salzwedel			3152	1242		www.bismarcktuerme.de/ebene4/sachsan/salzwed.html
+39	Motocross Verein Steiniz e.V.			3264	920		www.mvc-steinitz.de
+65	Märchenpark und Duftgarten Salzwedel			3250	1404		www.maerchenpark-duftgarten.de
+64	Tierpark am Jeetzeufer			3440	1546	0172 5 31 09 08		Di–Fr 14:00–18:00; Sa–So 11:00–18:00
+1	Zahnarztpraxis Yassin			3450	1676	03901 27536	www.zahnarztyassinsalzwedel.com	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+44				3408	1678
+80	Filmpalast Salzwedel	Sankt-Georg-Straße 137	Salzwedel	3425	1684
+1	Gemeinschaftspraxis Kadow & Gerstenkorn			3424	1718	03901 36184	zahnarztpraxis-salzwedel.de	Mo–Mi 7:30–12:00, 13:00–18:00; Do 7:30–13:30; Fr 7:30–12:30; So, Feiertag zu
+45				3443	1734
+44				3397	1820
+45				3401	1829
+46				3522	1322
+40	Salzwedel Freibad			3492	1388		www.salzwedel.de/de/sport-amp-vereine/hallen-und-freibad.html
+50				3497	1406
+36				3497	1426
+64	Tierpark Salzwedel			3493	1458			Mo–Fr 9:00–18:00; Sa, So 9:00–18:00
+66	Danneil-Museum			3490	1481			Feb–Dez: Di–So, Feiertag 13:00–17:00
+45				3475	1485
+66	Jenny-Marx-Haus	Jenny-Marx-Straße 20	Salzwedel	3501	1488			Di–Fr 13:00–16:30; Sa, So, Feiertag 13:00–17:00
+44				3478	1490
+24	Praxis für physikalische Therapie	Erster Damm 10	Salzwedel	3522	1500		physiotherapie-moellmann.de
+53	Odeon			3459	1509		web.archive.org/web/20190129075634/http://odeon-bowlingcenter.de/index2.html
+86	AWO Schülerfreizeitzentrum Salzwede	Neutorstraße 28	Salzwedel	3467	1510		www.sonet-netzwerk.de/netzwerkpartner-innen/awo-sch%C3%BClerfreizeitzentrum/	Mo–Fr 13:00–20:00
+11,10	Dr. med. Christian Meffert			3504	1521
+78	Bürgermeisterhof	Burgstraße 18	Salzwedel	3522	1522		xn--brgermeisterhof-zvb.de
+7,19	Dr. med. Katharina Kaboth, Dr. med. Sven-P. Schreitter			3512	1525		www.hno-salzwedel.de
+6	Augen-Tagesklinik Groß Pankow MVZ Nebenstelle			3513	1525			Mo–Fr 8:00–12:00; Mo, Do 13:00–16:00
+1	Zahnarzt Michael Schilling			3523	1525			Mo–Fr 8:00–12:00; Mo 14:00–16:00; Di, Fr 14:00–18:00; Feiertag zu
+6	Dr. med. Christine Pirschel	Schornsteinfegerstraße 4	Salzwedel	3498	1526
+7	Dr. med. Dirk Pirschel	Schornsteinfegerstraße 4	Salzwedel	3498	1527
+24	Heike Peters	An der Mönchskirche 6	Salzwedel	3512	1527			Mo–Do 7:30–18:00; Fr 7:30–15:00; Sa, So, Feiertag zu; und nach Vereinbarung
+0	Dr. med. Ramona Landsmann	Schornsteinfegerstraße 4	Salzwedel	3498	1527
+3	Dr. med. Monika Berger	Schornsteinfegerstraße 2	Salzwedel	3498	1527
+0	Anika Leonhardt	Schornsteinfegerstraße 4	Salzwedel	3498	1527			Mo–Fr 8:00–12:00, Mo 15:00–18:00
+0	Dr. med. D. Argiropulos	Reichestraße 5	Salzwedel	3534	1527			Mo, Mi 13:00–18:00; Di, Do 8:00–12:00; Fr 10:00–14:00; Feiertag zu; nach Vereinbarung
+16	Dr. med. Nicolas Nowack	Schornsteinfegerstraße 4	Salzwedel	3498	1528
+16	Hristo Dimitrov	Schornsteinfegerstraße 4	Salzwedel	3497	1528
+5	Tobias Seiling	Schornsteinfegerstraße 4	Salzwedel	3497	1528
+24	Physiotherapie Nina Djahansouzi			3527	1531
+24	Balance			3527	1531
+8	Dr. med. Petra Lerche			3528	1532			Mo 13:30–17:00; Di–Fr 8:30–12:00; Di, Do 15:00–17:00; Feiertag zu; nach Vereinbarung
+0	U. Scheuch-Müller			3528	1532			Mo, Mi, Fr 8:00–12:00; Di, Do 13:00–18:00; Feiertag zu; nach Vereinbarung
+10	Praxis Dr. Walter	Neuperverstraße 24	Salzwedel	3526	1532	03901 423060	www.praxis-walter.de
+4	Dipl.Med. Ronald Granse			3528	1532			Mo, Mi, Do 8:00–12:00, 15:00–17:00; Di, Fr 8:00–14:00; Feiertag zu
+67	Neustädter Rathaus	Neuperverstraße 29	Salzwedel	3530	1535
+1	Zahnarztpraxis Stendel	Breite Straße 17	Salzwedel	3539	1541		zahnarztpraxis-stendel.de
+86	Kulturhaus Salzwedel	Vor dem Neuperver Tor 10	Salzwedel	3501	1570
+72	Stadt- und Kreisbibliothek	Vor dem Neuperver Tor 2	Salzwedel	3511	1579	03901 83440	salzwedel.iopac.de	Mo–Fr 10:00–18:00; Mi zu
+3	Stefan Bender	Goethestraße 33	Salzwedel	3537	1592
+75	Tanzschule Müller	Schillerstraße 1a	Salzwedel	3510	1599		www.tanzschule-mueller.com
+2	K. Wickborn, Fachzahnärztin für Kieferorthopädie			3513	1627
+44				3478	1628
+45				3462	1691
+39	Fight Club Salzwedel	Tuchmacherstraße 78		3545	1727
+39	Sportplatz an der "Flora"			3536	1769		www.sve-salzwedel.de
+46				3615	1243
+46				3567	1307
+22	Altmark-Klinikum			3562	1453
+24	Physiotherapie Hamann			3576	1457
+8	Dr. med. H. Rodewohl			3576	1457			Mo 8:00–15:00; Feiertag zu; nach Vereinbarung
+19	MU Dr. med G. Seress			3576	1457			Fr 7:30–16:00
+19	MU Dr. Z. Peslova			3576	1459			Mo, Do 8:00–16:00; Di 8:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+28	Dipl.-Psych. Dinah Schröder			3577	1460
+22	Kinderkrankenhaus Salzwedel	Brunnenstraße 1	Salzwedel	3562	1463
+4	Frau Stanislava Miteva			3560	1463
+10	Arztpraxis Dipl. med. Ulrike Müller	Karl-Marx-Straße 33	Salzwedel	3573	1465	03901 38000		Mo, Di 7:00–12:00; Mi, Fr 9:00–13:00; Do 7:00–12:00, 15:00–18:00
+77	VHS Salzwedel			3575	1499		www.vhs-salzwedel.de
+3	Dr. med. Stephanie Faescke	Am Moorteich 4	Salzwedel	3563	1514			Mo 7:30–11:30, 14:30–16:30; Di 7:30–12:00, nach Vereinbarung; Mi 7:30–11:30; Do 7:30–12:00, 15:00–17:00; Fr 7:30–11:30; Sa, So, Feiertag zu
+40	Schwimmhalle	Karl-Marx-Straße 14	Salzwedel	3583	1515		www.salzwedel.de/de/sport-amp-vereine/hallen-und-freibad.html	Feiertag zu
+45				3560	1523
+86	Begegnungshaus Eefje	Reichestraße 51	Salzwedel	3555	1532
+24	Physiotherapie Dietmar Lohr	Vor dem Lüchower Tor 17	Salzwedel	3573	1552		www.physio-saw.de
+0,10	Raiko Bark	Vor dem Lüchower Tor 8	Salzwedel	3570	1559		www.hausarzt-salzwedel.de
+24	PhysioQuell	Vor dem Lüchower Tor 17	Salzwedel	3567	1560		physioquell.de
+28	Dipl.-Psych. Iris Jugl	Goethestraße 75	Salzwedel	3569	1579
+28	Dipl.-Psych. Helmut Jugl	Goethestraße 75	Salzwedel	3569	1579
+1		Binde 78	Arendsee (Altmark)	3556	3873
+38,85	Hundetrainingszentrum Salzwedel			3687	1595		www.hundeschule-salzwedel.de
+39	SG Eintracht Mechau			3686	3558
+67	Aussichtsturm			3810	1842
+46				3814	3953
+23	DRK Kurklinik Arendsee für Mutter/Vater und Kind	Kurgebiet 1		3779	4552		drk-kurklinik-arendsee.de
+66	Heimatmuseum	Am See 3	Arendsee (Altmark)	3816	4777			Do–So 11:00–17:00
+57	Segeln auf dem Arendsee			3849	4906		www.segelnheikoseifert.de
+54	Bohlmanns Minigolf			3842	4914
+72	Haus des Gastes - Stadtbibliothek - Touristinfo	Töbelmannstraße 1	Arendsee (Altmark)	3831	4918	039384 27164	luftkurort-arendsee.de
+57	Vereinsgelände ARV08			3863	4521
+68	Pferdeschwemme			3960	4626
+68	Badestelle Zießau			3990	4692
+67	Aussichtsturm Zießau			4004	4727
+39	EC Lemgow			4093	2856
+56	Reit und Ferienhof Ahrens			4215	14	05844 7970	http://www.ferienhof-ahrens.de/index.html
+38,85	OG Wustrow im Verein für Deutsche Schäferhunde			4250	1106		www.schaeferhunde.de/ortsgruppen/og-wustrow_227
+44				4202	1141
+66	Museum Wustrow	Lange Straße 9	Wustrow	4234	1199	05843 244	www.museum-wustrow.de	Mi–So 14:00–17:00
+23	Dipl.-Med. Nikolay Merts			4237	1234			Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+56	Ferien & Reiterhof Siefert	Dorfstraße 25	Wustrow	4157	1301	05843 318
+38	SV Lemgow-Dangenstorf			4196	2212
+44				4203	2834
+23	Praxis Schweskau			4157	2854
+38,41,44,46	TuS Wustrow von 1891 e.V.			4269	1114	05843 7612	tuswustrow.de
+38,60	Kyffhäuserkameradschaft Wustrow			4252	1118
+86	Jeff Wustrow	Fehlstraße 35	Wustrow	4264	1120	05843 972670	www.jeff-wendland.de/jeff-wustrow/	Mo 14:00–20:00; Mi 14:00–19:00
+45				4262	1120
+38,56	Reit- und Fahrverein Wendland			4257	1120		www.rfv-wendland.de
+29	Deine Zeiten Fußplege und Kosmetik	Salzwedeler Straße 5	Wustrow	4270	1165
+44				4263	1173
+45				4265	1176
+1	Gemeinschaftspraxis Dr. Frenzel, Lenke, Gennat			4278	1184
+42	Tennisclub Wustrow			4275	1200	05843 986670	tc-wustrow.de
+24	Praxis für Physiotherapie Weich			4256	1250			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–19:00
+38	F. u. ASV Wustrow			4278	1260
+45				4279	1275
+45				4283	1392
+44				4416	462
+44				4406	958
+86	Bürgerhaus		Luckau (Wendland)	4498	182
+57	Wavecrest			4504	385
+52	Boulebahn Jabel			4540	790
+36				4631	1594
+39	Jeetzel-Sporthalle			4632	1610
+44				4645	1610
+39	Turnhalle			4598	1663
+51				4597	1672
+50				4593	1673
+28	Silke Hoffmann Kinder und Jugendlichen Psychotherapeutin			4575	1717
+28	Peich Wolfgang Praxis für Psychotherapie			4575	1718
+40	Naturfreibad			4713	1451
+86	Jeff Lüchow	Berliner Straße 5	Lüchow	4701	1452	05841 4133		Di–Fr 14:00–20:00; Sa 11:00–16:00
+23	Dr. Christine Tobinsky	Lübelner Straße 18	Lüchow	4668	1453	05841 9627		Mo–Fr 9:00–12:00, Di, Do 17:30–19:00; Feiertag zu
+40	LüBad	Plater Weg 7	Lüchow	4705	1463		www.luebad.de
+75	Tanzschule Krüger ADTV - J. Bode	Plater Weg 29	Lüchow	4719	1464
+53	Bowling Center Lüchow			4719	1466
+53,42	Tennishalle Lüchow	Plater Weg 29	Lüchow	4719	1469
+42,53	Tennispark & Bowlingcenter			4717	1473
+38,42	Tennisclub Lüchow			4718	1477		www.tc-luechow.de
+3	Dr.med. Annegret Bornemann	Drawehner Straße 20	Lüchow	4658	1498	05841 9850		Mo–Fr 8:00–12:00, Mo, Do 16:00–19:00, Di 13:00–16:00; Feiertag zu
+1	Rohleder & Partner	Schützenstraße 6	Lüchow	4682	1507			Mo 11:00–18:00, Di–Do 8:00–16:00
+38,60	Schießstand Schützengilde Lüchow e.V.			4731	1514
+0	Praxis Dr Sven-Peter Augustin			4667	1529
+8	Carsten Schwieder			4662	1532
+0	Gemeinschaftspraxis Zingel und Oehlmann	Wallstraße 2	Lüchow	4668	1533	05841 4000	http://praxiswallstrasse.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+78	Kulturladen K.			4674	1537
+66	Stones Fan Museum	Doktor-Lindemann-Straße 14	Lüchow	4681	1542	05841 5902	stonesfanmuseum.com	Di–So 12:00–20:00
+24	Physiotherapie Kirsten Schöllhorn			4674	1548
+4	Kinderarztpraxis Antje Imig	Rosenstraße 10	Lüchow	4682	1555		praxis-imig.de	Mo–Fr 9:00–14:00, Mo, Di, Do 14:00–17:00
+66,67	Amtsturm			4659	1555		http://www.amtsturm.de	Mo 10:00–13:00; Fr 14:00–16:00; Sa 13:00–16:00; So 12:00–15:00
+0	Dr.med. Swantje Ohlen			4669	1557	05841 2059		Mo–Do 8:00–12:00, 17:00–18:00; Fr 8:00–12:00
+16	Dipl.-Med Peter Lippman			4668	1557			Mo, Mi, Do 8:00–12:00; Mo, Do 16:00–19:00; Fr 8:00–14:00
+31	Paulina Massage und Kosmetikstudio			4670	1560
+80	Alte Brennerei	Rosenstraße 19	Lüchow	4680	1563	05841 973072	wendland-kino.de
+87	Bürgerinitiative Umweltschutz Lüchow-Dannenberg e.V.			4680	1566		www.bi-luechow-dannenberg.de
+73	Musikschule Lüchow-Dannenberg	Johannisstraße 15	Lüchow	4658	1568		www.dan-musik.de
+29	Fußpflege			4669	1569			Di, Do 10:00–15:00; Mi 10:00–12:00
+0	Gemeinschaftspraxis Anders & Pralle			4675	1579		hausarzt-luechow.de
+5	Dr. med. Petra Hauptmann			4673	1590
+29	Olga Halduk			4676	1593			Mo–Fr 9:00–14:00; Sa 9:00–15:00
+31	Wimon Thai Massage			4676	1596
+86	Quartier am Busbahnhof	Theodor-Körner-Straße 14	Lüchow	4664	1597		xn--qbus-lchow-feb.de
+24	bageritz physio	Tarmitzer Straße 50	Lüchow	4691	1601			Mo 8:30–19:00; Di 8:30–19:30; Mi 6:00–18:00; Do 8:30–18:45; Fr 6:00–17:00; Sa 6:30–13:00; So zu
+4	Dr. med. Roland Abshagen	Eichendorffstraße 21	Lüchow	4732	1606	05841 5858		Mo–Do 8:00–12:00, 14:30–17:30; Mi 8:00–12:00; Fr 8:00–13:30
+72	Samtgemeindebücherei Lüchow	Amtsfreiheit 4a	Lüchow	4656	1608	05841 126150	www.luechow-wendland.de/portal/seiten/oeffnungszeiten-900000052-38130.html	Mo–Di 11:00–13:30, 15:00–17:00; Do 11:00–13:30, 15:00–19:00; Fr 9:00–13:30
+45				4654	1627
+49	Kraftwerk	Seerauer Straße 14	Lüchow	4687	1646		fox-training.de/kraftwerk-luechow/
+0	Herbert Waltke	Salzwedeler Straße 17	Lüchow	4651	1648
+0,10	Gemeinschaftspraxis Dr.med. Florian Gottesleben und Marcus Hinner	Salzwedeler Straße 17	Lüchow	4651	1648
+39	Sport-Art Lüchow			4747	1680	05841 5840	sport-art.de
+3	Dipl. Med. Kerstin Müller-Engbertz			4720	1682			Mo 8:00–13:00; Di 8:00–14:00; Mi 9:00–12:30; Do 16:00–18:30; Fr 8:00–13:00
+37	Nudi Budi PS			4838	17
+66	Rundlingsmuseum Wendland	Lübeln 2	Küsten	4752	971		rundlingsmuseum.de	Apr–Okt Di–So 10:00–17:00; Apr–Okt Feiertag 10:00–17:00
+2	Kieferorthopädie im Wendland Berit Dirksen	Plate 48	Lüchow	4799	1316		www.kieferorthopaedie-luechow.de
+39	Squash Club			4750	1674
+44				4775	1788
+28	Gabriela Albrecht			4837	3354

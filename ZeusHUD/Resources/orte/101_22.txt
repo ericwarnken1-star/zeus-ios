@@ -1,0 +1,1417 @@
+40	Naturbad Bernhardsthal			18	1195
+39	Rennsteighaus	Bahnweg 14	Neuhaus am Rennweg	16	1447
+66	Geißlerhaus	Sonneberger Straße 106	Neuhaus am Rennweg	38	1462
+67	Hauptsperre PSW Goldisthal			134	25
+67	Unterbecken-Blick			125	60
+67	Schau ins Land			125	209
+67	Pumpspeicherwerk Goldisthal			116	234
+28	Dipl.-Med. Kathleen Meusel			76	1297
+19,10,0,11,4	Medzinisches Versorgungszentrum Neuhaus (MVZ)	Schöne Aussicht 39	Neuhaus am Rennweg	112	1304	03679 773800	www.medinos-kliniken.de/mvz-neuhaus/
+78	Kulturhaus Neuhaus			90	1380
+66	Museum am Rennsteig			91	1380			Di–Sa 10:00–16:00; So 14:00–16:00
+72	Stadtbibliothek Neuhaus am Rennweg			90	1381	03679 790275	www.stadtbibliothek-neuhaus.de	Di–Fr 10:00–17:00
+40	Schwimmhalle	Kirchweg 4	Neuhaus am Rennweg	81	1387
+29	Fachpraxis für Podologie			76	1413	03679 722933		Mo–Fr 9:00–18:00; Sa 9:00–12:00
+28,16	Dipl.-Psych. Susann Nitschke			105	1462
+39	GutsMuths-Halle	Apelsbergstraße		105	1491
+45				114	1501
+66	Burg Lauenstein	Burgstraße 3	Ludwigsstadt	132	3697	09263 400	www.schloesser.bayern.de/deutsch/schloss/objekte/lauenst.htm
+66	Haus der Natur	Goldberg 2	Goldisthal	154	22	036781 249531	http://www.hausdernatur-goldisthal.de
+86	Kulturhaus Goldisthal			225	53
+67	Wetztsteinbruch			160	247
+40	Freibad Gräfenthal	Meernacher Straße 40	Gräfenthal	194	2957		www.graefenthal.de/downloads/Freibad_Graefenthal.pdf	Mo–Fr 10:00–20:00; Sa–So 11:00–20:00
+66	Heimat- und Geschichtsverein "Die Pappenheimer"	Obere Coburger Straße 15	Gräfenthal	225	3045	036703 81579	www.grenz-und-heimatmuseum-graefenthal.de
+67	Thüringer Warte			186	3512			Apr–Okt: Mo–So 8:00–18:00
+67	Blick auf Lauenstein und Burg			171	3569
+67	Hahnbergblick			252	1856
+54	Minigolfanlage Schmiedefeld		Saalfeld/Saale	348	2122		http://www.minigolf-schmiedefeld.de	Mo–So, Feiertag 14:00–20:00
+66	Technisches Schaudenkmal Wagner & Apel	Lippelsdorf 54	Gräfenthal	264	2389		www.wagner-apel.de	Mo–Fr 10:00–16:00
+87	Vereinshaus	Großneundorf 3	Gräfenthal	346	2996
+86	AWO Jugendclub Gräfenthal	Gebersdorfer Straße 1	Gräfenthal	256	3013	036703 70707
+66	Schloss Wespenstein	Am Schloßberg 1	Gräfenthal	267	3027	0176 96532338	www.graefenthal.de/schloss-wespenstein
+1	Zahnarztpraxis Jörg Gleibs	Großneundorfer Straße 2	Gräfenthal	267	3040
+67	Wedelshöhe			283	3051
+67	Spitzberg			318	3168
+1	Zahnmedizin	Bahnhofstraße 16	Probstzella	307	3801
+66	Franz-Itting-Museum	Bahnhofstraße 25	Probstzella	295	3823
+66	DDR-Grenzbahnhof-Museum	Am Bahnhof 1	Probstzella	285	3837	036735 4610	http://www.grenzbahnhof-museum.de
+67	Sedan-Klause			423	462
+46				407	1830
+66	Kräuter- und Olitätenmuseum Beim Giftmischer	Schmiedefelder Straße 75	Saalfeld/Saale	351	2167	036701 20258	dein-rennsteig.de/kraeuter-und-olitaetenmuseum-beim-giftmischer/	Fr–So 13:00–17:00
+67	Gräfenthalblick			352	3343
+67	Erichs Höh			415	4430
+23	Dr. med. Sebastian Börner			481	356	036781 38279		Mo 8:00–12:00, 15:00–18:00; Di 8:00–13:00; Mi 13:00–18:00; Fr 8:00–13:00
+72	Gemeindebibliothek Katzhütte			521	538	036781 249572	http://www.gemeinde-katzhuette.de/verzeichnis/visitenkarte.php?mandat=96069	Mo 15:00–16:00
+66	Heimatstube			521	541
+39	Sportplatz Katzhütte			455	601
+67	Rotschnabelaussicht			527	2557
+66	Rotschnabelnest	Goldgräberstraße 93	Saalfeld/Saale	496	2597	036701 300 54	www.rotschnabelnest.eu	Di–So 13:00–17:00
+67	Siebentälerblick		Leutenberg	536	4573
+67	Blick auf Cursdorf			620	1093
+67	Horbachtalblick			572	1432
+78	Waldbühne			625	1471
+67	Druidenstein			600	3588
+64	Kinderbauernhof			593	4533		www.leutenberger-kinderbauernhof.de
+23	Arztpraxis	Hauptstraße 24	Leutenberg	633	4563	036734 22321
+66	Heimatmuseum	Herrngarten 7	Leutenberg	632	4563
+53	Kegelbahn			623	4568
+37	Felsengrotte			634	4571
+49	Spiegelwand			571	4636
+23	Arztpraxis Meuselbach			727	934
+67	Aussichtsturm Meuselbacher Kuppe	Am Kuppenberg 1	Schwarzatal	727	1086	036705 205425	diekuppenwirtin.de
+67	Panoramablick			722	1143
+36				747	1246		www.cursdorf.com/Erlebnis-Natur/Themenwanderwege/Panorama-Fitnesspfad/	Immer offen
+50	Halfpipe			696	1263
+54	18-Loch-Minigolfanlage Cursdorf	Farrenbergweg	Cursdorf	692	1264	03670562070	http://www.cursdorf.com/Tourismus/Tourist-Information/	Mo–So 9:00–18:00
+44		Farrenbergweg	Cursdorf	700	1268
+52,59	Kunsteisbahn	Farrenbergweg	Cursdorf	698	1268	03670562070
+66	Historisches Glasapparatemuseum	Ortsstraße 23	Cursdorf	717	1275	03670 562070	www.glasapparatemuseum.de	Di, Do 10:00–12:00, 13:00–15:00; Mi, Fr 10:00–12:00
+67	Leibisblick			713	1664
+67	Pippelsdorfer Blick			740	2655
+38	Gleitschirm Fliegen			658	4428		www.otgs.de
+51	BMX-Bahn			660	4533
+23	Arztpraxis			662	4557
+22	Fachkrankenhaus für Dermatologie Schloß Friedensburg	Schloßstraße 25	Leutenberg	653	4589	036734 800	www.schlossfriedensburg.de/startseite.html
+40	Freibad Alexandrabad	Ilmtal 4	Leutenberg	668	4629		www.leutenberg.de
+46				668	4635
+38,42	Tennis			672	4647
+66	Modellbau- und Technikmuseum	Am Bahnhof 16a	Großbreitenbach	807	14		www.modellflug-museum.de
+39	Zweifelder-Turnhalle			798	136
+72	Erlebnisbibliothek Großbreitenbach			849	142	036781 249158	www.lg-grossbreitenbach.de/verzeichnis/objekt.php?mandat=210725	Mo 14:00–18:00; Di, Do 9:00–12:00, 14:00–18:00
+39	Biathloncenter "Andrea Henkel"			752	204
+67	Schwarzatalblick			790	819
+67	Blick ins Thüringer Becken			773	1218		www.cursdorf.com
+67	Blick ins Thüringer Becken			772	1263
+79	Waldbühne Grotte			826	1341
+67	Galgenhügel			831	1348
+41	FSV 95 Oberweißbach e.V.			804	1361
+39	Schulsporthalle			823	1392
+66	Memorialmuseum Friedrich Fröbel	Markt 10	Schwarzatal	828	1443	036705 62123	www.oberweissbach.de/froebelhaus/museumundolitaetenstube/	Di–Fr 10:00–17:00; Sa 10:00–16:00
+67	AP Oberweißbach			751	1473
+67	Fröbelturm	Am Fröbelturm 7	Schwarzatal	767	1500	036705 62074	www.gasthaus-froebelturm.de/?ngsetproto=1
+79	Freilichtbühne			772	1500
+67	Blick zum Deesbachstausee			806	1737
+56	Haflinger Gestüt Meura	Ortsstraße 116	Meura	846	2041	036701 31151	www.haflinger-in-meura.de
+74	Männergesangverein SÄNGERBUND Meura e.V.	Ortsstraße 79	Meura	838	2070	036701 30760
+74	Rockabilly Band Dice 13	Ortsstraße 37	Meura	838	2081	0170 4081938
+87	Meierscher Kirmesverein e.V.	Ortsstraße 35	Meura	841	2086	0160 97392109	kirmesvereinmeura.de
+38	Turn- und Sportverein "Meurasteine" Meura e.V.	Ortsstraße 103	Meura	849	2091	036701 30403
+66	Deutsches Kloßpressenmuseum	Myliusstraße 6	Großbreitenbach	855	149	036781 41815
+74	Gesangverein Böhlen	Ortsstraße 17	Großbreitenbach	875	403
+87	Böhlener Carneval Verein	Schulgasse 1	Großbreitenbach	886	426
+67	Große Grube			895	486
+67	Schau ins Land			907	1220
+53	Kegelbahn			916	1287
+56	Dr. Siegfried Sendig-Reithalle			851	2041
+56	Reit- und Fahrverein Meura e.V.	Ortsstraße 137	Meura	866	2107	036701 30014
+66	Heimatmuseum	Ortsstraße 2 F	Meura	851	2120
+46				931	2306
+46				892	2874
+67	Halleluja-Hütte (Fass)			927	3277
+38,41	Unterloquitzer Sportverein e.V.			853	4155
+63	FMSV Großbreitenbach e.V.			953	187
+86	Bürgerhaus	Ortsstraße 45	Großbreitenbach	1044	361
+0	Allgemeinmedizin	Mühlwiese 8	Schwarzatal	996	1016
+40	Natursteinbad Mellenbach			1009	1089
+46				1012	1092
+67	Bielstein			1010	1782
+44				997	2195
+66	Die Rohrbacher Heimatstube	Ortsstraße 30	Rohrbach	1046	2201
+66	Historische Apotheke und Laboratorium	Ortsstraße 30	Rohrbach	1045	2201	036730 22268		Mo–Sa 8:00–10:00; und auf Voranmeldung
+67	Hermesklause			1046	2230
+67	Rabenhügel			956	3665
+67	Stargate-Aussichtsbank			991	3743
+53	Kegelbahn			979	4358
+67	Panoramablick			985	4527
+54	ScHoGo Minigolf			1049	4779			Apr–Sep Di–Fr 13:00–19:00; Apr–Sep Feiertag, Sa, So 10:00–19:00; März, Okt Di–Fr 13:00–17:00; März, Okt Feiertag, Sa, So 10:00–17:00
+67	Hohenwarte-Blick			1003	4864
+87	Heimat- und Geschichtsverein Ölschröte	Friedersdorf 55	Großbreitenbach	1055	375	036781 42832
+67	Güldene Kirche			1118	1185
+67	Bergbahnblick			1145	1321
+67	Bergbahnblick			1064	1360
+66	Heimatstube			1132	1676			Di 9:00–12:00, 13:00–17:00; Mi 9:00–12:00; Do 9:00–11:45; Feiertag zu
+23	Dipl.-Med. Eilhauer	Lichtetalstraße 51	Unterweißbach	1126	1687
+46				1095	1714
+40	Erlebnisbad Unterweißbach	Lichtetalstraße 87	Unterweißbach	1089	1726
+67	Quelitzfelsen			1062	1773
+67	Felsenburg			1083	2214
+79	Freilichtplatz			1074	4283
+67	Lohmturm			1077	4295
+46				1051	4777
+53	Kegelbahn			1065	4844
+67	Karl Günther Denkmal			1187	197
+66	Wilderermuseum			1198	218
+86	Jugendklub	Mittelfeldweg 1	Großbreitenbach	1243	526
+38,60	Schießcenter Thüringen	Mittelfeldweg 4	Großbreitenbach	1235	540	036738 741349	schiesscenter-thueringen.de
+44				1173	1364
+53	Kegelbahn KSC Unterweißbach	Am Parkplatz 1	Unterweißbach	1162	1672
+67	Keilsburg			1175	1807
+36				1199	3842
+38	SG Saaletal 51		Kaulsdorf	1169	4054
+24,25	Praxis für Physiotherapie und Osteopathie			1160	4288			Termine nach Vereinbarung: 036733 234777
+46				1154	4291
+24,29	Podologische Praxis Heike Ziegenbein			1160	4292			Termine nach Vereinbarung
+24,26	Gemeinschaftspraxis für Ergotherapie			1160	4293			Termine nach Vereinbarung: 036733 139393
+74	Lange Berg Musikanten	Lindenstraße 13	Großbreitenbach	1297	511	036781 41349	http://www.lange-berg-musikanten.de
+67	Rinnetalblick			1345	515
+67	Barigauer Turm			1297	1069
+46				1288	1627
+40	Schwimmbad Sitzendorf			1287	1630
+66	Sitzendorfer Bauernmuseum	Hauptstraße 4	Sitzendorf	1291	1657	036730 31744	http://www.bauernmuseum-sitzendorf.de	Di–Fr 10:00–12:00, 13:00–16:00; Sa, So, Feiertag 13:00–16:00
+67	Annafels			1283	1686
+67	Schiefner's Blick			1308	1725
+67	Fürstin-Anna-Blick			1306	1827
+67	Ines Ruh			1315	1838
+45				1341	2587
+45				1272	2591
+67	Fernblick Dittrichshütte / Wittmannsgereuth			1335	2971
+52,53	Bowling Spass Messestollen			1323	3058
+22	Klinik Bergfried Saalfeld	Zum Fuchsturm 20	Saalfeld/Saale	1322	3708		ebel-kliniken.com/klinik-bergfried-saalfeld/
+67	Fuchsturm			1316	3734
+63	Gleitschirmplatz Kaulsdorf			1315	4155
+0	Dr. Sabine Hansen			1343	4764			Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+41	Sportplatz Goßwitz			1337	4796
+56	Zucht- und Ausbildungsstall Strümpfel	Zum Postbotensteig 1	Unterwellenborn OT Bucha	1292	4995	03 67 32 2 22 81	www.hengststation-bucha.de
+39	Sportplatz Gehren			1417	48
+67	Rinnetalblick			1384	963
+67	Schlossblick			1426	1880
+44				1399	1911
+46				1400	1912
+40	Freibad Schwarzburg			1390	1914			15. Mai–15. Sep: Mo–Fr 11:00–18:00; Sa, So 10:00–19:00
+66	Fürstliche Erlebniswelten Schloss Schwarzburg	Schloßstraße 1	Schwarzburg	1409	1932		www.schloss-schwarzburg.com
+66	Kaisersaalgebäude	Schloßstraße 4	Schwarzburg	1388	1937	036730 399630	www.schloss-schwarzburg.com/schlossanlage/kaisersaal/
+46				1386	1962
+44				1383	1966
+44				1357	1970
+67	Fernblick über Saalfeld			1363	3114
+67	Tannwand mit Saaletalblick			1353	3119
+67	Schwarmblick			1355	3367
+66	Grottoneum			1353	3420		www.feengrotten.de	Mo–So, Feiertag 10:00–18:00
+73	Musikschule Triebel	Hermann-Hesse-Straße 36	Saalfeld/ Saale	1407	3425		http://www.musikschule-triebel.de
+10	Klinik für Inneres	Rainweg 68	Saalfeld/Saale	1440	3433	03671 541410	www.thueringen-kliniken.de/kliniken-zentren/innere-medizin-i-saalfeld-saalfeld
+22	Zentrale Notaufnahme Saalfeld	Rainweg 68	Saalfeld/Saale	1439	3434	03671 541045	www.thueringen-kliniken.de/kliniken-zentren/zentrale-notaufnahme-saalfeld-saalfeld
+22	Thüringen-Kliniken "Georgius Agricola"- Standort Saalfeld	Rainweg 68	Saalfeld/Saale	1445	3439	03671 540	www.thueringen-kliniken.de
+44				1431	3445
+16	Tagesklinik Psychiatrie	Rainweg 68	Saalfeld/Saale	1440	3447	03671 541750
+72	Medizinische Fachbibliothek der Thüringen-Kliniken "Georgius Agricola" GmbH	Rainweg 68	Saalfeld/Saale	1437	3448	03671 5401102		Mo–Fr 10:00–14:00; Sa–So zu
+16	PIA Psychiatrische Institutsambulanz			1441	3450
+21	Nephrologische Gemeinschaftspraxis und Dialyse	Rainweg 68	Saalfeld/Saale	1439	3452	03671 4553313	dialyse-spr.de/standorte-oeffnungszeiten/#saalfeld	Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 8:00–10:00, 11:00–15:00; Fr 8:00–12:00
+26	Praxis für Ergotherapie Saalfeld			1427	3460			Nach Vereinbarung
+23	MVZ der Thüringen-Kliniken	Melanchthonstraße 32	Saalfeld/Saale	1446	3502
+44				1424	3580
+3	Dr. med. Barbara Jobst / Christina Jobst			1409	3600
+14	Dr. med. Ines Wenk			1409	3600
+10	Kathrin Göritzer			1410	3600
+44				1441	3603
+1	Zahnarztpraxis Remde	Knochstraße 1	Saalfeld/Saale	1449	3616	03671 457361	http://www.zahnarzt-rem.de	Mo, Di, Do 8:00–12:30, Di–Do 14:00–18:00, Mo 14:00–16:00; Fr 8:00–11:00; Sa, So, Feiertag zu
+0	Praxis für Allgemeinmedizin Kania	Knochstraße 17	Saalfeld/Saale	1439	3618			Mo–Fr 8:00–12:00, Di 15:00–18:00, Do 14:00–16:00
+44				1371	3654
+40	Freibad	Tiefer Weg 7	Saalfeld/Saale	1369	3662
+45				1369	3670
+46				1366	3671
+1	Zahnarztpraxis Schröter	Kelzstraße 26	Saalfeld/Saale	1442	3671	03671 33935	www.drmetzner.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:30, 13:30–18:00; Sa, So, Feiertag zu
+40	Saalfelder Hallenbad	Kelzstraße 27	Saalfeld/Saale	1433	3685
+40	Schwimmhalle	Kelzstraße 27	Saalfeld/Saale	1432	3685
+39	Stadion an den Saalewiesen			1436	3705
+36				1436	3715
+38,60	Privilegierte Schützengesellschaft Saalfeld a.S. 1446 e.V.	Kapellenstraße 7a	Saalfeld/Saale	1424	3767		psgsaalfeldev.de
+67	Schwedenschanze			1400	3940
+38,41	TSV Zollhaus Kamsdorf	Zollhäuser Straße 56	Unterwellenborn	1429	4574		www.tsv-zollhaus.de
+39	Großfeldsportplätze Kamsdorf			1423	4584
+66	Besucherbergwerk Kamsdorf	Grubensteig 4	Unterwellenborn (OT Kamsdorf)	1444	4699	03671 523 156	http://www.besucherbergwerk-kamsdorf.de	Mo–So 13:45–14:00
+39	Schobse-Sporthalle			1510	27
+66	Stadt- und Schlossmuseum Gehren	Obere Marktstraße 1	Ilmenau	1484	30
+72	Stadtbibliothek Ilmenau - Zweigstelle Gehren			1482	32
+0	Allgemeinmedizin			1476	38
+28	Psychotherapie			1509	48			Nach Vereinbarung
+67	Echofelsen			1466	688
+44				1524	3367
+46				1543	3386
+45				1542	3387
+30	Heilpraktiker Donatt			1509	3420		www.heilpraktiker-ralfdonatt.de
+23	Institut für Pathologie	Rainweg 68	Saalfeld/Saale	1453	3428	03671 541749	www.thueringen-kliniken.de/kliniken-zentren/pathologie-saalfeld	Mo–Fr 7:00–15:30; Sa, So, Feiertag zu
+23	Medizinisches Versorgungszentrum der Thüringen-Kliniken „Georgius Agricola“ GmbH	Rainweg 68b	Saalfeld/Saale	1451	3431	03671 541000	www.thueringen-kliniken.de/praxen
+45				1478	3540
+19,17	Gemeinschaftspraxis Hopfe und Barthels	Lutherstraße 5	Saalfeld/Saale	1467	3545
+66	Stadtmuseum Saalfeld im Franziskanerkloster	Münzplatz 5	Saalfeld/Saale	1464	3579	03671 598471	http://www.museumimkloster.de/www/kloster/	Di–So 10:00–17:00
+80	Cineplex Capitol-Filmtheater	Blankenburger Straße 8-10	Saalfeld/Saale	1489	3591
+72	Stadt- und Kreisbibliothek Saalfeld	Brudergasse	Saalfeld/Saale	1475	3598	03671 598 451	http://www.bibliothek-saalfeld.de	Mo 13:00–18:00; Di 10:00–18:00; Do 10:00–18:00; Fr 13:00–18:00; Sa 10:00–13:00; Mi zu; So zu
+1	Zaharztpraxis Fehn	Fleischgasse 1	Saalfeld/Saale	1489	3601	03671 510136		Mo, Di, Do 8:00–14:00; Mi 8:00–17:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+7,12,10	Arztpraxis Laßmann	Obere Straße 18-20	Saalfeld/Saale	1462	3609	03671 57680	http://www.hno-saalfeld.de	Mo, Mi–Fr 8:00–12:00; Di 14:00–18:00
+73	TonArt-Musikschule	Lange Gasse 14	Saalfeld/Saale	1503	3612		www.tonart-saalfeld.de
+0	Dipl.Med. Wolfgang Höhne			1461	3613	03671 255 7
+44				1527	3617
+2	Praxis für Kieferorthopädie Schmidt	Obere Straße 17	Saalfeld/Saale	1461	3617		schmidt-kfo.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 7:30–12:00
+27	Logopädische Praxis			1476	3631			Nach Vereinbarung
+1	Saalepraxis	Saalstraße 35	Saalfeld/Saale	1492	3639	03671 460933	http://www.saalepraxis.de	Mo–Do 8:00–18:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+28	Kinder- und Jugendpsychotherapie			1501	3643
+73	Musikschule Saalfeld	Schwarmgasse 24	Saalfeld/Saale	1483	3666
+0	Anne Beate Berghäuser			1518	3695
+45				1470	3713
+39	Sporthalle	Kulmbacher Straße	Saalfeld/Saale	1471	3715
+1	Zahnarztpraxis Marita Schmädecke	Kulmbacher Straße 6	Saalfeld/Saale	1520	3716	03671 2821
+24	Praxis für Physiotherapie & ganzheitliche Behandlungsmethoden Hölzer & Köhler			1503	3720	03671 626 989	http://www.physio-hoelzer-koehler.de	Mo–Fr 8:00–12:00, Mo 15:00–17:00, Di, Do 15:00–18:00
+28	Psychotherapie Sierich	Kulmbacher Straße 5a	Saalfeld/Saale	1526	3742
+50				1549	3764
+10	Arztpraxis Schulz	Lendenstreichstraße 2	Saalfeld/Saale	1522	3866	03671 641152
+1	Zahnarztpraxis Nürge	Lendenstreichstraße 2	Saalfeld/Saale	1521	3866	03671 641396
+53	Bowling-Stollen			1549	3879
+44				1511	3967
+33	Life Fitness Club	Albert-Schweitzer-Straße 51	Saalfeld/Saale	1548	3972		life-saalfeld.de
+72	Stadt- und Kreisbibliothek, Zweigstelle Gorndorf			1529	3974		http://www.bibliothek-saalfeld.de
+39	Dreifelderhalle Gorndorf	Albert-Schweitzer-Straße 146	Saalfeld/Saale	1543	3987
+66	Schaudenkmal Gasmaschinenzentrale	Bergweg 1	Unterwellenborn	1550	4263	03671 614 936	unterwellenborn.de/kultur-und-tourismus/sehenswertes/gasmaschinenzentrale.html	Mo–Fr 8:00–11:00
+67	Schallhalde			1471	4887
+66	Bergbau- und Heimatmuseum	Buchaer Straße 1	Unterwellenborn	1490	4909	036732 20786
+67	Reinhard Seidemann Blick			1515	4930
+44				1627	733
+45				1569	923
+0	Allgemeinmedizin			1590	993			Mo–Fr 8:00–11:00, Mo, Do 14:30–16:30
+1		Am Kümmelbrunnen 30a	Königsee	1606	1037
+78	Kulturscheune	Ortsstraße 10	Bechstedt	1604	1756	036730 22709	www.kulturnaturhof.de/kulturscheune
+49	Schwarzatalkante			1641	2455
+67	Blick auf Bad Blankenburg			1648	2550
+67	Alex Escher Grotte			1649	2933
+33	Fitness Camp	Mittlerer Watzenbach 8a	Saalfeld/Saale	1577	3431		http://www.fitness-camp.de
+66	Ehem. Schraubenfabrik	Ziegelgasse 9	Saalfeld/Saale	1551	3574	03671 522181	saalfeld-tourismus.de/schraubenfabrik-fuehrung/
+33	Fit for 24			1589	3794
+73	Musikschule Fröhlich			1567	3978		www.musikschule-froehlich.com
+87	Heimat- und Geschichtsverein Gorndorf	Weirastraße 7	Saalfeld/Saale	1562	4034		www.geschichtsvereingorndorf.de
+40	Freibad Unterwellenborn	Am Freibad 5	Unterwellenborn	1647	4248	03671 645302	unterwellenborn.de/kultur-und-tourismus/freibad.html	Mai–Jun: Mo–So 10:00–19:00; Jul–Aug: Mo–So 10:00–22:00; Sep: Mo–So 10:00–19:00
+46				1646	4254
+38	SV Stahl Unterwellenborn e.V.			1614	4319
+44				1614	4324
+0,10,4,19	Gemeinschaftspraxis Unterwellenborn	Ernst-Thälmann-Straße 19	Unterwellenborn	1575	4326	03671 67720	www.gemeinschaftspraxis-unterwellenborn.de	Mo, Di, Do 8:00–18:00; Mi 8:00–14:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Finger	Ernst-Thälmann-Straße 19	Unterwellenborn	1576	4328	03671 611605	www.schoenerlaecheln.eu	Mo 8:00–12:00, 14:00–18:00; Di, Mi, Fr 8:00–13:00; Do 13:00–18:00; Sa, So, Feiertag zu
+50				1597	4336
+39	Gemeindesportzentrum Unterwellenborn	Gelängeweg 2	Unterwellenborn	1617	4356
+38,41,44,61,60	SV Stahl Unterwellenborn	Gelängeweg 2	Unterwellenborn	1616	4362		sv-stahl.de
+0	Praxis für Allgemeinmedizin Marosi	Herthumstraße 2	Unterwellenborn	1558	4910	036732 22202	www.thueringen-kliniken.de/praxen/allgemeinmedizin-koenitz-praxis-dr-marosi-koenitz	Mo, Mi–Fr 8:00–12:00; Di 15:00–18:00; Sa, So, Feiertag zu
+60,38	Privilegierte Schützengesellschaft 1560 Königsee e.V.			1732	879
+67	Kanapee			1678	986
+40	Waldseebad			1742	1008
+67	Fürstenstand			1682	2417
+67	Blick auf Eberstein			1675	2422
+67	Teufelstreppe			1730	2430
+67	Eberstein			1675	2501
+67	Griesbachfelsen			1725	2518
+67	Ebersteinblick			1717	2523
+67	Elisabethfelsen			1654	2527
+67	Ebersteinblick			1695	2534
+67	Wendelstein			1737	2607
+53,61	Super Bowl Center	Dittersdorfer Weg 236	Bad Blankenburg	1739	2690	036741 42277	www.superbowl24.de	Di–Do 15:00–22:00; Fr 15:00–24:00; Sa 0:00–1:00, 15:00–24:00; So 0:00–1:00, 15:00–22:00
+67	Lemnitzhügel			1734	2881
+35	Kyokyu Dojo Rudolstadt	Vor dem Hainberg 3	Saalfeld/Saale	1665	2916	036741 2713
+67	Fünfschlösserblick			1659	3032
+38,56	Reitverein Saaletal	Florian-Geyer-Straße 107	Saalfeld/Saale	1715	3480
+56	Reitanlage Remschütz	Florian-Geyer-Straße 107	Saalfeld/Saale	1715	3485
+67	Wasserturm Horba			1829	1236
+67	Klingenaussicht			1809	2499
+1	Zahnarztpraxis Susanne Wilde	Brauhausgasse 6	Bad Blankenburg	1843	2619	036741 3147	www.zahnarztpraxis-wilde.de	Mo, Mi 8:00–12:00, 13:00–18:00; Di, Do 8:00–14:00; Fr 8:00–12:00
+72	Stadtbibliothek Bad Blankenburg	Markt 1	Bad Blankenburg	1840	2638	036741 3743		Mi 15:00–18:00
+78	Kunstkreis Bad Blankenburg			1842	2640
+8	Orthopädische Praxis Jauch	Goetheweg 11	Bad Blankenburg	1777	2653	036741 358 0	www.dr-jauch.de
+29	Medizinische Fußpraxis	Untere Marktstraße 20	Bad Blankenburg	1840	2656			Mo–Fr 8:00–13:00, Mo–Do 15:00–18:00
+46				1762	2663
+23	Ärztehaus	Bähringstraße 7a	Bad Blankenburg	1831	2664			Je nach Arzt verschieden
+22	Fachklinik Bad Blankenburg	Georgstraße 40	Bad Blankenburg	1759	2664	036741 41490
+0,10	Hausarztpraxis Christiane Möller	Bähringstraße 7a	Bad Blankenburg	1830	2664	03674141321	hausarztpraxis-moeller.de	Mo–Mi, Fr 8:00–12:00, Mo, Do 15:00–17:00
+24	C. Senftleben	Bähringstraße 7a	Bad Blankenburg	1831	2664			Mo, Mi 7:00–19:00; Di, Do 8:00–18:00; Fr 7:00–17:00
+19	Chirurgische Praxis	Bähringstraße 7a	Bad Blankenburg	1831	2664			Mo, Mi 8:00–12:00, Mo, Do 14:00–18:00, Di, Mi 14:00–16:00, Fr 8:00–13:00
+3	Dipl. Med. Astrid Grosser, Frauenärztin			1832	2665			Mo–Fr 8:00–12:00, Mo, Mi 14:00–16:00, Do 14:00–17:30
+10	Dr. med. Dirk Franke			1763	2670			Mo–Di 8:00–14:00; Mi 8:15–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–11:00
+32	Ute Wermter	Georgstraße 23	Bad Blankenburg	1794	2684
+4	Dr. med. Ulf Steinhäuser			1807	2694		www.kinderarzt-steini.de	Mo, Di 14:00–17:00, Do 14:00–16:00, Mo–Do 8:00–12:30, Fr 8:00–11:30, Do 14:00–16:00
+10	Janett Melchert			1809	2694			Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di, Do 14:00–16:00
+1	Dr. med. Juliane Beck, Dr. med. Stephan Beck	Bahnhofstraße 14	Bad Blankenburg	1833	2694		http://www.dres-beck.com	Mo–Mi 7:00–11:30, 13:00–19:00; Do, Fr 7:00–11:30
+40	Vereinshaus Bad Blankenburg			1837	2700
+27	Logopädische Praxis Pfeifer	Bahnhofstraße 15	Bad Blankenburg	1832	2706			Mo–Fr 8:00–16:00
+45				1825	2710
+40	Freibad			1787	2730
+46				1769	2730
+37,40	Vitalion	Wirbacher Straße 10	Bad Blankenburg	1779	2747	036741 620
+40	Landessportschule Bad Blankenburg	Wirbacher Straße 10	Bad Blankenburg	1765	2752	036741 620	http://www.sportschule-badblankenburg.de
+24	Elke Jördens			1785	2752			Mo–Do 7:00–12:00, 12:30–19:00; Fr 7:00–14:00
+0	Dr. med Joachim Ludwig			1785	2753			Mo–Fr 8:00–12:00, Mo, Mi, Do 15:00–18:00, Fr 15:00–17:00
+3	Dr. med Thomas Piater			1786	2753			Mo, Mi, Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–20:00
+23	Ärztehaus	In der Warfe 8	Bad Blankenburg	1786	2754			Immer offen
+1	Falk Engelhardt	In der Warfe 8	Bad Blankenburg	1786	2754			Mo, Di, Do 8:00–12:30, 14:00–18:00; Mi, Fr 8:00–13:00
+0	Jörg Fandrei			1787	2754			Mo–Fr 8:30–12:30, Do 16:00–18:00
+27	Praxis für Logopädie	In der Warfe 4	Bad Blankenburg	1791	2757
+39	Fröbel-Halle			1757	2762
+39	GutsMuths-Halle			1760	2770
+86	AWO-Jugendhaus	Hermann-Petersilge-Straße 4	Bad Blankenburg	1847	2774	036741 42230	www.awo-rudolstadt.de/jh/Jugendhaus_BB.html
+67	Blick auf Rudolstadt-Schwarza			1795	3354
+67	Blick auf Rudolstadt-Schwarza / Unterpreilipp			1840	3377
+86	Jugend- und Heimatverein Milbitz e.V.	Hauptstraße 27	Königsee	1943	1375	0170 8204612
+67	Fernblick Burg Greifenstein / Baropturm			1914	2190
+64	Falknerei Burg Greifenstein			1910	2617		www.falknerei-greifenstein.de	Di–Fr 11:00–16:00 Geschäftszeiten; Feiertag, Di–So ab 14:00 Flugshow
+66	Friedrich-Fröbel-Museum	Johannisgasse 4	Bad Blankenburg	1852	2638	036741 2565	www.froebel-museum.de	Di–Sa 10:00–12:00, 13:00–17:00
+67	Stadtblick			1891	2642
+87	Stamm Falken vom Greifenstein			1920	2670	036741 2528	www.pfadfinderbadblankenburg.de/wordpress/
+46				1879	2979
+23	Medizinisches Versorgungszentrum der Thüringen-Kliniken "G. Agricola" GmbH	Schwarzburger Straße 58	Rudolstadt	1880	3182			Mo–Mi 8:30–12:00; Do, Fr 8:00–13:00
+44				1910	3194
+24	Physiotherapie Roschka Haubold			1902	3246			Mo–Do 8:00–12:00, Mo–Do 14:00–18:00, Fr 8:00–14:00
+45				1933	3249
+67	Blick auf Rudolstadt-Schwarza			1899	3433
+67	Preilipper Kuppe			1891	3455
+67	Fernsicht Heidecksburg / Kulmberg			1900	3464
+67	Fernsicht "Teufelsbrücke"			1877	3645
+67	Blick auf Schloßkulm			1870	3763
+45				1902	4077
+45				2024	174
+44				2034	181
+0	Praxis für Allgemeinmedizin Risch	Hohlweg 15	Ilmenau	1964	199	036785 50406
+0	Michael Hering			2018	200		http://www.arztpraxis-hering.de.rs
+53	KSV 90 Gräfinau-Angstedt e.V.	Marktplatz 9 A	Ilmenau	2024	209	036785 51300	www.ksv90online.de
+66	Museum für Kloster-, Forst- und Jagdgeschichte	Paulinzella 3	Königsee	2026	1042	036739 31143	www.museum-paulinzella.de	März–Okt Mi–So 10:00–17:00
+67	Kesselwarte			1964	2679
+67	Kaiserstuhl			2050	2771
+67	Fernblick übers Städtedreieck			2018	2894
+67	Talblick			2026	2960
+46				2046	3154
+33	Sport- und Jugendzentrum	Erich-Correns-Ring 22b	Rudolstadt	2002	3183
+46				2005	3186
+45				1967	3187
+72	Wissenschaftliche Bibliothek des Thüringischen Institut für Textil- und …	Breitscheidstraße 97	Rudolstadt	1974	3298	03672 379530	www.titk.de	Mo–Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00; Sa–So zu
+50				1998	3333
+67	Blick auf Rudolstadt / Oberpreilipp			2027	3396
+67	Blick auf Catharinau / Kirchhasel			2042	3912
+34,33	YogaSchwester	Kastanienallee 14	Ilmenau	2055	213		www.yogaschwester.com
+67	Fröbelblick			2061	2357		http://www.bad-blankenburg.info/www/tourismuscenter/deutsch/friedrichfroebel/froebelblick/
+45				2129	2478
+67	Uhufelsen			2107	2622
+67	Fernblick auf Eichfeld			2122	2675
+46				2091	2882
+67	Tunnelblick - Heidecksburg			2134	2915
+44				2111	3150
+40	Saalemaxx	Hugo-Trinckler-Straße 6	Rudolstadt	2053	3153	03672 31450	http://www.saalemaxx.de	Mo–Sa 10:00–22:00; So 10:00–20:00
+22	Thüringen-Kliniken "Georgius Agricola"- Standort Rudolstadt	Hugo-Trinckler-Straße 2-4	Rudolstadt	2071	3156		http://www.thueringen-klinik.de
+23	Ärztehaus	Hugo-Trinckler-Straße 1	Rudolstadt	2078	3167	03672 489 152
+33	INJOY	Hugo-Trinckler-Straße 9	Rudolstadt	2064	3174
+23	MVZ Schwarzburger Chaussee	Schwarzburger Chaussee 76a	Rudolstadt	2143	3187
+7	Hals-Nasen-Ohren-Heilkunde	Breitscheidstraße 74a	Rudolstadt	2065	3229	03672 352854
+73	Kreismusikschule Rudolstadt			2054	3237
+39	Rudolstädter Kanu Verein	Am Mühlgraben 21	Rudolstadt	2068	3267		http://rudolstadtkv.myfarynet.eu
+39	Sportplatz Schillershöhe			2079	3286
+51	Dirtpark			2130	3335	0157 77801178	http://www.teamradioaktiv.de	Apr–Okt Mi 16:00–20:00; nach Absprache
+46				2146	3354
+40	Freibad Rudolstadt	Kleiner Damm 19	Rudolstadt	2150	3358	03672 486460
+44				2114	3380
+29	Fußpflege Bürger	Cottastraße 23	Rudolstadt	2117	3380	03672 488984
+32	Hebammenpraxis "Storchenduo"	Cumbacher Straße 34	Rudolstadt	2133	3454		storchenduo.de
+38	MSC Rudolstadt			2110	3462		http://www.mscrudolstadt.de
+10	Doris Barthelmann Facharzt für Innere Medizin - Palliativmedizin			2139	3483			Di 13:30–18:00, Do 14:00–18:00, Di–Fr 8:00–12:00, Mo 8:00–13:00
+67	Schlossblick			2132	3751
+67	Drei-Burgen Blick			2149	4114
+44				2227	267
+66	Brauerei Schmitt	Brauereiweg 1	Stadtilm	2245	581	03629 802556	http://www.brauerei-schmitt.de	Di–So 10:00–19:00
+53	SV Rinnetal Rottenbach e.V. (Abteilung Kegeln)			2152	1622		svrinnetal.mein-verein.de
+67	Blick über Thälendorf			2186	2035
+67	Pörzbergblick			2160	2904
+87	Heimatstube Schaala	Am Schaalbach	Rudolstadt	2162	2944	03672 353017	www.heimatstube-schaala.de
+38,44,42	Tischtennisclub Schaala	Stadtweg 2	Rudolstadt	2163	2974		ttc-schaala.de
+56	Reiterhof Schaala	Im Königstal 2	Rudolstadt	2186	2997
+23	Ärztehaus	Keilhauer Straße 27	Rudolstadt	2163	3189
+39	Drei-Felder-Halle			2164	3240
+45				2176	3249
+1	Gabriele Hofmann	Caspar-Schulte-Straße 35	Rudolstadt	2181	3253			Mo 8:00–12:00, 13:00–18:00; Di 10:00–12:00, 13:00–18:00; Mi 7:30–13:00; Do 13:00–19:00; Fr 7:30–13:00; nach Vereinbarung
+79	theater tumult			2175	3311		schiller-theater.de
+42	Tennishalle			2158	3314
+1	Zahnarztpraxis Andreas Paschold			2207	3318		http://www.za-paschold.de
+1,2	Zahnarztpraxis Gohla			2184	3319
+42	Tennis-Verein am Saalebogen	Kleiner Damm 23	Rudolstadt	2157	3321		tennis-rudolstadt.de
+1	Zahnarztpraxis Opal			2187	3330
+44				2216	3333
+3	Harald Winzer	August-Bebel-Straße 6	Rudolstadt	2206	3333	03672 424525	http://www.frauenarzt-rudolstadt.de	Mo 9:00–12:00, 14:00–16:00; Di 9:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 9:00–12:00, 14:00–16:30, 8:30–12:00; Sa, So, Feiertag zu
+39	Schulsporthalle			2212	3333
+42	TC Rot-Weiß 67			2157	3334
+45				2216	3334
+24	physiobalance	Große Allee 1a	Rudolstadt	2195	3345
+66	Schillerhaus	Schillerstraße 25	Rudolstadt	2213	3349	03672 486 470	http://www.schillerhaus-rudolstadt.de
+80	Cineplex	Albert-Lindner-Straße 6	Rudolstadt	2183	3351		http://www.cineplex.de/kino/home/city44/
+29		Anton-Sommer-Straße 1a	Rudolstadt	2192	3359	03672 415 925		Mo, Mi 10:00–17:00; Di, Do 9:00–12:00
+79	Schiller-Theater Rudolstadt	Anger 1	Rudolstadt	2182	3360	03672 450 0	schiller-theater.de
+79	Schminkkasten	Albert-Lindner-Straße 1	Rudolstadt	2187	3360		http://www.theater-rudolstadt.com
+31	Toy Thai Massage	Am Anger 9	Rudolstadt	2192	3363	0176 71261489		Mo–Fr 9:00–18:00; Sa 10:00–15:00; So zu
+28,16	Psychotherapeutische Praxis für Kinder und Jugendliche Iris Knopp-Tschoepke			2201	3364
+31	Lapas Thai Massage	Marktstraße 49	Rudolstadt	2198	3367		www.lapas-thaimassage.de	Mo–Fr 10:00–18:00; Sa nach Vereinbarung
+29		Vorwerksgasse	Rudolstadt	2210	3375
+66	Thüringer Landesmuseum Heidecksburg	Schloßbezirk 1	Rudolstadt	2228	3376	03672 4290 0	www.heidecksburg.de	Apr–Okt: Di–So 10:00–17:00; Nov–März: Di–So 11:00–17:00
+66	Rococo en miniature	Schloßbezirk 1	Rudolstadt	2229	3377		www.rococoenminiature.de	Apr–Okt: Di–So 10:00–17:00; Nov–März: Di–So 11:00–17:00
+27	Gutekunst GmbH	Marktstraße 45		2200	3378	03672 3184000
+66	Naturhistorisches Museum Rudolstadt	Schloßbezirk 1	Rudolstadt	2226	3378		www.nhm-rudolstadt.de	Apr–Okt: Di–So 10:00–17:00; Nov–März: Di–So 11:00–17:00
+66	Galerie im Handwerkerhof	Stiftsgasse 23	Rudolstadt	2213	3379			Di–Fr 13:00–17:00; Sa–So 14:00–18:00; Mo zu
+1	Simone Sickora	Marktstraße 39	Rudolstadt	2200	3383	03672 422890
+86	Bahnhof der Begegnung			2182	3390		lkg-rudolstadt.de/am-bahnhof-der-begegnung/
+87	P.I.D.O. Ring			2195	3392
+79	Theater im Stadthaus			2189	3397
+73	Musikschule Reh	Markt 15	Rudolstadt	2200	3404	03672 315 944
+86	Jugendtreff Station	Ratsgasse 4	Rudolstadt	2212	3405		http://www.freizeithaus-station.de	Mo–Fr 14:00–20:00
+23	Kai Crecelius	Ratsgasse 4	Rudolstadt	2209	3405			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+23	Karin Schmidt	Ratsgasse 4	Rudolstadt	2209	3405
+86	Der Markt 8 - die Begegnungsstätte	Markt 8	Rudolstadt	2208	3406	03672 8294480		Mo–Fr 9:00–17:00
+66	Thüringer Bauernhäuser	Kleiner Damm 12	Rudolstadt	2162	3407	03672 422465	http://www.rudolstadt.de/cms/website.php?id=/de/kultur_tourismus/sehenswuerdigkeiten/bauernhaeuser.htm	Apr–Okt Di–So 11:00–18:00; Mo zu
+1	Zahnarztpraxis Dr. Unbehauen	Große Badergasse 3-5	Rudolstadt	2207	3414			Mo 8:00–12:00, 14:00–18:00; Di 9:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–18:00; Do–Fr 8:00–12:00; Sa nach Vereinbarung
+24	MPZ	Marktstraße 17	Rudolstadt	2204	3420	03672 1256641	mpz-kaatz.de
+79	Kleinkunstbühne Rudolstadt	Freiligrathstraße 8	Rudolstadt	2199	3423		http://www.kleinkunstbuehne.de
+79	No.8 kultur & Mehr			2199	3424		www.no8-ru.de
+72	Stadtbibliothek Rudolstadt	Schulplatz 13	Rudolstadt	2212	3426	03672 486420	bibliothek.rudolstadt.de	Mo 13:00–18:00; Di 10:00–16:00; Mi zu; Do 13:00–18:00; Fr 10:00–16:00; Sa 9:00–12:00; So zu
+78	Die Blaue Blume	Marktstraße 7	Rudolstadt	2205	3434		http://www.dieblaueblumerudolstadt.de
+36	Saale-Sportpark Rudolstadt			2165	3436
+1	Dr. med. dent. Michaela Mosch	Ludwigstraße 40	Rudolstadt	2215	3439		http://www.mosch-zahnaerzte.de	Mo–Fr 8:00–13:00; Di, Do 8:00–19:00; Feiertag zu
+23	Engelmann			2212	3441	03672 424500		Mo–Fr 8:30–12:00, Di 16:00–18:00
+50				2169	3450
+45				2168	3454
+33	Fitness für Frauen Lady-Camp	Oststraße 6	Rudolstadt	2203	3454
+1,2	Dres. med. dent. Mosch	Gartenstraße 12	Rudolstadt	2198	3481
+33	Fitness Camp Rudolstadt	Gartenstraße 16	Rudolstadt	2206	3498	03672 479990	fitness-camp.de	Mo, Mi, Fr 9:00–22:00; Di, Do 9:00–13:00, 15:00–22:00; Sa 9:00–18:00; So, Feiertag zu
+85	Verein der Hundefreunde Rudolstadt e. V.	Röntgenstraße 1a	Rudolstadt	2177	3500
+21	Dialysepraxis Rudolstadt	Jenaische Straße 14	Rudolstadt	2227	3510
+23	Ärztehaus Rudolstadt	Jenaische Straße 14	Rudolstadt	2225	3510
+57	Kanuverleih Rudolstadt "Saale-Paddeln"	Oststraße 20	Rudolstadt	2212	3540	0152 59433087	www.saale-paddeln.de
+44				2338	311
+45				2288	615
+38	Sportlerheim	Gösselborn 28 A	Stadtilm	2274	838
+67	Blick auf die Heidecksburg			2257	3496
+60	Polizei-Schieß-Sport-Verein Rudolstadt 1990 e. V.			2297	3664
+38	FSV Rudolstadt Ost e.V.			2253	3698
+33	Seidelmann Coaching	Heinrich-Assmann-Straße 2	Uhlstädt-Kirchhasel	2282	3860
+33	Fit for 24 Rudolstadt			2269	3863
+45				2270	3904
+22	Klinik an der Weißenburg	Weißen 1	Uhlstädt-Kirchhasel	2313	4484
+46				2328	4773
+40	Waldbad Rückersdorf			2326	4780		http://www.xn--waldbad-rckersdorf-u6b.de
+44				2362	277
+38	FSV "Otto Lilienthal" Rudolstadt e.V.			2384	2365
+39	Motopark "Frank Tommek"			2386	2390
+67	Schloßblick			2416	3227
+18	Akutklinik für Rheumatologie	In dem Tal 3	Uhlstädt-Kirchhasel	2377	4273
+66	Flößereimuseum Uhlstädt	Am Saalewehr 2	Uhlstädt-Kirchhasel	2410	4630	036742 63534	www.uhlstaedt-kirchhasel.de/museen-und-theater/floessereimuseum-uhlstaedt.html
+46				2396	4636
+0	Dr. Kai Löchner	Bücheloher Straße 10	Stadtilm	2526	406	03629 7775833		Mo, Mi, Do 7:30–12:00; Di 15:00–18:00; Fr 7:30–11:00
+44				2477	534
+67	Dohlenblick			2547	1783
+86	Jugendclub Sundremda			2473	2130
+87	Vereinshaus "Edelweiß"			2480	2145
+44				2526	4040
+67	Schöne Aussicht			2471	4471
+56	Reiterhof Ehrenstein			2561	1750	03629 775199
+86	Haus der Vereine	Am kalten Frosch 10	Rudolstadt	2605	2303
+66	Tunnelmuseum			2717	353
+23	Gemeinschaftspraxis Niederwillingen			2736	382
+66	Heimatmuseum			2737	382
+40	Stadtbad Stadtilm			2719	733			Mo–So 10:00–18:00
+46				2722	743
+45				2700	759
+39	Alter Sportplatz			2706	761
+72	Bibliothek Stadtilm	Straße der Einheit 1	Stadtilm	2741	784
+66	Stadtmuseum	Straße der Einheit 1	Stadtilm	2745	787
+26	Praxis für Ergotherapie Fritzke	Teichgartenstraße 1	Stadtilm	2736	788		http://www.ergotherapie-fritzke.de
+24	Physiotherapie-Praxis Kathrin Wedekind	Markt 24	Stadtilm	2740	822	03629 343 9		Mo–Fr 7:00–18:00
+1	Zahnmedizin	Markt 25	Stadtilm	2745	826	03629 343 5		Mi, Fr 8:00–12:00; Mo, Di, Do 8:00–12:00, 14:00–18:00
+10	Innere Medizin	Markt 25	Stadtilm	2744	827	03629 344 2
+3	Gynäkologie	Markt 25	Stadtilm	2744	827	03629 343 6		Mo–Fr 8:00–12:00, Mo, Mi 13:30–15:30, Di, Do 14:00–17:00
+46				2775	763
+1	Zahnarzt Peter Luthardt	Markt 5	Stadtilm	2753	813	03629 343 7	www.zahnarztpraxis-luthardt.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–17:30
+1	Müller Zahnärzte	Maxim-Gorki-Straße 4	Stadtilm	2766	856	03629 344 5	http://www.doctores-mueller.de	Mo 7:30–12:00, 13:30–16:00; Di–Do 7:30–12:00, 13:30–18:00; Fr 7:30–12:00
+46				2796	3559
+79	Liebhabertheater Schloss Kochberg			2765	3569
+38,44,53	SV Großkochberg	Neusitzer Straße 4	Uhlstädt-Kirchhasel	2759	3586		http://www.sv1956-gkb.de
+40	Freibad Großkochberg	Studnitzer Weg	Uhlstädt-Kirchhasel	2791	3586
+56	Reiterhof Großkochberg			2769	3602
+45				2779	3842
+67	Köhler's Bank			2771	4869
+67	Aussichtspunkt Fliegerkuppe			2766	4912
+44				2934	125
+44				2881	128
+45				2880	129
+67	Luisenturm		Uhlstädt-Kirchhasen	2854	3630	01523 1960978	www.luisenturm.de/?site=festder1000lichter2026
+67	Meissners Ruh			2886	4503
+44				3039	1674
+67	Fotopunkt "Oesteröda - Weitblick"			2989	1882
+79	Ellichleber Berg			3118	1343
+0	Allgemeinmedizin	Am Anger 1	Arnstadt	3215	170
+10	Hang Dang Thu	Am Anger 1	Arnstadt	3215	170			Mo 7:30–12:00; Di, Mi, Fr 8:00–12:00; Do 15:00–18:30
+44				3190	2341
+39	Motocrossstrecke - Steinbruch Rittersdorf			3289	2181
+66	Stedtener Wassermühle			3384	1825
+66	Ausstellung der Ilmfischerei			3384	1826		www.stedtener-muehle.de
+67	Ilmtalblick			3448	2298
+44				3483	427
+87	Förderkreis Oberschloß Kranichfeld	Am Oberschloss 1b	Kranichfeld	3513	1929		http://www.oberschloss-kranichfeld.de
+67	Dicker Turm			3514	1941
+27,24	Praxis für Logopädie Anja Ittner;Praxis für Physiotherapie Anja Ittner	Ilmenauer Straße 25	Kranichfeld	3476	1942	03645043722
+31	WildkräuterWellness	Lichttalsweg 5	Kranichfeld	3468	1956		wildkraeuterwellness.de	Nur mobil
+44				3525	2000
+66	Baumbachmuseum	Baumbachplatz 1	Kranichfeld	3535	2003
+72	Stadtbücherei Kranichfeld	Rudolf-Baumbach-Straße 4	Kranichfeld	3531	2007	036450402772		Di 16:00–18:00; Do 13:00–17:00; Fr 10:00–12:00
+86	Jugendclub Kranichfeld	Rudolf-Baumbach-Straße 4	Kranichfeld	3531	2008	036450 44394	www.kranichfeld.de/verzeichnis/visitenkarte.php?mandat=149064	Mo 11:00–17:00; Di–Mi 11:00–18:00; Do 11:00–17:00
+24	Physiotherapie Rose	Alexanderstraße 26a	Kranichfeld	3537	2012	036450 42440	www.physiorose-kranichfeld.de	Mo–Do 8:00–19:00; Fr 8:00–15:30
+67	Ausblick von der Schleussenburg über Kranichfeld			3509	2033
+79	Freilichtbühne Niederburg			3533	2044
+67	Schloßberg-Blick			3521	2078
+67	Oberschlossblick			3510	2084
+1	Zahnarztpraxis Dr. Lüttke	Kleine Gebind 8	Kranichfeld	3553	2003	036450 42001	www.zahnarzt-kranichfeld.de	Mo 8:00–12:00, 14:00–17:30; Di 10:00–12:00, 14:00–17:30; Mi 8:00–12:00; Do 8:00–12:00; Fr 8:00–12:00; Sa–So zu
+24	Tao Te Physiotherapie	Bahnhofstraße 12	Kranichfeld	3557	2020	0176 700 13 590	www.taote-physio.de
+38,35	Tao Te	Bahnhofstraße 12	Kranichfeld	3558	2020		taote-sport.de
+24		Bernhardstraße 1	Kranichfeld	3567	2025	0178 5766509		Mo 7:30–13:00; Di–Do 8:00–18:00; Fr 7:30–13:00
+29				3568	2025	036450 153797
+23	Gemeinschaftspraxis Kranichfeld	Am Bahnhof 4	Kranichfeld	3553	2035	036450 42115	www.praxis-kranichfeld.de	Mo, Di, Do, Fr 7:00–11:00, 16:30–18:00; Mi 7:00–11:00; Sa 9:00–11:00; So, Feiertag zu
+33	Unlimited Fitness	Bahnhofstraße 32	Kranichfeld	3591	2038	0151 20320962	unlimited-fit.de
+26	Ergotherapie-Praxis Christiane Happe	Heinrich-Heine-Straße 3	Kranichfeld	3589	2040	036450 449 952	ergo-kranichfeld.de	Mo–Fr 8:00–17:00
+38	SpVgg Kranichfeld 1861 e.V.	Am Sportplatz 1	Kranichfeld	3560	2071		www.spvgg-kranichfeld.de
+1	Zahnarztpraxis Soeberdt	Harthstraße 11	Bad Berka	3625	2439	036450 42393	www.drsoeberdt.de	Mo, Do, Fr 8:00–12:00, 14:00–18:00; Di, Mi 8:00–12:00; Sa, So, Feiertag zu
+38	Vereinsheim SG "Rotation" Tannroda			3603	2445
+66	Thüringer Korbmachermuseum	Lindenberg 9	Bad Berka	3591	2447		http://www.xn--thringer-korbmachermuseum-gwc.de	Sa, So 13:00–16:00; Nov–März zu
+40	Waldbad	Am Waldbad 4	Blankenhain	3637	3370
+22	Helios Klinik Blankenhain	Wirthstraße 5	Blankenhain	3601	3394
+1	Zahnmedizin	Am Waldbad 2	Blankenhain	3631	3399	036459 40780
+10	Innere Medizin	Marktstraße 19	Blankenhain	3611	3417	036459 40703	http://www.praxis-biedermann.de	Mo, Mi, Fr 7:00–10:00; Di 7:00–10:00, 14:00–16:00; Do 7:00–10:00, 16:00–18:00; Sa, So, Feiertag zu
+23	Gemeinschaftspraxis Blankenhain	August-Bebel-Straße 9	Blankenhain	3586	3429	036459 42129	www.gemeinschaftspraxis-blankenhain.de
+24	Therapiezentrum Rosenhof	August-Bebel-Straße 9	Blankenhain	3586	3429	036459 40921	http://therapiezentrum-rosenhof.de
+6	Augenheilkunde	August-Bebel-Straße 7	Blankenhain	3590	3429	036459 41031	www.augenarzt-fuenfstueck.de
+3	Gynäkologie und Geburtshilfe	August-Bebel-Straße 7	Blankenhain	3590	3429	036459 40705	www.frauenaerzte.de/christinamueller	Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+72	Stadtbibliothek Blankenhain			3565	3436
+73	MaRe Musiclessons GbR	Marktstraße 1	Blankenhain	3600	3436		www.marelessons.com
+29	Nadine Naumann	Rudolstädter Straße 1A	Blankenhain	3589	3440		podologie-naumann.de
+66	Apothekenmuseum	Rudolf-Breitscheid-Straße 3	Blankenhain	3592	3446	036459 41260	www.apotheke-blankenhain.de/apotheken-museum
+1	Zahnarztpraxis Küchler	Rudolf-Breitscheid-Straße 35a	Blankenhain	3617	3466	036459 40941	www.zap-katrin-kuechler.de
+63	Jenaer Modellflugclub e.V.			3586	4483		www.modellflug-jena.de
+49	Kletterwald			3697	1834
+46				3709	1836
+54	Adventure-Golf			3707	1843
+77	Volkshochschule	Waldstraße 35	Blankenhain	3675	3359	036459 62395
+46				3796	155
+87	Volkssternwarte Kirchheim			3753	159		www.sternwarte-kirchheim.de
+39	Sporthalle Kirchheim			3789	164
+45				3791	170
+87	Stamm Arnstadt			3798	224
+45				3777	1156
+44				3792	1207
+67	Thüringer Schiefergebirgsblick			3804	1295
+67	Stauseeblick Thüringer Wald			3806	1295
+67	Teufelskanzel			3804	1302
+56	Reiterhof Lindig Hohenfelden	Im Dorfe 22b	Hohenfelden	3807	1582		http://www.reiterhof-lindig-hohenfelden.de
+66	Thüringer Freilichtmuseum	Im Dorfe 15	Hohenfelden	3791	1597		www.freilichtmuseum-hohenfelden.de
+44				3751	1772
+46				3751	1778
+40,68	Spiel- und Sonnenpark Hohenfelden			3777	1840		http://www.stausee-hohenfelden.de	9:00–20:00
+46				3781	1841
+40	Avenida-Therme Hohenfelden	Am Stausee 1	Hohenfelden	3787	1841		http://www.avenida-therme.de	10:00–23:00
+66	Fischerhütte			3765	1868
+67	Schlossblick			3788	2071
+55	GolfResort Weimarer Land			3772	3400		www.golfresort-weimarerland.de
+56	Golden Vita Ranch	An der Wache 7a	Blankenhain	3764	4071
+53	Kegelbahn Tröbsdorf			3889	1641
+66	Thüringer Freilichtmuseum Hohenfelden	Am Eichenberg 1		3889	1651	036450 43918	www.freilichtmuseum-hohenfelden.de	3. Jan–27. März: Sa, So 11:00–17:00; 28. März–1. Nov: 10:00–18:00; 2. Nov–30. Dez: Di–So 11:00–17:00; Mo zu
+66	Eingangsgebäude - Thüringer Freilichtmuseum Hohenfelden		Hohenfelden	3876	1651	03645043918	www.freilichtmuseum-hohenfelden.de	Mo–So 10:00–18:00
+86	Jugendclub Tonndorf			3904	2043			Fr 17:00–20:00
+44				3872	2058
+46				3907	2067
+22	Zentralklinik Bad Berka	Robert-Koch-Allee 9	Bad Berka	3900	2670
+50				3915	2794
+39	Ilmtal-Stadion Nebenplatz			3908	2795
+45				3912	2797
+40	FC Einheit Bad Berka	Hinterm Forst 1	Bad Berka	3915	2799		www.fceinheitbadberka.de
+40	Ilmtal-Stadion Bad Berka	Hinterm Forst 1	Bad Berka	3916	2805
+44				3928	2928
+40	Freibad Bad Berka			3931	2936
+46				3929	2945
+67	Carolinenturm			3930	3649			Apr–Sep: So, Feiertag 13:00–18:00
+44				4023	421
+44				4041	433
+67	Steinberg			3967	1847
+44				3997	2285
+1	Zahnmedizin	Johann-Scholz-Straße 25	Bad Berka	4018	2762
+33	Fitness First	Hexenbergstraße 1	Bad Berka	4040	2779	036458633288	www.fitnessfirst.de/clubs/bad-berka	Mo–Fr 6:30–22:00; Sa, So 10:00–17:00
+30	Naturheilpraxis Medicus	Johann-Scholz-Straße 2	Bad Berka	4011	2786
+72	Stadtbibliothek Bad Berka	Zeughausplatz 11	Bad Berka	3997	2806	036458 5804	webopac.winbiap.de/badberka/index.aspx	Mo, Fr 10:00–12:00, 13:30–17:30; Di, Do 13:30–17:30; Mi zu
+5	Hautzentrum Bad Berka			3970	2816
+0	Dr. med. Machulla			3993	2838			Mo–Fr 8:00–12:00, Do 16:00–18:00
+1	Zahnmedizin	Blankenhainer Straße 3a	Bad Berka	3975	2888	036458 42018	www.zahnarztpraxis-bad-berka.de	Mo 8:00–15:00; Di 9:00–19:00; Mi 8:00–18:00; Do, Fr 8:00–14:00
+24	C. Barth & A. Fritsch			3973	2889
+79	Musikmuschel			3993	2897
+66	Coudrayhaus			4039	2910			Sa–So 14:00–17:00
+23	MEDIAN Reha-Zentrum Bad Berka			3991	2930		www.median-kliniken.de/de/standorte/median-reha-zentrum-bad-berka/klinikprofil/
+67	Paulinenturm			4022	3001			Mi–So 11:00–16:00; wenn Fahne gehisst
+44				4149	237
+44				4059	678
+86	Bürgerhaus			4134	1503
+67	Rüttelsberg			4139	2083
+44				4120	3762
+44				4126	4220
+1	Zahnarztpraxis Senf	Richard-Wagner-Straße 10	Magdala	4088	4442	036454 50203	www.zahnarztpraxis-senf.de	Mo, Di 8:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–16:00; Sa, So, Feiertag zu
+0	Arztpraxis Hein	Richard-Wagner-Straße 10	Magdala	4088	4443	036454 50275	http://www.praxis-hein-magdala.de
+38	TSV 1864 Magdala	Johannisstraße 7b	Magdala	4054	4447
+0	Claudia Hartung-Roschke	Johannisstraße 5c	Magdala	4056	4462
+67	Hohe Nase			4199	3184
+33	Fitness Center Legefeld	In den Weingärten 27	Weimar	4331	2873	03643415430	www.fitnesscenter-legefeld.de	Mo–Do 8:00–22:00; Fr 8:00–21:00; Sa 10:00–15:00; So 10:00–14:00
+44				4325	2915
+24,25	Osteopathie Praxis	Unteranger 9	Weimar	4320	2945
+50				4347	4865
+65	NaturErlebnisGarten - Fuchsfarm	Krummer Weg 101	Erfurt	4430	81		fuchsfarm-erfurt.de	Apr–Okt Sa, So 14:00–16:00; Apr–Okt Mo–Fr 8:00–16:00; Nov–März Mo–Fr 8:00–16:00
+36				4447	376
+85	Hundesportverein SV OG Erfurt e.V.	Egstedter Trift	Erfurt	4442	654		www.hundesport-erfurt.de
+56	Pferdesportverein Erfurt e. V.			4425	793	0361 3468888
+87	DL4FNM			4447	861		http://www.dr2q.de
+39	Sportplatz Windischholzhausen	Buchenbergweg 6	Erfurt	4444	906
+44				4369	960
+37	Saunabad Weimar	In der Buttergrube 11	Weimar	4358	2859	03643 953003	www.saunabad-weimar.de
+8	Orthopädie Centrum Weimar	Ahornallee 11	Weimar	4371	2881
+8	Praxis Dr. med. Olaf Beberhold	Ahornallee 11	Weimar	4372	2882
+0,10	Dr. Marion Baumgarten-Dietrich	Ahornallee 3	Weimar	4351	2895
+44				4407	3150
+41,45	Sportpark Mellingen	Rentengasse 180a	Mellingen	4393	3955
+0	Allgemeinmedizin	Am Hohlstedter Weg 3	Großschwabhausen	4383	4834	03645450669		Mo–Mi 8:00–12:00; Do 15:00–18:00; Fr 8:00–12:00
+56	Gestüt Idablick			4452	9
+23	Dr. Finger	Bischlebener Straße 31		4541	11			Mo 8:00–12:00; Di 14:00–18:00; Mi 8:00–12:00; Do 14:00–18:00; Fr 8:00–12:00
+67	Bismarckturm Erfurt			4505	402		http://erfurter-bismarckturm.de/index.php?option=com_content&task=view&id=12&Itemid=26
+79	Freilichtbühne			4494	410
+67	Stadtblick Am Tannenwäldchen			4517	485
+37	Sauna Trautmann			4539	659
+24,26,27		Färberwaidweg 2	Erfurt	4516	670	0361 6532407	http://www.praxismesser.de
+0	Allgemeinmedizin	Färberwaidweg 2	Erfurt	4516	671
+86	Jugendhaus Wiesenhügel	Färberwaidweg 10	Erfurt	4533	674	0361 412164	www.sued-ev.de	Mo–Fr 14:00–20:00
+45				4543	678
+0	Hausarzt-Zentrum-Melchendorf	Schulzenweg 10	Erfurt	4524	727	0361 415157	www.hausarztzentrum.info
+27	Logopädie			4501	754
+19	Neurochirurgie	Am Drosselberg 45	Erfurt	4501	755
+7	Hals-Nasen-Ohren-Heilkunde	Am Drosselberg 47	Erfurt	4503	760	0361 413347
+26	Ergotherapie	Am Drosselberg 45	Erfurt	4504	760
+24	Physiotherapie	Am Drosselberg 49	Erfurt	4503	761	0361 4210410	http://www.physiotherapie-erfurt.de
+23	KinderHerzPraxis Erfurt	Am Drosselberg 49	Erfurt	4503	761		www.kinderherzpraxis-erfurt.de
+1	Zahnarztpraxis Drosselberg	Am Drosselberg 49	Erfurt	4504	762	036178969910	www.zahnarztpraxis-drosselberg.de	Mo 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+6	Augenheilkunde	Am Drosselberg 49	Erfurt	4503	762
+29	Podologie			4503	762
+0,9	Sportmedizin / Allgemeinmedizin	Am Drosselberg 49	Erfurt	4504	763			Mo 8:00–10:00, 15:00–19:00; Di 8:00–12:00; Mi 8:00–10:00, 14:00–17:00; Do 8:00–12:00; Fr 8:00–10:00, 14:00–17:00; Sa 9:00–11:00
+0	Allgemeinmedizin	Max-Planck-Straße 1	Erfurt	4492	774		www.allgemeinarzt-erfurt.de
+24	Physiotherapie	Carl-Zeiß-Straße 40a	Erfurt	4466	780
+87	Deutscher Familienverband	Ernst-Haeckel-Straße 17	Erfurt	4472	788		www.dfv-thueringen.de
+44				4484	804
+36				4483	806
+72	Bibliothek Drosselberg	Curiestraße 29	Erfurt	4487	806	0361 655 1559	www.erfurt.de/ef110065	Mo, Do, Fr 10:00–12:30, 13:30–16:00; Di 10:00–12:30, 13:30–18:00
+45				4490	811
+44				4468	849
+22	Katholisches Krankenhaus "St. Johann Nepomuk" Erfurt	Haarbergstraße 72	Erfurt	4477	851
+75	Tanzschule Traut	Haarbergstraße 63	Erfurt	4481	861	03614230945	www.tanzschule-traut.de
+44				4452	863
+16,28	Psychiatrische Institutsambulanz	Am Buchenberg 20	Erfurt	4457	878
+1	Zahnarztpraxis Dr. Schönberger			4479	887			Mo, Di 13:00–18:30; Mi, Do 8:30–14:00
+24	Physiotherapie am Kreuz	Am Urbicher Kreuz 7	Erfurt	4487	892	0361 4420944	www.physiotherapie-am-kreuz.de	Mo–Do 7:00–20:00; Fr 7:00–17:00
+15	Anästhesie	Am Urbicher Kreuz 7	Erfurt	4487	892		www.schmerztherapie-jakob.de	Nach Vereinbarung
+8,9,19	Praxisgemeinschaft für Orthopädie, Unfallchirurgie, Sportmedizin	Am Urbicher Kreuz 7	Erfurt	4489	893	0361 602210	www.sportklinik-erfurt.de	Mo–Do 7:00–20:00; Fr 7:00–17:00
+23	sportklinik.EFURT	Am Urbicher Kreuz 7	Erfurt	4488	893		www.sportklinik-erfurt.de
+1	Zahnmedizin	Am Urbicher Kreuz 7	Erfurt	4488	893	0361 6539711	www.zahnarzt-dr-unger.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+8,9	Praxisgemeinschaft für Anästhesie Erfurt	Am Urbicher Kreuz 7	Erfurt	4487	894	0361 602210	www.sportklinik-erfurt.de	Mo–Do 7:00–20:00; Fr 7:00–17:00
+20	MVZ Radiologie und Nuklearmedizin			4489	915	0361 65320600	www.medpol.de	Mo–Di 8:00–17:00; Mi 8:00–20:00; Do 8:00–17:00; Fr 8:00–14:00
+19	Venen- & OP-Zentrum Erfurt	Am Urbicher Kreuz 11	Erfurt	4489	916	0361 6465551	www.venen-op-zentrum.de	Mo 8:00–12:00, 13:00–15:00; Di–Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00
+4,25	Kinderarztpraxis Schütz	Am Pfingstbach 7	Erfurt	4517	1027	0361 2185868	www.kinderarztpraxis-schuetz.de	Mo, Mi–Fr 8:00–12:00; Di 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+44				4516	1094
+45				4492	3470
+44				4477	3910
+44				4456	3938
+46				4569	0
+45				4572	1
+44				4572	6
+29	Herrling	Bischlebener Straße 2	Erfurt	4554	8	0361 2252304
+28	Praxisgemeinschaft Psychotherapie			4575	13	0361 21345322	www.praxisgemeinschaft-psychotherapie-erfurt.de
+57	Bewegen e.V.			4613	91	03613460709		So 10:00–12:00
+40	Dreienbrunnenbad			4618	103		www.stadtwerke-erfurt.de/pb/site/swegruppe/node/17350/Lde/index.html
+67	Domblick			4575	104
+64	Zwergenparadies			4614	133
+55	Indoor Golf	Motzstraße 8	Erfurt	4612	139	036134194570	indoor-golf-erfurt.de
+49	Kletterhalle Erfurt - BLOCKPARK	Motzstraße 8	Erfurt	4612	145	0361 5503692	www.blockpark.de	Mo–So 10:00–23:00
+79	Sängerwiese im Steigerwald		Erfurt	4582	190
+1	Zahnmedizin	Herderstraße 25	Erfurt	4637	221	0361 3459577		Mo 8:00–18:00; Di 13:00–20:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–16:00
+39	Sport- und Wanderweg für Behinderte im Steiger			4568	236
+44				4606	256
+0	Allgemeinmedizin	Geibelstraße 20b	Erfurt	4612	273	0361 3459772	praxisgolbs.de	Mo–Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00; Sa–So zu
+1	Zahnmedizin	Geibelstraße 27	Erfurt	4618	283	0361 3459769		Mo 8:00–13:00, 15:00–18:00; Di 8:00–14:00; Do 8:00–16:00; Fr 8:00–12:00; Mi 8:00–13:00
+19	Chirurgie	Geibelstraße 27	Erfurt	4618	284			Mo–Fr 8:00–12:00, Do 13:00–18:00
+42	Erfurter Tennisclub Rot-Weiß	Martin-Andersen-Nexö-Straße 2	Erfurt	4577	297		www.etc-rot-weiss.de
+24	PhysYOUtherapie am Hopfenberg	Viktor-Scheffel-Straße 56	Erfurt	4620	297	0361 65731666	www.roller-physio.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+59	Eissportzentrum Erfurt			4622	354
+39	Gunda-Niemann-Stirnemann-Halle			4621	358		www.gunda-niemann-stirnemann-halle.de
+48	Hartwig-Gauder-Halle	Johann-Sebastian-Bach-Straße 2	Erfurt	4622	374
+45				4629	386
+40	Roland Matthes Schwimmhalle			4636	395		www.stadtwerke-erfurt.de/pb/swe/produkte+_+leistungen/baeder+_+egapark/roland+matthes+schwimmhalle
+72	Bibliothek Südpark	Mozartallee 4	Erfurt	4590	398	0361 655 1573	www.erfurt.de/ef110066	Mo, Do, Fr 10:00–12:30, 13:30–16:00; Di 10:00–12:30, 13:30–18:00; Sa 10:00–13:00; Feiertag zu
+50	Skatepark Südpark			4626	399
+0,10	Innere Medizin / Allgemeinmedzin	Tschaikowskistraße 24	Erfurt	4646	401	0361 2629057	www.praxis-hildebrandt-spittel.de	Mo 8:00–11:00, 13:00–16:00; Di 8:00–11:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–12:00
+1	Zahnmedizin	Friedrich-Ebert-Straße 60	Erfurt	4640	403	0361 3731237	www.zahnarzt-dana-hechler.de	Mo, Di, Mi 8:00–13:00; Mo, Di, Do 14:00–18:00
+24	Christa Fila Physiotherapie	Friedrich-Ebert-Straße 60	Erfurt	4640	403	0361 3452106		Nach Vereinbarung
+4	Pinguinpraxis Dr. med. Kruspe			4639	403	03613732925	pinguinpraxis.de	Mo 8:00–13:00; Di, Mi, Fr 8:00–11:00; Do 8:00–12:00
+46				4626	411
+44				4623	414
+44				4559	418
+72	Bibliothek des Thüringer Ministeriums für Bildung, Jugend und Sport	Werner-Seelenbinder-Straße 7	Erfurt	4571	418	0361 573411361	www.thueringen.de/de/tmbjs
+0,11,14,10,15,16	Ambulante Medizinische Versorgung	Melchendorfer Straße 1	Erfurt	4648	423		www.kielstein.de
+3	Gynäkologie			4646	423	0361 5624678
+10,0	Hausärztlich-internistischen Praxis	Melchendorfer Straße 1	Erfurt	4646	424
+1	Zahnärztliches Versorgungszentrum	Melchendorfer Straße 1	Erfurt	4645	424	0361 64499110	http://www.zahnheilkunde-erfurt.de
+29	Podologie	Melchendorfer Straße 1	Erfurt	4645	425
+23	Polyklinik Südpark	Melchendorfer Straße 1	Erfurt	4645	425
+9,0	Allgemeinmedizin / Sportmedizin	Melchendorfer Straße 1	Erfurt	4645	425			Mo 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00, 14:00–16:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+19,8	Orthopädische Chirurgie	Melchendorfer Straße 1	Erfurt	4644	425	0361 6638200	www.unfallchirurgie-erfurt.de
+7	HNO- Gemeinschaftspraxis am Südpark	Melchendorfer Straße 1	Erfurt	4644	426
+27	Logopädie	Melchendorfer Straße 1	Erfurt	4643	426		www.logopaedie-erfurt.de
+26	Ergotherapie	Melchendorfer Straße 1	Erfurt	4643	426	0361 6448793	www.ergo-sk.de/kontakt
+28	Barbara Gwinner - Psychotherapeutin			4643	426	0361 262619100	www.kielstein.de/arzt/dr-med-barbara-gwinner/	Mo–Do 8:00–13:00, 14:00–17:30; Mi 8:00–13:00; Fr 8:00–12:30
+28	Karoline Holitschke - Psychotherapeutin			4642	426	0361 262619100	www.kielstein.de/arzt/dipl-psych-karoline-holitschke/	Mo, Mi 9:00–13:00; Di 9:00–13:00, 14:00–18:00; Do 8:00–13:00
+4,25	Kinderheilkunde	Melchendorfer Straße 1	Erfurt	4642	426	0361 65388288	http://raabgrund.de
+24	Physio4me	Melchendorfer Straße 1	Erfurt	4642	427	0361 43040510	www.physio4me.info
+24	Physio Aktiv	Melchendorfer Straße 1	Erfurt	4641	427	0361 65737400	www.physioaktiv-erfurt.de
+31	Jampie Thai Massage	Otto-Knöpfer-Straße 6	Erfurt	4642	442	0361 6605520	http://jampie-thaimassage.com	Mo–Sa 10:00–20:00
+28	Psychotherapie	Christian-Rohlfs-Weg 4	Erfurt	4636	453	0361 5114155	www.psychopraxis-erfurt.de
+86	Musik-Fabrik	Am Rabenhügel 31a	Erfurt	4628	569	0361 4233582	www.music-college.de
+44				4610	612
+24	Physiotherapie Ramona Hiepe	Blücherstraße 4	Erfurt	4571	621
+23	DM S. Soost & Dr. H. Weigel	Blücherstraße 4	Erfurt	4573	621			Mo 8:00–12:00, 15:30–18:00; Di 8:00–12:00, 15:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:30–18:00; Fr 8:00–18:00
+4	Dipl.-Med. Doris Scharfschwerdt			4574	622	0361 415179		Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00; Di 14:00–16:00
+23	Dipl. Med. Thomas Beiküfner	Blücherstraße 4	Erfurt	4573	623	0361 416320		Mo 8:00–12:00, 14:00–19:00; Di, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–15:00
+10,0	Hausarztpraxis Karin Orta-Oedekoven			4574	624	0361 415135	www.praxis-orta-oedekoven.de	Mo 7:30–12:00, 14:00–16:00; Di 14:00–18:00; Mi, Do, Fr 7:30–12:00
+24	Physiotherapie D. Ehlert	Kranichfelder Straße 76	Erfurt	4557	637		http://www.physio-ehlert.de
+39	Studio 1	Kranichfelder Straße 101	Erfurt	4552	676
+86	Stadtteilzentrum am Herrenberg	Stielerstraße 3	Erfurt	4551	712		www.stz-herrenberg.de
+30	Naturheilpraxis	Rudolstädter Straße 114	Erfurt	4645	761		www.heilpraktiker-heike.de
+46,41,48	Turnhalle Urbich			4605	944
+44				4606	947
+44				4619	1115
+45				4618	1115
+56	Mühlenhof	Windmühle 9	Grammetal	4588	1525		pensionsstallmuehlenhof.com
+44				4595	1732
+37	Pelto Bad	Ringstraße 39	Grammetal	4583	1764		www.peltobad.de
+40	Hot Tub			4583	1765
+38,35,48,44,46,34	Isserodaer Sportverein	Harzborngraben 6	Grammetal	4557	2163		www.isserodaersv.de
+0	Allgemeinmedizin	Schloßgasse 18	Grammetal	4582	2183	03643 825115	dr-joch.de	Mo 14:00–18:00; Di, Do 8:00–12:00; Mi, Fr–So, Feiertag zu
+0	Allgemeinmedizin	Nohraer Weg 1	Grammetal	4589	2216	03643 825115	www.dr-haense.de
+44				4634	2356
+44				4592	2866
+23	Facharzt-Zentrum am Klinikum	Zum Hospitalgraben 3	Weimar	4614	3199
+33	POM	Zum Hospitalgraben 5	Weimar	4608	3200			Mo, Mi, Fr 8:00–21:30; Di, Do 6:30–21:30; Sa, So 9:00–15:00
+23	Ärztehaus	Henry-van-de-Velde-Straße 3	Weimar	4616	3205
+21	Dialyse Weimar	Henry-van-de-Velde-Straße 1	Weimar	4616	3205
+72	Medizinische Zentralbücherei			4608	3219
+22	Sophien- und Hufeland- Klinikum Weimar	Henry-van-de-Velde-Straße 2	Weimar	4603	3221		www.klinikum-weimar.de
+22	Haus B			4599	3223
+44				4606	3231
+22	Haus A			4608	3232
+87	IG Papiergraben	Papiergraben 6	Weimar	4582	3372		ig-papiergraben.de
+0	Allgemeinmedizin	Ziegeleiweg 1	Weimar	4636	3391	03643 902 120
+28	Psychotherapie	Ziegeleiweg 1	Weimar	4636	3392	03643 779 561		Nach Vereinbarung
+44				4627	3393
+86	Vortrefflich	Steinbrückenweg 5	Weimar	4646	3418		teamjugendarbeit.de
+87	Vereinshaus "Zur Linde"			4593	3472
+36				4585	3563
+46				4584	3567
+45				4672	11
+44				4668	15
+8	Orthopädie im Westbahnhof	Binderslebener Landstraße 31	Erfurt	4735	23	0361 74426174	www.ortho-westbahnhof.de	Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–15:00; Mi 10:00–12:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00
+24	Annelie Heinevetter, Kerstin Libbertz Praxis für Physiotherapie	Brühler Hohlweg 25	Erfurt	4701	51	0361 2220664	www.physio-ef.de	Mo–Do 7:30–18:00; Fr 7:30–12:00
+79	Parkbühne			4683	65
+66	Deutsches Gartenbaumuseum	Gothaer Straße 50	Erfurt	4676	77	0361 223990	www.gartenbaumuseum.de	März–Okt: Di–So 10:00–18:00; Jul–Sep: 10:00–18:00
+28	Psychotherapie			4721	87	0361 2251440
+67	Buchenwaldblick			4666	95
+28	Christine Röbenack-Stahl - Psychotherapeutin			4734	108	0361 6544767
+28	Praxis für Supervision und Fortbildung Erfurt	Rudolfstraße 4	Erfurt	4727	113	0361 211 3416	http://www.felicitaslehmann.de
+6	Lichtblick	Alfred-Hess-Straße 26		4697	125		www.lichtblick-nordhessen.de/standorte/erfurt	Mo, Do 8:00–13:00, 14:00–18:00; Di–Mi, Fr 8:00–13:30; Sa–So, Feiertag zu
+44				4699	127
+28	Psychotherapie	Radegundenstraße 9	Erfurt	4721	151	0361 2626888	www.psychotherapie-taglinger.de	Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00, 13:00–15:00; Do 8:00–12:00
+66	Benary-Speicher – Druckereimuseum und Schaudepot	Brühler Straße 37	Erfurt	4711	166		geschichtsmuseen.erfurt.de/gm/de/museen/stadtmuseum/index.html
+79	Theater Erfurt	Theaterplatz 1	Erfurt	4746	179	0361 2233155	www.theater-erfurt.de
+28	Elisabeth Müller - Psychotherapeutin			4670	182	0361 2414235
+4	Kinderheilkunde und Jugendmedizin	Hochheimer Straße 3	Erfurt	4662	191			Mo–Mi, Fr 9:00–10:00, Mo 15:00–16:00, Do 14:00–15:00
+28	Psychotherapie	Melanchthonstraße 4	Erfurt	4725	192	0361 2251437	praxis-feichtinger.de	Mo 9:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:30
+28	Praxis am Walkstrom			4705	193	0361 78947070	www.praxen-am-walkstrom.de	Mo 11:00–13:00, 14:00–17:00; Di 9:00–12:00, 13:00–15:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–17:00
+1	Dr. Popp & Kollegen	Mainzerhofplatz 14	Erfurt	4750	193	0361 5623336	www.mkg-erfurt.de	Mo–Fr 8:00–13:00; Mo–Di, Do 14:00–18:00; Sa–So, Feiertag zu
+0	Allgemeinmedizin	Mainzerhofplatz 14	Erfurt	4750	194	0361 5667890	www.praxis-aytenscheiber.de	Mo–Mi, Fr 8:00–13:00; Do 12:00–17:30
+0	Jacobi & Denner - Hausarztpraxis	Hochheimer Straße 1	Erfurt	4665	195	0361 55036155	hausaerzte-erfurt.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Fr 8:00–12:00
+1	Zahnarzt Wuchold			4708	195			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+52				4740	196
+1	Kathleen Trobisch	Gorkistraße 15	Erfurt	4719	202
+24	PhysioTwo	Gorkistraße 5	Erfurt	4715	205	0361 51883606		Mo–Do 8:00–20:00; Fr 8:00–16:00
+0,10	Allgemeinmedizin / Innere Medizin	Gorkistraße 5	Erfurt	4716	205			Mo 8:00–12:00, 14:00–16:00; Di–Mi 8:00–12:00; Do 10:00–12:00, 14:00–18:00; Fr 8:00–12:00
+24	Praxisgemeinschaft für Kinderphysiotherapie - Marsch & Schramm	Steigerstraße 41	Erfurt	4656	205	0361 66398888	http://kinderphysiotherapie-erfurt.de
+0	Allgemeinmedizin	Wilhelm-Külz-Straße 1b	Erfurt	4723	215	0361 6431154	www.ganzheitsmedizin-erfurt.de	Mo 8:00–13:00; Di 13:00–18:00; Mi 8:00–12:00; Do 9:00–12:00, 14:00–16:00; Fr 9:00–12:00; Feiertag zu
+23	Borreliose-Praxis	Dalbergsweg 21	Erfurt	4691	216		www.borreliose-praxis-wolf.de
+31	Chaba Thai Massage & Spa	Walkmühlstraße 11	Erfurt	4710	221	0176 28680693	chaba-wellness.de	Mo–Sa 9:00–20:00
+28	Petra Gutheil - Psychotherapeutin			4709	221	0361 2252320
+79	Alte Oper	Gorkistraße 1	Erfurt	4715	222		www.alteopererfurt.de
+0,10	Allgemeinmedizin	Fischersand 22	Erfurt	4740	228	0361 2250270	www.hausarzt-mechler-erfurt.de	Mo–Fr 8:00–13:00; Di, Mi 15:00–17:00
+72	Diözesan-Medienstelle	Regierungsstraße 45	Erfurt	4734	230		www.bistum-erfurt.de/bildung-kultur/medienstelle/	Mo, Do, Fr 10:00–15:00; Di, Mi 10:00–18:00
+31	Massage Beck	Fischersand 33		4747	245	01578 4548266
+28	Psychotherapie	Puschkinstraße 1	Erfurt	4712	249	0361 64478883	praxis.leuthold.de
+78	KulturQuartier			4731	249		www.kulturquartier-erfurt.de
+28	Psychotherapie			4664	251	0361 5506149	www.psychotherapie-praxis-erfurt.de
+17	Urologie			4663	251	03613 454124	drsaitz.de	Mo, Di, Do 7:30–12:00, 14:30–18:00; Mi, Fr 7:30–12:00
+28	Psychotherapie			4739	251	0151 20192819
+28	Knut Petereit - Psychotherapeut			4700	252	0151 41233314
+10	Angiologie	Puschkinstraße 20	Erfurt	4675	258		praxisstarke.de
+1	Zahnmedizin	Schillerstraße 52	Erfurt	4670	260	0361 6545130	praxis-widder.de	Mo 8:00–15:00; Di 11:00–19:00; Mi 11:00–18:00; Do 8:00–15:00; Fr 8:00–12:00
+0	Allgemeinmedizin	Schillerstraße 35	Erfurt	4665	260			Mo 7:30–12:00, 14:00–18:00; Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00, 14:00–16:00
+39	Mara			4724	262	0361 6443177	mara-ems.de	Mo–Fr 8:00–20:00; Sa 8:00–13:00
+5	Dermatologie	Lange Brücke 36	Erfurt	4744	265	0361 6437988	hautarztpraxis-lange-bruecke.de	Mo, Do 9:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–15:00; Mi 8:00–14:00; Fr 8:00–12:00; Feiertag zu
+0	Allgemeinmedizin	Lange Brücke 33	Erfurt	4741	271
+79	DASDIE Brettl	Lange Brücke 29	Erfurt	4741	276
+79	DASDIE LIVE	Marstallstraße 12	Erfurt	4746	277
+79	DASDIE Stage			4741	278
+45				4681	278
+0	Allgemeinpraxis am Hirschgarten			4734	278	0361 6013848	allgemeinarztpraxis-am-hirschgarten.de	Mo 8:00–15:00; Di 13:00–18:00; Mi 8:00–13:00; Do 12:00–16:00; Fr 8:00–12:00
+6	Care Vision			4731	282
+26	Ergotherapie Menz	Neuwerkstraße 47a	Erfurt	4731	282	0361 5413407	http://www.ergotherapie-menz.de	Mo–Do 7:00–18:00; Fr 7:00–16:00
+39	Get fit in 20 minutes	Regierungsstraße 71	Erfurt	4741	283		20-minutes.de	Mo–Fr 10:00–19:00
+44				4668	284
+86	Kultur- und Bildungszentrum der Jüdischen Landesgemeinde Thüringen	Juri-Gagarin-Ring 21	Erfurt	4728	294		www.jlgt.org/index.php?article_id=6
+1	Dr. Jörn Krause	Neuwerkstraße 10	Erfurt	4733	295	0361 6537635	www.zahnkrause.com	Mo, Do 8:00–18:00; Mi 8:00–16:00; Fr 8:00–13:00
+3	Praxis für Frauenheilkunde und Geburtshilfe in Erfurt			4732	296	0361 6003840	www.frauenarzterfurt.de	Mo–Do 8:30–12:00, 15:00–17:00; Mi, Fr 8:30–12:00
+1	Zahnarztpraxis Frank Malter			4735	300	0361 5668569	www.zahnarzt-erfurt.net	Mo, Mi, Fr 8:00–13:00; Di, Do 8:00–12:00, 14:00–18:00
+66	Luftschutzkeller	Meister-Eckehart-Straße 2	Erfurt	4745	301		geschichtsmuseen.erfurt.de/gm/de/museen/stadtmuseum/index.html	Nach Vereinbarung
+33	Pure Woman personal fitness club			4736	302
+73	MusikWerk	Juri-Gagarin-Ring 27/29	Erfurt	4727	303	0361 74 58 263	www.musikwerk.online	Mo–Do 10:00–19:00, Fr 10:00–14:00
+10	Praxis für Gefäßmedizin	Neuwerkstraße 51	Erfurt	4740	304	0361 6013130	www.gefaessmedizin-erfurt.eu	Mo 8:00–12:00; Di, Mi 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 14:00–16:00; Fr 7:30–12:00
+10,13	Facharztzentum Angerbrunnen	Neuwerkstraße 51	Erfurt	4740	304	0361 6795459	gastroenterologie-erfurt.de	Mo–Fr 7:30–12:00; Di, Do 13:00–18:00; Mo, Mi 13:00–15:00
+78	Franz Mehlhose Kunst & Café			4716	308		franz-mehlhose.de
+17	Urologie	Neuwerkstraße 2	Erfurt	4739	308		http://www.urologie-am-angerbrunnen.de	Di, Mi, Fr 8:00–12:00; Mo 8:00–12:00, 14:00–17:30; Do 8:00–12:00, 14:00–16:00
+25,0	Chirotherapie			4739	311	0361 2195667
+0,17,3,8,19	Facharztzentrum Kaffeetrichter	Schillerstraße 25	Erfurt	4678	313		www.facharztzentrum-kaffeetrichter.de
+78	Kultur: Haus Dacheröden	Anger 37	Erfurt	4742	314	0361 6551635	www.erfurt.de/ef/de/erleben/kunst/hausdacheroeden/index.html
+16,15,17	Cornelia Klisch - Neurologin	Goethestraße 1	Erfurt	4666	316	0361 3465777	www.neurologie-klisch.de	Mo 8:30–10:00, 14:00–17:30; Di, Mi 8:30–13:30; Do 8:30–10:30; Fr 8:30–13:00
+28	Missmahl Consulting	Anger 35	Erfurt	4743	316		missmahl-consulting.de
+28	Constance Göpfert - Psychotherapeutin	Löberstraße 37	Erfurt	4684	319	0361 2195880		Mo 13:00–18:00; Di 8:00–16:00; Mi 8:00–14:00; Do 12:00–18:00; Fr 8:00–13:00
+28	Isabelle Wöllner			4749	319	0361 34195215	www.kinderpraxis-woellner-erfurt.de
+28	Gudrun Spiewok			4749	319	0176 46053462
+33	Kieser Training	Juri-Gagarin-Ring 41	Erfurt	4734	320	0361 6585855	www.kieser-training.de	Mo–Fr 7:00–22:00; Sa, So, Feiertag 9:00–18:00
+1	Zahnarztpraxis Dr. Nündel	Arnstädter Straße 9	Erfurt	4679	320	0361 3735356		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+24	Physiotherapie	Schillerstraße 21	Erfurt	4681	324	0361 26289646	www.monikawalter.de	Mo–Fr 8:00–18:00; Sa 8:00–14:00
+78	kommarum - Kulturbahnhof	Thomasstraße 29	Erfurt	4716	328			Mi–Fr 15:00–22:00; Sa, So 10:00–22:00
+33	Basic-Fit	Hirschlachufer 7	Erfurt	4741	332		www.basic-fit.com/de-de/clubs/basic-fit-erfurt-hirschlachufer-e81a256050f049579c9f3e8ce60efaa0.html	Mo–Fr 6:00–22:30; Sa, So 9:00–19:00
+21,10	Dialysezentrum Erfurt Thomaseck	Thomasstraße 60	Erfurt	4726	334			Mo 9:00–13:30, 15:00–18:00; Di 14:00–17:00; Mi 15:00–19:00
+80	CineStar	Hirschlachufer 7	Erfurt	4742	335	0361 5505300	www.cinestar.de/kino-erfurt
+1	Dr. med. dent. Matthias Müller	Anger 23	Erfurt	4748	336		mundgesundheit-erfurt.de	Mo–Fr 8:00–12:00, Mo, Do 13:00–16:00, Di, Mi 13:00–18:00
+24,30,25	Naturheilpraxis	Semmelweisstraße 21	Erfurt	4672	341	0361 43049370	www.kathrin-hopp.de	Mo–Fr nach Vereinbarung
+28	Judith Liborius - Psychotherapeutin			4658	343	0361 74787632
+80	KINOKLUB am Hirschlachufer	Hirschlachufer 1	Erfurt	4750	343	0361 6 422194	www.kinoklub-erfurt.de
+8,19	Überörtliche Berufsausübungsgemeinschaft Dr. Schade, Dr. Wagner, Dr. Menzel & Dr. Kellert	Juri-Gagarin-Ring 94	Erfurt	4736	350	0361 241490	www.chirurgieerfurt.de	Mo–Fr 7:00–15:00
+28	Praxis Boden			4696	350	0361 6008185	http://www.praxis-boden.de
+0	Dipl.-Med. Renate Henschel	Juri-Gagarin-Ring 94	Erfurt	4735	350			Mo 9:00–12:00, 15:00–17:00; Di 7:00–12:00; Mi 14:00–18:00; Do 7:00–12:00; Fr 7:00–12:00
+14	Dr. Frings & Coll.	Bahnhofstraße 41	Erfurt	4749	350			Mo 8:00–12:30, 15:00–18:00; Di 8:00–12:30, 13:00–18:00; Mi 8:00–12:30; Do 8:00–12:30, 15:00–18:00; Fr 8:00–12:30
+17	Dr. med. Tobias Kurt	Juri-Gagarin-Ring 94	Erfurt	4736	351	0361 534229	www.uro-am-ring.de	Mo, Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–14:00
+30	Naturheilpraxis Astrid Röckert			4660	351	0361 21668773	www.naturheilpraxis-roeckert.de	Mo–Fr nach Vereinbarung
+24,26	Ergotherapie und Physiotherapie D. Ehlert	Juri-Gagarin-Ring 94	Erfurt	4735	351	0361 3733495	http://www.physio-ergo-therapie.de	Mo 8:00–12:00, 14:00–18:00
+28	Sonja Wiese - Psychotherapeutin			4748	352	0361 34197891	psychotherapie-in-erfurt.de
+23	Katrin Jäger	Bahnhofstraße 40	Erfurt	4749	352			Mo, Mi, Fr 8:00–13:00; Di 12:00–17:00; Do 12:00–18:00
+28	Psychotherapie			4694	356	0361 6538699	www.praxis-psychotherapie-erfurt.de
+0	Allgemeinmedizin	Löberwallgraben 1	Erfurt	4705	359	0361 3450850	www.praxis-dr-stuckart.de/web/web.html	Mo 9:00–13:00; Di 14:00–17:00; Mi 9:00–13:00; Do 14:00–16:00, 16:00–18:00
+0	Allgemeinmedizin	Bahnhofstraße 27	Erfurt	4733	362			Mo 9:00–12:00, 15:00–18:00; Di 8:00–12:00; Mi, Fr 8:00–11:00; Do 12:00–17:00; Sa–So, Feiertag zu
+10	Innere Medizin			4730	368			Mo 9:00–12:00, 14:00–17:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–14:00; Do 13:00–18:00; Fr 8:00–13:00
+81	Makerspace Erfurt	Bahnhofstraße 16	Erfurt	4733	368		technikkultur-erfurt.de
+7	Hals-Nasen-Ohren-Heilkunde	Bodelschwinghstraße 26	Erfurt	4667	369	0361 26289792	hno-wiest.de	Mo, Mi–Fr 8:00–12:00; Di 14:00–18:00; Do 13:00–17:00
+28	Psychotherapie			4653	378	0361 73187855
+1	Zahnarztpraxis Am Stadtpark	Am Stadtpark 6b	Erfurt	4679	381	0361 3459510	www.zahnarztpraxis-stadtpark.de	Mo 8:00–16:00; Di, Mi 8:00–15:00; Do 8:00–18:00; Fr 9:00–14:00
+28	Lucie Fincke - Psychotherapeutin			4743	384	0361 43056150
+48	Frau in Form	Schmidtstedter Straße 23/25	Erfurt	4743	388	0361 654 6999	frau-in-form.de	Mo–Mi 8:00–21:00; Do 8:00–12:00, 14:00–21:00; Fr 8:00–19:00; Sa, So 10:00–14:00
+45				4699	396
+24	PhysioWorX Erfurt Süd	Friedrich-List-Straße 18	Erfurt	4672	396	036121345111		Mo–Do 8:00–18:00; Fr 8:00–14:00
+75	Tango Argentino	Schmidtstedter Straße 34	Erfurt	4742	401		www.typisch-tango.de
+15,17	Matthias Gestewitz - Neurologe			4653	405	0361 74429955
+2	Kieferorthopädie	Böcklinstraße 57	Erfurt	4682	407		www.kfo-zeiss.de
+1	Zahnmedizin Ulrich Klagge	Windthorststraße 25	Erfurt	4667	407	0361 2229894		Mo, Mi, Fr 8:00–14:00; Di, Do 14:00–20:00
+32	Geburtshaus Erfurt	Clara-Zetkin-Straße 92	Erfurt	4684	416	0361 3460643	erfurter-geburtshaus.de	Mo–Do 8:00–15:00, Fr 8:00–14:00; nach Vereinbarung
+31	Thai-Yoga-Massage-Studio	Clara-Zetkin-Straße 81	Erfurt	4665	420	015216786998		Mo–Sa 10:00–20:00
+1	Zahnmedizin	Clara-Zetkin-Straße 103	Erfurt	4696	422		www.zahndoktor-kaufmann.de
+23	Pathologie	Klausenerstraße 1	Erfurt	4704	433		http://ihrpathologe.de
+1		Spielbergtor 12 d		4722	453	0361 6713211	zahnarztpraxis-czambor.de	Mo, Do 8:00–13:00, 14:00–19:00; Di 8:00–13:00; Mi, Fr 7:30–12:00
+0	Allgemeinmedizin	Spielbergtor 12d	Erfurt	4723	456		www.dr-eigenwillig.de
+0	Praxis für Allgemeinmedizin Wolfgang Arand	Wilhelm-Busch-Straße 13	Erfurt	4699	465	0361 3731835		Mo–Fr 8:00–12:00, Di 15:00–18:00, Do 16:00–19:00
+86	Zughafen Kulturbahnhof	Zum Güterbahnhof 20	Erfurt	4745	479	03614304010	http://www.zughafen.de
+44				4661	481
+66	Erinnerungsort Topf & Söhne	Sorbenweg 7	Erfurt	4722	486		www.topfundsoehne.de	Di–So 10:00–18:00
+38	ESV Lokomotive Erfurt 1927	Wilhelm-Busch-Straße 35	Erfurt	4671	512		www.esv-lok-erfurt1927.de
+39	Lok-Stadion			4669	532		http://www.lok-erfurt.de
+30	Naturheilpraxis Prokopp			4713	560	01577 576 7891	http://www.heilpraktikerin-prokopp.de	Nach Vereinbarung
+24	Physiotherapie am T.E.C			4712	561			Mo, Mi 8:00–16:00; Di, Do 9:00–18:00; Fr 8:00–13:00
+33	FitX	Hermsdorfer Straße 4	Erfurt	4713	615		www.fitx.de/fitnessstudios/erfurt-daberstedt	Immer offen
+46				4651	772
+45				4722	890
+46				4726	892
+44				4717	1551
+38,56	Pferde- und Ponyverein Möhnchenholzhausen e.V.			4738	1557
+44				4740	2608
+44				4721	3168
+66	Nietzsche-Archiv	Humboldtstraße 36	Weimar	4717	3181		www.klassik-stiftung.de/nietzsche-archiv/
+10	Innere Medizin	Cranachstraße 37	Weimar	4747	3181	03643 202450	praxis-erbse.de	Mo–Fr 8:00–12:00, Di 13:00–16:00, Do 14:00–16:00
+4	Kinderheilkunde und Jugendmedizin	Windmühlenstraße 2	Weimar	4734	3209	03643 515535	http://www.kinderaerzte-im-netz.de	Mo, Mi, Fr 8:00–12:00, Do 9:00–12:00, Mo 15:00–18:00, Di 14:00–16:00, Di 8:00–12:00, Do 15:00–18:00
+6	Augenheilkunde	Humboldtstraße 21	Weimar	4747	3237	03643 868686	www.augenpraxis-walther.de	Mo–Do 8:00–12:00, Mo, Di, Do 14:00–16:00, Fr 8:00–13:00
+66	Fürstengruft			4726	3257		www.klassik-stiftung.de/fuerstengruft/	21. März–1. Nov Mo, Mi–So 10:00–18:00
+0,30	Allgemeinmedizin	Geschwister-Scholl-Straße 1	Weimar	4743	3275	03643 501065	dr-sabine-wagner.de	Mo, Do 8:00–12:00, 15:00–19:00; Di, Mi, Fr 8:00–13:00; nach Vereinbarung
+1	Zahnarztpraxis Dres. Schenk			4720	3281	03643 202 242	http://www.zahnarzt-weimar.com	Mo 7:30–12:30, 14:00–17:00; Di, Do 8:00–12:30, 14:00–17:00; Mi 8:00–20:00; Fr 8:00–12:30, 14:00–16:30
+44				4743	3296
+66	Liszt-Haus	Marienstraße 17	Weimar	4749	3300	03643 545 400	www.klassik-stiftung.de/einrichtungen/museen/liszt-haus/	März letzter So im Monat-Okt letzter So im Monat -1 Tag: Mi–Mo 10:00–18:00; Okt letzter So im Monat-März letzter So im Monat -1 Tag: Mi–Mo 10:00–16:00; Feiertag siehe Webseite
+1,19	Praxis für Mund- Kiefer- und Gesichtschirurgie			4707	3304			Mo–Do 8:00–18:00; Fr 8:00–12:00
+24	PhysioConzept	Freiherr-vom-Stein-Allee 28	Weimar	4685	3312		www.physio-conzept.de
+1	Zahnmedizin	Haeckelstraße 23	Weimar	4691	3336	03643 852185	www.dr-langbein.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00; Nach Vereinbarung
+39	Bauhaus-Universität Weimar – Universitätssportzentrum			4661	3396
+46				4655	3411
+39	zumsportpark	Hohle Gasse 7	Weimar	4673	3429
+0	Allgemeinmedizin	Dichterweg 42	Weimar	4716	3430		www.allgemeinarztweimar.de	Mo, Do 9:00–12:00, 16:00–18:00; Di, Mi, Fr 9:00–12:00, Mo–Fr 12:00–13:00 Telefonsprechstunde; Feiertag zu; Nach Vereinbarung
+38,41,53	VfB Oberweimar e.V.	Hohle Gasse 7	Weimar	4672	3431		www.vfb-oberweimar.de
+66	Deutsches Bienenmuseum	Ilmstraße 3	Weimar	4656	3439		bienenmuseum-weimar.de	Apr–Okt: Di–So, Feiertag 10:00–18:00; Nov–März: Di–So, Feiertag 10:00–17:00; Mo zu
+44				4652	3442
+0	Hofmann Arzt für Allgemeinmedizin			4765	36			Mo, Mi 8:30–13:00; Di 8:30–12:00, 14:00–18:00; Fr 8:30–12:00, 14:00–16:00
+45				4774	72
+86	Borntaltreff			4789	103
+44				4781	109
+39	FC Borntal Erfurt			4826	111
+39	Gutenberg-Gymnasium			4810	136
+44				4808	137
+72	Bibliothek des Bundesarbeitsgerichts	Hugo-Preuß-Platz 1	Erfurt	4775	143
+1	Dr. Amelia-Cristina Voos	Blumenstraße 12	Erfurt	4828	151	0361 2601163	zahnarzt-voos.de	Mo 8:00–12:00, 14:00–17:00; Di 13:00–18:00; Mi 8:00–12:00; Do 8:00–11:00, 14:00–18:00; Fr 8:00–12:00
+24	Lenters und Müller Physiotherapie	Blumenstraße 12	Erfurt	4828	152			Mo 7:00–19:00; Di, Do 8:00–20:00; Mi 7:00–15:00; Fr 7:00–13:00
+28	Psychotherapie	Albrechtstraße 30	Erfurt	4821	154	0361 78921811	www.psychotherapie-trunk.de	Mo 7:30–12:30, 14:00–18:30; Di 7:30–12:30, 15:00–19:30; Mi 7:30–14:00; Do 7:30–12:30, 14:00–18:30; Fr 7:30–14:00
+1	Dr. med. dent. Verona Luthardt-Lang	Gutenbergstraße 56	Erfurt	4818	155		http://www.zahnaerztin-luthardt-lang.de	Mo, Mi, Fr 8:00–13:00; Di, Do 13:00–19:00
+33	Club 59	Blumenstraße 7		4828	166
+24	Physiotherapie Jatho	Blumenstraße 4		4828	173
+3	Gynäkologie	Gutenbergstraße 68		4827	177			Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–13:00, 14:00–16:00; Mi 8:00–12:00; Fr 8:00–12:00
+1	Dipl.-Strom. Renate Rosenberger	Mühlhäuser Straße 92	Erfurt	4839	178	0361 2115277		Mo, Di, Do 8:00–18:00; Mi 8:00–14:00; Fr 8:00–12:00; Feiertag zu
+10	Innere Medizin	Blumenstraße	Erfurt	4830	179			Mo 8:00–12:30; Di 14:00–17:00; Mi 8:00–12:30; Do 8:00–12:00; Fr 8:00–12:00
+17	Urologie	Blumenstraße 92	Erfurt	4831	179			Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 7:00–11:00; Do 7:00–11:00, 13:00–19:00; Fr 7:00–11:00
+52	Boule			4808	184
+30	Wirkung Kraft Intuition.			4835	185		www.institut-mental.com
+27	Logopädie Elisabeth Gronenberg	Bergstraße 37		4834	185	0361 7641439	www.logopaedie-gronenberg.de
+26	Ergotherapie Adelheid Müller	Bergstraße 37		4835	185
+79	Freilufttheater			4769	187
+75	Tanztenne Petersberg	Petersberg 3	Erfurt	4773	188		www.tfe-erfurt.de
+54	Farbrausch 3D Adventure Minigolf	Theaterplatz 2	Erfurt	4757	188		www.farbrausch-3d.com	Di–Do 14:00–19:00; Fr 14:00–20:00; Sa 11:00–21:00; So, Feiertag 11:00–19:00; Mo zu
+66	Der Petersberg - eine spannende Zeitreise			4776	189		www.petersberg-erfurt.de/ausstellungen/der-petersberg-eine-spannende-zeitreise
+44				4825	191
+16	Ambulantes Zentrum für Sozialpsychiatrie - AZP GmbH	Nordhäuser Straße 5	Erfurt	4835	194	03613494580	azp-efurft.de	Mo–Fr 8:00–16:00
+36				4826	194
+24	Simone Keller - Physiotherapeutin			4753	195
+10,0	Internistische Hausarztpraxis Dr. Eßer & Rödiger	Nordhäuser Straße 3	Erfurt	4833	196	0361 2666899	hausarzt-erfurt.de	Mo 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+28	Vicki Braun - Psychotherapeutin	Nordhäuser Straße 2		4832	198	0361 2114956
+24,25	Praxis für Osteopathie und Physiotherapie	Nordhäuser Straße 1	Erfurt	4831	198	0361 21668722	der-handarbeiter.de	Mo, Mi 8:00–20:00; Di, Do 8:00–18:00; Fr 8:00–14:00
+0,24	Allgemeinmedizin	Nordhäuser Straße 1	Erfurt	4830	199		www.doktor-kaiser.de	Mo–Di, Do–Fr 8:00–13:00; Mi 13:00–18:00; Sa–So, Feiertag zu
+66	Paradiesgärten – Gartenparadiese	Petersberg 14	Erfurt	4787	199		www.petersberg-erfurt.de/ausstellungen/paradiesgaerten-gartenparadiese	Di–So 10:00–18:00; Mo zu
+66	DEF.Inition			4792	202		www.erfurt.de/definition
+28	Praxisgemeinschaft am Dom			4759	204	0361 2124940	www.psychpraxis-erfurt.de
+28	Katrin Büchner. Psychotherapie und Supervision	Andreasstraße 41		4821	208
+16,28	Psychotherapeutische Praxis für Kinder & Jugendliche	Große Ackerhofsgasse 3	Erfurt	4825	218	0361 78978484		Mi & Fr nach Vereinbarung; Mo, Do 9:00–18:00; Di 9:00–16:00; So, Feiertag zu
+28,15,16	Nervenärztliche Gemeinschaftspraxis			4809	221	0361 55048501	www.nervenarztpraxis-erfurt.de	Mo, Mi 8:30–14:30; Di 11:00–18:00; Fr 8:30–12:30
+87	DPSG Pfadfinder Stamm Sankt Elisabeth	Severihof 2	Erfurt	4765	228		pfadfinder-erfurt.de
+28	Psychotherapie	Glockengasse 41	Erfurt	4816	231	0176 40072104		Nach Vereinbarung
+39	Domsporthalle			4751	239
+28	Psychotherapie	Andreasstraße 31	Erfurt	4790	240	0361 43022055
+72	Stadt- und Regionalbibliothek Erfurt	Domplatz 1	Erfurt	4783	245	0361 6551554	www.erfurt.de/ef110068	Mo–Fr 10:00–18:00; Sa 10:00–13:00; Feiertag zu
+6	Dr. med. Kathrin John	Domplatz 3	Erfurt	4781	246	0361 6431421	augenarzt-domplatz.de	Mo 7:45–12:00, 14:00–16:30; Di 7:45–14:00; Mi 7:45–12:00; Do 13:00–18:00; Fr 7:45–11:30
+1	Zahnmedizin	Weiße Gasse 38	Erfurt	4793	247	0361 2115102	dr-gaebler-walther.de	Mo 8:00–12:00, 14:00–16:00; Di 10:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–15:30
+7	Hals-Nasen-Ohren-Heilkunde	Moritzstraße 28	Erfurt	4819	249	0361 67967399	www.hno-oehsen.de	Mo 8:00–12:00, 13:00–18:00; Di–Mi 8:00–14:00; Fr 8:00–13:00
+10	Innere Medizin	Marktstraße 23-25	Erfurt	4775	255	0361 5506725	www.dr-prater.de	Mo, Mi, Fr 8:00–13:00; Di, Do 13:00–18:00
+79	Galli Theater Erfurt	Marktstraße 35	Erfurt	4778	255	0361 34194524	galli-erfurt.de
+28	Psychotherapie	Marktstraße 23-25	Erfurt	4775	255	0361 5506725	www.praxis-mike-prater.de	Mo 8:00–13:00; Di, Do 13:00–18:00; Mi, Fr 8:00–13:00
+79	Theater Waidspeicher	Domplatz 18	Erfurt	4769	256	0361 5982912	http://www.waidspeicher.de
+72	Kinder- und Jugendbibliothek Erfurt	Marktstraße 21	Erfurt	4775	258	0361 6551595	www.erfurt.de/ef110070	Mo–Fr 10:00–18:00; Sa 10:00–13:00; Feiertag zu
+79	DIE ARCHE	Domplatz 18	Erfurt	4769	259	0361 5982924	http://www.kabarett-diearche.de
+66	Naturkundemuseum	Große Arche 14	Erfurt	4766	262	0361 655 5680	www.naturkundemuseum-erfurt.de	Mo zu; Di–So, Feiertag 10:00–18:00
+28	Gemenschaftspraxis Doris Schmidt-Falkenstörfer und Kollegin			4754	262	0361 51876675
+72	Bibliothek des Naturkundemuseums			4766	263	0361 6555680	www.erfurt.de/ef/de/leben/bildung/bibliotheken/museen/110049.html	Di, Do, Fr 10:00–12:00; Mi 13:00–17:00
+1,19	Mund-, Kiefer- und Gesichtschirurgie	Lange Brücke 51	Erfurt	4752	264
+79	Theater im Palais	Michaelisstraße 30	Erfurt	4805	266		http://www.theaterimpalais.de
+33,34	corpuscultura - Studio für Pilates	Große Arche 4	Erfurt	4772	266	0361 341 95191	http://www.corpuscultura.de	Mo–Fr 8:00–20:00
+73	Musikschule Erfurt	Turniergasse 18	Erfurt	4787	268	0361 6551505	www.erfurt.de/ef/de/leben/bildung/musikschule/index.html
+28	Psychotherpie			4802	269	0361 24025264
+31	Siam			4799	269	0361 21830516	www.siam-thai-massage-erfurt.de	Di–Sa 10:00–13:00, 14:00–18:00
+8	Orthopädie	Michaelisstraße 32	Erfurt	4801	272	0361 2626988		Mo 7:30–14:30; Di 7:30–12:00, 14:00–16:00; Mi 7:30–12:00; Do 7:30–12:00; Fr 7:30–12:00; Feiertag zu
+23	Proktologie	Michaelisstraße 32	Erfurt	4801	272			Mo–Fr 8:00–11:00; Mo 14:00–16:00; Di, Do 13:00–15:00; Feiertag zu
+79	Atelier Theater			4772	274
+1,2	Diana Sommer und Kollegen	Marktstraße 2	Erfurt	4778	279	0361 5667342	sommer-zahnarztpraxis.de	Mo 8:00–16:00; Di, Do 9:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+28	Barbara Andrzejak - Psychotherapeutin			4809	283	0361 2114447
+33	fit4fam	Johannesstraße 103	Erfurt	4850	285
+28	Psychotherapie	Schuhgasse 12	Erfurt	4774	288	0361 6638969	www.sewtz-psychotherapie-erfurt.de
+28	Psychotherapie	Michaelisstraße 42	Erfurt	4794	288	0361 6422244	www.psychotherapie-erfurt-burgau.de	Mo 13:00–19:00; Di 9:00–12:00, 13:00–17:00; Mi 9:00–12:00, 14:00–18:00; Do 9:00–12:00, 14:00–18:00; Fr 10:00–13:00
+44				4759	291
+86	erfurt kultur			4781	292			Fr 10:00–16:00
+66	Alte Synagoge Erfurt	Waagegasse 8	Erfurt	4787	292	0361 6551666	juedisches-leben.erfurt.de/jl/de/mittelalter/alte_synagoge/	2026 3. Aug–2027 27. Feb zu
+86	Predigerkeller	Meister-Eckehart-Straße 1	Erfurt	4765	293		predigerkeller.de
+10,13	Gemeinschafzspraxis Dr. Nietsche und Dr. Schlösser	Predigerstraße 1		4772	294	0361 2115161		Mo–Di, Do 8:00–17:00; Mi, Fr 8:00–12:00
+28	Claudia Schneider - Psychotherapeutin			4785	295	0361 24027190	www.psychotherapie-schneider-erfurt.de
+28	Jana Alexandra Kirillova - Psychotherapeut			4785	295	0361 5612411		Termine nach Vereinbarung!
+72	Bibliothek des Evangelischen Ministeriums	Augustinerstraße 10	Erfurt	4810	297	0361 5766022	www.augustinerkloster.de/kirche-und-kloster/historische-bibliothek.html	Mo 14:00–18:00; Di–Mi 8:00–18:00; Do–Fr 10:00–13:00; Sa–So zu
+66	Neue Mühle	Schlösserstraße 25a	Erfurt	4768	300		geschichtsmuseen.erfurt.de/gm/de/museen/stadtmuseum/nebeneinrichtungen/neue_muehle/index.html
+79	PalimPalim	Krämerbrücke 1	Erfurt	4787	301			Mi–Sa 12:00–18:00
+72	Queer Bibliothek			4825	303		queerbib.de	Mo, Mi, Do 10:00–15:00; Nach Absprache
+44				4833	305
+66	Krämerbrücke	Krämerbrücke 31	Erfurt	4787	305			Mo–So, Feiertag 10:00–13:00, 14:00–18:00
+15,16,17	Neurologie / Psychiatrie	Wallstraße 18	Erfurt	4845	307	0361 21834159	praxis-kirchhoefer.com	Mo–Fr 8:00–12:00, Mo 14:00–16:30, Di 14:00–17:00, Do 14:00–17:00
+66	Kleine Synagoge			4781	307		juedisches-leben.erfurt.de/jl/de/index.html	Di–So 11:00–18:00
+44				4798	307
+66	Angermuseum - Barfüßerkirche			4757	307			Mo–So, Feiertag 16:00–18:00
+24	URBAN PHYSIO	Juri-Gagarin-Ring 158	Erfurt	4841	307	0361 21851723	urbanphysio-erfurt.de
+0,9	Andreas Franke, Nora Minner	Comthurgasse 9	Erfurt	4808	311	0361 442180	www.afranke.de	Mo, Di, Do 8:00–11:00, 14:00–16:00; Mi, Fr 8:00–11:00; Sa, So, Feiertag zu
+24		Johannesstraße 143	Erfurt	4822	318
+1	Praxisklinik für Zahnheilkunde	Johannesstraße 143	Erfurt	4822	318	0361 56239 41	http://www.praxisklinik-zahnheilkunde.de
+23	Praxis für Humangenetik	Johannesstraße 147	Erfurt	4819	323	0361 598190	www.genetik-erfurt.de	Mo–Do 9:00–12:00, 13:00–18:00; Fr 9:00–12:00
+79	Das Lachgeschoss	Futterstraße 13	Erfurt	4790	324	0361 6635886	www.lachgeschoss.de
+66	Born-Senf-Museum	Wenigemarkt 11	Erfurt	4786	324		museen.de/born-senf-museum-erfurt.html	Mo–Sa 10:00–18:00
+1	Zahnmedizin	Borngasse 12	Erfurt	4762	324	0361 6422742	zahnarzt-dietrich-erfurt.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+66	Bartholomäusturm	Anger 52	Erfurt	4751	325			Nach Vereinbarung
+77	Volkshochschule			4800	327	0361 6552950	www.erfurt.de/ef/de/leben/bildung/vhs/	Mo 8:00–12:00; Di 10:00–12:00, 13:00–18:00; Mi 8:00–12:00; Do 10:00–12:00, 13:00–20:00
+4	Kinder- und Jugendmedizin	Johannesstraße 152	Erfurt	4816	327		www.dr-ute-froehlich.de	Mo–Mi, Fr 8:00–12:00, Di, Do 14:00–17:00
+0	Allgemeinmedizin	Johannesstraße 152	Erfurt	4816	328		dr-lutz-froehlich.de	Mo, Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–18:00; Fr 7:30–14:00
+79	Schotte	Schottenstraße 7	Erfurt	4802	328	0361 6431722	dieschotte.de
+24	Physiotherapie Karsten Willsch	Johannesstraße 152	Erfurt	4817	329
+28,16	Renate Klausch			4766	330	0361 6548836
+26	Christoph Steinle;Sabine Möhr-Steinle			4765	330	064479092	ergotherapie-erfurt.info	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00
+75	Esquina del Tango	Schlösserstraße 5	Erfurt	4762	332		www.tango-erfurt.de
+31	Naina traditionelle Thai-Massage	Meienbergstraße 20		4783	332	0159 06216821	naina-thaimassage-erfurt.de	Mo nach Vereinbarung; Di–Sa 9:00–21:00
+3	Kinderwunschzentrum Erfurt	Anger 59	Erfurt	4760	333		kinderwunsch-erfurt.com
+26	Ergotherapie und Handrehabilitation	Anger 58	Erfurt	4758	333	0361 64479093	ergotherapie-erfurt.info	Mo 9:00–18:00; Di 8:00–18:00; Mi 9:00–15:00; Do 8:00–18:00; Fr 8:00–14:00
+31	EsthetiQ	Anger 58	Erfurt	4758	334		esthetiq.de
+31	Thai-Yoga Massage	Meienbergstraße 10	Erfurt	4782	334	0361 78979730		Mo–Sa 10:00–20:00
+79	Kaisersaal	Futterstraße 15/16	Erfurt	4794	335	0361 56880	www.kaisersaal.de
+0	Allgemeinmedizin	Anger 58	Erfurt	4758	335		praxiswoytas.de	Mo 8:00–12:00, 13:00–16:00; Di 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+28	Ines Reitersdorf			4753	336	0361 78924867		Nach Vereinbarung
+28	Dipl.-Psych. Thomas Bombach			4753	336	0361 78924865		Nach Vereinbarung
+66	Angermuseum Erfurt			4756	343		kunstmuseen.erfurt.de/km/de/angermuseum/index.html	Di–So 10:00–18:00
+7		Hirschlachufer 1	Erfurt	4750	344	0361 6421482	hno-praxis-nuernbergk.de	Mo 8:00–14:00; Di 9:00–13:00, 15:00–18:00; Mi 9:00–13:00; Do 9:00–13:00, 15:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+33	Fit-Stop	Anger 66	Erfurt	4767	344		http://www.fit-stop.com/fitnessstudio/erfurt/anfahrt.html	Mo–Fr 6:00–24:00; Sa–So, Feiertag 8:00–22:00
+24	Physiobalance Yvette Beck	Hirschlachufer 1	Erfurt	4751	344	0361 6012525	www.physiobalance-beck.de	Mo–Do 8:00–20:00; Fr 8:00–15:30
+34,33	Yoga Erfurt			4791	344	0361 6546809	http://yoga-erfurt.de
+6	Augenmedizinisches Versorgungszentrum	Anger 66		4769	345	0361 244 880	http://www.augen-erfurt.de	Mo–Di, Do 8:00–17:00; Mi 8:00–14:00; Fr 8:00–12:00
+1	Dr. med. dent. Manfred Wolf	Johannesstraße 167	Erfurt	4798	346	0361 5504591		Mo 14:00–20:00; Do–Di 8:00–12:00; Do 13:00–17:00; Di 14:00–19:00; Fr 8:00–13:00
+28	Psychotherapie	Anger 74	Erfurt	4777	347	0361 67968230		Nach Vereinbarung
+27	Logopädie	Bahnhofstraße 1	Erfurt	4759	347	0361 66385777	www.logopraxis-koenig.de	Termine nach Vereinbarung
+33	Be Proud	Schlachthofstraße 2	Erfurt	4844	347	0162 4919277	www.be-proud.de
+5	Dermatologie	Anger 66	Erfurt	4770	348	0361 55059947	dermatologie.drminkus.de	Mo 10:00–15:00; Di, Do 14:00–18:00; Mi 9:00–13:00; Fr 10:00–14:00
+24,4	Steffi Kraushaar-Wispel	Bahnhofstraße 2	Erfurt	4758	348	0361666498	www.physio-kraushaar.de	Mo–Do 7:30–18:30; Fr 7:30–13:30; Sa 7:30–12:30
+10	Dr. med. Melanie Podleska	Bahnhofstraße 2	Erfurt	4758	348			Mo, Fr 8:00–13:00, Di 8:00–12:00, 14:00–17:00, Do 8:00–12:00, Fr 8:00–13:00
+19	Dr. med. M.Q. Weißmann	Bahnhofstraße 2	Erfurt	4758	348			Mo 7:00–16:00; Di, Do 8:00–12:00; Mi 7:00–13:00; Fr 8:00–16:00
+5,4	Kinder- und Jugendmedizin Dr. Maria Alexandra Stenzel	Bahnhofstraße 2	Erfurt	4758	348		www.kinderarzterfurt.de	Mo, Do 8:00–9:30, 14:30–15:30; Di–Mi, Fr 8:00–9:30
+86	Haus der Vereine			4785	348
+66	Stadtmuseum Erfurt	Johannesstraße 169	Erfurt	4795	349		geschichtsmuseen.erfurt.de/gm/de/museen/stadtmuseum/index.html	Di–So 10:00–18:00
+28,16,15	Dr. Uwe Bahr	Bahnhofstraße 4a	Erfurt	4753	352	0361 2300 2700	praxis-dr-bahr.de	Di 14:00–16:00, Mi–Do 9:00–13:00
+66	Museum für Thüringer Volkskunde	Juri-Gagarin-Ring 140 a	Erfurt	4819	354	0361 6555607	www.volkskundemuseum-erfurt.de	Di–So 10:00–18:00
+24	Corpo Vivo Physiotherapie & Wellness	Anger 9	Erfurt	4765	355	0361 6443477	http://www.corpo-vivo-physio.de	Mo–Do 8:00–20:00; Fr 8:00–18:00
+86	Familienzentrum am Anger			4766	355
+28	Psychotherapie / Neuropsychologie	Bahnhofstraße 6	Erfurt	4750	355			Nach Vereinbarung
+1,19	Zahnärztlich-Chirurgische Praxis			4780	357			Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–14:00; Fr 8:00–12:00
+23	Pränataldiagnostik Dr. med Westphal & Dr. med. Dargel-Köhler			4780	357	0361 64430540	www.praenatalmedizin-erfurt.de	Mo 8:00–13:00; Di, Do 8:00–12:00, 14:00–16:00; Mi 8:00–12:00, 13:00–15:00; Fr 8:00–13:00
+8,19	Chirurgie-Orthopädie			4780	357			Nach Vereinbarung
+7	HNO am Anger	Anger 7	Erfurt	4764	360		www.hno-am-anger.de
+66	Zentrale Restaurierungswerkstätten	Hospitalplatz 15	Erfurt	4809	360	0361 6555621	http://www.erfurt.de/ef/de/erleben/kunst/museen/108336.html
+3	Gynäkologie	Anger 7	Erfurt	4763	360	0361 6435990	www.dr-lauten.de	Mo 8:00–12:00, 13:00–16:00; Di 12:00–20:00; Mi 7:30–8:30; Do 8:30–12:00, 13:00–16:00; Fr 8:30–12:00
+33	JOHN REED Fitness	Anger 2		4773	365	036160279965	johnreed.fitness/clubs/erfurt	Mo–So 6:00–0:00
+24		Krämpferstraße 6	Erfurt	4784	366		http://www.physiotherapie-voelker.de
+14,0	Hausärztliche Schwerpunktpraxis			4784	368		www.endokrinologie-erfurt.de	Mo 8:00–12:00, 13:30–17:00; Di–Fr 8:00–12:00, 13:30–14:30
+87	Verein zur Förderung von Technikkultur in Erfurt	Liebknechtstraße 8	Erfurt	4828	394		technikkultur-erfurt.de
+81	Bytespeicher Erfurt	Liebknechtstraße 8	Erfurt	4828	394		technikkultur-erfurt.de
+0	Allgemeinmedizin	Trommsdorffstraße 7	Erfurt	4751	400
+78	Studio Rosie	Bodestraße 8	Erfurt	4824	404
+1	Christine Kind	Schmidtstedter Ufer 13	Erfurt	4773	405	0361 5626571		Mo 9:00–13:00, 14:00–19:00; Di, Do 8:00–14:00; Mi 14:00–20:00; Fr 7:00–12:00
+1		Thälmannstraße 1	Erfurt	4758	424	0361 5623797
+33	Fitness unlimited xs	Thälmannstraße 1	Erfurt	4757	424	0361 5615314	www.fitness-unlimited-xs.de	Mo–Fr 7:00–22:00; Sa–So 9:00–18:00
+70	Escape Room Erfurt	Leipziger Platz 9		4817	426	0159 057 21884	http://escaperoomerfurt.de	Mo–Mi, Fr 15:00–19:00; Sa 11:00–15:00
+19	CityClinic Erfurt	Geschwister-Scholl-Straße 6		4819	433
+28	Psychotherapie			4815	434	0172 9233137
+3	Gynäkologie	Thälmannstraße 51	Erfurt	4778	436	0361 5629024	http://www.frauenarzt-duebner.de	Mo 8:00–12:00, 14:00–16:00; Di 9:00–13:00, 15:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+28	Praxis Dr. Kayser			4765	440	0361 21698474
+31	Bankeson Thaimassage			4806	450	0361 65782100		Mo–Sa 9:00–21:00
+31	Thai-Massage			4784	461	0152 17003394		9:00–20:00
+31	Benjamas Thaimassage	Geschwister-Scholl-Straße 53	Erfurt	4813	468	0361 64415555		Mo–Fr 9:00–19:00; Sa 9:00–17:00
+86	Kinderfreizeittreff HOPPLA	Hallesche Straße 19	Erfurt	4831	476	0361 5610674	stadtjugendring-erfurt.de/event-organizer/kinderfreizeittreff-hoppla
+72	Bibliothek Krämpfervorstadt	Hallesche Straße 18	Erfurt	4838	483	0361 6551534	www.erfurt.de/ef110063	Mo, Do, Fr 10:00–12:30, 13:30–16:00; Di 10:00–12:30, 13:30–18:00
+44				4842	490
+50	Skatepark Domizil			4842	496
+87	Naturfreundejugend Erfurt	Am Alten Nordhäuser Bahnhof 14	Erfurt	4837	510	0361 7894386	naturfreundejugend-thueringen.de
+44				4761	517
+38,35	Karate Dojo Chikara Club Erfurt	Julius-König-Straße 8	Erfurt	4787	573
+33	Fitness und Gesundheitszentrum Chikara Club Erfurt	Julius-König-Straße 8	Erfurt	4788	573
+31	Gefühlsrausch Massagen	Julius-König-Straße 7	Erfurt	4792	590	0361 41770636	www.ef-massage.de	Mo–Fr 10:00–19:00; Sa 10:00–15:00
+33	INJOY	Über dem Feldgarten 5-7	Erfurt	4775	883	036178964314	www.injoy-xpress.de/injoy-xpress-erfurt
+44				4792	1020
+44				4775	1041
+66	Heimat- und Waidmuseum	Am Bürgerhaus 1	Erfurt	4849	1376		http://www.waidmuseum.de
+39	SV Blau-Weiß 90 Hochstedt			4825	1393		www.svbw90hochstedt.de
+44				4769	1916
+78	UNIKAT - Hentrich			4837	2813
+44				4828	2827
+36				4810	3060
+87	Jugendkulturzentrum Schwungfabrik	Milchhofstraße 22a	Weimar	4808	3065		schwungfabrik.wixsite.com/schwungfabrik-weimar	Abhängig von stattfindenden Kursen und Angeboten
+33	U9	Schwanseestraße 91	Weimar	4826	3083			Mo–Fr 6:30–22:00; Sa, So 10:00–20:00
+27	Paxis für Logopädie Petra Maushake			4837	3107			Termine nach Vereinbarung
+39	Sporthalle Tonne		Weimar	4844	3112
+45				4758	3115
+45				4847	3125
+35	Kampfkunst- & Gesundheitszentrum Weimar	Peter-Cornelius-Straße 1	Weimar	4814	3127		http://www.musashi-karate.de
+1	Zahnmedizin	Martersteigstraße 40a	Weimar	4774	3140			Mo 11:00–18:00; Di 9:00–14:00; Mi 8:00–12:00; Do 10:30–18:00
+24	Lange Vita GmbH			4811	3143			Termine nach telefonischer Vereinbarung
+86	Familienzentrum	Abraham-Lincoln-Straße 37	Weimar	4781	3143	03643 800173	http://www.bufz-weimar.de	Öffnungszeiten je nach Programmöffnung
+25,30	Norbert Tammeu / Heilpraktiker			4806	3170	03643 211530
+1	Zahnmedizin	Abraham-Lincoln-Straße 4	Weimar	4785	3177		http://www.zahnarztpraxis-alkhouri.de	Mo–Fr 8:00–19:30; und nach Vereinbarung
+40	Schwanseebad Schwimmhalle	Hermann-Brill-Platz 2	Weimar	4846	3182		sw-weimar.de/swg/sportstaetten/schwanseebad-schwimmhalle/	Mo 6:00–8:00, 17:00–20:00; Di 9:00–13:00; Mi–Fr 6:00–8:00, Mi 17:00–22:00, Fr 9:30–13:00, 17:00–22:00; Sa 10:00–22:00; So, Feiertag 10:00–18:00
+44				4832	3184
+40	Schwanseebad Freibad			4845	3192		http://sw-weimar.de/swg/sportstaetten/schwanseebad-schwimmhalle/	Mai–Sep: Mo–Fr 8:00–20:00; Mai–Sep: Sa, So 9:00–18:00
+75	Thüringer Tanz-Akademie	Schubertstraße	Weimar	4775	3195	03643 777 377	http://www.thueringer-tanz-akademie.de/kurse
+1	Dr. Jacob			4810	3201			Mo, Fr 8:00–12:30; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 13:00–19:00
+32	Hebamme Bettina Christ	Trierer Straße 23	Weimar	4761	3203
+1	Zahnmedizin	Hoffmann-von-Fallersleben-Straße 6	Weimar	4793	3210
+5	Dermatologie			4775	3211			Mo–Fr 11:00–12:30, Di–Fr 8:00–11:00, Mo 13:00–18:00
+0	Gemeinschaftspraxis für Allgemeinmedizin	Prellerstraße 18	Weimar	4764	3222
+78	Der Laden	Trierer Straße 5	Weimar	4757	3223		derladenweimar.wordpress.com
+45				4789	3226
+3	Dr. med. Petra Martin / PD Dr. med. K.-H. Eichhorn / Martina Brenner	Gerhart-Hauptmann-Straße 6		4816	3228	03643 502 867		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+32	Bettina Christ	Gerhart-Hauptmann-Straße 6		4816	3228	0162 754 0008		Nach Vereinbarung
+72	Bibliothek der Materialforschungs- und -prüfanstalt (MFPA)			4806	3229	03643 564317
+32	Sabine Enders	Gerhart-Hauptmann-Straße 6		4814	3229	0172 837 1580		Nach Vereinbarung
+39	Innenstadtsporthalle Staatliche Gemeinschaftsschule (Jenaplan)			4786	3231
+39	Sporthalle Staatliche Gemeinschaftsschule (Jenaplan)			4791	3233
+23	Schwansee Klinik			4825	3237
+66	Bauhaus-Museum Weimar	Stéphane-Hessel-Platz 1	Weimar	4848	3244		www.klassik-stiftung.de/bauhaus-museum-weimar/	Mo 9:30–18:00; Mi–So 9:30–18:00
+23	Ärztehaus	Gropiusstraße 2	Weimar	4785	3244
+1	Zahnmedizin	Hegelstraße 12	Weimar	4776	3246	03643901996
+23	Susanne Flatau	Goetheplatz 1		4809	3246	03643 402 626		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00; Do 13:00–18:00
+5	Dr. med. Kristine Ziemer	Goetheplatz 1	Weimar	4809	3246	0364359036
+23	Dr. med. Kristin Runkewitz	Goetheplatz 1		4809	3247			Mo 8:00–12:00, 14:00–16:00 Nach Vereinbarung; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00 Nach Vereinbarung, 14:00–18:00
+24	Daiva Seifert	Heinrich-Heine-Straße 2	Weimar	4807	3247	03643 497151		Mo–Fr 7:00–18:00; Sa Nach Vereinbarung; So, Feiertag zu
+23	HELIOS MVZ Weimar	Gropiusstraße 8	Weimar	4789	3247	03643 502 150	http://www.helios-kliniken.de/klinik/blankenhain/mvz/helios-mvz-weimar.html	Mo, Do 8:00–16:00; Di 8:00–18:00; Mi, Fr 8:00–12:00
+1	Zahnarztpraxis Basche	Heinrich-Heine-Straße 2	Weimar	4808	3248	03643 400230		Mo, Fr 7:00–12:00; Di, Do 7:00–12:00, 14:00–17:00; Mi 7:00–12:00, 13:00–17:00; Nach Vereinbarung
+79	DNT - Deutsches Nationaltheater und Staatskapelle Weimar	Theaterplatz 2	Weimar	4796	3248	03643 755 334	www.dnt-weimar.de
+27	Diakonie: Praxis für Logopädie	Humboldtstraße 16		4754	3248	03643 2410165	www.diakonie-wl.de/kinder-jugend-familien-logopaedie.html
+24	Physiotherapie Cornelia Probst	Goetheplatz 3-5	Weimar	4816	3249	03643744732	weimar-physiotherapie.de	Mo–Do 8:00–18:30; Fr 8:00–13:30
+78	CCN Weimarhalle	UNESCO-Platz 1	Weimar	4837	3249	03643 745100	www.weimarhalle.de
+73	Musikschule Johann Nepomuk Hummel	Karl-Liebknecht-Straße 1	Weimar	4827	3252
+66	Stadtmuseum Weimar	Karl-Liebknecht-Straße 5-9	Weimar	4834	3255		stadtmuseum.weimar.de	Di–So 10:00–17:00
+2	Dr. Bettina Klier - Praxis für Kieferorthopädie	Hummelstraße 4	Weimar	4791	3258	03643 853162	www.klier-weimar.de	Mo, Di 11:00–18:00; Mi 9:00–18:00; Do 9:00–12:00
+66	Kunsthalle Harry Graf Kessler			4827	3259		stadtmuseum.weimar.de/de/kunsthalle-harry-graf-kessler.html
+80,78	Mon Ami	Goetheplatz 11	Weimar	4813	3259	03643 847745	www.kinomonami.de	Kino öffnet 30 Min. vor Vorstellungsbeginn
+80	CineStar	Schützengasse 14	Weimar	4778	3260	0451 703 0200	www.cinestar.de/kino-weimar	Jeden Tag 15 Minuten vor dem Beginn der ersten Vorstellung
+66	Museum für Ur-und Frühgeschichte Thüringens	Humboldtstraße 11	Weimar	4755	3260	03643 818331	http://alt-thueringen.de	Mi–Fr 9:00–17:00, Di 9:00–18:00, Sa, So, Feiertag 10:00–17:00
+44				4813	3261
+24	Physiotherapie am Jakobstor	Friedensstraße 2	Weimar	4840	3262			Mo–Do 8:00–19:00, Fr 8:00–16:00
+66	Haus der Weimarer Republik	Theaterplatz 4		4800	3263		www.hdwr.de	Mo–So 9:00–19:00
+66	Wittumspalais			4797	3266		www.klassik-stiftung.de/wittumspalais	Di–So 10:00–18:00, 10:00–16:00
+1	Dr. med. dent. Sabine Trüpschuh	Rollgasse 10	Weimar	4836	3266		www.drk-weimar.de/angebote/zahnaerzte-des-drk-weimar/zahnaerzte-uebersicht/zae-dr-truepschuh.html	Mo 10:00–18:00; Di, Mi 7:30–12:00; Do 10:00–17:00; Fr 8:00–12:00
+1	Zahnmedizin	Schillerstraße 17	Weimar	4794	3267	03643 853290
+72	Stadtbücherei Weimar	Steubenstraße 1	Weimar	4771	3267	03643 48250	http://www.stadtbibo-weimar.de	Sa 10:00–13:00; Di–Fr 10:00–18:00; So, Mo zu
+3	Frauenheilkunde	Schillerstraße 17	Weimar	4794	3267	03643 904113
+2	Kieferorthopädie	Schillerstraße 17	Weimar	4793	3267	03643 777277
+1	Ina Lauterbach	Rollgasse 10	Weimar	4836	3267		www.drk-weimar.de/angebote/zahnaerzte-des-drk-weimar/zahnaerzte-uebersicht/zae-lauterbach.html
+6	Dr.med. Simone Seidel	Rollplatz 10	Weimar	4835	3268
+1	Dr. med. Michael Rüffer	Rollgasse 10	Weimar	4836	3268		www.drk-weimar.de/angebote/zahnaerzte-des-drk-weimar/zahnaerzte-uebersicht/za-dr-rueffer.html
+66	Pavillon-Presse	Scherfgasse 5	Weimar	4816	3268		pavillon-presse.de	Mo 13:00–17:00; Fr 13:00–17:00
+31	Amazing Thai Massage	Rollplatz 13	Weimar	4828	3271	0157 30220189	www.amazingthaimassage-weimar.de	Mo–Sa 11:00–19:00
+66	Weimarhaus	Schillerstraße 16	Weimar	4793	3273		http://www.weimarhaus.de	Apr–Sep: Mo–So 9:30–18:30; Okt–März: Mo–So 9:30–17:30
+1	Zahnmedizin	Karlstraße 9	Weimar	4818	3273	03643 538 23		Mo 8:00–12:00, 13:00–18:00; Di 8:00–18:00; Mi, Fr 7:30–12:30; Do 8:00–12:00, 13:00–18:00
+72	Universitätsbibliothek der Bauhaus-Universität Weimar	Steubenstraße 6	Weimar	4775	3273	03643 582 812	www.uni-weimar.de/de/universitaet/struktur/zentrale-einrichtungen/universitaetsbibliothek/	Mo–Fr 9:00–23:00; Sa 10:00–18:00
+66	Museum Zwangsarbeit im Nationalsozialismus		Weimar	4848	3274		www.museum-zwangsarbeit.de	Di–So 10:00–18:00
+78	Hababusch	Geleitstraße 4	Weimar	4806	3276	03643 850 737	http://www.hababusch.org
+78	LebensArt am Palais - Überregionaler Laden für Kunst und Kultur	Marktstraße 22	Weimar	4801	3278	03643 776 406	www.lebenshilfe-weimar.de/lebenshilfe-freizeit/kunst/	Mo–Fr 10:00–18:00; Sa 10:00–14:00
+66	Schiller-Museum und Schillers Wohnhaus	Schillerstraße 12	Weimar	4791	3278	03643 545 350	http://www.klassik-stiftung.de/einrichtungen/museen/schiller-museum/	März–Okt: Di–So 10:00–18:00; Nov–Feb: Di–So 10:00–16:00; Mo zu
+66	Schirmmuseum	Rittergasse 19	Weimar	4803	3279			Mo–Fr 10:00–18:00; Sa 10:00–14:00
+28	Psychotherpie	Frauenplan 7	Weimar	4774	3279	03643 512115
+0	Allgemeinmedizin	Teichgasse 5	Weimar	4816	3280		www.praxis-fietzek.de	Mo, Mi, Fr 8:00–12:00; Di, Do 12:00–18:00
+29	Profilogische Praxis Silke Karafiat	Eisfeld 5		4812	3282	03643 777 273		Mo, Mi, Do 8:30–15:00, 9:00–18:00; Di 8:30–18:00; Fr 9:00–12:00
+26	Ergotherapie am Atrium	Jakobstraße 48	Weimar	4837	3286
+26	Ergotherapie "ergo.bravo"	Marktstraße 14	Weimar	4800	3286	03643 489830	http://ergobravo.de
+70	Illuminati	Jakobstraße 44	Weimar	4836	3287		spassimteam.de/bezahlbar/
+70	Das Separee der Mafia	Jakobstraße 44	Weimar	4836	3287		spassimteam.de/bezahlbar/
+66	Goethe-Nationalmuseum	Frauenplan 1	Weimar	4776	3287	03643 545400	www.klassik-stiftung.de/goethe-nationalmuseum/	März letzter So im Monat-Okt letzter So im Monat -1 Tag: Di–So 9:30–18:00; Okt letzter So im Monat-März letzter So im Monat -1 Tag: Di–So 9:30–16:00
+79	GalliTheater	Windischenstraße 4		4793	3288	03643 778 251	http://www.galli.de
+77	Volkshochschule Weimar	Graben 6	Weimar	4821	3290	03643 885 80	www.vhs-weimar.de
+0	Praxis für Allgemeinmedizin Dr. Beate Henzgen und Karsten Odefey	Marienstraße 14	Weimar	4755	3291	03643902000	henzgen-odefey.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+66	Ginkgo-Museum			4791	3293		www.weimar.de/kultur/sehenswuerdigkeiten/museen-in-weimar/ginkgo-museum/	Mo–Fr 10:00–18:00; Sa 10:00–17:00; So 11:00–17:00
+81	Maschinenraum	Marienstraße 18	Weimar	4750	3294		blog.maschinenraum.tk	Mi 17:00–19:00; Feiertag zu
+33	WOLKE 7 Weimar	Ferdinand-Freiligrath-Straße 19	Weimar	4844	3296	03643406585	www.wolke7-figurstudio.de	Mo 9:00–18:00; Di 9:00–19:00; Mi 9:00–18:00; Do 9:00–19:00; Fr 9:00–18:00
+3,0	Praxis Volker Gerlach - Facharzt für Allgemeinmedizin	Markt 4	Weimar	4797	3297	03643497889		Mo 8:30–13:00; Di 9:00–12:00, 15:00–18:30; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–15:00
+8	Dipl.med.Uwe Mett	Markt 4	Weimar	4797	3297	03643773989		Mo, Mi, Fr 8:00–13:00; Di, Do 12:00–17:00
+3	FÄ Anja Herrmann	Markt 4	Weimar	4797	3298			Mo 8:00–12:00, 13:00–17:00; Di, Mi 8:00–14:00; Do 8:00–13:00
+28,3	Dr. med. Katja Frenzel	Markt 4	Weimar	4797	3299	03643 420167		Termine nach telefonischer Vereinbarung
+34,33	Studio Ka	Kaufstraße 24	Weimar	4808	3299
+79	Wilde Bühne			4810	3302
+66	Museum zur bürgerlichen Wohnkultur im 18. und 19. Jahrhundert	Jakobstraße 10	Weimar	4818	3302		www.thueringerschloesser.de/garten/kirms-krackow-haus-in-weimar/	Fr 14:00–17:00; Sa–So 10:00–17:00
+79	Theater Im Gewölbe	Markt 11	Weimar	4794	3303	03643777377	http://www.theater-im-gewoelbe.de
+72	Landesarchiv Thüringen - Hauptstaatsarchiv Weimar	Beethovenplatz 3	Weimar	4762	3305	03643 87198 315	www.thueringen.de/landesarchiv	Mo–Mi 8:00–16:00; Do 8:00–18:00; Fr zu
+34	Steffen Katz | Yoga & Achtsamkeit	Jakobstraße 2a	Weimar	4814	3305	03643 778278	steffenkatz.de
+29	Podologie Viola Paschke	Vorwerksgasse 11	Weimar	4813	3310	03643501378
+78	Haus für Soziokultur	Gerberstraße 3	Weimar	4828	3311		http://www.gerberstrasse.net
+72	Studienzentrum der Herzogin Anna Amalia Bibliothek	Platz der Demokratie 4	Weimar	4794	3311			Mo–Fr 9:00–20:00; Sa 9:00–17:00
+72	Hauptstaatsarchiv Weimar	Marstallstraße 2	Weimar	4821	3313		landesarchiv.thueringen.de/weimar	Mo–Mi 8:00–16:00; Do 8:00–18:00; Fr zu
+72	Hochschule für Musik Franz Liszt	Platz der Demokratie 2	Weimar	4783	3315	03643 555 125	http://www.hfm-weimar.de	Di–Do 9:00–13:00, 14:00–18:00; Fr 9:00–13:00, 14:00–16:00; Sa–Mo zu
+72	Herzogin-Anna-Amalia-Bibliothek			4788	3317			Di–So 9:30–18:00
+66	Albert-Schweitzer-Museum	Kegelplatz 4	Weimar	4821	3322		albert-schweitzer-komitee.de/Gedenkstaette-Geschaeftsstelle/Gedenkstaette/	Mai–Okt: Mo–Fr 11:00–17:00, Nov–Apr: Mo–Fr 11:00–16:00
+66	Schlossmuseum			4806	3325		www.klassik-stiftung.de/stadtschloss-weimar/	Mo zu; Di–So 10:00–18:00
+67	Allee			4787	3326
+72	Goethe- und Schiller-Archiv	Jenaer Straße 1	Weimar	4831	3338		www.klassik-stiftung.de/goethe-und-schiller-archiv/	Mo–Fr 9:00–18:00; Sa, So 11:00–16:00
+86	Europäische Jugendbildungs- und Jugendbegegnungsstätte Weimar	Jenaer Straße 2	Weimar	4815	3366
+66	Goethes Gartenhaus	Corona-Schröter-Weg 1	Weimar	4760	3367		www.klassik-stiftung.de/goethes-gartenhaus/	Apr–Okt: Di–So, Feiertag 10:00–18:00
+34,33	Praxis für Yoga und körperorientiertes Coaching	Leibnizallee 17a	Weimar	4799	3383		yoga-weimar.de
+44				4790	3384
+1	Zum Birkenhaus	Leibnizallee 27	Weimar	4796	3394		www.weimar-zahnarztpraxis.de
+31	Körpergefühl - Wellnessmassagen	Lindenberg 7	Weimar	4795	3465		www.koerpergefuehl-wellnessmassagen.de
+39	Sportplatz Lindenberg	Lindenberg 24b	Weimar	4778	3529
+38,41,61	SC 1903 Weimar	Lindenberg 24b	Weimar	4778	3532
+67	Denkmal Sperlingsberg 1806			4769	4753		www.kapellendorf.de/index.php/sehenswert/denkmal-auf-dem-sperlingsberg
+46				4934	19
+36				4901	67
+46				4901	71
+38	Universitätssportverein			4902	76
+39	C13 – Sporthalle			4903	79
+72	Universitätsbibliothek Erfurt	Nordhäuser Straße 63	Erfurt	4892	90		www.uni-erfurt.de/bibliothek	Mo–Fr 9:00–22:00; Sa 10:00–18:00; So 13:00–18:00
+52				4906	91
+23	Kassenärztlicher Notfalldienst			4941	111
+22	Haus 1C			4949	114
+22	Haus 1A			4942	116
+22	Haus 1B			4946	117
+44				4851	120
+22	Haus 1E			4946	124
+22	Helios Klinikum Erfurt	Nordhäuser Straße 74	Erfurt	4927	130	0361 7810	www.helios-gesundheit.de/standorte-angebote/kliniken/erfurt
+20	Diagnostische Radiologie - BAG			4925	133	0361 5614484	mammadiagnostik-erfurt.de
+12	Atmung & Schlaf	Nordhäuser Straße 74	Erfurt	4896	136		www.lungen-arzt.de/zentrum-fuer-pneumologie-allergologie-und-schlafmedizin.html
+28	Psychotherapie Babett Jähnichen-Bode	Nordhäuser Straße 96	Erfurt	4863	170
+28	Psychotherapie			4850	177	0174 5170951	www.erfurt-praxis.de	Mo–Do 9:00–16:00; Di 9:00–17:00; Fr 9:00–15:00
+50	Skatepark Nordpark			4916	190
+45				4923	191
+46				4940	192
+44				4941	193
+40	Nordbad			4934	194		www.stadtwerke-erfurt.de/pb/site/swegruppe/node/17373/Lde/index.html
+1	Zahnmedizin	Boyneburgufer 10	Erfurt	4865	227			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+24	Petra Sicker - Physiotherapeutin	Schlüterstraße 4	Erfurt	4853	253
+31	Feel your Body			4935	258
+44				4854	259
+72	Schambrowski	Magdeburger Allee 90	Erfurt	4944	259			Do 19:00–21:00; unregelmäßig
+86	Rotzfrech Cinema	Magdeburger Allee 90		4943	260		rotzfrech-cinema.com	Do 12:00–14:00
+1	Ulrike Siering und Hartmut Geyer	Magdeburger Allee 88	Erfurt	4942	260			Mo 8:00–13:30; Di 8:00–12:00, 13:00–18:00; Mi 12:00–18:00; Do 8:00–13:30; Fr 8:00–12:00
+81	BUILD-SHARE-REPAIR	Magdeburger Allee 58	Erfurt	4922	261		build-share-repair.org
+28	Kerstin Polchow - Psychotherapeut			4872	262	0176 31047518
+31	Jasmin Thaimassage	Magdeburger Allee 40	Erfurt	4899	267	0361 6634811	www.jasmin-thaimassage-erfurt.de	Mo–Fr 9:00–20:00; Sa 9:00–17:00
+44				4907	268
+67	Angerturm			4903	269
+12	Pneumologie	Eislebener Straße 1c	Erfurt	4927	271	0361 7463321	mvz.zentralklinik.de/standorte/erfurt.html	Di 8:00–12:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–16:00; Feiertag zu
+24	Sabine Bauer	Eislebener Straße	Erfurt	4925	272
+10	Innere Medizin	Eislebener Straße 1f	Erfurt	4923	273			Mo 7:30–13:30; Di 12:00–18:00; Mi 7:30–13:30; Do 12:00–18:00; Fr 7:30–11:00; Feiertag zu
+31	Romphoyenmassage	Magdeburger Allee 2	Erfurt	4870	280	0361 6538859	www.thaimassage-erfurt.de	Mo–Fr 9:00–21:00; Sa 10:00–20:00
+28	Karin Holland - Psychotherapeutin	Johannesstraße 85	Erfurt	4859	280	0361 54154485		Termin nach Vereinbarung
+50				4911	293
+45				4935	296
+44				4864	307
+72	Bibliothek Johannesplatz	Wendenstraße 23	Erfurt	4945	311	0361 6551548	www.erfurt.de/ef110064	Mo, Do, Fr 10:00–12:30, 13:30–16:00; Di 10:00–12:30, 13:30–18:00
+44				4940	311
+30	Felix Bauer - Praxis für Faszientherapie			4882	322	015204812165	www.senmotic-erfurt.de
+28	Psychotherapie	Liebknechtstraße 27	Erfurt	4855	341
+0,10	Allgemeinmedizin	Liebknechtstraße 27	Erfurt	4855	343		www.zimmermann-gruener.de	Mo 7:00–13:00; Di 13:00–19:00; Mi 7:00–13:00; Do 13:00–19:00; Fr 7:00–12:00
+31	Pinay Relax *			4856	353	0361 64436643		Mo–Sa 12:00–20:00
+38,35	Mattenteufel	Eugen-Richter-Straße 5	Erfurt	4873	370		mattenteufel-erfurt.de
+44				4894	380
+39	Sportanlage Eintracht 94 Erfurt e. V.			4895	414
+72	Hochschulbibliothek der Fachhochschule Erfurt	Altonaer Straße 25	Erfurt	4855	418	0361 6700504	www.fh-erfurt.de/bibo	Mo–Fr 9:00–20:00; Sa 10:00–15:00; So zu
+33	EasyFitness	Schlachthofstraße 43	Erfurt	4878	422		easyfitness.club	Mo–Fr 6:00–22:00; Sa–So 9:00–19:00
+44				4853	438
+45				4850	655
+86	Bürgerhaus			4870	1065
+87	Heimatverein Azmannsdorf	Kirchstraße 6	Erfurt	4870	1066		azmannsdorf.de
+44				4856	1401
+56	Landpension und Reiterhof Fiala	Friedegasse 25	Grammetal	4872	2188
+46				4901	3013
+45				4913	3020
+44				4884	3042
+45				4859	3047
+23	Medizinisches Zentrum	Warschauer Straße 28A	Weimar	4873	3054			Öffnungszeiten je Fachrichtung unterschiedlich
+45				4948	3056
+1	Praxis für moderne Zahnheilkunde	Budapester Straße 20a	Weimar	4857	3058		www.zahnarzt-weimar.de	Mo, Do 8:00–14:00; Di 14:00–20:00; Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 14:00–17:00
+23	Schmerzpraxis Dr. Johannes Lutz	Straßburger Platz 5	Weimar	4885	3062			Mo, Di, Do 8:00–12:00, 13:00–16:00; Mi 8:00–12:00
+27	Logopädishe Praxis Mareile Petzold			4880	3069			Termine nach Vereinbarung
+50				4854	3071
+45				4899	3073
+33	City Fitness Weimar	Marcel-Paul-Straße 69	Weimar	4941	3074		www.city-fitness-weimar.de	Mo–Fr 8:00–22:00; Sa, So 10:00–16:00
+46				4899	3076
+86	Mehrgenerationenhaus Weimar-West			4883	3084		buergerzentrum-mehrgenerationenhaus-weimarwest.de/Kontakt/	Mo 8:00–17:00; Di 8:00–19:00; Mi 8:00–19:00; Do 8:00–18:00; Fr 8:00–13:00
+72	Büchercafé			4882	3085			Di 11:00–12:00, 13:00–16:00; Mi 11:00–12:00, 13:00–15:00; Do 11:00–12:00, 13:00–16:00
+38	HSV Weimar e.V.	Prager Straße 5	Weimar	4883	3087		www.hsv-weimar.de
+50				4913	3088
+44				4891	3089
+38	Motion Playground e.V.			4892	3092		www.motion-playground.de
+36				4858	3115
+35	Box Verein Weimar			4904	3115
+44				4945	3119
+45				4945	3119
+46				4858	3129
+45	Bolzplatz			4911	3130
+39	Wimaria-Stadion	Fuldaer Straße 113	Weimar	4856	3131
+38,42	TC Weimar 1912	Fuldaer Straße 113	Weimar	4865	3147
+38	PSV Weimar	Müllerhartungstraße 23	Weimar	4858	3161		www.psv-weimar.de
+44				4858	3172
+44				4851	3187
+44				4882	3194
+44				4851	3214
+86	Quweer - queeres Jugendzentrum Weimar	Schopenhauerstraße Hinterhof 21	Weimar	4907	3241		www.queerweg.de	Mi 15:00–19:00; Fr 16:00–20:00
+87	Frauenzentrum Weimar e.V.	Schopenhauerstraße 21	Weimar	4909	3241	03643 871170	frauenzentrum-weimar.de
+78	Other Music Academy e.V.	Ernst-Kohl-Straße 23	Weimar	4893	3244		othermusicacademy.eu
+24	Physiotherapie Bock	Schopenhauerstraße 13	Weimar	4909	3252	03643418477		Mo–Do 8:00–18:00; Fr 8:00–14:00
+7	HNO Dr. med. Michael Schneider	Schopenhauerstraße 2a	Weimar	4913	3252			Mo, Mi 8:00–12:00, 14:00–16:00; Di, Fr 8:00–12:00; Do 10:00–12:00, 14:00–18:00
+6	Dr. Dirk Rohde u. Dr. Georg Schrader	Schopenhauerstraße 13	Weimar	4909	3252	03643 502859	http://augenarztweimar.de	Mo–Di 8:00–11:00, 14:00–17:00; Mi–Fr 8:00–11:00
+33	Clever fit	Rießnerstraße 12	Weimar	4938	3253		www.clever-fit.com/fitness-studios/clever-fit-weimar/	Mo–Fr 6:00–24:00; Sa–So 8:00–22:00
+44				4871	3256
+79	Stellwerk Junges Theater	Schopenhauerstraße 2	Weimar	4912	3258		www.stellwerk-weimar.de
+11	Kardiologische Privatpraxis Dr. Gräfe	Carl-August-Allee 1	Weimar	4873	3261
+66	Museum Neues Weimar	Jorge-Semprún-Platz 5	Weimar	4862	3264	03643 545400	www.klassik-stiftung.de/museum-neues-weimar/	Mi–Mo 10:00–16:00
+23	Ärztehaus	Carl-August-Allee 14	Weimar	4900	3269
+49	Block'n'Roll Boulderhalle	Am Alten Speicher 7	Weimar	4950	3276		blockandroll.de	Mo–Fr 18:00–22:00; So 18:00–22:00
+75	Tanzwerkstatt Weimar	Brennerstraße 42	Weimar	4908	3279	03643 2526658	tanzwerkstatt-weimar.de
+61,53	Superbowl			4855	3294		superbowl-weimar.de	So–Do 10:00–24:00, Fr–Sa 10:00–2:00
+50				4868	3317
+80	Lichthaus Kino	Am Kirschberg 4	Weimar	4852	3320		http://www.lichthaus.info	15 Minuten vor Beginn der 1. Veranstaltung.
+79	DNT im e-werk			4856	3329
+33	Ananda Weimar			4895	3335		ananda-weimar.de
+36				4861	3349		playparc.de	Immer offen
+78	Schießhaus			4850	3401		schiesshaus-weimar.de
+66	Thüringer Eisenbahnverein	Eduard-Rosenthal-Straße	Weimar	4931	3441		http://www.thueringer-eisenbahnverein.de
+51	Mountainbike Parcours			4907	3567
+66	Schloss Tiefurt	Hauptstraße 14		4941	3637		www.klassik-stiftung.de/schloss-und-park-tiefurt	29. März–24. Okt: Di–So, Feiertag 10:00–18:00
+44				4971	43
+39	Am Nordpark			4999	109
+22	Haus 1D			4952	112
+22	Haus 1F			4952	118
+46				4988	122
+44				4969	153
+57	SV Concordia Erfurt e.V.			4955	162
+0	Hausarztpraxis - Erfurt Hasenwende	Hasenwende 10	Erfurt	4998	165	0361 7454822	med-on-mvz.de/standorte/hausarzt-erfurt-hasenwende/
+39	TC Tiergarten Erfurt			4960	168		www.tc-tiergarten-erfurt.de
+66	DDR-Ausstellung DEUDERA	Salinenstraße 150	Erfurt	4992	244	01515 5426617	ddr-ausstellung-erfurt.de
+29	Fusspraxis Lerner	Magdeburger Allee 102	Erfurt	4951	260	0361 7316931	www.fusspraxis-lerner.com	Mo–Do 8:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+61	Roxy II			4986	263			Mi–Sa ab 19:00
+10,0	Innere Medizin	Magdeburger Allee 122	Erfurt	4965	265			Mo, Mi–Fr 8:00–13:00; Di 12:00–13:00
+73	MusicArtSchool	Magdeburger Allee 136	Erfurt	4976	267		http://www.musicartschool.de
+3	Valentina Sieke - Frauenärztin			4974	268
+31	Bambus Thaimassage	Magdeburger Allee 140	Erfurt	4980	269	0151 59967155	www.bambus-massage-erfurt.de	Mo–Fr 9:00–19:00; Sa 9:00–15:00
+26	IBKM Ergotherapie			4980	269
+38	Jugend- und Kampfsportclub Kodokan Erfurt e.V.			4998	269		www.kodokan-erfurt.de
+1	Praxisgemeinschaft Rosenbaum & Schneidert	Lagerstraße 1	Erfurt	4982	273	0361 7314527	www.zap-rosenbaum-schneidereit.de	Mo–Fr 8:00–20:00
+24	Anke Reichert	Ammertalweg 7	Erfurt	4968	279			Mo–Do 7:00–12:00, 14:00–18:00; Fr 7:00–13:00
+0	Allgemeinmedizin	Ammertalweg 7	Erfurt	4968	279		www.praxis-ammertalweg.de	Mo–Mi, Fr 8:00–12:00, Mo, Di 13:00–15:00; Do 13:00–18:00
+29	Podologische Fußpflegepraxis Gudrun Pätz	Ammertalweg 7	Erfurt	4967	281			Mo 13:00–16:00; Mi, Fr 9:00–12:00
+1	Dr. med. Frank Limberger			4967	281			Mo–Fr 8:00–12:00, Mo, Do 13:00–18:00
+4	Kinderheilkunde und Jugendmedizin	Ammertalweg 7	Erfurt	4967	282	0361 7314266	www.praxis-franke-beckmann.de
+87	Kindervisionen	Oststraße 12	Erfurt	4997	305		www.kindervisionen.de
+40	Schwimmhalle Johannesplatz	Friedrich-Engels-Straße 50	Erfurt	4962	339		www.stadtwerke-erfurt.de/pb/swe/produkte+_+leistungen/baeder+_+egapark/schwimmhalle+johannesplatz	Mo 6:00–9:00, 18:00–22:00; Do 6:00–9:00; Sa 8:00–16:00; So 10:00–18:00, Feiertag 7:00–19:00
+43,42,46	Sportpark Johannesplatz	Neusißstraße 8	Erfurt	4974	355
+39	Sportforum Johannesplatz			4960	364		erfurter-sportbetrieb.de/project/102-sportforum-johannesplatz
+42	Tennisclub Optimus Erfurt			4975	371		www.tcoptimus.de
+75	Tanzkonzept Erfurt	Paul-Schäfer-Straße 97a	Erfurt	4999	413		tanzkonzept-erfurt.de
+46				4962	500
+58	Tauchschule Yellow Submarine	Zum Nordstrand 4	Erfurt	4972	501		http://www.tauchsport-yellowsub.de
+40	Freizeit- und Erholungspark Nordstrand			4982	502		www.nordstrand-erfurt.de	1. Okt–31. Okt 10:00–18:00; 1. Nov–29. Feb 10:00–16:00; 1. März–31. März 10:00–17:00; 1. Apr–30. Apr 10:00–18:00; 1. Mai–30. Sep 9:00–20:00
+44				4953	1349
+50				4970	3050
+86	Nordlicht	Stauffenbergstraße 20a	Weimar	4969	3056
+46				4970	3062
+36				4971	3064
+45				4956	3120
+44				4960	3152
+79	Redoute, Interimsspielstätte des Deutschen Nationaltheaters	Ettersburger Straße 61	Weimar	4984	3162
+49	EnergieWände Kletterhalle Weimar	Kromsdorfer Straße 11	Weimar	4951	3365	03643 4684600	kletterhalle-weimar.de	Mo–Mi 14:00–23:00; Do–Fr 10:00–23:00; Sa–So 10:00–21:00; Feiertag 10:00–21:00
+87	KatS- DLRG			4956	3375
+87	KatS- JUH			4956	3378
+23	Dr. med. Heike Knaut			4996	3738			Mo 8:00–11:00, 16:00–18:00; Di–Mi 8:00–11:00; Do 8:00–11:00, 14:00–18:00; Fr 8:00–11:00
+1	Zahnmedizin			4996	3741			Mo 13:30–18:30; Di 8:00–14:30; Mi 8:00–12:00; Do 13:30–19:00; Fr 8:00–11:00
+33	Fitness Oase Kromsdorf			4955	3791

@@ -1,0 +1,1340 @@
+45				16	616
+6	AugenZentrum Schönebeck			38	2233			Mo 8:00–18:00; Di 8:00–13:00, 14:00–18:00; Feiertag zu; Mi 8:00–14:00; Do 8:00–18:00; Fr 8:00–12:00
+0,14	Diabetespraxis Schlichthaar	Pfännerstraße 37	Schönebeck (Elbe)	38	2233		diabetespraxis-schlichthaar.eu	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+79	Kurparkbühne			1	2237
+42	Tennis Union 1861 Schönebeck			6	2241
+66	Salzlandmuseum			48	2246	03471 6842560	http://www.museum.salzlandkreis.de	Di, Fr 10:00–16:00; Do 13:00–17:00; Nov–März So 13:00–17:00; Apr–Okt So 14:00–18:00
+40	Solequell	Dr.-Tolberg-Straße 33	Schönebeck (Elbe)	18	2270	03928 705566	solepark.de	Mo–Mi 10:00–21:00; Do 9:00–21:00; Fr, Sa 9:00–22:00; So 9:00–21:00
+22	AMEOS Klinikum Schönebeck			44	2279	03928 640	www.ameos.de/klinikum-schoenebeck
+45				35	2288
+42	UNION 1861 Schönebeck e.V. Tischtennishalle	Ballenstedter Straße 25c	Schönebeck (Elbe)	7	2360
+23	Dr. Brita Schrader			4	2530			Mo 6:30–10:00, 15:00–18:00; Di, Do, Fr 6:30–10:00; Mi 6:30–9:00
+40	Freibad Altenweddingen	An der Plantage	Sülzetal	79	349		www.freibad-altenweddingen.de
+60	Hubertus 1990 e.V.			147	1959	03928728125	www.sv-hubertus.de
+67	Hummelberg-Turm	Am Hummelberg	Schönebeck (Elbe)	131	2016		hummelberg-turm.de
+39	Stadtwerke Sportpark	Magdeburger Straße 176	Schönebeck (Elbe)	125	2157
+39	Sportcenter	Stadionstraße 19	Schönebeck (Elbe)	135	2183
+45				105	2192
+44				120	2210
+50				111	2228
+1	Steffen Meinecke | Dana Meinecke			80	2242
+78	Soziokulturelles Zentrum Treff			72	2246
+72	Stadtbibliothek			140	2270
+40	Volksschwimmhalle	Johannes-R.-Becher-Straße 71	Schönebeck (Elbe)	133	2282
+1	Dr. Wegner			84	2296			Mo 8:00–19:00; Di 8:00–14:30; Mi 8:00–19:00; Do 8:00–19:00; Fr 8:00–12:00
+3	Frauenarztpraxis Dipl.-med. Ines Reinhold-Kubsch			139	2299	03928 848441	www.frauenarztpraxis-reinhold-kubsch.com	Mo, Di 8:00–11:30, 13:00–16:00; Mi 8:00–12:30; Do 12:00–19:00
+10,0	Hausärztlich internistische Praxis Dr. Thomas Funke, Dr. Steffen Otto			139	2300			Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+23	Paracelsus Ärztehaus 2	Am Stadtfeld 6a	Schönebeck (Elbe)	139	2300
+23	Schmerztherapie Dr. med. Abdulla Akaie			139	2301	03928 7685067	schmerztherapie-schoenebeck.de	Di, Do 9:30–12:30, Fr 8:00–13:00, Di, Do 13:00–17:30
+1	Seever			103	2308			Mo 10:00–13:00, 14:00–18:00; Di 9:00–13:00; Mi 9:00–12:00, 13:00–17:00; Do 9:00–12:00, 13:00–16:00
+0	Hausarztpraxis Dr. med. Jessica Birkigt	Schillerstraße 35	Schönebeck (Elbe)	139	2317			Mo, Do 8:00–12:00, Di 14:00–18:00; Mi 9:00–14:00; Fr 8:00–12:00
+53	Bowlingcenter Stadtpark	Friedrichstraße 104	Schönebeck (Elbe)	147	2359	03928 65646	www.schoenebeck-stadtpark.de
+86	FZ Future	Moskauer Straße 30	Schönebeck (Elbe)	73	2368		www.rueckenwind-schoenebeck.de/texte/seite.php?id=102502	Mo–Fr 13:00–19:00
+1	Stefanie Wengel			133	2383			Mo, Di, Do 8:00–12:00, Mo, Do 14:00–18:00, Di 14:00–16:00, Fr 8:00–11:00
+1	Else Hofmann			134	2384
+22	AMEOS Klinikum Schönebeck			121	2385
+40	Freibad Schönebeck	Barbarastraße 21a	Schönebeck (Elbe)	105	2492
+46				96	2498
+39	Stadion Barbarastraße			101	2510
+66	Lichtmess-Museum	Dorfstraße 38	Glinde	98	3530
+39	Motocross			152	1989
+0	Praxisgemeinschaft - Allgemeinmedizin/Praktischer Arzt, Hausarzt - Dipl.-Med. Birgit …	Straße der Jugend 117a	Schönebeck (Elbe)	202	2152
+24	Physiotherapie Dana Lampe			232	2188
+10,30	Naturheilpraxis Jersch	Dr.-Martin-Luther-Straße 16	Schönebeck (Elbe)	190	2280	03928 69230	www.jersch-schoenebeck.de	Mo 8:00–15:00; Di 8:00–11:30, 15:00–18:00; Mi 8:00–11:30; Do 8:00–11:30, 14:00–17:00; Fr 8:00–11:30
+1	Zahnarztpraxis Kramer	Geschwister-Scholl-Straße 27	Schönebeck (Elbe)	234	2301	03928 402007	www.xn--zahnrztin-kramer-ynb.de	Mo 10:00–12:00, 14:00–19:00; Di, Fr 8:00–13:00; Mi, Do 8:00–12:00, 14:00–18:00; Sa, So, Feiertag zu
+1	Praxis für Zahnheilkunde Henning	Bahnhofstraße 17	Schönebeck (Elbe)	193	2310	03928 81272		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+4	Kinderarztpraxis Riek	Am Schillergarten 11	Schönebeck (Elbe)	179	2320	03928 7272530	www.kinderarztpraxisamschillergarten.com	Mo, Do 7:30–11:30, 13:00–17:30; Mi, Fr 7:30–11:30; Mi 10:00–13:00; Sa, So, Feiertag zu
+1	DS André Ivan			206	2376
+27	na Logo – pädie	Grabenstraße 11	Schönebeck (Elbe)	229	2381	03928 7639062	xn--na-logo-pdie-ocb.de
+19	Chirurgische Praxis & D-Arzt Dr. med. Jens Koch	Grabenstraße 11	Schönebeck (Elbe)	229	2382	03928 4899200	www.chirurgie-koch.de
+33	FITOMAT Schönebeck	Grabenstraße 9-11	Schönebeck (Elbe)	227	2384	03928 7698555	www.fitomat-schoenebeck.de	Immer offen
+0	HAT - Haus Arzt Team	Breiteweg 4	Schönebeck (Elbe)	202	2387		www.hausarztteam-schoenebeck.de/praxen/praxis-breiteweg-4/
+24	Physiotherapie Gulatz	Elbtor 9	Schönebeck (Elbe)	236	2393	03928 403568		Mo–Di 8:00–18:00, Mi 8:00–15:00, Do 8:00–18:00, Fr 8:00–12:00, Sa–So zu
+66	Industriemuseum	Ernst-Thälmann-Straße 5a	Schönebeck (Elbe)	159	2404		imuset.de	Apr–Okt: So 14:00–17:30
+0	Praxis für Allgemeinmedizin Dr. med. Axel Hübner	Bodengasse 2		203	2412	039284639610	www.dr-huebner-hausarzt.de	Mo, Mi, Fr 8:00–12:00; Di 15:30–18:30; Do 8:00–11:00, 14:00–17:00
+51	Bike-Parcours			150	2414
+46	Beachvolleyballplatz auf der Salineinsel			214	2476
+45				202	2487
+79	Grünes Klassenzimmer			210	2503
+39	Sportplatz Lübs			221	4386
+24	Physiotherapie Pinkernelle	Wanzlebener Straße 3	Sülzetal	345	245	039205 21874
+72	Bibliothek Langenweddingen	Jubelberg 1	Sülzetal	338	250			Mi 14:00–16:00
+87	Rassegeflügelzuchtverein Langenweddingen	Kreipe 22	Sülzetal	348	261	039205 23556
+45				321	2092
+39	Shotokan-Karate-Do	Friedhofsweg 8a	Schönebeck (Elbe)	304	2182
+57,38	Bootshaus Delphin	Buschweg 5	Schönebeck (Elbe)	250	2681	03928403061	http://www.ssc-kanu.de
+38,57	Ruderclub Union 1861 Schönebeck e.V.			258	2706		http://www.xn--ruderclub-schnebeck-26b.de
+38,47	Sportverein Langenweddingen	Steintor 20	Sülzetal	361	325
+0,10	Arztpraxis Latsouk	Hinter dem Steintor 3	Sülzetal	359	355	039205 21257		Mo, Do 8:00–12:00, 16:00–18:00; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+38,60	Schützenverein Langenweddingen	Heinrich-Heine-Straße 27	Sülzetal	376	363	039205 22365	schuetzenverein-langenweddingen.de
+40	Freibad Langenweddingen 1928	Am Prödel 5	Sülzetal	370	378
+40	Badeanstalt Langenweddingen		Sülzetal	365	404		www.freibad-langenweddingen.info
+23	Dipl.-Med. Kathrin Becker	Mittelstraße 14	Sülzetal	417	786	039205 21725
+24	Physiotherapie Mona Heinemann	Dodendorfer Straße 32	Sülzetal	415	821	039205 23713
+28	Dipl.-Psych. Rehe	Dodendorfer Straße 32	Sülzetal	414	822	01515 0519261		Mo–Fr 7:20–8:00
+38,60	Schützenverein e.V. „Börde“ Langenweddingen			481	290
+38,85	Hundeplatz Boxergruppe Magdeburg	An der Springe 2		479	310		www.bk-magdeburg.de
+86	Soziokulturelles Zentrum	Dodendorfer Weg 12	Magdeburg	457	1381
+24	Gesundheitszentrum Physio Balance	Magdeburger Chaussee 6d	Schönebeck (Elbe)	460	3209	039200 66003	http://www.physio-pretzien.de	Mo–Do 8:00–19:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+39	Sportplatz Pretzien			478	3347
+65	Erlebnispark Magdeburg	Zum Anker 35	Magdeburg	605	1169	0391 56277609	www.bagger-erlebnis.de
+39	Sportplatz Tonschacht			606	1737
+29	Praxis für Podologie			637	1783	0391 4010594		Mo, Di 7:00–12:00
+86	Bürgerhaus und Verwaltungsstelle Randau	Müllerbreite 16	Magdeburg Randau	628	2222	03928 42752	www.randau-calenberge.info/VerwaltungUndBuergerhaus.html	Di 13:00–18:00, Fr 9:00–12:00
+44				638	2423
+56	Indianerdorf Plötzky			614	2991	01736301956
+44				619	3005
+46				634	3016
+44				631	3018
+58	Tauchstation			567	3236
+58	TSC Wassermann			552	3415			1. Apr–1. Okt: Di–So 10:00–19:00; 2. Okt–31. März: Sa, So 10:00–16:00 nach Absprache
+44				600	3562
+46				592	3564
+39	Turnhalle Leitzkau	Ladeburger Straße 5B	Gommern	643	4466
+56	Pferdehof Vikarienmühle	Am Spionskopf 32	Magdeburg	672	1430		pferdepension-magdeburg.de
+72	Salbker Lesezeichen			720	1705			Mo–Fr 8:00–14:00
+46				662	2211
+72	Stadtbibliothek Gommern	Manheimerstraße 8	Gommern	719	3192	039200 52196	www.gommern.de/de/einheitsgemeinde-gommern/leben-wohnen/bibliothek.html	Mo 13:00–16:00; Di 10:00–12:00, 14:00–18:00; Do 10:00–12:00, 13:00–17:00; Fr 13:00–17:00
+67	Kulkturm			659	3204
+45				750	3204
+53	Bowlingcenter in der Festscheune	Salzstraße 49	Gommern	679	3208	039200 640	hotel-robinien-hof.de/bowling-center/	Mo–Fr 16:00–24:00; Sa, So 10:00–24:00
+68	Badestrand am Kulksee			668	3226
+33	Sport & Gesundheitszentrum Gommern	Magdeburger Straße 1B	Gommern	750	3250	039200 782728		Feiertag, Mo–So 6:00–22:00
+41	Sportplatz am Volkshaus			679	3252
+86	Jugendclub Gommern	Fuchsbergstraße 5	Gommern	685	3260		www.gommern.de/de/einheitsgemeinde-gommern/leben-wohnen/jugendclub-in-gommern.html	Mo–Fr 14:00–21:00
+50	Skatepark Gommern			684	3269
+4	Kinderarztpraxis Dr. Fischer	Walther-Rathenau-Straße 19	Gommern	718	3328	039200 53444	kinderarzt-gommern.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00, 13:00–14:00; Do 15:00–17:00
+25,0,10,8	Med. Versorgungszentrum Ärztehaus Zerbst	Walther-Rathenau-Straße 19	Gommern	719	3329	039200 786815
+39	Sportplatz Dannigkow			727	3664
+86	Begegnungsstätte am Sportplatz	Zerbster Straße 36A	Gommern	722	3673
+56	Reiterhof Schäfer	Friedrichstraße 16	Gommern	722	3757	039200 50471	http://www.reiterhof-schaefer.de
+69	Schatzhöhle			811	850		magdeburg.schatzhoehle.com	Mo–Fr 14:00–19:00; Sa, So 10:00–19:00
+44				844	898
+33	beneFit	Gustav-Ricker-Straße 63	Magdeburg	790	1370	0391 50585958	www.benefit-fitness.de/studio/magdeburg/	Mo–Fr 7:00–23:00, Sa–So 8:00–20:00
+44				798	1469
+0	Praxis für Allgemeinmedizin	Alt Salbke 60-63	Magdeburg	794	1672	0391 8380852	allgemeinmedizin-magdeburg.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 13:00–16:00; Feiertag zu
+4	Dr. med. Sandra Körn - Fachärztin für Kinder- und Jugendmedizin		Magdeburg	793	1672
+66	Lapidarium St. Gertraud			763	1689
+46				832	2101
+22	HELIOS Fachkrankenhaus Vogelsang-Gommern	Sophie-von-Boetticher-Straße 1	Gommern	837	2808	039200 670	www.helios-gesundheit.de/kliniken/vogelsang-gommern
+56	Pferdehof „Neue Mühle“	Neue Mühle 3	Gommern	816	2861		pferdehof-neue-muehle.de
+60	Schützenverein Gommern			846	3088
+46				763	3194
+39	Sportforum Gommern	Magdeburger Straße 24A	Gommern	760	3203
+33	Perfect Fitness 24/7	Karither Straße 29	Gommern	754	3295		perfect-fitness-24-7.de	Immer offen
+0	Dipl.-Med. Karin John	Karither Straße 29	Gommern	754	3297	039200 72011
+26,27	Logopädie & Ergotherapie Judith Seidel	Karither Straße 29	Gommern	754	3297	039200 66971	www.ergotherapiegommern.de
+23	Wadah Al-Hakimi	Am Birnengarten 3	Magdeburg	886	636	0391 56395819	www.neurochirurgie-ottersleben.de	Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 13:00–16:00; Mi 14:00–20:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00; Feiertag zu
+31	Thai-Massage Sabai	Halberstädter Chaussee 29	Magdeburg	907	695	0391 60763844
+23	Kinderzentrum Magdeburg gGmbH		Magdeburg	917	732	0391 662620		Mo 7:30–18:00; Di 7:30–12:00, 14:30–18:00; Mi 7:30–16:00; Do 7:30–16:00; Fr 7:30–12:00
+4	Kinder- und Jugendarztpraxis Katharina Polter	Frankefelde 34	Magdeburg	907	737	03916312098		Mo–Fr 8:00–12:00; Mo, Do 14:00–17:00
+45				920	739
+39	VfB Ottersleben e.V.			932	742		www.vfbottersleben.de
+72	Fahrbibliothek Magdeburg			872	803	0171 8666964	www.magdeburg-stadtbibliothek.de/seite/242248/fahrbibliothek.html	KW 1–53/2 Mo 13:30–15:30; Feiertag zu; Schulferien zu
+39	Roter Stern Sudenburg Ringen	Hermann-Hesse-Straße	Magdeburg	914	1048
+39	Schulsporthalle	Neptunweg 21	Magdeburg	870	1064
+50				861	1078
+87	Bürgerverein Reform	Juri-Gagarin-Straße 16	Magdeburg	884	1083		www.md-reform.de
+39	Schulsporthalle			896	1088
+86	Offener Treff im Haus Skorpion			883	1119		www.volkssolidaritaet-sachsen-anhalt.de/beitraege/soziale-einrichtungen-magdeburg-haus-skorpion/
+0	Hausarztpraxis Reform	Otto-Baer-Straße 11	Magdeburg	892	1126
+1	Henrik Wagler	Kosmos-Promenade 6	Magdeburg	899	1142		www.dr-wagler.de
+39	Hochschulsportverein			905	1216
+24	Praxis für Physiotherapie Eva Weiß	Erlenweg 1	Magdeburg	934	1225			Mo–Do 8:00–18:00; Fr 8:00–12:00; Feiertag zu
+1	Zahn 2	Klostergraben 3	Magdeburg	917	1225	0391 6227766	zahn-2.de
+10,0	Dr. med. Torsten Stoltze			936	1226	0391 6227731		Mo–Fr 8:00–11:30; Di 8:00–11:30, 15:00–18:00; Feiertag zu
+45				859	1255
+1	Zahnarzt Michael Redlich	Hopfenplatz 13	Magdeburg	913	1258	0391 7226567	http://www.michel-redlich.com/home-magdeburg.html#home	Di 8:00–14:00; Mi 8:00–12:00, 15:00–19:00; Do 15:00–19:00; Fr 8:00–12:00
+0	Dr. med. Eva Lieske	Hopfenplatz 6	Magdeburg	912	1262	0391 6214767	praxis-lieske.de
+23	Kinder & Jugendarzt Dr. Med. Sebastian Lüss	Hopfenplatz 5	Magdeburg	912	1269
+0	Hausarztpraxis Dr. med. Daniela Weigt	Hopfenplatz 5	Magdeburg	912	1270	0391 62718844	www.praxis-weigt.de
+1	Zahnarzt für Erwachsene und Kinder.	Hopfenbreite 43		948	1297	03916227234	praxis-bastel.net	Mo–Di 8:00–12:00, 14:00–18:00; Do–Fr 8:00–12:00
+22	Median Klinik NRZ	Gustav-Ricker-Straße 4	Magdeburg	862	1375		www.median-kliniken.de/de/standorte/median-klinik-nrz-magdeburg/klinikprofil/
+44				926	1544
+29	Gehwohl Fußpflege			919	1556	0391 4014377
+58	Tauchcenter Magdeburg	Unterhorstweg 26	Magdeburg	858	1687	0391 4014630	www.tauchcenter-magdeburg.de	Di–Fr 14:00–18:00; Sa 10:00–13:00, Nach Vereinbarung
+38,39	SV Hohendodeleben e.V.	Rudolf-Breitscheid-Weg	Wanzleben-Börde	1014	35		http://www.sv-hohendodeleben.de
+3	FÄ Angela Gukasjan	Halberstädter Chaussee 123c	Magdeburg	988	744	0391 6313639		Mo 8:00–12:00, 13:00–15:00; Di 10:00–13:00, 14:00–16:00; Mi 8:00–12:00, 13:00–15:00; Do 8:00–12:00; Fr 8:00–12:00; Feiertag zu
+19	Dr. med. Andreas Krause	Halberstädter Chaussee 123c	Magdeburg	988	745	0391 6313638	www.chirurgie-krause.de	Mo, Di 9:00–12:00, 14:00–17:00; Mi 8:00–9:00; Do 9:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+23	Dr.med. Grit Schorcht	Halberstädter Chaussee 123b	Magdeburg	987	749	0391 6313636		Mo, Do 7:30–12:30, Di, Mi 7:30–12:00, Do 14:00–16:00, Fr 8:00–9:00, Mo 15:00–18:00
+5	Hautambulatorium Magdeburg - Katja Höfer, Dr. med. Jens-Joachim Brücher	Halberstädter Chaussee 123b	Magdeburg	988	750	0391 631 3451	www.haut-ambulatorium.de
+16	Dr. Onnasch	Halberstädter Chaussee 123a	Magdeburg	986	750	0391 6108020		Mo 7:30–14:30, Di, Do 8:00–13:30, 15:00–18:30
+0	Hausarztpraxis Ottersleben - Anneka Pilatzek-Neumann	Halberstädter Chaussee 123b	Magdeburg	988	751	0391 631 36 37	www.mvz-pfeiffer.de/fachbereiche/allgemeinmedizin/	Mo–Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–17:00; Feiertag zu
+10,12	Schlafzentrum Magdeburg - Ziehn/Waldburg	Halberstädter Chaussee 123a	Magdeburg	987	751	0391 607 4242	praxis-ziehn.de	Mo–So ab 19:30
+0	Dipl.-Med. Christine Ebert	Halberstädter Chaussee 123a	Magdeburg	986	751	0391 81066771		Mo–Fr 8:00–12:00; Do 14:00–18:00; Feiertag zu
+1	Zahnarzt			986	957
+23	Praxis für Anästhesie			987	967
+33	FitX	Brenneckestraße 46	Magdeburg	1038	1012	0391 61119601	www.fitx.de/studio/magdeburg-sudenburg	Immer offen
+53	Kegelheim Lemsdorf			1004	1020
+39	Betriebssportgemeinschaft Motor-Mitte-Magdeburg			1003	1028
+39	Sporthalle Bodestraße			1002	1035
+38,61	1. Billardclub Magdeburg 1950	Brenneckestraße 32	Magdeburg	1029	1055		billardclub-md.de	Mo–Do 17:00–21:00
+72	Medizinische Zentralbibliothek Magdeburg	Leipziger Straße 44	Magdeburg	1011	1147		mzb.med.ovgu.de	Mo–Fr 8:00–21:00; Sa, So 10:00–18:00
+44				1014	1151
+22	Universitätsklinikum Magdeburg	Leipziger Straße 44	Magdeburg	1027	1153	0391 6701	www.med.ovgu.de
+8	Orthopädische Ambulanz			1023	1169	0391 6714050	kort.med.ovgu.de	Mo–Do 7:00–15:30, Fr 7:00–13:30; Feiertag zu
+22	Haus 60e			1024	1189
+40	Freibad Süd			954	1197
+87	Kultur- und Heimatverein Magdeburg	Leipziger Straße 43	Magdeburg	1041	1198	0391 5432077	khv-magdeburg.de	Di 10:00–12:00
+23	KV-Bereitschaftsdienstpraxis Magdeburg			1018	1198			Mo, Di, Do 19:00–22:00; Mi, Fr 14:00–22:00; Sa, So, Feiertag 8:00–22:00
+23	Infektiologische u. Reiseambulanz			996	1201	0391 6714496	kghi.med.ovgu.de/Patienten/Sprechstunden/Infektiologische+Ambulanz.html
+23	Al-Hakimi	Leipziger Straße 45d	Magdeburg	1023	1208	0391 56395819	neurochirurgie-ottersleben.de	Mo 8:00–12:00, 13:00–18:00, Di 8:00–12:00, 13:00–16:00, Do 8:00–12:00, 13:00–17:00, Fr 8:00–12:00
+24	TOC Physiotherapie			1015	1208			Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa zu
+0	Dr. Schmidt		Magdeburg	1008	1209	0391 616001		Mo 8:00–10:00, 15:00–18:00; Di 8:00–12:00; Mi 8:00–10:00; Do 9:30–12:00, 13:00–15:00, 16:00–18:00
+70	escape venture	Leipziger Straße 45d	Magdeburg	1020	1209		www.escapeventure.com
+27	Naumann	Salbker Straße 1	Magdeburg	989	1209	0391 6224600
+0	Hausärztliche Praxisgemeinschaft	Salbker Straße 1	Magdeburg	988	1209	0391 616477		Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00, Sa, So zu; Feiertag zu
+24	Physiotherapie Kerl		Magdeburg	1008	1209	0391 6076537		Mo, Mi 9:00–17:00; Di, Do 9:00–14:00; Fr 9:00–12:00
+46				1031	1210
+29	Podologie B. Gehbar	Salbker Straße 1	Magdeburg	989	1210	0391 61063480	podologie-md.de	Mo–Do 8:00–16:00, Fr 8:00–14:00
+62	Lasertag Arena	Leipziger Chaussee 23	Magdeburg	956	1216	0391 59843018	http://www.lasertag-magdeburg.de/index.php	Mo–Fr 15:00–20:00; Sa 10:00–20:00; So 12:00–20:00
+70	Mission-Exit	Leipziger Chaussee 23	Magdeburg	954	1216	0391 59843016	mission-exit.de
+45				1031	1216
+1	Dr. med. dent. Heike Walter	Arnold-Zweig-Straße 32	Magdeburg	958	1217	0391 616565		Mo 8:00–12:00, 13:00–16:00; Di 13:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Sa, So, Feiertag zu
+1	Stadtzahn Magdeburg	Arnold-Zweig-Straße 2a	Magdeburg	979	1218	0391 616094	stadtzahn.de	Mo 8:00–11:00, 14:00–16:00, Di, Do 8:00–11:00, 14:00–18:00, Mi, Fr 8:00–11:00, Sa–So zu; Feiertag zu
+24	physio aktiv	Arnold-Zweig-Straße 2a	Magdeburg	976	1218	0391 2524232	www.physioaktivgritehrentraut.de	Mo, Mi 7:00–16:00, Di, Do 9:00–18:00, Fr 7:00–13:00, Sa–So zu; Feiertag zu
+45				1024	1236
+53	Vereinskegelbahn	Dodendorfer Straße 74	Magdeburg	1020	1246		www.rotersternsudenburg.de/kegeln	Do 15:00–21:00
+66	Technikmuseum	Dodendorfer Straße 65	Magdeburg	1038	1258	0391 6223906	www.magdeburg.de/technikmuseum	Di–So 10:00–17:00; Mo zu
+39	Zentrum für urbane und experimentelle Sportkultur (ZEUS)			1039	1363
+78	Werk4	Brauereistraße 4	Magdeburg	1041	1367		http://www.werk4-md.de
+66	Wein- und Spirituosenmuseum			1047	1382		www.abtshof-besuchen.de/museen/wein-und-spirituosenmuseum/	Mo–Do 11:00–16:30; Fr 9:00–14:00
+66	Circusmuseum	Brauereistraße 2	Magdeburg	1040	1382		www.circusmuseum-magdeburg.de	Mi 10:00–17:00
+45				1028	1409
+39	Rennring Magdeburg	Schönebecker Straße 82 - 84	Magdeburg	1025	1455	0391 4020209	http://www.rennring-magdeburg.de	Mo–Fr 15:00–22:00; Sa 12:00–22:00; So 12:00–18:00
+1	Zahnarztpraxis Nicole Wetzel	Schönebecker Straße 68a	Magdeburg	999	1459	0391 4017922		Mo–Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–12:00
+23	Pawlow-Poliklinik	Schönebecker Straße 68	Magdeburg	1005	1461
+53	Bundeskegelbahn FSV 1985			964	1461
+39	Platz der Freundschaft			975	1468
+48	Sporthalle Fermersleben			982	1482
+33	SFC			976	1487
+56	Reiterhof Dame	Dorfstraße 17	Gommern	1033	2753	039200 50944	http://www.reiterhof-dame.de
+45				1055	800
+26	Ergo aktiv			1076	906	0391 40044600	http://www.ergo-aktiv-magdeburg.de	Mo–Fr 8:00–17:00; Feiertag zu
+10,11	Dr. med. Steffy Heres Dr. med. Silke Trautmann Dr. med. Burkhard Belicke			1075	906	0391 6099440		Mo–Do 8:00–12:00, 14:00–17:00; Feiertag zu
+0	Dipl. Med. Gabriele Illies			1076	908		http://www.gabriele-illies.de	Mo 7:45–12:30; Di, Mi 7:45–12:00; Do 10:00–13:00, 14:30–18:00; Fr 7:45–11:00; Feiertag zu
+29	Podologische Praxis			1063	908			Mo, Do 9:00–18:00; Di, Mi 8:00–14:00; Fr 9:00–14:00
+33	Fitness First	Kroatenweg 70-72	Magdeburg	1074	908	039161080560	www.fitnessfirst.de/clubs/magdeburg	Mo–Fr 6:00–23:00; Sa, So 9:00–20:00; Feiertag 9:00–20:00
+24	Physiotherapie Jaqueline Holzmann			1068	909			Mo–Do 7:00–12:00, 15:00–18:00; Di, Fr 7:00–13:00; Feiertag zu
+3	Dr. med. Katrin Dörner			1068	909			Mo 8:00–12:00, 14:00–17:00; Di–Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Feiertag zu
+1	Dr. med. Michael Stengel			1069	909			Mo, Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 14:00–17:00; Feiertag zu
+0	MVZ Kroatenweg Olena Oeding			1069	909	0391 6099370		Mo 7:30–13:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 9:00–13:00, 15:00–18:00; Fr 7:30–12:00; Feiertag zu
+19	Dr. med. Andreas Mahlfeld	Kroatenweg 71	Magdeburg	1076	910	0391 6099431
+15	Dr. med. Kerstin Reichardt	Kroatenweg 71	Magdeburg	1076	911	0391 4011010		Mo–Fr 8:00–13:00; Di 12:00–17:00; Feiertag zu
+75	Line Dancer Studio			1092	939
+23	Dr. med. Anja Jaekel	Bahrendorfer Straße 19	Magdeburg	1106	942	0391 7276828	kinderchirurgie-magdeburg.de	Mo 14:00–15:00; Di 9:00–12:00, 15:00–18:00; Mi 7:30–12:00, 13:00–16:00; Do 7:30–11:00; Fr 7:30–12:00; Feiertag zu
+3	Dr. med. E. Schwarzenau Dr. med. C. Schwarzenau-Szydlowski	Bahrendorfer Straße 19	Magdeburg	1105	942	0391 6268622	dr-schwarzenau.de	Mo–Fr 7:00–19:00; Feiertag zu
+23	Dr. med. Kerstin Leyh-Page Dipl.-Med. Andreas Hetze Steffen Rudolf	Bahrendorfer Straße 19	Magdeburg	1106	943	0391 6268680	http://anaesthesie-magdeburg.de	Mo, Do 16:00–19:00; Feiertag zu
+1	Nadine Wegner, M.Sc.	Bahrendorfer Straße 20	Magdeburg	1105	944	0391 5619247	lachen-schaffen.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–15:00; Fr 8:00–12:00; Feiertag zu
+8	ORTHOPÄDIEZENTRUM Magdeburg - Dr. med. S. Lieske Dr. med. A. Möhrwald	Bahrendorfer Straße 19	Magdeburg	1107	944	0391 7316686	orthozentrum-magdeburg.de	Mo–Do 8:00–12:00, 13:30–16:00; Mi, Fr 8:00–12:00; Feiertag zu
+15	D. med. Thomas Feindt	Bahrendorfer Straße 19	Magdeburg	1106	945	0391 6268686		Mo, Do 8:00–13:00, 14:00–17:00; Di 10:00–13:00, 14:00–19:00; Mi, Fr 8:00–13:00; Feiertag zu
+17	Dipl.-Med. Annette Schmeichel, Dr. med. Olaf Bohse	Bahrendorfer Straße 19	Magdeburg	1107	945	0391 6268600		Mo–Do 9:00–13:00, 15:00–18:00; Mi, Fr 9:00–13:00; Feiertag zu
+23	SOZ.Magdeburg	Bahrendorfer Straße 19	Magdeburg	1105	946	0391 53885410	www.soz-md.de	Mo–Fr 7:30–15:30; Feiertag zu
+23	Praxisklinik Sudenburg			1106	946		http://praxisklinik-magdeburg.de
+24	Barbara Großmann, B.A.	Bahrendorfer Straße 19	Magdeburg	1106	947	0391 6268705		Mo–Do 11:00–14:00; Feiertag zu
+6	Prof. Vorwerk – Zentrum für Augenheilkunde	Bahrendorfer Straße 20	Magdeburg	1108	949	0391 2892140	www.augen-magdeburg.de	Mo 7:30–11:30, 14:00–17:00; Di 7:30–11:30, 13:00–16:00; Mi 7:30–11:30; Do 7:30–11:30, 13:00–15:30; Fr 7:30–12:00; Feiertag zu
+23	Katrin Karstedt			1087	953	0391 6111 644	http://www.xn--logopdische-praxis-katrin-karstedt-f4c.de
+31	Thai-Smile-Massage			1080	959			Di–Fr 11:00–19:00; Sa 10:00–16:00
+44				1139	975
+1	Dr. Carsten Hünecke und DS Heidrun Hünecke			1088	978	0391 6200 514		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–14:00
+86	Kulturzentrum Feuerwache	Halberstädter Straße 140	Magdeburg	1099	985	0391 602809	www.feuerwachemd.de	Di, Do 10:00–18:00; Mi, Fr 14:00–18:00
+66	Museumsdepot Sudenburg			1090	1004		http://www.ignah.net	Nur für Veranstaltungen
+73	Musikschule Magdeburg			1118	1004
+0	Uta Hübner			1129	1004	0391 6224061		Mo, Do 8:00–11:30, 15:00–17:00; Di 8:00–11:30, 15:00–18:00; Mi 9:00–11:30; Fr 8:00–11:30
+20	Radiologie und Nuklearmedizin			1098	1005	0391 6289 414	www.radiologie-sudenburg.de/standort/radiologie-nuklearmedizin-sudenburg	Mo, Do 7:30–18:00; Di 7:30–16:00; Mi, Fr 7:30–14:00
+24	Physiotherapie S. Heine			1097	1006	0391 6202 058		Mo, Di, Do 8:00–19:00; Mi, Fr 8:00–14:00
+39	Heinrich-Germer-Stadion	Salzmannstraße 34	Magdeburg	1060	1010
+29	FDM Fußpflegesalon			1108	1016	0391 622 43 90		Nach telefonischer Vereinbarung
+28	Psychotherapeut. Praxisgemeinschaft	Halberstädter Straße 115a	Magdeburg	1102	1020	0391 58233019		Di, Do 12:30–13:20
+0	Skeide	Halberstädter Straße 115a	Magdeburg	1101	1021	0391 5620008	www.hausarzt-magdeburg.de	Mo 7:30–12:00, 15:30–19:00, Di 7:30–10:00, Mi 7:30–12:00, Do 7:30–12:00, 15:30–18:00, Fr 7:30–10:00, Sa–So zu; Feiertag zu
+78	Tiferet			1146	1028
+30	Blickwinkel			1150	1028
+24	Medita			1115	1035	0391 72798870	www.medita-magdeburg.de	Mo–Fr 10:00–18:00; Sa 10:00–13:00
+11	Kardiologische Praxis			1118	1037	0391 5616 818		Mo–Fr 8:00–12:00
+41,42,43,53,33	LuckyFitness	Salzmannstraße 23	Magdeburg	1071	1037	0391 625470	www.luckyfitness.de/magdeburg	Mo 8:00–22:00; Di 13:30–22:00; Mi–Fr 8:00–22:00; Sa 9:00–22:00; So 9:00–19:00
+6	Augenheilkunde Dr. Bartels			1117	1037	0391 6225 757		Mo 8:00–12:00, 15:00–18:00; Di–Do 8:00–12:00; Fr 8:00–13:00
+38,42	1. TC Magdeburg			1060	1040
+0		Braunschweiger Straße 6	Magdeburg	1128	1041
+28		Braunschweiger Straße 6	Magdeburg	1127	1041
+28	MAPP Psychotherapeutische Ambulanz			1136	1047	0391 5355887
+28	Dr. Wolfgang Pilz Psychotherapiepraxis für Kinder und Jugendliche			1136	1047	0391 5355888	http://www.wolfgangpilz.de
+39	La-Onda Sportakademie	Halberstädter Straße 91	Magdeburg	1117	1049	0391 72717371	www.laonda.de	Mo–Fr 10:00–13:00, 15:00–21:00; Sa–So 10:00–14:00
+86	Magnet	Lemsdorfer Weg 23-25	Magdeburg	1099	1051
+1	Dr. Sabine Gernenz-Würpel	Klausenerstraße 10	Magdeburg	1132	1054	0391 6224300	http://www.zahnarzt-dr-gernenz.de	Mo 8:00–12:00, 15:00–18:00; Di 13:00–18:00; Mi–Fr 8:00–12:00
+28	Magdeburger Ausbildungsinstitut für psychotherapeutische Psychologie	Klausenerstraße 12	Magdeburg	1135	1058	03915355887	mapp.de	Mo–Fr 8:00–16:30
+1	Dr. med. dent. Rudolf Wahl			1126	1063	0391 62291 66	http://www.derzahnwahl.de	Mo, Di, Do 15:00–17:30, Mi, Fr 8:30–12:30, Mo, Di, Do 8:30–12:00
+53	Bowl and Diner	Lemsdorfer Weg 27	Magdeburg	1098	1066	0391 62 18 110	http://www.bowl-and-diner.de
+73	Musikus			1126	1071	0391 7339 463	www.boerdekreismusikschule.de
+1	Cornelia Räbiger			1126	1072	0391 6231 791		Mo 8:00–12:00, 14:00–16:00; Di, Do 14:00–19:00; Mi, Fr 8:00–12:00
+28,16	Gratias	Halberstädter Straße 63	Magdeburg	1134	1089	0391 25191413	http://www.praxis-gratias.de	Mo 13:00–18:00, Di 8:00–12:00, 13:00–17:00, Mi 13:00–18:00, Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00, Sa–So zu; Feiertag zu
+7	HNO Dr. Hentsch	Halberstädter Straße 63	Magdeburg	1134	1090	0391 6224068	www.hno-aerzte-im-netz.de/aerzte/magdeburg/magdeburg_hentsch/startseite.html	Mo 8:00–12:30; Di 8:00–12:30, 14:00–18:00; Mi 9:00–13:00; Do 8:00–12:30, 14:00–18:00; Fr 8:00–12:30
+34,33	Mangala Yoga			1136	1093	0391 5557 613	mangalayogasite.wordpress.com	Mo 17:00–18:30, 19:00–20:30; Di 17:00–18:30, 19:00–21:00; Mi 17:30–19:00, 19:15–20:00; Do 19:00–21:00; Fr 16:00–18:00
+33	Körperformen			1136	1094			Mo–Fr 10:00–19:00; Sa 12:00–16:00
+32	Hebamme Janine			1137	1097	0177 6749288	http://www.hebamme-janine.de	Mo–Fr 8:00–18:00
+26	Praxis für Ergotherapie Detlev Richter			1138	1098
+0	Stallmann	Halberstädter Straße 55	Magdeburg	1139	1101	0391 81066770	www.hausarztpraxis-stallmann.de	Mo 8:00–12:00, Di 13:30–18:00, Mi–Fr 8:00–12:00
+0	Dr. Schneemilch	Halberstädter Straße 55	Magdeburg	1139	1101	0391 6224832	www.hausarzt-schneemilch.de	Mo 8:00–12:00, 14:30–17:00, Di 8:00–13:00, Mi 8:00–12:00, Do 8:00–13:00, Fr 8:00–12:00
+4	Dr. Schneckenhaus	Halberstädter Straße 55	Magdeburg	1140	1103	0391 616535	www.praxis-schneckenhaus.de	Mo 8:00–12:00, 14:00–16:00, Di 8:00–12:00, 14:00–18:00, Mi 8:00–12:00, Do 10:00–12:00, 14:00–18:00, Fr 8:00–12:00
+35	Kimura Karate	Halberstädter Straße 55	Magdeburg	1140	1103	0172 3232 186	http://www.dojo-magdeburg.de
+72	Stadtteilbibliothek Sudenburg	Halberstädter Straße 55	Magdeburg	1139	1103	0391 615084	stadtbibliothek.magdeburg.de/Bibliotheken/Sudenburg/	Mo 13:00–17:00, Di 10:00–12:00, 13:00–18:00, Do 13:00–18:00, Mi, Fr–So zu
+21	KfH-Nierenzentrum	Fermersleber Weg 25	Magdeburg	1054	1145	0391 288090	www.kfh.de/nierenzentrum/magdeburg/startseite/
+0	Dr.Siebenwirth/Gavril	Förderstedter Straße 30	Magdeburg	1074	1174	0391 4019663	www.praxis-siebenwirth-gavril.de	Mo–Do 8:00–11:30, Di 14:00–17:00, Do 15:00–18:00, Fr 8:00–11:00
+33	Activ Vital Zentrum für Gesundheit & Sport	Semmelweisstraße 12	Magdeburg	1086	1175	0391 613021		Mo–Do 8:00–21:30, Fr 8:00–21:00, Sa 9:00–15:00, So zu; Feiertag zu
+16	Bock	Förderstedter Straße 30	Magdeburg	1075	1175	0391 40099162	kjp-bock.de	Mo–Do 8:00–12:00, 13:00–16:00, Mi–Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00
+3	Gebhardt	Förderstedter Straße 30	Magdeburg	1076	1177	0391 7215440		Mo 8:00–12:00, 14:00–17:00, Di 8:00–12:00, 15:00–18:00, Mi 8:00–13:00, Do 8:00–12:00, 13:00–15:00
+24	Gesundheitszentrum Swaton	Förderstedter Straße 30	Magdeburg	1076	1178	0391 6074177	gesundheitszentrum-swaton.de	Mo–Do 7:00–18:00, Fr 7:00–13:00
+1	Brazda	Am Fuchsberg 4	Magdeburg	1131	1185	0391 615080	zahnarzt-brazda.de	Mo–Di 8:00–12:00, 14:00–18:00, Mi 8:00–12:00, 12:30–14:30, Do 8:00–12:00, 14:00–18:00, Fr 8:00–12:00, Sa–So zu
+24	Marho-Fit	Wiener Straße 2	Magdeburg	1102	1191	0391 611832	marhofit.de	Mo–Mi 7:30–19:00, Do 7:30–18:00, Fr 7:30–14:30
+24	Müller	Leipziger Straße 17a	Magdeburg	1114	1193	0391 4089313	http://www.physiotherapie-mueller-magdeburg.de	Mo 9:00–12:00, 13:00–16:00, Di 8:00–12:00, 14:00–18:00, Mi 8:30–12:00, Do 8:00–12:00, 14:00–18:00, Fr 9:00–12:00, Sa, So zu; Feiertag zu
+10	Dr. Schiergott	Leipziger Straße 17a	Magdeburg	1113	1193	0391 615068	praxis-schiergott.de	Mo, Di, Do 7:30–12:00, 13:00–15:00, Mi, Fr 7:30–12:00, Sa, So zu; Feiertag zu
+1	Jankowski	Leipziger Straße 17a	Magdeburg	1112	1193	0391 4010895		Mo–Di 7:30–13:00, 14:30–18:00, Mi 7:30–12:00, Do 7:30–13:00, 14:30–18:00, Fr, Sa, So zu; Feiertag zu
+3	Heinemann	Leipziger Straße 17a	Magdeburg	1111	1193	0391 6279717	www.onkologie-heinemann.de	Mo 8:00–12:00, 14:00–18:00, Di 8:00–12:00, 15:00–19:00, Mi 8:00–13:00, Do 8:00–12:00, Fr 8:00–11:00, 1. Sa im Monat 9:30–12:00; So, Feiertag zu
+28	Hainke		Magdeburg	1135	1195	01766 0481279		Mo, Di 11:00–13:00, Mi 10:00–11:30, Do 11:00–13:00; Fr, Sa, So, Feiertag zu
+1	König		Magdeburg	1134	1195	0391 6224053	www.zahnarzt-koenig.com	Mo 8:00–12:00, 15:00–18:00, Di 8:00–12:00, 14:00–17:00, Mi 8:00–12:00, Do 8:00–14:00, Fr 8:00–12:00; Sa, So, Feiertag zu
+29	Kuntzsch	Leipziger Straße 27	Magdeburg	1086	1198	0391 614143	www.schuhtechnik-kuntzsch.de	Mo–Di, Do 8:00–18:00; Mi 8:00–16:00; Fr 7:00–12:00; Sa, So, Feiertag zu
+30	It's your time	Leipziger Straße 50	Magdeburg	1108	1203
+1	Goldstein & Schmidt	Schäfferstraße 30	Magdeburg	1099	1206	0391 6228215		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+1,2	Dr. Karl	Schäfferstraße 30	Magdeburg	1099	1207	0391 6228296		Mo–Do 8:00–12:00, 13:00–18:00
+28	Dipl.-Psych. Klesse	Klewitzstraße 8	Magdeburg	1135	1207	0391 5558500		Mo, Di, Do 12:00–13:00
+30	Sonnendeck	Klewitzstraße 6	Magdeburg	1141	1207		maria-oelmann.de
+26	Westendorf	Schäfferstraße 35	Magdeburg	1098	1210	0391 63153955		Mo–Do 7:00–19:00
+39	Jahnsportplatz			1145	1261
+23	Arbeitsmedizinisches Zentrum	Erich-Weinert-Straße 28	Magdeburg	1130	1269	0391 597270		Mo–Fr 8:00–16:00, Sa–So zu
+44				1107	1273
+75	Theaterballettschule Magdeburg e.V.	Erich-Weinert-Straße 25c	Magdeburg	1150	1273		http://www.theaterballettschule-magdeburg.de
+49	Deutscher Alpenverein – Sektion Magdeburg	Dodendorfer Straße 22	Magdeburg	1083	1274	0391 5639619	www.alpenverein-magdeburg.de	Di 16:30–18:30
+1,2	Praxisklinik im Kubus	Erich-Weinert-Straße 32	Magdeburg	1132	1276	0391 59779344	kubus-magdeburg.de	Mo–Do 8:00–18:00, Fr 8:00–14:00, Sa–So zu; Feiertag zu
+87	Clubstation DL0MGD	Erich-Weinert-Straße 27	Magdeburg	1142	1283		www.darc.de/w/10
+1	B. Wucherpfennig;Robby Lehmann			1076	1305
+23	Prof.Dr.ch. Willgeroth, Dr. Lenz			1076	1306
+45				1060	1306
+78	Gesellschaftshaus am Klosterbergegarten	Schönebecker Straße 129	Magdeburg	1131	1318
+24	Sonntag	Porsestraße 8a	Magdeburg	1114	1318	0391 4048465		Mo–Do 8:00–19:00, Fr 8:00–12:00
+34,33	Yoga	Porsestraße		1112	1319
+86	Gesellschaftshaus	Schönebecker Straße 129	Magdeburg	1129	1322	0391 5406770	www.gesellschaftshaus-magdeburg.de
+79	Schinkelsaal			1129	1322
+66	villa p. - Figurenspielsammlung Mitteldeutschland	Porsestraße 13	Magdeburg	1101	1323			Di–So 11:00–17:00
+79	Puppentheater	Warschauer Straße 25	Magdeburg	1105	1333	0391 5403310	www.puppentheater-magdeburg.de
+3	Tylkoski	Schönebecker Straße 125	Magdeburg	1108	1348	0391 614113		Mo 8:00–12:00, 14:00–18:00, Di 8:00–12:00, 13:00–15:00, Mi 8:00–12:00, Do 11:00–18:00
+86	Interkulturelles Beratungs- und Begegnungszentrum			1067	1362		www.caritas-magdeburg.de/88939.html
+1	Zahnarztpraxis Hazem Al Dairy	Kapellenstraße 20	Magdeburg	1058	1367
+38	Sportverein für Brazilian Jiu Jitsu	Karl-Schmidt-Straße 64	Magdeburg	1074	1369
+73	Grit Wagner Gesangsschule Magdeburg	Karl-Schmidt-Straße 4		1070	1369	0176 54948668	gritwagner-sopran.de
+50	open-airea-buckau			1054	1371
+24	Physiotherapie Stefanie Herschaft und Heike Schachtschneider			1098	1374
+7	Dipl. med. Christa Lampe HNO			1098	1376
+45				1077	1378
+10,14	Dr. med. Kerstin Benecke Internistin Diabetologin			1097	1378
+10	DM S. Otto Internistin			1097	1380
+78	Literaturhaus Magdeburg	Thiemstraße 7	Magdeburg	1064	1384		literaturhaus-magdeburg.de	Mo–Fr 10:00–16:00
+44				1068	1385
+0	Allgemeinpraxis Dr. med. Tschalamoff			1062	1385	0391 4042236		Mo, Di 9:00–12:00, 15:00–17:00; Mi–Fr 9:00–12:00
+78	thiem20 - Haus für junge Kunst	Thiemstraße 20	Magdeburg	1065	1398
+28	Sanssouci	Schönebecker Straße 29	Magdeburg	1077	1399		www.zentrum-sanssouci.de
+23	Dr. Otto	Elbstraße 6		1099	1406		http://praxis.otto-magdeburg.de
+28	Praxis Dr. Otto	Elbstraße 6	Magdeburg	1099	1406		http://praxis.otto-magdeburg.de
+0,10	Thomas Schlenzka FA für Allgemeinmedizin	Schönebecker Straße 45	Magdeburg	1055	1409	0391 4048272		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:30; Do zu
+24,25	Max Swaton Magdeburg Buckau	Am Sülzehafen 1	Magdeburg	1070	1409	0391 990 44 22 0	physiotherapie-swaton.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+57,38	Ruderclub Alt-Werder Magdeburg 1887	An der Elbe 13	Magdeburg	1082	1421		www.alt-werder.de
+52	Buckaus Boule-Platz			1075	1426
+54	ELBEGOLF.	An der Elbe 14	Magdeburg	1068	1445		www.elbegolf-magdeburg.de	Sa 14:00–20:30; So 14:00–19:30; Mo–Fr nach Vereinbarung
+57	Biber Kanu Touristik	Seilerweg 17	Magdeburg	1099	1564		www.biber-kanutouristik.de
+38	Postsportverein - Magdeburg von 1926	Seilerweg 11	Magdeburg	1114	1565
+57	Seglerverein "Alte Elbe" e. V.	Seilerweg 7	Magdeburg	1127	1566
+39	Sportraum	Seilerweg 17	Magdeburg	1098	1567		www.sportraum-md.de
+38,57	Wassersportverein Lokomotive Magdeburg e. V.	Seilerweg 9	Magdeburg	1120	1571		www.lok-magdeburg.de
+38,57	Kanu-Klub-Börde Magdeburg e.V.	Seestraße 26	Magdeburg	1136	1603		www.kanuklub-boerde.de
+38,57	Kanuclub Falke Magdeburg e.V.	Seestraße 27	Magdeburg	1133	1604		http://www.kanufalken.de
+39	Sporthalle der "Grundschule am Pechauer Platz"			1138	1723
+44				1133	1732
+39	Sportplatz Gerstenberg	Gerstenberg 21	Gommern	1111	2853
+86	Bürgerhaus	Hauptstraße 9	Möckern	1121	4886
+39	Kreuzgrund			1167	436
+1	Dr. med. Regine Rüter			1242	891
+44				1241	945
+33	Fitness First	Fichtestraße 29a	Magdeburg	1178	950	0391 60774970	www.fitnessfirst.de/clubs/magdeburg-sudenburg	Mo–So 6:00–24:00; Feiertag 9:00–20:00
+70	AdventureRooms Magdeburg	Liebknechtstraße 97	Magdeburg	1214	990	017660143852	www.adventurerooms.de/magdeburg/
+44				1167	1000
+0	Dipl. med. Ulrike Kerkhoff Fachärztin für Allgemeinmedizin und Arbeitsmedizin			1167	1047
+2	Praxis für Kieferorthopädie Dr. Parusel & Kollegen	Klausenerstraße 24	Magdeburg	1151	1054	0391 5439696
+10,12	Dr. med. Cornelia Schirpke	Klausenerstraße 24	Magdeburg	1151	1055			Mo 7:30–11:30, 15:00–18:00; Di, Mi 7:30–11:30; Do 7:30–11:30, 15:00–17:00; Fr 7:30–11:00
+2	Gemeinschaftspraxis für Kieferorthopädie			1152	1059	0391 5439696	www.kfo-md.de	Mo–Do 8:00–12:00; Mo–Di 13:00–19:00; Mi 13:00–18:00; Do 13:00–16:00
+0	Praxis am Schneidersgarten	Brunnerstraße 11	Magdeburg	1154	1086	0391 6224490	www.praxisamschneidersgarten.de/die-praxis/	Mo–Fr 7:00–11:00, Mo, Do 14:00–17:00, Sa–So zu; Feiertag zu
+27	Antje Sendler			1237	1088
+47	Hermann-Gieseler-Halle	Klaus-Miesner-Platz	Magdeburg	1210	1089
+0,10,30	Dr. Marina Heuer	Liebknechtstraße 48	Magdeburg	1237	1092	0391 7317416		Mo, Di, Do, Fr 8:00–12:00, Mo 14:00–16:00, Do 15:00–17:00, Mi, Sa, So zu
+28	Claus-Seeger	Winckelmannstraße 24	Magdeburg	1248	1095	0391 55554460	www.psychotherapeutin-magdeburg.de	Mo–Do 12:30–13:00
+1	Dr. Norman Hofbauer	Liebknechtstraße 46	Magdeburg	1238	1097	0391 7318054		Mo 8:00–14:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–13:00; Sa zu; So zu
+44				1162	1098
+28	Majcherek	Winckelmannstraße 26	Magdeburg	1245	1098	0391 50663232		Do 12:20–14:00
+28	Skalitz	Winckelmannstraße 26	Magdeburg	1244	1098	0391 50663232
+24	PhysioFit	Jordanstraße 4	Magdeburg	1168	1110	0391 6271 842
+21	Dialyse Zentrum Stadtfeld	Liebknechtstraße 36a	Magdeburg	1244	1113			Mo, Mi, Fr 9:00–12:00, 14:00–16:00; Di, Do 8:00–12:00
+33	Fitness Class	Halberstädter Straße 32	Magdeburg	1161	1129	0391 611330	www.fitness-class.de	Mo–Fr 5:00–22:00, Sa–So 6:00–20:00
+35	Return to Fight	Halberstädter Straße 37	Magdeburg	1152	1133	0176 60825462	http://www.bsvmagdeburg.com/index.html
+83	Vereinsheim KGV Prießnitz			1221	1156
+46				1187	1162
+33	First Sports			1170	1168
+23	Strahlentherapie Magdeburg	Hellestraße 12	Magdeburg	1166	1183	0391 61096 900	strahlentherapie-magdeburg.de/pages/start.php
+44				1184	1187
+51	Dirtbahn			1216	1189
+24	Wesendorf		Magdeburg	1173	1191	0391 6228300	www.physio-wesendorf.de	Mo–Do 7:30–18:00, Fr 7:30–14:00; Sa, So, Feiertag zu
+10	H. Wittler		Magdeburg	1172	1193	0391 6239872	ha-wittler.de	Mo 8:00–12:00, Di 8:00–12:00, 15:00–18:00, Mi 8:00–12:00, Do 8:00–12:00, 15:00–17:00, Fr 8:00–12:00; Sa, So, Feiertag zu
+26	Mittelpunkt Ergotherapie		Magdeburg	1173	1193	0391 72796777		Mo–Fr 8:00–18:00; Sa, So, Feiertag zu
+10,14	Praxis ZEDO	Halberstädter Straße 3	Magdeburg	1181	1199	0391 6211251	praxiszentrum-md.de	Mo 8:00–12:00, 14:00–17:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 14:00–17:00, Fr 8:00–12:00, Sa, So zu; Feiertag zu
+28	Ohms		Magdeburg	1176	1199	0391 6228251		Mo 18:30–20:10, Do 10:00–13:30
+1	Raedler & Partner	Lennéstraße 8	Magdeburg	1152	1203	0391 6213365		Mo–Di 8:00–18:00, Mi 8:00–12:00, Do 8:00–18:00, Fr 8:00–13:00
+5	Helmdach	Lennéstraße 8	Magdeburg	1151	1203	0391 6213364	www.hautarzt-helmdach.de	Mo–Fr 8:00–12:30, Mo 14:30–18:30, Di 13:30–18:30, Do 14:00–18:30
+46				1183	1219
+40	Carl-Miller-Bad			1179	1222
+46				1153	1258
+61	Stern Bar	Sternstraße 9	Magdeburg	1189	1271
+3	Dr.med. Uwe Karsten	Geißlerstraße 1	Magdeburg	1178	1277	0391 5979597		Mo–Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:00; Feiertag zu
+75	Tanzschule Sitara	Sternstraße 33	Magdeburg	1197	1279		tanzstern-sitara.de
+33	McFit	Hasselbachplatz 2	Magdeburg	1202	1279
+24,26	Mittelpunkt Physio- und Ergotherapiecenter	Hasselbachplatz 2	Magdeburg	1202	1279		www.physiotherapie-ergotherapie-magdeburg.de
+28	DiPP	Keplerstraße 7	Magdeburg	1226	1280	0391 59759301	dipp-md.de	Mo, Mi 12:00–13:00
+12	Pulmologische Praxis am Hassel	Bölschestraße 1a	Magdeburg	1194	1281	0391 5410465	www.lungenfacharztamhassel.de	Mo 8:00–14:00; Di, Do 8:00–12:00, 14:00–17:30; Mi 8:00–23:00
+87	Regenbogencafe des LSVD e.V.	Otto-von-Guericke-Straße 41	Magdeburg	1241	1281	0391 5432569	lsvd-lsa.de/regenbogencafe/	Mo 17:00–21:00, Di 20:00–22:00, Mi 19:00–22:00, Fr 19:00–22:00
+10	Praxisgemeinschaft Dr. med. D. Wedler u. Dr. med. F. Wiese			1193	1282	0391 5410465		Mo 8:00–10:00; Di, Do 8:00–11:30, 14:00–17:30; Mi 8:00–11:30; Fr 8:00–11:00
+0	open.med	Einsteinstraße 4a	Magdeburg	1217	1282		www.aerztederwelt.org/wem-wir-beistehen/hilfe-fuer-patientinnen	Mi 14:00–17:00
+28	Psychotherapeuthische Praxis H. Waldert			1193	1282	0391 5037520
+79	Schauspielhaus	Otto-von-Guericke-Straße 64	Magdeburg	1237	1286		www.theater-magdeburg.de
+45				1186	1286
+77	Städtische Volkshochschule Magdeburg	Leibnizstraße 23	Magdeburg	1197	1287	0391535477 0		Mo 13:00–16:00; Di 10:00–12:00, 13:00–17:30; Do 13:00–17:30
+33	Well in Time	Keplerstraße 9	Magdeburg	1224	1287		www.wellintime.de
+5	Hautartpraxis am Hasselbachplatz	Breiter Weg 251a	Magdeburg	1210	1287	0391 60739701	hautarzt-magdeburg.de	Mo 9:00–12:30, 15:00–16:00; Di 8:00–12:00, 14:00–17:00; Mi 10:00–13:00; Do 8:00–12:00, 14:00–16:00
+1,2	Dr. Müller-Hüning	Harnackstraße 11	Magdeburg	1159	1292	0391 5619382	zahnspange-magdeburg.de	Mo–Di 7:00–12:30, 13:00–18:00, Mi 7:00–12:30, 13:00–17:00, Do 7:00–12:30, 13:00–16:00, Fr–So zu
+81	Netz39 e.V.	Leibnizstraße 32	Magdeburg	1196	1292	0391 58245281	www.netz39.de
+31	Body Contour			1226	1296
+23	Tagesklinik an der Sternbrücke	Planckstraße 4-5	Magdeburg	1162	1300		www.suchttagesklinik.de	Mo–Do 9:00–13:00, 14:00–18:00; Fr 9:00–13:00
+44				1216	1309
+27	Stimmwerk	Schleinufer 14	Magdeburg	1205	1323	0179 4279977	www.stimmwerk-md.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+66	Dommuseum Ottonianum	Lothar-Kreyssig-Straße 1	Magdeburg	1249	1327	0391 99017421	dommuseum-ottonianum.de	Di–So 10:00–17:00; Mo zu
+28	Bittner	Danzstraße 12	Magdeburg	1240	1332			Di 12:00–13:00, Do 8:00–9:00
+4	Dr. med. Karoline Blaschke	Zum Domfelsen 7	Magdeburg	1211	1338	0391 40823252	www.kinderarztpraxis-blaschke.de
+23	Privatpraxis für Ästhetische Medizin	Platz am Elbbahnhof 3		1199	1349	0391 63606856	www.praxisamdomfelsen.de
+67	Elbbalkon			1206	1353
+66	Haus der Romanik	Domplatz 1 b	Magdeburg	1248	1362	0391 8380222	http://www.haus-der-romanik.de	Mo, Mi–So 11:00–17:00
+50	Skatepark			1163	1412
+46				1187	1413
+44				1175	1416
+36				1177	1417
+67	Venustempel			1177	1444
+57	Bootsverleih am Adolf-Mittag-See			1192	1444		www.magdeburg.de/index.php?NavID=37.385&object=tx%7C37.13980.1&La=1	Di–So 11:00–18:00; Mo zu
+38,42	TC Rotehorn Magdeburg	Am Winterhafen 8	Magdeburg	1200	1472		www.tc-rotehorn.de
+1	Zahnarztpraxis Kumpert-Schwetge	Alwin-Brandes-Straße 7	Magdeburg	1230	1538	0391 8344865	http://www.zahnarztpraxis-kumpert-schwetge.de	Mo–Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 12:30–14:30; Fr 8:00–12:00
+68	Elbstrand			1154	1554
+86	Alten- und Service-Zentrum im Bürgerhaus Cracau	Zetkinstraße 17	Magdeburg	1194	1562	0391 8355722	awo-kv-magdeburg.de/altenhilfe/awo-alten-und-servicezentrum-im-buergerhaus-cracau/	Mo–Do 8:00–17:00; Fr 8:00–14:00
+86	EC Jugendverband Magdeburg - EC Entschieden für Christus			1156	1591		www.am-wasserfall.org/angebote/ec-jugend/
+24	Physiotherapie Christian Roussière			1198	1591	0391 88694988
+28	Dr. Heyer	Babelsberger Straße 22	Magdeburg	1170	1599	0391 5045351		Mi 15:00–18:20
+87	VCP Stamm Cracau CITZ			1165	1602	01522 8603748
+44				1224	1606
+86	EASTSIDE.			1189	1613		eastside-jugendgemeinde.de
+0	Landsmann	Triftweg 2	Magdeburg	1189	1620	0391 857406		Mo 7:30–12:00, 15:00–18:00, Di–Mi 7:30–12:00, Do 7:30–12:00, 15:00–17:00, Fr 7:30–12:00, Sa–So zu
+23	Praxis Poranzke	Friedrich-Ebert-Straße 41	Magdeburg	1233	1637	0391 8112866	www.praxis-poranzke.de
+22	Klinikum in den Pfeifferschen Stiftungen	Pfeifferstraße 10	Magdeburg	1152	1679	0391 8505 9850	www.klinikum-cracau.de
+46				1156	1687
+46				1236	1697
+48	SC Magdeburg			1232	1705
+23	Toralf Günther	Drosselweg 6	Hohe Börde	1289	13	039204 82690	www.arztpraxis-niederndodeleben.de
+40	Familiensportbad Schrotetal	Gartenweg 13	Hohe Börde	1325	43		www.schwimmbad-schrotetal.de	Di–Fr 13:00–19:00; Sa–So 10:00–19:00
+46				1327	50
+39	Sportplatz Niederndodeleben			1307	65
+44				1285	667
+46				1284	668
+1	Frauke Biermann	Hannoversche Straße 32	Magdeburg	1320	717	03917392652
+0	Dipl. med. Kathrin Zänker			1298	733			Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00; Mi, Fr 8:00–10:00; Do 8:00–12:00, 16:00–18:00
+28	Psychotherapeutische Praxis Britta Freitag			1300	733	0391 5570775
+29	Podologenpraxis			1304	733	0391 6628090		Mo, Fr 8:00–12:30, 14:00–18:00; Do 15:00–18:00
+29	Podologie Fusswerk	Schwantesstraße 2	Magdeburg	1293	772	0391 72758885	www.podologiefusswerk.de
+28	B. Freitag	Johannes-Schlaf-Straße 36	Magdeburg	1307	776	0391 5570775		Di 11:00–15:00
+10,14	Prof. Möricke	Johannes-Schlaf-Straße 35	Magdeburg	1305	777	0391 7391531	http://endokrinologie-moericke.de	Mo, Di 7:30–11:30, 13:00–16:00; Do 7:30–11:30; Fr 9:00–10:00; Mi, Sa, So, Feiertag zu
+48,41	Stadion der Bauarbeiter			1298	791
+40	Schwimmhalle Große Diesdorfer Straße	Große Diesdorfer Straße 104a	Magdeburg	1296	808		www.magdeburg.de/index.php?ModID=9&object=tx%7c37.6876.1&FID=37.1068.1&NavID=37.605&La=1
+29	Medizinische Fusspflege			1319	813
+27	Logopädische Praxis Corinna Knoll			1300	833	0391 5592852		Mo–Fr 8:00–17:30
+24	Physiotherapie und Fusspflege			1291	836	0391 7329384		Mo–Do 8:00–18:00; Mi 8:00–15:00; Fr 8:00–13:00
+66	1. Magdeburger Friseurmuseum			1282	896		www.friseurmuseum-md.de
+46				1261	899
+24	Physiotherapie Inge Weide			1261	914
+86	AWO Offener Treff "Hermann-Beims"			1284	921		awo-kv-magdeburg.de/altenhilfe/awo-offener-treff-herman-beims/
+1	Zahnarztpraxis am Beimsplatz	Große Diesdorfer Straße 67a	Magdeburg	1290	940	0391 7315933	www.zahnarztpraxis-am-beimsplatz.de
+45				1339	941
+45				1262	956
+66	Hussiten-Wagenburg			1343	957		oekozentrum.eu/leben-wie-hussiten/	Mo–Fr 9:00–14:00
+39	Guts-Muths-Stadion			1338	968
+46				1340	970
+86	Kinder- und Jugendhaus "Heizhaus"	Harsdorfer Straße 33B	Magdeburg	1341	991
+33	CrossFit Magdeburg	Harsdorfer Straße 31A	Magdeburg	1339	996	0177 3923 585	www.crossfitmagdeburg.eu
+10	Saskia Fischer			1287	997			Mo 8:00–12:00, 14:00–16:00; Di, Mi 8:00–12:00; Do 8:00–12:00, 15:30–17:30; Fr 8:00–11:00
+3	Dr. med. Astrid Drohns	Große Diesdorfer Straße		1287	997			Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 7:00–12:00
+7	HNO-Praxis Dr. med. Anke Mertens	Große Diesdorfer Straße 187	Magdeburg	1290	1000	0391 7332206	hno-md.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 8:00–12:00; Do 8:00–12:00, 13:30–15:30; Fr 8:00–12:00
+24	Elke Lemme			1289	1000			Mo–Do 7:00–12:00, 12:30–18:30; Fr 7:00–13:00
+1	Andreas Ch. Modrach			1289	1001	0391 7311228
+12	Dr. Schultz;Dr. Benkwitz	Große Diesdorfer Straße 51	Magdeburg	1294	1011			Mo 8:00–12:00, 15:00–18:00; Di 10:00–18:00; Mi–Do 8:00–13:00
+24	Innovatives Sport- und Rehazentrum Magdeburg e.V.	Pestalozzistraße 2	Magdeburg	1298	1013	0391 5036894	www.isr-magdeburg.de	Di 12:00–16:00; Do 9:00–12:00, 14:00–18:00
+0	Dipl. med. Jutta Wille	Pestalozzistraße 2	Magdeburg	1299	1014			Mo, Di 8:00–11:00; Mi 9:00–12:00; Do 17:00–19:00; Fr 8:00–11:00
+1	F. Meinecke; H. Fiedler	Große Diesdorfer Straße 193	Magdeburg	1291	1020	0391 7337623		Mo–Do 8:00–18:00
+45				1327	1033
+44				1326	1035
+39	PSV Sportplatz Spielhagenstraße			1264	1040
+75	Steps-dance Center	Westring 6	Magdeburg	1290	1048		www.steps-dancecenter.de
+34,33	Barbaras Yoga-Studio			1324	1048		http://www.barbaras-yoga-studio-magdeburg.de
+79	Arcanum Marionettentheater			1296	1049		http://www.arcanum-marionettentheater.de
+24	Physiotherapie Ariane Neuling	Westring 10	Magdeburg	1287	1051	0391 7318268		Mo–Do 8:00–18:00; Fr 8:00–11:00
+45				1258	1052
+29	Praxis für Podologie Gabriele Hanson	Westring 10	Magdeburg	1288	1052	0391 5066895		Mo–Mi 8:00–17:00
+44				1257	1055
+1	Praxis am Westring	Westring 17	Magdeburg	1278	1061	0391 7315555		Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+33	Elbefitness	Große Diesdorfer Straße 209-211	Magdeburg	1292	1068		www.elbefitness.de	Mo–Fr 6:00–22:00; Sa, So 8:00–20:00; Feiertag 10:00–18:00
+1	Dr. Thomas Jahn; Dr. Ulrike Jahn			1319	1072	0391 7318201	http://www.zahn-drs-jahn.de
+44				1266	1081
+45				1267	1081
+44				1306	1082
+24,26	Ergotherapie Stadtfeld			1335	1086	039155757340	www.ergotherapie-md.de/ergotherapie.php	Mo–Fr 9:00–18:00
+1	Dr. Dirk Wagner			1329	1088		www.magdeburger-zahnarzt.de	Mo–Fr 8:00–12:00, Mo, Di 14:30–18:00, Do 13:00–16:00
+1	Dipl.-stom. Kerstin Hoffmann			1304	1093	0391 7331429	http://zahnarztpraxis-hoffmann-md.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+31	Kodchakorn	Annastraße 30	Magdeburg	1277	1094	0391 59843741		Mo–Fr 9:00–18:00; So zu
+86	Kinder- & Familienzentrum Emma			1273	1095		www.spielwagen-magdeburg.de/kinder-und-jugendarbeit/kinder-familienzentrum-emma	Mo–Fr 11:00–17:00
+16	Dr. Gudrun Werner-Hervieu			1329	1100			Nach Vereinbarung
+86	Stadtteilladen F52	Friesenstraße 52	Magdeburg	1350	1100		friesen52.net
+30,25	Privatpraxis für Osteopathie			1303	1100			Nach Vereinbarung
+26	Praxis für Ergotherapie Sandra Amelung	Matthissonstraße 1	Magdeburg	1299	1105	0391 55746888	www.ergotherapie-amelung.de
+31	Kodchakorn - Traditional Thai Massage			1345	1106			Mo–Fr 9:00–18:30
+28	Dipl. psych. Heike Rodenbeck-Gör			1341	1107	0391 5067582
+1	Zahnarztpraxis Birgit Brademann & Marion Keller	Große Diesdorfer Straße 226	Magdeburg	1301	1109		zahnarzt-brademann-keller.de
+5	Dr. med. A. Gerlach	Große Diesdorfer Straße 227	Magdeburg	1301	1112	0391 4005923	hautarzt-gerlach.de	Mo, Di 8:00–14:30; Mi 8:00–13:00; Do 8:00–12:00, 14:00–17:00
+4	Barbara Fügner			1301	1112
+16	Gerlinde Weise			1302	1113
+6	S. Röpke			1301	1113
+3	Frauenarztpraxis Dr. med. D. Baumann	Große Diesdorfer Straße 227	Magdeburg	1301	1113	0391 7335390	www.xn--baumann-frauenrztin-twb.de	Mo 13:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 13:00–15:00; Do, Fr 8:00–12:00
+16	Barbara Halbeisen-Lehnert			1301	1113		http://halbeisen-lehnert.de
+1,2	Dipl. stom. M. Welle			1305	1114			Mo 9:00–12:00, 13:00–18:00; Di 13:30–19:00; Mi, Do 9:00–12:00, 13:30–16:30; Fr 8:00–12:00
+1	Zahnärztliche Gemeinschaftspraxis Dr. med. Reiner Lipinski, M. sc. Johanne Littinski			1305	1114			Mo–Mi 8:00–19:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–13:00
+24	Salus Physiotherapie	Große Diesdorfer Straße 24	Magdeburg	1307	1116	0391 251970384		Mo 7:00–17:00, Di 7:00–19:00, Mi 7:00–17:00, Do 7:00–19:00, Fr 7:00–16:00
+16	Gesundheitszentrum Stadtfeld	Große Diesdorfer Straße 24	Magdeburg	1306	1116	0391 5432811	www.salus-lsa.de/kliniken-einrichtungen-leistungen/salus-praxis/magdeburg	Mo 8:00–12:00, Di 8:00–12:00, 14:00–17:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–17:00, Fr 8:00–12:00
+1	Uwe Jannusch			1321	1117			Mo 8:00–12:00, 14:00–17:00; Di 8:00–15:00; Mi 8:00–12:00, 14:00–17:00; Do 12:00–19:00; Fr 8:00–13:00
+0	Tiholova	Große Diesdorfer Straße 24	Magdeburg	1306	1117	0391 5432811	www.salus-lsa.de/kliniken-einrichtungen-leistungen/salus-praxis/magdeburg	Mo 8:00–12:00, 13:00–16:30, Di 8:00–12:00, 13:00–18:00, Mi–Fr 8:00–12:00
+0	Dr.Himmel	Große Diesdorfer Straße 24	Magdeburg	1305	1117	0391 40097850	www.praxis-himmel.de	Mo 8:00–12:30, 15:00–17:30, Di–Mi 7:30–12:00, Do 7:30–14:00, Fr 7:30–10:00
+28	Brandstätter	Große Diesdorfer Straße 24	Magdeburg	1307	1117	0391 5432811		Mo–Mi 8:00–8:30, Fr 8:00–8:15
+79	Tapetenwechsel			1298	1119		tapetenwechseltheater.de
+78	Kulturkollektiv Sunrise			1297	1119	0391 55758274	www.sunrise-magdeburg.de
+23	Zentrum zur Therapie der Rechenschwäche/Arithmasthenie			1294	1119	0391 7 33 24 24		Termin nach Vereinbarung
+16	Dr. med. Ines Buchholtz			1293	1120	0391 506 51 79		Sprechstunden nach Vereinbarung
+86	Kieztreff Tagespflege Stadtfeld GmbH	Uhlandstraße 11	Magdeburg	1347	1123	0391 55926800	http://www.tagespflege-stadtfeld.de	Mo–Fr 8:00–16:00; Feiertag zu
+23	Dipl. med. C. Listing	Goethestraße 43		1330	1123			Mo–Do 8:00–12:30, Mo 15:00–17:00
+24	Physiotherapie Elke Konieczny			1306	1131	0391 7318279		Mo–Do 7:30–18:00; Fr 7:30–15:30
+16	Wehrmann	Goethestraße 46	Magdeburg	1331	1132	0391 74473777	www.praxis-wehrmann.de	Mo 8:00–12:00, 13:30–17:00, Di 8:00–12:00, 13:00–17:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00
+1	A. Müller; Dr. U. Neumann	Schenkendorfstraße 19	Magdeburg	1288	1133			Mo–Fr 8:00–12:00, Mo, Di 14:00–18:00
+39	EMS Magdeburg			1311	1140
+44				1297	1141
+24	Ihre Stadtfeldpraxis			1332	1147		ihre-stadtfeld-praxis.de
+24	Physiotherapie K. Zacharias			1338	1147	0391 7447272
+33	Mrs. Sporty	Goethestraße 49	Magdeburg	1332	1148	0391 40059001	www.mrssporty.de/club/magdeburg-stadtfeld	Mo–So 6:00–22:00
+10,11	Dr.med. Rüdiger Pundrich			1339	1160			Mo, Di 8:00–12:00, 15:00–17:00; Mi 8:00–13:00; Fr 8:00–12:00
+24	PhysioEck Goethestraße	Gerhart-Hauptmann-Straße 14	Magdeburg	1339	1160	0391 40030300	www.physioeck-goethestrasse.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+11	Herzpraxis Magdeburg			1340	1160			Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+31	Bali Java Spa & Massage		Magdeburg	1317	1166	0152 33809455		Mo–Fr 9:00–18:00; Sa 10:00–16:00
+70	Mission Exit	Maxim-Gorki-Straße 23	Magdeburg	1315	1174	0391 59843016	mission-exit.de
+28	Lösecke	Adelheidring 23	Magdeburg	1275	1174	0391 59840582		Mi 13:30–15:30
+22	Universitätsfrauenklinik Magdeburg	Gerhart-Hauptmann-Straße 35	Magdeburg	1294	1177		http://www.kgyn.ovgu.de
+15	Dr. med. Axel Müller			1348	1179	0391 7347618		Di 13:00–19:00; Mi 8:00–13:00; Do 13:00–18:00; Fr 8:00–12:00
+19	Dr. med. Joachim Netzler			1348	1179	0391 7346891	http://aesthetik-dr-netzler.com	Mo, Di 13:00–17:00; Do 8:00–16:00; Fr 8:00–12:00
+7	Dr. med. Janine Poranzke	Olvenstedter Straße 14	Magdeburg	1348	1179	0391 7335671	hno-poranzke.de
+6	Dr. med. Iljana Wagner			1347	1179	0391 7335027		Mo, Di 8:30–12:00, 13:00–16:00; Do 8:30–13:00, 14:00–18:00
+7	Dr. med. Christiane Küster			1347	1180	0391 7335671		Mo, Do 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Fr 7:30–15:00
+16	Dipl.-Med. Babette Stendel			1347	1180	0391 4023192
+3	Gynäkologische Gemeinschaftspraxis Dr. med. Antje Dietzmann u. Steffi Gall			1347	1180	0391 8529165		Mo–Do 8:00–20:00; Mi 8:00–15:00; Fr 8:00–12:00
+0	Dr. med. Bettina Gosch			1344	1183	0391 7318411		Mo, Mi, Do 8:00–12:00; Di 14:30–18:00; Fr 8:00–10:00
+10	Dr. med. Dietmar Schmidt			1343	1183	0391 7347300		Mo–Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+27	Praxis für Logopädie Karen Benecke			1343	1184	0391 5981075
+24	Praxis für Physiotherapie Dietlinde Skowronski			1343	1184	0391 7327098		Mo–Do 8:00–18:00; Fr 8:00–13:00
+26	Praxis für Ergotherapie Manuela Galler			1342	1184	0391 7317041	www.ergo-galler.de	Mo–Fr 8:00–18:30
+28	Psychotherapeutische Privatpraxis Hugo Vogel			1342	1185	0391 5560496
+1	Gemeinschaftspraxis Dr. med. A. Krause u. K. Wischer Zahnärzte			1340	1186	0391 7331418	www.zahnarztpraxis-krause.info	Mo–Do 8:00–18:00; Di 8:00–19:00; Fr 8:00–14:00
+34	Praxis für Yoga & Gesundheit Britt Ludwig			1341	1187
+76	Kochschule Kochmal	Olvenstedter Straße 11a	Magdeburg	1346	1188		www.kochmal-magdeburg.com
+3	Kinderwunschzentrum Magdeburg	Michael-Lotter-Straße 7	Magdeburg	1310	1188		www.kinderwunschzentrum-magdeburg.de
+30	Heilpraktiker Dirk Haase			1298	1189	0391 7328060		Nach Vereinbarung
+24	Gesundheitszentrum Magdeburg e.V.			1298	1189	03901 8864348	www.gesundheitszentrum-md.de
+24	HTG Therapiezentrum	Olvenstedter Straße 9	Magdeburg	1337	1192	0391 25198300	htg-therapiezentrum.de/standorte/magdeburg.html	Mo–Di 7:30–13:30, Mi 7:30–17:00, Do 7:30–16:00, Fr 7:30–13:30
+1	Familie Zahn	Maxim-Gorki-Straße 11	Magdeburg	1321	1196	0391 55686 360	www.familiezahn.info	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 13:00–15:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–13:00
+1	Dr. Deblitz	Freiligrathstraße 4	Magdeburg	1340	1197	0391 7318527		Mo, Di 8:00–12:00, 15:00–18:00; Mi 13:00–19:00; Do 7:00–11:00
+86	DRK Magdeburg - Kinder- und Jugendclub			1307	1203		http://www.jrk-kinderundjugendclub.de	Mo–Fr 14:00–20:00
+78	Tonne27 von "Kultik e.V. - Verein für Kulturkommunikation"			1266	1208
+7,19	Prof. Kluba	Freiligrathstraße 11	Magdeburg	1350	1208	0391 7332801		Mo 8:00–13:00
+7	Dr. Neumann	Freiligrathstraße 11	Magdeburg	1349	1208	0391 7332801		Mi 8:00–13:00
+26	Hillmann	Freiligrathstraße 11	Magdeburg	1349	1209	0391 55996237	ergotherapie-hillmann.de	Mo–Do 8:00–17:00, Fr 8:00–15:00
+33	Verein für Gesundheit, Bewegung und Sport an der Otto-von-Guericke-Universität …	Danzstraße 7	Magdeburg	1262	1279		www.vgbs.de
+5	Hautambulatorium Magdeburg	Franckestraße 1	Magdeburg	1272	1291	0391 5413616	www.haut-ambulatorium.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–16:30
+80	Cinemaxx	Kantstraße 6	Magdeburg	1311	1295	0180 5 24636299	www.cinemaxx.de	Mo–Do 14:00–20:30; Fr 14:00–23:00; Sa 12:00–23:00; So 12:00–20:30
+66	Museum für Naturkunde	Otto-von-Guericke-Straße 68-73	Magdeburg	1255	1296	0391 5403530	www.naturkundemuseum-magdeburg.de	Di–Fr 10:00–17:00, Sa, So 10:00–18:00
+66	Kulturhistorisches Museum	Otto-von-Guericke-Straße 68-73	Magdeburg	1252	1298	0391 5403530	www.khm-magdeburg.de	Di–Fr 10:00–17:00, Sa, So 10:00–18:00
+78	Forum Gestaltung	Brandenburger Straße 10		1323	1298	0391 8864197	forum-gestaltung.de
+0	Reichel	Max-Josef-Metzger-Straße 16	Magdeburg	1263	1308	0391 4002896	www.hausarztpraxis-reichel.de	Mo 8:00–12:00, 15:00–18:00, Di 8:00–13:00, Mi–Do 8:00–12:00, Fr 8:00–10:00, Sa–So zu
+17	Schwalenberg	Max-Josef-Metzger-Straße 16	Magdeburg	1264	1308	0391 56283743	uro-magdeburg.de	Mo–Mi 8:00–13:00, Do 13:30–17:15, Fr–So zu
+86	M13 offenes Jugendbüro			1267	1309
+33	EasyFitness	Otto-von-Guericke-Straße 14	Magdeburg	1302	1310	0391 59751800	easyfitness.club/studio/easyfitness-magdeburg/	Mo–Fr 7:00–23:00, Sa, So, Feiertag 9:00–19:00
+1	Dr. Hezel	Ernst-Reuter-Allee	Magdeburg	1316	1316	0391 5414336	www.dr-hezel.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–18:00
+40	Elbe-Schwimmhalle	Virchowstraße 9	Magdeburg	1350	1321	0391 5064860	www.magdeburg.de/index.php?ModID=9&object=tx%7c37.6876.1&FID=37.1267.1&NavID=37.605&La=1
+79	Kabarett Zwickmühle	Leiterstraße 2 a	Magdeburg	1284	1324	0391 5414426	www.zwickmuehle.de
+23	Dr. Ulla Bartels			1303	1330			Mo–Di 8:00–18:00; Mi 8:00–13:00; Do–Fr 8:00–18:00
+1	Dr. Gorki	Breiter Weg 201	Magdeburg	1274	1332	0391 5435137		Mo–Di 7:00–13:00, 14:00–18:00, Mi 7:00–12:00, Do 7:00–12:30, 13:30–18:30, Fr 7:00–12:00, Sa, So zu; Feiertag zu
+24	Nestwärme e.V. Physiotherapie			1282	1333			Mo–Do 7:00–19:00; Fr 7:00–13:00
+13	GastroPraxis Magdeburg			1336	1334	0391 5096340	www.gastropraxis-magdeburg.de	Mo, Di, Do 7:30–18:00; Mi 7:30–16:00; Fr 7:30–14:00; Feiertag zu
+14,10	Diabetologie am Dom	Domplatz 11	Magdeburg	1260	1335		www.diabetologie-magdeburg.de
+20	Radiologie im Altstadtquartier			1336	1335	0391 6289460	www.radiologie-sudenburg.de/standort/radiologie-altstadtquartier	Mo, Di 7:30–16:00; Mi, Fr 7:30–14:00; Do 7:30–18:00; Feiertag zu
+0	FÄ für Allgemeinmedizin, Akupunktur/TCM	Domplatz 11	Magdeburg	1260	1335	0391 5434075
+23	Gemeinschaftspraxis für Hämatologie und Onkologie			1337	1335	0391 5096890	www.onkologie-magdeburg.de	Mo–Do 8:00–17:00; Fr 8:00–13:00; Feiertag zu
+10,14	Dr. med. Sigrid Misch, FÄ für Innere Medizin + Diabetologin DDG	Domplatz 11	Magdeburg	1261	1335
+7	HNO Gemeinschaftspraxis am Dom	Domplatz 11	Magdeburg	1260	1335		http://www.hno-am-dom.de/index.html
+3	Dr. med. Angela Braune	Domplatz 11	Magdeburg	1261	1335
+6	Dr. med Anja Rogits			1338	1335	0391 40088596	www.augenarzt-magdeburg.com	Mo 7:30–12:00, 13:00–17:00; Di 7:30–12:00; Mi, Do 7:30–12:00, 13:00–15:00; Feiertag zu
+7	HNO-Praxis Hans-Georg Vitzhum	Domplatz 11	Magdeburg	1260	1335		www.hno-magdeburg.de
+10,14	Internistin, Diabetologin Dr. med. Steffi Kühne	Domplatz 11	Magdeburg	1261	1335
+23	Praxis für Humangenetik			1339	1336		www.schenk-ansorge.de/labor
+4	Kinderarztpraxis am Domplatz	Domplatz 11	Magdeburg	1261	1336
+15,17,19	Praxis für Neurologie und Neurochirurgie, Dr. med. Kerstin Reichardt	Domplatz 11	Magdeburg	1260	1336		www.mvz-klinikum-magdeburg.de/mvz-domplatz/
+27	Logopädie am Dom	Domplatz 11	Magdeburg	1261	1336
+5	Dr. med Anke Raschke			1340	1336	0391 5431459	www.hautarzt-raschke-magdeburg.de	Mo–Fr 7:30–12:00; Di, Do 7:30–12:00, 14:30–18:00; Feiertag zu
+18	Fachpraxis Rheumatolohie	Domplatz 11	Magdeburg	1260	1336
+23	Medizinisches Versorgungszentrum	Max-Otten-Straße 14	Magdeburg	1346	1338		mvz-im-altstadtquartier.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–18:00, Di 14:00–16:00
+11,10	Dr. med. Constanze Spanier	Breiter Weg 10	Magdeburg	1271	1340			Mo, Do 8:00–12:00, 14:00–15:30; Di 9:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–11:00; Feiertag zu
+1	Dirk Thriemer	Breiter Weg 8-10	Magdeburg	1268	1341	0391 535 77 55	http://www.zahnarzt-thriemer.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 9:00–13:00; Feiertag zu; und nach Vereinbarung
+3	Dr. med. Katharina Wartmann Privatpraxis	Breiter Weg 10	Magdeburg	1270	1341	0391 53 55 895		Nach Vereinbarung
+24	Physio BalancePraxis Physiotherapie und Yoga A. & C. Benkewitz	Breiter Weg 10	Magdeburg	1268	1341	0391 506 88 99	www.physiobalance-md.de	Mo–Fr 8:00–14:00; Feiertag zu
+66	Ausstellung Stadtentwicklung	Breiter Weg 191	Magdeburg	1284	1342			Mi–Mo 11:00–16:00
+79	Theater Grüne Zitadelle	Breiter Weg 8a	Magdeburg	1266	1342	0391 59755940	www.theater-zitadelle.com/kontakt/
+16	Dr. med. Marion Wolter			1321	1344			Di 8:00–12:00; Do 12:00–18:00
+19	Dr. med. Olivia Lenz-Scharf	Ulrichplatz 2	Magdeburg	1307	1349	0391 6099430	www.lenz-scharf.de
+3	Kinderwunschzentrum Magdeburg	Ulrichplatz 1	Magdeburg	1306	1349		www.kinderwunschzentrum-magdeburg.de	Mo, Mi 8:00–16:00; Di, Do 11:00–19:00; Fr 8:00–14:00
+7	HNO-Praxis Dr. Kugler	Ulrichplatz 2	Magdeburg	1303	1352	0391 5439746	www.kugler-hno.de	Mo 8:00–16:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–18:00
+20	Gemeinschaftspraxis für Radiologie und Nuklearmedizin	Ulrichplatz 2	Magdeburg	1302	1353	0391 53 577 60	http://www.ulrichshaus.de	Mo 7:30–16:00; Di, Do 7:30–18:00; Mi, Fr 7:30–14:00
+33	Kieser	Breiter Weg 173	Magdeburg	1304	1357	0391 5313999	www.kieser-training.de/studios/magdeburg	Mo–Fr 7:00–21:00; Sa, So, Feiertag 9:00–16:00
+34	Move Daily - Reformer Boutique Studio	Goldschmiedebrücke 13	Magdeburg	1294	1369
+23	Sexualmedizinische Praxis Dr. Freitag - Beratung, Sexualtherapie, Paartherapie	Ernst-Reuter-Allee 15	Magdeburg	1305	1369	0391 5628001	www.dr-freitag-sexualmedizin.de
+79	Konzerthalle Georg Philipp Telemann			1271	1369
+3	Frauenarztpraxis Dr. Heckert	Ernst-Reuter-Allee 15	Magdeburg	1305	1369	0391 59777137
+1	Saffan			1313	1370
+0,30	Dr. Rother	Breiter Weg 122	Magdeburg	1343	1373	0391 5619940		Mo 8:00–12:00, 15:00–18:00; Di–Fr 8:00–12:00; Sa, So, Feiertag zu
+23	Dr. Gmirek	Breiter Weg 122	Magdeburg	1343	1373	0391 59756210	www.xn--wirbelsule-magdeburg-hzb.de	Mo 7:30–12:00, 13:00–18:00, Di 7:30–12:00, 13:00–16:00, Do 8:00–12:00, 13:00–17:00, Fr 8:00–13:00
+33	Fitness Class Women	Breiter Weg 125a	Magdeburg	1338	1373		www.fitness-class-women.de
+66	Kunstmuseum Kloster Unser Lieben Frauen	Regierungsstraße 4-6	Magdeburg	1273	1373	0391 565020	kunstmuseum-magdeburg.de	Di–Fr 10:00–17:00; Sa–So 10:00–18:00
+67	Kunstblick			1263	1374
+27	Sywottek	Breiter Weg 122	Magdeburg	1342	1375	01795 204034	www.logopaedie-sywottek.de	Mo–Do 8:00–17:30, Fr 8:00–13:00
+38,35	Judo Elbepanther	Breiter Weg 123	Magdeburg	1340	1376	0391 5439478	www.psv-magdeburg.de/judo/
+29	Praxis für Podologie	Breiter Weg 120a		1345	1376	0391 7315912	podologie-temmel.de	Mo–Mi, Fr 8:00–14:00; Do 8:00–16:00
+86	MWG-Nachbarschaftstreff Mitte	Breiter Weg 120a	Magdeburg	1345	1378		www.mwg-wohnen.de/mwg-nachbarschaftsverein	Je nach Veranstaltung
+72	Verwaltungsbibliothek der Landeshauptstadt Magdeburg	Bei der Hauptwache 4	Magdeburg	1324	1401	0391 5402866	www.magdeburg.de/Start/Wissenschaft-Bildung/Bibliotheken-Archive/Verwaltungsbibliothek/	Mo, Mi, Do 9:00–13:00, 14:00–15:30; Di 9:00–13:00, 14:00–17:30; Fr 9:00–12:00; Feiertag zu
+67	Panoramablick Turm Johanneskirche			1307	1409
+78	Johanniskirche	Johannisbergstraße 1	Magdeburg	1308	1411	0391 593450	www.mvgm.de/de/johanniskirche/
+29	Podologie Albrecht	Jakobstraße 7a	Magdeburg	1332	1425	0391 99023193		Di–Do 9:00–15:00; Fr 9:00–13:00; Feiertag zu
+24	Physiotherapie Diana Sandmann	Jakobstraße 7b	Magdeburg	1336	1428	0391 5410083		Mo, Mi 8:00–18:00; Di, Do 7:00–18:00; Fr 7:00–14:00; Feiertag zu
+57	Elbe-Grill-Spass			1253	1440
+44				1317	1443
+45				1319	1446
+38,57	LandesLeistungsZentrum & Bundesstützpunkt Kanu	Kleiner Werder 5	Magdeburg	1286	1478
+57	Landes-Kanu-Verband Sachsen-Anhalt e.V.	Kleiner Werder 5	Magdeburg	1289	1479
+68	Strand der Strandbar			1331	1484
+24	Physiotherapie Steingasser & Rüscher	Mittelstraße 1	Magdeburg	1276	1498		www.physiotherapie-steingasserruescher.de
+23	Dipl. med. S. Brückner			1276	1499
+1	Frank Brückner			1277	1499
+30	Seelenurlaub	Lingnerstraße 1	Magdeburg	1319	1527		www.seelenurlaub.net
+28	Wachstumsort	Lingnerstraße 1	Magdeburg	1319	1527		wachstumsort-magdeburg.de/index.html
+46				1307	1530
+78	Wagenhalle 11 e.V.	Am Cracauer Tor	Magdeburg	1252	1538		wagenhalle11.de
+6	Dr. med. Antje Hummel			1269	1547	0391 88697741		Mo, Mi, Do 8:00–14:00; Di 11:00–17:00; Fr 8:00–12:00
+0	Dr. Padler/Schmidt	Turmschanzenstraße 17	Magdeburg	1286	1550	0391 831065		Mo 8:00–12:00, 16:00–18:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 16:00–18:00, Fr 8:00–12:00, Sa–So zu
+1	Zahnarztpraxis Ines Herrmanns	Oststraße 18	Magdeburg	1349	1577	03918117383		Mo 8:00–14:00, Di 14:00–19:00, Mi–Fr 8:00–12:00, Do 15:00–18:00, Feiertag zu
+40	Interimsstandort Schwimmhalle Olympiastützpunkt Magdeburg	Jerichower Straße	Magdeburg	1322	1628
+46				1341	1632
+40	Nemo	Herrenkrugstraße 150	Magdeburg	1340	1640	0391 818100	www.nemo-magdeburg.de
+47	GETEC-Arena	Berliner Chaussee 32	Magdeburg	1280	1666	0391 593450	www.mvgm.de/de/getec-arena/
+39	SC Magdeburg			1253	1674
+78	Künstlergaragen	Tessenowstraße 5	Magdeburg	1344	1681
+79	Altes Theater am Jerichower Platz	Tessenowstraße 11	Magdeburg	1338	1705		www.altes-theater.info
+0	Dr. med. Wilfried Wodausch			1292	1705			Mo–Fr 8:30–11:30; Di, Do 8:30–11:30, 16:00–18:00
+0	Franz-Josef Kaufhold			1292	1706			Mo, Do 8:00–11:00, 16:00–18:00; Di–Fr 8:00–11:00
+24	Physiotherapie Gerlinde Böttcher			1293	1714			Mo–Do 8:00–24:00, 13:00–18:00; Fr 8:00–12:00
+33	Fitness-Studio "Fitness Star"	Berliner Chaussee 50	Magdeburg	1294	1718		www.fitnessstar-magdeburg.de	Mo–Mi 10:00–22:00; Do 8:00–21:00; Fr 10:00–20:45; Sa, So, Feiertag 10:00–15:00
+1	Jörg Blagowski			1294	1720	0391 8118440		Mo–Fr 8:00–12:00, 14:00–18:30; Sa 10:00–11:00
+45				1293	1728
+22	Fachklinik Alte Ölmühle	Berliner Chaussee 66	Magdeburg	1292	1730	0391 81040	www.fachklinik-alte-oelmuehle.de
+24	Physiotherapie Müller-Lehmann-Müller GbR	Gübser Weg 15a	Magdeburg	1273	1744	0391 8380987	physio-gbr.net	Mo–Do 7:00–20:00; Fr 7:00–18:00
+38,41,46,43	SSV Besiegdas 03 Magdeburg			1261	1798		www.besiegdas.de
+41	Aufbau Empor Ost			1270	1808
+24	Physiotherapie Harenberg			1254	3259	039224 7919
+67	Stadtblick			1421	742
+50				1428	744
+24	Richter	Carl-Krayl-Ring 79	Magdeburg	1420	827	0391 7219721	www.physiotherapie-paularichter.de	Mo–Di 8:00–19:00, Mi 8:00–18:00, Do 8:00–19:00, Fr 8:00–13:00, Sa–So zu
+1	Dr. med. dent. Thilo Schwaar			1390	866	03917215055		Mo 8:00–12:00, 14:00–17:00; Di 13:00–19:00; Mi–Do 8:00–12:00, 14:00–17:00; Fr 8:00–14:00
+4	Dr. med. Jana Hoyer-Schuschke	Stieglitzweg 29	Magdeburg	1390	867	0391 2529216	kinderarztpraxis-hoyer-schuschke.de
+24	Physiotherapie Keikott			1390	869			Mo, Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00
+27	Logopädie im Spechtweg	Spechtweg 17	Magdeburg	1365	898	0177 4941329	www.logopaedie-elias.de
+24	physio aktiv	Neustädter Bierweg 15	Magdeburg	1373	997
+22	Krankenhaus St. Marienstift Magdeburg	Harsdorfer Straße 30	Magdeburg	1374	1004		www.st-marienstift.de
+8		Harsdorfer Straße 17	Magdeburg	1355	1032	039185058700		Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00
+18	Rheumatologe Weimann	Harsdorfer Straße 17	Magdeburg	1356	1032
+8	Dr. med. Jens Kaschub			1365	1076
+29	Podologie am Olvenstedter Platz			1359	1081
+6	Dr. med. Christoph Alexander Henßge			1358	1082	0391 7332067		Mo, Do 13:00–18:00; Di, Mi 8:00–13:00
+6	Dr. med. Steffi Hänel			1357	1082	0391 2589082		Mo, Di, Do 8:00–12:00, Mo, Do 13:00–17:00
+1	Gudrun Ulrich			1355	1082	0391 7391787	www.zahnarztpraxis-ulrich.de	Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–12:00
+3	Dr. med. Uta Krell	Immermannstraße 15	Magdeburg	1353	1088	0391 7317055		Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–13:00
+1	Dr. med. Regina Schwolow und Roland Wolski			1350	1100			Mo, Di, Do 8:00–13:00, 15:00–19:00; Mi, Fr 8:00–13:00
+28	Annett Möwes	Olvenstedter Straße 37	Magdeburg	1362	1108	0391 584 04 93		Nach Vereinbarung
+45				1407	1116
+29	Praxis für Podologie Marion Sklenar	Olvenstedter Straße 52	Magdeburg	1356	1127
+24	Physos	Olvenstedter Straße 52	Magdeburg	1356	1127		physos-md.de
+24	Physiotherapie R. Herpich			1355	1128	0391 7392289		Di–Mi 8:30–16:30; Do 8:30–14:30; Feiertag zu
+1,2	Dr. Manfred W. Held			1354	1128			Mo 7:00–12:00, 13:00–18:00; Di–Do 7:00–12:00, 13:00–17:00; Fr 7:00–12:00
+16	Baldensperger	Robert-Koch-Straße 4	Magdeburg	1406	1129	0391 24497383	facharztpraxis-fuer-kinder-und-jugendpsychiatrie-u.jimdosite.com	Mo 8:00–12:00, 13:00–16:00, Di 8:00–11:00, 13:00–16:00, Mi 8:00–12:00, 13:00–16:00, Do 8:00–10:00, 13:00–16:00, Fr–So zu
+31	ThaiVital Massage	Olvenstedter Straße 52	Magdeburg	1356	1131			Mo–Fr 10:00–18:00; Feiertag zu
+23	Dipl. med. Susanne Held			1355	1133
+29	Medizinische Fußpflege, Podologie			1354	1138			Mo 8:00–15:00; Di 8:00–18:00; Do 8:00–16:00; Fr 9:00–11:00
+80	OLi-Kino Magdeburg	Olvenstedter Straße 25A	Magdeburg	1357	1148	0391 53548622	www.oli-kino.de
+0	Dr. med. Edeltraut Probst			1357	1163			Mo–Fr 8:00–12:00, Mo, Do 16:00–17:30
+10	Dr. med. Renate Wasseroth			1357	1164			Mo–Fr 9:00–12:30, Mo, Do 16:00–18:00
+1	Gerloff	Albert-Vater-Straße 70	Magdeburg	1403	1167	0391 7315771	zahnarztpraxis-gerloff.de	Mo, Di 8:00–15:00; Mi, Do 8:00–18:00; Fr 8:00–12:00
+26	Vogel	Albert-Vater-Straße 70b	Magdeburg	1402	1167	0391 81055315	www.ergotherapie-vogel.de
+86	Jugendclub Hallenhausen	An der Steinkuhle 21	Magdeburg	1417	1196
+86	AWO Treff am Westernplan	Freiherr-vom-Stein-Straße 25	Magdeburg	1381	1198	0391 7318407	awo-kv-magdeburg.de/altenhilfe/awo-offener-treff-am-westernplan/	Mo–Fr 7:30–14:30; Feiertag zu
+31	ThaiVital	Gellertstraße 18	Magdeburg	1371	1200		http://www.thaivital-md.de	Mo–Fr 10:00–18:00, Sa, So zu
+44				1392	1201			Mo–So 8:00–18:00
+23	Checkpoint	Herderstraße 17	Magdeburg	1367	1206	0391 53576969	www.aidshilfesachsenanhaltnord.de/de/checkpoint	Mo, Do 11:00–20:00; Di 9:00–13:00; Feiertag zu; oder nach individueller Vereinbarung (auch an Wochenenden)
+30,25,24	BB-Physio	Gellertstraße 8	Magdeburg	1359	1211	0391 72758242
+23	Schlaflabor	Herderstraße 21	Magdeburg	1368	1211	0391 74477295		Mo–Fr 8:00–13:00
+24	Physio anders	Herderstraße 20	Magdeburg	1365	1214	0391 5067237	http://www.physiotherapie-teubner.de	Mo–Di 7:30–12:30, 14:00–19:00, Mi 7:30–12:30, Do 7:30–12:30, 14:00–19:00, Fr 7:30–12:30, Sa, So zu; Feiertag zu
+1	ZahnSeidel	Freiherr-vom-Stein-Straße 43	Magdeburg	1385	1229	0391 7339863	www.zahnseidel.de	Mo–Fr 8:00–12:00, Mo 12:30–16:30, Di–Mi 13:00–18:00, Do 12:30–17:00
+24	Tino Olschewski und Carmen Zwanzig	Freiherr-vom-Stein-Straße 45	Magdeburg	1385	1231	0391 5067456	http://www.physio-magdeburg-stadtfeld.de	Mo–Do 7:00–17:30; Fr 7:00–12:00
+44				1439	1235
+23	Praxis für Pathologie	Liliencronstraße 6	Magdeburg	1377	1236	0391 7348999	mvzdessau.de/fachbereiche/fachbereiche/pathologie/magdeburg-liliencronstrasse-6
+0	Hausarztpraxis Stadtfeld	Herderstraße 36	Magdeburg	1364	1237	0391 58242600	www.hausarztpraxis-stadtfeld.de	Mo 8:00–12:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–10:00, 15:00–18:00; Fr 8:00–12:00; Sa–So zu; Feiertag zu
+1	Dr. med. Oliver Härtling	Bertha-von-Suttner-Straße 15	Magdeburg	1380	1242	0391 7335316		Mo, Do 7:00–12:00, 15:00–19:00, Di, Fr 8:00–12:00, Mi 7:00–12:00
+3	Klinik des Westens	Bertha-von-Suttner-Straße 5	Magdeburg	1373	1244	0391 7333217	www.tagesklinikdonat.de/klinik.php
+39	Wolfgang-Lakenmacher-Halle	An der Steinkuhle 4	Magdeburg	1430	1253
+46	Beachvolleyballplatz			1382	1318
+39	Sporthalle 1			1389	1328
+39	Sporthalle 2			1388	1338
+36				1386	1348
+24	Team 3	Am Krökentor 9	Magdeburg	1376	1368	0391 59759733	www.team3-magdeburg.de
+1	Dipl.-Stom. Stefan Fiehring	Walther-Rathenau-Straße 57	Magdeburg	1389	1369	0391 6231218
+27	Neils	Richard-Wagner-Straße 4a	Magdeburg	1412	1378		www.logopaedie-magdeburg.de	Mo–Do 8:00–18:00; Feiertag zu
+24	Melahn	Richard-Wagner-Straße 4a	Magdeburg	1413	1378		www.physiotherapie-julia-melahn.de	Mo–Di 8:00–15:00, Mi 8:00–18:00, Do 12:00–20:00, Fr 8:00–15:00, Sa–So zu; Feiertag zu
+27	Wipper	Richard-Wagner-Straße 4a	Magdeburg	1413	1378		logopaedie-wipper.de	Mo–Do 9:00–18:00, Fr 9:00–13:00, Sa–So zu; Feiertag zu
+66	IBA-Shop	Breiter Weg 117a	Magdeburg	1351	1380			Di, Fr 11:00–16:00
+29	Horn	Gutenbergstraße 9	Magdeburg	1431	1381	0391 59687620	podologie-mandy-horn.de
+1	Gemeinschaftspraxis Dr. med. dent. Olga Wölbling und Katharina Wölbling	Breiter Weg 115a	Magdeburg	1355	1382	0391 5618554
+8	Elisabeth Röhrmann	Universitätsplatz 12	Magdeburg	1388	1382		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+23	MSc Ellafi Mohamed	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+8	Somar Ibrahim	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+8	Katharina Franke	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+8	Prof. Dr. med. Jörg Franke	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+23	Dr. med. EK Werner Braunsdorf	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+0	Dr. Caroline Ockert	Universitätsplatz 12	Magdeburg	1388	1383		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+0	Dr. med. Katrin Scheinpflug	Universitätsplatz 12	Magdeburg	1388	1384		www.mvz-klinikum-magdeburg.de/mvz-universitaetsplatz/
+79	Opernhaus	Universitätsplatz 9	Magdeburg	1373	1384	0391 40490490	www.theater-magdeburg.de
+72	Stadtbibliothek Magdeburg	Breiter Weg 109		1369	1385	0391 5404880	www.magdeburg-stadtbibliothek.de	Mo–Fr 10:00–19:00, Sa 10:00–13:00
+73	Konservatorium Georg Philipp Telemann			1367	1386		www.telemann-konservatorium.de	Mo–Fr 13:30–17:00, Mo, Di, Do, Fr 9:00–12:00
+87	in:takt	Breiter Weg 32-34	Magdeburg	1353	1388		intakt-magdeburg.de	Mo 13:00–15:00; Di 17:00–19:00; Do 15:00–17:00
+79	Kabarett "... nach Hengstmanns"	Breiter Weg 37	Magdeburg	1360	1391	0391 4025540	www.hengstmanns.de
+52	Boule-Anlage			1416	1391
+86	Medientreff zone!	Gareisstraße 15	Magdeburg	1397	1394		www.medientreff-zone.de	Mo–Fr 15:00–20:00; Sa 14:00–20:00
+1	Dr. Prescher	Lüneburger Straße 40	Magdeburg	1427	1394	0391 5440117		Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–18:00
+35	Budo Karate Club Magdeburg			1354	1410
+45				1446	1435
+82	Acagamics e.V.	Gustav-Adolf-Straße 15	Magdeburg	1387	1457		acagamics.de
+78	Festung Mark	Hohepfortewall 1	Magdeburg	1375	1461		www.festungmark.com
+72	Universitätsbibliothek			1390	1469		ub.ovgu.de	Mo–Fr 8:00–21:00, Sa 10:00–18:00
+20	Radiologie Tränsberg	Tränsberg 21-23	Magdeburg	1368	1472	0391 5430578	www.roentgenpraxis-traensberg.de	Mo–Do 8:00–18:00, Fr 8:00–15:00
+39	Sportzentrum der OVGU			1398	1478		www.spoz.ovgu.de
+44				1429	1484
+39	Sporthalle 3			1400	1488
+44				1395	1498
+45				1403	1499
+45				1388	1504
+1	Zahnarztpraxis Silke Piasecki	Johann-Gottlob-Nathusius-Ring 5	Magdeburg	1395	1505			Mo 8:00–14:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–13:00
+66,67	Otto-von-Guericke-Museum	Schleinufer 1	Magdeburg	1361	1508	0391 56390980	www.ovgg.ovgu.de/Erleben/Guericke_Zentrum/Lukasklause.html	Mo–Di zu, Mi–Fr 11:00–15:00, Sa–So zu
+78	JoGo – Studibar + Eventspace	Johann-Gottlob-Nathusius-Ring 5	Magdeburg	1396	1509		www.studentenwerk-magdeburg.de/mensen-cafeterien/jogo/
+28	Psychotherapeutische Hochschulambulanz	Wittenberger Straße 21	Magdeburg	1426	1522	0391 6754895	www.hapsy.ovgu.de	Mo 10:00–11:00
+79	Insel Theater	Zollstraße 19	Magdeburg	1352	1547		insel.theater
+46				1433	1549
+49	Kletterpark	Tessenowstraße 5a	Magdeburg	1351	1646		www.kletterpark-magdeburg.de/kletterpark/
+64	Streichelgehege	Herrenkrugstraße	Magdeburg	1354	1649			10:00–18:00
+86	Kulturkombinat Frösi			1406	1732			Öffnungszeiten variabel, siehe Instagram–Profil
+72	Hochschulbibliothek			1411	1735		www.h2.de/hochschule/einrichtungen/bibliothek.html	Mo 9:00–19:00, Sa–So zu; Feiertag zu
+50	Skaterparcours			1357	1739
+44				1409	1742
+39	Sportstätte - Calisthenics	Breitscheidstraße 2		1394	1744	0391 8864384	www.h2.de/hochschule/einrichtungen/sport-und-gesundheitszentrum.html	Immer offen
+49,67	Kletterturm Großer Angerfelsen			1365	1757
+46				1408	1759
+45				1406	1765
+55	Discgolf Elbauenpark			1391	1788
+45				1430	1820
+64	Damwildgehege			1379	1822
+64	Schmetterlingshaus			1405	1823		http://www.magdeburg-tourist.de/index.phtml?La=1&sNavID=115.14&object=tx%7C115.82.1	März–Okt Di–So 10:00–18:00, Nov–Feb Di–So 10:00–16:30; Mo zu
+44				1393	1835
+36				1394	1835
+45				1390	1849
+10,0	Internistische Hausarztpraxis Y. Wilke	Königsborner Straße 59	Biederitz	1365	2398	039292 665040	www.hausarzt-wilke.de
+39	SV Union Heyrothsberge	Königsborner Straße 28	Biederitz	1369	2446		http://www.sv-union-heyrothsberge.com
+44				1400	3386
+46				1399	3389
+86	Stadthalle	Lochower Weg 6	Möckern	1420	4565
+87	Pfadfinderhaus	Lochower Weg 4	Möckern	1400	4590		moeckern.adventist.eu/pfadfinder
+39	Sporthalle Grundschule Alt Olvenstedt			1548	680
+45				1549	681
+46				1527	701
+3	Prof. Dr. med. habil. Hans Donat	Mittelweg 1	Magdeburg	1488	719	0391 7270377
+1	A. Winkler	St.-Josef-Straße 9f	Magdeburg	1523	791	0391 7231078		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+45				1460	795
+44				1539	804
+44				1521	816
+4	Kinderärztliche Gemeinschaftspraxis Fernández Pérez / Staack	Bruno-Taut-Ring 156	Magdeburg	1541	828	0391 7224316	www.kinderaerzte-fernandezperez-staack.com	Mo–Fr 8:00–12:00, Mo 14:00–16:00, Di, Do 14:00–17:00
+0	Martin Scheffler	Johannes-Göderitz-Straße 125	Magdeburg	1512	869	0391 24303310	www.praxis-scheffler.de	Mo 8:00–12:00, 16:00–18:00, Di 8:00–12:00, Mi 8:00–10:00, Do 8:00–12:00, 15:00–17:00, Fr 8:00–11:00; Feiertag zu
+0	GP Föllner / Wiebe	Johannes-Göderitz-Straße 125	Magdeburg	1512	870	0391 7224796		Mo 8:00–12:00, Di 8:00–12:00, 15:00–17:00, Mi 8:00–10:00, Do 8:00–12:00, 15:00–17:00, Fr 8:00–11:00; Feiertag zu
+24	Physiotherapie Holz	Johannes-Göderitz-Straße 124	Magdeburg	1512	872	0391 7225227		Mo–Do 7:00–18:00; Fr 7:00–13:00
+10	Arnold	Johannes-Göderitz-Straße 124	Magdeburg	1512	872	0391 7225354		Mo, Di 8:00–11:00, 14:00–17:30; Mi, Do 8:00–12:00; Fr 8:00–11:00
+26	Ergotherapie Schüller	Johannes-Göderitz-Straße 124	Magdeburg	1513	872	0391 7449616	http://ergotherapie-schueller.de
+0	Michael Herbermann/Helge Meeuw	Johannes-Göderitz-Straße 124	Magdeburg	1512	874	0391 7225210		Mo–Fr 8:00–11:30; Mo, Di, Do 15:30–18:00
+23	Ärztehaus	Johannes-Göderitz-Straße 124	Magdeburg	1512	875
+1	Dr. Poetzsch	Johannes-Göderitz-Straße 124	Magdeburg	1513	877	0391 7225123	www.zahnarzt-poetzsch.de	Mo, Di 8:00–16:00; Mi 8:00–14:00; Do 11:00–18:00; Fr 8:00–12:00
+0	M. Neumann	Johannes-Göderitz-Straße 124	Magdeburg	1512	877	0391 7225202	www.praxis-neumann.de	Mo–Fr 8:00–12:00; Di, Do 16:00–18:00
+86	Kinder- & Jugendtreff MÜHLE	Düppler Mühlenstraße 25	Magdeburg	1475	882		www.spielwagen-magdeburg.de/kinder-und-jugendarbeit/kinder-jugendtreff-muehle	Mo–Do 14:00–20:00; Fr 14:00–22:00
+50				1511	910
+45				1509	912
+1	Dr. Czaika	Olvenstedter Scheid 41	Magdeburg	1498	920	0391 7235337		Mo 8:30–13:00; Di 13:00–18:00; Mi 8:30–13:00; Do 8:30–12:00, 14:00–18:00; Sa, So, Feiertag zu
+45				1548	933
+40	Schwimmhalle Olvenstedt	Johannes-Göderitz-Straße 113	Magdeburg	1533	945		www.magdeburg.de/index.php?ModID=9&object=tx%7c37.6876.1&FID=37.1202.1&NavID=37.605&La=1
+45				1545	948
+40	Erich-Rademacher-Freibad			1530	962	0391 5978891	www.magdeburg.de/index.php?ModID=9&object=tx%7C37.6876.1&FID=37.1270.1&NavID=37.605&La=1
+46				1529	963
+46				1544	972
+17	Urologe Primus	Ostrowskistraße 97	Magdeburg	1505	981	0391 7219821		Mi nach Vereinbarung
+0	Hausärztin Primus	Ostrowskistraße 97	Magdeburg	1503	982	0391 7219821		Mo 8:00–12:00, 16:00–18:00, Di 8:00–12:00, Mi zu, Do 8:00–12:00, 16:00–18:00, Fr 8:00–12:00, Sa–So zu; Feiertag zu
+28	Storch	Holzweg 5	Magdeburg	1474	1085		www.psychotherapie-storch.de	Do 7:30–7:55
+24	Physiotherapie Zimmermann	Holzweg 5	Magdeburg	1474	1087	0391 58447057	www.physiozimmermann.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+0	Seel	Holzweg 3	Magdeburg	1471	1087	0391 74490823		Mo, Do 8:00–12:00, 16:00–18:00; Di, Mi, Fr 8:00–12:00
+45				1537	1146
+46				1534	1146
+86	Nachbarschaftszentrum "Neue Wege"	Othrichstraße 30	Magdeburg	1532	1157	0391 2529229	www.neue-wege-md.de	Mo–Fr 9:00–13:00
+15	Dr. Kukhlenko	Crucigerstraße 25	Magdeburg	1549	1200	0391 255180		Mo zu, Di 8:00–12:00, 15:00–18:00, Mi zu, Do 8:00–12:00, 15:00–18:00, Fr–So zu; Feiertag zu
+24	Reinhardt	Crucigerstraße 25	Magdeburg	1548	1200	0391 2515093		Mo–Do 7:00–18:00, Fr 7:00–13:00; Feiertag zu
+23	Çiplak	Crucigerstraße 25	Magdeburg	1549	1200	0391 56391945	orthozentrum-magdeburg.de/neurochirurgie/	Mo–Di 8:00–12:00, 13:00–16:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–16:00, Fr 8:00–12:00, Sa–So zu; Feiertag zu
+0	Dr. Vogel	Crucigerstraße 25	Magdeburg	1549	1202	0391 2529535		Mo 8:00–13:00, 15:30–18:00, Di–Mi 8:00–13:00, Do 8:00–13:00, 15:30–18:00, Fr 8:00–13:00; Feiertag zu
+1	Neumann	Crucigerstraße 25	Magdeburg	1549	1204	0391 2529325	www.einfach-mehr-biss.de	Mo 12:30–18:00, Di 7:00–15:00, Mi 12:30–18:00, Do 7:00–15:00, Fr 7:00–12:00, Sa–So zu; Feiertag zu
+1	Dammann	Crucigerstraße 25	Magdeburg	1549	1204	0391 2529407		Mo 7:30–12:00, Di 7:30–12:00, 13:00–18:00, Mi 7:30–12:00, Do 7:30–12:00, 13:00–18:00, Fr 7:30–12:00, Sa–So zu; Feiertag zu
+87	KGV Nord-West	Distelweg 17	Magdeburg	1507	1231
+45				1458	1254
+50				1522	1265
+45				1522	1268
+86	KJFE Bauarbeiter	Silberschlagstraße 23	Magdeburg	1522	1273	0391 2523953
+45				1548	1294
+33	McFit	Mittagstraße 9	Magdeburg	1530	1320	0391 5981 370	www.mcfit.com/studio/magdeburg	Immer offen
+86	Villa Wertvoll	Mittagstraße 15a	Magdeburg	1531	1348	0391 562 999 93	www.sunrise-magdeburg.de/projekte/villawertvoll/
+38,34	ISR-MD	Ankerstraße 13	Magdeburg	1541	1357	0391 24489951	isr-md.de/startseite-one.php	Mi 14:00–17:00
+33	Studio 39	Insleber Straße 17	Magdeburg	1479	1383		ems-studio39.de	Mo–Fr 8:00–20:00
+38,75	Tanz- und Sportverein Magdeburg e. V.	Lüneburger Straße 26	Magdeburg	1462	1393	0391 5975 0610	www.tsv-magdeburg.com
+1	Dr. med. A. Helke	Lübecker Straße 126	Magdeburg	1518	1393	03912899239	www.praxis-drhelke.de
+21	Dialysezentrum Diamant	Alte Diamant Brauerei 2	Magdeburg	1520	1407	0391 2556620	dialyse-diamant.de/leistungsspektrum/dialyse	Mo, Mi, Fr 6:00–20:00, Di, Do, Sa 6:00–14:00, So zu
+21	Gemeinschaftspraxis Diamant	Alte Diamant Brauerei 1	Magdeburg	1517	1408	0391 66277690	dialyse-diamant.de/praxis-magdeburg	Mo, Mi 9:00–12:00, 14:00–17:00, Di, Do, Fr 9:00–12:00; Feiertag zu
+38	Bewegungswerkstatt	Alte Diamant Brauerei 6	Magdeburg	1518	1415		www.bewegungswerkstatt-magdeburg.de
+26	Sachtleben	Alte Diamant Brauerei 6	Magdeburg	1519	1416		www.is-ergotherapie.de
+44				1462	1419
+27	Michèles HerzensSprache	Agnetenstraße 10	Magdeburg	1471	1426		www.michelesherzenssprache-praxis.de	Mo–Di 8:00–15:00, Mi–Do 8:00–18:00, Fr 8:00–13:00
+38,75	Tanzklub Blau-Silber	Gröperstraße 18c	Magdeburg	1521	1429		magdeburg-tanzt.de
+1	Wahl	Agnetenstraße 11	Magdeburg	1470	1432	0391 5611697	www.zap-wahl.de	Mo 8:30–12:30, 13:30–17:00, Di 8:30–13:30, Mi 8:30–12:30, 13:30–17:00, Do 10:30–12:30, 13:30–17:00, Fr 8:30–13:00; Feiertag zu
+49	Abenteuerland Magdeburg	Mittagstraße 32a	Magdeburg	1547	1432		alm-md.de	Do 15:00–18:00, Fr 15:00–20:00, Sa 10:00–15:00
+44				1548	1433
+18	Gerigk	Agnetenstraße 12	Magdeburg	1471	1434	0391 58241180		Mo 8:00–13:00, 14:00–17:00, Di–Do 8:00–14:00; Feiertag zu
+0,11	Dr. med. Sven Grasse	Agnetenstraße 12	Magdeburg	1472	1434	0391 5611698		Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+24	physioMD	Agnetenstraße 24a	Magdeburg	1479	1436	0391 5410067	www.physiotherapie-magdeburg.com	Mo–Do 9:00–11:00, Mo–Di 13:00–15:00, Do 14:00–16:00, Fr 10:00–13:00; Feiertag zu
+30	Dipl.-Med. M. Pilipcuk	Agnetenstraße 24	Magdeburg	1477	1441	0391 2585816		Sprechstunde nach Vereinbarung
+0	Dipl.-Med. Nadja Pilipcuk	Agnetenstraße 24	Magdeburg	1478	1441	0391 5611700		Mo–Fr 8:00–12:00, Mo 15:00–17:30, Do 14:30–17:00; Feiertag zu
+26	Ergotherapie Schollmeyer	Agnetenstraße 24	Magdeburg	1478	1442	0391 55567840	www.ergotherapie-schollmeyer.de	Mo–Fr 8:00–18:00; Feiertag zu
+44				1465	1442
+45				1465	1443
+38,47	HSV Magdeburg	Nachtweide 95	Magdeburg	1548	1447		www.hsv-magdeburg.de
+28	Dipl.-Psych. Klein	Sieverstorstraße 56	Magdeburg	1483	1456	0391 56283634
+28	Dipl.-Psych. Trautewig	Sieverstorstraße 56	Magdeburg	1482	1456	0391 5355893
+28	Susanne Mensing	Sieverstorstraße 1	Magdeburg	1475	1459	0391 503 884 39	http://www.susanne-mensing.de	Termin nach Vereinbarung
+66	MWG-Museumswohnung	Hohepfortestraße 61	Magdeburg	1452	1476		www.mwg-wohnen.de/kontakt/mwg-museumswohnung	So 14:00–16:00
+39	Sporthalle der dreisprachigen Internationalen Grundschule Magdeburg			1452	1495
+44				1469	1517
+44				1491	1544
+45	Bolzplatz Gardeleger Straße			1507	1551
+45				1500	1567
+66	Bahnmuseum der Magdeburger Eisenbahnfreunde e.V.			1504	1609			Immer offen
+87	Vereinswerkstatt	Niels-Bohr-Straße 51	Magdeburg	1510	1610		www.mebf.de
+66	Schiffsmuseum Handelshafen			1484	1622
+39	Life			1478	1792
+56	Reitclub Herrenkrug	An den Rennwiesen 4	Magdeburg	1499	1819	0391 8380796	www.reitclub-herrenkrug.de
+55	Golfclub Magdeburg	Herrenkrug 4	Magdeburg	1506	1866		www.golfclub-magdeburg.de
+46				1540	2096
+6	Dipl.-Med. Hentschel	Ruthenstraße 5	Biederitz	1533	2154	039292 27246
+39	Ehlesporthalle Biederitz	Schillerstraße 1B	Biederitz	1532	2213		www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=144710
+41	Schulsportplatz Biederitz			1521	2217
+0	Kilimann			1471	3291	039225 266
+40	Freibad Ziepel	Thälmannstraße 30	Möckern	1461	3693	039224 243	www.moeckern-flaeming.de/verzeichnis/objekt.php?mandat=16168	1. Jun–31. Aug 13:00–20:00; 1. Jun–31. Aug Schulferien 10:00–20:00
+56	Reiterhof Besecke	Dorfstraße 4	Möckern	1477	3694
+40	Freibad Möckern			1538	4550		www.moeckern-flaeming.de/verzeichnis/objekt.php?mandat=22371
+72	Bibliothek Möckern	Hohenziatzer Weg 9	Möckern	1522	4571	039221 5093	www.moeckern-flaeming.de/verzeichnis/objekt.php?mandat=74974	Di 15:00–17:00; Do 14:00–18:00
+15	Dr. Mai	Bördeachtel 8	Magdeburg	1602	653	0391 74493514
+28	Klein	Bördeachtel 8	Magdeburg	1601	655	0391 72714760		Mo–Di 7:30–7:55, 12:00–12:50, Mi–Do 7:30–7:55, Fr zu
+86	Kulturscheune Olvenstedt			1566	659
+1	Seliger	Helmstedter Chaussee 16	Magdeburg	1557	678	0391 7270312		Mo 8:00–13:00, 14:00–18:00, Di 13:00–18:00, Mi 8:00–12:00, Do 8:00–15:30, Fr–So zu
+6	Augenarztpraxis Dr. med. Kathleen Nicolaus	Friedrich-Engels-Straße 2	Magdeburg	1559	740	0391 7225126	augenpraxis-nicolaus.de	Mo 10:00–12:00, 13:00–17:00; Di, Do 8:00–14:00; Mi 8:00–13:00; Fr 8:00–12:00; Feiertag zu
+3	Frauenärztin Leila Abushakhmanova	Friedrich-Engels-Straße 2	Magdeburg	1560	740	0391 7215546		Mo, Di 8:00–14:00; Mi, Fr 8:00–13:00; Do 12:00–18:00; Feiertag zu
+4	Dr. Karstedt	Birkenallee 34	Magdeburg	1582	811	0391 7347356		Mo 8:00–12:00, Di 8:00–12:00, 14:30–17:30, Mi 8:00–12:00, Do 8:00–12:00, 14:30–17:30, Fr 8:00–12:00; Feiertag zu
+16	Gebäude C			1570	816
+45				1569	816
+22	Klinikum Magdeburg	Birkenallee 34	Magdeburg	1578	818		www.klinikum-magdeburg.de
+45				1568	918
+69	SkyFly			1615	1036	0391 24466772	skyfly-magdeburg.de	Mo–Di zu, Mi–Fr 14:00–19:00, Sa 9:30–19:00, So 9:30–18:00; Feiertag 9:30–19:00
+1	Hellmuth	Olvenstedter Graseweg 37	Magdeburg	1608	1051	0391 2529326	zahnarztpraxis-hellmuth.de	Mo 7:30–11:00, 14:00–18:00; Di 10:00–12:00; Mi 7:30–11:00, 14:00–18:00; Do 14:00–15:30; Sa, So, Feiertag zu
+72	Stadtteilbibliothek Flora-Park	Olvenstedter Graseweg 37	Magdeburg	1599	1052	0391 7219550	stadtbibliothek.magdeburg.de/Bibliotheken/Flora-Park	Mo, Di, Do, Fr 10:00–18:00; Sa 10:00–16:00; Mi, So, Feiertag zu
+33	Sportzimmer	Olvenstedter Graseweg 37	Magdeburg	1610	1068		sport-zimmer.com	Mo–So 6:00–0:00
+44				1567	1084
+36				1566	1084
+45				1567	1086
+61	Zur Heimatliebe	Bittkauer Weg 5	Magdeburg	1633	1156	0391 54416988	gaststaette-zur-heimatliebe.eatbu.com/?lang=de	Mo–Mi zu, Do–Fr 17:00–22:00, Sa–So zu
+44				1574	1158
+87	Vereinshaus Zur Heimatliebe	Bittkauer Weg 7	Magdeburg	1634	1159
+24	Physiotherapie Hahne/Hackfurth	Meseberger Weg 24	Magdeburg	1642	1160	0391 5555475		Mo–Do 7:00–12:00, 13:00–18:00, Fr 7:00–12:00, Sa–So zu; Feiertag zu
+45				1573	1160
+17	Dr. Bernoth	Rollestraße 29	Magdeburg	1559	1171	0391 2541504		Mo 8:00–12:00, 13:30–16:00; Di 8:00–12:00, 15:00–18:00; Mi, Do 8:00–12:00; Fr 7:00–12:00; Sa, So, Feiertag zu
+0	Dipl.-Med. Odon	Rollestraße 29	Magdeburg	1558	1174	0391 2512115		Mo 8:15–12:30, 15:00–17:00, Di 8:15–11:00, Mi 8:15–12:30, Do 8:15–12:30, 16:00–18:00, Fr 8:15–12:30; Feiertag zu
+1	Dr. Hentschel	Rollestraße 23	Magdeburg	1560	1198	0391 2529461	kieferchirurgie-hentschel.de	Mo–Fr 8:00–9:00; Sa, So, Feiertag zu
+0	Praxis Neustädter Feld	Uchtdorfer Weg 26	Magdeburg	1645	1202	0391 2513876	www.xn--praxis-neustdter-feld-h2b.de	Mo 8:00–12:00, 16:00–19:00; Di, Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+45				1573	1210
+45				1580	1222
+53	Kegelbahn	Milchweg 45	Magdeburg	1618	1246		http://www.stahl-md.de	Mo 10:00–15:00, Mi 12:00–14:30
+29	Kosmetiksalon Avantgarde	Milchweg 33	Magdeburg	1649	1258	0391 2543689	kosmetiksalon-avantgarde.de	Mo–Fr 8:00–16:00
+49	Blocschmiede	Lübecker Straße 53-63	Magdeburg	1627	1283	0391 50549709	www.blocschmiede-boulderhalle.de	Mo–So 10:00–22:00
+45				1554	1310
+86	KJH Knast	Umfassungsstraße 77	Magdeburg	1551	1314
+78	Kulturzentrum Moritzhof	Moritzplatz 1	Magdeburg	1559	1325	0391 2578932	moritzhof-magdeburg.de
+44				1584	1327
+80	Studiokino Magdeburg	Moritzplatz 1 a	Magdeburg	1557	1329	0391 2564950	http://www.studiokino.com
+39	Frauensportstudio Mona Lisa			1559	1335
+0	Dr.Riegel	Lübecker Straße 32	Magdeburg	1587	1337	0391 2523666	www.hausarztpraxis-neue-neustadt.de	Mo–Fr 7:30–12:00, Di 15:00–17:00, Do 16:00–18:00
+19,8	Dr.Arbter	Lübecker Straße 32	Magdeburg	1585	1338	0391 2527140	orthospine-md.de	Mo 7:30–16:00, Di 7:30–17:00, Mi 7:30–12:00, Do 7:30–16:00, Fr 7:30–11:00
+5	Dr. Wesarg	Lübecker Straße 32	Magdeburg	1589	1338	0391 2523629		Mo–Do 7:30–11:00, Mo 14:30–18:00, Do 14:30–17:00; Fr–So zu
+4	Dr. Huidu	Lübecker Straße 32	Magdeburg	1586	1340	0391 2515166		Mo 8:00–12:00, 14:00–16:30, Di–Mi 8:00–12:30, Do 8:00–12:00, 16:00–18:00, Fr 8:00–12:00
+3	Anja Hohenstein	Moritzstraße 7	Magdeburg	1554	1346	0391 2523660	www.mvz-klinikum-magdeburg.de/mvz-moritzstrasse/
+3	Dr. med. Ch. Fritzsche Frauenärztin - Zytologisches Labor	Moritzstraße 7	Magdeburg	1554	1346			Mo 8:00–12:00, 13:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+0	Dipl.-Med. Regina Nyári	Moritzstraße 7	Magdeburg	1554	1347	0391 2523401	praxis-nyari.de	Mo–Do 8:00–12:00; Di, Fr 13:00–17:00
+29	Med. Fußpflege	Lübecker Straße 90 A	Magdeburg	1619	1347
+0	Dipl.-Med. Hartmut Knebel	Moritzstraße 7	Magdeburg	1554	1348			Mo, Do 13:00–18:00; Di, Fr 8:00–12:00; Mi 14:00–18:00
+1	Petereit	Lübecker Straße 90 A	Magdeburg	1618	1349	0391 2520974	zahnaerzte-petereit.de	Mo–Di 7:00–19:00, Mi 7:00–14:30, Do 7:00–19:00, Fr 7:00–13:00, Sa–So zu
+0	Dr. Seidel	Lübecker Straße 23a	Magdeburg	1567	1355	0391 2528614		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+24	SG Physiotherapie			1607	1355
+1	Becker	Lübecker Straße 103	Magdeburg	1593	1358	0391 2582946	www.praxisbecker.com	Mo 8:00–12:00, 15:00–18:00, Di 8:00–12:00, 13:00–18:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–18:00, Fr 8:00–12:00, Sa–So zu
+11	Dr. Hofmeister	Lübecker Straße 23	Magdeburg	1565	1360	0391 2523644	www.kardiologie-hofmeister.de/start.html	Mo 7:30–12:00, 14:00–16:00; Di 7:30–12:00, 14:30–17:00; Mi 7:30–12:00; Do 7:30–12:00, 14:30–17:00; Fr–So zu
+28	Matei	Lübecker Straße 23	Magdeburg	1564	1360	0391 60754913		Mo–Di 8:30–9:00, Mi 12:30–13:00, Do 8:30–9:00, Fr 11:00–12:00
+39	Wing-Tzun	Lübecker Straße 92	Magdeburg	1616	1360		wingtzun.de/magdeburg/
+24	schönherr	Lübecker Straße 103	Magdeburg	1594	1360	0391 55556769	schoenherr-physiotherapie.de	Mo–Di 8:00–18:00, Mi 8:00–14:00, Do 8:00–18:00, Fr 8:00–13:00, Sa–So zu
+61	Deutsche's Eck	Lübecker Straße 24	Magdeburg	1570	1360			Mo–So 11:00–0:00
+26	Schediwy	Lübecker Straße 24	Magdeburg	1568	1360	0391 2887790	www.ergotherapie-magdeburg.de	Mo 8:00–15:00, Di zu, Mi–Do 8:00–15:00, Fr–So zu
+33	Fitnessland	Lübecker Straße 105	Magdeburg	1588	1360	0391 99000044	fitnessland.de/magdeburg/	Mo–Fr 6:00–22:00, Sa–So 8:00–20:00; Feiertag 10:00–18:00
+27	Dialogo	Lübecker Straße 23	Magdeburg	1565	1361	0391 59810665	www.dialogo-magdeburg.de	Mo–Do 8:00–18:00, Fr 8:00–12:00
+1	Schwarz	Lübecker Straße 23	Magdeburg	1564	1361	0391 2899488		Mo 12:00–18:00, Di 8:00–12:00, Do 12:00–18:00, Fr 8:00–12:00, Mi zu
+33	CrossFit	Lübecker Straße 92	Magdeburg	1617	1361		www.crossfit108.com
+0	Dr. Knauer	Lübecker Straße 23	Magdeburg	1563	1361	0391 2523933		Mo 8:00–12:00, Di 8:00–12:00, 14:00–17:00, Mi 8:00–10:00, Do–Fr 8:00–12:00
+16	Nedelchev	Lübecker Straße 23	Magdeburg	1562	1361	0391 2523637		Mo 8:00–16:00, Di 8:00–15:00; Mi 8:00–12:00; Do 8:00–14:00
+14	Diabeteszentrum	Lübecker Straße 105	Magdeburg	1587	1361	0391 25199642	diab-z.de	Mo 8:00–12:00, 15:00–18:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00, Sa–So zu
+10	Dr. Schulz	Lübecker Straße 105	Magdeburg	1586	1362	0391 2523641		Mo–Fr 8:00–12:30, Di 15:00–18:00, Sa–So zu
+7	HNO-G.-Praxis	Lübecker Straße 105	Magdeburg	1586	1362	0391 2514730	hno-magdeburg-neustadt.de	Mo 8:00–12:00, 14:00–18:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 14:00–18:00, Fr 8:00–12:00, Sa–So zu
+1	Zahnärztliche Gemeinschaftspraxis Dr. med. Andreas Krause, Zahnärztin Kathrin Wischer			1561	1362	0391 2513513		Mo 7:30–13:00; Di 7:30–19:00; Mi 14:00–18:00; Do 7:30–16:00; Fr 7:30–12:00
+14,0	Dr. Fischer	Lübecker Straße 105	Magdeburg	1585	1363	0391 2523643	www.ihre-arztpraxis-fischer.de	Mo 8:00–12:00, Di 8:00–12:00, 14:00–17:00, Mi 8:00–12:00, Do 8:00–14:00, Fr 8:00–12:00, Sa–So zu
+1	MKG Holst	Lübecker Straße 108	Magdeburg	1580	1364	0391 25444688	mkg-md.de	Mo–Di 8:00–18:00, Mi 8:00–14:00, Do 8:00–18:00, Fr 8:00–14:00, Sa–So zu
+87	fotoclub magdeburg 07	Zielitzer Straße 18	Magdeburg	1621	1366	0391 73659073	www.fotozentrum-magdeburg.de/FC3_M/
+3	Natalija Richter			1570	1366	0391 2524180
+61	Bistro alibi	Fabrikenstraße 16	Magdeburg	1586	1367			Mo 16:00–22:00, Di zu, Mi–Do 16:00–22:00, Fr–Sa 16:00–0:00, So zu
+1	Zahnarztpraxis Jan Michael			1550	1374	03912515351		Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di, Fr 8:00–12:00
+1	Zahnarztpraxis Claudia und Jörg Lüdecke	Nicolaiplatz 1	Magdeburg	1552	1374	0391 2529743	http://www.zahnarztpraxis-luedecke.de	Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00, 14:00–18:00; Do 8:00–12:00, 13:00–18:00; Fr 8:00–13:00
+44				1610	1374
+38,41,47,44,48	TuS 1860 Magdeburg-Neustadt	Zielitzer Straße 28	Magdeburg	1641	1377	0391 2529194	www.tus-1860-magdeburg.de
+34,33	Balancezentrum Yogama	Nicolaistraße 5	Magdeburg	1565	1384		www.balancezentrum-yogama.de
+24	MKB Physiotherapie	Fabrikenstraße 9	Magdeburg	1589	1386	0800 3552266	mkb-physio.de/magdeburg/
+46				1644	1388
+35	TA WingTsun	Heinrichstraße 24	Magdeburg	1601	1392		tawingtsun.de/standorte/magdeburg/	Di, Do 15:15–19:30
+26	Ergotherapie Zenrum			1563	1408
+24	Physiotherapie Steffi Krebs			1574	1415
+46				1550	1434
+75	Ballettschule Semenchukov	Nachtweide 44	Magdeburg	1576	1440		http://ballettschule-semenchukov.de	Mo–Fr 14:30–21:30, Sa 10:00–14:00, So zu
+23	BG prevent	Nachtweide 82	Magdeburg	1571	1448	0391 6109450	bg-prevent.de/standorte/gesundheitszentrum-magdeburg	Mo–Do 7:00–12:30, 13:00–15:00, Fr 7:00–13:00, Sa–So zu
+44				1583	1451
+45				1582	1459
+30	SOLEĀ	Schöppensteg 9	Magdeburg	1632	1467		www.jennasana-yoga.de
+0	Arztpraxis am Zoo	Schöppensteg 9	Magdeburg	1633	1468	0391 79290210	http://www.arztpraxis-am-zoo.de	Mo 8:00–12:00, 14:00–17:00, Di 8:00–12:00, Mi 8:00–10:00, Do–Fr 8:00–12:00, Sa–So zu
+24	Praxis für Gesundheit	Schöppensteg 9	Magdeburg	1633	1469	0391 7265802		Mo 8:00–16:00, Di 10:00–18:00, Mi 8:00–16:00, Do 10:00–18:00, Fr 8:00–13:00, Sa–So zu
+29	Podologie	Schöppensteg 10	Magdeburg	1634	1470	0391 2448911		Mo–Do 8:00–18:00, Fr–So zu
+1	Dr. Joppich	Schöppensteg 10	Magdeburg	1634	1471	0391 2540341	http://zahnarzt-joppich.de	Mo 8:00–12:00, 15:00–18:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00, Sa–So zu
+31	SP ThaiMassage	Am Polderdeich 55	Magdeburg	1635	1476		www.klick-it.de/anbieter/sp-thaimassage/	Mo–Fr 10:00–18:00
+49	Seilgarten Magdeburg	Schöppensteg 16	Magdeburg	1647	1492		www.seilgarten-magdeburg.de	Nach Vereinbarung
+44				1646	1501
+36				1648	1501
+45				1647	1502
+57	Bundesstützpunkt Rudern	Industriestraße 1	Magdeburg	1584	1704
+24	Wiedon – Die Physiotherapie	Breite Straße 34A	Biederitz	1585	2159	039292 590027	www.wiedon-die-physiotherapie.de
+44				1578	2161
+0	Gerhard Matte	Bahnhofstraße 23		1580	2166		www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=72881
+0	Ulrike Steinmetz	Woltersdorfer Straße 55		1591	2167		www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=150593
+1	Zahnarztpraxis Manuela Ullrich	Bahnhofstraße 12	Biederitz	1551	2168	039292 2024
+24	Physiotherapie Hegmann	Friedhofstraße 18	Biederitz	1594	2190	039292 28441		Mo 8:00–13:00, 15:00–18:00; Di 8:00–13:00; Mi 8:00–13:00, 15:00–18:00; Do 8:00–13:00; Fr 8:00–12:00
+0	Dipl.-Med. Bader-Hoffmann	Karl-Marx-Straße 26	Biederitz	1613	2222	039292 26111		Mo 8:00–12:00; Di 14:00–18:00; Mi 8:00–12:00; Do 14:00–18:00; Fr 8:00–12:00
+1	Oralchirurgie Richard Janich	Karl-Marx-Straße 26	Biederitz	1613	2223	039292 27364	www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=73765
+3	Karolina Thormann	Karl-Marx-Straße 26	Biederitz	1613	2225	039292 28200	www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=72761
+31	PATTRA Thai Massage	Karl-Marx-Straße 26	Biederitz	1611	2226	039292 67773	www.ergo-biederitz.de
+26	Praxisgemeinschaft "Die Ergotherapeuten"			1612	2226
+27	Praxis für Logopädie Hesse	Karl-Marx-Straße 26	Biederitz	1612	2226	039292 672080	xn--logopdie-hesse-9hb.de
+24	A. Unbescheidt			1604	2227			Mo 8:00–13:00, 14:00–16:00; Di, Do 10:00–13:00, 14:00–18:00; Fr 8:00–13:00
+29	Nicole Jörger	Karl-Marx-Straße 1	Biederitz	1604	2227
+72	Regenbogenbibliothek	Gerwischer Straße 3B	Biederitz	1610	2239	039292 679355	biederitzer-rb.jimdofree.com/regenbogenbibliothek/	Di 10:00–12:00, 15:00–18:00; Do 14:00–17:00; Fr 10:00–12:00
+86	Bürgerhaus Woltersdorf	Königsborner Straße 10	Biederitz	1553	2737
+22	Maßregelvollzug Uchtspringe Außenstelle Lochow	Lochow 3	Möckern	1563	4927	039221 6470
+39	Traktor 06 Hohenwarsleben e.V.			1742	28
+46				1733	1172
+39	Vereinssportanlage MLV Einheit			1731	1178		www.magdeburg-tourist.de/index.php?ModID=9&object=tx%7C37.6876.1&FID=37.1324.1&NavID=37.661
+46				1718	1181
+44				1720	1183
+44				1673	1184
+38	Magdeburger Leichtathletik Verein Einheit e. V.	Neuer Sülzeweg 72	Magdeburg	1734	1190	03912581220	www.mlv-einheit.de
+45				1650	1234
+86	Don Bosco	Milchweg 27	Magdeburg	1651	1237	0391 2527516	www.donboscozentrum-magdeburg.de	Mo–Fr 14:00–19:30; Sa 16:00–20:00
+10	Dr. Brandt	Johannes-R.-Becher-Straße 42	Magdeburg	1674	1238	0391 2523792	praxis-dr-brandt.com	Mo 8:00–12:00, 14:00–18:00, Di 8:00–12:00, Mi 8:00–13:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–11:00; Feiertag zu
+1	Zahnfee Magdeburg	Johannes-R.-Becher-Straße 42	Magdeburg	1675	1238	0391 2899356	www.zahnfee-magdeburg.de	Mo 7:00–9:00, 13:00–17:00, Di 13:00–19:00, Mi–Do 7:00–9:00, 13:00–17:00, Fr 7:00–12:00; Feiertag zu
+3	Welz	Johannes-R.-Becher-Straße 42	Magdeburg	1674	1239	0391 2523819		Mo 8:00–13:00, Di 10:00–14:00, 15:00–19:30, Mi 8:00–13:00, Do 8:00–12:00, 14:00–17:00, Fr 8:00–13:00; Feiertag zu
+10	Ende	Johannes-R.-Becher-Straße 42	Magdeburg	1675	1239	0391 2522739		Mo 8:00–12:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–10:00; Do, Fr 8:00–12:00
+24	GP Physiotherapie	Johannes-R.-Becher-Straße 42	Magdeburg	1675	1240	0391 2522751	www.praxis-md.de	Mo 8:00–12:00, 12:30–17:30, Di 8:00–14:30, Mi–Do 8:00–12:00, 12:30–17:30, Fr 8:00–12:30; Feiertag zu
+10	Dr. Christine Kessler	Hanns-Eisler-Platz 11	Magdeburg	1692	1251	0391 54414540		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–10:00, 14:00–16:00; Do, Fr 8:00–12:00
+1	P. Weidenmüller	Hanns-Eisler-Platz 11	Magdeburg	1692	1252	0391 2522743		Mo 7:30–16:30; Di 10:00–17:00; Mi 7:30–11:30; Do 9:00–17:00; Fr 7:30–11:30
+7	Dr.Hädicke	Ebendorfer Chaussee 49	Magdeburg	1661	1253	0391 2514610	hno-haedicke.de	Mo 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+87	Christliche Pfadfinder Royal Rangers, Stammposten RR-225 Magdeburg			1684	1253
+44				1672	1253
+4	Ciubotaru	Ebendorfer Chaussee 49	Magdeburg	1661	1254	0391 72659733		Mo 8:00–11:00; Di–Mi 10:00–11:30; Do 9:00–10:30; Fr 10:00–11:30
+4	Süna Gertz	Hanns-Eisler-Platz 11	Magdeburg	1692	1254	0391 2522737		Mo–Do 8:00–12:00, Di, Do 16:00–18:00
+28	Zeiler	Ebendorfer Chaussee 49	Magdeburg	1660	1255	0391 81908001		Do 12:15–13:00
+23	Gemeinschaftspraxis für Anästhesie	Ebendorfer Chaussee 49	Magdeburg	1661	1255	0391 2524134	narkosen-magdeburg.de
+29	Praxis für Podologie	Ebendorfer Chaussee 47	Magdeburg	1660	1257	0391 24307369		Mo–Di 8:00–15:00, Mi 12:00–18:00, Do 8:00–15:00
+6	Dr.Becker/Nowak	Ebendorfer Chaussee 47	Magdeburg	1661	1259	0391 24466870		Mo 15:00–18:00, Di 8:00–13:00, 14:00–18:00, Mi 8:00–13:00, Do 8:00–13:00, 14:00–18:00, Fr 8:00–12:00, Sa–So zu
+27	Völker	Ebendorfer Chaussee 45	Magdeburg	1660	1262	0391 69678686
+1	D. Bartelmann-Bodsch	Ebendorfer Chaussee 43	Magdeburg	1660	1266	0391 2515172	http://zahnarztpraxis-bartelmann-bodsch.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00; Mi 12:00–18:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+75	Tanzschule Diefert	Albert-Schweitzer-Straße 16	Magdeburg	1695	1281	0391 6111142	www.tanzschule-diefert.de	Mo–So 9:00–16:00
+40	Schwimmhalle Nord	Albert-Schweitzer-Straße 1	Magdeburg	1696	1289	0391 2537980	www.magdeburg.de/index.php?ModID=9&object=tx%7c37.6876.1&FID=37.1201.1&NavID=37.605&La=1
+45				1720	1292
+15	Dr. Geginat	Dr.-Grosz-Straße 1	Magdeburg	1700	1293	0391 59804915		Mo 8:30–12:30, 14:30–17:30, Di 8:30–12:30, Mi 8:00–12:30, Do 8:30–12:30, 14:30–17:30, Fr 8:00–12:30
+4	MVZ Dr.-Grosz-Straße	Dr.-Grosz-Straße 1	Magdeburg	1700	1294	0391 28866850	www.mvz-klinikum-magdeburg.de/mvz-dr-grosz-strasse/	Mo–Do 8:00–12:00, Di, Do 14:00–17:00, Fr 8:00–11:00
+29	Gohlke	Dr.-Grosz-Straße 1	Magdeburg	1701	1294	0391 54497250	podologie-gohlke.de	Mo 8:00–12:30, 14:30–19:00, Di 8:00–16:00, Mi 8:00–12:30, 14:30–19:00, Fr 8:00–14:00
+1	MR Boese	Dr.-Grosz-Straße 1	Magdeburg	1699	1294	0391 2527642		Mo 9:00–11:30, 13:00–16:00, Di 8:00–11:30, 13:00–14:00, Mi 9:00–11:30, Do 9:00–11:30, 13:00–16:00, Fr 8:00–10:30
+8	Dr. Leber	Dr.-Grosz-Straße 7	Magdeburg	1710	1294	0391 2531344	praxis-leber.de	Mo 8:00–12:00, 14:00–17:00, Di 8:00–12:00, 14:00–16:00, Mi 8:00–13:00, Do 8:00–15:00, Sa–So zu; Feiertag zu
+26	Schollmeyer	Dr.-Grosz-Straße 1	Magdeburg	1698	1294	0391 5555773	www.ergotherapie-schollmeyer.de	Mo–Fr 8:00–18:00
+8	Dr. Böttcher	Dr.-Grosz-Straße 7	Magdeburg	1708	1295	0391 2533408	www.orthopaedie-praxis-magdeburg.de	Mo 8:00–12:00, 14:00–17:00, Di–Mi 8:00–14:00, Do 8:00–12:00, 14:00–17:00, Sa–So zu; Feiertag zu
+0	Dr. Schliephacke	Salvador-Allende-Straße 38	Magdeburg	1694	1296	0391 2516620		Mo–Fr 8:00–12:00, Do 15:00–17:00
+27	Logopädie Nord	Dr.-Grosz-Straße 2	Magdeburg	1701	1297	0391 2446105		Mo–Do 8:00–18:00, Fr 8:00–12:00, Sa–So zu; Feiertag zu
+0	Dr. Sciacca	Dr.-Grosz-Straße 2	Magdeburg	1698	1298	0391 81055250		Mo–Fr 7:00–15:00, Sa–So zu; Feiertag zu
+29	Neppe	Dr.-Grosz-Straße 2	Magdeburg	1700	1298	0391 2581363	www.magdeburg.de/index.php?ModID=9&FID=312.1335.1&object=tx%2C698.8841	Mo 8:00–18:00, Di 8:00–16:00, Mi 8:00–18:00, Do 8:00–16:00, Sa–So zu
+24	Ohlenburg	Dr.-Grosz-Straße 2	Magdeburg	1701	1298	0391 2512574		Mo 7:00–12:00, 13:00–18:00, Di 7:00–15:00, Mi–Do 7:00–12:00, 13:00–18:00, Fr 7:00–12:00, Sa–So zu; Feiertag zu
+7	Höhlein	Dr.-Grosz-Straße 2	Magdeburg	1698	1299	0391 59804922	tattoolos.com/tattooentfernung-magdeburg-sina-hoehlein/	Mo 8:00–12:00, 14:00–18:00, Di 8:00–12:30, 13:00–16:00, Mi–Do 8:00–12:30, 13:00–14:30, Fr–So zu; Feiertag zu
+3	Dr. Mohrenweiser	Salvador-Allende-Straße 38	Magdeburg	1695	1299	0391 2531595		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00
+0	Trimpert	Salvador-Allende-Straße 38	Magdeburg	1694	1299	0391 2530894		Mo–Fr 8:00–12:00, Di 16:00–18:00
+24	Arnold	Dr.-Grosz-Straße 3	Magdeburg	1696	1303	0391 2582929	www.physiotherapie-arnold.de	Mo, Mi 7:30–11:00, 13:00–18:00, Di, Do 7:30–15:00, Fr 7:30–12:00
+26	Herzog	Lübecker Straße 71	Magdeburg	1659	1336	0391 59848171	www.ergotherapie-herzog.de	Mo–Do 8:00–18:00, Fr 8:00–13:00, Sa–So zu
+31	Amita	Lübecker Straße 71	Magdeburg	1658	1337		amita-thaimassage-magdeburg.simdif.com	Mo–Fr 9:00–17:00, Sa–So zu
+28	Inneres Wohlsein	Lübecker Straße 71	Magdeburg	1659	1337		www.innereswohlsein.de	Nach Vereinbarung
+24	Schuster	Lübecker Straße 71	Magdeburg	1658	1337	0391 2888654		Mo 7:00–15:30, Di 8:00–18:30, Mi 7:00–15:30, Do 8:00–18:30, Fr 7:00–12:30, Sa–So zu
+33	Sport & Gesundheitsclub	Lübecker Straße 75	Magdeburg	1650	1338	0391 2524640	sport-und-gesundheitsclub.de	Mo–Fr 8:00–18:00
+34,33	Yogasanas	Klosterwuhne 4	Magdeburg	1659	1342		yogasanas.de
+75	Square Dance Club Magdeburg			1688	1359		www.squaredance-magdeburg.de	Di 19:00–21:00
+86	Stadtteiltreff "OASE"	Pablo-Neruda-Straße 11	Magdeburg	1686	1359		www.neustaedtersee.de/stadtteiltreff-oase/	Di 9:00–12:00, 14:00–18:00; Do 9:00–12:00
+54	Africambo Golf			1692	1412
+64	Zoo Magdeburg	Zooallee 1	Magdeburg	1675	1416	0391 28 090 0	www.zoo-magdeburg.de
+46				1731	1518
+42	Tennis-Club Biederitz	Lostauer Straße 21	Biederitz	1663	2161		www.tcn-biederitz.de
+0	Dr. med. Krieger	Mühlenstraße 12C	Biederitz	1655	2225	039292 2557
+87	Naturfreundehaus Biederitz	Lostauer Straße 29	Biederitz	1679	2229
+39	Sportplatz Blau-Weiß Gerwisch	Eschenweg 3	Biederitz	1720	2418
+10	Arztpraxis Ackmann	Breiter Weg 53	Biederitz	1727	2453	039292 67250		Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi–Fr 8:00–12:00; Sa, So, Feiertag zu
+86	Bürgerhaus Gerwisch	Woltersdorfer Straße 2B	Biederitz	1739	2478
+72	Gemeindebibliothek Gerwisch	Woltersdorfer Straße 2B	Biederitz	1738	2479	039292 27023	www.gemeinde-biederitz.de/verzeichnis/visitenkarte.php?mandat=74962	Do 15:30–18:00
+33	FITOMAT Gerwisch	Breiter Weg 32F	Gerwisch	1742	2491		fitomat.com/de/fitnessstudios/fitomat-gerwisch	Immer offen
+39	Sporthalle Blau-Weiß Gerwisch	Wuhneweg 1	Biederitz	1717	2558	039292 69360
+56	Reiterhof Schalnas	Bahnhofstraße 6	Möckern	1687	3431
+56	Pensions- & Ausbildungsstall Oliver Klüsener	Heinrich-Heine-Straße 5	Möckern	1700	3432	039224 97905	www.sportpferdekluesener.de
+24	Andrea Sprenger	Haldensleber Straße 16 A	Barleben	1834	710	039203 966984
+66	Mühlenhof	Haldensleber Straße 11	Barleben	1848	711	039203 60906
+69	Kuddeldaddeldu	Am Pfahlberg 8	Magdeburg	1819	1175			Fr 15:00–18:00; Sa 10:00–18:00
+80	Cinestar	Am Pfahlberg 5	Magdeburg	1803	1177		www.cinestar.de/kino-magdeburg	Mo–Fr 14:15–20:45; Sa 11:45–23:30; So 11:45–20:45
+53	Play Magdeburg	Am Pfahlberg 3	Magdeburg	1805	1187	0391 61111120	www.bowling-magdeburg.de	Do 15:00–22:00; Fr 15:00–23:00; Sa 13:00–0:00; So 10:00–19:00
+46				1755	1378
+68	Beach 2			1754	1381
+68	Beach 1			1761	1395
+68	FKK-Strand			1773	1492
+46				1769	1499
+33	Bodystyl Fitness-Center	Oebisfelder Straße 19	Magdeburg	1841	1536	0391 5050776	www.bodystyl-fitness.de
+50				1772	1641
+45				1775	1644
+1	Kolditz	Akazienstraße 1	Magdeburg	1841	1645	0391 503226	zahnarztpraxis-kolditz.de	Mo–Di 8:00–12:00, 15:00–18:00, Mi 8:00–12:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00, Sa–So zu; Feiertag zu
+86	Kinder- und Jugendhaus "Rothenseer Treff"			1770	1659			Mo–Fr 15:00–20:00
+56	Pferde- und Erlebniswelt Gerwisch	August-Bebel-Straße 35a	Biederitz	1821	2278		http://www.pferde-erlebniswelt.de
+45				1818	2375
+46				1819	2377
+44				1817	2377
+86	Haus der Begegnung Gerwisch	Lostauer Straße 10A	Biederitz	1828	2380	039292 66176
+38,41,48,35,46	SG Blau-Weiß 1923 Gerwisch	Breiter Weg 7	Biederitz	1786	2522	039292 26993	blau-weiss-gerwisch.de
+39	Flugplatz Möckern/Tryppehna			1773	4292		fliegerclub-moeckern.de
+38,41	SG Grün-Weiß Dahlenwarsleben e.V.			1925	427
+41	Kuhstall-Stadion	Am Sportplatz 1	Niedere Börde	1923	431
+0	Hausartpraxis Ebendorf	Friedrich-Ebert-Straße 1	Barleben	1851	718	039203 28 94 95	www.hausarzt-ebendorf.de	Mo 8:00–14:00; Di 14:00–18:00; Mi, Do 8:00–12:00; Fr 8:00–11:00
+86	Jugendclub Ebendorf	Am Thieplatz 1	Barleben	1855	720		www.barleben.de/Familie-und-Leben/Bildung-und-Soziales/Jugendclubs/	Di, Do 14:00–20:00; Feiertag zu
+86	Bürgerhaus Ebendorf	Am Thieplatz 1	Barleben	1856	721
+41,44,42,45,60,43	Sportplatz Ebendorf	Barleber Straße 6B	Barleben	1850	822
+38	Vereinsheim SG Eintracht Ebendorf e.V.	Barleber Straße 6B	Barleben	1857	824	039203 96167	eintracht-ebendorf.de
+33	CrossFit Barleben	Im Hasenwinkel 6	Barleben	1880	1056		crossfit-barleben.de
+86	Mehrgenerationenzentrum Barleben	Breiteweg 147	Barleben	2033	1183	039203 5652181	www.mgz-barleben.de	Mo–Do 8:00–16:30, Fr 8:00–13:00, Fr–So nach Vereinbarung und im Veranstaltungsbetrieb
+24	Physiobalance Barleben	Breiteweg 156	Barleben	2048	1187	039203 75384	www.physiobalance-barleben.de	Mo, Mi 7:30–15:00; Di, Do 7:30–16:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+23	Frau Dr. Birk	Breiteweg 49	Barleben	2031	1190
+66	Heimatstube	Breiteweg 50	Barleben	2028	1192
+72	Gemeindebibliothek	Ernst-Thälmann-Straße 3	Barleben	2009	1210		www.barleben.de/Startseite/Leben-in-Barleben/Bildung-und-Soziales/Bibliothek	Mo 14:00–17:00; Di 10:00–12:00, 13:00–16:00; Mi 9:00–12:00, 14:00–18:00; Do 9:00–12:00, 13:00–15:00
+45				2035	1270
+41	FSV Barleben 1911	Angerstraße 26	Barleben	2039	1278	039203 561357	www.fsvbarleben.de
+39	Sporthalle Lostau	Am Sportpark 2	Möser	2026	2462
+45				2029	2470
+39	Offroadgelände MSC Burg e.V.			1977	2985			Sa–So 10:00–13:00, 14:00–18:00
+45				2122	560
+0	Praktischer Arzt	Seeweg 14	Barleben	2139	599	039202 6390		Mo, Mi, Fr 7:30–12:00; Di 14:30–18:00; Do 14:00–17:00
+86	Kids- und Jugendclub Meitzendorf	Lange Straße 2	Barleben	2094	640		www.barleben.de/Familie-und-Leben/Bildung-und-Soziales/Jugendclubs/	Di, Do 14:00–20:00; Feiertag zu
+41	Sportplatz Meitzendorf	Unter den Weiden 10	Barleben	2118	651
+60	Barleber Schützenverein e.V.	Zum Schützenplatz 1	Barleben	2085	958
+0,10	Praxis am Lindenhof - Anna Nowak und Annekatrin Romancik	Am Lindenhof 1	Barleben	2068	1195	039203 60496		Mo 8:00–13:00; Di, Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00; Feiertag zu
+1	Zahnarztpraxis Sandy Zimmermann	Am Lindenhof 2	Barleben	2069	1199	039203 5400	www.zahnaerztin-zimmermann.com	Mo–Do 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Feiertag zu
+86	Jugendclub Barleben	Bahnhofstraße 26	Barleben	2086	1223		www.barleben.de/Familie-und-Leben/Bildung-und-Soziales/Jugendclubs/	Mo 14:00–19:00; Mi, Fr 14:00–20:00; Feiertag zu
+44				2075	1236
+87	Kleintierzuchtverein Barleben 1922 e.V.	Angerstraße	Barleben	2059	1260
+0	Dr. Stefani Werremeier	Lindenstraße 7a	Möser	2100	2389
+1	Michel Redlich	Lindenstraße 7a	Möser	2100	2390
+33	fit+	Krokusweg 13	Möser	2128	2921		moeser.fitplus-club.de	Mo–So 6:00–23:00
+56	Reiterhof Gotzel	Madeler Weg 10	Möser	2128	3552
+39	Basketballplatz			2111	4806
+72	Hochschulbibliothek Friedensau	Ahornstraße 3	Möckern	2121	4859	03921 916135	www.thh-friedensau.de/bibliothek-thh/	Feiertag, So–Do 10:00–19:00; Fr 10:00–13:00
+66	Gasometer			2104	4872
+40	Naturfreibad Friedensau			2105	4897
+46				2183	1561
+44				2176	1570
+44				2245	1597
+67	Schleuse Rothensee			2239	1694			Mo–So, Feiertag 5:30–21:30
+22	Lungenklinik Lostau	Lindenstraße 2	Möser	2154	2286	039222 80	http://www.lungenklinik-lostau.de
+39	Waldstadion			2186	2811
+45				2181	2819
+23	Dr. Krause	Thälmannstraße 7B	Möser	2177	2915
+1	Dr. Anders	Thälmannstraße 7B	Möser	2176	2917
+39	Sporthalle Möser	Thälmannstraße 9A	Möser	2167	2934
+67	Brockenblick			2187	3308
+67	Feuerbeobachtungsturm			2190	3367
+45				2244	3884
+46				2248	3884
+67	Holzturm			2158	4859
+38,57	Wolmirstedter Kanuverein			2300	1013		http://www.kanuwolmirstedt.de
+44				2272	1546
+24	Praxis für Physiotherapie Kerstin Bachler	Friedhofstraße 18	Möser	2296	2088	039222 2950	www.physiotherapie-rollert.de
+86	Jugendclub Hohenwarthe "Zur Alten Scheune"	Möserstraße 2A	Möser	2273	2094		www.drk-mdjl.de/jc-hohenwarthe.html
+38,43,41,48,47,44	SV Eintracht Hohenwarthe	Am Sportplatz 31	Möser	2267	2176		eintracht-hohenwarthe.de	Mo–Fr 9:00–16:00; Sa, So, Feiertag zu
+39	Sporthalle Hohenwarthe	Am Sportplatz 31	Möser	2269	2177
+34,33	Balancezentrum Yogama	Im Rehwinkel 2	Möser	2340	2255		www.balancezentrum-yogama.de
+86	Jugendclub Schermen	Breite Straße 19	Möser	2315	3171
+72	Gemeindebücherei Schermen	Schulstraße 3	Möser	2310	3172	03921 4590282	www.gemeinde-moeser.de/de/familien-jugend-senioren/bildung/bibliotheken/gemeindebucherei-schermen/	Di 15:00–18:00
+39	Sporthalle Schermen	Breite Straße 14D	Möser	2305	3250
+39	Sportplatz Schermen	Breite Straße 14A	Möser	2310	3254
+39	Sportplatz Groß Ammensleben			2390	190
+87	Heimatverein Jersleben e.V.			2440	791
+46				2378	827
+38	Vereinshaus "SSV Stern Elbeu"	Ziegeleistraße 8	Wolmirstedt	2371	1230
+39	Sportplatz Elbeu	Ziegeleistraße 8	Wolmirstedt	2366	1236
+39	Stadion "Glück Auf"			2401	1361
+44				2436	4597
+39	Sportplatz Grabow			2431	4611
+46				2476	1140
+73	Kreismusikschule Wolmirstedt	Schwimmbadstraße 2A	Wolmirstedt	2492	1142	039201 21716	musikschule-wms.landkreis-boerde.de	Mo 8:00–12:00; Di 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–16:00
+40	Schwimmbad Wolmirstedt	Schwimmbadstraße 2	Wolmirstedt	2480	1146	039201 22844	stadtwolmirstedt.de/freibad-wolmirstedt/	Di–Fr 13:00–19:00; Sa, So, Feiertag 10:00–19:00
+38,42	Wolmirstedter Tennnis Club e.V.	Schwimmbadstraße	Wolmirstedt	2480	1162
+24,26	Physiotherapie Becker	Straße der Deutschen Einheit 19	Wolmirstedt	2509	1171	039201 24620	becker-physiotherapie.de
+39	Sporthalle Gipfelstraße	Gipfelstraße 17B	Wolmirstedt	2476	1244
+6	Augenärztin Dr. Christiane Telge	Samsweger Straße 6	Wolmirstedt	2496	1250	039201 21496
+66	Museum Wolmirstedt	Schloßdomäne 4	Wolmirstedt	2464	1276	039201 21363	museumwolmirstedt.landkreis-boerde.de	Di–Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00; So 13:00–17:00
+24	Physio Lounge Physiotherapie	August-Bebel-Straße 47	Wolmirstedt	2483	1279	039201 907884	www.physiolounge-wolmirstedt.com
+86	Bürgerhaus Wolmirstedt	Schloßdomäne 2	Wolmirstedt	2457	1280	039201 25379	www.buergerhaus-wolmirstedt.de
+33	MYGYM	August-Bebel-Straße 33	Wolmirstedt	2499	1281		www.mygym.de/mygym-wolmirstedt	Mo–Fr 6:00–24:00; Sa, So, Feiertag 8:00–20:00
+24	Gesundheitszentrum Physio	Damaschkestraße 25	Wolmirstedt	2471	1282	039201 281279
+72	Bibliothek Wolmirstedt	Schloßdomäne 1	Wolmirstedt	2459	1284	039201 21335	wolmirstedt.bibliotheca-open.de	Mo, Fr 13:00–16:00; Di, Do 9:00–12:00, 13:00–18:00
+8	ORTHOPÄDIEZENTRUM Magdeburg Praxis Wolmirstedt	Damaschkestraße 7A	Wolmirstedt	2467	1290	039201 29441	orthozentrum-magdeburg.de
+1	Frau Dipl.-Stom. Berrit Göde	Julius-Bremer-Straße 7	Wolmirstedt	2495	1297	039201 21564		Do 8:00–12:00, 13:00–15:00; Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00
+33	LuckyFitness.de Wolmirstedt	Bahnhofstraße 40	Wolmirstedt	2500	1307	039201 277633	luckyfitness.de/studios/wolmirstedt/	Immer offen
+39	Halle der Freundschaft	Triftstraße 8	Wolmirstedt	2467	1307	039201 21306
+0	Hausärztliche Praxis Juliane Drewes	Farsleber Straße 21	Wolmirstedt	2507	1309	039201 320132	www.praxis-drewes.de	Mo 7:30–12:30, 14:00–17:00; Di–Do 7:30–12:30
+24	Valeo Physiotherapie	Farsleber Straße 21	Wolmirstedt	2507	1310
+46				2461	1324
+86	Jugendclub Wolmirstedt	Burgstraße 13	Wolmirstedt	2461	1324
+44				2611	700
+0	Praxis Dr. Gabriele Redemann	Wolmirstedter Straße 17G	Samswegen	2601	714	039202 6347		Mo 7:30–11:00, 16:00–18:00; Di–Mi 7:30–11:00; Do 7:30–11:00, 16:00–18:00; Fr 7:30–11:00
+50	Skateplatz Wolmirstedt			2618	1342
+42	Tennisclub Grün-Weiß Burg e.V.	Rote Mühle Siedlung		2610	3203
+22	HELIOS Klinik Jerichower Land	August-Bebel-Straße 55A	Burg	2646	3327	03921 960	www.helios-gesundheit.de/kliniken/burg/
+46				2616	3389
+19	Dr. med. Heinz-Jürgen Herzig			2645	3627	03921 984541	www.mvz-klinikum-magdeburg.de/mvz-einsteinstrasse-burg/
+57	GERMARIN Bootsverleih			2708	2434		www.germarin.de
+53	Kegelsportanlage Burger Kegelclub 1953	Feldmark Lüdersdorf 1B	Burg	2735	3228
+83	Beekestrand			2659	3258
+83	Kleingartenverein Paradiesmühle	Feldmark Lüdersdorf	Burg	2703	3272		www.kgv-paradiesmuehle.de
+29	Siegl Hauskrankenpflege	In der Alten Kaserne 6A	Burg	2666	3375	03921 2563539	www.siegl-krankenpflege.de/podologie/
+1	Zahnarztpraxis Joseph & Müller	In der Alten Kaserne 16	Burg	2665	3386	03921 983261	www.zahnarztpraxis-mueller-joseph.de	Mo 7:00–11:00, 13:00–18:00; Di 8:00–11:00, 13:00–17:00; Mi, Fr 6:30–12:00; Do 8:00–12:00, 13:00–18:00
+23	Ärztehaus In der Alten Kaserne	In der Alten Kaserne 16	Burg	2664	3386		www.aerztehaus-alte-kaserne.de
+0	Dipl. med.Ute Wolffgang	In der Alten Kaserne 16	Burg	2665	3386	03921 984542	www.allgemeinmedizin-wolffgang.de	Mo, Fr 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Mi 14:00–17:00; Do 8:00–12:00, 14:30–16:00
+3,4	Gemeinschaftspraxis Dr. Cordula Kroll & Jens Reichel	In der Alten Kaserne 16	Burg	2665	3387	03921 981126	www.praxisgemeinschaft-burg.de
+24	Nicole Böhlecke	In der Alten Kaserne 16	Burg	2665	3387	03921 981214	http://www.aerztehaus-alte-kaserne.de
+7	Dr. med. Dorotha Netzler	In der Alten Kaserne 1	Burg	2679	3388	03921 984454		Mo, Do 8:00–12:00, 14:30–17:00; Di 8:00–12:00, 13:00–15:00; Mi, Fr 8:00–12:00
+24	Physiotherapie C. Möbes	Bahnhofstraße 16	Burg	2726	3414	03921 98 31 11
+50	Skatepark im Goethepark			2744	3420			8:00–Sonnenuntergang; Öffnungszeiten 8.00–20.00 Uhr; Bei Nässe und nach Einbruch der Dämmerung darf die Anlage nicht mehr betreten werden
+0,10	Hausärztliche Gemeinschaftspraxis Meinecke und Stahl	Bahnhofstraße 22	Burg	2725	3430	03921 985454	xn--hausrzte-burg-efb.de	Mo 8:00–12:00, 13:00–16:00; Di, Do 8:00–12:00, 13:00–17:00; Fr 8:00–11:00; Mi nach Vereinbarung
+38,82	Burger Schachclub Schwarz-Weiss e.V.	Gorkistraße 26b	Burg	2664	3447	03921 407761	http://www.burger-schachclub.com	Mi 17:00–23:00
+40	Schwimmhalle Burg	Kirchhofstraße 7	Burg	2741	3449	03921 3053	www.stadtburg.info/schwimmhalle-burg.html	Di, Fr 6:30–8:30, 13:00–21:00; Mi 6:30–8:30, 13:00–16:00; Do 13:00–21:00; Sa, So 10:00–18:00
+46				2748	3455
+16	AWO Tagesklinik Burg	Kirchhofstraße 5	Burg	2740	3467	03921 484490	www.awo-sachsenanhalt.de/awo-fachkrankenhaus-jerichow/psychiatrie/psychiatrische-tagesklinik	Mo–Do 7:30–15:30; Fr 7:30–14:30
+44				2741	3473
+38,75	Tanzclub VILANDO	Bahnhofstraße 7	Burg	2727	3477		www.tanzclub-vilando.de
+71	Planetarium Burg	Kirchhofstraße 3	Burg	2740	3481	03921 4827369	planetarium-burg.de	Nach Vereinbarung
+0	Praxis für Allgemeinmedizin Dr. Pleger			2712	3482			Mo 7:30–12:00, Mo, Do 15:00–18:00, Di, Mi, Fr 7:30–12:00
+73	Kreismusikschule „Joachim a Burck“	Magdeburger Straße 24-26	Burg	2689	3496	03921 9494400	www.lkjl.de/de/kreismusikschule.html	Mo–Mi 8:30–12:00, Mo, Di 13:00–16:00, Do 13:00–17:00
+29	Podologie Sabine Heinrich-Spill	Schartauer Straße 33	Burg	2718	3501			Mo 11:00–17:00; Di–Do 9:00–17:00
+1	Christiane Schliephake	Kreuzgang 15	Burg	2737	3510			Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 14:00–16:00
+80	Burg Theater - Kino & Bar	Magdeburger Straße 4	Burg	2706	3514	03921 2434	www.kinoburg.de
+72	Evangelische Gemeindebibliothek	Grünstraße 2	Burg	2724	3533		www.bibliothek-evkirche-burg.de	Mi 15:00–17:00
+79	Kleinkunstbühne	Grünstraße 2	Burg	2724	3536	0172 1910715	http://www.cat-stairs.de
+66	Hugenottenkabinett			2722	3554
+29		Brüderstraße 37	Burg	2696	3561
+10	Gemeinschaftspraxis Dipl.-med. G. Militzki & Dipl.med. M. Ducho	Oberstraße	Burg	2683	3564
+44				2687	3575
+33	EASYFITNESS Burg	Conrad-Tack-Ring 32	Burg	2658	3576	03921 4178559	easyfitness.club/studio/easyfitness-burg/	Mo–Fr 8:00–21:00; Sa, So 10:00–16:00
+66	Historische Gerberei			2726	3584
+1	Zahnarztpraxis Kerstin Görlich	Bruchstraße		2715	3587	03921 984040		Mo, Do 7:00–12:00, 13:00–15:30; Di 10:30–13:30, 14:30–19:00; Mi 13:00–19:00; Fr 7:00–12:00; Sa nach Vereinbarung
+66	Zinnfigurenkabinett	Zerbster Straße 28	Burg	2689	3597
+33	GesundheitsSport 2004 Jerichower Land e.V.	Zerbster Straße 31	Burg	2695	3598	03921 728992	www.gesundheitssport-burg.de	Mo–Fr 9:00–21:00
+33	BODY GYM	Kapellenstraße 38	Burg	2689	3604	03921 2218
+35	Kampfkunstschule Fighting Spirit	Kapellenstraße 38	Burg	2690	3604	03921 985022	www.gm-bernsee.de
+45				2681	3610
+1	Kerstin & Andreas Wolfskämpf	Breiter Weg 22	Burg	2730	3613			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–16:00
+53	Bowlingcenter Burg	Kapellenstraße 30	Burg	2690	3618	03921 2561496
+33	Vitalis Fitness Club Burg	Kapellenstraße 30	Burg	2694	3619	03921 45201	http://www.vitalis-burg.de	Mo, Do 8:00–21:00; Di, Mi, Fr 9:00–21:00; Sa 10:00–15:00; So 10:00–13:00
+66	Burger Clausewitz – Erinnerungsstätte	Schulstraße 12	Burg	2716	3621	03921 2331		Jan–Dez: 2. Sa im Monat, 4. Sa im Monat; sowie nach Vereinbarung
+72	Stadtbibliothek "Brigitte Reimann"	Berliner Straße 38	Burg	2737	3637	03921 2331	stadtburg.info/stadtbibliothek.html
+38	Sportlerheim	Am Flickschupark 1	Burg	2687	3642
+50	Skatepark			2684	3646
+38,45,41,44	Burger Ballspiel Club 08 e.V.	Am Flickschupark 1	Burg	2688	3664	03921 3662	www.burgerbc08.de	Mo 13:00–17:00; Mi 14:00–17:00; Do 14:00–18:00
+46				2682	3666
+36				2700	3681
+46				2726	3696
+86	Pionierhaus Burg	Berliner Chaussee 102	Burg	2729	3698		www.pionierhaus-burg.de
+38,48	LG Ihleläufer Burg			2723	3709		http://www.ihlelaeufer.de
+45				2651	3743
+84	Fischereiverein Burg e.V.			2722	3757	03921 986369
+46				2652	3932
+45				2655	3933
+86	Kulturhaus Mose	Dorfstraße 33	Wolmirstedt	2756	1218
+38,57	WSF Burg e. V. 1924	Am Kanal 20 A	Burg	2835	3494		wassersportfreunde-burg.de
+57	Bootsverleih-Führerscheinfrei	Hafenstraße 1	Burg	2812	3501		www.bootsverleih-fuehrerscheinfrei.de
+45				2776	3662
+48	PSV Stadion	Koloniestraße 26-28	Burg	2783	3671
+60	Schützengilde Burg von 1810	Forststraße 12	Burg	2843	3692		http://www.sgi-burg.de
+39	Hundesportverein Burg	Forststraße 12	Burg	2846	3697		www.hundesportverein-burg-ev.de
+39	Fläming-Sportplatz	Neuenzinnen 7	Burg	2753	3721
+67	Bismarckturm Burg Magdeburg			2756	3726
+67	Zum Hohen Stein			2912	1484
+24	Physiotherapie Janet Kraudelt	Schricker Straße 3	Zielitz	2927	1695	039208 24638	http://www.janet-kraudelt.de	Mo–Do 7:30–18:00; Fr 7:30–13:00
+1	Zahnarztpraxis Falkenberg	Schricker Straße 14	Zielitz	2919	1705
+46				2941	1710
+40	Kalibad Zielitz	Am Schwimmbad 12	Zielitz	2944	1715	039208 490380	www.elbe-heide.de/verzeichnis/objekt.php?mandat=58930
+39	Eintracht-Stadion - Zielitz			2886	1754
+38,85	Burger Hunde- und Naturfreunde	Waldstraße 17A	Burg	2944	3783		burger-hunde-und-naturfreunde.de
+1	Zahnarztpraxis Dr. Bialek	Lindenstraße 53	Colbitz	3017	985	039207 80904	http://www.zahnarztpraxis-bialek.de
+39	Sporthalle Loitsche			2965	1986
+86	Werk -und Kulturscheune Loitsche	Stendaler Straße 4	Loitsche	2960	2003		www.werkundkultur.de
+66	Feuerwehr Museum	Stendaler Straße 6	Loitsche-Heinrichsberg	2964	2007
+67	Spitzer Berg			3106	146
+87	Mühlenverein Lindhorst			3082	993	039364 93655	http://www.windmuehle.colbitz.net
+66	Museumshof Colbitz	Ortstraße 10	Colbitz	3133	998	039207 81272	www.gemeinde-colbitz.de/pages/freizeit/museumshof.php	Mo–Do 10:00–15:00; Sa, So 14:00–16:00
+39	Elbe-Ohre-Halle			3117	2624
+87	Heimat- und Kulturfreunde Rogätz	Magdeburger Straße 30	Rogätz	3122	2634	039208 24533	www.heimatfreunde-rogaetz.de
+87	Vereinshaus „Tintenfass"	Magdeburger Straße 30	Rogätz	3122	2635	039208 24533	http://www.heimatfreunde-rogaetz.de
+39	Heide-Sportzentrum Colbitz			3172	995
+38,53,48,47,41,44	Heidesportverein Colbitz	August-Bebel-Straße 24	Colbitz	3177	996	039207 95454	http://www.heidesportverein-colbitz.de
+39	Hundesportverein Colbitz e.V.			3228	1191
+33	Fitness-Oase			3192	2684
+57	Sportclub Kanu Rogätz	Steinortstraße 41A	Rogätz	3180	2736		http://www.sportclub-kanu-rogaetz.de
+38,41,44,48,46,43	SV Concordia Rogätz 1908	Triftweg 12	Rogätz	3277	2685		svconcordiarogaetz.de
+67	Elbblick			3422	3600
+67	Elbblick			3446	3685
+39	Sportplatz Güsen			3418	4805
+79	Freilichtbühne Güsen			3423	4813		wirsindguesen.de
+44				3546	3407
+46				3547	3417
+67	KTM-Turm			3570	412
+40	Krepebad/Waldbad			3642	2052
+86	Bürgerhaus Angern	Am Weinberg 1	Angern	3614	2300	039362 4473	www.gemeindeangern.de/verzeichnis/visitenkarte.php?mandat=164113
+56	Reitanlage Angern	Am Dornenweg 2	Angern	3629	2302	039363 40011	http://reitanlage-angern.de
+39	Oskar-Ruhnke-Stadion	Bertinger Chaussee 11	Tangerhütte	3635	3396
+67	Elbblick			3627	3944
+67	Elbblick			3648	3964
+38,62	MFG Paintball			3722	3164		http://www.mfg-paintball-mahlwinkel.de
+39	Sporthalle Uetz	Uetzer Schulstraße 1A	Tangerhütte	3663	3485
+67	Rabenberge			3840	400
+86	Bürgerhaus Wenddorf	Dorfstraße 23	Angern	3833	2443
+39	Motocrossstrecke Cobbel			3821	3596
+86	Jugendhaus Parey	Am Deich 7	Elbe-Parey	3779	4770	039349 94603	www.elbe-parey.de/leben-elbe-parey/soziales-und-gesundheit/jugend/	Mo 15:00–20:00; Di–Fr 13:00–20:00
+39	SV 90 Parey e.V.	Rudolf-Breitscheid-Straße 54	Elbe-Parey	3797	4780
+0	Dr. med. Schober	Kurzer Steg 1	Elbe-Parey	3821	4925	039349 314		Mo 8:00–11:30, 15:00–18:00; Di 8:00–11:30, 16:00–18:00; Mi 8:00–12:00; Do 8:00–11:30, 14:00–17:00; Fr 8:00–11:30
+86	Bürgerhaus Mahlwinkler Heimatfreunde e.V.	Lindenstraße 3	Angern	3945	2857		www.mahlwinkler-heimatfreunde.de
+57	Wassersportverein Parey/Elbe			3885	4794		www.wassersportverein-parey.de	Apr–Okt: Mi 18:00–20:00
+39	Motocross Dolle			4128	1527
+86	Jugendclub Bittkau	Ernst-Thälmann-Straße 7	Tangerhütte	4095	4619
+86	Heimatstube Bittkau	Ernst-Thälmann-Straße 53	Tangerhütte	4132	4642
+78	Kulturhaus der Stadt Tangerhütte	Straße der Jugend 41	Tangerhütte	4307	2930
+0,4	Allgemein-Praktiker + Kinderarzt	Neustädter Ring 14A	Tangerhütte	4332	2968
+66	Heimat-, Buddelschiff- und Schulmuseum Tangerhütte	Otto-Nuschke-Straße 47	Tangerhütte	4340	3005	03935 29398	www.heimatverein-tangerhuette.de/heimatmuseum/	Do, Fr 14:00–16:00
+40	Freibad Tangerhütte	Horstweg 1	Tangerhütte	4258	3015	03931 2574856
+46				4255	3022
+45				4329	3035
+1	Dreihaupt & Kehrer	Bismarckstraße 10	Tangerhütte	4346	3066	03935 28424	dreihaupt.de
+23	Ärztehaus			4339	3084
+6	Viselle Augenzentrum Tangerhütte	Breitscheidstraße 1A	Tangerhütte	4339	3085	03935 2239	viselle.de/tangerhuette/
+29		Bismarckstraße 28	Tangerhütte	4342	3095
+26	Mit Herz gegen Schmerz	Bismarckstraße 43	Tangerhütte	4348	3132		mitherzgegenschmerz.de
+87	Deutsches Rotes Kreuz Ortsverband Tangerhütte	Rudi-Arndt-Straße 14A	Tangerhütte	4332	3135
+24	Physiotherapie Schönherr			4343	3142	03935 2919807
+26	Ergotherapie Grabert	Bismarckstraße 86	Tangerhütte	4336	3177	03935 959349
+39	Sporthalle der Grundschule Tangerhütte			4344	3188
+39	Sportanlage "Friedrich-Ludwig-Jahn"	Birkholzer Chaussee 4	Tangerhütte	4314	3233
+39	SSK-Sporthalle			4304	3251
+39	Schießstand Tangerhütte			4254	3315
+41	Sportplatz Grieben	Am Sportplatz 3	Tangerhütte	4335	4527
+0	Praxis für Allgemeinmedizin Grieben	Augustastraße 1	Tangerhütte	4346	4589	039362 90405	www.derlandarztgrieben.de/orthodontic	Mo 15:00–18:00; Di–Fr 7:30–13:00; Mi 7:30–10:30
+67	Galgenberg			4299	4948
+38,56	Pferdesportverein „Am Steinberg“ Tangerhütte e.V.			4395	2984		www.xn--psvamsteinbergtangerhtte-gtc.de
+56	Pferde Freizeit Spaß Silke Welzin	Schönwalder Chaussee 28		4395	2985		www.pferde-freizeit-spass-silke-welzin.de/impressum-kontakt/
+39	Sportplatz "Werner-Seelenbinder-Ring"	Werner-Seelenbinder-Ring 2A	Tangerhütte	4392	3048
+1	Dipl.-Stom. Schilling	Stendaler Straße 6	Tangerhütte	4355	3069	03935 28630
+1	Dreihaupt & Kehrer - Praxis für Zahn-, Mund- und Kieferheilkunde	Bittkauer Straße 5A	Tangerhütte	4351	4619	039362 81237	dreihaupt.de
+86	Bürgerzentrum Grieben	Griebener Breite Straße 32	Tangerhütte	4390	4637
+67	Hirschberg			4507	847
+67	Pfahlberge			4598	612
+67	Teufelsberg			4568	1034
+67	Teekanne			4630	1483
+86	Bürgerhaus	Horststraße 11	Tangerhütte	4625	4424
+67	Warschauer Unterstand			4698	780
+39	Sportplatz Schernebeck	Budenstraße 17A	Tangerhütte	4709	2267
+67	Eichenberg			4846	404
+39	Sporthalle Buch	Chausseestraße 20	Tangermünde	4861	4426
+56	Hof Albrecht	Breite Straße 33	Tangermünde	4886	4445		hof-albrecht.com
+66	Elbe-Land-Museum	Bucher Kirchstraße 1	Tangermünde	4864	4487
+67	Blick zum Kloster Jerichow			4974	4668

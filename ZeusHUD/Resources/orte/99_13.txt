@@ -1,0 +1,1207 @@
+67	Orkelsfels			23	273
+78	Cloef-Atrium			49	344
+67	Aussichtsturm			21	403
+67	Saarschleife / Cloef			19	407
+67	Pascalsruhe			26	423
+67	Kleine Cloef			45	447
+67	Aussicht auf Burg Montclair			44	588
+50				48	2601			Mo–So, Feiertag 8:00–21:00
+69	Mayas Tibolin			36	2629
+51	Pumptrack Losheim			45	2775
+86	Jugendbüro Perl-Mettlach	Schmiedewäldchen 9a	Mettlach	58	255
+33	Fitness Treff Orscholz			129	290
+23	Praxis Rinneberg			86	353
+40	Cloefbad			58	389			Mo–So 9:00–20:30
+86	Bürgerhaus	Bachstraße 1	Mettlach	145	1057
+67	Aussichtspunkt Kreuzkupp			135	1057
+67	Kriegerdenkmal 1914-1918			145	1065
+52				50	1902
+38,60	Schützenverein Tell Hausbach 1963	Hausbacher Straße 28	Losheim am See	55	1910
+86	Bürgerhaus Hausbach	Hausbacher Straße 28	Losheim am See	55	1911
+39	Happy Fit			93	2431
+80	Filmwerk Orange			77	2462
+66	Eisenbahnmuseum			54	2463
+23	Ärztehaus			75	2466
+66	Eisenbahnhalle	Streifstraße 3	Losheim am See	56	2466		www.losheim-stausee.de/veranstaltungen/eisenbahnhalle.html
+39	Dr. Röder Halle	Weiskirchener Straße 20	Losheim am See	96	2472
+4	Oliver Hartmann	Im Mees 3	Losheim am See	79	2474	06872 91063
+67	Bardenbach			61	3685
+86	Bürgerhaus Bardenbach			52	3701
+60	Schützenhaus Hubertus			103	3761
+33	Fitness Treff Orscholz	Gewerbepark Weiten 11	Mettlach	164	312
+67	Teufelsschornstein			152	979
+45				196	1696
+54	Minigolf Losheimer Stausee			223	2350		www.losheim-saarschleifenland.de/aktiv-in-der-Natur/stausee-losheim/infos-von-a-z-1/minigolf	Mo–So 10:00–19:00
+36				235	2352
+38,57	Ruder- und Segelclub Losheim			194	2395
+42	Tennisplätze TC Losheim			183	2525
+41	Stadion Weiherberg SV Losheim			170	2541
+46				222	3642
+60	Schützenhaus Weiten			282	240
+86	Bürgerhaus Weiten	Luxemburger Straße 13	Mettlach	287	357
+45				256	3681
+44				255	3696
+86	Bürgerhaus	Burgstraße 2	Wadern	286	3938
+74	Music			308	3983
+44				302	3991			Immer offen
+33	Fitness			302	3992			Immer offen
+72	Informatik-Bibliothek Dagstuhl			303	3994		www.dagstuhl.de/de/bibliothek/	Mo–Fr 8:00–16:00
+37	Sauna			301	3994			Immer offen
+39	Mehrzweckhalle			283	4274
+45				274	4357
+40	Naturfreibad Primstal			330	4696	06875 311	www.nonnweiler.de/tourismus/schwimmbaeder/
+46				330	4703
+86	Bürgerhaus Freudenburg	Schulstraße 1	Freudenburg	433	305
+1	Bernd Busse	Gartenstraße 68	Freudenburg	365	312	06582 1000
+28	Marco Kiefer	König-Johann-Straße 30	Freudenburg	443	322	06582 428	www.marco-kiefer.de
+0	Dr. med. Madalina Grigoriu	Marktplatz 7	Freudenburg	418	339	06582 221		Mo, Di, Do 8:00–11:30, 16:00–18:30; Mi, Fr 8:00–11:30
+52				367	1932
+67	Aussichtspunkt Birkenhain			367	2185
+86	Bürgerhaus Rappweiler			435	2904
+39	Sportplatz Thailen			369	3376
+23	Dr. med. Löw			381	3833
+23	Dr. med. Cornelia Friedrich-Meyer			374	3845
+50				436	3864
+45				412	3880
+44				413	3881
+40	Freibad Wadern			437	3887
+46				433	3890
+23	Dres. med. Christoph Meyer, Alwine Raber und Stefan Frank			378	3892
+23	Dr. (B) Robert Gard			377	3892
+66	Stadtmuseum Wadern Öttinger Schlößchen			389	3893		www.stadtmuseum-wadern.de
+4	Gemeinschaftspraxis Dr. med. Robert Arlt, Dr. med. Said Bonakdar	Kräwigstraße 2-6	Wadern	379	3893	06871 91093	www.kinderaerzte-im-netz.de/aerzte/wadern/dr-arlt/hauptseite.html
+80	Lichtspiele Wadern			406	3895	06871502318	www.lichtspiele-wadern.de
+23	Dr. med. Josef Hilbert			379	3896
+72	Stadtbücherei Wadern			400	3897
+23	Stephan Meyer			403	3901
+86	ALPHA - JUZ Wadern			431	3914
+49	DAV-Kletterzentrum Hochwald	Franz-Haas-Straße 8	Wadern	433	3920		www.dav-hochwald.de/kletterzentrum-hochwald/
+44				444	4005
+67	Weißenfels			547	777
+86	Bürgerhaus	Hauptstraße 21	Taben-Rodt	464	922
+67	Schöne Aussicht			510	2540
+26	Lauer			542	3212
+28	Dipl. Psych. Goetz Luy			545	3219
+1	Andreas Buchmann			545	3227
+67	Altfels			613	719
+67	Beweidungsprojekt			588	1613
+45				641	1779
+44				621	1809
+52				623	1868
+64	Wildfreigehege Rappweiler			649	2665
+49	Hochseilgarten			627	2718
+64	Wild- und Wanderpark Weiskirchen			646	2736		http://wildpark-weiskirchen.de
+64	Wildgehege			629	2778
+23	Hochwald Kliniken Weiskirchen	Am Kurzentrum 1		638	2990	06876 170	hochwaldkliniken.de
+40	Waldfreibad			613	3039
+22	Klinik für Geriatrie und Neurologie	Auf der Flachsbach 41	Weiskirchen	635	3078
+38,35	Taekwondo Hochwald e.V.	Jugendherbergstraße 3	Weiskirchen	584	3142		www.taekwondo-hochwald.de
+32	Hebamme Ute Schäfer			553	3186
+45				582	3189
+0	Melanie Keller			562	3196		www.hausarztpraxis-keller.de
+72	Bücher Kiste			562	3199
+36				577	3200
+1	Dr. Dorst			553	3226
+66	Mechanischer Musiksalon			552	3227		mechanischer-musiksalon.de
+40	Vitalis - Centrum für Freizeit, Gesundheit und Rehabilitation	Kurparkstraße 2	Weiskirchen	580	3246		www.vitalis-weiskirchen.de
+54	Minigolfanlage Weiskirchen			569	3248		www.urlaub.saarland/Media/Attraktionen/Minigolfanlage-Weiskirchen
+46				574	3249
+42	Tennisclub Morscholz			609	3521
+86	Bürgerhaus Morscholz			588	3591
+63	Modellflugplatz			626	4098
+56	Reitplatz Buweiler			589	4327
+67	Römerstraße			720	467
+86	Bürgerhaus Kastel-Staadt	König-Johann-Straße 46	Kastel-Staadt	655	622
+67	Elisensitz			668	705
+45				709	738
+44				731	743
+67	Wehrblick			660	938
+67	Schöne Aussicht			689	1156
+39	Eichenlaubhalle			694	3437
+56	Wanderreitstation Löstertal	Auf den Äckern 15	Wadern	710	4238	0177 2944758	www.nadinehewer.de
+39	Löstertalhalle			689	4296
+38,60	Schützenverein Wilhelm Tell	Reidelbach 8b	Wadern	782	3654		www.tell-reidelbach.de
+39	Wadrilltal Halle	Wiesenstraße 15	Wadern	833	3870
+79	Kulturscheune			817	3875
+38	Vereinsheim OGV			824	3894
+86	Jugendclub	Sitzerather Straße 29	Wadern	841	3922
+86	Bürgerhaus			816	4963
+67	Blick auf die Saarburg			938	496
+67	Blick Richtung Saargau			863	1495
+67	Hosteberg			1025	68
+86	Bürgerhaus	Talstraße 4	Saarburg	959	77
+3	Frauenarztpraxis Karsten	Kahrener Straße 7	Saarburg	1036	378	06581 92 36 92	www.frauenarzt-karsten.de	Mo–Di 15:00–18:00; Di–Mi 8:00–12:00; Do 15:00–19:00
+22	Kreiskrankenhaus St. Franziskus Saarburg			1029	382	06581 82 0	www.kh-saarburg.de	Immer offen
+6	Augenklinik Saarburg			1038	394
+11	Dr. Conrad	Heckingstraße 35	Saarburg	1049	418		www.doktor-conrad.de
+67	Kruterberg			974	467
+33	Fitness HILL	Am Saarufer 14	Saarburg	1003	554
+50				1034	604
+39	Kammerforst Stadion			979	716
+39	Turn- und Mehrzweckhalle Irsch	Saarburger Straße 77a	Irsch	1040	903
+52	Boule			1042	921
+46	Beach volleyball			1047	922
+0	Praxis Dr. Nicknig	Kirchgasse 6	Irsch	1032	929		www.dr-nicknig.de	Mo, Di 8:00–12:00, 17:00–18:30; Mi–Fr 8:00–12:00; Sa 9:00–10:30
+30,25	Sandra Greif-Hesselmann	Saarburger Straße 91	Irsch	1038	929
+86	Bürgerhaus Irsch	Kapellenstraße 4	Irsch	1045	961
+60	Schützenbrüderschaft St. Hubertus			1013	1116
+24	Markus Kann			1002	1852		markus-kann-krankengymnastik.weblocator.de
+0	Hausarztpraxis Peter Greiner			1015	1868	06587 229		Mo 7:30–12:00, 15:00–17:00; Di 7:30–12:00, 17:00–19:00; Mi–Fr 7:00–12:00; Sa–So zu
+86	Bürgerhaus Zerf	Engelstraße 1	Zerf	1011	1904
+1	Zahnarzt Praxis Dr. Gerald Berger	Bahnhofstraße 59	Zerf	1039	1974		zahnarztpraxis-dr-gerald-berger.weblocator.de
+38	Vereinsheim SV Mandern			973	2657
+23	Dr. Offermann / Dr. Schneider			1049	4756
+56	Reitverein Hunnenring			999	4912
+83	Obst- und Gartenbauverein Otzenhausen e.V.	Mariahütter Straße 38	Nonnweiler	983	4935
+87	Vogel- und Pflanzenschutzverein Otzenhausen e.V.	Mariahütter Straße 36	Nonnweiler	985	4938		www.vpso.de
+33	Fitnessstudio Wolly Scheid	Kunoweiher 28	Saarburg	1099	425
+1	Dr. med. dent. Sigrid Bechtel			1068	448		www.zahnarztbechtel.de
+40	Hallenbad Saarburg	Am Cityparkplatz 1	Saarburg	1060	453
+39	Turnhalle Grundschule St. Laurentius	Heckingstraße 13	Saarburg	1072	458
+46				1051	459
+72	Stadtbücherei Saarburg			1082	483			Di, Do 15:00–18:00
+23	Praxis Dr. med. Rolf Theiß	Am Fruchtmarkt 2	Saarburg	1088	489
+24	Elena Grundhöfer			1073	494		www.praxis-grundhoefer.de
+1	Artem Fedosenko			1075	496			Mo–Fr 8:30–12:00, Mo–Do 14:00–18:00
+66	Amüseum	Am Markt 29	Saarburg	1079	509		www.amueseum-saarburg.de	So–Fr, Feiertag 11:00–16:00; Sa zu
+66	Mühlenmuseum Hackenberger Mühle			1078	515			Mo–Sa 9:30–18:30; So, Feiertag 11:00–18:00
+67	Kautenturm			1069	516
+42	Tennisclub Schwarz Weiß Saarburg			1060	535		www.tc-saarburg.de
+52				1075	553
+24	Michael Reinert			1063	560
+86	Jugendzentrum Saarburg JUZ SAB	Bahnhofstraße 9	Saarburg	1060	570		www.juz-saarburg.de	Di 13:00–18:00, Mi 13:00–17:00, Do 13:00–18:00, Fr 13:00–22:00
+66	Glockengießerei Saarburg			1100	571
+1	Dr. Marc Thomas			1083	592
+23	Ärzteteam Saarburg Dr. Sebastian Hoppe • Dr. Julia Hoppe • Rudolf Stetter	Irscher Straße 38c	Saarburg	1050	714	06581 91920	aerzteteam-saarburg.de	Mo–Do 7:30–12:00, Mo, Di, Do 15:00–18:00, Fr 7:30–13:00
+56	Reithalle			1058	809
+86	Bürgerhaus Vierherrenborn	Hauptstraße 27	Vierherrenborn	1086	1623
+86	Bürgerhaus	Kapellenstraße 1	Baldringen	1135	1845
+46				1147	1914
+67	Narzissenwiese			1051	2187
+67	Fleschfelsen			1149	2485
+86	Bürgerhaus	Am Butzenberg 14a	Nonnweiler	1103	4509
+30	Heilpraktikerin Maritta Tausch	Eschenweg 4	Nonnweiler	1116	4647	06873 64100
+31	Traditionelle Thaimassage Lakkhana	Eschenweg 2	Nonnweiler	1117	4650	06873 669062
+80	Central-Filmtheater			1061	4695		www.ct-kino-nonnweiler.de
+40	Hochwald-Bad	Trierer Straße 2a	Nonnweiler	1073	4719		www.nonnweiler.de/buergerservice/oeffentliche-bekanntmachungen/
+67	Ostermanns Ruh			1109	4776
+52				1070	4980
+64	Greifvogelpark Saarburg	Am Engelbach 1	Saarburg	1166	325	06581 996094	www.greifvogelpark-saarburg.de	März–Nov 10:00–18:00
+44				1200	409
+52				1204	413
+46				1200	414
+45				1201	417
+40	Schwimmbad Warsberg			1203	433
+44				1210	446
+67	Aussichtstürmchen Kreuzberg			1207	569
+57	Wassersportclub Saarburg eV	Auf der Grube 2	Saarburg	1166	639
+86	Bürgerhaus Ockfen	Herrenbergstraße 4	Ockfen	1231	879
+66	Burg- und Hexenmuseum	Hauptstraße 16	Grimburg	1209	3835
+86	Bürgerhaus	Schulstraße 16	Grimburg	1238	3844
+85	Bulldog-Verein Biefeld			1150	4525
+38	Keltenklause	Ringwallstraße 99	Nonnweiler	1151	4966
+66	Keltenpark Otzenhausen			1156	4984		www.keltenpark-otzenhausen.de
+86	Jugendheim	Kirchstraße 7	Ayl	1276	562
+86	Bürgerhaus Ayl	Trierer Straße 12	Ayl	1281	584
+42	Tennis Club Ayl			1321	610
+46	Beachvolleyball			1350	754
+54	Minigolf			1347	754
+67	Bismarckturm Schoden			1301	783
+67	Heppenstein			1285	859
+67	Schodener Berg			1301	1088
+67	7-Köpfe-Blick			1296	2760
+0	GesundheitsPraxis Schillingen	Hochwaldstraße 2	Schillingen	1345	2863	06589 9191840	www.gesundheitspraxisschillingen.de
+24	Praxis für Physiotherapie			1305	2872
+74	Musikverein Concordia 1920	Kirchstraße 25	Kell am See	1331	3198	06589 1348	www.mv-kell-am-see.de
+0	Hausarztzentrum Kell am See			1322	3200		hausarztzentrum-kell.de
+39	Sport- u. Kulturhalle			1311	3210
+67	Ayler Kupp			1354	654
+57	Kanu & SUP Station Schoden	Hauptstraße 57 A		1351	750	015234003462	www.kanusaarfari.de
+57	Kanu SaarFari / Kanu & SUP Station			1353	754
+86	Bürgerhaus Schoden	Hauptstraße 64	Schoden	1371	763
+45				1370	811
+67	Drei-Skulpturenblick			1449	935
+86	Bürgerhaus			1380	1830
+0,19	Landarztpraxis Dr. med. Silke M. Pfeifer	Schulstraße 5a	Schillingen	1353	2856		praxis-drpfeifer.de	Mo 7:00–12:00, 17:00–19:00; Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Sa 9:00–11:00
+86	Jugendbildungswerkstatt	Seeuferweg 6	Kell am See	1407	3000
+40	Freibad Hochwald			1393	3012	06589 1695	www.saarburg-kell.de/saarburg_kell/Freizeit%20&%20Kultur/Freizeitb%C3%A4der/
+56	Reiterhof Gestüt Fronhof			1443	3137		gestuet-fronhof.de
+56	Reiterhof			1362	3962
+39	Grenderichhalle			1359	4029		gusenburg.de/pages/gemeinde/einrichtungen/grenderichhalle.php
+60	Schießanlage			1428	4481
+86	Ehemalige Synagoge	Am Dorfplatz 6	Wawern	1526	501			Nur bei Veranstaltungen
+67	Kanzemer Sonnenberg			1476	746
+66	Westwallmuseum Wiltingen			1514	906		http://www.westwallmuseen-saar-mosel.eu	Mai–Sep: 1. So im Monat 14:00–18:00
+66	Westwallmuseum Wiltingen			1464	939		http://www.westwallmuseen-saar-mosel.eu	Mai–Sep: 1. So im Monat 14:00–18:00
+63	Modellflugplatz			1518	1560
+45				1478	2045
+44				1477	2047
+54	Adventure Golf			1479	3103			Mo–So 10:00–20:00
+40	Landal Hallenschwimmbad			1481	3104
+53	Landal Bowling			1482	3107			Mo–So 10:30–20:00
+46				1538	4368
+40	Schwimmbad Hermeskeil			1538	4384
+39	Hochwaldhalle			1531	4390
+23	Dr. Eul	Schulstraße 92	Hermeskeil	1489	4414	06503 981830
+44				1546	4431
+17	Urologie Praxis Nothardt	Nelkenweg 11	Hermeskeil	1511	4450
+7	Dr. Klotz			1544	4475
+87	RK Hermeskeil			1524	4514
+36				1556	369
+86	Bürgerhaus Wawern	Weinbergstraße 43	Wawern	1552	455			Nur bei Veranstaltungen
+67	Hammer Rundfels			1601	544
+44				1624	570
+86	Jugendhaus Hamm	Marienstraße 1	Konz	1622	572
+86	Bürgerhaus Wiltingen	Brückenstraße 315	Wiltingen	1561	900
+87	WiltingerViez e.V.	Klosterbergstraße 108	Wiltingen	1616	911		wiltingerviez.jimdofree.com
+39	Turnhalle Wiltingen	Rosenbergstraße 130e	Wiltingen	1617	966
+86	Bürgerhaus Oberemmel	Im Großengarten 5a	Konz	1628	1273
+0	Hausarztpraxis Oberemmel			1632	1282	06501 18800	http://hausarztpraxis-bauschert.de
+1	Zahnarztpraxis Dr. Peter Jacobs			1609	1322
+66	Dampflokmuseum	Bahnhofstraße 20	Hermeskeil	1575	4313		www.dampflokmuseum-hermeskeil.de
+86	Kulturkloster Hermeskeil			1559	4358
+29	Praxis für Podologie Julia Fuchs			1571	4358
+39	sport lounge.			1571	4363
+66	Hochwaldmuseum	Trierer Straße 49	Hermeskeil	1557	4428
+66	feuerwehr erlebnis museum	Neuer Markt 2	Hermeskeil	1555	4433	06503 9216742	www.feuerwehr-erlebnis-museum.de	Di–Fr 10:00–12:00, 14:00–17:00, Sa–So 10:00–17:00; Feiertag 10:00–17:00
+5	Dr. Aleksandru Marinescu			1559	4446	06503 515		Di, Do–Fr 8:00–18:00
+23	Dr. med Christina Elefteriadou			1564	4453
+72	Stadtbücherei Hermeskeil	Langer Markt 17	Hermeskeil	1553	4462	06503 809201		Mo, Fr 13:00–17:00; Do 9:00–13:00; 1. Sa im Monat 10:00–12:00
+23	Regioklinik St. Josef			1576	4474	06503 810	www.marienkrankenhaus-hermeskeil.de
+23	Dr. Müller			1552	4480
+84	Angelsportverein Tawern 1971 e.V.			1671	157
+0	Hausarztpraxis Tawern	Talbachring 24		1720	180	06501 13230	hausarztpraxis-tawern.de
+0	Dagmar Heinrichs & Kollegen	Talbachring 24	Tawern	1722	182		http://hausarztpraxis-tawern.de
+1	Dr. Bart Kroon			1714	218
+24	Physiotherapie relaXed			1718	225		www.physiotherapie-relaxed.de
+86	Bürgerhaus Tawern			1668	240
+38	SV Tawern 1946 e. V.			1663	249
+24	Praxis für Physiotherapie			1662	257
+38	SV Filzem-Hamm			1668	575
+44				1728	633
+28	Karla Baltes			1664	731
+86	Bürgerhaus Kanzem	Kirchstraße 15a	Kanzem	1685	783		kanzem.de/buergerhaus/
+39	SV Kanzem 1966 e.V.			1709	834
+44				1702	837
+67	Galgenberg			1723	930
+60	SSV Wiltingen			1704	989
+86	Bürgerhaus	Kapellenstraße 8	Ollmuth	1728	2131
+24	Praxis Hardt			1740	3707
+33	Sportarena 84			1723	4065		http://sportarena84.com	Mo–Do 8:00–21:00; Fr 8:00–20:00; Sa 8:30–15:00; So 8:30–12:30
+87	Aeroclub Trier & Konz	Waldstraße 75	Konz	1757	438		http://www.ac-trier-konz.de
+1	Jasmin Berend			1783	533
+38,41	FC Könen			1787	611		www.fckoenen.de
+67	Schönste Weinsicht 2012			1758	881
+86	Bürgerhaus Kommlingen	Follmettstraße 15	Konz	1805	1094
+86	Bürgerhaus	Hauptstraße 12	Konz	1800	1400
+53	Kegelhalle			1799	1400
+67	Panoramablick Karlskopf			1775	1558
+46				1752	1640
+56	Reitanlage Am Höthkopf			1789	1654		http://www.pferdesport-kroeninger.de
+67	Höthkopf			1788	1685
+86	Bürgerhaus Pellingen			1765	1721
+86	Bürgerhaus Franzenheim			1831	1889
+68	Holzerather See			1787	2772		holzerath.de/freizeit/holzerather-see/
+60	Schießstand HSV Reinsfeld			1791	3619
+60	Schützenhaus HSV Reinsfeld			1795	3621
+52				1755	3784
+84	Angelsportverein Könen			1874	465		http://www.asv-koenen.de
+85	Verein der Hundefreunde Konz und Umgebung			1909	501		http://www.vdh-konz.de
+56	Reit- und Fahrverein St. Georg Könen	Reinigerstraße 57	Konz	1854	518		www.rfv-koenen.de
+33	Campisi	Gottlieb-Daimler-Straße 6	Konz	1902	639		campisi-fit-for-life.de	Mo–Fr 9:00–12:00, 15:00–22:00; Sa 14:00–22:00; So 10:00–13:00
+52	Boulebahn Berendsborn			1895	727
+45	Basketballplatz Berendsborn			1863	743
+24	Thomas Winkler			1897	752
+30	Naturheilpraxis Veronika Carl			1947	754		www.naturheilpraxis-carl.de
+24	Margret Geisler			1948	761
+1	Karina Wenzel-Repey			1948	762	06501 608522	http://www.zahnarztpraxis-konz.de
+86	Haus der Jugend	Wiltinger Straße 48	Konz	1941	762		www.junetko.de
+30	Michael Barth			1942	766		praxisbarth.de
+24	Thomas Stadus			1946	771
+30	Haus der Lebenskraft			1921	796		www.haus-der-lebenskraft.de
+40	Saar-Mosel-Bad	Am Stadion 4	Konz	1941	838		www.smw-konz.de/leistungen/saar-mosel-bad/	Mo–Fr 6:30–21:00; Di 14:00–21:00; Sa–So 10:00–18:00
+39	TG Sportpark	Hermann-Reinholz-Straße 1	Konz	1934	843
+45				1936	843
+33	TG Sportstudio			1934	846		www.tgkonz.de
+39	Saar Mosel Halle	Hermann-Reinholz-Straße 3	Konz	1934	852
+44				1914	853
+38,41	SV Konz	Am Stadion 1	Konz	1944	860		svkonz.de
+38	MSC Konz			1946	863		www.msc-konz.de
+38,42	TC Konz	Lindenstraße 34	Konz	1942	882		www.tckonz.de
+60	St.Seb.Schützengilde 1781 e.V. Konz Karthaus			1947	955
+56	Donatushof	Donatushof 2	Konz	1852	1032
+46				1922	1237
+52				1916	1297
+26	Ergotierapie im Sonnenschein			1913	1353	06501 9223655	ergotierapie.info
+79	Freilichtbühne Karl-May-Freunde			1929	2214		www.karl-may-freunde.de
+44				1893	2619
+66	Flugausstellung Peter Junior Hermeskeil	Habersberg 1	Hermeskeil	1856	4609	06503 7693	www.flugausstellung.de	1. Apr–1. Nov Di–So 10:00–17:00; 1. Apr–1. Nov Feiertag 10:00–17:00
+86	Bürgerhaus			1895	4842
+67	Löschemer Kapelle			2012	354
+42	TV Wasserliesch			1976	461
+87	Heimat- und Verkehrsverein			1976	461
+24	Spürsam			1993	483		www.xn--sprsam-4ya.de
+52				2001	492
+67	Granahöhe			1966	517
+1	Dr. Barbara Mayer & Tillmann Kraft			1984	714		www.zahnarztkraft.de
+66	Westwallmuseum Konz			1993	720		www.westwallmuseum-konz.de
+6	Dr. Eva Brausch-Mattes	Granastraße 38	Konz	1991	724
+1	Dr. Dan-Alexandru Onac	Granastraße 38	Konz	1990	726
+5	Dr. Gerd Kautz	Am Markt 3	Konz	1974	728		gerdkautz.de
+24	Frank Paßmann			1984	729
+1	Dr. Franz-Rudolf Hoffmann & Dr Christian Hoffmann			1984	730		dr-hoffmann-konz.de
+72	Stadtbibliothek Konz	Am Markt 11		1977	730	06501 835500	stadtbibliothek.konz.de
+26	Udo Krames			1963	732
+3	Dr. Christa Kärner & Dr. Kerstin Leinen			1963	733		www.frauenaerztinnen-konz.de
+4	Ina Larres			1962	733
+27	Beate Ewerz			1963	735
+33	Mrs. Sporty	Rudolph-Schmitt-Passage 3	Konz	1989	741
+75	Born 2 Dance	Rudolph-Schmitt-Passage 2	Konz	1988	742
+29	Manuela Klimasch			2000	742
+0	Hausarztzentrum Konz			2001	742		www.hausarztzentrum-konz.de	Mo, Di, Do 7:30–18:00; Mi 7:30–12:30; Fr 7:30–14:00; Feiertag zu
+15	Michael Schönberger			2000	743
+13	Dr. Goran Simeunovic			2000	743		gastropraxis-mosel-saar.de	Mo, Di, Do 8:00–14:00, 15:00–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+8	Dr. Manfred Breit & Dr. Andreas Schwindling			2001	743		www.kh-saarburg.de/mvz-konz/	Mo, Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00; Feiertag zu
+24	Physiotherapiepraxis Kunkel und Grundmann			1999	743		www.physiotherapie-konz.de/praxis/
+1	Dr. Herget	Schillerarkaden 7	Konz	1988	743		www.dr-herget.de
+52				1963	743
+23	Gesundheits- und Dienstleistungszentrum an der "Blauen Säule"	Lessingstraße 1	Konz	2000	744
+33	Exclusive	Granastraße 74	Konz	2002	744		exclusive-clubs.de/home-konz	Mo–Fr 9:00–12:00, 14:00–20:00; Sa 14:00–17:00, 10:00–13:00
+19	Dr. Wolfgang Schauer			2001	745		www.kh-saarburg.de/mvz-konz/	Mo 8:00–12:30, 14:00–16:30; Mi 8:00–12:30; Do 14:00–17:30; Fr 8:00–12:30; Feiertag zu
+16	Ralitza Mendova			1987	745
+3	Dr. Jürgen Weiland			1986	746
+31	Tamarind			1981	748
+29	Doris Heckel			1976	748
+30	Naturheilpraxis Steinbach			1978	749		www.naturheilpraxis-steinbach.de
+30	Renate Rathmann			2021	750
+7	Wolfram Staus			1975	754
+27	Mundwerk			1975	754		www.mundwerk-logopaedie.de
+10	Dr. Phillip Rohleder	Güterstraße 1	Konz	1960	757
+1	Dr. Thomas Siegert & Dr. Sabina Hase			1962	768		www.zahnarzt-konz.de
+28	Rachel Hechler			1963	770
+77	VHS Konz	Konstantinstraße 50		2000	770
+4	Dr. Julia Dietzler & Bernhard Dietzler			1963	771
+0,10	Dr. Martina Pollert & Dr. Béatrice Hamm	Wiltinger Straße 14	Konz	1962	771		www.pollert-hamm.de
+86	Konzer-Doktor-Bürgersaal			1963	775
+30	Naturheilpraxis Beate Geiben			1956	790
+33	Wojas Gesundheitszentrum			2013	935		www.gesundheitszentrum-konz.de
+52	Fanny-Hill Bouleplatz			2039	969
+38,42	Tennisclub Roscheid e. V.			2039	985		www.tcroscheid.de
+50				2046	988
+44				2047	990
+52				2037	1039
+67	Himmelsschaukel Panoramablick			2045	1134
+23	Dr. Aurich	Trierer Straße 30	Gusterath	2012	2120
+1	Dr. Wolfgang Grösser	In der Olk 1	Gusterath	1995	2151
+23	Dr. Belles	Am Sauerborn 28	Gusterath	2021	2153
+72	Bücherei Gusterath			1986	2177			Di 16:00–19:00; Do 16:00–18:00
+86	Bürgerhaus Gusterath	Am Schulplatz 3	Gusterath	1981	2208
+67	Romika-Weg			2045	2342
+66	Gedenkstätte SS-Sonderlager/KZ Hinzert			1994	3938
+52	Desperado Boule-Bahn Oberbillig			2121	42
+66	Pieterhaus	Brückenstraße 16 A	Oberbillig	2097	47	06501 18625	www.oberbillig.de	Nach Vereinbarung
+67	Römerstraße			2089	305
+67	Moselblick am Igeler Sprung			2140	362
+39	Mehrzweckhalle Wasserliesch			2070	401
+23	Dr. Wiß			2053	485
+1	Dr. Hans-Werner Weisskircher	Bahnhofstraße 7	Igel	2077	509	06501 600071	http://www.weisskircher.de	Mo–Fr 8:00–12:00
+86	Bürgerhaus Igel	Trierer Straße 64	Igel	2089	529		gemeinde-igel.de/die-gemeinde/buergerhaus/
+87	WSC Konz	Am Moselufer 3	Konz	2070	783		www.wsc-konz.de
+38,57	Ruder- und Kanuverein Konz			2050	786		www.rkvkonz.de
+0	Christian Thomas			2051	824
+1	Silke Schneider			2053	828
+30	Naturheilpraxis Anita Gibson			2090	867		naturheilpraxis-anita-gibson.de
+39	Freizeit-Treff Fahl	Am Kirschberg 1	Konz	2056	888		www.konz-freizeit.de	Mo–Fr 9:00–23:00; Sa 9:00–22:00; So 9:00–21:00; Feiertag 9:00–21:00
+33	Fit-Det			2058	889		www.fit-det.de	Mo–Fr 7:30–22:00; Sa 10:00–18:00; So 10:00–16:00
+37	Fahl´s-Moonlight-Sauna			2058	892
+86	Kloster St. Bruno Karthaus	Brunostraße 23 A	Konz	2105	926		www.konz.de/de/tourismus/sehenswertes/kloster-karthaus/
+66	Freilichtmuseum Roscheider Hof	Roscheiderhof 1	Konz	2054	972	06501 92710	www.roscheiderhof.de	Mo–So 10:00–18:00; 21. Dez–31. Jan zu
+79	Waldbühne			2053	983
+67	Landschaftsrahmen			2061	1065
+75	Tanzsporthalle am Römersprudel			2138	1286
+79	Das kleine Volkstheater Trier			2141	1287
+60	Mattheiser Schießstand			2056	1307
+67	Seeblick			2066	2726
+52				2124	2956
+36				2105	2966
+46				2123	2979
+38	SVF Vereinsheim			2126	3313
+38	Vereinsheim SV. Rascheid			2085	4321
+67	Turm Nationalparkblick			2091	4333
+86	Dorf- und Kulturscheune	Raiffeisenstraße 1	Rascheid	2120	4362
+41	Sportplatz Malborn			2107	4930
+44				2219	362
+86	Bürgerhaus			2217	365
+67	Richardshöhe			2158	377
+49	DAV - Klettergarten			2157	379
+39	Turnhalle Zewen	Fröbelstraße 6	Trier	2199	799
+24	Praxis für Physiotherapie Thomas Fischer			2205	802	0651 9812311		Mo–Do 7:00–12:30, 13:30–18:30; Fr 7:00–16:00
+31	China Massage	Kantstraße 6	Trier	2203	808	0651 91893963	chinamassagetrier.de	Mo–So 9:00–21:00
+1	Regina Grundheber	Zewener Straße 11a	Trier	2197	822	0651 800300	www.zahnarztpraxis-grundheber.de	Nach Vereinbarung
+0	Dr. med. Thomas Greweldinger			2192	822	0651 84288		Mo, Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–17:00; Fr 8:00–16:00
+0	Dr. med. Stephan Hansjosten			2192	823	0651 84288		Mo, Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–17:00; Fr 8:00–16:00
+56	Reitanlage Hofgut Monaise			2174	973
+87	Kajüte			2184	1062
+33	Fit-Inn			2245	1302			Mo–Fr 9:30–13:00, 15:00–21:30; Sa 13:00–18:00; So 9:00–15:00
+56	Sonjas Pferdehof			2245	1660
+45				2233	1784
+52				2233	1785
+87	Burgnarren Trier-Irsch e.V.			2230	2007
+72	Die Bücherei			2192	2251
+39	Altenberghalle			2210	2294
+45				2213	2295
+86	Bürgerhaus Sommerau			2151	2371
+74	Vereinshaus MGV Harmonie Osburg			2153	2897		www.mgv-harmonie-osburg.de
+30,0	Volker Blasy			2157	2908			Mo–Fr 8:00–12:00, Di, Do 17:00–18:30
+30	Naturheilpraxis Michael Eiden			2249	3045
+66	Privates Schreinereimuseum Annen			2162	3284
+23	Christoph Scholz und Dr. Helmuth Mathow			2234	4107
+86	Bürgerhaus Geisfeld			2163	4539
+39	Steinkopfhalle Malborn	Waldstraße 11	Malborn	2160	4920
+86	Bürgerhaus Mesenich	Schulstraße 1		2291	127
+49	Eifelblock			2287	1047	0651 17072999	www.eifelblock.de	Mo–So 11:00–23:00
+49	Kletterhalle Cube			2295	1154	0651 99892212	www.cube-trier.de	Sa, So 10:00–22:00; Mo, Di, Do 16:00–22:00; Mi, Fr 12:00–22:00; Feiertag 10:00–18:00
+70	Escape Rooms Trier-Euren			2281	1156
+39	Team Turrtle-Racing Trier			2281	1169		http://team-turtle-trier.de
+45				2252	1281
+39	Bezirkssportanlage Feyen			2298	1319
+30,25	HELPING HANDS			2255	1323
+30,25	OsteoMed			2255	1323
+34,33	Pilates Pia Schlosser			2317	1340
+33	Pole Dance Trier			2318	1341
+44				2290	1343
+1	Peter Rohr			2291	1365			Sprechstunden nach Vereinbarung
+73	rubato			2295	1402
+46				2316	1433
+54	Minigolf Trier			2323	1435		http://minigolf-trier.de	Mi–Fr 14:00–22:00; Sa, So, Feiertag 11:00–22:00
+40	SüdBad an den Weihern			2305	1436
+40	Südbad Trier			2307	1438
+32	Geburtshaus Trier			2276	1450	0651 82427932	geburtshaus-trier.de	Nach Vereinbarung
+44				2340	1458
+44				2292	1470
+39	Wolfsberghalle			2289	1499
+83	Vereinshaus	Montessoriweg 12	Trier	2269	1505
+52				2309	1584
+86	Stadtteiltreff Mariahof			2312	1588
+86	Jugendtreff Mariahof			2307	1595		palais-ev.de/jugendtreff-mariahof/
+0	Ulrich Lorenz & Dr. Michael Siegert			2313	1595
+44				2338	1844
+39	Mehrzweckhalle			2270	1848
+86	Bürgerbegegnungsstätte			2271	1852
+24	Vital Physiotherapie			2283	2032	0651 9918188	vital-physiotherapie.com	Mo 12:00–18:00, Di 8:00–13:00, Mi 8:00–12:00, Do 12:00–18:00, Fr 8:00–13:00
+52				2350	2514
+45				2330	2520
+56	Pferdepension Naumeshof	Hauptstraße 43		2286	2566	06500 8562	naumeshof.de
+87	Deutsches Rotes Kreuz	Stauseestraße 12	Riveris	2250	2643		www.drk-ruwertalhochwald.de
+33	ShapeOsburg	Zur Weilershecke 5		2252	3063	0651 9955406	www.shape-trier.de	Mo–Fr 7:00–13:00, 15:30–21:30; Sa, So 9:00–15:00
+86	Bürgerhaus			2272	4161
+16,28	Haus für Psychotherapie und Achtsamkeit	Dronkestraße 3	Trier	2384	1048		http://www.psychotherapie-trier.com
+72	Bücherei			2404	1077
+24	Bärbel Schiff			2407	1085
+1	Dr. med. dent. Reinhard Tietjen	Greilerstraße 4	Trier	2417	1092	0651 9936613
+31	Therapiezentrum Höff			2414	1104		www.eurener-therapiezentrum.de	Mo, Di, Do 8:00–20:00; Mi 8:00–16:00; Fr 8:00–14:00
+28	Franziska Häußermann			2429	1105
+39	Bezirkssportanlage Trier-West			2449	1122
+86	Jugendzentrum Euren	Ottostraße 5	Trier	2422	1126	0651 89798	www.jugendzentrum-euren.de	Mo–Fr 8:30–13:00; Mo, Mi, Fr 14:30–19:00
+35	Karate Sportverein Trier e.V	Eurener Straße 122	Trier	2443	1131
+38	TuS Euren	Eurener Straße 118	Trier	2449	1136
+24	Physio Fit GbR	Luxemburger Straße 150	Trier	2394	1151	0651 9983142
+33	Reha-Fit GmbH	Luxemburger Straße 150	Trier	2395	1152	0651 9983140	www.reha-fit-trier.de	Mo–Fr 7:00–21:00; Sa 10:00–15:00; So 9:00–15:00; Feiertag 10:00–14:00 Aushang beachten
+33	Clever fit	Im Speyer 9	Trier	2438	1176			Mo–Fr 6:00–24:00; Sa–So 9:00–21:00
+6	smile eyes :)	Bobinethöfe 20	Trier	2433	1206
+38,57	Ruderverein Treviris Trier 1921 e.V.	Luxemburger Straße 81	Trier	2446	1242
+28	Praxis Lebensraum	Lintzstraße 26		2436	1297
+39	Turnhalle			2416	1313
+45				2367	1314
+31	Natsuda ThaiMassage			2391	1317			Mo–Fr 10:00–20:00; Sa 10:00–16:00
+1	Jutta Mack			2410	1330
+44				2360	1334
+1	Michael Dornoff			2427	1335			Mo–Fr 8:00–13:00, Mo, Di, Do, Fr 15:00–18:00
+31	Dara´s Thaimassage			2441	1345
+33	The.Boxx	Hawstraße 2a	Trier	2425	1350	01511 1210027	www.theboxx.de
+35,33	Integra Fight Gym (IFG) MMA	Auf der Weismark 1	Trier	2365	1376
+57	Viezbruderschaft Trier e.V.	Im Hopfengarten 12	Trier	2433	1392		http://www.viezbruder.de
+28	Praxis am Weiher	Straßburger Allee 26	Trier	2392	1406		praxisamweiher.com
+36				2355	1408
+52				2350	1415
+44				2405	1415
+24	Verfürth & Harig			2370	1434
+0	Dr. Egbert Schneider	Tessenowstraße 11	Trier	2405	1467			Mo–Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+1	Zahnarztpraxis Heiligkreuz	Tessenowstraße 7	Trier	2402	1467			Mo–Do 8:30–12:30, 14:00–18:00; Mi, Fr 8:30–13:00
+8	Dr. med Hamid Hesso			2398	1473			Mo–Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+0	Renate Peisen	Tessenowstraße 29		2398	1474	0651 36599	http://www.praxis-peisen.de	Mo, Do 8:00–12:00, 16:00–18:00; Di, Mi 8:00–12:30; Fr 8:00–12:00
+53	Kegel- & Bowling Center SKV Trier			2379	1481			Mi, Do 16:00–23:00; Fr, Sa 16:00–0:00; So 12:00–19:00
+45				2390	1482
+23	Gemeinschaftspraxis Gregor G. Babel & Susanne Babel			2432	1567			Mo–Fr 8:00–11:00, 14:00–16:00
+44				2420	1640
+39	Turnhalle Grundschule Olewig	Auf der Ayl		2415	1647
+50				2385	1738
+23	Dr. med. Angela Becker	Januarius-Zick-Straße 54		2364	1826	0651 9990366	betriebsmedizin-becker.de
+56	Reitverein Trier e.V.	Trimmelter Hof 1	Trier	2403	1833	0651 18339	www.reitverein-trier.de
+44				2443	1834
+87	Internationales Zentrum an der Universität Trier e.V.	Im Treff 17	Trier	2439	1871		http://www.iz-trier.de	Mo, Di, Do 14:00–16:00; Fr 12:00–14:00
+33	Fitness Treff	Im Treff 13	Trier	2432	1873
+26	Gemeinschaftspraxis Nicole Fisch und Christian Künzl			2432	1874
+35	Wing Tsun - Privatschule Long men Pai			2433	1876		www.wing-tsun-trier.de
+1	Viktor Koch	Im Treff 4	Trier	2424	1877	0651 16055	www.zahnarztpraxis-viktor-koch.de	Mo–Di 8:00–13:00, 15:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–13:00
+36	Calestenicpark Uni Sport			2431	1896		http://www.unisport.uni-trier.de	Apr–Sep: Mo–Fr 9:00–18:00
+39	Sporthalle Universität Trier	Im Treff 18a	Trier	2425	1896		http://www.unisport.uni-trier.de
+45				2432	1900
+45				2394	1902
+39	unisport			2422	1910
+52				2423	1912
+45				2407	1930
+38	Vereinshaus Trimmelter Sportverein Trier e.V.			2435	1934
+46				2438	1940
+38	Clubhaus FSV Tarforst			2416	1956		fsv-trier-tarforst.de/mieten-feiern/
+24	Therapiezentrum Tarforst	Kohlenstraße 64	Trier	2393	1956	0651 9956746	www.therapiezentrum-tarforst.de	Mo–Do 8:00–19:00; Fr 8:00–17:00
+1	Dr. Harnack	An der Pferdsweide 26		2396	1972	0651 10158	www.dr-harnack.de	Mo–Fr 7:30–12:15; Mo 13:30–18:00; Di 14:30–18:00; Do 13:30–17:00; Fr 13:30–15:00
+24	Dietzen	Tarforster Straße 26b		2417	2001		praxis-dietzen.de	Nach Vereinbarung
+52				2368	2040
+86	Kulturscheune Filsch	Breitenweg 5b	Trier	2358	2098
+67	Naumeter Kupp			2392	2389		kulturdb.de/einobjekt.php?id=9085
+0	Hausarztpraxis Ruwertal	Hermeskeiler Straße 15	Waldrach	2440	2420	06500 91600	www.hausarztpraxis-ruwertal.de	Mo 7:30–12:30, 14:00–18:00; Di–Mi 7:30–12:30; Do 7:30–12:30, 14:00–18:00; Fr 7:30–12:30
+44				2350	2514
+86	Bürgerhaus Thomm	Römerstraße 2	Thomm	2410	2997
+72	Bücherei Thomm			2427	3063			Di 18:00–19:00
+86	Bürgerhaus Lorscheid	Hauptstraße 52	Lorscheid	2386	3527
+81	Maschinendeck Trier e.V.	Eurener Straße 48Z	Trier	2499	1166		maschinendeck.org	Di 20:00–0:00
+23	Praxis Dr. med. Rosemarie Schmitz und Dr. med. Werner Martin			2466	1167	0651 86772	www.praxis-schmitz-martin.de
+0	Gemeinschaftspraxis Dr. Bach/Dr. Matheus-Höller			2486	1187
+0,10	Geigenmüller/Wischkovsky			2487	1188
+31	Thai Massage	Eurener Straße		2508	1197
+33	Basic-Fit			2512	1217
+39	Sporthalle Nelson Mandela Realschule Plus	St.-Barbara-Ufer 18	Trier	2484	1282
+33	Fitness-Studio Kaufmann	Karl-Marx-Straße 80	Trier	2520	1294
+44				2475	1294
+73	Gesangsszentrum AnKlang	Wallstraße 10	Trier	2519	1296		www.hirschfeld-gesang.de
+23	Dr. med. Irmgard und Reinhard Schröder			2510	1297	0651 42985
+0	Hausarztpraxis Thiemo Stiemert	Gilbertstraße 59	Trier	2491	1302	0651 975150	hausaerzte-trier.de	Mo–Mi, Fr 8:00–12:00, Mo 16:00–19:00; Do 8:00–14:00; Sa, So, Feiertag zu
+16	Erwachsenenpsychiatrie Mutterhaus Trier			2539	1304
+27	Praxis für Logopädie in Trier Martin Kuhn			2474	1305		logopaedie-trier.eu
+44				2514	1308
+21	KfH-Nierenzentrum Trier, Friedrich-Wilhelm-Straße			2488	1308	0651 97028 00	http://kfh.de/trier/friedrich-wilhelm-strasse	Mo–Fr 7:30–13:00, Mo, Mi 15:00–18:00, Di 15:00–17:00
+22	Klinikum Mutterhaus der Borromäerinnen Trier			2544	1310		www.mutterhaus.de	Immer offen
+1	Olá – Kinderzahnarztpraxis Dr. Katrin Stehle	Friedrich-Wilhelm-Straße 5	Trier	2498	1312
+24,25	Physiotherapie & Osteopathie Thomas GbR			2502	1325
+20	MVZ Strahlentherapie			2547	1328
+33,34	Yoga mit Lilian			2529	1336
+23	Haus der Ärzte Südallee			2500	1337
+81	Maschinendeck Trier e.V.	Karl-Marx-Straße 18	Trier	2530	1338		maschinendeck.org	Mi 20:00–24:00
+1	Zahnarztpraxis Till Politz	Südallee 34		2496	1343	06519940499	zahnarzt-politz.de	Mo–Fr 8:30–12:30
+24	Physiomed			2532	1346	0651 1456000	physiomed-trier.de	Mo–Fr 8:00–20:00; Sa–So nach Absprache
+15	Dr. Jutta Gradel	Südallee 33	Trier	2500	1348	0651 9948190
+79	Theater Trier	Am Augustinerhof 1	Trier	2523	1348	0651 7183464	http://www.theater-trier.de
+24	Huwer			2457	1350			Mo–Fr 7:00–18:00
+1	Thomas Mack			2462	1352	0651 4368836	http://www.zahnmack.de
+1	die zahnarztpraxis am theater			2519	1352
+24,26	Ergotherapie Walgenbach	Brückenstraße 20	Trier	2536	1353	0651 45688	ergotherapie-walgenbach.de	Termine nach Vereinbarung
+33	GYMPOD	Saarstraße 67	Trier	2458	1353
+66	Karl-Marx-Haus	Brückenstraße 10	Trier	2539	1357	0651 970680	http://www.museum-karl-marx-haus.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00; Nov–März: Di–So 11:00–17:00; Mo 14:00–17:00; 1. Jan, 24.–26. Dez, 31. Dez zu
+29	Fußpflegepraxis Natalia Siverin	Saarstraße 20	Trier	2479	1360
+5	Dr. Med. Thomas Möhler			2542	1360	0651 9942334	www.hautmedizin-trier.de
+0	Martina Müller	Saarstraße 31	Trier	2477	1362	0651 45333	www.praxis-martina-mueller.de	Di, Mi, Fr 8:00–12:00; Mo 8:00–12:00, 16:00–19:00; Do 8:00–12:00, 16:00–18:00; Feiertag zu
+33	Body Street			2546	1362			Mo–Fr 8:00–21:00; Sa 8:30–14:00; So zu
+23	Dr. med. Olga Baumbach	Stresemannstraße 5-9	Trier	2536	1367	0651 43104		Mo 8:00–12:00, Di 15:00–18:30; Mi 8:00–12:00; Di 7:00–12:00; Fr 8:00–12:00
+1	Das Zahnspitälchen	Jakobsspitälchen 1	Trier	2548	1369
+33	Flecks One			2517	1372			Mo–Fr 6:00–24:00; Sa–So 8:00–20:00
+30,25	Sascha Bernd	Gerberstraße 26	Trier	2481	1373		http://www.sascha-bernd.de
+1	Zahnarztpraxis Almousa			2549	1377	0651 75871	www.zahnarzt-almousa.de	Mo, Do 8:00–12:00, 13:00–16:00; Di, Mi 12:00–16:00, 17:00–20:00; Fr 8:00–14:00; Sa 8:00–13:00
+1	Gemeinschaftspraxis Dres. Claus			2534	1382			Mo, Fr, Mi 8:30–14:30; Di, Do 13:00–19:00; Sa–So zu
+30	Tina Flohr	Germanstraße 6	Trier	2513	1385	0651 71029722	www.heilpraktikerin-trier.de
+31	Jaem Jian Thai Massage			2528	1388
+33	Sasani Sports Gym.			2473	1388
+23	Dr. Gitta Bechtel-Grebe	Fahrstraße 14	Trier	2536	1390	035175441	http://kieferchirurgin-trier.de
+6	Smile eyes :) Augenarztpraxis Dr. Bahrke			2537	1394			Nach Vereinbarung
+1	Zahnarztpraxis Dr. Claus			2537	1395		dr-claus.de
+31	Traditionelle Thaimassage Ploy & Team			2477	1395			Mo–Fr 10:00–19:00; Sa 11:00–16:00
+1,6	Augenarzt Dr. Grebe	Brotstraße 32	Trier	2538	1396			Mo, Do 15:00–17:00; Di 9:00–12:00; Fr 8:30–12:00
+24	Praxis für Krankengymnastik Nadine Lavall, Rolf Kern	Kaiserstraße 48	Trier	2497	1398
+72	Bibliothek des Bischöfl. Priesterseminars und Bistumsarchiv Trier	Jesuitenstraße 13c	Trier	2533	1400		www.bps-trier.de
+40	Das Bad an den Kaiserthermen	Südallee 10-12	Trier	2489	1401	0651 1456875	www.swt.de	Di–Fr 6:00–22:00; Sa 6:00–21:00; So, Feiertag 9:30–16:30
+87	Vereinshaus Tempelbezirk	Am Bach 15	Trier	2472	1410
+23	Dr. med. Ulrich Schröter			2519	1410	0651 74445		Mo 8:00–14:00, 15:00–18:00; Di–Fr 8:00–14:00; Do 8:00–14:00, 16:00–19:00; Feiertag zu
+23	Dr. Med. Uwe Zimmermann			2519	1410			Mo–Fr 8:00–14:00, Mo 15:00–18:00, Do 16:00–19:00
+33	Mrs. Sporty			2540	1410
+1	Praxis für Zahnheilkunde Dr. Andrius Sabl			2519	1410	0651 45530	www.zahn-trier.de	Sprechstunden nach Vereinbarung
+28	Kompetenzzentrum für angewandte pädagogische Psychologie	An den Kaiserthermen 5	Trier	2480	1411	0651 9919524	http://kap-info.de
+66	Schatzkammer			2514	1413			Di–So 10:00–17:00
+72	Wissenschaftliche Bibliothek der Stadt Trier			2515	1413		www.stadtbibliothek-weberbach.de/wissenschaftliche-bibliothek/	Di–Do 9:00–17:00; Fr 9:00–13:00; Sa–Mo zu
+86	Scheinbar	Weberbach 72	Trier	2526	1413
+72	Bibliothek des Deutschen Liturgischen Instituts	Weberbach 72a	Trier	2529	1414	0651 94808 0	http://dli.institute/wp/bibliothek-start/	Di–Mi 8:00–12:30; Mo, Do 14:00–17:00; Fr 8:00–12:30
+46				2469	1438
+66	Rheinisches Landesmuseum	Weimarer Allee 1	Trier	2516	1440		www.zentrum-der-antike.de/rheinisches-landesmuseum	Di–So 10:00–17:00
+44				2477	1442
+1	Jaeger und Harnisch			2504	1444	0651 9941320	jaegerundharnisch.de	Nach Vereinbarung
+45				2524	1447
+52				2533	1451
+46				2465	1452
+7	Dr. med. Ilka Fischer	Ostallee 47	Trier	2529	1463	0651 74644	http://hno-fischer-trier.com	Mo–Do 8:00–17:00; Fr 8:00–14:00
+75	Ballettakademie Alexander Sinelnikov	Egbertstraße 18	Trier	2500	1464	0176 83117550	www.ballettakademie-sinelnikov.de
+1	Dr. Hänsgen			2519	1467
+61	Old Pub	Gartenfeldstraße 7	Trier	2536	1476			Mo–Fr ab 17:00; Sa, So zu
+23	Dipl. Med. Gabriela Brück	Gartenfeldstraße 11		2535	1479
+67	Trierer Weinkulturpfad Treffpunkt			2483	1509
+67	Aussichtspunkt Petrisberg			2469	1530
+30	Babysatt Stillberatung	Kurfürstenstraße 38		2521	1532		babysatt.de	Mo, Do–Fr 9:00–17:00; Di–Mi 9:00–14:00
+28	Poliklinische Psychotherapieambulanz der Universität Trier			2545	1681	0651 201 2019
+50	Skatepark			2509	1727
+45				2506	1739
+46				2508	1740
+72	Universitätsbibliothek Trier, Lesesaal F			2480	1751		ub.uni-trier.de	Mo–Fr 8:00–21:00; Sa 10:00–15:00
+33	Luxfit	Klaus-Kordel-Straße 6	Trier	2536	1754	0651 999 900 20		Mo, Mi, Fr 7:00–21:00; Di, Do 10:00–21:00; Sa, So 10:00–14:00
+67	Turm Luxembourg			2512	1756
+36				2483	1783
+51				2478	1790
+86	Treffpunkt am Weidengraben e.V.	Am Weidengraben 5		2515	1854		taw-trier.de
+86	Bürgerhaus	Am Weidengraben 31 a	Trier	2528	1870		taw-trier.de
+72	Universitätsbibliothek Trier	Universitätsring 15	Trier	2460	1872		ub.uni-trier.de	Mo–Fr 8:00–24:00; Sa 9:00–19:00; So 11:00–15:00
+1	Zahnarztpraxis Weber			2471	2413		www.zahnarzt-waldrach.de
+39	Sportanlage Waldrach			2459	2515
+86	Bürgerhaus Bescheid	Schulstraße 13	Bescheid	2525	3921
+1	Zahnarzt Dr. Windberger			2550	4950
+0	Arztpraxis Worm			2533	4951
+52				2512	4978
+86	Haus der Begegnung	Saarstraße 3	Thalfang	2526	4985
+23	Dr. med. Anton Göppert	Bahnhofstraße 11	Thalfang	2531	4987	06504 2110
+40	Erholungs- und Gesundheitszentrum	Talstraße 3	Thalfang	2506	4988
+1	Dr. Dr. Schlags	Bahnhofstraße 13	Thalfang	2529	4991
+28,16	Praxis Hartmann-Tsigos			2562	561	0651 99219982	hartmann-tsigos.de
+45				2599	595
+23	Dr. Schaefgen			2623	597
+1	Dr. Guiraud			2627	602	0651 80212	www.zahnarzt-trierweiler.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi–Fr 8:00–12:00, 14:00–18:00
+86	Dorftreff	Hauptstraße 20	Trierweiler	2640	950
+67	Hungelsberg			2616	993
+67	Markuskapelle			2569	1158
+50	Zuppermarket - Projekt X Skatehalle	Aachener Straße 65	Trier	2563	1257	0651 99851400	palais-ev.de/skatehalle/	Di 15:00–19:00; Mi 16:00–21:00; Do 17:00–21:00; Fr 15:00–21:00; Sa 14:00–21:00; So 14:00–20:00
+87	KG Heuschreck Trier 1848	Katharinenufer 13	Trier	2603	1325		heuschreck.de
+48	Toni-Chorus-Halle	Ausoniusstraße 4	Trier	2611	1346
+44				2596	1347
+45				2595	1348
+27	Marlene Scheid	Bruchhausenstraße 12a	Trier	2612	1381
+14	St. Ursula	Lindenstraße 45	Trier	2619	1381
+1	Vitas Clinic City			2557	1385
+1	Dr. Hartwig Franzen			2565	1385			Sprechstunden nach Vereinbarung
+8	Dr. Franzen und Dr. Weisenstein	Böhmerstraße 7		2564	1385	065140071	www.orthopaeden-trier.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–17:00
+1,2	KFO Becker	Walramsneustraße 9	Trier	2586	1386		kfo-becker.de	Nach Vereinbarung
+23	Dr. med. Javad Rahmanzadeh			2564	1386	0651 74760	www.hausarzt-rahmanzadeh.de
+31	Lotus Thaimassage			2567	1386
+1	Botmann			2553	1388		zahnarzt-botmann.de
+20	Xcare - Praxis für Strahlentherapie			2636	1391	0651 995698 0	www.x-care.de/standorte/trier-ab-2021/
+23	Gemeinschaftspraxis Dres. med. Susanne Bartz und Klaus Lienkamp	Fleischstraße 13	Trier	2559	1396	06519940153	bartz-lienkamp.de
+20	Radiologische Gemeinschaftspraxis Trier	Fleischstraße 12-13	Trier	2559	1397	0651 41191	http://roentgenpraxis-trier.de	Mo–Fr 8:00–17:00; Mi 8:00–13:00
+24	Physiotherapie Isabell Klotten			2551	1399
+23	Dr. med. Claudia Weber-Multhaupt			2560	1399	0651 72107	www.praxis-cwm.de/praxis.html	Mo, Do 7:30–12:00, 15:00–17:00; Di 8:00–15:00; Mi 7:30–12:00; Fr 8:00–12:00
+22	Krankenhaus der Barmherzigen Brüder Trier			2626	1399	0651 208 0	http://www.bk-trier.de	Immer offen
+17	Dr. Nassim Alkaed			2551	1404		urologie-alkaed.de
+3	Natalja Razen			2551	1405
+3	Michael Philippos			2551	1405
+23	Papenberg			2576	1405
+66	Spielzeugmuseum	Dietrichstraße 51	Trier	2570	1405		http://www.spielzeugmuseum-trier.de	Di–So 11:00–17:00
+1	Ulrich Reeh			2555	1406
+0	Centromed Walentiny-Roubeix Hausärzte			2596	1407	0651 28033		Mo, Di, Do 7:00–13:00; Mi, Fr 8:00–13:00
+23	Peter Märtins	Brotstraße 51-52		2555	1407
+24	Neukirch	Stockplatz 2	Trier	2580	1407		www.kad-methode.de
+28	Vera Henrike Kluge;Dorothea Mundorf	Brotstraße 1	Trier	2556	1410
+28,16	Katja Scheuß			2571	1411
+80	CinemaxX Trier	Moselstraße 17	Trier	2589	1412		www.cinemaxx.de	Ab 13:00
+23	Dr. med. Monika Grundheber	Nordallee 1	Trier	2632	1413	0651 47479	http://onkologie-trier.de	Mo–Fr 8:30–11:30, Mo, Do, Mi 14:00–17:00; Sa, So, Feiertag zu
+61	Schickeria			2574	1413
+0,10	Hausärztliche Gemeinschaftspraxis Dr. Janina Kaschenbach-Preuß, Dr. Melanie Wiebe	Hauptmarkt 6	Trier	2564	1415	0651 975940	kaschenbach-wiebe.de	Mo–Fr 8:00–12:30
+3	Alexander Roberg	Kutzbachstraße 7	Trier	2596	1416
+1	Dr. Udo Scherer			2588	1416	0651 9941234
+23	Eduard Biwer	Kutzbachstraße 7	Trier	2595	1416			Mo, Di, Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+10	Bernhard Rendenbach	Kutzbachstraße 7	Trier	2595	1416
+10	Hans-Peter Laubenstein	Kutzbachstraße 7	Trier	2594	1417
+21	KfH Nierenzentrum Kutzbachstraße Trier			2595	1417
+6	Dr. Berg, Dr. Gerard, Dr. Franzen			2589	1417
+10	Andreas Becker	Kutzbachstraße 7	Trier	2594	1418
+1	Kabat			2596	1420
+1	Fakher			2596	1420
+77	VHS Trier	Domfreihof 1b	Trier	2571	1423
+72	Stadtbücherei Trier	Domfreihof 1b		2572	1424	0651 718 2420	www.stadtbuecherei-trier.de	Di–Fr 10:00–18:00; Sa 10:00–15:00
+78	KULTURSPEKTRUM	Domfreihof 1b	Trier	2570	1425		kulturspektrum-trier.de
+6	Dr. med. Christian Abel, Facharzt für Augenheilkunde	Nordallee 12		2607	1428	0651 40515	www.augenarzt-in-trier.de
+20	Fischer & Fischer			2620	1429	0651 99548 0	http://radiologie-trier-ehrang.de	Mo, Di, Do, Fr 8:00–17:00; Mi 8:00–12:00
+0	Dr. med. Roman Lamberti			2589	1435	0651 75882	http://hausarzt-lamberti.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00
+5	Dermatologische Gemeinschaftspraxis Dr. Wagner, Dr. Herrmann, Dr. Kenneweg, Dr. Vasa	Simeonstraße 11	Trier	2589	1435		http://hautaerzte-trier.de	Mo–Fr 8:00–13:00
+66	Stadtmuseum Simeonstift	Simeonstraße 60	Trier	2598	1436	0651 7181459	museum-trier.de	Di–So 10:00–17:00
+22	Klinikum Mutterhaus der Borromäerinnen Nord			2621	1437	0651 683 0		Immer offen
+66	Porta Nigra			2597	1438		www.zentrum-der-antike.de/de/monumente/porta-nigra/	Nov–Feb: Mo–So 9:00–16:00; März, Okt: Mo–So 9:00–17:00; Apr–Sep: Mo–So 9:00–18:00
+73	Dommusikschule Domchor			2557	1444
+66	Museum am Dom	Platz der Menschenwürde 1	Trier	2565	1450		www.museum-am-dom-trier.de
+6	Langenfeld & Kollegen			2599	1452			Mo–Fr 7:15–11:45, 12:45–17:00
+1	Güntzer & Brandstätter			2591	1453
+31	Suksabai	Porta-Nigra-Platz 4	Trier	2597	1454	0651 20069085	www.suksabai-ttm.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+1	Dr. Hendrik Scheiderbauer	Christophstraße 24	Trier	2590	1455	0651 42666	http://www.mkg-trier.de	Mo–Fr 8:30–13:00, Mo, Do 14:00–17:00, Di 15:00–19:00
+24	Reiland & Al-Shok			2638	1458
+3	Birgit Roth			2588	1461			Nach Vereinbarung
+80	Broadway Filmtheater - Kino	Paulinstraße 18	Trier	2611	1461	0651 141122	www.broadway-trier.de	Di–Do 16:00–20:30; Fr, Sa 14:30–21:30; So 14:00–20:30; Mo zu
+31	Siam Thaimassage			2612	1462			Mo–Fr 10:00–18:00
+13	PD Dr. med. Thomas Zimmer	Petrusstraße 4	Trier	2599	1463
+13	Dr. med. Sebastian Berberich	Petrusstraße 4	Trier	2599	1463
+16,28	Dr. med. Manuela Käfer	Christophstraße 18	Trier	2587	1463		kjp-praxis-trier.de	Sprechstunden nach Vereinbarung
+23	Dr. med. Dorothee Valenta	Petrusstraße 4	Trier	2599	1463
+45				2563	1464
+1	Chybych	Christophstraße	Trier	2586	1465		http://www.chybych.de
+44				2565	1465
+73	Karl-Berg-Musikschule der Stadt Trier	Paulinstraße 42b	Trier	2624	1466		www.musikschule-trier.de/Startseite/
+24	Sigrid Poth			2584	1469	0651 1708180
+28	Manfred Heinz			2584	1469	0651 45700		Termine nach Vereinbarung
+28	Angelika Schraft			2584	1470
+19	Medi Beauty Trier			2584	1470	0173 8985476	www.medibeautytrier.de
+0	Dr. med. Paul Liethen			2584	1470	0651 4367616		Sprechzeiten nach Vereinbarung
+23	Dr. I. Schmidt			2584	1470
+1	Dr. med. Christian Abel			2591	1473			Mo, Di, Do 8:00–12:00, 14:30–17:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+8	Wolfram Ortlieb	Christophstraße 9	Trier	2581	1477
+28	Dr. Michael Böske	Christophstraße 9	Trier	2581	1478
+1	Holger Schulze	Christophstraße 9	Trier	2581	1478
+75	Ballett im Hof	Maximinstraße	Trier	2613	1480	0651 9913883	http://www.ballett-im-hof.com
+1	Dr. Moritz Stetter & Dr. Felix Stetter			2584	1490	0651 40488	dr-stetter.com
+86	selbstverwaltetes Multikulturelles Zentrum Trier e.V.			2572	1491	0651 48497	http://www.multikulturelles-zentrum-trier.de
+75	Tanzstudio Wacht			2565	1497	0651 27938	www.tanzstudio-wacht.de
+33	Fitness First			2567	1499	0651 436660	www.fitnessfirst.de/clubs/trier-zentrum	Mo–Fr 7:00–22:00; Sa–So, Feiertag 9:00–20:00
+24	Physiotherapie Ursula Eicher			2564	1499
+19	Dr. Wolfhard Fries & Benedikt Mattes			2562	1502
+1	Dr. med. dent. Carolin Wunsch			2574	1505	0651 4072 0	http://www.wunsch-zahnarzt.de	Mo, Di, Do 8:00–13:00, 14:30–18:00; Mi 8:00–13:00; Fr 8:00–16:00; Feiertag zu
+70	ESC-Room-Trier			2575	1514		esc-room-trier.de	Mo–So 12:00–24:00
+24	Physiotherapie Michael Wollmann			2616	1517
+24	med in Schmerztherapie			2619	1518			Nach Vereinbarung
+61	Allegro	Güterstraße 55	Trier	2566	1538			Di–Fr 11:00–22:00; Sa, So 13:00–22:00
+73	Musik im Gartenfeld	Güterstraße 58	Trier	2574	1539
+75	Tanzclub Fantasy			2615	1560
+45				2648	1575
+75	Franks Tanzschule			2596	1583
+53	Bowling Room Trier			2636	1585	0651 976 890 29	www.bowlingroom.com	Mo–Do 17:00–23:00, Fr 14:00–2:00, Sa 17:00–2:00, So 10:00–22:00, Feiertag 11:30–17:00, Feiertag So 9:00–11:30
+61	Gasthaus Ternes	Domänenstraße 54	Trier	2605	1615	0651 1456897		Mo, Mi, Do 14:00–18:00; Fr, Sa 13:00–18:00; So 11:00–18:00
+0	Johannes Siede	Avelsbacher Straße 24	Trier	2633	1634	0651 22752		Mo–Fr 7:30–12:00, Mo, Di, Do 15:30–17:30; Feiertag zu
+44				2605	1644
+75	Tanzstudio Patricia Meier	Max-Planck-Straße 23	Trier	2556	1676		tanzstudio-trier.de/kurse-studio-trier
+6	Augenklinik Petrisberg			2568	1688
+3	Praxisklinik Trier			2563	1693	0651 979060	www.kinderwunsch-trier.de	Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–14:00
+17	Urologische Gemeinschaftspraxis	Max-Planck-Straße 7	Trier	2562	1706	0651 24030	www.urologie-petrisberg.de	Mo–Do 8:00–12:00, 15:00–17:00; Fr 8:00–14:00
+24	Praxis für Physiotherapie Christiane Tüffers & Jonas Manschel			2552	1733	0651 76200	http://www.christiane-tueffers.de
+67	Thiels-Burg			2587	1865
+52				2648	2262
+38	TC Kasel 1975 e.V.			2617	2440	0651 53287
+66	Besucherbergwerk Fell	Auf den Schiefergruben	Fell	2560	2993	065 02 99 40 19	www.bergwerk-fell.de	Di–So 10:00–18:00; Feiertag 10:00–18:00
+86	Bürgerhaus			2606	3817		naurath-wald.de/wohnen-mit-aussicht/buergerhaus-und-grillhuette/
+39	Sportplatz Thalfang			2618	4903
+64	Tierpark Exotic Park			2674	741			Auf Anfrage
+38	Clubhaus Sportverein Sirzenich			2692	967
+50				2679	974
+60	Schießsportanlage Postsportverein Trier			2704	1264
+39	Gebäude T			2679	1268
+39	Waldstadion			2711	1269
+52				2679	1278
+72	Hochschulbibliothek	Schneidershof	Trier	2682	1281	0651 8103207	www.hochschule-trier.de/hauptcampus/bibliothek	Mo–Do 9:00–18:00; Fr 9:00–13:00
+45				2675	1281
+64	Wildgehege Weißhauswald			2719	1300			Immer offen
+66	Haus des Waldes			2706	1327			Mai–Okt: Fr–So 14:00–17:00; Nov–Apr: Sa–So 14:00–16:00
+67	Weisshaus			2682	1334
+33,34	Mani Yoga			2650	1354
+44				2668	1432
+1	Dr. Helmut Knode	Benediktinerstraße 45		2677	1459	0651 122220	www.dr-knode.de
+40	Das NordBad an der Mosel			2700	1464	0651 7174351	www.swt.de	Mo–Fr 6:00–19:00; So, Feiertag 10:00–18:00
+39	Stadion Trier			2677	1493
+45				2677	1499
+33	Aktiv Fitness Trier	Thyrsusstraße 15	Trier	2657	1552		http://www.aktiv-sport-fitness.de	Mo–Fr 9:00–22:00; Sa, So 9:00–19:00
+35	DRAGON-Kampfsport Center			2661	1555	0651 998 763 6	www.dragon-kampfsport.de
+33	McFit	Zurmaiener Straße 155	Trier	2711	1566			Immer offen
+77	Volkshochschule			2652	1591
+86	Bürgerhaus Trier Nord			2651	1593			Mo 13:00–20:00; Di 10:00–16:00; Mi 12:00–18:00; Do 10:00–17:00; Fr 14:00–18:00; Sa, So, Feiertag zu
+33	Kieser Training	Herzogenbuscher Straße 52	Trier	2704	1618			Mo–Fr 7:00–21:30; Sa–So 9:00–18:00
+39	SWT-Arena	Fort Worth-Platz 1	Trier	2716	1638		www.arena-trier.de
+37	Treveris-Thermen Trier	Parkstraße 30	Trier	2710	1664		http://treveris-thermen.de	Mo, Mi, Do 12:00–22:00; Fr 12:00–23:00; Sa 12:00–19:00; So 12:00–20:00; Di zu
+1	Zahnärzte am Nells Park Dr. Pia Spaetgens Dr. Susanne Kydles			2684	1694	0651 14607770	znp-trier.de	Termine nach Vereinbarung
+61	BIG Trier e. V.			2702	1758
+35,33	Kampfsportakademie	Metternichstraße 37	Trier	2700	1763		ka-54.de
+33	Puria Gym			2742	1770	015221606242	http://www.puria-gym.com
+33	Bodystyle	Metternichstraße 39	Trier	2704	1772		www.bodystyle-trier.com
+27	Logotherapeutische Gemeinschaftspraxis Elli Kobela & Sabine Rettinger			2717	2201		logotherapie-trier.de
+40	Freibad Ruwertal			2717	2232	0651 52336	http://www.freibad-ruwertal.de
+31	Nuat-Phaen-Boran	Hauptstraße 78	Mertesdorf	2729	2310
+86	Bürgerhaus Mertesdorf	Hauptstraße 101	Mertesdorf	2730	2330		www.mertesdorf.de/gemeinde/buergerhaus/
+42	Tennisfreunde Mertesdorf 1994 e. V.	Zum Johannisberg	Mertesdorf	2723	2405
+46				2653	2405
+42	Tennisverein	Am Sauerborn 13	Fell	2746	2780
+1	Dr. Zesewitz	Kirchstraße 65a	Fell	2741	2810	06502 4990	http://zahnarztteam.com	Mo 8:00–14:00; Fr 8:00–13:30, 14:00–17:00
+41	Sportlerheim FC Büdlich-Breit-Naurath			2688	4071
+67	Naturdenkmal Kugelbaum			2687	4199
+23	Dr. med. Matthias Lazzaro, Dr. med. Martina Hausen-Benk	Biewerer Straße 217	Trier	2840	1721	0651 9960608	www.drlazzaro.de	Mo 8:00–11:00, 16:00–20:00; Di–Mi, Fr 8:00–10:00; Do 8:00–10:00, 16:00–18:00
+45				2792	1891
+44				2808	1916
+86	Pfarrheim Jugendheim	Adulastraße 24	Trier	2800	1921
+49	BlocSchokolade	Ruwerer Straße 27		2762	1940	0651 15042249	www.blocschokolade.de	Mo, Fr–So 10:00–22:00; Di–Do 10:00–23:00
+45				2821	1977
+30	Starke Vorstellung - Mental Hypnose Coaching			2832	2134
+27	Schappert & Goergen			2825	2143	0651 99349777	www.logopaedie-ruwer.de
+85	Vereinshütte Hundesport			2779	2476
+38	Vereinsheim SV"Fortuna" Fell 1924 e.V.			2766	2776
+67	Aussichtspunkt Kasterhütte			2813	3001
+63	Drachenflug-Schanze			2813	3376
+86	Bürgerhaus Büdlich	Kirchgasse 12	Büdlich	2816	4030
+86	Bürgerhaus Breit	Hauptstraße 28	Breit	2757	4069
+46				2902	83
+45				2873	1780
+72	Schulbibliothek Mäusheckerweg			2879	1785		fsg-trier.de/unsere-schule/schulbibliothek/	Mo–Do 7:45–16:00, Fr 7:45–16:00; Feiertag, Schulferien zu
+44				2884	1786
+42	ESV Ehrang Pfalzel 1928 e.V.			2868	1851		www.tvpfalz.de/liga/vereine/verein/v/11642.html
+24	Physiotherapie Pfalzel - Kläs & Team			2853	1934	0651 61 404	www.klaes-physiotherapie.de
+38	Vereinsheim SV Eintracht Ruwer	Auf Dorheck 33	Trier	2884	2215
+86	Bürgerhaus	Martinstraße 5	Riol	2938	2890
+44				2944	2909
+65	Fußball-Golf			2909	3042		www.fussballgolf-triolago.de
+79	Arena Waldsee			2932	3066
+65	Alpine Coaster Triolago	Zur Talstation 1	Riol	2874	3087		m13-hotel.de/de/sommerrodelbahn-moselbob
+65	Alpine Coaster Triolago	Zur Talstation 1	Riol	2895	3094		http://triolago.com
+65	Segway Parcours			2906	3096
+67	Aussichtspunkt Felsenkreuzkanzel			2877	3144		kulturdb.de/einobjekt.php?id=13187
+67	Parkplatz Mehringer Höhe - Moseltalblick			2850	3180
+67	Anjas Ruh			2944	3285
+67	Aussichtsturm Fünf-Seen-Blick			2860	3582
+39	Turnhalle	Schulstraße	Trier	2952	1786
+23	Dr. med. Thomas Böck			2973	1818	0651 69871	http://doktor-boeck.de
+67	Am Neuen Weg			3036	1822
+23	Gemeinschaftspraxis Parth-Gutmann			2988	1889	0651 9679100	www.praxis-parth-gutmann.de
+1	Dres. Zesewitz	Auf der Kenner Ley 7	Kenn	2981	2080	06502 4990	http://www.zahnarztteam.com/#kontakt	Mo, Do 8:00–18:00, Di 8:00–20:00, Mi 8:00–19:00, Fr 8:00–14:00
+1	Dr. Zesewitz	Gartenstraße 10	Kenn	3006	2221	06502 994990	www.zahnarztteam.com
+0,10,14	Dr. med. Peter-Franz Spürk	St.-Margarethen-Straße 3	Kenn	3020	2225	06502 92050		Di 9:30–11:30, 15:00–17:00; Fr 10:00–13:30; Mo 7:45–11:30, 16:00–19:00; Mi 7:45–11:30; Do 7:45–11:30, 16:00–19:00
+62	BattleKart Trier	Spitzstraße 20	Kenn	2974	2246	06502 40392 0	www.battlekart.com/de/trier
+66	Heimatmuseum Kenn	Im Ecken 11		3005	2259			So 14:00–16:00
+39	TuS Kenn			2975	2262
+38	Vereinshaus ASV Schweich			3014	2490		www.asv-faehrturm-schweich.de
+46				2966	2974
+78	Kulturzentrum Alte Schule			2972	3243
+66	Heimat- und Weinmuseum			2969	3243
+1	Dr. Caroline Lehnen	Brückenstraße 29	Mehring	2980	3270		www.zahnarztpraxis-mehring.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–19:00; Mi 8:00–14:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+67	Schöner Ausblick			3028	3320
+46				2969	3360
+48	Finnenbahn Mehring/Pölich			3017	3387
+67	Huxlay			2994	3408
+44				3024	3901
+69	Indoor-Spieleparadies			3030	3903		www.landal.de/parks/sonnenberg/im-und-um-den-park
+40	Hallenschwimmbad			3027	3907
+54	Minigolf			3024	3908
+49	Wald Abenteuer			3029	3921
+67	Keschnänsz Felsen			2997	4051
+67	Gräfendhroner Wacken			2963	4812
+39	Schulturnhalle Aach-Newel			3110	1154
+86	Bürgerhaus Butzweiler	Schulstraße 2	Newel	3135	1158
+52	Boule			3122	1171
+67	Hochburg			3108	1511		kulturdb.de/einobjekt.php?id=17152
+67	Ehranger Kanzel			3064	1826
+0,10	Dr. med. Walter Gradel;Dr. med. F. Meier-Gerwig			3081	1843	0651 96850 0	gesund-in-ehrang.de	Mo–Fr 8:00–12:00, Di–Do 15:30–18:00, Mo, Do 18:00–19:00
+1	Dr. med. dent. Martina Collet			3076	1851	0651 6039		Di–Fr 8:30–13:00, Mo, Do 14:00–18:00, Di 14:00–17:00
+3	Dr. med. Susanne Fabricius			3075	1854	0651 63600		Mo, Mi, Fr 8:00–12:00, Mo 14:30–17:00, Di 8:00–15:00, Do 9:00–12:00, 16:00–18:00
+1	Dr. Eva-Maria von den Hoff			3075	1855	0651 64442	www.evondenhoff.de/index.html	Mo–Fr 8:00–13:00, Mo, Di, Do 14:00–18:00
+86	Jugendtreff Blue			3101	1855		palais-ev.de/jugendtreff-blue/
+86	Bürgerhaus Ehrang			3101	1865		www.buergerhaus-ehrang.de
+67	Heidenstuben			3150	1898
+46				3138	2445
+57	Yacht-Wassersportclub Schweich			3143	2496		www.yachtclub-schweich.de
+46				3098	2708
+66	Feuerwehrmuseum			3080	2710
+67	Moselkino Leiwen			3108	3783		leiwen.de/verzeichnis/moselkino/
+64	Wildgehege			3085	3857			Immer offen
+67	Panoramablick Carpe-diem			3092	3891
+67	Panoramablick			3114	3902		leiwen.de/verzeichnis/panoramablick/
+44				3065	3909
+40	Panoramabad "Roemische Weinstraße"			3093	3910	06507 3009		15. Mai–15. Sep Mo–Do 12:00–19:00; 15. Mai–15. Sep Fr–Sa, Feiertag 10:00–19:00
+44				3066	3924
+60	Schützenverein Leiwen			3065	4002
+67	Zummethöhe			3145	4076
+44				3109	4793
+52				3112	4794
+46				3111	4795
+86	Bürgerhaus Olk	Römerstraße 1	Ralingen	3170	529
+67	Aussichtspunkt Geyersley			3189	1500		kulturdb.de/einobjekt.php?id=4177
+0	Elena Schultheiß, Fachärztin für Allgemeinmedizin und Geriatrie			3186	1994	0651 64792	praxisehrang.de
+86	Jugendtreff Ehrang - Quint e.V.	Merowingerstraße 66	Trier	3165	2012
+67	Ehemaliger Aussichtspunkt Königplatz			3240	2110		kulturdb.de/einobjekt.php?id=47727
+48	MRS Spory	Im Handwerkerhof 3	Schweich	3241	2292
+52				3188	2338
+0	Medicum Schweich	Bei den Weiden 4	Schweich	3214	2418	06502 1019	http://medicum-schweich.de	Mo–Fr 8:00–12:00; Mo 15:00–18:00; Do 16:00–19:00
+44				3242	2423
+52	Boule-Platz			3241	2423
+0	Hausarztpraxis Alexandra Lehnen	Bei den Weiden 2	Schweich	3213	2424		hausarztpraxis-lehnen.de
+0	Hausärzte Schweich			3205	2450		hausaerzte-schweich.de
+33	Hill-Fitness Schweich	In den Schlimmfuhren 18	Schweich	3186	2457		www.hill-fitness.de
+45				3167	2458
+44				3170	2477
+46				3189	2479
+46				3167	2483
+25	Privatpraxis Dr. Harald Wagner			3203	2489		osteopathie-schweich.de	Mo–Do 8:30–13:00, 13:30–18:00; Fr 8:30–12:00
+40	Erlebnisfreibad Schweich			3166	2490		www.wasser-schweich.de/baederbetriebe/	15. Mai–10. Sep Mo 10:00–19:00, 15. Mai–10. Sep Di, Mi 7:00–19:00; 15. Mai–10. Sep Do–So, Feiertag 8:00–19:00
+23	Ärztehaus Schweich			3198	2493		www.aerztehausschweich.de	Diverse
+50				3173	2494
+86	Bürgerzentrum			3175	2500
+44				3191	2502
+3	Frauenarztpraxis Michaela Mathony			3191	2511	06502 2244		Mo–Do 7:30–13:00, 14:00–17:00; Mi 7:30–17:00; Fr 7:30–12:00
+24	Physiotherapie Meryem Kamber-Türkkan			3235	2514		www.physio-meryem.de
+1	Dr. med. dent. Hans N. Heuls			3205	2516			Nach Vereinbarung
+30,25	Peter Müller			3205	2516
+6	Augenarztpraxis	Steinerbaum 2	Schweich	3205	2517		augen-schweich.de	Mo–Fr 8:00–12:00, Mo 14:30–18:00, Di, Do 14:30–17:00
+15	Nervenarztpraxis Schweich Dr. R Touysserkani	Brückenstraße 4	Schweich	3168	2520	06502 99664801	http://www.nervenarztpraxis-schweich.de
+28	Renate Banning			3189	2523		www.renate-banning.de
+0	Dr. Amin Sharifi	Brückenstraße	Schweich	3188	2524	06502 7001	dr-sharifi.de	Mo–Fr 8:00–12:00
+1	Dr. med. dent. David Letzelter			3166	2525	06502 994433		Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+86	Kultur- und Tagungsstätte neue Synagoge			3234	2528		kulturdb.de/einobjekt.php?id=5846
+31	Surapy Wellness & Lounge	Richtstraße 33	Schweich	3239	2534		www.surapy.de	Termine nach Vereinbarung
+38	Vereinshaus TuS Mosella Schweich	Mathenstraße 39	Schweich	3188	2562		mosella-schweich.de
+39	Sporthalle TuS Mosella Schweich e.V.	Mathenstraße 39	Schweich	3189	2564		mosella-schweich.de
+67	Mehringer Berg			3163	2885
+52				3224	3445
+23	Gemeinschaftspraxis Dr. med. Alfons Ludes und Thorsten Koech	Poststraße 5	Leiwen	3202	3815	06507 93630
+46				3171	3874
+67	Laurentiuskapelle			3224	3892
+52				3230	3987
+67	Fährfels-Plateau			3231	4064
+67	Vogelsang			3224	4103
+67	Harpelstein			3152	4633
+39	Sportlerhaus Horath			3153	4790
+56	Indoor Reitplatz			3296	2583
+56	Pferdesportanlage Gosert			3333	2723		www.pferdesportanlage-gosert.de
+66	Enscher Dorfmuseum			3262	3323
+67	Lungenspitz			3268	3879
+67	Konstantinhöhe			3302	4077
+56	Hof Kron			3260	4270
+63	Modell Flughafen			3379	25		http://www.mff-albatros-eisenach.de/wordpress/?page_id=189
+86	Bürgerhaus Kordel	Kreuzfeld 10	Kordel	3393	1330
+23	Dr. med Hermann-Josef Dixius			3362	1344	06505 1022	http://dr-dixius.de	Mo–Do 7:45–12:00, 15:00–18:00; Mi, Fr 7:45–12:00; Sa, So, Feiertag zu
+23	Praxis Dockner	Bergweg 3	Kordel	3428	1366	06505 466	http://www.praxis-dockner.de	Mo–Fr 8:30–12:00, Mo–Do 17:00–19:00; Mi 8:00–9:00, 12:00–13:00
+60	Schützenhaus			3354	1432
+67	Meulenwald-Moseltal-Blick			3424	2248
+60	Vereinshaus SSF Schweich			3440	2444
+56	Reitstall Lörscher	Am Golfplatz 2	Ensch	3359	3151		http://www.reitstall-loerscher.de
+55	Golf Club Trier e.V.			3435	3180		www.golf-club-trier.de
+66	Haus der Krippen	Hauptstraße 83	Klüsserath	3445	3516		http://www.krippenmuseum.info	Sa, So 14:00–18:00
+86	Jugendraum Klüsserath	Gartenfeldstraße	Klüsserath	3439	3543
+39	Sport- und Festhalle Klüsserath	Mittelstraße	Klüsserath	3441	3550
+39	Stadion Leiwen-Köwerich			3352	3571
+86	Jugendheim Köwerich	Schulstraße 1	Köwerich	3400	3713
+67	Backofen			3410	3816
+86	Kultur- und Marktscheune			3539	681
+72	Bücherei Welschbillig			3537	681
+29	Podologie Nicole Kimmlingen	Petersplatz 5	Welschbillig	3533	681	06506 9109991
+1	Zahnarztpraxis Almousa			3537	700			Mo 14:00–17:00; Di–Fr 8:00–12:00; Mi 15:00–19:30
+38	Sportverein Kordel			3450	1404
+40	Kylltalbad Kordel			3458	1448	06505 1308	http://www.trier-land.de/vg_trier_land/Freizeit/Kylltalbad/	Mo 12:00–19:30, Di 7:00–19:30, Mi–So, Feiertag 10:00–19:30
+86	Bürgerhaus Bekond	Schulstraße 6	Bekond	3488	3052
+67	Schönste Weinsicht			3489	3640
+39	Motocross Klüsserath			3518	3704
+66	Museum Noviomagi			3512	3944		www.neumagen-dhron.de/kunst-kultur/museum-noviomagi/
+35	Kampfsport Akademie Föhren	Am Reischelbach 6	Föhren	3569	2578	06502 4043220
+86	Bürger- und Vereinshaus Föhren	Hauptstraße 1	Föhren	3574	2612
+52				3567	2621
+86	Jugendfreizeitheim Föhren			3573	2632
+24,25	Praxis Rosi Lejeune			3585	2646	06502 1722		Feiertag zu; Mo, Di, Do 8:00–20:00, Mi 8:00–13:00, Fr 8:00–17:00; nach Vereinbarung
+44				3615	2661
+66	Heimatmuseum Föhren	Hofstraße 22	Föhren	3615	2673
+87	Malteser Hilfsdienst e.V. Ortsgruppe Föhren			3590	2726		www.malteser.de/standorte/foehren.html
+0,14,10,25,12	Das Ärztehaus im Industriepark Region Trier			3582	2857	06502 9963 0	aerztehaus-foehren.de/home.html	Mo–Di 7:30–16:00; Mi 7:30–13:00; Do 9:30–18:00; Fr 7:30–13:00
+67	Türmchen			3566	3887
+60	Schützenhaus Neumagen-Dhron			3588	3891
+0,10,11	Dr. med. Michael Bohlander			3572	3967	06507 992222	www.praxis-bohlander.de
+24	Mr. Physio			3573	3968			Mo–Do 10:00–18:00; Fr 8:00–18:00
+39	Sporthalle Realschule plus Neumagen-Dhron	Balduinstraße 16	Neumagen-Dhron	3584	3980
+0	Dr. med. Karl Kasper	Brückenstraße 37	Neumagen-Dhron	3628	4010	06507 2220
+67	Blick auf Dhron			3569	4068
+67	Blick auf die Moselloreley			3629	4243
+86	Begegnungsstätte Minheim	In der Olk 2	Minheim	3649	4340
+44				3648	4393
+75	nuMotion-DanceCompany Studio			3649	4394	017684338579	http://numotion-dancecompany.de
+86	Bürgerhaus Minheim	Moselweinstraße 3 A	Minheim	3650	4394
+67	Kanzel			3632	4890
+67	Hirschfelsen			3648	4932
+86	Bürgerhaus Ittel			3693	901
+52				3676	1649
+39	Turnhalle Rodt			3709	1721
+67	Aussichtsturm Zemmer			3715	1781
+86	Bürgerhaus			3745	3151
+67	Pestkapelle			3734	4330
+67	Wintricher Großer Herrgott			3732	4506
+38,41	SV Idesheim/Ittel			3751	818
+86	Bürgerhaus Daufenbach	Bahnhofstraße 1	Zemmer	3763	1396
+30	Naturheilpraxis Sandra Haase			3779	3099		naturheilpraxis-sandra-haase.de
+39	Turnhalle	Bahnhofstraße 12a	Hetzerath	3787	3117
+1	Zahnarzt Richard Derber	Bahnhofstraße 6	Hetzerath	3783	3129	06508 99090	www.dr-derber.de
+67	Eifelblick			3804	3723
+67	Drachenfliegerplatz			3775	3877
+63	Drachenfliegerplatz Neumagen-Dhron			3774	3877		www.dfc-trier.com/gelaende/neumagen/
+67	Weißlei			3832	3937
+46				3803	4187
+45				3800	4188
+4	Dr. Sascha Kalkbrenner	Im Steinerling 1	Piesport	3824	4189	06507 7099860	drkalkbrenner.de	Mo, Di, Do 8:00–12:00, 14:00–17:00, Mi 8:00–12:00, Fr 8:00–12:00, 14:00–16:00; Feiertag, So, Sa zu
+38	Sportverein "Mosella" Niederemmel			3802	4192		svniederemmel.de
+67	Moselloreley			3761	4346
+67	Rotlay			3805	4364
+67	Burglay			3820	4428
+46				3864	1845
+66	Heimatmuseum	Schleidweilerstraße 24	Zemmer	3921	1955		kulturdb.de/einobjekt.php?id=1240
+38,41	1. FC Zemmer	Am Sportplatz 2	Zemmer	3903	2057
+45				3912	2067
+67	Spoarkapelle			3880	4044
+67	Hotel/Restaurant Moselpanorama			3891	4093
+66	Römische Großkelteranlage Piesport			3859	4113		www.piesport.de/kultur-geschichte/kelterfuehrungen	Immer offen
+86	Bürgerhaus Alt-Piesport	Ausoniusufer 6	Piesport	3861	4147
+67	Panoramablick			3897	4292
+52	Idenheimer Boule-Platz			3984	699
+39	Turnhalle			4042	744
+0	MVZ Hausärztliche Versorgung Zweigpraxis Schönfelderhof			4048	1901		www.mvz-trier.de/mvzt/hausaerztliche-versorgung/
+86	Bürgerhaus Dierscheid	Karl-Kaufmann-Weg 15	Dierscheid	3978	2563
+39	Sportzentrum Sehlem			4002	3415
+24	Pelm & Klasch			4035	3793	06578 989310
+86	Bürgerhaus Kesten	Im Weingarten 3	Kesten	4033	4573
+86	Jugendheim			4078	764
+44				4093	787
+86	Bürgerhaus Heckenmünster	Am Bendersbach 22a	Heckenmünster	4089	2904
+86	Bürgerhaus Alte Schule	Zum Rosenthälchen		4132	3762
+30	Janina Jacobi			4082	4566	01702403826	http://janina-jacobi.de	Nach Vereinbarung
+67	Kätzchen			4098	4697
+67	Rastplatz Braunsberger Juffer			4142	4876
+86	Jugendheim Sülm	Hauptstraße 11	Sülm	4217	730
+86	Bürgerhaus Dahlem			4150	919
+1	Polednik Georg Zahnarzt			4206	4529	06535 933500
+86	Jugendraum Osann-Monzel			4218	4531
+44				4182	4546
+52				4181	4551
+66	Vereinigte Museen im Jacobshof	Hauptstraße 16	Oberstedem	4297	70			1. Sa im Monat, 1. So im Monat 10:00–17:00
+27	Claudia Leitner			4304	1409	06562 974413
+26	Ergotherapie			4304	1410	065 62 97 44 17
+24	Marius Klein			4304	1410	065 62 97 44 15
+1	Zahnarztpraxis Funke	Wiedenhofen 19	Speicher	4304	1410	06562 974444	wp.zahnarzt-funke.de	Mo, Mi 9:00–12:30, 14:00–18:00; Di, Do 9:00–12:30, 14:00–19:00
+28	Manuela Backes			4304	1411	06562 974422
+39	Peter - Rauen - Arena			4254	3466
+52	Boule Platz			4272	3471
+0	Lydia Lombard	Im Kordel 5	Salmtal	4268	3471	06578 858		Mo–Fr 8:30–11:30
+86	Bürgerhalle Salmrohr	Im Kordel 5 D	Salmtal	4260	3474	06578 989444	http://salmtal.de
+56	Reiterhof Noviand			4303	4813		www.reiterhof-noviand.de
+66	Römische Weinkelteranlage Noviand			4262	4815		www.mosellandtouristik.de/de/moselland-von-a-z/is/Roemische-Kelteranlage_Maring-Noviand/deskline.html	Nach Vereinbarung
+46				4328	4913
+52	Bouleplatz Maring-Noviand			4297	4942
+39	Turnhalle Maring-Noviand			4295	4946
+75	ADTV Tanzcenter Bitburg	Johannes-Kepler-Straße 8	Bitburg	4430	481	06561 6943590	tanzcenter.de
+66	Töpfereimuseum			4366	1400
+39	Body Shop			4420	1575
+38	ASV Dreis e.V.			4372	3194
+44				4510	146
+56	Philippshof			4492	194		philippshof-masholder.de
+39	Sportschule Bitburg	Charles-Lindbergh-Allee 12	Bitburg	4455	408
+53	Bowling Center Bitburg	Charles-Lindbergh-Allee 5	Bitburg	4456	431	06561 6699788	http://www.bowling-center-bitburg.de	Mo–Do 15:00–23:00, Fr, Sa 15:00–1:00, So 14:00–23:00; Feiertag zu
+39	Sportschule Bitburg			4477	496
+67	Altricher Alte Eiche			4509	3974
+59	Eissporthalle Bitburg	Güterstraße 7	Bitburg	4614	259	06561 8447	www.eissporthalle-bitburg.com	Di–Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:00, 14:00–22:00; Sa 13:00–17:00, 18:00–22:00; So 10:00–18:00
+45				4596	361
+86	Jugendheim Mötsch			4638	565
+64	Eifelpark			4603	1121		www.eifelpark.de
+68	Sandstrand Piratensee			4628	1131
+80	Waldkino			4596	1151
+55	Eifel Mountain Golf Course			4650	1795
+23	Uwe M. Reinert	Bahnhofstraße 18	Binsfeld	4615	2024
+1	Drs. Weber / Schell / Peters	Bahnhofstraße 10	Binsfeld	4630	2025
+86	Bürgerhaus			4553	2392
+39	Flugmodellverein Lieserfalken e.V. Wengerohr			4629	4305
+63	Drachenflieger Moselfalken e. V.			4615	4933
+67	Donnerkreuz			4573	4945
+44				4699	179
+27		Brodenheckstraße 24	Bitburg	4708	194	06561 9479311	therapie-bitburg.de
+4	Kinderärzte Bitburg – Dres. Abdo & Team	Brodenheckstraße 24	Bitburg	4708	195	06561 8904	kinderaerzte-bitburg.de
+23	Gemeinschaftspraxis S. Fetzer und Dr. O. Grün			4700	199			Mo 8:00–13:00; Di 8:00–13:00, 15:00–17:00; Mi 8:00–12:30; Do 8:00–13:00, 15:00–17:00; Fr 8:00–13:00
+15	Neurozentrum Eifel			4717	199		neurozentrum-eifel.de
+72	Bibliothek der Stadt Bitburg			4708	202			Mo 9:00–13:00; Di 9:00–18:30; Mi–Fr 9:00–13:00, 15:00–18:30; Feiertag zu
+26	PuR - Prävention und Rehabilitation			4682	206		www.purpraxis.eu
+52				4671	207
+44				4670	207
+66	Fritz von Wille Museum	Bedaplatz 1	Bitburg	4712	208	06561 964511		Di 15:00–18:00; Feiertag zu; nach Vereinbarung
+66	Bitburger Erlebniswelt	Römermauer 2	Bitburg	4745	223	06561 142497	visit.bitburger.de
+23	medicus Eifler Ärzte eG MVZ Bitburg			4731	232
+31	Sawadee ThaiMassage			4676	233
+66	Kreismuseum	Trierer Straße 15	Bitburg	4696	233			Nov–Feb: So 14:00–17:00; März–Okt: Di, Mi 11:00–17:00; März–Okt: Do–So 14:00–17:00
+77	Volkshochschule Bitburg e.V.	Rathausplatz 4	Bitburg	4746	238		vhs-bitburg.de
+1	Zahnarzt Dr. Mohr	Thilmanystraße 5	Bitburg	4684	255
+22	Marienhaus Klinikum Eifel Bitburg	Krankenhausstraße 1	Bitburg	4717	264	06561 64 0	www.marienhaus-klinikum-eifel.de	Immer offen
+23	Ärztehaus des Marienhaus Klinikum Eifel Bitburg	Krankenhausstraße 1	Bitburg	4714	270
+23	Dres. med. Dick/Selzer			4725	274	06561 1015		Mo–Fr 7:30–12:00, Mo, Di 15:00–17:00, Do 15:00–18:00, Sa nach Vereinbarung; Feiertag zu
+1	Dr. Andreas Knoll			4721	276	06561 3010
+40	Cascade Erlebnisbad	Talweg 4	Bitburg	4737	299	06561 96830	www.cascade-bitburg.de	Di, Mi, Fr 13:00–21:00; Sa 9:00–21:00, So 9:00–20:00; Feiertag ab 9:00
+44				4699	317
+56	Reitschule Bitburg			4661	366
+7	Dr. Peter Kußerow	Am Kollenberg 3a	Dudeldorf	4744	1312
+29	Med. Fußpflege LaPierre			4728	1330
+39	Turnhalle			4732	1338
+38	Sporthaus SV Dudeldorf	Kapellenstraße 33	Dudeldorf	4698	1383
+66	Heimatmuseum	Wittlicher Straße 23	Binsfeld	4654	2095
+86	Bürgerhaus	Brühlstraße 9	Bergweiler	4680	3225
+63	Modellflugverein Säubrenner Wittlich			4728	3539
+56	Walburgishof			4734	3724
+33	EXICE FITNESS	Am Kleinen Rotenberg 16	Wittlich	4748	3834	06571148888	www.exice-fitness.de/wittlich.html	Mo–Fr 6:00–0:00; Sa–So 8:00–20:00; Feiertag 9:00–17:00
+86	Jugend- und Bürgerhaus Wengerohr	Bornweg	Wittlich	4697	4341		jub-wengerohr.de
+86	Jugendhaus Wengerohr	Bornweg 2	Wittlich	4699	4344
+30,25,24	Physiotherapeut Daniel Besch	Eifelstraße 17	Wittlich	4747	4387	065719990475
+13	Zentrum für Magen- und Darmgesundheit			4713	4416	06571 956240	www.zentrum-magen-darmgesundheit.de	Mo–Do 7:30–13:00, 14:00–17:00; Mi, Fr 7:30–13:00
+67	Schöne Aussicht			4674	4966
+67	Moselblick			4711	4978
+42	Tennishalle	Auf Paulskreuz 19	Bitburg	4764	143
+39	Sporthalle St. Matthias	Prümer Straße 18	Bitburg	4777	153
+1	Zahnarztpraxis Dr. Springer	Theobald-Simon-Straße 43	Bitburg	4778	195
+42	Tennis-Club Bitburg	Am Tennisplatz 8	Bitburg	4786	222
+86	Haus der Jugend	Rathausplatz 6	Bitburg	4751	240		www.hdj-bitburg.de
+24	Physio Bitburg - Mulbach Hugo	Kölner Straße 12	Bitburg	4766	251	06561 695233	www.physiobitburg.de	Mo–Do 8:00–19:00; Fr 8:00–17:00; Feiertag zu
+20	Radiologische Praxis Bitburg			4765	296	06561 9663 0	www.radiologie-bitburg.de	Mo, Di, Do 8:00–17:00, Fr 8:00–16:00; So, Sa, Mi, Feiertag zu
+45				4752	359
+36				4754	361
+45				4761	365
+44				4751	367
+80	Skyline Theater			4847	1992
+39	Sport- und Freizeitgelände Niederkail			4753	2476
+60	Schützengesellschaft 1883 Wittlich			4830	3699
+44				4811	3806
+33	LADYLIGHT Frauenstudio	Rommelsbach 18a	Wittlich	4839	3825	06571 9549592	www.ladylight-wittlich.de
+24	Physio Bank			4831	3850	06571 9555340	www.physio-bank.de	Mo–Do 8:00–19:00; Fr 8:00–16:00
+0	Günther Mück			4848	3870	06571 7420		Mo, Di, Do 8:00–15:00; Mi 8:00–13:00; Fr 8:00–14:00
+0	Dr. Simone Badis			4848	3871		dr-badis-wittlich.de	Mo, Fr 8:00–14:00, Di, Do 8:00–13:00, 14:00–16:00, Mi 8:00–13:00
+21	Dialyse Classen	Untere Kordel 33	Wittlich	4837	3877
+72	Stadtbücherei Wittlich	Schloßstraße 10	Wittlich	4846	3906	06571 27036		Di 11:00–19:00; Mi, Do 11:00–18:00; Fr 9:00–18:00; Sa 9:00–14:00
+39	Therapie- & Trainingszentrum Engel	Römerstraße 37		4812	3913	06571 27202		Mo–Fr 8:00–21:00; Sa–So 11:00–14:00
+80	Kinopalast Eifel|Mosel|Hunsrück	Brautweg 3	Wittlich	4835	3936	06571 956266 0	www.kinopalast.info/wittlich
+5	Hautarztpraxis Dr. Anke Süß	Kurfürstenstraße 23a	Wittlich	4849	3937	06571 9540590	hautarztwittlich.de
+86	EVENTUM Wittlich	Brautweg 5	Wittlich	4828	3941		http://eventum.wittlich.de
+75	Tanzstudio Patricia Meier	Kurfürstenstraße 51	Wittlich	4837	3962		tanzstudio-trier.de/kurse-studio-wittlich
+44				4846	3980
+39	Sporthalle BBS	Max-Planck-Straße 3	Wittlich	4836	4039
+38	Polizei-Sportverein Wengerohr	Zur Polizeischule 1	Wittlich	4760	4312	06571 260500
+39	Turnhalle Liesertal-Schule		Wittlich	4753	4316
+45				4759	4318
+39	TC Schwarz-Weiss Ürzig			4819	4951
+38	SV Ürzig 1921			4827	4965
+87	Auf der Schopp			4909	1764
+86	Bürgerhaus	Hauptstraße 60	Spangdahlem	4857	1806
+45				4890	2000
+72	Base Library			4854	2010
+45				4904	2011
+1	Zahnklinik			4930	2023
+45	Basketball Court			4914	2027
+37	Banja			4928	2839		banja-landscheid.de
+38,52	Vereinshütte Bouleclub			4901	3789
+52	Bouleclub Saubrenner Wittlich e.V.			4899	3789
+40	Vitelliusbad	Im Sportzentrum	Wittlich	4907	3804		www.wittlich.de/buerger-und-verwaltung/staedtische-einrichtungen/vitelliusbad.html
+36				4874	3822			Immer offen
+66	Jüdisches Leben in Wittlich			4881	3856			Di–So 14:00–17:00, Mi 9:30–12:00
+24	Physiowerk GmbH	Himmeroder Straße 52a	Wittlich	4889	3856			Mo–Fr 9:00–18:00; Sa 10:00–14:00
+86	Kultur- und Tagungsstätte Synagoge	Himmeroder Straße 44	Wittlich	4881	3857		www.wittlich.de/de/leben-in-wittlich/kultur/museen/kultur-und-tagungsstaette-synagoge/
+66	Städtische Galerie	Neustraße 2	Wittlich	4861	3874	06571 146610	www.wittlich.de/de/leben-in-wittlich/kultur/museen/staedtische-galerie-im-alten-rathaus/	Mo–Fr 9:00–17:00
+31	Traditionelle Thailändische Massage	Neustraße 39	Wittlich	4870	3884	06571 9546428		Mo–Fr 9:00–19:00; Sa 9:00–18:00
+23	Priv. Doz. Dr. med. Sybille Pflieger-Bruss			4903	3891	06571 9007390	www.hautpraxis-pfliegerbruss.de	Auf Anfrage; Mo 8:00–14:00 offen Privatsprechstunde; Di, Mi 8:00–13:00; Fr 8:00–12:00; So, Feiertag zu
+16,28	Dipl.-Psychologe Andreas Schulte			4912	3894			Mo 8:00–14:00, 17:00–19:00, Di–Do 8:00–19:00, Fr 8:00–16:00
+24,25	Eddie Dorland	Schloßplatz 7	Wittlich	4852	3901	06571 20707	eddie-dorland.de	Mo–Fr 8:00–20:00; Termine nach Vereinbarung
+77	Volkshochschule Wittlich Stadt und Land e. V.	Burgstraße 59	Wittlich	4871	3905		vhs-wittlich.de
+6	Augenzentrum Wittlich	Burgstraße 63	Wittlich	4875	3909	06571 96250	mvz-augenklinik.de/de/wittlich	Mo–Fr 7:45–12:15, Mo–Do 13:45–16:15
+33	Clever fit	Schloßstraße 5	Wittlich	4857	3911	06571 9542119	www.clever-fit.com	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+1	Dr. Mai Wantzen			4880	3915	06571 8049
+5	Hautarztpraxis Dr. Freitag	Unterer Sehlemet 8	Wittlich	4864	3937	06571 910000	http://www.drs-freitag.de	Nach telefonischer Vereinbarung
+1	Zahnarztpraxis Seidel	Unterer Sehlemet 1	Wittlich	4871	3937	06571 6868	seidel-wittlich.de	Nach Vereinbarung
+36				4870	3968
+45				4974	2068
+46				4988	3438
+45	Bolzplatz			4957	4048

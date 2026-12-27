@@ -1,0 +1,846 @@
+23	Dr. Esser			18	127
+66	Naturkundliches Heimatmuseum		Pommelsbrunn	33	130		www.mein-pommelsbrunn.de/index.php?bereich=verein_id&id=1&menu=1&inline=1&auswahl=0	So 14:00–17:00
+66	Badhaus	Dorschstraße 2		23	141			9:00–18:00
+67	Bastei			44	190
+67	Zankelstein			41	198
+78	Patchwerk	Etzelwanger Straße 1a		32	690		http://patchwerk.net
+67	Sommerberg			0	724
+38,41	Stammtisch Schall'ke '62			25	2167
+22	St. Anna Krankenhaus	Krankenhausstraße 16	Sulzbach-Rosenberg	47	2290	09661 520 0	www.kh-as.de
+7	Dr. med. Stefan Wagner (Facharzt für Hals-/Nasen-/Erkrankungen)	Krankenhausstraße 16 A	Sulzbach-Rosenberg	45	2300
+16,28,15,17	Dr. med. Klaus Gebel (Facharzt für Neurologie und Psychiatrie)	Krankenhausstraße 16 A	Sulzbach-Rosenberg	44	2300	09661 54435
+23	Fachärztezentrum St. Anna	Krankenhausstraße 16 A	Sulzbach-Rosenberg	45	2302
+19	Marc Wenzl (Praxis für Neurochirurgie)	Krankenhausstraße 16 A	Sulzbach-Rosenberg	45	2303	09661 8746600	www.wenzl-neurochirurgie.de	Mo–Fr 9:00–13:00; Di 11:00–12:30, 13:30–16:30; Do 15:00–20:00; Sa, So, Feiertag zu
+45				21	2336
+45				14	2343
+36				38	2354
+73	Sing- und Musikschule Sulzbach-Rosenberg	Im Schloss 3	Sulzbach-Rosenberg	49	2356	09661 510 2300	www.sms-suro.de	Mo, Di, Do 11:00–16:00; Mi 12:00–17:00; Fr 11:00–15:00
+79	Historische Druckeri Seidel	Bindergasse 5	Sulzbach-Rosenberg	48	2389		http://www.historische-druckerei-seidel.de
+66	Ehemalige Synagoge in Sulzbach-Rosenberg	Synagogenstraße 9	Sulzbach-Rosenberg	44	2394
+66	Literaturarchiv Sulzbach-Rosenberg	Rosenberger Straße 9	Sulzbach-Rosenberg	47	2408	09661 815959 0	www.literaturarchiv.de
+87	Deutsche Pfadfinderschaft St. Georg (DPSG) Stamm Sulzbach-Rosenberg	Adolph-Kolping-Straße 1 a	Sulzbach-Rosenberg	22	2428	0151 70225670	www.pfadfinder-suro.de
+1	Zahnarztpraxis Lehmann	Rosenberger Straße 34	Sulzbach-Rosenberg	38	2433	09661 4961
+24	Physiotherapie Johannes Mutzbauer	Bayreuther Straße 6	Sulzbach-Rosenberg	48	2438	09661 3969
+0	Gemeinschaftspraxis Amsel & Kerscher	Rumburgstraße 8	Sulzbach-Rosenberg	7	2449	09661 8157870		Mo, Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+15,16,17,28	Dr. Kiefer Neurologie Psychiatrie und Psychotherapie	Rosenberger Straße 31	Sulzbach-Rosenberg	44	2449	09661812555		Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00
+0	Dr. med. Sabine Morgenschweis	Hofgartenstraße 6	Sulzbach-Rosenberg	6	2455	09661 3048095		Mo–Fr 8:00–11:30; Di 8:00–12:30; Do 8:00–11:30, 15:00–17:30
+30	Praxis Dres. (IMF Neumarkt) Balogh	Hofgartenstraße 6	Sulzbach-Rosenberg	7	2455	09661 51500	praxisbalogh.de	Mo–Do 8:30–12:00, 16:00–18:00; Mi, Fr 8:30–12:00
+24	Praxis für Physiotherapie Sascha N. Turnhöfer M.A.	Rosenberger Straße 44	Sulzbach-Rosenberg	16	2456	09661 102290	physio-praxis-turnhoefer.de
+24	Physiotherapie im Hofgarten	Hofgartenstraße 6	Sulzbach-Rosenberg	6	2456	09661 8880040	physiotherapie-hofgarten.de
+45				3	2468
+24	Physiotherapie Walter	Untere Gartenstraße 8 a	Sulzbach-Rosenberg	23	2470
+77	VHS	Obere Gartenstraße 3	Sulzbach-Rosenberg	41	2471
+24	Elke Schulze	Zum Förderturm 7	Sulzbach-Rosenberg	16	2542
+30	Wolfgang Schulze	Zum Förderturm 7	Sulzbach-Rosenberg	16	2543
+39	Sportfreunde Ursulapoppenricht 1974 e.V.			8	3528		http://sfupo.de
+78	Seminarhaus Deinsdorf			95	520
+67	Panoramakino			61	847
+67	Buchenberg			139	1144
+41,48	SV Kauerhof e.V.	Neukirchner Weg 39	Sulzbach-Rosenberg	61	1972	09661 52892	http://www.sv-kauerhof.de
+72	Stadtbibliothek Sulzbach-Rosenberg	Im Schloss 2	Sulzbach-Rosenberg	51	2357	09661 510 2200	www.suro.city/leben-in-der-stadt/bildung/stadtbibliothek/	Mo, Di, Fr 10:00–17:00; Mi zu; Do 10:00–18:00
+66	Museum "Alte Hofapotheke"	Luitpoldplatz 6	Sulzbach-Rosenberg	51	2385	09661 877520	http://www.alte-hofapotheke-sulzbach.de	Di, Sa 14:30–17:30
+66	Museum "Historische Druckerei Seidel"	Luitpoldplatz 4	Sulzbach-Rosenberg	50	2389		tourismus.suro.city/historische-druckerei-seidel/
+42,43,44,53	Sportpark Sulzbach-Rosenberg	Schießstätte 29	Sulzbach-Rosenberg	106	2394	09661 52111	sportpark-suro.de
+86	Kulturwerkstatt	Luitpoldplatz 25	Sulzbach-Rosenberg	52	2396
+33	Fit For You	Schießstätte 29	Sulzbach-Rosenberg	104	2399	09661 3829	www.fit-for-you.de
+66	Stadtmuseum	Neustadt 14-16	Sulzbach-Rosenberg	58	2411	09661 8776800	tourismus.suro.city/stadtmuseum/	Mo–Fr 9:00–12:00, 13:30–16:30; Sa, So, Feiertag 13:30–16:30
+0	Rüger & Gunesch	Bayreuther Straße 22	Sulzbach-Rosenberg	71	2442	09661 4705	suromed.de	Mo–Do 7:30–12:30, 16:00–18:30; Mi, Fr 7:30–12:30
+86	Jugendzentrum Hängematte	Annabergweg 1	Sulzbach-Rosenberg	70	2448	09661 510 2101	www.suro.city/leben-in-der-stadt/dienstleistungen-und-angebote/juz-haengematte/
+60	Kgl. priv. Feuerschützengesellschaft 1433 Sulzbach/Opf.	Lindhofweg 4	Sulzbach-Rosenberg	71	2471		www.feuerschuetzen-sulzbach.de
+19	Medizinisches Versorgungszentrum Sulzbach-Rosenberg			57	2485	09661 80336	www.mvz-suro.de
+60	Kugelfang			116	2753
+67	Wallanlage Windburg			203	22
+67	Etzelbachtal-Blick			212	640
+67	Lehendorf-Blick			216	662
+24	Physio Plus			237	1206
+29	Podologie Weich	Schlepperweg 16	Sulzbach-Rosenberg	197	2455	09661 2004
+64	Auffangstation für Wildtiere und Exoten "Das Nest"	Kümmersbuch 8	Hahnbach	217	3054	0172 8226953
+56	Westernreitzentrum Ostbayern			216	3140
+63	Modelfliegergruppe Hirschau			198	4033
+66	Wasserversorgung Schnaittenbach			207	4987			Apr–Okt 0:00–24:00
+40	Freibad Etzelwang			259	837	09663 580	foerderverein-freibadetzelwang.de/oeffnungszeiten/	Mo–Fr 9:30–19:00; Sa, So, Feiertag 9:30–19:00 nur bei gutem Wetter
+39	Schulturnhalle			281	848
+67	Weißenstein			293	1197
+1	Martin Wolf			274	1234
+1	Dres. Förster	Bauvereinstraße 2	Neukirchen	290	1237	09663 95015	www.zahnarzt-foerster.com	Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+38,60	Schützengesellschaft 1912 Neukirchen e.V.			275	1244		www.1912-neukirchen.de
+38,41	Sportheim FC Neukirchen			345	1273		www.fc-neukirchen.de
+0	Dres. Grab	Wildenhofstraße 7	Neukirchen bei Sulzbach-Rosenberg	271	1276	09663 706	http://www.praxis-grab.de	Mo–Fr 8:00–11:30, Mo, Di, Do 16:00–18:00, Feiertag zu; Außerhalb der Sprechzeiten nach Vereinbarung
+72	Gemeindebücherei Neukirchen	Hauptstraße 43	Neukirchen bei Sulzbach-Rosenberg	291	1292
+0	Kerscher und Dr. Amsel			289	1295
+39	Mofacross Neukirchen			260	1383
+67	Kuhfels			282	1434
+44				313	2981
+50				329	2986
+24	Praxis Obleser	Vilsstraße 29	Hahnbach	285	2996	09664 1825
+0	Hausärztliche Gemeinschaftspraxis in Hahnbach	Kirchgasse 2	Hahnbach	336	3015
+1	Dr. med. dent. Birgit Braun	Hauptstraße 60	Hahnbach	338	3024
+1	MU Dr./Univ.Prag Jaroslav Nemecek			337	3033			Mo–Fr 8:00–11:30, Mo, Mi 14:00–18:00, Di, Do 15:00–19:00
+48	Josef-Graf-Halle			330	3053
+40	Hallenbad Hahnbach	Herbert-Falk-Straße 7	Hahnbach	325	3054
+38,41,46,44,48	SV Hahnbach 1949 e.V.			349	3091
+41,46,44,48	Josef-Trösch-Sportanlage			349	3103
+38,42	TC Hahnbach	Am Ochsenschlag	Hahnbach	252	3307		www.tc-hahnbach.de
+51	Dirtpark Hirschau			339	4547
+39	Sportpark Hirschau			346	4566
+60	Schützengesellschaft "Diana" Hirschau	Wolfgang-Droßbach-Straße 77	Hirschau	343	4572		sgdiana-hirschau.de
+40	Dünenbad Monte Kaolino	Wolfgang-Droßbach-Straße	Hirschau	313	4660	09622 81502	www.montekaolino.eu	Mai–Sep 9:00–20:00
+49	Waldhochseilgarten			292	4690		www.waldhochseilgarten-hirschau.de
+49	Boulder			437	417
+56	Reitstall Albersdorf "Kanneshof"			406	1117	09663 200772
+49	Flinzbergwand			424	1152
+46				356	1276
+39	FC Großalbershof			437	2188
+46				359	3109
+39	DJK Gebenbach			358	3767		http://www.djk-gebenbach.de
+84	Vereinsheim Anglerfreunde Hirschau	Fasanenweg 8	Hirschau	397	4387	09622 703050	www.hirschauer-anglerfreunde.de
+24		Hauptstraße 102	Hirschau	444	4434	09622 717112	www.stenger-partner.de
+72	Stadt- und Pfarrbücherei	Hauptstraße 94 a	Hirschau	448	4437			Di, Do 16:00–18:00; Sa 10:00–11:00; So, Feiertag zu
+1	Jasmin Kunstmann			443	4454	09622 1641	www.zahnarzt-hirschau.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–19:00, Di 14:00–18:00; Sa, So, Feiertag zu
+23	Ludmilla Kummer	Hauptstraße 46	Hirschau	447	4473			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+36	Fitnessplatz Altstadt			434	4477
+1	Dr. Schönberger	Hauptstraße 20	Hirschau	447	4484	09622 5353		Mo–Di 8:00–12:00; Mo, Do 14:00–18:00; Di 15:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+52				441	4490
+60	Schützengesellschaft Edelweiß	Hauptstraße 1	Hirschau	450	4494	09622 4698	www.edelweiss-hirschau.de
+23	Arzt	Kick-Rasel-Straße 11	Schnaittenbach	448	4987	09622 2433		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00; Feiertag zu
+49				513	210
+40	Freibad Hirschbach	An der Hasenleite 1	Hirschbach	515	221	09152 8008	www.freibad-hirschbach.de
+23	Lympho Opt Therapiezentrum Hirschbach	Am Vorraberg 1	Hirschbach	536	274	0800 5996999
+67	Luginsland			473	406
+67	Am Himmel			459	412
+67	Hauseck-Blick			475	455
+44				497	2960
+44				514	3693
+36				481	4928
+51				483	4938
+24	Krankengymnastik	Amberger Straße 29 a	Schnaittenbach	463	4941	09622 6268		Nur nach Vereinbarung
+1	Zahnarzt Dr. Thomas Maier	Amberger Straße 19	Schnaittenbach	462	4952	09622 3630	www.zahnarzt-schnaittenbach.de	Nur nach Anmeldung
+23	Arzt	Amberger Straße 20b	Schnaittenbach	469	4979	09622 2361		Mo–Fr 7:00–13:00, Mo–Di, Do–Fr 15:00–19:00; Feiertag zu
+46				578	451
+41,38	FC Edelsfeld			682	1930		http://www.fc-edelsfeld.de
+36				793	1113
+36				822	1124
+23	Schlosser			818	1926
+1	Dr. Schmid Zahnarzt	Sigraser Straße 14	Edelsfeld	790	1950
+56	Reitanlage Hohenzant			847	2939		http://www.reitanlage-hohenzant.de
+0	Praxis Mathalm	Höflaser Straße 3 a	Hartenstein	947	228	09152 921720	www.praxis-mathalm.de	Mo, Di 8:00–11:30, 16:00–18:00; Mi, Fr 8:00–11:30; Do 8:00–11:30, 17:00–19:00
+39	Sportplatz Hartenstein			907	254
+56	Stormy Horse Ranch			881	1470
+67	Aussichtsturm Rödlas			897	4503
+67	Hirtenberg			951	263
+67	Ossingerturm			993	1195
+67	Königstein-Blick			1013	1283
+40	Naturbad Königstein			1017	1368
+46				1012	1369
+67	Breitenstein			996	1484
+33	Sportstudio Vilseck			1033	3037
+40	Höhenschwimmbad Vilseck			1032	3048	09662 6442
+45				1039	3087
+41	DJK Seugast			976	3888
+60	Schützengesellschaft Gut Ziel Seugast 1912 e.V.			1025	3949
+56	Chestnut Ranch		Hirschau	964	4518	09608 923 630
+67	Pegnitztal-Blick			1052	16
+39	Sportgelände am Wachtberg			1118	50		www.tsvvelden.de
+0,10	Dr. med. Claudia Aschenbrenner	Bahnhofstraße 2	Velden	1128	115		www.arztpraxisvelden.de	Mo 8:00–11:30, 16:00–18:00; Di 16:00–18:00; Mi 8:00–11:30; Do 8:30–11:30, 17:00–19:00; Fr 8:00–11:30; Sa, So, Feiertag zu
+1	Herbert Rammelkammer	Bahnhofstraße 6	Velden	1125	119	09152 7152		Sprechstunden nach Vereinbarung
+45				1101	177
+46				1105	192
+41	TSV Königstein			1093	1179		http://www.tsv-koenigstein.de
+52				1052	1417
+38,41,39	1.FC Schlicht	Rennweg 2	Vilseck	1105	2919		http://www.fcschlicht.de
+0	Dr. Friedrich / Dr. Schwab	Dr.-Gräßmann-Straße 1	Vilseck	1096	3037
+66	Vogelturm	Marktplatz 23	Vilseck	1115	3059			Fr–So 14:00–17:00
+66	1. deutsches Türmermuseum			1115	3059		http://www.tuermermuseum.de
+36				1142	3070
+86	Jugendtreff			1109	3075
+74	Musikverein Vilseck e.V			1135	3092
+51	Pummptrack Elbart			1130	4160			8:00–20:00
+24	Physiothek Fink	Ackerstraße 24	Vilseck	1153	2957
+41	FV 1921 Vilseck	Am Sportplatz 8	Vilseck	1153	3062		www.fv-vilseck.de
+23	Lydia Welsch	Dr.-Hans-Raß-Straße 22	Freihung	1232	4105	09646 913100		Mo–Mi, Fr 8:00–12:30; Mo, Di 16:00–18:00, Do 16:00–19:00; Sa, So, Feiertag zu
+1	Roland Roth			1166	4114	09646 1535		Mo–Fr 8:00–13:00, Mo 14:00–17:00, Di, Do 14:00–18:00
+38	Eisstüberl Freihung	Marktstraße 36	Freihung	1212	4174	09646 1229		Fr, So 13:30–19:00
+36				1214	4177
+45				1215	4179
+49	Boulderwandl			1346	317
+39	SV Neuhaus-Rothenbruck			1262	425		www.neuhaus-pegnitz.de
+23	Medicus - Rehazentrum Frankenpfalz	Bahnhofstraße 1	Neuhaus a.d.Pegnitz	1294	532
+40	Zugang zum Pegnitz			1293	554
+67	Burg-Veldenstein-Blick			1274	842
+67	Neuhaus-Blick			1288	845
+41	SV Sorghof			1296	2693		http://www.sv-sorghof.de
+50	Skatepark			1274	2697
+46	Little Mike Beach Volleyball Court			1321	2881
+45	Little Mike Park Basketball Court			1317	2883
+39	FC Freihung			1281	3955		http://www.fc-freihung.de
+56	Eitel			1261	4400
+40	Freibad Höfen			1407	48			Mo–So 8:00–19:00
+56	Reithalle + Wohnung 2		Neuhaus a.d.Pegnitz	1355	475
+67	Schöne Aussicht			1354	1025
+50				1366	2884
+80	Vilseck Theater			1413	2928
+45				1438	2959
+72	Rose Barracks Library			1406	2967
+87	Siedlung Neuhaus			1476	758		www.psg-bamberg.de/unsere-staemme/siedlung-neuhaus.html
+39	FC Kaltenbrunn			1609	4501
+67	Bleidorn Tower			1689	3317
+40	Schwimm-Sala-Bim			1840	1227			Mai–Sep: Mo–So 9:30–20:00
+46				1838	1242
+41	SV08 Auerbach			1814	1248
+67	Hoher Felsen			1849	1459
+66	Bergbaumuseum Maffeischächte			1797	1500		www.maffeispiele.de	Mai–Okt: 1. So im Monat 15:00–17:00
+57	Segelzentrum Grafenwöhr e.V.			1839	4560
+67	Beobachtungsturm			1865	659
+39	SC Glückauf Auerbach			1944	1216
+33	Life	Unterer Markt 6	Auerbach in der Oberpfalz	1931	1290	09643 205155
+73	das Klanghaus	Schloßhof 1	Auerbach i.d.OPf.	1936	1294	0175 1673230
+66	Museum 34			1932	1295			Mo–Fr 9:00–17:00; Sa 9:00–12:00
+72	Stadtbücherei St. Johannes			1932	1295	09643 2062960		Mi 9:00–11:00; Do 17:00–19:00; Fr 15:00–17:00; Sa 10:00–12:00
+86,66	Bürgerhaus	Unterer Markt 34	Auerbach in der Oberpfalz	1932	1295
+66	Lodes Museum			1925	1299			Nach Absprache mit J.Schaller, Tel.520 / G.Büttner, Tel.2191
+39	Helmut-Ott-Halle	Neuhauser Straße 1b	Auerbach in der Oberpfalz	1903	1301
+49	Boulderhalle Zugzwang			1905	1301		zugzwang.clubdesk.com	Apr–Sep Fr 18:00–22:00, Okt–März Mi, Fr 18:00–22:00, Okt–März So 14:00–18:00; Jul–Sep Schulferien zu
+40	Hallenbad Auerbach			1904	1302			Okt–Apr: Di 17:00–21:00, Mi 16:00–21:00, Do 16:00–21:00, Fr 16:00–20:00, Sa 13:00–17:30
+0,10	Hausarztzentrum Auerbach	Grünhof 3	Auerbach in der Oberpfalz	1926	1328	09643 92200		Mo, Di, Do 8:00–12:30, 14:45–18:00, Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+39	SV 08 Auerbach			1950	1330		http://www.sv08-auerbach.de
+1	Mellinghoff			1925	1331			Mo–Do 8:00–19:00; Sa 9:30–14:30; Feiertag zu
+72	Bücherei im Gemeindehaus	Bahnhofstraße 14a	Auerbach in der Oberpfalz	1905	1350	09643 916597		Di 18:00–20:00, Fr 16:00–18:00, So 10:30–11:30
+39	ASV Michelfeld			2042	783		http://www.asv-michelfeld.de
+22	St. Johannes Klinik Auerbach	Krankenhausstraße 1	Auerbach in der Oberpfalz	1984	1193		http://stjohannes.kh-as.de
+1		Krankenhausstraße 10		1977	1209		www.zahnarztpraxis-schulschwestern.de
+67	Auf dem Letten			2071	1330
+67	Michelfeld-Blick			2115	1335
+67	Auerbach-Blick			2102	1348
+80	Tower View Theater			2099	4016
+72	Grafenwöhr Library			2087	4026
+53	Grafenwöhr Bowling Center			2091	4043
+33	Tower Barracks Field House			2092	4067
+45				2122	4101
+45				2133	4127
+23	U.S. Army Health Clinic Grafenwoehr			2080	4139
+67	Ohrenbach-Blick			2166	1281
+79	Naturbühne Schönberg			2247	3989
+0	Gemeinschaftspraxis Dres. med. Sabine Schultes, Barbara Tilgener, Christoph Tilgener …	Vilsecker Straße 2	Grafenwöhr	2173	4029	09641 1539		Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do–Fr 8:00–12:00, 16:00–18:00
+66	Kultur- und Militärmuseum			2206	4041
+46				2168	4193
+52				2170	4195
+40	Städtisches Waldbad Grafenwöhr	Am Waldbad 2	Grafenwöhr	2165	4200
+38,42	Tennisclub 1958 Grafenwöhr	Im Markwinkel 6	Grafenwöhr	2190	4212
+38,63	Segelflugverein 1930 Grafenwöhr	Im Markwinkel 7	Grafenwöhr	2196	4224
+50				2161	4240
+72	Gemeindebücherei Schwarzenbach			2246	4939
+67	Breitenstein			2333	814
+45				2346	3545
+39	Christian-Sammet-Halle			2430	470
+67	Wachbergfelsen			2390	555
+56	Pferdepension Hirmershof			2407	649
+67	Pegnitz-Blick			2442	742
+67	Pegnitz-Blick			2432	770
+1	Zahnarztpraxis Trummer und Babcynska			2431	2241		www.zahnarztkirchenthumbach.de
+45				2408	3377
+45				2412	3403
+45				2409	3429
+45				2400	3454
+45				2387	3527
+46				2509	294
+23	Dr. med. Peter Keller			2550	362		www.praxis-dr-peter-keller.de	Mo, Di, Do 8:00–11:00, 15:30–18:00; Mi, Fr 8:00–11:00
+39	Wiesweiherhalle	Wiesweiherweg 9	Pegnitz	2541	384
+8,19	MedCenter Pegnitz	Nürnberger Straße 22b	Pegnitz	2511	389		www.medcenter.info
+24	Krankengymnastik Heidler	Ludwig-Jahn-Straße 6	Pegnitz	2510	414
+23	Havla			2519	425
+39	Phoenix in Motion			2543	432
+0	ärzte plus pegnitz Gemeinschaftspraxis	Reusch 17	Pegnitz	2522	501		www.aerzte-plus-pegnitz.de	Mo–Fr 8:00–12:00; Mo, Di, Fr 16:00–18:00; Do 17:00–19:00
+54	ASV Pegnitz Minigolf			2524	523		www.asv-pegnitz-minigolf.de	Do, Fr ab 16:30; Sa, So, Feiertag ab 13:00
+39	Turnhalle I			2536	549
+50	Skatepark Pegnitz			2523	562
+39	Turnhalle II			2530	563
+45				2517	566
+67	Großkoppe			2493	720
+67	Hainberg			2507	790
+0,25	Gemeinschaftspraxis Schreglmann & Seibitz	Buchbergerstraße 21	Kirchenthumbach	2510	2239	096471022		Mo–Fr 8:30–11:30; Mo, Di, Do 16:30–18:00
+72	Bücherei			2492	2241	09647 912288	www.pfarreikirchenthumbach.de/einrichtungen/b%C3%BCcherei/
+45				2496	2260
+46				2507	2311
+41,42	Sportheim SC Kirchenthumbach			2495	2318
+67	Hotzaberg			2520	3021
+36				2501	3135
+46				2510	3151
+39	Mehrzweckhalle			2506	3159
+44				2506	3170
+40	Schwimmhalle	Dr.-Friedrich-Arnold-Straße 5	Eschenbach in der Oberpfalz	2513	3170	09645 1206
+1	Dr. med. dent. Markus Zankl			2527	3267	09645 343	www.dr-zankl.de
+72	Stadtbibliothek	Färbergasse 3	Eschenbach in der Oberpfalz	2527	3307	09645 601 345	http://eschenbach-opf.vg-eschenbach.de/stadtundbuerger/bildungberufundarbeit/buecherei	Di, Fr 15:00–18:00; Mi 10:00–12:00
+22	Sana-Klinik Pegnitz	Langer Berg 12	Pegnitz	2573	276		www.sana-pegnitz.de
+67	Aussichtsturm Pegnitz			2581	328
+24	Physio Aktiv			2554	362			Mo, Mi 9:00–12:00, 15:00–18:00; Di, Do 8:30–12:00, 15:00–18:00; Fr 10:00–15:00; Feiertag zu
+31	Raum für dich			2555	362		www.raumfuerdich.com
+31	Thai Massage-Praxis & Spa			2561	366			Mo–Fr 9:00–18:30; Sa 9:00–13:00
+30	Naturheilpraxis Claudia Stefl	Am Brunnberg 19	Pegnitz	2606	373		www.naturheilpraxis-stefl.de
+86	Bürgerzentrum	Hauptstraße 73	Pegnitz	2565	383
+72	Stadtbücherei Pegnitz			2564	383		www.pegnitz.de/LebenundWohnen/Stadtbuecherei.aspx	Mo–Do 11:00–18:00; Mi zu; Fr 15:00–18:00; Sa 10:00–13:00
+73	MTM - More Than Music			2562	394		mtm-pegnitz.de
+73	Mina Musikunterricht			2567	414		mina-musikunterricht.de
+56	Reitverein Pegnitz	Am Buchauer Berg 11	Pegnitz	2589	418
+28	Marion Wolff			2568	421	0176 72729526	www.therapie-wolff.de
+3	Sabine Pietschmann			2569	421	09241 9840
+7	Nikolaj Muchin			2568	422	09241 1223		Mo, Di, Do 9:00–12:00, 14:00–18:00; Mi 9:00–13:00; Fr 9:00–14:00; Feiertag zu
+28	Lisa Arnold			2568	423	09241 7340468	www.pt-arnold.com
+28	Tatjana Thorenz			2568	423	09241 4927060
+35	Fightsports Pegnitz			2568	423	0175 2446654	www.fightsportspegnitz.de
+31	Traditionelle Thai-Massagen-Praxis			2563	434			Mo–Mi 9:00–18:00; Do, Fr 10:00–18:00; Sa 9:00–12:00; Feiertag zu
+1	Wolfgang Grellner			2561	435			Mo, Do 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00
+30	Ganzheitliches Zentrum Aquarius			2562	435		www.ganzheitliches-zentrum-aquarius.de
+1	Steinmüller			2589	452		www.zahnarzt-steinmueller.de	Mo, Do 8:00–13:00, 14:00–18:00, Di 8:00–13:00, 14:30–19:00; Mi 8:00–14:00; Fr 8:00–12:00; Feiertag zu
+40	CabrioSol	Badstraße 4	Pegnitz	2599	460		www.cabriosol-pegnitz.de	16. Sep–14. Jun: Mo–Fr 11:00–21:00, Sa, So, Feiertag, Schulferien 9:00–21:00; 15. Jun–15. Sep: 9:00–21:00
+24	Physiotherapie Reinl	Bahnhofsteig 3	Pegnitz	2560	461	09241 4927383	physiotherapie-reinl.de
+46				2613	477
+44				2609	477
+80	Regina Filmtheater	Pfarrer-Dr.-Vogl-Straße 7	Pegnitz	2557	487		www.regina-filmtheater.com
+39	FC Troschenreuth			2613	997
+46				2560	3106
+40	Freibad Rußweiher			2553	3119
+44				2556	3130
+50	Inline-Skate-Anlage			2559	3212
+39	SCE Sportheim	Sommerleitenweg 20	Eschenbach in der Oberpfalz	2558	3214
+53	SC Eschenbach Kegeln			2556	3216
+51	MTB-Park Eschenbach			2558	3222
+36				2552	3291
+36				2572	3321
+33	FTB	Eschenbacher Straße 7	Pressath	2630	4207		www.ftb-fitness-training.de/pressath
+46	Beachvolleyballplatz			2577	4452
+68	Kiesibeach			2580	4459
+44				2577	4464
+50				2568	4471
+45				2627	4517
+63	Modellflugplatz Pegnitz			2713	350
+39	SPORTWELT Pegnitz	Kleiner Johannes 7	Pegnitz	2664	522		www.sportwelt-pegnitz.de	Mo–Fr 8:00–23:00; Sa, So, Feiertag 9:00–20:00
+35	Predators Kampfsportschule	Kleiner Johannes 21	Pegnitz	2652	550
+60	Schützenheim (Zimmerstutzenverein Troschenreuth)			2689	1003
+67	Auf der Hut			2697	1059
+24,25	Osteo-Welt	Jakobusstraße 2	Kirchenthumbach	2720	1562		bv-osteopathie.de/osteopathensuche/?id=8065&praxis=1
+67	Aussichtsplattform			2713	2800
+67	Aussichtsplattform			2699	2868
+56	Hammermühl' Ranch			2685	3418
+66	Haus der Heimat	Kemnather Straße 2	Pressath	2709	4325
+23	MUDr. Shirantha Arachchige			2679	4373
+48	DJK Pressath	Im Bändel 3	Pressath	2669	4385
+1	Dr. Arno Schäffler	Wollauerstraße 17	Pressath	2681	4391	09644 314
+48	Sporthalle der Volksschule Pressath			2668	4397
+23	Gemeinschaftspraxis Dres. med. Olga und Johannes Burger	Ludwig-Bock-Straße 1	Pressath	2655	4401
+67	Aussichtsturm			2811	63
+56	Reit- und Fahrgemeinschaft Pegnitz-Buchau e. V.			2829	405		www.rfg-pegnitz-buchau.de
+67	Aussichtsturm Thurndorf			2824	1735
+66	Wurzelmuseum			2758	3146
+60	Schießanlage Riggau			2799	4704
+67	Barbaraberg			2922	3494
+38,60	Schützengesellschaft Eichenlaub		Trabitz	2933	4221		zessau.de/sg-eichenlaub
+61,41,44,48	SpVgg Trabitz	Troglauer Straße	Trabitz	3025	3974		http://www.spvgg-trabitz.de
+39	FSV Schnabelwaid			3152	819		www.fsv-schnabelwaid.de
+39	FC Vorbach			3239	2433		http://www.fcvorbach.de
+39	SV Lindenhardt 1947			3317	353
+67	Kleiner Kulm			3269	3322
+23	Dr. med. Berthold Bergner	Marktplatz 39	Neustadt am Kulm	3262	3360	09648 470	http://www.praxisbergner.de	Mo 9:00–12:00, 17:00–20:00; Di, Mi 9:00–12:00; Do 9:00–12:00, 16:00–19:00; Fr 9:00–12:00
+38,41	SpVgg Neustadt am Kulm			3296	3381
+40	Bad			3290	3404
+66	Archäologisches Museum			3282	3416
+45				3304	3903
+46				3305	3905
+39	TSV 1960 Kastl e.V.			3314	3907
+60	Sportschützen Einigkeit Hubertus Kastl 1921 e.V.			3304	3911
+24	M. Balg Physiotherapeut			3280	3939
+67	Kastler Berg			3327	4042
+67	Haidhügl			3332	4192
+67	Kuschberg			3350	4615
+66	Krügemuseum			3446	1217			Mi, Sa, So 10:00–12:00, 14:00–17:00
+1	Dr. med. dent. Emil Rohmer			3417	1244
+1	Zahnarzt Dr. Stefan Ursu			3448	1252
+86	Katholischen Jugendheim - Pfarrheim St.Marien	Kolmhofstraße 4	Creußen	3434	1326
+39	Reitschule Preißenhof			3436	1534
+56	Siver Creek Ranch			3446	4121
+56	Reitstall Weiglathal			3454	132
+39	1. FC Creußen			3475	1168
+42	Tennisclub Schwarz-Weiß Creußen e. V.			3513	1195
+0	Dr. Michael Bläsing und Ruth Schwenk			3450	1245	09270 91223
+1	Dr. med. dent.Carmen Gaebler-Wolfrum			3462	1266
+23	Dr. med. Harald Franke & Krämer			3486	1271
+67	Haaghöhe			3530	1556
+56	Reitanlage Büttner			3535	2909
+63	Modellflugplatz MSG Kemnath			3540	4043
+38,63	Haberstroh-Hütte			3541	4044		msg-kemnath.de
+33	Studio9	Rohrwiesen 2	Kemnath	3646	3832	09642 91212	www.studio9-kemnath.de	6:00–24:00
+39	SV Waldeck e. V.			3625	4413
+67	Ostturm			3584	4489
+45				3698	557
+46				3697	558
+39	Sportarena	Schulstraße 8	Speichersdorf	3744	2759
+24	Praxis für Physiotherapie			3719	2774	09275 606830		Mo–Di 8:00–12:30, 13:00–18:30; Mi 8:00–12:30; Do 8:00–12:30, 13:00–18:30; Fr 8:00–12:30; nach Vereinbarung
+67	Läuferkreuz			3728	3676
+24	Physio- & Trainingstherapie Argauer	Röntgenstraße 28	Kemnath	3664	3779		www.physiotherapie-argauer.de	Mo, Di, Do 7:45–12:00, 13:00–18:30; Mi 8:00–12:30; Fr 7:45–15:00
+35	Schwingenschlögl Taekwon-Do	Röntgenstraße 6a	Kemnath	3675	3814		schwingenschloegl-taekwondo-bayreuth.de/kemnath/
+39	Schulsportplatz Kemnath			3748	3825
+45				3725	3827
+40	Hallenbad Kemnath	Badstraße 10	Kemnath	3731	3836
+39	Sportanlage			3724	3842
+39	SVSW Kemnath e.V.			3674	3849
+38	SVSW Kemnath Sportheim	Jahnstraße 15	Kemnath	3681	3860
+66	Heimat- und Handfeuerwaffenmuseum			3703	3906
+22	Krankenhaus Kemnath	Werner-von-Siemens-Straße 7	Kemnath	3679	3912
+23	Ärztezentrum Kemnath	Seeleite 4	Kemnath	3687	3916
+67	Kemnath-Blick			3705	4186
+56	Reiterhof Creez			3799	19		reiterhof-creez.jimdo.com
+26,27	Ergotherapie Reiche und Logopädie Schmidt	Rathausplatz 4	Speichersdorf	3753	2751	09675 916937	http://www.ergopraxis-online.de
+33	Vitalcenter Speichersdorf	Kemnather Straße 5	Speichersdorf	3762	2801
+33	4FcircleFitnessparcours - Trimm-Dich-Pfad			3831	2908
+23	Dr. Daiker			3927	93
+45				3931	100
+39	SC Hummeltal			3927	108
+41	SV Seybothenreuth 1953 e. V.			3938	1998		http://www.sv-seybothenreuth.de
+1	Jörg Küffner	Buchenweg 21	Seybothenreuth	3945	2028
+30	Matthias Rausch Heilpraktiker	Rathausplatz 1	Seybothenreuth	3935	2064	09275 358 6030	http://matthiasrausch.com
+87	Stamm Sturmvögel Seybothenreuth			3938	2112
+83	Obst- und Gartenbauverein	Hauptstraße 44	Seybothenreuth	3901	2125
+41	ASV Haidenaab			3908	3280
+40	Naturerlebnisbad im Kemnather Land			3939	3568		www.naturerlebnisbad-kemnather-land.de	Mai–Sep: Mo–So 10:00–20:00
+86	Bürgerhaus			3947	3990
+67	Kemnather Land			3901	4450
+66	Hummelstuben			3974	37	09201 9186235	http://www.hummelstube.de
+66	Deutsches Schreibmaschinenmuseum	Oberthiergärtner Straße 36a	Bayreuth	4005	976
+56	Reiterhof „Lucky Pony Stable“			3960	1028
+56	Ponyparadies Gottelhof			3984	1658	09209 9140535	www.gottel.de
+46				3990	1992
+36	Freizeitplatz am Sandrangen			3954	2109			Immer offen
+0	Arztpraxis Pressler			3956	3967
+45				3953	3996
+87	Motorradclub Schönreuth			4018	4354		www.motorradclub-schoenreuth.de
+67	Siegesturm			4115	142
+45				4120	165
+39	TSV Mistelbach			4094	204
+60	Schießplatz Jägerverein Bayreuth e.V.			4092	700		http://www.jaegerverein-bayreuth.de
+86	Stadtteilzentrum Destuben	Oberer Bergweg 3	Bayreuth	4075	779
+67	Johannisfeuerplatz			4051	2376
+26,27	Ergotherapie Reiche und Logopädie Schmidt	SOS-Kinderdorf-Straße 28	Immenreuth	4096	3611	09642 704850	http://www.ergopraxis-online.de
+46	Beachvolleyballfeld 2			4236	895
+66	Naturkundemuseum und Kinder-Museum			4177	896
+46	Beachvolleyballfeld 1			4234	905
+39	SVV Kirchenpingarten			4191	2838		ssv-kirchenpingarten.de
+39	Mehrzweckhalle Kirchenpingarten			4204	2845
+46				4201	2850
+39	MSC Frankenpfalz e.V.			4174	2867
+38,41	SV Riglasreuth			4233	4704
+72	Gemeindebücherei Eckersdorf	Bamberger Straße 30	Eckersdorf	4331	13		http://www.gemeindebuecherei-eckersdorf.de
+23	Dr. Lars Ankenbrand & Dr. Simone Krug-Ankenbrand			4344	79
+67	Schlossterrasse			4334	91
+66	Gartenkunst-Museum			4338	93		www.gartenkunst-museum.de	Apr–Sep 9:00–18:00; 1.–15. Okt 10:00–16:00; 16.–30. Okt, Nov–März zu; Mo zu
+67	Herzogsgruft mit Aussichtskanzel			4328	128
+39	TSV Donndorf			4313	144
+66	Museum für bäuerliche Arbeitsgeräte	Adolf-Wächter-Straße 17	Bayreuth	4314	490	0921 7846 1430	www.bezirk-oberfranken.de/lettenhof
+39	SpVgg Bayreuth			4328	539
+39	SpVgg Bayreuth			4316	573
+39	TC Lerchenbühl			4274	578	0921 62611	www.tc-lerchenbuehl.de
+39	BSC Saas			4254	579
+39	Schulsportplatz Lerchenbühlschule			4269	585
+45				4304	624
+44				4300	626
+1	Dres. Kubisch, Buss, Wendler	Schwindstraße 40	Bayreuth	4349	638	0921 63448		Mo–Fr 8:00–12:00, Mo–Do 14:30–18:00
+81	FabLab Bayreuth	Ludwig-Thoma-Straße 36b	Bayreuth	4294	640	0921 79308650	www.fablab-bayreuth.de
+0	Dr. Küffner - Allgemeinmedizin	Glockenstraße 1	Bayreuth	4270	678	0921 69097
+1	Dr. Jürgen Zahout	Glockenstraße 1	Bayreuth	4271	678	0921 69097
+64	Tierpark Röhrensee			4308	723		www.tierpark-roehrensee.de	Immer offen
+44				4333	781
+83	Kleingartenanlage Exerzierplatz			4254	792
+72	Teilbibliothek GEO			4297	806			Mo–Fr 8:00–20:00
+44				4295	807
+38	Elefant Racing			4269	818	0921 557284	www.elefantracing.de
+72	Teilbibliothek NW I			4298	843			Mo–Fr 8:00–20:00
+44				4287	845
+79	Amphitheater am Audimax			4305	845			Immer offen
+44				4343	848
+72	Teilbibliothek NW II			4276	851			Mo–Fr 8:00–20:00; Sa 9:00–15:00
+72	Zentralbibliothek			4296	864			Mo–Fr 8:00–22:00; Sa 9:00–19:00
+72	Teilbibliothek RW			4285	869			Mo–Fr 8:00–24:00; Sa 8:00–22:00; So 9:00–19:00
+40	Kreuzsteinbad	Universitätsstraße 20-24	Bayreuth	4336	869	0921 600 384	www.stadtwerke-bayreuth.de/baeder-wellness/kreuzsteinbad-bayreuth	Mai–Sep: 7:00–20:00
+44				4292	871
+44				4317	877
+45				4332	883
+46				4325	886
+46				4334	888
+44				4322	888
+45				4323	896
+24	Grün25	Max-von-der-Grün-Straße 25	Bayreuth	4331	961		http://www.gruen25.de	Mo–Fr 8:00–18:00; Sa, So, Feiertag zu
+67	Kulm			4313	2210
+38,39	SV Neusorg	Steinwaldstraße 30	Neusorg	4342	4804	09234 1333	sv-neusorg.de
+60	SG Pullenreuth			4292	4968
+16	Therapiezentrum Maximilianshöhe	Jakob-Herz-Straße 3	Bayreuth	4418	262		maxi-bayreuth.de
+15,8	MEDICLIN Reha-Zentrum Roter Hügel	Jakob-Herz-Straße 1	Bayreuth	4420	288	0921 3090	www.reha-zentrum-roter-huegel.de/Home.aspx
+44				4398	309
+22	Klinikum Bayreuth	Preuschwitzer Straße 101	Bayreuth	4436	324	0921 40000	klinikum-bayreuth.de
+0	Hausarztpraxis Dr. Ingo Rausch - Dr. Jochen Herold / Allgemeinmedizin	Meyernberger Straße 25	Bayreuth	4377	324	0921 323525	www.mein-hausarzt-bayreuth.de	Mo–Fr 8:00–12:30, Mo, Di, Do 15:00–18:00
+1	Hans-Christof Lang	Laimbacher Straße 3a	Bayreuth	4361	339	0921 33131
+45				4388	380
+1	Martin Biebach	Bamberger Straße 64A	Bayreuth	4371	449	0921 3458
+10,0	Internistische Gemeinschaftspraxis Dres. Hirth u. Monkos / Allgemeinmedizin	Bamberger Straße 62B	Bayreuth	4369	450	0921 39258
+23	Dr. Lauterbach	Naabstraße 81	Bayreuth	4448	466			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+45				4372	472
+40	Altstadtbad	Fantaisiestraße	Bayreuth	4377	489			Mai–Sep: Di–So 12:00–19:00
+38,60	Schützengilde Altstadt	Spitzwegstraße 71	Bayreuth	4353	501
+38	Post SV Sportheim	Am Mühlgraben 49	Bayreuth	4415	539
+39	Post SV Bayreuth			4413	545
+24	Bartsch	Scheffelstraße 19		4434	546
+0	Hausärztliche Gemeinschaftspraxis Dres. Kuhn & Finkenzeller / Allgemeinmedizin	Jakobstraße 11	Bayreuth	4351	558	0921 5071760	http://www.kuhn-und-finkenzeller.de/kuf/Startseite.html
+45				4419	568
+0	Galina Nassyrova Allgemeinarztpraxis			4389	576	0921 852585	www.galina-arzt.de	Mo–Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:30; Do 8:00–12:00, 14:00–18:00
+42	BTS Tennishalle			4430	583
+46				4425	588
+39	Bayreuther Turnerschaft			4429	598
+45				4382	607
+1	Zahnärzte Dr. Fröhlich	Bismarckstraße 50	Bayreuth	4403	625	0921 65440	www.zahnarzt-dr-froehlich.de
+34,33	Yogastudio Bayreuth	Erlanger Straße	Bayreuth	4417	636		www.yogastudiobayreuth.de
+1	Dres. Johannes Bernklau / Wolfgang Dulleck	Schwindstraße 1	Bayreuth	4402	638	0921 68685		Mo, Di, Do 7:45–12:30, 14:30–18:00; Mi, Fr 7:45–12:00
+66	Altstadt Kult	Erlanger Straße 45	Bayreuth	4424	653		www.altstadt-kult.de
+1	Dres. Schinner			4444	657	0921 52575
+23	Dr. Krause und Kollegen			4445	659	0921 515070	www.praxis-krause.de	Mo–Fr 8:30–12:00, Di–Do 14:00–18:00, Mo 14:00–16:00; Sa, So zu
+23	Dr. Karl-Heinz Kresse			4395	660	0921 514882
+1	Dr. Lothar Schmidt			4435	665			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00; Sa, So zu
+38,41	1. FC Bayreuth			4410	667		fc-bayreuth.de/tischtennis
+86	Gehörlosentreff	Bismarckstraße 21	Bayreuth	4408	674		http://gv-bayreuth.de
+79	Studiobühne	Röntgenstraße 2	Bayreuth	4350	678	0921 76436 0	www.studiobuehne-bayreuth.de
+26	BG prevent			4442	683			Mo–Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00; Feiertag zu
+70	Bayreuth Escape			4435	687
+31	Sawadee Thaimassage			4436	689	0921 79315373	www.sawadee-thaimassage-bayreuth.de	Mo–Sa 10:00–19:00, 10:00–19:00
+0,25	Dr. Gerhard Goller	Albert-Preu-Straße 11		4419	695			Jeden tag anders
+28	Dr. Helga Purucker / Psychotherapie	Hohenzollernring 74	Bayreuth	4436	695	0921 15096648
+3	Dr. Claudia B. Tafel	Hohenzollernring 72	Bayreuth	4437	697	0921 68899
+33	McFit			4434	697			Immer offen
+1	Dr. Wolfgang Hahn	Am Sendelbach 1-3	Bayreuth	4448	698	0921 511515
+78	Neuneinhalb	Gerberplatz 1	Bayreuth	4444	699		www.neuneinhalb.org
+1	Dr. Gerhard Freiberger	Wittelsbacherring 8	Bayreuth	4425	702	0921 68881	www.zahnarzt-freiberger.de/willkommen.html	Mo, Di, Do, Fr 8:00–12:00, Mi 8:00–17:00, Mo, Do 14:00–18:00, Di 14:00–19:00
+5	Dr. Christian Seidel	Wittelsbacherring 10	Bayreuth	4423	704	0921 62488	http://www.hautarzt-bayreuth.com
+1	Dr. S. u. P. Döhla	Hohenzollernring 64	Bayreuth	4447	704	0921 69663		Mo–Fr 20:00–12:00
+6	Dres. Kayser u. Krehn / Augenarzt	Maximilianstraße 66	Bayreuth	4449	717	0921 13131
+3	Dr. Birgit Ploss / Gynäkologie	Maximilianstraße 59	Bayreuth	4448	730	0921 515254
+28	Privatpraxis Bauch über Kopf	Kirchgasse 5	Bayreuth	4438	739		bauchueberkopf.com
+3	Tobias Gilster	Friedrichstraße 3	Bayreuth	4424	741	0921 660 41	frauenaerzte-bayreuth.de	Mo–Do 8:00–11:30, 14:00–16:00; Mi, Fr 8:00–11:30; Feiertag zu
+66	Wilhelm-Leuschner-Gedenkstätte	Moritzhöfen 25	Bayreuth	4367	741	0921 1507269	www.wilhelm-leuschner-stiftung.de	Dez–Jan: Di–Fr 10:00–14:00, Dez–Jan: Sa, So 13:00–16:00
+24	Physiopraxis Müller			4416	742			Mo–Do 8:00–18:00; Fr 8:00–17:00
+66	Historisches Museum	Kirchplatz 4	Bayreuth	4435	742	0921 764010	http://www.historisches-museum.bayreuth.de	Di–So 10:00–17:00
+66	Kunstmuseum	Maximilianstraße 33	Bayreuth	4439	746	0921 7645310	www.kunstmuseum-bayreuth.de	Di–So, Feiertag 10:00–17:00; Jul–Aug: Mo 10:00–17:00 während der Festspielzeit; 24. Dez, 25. Dez: zu; 31. Dez: 10:00–14:00; 1. Jan: 13:00–17:00
+66	Tabakhistorische Sammlung der BAT	Maximilianstraße 33	Bayreuth	4441	748	0921 7645310
+78	Reichshof	Maximilianstraße 28	Bayreuth	4447	749		www.reichshof-bayreuth.de
+5	Hautarzt-Praxis Dres. med. Matthias & Susanne Suckow und Kollegen	Friedrichstraße 20	Bayreuth	4397	752	0921 1509710	http://www.hautarzt-bayreuth.de	Termine nach Vereinbarung
+1	Dr. Moritz Kunze	Maximilianstraße 22	Bayreuth	4445	753	0921 54511
+86	Friedrichsforum	Ludwigstraße 31	Bayreuth	4409	760	0921 50 72 01 68	www.friedrichsforum.de	Renovierungsarbeiten
+1	Dr. Stefan Henkel	Wittelsbacherring 38	Bayreuth	4367	761	0921 57888	www.zahnarzt-dr-henkel.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+66	Archäologisches Museum	Ludwigstraße 25b	Bayreuth	4411	765	0921 65307	www.hvo.franken.org	1. So im Monat 10:00–12:00; Mai–Okt: Sa 10:00–15:00
+1	Dres. Bauer u. Berthold	Maximilianstraße 8	Bayreuth	4441	767	0921 66292		Nach Vereinbarung
+66	Urwelt-Museum	Maximilianstraße 1	Bayreuth	4434	768	0921 511211	http://www.urwelt-museum.de	Di–So 10:00–17:00
+1	Zahnarztpraxis Kristina Königsreuter	Friedrichstraße 53	Bayreuth	4371	770	092161040	zahnarzt-koenigsreuter.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–18:00
+30	Naturheilpraxis Brigitte Wolf			4427	772
+66	Neues Schloss	Ludwigstraße 21	Bayreuth	4418	773	0921 759690	www.bayreuth-wilhelmine.de/deutsch/n_schloss/index.htm	Apr–Sep Mo–So 9:00–18:00; Okt–März 10:00–16:00, Mo zu
+28	Psychotherapiepraxis Fuchs	Maximilianstraße 2	Bayreuth	4436	777			Termine nach Vereinbarung
+1	Astrid Urban	Wittelsbacherring 49	Bayreuth	4365	779		www.zahnarztpraxis-urban.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00
+23	Dr. med. Anne Karaca	Jean-Paul-Straße 26		4388	780	0921 63696		Mo–Fr 8:00–13:00
+5,0	Hausarztpraxis Dr med Regina Eismann			4365	781	0921 62041		Mo–Do 8:00–12:00, Mo, Do 14:00–18:00
+28,16	Dr. Peter Springl / Psychiatrie	Richard-Wagner-Straße 2	Bayreuth	4432	781	0921 6080607		Mo, Di, Do 8:30–10:30
+31	Soi Thaimassage			4436	781	0921 79329220	soi-thaimassage.de	Mo–Fr 9:00–20:00; Sa 9:00–18:00
+10,18	Rheuma-Praxis Bayreuth	Wittelsbacherring 49	Bayreuth	4365	781			Mo 7:30–13:00, 14:00–18:00, Di 7:30–13:00, Mi, Do 7:30–12:00, Do 14:30–18:00, Fr 8:00–12:00
+66	Redoutenhaus			4445	782
+66	Iwalewahaus	Wölfelstraße 2	Bayreuth	4448	786	0921 5545 00	www.iwalewa.uni-bayreuth.de	Mi–So 13:00–17:00
+79	Markgräfliches Opernhaus	Opernstraße 14	Bayreuth	4443	787	0921 7596922	bayreuth-wilhelmine.de/deutsch/opernh/index.htm	Apr–Sep Mo–So 9:00–18:00; Okt–März Mo–So 10:00–16:00; 24.–25. Dez, 31. Dez, 1. Jan: zu
+40	Mikwe			4445	793
+6	Die Augenärzte - Dr. Roman Regler	Richard-Wagner-Straße 22	Bayreuth	4424	795	0921 21777	www.augenaerzte-am-markt.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:30–17:00
+8	Dr. Bodo Barth - Orthopädie	Richard-Wagner-Straße 16	Bayreuth	4428	795	0921 54888		Mo–Fr 9:00–18:00
+3	Dr. Uta Kerber	Richard-Wagner-Straße 13	Bayreuth	4431	796	0921 12777		Mo 8:00–15:00; Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–12:00
+7	Dr. H.-J. Dettelbacher	Richard-Wagner-Straße 13	Bayreuth	4432	796			Mo, Di, Do 8:00–11:30, 14:00–17:00; Mi, Fr 8:00–12:30
+72	Stadtbibliothek	Richard-Wagner-Straße 21	Bayreuth	4427	805	0921 50703830	stadtbibliothek.bayreuth.de	Di–Fr 10:00–18:00; Sa 10:00–15:00
+77	Volkshochschule	Richard-Wagner-Straße 21	Bayreuth	4430	807			Di–Fr 10:00–19:00; Sa 10:00–15:00
+1	Dr. Robert Folosea	Telemannstraße 3	Bayreuth	4447	810	0921 69004
+44				4379	811
+33	Kieser Training	Richard-Wagner-Straße 36	Bayreuth	4422	813	092180026940	www.kieser-training.de/studios/bayreuth/	Mo, Mi, Fr 7:00–19:00; Di, Do 9:00–21:00; Sa, So, Feiertag 10:00–14:00
+1	Dr. Ulrich Renner	Richard-Wagner-Straße 33	Bayreuth	4424	815	0921 61131		Mo–Do 8:00–12:00, Fr 8:00–16:00, Mo, Mi 14:00–18:00, Di 15:00–19:00
+1	Dr. Oliver Krippner	Badstraße 27	Bayreuth	4440	815	0921 64634		Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+28	Dr. Filip Kachel / Psychotherapie	Richard-Wagner-Straße 37	Bayreuth	4422	819	0921 50705382
+66	Richard-Wagner-Museum	Richard-Wagner-Straße 48	Bayreuth	4410	820	0921 75728 0	www.wagnermuseum.de	Jul–Aug: Mo–So 10:00–18:00, Sep–Jun: Di–So 10:00–18:00
+36				4443	823
+10,0	Internistische Hausarztpraxis Fahrrad Nabawi	Richard-Wagner-Straße 46	Bayreuth	4416	824			Mo–Fr 7:30–17:30
+66	Franz-Liszt-Museum	Wahnfriedstraße 9	Bayreuth	4406	827	0921 5166488	www.bayreuth.de/tourismus-kultur-freizeit/sehen-und-erleben/museen/franz-liszt-museum-bayreuth/	Jul, Aug: Mo–So 10:00–17:00; Sep–Jun: Mo–So 10:00–12:00, 14:00–17:00; 24.–25. Dez: zu; 31. Dez: 10:00–14:00; 1. Jan: 13:00–17:00
+0	Dr. Wolfgang Dittmar	Richard-Wagner-Straße 43	Bayreuth	4420	827	0921 5167788		Termine nach Vereinbarung
+1	Zahnmedizin Dr. med dent. Thomas Ulrich	Werner-Siemens-Straße		4428	831	0921 69995	www.zahnarzt-ulrich.com	Mo–Fr 8:00–17:00
+66	Jean-Paul-Museum	Wahnfriedstraße 1	Bayreuth	4414	834	0921 5071444	www.bayreuth.de/tourismus-kultur-freizeit/sehen-und-erleben/museen/jean-paul-museum-bayreuth/	Jul, Aug: Mo–So 10:00–17:00; Sep–Jun: Mo–So 10:00–12:00, 14:00–17:00; 24.–25. Dez: zu; 31. Dez: 10:00–14:00; 1. Jan: 13:00–17:00
+8,19	Orthopädie und Neurochirurgie	Romanstraße 12		4434	835			Mo–Fr 8:00–12:00
+6	Laserzentrum Bayreuth	Richard-Wagner-Straße 51	Bayreuth	4417	837	0921 5167857		Mo–Fr 9:00–11:00, Mo, Di, Do 15:00–17:00
+1	Dr. Beate Schäffler-Ulrich	Rathstraße 11		4425	840	0921 65005	www.zahnspange-bayreuth.com	Mo–Fr 9:00–12:00, Mo, Di, Do, Fr 13:00–18:00, Mi 13:00–17:00
+59	Eisstadion	Am Sportpark 4	Bayreuth	4450	844
+23	Kerstin Hackl	Lisztstraße 18		4396	844		www.drhackl.de	Mo–Fr 9:00–12:30, Mo–Do 15:00–18:00
+1,2	Dr. Wolfgang Au			4397	848
+0,10	Dr. med. Maximilian Rauch	Lisztstraße 22	Bayreuth	4394	848	0921 1513277	www.gesundheitspraxis.de	Mo–Do 8:00–12:00, Mo 14:30–17:00, Di 14:30–17:00, Do 14:30–17:00; Feiertag zu
+39,78	Oberfrankenhalle	Am Sportpark 3	Bayreuth	4446	851	0921 251910	www.bayreuth.de/tourismus-kultur-freizeit/tagungen-kongresse/oberfrankenhalle/
+39	Sportzentrum			4443	856
+44				4443	865
+46				4441	867
+36				4384	868
+44				4435	872
+78	DAS ZENTRUM	Äußere Badstraße 7a	Bayreuth	4430	876	0921 9800800	www.das-zentrum.de
+45				4374	878
+46				4365	879
+31	Thanat Thaimassage			4394	887		thanat-thaimassage.de	Mo–Fr 10:00–18:00; Sa 9:30–15:00
+39	FSV Bayreuth - BSV Sportplatz			4431	901
+46				4431	915
+86	Flux Jugendtreff neue Heimat	Frankenstraße 23	Bayreuth	4381	941
+39	FSV Bayreuth - Sportplatz 1. FC Bayreuth			4419	956
+42	Tennisclub Rot-Weiß			4403	959
+49	Kletterzentrum Bayreuth	Schwabenstraße 27	Bayreuth	4357	990	0921 75868911	kletterzentrum-bayreuth.de	Mo–Fr 10:00–22:00, Sa 11:00–22:00, So 11:00–22:00
+39	Sporthalle Schulzentrum Ost	Äußere Badstraße 26	Bayreuth	4424	1029
+0	plusdocs	Königsallee 45 a	Bayreuth	4393	1031	0921 970986	www.plusdocs.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+38	Vereinsheim FC Eintracht	Äußere Badstraße 35	Bayreuth	4417	1037
+50	Skatepark Obere Röth			4412	1037
+39	FC Eintracht			4421	1042
+66	Jean-Paul-Stube in der Rollwenzelei	Königsallee 84	Bayreuth	4385	1123	0921 980218	http://www.jeanpaulstube.de	Nach Vereinbarung
+44				4448	1149
+33	Grunaupark Fitness + Health			4363	1187
+23	Dres.Lange / Haessler	Kemnather Straße 27	Bayreuth	4364	1193		www.praxis-bayreuth.de
+40	Lohengrin-Therme	Kurpromenade 5	Bayreuth	4426	1324	0921 79240 0	www.lohengrin-therme.de	Mo–So 9:00–22:00; 25. Dez, 1. Jan: 13:00–22:00; 24., 31. Dez: zu
+19,3,17,1,7	Klinik an der Therme	Kurpromenade 2	Bayreuth	4422	1337	0921 507374 112	www.klinik-an-der-therme.de
+66	Volkskundliche Sammlung			4425	2204
+0	Teampraxis Weidenberg Roider & Angerer-Daum	Birkenstraße 15	Weidenberg	4415	2206	09278 260	www.teampraxis-weidenberg.de	Mo–Fr 8:00–12:00, Mo–Di 15:00–18:00, Do 15:00–18:00
+66	Museum für Militärtradition in Oberfranken			4374	2210
+24	Isabella Pertschy	Lindenstraße 12	Weidenberg	4406	2225	09278 774861		Mo–Do 8:00–12:00, 15:00–19:00; Mi, Fr 9:00–14:00
+1	Dr. med. dent. Matthias Günther	Bahnhofstraße 15	Weidenberg	4422	2227	09278 324		Mo–Di 8:00–13:00, 15:00–19:00; Mi 8:00–14:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–14:00; nach Vereinbarung
+24	Physiothek	Rügersberger-Weg 4	Weidenberg	4442	2234	09278 7757775	physiothek-weidenberg.de
+44				4424	2243
+1	Zahnarztpraxis Klinkisch	Nikolaus-Höfer-Straße 2	Weidenberg	4416	2249	09278 7749484	www.praxis-klinkisch.de	Mo–Do 7:00–20:00; Fr 7:00–13:00
+66	Scherzenmühle			4379	2255			Di 14:00–16:00; Do 14:00–16:00; Sa, So 14:00–16:00
+41	SV Weidenberg 1920 e.V.			4393	2279		www.sv-weidenberg.de
+69	Giga Play Indoor Abenteuerpark	In der Au 17	Weidenberg	4386	2329			Fr 14:00–19:00; Sa 11:00–19:00; Feiertag 11:00–19:00
+87	Dorfgemeinschaft Hermannsreuth			4447	4264
+45				4460	495
+44				4468	499
+53	Blu Bowl Bayreuth			4545	504
+39	SC Kreuz			4463	517		www.sckreuzbayreuth.de
+45				4507	539
+46				4508	541
+1	Dr. Tobias Zwenzner	Scheffelstraße 46	Bayreuth	4462	548	0921 65289	www.dr-zwenzner.de	Mo, Di, Do 8:00–12:00, Mi, Fr 8:00–14:00, Mo 14:00–18:00, Di 15:00–20:00, Do 15:00–18:00
+52				4520	553
+8,18	Klinik Herzoghöhe	Kulmbacher Straße 103	Bayreuth	4513	574	0921 4020	www.klinikverbund-nordbayern.de/NBKKV/de/Navigation/2_unsere_kliniken/Herzoghoehe_node.html
+36				4523	615
+86	Kommunales Jugendzentrum	Hindenburgstraße 47	Bayreuth	4493	621	0921 4600583	familien-in-bayreuth.de/freizeit-kultur/offene-jugendeinrichtungen/komm-das-kommunale-jugendzentrum/	Mo–Fr 13:00–18:00
+66	Bayreuther Katakomben	Kulmbacher Straße 60	Bayreuth	4482	629	0921 401232	www.maiselandfriends.com/de/besuche-uns/bier-erleben/bayreuther-katakomben/
+2	Dr. Andreas Kämpf, Ebert & Partner Kieferorthopädie			4452	648
+39	Sportring Bayreuth v. 1925 e.V.			4536	648
+45				4488	654
+66	Feuerwehrmuseum	An der Feuerwache 4	Bayreuth	4503	666	0921 46259	http://www.feuerwehr-museen.de/20-museen/bayreuth_info.html
+66	Maisel's Bier-Erlebnis-Welt	Andreas-Maisel-Weg 1	Bayreuth	4458	670	0921 401234	www.biererlebniswelt.de	Mo–So 11:00–18:00; offen guided tour at 14:00
+8	Prof. Dr. Hans J. Latta	An der Feuerwache 1	Bayreuth	4494	676	0921 78777960	dr-latta.de
+23	PraxisKlinik Eulert	An der Feuerwache 1	Bayreuth	4494	677		www.praxisklinik-bayreuth.de
+1		Wirthstraße 2	Bayreuth	4493	690
+1	Dres. Michael und Simone Reichenberger	Spinnereistraße 5a	Bayreuth	4524	693	0921 56904	www.zahnaerzteimspinnereipark.de
+23	Dokhaus (Neue Spinnerei - Gebäude W)	Spinnereistraße 5	Bayreuth	4524	695		www.dokhaus.de
+23	Dr. Andreas Hübner / Onkologie	Spinnereistraße 5	Bayreuth	4523	697	0921 726690	www.onko-doc.de
+7	Robert Neubig / HNO	Spinnereistraße 5b	Bayreuth	4523	697	0921 78774910	www.hnomed.de
+24	Med Center Reha Plus	Spinnereistraße 5b	Bayreuth	4524	697	0921 78778563	medreha-plus.de	Mo–Do 8:00–19:00, Fr 8:00–17:00
+23	TKE2			4543	702
+4	Dr. Karin Franke-Augustin - Kinderarzt	Spinnereistraße 7	Bayreuth	4522	703	0921 1512727		Mo–Do 8:30–12:00, Mo, Di 14:30–17:30, Do 14:30–18:00, Fr 8:30–13:00; Sa, So, Feiertag zu
+80	Cineplex	Hindenburgstraße 2	Bayreuth	4466	704		www.cineplex.de/bayreuth/	Mo–Fr 18:30–21:00; Sa 14:00–21:00; So 14:00–21:00
+23	TKE1			4544	704
+8,19	MedCenter Bayreuth - Orthopädie und Chirurgie	Spinnereistraße 7	Bayreuth	4520	704	0921 15126860	www.medcenter.info	Mo–Fr 8:00–17:00; Sa, So, Feiertag zu
+4	Med4Kidz			4522	706		www.med4kidz.de	Mo–Fr 8:30–12:30, Mo–Do 14:00–17:00, Sa 9:00–11:00; So, Feiertag zu
+11,14	Dr. von Aufsess - Kardiologie und Diabetologie	Spinnereistraße 7	Bayreuth	4521	708
+3	Prof. Dr. A. Tulusan	Spinnereistraße 7	Bayreuth	4521	708	0921 7857170	medcenter.info/das-medcenter/standorte
+19	Dr. Marc Schmidt / Neurochirurgie	Spinnereistraße 7	Bayreuth	4521	709	0921 151268656
+21	Dialyse-Centrum Dres. P. Wichmann, J. Hägel	Spinnereistraße 7	Bayreuth	4523	709	0921 5072020	www.dialysecentrum.de	Immer offen
+10	Hormonexpert Dr. Eberlein und Kollegen	Spinnereistraße 7		4521	710	0921 1512390	www.hormonexpert.de	Mi, Fr 7:15–12:00; Mo–Di, Do 7:15–16:00; Sa, So, Feiertag zu
+19	Dr. Frank Schulmeyer / Neurochirurgie	Spinnereistraße 7	Bayreuth	4521	710	0921 99009290		Mo–Fr 9:00–12:00, Mo–Do 15:00–19:00; Sa, So, Feiertag zu
+14	Hormonexpert - Diabetologische Gemeinschaftspraxis Eberlein / Diabetologie	Spinnereistraße 7	Bayreuth	4521	710	0921 1512390	www.hormonexpert.de/praxis/aerzte/dr-gerhard-eberlein/	Mo, Di, Do 7:15–16:00; Mi, Fr 7:15–12:00; Sa, So, Feiertag zu
+11,10	Dr. Frank Matthes - Kardiologie/Internist	Spinnereistraße 7	Bayreuth	4522	714	0921 721333		Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+20	Dr. Hans-Heiner Siems / Radiologie	Spinnereistraße 7	Bayreuth	4522	715	0921 1627020	www.radiologie-siems.de	Mo, Di, Do 7:30–18:00, Do 7:30–16:00, Fr 7:30–13:00; Sa, So, Feiertag zu
+11,10	Dr. Jürgen Hornig - Kardiologie/Internist	Spinnereistraße 7	Bayreuth	4521	716	0921 721333		Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+20	Dr. Almut Einert / Radiologie	Spinnereistraße 7	Bayreuth	4521	716	0921 1627020	www.radiologie-siems.de	Mo, Di, Do 7:30–18:00; Mi 7:30–16:00; Fr 7:30–13:00; Sa, So, Feiertag zu
+39	Freiraum			4521	716	0921 1510777	www.freiraum-bayreuth.de
+19	MVZ OP-Zentrum	Casselmannstraße 4	Bayreuth	4498	718			Nach Vereinbarung
+28,15,16,17	Dres. W. Durant, S. Obradovic / Neurologie und Psychiatrie	Friedrich-von-Schiller-Straße 35	Bayreuth	4524	726	0921 20214		Mo–Do 8:00–12:00, Mo, Do 15:00–18:00, Fr 8:00–10:00; Sa, So, Feiertag zu
+28	Tobias Glos / Psychotherapeut	Maximilianstraße 58	Bayreuth	4455	727
+1	Dr. Alexandra Berner	Friedrich-von-Schiller-Straße 35	Bayreuth	4524	727	0921 23053035	praxis-dr-berner.de	Di–Fr 8:00–13:00, Mo 9:00–14:00, 15:00–18:00, Di, Do 14:00–18:00, Fr 8:00–13:00; Sa, So, Feiertag zu
+16,15	Dr. Gerd Rauch			4508	729	0921 721903		Mo, Di, Do 9:00–11:00, 16:00–18:00; Mi, Fr 9:00–11:00
+23	Dr. Erika Schwarz	Friedrich-von-Schiller-Straße 35	Bayreuth	4525	729	0921 39388
+1	Dr. Peter Schnirring	Hohenzollernring 40	Bayreuth	4463	729	0921 62994	www.zahnarzt-schnirring.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+28,16	Dr. Peter Nölkel / Kinder- und Jugendpsychiatrie	Friedrich-Puchta-Straße 17	Bayreuth	4479	730	0921 23880	spc-noelkel.de
+8	Dres. Prechtl / Orthopädie	Maximilianstraße 52	Bayreuth	4454	731	0921 64009
+3	Dr. Ludmilla Tautu / Gynäkologie	Maximilianstraße 52	Bayreuth	4455	732	0921 65527
+11,13	Dr. med. Kai Rösler;Dr. med.Corinna Lachmann			4502	733			Mo–Fr 10:00–12:00, Mo, Di, Do 16:00–18:00
+66	Das Andere Museum	Friedrich-Puchta-Straße 12	Bayreuth	4490	734	09246 273	www.bayreuth.de/das-andere-museum/
+4	Kinderarzt-Praxis Kastl	Harburgerstraße 3	Bayreuth	4473	742	092122567		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00, Fr 14:00–16:00
+3	Privatpraxis für Frauenheilkunde	Munckerstraße 14	Bayreuth	4516	743	0921 53037470	www.praxis-hasenclever.de
+0	Hausärzte in der Munckerstraße	Munckerstraße 14	Bayreuth	4517	743		hausaerzte-bayreuth.de	Mo, Di, Do 8:00–11:00, 15:00–17:00; Mi, Fr 8:00–12:00
+1	Dr. Ulrich Hofmann	Harburgerstraße 1	Bayreuth	4472	744	0921 23004	www.mein-zahnarzt-bayreuth.de	Mo–Fr 7:30–12:00, Mo, Di, Do, Fr 14:00–18:00
+19	Chirurgie Dr. Hans-Peter Heckel			4458	744			Mo–Do 9:00–13:00, 14:30–18:00; Fr 9:00–13:00
+1	Dr. K. Mann	Kanalstraße 17	Bayreuth	4457	745	0921 53048900	praxis-dr-mann.de	Di–Fr 8:00–12:00, Di, Mi, Fr 13:00–17:30, Mo 13:00–17:30; Sa, So zu
+19	Dres. Huttner, Zimmermann, Jodkowski/ Chirurgie	Friedrich-von-Schiller-Straße 18b	Bayreuth	4526	745	0921 22323	bayreuth-chirurgie.de	Mo–Do 9:00–15:00; Fr 8:00–13:00
+27	LogErgo			4457	745			Mo–Fr 8:00–18:30
+7	Gemeinschaftspraxis Hals-Nasen-Ohrenärzte			4457	745			Mo–Mi 8:00–12:00, 14:00–17:00; Do, Fr 8:00–12:00
+30,25	RIHAWI			4457	746			Mo, Mi, Do 8:00–13:00, 14:00–17:00; Di, Fr 8:00–14:00
+24	Astrid Geldner / Physiotherapie	Friedrich-von-Schiller-Straße 18	Bayreuth	4523	747	0921 24770	www.physio-geldner.de	Mo–Fr 8:00–19:00
+81	imaginärraum	Schulstraße 7	Bayreuth	4478	750		imaginaerraum.de	Mo 19:00–22:00
+44				4463	752
+3	Dr. Cornelia Kresse	Schulstraße 12	Bayreuth	4482	755	0921 789750
+0	Dr. Ulrich Kresse	Schulstraße 12	Bayreuth	4482	755	0921 789760
+67	Dachterrasse Rathaus I	Luitpoldplatz 13	Bayreuth	4465	759	0921 250		Mo, Di, Do 10:00–16:00, Mi 10:00–17:00, Fr 10:00–14:30
+23	Dr. med. Nicolai Schineis	Munckerstraße 32	Bayreuth	4531	765	0921 15082050	dr-schineis.de	Mo–Fr 8:30–11:30; Mo, Di, Do 13:30–17:00; Mi 13:00–15:00
+1	DentalZentrum	Karl-Marx-Straße 8	Bayreuth	4499	765	0921 2305240	http://www.dentalzentrum-bayreuth.de/#	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+31	Thai Massage Sabaai	Mittelstraße 7		4481	767			Mo–Fr 10:00–18:00
+23	Gelenk- und Wirbelsäulentherapie-Zentrum	Friedrich-von-Schiller-Straße 3b	Bayreuth	4495	770	0921 23216	www.gwz-bayreuth.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+23	Bereitschaftspraxis der KVB	Carl-Schüller-Straße 10	Bayreuth	4489	770			Mo, Di, Do 18:00–21:00; Mi, Fr 16:00–21:00; Sa, So, Feiertag 9:00–21:00
+24	Muskeltherapie	Mainstraße 6	Bayreuth	4477	771	0921 79304020	www.muskeltherapie-bayreuth.de	Termine nach Vereinbarung
+26	Therapie am Main	Mainstraße 6	Bayreuth	4477	771	09273 502634	www.therapieamanger.de
+0	Dr. med. Elena Schönleber	Nibelungenstraße 12	Bayreuth	4521	772	0921 13443		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+16	Yvone Pieper	Nibelungenstraße 12	Bayreuth	4521	772	0921 20021	enjoy-us.de	Mo, Di, Do, Fr 8:00–14:00; Mi 8:00–13:00, 14:00–17:30
+31	Soul 2 Soul			4486	773			Termine nur nach vorheriger telefonischer Vereinbarung
+0	Dr. Angelika Nester / Allgemeinmedizin	Luitpoldplatz 2	Bayreuth	4453	774	0921 78779998	www.tcmpraxis-bayreuth.de	Nach Vereinbarung
+28,16	Dr. Michael Struck / Psychiatrie	Luitpoldplatz 2	Bayreuth	4452	774	0921 15120377	http://www.doktorstruck.de/Willkommen/Willkommen.html	Nach Vereinbarung
+11	Bastian Priemer / Kardiologie	Bahnhofstraße 1A	Bayreuth	4480	775	0921 26874	www.kardiologie-priemer.de	Mo, Di, Do 7:30–12:00, 15:00–18:00; Mi, Fr 7:30–12:00
+16,28	Dr. R. Härtel-Petri / Psychatrie u. Psychotherapie	Luitpoldplatz 10	Bayreuth	4459	776	0921 95151921	psychotherapie-haertel-petri.de
+0	Dr. Petri & Schmidt / Hausärzte	Bahnhofstraße 1A	Bayreuth	4479	776	0921 560241	www.praxis-petri-schmidt.de	Mo, Di, Do 8:00–12:00, 16:00–18:00, Mi, Fr 8:00–12:00
+31	Suphan Thaimassage			4485	777	01590 6325931		Mo–Fr
+0	Praxis am Luitpoldplatz - Dr. med. Christine Nowak & Jolina Saka	Luitpoldplatz 22	Bayreuth	4468	779	0921 1500310	praxis-am-luitpoldplatz.de	Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00, Di 14:00–18:00
+5	A. u. D. von Uslar			4459	780			Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00; Di 14:00–17:00
+3	Dr. Peter M. Lattermann	Luitpoldplatz 18	Bayreuth	4467	780	0921 515939	http://www.frauenarzt-bayreuth.de
+17	Dr. G. Käfer	Bahnhofstraße 2b	Bayreuth	4476	781	0921 13133
+7	Dr. Stefan Pickert	Bahnhofstraße 15	Bayreuth	4488	782	0921 23966	www.dr-pickert.de
+73	Helenas Musikstudio	Alexanderstraße 4		4459	782	0921 851313	www.musikstudio-helena.de	Mo 10:00–19:00; Di, Mi 11:00–19:00; Do 12:00–19:00; Fr 11:45–19:00
+1	Dr. W. Plössner	Bahnhofstraße 15	Bayreuth	4487	783	0921 24849	www.implant-bayreuth.de
+3	Dr. Josef Haberl	Bahnhofstraße 15	Bayreuth	4488	784	0921 26336	www.frauenaerzte.de/josefhaberl
+1	Zahnärztliche Gemeinschaftspraxis Dr. Jochen Metzner & Dr. Tanja Pollety	Bahnhofstraße 4B	Bayreuth	4482	786			Mo–Fr 8:00–12:00, Mo–Mi 8:00–14:00, Do 14:00–19:00
+1	Dr. Eleonora Varga-Reinhardt u. ZA Armin Peilnsteiner	Wölfelstraße 4	Bayreuth	4450	788	0921 69011	http://s292089378.website-start.de/%C3%BCber-die-praxis/unser-team/	Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–15:00
+11	Dr. Holger Vogelsberg	Bahnhofstraße 29	Bayreuth	4501	789	0921 12244	www.kardio-vogelsberg.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–16:00
+1	Dr. Armin Friedmann	Alexanderstraße 14	Bayreuth	4457	790	0921 24647		Di, Do 8:00–13:00, 14:00–18:00; Mo 8:00–13:00, 14:00–19:00; Mi 8:00–16:00
+39	Stadtbad-Turnhalle			4469	794
+33	Injoy Gym & Swim			4471	798			Mo–Do 8:00–20:00; Fr 8:00–20:00; Sa 9:00–15:00; So 9:00–15:00
+40	Stadtbad	Kolpingstraße 7	Bayreuth	4472	798	0921 600382	www.stadtwerke-bayreuth.de/baeder-wellness/stadtbad-bayreuth/rundgang-anfahrt/	Mo 15:00–18:00; Di–Fr 11:00–21:30; Sa 10:00–19:30; So, Feiertag 10:00–18:30; Kleinschwimmhalle Sa, So 14:00–17:00
+38,53	Sport-Kegel-Club SKC Heinersreuth			4548	805
+0	Dres. med. Temmen Allgemeinmedizin	Markgrafenallee 3	Bayreuth	4504	814
+6	Kamppeter Augenzentrum	Markgrafenallee 3	Bayreuth	4505	815	0921 61111	kamppeter.net	Di–Fr 8:00–12:00, Mo 8:00–18:00, Di 15:00–18:00, Do 15:00–19:00; Sa, So zu
+1	Dres. T. Kämpf u. M Bittner	Telemannstraße 1	Bayreuth	4450	816	0921 66820
+33	FIT STAR	Markgrafenallee 3	Bayreuth	4507	818		fitstarsportsclub.de/bayreuth	Immer offen
+75	Tanzschule Jahn	Markgrafenallee 3	Bayreuth	4502	818		www.tanzschule-jahn.com
+7	HNO-Praxis Becker & Martin	Markgrafenallee 3	Bayreuth	4502	820	0921 65551	www.hno-bayreuth.de	Mo–Fr 8:00–13:00, Mo, Do 14:30–18:00, Di 14:00–16:00; Sa, So zu
+40	SVB-Hallenbad	Am Sportpark 5	Bayreuth	4453	837	0921 98614	svb-hallenbad.de	Mo 13:00–21:30, Di, Do–Fr 6:30–8:00, 13:00–21:00, Mi 6:30–8:00, 13:00–21:30, Sa 8:00–18:00, So 9:00–17:00
+73	Städtische Musikschule Bayreuth	Brandenburger Straße 15	Bayreuth	4512	850	0921 789670	musikschule.bayreuth.de
+0	MVZ Primedus Bayreuth - Rosestraße	Rosestraße 25	Bayreuth	4510	867	0921 8710111		Mo–Fr 8:00–13:00; Mo, Do 16:00–18:30
+60	Schützengilde Unteres Tor	Albrecht-Dürer-Straße 4h	Bayreuth	4464	871
+79	Brandenburger Kulturstadl	Brandenburger Straße 35	Bayreuth	4519	880	0921 13663	www.kulturstadl.de
+20	Radiologie-Praxis im Dürerhof	Friedrich-Ebert-Straße 21	Bayreuth	4470	881	0921 787778 0	www.radiologie-bayreuth.de	Mo, Di, Do 7:30–18:00; Mi, Fr 7:30–16:00
+39	Turnhalle am Roten Main	Johann-Sebastian-Bach-Straße 19	Bayreuth	4454	895
+31	Revi Thai			4532	917	0921 2610962	http://www.revithai.de	Di–Fr 9:00–19:00; Sa–Mo zu
+86	Professorium: Haus des Spiels	Bernecker Straße 15	Bayreuth	4550	937		wundersam-anders.de/professorium
+70	Exitmobil Bayreuth	Berneckerstraße 15	Bayreuth	4550	938		www.exitmobil-bayreuth.de
+44				4450	953
+30,25	Heilpraktiker Kai Müller	Karlsbader Straße 1b	Bayreuth	4539	954		www.heilpraktiker-kaimueller.de
+48	VitalityFlow			4550	961
+66	Modell St. Georgen			4501	998
+79	Seebühne			4463	1015		www.motion-kommunikation.de/seebuehne/
+46				4459	1030
+79	Heckentheater			4466	1044
+44				4473	1057
+67	Energiehügel			4468	1057
+45				4474	1059
+67	Kaskade			4498	1248
+79	Ruinentheater			4494	1258
+55	Golfclub Bayreuth			4535	1389	0921 970704	golfclub-bayreuth.de
+66	Glas-Knopf-Museum			4465	2193
+67	Reizenstein			4518	2555
+67	Rotenfels			4490	3280
+64	Wildgehege			4464	3980
+39	SSV Brand			4531	4115
+38	Sportheim SSV Brand			4534	4118
+39	DJK Ebnath			4477	4387
+38	Sportheim DJK Ebnatz			4484	4393
+60	Schützenhaus			4497	4418
+38,41	SV Heinersreuth			4630	404
+33	Clever fit			4554	500
+85	Verein der Hundefreunde 1926 e.V.			4640	598
+46				4572	659
+45				4584	689
+22	Bezirkskrankenhaus	Nordring 2	Bayreuth	4561	690	0921 2830	http://www.bezirkskliniken-oberfranken.de/pages/php/list_aktuelles_bayreuth.php
+8,19	Orthopädische Chirurgie Bayreuth - Prof. Dr. Klaus Fritsch	Parsifalstraße 5	Bayreuth	4569	776	0921 757570		Fr 8:00–12:00; Mo–Do 8:00–16:00
+79	Festspielhaus	Festspielhügel 1-2	Bayreuth	4599	797	0921 78780	www.bayreuther-festspiele.de
+1	Gemeinschaftspraxis Dr. Jochen Metzner und Dr. Tanja Pollety			4614	805
+66	Porzellanmuseum Walküre			4574	810	0921 78930 760	http://www.walkuere.de/indexf507.html?id=porzellanmuseum	Mo–Fr 10:00–16:00; Sa 10:00–13:00
+38,60	Vereinigte Schützengilden St. Georgen			4633	860
+33	Crossfit Bayreuth			4550	943		www.crossfit-bayreuth.de
+35	Shigaisen - Kampfsportzentrum Bayreuth			4552	943
+86,50	Schokofabrik	Gaußstraße 6	Bayreuth	4580	961	0921 16122741	www.schoko-bayreuth.de	Di–Fr 16:00–20:00; Sa, So 15:00–18:00
+24	Körperarchitektur Bayreuth	Egerländer Straße 10	Bayreuth	4553	961	0921 16304730	www.koerperarchitektur-bayreuth.com
+45				4568	962
+50	Skatepark Schanz			4571	963
+33	Active Fitness-Club	Dr.-Hans-Frisch-Straße 7	Bayreuth	4600	971	0921 13838	active-fitnessclub.de	Mo–So 6:00–24:00
+33	LAFIT	Ottostraße 1	Bayreuth	4623	973		http://www.studio-lafit.de	Mo, Di, Do 9:00–22:30; Mi 8:30–22:30; Fr 9:00–22:00; Sa, So 10:00–18:00
+1	Unterberger Dental OHG	Sophian-Kolb-Straße 10	Bayreuth	4564	1015
+69	Tschakka Bay			4583	1072		www.tschakka-bay.de	Di–Fr 14:00–19:00; Sa, So, Feiertag 11:00–19:00
+45				4604	1192
+0	Dr. med. Eva-Maria Probst-Meedt	Hirschbergleinstraße 27	Bayreuth	4590	1198	0921 99391	www.probst-meedt.com	Mo–Fr 8:00–12:00
+38,41	ASV Laineck	Rodersberg 2	Bayreuth	4579	1226	092199216	asv-laineck.de
+16	Fachärztin für Kinder- und Jugendpsychiatrie Dr. Mareile Bezold			4618	1255
+64	Wildpark Waldhaus Mehlmeisel			4625	3396			Mo–So 10:00–18:00
+66	Waldmuseum			4634	3410
+23	Dr. med. Kurt Kielisch	Zum alten Forsthaus 8	Heinersreuth	4692	287			Mo–Fr 8:00–12:00, Mo 15:00–18:30
+34,33	Kraftort heinersreuth			4703	320			Mo 19:00–20:00
+1	Zahnarztpraxis Friedmann Becher	Bayreuther Straße 17	Heinersreuth	4667	328		www.zahnarzt-becher.de
+67	Siegesturm			4687	746
+45				4687	782
+40	Therapiegebäude Schwimmbad Sporthalle	Hohe Warte	Bayreuth	4671	822
+22	Klinik Hohe Warte	Hohe Warte 8	Bayreuth	4684	840	0921 40001	klinikum-bayreuth.de
+69	Bounce Trampolin- & Funpark	Weiherstraße 36		4679	1034	0176 41356992	bouncepark.de	Mo–So 10:00–19:00
+42,49,33	wellundfit	Weiherstraße 36	Bayreuth	4676	1039	0921 12555	wellundfit-bayreuth.de	Mo–Do 9:00–22:30; Fr 9:00–21:00; Sa, So 10:00–18:00
+46				4664	1204
+67	Zainhammerhügel (Zwei Täler Blick)			4743	2629
+67	Zainhammerfelsen			4744	2653
+67	Klausenturm			4667	3387			Mai–Okt 0:00–24:00; Nov–Apr zu
+67	Bremerschlag			4750	4090
+42	Tennisfreunde Nagel 1988 e.V.			4732	4275	0160 8113729	www.tennisfreunde-nagel.de
+67	Bauernberg			4793	114
+36				4826	840
+39	Turn- u. Sportverein Bindlach e.V.			4824	964
+44				4800	1100
+0	Dr. med. Florina Mitesc	Bahnhofstraße 5	Bindlach	4806	1105	09208 9585		Mo 8:00–12:00, 15:00–18:00; Di, Do 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–12:00
+50				4843	1115
+72	Gemeindebücherei Bindlach	Rathausplatz 1	Bindlach	4817	1115	09208 664 37		Mo 14:00–17:00; Mi 14:00–17:00; Fr 14:00–18:00; Feiertag zu
+45				4834	1116
+3	Michaela Folger (Gynäkologie und Geburtshilfe)	Friedrich-Wilhelm-Raiffeisen-Straße 6	Bindlach	4807	1128	09208 655433		Mo 8:00–12:00, 15:00–18:00; Di 8:00–11:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+86	Bürgerhaus (ehemaliges Feuerwehrhaus)			4810	1134
+73	Gerner Haus	Steigstraße 16	Bindlach	4811	1145		http://musikschule-bindlach.de
+38,53	SKC Steig Bindlach e.V.	Steigstraße 25	Bindlach	4818	1157	09208 9590	steig-bindlach.de
+1	Dr. Holger Täuber	Lehengraben 22	Bindlach	4761	1163	09208 6270	www.zahnarztpraxis-bindlach.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+4	Norbert Meister (Kinderarzt)	Lehenstraße 12	Bindlach	4804	1165	09208 5040		Mo–Di 8:30–12:00, 14:30–17:30; Mi 15:30–18:00; Do–Fr 8:30–12:00, 14:30–17:30; Feiertag zu
+1	Lawrence Selesko	Lehenstraße 12	Bindlach	4803	1167	09208 57402		Mo 8:30–12:00, 14:00–19:00; Di 8:30–12:00, 14:00–18:00; Mi 8:30–12:00; Do 8:30–12:00, 14:00–19:00; Fr 8:30–12:00; Feiertag zu
+0	Hausärztliche Versorgung	Künßbergweg 2	Bindlach	4820	1169	09208 255	www.diabetes-bindlach.de	Mo 8:00–12:00, 16:30–19:00; Di 8:00–12:00, 16:30–18:30; Mi 8:00–12:00; Do 8:00–12:00, 16:30–18:30; Fr 8:00–12:00, 15:00–17:00
+30	Elmar Schürr (Heilpraktiker)	Lehengraben 24	Bindlach	4761	1173	09208 5479336	elmar-schuerr.de	Mo 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–19:00; Do 14:00–18:00; Fr 8:00–14:00; Feiertag zu
+83	Obst- und Gartenbauverein Bindlach			4803	1264
+67	Pfeiferfelsen			4755	2665
+40	Waldschwimmbad			4840	2707
+67	Juchhe			4771	2742
+60	Schützenheim Lochbühl ( Schützengesellschaft Edelweiß v. 1953 e.V.)			4829	4044	09236 6328
+0	Karl-Dieter Schaller	Zehntweg 1	Nagel	4787	4192
+0	Dr. Heidi Hertel	Zehntweg 1	Nagel	4787	4194
+67	Aussichtsplatz			4800	4212
+67	Aussichtsplattform			4782	4279
+39	1. FC Nagel 1952 e. V.			4790	4307		fc-nagel.de
+41	Sportheim 1. FC Nagel	Am Sportplatz 1	Nagel	4788	4314
+1	Dr. Krste Sidoroski	Wunsiedler Straße 7a	Nagel	4787	4325
+66	Reichenbacher Bauernmuseum			4833	4496			Mi–So 9:00–18:00; Mo, Di zu
+39	Mehrzweckhalle Altenplos	Ährenweg 5	Heinersreuth	4899	32
+1	Dr. med. dent. Oliver Günther	Im Gries 12	Bindlach	4853	1110	09208 9411	www.zahnarzt-bindlach.de	Mo, Do 8:30–13:00, 15:00–18:30; Di 8:30–13:00, 15:00–19:30; Mi, Fr 8:30–13:00
+53	OK Bowling	Goldkronacher Straße 27	Bindlach	4936	1307
+45				4947	1333
+67	Kösseineturm			4877	4799
+38,63	LSG Bayreuth e.V. Modelflug	Flugplatz 2	Bindlach	4995	1131
+67	Blick auf Bindlach			4977	1132
+63	Modelflugplatz			4992	1145
+39	ASV Nemmersdorf			4971	1818		asvtest.jimdofree.com
+67	Kronachtalblick			4958	2033
+67	Heidelleithen			4988	2040
+67	Feuerstein			4980	2045
+0	Hausärztliche Gemeinschaftspraxis Dr. Soimosan	Bahnhofsstraße 441	Warmensteinach	4976	2795	09277 9980	www.hausarzt-warmensteinach.de	Mo–Fr 8:00–12:30, Di 17:30–20:00, Do 15:30–17:30
+39	SSV Warmensteinach			4969	2809		www.ssv-warmensteinach.de
+45				4973	2819
+66	Glasmuseum			4989	2835
+66	Deutsches Fahrzeugmuseum	Nagler Weg 9	Fichtelberg	4979	3563		www.amf-museum.de	Mo–So 10:00–18:00
+67	Prinzenfelsen (Girgelstein)			4990	4078
+67	Kösseineblick			4988	4351

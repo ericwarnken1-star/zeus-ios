@@ -1,0 +1,459 @@
+55	Golf Club Erfurt	Im Schaderoder Grund	Erfurt	84	4158		www.golfclub-erfurt.de
+65	Maisspace			82	4834		maislabyrinth-erfurt.de	Ca. 01. Juli - Mitte September
+24	Zentrum für Bewegungstherapie ZfB			100	4896
+1	Dentalwerk Erfurt	Lissabonner Straße 2		57	4971		www.dentalwerk-erfurt.de	Mo–Mi 8:00–18:00; Do–Fr 8:00–12:00; Sa–So, Feiertag zu
+0	Hausarztpraxis Henße	Lissabonner Straße 2		58	4972		www.hausarztpraxis-hensse.de	Mo, Mi–Do, Sa–So zu; Di 8:30–12:00, 14:30–18:00; Fr 8:30–12:00
+24	Physio4me	Lissabonner Straße 2		60	4973		www.physio4me.info
+23	Polyklinik Nord	Lissabonner Straße 2	Erfurt	59	4973	036177791999	www.primedus.de/erfurt-polyklinik-nord-allgemeinmedizin/	Mo 7:00–13:00, 14:00–18:00; Di–Mi 8:00–13:00, 14:00–18:00; Do 8:00–13:30, 14:00–18:00; Fr 8:00–12:00
+2	Gemeinschaftspraxis für KieferorthopädieDr. Simon Schmitt und MDDr. Anna Svoboda	Lissabonner Straße 2		58	4973		kiefer-erfurt.de
+33	2wei	Lissabonner Straße 2		60	4974		2wei-erfurt.de	Mo–Fr 7:00–20:00; Sa 9:00–13:00; So, Feiertag zu
+45				138	4999
+66	Heimatmuseum			226	144
+44				232	146
+23	Dr. med. A. Lüder			230	175
+46				195	1012
+86	Bürgerhaus Roter Hof			203	1256
+67	Schloßblick			156	1621
+87	Eschenberger Carneval Club	Hauptstraße 4	Eschenbergen	235	2554
+79	Bühne			162	3469
+60	Bienstädter Schützen	Mainzer Straße 171	Bienstädt	189	3471
+87	Bienstädter Heimatverein	Obergasse 27	Bienstädt	175	3478	036208 71037
+53	Kegelverein 1966 Bienstädt	Mittelstraße 80	Bienstädt	171	3493
+66	Heimatstube			172	3499
+67	Rote Wand			225	4839
+31	Yupin´s Massage Studio	Sondershäuser Straße 33	Erfurt	154	4882		www.yupin-thaimassage.de	Mo–Fr 8:00–17:00
+0,10	Allgemeinmedizin / Innere Medizin	Sondershäuser Straße 31	Erfurt	151	4885		www.praxis-schieke-erfurt.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00
+1	Zahnmedizin	Erlgarten 2	Erfurt	152	4889	0361 7923051	www.wurzelkanal-erfurt.de	Mo–Fr 8:00–13:00; nach Vereinbarung
+0	Allgemeinmedizin	Friedhofstraße 23	Erfurt	245	4905
+86	Bürgerhaus			217	4909
+44				202	4911
+46				193	4929
+24	Physiotherapie	Zeulenrodaer Straße 1a	Erfurt	216	4939			Mo–Fr 7:30–19:00
+1	Zahnmedizin	Zeulenrodaer Straße 17	Erfurt	220	4940	0361 7915207	zahnarzt-langbein.de	Mo–Do 8:00–12:00, 14:00–18:00, Fr 8:00–11:00
+36	Fitnessparcours			163	4972
+39	SV Blau - Weiß Tüngeda 1990 e.V			325	810
+23	Arztpraxis Vogt	Ascharaer Weg 4a	Nessetal	348	2128
+78	Zur Fahner Höhe			338	2160
+86	Jugendclub			337	2166
+31	Masseur Jacob	Döllstädter Straße 5b	Eschenbergen	282	2612
+38,60	Schützenverein Enschenbergen			338	2847
+87	Gispi Füchse	Gisbodusstraße 18	Erfurt	257	4853		www.gispi-fuechse.de
+66	Bockwindmühle Ballstädt			403	2187
+40	Freibad Gierstädt			415	3230
+86	Bürgerhaus "Zum Rautenkranz"	Kirchstraße 32	Gierstädt	374	3456
+40	Freibad Wiegleben			499	1264
+45				459	1290
+66	Alttechnikausstellung			481	1326
+56	The Buckaroo Ranch	Apfelring 7	Gierstädt	455	3261		www.thebuckarooranch.de
+41	SV Witterda			451	3901
+33	Fit-In			494	4375		www.fit-in-elxleben.de
+23	Praxis Dr. Ursula Fischer	Zum Kalkgraben 13	Elxleben	515	4402	036201 59962
+1	Praxis Dr. med. dent. Anke Griebel	Osterlange 3	Elxleben	484	4415	036201 39292	zahnarzt-elxleben.de
+45	Trainingsplatz			518	4446
+39	TV Elxleben			516	4453
+39	Zweifelderhalle			507	4459
+38,60	SV Geratal Elxleben 1957 e.V.			469	4584		http://www.svge.de
+86	Bürgerhaus "Zur Wiese"			561	1842
+87	Vereinshaus Burgtonna			644	2225
+86	Bürgerhaus Burgtonna			645	2227
+24	Schlossphysiotherapie			552	3258
+0	Dipl.-Med. Birgit Schneider Fachärztin für Allgemeinmedizin Ärztin für Chirotherapie	Hauptstraße 16a	Großfahner	554	3268
+41	FSV 90 Henningsleben			672	1306
+66	Heimatmuseum Burgtonna	Backhausgasse 84	Tonna	664	2238	036042 243492	www.vg-fahner-hoehe.de/soziales-freizeit/museen/heimatmuseum-burgtonna/	Sa 13:00–15:00; Mo–Fr, So, Feiertag zu
+41	Vereinshaus FSV 78 Burgtonna	Bodenweg 215	Tonna	737	2244		http://fsv78-burgtonna.de
+40	Freibad Burgtonna	Viehgasse	Tonna	652	2246		www.vg-fahner-hoehe.de/soziales-freizeit/freibaeder/freibad-burgtonna/
+1	Zahnarzt			674	4335
+67	Baumkronenpfad			841	108			Jan–März 10:00–16:00; Apr–Okt 10:00–19:00; Nov–Dez 10:00–16:00; 24. Dez zu; 31. Dez zu
+52				814	3132
+40	Freibad			785	3523
+39	Alfred-Just-Stadion			797	3524
+46				790	3528
+66	Dorfmuseum	Lange Straße 27	Dachwig	775	3565		http://www.dorfmuseum-dachwig.de	Nach Vereinbarung
+39	Motocross Gräfentonna			854	2461		http://www.msc-graefentonna.de/cms/
+46				980	748
+45				981	749
+44				979	749
+86	Bürgerhaus			982	751
+56	Reiterhof Wollenhaupt	Straße der Einheit 49	Bad Langensalza	1022	1298		reiterhof-wollenhaupt.de
+67	Blick über Ufhoven			975	1305
+0,10	Hausarztpraxis Dr. med. Sylvia Weiser			1024	1418	03603 842042		Mo, Mi, Fr 8:00–11:30; Di 8:00–11:30, 14:30–16:30; Do 8:00–11:30, 14:30–17:00
+1	Zahnarztpraxis Dr. Bartl			1028	1428	03603 842857		Mo 7:00–13:00, 14:00–16:00; Di 10:00–13:00, 14:00–19:00; Mi, Fr 7:00–13:00; Do 7:00–13:00, 14:00–18:00
+19,8	Facharztpraxis für Chirurgie/Unfallchirurgie Dr. med. Frank Bauer			1044	1465	03603 1213064		Mo, Di 8:00–12:00, 14:00–16:30; Mi 7:30–12:00, 14:00–16:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–15:00
+39	Salza-Halle			1021	1486
+45				1033	1492
+33,40	EasyFitness Bad Langensalza	Bad Nauheimer Straße 34	Bad Langensalza	1033	1507	01525 5837110	easyfitness.club	Mo–Fr 7:00–22:00; Sa 8:00–20:00; So 10:00–18:00
+1	Dipl.-Stom. Gerold Sömmer			1013	1512
+50				1030	1563
+46				1036	1563
+44				1039	4556
+24	Physiotherapie Engelhardt			1096	102
+46				1114	127
+40	Schwimmbad Weberstedt	Am Schwimmbad 1	Unstrut-Hainich	1115	131		http://www.freibad-weberstedt.de	Mo–Fr 13:00–20:00; Feiertag, Sa, So 11:00–20:00
+45				1092	1399
+41	Stadion der Freundschaft	Thamsbrücker Straße 16		1139	1402
+37	Finnland Sauna			1122	1409
+67	Drei-Türme-Blick			1092	1417
+45				1050	1423
+39	Sporthalle in der Oostkampstraße	Oostkampstraße		1052	1428
+67	Turm der Augustinerkirche			1089	1431
+66	Stadtmuseum	Augustinerplatz 1-2	Bad Langensalza	1091	1432			Di–So 13:00–17:00
+1	Zahnarztpraxis Cornelia Höhne & Dagmar Soban			1064	1437	03603815674
+86	Familien-Jugendbüro			1097	1439
+30	Naturheilpraxis Antje Dietl			1076	1442	03603893773
+3	Karin Zirpel			1057	1444	03603842420		Mo 8:00–15:00; Di 8:00–12:00, 15:00–16:30; Mi 8:00–12:00; Do 8:00–12:00, 15:00–16:30; Fr 8:00–12:00
+66	Apothekenmuseum			1099	1445		badlangensalza.de/kur-tourismus/entdecken-erleben/sehenswertes/museen_kultur/thueringer-apothekenmuseum/	Mi–So 13:00–17:00
+28	Psychotherapie Scheler			1093	1455
+34	Yoga Melanie Ziemann			1094	1463	01525 7680349	www.yoga-langensalza.de	Siehe Webseite
+40	Friederiken Therme	Böhmenstraße 5	Bad Langensalza	1144	1469	03603 39760	www.friederikentherme.de	9:00–22:00
+26	Ergotherapie Fischer	Kornmarkt 8	Bad Langensalza	1072	1472	03603 20894366	http://www.fischer-ergopraxis.de	Mo–Do 7:30–18:00; Fr 7:30–14:00; oder nach Vereinbarung
+80	Kino - BurgTheater			1094	1473
+30	Naturheilpraxis			1070	1474	03603 8569838
+28	Psychotherapeutische Praxis			1068	1476	03603 85958150
+69	Kindererlebniswelt Rumpelburg	Sperlingsgasse 4	Bad Langensalza	1066	1477		kindererlebniswelt-rumpelburg.de	Di–Fr 10:00–13:00, 14:00–18:00; Sa 10:00–18:00; So 10:00–17:00
+72	Stadtbibliothek			1078	1491	03603 842238	badlangensalza.de/erleben/stadtbibliothek/	Mo, Di, Do 10:00–13:00, 14:00–18:00; Mi, Fr, Sa 10:00–12:00
+66	Wassermuseum	Hüngelsgasse 13	Bad Langensalza	1107	1493			Di 8:00–12:00, 13:30–17:30; Do 8:00–12:00, 13:30–15:30
+22	Hufeland Klinikum Bad Langensalza	Rudolf-Weiss-Straße 1-5	Bad Langensalza	1053	1496	03603 855 0	http://www.hufeland.de
+66	Historische Druckerei	Kurpromenade 5a	Bad Langensalza	1092	1512
+23	Celenus Klinik an der Salza	Kurpromenade 6-8	Bad Langensalza	1096	1512		www.celenus-kliniken.de
+66	Rosenmuseum	Vor dem Klagetor 3	Bad Langensalza	1108	1524
+38,41	SV Nägelstedt 1912			1061	2076
+79	Bauerntheater			1093	2091		http://bauerntheater-naegelstedt.de
+24	Patrick Kranold			1126	4305
+0	Praxis Eva Maria Schade und Sandro Günther	Robert-Koch-Straße 2	Gebesee	1129	4326			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Mi 16:00–18:00
+39	Mehrzweckhalle Gebesee			1111	4348
+87	Heimatverein Haßleben			1082	4956
+1	Zahnmedizin	Backhausgasse 88	Haßleben	1095	4988			Mo, Di, Fr 9:00–12:00, Di, Do 13:00–18:00, Mo 13:00–16:00, Mi 9:00–13:00
+41	SV Grün-Weiß Schönstedt	Hauptstraße	Unstrut-Hainich	1213	677
+1	Dipl.-Stom. Christine Koch	Waldstedter Straße 22	Unstrut-Hainich	1195	747	036022 91195
+0	Dipl.-Med. Petra Bergmann	Waldstedter Straße 1	Unstrut-Hainich	1198	749	036022 91663		Mo, Mi 8:00–11:00, 15:00–18:00; Di, Do 8:00–11:00; Fr 8:00–12:00
+1	Zahnartpraxis Dr. Wurschi	Friedrich-Hahn-Straße 5a	Bad Langensalza	1153	1489	03603 846497	www.zahnarztpraxis-wurschi.de
+45				1154	2827
+0	Allgemeinmedizin	Hauptstraße 23a	Herbsleben	1187	3344	036041 56313		Mo 8:00–12:00; Di 14:00–18:00; Mi–Fr 8:00–12:00
+67	Zusammenfluss Unstrut - Gera			1271	4304
+67	Nikolausturm			1389	1323
+44				1389	1390
+45				1389	1394
+57	Nanu Kanu			1424	4668	0177 3308840
+56	Frank Anhalt Reittouristik			1486	581
+23	Doktor Müller			1451	608
+24	Physiotherapie Kati Weißenbborn			1479	650
+66	Landmaschinenmuseum			1500	688
+66	Stadtmuseum			1532	3328
+26	Praxis für Ergotherapie	Marktstraße 2	Bad Tennstedt	1537	3376	036041 333797	www.ibkm-praxen.de/bad-tennstedt	Mo–Do 7:30–18:00; Fr 7:30–16:00; Sa, So, Feiertag zu
+56	Reitanlage Bad Tennstedt			1542	3488		http://www.reitanlage-badtennstedt.de
+38,60	Schützenverein Großengottern			1557	700
+24	Physiotherapie Witzel GmbH	Kurstraße 16	Bad Tennstedt	1560	3398	036041 41004	http://www.physio-witzel.de	Mo–Do 7:30–18:00; Fr 7:30–12:00; Feiertag, Sa–So zu
+46				1568	3430
+0	Dr. med. Bernd Schieck	Bahnhofstraße 13	Straußfurt	1621	4881	036376 60292
+87	Heimat- und Traditionsverein Kleinwelsbach e. V.			1722	1671
+66	Kleinbahnmuseum			1793	2097
+45				1830	2871
+39	Motocross Bruchstedt			1791	3044
+40	Freibad Kirchheilingen			1878	2058
+46				1881	2062
+67	Kaiserlinde			1853	2236
+44				1881	3918
+86	Kulturhaus Gangloffsömmern	Thienemannstraße	Gangloffsömmern	1897	4385
+38,41	FC Blau Weiß Gangloffsömmern	Bad Tennstedter Straße	Gangloffsömmern	1873	4429
+0	Marco Dietz	Neues Dorf 16A	Mühlhausen	1959	303	03601 444647	http://www.praxis-mehler.de	Mo 8:00–11:30, 16:00–17:30; Di 8:00–13:00; Mi 8:00–11:30; Do 15:00–17:30; Fr 8:00–10:30
+46				1950	1735
+63	Luftsportverein Mühlhausen e.V.			2132	411		http://www.lsv-muehlhausen.net
+38	KSV Rot-Weiss Grabe e.V.	Hauptstraße 29	Mühlhausen	2238	386		http://rotweissgrabe.dreipage2.de
+53	Kegelbahn	Hauptstraße 29	Mühlhausen	2284	361
+38,56	Pferdesportverein Grabe	Hintergasse 8	Mühlhausen	2282	381		www.muehlhausen.de/rathaus-erkunden/stadtverwaltung/kultur-sport-ehrenamt-klimaschutz/vereinsleben/sport
+46				2251	391
+38,41	1. FC Birntal Grabe	Unterdorf 4	Mühlhausen	2259	417	03601 424360
+86	Bürgerhaus			2258	3425
+50				2340	4242
+64	Tierpark Clingen	Am Kalkufer	Clingen	2303	4294	03636 704501	www.kleine-wartburg.de
+1	Gemeinschaftspraxis Dr. K. Bartholomäus & Dr. S. Bartholomäus	Gartenstraße 6	Greußen	2284	4423	03636 703 310
+23	Ingo Bräuer	Gartenstraße 1	Greußen	2280	4430	03636 700 976
+86	Jugendclub Greußen			2317	4450
+0,25	Allgemeinmedizin			2300	4473
+0,10	Sylvia & Hans Peter Hagen	Markt 23		2303	4476
+66	Heimatmuseum			2286	4480			Mi 14:00–17:00
+39	SV Blau-Weiß Greußen			2325	4504
+40	Städtisches Freibad			2254	4518
+41	Alter Sportplatz			2427	1514
+45				2440	1544
+42	Tennishalle			2433	1547
+39	Seilerhalle			2423	1553
+40	Seilerbad			2425	1559
+66	Funkenburg Westgreußen	Rohnstedter Straße	Westgreußen	2392	4152	03636 70 46 16	www.funkenburg-westgreussen.de
+44				2501	673
+67	Tiefes Loch			2478	706
+66	Seilermuseum			2509	1580		seilermuseum.schlotheim.info
+38,60	SSV Niedertopfstedt 1991 e.V.	Trebraer Straße	Topfstedt	2490	4664
+60	Schützenverein			2589	1468
+62	Kart- und Eventcenter Schlotheim	Hessisch-Lichtenauer-Straße 1	Nottertal-Heilinger Höhen	2576	1512	036021 84 54 0	www.kartcenter-schlotheim.de
+45				2635	2635
+66	Heimatstube Mehrstedt			2705	1645
+87	Traditions- und Heimatverein Mehrstedt e.V.			2699	1689
+44				2689	2019
+46				2842	2242
+40	Freibad Ebeleben			2841	2251
+38	Vereinsheim Blau-Weiss Westerengel			2886	4007
+31	Physiotherapie Praxis Meyenberg	Bergstraße 25	Unstruttal	3078	556	036029 84838
+31	pro Vital	Kleine Gasse 1	Unstruttal	3068	567	036029 740888
+23	Frau Dipl.-Med. Maria Mlocek	Holzstraße 16	Unstruttal	3069	569
+1	Zahnarztpraxis Tschamler	Holzstraße 8	Unstruttal	3072	586	036029 84326	www.zahnarztpraxis-menteroda.de	Mo 8:00–13:00, 14:00–17:00; Di 8:00–13:00; Mi 9:00–16:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+72	Bibliothek Menteroda	Holzstraße 5	Unstruttal	3069	600	036029 84329	gemeinde-unstruttal.de/Bibliothek-in-Menteroda.html	Di 12:00–16:00; Mi 10:00–13:00; Do 13:00–18:00; Mo, Fr–So, Feiertag zu
+39	Turnhalle			3074	671
+38	BSG Aktivist Menteroda			3111	702
+44				3128	3531
+60	Sportschützenverein Oberspier			3156	3622
+64	ARCHE-HOF			3250	2585
+39	Sportplatz FSV Schernberg			3306	2696
+67	Possenturm 1€			3389	3581
+49	Kinderkletterwald & Hochseilgarten Possen	Auf dem Possen 1		3390	3604	03632 782884	www.possen.de	So–Do 10:00–19:00; Fr–Sa 10:00–20:00; Feiertag 10:00–20:00; Schulferien 10:00–20:00
+65	Freizeit und Erholungpark "Zum Possen"			3368	3606
+69	Indoorspielhalle Possen			3367	3635
+33	La vita Fitnesscenter	Bonnroder Weg 4	Sondershausen	3526	4136	03632 600985	www.lavitafitness.de
+46				3461	4281
+48	Friedrich-Ludwig-Jahn Sportstätte			3466	4284
+67	Rondel			3600	165
+67	Kleines Rondel			3607	175
+66	Turmwindmühle Immenrode	An der Mühle 3	Sondershausen	3625	2352		http://www.muehle-immenrode.de
+40	Bebraer Teiche			3558	3325
+86	Jugendclub Bebra			3597	3365
+39	Sportzentrum "Am Göldner"			3640	3647
+45				3646	3647
+38,41	BSV Eintracht Sondershausen e.V.			3641	3655	03632 758147	www.eintracht-sondershausen.de
+0	Goldmann	Philipp-Spitta-Straße 7	Sondershausen	3640	3684	03632 758356		Mo–Mi, Fr 8:00–13:00; Do 14:00–19:00
+45				3609	3779
+40	71			3646	3782
+39	Borntal Arena			3604	3785
+1	Roland Cibrovius			3622	3850		www.cibrovius.de	Mo, Do 8:00–12:00, 14:00–17:00; Di–Mi 8:00–12:00; Fr 8:00–10:00
+39	Jecha			3634	3937
+53	Filmriss64			3633	3954		www.cinema64.de	Mo–Do zu; Fr 17:00–23:30; Sa 15:00–23:30; So 15:00–20:00
+80	Cinema 64			3633	3955		http://www.cinema64.de
+0	Dr. med. Mandy Rieche	Frankenhäuser Straße 64	Sondershausen	3626	3957	03632 700 710		Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 15:30–17:30
+44				3668	2370
+45				3705	3507
+6	Niemczeswka-Dreher	Talstraße 12	Sondershausen	3676	3523			Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+87	Sondershäuser Tafel	Talstraße 12	Sondershausen	3683	3561
+7	Wächter			3705	3610	03632 6677422	www.facharztzentrum-hno.de	Mo 8:00–13:00; Di 8:00–12:00, 14:00–19:00; Mi zu; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+79	Haus der Kunst Sondershausen	Im Loh 1	Sondershausen	3730	3613		theater-nordhausen.de/spielstaetten/haus-der-kunst-sondershausen
+45				3685	3614
+86	Jugend und Schüler Treff	Ferdinand-Schlufter-Straße 48	Sondershausen	3690	3635	03632 5429800
+40	Bergbad - Sonnenblick	Cannabichstraße 23		3661	3647
+10	Neumann	Ferdinand-Schlufter-Straße 23	Sondershausen	3695	3652	03632 757175		Mo, Do 8:00–12:30, 13:15–16:00; Di, Mi, Fr 8:00–13:30
+46				3658	3653
+79	Achteckhaus			3717	3663
+1	Meister	Ferdinand-Schlufter-Straße 21	Sondershausen	3695	3665	03632 757845	zahnarztmeister.de	Mo, Do 13:00–18:00; Di, Mi 8:00–13:00; Fr 8:00–12:00
+0	Schrödter	Ferdinand-Schlufter-Straße 21	Sondershausen	3695	3665	03632 602510		Mo–Fr 8:00–12:00, Di 16:00–18:00, Do 14:00–16:00
+1	Buchmann			3667	3666	03632 783110	buchmann-zahnarzt.de	Mo, Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00, 14:00–18:00; Do, Fr 8:00–12:00
+0	Köhler			3681	3671	03632 782376		Mo, Do 7:30–12:00, 16:00–18:00; Di, Mi, Fr 7:30–12:00
+1	Lioba Worschech	Güntherstraße 9	Sondershausen	3686	3673	03632 541797	www.zahnarztpraxis-worschech.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–16:00; Mi 8:00–11:00, 14:00–19:00; Do, Fr 8:00–12:00
+28	Rommel	Güntherstraße 9	Sondershausen	3686	3673		www.psychotherapie-sondershausen.de
+16,15	Gniel			3683	3674	03632 759268		Mo 8:00–12:00, 13:00–16:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:00–18:00
+1	Range	Güntherstraße 7	Sondershausen	3686	3675	03632 50925		Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–12:00
+32	Wipper Storch	Göldnerstraße 6	Sondershausen	3672	3688
+15,16	Dr. med. Clemens Witzenhausen			3667	3690			Mi–Fr 8:00–12:00; Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–18:00
+31	Lotus Massage Kuafueang	Bebrastraße 31		3702	3691			Mo–Fr 9:00–18:00; Sa 9:00–13:00
+24	Physiotherapie Alex Ulrich			3697	3692	03632 8223360		Mo–Do 7:00–20:00; Fr 7:00–16:00
+2	Kieferorthopädie Dr.med. Christina Keilitz	Bebrastraße 19	Sondershausen	3690	3692			Mo 8:00–12:00; Di 8:00–12:00, 13:00–16:00; Mi, Do 8:00–12:00, 14:00–18:00
+66	Schlossmuseum Sondershausen	Schloss 1		3721	3696	03632 622420	www.schlossmuseum-sondershausen.de	Di–So 10:00–17:00; Feiertag 10:00–17:00
+10	Skirl	Gartenstraße 1a	Sondershausen	3689	3702			Di, Mi, Fr 7:30–12:30; Mo, Do 7:30–12:30, 15:00–18:00
+3	Götzl	Gartenstraße 1a	Sondershausen	3689	3703	03632 667810		Fr 8:00–14:00; Di 8:00–12:00, 13:00–18:00; Mi 8:00–12:00; Mo, Do 8:00–12:00, 13:00–17:00
+66	Mikwe			3702	3703
+66	Schlosskeller			3718	3706
+24	Physiotherapie Petz	Possenallee 25	Sondershausen	3657	3713	03632 757377	www.physio-petz.de
+77	Volkshochschule Kyffhäuserkreis	Markt 8	Sondershausen	3717	3719	036 32 741 262	www.vhskyff.de	Mo, Do 9:00–12:00, 13:00–15:30; Di 9:00–12:00, 13:00–18:00
+72	Stadtbibliothek "Johann-Karl-Wezel"			3717	3724	03632 622275	bibliothek.sondershausen.de	Mo–Di 12:00–17:00; Mi zu; Do 12:00–18:00; Fr 10:00–15:00; Sa–So zu
+1	Zahnarztpraxis Rübsam	Nikolaus-von-Halem-Straße 17	Sondershausen	3704	3726	03632 783320		Mo, Mi, Do 8:00–12:00, 14:30–18:30; Di 8:00–13:00; Fr 8:00–12:00, 14:30–16:30
+39	Dreifeldersporthalle „Am Rosengarten“			3674	3729
+73	SONANZ Kirche & Musik			3711	3737
+86	Wolke 7			3714	3744
+42,38	Tennisverein Blau-Weiss Sondershausen			3672	3746		www.tennis-sondershausen.de
+46				3670	3747
+23	Dr. med. Urszula Tegtmeyer			3704	3753	03632 782828
+23	Lange	Stiftstraße 3-4	Sondershausen	3704	3754	03632 782828
+23	Weituschat	Johann-Karl-Wezel-Straße 53	Sondershausen	3711	3759
+0	Voigtsberger	Planplatz 8	Sondershausen	3718	3769	03632 5213910	www.mvz-sdh.de/planplatz-8-sdh	Mo 7:30–16:00; Di–Mi, Fr 7:30–12:00; Do 7:30–12:00, 15:00–18:00
+7	Ose	Planplatz 8	Sondershausen	3718	3770		http://www.hno-ose.de	Mo 8:00–12:00, 13:30–17:30; Di 8:00–13:00; Mi, Fr 8:00–12:00; Do 14:00–18:00
+23	Schlöbe			3694	3774			Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi–Fr 8:00–12:00; Mi nach Vereinbarung
+39	6			3650	3777
+22	KMG Klinikum Sondershausen	Hospitalstraße 2	Sondershausen	3737	3786	03632 670	kmg-kliniken.de/kmg-klinikum-sondershausen	Mo–Fr 6:30–20:00; Sa–So 8:00–20:00
+4	Peter	Hospitalstraße 2		3736	3787	03632673906	http://kinderarzt-peter.de	Mo, Mi–Fr 8:00–12:00; Di 8:00–12:00, 14:30–17:00
+23	Dr. med. Andrea Ose	Vor dem Wippertor 1	Sondershausen	3725	3791	03632 788463		Mo, Di, Do 8:00–11:30, 16:00–17:00; Mi, Fr 8:00–11:30
+20	Radiologische Gemeinschaftspraxis			3732	3793			Mo–Di, Do 7:00–11:30, 12:30–17:00; Mi 7:00–11:30, 12:30–15:00; Fr 7:00–11:30, 12:30–14:00
+23	Bauer & Zander	Hospitalstraße 4		3735	3797	03632 5213910	www.mvz-sdh.de/hospitalstr-4-sdh	Mo, Do–Fr 7:30–12:00; Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00, 13:00–15:30
+0,13,4,19	Voigtsberger & Werner	Frankenhäuser Straße 50	Sondershausen	3660	3877	03632 5213910	www.mvz-sdh.de/frankenhaeuser-str-50-sdh	Mo, Do 7:30–12:00, 15:00–18:00; Di–Mi, Fr 7:30–12:00
+44				3680	3886
+45				3694	3898
+50	SkateArena Sondershausen	Straße der Freundschaft 15		3699	3902	03632 755451	www.sondershausen.de/skatearena.html	Di–Fr 14:00–18:30; Sa 12:00–18:00; Schulferien, Mo–Fr 10:00–13:00, 15:00–19:00; Schulferien, Sa 13:00–19:00
+3	Zentrum für Frauenheilkunde	Rudolf-Breitscheid-Straße 47		3786	3515	03632 667810	www.frauenarzt-nordhausen.de/sondershausen	Mo 8:00–12:30, 13:00–18:00; Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–14:30; Fr 8:00–12:00
+39	SG Empor Sondershausen			3831	3558
+38,41	Vereinsheim SG Empor	Hammatalstraße 56	Sondershausen	3826	3561
+33	Gesund & Vital Fitnessstudio	Nordhäuser Straße 48	Sondershausen	3758	3580
+33	Body-Fit	Nordhäuser Straße 48	Sondershausen	3758	3580
+1	Witzenhausen			3769	3684	03632 782739	www.zahnarzt-witzenhausen.de	Mo 8:00–12:00, 14:00–18:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–19:00
+39	Fasanerie			3754	3690
+67	Erdfall im Bendelebener Forst			3835	4549
+65	Erlebnispark - Straußberg	Unterer Straußberg 6	Sondershausen	3947	2437	036334 53214
+49	Kletterturm			3911	2485
+44				3933	2499
+46				3917	2500
+44				3917	2510
+40	Freibad Ferienpark Feuerkuppe			3903	2513		ferienpark-feuerkuppe.de/freizeitangebote/freibad.html
+44				3933	2514
+40	Freibad Großfurra			3907	2921	03632 603 910
+45				3915	2971
+1	Zahnarztpraxis Köhler			3950	3004
+66	Erlebnisbergwerk Sondershausen			3893	3376
+67	Katzenstein			4007	513
+67	Rolfs Harzblick			4025	816
+67	Schöne Aussicht			4005	4131
+44			Sollstedt	4108	155
+1	Frau Dr. med. dent. Karola Grafenhorst-Schenke	Halle-Kasseler-Straße 62	Sollstedt	4139	341
+24	Ines Dech Physiotherapie	Halle-Kasseler-Straße 33	Sollstedt	4139	365
+44				4116	377
+87	Grotte Obergebra e.V.	Halle-Kasseler-Straße	Bleicherode	4137	828
+67	Helle Klippen			4111	1083
+46				4145	1967
+67	Brockenblick			4091	4637
+75	Festsaal			4067	4740
+40	Schwimmhalle Sollstedt	Friedeweg 144	Sollstedt	4172	303
+10,0	Hausarztpraxis Dr. med. Christine Günther	Am Markt 3	Sollstedt	4154	345			Mo 8:00–12:30, Di 8:00–12:00, 14:00–16:00, Mi 8:00–12:00, Do 8:00–12:00, 14:00–17:00, Fr 8:00–11:30
+60	Schützencompagnie Obergebra e.V.			4179	843
+1	Dipl.-Stom. Ute Thomas	Halle-Kasseler-Straße 226	Bleicherode	4151	880
+0	Dr. Kathrin und Karsten Uhlig	Halle-Kasseler-Straße 113	Bleicherode	4154	888
+45				4190	946
+87	DRK OV Wolkramshausen	Parkstraße	Bleicherode	4232	2351
+39	Schulsporthalle			4244	2358
+46				4228	2373
+0	Dr. med. Alexander Gorges	Backsüber 4	Bleicherode	4230	2387
+72	Schlossbibliothek			4219	2389
+38,41,48	SV Kleinfurra e.V.	Sandweg	Kleinfurra	4154	2533	01525 4230150	http://www.sv-kleinfurra.de
+66	Humboldtsches Schloss	Steinerstock 9	Heringen/Helme	4243	4285
+66	Museum zum "Neuen Rüxleber Hof"	Rudolf-Breitscheid-Straße	Heringen/Helme	4243	4292
+67	Bismarckturm Auleben			4181	4352		www.bismarcktuerme.de/ebene4/thue/auleben.html
+67	Osterkippe			4220	4839
+67	Autobahnblick			4251	591
+67	Galgenbergblick			4252	652
+67	Vogelbergklippen			4322	679
+67	Wippertalblick			4304	711
+56	Horseland-Ranch	Mittelweg 7	Bleicherode	4295	806	036338 45787
+67	Brockenblick			4347	1588
+40	Freibad Hünstein			4324	2169			Mo–So 10:00–18:00
+87	DRK OV Wolkramshausen	Am Sportplatz 15a	Bleicherode	4283	2390
+38	Vereinshaus SV "National" Auleben	Am Sportplatz 2	Heringen/Helme	4271	4279
+67	Vogelbeobachtungspunkt			4253	4732
+67	Gelbe Klippe			4351	24
+67	Windholtskopf			4385	564
+40	Freibad Bleicherode	Barbarastraße 73	Bleicherode	4422	655	036338 42822	sgndh.de/aufgaben/schwimmbaeder/freibad-bleicherode
+8	VITREA Campus Rehaklinik Bleicherode	Barbarastraße 11	Bleicherode	4433	664	03633865400	www.vitrea-gesundheit.de/reha/bleicherode/
+3	Praxis für Frauenheilkunde	Barbarastraße 73	Bleicherode	4424	666	036338 42405	http://www.frauenarztpraxis-bleicherode.de	Mo 8:00–15:00; Di 12:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 13:00–18:00; Sa, So, Feiertag zu
+22	Helios Klinik Bleicherode	Barbarastraße 11	Bleicherode	4432	666	036338 65 0	http://www.helios-kliniken.de/klinik/bleicherode.html
+72	Stadtbibliothek	Hauptstraße 131	Bleicherode	4376	670
+66	Alte Kanzlei	Hauptstraße 131	Bleicherode	4377	671
+86	Jugendclub	Braustraße 3	Bleicherode	4397	686
+73	Musikschule Saitentrainer	Lindenstraße 1	Bleicherode	4416	692
+1	Dr. med. dent. Peter Kottucz	Hauptstraße 48	Bleicherode	4392	701	036338 42439	dr-kottucz.de
+23	Dr. med. Steffen Müller	Hauptstraße	Bleicherode	4393	703
+26	IBKK	Hauptstraße	Bleicherode	4391	704
+80	Filmtheater Bleicherode	Löwentorstraße 15	Bleicherode	4428	715	036338 42868	www.kinobleicherode.de
+66	Heimatmuseum			4393	715
+23	Dipl.-Med. Kirsten Helmhold	Hauptstraße 92	Bleicherode	4399	716
+0	Katharina Hinneburg/Fachärztin für Allgemeinmedizin	Löwentorstraße 42	Bleicherode	4410	720	036338 42773
+45				4367	1969
+46				4372	1977
+56	Pferdehof Jungermann-Schultz	Wollerslebener Dorfstraße 45	Bleicherode	4389	2167
+56	Longierhalle			4386	2176
+56	Reithalle			4385	2182
+38,56	Reitclub Wollersleben e.V.			4384	2187
+41	SSV Blau Weiß Wollersleben	Wollerslebener Dorfstraße	Bleicherode	4362	2291
+63	Modellflugplatz des Südharzer Modellflugverein Nordhausen e.V.			4391	2675		www.modellflug-nordhausen.de
+63	Flugplatz Hain-Sondershausen			4380	2720		www.flugverein-sondershausen.de
+40	Freibad Uthleben			4417	3383
+46				4418	3390
+67	Krajaer Kopf			4488	312
+60	Schützenhaus/Schützenkompanie 1756 Bleicherode e.V.			4481	758
+45				4485	767
+41	Friedrich-Ludwig-Jahn-Sportpark/SV Glückauf Bleicherode	Friedrich-Ludwig-Jahn-Straße	Bleicherode	4473	768
+23	FÄ Daniela Montag	Straße der Einheit	Bleicherode	4543	1520	036338 578188		Mo, Mi, Do, Fr 7:30–12:00; Di 7:30–11:00, 14:00–17:00
+24,25	Physiotherapie D. Ruppert	Straße der Einheit 106	Bleicherode	4539	1549
+39	SV Germania 08 Heringen			4486	3691
+46				4513	3742
+66	Heimatmuseum			4481	3773
+0	Hausarztpraxis Heringen J. Michel	Straße der Einheit 43	Heringen/Helme	4468	3799			Mo 8:00–12:00, 16:00–18:00; Do 16:00–18:00
+39	SV Rot-Weiß Kraja			4577	280
+39	SV Blau Weiß Lipprechterode			4642	468
+1	Dr. med. dent. Jana Wiegand			4560	554
+67	Aussichtspunkt am Windberg			4557	832
+24	Glückauf Physiotherapie	Kehmstedter Weg	Bleicherode	4558	994	036338188649
+75	Pension Schachtblick (Saal)			4557	997
+46				4644	2493
+1	Zahnarztpraxis Angrik	Heinrich-Heine-Straße 360	Görsbach	4617	4323	036333 70414
+0	Arztpraxis	Schulplatz 233	Görsbach	4620	4335	036333 771188
+87	Lebensraum Karrenmühle e.V.	Karrenmühle 32	Bleicherode	4688	147
+38	TSG Glück auf Kehmstedt	Hauptstraße 9a	Kehmstedt	4719	1100		www.glueckauf-kehmstedt.de
+38,60	Schützenverein Kehmstedt	Bahnhofstraße 7	Kehmstedt	4712	1103		www.sv-kehmstedt.de
+0	FÄ für Allgemeinmedizin C. Maiwald	Wertherstraße 68	Werther	4727	2414
+86	Ländliche Begegnungsstätte	Dorfstraße 20	Werther	4679	2461		gemeinde-werther.de
+46,44,33	Sporthalle Großwerther			4661	2544
+39	LSG Aufbau Sundhausen			4655	3160
+60	Sundhäuser Schützenverein von 1873 e. V.	Betonstraße 20		4731	3227
+46				4685	3687
+38,41,48,46	WSV 77 Windehausen	Sichelbockstraße 136	Heringen/Helme	4669	3706		wsv-77.de
+38,60	Schützenverein Werther e.V.			4757	2314
+58,40	Taucheinstieg 2a			4812	3073
+58,40	Tauchereinstieg 2			4813	3081
+58,40	Taucheinstieg 1			4809	3104
+58,40	Taucheinstieg 3			4798	3126
+58	Tauchersee			4848	3167		http://www.dive-links.com/tauchplatz.php?id=737
+40,68	Bielener Kiesgewässer			4828	3240
+0	Dr. Kathrin Sebert	Kirchfeld 12a	Urbach	4783	4006
+63	Modellflugplatz MSC Goldene Aue			4796	4461
+86	Jugendclub	Hauptstraße	Werther	4916	1905
+75	Saal Großwechsungen	Hauptstraße	Werther	4919	1912
+45				4915	1921
+44				4918	1925
+24	Physiotherapie Ines Schwarzbach	Kasseler Landstraße 2	Werther	4908	2625	03631 9543878
+66	IFA-Museum Nordhausen am Harz e.V.	Montaniastraße 13	Nordhausen	4949	2732		www.ifa-museum-nordhausen.de
+77	VHS Bildungswerk	An der Brückenmühle 4	Nordhausen	4894	2737
+66	IFA Musem/Lokmuseum	Montaniastraße 13		4949	2742	03631 4791573	www.ifa-museum-nordhausen.de	Di–Sa 10:00–16:00
+42	TC Schwarz-Gelb Nordhausen e.V.	Am Stadion 2a	Nordhausen	4864	2822
+19	Dr. med. Klaus Hagen / Chirurg	Oskar-Cohn-Straße 4	Nordhausen	4944	2875	03631 998927		Mo–Fr 8:00–12:00, Di, Do 14:00–17:00; Sa 8:00–11:00; Feiertag zu
+6	Augenärzte	Reichsstraße 26a	Nordhausen	4948	2883	03631 988710		Mo–Fr 8:00–13:00, Di, Do 14:30–18:00; Feiertag zu
+16	Eva Finck (FÄ für Kinder- und Jugendpsychiatrie)	Reichsstraße 30	Nordhausen	4944	2886			Mo, Mi 13:00–18:00; Di, Do, Fr 8:00–12:00
+1	Zahnarzt Detlef Poswiat	Bahnhofsplatz 1	Nordhausen	4941	2896
+0,10	Dr. med. Rainer Böhme/Internist	Bahnhofstraße 8	Nordhausen	4949	2903	03631 991015		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; Feiertag zu
+17	Dr. med Christian Lindner			4948	2904
+3	Dres. Höpker	Bahnhofstraße 8	Nordhausen	4950	2904	03631 62830		Mo–Fr 7:30–12:30, Mo, Do 14:00–18:00, Di 14:00–16:00; Feiertag zu
+17	Alexander Ose (FA für Urologie)			4948	2911			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00; Feiertag zu
+33	Fitnessloft Nordhausen	Kyffhäuserstraße 15	Nordhausen	4935	3004
+39	Sport & Kampfkunstakademie Nordhausen e.V.	Straße der Einheit 1	Nordhausen	4880	3006
+33	Kraftwerk Sport	Hallesche Straße 53d	Nordhausen	4946	3047	03631 6514055	www.kraftwerk-sport.de
+63	Vereinsheim Fliegerclub Nordhausen	Am Flugplatz 1	Nordhausen	4913	3293
+67	Aue Blick			4901	3477
+38,85	PSK OG Südharz e.V.	Hauptstraße	Werther	4962	1897
+41,46	LSG Blau-Weiß Großwechsungen e.V.	Hinter der Aue	Werther	4989	1935
+38,85	SGSV Hundesportverein Großwechsungen	Hesseröder Straße	Werther	4974	1940	036338 40745	www.sgsv-grosswechsungen.de
+38,41	Vereinsheim	Hesseröder Straße	Werther	4986	1945
+86	JoJo Jugendtreff	Hüpedenweg 10	Nordhausen	4981	2726
+1,19	Dr. med. Bernd Mansel / Mund-, Kiefer- und Gesichtschirurgie	Freiherr-vom-Stein-Straße 3	Nordhausen	4976	2862	03631 991117		Mo–Do 8:00–18:00; Fr 8:00–14:00; Feiertag zu
+1	Dr. Bernd Mansel / Dr. Andreas Rein / ZÄ Rita Mansel	Freiherr-vom-Stein-Straße 3	Nordhausen	4977	2863	03631 991117	www.dr-mansel.de	Mo, Do 8:00–19:30; Di 8:00–19:00; Mi 8:00–18:30; Fr 8:00–15:00; Feiertag zu
+3	Dr. med. Susanne Totzauer / Frauenärztin	Freiherr-vom-Stein-Straße 2	Nordhausen	4977	2867	03631 972400
+33	wellyou			4957	2867	03631 6513373	wellyou.eu/studio/nordhausen
+73	Kreismusikschule Nordhausen	Freiherr-vom-Stein-Straße 1	Nordhausen	4979	2876	0363191119115		Mo 8:30–12:00, Di 8:30–16:00, Do 8:30–18:00
+0	Dres. Oppermann / Hausarztpraxis	Platz der Gewerkschaften 8	Nordhausen	4955	2879	03631 987143		Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–11:00, 14:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+19	Dr. Norbert Henning/Chirurg	Grimmelallee 2b	Nordhausen	4997	2885	03631 467896		Di–Fr 8:00–18:00; Feiertag zu
+20	Letzel/Jäpelt Radiologische Gemeinschaftspraxis	Grimmelallee 2a	Nordhausen	4999	2885	03631 6153 0		Mo–Do 8:00–18:00; Fr 8:00–14:00; Feiertag zu
+29	Gehwohl			4998	2890
+10	Diethard Predel/Internist-Angiologe			4996	2891
+62	Gameplanet Nordhausen	Neustadtstraße 4	Nordhausen	4988	2915
+31	Pornprapa Thaimassage	Bahnhofstraße	Nordhausen	4966	2916	01729829389		Mo–Fr 9:00–19:00, Sa 9:00–14:00
+27,26	LoEgo-Therapiezentrum für Logopädie & Ergotherapie			4968	2924
+3	Oliver Amling / Frauenarzt	Neustadtstraße 12	Nordhausen	4984	2925	03631 981098
+1	Zahnarztpraxis Schrader	Arnoldstraße 8	Nordhausen	4964	2926	03631 983911
+2	Dr. Carolin Röder / Kieferorthopädie	Arnoldstraße	Nordhausen	4962	2931
+24	Probst	Arnoldstraße 10	Nordhausen	4961	2934		www.arnold10.de
+38	Academy of Live e.V.	Rautenstraße 15	Nordhausen	4996	2935
+48	carpe diem Gesundheitszentrum	Rautenstraße 15	Nordhausen	4995	2936
+32	Hebammenpraxis "Rundum"			4992	2944
+39	Vereinssporthalle LV Altstadt 98	Sangerhäuser Straße 1c	Nordhausen	4976	2983
+24	Physiotherapie am Taschenberg			4984	3021	03631 600601		Mo–Do 8:00–18:00
+39	Hohe-Kreuz-Sportplatz			4997	3038
+72	Hochschulbibliothek			4969	3093		www.hs-nordhausen.de/service/bibliothek/	Mo–Do 9:00–20:00; Fr 9:00–17:00

@@ -1,0 +1,306 @@
+67	Hochwald/Hvozd			3225	2264
+67	Johannisstein			3349	2187
+67	Hochwaldturm			3257	2277
+67	Kaiserbörnel			3304	2476
+67	Sudetenblick			3305	2483
+67	Mönchskanzel			3342	2519
+67	Lubischhöhe			3349	2541
+67	Heinrich-Singwitz-Bank			3346	2548
+67	Adolfs Ruhebank			3344	2572
+67	Oskarhöhe			3348	2609
+46				3432	2061
+39	PSV Zittau			3435	2063
+67	Ludwigshöhe			3367	2249
+67	Jubiläumsbank Edelroller			3406	2333
+40	Badestelle (Naturbad)			3406	2367		www.komoot.de/highlight/2828348
+79	Waldtheater			3430	2401
+66	Märchengarten			3426	2402	035844 762476	oybin.com/erleben-entdecken/maerchengarten/	Apr–Okt Feiertag, Mi–So 10:00–17:00; Feb Feiertag, Mi–So 10:00–16:00
+66	Oberlausitzer Miniwelt			3431	2405		http://www.oberlausitz-miniwelt.de
+66	Burg Oybin			3442	2406			Mo–So 9:00–18:00
+72	Haus des Gastes	Hauptstraße 15	Oybin	3424	2409	035844 7330
+66	Oybiner Märchenspiele			3432	2450
+66	Schmalspurbahn Museum		Oybin	3437	2454
+67	Scharfenstein			3408	2582
+67	Luisenhöhe			3422	2600
+67	Mühlsteinberg			3384	2963
+67	Lausche			3492	1465
+67	Rübezahlskanzel			3541	1606
+67	Nonnenfelsen			3504	1836
+79	Waldbühne Jonsdorf	Im Wiesental 15	Jonsdorf	3494	1964
+30	Weiße Feder			3540	1967		www.weissefeder.net
+67	Bärwand			3489	1982
+66	Weberstube	Lindenweg 9	Jonsdorf	3527	1987	035844 72040	weberstube-jonsdorf.de	Di, Mi 10:00–12:00, 14:00–17:00; nach Vereinbarung
+24	Physiotherapie Jürgen Noack			3532	1993
+30	Ireen Fritsche			3532	1993
+1	Dietrich Koppe			3531	1993	035844 70922	www.zahnarzt-koppe.de
+0	Dipl.-Med. Thomas Fritsche			3532	1994	035844 70921		Mo, Mi, Fr 8:00–11:30; Di 8:00–11:30, 16:00–18:00; Do 14:00–18:00
+38	Jonsdorfer Gebirgsverein 1880 e.V.	An der Sternwarte 6	Jonsdorf	3532	2000		www.gebirgsverein1880ev.de
+67	Lindnersteine			3523	2021
+54	Jonsdorfer Minigolf			3550	2032
+72	Gemeindebücherei			3539	2041			Di 14:00–17:00
+46				3477	2050
+40	Gebirgsbad			3477	2056		www.jonsdorf.de/gebirgsbad/	Jun: Mo–So 10:00–19:00; Jul–Aug Mo–So 10:00–20:00; Sep: je nach Wetterlage
+45				3473	2061
+79	altes Waldtheater			3457	2375
+67	Basteiaussicht			3517	2425
+67	Oybinaussicht			3509	2465
+67	Götzenstein			3518	2465
+67	Robertfelsen			3540	2495
+67	Einsiedlerstein			3540	2504
+67	Oybinaussicht			3494	2578
+67	Böhmische Aussicht			3470	2666
+67	Schiffnerbank			3632	1522
+67	Hieronymus-Stein			3569	2033
+64	Exotenhaus	Zittauer Straße 24	Jonsdorf	3600	2138	035844 76420	www.exotenhaus.info	Feiertag, Mo–So 10:00–18:00
+59	Sparkassen-Arena	Zittauer Straße 20	Jonsdorf	3611	2165
+67	Weißer Stein			3560	2326
+83	Kleingärtnerverein "An den Brüchen"			3618	3106
+83	Kleingärtnerverein "Dreiländereck"			3608	3144
+67	Kirschhübel			3679	1442
+53	Kegelbahn			3652	1491
+37	Saunaverein Waltersdorf			3657	1492			Mi 14:30–21:00; Do 13:30–21:00; Fr 17:30–21:00
+66	Volkskunde- und Mühlenmuseum	Dorfstraße 89	Großschönau	3692	1494	035841 36734	museum-waltersdorf.jimdosite.com	Mi 10:00–12:00, Fr–Sa 10:00–16:00
+60	Dart			3693	1495
+44				3688	1720
+46				3723	1835
+46				3685	2524
+40	Olbersdorfer Erlebnisbad			3684	2535	03583 690177	www.olbersdorf.de/de/kultur-freizeit/volksbad/	Mo–So 9:00–19:00
+24	Praxis für Physiotherapie Siodmok	Oberer Viebig 2a	Olbersdorf	3712	2659	03583 514643
+72	Gemeindebibliothek	Ernst-May-Straße 39	Olbersdorf	3669	2669	03583 690287	www.olbersdorf.de/index.php/bibliothek	Mo, Mi 13:00–18:00; Fr 9:00–12:00; Di, Do, Sa, So, Feiertag zu
+0	Arztpraxis Gerlach	Ernst-May-Straße 11	Olbersdorf	3687	2673	03583 690410	www.gerlach-olbersdorf.de	Mo 8:00–11:30, 15:00–17:30; Di, Mi 8:00–11:30, 15:00–18:00; Do, Fr 8:00–11:30; Sa, So, Feiertag zu
+73	Musikschule Fröhlich	Ahornweg 4	Olbersdorf	3712	2725	03583 691164	www.musikschule-froehlich.com/dreier/	Mo 11:00–12:00; Di 10:00–11:00; Mi, Do 10:00–12:00; Fr–So, Feiertag zu
+39	Turnhalle der Förderschule			3732	2746
+66	Uhrenhof	Auf dem Kaltenstein 1	Olbersdorf	3718	2769	03583 690453	www.olbersdorf.de/index.php/uhrenhof
+83	Kleingärtnerverein "Am Lacheteich"			3663	3077
+38,56,44,47	Ostsächsischer Sportverein	Hartauer Straße 1	Zittau	3710	3100	03583 685071	www.osv-zittau.de
+56	Drei Linden	Hartauer Straße 1	Zittau	3710	3102
+38,60	Privilegierte Schützengesellschaft zu Waltersdorf	Herrenwalde 15	Großschönau	3794	1352
+1	Kinski			3759	1554
+49	Abenteuer-Kletterwald Zittauer Gebirge	Jonsdorfer Straße 40	Großschönau	3815	1679	0176 20787747	www.kletterwald-zittauergebirge.de	Jul–Aug: 10:00–18:00; Feiertag 10:00–18:00; Sa–So 10:00–18:00
+37	Trixi Sauna & Wellness			3807	1694		www.trixi-park.de
+40	Trixi Bad Schwimmhalle	Jonsdorfer Straße 40	Großschönau	3812	1698	035841 6310	www.trixi-park.de/trixi-bad	Mo–Mi 10:00–22:00; Do–Sa 10:00–23:00; So 8:00–21:00
+44				3771	1701
+40	Trixi-Bad			3807	1702
+67	Steinberg			3794	2009
+63	Renners Büschel			3825	2072
+67	Kirchbergaussicht			3837	2786
+1		Hofeweg 12	Olbersdorf	3831	2834
+83	Kleingärtnerverein "Voranwerk"			3841	2843
+45				3822	2996
+83	Kleingärtnerverein "Am Buddebergplatz"			3803	3069
+87	Zittauer-Modell-Eisenbahn-Club	Gerhart-Hauptmann-Straße 34	Zittau	3829	3136	03583 684149	http://www.modell-zoje.de	Mi ab 17:00
+40	Kleines Bad	Am Kux 4a	Großschönau	3931	1566	035841 2335	kleines-bad-grossschoenau.de	Mai–Sep Mo–So, Feiertag 10:00–18:00
+44				3933	1567
+60	Schützengesellschaft Großschönau	Am Kux 4	Großschönau	3932	1578	035844 72769	www.schuetzengesellschaft-grossschoenau.de
+39	Jahnturnhalle			3941	1620
+39	Pumptrack			3904	1638
+0,10	MUDr. Katarina Varga	Bahnhofstraße 12	Großschönau	3933	1648	035841 72870	www.mvzvarga.de
+66	Motorrad-Veteranen und Technik-Museum	Hauptstraße 85	Großschönau	3949	1721		http://www.motorrad-veteranen-technik-museum.de	Apr–Okt: Sa–So 10:00–12:00, 13:00–17:00
+67	Dr.-Curt-Heinke-Turm			3924	2047
+67	Helmut-Sattler-Aussicht			3887	2706
+57	Seestern Olbersdorf	Zur Landesgartenschau 3	Olbersdorf	3938	2724
+52				3941	2726
+68	Nordstrand Olbersdorfer See			3921	2751
+46				3930	2759
+67	La Montanara			3935	2759
+68	FKK-Strand			3881	2777
+39	XTERRA Basecamp			3928	2778		www.o-see-challenge.de
+66	Freilichtmuseum AG Grubenbahn			3943	2821
+83	Kleingärtnerverein "Sommerlust"			3949	2871
+8,19	Praxis für Orthopädie und Unfallchirurgie Olbersdorf	Am Mühlgraben 28	Olbersdorf	3897	2883	03583 57270	mvz-zittau.de/unsere-praxen/praxis-3	Di 10:00–13:30, 14:00–18:00; Mi 7:30–13:30; Do 7:30–14:00; Mo, Fr–So, Feiertag zu
+39	Sportclub Zittau			3941	2946
+1	Hanschmann			3911	2952			Sprechzeiten nach Vereinbarung
+1	Matauchek			3912	2952			Sprechzeiten nach Vereinbarung
+23	MUDr. Martin Vavrusa			3913	2963			Mo, Di 8:00–11:00, 15:00–17:00; Mi 8:00–11:00; Do 8:00–11:00, 16:00–18:00; Fr 7:00–12:00
+1	Dipl.-Stom. Vera Dimic			3911	2969			Mo, Do 8:00–12:00, 14:00–18:00; Di, Mi, Fr 8:00–12:00
+44				3919	3014
+4	Kinderarzt Dipl. Med. Kathrin Fahr	Schrammstraße 56b	Zittau	3889	3023	03583 704130	kinderarztpraxis-fahr.de	Mo–Fr 8:00–12:00; Mo, Di 14:00–17:00; Do 13:30–15:00
+44				3910	3029
+72	Hochschulbibliothek			3903	3043	03583 612010	hsb.hszg.de	Mo–Do 9:00–18:00; Fr 9:00–15:00
+1	Dr. med. dent. Christiane Slansky	Baderstraße 19	Zittau	3946	3056	03583 510843	zahnheilpraxis-zittau.de	Mo–Do 8:00–13:00, Mo–Mi 14:00–18:00
+44				3887	3063
+45				3880	3071
+46				3882	3076
+32	Renate Fiebiger			3945	3088	03583 512854	www.hebamme-zittau.de
+19,8	Hartmut Prochaska	Südstraße 6	Zittau	3894	3098			Mo–Fr 8:00–12:00, Mo, Mi 14:00–18:00, Di, Do 14:00–16:00
+29	Podologische Praxis Katrin Jähne			3941	3099	03583 696910		Mo–Do 8:00–13:00, 14:00–17:00
+1	Mandau Dental	Zur Alten Färberei 3	Zittau	3915	3099
+0,10	Gemeinschaftspraxis MUDr. Procházková / MUDr. Dvořanová	Neißstraße 2	Zittau	3880	3113		www.diabetologie-zittau.de	Mo–Fr 8:00–12:00; Mo, Do 15:00–17:00
+4	Kinderarzt Dipl. Med. Karin Mühle	Juststraße 6	Zittau	3932	3124	03583 704130		Mo–Do 7:30–11:00; Mo, Do 15:00–17:30
+1	Dr. med. dent. Carola Tannert	Christian-Keimann-Straße 10	Zittau	3922	3130			Mo, Fr 8:00–12:00, Mo 14:00–16:00, Do 12:00–18:00, Mi 8:00–14:00
+0	Dipl.-Med. Angela Jukschat	Max-Müller-Straße 2	Zittau	3931	3130			Mo–Fr 7:30–11:00, Mo 14:00–16:00, Di 14:00–17:30, Do 15:00–18:00
+3	Dr. med. Heidrun Bindermann	Max-Müller-Straße 15	Zittau	3930	3136			Di, Mi, Fr 8:00–12:00, Mo 14:00–18:00, Mi 14:00–16:00, Do 14:00–18:00, Mo, Do 10:00–12:00
+24	Xenia Thearapiezentrum			3927	3142			Mo–Do 7:00–20:00; Fr 7:00–17:00
+33	MYGYM Zittau	Max-Müller-Straße 19	Zittau	3926	3145
+38,35	Karate Schule OTOMO Zittau	Zur Reißigmühle 1A	Zittau	3918	3251		otomo-zittau.de
+73	Musikschule Fröhlich	Hauptstraße 16h	Großschönau	4018	1517	035841 38951	www.musikschule-froehlich.com/sauermann/	Di, Do 12:00–13:00; Mo, Mi, Fr–So, Feiertag zu
+4	Kinderarztpraxis Sevcikova	Hauptstraße 35	Großschönau	3985	1551			Mo 8:00–12:00, 12:30–14:30; Di 8:00–12:00, 13:00–16:00; Mi–Fr 8:00–12:00; Feiertag zu
+10,0	Gemeinschaftspraxis Thomas und Berndt	Hauptstraße 48	Großschönau	3974	1558	035841 37050	www.praxis-dr-buhl.de
+24	Physiotherapie Reiche	Hauptstraße 50	Großschönau	3972	1564	035841 37290
+46				3983	1602
+39	Friedrich-Ludwig-Jahn-Sporthalle	Hauptstraße 57a	Großschönau	3976	1605
+66	Deutsches Damast- und Frottiermuseum	Schenaustraße 3	Großschönau	3995	1609	035841 35469	www.ddfm.de	Mai–Okt: Di–Fr 10:00–17:00, Sa–So 14:00–17:00; Feiertag 14:00–17:00; Nov–Apr: Di–Fr 10:00–16:00, Sa–So 14:00–17:00; Feiertag 14:00–17:00; Mo zu
+67	Peukers Aussicht			3953	1624
+67	Lichter-Plan			4009	1649
+67	Pfaffenbergblick			4030	1650
+67	Mandautalblick			3979	2059
+67	Liebesbank			3971	2297
+87	Vereinshaus "Zur goldenen Gans"			4019	2493
+41	Sportplatz Hörnitz			3967	2596
+0	Gemeinschaftspraxis Pätzold Katja, Cizkova Zuzana			3994	2834			Mo–Fr 8:00–12:00, Mo, Do 14:00–16:00; Di 16:00–18:00
+50,51	Skaterbahn und BMX-Strecke			3977	2839			Immer offen
+49,42,33,53	Westpark-Center	Westpark 6	Zittau	3976	2845	03583 512330	westparkcenter.de	Mai–Sep Mo–Sa 9:00–22:00, So 9:00–14:00; Okt–Apr Mo–Sa 9:00–23:00, So 9:00–18:00
+49	DAV Kletterzentrum Quacke	Westpark 6	Zittau	3979	2850		www.quacke-zittau.de	Mo–Fr, Feiertag 9:00–21:30; Mai–Sep So 9:00–14:00; Sep–Apr So 9:00–18:00
+33	Self fit	Äußere Weberstraße 30	Zittau	3988	2958	03586 787853	www.self-fit-studio-zittau.de
+11	Kardiologie Dr. Rodewald	Rathenaustraße 14b	Zittau	3992	2978
+1	Dr. Preuß	Mittelstraße 8		3973	2979	0512542		Mo–Fr 7:30–12:00; Mo, Di 14:00–18:00; Mi, Do 14:00–17:00
+80	Kronenkino	Äußere Weberstraße 17	Zittau	3980	2990		www.kronenkino.de
+10	Dipl.-Med. Anett Scholz	Zittau, Dr.-Brinitzer-Straße 8	Zittau	3962	3000
+0	Birgit Bollmann, Allgemeinmedizinerin	Marschnerstraße 1a	Zittau	3993	3025
+15,17	Lautenschläger Neurologie	Marschnerstraße 5	Zittau	4011	3025
+40	Stadtbad Zittau	Töpferberg 1	Zittau	3986	3034	03583 79690960	stadtbad-zittau.de
+81	Polytechnischer Werkraum			3975	3044		werkraum.freiraumzittau.de
+30,25	Osteopathie Stephanie Timmermannn	Milchstraße 16	Zittau	3984	3044	0151 149 06130	osteopathie-zittau.de
+87	Tradition und Zukunft Zittau	Milchstraße 16	Zittau	3984	3044		tuzz.org
+19	Dipl.-Med. Lothar Schwuchow			3999	3052			Termine nur nach Vereinbarung
+1	Dr. med. Meike Zestermann-Tannert	Markt 20	Zittau	3965	3057			Di, Do 10:00–18:00; Mi 7:30–14:00
+0,30	Gemeinschaftspraxis Dr. Kohl	Bahnhofstraße 28	Zittau	4022	3062
+23	Ärztehaus	Bahnhofstraße 28	Zittau	4021	3062
+80	Filmpalast	Markt 9		3954	3066	089964600	zittau.filmpalast.de	Mo 16:45–20:15; Di 14:30–20:15; Mi 16:45–20:15; Do 16:45–20:15; Fr 14:30–20:15; Sa 14:30–20:15; So 12:30–20:15
+73	Kreismusikschule Dreiländereck	Markt 4	Zittau	3963	3070		www.kreismusikschule-dreilaendereck.de	Di, Do 9:00–12:00, Mo–Mi 14:00–17:00, Do 14:00–17:00
+1	Dr. med. Uta Löffler	Johannisstraße 2	Zittau	3964	3075	03583 510806	www.zahnaerztin-zittau.de	Mo–Fr 8:00–12:00, Mo, Mi 14:00–16:00, Di 14:00–19:00, Do, Fr 12:30–14:30
+66	Kulturhistorisches Museum Franziskanerkloster			3979	3084			Di–So 10:00–17:00
+10	Dr. med. Christiane Eder	Lessingstraße 33	Zittau	4034	3090	03583791970		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00
+79	Gerhart-Hauptmann-Theater	Theaterring 12	Zittau	3994	3092	03583 770512	www.g-h-t.de
+17	Urologische Praxis Andrey Ivanov	Neustadt 37	Zittau	3976	3096	03583512207	urologie-zittau.de	Mo, Di, Do, Fr 8:30–12:00, 13:00–16:00
+2	Kieferorthopädische Praxis Mücke	Neustadt 42		3974	3099	03583 512111		Mo, Di, Do, Fr 7:00–12:00; Mo 13:00–18:00; Di, Fr 13:00–16:00; Do 13:00–17:00
+39	Hauptturnhalle Zittau	Theaterring 10	Zittau	3990	3099
+39	Sportzentrum			3992	3101
+72	Christian-Weise-Bibliothek	Neustadt 47	Zittau	3958	3103	03583 51890	www.christian-weise-bibliothek-zittau.de	Mo–Mi, Fr 11:00–18:00; Sa 9:00–12:00
+45				3994	3104
+6	Gemeinschaftspraxis Wappler / Wappler	Ludwigstraße 2	Zittau	3951	3107	03583 514579
+66	Kreuzkirche	Frauenstraße 23	Zittau	3979	3111	03583 5008920	http://www.zittauer-fastentuecher.de	Apr–Okt: Mo–So 10:00–17:00; Nov–März: Di–So 10:00–17:00
+4	Christina Drechsel	Schillerstraße 24	Zittau	4014	3113	03583 700290		Mo–Fr 8:00–12:00, Di, Do 13:00–15:00, Mo 13:00–17:00
+33	Frauenfitness Zittau			3951	3113			Durch Chipschlüssel–Vermietung
+8	Jens Arnold	Dornspachstraße 1	Zittau	3988	3125	03583 510372	www.orthopaedie-arnold.de	Di–Fr 8:00–12:00, Di–Do 13:00–16:00
+24	Otto & Rothe	Dornspachstraße 2	Zittau	3986	3128	03583 796006	otto-rothe.de	Mo–Do 7:00–19:00; Fr 7:00–13:00; Feiertag zu
+24	Haymann Physiotherapie	Leipziger Straße 77	Zittau	4029	3147	03583 6992636	www.haymann-physiotherapie.de	Mo, Mi 9:30–18:00; Di, Do 8:00–14:30; Fr 8:30–11:00; Feiertag zu
+28	Praxisgemeinschaft Engler / Engler	Hirtstraße 9	Zittau	3984	3148	03583 510362
+0	MUDr. Michaela Požárová	Gubenstraße 17	Zittau	4006	3156	03583 700436		Mo–Mi, Fr 8:00–12:00, Do 10:00–12:00, Di, Do 15:00–17:00
+10,0	Gemeinschaftspraxis MUDr. Horn / MUDr. Karásková	Dornspachstraße 24a	Zittau	4042	3177	03583 704247	www.hausarzt-zittau.de	Mo–Fr 8:00–12:30, Mo, Di, Do 14:00–17:30
+1	Gemeinschaftspraxis Töppel / Hochberger	Mozartstraße 10	Zittau	4004	3194	03583700366	www.zahnarztpraxis-zittau.de	Mo–Do 7:00–20:00; Fr 7:00–12:00
+22	Klinikum Oberlausitzer Bergland	Görlitzer Straße 8	Zittau	3994	3212	03583 880	www.klinikum-oberlausitzer-bergland.de
+45				3999	3230
+83	Kleingärtnerverein "Zur Weinau"			3983	3282
+64	Tierpark Zittau			4026	3312	03583 701122	tierpark-zittau.de	Mo–So 9:00–17:00
+79	Freilichtbühne Weinau			3992	3355
+45				4027	3382
+1		Kretschamberg 1a	Hainewalde	4068	2013
+46				4124	2496
+44				4122	2497
+24	Physiotherapie Pätzold	Schenkstraße 15	Mittelherwigsdorf	4137	2548	03583 7971155
+27	Logopädie Steinert			4058	3116
+38,60	Privilegierte Schützengesellschaft Zittau 1584	Zur Sandgrube 4a	Zittau	4085	3296		http://psg-zittau.de
+15	Kyra Ludwig	Hirschfelder Ring 14	Mittelherwigsdorf	4074	3309			Mo 11:00–13:00; Di, Do 12:00–13:00; Feiertag zu
+38,39	Motorsportclub Oberlausitzer Dreieck			4164	1951		msc-oberlausitzer-dreilaendereck.eu	Mi 17:00–19:00, Sa 10:00–12:00, Sa 13:00–15:00
+23	Dr. Krause	Talstraße 85a	Hainewalde	4167	2129			Mo 10:00–12:00; Di, Do 8:00–12:00, 15:00–17:00, Mi, Fr 8:00–12:00; Feiertag zu
+78	Kulturfabrik MEDA	Hainewalder Straße 35	Mittelherwigsdorf	4216	2433		www.kulturfabrik-meda.de
+30	Naturheilpraxis Christine Cieslak	Alte Landstraße 4	Mittelherwigsdorf	4175	2599		www.naturheilpraxis-cieslak.de
+0,10	Dr. Andreas Reck	Straße der Pioniere 38	Mittelherwigsdorf	4169	2652
+1	Dr.Ulf Rückert	Straße der Pioniere 38	Mittelherwigsdorf	4168	2654
+66	Dorfmuseum des Heimatvereins Eckartsberg	Feldstraße 7	Mittelherwigsdorf	4194	3128		http://www.heimat-verein-eckartsberg.de/museum/
+66	Karasek-Museum	Nordstraße 21a	Seifhennersdorf	4350	1085	03586 451567	www.karaseks-revier.de	Di–Fr 9:00–12:00, 13:00–16:30; So 13:00–16:30
+72	Grenzlandbibliothek			4348	1093		www.seifhennersdorf.de/freizeit-kultur/bibliothek	Di, Do 9:00–12:00; Di 14:00–18:00; Do 14:00–16:00; Fr 9:00–11:00
+78	VielHarmonie			4343	1114
+50	Skatehalle Seifhennersdorf Mühleninsel			4325	1115			Di–Sa 15:00–18:00
+24	Medizinisches Team Pegasus			4331	1123
+0	Dipl.-Med. Gabriele Hosang	Rumburger Straße 10	Seifhennersdorf	4338	1153	03586 404324		Mo 8:00–11:00, 15:00–17:00; Di 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00; Fr 8:00–11:00
+1	Zahnarzt Lothar Paul	Otto-Simm-Straße 2	Seifhennersdorf	4336	1165			Mo, Do, Fr 8:00–12:00, 14:00–17:00; Di, Mi 8:00–12:00, 14:00–18:00
+67	Landeskronenblick			4318	1777
+38	Forstenschanze Spitzkunnersdorf			4294	1784		www.forstenschanze.de	Mo 17:00–18:30; Fr 16:00–17:30
+67	Isergebirgsblick			4298	1791
+67	Jeschkenblick			4291	1796
+67	Katzenlehne			4255	2448
+51	Bikepark Oberseifersdorf			4342	2965
+58	Tauchschule Eckartsberg			4269	2993
+83	Kleingärtnerverein “Einheit”			4319	3734
+67	Windmühlberg Panoramaübersicht			4417	1035
+1	Dr. med. dent. Albrecht Buhl	Nordstraße 34	Seifhennersdorf	4362	1068	03586 404218	www.zahnarztpraxis-dr-buhl.de
+66	Modelleisenbahn			4376	1195
+67	Lauscheblick			4415	1587
+38,60	Deutscher Schießsport Spitzkunnersdorf			4373	1739
+1	Zahnärztin Wlach	Hauptstraße 33	Leutersdorf	4355	1748
+0	Allgemeinmedizinerin Voigt			4369	1797
+39	Sporthalle Spitzkunnersdorf	Hauptstraße 5	Leutersdorf	4373	1855		www.fussball-spitzkunnersdorf.de
+67	Aussicht am Pferdeberg			4442	2654
+39	Go-Karting			4431	3779
+40	Schwimmhalle Hirschfelde	Bahnhofstraße 10	Zittau	4413	3839	035843 25288	http://schwimmhalle-hirschfelde.de
+46				4548	1139
+40	Silberteich			4531	1152		www.seifhennersdorf.de/freizeit-kultur/wald-und-erlebnisbad	Mo–So 10:00–19:00
+46				4541	1161
+56	American Eagle Ranch	An der Neubauernsiedlung 2d	Oderwitz	4508	2132	035842 25395	http://www.adler-oderwitz.de/americaneagle/index.html
+40	Volksbad			4494	2148		www.oderwitz.de/tourismus-und-freizeit/einrichtungen/volksbad/	15. Mai–15. Sep: Mo–So, Feiertag 10:00–19:00
+73	Musikschule Fröhlich	August-Bebel-Straße 9	Oderwitz	4548	2260	035842 27316	www.musikschule-froehlich.com
+86	Jugend- und Kulturverein Oberseifersdorf			4463	3024
+67	Steinbergpanorama (350 m)			4549	3430
+66	Museum Dittelsdorf	Hirschfelder Straße 31	Zittau	4533	3776	035843 22839	zittau.de/tourismus-kultur-freizeit/kultur-freizeit/museen-galerien/museum-dittelsdorf	Nach Vereinbarung
+38	FSV-Vereinsheim	Görlitzer Straße 24	Hirschfelde	4491	3893		faustball-hirschfelde.de
+78	Kulturzentrum			4554	1135
+46				4586	1443
+44				4586	1448
+71	Miniplanetarium und Kuppelkino "Sternenscheune"			4563	1544		www.sternenscheune.com
+1	Dr.med. Saritha und Christian Mann			4557	1548	03586 386103
+67	360° Blick vom Spitzberg			4607	1908
+87	Modellbahnfreunde Niederoderwitz	Hofstraße 4b	Oderwitz	4572	2205		modellbahnfreunde-niederoderwitz.de
+39	Sport- und Mehrzweckhalle	Ernst-Thälmann-Straße 4	Oderwitz	4563	2321	035842 39877	www.oderwitz.de/bildung-kultur-sport/sportstaetten
+38,63	Flugmodellsportclub "Cirrus" Oberseifersdorf			4634	2926		http://www.fmsc-cirrus.de
+67	Steinbergpanorama (320 m)			4601	3668
+67	Bismarckturm Neugersdorf	Seifhennersdorfer Straße 14	Ebersbach-Neugersdorf	4697	976
+65	Jacobimarkt			4712	983		jacobimarkt.de
+1	Zahnarztpraxis	Martin-Luther-Straße 16	Ebersbach-Neugersdorf	4743	1066			Mo 7:30–13:00; Di, Mi, Fr 7:30–18:00; Do 12:30–18:00
+33	Oberlausitzer Gesundhaus/Ellmar			4750	1076
+60	Am Wasserturm			4676	1089		schuetzen-neugersdorf.jimdo.com/%C3%B6ffnungszeiten-schiesssportanlage-am-wasserturm
+38,60	Privilegierte Schützengesellschaft Neugersdorf			4677	1096		schuetzen-neugersdorf.jimdo.com	Apr–Dez Sa 14:00–16:00
+23	Ambulatorium			4736	1989
+23	Dr. med. Vogt	Hauptstraße 72b	Oderwitz	4709	2029
+66	Wetterstudio Ost - "Zittauer Gebirge"	Hintere Dorfstraße 15	Oderwitz	4740	2044	035842 20790	www.oderwitz.de/tourismus-und-freizeit/einrichtungen/wetterkabinett/	Di–Do 9:00–16:00; Fr 9:00–13:00
+24	Therapiezentrum Landmannsheim	Hauptstraße 82	Oderwitz	4697	2053	035842 413770	www.therapiezentrum-oderwitz.de
+64	Wildgehege			4703	2218
+67	Aussicht am Schlegelberg			4711	3568
+86	Kulturfabrik Lina Koch			4810	1006		lina-koch.de
+0	Hausarztpraxis Neundorf	Hauptstraße 66	Ebersbach-Neugersdorf	4764	1041	03586 368638	www.praxis-neundorf.de	Mo, Mi 8:00–12:00, 13:00–16:00; Di 13:00–18:00; Do 8:00–12:00; Fr 8:00–12:00, 13:00–15:00; Sa, So, Feiertag zu
+24	Praxis für Physiotherapie Zachoval	Eichendorffstraße 10	Ebersbach-Neugersdorf	4786	1043	03586 700030	physiotherapie-zachoval.de
+35	WT Oberlausitz			4750	1074
+75	Tanzschule Lucke	Rudolf-Breitscheid-Straße 2	Ebersbach-Neugersdorf	4807	1096		http://tanzschule-lucke.de
+79	TheaterScheune	Karl-Liebknecht-Straße 23	Ebersbach-Neugersdorf	4752	1099	03586 7656557	http://www.theatreskurril.eu
+1	Zahnarztpraxis Nicole Scholz-Donath	Hauptstraße 27	Ebersbach- Neugersdorf	4800	1103
+75	Tanzschule Lucke			4784	1105
+39	Sportzentrum Neugersdorf	Karl-Liebknecht-Straße 1b	Ebersbach-Neugersdorf	4784	1108
+33	Exklusiv Fit			4783	1109
+39	Sparkassen Arena Oberlausitz			4760	1116
+1	Zahnarztpraxis Nicole Scholz-Donath	Hauptstraße 17	Neugersdorf	4822	1126	03586702489		Mo, Mi 8:00–12:00, 14:00–18:00; Di 7:30–12:00; Do 7:30–12:00, 13:00–14:30; Fr 8:00–12:00
+40	Volksbad			4836	1199
+1	Zahnarztpraxis Silvia Blümel	Thälmannstraße 1A	Kottmar	4849	1496	03586387055		Mo 8:00–11:30, 14:00–18:00; Di, Mi, Fr 8:00–11:30; Do 14:00–19:00
+46				4840	1545
+40	Volksbad Eibau	Kirchstraße 21	Kottmar	4843	1548
+87	Vereinshaus "Freunde des Beckenberg's"	Beckenbergstraße 12	Kottmar	4829	1718
+44				4817	3364
+46				4815	3367
+44				4917	1104
+45				4915	1112
+45				4937	1128
+44				4936	1131
+46				4932	1135
+45				4940	1141
+50				4937	1146
+1	Zahnarztpraxis Michaela Baier & Armin Gärtner	Sachsenstraße 46	Ebersbach-Neugersdorf	4924	1146	03586 362501	zahnarzt-ebersbach.weebly.com	Mo–So 7:00–15:00
+83	Kleingärtnerverein "Spreequelle" Neugersdorf			4852	1210
+66	Heimat- und Humboldtmuseum	Hauptstraße 214a	Kottmar	4931	1477	03586 387073	www.gemeinde-kottmar.de/de/Heimatmuseum-Faktorenhof-Eibau/	Di–Fr 10:00–12:00, 13:00–16:30; Sa–So 13:00–17:00; Feiertag 13:00–17:00
+27	Logopädie am Kottmar			4875	1525
+66	Feuerwehrmuseum	Am Markt 3	Herrnhut	4902	2928
+80	Kunstbauerkino			4916	2960		http://www.kunstbauerkino.de
+72	Umweltbibliothek			4915	2961		www.umweltbibliothek.org
+39	SG Fortschritt Eibau	Bergblick 16	Kottmar	4967	1439
+78	Mohr	Hauptstraße 8	Herrnhut	4996	2247
+38,41	TSV 1890 Ruppersdorf e.V.			4981	2256	0358732938	http://www.tsv1890ruppersdorf.de
+36				4966	4114

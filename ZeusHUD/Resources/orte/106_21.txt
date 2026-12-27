@@ -1,0 +1,314 @@
+64	Stall			1	185
+52				90	291
+38,41	SV Emmendorf			204	729
+56	Nebel Perfotmance Horses			174	1738		www.nebelperformancehorses.de
+60	Schützengilde Oetzen von 1921 e.V.			215	1745		sg-oetzen.de
+40	Waldbad Wittfeitzen			161	4414		www.waldbad-wittfeitzen.de
+46				165	4415
+41	Fußballplatz Bankewitz			311	3077
+38	Gebrauchshundsportverein Weste			513	2057
+33	VITA-Balance	Ludwig-Ehlers-Straße 16	Bad Bevensen	709	726
+33	STARKsein			709	728		www.fitness-bevensen.de	Mo–Fr 9:00–22:00, Sa 10:00–20:00, So 10:00–15:00; Feiertag zu
+40	MTV Bad Bevensen v. 1861 e.V.			749	798
+28	Psychotherapiepraxis Mara Schmidt	Josepha-von-Siebold-Straße 42	Bad Bevensen	739	1007	0157 57607646	www.mschmidt-psychotherapie.de	Nach Vereinbarung
+41	SV Zernien			683	3802
+1	Zahnarztpraxis Brandes-Nelz			662	3863		http://www.zahnarztpraxis-brandes-nelz.de
+0	Dr.Kirsche	Lange Stücke 2	Zernien	669	3868		kirsche.tv/hausarztpraxis-zernien/
+23	Dr.med.Volkhart Kieper			694	3871	05863 9835626
+63	Modellfluggruppe Schweizer Hof e.V.			769	377
+86	DRK Kindertagesstätte Auguste Victoria Quartier	Ebstorfer Straße 50	Bad Bevensen	806	615
+0		Glockeneichenstraße 7	Bad Bevensen	844	708	05821 47 88 11	www.nicole-noack.de
+73	Musikschule Bad Bevensen	Medinger Straße 35	Bad Bevensen	827	716
+78	VaKuuM e.V.	Am Bahnhof 2	Bad Bevensen	796	732		vakuum-ev.de
+3	Laufer	Bahnhofstraße 16	Bad Bevensen	791	753	058 21 32 23	http://www.laufer-hausarzt-der-frau.de
+4	Kinderarztpraxis Bad Bevensen	Bahnhofstraße 16	Bad Bevensen	791	754	05821 7021		Mo, Di, Do 8:30–12:00, 15:00–18:00; Mi 8:30–13:00; Fr 8:30–14:00; nach Vereinbarung
+29	Stockbauer Med Fusspflege	Am Bahnhof 5	Bad Bevensen	777	755
+24	Physiotherapie R. Kschammer			804	758
+13,10	Amir Hemmati-Zangalani	Bahnhofstraße 6	Bad Bevensen	793	762	05821 41017
+1	Dr. Dr. Soltau - Kompetenzzentrum für Zahn und Ästhetik			802	764	05821 957370 0	www.mkg-kompetenzzentrum.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+1	Erxleben Stahl	Bahnhofstraße 6	Bad Bevensen	795	766	05821 1710
+33	Körperformen			803	771	05821 2599070	www.xn--krperformen-rfb.com/studios/ems-training-bad-bevensen/
+79	Theater in der Lindenstraße	Lindenstraße 10	Bad Bevensen	778	774
+0	Hausarztzentrum	Krummer Arm 1A	Bad Bevensen	809	775	05821 9926 0	www.hausarztzentrum-bad-bevensen.de
+45				761	777
+38,42	Tennisverein	Eckermannstraße 20	Bad Bevensen	849	777
+72	Bibliothek im Griepehaus	Medinger Straße 2	Bad Bevensen	789	782	05821 89 181		Mo, Di, Mi, Fr 11:00–17:00
+42	Tennisclub Grün-Weiss Bevensen e. V.	Eckermannstraße 19a	Bad Bevensen	850	786		www.gruen-weiss-bevensen.de
+1	Marianne Imkamp, Hanspeter Brockmöller	Lüneburger Straße 10	Bad Bevensen	800	793	05821 3707	www.zahnarztpraxis-bad-bevensen.de	Mo–Fr 9:00–13:00, Mo, Di, Do, Fr 15:00–18:00
+87	Schau- und Lehrbienenstand Imkerverein Bevensen e. V.			829	798
+46				750	798
+24,25	Praxis Steinberg	Lüneburger Straße 8	Bad Bevensen	801	798		www.praxis-steinberg.info
+28	Frauke von Bismarck			785	801	05821 9629751		Mo, Fr 9:00–14:00; Di, Do 9:00–13:00, 14:00–17:30
+6	Praxis für Augenheilkunde	Lüneburger Straße 6	Bad Bevensen	801	801
+31	Baan Pothong	Lüneburger Straße 4	Bad Bevensen	801	804
+28	Praxis für Psychotherapie Cornelia Janssen			800	804	05821 9926316	cornelia-janssen.de
+23	Dr.med. Claus von Schroeder	Im Hagen 15	Bad Bevensen	825	807	05821 2252
+1	Dr. Hans-Joachim Ripke	Brückenstraße 1	Bad Bevensen	797	811			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+48,40	Sportanlge der KGS Bad Bevensen			755	814
+24,25	physio plus			796	821	05821 478666	www.physio-plus.info
+40	Rosenbad	Eckermannstraße 6	Bad Bevensen	837	826	05821 2950	www.bevensen-ebstorf.de/home/tourismus-freizeit-kultur/freizeit/rosenbad-bad-bevensen-1.aspx
+52				821	828
+54	Minigolfplatz Bad Bevensen			827	831		www.minigolf-bad-bevensen.de
+46	Beachvolleyball			833	833
+57	Kanu aktiv			828	834	05823 955 339	http://www.kanuaktiv.de
+79	Musik und Schauspielbühne			807	855
+40,37	Jod-Sole Therme Bad Bevensen	Dahlenburger Straße 3	Bad Bevensen	820	861	05821 5776	jod-sole-therme.eu	Mo–Sa 9:00–22:00; So, Feiertag 9:00–20:00
+40	Jod-Sole Schwimmbad			820	862
+24	Physiotherapie Henning Ringe			790	881	05821 9675800	www.physiotherapie-henning-ringe.de
+60	Vereinshaus Bevenser Gilde von 1220	Heidestraße 1	Bad Bevensen	786	885
+22	Diana Klinik			817	897		www.diana-klinik.de
+10,21,8	Medizinisches Versorgungszentrum Bad Bevensen			814	899		www.mvz-badbevensen.de	Nach Vereinbarung
+23	Wilhelm Möller	Römstedter Straße 2	Bad Bevensen	811	907	05821 1303
+24	Karsten Behring			789	911
+1	Zahn- und Implantat-Zentrum Dr. Augustin	Klein Hesebecker Straße 2	Bad Bevensen	789	915	05821 7526	www.zahn-und-implantatzentrum.de
+86	Diakoniewerk	Röbbeler Straße 20	Bad Bevensen	774	1008
+40	Waldbad Zernien			761	3848			Mo–So, Feiertag 13:00–20:00
+55	Golf Club an der Göhrde e.V.			785	3927		goehrdegolf.de
+56	Klosterhof Medingen			886	671		www.klosterhof-medingen.de
+23	Kompetenzzentrum für die Behandlung von Essstörungen & ADHS			868	856	05821 9600	klinik-lueneburger-heide.de
+16	Falkenried Caduceus Klinik			910	1020	05821 9775 0	http://www.caduceus-klinik.de
+22	Herz- und Gefäßzentrum Bad Bevensen			851	1040	05821 82 0	www.hgz-bb.de
+24	Physiotherapiepraxis Christof Gatzka	Wiebeckstraße 13	Himbergen	949	2274			Mo, Di 7:00–12:00, 15:00–19:30; Mi 7:00–12:00, 14:00–16:30; Do 7:00–12:00, 15:00–19:00; Fr 8:00–12:00
+67	Sängershöh			993	805
+36				960	814
+55	Golf Club Bad Bevensen e.V.	Dorfstraße 22	Altenmedingen	1039	942		www.gc-badbevensen.de
+55	Swin-Golf Niendorf	Niendorf I 1	Römstedt	1172	1320		www.swingolf-niendorf.de	Mi–Sa ab 13:00; So ab 12:00
+66	Treckermuseum Niendorf 1			1179	1383
+56	Sportfarm Lüneburger Heide e.V.			1301	4932		http://www.sportfarm.org
+78	Dorfscheune			1405	587
+66	Naturum Göhrde	König-Georg-Allee 5	Göhrde	1418	3816		www.naturum-goehrde.de	Apr–Okt: Fr 14:00–18:00; Apr–Okt: Sa, So, Feiertag 11:00–18:00
+39	Kanu aktiv			1641	3
+41	Königskamp			1561	1069		www.sv-eddelstorf.de
+40	Freibad Dahlenburg	Dornweg 5	Dahlenburg	1817	2484	05851 7809	www.dahlenburg.de/home/kultur-freizeit-tourismus/freizeit-und-aktivitaeten/freibad.aspx
+39	Dahlenburger SK			1832	2495
+67	Osterberg			1760	4896
+60	Tontauben-Schiessstand Bavendorf			1947	1431
+1	Lütgens und Bormann			1872	2386
+23	Gemeinschaftspraxis Dahlenburg			1877	2403			Mo, Di, Do, Fr 8:00–12:00, Di, Do 16:00–18:00, Mi 8:00–10:00, Mo, Di, Do 9:00–12:00, Do 15:00–17:00, Fr 9:00–13:00
+72	Bücherei			1870	2417	05851 9449705
+24	Physiotherapie am Markt			1867	2434	05 851 1691	www.physioteam-am-markt.de	Mo–Fr 8:00–12:00, 14:00–18:00; und nach Vereinbarung
+56	Reiterhof Elmar Lesch			1994	1364
+60	KKS Bavendorf u. Umgebung			1953	1413
+67	Aussichtsturm Kniepenberg			1956	4675
+67	Aussicht auf Leestahl			2122	1961
+78	Kunstraum Tosterglope	Im alten Dorfe 7	Tosterglope	2100	3208	05851 1291	www.kunstraum-tosterglope.de
+34,33	Yogini Dome	Am Gieberg 2	Glienitz	2058	4451		www.yoginidome.de
+1	Zahnärzte am Mühlenkamp	Am Mühlenkamp 1		2244	246	04137 810071	www.zahnaerzte-barendorf.de	Mo–Do 8:30–12:30, 14:00–18:00; Fr 8:30–13:00
+45				2248	1309
+39	SV Thomasburg			2243	1523
+67	Aussicht auf Ellringen			2209	1958
+56	Islandpferdegestüt Kronshof			2249	2119	05851 420	www.kronshof.com
+39	Elbufer Arena			2236	3871
+1	Zahngesundheit Barendorf			2295	204	04137 8147120	www.zahngesundheit-barendorf.de
+23	Praxis Lehnhoff Makowski Mehmen			2293	206	04137 7177	www.arzt-barendorf.de	Mo–Do 7:30–11:00, 16:00–18:30; Mi 7:30–11:00; Fr 7:30–11:00, 15:00–17:00; Sa 9:00–11:00
+38,60	Schützenverein Hubertus Reinstorf u.U.	Lerchental 54		2271	566		hubertus-reinstorf.de
+56	Pferdehof Teschen			2267	2033
+0	Hausarztpraxis Neu Darchau			2286	3851	05853 1811	praxis-neu-darchau.de
+68	Elbstrand			2282	4107
+67	Grenzturm			2449	3795
+66	Expo-Ausstellung "Grenzgänge"			2499	3759
+63	Modellflug-Sport-Gemeinschaft-Bussard e. V.			2612	535		www.msg-bussard.de
+1	Zahnarztpraxis Neetze	Am Dorfplatz 2	Neetze	2648	1246		www.zahnarztpraxis-neetze.de	Mo–Di 8:00–12:00, 15:00–19:00, Mi 8:00–19:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–16:00
+23	Dr. Nina Becker			2649	1247
+72	Schul- und Gemeindebücherei			2622	1277
+40	Waldbad Alt Garge	Am Waldbad 25	Bleckede	2585	3063	05854 334	www.waldbad-alt-garge.de	Mo 14:00–20:00; Di–So 11:00–20:00
+46				2583	3075
+42	Tennisclub Alt Garge e.V.			2580	3082		www.tennisclub-alt-garge.de
+67	Übersichtspunkt Viehler Höhe			2551	3180
+68	Elbblick			2574	3330
+86	evangelische Jugendbildungs- und Freizeitstätte Neetze			2656	1223
+24	Cathrin Riggert	Bahnhofstraße 6	Neetze	2661	1248
+39	Jahn-Stadion			2679	1315
+60	Kleinkaliber-Sportverein Alt Garge von 1930 e.V.			2718	2849
+60,41	Sportgelände Alt Garge			2711	2853
+39	VFL Bleckede			2814	2277
+1	Sack			2841	4302
+1	Dr. Hassenmeier			2816	4321
+24	Physiotherapie Gülstorf			2812	4332
+24	Praxis für Physiotherapie Katja Sonntag			2864	1	04136 1555	www.sonntag-physio.de
+1	Waldemar Albrecht			2940	37	04136 900750		Mo–Fr 8:30–12:00
+1	Zahnärztliche Gemeinschaftspraxis			2944	37			Mo–Fr 8:00–12:00, 14:00–18:00
+0,10,11	Hausarztpraxis am Marktplatz	Marktplatz 2	Scharnebeck	2939	39	04136 234	www.hausarztpraxis-scharnebeck.de	Mo, Di, Mi 7:30–13:00, 15:30–18:30; Do, Fr 7:30–12:00
+86	Jugendzentrum			2935	69
+38,84	Angelverein Scharnebeck e.V.			2911	126		http://www.av-scharnebeck.de
+87	Verein für Heimatkunde im Raum Scharnebeck e. V.			2922	168		http://www.heimatkundeverein-scharnebeck.de
+38,41	TSG Boltersen			2852	688
+86	Jugend- und Familienzentrum	Lüneburger Straße 35	Bleckede	2870	2275
+23	Dr. med. (Danielsen)-Runge			2942	2288	05852 95170		Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+45				2854	2293
+24	Physiotherapie Gelhard	Breite Straße 45	Bleckede	2931	2298	05852 958 82 77
+79	Haus der Künste	Breite Straße 18	Bleckede	2924	2318
+0	Allgemeinarztpraxis in der Feldstraße	Feldstraße 22	Bleckede	2879	2328	05852 2535	http://www.allgemeinpraxis-in-der-feldstrasse.de	Mo–Di 8:00–12:00, 15:00–17:00; Mi 9:00–11:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+60	Schützenverein Neuhaus-Carrenzien v. 1851 e.V.	Rosengartenweg 14	Amt Neuhaus	2892	4241
+23	Dres. Dammenhayn			2868	4285
+1	Zahnarztpraxis Dr. Christel Wacker			2868	4286
+66	Heimatmuseum			2869	4294			1. So im Monat 15:00–17:00
+72	Gemeindebücherei Amt Neuhaus			2857	4296			Mi, Fr 15:00–18:00; Do 10:00–16:00
+0	Ärzte für Allgemeinmedizin			2863	4301	03884120126
+39	Sporthalle Neuhaus			2863	4425
+38,43,45,53,35,41	Sportverein Scharnebeck			2980	112		http://www.sv-scharnebeck.de
+38,42	Tennisclub 76 Scharnebeck e.V.	Meisterstraße 19a	Scharnebeck	2990	127		tc76.clubdesk.com
+46				2981	130
+23	Dr. med. Ralf-Peter Oelsener	Schloßstraße 27	Bleckede	2958	2270	05852 978978	www.hausarztpraxis-bleckede.de	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 17:00–20:00; Do 8:00–12:00, 16:00–18:00; Feiertag zu
+67	Aussichtsturm am Biosphaerium Elbtalaue	Schloßstraße 10	Bleckede	2959	2281	05852 9514 14	www.biosphaerium.de
+67	Rosiener Kiekut			3047	4489
+67	Wachturm BT 9			3123	2378
+67	Josefa Turm			3068	4273
+67	Klaus Oberwelland Kiekut			3121	4326
+67	Heinz-Sielmann-Kiekut			3202	4037
+67	Pretener Kiekut			3226	4141
+67	Sude Kiekut			3228	4355
+67	Sückauer Kiekut			3166	4531
+55	Golfclub Lüdersburg			3250	640
+39	Sonderlandeplatz Teldau Amholz			3279	3327		www.elbeflugschule.de/flugplatz.htm
+44				3432	2305
+67	Mahnkenwerder			3400	2507			24–7–365 (evtl. wg. Sanierung gesperrt)
+46				3393	3543
+67	Hamburger Kiekut			3365	4225
+23	Dr. med. Peter Oppermann			3635	505			Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+24	Physio Ologika			3636	505			Mo–Fr 8:00–19:00
+41,42,48	Heinrich Meyer Stadion	Am Sportzentrum	Hohnstorf (Elbe)	3615	527		www.tus-hohnstorf-elbe.de
+66	Fischereimuseum			3622	626
+39	Dreifeld-Halle			3613	636
+52	Boulepark			3607	646
+46				3606	650
+60	Schützenverein Brahlstorf			3639	4483
+72	Gemeindebibliothek Brahlstorf			3616	4504	038848 20881		Di 14:00–18:00; Fr 14:00–18:00
+42	Tennisverein			3728	347
+52				3731	352
+29	Elke's Fußpflege	Moorring 7	Lauenburg/Elbe	3747	359
+50	Skatebahn Lauenburg			3727	371			Mo–Sa 9:00–20:00; So, Feiertag 9:00–13:00, 15:00–20:00
+39	Stadion Glüsinger Weg			3728	387
+38	LSV Vereinsheim	Am Sportplatz 1	Lauenburg/Elbe	3725	401		lauenburger-sv.de
+38,57	Rudergesellschaft Lauenburg	Am Kuhgrund 6	Lauenburg/Elbe	3712	433	04153 2236	www.rglauenburg.de
+40	Freibad Kuhgrund			3724	440
+34,33	Vinayaki-Yoga & Coaching	Blumenstraße 30	Lauenburg/Elbe	3719	453
+56	Turnierplatz RuF Elbtalaue-Bleckede e.V.			3666	458
+1	Andrea A. Widow-Heintzelmann			3715	473			Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–18:00
+24	RGZ Rücken- und Gesundheitszentrum Grünstraße Lauenburg GmbH	Grünstraße 16	Lauenburg/Elbe	3722	520		http://www.rgz-lauenburg.de
+66	Elbschifffahrtsmuseum	Elbstraße 59	Lauenburg/Elbe	3705	529	04153 5909219	http://www.elbschifffahrtsmuseum.de	März–Okt: Di–Fr 10:00–18:00; März–Okt: Sa, So, Feiertag 10:00–17:00; Nov–Feb: Di–So 10:00–16:00
+66	Künstlerhaus Lauenburg	Elbstraße 54	Lauenburg/Elbe	3703	530	04153 592649	kuenstlerhaus-lauenburg.de
+31	Massageservice, Massage-und Wellnesstherapeut J.M.da Silva Santos	Elbstraße 91	Lauenburg/Elbe	3705	550
+36				3719	552
+75	Tanz- und Ballettschule ARABESQUE	Berliner Straße 10	Lauenburg/Elbe	3741	556		www.ballettschule-lutz.de
+23	Ärztehaus	Alte Wache 12	Lauenburg/Elbe	3737	557
+10,0	Internistische Gemeinschaftspraxis Weber mit hausärztlicher Versorgung	Alte Wache 12	Lauenburg/Elbe	3737	557	04153 811 11	www.praxis-weber-lauenburg.de
+1	Zahnarzt Krohn	Alte Wache 10	Lauenburg/Elbe	3735	561
+67	Askanierblick			3709	562
+72	Stadt- und Schulbücherei Lauenburg	Alte Wache 8	Lauenburg/Elbe	3734	569		www.lauenburg.de/leben/stadt-und-schulbuecherei/	Mo, Mi, Fr 10:00–14:00; Di, Do 10:00–18:00; Sa 9:00–12:00
+81	Lokal.Digital Lauenburg			3733	569	04153 2096	lokal.digital-sh.de/startseite/lauenburg/	Di 11:00–19:00; Mi 11:00–16:00; Do 11:00–18:00; Fr 11:00–16:00
+77	VHS Geschäftsstelle			3741	585		http://www.vhs-lauenburg.de
+80	elbkino lauenburg	Elbstraße 145a	Lauenburg/Elbe	3708	599		elbkino-lauenburg.de	2. und 4. Sa im Monat 19:30–22:00
+79	Theater Lauenburg			3708	600		www.theater-lauenburg.de
+67	Palmschleuse			3748	857
+68	Badestelle			3714	1231
+67	Köpelberg			3707	1669
+66	Freiluftausstellung EinFlussReich			3746	1950	038558863100	www.elbetal-mv.de/erleben-erholen/ausstellungen/freiluftausstellung-einflussreich-boizenburg	Immer offen
+67	Elwkieker			3738	1953
+24	Physiotherapie Karsten	Klingbergstraße 31	Boizenburg/Elbe	3741	2204	03884750260
+1	Torsten Schmidt			3740	2205	03884752888
+72	Stadtbibliothek	Königstraße 4	Boizenburg/Elbe	3747	2213	03884754202	www.boizenburg.de/stadtleben/bildung-und-sport/stadtbibliothek/	Mo 13:00–17:00; Di 13:00–18:00; Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00
+27	Doris Simon			3742	2214	038847424812
+66	Fliesenmuseum			3739	2217	038847 53881	www.jugendstilfliesen-museum.de	Di–Fr 10:00–16:00; Sa, So 14:00–16:00
+86	MINNA – Winterquartier	Reichenstraße 18	Boizenburg/Elbe	3741	2220		www.minna-boizenburg.de
+80	Kino Boizenburg	Reichenstraße 19	Boizenburg/Elbe	3742	2221	038847 3784647	www.kino-boizenburg.de
+66	Heimatmuseum	Markt 1	Boizenburg/Elbe	3748	2238	03884762665	www.boizenburg.de/tourismus/museen/heimatmuseum	Di–Fr 10:00–12:00, 14:00–16:00; So 14:00–17:00; Mai–Sep Sa 14:00–17:00
+1	Dr. med. dent. Germar Kwoll	Markttorstraße 11a	Boizenburg/Elbe	3731	2258	038847 50908		Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+28	Dr. med. Rainer Schäferkordt			3746	2540	038847487179
+46				3680	2547
+52	Boule-Spiel-Platz			3828	42
+36				3829	42
+30,25	Praxis für Pferdeosteopathie			3831	216		http://freiraum-sh.de
+86	Tom Treffpunkt Moorring	Moorring 19c	Lauenburg/Elbe	3752	335		www.lauenburg.de/leben/treffpunkt-moorring-tom/
+45				3771	368
+87	Deutsche Lebens-Rettungs-Gesellschaft Bezirk Oberelbe	Lütauer Chaussee 18-20	Lauenburg/Elbe	3823	460		oberelbe.dlrg.de
+52				3769	486		friedhof-lauenburg.de/galerie.html
+70	Exit Hall	Reeperbahn 35	Lauenburg/Elbe	3779	487		www.exithall.de
+1	Dr. med. dent. Kay Christensen			3753	504	04153 2990
+30,25	Elbvitalist - Praxis für Osteopathie	Am Schüsselteich 30	Lauenburg/Elbe	3758	511	04153 5760015	elbvitalist.de
+23	Singelmann	Am Schüsselteich 30	Lauenburg/Elbe	3758	513		http://www.allgemeinarztpraxis-singelmann.de
+24	Andrea Kastner			3754	516	04153 51856
+0	Akademische Lehrpraxis	Weingarten 19	Lauenburg/Elbe	3754	541
+26	Ergo-Oase			3750	541		www.ergo-oase.de
+19	Dr. Dimitri Daniel			3754	541
+0,10	Dr. Constantin Daniel			3754	541
+42,41,33	Mosaik	Raiffeisenweg 1a	Lauenburg/Elbe	3772	546		mosaik-fitness.de
+44				3764	550
+45				3765	551
+73	CMS - Creative Music School	Büchener Weg 32	Lauenburg/Elbe	3761	569	040 7383070	www.cms-musikschule.de/standorte/#filialen
+0	Hausarztpraxis	Schmiedeweg 6	Lauenburg/Elbe	3756	583
+66	Mühlenmuseum			3769	612
+46,45				3779	617
+66	Elbbergmuseum			3750	1984		www.boizenburg.de/portal/seiten/elbbergmuseum-900000027-28851.html	1. Mai–3. Okt: Sa, So, Feiertag 13:00–16:00
+67	Alter Wachturm Kontrollpunkt (KP-Vier)			3755	1985
+67	Boizenburger Balkon			3751	1992
+50	Fairhafen	Fährweg 7	Boizenburg/Elbe	3759	2059
+33	Trimness	Hamburger Straße 36	Boizenburg/Elbe	3767	2099	038847348834	www.trimness.de	Mo–Fr 9:00–22:00; Sa, So 10:00–20:00
+38	Bootsportverein			3751	2145		www.bsv-boize.de
+22	KMG Klinik Boizenburg			3773	2174	038847 637 0	kmg-kliniken.de/kmg-klinik-boizenburg/
+19	Chirurgische Praxis Dr. med Jerichow	Vor dem Mühlentor 3	Boizenburg/Elbe	3775	2181	03884752408	http://praxis-dr-jerichow.de	Mo–Di 8:00–11:30, 15:00–17:30; Mi 8:00–11:30; Do 8:00–11:30, 15:00–17:30; Fr 8:00–11:30
+84	Sportangelverein			3751	2182		www.sav-boizenburg.de/index.html
+0	Hausarztpraxis Sandra Ziemann	Klingbergstraße 52	Boizenburg/Elbe	3759	2187		www.ziemann-praxis.de
+26	Therona Praxis für Ergo- und Körpertherapie	Vor dem Mühlentor 12	Boizenburg/Elbe	3765	2187		www.therona-ergotherapie.de
+46				3765	2218
+24	Physiotherapie am Mühlenteich	Mühlenteich 4	Boizenburg/Elbe	3778	2221	038847 418022	physiotherapie-am-muehlenteich.de
+33	FLEXFIT sports	Schwartower Straße 17	Boizenburg/Elbe	3786	2222	03884750060	flexfitboizenburg.com	Mo 8:00–22:00; Di 8:00–22:00; Mi 8:00–22:00; Do 8:00–22:00; Fr 8:00–22:00; Sa 10:00–18:00; So 10:00–18:00
+81	Repaircafé Boizenburg			3753	2238		www.repaircafe-boizenburg.de
+46				3804	2240
+23	Dr. Sprenger	Kleine Wallstraße 2	Boizenburg/Elbe	3756	2244
+29	F. Ronke Podologe Medizinische Fußpflege			3793	2261
+0	Dr. med. Katrin Pichotka	Grüner Weg 7	Boizenburg/Elbe	3803	2264	03884754311	www.praxis-pichotka.de	Mo–Di 7:30–18:00; Mi 7:30–19:00; Do 7:30–12:00; Fr 7:30–14:00
+1	Dr. med. Olaf Pichotka	Grüner Weg 7	Boizenburg/Elbe	3802	2264	03884754311	www.praxis-pichotka.de	Mo–Di 8:00–11:00, 15:00–18:00; Mi 8:00–11:00, 16:00–19:00; Do–Fr 8:00–12:00
+39	Sporthalle Richard Schwenk	Richard-Markmann-Straße 60	Boizenburg/Elbe	3832	2314
+39	SG Aufbau Boizenburg			3776	2441
+0	Swenja Vorfahr			3764	2517	038847486484	www.praxis-vorfahr.de	Mo 8:00–12:00, 15:00–18:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+1	Werner Mertens			3770	2517	03884750558
+24	Katrin Stehr			3770	2526	038847489962		Mo, Mi–Do 8:00–12:00, 13:00–18:00; Di, Fr 8:00–12:00, 13:00–16:00
+8	Jörg Reincke			3765	2547			Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+0	Björn Metzlaff			3765	2549	038847621062		Mo–Di 6:30–8:30, 15:00–18:00; Mi 11:00–13:00; Do 6:30–8:30, 15:00–18:00; Fr 6:30–8:30, 12:30–14:30
+24	Physio Team Hochberg			3773	2556	03884755506
+40	Waldbad Vellahn			3832	4684			Mo–So 12:00–20:00
+40	Waldbad			3828	4685
+46				3949	2393
+40	Naturerlebnisbad	Boizestraße 5	Boizenburg/Elbe	3949	2400	03884733245	www.boizenburg.de/stadtleben/freizeit-und-kultur/naturerlebnisbad-boizenburg-elbe/	Mai–Sep 10:00–20:00
+85	Boizenburger Hundesportverein e. V.			3928	2440
+56	Pferdesportverein Boizetal			3942	2441
+38,42	Boizenburger Tennisclub e.V.			3960	2428	015253767493	http://boizenburger-tc.de
+23	Dr. Schulze			3989	4693
+46				4063	1511
+39	Motor-Cross-Strecke			4119	2430
+64	Tierpark Krüzen	Ziegelei 9	Krüzen	4170	342	04153 3334	www.tierpark-kruezen.de
+60	Schützenverein Lütau und Umgebung			4320	485
+1	Barbara Lüdtke	Zarrentiner Straße 12a	Gresse	4283	2468	038842 223 440		Mo–Fr 8:00–12:00, Mo–Di, Do 16:00–18:00
+66	Zugpferdemuseum			4358	500		http://www.zugpferdemuseum.de	So 10:00–17:00
+78	Kulturzentrum Witzeeze	Dorfstraße 16	Witzeeze	4512	1068
+30,25	Heilpraktiker Christine und Michael Leschau	Veilchenweg 15	Büchen	4724	1197
+60	Schützenverein Büchen	Waldhallenweg 1a	Büchen	4782	1013		schuetzenverein-buechen.de
+24	Dörte Grimm			4759	1061	04155 2200	http://www.physiotherapie-buechen.de
+24	Thomas Breuer			4802	1068	04155 8280209	physio-am-sandberg.de
+73	Musikschule Büchen	Pötrauer Straße 2	Büchen	4775	1076	0179 1359018	http://www.musikschule-buechen.de
+72	Gemeinde- und Schulbücherei Büchen	Lauenburger Straße 4	Büchen	4789	1152
+23	Martin Wentz	Rübezahlweg 1	Büchen	4838	1156	04155 8237370		Mo, Mi, Do, Fr 7:30–11:00, Mo, Do 15:00–18:00; Di 9:00–11:00
+1	Dr. med. dent.Jagenow	Rübezahlweg 1	Büchen	4839	1157	04155 2077	http://www.zahnarztpraxis-dr-ulrich-jagenow.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+26	Praxis für Ergotherapie	Möllner Straße 17	Büchen	4828	1164	04155 498841
+26	ErgoZeit			4821	1168		www.ergozeit-buechen.de
+23	Dr. Metzlaff			4762	1169	04155 2222		Mo–Fr 8:00–11:00; Di, Do 8:00–11:00, 16:00–19:00; Sa 9:00–11:00
+33	fit+	Möllner Straße 1	Büchen	4806	1170		buechen.fitplus-club.de
+24	Physiopunkt Praxis für Physiotherapie	Zwischen den Brücken 1	Büchen	4794	1174	04155 2531
+1	Cathrin Koester	Möllner Straße 4a	Büchen	4820	1175	04155 2602
+0	Gesundheitszentrum Büchen Praxis Leineweber & Kollegen	Zwischen den Brücken 1	Büchen	4793	1178		gesundheitszentrum-buechen.de
+4	Kinderarztpraxis Büchen	Zwischen den Brücken 1	Büchen	4794	1178		kinderarztpraxis-buechen.de
+75	steps Die Tanzschule	Lauenburger Straße 21	Büchen	4765	1204	04155 498666	http://www.steps-die-tanzschule.de
+25,30	Naturheilpraxis Stefan Bulke	Fitzener Straße 11	Büchen	4828	1377	0159 06841114
+24	Bewegung nach Wunsch	Fitzener Straße 11	Büchen	4828	1377	01577 4245097	www.bewegung-nach-wunsch.de
+30	Naturheilpraxis für ganzheitliche Therapien Tanja Lüneburg	Fitzener Straße 11	Büchen	4827	1377	01575 3349792	www.heilpraktiker-buechen.de
+66	Priesterkate Büchen-Dorf	Gudower Straße 1	Büchen	4805	1380	04155 6114	www.buechen.de/kultur/priesterkate/	1. So im Monat, 2. So im Monat, Feiertag 13:00–18:00; Ostern zu; 24.–26. Dez zu
+56	Hello Horses			4831	1682
+66	Grenzmuseum Leisterförde			4783	2324
+46				4924	596
+50	Müssen Skatepark Bowl			4926	597
+45				4929	599
+33	Charisma Fit24			4891	1002	04155 5206	www.charismafit24.de
+50	Skatepark Büchen			4878	1057
+40	Waldschwimmbad Büchen	Moorweg 5	Büchen	4903	1100	04155 3344	http://waldschwimmbad-buechen.de
+46				4905	1105

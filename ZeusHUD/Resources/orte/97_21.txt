@@ -1,0 +1,615 @@
+86	Bürgerhaus	Sankt-Leonhard-Straße 2c	Villenbach	38	1256
+45				96	212
+40	Hallenbad Volksschule am Aschberg			101	212
+1	Hämmerle	Lindenstraße 3	Holzheim	131	237	09075 293
+30	Ulrike Wagner Heilpraktikerin	Schulstraße 1	Holzheim	112	275
+0	Dr. med. Achim Neumayr			75	1098	08296 411	http://www.drneumayr.de
+79	Freilichtbühne Villenbach	Am Sportplatz 2	Villenbach	142	1154		freilichtbuehne-villenbach.de
+39	SV Villenbach	Am Sportplatz 1	Villenbach	149	1175		http://sv-villenbach.com/index.php
+86	Bürgerhaus Osterbuch	Kirchstraße 23	Laugna	134	2320
+1	Heike Nietzold	Bibertalstraße 57		120	3049	08271 6295
+39	Sportanlage am Schüsselhauser Kreuz	Schüsselhauser Weg 10	Aindling	83	4429		www.tsv-aindling.de
+38	TSV Aindling Sportheim	Schüsselhauser Weg 10	Aindling	81	4432
+72	Bücherei Aindling			135	4541		www.xn--bcherei-aindling-jzb.de	Di 10:00–12:30; Do 15:00–19:00; So 10:30–12:00; Feiertag zu
+1	Dr. Frank MSc. MSc. & Dr. Pflumm	Arnhofener Straße 4 1/2	Aindling	114	4572		frank-pflumm.de
+1	Dr. med. dent. Björn Baumgartner	Kronbergweg 3	Aindling	132	4620
+86	Bürgerheim	Heckengasse 3	Zusamaltheim	232	1334			So 19:00–23:00
+41,48,55,61	FC Osterbuch			168	2271		http://www.fcosterbuch.de
+38	Sportheim FCOsterbuch			162	2275
+46				206	3009
+38	Sportheim	Jahnstraße 36	Biberbach	219	3059
+60	Schützenheim Biberbach	Jahnstraße 38	Biberbach	229	3059		www.gemuetlichkeit-biberbach.de
+60	Schützenverein „Gemütlichkeit“ Biberbach e.V. gegr. 1863			230	3065
+41	SC Biberbach			224	3066		http://scbiberbach.de
+23	Arztpraxis Biberbach	Marktplatz 1	Biberbach	186	3120
+86	Jugendzentrum Biberbach			193	3127
+44				221	3535
+83	Obst- und Gartenbauverein Herbertshofen	Jahnstraße 1	Meitingen	223	3548	08271 40555	www.ogv-herbertshofen.de
+41	TSV Herbertshofen			218	3561		http://tsv-herbertshofen.de
+40	Aindlinger Badeseen			227	3835
+68	Manuelle Slipstelle			233	3837
+45				182	4237
+66	Heimatmuseum	Sankt-Ulrich-Straße 18	Todtenweis	192	4306
+41,42,44,48,38	VfL Zusamaltheim	Obere Dorfstraße 23	Zusamaltheim	332	1287		www.vflzusamaltheim.de
+44				309	1685
+86	Bürgerhaus			285	1945
+74	Spielmannszug 1978 Herbertshofen e. V.	Pestalozzistraße 1	Meitingen	276	3512		spielmannszug-herbertshofen.de
+60	Schützenheim Herbertshofen	Pestalozzistraße 1a	Meitingen	272	3514	08271 1660	lechtal-schuetzen.de
+0	Dr. med. Johannes Berger, Dr. med. Jakob Berger	Mühlstraße 11	Meitingen	290	3542			Mo–Fr 8:00–11:00, Mo, Fr 15:00–17:00, Di 16:00–18:00, Do 17:00–19:00; Feiertag zu
+24	PhysioVital	Holunderweg 2	Aindling	331	4719	08237 959916
+55	Golfclub Dillingen			417	72		www.gc-dillingen.de
+41,42,33,61	SV Roggden e.V. 1947	Sportplatzweg 5	Wertingen	410	1612		www.svroggden.de
+46				389	3486
+39	Mehrzweckhalle			371	3487
+74	Jugendblasorchester Meitingen e.V.			368	3489		www.jbo-meitingen.de
+74	SGL-Werkskapelle e.V.			368	3489		www.sgl-kapelle.de
+40	Sun Splash	Hauptstraße 56	Meitingen	384	3492	08271 2557	www.meitingen.de/freizeit-kultur/freibad-sunsplash	Mo–Fr 10:00–20:00, Sa–So 9:00–20:00
+6	Augenarztpraxis Meitingen	Hauptstraße 46a	Meitingen	417	3495	08271 7201	suedblick.de/standorte/augenarztpraxis-meitingen/	Mo, Di, Do 8:00–11:30, 14:30–17:30; Mi, Fr 8:00–11:30; Sa, So, Feiertag zu
+31	Beauty Lounge			416	3497	08271 4243852	www.beauty-meitingen.de	Mo–Sa 10:00–17:00
+3	Dr. med. Peter Metz Gynäkologe	Schloßstraße 15	Meitingen	411	3506		www.frauenaerzte.de/petermetz	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00; Feiertag zu
+1	Zahnarztpraxis Dr. Weichenberger	Schloßstraße 13	Meitingen	411	3508		zahnw.de
+4	Facharzt für Kinder- und Jugendmedizin			383	3508	08271 7554		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+39	Turnhalle Hauptschule			406	3509
+2	Kieferorthopädie Meitingen			412	3521	08271 8149789	www.kfo-meitingen.de
+27	Logopädie Meitingen			413	3523	08271 4217707	http://xn--logopdie-meitingen-ptb.de
+86	Bürgersaal	Schloßstraße 4	Meitingen	418	3524
+26	Anita Lauber	Schloßstraße 7	Meitingen	415	3527
+72	Bücherei			421	3527			Mo, Do 15:00–19:00; Di, Fr 10:00–14:00
+0	Daniel Hoffmann	Schloßstraße 5	Meitingen	416	3535	08271 2202	http://www.daniel-hoffmann.com	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+36				377	3537
+23	Medizinisches Zentrum Meitingen	Schloßstraße 3	Meitingen	416	3541
+30	Angelika Korn			406	3550	08271 6955	vita-fit.de/naturheilkunde
+24,25	RehaFit			406	3551	08271 40413	vita-fit.de/reha-fit
+31	Sabai Thaimassage			425	3553
+39	VitaFit	Pouzauges Ring 3	Meitingen	402	3553			Mo, Do 9:00–13:00, 16:00–22:00; Di 8:00–13:00, 16:00–22:00; Mi 9:00–22:00; Fr 13:00–22:00; Sa 16:00–20:00; So 9:30–14:00
+42	tcm Tennisclub Meitingen e.V.			395	3602
+38,60	Schützenverein Edelweiß			439	3629
+60	Schützenheim Willprechtszell	Axtstraße 32	Petersdorf	374	4926		www.almenrausch-willprechtszell.de
+66	Fristinger Mühle			526	355
+39	Sporthalle	Jahnstraße	Binswangen	532	1360
+85	Schäferhundeverein OG Wertingen			507	1799		www.schaeferhunde.de/ortsgruppen/og-wertingen_1865
+66	Schwäbisches Ofenmuseum	Äußere Kanalstraße 3	Wertingen	541	1831		www.ofenmuseum.com
+44	Outdoor-Tischtennis			549	3576
+39	Minigolf Meitingen	Am Lechkanal		503	3700
+39	TSV Meitingen	Lechaustraße 3	Meitingen	496	3700		tsv-meitingen.de
+38,53	Meitinger Sportkegler Verein e.V.	Lechaustraße 5	Meitingen	498	3712		http://www.kegelverein-meitingen.de
+56	Urlbauer Hof	Hölzlarn 4	Thierhaupten	467	4637	08276 5896 710
+60	Schützenheim Fristingen	Demleitnerstraße 6a	Dillingen an der Donau	569	536
+66	Ehemalige Synagoge Binswangen			580	1430		www.synagoge-binswangen.de
+54	Krebs Minigolf			631	1574
+60	Feuerschützen-Gesellschaft Wertingen von 1668 e.V.	Am Judenberg 5	Wertingen	634	1585
+40	Freibad Wertingen	Am Judenberg	Wertingen	617	1593
+45				639	1597
+38	TSV Wertingen Sportheim	Am Judenberg 6		631	1598
+39	TSV Wertingen			635	1601
+86	Jugendhaus Wetingen	Josef-Frank-Straße 1	Wertingen	610	1795	08272 9947393	www.jugendhaus-wertingen.de	Di–Do 12:30–18:30; Fr 12:30–19:30
+66	Heimatmuseum der Stadt Wertingen	Schulstraße 12	Wertingen	617	1798		www.wertingen.de/tourismus-kultur/museen/heimatmuseum/
+66	Radio- und Telefonmuseum	Fèrestraße 1	Wertingen	634	1799		www.radiomuseum-wertingen.de
+8	Dr. IMF Bukarest Christian Ocros			609	1806
+7	Björn Goldbach	Marktplatz 6	Wertingen	628	1828
+80	Kino Wertingen			609	1833
+86	Mehrgenerationenhaus	Fritz-Sauter-Straße 10		568	1856
+1	Andra Krauß - Zahnarztpraxis			592	1858		www.zahnarztpraxis-wertingen.de
+33	Gantze Zentrum für Gesundheit	Industriestraße 7	Wertingen	620	1873	08272 9941447	gantze-wertingen.de	Mo–Fr 7:00–21:00; Sa 8:00–14:00
+6	Augenkompetenz Zentren Wertingen	Augsburger Straße 27	Wertingen	592	1879		augenkompetenzzentren.de/standorte/wertingen/	Mo–Fr 8:00–12:30; 14:00–16:30
+67	Napoleonstanne			596	2084
+44				637	2325
+36				639	2327
+42	TC Kühlenthal	Am Sportplatz 3	Kühlenthal	612	3234		xn--tc-khlenthal-glb.de
+39	BS Kühlenthal			609	3235		www.bergschuetzen-kuehlenthal.de/stocksch%C3%BCtzen/
+80	Cineplex Meitingen	Donauwörther Straße 53	Meitingen	569	3501		www.cineplex.de/meitingen/	Mo–Fr ab 14:00; Sa, So ab 10:00
+45				551	3578
+72	Gemeindebücherei Sankt Peter und Paul			629	4108			So 10:00–12:00; Di 16:00–18:00; Mi 10:00–12:00; Do 17:00–19:00
+60	Schützenheim Neukirchen	Marktweg 6	Thierhaupten	601	4641
+45				699	60
+66	Kicklinger Mühle			737	787
+42	Tennis Club Wertingen	Am Judenberg 11		660	1597		tc-wertingen.de
+22	Kreiskrankenhaus Wertingen	Ebersberg 36	Wertingen	655	1790
+45				669	1810
+36				664	1822
+60	Schützenhaus	Wangerbergweg 13	Hohenreichen	677	2357
+38,42	Vereinsheim TC & Firehawks Hirschbach			666	2711
+72	Pfarrbücherei			736	3388
+39	Adalbert-Mayr-Sportanlage	Meitinger Straße 26	Thierhaupten	665	3929		www.svthierhaupten.de
+66	Klostermühlenmuseum Thierhaupten	Franzengasse 21	Thierhaupten	658	4062	08271 17 69	www.klostermuehlenmuseum.de
+86	Kolping-Jugendtreff e.V. Thierhaupten		Thierhaupten	724	4085
+78	Stadtgalerie in der Ludwigskaserne			753	0
+63	Modellfluggelände			794	2027
+1	Zahnärztin Marina Rieder | Die Zusam-Praxis	Am Zusamtal 31	Buttenwiesen	832	2151	082743103755	www.diezusampraxis.de
+60	Schützenheim Eustachius Frauenstetten	Am Schulhaus 3	Buttenwiesen	804	2183
+86	Bürgerhaus Frauenstetten	Am Schulhaus 5	Buttenwiesen	804	2184
+42	TC Frauenstetten	Kirchstraße 23	Buttenwiesen	822	2221		www.tc-frauenstetten.de
+85	Vereinsheim Rottweilerclub			799	3255
+44				765	3382
+44				786	3437
+38	Sportheim VfL Westendorf	Am Sportgelände 3	Westendorf	791	3438
+42	TC Westendorf			801	3440		www.tc-westendorf.de
+38,42	Sportheim Tennisclub	Am Sportgelände 1	Westendorf	801	3440
+39	VfL Westendorf			792	3445		vflwestendorf.de
+38,60	Schützenverein "Edelweiß" 1922 Thierhaupten e.V.			758	3975		www.schuetzenverein-thierhaupten.de
+52				925	59
+60	Schützengesellschaft Eintracht 1891 Schretzheim e.V.	Hubertusstraße 1	Dillingen a.d. Donau	912	61		www.eintracht-schretzheim.de
+41,53,48,42	BC Schretzheim 1930 e.V.			920	63		http://bc-schretzheim.de
+24	medisan Dillingen	Mörslinger Straße 4	Dillingen a.d.Donau	922	124	09071 7700450	www.medisan-offingen.de
+67	Aussichtspunkt Spitalfeld			864	239
+67	Radler Oase			947	387
+39	SSV Steinheim 1932 e.V.	Jahnstraße 30	Dillingen a.d.Donau	921	406		www.ssvsteinheim.de
+86	Bürgerhaus Oberthürheim	Schleifweg 1	Buttenwiesen	940	1925
+44				949	3001
+44				911	3331
+86	Bürgerhaus	Schäfflerstraße 27	Nordendorf	908	3334
+38,39	Sportverein Ötz e.V.			948	3922
+56	Reitanlage Meir	Thierhauptener Straße 6	Thierhaupten	866	3930		http://www.reitanlage-meir.de
+39	SV Baar			899	4625
+39	Mehrzweckhalle Baar	Kirchweg 7	Baar	894	4631		www.gemeinde-baar.de/freizeit-kultur/mehrzweckhalle
+38,41,44,48,46	Sportheim SV Baar	Kirchweg 7	Baar (Schwaben)	896	4632		sv-baar.de
+39	Waldsportplatz			888	4666
+86	Bürgerhaus Unterthürheim	Am Bürgerhaus 11	Buttenwiesen	977	2087
+38,41,46,48	Sportheim SV Ehingen / Ortlfingen	Am Sportplatz 4	Ehingen	971	2913	08273 6953119	www.svehingen-ortlfingen.de
+41	SV Ehingen / Ortlfingen	Am Sportplatz 4	Ehingen	977	2921		www.svehingen-ortlfingen.de
+64	Streichelzoo			1049	3152
+1	Zahnarzt Dr. Eberle & Kollegen	Dominikus-Ringeisen-Straße 1	Nordendorf	1005	3279	08273 1010	www.zahnarzt-eberle.de	Mo–Do 7:30–19:30; Fr 7:30–16:00
+38,60	Burenschützen			999	3306		www.burenschuetzen.de
+41	SV Nordendorf	Herdenstraße 24	Nordendorf	996	3323		svnordendorf.de
+38,41	Sportheim SV Nordendorf	Herdenstraße 24	Nordendorf	997	3329		svnordendorf.de
+42,38	TC Nordendorf	Herdenstraße 30	Nordendorf	1003	3340		tc-nordendorf.de
+74	Musikverein Ellgau			985	3656		http://www.musikverein-ellgau.de
+38,60	Schützenverein Ellgau			989	3735
+39,38	TSV Ellgau			1001	3758
+39	Reichardt Junioren- und Trainingszentrum			1112	575
+41,42,53,40,51,75	SSV Höchstädt e.V.	Pfalz-Neuburg-Straße 23	Höchstädt an der Donau	1107	586		ssv-hoechstaedt.de
+38	Vereinsheim	Pfalz-Neuburg-Straße 23	Höchstädt an der Donau	1102	591
+39	Schulsportanlage			1142	639
+46				1142	644
+40	Hallenbad	Prinz-Eugen-Straße 10	Höchstädt a.d.Donau	1127	647	09074 5177	www.vg-hoechstaedt.de/hoe-einrichtungen/freizeit/schwimmbad
+0	Die Landarztpraxis an der Donau	Herzog-Philipp-Ludwig-Straße 2	Höchstädt an der Donau	1130	674	09074 1208	www.die-landarztpraxis.de	Mo, Di 7:30–11:00, 16:00–18:00; Do 7:30–11:00, 13:00–15:00; Fr 7:30–11:00; Feiertag zu
+1	Dr. med. dent. Christian & Lucia Schmidt	Friedrich-von-Teck-Straße 10	Höchstädt an der Donau	1121	674	09074 921140		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00, 13:00–16:00; Feiertag, Sa, So zu
+66	Heimatmuseum	Marktplatz 7	Höchstädt an der Donau	1112	675			Apr–Okt: So 14:00–17:00; Nov–März: 1. So im Monat 14:00–16:00
+72	Stadtbücherei	Marktplatz 7	Höchstädt an der Donau	1113	676	09074 5517	http://www.hoechstaedt.de/index.php/deine-stadt/oeffentliche-einrichtungen/stadtbuecherei	Di, Fr 15:00–18:00; Mi 9:00–12:00; Feiertag zu
+0	Praxis Dr. Jürgen Arnhardt	Eichenstraße 9	Höchstädt an der Donau	1148	715			Mo–Fr 8:00–11:00, Mo 14:00–17:00, Di, Do 16:00–18:00
+66	Museum Deutscher Fayencen			1101	741		www.schloss-hoechstaedt.de/deutsch/fayence/index.htm
+39	Freizeitsportanlage Bruckwörth			1141	809		www.vg-hoechstaedt.de/hoe-einrichtungen/freizeit/freizeitsportanlage-bruckwoerth
+45				1138	810
+50				1137	814
+38	TSV Pfaffenhofen			1109	2058		tsvpfaffenhofen1887.de
+38,60	Schützenverein Hubertus Pfaffenhofen e.V.	Am Mohnfeld 16	Buttenwiesen	1090	2087		hubertus-pfaffenhofen.de
+1	Zahnarztpraxis Stefania Antonie	Am Mohnfeld 3	Buttenwiesen	1083	2121
+0	Doktorde MVZ Buttenwiesen	Louis-Lamm-Platz 16	Buttenwiesen	1062	2203			Mo–Fr 8:00–12:30; Mo–Di 14:00–17:30; Do 14:00–17:30
+33	Zusam fit	Feldbach 3	Buttenwiesen	1149	2262		zusamfit.de
+60	SV 1820 e. V. Höchstädt			1224	676
+27,24,26	Das Therapiehaus	Ellimahdstraße 25	Höchstädt an der Donau	1182	703		www.das-therapie-haus.de
+68	Blindheimer Badesee			1224	1330
+67	Aussichtsturm			1199	1429
+40	Freibad Lauterbach			1197	2484
+38	SC Allmannshofen 08 e.V.			1166	3039
+56	Gut Herrlehof			1150	3703
+38,41,42,48	Vereinsheim SV 1960 Holzheim	Raiffeisenstraße 19a	Holzheim	1165	4498		www.sv-holzheim.de
+41,42,48	SV 1960 Holzheim			1161	4502		sv-holzheim.de
+66	Heimathaus Blindheim	Weiherbrunnenstraße 9	Blindheim	1319	1165
+46				1318	3100
+38,41	Vereinsheim Fußball SV Münster 1948			1290	3915
+38,42	Vereinsheim Tennis SV Münster 1948			1271	3917
+67	Aussichtsturm			1382	1026
+66	Straßenbahnmuseum Blindheim			1444	1155
+39	Mehrzweckhalle Gemeinde Blindheim	Petersruhstraße 5a	Blindheim	1395	1169
+41,45,48,60,53,61	Sportplatz Blindheim	Petersruhstraße 5a	Blindheim	1397	1177
+63	Modellflugplatz			1384	3682
+83	Obst und Gartenbauverein Schwenningen			1531	1484
+68	Liegewiese Badesee Schwenningen			1503	1737
+67	Mertinger Ried			1507	2857
+24	Physiotherapie Tanja Schneider	Zur Lotusblüte 7	Mertingen	1501	3077	09078 74557 38	www.kg-tanja-schneider.de
+56	Reit- & Fahrverein Donauwörth-Mertingen e.V.	Hagenmühlenweg 1	Mertingen	1527	3174		www.reitverein-mertingen.de
+38,41,42,33	SV Bayerdilling	Sportplatzstraße 25	Rain	1476	4569	09090 921617	svbayerdilling.de
+1		Lindensiedlung 25	Schwenningen	1585	1526
+39	Sportplatz Mertingen			1628	3022
+50				1650	3690		www.oberndorf-am-lech.de/gemeinde-oberndorf-am-lech/freizeit-und-kultur/erholung-and-sport/sport/skaten
+79	Haus der Peichinger Vereine	Lechstraße 23	Rain	1597	3968		peichinger-bauerntheater.de
+60	Hubertus Tapfheim			1727	1798
+38,42	Tennisclub Bäumenheim	Bahnhofstraße 56	Asbach-Bäumenheim	1735	3105
+42	Tennisheim	Bahnhofstraße 56	Asbach-Bäumenheim	1738	3105
+42,43	Sportpark Bäumenheim	Rudolf-Diesel-Straße 4		1698	3109		www.sportpark-b.de	Mo–Fr 9:00–13:00, 15:00–23:00; Sa, So 9:00–21:30
+53	Sportgaststätte			1745	3126
+39	TSV Bäumenheim			1745	3126
+69	JumpIn	Eggelstetter Straße 15	Oberndorf a. Lech	1729	3621
+38,60	Schützenverein Oberndorf	Schützenstraße 14	Oberndorf	1671	3629
+72	Pfarrbücherei Oberndorf	Raiffeisenstraße 17	Oberndorf am Lech	1696	3709	09090 3555	www.oberndorf-am-lech.de/gemeinde-oberndorf-am-lech/freizeit-und-kultur/bildung/buecherei
+66	Heimatmuseum			1710	3720		www.oberndorf-am-lech.de/gemeinde-oberndorf-am-lech/freizeit-und-kultur/tourismus-and-kultur/heimatmuseum
+52				1754	1948
+38,41,42	Sportgelände SV Donaumünster Erligshofen		Tapfheim	1769	2143
+29	Podologische Praxis			1810	3079
+86	Haus der Vereine	Bahnhofstraße 14	Asbach-Bäumenheim	1797	3088
+24	Krankengymnastik Bäumenheim	Bahnhofstraße 22	Asbach-Bäumenheim	1785	3090
+0,14	Medizinisches Versorgungszentrum für angewandte Diabetologie und Hausarztmedizin			1810	3119			Mo, Di, Do, Fr 8:00–18:00; Mi 8:00–13:00; Feiertag zu
+72	Bücherei Asbach-Bäumenheim	Rathausplatz 1	Asbach-Bäumenheim	1816	3144	0906 2969 26	webopac.winbiap.de/asbach-baeumenheim/index.aspx	Di–Fr 8:00–12:00, Mo 8:00–13:00, Di, Mi 14:00–16:00, Do 14:00–18:00; Feiertag zu
+38,47,35,44	TSV Bäumenheim			1816	3154
+0	Allgemeinarzt Petersenn	Gutenbergstraße 7		1844	3165
+37	Sauna im Schwimmbad			1842	3199
+60	VSG 1900 Asbach-Bäumenheim	Römerstraße 43	Asbach-Bäumenheim	1807	3220
+55	Golfclub Eggelstetten			1801	3468		sites.google.com/site/gceggelstetten
+35	Kampfsport Akademie Rain	Münchner Straße 35		1848	4203		kampfsport-akademie-rain.de
+1	Zahnarzt Sperber	Gartenstraße 51		1851	3170
+33	be your own hero gym	Josef-Dunau-Ring 12		1862	3180		www.beyourownherogym.de
+39	Bäumenheimer Stockfreunde	Asbacher Straße		1878	3322		baeumenheimer-stockfreunde.de
+46				1886	3323
+60	Königlich privilegierte Schützengesellschaft Rain am Lech gegr. 1610			1929	4029		schuetzen-rain.de	Di 18:00–22:00; Fr 18:00–22:00
+45				1943	4051
+39	ESV Rain	Fasanenweg 5	Rain	1936	4055		eisstockschuetzen-rain.de
+50				1941	4055
+41,53,48,40,44	TSV 1896 Rain	Donauwörther Straße 45	Rain	1946	4056		www.tsv1896rain.de
+45				1922	4073
+44				1922	4074
+44				1935	4074
+1	Dr. Christine Bock - Praxis für Zahnheilkunde	Hopfenstraße 4	Rain	1920	4131
+0	Dr. Kuprat	Oberes Eck 2	Rain	1894	4140	09090 1331	www.praxis-kuprat.de
+24	Reha-fit	Spitalgasse 10	Rain	1900	4141
+66	Heimatmuseum	Oberes Eck 3	Rain	1896	4145		rain.de/tourismus/kultur/museen	So 14:00–16:00
+40	Hallenbad Rain	Preußenallee 28	Rain	1941	4151		www.rain.de/index.php?id=0,178
+79	Freilichtbühne			1916	4151
+23	Ärztegemeinschaft Rain	Hauptstraße 46a	Rain	1903	4163		aerzterain.de
+66	Gebrüder-Lachner-Museum	Kirchplatz 7	Rain	1907	4165		rain.de/verwaltung-buerger/staedtische-betriebe/gebrueder-lachner-museum	So 14:00–16:00
+42	Rainer Tennisclub Rot-Weiß	Meisenweg 10	Rain	1892	4165		www.rainer-tennisclub.de
+0	Dr. Katharina Lindel	Hauptstraße 35	Rain	1900	4172		www.lindelpraxis.de
+46				1936	4179
+23	Gemeinschaftspraxis Dr.med. Pfrommer - Dr.med. Fischer - Dr.med. Höger			1890	4203	09090 3090	http://www.aerzte-rain.de
+72	Stadtbücherei			1903	4204	09090 9496960	opac.winbiap.net/rain/index.aspx	Di, Do 10:00–12:00, 15:00–18:00; Fr 15:00–18:00
+0	Dr. med. Luminita Jordache	Neuburger Straße 5	Rain	1908	4216
+1	Praxis für Zahnheilkunde Katharina Draxler	Neuburger Straße 2	Rain	1904	4217		www.zahnarzt-draxler-rain.de
+24	Physioprofis Rain	Tulpenweg 2	Rain	1910	4297
+33	Aktivita Premium Fitnessclub	Ostendstraße 3	Rain	1922	4375
+46				2001	2598
+38	Sportheim am Georg-Weber-Stadion			1951	4079
+38,41	Vereinsheim FC Staudheim			1966	4787
+1	Zahnarztpraxis Dr. Ingo Sperrer	Marktstraße 36	Bissingen	2135	1204
+67	Kesseltalblick			2051	1445
+41,38	SpVgg Brachstadt-Oppertshofen			2055	1813
+38,60	Schützengesellschaft Hubertus Riedlingen e.V.	Hauselbergstraße 26	Donauwörth	2073	2479	0906 240113	www.hubertus-riedlingen.de
+87	DEKRA			2058	2513
+33,34	skyfit-Premium Fit & Spa	Am Stillflecken 6	Donauwörth	2148	2590	0906 705 18 71	www.skyfit-premium.de	Mo–Fr 7:00–22:00; Sa, So 10:00–20:00
+33	Clever fit	Dr.-Friedrich-Drechsler-Straße 23	Donauwörth	2090	2608
+39	Beachvolleyball-Halle	Industriestraße 18	Donauwörth	2139	2682	0171 5254318	www.beachvolleyball-halle.de
+41	TKSV Donauwörth e.V.			2126	2875
+38,61	P.B.S.C Donauwörth	Schützenring 4a	Donauwörth	2134	2922		www.pbsc-donauwoerth.de
+38,60	Königlich privilegierte Schützengilde Donauwörth	Schützenring 14	Donauwörth	2120	2935		schuetzengilde-donauwoerth.de
+67	Blick auf Zusam-Mündung			2102	2957
+45				2076	3810
+60	Schützenverein "Frisch Auf" Feldheim			2114	4120
+56	Reiterhof Zoltingen			2218	183		www.reiterhofzoltingen.de
+56	Hof Kranichaue		Bissingen	2229	306		www.wanderreiten-donau-ries.de
+39	Wildbachstadion Hochstein			2187	987
+24	Das GANTZE Zentrum für Gesundheit			2195	1076		zfg-wertingen.de
+23	Dr. med. Sven Waltera	Johann-Hoesch-Straße 9	Bissingen	2176	1170
+23	Onkologiezentrum Donauwörth	Neudegger Allee 10	Donauwörth	2239	2520
+1,2		Neudegger Allee 12	Donauwörth	2242	2525
+22	Donau-Ries-Klinik	Neudegger Allee 6	Donauwörth	2247	2541	0906 7820	www.donkliniken.de
+44				2231	2571
+50				2233	2571
+49	KraxlStadl - DAV Kletterhalle Donauwörth	Neudegger Allee 3a	Donauwörth	2208	2589	0906 99997080	www.kletterhalle-don.de	Mo–Fr 16:00–22:00; Sa 14:00–21:00; So 10:00–21:00
+44				2204	2595
+45				2204	2596
+33	Platinum Fitnessclub			2202	2625
+57	Kanu Club Donauwörth			2242	2692
+1	Dr. Alexander Jung			2166	2709			Mo 8:00–17:30; Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–19:00; Fr 8:00–13:00
+45				2188	2725
+75	Orientalisches Tanzstudio "1001 Nacht"			2205	2774	0906 5280	http://www.bauchtanzstudio.de
+30,25,24	Physiotherapie & Naturheilpraxis	Hindenburgstraße 28	Donauwörth	2167	2782	0906 981 680 80	www.roethinger.com
+2	Daniel Zech - Kieferorthopädische Praxis			2158	2783			Mo 8:00–12:00, 13:00–18:00; Di–Do 8:00–12:00, 13:00–17:00
+66	Käthe-Kruse-Puppen-Museum	Pflegstraße 21A	Donauwörth	2214	2784		donauwoerth.de/kultur/museen/kaethe-kruse-puppen-museum
+78	Kunstfreunde Donauwörth	Kugelplatz 5	Donauwörth	2178	2786		www.kunstfreunde-donauwoerth.de
+30,25	Florian Neumann-Mangoldt	Hindenburgstraße 21	Donauwörth	2170	2786	090623450	http://neumann-mangoldt.de
+66	Heimatmuseum	Museumsplatz 2	Donauwörth	2174	2787
+79	Freilichtbühne am Mangoldfelsen			2208	2791
+77	Volkshochschule Donauwörth			2192	2792		www.vhs-don.de
+72	Stadtbibliothek Donauwörth	Reichsstraße 32	Donauwörth	2192	2793	0906789720	www.stadtbibliothek-donauwoerth.de
+1	Dr. H. J. Schneider - Zahnarzt			2157	2795			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+66	Haus der Stadtgeschichte			2174	2798
+73	Musikschule Donauwörth	Jennisgasse 8	Donauwörth	2227	2806	0906 23743	www.donauwoerth.de/rathaus/staedtische-betriebe/musikschule
+23	Dres. M. Döbler u. T. Hofer	Kapellstraße 8	Donauwörth	2176	2813	0906 5985
+35,33	Traditional Taekwondo Donau-Ries	Kapellstraße 27	Donauwörth	2164	2835		www.kampfsport-donauwoerth.de	Mo–Mi, Fr 18:30–19:30 offen 🥋, Do 19:45–20:30 offen 🥋, Sa, So 10:00–11:00 offen, Mo, Di, Fr 16:00–16:59 offen 🧒, Mo–Fr 17:00–18:00 offen 🧒, Feiertag offen 📜
+3	Praxis für Frauenheikunde			2164	2845			Mo–Fr 8:00–12:00; Mo 14:00–17:00; Di, Do 16:00–19:00
+23	Anästhesie			2164	2846		http://www.maximilium.de/index.php/anaesthesie-maximilium-donauwoerth.html
+26	Ergotherapie			2163	2846		www.ergotherapie-wollbold.de
+23	Maximilium	Kapellstraße 42	Donauwörth	2163	2847		http://www.maximilium.de
+23	Praxis für Kinder und Jugendmedizin			2162	2847		http://www.maximilium.de/index.php/kinderarzt-maximilium-donauwoerth.html
+30	Naturheilpraxis			2163	2849		www.naturheilpraxis-don.de
+8,19	Praxis für Orthopädie und Unfallchirurgie			2162	2849		maximilium-orthopaedie.de	Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–14:00; Feiertag zu
+1	Judith Langner			2162	2850		http://www.maximilium.de/index.php/zahnarzt-maximilium-donauwoerth.html
+46				2219	2860
+40	Freibad Donauwörth	Sternschanzenstraße	Donauwörth	2225	2865		www.donauwoerth.de/leben-in-donauwoerth/sport-und-freizeit/baeder/freibad-auf-dem-schellenberg
+44				2220	2868
+33	MOVE	Sternschanzenstraße 9	Donauwörth	2233	2873	0906 99994150	www.move-don.de
+60	Schützenheim	Parkstädter Straße 1	Donauwörth	2241	3107
+45				2187	4315
+38,53,48,41	Sportverein Wörnitzstein-Berg e. V.			2253	2234		www.sv-woernitzstein-berg.de
+67	Galgenberg			2334	2639
+38,60	Schützengesellschaft Adler Berg e.V.	Schwärzweg 15	Donauwörth	2304	2734		www.adler-berg.de
+26	Bleckmann	Andreas-Mayr-Straße 7	Donauwörth	2336	2888		www.bleckmann-parkstadt.de
+86	Mehrgenerationenhaus	Andreas-Mayr-Straße 3b	Donauwörth	2331	2898		mehrgenerationenhaus-donauwoerth.de
+45				2349	2908
+44				2349	2911
+42,82	Airbus Helicopters Sportgemeinschaft	Perchtoldsdorfer Straße 14	Donauwörth	2336	2947		http://www.eurocopter-sportgemeinschaft.de
+82	Vereinsheim	Perchtoldsdorfer Straße 14	Donauwörth	2337	2949	0906 999710	http://www.eurocopter-sportgemeinschaft.de
+67	SFG Stillberghof Tower			2300	3331
+67	Lechmündung			2350	4357
+1	Zahnarzt Carmen Kost	Andreas-Mayr-Straße 20	Donauwörth	2353	2900	09063568
+64	Wildgatter			2444	2908			Immer offen
+55	Golfclub Donauwörth Gut Lederstatt	Lederstatt 1	Donauwörth	2395	3021	0906 40 44	www.gc-donauwoerth.de
+56	Pferdeparadies Leberle		Donauwörth	2380	3062		http://www.pferdeparadies-leberle.de
+84	Angelverein Marxheim			2366	4425		angelverein-marxheim.com
+38,42	TC Marxheim 1976	Donaustraße 9	Marxheim	2363	4448
+38,60	Adler Marxheim	Pfalzstraße 4	Marxheim	2428	4453	09097410
+72	Gemeindebibliothek Marxheim	Pfalzstraße 2	Marxheim	2429	4456			Do 16:00–18:00
+38,41	SV Marxheim 1957	Donaustraße 7	Marxheim	2368	4459
+38,60	Schützengilde Bollstadt	An der Linde 11	Amerdingen	2550	2
+39	Turnhalle Ebermergen	Reisbachweg	Harburg (Schwaben)	2550	2096
+83	Obst- und Gartenbauverein Ebermergen			2549	2106
+56	Graf-Raisach-Hof	Graf-Reisach-Straße 31	Marxheim	2530	3903	09097 969831	graf-reisach-hof.de
+38,60	Stern Graisbach			2484	3967
+38,46	SV Marxheim - Abteilung Volleyball	Heinrichshöhe 5	Marxheim	2457	4461
+39	Turnhalle			2456	4461
+45	Spielfeld			2461	4464
+38,60	Hubertus Schweinspoint	Diepoldstraße 26	Marxheim	2536	4496
+41,42	SV Mauren 1967			2604	1588
+38	Vereinsheim	Am Reinberg 1	Harburg (Schwaben)	2604	1600
+39	Harburgring	Alemannenstraße 13	Harburg (Schwaben)	2631	2080
+46				2702	697
+41	TSV Mönchsdeggingen			2696	709
+67	Aussichtsplattform			2729	798
+0	Dr. Carmen und Erlend Nordmo			2730	2884
+1	Zahnarzt Dr. Bein	Stamser Straße 6	Kaisheim	2706	2926		zahn-bein.de
+23	Dr.Sünkel			2667	2951		www.xn--dr-snkel-95a.de
+0	Hausärztliche Gemeinschaftspraxis Kaisheim	Neuhofstraße 7	Kaisheim	2697	2953
+60	Schützenheim			2673	2961
+79	Kleinkunstbrauerei Thaddäus			2661	2968		http://www.kleinkunst-kaisheim.de
+45				2703	2981
+39	Sportverein Kaisheim	Schulstraße 16		2714	2990		http://www.sv-kaisheim.de/index.php
+66	Hinter Gittern	Abteistraße 4	Kaisheim	2674	2995	09099 999 274	www.kaisheim.de/index.php?id=446	Zu bis auf weiteres geschlossen
+39	TC Kaisheim			2720	3004		http://tckaisheim.de
+67	Riesblick			2829	1649
+45				2835	1934
+41,48,42,44	TSV Harburg			2836	1938		tsv-harburg.de
+39	Alte Turnhalle			2849	1944
+39	Mehrzweckhalle Harburg	Grasstraße 23	Harburg (Schwaben)	2843	1949
+46				2831	1956
+39	TSV Harburg			2830	1971
+60	Schießhaus	Schießhausstraße 19	Harburg (Schwaben)	2845	2013
+38,60	Tell Gunzenheim e.V.	Maximilian-Straßer-Straße 44		2814	2634
+1	Zahnarztpraxis Buchdorf	Albert-Proeller-Straße 13	Buchdorf	2841	3092	09099 5504900	zahnarztpraxis-ortner.de/buchdorf	Mo 7:30–12:00, 14:00–17:30; Di, Do 7:30–18:30; Mi 7:30–19:00; Fr 7:30–13:00
+86	Pfarr- und Jugendheim	Kirchgasse 1	Buchdorf	2839	3262
+42	TC Buchdorf			2810	3266
+60	Adler-Schützen Buchdorf/Baierfeld	Hauptstraße 96	Buchdorf	2823	3322
+41,48	FSV Buchdorf			2805	3459
+38,60	Treffsicher Gansheim	Gansinger Platz 3	Marxheim	2822	4534
+38	Vereinsheim	Am Steinberg 22	Marxheim	2816	4576
+41	FC Marxheim/Gansheim			2814	4584
+67	Kreuzberg			2858	997
+41,42	SV Großsorheim			2883	1327
+60	Schützenheim			2902	1420
+72	Stadtbücherei	Am Bogen 4	Harburg (Schwaben)	2866	1888	09080 9699 45	webopac.winbiap.de/harburg/index.aspx	Mo zu; Di 15:00–18:00; Mi zu; Do 15:00–19:00; Fr 14:00–17:00; Sa 10:00–12:00
+57	Lamm Bootsverleih			2868	1898
+23	Gemeinschaftspraxis HARBURG	Grasstraße 1	Harburg (Schwaben)	2862	1922	09080 923700	praxis-harburg.de	Mo 7:00–18:00; Di 7:00–19:00; Mi 7:00–13:00; Do 7:00–18:00; Fr 7:00–14:00
+41	SpVgg Daiting			2922	4119
+45				3049	989
+67	Rollenberg			3042	1459
+41	Hoppinger SV			3012	1511
+41	SV Mündling			2971	2425
+40	Schmähinger Weiher			3065	83
+38,60	Edelweiß Heroldingen			3127	1455
+68	Fischereigrenze: Fischereiverein Wemding			3081	1457
+39	BC Blossenau			3079	4396
+72	Pfarr- und Familienbücherei Reimlingen			3169	156		reimlingen.de/buecherei/	So 10:45–11:30; Mi 16:00–17:00
+42	TC Tagmersheim			3182	4632
+41	SV Tagmersheim			3179	4655
+38	Sportheim SV Tagmersheim	Jakobusweg 1	Tagmersheim	3178	4661
+46				3184	4661
+40	Freibad Tagmersheim			3185	4670
+86	Bauwagen Tagmersheim	Andreas-Wünsch-Straße 991	Tagmersheim	3172	4695		www.instagram.com/bauwagen_damascha
+38,60,61	Hubertus Tagmersheim			3217	4711	0151 52332031	hubertus-tagmersheim.de
+72	Gemeindebücherei			3218	4723			Di 17:30–19:00; Fr 17:30–19:00
+38,60	Heideschützen Bühl im Ries	Raiffeisenweg 2	Alerheim	3346	1603
+42	Tennisheim	Jurastraße 5		3289	2098
+46				3315	2120
+45				3284	2608
+41,48,35	Sportanlage "Am Mandele" Monheim	Kölburger Straße 34	Monheim	3320	3526
+40,37	Kraterbad	Anton-Jaumann-Industriepark 6b	Nördlingen	3398	16		www.noerdlingen.de/kultur-und-freizeit/baeder/neubau-hallenbad-im-rieser-sportpark
+42	Tennishalle	Anton-Jaumann-Industriepark 6a	Nördlingen	3404	21
+50				3416	30
+45				3392	33
+45				3394	53
+45	An der Lach			3444	116
+38	Sportheim	Am Sportheim 2	Nördlingen	3410	576
+38,41,48	SV Grosselfingen	Am Sportheim 2	Nördlingen	3409	576
+45				3428	1150
+38,60	Schützengesellschaft 1900 Alerheim	Raiffeisenstraße 10	Alerheim	3429	1167
+39	FSV Flotzheim			3396	3284
+0	Dr. med. Reyes-Gollub	Donauwörther Straße 60	Monheim	3380	3463
+46				3355	3523
+40	Freibad Monheim			3358	3524		www.monheim-bayern.de/freizeit/a-z/freibad_monheim-2294/
+44				3363	3525
+1	Dr Olaf Noack	Marktplatz 2	Monheim	3417	3561
+1	Dr. Susann Blankenburg	Marktplatz 12	Monheim	3423	3567
+86	Kreuzwirt - Haus der Kultur			3431	3569		www.monheim-bayern.de/sehenswertes/kreuzwirt-haus_der_kultur-24840/
+1	Dr. Uwe Kaspar, Dr. Ernst Eckerlein	Treuchtlinger Straße 4	Monheim	3434	3574
+72	Pfarr- und Stadtbücherei Monheim			3424	3575			Do 16:30–18:30; So 10:45–11:45
+39	Motocross Strecke			3418	4228		www.moto-warching.de
+23	Dr. Michael Fuckel	Wemdinger Straße 10	Nördlingen	3538	11	09081 3564	praxis-fuckel.de
+39	Schillerhalle	Schillerstraße 5	Nördlingen	3530	91
+46				3504	1133
+39	Sportgemeinschaft 1949 Alerheim e.V.			3507	1141
+38,41	SG Alerheim			3505	1152
+38	Sportheim	Hauptstraße 85	Alerheim	3504	1152
+40	Gosheimer Weiher			3468	2036
+51,50				3470	3514
+40	Jurabad Monheim			3457	3523		www.monheim-bayern.de/freizeit/a-z/jurabad_monheim-1427/
+39	VS Monheim			3454	3546
+72	Pfarr- und Gemeindebücherei	Badgasse 8	Rögling	3479	4481		http://www.roegling.de/Die-Buecherei-2-2.html
+60	Schützenheim	Raiffeisenstraße 24	Deiningen	3558	698
+83	Gartenbauverein Deiningen	Gottfried-Jakob-Straße 11	Deiningen	3622	704
+44				3633	728
+46				3632	749
+39	SpVgg Deiningen			3625	754
+50				3619	765
+56	Reitstall Petra	Oettinger Straße 10	Nördlingen	3662	70		reitstall-petra.eu
+87	Motorradclub Nördlingen	Ortsstraße 4	Nördlingen	3711	379		http://www.mc-noerdlingen.de
+67	Vogelbeobachtungsturm			3727	1739
+39	Tennessee Walking Horses			3660	2102
+1	Zahnärzteteam Wemding	Bahnhofstraße 45	Wemding	3727	2117	09092 966107	www.zahnaerzteteam-wemding.de
+50	Skaterplatz			3717	2163
+0	Dr. Jakob Berger			3731	2181
+66	KunstMuseum Donau-Ries			3705	2183		http://kunstmuseum-donauries.de
+24	4D	Ernst-Steinacker-Straße 1 RG	Wemding	3703	2189	09092 9665200	4dphysiotherapie.com
+0	Dr. Ehrmann	Langgasse 3	Wemding	3735	2233
+1	Dr. Arendt	Marktplatz 10	Wemding	3744	2235
+0	Dr. Eberhardt	Marktplatz 12	Wemding	3748	2237
+1	Dr Klug & Kollegen			3740	2244
+72	Stadtbücherei			3750	2251		www.wemding.de/freizeit/a-z/stadtbuecherei_wemding-10171/
+24	PHYSIOFit			3692	2258
+30	Eireiner			3728	2272
+45	Streetball			3720	2329
+60	Vereinigte Schützengesellschaft 1849 e.V. Wemding	Sankt-Sebastian-Straße 26	Wemding	3727	2385
+56	Doubleheart-Ranch	Monheimer Straße 1f	Otting	3705	2989	09092 9665666	http://doubleheart-ranch.de
+39	SpVgg Löpsingen 1947 e.V.			3775	293
+39	SV Holzkirchen			3798	1206
+67	Vogelbeobachtungsturm			3776	1669
+67	Vogelbeobachtungsturm			3784	1731
+64	Wildgehege			3807	2054
+1	Günter Kaisler			3755	2191
+67	Platte			3840	2209
+39	Stadthalle Wemding			3784	2219
+23	Dr. med Angela Lilla			3752	2225	09092 4069796	praxisdrlilla.de	Mo–Do 8:00–12:00
+23	Began Maruf			3756	2250		www.praxismaruf.de
+30	Monika Grimm			3755	2250
+66	Heimatmuseum			3750	2250		www.wemding.de/sehenswertes/heimatmuseum-798/
+82	Minicar Wemding			3818	2267
+56	Reit- und Fahrverein Wemding e.V.			3844	2296		www.reitvereinwemding.de
+67	Schöne Aussicht			3765	2314
+46				3833	2366
+40	Naturbad Waldsee			3835	2372
+65	Hobbysteinbruch Solnhofen			3846	4892		www.naturpark-altmuehltal.de/freizeit/a-z/hobby-steinbruch_solnhofen-19262/	30. März–2. Nov: 10:00–17:00
+67	Hessenbühl			3908	2053
+46				3922	4164
+40	Freibad Langenaltheim			3927	4171	09145 6969	www.langenaltheim.de/index.php/freibad.html
+39	Sportpark Steinbrunnen			3927	4191		www.langenaltheim.de/index.php/sportpark-steinbrunnen.html
+39	Mehrzweckhalle			3933	4309
+26	Ergotherapie Straßner		Langenaltheim	3943	4319	0151 28806374	www.ergo-strassner.de
+23	Dr. med. B. Rehn			3942	4376
+39	Offroadpark Langenaltheim	Untere Haardt 4	Langenaltheim	3914	4670	091458394612	www.offroadpark-langenaltheim.com
+67	Solafelsen			3924	4879
+57	kanuuh			3937	4903	08421 2110	www.kanuuh.de
+34,33	Happy Elefant			3929	4907
+0	Allgemeinarzt Dr. Gedon			3924	4911
+1	Zahnarztpraxis Dr. Korf			3924	4911
+66	Bürgermeister-Müller-Museum			3920	4924	09145 832030	www.museum-solnhofen.de	Mo–So 9:00–17:00
+57	Lemming Tours			3915	4998
+39	SV Wechingen 1970			3968	1167
+39	TSV Wolferstadt			4019	2718
+67	Langenaltheim-Blick			3983	4542
+39	RC Fun Club		Langenaltheim	3976	4616	09145 83 94 612	www.offroadpark-langenaltheim.com
+44				3980	4909
+60	Schützenheim			3953	4956
+39	Solahalle			3956	4956
+67	Panoramablick			4069	4969
+41	FC Maihingen			4246	28
+40	Lauber Baggersee			4155	1705
+60	Rohrachtal Polsingen e.V.			4219	1929
+39	SC Polsingen			4157	1970
+40,68	Bad			4164	2182
+57	Bootsverleih "Zur Zimmerer Mühle"	Zimmern 15	Pappenheim	4240	4869	09143 432	www.bootsverleih-zimmern.de
+67	Hollerstein			4232	4899
+87	Fischerstadl			4319	1078
+39	Sportverein Megesheim 1948 e.V.			4337	1497		www.sv-megesheim.de
+41	SV Döckingen 1958			4344	2661		www.doeckingen.de
+49	Boulderbronn Rules			4272	3741
+44				4298	4698
+40	Freibad Pappenheim			4289	4705		http://stadtwerke.pappenheim.de/freibad-pappenheim/
+66	Historisches Museum			4326	4707
+42	TC Pappenheim			4301	4711
+46				4288	4711
+66	Natur- und Jagdmuseum			4335	4713
+67	Bergfried			4328	4714
+86	K14 Haus der Bürger	Klosterstraße 14	Pappenheim	4346	4727		http://pappenheim.info/Kunst-und-Kulturverein.2308.0.html
+66	Städtische Galerie	Stadtmühle 1	Pappenheim	4348	4727		pappenheim.de/tourismus/veranstaltungen/veranstaltungsorte-museen/staedtische-galerie/
+41	TSG Pappenheim			4294	4729
+86	Europäisches Haus			4346	4743	09143 60661	http://ehp.pappenheim.eu	Mo–Fr 9:00–15:00; Sa 9:00–12:00
+67	Drei Linden			4272	4756
+84	Evangelische Landjugend in Bayern			4311	4771		www.elj.de
+57	Bootsverleih Altmühl	Beckstraße 34	Pappenheim	4343	4814	09143 837834	http://www.bootsverleih-altmuehl.de
+67	Zimmerer Berg			4262	4897
+56	Rieser Reiterverein e.V.	Sportpark Weißes Kreuz 2	Oettingen i.Bay.	4408	861		www.rieser-reiterverein.de
+39	TSV Oettingen			4422	887		www.tsv-oettingen.de
+48	Schulsportanlage			4524	990
+46				4523	999
+86	JZKraftwerk	Bahnhofstraße 11a	Oettingen i.Bay.	4471	1018
+3	Dr. Heger	Schäfflergasse 1	Oettingen i.Bay.	4519	1031
+1,2	Dr. med Isa Cascorbi			4506	1032
+72	Stadtbibliothek Oettingen	Schloßstraße 50	Oettingen i.Bay.	4514	1032			Mo 14:00–19:00; Mi 10:00–14:00; Do 16:00–18:00; Fr 14:00–18:00
+24	Physiotherapie Gunzenhauser Bauer	Schloßstraße 16	Oettingen i.Bay.	4532	1040	09082 4502
+23	Praxis am Schloss			4541	1044
+77	VHS Oettingen	Schloßstraße 5	Oettingen i.Bay.	4540	1048
+1	Dr. med. M. Herrguth			4525	1049
+23	Dr. med.Jan Vitkowsky			4531	1052
+23	Dr. Cornelia Vitkovsky			4532	1055
+73	Gitarrenschule Michael Walter			4515	1057
+66	Heimatmuseum	Hofgasse 14	Oettingen i.Bay.	4525	1063	09082 2315	www.heimatmuseum-oettingen.de	Mi–So 14:00–17:00
+0	Allgemeinarztpraxis A-Z	Oettinger Straße 7	Treuchtlingen	4546	4072	09142 2575	http://www.allgemeinarztpraxis-auktor-zapf.de	Mo 7:30–18:00, Di 8:00–15:00, Mi 7:30–18:00; Do 7:30–12:00, 15:00–18:00; Fr 7:30–15:00
+33	Therapiezentrum Flisar			4479	4082
+24	Therapiezentrum Flisar Sport	Augsburger Straße 25		4478	4082		http://tz-flisar.de
+80	Central Filmtheater	Goethestraße 9	Treuchtlingen	4546	4086		kino-treuchtlingen.de/kino/home/city230
+72	Stadtbibliothek			4548	4103			Di 14:00–19:00; Mi, Sa 10:00–13:00; Do, Fr 14:00–18:00
+50	Skateboardanlage			4515	4108
+46				4544	4168
+42	Tennisclub ESV Treuchtlingen			4546	4170
+39	Bezirkssportanlage	Am Brühl	Treuchtlingen	4531	4175
+45				4528	4184
+39	TSV Dietfurt	Sommerhausstraße 56	Treuchtlingen	4469	4393		www.tsvdietfurt-mfr.de
+60	Schützenverein Almenrausch			4638	23
+22	Donau-Ries-Klinikum Oettingen	Kellerstraße 15	Oettingen i.Bay.	4564	974	09082 79 0	www.donkliniken.de
+66	Orgelbaumuseum Steinmayer	Georg-Friedrich-Steinmeyer-Straße 3	Oettingen i.Bay.	4555	1042		http://www.orgelbaumuseum-steinmeyer.de
+64	Wildgehege			4587	1105
+68	Wörnitz Flussfreibad			4605	1122		www.oettingen.de/oettingen-erleben/aktiv-erleben-und-erkunden/woernitz-flussfreibad
+46				4643	2193
+39	BMW Enduropark Hechlingen			4573	2308
+64	Damwildgehege			4551	3948
+67	Burgturm			4569	4027
+23	Dr. Hauck & Dr. Specht			4574	4045		http://www.specht-hauck.de
+78	Kulturzentrum Forsthaus	Am Schloßberg 1	Treuchtlingen	4557	4051	09142 960060	www.tourismus-treuchtlingen.de
+24	Therapiezentrum Flisar	Bahnhofstraße 55		4598	4085	09142 9757231	http://tz-flisar.de
+27	Praxis für Logopädie Margarita Schlegel	Bahnhofstraße 55	Treuchtlingen	4597	4085		logopaedie-schlegel.de
+24	Christine Kutschera - Krankengymnastik	Bahnhofstraße 8	Treuchtlingen	4556	4089			Nach Vereinbarung
+23	Dr. Löwer u. Dr. Löwer-Lindner			4556	4089			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–18:00
+4	Kinderarzt Huhn			4559	4097
+1	Matthias Speißer - Zahnarzt	Hauptstraße 12	Treuchtlingen	4551	4100
+3	Gynekologische Praxis			4551	4100
+23	Ärztehaus			4552	4101
+0	Dr.Dzafic - Hausarzt			4550	4102
+6	Dr. Petra Sulla - Augenärztin	Hauptstraße 14	Treuchtlingen	4551	4102			Mo–Do 8:00–18:00
+31	Ursula Kunder - Massagepraxis			4552	4103
+7	Dr. Elisabeth Stützer - HNO	Hauptstraße 18	Treuchtlingen	4552	4104
+45				4601	4115
+66	Aurnhammer-Sammlung	Heinrich-Aurnhammer-Straße 3	Treuchtlingen	4561	4115
+65	Miniaturland Treuchtlingen			4574	4121	091 43 83 78 51	www.miniaturland-treuchtlingen.de	Di–So 13:00–17:30
+66	Museum Treuchtlingen	Heinrich-Aurnhammer-Straße 8	Treuchtlingen	4561	4122
+39	Turnhalle			4600	4124
+45				4605	4126
+46				4587	4149
+40	Altmühltherme			4570	4154	09142 96020	www.altmuehltherme.de	Sa, So, Mo, Feiertag 9:00–20:00; Di, Mi, Do 9:00–21:00; Fr 9:00–22:00
+54	Minigolf			4590	4162
+42	Tennishalle			4586	4163
+40	Kneipp'sches Wassertretbecken			4621	4172			Immer offen
+23	DOKTORES Löw	Weißenburger Straße 7c	Treuchtlingen	4571	4173	09142 8624	www.praxis-loew-treuchtlingen.de	Mo–Fr 8:00–12:00, 15:00–18:00; Di 15:00–17:00; Do 15:00–19:00
+64	Hirschgehege			4649	4202
+44				4639	4846
+57	Bootsverleih Gruber			4638	4849	09149 1271	http://www.bootsverleih-gruber.de
+38	Vereinsheim	Am Sportplatz 1	Ehingen a.Ries	4692	538	09082 911809
+57	Bootsverleih			4654	2203
+44				4661	2204
+39	SV Auernheim			4690	3069
+67	Hohe Fichte / Keltenwall datiert 500vChr.			4731	3810
+39	SV Schambach			4713	4501
+56	Paddock Paradise Pappenheim	Geislohe 42	Pappenheim	4655	4921
+39	SV Wettelsheim			4779	3706
+66	Ortssammlung Wettelsheim	An der Rohrach 39	Treuchtlingen	4802	3857
+39	VfL Treuchtlingen	Bubenheimer Straße 65	Treuchtlingen	4814	4123		www.vfl-treuchtlingen.de
+66	Karlsgrabenausstellung	Karlsgrabenstraße 7	Treuchtlingen	4828	4201	09142 8617	www.tourismus-treuchtlingen.de/poi/karlsgrabenausstellung_und_fos-1807/	Mi–So 14:00–17:00; Mo, Di zu
+32	Birgit Landwehr		Auhausen	4912	1063	09082 911747	www.hebammenpraxis-landwehr.de
+67	Bubenheimer Berg			4894	3996
+38,39	1. FC Dettenheim	Rezatstraße 33	Weißenburg in Bayern	4879	4412

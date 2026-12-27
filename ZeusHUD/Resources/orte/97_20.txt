@@ -1,0 +1,1179 @@
+66	Heimatstube			7	215
+32	hebammenpraxisLUNA	Karlstraße 45	Langenau	5	1162	07345 8913274	www.hebammenpraxisluna.de
+8	Praxis für Orthopädie	Karlstraße 45	Langenau	7	1162	07345 913494	www.gesundheitszentrum-langenau.de/de/Gesundheitszentrum-Langenau/Kompetenzen/Orthopaedie
+27	Logopädie Carolin Huss in Langenau	Karlstraße 45	Langenau	1	1162	07345 235718	www.logopaedie-huss.de
+0,3	Medizinisches Versorgungszentrum	Karlstraße 45	Langenau	2	1162	07345 891 3500	www.mvz-langenau.de
+22	Gesundheitszentrum Langenau	Karlstraße 45		3	1166
+33	Fitness- und Gesundheitsstudio Cardio Plus	Karlstraße 45	Langenau	2	1166			Mo–Mi 8:30–13:00; Do 8:30–13:00, 14:00–18:00; Fr 8:30–13:00
+1	Zahnarztpraxis Dr. med. dent. Harald Remsch			5	1166		www.zahnarztpraxis-remsch.de
+44				12	1202
+50				11	1204
+45				11	1209
+86	Jugendtreff	Karlstraße 31	Langenau	16	1210		www.jugendzentrum-langenau.de/jugendtreff/
+24	Physiotherapie Gröner	Lange Straße 15	Langenau	11	1217	07345 21548	http://www.stadtgarten-langenau.de
+1	Gemeinschaftspraxis Dr. Sabine Musati und Michael Nowak	Burghof 8		6	1238
+24	B. Stork Physiotherapie			19	1249
+38,57	Wassersportclub Langenau e. V.			2	1250		www.wsc-langenau.de
+44				47	1252
+40	nauBad Hallenbad	Wörthstraße 16	Langenau	4	1273	07345 933630	www.naubad.de
+37	nauBad Sauna			4	1274		www.naubad.de/sauna-wellness
+46				1	1279
+0,10	Gemeinschaftspraxis Braun, Großhans-Braun			18	1279	07345919510
+24,25,0	Praxis Bollinger - Physikalische Therapie	Wörthstraße 25	Langenau	4	1284	07345 7169	www.osteopathie-bollinger.de
+33	LEXFIT	In den Lindeschen 6	Langenau	3	1303	07345 9287711	lex-fit.com	Mo–Fr 6:00–23:00; Sa, So, Feiertag 8:00–20:00
+56	Kutschfahrten Familie Nieß			19	1305		niess-langenau.de
+66	Erlebniswelt Grundwasser			19	1723		www.lw-online.de/service/besichtigungen
+56	Reitsportanlage Schönauhof	Äussere Offinger Strasse 8a	Gundelfingen	44	3603		http://www.sportpferdebayern.de
+39	Auwald Sportzentrum	Hygstetter Straße	Gundremmingen	22	3950
+66	Museum			5	4041
+39	Sportgelände SV Aislingen	Sandgraben 8	Aislingen	39	4608
+39	SSV Glött			43	4779
+60	Schützenverein Bernstadt	Eichenberg 2	Bernstadt	95	219
+56	Pferdehof Henseler			100	984
+38,60	Schützenverein Zimmerstutzengesellschaft Langenau			95	1031		schuetzen-langenau.de
+56	Pferdehof Mack			90	1046		http://pferdehof-mack.de
+56	Bewegungsstall Unseld			74	1481		www.bewegungsstall-unseld.de
+45				53	4771
+67	Beobachtungsturm Sophienried			163	3111
+44				221	3643
+86	Bürgerhaus Nerenstetten			299	984
+60	Schützenheim	Hinter dem Berg 1	Niederstotzingen	266	2272
+39	FC Neenstetten	Ulmer Straße 32	Neenstetten	396	169	07340 9761	www.fc-neenstetten.de
+63	MSV Langenau			413	1125
+30	Heilpraxis Kathrin Kretz			373	2231	0155 61957151	heilpraxis-kretz.de	Mo 8:00–18:00; Di 16:30–18:00; Mi, Do 15:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Krechlack & Träger			408	2317
+6	Augenzentrum Eckert			407	2317
+1	Weeber			408	2318
+32	Hebammenpraxis Kugelrund	Im Städtle 7	Niederstotzingen	416	2332		http://hebammenpraxis-kugelrund.com
+27	Logopädie Carolin Huss in Niederstotzingen	Große Gasse 23	Niederstotzingen	399	2359	07325 504 97 10	www.logopaedie-huss.de
+46				441	2383
+51	Pumptrack			415	2386			9:00–12:00, 13:00–20:00
+39	Turn- und Sporthalle	Bergstraße 21	Niederstotzingen	427	2387
+56	Reitsportzentrum Weidezaunprofi	Industriestraße 31	Gundelfingen an der Donau	387	3703	09073 3948	www.weidezaunprofi.de
+56	Pferdehof Stetten			505	2015	01749541255	pferdehof-stetten.wigall.com
+44				524	2060
+87	Die Württemberger Ritter			522	2067		www.wuerttembergerritter.de
+67	Alpenblick			535	2740
+39	Hermann-Eberhard-Halle	Neustraße 26	Sontheim an der Brenz	538	2857
+39	Gemeindehalle	Neustraße 28	Sontheim an der Brenz	539	2867
+24	Corpus Physio	Hauptstraße 40	Sontheim an der Brenz	530	2888	07325 4792	corpusphysio.de	Mo–Do 8:00–12:00, 14:00–20:00; Fr 8:00–12:00; Feiertag zu
+87	Türkisch Islamischer Kulturverein Sontheim e. V.			531	2963	07325 92 17 95
+38,41,42,43,48,75	VfB Bächingen e.V.	Medlinger Straße 4	Bächingen an der Brenz	489	3116		www.vfb-baechingen.de
+83	Verein für Gartenbau, Heimat und Umwelt			482	3139
+66	mooseum	Schloßstraße 7	Bächingen an der Brenz	478	3140		www.mooseum.net
+36				490	3253
+85	Schäferhunde-Verein Gundelfingen		Gundelfingen a.d.Donau	548	3493
+66	Automuseum Gundelfingen			469	3527
+50	Skaterplatz Obere Vorstadt			482	3598
+4	Kinderarztpraxis Dr. Dietmar Rupprecht,Priv. Doz. Dr. Karsten Stahnke, Dr. M. A. …	Schäfstraße 13	Gundelfingen a.d.Donau	536	3639		http://www.kinderaerzte-dillingen.de	Mo 9:00–12:00, 14:00–17:00; Di 9:00–12:00, 14:00–17:00; Mi 9:00–12:00; Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00, 13:00–15:00
+23	Dr. Geyer			541	3666
+1	Dr. Christina Wenger	Hauptstraße 25	Gundelfingen a.d.Donau	532	3678		http://www.zahnarzt-wenger.de
+66	Sudetendeutsche Heimatstube			533	3679
+23	Praxis Klinik	Professor-Bamann-Straße 3b	Gundelfingen a.d.Donau	527	3693
+1	Zahnmedizinsches Zentrum Gundelfingen	Professor-Bamann-Straße 3	Gundelfingen a.d.Donau	527	3697		www.zmz-gundelfingen.de
+24	Birgit Müller		Gundelfingen a.d.Donau	519	3702			Di, Do 9:00–19:00; Mo, Mi 7:00–16:00; Feiertag 7:00–13:00
+0	Dr. med. Hollein			530	3710			Mo 8:00–11:00, 16:00–19:00; Di 14:00–16:00; Mi 9:00–11:00; Do 8:00–11:00, 16:00–18:00; Fr 9:00–11:00
+40	Hallenbad Gundelfingen	Schlachteggstraße 2	Gundelfingen a.d.Donau	516	3720
+39	Brenzhalle	Auf der Insel	Gundelfingen a.d.Donau	509	3746
+45				516	3771
+36				567	2005
+38,60	Zimmerstutzenverein 1913 e.V.	Am Schinderhau 1	Sontheim an der Brenz	600	2762		http://www.zv-sontheim.de
+24	Kinder-Physio Pürckhauer &Kuch			569	2863	07325 922766	physio-puerckhauer-kuch.de
+72	Ortsbücherei	Brenzer Straße 25	Sontheim an der Brenz	582	2889			Di, Do, Fr 15:00–18:00; Mi 14:00–16:00; Sa 10:00–12:00; Feiertag zu
+0	Hausarztpraxis Sontheim	Brenzer Straße 29	Sontheim an der Brenz	584	2895	07325 4750	http://www.haps-klinikum.de	Mo, Di 8:00–12:30, 13:30–18:00; Mi 8:00–12:30, 13:30–17:00; Do 8:00–12:30, 13:30–19:30; Fr 8:00–12:30, 13:30–15:00; Feiertag zu
+66	Heimatmuseum			615	2932			Mai–Okt So, Feiertag 13:00–17:00
+74	Spielmannszug & Fanfarenzug TV Gundelfingen	Auweg 8	Gundelfingen an der Donau	569	3645		www.spielmannszug-gundelfingen.de
+39	Maxgarten			557	3661
+36				553	3664
+10		Spitalgarten 22	Gundelfingen an der Donau	569	3692
+53	Kegelbahn			628	4165
+74	Bürgerwehrspielmannszug			647	4176
+40	Kreishallenbad	Friedrich-Ebert-Straße 12	Lauingen (Donau)	628	4196	09072 6566	www.landkreis-dillingen.de/index.php?id=288,102	Mo 20:00–21:00; Di, Fr 17:30–21:00; Mi 16:30–21:00; Do 16:00–21:00; Sa 14:00–17:30; So, Feiertag 9:00–12:00 Mitte September bis Ende Mai
+56	Leonhardi Reit- und Fahrverein			602	4351		www.reitverein-lauingen.de
+86	Bauwagen der Dorfjugend			736	1691
+41	Sportverein Bissingen e.V.	Reuendorfer Weg	Herbrechtingen	688	1796		www.sv-bissingen.de
+38,60	Schützengesellschaft Brenz 1910 e.V.	Eschenweg 40	Sontheim an der Brenz	696	2881		http://sg-brenz.de
+46				666	2906
+45				660	2908
+53	Kegelbahn SKV Giengen	Turnstraße 31	Sontheim an der Brenz	661	2916
+39	Brenzer Turnhalle	Turnstraße 31	Sontheim an der Brenz	660	2917		tv-brenz.de	Nach Vereinbarung
+66	Deutz-Fahr Museum		Lauingen (Donau)	737	4181			Mo–Fr 9:00–17:00; Feiertag zu
+79	Stadeltheater	Wittelsbacherplatz 5	Lauingen (Donau)	731	4283		www.stadeltheater.de
+66	Lauinger Heimathaus			693	4289
+4	Dr. med. Lothar Károlyi - Kinder- und Jugendmedizin	Schulstraße 2	Lauingen (Donau)	695	4297
+4	Dr. med. Andreas Fauser - Kinder- und Jugendmedizin	Schulstraße 2	Lauingen (Donau)	695	4297
+1	Dr. med. dent. Gerhard Frieß	Greifenstraße 5	Lauingen (Donau)	696	4303
+66	Älteste Faßanstalt in Bayern			683	4312
+33	La Vida			729	4340
+1	Zahnarztpraxis Zweigardt	Dillinger Straße 6	Lauingen (Donau)	727	4341
+42	TC Lauingen	Segrépromenade 9	Lauingen (Donau)	709	4370		www.tennisclub-lauingen.de
+46				688	4459
+46				653	4480
+44				654	4482
+44				655	4507
+22	Kreiskrankenhaus St. Elisabeth			747	4797
+51	Dirtpark			745	4897
+50				748	4901
+48,41	SSV Dillingen			740	4913		http://www.ssv-dillingen.com
+45				743	4922
+46				696	4969
+40	Eichwaldbad	Oblatenweg 10	Dillingen an der Donau	687	4971
+46				690	4983
+38,60	Schützenverein Altheim (Alb) e.V.	Markt 4		848	199		schuetzenverein-altheim.de
+66	Höhlenschauland	Lonetalstraße 62	Giengen an der Brenz	849	2073			Apr–Okt 10:30–16:30
+67	Kagstein			842	2141
+67	Kaltenburgblick			846	2281
+66	Alte Mühle Burgberg			790	2327		http://www.muehlenverein-burgberg.de
+39	SC Hausen			787	4679
+39	TC Hausen	Hausener Straße 9	Dillingen a.d.Donau	788	4689		www.tc-hausen.de
+33	Reichert	Johannes-Scheiffele-Straße	Dillingen a.d.Donau	778	4730
+33	Clever fit			780	4744
+24	Krankengymnastik Annette Strobel			760	4797
+42	TC Dillingen			753	4821
+40	Städtisches Hallenbad	Ziegelstraße 10	Dillingen a.d.Donau	784	4864	09071 703701	www.dillingen-donau.de/index.php?id=165	Di, Do 17:00–21:00; Mi 15:00–21:00; Fr 6:30–7:45, 17:00–21:00; Sa 14:00–18:00; So 9:00–16:00 Mitte September bis Mitte Mai
+39	Sportplatz des Johann-Michael-Sailer-Gymnasiums			751	4868
+46				754	4876
+1	Wittmann Hans			759	4877
+78	Chil! Regens Wagner Tagesstätten			767	4892
+38,60	Sportschützengesellschaft 1827 Dillingen			752	4908
+66	Naturhistorisches Museum			777	4912
+10	Facharzt für innere Krankheiten Dr. med. Manfred Ortolf, Prof. Dr. Heinrich Kuen			790	4912
+72	Studienbibliothek	Kardinal-von-Waldburg-Straße 51	Dillingen an der Donau	768	4912
+73	Städtische Musikschule Dillingen			763	4917	09071 54 650	www.dillingen-donau.de/bildung/bildungseinrichtungen/staedtische-musikschule/standort-anfahrt
+78	Kulturzentrum Colleg	Benediktinergasse 5	Dillingen an der Donau	761	4917		www.dillingen-donau.de/index.php?id=119
+72	Stadtbücherei			762	4917	09071 586310	www.stadtbuecherei-dlg.de
+0,17	Dr. Baamann, Dr Braun, Allgemeinärzte Dr.Schaudig Urologe		Dillingen an der Donau	768	4919
+6	Augenallianz-Zentrum			810	4924
+79	Stadtsaal am Kolpingplatz	Regens-Wagner-Straße 9	Dillingen an der Donau	792	4927
+8	Orthopädie Dres. med. Beck, Deml, Kunschke	Gabelsbergerstraße 7	Dillingen an der Donau	799	4928			Termin nach Vereinbarung
+1	Dr. Martin Weiss	Hafenmarkt	Dillingen an der Donau	766	4930
+24,25	Praxis für Physiologische Therapie Dr. Wolfgang Gärtner			761	4931		www.osteopathie-gaertner.de
+66	Stadt- und Hochstiftmuseum			764	4935		www.historischer-verein-dillingen.de/museum/museum.htm
+23	Gesundheitsdienste-Center			799	4948
+1	Zahnarzt Thomas Wolf	Königstraße 19	Dillingen an der Donau	775	4949
+15,17	Neurologische Praxis Dr. med. Stephan Gierer & Dr. med. Stephanie			772	4949
+0	Allgemeinmediziner Dres. Alexander Zaune und Kristina Schoger			771	4949
+66	Zeugnisse klösterlichen Lebens			779	4950
+67	Dillingen			757	4956
+23	Onkologiezentrum Dillingen	Königstraße 24	Dillingen an der Donau	777	4960
+73	Musikschule, Stadtkapelle, Spielmannszug	Am Stadtberg 21	Dillingen an der Donau	764	4964
+80	Filmcenter Dillingen			784	4965
+1	Dr. med. dent. Erich Wengenmayr			778	4965			Mo–Do 8:00–12:00, 14:00–17:30; Mi 9:00–14:00, 16:00–19:30; Fr 8:00–12:00
+70	ESCAPEROOM - Dillingen	Am Stadtberg 2		778	4968	09071 7959905	www.escaperoom-dillingen.de
+39	Sportplatz Altheim			851	171
+51,50	Pumptrack			871	931
+45				914	1005
+42	TSV Dettingen Tennis			948	1227
+38	Turnverein Hürben Vereinsheim	Forststraße 35	Giengen an der Brenz	884	2018	07324 6213
+66	Heimatmuseum	Dettinger Straße 3	Giengen an der Brenz	919	2049			Apr–Okt: So, Feiertag 14:00–18:00
+38,60	Schützenverein Burgberg 1912 e.V.	Stettbergstraße 90	Giengen an der Brenz	877	2252
+53	FV Burgberg Kegeln	Stettbergstraße 94	Giengen an der Brenz	883	2255
+23	Dr. Siebert Privatpraxis	Goerdelerstraße 15	Giengen an der Brenz	870	2297	0732221118
+34,33	Yogastudio Lea Marie	Silcherstraße 4	Hermaringen	946	2575		www.yogastudio-leamarie.de
+30,0,4	Lebensgarten Grüne Aue	Schillerstraße 8	Hermaringen	942	2595	07322124300	lebensgarten-gruene-aue.de
+24	Corpus Physio	Bahnhofstraße 2/1	Hermaringen	941	2597		corpusphysio.de
+24,26	Ergo & Hand	Bahnhofstraße 2/1	Hermaringen	941	2598	07321 4899934	www.ergohandheidenheim.com
+56	Reiten für Jedermann			930	2659	07322 7069		Nach Vereinbarung
+67	Brenzturm			874	2674
+85	Hundeverein "Kalte Schnauze"			870	4898
+46				870	4967
+45				870	4970
+28	Tornseifer			1042	649	0732395 34 70	www.selbstentwicklungen.de
+66	Heldenfinger Krippe		Gerstetten	1040	673		http://krippe-heldenfingen.de
+56	Eselfarm		Gerstetten	1030	1137
+46				1011	1175
+50				1010	1179
+74	Albkapelle Musikverein Dettingen			962	1235
+0	Allgemeinmedizin auf der Alb			995	1242	07340 9633 0	www.allgemeinmedizin-alb.de
+23	Christine Witzig			955	1271	07324 8393
+39	Hürbetalhalle	Adalbert-Stifter-Straße 7	Giengen an der Brenz	952	2046			Variabel
+38,46,42,48	Ski- und Sportverein Hermaringen Vereinsheim	Kupferschmied 2	Hermaringen	961	2470		ssv-hermaringen.de
+46	Beachvolleyballfeld SSV-Hermaringen			961	2473
+53	Kegelbahn SC Hermaringen	Am Kupferschmied 1	Hermaringen	955	2479		sc-hermaringen.de/kegeln/
+45	Multisportfeld			970	2527
+39	Güssenhalle	Güssenstraße 18	Hermaringen	967	2529			Nach Vereinbarung
+67	Blick über Hermaringen			1037	2570
+1	Zahnärzte Dr. Stark & Krause	Karlstraße 17	Hermaringen	960	2612	07322 932666	zahnarzt-hermaringen.de
+72	Gemeindebücherei	Karlstraße 21	Hermaringen	964	2626			Di, Do 16:30–18:00
+56	Reitverein Land- und Stadtkreis Dillingen e.V.			1009	3690		http://www.reitverein-dillingen.de
+39	MSC Gerstetten			1147	3
+38,60	Schützengesellschaft Gerstetten e.V.	Altheimer Steige 2	Gerstetten	1100	295	07323 4496
+67	Rundum-Blick			1091	476
+53	Landgasthof Ochsen	Molkereistraße 7	Gerstetten	1051	659	07323 5241	www.ochsen-heldenfingen.de	Mo–Di 9:00–23:00, Mi 9:00–14:00, Do–So 9:00–23:00
+53	Rock & Bowl	Ziegelei 18	Herbrechtingen	1120	2025	07324 9833537	mein-bobs.de	Mo–Do 17:00–23:00; Fr 17:00–1:00; Sa 14:00–2:00; So 14:00–23:00
+0	Dr. Fink und Dr. Wiesmüller Hausarzt			1145	4175
+84	Fischereiverein Wittislingen			1099	4641		www.fischereiverein-wittislingen.de
+28	Dr. Helga Ströhle			1241	135	07323 5695
+73	Musikschule Gerstetten	Marktplatz 1	Gerstetten	1233	177		www.gerstetten.de/de/wir-in-gerstetten/lernen-und-lesen/musikschule	Mo 9:00–11:00; Di 14:00–18:00; Do 9:00–12:00, 13:30–17:00; Fr 9:00–12:00, 12:30–15:00
+73	Gesangschule Trevisan	Goethestraße 15		1197	186
+74	Musikverein Gerstetten	Friedrichstraße 45	Gerstetten	1182	189		www.mv-gerstetten.de
+39	Georg-Fink-Halle	Friedrichstraße 45	Gerstetten	1181	191
+53	Sportkegelverein Gerstetten	Friedrichstraße 45	Gerstetten	1182	192	07323 9289819	sportkegelverein-gerstetten-e-v.jimdosite.com	Mi 16:00–23:00; Feiertag zu
+50				1182	197
+1	Dr. Sorina Cosma	Böhmenstraße 19	Gerstetten	1222	199	073239201314	www.dentist-cosma.de	Mo–Di 8:00–12:00, 14:00–16:00; Do 8:00–12:00, 14:00–16:00; Mi 8:00–14:00; Fr 8:00–14:00
+46				1178	200
+1	Katja Häderle	Wilhelmstraße 28	Gerstetten	1220	212			Termine nach Vereinbarung
+75	Tanzsportclub Gerstetten e. V.			1227	222
+77	Volkshochschule Gerstetten	Karlstraße 34	Gerstetten	1240	226		vhs.gerstetten.de
+66	Eisenbahnmuseum	Am Bahnhof 1	Gerstetten	1247	228		lokalbahn-lag.de
+66	Riff-Museum	Am Bahnhof 1	Gerstetten	1246	228		www.gerstetten.de/de/Freizeit-Kultur/Museen/Riffmuseum	März–Okt Feiertag, So 10:00–17:00
+40	Lehrschwimmbad			1219	242		www.gerstetten.de/de/Freizeit+Kultur/Sport-und-Freizeitanlagen/Lehrschwimmbad
+72	Bibliothek Gerstetten	Forststraße 18		1221	251	07323 9518 7500	www.gerstetten.de/Bibliothek	Mo 14:00–17:00; Di 13:00–18:00; Do 13:00–17:00; Fr 10:00–16:00; Feiertag zu
+67	Wasserturm Gerstetten			1210	339			Mai–Okt: So 13:30–16:30; Mai–Okt: Feiertag 13:30–16:30
+63	Flugsportverein Gerstetten			1245	671		www.fsv-gerstetten.de
+0	Dr. Steigerwald	Brandtstraße 27	Herbrechtingen	1250	1612	07324 9833 500
+31	Ton Poh Massage	Damaschkestraße 10	Herbrechtingen	1235	1639	07324 9689407	www.tonpoh.de
+24	Physiotherapie Leder&Eisenmann			1208	1705	07324 7378	www.leder-eisenmann.de	Termine nach Vereinbarung
+52				1221	1718
+40,37	Freizeitbad Jurawell	Baumschulenweg 27	Herbrechtingen	1172	1720		www.jurawell.de	Mo 14:00–22:00; Di–Sa 9:00–22:00; Mi 7:00–22:00; So 9:00–20:00
+54	Butze			1220	1729	0173 4787086	butze-minigolf.de	Di–Fr 14:00–22:00, Fr, Sa 14:00–24:00, So 10:00–22:00; Mo zu
+44				1214	1730
+0	Praxis Guter	Lange Straße 9	Herbrechtingen	1238	1730	07324 98 333 00	www.arztpraxis-guter.de	Mo 8:00–12:00, 15:00–18:00; Di, Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00; Feiertag zu
+24	Physio Vita			1236	1733	07324 9833897	physiotherapie-herbrechtingen.de	Mo–Do 8:00–19:00; Fr 8:00–14:00; Feiertag zu
+45				1214	1734
+33	LexFit			1225	1739			Mo–Fr 6:00–23:00; Sa, So 8:00–20:00
+39	Bibrissportzentrum			1194	1740
+10,0	Dr. Kommer			1217	1747	07324 919191	www.arztpraxis-kommer.de
+3	Dr. med. Tanja Gautsch	Lange Straße 36	Herbrechtingen	1217	1748	07324 7446
+46				1188	1753
+4	Kinderarzt Dr. Anklam	Lange Straße 37		1222	1755	07324985611		Mo–Fr 8:30–12:00, Di, Do 15:00–18:00
+29				1217	1756	0171 3575230
+24	Medimed3			1203	1768	07324 41111
+39	Medimed	Lange Straße 60		1203	1768	07324 41111
+1	Dr. Blaschyk			1225	1782	07324 3190	zahnarzt-blaschyk.de	Mo–Do 8:00–12:00, 14:30–18:30; Fr 8:00–12:00; Feiertag zu
+72	Stadtbücherei			1187	1783	073 24 955 13 51	www.herbrechtingen.de/buecherei	Mo zu; Di 10:00–16:00; Mi 14:00–19:00; Do 10:00–16:00; Fr–Sa 10:00–12:00
+28	Juliane Koussemou			1172	1796
+87	Vereinsheim	Am Steinbruch 6		1209	1801	073243595
+46				1154	2244
+86	Container der Jugend			1152	2259
+0	Dr. Albina Softic			1192	2339	07322 919191		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+28	Praxis für Psychotherapie Lea Gräß	Bahnhofstraße 29	Giengen an der Brenz	1201	2371	017672067514	lea-graess.de	Nach Vereinbarung
+40	Hallenbad	Beethovenstraße 12	Giengen an der Brenz	1238	2388	07322 5860		Fr 16:00–21:00; Sa 9:00–11:30, 13:00–17:00; Feiertag zu
+45				1246	2391
+44				1246	2395
+79	Amphitheater			1236	2396
+44				1236	2398
+73	Musikschule Giengen	Beethovenstraße 10	Giengen an der Brenz	1237	2402		www.giengen.de/de/Freizeit+Tourismus/Kultur/Musikschule	Mo–Mi 9:30–11:30; Do 13:00–18:00
+66	Steiff-Museum	Margarete-Steiff-Platz 1	Giengen an der Brenz	1214	2416	0180 5 131101	http://www.steiff.com/site/de/das-museum/	Mo–So, Feiertag 10:00–18:00; 24. Dez, 31. Dez 10:00–13:00; 1. Jan, 25. Dez, 26. Dez zu
+45				1174	2417
+28	Hendrik Thoma			1208	2424	01523 6301065
+6	Augenarzt Dr. med. Kneer	Oggenhauser Straße 13	Giengen an der Brenz	1250	2428	07322 8519	augenkompetenzzentren.de/standorte/giengen/	Mo, Di, Do 7:00–11:00, 13:00–16:30; Mi, Fr 7:00–11:00; Feiertag zu
+15	Klaus Koch	Marktstraße 3	Giengen an der Brenz	1209	2433			Mo–Fr 7:30–11:30, Mo–Fr 14:00–17:00
+86	Haus der Jugend	Spitalstraße 5/1	Giengen an der Brenz	1194	2434	07322 958640	http://www.hdj-giengen.de	Di–Do 14:00–19:00; Fr 14:00–22:00; Sa 17:00–22:00
+77	Volkshochschule Giengen	Spitalstraße 5	Giengen an der Brenz	1195	2434	07322 7758	www.vhs-giengen.de	Di, Mi, Fr 10:00–12:00; Do 10:00–12:00, 15:00–17:00; Feiertag zu
+6	Augenzentrum Eckert: Giengen an der Brenz Augenarzt (MVZ)	Obertorstraße 1	Giengen an der Brenz	1212	2435	07322 91895 0	augenzentrum-eckert.de/standorte/giengen-an-der-brenz/	Mo–Fr 8:00–18:00
+0	Zweigpraxis MVZ Fuchsmedicum GmbH	Obertorstraße 12		1218	2437	07322 4944	http://www.praxis-drfuchs.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00
+1	Dr. Ruber			1233	2441	07322 8195
+86	Giengener Türkisch-Islamischer Kulturverein			1214	2445	07322 23147
+27	Logopädische Praxis			1197	2449
+17	Dr. Müller			1207	2453	07322 93 34 64		Mo, Di, Do 8:15–12:15, Fr 8:15–11:30, Mo–Fr 13:00–14:30; Feiertag zu
+24,0	Roland Weiss			1223	2463	07322 1344383
+8,19	Dr. med. Götz Kilburger	Lange Straße 36	Giengen an der Brenz	1210	2467	07322 6070	http://drkilburger.de	Mo–Fr 8:00–20:00; Feiertag zu
+72	Stadtbibliothek	Marktstraße 41	Giengen an der Brenz	1207	2467	07322 5345	www.giengen.de/de/Freizeit-Tourismus/Kultur/Stadtbibliothek	Di 14:00–19:00; Mi 10:00–13:00; Do 10:00–12:00, 14:00–16:00; Fr 14:00–17:00; Sa 10:00–12:00; Feiertag zu
+13	Gastroenterologische Fachpraxis Dr. med. Stefan Wolf	Marktstraße 88	Giengen an der Brenz	1211	2495	07322 96550	http://internist-giengen.de	Mo 7:30–14:00; Di 7:30–13:30, 16:00–19:00; Mi, Fr 7:30–13:30; Do 7:30–13:30, 15:00–18:00
+39	Padelfino	Riedstraße 20		1189	2518		www.padelfino.de	Mo–So 6:00–0:00
+87	Clubhaus RSV Hohenmemmingen		Giengen an der Brenz	1229	2798		www.rsv-hohenmemmingen.de	Mi 14:00–20:00; Fr 20:00–24:00; So 9:00–12:00
+39	Schulsporthalle			1210	4171
+30	Naturheilpraxis für Tiere - Daniela Stricker	Liebendorferstraße 9		1201	4197	01516 5454005	www.tierheilpraxis-stricker.de	Mo–Fr 14:00–18:00
+23	Arztpraxis Dr. Kügel			1197	4206
+50	Skatepark			1175	4253
+60	Schützenhalle			1152	4264
+41,42,47,48	TSV Wittislingen e.V.			1157	4299		www.tsv-wittislingen.de
+24	physio.WERK	Carl-Zeiss-Straße 1	Gerstetten	1277	66	07323 9534233	physiowerk-gessler.de	Mo–Do 8:00–12:00; Mo, Di, Do 14:00–17:00; Fr 8:00–13:00
+1	Gemeinschaftspraxis S. & A. OSTRITSCH			1253	105		http://www.zahnarzt-ostritsch.de
+24	Hiegl Dieter Physiotherapiepraxis S. & A. OSTRITSCH			1254	106
+38	Wintersport SV Bolheim			1289	1339		bolheim-schnee.de
+67	Hasenloch			1328	1421
+39	Buchfeldhalle	Rottsteige	Herbrechtingen	1304	1455
+56	Reithalle Therapeutisches Reiten			1278	1542
+56	Reithalle Reit- und Fahrverein	Zur Reithalle 22	Herbrechtingen	1274	1543
+50	Skateanlage			1284	1616
+39	Hundesportplatz			1329	1669
+1	Dr. Fendler	Bussardweg 10		1253	1756	073242401		Mo–Fr 8:00–12:00, 14:00–18:00; Feiertag zu
+23	Frau Kerstin Brandt-Höfflin			1282	1773
+24	Engelmann			1304	1779	07324 7042231
+0	Dr. Meyer			1286	1787	07324 410400
+51	Mountainbike-Anlage			1283	1850
+50	Skateboard-Anlage			1282	1853
+75	Nolberg Festsaal			1265	1897			Nach Vereinbarung
+28	Mergel-Hölz			1295	2315	07322 9579888
+50	Skatepark	Gluckstraße	Giengen an der Brenz	1251	2343
+45				1255	2344
+39	Schwagesporthalle	Gluckstraße 12	Giengen an der Brenz	1255	2349
+33	TopFit	Johann-Sebastian-Bach-Straße 28		1282	2371		www.topfit.fitness/giengen/	Mo–Fr 6:00–24:00
+5	Hautarztpraxis Brzegowa-Zawalska			1261	2386	07322 4044		Mo 8:00–12:00, 14:00–16:00; Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:30
+10,0	Hausärztliche Praxis Zawalski			1261	2387	07322 7073		Mo–Do 7:00–12:00; Mo 14:00–17:00; Di, Do 14:30–18:00; Fr 7:00–13:30; Feiertag zu
+26	Ergotherapie Judith Gotthard			1261	2390	07322 9574321
+0	MVZ Hausarztpraxis Giengen	Oggenhauser Straße 13	Giengen an der Brenz	1251	2429	07322 96970
+10,21	Praxis Königer			1274	2437	07322 5262	arztpraxis-koeniger.de/index.html	Mo, Di 8:00–12:00, 13:00–17:00, Mi 8:00–13:00, Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00; Feiertag zu
+67	Laurablick			1310	2455
+46				1286	2470
+40	Bergbad	Auf dem Schießberg	Giengen an der Brenz	1285	2478	07322 5373	www.giengen.de/de/Freizeit+Tourismus/Freizeit+Sport/Bergbad	Mai–Aug Do–Di 9:00–20:00; Mai–Aug Mi 7:00–20:00; Sep Do–Di 9:00–19:00; Sep Mi 7:00–19:00
+54	Minigolf Giengen	Auf dem Schießberg 9	Giengen an der Brenz	1289	2493	07322 9570220	www.minigolf-giengen.de
+42	TC Giengen			1307	2513		http://www.tcgiengen.de
+60	Schützengesellschaft Giengen 1830 e. V.	In der Höll 1	Giengen an der Brenz	1325	2513		http://sg.giengen.com/index.php?id=3
+38	Vereinsheim SC Giengen	Auf dem Schießberg 7		1299	2519		sport-club.giengen.com
+26	Ergotherapie Sehm-Einecke	Hornbergweg 2	Giengen an der Brenz	1274	2574	07322 8868	www.ergotherapie-giengen.de
+33	Fitness First	Chemnitzer Straße 2	Giengen an der Brenz	1267	2654	073221 341690	www.fitnessfirst.de/clubs/giengen	Mo–Fr 6:00–22:00; Sa–So 8:00–10:00
+46				1284	2713
+60	Schützenverein "Hubertus" Bachhagel			1311	3260
+75	Ballettschule Letizia Costa	Heidenheimer Straße 80	Herbrechtingen	1401	1551	0163 7661285	ballett-letizia-costa.de
+63	Fliegergruppe Giengen		Giengen an der Brenz	1358	2142		www.irpfel.org	Apr–Okt Sa, So, Feiertag
+56	Reitanlage Brunnenfeld			1415	2369		www.reitanlagebrunnenfeld.de
+60	Schützenhaus Hohenmemmingen			1380	2615
+86	Bürgerhaus	Ringstraße 48	Syrgenstein	1425	3073		www.vg-syrgenstein.de/buergerhaus-landshausen.html
+44				1398	3220
+60	Schützenverein Oberbechingen	Pfaffenstraße 11	Bachhagel	1357	3468
+67	Aussichtsplattform			1395	3615
+38	V.G. Mödingen	Zöschlingsweiler Straße	Mödingen	1367	4344
+1	Dr. Stephanie Eder	Uferstraße 4	Heidenheim an der Brenz	1550	1564	07321 276827	www.stephanie-eder.de	Mo 8:00–18:00; Di, Do 8:00–20:00; Mi 8:00–14:00; Fr 8:00–12:30
+36	Trimm-Parcours Giengen			1475	2506		trimm-dich-pfad.com/standorte/verzeichnis/plz-8/89537-trimm-parcours-giengen
+41	Vereinsheim FC Ballhausen			1491	2848		www.fcballhausen1955.de
+60	Bachtal Bogenparcours			1496	2868
+33	fit+	Taläcker 2	Syrgenstein	1488	2970			Immer offen
+50				1451	2973
+86	Jugendzentrum			1540	3007
+39	Bachtalhalle	Schulstraße 8a	Syrgenstein	1536	3022
+46				1531	3030
+45				1543	3034
+60	Schützenverein Hubertus Oberfinningen			1542	4858
+44				1575	1328
+0	Allgemeinmedizin Reutenen	Leonberger Weg 26	Heidenheim an der Brenz	1589	1394	073219249290	www.allgemeinmedizin-reutenen.de	Mo–Di 8:00–12:00, 14:30–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00, 14:30–16:00
+45				1619	1408
+39	SV Mergelstetten	In der Schwende 4	Heidenheim an der Brenz	1625	1432		svmergelstetten.de
+39	Reutenenhalle	In der Schwende 4	Heidenheim an der Brenz	1620	1432
+27	Therapiezentrum Eyer			1554	1564	07321 951650	www.therapiezentrum-eyer.de/index.html
+24,8	Brenzpraxis	Uferstraße 6	Heidenheim an der Brenz	1551	1564
+1	Praxis Väth			1583	1587	07321 5578585	http://www.zahnundschraube.de
+39	Zoeppritzhalle	Hainenbachstraße 19	Heidenheim an der Brenz	1559	1593
+0	Allgemeinarztpraxis Martina Schoch	Carl-Schwenk-Straße 18	Heidenheim an der Brenz	1595	1595	0732151750	www.arztpraxis-schoch.de	Mo 8:30–11:30, 15:00–17:00; Di 8:30–11:30, 15:00–18:00; Mi 8:30–11:30; Di 8:30–11:30, nach Vereinbarung; Fr 8:30–15:00
+1	Zahnarzpraxis Rogia	Erbisbergstraße 11	Heidenheim an der Brenz	1612	1606	07321 919710		Mo 7:30–12:00, 14:00–17:30; Di–Do 7:15–15:00; Fr 7:30–12:00; nach Vereinbarung
+87	Naturfreundehaus "Erbisberghaus"	Oberer Erbisberg 2	Heidenheim an der Brenz	1634	1628	07321 55533	www.naturfreunde.de	So 13:30–19:00
+67	alternativer Aussichtspunkt			1611	1695
+87	Vereinsheim KlZV Mergelstetten	Am Steig 9	Heidenheim an der Brenz	1551	1724		http://www.klzv.de	Mo–Fr ab 17:00; Sa 9:30–12:30; So 9:30–12:30, ab 14:30
+0	Cleopatra Schreiber			1551	3021	09077 207
+67	Blick übers Stubental			1701	840
+64	Wildpark Eichert			1716	1351	07321 3271512	www.heidenheim.de	Immer offen
+23	Ärztliche Notfallpraxis			1725	1389	07321 480050	www.nfp-hdh.de	Mo–Do 19:00–21:00; Mi 16:00–21:00; Fr 17:00–21:00; Feiertag, Sa, So 8:00–20:00
+22	Klinikum Heidenheim	Schloßhaustraße 100	Heidenheim an der Brenz	1728	1401	07321 33 0	www.kliniken-heidenheim.de	Immer offen
+20	Radiologische Praxis Dr. Röder			1727	1409		http://heidenheimer-radiologie.de	Mo, Di 7:30–12:30, 14:00–17:30; Mi 7:30–12:30; Do 7:30–12:30, 14:00–19:30; Fr 7:30–12:30, 14:00–16:30
+16,28,22	Klinik für Psychiatrie, Psychotherapie und Psychosomatik			1724	1427
+79	Naturtheater Heidenheim	Hugo-Rupf-Platz 1	Heidenheim an der Brenz	1730	1452		naturtheater.de
+42	Tennisclub Heidenheim	Schloßhaustraße 77	Heidenheim an der Brenz	1712	1452	07321 6609602	www.tc-heidenheim.de
+60	Schützengesellschaft Heidenheim 1450 e.V.	Katzental 5	Heidenheim an der Brenz	1697	1464
+67	Hexenfelsen			1685	1483
+28	Bernadette Mader			1716	1495
+1	Dr. Schauz			1716	1503
+79	Konzerthaus	Alfred-Bentz-Straße 6	Heidenheim an der Brenz	1730	1513
+79	Kulturbühne Halbe Treppe	August-Lösch-Straße 26	Heidenheim an der Brenz	1742	1518		www.kulturbuehne-halbe-treppe.de/index.html
+56	Reiterverein Heidenheim			1745	1757
+31	Lucky Thai Massage			1723	2335	07321 730350	http://luckys-entspannung-massage.de/Home	Mo–Fr 9:00–11:30, 13:30–18:00; Feiertag zu
+39	Turn- und Sporthalle	Sporthallenweg 10	Heidenheim an der Brenz	1737	2384
+46				1660	2815
+66	Meteorkratermuseum	Hochfeldweg 5	Steinheim am Albuch	1775	687	07329 9606 0	www.geopark-alb.de/de/?we_objectID=89	März–Okt Do, Fr 13:00–17:00; März–Okt Sa, So, Feiertag 10:00–18:00
+67	Burgstall			1752	689
+33	Fitness First	Steinheimer Straße 53	Heidenheim an der Brenz	1795	1098	07321 3457650	www.fitnessfirst.de/clubs/heidenheim-steinheimer	Mo–Fr 6:00–24:00; Sa–So 9:00–21:00; Feiertag 9:00–21:00
+39	Sparkassen-Sportpark			1814	1199
+86	Merkur Kulturzentrum	Steinheimer Straße 9/1	Heidenheim an der Brenz	1792	1244		www.bildungsforum-brenz.de
+24	Physio-Sport Gemeinschaftspraxis			1799	1343
+39	Karl-Rau-Halle	Beethovenstraße 10	Heidenheim an der Brenz	1824	1376
+75	Die neue Tanzschule (ADTV)	Arndtstraße 25	Heidenheim an der Brenz	1799	1379	07361 980943	www.die-neue-tanzschule.de
+40,37	HellensteinBad aquarena	Friedrich-Pfenning-Straße 24	Heidenheim an der Brenz	1838	1427	07321 328130	http://www.hellensteinbad-aquarena.de	Mo 12:00–21:00; Di–Do 8:00–21:00; Fr 8:00–22:00; Sa 10:00–22:00; So, Feiertag 10:00–18:00
+24	IATROS Krankengymnastik	Wilhelmstraße 45-49	Heidenheim an der Brenz	1791	1459
+1,2	Dr. med. dent. Gert Brauchle	Schloßstraße 34	Heidenheim an der Brenz	1776	1467	07321 274753	dr-brauchle.de	Mo–Do 8:00–11:30, 13:15–17:00; Fr 8:00–10:00; Feiertag zu
+79	Opernfestspiele Heidenheim			1757	1489
+67	Aussichtsturm			1758	1489
+20	Radiologie Heidenheim	Bergstraße 13	Heidenheim an der Brenz	1797	1491	07321 345960	www.radiologie-aalen-heidenheim.de	Mo–Do 7:30–12:00, 13:00–17:00; Mi, Fr 7:30–12:00
+66	Heimatmuseum Heidenheim			1757	1495
+28	Dipl. Psych. Nadine Nassar			1788	1496	07321 480819
+14	Dr. Pflüger Dr. Dangelmaier			1788	1496
+26	Ergotherapie Kieninger			1788	1496
+15	Dres. Halbgewachs, Breitinger, Handel, Weber			1788	1496	07321 43093
+29	Fußpflege Monika Wölz			1788	1496
+28,16	Dipl. Soz. Päd. Matthias Enßle			1788	1496	07321 272142
+1	Dr. med. dent. Carolyn Huber			1788	1496	07321 43571
+66	Fruchtkasten			1754	1499			Apr–Okt: Di–Sa 11:00–16:00; So 11:00–17:00
+33	Kieser Training			1787	1500			Mo–Fr 7:30–21:30; Sa, So, Feiertag 9:00–18:00
+24	Medizinische Kräftigungstherapie			1787	1500
+72	Zweigbibliothek DHBW Heidenheim	Wilhelmstraße 10	Heidenheim an der Brenz	1796	1501
+23	Bergstraße 7	Bergstraße 7	Heidenheim an der Brenz	1788	1502
+33	Ms. Sporty			1784	1505
+86	Bürgerhaus Heidenheim	Hintere Gasse 60	Heidenheim an der Brenz	1761	1510
+78	Galerie Zeitlupe	Hintere Gasse 30	Heidenheim an der Brenz	1767	1512
+10,14	Dr. Kai Gerlach	Schnaitheimer Straße 15	Heidenheim an der Brenz	1798	1513	07321 44025	www.dr-gerlach-hdh.de	Mo 7:30–12:00, 14:30–17:30; Di 7:30–12:00, 14:30–17:00; Mi 7:30–12:00; Do 7:30–12:00, 14:30–17:00; Fr 7:30–14:00
+4	Kinderarzt Dr. med. Andreas Möller	Eugen-Jaekle-Platz 12	Heidenheim an der Brenz	1785	1515	07321 24990	www.kinderarzt-moeller.de	Mo–Fr 8:00–12:00, 14:30–18:00; Do 8:00–12:00
+6	Augenarzt Dr. Schön	Eugen-Jaekle-Platz 10	Heidenheim an der Brenz	1784	1517
+8	Dr. Andrae			1763	1522
+80	Capitol	Hauptstraße 3	Heidenheim an der Brenz	1777	1522		www.kino-hdh.de
+8	Dr. med. Wolfgang Eger	Hauptstraße 3	Heidenheim an der Brenz	1776	1523	07321 2 46 44	www.orthopaedie-eger.de
+24,31	Praxis für Physiotherapie und Massage	Schnaitheimer Straße 24	Heidenheim an der Brenz	1814	1527	07321 924222	www.iatros-gmbh.de
+73	Musikschule Primus	Grabenstraße 1	Heidenheim an der Brenz	1776	1530		www.musikschule-primus.de
+24,26,27	Abendroth Therapie-Zentrum	Am Wedelgraben 11	Heidenheim an der Brenz	1752	1530	07321 315300	www.abendroth-therapiezentrum.de	Mo–Di 7:00–20:00; Mi 7:00–19:00; Do 7:00–20:00; Fr 7:00–14:00
+77	Volkshochschule Heidenheim	Am Wedelgraben 5	Heidenheim an der Brenz	1750	1535	07321 3274422	vhs-heidenheim.de	Mo–Mi 9:00–12:00; Do 9:00–12:00, 14:00–18:00; Fr–So zu
+23	Praxis für Integrative Medizin	Am Wedelgraben 16	Heidenheim an der Brenz	1758	1536	07321 730430	integrative-medizin-am-wedelgraben.de
+0	Dr. Bruckschlegl			1756	1537
+33	Lady Fitness	Christianstraße 9	Heidenheim an der Brenz	1768	1538	07321 3 49 17 00	ladyfitnessheidenheim.de	Mo–Fr 6:00–22:00; Sa 8:00–18:00
+73	Musikschule Heidenheim	Olgastraße 16	Heidenheim an der Brenz	1789	1540	07321 3274510	www.musikschule-heidenheim.de	Di, Do 8:30–11:30, Mi 14:00–17:30, Fr 8:30–11:30, 14:00–16:00; Sa, So, Feiertag zu
+66	Kunstmuseum Heidenheim	Marienstraße 4	Heidenheim an der Brenz	1803	1542	07321 3274814		Di, Do–So 11:00–17:00; Mi 13:00–19:00
+0,10	Hausärztliche Praxis am Park	Heinrich-Voelter-Straße 8	Heidenheim an der Brenz	1799	1543	07321 22444		Mo 8:00–12:00, 15:00–20:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; nach Vereinbarung; Feiertag zu
+72	Stadtbibliothek	Willy-Brandt-Platz 1	Heidenheim an der Brenz	1772	1543	07321 3274321	www.bibliothek-heidenheim.de/startseite	Di–Mi 10:00–19:00; Do–Fr 10:00–18:00; Sa 10:00–14:00; Feiertag zu
+72	Hauptbibliothek DHBW Heidenheim	Marienstraße 20	Heidenheim an der Brenz	1821	1546
+2	Kieferorthopäde Bacher	Heinrich-Voelter-Straße 6	Heidenheim an der Brenz	1798	1546	07321 22773	www.bacher-kfo.de	Mo 7:30–11:30, 12:45–17:15; Di 7:30–13:00; Mi–Do 7:45–11:45, 13:00–18:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+39	Turnhalle Hellenstein-Gymnasium	Bahnhofplatz 1	Heidenheim an der Brenz	1804	1547
+66	Welt der Sinne	Bahnhofstraße 6	Heidenheim an der Brenz	1795	1552	07321 3550509	www.welt-der-sinne.org	Mo, Di, Do, Fr 9:00–12:00, 14:00–17:00; Mi 9:00–12:00; Feiertag zu
+78	Lokschuppen	Kanalstraße 17	Heidenheim an der Brenz	1822	1559
+1	Ihlenfeld			1775	1559	07321 23004	http://www.ih-dent.com
+33	Bodyfit	Schmelzofenvorstadt 29	Heidenheim an der Brenz	1843	1560
+66	Museum im Römerbad	Theodor-Heuss-Straße 3	Heidenheim an der Brenz	1782	1565			Mai–Okt: So 13:00–17:00
+50				1816	1565
+45				1812	1567
+45				1785	1571
+23	Dr. Renger/Becker			1844	1573
+1	Praxis am Brenzpark			1802	1581
+23	Ärzte- und Dienstleistungszentrum II	Kurze Straße 5	Heidenheim an der Brenz	1803	1589
+67	Schmittenberg			1832	1590
+13	Dr. Wolf & Dr. Braun	Kurze Straße 5	Heidenheim an der Brenz	1803	1590	07321 349532	doc-da.com/praxen/doc-da-mvz-in-heidenheim/
+33	TopFit	Friedrich-Ebert-Straße 25	Heidenheim an der Brenz	1764	1599		www.topfit.fitness/heidenheim/	Immer offen
+24	Physio-Praxis			1757	1616
+39	Turnhalle Schiller-Gymnasium	Bühlstraße 24	Heidenheim an der Brenz	1754	1619
+87	Oststadt-Treff	Römerstraße 51	Heidenheim an der Brenz	1767	1686
+45				1757	1775
+44				1762	1785
+46				1758	1790
+46				1803	2411
+44				1760	3246
+67	Schlossblick			1849	3596
+67	Blick zum Hirschfelsen			1882	416
+52				1879	567
+46				1870	574
+67	Sandgrube			1868	598
+33	Familiär Fitness Club	Hauptstraße 61	Steinheim am Albuch	1915	607			Mo–Fr 9:00–21:00; Sa, So 10:00–18:00
+67	Sammleraufschluss			1872	611
+40	Schwimmhalle			1889	617
+39	Albuchhalle	Paul-Gerhardt-Weg 7	Steinheim am Albuch	1888	620
+73	Werkreal- und Musikschule			1885	632
+72	Ortsbibliothek Steinheim	Hauptstraße 24	Steinheim am Albuch	1929	640		wwwopac.rz-kiru.de/steinheimalbuch/index.asp?DB=steinheim	Di, Fr 14:30–17:30; Do 13:00–17:30
+1	Dr. Stephen Grübel			1907	649	07329 289	dr-gruebel.de	Termine nach Vereinbarung
+24	Abendroth Physiotherapiegesellschaft mbH	Ammonitenweg 4	Steinheim am Albuch	1884	653	07329 919195
+60	Sportschützenverein Steinheim 1922 e.V.			1895	847
+46				1866	1170
+40	Waldfreibad	Jahnstraße 46	Heidenheim	1857	1176	07321 44100		Mai, Sep Do–Di 8:00–20:00; Mai, Sep Mi 6:00–20:00; Jun–Aug Do–Di 8:00–20:30; Jun–Aug Mi 6:00–20:30
+16	Dr. med. Ulrich Gmelin			1906	1328	07321 274500	kjp-gmelin.de
+44				1922	1350
+31	Thitiya Thaimassage			1907	1377	07321 9463936		Mo–Sa 9:00–19:00; Feiertag zu
+39	Sporthalle Landkreis Heidenheim	Heckentalstraße 86	Heidenheim an der Brenz	1874	1407
+45				1876	1480
+39	Fechtzentrum	Virchowstraße 26	Heidenheim an der Brenz	1873	1486
+52				1855	1490
+45				1896	1500
+33	Fitness First	Schnaitheimer Straße 76	Heidenheim an der Brenz	1902	1559	07321 925286	www.fitnessfirst.de/clubs/heidenheim-am-brenzpark	Mo–Fr 6:00–23:00; Sa–So 8:00–21:00
+81	DOCK 33 Maker-Space	Leibniz-Campus 7	Heidenheim an der Brenz	1850	1571		www.dock-33.de/makerspace.html
+52				1872	1571
+33,69	Jumpers	In den Seewiesen 2	Heidenheim an der Brenz	1899	1614
+86	Treff Härtsfeldstraße	Härtsfeldstraße 19	Heidenheim an der Brenz	1879	1618
+80	Kino-Center	Siemensstraße 79	Heidenheim an der Brenz	1899	1624		www.kino-hdh.de
+60	Schützenheim	Ballmertshofer Straße 40	Dischingen	1901	3630
+44				1945	3633
+42	Tennisclub Dischingen	Ballmertshofer Straße	Dischingen	1893	3639	07327 5832	www.wtb-tennis.de/spielbetrieb/vereine/verein/v/20754.html
+56	Fürstliche Reithalle	Schloß Taxis 19	Dischingen	1903	3713
+64	Wildpark Duttenstein			1875	4550			Sonnenaufgang–Sonnenuntergang
+56	Reit- und Fahrverein Steinheim e.V.	Zanger Weg 14	Steinheim am Albuch	1972	689		http://www.rfvsteinheim.de
+67	Steinheimer Meteorkrater			1954	912
+17	Dr. Cedrone	Grünewaldplatz 14-16	Heidenheim an der Brenz	1978	1400	07321 5588080	urologie-cedrone.de/home.html	Mo, Do 8:30–12:00, 14:00–16:00; Di 8:30–12:00; Mi, Fr 8:30–12:00; Feiertag zu
+23	Mittelrainpraxis			1984	1401		www.mittelrainpraxis.de
+86	Stadtteiltreff Mittelrain			1979	1403		www.meinheidenheim.de/stadtteile+und+wohngebiete/mittelrain/angebote+am+mittelrain
+24	Physiotherapie und Prävention Wollmann	Grünewaldplatz 28	Heidenheim an der Brenz	1977	1408	07321 965686	physio-wollmann.de
+39	Ballspielhalle Schnaitheim	In den Seewiesen 75	Heidenheim an der Brenz	2015	1628
+39	Seewiesenhalle			2010	1630
+38	Skiclub Heidenheim			2003	1636
+67	Aussichtspunkt Moldenberg			2002	1768
+36				2040	1854
+52	Place de Buhl			2033	1856
+23	Schorl-Schweikardt	Goethestraße 7	Nattheim	1990	2341
+39	Sportcenter Hiller	Porschestraße 1	Nattheim	2044	2380
+23	Dr.med.Ganzenmüller			2000	2382
+39	Ramensteinhalle	Schulstraße 18	Nattheim	2021	2383
+0	Arztpraxis Ganzenmüller			2001	2383
+23	Sportzentrum Riethmüller			2000	2385
+40	Ramensteinbad	Dieselstraße 22	Nattheim	2031	2387	07321 71478	http://www.nattheim.de/freizeit-sport/ramensteinbad	Mo–Mi, Fr 10:00–21:00; Sa, So, Feiertag 10:00–17:00
+72	Ortsbücherei Nattheim			2015	2387
+46				2024	2391
+1	Praxis Dr. Schamberger	Heidenheimer Straße 12	Nattheim	2002	2394
+39	Radsporthalle	Eberhardsweg 16	Nattheim	1964	2403
+50				2019	2403
+66	Korallen- und Heimatmuseum Nattheim	Neresheimer Straße 9	Nattheim	2000	2421
+23	Gemeinschaftspraxis Dr. med. Pösl			1993	2425
+24	Physio Grundler-Einicke	Fleinheimer Straße 55	Nattheim	1979	2486	07321 480 88 48	www.physiotherapie-grundler-einicke.com
+39	Egauhalle	Turnstraße 5	Dischingen	1951	3610
+0	Hausarztpraxis Dischingen			1962	3621
+66	Heimatmuseum	Hauptstraße 5	Dischingen	1964	3631
+49	Niederseilgarten			2058	328
+40	Lehrschwimmbad Schnaitheim			2079	1600
+79	Sasse-Theater			2107	1716
+36				2065	1824
+38,60	Schießanlage			2075	2333
+87	Motorradfreundeheim	Maybachweg 7	Nattheim	2072	2415
+36				2225	1028
+39	Hafnerhäule			2194	1802			Mi 17:00–20:00; So 9:00–12:00
+55	Golfclub Hochstatt			2249	3485	07326 5649	www.golfclub-hochstatt.de
+66	Burgmuseum			2238	3917
+1	Dr. Bianca Römer	Am Sonderbach 19	Amerdingen	2223	4810
+38,41,46,48	SV Amerdingen	Eglinger Straße 15	Amerdingen	2225	4865
+39	Turnhalle Zang	Weiherstraße 16	Königsbronn	2253	695
+60	Schützenhaus SV Zang			2255	870
+36				2282	1078
+36				2255	1124
+67	Ruine Herwartstein			2344	1161
+54	Minigolf Itzelberger See			2323	1310
+54	Kiosk am Itzelberger See	Uferstraße 56	Königsbronn	2320	1311		itzelbergersee.de	März–Apr 12:00–18:00; Mai–Aug 10:00–21:00; 15. Sep–29. Feb 12:00–18:00
+57	Der Bootsverleih			2323	1316		http://www.itzelberg-ahoi.de
+38,60	Bogensportclub Waibertal e.V.			2346	1607
+86	Bürgerhaus	Heideweg 3	Nattheim	2333	2664
+0	Praxis Amerdingen	Weinbergstraße 30	Amerdingen	2289	4818	09089 96950	www.arztpraxis-amerdingen.de
+72	Gemeindebücherei Amerdingen			2254	4848		buecherei-amerdingen.de	Fr 17:00–18:30
+38,46,48,41	SV Amerdingen	Schulstraße 9	Amerdingen	2274	4890
+38,60	Altschützen Amerdingen			2274	4891
+24	Balance - Physiotherapie Annette Grupp	Pestalozzistraße 5	Königsbronn	2445	1123	07328 924823	grupp-balance.de	Mo–Do 7:45–19:30; Fr 7:45–15:00
+1	Dr. Seltrecht			2417	1126
+67	Schmiedefelsen			2381	1131
+86	Kulturhalle Hammerschmiede	Brenzquellstraße 46	Königsbronn	2377	1134		www.kulturverein-koenigsbronn.de/kulturmeile/2-hammerschmiede/
+23	Stefanie Bergmann			2411	1135			Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi 9:00–13:00; Do 8:00–12:00, 16:00–18:00; Fr 9:00–13:00
+23	Dr. med. Dietrich Kölsch			2411	1135	07328 5098
+23	Dr. Deckner			2411	1135	07328 5098		Mo–Fr 10:00–12:00; Mo, Di, Do 15:00–18:00; Feiertag zu
+79	Freilichtbühne Brenzursprung			2374	1135		www.theater-koenigsbronn.de
+66	Georg-Elser-Gedenkstätte			2378	1139		www.georg-elser-gedenkstaette.de	So, Feiertag 11:00–17:00
+1	Zahn & Vital			2406	1145
+72	Jugendbücherei	Aalener Straße 1	Königsbronn	2407	1149	07328 6589	www.koenigsbronn.de/de/Leben+Wohnen/Jugendb%C3%BCcherei	Mo 10:00–13:00; Mi 15:00–18:00; Do 10:00–18:00
+66	Torbogenmuseum			2396	1153		www.kulturverein-koenigsbronn.de/kulturmeile/7-torbogenmuseum/	Nach Vereinbarung
+39	Herwartsteinhalle	Springenstraße 15	Königsbronn	2372	1157
+66	Königsbronner Kannen Museum			2384	1157		www.kulturverein-koenigsbronn.de/pfisterei-mit-kannenmuseum/kannenmuseum/
+50	Skateanlage			2377	1160
+66	Alte Feilenschleiferei	Brenzstraße 18A	Königsbronn	2358	1176			Besuche und Führungen nach Vereinbarung
+66	Alter Flammofen	Frauentalstraße 1	Königsbronn	2417	1177		www.kulturverein-koenigsbronn.de/historische-industrieanlagen/flammofen-shw/
+45				2364	1179
+67	Herrenstein			2417	1200
+67	Bei der Sandgrube			2436	1415
+67	Steinmauer			2408	1462
+87	Bienenzüchter Vereinsheim			2359	3509
+38,60	Schießclub Graf von Stauffenberg			2357	4986	09089 541	schiessanlageamerdingen.jimdofree.com/home/
+60	Schießclub Graf von Stauffenberg Amerdingen			2359	4995
+60	BJV-Schießanlage Amerdingen			2361	4996		schiessanlageamerdingen.jimdo.com
+67	Flachsberg			2484	1145
+67	Frauenstein			2460	1176
+52	Bouleplatz			2485	1369
+67	Geißeck			2530	1531
+39	Turn- und Festhalle	Rathausplatz 8	Heidenheim an der Brenz	2512	2312
+45				2546	2362
+50				2545	2362
+33	Fitnessstudio Bandel			2549	3267
+0	Gemeinschaftspraxis Neresheim			2549	3307	07326 961210	www.gemeinschaftspraxis-neresheim.de
+1	Zahnarzt Dr. Martin Ruf			2549	3308	07326 342	www.zahnarzt-neresheim.de
+0	Ärztehaus	Heidenheimer Straße 8	Neresheim	2550	3308	07326 961210	www.gemeinschaftspraxis-neresheim.de
+46				2522	3337
+52				2523	3337
+66	Härtsfeldmuseum	Hauptstraße 22	Neresheim	2538	3345			Apr–Okt: So 13:30–16:00; Gruppenführungen nach Absprache Tourist–Info
+42	SV Neresheim	Dischinger Straße 2/1	Neresheim	2517	3366		svneresheim.de
+66	Härtsfeld-Museumsbahn	Dischinger Straße 11	Neresheim	2515	3389		www.hmb-ev.de	1. So im Monat 10:00–18:00; Nov–Apr zu
+44				2529	4037
+40	Freibad Kösingen			2525	4037
+46				2531	4038
+38,39	Sportverein Großkuchen			2600	2297
+38,35	KSV Härtsfeld e. V.	Graf-Stauffenberg-Straße 2	Neresheim	2590	3244		ksv-haertsfeld.de
+39	Härtsfeld Sport Arena	Graf-Stauffenberg-Straße 6	Neresheim	2588	3248
+40	Hallenbad Neresheim	Dossinger Weg 16	Neresheim	2571	3264	07326 5539
+39	Härtsfeldhalle	Karl-Bonhoeffer-Straße 16	Neresheim	2572	3266
+45	Tartanplatz			2576	3267
+24	Physiotherapie Michael Riek			2555	3325	07326 6701
+22	SRH-Fachkrankenhaus für Neurologie	Kösinger Straße 11	Neresheim	2562	3359
+60	Schützenheim Enzian-Schützen Forheim e. V.			2578	4492
+67	Schmiedestein			2723	920
+87	Kleintierzuchtverein Neresheim und Umgebung e.V.		Neresheim	2655	2948
+44				2810	963
+66	Zeiss - Museum der Optik	Carl-Zeiss-Straße 22	Oberkochen	2831	1006	07364 203408	www.zeiss.de/corporate/de_de/innovation-und-technologie/zeiss-museum-der-optik.html	Mo–Fr 9:00–17:00
+39	Dreißentalhalle	Dreißentalstraße 14	Oberkochen	2836	1027
+24	Physiotherapie Mona Dörr	Dreißentalstraße 5	Oberkochen	2831	1038	07364 9556556	www.physio-doerr.de	Mo–Do 7:00–12:30, 14:00–19:00; Fr 8:00–12:00
+31	Patthasaya Thai Massage	Heidenheimer Straße 42/1	Oberkochen	2819	1038	0163 8753936	www.patthasayathaimassage.de	Mo–Fr 10:00–18:30
+1	Mayer			2832	1054
+72	Stadtbibliothek	Heidenheimer Straße 1	Oberkochen	2839	1058	07364 5100		Mo–Fr 10:00–12:00, 15:00–18:00; Sa 10:00–12:00; Mi zu; Feiertag zu
+31	Oy Thai Massage	Aalener Straße 5	Oberkochen	2845	1061	07364 9575898
+67	Märzenbuckel			2771	1079
+87	Modelleisenbahner	Bahnhofstraße 21/1	Oberkochen	2822	1081		http://www.eaco-ev.de
+67	Oberer Rodstein			2800	1143
+66	Fliegendes Museum	Römerstraße 22	Neresheim	2800	2668		www.luftraum-sued.de
+67	Weiherberg			2772	4575
+67	Lupe			2916	173
+67	Volkmarsbergturm		Oberkochen	2922	862
+60	Schützenhaus	Dreißentalstraße 110	Oberkochen	2857	903
+39	Sporthalle	Katzenbachstraße 47	Oberkochen	2876	1029
+44				2892	1038
+0	Praxis am Gutenbach Karl Elmer	Heinz-Küppenbender-Straße 16	Oberkochen	2875	1059	07364 921212	www.arztpraxis-oberkochen.de
+66	Heimatmuseum	Aalener Straße 19	Oberkochen	2851	1070		oberkochen-heimatverein.de/heimatmuseum	1. So im Monat 10:00–12:00
+0	Hausarztpraxis Dr. med. Matthias Wingert	Walther-Bauersfeld-Straße 49-51		2882	1080	07364 3769880	www.praxis-wingert.de
+23	Dr. med. Carmen Wörz			2855	1083	07364 9589929		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–10:00
+1	Dr. Iljo Mitrov			2855	1085			Mo–Fr 8:00–12:00, Di 14:00–18:00
+52				2872	1090
+67	Tierstein			2914	1107
+24	Krankengymnastik Böttcher	Aalener Straße 52	Oberkochen	2857	1109	07364 919485	physioboettcher.de
+44				2885	1145
+33	Fitnesstudio			2854	1167
+40	Kocherbad	Aalener Straße 88	Oberkochen	2861	1180		www.kocherbad.de	Di–Fr 13:00–21:00; Sa–So 10:00–18:00; Feiertag 10:00–18:00
+39	Sportzentrum Schwörz			2861	1184
+42	Tennis-Club Oberkochen	Beim Carl-Zeiss-Stadion 7	Oberkochen	2890	1229		http://www.tc-oberkochen.de
+46				2898	1246
+63	Modellfluggruppe Ostalb			2911	2293
+56	SÖRLI Islandpferdehof			2937	2585		http://www.islandpferdehofsoerli.de
+30	Heilpraxis Sybille Weißgerber			2904	2599	07367 9599827		Mo–Fr 8:30–18:00
+45				2928	2663
+44				2926	2667
+67	Langerstein			3017	1049
+44				2971	1135
+50				2971	1142
+54	MGC Oberkochen			2961	1142
+45				2970	1142
+67	Pfaffenstein			2983	1375
+38,60	Schützenhaus	Ringstraße 68	Aalen	2994	1773
+73	Klavierschule Schneebeli	Bürgerstraße 4	Aalen	2999	1827
+1	Kuhnert Rainer	Bürgerstraße 2	Aalen	2999	1831	073674647		Di, Mi 8:30–11:30, Mo, Do 8:30–11:30, Fr 8:30–11:30, Mo, Do 14:00–16:15, Di, Mi 14:30–17:45
+1	Kuhns Volker Dr.med.dent.			3016	1833
+23	Lothar Weber	Bühlstraße 16	Aalen	2984	1848	073672405		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+72	Bücherei Ebnat			2993	1872
+40	Lehrschwimmbecken			3011	1880
+39	Jurahalle	Thurn-und-Taxis-Straße 25	Aalen	3011	1903
+50				3025	1904
+56	Reit- und Zuchtanlage Dauser			2991	2580	073 67 71 02
+39	Sportfreunde Dorfmerkingen			2972	2997
+39	Sporthalle	Felsenstraße 56	Neresheim	2955	3129
+67	Freilass			3003	3328
+56	Sun Ranch			2970	4863
+67	Remsterrassen			3104	243
+39	Remshalle	Amselweg 12	Essingen	3101	248
+66	Dorfmuseum Essingen	Rathausgasse 1	Essingen	3074	249		dorfmuseum-essingen.de
+33	Fit+	Rathausgasse 2	Essingen	3073	251		essingen.fitplus-club.de
+72	Bürgerbibliothek Essingen			3079	258		www.essingen.de/Startseite/leben+_+soziales/buergerbibliothek.html	Di 15:00–18:00, Do 15:00–18:00, Fr 9:00–12:00
+52				3091	258
+1	Dr. Schrempf Zahnarzt			3094	270
+23	Remspraxis			3095	270			Mo–Fr 8:00–13:00, Mo, Do 15:00–17:00, Di 15:00–18:00
+24	Ammon Physiotherapie			3095	270			Mo–Fr 7:00–12:30, 14:00–20:00
+23	Dr. Brenner	Tauchenweilerstraße 9	Essingen	3057	277	07365 340
+23	Dr. Esber	Aalener Straße 1	Essingen	3102	299	07365 919172		Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Feiertag zu
+1	Praxis für Zahnheilkunde Dr. Markus Friedlein	Heerweg 34	Essingen	3114	299			Feiertag zu, Mo, Di, Do 8:00–12:00, Mo, Do 14:00–18:00, Di 13:00–17:00, Mi 7:30–13:00, Fr 8:00–13:00
+46				3104	323
+45				3111	324
+50	Skaterpark			3112	327
+39	TSV Essingen			3122	339
+38,60	Schützenhaus Essingen	Auf der Oberburg 2	Essingen	3053	343		http://www.sv-essingen.com/startseite/
+39	Schönbrunnenhalle	Am Schönbrunnen 2	Essingen	3121	352
+67	Falkensturz			3095	487
+67	sBänkle			3145	780
+45				3064	1853
+86	Jugendzentrum Ebnat	Krautgartenweg 20	Aalen	3065	1854
+24	Aktivital Physio			3052	1880	07367 9249210	www.aktivital-physio.de
+67	Aussichtspunkt 4			3128	4610
+45				3066	4639
+67	Aussichtspunkt 3			3149	4647
+39	Mehrzweckhalle			3060	4652		www.ederheim.de
+49	DAV Boulderzentrum Ostalb	Schnaitbergstraße 3	Essingen	3238	267		www.alpenverein-schwaben.de/boulderzentrum-ostalb	Mo–Fr 14:00–23:00; Sa–So 9:00–22:00; Feiertag offen like Sunday
+63	Modellfluggruppe Essingen e.V.			3172	436
+62	Activated Lasertag	Carl-Zeiss-Straße 79	Aalen	3240	630	07361 4906613	http://activated-lasertag.de	Di–So 15:00–22:00; Feiertag 15:00–22:00
+40,37	Limes-Thermen	Osterbucher Platz 3	Aalen	3194	751	07361 94930	limes-thermen.de	Mo–Do 8:30–21:00; Fr 8:30–22:00; Sa, So, Feiertag 9:00–21:00
+24	Physiotherapie in den Limes-Thermen	Osterbucher Platz 3	Aalen	3197	754	07361949316	www.limes-thermen.de	Nach Vereinbarung
+67	Aalbäumle		Aalen	3171	893
+23	Dipl. Psych. Astrid Triebel	Mährenstraße 5	Aalen	3236	1000	07361526870
+67	Schwabenliesel			3150	1132
+50	Skateanlage Knöcklingstraße			3171	1221			Mo–So 7:00–20:00
+72	Ortsbücherei Unterkochen im Rathaus	Rathausplatz 9	Aalen	3167	1253	07361 988018	http://www.aalen.de
+24		Rathausplatz 4	Aalen	3167	1263	0736187384
+23	Stephan Krieg	Heidenheimer Straße 4/1	Aalen	3159	1266	073618809288	www.praxis-krieg.de
+23	Dr. Andreas Strähle/ Michael Maas	Kocherstraße 13	Aalen	3173	1271	0736187979	www.gemeinschaftspraxis-unterkochen.de	Mo, Di 7:30–12:00, 15:00–18:00, Mi 7:30–12:00, Do 7:30–12:00, 16:00–20:00, Fr 7:30–12:00, 14:00–16:00
+1	Dr. med. dent. Armin Buresch	Waldhäuser Straße 7	Aalen	3163	1278		www.dr-buresch.de
+52				3192	1282
+23	Stickel/Neukamm	Vorderer Kirchberg 13/1	Aalen	3154	1289	0736187640	http://www.stickel-neukamm.de
+45				3151	1405
+39	Sporthalle Unterkochen	Otto-Rieger-Platz 2	Aalen	3158	1412
+52	Boulodrome PC Aalen			3162	1426
+72	Kath. Öffentliche Bücherei Waldhausen			3239	2044
+0,14	Praxis Zweigle			3239	2058		praxis-zweigle.de
+67	Ipfblick			3186	4502
+67	Aussichtspunkt 5			3155	4590
+67	Aussichtsplattform westlicher Steinbruch			3183	4618
+67	obere Aussichtsplattform			3170	4635
+67	unterer Aussichtspunkt			3193	4647
+67	Aussichtspunkt 2			3167	4653
+46				3283	635
+1	Jana Renee Ceylan	Weilerstraße 48	Aalen	3318	637			Nach Vereinbarung
+39	Vitasports	Schulze-Delitzsch-Straße 17	Aalen	3277	637	07361 41001	www.vitasports.net
+39	TSG Hofherrnweiler-Unterrombach			3293	657
+23	Thomas Schäfer	Weilerstraße 23	Aalen	3314	662	07361 924208	www.aalen-krankengymnastik.de
+1	Zahnarztpraxis Dr. Alisa Stegmeier	Hofherrnstraße 2	Aalen	3319	664	07361 44066	www.zahn-aa.de	Mo–Di 7:45–12:00, 14:00–18:00, Mi 7:45–12:00, Do 7:45–12:00, 14:00–18:00, Fr 7:45–12:00, 14:00–17:00
+46				3292	667
+1	LVE			3320	686	07361 8299821	zahnarzt-einsiedel.de	Mo 10:00–20:00; Di 8:00–17:30; Mi 14:00–20:00; Do 8:00–14:00; Fr 7:30–13:30
+23	MEDI-MVZ Aalen	Weilerstraße 8	Aalen	3319	686	07361 41686	aerzte-vorort.de/aalen/
+24	Physio Frank			3320	687	07361 5552373	www.physio-frank.de
+31	Wohlfühl Oase	Schumannstraße 48	Aalen	3341	697	07361 4604251	http://www.wohlfuehl-oase-aalen.de	Mo–Fr 9:00–18:00
+51	Dirtline Dürrwiesen			3292	708		www.aalen.de/pumptrack-und-dirtline-duerrwiesen.179216.25.htm
+23	Armin Schiele	Johann-Sebastian-Bach-Straße 4	Aalen	3340	760	07361 41011
+34,75,33	Fair Fitness plus	Stuttgarter Straße 126	Aalen	3311	843	07361 4909005	fairfitness-plus.de	Mo, Mi 8:00–22:00; Di, Do, Fr 8:00–21:00; Sa, So 9:00–20:00
+29	Praxis für Podologie - D. Grau	Stuttgarter Straße 70	Aalen	3338	889	07361 5579209
+24	PROPHYSIO	Untere Wöhrstraße 1	Aalen	3344	902
+23	Dorothea Stahl-Winkler	Zochentalweg 17	Aalen	3279	902	07361529877
+23	Michael Timm	Zochentalweg 17	Aalen	3279	904	07361935916
+44				3284	930
+66	Kesselhaus			3336	963
+35,33	Active Gym Aalen			3342	1004	07361 8049150	active-gym-aalen.de	Immer offen
+87,66	Eisenbahnfreunde Aalen e.V.	Walkstraße 22	Aalen	3343	1018		http://www.efa-aalen.de
+31	Relax Lounge Aalen	Ulmer Straße 80	Aalen	3328	1020	01515 9844205	http://www.relax-lounge-aalen.de
+23	MediZe - Frank Michael Raab	Alte Heidenheimer Straße 98	Aalen	3331	1052	07361 36980	http://www.medize-aalen.de
+39	Petro Pawlidis GmbH			3330	1053		www.petro-fitness-reha.de
+23	Dr. Jürgen Reiser/Dr. Andreas Röhrle/Dr. Josef Diemer			3294	1096	073615280710	zahnaerzte-im-wiz.de
+33	Fitness First	Ulmer Straße 142	Aalen	3285	1131	0736198810	www.fitnessfirst.de/clubs/aalen	Mo–Fr 6:00–23:00, Sa, So 8:00–21:00
+51	Bikepark Waldhausen			3281	1989
+46,44	SVW - Rasenplatz			3275	1999
+38	SV Waldhausen			3271	2002		www.svwaldhausen.de
+87	Gänsberghütte	Hohenloher Straße 44	Aalen	3251	2468		waldhausenaalen.albverein.eu/unsere-gaensberghuette/
+46	Beachvolleyball			3281	3043
+46	Beachvolleyball			3281	3144
+31	Sommai Thaimassage	Friedhofstraße 11	Bopfingen	3255	3678	07362 920221	http://www.sommai-thaimassage.de	Mo–Fr Morgengrauen–Dämmerung; Sa, So, Feiertag zu
+39	MSC Trochtelfingen			3332	4000
+46				3266	4092
+44				3264	4095
+39	Römerhalle			3270	4325
+34	Pilates & more			3413	596		www.pilates-aalen.de
+45				3371	599
+44				3429	601
+1	WellandDent	Wellandstraße 74	Aalen	3413	602		http://www.wellanddent.de
+39	Rombachhalle	Biberweg 28	Aalen	3434	619
+87	Kulturclub Antakya-Aalen e.V.	Wellandstraße 30	Aalen	3390	646
+23	Gemeinschaftspraxis Dr. med. Kolb & Dr. medic Frankowski	Hofherrnstraße 50	Aalen	3352	656	07361 44600	http://www.hausarztpraxis-drkolb-hoffmann.de	Mo, Di 8:00–11:30, 14:00–18:00; Mi 8:00–11:30; Do 8:00–11:30, 14:00–19:00; Fr 8:00–11:30
+36	Calisthenics park			3404	666			Immer offen
+72	Gebäude 3	Anton-Huber-Straße 17	Aalen	3404	670	07361 5764805	www.hs-aalen.de/de/facilities/3
+85	Vereinsheim VdH Aalen	Badgasse 50	Aalen	3432	689
+66	explorhino - Science Center / Schülerlabor	Beethovenstraße 12	Aalen	3369	713	07361 5761800	explorhino.de	Di–Mi 10:00–14:00; Do–So 10:00–18:00; Feiertag 10:00–18:00; Schulferien 10:00–18:00; Mo zu; 24. Dez–26. Dez zu; 31. Dez zu; 1. Jan zu
+46				3372	732
+39	Aalener Sportallianz (Sportzentrum im Rohrwang)			3425	736
+39	VfR			3408	772
+44				3354	792
+39	Taalentschmiede			3408	793
+56	Reiterverein Aalen und Umgebung e.V.			3426	795		www.reiterverein-aalen.de
+24	Rosemarie Hägele	Silcherstraße 12	Aalen	3373	811	07361 62409		Nach Vereinbarung
+39	Ulrich-Pfeifle-Halle	Parkstraße 15	Aalen	3402	822
+44				3390	827
+49	Reiner-Schwebel-Kletterhalle	Parkstraße 17	Aalen	3402	828	07361 8908374	kletterhalle-aalen.de	Mo zu; Di–Fr 16:30–22:30; Apr–Sep: Sa, So, Feiertag 14:00–20:00; Okt–März: Sa 13:00–21:00; Okt–März: So, Feiertag 10:00–21:00
+39	Jahnturnhalle	Parkstraße 11	Aalen	3392	831
+45				3389	832
+44				3397	838
+66	Limesmuseum	Sankt-Johann-Straße 5	Aalen	3362	843	07361 5282870	http://limesmuseum.de	Di–So 10:00–17:00
+65	Reiterkastell Aalen			3357	847			Di–So 10:00–17:00; Feiertag offen
+73	Musikschule Spilek			3382	860	07361 69814	www.musikschule-spilek.de
+66	Haus der Stadtgeschichte	Sankt-Johann-Straße 3	Aalen	3373	867			Sa, So 13:00–17:00
+23	Dr. med. Thomas Vogel			3377	875	07361 68466
+79	STOA / Theater auf der Aal	Bischof-Fischer-Straße 43a	Aalen	3367	885		www.theater-stoa.de
+23	Bernd Wiedmann	Friedrichstraße 54	Aalen	3397	891	07361 9758323
+25,9	Dr. Rainer Claß (Chirotherapie, Sportmedizin, Akupunktur)	Friedrichstraße 54	Aalen	3395	891	07361 680808
+19	Dr. Birgit-Irene Schimpfle (Plastische und Ästhetische Chirurgie, Handchirurgie)	Friedrichstraße 54	Aalen	3396	891	07361 66465
+23	Dr. Klaus Winkler	Friedrichstraße 54	Aalen	3397	892	07361 64500
+39	Karl-Weiland-Halle	Friedrichstraße 72	Aalen	3420	893
+39	THG Halle			3417	893
+23	Dr. Bettina Oberück	Friedrichstraße 54	Aalen	3396	893	07361 66465
+39	Thomas-Zander-Halle	Friedrichstraße 52	Aalen	3393	893
+50				3386	894
+44				3410	897
+1	Dr. med. dent. Werner Baur	Bischof-Fischer-Straße 40	Aalen	3363	897	07361 68311
+36				3390	898
+75	ADTV-Tanzschule Brigitte Rühl	Friedrichstraße 34	Aalen	3376	900	07361 64594	www.tanzschule-ruehl.de
+34,33	Yogaraum Aalen	Gartenstraße 16c	Aalen	3365	902	07361 975198	http://yogaraum-aalen.de
+3	Dr. med. Martina Allgeyer	Friedhofstraße 15	Aalen	3379	902	07361 62828		Mo, Mi 8:00–12:00, 14:00–17:00; Di, Do 8:00–14:00; Fr 7:00–11:30; Feiertag zu
+24	Physiotherapie Schneider			3379	904	07361 889423
+86	Haus der Jugend			3385	908
+4	Kinderärztin Dr. med. Heike Crane			3378	912			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+24	Michael Harner	Gartenstraße 1/1	Aalen	3365	913	073615249285
+3	Reinhold J. Romics	Gartenstraße 1	Aalen	3366	913			Mo–Fr 7:30–13:00
+23	Dr. Thorsten Neugebauer	Friedhofstraße 1	Aalen	3373	914	0736164393
+27	Rosa Korczak-Frank (Atem-, Stimm-, Sprechtherapie)	Gartenstraße 1	Aalen	3366	914	07361526252
+23	Gudrun Kunze	Friedhofstraße 1	Aalen	3381	915	073615559545
+3	Frauenarztpraxis Winkler Girelli	Friedhofstraße 1/1	Aalen	3373	916	07361 66088	winkler-girelli.de
+23	Dr. Hartmann Klawitter	Gmünder Straße 16	Aalen	3365	916	07361 955040
+34,33	Yoga Birger Piechotta			3390	917	07366 9114978	www.yoga-birger-piechotta.de
+1	Simone Nagel	Gmünder Straße 18	Aalen	3364	917	07361 9859830	http://zahngesundheit-aalen.de	Mo, Di 7:00–15:00; Mi 13:00–19:00; Do 8:00–16:00; Fr 7:00–12:00; Sa, So, Feiertag zu
+31	Nattida Thaimassage			3391	918			Mo–Sa 9:00–20:00
+31	Reth Thaimassage	Storchenstraße 1	Aalen	3386	919	015234355496	www.reth-thaimassage-kosmetik.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+75	The Room	Gmünder Straße 8	Aalen	3375	919
+0,10	Dr. Ursula Bösl (Allgemeinmedizin, Innere Medizin)	Wiener Straße 1	Aalen	3404	919	0736161590	http://www.gastroenterologie-aalen.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+29	Medizinische Fußpflege Steffie Heimann			3391	920			Mo–Fr 8:30–17:00, Mo, Do 17:00–20:00
+12	Dr. Albrecht Bezler (Lungen- und Bronichalkunde)	Weidenfelder Straße 1	Aalen	3401	921	0736162266
+23	Dres. Dieter/Christian Rathgeber	Wiener Straße 1	Aalen	3404	921	0736161190	www.dr-r.de	Nach telefonischer Vereinbarung
+0	Hausarztpraxis Aalen	Marktplatz 26	Aalen	3365	921			Mo 8:00–11:00, 16:00–18:00; Di, Do 8:00–11:00, 16:00–19:00; Mi, Fr 8:00–12:00
+23	Dr. Wolfgang Schmetzer/Dr. Walter Auer	Weidenfelder Straße 1	Aalen	3400	921	07361 68666
+72	Stadtbibliothek	Gmünder Straße 9	Aalen	3369	921	07361 522581	http://lissy.aalen.de	Mo–Di, Do–Fr 12:00–18:00; Mi 9:00–18:00; Sa 10:00–13:00; Feiertag zu
+72	Deutsche Esperanto-Bibliothek			3367	921
+77	Volkshochschule Aalen	Gmünder Straße 9	Aalen	3368	921	07361 9583 0	www.vhs-aalen.de
+23	Dr. Theodor Kern	Weidenfelder Straße 1	Aalen	3399	922	07361 32297
+11	Dres/Sabine/Michael Kuklinski (Kardiologie)	Weidenfelder Straße 1	Aalen	3401	922	07361 6313	www.kardiologie-aalen.de
+6	MVZ Augenheilkunde	Wiener Straße 1	Aalen	3404	922	07361 921380		Mo–Fr 8:00–12:00, Mo 15:00–17:00, Di–Fr 14:00–17:00
+24	Dietmar Romer	Weidenfelder Straße 1	Aalen	3398	922	07361 68848
+8,9,19	Dr. Harold Eisele/Dr. Gerald Merklin/Mathias Wagenblast (Unfallchirurgie, Sportmedizin …	Weidenfelder Straße 1	Aalen	3400	923	07361 61290	http://orthopaedie-aalen.de
+23	Facharztzentrum Aalen	Weidenfelder Straße 1	Aalen	3400	923	07361 68666	facharztzentrum-aalen.de	Mo–Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00; Feiertag zu
+3	Kinderwunsch-Zentrum-Aalen	Weidenfelder Straße 1	Aalen	3400	923	07361 62021	kinderwunsch-aalen.de	Mo–Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+10	Dr. Silvia Bilger-Rau	Weidenfelder Straße 1	Aalen	3399	923	07361 62021	http://bilger-rau.de
+23	Dr. Dipl.-Päd. Martin Seiler	Weidenfelder Straße 1	Aalen	3402	923	07361 555385
+23	André Felgenhauer	Weidenfelder Straße 1	Aalen	3401	924	07361 34545
+79	Theater der Stadt Aalen	Marktplatz 4	Aalen	3376	924	07366 3793 0	http://www.theateraalen.de
+23	Stefan Schäffauer	Weidenfelder Straße 1	Aalen	3400	924	07361 64755
+31	Pingpong thai massage			3389	925	0157 76648607	pingpong-thai-massage.com	Mo–Fr 10:00–19:00; Sa 10:00–15:00; nach Vereinbarung
+28	Franziska Bartels	Radgasse 12		3386	925	07361 370 50 90	verhaltenstherapie-bartels.de
+28	Lisa Haas	Radgasse 12		3386	925	0176 50705135
+28,16	Christin Golombek	Radgasse 12	Aalen	3386	925	0176 50667384
+33	Kieser Training	Nördlicher Stadtgraben 6	Aalen	3403	927	07361 8053710	www.kieser-training.de/studios/aalen/	Mo–Fr 7:30–21:30; Sa, So 9:00–18:00
+66	Kunstverein Galerie	Marktplatz 4	Aalen	3377	928
+27	Dr. Gabriela Barthel	Mittelbachstraße 23/1	Aalen	3390	930	073615579494	http://www.intensiv-therapie.de	Nach Vereinbarung
+66	Urweltmuseum	Reichsstädter Straße 1	Aalen	3379	930	07361 6556	http://www.urweltmuseum-aalen.de	Mo, Di, Do–Sa 9:00–17:00; Mi 9:00–13:30; Feiertag, So 12:30–17:00
+7	Dr. med. K.-D. Gaerisch Hals-Nasen-Ohrenarzt	Mittelbachstraße 8	Aalen	3384	934	07361 66018	hno-aalen.de	Mo–Do 9:00–11:00; Mo, Di, Do 16:00–17:30; Fr 8:00–14:00; Feiertag zu
+23	Dr. med. Tanja Burk	Spritzenhausplatz 4	Aalen	3390	941			Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 9:00–14:00
+23	Dr. Udo Tiefenbacher/ Dr. Andreas Heintzen	Löwenstraße 10/3	Aalen	3389	942	0736161110		Mo–Fr 8:00–11:30, 14:30–17:00
+23	Schönacker / Ressler	Stuttgarter Straße 31	Aalen	3358	942
+6	Dr. med. Ulrich Schneider			3364	943	07361 61361		Mo–Do 8:00–11:30, 14:00–16:00; Fr 8:30–12:30
+6	Augenkompetenz Zentren Aalen	Südlicher Stadtgraben 13	Aalen	3365	945	07361 61361	augenkompetenzzentren.de	Mo–Do 8:00–11:30, 14:00–16:00; Fr 8:30–12:30
+24	PhysioWelt			3381	945
+26	Opferkuch-Gentner	Reichsstädter Straße 22-22/1	Aalen	3380	946	0736162120	www.go-therapie.de
+24	Physiotherapie Axel Staudenmaier			3380	946		http://www.physiotherapie-staudenmaier.de
+10	Dr. med. Tanja Burk	Bahnhofstraße 39	Aalen	3415	947	07361 62194		Mo 8:00–13:00, 14:30–18:00; Di–Do 8:00–12:00; Di, Do 15:00–18:00; Fr 9:00–14:00
+1	Nikolaus Kuschill/Andreas Stegmeier	Südlicher Stadtgraben 11	Aalen	3366	947	07361 960606
+23	Praxisklinik Kochel			3426	948	07361 960066	www.praxisklinik-kochel.de
+23	Praxisklinik MKG	Bahnhofstraße 35	Aalen	3411	948			Mo, Di, Do 7:30–16:00; Mi 7:30–18:00; Fr 8:30–12:00
+3	Frauenärztin N.Kornelsen	Bahnhofstraße 22-38		3403	948	07361 969174	xn--frauenrztin-kornelsen-b2b.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu; nach Vereinbarung
+24	Jürgen Mühlbacher	Bahnhofstraße 6	Aalen	3389	950	07361 61617
+24	PhysioWelt Aalen	Stuttgarter Straße 24	Aalen	3366	950	07361 5007810	physiowelt-aa.de	Mo–Do 8:00–19:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+3	Dr. Milada Grimm (Gynäkologie)	Bahnhofstraße 22	Aalen	3404	950	07361969174
+1,2	Dr. Niko Schepp			3394	951
+75	Die neue Tanzschule	Bahnhofstraße 38	Aalen	3413	953	07361 980943	die-neue-tanzschule.de
+23	Dr. Albrecht Bullinger	Bahnhofstraße 22-36	Aalen	3405	953	07361 96380
+30,25	Osteopathiepraxis T. Farian& H. Wolf	Östlicher Stadtgraben 15	Aalen	3370	953			Nach telefonischer Vereinbarung
+16	Dipl. Psych. Karl Heinz/ Sabine Staffen (Verhaltenstherapie, Hypnosebehandlung)	Bahnhofstraße 30-36	Aalen	3405	954	07361 74235
+19	Dr. Dr. Klaus Zirn (Mund-, Kiefer-, Gesichtschirurgie, ästhetisch-plastische Operationen)	Bahnhofstraße 30-36	Aalen	3405	954	07361 960066
+23	Dr. Johannes Bonanati	Bahnhofstraße 22-36	Aalen	3406	955	07361 66077	kinderaerzte-im-netz.de
+80	Kino am Kocher	Georg-Elser-Platz 1	Aalen	3441	970		www.kino-am-kocher.de
+73	Musikschule der Stadt Aalen	Georg-Elser-Platz 1	Aalen	3440	972	07361 52 2650	www.aalen.de/musikschule-aalen.171524.25.htm	Mo, Mi, Fr 10:00–12:00; Di, Do 13:00–16:00
+78	KulturBahnhof Aalen (KUBAA)	Georg-Elser-Platz 1	Aalen	3437	973		kubaa-aalen.de
+79	Theater der Stadt Aalen	Georg-Elser-Platz 1	Aalen	3434	973		www.theateraalen.de
+50				3375	980
+25	Osteopathie Johannes Loos	Eugen-Hafner-Straße 2	Aalen	3438	980	07361 9163438	www.osteopathie-stadtoval.de	Nach Vereinbarung
+33	TopFit	Ulmerstraße 45	Aalen	3351	986		www.topfit.fitness/aalen-ulmerstrasse/	Immer offen
+1	Dr. Eva Krauß			3361	992	07361 32727	zahnaerztin-aalen.de
+23	Gertrud Stephan-Hauser (Praxis für gesundes Leben und Selbstentfaltung)	Ziegelstraße 17	Aalen	3383	1010	07361 5559290
+24	Thomas Kiesling	Ziegelstraße 17	Aalen	3383	1011	073615292233
+39	Max-Eyth-Halle	Max-Eyth-Straße 24	Aalen	3396	1018
+28	EUTB Ostalb	Ziegelstraße 27	Aalen	3387	1023	07361 62997	gemeindepsychiatrie-ostalb.de/eutb
+23	Dr. Heinrich Schappacher/Rudolf Felix Markgraf	Ziegelstraße 28	Aalen	3387	1031	07361 36110	www.schappacher-markgraf.de
+39	Galgenberghalle	Galgenbergstraße 50	Aalen	3404	1039		www.aalen.de/galgenberghalle.3730.25.htm
+40	Hirschbachbad Aalen	Hirschbachstraße 68	Aalen	3445	1072	073619525700	www.sw-aalen.de/privatkunden/baeder-freizeit/hirschbachbad-aalen/hirschbachbad-aalen	Mo 10:00–21:00, Di–Fr 6:15–21:00, Sa, So, Feiertag 8:00–20:00
+45				3441	1132
+23	Thomas Fahrian	Schellingstraße 25	Aalen	3401	1135	0736132322	http://physio-fahrian.de
+44				3361	1156
+67	Baierstein			3415	1413
+67	Bärenstein			3398	1419
+44				3393	3978
+40	Hermann–Hahn–Freibad			3391	3979
+46				3394	3982
+45	Korbball			3392	3984
+40	Freibad Marienhöhe			3411	4900		www.noerdlingen.de/kultur-und-freizeit/baeder/freibad/
+46				3401	4904
+45				3401	4907
+7	HNO-Praxis Dr. med. Michael Hillenbrand	Oskar-Mayer-Straße 44	Nördlingen	3439	4946	09081 25311	www.dr-med-michael-hillenbrand.de/galerie	Mo, Di, Do, Fr 8:00–12:00; Mo, Di, Do 14:30–18:00; Mi 8:00–13:00; Fr 13:30–15:30
+45				3428	4971
+40	Städtisches Hallenbad			3425	4978
+17	Ries-Urologie	Stoffelsberg 5	Nördlingen	3369	4992	090819068	www.ries-urologie.de	Mo–Do 8:00–12:00; Fr 8:00–13:00; Mo, Di, Do 13:30–16:30
+22	Stiftungskrankenhaus Nördlingen	Stoffelsberg 4	Nördlingen	3368	4997		donkliniken.de/klinik-noerdlingen/
+85	Boxerclub Aalen			3509	193
+85	Verein Deutscher Schäferhunde Ostalb Sitz Aalen			3508	197
+60	Schützengilde Aalen e.V.	Stadionweg 41	Aalen	3469	715		www.schuetzengilde-aalen.com
+20	Dr. Schmidberger/Dr. Heuchemer/Dr. Kolb (Radiologie, Nuklearmedizin, Ultraschall …	Im Kälblesrain 2	Aalen	3490	840	07361 57240		Im Ostalb–Klinikum
+23	Notfallpraxis Aalen	Im Kälblesrain 1	Aalen	3483	842	0180 0 73614		Mi 13:00–21:00; Fr 16:00–21:00; Sa, So, Feiertag 10:00–20:00; Mo, Di, Do 18:00–21:00
+22	Zentrale Notaufnahme Ostalb-Klinikum Aalen	Im Kälblesrain 1	Aalen	3482	843			Immer offen
+23	Dr. Wiltraud Hoffmann	Im Kälblesrain 2	Aalen	3484	845	07361 66670		Im Ostalb–Klinikum
+21,10	Dr. Schnizler/Dr. Wahl/Dr. Kern (Innere Medizin, Nephrologie, Dialyse)	Im Kälblesrain 2	Aalen	3493	846	07361 551900		Im Ostalb–Klinikum
+7	Dirk Pätzmann (HNO) / Dr. Josef Zech (HNO)	Im Kälblesrain 2	Aalen	3494	848	0736197650	www.hno-aerzte-im-netz.de/aerzte/aalen/aalen_zech_paetzmann/startseite.html	Im Ostalb–Klinikum
+19	Dr. Peter Wirsing (Gefäßchirurgie, Phlebologie, Proktologie, chronische Wunden, Dekubitus)	Im Kälblesrain 2	Aalen	3486	848	07361 551161
+23	Michael Jast	Im Kälblesrain 2	Aalen	3482	850
+23	Dr. Sandra Röddiger, Dr. Ralf Kurek (Strahlentherapie Ostalb-Praxis für perkutane und …	Im Kälblesrain 1	Aalen	3482	850	07361 557900	www.strahlentherapie-ostalb.de
+23	Dr. Klaus Holtz	Im Kälblesrain 2	Aalen	3486	851	07361 526244
+23	Onkologische Tagesklinik (Brust- und Darmzentrum)	Im Kälblesrain 1	Aalen	3483	852	07361 551280
+22	Ostalb-Klinikum Aalen	Im Kälblesrain 1	Aalen	3490	860	07361 550	www.ostalbklinikum.de
+32	Entbindungsstation			3492	864
+39	Weidenfeldhalle 1	Steinbeisstraße 8	Aalen	3527	901
+39	Weidenfeldhalle 2			3531	903
+81	Hackwerk & Chaostreff Aalen	Blezingerstraße 15	Aalen	3544	906		aalen.space
+23	S. Triebner/J. Tobuschat	Heinrich-Rieger-Straße 15	Aalen	3482	934	0736168800	www.urologie-aalen.de	Mo–Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00
+33	Fair Fitness Aalen	Heinrich-Rieger-Straße 22	Aalen	3493	943	07361 8261366	fair-fitness.com	Mo–Fr 6:00–23:00, Sa–So 7:00–23:00
+80	Kinopark Aalen	Eduard-Pfeiffer-Straße 7-13	Aalen	3473	949	07361 95550	http://kino-aa.de	Okt–Apr: Mo–Fr ab 15:00; Okt–Apr: Sa, So ab 13:30; Okt–Apr: Schulferien ab 13:30; Mai–Sep: Mo–So ab 15:00
+33	Move Fitnesstudio			3472	952	07361 62850	http://move-fitness.de	Mo–Fr 8:00–22:00; Sa 10:30–15:00; So 9:30–13:00
+61	Liberty	Eduard-Pfeiffer-Straße 5	Aalen	3479	953	07361 556456	billardcafe-liberty.de	Mo–Do 16:00–24:00, Fr–Sa 16:00–2:00, So 14:00–24:00
+33	TopFit	Bahnhofstraße 111	Aalen	3476	959	07361 9809388	www.topfit.fitness/aalen-bahnhofstrasse/	Immer offen
+44				3465	1035
+46				3470	1111
+39	Aalener Sportallianz (Sportzentrum im Hirschbach)			3469	1130
+39	FV Viktoria Wasseralfingen			3547	1184
+56	Reithalle	Kugeltalstraße 25	Lauchheim	3544	2303
+60	Schützenbund Bopfingen 1960 e. V	Sandberg 9	Bopfingen	3506	3356
+38,41	FC Schloßberg Vereinsgebäude	Buchfeldstraße 53	Bopfingen	3475	3540		fc-schlossberg.jimdofree.com
+38,60	Schützenhaus	Beibergstraße 26	Bopfingen	3476	3624
+66	Geschichte der jüdischen Gemeinde in Pflaumloch			3506	4350
+41	Berger Wiese			3483	4757
+28	Praxis für Psychotherapie Simone Breuer	Nähermemminger Weg 4		3493	4790	09081 2722 920	praxisbreuer.net	Mo, Mi 18:10–19:10; Fr 14:00–15:20
+87	PFC - Pfadfinder für Christus	An der Baldinger Mauer 5	Nördlingen	3523	4837
+52				3535	4838
+1	Zahnarztpraxis Christian Leue	Am Stänglesbrunnen 4		3499	4851	09081 87887
+23	B. Heilbronner-Zuber	Herrengasse 47	Nördlingen	3527	4862
+7	Schmidtmayer (HNO)	Polizeigasse 20	Nördlingen	3507	4867	09081 5678	weber-hno.de	Mo, Di, Do, Fr 8:00–12:00; Mi 8:00–13:00; Mo 17:00–19:00; Di, Do 14:00–18:00; Fr 13:00–15:00
+4	Kinderärzte Scharrer-Bothner & Kersten			3508	4868
+66	Rieskratermuseum	Eugene-Shoemaker-Platz 1	Nördlingen	3540	4869	09081 84710	www.rieskrater-museum.de	Feiertag, Di–So 10:00–12:00, 13:30–16:30; Mo zu
+0	Cosmina Bozdoc			3506	4869
+0	Ursula Glombik-Lukassek			3506	4869
+0	Dr. Claudia Völkl	Polizeigasse 11	Nördlingen	3505	4870	09081 86172	www.drvoelkl.de	Mo 8:00–16:00; Di 8:00–20:00; Mi 8:00–12:00; Do 8:00–17:00; Fr 8:00–16:00
+66	Stadtmuseum	Vordere Gerbergasse 1	Nördlingen	3534	4870		www.stadtmuseum-noerdlingen.de
+26	Ergotherapie Haslinger			3505	4870
+66	Infozentrum Geopark Ries	Eugene-Shoemaker-Platz 3	Nördlingen	3537	4871			Di–So 10:00–16:30
+72	Impakt-Bibliothek			3535	4872		http://www.impakt-bibliothek.de	Die Bibliothek kann nach vorheriger Terminvereinbarung genutzt werden
+31	med. Fußpflege - Massage			3527	4873
+86	Seniorentreff der Stadt Nördlingen			3510	4873			Di, Do 14:00–17:00
+24	Physiotherapie Heider			3511	4876
+67	Daniel			3507	4882		www.noerdlingen.de/point-of-interest/poi/kirchturm-daniel-2/info.html
+1	Dr. K. Lichti	Eselerstraße 5	Nördlingen	3458	4889
+30	Naturheilpraxis			3502	4894
+72	Stadtbibliothek			3517	4895
+23	Dr. med. Michael Kroczek	Schäfflesmarkt 3	Nördlingen	3501	4898
+4	Kinderarzt Detlef Grunert			3521	4899
+73	Music Factory private Musikschule			3523	4900		www.musicfactory-noerdlingen.de
+1	Zahnarzt Rainer Grimm			3523	4901
+79	Alte Bastei			3478	4902
+0	Dr. Müller			3493	4902
+10	Dr. Böckh (Internist)			3492	4903
+24	RehaMed Pfaffl	Reimlinger Straße 6	Nördlingen	3492	4905
+1,19	N2 | Mund-, Kiefer- und Gesichtschirurgie			3520	4906	09081 2723894	n2-mkg.de/noerdlingen/	Mo–Do 9:00–12:00, 13:00–18:00; Fr 8:00–13:00
+80	Ries Theater	Kohlenmarkt 4	Nördlingen	3504	4907
+78	Kulturzentrum Ochsenzwinger			3478	4909
+33	My Fitness	Löpsinger Straße 26-28	Nördlingen	3532	4915	09081 272 38 25	www.myfitnessnoerdlingen.de	Mo–So 6:00–22:00
+30	Naturheilkunde S. Leitner	Basteigraben 6	Nördlingen	3476	4916
+0	Dr. Frank und Dr. Bundschuh			3511	4920
+0	Susanne Gabler (prakt. Ärztin)			3469	4921
+24	Krankengymnastik Sobek	Oskar-Mayer-Straße 10	Nördlingen	3472	4927
+66	Stadtmauermuseum			3544	4928		www.noerdlingen.de/kultur-und-freizeit/museen/stadtmauermuseum/poi.html	Di–So 10:00–16:30
+1	Eckhard Meischner			3519	4937
+39	Turnabteilung TSV 1861 Nördlingen			3476	4942
+86	Juze	Lerchenstraße 1	Nördlingen	3548	4948		http://juze-noerdlingen.de
+23	Dr. Michael Chodura			3520	4957
+1	Dr. Florian Ludwig	Voltzstraße 8		3459	4969
+23	Dr. Hermann-Josef Scherrers	Adamstraße 9	Nördlingen	3480	4971	09081 3900		Mo, Di, Do, Fr 8:00–11:30, 15:00–17:30; Mi 8:00–11:30
+66	Bayerisches Eisenbahnmuseum	Am Hohen Weg 6a	Nördlingen	3502	4992	09081 24309	bayerisches-eisenbahnmuseum.de
+87	Modelleisenbahnclub Nördlingen e.V.			3491	4992		mec-noerdlingen.de
+39	Tauziehclub Eiche			3650	739
+45				3639	883
+23	Ergéa Group Deutschland GmbH - RadioOnkologieNetzwerk			3594	1024		ergeagroup.com
+72	Stadtbücherei Wasseralfingen im Bürgerhaus	Stefansplatz 5	Aalen	3649	1026	07361 979144	http://www.aalen.de
+23	Dr. Emil Däschle	Wilhelmstraße 37	Aalen	3633	1034	07361 71391
+1	Dr. Karl Garzorz Zahnarzt	Wilhelmstraße 21	Aalen	3645	1039	07361 78422
+23	Dr. Karl Garzorz	Wilhelmstraße 21	Aalen	3645	1040	0736178422
+23	Christa Hamm-Naacke	Wilhelmstraße 21	Aalen	3646	1040	07361370600
+23	Dr. Andrea Schmetzer/Dr. Thilo Heising	Karlstraße 35	Aalen	3644	1046	0736176466	schmetzer-heising.de/texte/sprechstundenzeiten.html
+23	Dr. Holger Grasselt	Bismarckstraße 38	Aalen	3612	1066	07361 970155
+23	Dr. Stephanie Schölzel	Bismarckstraße 77	Aalen	3637	1075	0736171743
+38	Aalener Sportallianz (TSV-Halle)	Spieselstraße 23	Aalen	3602	1090
+39	Aalener Sportallianz (Sportzentrum im Spiesel)			3595	1104
+45				3607	1113
+46				3593	1125
+40	Freibad Spiesel	Steinstraße 44	Aalen	3605	1129
+66	Besucherbergwerk Tiefer Stollen	Erzhäusle 1	Aalen	3553	1206	07361 970249	www.bergwerk-aalen.de	Di–So 9:30–16:00
+46				3584	2198
+46				3618	3159
+44				3614	3168
+45				3616	3169
+39	Egerhalle	Lauchheimer Straße 44	Bopfingen	3612	3176
+45	Korbanlage auf Graß			3633	3476
+45	Bopfingen Cage			3632	3495
+50				3558	3501
+39	Jahnturnhalle	Jahnstraße 10	Bopfingen	3618	3510
+72	Bücherei Bopfingen			3568	3512		www.bibkat.de/buecherei-bopfingen/	Di, Do 14:00–18:00
+73	Musikschule - Schule am Ipf	Jahnstraße 15	Bopfingen	3634	3521		www.musikschule-bopfingen.de/,Lde/1416752.html
+66	Museum im Seelhaus			3582	3537
+23	Klinik am Ipf	Jahnstraße 24	Bopfingen	3636	3537
+39	TV Bopfingen			3582	3615
+86	Bude Baldingen Beverly Hills			3575	4689
+33	Clever Fit			3589	4691
+39	fit-for-life	Würzburger Straße 20	Nördlingen	3557	4815		fitforlife-gmbh.de
+56	St. Georg			3580	4860		www.reitverein-noerdlingen.de
+46				3550	4912
+44				3551	4914
+80	MovieWorld Nördlingen	Luntenbuck 4	Nördlingen	3565	4932		noerdlingen.kino-movieworld.de
+31	Thai-Lanna			3698	173	07366 4102	www.thai-lanna-massage.de
+60	Schützenkameradschaft Dewangen 1934			3711	186	0171 6039613	www.sk-dewangen.de
+39	Wellandhalle	Rechbergstraße 16	Aalen	3711	307
+39	Städtischer Sportplatz Dewangen			3705	313
+86	Dewanger Jugendorganisation e.V.	Steinhauser Weg 19	Aalen	3708	355
+39	DJK-SV Wasseralfingen 1921			3656	872
+39	Sporthalle Am Schäle	Hofwiesenstraße 55	Aalen	3700	946
+23	Therapiezentrum Kurz	Auchtstraße 10	Aalen	3655	952	07361973048	www.therapiezentrum-kurz.de
+39	Sporthalle im Tal	Hofwiesenstraße 51	Aalen	3701	974
+23	Michael Rehor	Karlsplatz 10	Aalen	3667	1048	07361 5279922
+23	Amplifon Deutschland GmbH	Wilhelmstraße 7	Aalen	3656	1049	07361 970197	www.amplifon.de
+23	Dr. Rainer Schmack	Wilhelmstraße 5	Aalen	3657	1050	07361 79234
+28	Dr. Roman Kuznik (Geburtshilfe und Psychotherapie)	Karlsplatz 9	Aalen	3659	1052	07361 72333
+23	Dres. Aleksandar/Ivan Petrovic	Karlstraße 49	Aalen	3656	1052	07361 74908
+23	Dr. Pavlos Topalidis	Karlsplatz 7	Aalen	3665	1052	07361 79393
+23	Dr. Knut Emke	Karlsplatz 9	Aalen	3667	1053	07361 72232
+23	Dr. Andreas Kalik	Ellwanger Straße 4	Aalen	3669	1062	07361 970656
+23	Dr. Karl-Heinz Auchter/Dr. Thomas Bopp	Karlsplatz 18	Aalen	3668	1063	07361 71188
+45				3727	1086
+39	Glück-Auf-Halle	Kappelbergstraße 34	Aalen	3740	1102
+41	Sportverein Lauchheim e.V.			3733	2422
+45				3724	2424
+46				3732	2464
+42	Tennis Club	Gartenstraße 25	Lauchheim	3728	2468		www.tc-lauchheim.de
+36				3727	2480
+52				3728	2484
+66	Museum im Torturm			3720	2488
+23	Dok am Tor	Bopfinger Straße 2	Lauchheim	3719	2495
+45	Basketballplatz			3691	3456
+44				3688	3459
+36				3687	3460
+46				3738	3474
+39	Turnhalle Oberdorf	Ellwanger Straße 104	Bopfingen	3734	3479
+67	Ipf			3703	3570
+66	Freilichtmuseum am Ipf		Bopfingen	3703	3672		www.bopfingen.de/Startseite/kultur+_+tourismus/freilichtmuseum+am+ipf.html	Immer offen
+86	Riesblick Hütte			3711	4065
+66	Goldbergmuseum			3705	4272			So, Feiertag 14:00–17:00
+39	Reit und Fahrverein Fachsenfeld			3847	395
+38,60	Schützenverein Hubertus Fachsenfeld 1956 e.V.	Frankeneich 3	Aalen	3766	440
+31	Photong Thai-Massage	Waiblinger Straße 4	Aalen	3843	470
+25	Therapiezentrum Kurz	Kirchstraße 1	Aalen	3834	478	07366 59 13	therapiezentrum-kurz.de
+66	Schloß Fachsenfeld	Am Schloß 1	Aalen	3843	481	07366 923030	schlossfachsenfeld.de	Sa 13:00–17:00; So 11:00–17:00
+74	Musikerheim MV Fachsenfeld	Amalienstraße 22	Aalen	3807	493	07366 2480	www.mv-fachsenfeld.de
+66	Sammelsurium-Museum	Reinhard-von-Koenig-Straße 7	Aalen	3770	503		sammelsurium-museum.de	Nach Vereinbarung
+72	Ortsbücherei Fachsenfeld	Kirchstraße 45-47	Aalen	3842	562			Mo, Mi, Fr 14:00–18:00; Do 10:00–12:00
+45	Kleinspielfeld Fachsenfeld			3845	568
+42	TC Rot-Weiß Wasseralfingen			3753	905
+51	Dirtbahn			3821	937
+36	Kneipp Anlage Hofen			3809	1099
+45				3841	1735
+39	Verein der Hundefreunde Westhausen und Umgebung			3780	1774
+0	Ärzte für Allgemeinmedizin Friedrichson/Kluziak	Bahnhofstraße 14	Westhausen	3820	1836
+1	Dr. Klaus Rathgeb	Dalkinger Straße 10/1	Westhausen	3846	1869
+42	Tennisplatz TSV Westhausen			3783	1962
+40	Freibad Westhausen			3793	1971	07363 5440	www.westhausen.de/freizeit-tourismus/freibad/
+46				3753	3962
+64	Wildgehege			3834	4869
+72	Bibliothek in der Zehntscheuer			3949	42		www.abtsgmuend.de/index.php?id=276	Mo zu; Di, Do 10:00–12:00, 13:00–18:00; Mi, Fr 14:00–18:00; Sa 10:00–12:00; Feiertag zu
+42	Steinbachstadion mit Tennisanlagen			3873	555
+83	Verein der Gartenfreunde Fachsenfeld e. V.	Himmling 13	Aalen	3867	589	07366 4849	fachsenfeld.aalen.de/verein-der-gartenfreunde-fachsenfeld-e-v-.3233.262.htm
+87	Kleintierzuchtanlage Himmling			3851	598
+1	Dr. Stefanie Scheuermann & Kollegen	Ulmenstraße 18	Hüttlingen	3914	964	07361 71531	www.zahnaerzte-huettlingen.de
+86	Bürgersaal			3949	988
+23	Dr. med. August Renner	An der Pfitze 10	Hüttlingen	3923	991	07361 55699 0
+86	Kultur- und Sportzentrum Limeshalle	Sulzdorfer Straße 8	Hüttlingen	3946	991
+0	Arztpraxis Olaf Hansen	Bachstraße 20	Hüttlingen	3907	992	07361 970333	http://www.hausarzt-hansen.de
+52				3874	999
+1	Zahnarzt Ulrich Stotz	Bachstraße 6	Hüttlingen	3917	999	07361 9754250
+72	Bücherei im Roten Schulhaus			3932	999		heiligkreuz-huettlingen.drs.de/buecherei-im-roten-schulhaus.html	Di 10:00–11:00, 15:00–18:00, Do 15:00–17:00
+42	TSV Hüttlingen Abt. Tennis			3914	1136
+60	TSV Hüttlingen Abt. Schützen			3916	1144
+72	Bücherei Westhausen			3875	1867		www.se-kapfenburg.de/katholische-oeffentliche-buecherei/	Mi 16:00–18:00
+53	Kegelbahn			3862	1891
+38,41	FC Bayern-Freunde Westhausen	Jahnstraße 1	Westhausen	3860	1891		bayernfreunde-westhausen.de
+39	Wöllersteinhalle	Jahnstraße 6	Westhausen	3858	1906
+51				3857	1914
+41	TSV Westhausen			3864	1927
+46				3867	2903
+46				3938	3535
+39	SC Wallerstein e.V.			3940	4759
+45				3904	4760
+42	TC Wallersheim			3932	4764		www.tcwallerstein.de
+39	SC Wallerstein e.V.			3917	4764
+46				3941	4767
+23	Praxis Dr. Hans-Günther Hurler	Weinstraße 3	Wallerstein	3860	4767
+38	SC Wallerstein	Birkhauser Straße 3		3913	4768
+42	Tennisheim TC Wallerstein	Birkhauser Straße 5	Wallerstein	3930	4772
+46				3963	12
+38	TSG Abtsgmünd Vereinsheim			3964	23
+30,25	AF Therapie &Training, Achim Faul, Osteren			3960	104
+46				3998	772
+87	Heimatliebe Niederalfingen e.V.	Schlierbachstraße 50	Hüttlingen	3983	792
+60	Schützenverein	Strut 4	Rainau	4047	1377
+46				3971	3184
+46				3976	3729
+46				4024	3934
+41	FC Birkhausen 1976			3974	4970
+52				4135	1460
+46				4129	1463
+0	Amir Mirbahaeddin - Allgemeinmedizin			4245	623
+66	Land - und Technikmusum Zipplingen	Gogelhopfengasse 22	Unterschneidheim	4213	4075	07966 790	landtechnikmuseum.de	Apr - Okt 1. und 3. So im Monat 13:00–16:30, oder nach Vereinbarung
+50	Skateanlage			4310	682
+72	Bücherei St. Benedikt			4272	689		se-neuler-rainau.drs.de/neuler/buecherei.html	Mi 16:00–17:30
+78	Neulermer Kulturscheuer Farrenstall			4277	701
+39	Kleinspielfeld Schwabsberg			4295	1370
+46				4259	3262
+86	Vereinsheim "Bude"			4267	4717		www.education94.de
+39	FSV Marktoffingen			4296	4718
+66	Museum KulturLand Ries / Teil 2	Klosterhof 8	Maihingen	4290	4915	09087 9207170	mklr.bezirk-schwaben.de
+66	Museum KulturLand Ries / Teil 1	Klosterhof 3	Maihingen	4280	4931	09087 9207170	mklr.bezirk-schwaben.de
+23	Dr. Visnja Maljak			4290	4963		www.dr-maljak-maihingen.de
+46				4390	2124
+56	Reiterhof Konle			4426	2125		http://www.reiterhof-konle.de
+0	Gemeinschaftspraxis Dr. Gebhard	Dreyerstraße 10	Ellwangen (Jagst)	4449	2133
+63	Modellfluggruppe Unterschneidheim			4449	3480
+41	SpVgg Minderoffingen			4447	4597
+23	Landpraxis			4548	54		www.landpraxis.info
+44				4457	830
+39	Sportzentrum Hungerberg			4483	1320
+46				4472	1465
+39	Eichenfeldhalle	Eichenfeldstraße 19	Ellwangen (Jagst)	4516	1570
+33	TopFit	Dr.-Adolf-Schneider-Straße 20	Ellwangen (Jagst)	4531	1676	07961 9644940	www.topfit.fitness/ellwangen/	Mo–So 6:00–0:00
+39	UL-Fluggelände Walxheim			4535	3271		www.fliegervereinwalxheim.de
+68	Wester-Weiher			4463	3587
+46				4464	3598
+39	Motocross			4451	4813
+79	Riesrandstadel			4543	4985
+67	LGS Turm Jagstblick			4578	1198
+66	Sieger-Köder-Museum	Nikolaistraße 12	Ellwangen (Jagst)	4637	1268	07961 5657816	www.sieger-koeder-museum.de
+44				4599	1271
+66	Alamannenmuseum Ellwangen			4641	1277	07961 969747	http://www.alamannenmuseum-ellwangen.de	Di–Fr 14:00–17:00; Sa, So 13:00–17:00
+45				4604	1279
+86	Bürgerhaus Ellwangen	Wolfgangstraße 13	Ellwangen (Jagst)	4582	1283
+75	Tanzschule	Schöner Graben 43	Ellwangen (Jagst)	4587	1300
+3	Frauenarztpraxis Dr. med. Sebastian Georg Hock	Karlstraße 1	Ellwangen (Jagst)	4644	1305
+0,4	Haus & Familienpraxis im Ärztezentrum	Karlstraße 1	Ellwangen (Jagst)	4643	1305		aerztehaus-ellwangen.de
+6	Augenzentrum Eckert	Karlstraße 1	Ellwangen (Jagst)	4644	1306		www.medizentrum-eckert.de
+23	Ärztezentrum	Karlstraße 1	Ellwangen (Jagst)	4643	1307
+1	Zahnarztpraxis Frau Dr. Maria Matlac	Karlstraße 1	Ellwangen (Jagst)	4643	1307
+15,16	Neurozentrum Ellwangen	Karlstraße 1	Ellwangen (Jagst)	4643	1308	07961 9332040	neurozentrum-ellwangen.de	Mo–Fr 7:00–12:00
+7	HNO Facharztpraxis Hartmut Müller	Karlstraße 1	Ellwangen (Jagst)	4644	1308		www.hno-ellwangen.de
+0	Dr. med. Karl Feile - Allgemeinmedizin			4613	1313	07961 7184
+22	Virngrund-Klinik	Dalkinger Straße 8-12	Ellwangen (Jagst)	4571	1320		www.klinik-ellwangen.de
+22	Jugendpsychiatrie			4574	1321
+80	Regina 2000			4641	1321	07961 3666	regina2000.com
+8	Dr. med. Breitländer			4650	1322	07961 9110 0	http://dr-breitlaender.de/index1.htm
+28	EUTB Ostalb			4625	1328	07961 562437	www.gemeindepsychiatrie-ostalb.de/tagesstaette-ellwangen/
+0	Stefanie Dick - Allgemeinmedizin			4622	1335	07961 90800
+72	Stadtbibliothek Ellwangen			4611	1344		www.ellwangen.de/buerger/bildung-betreuung/stadtbibliothek/	Mo zu, Di 12:00–18:00, Mi 9:00–13:00, Do 12:00–18:00, Fr 12:00–18:00, Sa 9:00–13:00
+39	Buchenberghalle	Freigasse 20	Ellwangen (Jagst)	4589	1357
+66	Schloßmuseum	Schloß ob Ellwangen 12	Ellwangen (Jagst)	4641	1387	07961 54380		Di–Fr 14:00–17:00; Sa 10:00–12:00, 14:00–17:00; So, Feiertag 10:30–16:30
+87	Pumpenhaus	Bei den Schlossweihern 1	Ellwangen (Jagst)	4613	1399		www.dpsg-ellwangen.de
+38,85	Vereinsheim Hundefreunde Ellwangen			4641	1618		www.vdh-ellwangen.de
+85	Verein der Hundefreunde Ellwangen/Jagst und Umgebung e.V.			4640	1618
+41,38	VFL Neunheim	Rattstadter Straße 101	Ellwangen (Jagst)	4638	1621	07961 560108	vfl-neunheim.de
+46				4629	2490
+40	Limesfreibad Pfahlheim	Hirlbacher Straße 19/1	Ellwangen (Jagst)	4628	2498		www.limesbad-pfahlheim.de
+39	Spvgg Herblingen-Hochaltingen			4604	4911
+46				4741	258
+38,41	Hartplatz			4700	1076
+39	FC Ellwangen			4691	1095
+38,41	Vereinsheim FC Ellwangen 1901		Ellwangen (Jagst)	4682	1103
+38,42	TC Ellwangen Vereinsheim	Langres Straße 5/2	Ellwangen (Jagst)	4693	1110		www.tc-ellwangen.de
+39	Waldstadion			4671	1125
+39	Rundsporthalle Ellwangen	Langres Straße 3	Ellwangen (Jagst)	4685	1129	07961 4422
+45				4682	1164
+45				4675	1195
+1	Dr. Axel Ruppert M.Sc., M. Sc.	Sebastian-Merkle-Straße 22	Ellwangen (Jagst)	4658	1315	07961 565051		Mo–Di 8:00–12:00, 13:30–18:00; Mi 8:00–14:00; Do 8:00–12:00, 13:30–18:00; Fr 8:00–14:00
+23	Gemeinschaftspraxis Dornseid und Ruf			4656	1318
+39	TSV Fremdingen e.V.			4686	4521
+45				4841	1270
+46				4793	1344
+68	Badestrand für Hunde			4853	2254
+68	Badestrand			4857	2257
+39	DJK-SV Eigenzell 1962 e.V.	Eselhalde 6	Ellwangen (Jagst)	4975	1810

@@ -1,0 +1,378 @@
+41	Sportheim SV Falkenfels			27	959
+41,42,48	Sportheim Ascha	Industriestraße 22	Ascha	4	1341
+23	Caritas Fachklinik	Kneippstraße 5	Haselbach	24	1870
+1	Dr. Peter Roedel			23	3209		www.zf-gaeuboden.de/zahnarzt-dr-peter-roedel-st-englmar/startseite/
+0	Allgemeinarzt Dr. René Jones	Bayerweg 57	Sankt Englmar	37	3267	09965577		Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Sa nach Vereinbarung; Feiertag zu
+49	Kletterwald St. Englmar			28	3378
+38,60	Auerhahnschützen			30	4846		http://www.xn--auerhahnschtzen-prnst-jich.de
+56	Foierl Ranch			89	1300	0170 4969274	www.foierl-ranch.de
+65	WaldWipfelWeg	Maibrunn 2	Maibrunn	115	2813	09965 80087	www.waldwipfelweg.de
+80	Bayerwald Flieger			114	2835
+49	Kletterspielplatz			111	2964		www.sommerrodeln.de/de/freizeit-erlebnispark/kletterspielplatz/
+64	Streichelzoo			116	2965
+65	Rodel- und Freizeitparadies St. Englmar			117	2977		www.sommerrodeln.de
+67	Aussichtsturm			111	2984		www.sommerrodeln.de/de/freizeit-erlebnispark/20-meter-aussichtsturm
+54	Abenteuergolf			110	2987
+67	Saustein			72	3284
+67	Aussichtbank			241	559
+79	Puppentheater Karotte			186	891		http://www.puppentheater-karotte.de
+66	Mühlenmuseum Haibach	Radmoos 13a	Haibach	222	2056
+40	Freibad Haibach			213	2171
+46				215	2175
+39	Sportheim	Burgstraße 13	Haibach	204	2182
+64	Hirschgehege			155	2866
+67	Pröller			220	3211
+45				167	4864
+38	Sportverein Pilgramsberg e.V.	Haunkenzeller Straße 11	Pilgramsberg	315	1161	09964601 3218	www.sv-pilgramsberg.de
+62	Planet KART-O-MANIA			283	4885		www.kart-o-mania.de
+0		Falkensteiner Straße 7	Wiesenfelden	422	371
+72	Gemeindebücherei			413	390
+63	Startplatz Sommerberg			366	2471		dgfc-regental.de
+86	Jugendheim	Schmiedstraße 2a	Geiersthal	351	4588	09923 8415 0	www.geiersthal.de
+1	Dr. Stephan Neumann	Ahornweg 5	Geiersthal	419	4877	09923 3553
+23	Dr. Stern, Dr. Stauber-Stern			412	4883
+86	Jugendplatz am Schwarzen Regen			420	4946
+24	Sportiv			453	346
+23	Gemeinschaftspraxis Dr. med. Lisa Kuchler, Barbara Bräu, Veronika Hanner			530	1524
+67	Aussichtspunkt Bernhardsnagel			547	2954
+78	Schiesslhaus AiR			465	3613		www.schiesslhaus-air.eu
+38	SV Kollnburg			514	3634		sv-kollnburg.de
+38	TC Kollnburg			495	3636
+39	Sportanlage			514	4823
+67	Pfleidererkanzel			455	4940
+66	Burgmuseum			603	4664
+24	GeTFit Ströder GmbH	Kirchplatz 4	Konzell	722	2113
+1	Dr. Klaus Senger			733	2124
+0	Aubele Allgemeinarzt			732	2142
+40	Hallenbad Schulzentrum Viechtach			737	3832
+56	Reitverein Viechtach			676	4123
+46				697	4131
+0	Hausarztpraxis Friesen	Zirnberger Straße 7	Wiesenfelden	778	793	09966 910888	www.hausarzt-zinzenzell.de	Mo, Do 7:30–12:00, 16:30–19:00; Di, Mi 7:30–12:00; Fr 7:30–13:00
+41	SV Wetzelsberg			825	1251
+45				766	2187
+39	DJK Rattenberg			848	2565
+36	Bewegungsparcour			844	2570
+38	Vereinsheim DJK Rattenberg	Hauptstraße 20		850	2571
+67	Igleinsteiner Aussichtspunkt			816	3060
+46				793	3609
+40	Freibad Viechtach			796	3621
+10,0	Praxis Dr. Jakob Popp	Ringstraße 15	Viechtach	794	3849
+66	Kristallmuseum			799	3852
+80	Scala			787	3858
+72	Pfarr- und Stadtbücherei Viechtach	Mönchshofstraße 3	Viechtach	795	3868	09942 3344		Di 15:00–17:00; Mi 8:30–11:30; Do 15:00–18:30; Fr 9:00–11:00, 15:00–17:00
+66	Nostalgie-Haus	Bäckergasse 18	Viechtach	816	3868		www.nostalgie-haus.de
+3	Karin Tegelhütter			787	3876
+50				795	3886
+86	WERKSTØD	Bahnhofstraße 26	Viechtach	801	3888
+4	Frau Dr. med. Barbara Krappatsch	Mönchshofstraße 39	Viechtach	759	3894	09942 8595		Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00
+54	Minigolf Kurpark Viechtach			772	3914
+36	Vitalpark			755	3923
+66	Gläserne Scheune	Rauhbühl 3	Viechtach	780	4195	09942 8147	glaeserne-scheune.de/G_Sch/	Good Friday–31.Mai:Mo–So, Feiertag 10:00–16:00; Jun–Aug: Mo–So, Feiertag 10:00–17:00; Sept–Okt Mo–So, Feiertag, 10.00–16.00
+23	Dr. med. Stephan Sterr (Univ. Sassari); Mechthilde Sterr	Hauptstraße 18	Rattenberg	850	2547
+46				856	2551
+86	Bürgerhaus und Pfarrheim Prackenbach	Pfarrer-Baumgartner-Platz 1	Prackenbach	932	3258
+22	Arberlandklinik Viechtach	Karl-Gareis-Straße 31	Viechtach	852	3754	09942 200	http://www.kkhviechtach.de
+56	Aktivstall Pferdeglück			1018	170		http://www.xn--aktivstall-pferdeglck-ric.de
+39	Motocross Prackenbach			979	3068
+40	Freibad Sattelbogen			1097	1150
+66	Weltkunstmuseum	Schloßweg 1	Miltach	1201	2550		www.bayerischer-wald.de/Media/Attraktionen/Weltkunstmuseum-Schloss-Altrandsberg
+57	Bootsverleih			1279	3652		www.hoellensteinsteg.de	Apr–Sep: Mo–So 11:00–17:00
+46				1294	4901
+40	Panoramabad Arnbruck	Gemeindezentrum 2		1295	4909
+0,4	Dr. Meixensberger	Wittelsbacher Straße 6	Arnbruck	1296	4982	09945 9045880	www.hausarztpraxis-arnbruck.de
+1		Ecker Straße 15	Arnbruck	1322	4993
+1	Dr. med. dent. Mario Haas	Am Hofacker 36	Miltach	1541	2695			Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi, Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+67	Neptun			1476	3691
+67	Pluto			1452	3780
+78	Alte Wehrkirche	Alter Kirchweg 1	Roding	1597	588
+24	Physiotherapie Früchtl			1592	2280
+24	Gymnastik Laderl			1583	2678
+38,41	Vereinsheim FC Miltach			1590	2694
+45				1618	2696
+67	Uranus			1579	3634
+78	Wasserschloss Loifling			1685	1377
+69	Erlebnishalle			1692	1391
+62	Go Karts			1695	1408
+54	Dino Adventure Golf			1706	1419
+79	Kasperlthater			1702	1421
+65	Churpfalzpark Loifling	Churpfalzweg 6	Traitsching	1697	1426	09971 30340	www.churpfalzpark.de
+62	Formula 1 Münzautoscooter			1701	1432
+67	Jägerkreuz			1697	2866
+66	Museum Frauenfleiss	Kammleiten 6b	Blaibach	1693	3016		http://www.museum-frauenfleiss.de
+39	Fit in Blaibach			1661	3057
+0	Dr. Gabriel Ciosescu	Bahnhofstraße 4		1655	3076	09941 9081380
+79	Konzerthaus Blaibach	Kirchplatz 4a	Blaibach	1659	3079		http://konzert-haus.de
+46				1652	3087
+56	Reithalle			1715	3505
+39	Stockhalle am roten Steg	Untere Au	Bad Kötzting	1703	3517		http://www.xn--esc-badktzting-2pb.de/index.htm
+67	Sonne			1707	3536
+67	Merkur			1707	3542
+67	Venus			1707	3547
+67	Erde			1709	3549
+67	Mars			1713	3555
+36	Motorik Park			1721	3557
+67	Wettzell			1709	3560
+22	TCM-Klinik	Ludwigstraße 2	Bad Kötzting	1741	3561	09941 609 0	http://www.tcm-klinik-koetzting.de
+22	Klinikum Luitpold	Weißenregener Straße 1	Bad Kötzting	1694	3583		www.reha-badkoetzting.de
+67	Schwedenstein			1684	3598
+67	Jupiter			1708	3602
+46				1744	3606
+67	Saturn			1675	3610
+67	Richtplatz			1678	3613
+40	Aqacur Badewelt	Bürgermeister-Seidel-Platz 1	Bad Kötzting	1745	3615	09941 9475 0	www.aqacur.de/index.html
+80	Freilichtbühne Ludwigsberg	Am Ludwigsberg 25	Bad Kötzting	1661	3621	09941 9081612	www.waldfestspiele.de
+50				1667	3691
+67	Mittagsstein-Denkmal			1738	4414
+67	Bockshornstein			1686	4425
+67	Lichtenstein			1654	4558
+67	Waldschmidtdenkmal			1659	4731
+39	DJK Vizing			1757	1679
+38,41	DJK Vilzing e.V.	Huthgartenstraße 33	Cham	1764	1697
+1	Dr. Markus Sixt	Marktstraße 35		1771	3545	099411227	www.zahnarzt-sixt-koetzting.de/startseite/	Mo–Di, Do–Fr 8:00–12:00, 13:30–17:30; Mi 8:00–12:00
+72	Stadtbücherei Bad Kötzting	Brandstraße 10	Bad Kötzting	1776	3559
+22	Krankenhaus	Hauser Straße 42	Bad Kötzting	1838	3601
+49	Baumklettern			1796	3638
+67	Hoherbogen-Blick			1796	4473
+29		Regensburger Straße 33	Roding	1919	120
+23	Dres. Rauch	Reinwaldstraße 1	Roding	1938	126
+66	Feuerwehrmuseum			1931	143			Fr 18:00–20:00
+73	Stögbauer	Regensburger Straße 18	Roding	1948	148
+26	Ergotherapie	Ringstraße 26	Roding	1906	149
+1	Zahnarzt	Schellererstraße 9	Roding	1920	153
+1	Zahnarztpraxis	Regensburger Straße	Roding	1948	155
+24	Pro Vital	Schellererstraße 7	Roding	1920	157
+32	Hebammenpraxis	Falkensteiner Straße 18	Roding	1936	168
+0	Hausärztliche Gemeinschaftspaxis	Paul-Gerhardt-Straße 17	Roding	1936	171
+30,25,24	Lebensart	Falkensteiner Straße 7	Roding	1946	172
+0,3,10,4	Ärztehaus	Falkensteiner Straße 24	Roding	1934	177
+24	Physio	Falkensteiner Straße 19	Roding	1937	183
+23	Dr. Diehl	Falkensteiner Straße 40	Roding	1912	186
+24	Physio	Lindenstraße 18	Roding	1869	188
+1	Dr. Preis	Adolph-Kolping-Straße 15	Roding	1945	188
+30,28	Psychotherapie	Adolph-Kolping-Straße 15a	Roding	1946	190
+16,15,17	Neurologe	Arnulfstraße 1	Roding	1894	191	094619147570		Mo–Mi
+6	Ambulante Augenklinik	Arnulfstraße	Roding	1892	191	09461 4000
+39	Großsporthalle	Adolph-Kolping-Straße 17	Roding	1941	192
+8,19,10,15	MediCenterRegental	Arnulfstraße 1	Roding	1893	194	09461 4000
+7	HNO-Praxis	Arnulfstraße 1	Roding	1892	195		www.hno-cham.de	Mo, Mi, Do
+22	Gesundheitscampus	Arnulfstraße 1	Roding	1889	196
+23	Nierenheilkunde	Arnulfstraße 1a	Roding	1893	203			Mo–Fr 8:00–12:00
+21	Nierenzentrum/Dialyse	Arnulfstraße 1a	Roding	1892	203			Mo–Sa
+72	Stadtbibliothek Roding	Schubertstraße 2	Roding	1947	221
+7	HNO	Bürgermeister-Brantl-Straße 1	Roding	1882	222
+40	Hallenbad	Mozartstraße 5	Roding	1946	224
+39	Kreissportfeld			1943	232
+39	Leichtathletik-Stadion	Mozartstraße	Roding	1947	243
+30	Heilpraktikerin	Brahmsstraße 9	Roding	1936	261
+40	Freibad Platschare Roding	Nanzinger Weg 54	Roding	1932	322
+46				1927	331
+67	Kreuzfelsen			1917	2642
+64	Greifvogelpark Grafenwiesen			1926	3674		www.greifvogelpark-grafenwiesen.de
+39	Doppelturnhalle	Bgm.-Bräu-Straße 5	Roding	2015	59
+33	FITNESSPOINT	Bahnhofstraße 12	Roding/Mitterdorf	2012	85			Mo–So
+33	fit+	Hauptstraße 15b	Roding/Mitterdorf	1993	91			Mo–So
+1	Dr. Zilch	Hauptstraße 20	Roding	1995	96
+67	Regental	Am Graben	Roding	2010	101
+59	Natur-Eislaufbahn			1996	135			Im Winter bei starkem Frost
+55	WOD DiscGolf Parcours Roding	Am Siedersee	Roding	1994	145	0941 46391147		Mo–So 8:00–22:00
+79	"Cinema"			1954	152
+46	Beach-Volleyball			1996	155
+1	Dr. Ring	Regensburger Straße 8	Roding	1952	155
+78	Flussbühne	Regenstraße	Roding	1975	157
+24	Krankengymnastik	Regensburger Straße 6	Roding	1953	157
+10,0	Dr. Roland Schröpfer	Oberer Markt 8	Roding	1958	162	09461 7001
+28	Calmus-Jahn	Oberer Markt 8	Roding	1959	163
+67	Stadtsilhouette und Regenfluss			1975	164
+27,26	Logopädie	Schulstraße	Roding	1958	169
+86	Jugendtreff	Paradeplatz 1	Roding	1968	172
+6	Augenarztpraxis Roding	Schulstraße 6	Roding	1955	174		augenarzt-regensburg.de/augenarztpraxis-roding/
+24	Fuchs	Paradeplatz 3	Roding	1968	176
+30,25,24	WeitBLICK	Königspergerstraße 4	Roding	1965	179
+28,16	Jugend-Psychotherapie	Königspergerstraße 4	Roding	1965	180			Mo–Fr
+50	Skateanlage			1998	182
+2	Kieferorthopädie	Königspergerstraße 1	Roding	1966	182
+78	Kulturhaus Fronfeste	Königspergerstraße 5	Roding	1964	184
+1	Dr. Weiß	Schulstraße 19a	Roding	1963	189
+5	Dr. med. Beate Schön	Schulstraße 16	Roding	1959	190
+39	Sport- und Freizeitzentrum "Am Esper"	Am Esper	Roding	1997	197
+39	Sportcenter	Am Esper 31	Roding	2006	203
+23	S. Sirek	Further Straße 4	Roding	1969	215
+42	Tennisanlage			2006	226
+30	Naturheilpraxis	Kagerstraße 4	Roding	2028	254
+79	Stadthalle	Chamer Steig 1	Roding	1985	256
+66	Kulturzentrum Klostermühle Altenmarkt			2041	1517
+33	Fitnesspoint Cham			2038	1567	09971 9966592	fitnesspoints.de/standorte-cham	Mo–Fr 6:00–0:00, Sa–So 8:00–22:00
+69	TobiWelt Indoor Spielwelt Cham	Rodinger Straße 5	Cham	2022	1570	09971 3108073	tobiwelt.de	Do–Fr 14:00–19:00; Sa–So 10:00–19:00
+33	Reebok Fitness Cham	Rodinger Straße 20	Cham	2032	1585	09971 20626	fitness-cham.de
+66	Rundfunkmuseum Cham	Sudetenstraße 2a	Cham	2038	1680	099713107015	http://www.chamer-rundfunkmuseum.de	So 14:00–17:00
+67	Fernblick			1989	2188
+66	Deutsches Zündholzmuseum			2007	3832	09941 940 317	grafenwiesen.de/tourismus-und-freizeit/freizeit-aktivitaeten/zuendholzmuseum-grafenwiesen/	Mo, Do, So, Feiertag 14:00–16:00; auf tel. Anfrage
+66	Bierkrug-Museum			1998	3861
+40	Familienfreibad Grafenwiesen			2001	3879
+54	Minigolfanlage Haselmühle			2042	4259
+44				2047	4655
+87	Modellbahnfreunde Regental		Roding	2143	160		http://www.modellbahnfreunde-regental.de
+39	Stockhalle FC Untertraubenbach			2112	848
+6	Augenzentrum MVZ Cham	Stadellohe 18	Cham	2134	1679	09971 7060		Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+24,8,25	GeTFit Ströder GmbH	Janahofer Straße 5	Cham	2145	1688	09971 32757	www.getfit-stroeder.de
+46				2141	1705
+45				2144	1705
+33	Clever fit	Gewerbepark Chammünster Nord 3	Cham	2065	1812	09971 3929506	www.clever-fit.com/cham	Mo–Fr 6:00–0:00, Sa–So 8:00–22:00; Feiertag zu
+39	Hof, Pfarrer-Mandl-Straße/Abzw. Lamberger Straße			2055	1971
+45				2062	1977
+56	Reiterhof Kummersdorf			2071	4682		www.reiterhof-kummersdorf.de
+84	Anglerfreunde Untertraubenbach	Triftweg 5	Cham	2153	775		www.af-untertraubenbach.de
+60	Pistolengruppe Cham	Schützenstraße 20	Cham	2201	1568
+24	Praxis für Physiotherapie Ed van der Weerd			2224	1586	09971 801016	www.praxis-edvanderweerd.de
+1	Dr. Michael Salzberger			2224	1587
+0	Gemeinschaftspraxis Holzinger-Etti-Hauser			2239	1587	09971 801183	http://www.holzinger-etti-hauser.de
+0	Dr. Groeneveld			2238	1588
+0	Dr. Quitterer			2237	1588
+22	Medizinisches Versorgungszentrum Cham (Onkologie)			2249	1598
+66	Spur Museum	Schützenstraße 7	Cham	2188	1607	09971 40790		Mi, Sa, So 14:00–17:00
+79	RAUM für Theater, Musik und Bewegung			2206	1622
+73	Landkreismusikschule			2214	1625
+40	Hallenbad	Bürgermeister-Vogel-Straße 6		2237	1626	09971 310 7070	www.cham.de/Kultur-Freizeit/Freizeit/Bder-Wellness/Hallenbad	22. Sep–15. Mai Di–Fr 16:00–21:00; Sa 13:00–19:00; So 10:00–18:00
+1	Dr. Stich			2201	1635
+17	Ärztehaus	Schulstraße 1	Cham	2191	1640
+39	Fraunhofer-Sporthalle	Dr.-Muggenthaler-Straße 32	Cham	2246	1642
+23	Dr. Strauß / Dr. Schmiedl	Steinmarkt 5		2192	1643	09971 7355	hausarzt-cham.de
+49	DAV-Naturfreunde Kletterzentrum Bayerwald	Dr.-Muggenthaler-Straße 32	Cham	2247	1645		kletterzentrum-bayerwald.de	Apr–Okt Mo, Sa zu, Di–Fr 18:00–21:30, So 18:00–21:30; Nov–März Mo zu, Di–Sa 18:00–21:30, So 15:00–21:30; 24., 25., 31. Dez zu
+80	Cine-World Cham	Randsbergerhofstraße 15-19	Cham	2201	1658	09971 20220	http://www.kino-cham.de	Mo–So 13:00–23:00
+72	Stadtbücherei Cham	Spitalplatz 22	Cham	2193	1677			Mo, Di, Do, Fr 13:00–18:00; Mi 10:00–13:00
+22	Asklepios MVZ Cham	Obere Regenstraße 17		2194	1686	09971 30782	www.asklepios.com/mvz-cham/	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:00
+39	Städtisches Sportstadion			2241	1695
+38,39	ASV Cham			2235	1702
+50				2151	1703
+23	Therapiezentrum im Gesundheitspark am Regenbogen GmbH			2244	1726
+30	Naturheilpraxis Karin Bak			2244	1726	09971 2003240	http://www.gesundheitspark-cham.de/die-abteilungen/naturheilkunde
+86	Jugendzentrum Cham	Altenstadter Straße 7a	Cham	2237	1728	09971 761981		Di 13:00–18:00, Do–Fr 13:00–20:00
+40	Wellenfreizeitbad Cham			2202	1729
+0	Die Hausärzte			2246	1730
+46				2207	1745
+60	Reichsburgschützen Siechen Altenstadt	Reichsburgstraße 2	Cham	2224	1881
+67	Aussichtsplattform			2178	2626
+63	Modelflugplatz			2318	687
+1	Dr. Stimmelmayr & Dr. Stangl			2254	1554
+38,60	Schützenverein Bergschütz Katzberg	Katzberg 15	Cham	2328	1586
+20	Radiologisches Centrum Cham			2262	1590
+22	Sana Klinik des Landkreises Cham			2255	1591
+67	Luitpoldturm			2339	1638
+1	Zahnarztpraxis Dr. Andreas Habash, Dr. Andrea Jung	Königsberger Straße 6	Cham	2271	1663	09971 801250		Mo–Fr 8:00–18:00; Feiertag zu
+41	ASV Cham			2328	1772		www.asv-cham.de
+57	Kanuvermietung wasserwucht.de	Fludern 1	Runding	2253	2473
+79	Liederbuehne Robinson			2276	2557
+60	Freischütz Rieding			2327	2748
+67	sektor.f Hauptturm	Am Schwarzriegel 1	Rimbach	2347	4331		sektor-f.de
+22	Bayerwald-Klinik	Klinikstraße 22	Cham	2353	2171
+53	SKC Rieding-Walting			2404	2834
+46				2435	3229
+44				2435	3234
+40	Felsenbad			2408	3444
+40	Oberer Naturpool			2413	3447
+40	Unterer Naturpool			2411	3448
+67	Farrenruck			2410	4156
+54	Petra's Minigolf			2620	299
+67	Aussichtspunkt mit Bank			2645	544
+87	Bienenzuchtverein Cham-Willmering			2619	1758
+24	Physio VITAL	Im Gewerbepark 22	Weiding	2634	2543	09977904919
+1	Dr. Lozert			2610	2619
+0	Dr. Mocza	Zelzer Straße 6	Weiding	2637	2648
+38,60	Herrnholzschützen Weiding	Bahnhofstraße 7	Weiding	2620	2659
+40	Naturbad Neukirchen			2590	4624
+36				2586	4638
+22	Spezialklinik Neukirchen GmbH & Co. KG	Krankenhausstraße 9	Neukirchen beim Heiligen Blut	2597	4676	09947 280	www.spezialklinik-neukirchen.de
+66	Wallfahrtsmuseum	Marktplatz 10	Neukirchen beim Heiligen Blut	2581	4703	09947940823	www.neukirchen.bayern/de/wallfahrtsmuseum.html	Di–Fr 9:00–12:00, 13:00–17:00; Sa–So 10:00–12:00, 13:00–16:00
+24	Physiotherapie	Marktplatz 16	Neukirchen beim Heiligen Blut	2584	4704	09947902666		Mo–Di 8:00–20:00; Mi 8:00–13:00; Do–Sa 8:00–20:00
+0	Allgemeinarztpraxis Robert Altmann	Marktplatz 14a	Neukirchen beim Heiligen Blut	2585	4714	099472588		Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 16:30–18:00
+40	Naturerlebnisbad Stamsried			2712	309		http://www.naturbad-stamsried.de/naturbad.html
+39	FC Stamsried			2745	361		http://fc-stamsried.de
+67	Felsenkanzel			2738	594
+45				2669	2548
+39	Flugplatz Arnschwang		Arnschwang	2717	2779		www.arnschwang-flugplatz.de
+0	Dr. med. Andreas Korschofsky			2735	3145	09977 231
+23	MUDr. Gertrude Obermeier			2736	3145	09977 1323
+66	Waldmuseum	Steinbruchweg 9	Furth im Wald	2782	3641			9:30–17:00
+64	Wildgehege			2778	3650			9:30–17:00
+66	Uhrenmuseum			2771	3652
+33	INJOY	Pointweg 5	Furth im Wald	3045	3337
+79	Waldbühne Furth im Wald			3013	3394	09973 804460	http://www.waldbuehne-furth.de
+50				3032	3438
+46				3029	3444
+40	Hallenbad Furth im Wald	Aloys-Fischer-Platz 1	Furth im Wald	3035	3451
+66	Drachenhöhle	Eschlkamer Straße 10a	Furth im Wald	3046	3486	09973 5009329	http://www.further-drache.de	Di–So 10:30–16:00
+63	Modelflugplatz			2992	3837
+0	Dres. Dobler/Ettl	Marktstraße 7	Eschlkam	2999	4154
+72	Gemeindebücherei			2995	4167
+1	Dr. Neumayer			2958	4185
+72	Bruder Klaus Haus	Siegmund-Adam-Straße 18b	Eschlkam	2957	4712			So 9:45–10:45
+67	Kirschbaumriegel			3074	2894
+53	LGM Kegel- und Bowlingcenter	Marienstraße 13b	Furth im Wald	3078	3351	09973805623
+1	Zahnarzt Michael Deglmann	Marienstraße 10a	Furth im Wald	3085	3352	09973 9171
+23	Medizinisches Versorgungszentrum			3073	3366
+24	Macharoswky Peter	Grabitzer Straße 8B	Furth im Wald	3067	3373	099738059182
+8,25	Grenzland MVZ	Dr.-Adam-Voll-Straße 1	Furth im Wald	3072	3374	099738053610
+66	Erlebniswelt Flederwisch	Am Lagerplatz 5	Furth im Wald	3107	3380	09973 1229	www.flederwisch.de
+79	Drachenstich			3082	3442
+67	Stadtturm	Schloßplatz 4	Furth im Wald	3080	3449		http://www.landestormuseum.de
+66	Landestormuseum "Heimat – Grenze – Drache"	Schloßplatz 4	Furth im Wald	3079	3451	09973 50980	http://www.landestormuseum.de
+0	Allgemeinarzt Dr. med. Thomas Schenkl	Mondscheinstraße 6	Furth im Wald	3087	3454	09973 3337	http://www.mona-project.de	Mo–Fr 8:45–11:30, Mo, Do 16:00–17:30
+72	Stadtbibliothek			3080	3456
+1	Meixelsperger			3089	3458	099732843		Mo–Fr 8:00–12:00; Di, Do, Fr 14:00–18:00
+46				3097	3561
+40	Drachensee Freibad Furth im Wald	Daberger Straße 31	Furth im Wald	3100	3582		www.stadtwerke-furth.de/freizeitbetriebe/freibad
+45				3105	3608
+46				3105	3611
+44				3100	3613
+46				3107	3732
+67	Vogelbeobachtung			3091	3894
+67	Vogelbeobachtung			3066	3940
+67	Aussichtsturm			3064	3998
+40	Naturbadeweiher			3057	4143
+79	Seebühne			3160	3675
+67	Kunstwerk "Mythos Drache"			3155	3678
+67	Drachenseeblick			3157	3723
+67	Aussichtsturm Bleschenberg			3321	1556
+67	Blick Furth im Wald			3267	3041
+55	Golf-Club Furth im Wald	Voithenberghütte 3	Furth im Wald	3272	3193	09973 2089	www.gc-furth.de
+67	Helena Ausblick			3288	3676
+67	Aussichtsturm Bayernwarte			3268	3689
+0	Allgemeinarztpraxis Margit Babl	Neunburger Straße 22	Rötz	3431	216	09976 200050		Mo 11:30–13:00; Di 11:30–13:00, 16:00–18:00; Do 15:00–18:00; Mi, Fr 9:00–11:30; Feiertag zu
+33	fit+	Marktplatz 7	Rötz	3421	275		roetz.fitplus-club.de	4:00–24:00
+41	1. FC Rötz	Pfarrer-Schreiner-Straße 8	Rötz	3405	309		www.fc-roetz.de
+0,9,20	Herr Dr. med. Thomas Braun	Böhmerstraße 21	Rötz	3424	316	09976 1206	http://www.medizin-1.de	Mo–Fr 9:00–11:30, 16:30–18:00; Mi 9:00–11:30
+40	FreizeitWelle Rötz			3399	345		www.roetz.de/hallen-und-freizeitbaeder
+40	Rhaner Bad			3354	1209
+67	Zwirenzel			3402	1834
+67	Aussichtsturm Klammerfels			3449	2362
+67	Blick nach Waldmünchen			3440	2845
+66	Voithenberghammer			3351	3275			15. Mai–15. Okt: So 14:00–16:00
+84	Schwarzwald-Fischer Schönthal e.V.			3498	1001
+85	Gebrauchshundeverein Waldmünchen			3688	1888
+22	Heiligenfeld Klinik	Krankenhausstraße 3	Waldmünchen	3737	2065
+44				3701	2214
+38,60	Schützenverein Ast			3835	1496
+33	Invita Fitness Studio			3762	1939
+36	Bewegungsparcours			3837	2023
+40	AquaFit Erlebnisbad	Dr.-Matthias-Lechner-Straße 4	Waldmünchen	3841	2036
+40	Erlebnisbad AquaFit Waldmünchen			3838	2036	09972 1394	www.erlebnisbad-aquafit.de	Mi–Do 14:00–21:00; Fr 14:00–23:00; Sa 14:00–19:00; So 9:00–19:00; Mo–Di zu
+0,10,21	Gemeinschaftspraxis Dr. med. Franke, Dr. Hering, Dr. Deml	Bahnhofstraße 6	Waldmünchen	3780	2046			Mo, Do 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–13:00; Feiertag zu
+67	Stadtturm			3785	2066
+66	Grenzlandmuseum			3784	2092
+63	Modellflugplatz			3902	1818
+56	Reitschule			3917	1940
+46				3944	1974
+68	Strand			3901	1992
+46				3850	2019
+36				3934	2051
+67	Böhmerkreuz			3854	2085
+56	Ponyhof Blumlohe			3997	1867	09972 8172	www.ponyhof-blumlohe.de
+67	Vogel Beobachtungsturm am Perlsee			3982	2048
+68,40	Heinrichskirchener Badeweiher			4081	226
+46				4150	985
+67	Burgruine Treffelstein			4226	1169			Immer offen
+38,41	SG Silbersee 08			4333	825
+40	Waldschwimmbad			4433	729
+0	Birgitt Weinhold FA für Allgemeinmedizin	Hauptstraße 14	Tiefenbach	4370	851
+66	Ludwig-Gebhard-Museum			4372	874		tiefenbach-opf.de/tiefenbach/kultur/museum-ludwig-gebhard/
+30	Begegnungshof - Am Bichere			4606	971	0176 24198162	www.begegnungshof-ambicherl.de

@@ -1,0 +1,669 @@
+67	Desenberg			3	1984
+72	Evangelische Bücherei			27	4038
+22	Evangelisches Krankenhaus Gesundbrunnen gGmbH	Am Krähenberg 1	Hofgeismar	45	4101
+64	Vogelpark Hombressen			15	4657			Immer offen
+38,56	Reitverein Wrexen			90	7
+46				71	49
+40	Steinbergbad Wrexen	Steinberg 18	Diemelstadt	68	49	05642 988277	www.diemelstadt.de/freizeit/sport/steinbergbad/
+39	Turnhalle Ossendorf	Nörder Straße 23b	Warburg	147	849
+87	DRK Ortsverein Ossendorf	Ükern 17	Warburg	115	899
+40	Bad am Park			85	4035
+38,41	Fußball-Vereinsheim			161	4241
+72	Bücherei	Briloner Straße 30	Warburg	301	277	05642 988295	www.bibkat.de/BGX540113/contact/	Mi 14:30–18:30
+39	P30	Paderborner Straße 30	Warburg	331	281		www.p30-fitness.de	Mo–Fr 9:00–21:00; Sa 11:00–14:00; Feiertag zu
+33	Millenium sports	Kasseler Tor 17	Warburg	297	344	05642 988388	www.millennium-sports-scherfede.de	Immer offen
+24	Physiotherapie Montino	Scherfeder Straße 27a	Warburg	276	397	05642 985482	http://www.physiotherapie-montino.de	Mo–Fr 8:00–21:00
+33	P30	Scherfeder Straße 27	Warburg	273	410	05642 9877177	www.p30-fitness.de	Mo–Fr 9:00–21:00; Sa 11:00–14:00; Feiertag zu
+40	Naturbad Menne			252	1110		http://www.naturbad-menne.de/page2/page2.html
+60	SSV Menne	Waldbreite 39	Warburg	253	1117		www.ssv-menne.de
+38	SSV Lamerden	Sportplatzweg 7A	Liebenau	258	3265
+67	Eberschützer Klippen			337	3630
+46				413	2732
+86	Kinder - und Jugendzentrum			432	4024
+52				435	4025
+24,25	Praxis Hördemann für Physiotherapie und Osteopathie	Hauptstraße 27a	Borgentreich	511	1595	05644 9817762	praxis-hoerdemann.de
+38,41	TSV Sielen 07			495	3832
+67	Sommerberg			551	3660
+67	Hühnerberg-Panorama			616	3793
+38,41,52,46	SV Germania Eissen 1920 e.V.			738	1632		www.sv-eissen.de
+50				709	2356
+66	Orgelmuseum	Marktstraße 6	Borgentreich	696	2405			Do–So 14:00–17:00, Sa 10:00–12:00, 14:00–17:00
+80	Central Kino Borgentreich			676	2409
+67	Eggegebirgsblick			734	3358
+67	Trendelburg-Blick			735	3807
+46				650	4120
+40,68	Schwimmeinstieg Diemel			717	4210
+66	Heimatmuseum	Zur Alten Mühle 10	Trendelburg	730	4243		heimatvereintrendelburg.jimdofree.com/archiv-und-museum/	Mai–Sep: Sa, So, Feiertag 14:00–18:00
+38,42	Tennisclub Trendelburg	Zur Alten Mühle 10	Trendelburg	730	4253
+67	Burgblick			712	4263
+67	Diemeltal-Panorama			715	4279
+67	Abgunst-Blick			740	4313
+45	Basketballfeld			717	4611
+67	Bierbaums Nagel			844	174
+86	Bürgerhalle	Am Berghofe 4	Willebadessen	817	985
+67	Habichtswald-Panorama			762	3681
+67	Börde-Panorama			799	3694
+67	Solling-Panorama			821	3784
+67	Reinhardswald-Panorama			793	3805
+57	Kanu Schumacher			765	4277
+39	Turnhalle	Bürgermeister-Franz-Witzel-Straße 3	Trendelburg	783	4289
+79	Kulturhalle Trendelburg	Bürgermeister-Franz-Witzel-Straße 6	Trendelburg	788	4292		www.kulturgemeinschaft-trendelburg.de
+0,10	Praxis Drs. Schmidt/Lück	Bürgermeister-Franz-Witzel-Straße 2	Trendelburg	785	4301	05675 9666
+1	Zahnarztpraxis Nesbit	Zur Abgunst 2	Trendelburg	763	4309	05675 208		Mo–Fr 8:00–12:00, Mo 15:00–19:00, Di 14:00–18:00, Do 14:00–18:00
+40	Freibad Trendelburg			803	4317
+67	Westfalenblick			762	4355
+67	Kleiner Deiselberg-Blick			863	3745
+67	Rastplatz mit Aussicht			930	3945
+40	Hallenbad Peckelsheim			950	1179
+67	Stahlberg-Aussicht			1019	3812
+67	Deisler Aussicht			1043	3938
+67	Deisler Aussicht			1049	4021
+67	Diemeltal-Panorama			1090	3939
+67	Weserbergland-Panorama			1131	4047
+66	Land-Museum			1073	4304
+38	Clubhaus TuS 1910 Willebadessen e.V.			1235	223		www.tus-willebadessen.de
+44				1205	248
+38,42	Tennisverein Willebadessen	Auf den Ängern	Willebadessen	1204	258
+0	Alicja Schmitz	Sankt Johannesstraße 2	Willebadessen	1241	270	05646 943770		Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+64	Wildgehege Willebadessen			1320	32		www.willebadessen.de/de/freizeit-tourismus/freizeittipps/wildgehege.php	Immer offen
+24	Krankengymnastik Willebadessen	Alter Markt 1	Willebadessen	1263	344	05646 945694	krankengymnastik-vonrueden.de	Mo–Fr 8:00–19:00
+29	Fußpflege Sun	Lange Straße 1	Willebadessen	1268	392
+33	fit+	Lange Straße 1	Willebadessen	1267	392		willebadessen.fitplus-club.de	Mo–So 6:00–23:00
+63	Modellflugplatz Willebadessen			1343	499
+74	Festplatz T-Mania Musikfestival	Obere Hauptstraße 203	Beverungen	1301	2853		www.t-mania.de
+66	Korbmachermuseum	Lange Reihe 23	Beverungen	1262	2913		http://www.korbmacher-museum.de	Apr–Okt: Di–Fr 14:00–17:00; Sa, So, Feiertag 10:00–12:30, 14:00–17:00
+40	Lehrschwimmbad			1296	2922
+48	Neue Turnhalle	Meierbreite 8a	Beverungen	1290	2924
+39	Alte Turnhalle	Hellweg 15	Beverungen	1299	2926
+67	Sängerplatz am Krukenberg			1313	4556
+66	Altes Rathaus Helmarshausen	Poststraße 40	Bad Karlshafen	1299	4579			25. März–31. Okt:Mi 10:00–12:00, Sa 15:00–17:00, So 15:00–17:00; Feiertag 15:00–17:00
+60	Schützenhaus			1311	4591
+46				1306	4642
+46				1271	4719
+44				1447	4175
+64	Papageienhof Dreiländereck	Eschenbruch 4	Beverungen	1356	4336		http://www.papageienland.de	Do–Di, Feiertag 10:00–17:00
+67	Sängertempel			1427	4447
+67	Bismarckhöhe			1417	4457
+33	City Gym	Am Rechten Weserufer 1	Bad Karlshafen	1450	4483			Immer offen
+54	Minigolf Weser Safari	An der Schlagd 4	Bad Karlshafen	1423	4487	015563 171859	www.minigolf-wesersafari.de	Do 13:00–18:00; Fr 13:00–19:00; Sa–So 11:00–19:00
+86	Kulturtreff	Carlstraße 5	Bad Karlshafen	1413	4505		www.buerger-vereint.de
+26	Ergotherapie-Praxis	Weserstraße 20	Bad Karlshafen	1431	4521	05672 920092
+66	Deutsches Hugenotten-Museum	Hafenplatz 9a	Bad Karlshafen	1424	4527	05672 1410	www.hugenottenmuseum.de	15. März–31. Okt Di–Fr 10:00–17:00; Sa, So, Feiertag 11:00–18:00; Mo zu; 1. Nov–14. März Mo–Fr 9:00–12:00
+1	Stefan Renk	Brückenstraße 10	Bad Karlshafen	1437	4539	05672 2600	stefan-renk.de	Mo, Mi 8:30–12:30; Di, Do 14:00–18:00
+8	Orthopädie Matthias Paul	Bergstraße 8	Bad Karlshafen	1428	4542	05672 925292		Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+30,24	prophysio Naturheilpraxis Gaminek	Schützenallee 6		1405	4552	05672 921999	www.prophysio.de	Mo 15:00–18:30; Di, Do 9:00–18:30; Mi, Fr 9:00–14:00
+67	Hessen Kanzel			1412	4730
+84	Vereinsheim Fischereiverein Oberweser e.V. von 1930 Beverungen			1491	3805			Es ist ein Vereinsheim!
+45				1473	3807
+68	Badestelle Axelsee			1453	3807
+87	Vereinsheim	Weserberglandsee 55a	Lauenförde	1469	3921
+67	Weser-Skywalk Hannoversche Klippen			1499	4334
+40	Tauchsportverein Bad Karlshafen	An der Saline 1	Bad Karlshafen	1451	4503		www.tauchsportverein.org	Fr 19:00–20:00
+67	Sohnrey-Höhe			1535	4521
+36				1459	4550
+40,37	Weser-Therme	Kurpromenade 1	Bad Karlshafen	1467	4562	05672 92110	wesertherme.de	Mo–Do, So 9:00–22:00; Fr, Sa 9:00–23:00; 24. Dez zu
+54	Sommergarten Gehrden			1634	1163		http://facebook.com/sommergartengehrden	Fr–So 14:00–20:00
+46				1640	1436
+45				1642	1437
+52				1642	1437
+31	Bever Wellness			1608	3630	05273 3890650
+45				1575	3677
+31	Thaimassage prakhong	Hinterm Brink 8	Beverungen	1571	3681
+40	Die Batze	Bevertrift	Beverungen	1587	3697
+40	Frei und Hallenbad Beverungen Die Batze	Bevertrift	Beverungen	1582	3699		diebatze.de
+46				1579	3704
+33	Kampf & Kraftwerk	Lindenstraße 4a	Beverungen	1638	3705		www.kampfundkraftwerk.com	Mo–Fr 6:00–24:00; Sa–So 8:00–20:00; Feiertag zu
+24,25	Praxis für Osteopathie			1628	3723			Nach Vereinbarung
+10	Praxis für innere Medizin			1628	3723			Nach Vereinbarung
+27	Wortschatz	Lange Straße 3	Beverungen	1628	3723	05273 3662455	www.wortschatz-logopaedie.de
+75	Sab´s Tanzstudio			1608	3723	0162 3302224	http://www.sabs-tanzstudio.de
+26	Disselhoff & Vollert	Lange Straße 3	Beverungen	1627	3724	05273 2200648	www.ergolerntherapie.de
+3	Praxis für Gynäkologie - Birgit Brockmann			1629	3724	05273 3897950	gyn-beverungen.de	Mo, Di 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00; Mi, Sa, So, Feiertag zu
+33	Viva Fitness	Zum Stadtgraben 1	Beverungen	1648	3724	05273 3685325	www.vivafitness.de/viva-fitness-studios/viva-fitness-beverungen
+3	Dr. med. Claudius Schöngart	Lange Straße 15	Beverungen	1635	3727	05273 4330		Mo–Fr 9:00–12:00; Mo, Di, Do 16:00–18:00
+32,6	Hebammenpraxis AUGENBLICK	Lange Straße 2	Beverungen	1625	3727	0173 2954102	hebammenpraxis-beverungen.de
+29	Hensel			1635	3727	05273 8998934		Mo 8:00–12:00, 13:00–17:00; Di, Do 10:00–14:00, 15:00–19:00; Fr 8:00–12:00
+6	AKEL & Kollegen			1637	3728	05273 4000	www.augen-beverungen.de	Mo, Di 8:00–13:00, 14:00–18:00; Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00; So, Feiertag zu
+1	Tatiana Frank			1636	3729	05273 4817		Mo, Di, Do 8:30–12:00, 14:00–18:00; Mi, Fr 8:30–13:00
+29	Super gelaufen			1628	3730	0176 76720594	supergelaufen.de
+24	Dieter Suermann			1625	3735	05273 35410
+23	Dr. med. Salloum			1647	3739	05273 5896		Mo, Di, Do, Fr 9:00–12:00, 14:30–18:00; Mi 9:00–12:00; Sa 10:00–13:00; So, Feiertag zu
+44				1615	3740
+29	Dagmar Pohlmann			1632	3749	05273 365450	www.podologie-beverungen.de	Di–Do 8:30–13:00, 14:00–18:00; Fr 8:30–14:00
+24	Praxis für Physiotherapie Beate Vieth			1640	3751	05273 3677797	physiotherapie-vieth.de.tl
+0,19	Disselhoff & Vollert	Weserstraße 17	Beverungen	1643	3753	05273 4262		Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+54	Minigolfanlage Dreiländereck Beverungen			1600	3757
+50				1603	3757			Mo–Sa 8:00–24:00; So, Feiertag 9:00–20:00
+72	DIE BÜCHEREI	An der Kirche 9	Beverungen	1633	3758		buecherei-beverungen.de/beverungen	Di 15:00–17:00; Mi, So 10:00–11:00; Do 17:00–18:30; Feiertag zu
+36				1627	3768
+52				1633	3771
+79	Theater Dolce Vita	Lange Straße 6	Lauenförde	1620	3807	05273 801100
+86	Bürger- und Kulturzentrum	Hasenstraße 3	Lauenförde	1618	3829
+38	Vereinsheim TG Lauenförde	Schweizstraße 25	Lauenförde	1580	3835
+39	Alte Turnhalle			1580	3849
+38,53	1. BC Lauenförde e.V.	Lönsstraße 3	Lauenförde	1616	3849		www.bc-lauenfoerde.de
+39	Neue Turnhalle			1573	3850
+3	Frauenarztpraxis Petra Reinken	Lönsstraße 10	Lauenförde	1619	3856	05273 385180	praxis-reinken.de	Mo–Do 8:00–12:00, Mo, Di 14:00–18:00, Do 16:00–20:00, Fr 8:00–14:00; Sa, So, Feiertag zu
+1	Dr. med. dent. M. Buxton			1619	3856	05273 88149	www.zahnaerzte-lauenfoerde.de	Mo–Do 8:00–13:00, 15:00–18:00; Fr 8:00–13:00, 15:00–17:00; Sa, So, Feiertag zu
+66	Kragstuhlmuseum/TECTA-Archiv	Sohnreystraße 10	Lauenförde	1639	3901			Mo–Fr 15:00–17:00; Sa 10:00–12:00
+66	Kragstuhlmuseum	Sohnreystraße 8	Lauenförde	1631	3911	0151 654 774 92	www.tecta.de/kragstuhlmuseum/	Fr 10:00–17:00; Sa 10:00–16:00
+87	CVWB			1606	3917		www.cvwb.net
+67	Lug ins Land			1608	4844
+30,28	Praxis Mentale Balance – Heilpraktiker für Psychotherapie	Sonnenweg 5	Bad Driburg	1725	62	05259 9326120	www.praxis-mentalebalance.de	Mo–Fr 9:00–18:00
+42	Tennis Club Grün-Weiß Dringenberg e.V.			1733	476		www.tcdringenberg.de
+66	Burg Dringenberg	Burgstraße 33	Bad Driburg	1718	535			Mi 14:00–17:00; Sa 14:00–17:00; So 10:00–12:00, 14:00–17:30
+72	Katholische öffentliche Bücherei	Burgstraße 27	Bad Driburg	1711	545
+66	Historisches Rathaus	Burgstraße 30	Bad Driburg	1708	556
+78	ArtdDriburg			1709	556		www.artdriburg.com
+44				1717	597
+1	Praxis für Zahnheilkunde			1659	3712	05273 6468	http://www.zahnheilkunde-beverungen.de
+30	Naturheilpraxis Schirlau			1671	3727	05273 36999 0	http://www.naturheilpraxis-schirlau.de
+1	Christian M. Schulz			1666	3742	05273 21224	zahnarzt-beverungen.de	Mo–Di 8:30–13:00, 14:00–18:00; Mi, Fr 8:30–13:00; Do 8:30–13:00, 14:00–19:00
+24	Saskia Reichmann			1684	3745	05273 3689143
+24	Karin Ficus			1665	3746	05273 4623		Nach Vereinbarung
+23	Elisabeth Menke-Suermann			1679	3749			Mo–Fr 9:00–12:00, Mo, Do 16:00–18:00, Di 17:00–19:00
+33	Körperformen			1678	3749			Mo–Fr 7:00–19:00; Sa 9:00–14:00; So, Feiertag zu
+23	Marcel Waldeck			1680	3749			Mo–Fr 9:00–12:00, Mo, Do 16:00–18:00, Di 17:00–19:00
+33	FIT+VITAL	Bahnhofstraße 34	Beverungen	1690	3751	05273 3683606	www.fv-sport.de	Immer offen
+75	TanzFabrik	Blankenauer Straße 6	Beverungen	1741	3757	0173 9706390	www.tanzfabrik-beverungen.de
+23	Weserberglandpraxis	Blankenauer Straße 4	Beverungen	1734	3760	05273 3618 0	weserberglandpraxis.de	Mo–Do 7:30–11:30, 15:00–17:30; Mi, Fr 7:30–11:30; Sa, So, Feiertag zu
+24	Physiotherapie im Gesundheitszentrum			1735	3760	05273 369990
+29	SUPER GELAUFEN	Blankenauer Straße 6	Beverungen	1741	3766	0176 76 72 05 94	supergelaufen.de
+59	Beverunger Eisbahn			1742	3830
+23	Johannes Blümel			1761	42			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+46				1768	505
+50				1769	514
+66	Husarenmuseum			1796	1627
+86	Bürgerhaus	Steineweg 6	Beverungen	1826	3099
+33	SportStudio-Held	Unter der Schirmeke 1	Beverungen	1757	3811	05273 5560	www.sportstudio-held.de	Mo–Fr 9:00–21:30; Sa 10:00–14:00; So 11:00–15:00
+34,33	Yoga Nadja Tillmann			1886	2249	05272390902	http://www.yogatillmann.de
+63	Modellflugplatz MBC Beverungen			1925	3380
+38,60	Schiessstand Riesel			1972	1594
+39	Sportplatz TuS Erkeln			1984	2150
+45				2041	2846
+52				2042	2849
+44				2042	2850
+46				2081	369
+45				2089	868
+78	Schützenhalle	Ortbergstraße 5	Bad Driburg	2132	942
+53	Kolping BBW Brakel - Kegelbahn			2138	1720
+45				2141	1736
+75	Diskothek			2139	1745
+23	Ärztehaus	Warburger Straße 14	Brakel	2141	1783		www.aerztehaus-brakel.de	Mo, Di, Do 7:30–12:30, 15:00–18:00; Mi, Fr 7:30–12:30
+39	Sportpark Brakel			2116	1790
+40	Hallenbad Brakel	Am Bahndamm 28	Brakel	2140	1872	05272 4174	www.brakel.de/hallenbad	Mo–Di 16:00–21:00; Mi 15:00–18:00; Do 15:00–19:00; Fr 14:00–21:00; So 8:00–13:00
+0	Dr. Med. Uwe Albrecht			2087	3013	05275 682		Mo–Di, Do 8:00–12:00, 15:30–17:30; Mi 8:00–13:00; Fr 8:00–12:00
+39	Turnhalle			2079	3013
+66	Dorfentwicklungsmuseum			2110	3047		www.kulturgemeinschaft-ottbergen.de
+78	KuStall	Kirchwinkel	Höxter	2081	3050	05275 8636	http://kulturgemeinschaft-ottbergen.de
+86	Bürgerhaus	Kirchwinkel 8	Höxter	2078	3050
+30	Naturheizentrum Höxter			2116	3418	05275 2119840	naturheilzentrum-hoexter.de
+34,33	Sohanas Yogawelt			2089	3880	0172 5619982
+67	Sülburg			2173	298
+29	Podologiepraxis an der Brede	Nieheimer Straße 20	Brakel	2184	1793
+45				2218	1797
+24	Privatpraxis für Physiotherapie Wiebke Niemann	Am Thy 27	Brakel	2171	1798
+0	Gemeinschaftspraxis Brakel	Nieheimer Straße 6	Brakel	2162	1803
+1	Zahnarzt Fehr	Am Thy 8	Brakel	2175	1822	05272 82 30	www.zahnarzt-fehr-brakel.de
+29	Podologie Klaas	Am Thy 3	Brakel	2169	1827
+0	Gemeinschaftspraxis Dr. med. Ralf und Barbara Paßmann	Am Thy 3	Brakel	2171	1828	05272 9449		Mo 8:00–12:00, 15:00–17:00; Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00
+72	Die Bücherei St. Michael Brakel	Kirchplatz 4	Brakel	2178	1828	05272 356020	www.bibkat.de/BGX540004	Di 16:30–17:45; Do 17:30–18:45; Fr 10:00–11:30; So 10:00–12:00
+1	Zahnarztpraxis Dres. Fiege			2172	1829	05272 9724
+1	Dr. Hillebrecht			2154	1849
+33	Fitnessclub Citygym	Ostheimer Straße 7	Brakel	2164	1850		fitnessclub-citygym.de
+24	Physiotherapie Schrick	Ostheimer Straße 21	Brakel	2157	1860	05272 3921123	www.physioschrick.de	Mo 8:00–19:00; Di 8:00–18:00; Mi 8:00–17:00; Do 8:00–19:30; Fr 8:00–16:00
+86	Jugendfreizeitstätte HOT Brakel	Heilige Seele 1	Brakel	2195	1885		jugendfreizeitstaette-brakel.de
+40	Freibad			2175	1905
+80	Kino Brakel	Lütkerlinde 2	Brakel	2247	1928		kinobrakel.de
+49	DAV Kletterzentrum OWL	Lütkerlinde 12	Brakel	2237	1939		www.kletterzentrum-owl.de	Mo–Fr 15:00–22:00; Sa, So 10:00–20:00
+49	Brakel Rock			2228	1939
+44				2235	1943
+46	Beachvolleyball			2234	1949
+39	Multi Sporthalle	Lütkerlinde 14	Brakel	2233	1955
+52	Bocciabahn			2239	1956
+63	Mfg Hembsen			2213	2359
+39	Nethekampfbahn Amelunxen			2169	3435
+67	Kaiser-Karls-Turm			2308	62
+60	Schützenhalle			2338	107
+16,15	Dr. med. Daniela Sinn	Händelweg 1	Bad Driburg	2270	111	05253 933299		Mo 8:00–12:00, 14:00–17:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+39	Iburg-Stadion			2342	131		http://www.tus-bad-driburg-fuba.de
+50				2348	144
+44				2308	151
+46				2304	163
+33	Diamond Fit 24/7	Dringenberger Straße 24	Bad Driburg	2327	183			Immer offen
+40	Hallenbad Bad Driburg	Auf dem Krähenhügel 13-15	Bad Driburg	2286	190	05253 940708	stadtwerke-bad-driburg.de/baeder/hallenbad-bad-driburg/	Mo–Fr 6:00–8:00; Mi 15:30–19:00; Do 15:00–21:00; Fr 15:00–19:00; Sa 14:00–17:00; So 9:00–12:00
+0	Fischer, Stecher	Tegelweg 2a	Bad Driburg	2317	191		www.gemeinschaftspraxis-bad-driburg.de	Mo–Fr 8:00–12:00; Di, Mi, Do 16:00–18:00
+33	City Fitness	Lange Straße 99	Bad Driburg	2350	211	05253 98300	www.cityfitness-baddriburg.com	Mo–Sa 8:00–22:00; So 9:00–16:00
+24	Römer Physiotherapie	Konrad-Adenauer-Ring 8	Bad Driburg	2329	222
+72	Stadtbücherei Bad Driburg	Am Hellweg 29	Bad Driburg	2344	230	05253 940704		Di–Fr 10:00–12:00, 15:00–18:00; Do 15:00–18:00
+31	Thai Massage	Lange Straße 118	Bad Driburg	2341	230	0151 19793333		Mo–Di, Do–Fr 9:30–19:00; Sa 9:30–16:00
+80	Kino Bad Driburg	Am Rathausplatz 1	Bad Driburg	2345	242	05253 940040	www.kinodriburg.de
+86	TREFF			2318	244
+31	Sabai Thai Massage & Spa	Lange Straße 129	Bad Driburg	2335	266	01511 9793333		Mo–Di, Do–Fr 9:30–19:00; Sa 9:30–16:00
+51,40	Dirtbikestrecke Bad Driburg			2271	290
+10,15,8	Klinik Dreizehnlinden			2300	290	05253 971 0	www.vital-kliniken.de/patienten/unsere-kliniken/klinik-dreizehnlinden-bad-driburg.html
+67	Stadtblick			2317	373
+40	Freibad Bad Driburg	Brunnenstraße 32		2346	415	05253 940705	www.stadtwerke-bad-driburg.de/swe/baeder/freizeitbad-bad-driburg.php
+56	Reithalle			2291	1737
+54	Minigolfplatz			2321	1802			Mo–Sa 14:30–19:00; So 10:00–19:00
+22	St. Vincenz Hospital			2274	1807	05272 607 0	brakel.khwe.de	Immer offen
+67	Modexer Turm [Modexer Warte]			2333	2189
+66	Schloss Fürstenberg	Meinbrexener Straße 2	Fürstenberg	2314	3977	05271 401178
+23	Gemeinschaftspraxis am Solling	Neue Straße 37	Fürstenberg	2299	4036	05271 4488		Mo 8:30–11:30, 15:00–18:00; Di–Fr 8:30–11:30; Sa, So, Feiertag zu
+22	St. Josef Hospital Bad Driburg			2420	117	05253 985 0	baddriburg.khwe.de
+72	Stadtbücherei	Lange Straße 64	Bad Driburg	2359	172	05253 8688988	www.bad-driburg.de/de/bildung/stadtbuecherreich.php	Di–Mi, Fr 10:00–12:30, 15:00–18:00; Do 15:00–18:00
+87	Eggegebirgsverein Geschäftsstelle	Pyrmonter Straße 16	Bad Driburg	2378	178	05253 931176	www.eggegebirgsverein.de	Mi 11:00–13:00; Fr 14:00–16:00
+27	Christina Gerlach	Lange Straße 74	Bad Driburg	2356	180	05253 932557	www.logopaedie-baddriburg.de
+1	Petra Oeste-Klarholz	Konrad-Adenauer-Ring 1	Bad Driburg	2378	181	05253 2741		Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+66	Heinz-Koch-Haus Glasmuseum			2365	191
+66	MoorErlebnisWelt	Lange Straße 89	Bad Driburg	2354	194	05253 989413	www.moorerlebniswelt.de	Mo–Fr 10:00–17:00; Sa–So 11:00–17:00
+66	Glasmuseum Bad Driburg	Schulstraße 7	Bad Driburg	2360	200	05253 974494	glasmuseum-bad-driburg.de	Sa, So 14:00–17:00
+86	Jugendtreff	Alleestraße 4	Bad Driburg	2377	213	05253 70111		Mo 11:30–15:00, 15:30–19:30; Di 11:30–17:00; Mi, Do 11:30–19:30, Fr 12:30–17:00
+33	Carpe Diem	Am Hellweg 11	Bad Driburg	2351	213
+33	Citygym	Am Hellweg 6a	Bad Driburg	2355	215	0156 78306917	citygym-fitness.de/bad-driburg/	Immer offen
+42,40	TC Blau Weiß Bad Driburg	Georg-Nave-Straße 23		2399	247
+40,37	Driburg Therme	Georg-Nave-Straße 24	Bad Driburg	2424	269	05253 70116	www.driburg-therme.de
+55	Bad Driburger Golfclub	Georg-Nave-Straße 24a	Bad Driburg	2444	317	05253 7104	www.bad-driburger-golfclub.de
+22	Marcus Klinik			2350	365	05253 95 30	marcus-klinik.de
+64	Wildgehege am Kurpark			2379	371
+22	Klinik Rosenberg	Hinter dem Rosenberge 1		2367	402	05253 9700	www.klinik-rosenberg.de
+23	Berlin	Brunnenstraße 11		2364	439	05253 9800	www.reha-klinik-berlin.de
+56	Reitanlage "An der Steinbrücke"			2405	604		reiterhof-redder.de/reitanlage-an-der-steinbruecke/
+60	Schießstand Godelheim			2357	3488
+39	Paraglider Drachenflieger Landeplatz			2450	3606
+66	Friedrich-Wilhelm-Weber Museum			2496	537
+78	Dreizehnlindenhalle	Dreizehnlindenweg 9	Bad Driburg	2515	590
+63	Paraglider Drachenflieger Startplatz			2474	3498		http://www.dgfc-hoexter.de/gelaende/brunsberg/
+57	Wasser Inn			2495	3737			Fr 14:00–21:00; Sa, So, Feiertag 11:00–21:00
+57	Gelbe Welle: Schwimmsteg Bofzen			2500	3845
+31	Pha's Thaimassage-Wellness			2479	3863	01746545165		Mo–Sa 10:00–18:00
+1	Zahnarztpraxis zahn³	Untere Dorfstraße 32a		2531	3874	05271 6949796	www.zahn-hoch-3.de	Mo–Do 7:00–21:00; Fr 7:00–15:00
+23	Gemeinschaftspraxis Dr. Rose	Gartenstraße 40	Boffzen	2478	3910	05271 5150		Mo–Do 8:30–11:30; Fr 8:00–13:00
+24	Physiotherapie Jens Enkelmann	Gartenstraße 32	Boffzen	2485	3917	05271 4681
+24	Physiotherapie Saskia Reichmann	Neue Straße 3	Boffzen	2517	3967	05271 5234		Mo–Fr 8:00–12:30; Mo, Di, Do 13:30–20:00; Mi, Fr 13:30–16:00; Termine nach Vereinbarung
+52				2607	252
+36	Outdoor Fitnesspark			2605	253
+78	Martinus Halle	Martinsweg 20	Bad Driburg	2617	282
+67	Bismarckturm Höxter			2593	3383
+67	Rabenklippe			2582	3650
+67	Rodeneckturm			2618	3721			Immer offen
+36				2615	3768
+57	Segelclub Höxter			2554	3775		www.segelclub-hoexter.de
+50				2626	3786
+60	Schützengemeinschaft Boffzen e.V.	Bahnhofstraße 19	Boffzen	2560	4025	05271 4448
+67	Blick Kasseler Berge u. Iburg			2689	817
+66	Geburtshaus Peter Hille	Erwitzen 28	Nieheim	2682	1209
+73	Musikakademie Alte Mühle	Zum Mühlengrund 9	Brakel	2726	1901
+39	Sport- und Freizeithalle Bökendorf	Eschenburger Straße 12	Brakel	2706	2223
+44				2746	3526
+33	Lange Fit	Lütmarser Straße 60	Höxter	2740	3639	05271 497 93 60	lange.fit
+24,8,15,25	Andreas Kirchhoff - Praxis für Physiotherapie	Ostpreußenstraße 11a	Höxter	2708	3662	05271 966477	therapie-kirchhoff.de	Mo–Fr 8:00–12:30, 14:00–18:00; nach Vereinbarung
+24	frei.raum Physiotherapie Pablo Böker	Ostpreußenstraße 1	Höxter	2707	3681	052716941901	www.freiraum-hoexter.de
+24	Sommer Physiotherapie	An der Wilhelmshöhe 3	Höxter	2714	3733	05271 921417	krankengymnastik-sommer.de
+3	Dr. med. Cornelia Hogrebe & Dr. med. Dirk Schulze	Gartenstraße 15	Höxter	2719	3735		www.hogrebe-schulze-frauenaerzte.de
+40	Hallenbad Höxter	An der Steinmühle 1d	Höxter	2743	3739	05271 6922747	www.hoexter.de/tourismus-freizeit-wirtschaft/hallenbad/	Mo 7:30–13:00, 15:00–21:00; Di–Mi 6:00–7:30, 15:00–21:00; Do 6:00–13:00, 15:00–18:00; Fr 15:00–20:00; Sa 11:00–17:00; So 8:00–14:00
+1	Zahnarztpraxis Dr. Grobitzsch und Schöning	Gartenstraße 1	Höxter	2733	3746	05271 4979480	grobitzsch.de
+32	Hebammenpraxis Höxter	Parkweg 3a	Höxter	2681	3760	05271 6972552	www.xn--hebammenpraxis-hxter-jbc.de
+33	Körperformen			2741	3767	05271 9511198	www.xn--krperformen-rfb.com/studios/ems-training-hoexter/
+10	Matthias Küßner	Westerbachstraße 40	Höxter	2742	3773	05271 32950		Mo–Di 8:00–11:30, 15:00–18:00; Mi 8:00–11:30; Do 8:00–11:30, 16:00–18:00; Fr 8:00–11:30
+66	Forum Jacob Pins	Westerbachstraße 35-37	Höxter	2738	3780	05271 6947441	www.jacob-pins.de	1. Apr–1. Nov: Di–Do 10:00–17:00; 1. Apr–1. Nov: Fr 10:00–19:30; 1. Apr–1. Nov: Sa–So, Feiertag 10:00–17:00; 2. Nov- 31. März: zu
+66	Forum Anja Niedringhaus	Westerbachstraße 33	Höxter	2740	3780	05271 9595628	forum-anja-niedringhaus.de	Apr–Okt: Di–So, Feiertag 10:00–17:00; Nov–März: offen Besuch/Führung vorher kontaktieren
+33,34	HLC-Studio	Westerbachstraße 7	Höxter	2739	3803
+52				2711	3807
+1	Gemeinschaftspraxis Schott	Marktstraße 4	Höxter	2745	3816	05271 380132	www.spangenpraxis.de	Mo–Do 9:00–12:00, 13:30–17:30
+38,57	Ruderverein Höxter	Sportzentrum 18	Höxter	2688	3818	0162 7576541	www.ruderverein-hoexter.de
+1	Praxis Dr. Hansmann und Kollegen	Weserstraße 9	Höxter	2740	3819	05271 1229	www.zahnarzt-hansmann.de	Mo–Do 8:00–13:00, 15:00–18:00; Fr 8:00–13:00
+33	wellyou Höxter	Am Markt 1	Höxter	2749	3821	05271 9669906	wellyou.eu/studio/hoexter	Mo–Fr 6:00–23:00; Sa–So 8:00–23:00
+40	Freibad Höxter	Sportzentrum 7	Höxter	2672	3825
+6	Augenarztpraxis am Markt	Am Markt 8	Höxter	2746	3827		augenarzt-hoexter.de	Mo, Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–18:00
+57	Wassersport Höxter e.V.	Sportzentrum 5	Höxter	2663	3827		www.wassersport-hoexter.de
+8	Dr Urs Dernbach			2746	3827
+1	Gemeinschaftspraxis C. Fernández & M. Pietsch	An der Kilianikirche 2	Höxter	2740	3828	05271 36567		Mo–Fr 8:00–13:00, 14:00–19:00
+46				2668	3830
+56	Reitverein Höxter	Boffzener Straße 18	Höxter	2683	3835		reitverein-hoexter.de
+57	Ruderverein Höxter von 1898 e.V.	Sportzentrum 18	Höxter	2689	3838		www.ruderverein-hoexter.de
+4	Storkebaum und Stein	An der Kilianikirche 14	Höxter	2746	3840
+17	Dr. Rogge	An der Kilianikirche 14	Höxter	2746	3841
+38,42	Tennisverein Rot-Weiss Hoexter	Boffzener Straße 16	Höxter	2685	3854
+54	Minigolf Höxter			2691	3855
+79	Freilichtbühne Bökendorf			2756	2204		freilichtbuehne-boekendorf.de
+38,60	Schützenhaus Ovenhausen	Hauptstraße 99	Höxter	2763	2858		http://hsv-ovenhausen.de
+42	Tennisclub Ovenhausen			2767	2903
+41,46,48	Grube Stadion			2773	2913
+52				2775	2991
+36				2759	3723
+75	Tanzschule Borchert	Ludwig-Eichholz-Straße 15	Höxter	2786	3772		http://www.tanzschule-borchert.de
+79	Stadthalle Höxter	Wallstraße 15	Höxter	2781	3793		www.residenzstadthallehoexter.de
+46				2835	3798
+77	Volkshochschule	Möllingerstraße 9	Höxter	2756	3803
+73	Musikschule Höxter			2756	3804	05271 9634602	musikschule-hoexter.de
+66	Museum im Hütteschen Haus	Nicolaistraße 10	Höxter	2771	3821		http://www.xn--hxter-museum-4ib.de
+29,30	Podologie-Heilpraktiker Höxter	Corbiestraße 24	Höxter	2767	3834	05271 9669909	podologie-hoexter.de
+1	Mike Knochenmuß	Corbiestraße 25	Höxter	2763	3837	05271 8012
+31	Corbie-Thaimassage	Corbiestraße 14	Höxter	2768	3846	0172 4650527	corbie-thaimassage.de
+78	Galerie Artbo	Corbiestraße 9	Höxter	2766	3851	0151 28989072
+7	Georg Leineweber	Corbiestraße 5	Höxter	2766	3855	05271 2236
+78	Galerie Untermühle	Corbiestraße 1	Höxter	2767	3860			Mi–Fr 17:00–19:00; Sa 11:00–13:00
+1	Silke Schwickardi	Corveyer Allee 2a	Höxter	2765	3870
+33	Lady Fitness Höxter	Zur Lüre 27	Höxter	2829	3885	05271 8086	http://www.ladyfitness-hx.de	Mo–Fr 8:00–20:30; Di, Do 8:00–12:00, 15:00–20:30; Sa 11:00–15:00; So 9:30–13:00
+26	Therapiezentrum Bogusch-Breier-Klie	Zur Lüre 33	Höxter	2830	3896		www.therapiezentrum-hoexter.de
+53,41,54	Bolzano Fußballarena/Sportsbar			2843	3932	05271 697869	http://www.fussballarena-hoexter.de/index.php	Mo–Fr ab 16:00; Sa ab 14:00; So 14:00–21:00
+54	Bolzano Minigolf	Zur Lüre 47	Höxter	2836	3932	05271 697869	http://www.minigolf-hoexter.de
+33	Barnies	Zur Lüre 58	Höxter	2844	3987
+60	Schützenverein Höxter 1883 e.V.	Am Hafen 3	Höxter	2764	4044		www.schuetzenverein-hoexter.de
+57	Krome Kanu			2771	4100	052716946866	www.krome-kanu.de
+66	Schloss Corvey		Höxter	2786	4100	05271 68168	http://www.schloss-corvey.de	Apr–Okt: Mo–So 10:00–18:00
+66	Stationärmotoren Museum			2905	51
+39	Test- und Präsentationsstrecke Bilster Berg			2926	655		www.bilster-berg.de
+22	St. Ansgar Krankenhaus			2854	3655	05271 66 0	hoexter.khwe.de	Immer offen
+22	Asklepios Weserbergland-Klinik	Grüne Mühle 90	Höxter	2891	3763		www.asklepios.com/hoexter/
+1	Martin Rasel	Grashofstraße 24	Höxter	2934	4222	05271 35868		Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00; Mi 9:00–12:00, 15:00–19:00; Fr 9:00–13:00
+86	Bürgerhalle	Amselring 8	Nieheim	2958	237		digital.merlsheim.de/vereinsseiten/buergerhalle/
+0,10	Dr. med. J. Gottschlag, Innere Medizin/Hausarzt	Hospitalstraße 18	Nieheim	3035	1042
+66	Bier- und Schnapsmuseum			3043	1084		www.nieheimer-bier.de
+66	Käsemuseum	Lange Straße 11 - 13	Nieheim	3047	1085		www.nieheim.de/Tourismus-Freizeit/Museen-/
+66	Sackmuseum	Wasserstraße 6	Nieheim	3049	1105		www.sackmuseum.de
+86	Kinder- und Jugendtreff TIMEOUT	Richterstraße 5	Nieheim	3035	1105	05274 9534932
+72	Katholische Öffentliche Bücherei	Paternosterstraße 1	Nieheim	3049	1109
+0		Marktstraße 18	Nieheim	3043	1118
+1	Dr. Röttger & Kollegen	Zur Warte 2	Nieheim	3033	1141	05274 8611	http://www.zahnarzt-nieheim.de	Mo–Fr 8:00–18:00
+40	Schwimmbad			3015	1141
+24	Physio-VITA	Zur Warte 16	Nieheim	3002	1160	05274 952562	www.physio-vita-nieheim.de
+67	Aussichtsplattform			2954	1177
+67	Nieheimer Warte - Holsterturm			2952	1192
+67	Brenkhäuser Warte			2956	3621
+52				3094	190
+44				3094	190
+39	Sportplatz Bredenborn			3082	1678
+28	Andreas Reinold	Liboristraße 9		3107	1856	05276 9866444	psychotherapie-reinold.de	Mo–Fr 10:00–10:20
+39	Turnhalle Bredenborn	Kolpingstraße 15	Marienmünster	3076	1870
+44				3073	1877
+56	Schelpehof	Bundesstraße 11	Höxter	3126	3302		http://schelpehof.de
+60	Schießstand			3090	3480		schuetzenverein-brenkhausen.jimdoweb.com
+60	Schießstand Kyffhäuser Kameradschaft			3075	3829
+74	Clubmusik Holzminden e.V.	Thonenburg 1	Höxter	3144	4039	05531 2426	www.clubmusikholzminden.de
+63	MFG Holzminden			3131	4303		http://www.mfg-holzminden.de
+67	Kaiser-Wilhelm-Turm			3087	4534
+38	Vereinsheim TV Deutsche Eiche			3085	4536
+54	Minigolf			3231	2287
+0,10,15	MVZ-Marienmünster	Angerberg 25	Marienmünster	3203	2289	05276 1021	www.mvz-marienmuenster.de	Siehe Webseite
+1	Zahnarztpraxis Gesine Korn-Just	Im Birkenfeld 6	Marienmünster	3198	2318		www.zahnarztpraxis-korn.de
+40	Hallenbad Marienmünster	Schulstraße 3c	Marienmünster	3189	2350	05276 989852
+86	Weserblume e.V. Nachbarschaftshilfe	Wilhelmstraße 2	Holzminden	3247	4514	05531 7069846		Mo 10:00–13:00; Di 10:00–13:00, 15:00–18:00; Do–Fr 15:00–18:00
+67	Aussichtspunkt "Klippe"			3226	4571
+22	Albert-Schweitzer-Therapeutikum Holzminden	Pipping 5	Holzminden	3243	4831	05531 9311 0	www.familienwerk.info/einrichtungen/klinik-holzminden
+45	Mehrzwegplatz			3226	4914
+44				3350	470
+67	Lattbergturm			3277	1382
+67	Aussichtsturm Hungerberg			3292	2243
+44				3265	2274
+46				3271	2751
+23	Gemeinschaftspraxis Dres. Stoltz und Raddatz	Hohehäuser Straße 25	Höxter	3289	3172		www.drs-stoltzundraddatz.de
+1	Zahn hoch 3 Zahnärzte Richter & Hodes GbR	Bödexer Straße 4	Höxter	3313	3206	05277 952106		Mo–Do 7:00–21:00; Fr 7:00–15:00
+34	Karin Bürger – Naturheilkunde – Yoga-Studio Stahle			3327	4337
+39	Sportplatz Stahle			3339	4343
+50				3292	4398
+40	Hallenbad Holzminden	Stahler Ufer 16	Holzminden	3275	4407	05531 4220
+40	Freibad Holzminden	Stahler Ufer 16	Holzminden	3267	4409		holzminden.de/freibad.html
+38,57	Kanu-Klub Holzminden	Stahler Ufer 2	Holzminden	3283	4412		kanu-klub-holzminden.de
+46				3271	4413
+66	Sensoria - Haus der Düfte und Aromen	Obere Straße 45	Holzminden	3275	4451		sensoria-holzminden.de
+72	Stadtbücherei			3279	4473	05531 93640		Di, Do 11:00–18:00; Mi, Fr, Sa 10:00–13:00
+23	Gesundheitszentrum Nordstraße	Nordstraße 8	Holzminden	3324	4475
+1	Dr. Becker	Mittlere Straße 14	Holzminden	3287	4481	05531 3081	www.zahnarzt-dr-becker.de/home	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–16:00, Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+33	Körperwelten			3284	4485	05531 9903623	www.xn--krperformen-rfb.com/studios/ems-training-holzminden/
+80	Roxy-Kino	Fürstenberger Straße 5b	Holzminden	3259	4489	05531 1279955	kino-holzminden.de
+66	Museum im Torhaus			3286	4493
+73	Musikschule Holzminden			3291	4499	05531 4711	http://www.musikschule-holzminden.de
+23	Ärztehaus	Haarmannplatz 6	Holzminden	3273	4499
+0	Praxis Weißenborn	Bürgermeister-Schrader-Straße 18	Holzminden	3293	4530	055315656	weissenborn-praxis.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–17:00
+73	Fröhlich Musikschule	Bismarckstraße 32	Holzminden	3304	4531	05531 120888
+1	MediZent	Allersheimer Straße 3	Holzminden	3316	4534
+7	Dr.med.Manfred Brüner	Böntalstraße 26	Holzminden	3279	4534	05531 120026
+4	Kinderarztpraxis Carsten Krause	Ernst-August-Straße 15	Holzminden	3283	4549	05531 3536
+0,8,3,20,10,13	RGZ Holzminden	Forster Weg 34	Holzminden	3342	4551	05531 705555	rgz-holzminden.de
+21	Nephrologische Gemeinschaftspraxis & Dialyse Holzminden, Gebäude 1	Forster Weg 34	Holzminden	3335	4556	05531 120115	www.evk-holzminden.de/leistungsspektrum/praxen-und-klinische-kooperationspartner/nephrologie-/-dialyse	Mo–Fr 9:00–11:00
+21	Nephrologische Gemeinschaftspraxis & Dialyse Holzminden, Gebäude 2	Forster Weg 34a	Holzminden	3342	4561	05531 120115		Mo–Fr 9:00–11:00
+19,25	Medizinisches Gesundheitscenter	Sollingstraße 103	Holzminden	3274	4609	05531 1272769
+78,79	Drehscheibe	Sollingstraße 101	Holzminden	3276	4618	05531 8138680
+16	AMEOS Klinikum Holzminden	Sollingstraße 85	Holzminden	3278	4653
+38,63	Luftsportverein Egge e.V.	Siebenhöfen 99	Steinheim	3420	160		lsv-egge.de
+86	Bürgerhalle	Am Brook 7	Steinheim	3354	459
+56	Reitanlage Eichholz			3395	740
+67	Aussichtspunkt			3357	1070
+67	Aussichtspunkt			3358	1147
+33	Solavida	Robert-Koch-Straße 6	Holzminden	3420	4590	05531 3370	solavida.de	Mo–Fr 8:00–22:00; Sa–So 10:00–17:00
+39	Stiebel – Eltron Sporthalle	Liebigstraße 115	Holzminden	3375	4672
+39	Sporthalle Liebigstraße	Liebigstraße 113	Holzminden	3371	4674	05531 5027
+33	World of Fitness	Zeppelinstraße 26	Holzminden	3427	4685	05531 2666	www.fitness-holzminden.de	Mo–Fr 7:00–22:00; Sa 10:00–16:00; So 10:00–14:00
+39	Sportzentrum/Halle	Liebigstraße 1	Holzminden	3361	4697	05531 61071
+67	Kiekenstein			3466	4355
+0	Praxis Dr. Pristina Shpresa Bushi	Holzmindener Straße 17	Bevern	3546	4929	05531 993055	www.arzt-auskunft.de/arzt/innere-medizin/bevern-kreis-holzminden/dr-pristina-shpresa-bushi-7943969	Mo 8:00–12:00; Di 8:00–12:00, 14:30–17:00; Mi–Do 8:00–12:00; Fr 8:00–12:00, 14:30–18:00
+67	Aussicht in die Steinheimer Börde			3638	45
+56	Reit- und Fahrverein Steinheim e.V.	Schützenplatzallee 8	Steinheim	3580	848		ruf-steinheim.org
+46				3586	861
+40	Freibad			3583	869
+33	City Gym	Detmolder Straße 67	Steinheim	3616	874		citygym-fitness.de/steinheim/	Immer offen
+22	St. Rochus Krankenhaus	Nieheimer Straße 34	Steinheim	3564	888
+24	Physiotherapie Andreas Henke	Neue Straße 32	Steinheim	3647	932	05233 9536463
+36	Öffentliche Freiluft-Fitnessstation			3632	954
+52				3648	971
+41	SV Niese			3605	2888
+78	Bonsai-Garten			3613	2972
+56	Reitsportzentrum Schoppe	Philipp-Reiss-Straße 7	Bevern	3608	4797		reitsport-weserbergland.de
+45				3593	4869
+23	Dr. David Riemer	Sollingbreite 18a	Bevern	3551	4938	05531 993047
+67	Blick auf die Steinheimer Börde			3740	123
+53	Wirtshaus Frankenburg	Billerbecker Straße 65	Steinheim	3710	783
+39	Turnhalle			3745	836
+16	Dr. med. Franz Josef Grotenhermen	Bahnhofsallee 9	Steinheim	3686	899	05233 9535382	dr-grotenhermen.de
+23	Gesundheitszentrum	Bahnhofsallee 12	Steinheim	3701	904		www.gesundheitszentrum-steinheim.de
+24	Bürger	Bahnhofsallee 12	Steinheim	3701	905	05233383793
+1	Dr. Düvel-Westphal	Bahnhofsallee 12	Steinheim	3702	905			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:30
+0	Dr. Ulrich Chudoba	Bahnhofsallee 4	Steinheim	3694	907
+1	Zahnarzt Lohe	Marktstraße 42	Steinheim	3673	922			Mo, Di, Do 8:00–20:00; Mi, Fr 7:00–17:00
+24	Heitmann	Blumenstraße 18a	Steinheim	3699	929	052335514
+4	Praxis Dr. Palm			3696	933
+86	Jugendzentrum Eckpunkt	Hollentalstraße 13	Steinheim	3678	936
+77	VHS	Hollentalstraße 13	Steinheim	3678	937
+0	Praxis Dr. Steinwart	Hospitalstraße 15	Steinheim	3691	938	05233 8989
+73	Städtische Musikschule	Hollentalstraße 13	Steinheim	3678	940
+24,25	Ute Roth	Hospitalstraße 17	Steinheim	3690	941	05233 99990	www.kg-roth.de
+72	Städtische Bücherei	Hollentalstraße 13	Steinheim	3680	944
+27	Praxis für Logopädie	Im mittleren Hollental 8	Steinheim	3745	953	05233954484
+66	Teddy- & Puppenmuseum	Höxterstraße 11	Steinheim	3667	958			Mi, Do, So 14:00–18:00
+86	Jugendheim	Grandweg 7	Steinheim	3655	958
+23	Dr. Susanne Veit	Rochusstraße 36	Steinheim	3669	963
+66	Möbelmuseum	Rolfzener Straße 1	Steinheim	3661	1022			Mi, So 14:00–17:00; Feiertag zu
+64	Wildgehege			3668	2720
+60	Schießstand Hummersen		Lügde	3735	3300
+67	Norderteichausblick			3838	303
+36				3765	797
+34	Karin Bürger – Naturheilkunde			3825	1481
+30	Ooralie Lichtportal			3809	1557		http://www.lichtportal.de
+33	City Gym	Hindenburgstraße 1a		3793	1903	0176 63767543	citygym-fitness.de/schieder-schwalenberg/	Mo–So 6:00–0:00
+67	Grafenblick			3776	1997
+0	Dr. Ahmet Rifat	Schmiedeberg 1	Lügde	3794	2822	05283 8362
+55	Golfclub Weserbergland	Weißenfeld 2	Polle	3826	3430	05535 8842	golfclub-weserbergland.de
+38	TUSPO Heinsen von 1919 e.V.	Weserstraße 67	Heinsen	3843	4423
+40	Freibad Polle			3944	3992		www.muenchhausenland.de/weserbergland/freibad-polle.html	Jun–Aug: Mo–Fr 12:00–19:30; Jun–Aug: Sa–So 10:00–19:30; Sep–Mai: zu
+52				3852	4422
+44				3853	4423
+67	Schauinsland			3873	4715
+46				3979	440
+40	Freibad Belle			3977	444
+39	Turnhalle Wöbbel	Am Ferling 23	Schieder-Schwalenberg	3992	994		http://www.tuswoebbel.de
+67	Deutsches Eck			3959	1029
+0	Dr. Eugen Fuchs Allgemeinmedizin	Obere Dorfstraße 56	Lügde	4023	2565	05283 949 868 3		Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 8:00–13:00
+40	Freibad Elbrinxen	Obere Dorfstraße	Lügde	3989	2596
+67	Henkenbrink			3996	2836
+60	Schützenverein Polle von 1846 e. V.			4040	3962
+79	Laienspielgruppe Polle	Hohe Brücke 19	Polle	3981	4067	05535 1539	www.lsgp.de
+67	Bergfried	Fährstraße	Polle	3974	4070
+50				4017	4071
+23	Dr. Bammel	Amtsstraße 8	Polle	3984	4075	05535 443	www.bammel-polle.de/kontakt/	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00
+52				4145	281
+66	Papiermühle Plöger	Im Niesetal 11	Schieder-Schwalenberg	4103	1445		www.papiermuehle-ploeger.de	Mai–Okt: Sa 10:00–17:00; So 10:00–12:00, 15:00–17:00
+48,75	Schwalbe Ballettzentrum Schieder	Keßlerstraße 5	Schieder-Schwalenberg	4146	1482
+1	Dr. Joachim Schiller			4149	1551	05282 94466
+1	Gerold Walter	Schwalenberger Straße 18	Schieder-Schwalenberg	4109	1552
+67	Kahlenbergturm			4115	1709		www.lipperland.de/kahlenbergturm-schieder-schwalenberg/kahlenbergturm-schieder-schwalenberg.html
+87	Verein zum Schutze des Weißstorches Elbrinxen e.V.	Am Wehr	Lügde	4107	2516		http://www.storchenverein-in-elbrinxen.de
+86	Marktscheune Elbrinxen	Untere Dorfstraße 11	Lügde	4086	2520		http://www.marktscheune.info
+86	Mehrgenerationentreffpunkt Sabbenhausen und Heimatmuseum	Lange Straße 34	Lügde	4122	2882
+60	Schützenverein Sabbenhausen			4103	2923
+52				4128	4259
+77	Volkshochschule Lippe-Ost			4153	1510
+54	Mini Golf in Schieder		Schieder-Schwalenberg	4193	1524	016096074273
+44				4189	1543
+40	Freibad Schieder			4187	1546
+46				4187	1555
+65	Funtastico			4201	1621
+57	Bootsverleih			4217	1635
+67	Schiedersee, Kronenbruch 3, 32816 Schieder-Schwalenberg			4219	1639
+50				4207	1641
+56	Ponyhof am Schiedersee			4214	1659
+38,57	Ruderclub Schieder von 1985 e.V.	Kronenbruch 2a	Schieder-Schwalenberg	4217	1660	023069440321	www.ruderclub-schieder.de
+44				4254	942
+67	Noahs Sonnendeck			4296	1762
+67	Aussichtsplattform Nordufer			4328	1786
+56	Reitanlage Hellwig & Matthes GbR - Reitsport Hellwig			4272	4948		http://www.reitanlage-pegestorf.de
+33	Fitness First			4380	883	05235 5091355	www.fitnessfirst.de/clubs/blomberg	Immer offen
+33	Atrium Fitness-Center	Auf den Kreuzen 15	Blomberg	4355	885
+86	Jugendheim	Im Seligen Winkel 10A	Blomberg	4439	891		www.blombergref.de
+36				4425	897
+78,67	Martiniturm	Am Martiniturm 3	Blomberg	4438	900		http://www.martiniturm.de
+0	Jörg-Henning Holste	Langer Steinweg 5-9	Blomberg	4426	908
+1	Bärtig	Schiederstraße 1	Blomberg	4391	919
+72	Stadtbücherei	Kuhstraße 16	Blomberg	4424	929			Mo, Mi 15:00–18:00; Do 10:00–13:00, 15:00–18:00
+1	Dr. Jörn Clamors	Rosenstraße 14	Blomberg	4421	945			Mo–Fr 8:00–20:00
+0	Dr. H.-J. Seewald	Bahnhofstraße 27	Blomberg	4409	947		http://www.praxisamheutor.de
+4	Dr. Matthias Fischer			4433	948			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+24	Sergej Contcharov			4429	948			Mo–Do 8:00–20:00; Fr 8:00–17:00; Sa, So, Feiertag zu
+0	Praxis am Heutor Dr. Happe, Dr. Richter			4429	949			Mo, Di, Do 8:30–11:30, 15:00–17:30; Mi, Fr 8:00–11:30
+6	Dr. Matthias Voita			4433	953			Mo 8:00–12:00, 15:30–18:00; Di, Fr 8:00–12:00; Mi 8:00–12:00, 14:30–18:00; Do 8:00–12:00, 14:30–15:30
+3	Fariba Fakhr Janali	Hagenstraße 17	Blomberg	4444	954			Mo–Fr 8:30–12:00; und nach Vereinbarung
+7	Dr. Ulrich Hilprecht			4435	956			Mo, Di, Do 9:00–11:00, Mo, Di 15:00–17:00; Mi 9:00–11:00; Fr 9:00–11:00, 12:00–13:00
+23	Dr. von Ohlen	Hohenrenner Weg 6	Blomberg	4425	964
+60	Altes Blomberger Schützenbataillon von 1576 e.V.	Alter Dreschplatz 1	Blomberg	4439	981		abs-blomberg.de
+60	Landgasthof am Park	Blomberger Straße 4	Schieder-Schwalenberg	4380	1461
+60	Schützenverein v. 1867 Siekholz e.V.	Siekholzer Straße 16a	Schieder-Schwalenberg	4370	1509
+30	Heilpraktikerin Ricarda Schminke-Schmidt	Bergstraße 25	Schieder-Schwalenberg	4375	1791
+57	Segel-Club Hameln	Am Staudamm 1c	Schieder-Schwalenberg	4362	1883		segel-club-hameln.de
+64	Wildgehege Weber			4380	2396
+39	Sportplatz Ottenstein			4422	4009
+67	Startplatz Pegestorf			4402	4916
+44				4528	210
+50				4461	888
+46				4506	958
+40	Freibad Blomberg			4508	966
+1	Dr. Enno Faridani	Kolberger Straße 6	Blomberg	4459	986
+54	Minigolfplatz Blomberg			4514	993
+23	Dieckhoff und Hohrath	Ostring 7	Blomberg	4474	1017
+39	Sporthalle I im Schulzentzum			4485	1057
+39	Sporthalle II im Schulzentzum			4481	1058
+40	Hallenbad Blomberg			4483	1063
+36				4550	2430
+38,60	Schützenverein Neersen			4533	3537
+56	Reiterhof Schlingheider			4601	1820
+55	Golf-Club Bad Pyrmont	Am Golfplatz 2	Lügde	4642	2175	05281 932090	www.golfclub-pyrmont.de
+79	Bühne Emmerauenpark			4575	2436
+52				4574	2438
+46				4598	2439
+66	Heimatmuseum & Cafe	Hintere Straße 86	Lügde	4551	2449		http://www.luegde-heimatmuseum.de
+0	Gabriele Braun - Allgemeinmedizin	Mittlere Straße 40	Lügde	4573	2454	05281 78028
+29	Fußpflegepraxis Christina Süßmuth			4570	2457
+0	Dr. med. Rainer van Elten			4564	2466
+0	Praxisteam Dr. Kringe-Ahrens	Vordere Straße 22	Lügde	4585	2467	05281 6217110
+1	Dr. Hagen u. Heike Ehrhardt	Vordere Straße	Lügde	4584	2471	05281 7440	www.zahnarzt-ehrhardt.de
+86	Kinder- und Jugendzentrum Chilli	An der Stadtmauer	Lügde	4572	2485		luegde.de/Leben/Kinder-und-Jugendliche/Kinder-und-Jugendzentrum-Chilli-/
+60	Schieß- und Schützen-Vereine	Am Wall 12	Lügde	4561	2488
+67	Lutterburgshöhe			4581	4966
+4,0	Dr. Ruhmann	Herlingsburgstraße 18	Bad Pyrmont	4736	1910			Mo–Fr 8:00–11:00
+63	Modellflugplatz			4700	2129
+1	Christoph Friese	Schlesier Straße 1A	Lügde	4657	2348
+40	Freibad Lügde			4670	2501		http://www.alf-luegde.de
+46				4675	2508
+33	aktivgym	Siemensstraße 19	Lügde	4691	2529	05281 78012	www.aktiv-gym.de/fitnessstudio-luegde.html
+40	Freibad Lichtenhagen			4681	3582
+60	Schützenverein Hagen	Hütelandsweg	Bad Pyrmont	4783	1833	05281 163650	www.schuetzenverein-hagen1896.de
+44				4785	1834
+30	Naturheilpraxis Esther Lütgemeier	Ulmenweg 25	Bad Pyrmont	4789	1916
+44				4750	1917
+44				4816	2285
+44				4835	2290
+44				4826	2327
+44				4801	2384
+46				4780	2385
+24	Uwe Wolf			4836	2433
+35	Society for Ving Tsun Kung Fu Martial Arts	Schillerstraße 14		4837	2443
+29	Praxis Outsios	Schillerstraße 14		4836	2444
+66	Museum im Schloss Bad Pyrmont	Schloßstraße 13	Bad Pyrmont	4835	2484	05281 606771	www.museum-pyrmont.de
+40	Pyrmonter Welle	Südstraße 13	Bad Pyrmont	4804	2501
+1	Dr. Petra Strempel und Dr. Lesser	Parkstraße 9	Bad Pyrmont	4815	2513	05281 18110	www.praxis-parkstrasse.de
+64	Tierpark Bad Pyrmont	Hauptmann-Boelcke-Weg 1	Bad Pyrmont	4794	2516		www.tierpark-badpyrmont.de
+78	Konzerthaus	Heiligenangerstraße 32	Bad Pyrmont	4836	2520	05281 1501	www.badpyrmont.de
+79	Kurtheater	Heiligenangerstraße 9	Bad Pyrmont	4850	2534	05281 1501	www.badpyrmont.de
+1	Dr. Wolfgang Horn	Altenauplatz 6	Bad Pyrmont	4847	2548	05281 8717
+31	Thai Massage	Altenaustraße 6	Bad Pyrmont	4846	2554			Mo–Fr 10:00–18:00; Sa 10:00–16:00
+1	Dr. med. dent. Adrian Wilms	Altenaustraße 5	Bad Pyrmont	4848	2555	05281 160311	www.zahnarztpraxis-wilms.de	Mo–Fr 8:00–12:00, Mo, Di 14:00–18:00, Do 14:00–20:00
+36				4801	2556
+46				4800	2562
+0	Dr. Irina Schreiner			4845	2567	05281 8860		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+50,51	Skatepark Bad Pyrmont			4805	2570
+39	Sporthalle Südstraße	Südstraße 5	Bad Pyrmont	4800	2570		http://www.hsg-luegde-badpyrmont.de/drupal/content/hallen
+1	Dr. Bernd-Dietrich Schüre			4845	2572	05281 3630		Mo, Di, Do, Fr 8:00–12:30, 15:00–18:00; Mi 8:00–12:30
+73	Zentrum der Musik			4812	2600
+44				4821	2607
+39	Sporthalle Bahnhofsstraße	Bahnhofstraße 50a	Bad Pyrmont	4796	2611
+23	Dr. Wilhelm Dembruk			4830	2644	05281 8222
+33	Ideal Fitness Center	Dringenauer Straße 12	Bad Pyrmont	4780	2782
+33	City Gym			4776	2811
+60	Schützenhaus Löwensen	Im Unterdorf 36	Bad Pyrmont	4841	2838		schuetzenverein-loewensen.de
+38	Sportheim Löwensen	Im Unterdorf 34	Bad Pyrmont	4844	2859
+56	Pyrmonter Reiterverein			4822	2896
+46				4886	1089
+40	Freibad Barntrup			4881	1092
+52	Boule-Bahn			4881	1100
+39	Schnitger E. Krankengymnastik			4905	1109
+24	Physiotherapie Sebastian Chrobok			4905	1116
+1	Zahnarztpraxis Martin Kleinemeier			4904	1138
+72	Stadtbücherei	Mittelstraße 14d	Barntrup	4911	1142
+77	VHS Ost-Lippe			4911	1145
+23	Dr. Jürgen Hanke			4945	1149
+23	Praxis Dr. Rembert Müller			4898	1149
+23	Dr. med. Herbert Schaper			4947	1152
+1	Vothknecht R. Dr.med.dent.			4911	1170
+24		Bahnhofstraße 15	Barntrup	4923	1172
+23	Praxis Dr. Ellen Christel			4940	1183
+1	Zahnarztin Tränkner-Häusler			4939	1191
+78	Kulturschuppen	Am Bahnhof	Barntrup	4920	1201
+33	City Gym Barntrup			4893	1285
+0,10		Erdfällenstraße 9	Bad Pyrmont	4875	2385	05281 95097
+54	Bahn 19			4877	2461
+54	Stephan's			4876	2494		http://stephans-pyrmont.de/kundenservice.html
+10	Arztpraxis Gimenez	Bombergallee 1	Bad Pyrmont	4877	2515		arztpraxis-gimenez.de	Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di 15:00–17:00, Do 16:00–19:00
+10	Dr. Dembruck	Bombergallee 1	Bad Pyrmont	4878	2516		www.badpyrmont.de/de/poi/arzt/wilhelm-dembruk/54720300/
+0	Dr. Agnes Maria Schaper	Bombergallee 1	Bad Pyrmont	4878	2516	05281 989404	http://agnes-schaper.de
+0	Dr. med. Kai Bodien	Am Hylligen Born 6	Bad Pyrmont	4869	2528	05281 165146
+5	Dr. med. Marcel Suhl - Facharzt für Dermatologie	Brunnenstraße 47	Bad Pyrmont	4861	2551	04952 81989990	http://www.hautarzt-pyrmont.de
+1	Dr. Thoralf Rach - Zahnarzt	Brunnenstraße 1b	Bad Pyrmont	4864	2553	05281 607281		Mo, Di, Do 8:00–12:00, Mi 8:00–13:00, Fr 8:00–15:00, Mo 14:30–19:00, Di, Do 14:30–18:00
+52	Place de la Petanque			4867	2553
+37,40	Hufeland-Therme	Forstweg 17	Bad Pyrmont	4909	2558	05281 151750	www.hufeland-therme.de
+80	Kronen-Lichtspiele	Altenaustraße 1	Bad Pyrmont	4855	2567	05281 8859	www.kronen-lichtspiele.de
+72	Stadtbibliothek Bad Pyrmont	Bismarckstraße 14	Bad Pyrmont	4883	2570	05281 606157		Jeder erste Samstag im Monat
+1	Dr. Martin und Dr.Tatjana Münnighoff - Zahnärzte	Brunnenstraße 34	Bad Pyrmont	4854	2588	05281 3155	www.muennighoff-zahnaerzte.de
+87	Werbegemeinschaft Pyrmont e.V.	Brunnenstraße 11-13	Bad Pyrmont	4857	2589	05281 98700	wgbp.de	10:00–16:00
+33	Körperformen	Brunnenstraße 32	Bad Pyrmont	4853	2592	05281 1681075		Termine nach Vereinbarung
+11	Dr. med. Jens Tinnappel - Kardiologe	Brunnenstraße 28	Bad Pyrmont	4850	2602	05281 4345	http://www.sana-hm.de/home.html
+25,8	Praxis Dr. Meckelburg	Brunnenstraße 28	Bad Pyrmont	4851	2603
+4	Dr. med. Ewa Ackermann - Kinderärztin	Lortzingstraße 15	Bad Pyrmont	4856	2627	05281 8099	http://www.kinderarztpraxis-ackermann.de	Mo–Fr 8:30–12:00, Mo, Di, Do 14:30–17:00
+7	Tarsicio martin-polo	Lortzingstraße 15	Bad Pyrmont	4856	2627			Mo, Di, Do 8:30–12:30, 14:00–17:00; Mi 8:30–12:30
+0	Dr. med. Hans-Hermann Zimny	Lortzingstraße 15	Bad Pyrmont	4856	2627	05281 606248		Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00, Sa 9:00–10:00
+44				4893	2658
+60,40	Schießstand der Bad Pyrmonter Schützengesellschaft von 1841 e. V.			4879	2714
+22	Evangelisches Bathildiskrankenhaus	Maulbeerallee 4	Bad Pyrmont	4853	2737		www.bathildis.de
+67	Bismarckturm Bad Pyrmont	Am Bismarckturm 1	Bad Pyrmont	4889	2777			Fr 16:00–19:00; Sa, So 11:00–19:00
+67	Malerblick			4983	2091
+67	Pyrmonter Blick			4958	2478
+67	Spelunkenturm			4986	2548

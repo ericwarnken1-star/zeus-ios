@@ -1,0 +1,1685 @@
+66	Modelleisenbahn			12	139
+63	Segelfluggelände Löchgau			12	847		www.lsg-bietigheim.de
+38,60	Sportschützenverein Löchgau e.V.	Am Sportplatz 3	Löchgau	43	879		xn--ssv-lchgau-icb.de
+45				37	892
+50				36	896
+36				32	898
+40	Freibad Löchgau			29	973
+31	Payad Thai Massage			19	1050			Mo–Sa 9:00–18:00
+86	Evangelisches Jugendwerk Bezirk Beisigheim	Kirchstraße 1	Löchgau	13	1077
+39	Schulturnhalle	Silcherstraße 11	Löchgau	50	1094
+83	Obst- und Gartenbauverein			5	1134
+67	Aussichtskanzel am Niedernberg			40	1346
+24	Physio49	Hauptstraße 49	Besigheim	4	1395		http://www.physio49.de
+78	Chorgemeinschaft Besigheim e. V.			8	1396
+24,31	Eryka Schlichtenberger Massagen	Hauptstraße 45	Besigheim	5	1399	07143 2082060
+75	Tanzsportclub TSC Besigheim	Robert-Bosch-Straße 12/1	Besigheim	0	1481		www.tsc-besigheim.de	Tanzkurs zeiten
+42	Tennishalle TC Besigheim			4	1482
+49	Hessigheimer Felsengärten			19	1769
+40	Freibad Mundelsheim	Wertweg 25	Mundelsheim	17	2013	07143 969873	www.mundelsheim.de/verzeichnis/visitenkarte.php?mandat=99352	Mai–Sep 10:00–20:00
+57	Die Zugvögel - Kanu-Touren & mehr	Karl-Epple-Straße 13	Mundelsheim	9	2015		www.diezugvoegel.de/vermietung-stationen/rundtouren/verleihstation-mundelsheim/
+46				15	2018
+39	Käsberghalle	Karl-Epple-Straße 13	Mundelsheim	10	2019
+52				12	2053
+0	Praxis Dr. Patrick Delhey	Lange Straße 8	Mundelsheim	4	2062
+86	Bürgerhaus	Hindenburgstraße 9	Mundelsheim	11	2074
+66	Weinbaumuseum			9	2076
+1	Dr. med. dent. Felix Thomas			0	2078
+54	Campo del Sol			39	2850		www.campo-del-sol.de
+39	Wunnensteinhalle	In den Frauengärten 10	Großbottwar	43	2856
+23	TRZ Siegele			47	2883
+67	Aussichtspunkt Alemannenstraße			38	2919
+1	Arman Gaboyan	Hauptstraße 40	Großbottwar	16	2932			Mo 7:30–14:30; Di–Do 7:30–12:00, 14:00–17:30; Fr 7:30–11:00
+0	Gemeinschaftspraxis Nöll, Dr. Koller, Rahmig	Bei der Stadtmauer 1	Großbottwar	2	2935		http://www.nkr-grossbottwar.de	Mo–Fr 8:00–11:00, Mo–Do 15:00–18:00, Fr 14:00–16:00
+72	Stadtbücherei Großbottwar	Mühlgasse 46	Großbottwar	12	2958			Di 10:00–13:00, Di, Mi, Fr 14:00–18:00, Do 14:00–19:00, Sa 10:00–12:00
+0	Dr. med. Franz Wernet	Backnanger Straße 89	Sulzbach an der Murr	40	4949
+38	Vereinsheim	Jahnstraße 10/1	Sulzbach an der Murr	19	4949
+52				38	4973
+23	Ärztehaus	Backnanger Straße 32	Sulzbach an der Murr	35	4994
+1	Dres. med. dent. Agata und Adam Pawolka	Kleinhöchberger Straße 32	Sulzbach an der Murr	35	4994		drpawolka.de	Mo, Di, Do 8:00–11:00, 14:00–17:00; Mi, Fr 8:00–11:00, 13:00–16:00
+4	Dres. med. Mirko Mark, Marianna Thoti	Kleinhöchberger Straße 32	Sulzbach an der Murr	35	4994		www.kinderarztpraxis-sulzbach.de	Mo, Di, Mi, Fr 8:00–12:00, 15:00–17:30; Do 8:00–12:00
+74	Musikverein 1880 Sulzbach/Murr e. V.	Kleinhöchberger Straße 14	Sulzbach an der Murr	43	4997		www.mv-sulzbachmurr.de
+67	Lug ins Land			80	328
+46				97	549
+39	Schönenberghalle	Gartenstraße 23	Freudental	97	554
+86	Pädagogisch-kulturelles Centrum Ehemalige Synagoge Freudental			101	588		pkc-freudental.de
+22	Libermenta Klinik Schloss Freudental	Schlossplatz 4	Freudental	87	615	07143 330880	www.libermenta.com/standorte/schloss-freudental/
+67	Schönste Weinsicht 2012			61	1420
+56	Westernreitverein Walheim e.V.	Burgweg	Walheim	91	1422		www.westernreitverein.de
+87	CVJM Vereinsheim			78	1431
+67	Neckar / Enzeck			54	1473
+78	Vereinsraum Walheim			129	1501
+66	Museum Römerhaus	Römerstraße 16	Walheim	134	1562	07143 80410	www.walheim.de/website/de/tourismus_wein/roemerhaus
+86	Jugendhaus Dschunke	Mühlstraße 50	Walheim	131	1586		www.walheim.de/website/de/freizeit_und_kultur/dschunke	Di, Do 14:00–20:00
+44	Tiischtennis			130	1587
+52				131	1590
+84	Angelsportverein Besigheim e.V.	Jahnstraße 51	Besigheim	51	1654		www.asv-besigheim.de
+67	Käsbergkanzel			51	1983
+56	Reit- und Fahrverein Bottwartal	Am Stockbrunnen 5	Großbottwar	80	2854
+65	Croco Island	Heilbronner Straße 61	Großbottwar	72	2861			Mi–Fr 14:00–19:00; Sa, So 10:00–19:00
+87	CVJM-Vereinsgelände			92	2871
+23	Dr.Hildebrandt-Kunz	Fliederweg 7	Großbottwar	51	2945
+44				63	2961
+22	Median Klinik Wilhelmsheim			75	4572
+44				163	46
+52				163	47
+67	Weinkanzel			178	772
+24	Physio B	Lerchenbergweg 1	Erligheim	221	899	07143 272960	www.physiob.de	Mo, Mi, Fr 8:00–20:00; Di, Do 8:00–17:00
+0	Allgemeinmedizin Praxis Paus			160	988	07143 23799	http://allgemeinarztpraxis-paus.de	Mo–Mi 7:30–12:00, 15:00–18:00; Do 7:30–12:00; Fr 7:30–12:00, 14:30–15:30
+79	Das Bricklebrit e.V.			201	999		www.das-bricklebrit.de
+39	August-Holder-Halle	Schulstraße 3	Erligheim	215	1025
+45				207	1045
+10	Dr. med. Wirth (Internistin)	Mörikestraße 10	Walheim	158	1524
+72	Gemeindebücherei Gemmrigheim	Hauptstraße 14	Gemmrigheim	241	1564		http://gemeindebuecherei-gemmrigheim.de
+30	Praxis für Naturheilkunde - Renate Merkle	Bühlgartenweg 20	Besigheim	158	2042		www.naturheilpraxis-merkle.com
+56	Reithalle Schneider	Winzerhäuser Weg 3	Besigheim	180	2130		www.stall-schneider.de
+39	Altes Sportheim Ottmarsheim			240	2141
+63	Modellflugplatz			171	2856
+42	Tennisclub Oberstenfeld e.V.			162	3155
+6	Eye Center Oberstenfeld (Stuttgart-Heilbronn)	Großbottwarer Straße 83	Oberstenfeld	212	3172	07062 9288950	www.augenzentrum-oberstenfeld.de
+87	DRK-Ortsverein Oberstenfeld	Lembacher Straße 6	Oberstenfeld	209	3181
+23	Dr. med. A. Pfeilmeier	Großbottwarer Straße 30	Oberstenfeld	237	3188
+23	Dr. Görtz			230	3190
+7	HNO-Praxis im Bottwartal	Großbottwarer Straße 10	Oberstenfeld	245	3195		www.hno-bottwartal.de
+39	Sporthalle Bäderwiesen	Dürrenstraße 1	Oberstenfeld	208	3198
+86	Bürgerhaus	Bottwarstraße 2	Oberstenfeld	224	3213
+64	Wildparadies Tripsdrill	Wildparadies-Tripsdrill-Straße 2	Cleebronn	271	436		tripsdrill.de/de/wildparadies/	Feiertag, Mo–So ab 9:00
+67	Schauinsland			309	726
+39	Rainwaldhalle	Neubergstraße 24	Bönnigheim	264	1198
+39	Wasenhalle			322	1525
+1	Praxis Sven Herold			286	1542	07143 95148	http://www.zahnarzt-herold.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+0	Gemeinschaftspraxis Dr. med. Tobias Spingies/Dr. med. Alexander Hlawatsch			286	1543	07143 91313	hausarzt-gemmrigheim.de	Mi, Fr 8:00–11:30; Mo–Di, Do 8:00–11:30, 16:00–18:00; Feiertag zu
+24	Physiotherapie Gottlöber	Kirchheimer Straße 1	Gemmrigheim	274	1549			Mo–Fr 8:00–19:30
+31	Massagepraxis Schäfer			308	1550
+39	Therapiezentrum Schäfer			309	1552
+27	Logopädie			265	1575
+67	Genussplatz			259	1618
+55	Golfclub Schloss Liebenstein eV			345	2003
+44	Bolzplatz Winzerhausen			268	2599
+67	Wunnenstein			291	2725
+67	Wunnensteinturm			289	2782
+50	Skateranlage			314	3191
+72	Bücherei	Gronauer Straße 1	Oberstenfeld	250	3203	07062 4639
+40	Mineralfreibad Oberes Bottwartal	Beilsteiner Straße 100		307	3205	07062 3133	www.freibad-oberes-bottwartal.com
+44				318	3207
+45				269	3303
+39	Mehrzweckhalle Gronau	Hermann-Helber-Straße 7	Oberstenfeld	343	3366		www.oberstenfeld.de/,Lde/start/Freizeit_Tourismus/Mehrzweckhalle+Gronau.html
+87	Royal Rangers Stamm 451 Oberstenfeld			250	3368		www.rr451.de	Mo 18:00–19:30
+45				348	3374
+67	Zu den Eichen			340	4100
+67	Aussichtsturm Juxkopf		Spiegelberg	338	4326		http://schwaebischer-albverein.de/juxkopf/
+60	Schützenverein Cleebronn			357	215
+0	Dr. med. Steve Müller			442	364	07135 961900
+66	Trillarium			361	513
+66	Vinarium			368	516			Feiertag, Mo–So 11:00–18:00
+66	Weinbau-Museum			369	519			Feiertag, Mo–So 9:00–18:00
+66	Freilichtmuseum Tripsdrill			363	520			Immer offen
+66	Spielzeug-Museum Tripsdrill	Dorfstraße	Cleebronn	359	523
+23	Erste-Hilfe-Station Tripsdrill			355	527
+55	Golfplatz Cleebronn			448	528	07135 964760	www.golfplatz-cleebronn.de
+65	Erlebnispark Tripsdrill		Cleebronn	360	539	07135 9999	tripsdrill.de/de/erlebnispark/	Mo–So 9:00–18:00
+79	Viechstall-Theater			359	542
+79	Bauerntheater			360	542
+67	Wasserfälle			368	554
+67	Schönblick			388	684
+60	Schützenhaus Bönnigheim			370	774
+44				381	825
+40	Mineralfreibad Bönnigheim			391	830
+46				382	833
+39	Minigolf			386	835
+50				399	904
+66	Schnapsmuseum	Meiereihof 7	Bönnigheim	420	926		www.schwaebisches-schnapsmuseum.de	So 11:00–22:00
+66	Museum Sophie La Roche	Schloßstraße 35	Bönnigheim	405	930	07143 273 225	http://www.boennigheim.de/website/de/tourismus_und_wein/museen/museum_sophie_la_roche	Fr 14:00–17:00; Sa, So 11:00–17:00
+31	baan thai	Hauptstraße 31	Bönnigheim	413	932
+0	Hausarztpraxis Dr. Kisch	Hauptstraße 25		412	932	07143 3746080	www.praxis-drkisch.de	Mo 8:00–11:00, 14:00–16:00; Di 8:00–11:00, 16:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 14:00–16:00; Fr 8:00–11:00
+66	Museum Charlotte Zander	Hauptstraße 15	Bönnigheim	404	935		www.sammlung-zander.de	Do–So 11:00–17:00
+24	Physiotherapie Jürgen Stahl			424	936	07143 22600	www.physio-stahl.de
+66	Museum Arzneyküche			415	942		www.boennigheim.de/website/de/kultur-tourismus/sehenwuerdigkeiten-museen/museen/museum_arzneykueche
+33	Körperformen			405	966	07143 7208787
+0	Hausarztpraxis Dres. med. Dahler	Südstraße 31		372	982	07143 2098	hausarzt-dahler.de	Mo–Mi 7:30–12:00, 15:30–18:00; Do 7:30–12:00; Fr 7:30–12:00, 14:00–16:00
+39	Sporthalle II	Schulstraße 16	Bönnigheim	390	983
+45				406	986
+39	Sporthalle I	Schulstraße 14	Bönnigheim	390	989
+24	Physio Carré	Wilhelm-Maybach-Straße 10	Bönnigheim	437	1034	07143 9679096	physiocarre.de	Mo–Fr 7:00–20:00
+1	Zahnärzte am Stromberg	Industriestraße 33	Bönnigheim	433	1046	07143 9622810	www.zahnaerzte-am-stromberg.de
+33	Complex Sports Club	Daimlerstraße 8/1	Bönnigheim	436	1083	07143 407286	http://www.deluxe-fitness.de	Mo–Fr 9:30–13:00, 15:00–22:00; Sa 13:00–18:00; So 10:00–15:00
+39	Wiesentalhalle	Seewiesenstraße 13	Bönnigheim	390	1222
+45				392	1225
+40	Lehrschwimmbecken			443	1374
+39	Gemeindehalle	Brunnenstraße 25	Kirchheim am Neckar	444	1377
+86	Kultur- und Vereinszentrum Alte Schule	Rathausstraße 10	Kirchheim am Neckar	433	1450
+66	Museum "Farrenstall"	Gartenstraße 1	Kirchheim am Neckar	444	1463
+24	Physiotherapie Reiner Brunsch	Schillerstraße 44	Kirchheim am Neckar	413	1467		www.physiotherapie-brunsch.de
+33	Smartgym	Schillerstraße 41	Kirchheim am Neckar	410	1467
+72	Bücherei in der Storchenkelter	Starengasse 12	Kirchheim am Neckar	438	1474
+73	Musikschule Kirchheim			394	1487
+44				449	1497
+45,44				434	1869
+39	Sporthalle Bühl	Liebensteiner Straße	Neckarwestheim	422	1875
+40	Mineral-Hallenbad-Beilstein			449	3082		www.beilstein.de/freizeit-ferien/freizeitspass/mineralhallenbad/	Di–Fr 14:00–20:00; Sa 13:00–19:00; So 7:30–13:30
+39	Langhanshalle Beilstein	Dammstraße 22	Beilstein	447	3087
+39	Neue Sporthalle	Dammstraße 22	Beilstein	444	3087
+31	THONG THAI Massage	Auensteiner Straße 1	Beilstein	419	3127	07062 97950676
+86	Juha Beilstein	Langhansstraße 1	Beilstein	420	3135
+86	BürgerTreff			405	3140
+1	Zahnarztpraxis Dr. Christian Pastor	Oberstenfelder Straße 8	Beilstein	384	3162		www.zahnarzt-pastor.de
+64	Burgfalknerei Hohenbeilstein			413	3172	07062 5212	www.falknerei-beilstein.de	21. März–9. Nov Di–Fr 9:00–12:00, 13:30–17:00; 21. März–9. Nov Sa–So 9:00–17:00; 21. März–9. Nov Feiertag Mo 9:00–17:00
+44				415	3300
+66	Glasmuseum Spiegelberg	Sulzbacher Straße 7	Spiegelberg	377	4465		www.glasmuseum-spiegelberg.de
+5		Marktplatz 3	Spiegelberg	383	4468
+38	SV Spiegelberg e.V.			374	4504
+38	GSV Eibensbach 1882 e.V			525	20		www.gsv-eibensbach.de
+64	Wildschweingehege			550	50
+86	Bürgerhaus Alte Schule	Schulstraße 1	Cleebronn	452	377		www.cleebronn.de/website/de/leben/buergerhaus
+42	Tennisanlagen TSV Botenheim			470	519
+50				465	1492
+39	Halle am Neckar	Kanalstraße 10	Kirchheim am Neckar	450	1495
+46	Beachvolleyball			464	1497
+67	Weinterrasse			502	1581
+31	Original Thaimassage	Falkenstraße 2	Neckarwestheim	513	1847	07133 17796		Mo–Sa 10:00–19:00
+52				470	1890
+1	Dr. Ioannis Vavelidis	Marktplatz 3	Neckarwestheim	467	1893			Mo–Do 8:30–13:00, 14:00–18:00; Fr 8:30–12:00
+72	Bücherei Medienwelt Neckarwestheim			466	1898
+1	MVZ Dr. Dilling & Kollegen GmbH			459	1906
+44				509	1929
+45				509	1930
+39	Dietersberg-Stadion			512	2392
+56	Reitanlage			521	2393
+45				512	2401
+23	Dres. Winkler-Wertsch			549	2429	07062 61897
+27	Praxis für Logopädie			539	2431	07062 916161
+56	Reithalle	Bruckwasenstraße	Ilsfeld	522	2436
+56	Reiterverein Ilsfeld e.V.			522	2440		www.reiterverein-ilsfeld.de
+24	Praxis für physikalische Therapie Jörg Schukraft	Dammstraße 51a	Ilsfeld	539	2457	07062 64121	http://www.schukraft-physio-ilsfeld.de
+20	Nuklearmedizinische Praxis Seeberger	Raiffeisenstraße 4	Ilsfeld	524	2462	07062 9244024	www.nuklearmedizin-seeberger.de	Mo–Do 8:00–12:00; 13:00–17:00
+52				539	2490
+1	Das Zahnärtze Haus	Schwabstraße 58	Ilsfeld	526	2527	07062 973370	www.das-zahnaerztehaus.de
+56	Islandpferdegestüt Lichtenberg	Bottwarer Weg 2	Ilsfeld	472	2559
+56	Reitclub Auenstein			525	2746
+23	Impfstützpunkt	Am Ochsenweg 1	Ilsfeld	542	2872			Di–Sa 10:00–17:00
+39	Tiefenbachhalle	Am Ochsenweg 1	Ilsfeld	542	2874
+50				540	2882
+67	Wartkopf			469	3145
+60	Sportschützenverein Schmidhausen e.V.			469	3411
+38	Vereinsgebäude SSV Prevorst	Am Brunnenrain 13/1	Oberstenfeld	519	3954
+45				520	4016
+56	Islandpferdehof Prevorst			487	4096		http://www.islandpferdehofprevorst.de
+79	Kabirinett	Kleinhöchberger Weg 1	Spiegelberg	497	4703	07194 911140	www.kabirinett.de
+66	Archäologische Freilichtanlage			619	54
+60	Schützenverein Lauffen			643	1612
+85	Schäferhunde Verein	Am Forchenwald 10	Lauffen am Neckar	639	1615
+67	Krappenfelsen			611	1800
+6	Dr. Staudinger	König-Wilhelm-Straße 105/1	Ilsfeld	553	2391	07062 975050		Termine nach telefonischer Vereinbarung
+72	Mediothek Ilsfeld	König-Wilhelm-Straße 80	Ilsfeld	552	2421	07062 9042 15	bibliotheken.komm.one/ilsfeld/	Mo zu; Di 10:00–19:00; Mi–Do 14:30–18:00; Fr–Sa 10:00–13:00
+33	Mikro eins	König-Wilhelm-Straße 80	Ilsfeld	551	2421	07062 9793614	www.mikroeins.de	Mo–So 5:00–24:00
+23	Ärztezentrum Ilsfeld			554	2427
+3	Dr. Winterfeldt	König-Wilhelm-Straße 60/1	Ilsfeld	553	2444	07062 975730
+66	Heimatmuseum	Charlottenstraße 7	Ilsfeld	557	2460
+77	Volkshochschule Unterland			557	2463
+31	Thong Thara Thaimassage	König-Wilhelm-Straße 39	Ilsfeld	552	2466			Mo–Fr 10:00–20:00; Sa 10:00–18:00
+39	Steinbeishalle	Vorstadtstraße	Ilsfeld	583	2487
+39	Schozachtalhalle	Vorstadtstraße 15	Ilsfeld	578	2488
+30,25	Naturheilpraxis Konzelmann	Vorstadtstraße 28	Ilsfeld	589	2492	07062 653330	www.naturheilpraxis-konzelmann.de
+1	Dr. Markus Stredicke & Kollegen MVZ GmbH	Auensteiner Straße 30	Ilsfeld	561	2545	07062 61555
+61	Alabama Ilsfeld	Steinbeisstraße 18	Ilsfeld	558	2587
+36	Schwaben Fitness			572	2587
+38,42	Tennisclub "Grün-Weiß" Ilsfeld e.V.			552	2589
+44				559	2601
+36	Fitnesscenter Life	Riegelbachstraße 11	Ilsfeld	628	2604
+40	Freibad Ilsfeld			554	2606
+46				551	2610
+42	Tennishalle Wunnenstein	Robert-Mayer-Straße 2	Ilsfeld	552	2621	07062 64389
+33	Elaine One	Benzstraße 16	Ilsfeld	586	2641	07131 2090460	elaine.one	Immer offen
+33	M1 Kompaktstudio	Hauptstraße 47	Ilsfeld	593	2756		www.m1training.de	Mo–So 5:00–24:00
+58	scubaonline	Eisenbahnstraße 39	Ilsfeld	553	2781	070626649913	scubaonline.de	Mi–Fr 12:00–17:00; Feiertag zu
+53	Beach Bowling Auenstein	In den Hofgärten 12	Ilsfeld	566	2804			Mi, Do ab 17:00; Fr ab 16:00; Sa, So ab 14:00
+0	Hausarztpraxis MVZ Buderer Group	Beilsteiner Straße 33	Ilsfeld	563	2832	07062 5143410	mvz-auenstein.de	Mo–Fr 8:00–12:00
+1	JEGGLE ZEIDLER Praxiskliniken	Beilsteiner Straße 33	Ilsfeld	563	2833	07062 676000	www.jeggle-zeidler.de	Mo 8:00–12:30, 14:00–18:00; Di 7:30–14:00; Mi 8:00–12:30, 14:00–18:00; Do 7:30–14:00; Fr 8:00–12:00, 13:00–17:00
+24	Therapie- und Reha-Zentrum Bottwartal	Beilsteiner Straße 33	Ilsfeld	563	2834	07062 9784500	trz-siegele.de	Mo 10:30–19:00; Di 7:35–15:15; Mi 10:30–19:00; Do–Fr 7:35–16:05
+27	logoaktiv – Praxis für Logopädie	Beilsteiner Straße 33	Ilsfeld	562	2834	07062 9790000	logoaktiv-beilstein.de
+23	Dres. Hofmann/Hulde	Winzerstraße 12	Ilsfeld	577	2852	07062 95030
+38,51	Förderverein Sportveranstaltungen Ilsfeld-Auenstein	Rieslingstraße 37	Ilsfeld	571	2909	07062 6967	http://sport-fisa.de
+73	Priamus Akademie	Traminerweg 3	Ilsfeld	575	2946		http://priamus-akademie.de
+73	Musikatelier Lemcke	Steinhälde 69	Ilsfeld	570	2961	07062 977118	musikatelier-lemcke.de
+74	Vereinsheim Frohsinn	Kirchstraße 10	Beilstein	615	3650
+86	Bürgerhaus Neulautern	Sulzbacher Straße 5	Wüstenrot	599	4330
+60	bow-land			645	4518
+66	Römermuseum	Marktstraße 18	Güglingen	664	3		www.roemermuseum-gueglingen.de	Mi–Fr 14:00–18:00; Feiertag, Sa, So 10:00–18:00
+72	Mediothek Güglingen	Wilhelm-Arnold-Platz 5	Güglingen	674	7		bibliotheken.kivbf.de/gueglingen/
+86	Kraftwerk			665	12
+1	Dr. Haas			674	37	07135 933470	http://www.zahn-haas.de
+39	Riedtfurthalle	Jakobsäckerstraße 3		709	211
+44				728	226
+22	Geriatrische Rehaklinik Brackenheim			742	615	07135 101 0
+23	Gesundheitszentrum Brackenheim	Maulbronner Straße 15	Brackenheim	742	616
+16	Psychatrische Institutsambulanz			741	616
+0	Ärztlicher Notfalldienst Notfallpraxis Brackenheim			743	616			Mo–Fr 19:00–22:00; Sa–So, Feiertag 8:00–22:00
+24,26,27	Reha Rondell			740	616
+19	Unfall-und OP-Zentrum Brackenheim/Lauffen			740	617
+66	Heimatmuseum	Gülthausstraße 5	Brackenheim	655	663
+6	Augenarztpraxis Dr. Berret & Kollegen	Austraße 28	Brackenheim	740	689	07135 2851	mein-augenarzt.de/standorte/brackenheim
+86	Bürgerzentrum	Austraße 21	Brackenheim	747	692
+8	Florian Debus			737	692
+0	Rebeca Romero-Massa			737	692		medizentrum-zabergaeu.de/aerzte/hausarztpraxis-rebeca-romero-massa.html
+11,10	Philipp Bahrmann			736	693	07135 962622	www.kardiologie-brackenheim.de
+0	Ursula Stellzig-Ullrich / Malte Schirrmann / Amrei Froihofer			736	694	07135 6528	www.hausarzt-brackenheim.de
+1	Julia Maier			734	695	07135 974240	www.zahnarztpraxis-brackenheim.de
+38	Vereinsheim VfL Brackenheim	Austraße 41	Brackenheim	739	712
+45				748	713
+1	Praxis Lutz	Ludwig-Herzog-Straße 15	Brackenheim	677	859	07135 6068	www.oralchirurgie-lutz.de
+23	Rainer Moissl	Jahnstraße 5	Brackenheim	686	888
+39	Gemeindehalle Meimsheim	Jahnstraße 2	Brackenheim	682	888
+38	TSV-Vereinsheim	Am Sportplatz 3	Brackenheim	681	895		www.tsv-meimsheim.de
+45				697	1375
+39	Sporthalle Lauffen	Charlottenstraße 89	Lauffen am Neckar	702	1381
+3	Karin Reuss - Ärztin für Frauenheilkunde	Herdegenstraße 16	Lauffen am Neckar	718	1408	07133 204940
+23	Ärztehaus Südstraße	Südstraße 29	Lauffen am Neckar	727	1457
+37	Relax - Wellness Studio	Südstraße 29	Lauffen am Neckar	727	1458	07133 964068	www.relaxlauffen.de
+87	Deutsches Rotes Kreuz -Ortsverein Lauffen am Neckar	Südstraße 25	Lauffen am Neckar	727	1462	07133 17017	www.drk-lauffen.de
+73	Musikschule Lauffen und Umgebung e.V.	Südstraße 25	Lauffen am Neckar	729	1464	07133 4894	musikschule-lauffen.de
+87	Gebetshaus Lauffen e.V.			749	1494
+39	Turnhalle der Herzog-Ulrich-Schule			744	1507
+31	Pairat Thai Massage			749	1548
+39	Turnerheim	Neckarstraße 54	Lauffen am Neckar	714	1592
+40	Freibad Lauffen			688	1637
+57	Die Zugvögel	Neckaruferweg 6	Lauffen am Neckar	687	1656		www.diezugvoegel.de
+45				664	1687
+54	Minigolfanlage Lauffen	Neckaruferweg 20	Lauffen am Neckar	656	1701	07133960252	www.lauffen.de/website/de/freizeit/sport_bewegung/minigolf	Mo–Di zu; Mi 14:00–21:00; Do–So 11:00–21:00
+39	Sturmfederhalle	Fleiner Straße 3	Ilsfeld	681	2154
+63	Modellflugplatz			734	2229
+56	Reitanlage Schlüsselburg			731	2495		sven-schluesselburg.com
+39	Vereinszentrum	Goldschmiedstraße	Abstatt	696	2878
+73	Jugend-Kultur-Akademie	Benzengasse 11	Abstatt	667	2882	070626629790	http://jugend-kultur-akademie.de
+73	Musikschule Schozachtal	Goldschmiedstraße 14	Abstatt	691	2882
+31	Alinda Thaimassage			680	2899		www.facebook.com/people/Alinda-Thaimassage/61568331640420/
+72	mediathek abstatt		Abstatt	679	2905			Mo zu; Di 9:00–11:00, 16:00–18:30; Mi zu; Do 9:00–11:00, 16:00–18:30; Fr–So zu
+66	Heimatmuseum			682	2908
+52				669	2918
+44				666	2920
+39	Wildeckhalle	Beilsteiner Straße 27	Abstatt	663	2926
+19	Klinik für plastisch-ästhetische Chirurgie	Seestraße 7	Abstatt	749	2941
+83	Obst- und Gartenbauverein	Heilbronner Straße 30	Abstatt	674	2948
+23	Dr. med. Bozenhardt-Stavrakidis	Schozachstraße 102	Abstatt	688	2990
+45				741	3109
+67	Stocksberg			673	4038
+87	Verein der Igelfreunde Stuttgart und Umgebung e.V.	Talblick 10	Beilstein	700	4113		www.igelverein.de
+41	Fußball Club Neulautern 1928 e. V.			680	4252		http://www.fc-neulautern.de/index.htm
+56	Reiterhof Faller	Ob den Weingärten 2	Güglingen	765	185		www.reiterhof-faller.de
+67	Benno Bauer Aussichtsplattform			787	503
+55	Wengerter-Golf			809	568	07135 960720	http://www.sick-brackenheim.de	Sa–So 14:00–18:00
+40	Kleinschwimmhalle	Hirnerweg 23	Brackenheim	776	599			Mi 17:00–20:00; Do 17:30–20:00; Fr 14:00–17:30; Sa 15:00–19:00
+45				773	606
+1	Axel Widmayer	Josefstraße 1	Brackenheim	794	635		dr-widmayer-brackenheim.de
+66	Galerie im Flüchttor			788	639
+1	Christian Richter	Marktstraße 25	Brackenheim	799	643	07135 3900	www.dr-richter-brackenheim.de
+33	fit+			797	644			6:00–23:00; Feiertag offen
+72	Stadtarchiv			767	656
+3	Kornelia Hell			759	662	07135 16574	http://www.frauenaerztin-dr-hell.de	Mo, Di, Do 8:30–11:30, 14:00–16:30; Mi 8:30–11:30; Feiertag zu
+66	Theodor-Heuss-Museum	Obertorstraße 27	Brackenheim	770	662	07135 105105	www.theodor-heuss-museum.de
+2	Mattias Larsson & Kollegen	Georg-Kohl-Straße 1	Brackenheim	751	664	07135937325	http://brackenheim-kieferorthopaedie.de
+4	Kinder- und Jugendarztpraxis Brackenheim	Rosengasse 10	Brackenheim	775	666	07135 98770	http://www.kinderarztpraxis-brackenheim.de
+87	Deutsches Rotes Kreuz OV Brackenheim	Georg-Kohl-Straße 45	Brackenheim	813	667
+15,16	Wolfgang Kaiser	Rosengasse 10	Brackenheim	776	667	07135 13587	arztpraxis-drkaiser.de	Mo 8:30–11:30, 14:00–17:30; Di 8:30–11:30, 15:00–18:30; Mi 8:30–11:30; Do 8:30–11:30, 14:00–17:30; Fr 8:30–11:30
+1	Julia & Bojan Seelig	Bandhausstraße 10	Brackenheim	772	671		www.zahnaerzte-brackenheim.de
+17	Rolf Heinzl / Thomas Schmidt / Özge Grehn / Marc Boronka	Georg-Kohl-Straße 21	Brackenheim	786	671
+7	Ulrich Brander	Hauffstraße 11	Brackenheim	763	674
+77	VHS Unterland	Heilbronner Straße 36		781	684	07135965308	http://vhs-unterland.de	Di, Do 9:30–11:30
+72	Stadtbücherei			782	687
+36				752	709
+50				751	711
+5	Hautarzt und Allergologe - Dr. med. Bernd Manfred Müller	Frankenstraße 10	Brackenheim	756	747	07135 2527		Mo–Mi 8:00–11:30, 15:00–17:00
+64	Damwildgehege			776	1375			Immer offen
+50	Skateboard-Anlage			753	1420
+24	Praxis für Krankengymnastik / Physiotherapie Oliver John	Bahnhofstraße 54	Lauffen am Neckar	763	1462	07133 965353	www.praxis-john.de
+72	Stadtbücherei Lauffen	Bahnhofstraße 54	Lauffen am Neckar	763	1463	07133 200065	www.buecherei-lauffen.de	Mi 14:30–17:30; Do 16:30–19:00; Fr 10:00–12:00, 16:30–19:00; Sa 10:00–13:00
+6	Susanne Bartelmeß-Schey, Fachärztin für Augenheilkunde	Christofstraße 12	Lauffen am Neckar	750	1464	07133 8685
+7	Dr. Thomas Weis - HNO	Bahnhofstraße 51	Lauffen am Neckar	759	1464	07133 963700	www.hno.hn
+39	Sport+WellnessPark Alte Ziegelei	Nordheimer Straße 61	Lauffen am Neckar	836	1473	07133 97424 0	www.sportundwellnesspark.de	Mo, Mi 7:00–23:00; Di, Do, Fr 9:00–12:00, 14:00–23:00; Sa 14:00–20:00; So, Feiertag 10:00–18:00
+24	Monika Schmidt - Praxis für Krankengymnastik/ Physiotherapie	Karlstraße 7	Lauffen am Neckar	755	1483	07133 200300	http://www.physio-schmidt-lauffen.de	Mo–Do 7:00–12:00, 13:00–20:00; Fr 7:00–12:00
+23	Gemeinschaftspraxis Dr. Hirt und Dr. Probst	Bahnhofstraße 26	Lauffen am Neckar	762	1492	07133 974740	www.arztpraxis-lauffen.de	Mo 7:30–12:00, 17:30–18:30; Di, Do 7:30–12:00, 15:30–18:00; Mi, Fr 7:30–12:00
+23	Guido C. Ciblis	Heiligkreuzstraße 2	Lauffen am Neckar	762	1496	07133 4077
+1	Dr. Tinella Balogh	Postplatz 7	Lauffen am Neckar	759	1507	07133 7370	http://www.za-praxis-tinella-balogh.de	Mo–Fr 15:30–18:30; Sa 12:00–17:00; Feiertag zu
+16	Dr. Heike Geiselmann			757	1512	07133 1200680	http://www.dr-geiselmann.de
+24	physioPLUS	Schulstraße 4	Lauffen am Neckar	754	1513	07133 9011807	www.physioplus-lauffen.de
+52				795	1513
+44				782	1519
+66	Hölderlinhaus	Nordheimer Straße 5	Lauffen am Neckar	796	1530
+78	Kunst am Kies	Kiesstraße 1	Lauffen am Neckar	766	1544
+45				791	1545
+29	Lauffener Fußpflegepraxis am Eck	Lange Straße 8	Lauffen am Neckar	756	1546	07133 9018877
+31	Tui Na Massage	Stuttgarter Straße 1	Lauffen am Neckar	753	1546
+46				791	1549
+67	Blick auf die Regiswindiskirche			764	1561
+39	Schlossberghalle	In den Hofwiesen 21	Talheim	850	1919
+72	Gemeindebücherei Talheim	In den Hofwiesen 15/2	Talheim	845	1925			Mo 15:00–18:00; Di 14:00–17:00; Mi zu; Nov–Feb Do 14:00–18:00; März–Okt Do 15:00–19:00; Fr 9:30–13:30
+56	Reitstall Löflad	Stampfgraben 1	Talheim	752	2094
+56	Ausbildungsstall Semler			758	2825
+23	Dr. med. Renate Gartner	Gehrweg 12	Untergruppenbach	847	3191
+23	Dr. Funk	Heßbergstraße 7	Wüstenrot	767	4576
+72	Gemeindebücherei Wüstenrot			820	4604			Mo 9:00–11:00; Mi 14:00–18:30; Do 14:00–17:30
+66	Bauspar Museum	Haller Straße 3	Wüstenrot	802	4610		www.gemeinde-wuestenrot.de
+23	Dr. Mehl			847	4617
+86	Bürgerhaus "Altes Rathaus" Wüstenrot	Hauptstraße 11	Wüstenrot	807	4625		www.gemeinde-wuestenrot.de/index.php?id=81
+39	Georg-Kropp-Halle			835	4640
+39	Hundesportplatz			826	4959
+0	Dr. med. Gabriele Weigand			864	153	07135 931737		Mo, Fr 8:00–12:00; Di, Do 8:00–12:00, 16:00–18:00; Mi 10:00–12:00; Fr 8:00–12:00; Feiertag zu
+39	Mehrzweckhalle Dürrenzimmern	Mönchsbergstraße 74	Brackenheim	896	791
+38	TGV-Vereinsheim			931	800
+24,25		Kiesbachstraße 7	Brackenheim	874	801
+67	Blick auf die Neckarschleife			937	1691
+46	Beachvolleyball			949	1837
+23	Medizinisches Versorgungs Zentrum	Rathausplatz 34		851	1942	0713398850	www.arztpraxis-talheim.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+67	Steinbiegel Aussichtspunkt			856	2085
+55	Talheimer Hof Public Golf	Talheimer Hof 1	Talheim	885	2294		talheimerhof.de
+1	Zahnarztpraxis Rainer Ladwig	Amselstraße 5	Untergruppenbach	940	2702	07131 702077	http://www.zahnarzt-untergruppenbach.de
+23	Gemeinschaftspraxis Dres. Hofmann und Pelzl			907	2760
+72	Ortsbücherei			939	2766
+39	Stettenfelshalle	Obergruppenbacher Straße 25	Untergruppenbach	942	2776
+26,30	Ergotherapiepraxis-Naturheilpraxis			883	2777
+52				934	2796
+87	DRK Ortsverein Heinriet-Gruppenbach	Happenbacher Straße 33	Untergruppenbach	870	2797		http://www.drk-heinriet.de
+67	Burg Stettenfels			880	2805
+73	Die Musiker Werkstatt	Siegfried-Levi-Straße 5	Untergruppenbach	860	2878	07131 6453460	http://www.die-musikerwerkstatt.de
+44				906	3003
+39	Hohenriethalle	Oberheinrieter Straße 59	Untergruppenbach	899	3223
+72	Ortsbücherei Unterheinried	Oberheinrieter Straße 12	Untergruppenbach	862	3237
+67	Aussichtspunkt Löwensteiner Platte			930	3965
+23	NeuroPraxis (Überörtliche Gemeinschaftspraxis)			899	4017
+12	SLK-Lungenklinik Löwenstein	Geißhölzle 62	Löwenstein	901	4034	07130 150	www.klinik-loewenstein.de
+64	Greifvogelanlage am Spatzenwald	Wesleystraße 15	Wüstenrot	890	4579		www.greifvogelanlage-wuestenrot.de
+24,25	Praxis für Osteopathie & Physiotherapie Ines Später	Haldenweg 7	Wüstenrot	850	4596	07945 2978	www.praxis-spaeter.de
+40	Waldfreibad Wüstenrot	Weg zum Freibad 1	Wüstenrot	866	4718
+41	Sportanlage FV Wüstenrot 1928			890	4728
+63	MFG Mainhardter Wald e.V			947	4877
+49				907	4966
+46				1042	463
+39	Gemeindehalle Neipperg			1044	468
+66	Dorfmuseum Nordhausen	Weststraße 5/1	Nordheim	1022	1043
+39	TC Nordheim	Sportgelände Breibach 2		1025	1278	0174 1562 952	www.tennisclub-nordheim.de
+56	Reiterverein Nordheim	Sportgelände Breibach 3		1023	1296		www.reiterverein-nordheim.de
+39	TSV Nordheim			1037	1329		tsv-nordheim.de
+39	Sporthalle Nordheim	Sportgelände Breibach 5	Nordheim	1044	1331
+69	PANGEA	Alter Rauher Stich 3	Talheim	976	1846		pangea-erlebniswelt.de
+42	Tennis Center Talheim	Heilbronner Straße 4	Talheim	973	1867
+1	Zahnissimo	Heilbronner Straße 17	Talheim	1022	1876	07133 9004040	www.zahnissimo.info
+3	Frauenarzt Dr. Medic Keller	Talheimer Straße 32	Flein	1041	2021		derfrauenarzt.de
+23	Dr. Krumpe			1012	2097
+87	Heimatverein Scheune	Horkheimer Straße 6/1	Flein	1034	2097		www.heimatverein-flein.de/Sehenswertes/Historische-Scheune
+36				1036	2116
+45				1030	2118
+86	Pavillon des ev. Gemeindehauses			997	2120
+23	Dr. Dauenhauer			1018	2120
+87	CVJM Flein e.V.			973	2120
+44				1031	2120
+52				1027	2127
+1	Dr. Carow			1015	2129
+23	Dr. Grah			1015	2130
+23	Medizinisches Versorgungszentrum Region Flein-Talheim	Heilbronner Straße 9	Flein	1011	2132		http://www.arztpraxis-flein.de
+33	mikro eins	Heilbronner Straße 4	Flein	1012	2137	07131 6453350
+27,26	Praxis für Logopädie, Ergotherapie und Neurofeedback	Untere Weihergasse 1	Flein	1000	2140	07131 4052142	www.logo-ergo-heilbronn.de
+10	Dr. med. Jürgen Wollweber	Untere Weihergasse 1	Flein	1000	2141	07131 84477
+6	Sehstärke Augenzentrum Uhl + Kollegen	Ilsfelder Straße 16	Flein	998	2142
+23	Dr. Helene Klempp			1008	2145
+72	Ortsbücherei	Erlachstraße 12		1012	2150			Mo 14:30–19:00; Di, Do 11:00–15:00; Mi 14:30–18:00; Fr–So zu
+30	Heilpraktikerin Sarah Menschl			1012	2151
+87	Landfrauenverein Flein			1017	2218		www.landfrauen-flein.de
+30	Praxis der enegetischen Heilung			1047	2664		www.energetischeheilung.com
+40	Freibad Untergruppenbach			961	2775
+44				951	2779
+46				1040	3756
+1	Ondracek	Maybachstraße 11	Löwenstein	961	3803
+66	Manfred-Kyber-Museum			956	3810			März–Dez: Sa, So, Feiertag 14:00–17:00
+67	Sulmtalblick			1043	4084
+67	Reisacher Bergblick			1041	4223
+72	Bücherschrank			1047	4849			Mo–So, Feiertag 0:00–0:00
+44				1091	1227
+66	Nordheimer Scheune	Talstraße 31/1	Nordheim	1098	1241		www.helmut-a-mueller.de/nordheimer_scheune/	Nach Vereinbarung
+75	Tanz&yoga loft	Lerchenstraße 52	Nordheim	1111	1290			Es gibt kein Schild mit Öffnungszeiten
+72	Ortsbücherei	Hauptstraße 30	Nordheim	1082	1292			Di, Do 10:00–12:00, 15:00–19:00; Mi, Fr 15:00–18:00; Mo zu; Sa 10:00–12:00; So zu
+52				1073	1307
+1	Thomas Behrens			1080	1309	07133 9018830
+31	Massage Studio Alex			1080	1311
+33	Life Fitness- und Gesundheits-Studio			1081	1313
+0	Gesundheitspraxis Nordheim	Kirchstraße 61	Nordheim	1081	1319	07133 5949	gesundheitspraxis-nordheim.de	Mo 8:00–12:00, 15:30–18:00, Di 8:00–12:00, 13:00–15:00, Mi 8:00–12:00, Do 8:00–12:00, 15:30–18:00, Fr 8:00–12:00
+0	medocx Allgemeinmedizin	Kirchstraße 61	Nordheim	1081	1321	07133 968090	www.medocx.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 14:30–17:00; Mi 8:00–12:00; Do 10:00–15:00; Fr 8:00–12:00
+44				1052	1335
+40	Freibad Nordheim			1054	1365
+56	Reiterhof Horkheim			1109	1622		www.reiterhof-horkheim.de
+39	Stauwehrhalle	Nussäckerstraße 3	Heilbronn	1143	1716
+84	Fischereiverein Sontheim			1129	1787
+42	Tennisclub Flein e.V.			1057	2090		tcflein1969.de
+39	Sandberghalle	Talheimer Straße 1	Flein	1061	2096
+67	Schweinsbergturm	Schweinsberg 5	Heilbronn	1104	2484
+54	Gasthof Linde			1138	3658
+67	Steinknickleturm			1083	4794
+46				1101	4939
+56	RSC Nordheim			1191	1242		http://www.rsc-nordheim.de
+24,31	Physiotherapie & Massage Rieger	Leingartener Straße 20	Heilbronn	1198	1517
+38	Vereinsheim SSV Klingenberg 1896 e.V.	Lange Wiesen 1	Heilbronn	1214	1708		www.ssv-klingenberg.de
+44				1158	1772
+44				1162	1827
+52	Boule Voleuse Heilbronn			1199	1828
+23	Dr.Clemens	Lauffener Straße 14	Heilbronn	1169	1872	07131 251245	www.hausarzt-clemens.de	Mo–Do 8:30–12:00, Fr 8:30–14:30, Mo, Di, Do 14:15–18:30
+1	Zahnarztpraxis Lundgren	Horkheimer Str. 14	Heilbronn	1199	1898	07131 571010	www.praxis-lundgren.de
+24	Physio Ceylan	Kolpingstraße 12	Heilbronn	1212	1930		physio-ceylan.de
+39	TSG Schuttrainhalle	Hermann-Wolf-Straße 35	Heilbronn	1154	1932
+4	Drs. Reichmann/Sattar/Wenzler			1189	1932	07131 5823455	staufenbergzentrum.de	Mo–Fr 9:00–11:30, Mo–Do 14:00–16:30
+39	TSG-Sportzentrum Hofwiesen			1169	1952
+44				1179	2013
+23	Quantum	Heinrich- Hertz-Str. 2	Heilbronn	1229	2044	07131 2043238	www.quantum-mkg.de
+23	Praxis Bemmerer	Heinrich-Hertz-Straße 2	Heilbronn	1228	2044	07131 251273	http://www.praxis-bemmerer.de
+6,19	Praxis Dr. Berret & Kollegen - Augenärzte	Jörg-Ratgeb-Platz 1	Heilbronn	1205	2068	071315943940	mein-augenarzt.de	Mo–Sa 8:00–18:00
+23	Dr. Cornelia Blaich-Czink	Jörg-Ratgeb-Platz 1	Heilbronn	1205	2069		http://www.dr-blaich-czink.de
+44				1212	2106
+30	Dynatos Institut für ganzheitliche Heilkunde	Spemannstraße 2	Heilbronn	1177	2123	07131 576458	www.dynatos-edu.de
+46	Beach-Volleyballfeld			1227	2124
+44				1195	2126
+36	Street Workout Hochschule Heilbronn			1229	2127
+45				1196	2127
+74	Sängerbund Flein 1872 e.V.	Beziersstraße 47	Heilbronn	1178	2133	07131 573468	www.saengerbund-flein.de
+83	Vereinsheim	Landwehr 1	Heilbronn	1237	2135
+39	Sporthalle Sontheim-Ost	Max-von-Laue-Straße 7	Heilbronn	1187	2140
+44				1211	2146
+36	Street Workout			1193	2150			Immer offen
+46				1195	2151
+33	Anytime Gym			1199	2160
+33	Kieser Training			1225	2188		http://freitraining.kieser-training.de/order/location/?location=5
+86	Jugend- und Nachbarschaftstreff Hoover 202	Herbert-Hoover-Straße 8	Heilbronn	1236	2246	07131 506766	http://hoover.jufa-hn.de
+56	Reianlage Walter Fees	Staufenberger Weg 1	Heilbronn	1164	2264	0171 2310856
+67	Ludwigschanze			1190	2337
+36				1185	2352
+67	Autalblick			1238	3494
+44				1169	3788
+46				1202	3803
+37	Sauna			1166	3806
+84	Vereinsheim: Fischereiverein Breitenauer See, Heilbronner Segelsport Club e.V. …			1243	3815
+52				1184	3839
+44				1185	3839
+46				1189	3840
+45				1184	3841
+66	Schul- und Spielzeugmuseum			1192	3972		http://www.obersulm.de/museen.htm#schulmuseum
+22	Fachklinik Friedrichshof			1168	4153		http://www.friedrichshof.info
+28	Psychotherapeutische Praxis Jung-Erhardt			1157	4981		psychotherapie-wuestenrot.de
+44				1325	136
+46				1325	138
+55	Golfoase Pfullinger Hof			1271	186
+67	Heuchelberger Warte			1287	1081		warttuerme.de/warttuerme/baden-wuerttemberg/heuchelberger-warte/	Immer offen
+56	Reitanlagen SV Leingarten			1345	1104		www.svleingarten.de/index.php/abteilungen/reiten.html
+60	SSV Leingarten			1315	1111		www.ssvleingarten.de
+38,42	Tennisabteilung SV Leingarten			1337	1123
+39	SV Leingarten			1349	1163
+28	Erika Nester Psychologische Beratung			1332	1559		www.nester-kreativ-paartherapie.de
+23	`s Körperle - Familie Schlitzkus	Ulrich-Fischer-Weg 1	Heilbronn	1274	1854	07131 34445		Mo–Sa 8:00–20:00
+44				1303	1878
+23	Dr. med. Alfred Krainski	Ludwigsburger Straße 111	Heilbronn	1307	1893	07131 34445
+49,67	Kletterturm DAV			1274	1907		www.dav-heilbronn.de/de/aktiv/klettern/kletterturm-heilbronn.html
+0	Facharzt für Allgemeinmedizin Dr. Bernd Koppe			1340	1921			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+85	Verein für Deutsche Schäferhunde OG Heilbronn e.V.	Brackenheimer Straße 18	Heilbronn	1253	1934
+86	Bürgerhaus	Kirchsteige 5	Heilbronn	1334	1935
+44				1344	1948
+46				1264	1953
+39	TSG-Sportzentrum Wertwiesen			1264	1991
+36				1327	2003			Immer offen
+50				1326	2003
+38,48	Wertwiesen parkrun			1313	2014		www.parkrun.com.de/wertwiesen/
+39	TSG-Wassersportzentrum Wertwiesen			1319	2018
+38,57	TSG Kanu Bootshaus	Wertwiesen 9	Heilbronn	1319	2020		www.tsg-heilbronn.de/de/sportangebot/sportangebote-und-abteilungen/kanu-und-ski/
+8	Möldner & Vatlach-Schumann	Hellmuth-Hirth-Straße 1	Heilbronn	1255	2026	07131 25860	www.orthopaedie-hn.de
+38,57	Heilbronner Rudergesellschaft "Schwaben"	Wertwiesen 5	Heilbronn	1317	2031	07066 7976	www.ruderschwaben.de
+54	Minigolf			1308	2038			Mo–Fr 14:00–18:00, Sa 13:00–18:00, So 10:00–18:00
+36				1302	2039
+28	Dipl.Psych. Sabine Scherf	Hans-Holbein-Weg 3	Heilbronn	1276	2040
+40	Freibad Neckarhalde			1318	2051		www.stadtwerke-heilbronn.de/index/hsw/hsw_freibad_neckarhalde.html
+1	Praxis Tina Moll	Friedrich-Dürr-Straße 69	Heilbronn	1285	2065		www.zahnaerzte-heilbronn.de
+36				1332	2070
+57	Neckarboot			1338	2079	07062 9149 826	www.neckarboot.de
+27	Logopädie Claudia Villa Hamann	Friedrich-Dürr-Straße 43	Heilbronn	1308	2092		www.logopaedie-villa.de
+44				1262	2104
+33	FITcooling	Besigheimer Straße 52	Heilbronn	1294	2116		www.fitcooling.de
+24	Praxis für Physiotherapie Heike Werwein	Liebigstraße 11	Heilbronn	1304	2135	07131 507028
+0	K. Hilsendecker - Allgemeinmedizin	Wilhelmstraße 54	Heilbronn	1335	2183	07131 81361		Mo, Mi, Fr 8:00–13:00; Di 8:00–12:00, 16:00–18:00; Do 8:00–12:00, 16:00–18:00
+23	Klinik am Rathenauplatz	Happelstraße 8	Heilbronn	1316	2190		www.chirurgie-hn.de/praxis/klinik-am-rathauenplatz/
+23	Praxis am Rathenauplatz	Happelstraße 8	Heilbronn	1317	2190		www.chirurgie-hn.de/praxis/	Mo–Fr 8:00–18:00; Sa 8:00–10:00
+23	Jansen			1325	2250
+44				1342	2279
+39	Sporthalle Silcherschule			1330	2297
+0	Allgemeinarztpraxis Dr. Merkle und Kollegen			1320	2309	07131 873870		Mo, Di, Do 7:00–17:30; Mi 7:00–12:00; Fr 7:00–13:30
+45				1275	2318
+1	Zahnarztpraxis Lehmann- von Lenski	Fichtestraße 46	Heilbronn	1329	2390
+44				1341	2491
+45,46				1342	2492			Mo–Do 8:00–12:00, 14:00–22:00; Fr–Sa 8:00–12:00, 14:00–18:00; So, Feiertag 14:00–18:00
+60	Schützenverein 1903 Heilbronn e.V.			1272	2580		www.schuetzenverein-1903-heilbronn.de
+44				1270	3229
+0	Hausarztpraxis Müller	Heinrieter Straße 6	Lehrensteinsfeld	1284	3249		xn--hausarztpraxis-mller-4ec.de
+46				1289	3275
+44				1281	3293
+33	Studio 53			1298	3605	07134 10538	www.studio-53.de	Mo–Fr 7:00–23:00; Sa, So 8:00–22:00
+36				1349	3701
+1	Dr. Streib	Hangstraße 2	Obersulm	1327	3707	07130453013	www.praxis-streib.de
+39	SportCentrum Obersulm			1338	3729
+72	Gemeindebücherei Obersulm	Rathausgasse 2	Obersulm	1329	3777	07130 28 170	www.obersulm.de/gemeindebuecherei
+44				1330	3786
+45				1331	3791
+66	Museum Synagoge	Untere Gasse 6	Obersulm	1341	3827		http://www.obersulm.de/museen.htm#synagoge
+56	Reiterverein Schwaigern	Freibadweg 15	Schwaigern	1431	456	07138 4317	http://www.rv-schwaigern.de
+50				1445	472
+39	Horst-Haug-Halle	Falltorstraße 14	Schwaigern	1439	473
+45				1436	476
+8,9	Facharzt für Orthopädie und Sportmedizin	Kurze Straße 15	Schwaigern	1435	541		http://www.dr-h-schmid.de	Mo–Fr 9:00–11:00, Mo, Di, Do, Fr 15:00–17:00
+23	Ärztehaus Schwaigern	Schnellerstraße 2	Schwaigern	1407	563
+66	Karl-Wagenplast-Heimatmuseum	Kelterplatz 1	Schwaigern	1411	584	07138 7748		So 15:00–17:00
+72	Mediathek	Kelterplatz 1	Schwaigern	1412	585			Di, Do 9:30–12:00, Di–Do 14:00–17:30, Fr 15:00–18:00, Sa 10:00–12:00
+39	Fit und Fun	Bachstraße 32	Schwaigern	1412	648	07138 4853
+44				1443	696
+64	Leintalzoo			1430	780		www.tierpark-schwaigern.de
+39	SV Schluchtern			1441	909
+56	Jürgen Kurz Reitanlage	Lerchenberg 2	Leingarten	1431	928
+56	Reitanlage Jürgen Kurz			1430	929		juergen-kurz.jimdofree.com
+73	Musikstudio Gitarrissimo "Oliver Stecker - Leingarten"			1448	1040
+44				1437	1097
+36				1420	1098
+39	Eichbott-Sporthalle	Schwaigerner Straße 45	Leingarten	1431	1099
+46				1428	1105
+45				1435	1108
+40	Hallenbad Leingarten			1433	1113
+72	Stadtbücherei			1439	1113
+40	Freibad Leingarten			1427	1116
+52				1445	1118
+29	Fusspflege-Reimers	Heilbronner Straße 14	Leingarten	1434	1216		www.fusspflege-reimers.de
+1	Die Zahnärzte im Odenheimer Hof			1430	1237	07131403311	zoh-leingarten.de	Mo–Fr 7:30–19:30
+1	Dres. Thomä & Kollegen	Heilbronner Straße 47		1437	1244	0713140050	dr-thomae.de
+31	Phanitda Thai Massage	Heilbronner Straße 54	Leingarten	1435	1257	07131 8984355	phanitda-thai-massage.de	Mo–Sa 10:00–20:00
+83	Vereinsheim Gartenfreunde Rasenäcker e.V	Längelterstraße 201	Heilbronn	1377	1685
+44				1367	1764
+86	Haus der Siebenbürger Sachsen	Sinsheimer Straße 55	Heilbronn	1444	1780
+44				1395	1812
+38,60	Heilbronner Schützengilde e.V.	Im Haselter 9	Heilbronn	1404	1882
+0	Gemeinschaftspraxis Küster	Ludwigsburger Straße 10	Heilbronn	1396	1910			Mo–Fr 7:30–11:30, Mo 15:30–18:00, Do 14:30–17:00
+31	Song Song Fang			1381	1912
+1	Happy Smiles Dental			1376	1913	071318878870	superdentist-heilbronn.de	Mo–Do 8:30–16:00; Fr 8:30–13:00
+31	Cat thaimassage	Großgartacher Straße 40	Heilbronn	1412	1947			Mo–Sa 10:30–20:00
+33	Fitness First	Kastellstraße 56	Heilbronn	1446	1993	07131 3843155	www.fitnessfirst.de/clubs/heilbronn
+50				1362	2041
+66	Städtisches Lapidarium			1408	2053
+86	Quartierszentrum Bahnhofsvorstadt			1394	2060	07131 85822
+81	CC 86 e.V.	Schützenstraße 16	Heilbronn	1394	2061		www.cc86.org
+39	Gustav-von-Schmoller-Sporthalle			1396	2067
+44				1395	2070
+36				1410	2077
+33	lifecenter Heilbronn			1372	2095		www.lifecenter.de
+79	Freies Kulturzentrum Maschinenfabrik	Olgastraße 45	Heilbronn	1385	2101	07131 2769200	maschinenfabrik-hn.de
+44				1409	2117
+75	Tanzschule Wölbing	Bahnhofstraße 12	Heilbronn	1430	2120	07131 7905147	www.tanzschule-woelbing.de	Mo 17:00–18:00; Di 8:00–18:00; Mi 8:00–17:00; Fr 16:00–18:00; Sa 15:00–16:30; Do, So zu
+79	Theater in der Streichholzschachtel	Frankfurter Straße 17	Heilbronn	1410	2125		streichholzschachtel.com/de
+39	Thai Bulls Heilbronn	Schoettlestraße 2	Heilbronn	1357	2129		thaibulls.de
+17	Lahm	Badstraße 24	Heilbronn	1396	2130		http://www.doc-lahm-urologie.de
+66	KI-Pavillon			1441	2142			Mo–Fr 9:00–17:00; Sa, So, Feiertag 10:00–18:00
+81	Maker Space Experimenta			1438	2149		makerspace.experimenta.science	Di–Sa 15:00–22:00
+66	experimenta	Experimenta-Platz 1	Heilbronn	1445	2149	07131 88795 0	www.experimenta.science	Mo–Fr 9:00–17:00; Feiertag, Sa, So 10:00–18:00
+80	Science Dome Experimenta	Experimenta-Platz 1	Heilbronn	1445	2152	07131 887950	www.experimenta.science	Mo–Fr 9:00–17:00; Feiertag, Sa, So 10:00–18:00
+79	Theaterschiff Heilbronn	Obere Neckarstraße 31	Heilbronn	1420	2158		http://www.theaterschiff-heilbronn.de
+39	Rosenau-Sporthalle	Bergstraße 32	Heilbronn	1364	2159
+80	Kinostar Arthaus	Kirchbrunnenstraße 3	Heilbronn	1417	2164	071 31 64 22 2 22	www.kinostar.com
+11	Gemeinschaftspraxis für Kardiologie	Kaiserstraße 2	Heilbronn	1422	2165	07131 993900	www.kardiologie-heilbronn.de
+13	Gastroenterologische Gemeinschaftspraxis	Kaiserstraße 2	Heilbronn	1421	2166		www.gastro-hn.de
+1	Dentarra Zahnmedizin	Kaiserstraße 2	Heilbronn	1421	2168	07131 2055240	www.dentarra.de
+17	Urologie im Käthchenhof	Gerberstraße 2	Heilbronn	1425	2172		www.urologie-hn.de
+20	Radiologische Gemeinschaftspraxis	Kaiserstraße 12	Heilbronn	1420	2175		www.radiologiezentrum-heilbronn.de	Mo–Do 7:30–12:30, 13:30–18:00; Fr 7:30–13:00
+66	Museum im Deutschhof			1405	2177		museen.heilbronn.de/museum-im-deutschhof.html
+66	Haus der Stadtgeschichte / Otto Rettenmaier Haus	Eichgasse 1	Heilbronn	1406	2181		http://www.stadtarchiv-heilbronn.de
+33	liebdich	Kirchbrunnenstraße 16	Heilbronn	1414	2181	01520 4195722	liebdich-official.com/studios/heilbronn/
+28	Psychologische Praxis Hammer	Wilhelmstraße 16/2	Heilbronn	1369	2184		www.psychologische-praxis-hammer.de
+5	MVZ Haut- und Laserzentrum Heilbronn GmbH	Lohtorstraße 21	Heilbronn	1435	2188	07131 20366300	doc-salzer.de	Mo–Do 8:00–12:00, 15:00–19:00; Fr 8:00–12:00
+1	Dr. Böckler	Kiliansplatz 34	Heilbronn	1417	2188		www.zahnarzt-dr-boeckler.de
+1	Zahnarztpraxis Villa Seelig	Wilhelmstraße 25	Heilbronn	1355	2191	07131628449	www.zahnarzt-villa-seelig.de	Mo 8:00–12:00, 14:00–18:30; Di–Do 8:00–12:00, 14:00–16:30; Fr 8:00–15:00
+75	ADTV Tanzschule Brenner	Wilhelmstraße 23	Heilbronn	1358	2192	07131 679290	www.ts-brenner.de
+31	Saengniam Thaimassage	Wilhelmstraße 23	Heilbronn	1358	2192			Mo–Sa 10:00–20:00
+23	Hofmann			1437	2192			Mo–Fr 9:00–12:00, 14:00–18:00
+0	Hausarzt Dr. Armbruster	Wilhelmstraße 25	Heilbronn	1355	2193	071314055555	www.hausarzt-armbruster.de	Mo–Do 8:00–11:00, 16:00–18:00; Mi 8:00–11:00; Fr 8:00–11:00, 13:00–14:00
+69	Wollhouse Action & Play			1394	2198		wollhouse.fun
+53	Wollhouse Action Zone Bowling			1394	2199		wollhouse.fun/de/action-zone-bowling
+5	Dr. Schuler - Dr. Hummel	Cäcilienstraße 60	Heilbronn	1374	2201		www.dr-schuler.de
+86	Treff 17	Am Wollhaus 17	Heilbronn	1384	2205
+7	Svetlana Bujosevic HNO-Ärztin	Innsbrucker Straße 33		1362	2205		www.hno-heilbronn.de
+66	uih! - Urban Innovation Hub			1433	2206		urbaninnovationhub.de	Do–Fr 14:00–18:00; Sa 11:00–16:00
+3	Dr. med. Jutta Schuster			1366	2209
+6	CARE Vision			1419	2209
+33	McFit			1416	2210	07131 5986830	www.mcfit.com/studio/heilbronn-kiliansplatz	Immer offen
+31	Changnoi Massage	Sonnengasse 6	Heilbronn	1438	2215
+31	Bäng Thaimassage	Schulgasse 13	Heilbronn	1421	2215			Nur nach Termin
+2	Praxis für Kieferorthopädie Ducinée Tchowa	Karlstraße 23	Heilbronn	1434	2220	07131 941020	www.kieferorthopaedie-heilbronn-harmonie.de
+6	Dr. Yildirim Augen + Ästhetik Zentrum	Allee 37	Heilbronn	1433	2223
+31	Activa Cosmetic			1434	2224			Mo–Fr 10:00–19:00; Sa 10:00–18:00
+31	Soengduon Thaimassage			1405	2225
+31	Wanna Thaimassage	Allee 49	Heilbronn	1440	2225
+0	Tamas & Kollegen	Gymnasiumstraße 29	Heilbronn	1396	2228	07131 81568	tamas-und-kollegen.de	Mo 9:00–13:00, Di 9:00–14:00, Mi 9:00–13:00, Do 9:00–13:00, Mo 14:00–18:00, Do 14:00–18:00
+66	Kunsthalle Vogelmann			1430	2231
+20	Radiologie Franken-Hohenlohe			1436	2231
+77	VHS Unterland Geschäftsstelle	Allee 40		1435	2232	0713159400	http://vhs-unterland.de	Mo–Fr 9:00–12:00
+28	Dipl.-Psych. Stefan Willems	Allee 40	Heilbronn	1438	2235	07131 6499964	www.psychotherapeut-heilbronn.de
+1	Dr. Köpf			1432	2241	07131 68485	www.praxis-dr-koepf.de	Mo, Mi 8:00–12:00, 13:00–18:00; Di 8:00–19:00; Do 8:00–18:00; Fr 8:00–13:00
+6	Augenarztpraxis Dr. med. Thomas Wecker			1398	2247	07131 60101	www.augenarzt-wecker.de	Mo, Di, Do, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+1	Oralchirurgische Praxisklinik	Moltkestraße 12	Heilbronn	1413	2249		www.dr-trossbach.de
+23	Gastropraxis Heilbronn	Herbststraße 15	Heilbronn	1391	2255	07131 80220	www.heilbronn-gastropraxis.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–15:00
+40	Pascha Hamam	Karlstraße 45	Heilbronn	1430	2255	071318987131	http://paschahamam.de
+1	OrthoPlace Heilbronn			1399	2255	07131 993376	www.orthoplace.de/heilbronn/
+16	Alina Lanz	Keplerstraße 7	Heilbronn	1396	2256	07131 175645		Mo 8:30–12:00, 14:00–17:30, Di 8:30–12:00, Mi 8:30–12:00, 14:00–17:30, Do 8:30–12:00, 16:00–18:00, Fr 8:30–12:00
+12	Dr.med. Gerhard Stöckle und Irina Malt	Moltkestraße 20	Heilbronn	1412	2256			Mo–Fr 8:00–11:30, Mo, Di, Do 13:30–17:00
+1	Merkle	Schillerstraße 20	Heilbronn	1439	2263	07131 99 33 33	www.zahnarzt-merkle.de
+39	Keplerhalle			1395	2264
+10,0	Praxis Dr. Wolf			1416	2267		www.praxisawolf.de	Mo 8:30–12:30, 15:00–18:00; Di 8:30–11:30, 16:00–19:00; Mi 8:30–11:30; Do 8:30–14:00; Fr 8:30–13:00
+44				1402	2268
+30	Cosmos Body & Mind			1430	2268		www.mryasin.com
+33	All inklusive Fitness	Wollhausstraße 52	Heilbronn	1386	2270
+66	Robert-Mayer-Sternwarte			1396	2272	07131 81299	sternwarte.org	Während öffentlicher Veranstaltungen
+44				1419	2272
+7	Wiederhold	Moltkestraße 37	Heilbronn	1415	2279
+7	HNO-Praxis Heilbronn	Moltkestraße 37	Heilbronn	1415	2279	07131 627144	www.hno-heilbronn.com
+5	Dr. med. Carola Linhart - Hautärztin	Moltkestraße 39	Heilbronn	1415	2281
+1	Dr. med. dent. Ole Dahl			1401	2304	07131 178024	www.zahnarzt-dahl.de	Mo 8:00–12:00, 14:00–17:00, Di 9:00–13:00, 15:00–18:00, Mi 8:00–13:00, Do 9:00–13:00, 15:00–18:00, Fr 8:00–13:00
+23	Klinik Dres. Denzel			1355	2316		klinik-denzel.de
+16	Psychiatrische Tagesklinik			1383	2318		www.klinikum-weissenhof.de
+23	Klinik Am Lerchenberg			1373	2328
+31	Sala Thai Massage	Kernerstraße 45	Heilbronn	1431	2340
+1	Zahnarztpraxis am Karlstor	Kernerstraße 25		1444	2343	07131 179669	www.dr-inan.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–13:00, 14:00–18:00; Mi 7:00–13:00, 14:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+44				1419	2345
+50				1403	2347
+24	Physiotherapie Praxis Simone Steigleder	Karlstraße 139	Heilbronn	1424	2370	017673219973	www.praxis-steigleder.de
+44				1429	2375
+6	SEHSTÄRKE Augenzentrum	Bismarckstraße 107	Heilbronn	1403	2387	07131 270068 0	www.sehstaerke.de
+15,17	Neurologie Praxis Gavrilenko	Siebennussbaumstraße 41		1406	2389	071318989000	neuropraxis-hn.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 9:00–13:00
+1	Praxis für Zahnmedizin	Siebennussbaumstraße 41		1406	2390	07131 1231177		Mo–Di 8:00–12:00, 15:00–18:00; Mi 9:00–12:00, 15:30–19:30; Do 12:00–17:00; Fr 9:00–14:00
+64	Volieren	Pfühl 1	Heilbronn	1411	2421
+44				1410	2439
+29	Kosmetik und Fußpflege Hutz			1414	2480	07131 4056259	www.cosmopodo.de	Mo–Fr 9:00–12:30, 13:00–18:30
+39	Sportzentrum Pfühl	Schlizstraße 78	Heilbronn	1404	2492
+61	Billard-Abteilung - TSG 1845 Heilbronne.V.			1404	2494		tsgheilbronn-billard.de
+61,48	TSG-Sportzentrum Pfühl			1400	2494
+78	Literaturhaus Heilbronn			1390	2534		literaturhaus.heilbronn.de/startseite.html
+66	Dokumentationsstätte "Lager Weinsberg"	Karl-Weinbrenner-Straße 24	Weinsberg	1449	2986
+42	Tennisclub Weinsberg			1415	2997		www.tc-weinsberg.com
+44				1434	3002
+42	Tennishalle	Rappenhofweg 17	Weinsberg	1418	3003
+40	Freibad Weinsberg			1428	3005		www.weinsberg.de/freizeit-und-kultur/freibaeder-und-sport/freibad-weinsberg/
+46				1436	3006
+85	Hundeschule Konrad			1385	3115		http://canisfamiliaris.de
+44				1435	3199
+24		Raiffeisenstraße 27	Ellhofen	1427	3202
+39	Sporthalle	Raiffeisenstraße 1	Ellhofen	1432	3233
+36				1428	3239
+75	Tanzschule Baier			1367	3559	07134 13 88 747	www.ts-baier.de
+0	Dr. med. Andreas Laux	Marktplatz 2	Obersulm	1365	3563	071343500
+33	Enjoy Fitness Club	Max-Eyth-Straße 3	Obersulm	1411	3583	07134 5100318	studio-enjoy.de	Immer offen
+39	Hofwiesenhalle	Brückenstraße 15	Obersulm	1384	3584
+50				1351	3713
+1	Dr. A. Matzer			1360	3742
+23	Dr. med. A. Mühlberger			1369	3806
+40	Mineralfreibad Obersulm			1397	3923		www.obersulm.de/de/freizeit-tourismus/mineralfreibad
+1	Zahnärztin Stefanie Geist	Falternstraße 28	Obersulm	1386	4084
+56	Reitanlage Ostermann			1409	4149		http://www.reitstall-ostermann.de
+60	Schützenhaus			1424	4577
+39	Mehrzweckhalle			1364	4641
+46				1453	462
+24	Physiotherapeut Dimitri Schäfer			1453	613	07138 814781
+28	Suse Leder-Neumann Systemische Therapie	Eppinger Straße 209	Leingarten	1465	997		www.leder-neumann.de
+66	Museum "Altes Rathaus	Eppinger Straße 150	Leingarten	1487	1025
+24	Marina Votteler Private Physiotherapie.	Kirchbrunnengasse 1	Leingarten	1492	1049	07131 4051307	www.physio-votteler.de
+45				1478	1050
+51	Bikepark			1503	1176
+33	Frau Aktiv	Dieselstraße 20	Leingarten	1470	1215
+23	Praxisklinik Leintal	Brühl 3	Leingarten	1453	1228		praxisklinik-leintal.de
+45				1452	1259
+86	Familienzentrum Mühle-Leingarten	Untere Mühle 1	Leingarten	1453	1264		www.muehle-leingarten.de
+31	Seminarzentrum Mer-Ka-Ba	Benzstraße 22	Leingarten	1513	1317	07131 395987	www.seminarzentrum-mer-ka-ba.de
+39	Moto Cross Club Frankenbach			1528	1601		start.mccfrankenbach.de
+33	Sportpark 1890	Sinsheimer Straße 59	Heilbronn	1454	1771	07131 1208380	sportpark1890.de
+44				1493	1792
+44				1474	1803
+41	Bolzplatz Fussball			1480	1814
+24	CorpusVitalis Heilbronn	Bruchsaler Straße 2	Heilbronn	1455	1822	07131 4055615	corpusvitalis-hn.de
+23	Praxis Sërbica	Kastanienweg 90c	Heilbronn	1463	1854	07131 41414	praxis-serbica.de
+38	Geschäftstelle TG Böckingen 1890 e. V.	Im Kreuzgrund 44	Heilbronn	1508	1857		tg-boeckingen.com
+1	Zahnarzt Dr. Haag	Im Kreuzgrund 52		1501	1857	07131 484172	www.haag-heilbronn.de	Mo–Do 8:00–12:30, 14:00–16:30; Fr 8:00–11:30
+44				1541	1864
+86	Familienzentrum Kreuzgrund	Holunderweg 57	Heilbronn	1473	1895	07131 912821
+22	SLK-Klinik Gesundbrunnen	Am Gesundbrunnen 20-26	Heilbronn	1533	1908		www.slk-kliniken.de
+36	Fitnessstationen			1536	1937			Immer offen
+44				1534	1940
+33	Clever fit	Neckargartacher Straße 72	Heilbronn	1459	1963			Mo–Fr 5:00–24:00, Sa, So 8:00–22:00
+44				1537	1980
+40	Freibad Gesundbrunnen			1543	1984		www.heilbronner-baeder.de/hnb/baeder/Freibad-Gesundbrunnen-Heilbronn.php
+33	Sunpower Fitness Shop			1487	1985
+33	All inclusive Fitness	Neckargartacher Straße 6	Heilbronn	1495	1991
+46				1548	2000
+67	Neckarbogen			1477	2055
+49	Kletterwand			1486	2059
+79	Fährlebühne			1495	2091
+33	MEYER Training	Theodor-Fischer-Straße 1	Heilbronn	1465	2093		heilbronn-meyer.de
+6	Augenärzte im Zentrum Heilbronn	Edisonstraße 27	Heilbronn	1504	2102	07131 82323	www.augenarzt-hn.de
+45				1456	2119
+33	Lady Fitness Kette	Fügerstraße 6	Heilbronn	1506	2133	07131 6492 137	ladyfitnesskette.de/heilbronn-2/
+36				1470	2142			Immer offen
+59	Eisstadion Heilbronn	Im Hospitalgrün 2	Heilbronn	1459	2153		www.stadtwerke-heilbronn.de/swh/eisstadion/
+45				1516	2153
+72	Bib Bildungscampus	Bildungscampus 15	Heilbronn	1495	2165			Mo–Fr 8:00–22:00; Sa 9:00–20:00
+40,37	Freizeitbad Soleo	Untere Neckarstraße 21	Heilbronn	1455	2166	07131562534	www.heilbronner-baeder.de/hnb/baeder/Freizeit-und-Solebad-Soleo.php	Di, Do 8:00–20:00; Mi 8:00–21:00; Fr 6:00–21:00; Sa 8:00–18:00; So 8:00–21:00
+23	care.box			1491	2172
+33	threesixty	Zehentgasse 3	Heilbronn	1452	2178		threesixty.health	Mo–Fr 10:00–20:00
+31	Adi's Massagen	Salzstraße 30	Heilbronn	1529	2195	01787998144	www.adis-massagen.de
+80	CinemaxX	Berliner Platz 1	Heilbronn	1461	2206		www.cinemaxx.de
+23	Ärztezentrum	Paulinenstraße 43	Heilbronn	1493	2212
+79	Komödienhaus			1457	2214		www.theater-heilbronn.de
+72	Stadtbibliothek	Berliner Platz 12	Heilbronn	1460	2214	07131 562663		Di–Fr 10:00–19:00; Sa 10:00–15:00
+73	Städtische Musikschule			1456	2216
+79	Theaterforum			1461	2218
+79	Theater Heilbronn	Berliner Platz 1	Heilbronn	1457	2225	07131 563000	www.theater-heilbronn.de
+23	Dr Grams	Allee 82	Heilbronn	1461	2240
+24,25,31	Praxis für Osteopathie / Krankengymnastik / Physiotherapie / Massagen	Gartenstraße 75	Heilbronn	1466	2252	07131 162803	el-physio.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:30–13:00, 14:00–17:00
+1	Dr. Rücker	Pestalozzistraße 16	Heilbronn	1493	2254		www.zahnheilkunde.hn
+45				1509	2256
+79	Kulturkeller	Gartenstraße 64	Heilbronn	1459	2258		www.kulturkeller.de
+38	Budokan Heilbronn	Gartenstraße 60/1	Heilbronn	1455	2260		www.budokan-heilbronn.de
+23	Drs. Weber & Penavic	Paul-Göbel-Straße 1		1463	2300	07131 174 090	http://www.weber-penavic.de	Mo–Fr 8:00–11:30; Mo–Di 15:00–17:30, Do 17:00–19:00
+75	Steps Tanzstudio	Villmatstraße 35	Heilbronn	1482	2314		www.steps-tanzstudio.de
+1	Zahnarztpraxis am Wartberg - Dr. Waldhier & Partner			1483	2341	07131 166999	www.waldhier.de	Mo–Fr 8:00–12:00, 14:00–18:00
+33,34	Yoga Haus			1517	2356
+67	21: Zeugen der Erdgeschichte			1526	2474
+67	Galgenberg			1516	2526
+75	Miras Dancehall			1543	2773		miras-dancehall.de
+39	Rossäckerhalle			1489	2789
+39	Weibertreuhalle	Rossäckerstraße 23	Weinsberg	1486	2794
+67	Südöstlicher Turm			1537	2832
+30	Entspannungs-Oase	Unteres Tor 8	Weinsberg	1509	2833
+16	Dr. Stefan Müller			1509	2835	07134139414
+44				1503	2838
+1	Zahnarztpraxis Dr.Karla Gerlach	Heilbronner Straße 9	Weinsberg	1517	2844	07134 22201	http://www.zahnarztpraxis-dr-karla-gerlach.de
+5	Dr. Ina Pfeifer			1492	2847
+7	Dr. Radu			1492	2856	07134 1382877		Mo, Do 14:30–18:00; Di, Fr 8:00–12:30; Mi, Sa nach absprache
+66	Weibertreu-Museum			1517	2857		www.weinsberg.de/freizeit-und-kultur/museen-und-austellungen/weibertreu-museum/
+26	Armbruster	Hauptstraße 16	Weinsberg	1514	2859
+24	Hoffmann	Kernerstraße 17	Weinsberg	1492	2860
+27	Cronacher, Sperka			1493	2861
+4	Dres. Binder, Seemund, Eberle-Kuntz	Kernerstraße 17	Weinsberg	1492	2861
+24	Geiger-Domesle	Kernerstraße 17	Weinsberg	1492	2862
+1	Dres. Czarnecki	Kernerstraße 17	Weinsberg	1493	2862
+0	Dres. Ebinger, Vogler, Bäuerle			1492	2863	07134 9199695		Mo–Fr 7:30–12:30; Feiertag zu; Mo 16:00–18:00; Di 14:00–16:00; Do 16:00–19:00
+2	Kieferorthopädie Dr. Bita Seyfang	Kernerstraße 22	Weinsberg	1489	2864	07134 918100	http://www.seyfang-kieferorthopaedie.de
+77	Volkshochschule Weinsberg	Zehntgasse 10	Weinsberg	1523	2865
+28	Klaus Kessel			1511	2868	07134 5149260
+0	Praxis Frers			1513	2868		http://praxis-frers.de	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 15:00–17:00; Do 8:00–12:00, 16:00–20:00; Feiertag zu
+0	Dr. Emma Engel			1488	2869	071348843		Mo 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 16:00–20:00; Di–Mi, Fr 8:00–13:00; Feiertag zu
+1	Zahnarztpraxis Dr. Thomas und Dr. Christian Weber	Kernerstraße 21	Weinsberg	1491	2872		zahnaerzte-weinsberg.de	Mo, Mi, Fr 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00
+24	bo's Physiotherapie			1481	2874		www.bos-weinsberg.de	Mo–Fr 9:00–21:00; Sa–So 9:00–13:00
+39	bo's	Bahnhofplatz 1	Weinsberg	1480	2874			Mo–Fr 9:00–21:00; Sa, So 9:00–13:00
+73	Städtische Musikschule	Seufferheldstraße 14	Weinsberg	1518	2876
+8	Orthopädische Privatpraxis	Bahnhofstraße 30	Weinsberg	1495	2878	07134 5100122	http://www.orthopaedie-weinsberg.de
+1	Dr. Anna Vollak			1503	2881
+16	Dr. Fritz Reimer			1511	2882
+28	Dr. Marlis Reimer			1511	2883		http://www.prof-reimer.de/index.html
+33	fit+			1510	2885		weinsberg.fitplus-club.de
+66	Kernerhaus	Öhringer Straße 3	Weinsberg	1523	2887	07134 2553	http://www.justinus-kerner-verein.de/das-kernerhaus.html	Di–So 14:00–17:00
+1	Imkampe	Traubenplatz 3	Weinsberg	1509	2888	07134 2566
+73	Musikschule Funtastico			1485	2890	07134 903045	www.funtastico.de
+72	Stadtbücherei Weinsberg			1515	2890
+31	Wanphen Thaimassage	Schwabstraße 12/1	Weinsberg	1483	2891		www.wanphen-thaimassage.de	Mo–Fr 10:00–20:00; Sa 10:00–19:00; Feiertag zu
+33	Lady Fitness			1480	2914	07134 9157464	www.lady-fitness-kette.com/weinsberg
+39	Mühlreinturnhalle			1487	2921
+1,2	Orthoplace	Haller Straße 56	Weinsberg	1494	2971		www.orthoplace.de/weinsberg/
+48,75	Weinsberger Ballettstudio	Haller Straße 47	Weinsberg	1500	2972		weinsberger-ballettstudio.de
+44				1455	2981
+36				1456	2990		www.trimm-dich-pfad.com/standorte/verzeichnis/plz-7/74189-trimm-dich-pfad-weinsberg
+85	Schäferhunde Verein			1536	3027
+65	indo‘Play Indoor Freizeitpark	Abtsäckerstraße 19		1521	3039		www.indo-play.de
+39	indo'Play	Abtsäckerstraße 19	Weinsberg	1522	3040	07134 5004666	www.indo-play.de	Mi–Fr 10:00–17:00; Sa, So 10:00–19:00; Mo, Di zu
+33	Enjoy Fitness Club	Abtsäckerstraße 11	Ellhofen	1520	3073	07134 917020	studio-enjoy.de/fitness-studio-ellhofen.html	Immer offen
+0	MVB Hausarztpraxis Ellhofen	Hintere Straße 24	Ellhofen	1467	3204		www.m-v-bottwar.de/praxis-ellhofen.php	Mo 8:00–12:00, 15:00–19:00; Di 8:00–13:00; Mi 8:00–12:00, 15:00–18:00; Do, Fr 8:00–12:00
+30	Naturheilpraxis Ochs			1487	3205
+1	Promedent			1487	3205	07134 15133	www.promedent.de/zahnarzt-ellhofen	Mo 9:00–13:00, 14:30–20:00; Di, Do 7:30–13:00, 14:00–18:00; Mi 7:30–13:00, 13:30–15:30; Fr 7:30–13:00
+24	Physiotherapie Einzinger Team			1464	3214			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+44				1478	3219
+72	Gemeindebücherei	Kirchstraße 5	Ellhofen	1470	3221
+60	Schützenverein Sülzbach e.V.			1536	3461
+56	Reithalle Reit und Fahrverein Wieslensdorf			1483	4211
+56	Reit und Fahrverein Wieslesndorf .V.			1477	4216
+50				1577	673
+63	Modellflugplatz FMV Leingarten			1622	853
+1	Dr. Bernd und Volker Krämer Zahnarztpraxis			1623	1718
+64	Kleintierzuchtverein Frankenbach			1603	1745
+40	Schulschwimmbad			1625	1765
+44				1627	1782
+46				1625	1783
+39	Leintalsporthalle	Würzburger Straße 50	Heilbronn	1633	1787
+45				1630	1794
+50	Skaterpark Fankenbach			1631	1802
+39	Sportivo	Würzburger Straße 52	Heilbronn	1637	1804		www.sportivo.de
+66	Widmann’sche Papiermaschinenfabrik	Widmannstal 1	Heilbronn	1635	1847
+39	Römerhalle	Römerstraße 110	Heilbronn	1628	1968
+44				1603	1980
+44				1641	2043
+66	IPAI LIVING ROOM Besucherzentrum	Im Zukunftspark 11/13	Heilbronn	1558	2077		ipai-foundation.ai/besucherzentrum/	Mo–Fr 9:00–17:00
+46				1558	2107
+68	BuGa Beach			1558	2109
+44				1553	2193
+79	Probebühne	Christophstraße 71	Heilbronn	1571	2223
+67	16: Wartbergturm			1596	2354
+63	Modellflugplatz			1604	2518
+67	Lemppruhe, Verschönerungsverein 2012			1569	2520
+60	Schützengilde Weinsberg			1594	2835
+50				1551	2966
+38	Vereinsheim TV Grantschen	Altenbergstraße 15	Weinsberg	1599	3281
+40	Freibad Wimmental			1615	3585
+44				1599	4356
+38	ASV Scheppach-Adolzfurt e.V.			1612	4434		http://www.asv-scheppach.de
+29	Mayer's Nagelstudio	Austraße 12/3	Bretzfeld	1644	4435	07946 8739	www.mayers-nagelstudio.de
+86	Bürgerhaus Heuberg-Buchhorn	Lindenstraße 15	Pfedelbach	1604	4981
+45				1747	458
+33	arena22	Vogelsangstraße 6	Massenbachhausen	1733	501		www.arena22.de
+24		Feurerstraße 68	Heilbronn	1699	1954	07131 22208
+45				1680	1965
+87	Kulturschmiede	Biberacher Straße 16	Heilbronn	1690	1978	07131 203011	www.akhkn.de
+23	Gemeinschaftspraxis am Leinbach	Frankenbacher Straße 47	Heilbronn	1682	1983	0713122188
+31	Kanya Thaimassage	Frankenbacher Straße 28	Heilbronn	1690	2000
+30	Praxis für Hypnosetherapie	Hirschstraße 2/1	Heilbronn	1691	2015		http://www.hp-brigitte-neumeister.de
+39	Neckarhalle	Böckinger Straße 36	Heilbronn	1668	2040
+49	Kletterarena Heilbronn	Lichtenbergerstraße 17	Heilbronn	1718	2084	07131 679933	www.dav-heilbronn.de
+49	Boulder Wand			1714	2087
+49,67	DAV Kletterturm			1714	2090
+33	Lady-Fitness Glamour	Dieselstraße 1	Heilbronn	1718	2172
+80	Open Air Kino Heilbronn			1684	2428			Einmal im Jahr nach Spielplan
+53	Ristorante Milano	Schulgasse 20	Erlenbach	1735	2588	07132 3809856	www.pizzeria-milano.eu	Mo, Mi–Do 11:00–14:30, 17:30–23:00; Fr 11:00–14:30, 17:30–24:00; Sa 17:00–24:00; So 11:00–23:00; Feiertag offen
+66	Weinbaumuseum			1742	2599		www.weinbaumuseum-erlenbach-binswangen.de
+45				1697	2638
+39	Sulmtalhalle	Talstraße 21	Erlenbach	1709	2639
+33	Sweat!Factory	Talstraße 40	Erlenbach	1708	2652		sweatfactory.de	Mo–So 6:00–22:00
+1	Zahnarzt Dr. Beynon			1702	2687
+22	Klinikum am Weissenhof			1664	2922
+39	Turnhalle	Weißenhof 92	Weinsberg	1681	2942
+38	MSC Brettachtal Club-house	Pappelweg	Bretzfeld	1722	4004		www.msc-brettachtal.de
+45				1653	4368
+66	Budaörser Heimatmuseum	Poststraße 2	Bretzfeld	1737	4382		www.bretzfeld.de/freizeit-tourismus/museum?
+45				1806	1057
+86	Jugendtreff Kirchhausen	Schlossstraße 24	Heilbronn	1827	1120	07066 1413
+1	Zahnarztpraxis Dr.med.dent.MladenAndrlic			1791	1162
+44				1817	1174
+41	Sportheim FC Kirchhausen	Steinbrünnleswiesen 1	Heilbronn	1826	1181
+64	Alpakahof Müllner			1805	1195
+44				1809	1218
+40	Freibad Kirchhausen			1810	1222
+46				1819	1229
+33	FLC Fitness Lifestyle Club	Böllinger Straße 61	Heilbronn	1757	1984	07131 2798180	www.fitlife-heilbronn.de	Mo–Fr 6:00–24:00, Sa–So 8:00–22:00
+57	Sport-Union Neckarsulm			1834	2170
+24	Physiotherapie Novtergum			1768	2239
+80	Cineplex	Heiner-Fleischmann-Straße 9	Neckarsulm	1762	2249		www.cineplex.de/kino/home/city37/
+1	Praxisklinik Dr. Wefel	Hohenloher Straße 1	Neckarsulm	1846	2250	07132 3824411	wefel-praxisklinik.de
+20	Radiologie Franken-Hohenlohe	Hohenloher Straße 1	Neckarsulm	1847	2250	07132 96160	www.radiologie-franken-hohenlohe.de
+1	Promedent	Heiner-Fleischmann-Straße 1/2	Neckarsulm	1787	2258
+61	Billard-Cafe 8-Ball	Hohenloher Straße 46	Neckarsulm	1842	2341
+1	Praxis für Zahnheilkunde, Dr. Fuchs	Stiftsbergstraße 1	Neckarsulm	1834	2353
+44				1753	2633
+44				1833	3182
+46				1838	3201
+0	Praxis Frers			1792	3221			Mo 8:00–18:00; Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–19:00; Fr 8:00–16:00
+54	Adventuregolf Schwabbach			1840	4020		adventuregolf-schwabbach.de
+72	Bretzfelder Bücherei	Einsteinstraße 28	Bretzfeld	1782	4351	07946 947230	gb-bretzfeld.lmscloud.net	Di 16:00–18:30; Do 16:00–19:00; Sa 10:00–11:00
+40	Lehrschwimmbecken	Humboldtstraße 3/1		1780	4360
+39	Brettachtalhalle	Humboldtstraße 3	Bretzfeld	1783	4364
+45				1788	4368
+45				1767	4369
+50				1765	4371
+24	Physiotherapie Gommel	Einsteinstraße 12		1782	4393
+67	Lindelberg			1774	4570
+83	Gartenfreunde Kirchhausen	Höllweg 1	Kirchhausen	1878	1012		www.gartenfreunde-heilbronn.de
+0	Praxis Thomas Bader	Schillerberg 10	Heilbronn	1939	1405	07066 6474	www.px-bader.de	Mo 8:30–11:30, 13:00–19:30; Di 14:00–18:00; Mi 8:30–11:30, 13:00–16:30; Do 8:30–11:30; Fr 8:30–11:30, 13:00–16:30; Feiertag zu
+0	Dr. Anna Friederike Hund	Bonfelder Straße 1	Heilbronn	1937	1416	07066 7001
+72	Stadtbibliothek	Schulberg 4	Heilbronn	1931	1430
+78	redblue	Wannenäckerstraße 50	Heilbronn	1855	1737		www.intersport-redblue.de
+79	Kreatief Probenzentrum	Neckargartacher Straße 39	Neckarsulm	1918	2026		www.kreatief-neckarsulm.de
+42,43	Happy Match	In der Au 3	Neckarsulm	1919	2050	07132341800		So–Fr 8:30–22:00; Sa 11:00–18:00
+40	Freibad Ernst-Freyer			1907	2055
+44				1910	2056
+85	Verein für Deutsche Schäferhunde - Ortsgruppe Neckarsulm			1930	2149
+23	Ärzte- und Dienstleistungszentrum	Bahnhofplatz 4	Neckarsulm	1883	2201
+1	Zahnmedizin Neckarsulm	Salinenstraße 6	Neckarsulm	1881	2202
+66	Deutsches Zweirad-Museum Neckarsulm	Urbanstraße 11	Neckarsulm	1916	2224	07132 35271	www.zweirad-museum.de	Di–So 10:00–17:00
+66	Stadtmuseum	Urbanstraße 14	Neckarsulm	1916	2229		www.stadtmuseum-neckarsulm.de	So 14:00–17:00
+1	Mein Zahnarzt Neckarsulm	Schloßgasse 11	Neckarsulm	1920	2231	07132 3837220	mein-zahnarzt-neckarsulm.de	Mo, Mi 8:00–17:00; Di, Do 7:00–19:00; Fr 8:00–17:00
+24,25	medibalance - Praxis für Physiotherapie und Osteopathie, B. Gruner & M. Lehmann …	Schloßgasse 5	Neckarsulm	1918	2238		www.medibalance-neckarsulm.de
+3	Kinderwunsch-Frauenaerzte Praxis Dr. med. Stefan Eisenhardt	Heilbronner Straße 1	Neckarsulm	1900	2240
+7	HNO Praxis Doctor medic C.I. Radu	Schloßgasse 1	Neckarsulm	1918	2242	07132 3404070	www.hno-neckarsulm.de	Mo–Fr 8:00–12:30; Mo, Di, Do 14:00–17:30
+0	Allgemein Ärzte			1907	2243
+1	Zahnarztpraxis Benkner Schuh			1907	2243	07132 6969		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 7:00–12:00; Fr 8:00–12:00
+15,16,17	Reiser Gemeinschaftspraxis für Neurologie und Psychiatrie	Marktplatz 1	Neckarsulm	1919	2250
+3	Frauenarzt Bayer	Marktplatz 1	Neckarsulm	1919	2250
+0,10	Hausärztlich-internistische Praxis Dr. med. Mirko Karle	Marktplatz 1	Neckarsulm	1919	2251
+33	Bodystreet	Marktstraße 39	Neckarsulm	1927	2252	07131 898 51 93	www.bodystreet.de/studio/bodystreet-neckarsulm-marktstrasse	Mo–Fr 8:30–21:30; Sa 8:30–17:00
+77	Volkshochschule Neckarsulm	Seestraße 15	Neckarsulm	1949	2253		www.vhs-neckarsulm.de
+23	Ärztehaus	Marktplatz 5	Neckarsulm	1915	2255
+2	Kieferorthopädische Praxis Peter Suda	Marktstraße 34	Neckarsulm	1928	2256			Mo–Do 8:00–17:00
+31	MADA Thaimassage			1914	2258			Mo–Fr 10:00–20:00; Sa 10:00–17:00
+17	UROpro	Marktstraße 42	Neckarsulm	1930	2258	07132 156750	www.uropro.de	Mo–Do 7:00–18:00; Fr 7:00–17:00
+80	Scala-Kino	Benefizgasse 5	Neckarsulm	1926	2259
+79	Kreatief	Marktstraße 42	Neckarsulm	1930	2260		kreatief-neckarsulm.de
+39	Ballei	Deutschordensplatz 1	Neckarsulm	1944	2264
+53	Firebowl Hyper Neckarsulm	Deutschordensplatz 1	Neckarsulm	1941	2266	07132 7049180	www.firebowl-hyper.de	Di–Do 15:00–23:00; Fr 15:00–0:00; Sa 13:00–0:00; So 11:00–23:00
+26	Praxis für Ergotherapie Sultan Durdu	Binswanger Straße 19	Neckarsulm	1898	2271	0713 2345008	www.ergotherapie-durdu.de
+29	Fußpfelge Dollmann	Neutorgasse 6	Neckarsulm	1912	2273	07132 300940
+31	Oil Nara Thai Massage	Rathausstraße 24	Neckarsulm	1907	2273			Mo–Fr 10:00–20:00; Sa 10:00–18:00
+5	Hautzentrum Neckarsulm	Centgasse 5	Neckarsulm	1902	2276			Mo 8:00–13:00, 14:00–17:00; Di 8:00–16:00; Mi 8:00–13:00, 14:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+31	Friedrich Felger Massage Praxis	Neutorgasse 12	Neckarsulm	1918	2277			Mo–Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00
+73	Städtische Musikschule	Neuenstädter Straße 27	Neckarsulm	1948	2277
+38,40	Neckarsulmer Sport-Union Abteilung Schwimmen	Binswanger Straße 37	Neckarsulm	1890	2300	07132 1702170	http://nsu-schwimmen.de	Mo 8:30–12:00, 14:00–18:00, Di 8:30–12:30, Do 8:30–12:30
+87	Georgspfadfinder Neckarsulm e. V	Marienstraße 20	Neckarsulm	1907	2302		http://www.georgspfadfinder.org
+44				1930	2305
+29	A. Wachter Fußpflege	Hofackerstraße 29	Neckarsulm	1917	2308	07132 5939
+44				1900	2334
+39	Pichterichhalle	Pichterichstraße 27	Neckarsulm	1893	2339
+23	Strahlentherapie Neckarsulm	Am Mühlrain 2	Neckarsulm	1855	2357	07132 7095100	strahlentherapie-neckarsulm.de
+50				1887	2360
+45				1883	2365
+40	AQUAtoll Sportbad	Wilfenseeweg 71	Neckarsulm	1900	2434	071322000714	aquatoll.de/sportbad/	Di–Fr 6:00–21:00, Sa 14:00–20:00, So, Feiertag 9:00–18:00; Mo zu
+79	Kreatief Open Air Musical			1855	2499		kreatief-neckarsulm.de	Mitte Juni bis Ende Juli - 6 Wochen
+67	Steinberg			1918	3148
+52				1853	3192
+67	Schöne Aussicht			1873	3242
+39	TSV-Halle Bitzfeld	Hasenweg 7	Bretzfeld	1886	4422
+46				1900	4587
+56	Reiterhof Benner			1918	4786
+33	Lady M	Verrenberger Weg 17	Öhringen	1945	4862		www.ladym.info	Mo–Fr 7:00–22:00; Sa 10:00–20:00; So 10:00–18:00
+42	TSG Hohenlohe	Steinsfeldle 22		1884	4941		www.tsg-hohenlohe.de
+33	Bealance	Steinsfeldle 2	Öhringen	1908	4945		bealance.de
+46				1883	4948
+73	Kids2Music			1901	4960	07949 9409 82	www.kids2music.de
+36				2039	1270
+44				1950	1382
+40	Hallenbad Heilbronn-Biberach	Bibersteige 17	Heilbronn	1964	1444
+44				1962	1458
+39	Böllingertalhalle	Bibersteige 15	Heilbronn	1965	1466
+45				1970	1489
+0	Hausarztpraxis Obereisesheim	Hauptstraße 36	Neckarsulm	1970	1979			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+72	Mediathek Neckarsulm - Zweigstelle Obereisesheim			1968	1984			Di, Do 16:00–19:00
+39	Eberwinhalle	Eberwinstraße 21	Neckarsulm	2022	2014			Keine öffentlichen Öffnungszeiten
+39	Sportura	Jahnstraße 17	Untereisesheim	2049	2015
+45,44,52				2017	2026
+39	Hezenbergturnhalle	Hezenbergstraße 97	Neckarsulm	2006	2287
+86	Haus der Vereine	Steinachstraße 71	Neckarsulm	1996	2295
+33	Mrs. Sporty	Stuttgarter Straße 3	Neckarsulm	1979	2351	07132 3418962	mrssporty.de	Mo–Fr 7:00–21:00; Sa, So 8:00–18:00
+29	Neckarsulmer Fußpflegezentrum Lang	Stuttgarter Straße 14	Neckarsulm	1987	2357	07132 920777	www.fusspflege-podologie-lang.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–15:00
+39	Neubergturnhalle	Danziger Straße 43	Neckarsulm	2011	2396
+10,0	Hausarztpraxis Neuberg	Heidelberger Straße 18	Neckarsulm	2032	2427	07132 88416	www.hausarztpraxis-neuberg.com	Mo, Do 8:00–12:00, 15:00–17:30; Di, Fr 8:00–12:00; Mi 8:00–16:00
+45				2049	2490
+66	motormuseum-oehringen	Stettiner Straße 22	Öhringen	1970	4878		http://www.motormuseum-oehringen.de
+78	KULTURa	Herrenwiesenstraße 12	Öhringen	2004	4976		www.kultura-oehringen.de
+31	Wandee	Heilbronner Straße 1		2015	4987	07941 6492 231	thai-massage-wandee-tradit.beepworld.de
+46				2003	4989
+39	Römerbadhalle			2032	4995
+41	SG Kirchardt 1920 e.V.			2107	14		www.sg-kirchardt.de
+38	Vereinsheim SG Kirchardt	Kettendstraße 5	Kirchardt	2107	16
+38,60	Sportschützenverein SV Kirchardt e.V.	Kettendstraße 10	Kirchardt	2117	17
+39	Brunnenberghalle	Frankenstraße 6	Bad Rappenau	2075	555
+87	Kleintierzuchtverein Z 174			2053	585		www.kleintierzuchtverein-z174-fuerfeld.de
+87	Züchterheim			2056	587
+86	Bürgerhaus Fürfeld	Untere Torstraße 12	Bad Rappenau	2094	589
+23	Arztpraxis Bad Rappenau-Fürfeld	Bonfelder Straße 42	Bad Rappenau	2105	619			Mo–Fr 9:00–12:30
+66	Bikini Art Museum	Buchäckerring 42	Bad Rappenau	2121	784	07066 91 73 700	www.bikiniartmuseum.com
+45				2125	919
+39	Bislandhalle	Im Bisland 3/1	Bad Rappenau	2115	942
+39	Ziegelhütte			2107	1128
+44				2145	2003
+0	Andre Picard	Kelterplatz 1		2102	2007		www.praxispicard.de	Mo–Fr 8:00–12:15, Mo 13:00–17:00, Di, Do 13:00–16:00
+44				2080	2012
+44				2110	2035
+72	Gemeindebücherei Untereisesheim	Rathausstraße 2	Untereisesheim	2103	2040
+50				2116	2050
+45				2103	2065
+22	Klinikum am Plattenwald			2117	2371	07136 28 0	www.slk-kliniken.de/ueber-uns/standorte/klinikum-am-plattenwald	Immer offen
+45				2123	2469
+39	Alte Schulsporthalle			2120	2485
+24	Praxis für Krankengymnastik	Amorbacher Straße 26	Neckarsulm	2111	2498	07132 340398
+29	Lorrow Monika Kosmetik- und Fußpflege	Amorbacher Straße 30	Neckarsulm	2113	2499
+29	Praxis für Podologie	Amorbacher Straße 22	Neckarsulm	2107	2499
+0	Hausärztliche Praxis Dr. Wacker	Lautenbacher Straße 8	Neckarsulm	2099	2502
+31	Massage- und Wellnessstudio Stille Neckarsulm	Lautenbacher Straße 51	Neckarsulm	2113	2543	01520 6023292
+10	Innere Medizin	Lautenbacher Straße 51	Neckarsulm	2114	2544
+1	dentasmart	Lautenbacher Straße 51	Neckarsulm	2114	2544	07132 980498	www.zahnarzt-neckarsulm.com	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00
+50				2122	2566
+44				2120	2567
+45				2128	2577
+39	Hüttberghalle	Erlenbacher Straße 37	Neckarsulm	2071	2956
+67	Schauberg			2060	3032
+66	Mörike Museum			2148	3534		www.moerike-museum.de
+66	Evang. Gemeindehaus	Turmhahnstraße 2	Neuenstadt am Kocher	2150	3535
+67	Himmelsberg			2087	3662
+45				2120	4084
+23	Praxis Dr. Franze	Schulstraße 11	Langenbrettach	2133	4167
+63	Modellflugplatz			2124	4431		mfg-oehringen.de
+33	Energym			2060	4782	07941 6463793	www.energym-fitness.de	Mo–Fr 6:00–0:00; Sa–So 8:00–22:00
+36				2132	4861
+33	Injoy	Austraße 5		2057	4875	07941 3347 8	http://www.injoy-oehringen.com	Mo, Fr 7:00–23:00; Di, Do 9:00–22:00; Mi 7:00–22:00; Sa 9:00–20:00; Feiertag, So 9:00–19:00
+69	Tobelinoo	Austraße 19		2067	4887		www.tobelinoo.de	Mo zu; Di–Fr 15:00–19:00; Sa, So 10:00–14:00, 15:00–19:00; Feiertag, Schulferien 10:00–14:00, 15:00–19:00
+39	AU-Halle	Austraße 21	Öhringen	2065	4908
+22	Hohenloher Krankenhaus Öhringen			2054	4979
+46				2088	4985
+39	Ochsenseehalle	Am Ochsensee 43	Öhringen	2081	4986
+44				2235	566
+45				2234	569
+52				2214	1552
+36				2223	1615
+44				2222	1615
+56	Pferdehof Kierstein			2218	1716		pferdehof-kierstein.de
+67	Kocherspitze			2225	2026
+66	Salzbergwerk Bad Friedrichshall			2183	2101		www.salzwerke.de/de/tourismus/besucherbergwerk-bad-friedrichshall.html	Sa, So, Feiertag 9:30–15:30
+56	Reiterverein Bad Friedrichshall	Mühlstraße 30	Bad Friedrichshall	2245	2122		www.reiterverein-friedrichshall.de
+1	Zahnarztpraxis Odenwald	Heilbronner Straße 8	Bad Friedrichshall	2202	2146
+31	Salzstadt Thai Massage & Spa			2193	2150			Mo–Fr 9:00–20:00; Sa 9:00–18:00
+24	leistungsschmiede	Hauptstraße 46	Bad Friedrichshall	2226	2165	07136 7061042	www.leistungsschmiede-bfh.de
+75	Tanzschule Siegel			2246	2167		www.tanzschule-siegel.de
+77	Volkshochschule Unterland			2249	2178		www.vhs-unterland.de
+4	Dr. Peter Walz U. Martin Feuerstein			2248	2182
+3	Frauenarzt - Patricia Burkhardt			2247	2182
+44				2240	2192
+44				2195	2215
+83	Obst und Gartenbauverein			2181	2256
+23	Praxis Dr. med Eberhard Bek	Ulmenstraße 8	Langenbrettach	2164	4141
+39	Kirchberghalle	Amtshausstraße 8	Bad Rappenau	2261	575
+30	Heilpraktikerin Ursula Lang	Kurstraße 3	Bad Rappenau	2343	1126	07264 3386
+1	Praxis Dr. Stephen Sipeer	Weinbrennerstraße 1	Bad Rappenau	2346	1145	07264 959063	www.zahnarzt-bad-rappenau.de
+24	medifit			2346	1145
+44				2327	1500
+10,11,8,15,7,18	SRH Gesundheitszentrum Bad Wimpfen	Bei der alten Saline 2	Bad Wimpfen	2336	1540	07063 520	www.gesundheitszentrum-badwimpfen.de
+1	Praxis für Zahnheilkunde Dres. Beisel & Kollegen	Mathildenbadstraße 60	Bad Wimpfen	2308	1561	07063 8450	www.zahnarzt-bad-wimpfen.de	Mo 8:00–13:00, 14:00–18:00; Di–Mi 8:00–19:00; Do–Fr 8:00–18:00
+24	Praxis für Physiotherapie	Rappenauer Straße 18	Bad Wimpfen	2302	1561	07063 934513
+10	Dr. Holthausen	Rappenauer Straße 18	Bad Wimpfen	2302	1561
+40	Solebad	Osterbergstraße 16	Bad Wimpfen	2338	1566	07063 9336610	www.solebad-badwimpfen.de	Di–Sa 7:00–21:00; So 8:00–17:00
+30	Bettina Scheid-Mosbacher	Rappenauer Straße 9	Bad Wimpfen	2299	1572	07063 932771	naturheilverfahren-scheid-mosbacher.de
+26	Ergotherapie Wagner	Rappenauer Straße 9	Bad Wimpfen	2300	1574	07063 6811	http://www.ergotherapiebw.de	Mo–Do 9:00–18:30; Fr 9:00–12:30; Sa, So, Feiertag zu
+10	Dr. Dirk Müller und Susanne Röttele	Rappenauer Straße 9	Bad Wimpfen	2299	1574	07063 250
+48	Alte Halle	Schiedstraße 29	Bad Wimpfen	2279	1600
+45				2275	1609
+29	Ann Daniels	Hauptstraße 55		2297	1617	06268 8099639	www.podologie-bad-wimpfen.com
+62	Alte Kelter	Schiedstraße 40	Bad Wimpfen	2278	1630	0163 2611440	www.lasergame-heilbronn.de
+67	Blauer Turm	Burgviertel 9	Bad Wimpfen	2303	1631
+31	Jasmin Thaimassage			2295	1633	07063 9337458	www.jasmin-thaimassage.com
+45				2253	1639
+66	Steinhaus	Burgviertel 15	Bad Wimpfen	2303	1640		www.badwimpfen.de/kultur-veranstaltungen/museen-und-ausstellungen/historisches-museum.html	Ostern–Okt 2. Mi im Monat: Di–So 10:00–12:00, 14:00–16:30
+67	Arkaden des Palas			2302	1649
+39	Stauferhalle	Frohnhäuserstraße 5	Bad Wimpfen	2256	1649	07063 1687	www.tv-badwimpfen.de
+66	Pfalzkapelle	Burgviertel 25	Bad Wimpfen	2300	1650
+38,57,40	Ruderverein Bad Wimpfen	Alte Steige 8	Bad Wimpfen	2300	1688
+45				2325	1823
+44				2324	1825
+33,40	FITOMAT Bad WImpfen	Brühlstraße 3	Bad Wimpfen	2298	1896	07131 6188375	fitomat.com/de/fitnessstudios/fitomat-bad-wimpfen
+77	VHS Unterland	Badstraße 14	Bad Friedrichshall	2346	1916		www.vhs-unterland.de/bad-friedrichshall
+67	Aussicht auf Bad Wimpfen und Neckar			2330	1917
+1,2	KieferStellwerk			2312	1979		kieferstellwerk.de
+46				2333	2013			Immer offen
+45				2266	2084
+39	Glück-Auf-Halle	Fahräcker 1	Bad Friedrichshall	2265	2095
+1	Zahnarztpraxis Köszeghy			2285	2112
+33	Energym	Friedrichshaller Straße 17	Bad Friedrichshall	2283	2142
+8	Gemeinschaftspraxis für Orthopädie und Unfallmedizin	Friedrichshaller Straße 17/1	Bad Friedrichshall	2281	2143
+6	Augenärzte Bad Friedrichshall MVZ GbR	Friedrichshaller Straße 8	Bad Friedrichshall	2291	2152	07136 40 53	mein-augenarzt.de
+8,19	Gemeinschaftspraxis für Orthopädie & Unfallchirurgie Dr. med. Carlo Bussi und Christoph …	Friedrichshaller Straße	Bad Friedrichshall	2291	2154
+24	Uschi Theune-Karlsson	Max-Eyth-Straße 7	Bad Friedrichshall	2345	2168
+8	Lang & Mosbacher Chirugie Orthopädie			2293	2173	07136 5319	www.praxis-lang-mosbacher.de	Mo, Do–Fr 8:00–12:00, 14:30–17:00; Di 8:00–12:00, 14:30–19:00; Mi 8:00–12:00
+39	Lindenberghalle			2252	2220
+66	Museum im Schafstall			2350	3322		www.museum-im-schafstall.de	Mi, So 10:00–17:00
+1	Dr. Adolf Roth			2348	3323
+39	Helmbundhalle 1	Gymnasiumstraße 22	Neuenstadt am Kocher	2338	3387
+39	Helmbundhalle 2	Gymnasiumstraße 22	Neuenstadt am Kocher	2340	3394
+24	Kristine Kachelmus			2255	3812
+1	Promedent			2256	3812
+39	MSC Westernbach			2280	4923		http://www.msc-westernbach.de
+27	Logopädie Annette Kruse	Raiffeisenstraße 63	Bad Rappenau	2352	847	07264 206122	www.logopaedie-kruse.de
+26	Brigitte Schuck Ergotherapie	Raiffeisenstraße 63	Bad Rappenau	2353	847	07264 890093
+33	Fitness First	Raiffeisenstraße 22	Bad Rappenau	2359	899	07264 9608491	www.fitnessfirst.de/clubs/bad-rappenau	Mo–Fr 6:00–24:00; Sa, So, Feiertag 9:00–20:00
+24	Physiotherapie John Schäffer	Riemenstraße 10/1	Bad Rappenau	2380	920	07264 960466	www.physiotherapie-schaeffer.de	Mo–Do 8:30–19:00, Fr 8:30–15:00; Sa, So, Feiertag zu
+35	Karateschule Boukiri	Riemenstraße 10	Bad Rappenau	2380	922	0172 6268380	http://www.boukiri.de
+62	Kartbahn	Raiffeisenstraße 16	Bad Rappenau	2359	922	07264 2069888	www.kartbahn.de	Di–Fr 16:00–22:00; Sa, So 10:00–22:00; Feiertag 14:00–22:00
+22	Vulpius Klinik	Vulpiusstraße 29		2438	926	07264 600	www.vulpiusklinik.de
+17	Dr. med. Roman Flühr	Vulpiusstraße 34	Bad Rappenau	2438	940
+86	Jugendhaus "MaxiMal"	Hinter dem Schloß 6/1	Bad Rappenau	2386	952	07264 205604
+44				2418	971
+1	Dental Retzer	Finkenstraße 1	Bad Rappenau	2421	987	07264 7453	dentalretzer.de	Mo 8:30–12:30, 14:00–18:00; Di 8:30–12:30, 14:00–18:30; Mi 8:30–12:30, 14:00–18:00; Do 8:30–12:30, 14:00–18:30; Fr 8:30–13:00
+1	Praxis für Zahnheilkunde Dres. Fettig-Herkel	Raiffeisenstraße 1	Bad Rappenau	2391	997	07264 4999	www.zahnarzt-mund.art	Mo 8:00–13:00, 15:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 13:30–16:00
+28	Dipl.-Psych. Birgit Schönfeld	Am Schafgarten 7	Bad Rappenau	2404	1000	07264 3140
+0	Dr. Matulla	Kronenstraße 4	Bad Rappenau	2391	1002	07264 5959		Mo, Di, Do, Fr 8:30–11:00, 16:00–18:00; Mi 8:30–11:00; Sa, So zu
+26	Ergoscience Walther	Babstadter Straße 11	Bad Rappenau	2401	1004		ergoscience-walther.de
+6	Augenarztpraxis Ernst Jakob	Kronenstraße 2	Bad Rappenau	2393	1004	07264 7373		Mo, Di, Do, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+5	Hautarzt Dr. Baumann	Bahnhofstraße 18	Bad Rappenau	2382	1005	07264 5318		Mo 8:30–12:00, 14:00–17:00; Di 8:30–13:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+0	Praxis Dr. Busche	Bahnhofstraße 16	Bad Rappenau	2382	1007	07264 3141		Mo 8:30–11:30, 15:00–17:00; Di, Mi 8:30–11:30; Do 8:30–11:30, 15:30–18:30; Fr 8:30–11:30; Sa, So zu
+73	Gesangschule Guy Ramon	Am Schafgarten 2	Bad Rappenau	2407	1008	07264 4817
+30	Heilpraktiker Dr. Peter Schreiber	Am Schafgarten 1	Bad Rappenau	2406	1009	07264 2300
+1	Praxis für Zahnmedizin Medic Dentist Alexander Varich	Am Schafgarten 1	Bad Rappenau	2405	1009	07264 7733
+40	DRK Ortsverein Bad Rappenau-Siegelsbach	Heinsheimer Straße 1	Bad Rappenau	2406	1015		http://ovbadrapp.drkcms.de
+1	Dr. Karrer	Fronackerstraße 10	Bad Rappenau	2442	1015	07264 6666		Mo–Mi 8:30–13:00, 14:00–17:00; Do 10:00–13:00, 14:00–19:00; Fr 8:30–14:00; Sa, So zu
+30	Heilpraktikerin Katharina Jenne	Kirchplatz 28	Bad Rappenau	2393	1027	07264 5999	http://www.jenne-praxis.de
+29	Fußpflege Ursula Hees	Raiffeisenstraße 3	Bad Rappenau	2374	1027	07264 7484
+29	Renate Maria Bischoff	Bahnhofstraße 3	Bad Rappenau	2381	1029
+25,30	CuraMed Praxis für Naturheilverfahren und Osteopathie	Kirchenstraße 2	Bad Rappenau	2400	1029	07264 3711		Mo–Fr 8:00–11:00; Mo, Do 16:00–18:00; Mi zu
+1,2	Praxis Dr. Armin Djamaseb	Raiffeisenstraße 1	Bad Rappenau	2374	1032	07264 959934	www.praxis-djamaseb.de
+1	Mund.Art Dres. Fettig-Herkel-Schittkowski	Raiffeisenstraße 1	Bad Rappenau	2374	1032	07264 4999	www.zahnarzt-mund.art	Mo 8:00–13:00, 15:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 13:30–16:00
+31	Luangkau Thaimassage	Heinsheimer Straße 39	Bad Rappenau	2405	1041	0176 55513881	www.luangkau-thaimassage.de	Mo–Fr 11:30–20:00; Sa, So zu
+24	medifit	Heinsheimer Straße 41	Bad Rappenau	2405	1046	07264 8907255	www.physiotherapie-badrappenau.de	Mo, Di, Do 8:30–12:00, 13:30–18:30; Mi, Fr 8:30–12:00, 13:30–16:00; Sa, So, Feiertag zu
+77	Volkshochschule	Heinsheimer Straße 16	Bad Rappenau	2403	1047	07264 4807	www.vhs-unterland.de/Bad%20Rappenau/vhsstelle-Bad+Rappenau	Di–Mi 9:30–12:00; Do 9:30–12:00, 17:00–19:00; Mo zu; Fr zu
+39	Kraichgauhalle	Wagnerstraße 9	Bad Rappenau	2418	1047	07264 3778
+78	Forum Fränkischer Hof	Heinsheimer Straße 16	Bad Rappenau	2402	1048			Sa–So 14:00–17:00
+73	Musikschule Unterer Neckar	Heinsheimer Straße 16	Bad Rappenau	2404	1051	07136 95440	www.musikschule-unterer-neckar.de
+72	Stadt- und Kurbücherei	Heinsheimer Straße 16	Bad Rappenau	2403	1052	07264 4169	www.badrappenau.de/stadtleben/kultur/stadt-und-kurbuecherei	Di 14:00–19:00; Mi 10:00–17:00; Do 14:00–19:00; Fr 14:00–17:00; Mo zu
+44				2426	1055
+39	Mühltalhalle	Heinsheimer Straße 65	Bad Rappenau	2418	1062	07264 1609
+22	MEDIAN Vesalius-Klinik Bad Rappenau	Salinenstraße 12		2369	1066	07264 966000	www.median-kliniken.de/de/median-vesalius-klinik-bad-rappenau/
+24	Ljuban Dragojevic	Gartenstraße 14	Bad Rappenau	2391	1066
+44				2428	1068
+73	Musikschule ConTakt	Karl-Rausch-Straße 6	Bad Rappenau	2364	1097	07264 4075	www.musikschule-contakt.de
+22	Kraichgau-Klinik	Fritz-Hagner-Promenade 15	Bad Rappenau	2408	1099	07264 8020	www.kraichgau-klinik.de
+40,37	Naturbadeteich			2391	1102
+40,37	RappSoDie	Salinenstraße 37	Bad Rappenau	2390	1104	07264 2069330	www.rappsodie.info	Mo–Sa 8:00–21:00; So, Feiertag 8:00–20:00
+0	Dr Med. Vera Thomas / Dr. Med Michael P. Thomas	Dr.-Münz-Straße 5	Bad Rappenau	2362	1114
+24	Krankengymnastik Richard Czornik	Schillerstraße 23	Bad Rappenau	2416	1122	07264 6524
+27	Stimmheilzentrum	Salinenstraße 43	Bad Rappenau	2388	1123	07246860	www.kurbadrappenau.de/kliniken/stimmheilzentrum/
+44				2396	1125
+22	Salinenklinik	Salinenstraße 43	Bad Rappenau	2390	1128	07264 825170	http://www.salinen-klinik.de
+40	Sole-Wellenfreibad			2398	1129		www.rappsodie.info/freibad/
+0	Dr. Jochen Späth	Schillerstraße 47	Bad Rappenau	2428	1133	07264 4027
+44				2435	1133
+22	Rosentrittklinik	Salinenstraße 28	Bad Rappenau	2377	1134	07264 830	www.kurbadrappenau.de/kliniken/rosentrittklinik/
+22	Sophie-Luisen-Klinik	Salinenstraße 28	Bad Rappenau	2380	1136	07264 93300	http://www.sophie-luisen-klinik.de
+44				2392	1137
+52				2418	1145
+45				2402	1146
+36	Fitnessstation			2380	1150			Immer offen
+46				2402	1151
+66	Salz- und Sole-Museum			2366	1177		www.badrappenau-tourismus.de/entdecken-erleben/sehenswertes/historische-solefoerderanlage.html	Apr–Okt Sa 15:00–17:00; Mo, Di, Mi, Do, Fr, So zu
+40	Mineralfreibad Bad Wimpfen			2434	1543		www.badwimpfen.de/buerger-bereich/veranstaltungen-aktivitaeten/schwimmen-erholung/mineralfreibad
+42	Wimpfener Tennisclub			2350	1544
+44				2435	1547
+46				2438	1549
+46	TGO-Beachsport-Anlage			2443	1687
+1		Lessingstraße 20	Bad Friedrichshall	2375	1958
+44				2369	2005
+2	Kieferorthopäde Dr. Schwaderer			2384	2006	07136 964090	www.dr-schwaderer.de	Mo–Do 8:30–12:00, 14:00–17:30; Fr 8:00–13:00
+39	Kocherwaldhalle	Hohe Straße 32	Bad Friedrichshall	2374	2011
+50				2370	2014
+39	Freizeitpark Gaudium			2373	2016
+44				2368	2020
+46				2378	2063
+40	Solefreibad			2388	2076
+42,40	TC Bad Friedrichshall	Erlenweg 12	Bad Friedrichshall	2378	2129
+33	Life Gesundheitszentrum	Seelachstraße 3/1	Bad Friedrichshall	2363	2187	07136970 290	life-gesundheitszentrum.de	Mo–Fr 9:00–22:00
+44				2359	2217
+44				2389	2230
+39	Joggingweg			2428	2281
+46	Beachvolleyball			2446	2405
+42	Tennisclub			2447	2419
+42	Tennishalle	Schillerstraße 41	Oedheim	2444	2430
+39	große Sporthalle			2416	2454
+40	Hallenbad Oedheim	Uhlandstraße 21	Oedheim	2411	2464
+74	Musikerheim			2391	2501
+57	KCO Bootshaus			2447	2589
+39	UL-Gelände Neuenstadt			2428	3166		http://www.schlosserei-froehlich.de/flugplatz
+79	Freilichtspiele Neuenstadt			2375	3307	07139 7187	www.freilichtspiele-neuenstadt.de
+39	Wellness & More	Öhringer Straße 45	Neuenstadt am Kocher	2375	3409
+57	Kanu und Bike			2376	3630
+39	Buchsbachtalhalle	Buchssteige 33	Hardthausen am Kocher	2446	3745
+44				2403	4021
+45				2403	4023
+39	Bürgerhaus	Lampoldshausener Straße 8/1	Hardthausen am Kocher	2416	4037
+56	Ponyschule Funny-Kids			2474	779
+50				2454	951
+45				2451	959
+10	Dr. Koos	Johann-Strauß-Straße 9	Bad Rappenau	2459	1091	07264 913155		Mo–Fr 9:30–11:30; Mo, Di, Do 15:30–17:30; Sa, So zu
+38,40	Golfclub Bad Rappenau	Ehrenbergstraße 25a	Bad Rappenau	2533	1231	07264 3666	www.golfclub-badrappenau.de
+39	Turnhalle Zimmerhof			2525	1237
+44				2519	1252
+45				2517	1253
+23	Hartmann	Hauptstraße 9		2452	1633	071364091		Mo 9:30–11:30, 16:00–17:30; Di, Do 9:30–11:30, 16:00–18:30; Mi, Fr 9:30–11:30
+39	Sporthalle Offenau	Bahnhofstraße 4	Offenau	2474	1646
+52				2472	1655
+44				2497	1680
+39	Deutschordenhalle	Zur Schön 41	Bad Friedrichshall	2479	1895
+68	Duttenberger Werft			2458	1953
+73	Musikschule Unterer Neckar	Kirchgasse 14	Bad Friedrichshall	2509	1979	07136 95440	musikschuleuntererneckar.de
+45				2462	4322
+44				2508	4552
+86	Bürgerhaus	Hörnlesweg 6	Zweiflingen	2530	4961
+67	Wachturm			2644	510
+55	Golfclub Bad Rappenau			2571	1180
+0	Dr. Armin Bürk	Gundelsheimer Straße 25	Bad Rappenau	2616	1502			Mo–Fr 7:30–11:00, Di 16:30–19:00; Do 16:00–18:00
+39	Josef Müller Halle	Neckarstraße 1	Bad Rappenau	2629	1528
+67	Wachturm			2682	526
+67	Wachturm			2681	561
+50				2686	786
+86	Bürgerzentrum Siegelsbach	Wagenbacher Straße 4a	Siegelsbach	2726	867	07264 91500	www.siegelsbach.de	Mo 8:30–13:00; Di 8:30–13:00, 15:00–18:00; Mi 7:00–13:00; Do 8:30–13:00, 15:00–18:00; Fr 8:30–13:00; Sa, So zu
+33	Gesundheitszentrum Logo	Gottlieb-Daimler-Straße 29	Gundelsheim	2734	1576	06269 9127	www.gesundheits-und-sportstudio-logo.de	Mo, Mi 9:00–21:30; Di, Do, Fr 9:00–12:00, 14:30–21:30; Sa 10:00–14:00; So 9:00–13:00; Feiertag zu
+33	Happy Fitness	Gottlieb-Daimler-Straße 50	Gundelsheim	2726	1588	06269 8558	www.happy-fitness.net	Mo, Mi, Do, Fr 8:30–22:00; Di 8:30–12:00, 16:00–22:00; Sa, So 9:00–16:00; Feiertag zu
+42	Tennis Club Gundelsheim			2702	1759
+28	Anjas Reittherapie	Heidelberger Straße 38	Gundelsheim	2668	1975	0171 1779028
+68	Badestelle Untergriesheim			2682	2191
+44				2654	2217
+39	Turn- und Festhalle			2656	2220
+60	KKS Hüffenhardt 1924 e.V.			2839	653		www.kks-hueffenhardt.de
+44				2824	1315
+66	Burg Guttenberg	Burgstraße 1		2804	1344		http://www.burg-guttenberg.de/de/burgmuseum/museum	März und November auf Anfrage
+64	Deutsche Greifenwarte			2802	1347	06266 388	http://www.burg-guttenberg.de/de/deutsche-greifenwarte/greifenwarte	März und November auf Anfrage
+39	SG Halle		Gundelsheim	2846	1606
+86	Jugendtreff Alte Schule	Hintere Dorfstraße 6	Gundelsheim	2790	1944
+48	Turnhalle	Untergriesheimer Straße 13	Neudenau	2782	2568
+66	DLR Forum - Faszination Raumfahrt			2827	3740		www.dlr.de/Lampoldshausen
+66	Stadtmühle	Jagsthäuser Straße 5	Forchtenberg	2807	4763
+66	Alte Schmiede			2808	4766			Nur Führungen auf Anfrage 49 79482246 oder 49 79433782
+45				2902	893
+44				2902	894
+67	Eduardshöhe			2914	1276
+45				2855	1359
+46				2855	1362
+46				2946	1460
+67	Blick auf Gundelsheim			2891	1552
+72	Siebenbürgische Bibliothek			2867	1560	06269 421510	siebenbuergen-institut.de/siebenbuergen-institut/bibliothek-archiv/siebenbuergische-bibliothek/	Di–Fr 9:00–12:00, 13:00–16:00
+66	Siebenbürgisches Museum			2869	1565	06269 90621	www.siebenbuergisches-museum.de
+1	Dres. Sipeer, Cleesattel, Putzer	Roemheldstraße 7	Gundelsheim	2877	1582	06269 4288405	http://www.zahnarzt-gundelsheim.de
+40	Terrassenfreibad Gundelsheim			2875	1596	06269 45023	www.gundelsheim.de/freizeit/schwimmbaeder.html	Mo–So 8:30–20:00
+72	Stadtbücherei			2854	1608
+87	Wanderheim Schwäbischer Albverein Gundelsheim	Calvarienberg 11	Gundelsheim	2909	1650
+63	Modellflugplatz			2902	1839
+39	Sporthalle Höchstberg mit Vereinsheim	Sonnenstraße 34	Gundelsheim	2875	2212
+23	Dr. med. Heck			2921	2704
+67	Aussichtsterasse Neudenau			2908	2711
+39	Sturmfeder-Halle			2932	2785
+38	Tischfussballzentrum TFF-Neudenau		Neudenau	2906	2826		www.tischfussball-neudenau.de
+45				2903	2829
+46				2898	2840
+46				2874	2944
+40	Freibad Neudenau			2876	2952		www.freibadfreunde-neudenau.de
+63	Modellflugplatz			2989	657
+39	Schulsporthalle			2962	1444
+23	Dr Sfinticzy			3020	1461
+1	Praxis für Zahnheilkunde Kreml	Theodor-Heuss-Straße 50	Haßmersheim	3012	1463	06266 95088
+39	Sport und Festhalle	Friedensstraße 2	Haßmersheim	3007	1465
+66	Schifffahrtsmuseum	Friedrichstraße 4a	Haßmersheim	3005	1481
+36				2993	1527
+45				3033	3097
+50				3033	3103
+86	Bürgerhaus			2971	3316
+39	Turnhalle	Schulstraße 14	Helmstadt-Bargen	3070	219
+66	Dorfmuseum Bargen	Hauptstraße 42	Helmstadt-Bargen	3052	227	06268 95130	buergerverein-bargen.jimdo.com/das-dorfmuseum/
+66	Bahnhofsmuseum			3149	4205
+86	Scheune Olnhausen 1978	Griesäcker 2	Jagsthausen	3099	4415
+40	Jagst Badeplatz Olnhausen			3112	4451
+52				3073	4686		www.sv-jagsthausen.de/tennis
+79	Burgfestspiele Jagsthausen	Schloßstraße 20	Jagsthausen	3120	4692		burgfestspiele-jagsthausen.de
+72	Gemeinde Bibliothek Jagsthausen			3097	4692			Mo, Do 16:00–18:00
+66	Friedrich-Krapf-Museum		Jagsthausen	3097	4693	07943 9101 0	http://www.limes-in-hohenlohe.de/der-limes/museen/friedrich-krapf-museum-jagsthausen.html	1. So im Monat 15:00–17:00
+28	Dr. Bernhard Möhler	Hauptstraße 7	Jagsthausen	3096	4693	07943 448389	http://www.doktor-moehler.de	Sprechstunde nach Vereinbarung
+66	Schlossmuseum Jagsthausen			3124	4693		www.jagsthausen.de/tourismus/sehenswuerdigkeiten/	Fr–So 13:30–16:00
+39	Bergwaldhalle Jagsthausen	Gartenstraße 26	Jagsthausen	3082	4706	07943 2030
+50				3075	4709
+38,60	Schützenverein Jagsthausen e. V.	Stolzenhof 5	Jagsthausen	3053	4740
+40	Bad am Waldrand	Hauptstraße 53	Haßmersheim	3198	1021	06261939991	www.hassmersheim.de/freizeit-tourismus/sport-baeder/freibad	Mo–Fr 10:00–12:00, 14:00–19:00; Sa, So, Feiertag 10:00–19:00
+44				3196	1022
+52				3189	1258
+44				3190	1260
+45				3190	1263
+87	Der Handwerkerhof e.V.		Billigheim	3202	2154		der-hwh.de
+87	DRK	Alte Ortsstraße 4	Billigheim	3247	2386
+39	Sporthalle Allfeld	Höchstberger Straße 10	Billigheim	3195	2428
+1	Zahngesundheit Jagsttal	Schlossberg 1	Möckmühl	3236	3500	06298 95677	zahngesundheit-jagsttal.de
+23	Gesundheitszentrum Möckmühl			3236	3502		www.gesundheitszentrum-moeckmuehl.de
+29	Praxis für Podologie Jenny Lehner			3213	3547		www.poco-podologie.de	Mo–Di 7:00–17:00; Mi nach Vereinbarung; Do 7:00–17:00; Fr 7:00–13:00
+31	Spa Relaxoase	Eisenbahnstraße 6	Möckmühl	3238	3566	06298 9599866	http://www.spa-relaxoase.de
+24	Physiotherapie Danz			3230	3574		physio-danz.de
+27	Logopädie und Lerntherapie			3233	3596		www.logopaedie-moeckmuehl.de
+24	Osteomed			3233	3597		osteomed-praxis.de
+0	Hausarzt Claus-Dieter Bastel	Im Haag 14	Möckmühl	3219	3597	06298 92440
+31	Kamsat Thaimassage			3229	3598	062983990183	http://kamsat-thaimassage.de
+24	Fitness- & Gesundheitsstudio			3233	3599		www.tiz-moeckmuehl.de/fitness-und-gesundheitsstudio/
+72	Mediathek Möckmühl	Seckachtorgasse 1	Möckmühl	3234	3601		www.mediathek-moeckmuehl.de
+73	Musikschule Möckmühl	Kirchplatz 6	Möckmühl	3229	3608		musikschule-moeckmuehl.de
+66	Heimatmuseum			3229	3610
+79	Knurps Puppentheater			3231	3610	06298 95420	www.knurps-puppentheater.de
+7	Dr. med Kunick			3224	3614	0629895544
+23	MVZ Im Städle			3225	3615	06298 1215	www.hausarzt-moeckmuehl.de
+1	Zahnarztpraxis Mockmühl			3225	3616	06298 5770	zahnarzt-dimitrov.de	Mo, Do 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+29	Praxis für Fachfusspflege Petra Stern			3211	3626		fachfusspflege-stern.de	Mo 8:00–13:00; Do 8:00–13:00, 14:30–18:30; Fr 8:00–13:00
+33	dynamik sports	Daimlerstraße 3	Möckmühl	3198	3643		www.dynamiksports.de
+46				3241	3655
+42	Tennishalle	Züttlinger Straße 3/1	Möckmühl	3244	3678		tennishalle-moeckmuehl.de
+40	Schwimmhalle	Johann-Sebastian-Bach-Straße 5/1	Möckmühl	3236	3684	06298 2320	www.moeckmuehl.de/kultur-freizeit/hallenbad	Mi 6:00–8:00, 14:00–21:00; Do 14:00–21:00; Fr 14:00–21:00; Sa, So 9:00–18:00; Feiertag zu
+44				3246	3690
+36				3242	3696
+40,68	Naturbadestelle			3171	3774
+39	Marco Dorsch Offroad Training			3247	4154	0170 7384915
+0	Dr. Lydia Albach			3171	4199	06298 2188	arztpraxis-albach.de
+39	Wilhelm-Frey-Kulturhalle	Heilbronner Straße 1	Widdern	3163	4227
+44				3163	4229
+87	Vereinszentrum			3163	4232
+46				3163	4242
+30	Naturheilpraxis Nicole Lingner	Im Bannholz 2	Jagsthausen	3197	4639	0173 3575010	www.naturheilpraxis-lingner.de
+67	Startrampe für Hängegleiter			3340	917
+67	Guckstein			3275	1182
+33	Personaltraining			3338	1216	01701851751	http://www.md-martindietz.de
+38,42	Tennisclub Neckarzimmern, Vereinsheim	Lärchenweg 11	Neckarzimmern	3255	1380
+46				3252	1474
+60	KKS Allfeld	Schützenstraße 11	Billigheim	3270	2466
+26	Casa Therapeutica			3269	3564		casa-therapeutica.de
+67	Storchenturm			3328	4977
+67	Elzmündungsraum			3368	948
+53	Rock N´Bowl		Obrigheim	3432	972
+46				3425	973
+50				3447	1008
+36				3447	1034
+3	Dr. med. Bernd Schröder von Winkler	Martin-Luther-Straße 12	Mosbach	3414	1042	06261 60275
+66	KZ Gedenkstätte			3415	1107	06261 670653	www.kz-denk-neckarelz.de	So 14:00–17:00; sowie nach Vereinbarung
+44				3420	1127
+33	Body-Talk	Zum Stadion 18		3436	1131
+44				3418	1141
+39	SpVgg Neckarelz e.V.			3436	1149		spvgg-neckarelz.de
+45				3437	1182
+0	Dr. Andreas Steinfeld	Zwingenburgstraße 21	Mosbach	3368	1185	06261 2490
+0	S1 Medical Room	Pfalzgraf-Otto-Straße 50	Mosbach	3412	1253			Mo–Sa 8:00–19:00
+1	Zahnarztpraxis Dr. Martin & Dr. Martin	Eichenweg 4	Mosbach	3375	1255
+33	Clever fit			3420	1276
+33	Rehasport Muskelkater	Alte Neckarelzer Straße 16a		3447	1286
+33	Lady-Fitness-Kette	Pfalzgraf-Otto-Straße 42		3434	1306
+30	Heilpraktikerin Martina Reiner	Längstalstraße 5	Möckmühl	3412	3155		feuererdesein.de
+66	Wachthaus am Limes			3425	4657		wachthausamlimes.jimdo.com	Apr–Okt: 1. So im Monat 14:00–16:30
+67	Mörtelsteiner Kalkofen			3523	481
+38,42	Tennisclub Schwarz-Gold Obrigheim e.V.	Pappelweg 13	Obrigheim	3498	902
+38	Sportheim S.V. Obrigheim			3489	991
+39	Pattberghalle		Mosbach	3456	1029
+46				3461	1029
+39	Sportanlage Pattberg Schulzentrum			3463	1036
+0	Hausarztpraxis Diedesheim	Alte Brückenstraße 1c	Mosbach	3489	1040	06261 916855	www.hausarztpraxis-diedesheim.de
+44				3456	1043
+80	kinostar Mosbach		Mosbach	3452	1060	06261 670670	www.kinostar.com
+23	Gemeinschaftspraxis Dr. Sybille Haase und Dr. Gunther Leibfried	Bahnhofstraße 1a	Mosbach	3454	1063	06261 91860
+67	Pavilion		Mosbach	3490	1261
+38,82	Mosbacher SC von 1931			3466	1271		www.mosbacher-schachclub.de
+40	Hallenbad Mosbach	Jean-de-la-Fontaine-Straße 10	Mosbach	3468	1291
+23	Dr. med. Rainer Schöchlin	Nüstenbacher Straße 12	Mosbach	3512	1309
+33	Impulz Fitnessstudio	Hammerweg 4		3496	1310
+46				3480	1313
+40	Spaßbad FaMos			3483	1319		www.swm-online.de/freizeitbaeder-in-mosbach/freibad-famos/
+87	Krypto-Club			3480	1374
+33	Smilefit Workout			3497	1389			Immer offen
+13,19,8	majolikamed			3508	1401		majolikamed.de
+33	Smilefit			3502	1402
+6	Augenzentrum Dr. Berret MVZ GmbH	Eisenbahnstraße 10	Mosbach	3517	1426	06261 91 77 00	mein-augenarzt.de/standorte/mosbach-eisenbahnstrasse
+73	Musikschule Mosbach e.V.	Bleichstraße 1	Mosbach	3524	1431
+27	Praxis für Logopädie Regina Stapf			3497	1435	06261 93 99 94	xn--logopdie-stapf-9hb.de
+24	Praxis Spohrer Centro Vital			3521	1442		www.rehazentrum-spohrer.de
+6	Augenzentrum Dr. Berret MVZ GmbH, Standort Mosbach Gartenweg	Gartenweg 5	Mosbach	3527	1444	06261 17 89 0	mein-augenarzt.de/standorte/mosbach-gartenweg	Mo, Di, Do 7:00–12:00, Mi, Fr 7:00–13:00, Mo, Di 13:00–16:30, Do 13:00–16:00
+77	Volkshochschule Mosbach			3512	1444	06261 918660 0	www.vhs-mosbach.de
+1	Zahnzentrum Mosbach	An der Bachmühle 8	Mosbach	3537	1445
+4	Praxis für Kinder und Jugendliche			3537	1446
+86	KosMOS - Studierendentreff der DHBW Mosbach			3522	1448
+72	Mediathek Mosbach			3534	1449		www.mosbach.de/Mediathek.html	Di 10:00–18:00; Mi 14:00–18:00; Do 10:00–19:00; Fr 14:00–18:00; Sa 10:00–13:00
+74	Musikverein Mosbach e.V.	Hauptstraße 22	Mosbach	3511	1449		www.mv-mosbach.de	Fr 19:30–22:00
+14	Diabeteszentrum Neckar-Odenwald			3522	1452
+1	Praxis für Oralchirurgie und Implantologie	Gartenweg 32	Mosbach	3534	1453			Mo–Do 8:00–17:00; Fr 8:00–16:00
+78	Kunstverein Neckar-Odenwald			3549	1455
+1	Christin Fraschka		Mosbach	3538	1456	0626117100	dr-fraschka.de	Mo 9:00–16:00; Di 9:00–12:00, 14:00–18:00; Mi 9:00–12:30; Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:30
+10	Udo Bergler (Internist)	Gartenweg 11	Mosbach	3541	1457			Mo–Fr 9:00–11:00, Mo, Di, Do 15:00–17:00
+0	Paul Kalmbach			3539	1459
+66	Stadtmuseum	Hospitalgasse 4	Mosbach	3533	1459
+3	Nese T. Baskaya			3539	1459
+31	Srithong Thaimassage & Wellness			3533	1463			Mo–Fr 9:30–18:00; Sa 9:30–15:00
+0	Marcus Eckert			3530	1466			Mo 9:00–12:00, 14:00–16:00; Di, Do 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00
+5	Lisa Beckenbach, Philipp Amann			3530	1466			Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 13:00–16:00; Do 8:00–12:00, 14:00–19:00
+3	Beate Vogt-Weber			3537	1467			Mo, Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 14:00–18:00
+5	Dr. med. Peter Wolf			3540	1467
+17	Urologische Praxis Dr. med. Klaus Ludwig			3540	1468
+26	Therapiepraxis Gabriele König			3536	1468
+11	Gemeinschaftspraxis Dres. med. Haney /Gehrig / Loges			3537	1469		www.kardiologiemosbach.de
+7	HNO Zwillinge			3542	1469
+31	Orchidee Massage			3513	1470	017624275731	www.orchidee-tcm-massage.de
+0	Juri Roos			3537	1475
+31	Traditionelle Thailändische Massage			3546	1479
+16,28	Mosbacher Praxisgemeinschaft für Psychiatrie und Psychotherapie			3529	1479
+26	Simpathicus			3526	1482		http://www.sympathicus-feldenkrais.de
+3	Michael Bucur			3526	1482
+86	Mehrgenerationenhaus Mosbach e.V.			3528	1484
+86	Jugendhaus Mosbach			3533	1485
+36				3543	1509
+39	Sporthalle Sulzbach		Billigheim	3540	2170
+0	Hausarztpraxis Sulzbach	Hauptstraße 64		3495	2213	06265 9277677	hausarztpraxis-sulzbach.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo 16:00–19:00, Di–Do 15:00–18:00
+45				3504	2529
+24	Dingeldein			3528	2564		www.gesundheitszentrum-dingeldein.de
+1	Zahnarztpraxis Dres. Köszeghy			3474	2576	06265 9285817	www.xn--besser-lcheln-ifb.de	Mo 8:00–12:00, 13:00–18:00, Di 12:00–19:00, Do 8:00–12:00, 13:00–16:00; Mi, Fr–So, Feiertag zu
+66	Heimatmuseum und Alte Schmiede	Talstraße 49	Widdern	3458	4399
+46				3643	238
+67	Schoene Aussicht			3643	365
+40	Fortuna Camping am Neckar, Schwimmbad			3649	582
+38	SV Mörtelstein 1960			3638	622
+39	Neckarhalle	Am Park 10	Obrigheim	3557	954
+36				3650	1357
+50				3572	1456
+20	Gemeinschaftspraxis für Radiologie	Amthausstraße 10	Mosbach	3570	1468
+46				3586	1470
+87	Kleintierzuchtverein Mosbach e.v.			3619	1485
+24	Bernauer-Wutsch			3595	1486
+4	Dr. Susanne Herberg	Odenwaldstraße 27	Mosbach	3594	1487	06261 14666		Mo, Di, Fr 9:00–11:00, 15:00–17:00; Mi, Do 9:00–11:00
+52				3614	1490
+23	Ärztlicher Bereitschaftsdienst	Sulzbacher Straße 17	Mosbach	3574	1504	06261 19292		Sa–So, Mi 0:00–24:00; Mo–Fr 0:00–7:00, 19:00–24:00, Mi 14:00–24:00
+38	FV 1919 Mosbach e.V.			3629	1508
+72	Bibliothek DHBW Mosbach			3560	1518
+22	Diakonie-Klinik Mosbach			3621	1522
+22	Zentrum für Psychische Gesundheit Neckar-Odenwald (ZfpG)	Knopfweg 1	Mosbach	3559	1532
+22	Neckar-Odenwald Kliniken Mosbach	Knopfweg 1	Mosbach	3557	1533
+38,41	Sportheim TSV		Billigheim	3570	2608
+38,60	Schützenverein Oberkessach 1960 e.V.			3576	4752
+56	Reiterhof Elisabeth Wonka			3599	4778
+30	Myofasziale Behandlung			3650	4904
+36				3709	729
+86	Bürgersaal			3720	838
+38,42	Tennisclub Waldstadt e.V.	Solbergallee 77	Mosbach	3737	1335
+44				3701	1339
+36				3705	1341
+23	Dr. Zajgla	Solbergallee 20	Mosbach	3710	1351
+50,45	Skateanlage Fichtestraße			3658	1357
+39	Turnhalle		Mosbach	3661	1572
+67	Kalkofen			3677	1748
+38	SVK Vereinsheim	Gottfried-Keller-Straße 13	Billigheim	3697	2622
+23	Arztpraxis Annette Beermann	Baumgartenstraße 6	Roigheim	3655	3419	06298 9377376
+67	Platz der lichten Eiche			3697	3799
+35	Shinki-Dojo	Obere Sonnenhalde 28	Schöntal	3695	4821		www.shinkiryu.de/shinkiryu/Oberkessach/
+0	Speck | Maier-Flaign | Senghaas			3653	4889	07943 666	bieringen.hausarzt-hohenlohe.de
+67	Kirchenblick			3839	308
+67	Aussichtspunkt "Linde"			3771	371
+67	Binauer Höhe			3763	842
+66	Museum am Odenwaldlimes	Mosbacher Straße 7	Elztal	3774	1680	06261 5706		Apr–Okt: So 14:00–16:00; sowie nach Vereinbarung
+44				3757	1711
+44				3812	3301
+85	Hundesportverein			3801	3565
+87	Kleintierzuchtverein C596 Adelsheim-Osterburken	Bahnhofstraße 21	Adelsheim	3789	3787
+53	Sportkegelclub Sennfeld 1957			3800	3814
+66	Heimatmuseum Sennfeld	Hauptstraße 43		3804	3851		www.gedenkstaetten-bw.de/gst/adelsheim-sennfeld
+45				3832	3879
+45				3807	3932
+1	Dr. Ferdinand Fritsch	Auf der Wacht 3	Neunkirchen	3872	33
+23	Dr.med. Matthias Vogel	Wilhelmstraße 6	Neunkirchen	3870	76
+45				3950	85
+66	Heimatmuseum			3887	103
+39	Turnhalle Minneburgschule		Neckargerach	3913	706
+87	Kleintierzuchtverein Elzbachperle	Krähenwald 4	Elztal	3896	1840
+39	Elzbergstadion			3905	1863
+38	FV 2015 Elztal	Krähenwald 1	Elztal	3910	1867		www.fvelztal.de
+26	Praxis für Ergotherapie			3861	1868
+1	mundwerkstatt			3898	1898		www.mundwerkstatt.de
+39	MSC Schefflenz			3934	2525
+40	Freibad Unterschefflenz			3893	2681		www.schefflenz.de/de/freizeit-kultur/sporteinrichtungen/baeder
+38,63	Modellflugplatz FMSC Bauland			3858	4157		http://fmsc-bauland.de
+56	Pferdepension Schmidt			3909	4363		pferdepension-hergenstadt.de
+60	Schützenhaus			3979	79
+52	Bouleplatz Boulefreund Neckargerach			4032	646
+38	SV Neckargerach Vereinsheim	Hauptstraße 2	Neckargerach	4003	666
+57	Odenwald river camp			3964	697		www.kanu-bike.de
+52				3995	700
+77	VHS und Buecherei			3998	724
+66	Fremdenverkehrsverein			3998	726
+86	Jugendtreff			3998	726
+87	DRK Ortsgruppe Neckargerach	Bahnhofstraße 32	Neckargerach	3971	743
+23	Herr Rainer Sigmund	Gickelfelsen 1	Neckargerach	3982	763	06263 1542
+39	Sporthalle	Ringstraße 59	Mosbach	4001	1465
+39	Schefflenzhalle	Eichenstraße 1	Schefflenz	3961	2741
+46				4028	3787
+72	Stadtbücherei			4028	3905	06291 6200 39	www.adelsheim.de/stadtbuecherei.html	Di 10:00–14:00, Do 15:00–19:00, Sa 10:00–12:00
+36				4019	3905
+24	Physiotherapie im Zentrum			4025	3907
+86	Kulturzentrum			4021	3907
+1	KaratSmiles			4020	3922
+30	Naturheilpraxis Martina Wölfl			4007	3923	06291 415453	www.naturheilpraxis-woelfl.de	Nach Vereinbarung
+66	Bauländer Heimatmuseum			4032	3923
+0	Bauland-Praxis	Untere Austraße 26	Adelsheim	3985	3931	06291 7788		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–19:00
+86	JUZ Jugendhaus Adelsheim	Am Bahnhof 2		4032	3949		www.facebook.com/profile.php?id=100064860841451
+55	Golfclub Kaiserhöhe	Im Laber 4a	Ravenstein	3957	4799	06297 399	www.golfclub-kaiserhoehe.de	Di–Fr 11:00–15:00
+38	Vereinsheim TC Neckar			4104	458
+52				4110	1739
+0	Arztpraxis Ruben Ehret			4115	2801	06293 9289730	arztpraxis-ehret.de
+67	Aussichtspunkt Wasserturm			4133	2864
+75	ADTV Tanzschule Boger	Mühläcker 1	Adelsheim	4066	3697		www.tanzschule-boger.de
+24	Krankengymnastik Jordan			4083	3873	06291 647729	http://www.kg-jordan.de	Mo–Sa 7:30–12:00, Mo–Fr 13:00–19:30; So, Feiertag zu
+46				4089	3909
+52				4081	3930
+38	TC Schwarz-Weiß Adelsheim	Obere Eckenbergstraße 3	Adelsheim	4086	3937
+44				4085	3943
+44				4061	4003
+40	Freischwimmbad Adelsheim			4054	4040			9:00–20:00
+65	Adventon Histotainment-Park		Osterburken	4102	4559	06291 647910	www.mittelalterpark.de	Apr - Okt So, Feiertag 11:00–18:00
+34,33	Yogazentrum Krösselbach	Krösselbachweg 2	Eberbach	4180	1		yogazentrum-kroesselbach.de
+60	SSV Lindach 1926			4191	47
+33	Panorama Fitness			4248	2442	06293 9289920	panorama-fitness.com	Mo–Sa 7:30–21:30
+66	Literatur-Museum Augusta Bender	Kirchweg 1	Schefflenz	4160	2811	06293 79231	literatur-museum-augusta-bender.de	März–Nov: So 14:00–17:00
+0	Dr. med. Werner Michel			4158	2857
+67	Nachbildung Limes-Wachturm			4196	4333
+56	Pferdehof Karle	Alte Römerstraße 5	Osterburken	4166	4347	06291 7585	www.pferdehof-karle.de
+60	Schiesskino Rudolph	Industriepark 108	Osterburken	4240	4492	06291 6199930	schiesskino-rudolph.de/schiesskino-rudolp/	Nach Vereinbarung
+38	Vereinsheim SV Schollbronn			4318	617
+40	Kneippanlage Fahrenbach			4316	1392
+24	Praxis Jovan Physiotherapie	Hauptstraße 9	Fahrenbach	4288	1507
+23	Schwing	Hauptstraße 52	Fahrenbach	4336	1521	06267 259	arztpraxis-schwing.de	Mo, Fr 8:00–14:00; Di, Mi, Do 8:00–13:00; Di 16:00–19:00
+44				4307	1531
+86	Bürgerzentrum am Limes	Ostring 6	Fahrenbach	4306	1538
+1	Kolb	Im Feldbrunnen 21	Fahrenbach	4324	1551
+28	Mareike Senk	Panoramablick 11	Elztal	4264	2053	06267 9296398
+30	Energiemedizin Regina Feil			4254	2379		energiemedizin.regina-feil.de
+38,42	TC Schwarz-Weiß Rittersbach			4262	2406		tc-rittersbach.de
+24	Physiotherapie Denis Sommer			4250	2443	062936339803	sommer-physiotherapie.de
+45				4294	3712
+52				4295	3716
+86	Dorftreff Am Lindenbaum			4320	3729
+44				4289	4023
+86	Bauwagen Hemsbach e. V.			4290	4024
+36				4267	4051
+38,42	TC Rot-Weiß Osterburken	Hemsbacher Straße 31	Osterburken	4305	4128	06291 8184	www.tc-osterburken.de
+46				4329	4131
+39	Sporthalle	Hemsbacher Straße 28	Osterburken	4322	4135
+79	Arena			4326	4145
+24	Reha-Fit Bauland	Güterhallenstraße 2	Osterburken	4272	4201	06291 415015	www.reha-fit-bauland.de	Mo–Do 8:30–21:00, Fr 8:30–20:00, Sa 13:00–16:00; So zu
+37	Reha-Fit Sauna			4272	4201			Nur mit online Terminbuchung
+33	Fitness Life	Bahnhofstraße 9	Osterburken	4295	4210	06291 9716	fitnesslife-osterburken.de	Immer offen
+86	Raum für Kreativität			4297	4215		www.facebook.com/Malraum777/	Mi 14:00–17:00
+1	Zahnzentrum Osterburken	Bahnhofstraße 26	Osterburken	4301	4215	06291 9811	zahnzentrum-osterburken.de	Mo–Fr 8:00–13:00, Mo, Di, Do, Fr 13:00–18:00; Sa, So, Feiertag zu
+0	Hausarztpraxis Osterburken			4277	4217	0629162240	www.hausarztpraxis-osterburken.de	Mo–Fr 9:00–12:00, Mo, Fr 15:00–18:00, Di, Do 17:00–19:00
+1	Praxis Häußler			4276	4218	06291 1200	zahnarzt-haeussler.de	Mo–Do 8:00–20:00, Fr 8:00–15:00
+33	Lady Fitness			4305	4226	06291 6487502	ladyfitnesskette.de/osterburken-2/	Mo–Fr 9:00–21:30; Sa, So, Feiertag 9:00–14:00
+72	Provisorische Kinder- und Jugendbibliothek			4308	4248		www.osterburken.de/buerger-werkstatt/mediathek	Sa 10:30–12:00
+86	Mehrgenerationentreff			4308	4249
+29	Ellie Fußpflege			4305	4253	0171 1887141
+1	Dr. Nafz Zahnärzte			4299	4255	06291 9937	www.zahnarztpraxis-drnafz.de	Mo, Mi 8:00–12:00; Di, Do 8:00–13:30; Fr 8:00–12:00; Sa, So, Feiertag zu
+66	Römermuseum Osterburken	Römerstraße 4	Osterburken	4295	4256	06291 415266	www.historischer-verein-bauland.de/roemermuseum-osterburken/	Di–So, Feiertag 10:00–17:00; März letzter So im Monat-Okt letzter So im Monat Di–So, Feiertag 10:00–18:00
+1	Zahnarztpraxis Sarah Heller			4304	4260	06291 9480	www.zahnarztpraxis-osterburken.de	Mo, Mi, Do 8:00–19:00; Di 8:00–20:00; Fr 8:00–12:00; Fr 14:00–18:00
+0,10	Internistische Hausarztpraxis Klein	Kellereistraße 12	Osterburken	4298	4264	06291 62512 0	www.internistin-klein.de	Mo–Fr 8:00–12:00 Offene Sprechstunde, Mo–Fr 7:00–15:30 nach Vereinbarung
+39	Kirnau-Stadion			4334	4278
+24	Krankengymnastik Christine Weber			4317	4278	06291 41 6934	www.kgzentrum.de	Mo–Fr 8:00–12:00, 14:00–18:00
+87	Gruppenraum KjG Osterburken			4307	4278		osterburken.kjg.de	Mi 16:00–17:30
+73	Bauland			4314	4280	06921 625250
+38,41,48	SV 1919 Osterburken e.V.			4339	4288		svosterburken.de
+72	Mediathek Osterburken	Galgensteige 13	Osterburken	4308	4309		bibliotheken.komm.one/osterburken
+86	Behinderten-Begegnungsstätte Osterburken (BBO)	Boschstraße 1	Osterburken	4313	4389
+38	SV Dielbach	Zwingenberger Straße 2	Waldbrunn	4397	564		http://www.svdielbach.de
+60	Schützenhaus Dielbach			4387	578
+38	SSV Dielbach 1925			4384	580		www.ssv-dielbach.de
+30	Naturheilpraxis & Life Balance			4404	2923	0170 4752291	http://naturheilpraxis-lifebalance.de	Termine nach Vereinbarung
+84	Sportanglerverein Seckach e.V.			4443	3209
+24	Karin Holzschuh	Hintere Gasse 4a	Seckach	4441	3338
+24,31	Praxis für Massage und Krankengymnastik Jürgen Hoffert			4434	3351
+24	Physiowelt Petra Ühlein			4435	3360	06292 92886 17	physio-welt.de
+0	Dr. med. Eddy Yamile Ruiz Gonzales	Bahnhofstraße 10	Seckach	4410	3386	06292 7200		Mo–Fr 8:00–11:00, Mo, Do 16:00–18:00
+50	Skateranlage			4427	3540
+24	Ines & Locke			4385	3579	01522 6351311	www.ines-physio.de
+39	Fallschirmsportzentrum Southsidebase	Tannenbuckel 1	Osterburken	4449	3610	06292 9277230	www.southsidebase.de	März–Okt: Fr ab 14:00; Sa, So, Feiertag ab 9:00
+56	Reitbetrieb Gamerdinger			4431	4763		www.reitbetriebgamerdinger.com
+86	Bürgerhaus Bronnacker	Ortsstraße 9	Rosenberg	4444	4835
+67	Teufelskanzel			4473	44
+60	Schützenverein Weisbach			4497	955
+52				4522	1814
+54	Minigolf Krumbach			4523	1817		www.minigolf-krumbach.de
+39	Mehrzweckhalle Krumbach			4510	1844
+87	Vereinsheim Heidersbach Hällele	Bundesstraße 2	Limbach	4526	2471
+87	Freiwillige Feuerwehr Heidersbach - Mannschaftsraum	Bundesstraße 8	Limbach	4531	2473
+38	TC Großeicholzheim			4476	2908
+56	Pferdehof Werner Majer			4472	3101
+19	Parkklinik	Hagenmühle	Seckach	4456	3171	06293 92050	www.hagenmuehle.de	Di–Sa 9:00–12:00; Di–Fr 14:00–17:00; nach Vereinbarung
+40	Hallenbad	Schulstraße 3	Seckach	4462	3330
+38,42	TC Seckach			4475	3335
+38	SV Seckach			4462	3352
+29	Fußpflege Angelina Hauser			4473	3359
+38,42	Tennisclub Schlierstadt 1979	Seckacher Straße 45	Osterburken	4495	3601		www.tc-schlierstadt.de
+38	SV Schlierstadt 1921	In den Weinbergen 84	Osterburken	4497	3620		http://www.sv-schlierstadt.de
+30,25	Katrin Schwebler			4522	3680	01628208959
+60	Schützenhaus Osterburken	Bofsheimer Straße	Osterburken	4453	4299
+39	Schießanlage Kreisjägervereinigung BCH und MOS			4460	4307		http://schiessanlage-osterburken.de
+38,60	KK Schützenverein Osterburken			4455	4307		http://www.kks-osterburken.de
+39	Sportgelände Rosenberg			4543	4692
+39	Sporthalle	Steinbübel 3	Rosenberg	4546	4701
+86	Bürgersaal	Rathausstraße 24	Waldbrunn	4648	536
+50				4565	600
+40	Katzenbuckel-Therme	Zu den Kuranlagen 18	Waldbrunn	4590	663			Di–Fr 10:00–20:00; Sa, So 9:00–20:00; Feiertag 10:00–20:00 offen
+56	Reitclub Hoher Odenwald e.V.			4600	733
+39	Fit & Fun	Alte Mühle 1	Limbach	4574	1770
+25	Dr. med. Gabriele Berger-Seeliger & Gert Dorschner	Johann-Strauß-Straße 6	Limbach	4588	2057	0628795220	vitalarztpraxis.de
+0	Hausarztpraxis Dr. Iannello	Lindenweg 10	Limbach	4628	2070	06287 95600	praxis-iannello.de
+24	Baarends Physiotherapie	Im Klingenfeld 7	Limbach	4576	2074
+72	Katholische Öffentliche Bücherei			4608	2118	062879289844
+1	Blatz	Friedhofweg 10	Limbach	4626	2137
+32	Andrea Gottschalk			4551	3652	06292 927977
+86	Beatschuppe Schlierschd			4569	3661
+24	Physiotherapie Steffen Röpke			4560	4749	06295 929394	www.sr-physio.de	Mo–Do 8:30–20:00, Fr 8:30–18:00
+67	Aussichtsturm Katzenbuckel			4709	416
+87	Forschungskreis für Geobiologie Dr. Hartmann			4660	575		geobiologie.de
+67	Mülbener See			4653	1141
+46				4696	1314
+66	Dorfmuseum	Hauptstraße 35	Limbach	4724	1458
+52				4667	2349
+44				4669	2352
+39	Sporthalle & Vereinsheim SV Waldhausen	Landstraße 1		4723	2548
+38,42	Vereinsheim TC	Hauptstraße 58a	Buchen (Odenwald)	4701	3167
+38	TC Bödigheim			4702	3171
+38,41	Vereinsheim FC	Hauptstraße 56	Buchen (Odenwald)	4714	3171
+40	Kleinschwimmhalle Bofsheim			4715	4131			Mi 18:00–21:00, Sa 14:00–17:00
+45				4719	4134
+44				4691	4135
+36				4718	4138
+45				4839	621
+53	Bowlingbahn			4840	622
+85	Verein für Deutsche Schäferhunde OG Buchen-Bödigheim	Am Römer 42	Buchen (Odenwald)	4833	3039
+44				4833	3049
+0	.corpus	Waldblick 3	Buchen (Odenwald)	4762	3110			Mo 8:30–11:00; Di 16:30–19:00; Mi 8:30–11:00; Do 16:30–19:00; Fr 8:30–11:00
+35	Kampfschule Pitt			4803	3143		www.kampfkunstschule-pitt.de
+86	Jugendzentrum Bödigheim	Schloßstraße 3	Buchen (Odenwald)	4779	3161
+52				4760	3171
+22	Gesundheitszentrum An der Höhle	Höhlenweg 8	Buchen (Odenwald)	4811	3505		www.mutter-vater-kind-kur.de
+28	Praxis für Psychotherapie Magdalena Haefner			4762	3649	06292 928942	www.psychotherapie-haefner.de
+64	Streicheltierpark Eberstadt			4754	3660		diegrammlichs.de/service/tierpark
+46				4798	3673
+39	Sporthalle Eberstadt	Dorfstraße 51	Buchen (Odenwald)	4797	3674
+24	Physio by Alex	Dorfstraße 31	Buchen (Odenwald)	4786	3690	06292 9274646	www.physio-by-alex.de
+46				4772	4158
+85	Hundesportverein Bauland			4792	4637		www.hsvb-rosenberg.de
+85	Verein für Deutsche Schäferhunde Ortsgruppe Eberbach e.V.	Im Ittertal 1		4882	274	06271 71717	svog-eberbach.de	Sa 14:00–18:00; Mi 16:00–18:00
+67	Laudenberger Senke			4906	2126
+67	Elztalblick			4889	2398
+24	Physiotherapie im Zentrum Patricia Obradović	Talweg 3/1	Buchen (Odenwald)	4947	3979	06281 9020115	http://www.physio-obradovic.de
+30,24	PhysioDogs			4865	4557	06295 9299762	www.physiodogs-birtekapps.de
+0	Dr. med. Ponik	Vorstadt 18	Rosenberg	4879	4598	06295 8503000	hausarztpraxis-ponik.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+44				4970	432

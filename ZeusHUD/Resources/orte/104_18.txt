@@ -1,0 +1,1047 @@
+39	Alte Sporthalle	Brede-Ring 45	Dörentrup	38	645
+67	Windmühlenstumpf			48	1459
+67	Schellenturm			26	2766
+86	Familienzentrum "Abakus"	Pferdekamp 6	Dörentrup	146	159
+38,60	Schützenhaus Grohnde			143	4009
+45				153	4165
+24	Physiotherapeut Feldenkrais			180	4173
+66	Heimatstube			161	4476	05157 263
+44				301	287
+46				299	1211
+40	Freibad Alverdissen			296	1216
+39	Mehrzweckhalle Alverdissen	Herrengarten 4	Barntrup	300	1225
+38	Vereinsheim VTSV Hämelschenburg	Steiniger Weg 7	Emmerthal	339	3408
+38,60	Schützenverein Kirchohsen von 1848 e.V			305	3608
+67	An den Klippen			319	4295
+30	Naturheilpraxis Jührs	Puhlstraße 9	Emmerthal	330	4316
+67	Ilseberg			280	4381
+66	Museum für Landtechnik und Landarbeit			290	4571		www.museum-landtechnik.de	Apr–Okt: Sa 14:00–17:00; Apr–Okt: So 10:00–17:00; In niedersächsischen Sommerferien zusätzlich Mi–Fr 13:00–16:30
+0	Dr. med. Heike Hörning	Torstraße 1		327	4586
+0	Dr. A. Liebner	Auf dem Klink 11	Emmerthal	307	4644
+24	Physio Therapie Haneke	Hauptstraße 18	Dörentrup	398	32
+0,10	Arztpraxis	Poststraße 9	Dörentrup	356	61
+45				383	65
+40	Freibad Dörentrup			375	79
+33	Physio-Pro Vital			442	3888
+39	SC Börry	Am Sportplatz 1		355	4657		www.sc-boerry.de
+67	Kinderknapp 325 m ü. NN			522	1107
+56	Reit- und Fahrverein "St. Georg" 1949 e.V.	Reinerbecker Stra0e 31a	Aerzen	455	2409		reitvereinaerzen.de
+1	Zahnarztpraxis Natalija Jakovenko			476	2599	05154 7099953	www.zahnarzt-jakovenko.de
+23	Praxis Pöhlenstraße	Pöhlenstraße 22	Aerzen	484	2603
+39	twinfit			508	2606
+33	CITY GYM			456	2621		citygym-fitness.de/aerzen/
+39	Kreissporthalle	Burgstraße 3	Aerzen	496	2626
+42	Tennisclub Aerzen e.V.	Königsförder Straße 48	Aerzen	526	2632
+39	Hummetalsporthalle			515	2642
+40	Hallenbad Aerzen			520	2648
+40	Freibad Aerzen			528	2659			Zu zur Zeit UMBAU
+38	TSG Emmerthal	Am Stadion 2		528	3786
+39	Bezirkssportanlage			526	3794
+79	Kultur(n)halle	Neue Straße 29	Emmerthal	455	3866		www.kultur-emmerthal.de
+40	Schwimmbad "VithalBad Emmerthal"	Berliner Straße 21	Emmerthal	468	3900	05155 69240	www.emmerthal.de
+52				573	535
+45				571	537
+44				572	541
+60	Schützengesellschaft Bösingfeld e.V. 1722			608	1440		www.schuetzen-boesingfeld.de
+67	Hohe Asch	Hohe Asch 1a	Extertal	554	1476
+39	Spiel- und Sportverein e.V. Königsförde 1962	Beberstraße 7	Aerzen	645	2734
+23	Praxis im Weserbogen			633	3750		www.praxis-im-weserbogen.de
+72	Dorfbücherei	Degenerstraße 1	Hameln	647	3771			Fr 15:00–17:00
+46				656	1170
+40	Freibad Bösingfeld			654	1174		http://www.xn--freibad-bsingfeld-7zb.de/Home
+23	Prakt. Arzt			679	1225
+72	Marketing Extertal			683	1244
+23	Prakt. Arzt	Ranner Trift 3	Extertal	690	1252
+38	TSV Bösingfeld e.V.	Mittelstraße 34	Extertal	680	1270	05262 1790	tsv-boesingfeld.de
+72	Gemeindebücherei			678	1271
+1		Mozartstraße 1	Extertal	653	1274
+52	Boulplatz			734	2277
+55	Hamelner Golfclub			712	2423
+55	Hamelner Golfclub			659	2567
+52				675	2714
+46				742	3350
+66	Fleischer-Museum	Silberschlag 9	Hameln	660	3725	05151 22228	www.knabberstangen.com/Fleischermuseum
+23	Wassmann	Lange Straße 13		655	3734			Mo–Fr 6:30–11:00, Mo, Di, Do 16:00–19:00
+87	Verein für Heimatpflege und Grenzbeziehung, Tundrium			655	3776		www.tundirum.de
+66	Dorfmuseum Tündern	Lange Straße 29a		655	3777
+42	TC Westend Hameln e.V.	Hohe Linden 32	Hameln	758	3335		www.tc-westend-hameln.de
+41	TSV Klein Berkel-Wangelist e. V.	Hohe Linden 25	Hameln	751	3357		www.tsv-kleinberkel-wangelist.de
+50				762	3362
+33	Clever fit	Böcklerstraße 4	Hameln	836	3427	05151 9629360	www.clever-fit.com/de/fitnessstudio/hameln/	Mo–Fr 6:00–22:00; Sa–So 9:00–20:00
+39	Sporthalle Grundschule Klein Berkel		Hameln	778	3460
+62	Lasertag Hameln	Nienstedter Weg 5		845	3537		www.lasertag-hameln.de	Mo–Do 15:00–23:00, Fr 15:00–24:00, Sa 10:00–1:00, So, Feiertag 10:00–23:00
+84,38	Sportfischerverein Hameln und Umgebung e. V.	Tündernsche Warte 1	Hameln	839	3691		www.angelverein-hameln.de
+38,57	Segel-Club Hameln e.V.			789	3780		www.segel-club-hameln.de
+38,60	Schützenverein Hastenbeck			772	4097
+39	SV Hastenbeck			774	4121
+67	Hexenberg			928	200
+38	Familiensport-Naturistenbund Hameln e.V.	Flakenholz 2	Aerzen	864	1895		naturisten-hameln.de
+67	Klein Berkeler Blick			865	3334
+79	Waldbühne auf dem Klüt			949	3386		www.grenzbeziehung.com/waldbuehne/
+57	RCGH Hameln	An den Bootshäusern 5	Hameln	919	3522
+87	DLRG Ortsgruppe Hameln			924	3523
+38,57	Ruderverein Weser von 1885 e.V. Hameln	Tündernsche Warte 3	Hameln	856	3688	05151 42369	blog.rvweser.de	Infos auf der Homepage
+87	Dart club Hameln	Werftstraße 20B	Hameln	916	3714	017434184594	www.dc79.de	Öffnungszeiten auf der Internetseite
+77	Volkshochschule Hameln-Pyrmont	Ohsener Straße 108		942	3721	05151 948217	www.vhs-hameln-pyrmont.de
+41	ESV Eintracht Hameln von 1930 e.V.	Tönebönweg 2a	Hameln	913	3792	05151 65215	www.esv-eintracht-hameln.de
+41	FC Preußen Hameln 07 e.V.	Tönebönweg 4	Hameln	903	3796		www.fcpreussen07.de
+40	Südbad	Fluthamelstraße 2	Hameln	944	3800			Mo–Fr 6:00–10:00, 14:00–20:00; Sa, So, Feiertag 10:00–18:00
+41	HSC Blau-Weiß Schwalbe von 1928 Tündern e.V.			889	3805		www.bwtuendern.de
+42	Deutscher Tennisverein Hameln e.V.			929	3805
+38	Vereinsheim HSC			895	3808
+46				938	3810
+56	Reitverein			880	3854
+83	Kleingartenkolonie Hastebach			854	3914
+83	Kleingartenverein Julius Tönebön			880	3940
+31	Rusoma Fusspflege	Stocksweg 8	Extertal	1045	756
+0	Gemeinschaftspraxis Hausärzte Burghoff	Siekbachweg 3	Extertal	1047	816	05262 2106
+39	Turnhalle Almena			1031	828
+56	Ponyzeit Hameln			1010	2809		http://www.ponyzeit-hameln.de
+38,60	Schützenverein Hameln	Klütstraße 117a	Hameln	1042	3275	05159969840	http://schuetzenverein-hameln.de
+67	Klütturm	Klütturm 2	Hameln	950	3384
+1	Dr. Günther, Dr. Schöpe	Breiter Weg 17		1023	3475			Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+0	Klütpraxis	Klütstraße 4	Hameln	1008	3475			Mo–Di 7:30–12:00, 15:00–18:00; Mi 7:30–13:00; Do 7:30–12:00, 15:00–19:00; Fr 7:30–13:00; nach Vereinbarung
+72	Stadtbücherei	Sudetenstraße 1	Hameln	1045	3536		www.hameln.de/de/leben-in-hameln/bildung/stadtbuecherei/	Di 12:00–18:00; Mi 10:00–18:00; Do, Fr 12:00–18:00; Sa 10:00–13:00
+1	Dr. Thomas Kropp	Papenstraße 9a	Hameln	1024	3538			Mo–Do 9:00–13:00, Fr 8:00–13:00, Mo, Di, Do 15:00–18:00, Mi 13:30–17:00, Fr 13:30–17:00
+73	Cultour			1041	3542
+33	Körperformen	Papenstraße 6	Hameln	1022	3543	05151 913 92 34	koerperformen-ems-training.de	Termine nach Vereinbarung
+78	ARTES WESERA	Kupferschmiedestraße 13	Hameln	1034	3547		www.arteswesera.de
+78	The Cove	Wendenstraße 8	Hameln	1033	3550
+6	Dr. Tilman Weinreich			1023	3552			Mo–Fr 8:00–13:00, Mo, Di, Do 14:30–16:00
+78	Sumpfblume	Am Stockhof 2a	Hameln	983	3554		sumpfblume.de
+57	Kanu-Club Hameln			959	3556	05151 24447	www.kanu-club-hameln.de
+1	Uwe Rugenstein			1021	3558
+31	Su's Thai Massage			1035	3562
+0	Praxis Bäckerstraße	Bäckerstraße 5	Hameln	1038	3565
+73	Junges POP Piano			1044	3567
+3	Dr. med. Stefan Adolf			1043	3569
+0,10	Hausärzte im Zentrum	Osterstraße 51	Hameln	1042	3569		hausaerzteimzentrum.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa, So zu
+86	Eugen Reintjes Haus			1044	3576			Mo–Fr 10:00–18:00; Sa 10:00–13:00
+28	Axel Mathony			1035	3577
+15	Dr. med. S. Thinius	Alte Marktstraße 31	Hameln	1023	3580
+0	Dr. Anke Willeke			1023	3583
+66	Museum Hameln			1046	3584			Di–So 11:00–18:00
+44				1043	3605
+29	Podofit	Bismarckstraße 3	Hameln	1020	3617		www.podo-fit.de
+45				1002	3620
+36				1049	3623
+39	Sporthalle Hermann-Schule			1020	3640
+36				1022	3641
+44				987	3650
+23	Ärztezentrum Monopol			1040	3658			Diverse Ärzte mit verschiedenen Zeiten
+24	Renz	Bennigsenstraße 15	Hameln	1025	3662	05151 16982	renz-physiotherapie.de	Nach Vereinbarung
+23	Lohstraße 4			1032	3663
+30	Rita lindner			1000	3663
+30	Ute Schwier			1000	3664
+30	Praxis für alternative Medizin Irene Kaiser	Lohstraße 26	Hameln	1020	3669			Nach Vereinbarung
+0	Ute Watzlaw-Schmidt & Dr. Anna Wagener	Deisterstraße 30	Hameln	1036	3675	0515141841
+24	Lippek			1003	3677
+39	Sporthalle Wilhelm-Raabe			1015	3684
+33	Wislen Befit Personal Coach	Deisterstraße 45	Hameln	1041	3692	015154737490	www.brautkleider-hameln.de/abendkleider/	Mo–Do 9:00–20:00; Mi 10:30–20:00; Fr 9:00–17:00; Sa 10:00–13:00; Feiertag zu
+30	DIE ENERGIEWERKSTATT Fritz Elias Weper	Bahnhofstraße 21	Hameln	1025	3713	051517875887	www.energiewerkstatt-hameln.de	Mo–Fr 10:30–13:00, 14:00–17:00; Mi 10:30–13:00; Sa 10:00–13:00; Feiertag zu
+86	Kaisers Treffpunkt in der Südstadt			1008	3719
+86	Jüdischen Kultusgemeinde im Landkreis Hameln-Pyrmont	Deisterstraße 59-61	Hameln	1039	3723	05151942869	http://jg-hameln.org	Nach Vereinbarung
+38,41	Sport Verein SV Azadi Hameln			1043	3732	0172 4478954	www.azadi-hameln.de
+6	Falk Requadt Augenarzt			1008	3733			Mo–Fr 8:00–11:00, Mo–Do 15:00–17:30, Fr 15:00–16:30
+19	Ambulantes Operationszentrum Hameln	Guter Ort 1	Hameln	991	3734	05151 53416	http://www.aoz-hameln.de	Mo, Mi 8:00–10:30, 15:00–16:30; Di, Do 8:00–10:30, 14:30–16:30; Fr 8:00–10:30, 14:00–15:30; Feiertag zu
+1	Dr. med. dent. Verdi MSc			1007	3736			Mo, Di, Do 8:00–13:00, Mo, Di 15:00–18:00, Mi, Fr 8:00–12:30, Do 15:00–19:00
+80	Filmpalast Maxx Hameln	Bahnhofsplatz 9	Hameln	1017	3737	05151 99 79 90	www.cinemotion-kino.de/hameln	Abhängig von Filmvorführungen. öffnet 15Min vor der ersten Vorstellung
+33	Family Fitness	Kreuzstraße 1	Hameln	1036	3740	05151 51122	www.family-fitness-hameln.de	Mo–Fr 8:00–21:30; Sa, So 10:00–16:00
+24	Physio Aktiv Hameln	Kreuzstraße 1	Hameln	1036	3741	051519231611	www.physio-hameln.de	Mo–Do 8:00–19:00; Fr 8:00–14:00; Feiertag zu
+0	Dr. Katrin Niederhut	Hefehof 24	Hameln	995	3746	0515157170	www.niederhut-hameln.de	Mo–Fr 8:00–12:00; Mi 8:00–13:00; Do 8:00–12:30; Feiertag zu
+2	Kieferorthopädie am HefeHof	Hefehof 32	Hameln	985	3749	051518794105	www.kfo-am-hefehof.de	Termine nach Vereinbarung; Termine online
+30,8	Naturheilpraxis Ulrike Stephan-Trepke	Hefehof 23	Hameln	994	3751	0515123871	www.heilpraxis-hameln.de
+87	HefeHof Kulturverein e.V.	Hefehof 2	Hameln	996	3753
+75	Hamelner Ballettschule	Hefehof 6	Hameln	994	3757	05121 296396
+66	Museum der Guinnessbuch der weltrekorde			981	3761
+66	Druckerei-Museum	Hefehof 9		983	3762	05151 27333	http://www.die-bewegliche-letter.de	Sa 11:00–15:00; Ostern -1 Tag zu; Feiertag zu; Mai 3. So im Monat 11:00–16:00 Int. Museumstag; Jun 3. Sa im Monat 18:00–22:00
+66	Museum der Hamelner Automobilgeschichte	Hefehof 10		983	3763			Fr 15:00–18:00; Sa 11:00–16:00
+33	Körperformen	Deisterstraße 82	Hameln	1035	3764	051519612838	www.xn--krperformen-rfb.com/studios/ems-training-hameln-deisterstrasse/#oeffnungszeiten	Termin online buchen
+1	Zahnarztpraxis Frau Natalia Jakovenko	Morgensternstraße 32	Hameln	1049	3765		www.zahnarzt-jakovenko.de	Mo, Do 8:30–14:00; Di, Mi 14:00–19:00; Termine nach Vereinbarung
+42,43,33	Hamelner Sportbox	Kuhlmannstraße 7a	Hameln	977	3765	05151 57260	www.sport-box.de	Apr–Sep: Mo–Fr 7:00–22:00; Okt–März: Mo–Do 7:00–22:30; Okt–März: Fr 7:00–22:00; Sa–So 9:00–18:00
+24,4	Kids und Fit	Hefehof 7	Hameln	984	3766	051518206055	kidsundfit.de
+1	Friedrich und Friedrich	Hefehof 7	Hameln	984	3768	05151408540		Nach Vereinbarung
+29	Johanna Helbig			1016	3810			Termine nach Vereinbarung
+45				954	3847
+53	The Strike Bowlingcenter	Hastenbecker Weg 86b	Hameln	1019	3870	05151 9628503	www.the-strike.de
+33	EasyFitness	Marienthaler Straße 2	Hameln	1028	3891	05151 7838444	easyfitness.club/studio/easyfitness-hameln	Mo–Fr 7:00–22:30; Sa, So 9:00–19:00; Feiertag zu
+33	Energy-Gym	Hastenbecker Weg 90	Hameln	1013	3895
+39	SV Eintracht Afferde 06			964	3993		www.sve-afferde.de
+52				966	4002
+60	Schützenverein Afferde			1048	4114
+23	Oberberg Fachklinik Weserbergland			1092	471	05754 7829594 0	www.oberbergkliniken.de/fachkliniken/weserbergland
+23	Oberbergland Fachklinik Weserbergland			1086	525	057547883962	www.oberbergkliniken.de/fachkliniken/weserbergland
+60	Haus Breiding	Zum Breidingsberg 7	Extertal	1126	678
+72	Gemeindebücherei Almena	Fütiger Straße 34	Extertal	1056	823
+86	Jugendzentrum Almena	Fütiger Straße 34	Extertal	1057	823
+36				1091	2724
+44				1088	2725
+39	Sporthalle Hope			1076	2771
+40	Waldbad Halvestorf			1067	2948		freibad-halvestorf.de	Siehe Website
+53	Kegel- und Bowlingcenter Hameln			1057	3298		www.kegeln-und-bowlingcenter.de
+50				1053	3514
+22	Sana Klinikum Hameln-Pyrmont			1076	3517		www.sana-hm.de
+23	Jörg-Emil Müller	Schlachthofstraße 19a	Hameln	1125	3545	05151 405668		Mo–Do 8:30–12:00, 16:00–19:00; Mi, Fr 8:30–12:00
+86	Regenbogen Jugendzentrum	Erichstraße 6	Hameln	1091	3548
+46				1081	3570
+24	Physioteam DaHeim	Am Posthof 10		1055	3583	05151 99 600 42	www.physioteam-daheim.de	Mo–Do 8:00–20:00; Fr 8:00–17:00
+17	Urologische Gemeinschaftspraxis	Am Posthof 9	Hameln	1053	3588	05151 7011	www.urologie-hameln.de
+7	HNO im Zentrum	Am Posthof 9	Hameln	1053	3589	05151 28881	http://www.hno-zentrum-kurbach.de
+23	Praxis am Posthof 1	Am Posthof 1		1059	3590	05151406650	www.praxis-posthof.de	Mo–Di, Do 7:30–18:00; Mi 7:30–13:00; Fr 7:30–14:00
+4	Kinderarztpraxis Kleinschmidt & Karsch	Am Posthof 1	Hameln	1057	3592	05151 8051710	www.kinderarztpraxis-kleinschmidt-karsch.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:30–17:00
+75	Tanzschule Für Sie			1054	3601
+73	Musikschule Hameln	Waterloostraße 10		1078	3602			Mo, Mi, Fr 9:00–12:00; Do 8:00–12:00, 13:30–17:00
+77	Volkshochschule Hameln			1077	3605
+20	Radiologiezentrum Hameln			1054	3613
+78	Kunstkreis Hameln	Rathausplatz 4		1057	3616		www.kunstkreishameln.de
+79	Theater Hameln	Rathausplatz 5		1064	3616
+79	Konzertmuschel			1052	3621
+52	Boules			1055	3626
+24	Morell Physiotherapie			1072	3641
+39	LifeSports			1066	3641
+45				1141	3645
+23	Elithera Gesundheitszentrum			1063	3647
+44				1142	3648
+67	Aussichtspunkt Paul-Gerhardt-Gemeinde			1100	3719
+67	Aussichtspunkt Riesackweg			1111	3787
+66	Wald- und Forstmuseum			1207	58	05264 6440	http://www.museumsverein-kalletal.de/index_2.htm	Sa 13:00–18:00; So, Feiertag 10:00–18:00; 2. Nov–Ostern -2 Tage zu
+45				1242	2424
+39	Sportzentrum Aubuschweg			1189	3478
+86	Kinder- und Jugendtreff Blue Five			1249	3480
+1	Reinhard Burre			1180	3586
+1	Kerstin Paul			1154	3612
+39	Sporthalle Nord			1167	3628
+39	VfL Hameln			1171	3637
+60	Schießgemeinschaft Schlieker's Brunnen			1215	3643
+44				1166	3707
+45				1164	3711
+40	AquaEins			1156	3715
+39	Sporthalle Einsiedlerbach			1159	3716
+67	Bismarckturm Hameln			1207	3749		www.bismarcktuerme.net/hameln
+67	Aussichtspunkt zur großen Wiese			1185	3957
+23	Dres. Wolfgang Hans Lenders und Irene Lenders			1348	2474
+78	Sinti - Missionsgemeinde			1256	3048
+67	Ützenburg			1270	3337
+45				1250	3482
+87	Vereinsheim der RK Hameln I			1298	3761
+42	Tennishalle Silixen	Heinrich-Drake-Straße 2a	Extertal	1367	773
+67	An der schönen Aussicht			1447	1098
+67	Schöne Aussicht			1371	1478
+1	Hans-Joachim Ehrhardt			1356	2476
+0	Arztpraxis Dr.Beckmann/Dr.Heine - Allgemeinmedizin	Haarweg 2	Hessisch Oldendorf	1369	2688
+45				1446	2910
+39	Sportheim TSC Fischbeck 1905 e.V.			1439	2943
+50				1426	3705
+39	Sporthalle Holtensen	Beekebreite 4-6	Hameln	1407	3813
+0	Dr. Niederhut	Quellenweg 1	Hameln	1429	3908
+0	Exterblick Medicum Krankenhagen	Am Kirchanger 14b	Rinteln	1523	828	05751 9245950	www.exterblick-medicum.de	Mo–Di 8:00–13:00, Mo 16:00–18:00; Mi–Fr 8:00–12:00
+86	Bürgerhaus Krankenhagen	Am Kirchanger 14a	Rinteln	1524	829
+24	Praxis für Physiotherapie an der Exter	Friedrichshöher Straße 1	Rinteln	1522	857
+67	Herkenberg			1539	1835
+38	TSC Fischbeck von 1905 e.V	Friedrich-Ludwig-Jahn-Straße 15	Hessisch Oldendorf	1452	2926		tscfischbeck.de
+52	Bouleplatz TSC Fischbeck			1454	2928
+67	Schutzhütte Großer Finnenberg			1519	3234
+42	TennisClub Süntel			1522	3933
+67	Findlingsgarten			1624	351
+66	Industriemuseum Oberer Eisenhammer			1615	1080		www.heimatverein-exten.de/index.php/museumsstandorte/oberer-eisenhammer
+38	DLRG Haddessen Vereinsheim			1648	3482
+40	Süntelbad Haddessen			1648	3486
+38,60	Schützenverein Pötzen	Alte Berliner Heerstraße 62	Hessisch Oldendorf	1595	3603
+60	Schützenverein Klein Süntel	Am Schützenhaus 1	Bad Münder am Deister	1585	4464
+38	TSV Hachmühlen	Neustädter Straße 32-34	Bad Münder am Deister	1610	4855		tsv-hachmuehlen.de
+52				1678	346
+23	Gelenkzentrum Schaumburg			1674	667
+33	Fight Gym	Braasstraße 32		1692	800
+45				1746	907
+52				1731	938
+0,10	Gemeinschaftspraxis Petra Gericke und Bernd Pietzka			1706	965	05751 95170		Mo–Fr 8:00–11:00, Mo, Do 17:00–18:00
+66	Heimatstube Exten			1706	975			1. So im Monat 10:00–12:00; 3. So im Monat 15:00–17:00
+1	Cornelia Mittrach Zahnärztin	Im Obernfeld 13		1697	1026	05751 2503		Mo–Fr 8:00–12:30, Mo, Di, Do 14:30–18:00
+24	Rehaplus Therapiezentrum Exten	Im Obernfeld 15		1696	1030		rehaplus.net
+66	Industriemuseum Unterer Eisenhammer	Am Eisenhammer 12		1663	1048		www.heimatverein-exten.de/index.php/museumsstandorte/industriemuseum-unterer-eisenhammer	1. und 3. So im Monat 10:00–12:00
+45				1719	1909
+0	Facharztpraxis für Allgemeinmedizin			1687	2449
+24	Pro-Physio			1708	2476	05152 4571
+1	Praxis für Zahnheilkunde Sabine Hässler	Paulstraße 37	Hessisch Oldendorf	1695	2487	05152 51658	www.zahnarzt-hessisch-oldendorf.de/home.html	Mo 8:00–15:00; Di 12:00–19:00; Mi 8:00–13:00; Do 8:00–12:30, 14:00–18:00; Fr 7:00–12:30; Sa, So zu
+33	GYM ELEVEN			1685	2488
+36				1654	2489
+50				1652	2489
+30	Naturheilpraxis Christiane Bergmann			1686	2495	05152 602924	heilpraktiker-hameln-pyrmont.de
+22	BDH-Klinik Hessisch Oldendorf	Greitstraße 18-28	Hessisch Oldendorf	1740	2503	05152 781 0	http://www.bdh-klinik-hessisch-oldendorf.de
+33	Aktiv			1691	2531	05152 6988860	www.fitness-hessisch-oldendorf.de
+46				1733	2586
+40	Baxmannbad			1736	2595
+67	Yellow Place			1730	3807
+67	Süntelturm			1714	3836
+60	Schützenverein Hachmühlen			1688	4841
+63	Modellflugplatz - MFV-Rinteln			1816	202		www.mfv-rinteln.de
+33,49,41,48,45,43	Kreissportzentrum	Burgfeldsweide 4		1782	694
+50				1789	704
+40	Hallenbad Rinteln	Paul-Erdniß-Straße 3	Rinteln	1775	706
+44				1786	722
+72	Kreisergänzungsbücherei im Gymnasium	Paul-Erdniß-Straße 1	Rinteln	1782	725			Mo 7:00–13:30, 14:00–17:00; Di 7:00–13:30; Mi 7:00–17:00; Do 7:00–13:30, 14:00–17:00; Fr 7:00–13:30
+8	Praxis am Wall in Rinteln			1845	762	05751 9515 0	www.paw-rinteln.de
+66	Eulenburg	Klosterstraße 21		1847	773	05751 41197	eulenburg-museum.de	Di–Sa 14:00–17:00; So 11:00–17:00
+72	Stadtbücherei Rinteln	Klosterstraße 21a		1849	774	05751403418	www.stadtbuecherei.rinteln.de	Mo 14:00–17:00; Di 9:30–12:30, 14:00–17:00; Mi 14:00–19:00; Do 9:30–12:30, 14:00–17:00; Sa 10:00–13:00
+36				1836	802
+22	Burghof-Klinik Haus 1	Ritterstraße 19	Rinteln	1843	816		http://www.burghof-klinik.de/index.php/unsere-einrichtungen/haus-1
+22	Friederikenstift			1782	4699
+37,40	SeeSa			1913	564		www.doktorsee.de/de/doktorsee-camping-freizeit-park-seesa.html
+68	Badestrand			1874	578
+40	Wasserrutsche 80 Meter			1863	578
+54	Adventure-Minigolf			1863	594
+56	Reit- und Fahrverein Rinteln e.V.	Am Steinanger 14		1882	747		www.rv-rinteln.de
+16	Tagesklinik Rinteln (Blumenwall)	Blumenwall 7	Rinteln	1862	769		http://www.burghof-klinik.de/unsere-einrichtungen/tagesklinik-rinteln.html
+52	Pétanque Boulefreunde Rinteln			1920	787		www.boulefreunde-rinteln.de
+75	Tanzschule Dance1	Weserstraße 6	Rinteln	1886	798	05751 9939839	www.dance1.de
+68	Bodega Beach Club			1907	804
+33	Aktiv Pro Gesundheit Rinteln e.V.	Bäckerstraße 14	Rinteln	1855	805		http://fitness.gosports-rinteln.de	Mo, Mi 9:00–12:00, 15:00–21:00; Di, Do 9:00–12:00, 16:00–21:00; Fr 9:00–12:00, 16:00–21:00; Sa 14:00–17:00; So 10:00–13:00
+0	Praxis Dr. Boelitz und Kaiser	Bahnhofstraße 33	Rinteln	1919	813	05751 5265
+15,16	Dr. Anita Rupprecht	Bahnhofstraße 33	Rinteln	1919	813
+23	Ärztezentrum			1894	815
+21	Tages Dialyse Zentrum	Mühlenstraße 16	Rinteln	1894	817		www.dialysepraxen-deister-weser-schaumburg.de/index.php/rinteln-63.html
+80	Kino Center Rinteln	Konrad-Adenauer-Straße 3	Rinteln	1940	817	05751 5625
+1	Dr. Leonhard	Bahnhofstraße 1	Rinteln	1913	823	05751 5503	www.praxis-leonhard.de
+46				1930	833
+81	Repair Café Rinteln	Ostertorstraße 2	Rinteln	1873	836		www.repaircafe-rinteln.de
+86	Familienzentrum	Ostertorstraße 2	Rinteln	1873	836
+40	Weserangerbad	Am Weseranger	Rinteln	1921	839		www.baederbetriebe-rinteln.de/weserangerbad/	Mo–Fr 6:00–20:00; Sa, So, Feiertag 8:00–19:30
+24				1881	850	05751 43598	px.de/Physiotherapie/31737%20Rinteln/Rolf%20Krebs,Ina%20Schlueter-Krebs/6549
+38,57	Rintelner Kanu Club e.V.			1916	862
+39	Sporthalle Rohden			1935	2445
+73	Jugendmusikschule Bad Münder	Laurentiusweg	Bad Münder am Deister	1948	4618
+72	Stadtbücherei	Laurentiusweg	Bad Münder am Deister	1948	4619			Di 16:30–19:30; Mi 9:00–11:30; Do 15:30–18:30
+87	AWO	Laurentiusweg	Bad Münder am Deister	1948	4621
+46				1928	4681
+40	Rohmelbad			1932	4689		http://www.rohmelbad-bad-muender.de
+4	Dr. med. Kirsten Meyer-Habighorst	Lange Straße 79	Bad Münder am Deister	1945	4703	05042 929307	www.kinderaerzte-im-netz.de/aerzte/bad-m%C3%BCnder/meyer-habighorst/startseite.html	Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:30
+38,40	Turn und Sportvereinigung von 1862 Bad Münder e.V.	Friedrich-Ludwig-Jahn-Straße 13	Bad Münder am Deister	1926	4721	05042 1727	www.tuspo-badmuender.de
+42,40	Tennisverein Bad Münder e.V.	Am Faste 7	Bad Münder am Deister	1900	4760	05042 2545	www.tv-bad-muender.de
+55	Golfclub am Deister	Am Osterberg 2	Bad Münder am Deister	1948	4845		www.gc-am-deister.de
+67	Katzbergblick			1862	4895
+67	Beobachtungshütte			1964	37
+67	Beobachtungshütte			1955	329
+60	Schützenhaus Fülme	Fischerstadt 2	Porta Westfalica	1993	334		www.sv-fuelme.de
+1,8,15,17	Zahnarzt Dr. med. dent. Jens Wilharm Neurologe Nikolai Grundhoff Orthopädische …			2041	727
+22	Burghof-Klinik Haus 3	Virchowstraße 9	Rinteln	2043	735
+29	Glaubitz Fußpflege	Virchowstraße 5		2048	738
+16	Institutsambulanz der Burghofklinik	Virchowstraße 5		2047	738
+24	Elithera Gesundheitszentrum Rinteln	Virchowstraße 5		2049	739	05751924460	www.elithera.de/rinteln/	Mo, Di 8:00–18:00; Mi 8:00–17:00; Do 8:00–19:00; Fr 8:00–16:00
+3	Ralf Christian Adler Praxis für Frauenheilkunde und Geburtshilfe	Virchowstraße 5		2050	739	05751 957395	praxisadler.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+1	Dres. Wömpner			1954	795	05751 401930	woempner.de	Mo–Di, Do 7:00–17:00; Mi 7:00–13:00; Fr 7:00–12:00
+33	Fitness-Center			1991	833
+41,53,61	Freizeit-Center Schubertweg	Schubertweg 44	Rinteln	2031	937	05751 89 11 89	www.fc-schubertweg.de/index.php
+24	Schritt für Schritt, Praxis für Physiotherapie	Osterburgstraße 1A	Rinteln	1988	1681
+40	Waldbad Rohdental			2030	2518
+67	Gruener Altar			1964	3118
+40	Freibad Fischertal	Waldstraße 1	Bad Münder am Deister	2011	3845	05042 4250	http://www.freibad-fischertal-bakede.de/index.php	Mo–Fr 14:00–20:00; Sa, So, Feiertag 13:00–20:00
+60	Schützenhaus			1974	4075
+7	Fr. Blei	Wermuthstraße 43	Bad Münder am Deister	1970	4593			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+10	Gemeinschaftspraxis	Unter der Bleiche	Bad Münder am Deister	1953	4605			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+87	Deutsches Rote Kreuz	Angerstraße 15	Bad Münder am Deister	1966	4610
+22	Kinderchirurgie am Deister	Vor dem Oberntore 4a	Bad Münder am Deister	1999	4615
+22	Elithera Gesundheitszentrum Bad Münder	Vor dem Oberntore 4a	Bad Münder am Deister	2000	4616
+39	Aktiv Gesundheitszentrum	Wallstraße 6-8	Bad Münder am Deister	1963	4619		www.fitness-badmuender.de
+66	Bürgerhaus			1992	4627		http://www.museum-badmuender.de/buergerhaus-von-1752.html	Apr–Okt: So 14:00–17:00
+66	Heimatmuseum	Kellerstraße 13	Bad Münder am Deister	1991	4637	05042 52276	http://www.museum-badmuender.de/museum-im-wettbergschen-adelshof.html
+1	Praxis Kahlstorf			2021	4638			Termine nach Vereinbarung
+28	Praxis für Psychotherapie	Echternstraße	Bad Münder am Deister	1979	4642			Termine nach Vereinbarung
+0	Hausarztpraxis Dr. Popa	Lange Straße 41	Bad Münder	1963	4645		www.dr-npopa.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Physiotherapie, Krankengymnasten, Yoga	Gartenstraße 2	Bad Münder am Deister	1998	4658	050422120
+79	Bühne im Kurgarten			1973	4695
+54	Minigolf			1984	4701			Okt–März: Mi–Fr 11:30–21:00; Okt–März: Sa, So 11:00–21:00
+40	Kneipp-Wassertretbecken			1965	4711			Immer offen
+23	Deutsche Klinik Bad Münder - Zentrum für IVF und Reproduktionsmedizin	Hannoversche Straße 24	Bad Münder am Deister	1978	4733	05042 940360	kinderwunsch.com
+72	Bibliothek GS Nord	Bleekebrink 4	Rinteln	2091	600			Mo–Fr 8:00–11:45
+23	Sana Gesundheitszentrum			2055	716
+23	Dr. med. Stefan Richter	Virchowstraße 5		2051	739		hausarzt-dr-richter-rinteln.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00
+14	Diabetologische Schwerpunktpraxis Dr. Thomas Tiemann	Virchowstraße 5		2052	739	05751 9656991	http://www.diabetes-rinteln.de
+38,60	Bürgerschützen Rinteln			2093	889
+67	Klippenturm			2138	936
+40	Hallenbad Steinbergen			2085	1209
+39	Sporthalle	Am Hallenbad 1	Rinteln	2083	1211
+80	Metropol-Theater	Lindenstraße 3	Rinteln	2092	1219	05751 918377	www.kinoschaumburg.de/?inc=steinbergen
+67	Hupes Weserblick			2058	1975
+67	Aussichtspunkt			2093	2637
+67	Südwehe			2059	3111
+52				2135	3864
+66	Filmwelt Center	Südstraße 2	Bad Münder am Deister	2057	3906		filmwelt-center.com
+66	Handwerkermuseum			2078	3909
+22	MediClin Deister Weser Kliniken Haus Weser	Lug ins Land 5	Bad Münder am Deister	2084	4703
+22	Deister Süntel Klinik Bad Münder	Deisterallee 36	Bad Münder am Deister	2083	4721		dsk-bm.de	Immer offen
+22	Deister-Süntel-Klinik - Fachkrankenhaus für Innere Medizin	Deisterallee 36	Bad Münder am Deister	2082	4739
+60	Schützengilde Buchholz e.V.	Zum Schützenhaus 4	Buchholz	2245	1246
+67	Steinzeichen			2157	1250
+66	Besucherbergwerk Kleinenbremen	Rintelner Straße 396	Porta Westfalica	2296	409		www.bergwerk-kleinenbremen.de
+39	Sporthalle Kleinenbremen	Stohlmannstraße 2	Porta Westfalica	2345	432
+53	Ramba Zamba Bowl			2308	855		http://www.ramba-zamba-bowling.de
+60	Schützenverein Luhden e.V. von 1893			2258	936		schuetzenverein-luhden.jimdofree.com
+60	Schützenhaus	Im Wiesengrund 1	Heeßen	2315	1048
+24	Physio Aktiv - Dietmar Ostermeier	Rolfshagener Straße 37		2324	1478			Mo–Fr 8:00–20:00; Sa 10:00–17:00
+1	Mundfrühling	Marktplatz 6	Auetal	2319	2359	05752 9298350		Mo–Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–13:00; Fr 9:00–12:00, 14:00–16:00
+0	Dr. Elke Schulte-Watermann und Maren Monden	Rehrener Straße 8		2327	2364	05752 259
+3	Dr. med. Catrin Engbers	Rehrener Straße 8		2328	2366	05752 331	praxis-engbers.de	Mo 8:30–12:00, 14:00–18:00; Di–Mi 8:30–12:30; Do 8:30–12:30, 14:00–18:00; Fr 7:30–12:30
+52				2326	2369
+60,42	SC Auetal	Zur Obersburg 9	Auetal	2256	2423
+66	Heimatmuseum Auetal	Langenfelder Straße 47	Auetal	2314	2796	05753 960711		Nach Vereinbarung
+38,41	Sportheim SportClub Auetal			2292	2865
+40	Freibad Beber-Rohrsen			2279	3885
+39	UL-Flugplatz Eimbeckhausen			2257	4251	05085 217501
+87	Heimatverein			2380	148
+24	Praxis für Physiotherapie & med. Fitness | Yogazentrum			2383	346	05722 5522
+56	Reithalle	Harrlallee 3	Bad Eilsen	2405	930
+52				2408	976
+0	Christian Loges	Bückeburger Straße 6c	Bad Eilsen	2392	989	05722 8787		Mo–Fr 8:00–12:00; Mo 15:00–17:00; Di 16:00–18:00; Do 15:00–17:00
+26				2414	992	0155 60118833	www.kluge-therapiezentrum.de	Mo–Fr 9:00–17:00
+60	Schützenverein Bad Eilsen von 1952 e.V.	Bückeburger Straße 13	Bad Eilsen	2388	997		http://www.sv-bad-eilsen.de	Mi ab 19:00
+29	Pedi.Zen	Bückeburger Straße 19a	Bad Eilsen	2374	997	05722 9096095
+78	Palais im Park			2402	1012	05722 9060930	http://www.palais-im-park.events
+1	Volkhardt Simoneit			2394	1042	05722 85510
+54	Minigolf			2426	1045
+24	Ars Vitalis Physiotherapie			2394	1046	057229129822
+0	Praxis Cetindere			2393	1047	0572285114	http://www.praxis-cetindere.de
+1	Dr. Franziska Schnittger			2395	1053	05722 85775	zahnarztpraxis-schnittger.de
+31	Dao Rung	Bahnhofstraße 14	Bad Eilsen	2397	1065	02722 7189745		Di–Fr 10:00–20:00, Sa 10:00–18:00
+30	Namaste Einklang	Ringstraße 22	Bad Eilsen	2428	1088		http://namaste-einklang.de/index.html
+60	Schützenhaus			2352	1404
+40	Freibad Rolfshagen			2356	1468
+45				2355	1473
+52				2354	1475
+52				2404	2012
+60	Schützenhaus			2414	2947
+66	Deutsches Stuhlmuseum, Eimbeckhausen	Fritz-Hahne-Straße 6	Bad Münder am Deister	2361	4098	05042 8514	stuhlmuseum.de
+39	Sporthalle Eimbeckhausen			2363	4150
+1		Am Sportplatz 3A	Bad Münder am Deister	2356	4162
+23	Gemeinschaftspraxis Eimbeckhausen	Hasselweg 4	Bad Münder am Deister	2376	4223
+60	Schützenhaus			2366	4322
+73	Musikschule Schaumburger Märchensänger e. V.	Georgstraße 7	Bückeburg	2546	494		www.maerchensaenger.de
+40	Bergbad Bückeburg	Birkenallee 3	Bückeburg	2532	564	05722 96698 0	http://www.baeder-bueckeburg.de	Mo–Fr 6:00–12:00, 14:00–18:00; Sa, So 8:00–12:00, 14:00–19:00
+60	Schießstand am Harrl	Birkenallee	Bückeburg	2536	586
+67	Idaturm			2467	779
+30	Naturheilpraxis Susanne Beißner	Friedrichstraße 39	Bad Eilsen	2456	1052	05722 907036
+24	Sagel	Friedrichstraße 39	Bad Eilsen	2456	1053	05722 907036
+23	Dr. med. Jens Schneider	Lindenstraße 25	Obernkirchen	2502	1175	05724 3866		Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 13:00–16:00
+52				2474	1255
+67	Meinser Brücke			2495	1477
+41	FC Hülsede			2518	3682
+1	Zahnarztpraxis Dr. Spitzbarth	Röcker Straße 28	Bückeburg	2634	43	05722 5312	http://www.dr-spitzbarth.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+66	Schloss Bückeburg	Schlossplatz 1	Bückeburg	2589	437		www.schloss-bueckeburg.de
+77	vhs Schaumburg			2594	437	05721 7037100	www.vhs-schaumburg.de
+33	Easy-Fitness	Lange Straße 37	Bückeburg	2609	442	05722 285060		Mo–Fr 8:00–22:00; Sa, So 9:00–18:00
+0	Hausärzte am Rathaus			2607	450	05722 1042	www.hausaerzte-am-rathaus.de
+66	Hubschraubermuseum	Sablé-Platz 6	Bückeburg	2615	469	05722 5533	www.hubschraubermuseum.de	Mo–So, Feiertag 10:00–17:00
+66	Museum Bückeburg	Lange Straße 22	Bückeburg	2602	475	05722 4868	http://www.museum-bueckeburg.de	Mi–So 13:00–17:00
+4	Kinderarztpraxis Dr. Martin Florian, Dr. Kerstin Florian			2615	478	05722 1751		Mo–Di, Do–Fr 9:00–12:00, 16:00–17:30; Mi 9:00–12:00
+28	Praxis für Psychotherapie - Jane Piltz			2601	479
+0	Marlene Florange			2611	481	05722 917187
+0	Thorwald Hey			2609	481	05722 2816236	www.praxishey.de
+3	Praxis Berlinghof & Ick			2593	489	05724 913330		Mo–Di 8:30–12:00, 15:00–17:00; Mi 8:30–12:00; Do 8:30–12:00, 15:00–17:00; Fr 8:30–12:00
+80	Residenz Kinocenter Bückeburg			2606	492	05722 915055	http://www.kinoschaumburg.de/index.php?inc=bueckeburg
+0	Hausarztpraxis Frank	Lange Straße 62	Bückeburg	2605	494	05722 25201	www.hausarztfrank.de	Mo, Do 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+0	Praxis Jörg Matthias Illig	Lange Straße 61	Bückeburg	2606	494	05722 4784
+23	Gemeinschaftspraxis Dr. med. U. Richter / U. Weitkemper			2602	494	05722 5050	www.gemprax.de	Mo–Fr 8:00–11:30, Mo, Di, Do 16:00–18:00; Fr Sondersprechstunden
+72	Stadtbücherei Bückeburg	Schulstraße 6	Bückeburg	2594	494			Mo, Di 9:00–13:00, 15:00–18:00; Do 9:00–13:00, 15:00–18:30; Fr 9:00–13:00, 15:00–18:00; Sa 9:00–12:00
+5	Hautarztpraxis Dr. med. Jörg Böttjer	Lange Straße 62	Bückeburg	2607	495	05722 21527	hautarzt-bueckeburg.de
+87	Internationaler Kulturverein e. V.			2603	516
+73	Musikschule Paul Ritchie			2611	519		http://www.musikschule-ritchie.de
+10,14	Arztpraxis Pfaff	Fürst-Ernst-Straße 43	Bückeburg	2588	522	05722 4261	www.doktor-pfaff.de	Mo–Do 8:00–12:00, 16:30–18:00; Mi, Fr 8:00–12:00
+40	Dr.-Faust-Hallenbad	Unterwallweg 5a	Bückeburg	2632	525	05722 966990
+33	EasyFitness			2617	563	05722 9096096	easyfitness.club/studio/easyfitness-ems-bueckeburg/
+75	Motion Arts Academy			2639	609	01575 1428373	www.markrudi.de
+8	Praxis Daelen			2639	613
+39	Relax Sports & Wellness	Kreuzbreite 34	Bückeburg	2649	769	05722 90381	www.relaxsports.de	Mo–Fr 8:00–22:00; Sa, So 9:00–19:00
+22	Agaplesion Evangelisches Klinikum Schaumburg gGmbH	Zum Schaumburger Klinikum 1	Obernkirchen	2641	1052	05724 95800	www.ev-klinikum-schaumburg.de
+48	Schäfchenhalle			2633	1278
+50				2637	1293
+46				2594	1297
+67	Ick Försterblick			2617	2226
+60	KK-Schießbahn Messenkamp			2615	3797
+23	Mattias Schröder	Am Sportfeld 1	Bückeburg	2740	18	05722 25098
+50				2665	260
+56	Reisportzentrum Niederdorf			2697	327
+41	Jahnstadion			2654	373
+86	Jugendzentrum Bückeburg		Bückeburg	2671	495
+75	Gemeinschaftshaus Müsingen			2714	739
+52	Sportplatz Müsingen			2711	739
+6	Dirk Kaps, Sabine Kaps, Petra Weber			2740	1014	05724 9579228		Mo 8:00–12:00, 13:30–17:00, Di 8:00–12:00, 13:30–18:00, Mi 8:00–12:00, Do 10:00–14:30, Fr 8:00–14:00
+70	Mysteria Escape	Vehlener Straße 22	Obernkirchen	2712	1224	0151 27198677	mysteria-escape.de	Di–Do 14:30–20:30, Fr 14:30–22:00, Sa 11:30–22:00, So, Feiertag 11:30–20:30
+33	Flo's Fitness-Studio	Vehlener Straße 20	Obernkirchen	2712	1233		www.flos-fitnessstudio.de
+26	Die kluge Praxis			2706	1244	0176 77877583	klugepraxis.de
+86	Jugendzentrum	Beeker Straße 6	Obernkirchen	2697	1257
+1	Familienzahnarztpraxis im Stift Obernkirchen			2691	1275	05724 3232	www.stift-zahn.de
+48	Kreissporthalle Obernkirchen	Kammweg 1	Obernkirchen	2660	1277
+30	Petra Thieze			2719	1278
+72	Stadtbücherei	Marktplatz 9	Obernkirchen	2705	1279		www.obernkirchen.de/portal/seiten/stadtbuecherei-obernkirchen-900000006-27940.html?vs=1	Mo–Di 10:00–12:30, 14:00–17:00; Do 10:00–12:30, 15:00–18:00; Fr 10:00–12:30; Sa 10:00–12:00
+66	Berg- und Stadtmuseum	Kirchplatz 5	Obernkirchen	2704	1279	05724 9716000	http://www.museum-obernkirchen.de	Mi, So 15:00–18:00
+66	Trafohaus			2700	1282
+72	Ökumen. öffentliche Gemeindebücherei	Kirchplatz 3	Obernkirchen	2702	1283			Di 8:30–10:00, Mi 15:30–16:30, Fr 8:30–10:00, So 10:00–10:30; Feiertag zu
+35	Obernkirchen Raptors			2724	1290		obernkirchenraptors.de
+0	Henrike Wittum, Thomas Eriksen	Jupp-Franke-Platz 1	Obernkirchen	2708	1291		wittum-eriksen.de
+23	Dr. Massow / Dr. Seyfart			2727	1315
+10	E. Granholm	Rintelner Straße 16	Obernkirchen	2672	1321			Mo–Fr 9:00–11:30, Mo, Di, Do 16:00–18:00; nach Vereinbarung
+1	Th. Knickrehm			2749	1343	05724 913091
+40	Sonnenbrinkbad Obernkirchen			2677	1350		sonnenbrinkbad.de
+55	Golfclub Schaumburg			2746	1437		golfclub-schaumburg.de
+1	zahnärztliche Gemeinschaftspraxis Claudia und Götz Wopfner	Ahornweg 3	Lauenau	2750	3609	05043 5037	zahnarzt-lauenau.de	Mo–Fr 8:00–13:00; Mo, Mi, Do 14:00–18:00; Di 14:00–19:00
+39	Victoria Sportpark			2686	3639
+50				2675	3643
+46				2681	3650
+40	Mineralfreibad Lauenau			2678	3658		rodenberg.de/freibader
+45				2673	3678
+66	Amts- und Fleckenmuseum	Am Rundteil 11	Lauenau	2748	3680	05043 1844
+34,33	Yogaschule Bali Om	Am Markt 7	Lauenau	2733	3703	0572375108	www.bali-om.de	Di, Do 10:00–11:30, 18:15–21:30; Mo 10:00–11:30, 18:00–19:30
+24	Hennings Physio	Carl-Sasse-Straße 3	Lauenau	2733	3707	05043 9239430	hennings-physio.de
+72	Samtgemeindebücherei Lauenau	Carl-Sasse-Straße 3	Lauenau	2733	3717			Di, Do 15:00–17:30
+0,10	Praxis im Casala	Carl-Sasse-Straße 3	Lauenau	2734	3717	05043 1096	www.praxis-im-casala.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+8	Orthopädie am Deister	Carl-Sasse-Straße 3	Lauenau	2735	3717	05043 9239700	www.orthopaedie-am-deister.de	Mo, Di, Do 8:30–13:30, 14:00–16:00, Mi, Fr 8:30–13:00
+39	Victoria Arena			2741	3722		www.victorialauenau.de
+59	Eishalle Lauenau			2741	3727		www.eishalle-lauenau.de	Nov–Feb: Di–Fr 15:00–18:00; Nov–Feb: Sa–So 11:00–14:00, 15:00–18:00; Mo zu
+67	Nienstedter Blick			2722	4403
+67	Aussichtsturm Nordmannsturm			2699	4534
+23	MVZ Bergstadt Medicum GbR	Ziegeleiweg 2	Obernkirchen	2778	1391	05724 8541	www.bergstadt-medicum.de	Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+39	Sporthalle	Schulstraße 33	Nienstädt	2844	1679
+67	Schierbornsche Höhe			2827	1719
+42	Tennisanlage TSV Liekwegen			2833	1724
+67	Birkenhöhe			2843	1813
+45				2948	586
+29		Nordtorstraße 18	Bückeburg	2874	833	05722 9619684
+39	Sportanlage Achum			2888	900
+50				2881	1379
+23	Dr. Pump			2914	1448
+24	Katrin Kessler-Scholz			2896	1493
+26	Franziska Weiß			2896	1493
+27	Yvonne Meier			2896	1493
+30	Katrin Klinger			2896	1493
+24	Claudia Broermann			2896	1493
+72	Gemeindebücherei der Samtgemeinde Nienstädt	Bahnhofstraße 1	Nienstädt	2933	1649			Mo 8:30–12:00; Mi 8:30–12:00
+23	Dr. Duddeck			2929	1650
+24	SGS Physiotherapie	Ziegenbrink 12	Stadthagen	2891	2103	05721 9948140	www.sgs-physiotherapie.de
+56	Reitschule Locastro	Rackenurt 8	Apelern	2941	2881	05043 4057 692	reitschule-locastro.de
+72	Bücherei			2893	3372			Do 15:30–17:00
+24	Physio Apelern	Hauptstraße 7	Apelern	2887	3372	05043 987531		Mo–Do 8:00–12:00, 14:00–18:00, Fr 8:00–12:00, 14:00–16:00
+79	Deister-Freilicht-Bühne	Ludwig-Jahn-Straße 13	Barsinghausen	2950	4611		www.deister-freilicht-buehne.de
+39	TSV Kirchdorf Sportheim			2883	4830
+39	Sportanlage Spalterhals			2888	4837
+46				2902	4848
+40	Deisterbad			2898	4853	05105 817 72	http://www.deisterbad.de	Mo 6:00–8:00; Di, Fr 6:00–8:00, 14:00–20:30; Mi 6:00–20:30; Do 6:00–18:00; Sa, So 8:00–18:00; Feiertag 9:00–16:00
+0		Landstraße 10	Barsinghausen	2922	4900	05105585058
+52				2969	552
+39	Schierbach-Stadion			2967	1682
+67	Rodenberger Höhe			3001	3967
+39	NFV-Sportschule			2968	4569
+30,25	Osteopathiepraxis Jakubczyk	Altenhofstraße 3	Barsinghausen	3025	4582	05105 5 840 820	kinderosteopathie-osteopathie.de	Mo–Fr 7:45–17:45
+1	Zahn und Zähnchen - Zahnarztpraxis am Bothehof	Kaltenbornstraße 2	Barsinghausen	3032	4585		www.zahnarztpraxis-am-bothehof.de
+1	Berico Klinik	Rehrbrinkstraße 5	Barsinghausen	3043	4588		www.berico-klinik.de
+36				3016	4593
+72	Stadtbücherei Barsinghausen	Marktstraße 42	Barsinghausen	3029	4596	05105 774 2302	www.barsinghausen.de/portal/seiten/stadtbuecherei-903000021-20002.html	Di 10:00–12:00, 15:00–18:00; Do 10:00–12:00, 15:00–19:00; Fr 15:00–17:00
+45				2994	4602
+24	Therapiezentrum Barsinghausen GmbH	Marktstraße 32A	Barsinghausen	3025	4607	05105 65246	www.therapiezentrum-barsinghausen.de
+31	Lamai Thai Massage			3023	4618			Mo–Fr 10:00–19:00; Sa 10:00–16:00
+10,1	Kniggendorf	Marktstraße 27	Barsinghausen	3026	4624	05105 3434		Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+75	Tanzschule Wöbbekind	Volkers Hof 5		3029	4624
+29	Podologie	Marktstraße 27	Barsinghausen	3026	4625	05105 5121814		Termine nach Vereinbarung
+30,25	OsteopaThie Ristenpart	Marktstraße 25	Barsinghausen	3025	4626			Termine nach Vereinbarung
+15	Dr. Menck, Dr. Straube	Marktstraße 27	Barsinghausen	3027	4626	05105 4006
+8	Wittwer	Marktstraße 27	Barsinghausen	3027	4627
+17	Dr. Carls	Marktstraße 27	Barsinghausen	3027	4627	05105 582266	www.urologie-am-thie.de	Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–17:00
+23	Ärztehaus	Marktstraße 27	Barsinghausen	3027	4627
+45				3001	4653
+7	HNO			3014	4656			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+39	Waldstadion TSV Barsinghausen			2953	4664
+42	TC Rot/Weiss			2961	4679
+78	Kunstschule NOA NOA	Schulstraße 28	Barsinghausen	3003	4685
+31	WellnessMassage	Hinterkampstraße 4	Barsinghausen	2999	4696			Mo–Sa 9:00–20:00
+66	Klosterstollen Barsinghausen			2993	4697	05105 514187	www.klosterstollen.de
+67	Halde Zechenpark			2970	4748
+78	Kulturfabrik Krawatte	Egestorfer Straße 28	Barsinghausen	2962	4778
+33,34	baz - Barsinghäuser Aktiv Zentrum	Bunsenstraße 10	Barsinghausen	3044	4880	05105 62000	www.baz-fitness.de
+23	Liang Wang, Engin Kulun-Blohm, Marina Möhrke	Bergkrug 4	Helpsen	3114	1161			Mo–Fr 8:00–12:00, Mo, Di 15:00–17:00, Do 15:00–18:00
+42	TV Bergkrug - Tennis			3148	1213
+87	Modelleisenbahnclub Stadthagen	Am Georgschacht 10	Stadthagen	3108	1765		http://www.mec-stadthagen.de
+56	Reitstall am Bückeberg			3063	2433	0151 40308324	www.reitstallambueckeberg.de
+63	MSG MINIMOA			3088	2497
+56	Reitschule Hartmann			3080	3060
+67	Fernblick II			3109	3427
+66	Rodenberger Mühle			3120	3435
+23	Wittum & Erikson			3113	3508	05723 6987		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+23	Gemeinschaftspraxis Rodenberg - Schild & Overbeck			3120	3511	05723 3058	gemeinschaftspraxis-rodenberg.de/unsere-praxis	Di–Mi 7:00–12:00; Mo, Fr 8:00–12:00, 16:00–18:00; Do 8:00–12:00
+40	Freibad Rodenberg	Tor 6	Rodenberg	3107	3515		rodenberg.de/schule-bildung-sport/
+52				3084	3533
+33	iPT Fitness Lounge			3115	3534	05723 7476430	ipt-fitnesslounge.com
+1	Armin Brandt			3115	3537
+39	Sportgemeinschaft Rodenberg e.V. von 1888	Am Sportplatz 1	Rodenberg	3093	3540	0163 5142136	sg-rodenberg.de/wp/
+72	Bücherei Samtgemeinde Rodenberg	Lange Straße 25	Rodenberg	3114	3544			Mi, Fr 15:00–18:00; Di 10:00–12:00
+33	ReStart Fitness			3113	3554	05723 9844093	www.restartfitness.de
+24	Physiotherapie Klaus Rahde			3123	3563
+66	Heimatmuseum Rodenberg			3136	3567			Sa–So 15:00–17:00
+39	Sporthalle Im Jagdgarten			3099	3584
+67	Fenster zum Urwald			3091	4079
+38,60	Schützenverein Barsinghausen von 1901 e.V.	Kaltenbornstraße 60	Barsinghausen	3055	4444	05105 4444	www.barsinghausen01.de
+1	Dr. Reischmann & Partner	Poststraße 30	Barsinghausen	3052	4606		www.zahnarzt-barsinghausen.de
+86	DRK-Seniorentreff	Am Buchhorn 3A	Barsinghausen	3069	4651		www.drk-barsinghausen.de/startseite-ov/senioren.html
+50				3124	4677
+50	Halfpipe			3066	4861
+39	Kreissporthalle			3150	1181
+56	Hof Wilharm			3233	1439
+24	Therapiehof Steffan	Dorfstraße 2	Stadthagen	3234	1454	05721 927695	www.therapiehofsteffan.de
+42	TC Grün-Weiß Stadthagen			3191	1839
+33	FlexXgym Stadthagen	Hüttenstraße 7	Stadthagen	3244	1855	057219375575	flexxgym.de/flexxgym-stadthagen/	Mo–Fr 8:00–22:00, Sa–So 10:00–18:00
+56	Reiterstadion Heiner Schoof	Schachtstraße 54	Stadthagen	3185	1864
+60	Schützenbund Stadthagen	Schachtstraße 52	Stadthagen	3185	1878
+40,37	Tropicana	Jahnstraße 2	Stadthagen	3213	1891	05721 9738 0	www.tropicana-stadthagen.de	Mo 13:00–22:00; Di, Do 6:30–22:00; Mi, Fr 8:00–22:00; Sa, So 9:00–22:00; Feiertag 9:00–22:00
+39	Jahnstadion			3195	1898
+50				3208	1902
+49	Höhenrausch			3242	1908	05721 830120	www.hoehenrausch-stadthagen.de	Mo–Fr 8:30–22:00; Sa 11:00–17:00; So 10:00–16:00
+45				3163	1910
+33	LOOMS sports & wellness			3243	1911	05721 83012 0	www.looms-sport.de	Mo–Fr 8:00–22:00; Sa 11:00–17:00; So 10:00–16:00
+44				3163	1911
+39	Kreissporthalle			3183	1916
+53	Bowler's World	Pillauer Straße 10	Stadthagen	3241	1916		www.bowlers-world.de	Di–So 16:00–18:00
+86	Jugendtreff			3195	1918
+39	Kreissporthalle			3209	1932
+24	SGS Physiotherapie	Breslauer Straße 2-4	Stadthagen	3241	1939		sgs-physiotherapie.de
+39	Boltzplatz Am Westwall			3247	2023
+1	Dr. Ingo Laessing, Dr. Dietlind Laessing			3232	2031	05721 81677
+26	Gesundheitswerk, Ergotherapie Stadthagen			3236	2034			Nach Vereinbarung
+13	Piotr Wróbel	Am Markt 12	Stadthagen	3235	2039	05721 8908010	gastropraxis-stadthagen.de	Mo–Fr 8:00–11:00; Mo, Di, Do 15:30–17:30
+28	Christina Bärwolf	Am Markt 12	Stadthagen	3235	2039	05721 8101088	praxis-baerwolf.de	Nach Vereinbarung
+24	Praxis Vital	Am Markt 12	Stadthagen	3236	2040	05721 4386	www.vital-stadthagen.de	Mo–Mi 8:00–17:30; Do 8:00–18:00; Fr 8:00–12:00
+8	Praxisklinik Stadthagen			3233	2041
+29	Marina Burghardt			3233	2041	05721 9375327		Nach Vereinbarung
+0	Frank Keller			3232	2041	05721 934000		Mo–Do 8:00–12:00, Mo, Do 16:00–18:00, Fr 13:00–18:00
+52				3182	2042
+1	R.Wittenhagen			3233	2042	05721 91994	www.kieferorthopaede-stadthagen.de	Nach Vereinbarung
+30	Praxis für Naturheilkunde			3246	2043
+27	Birgit Drescher			3233	2043	05721 939947		Nach Vereinbarung
+26	Claudia Keller			3233	2043	05721 939945		Nach Vereinbarung
+1,2	Dr. J. Nessler			3233	2043	05721 91994	www.kieferorthopaede-stadthagen.de	Nach Vereinbarung
+0	Dr. med. Mazen Kabbani			3247	2044
+1	Zahnarztpraxis Dr. Gude	Querstraße 13	Stadthagen	3247	2045	05721 71966	zahnarztpraxis-gude.de
+0	Dr. Ulrike Hecht			3240	2049			Mo–Fr 8:00–12:00, Mo 16:00–18:00, Do 16:00–19:00
+10	Johanna Siebörger			3240	2049			Mo–Fr 8:00–12:00, Do 16:00–19:00, Mo 16:00–18:00
+78	Alte Polizei	Obernstraße 29	Stadthagen	3209	2049	05721 893770	http://www.schaumburg-regional.de/altepolizei.htm
+66	Museum Amtspforte Stadthagen	Obernstraße 32A	Stadthagen	3208	2051		www.museum-stadthagen.de	In jedem Monat anders
+4	Frau Nadeshda Krüger	Obernstraße 18	Stadthagen	3220	2051	05721 6400		Mo, Di, Do 8:30–12:00, Mi 8:30–12:00, Fr 8:30–13:00, Mo, Do 14:30–17:00
+23	Dr.med.H.J.Krohm			3237	2051			Nach Vereinbarung
+23	Dr. Morgenstern	Obernstraße 54	Stadthagen	3231	2057	05721 77099	www.kinderarzt-stadthagen.de
+1	Dr.med.dent. Wolfgang Grimm			3231	2057	05721 3903		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+10	DM Yasir Elhaj			3231	2057			Mo 9:00–13:00, 14:00–18:00; Di 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+28	Schahrsad Deilami			3231	2057	05721 8993689	www.praxisdeilami.de	Nach Vereinbarung
+3	Frauenarztpraxis Stadthagen			3231	2057	05721 3088	www.frauenarztpraxis-stadthagen.de	Mo 8:00–12:00, 14:00–18:00; Di 9:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 9:00–12:00, 14:00–18:00; Fr 8:00–12:00
+28	Dipl.-Psych. Jelena Atanaskovic			3231	2058	05721 9959404	www.psychotherapie-atanaskovic.de
+2	Kieferorthopädie Stadthagen			3237	2061	05721 91994	www.kieferorthopaede-stadthagen.de
+66	10t Scheune			3220	2065			Sa 11:00–18:00
+6	Augenklinik Stadthagen	Brunnenstraße 12	Stadthagen	3176	2065		www.augenklinik.org/ueber-uns/klinik-stadthagen/
+72	Stadtbücherei Stadthagen	Obernstraße 44	Stadthagen	3222	2069		www.stadthagen.de/city_info/webaccessibility/index.cfm?item_id=865907&waid=677#	Di, Do 14:00–18:00, 8:30–13:00; Fr 8:30–13:00, 14:00–17:00; Sa 9:30–12:30
+24	Krankengymnastik-Praxis Müller			3237	2070			Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–14:30
+10	Ulrich Melz			3237	2072			Mo–Fr 7:30–12:00, Di 16:00–19:00, Do 15:00–18:00
+39	Olympiahalle	Schulstraße 21	Stadthagen	3222	2074
+1	Zahnärzte am Schloss	Habichhorster Straße 5	Stadthagen	3199	2089	05721 72722	zas-stadthagen.de	Mo–Do 9:00–18:00; Fr 9:00–15:00; Feiertag zu
+39	Kreissporthalle			3225	2094
+24		Ostring 6	Stadthagen	3197	2162	05721 934188	www.stadthagen-physiotherapie.de	Mo–Do 8:00–20:00; Fr 8:00–16:30
+56	Timler & Cool Hufbeschlag - Reitbetrieb - Agrarprodukte			3180	3244
+28	Praxis Courage	Maschwiese 12	Rodenberg	3186	3601	05723 5637
+30,25		Maschwiese 11	Rodenberg	3186	3607	05723 740109	schwabe-osteopathie.de
+73	Musikschule Lutz Hentschel	Amselweg 2	Rodenberg	3195	3625	05723 916597
+63	Modellflughafen Rodenberg			3184	3790		www.mfg-rodenberg.de
+67	Belvedereturm			3186	3923
+44				3212	4181
+42	VSV Hohenbostel			3225	4325
+38	Vereinsheim VSV Hohenbostel e.V.	Heerstraße 15a	Barsinghausen	3221	4334		www.vsv-hohenbostel.de
+0	Praxis Schreibmüller	Heerstraße 35	Barsinghausen	3228	4361	05105516363	www.praxis-schreibmueller.de
+33	Elan Fitness	Steinklippenstraße 3	Barsinghausen	3153	4642
+42	TSV Hespe Tennis			3311	1133
+83	Kolonie-Heim			3251	1778
+39	Sonnenbrinkhalle	Breslauer Straße 15		3256	1913	05721 830040
+44				3255	1917
+36				3255	1923
+80	Kinocenter Stadthagen	Bahnhofstraße 32	Stadthagen	3279	1971
+2	Kieferorthopädie Schaumburg			3278	1973	05721 81677	kfo-shg.de
+3	Frauenärztliche Gemeinschaftspraxis			3276	1973	05721 5152	frauenaerzte-stadthagen.de	Mo–Di 9:00–18:00; Mi 9:00–13:00; Do 9:00–16:00; Fr 9:00–13:00
+86	Familienzentrum Stadthagen	Bahnhofstraße 27	Stadthagen	3271	1977	05721 93 98 890	awo-kv-schaumburg.de/angebote/einrichtungen/familienzentrum/
+23	Razma Ayubi	Bahnhofstraße 25	Stadthagen	3270	1979	05721 3023	http://www.praxis-ayubi.de	Mo–Fr 9:00–12:00, Mo 17:00–19:00, Do 16:00–18:00
+86	Alevitisches Kulturzentrum Schaumburg	Herminenstraße 52	Stadthagen	3324	2015
+48	Turnhalle			3256	2016
+23	Hans-Joachim Räuker			3267	2022			Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+1	Dr. Friedrich Busche, Dr. Niels Busche, Silke Kaps, Dr. Jan Busche	Am Viehmarkt 11	Stadthagen	3253	2039	05721 3948	www.busche-kaps-busche.de	Termine nach telefonischer Absprache
+30	Centrum für Qi Gong Yangsheng	Echternstraße 30	Stadthagen	3251	2040	05721 3332	http://www.qigong-taichi-schaumburg.de
+75	Tanzschule Uschi Braun			3256	2054	05721 932730	tanzschule-uschi-braun.de
+75	TANZ Atelier,Martina Wundenberg			3265	2055
+33	Körperformen	Niedernstraße 36	Stadthagen	3257	2058
+28	Rolf Schmitz-Rost	Schulstraße 8	Stadthagen	3256	2074	05721 929590	www.praxis-schmitz-rost.de	Nach Vereinbarung
+28	Praxis für Holistische Kinesiologie	Schulstraße 8	Stadthagen	3256	2074	0151 52545767	http://www.professionelle-kinesiologie.de	Nach Vereinbarung
+36				3257	2076
+48,41	Helmut-Paul-Sportanlage			3268	2189
+75	TanzLounge Stadthagen	Am Hellweg 9	Stadthagen	3301	2193	05721 93937687	tanzlounge-stadthagen.de
+6	Augenarztzentrum Stadthagen	Am Helweg 11	Stadthagen	3306	2193	05721 995280	www.augenklinik.org	Mo, Di, Do 7:30–16:30; Mi 7:30–13:00; Fr 7:30–14:00
+39	Sporttreff	Allerfeld 3	Lüdersfeld	3301	2468		www.sporttreff.net
+31	Piya Thaimassage	Schwefelweg 29	Bad Nenndorf	3336	3604	05723 708128	http://www.piya-thai-massage.de	Mo–Fr 8:00–20:00; Sa 10:00–16:00; So, Feiertag zu
+66	Agnes-Miegel-Haus	Agnes-Miegel-Platz 3	Bad Nenndorf	3322	3742	05723 917317	http://www.agnes-miegel-gesellschaft.de	Mi 15:00–17:00; So 10:00–12:00
+52				3343	3746
+54	Minigolf Bad Nenndorf			3349	3786		http://www.minigolf-badnenndorf.de	Mo–Fr 13:00–17:00; Feiertag, Sa, So 11:00–17:00
+36				3333	3832
+44				3336	3884
+52				3336	3888
+46				3333	3889
+24	Therapiezentrum Meerbeck	Lange Straße 4	Meerbeck	3412	1525
+23	Hans-Ulrich Gromzik			3446	1559	05721 5066
+45				3385	2939
+1	Zahnarztpraxis Jana Buntke & Jan Wießner			3415	3135	05725 4142	zahnarzt-buntke.de	Mo–Do 8:00–20:00, Fr 8:00–12:00
+23	Ekkehard Dahm			3422	3137			Mo–Fr 8:00–12:00, Mo 16:00–19:00, Do 15:00–17:00
+60	Schützenhaus Beckedorf			3423	3140
+52				3450	3190
+45	Einzelner Basketballkorb			3435	3195
+1	Dr. Frank Pfingsten	Wilhelmstraße 10	Bad Nenndorf	3359	3710		http://zahnarztpraxis-dr-pfingsten.de	Mo 8:00–13:00, 14:30–17:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–17:00; Fr 7:30–11:30; nach Vereinbarung
+23	Landgrafenklinik	Bahnhofstraße 9	Bad Nenndorf	3357	3724	05723 702100	www.staatsbadnenndorf.de/landgrafen-klinik/
+8	Anatol Färber			3360	3733	05723 915056
+15	Rainer Ruprecht	Hindenburgstraße 13	Bad Nenndorf	3360	3734	05723 4634
+17	Karina Reents			3363	3734	05723 7484700
+16	Stephanie Ruprecht	Hindenburgstraße 13	Bad Nenndorf	3360	3734	05723 4634
+17	Peter Rabsch			3363	3734	05723 7484700
+10	Mathias Löffler			3363	3734	05723 7996466
+33	MediFit	Bahnhofstraße 8a		3357	3735	05723 702 573	medifitbadnenndorf.de	Mo–Fr 7:30–21:00; Sa 10:00–16:00; So 8:00–14:00
+1	Johannes Schinz und Kollegen			3366	3736	05723 4878	schinz.net
+10	Heinrich Brämswig			3367	3736	05723 4840
+29	perpedes			3376	3737	05723 74535
+40	VfL Bad Nenndorf			3418	3738		www.vfl-badnenndorf.org
+10	Andreas Ludwig			3362	3739	05723 6078
+16	Michaela Blume			3365	3740	05723 915997
+16	Patricia Müller			3365	3740	05723 915997
+31	Sinuan Thai Massage			3375	3741	05723 7985220
+51	Pumptrack Bad Nenndorf			3440	3741
+40	Landgrafen-Therme	Kurhausstraße 2	Bad Nenndorf	3369	3752	05723 702 650	www.staatsbadnenndorf.de/landgrafentherme/	Mo–Fr 13:00–20:00; Feiertag, Sa, So 8:00–18:00
+40	Hallenbad Bad Nenndorf	Bahnhofstraße 77	Bad Nenndorf	3434	3754	05723 5857
+40	Sporthalle Bad Nenndorf	Bahnhofstraße 65	Bad Nenndorf	3423	3754
+38	Vereinsheim	Bahnhofstraße 67a	Bad Nenndorf	3427	3754		vfl-badnenndorf.de
+50				3439	3755
+36	Bewegungspark			3366	3759			Immer offen
+80	Phoenix Kurlichtspiele Bad Nenndorf	Kurhausstraße 4	Bad Nenndorf	3354	3761	05723 748580	www.kino-badnenndorf.de
+6	Dr. Gerhard Janotte	Kurhausstraße 7	Bad Nenndorf	3377	3761	05723 3412		Mo–Fr 9:00–14:00
+0	Dr. Christine Schäfer	Kurhausstraße 7	Bad Nenndorf	3377	3761	05723 4232		Mo–Fr 8:00–12:00; Di, Do 15:00–18:00
+0	Silke Teebken	Kurhausstraße 7	Bad Nenndorf	3377	3762	05723 81334		Mo–Fr 8:00–12:00; Mo, Di, Do 16:00–18:00
+5	Dr. med. Ozan Angün, Dr. med. Michael Körner	Horster Straße 17	Bad Nenndorf	3388	3767	05723 1312		Mo, Mi 8:00–15:00; Di, Do 8:00–14:00, 14:30–18:00; Fr 8:00–13:30
+24	Gänsslen	Hauptstraße 13	Bad Nenndorf	3359	3786	0157 80453472
+86	Haus der Begegnung	Hauptstraße 36	Bad Nenndorf	3373	3814
+72	Ev. öffentliche Bücherei	Hauptstraße 36	Bad Nenndorf	3374	3816	05723 987165	www.kirche-bad-nenndorf.de/buecherei.html
+87	Kneipp Verein	Schmiedestraße 2	Bad Nenndorf	3373	3827
+29	Wellness-Shop	Hauptstraße 55	Bad Nenndorf	3380	3871
+39	MTV Waltringhausen			3435	4008
+33	EasyFitness	Piepmühle 11	Bad Nenndorf	3357	4036		easyfitness.club/studio/easyfitness-bad-nenndorf/
+41	TSV Wichtringhausen			3416	4344
+39	Sporthalle Niedernwöhren			3544	1444
+26	Maren Kahle			3472	1534	05721 8991703	www.ergo-kahle.de
+24		Niedernwöhrener Landstraße 10	Meerbeck	3472	1534	05721 993637	www.praxis-nicola-theiss.de/meerbeck/
+30	Naturheilpraxis Jacobs	Niedernwöhrener Landstraße 10	Meerbeck	3472	1534	05721 73010	www.naturheilpraxis-jacobs.de/html/	Mo, Di, Do, Fr 8:30–12:00; Mo, Di, Mi, Do 15:00–18:00
+24	Anja Langer			3497	1841
+42	Sportplatz Riepen			3489	3325
+33,34,41,40	Sportpark Bad Nenndorf	Rotrehre 22a	Bad Nenndorf	3457	3821	05723 6444	www.sportpark-bad-nenndorf.de
+46				3506	4559
+41	Sportfreunde Landringhausen			3511	4567
+67	Terrasse am Bistro			3577	33
+60	Schützenhaus Lahde			3643	35
+52				3642	1316
+50	Skaterbahn			3590	1452
+86	Bürgerhaus Nordsehl			3562	1819
+39	Gymnastikhalle			3559	1830
+52				3559	1836
+60	Schützenverein Nordsehl			3560	1840
+56	Reitstall Kastanienhof			3565	2085
+28	Psychotherapie für Kinder - Jugendliche - Familien	Schlesienstraße 1	Lindhorst	3596	2774	0179 2113926	www.psychotherapie-rahlfs.de
+39	alter Sportplatz			3582	2800
+72	Samtgemeindebücherei Lindhorst			3562	2805	05725 6187		Mo 9:00–11:00, 17:00–18:00, Mi 9:00–10:00, 17:00–19:00, Vormittags nur während der Schulzeiten
+39	Kreissporthalle			3575	2809
+39	Turnhalle			3571	2810
+23	Dr. med. Jörg Bode	Grüner Weg 5		3569	2834	05725 252		Mo 8:00–12:00, 16:00–19:00; Di 8:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+1	Thomas Dietrich	Bahnhofstraße 29	Lindhorst	3573	2841	05725 5087	www.dr-thomas-dietrich.de	Mo–Fr 9:00–12:00, 15:00–18:00; Mi 9:00–12:00
+66	Schaumburger Bergbau- und Heimat Museum			3590	2842		hof-guemmer.de
+33	Fitomat	Bahnhofstraße 39	Lindhorst	3593	2844		fitomat.club/de/studios/lindhorst	Immer offen
+1	Christian Raddatz, Birgit Raddatz	Bahnhofstraße 32a	Lindhorst	3576	2845	05725 4554	www.zahnaerzte-raddatz.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–17:00
+23	Eva Dongowski			3574	2848			Mo–Fr 9:00–12:00; Mo, Di, Do 16:00–18:00
+3		Bahnhofstraße 32	Lindhorst	3576	2848			Mo, Do 8:30–12:00, 15:00–16:00; Do 8:30–11:00, 16:00–18:00; Mi, Fr 8:30–13:00
+32		Bahnhofstraße 32	Lindhorst	3576	2848	0163 7227462
+26	Lindhorster Praxis für Ergotherapie und Rehabilitation			3570	2848	05725 701880
+1	Zahnärztin Olga Raßmann			3563	2876
+23	Gemeinschaftspraxis Kunze, Well-Kunze, Reike	Oststraße 10	Lindhorst	3563	2879	057255048
+46				3602	2910
+40	Solabali	In der Klahe 51	Lindhorst	3599	2915
+39	Mehrzweckhalle			3553	3521
+45				3576	3819
+46				3622	4742
+39	Sportplatz TSV-Groß Munzel			3626	4748		www.tsv-gross-munzel.de
+42	Tennisclub TV Lahde e.V.			3739	4
+50	Skateboard-/BMX-Anlage			3733	29
+39	Sporthalle Schulzentrum			3728	31
+26	Praxis für Ergotherapie Jessica Straten			3676	33
+41	Sportplatz			3734	35
+0	Allgemeinarztpraxis Dr. Kurth / Damsch	Ackerweg 24	Petershagen	3721	39	05702 1882		Mo 8:30–12:00, 15:30–18:00; Di, Mi 8:30–12:00; Do 15:30–18:00; Fr 8:30–12:00, 15:00–17:00
+3	Dr. T. Lüneburg (Gynäkologie)	Ackerweg 24	Petershagen	3721	39	05702 85892		Mo 8:00–13:00, 14:30–17:00; Di 8:00–13:00, 14:30–18:00; Mi 7:00–19:00; Do 9:00–16:00; Fr 8:00–14:00
+24	BeGeDi Physiotherapie			3663	46			Mo, Mi, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00
+33	Fit-Wins	Bückeburger Straße 13	Petershagen	3662	48	05702 8517617	www.fitwins.de	Mo–Fr 6:00–23:00; Sa, So 8:00–20:00
+1	Praxis Bultweg Sven Riechmann	Bultweg 45	Petershagen	3711	62	05702 1881	www.zahnarzt-riechmann.de	Mo, Di, Do 8:00–12:00, 13:30–18:00; Mi, Fr 8:00–12:00
+1	Zahnärzte Rahlfs & Vidahl	Schillerstraße 12	Petershagen	3701	66		www.zahnarzt-lahde.de
+56	Reithalle Bierde	Meierend 14	Petershagen	3718	390
+30	Malatelier Buntum	Osterend 8	Petershagen	3690	438		http://malatelier-buntum.de
+60	Schützenhaus Wiedensahl			3703	1196
+56	Reitanlage Mensching			3738	1885
+56	Round Pen			3740	1891
+56	Reithalle			3737	1896
+38,60	Vereinsheim Schützenverein Hülshagen und FFW			3677	2172
+60	Schützenhaus Lindhorst			3673	2889
+56	Reitsportcentrum Schaumburg	Schaumburger Straße 1a	Lindhorst	3704	2980
+56	Reiterhof Rehren			3726	3386
+60	Schützenverein Hohnhorst e.V			3662	3643		www.schuetzenverein-hohnhorst.de
+30	Praxis für Heilpraktik Malinowski-Born			3698	3684	05723 740060
+38,39	Zum Dorfkrug	Ohndorfer Straße 4	Hohnhorst	3684	3706
+24,31	Krankengymnastik und Massagepraxis Karla Heidorn			3747	3846	05723 748838	www.karlas-praxis.de
+27	Logopädie Lahde	Dingbreite 7	Petershagen	3762	5	05702 5880115	www.logopaedie-lahde.de
+24,26	Gemeinschaftspraxis David M. Gough & Linda-Ellen Schwarze Physio-, Manual- und …	Industriestraße 5	Petershagen	3820	37	05702 8 39 91 44	www.praxis-david-gough.de/index.php
+29	Seifert Fußpflege	Haferkamp 28	Petershagen	3814	186
+41	Sportplatz Gorspen-Vahlsen			3847	261
+39	Sporthalle Gorspen-Vahlsen	Im Loh 6	Petershagen	3849	273
+60	Schützenhaus „Zum Grünen Kranze“			3764	779
+23	Gemeinschaftspraxis Timo Krüger, Lorenz Feuerbach, Steffen Weber	Wilhelm-Busch-Straße 18	Wiedensahl	3832	1166	05726 9610		Mo–Fr 8:00–12:00, Mo, Di 15:00–17:00, Do 16:00–18:00 Nur nach telefonischer Voranmeldung
+66	Wilhelm Busch Geburtshaus	Hauptstraße 68	Wiedensahl	3812	1200	05726 388	www.wilhelm-busch-land.de
+24	GEMEINSCHAFTSPRAXIS SANDRA SCHÖNBECK & MAREN KAHLE	Hauptstraße 78	Wiedensahl	3825	1201	05726 9218223	www.physio-ergo-wiedensahl.de	Mo, Di, Do 8:00–18:00; Mi 8:00–17:00; Fr 8:00–14:00
+56	Tierhof Silas	Niedernholz 6	Lüdersfeld	3767	2422
+50				3843	2740
+44				3832	3758
+39	Sporthalle Haste			3780	3822
+1	Vitalzahn - Praxis für Zahnheilkunde			3797	3826	05723 8722	vitalzahn.de	Nach Vereinbarung
+45				3789	3832
+44				3788	3832
+52				3756	3860
+29	Susanne Daalmann			3785	3894	05723 82769	www.podopraxis-beautymed.de	Nach telefonischer Vereinbarung
+0	Hausarztpraxis Crispin Leukefeld	Hauptstraße 30	Haste	3791	3899	05723 981001	haste-hausarzt.de	Mi, Fr 8:00–12:00; Mo, Di, Do 8:00–14:00; Mo 17:00–19:30
+24,26,29	Therapiezentrum Haste	Hauptstraße 29	Haste	3802	3905	05723 9808033	www.therapiezentrum-haste.de	Nach Vereinbarung
+27	Omnia - Praxis für Sprachtherapie	Hauptstraße 29	Haste	3803	3906	05723 9827079	omnia-gesundheit.de
+28	Praxis für Psychotherapie	Hauptstraße 29	Haste	3804	3908	05723 9808694		Nach Vereinbarung
+86	Bürgerhaus Haste			3805	3918			Di, Do 16:00–18:00, Do, Fr 9:00–12:00
+24	Praxis für Physiotherapie			3815	3931	05723 9895930	360grad-chiropraktik.de
+60	Schützenhaus Haste	Hauptstraße 65	Haste	3831	3945			Fr 19:00–21:00
+50	Skateranlage auf dem Schützenplatz			3836	3951
+44				3837	3951
+45				3837	3952
+44				3787	3973
+30	Naturheilpraxis			3849	3978	05723 9087265	www.naturheilpraktik.net
+51	Dirtpark			3806	4023
+42	ETSV Haste Tennisheim			3805	4032	05723 981220	www.etsvhaste.com
+45				3849	4055
+41	TuSG Wiedensahl von 1906 e.V.	Hauptstraße 158	Wiedensahl	3923	1172		www.tusg-wiedensahl.de
+44				3854	3571
+52				3856	3571
+39	Sportplatz Haste			3897	3975
+46				3898	3977
+52				3895	3977
+38	ETSV Haste Sportheim	Hauptstraße 99	Haste	3892	3978	05723 82424	www.etsvhaste.com
+24,25	Andreas Kratzke	Kirchdamm 4	Wunstorf	3868	4516	050311789433	physiotherapie-kolenfeld.de
+44				3892	4559
+60	Schützenhaus	Ilser Brink 23	Petershagen	4048	476
+86	Jugendtreff			3952	2637
+72	Stadtbücherei			3951	2638	05725 9809686		Di 18:00–19:30, Do 16:00–17:30
+24	Therapiepunkt Sachsenhagen			3960	2646	05725 706700
+23	Praxis für Familienmedizin	Markt 9	Sachsenhagen	3966	2650	05725 7092790	www.familienpraxis-sachsenhagen.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00; Feiertag zu; Nach Vereinbarung
+23	Joachim Albrecht			3961	2655			Mo, Di 8:00–17:00, Do 8:00–18:00, Fr 8:00–14:00
+56	Pferdefreunde Wölpinghausen			3976	2966		http://westernreiter-schaumburg.de
+39	Kolenfeld			3979	4572
+60	Schießstand			4067	221
+39	Sporthalle TuS			4118	4317
+38	TuS Wunstorf Vereinsheim	Rudolf-Harbig-Straße 2	Wunstorf	4120	4317
+39	Barnestadion			4112	4337
+38,42	TuS Wunstorf Tennisabteilung Vereinsheim	In der Barne	Wunstorf	4086	4349
+40	Wunstorf Elements	Rudolf-Harbig-Straße 1	Wunstorf	4116	4363		www.wunstorf-elements.de/wunstorf-elements/
+44				4136	4403
+44				4131	4505
+45				4129	4505
+50				4125	4509
+75	Tanzcenter Wunstorf	Lise-Meitner-Straße 12	Wunstorf	4107	4561
+0	Alexander Blume	Dorfstraße 7	Petershagen	4166	92	05705 519		Mo 8:00–12:00, 17:00–19:00; Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–15:00
+66	Haus Windheim No.2	Im Grund 4		4152	127	05705 958580	www.windheimno2.de
+84	Angler Vereinsheim	An der Schleuse 4	Petershagen	4157	283
+39	Sporthalle Neuenknick	Turnhallenweg 1	Petershagen	4228	683
+56	Playfull Piaffe	Bahnhofstraße 36	Rehburg-Loccum	4162	1965
+24	Physiotherapie Wölpinghausen			4184	2395	05037 9309305	www.physiotherapie-woelpinghausen.de	Mo–Do 8:30–18:30, Fr 9:00–12:00
+40	Freibad Bokeloh	Steinhuder Straße 49	Wunstorf	4228	3741		www.wunstorf-elements.de/freibad-bokeloh/	2026 15. Mai–2026 20. Sep 10:00–19:00
+44				4183	3796
+45				4169	3832
+44				4171	3834
+44				4203	4180
+44				4170	4241
+45				4165	4242
+1	D8			4212	4298
+16,28	Gemeinschaftspraxis für Kinder- und Jugendpsychiatrie und -psychotherapie Dr. med. …	Barnestraße 42A		4180	4311	05031 705120	praxis-kjpp-wunstorf.de
+87	Kneipp Verein Wunstorf	Barnestraße 50	Wunstorf	4174	4314		kneippverein-wunstorf.de
+33	INJOY	Portlandstraße 3	Wunstorf	4199	4482
+53	Portland Bowling			4204	4497	050315171808	www.portlandbowling.de	Mo, Di zu; Mi–Fr 16:00–22:00; Sa, So 13:00–20:00; Feiertag offen Die Öffnungszeiten können vor und an Feiertagen abweichen!
+33	EasyFitness	Industriestraße 2A	Wunstorf	4171	4500	05031 7068862	easyfitness.club/studio/easyfitness-wunstorf/	Mo, Do 6:30–23:00; Di, Mi, Fr 8:00–23:00; Sa, So 9:00–19:00
+40	Naturerlebnisbad Luthe			4233	4719		www.naturerlebnisbad-luthe.de
+39	TSV Luthe			4239	4739		http://www.tsv-luthe.de
+24	Physiopraxis Grote-Sprick	Döhrener Straße 13	Petershagen	4275	381	05705 144880	www.physiopraxis-doehren.de	Mo–Fr 8:00–12:00, 15:00–18:00
+60	Schützenhaus	Meerstraße 6	Petershagen	4306	399
+73	Iuvare Beteiligungs- und Servicegesellschaft, Altenheim	Am Graben 11	Petershagen	4306	411
+23	Dr. med. Rudolf Pape			4294	417
+1	Zahnarztpraxis Lassek und Steinbock			4347	523
+63	Modellflugplatz Neuenknick			4270	991		msc-sperber-petershagen.de/wir-ueber-uns/unser-flugplatz
+67	Wilhelmsturm			4290	2212			So, Schulferien 10:00–18:00
+60	Schützenhause Wiedenbrügge			4281	2615		http://www.wiedenbruegge.net/Schuetzenverein/index.php
+1	Sascha Sgualdini	Lange Straße 93	Hagenburg	4294	3152	05033 9818888		Mo, Di, Do 8:00–12:30, 14:30–18:00; Mi, Fr 8:00–13:00
+27	Lara Neumann	Lange Straße 93	Hagenburg	4293	3154	05033 3912704	www.logopaedie-neumann.com
+74	Blue Bandits	Kanalsdamm 3	Hagenburg	4316	3155	05033 7016	www.blue-bandits.de
+30	Michaela Kabbe			4327	3208	05033 391239
+33	Fitness und Racketcenter Hagenburg	Am breiten Graben 27	Hagenburg	4270	3242	05033 971071
+56	Reithalle			4286	3249
+36	Mehrgenerationen-Bewegungspark / "Steinhuder-Meer-Straße"			4349	3257
+23	Anette Schleth	Lange Straße 4	Hagenburg	4339	3261			Mo–Fr 8:00–12:00, Di, Do 17:00–19:00; nach Vereinbarung
+72	Öffentliche Bücherei Hagenburg	Steinhuder-Meer-Straße 3	Hagenburg	4345	3265
+24	Julia Kühn	Steinhuder-Meer-Straße 3	Hagenburg	4345	3266	05033 69250		Nach Vereinbarung
+24,26	Praxis für Ergotherapie und Rehabilitation	Altenhäger Straße 1	Hagenburg	4340	3268	05033 963822		Nach Vereinbarung
+86	Jugendtreff Hagenburg	Altenhäger Straße 3	Hagenburg	4341	3269
+44				4297	3272
+33	Stark Athletic Club			4303	4224
+31	Gamrai Thai Wellness Oase			4298	4226
+35	TA Wingtsun			4299	4226	0176 72699477	tawtw.de
+86	Mehrgenerationenhaus	Bäckerstraße 6	Wunstorf	4261	4237
+36				4276	4238
+30	Naturheilpraxis Andrea Schwarze	Lange Straße 48		4256	4246	05031 9698073	www.andrea-schwarze-heilpraktikerin.de
+1	Dr. Silke Napp	Lange Straße 41-43	Wunstorf	4255	4248
+3	Dr. Agnes Sinzenich Gynäkologe	Lange Straße 41-43	Wunstorf	4254	4248
+32	Catherine Schulz Hebamme			4254	4248
+28	Dieter Fischbeck & Rainer Pusch Psychotherapeuten			4254	4248
+0	Wittum Eriksen			4258	4254	05031 12205
+16	Susanne Hannemann			4259	4257	0170 2006229	www.kjp-hannemann.de
+28	Ralf Jansen			4259	4257	05031 705 1117
+0,10	Praxisgemeinschaft für Familienmedizin	Hagenburger Straße 1	Wunstorf	4291	4266	05031 95130	www.arzt-wunstorf.de	Mo, Di, Do 7:00–18:15; Mi 7:00–14:00; Fr 7:00–14:00
+23	Medicum Wunstorf			4296	4272
+1		Neustädter Straße 7	Wunstorf	4309	4272
+1	Zahnarztpraxis Silke Bleischwitz			4280	4279	05031 3370	www.zahnaerztinnen-wunstorf.de
+31	Chang Noy Wellness Thaimassage			4316	4280			Mo 12:30–18:00; Di–Fr 10:00–18:00; Sa 10:00–17:00; So zu
+0,10	Praxisgemeinschaft für Familienmedizin	Neustädter Straße 8	Wunstorf	4308	4283	05031 95130	www.arzt-wunstorf.de	Mo, Di, Do 7:00–19:00; Mi 7:00–14:00; Fr 7:00–15:00
+79	Stadttheater	Südstraße 8	Wunstorf	4255	4287
+72	Abtei	Wasserzucht 1	Wunstorf	4268	4289			Mo 15:00–18:00; Di, Do 10:00–13:00, 15:00–18:00; Fr 9:00–13:00
+44				4297	4313
+39	Auehalle			4308	4322
+22	KRH Psychiatrie Wunstorf			4253	4353	05031 93 0	http://www.krh.eu/klinikum/PSW/
+39	Sporthalle Hölty I	Klosterweg 3		4265	4360
+39	Sporthalle Hölty II			4253	4376
+22	Kinder- und Jugendpsychiatrie Spiel und Ergotherapie	Gustav-Kohne-Straße 34A		4253	4394
+39	Sporthalle Oststadtschule			4293	4459
+44				4320	4479
+44				4332	4541
+44				4305	4565
+45				4309	4577
+0	Hausärztliche Gemeinschaftspraxis Luthe, Gunda Bock & Christian Seifert & Dr. Rolf …	Hauptstraße 34a	Wunstorf	4264	4710	05031 909030	www.hausarzt-luthe.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi, Fr–Sa 8:00–12:00
+24	Bettina Raders	Hauptstraße 41	Wunstorf	4273	4714
+60	Schützenverein Luthe e. V. von 1936	Bürgermeister-Ohlendorf-Weg 11	Wunstorf	4286	4718		http://www.sv-luthe.de
+1	Dr. Fiedler			4265	4718
+1	Zahnarztpraxis Schneider & Kollegen, Praxis-Wunstorf-Luthe	Hauptstraße 38a	Wunstorf	4268	4723	05031 77168	www.zahnarzt-wunstorf-luthe.de	Montag bis Freitag, Termine nach Vereinbarung
+23	Dr. Schiller Schäfke	Hauptstraße 58	Wunstorf	4286	4750
+27	Praxis für Logopädie Bodmann	Lilienweg 12	Wunstorf	4266	4806
+86	Jugendhaus Münchehagen			4424	1915
+40	Freizeitbad Münchehagen	Am Schacht 4	Rehburg-Loccum	4427	1923	05037 5258		Zu Winterpause seit 13.09.2026; Wiedereröffnung im Frühjahr 2027
+80	Dino Kino			4422	2001
+65	Dinopark Münchehagen	Alte Zollstraße 5	Rehburg-Loccum	4425	2012		dinopark.de
+66	Historische Badeanlagen			4375	2148
+22	Maßregelvollzugszentrum Niedersachsen			4372	2161	05037 90 0	www.mrvzn-badrehburg.niedersachsen.de
+32		Allee 2	Rehburg-Loccum	4396	2162	05037 3255
+0	Werner Dralle	Allee 4	Rehburg-Loccum	4400	2163			Mo, Di, Do, Fr 9:00–12:00, Mo, Do 16:30–18:00
+24	PhysioTeam	Allee 12	Rehburg-Loccum	4412	2167	05037 9696437	www.physioteam-hvl.de	Mo–Do 8:00–20:00, Fr 8:00–15:00
+60	Bürgerschützenverein Bad Rehburg	Plantagenweg 8a	Rehburg-Loccum	4423	2209
+39	TV Eiche Winzlar	Am Sportplatz 9		4443	2561		www.tveichewinzlar.de
+66	Ökologische Schutzstation Steinhuder Meer (ÖSSM)	Hagenburger Straße 16	Rehburg-Loccum	4427	2574		www.oessm.org
+38	ASV Petri Heil			4384	3227
+38,41,48,42,44	TSV Hagenburg	Steinhuder-Meer-Straße 12	Hagenburg	4360	3253	05033 980810	www.tsv-hagenburg.de
+44				4351	3267
+66	Bergbau Museum Schacht Weser	Schachtstraße 9	Hagenburg	4375	3487	05033 980713
+44				4407	3856
+65	Wasser und mehr, Erlebnispark Steinhude			4407	3860			Apr–Okt Feiertag, Mo–So 9:00–20:00
+60	Schützenhaus Blumenau			4381	4528
+56	Reithalle „Pferdeparadies Asche“	Brokenkamp 22	Petershagen	4496	498	05768 1654	http://pferdeparadies-familie-asche.de
+66	Web- und Textilmuseum			4478	1086
+60	Schieß-Sportzentrum Loccum			4494	1355
+39	Stadtsporthalle Loccum	Walter-Haaren-Straße 4	Rehburg-Loccum	4503	1439
+39	Halle für alle			4510	1444
+72	Klosterbibliothek			4517	1508
+72	Bibliothek des RPI			4509	1543
+2	Kieferorthopädische Praxis Loccum	Münchehäger Straße 15	Rehburg-Loccum	4530	1547	05766 941212		Mo–Do 9:00–13:00, 14:00–18:00
+1	Zahnarztpraxis Dr. Hoppe und Partner	Münchehäger Straße 13	Rehburg-Loccum	4533	1548		www.hoppe-u-partner.de	Mo–Fr 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 14:00–19:00
+52				4523	1556
+67	Wilhelmshöhe			4489	2095
+50				4453	2553
+54	Adventuregolf			4517	3485			Sep–Jun Feiertag, Mo–So 10:00–18:00; Jul–Aug Feiertag, Mo–So 10:00–19:00
+57	Bootsverleih Nolte	Alter Winkel 2	Wunstorf	4541	3500	05033 2919	www.bootsverleih-steinhuder-meer.de
+57	Bootsverleih			4549	3505		www.bootsverleih-steinhuder-meer.de
+66	Historische Kastenmangel			4538	3523	05033 911097	kastenmangel.de
+64	Insektenmuseum und Schmetterlingsfarm	Am Knick 5	Wunstorf	4530	3523	05033 939451	www.schmetterlingsfarmsteinhude.de	Feb 11:00–17:00; März–Jun 11:00–18:00; Jul–Aug Mo–So 10:00–18:00; Sep 11:00–18:00; 1. Okt–3. Nov 11:00–17:00
+1	Dr. Dirk Bredthauer und Kollegen	Graf-Wilhelm-Straße 17	Wunstorf	4544	3535			Mo–Do 8:00–19:00; Fr 8:00–17:00; Feiertag zu
+0,25	Hausärzte Bredthauer			4542	3536	05033 1084		Mo, Mi, Fr 8:30–12:30; Di 8:30–12:30, 16:30–18:00; Do 8:30–12:30, 16:30–18:00, 19:00–20:00
+39	Sporthalle Graf-Wilhelm-Schule	Meerstraße 10A		4504	3536
+52	Bouleplatz Steinhude			4526	3540
+24				4539	3565	05033 5002
+23	Dr. med. Ingfried Hobert			4539	3581	05033 95030	www.drhobert.de	Mo 8:00–12:00, 16:00–18:00; Di–Fr 8:00–12:00
+66	Freilichtmuseum Steinhuder Meer-Bahn e.V.			4515	3608		www.steinhuder-meer-bahn.de/museum/
+56	Koppelhof			4462	3691		www.koppelhof-steinhude.de/Startseite.html
+42	Tennisanlage Heimsen			4647	631
+23	Gemeinschaftspraxis Loccum	Leeser Straße 21	Rehburg-Loccum	4586	1484	05766 96060	www.praxisloccum.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+33	Fit & Fun Sport	Niedersachsenstraße 31	Rehburg-Loccum	4580	1490	05766 9416603		Mo–Do 9:00–12:00, 15:00–21:30, Fr 9:00–21:00, Sa, So 9:00–14:00
+28	Mirko Graßmann			4571	1497	05766 7202	www.kjpgrassmann.de	Mo–Fr 8:30–12:30, Mo, Di, Do 14:30–17:00; nach Vereinbarung
+55	Golfclub Rehburg-Loccum	Hormannshausen 2a	Rehburg-Loccum	4614	1743	05766 93017	www.golfclub-rehburg-loccum.de
+49	Hochseilgarten			4613	1827
+60	Schützenverein e.V. Rehburg Stadt	Karlsberg 3	Rehburg-Loccum	4603	2247		http://www.sv-rehburg-stadt.de
+67	Winzlarer Turm			4581	2809
+57	Pier 51			4552	3509
+66	Fischer- und Webermuseum	Neuer Winkel 8		4550	3528	05033 5599	www.steinhuder-meer.de/meer-erleben/meer-kultur-erleben/steinhuder-museen	Mai–Okt Di–Sa 13:00–17:00; Mai–Okt So 11:00–17:00
+57	Schaumburg-Lippischer Seglerverein e.V.	Steenewark 27	Wunstorf	4601	3574		www.slsv.de
+38,57	Hochschul-Segelclub Hannover			4613	3663		hsh-segeln.de
+39	Mehrzweckhalle	Am Bahnhof 14	Wunstorf	4565	3866
+66	JU52-Museum			4615	4110
+66	JU52-Halle			4614	4115
+67	Georg's Höhe			4609	4512
+31	Massagepraxis Vitalis			4610	4820
+67	Königs Blick			4674	563
+66	Heringsfängermuseum Heimsen	Am Mühlenbach 9	Petershagen	4651	602	05768 941855	www.heringsfaengermuseum.de
+29		Jägerstraße 19	Rehburg-Loccum	4693	2193	05037 7809883
+72	Stadtbücherei Rehburg-Loccum	Heidtorstraße 3	Rehburg-Loccum	4745	2274
+66	Heimatmuseum	Auf der Bleiche 2	Rehburg-Loccum	4746	2298
+40	Hallenbad Rehburg	Auf der Bleiche 9	Rehburg-Loccum	4740	2339		www.rehburg-loccum.de/kultur-tourismus/aktiv/baeder/hallenbad-rehburg/	Di–Do 13:00–21:00; Fr 7:00–22:00; Sa 7:00–18:00; So 8:00–17:00
+57	Baltische Segler-Vereinigung e.V.	Ostenmeer 61	Wunstorf	4693	3756	05033 8845	http://www.baltische-segler-vereinigung.de
+57	YSTM - Yachtclub Steinhuder Meer e.V.	Am Strande 1	Wunstorf	4721	3824		http://www.ystm.de
+38,57	Segler- Verein Großenheidorn von 1959 e.V.	Strandallee 3	Wunstorf	4727	3825		www.svg59.sw
+39	Turnhalle TSV Poggenhagen			4748	4462
+10	Praxis Dr. med. Hans-Jörg Baisch, Facharzt für Innere Medizin	Zur Siedlung 2	Petershagen	4798	1023	05768 259	praxis-wasserstrasse.de
+23	Gemeinschaftspraxis Rehburg	Heidtorstraße 12-16	Rehburg-Loccum	4759	2296			Mo, Mi 8:00–13:00; Di, Do 8:00–12:30, 16:00–19:00; Fr 8:00–12:30
+57	Bootsverleih Kielhorn / Winterlager	Meßloher Weg 1 b	Rehburg-Loccum	4839	2302	0163 2599796	www.bootsverleih-kielhorn.de
+26	Ergotherapie-Praxis Rehburg Loccum	Schmiedestraße 2	Rehburg-Loccum	4753	2302	05037 300264
+39	RSV Frischli Fußballstadion			4821	2343
+66	Benelli Bauer Museum	Mardorfer Straße 25	Rehburg-Loccum	4795	2367			Mo–Fr 10:00–18:00
+67	Aussicht "Sehbrücke Mardorf"			4835	3022
+67	Großenheidorner Turm			4827	3841
+67	Aussichtsturm			4827	3841
+24	Oswald Therapiezentrum			4837	4590
+67	Fuchsberg			4801	4822
+66	Heimatmuseum			4890	2890
+60	Schießanlagen Schützenverein Mardorf			4921	2925
+1	Praxis für Prophylaxe und Zahnheilkunde Dr. Holstein	Mardorfer Straße 28	Neustadt am Rübenberge	4916	2950	05036 747	http://www.zahnarzt-dr-holstein-neustadt.de	Mo, Di, Do 8:30–12:30, 14:00–18:00; Mi 7:00–11:30; Fr 8:30–12:30, 14:00–17:00
+67	SkyLoop			4891	3002		www.skyloop360.de
+49	SeaTree Abenteuerpark	Warteweg 4	Neustadt am Rübenberge	4876	3023		www.seatree.de
+46				4866	3046
+57	Segelclub Mardorf e.V.	Uferweg 128	Neustadt am Rübenberge	4882	3104
+67	Aussicht Sehsteg "Lüttjen Mardorf"			4887	3177
+38,57	Segel-Klub Minden e.V.			4894	3184
+57	Yacht-Club Niedersachsen e.V.	Uferweg 1	Neustadt am Rübenberge	4898	3197		www.ycn-hannover.de
+57	Bootsverleih Kielhorn / Steg N 21	Uferweg 257	Neustadt am Rübenberge	4901	3216	0163 2599796	www.bootsverleih-kielhorn.de	Täglich 11 bis 18 Uhr Wetterabhängig
+46				4929	3323
+68	Badestrand Weiße Düne			4930	3334
+57	Surfer’s Paradise	Ladenstraße 19	Neustadt am Rübenberge	4949	3394	05036 988119
+68	Surfstrand Mardorf			4942	3424
+39	Sporthalle Bunsenstraße			4941	4610
+1	MKG am Klinikum			4945	4644
+14	Dr. Ney und Dr. Isenbart	Lindenstraße 77	Neustadt am Rübenberge	4941	4649		diabetes-neustadt.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+11	Kardiologische Praxis Neustadt - Garbsen			4942	4650
+7	Fridolin Lindemann und Aleksandar Petrovski			4942	4651
+23	MVZ Onko Medical GmbH			4942	4652
+16	Gemeindepsychiatrisches Zentrum Neustadt am Rübenberge	Lindenstraße 77a	Neustadt am Rübenberge	4943	4653	05032 886900	http://www.gpz-neustadt.de	Mo–Fr 8:00–16:30
+22	KRH Klinikum Neustadt am Rübenberge	Lindenstraße 75	Neustadt am Rübenberge	4936	4661	05032 88 0	neustadt.krh.de
+55	Golfplatz am Steinhuder Meer			4985	2896		www.gpsm.de
+57	Akademischer Seglerverein zu Hannover	Hubertusstraße 5	Neustadt am Rübenberge	4995	3575		asvzh.de	Nicht öffentliches Vereinsheim
+67	Aussichtsturm Neue Moorhütte			4990	3594
+39	TSV Neustadt am Rübenberge			4965	4604
+83	Unser Feldhaus			4994	4823		gartenfreunde-neustadt-amrbge.de

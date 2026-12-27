@@ -1,0 +1,559 @@
+72	Bibliothek Berliner Platz	Berliner Platz 1	Erfurt	35	53	0361 6551587	www.erfurt.de/ef110071	Mo, Di, Do 10:00–18:00; Fr 10:00–16:00; Sa 10:00–13:00; Feiertag zu
+45				47	55
+86	Jugendclub "Berliner"	Berliner Straße 26	Erfurt	47	80
+45				14	82
+44				44	112
+38,53	SSV Erfurt Nord Abt. Kegeln	Essener Straße 16	Erfurt	34	120	0361 74 53 687	ssv-erfurt-nord.de/kegeln/
+45				33	127
+39	Sportanlage Essener Straße 16			30	130
+4	Kinder- und Jugendmedizin			50	154	0361 791 1234	www.kielstein.de	Mo 8:00–12:00; Di 14:00–16:00; Do 8:00–12:00; Feiertag zu
+1	Zahnmedizin			48	155	0361 792 0912	http://www.zahnarztpraxis-dr-reiter.de	Mo 8:00–12:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+0	Allgemeinmedizin			50	156	0361 791 1234	www.kielstein.de	Di 8:00–13:00; Do 14:00–17:00; Fr 8:00–13:00; Feiertag zu
+23	Ärztehaus im Rieth			49	156	0361 602 6026	http://www.aerztehausimrieth.de
+27	Logopädie			50	156	0361 343 29745	http://www.xn--logopdische-praxis-pekruhl-khc.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+3	Gynäkologie			47	157	0361 734 202		Mo 7:30–13:00; Di 13:00–18:00; Mi 13:00–18:00; Do 7:30–13:00; Fr 7:30–12:00; Feiertag zu
+19	Kinderchirurgische Gemeinschaftspraxis	Riethstraße 1a	Erfurt	26	200	0361 7461720	www.kinderchirurgie-erfurt.de	Mo–Do 8:00–16:00; Fr 8:00–15:00; Feiertag zu
+24	Physiotherapie	Riethstraße 1a	Erfurt	27	203	0361 7915648
+1	Zahnmedizin			29	203	0361 7912454
+86	Domino	Vollbrachtstraße 3	Erfurt	11	270		dom-inoev.de
+87	Eisenbahnclub Erfurt 1965 e.V.	Salinenstraße 141	Erfurt	1	274		www.eisenbahnclub-erfurt.de
+86	AJZ Erfurt	Vollbrachtstraße 1	Erfurt	8	276
+87	Werft 34	Salinenstraße 34	Erfurt	15	315		http://www.werft34.de
+33	McFit	Hugo-John-Straße 10	Erfurt	29	366	0361 653 8380	www.mcfit.com/de/studiodetail/info/erfurt.html	Immer offen
+87	Oldtimer-Club Erfurt	Salzstraße 6a	Erfurt	16	371
+0	Arztpraxis Eisenhauer & Kollegen	Gartenstraße 1	Erfurt	41	1023	036203 50090	arztpraxis-kerspleben.de	Mo 8:00–13:00; Di 14:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00
+44				46	1461
+39	Sportplatz Vieselbach			2	1522
+79	Hoftheater Niederzimmern	Auf dem Zieche 5	Grammetal	40	1908	036203 789330	www.hoftheater-niederzimmern.de
+56	Reitstall Gillsch	Auf dem Wartenberg	Grammetal	37	2012	036203 71885	reitstall-gillsch.jimdo.com
+45				25	3110
+42	Tennishalle TTV	Buttelstedter Straße 96	Weimar	18	3354		ttv-tennis.de/tennishalle
+44				26	3695
+46				31	3712
+38,41,53,44,46,48	TSV 1928 Kromsdorf	Dorfstraße 40	Ilmtal-Weinstraße	21	3716		tsvkromsdorf.net
+38,53	TSV 1928 Kromsdorf Kegelbahn	Weimarische Straße 36b	Ilmtal-Weinstraße	3	3756	03643 496558	tsvkromsdorf.net
+33	SportBurg	Burg Denstedt 1	Ilmtal-Weinstraße	7	3824	01578 3033123	www.sportburg.org	Mo–Fr 9:00–22:00; So, Feiertag 10:00–20:00
+39	Sporthalle zur Grundschule Herressen-Sulzbach	Schötener Straße	Apolda	26	4925
+10	Innere Medizin			81	1	0361 74436990	www.kielstein.de	Mo 8:00–13:00, 14:00–17:00; Di 14:00–17:00; Do 9:00–13:00
+4,12				81	2	0361 74436990	www.kielstein.de	Di, Mi 8:00–12:00; Fr 8:00–12:00
+7		Moskauer Platz 15		82	3	0361 734758	www.hno-brix.de	Mo, Do 9:00–13:00, 14:00–17:00; Di 13:00–19:00; Mi 9:00–13:00; Fr 9:00–12:00; Feiertag zu
+44				103	3
+0,25	Allgemeinmedizin	Moskauer Platz 15	Erfurt	82	3	0361 734749	www.kielstein.de	Mo 8:00–11:00, 13:00–15:00; Di, Mi 8:00–12:00; Do 13:00–18:00; Fr 8:00–12:00
+14	Endokrinologie			81	4	0361 744 36990	www.kielstein.de	Mo 8:00–13:00, 14:00–18:00; Di 10:00–13:00, 14:00–18:00; Mi 8:00–13:00
+23	Ärztehaus Moskauer Platz	Moskauer Platz 15	Erfurt	81	5
+19,8				82	5	0361 734 749	http://www.praxis-dr-baker.de	Mo, Di 8:00–13:00, 15:00–18:00; Mi 8:00–14:00; Do 8:00–13:00, 15:00–18:00
+17	Urologie			82	6	0361 734 743		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+6	Augenheilkunde			82	6	0361 734 803		Mo–Mi 7:30–13:00; Do 13:00–19:00; Fr 7:30–13:00
+24	Physiotherapie			81	6	0361 734 799	http://www.physio-moskauer-platz.de
+1	Zahnmedizin			82	6	0361 734 813	http://www.dr-hella-naumann.de	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 10:00–18:00; Fr 8:00–12:00
+86	Stadtteilzentrum Moskauer Platz	Moskauer Straße 114	Erfurt	106	18		www.erfurt.de/ef/de/leben/familien/familienangebote/mehrgenerationenhaus/index.html#slot_100_2/
+69	Pop-Up-Spielewelt	Berliner Platz 6		56	30		popup-spielewelt.de	Mo–Do zu; Fr 14:30–18:30; Sa–So 14:00–18:30
+86	Jugendhaus Moskauer Straße	Moskauer Straße 83a	Erfurt	105	51
+26	Ergotherapie	Berliner Straße 68a	Erfurt	58	58
+24	Physiotherapie	Berliner Straße 68a	Erfurt	59	59		www.vojta-erfurt.de
+27	Logopädie	Berliner Straße 68a	Erfurt	58	59
+44				71	74
+45				76	80
+50				106	82
+39	Sportpark Erfurt	Apoldaer Straße 20	Erfurt	116	95		www.sportpark-erfurt.de
+38	Ringer Sport Club Erfurt	Mittelhäuser Straße 27	Erfurt	107	143		ringen-erfurt.de
+53	Bowling Im Vilnius			55	145	0361 733 063	http://www.bowlingimvilnius.de	Mo–Do 11:00–23:00, Fr, Sa 11:00–1:00, So 10:00–19:00
+17	Urologie			54	146	0361 734743		Mo, Do 8:00–12:00, 14:00–17:00; Di–Mi, Fr 8:00–12:00
+24	Physiotherapie im Rieth	Mainzer Straße 35	Erfurt	51	155	0361 2624330	physiotherapie-im-rieth.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+75	TanzKreation Erfurt	Mainzer Straße 34	Erfurt	52	155	03616026724	www.tanzkreation.de
+24,27,26	IC Therapiezentrum	Mittelhäuser Straße 26	Erfurt	93	169		http://www.ck-therapie.de
+49	Nordwand Erfurt	Mittelhäuser Straße 75	Erfurt	75	199	0361 74378024	www.nordwand-erfurt.de	Di–So 10:00–22:30; Mo 14:00–22:30
+48	Turnzentrum Erfurt	Mittelhäuser Straße 21c	Erfurt	53	201
+33	CrossFit Erfurt	An der Lache 26	Erfurt	109	246		www.crossfiterfurt.com
+87	bärenstark	Alfred-Delp-Ring 8	Erfurt	142	254
+48	MyJump Thüringen	An der Lache 11	Erfurt	89	309	0361 23009520	myjump.de/erfurt/	Mo–Fr 10:00–20:00, Sa 10:00–22:00, So 10:00–20:00
+19	Chirurgische Praxis Herr Dipl.-Med. Hans-Georg Steuckart	Magdeburger Allee 197		57	322			Mo, Do 8:00–14:00, 15:00–16:00; Di 8:00–14:00, 15:00–18:00; Mi 8:00–15:00; Fr 8:00–14:00; Sa–So, Feiertag zu
+41	Sportplatz Kerspleben			51	979
+44				68	1021
+45				149	1096
+44				148	1098
+87	Verein der Natur- und Heimatfreunde Niederzimmern	Angergasse 8	Grammetal	56	1893	036203 60356	www.heimatverein-niederzimmern.de
+1	Zahnarztpraxis Köhler	Anger 4	Grammetal	78	1928	036203 50215
+24	Physiotherapie MeFiNo Physio	Unter dem Holzweg 10	Grammetal	74	1940
+0	Arztpraxis Scheit	Weimarische Straße 45	Grammetal	60	1977	036203 7410	www.kielstein.de/arzt/dipl-med-matthias-scheit/	Mo 8:00–13:00, 14:00–18:00; Di, Mi, Fr 8:00–13:00; Do 8:00–13:00, 14:00–15:00; Sa, So, Feiertag zu
+66	Ausstellung »Geschichte der Gedenkstätte Buchenwald«			129	2557		www.buchenwald.de/besuch/ausstellungen/gedenkstaettengeschichte
+60	Schützengilde Weimar			137	3071
+0	Arztpraxis Schöndorf	Schillerhöhe 28	Weimar	95	3313	03643 419866	www.arztpraxis-schoendorf.de
+86	Bürgerzentrum Weimar-Schöndorf	Carl-Gärtig-Straße 25a	Weimar	133	3344
+33	EasyFitness	Ernst-Busse-Straße 33		88	3349		easyfitness.club/studio/easyfitness-weimar/	5:00–24:00
+72	Schul- und Stadtteilbibliothek Schöndorf			139	3360
+86	Café Conti			147	3380		www.teamjugendarbeit.de/unsere-jugendclubs/cafe-conti.html
+53	Kegelbahn Sportheim Schöndorf			149	3409
+67	Fünf-Schlösser-Blick			119	3573
+79	KulturGut Ulrichshalben	Große Kirchgasse 17	Ilmtal-Weinstraße	120	4191	036462 929736	www.kulturgut-ulrichshalben.de
+46				136	4270
+42	Freiplatzanlage des TCA	Apoldaer Straße 1	Apolda	111	4969		www.tennisclub-apolda.de
+38,42	Tennisclub 1990 Apolda e.V. – Geschäftsstelle	Apoldaer Straße 1	Apolda	112	4969		http://www.tennisclub-apolda.de
+46			Apolda	115	4982
+39	SportlerInnengemeinschaft Moorental			114	4998
+33	Sport Frei 2.0	An der Schmalen Gera 4		175	136		www.sportfrei2punkt0.de	6:00–23:00
+45				198	154
+45				166	195
+86	Bürgerhaus Roter Berg	Karl-Reimann-Ring 14	Erfurt	170	199
+67	Berberberg Aussichtspunkt			230	214
+64	Thüringer Zoopark Erfurt	Am Zoopark 1	Erfurt	236	231	0361 751880	www.zoopark-erfurt.de	März–Okt: 9:00–18:00; Nov–Feb: 9:00–16:00 Letzter Einlass 30 Min. vor Schluss
+44				169	251
+44				198	281
+45				201	283
+1	Dr. Sieglinde Topf	Hegemalweg 32	Erfurt	169	287
+56	Reitschule und Pensionsbetrieb Reif	Im Querig 29	Ottstedt am Berge	179	2173	015120212291
+66	Buchenwald. Ausgrenzung und Gewalt 1937 bis 1945			235	2523		www.buchenwald.de/1452/	Apr–Okt: Di–So, Feiertag 10:00–18:00; Nov–März: Di–So, Feiertag 10:00–16:00
+66	Ausstellung zur Geschichte des sowjetischen Speziallagers Nr. 2			241	2523		www.buchenwald.de/geschichte/online-ausstellungen/specialcamp2
+46				218	3090
+87	Heimatverein Hermann Ließ	Dr.-Theodor-Neubauer-Siedlung 10	Ilmtal-Weinstraße	192	4235
+29	Fußpflege Stiehler	Liebstedter Straße 23	Ilmtal-Weinstraße	215	4257	036462 32242
+74	Fanfarenzug Oßmannstedt	Liebstedter Straße 15	Ilmtal-Weinstraße	208	4257
+66	Wielandgut	Wielandstraße 16	Ilmtal-Weinstraße	164	4262		www.klassik-stiftung.de/wielandgut-ossmannstedt
+38,46,48,41,44,53	Oßmannstedter Sportverein	Friedrich-Ludwig-Jahn-Straße 13	Ilmtal-Weinstraße	166	4307
+38,84	Angler Apolda OG Oßmannstedt	Friedrich-Ludwig-Jahn-Straße 6	Ilmtal-Weinstraße	173	4309	036462 32170
+87	Oßmannstedter Schlepperfreunde	Kirchgasse 5a	Ilmtal-Weinstraße	178	4312
+87	Oßmannstedter Carneval Verein	Gagarinplatz 1	Ilmtal-Weinstraße	205	4356
+46				338	1830
+45				337	1833
+45				330	2809
+44				322	3661
+44				333	4882
+86	Bürgerhaus	Kühnhäuser Straße 1	Erfurt	400	22
+24	Lamm Physiotherapie	Erfurter Straße 72	Erfurt	351	30
+66	Kolonialwaren - Kurt John	Marbweg 7	Erfurt	428	87
+46				375	729
+46				421	1321
+44				359	2288
+39	Freizeitbad Ottmannshausen			424	2504		http://vg-berlstedt.de/pages/orte-der-vgem/berlstedt-mit-ot-ottmannshausen-stedten-hottelstedt/freibad.php
+66	Kloßmuseum	Heichelheimer Hauptstraße 3	Am Ettersberg	415	3104	03643 441 2223	www.thueringer-kloss-welt.de/thueringer-klossmuseum.html	Mo–Fr 9:00–17:00; Sa, So, Feiertag 11:00–17:00
+86	Bürgerhaus Akazienhof	Heichelheimer Hauptstraße 34	Am Ettersberg	427	3145
+44				524	378
+75	Tanzschule Gerbe	Erfurter Landstraße 50	Erfurt	460	417		tanzschulegerber.de
+31	Sinnesspiel	Erfurter Landstraße 45	Erfurt	486	419
+46,45				481	432
+38,35	JSC Stotternheim "Jigoro Kano" e.V.			492	438		www.judo-stotternheim.de
+44				529	476
+44				506	499
+68	FKK-Strand			493	515
+46				515	515
+45				513	518
+40	Strandbad Stotternheim			500	522		http://www.erfurter-seen.de/freizeit/strandbad_sto.htm	15. Jun–23. Aug: 9:00–21:00; 9. Mai–14. Jun, 24. Aug–9. Sep: 10:00–20:00
+84	Anglerverein Stotternheim 1960e.V.			534	535		www.anglerverein-stotternheim.de
+67	Galgenhügel			541	827
+0	Arztpraxis Eisenhauer & Kollegen	Wilhelm-Pieck-Straße 28	Udestedt	491	1287	036203 253230	arztpraxis-kerspleben.de	Mo 15:00–17:00; Fr 8:00–11:00
+53	Kegelbahn Liebstedt			462	4086
+67	Günthers Ruh			503	4835
+67	Hopp-Berg			544	4918
+44				630	444
+50				631	444
+56	Reitverein Kinderleicht	Am Teiche 4b	Erfurt	633	482		http://reitverein-kinderleicht.de
+66	Mechanika da Vinci			580	3763		http://www.mechanica-da-vinci.de
+0,25	Facharzt für Allgemeinmedizin Gottweiss	An der Leite 19	Ilmtal-Weinstraße	569	4388	036462 30182	http://www.praxis-gottweiss.de	Mo, Do 8:00–12:00, 13:30–18:00; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+63	Modellflugvein Oßmannstadt	Am Gasselberge 5	Ilmtal-Weinstraße	579	4421	036462 32608	mfv-ossmannstedt.de
+86	Bürgerhaus			711	149
+67	Nödaer Warte			714	210
+67	Beizberg			720	359
+46				707	369
+58,57	Lago di Alpi - aqua-FUN® Wassersportcenter			731	410		www.lagodialpi.de
+57	Club maritim Erfurt	Am Alperstedter See 1	Nöda	714	417		http://www.seesport-erfurt.de
+39	Wassersportschule Nautic			716	418
+45				706	1409
+44				706	1416
+0	Allgemeinmedizin	Geschwister-Scholl-Straße 1a	Am Ettersberg	738	3405
+1		Karlsplatz 9	Am Ettersberg	744	3460			Mo–Fr 8:00–12:00, 14:00–18:00
+39,38	SV Concordia Riethnordhausen			833	53
+86	Bürgerhaus			822	1064
+44				830	1095
+64	Erlebniswelt tirica	Mühlstraße 76	Am Ettersberg	789	2091		http://www.tirica.de	Okt–Apr zu
+44				845	3717
+86	Seniorentreff	Untere Dorfstraße 122	Riethnordhausen	854	17
+67	Nurzner Wanderhütte zur Thüringer Laterne			878	29
+79	Freilichtbühne			930	479
+44				933	978
+50				927	1044
+46				921	1047
+56	Reitanlage An den Hofstätten			937	1637
+79	Freilichtbühne			872	3074
+86	Bürgerzentrum			872	3087
+44				861	3228
+46				855	3688
+63	Luft-Sport-Club Erfurt			957	690		http://lsc.a-s-consulting.de/web/
+67	Hornsberg			978	1093
+1	Zahnmedizin	Erfurter Straße 3	Schloßvippach	1029	1399		www.zahnarztpraxis-bodewald.de	Mo, Mi, Fr 8:00–13:00, Di, Do 13:00–19:00
+44				1027	1430
+56	Zucht- und Pensionsstall Grammemühle			1155	530		http://www.reiterforum-thueringen.de/index.php/Zucht-_und_Pensionsstall_Grammem%C3%BChle_b._Erfurt
+38,41,48,53	Sprötauer Sportverein	Zur Waldbühne 8	Sprötau	1225	1993		www.sproetauersv.de
+40	Freibad Buttstädt			1167	4120
+63	Modellflugverein "Otto Liliental" Sömmerda e.V.			1309	1466		mfvsoemmerda.de
+87	Vogelsberger Carneval Verein	Neumärker Tor 1	Vogelsberg	1319	2450	036372 170012
+45				1403	1
+44				1404	2
+72	Landfrauenbibliothek			1354	3598			Di 14:00–18:00
+78	Kulturhaus			1354	3599
+44				1511	358
+72	Bücherstube			1544	397			Mi 16:00–18:00
+0,10,11	MED:ON MVZ	Erfurter Straße 45	Sömmerda	1489	1144		med-on-mvz.de/standorte/hausarzt-soemmerda/
+44				1461	1149
+86	Bürgerzentrum "Bertha von Suttner"			1548	1351			Mo–Fr 7:00–9:30, Mo, Mi, Do 13:00–16:00, Fr 13:00–14:30
+45				1537	1371
+50				1537	1374
+44				1547	1390
+24	Physiotherapie Abramowsky			1553	409
+46				1558	717
+46				1573	1101
+38,57	Kanu-Club Sömmerda	Riedtorstraße 12c	Sömmerda	1576	1104		www.kc-soemmerda.de
+57	Kanu am Ried			1566	1111		kanu-am-ried.de	Di–Fr 13:30–20:00; Sa 9:00–20:00
+40	Freibad Sömmerda			1595	1121
+46				1603	1122
+40	Schwimmhalle			1645	1144
+44				1570	1156
+78	Volkshaus	Weißenseer Straße 35	Sömmerda	1643	1156
+66	Historisch-Technisches Museum im Dreyse-Haus	Weißenseer Straße 15	Sömmerda	1632	1162	03634 6929855	www.soemmerda.de/tourismus-kultur/kultureinrichtungen/historisch-technisches-museum	Mo, Di, Do 10:00–18:00; Fr 10:00–13:00; So 14:00–17:00; Mi, Sa, Feiertag zu
+72	Stadt- und Kreisbibliothek	Weißenseer Straße 15	Sömmerda	1633	1164	03634 623092	dreysehaus.bibliotheca-open.de	Mo, Di, Do 10:00–18:00; Fr 10:00–13:00; So 14:00–17:00; Mi, Sa zu
+19,8	MVZ Bad Berka | Filiale Sömmerda	Parkweg 9	Sömmerda	1640	1175	03634 39017	mvz.zentralklinik.de/standorte/soemmerda/chirurgie.html	Mo 8:00–12:00, 12:30–15:00; Di 8:00–13:30; Mi, Fr 8:00–13:00, Do 8:00–12:00, 13:00–17:00; Sa, So, Feiertag zu
+1	Zahnmedizin	Rannstedter Straße 31	Sömmerda	1560	1181	03634 610000	dr-arnold-kotzan.de	Mo 7:30–12:00, 13:00–17:00; Di 7:30–12:00, 13:00–18:00; Mi, Do 7:30–12:00, 13:00–15:30; Fr 7:30–13:00; Sa, So, Feiertag zu
+1	Steffen Palmer	Lange Straße 58	Sömmerda	1602	1181	03634 39010	www.zahnarzt-palmer.de	Mo, Di, Do 7:30–12:00, 13:00–18:00; Mi 7:30–12:00, 13:00–15:00; Fr 7:30–12:30; Sa, So, Feiertag zu
+1	Dr. Holger Haupt	Parkweg 6	Sömmerda	1639	1186	03634 30923	www.hauptzahnarzt.de	Mo, Mi 7:30–18:00; Di, Do 7:30–16:30; Fr 7:30–17:00; Sa, So, Feiertag zu
+73	Städtische Musikschule			1612	1186
+39	Gesund & Vital			1590	1187
+66	Schaudepot	Poststraße 18	Sömmerda	1643	1208			Mo 9:00–12:00
+72	Kinderbibliothek	Kölledaer Straße 30	Sömmerda	1585	1209			Di 13:00–18:00
+23	Strahlentherapie und Radioonkologie			1613	1213		www.strahlentherapie-erfurt.de
+11,10	Praxis für Innere Medizin und Kardiologie			1617	1215	03634 521570
+45				1576	1217
+22	KMG Klinikum Sömmerda	Bahnhofstraße 36	Sömmerda	1621	1219	03634 520	kmg-kliniken.de/kmg-klinikum-soemmerda/
+23	MVZ Bad Berka	Am Rothenbach 41	Sömmerda	1598	1230
+1	Gemeinschaftspraxis Sömmerda	Bahnhofstraße 21	Sömmerda	1645	1256	03634 621079	zahnarzt-soemmerda.de	Mo, Di 7:00–18:30; Mi, Do 7:00–12:00, 13:30–18:30; Fr 7:30–12:00, 13:00–15:30; Sa, So, Feiertag zu
+44				1602	1276
+1	Dipl. stom. Frank Sandhöfer	Straße des Aufbaus 3a	Sömmerda	1587	1280	03634 621341	www.zahnarztpraxis-sandhoefer.de
+45				1595	1281
+39	Kurt-Neubert-Sportpark			1631	1359
+38,41	SV Lossatal Großneuhausen 1990			1581	2819		www.sv-lossatal-grossneuhausen.de
+60	Schützenverein "Nicolaus v. Dreyse" Sömmerda e. V.			1672	1085
+39	Seesportverein Sömmerda e.V.			1671	1100		http://www3.ssvsoemmerda.de
+16,15,28	Klinik für Psychiatrie und Psychotherapie	An der Langen Brücke 1	Sömmerda	1664	1137	03634 31477 10
+23	Ärztehaus am Wasserturm	Rheinmetallatraße 10	Sömmerda	1683	1165
+0	Praxis am Wasserturm			1683	1165
+33	Zierenner Sportbetreuung			1676	1173	0172 5741017	www.zierenner-sportbetreuung.de
+33	goodlife			1693	1179		www.goodlife-fitness.club
+23	Ärztehaus	Franz-Mehring-Straße 8	Sömmerda	1660	1179
+2	KieSö - Kieferorthopädie Sömmerda	Schillerstraße 26	Sömmerda	1657	1250	03634621296	kfo-soemmerda.de	Mo–Do 9:00–12:00; Mo, Do 13:15–18:00; Di 13:15–15:00; Fr Nach Vereinbarung; Sa, So, Feiertag zu
+23	Schmidt			1745	4197
+66	Bauernmuseum			1732	4238
+67	Heppchenviertelblick			1744	4261
+67	Ulrichsruh			1725	4312
+67	Königsblick			1734	4499
+38,53	Kegelverein KSV "Am Anger" Kölleda	Angerstraße 1	Kölleda	1848	2387		www.kegelverein-koelleda.de/webseite/
+22	MVZ Kölleda			1842	2463
+1	König			1757	4183
+23	Kühner			1753	4184
+72	Stadtbibliothek Rastenberg			1768	4214			Di 14:00–18:00, Do 9:00–12:00
+67	Mühltalblick			1776	4237
+67	Fuchsturm			1771	4248
+41	FC Weißensee 03			1942	636
+45				1875	2380
+44				1872	2382
+66	Schüttboden von 1888			1857	2444
+24,31	Physiotherapie- und Massagepraxis Vogt & Kaps	Brückenstraße 32	Kölleda	1896	2463	03635 401400	physio-massage-koelleda.de	Mo–Do 7:00–20:00; Fr 7:00–18:00; Feiertag zu; nach Vereinabrung
+32	Hebamme Bärbel Büchse	Brückenstraße 32	Kölleda	1898	2463	03635 401730		Nach Vereinbarung
+29	Fußpflege Birgit Kunze	Brückenstraße 32	Kölleda	1897	2464	03635 492921		Nach Vereinbarung
+23	Gesundheitszentrum Mitte			1896	2464
+0,10	Allgemeinmedizin	Brückenstraße 32	Kölleda	1898	2464	03635 4889963		Mo 8:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+4	Kinder- und Jugendmedizin	Brückenstraße 32	Kölleda	1897	2464	03635 483248		Nach Vereinbarung
+1	Zahnärztliche Berufsausübungsgemeinschaft K. Bernhardt, I. Glorius & K. Bäger	Brückenstraße 32	Kölleda	1896	2465	03635 482313	www.zahnarzt-koelleda.de	Mo–Do 8:00–19:00; Fr 8:00–13:00; Feiertag zu
+66	Funkwerkmuseum	Markt 3	Kölleda	1893	2481		www.koelleda.de/freizeit/museen/funkwerkmuseum.html	Di–Fr, So 14:00–16:00
+0	Allgemeinmedizin			1872	2488			Mo, Mi, Fr 7:00–12:00, Mo, Do 15:00–18:00, Di 8:00–13:00, Do 7:00–11:00
+66	Heimatmuseum Kölleda	Roßplatz 39	Kölleda	1880	2489	03635 482 887		Di–Fr 14:00–16:00; So 14:00–16:00
+72	Stadtbücherei Kölleda			1868	2491
+80	Zeltplatzkino			1873	4230
+40	Waldschwimmbad Rastenberg			1885	4257		http://www.waldschwimmbad.com
+46				1895	4271
+40	Stadtbad			2047	695
+46				1991	1456
+66	Heimatmuseum Leubingen	Werner-Seelenbinder-Straße 4	Sömmerda	2009	1515		heimatfreundeleubingen.de
+86	Bürgerhaus Bayerischer Hof	Bahnhofstraße 14	Ostramondra	1999	3298		http://www.ostramondra.de/index.php/bayrischer-hof.html
+74	Verein für Fanfarenmusik Bachra			1977	3558
+24	Praxis für Physiotherapie Helmboldt	Von-Werthern-Platz 64	Rastenberg	1988	3569	036378 78777		Mo–Fr 8:30–18:30; Sa, So, Feiertag zu
+74	Fanfarenzug Bachra	Planstraße 136	Rastenberg	1969	3610		www.fanfarenzugbachra.de
+40	Streitseebad Kölleda			2052	2224
+86	Bürgerhaus Battgendorf			2050	2578
+46				2115	3019
+86	Bürgerhaus Waltersdorf	Dorfstraße 42	Weißensee	2202	1165
+64	Wildpark			2177	3423
+66	Förderverein Schloss Beichlingen			2348	2597		http://schloss-beichlingen.de/index.php/verein/museumsshop
+56	Finne-Reiterhof	Platz der Freundschaft 41	Kölleda	2265	2950	03635 403483	http://www.reiterhof-viol.de
+64	Tiergehege			2523	501
+74	Hopfentaler Musikanten	Gewalt 56a	Kindelbrück	2606	355	036375 58559	http://hopfentaler-musikanten.de
+87	Heimatverein Findlingspyramide	Schulplatz 27	Kindelbrück	2603	387	036375 58523
+40	Freibad Kindelbrück			2647	819			Mo–Sa ab 17:00; So ab 11:00
+64	Mufflongehege			2620	3887
+66	Heimatmuseum "Alte Schule" Wiehe	Kirchstraße 3	Roßleben-Wiehe	2650	4127	034672 8920		Mo–Fr 14:00–16:00; Sa–So zu
+66	Rathaus & Rankemuseum	Leopold-von-Ranke-Straße 33	Roßleben-Wiehe	2648	4139	034672 890		Di 9:00–11:00, 12:30–18:00; Fr 9:00–11:00
+10	Dr. med. Harald Weidinger Internist	August-Bebel-Allee 5	Roßleben-Wiehe	2636	4202	034672 65468	www.praxis-dr-weidinger.de	Mo–Di 7:00–12:00, 16:00–18:30; Mi 7:00–12:00; Do 7:00–12:00, 16:00–18:30; Fr 7:00–12:00; Sa–So zu
+65	Kultur mit Pfiff – Modellbahn Wiehe	Am Anger 19	Roßleben-Wiehe	2611	4203	034672 83630	www.modellbahn-wiehe.de	Mo–So 10:00–18:00 letzter Einlass 17 Uhr
+65	Modellbahn Wiehe			2605	4213
+65	Erlebnistierpark Memleben	Mönchsweg 1	Kaiserpfalz	2646	4947	034672 69640	erlebnispark-memleben.de	Mo–Fr 10:00–17:00
+66	Steinrinne Bilzingsleben	Zur Steinrinne 1	Kindelbrück	2724	594	036375 50249	http://www.steinrinne-bilzingsleben.com
+78	Künstlerhaus Thüringen	Schloßplan 1	Kindelbrück	2703	1358		kuenstlerhaus-thueringen.de
+40	Freibad Harras			2731	2356
+46				2731	2364
+86	Kulturhaus Hauteroda			2651	2780
+39	Turnhalle			2676	4015
+40	Freibad Familienbad Wiehe			2672	4041
+24	Physiotherapie			2694	4049
+14	Diabetologische Schwerpunktpraxis Magdalena Koehn	Leopold-von-Ranke-Straße 90	Roßleben-Wiehe	2665	4096	034672 65586	http://www.schwerpunktpraxis.de/m-koehn	Mo–Do 7:30–11:30, 16:00–18:30; Mi 7:30–11:30, 13:30–16:00; Fr 7:30–11:30; Sa 10:00–11:00; So zu
+72	Stadtbibliothek Wiehe	Kirchstraße 3	Roßleben-Wiehe	2650	4126	034672 8245		Di 13:30–17:00; Do 13:30–17:00
+24	Physiotherapie Birgit Lambert	Oertelstraße 7	Roßleben-Wiehe	2674	4129	034672 82027
+24	Physiotherapie Ellen Seyffert	Am Friedhof 8	Roßleben-Wiehe	2652	4181	034672 60437
+66	Kloster und Kaiserpfalz Memleben	Thomas-Müntzer-Straße	Kaiserpfalz	2664	4967	034672 60274	www.kloster-memleben.de	Mo–So 10:00–18:00
+0,10	Arztpraxis Sidorowicz	Am Schulplatz 24	Kindelbrück	2812	682	036375 50349		Mo, Mi–Fr 7:30–13:00; Di 14:30–18:00; Sa, So, Feiertag zu
+72	Gemeindebibliothek Gorsleben	Dorfstraße 41	An der Schmücke	2774	1832	034673 91271		Mi 16:00–17:00; Do–Di zu
+44				2757	2818
+87	Donndorfer Carnevalsverein	Reinsdorfer Straße 3	Roßleben-Wiehe	2939	3699
+1	Zahnarztpraxis Zöller	Bahnhofstraße 9	Roßleben-Wiehe	2939	3733	034672 81464
+39	Turnhalle	Bahnhofstraße 9a	Roßleben-Wiehe	2939	3741
+45				2949	4265
+77	VHS Bildungswerk	Wendelsteiner Straße 63	Roßleben-Wiehe	2929	4422
+46				3050	1988
+86	Jugendbegegnungszentrum Heldrungen	Schloßstraße 5a	Heldrungen	3006	2216		www.jbz-heldrungen.de
+38,41	SG Grün-Weiß Donndorf	Große Weidengasse 3	Roßleben-Wiehe	2954	3738	034672 65625	www.rossleben-wiehe.de/freizeit/vereine/vereine-donndorf/sg-gruen-weiss-donndorf-e-v.html
+60	Bogensportverein "Stumpfer Pfeil" Roßleben e.V.	Bottendorfer Straße 38a	Roßleben-Wiehe	2966	4218
+39	Turnhalle			2957	4275
+44				2959	4277
+0	Dipl.-Med. Elke Panitz Allgemeinmedizin	Dahlienring 30	Roßleben-Wiehe	3007	4280	034672 90570
+10	Dipl.-Med. Birgit Pröseler Innere Medizin	Dahlienring 31	Roßleben-Wiehe	3007	4287	034672 82311
+45				2957	4291
+86	Freizeitzentrum und Mehrgenerationenhaus Roßleben	Fritz-Hofmann-Straße 11	Roßleben-Wiehe	2967	4300	034672 93783	http://www.kjr-kyffhaeuserkreis.de	Mo–Di 9:00–19:00; Fr 9:00–20:00; Sa zu; So 14:00–19:00
+0	Dr.-Med. Olaf Krause Allgemeinmedizin			2952	4310
+1	Dr. med. dent. Hoffmann und Marcinkowski Zahnärztliche Gemeinschaftspraxis			2953	4310
+0	Dr.-Med. Adelheid Eigendorff Allgemeinmedizin	Fritz-Hofmann-Straße 1	Roßleben-Wiehe	2973	4318
+72	Stadtbücherei Roßleben	Schillerstraße 7	Roßleben-Wiehe	3002	4322
+0	Dipl.-Med. Sylvia Montag Allgemeinmedizin	Fritz-Hofmann-Straße 2	Roßleben-Wiehe	2978	4326
+1	Dipl. Stom. Almut Spillmann Zahnärztin	Ernst-Thälmann-Straße 28	Roßleben-Wiehe	2979	4335
+24	Physiotherapie Nindelt	Ziegelrodaer Straße 66	Roßleben-Wiehe	3004	4347
+24	Physiotherapie Voigt	Friedenstraße 1	Roßleben-Wiehe	2970	4353
+3	Dipl.-Med. Brandl und Hillwig Gynäkologische Praxisgemeinschaft	Friedenstraße 1a	Roßleben-Wiehe	2970	4354	034672 81312	http://www.frauenaerzte-badfrankenhausen.de	Mo 15:00–19:00; Mi 8:00–14:00; Fr 8:00–16:00
+53	Bundeskegelbahn	Ziegelrodaer Straße 94a	Roßleben-Wiehe	3028	4365	034672 65644	http://www.ksv92rossleben.de
+67	Konstein			3135	332
+86	Bürgerhaus			3076	481
+40	Schwimmbad Oldisleben			3106	1578
+46				3111	1580
+66	Zuckerfabrik Oldisleben	Esperstedter Straße 9	An der Schmücke / OT Oldisleben	3130	1731	034673 78562	zuckerfabrik-oldisleben.de
+40	Naturschwimmbad Heldrungen			3054	1981		www.stadtanderschmuecke.de/seite/644236/naturschwimmbad-heldrungen.html
+67	Unstrut-Talblick			3114	2878
+0	Dr.med. Folko Marx Allgemeinmedizin			3063	4023
+1	Dipl.-Stom. Dagmar Möbes Zahnärztin			3062	4024
+4	Dr. med. Ines Marx Kinderheilkunde			3062	4026
+83	Kleingartenanlage "Waldblick Roßleben"	Heinrich-Heine-Straße 18	Roßleben-Wiehe	3052	4320	034672 662900	http://www.waldblick-rossleben.de
+40	Freibad Roßleben	Hohlweg 1	Roßleben-Wiehe	3061	4567		http://freibad.stadt-rossleben.de
+44				3051	4611
+24	Physiotherapie Edda Haustein	Bahnhofstraße 21	Gehofen	3227	3185	03466 320691
+39	Vereinsheim und Turnhalle	Bahnhofstraße 7	Gehofen	3204	3249
+60	Großkaliberschießstandanlage			3216	3945
+39	TUS Ziegelroda			3324	4702
+66	Heimathaus Göllingen			3434	131
+38,41	SV Eintracht Bretleben			3381	2252
+38	SV Eintracht Bretleben			3362	2323
+46				3399	2830
+39	Feuerwehrplatz	Ried	Ritteburg	3436	3305
+45				3432	3323
+86	Bürgerhaus Kalbsrieth	Am Umfluter	Kalbsrieth	3436	3329
+38,41	Kalbsriether SV	Am Umfluter	Kalbsrieth	3439	3334
+46				3441	3339
+84	Vereinsheim Sportfischereiverein Thüringer Pforte			3543	934
+10	Internisten Dr. Eckstein u. Dr. Mihov - DRK MVZ Bad Frankenhausen	Bahnhofstraße 13a	Bad Frankenhausen/Kyffhäuser	3520	973
+2	Kieferorthopädie Nicola Planz	Bahnhofstraße 9	Bad Frankenhausen/Kyffhäuser	3524	974
+39	Turnhalle Bahnhofstraße			3528	990
+1	Zahnarztpraxis Mandy Schmugge	Schloßstraße 15	Bad Frankenhausen/Kyffhäuser	3533	1009
+72	Stadt- und Kurbibliothek „J. Friedrich Wilhelm Zachariä"	Schloßstraße 11	Bad Frankenhausen/Kyffhäuser	3544	1017			Di 10:00–18:00; Do 10:00–16:00; Fr 10:00–14:00
+66	Regionalmuseum	Schloßstraße 13	Bad Frankenhausen/Kyffhäuser	3539	1018	034671 6 20 86	www.regionalmuseum-bfh.de	Feiertag, Di–So 10:00–17:00
+82	Vereinsheim Schachverein capablanca e.V.			3543	1051
+44				3518	1074
+39	Turnhalle			3519	1077
+16,28	Tagesklinik für Psychiatrie und Psychotherapie Bad Frankenhausen	Stiftstraße 2-4	Bad Frankenhausen/Kyffhäuser	3537	1078
+22	Ökumenisches Hainich Klinikum - Klinik Bad Frankenhausen			3538	1079
+38,33	Kraftsport-und Fitnessverein Eisenschmiede	Am Gemeindeteich 26a	Bad Frankenhausen	3453	1742
+86	Bürgerhaus	Parkstraße 161	Bad Frankenhausen	3458	1784	034671 52695	bad-frankenhausen.de/stadt-buerger/stadtportrait/stadt-ortsteile	Di 17:00–18:00; Mo, Mi–So, Feiertag zu
+38,41,40	Vereinsheim SV Blau-Weiß 91 Bad Frankenhausen e.V.	An der Wipper 10	Bad Frankenhausen/Kyffhäuser	3607	844		www.bw91.de/#
+53	Kegelbahn an der Wipper			3605	852
+42,40	Tennis Tennisvereinigung Rot-Weiss e.V. Bad Frankenhausen			3602	862
+45				3581	912
+46				3586	915
+44				3580	922
+22	Reha-Klinik am Kyffhäuser für Kinder und Jugendliche	Rottlebener Straße 4a	Bad Frankenhausen/Kyffhäuser	3598	924	034671 6630	www.kinderreha-kyffhaeuser.de
+23	KMG Manniske Gesundheitszentrum	An der Wipper 2	Bad Frankenhausen/Kyffhäuser	3582	950		kmg-kliniken.de/ambulante-gesundheitszentren/kmg-manniske-gesundheitszentrum-bad-frankenhausen
+1,8	Reichental-Klinik GmbH	An der Wipper 2	Bad Frankenhausen/Kyffhäuser	3586	952		www.reichental-klinik.de
+1	Dr. Schlee	Wilhelm-Schall-Straße 2B	Bad Frankenhausen/Kyffhäuser	3605	984
+27	Logopädiepraxis Wallrodt	Klosterstraße 28	Bad Frankenhausen/Kyffhäuser	3555	985
+38,61	Vereinsheim Dart Club Die Wanderfalken e.V.	Am Wallgraben 1a	Bad Frankenhausen/Kyffhäuser	3577	985
+10	Frau Dr. med. Barbara Trautvetter Internistin	Klosterstraße 17	Bad Frankenhausen/Kyffhäuser	3558	990
+1	Zahnarztnarztpraxis Kott	Klosterstraße 15	Bad Frankenhausen/Kyffhäuser	3564	991
+1	Zahnarztpraxis Kott			3563	992
+1	Dipl. Stom. Sabine Recknagel	Quergasse 1a	Bad Frankenhausen/Kyffhäuser	3555	993
+23	Römer			3561	996		www.mvz-sdh.de/markt-9-bad-f	Mo–Di, Do 7:45–12:00, 13:00–16:00; Mi, Fr 7:45–12:00
+24	Praxis für Krankengymnastik und Physiotherapie	Markt 9	Bad Frankenhausen/Kyffhäuser	3562	999
+6	Augenarztpraxis Berthold	Markt 10a	Bad Frankenhausen/Kyffhäuser	3564	1001
+23	Ärztehaus	Markt 9	Bad Frankenhausen/Kyffhäuser	3561	1002
+1	Zahnarztpraxis Dr. med. dent. Thomas E. Berger	Markt 8	Bad Frankenhausen/Kyffhäuser	3560	1002
+14	Diabetologische Schwerpunktpraxis Dr. med. Michael Kautzleben	Markt 10	Bad Frankenhausen/Kyffhäuser	3563	1003
+4	Peter	Anger 8	Bad Frankenhausen/Kyffhäuser	3588	1003		www.kinderarzt-peter.de	Mo 8:00–12:00, 14:30–17:30; Do 8:00–12:00, 14:00–16:00; Di, Mi, Fr 8:00–12:00
+8	Orthopäde Dr. med. Wolfgang Hübner	Anger 11a	Bad Frankenhausen/Kyffhäuser	3585	1012
+23	Dr. med. Andrea Knischka	Markt 7	Bad Frankenhausen/Kyffhäuser	3555	1012
+1	Herr Dipl.-Stom. Peter Dietrich	Erfurter Straße 11	Bad Frankenhausen/Kyffhäuser	3575	1016
+37	Saunagarten			3554	1021
+26	Anke Walter	Erfurter Straße 22/24	Bad Frankenhausen/Kyffhäuser	3567	1021	034671 565667
+40	Solewasser-Vitalpark			3589	1024
+54	Minigolfanlage			3589	1032
+24	Grüner Wald	Poststraße 29	Bad Frankenhausen/Kyffhäuser	3572	1034	034671 908990	praxis-gruenerwald.de
+26	Panterodt	Bornstraße 65	Bad Frankenhausen/Kyffhäuser	3562	1042	034671 540100	ergo-und-schmerztherapie-panterodt.de	Mo 8:00–16:00; Di 7:30–18:00; Mi 8:00–15:00; Do 7:30–18:00; Fr 7:30–13:00
+24	Christina Schinzel	Oberkirchgasse 37	Bad Frankenhausen/Kyffhäuser	3597	1045	03467162315		Mo, Mi 7:00–18:30; Di, Do, Fr 7:00–18:00
+27	Birgit Krüger	Erfurter Straße 45	Bad Frankenhausen/Kyffhäuser	3561	1046	034671 566335
+86	Seniorentreff "Lebensbaum"	Erfurter Straße 45	Bad Frankenhausen/Kyffhäuser	3561	1048
+38,60	Frankenhäuser Schützenverein von 1697	Blutrinne 4	Bad Frankenhausen/Kyffhäuser	3603	1095	034671 62 56 1	xn--frankenhuser-schtzenverein-von-1697-d7c01g.de
+22	Reha-Zentrum Bad Frankenhausen			3589	1155
+7	Facharztzentrum für Hals-, Nasen- und Ohrenheilkunde	Schloßstraße 15	Artern	3642	2897	03466 364525	www.facharztzentrum-hno.de	Mo 8:00–12:00, 14:00–16:00; Di 13:00–19:00; Mi 8:00–11:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Sa–So zu
+24	Physiotherapie Heike Brock	Wasserstraße 7	Artern	3645	2910	03466 339011
+45				3593	2915
+77	Volkshochschule Kyffhäuserkreis - Geschäftsstelle Artern	Puschkinstraße 58	Artern	3650	2946	03466 364980	www.vhskyff.de	Mo 9:00–12:00, 13:00–15:30; Di 9:00–12:00, 13:00–18:00; Mi 13:00–15:30; Do 9:00–12:00, 13:00–15:30; Fr–So zu
+1	Sabine Witt	Leipziger Straße 17	Artern	3644	2953	03466 31022
+2	Nina Pollmann Kieferorthopädie	Leipziger Straße 18	Artern	3644	2955	03466 31030
+26	Alexander Sieler Ergotherapie	Leipziger Straße 33	Artern	3642	2961	03466 740890
+4	Dipl. Med. Renate Schmidt Kinderheilkunde	Leipziger Straße 32	Artern	3642	2963	03466 319393
+1	Dipl. Med. Udo Schmidt	Leipziger Straße 32	Artern	3642	2963	03466 302406
+28	Dr. Wolfgang Gebauer Psychotherapeut	Leipziger Straße 32	Artern	3643	2964	03466 30258
+26	IBKM Ergotherapie	Leipziger Straße 29	Artern	3643	2967	03466 324911	www.ibkm-praxen.de	Mo–Do 7:30–18:00; Fr 7:30–16:00; Sa–So zu
+39	Turnhalle			3628	2981
+33	Biber-Gym	Saline 6	Artern	3600	2986	03466 302450	www.biber-gym-fitness.de
+79	Werner-Seelenbinder-Freilichtbühne			3587	2989
+53	1. Kegelclub-Barbarossa Artern e.V.	Saline 6a	Artern	3598	2991	0176 24252122	http://www.kc-barbarossa-artern.keepfree.de
+45				3601	2992
+44				3600	2993
+40	Soleschwimmbad Artern			3607	2998		www.artern.de/tourismus-freizeit/bad.htm
+67	Galgenberg			3662	884
+66	Panorama Museum	Am Schlachtberg 9	Bad Frankenhausen/Kyffhäuser	3661	1034	034671 6190	www.panorama-museum.de	Di–So 10:00–17:00
+80	Stuki 76			3658	1035
+0	Dr. med. Persch Allgemeinmedizin	Puschkinstraße 28	Artern	3677	2903	03466 31075
+5	Dipl. med. Jens Thieme Dermatologie	Puschkinstraße 37	Artern	3673	2908	03466 31097
+66	Galerie Aratora	Karl-Hühnerbein-Straße 9	Artern	3680	2915	03466 320262	http://www.galerie-aratora.de
+87	Verein für Heimatkunde, -Geschichte und -Schutz von Artern ARATORA e.V.	Franz-Schubert-Straße 69	Artern	3697	2922	03466 320139	www.heimatverein-aratora.de
+0	Dipl. med. Jürgen Sonnefeld Allgemeinmedizin	Puschkinstraße 52	Artern	3661	2924	03466 321183
+6	Fachärztin für Augenheilkunde (Zweigpraxis)	Nordhäuser Straße 13	Artern	3653	2929	03466 3644760
+33	No Limits - Fitness, Gesundheit & Management	Franz-Schubert-Straße 11	Artern	3678	2930	0178 1416884	www.jessicajordanland.de
+23	Gemeinschaftspraxis Peschka	Puschkinstraße 61	Artern	3656	2934	03466 7404404
+0	Gemeinschaftspraxis Gerhard Gottelt und Stephan Gottelt Allgemeinmedizin	Schillerstraße 65	Artern	3693	2939	03466 302673
+27	Bianka Heyser Logopädische Praxis	Puschkinstraße 16	Artern	3657	2940	03466 302240
+24	Physiotherapie Hübner und Lerch			3653	2942	03466 31073	http://www.physio-artern.de	Mo–Do 7:00–20:00; Fr 7:00–16:00; Sa–So zu
+67	Jüngkens Aussichtsturm			3695	2960	03466 325534		So 14:00–16:00; Mo–Sa zu
+72	Stadtbibliothek Artern	Einbecker Straße 8	Artern	3668	3006	03466 324987	www.artern.de/kultur-bildung/stadtbibliothek/stadt.html	Di 10:00–12:00, 13:00–18:00; Mi zu; Do 10:00–12:00, 13:00–17:00; Fr–Mo zu
+86	Bürgerhaus Artern			3669	3007
+67	Kyffhäuserblick			4034	1045
+0	Arztpraxis für Allgemeinmedizin	Goetheweg 2b	Allstedt	4048	3940
+66	Kyffhäuser-Museum			4135	1078
+67	Novalisblick			4131	1117
+67	Kyffhäuserblick			4094	1452
+46				4080	3800
+44				4055	3964
+40	Sommerbad	Schlossstraße 9i	Allstedt	4052	3971		www.allstedt.de/de/tourismus/stadtbad.html	Mo–So 10:00–19:00
+46				4055	3983
+66	Burg- und Schloßmuseum Allstedt	Schloss 8	Allstedt	4086	4007		www.schloss-allstedt.de
+67	Kelbrablick			4185	443
+67	Brockenblick			4152	638
+67	Bismarckturm Rothenburg			4245	647		www.bismarcktuerme.de/ebene4/thue/kyffh.html
+66	Freilichtmuseum Königspfalz Tilleda	Ernst-Thälmann-Straße 4c	Kelbra (Kyffhäuser)	4171	1367	034651 2923	www.pfalz-tilleda.de	Di–So 10:00–18:00
+60	Kyffhäuserkameradschaft u. Schützenverein	Ernst-Thälmann-Straße 11	Kelbra (Kyffhäuser)	4200	1369
+87	Tilledaer Karnevals-Club	Ernst-Thälmann-Straße 58	Kelbra (Kyffhäuser)	4178	1426	034651 70517
+74	Fanfarenzug Tilleda	Ernst-Thälmann-Straße 80	Kelbra (Kyffhäuser)	4162	1462	034651 6600
+44				4269	93
+67	Naturerlebniszentrum am Stausee bei Kelbra			4278	150
+67	Artenschutzturm Kelbra		Kelbra (Kyffhäuser)	4320	224
+22	Barbarossa Klinik	Lange Straße 111	Kelbra (Kyffhäuser)	4304	300	034651 459 0	www.barbarossa-klinik-kelbra.de
+0	Praxis für Allgemeinmedizin König	Frankenhäuser Straße 8A	Kelbra (Kyffhäuser)	4329	432	034651 6295		Mo, Mi, Fr 8:00–10:00; Di 8:00–10:00, 16:00–18:00; Do 16:00–18:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Treppschuh	Frankenhäuser Straße 25	Kelbra (Kyffhäuser)	4318	438	034651 6223		Mo, Mi, Fr 8:00–12:00; Di 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Sa, So, Feiertag zu
+0	Fachärztin für Allgemeinmedizin	Frankenhäuser Straße 25	Kelbra (Kyffhäuser)	4317	438	034651 499494		Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 17:00–19:00; Do 8:00–12:00, 16:00–18:00; Sa, So, Feiertag zu
+66	Heimatmuseum			4366	407
+67	Panoramablick			4383	1600
+41	SV Mittelhausen 1963 e.V.			4372	4641
+1	Martina Schäfer			4539	76
+49	Kletteratelier			4539	2929		www.dav-suedharz.de/kletteranlagen/atelier/atelier.php
+36				4507	3048			Immer offen
+40	Freibad Berga			4610	25		freibad-berga.jimdofree.com
+46				4558	122
+39	SV Olympia Berga			4568	127
+1	Zahnarztpraxis Dr. Andreas Schnäckel / Dr. Andreas Schnäckel, Dentist	Hallesche Straße 21	Südharz	4631	732	034651 456529
+66	S' ohle Huss	Wilhelmstraße 18	Südharz	4609	788			Nach Vereinbarung
+87	Bennunger Karneval Club (BKC)	Breite Straße 136	Südharz	4592	1171	034651 32843	http://www.bennunger-kc.de
+84	Anglerheim			4552	1178
+60	Schützenhaus			4621	1186
+1	Frank Taege			4599	2040
+24	Tina Jödecke			4599	2041
+23	Tatjana Zobnina			4598	2041
+40	Loch Ness			4627	2078
+17	Reinhard Wicht	Karl-Liebknecht-Straße 64A	Sangerhausen	4609	2938	03464 515048		Mo, Do 7:00–12:00, 14:00–17:00; Di, Mi, Fr 7:00–12:00
+19	Bernd Liebau	Karl-Liebknecht-Straße 64	Sangerhausen	4612	2941	03464 515067
+1	Alexandra Zyrus	Karl-Liebknecht-Straße 64	Sangerhausen	4613	2941	03464 612009		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+8	Oliver Speckmann	Karl-Liebknecht-Straße 64	Sangerhausen	4612	2942	03464 515067		Mo, Di, Do 7:30–12:00, 15:00–18:00; Mi, Fr 7:30–12:00
+24	Physiotherapeutische Gemeinschaftspraxis	Karl-Liebknecht-Straße 64	Sangerhausen	4612	2942	03464613760
+15	Evelyn Wilsky	Karl-Liebknecht-Straße 64	Sangerhausen	4612	2942	03464579820		Mo 7:00–11:00, 14:00–17:00; Di, Mi 7:00–11:00; Do 7:00–11:00, 14:00–16:00; Fr 7:00–12:00
+23	Ärztehaus Südwest	Karl-Liebknecht-Straße 64	Sangerhausen	4613	2942
+11	Iris Bierwisch	Karl-Liebknecht-Straße 64	Sangerhausen	4611	2942	03464515026
+0	Wolfram Herrmann	Karl-Liebknecht-Straße 64	Sangerhausen	4612	2942			Mo, Di, Do, Fr 8:00–12:00; 16:00–18:00; Mi 8:00–12:00
+4	Kinderärztliche Praxis Sangerhausen Süd	Karl-Liebknecht-Straße 64	Sangerhausen	4611	2943	03464 515025		Mo, Di 8:00–12:00, 13:00–16:30; Mi, Fr 8:00–12:00; Do 9:00–12:00
+10	Rocco Mütze	Karl-Liebknecht-Straße 64	Sangerhausen	4611	2943	03464 517956		Mo 8:00–11:00, 14:00–17:00; Di, Mi, Fr 8:00–11:00; Do 8:00–11:00, 14:00–16:00
+0	Sandra Grünewald	Karl-Liebknecht-Straße 64	Sangerhausen	4611	2943	03464613759		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+45				4573	2949
+28	Kommunikationszentrum Freiraum	Dorfstraße 34	Dittichenrode	4747	1011	034651458470	www.dr-susanne-billhardt.de
+33	Zentrum für Gesundheitssport und Bewegungstherapie	Walther-Rathenau-Straße 4A	Sangerhausen	4697	2914	03464 2 77 30 50	www.zgb-sangerhausen.de	Mo–Fr 8:00–20:30; Feiertag zu
+24,25	Katja Woitzik	Kyselhäuser Straße 1	Sangerhausen	4711	2917	0151 140 123 88	www.osteopathie-sangerhausen.de
+66	Spengler - Haus	Hospitalstraße 56	Sangerhausen	4731	2935		www.spenglermuseum.de/de/das-spengler-haus	So 13:00–17:00
+33	X Sports	Kylische Straße 56	Sangerhausen	4726	2938	034642798021	http://www.xsports-sgh.de	Mo–Fr 6:00–23:00; Sa–So 6:00–16:00
+7	Christine Ehrenpfordt	Alte Promenade 1	Sangerhausen	4718	2940	03464 343400
+25	Andreas Ehrenpfordt	Alte Promenade 1	Sangerhausen	4717	2940	03464 343433
+27	Iris Prinz-Kranholt	Kylische Straße 54D	Sangerhausen	4729	2941	03464 278231	www.logopaedie-sangerhausen.de
+24	Naumann	Grauengasse 8	Sangerhausen	4733	2949	03464 5456600	www.physionaumann.de	Mo–Do 7:00–20:00; Fr 7:00–14:00
+1	Ada Volkmann	Kylische Straße 33	Sangerhausen	4723	2950
+25	Matthias Dietl	Kylische Straße 31	Sangerhausen	4723	2952
+24	rehaFLEX	Kylische Straße 31	Sangerhausen	4723	2953	03464276 77 90	reha-flex.de	Mo–Do 7:30–19:00; Fr 7:30–17:00
+33	EasyFitness	Kylische Straße 28-34	Sangerhausen	4733	2963	034642479628	easyfitness.club/studio/easyfitness-sangerhausen/	Mo–Fr 8:00–22:00; Sa–So 9:00–18:00; Feiertag 10:00–15:00
+1	Nossia	Jacobstraße 11	Sangerhausen	4740	2965	0346457 01 99	www.zahnarzt-nossia.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–13:00; Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–17:30; Fr 8:00–13:00
+1	René Müller	Kylische Straße 19	Sangerhausen	4733	2977	03464 574582		Mo–Di, Do 7:00–12:00, 13:00–17:00
+31	Thai-Massage	Markt 18	Sangerhausen	4731	2977			Mo–Fr 10:00–18:00; Sa, So, Feiertag zu
+1	Kerstin Wenschuh	Markt 15	Sangerhausen	4727	2978	0346434 48 63	http://praxis-wenschuh.de/index.php?article_id=2	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00, 13:00–15:00
+1	Elisabeth Wenschuh	Markt 15	Sangerhausen	4727	2978	03464 576890		Mo 7:00–12:00, 13:00–17:00; Di 7:00–12:00, 13:00–17:30; Mi 8:00–12:00; Do 7:00–12:00, 13:00–17:00; Fr 7:00–12:00
+1	Zahnärztin Dr. Wendt	Erfurter Straße 25		4653	2983	03464 591050	http://zahnarztpraxis-wendt.de	Mo 7:30–13:00, 14:00–18:00; Di, Do 7:30–13:30; Mi 12:00–18:00; Fr 7:30–12:00; Sa, So zu
+0	Anne Jansch	Alte Promenade 43	Sangerhausen	4717	2985	03464 342340
+27	Kati Blättermann	Markt 7	Sangerhausen	4729	2987	03464 2789878	www.logopaedie-blaettermann.de	Mo–Mi 7:30–17:00; Do–Fr 7:30–15:00
+29	La Belle	Kylische Straße 3	Sangerhausen	4737	2990	03464 572509		Mo 9:00–17:00; Di–Fr 8:00–18:00
+1	Ingrid Hegewald	Kornmarkt 7	Sangerhausen	4739	2995	03464 574646		Mo 7:30–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 13:00–18:00; Fr 7:30–12:00
+80	Movie Star	Kornmarkt 10	Sangerhausen	4737	2998	03464 589 92 30	www.moviestarkino.de/sangerhausen/
+5	Ralph Spitzbarth	Ulrichstraße 3	Sangerhausen	4739	3003	03464 574787		Mo 8:00–12:00; Di 11:00–18:00; Mi 8:00–12:00; Do 9:00–15:00; Fr 8:00–12:00
+28	Psychotherapeutische Praxis	Sperlingsberg 14	Sangerhausen	4731	3004
+40	SaWanne	Otto-Nuschke-Straße 29	Sangerhausen	4672	3010			Mo–Fr 8:00–22:00, Sa 10:00–20:00, So 10:00–18:00
+40	Schwimmhalle	Otto-Nuschke-Straße 29	Sangerhausen	4672	3010
+73	Musikschule des Landkreises Mansfeld-Südharz	Alter Markt 34	Sangerhausen	4733	3045	03464 342110	www.kreismusikschule-msh.de
+22	HELIOS Klinik Sangerhausen Mansfeld-Südharz	Am Beinschuh 2a	Sangerhausen	4720	3094
+22	PHV-Dialysezentrum Sangerhausen	Sotterhäuser Weg 7	Sangerhausen	4726	3186		www.phv-dialyse.de/sangerhausen/
+53	Kegelbahn Holdenstedt			4748	4438
+87	Oldtimerfreunde Goldene Aue e.V.			4733	4523
+38,41	KSG Holdenstedt/Beyernaumburg	Lindenstraße 1b	Allstedt	4739	4549
+56	Gut Drebsdorf	Drebsdorfer Dorfstraße 35	Südharz / OT Drebsdorf	4823	1774	034656 5600	www.gut-drebsdorf.de
+3	W. Halpick	Am Bonnhöfchen 16	Sangerhausen	4780	2927	0346452 00 11	www.frauenarztpraxis-halpick.de	Mo 8:00–12:00, 14:00–17:00; Di 13:00–18:00; Mi 7:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 7:00–12:00
+66	Spengler Museum	Bahnhofstraße 33	Sangerhausen	4784	2943		www.spenglermuseum.de/de/	Di–So 13:00–17:00
+72	Stadtbibliothek Sangerhausen	Kaltenborner Weg 10	Sangerhausen	4793	2946	03464 565450	www.sangerhausen.de/stadtbibliothek	Mo, Fr 10:00–12:00; Di, Do 13:00–18:00; Mi zu
+1	Sylke Handke	Hüttenstraße 16	Sangerhausen	4786	2974	03464570043	zahnarztpraxis-sangerhausen.de	Mo–Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–15:00; Fr–So zu
+1	Jörg Hörold	Göpenstraße 34	Sangerhausen	4756	2982	03464 570720		Mo, Di, Do 7:30–12:00, 14:00–18:00; Mi, Fr 7:30–13:00
+1	Susanne Lindner	Göpenstraße 34	Sangerhausen	4756	2982	03464 570730		Mo, Di, Do 7:30–12:00, 14:00–18:00; Mi, Fr 7:30–13:00
+8	Herrling	Alte Magdeburger Straße 21	Sangerhausen	4752	2991	03464 570100		Mo–Mi 8:00–12:00; Do 13:00–16:00
+24	Milus	Alte Magdeburger Straße 21	Sangerhausen	4751	2991
+1	Mario Skala	Alte Magdeburger Straße 21	Sangerhausen	4751	2992	03464 57 01 05	www.drskala.de	Mo, Di, Do 9:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+0	Uwe Meyer	Doktor-Wilhelm-Külz-Straße 24	Sangerhausen	4781	2993	03464 572767		Mo 7:30–11:30, 14:00–17:00; Di 7:30–11:30, 14:00–18:00; Mi 7:30–11:30; Do 7:30–11:30, 14:00–17:00; Fr 7:30–11:00
+28	Jenny Kleinesorge	Doktor-Wilhelm-Külz-Straße 34	Sangerhausen	4784	3006	03464 2797081
+26	Olaf Michael	Töpfersberg 2	Sangerhausen	4764	3025
+28	Cornelia Wicht	Klosterplatz 7	Sangerhausen	4753	3026	03464 5 45 42 00
+46				4774	3149
+40	Stadtbad Sangerhausen			4774	3156	03464 573833	www.stadtbad-sangerhausen.de
+66	Feuerwehrhistorik Holdenstedt e.V.	Bauernreihe 8a	Allstedt	4766	4458		http://www.feuerwehrhistorik-holdenstedt.de	Sa 13:00–17:00
+44				4912	1220
+54	Minigolfanlage			4930	3541
+39	Sporthalle/Mehrzweckhalle			4929	3550
+87	Verein für Heimat und Geschichte Riestedt e. V.	Schulstraße 53c	Sangerhausen	4933	3564		www.riestedt.de/verein/
+56	Reit- und Fahrverein Schlosshof Klosterrode e.V.		Blankenheim	4978	4458	034659 61315	www.facebook.com/people/Reit-und-Fahrverein-Schlosshof-Klosterrode-eV/100057439128625/

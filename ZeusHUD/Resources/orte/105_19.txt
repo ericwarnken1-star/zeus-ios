@@ -1,0 +1,512 @@
+56	Reitsportverein Otternhagen e.V.			43	281		http://rsv-otternhagen-neustadt.de
+42	Tennisclub Resse			17	1046
+38,42	Clubhaus TCR			20	1048
+41	SV Resse			25	1110
+46				32	1116
+10,0	Hausarztpraxis Resse	Osterbergstraße 2	Wedemark	46	1290	05131 434 0000	www.hausarztpraxis-resse.de	Mo, Do 8:00–12:00, 14:00–17:00; Di, Mi 8:00–12:00; Fr 8:00–11:00
+86	Jugendzentrum			34	1294
+31	Wareewell			26	1296	0151 20765237	wareewell.de	Nach Vereinbarung
+44				27	2686
+67	Eichenkreuzburg			26	2688
+55	Golfplatz Burgwedel			17	4328
+26,4	Ergotherapie Burgwedel	Wettmarer Straße 11	Burgwedel	3	4380	05139 409595	www.ergotherapie-burgwedel.de	Mo–Fr 9:00–19:00
+39,46	Sportplatz TSV Engensen			36	4479	05139 8357	tsv-engensen.de
+79	Waldbühne Otternhagen	An der Waldbühne	Neustadt am Rübenberge	125	315	05032 939903	waldbuehne-otternhagen.de
+67	Aussichtsturm			63	1959
+36				110	4075
+0,10	Dr. med. Ottlewski, Dr. med. Sutor			125	4139			Mo–Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Wettmar			122	4148	05139894089		Mo–Do 9:00–12:30, 15:00–19:00; Fr 9:00–12:30, 15:00–18:00
+30	Naturheilpraxis Monika Humpert			129	4150	05139 957759		Nach Vereinbarung
+25	Praxis für Osteopathie			127	4151	051399528924		Nach Vereinbarung
+1	Zahnarztpraxis Wettmar			128	4152	05139 1817	www.zahnarzt-wettmar.de	Mo–Mi 8:00–12:00, 14:00–19:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00
+33	Fitness-Zirkel			130	4153	051396970210	www.fitness-zirkel.de	Mo–Fr 9:00–12:00, 15:00–19:00; Sa 10:00–13:00
+28	Frau Dipl.-Psych. Cosima Kurp	Meitzer Weg 19a	Burgwedel	134	4163	05139 896597
+72	Bücherei Wettmar			137	4187			Mo 15:30–17:00; Do 17:30–19:00
+45				122	4198
+40	Waldbad Ramlingen			92	4768
+38,42	TC Scharrel	Zum Fußballplatz 20	Neustadt am Rübenberge	245	643	05032 7144	www.tc-scharrel.de
+38,41	SV Scharrel e.V. von 1966	Zum Fußballplatz 22	Neustadt am Rübenberge	240	658	0176 82666101	sportverein-scharrel.de
+38,60	Schützenverein Scherenbostel	Fuhrenkamp 5		245	2170
+86	Drei Dörfer Treff Scherenbostel	Fuhrenkamp 3		245	2175
+1	Zahnarztpraxis Bissendorf Dr. Chr. Geerlings	Riepkenberg 2	Wedemark	238	2478		www.zahnarztpraxis-bissendorf.de	Mo, Di, Do 8:30–18:00; Mi, Fr 8:30–13:00
+73	Treffpunkt Musik	Scherenbosteler Straße 42b	Wedemark	239	2485
+72	Gemeindebibliothek Bissendorf			233	2563	05130 7168	www.wedemark.de/freizeit/bibliotheken/	Di 9:00–13:00, 15:00–18:00; Do 15:00–17:00; Fr 9:00–13:00
+66	Radiomuseum Bissendorf			231	2571		www.radiomuseum-bissendorf.de
+6	Augenarztpraxis Münkelshof			228	2632
+38,60	Schützenverein Scharrel e.V.	Zum Imbusch	Neustadt am Rübenberge	289	656	0162 4212596	hubertus-scharrel.com
+46				313	2963
+60	Schützenverein Negenborn von 1918 e.V.			430	1214		sv-negenborn.de
+63	Modellflugplatz Brelingen			391	1871		www.mfc-langenhagen.de
+75,33,34	Pilates +Tanzhaus Höper	Andreas-Haselbacher-Straße 61	Wedemark	371	2205		www.pilates-wedemark.de	Mo 15:30–21:00; Di 9:45–12:30, 15:30–21:00; Mi 8:45–12:30, 16:00–20:00; Do 8:45–11:30, 18:00–21:00; Fr 14:45–19:30
+33,34	Pilates Wedemark	Andreas-Haselbacher-Straße 61	Wedemark	370	2206	0177 60 33 404	pilates-wedemark.de
+1	Gilborn Zahnärzte	Kaltenweider Straße 11	Wedemark	429	2280			Mo–Di 6:30–21:30; Fr 8:00–15:00
+60	Schützenverein Negenborn von 1918 e.V.			547	1338		sv-negenborn.de
+53	Appels Bowlingcenter			452	2261			Mo–Fr ab 17:00; Sa ab 14:00; So ab 10:00, Feiertag ab 10:00
+24	Physiotherapie Agnieszka Borchers			462	2263
+10	Dr. Keymling			467	2267	05130 3088	www.keymling.de	Mo–Fr 7:30–12:00, Mo, Di, Do 16:00–18:00
+23	Dr. Schmieta			467	2268
+33	EasyFitness Mellendorf			461	2273
+6	Augenarzt Dr. Michel	Wedemarkstraße 16	Wedemark	457	2288	05130 58927	www.augenarzt-wedemark.de	Mo 8:00–12:00, 13:30–17:30; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 13:30–17:30; Fr 8:00–12:00
+8	Orthopäden	Hellendorfer Kirchweg 14	Wedemark	471	2320	0513040066	www.behfar.de	Mo, Di, Do, Fr 8:00–12:00; Mo, Di 15:00–17:30
+1		Hellendorfer Kirchweg 14	Wedemark	471	2321	051305777
+0,9	Hausarztpraxis Wedemark	Wedemarkstraße 25	Wedemark	451	2321	05130 2851	www.hausarztpraxis-wedemark.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+4	KinderArztpraxis Mellendorf	Hellendorfer Kirchweg 14	Wedemark	471	2321	05130 3085		Mo–Fr 8:30–12:30; Mo, Di, Do 15:00–17:00
+23	Dr. Kaspari	Hellendorfer Kirchweg 40		514	2323	05130 3500
+33	EMS concepts			457	2329		www.emsconcepts.de
+24	PHYSIO Brix & Sackmann			477	2332	05130 40978	physio-am-langen-felde.de
+24	Physiotherapie G. Gelies	Hellendorfer Kirchweg 7a	Wedemark	467	2334
+17	Zafarudin Zia	Wedemarkstraße 40	Wedemark	462	2346			Mo, Di, Do 8:00–12:30, 15:00–17:30, Mi 8:00–12:00, Fr 8:00–13:00
+46				508	2354
+39	Wedemark-Stadion			507	2368
+29	Praxis für Podologie			475	2383			Mo–Fr 8:00–18:00
+24	Praxis für Physiotherapie Carmen Laub			475	2385			Mo, Di, Do 6:50–20:00, Di 8:30–20:29
+39	Pro Feel			492	2424
+75	Ballettschule Wedemark			470	2427		www.ballettschule-wedemark.de
+30,25	Chiropraktoren Heinemeier & Schmidt	Wedemarkstraße 81		473	2429	05130 9746087	chiropraktoren.info	Mi 13:00–19:00; Do 11:00–17:00
+1	Zahnarztpraxis Antje Battersby			471	2430			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+27	Logopädische Praxis Heike Kolwig			471	2431			Termine nach Vereinbarung
+7	Heisst jetzt HNO Praxis Hetzel			473	2436	05130 373787	hno-ullrich.de	Mo–Fr 8:00–12:00, Di, Do 14:00–17:00
+27	Logopädische Praxis U. Nienstedt			473	2436	05130 37378
+23	Dipl.-Psych. Judith Maul			473	2436	05130 9745262	psychotherapie-wedemark-maul.de
+3	Dr. med Gabriele John M.D.			473	2436	05130 925492
+1	Zahnheilzentrum Mellendorf			481	2459	05130 58 88 311	www.zhz-mellendorf.de
+46				533	2472
+39	MTV Mellendorf			536	2476
+39	Mellendorfer Turn-Verein	Industriestraße 37	Wedemark	527	2477
+59	Ice House	Am Freizeitpark 2	Wedemark	460	2482		eisstadion-mellendorf.de
+40	Spaßbad Mellendorf	Am Freizeitpark 2	Wedemark	469	2482
+38,59	ESC Wedemark Scorpions	Am Freizeitpark 2	Wedemark	460	2483		esc-wedemark-scorpions.de
+38,59	Hannover Scorpions	Am Freizeitpark 2	Wedemark	458	2484	05130 9594 0	www.hannoverscorpions.com
+65	Abenteuerland Mellendorf			454	2486		www.abenteuerland-mellendorf.de	Mo–Fr 14:00–19:00; Sa, So 10:00–19:00; Schulferien, Feiertag 10:00–19:00; 24.–26. Dez, 31. Dez, 1. Jan zu
+46				471	2489
+50				471	2506
+39	Angelsportverein Neustadt a. Rbge.			601	22
+56	Reit- und Fahrverein Wedemark e.V.			645	2267		reitverein-wedemark.de
+46				734	30
+49	Niedrigseilgarten			745	963			Nach Vereinbarung
+45				741	979
+40	Waldbad Wulfelade.eV	Wulfelader Straße 50		750	129
+1	Neumeister	Helstorfer Mühlenberg 3	Neustadt am Rübenberge	825	861		zahnarztpraxis-neumeister.de
+45				807	877
+24	therapierbar	Walsroder Straße 2	Wedemark	797	2287	05130 60 91 750	therapierbar-wedemark.de	Mo–Fr 8:30–19:30, Fr 8:30–15:00
+29,4	wellness fußpflege	Walsroder Straße 2	Wedemark	796	2287	05130 60 90 868		Mo–Fr nach Vereinbarung; Sa, So, Feiertag zu
+0,10	Hausarztpraxis Maul	Walsroder Straße 22	Wedemark	833	2294	05130 9286841		Mo, Mi 8:00–12:00, 15:00–18:00; Di, Fr 8:00–12:00; Do 8:00–12:30
+1	Zahnarztpraxis Norden	Bunte Riede 11		839	2299	05130 7675	vn-zahnarztpraxis.de	Mo–Di 8:00–18:00, Mi 8:00–19:00, Do 8:00–18:00, Fr 8:00–15:00
+25,0	Dr. med Karin Bösler			825	2311		drboesler-wedemark.net	Mo–Fr 7:30–12:00; Mo, Do 15:00–18:00
+24	Physiotherapie Wedemark	Wilfried-Willers-Straße 1		809	2337	05130374041	pt-wedemark.de	Mo–Do 9:00–17:00; Fr 7:00–15:00; Sa, So, Feiertag zu
+24	Michael Gebhardt			842	2360	05130 586650	www.gebhardt-physio.de
+56	Reiterhof Brunnenhof Welze	Notbrunnenstraße 16	Neustadt am Rübenberge	851	400	0176 64691819	www.brunnenhof-welze.de
+46				858	404
+66	Schmiedemuseum Helstorf			864	874
+66	Hufschmiedemuseum Helstorf			858	906		hufschmiedemuseum-helstorf.de
+56	Angis Pferderanch			901	2376	015 20 30 99 666	angispferderanch.de
+63	Modellflugplatz MBG Leinepark			993	106		www.mbg-leinepark.de
+23	Heike Jödicke Fachärztin für Arbeitsmedizin & betriebliches Gesundheitsmanagement			982	633
+39	SV Lindwedel-Hope e.V.			1146	1715
+44				1134	1834
+45				1133	1838
+66	Historische Waldschmiede	Fuhrberger Straße	Wietze	1112	3262
+60	Schützenhaus Lutter			1167	114
+46				1170	114
+63	Modellflugplatz Wietze			1182	3509		http://www.mbc-albatros.de
+39	SV Esperke			1325	1107
+60	Schützenhaus von Esperke			1330	1122		schuetzenverein.esperke.de	1. und 3. So im Monat 14:00–18:00
+40	Strandbad Ovelgönne			1348	4279
+1	Zahnarzt Detlev Böttcher	Celler Straße 9	Hambühren	1338	4323			Mo–Fr 8:00–12:00, 14:00–18:00
+27	Logopädische Praxis Stefan Grabowski	Wiesenweg 25	Hambühren	1349	4413
+72	Gemeindebücherei			1330	4416
+24		Hasenheide 1	Hambühren	1349	4420	05084 9880095
+39	Stop and Lopp			1286	4768
+46				1428	619
+39	Sportpark Wietze			1410	3429
+40	Hallen- und Freibad Wietze			1428	3440
+39	TuS Oldau-Ovelgönne e.V.			1435	4295
+0	Allgemeinmedizinische Gemeinschaftspraxis Knigge, Dr. med Seemann	Hasenheide 5	Hambühren	1350	4428			Mo–Fr 9:00–12:00; Di–Mi 17:00–18:00; Do 16:30–17:30
+56	Reitanlage			1462	694
+56	Reithalle	Im Mühlenort 7	Neustadt am Rübenberge	1465	711
+1	Gaudszuhn			1527	3435
+23	Dern			1523	3442
+60	Schützenverein Wietze-Steinförde e.V.			1521	3460
+67	Ölberg			1618	3042
+66	Deutsches Erdölmuseum Wietze	Schwarzer Weg 7-9	Wietze	1597	3330	05146 92340	www.erdoelmuseum.de	März–Nov Di–So 10:00–17:00, Feiertag 10:00–17:00; Jul–Aug Mo–So 10:00–17:00
+66	Deutsches Erdölmusem Wietze	Schwarzer Weg 7-9	Wietze	1602	3335	05146 923 40	www.erdoelmuseum.de	Di–So 10:00–17:00
+39	Green Club	Nienburger Straße 13	Wietze	1558	3371
+60	Schützenverein Stöckendrebber	Löxterstraße 20	Neustadt am Rübenberge	1670	676
+66	Harrys Klingendes Museum			1731	1178			Anrufen-kommen-staunen
+38,60	Schützenverein Schwarmstedt von 1901 e.V.	Werkstraße 2	Schwarmstedt	1711	1227	015158585786	schuetzenverein-schwarmstedt.de	Mo, Do 16:00–18:00
+60	Schützenverein Buchholz/Aller			1662	1791
+33	Body Fit			1685	4016
+44				1729	4332
+37	Sauna 90°C			1744	4350
+52	Boulebahn			1726	4353
+44				1714	4358
+40	Hallenbad Schwarmstedt	Am Beu 4	Schwarmstedt	1781	1093	05071 9687070	http://www.schwarmstedt.de/joomla/index.php/tourismus/hallenbad	Di 8:00–20:00; Mi 7:00–20:00; Do 13:00–20:00; Fr 13:00–20:00; So 9:00–14:00; Mo, Sa zu
+45				1775	1098
+54	Minigolfanlage Schwarmstedt			1786	1098			Apr–Okt Mo–Fr 14:00–20:00; Apr–Okt Feiertag, Sa, So 12:00–20:00
+33	Fitness Lounge Schwarmstedt	Mönkeberg 6	Schwarmstedt	1838	1124	05071 8007355	www.fitness-schwarmstedt.de	Mo–Fr 6:00–21:30; Feiertag, Sa, So 8:00–16:00
+1	Zahnarztpraxis Frank Jüttner			1840	1133	05071 719	http://www.zahnarztpraxis-juettner.de	Mo–Do 8:00–18:00; Fr 8:00–15:00; Feiertag, Sa, So zu
+0	Hausarztpraxis am Mönkeberg	Mönkeberg 4a	Schwarmstedt	1826	1137	05071 1260	hausarztpraxis-moenkeberg.de	Mo–Di 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+36				1793	1139
+33	EXTENSE EMS Training	Celler Straße 49	Schwarmstedt	1813	1143		www.extense-ems.de/ems-training-schwarmstedt/
+52				1783	1166
+6	Die Augenpartner Schwarmstedt	Hauptstraße 15	Schwarmstedt	1757	1176	05071 912750	die-augenpartner.de/praxen/augenpartner-schwarmstedt	Mo 7:45–13:00, 14:00–18:00; Di 8:30–13:00, 14:00–17:00; Fr 8:30–13:00; Mi, Do, So, Feiertag zu
+29	Therapiezentrum Carola Ernst	Hauptstraße 22	Schwarmstedt	1764	1177	05071 9791964		Mo, Mi 8:00–12:00, 13:00–15:00; Di, Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+72	Samtgemeindebücherei Schwarmstedt	Unter den Eichen 2	Schwarmstedt	1768	1181	05071 8 09 55		Di, Do 15:00–18:00; Mi, Fr–Mo, Feiertag zu
+75	Ballettwerkstatt Mareike Philipp	Kirchstraße 26	Schwarmstedt	1799	1183	05071 511265	www.ballettwerkstatt-schwarmstedt.de	Mo 18:30–20:30; Di, Do 14:30–20:30; Mi 14:30–19:30
+78	Haus der Jugend	Unter den Eichen 2	Schwarmstedt	1765	1184
+1	Dr. med. dent. Ingolf Rösler			1777	1193			Nach Vereinbarung
+34,33	Yoga Schwarmstedt	Marktstraße 10A	Schwarmstedt	1787	1196	05071 521656	www.yoga-schwarmstedt.de
+30	Reinhard May	An der Kaisereiche 2	Schwarmstedt	1777	1202	05071 511277		Nach Vereinbarung
+28	Brigitte Rexing	An der Kaisereiche 2	Schwarmstedt	1777	1202	05130 379228		Nach Vereinbarung
+27	Logopädische Praxis	Moorstraße 5	Schwarmstedt	1779	1205	05071 511460	www.logopaedie-rosenberg.de
+0	Prof. Dr. med. habil Martin Konitzer	Bahnhofstraße 5	Schwarmstedt	1782	1219	05071 516		Mo–Fr 8:00–12:00; Feiertag zu
+1	Praxis für Zahnheilkunde	Tannhof 8	Schwarmstedt	1773	1221	05071 913478		Mo, Di 8:30–12:00, 14:00–18:00; Mi, Fr 8:30–12:30; Do 8:30–12:00, 15:00–18:30; Sa, So, Feiertag zu
+28	Axel Schermer-Huchting	Bahnhofstraße 7	Schwarmstedt	1783	1222	05071 4244
+33	Vitalis	Bahnhofstraße 12a	Schwarmstedt	1786	1237			Mo–Do 9:00–13:00, 15:00–21:00; Fr 9:00–13:00, 15:00–20:30; Sa 15:00–18:00; So 10:00–13:00
+75	Musical Dance Studio Solveigh			1788	1237
+24	Physiotherapie Jouni			1789	1239	05071 9791704		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+3	Frauen-Welten	Bahnhofstraße 12	Schwarmstedt	1792	1241	05071 912191	www.praxis-frauen-welten.de	Mo, Do 7:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00
+36				1783	2574
+38,60	Schützenverein Bannetze von 1910 e.V.			1830	3123		http://moritz-hackbarth.de
+45				1812	3953
+40	Hallen-und Freibad Winsen			1811	3957			Mo 12:00–19:00; Di–Fr 6:30–19:00; Sa, So 8:00–19:00
+39	Allertal			1821	3963
+38,60	Schützengilde Winsen (Aller) von 1961 e.V.			1811	3964		schuetzengildewinsen.wordpress.com
+50				1822	3977
+36				1817	3977
+45				1818	3979
+38,42	Tennisclub Winsen e.V.			1820	3990		www.tennisclub-winsen.de
+0	Dr. Mirja Schomacker			1799	4048
+23	Gesundheitszentrum am Marktplatz			1814	4083
+29	Britta's Fußpflege			1788	4097
+66	Museumshof	Brauckmanns Kerkstieg 6	Winsen (Aller)	1801	4207	05143 8140	www.winser-heimatverein.de
+52	Bouleplätze			1902	1357
+39	SV Essel			1911	1365
+60	Schützenverein Essel e.V.	Bothmerscher Weg 15	Essel	1925	1372
+56	Reitanlage Essel			1939	1375		www.reitanlage-essel.de
+1	Dr. Haake / Dr. Constien			1858	4101
+30	Praxis für Naturheilkunde - Mareike Matthes			1875	4112
+66	Alte Dorfschule Bothmer	Alte Dorfstraße 6a	Schwarmstedt	1962	1014
+67	Dierschke-Turm			2025	3031
+60	Schützenhaus Hademsdorf			2126	1295
+33	Camp-Fit			2149	3240
+39	Meido Skydive			2131	3731	05056 579	www.meido.de
+57	Segelclub - Hüttensee (S. C. H. M.) e. V.			2164	3216		segelclub-huettensee.de
+57	Segelboot- und SUP-Verleih			2165	3218			Mo–So 9:00–19:00
+57	Tretbootverleih			2157	3236			Mo–So 9:00–19:00
+46				2166	3237
+57	Hermann Billung Celle e. V.			2163	3237		hb-celle.de
+52				2291	3501
+33	Fitnessraum	Hassel 3	Bergen	2341	4889			Mo–So 8:00–20:00
+69	Spielscheune	Hassel 3	Bergen	2338	4889		www.landhausaverbeck.de/aktivitaeten/	Mo–So 7:00–20:30
+44				2337	4890
+80	Große Bühne			2341	4891			Mo–So 17:00–22:00
+40	Außenpool	Hassel 3	Bergen	2334	4899
+40	Innenpool	Hassel 3	Bergen	2338	4899			Mo–So 8:00–21:00
+46				2329	4905
+56	Tymnenhof	Hassel 2	Bergen	2342	4906	05054 9490165	www.reitsportzentrum-suedheide.de
+60	KK-Schießstand			2364	4825
+38,60	Schützenvereins Hassel von 1924 e. V.	Hassel 14	Bergen	2368	4894		www.hassel-online.net/indexsv.html
+52	Boule-Bahn			2371	4899		hassel-online.net/belegung-boulebahn.html
+39	S.V. Grün-Weiß Hodenhagen			2518	966
+64	Serengeti-Park	Am Safaripark 1	Hodenhagen	2488	1163	05164 97990	www.serengeti-park.de	Mo–So 9:30–16:30
+45				2513	1225
+23	Dr. Rifat			2592	454
+56	Reitanlage Ahlden			2568	492		rg-ahlden.jimdofree.com
+46				2628	528
+33	INFORM Fitness	Kreuzkamp 1	Hodenhagen	2639	838		www.wirbringendichinform.de
+29	Fußpflegestudio Hodenhagen			2630	869
+39	Aller-Meiße-Halle			2614	870
+24	Mara Dirana			2632	878
+44				2603	893
+52				2603	894
+36				2605	896
+66	Haus der Stille			2569	4059
+66	Gedenkstätte Bergen-Belsen			2591	4118	05051 47590	www.bergen-belsen.de	Apr–Sep Mo–So 10:00–18:00; Okt–März Mo–So 10:00–17:00
+68	Eilter Badesee			2662	44
+60	Schützenheim Offen			2698	4855
+55	Golfplatz Bergen-Hohne			2848	4106		http://www.bergen-hohne-golfclub.de
+60	Schießstand Krelingen		Walsrode	2880	1633	05167 3999987	www.schiessstand-krelinger-heide.de	Mi, Fr 11:00–16:00
+56	Reitstall			2879	3881
+46				3049	1520
+44				3049	1522
+56	Krelinger Reiterhof			3033	1560		www.grz-krelingen.de/krelingenplus/reiterhof
+38,60	SV Krelingen		Walsrode	3015	1657		www.sv-krelingen.de
+40	Strandbad Düshorn	Rehrweg 60	Walsrode	3148	1261	0152 51034450	www.strandbad-dueshorn.de	Mo–So 14:00–19:00
+44				3086	4307
+45				3079	4466
+39	Sportpark Bergen			3076	4467
+40	Stadtbad Bergen			3092	4494		http://www.bergen-online.de/150-0-Stadtbad.html
+39	Sporthalle am Heisterkamp	Karlsruher Straße 1	Bergen	3084	4512
+39	Sportplatz Heisterkamp			3076	4528
+39	fit for life			3120	4573
+72	Stadtbücherei			3102	4604			Di 14:00–18:30; Mi 14:00–17:00; Do 14:00–18:30; Fr 10:00–14:00
+66	Museum Römstedthaus	Am Friedensplatz 7	Bergen	3097	4615		www.stadt-bergen.de/info/poi/museum-roemstedthaus-900000004-29501.html
+52				3089	4616
+10	Dr. med. Klaus Schmelter, Internist			3097	4620			Mo–Fr 9:00–12:00; Mo, Di, Do 16:00–18:00
+0	Gemeinschaftspraxis Bergen Sülze	Bahnhofstraße 10a	Bergen	3087	4657			Mo–Fr 8:00–12:30, Mo, Di, Do, Fr 15:00–18:30
+24	Therapiehaus Bergen	Bahnhofstraße 23	Bergen	3091	4672		www.therapiehaus-bergen.de
+23	Dr. Udo Wolters			3071	4688
+1	Jan Schwarze	Bahnhofstraße 20	Bergen	3093	4688	05051 8084	www.zahnarzt-schwarze.de
+6	Dr. med. Ulrich Sander Arzt für Augenheilkunde	Bahnhofstraße 20	Bergen	3093	4688	05051 1294		Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+4	Kinderarztpaxis Nicole Rüdiger			3097	4690	05051 4703000	http://www.ruediger-bergen.de	Mo–Di 8:00–12:00, 14:30–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:30–17:00; Fr 8:00–12:00, 14:30–16:00
+3	Tili Arlt Fachärztin für Frauenheilkunde und Geburtshilfe	Bahnhofstraße 20	Bergen	3093	4691	05051 8444	http://www.frauenaerzte-bergen.de	Mo, Mi, Fr 9:00–13:00; Di, Do 15:00–19:00
+1	Zahnärztin Ursula Schmidt			3095	4701	05054 8303		Mo, Di, Do 8:00–12:30, 14:30–18:00, Mi, Fr 8:00–13:00
+0,30	Gemeinschaftspraxis Dr. med. univ. Sabine Veitinger und Marcell Schwegler	Bahnhofstraße 30	Bergen	3095	4704		www.hausarztpraxis-bergen.de	Mo–Fr 8:00–12:00; Mo, Di, Do 16:00–18:00
+44				3069	4717
+44				3126	4730
+45				3128	4735
+26				3214	367		www.ergotherapie-walsrode.de/ueber-uns/hollige/
+1	Zahnarzt Dr. Tempel	Auf dem Kamp 11	Walsrode	3281	1242
+66	Dorfmuseum	Kirchstraße 4	Walsrode	3301	1293			Mai–Okt: Do 15:00–17:00; Feiertag zu
+60	Schützencorps Düshorn e.V.			3298	1381
+38,85	SV Ortsgruppe Walsrode			3550	739
+44				3537	801
+44				3503	879
+38,60	Schützenverein Vorwalsrode von 1906 e.V.	Bismarckring	Walsrode	3520	922	05161 3111	sv-vorwalsrode.de
+16,28	Psychotherapeutische Praxis für Kinder und Jugendliche	Benzer Straße 93	Walsrode	3491	934
+87	Stamm Graf Walo Walsrode	Düshorner Landstraße 1	Walsrode	3504	1065
+52				3492	4169
+36				3635	755
+42	Tennisclub Eckernworth Walsrode e.V.			3645	765		http://www.tce-walsrode.de
+40,33	Fitnessbad Walsrode	Hermann-Löns-Straße 23	Walsrode	3623	766	05161 4889980	badbt.de/Fitnessbad-/
+38,60	Schützenkorps Walsrode von 1849 e.V.			3631	772		www.schuetzenkorps-walsrode.de
+66	Heidemuseum Rischmannshof	Hermann-Löns-Straße 8	Walsrode	3631	794	05161 4810887	http://www.heidemuseum-walsrode.de	Mi–Sa 10:00–12:30, 13:00–17:00; So, Feiertag 13:00–17:00
+17	Urologisches Zentrum Walsrode	Saarstraße 16	Walsrode	3583	846	05161 488490	urologie-heidekreis.de
+23	MVZ Walsrode	Saarstraße 16	Walsrode	3584	848	05161 602 2950	www.heidekreis-klinikum.de/Behandlungsangebote/Medizinische-Versorgungszentren/MVZ-Walsrode.php
+1	Giese			3604	848
+44				3561	849
+23	Betreuungsverein	Saarstraße 14		3587	866	05161 911063	http://www.betreuungsverein-sfa.de
+28	Lidija Loncar	Moorstraße 87	Walsrode	3631	866	05161 6035717
+22	Heidekreis-Klinikum Walsrode	Robert-Koch-Straße 4	Walsrode	3592	869	05161 6020	www.heidekreis-klinikum.de
+34,33	Inspire Yoga Walsrode	Neue Straße 21	Walsrode	3628	869		inspire-yoga-walsrode.de
+0,15	Medicum Walsrode			3631	884
+19	Chirugische Praxis Walsrode			3633	884		www.chirurgie-walsrode.de
+45				3553	887
+73	Musikschule Nicolaus	Moorstraße 76	Walsrode	3631	887		www.musikschule-nicolaus.de
+10,0	Gemeinschaftspraxis Schlake & Podewski	Moorstraße 65	Walsrode	3622	890	05161 73744		Mo 8:00–11:00, 16:00–19:00; Di, Do 8:00–11:00, 15:00–17:00; Mi, Fr 8:00–11:00; So, Feiertag zu
+44				3594	891
+52				3593	894
+36				3596	896
+80	Capitol Theater	Lange Straße 46	Walsrode	3609	899	05161 3596	www.capitol-walsrode.de
+4	Kinderärztliche Gemeinschaftspraxis Dr. Löhne und Mente	Schmersahlstraße 5	Walsrode	3632	908	05161 5143		Mo, Do 8:30–12:00, Mo 15:00–18:00, Di, Mi, Fr 9:00–12:00, Di 15:00–18:00
+72	Stadtbücherei Walsrode	Robert-Koch-Straße 1	Walsrode	3587	913	05161 60 97 52	http://www.stadt-walsrode.de/Freizeit-Kultur/Stadtb%C3%BCcherei	Di–Fr 10:00–18:00; Sa 10:00–12:00
+1,2	Dr. Rüter	Hannoversche Straße 6	Walsrode	3586	941	05161 5221	www.kieferorthopaedie-rueter.de
+38	TV Jahn Walsrode	Moorstraße 10	Walsrode	3618	950		www.tvjahn-walsrode.de	Di 10:00–12:00; Do 16:00–18:00
+34,33	Snehana	Hannoversche Straße 26	Walsrode	3567	951	05161 486134	www.snehana-yoga-walsrode.de
+23	Praxis Steinberg			3550	961		http://www.praxis-steinberg.online	Mo–Do 8:00–19:00
+86	Kirchenkreisjugenddienst	Brückstraße 7	Walsrode	3615	965	05161 989760	www.kirchenkreis-walsrode.de/Angebote-und-Gruppen/Kreisjugenddienst
+38,57	TV Jahn Bootshaus	Am Kloster 3	Walsrode	3608	980		www.tvjahn-walsrode.de/index.php?show=Kanu
+33	wellyou Walsrode	Quintusstraße 10	Walsrode	3628	999		wellyou.eu/fitnessstudio-walsrode	Mo–Fr 6:00–23:00; Sa, So 8:00–23:00; Feiertag 9:00–21:00
+35,33	Sportzentrum Walsrode	Am Bahnhof 3	Walsrode	3637	1000		http://sportzentrum-walsrode.com
+33	Heinrich's Fitness	Heinrich-Hertz-Straße 1		3631	1124		www.heinrichs-fitness.de	Mo–Do 9:00–21:30; Fr 9:00–21:00; Sa 14:00–18:00; So 11:00–15:00
+33	Exact Ems Studio	Heinrich-Hertz-Straße 2A	Walsrode	3637	1136	05161 7898824	www.exact-ems.de/ems-training-walsrode/	Mo–Fr 8:00–20:00; Sa 10:00–14:00
+53	Colosseum Bowling	Rudolf-Diesel-Straße 6	Walsrode	3637	1185	05161 4813010	http://colosseum-bowling.com	Do–Fr ab 16:00; Sa ab 12:00; So, Feiertag 12:00–20:00
+52				3630	1324
+38,60	Schützenverein Honerdingen-Meinerdingen e.V.			3647	1328
+33	Aktiv Fitnesstreff	Am Wiethop 9	Bad Fallingbostel	3639	1844	05162 909300	www.aktiv-fitnesstreff.de	Mo–Fr 9:00–22:00; Sa 10:00–18:00; Feiertag, So 10:00–15:00
+40	Hallenbad Bad Fallingbostel	Heinrichsstraße 22	Bad Fallingbostel	3621	1931	05162 902104	badbt.de/Hallenbad-/
+24	Gesundheitszentrum Halsig	Sebastian-Kneipp-Platz 1	Bad Fallingbostel	3647	1957	05162 90 15 86	www.gesundheitszentrum-halsig.de
+72	Stadtbücherei	Sebastian-Kneipp-Platz 1	Bad Fallingbostel	3647	1959	05162 1358	www.badfallingbostel.de/stadtbuecherei	Di 10:00–12:00, 14:00–19:00; Do 10:00–18:00; Fr 10:00–12:00, 14:00–18:00; Sa 10:00–13:00
+0	Hausarztpaxis am Osterberg	Hindenburgstraße 3	Bad Fallingbostel	3650	1981	05162 98900	hausarztpraxis-am-osterberg.de
+41	Sportplatz SG Fulde			3718	440		http://sg-fulde.de
+39	Eckernworth-Stadion			3661	718
+32	Geburtshaus Walsrode	Am Badeteich 4a	Walsrode	3658	883	05161 485873	www.geburtshaus-walsrode.de
+44				3668	920
+1,2	Zentrum für Zahnheilkunde am Gymnasium Walsrode	Sunderstraße 24	Walsrode	3659	930	05161 1626	www.zfz-walsrode.de	Mo–Do 8:00–20:00; Fr 8:00–18:00; Feiertag zu
+39	Sporthalle Schulzentrum	Sunderstraße 21		3654	941
+46				3674	951
+39	Sporthalle Berufsbildende Schulen Walsrode			3672	980
+62	Adrenalin Zone	Gottlieb-Daimler-Straße 1-3	Walsrode	3657	1216		www.adrenalin-zone.de/airsoft-walsrode/
+33	Fitness World	Gottlieb-Daimler-Straße 10-12		3653	1234		www.fitnessworld-walsrode.de
+21	Nephrologische Gemeinschaftspraxis	Goldweg 10		3659	1337	05161 98540	http://www.dialyse-walsrode.de
+55	Golf Club Tietlingen			3711	1552		www.tietlingen.de
+40	Pfadfinder-Bildungsstätte Bad Fallingbostel	Tietlinger Lönsweg 42e	Bad Fallingbostel	3719	1753		pfadfinder-fallingbostel.de
+24,25	Praxis Dittmer	Kampgartenstraße 17	Bad Fallingbostel	3656	1872
+38,40	Sportverein Eintracht Bad Fallingbostel	Idinger Heide 26	Bad Fallingbostel	3705	1894	05162 91646	www.sve-badfallingbostel.de
+50				3722	1907
+45				3724	1919
+31	Sawasdee	Vogteistraße 2A	Bad Fallingbostel	3655	1953
+66	Archäologisch-Geologisches Museum	Michelsenstraße 1	Bad Fallingbostel	3679	1954		www.xn--archologische-arbeitsgemeinschaft-j1c.de/museum/
+3	Praxis für Frauen	Vogteistraße 4-6	Bad Fallingbostel	3655	1956	05162 3830	http://praxis-fuer-frauen-falling.de
+52				3667	1959
+86	JUZ	Michelsenstraße 4	Bad Fallingbostel	3689	1960	05162 6993	www.sve-badfallingbostel.de/verzeichnis/visitenkarte.php?mandat=123795
+10	Praxisgemeinschaft Bad Fallingbostel	Vogteistraße 8	Bad Fallingbostel	3656	1965	05162 3028	www.internisten-heidekreis.de/Bad-Fallingbostel/
+28	Bettina Hein	Im Bürgerhof 1	Bad Fallingbostel	3652	1967
+26	Heidetherapie	Im Bürgerhof 1	Bad Fallingbostel	3652	1967		heidetherapie.de
+16	Lindner			3693	1968
+36	Seniorenfitness-Anlage Kurpark			3667	1972
+66	Hof der Heidmark	Soltauer Straße 24	Bad Fallingbostel	3701	2001	0151 10616770		Do 15:30–18:00; nach Vereinbarung
+46				3693	2007
+40	Lieth-Freibad	Soltauer Straße 26	Bad Fallingbostel	3697	2019		badbt.de/Lieth-Bad-/
+38,60	Schützenverein Fallingbostel			3747	2039
+44				3698	2050
+67	Vogelbeobachtungsturm			3660	4429
+49,60	Buhl Activity Park Walsrode	Am Vogelpark 2b	Walsrode	3836	943	05161 7889611	www.buhl-activity-parks.de/parks/walsrode
+64	Weltvogelpark Walsrode	Am Vogelpark	Walsrode	3812	1012	05161 60440	www.weltvogelpark.de
+86	Jugendhof Idingen		Bad Fallingbostel	3765	1893	05162 98980	jugendhof-idingen.de
+44				3804	2011
+44				3795	2098
+38,60	Schützenverein Adolphsheide - Vierde e.V. von 1895			3846	2278		www.svahv.de
+72	Bücherwurm			3767	2320
+29	Erika Jansen		Bad Fallingbostel	3823	2357	05162 91491
+56	Reithalle			3921	655
+45				3855	2268
+56	Hof Düshop			3934	2518	05163 902790	www.dueshop.de
+60	Schützenkorps Dorfmark e.V.			3949	2708
+67	Vogelbeobachtungshütte			3947	4452
+56	Reiterhof Hogrefe	Am Breekamp 2	Walsrode	3997	1164		www.hof-hogrefe.de
+1	Silke Vogel			4048	1286
+28	Praxis für Psychotherapie "Drei - Welten"			4047	1287
+39	Auf dem Gehren			4023	1295
+45				4017	1426
+46				4014	1426		http://www.pro-waldbad.eu/waldbad
+40	Waldbad Bomlitz	Hans-Böckler-Straße 36	Walsrode	4013	1437	05161 49222	www.badbt.de/baeder/waldbad.html
+44				4034	1444
+50				3976	1579
+52	Bouleplatz Bomlitz			4023	1587
+72	Bücherei Bomlitz			4035	1608
+24	medi-vital	August-Wolff-Straße 3	Walsrode	4033	1610		http://www.physiotherapie-bomlitz.de
+86	Jugendtreff Bomlitz	August-Wolff-Straße 3	Walsrode	4035	1611
+56	Hof Cohrs	Visselhöveder Straße 7	Bad Fallingbostel	4047	2526
+44				3995	2547
+66	Trecker Museum	Visselhöveder Straße 5	Bad Fallingbostel	4044	2577		bultmanns-hof.de
+57	Bootsstation Dorfmark			4022	2602	0157 395 999 97	bootsstation-dorfmark.de
+26	Kerstin Schacht	Einzinger Straße 2	Bad Fallingbostel	3961	2627
+0	Mittelstaedt	Mühlenbruchstraße	Bad Fallingbostel	4010	2649			Mo, Mi, Fr 9:00–11:00; Di, Do 9:00–11:00, 16:00–18:00
+1	Westendorff			3997	2658	05163 747		Mo, Di, Do 13:00–19:00; Mi, Fr 8:00–14:00
+24	Cordula Kopf	Hauptstraße 51	Bad Fallingbostel	4001	2686	05163 1393	www.fit-mit-kopf.de
+40	Strandbad Dorfmark	Am Badeteich 1	Bad Fallingbostel	3956	2686	05163 6118	www.strandbad-dorfmark.de	Mo–So, Feiertag 13:00–18:00; bei gutem Wetter auch länger
+0	Gisela Klank	Hauptstraße 23	Bad Fallingbostel	4031	2699			Nach Vereinbarung
+31	Monthong	Hauptstraße 20	Bad Fallingbostel	4038	2699			Mo–Fr 9:00–18:00; Sa 9:00–12:00; Feiertag zu
+72	Stadtbücherei Bad Fallingbostel Außenstelle Dorfmark	Marktstraße 1	Bad Fallingbostel	4039	2704	05163 290564	www.badfallingbostel.de/staticsite/staticsite.php?menuid=271&topmenu=71	Mo, Mi 15:00–17:00; Feiertag zu
+50	Justus-von-Liebig-Straße			3986	2720			8:00–20:00
+45				3986	2725
+60	Schützenhalle Ebbingen		Walsrode	4078	714
+1	Zahnarztpraxis Westendorff-Eggers	Hauptstraße 14	Wietzendorf	4181	4751
+0	Ärztin für Allgemeinmedizin Annette Bischoff-Renken	Hauptstraße 9	Wietzendorf	4189	4754
+66	Peetshof			4216	4775
+56	Harmshof Mengebostel			4255	2743		http://www.harmshof-mengebostel.de
+40	Badeparadies			4323	4663			Di–Fr 12:00–19:00; Sa, So 11:00–19:00; Mo zu
+55	Dschungel Golf			4322	4686			11:00–18:00
+78	Arena			4345	4705
+50	BMX und Skaterpark			4330	4719
+44				4333	4750
+69	Piratennest			4335	4754		www.suedsee-camp.de/freizeit-gastro/freizeit-indoor-outdoor/piratennest
+39	Turnhalle TuSV Stellichte		Walsrode	4375	243
+49	Hochseilgarten			4378	4734
+54	Minigolf Soltau			4613	3329		www.golf-soltau.de/minigolf-soltau.html
+55	Golfpark Soltau		Soltau	4595	3350	051 91 96 76 333	www.golf-soltau.de
+39	MTV Jeddingen von 1914 e.V.			4660	1
+56	Aktivstall Soltau	Barmbruch 11	Soltau	4732	2739	05191 97 898 99	www.stall-frei.de/stall/niedersachsen/soltau/118728
+56	Friedrichs-Hof			4720	2742		www.friedrichs-hof.de/seiten/reitanlage.html
+45				4749	3241
+50	Halfpipe Soltau			4734	3509		www.soltau.de/home/familie-gesundheit-bildung-soziales/jugend/pumptrack.aspx
+51,50	Pumptrack Soltau			4737	3521		www.soltau.de/home/familie-gesundheit-bildung-soziales/jugend/pumptrack.aspx
+3	Dr. med. Michael Heise	Goethestraße 21	Visselhövede	4839	773		www.drheise-frauenarzt.de
+33	Fitomat			4830	808		fitomat.com/de/fitnessstudios/fitomat-visselhoevede
+36				4766	908			Immer offen
+39	VfL Visselhövede			4782	918
+78	ArtOutlet Die Dauer(nd)Ausstellung			4760	947
+44				4838	3158
+46				4840	3161
+39	Sportpoint Almhöhe	Almhöhe 1	Soltau	4751	3204
+45				4775	3254
+38,84	Pool Billard Sport Club Triangel Soltau			4841	3291
+26	Therapiehaus Krämer-Vogt			4791	3319			Nach Vereinbarung
+24	Physiotherapie Georgios	Walsroder Straße 43	Soltau	4819	3335	05191 9750030	physiotherapie-georgios.de
+1	Gemeinschaftspraxis für Zahn-, Mund- und Kieferheilkunde Petra Zlab & Dr. Stephan Zlab			4842	3339		http://www.zlab.de
+26,30	Sylvia Hänsel			4822	3342
+44				4797	3352
+5	Dr. Matthias Spanka			4836	3357
+10,14	Diabeteszentrum Lüneburger Heide			4837	3357
+15	KinderNeuro Soltau			4837	3357
+2	MKG Heidekreis			4834	3358
+6	Dr. Loesch & Dr. Holzberg			4836	3358
+10,0	Dr. Martin & Dr. Hölzenbein			4834	3359
+0	Dr. Lober-Hagelstein			4837	3359
+8	Dr. Kathrin Lissy			4834	3360
+31	Thai-Massage	Marktstraße 41	Soltau	4842	3397			Mo–Fr 10:00–18:00; Sa 10:00–14:00
+52				4846	3403
+66	Hof Breidings Garten			4797	3406		www.museum-soltau.de/heimatbund-soltau-e-v/hof-breidings-garten/
+33	wellyou - Fitness			4786	3497
+44				4837	3621
+69	Bero's kinderwelt	Gottfried-von-Cramm-Straße 1	Soltau	4818	3650	05191 9756070	beros-kinderwelten.de/beros-kinderwelt-soltau/	Mo–Fr 14:00–19:00; Sa, So, Feiertag 10:00–19:00
+38,42	Tennisclub von Cramm Soltau e. V	Gottfried-von-Cramm-Straße 3	Soltau	4810	3651	05191 70900	http://www.tvcsoltau.de
+41	Sportpark Ost			4820	3715
+36				4900	748
+50				4862	766
+45				4863	775
+36				4876	788
+33	Körperfit Visselhövede			4869	795
+28	Dr. Jasmin Malak			4865	806
+24	Haus der Physiotherapie			4864	819
+27	Martina Niekamp			4865	826	04262 5267
+72	Stadtbücherei Visselhövede	Lönsstraße 13	Visselhövede	4882	828	04262 301 191	www.visselhoevede.de/portal/seiten/stadtbuecherei-900000026-23850.html	Mo 13:00–18:00; Di, Do 9:00–11:00 Schulen / Kindergärten, 14:30–17:30; Mi 9:00–12:00, 14:30–17:30; Fr 14:30–17:30; Feiertag zu
+39	Auf der Loge			4899	846
+1	Zahnarzt Botzum	Große Straße 25	Visselhövede	4875	846
+24	Kurbad in Visselhövede			4864	847
+39	Große Turnhalle	Auf der Loge 5	Visselhövede	4894	853		www.visselhoevede.de/portal/seiten/sporthallen-900000024-23850.html
+24	Kurbad Cordua			4864	856
+66	Computermuseum Visselhövede	Celler Straße 1	Visselhövede	4856	880		www.computermuseum-visselhoevede.de	Sa 14:00–17:30
+45				4925	3192
+44				4883	3228
+23	Dr. med. Frank Borchers			4878	3238	05191 16011	www.dr-borchers.com	Mo, Di, Do 8:00–11:00, 17:00–18:00; Mi, Fr 8:00–11:00
+7	HNO Praxis, Zentrum für Hyperbarmedizin (HBOT) Soltau	Seilerstraße 7-9	Soltau	4875	3305		www.mueller-kortkamp.de
+27		Bahnhofstraße 21	Soltau	4864	3323	05191 4898		Mo–Mi 8:00–17:00; Do 13:00–17:00; Fr 8:00–12:00; Feiertag, Sa, So zu
+66	Soltauer Salzmuseum Außenbereich			4869	3328
+66	Soltauer Salzmuseum	Bahnhofstraße 6	Soltau	4874	3332		www.salzmuseum-soltau.de	Sa–So 14:00–17:00
+28	Konstantin Oberst	Bergstraße 4	Soltau	4879	3344	01575 1139449	therapieoberst.de
+1	Manar Waqaf			4884	3353	05191 12343		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00, Mo 15:00–19:00
+11	Ziad Abbas	Unter den Linden 1	Soltau	4887	3362
+66	Die Bleilaus			4873	3368		www.buchdruckmuseum-soltau.de	Mo–Sa 14:00–17:00; Di zu; Do zu; Fr zu
+8	Cord Dodenhof			4876	3371
+1	Dr. Rainer Becker			4878	3374	05191 16088		Mi 8:00–13:00; Fr 8:00–13:00; Mo, Di, Do 8:00–18:00
+6	Die Augenpartner Soltau			4878	3374	05191 9780133	www.die-augenpartner.de/unsere-praxen/augenpartner-soltau	Mo, Do, Fr 7:30–13:00, Mo 13:30–17:30, Di 8:00–14:00, Mi 8:00–13:00, Do 14:00–17:30, Fr 13:30–16:30
+66	Heimatmuseum	Poststraße 11	Soltau	4869	3376			Di–So 14:00–17:00
+60	Schützenhalle			4896	3383
+66	Spielmuseum	Poststraße 7	Soltau	4868	3385	05191 82182	www.spielmuseum-soltau.de	Feiertag, Mo–So 10:00–18:00
+77	Volkshochschule Heidekreis			4886	3386
+44				4883	3388
+46				4921	3390
+39	Sporthalle Rosenstraße			4881	3391
+45				4897	3391
+86	YouZe Soltau	Scheibenstraße 12	Soltau	4899	3392		www.youze-soltau.de	Mo–Fr 15:00–19:00
+23	Dr. Mark Elam			4868	3395	0519112131		Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di, Do 16:00–19:00
+0	Dr. med Rüdiger Prötzsch			4851	3396	05191 16115		Mo–Do 8:00–11:30, 15:00–18:00; Fr 8:00–11:30
+16	Dr. A. Nitsche-Brunke	Scheibenstraße 23	Soltau	4901	3398	05191 3650
+28	Kathrin Ossowski	Scheibenstraße 23	Soltau	4900	3398	05191 9647350		Nach Vereinbarung
+40	Soltau Therme	Mühlenweg 17	Soltau	4921	3404	05191 84481	www.soltau-therme-online.de
+66	felto - Filzwelt Soltau	Marktstraße 19	Soltau	4852	3404	05191 9754943	www.filzwelt-soltau.de	Mo–So, Feiertag, Schulferien 10:00–18:00; 24. Dez 10:00–13:00
+36	Mehrgenerationen-Fitnessbereich			4893	3407
+33	Crossfit Heidekreis			4860	3407
+44				4886	3408
+72	Bibliothek Waldmühle	Mühlenweg 4	Soltau	4905	3413	05191 5005	http://www.bibliothek-waldmuehle.de	Di–Fr 10:00–18:00; Sa 10:00–13:00
+33	Vitadrom	Mühlenweg 17	Soltau	4920	3415		www.vitadrom.net
+44				4895	3424
+1	Gemeinschaftspraxis Hesse & Guthardt			4866	3440	05191 968308	www.zahnarzt-soltau.de	Mo–Fr 8:00–13:00, 14:00–18:00
+46				4922	3442
+33	Sport- und Gesundheitszentrum	Stubbendorffweg 8	Soltau	4934	3442
+44				4922	3445
+73	Heidekreis-Musikschule	Viktoria-Luise-Straße 5	Soltau	4906	3454
+39	Böhmewald-Stadion			4942	3454
+45				4936	3454
+31	Mekong Thai Massage	Lüneburger Straße 9	Soltau	4870	3459	05191 964 11 55	www.mekong-thai-massage-soltau.de	Mo–Fr 9:30–18:00, Sa 9:30–16:00
+46				4934	3462
+79	Aula			4917	3463
+1	Zahnarztpraxis Reese	Martin-Luther-Straße 5	Soltau	4875	3470	05191 16111	www.zahnarzt-reese.de	Mo–Fr 9:00–12:00, 15:00–17:00; Feiertag zu; nach Vereinbarung
+23	Bitibitcha Ayeva			4909	3485	0519115210
+16,28	Ärztliche Gemeinschaftspraxis Michael Paukner und Götz Ruda	Winsener Straße 34f	Soltau	4904	3498		www.psychiater-soltau.de	Mo, Di, Do 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; nach Vereinbarung; Feiertag zu
+25	Chiropraxis Heidekreis	Winsener Straße 34f	Soltau	4904	3498		chiropraxis-heidekreis.de	Termine nach Vereinbarung
+24	Feldenkrais-Studio			4859	3508
+44				4903	3508
+22	Heidekreis-Klinikum Soltau			4893	3557	05191 602 0	www.heidekreis-klinikum.de
+20	RVZ Soltau	Oeninger Weg 34	Soltau	4914	3562		www.rvz-soltau.de	Mo–Fr 8:00–13:00, Mo–Fr 14:00–18:00
+23	Ärztehaus			4913	3563
+23	Medizinisches Versorgungszentrum Soltau			4889	3564		www.mvz-soltau.de
+19	Praxis für Chirugie			4888	3565		www.mvz-soltau.de/chirurg-soltau.html
+24	Praxis Petra Mönchmeyer			4863	3572
+22	MEDICLIN Klinikum Soltau			4941	3575	05191 800 0	www.klinikum-soltau.de
+33	EasyFitness			4873	3626		easyfitness.club/studio/easyfitness-soltau/	Mo–Fr 6:00–21:45; Sa, So 8:00–19:00
+56	Reitplatz Soltau			4962	3572
+46				4986	3594

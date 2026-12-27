@@ -1,0 +1,359 @@
+38,60	Schützenverein Nendorf			39	4923
+62	Paintball Wagenfeld	Am Gottesgraben 1	Wagenfeld	148	380		http://www.paintball-wagenfeld.de
+38,60	Schützenverein Wagenfeld-Förlingen			268	587
+55	Golfpark Wagenfeld			271	661
+55	Golfpark Wagenfeld			325	714
+65	NRW-Nordpunkt			313	1524
+1	Zahnarzt Reinkemeyer	Varreler Straße 11	Wagenfeld	335	1926	05774 9522	www.zahnarzt-reinkemeyer.de
+26	Ergowelt Praxis für Ergotherapie	Tierparkstraße 2	Wagenfeld	327	1942	0151 53309835	www.ergowelt-praxis.de	Mo–Do 8:00–18:00; Fr 8:00–15:00
+23	Therapie Team Wagenfeld	Tierparkstraße 2	Wagenfeld	327	1943	05774 3869816	therapieteam-wagenfeld.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+23	Blickwinkel - Praxis für Körper & Seele	Tierparkstraße 2	Wagenfeld	328	1944	0170 6155070	naturheilpraxis-blickwinkel.de	Di–Fr 9:00–18:00; Do 14:30–19:00
+40	Hallen-Freibad Wagenfeld	Schulstraße 14	Wagenfeld	443	972	05444 1920	www.wagenfeld.de/hallenfreibad
+60	Kriegerschützenverein Ströhen von 1893 e.V.	In der Bleiche 25	Wagenfeld	371	1834
+64	Tierpark Ströhen	Tierparkstraße 43	Wagenfeld	351	2103	05774 505	www.tierpark-stroehen.de	Mo–So 9:00–18:00
+1	Dr. Katrin Mühlenbeck	Wördemannweg 2	Wagenfeld	475	782	05444 980920	zahnarztpraxis-muehlenbeck.de	Mo, Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:00
+0	Hausarzt Fellmann	Sonnenstraße 12	Wagenfeld	511	804	05444 9874 0	http://www.hausarzt-fellmann.de	Mo, Di 8:00–12:00, 16:30–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:30–19:00
+72	Bücherei Wagenfeld	Oppenweher Straße 15	Wagenfeld	487	832		http://www.buecherei-wagenfeld.de	Mi 16:00–18:00
+1	Zahnzentrum Wagenfeld	Hauptstraße 7	Wagenfeld	516	833	05444 370	http://www.zahnzentrum-wagenfeld.de	Mo–Do 9:00–17:00; Fr 9:00–13:00
+23	Praxis Schade	Im Collmoor 6	Wagenfeld	494	852	05444 98870	http://www.hausarzt-wagenfeld.de	Mo 7:45–13:00, 17:00–18:00; Di, Do 7:45–12:00, 16:00–18:30; Mi, Fr 7:45–13:00
+45				462	859
+44				460	861
+24	Therapie Team Wagenfeld	Hauptstraße 34	Wagenfeld	500	862	05444 9803996	therapieteam-wagenfeld.de
+46				458	880
+24	Praxis für Physiotherapie & Rehabilitation Pohlmann	Schulstraße 12	Wagenfeld	451	970	05444 9944966	www.pohlmann-physio.de
+33	GYM49	Haßlinger Weg 36	Wagenfeld	503	982	05444 9949968	www.gym49.de	Mo–Fr 8:00–22:00; Sa, So 10:00–20:00
+78,66	MOORWELTEN	Auf dem Sande 11	Wagenfeld	480	1755	05774 9978220	http://www.moorwelten.de	Feiertag, Di–So 10:00–18:00
+60	Schützenverein Ströhen-Butzendorf von 1919 e.V.	Butzendorfer Weg 1	Wagenfeld	533	1913		http://www.bsv-stroehen.de
+79	Freilichtbühne Wagenfeld		Wagenfeld	639	772	05444 5577	http://www.heimatverein-wagenfeld.de/freilichtb%C3%BChne-wagenfeld/
+60	Schützenverein Heerde-Kuppendorf			632	3532		http://www.xn--schtzenverein-heerde-kuppendorf-qid.de
+60	Schützenhaus Neustadt	Neustädter Straße 122	Wagenfeld	681	1032
+73	Musikschule van de Loo	Sulinger Straße 71	Wagenfeld	665	1034	0176 70945134
+60	Schießstand			712	3144
+60	Schützenverein Heerde-Kuppendorf			697	3643		http://www.xn--schtzenverein-heerde-kuppendorf-qid.de
+86	Jugendraum Sarninghausen			699	4928
+67	Großer Turm			770	1760
+56	Baumann's Hof			920	3514
+60	Schützenverein Hemsloh	Am Schützenhof 2	Hemsloh	1035	179	05446 875
+23	Dr. med. Gisela Salje-Wollf	Lange Straße 22	Kirchdorf	955	3333
+1	Dr. Kordula Seehaus	Lange Straße 17	Kirchdorf	953	3348
+40	Naturfreibad Kirchdorf	Steyerberger Straße 30	Kirchdorf	975	3449
+60	Schützenhalle	Ihloge 42	Kirchdorf	964	3480
+56	Eagle Free Ranch			990	4520		www.eagle-free-ranch.de
+39	Sportanlage Deblinghausen			964	4680
+40	Freibad Deblinghausen			960	4688
+0	Hausarztpraxis Olaf Rapsch	Von-Lepel-Straße 22	Freistatt	1228	1520	05448 88499	www.praxisrapsch.de	Mo–Fr 7:30–12:00; Di 7:30–12:00, 14:00–17:00; Do 7:30–12:00, 15:00–18:00
+45				1249	1533
+0	Hausarztpraxis Olaf Rapsch	Im Flecken 42	Barenburg	1204	2992	04273 94141	www.praxisrapsch.de	Mo–Fr 7:30–12:00; Di 7:30–12:00, 14:00–17:00; Do 7:30–12:00, 15:00–18:00
+23	Sylvia Winges	Alter Damm 6	Barenburg	1243	3013	0427394064
+40	Freibad Barenburg	Furthweg 2	Barenburg	1201	3032
+39	Turnhalle			1252	1519
+60	Schützenverein Wehrbleck	Ostermoor	Wehrbleck	1333	1954	04274 1419
+56	Roofman Ranch			1372	138	05446 2240	http://www.roofman-ranch.de
+67	Windpark Dillenberg			1397	2769
+56	Epona e.V.		Eydelstedt	1506	803	05448 203	http://www.eponaev.de
+67	Vogelbeobachtung Freistatt			1457	1472
+39	Turnhalle Groß Lessen		Sulingen	1553	2432
+78	KunstHof Bockhorn		Sulingen	1555	2908		www.kunsthof-bockhorn.de
+38,60	Schützenverein Dörpel e.V.			1725	810
+39	studiofünf	Robert-Bosch-Straße 1	Sulingen	1728	3038	04271 9559500	http://www.xn--studiofnf-w9a.info
+40	Hallenbad Aquaris Borstel	Schulstraße 9	Borstel	1716	4721
+66	Heimatmuseum			1771	2943
+27	Logopedie Franziska Rohlfs			1822	3036	04271 95488838	www.logopaedie-sulingen.de
+46				1783	3044
+40	Freizeitbad Sulingen	Promenadenweg 4	Sulingen	1786	3048	04271 952085	http://www.freizeitbad-sulingen.de	Mo–Fr 6:00–20:00; Sa 7:00–20:00; So 8:00–20:00
+22	Klinik Sulingen	Schmelingstraße 47	Sulingen	1836	3055	04271 82 0	http://www.klinikverbund.de/unsere_angebote/klinik_sulingen/
+72	Bücherei Sulingen	Vogelsang 1		1848	3070
+79	Stadttheater Sulinger	Schmelingstraße 37	Sulingen	1834	3074		kulturverein-sulingen.de/spielorte/stadttheater/
+39	Turnhalle am Gymnasium			1841	3075
+0	Hausärztliche Gemeinschaftspraxis Dr. med. Könenkamp | Both	Lange Straße 13	Sulingen	1824	3103	04271 2233	www.hausarztpraxis-sulingen.de	Mo–Do 7:30–12:00, 15:00–18:00; Mi, Fr 7:30–12:00
+24	Freytag Krankengymnastik	Lange Straße 11	Sulingen	1825	3106	04271 71464	www.arndtvonfreytag.com
+1	Gemeinschaftspraxis Michael Schmid, Dr. Birgit Meesenburg	Stettiner Straße 17	Sulingen	1822	3171	04271 2388
+40	Hallenbad Sulingen	Breslauer Straße 19	Sulingen	1790	3184	04271 1793	www.hallenbad-sulingen.de	Mo 6:00–8:00; Di 6:00–8:00, 15:00–21:00; Mi–Fr 6:00–8:00, 16:00–21:00; Sa 10:00–19:00; So 8:00–14:00
+1	Zahnarztpraxis Inka Hüser, Heidi Schwarz & Julia Harz	Nienburger Straße 73	Sulingen	1836	3236
+39	Edenhalle			1794	3264
+50				1801	3290
+46				1772	3301
+38	TUS Vereinsheim			1790	3306
+78	Hibbelers			1915	186	05442 8036384	http://hibbelers.de
+39	FC Sulingen			1930	3053
+80	Filmpalast Sulingen	Am Wolfsbaum 24	Sulingen	1857	3095	04271 5490	http://www.filmpalast-sulingen.de
+69	Ballorig			1856	3146	042 71 78 11 23	www.ballorig.de/sulingen
+56	RSV Maasen-Sulingen			1880	3899
+56	RSV Maaaen-Sulingen			1862	3905
+60	Schützenverein Siedenburg			1936	4420
+0,10	Internistische Hausarztpraxis			1912	4435
+26	Ergotherapie			1898	4443
+60	Schützenverein Stadt-Herelse von 1906 e.V.			2008	2759
+38,60	Jagdschützenclub der Grafschaft Diepholz e.V.			2016	2783
+46				2034	3935
+41,46,60	TSV Mellinghausen	Kampstraße 170		2025	3939		www.tsvmellinghausen.de
+23	Dr. med. Peter Brauneck	Kornstraße 3	Barnstorf	2086	2
+44				2137	8
+45				2140	9
+86	Jugendzentrum Barnstorf	Kirchstraße 13	Barnstorf	2111	13		instagram.com/jzbarnstorf
+36				2136	16
+50				2144	18
+1	Zahnarztpraxis Inga Barwinski	Osnabrücker Straße 3	Barnstorf	2098	35
+45				2140	37
+0	Oswald Carl	Kirchstraße 2	Barnstorf	2102	38	05442 9876 0		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; und nach Vereinbarung
+10	Susanna Grigorjan	Kirchstraße 2	Barnstorf	2103	38	05442 9876 0		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; und nach Vereinbarung
+40	Freizeitbad Hunteholz	Friedrich-Plate-Straße 12	Barnstorf	2075	39	05441 903 530	www.stadtwerke-huntetal.de/Hunteholz
+39	Sporthalle	Sundering		2125	41
+46				2129	48
+75	Mühlenhof Barnstorf	Lange Straße 11	Barnstorf	2095	51
+0	Praxis Dr. med. Bernd Roshop	Lange Straße 10	Barnstorf	2095	57
+0	Fr. Dr. med. Bärbel Spittel	Friedrich-Plate-Straße 7	Barnstorf	2078	59
+0	Dr. med. Klaus Bauer	Friedrich-Plate-Straße 2a	Barnstorf	2088	61
+0	Praxis Herr Farid Mokhamed	Friedrich-Plate-Straße 2a	Barnstorf	2088	61
+72	Bücherei Barnstorf	Am Markt 4	Barnstorf	2102	68	05442 809 114	opac.barnstorf.de	Mo, Di 15:00–18:00; Do, Fr 10:00–13:00, 15:00–18:00
+27	Praxis für Logopädie	Schlingstraße 3	Barnstorf	2093	69	05443 997557	logopdie-ritter.com
+57	Kanustation Huntethal			2142	73
+1	Dr. med. dent. Susanne Schmidt Zahnarztpraxis	Bahnhofstraße 3	Barnstorf	2087	73
+1	Dr. K.-H. Düvelsdorf	Bahnhofstraße 14	Barnstorf	2080	86	05442 1244	praxis-duevelsdorf-barnstorf.de	Mo 9:00–12:00, 15:00–17:00; Di, Do 15:00–17:00; Mi, Fr, Sa, So zu
+86	Zukunftshelden	Bahnhofstraße 16	Barnstorf	2078	87		www.vnb.de/project/zukunftsheldinnen/
+60	Schützenhalle Barnstorf	Bremer Straße 33	Barnstorf	2159	156		www.schuetzenverein-barnstorf.de
+85	Vereinsheim Schäferhundverein			2224	232
+79	Freilichtbühne Eschbachtal	Fünfhäuser 36	Mellinghausen	2176	3777
+52				2421	1963
+46				2362	3091
+0	Moraitis-Schieren	Schützenstraße 16	Schwaförden	2360	3287	04277 239
+40	Moorbad	Hohenmoorer Straße		2420	4324		www.ab-ins-moor.de/zu-den-moorhexen/das-moorbad/
+26,4,15,8	Weggefährten - Tiergestützte Ergotherapie	Am Weidekamp 2b	Ehrenburg	2456	2089	04275 964 0550	weggefaehrten-ergo.de
+66	Dorfmuseum Ridderade	Ridderade 1	Twistringen	2574	975
+60	Schützenverein Borwede und Umgebung			2730	1084
+44				2698	1197
+38,60	Schützenverein Neuenkirchen und Umgebung e.V.			2782	2537
+56	Pferdesportgemeinschaft Mörsen e. V.			2902	1247
+60	Twistringer Schützenverein	Lindenstraße 57	Twistringen	2934	1331
+42	Tennisplatz			2930	3398
+1	Dr. Gerhard Kanne			2987	1358	0424 32323	praxis-kanne.de
+66	Museum der Strohverarbeitung	Kapellenweg 2	Twistringen	3036	1374		www.strohmuseum.de
+19	MVZ Twistringen, Praxis für Chirugie	Sankt-Annen-Straße 15	Twistringen	2984	1419	04243 415 30500	kliniken-lkd.de/mvztw
+16,28	Tagesklinik für Psychiatrie und Psychotherapie	Sankt-Annen-Straße 15	Twistringen	2982	1421
+26	Ergotherapeutin Bettina Beutner-Wiecher	Bahnhofstraße 31	Twistringen	2975	1422	04243 942715	http://www.ergotherapie-tw.de	Termine nur nach Absprache!
+80	Filmtheater Twistringen	Bahnhofstraße 56	Twistringen	2956	1436	04243 621	twistringer-filmtheater.de	Nach Kinoprogramm
+40	Schwimmpark Twistringen	Jahnstraße 20	Twistringen	2993	1642		schwimmpark-twistringen.de
+63	Modellflugplatz Albringhausen (Bassum)			2996	2968
+60	Schützenverein Apelstedt	Apelstedt 67		3077	2467
+38,60	Schützenverein Weseloh, Schießstand			3069	4069
+67	Bassumer Utkiek			3218	2037		www.bassumer-utkiek.de
+36				3202	2086
+67	Unterer Utkiek			3205	2094
+77	Volkshochschule Diepholz			3221	4867
+33	Easyfitness	Bahnhofstraße 41-45	Bruchhausen-Vilsen	3235	4868	05136 8012628	easyfitness.club/studio/easyfitness-bruchhausen-vilsen/	Mo–So, Feiertag 6:00–24:00
+1	Zahnärzte Vilsen			3232	4869
+54	Minigolf			3163	4871
+42	TSV-Bruchhausen-Vilsen			3158	4873
+36				3172	4883
+38,60	Schützenverein Ringmar e.V. gegr. 1899			3341	1739
+38,60	Schützenverein Hallstedt			3304	3190
+38,60	Schützenverein Ochtmannien			3340	4165
+45				3306	4832
+0	Dr. Nils Teucher und Anke Teucher			3255	4848
+72	Bücherei Bruchhausen-Vilsen	Auf der Loge 5	Bruchhausen-Vilsen	3305	4876			Di, Mi, Do 8:30–10:30, 15:00–18:00; Fr 8:30–10:30
+66	DEV Kleinbahnmuseum Lokschuppen		Bruchhausen-Vilsen	3275	4914	04252 9300 0	www.museumseisenbahn.de
+66	DEV Kleinbahnmuseum Fahrzeughalle		Bruchhausen-Vilsen	3275	4928	04252 9300 0	www.museumseisenbahn.de
+66	Altes Gaswerk	Am Gaswerk 1b	Bruchhausen-Vilsen	3274	4936
+50				3271	4964
+39	Sonderlandeplatz für Ultraleichtflugzeuge Colnrade			3401	31		easy-flying.jimdosite.com
+22	Klinik Bassum	Marie-Hackfeld-Straße 6	Bassum	3442	2285		www.klinikverbund.de/unsere_angebote/klinik_bassum/
+23	GesundheitsCentrum Bassum	Marie-Hackfeld-Straße 8	Bassum	3445	2293
+33	Gym 80			3436	2346		www.gym80-bassum.de
+38,60	Sportgilde Bassum 98 e.V.			3441	2356		sportgilde-bassum.de
+38	Vereinsheim TSV Neubruchhausen			3406	3287
+60	Schützenverein Freudenberg e.V.	Helldiek 22	Bassum	3466	1973		www.schuetzenverein-freudenberg.de
+39	Landesleistungszentrum			3465	2143
+60	Nordwestdeutscher Schützenbund e.V.	Lange Straße 68-70	Bassum	3464	2144		www.nwdsb.de
+1	Gemeinschaftspraxis Genca, Dr. Siefken	Bremer Straße 39a	Bassum	3501	2263	04241 2760
+72	Stadtbücherei			3486	2280
+21	Nierenzentrum Bassum	Marie-Hackfeld-Straße 4	Bassum	3452	2282	04241 970497	http://www.dialyse-bassum.de	Mo, Mi, Fr 7:00–18:00; Di, Do 9:00–12:00; Sa, So, Feiertag zu
+1	Burkhard Flügel	Sulinger Straße 11A	Bassum	3467	2282	04241 5455		Mo, Di, Do 8:00–12:00, 14:00–18:30; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+2	Kieferorthopädische Gemeinschaftspraxis Dr. Cheaib, Dr. Marku	Syker Straße 15	Bassum	3511	2301	04241 7303		Mo, Di, Do 9:00–11:30, 13:30–18:00; Mi, Fr 9:00–11:30; Sa, So, Feiertag zu
+6	Augenzentrum Klatt	Bahnhofstraße 23 - 27	Bassum	3466	2333	04241 8030190		Mo–Do 9:00–12:00, 15:00–17:00; Fr 9:00–12:00
+24	Therapiezentrum Bassum	Bahnhofstraße 19	Bassum	3470	2339	04241 800 906 0	autismus-weser-ems.de
+1	Dr.Yirga	Bahnhofstraße 19	Bassum	3470	2340	04241 2622		Mo, Di, Do 8:00–12:30, 14:00–18:00; Mi 8:00–12:30; Fr 8:00–12:30, 14:00–16:00; Feiertag zu
+24,26	Ergotherapie-Praxis			3470	2344	04241 9704800	www.caritas-ergo-bassum.de
+39	Therapiezentrum Lindenmarkt	Bahnhofstraße 17	Bassum	3470	2344	04241 4113	www.therapiezentrum-lindenmarkt.de	Mo–Do 8:00–19:00; Fr 8:00–18:00
+39	Sportplatz			3535	2352
+39	TC Bassum			3547	2355
+38	Vereinsheim TSV Bassum	Am Schützenplatz 2	Bassum	3539	2364
+60	Schützenhalle	Am Schützenplatz 4	Bassum	3538	2368
+38,60	Schützenverein Bassum von 1848			3543	2372
+40	Hallenbad Bassum	Am Schützenplatz 10	Bassum	3527	2374
+64	Tierpark Petermoor (Arche-Park)			3549	2377	04241 5466	www.tierpark-bassum.de	8:00–Sonnenuntergang
+77	VHS Diepholz			3476	2398
+74	Jugendblasorchester Beckeln			3622	865		http://www.blaso.de
+86	Jugendhaus Fönix	Am Petermoor 2	Bassum	3552	2369		jugendhaus-bassum.de	Mo–Do 15:30–19:00; Fr 13:00–19:00; Feiertag zu
+42	Tennis Club Bassum	Industriestraße 4	Bassum	3576	2401
+62	DWA Racing Kartbahn			3566	2509
+39	TSV Süstedt			3639	4271		www.tsv-suestedt.de
+38,60	Schützenverein Reckum-Winkelsett			3731	271
+66	Das kleine Dorfmuseum	Henstedter Straße 20	Syke-Henstedt	3652	3293		kleines-dorfmuseum.de	Mai–Okt 1. So im Monat 15:00–18:00; und nach Vereinbarung
+60	Schützhalle Henstedt			3716	3296
+44				3718	3298
+60	Schützenverein GUT ZIEL e.V. Bassum v. 1925	Klenkenborstel		3758	2267		www.schuetzenverein-gut-ziel-bassum.de
+0	Ärztehaus Heiligenfelde	Kirchplatz 5	Syke	3790	3722	04240 546	www.aerztehaus-heiligenfelde.de	Mo 8:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+28	Praxis für Psychotherapie in Syke-Heiligenfelde	Heiligenfelder Straße 2	Syke	3791	3732		www.psychotherapie-in-syke.de
+38,60	Schützenverein Wohlde-Mahlstedt			3996	132
+56	Reithalle			4012	681
+38,60	Harpstedter Bürgerschützen von 1509			4031	727		www.schiebenscheeten.de
+48,41	Sportplatz an der Schule			4022	866
+50				4030	873
+39	Delme-Sporthalle			4023	879
+45				4021	879
+40	Delmebad	Schulstraße 23		4023	883
+72	Samtgemeinde Bibliothek	Schulstraße 10-12	Harpstedt	4047	888	04244 2525	www.harpstedt.de/index.php/einrichtungen/buechereien	Di, Do 8:00–12:00, 16:00–18:30
+39	Grundschulhalle			4047	892
+38,41,47,46,43,44	HTB	Schwarzer-Berg-Weg 41	Harpstedt	4019	909	04244 965 110	www.harpstedter-turnerbund.de
+40	Hallenbad Syke			4031	3238		www.syke.de/inhalt/locals_details.php?id=6000060&site=info
+23	Schmidt-Ahlers, Stauß und Melkan	Mühlenweg 30		4079	846	04244 7444
+33	Physio Aktiv Studio	Freistraße 11		4073	851		www.physioaktivrh.de	Immer offen
+24	Physio Aktiv Harpstedt	Freistraße 11	Harpstedt	4073	853	04244 967881	www.physioaktivrh.de	Nach Vereinbarung
+23	Hißnauer, Pape und Schneider	Mullstraße 9		4100	867	04244 455
+23	Dr. med. Reinhard Wangerin	Burgstraße 8	Harpstedt	4092	877	04244 965731
+1	Dr. Volker Schaper	Burgstraße 11	Harpstedt	4094	877	04244 1671	www.misterdent.de
+24	Physiotherapie W+E Piotrowski	Grüne Straße 1	Harpstedt	4093	888	04244 7504
+24	Physiopraxis			4093	889
+1	Lars Tangemann	Grüne Straße 3	Harpstedt	4092	889	042442844
+1	Dr. Rohlfs			4099	901			Mo–Fr 8:00–19:00; Sa 8:00–12:00; So, Feiertag zu
+84	ASV Harpstedt			4097	935
+46				4087	943
+40	Rosenfreibad Harpstedt	Tielingskamp 3	Harpstedt	4085	950	04244 79 52	www.harpstedt.de/index.php/einrichtungen/baeder-2	Mo–Fr 6:30–20:00; Sa, So 9:00–19:00
+39	BUDO-Sportakademie	Amtmannsweg 28		4121	973
+66	Museumseisenbahn "Jan Harpstedt"	Am Bahnhof 3	Harpstedt	4109	1001	04244 2380	jan-harpstedt.de
+60	Schützenverin Nordwohlde			4065	2358
+56	Reithalle Nordwohlde	Fesenfelder Straße 11		4067	2366
+29	Fußpflege Karin Bokelmann	Nordwohlder Dorfstraße 25A	Bassum	4054	2403
+75	Tanzschule Kirchner	Boschstraße 20	Syke	4147	2946
+39	Calory Coach			4144	3189
+48	Bewegungshalle Erlenschule	La-Chartre-Straße 10a	Syke	4102	3195
+45				4090	3214
+79	Syker Theater			4073	3221
+1	Leichsenring-Schlenz	Hauptstraße 21	Syke	4138	3221	04242 3740	http://www.laecheln-syke.de
+28	Dr. Gabriele Treu	Hauptstraße 18	Syke	4137	3229	04242 168 0666
+29	Spieglein Spieglein	Hauptstraße 12	Syke	4133	3233	0173 2420739
+8	Orthopädie Syke	Hauptstraße 8	Syke	4130	3237	04242 2139	www.orthopaedie-syke.de	Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+30	Susanne Werner	Hauptstraße 3a	Syke	4125	3237	04242 8661948	http://www.werner-heilpraktikerin.de
+10,13	Gastropraxis Syke	Hauptstraße 3a	Syke	4124	3238	04242 2682	www.gastropraxissyke.de	Mo–Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Feiertag zu
+27	Logopädische Praxis Rogge	Hauptstraße 8a	Syke	4131	3238	04242 603 05	www.logopaedie-fluss.de	Mo–Fr 8:00–18:00; Feiertag zu
+6	Augenärzte Syke	Hauptstraße 4	Syke	4129	3241	04242 1061	www.augenaerzte-syke.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+1,2	Praxis Urrutia	Hauptstraße 4	Syke	4128	3241	04242 1707	www.dr-urrutia.de	Mo–Di, Do 9:00–13:00, 14:00–18:00; Mi, Fr 9:00–13:00; Feiertag zu
+78	Kreativwerkstatt Syke	Schloßweide 1	Syke	4118	3249
+39	Studio BeYou	Schloßweide 1	Syke	4117	3252	04242 668 9821	beyou-syke.de
+28	Dipl.-Psych. Claudia Bohusch	Schloßweide 9	Syke	4105	3254	04242 931 8315
+5	Dr. med. Stefan Menzel	Schloßweide 13	Syke	4100	3256	04242 2486		Mo, Di, Do 8:30–12:00, 15:00–18:00; Mi 9:00–13:00; Fr 9:00–14:00
+86	Jugend- & Kulturzentrum	Am Lindhof 1a	Syke	4053	3261		www.syke.de/portal/seiten/jugendhaus-syke-6000075-21800.html
+50				4055	3262
+80	Hansakino Syke			4137	3262
+72	Stadtbücherei			4131	3287			Mo 10:00–19:00; Mi, Do 10:00–17:00; Fr 10:00–13:00
+0	Praxis Emanual	Hermannstraße 7	Syke	4139	3288	04242 5746035
+78	Syker Vorwerk - Zentrum für zeitgenössische Kunst	Waldstraße 76	Syke	4134	3422	04242 577410	www.syker-vorwerk.de	Sa 14:00–18:00; So 11:00–18:00; Mi 15:00–19:00
+63	Modellflugplatz MFV Schwarme			4054	4848
+78	Schillingstiftung			4233	606
+33	Xim 24/7 Fitness	Königsberger Straße 11		4176	974		247fitness.info	Immer offen
+39	Sportplatz An den Eichen			4183	1301
+39	Sporthalle An den Eichen	An den Eichen 20	Dünsen	4187	1313		www.scduensen.de
+60	Schießstand und Schießhalle	Hauptstraße 14a	Dünsen	4234	1334
+46				4198	3026
+39	Sporthalle & Mensa	Ferdinand-Salfer-Straße 16	Syke	4244	3123
+45				4232	3129
+0	Alexander Schleicher	Bremer Weg 4	Syke	4155	3136
+33	Sportstudio Syke	Ferdinand-Salfer-Straße 4	Syke	4246	3144	04242 503 50	www.sportstudio-syke.de
+0	Maren Lueßen	Nordstraße 6	Syke	4156	3148		www.hausarztpraxis-nordstrasse.de
+33	EASY FITNESS	Suurend 3-5	Syke	4155	3161
+46				4209	3255
+40	Freibad Syke	Herrlichkeit 63a	Syke	4205	3257		http://www.freibad-syke.de	Mo–Fr 14:00–19:00; Sa, So 11:00–19:00
+66	Kreismuseum Syke	Herrlichkeit 65	Syke	4209	3266	04242 2527	www.kreismuseum-syke.de
+75	ADTV Tanzschule Sonja Augustin	Herrlichkeit 36	Syke	4171	3290	04242 160701	www.tanzschulesonjaaugustin.de	Mo–Do 15:00–19:30; So 16:00–20:00
+38	Tus Syke Vereinsheim	Steinkamp 15	Syke	4167	3359
+60	Schützenverein Syke von 1853 e.V.			4179	3381
+39	PSV Syke-Osterholz			4223	4086
+45				4334	2810
+67	Wachturm			4416	1383
+38	Vereinsheim TSV Ristedt	Alte Schulstraße	Syke	4380	2615
+41,48	TSV Barrien			4411	3214	04242 77333	www.tsv-barrien.de
+36				4399	3218
+50	Barrier Street Skatepark			4423	3226			Mo–So 7:00–22:00
+66	Wassermühle Barrien			4403	3231		www.wassermuehle-barrien.de	3. So im Monat 14:00–17:00
+40	Hallenbad Barrien	Glockenstraße 16	Syke	4386	3240		www.foerderverein-barrier-bad.de	Betrieb durch Förderverein. Miete möglich.
+1	Praxis Team Barrien	Barrier Straße 20	Syke	4359	3250	04242 8384	www.praxis-team-barrien.de	Mo–Fr 8:00–18:00; Sa, So, Feiertag zu
+76	Kochschule Kochsphäre	Krusenberg 1	Syke	4397	3271		www.kochsphaere.de
+66	Nostalgie Museum mit Café	Okeler Straße 10	Syke	4368	3773		www.nostalgie-museum-syke.de
+56	Reitstall zum Eichenhof			4375	4870		http://www.reiterhof-koehler.de
+24,30	sektorale Heilpraktikerin für Physiotherapie - Daniela Ziegeler			4491	3379		hp-physioziegeler.de
+45				4483	4478
+87	Vereinsheim	Dorfstraße 18	Groß Ippener	4607	1190
+60	Schützenverein Ippener			4617	1192
+39	Mehrzweckhalle			4615	1196
+56	Reitstall Siek	Am Großen Heerweg 264	Stuhr	4644	1545	0171 7502997	http://www.reitstall-siek.de
+60	Schützenverein und Spielmannszug Kirch.- und Klosterseelte e. V.			4555	1817		www.kirchseelte.de/vereine
+34,33	yoga-am-walde	Am Walde 2	Weyhe	4640	3015
+38,60	Schützenverein Melchiorshausen e.V.			4627	3018		www.sv-melchiorshausen.de
+41	Sportplatz Riede			4628	4474
+56	Reithalle Thedinghausen			4597	4959
+87	Wildnisschule Wildeshausen			4741	725	04224 140551	wildnisschule.de
+86	Tagungszentrum Mikado			4741	728	04224 95066	verein-prinzhoefte.de/tagungshaus-mikado/
+56	Reithalle			4727	1535
+1	Zahnarztpraxis Sven Hangert	Am Fuchsberg 31	Stuhr	4747	2270	04206 6472	www.zahnarztpraxis-hangert.de	Mo–Do 8:00–18:00, Fr 8:00–12:00
+38,60	Schützenverein Lahausen			4662	3494		www.sv-lahausen.de
+0,10	Die LandÄrzte			4701	4396	04294 1232	www.arztpraxis-riede.de
+56	Wittes Reitanlage	Thedinghauser Straße 49	Riede	4670	4530		http://wittes-reitanlage.de
+36				4765	705
+56	Pferdezucht & -Ausbildung Kim Puhl			4756	1501
+60	Schützenverein Freischütz Malsch e.V.			4814	2003
+49	Wipfelstürmer			4811	2407		www.xn--wipfelstrmerwald-qzb.de
+11,12	Herz Lungen Zentrum	Hauptstraße 51	Weyhe	4840	3333
+39	Zentral Sport Anlage Weyhe			4831	3390
+39	TopFit	Am Busbahnhof 1a	Weyhe	4844	3456
+23	Paracelsus Kliniken			4826	3474		www.paracelsus-kliniken.de/akut/bremen/fachbereiche/mvz-neurochirurgie-weyhe/	Mo–Do 8:30–13:00, 14:00–16:00; Fr zu
+77	Volkshochschule			4837	3476
+33	wellyou			4816	3485			Mo–Fr 6:00–23:00; Sa, So 8:00–23:00
+36				4826	3489
+79	Weyher Theater			4817	3493
+33	Bodystreet			4831	3495
+4	Kinderarztpraxis H. Abeln/N. Badwan	Handelsweg 5	Weyhe	4808	3498	04203 810840		Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+33	Sport Park			4810	3504
+8	Orthopädie Dr. Freitag			4815	3506	04203 7480874	http://www.dr-med-freitag.de	Mo–Di 9:00–12:00, 16:00–19:00; Mi 8:00–13:00; Do 8:00–15:00; Fr 8:00–13:00
+1	Zahnarztpraxis am Marktplatz	Krämerweg 2	Weyhe	4811	3506	04203 440602	www.zahnarztpraxis-weyhe.de	Mo 8:00–15:00; Di 12:00–18:30; Mi 8:00–15:00, Do 8:00–13:00, 14:30–18:30; Fr 8:00–13:00
+0	Till Ruwisch			4832	3527
+1	Dr. Hirschkorn	Bahnhofstraße 45	Weyhe	4837	3569	04203 9988	http://zahnarztweyhe.de	Mo–Do 8:30–12:30, Mo, Di, Do 14:30–18:00; Fr 8:30–12:00; Sa, So, Feiertag zu
+0	Christoph Miesen			4838	3569			Mo–Fr 8:30–12:30, Mo, Di, Do 14:30–18:00
+28,16	Praxis Dr. Wannmacher / Arnold			4841	3584
+72	Schulbibliothek der KGS Kirchweyhe			4807	3600	04203 785768	www.weyhe.de/portal/seiten/gemeindebibliothek-9000046-21850.html
+50,51	Skaterbahn			4804	3630
+40	Lehrschwimmhalle			4789	3632
+46				4773	3634
+40	Freibad Weyhe	Am Neddernfeld 80	Weyhe	4780	3639	04203 1744	http://www.freibad-weyhe.de	Mo–Di 8:00–20:00; Mi 9:00–20:00; Do–So 8:00–20:00
+45				4771	3642
+56	Reitstall Katenkamp	Bremer Weg 52		4863	1912		www.reitstall-katenkamp.com
+1				4914	2611		www.zahnerhaltung-stuhr.de
+39	Sporthalle Grundschule Erichshof			4923	2965
+38,44	Tischtennis-Club Erichshof			4922	2967		ttce.de
+23	Ärztlicher Bereitschaftsdienst Ärzteverbund Nord	Angelser Straße 29	Weyhe	4883	3004			Mo, Di, Do 19:00–21:00; Mi, Fr 16:00–20:00; Sa, So, Feiertag 9:00–13:00, 17:00–20:00
+4	Kinderärztlicher Bereitschaftsdienst Ärzteverbund Nord			4882	3005			Fr 7:00–20:00; Sa, So, Feiertag 9:00–14:00
+86	Jugendhaus Leeste			4929	3066	0421 8939 08	http://jugendhaus-weyhe.de/leeste/	Di, Do–Fr 14:00–20:00; Mo 16:00–20:00; Mi 15:30–20:00
+45				4908	3154
+0	Viktoria Falke			4889	3155
+6	Augenpraxis Weyhe	Leester Straße 44	Weyhe	4871	3159	0421 84808500	augenpraxisweyhe.de	Mo, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Di 8:00–12:00, 14:00–17:00 nach Vereinbarung; Sa, So, Feiertag zu
+4	Kinder- & Jugendarztpraxis Sönke Hinz	Leester Straße 44	Weyhe	4872	3160	0421 808180	soenke-hinz.de	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+77	VHS			4876	3162
+76	iss smart Kochstudio			4941	3163	04242 579711	http://www.iss-smart.de
+72	Öffentliche Bibliothek	Henry-Wetjen-Platz 4a	Weyhe	4875	3166	0421 3229831 0	bibliothek-weyhe.bibliotheca-open.de	Di–Fr 9:30–18:00; Sa 10:00–13:00; Feiertag zu
+6	Augenklinik Dr. Klatt	Henry-Wetjen-Platz 3	Weyhe	4871	3171	04241 8030190	www.augenzentrum-klatt.de
+78	Kulturforum der KGS Leeste			4926	3185
+45				4925	3201
+44				4923	3205
+1	Zahnärzte Weyhe	Hauptstraße 12	Weyhe	4878	3208		www.zahnaerzte-weyhe.de
+39	Sportplatz KGS Leeste			4926	3208
+56	Reitanlage Hof-Schierenbeck	Weyher Bruch 30	Weyhe	4945	3436		hof-schierenbeck.de
+52				4924	3632
+23	Thomas Wichmann / Dr. med. Hartmut Völker	Krefelder Straße 1	Weyhe	4917	3654			Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+87	Trafo			4900	3714
+86	Jugendhaus Trafo			4900	3714	04203 2770	http://jugendhaus-weyhe.de/trafo	Mo–Fr 15:00–20:00
+38,60	Schützenverein Kirchweyhe von 1909 e.V			4919	3740		www.schuetzenvereinkirchweyhe.de
+86	Wassermühle Sudweyhe	Im Mühlengrunde 15	Weyhe	4856	3757
+79	Sonnensegelplatz			4855	3760
+38,34	SGL Sudweyhe	Raiffeisenstraße 8	Weyhe	4869	3833
+84	Ausbildungs- & Gerätehaus Fischereiverein Thedinghausen			4899	4901
+30	Unser Hof "Okkar BÚ"	Vor Annen 42	Delmenhorst	4959	1120	016096051681	http://www.unser-hof.com
+24	Physio Active Weyhe			4965	3257	0421 1734801	physioactive-weyhe.de	Mo–Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 14:00–17:00; Feiertag Sa–So zu

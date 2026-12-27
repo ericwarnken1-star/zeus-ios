@@ -1,0 +1,29 @@
+66	Strandfundemuseum			1829	3862			Di–So 10:00–14:00
+22	Nordseeklinik Helgoland	Invasorenpfad 1040	Helgoland	1787	3865	04725 8030	www.nordseeklinik-helgoland.de	Immer offen
+0	Gesundheitszentrum Helgoland	Invasorenpfad 1040	Helgoland	1788	3867	047 25 800 99 79	gz-hgl.de	Mo–Di 8:30–12:00, 16:00–18:00; Mi 8:30–13:00; Do 8:30–12:00, 16:00–18:00; Fr 8:30–13:00
+68	Kringelstrand			1773	3868
+50				1845	3872
+54	Minigolfplatz			1847	3874	0173 2828211		März–Okt
+66	Bunkerstollen Unterland			1824	3878		www.museum-helgoland.de/home/bunkeranlagen/bunkerunterland.html	9:00–19:00
+36				1802	3891			Immer offen
+1	Dr. Willi Stiehler	Aquariumstraße 182		1822	3891	04725 8006136	www.zahnarzt-helgoland.com	Mo, Di, Do, Fr 7:00–12:00; Mi 15:00–20:00
+68	Südstrand			1800	3897
+72	Lesehalle	Kurpromenade 248	Helgoland	1829	3900	04725 7657		Mo–Sa 10:30–13:30, 14:30–17:00; So, Feiertag zu
+46				1820	4117
+54	Minigolf Düne			1843	4121			Apr–Mai: 10:00–17:00; Jun–Okt: 10:00–18:00
+68	Südstrand			1822	4126
+67	Piz Feli			1877	3725
+68	Nordstrand			1882	3811
+44				1878	3845
+66	James Krüss Museum			1851	3862		www.jameskruess.de/museum-helgoland.html	Mai–Okt: Mo–So 11:00–16:00
+66	Museumshof			1850	3865			Mai–Okt: Mo–So 11:00–16:00
+66	Museum Helgoland	Kurpromenade 1430	Helgoland	1852	3873	04725 1292	www.museum-helgoland.de	15. März–31. Okt Mo–So 10:00–14:30; 1. Nov–14. März Mi, Sa 12:00–16:30; 23. Dez–7. Jan 12:00–16:30; 24. Dez, 31. Dez zu
+80	Hochseekino Helgoland			1852	3873			Je nach Filmangebot unterschiedlich
+52				1851	3877	04725 8008360	http://www.bouleaufhelgoland.de
+33	Fit & Fun Anja Widetzki	Kurpromenade	Helgoland	1853	3886
+40	Mare Frisicum	Nord-Ost-Land 1405	Helgoland	1851	3887	04725 814611	www.helgoland.de/freizeit-gestalten/schwimmbad/	Mai–Nov: Mo–Do, Sa 8:00–18:00; Mai–Nov: Fr 8:00–21:00; Mai–Nov: So 11:00–18:00; Dez–Apr: Mo, Do–Sa 13:00–19:00; Dez–Apr: So 10:00–15:00
+0	Dünenarzt		Helgoland	1850	4050	04725 1456
+44				1865	4082
+45				1866	4084
+68	Nordstrand			1878	4109
+46				1884	4144

@@ -1,0 +1,302 @@
+1	Reiner Seidig	Oberreihe 1	Karlsburg	32	1307	038355 612 50
+0	Mirjam Mittelstädt	Oberreihe 41	Karlsburg	28	1308	038355 612 73		Di 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+10	Christine Rackow	Oberreihe 48	Karlsburg	38	1315	038355 66688	praxis-nest.de	Mo 8:00–12:00, 14:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+0	Dr. med. Anke Nest	Oberreihe 48	Karlsburg	39	1316	038355 66688	praxis-nest.de	Mo 8:00–12:00, 14:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+29	Naturkosmetik & Podologie Krüger	Giesekenhäger Reihe 31	Karlsburg	41	1325	038355 66629	http://www.naturkosmetik-podologie.de	Mo, Mi 8:00–18:00; Di, Do 8:00–19:00; Fr 8:00–14:00; Feiertag zu
+67	Weißer Berg			36	3545
+46				105	3565
+56	Hof Jaddatz			219	2752		hof-jaddatz.de
+1	Dr. med. dent. Sabine Heß	Wolgaster Weg 10	Wolgast	291	2307			Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–11:00
+66	Imkermuseum			346	3886			Immer offen
+24	Physiotherapie Anna Krivosheev			449	352
+34,33	Yogaschule RÜCKENVITAL	Zur Sandbreite 7	Hanshagen	416	376		http://www.yogaundruecken.de
+0	Mirjam Mittelstädt	Straße des Friedens 9	Hanshagen	418	386	038352 644908	www.praxis-mittelstaedt.de	Mi 8:00–11:00
+86	Bürgerhaus	Kemnitzer Weg 1a	Hanshagen	448	398
+86	Jugendclub			438	407
+39	mittendrin	Querstraße 13	Hanshagen	440	409
+39	Motocross Strecke am Ziesaberg			372	2387		www.mc-wolgast.de
+39	Sport- und Gesundheitsanlage			446	2627
+38,35	Arno Kroll Dojo			448	2643		judo-in-wolgast.de	Mo 18:00–19:30; Di 17:00–20:00; Mi 18:00–19:30; Do 17:00–18:30; Fr 16:00–17:30, 18:00–20:00; Sa, So, Feiertag zu
+39	Sportplatz Hanshagen			455	382
+36				451	386
+53	Kegelhalle "Zum Soll"	Zum Soll 10	Hanshagen	486	423		www.kegelhalle-hanshagen.de
+56	Moritzhof	Zum Hellbusch 7b	Hanshagen	508	449	038352 60314	http://www.moritzhof-hanshagen.de
+24	Physiotherapie "Zur Mühle"	Mühlenblick 8	Hanshagen	457	474		www.physio-hildebrandt.de
+50				539	2600
+45				538	2604
+39	Hufeland Sporthalle			526	2617
+23	Ärztehaus			511	2627
+38,41	FC Rot-Weiß Wolgast e.V.			450	2647
+39	Sportforum			452	2648
+38,82	Schach in Wolgast			452	2650		www.wolgastschach.de
+72	Stadtbibliothek			504	2653
+22	Kreiskrankenhaus Wolgast			524	2660		www.kreiskrankenhaus-wolgast.de
+3	Frauenarztpraxis Dr. Ingo Besthorn	August-Dähn-Straße 11	Wolgast	478	2705			Mo 8:00–12:00, 14:00–19:00; Di 8:00–10:00; Mi 7:00–10:00, 13:00–16:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–11:00
+16	Tagesklinik für Allgemeinpsychiatrie Wolgast	Breite Straße 21d	Wolgast	537	2724	038 36 231 999 0	odebrecht-stiftung.de/krankenhaus/tagesklinik-wolgast/	Mo–Fr 8:00–16:00
+24	Physiotherapie Jenny Fabry-Fritsch	Chausseestraße 2	Wolgast	528	2737			Mo, Mi 8:00–18:00; Di 8:00–20:00; Do 9:00–19:00; Fr 8:00–14:00
+1	Zahnarztpraxis Eigbrecht	Schiffbauerdamm 1	Wolgast	477	2741			Mo, Di, Do 7:30–12:00, Di 14:30–19:00, Do 14:30–18:00, Mi 7:30–14:00
+1	Zahnarztpraxis Bernd Kmieciak			515	2747			Mo, Mi 12:00–18:00; Di, Do 9:00–13:00
+23	Ärztehaus am Kirchplatz	Lange Straße 7	Wolgast	538	2768
+26	Ergotherapie Carolin Quade			547	2772			Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 14:00–18:00; Fr 8:00–13:00
+66	Kaffeemühle	Rathausplatz 6	Wolgast	544	2777		http://www.museum.wolgast.de/einrichtungen/kaffeemuehle.html	Mai–Okt: Di–So, Feiertag 10:00–16:00
+37	Hotel Hanse-Kogge, Haus Bernstein			537	4961
+39	Franka-Dietsch-Sporthalle			462	4994
+45				579	2600
+45				581	2639
+57	Kanusportverein			550	2836
+57	Ruderverein Wolgast			568	2893
+44				649	3514
+57	Zinnowitzer Yachtclub e. V.	Hafenstraße 3	Zinnowitz	635	4175
+44				601	4528
+36				601	4534
+66	Uns olle Schaul	Fischerstraße 11		622	4548
+66	Atelier Otto Niemeyer-Holstein	Lüttenort 1	Koserow	642	4762	038375 20213	www.atelier-otto-niemeyer-holstein.de	15. Apr–15. Okt Di–Do 11:00–17:00; 16. Okt–14. Apr Mi, Do, Sa, So 11:00–16:00; Feiertag zu
+36				561	4812
+80	Autokino Koserow	B111		633	4816	038377399810	autokino.insel-kinos.de	Laut Spielplan
+68	Hundestrand			606	4955
+0	Arztpraxis Kraatz	Kemnitzerhäger Straße 2	Kemnitz	746	263	038352 217		Mo, Fr 8:00–12:00; Di, Mi, Do 8:00–12:00, 16:00–18:00; Feiertag zu
+44				739	267
+64	Tierpark Wolgast	Am Tierpark 1	Wolgast	728	2730	03836 203713	www.tierparkwolgast.de	März–Apr: 10:00–15:30, Mai–Sep 10:00–17:30, Okt 9:30–16:00, Nov–Feb 10:00–14:30
+65	Dino-Park Mölschow auf Usedom			696	3376		www.dinopark-usedom.de	10:00–18:00
+78	Usedom Keramik - Werkstatt und Galerie	Zinnowitzer Straße 10	Mölschow	653	3496
+44				653	3550
+31	Thai-Massage	Alte Strandstraße 35a	Zinnowitz	710	4039
+10,0	Dr. med. Jan-Uwe Hahn	Glienbergweg 25d	Zinnowitz	748	4070	038377 376020		Mo–Fr 8:00–12:00; Di, Do 14:30–17:30
+36				716	4132
+29	Praxis für Fußtherapien Zimmermann	Störtebekerweg 3	Zempin	665	4515
+31	Thai-Massage			670	4524
+30	Praxis Linde	Gewerbepark 8	Kemnitz	793	344	038352 669999	http://www.praxis-linde.de
+65	Kinderland	Wiesenweg 1	Trassenheide	798	3671		http://www.usedom-kinderland.de	Mo–So, Feiertag 10:00–18:00
+54	Piraten der Ostsee	Wiesenweg 1	Trassenheide	790	3673		piraten-der-ostsee.de	Apr–Sep: Mo–So 10:00–18:00; Okt–März: Mo–So 10:00–15:30
+66	Sandskulpturen Ausstellung			786	3675		www.sandskulpturenausstellung.com
+65	Die Welt steht Kopf	Wiesenweg 2c	Trassenheide	778	3680	038371 26344	www.weltstehtkopf.de	Apr–Okt Mo–So, Feiertag 10:00–18:00; Nov–März Mo–So, Feiertag 10:00–16:00
+64	Ziegenhotel "Zum goldenen Horn"			775	3682
+66	Wild Life Usedom	Wiesenweg 2	Trassenheide	779	3685		wildlife-usedom.de	Mo–So, Feiertag 9:30–18:00
+64	Schmetterlingsfarm	Wiesenweg 5	Trassenheide	805	3686		www.schmetterlingsfarm.de	Mo–So 9:30–18:00
+39	Christophorushalle			828	3927
+79	Amphitheater			828	3928
+39	Sportschule Zinnowitz	Dr.-Wachsmann-Straße 30	Zinnowitz	816	4033	038377 42268	www.sportschule-zinnowitz.de
+66	Museum im Bahnhof	Am Bahnhof 5	Zinnowitz	757	4038			Mo–Fr 10:00–17:00; Sa–So 13:00–16:00
+0	Praxis für Allgemeinmedizin Timo Hänsch			800	4048	038377 4660		Mo–Fr 7:30–11:00, Mo, Do 16:00–19:00; Mi 16:00–18:00
+44				781	4069
+40,37	Bernsteintherme	Dünenstraße 2	Zinnowitz	836	4071		www.baltichotel.de/de/bersteintherme	Mo–So 10:00–21:00
+41	SV Eintracht Zinnowitz			801	4079
+31	Nings Thai-Massage	Dr.-Wachsmann-Straße 30c	Zinnowitz	795	4080	038371 29793	www.thaimassage-usedom.de	Mo–Di 10:00–17:00
+44				834	4083
+46				846	4088
+54	Golfball	Dünenstraße 2a	Zinnowitz	821	4104			Mi–Mo, Feiertag 10:00–20:00
+1	Dr. med. dent. Christine Berndt	Neue Strandstraße 41	Zinnowitz	777	4109	038377 42235		Mo, Di, Do 8:00–12:00, 13:00–16:00; Mi 8:00–11:30; Fr 8:00–13:30
+80	Clubkino Zinnowitz	Neue Strandstraße 20	Zinnowitz	781	4109		club-kino.de	30 Minuten vor ersten Film bis Ende letzter Film
+23	Ärztehaus Zinnowitz	Möwenstraße 2	Zinnowitz	804	4124
+40	Preussen-Vital-Spa	Dünenstraße 10	Zinnowitz	812	4134		www.schoener-inseln.de/de/wellness	Mo–Sa 9:30–20:00
+72	Bilbiothek Zinnowitz	Neue Strandstraße 30	Zinnowitz	806	4148	038377 49211	www.zinnowitz.de/zinnowitz/bibliothek
+79	Theaterakademie Vorpommern	Heringsdorfer Weg 1	Zinnowitz	790	4149	038377 3680	vorpommersche-landesbuehne.de/theaterakademie/
+67	Lift-Cafe			809	4149
+79	Konzertmuschel	Strandpromenade 11	Zinnowitz	813	4154		www.zinnowitz.de/infos/veranstaltungen#/de/zinnowitz/default/search/Event/konzertmuschel
+79	Vineta Festspiele, Ostseebühne	Seestraße 8	Zinnowitz	785	4169
+79	Die Blechbüchse	Seestraße 8	Zinnowitz	790	4169
+68	FKK-Strand			782	4261
+39	Motorsportzentrum Kemnitz-Neuendorf	Mittelweg 1	Kemnitz	877	386
+44				877	3590
+40	Schwimmbad und Spa			872	3736			7:00–21:00
+44				904	3856
+68	FKK-Strand			928	3889
+68	FKK-Strand			911	3928
+68	FKK-Strand			872	4019
+46				869	4029
+46				859	4054
+44				980	3742
+22	Dünenwald Klinik			973	3756
+46				975	3773
+46				953	3834
+66	Die Ländlichen Grabkapellen Und Mausoleen In Vorpommern			1066	75			Mai–Sep: Mo–Sa 10:00–17:00
+45				1063	100
+60	Schützenverein Wusterhusen e. V.			1144	1115
+78	Kleine Hafengalerie	Am Hafen	Karlshagen	1085	3111		inselpinsel.de	Mai–Sep: Mi–Sa 16:00–18:30
+86	Jugend- und Vereinshaus Karlshagen	Hafenstraße 69	Karlshagen	1088	3172		www.jvh-karlshagen.com	Mo–Fr 13:00–19:00
+46				1102	3282
+57	Surf- und Kitesurfschule Usedom			1130	3546		www.surfschule-usedom.com
+39	Sport- und Mehrzweckhalle			1179	2478
+0	Praxis für Allgemeinmedizin Reim	Seestraße 5a	Kröslin	1200	2525	038370 20222
+24	Physiotherapie Manus			1193	3346			Termine nach Vereinbarung
+29	Podologie Simone Franco			1198	3354			Termine nach Vereinbarung
+50				1223	3358
+42	Tennisverein Blau-Weiss Karlshagen e.V.	Hugo-Elsner-Straße 8	Karlshagen	1219	3362		www.tv-karlshagen.de
+24	Am Maiglöckchenberg			1204	3365			Termine nach Vereinbarung
+79	Konzertmuschel			1222	3414
+54	Miniatur Golf			1210	3424			Mo–Fr 11:00–20:00; Sa, So 10:00–20:00
+80	Sommerkino			1266	224
+46				1271	239
+44				1272	241
+46				1288	273
+38,57	1. Surfverein Pommernsurf Greifswald e. V.	Am Fischerhaus 2	Loissin	1296	274		http://www.pommernsurf.de
+68	Hunde-Strand			1337	887
+0	Nikolaus J. Horras	Villenstraße 16	Lubmin	1335	1133	038354 22850	www.hausarztpraxis-lubmin.de	Mo, Mi, Fr 8:00–13:00; Di, Do 8:00–11:00, 16:00–18:00; Feiertag zu
+10	Dr. Vanessa Benovsky	Villenstraße 16	Lubmin	1335	1133	038354 22850	www.hausarztpraxis-lubmin.de	Mo, Mi 8:00–13:00; Di, Do 8:00–11:00; Feiertag zu
+79	Konzertmuschel			1348	1133
+36				1347	1139
+44				1336	1151
+87	Tourismus- und Gewerbeverein Lubmin e.V.	Pflaumenallee 1	Lubmin	1319	1152		http://www.tgv-lubmin.de
+54	Mini-Golf			1340	1156	038354 229 49	http://www.tgv-lubmin.de/26-0-Minigolf+in+Lubmin.html	Do, Fr 13:00–18:00; So 12:00–18:00; Mo–Mi, Sa zu
+0	Hausarztpraxis Lubmin	Freester Straße 11	Lubmin	1347	1188	038354 228 50	hausarztpraxislubmin.wordpress.com	Mo 8:00–11:00, 15:00–17:00; Di 8:00–11:00, 16:00–18:00; Mi 8:00–13:00; Do 8:00–11:00, 16:00–18:00; Fr 8:00–13:00; Feiertag zu
+66	U-461			1348	2666		www.u-461.de	Mo–So 10:00–16:00
+68	FKK-Strand			1259	3389
+68	FKK-Strand			1361	1036
+0	Allgemeinarztpraxis Dr. med. S. Kropf	Waldstraße 6a	Lubmin	1358	1140	038354 339 94 5	http://www.hausarzt-lubmin.de	Mo 7:30–11:30, 17:00–18:00; Di 7:30–11:30; Mi 14:00–16:00; Do 7:30–11:30, 14:00–16:00; Fr 7:30–11:30; Feiertag zu
+1	Zahnarztpraxis Dr. Becker & Kollegen	Waldstraße 6a	Lubmin	1358	1140	038354 22050	www.zahnarzt-becker.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+24	Manja Oefele	Waldstraße 6a		1357	1141	038354 34848
+4	Monika Sauermann	Wellnitzstraße 16	Lubmin	1356	1186	038354 222 61
+46				1381	1198
+39	SCHAWI Sport u. Freizeitzentrum	Freester Straße 22	Lubmin	1359	1286
+68	FKK-Strand			1418	1302
+66	AKW Lubmin - Informationszentrum	Latzower Straße 1	Rubenow	1382	1675			Mo–Do 9:00–15:30; Fr 9:00–13:00
+54	Waldcamping Minigolf			1390	2177
+66	Heimatmuseum Freest	Dorfstraße 67	Kröslin	1369	2205	038370 20339	www.kroeslin.de/tourismus/heimatmuseum-freest/	Mo–Fr 9:00–15:00
+46				1393	2272
+68	Sandstrand Freest			1389	2296
+68	Nordstrand			1435	2552
+66	Marine Museum			1366	2615		http://www.xn--marinemuseum-peenemnde-bmc.de	Mo–So 10:00–16:00
+66	Museumsschiff "Hans Beimler"			1370	2620	038371 20314	www.museumsschiff-peenemuende.de	Mo–So 10:00–15:30
+67	Aussichtsplattform			1381	2651
+66	Historisch-Technisches Museum Peenemünde	Im Kraftwerk 1	Peenemünde	1386	2665	0383715050	museum-peenemuende.de	Apr–Sep 10:00–18:00; Okt–März 10:00–16:00; Nov–März Mo zu
+66	Bunkerwarte			1380	2690	038371 5050	museum-peenemuende.de	Apr–Sep 10:00–18:00; Okt–März 10:00–16:00; Nov–März Mo zu
+54	Glowgolf Schwarzlicht Minigolfanlage	Museumstraße 4	Peenemünde	1361	2701	038371 553710	glowgolf.de/peenemuende/	15. März–31. Okt: 10:00–18:00; und in den Weihnachts- und Winterferien
+66	Phänomenta	Museumstraße 12	Peenemünde	1378	2702	038371 260 66	www.phaenomenta-peenemuende.de	Mo–So 10:00–18:00
+66	Spielzeugmuseum			1385	2708	038371 25656	http://www.usedom-spielzeugmuseum.de	Mo–So, Feiertag 10:00–16:00
+68	Hunde-Strand			1466	1391
+39	Peenemünder Motorsport- und Verkehrsschulungsverein e.V.	Flugplatz 1	Peenemünde	1533	2746		www.pmv-motorsport.de
+67	Messturm Ruden			2018	2697
+67	Lotsenturm Ruden			2047	2700
+67	Steintisch			2462	4204
+44				2708	2088
+67	Kleiner Königsstuhl			2727	2183
+67	Lotsenturm			2749	2221
+44				2817	1937
+36				2809	2093
+86	Kinder + Jugendclub Thiessow			2758	2162
+50				2759	2200
+68	Hundestrand Gager			2923	2151
+67	Mönchgut, Aussichtsturm Zickersche Berge			2969	1585
+66	Pfarrwitwenhaus	Boddenstraße	Mönchgut	2968	1844		www.kirche-auf-moenchgut.de/unsere-haeuser/das-pfarrwitwenhaus-gross-zicker.html	Di–Fr 11:00–17:00; Sa, So 13:30–17:00
+74	Posaunenchor Mönchgut			2957	1899
+67	Bakenberg			3019	1905
+68	Großer Strand			2968	2204
+68	Hundestrand			3108	2184
+67	Aussichtspunkt Reddevitzer Höft			3178	1117
+68	Strand Kleinhagen			3249	1950
+23	Dipl. Med. Joachim Werner			3205	2146	038308 2165
+24	Physiotherapie & Gesundheitsoase			3186	2205
+57	Segelsportverein Middelhagen e.V.	Dorfstraße	Mönchgut	3258	1950
+66	Schulmuseum			3303	2041		www.ostseebad-moenchgut.de/entdecken/middelhagen/schulmuseum-middelhagen/	10:00–17:00
+23	Rehabilitationsklinik Göhren	Südstrand 6	Göhren	3296	2311	038308 53303	www.rehaklinik-goehren.de
+68	Südstrand			3292	2352
+66	Museumsschiff Luise			3345	2362
+57	Wassersportschule Im Jaich Lauterbach			3421	41
+67	Station 9			3408	312
+44				3365	1101
+56	P-Ranch Alt Reddevitz	Alt Reddevitz 1b	Mönchgut	3352	1829		www.ruegen-reiterhof.de
+39	Nordperdhalle	Gerhart-Hauptmann-Straße 1		3430	2347		www.nordperdhalle.de	Mo–Fr 14:00–21:00
+67	Das Hügelgrab Speckbusch			3403	2361
+66	Mönchguter Heimatmuseum	Strandstraße 1	Göhren	3416	2414	038308 25627	http://www.moenchguter-museen-ruegen.de	Di–So 10:00–16:00
+0	Susanne Kamin			3420	2420			Mo–Fr 8:00–12:00, Mo, Di 15:00–17:00
+66	Museumshof Göhren			3424	2427	038308 25627	http://www.moenchguter-museen-ruegen.de
+66	Verräterhaus			3541	752		http://www.ruegenmagic.de/Museen-Ruegen/verraeterhaus-stresow.htm
+68	FKK Strand (23-24)			3545	2280
+80	Zeltplatzkino			3483	2315	0176 65382988
+68	FKK Strand (18-20)			3522	2317
+45				3471	2339
+44				3472	2340
+68	Tiki Beach (Sportstrand)			3485	2382
+54,65	Dünengolf Göhren			3472	2391		abenteuergolfnord.de
+66	Modelleisenbahn Ausstellung			3456	2400			Di 16:00–20:00
+53	"Ostseewind"			3458	2401
+68	Nordstrand			3479	2440
+39	Sportplatz Sellin			3642	2067
+0	Arztpraxis Baabe			3604	2072	038303 95737		Mo–Do 8:00–12:00, 14:00–15:00; Mi 8:00–12:00, 16:00–17:45; Fr 8:00–12:00
+79	Kabarett-Theater Lachmöwe			3612	2107		www.kabarett-lachmoewe.de
+72	Mönchgut Bibliothek			3615	2155			Mo 10:00–15:00; Di 13:00–18:00; Do 13:00–18:00; Fr 10:00–15:00
+39	Surf & Sail Baabe	Am Fischerstrand 1		3610	2176		windrider.de
+68	Nordstrand			3609	2194
+68	FKK Strand Baabe (14-18)			3563	2253
+68	FKK-Strand			3551	2269
+72	Gemeindezentrum	Dorfstraße 8a	Lancken-Granitz	3667	1317
+66	Seefahrerhaus	Seestraße 17b	Sellin	3735	1853	038303 371105	www.ostseebad-sellin.de/museen/
+40	AHOI! RÜGEN	Badstraße 1	Sellin	3730	1956	038303 1230	www.ahoi-ruegen.com	Apr–Okt: Mo–So, Feiertag 9:00–21:00; Nov–März: Mo–So, Feiertag 13:00–20:00
+54	Seepark Putter Minigolf	Mönchguter Straße 4	Sellin	3741	1974	038303 8970	www.minigolfruegen.de	Mo–Sa 8:00–17:00
+50				3651	2063
+68	Sellin Südstrand			3696	2107
+39	Cable Park Rügen		Zirkow	3795	252	038393 131470	wasserskiruegen.de
+56	Reiterhof Viervitz			3767	347		www.reiten-viervitz.de
+56	Pferdehof Binz			3774	1122		www.pferdehof-in-binz.de
+67	Fürstenblick			3799	1287
+23	Kurklinik Sellin	Kurweg 1		3814	1919
+24	Christian Schmidt			3788	1934	0388303 12045		Mo–Do 7:00–18:00; Fr 7:00–14:30
+66	Bernsteinmuseum	Wilhelmstraße 1a	Sellin	3772	1949		www.bernsteinmuseum-sellin.de	Di, Fr 11:00–13:00, 14:00–16:00
+24	Marion S. Schiefner			3768	1956	0388303 86633		Mo–Do 7:00–18:00; Fr 7:00–14:30
+37	Vitambiance SPA & Health Resort			3802	1956		roewers.de/vitambiance-spa-health-resort/
+36				3817	1960
+23	Vilija Wlach			3766	1975	038303 86349		Mo, Do 8:30–12:00, 16:00–18:00; Di 8:30–12:00; Mi, Fr 8:30–12:00
+1	Wiebke Plötz			3766	1977	038303 87216		Mo 8:00–12:00, 14:00–18:00; Di 10:00–14:00, 15:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 12:30–16:00; Fr 8:00–12:00
+68	Hauptstrand			3833	1992
+0	Allgemeinmediziner Dr. Mittelbach	Putbuser Straße 27	Zirkow	3874	399			Mo 15:00–16:00; Mi 7:00–8:30
+65	Karls Erlebnis-Dorf Zirkow	Binzer Straße 32	Zirkow	3878	503	038393 131534	karls.de/zirkow/	8:00–18:00
+66	Museum Ostseebad Binz			3928	1102			Sa, So 10:00–17:00; Mo–Fr 9:00–18:00
+66	Kleines privates Fossilien Museum			4006	1043
+19	Dr. Gunnar Wulff	Jasmunder Straße 7	Ostseebad Binz	4001	1089	038393 4900		Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–17:00; Feiertag zu
+0	Dres. med. Tomschin	Margaretenstraße 14	Ostseebad Binz	4014	1101	038393 2315	www.drtomschin.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00; Fr 15:00–16:00; Feiertag zu
+0	Dr. Sybille Funk	Margaretenstraße 14	Ostseebad Binz	4015	1101	038393 40240	www.hausarztpraxis-dr-med-sybille-funk.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00; Fr 15:00–16:00; Feiertag zu
+28	Dr. Grit Händel	Margaretenstraße 14	Ostseebad Binz	4015	1102	038393 133803		Nach telefonischer Vereinbarung
+46				4049	1103
+68	Aktivstrand			4048	1106
+31	Massage Binz			4002	1109			Mo–Sa 10:00–18:00
+23	Zentrum für Gesundheit Artepuri Med	Schillerstraße 10	Ostseebad Binz	4021	1114	038393 6631400	www.artepuri.de	Di–Sa 10:00–17:00
+57	Sup Spirit Soul			4028	1139		supspiritsoul.com/stationen/sup-self-rental-binz/	7:00–21:00
+72	Haus des Gastes	Heinrich-Heine-Straße 7	Ostseebad Binz	4000	1149			Mo–Sa 9:00–17:00
+68	Textilstrand			4023	1152
+42	Binzer Tennisverein e.V.	Klünderberg 26	Binz	3973	1154		www.binzer-tennisverein.de
+36				3994	1173
+68	Kulturstrand			4001	1197
+58	Tauchclub Binz e.V.			3986	1230
+68	FKK-Strand			3988	1241
+68	Hundestrand			3988	1287
+68	Naturstrand			4005	1545
+67	Granitzer Ort			4024	1645
+67	Ufersicht Waldhalle			3968	1763
+44				4131	944
+45				4054	973
+40	Vitamar			4116	980
+54	Minigolf (Hotel)			4122	984
+46				4122	1004
+68	Familienstrand			4120	1007
+1	Annett Haase	Dünenstraße 33a	Ostseebad Binz	4076	1012	038393 2409
+10	Dr. Thomas Wätzold	Dünenstraße 33d	Binz	4081	1015	038393 32272		Mo, Mi, Do 9:00–12:00; Mo 14:00–18:00; Fr nach Vereinbarung
+30	Dr. Piel-Wätzold	Dünenstraße 33d	Binz	4081	1015			Mo, Mi 9:00–11:00; nach telefonischer Vereinbarung
+44				4100	1018
+1	Zahnarzt-Praxis Dr.F. Felsberg, J. Strelow	Dünenstraße 34b	Ostseebad Binz	4073	1022	038393 2363		Mo–Fr 8:00–12:00; Mo 15:00–17:00; Di, Do 13:00–17:00; Feiertag zu
+0	Dr. Uwe Middelbach	Dünenstraße 32a	Ostseebad Binz	4068	1028	038393 2337		Mo–Mi, Fr 8:00–11:00; Mi 14:00–16:00; Di, Do 16:00–18:00; Feiertag zu
+24	Physiotherapie Drahota	Dünenstraße 28c	Ostseebad Binz	4071	1033	038393 666 333
+24	Physio Duggert	Proraer Straße 1	Ostseebad Binz	4063	1055	038393 663626		Mo–Fr 9:00–13:00; Mo 14:00–17:00; Di–Do 14:00–18:00; Feiertag zu
+57	Wassersport Binz			4065	1080	0179 5303933	wassersport-binz.de
+44				4219	878
+45				4174	906
+39	Sporthalle Küstenkinder	Dollahner Straße 77	Binz	4153	914
+68	Hundestrand/FKK			4185	938
+46				4155	967
+68	FKK-Strand			4154	969
+67	"Adlerhorst" NEZR			4318	575
+66	Umweltinformationszentrum			4336	578		treetop-walks.com/ruegen/baumwipfelpfad/ausstellungen/
+65	Naturerbe Zentrum RÜGEN	Forsthaus Prora 1	Binz	4344	580	038393 662200	treetop-walks.com/ruegen/	Nov–März 9:30–16:00; Mai–Sep 9:30–19:00; Apr, Okt 9:30–18:00
+67	Einstiegsturm			4332	594
+45,46				4291	794
+40	Prora Solitaire			4319	798
+66	Galileo-Wissenswelt	Forstverwaltung 1	Ostseebad Binz	4399	657	038393 131318	galileo-ruegen.de	Dez–Jan: Sa, So, Feiertag 10:00–16:00; Dez–Jan: Mo–Fr 10:00–16:00; Sa, So, Feiertag 10:00–16:00
+66	Oldtimer Museum Rügen	Proraer Allee 119	Ostseebad Binz	4438	678	038393 2366	oldtimer-museum-ruegen.de	10:00–17:00
+66	Dokumentationszentrum Prora	Dritte Straße 4	Ostseebad Binz	4389	732		www.proradok.de	Jan: 10:00–16:00; Feb: 10:00–17:00; März–Okt: 10:00–18:00, Nov: 10:00–16:00
+49	Seilgarten Prora	Dritte Straße 5	Ostseebad Binz	4372	741		kletterwald-binzprora.de	Apr, Mai, Okt: 10:00–17:00; Jun–Sep: 10:00–18:00; Mo zu
+67	Seesandebene			4547	601
+51,50				4519	687
+44				4511	691
+44				4501	695
+46				4833	58
+67	Blick nach Ralswiek			4890	8
+57	Seamens Club Rügen-Anker			4853	868	0160 242 61 88		Mo–Fr 19:00–22:00; So 19:00–22:00

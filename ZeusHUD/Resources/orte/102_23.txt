@@ -1,0 +1,1334 @@
+67	Stiebritzer Höhe			28	1038
+67	Tännchen			25	1485
+67	Vogtstein			28	1661
+67	Dornburgblick			15	1770
+66	Heimatmuseum			15	2659
+24	Physiotherapie Heike Fabig	Pillingsgasse 2	Heideland	17	4089
+22	Robert-Koch-Krankenhaus Apolda			127	123	03644 57 0	http://www.rkk-apolda.de
+21	Dialyse Apolda	Jenaer Straße 66	Apolda	121	130
+39	Flugplatz Apolda			64	347
+38	TSV 1860 Dornburg			53	1603
+66	Bauhaus-Werkstatt-Museum			60	1672		www.bauhaus-keramik.de	Apr–Okt: Do–Di 10:00–17:00
+1	Zahnarztpraxis Dr. D. Konopik			72	1808	036427 71538	www.zahnarzt-konopik.de	Mo, Do 8:00–12:00, 15:00–19:30; Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+24	Praxis für Physiotherapie und Prävention Burkhard Schiller			73	1810	036427 70460	www.schiller-physiotherapie.de	Mo–Fr 8:00–20:00; Do 9:00–20:00
+23	Dr. med. Cornelia Rienecker			83	1830	036427 22338	www.internist-rienecker.de	Mo 7:00–12:00, 14:30–16:00; Di 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00
+23	Dr. med. Christoph Klitsch			111	1896	036427 22254	dr-klitsch-dorndorf.de	Mo, Do 7:30–11:30, 16:30–18:45; Di–Fr 7:30–11:30
+33	Fit for 24	Erfurter Straße 15	Apolda	245	36	03644 5156854	www.fitfor24.de/home/fitnessstudios/apolda/	Immer offen
+33	balance Sport-Reha Center	Heinrich-Heine-Straße 12	Apolda	240	57		balance-apolda.de
+1	Zahnarztpraxis Petra Macher	Gutenbergstraße 3	Apolda	221	61	03644 6518140	www.zahnaerztin-macher.de
+44				179	65
+40	Freibad Apolda			177	72		www.sportpark-apolda.de	15. März–15. Sep: Mo–So 10:00–19:00; Mi 10:00–21:00
+45				180	89
+44				193	96
+50				241	103	03644 651 782
+45				237	103	03644 651 782
+39	Dreifeldsporthalle	Am Sportpark 1	Apolda	179	105		www.sportpark-apolda.de
+1	Zahnarztpraxis Dr. Erik Geuther	Ritterstraße 25	Apolda	234	126			Mo 8:00–12:00, 14:00–19:00; Di 8:00–11:30; Mi 8:00–12:00, 13:30–19:00; Do 8:00–12:00, 12:30–15:00; Fr 8:00–12:00, 12:30–14:30
+1	Dipl. Stom. Peter Rauch			222	127			Mo–Fr 8:00–12:00, Mo 14:00–17:00, Di 14:00–18:00, Mi 14:00–16:00, Do 14:00–18:00
+2	Dr. med. dent. Christiane Bartel			226	127	03644 564848	www.doktor-bartel.de	Mo, Di, Do 8:00–12:00, 13:00–18:00, Mi 8:00–13:00
+52	Boule-Platz	Schulplatz	Apolda	243	132
+23	Ambulantes medizinisches Zentrum am Brauhof	Brauhof 3	Apolda	225	145
+1	Zahnarztpraxis Eberhard Oschmann	Brauhof 3	Apolda	225	145
+78	Kulturfabrik Apolda	Dr.-Külz-Straße 4	Apolda	243	172		http://www.kulturfabrik-apolda.com
+86	Mehrgenerationenhaus "Geschwister Scholl"	Dornburger Straße 14	Apolda	245	188	03644 650300	http://mgh.apolda.de
+72	Stadtbibliothek	Dornburger Straße 14	Apolda	247	188	03644 650 333	bibliothek.apolda.info
+86	Frauen- und Familienzentrum	Dornburger Straße 14	Apolda	245	190		www.diakonie-apolda.de/frauen-und-familienzentrum/
+39	Städtische Turnhalle			222	195
+1	Frau Dr. med. dent. Angela Simros	Stobraer Straße 14	Apolda	222	225	03644 619 603
+1	Gemeinschaftspraxis Stumpf, Streit	Stobraer Straße 16	Apolda	221	229
+56	Reiterhof			237	659		http://www.reitverein-utenbach.de
+1	Zahnarztpraxis Nioduschewski	Eisenberger Straße 6	Frauenprießnitz	182	2356	036421 30351
+56	Reithalle Holzmühle Kämmeritz	Kämmeritz 20	Schkölen	208	3386
+67	Sandgrube			209	4677
+86	Naturspielplatz und Streichelzoo	Niederroßlaer Straße 65	Apolda	308	0		http://www.naturspielplatz-apolda-ev.de
+67	Bismarckturm (Apolda)			343	41
+53	Kegelbahn "Zur Höhe"			286	49
+39	Turnhalle Gymnasium Bergschule Apolda			260	90
+44				257	96
+39	Turnhalle "Werner Seelenbinder"	Werner-Seelenbinder-Straße 6	Apolda	299	113
+40	Schwimmhalle Apolda	Leutloffstraße 1 A	Apolda	307	125		www.sportpark-apolda.de/schwimmhalle/	Mo 13:30–17:00; Di 7:30–21:00; Mi 10:00–14:00; Do 15:00–17:00; Fr 13:30–21:00; Sa 10:00–18:00; So 10:00–16:00
+39	Bewegungs- und Gesundheitszentrum Mittelthüringen GmbH	Heidenberg 24a	Apolda	274	135	03644 6520600	www.bewegungs-und-gesundheitszentrum.de
+23	Medizinisches Versorgungszentrum Apolda Darrplatz	Darrplatz 1	Apolda	258	143		http://www.mvz-weimar.net
+24	Physiotherapie Martina Meißner	Heidenberg 34,36	Apolda	287	144	03644 519 6400
+0	Medigra - Arztpraxen für Allgemeinmedizin	Stegmannstraße 61	Apolda	301	145	03644 619574
+33	Fitness- und Gesundheitsclub LiViNG	Stegmannstraße 63		305	146		www.fitness-apolda.de
+24	Physiotherapie Rauch			251	148	03644 652075	www.physiotherapie-steffi-rauch.de
+66	GlockenStadtMuseum	Auenstraße 11	Apolda	318	173	036445152570	glockenmuseum-apolda.de	Di–So 11:00–17:00
+66	GlockenStadtMuseum	Bahnhofstraße 41	Apolda	270	193		http://www.glockenmuseum-apolda.de	Di–So 10:00–18:00; Feiertag abweichende Öffnungszeiten
+56	Reitverein "Grüne Aue" Apolda e.V.	Auenstraße 26a	Apolda	337	213
+23	Herr Dr. med. Christian Brändel	Lessingstraße 46		278	247	03644 562469	www.dr-braendel.de
+60	Büchsenschützengesellschaft 1775 Apolda e.V.			318	351
+56	Reitplatz	Wilsdorfer Straße 123	Bad Sulza	342	1386	036421 30712	http://reitverein-eckolstaedt.de
+46				341	1920
+44				322	2610
+39	Turnhalle "Am Nussberg"	Buttstädter Straße	Apolda	357	111
+53	Bowlers Clublounge	Am Weimarer Berg 6	Apolda	434	139	03644 515 747	http://www.bowlers-clublounge.de
+45				361	163
+86	Jugendbegegnungsstätte Katharinenweg	Katharinenweg 43	Apolda	357	166		http://www.ifap-apolda.de
+41	Sportstätte "Große Aue"	Auenstraße 50	Apolda	372	235	03644 564 340
+39	MSC Schkölen			355	3132		www.msc-schkoelen.de
+23	Ärztehaus	Seiselitzer Weg 2	Schkölen	440	3234
+45				366	4361
+39	Sportplatz Roda			419	4505
+67	Schöne Aussicht			361	4873
+40	Freibad Camburg	Badstraße 1	Dornburg-Camburg	464	1945		http://dornburg-camburg.de/ortschaften/camburg/das-freibad-camburg/
+46				469	1957
+1	Dipl.-Stom. Udo Nioduschewski			522	2007	036421 30024		Mo–Fr 7:00–12:00, 14:00–19:00
+1		Schmiedehäuser Straße 9	Dornburg-Camburg	550	2041	036421 22488		Mo, Di 7:00–12:00, 15:00–19:00; Mi 7:00–13:00; Do 7:00–12:00, 14:00–18:00; Fr 7:00–12:00
+72	Stadtbibliothek	Platz des Friedens 1	Dornburg-Camburg	536	2073	036421 221 19
+66	Stadtmuseum Camburg	Amtshof 1	Dornburg-Camburg	531	2075	036421 221 88	dornburg-camburg.de/ortschaften/camburg/das-stadttmuseum/
+86	Kulturhaus Camburg	Schmiedehäuser Straße 2	Dornburg-Camburg	538	2080
+4	Kinderärzte Camburg	Naumburger Straße 1	Camburg	548	2109	036421 243373	kinderarzt-camburg.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+67	Steinberg			594	1968
+67	Benderstein			588	2091
+57	KanuTours Camburg			560	2093	036421 23998		Di–So 9:00–18:00
+67	Wachtberg			557	2112
+46				552	2346
+60	Bogenschieß Parcour			666	1924		http://camburger-bogenschuetzen.de/?page_id=1013
+67	Goldschau- Blick			709	4079
+67	Silberberg			739	4092
+86	Jugend- und Bildungszentrum	Am Bahnhof 3	Osterfeld	706	4167		www.vgem-wethautal.de/de/jugend-freizeit-bildungszentrum.html
+38,42,40	SG Medizin Bad Sulza			845	1240	036461 821 0
+86	Bürgerhaus Pauscha			807	4112
+38	Vereinshaus Osterfeld			791	4364
+53	Sportplatz und Kegelbahn			783	4371
+40	Freibad Osterfeld			804	4380
+73	rms-music	Mühlstraße 17	Bad Sulza	857	1229
+1	Grundmann			865	1237
+1	S. und Th. Benecke			888	1239
+23	Winzer			892	1246
+23	Starrach			888	1252
+46				918	1288
+40,37	Toskana Therme	Wunderwaldstraße 2a	Bad Sulza	923	1296	036461 92000	www.toskanaworld.net	Mo–Do, So 10:00–22:00; Fr, Sa 10:00–23:00
+78	Goethes Gartenhaus II			929	1314	036461 920 01	toskanaworld.net/hotels-de/hotel-bad-sulza/bad-sulza/goethe-gartenhaus-2/
+23	Sophienklinik			898	1323		www.sophien-klinik.de
+66	Technisches Museum			949	1344		http://www.technik-museum-bad-sulza.de	Mi, Sa 10:00–15:00
+67	Wachwisch			878	1394
+46				872	3844
+66	Kutschenmuseum	Schloßhof 5	Bad Sulza	986	897		www.klassik-stiftung.de/kutschenmuseum-auerstedt/
+66	Heimatmuseum	Schloßhof 5	Bad Sulza	987	900
+40	Freibad Bad Sulza			978	1327		www.bad-sulza.de/de/node/125	Mi 10:00–20:00; Do–Di 10:00–19:00
+87	Prießnitzer Karnevalsverein	Obergasse 12	Naumburg (Saale)	954	2782	034466 20637	pkv-priessnitz.de
+67	Vier Linden			1131	802
+44				1056	1653
+45				1056	1658
+66	Landwirtschaftliches Museum Sonnekalb			1053	1745
+67	Rudelsburg Picknickplatz			1090	2055
+44				1100	2059
+67	Rudelsburg			1093	2074
+26	Ergotherapie Beatrice Friedrich			1104	3176	034466 18415	www.ergo-therapie-friedrich.de
+46				1105	3910
+1	Dr.Gabriele Hofmann			1149	4212
+60	Aktionland			1145	4233
+39	Schulsportplatz			1191	527
+65	DinoWelt Wäldchen			1201	603		http://www.dinoweltchen-eckartsberga.de
+65	Burgenland	Burgstraße	Eckartsberga	1198	608		http://www.burgenland-eckartsberga.de
+39	Sommerrodelbahn Eckartsberga	Burgstraße 1a	Eckartsberga	1194	618	034467 20019	www.sommerrodelbahn-eckartsberga.de
+0	Arztpraxis Weitsch	Straße der Jugend	Mertendorf	1189	3593
+67	Ohrau (der)			1257	499
+44				1256	1362
+66	Hassenhausen 1806			1273	1597		http://www.museum-hassenhausen.de	Fr 10:00–16:00; Sa, So 14:00–17:00; Feiertag 14:00–17:00
+0	Primedus Bad Kösen	Lindenstraße 5	Bad Kösen	1346	2174	03446327355	www.primedus.de/standorte/naumburg-ot-bad-koesen/	Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00; Di 14:00–17:00
+39	Turnhalle			1338	2176
+64	Tierparks Bad Kösen	Parkstraße 5	Naumburg (Saale)	1327	2208	034463 27354	http://www.tierpark-badkoesen.de
+1	Bettina Haschke			1340	2218	034463 28698
+66	Borlachschacht	Rudolf-Breitscheid-Straße 12	Naumburg (Saale)	1348	2226
+23	Saale Klinik Bad Kösen Klinik I	Am Rechenberg 18	Naumburg (Saale)	1320	2251	034463 410	www.median-kliniken.de/de/median-saale-klinik-bad-koesen-klinik-i/
+1		Adolf-von-Menzel-Straße 1	Naumburg (Saale)	1318	2300
+26	Ergotherapie Garbe			1317	2340
+24,27	Physiotherapie und Logopädie Deeg			1315	2342
+23	Saale Klinik Bad Kösen Klinik II	Elly-Kutscher-Straße 14	Naumburg (Saale)	1323	2385	034463 420	www.median-kliniken.de/de/median-saale-klinik-bad-koesen-klinik-ii/
+23	Kinderklinik am Nicolausholz Bad Kösen	Elly-Kutscher-Straße 16	Naumburg (Saale)	1329	2416	034463 430	www.median-kliniken.de/de/median-kinderklinik-am-nicolausholz-bad-koesen/
+66	Historische Landmaschinen			1407	2116
+67	Saline- Blick			1430	2153
+66	Romanisches Haus			1360	2219	03446327668	museumnaumburg.de/romanisches-haus_bad-koesen.html#roh-informationen
+66	Kunsthalle			1359	2221
+0	Hausarztpraxis Dr. med Carsten Bretschneider	Rudolf-Breitscheid-Straße 6b	Bad Kösen	1356	2227	0344637050	hausarzt-bad-koesen.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–17:00
+23	Burgenlandklinik			1373	2242	034463 60600	http://www.burgenlandklinik.de
+6	Kiss Augenheilkunde	Berbigstraße 19	Naumburg (Saale)	1375	2254			Di 13:00–17:00; Mi 9:00–13:00; Do 9:00–14:00
+0	Pánczél Allgemeinmedizin			1376	2255			Mo 8:00–12:00, 13:00–17:00; Di, Fr 8:00–12:00; Mi 13:00–16:00; Do 14:00–17:00
+67	Köppelberg			1419	2408
+67	Windlücke			1387	2499
+39	Franz-Anton-Roller-Halle			1437	2545
+46				1382	2737
+40	bulabana Das Sport- und Freizeitbad Naumburg			1395	2805
+46				1387	2808
+40,37	Sport und Freizeitbad Bulabana	Flemminger Weg 156	Naumburg (Saale)	1393	2808	03445 77990	www.bulabana-naumburg.de	Mo, Di, Do, Fr 7:00–20:00; Mi 13:00–20:00; Sa, So 10:00–20:00
+45				1389	2811
+55	Driving Range Naumburg	Am Kalten Hügel 16	Naumburg (Saale)	1378	2906		www.driving-range-naumburg.de
+44				1408	3109
+45				1413	3112
+50				1444	3268
+66	Heimatstube Wethau			1392	3537
+53	Wethauer Kegelclub 1953 e.V.	Kleinwethau 11	Wethau	1354	3649
+45				1451	2577
+46				1454	2579
+68	Fundgrube			1503	2623
+45	Basketballplatz			1473	2889
+46				1511	2894
+0,7	Praxis Sandy Key - Dr. med. Matthias Haase	Am Holländer 33 D	Naumburg (Saale)	1457	2895	03445 776630
+50				1474	2901
+39	Bolzplatz			1468	2904
+20	Radiologisches Zentrum			1519	2939
+0	Hausarztpraxis Norbert L. Göring	Kösener Straße 8	Naumburg (Saale)	1516	2968	03445231831	www.hausarzt-goering.de	Mo, Mi, Fr 8:00–11:30; Mo 15:00–17:30; Di 13:00–15:00; Do 16:00–18:30
+0,30	Hausarztpraxis Dr. Claudia Protze	Seminarstraße 12	Naumburg (Saale)	1500	2968	03445778059	dr-protze.de	Mo 8:00–13:00; Di, Do, Fr 8:00–11:00; Di 15:00–16:00; Do 14:00–17:00
+10,0	Doceins MVZ Mitteldeutschland Nord Allgemeinmedizin Naumburg	Michaelisstraße 60	Naumburg (Saale)	1521	2996	03445237640	doceins.de/aerzte/dr-med-marcus-himmel/
+79	Theater Naumburg	Am Salztor 1	Naumburg (Saale)	1503	3044	03445 273480	www.theater-naumburg.de
+66	Centrum Welterbe (Kurie)	Domplatz 1	Naumburg (Saale)	1545	3052
+28	FÄ für Psychatrie und Psychotherapie C. Karisch-Schwetlick	Lindenring 1	Naumburg (Saale)	1518	3057			Mo–Fr nach Vereinbarung; Feiertag zu
+72	Stadtarchiv	Kramerplatz 1	Naumburg (Saale)	1504	3059	03445 27040		Di, Do 9:00–12:00, 13:00–17:00; Nach Vereinbarung
+1	Dr. Rabold	Buchholzstraße 43,44	Naumburg (Saale)	1482	3063	03445 776300	zahnarztpraxisrabold.de	Di, Fr 7:30–12:00; Do 15:00–18:00; Mo 15:00–18:00; Mi 13:30–16:30
+24	Physiotherapie Gnichwitz	Salzstraße 34	Naumburg (Saale)	1514	3073	03445 710890
+72	Stadtbibliothek Naumburg	Salzgasse 35	Naumburg (Saale)	1514	3078	03445273650	bibliothek.naumburg.de	Mo–Di, Do–Fr 10:00–18:00
+23	Dipl. Med. Dirk Schmutzler	Parkstraße 14		1474	3078	03445792685		Mo–Fr 8:30–11:00
+1	Zahnarztpraxis Steffi Ludley	Lindenring 20a	Naumburg	1542	3084	03445 203104	www.zahnarztpraxis-steffi-ludley.de	Mo 8:00–12:00, 14:00–18:30; Di 8:00–12:30; Mi 8:00–13:00; Do 9:00–12:00, 14:00–17:30; Fr nach Vereinbarung; Sa, So, Feiertag zu
+15,16,17	Neurologische Praxisgemeinschaft	Herrenstraße 2	Naumburg (Saale)	1530	3087	03445 7106173		Mo 8:00–13:00; Di 8:00–16:00; Mi 8:00–14:00; Do 8:00–16:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+66	Stadtmuseum Hohe Lilie	Markt 18	Naumburg (Saale)	1532	3091	03445 200648	http://www.museumnaumburg.de	Di–So 10:00–17:00
+66	Apothekenmuseum			1523	3093	03445 24110	www.loewen-apotheke-naumburg.de/website/seite/apothekenmuseum-4856	Mo–Fr 8:00–18:00; Sa 8:00–12:00
+8	Praxisklinik Naumburg	Markt 3	Naumburg (Saale)	1522	3093	03445 6598909	www.praxisklinik-naumburg.de
+1	Dr. med. Holger Emmerich - Dr.med.dent. Jens Bauer	Topfmarkt 9	Naumburg (Saale)	1514	3095	03445 208232	zahnarzt-naumburg.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Nach Vereinbarung
+6	Christiane Neumann FÄ für Augenheilkunde	Wenzelsring 10	Naumburg (Saale)	1491	3096	03445 702836		Mo, Do 8:00–12:00, 13:00–17:00; Di 8:00–14:00; Mi, Fr 8:00–13:00
+67	Wenzelsturm	Topfmarkt	Naumburg (Saale)	1519	3097		www.mv-naumburg.de/museen/turm-st-wenzel	Di–So 10:00–17:00
+78	Kultur und Tourismus Centrum Naumburg	Markt 6	Naumburg (Saale)	1522	3098	03445 273125
+7	Dr. Ullrich Seel	Wenzelsring 11	Naumburg (Saale)	1491	3099	03445 776286	www.hno-seel.de	Mo–Fr 7:30–12:00, Mo–Di 15:00–18:00; Do Operation Tag
+0	Dipl.-Med. Thomas Kluge	Bürgergartenstraße 24	Naumburg (Saale)	1468	3102	03445 775822	praxis-kluge-naumburg.de	Mo, Do 8:00–11:00, 16:00–17:30; Mi–Fr 8:00–11:00; Di nur Notfälle; Sa, So, Feiertag zu
+3	Dr. med. Heike Rudolph	Jüdengasse 1	Naumburg (Saale)	1513	3103	03445 208654		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00; Sa, So, Feiertag zu
+1	Dr. med. dent. M. Staake	Bürgergartenstraße 1	Naumburg (Saale)	1488	3103	03445 776237	www.zahnarzt-dr-staake.de	Mo–Fr 7:30–12:00, Mo, Di, Do 14:30–17:00; Nach Vereinbarung
+86	Jugendhaus Fischgasse	Fischgasse 11	Naumburg (Saale)	1539	3104
+6	Dr. Barbara Fricke Augenarzt	Jakobsstraße 3	Naumburg (Saale)	1522	3110	03445 202379
+0	Primedus Naumburg	Jakobsstraße 37	Naumburg (Saale)	1525	3110	034452693996	www.primedus.de/standorte/naumburg/	Mo–Fr 8:00–12:30; Mo 14:00–18:00; Fr 14:00–17:00
+1,19	Dr. Pfeifer	Friedensstraße 1	Naumburg (Saale)	1490	3112	03445 776699	www.oralchirurgie-naumburg.de	Mo 8:00–13:00, 15:00–17:00; Di 8:00–13:00, 15:00–19:00; Mi 8:00–13:00, 15:00–17:00; Fr 8:00–13:00
+8	Dipl. Med. Klaus Peter-Kaiser	Jakobsstraße 5-6	Naumburg (Saale)	1522	3112	03445 200068		Mo, Di 12:00–18:00; Mi 9:00–14:00; Fr 9:00–12:00; Do OP Tag
+25,8	Dr. med Barbara Ruhm	Jakobsstraße 5-6	Naumburg (Saale)	1521	3112	03445 200068		Mo 8:00–12:00, 15:00–18:00; Di 8:00–14:00; Mi 8:00–12:00; Do 9:00–13:00; Fr 8:00–12:00; Nach Vereinbarung
+0	Praxis Koch/Saynisch	Friedensstraße 1	Naumburg (Saale)	1490	3113	03445 200500	www.praxis-koch-saynisch.de	Mo–Fr 8:00–12:00; Mo, Di, Fr 15:30–18:00
+1	Annett Lotzien und Hermann Lotzien	Marienstraße 3	Naumburg (Saale)	1527	3117	03445 205190
+0,10	Dipl.-Med. S. Trümper	Fischstraße 29	Naumburg (Saale)	1543	3118	03445 206462		Mo 8:00–12:00, 16:00–18:00; Di, Mi 8:00–13:00; Do 13:00–18:00; Fr 8:00–12:00
+1	Zahnarztpraxis Prosowsky	Marienstraße 20	Naumburg (Saale)	1541	3122	03445 703170	zahnarztpraxis-prosowsky.de	Mo–Di 10:00–13:00, 14:00–18:00; Mi 7:00–12:00; Do 8:00–12:00, 13:00–18:00; Fr 7:00–12:00
+10,14,0	Dr. med. Uwe Ganss	Marienstraße 20	Naumburg (Saale)	1540	3122	03445 201456		Mo–Di 7:30–13:00, 14:00–16:00; Mi 7:30–14:00; Do 7:30–13:00, 16:00–19:00; Fr 7:30–14:30; Sa, So, Feiertag zu
+8	Dr. med. Thomas Kirchhoff	Marienstraße 20	Naumburg (Saale)	1540	3122	03445 6591901
+67	Turm des Marientors	Marienplatz	Naumburg (Saale)	1549	3123
+66	Nietzsche-Haus	Weingarten 18	Naumburg (Saale)	1501	3126	03445 201638	http://nietzschehaus.de	Apr–Okt: Di–Fr 14:00–17:00; Sa, So 10:00–16:00
+17	Facharztpraxis Urologie Dr. Olaf Umbreit & Thomas Kögel	Jakobsstraße 26		1523	3126	03445 71 08 41		Mo 8:30–13:00; Di 8:30–13:00; Mi 8:30–12:00; Do 8:30–13:00; Fr nach Vereinbarung; Feiertag zu
+0	Allgemein medizinische Praxis Burkhardt	Jakobsstraße 26		1523	3128	03445 205437		Mo–Fr 10:00–12:00, Mo 13:30–18:00, Di 13:30–18:00, Do 13:30–16:00, Fr 12:30–14:00; Feiertag zu; und nach Vereinbarung
+3	Dr. med. Jürgen Schneider und Dr. med. Kathrin Schneider	Charlottenstraße 7	Naumburg (Saale)	1455	3128	03445703047		Mo–Di 8:00–12:00, 16:00–18:00; Mi–Fr 8:00–12:00; Feiertag zu
+5,30	Hautarztpraxis Dr. med. Wilhelm - Dipl.-Med. Leipold	Jakobsstraße 26		1523	3128	03445 266060	www.hautarzt-naumburg.de	Mo 9:00–13:00, 15:00–18:00; Di 9:00–13:00, 15:00–18:00; Mi 9:00–13:00; Do 9:00–14:00; Fr 9:00–13:00; Feiertag zu; und nach Vereinbarung
+23	Facharzt für Nervenheilkunde Dipl.-Med. Thomas Schwerdtfeger	Jakobsstraße 26		1524	3128	03445 266863		Mo 9:00–13:00; Di 14:00–18:00; Mi 9:00–13:00; Do 9:00–13:00 nach Vereinbarung; Fr 9:00–13:00; Feiertag zu
+27	Centrum für Logopädie	Jakobsstraße 26		1523	3128	03445 231163		Mo–Do 8:00–18:00; Fr 8:00–16:00; Feiertag zu; und nach Vereinbarung
+16,28	Fachärztin für Kinder- und Jugendpsychiatrie und -psychotherapie Silke Schwerdtfeger	Jakobsstraße 26		1523	3128	03445 266863		Mo 10:00–13:00 nach Vereinbarung; Di 9:00–13:00; Mi 9:00–12:00 nach Vereinbarung; Do 9:00–13:00, 15:00–18:00; Fr 9:00–12:00; Feiertag zu
+72	Nietzsche-Dokumentationszentrum			1502	3129		www.nietzsche-dokumentationszentrum-naumburg.de	Di–Fr 14:00–17:00; Sa–So, Feiertag 10:00–17:00
+80	Cineplex Naumburg	Jakobsring	Naumburg (Saale)	1507	3143		www.cineplex.de/naumburg/
+6	Dr. med. Juliane Jakob-Girbig	Marienring 5	Naumburg (Saale)	1548	3146	03445 202379		Nur nach Vereinbarung
+18,10	Spezialambulanz für Internistische Rheumatologie	Marienring 1a	Naumburg	1541	3146		www.rheumatologie-naumburg.de	Termine nur nach telefonische Absprache
+6	Viselle Augenzentrum Naumburg	Grochlitzer Straße 55	Naumburg (Saale)	1527	3146	03445 7115115	viselle.de/naumburg/	Mo 8:00–12:30, 13:30–17:00; Di 7:30–13:00; Mi 8:00–13:00; Fr 7:30–12:00; Sa, So, Feiertag zu; Do Nach Vereinbarung
+0	Dr. med. Eva Maria Becker	Grochlitzer Straße 55	Naumburg (Saale)	1526	3147	03445 778022		Mo, Do 7:00–9:30, 16:00–18:00; Di, Mi, Fr 7:00–11:30; Sa, So, Feiertag zu; Nach Vereinbarung
+8	Dr. med. Sven Dünkel	Grochlitzer Straße 55	Naumburg (Saale)	1527	3147	03445 7818660	www.orthopaedie-naumburg.de	Mo, Do 7:30–16:00; Mi 14:30–17:00; Fr 7:30–13:00; Sa, So, Feiertag zu; Nach Vereinbarung
+0,10	Dipl.-Med Mario Kloss	Grochlitzer Straße 55	Naumburg (Saale)	1527	3149	03445 772350	http://mario-kloss.praxis-inf.de	Mo 8:00–12:00; Di–Fr 8:00–11:00; Di, Do 16:00–18:00; Sa, So, Feiertag zu
+1	Unger-Göring	Grochlitzer Straße 55	Naumburg (Saale)	1527	3150	03445 704200	unger-goering.de	Mo 8:00–13:00; Di 10:00–18:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–13:00; Sa Nach Vereinbarung; So, Feiertag zu
+79	Reichskrone			1523	3152
+3	Frauenarztpraxis Tilo Jahn	Grochlitzer Straße 55	Naumburg (Saale)	1528	3153	03445 703513	frauenarztpraxis-jahn.de	Mo 8:00–13:00, 14:00–17:00; Mi 8:00–13:00, 15:30–18:00; Di, Do, Fr 8:00–12:00; Sa, So, Feiertag zu
+11,10	Dr. med. J. Glombitza	Grochlitzer Straße 53	Naumburg (Saale)	1528	3158	03445 776227	herz-naumburg.de	Mo–Fr 8:00–12:00; Mo, Di, Do 13:00–15:00; Nach Vereinbarung
+0	Dr. med. Matthias Schlegelberger	Grochlitzer Straße 53	Naumburg (Saale)	1528	3160	03445 711688		Mo–Fr 8:00–12:00; Mo 16:00–18:00; Do 10:00–12:00, 15:30–18:00; Sa, So, Feiertag zu
+78	Kunstwerk Turbinenhaus	Weißenfelser Straße 15a	Naumburg (Saale)	1505	3167	03445 2343876	www.kunstwerk-turbinenhaus.de	Mo, Di, Do 10:00–16:00; Fr 10:00–14:00
+5	Dr. med. S. Eisfeld	Schönburger Straße 10	Naumburg (Saale)	1519	3174	03445 703052
+11,10	Arztpraxis Vogler	August-Bebel-Straße 17	Naumburg (Saale)	1546	3194	03445 7815810	www.kardiologie-naumburg.com	Di–Fr 8:00–13:00; Do 13:00–18:00; Mo Nach Vereinbarung
+33	Injoy	Rosa-Luxemburg-Straße 24	Naumburg (Saale)	1508	3214	03445 701032	http://www.injoy-naumburg.de	Mo–Fr 8:00–22:00; Sa 13:00–18:00; So 9:00–14:00
+13,10	Dr. med. Ines Franz	Kroppentalstraße 2	Naumburg (Saale)	1520	3262	03445 771606	www.arztpraxis-ines-franz.de	Mo–Fr 8:00–12:00, Mo Nach Vereinbarung, Di 15:00–18:00, Do 14:00–17:00
+1	Ute Söll	Kroppentalstraße 1a	Naumburg (Saale)	1517	3270	03445 703515	www.ute-soell.de
+39	Sporthalle Prittitz	Wethauer Landstraße 9	Teuchern	1546	4180	034445 20260
+0	Hausarztpraxis Prittitz	Mathias-Vogler-Straße 2	Teuchern	1491	4299	034445 20280	med-on-mvz.de/standorte/hausarzt-prittitz/	Mo, Mi, Do 8:00–13:00; Di 8:00–13:00, 14:00–16:30; Fr–So, Feiertag zu
+46				1639	193
+44				1625	1773
+79	Theater Naumburg	Am Salztor 1	Naumburg (Saale)	1604	2965	03445 273480	www.theater-naumburg.de
+53	Bowling Center Naumburg	Bahnhofstraße 44-48	Naumburg (Saale)	1624	2974		www.bowling-naumburg.de	Mi–Do 16:00–23:00; Fr 16:00–0:00; Sa 15:00–0:00; So 15:00–20:00; Feiertag, Feiertag -1 Tag 16:00–23:00
+0	FÄ St. Schlegel	Bahnhofstraße 18	Naumburg	1609	3000	03445 203405		Mo 8:00–11:00; Di 8:00–11:00; Mi, Fr 8:00–11:00; Do 15:00–17:00; Sa, So, Feiertag zu
+0,10	Hausarztpraxis am Spechsart	Spechsart 1	Naumburg (Saale)	1590	3025	03445 203311		Mo–Fr 7:30–12:00; Do 15:00–18:30; Sa, So, Feiertag zu
+24	Driese Physiotherapie	Spechsart 1	Naumburg (Saale)	1589	3025	03445 203289		Mo–Do 7:00–21:00; Fr 7:00–15:00; Sa, So; Feiertag zu; nach telefonischer Vereinbarung
+86	Jugendzentrum Otto	Poststraße 31	Naumburg (Saale)	1574	3044		www.naumburg.de/index.php?id=otto	Di–Sa 14:00–19:00
+38,41	SC Naumburg e.V.	Saalestraße 38	Naumburg (Saale)	1639	3049
+26	Praxis für Ergotherapie	Poststraße 36	Naumburg (Saale)	1575	3054	03445 677491	www.ergotherapie-mokros.de	Mo–Fr nach Vereinbarung; Sa, So, Feiertag zu
+66	Keramik Museum	Burgstraße 1	Naumburg (Saale)	1553	3141		http://toepfermarkt-naumburg.de/keramikmuseum-naumburg	Mo–Fr nach Vereinbarung
+26	Ergotherapie Zentrum Naumburg	Heinrich-von-Stephan-Platz	Naumburg (Saale)	1561	3146	03445 6592820	www.ergotherapiezentrum.de	Mo–Do 8:00–18:00, Fr 8:00–12:00, Nach Vereinbarung; Feiertag zu
+22	SRH Klinikum Naumburg	Humboldtstraße 31	Naumburg (Saale)	1610	3148		www.klinikum-burgenlandkreis.de
+23	Dipl. med. Petra Hecht	Humboldtstraße 31	Naumburg (Saale)	1610	3149	03445 722840
+24	Physiotherapie Noske	Oststraße 33	Naumburg (Saale)	1579	3197	03445 700030		Mo–Do 8:00–18:00; Fr 7:30–11:00; Sa, So, Feiertag zu
+1	Dr. S. Fünfstück	Overwegstraße 11-16	Naumburg (Saale)	1575	3222	03445 703213	http://zahnarzt-fuenfstueck.de	Mo–Fr 8:00–13:00; Mo, Do 15:00–19:00; Di 15:00–18:00; Nach Vereinbarung
+17	Dr.med T. Schneider und Dr.med. H.J. Müller	Overwegstraße 11-16	Naumburg (Saale)	1574	3223	03445 776277	urologiepraxis-schneider.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–16:00; Fr Nach Vereinbarung
+28	Praxis für Psychotherapie Stefanie Scheinpflug	Am Ostbahnhof 1a	Naumburg	1554	3236	03445 6569994	www.psychotherapie-scheinpflug.de	Nach Vereinbarung
+39	Naumburger SV 05			1616	3281
+38,57	Ruderverein Rot-Weiß Naumburg von 1908			1566	3325
+86	Jugendtreff Schellsitz			1579	3439
+86	Bürgerhaus			1574	3443
+44				1570	3446
+79	Freilichttheater			1587	3657
+46				1582	3658
+86	Evangelisches Tagungs- und Freizeitheim Schönburg			1591	3675		www.tagungsheim-schoenburg.de
+86	Musikhaus			1594	3683
+67	Bergfried			1608	3685
+67	Saaletalblick			1636	3694
+67	Luisenhöhe			1719	3291
+57	Saalestrand Kanu			1711	3297	03445 677141	www.saalestrand-kanu.de
+44				1763	1429
+66	Radierhäuschen			1790	2906
+66	Max-Klinger-Haus			1792	2911		www.museumnaumburg.de/max-klinger-haus_grossjena.html#mkh-informationen	Apr–Okt: Di–So 10:00–17:00
+38,57	Naumburger Kanu Club e.V.		Naumburg (Saale)	1760	3045		http://www.naumburger-kanu-club.de	Di 15:00–17:30; Fr 17:00–18:30
+44				1750	3047
+79	Ulenaue			1792	3607		http://www.zur-ulenaue.de/wb/pages/willkommen.php
+39,41	SG Fortuna Leißling		Weißenfels	1800	4027
+67	Goseck-View			1805	4110
+53	Kegelbahn Langendorf			1800	4555
+67	364			1900	2334
+67	Hasselbachtal-Blick			1937	2380
+67	Besucherplattform			1942	2504
+67	Kaiserblick			1906	3671
+66	Heimatstube			1927	3763			Apr–Okt: 1. So im Monat 14:00–16:00
+67	Burgblick			1920	3791
+67	Igelsberg			1902	3872
+54	Minigolfplatz an der Allwetterrodelbahn			1903	4383
+1,19	Dr. med. dent. Oliver Knauer - Mund-Kiefer-Gesichtschirurgie	Naumburger Straße 76	Weißenfels	1947	4564	03443 3367603	http://www.dentosound.de
+22	Klinik Weißenfels	Naumburger Straße 76	Weißenfels	1939	4569	03443 400	www.asklepios.com/weissenfels/
+0,14	Dr. MILEK medikum Weißenfels	Naumburger Straße 74	Weißenfels	1948	4572	034441 990299	www.dr-milek.info	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–16:00; Fr 8:00–13:00
+23	Ärztehaus			1948	4573
+50				1871	4647
+64	Heimatnaturgarten			1935	4653	03443 304776	www.tierpark-weissenfels.de	Feb–Okt Mo–So 9:00–17:00; Nov–Jan Mo–So 9:00–16:00
+40	Freibad Langendorf			1853	4683
+46				1856	4689
+50				1877	4794
+24	Therapie Vital Rehasport-& Physiotherapiezentrum			1910	4844
+46				1911	4884
+53	Bowlingcenter Weißenfels			1866	4907
+1	Zahnarztpraxis Dr. Dreisow			2045	841
+0	Landarztpraxis Kuhnke	Bahnhofstraße 9a	Bad Bibra	2047	847	034465 70112	www.landarztpraxis-kuhnke.de	Mo, Mi–Fr 8:00–12:00; Di 16:00–18:30; Do 14:00–16:00
+67	Böselstein			1989	883
+67	Zscheiplitzblick			2015	2087
+67	Balgstädtblick			2005	2398
+67	Hasseltalblick			2004	2445
+67	Nißmitzblick			2031	2596
+67	Neuenburgblick			2042	2602
+67	Neuenburgblick			1973	2660
+39	Sporthalle Weißenfels West	Thomas-Müntzer-Straße 17a	Weißenfels	1969	4416
+45				2009	4437
+40	Schwimmhalle			2016	4441
+44				2011	4446
+46				2021	4531
+1	Rosenhahn			1979	4553
+23	Dr.med. Steffen Schwalbe			2012	4561			Mo 8:00–12:00; Di 8:00–11:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–11:00, 14:00–17:00; Fr 8:00–11:00
+45				2029	4567
+45	Stadthalle Weißenfels	Beuditzstraße 69a	Weißenfels	2018	4571		sport-freizeitbetrieb-weissenfels.de/sporthallen/stadthalle_weissenfels/
+22	Asklepios MVZ Sachsen-Anhalt D-Arzt und Chirurgie	Kleine Deichstraße 4	Weißenfels	1983	4603	03443 345700		Mo–Di 8:00–18:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–12:00
+1	Zahnarztpraxis Dr.med.dent. M.Sc. STRÖSSNER	Leopold-Kell-Straße 25	Weißenfels	2011	4617	034433396554	www.zahnarzt-weissenfels.com	Mo–Do 7:30–19:30; Fr 7:30–14:00
+10	Dipl.Med. Antje Bornschein Fachärztin für Innere Medizin	Leopold-Kell-Straße 23	Weißenfels	2010	4622	03443303789	http://antje-bornschein.praxis-inf.de	Mo, Do 9:00–14:00; Di 14:00–19:00; Mi, Fr 9:00–13:00
+1	Beatrice Müller			1994	4660
+10,0	Dr. med. Kielstein	Saalstraße 16	Weißenfels	2007	4680		www.kielstein.de/weissenfels/
+31	Kacha Thai-Massage	Jüdenstraße 48		2010	4683
+46				2027	4691
+29	Krüger’s Kosmetik & Fußpflege	Jüdenstraße 29	Weißenfels	2012	4692	0173 3804218	www.kosmetik-und-naegel.de	Termine nach Vereinbarung
+86	Jugend City Pastoral	Jüdenstraße 28	Weißenfels	2010	4695		www.jugendcitypastoralweissenfels.de	Di, Do 10:00–12:00, 13:00–17:00
+72	Bibliothek			1999	4695
+66	Novalis-Gedenkstätte			1998	4695		http://www.weissenfels.de/de/novalis-gedenkstaette/novalis-gedenkstaette.html
+6	Augen + Laserzentrum Leipzig - MVZ Augenheilkunde Weißenfels	Jüdenstraße 12	Weißenfels	2011	4704	03443300219	www.augen-und-laserzentrum.de/ueber-uns/praxen/weissenfels	Mo 8:00–11:00, 12:00–17:00; Di, Do 8:00–12:00, 13:00–15:00; Mi 8:00–11:00
+0	Dr. med. Frank Geissler	Jüdenstraße 13	Weißenfels	2014	4705		www.hausarztpraxis-weissenfels.de
+57	Bootsverleih Weißenfels			2030	4705		http://bootsverleih.diartfoto.de
+3	Sandra Störer	An der Pforte 6	Weißenfels	2026	4707
+6	Dr. med. Antje Schilling-Schön	An der Pforte 6	Weißenfels	2026	4707
+26	IBKM Ergotherapie	Jüdenstraße 9	Weißenfels	2015	4708		www.ibkm-praxen.de/weissenfels/
+24	PhysioVital	Jüdenstraße 9	Weißenfels	2014	4708
+38,75	1. TSC "Blau-Gelb" WSF e.V.			2031	4710
+77	Volkshochschule „Dr. Wilhelm Harnisch“	Promenade 37	Weißenfels	2030	4713	03445 7810117	www.vhs-burgenlandkreis.de
+66	Heinrich-Schütz-Haus			1997	4714		schuetzhaus-weissenfels.de
+86	pro familia	Klosterstraße 6		1999	4715	03443 238468	www.profamilia.de/weissenfels	Mo, Do 9:00–12:00, 14:00–16:00; Di 9:00–12:00, 14:00–18:00; Mi, Fr 9:00–12:00
+2	Kieferorthopädische Praxis	Große Kalandstraße 2	Weißenfels	2023	4721
+27	Logopädie Roßner & Noth			1994	4725
+24	Physiotherapie-Centrum Schubert & Prinz	Markt 15	Weißenfels	2013	4726		www.physiotherapie-centrum13.de	Mo–Do 8:00–18:00
+66	Geleitshaus			1995	4732
+66	Stadtarchiv	Große Burgstraße 22a		1997	4732			Mo 9:00–12:00; Di 9:00–12:00, 13:00–17:30; Do 9:00–15:30
+66	Schuhmuseum Weißenfels			2001	4746			Apr–Sep: Di–So 10:00–17:00; Okt–März: Di–Fr 10:00–16:00; Okt–März: Sa, So 11:00–17:00
+67	Aussichtspunkt			2024	4787
+39	Sporthalle Schloßgarten | Mario Leuschner Court	Zeitzer Straße 23b	Weißenfels	1993	4801
+44				2013	4834
+45				2011	4835
+46				2014	4837
+38	TV 1922 Saubach	Karl-Marx-Straße 19	Finneland	2150	243
+75	Saubacher Carnevalsverein e.V.			2135	248
+66	Nitzsche-Mühle	Saubacher Mühlen 2		2124	501
+23	MVZ Bad Bibra			2064	808
+0,10	Gemeinschaftspraxis M. Hartmann	Promenade 3	Bad Bibra	2069	832
+33	Biber Fit Gesundheitssport	Bahnhofstraße 7	Bad Bibra	2050	869	034465 70104	http://www.biber-fit-gesundheitssport.de	Mo–Fr 10:00–12:00, Mo–Do 16:00–19:00
+40	Erlebnisbad "Balison"			2128	988		http://www.balison.de
+67	Rastplatz Spitze Hut			2055	992
+38,40	SG Bad Bibra	Am Schwimmbad 2	Bad Bibra	2133	999
+67	Schöne Aussicht			2071	1073
+67	Waldschenke			2087	1554
+67	Laucha Blick			2078	1562
+67	Laucha Blick			2097	1690
+67	Balgstädtblick			2080	2119
+67	Nonnenturm			2129	2343
+67	Aussichtsturm Zscheiplitz			2138	2352	034464 27757		Mai–Okt Mo–So 10:00–18:00
+67	Zscheiplitzblick			2066	2469
+67	Schweigenbergblick			2086	2486
+57	Kanu-Fahrrad-Station Freyburg	Schweigenberge 1		2132	2580	034461 24388	fluss-und-zeit.de	Do–So 10:00–16:00; Mo 10:00–16:00
+40	Freibad Freyburg			2129	2592			Mo–Fr 12:00–19:00; Sa, So 10:00–19:00
+67	Heimatblick			2146	2622			Immer offen
+0	Arztpraxis Sven Papmeyer	Eckstädter Platz 9	Freyburg (Unstrut)	2123	2660	034464659324	arztpraxis-papmeyer.de	Mo–Do 8:00–12:00; Di, Do 15:00–18:00; Fr 10:00–14:00
+46				2091	2687
+1	R. Böttcher			2111	2690	034464 27456		Mo, Di 7:30–14:30; Mi, Do 12:00–19:00; Fr 7:30–13:00
+0	Carmen Ölschläger	Sektkellereistraße 9	Freyburg (Unstrut)	2146	2693	03446427304
+72	Stadtbibliothek Freyburg	Hinter der Kirche 2	Freyburg (Unstrut)	2115	2712
+66	Friedrich-Ludwig-Jahn Ehrenhalle	Schützenstraße 17	Freyburg (Unstrut)	2139	2713
+66	Friedrich-Ludwig-Jahn-Museum	Schlossstraße 11	Freyburg (Unstrut)	2096	2716		jahn-museum.de	Apr–Okt: Di–So 10:00–17:00; Nov–März: Di–Sa 10:00–16:00
+67	Freyburgblick			2144	2757			Immer offen
+67	Loreley			2060	2760			Immer offen
+66,67	Dicker Wilhelm			2097	2775		www.schloss-neuenburg.de/museum-ausstellungen/dicker-wilhelm/	Apr–Okt: Di–So 10:00–18:00; Nov–März zu
+56	Pferde vom Edelacker	Schloß 13a		2104	2792
+39	Turnhalle			2087	4163
+78	BRAND Sanierung e.V.	Novalisstraße 13		2092	4645		www.brand-sanierung.de
+79	Kulturhaus der Stadt Weißenfels	Merseburger Straße 14	Weißenfels	2056	4660	03443 302319	http://www.kulturhaus-weissenfels.de
+86	Kulturhaus			2056	4664
+53	SV Rot Weiss			2148	4724
+67	Bismarckturm Weißenfels			2052	4815		www.bismarckturm-weissenfels.de	Apr–Okt 2. und letzter So im Monat 14:00–17:00
+0	Steffen Patenge	Karl-Marx-Straße 13	Finneland	2152	260
+29	Podologische Praxis Tittmann	Unterdorfstraße 59	Bad Bibra	2234	1096	034465 700099
+0	Allgemeinarztpraxis Neid	Am Stadtfeld 6	Laucha an der Unstrut	2217	1738		lauchamed.de/Startseite/	Mo 7:30–12:00, 14:00–15:30; Di 7:30–12:00, 16:00–18:00; Mi 7:30–10:00; Do 7:30–12:00; Fr 7:30–11:00
+23	Dr. Köhli			2229	1739
+1	Dipl.-Stomat. Christina Polzin			2228	1796			Mo–Do 7:30–11:30, 14:00–17:30; Fr 7:30–11:30
+66	Glockenmuseum			2234	1840			Apr–Okt: Mi–So 10:00–12:00, 14:00–16:00; Feiertag Mi–So 10:00–12:00, 14:00–16:00
+44				2211	2034
+39	Friedrich Ludwig Jahn Sportpark			2220	2655
+0	Praxis für Allgemeinmedizin	Nordstraße 15	Freyburg (Unstrut)	2210	2671	034464665737	praxis-dr-hage.de	Mo, Do, Fr 8:00–13:00; Di, Mi 8:00–10:00; Di 13:00–18:00
+0	Gemeinschaftspraxis Dr. Meinhold und Dr. Thiemicke	Querfurter Straße 3	Freyburg (Unstrut)	2167	2707	03446427344	www.hausarztpraxis-meinhold-thiemicke.de	Mo, Di, Fr 8:00–12:00; Mo 14:00–17:00; Mi 8:00–13:00; Do 8:00–10:00; Feiertag zu
+67	Windberg			2224	2777
+67	Bergerturm			2164	4358
+33	"Meine Bude" Fitnesskultur Burgenland	Am Zeiselberg 1	Weißenfels	2170	4801	03443 3358850
+0	Katja Dieterich	Burgwerbener Straße 35	Weißenfels	2238	4828
+45				2249	4884
+57	Unstrutcamp	Alte Zuckerfabrik 13	Laucha an der Unstrut	2310	1703	034462 37009	http://kanuverleih.saale-unstrut-camp.de
+67	Nüssenberg			2267	2072
+44				2319	2310
+46				2317	2314
+67	Teufelskanzel			2371	1325
+67	Glockenseck			2440	1827
+63	Haus der Luftsportjugend e.V.	Am Flugplatz 2	Laucha an der Unstrut	2416	1963	034462 339 0	www.hdlsj.de
+46				2450	4610
+67	Schlossblick			2490	1290
+67	Ausspanne			2483	1300
+57	Outtour			2456	1561	034462 601951	www.outtour.de	Do–So 10:00–16:00; Mo 10:00–16:00
+67	Beyers Hölzchen			2451	1886
+68	FKK-Strand			2549	4114
+38,47,46	TSV „Frisch auf“ Reichardtswerben 1896	Rudolf-Breitscheid-Straße 35a	Weißenfels	2525	4475	03443 279849	tsv1896.de
+66	Diorama Reichardtswerben			2481	4492		http://www.weissenfelstourist.de/verzeichnis/objekt.php?mandat=33574
+24	Gesund und Fit	Ernst-Thälmann-Straße 36a	Weißenfels	2487	4517	03443 295758	www.gesundundfit-blk.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Frau Dipl.-Stom. Angela Braune	Friedensstraße 14E	Weißenfels	2465	4545			Mo, Mi 9:00–12:00, 15:00–18:00; Di, Fr 8:00–13:00; Do 8:00–12:00, 14:00–16:00
+38	LSV Rot-Weiß Reichardtswerben	Friedensstraße 2d	Weißenfels	2470	4603		www.rot-weiss-reichardtswerben.de/verein/
+24,26	Ergotherapie Julia Fliege	Schulstraße 1	Gleina	2573	2209
+39	Turnhalle Gleina			2570	2247
+0	Hausarztpraxis Dr. med. S. Bernerth	Roßbacher Straße 17		2612	4057		hausarzt-rossbach.de
+66	Besucherzentrum Arche Nebra	An der Steinklöbe 16	Nebra (Unstrut)	2714	315	034461 25520	www.himmelsscheibe-erleben.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00; Nov–März: Di–Fr 10:00–16:00; Nov–März: Sa, So, Feiertag 10:00–17:00
+67	Aussichtsturm auf dem Mittelberg			2832	199	034461 25520	www.himmelsscheibe-erleben.de	Immer offen
+67	Aussichtspunkt Bock			2781	606
+67	Breite Platte			2768	730
+78	Bürgerhaus	Poststraße 1	Karsdorf	2790	1399		http://www.karsdorf.de
+0,10	Dipl.-Med. Dieter Kowalski, Kristina Keil	Straße der Befreiung 1c	Karsdorf	2765	1413	034461 5000	www.klinikum-naumburg.de/fachbereiche-praxen/praxen/dipl-med-dieter-kowalski-kristina-keil/	Mo–Fr 8:00–12:00; Mo 15:00–18:00; Di 14:00–16:00; Mi, Do 16:00–18:00
+57	Fluss & Zeit	Mühlplatz 8	Karsdorf	2794	1500		fluss-und-zeit.de
+56	Reitsportanlage am Südfeldsee			2763	4538		www.rsv-suedfeldsee.org
+65	Bienenlehrgarten Nebra			2898	737		bienenlehrgarten.de
+40	Terrassenschwimmbad Nebra	Altenburgstraße 21	Nebra (Unstrut)	2912	749	034464 30013	schwimmbad-nebra.jimdo.com	Mo–So 9:00–20:00
+44				2915	758
+46				2915	759
+45				2916	762
+66	Heimathaus Nebra	Breite Straße 28	Nebra (Unstrut)	2865	776		www.nebra-geschichte-erleben.de	Sa, So 14:00–17:00
+66	Hedwig-Courths-Mahler-Archiv	Pfarrgasse 13a	Nebra (Unstrut)	2871	792		www.nebra-geschichte-erleben.de	Termine nach Vereinbarung
+66	Triasausstellung			2873	792
+26	Praxis für Ergotherapie	August-Bebel-Straße 3	Nebra (Unstrut)	2887	794	034461 599833		Mo–Fr 8:00–17:00; nach Vereinbarung
+23	Dr. Adam			2870	800
+0	Facharztpraxi für Allgemeinmedizine Melanie Böttcher	Promenade 12	Nebra (Unstrut)	2870	801
+67	Ausblick über Sankt Micheln			2946	2797
+62	LaserTag Arena			2871	3751		lasertag-geiseltal.de
+33	fit+			2856	3761		braunsbedra.fitplus-club.de
+72	Stadtbibliothek			2855	3830
+50				2884	3923
+66	Pfännerhall, Das Tor zum Geiseltal	Grubenweg 4	Braunsbedra	2921	4039	034633 90825	www.pfaennerhall-geiseltal.de	März–Okt Mi–So 12:00–17:00; Nov–Feb Mi–Fr 10:00–13:00; Sa–So 10:00–16:00
+86	Gruppenhaus Großkayna			2923	4316
+67	Michel-Vesta			2877	4390
+24	Krankengymnastik und Physiotherapie			2900	4392	034633 331293
+67	Drei-Seen-Blick			2888	4403
+39	Surfstüzpunkt Großkayna			2868	4435
+49	NOWS Abenteuer Hochseilgarten			3021	714		www.nows-abenteuer.de
+67	Valley View			3016	1541
+0	Praxis Dr. Bernd Meier	Rosental 12	Steigra	3026	1566
+67	Wasserschloßblick			2989	2981
+86	Jugendclub Mücheln	Rudolf-Breitscheid-Straße 18	Mücheln (Geiseltal)	2999	3023		www.muecheln.de/seite/430879/jugendclub.html	Mo–Sa 14:00–18:00
+72	Stadtbibliothek Mücheln	Rudolf-Breitscheid-Straße 18	Mücheln (Geiseltal)	2999	3025	034632 22217	www.muecheln.de/verzeichnis/visitenkarte.php?mandat=57691	Mo 12:00–15:00; Di 9:00–18:00; Do 9:00–17:00; Fr 12:00–15:00; 1. Sa im Monat 10:00–12:00; Feiertag, So zu
+86	Bürgersaal der Stadt Mücheln	Brauhausstraße	Mücheln (Geiseltal)	3023	3037	034632 400	www.muecheln.de/verzeichnis/visitenkarte.php?mandat=101633
+0	Dr. Thomas Panninger	Karl-Liebknecht-Platz 3	Mücheln (Geiseltal)	3017	3074
+24	DRK-Physiotherapie	Bertolt-Brecht-Straße 11	Mücheln (Geiseltal)	2978	3083	034632 308 11
+0	Hausarztpraxis Mücheln Claudia Günther	Goethestraße 3	Mücheln (Geiseltal)	2976	3100	03463222513	hausarztpraxis-muecheln.de/startseite.html	Mo–Mi, Fr 8:00–12:00; Mo 15:00–18:00; Do 13:00–16:00
+67	Aussicht Stöbnitz			3031	3273
+67	Geiseltal Irrgarten "Im Urpferdchen"			3042	3283
+0	Franziska Stallkamp & Gabriele Wiesner	Martha-Brautzsch-Straße 80	Mücheln	3008	3311	03463222711
+67	Biendorf			3002	3429
+38	KSV Lützkendorf 1948 e.V.			2989	3464
+66	Luftschutzbunker	Neumarker Straße 1a	Braunsbedra	2951	3542		http://www.dasgeiseltal.de/content/bau-134a---luftschutzbunker-krumpa/
+57	familyboat.de	Hafenplatz 1 C-20	Braunsbedra	2974	3694		http://www.familyboat.de	Immer offen
+67	Leonhardt			2953	3717
+33	Fitness-Treff Hodel	Straße der DSF 16	Querfurt	3067	820	034461 24796
+1	Zahnarztpraxis Mitzschke	Straße der DSF 19	Querfurt	3064	830	034461 22275
+0,10	Fachärztin für Innere Medizin Haag	Straße der DSF 19	Querfurt	3063	832	034461 22107
+67	Unstruttal			3129	1183
+23	Praxis Dr.Treptow			3211	2682
+67	Aussichtsturm Pauline			3176	3130		www.geiseltalsee.de/sehenswuerdigkeiten/67-aussichtsturm-pauline-ot-stoebnitz.html	Immer offen
+68	Textil-Strand			3168	3195
+46				3168	3207
+58	Tauchzentrum Geiseltal			3188	3211	0173 6948820	http://www.tauchzentrum-geiseltal.de	Fr, Feiertag -1 Tag 16:00–18:00; Sa–So, Feiertag 10:00–18:00
+68	FKK-Strand			3167	3218
+67	Weinbergblick			3187	3375
+60	Grosskaliber Schützenverein Querfurt e.V.			3350	671
+33	Sport im Geiseltal	Werkstraße 2a	Mücheln (Geiseltal)	3256	3074		www.sport-im-geiseltal.de
+67	Aussichtsturm Seeblick Klobikauer Höhe			3350	3466
+87	Vereinsheim Heimatverein Kötzschen	Naumburger Straße 174	Merseburg	3260	4717
+46				3337	4943
+64	Wildgehege Hermannseck			3436	55
+86	Seniorentreff		Barnstädt	3435	1393
+0	Hausarztpraxis Barnstädt	Sperlingsberg 21	Barnstädt	3427	1422			Mo, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+66	Elektromuseum + Vogelhotel Barnstädt			3448	1462
+0	Claudia Götting	Kupfer-Wein-Straße 6a	Mücheln (Geiseltal)	3440	2374
+38	Vereinsheim SV G-W Langeneichstädt			3431	2479
+67	Aussichtspunkt Wünsch			3380	3056
+67	Schönste Weinsicht 2020 Saale Unstrut			3419	3288
+75	Saalvermietung			3390	4389
+53	Kegelbahn	Zu den Teichen 79	Merseburg OT Atzendorf	3398	4570
+66	Deutsches Chemie-Museum Merseburg	Rudolf-Bahro-Straße 11	Merseburg	3409	4698	03461 4416195	http://www.deutsches-chemie-museum.de	Apr–Okt: Mo–Do 10:00–16:00 Führungen können auch außerhalb dieser Öffnungszeiten ganzjährig und an jedem Tag der Woche durchgeführt werden.
+46				3447	4746
+79	Theater am Campus (TaC)			3433	4768		www.hs-merseburg.de/hochschule/projekte/theater-am-campus/
+72	Bibliothek Hg/B			3430	4770			Mo–Do 9:00–18:00; Fr 9:00–15:00
+39	Stadion am Ulmenweg			3441	4812
+79	Parkbühne			3435	4851
+67	Aussichtspunkt Südpark			3405	4856
+45				3413	4865
+1	Dr. Jens Dümke			3445	4875		www.gesund-lachen.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+87	Arbeiter-Samariter-Bund Regionalverband Saalekreis Süd e.V.			3433	4987	03461213441
+40	Schwimmhalle Merseburg	Leunaer Straße 38	Merseburg	3428	4991	03461214173	www.merseburg.de/de/sportstaetten/schwimmhalle_merseburg.html	Mo zu; Di 13:00–21:00; Mi 7:00–21:00; Do 17:00–21:00; Fr 14:00–21:00; Sa, So 9:45–16:00
+38	Bootshaus der Eisenbahn Saalewanderer			3436	4999	015122002374	www.saalewanderer.de
+46				3452	549
+66	Landmuseum			3502	3016
+39	Schwarzeiche Halle			3545	3489
+46				3475	4662
+10	Internist Dipl.- Med. Ralf Wanke			3515	4768			Mo, Mi, Fr 8:00–12:00; Di 15:30–18:00
+0	Allg. Ärztin Dr. med. Birgit Kaßner			3516	4772			Mo, Mi–Fr 8:00–12:00; Di 8:00–10:00, 16:00–18:00
+45				3544	4809
+44				3545	4813
+39	Sporthalle Dom-Gymnasium	Albrecht-Dürer-Straße 4	Merseburg	3550	4816
+79	Bühne (Veranstaltungsfläche)			3546	4817
+45				3479	4846
+24	Physiotherapie Mehlhorn			3526	4869	034613749923	www.physiotherapie-mehlhorn.de	Mo–Do 7:00–20:00; Fr 7:00–12:00
+50	Skatepark			3497	4888
+0	Ulrich Hansch			3537	4895	03461 212002		Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00
+15	Dr. med. C. Hobohm			3537	4895			Mo, Mi, Fr 8:00–13:00; Di, Do 14:00–19:00
+17	Dipl.-Med. Norbert Leipold	Rainer-Zille-Straße 9	Merseburg	3544	4895	03461 4771 0		Mo–Fr 8:30–12:00, Mo, Do 14:00–18:00, Di 14:00–17:00
+71	Planetarium Merseburg	Teichstraße 2	Merseburg	3531	4906	0345 4786809	www.planetarium-merseburg.de	Nur zu den Veranstaltungen
+26	Ergotherapie Glück im Grünen			3539	4908	01794169006	www.glueckimgruenen.de	Mo–Do 8:00–18:00; Fr 8:00–15:00
+26	Ergotherapiepraxis am Gotthardteich			3540	4912	03461 248843	ergotherapiestauss.de
+31	THAImassage-Studio am Gotthardtteich			3544	4922	03461 2767144	http://www.thaimassage-koch.de/index.htm	Di–Sa 12:00–19:00
+6	Augenarztpraxis Katja de Veer			3548	4946	034613099035	www.augenarztpraxis-deveer.de	Mo 8:00–12:00, 13:30–17:00; Di 8:00–13:00; Mi 8:00–14:00; Do 12:00–17:00; Fr zu
+27	MedPuls-Zentrum			3547	4947		www.medplus-zentrum.de	Mo–Fr 8:00–19:00; Sa 10:00–17:00
+44				3533	4947
+30	Praxis für Naturheilverfahren			3545	4955
+17	Urologische Praxis Ritschel			3545	4956	034618218686	www.urologie-ritschel.de	Mo 8:00–12:00, 14:00–18:00; Di 12:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+38	Kreissportbund Saalekreis e.V.			3534	4957	034612494364	www.kreissportbund-saalekreis.de	Mo–Do 8:00–16:00; Fr 8:00–12:00
+0	Manuel Schug	Gotthardstraße 24	Merseburg	3543	4957	03461215020		Mo 8:00–12:00, 16:00–18:00; Di–Fr 8:00–12:00
+24	Physiotherapie Nicole Hofmann	Sixtistraße 16a	Merseburg	3534	4957	03461214127		Mo–Do 7:00–18:00; Fr 7:00–14:00
+10	Dipl.-Med. Heike Mennig	Sixtistraße 16a	Merseburg	3534	4958	03461 8249070		Mo 7:30–12:00, 16:00–18:00; Di, Mi 7:30–12:00; Do 7:30–12:00, 15:00–17:00; Fr 7:30–11:00
+24	Praxisgemeinschaft für Physiotherapie Kaiser und Gehre			3473	4958	03461370192		Mo 8:00–16:00; Di 8:30–20:00; Mi 8:00–16:00; Do 8:00–20:00; Fr 8:00–15:00; Sa, So zu
+2	Kieferorthopädische Facharztpraxis			3544	4972			Mo, Do 8:00–12:00, 14:00–18:00; Di 14:00–18:00; Mi 8:00–12:00; Termine ausserhalb der Öffnungszeiten nach Vereinbarung
+87	Betreuungsverein Merseburg e.V.			3527	4974	0346133410	lag-betreuungsvereine.de	Mo–Mi 8:00–15:30; Do 8:00–18:00; Fr 8:00–12:00
+5	Studio für Haut Management Simone Funk			3548	4977	01729163904	makeupfunken.de
+6	Augen + Laserzentrum Leipzig - MVZ Augenheilkunde Merseburg			3537	4988	03461722190	www.augen-und-laserzentrum.de/ueber-uns/praxen/merseburg	Mo–Fr 8:00–12:00
+86	Jugendclub "Mampfe" am Saalehang	Am Saalehang 2	Merseburg	3510	4992	03461 215195		Mo zu; Di–Fr 12:00–17:00; Sa, So zu
+83	Kleingartensparte Am Saalestrand e.V.			3541	4999	03461200532
+67	Schalbenschwanz alias Kuhberg			3647	741
+67	Eichstädter Warte			3568	2351
+67	Höchste Erhebung			3584	2369
+56	St. Hubertus			3591	4693
+0	Dr. Peter Mosinski	Oeltzschner Straße 61b	Merseburg	3557	4760		dr-mosinski.de	Mo, Do 8:00–12:00, 16:00–18:00; Di 10:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+45				3552	4805
+39	Turnhalle Dürer-Schule			3552	4827
+0	Dipl.-Med. Andrea Barath			3596	4915	03461 211053	www.internist-barath.de	Mo, Do 7:30–12:00, 14:30–18:00; Di 7:30–14:00; Mi, Fr 7:30–12:00
+72	Stadtbibliothek 'Walter Bauer' Merseburg	König-Heinrich-Straße 20	Merseburg	3584	4917	03461445560	bibliothek.merseburg.de	Di 10:00–19:00; Mi–Fr 10:00–18:00; Feiertag zu
+24,30	Praxis für Physiotherapie & Naturheilkunde Kerstin Gilbrich			3597	4920	03461 201686	www.physiotherapie-gilbrich.de
+7	Dipl.Med. Astrid Salich-Groos			3581	4923			Mo, Do 8:00–13:00, 14:00–18:00; Di 14:00–18:00; Mi, Fr 8:00–13:00
+1	Z MVZ Merseburg GmbH			3603	4926	03461200037	www.zmvz-merseburg.de	Mo, Mi, Do 8:00–18:00; Di 8:00–16:00; Fr 8:00–13:00
+39	wesp Trainingszentrum	König-Heinrich-Straße 11	Merseburg	3568	4930	03461 4565035	www.wespseistark.de
+80	Domstadt-Kino Merseburg	König-Heinrich-Straße 7	Merseburg	3560	4932	03461352853	www.domstadtkino-merseburg.de
+0	Mohammad Alnairabieh	Bahnhofstraße 12	Merseburg	3566	4941	034613086555		Mo–Di 9:00–18:00; Mi 9:00–13:00; Do–Fr 9:00–18:00
+8	Dipl.-med. Gabriele Fiedler	Bahnhofstraße 12	Merseburg	3566	4943	03461231750		Mo 8:00–13:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+0	Dipl.-Med. J. Uhlemann			3570	4945	03461211200		Mo, Do 8:00–13:00, 14:00–17:00; Di, Mi 8:00–13:00; Fr 8:00–12:00
+21	Berufsausübungsgemeinschaft Dr. Torsten Sagner, C. Wand, A. Schobeß	Bahnhofstraße 12	Merseburg	3566	4945	0346133000	www.dialyse-halle-querfurt-merseburg.de	Mo 10:00–12:00, 14:00–18:00; Di 9:00–13:00; Mi 10:00–12:00, 14:00–18:00; Do 9:00–13:00; Fr 9:00–12:00
+6	Augenarztpraxis Schwarz	Bahnhofstraße 12	Merseburg	3566	4946	03461200146	www.augenarztpraxis-schwarz.de	Mo 14:00–18:00; Di–Do 8:00–13:00, 14:00–16:00; Fr 8:00–13:00
+1	Zahnärztin - Annemarie Wolter			3569	4947	03461 21 40 21	www.zahnarztpraxis-merseburg.com	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00
+24	Physiotherapie Karola Hofmann			3553	4949	03461214091	physiotherapie-hofmann.de	Mo–Do 7:00–18:00; Fr 7:00–14:00
+4	Kinderarzt Dr. Med. Wilfried Trommer	Christianenstraße 7 - 9	Merseburg	3620	4952
+26				3570	4954	03461289042	www.ibkm-praxen.de/merseburg/	Mo–Do 7:30–18:00; Fr 7:30–16:00
+28	Psychotherapie Dr. Solveig Seifert			3558	4956	03461204522
+39	ladyaktiv	Bahnhofstraße 15	Merseburg	3570	4958	03461 8249790	http://www.ladyaktiv.de
+87	Deutsches Rotes Kreuz Kreisverband Merseburg-Querfurt e.V.	Dammstraße 11	Merseburg	3577	4958	03461205565
+24	Physioaktiv Kerstin Kunz	Bahnhofstraße 11	Merseburg	3570	4959	03461 249050	physioaktiv-merseburg.de
+86	Jugendfreizeitzentrum KIZ Rosental	Seffnerstraße 1a	Merseburg	3614	4961	03461 210175	www.merseburg.de	Mo zu; Di–Do 14:00–22:00; Fr 14:00–24:00; Sa zu; So 14:00–22:00
+1	Frau Dipl.-Stom. Sabine Brunner			3618	4963	03461 216894		Sprechstunden zur Zeit nur mit Terminvereinbarung
+39	Sporthalle Im Rosental			3632	4964
+23	Dr. med. Ulf Warstat und Dr. med. Karen Warstat	Christianenstraße 1	Mersburg	3621	4967	03461 309271
+23	Ärztehaus	Christianenstraße 1	Merseburg	3621	4967
+5	Praxisgemeinschaft Dr. med. E. Koch & Dipl. med. St. Linke	Entenplan 8	Merseburg	3556	4973	03461 201645		Mo zu; Di 7:00–14:00; Mi 7:00–13:00, 14:00–16:00; Do 12:00–18:00; Fr 8:00–12:00
+45				3581	4974
+39	Brauhaus Sporthalle			3578	4981
+24	Physiotherapie Gesundheitsschmiede	Unteraltenburg 29	Merseburg	3612	4982	034614418406	http://physiotherapie-gesundheitsschmiede.de	Mo–Do 7:30–18:00; Fr 7:30–12:00
+87	Petri-Kloster 10.Jh.			3643	4984		www.kloster-merseburg.de
+31	Energetische Massage Cencov			3551	4991	017697815858
+86	Ständehaus Merseburg	Oberaltenburg 2	Merseburg	3599	4993		http://www.merseburg-staendehaus.de
+0	Hausarztpraxis - Katja Kulf			3579	4993	03461200466	www.hausarztpraxis-katjakulf.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:30; Mi 8:00–12:00; Do 8:00–12:00, 15:30–18:00; Fr 8:00–12:00
+1	Zahnarztpraxis Domkurie Dr. Jessica Rohrig			3576	4994			Mo 7:30–12:00, 13:00–16:00; Di, Do 9:30–13:00, 14:00–18:00; Mi 7:30–14:00
+31	Thai Massage Supannee Bose			3559	4997	015755047471	thaimassage-bose.de	Mo zu; Di–Fr 10:30–18:00
+24	PHYSIOtherapie	Burgstraße 11	Merseburg	3562	4998	034612494494		Mo 8:00–16:00; Di 8:00–17:00; Mi 8:00–15:00; Do 8:00–17:00; Fr zu
+1	Zahnarztpraxis Dr.Sandy & Marcel Fröhlich	Burgstraße 15, 17	Merseburg	3564	4999	03461212169	zp-froehlich.de	Mo, Mi, Fr 8:00–14:00; Di, Do 8:00–18:00
+39	Mehrzweckhalle Querfurt	Hinter dem Nebraer Tor	Querfurt	3729	1071
+22	Carl-von-Basedow-Klinikum			3703	1074
+66	Bauernmuseum			3692	3840
+65	Naturlehrpfad			3694	3893
+83	Vereinshaus Kleingarten-Anlage	Querfurter Straße 1	Merseburg	3726	4870
+1	Dr. Wöhlmann			3683	4892
+0	Hausarztpraxis Dr. Sturm			3688	4895
+22	Gesundheitszentrum Säulenhaus CvBK			3650	4934
+22	Carl-von-Basedow-Klinikum	Weiße Mauer 52	Merseburg	3664	4940	03461 270	klinikum-saalekreis.de
+75	Lineandmore	Am Stadtpark 62	Merseburg	3744	4948	015730786143	www.lineandmore.de
+44				3691	4955
+45				3689	4955
+66	Heimatstube Lodersleben			3780	356		www.lodersleben.de/Sehenswert/Die%20Heimatstube.html
+66	Bauernmuseum Alte Burgschäferei	August-Bebel-Straße 1	Querfurt	3764	914		www.burg-querfurt.de/de/startseite/bauernmuseum-querfurt.html	Apr–Okt Di–So 10:00–18:00
+40	Freibad Querfurt	Sitzenstraße	Querfurt	3786	920
+66	Burgmuseum			3772	937
+67	Pariser Turm			3772	940
+73	Altes Pächterwohnhaus			3766	943
+1	Gemeinschaftspraxis Dr. Prenz			3790	1045
+44				3768	1056
+50				3767	1065
+39	Friedrich-Ludwig-Jahn-Sportpark			3833	1087
+46				3763	1164
+68	Naturstrandbad Obhausen			3766	1473
+39	Germania Sporthalle			3788	2713
+57	Merseburger Rudergesellschaft 1906 e.V.	Am Stadtpark 39	Merseburg	3770	4955
+79	Goethe-Theater Bad Lauchstädt	Querfurter Straße 14	Bad Lauchstädt	3882	3641		goethe-theater.com
+66	Neues Schillerhaus			3860	3644		http://www.goethe-theater-bad-lauchstaedt.de/neues-schillerhaus.html
+24	Physio- und Wellness	Querfurter Straße 5a	Bad Lauchstädt	3872	3665	034635 22097	www.praxis-kurkhaus.de	Mo–Do 8:00–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Knapik	Markt 4	Bad Lauchstädt	3872	3675	034635 21101	www.zahnarzt-knapik.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+0	E.Wölbling	Lindenstraße 9	Goethestadt Bad Lauchstädt	3881	3679			Mo 7:30–10:00, 12:00–14:00; Di 10:00–11:30, 16:00–17:00; Mi 8:00–10:00, 12:30–14:00; Do 8:00–13:00, 14:00–17:30; Fr 10:00–11:30, 12:30–15:00
+1	Zahnarztpraxis Gehlhar	Am Bahnhof 30	Goethestadt Bad Lauchstädt	3881	3736	034635 20346	http://www.zahnarztpraxis-gehlhar.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 7:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr Nach Vereinbarung
+24	Physiotherapie Sabine Werner	Schulstraße 18	Schkopau	3899	4821	03461 722588	www.physiotherapie-sabine-werner.de
+28	Dipl.-Psych. Christel Böhme	Schulstraße 18	Schkopau	3899	4823	03461 826081		Mo–Mi 8:00–16:00; Do 8:00–18:00; Fr 8:00–13:00
+72	Bibliothek Schkopau	Schulstraße 18	Schkopau	3900	4823	03461 7303 532	www.gemeinde-schkopau.de/de/bibliotheken.html
+45	Basketball-Platz			3891	4829
+10,0	Marko Kratzsch	Hallesche Straße 2e	Schkopau	3906	4835	03461 305463 0		Mo–Fr 8:00–12:00; Mo 14:00–17:00; Mi 14:00–17:00
+67	Bergfried Schloss Schkopau		Schkopau	3937	4845
+86	Jugendclub Dörstewitz	Straße der Einheit 19	Schkopau	3971	4203
+44				4041	4625
+60	Schießplatz			4036	4736
+66	Dorfmuseum "Alte Schmiede"			4056	4623
+38,60	Schützenverein „Sankt Hubertus“	Querfurter Straße 7	Obhausen	4210	1647	034774 70932	http://www.sv-sankt-hubertus.de
+38	SV 47 Esperstedt e.V.	Schraplauer Berg 1	Obhausen	4245	1769	034774 20993	www.weida-land.de/de/vereine/15936,1070,1.html
+39	SV 1925 Steuden e.V.			4213	2620
+68	Kiesgrube Hohenweiden			4168	4278
+39	Wakeboard- und Wasserskianlage Hohenweiden			4195	4313
+39	Sportverein BUDOKAI e.V.	Am Mühlholz 31	Halle (Saale)	4241	4807	0345 7989894	http://www.sportverein-budokai.de	Mo–Fr 9:00–21:00; Di, Do 9:00–12:30, 15:00–21:00; Sa, So 9:00–14:00
+72	Bibliothek Schraplau			4333	1681
+40	Erlebnisbad Schraplau			4333	1744	034774 27270	http://www.stadt-schraplau.de/verzeichnis/visitenkarte.php?mandat=139648
+46				4329	1750
+67	Elstermündung			4330	4544
+40,37	Maya Mare	Am Wasserwerk 1	Halle (Saale)	4286	4660		www.mayamare.de	Mo–So 10:00–22:00
+0	Arztpraxis Ehrhardt	Milchstraße 3	Halle (Saale)	4316	4660	0345 7702867	http://www.praxisehrhardt.de/index.html	Mo 7:30–11:00, 16:00–18:00; Di, Do 7:30–11:00; Fr 7:30–10:00
+33	Viva Mare	Am Wasserwerk 1	Halle (Saale)	4285	4665	0345 77 42 0	www.mayamare.de/fitness/
+67	Aue			4305	4712			Immer offen
+39	Stadion der Waggonbauer			4318	4811
+1	Daniel Brandl			4282	4812	0345 780 53 52		Mo, Di 8:00–16:00; Mi 8:00–15:00; Do 14:00–20:00; Fr 8:00–13:00
+1	Venera Wusterhausen			4304	4840	0345 8059900	zahnaerztin-wusterhausen.de	Mo 7:30–12:00, 13:00–18:00; Di, Fr 7:30–12:00; Mi 9:00–12:00, 13:00–19:00; Do 7:30–12:00, 13:00–14:30
+27				4297	4840	0345 78235933		Mo 14:15–18:00; Di 17:30–19:00; Mi 15:45–19:00; Do 15:45–18:30; Fr 14:00–16:00
+53	Kegelbahn BSV Halle Ammendorf			4331	4846
+87	STARKE SaaleKINDER e.V.	Merseburger Straße 427	Halle (Saale)	4283	4848	0179 9892888	www.starke-saalekinder.de	Mo–Fr 9:00–15:00
+6	Augenarzt U. Richter			4262	4855	0345 770 95 95		Mo 7:30–12:00, 15:00–18:00; Di 14:00–18:00; Do 7:30–12:00, 17:00–18:00; Fr 7:30–11:00
+32	Eva-Maria Scholz			4254	4863	0345 2 90 86 00		Mo–Fr 8:00–16:00
+8	Ulrich Spanaus			4254	4872	0345 775 8609		Mo 8:00–12:00, 14:00–16:00; Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+0	Gemeinschaftspraxis Gantschew und Heyer			4254	4872	0345 775 7543		Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+1	Zahnarztpraxis Kühnl	Wilhelm-Fichte-Siedlung 3a	Schraplau	4356	1585	034774 718211	zis.dental	Mo, Di 8:00–12:00, 14:00–18:00; Mi, Do, Fr 8:00–12:00; Sa, So, Feiertag zu
+10	Facharzt für Innere Medizin Feuerberg	Querfurter Straße 2	Schraplau	4384	1629	034774 27368		Mo, Do 7:30–11:00, 15:00–17:00; Di, Mi, Fr 7:30–11:00; Sa, So, Feiertag zu
+40	Gasthof Zahn			4423	1947
+23	Rammelt-Bärthel	Ernst-Thälmann-Straße 129	Teutschenthal	4358	4023	0345 6130234	www.praxis-holleben.de
+56	Burghof Holleben			4394	4035		http://www.burghof-holleben.de
+41	Nachwuchsleistungszentrum	Karlsruher Allee 14	Halle (Saale)	4423	4566
+24	Physiotherapie			4415	4652
+45	Basketballkorb			4384	4655
+23	Gesundheitszentrum Silberhöhe	Wilhelm-von-Klewiz-Straße 11	Halle (Saale)	4437	4666
+23	Lamprecht	Wilhelm-von-Klewiz-Straße 11		4437	4669	0345 7748259		Mo–Fr 8:00–12:00; Mo, Do 14:00–17:00
+79	Figurentheater "Anna Sophia"	Wittenberger Straße 24	Halle (Saale)	4441	4670	0345 20 90 129	www.figurentheater-anna-sophia.de
+1	Praxis Schwarze	Zeitzer Straße 11		4387	4704	0345 7761850		Mo, Do 13:00–18:00; Di, Mi 7:30–14:00; Fr 7:30–10:00
+50	Skatepark Silberhöhe			4374	4709
+38	TSV Halle-Süd e.V.			4351	4713
+44				4420	4737
+24	Physiotherapie Silberhöhe	Weißenfelser Straße 47		4388	4743	0345 68654796	physiopraxenhalle.de/silberhoehe/	Mo–Do 8:00–18:00; Mi 8:00–15:00; Fr 8:00–12:00
+39	BSV Halle-Ammendorf 1910 e.V.			4374	4816
+75	Club Stellwerk	Eisenbahnstraße 10	Halle (Saale)	4376	4892	0345 68235665	salla-kazan.com/club-stellwerk-halle-halle/
+3	Frauenarztpraxis Müller	Friedrich-Henze-Straße 96	Teutschenthal	4461	2928	034601 398111	http://www.xn--gynpraxismller-psb.de	Mo 8:00–16:00; Di, Do 12:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+10,0	Gemeinschaftspraxis Strobach & Putzschke	Friedrich-Henze-Straße 90	Teutschenthal	4463	2941	034601 22469	www.arzt-teutschenthal.de
+23	Ärztehaus Teutschenthal	Karl-John-Straße 67	Teutschenthal	4458	2960
+6	Augenarztpraxis Teutschenthal	Poststraße 5	Teutschenthal	4511	2976	034601 529670		Mo, Mi, Fr 8:30–12:00; Di, Do 8:30–14:30; Sa, So, Feiertag zu
+1	Zahnarztpraxis Eigendorf	Friedrich-Henze-Straße 43	Teutschenthal	4489	3002	034601 22463	http://www.zahnarzt-teutschenthal.de
+0	Hausarztpraxis Hiemer	Friedrich-Henze-Straße 56	Teutschenthal	4493	3005	034601 22358	hausarzt-teutschenthal.de	Mo 8:00–11:00, 15:30–18:30; Di, Mi, Fr 8:00–11:00; Do 8:00–11:00, 16:00–18:00; Sa, So, Feiertag zu
+53	Abteilung Kegeln des SV 1885 Teutschenthal			4524	3050
+41	SV 1885 Teutschenthal e.V.			4515	3050
+79	Teutsches Theater	Maerkerstraße 30a	Teutschenthal	4533	3090	034601 21133	http://www.dorftheater-teutschenthal.de
+44				4524	3091
+45				4525	3094
+78	Kultur- und Gemeindezentrum Teutschenthal			4499	3124
+39	TSG Wörmlitz-Böllberg e.V.			4478	4451
+72	Stadtteilbibliothek Süd	Platz der Völkerfreundschaft 4	Halle (Saale)	4503	4511		www.stadtbibliothek-halle.de/stadtbibliothek/Standorte-Oeffnung-07166/Stadtteilbibliothek-Sued/	Mo, Fr 10:00–13:00, 14:00–18:00; Mi 14:00–18:00; Di, Do, Sa, So, Feiertag zu
+44				4522	4534
+50				4550	4550
+44				4548	4638
+45				4467	4667
+86	Quartierspunkt Elsa	Elsa-Brändström-Straße 108	Halle (Saale)	4540	4723
+39	Inlineskating und Speedskating Anlage	Theodor-Neubauer-Straße 14	Halle (Saale)	4521	4818		turbine-skater.de
+86	Bürgerhaus alternativE	Gustav-Bachmann-Straße 33	Halle (Saale)	4520	4883		www.kontaktstelle-shg.de/alternative/	Mo–Fr 9:30–17:30
+39	SG Motor Halle e.V.			4509	4910
+45				4646	1657
+23	Dr. med. Müller	Kesselstraße 10	Seegebiet Mansfelder Land	4646	1702			Mo–Fr 9:00–17:00
+6	Schröder			4580	1711
+27,23	Gesundheitszentrum Röblingen			4626	1720
+24	Physiotherapie Heerdegen			4626	1720
+44				4641	1727
+0	Ludolf Kleemann			4627	1731
+86	Bürgersaal			4633	1735
+39	Seefeldhalle Wansleben	Am Weidenberg	Seegebiet Mansfelder Land	4621	2402	034601 30887	http://www.langenbogener-sv.de/index.php?option=com_zoo&view=item&layout=item&Itemid=174
+67	Tagebaublick			4614	2426
+39	MSC Teutschenthal - WM-Motocross-Gelände Teutschenthaler Talkessel			4583	2954		www.msc-teutschenthal.de
+53	Kegelbahn TSV Schwarz-Weiß Zscherben			4640	3715
+46				4639	3727
+0	Yasmina Dridi	Lauchstädter Straße 47	Teutschenthal	4581	4065	0345 6130941
+16,28	Dr. Y. Reinelt Praxis für Psychiatrie und Psychotherapie	Lauchstädter Straße 10A	Teutschenthal	4590	4084
+39	Chu Tan Center	Böllberger Weg 144	Halle (Saale)	4585	4452	034601 20291	www.vo-dao-vietnam.de
+38,57	Wassersportclub Rabenhausen e. V.			4591	4465
+38,57	HRV Böllberg/Nelson e.V.			4616	4472	0345 441038	www.hrv-rudern.de
+39	Turnhalle	Kattowitzer Straße 40	Halle (Saale)	4574	4493
+29	Exklusive Fußpflege	Pestalozzistraße 55	Halle (Saale)	4626	4517	0179 1367077
+24	Physiotherapie Diana Köhler	Pestalozzistraße 2	Halle (Saale)	4629	4529	0345 1222827	physio-dianakoehler.de	Mo–Do 7:30–18:00; Fr 7:30–14:00
+23	Ärztehaus Diesterwegstraße	Diesterwegstraße 39	Halle (Saale)	4575	4530
+44	Tischtennisplatte Pestalozzistraße			4635	4584
+24	Physiotherapie	Vogelweide 2	Halle (Saale)	4569	4627	0345 4705200	www.goyellow.de/home/physiotherapie-physiotherapie-halle-2.html
+0	Dr. med. Andrea Lantzsch	Falkenweg 44	Halle (Saale)	4602	4644			Mo, Di, Do 8:30–11:30, Mo, Do 15:30–17:30, Mi 9:00–10:30
+40	Robert-Koch-Schwimmhalle	Robert-Koch-Straße 33a	Halle (Saale)	4624	4657	0345 122 693 65	baden-in-halle.de/bad-sauna/hallenbaeder/robert-koch-schwimmhalle	Sa 14:00–22:00; So 7:00–22:00; Feiertag zu
+39	Sportzentrum Robert-Koch-Straße			4615	4659
+44				4621	4669
+30	Christel Schreck	Amselweg 46	Halle (Saale)	4613	4691		naturheilpraxis-schreck.jimdofree.com
+1		Beesener Straße 4	Halle (Saale)	4643	4709	03452026078
+33	Sportpark med GmbH	Beesener Straße 39	Halle (Saale)	4643	4709			Mo 8:00–22:00; Di 8:00–22:00; Mi 8:00–22:00; Do 8:00–22:00; Fr 8:00–22:00; Sa 15:00–19:00; So 10:00–15:00
+1	Zahnärztin Fränze Müller	Elsa-Brändström-Straße 184	Halle (Saale)	4578	4715		www.xn--frnze-mller-m8a13a.de
+6	BAG - Fachrzte für Augenheilkunde	Elsa-Brändström-Straße 182	Halle (Saale)	4572	4717
+0	Susanne Döring	Elsa-Brändström-Straße 182	Halle (Saale)	4571	4717
+24,26	Physiotherapie & Ergotherapie - Vogelweide	Elsa-Brändström-Straße 182a	Halle (Saale)	4574	4717	0345 1318255	de.abasix.com/l/halle-saale/aerztehaus-vogelweide-physiotherapie
+1	Dipl.-Stom. Uta Köhler	Elsa-Brändström-Straße 182	Halle (Saale)	4571	4717
+0	Dr. med. Haik-Silke Zeisler	Elsa-Brändström-Straße 182	Halle (Saale)	4571	4718
+32	Hebamme Marion Schmeling	Elsa-Brändström-Straße 65	Halle (Saale)	4571	4723
+3	Dr. Inka Kische, Ärztin für Frauenheilkunde	Elsa-Brändström-Straße 65	Halle (Saale)	4570	4723		www.dr-kiesche.de
+7	Carsten Opalka HNO	Huttenstraße 58		4629	4728	0345 4448169		Mo, Do 8:00–12:00, Mo 14:00–18:00, Di 8:00–12:00, 14:00–17:30, Mi, Do 8:00–12:00
+29		Damaschkestraße 101	Halle (Saale)	4569	4775
+45				4643	4783
+26	Ergotherapie	Damaschkestraße 103	Halle (Saale)	4570	4784		http://www.ergotherapie-reichelt.de
+22	Christliches Klinikum Halle (Saale) - Standort St. Barbara	Barbarastraße 4	Halle (Saale)	4588	4786	0345 21330	www.krankenhaus-halle-saale.de
+39	SG Einheit Halle e.V.			4616	4825
+29	Fusszone			4593	4841
+1	Zahnärztin Bettina Gräßer	Merseburger Straße 205	Halle (Saale)	4573	4841
+26	Interdisziplinares Therapiezentrum	Merseburger Straße 205-207	Halle (Saale)	4571	4842		http://ergophysiologo.de/interdisziplinaere-therapiezentren-halle/therapiezentrum-sued/
+45				4638	4855
+22	BG Klinikum Bergmannstrost Halle (Saale)	Merseburger Straße 165	Halle (Saale)	4602	4866	0345 13260	http://www.bergmannstrost.de
+35	Fudoshin-Dojo			4580	4896
+1	Zahnarztpraxis Leske	Zscherbener Straße 20a	Teutschenthal	4651	3271	034601 22465
+68	Karlsbad	Angersdorfer Teiche 9		4656	4056	0172 6633341	www.karlsbad-halle.de
+44				4660	4067
+46				4656	4072
+50				4699	4112
+50	Sportanlage Hallescher ISC e. V.	Am Kinderdorf 4	Halle (Saale)	4702	4127		www.h-isc.de/index.php?siteid=3230
+39	FSV 67 Halle e.V.			4695	4150
+44				4718	4157
+22	Arbeiterwohlfahrt Psychiatriezentrum Halle	Zscherbener Straße 11	Halle (Saale)	4729	4173	0345 69220	www.awo-sachsenanhalt.de/awo-psychiatriezentrum-halle
+1	Thomas Ostwald	Zscherbener Straße 11	Halle (Saale)	4725	4176	0345 8059936	www.zaek-sa.de/zahnarztpraxis-ostwald-in-halle-neustadt/
+0	Hausarztpraxis Dr. med. Alice Gerloff	Zollrain 9	Halle (Saale)	4721	4252	03458041051	http://www.allgemeinmedizin-gerloff.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 14:00–16:00
+31	Ois Thai-Massage	Edvard-Grieg-Weg 15	Halle (Saale)	4707	4265
+36				4726	4267
+37	Vitalis-Tempel	Kammstraße 1	Halle (Saale)	4731	4282			Mo–Fr 8:00–18:00
+45				4688	4287
+46				4683	4287
+36				4685	4290
+42	TC Halle-Böllberg 53 e.V.			4694	4562
+45				4660	4565
+54	Minigolf Sportparadies Halle			4703	4566			Bei sonniger und trockener Witterung geöffnet.
+42	Sportparadies Halle			4699	4567
+46				4701	4568
+36				4658	4585
+31	WAEN Thai-Massage			4710	4594			Mo–Fr 10:00–18:00; Sa 10:00–16:00; Feiertag zu
+78	Künstlerhaus 188 e.V.	Böllberger Weg 188	Halle (Saale)	4731	4598	0345 23110
+26	Kreatives Puppenatlier	Kurt-Tucholsky-Straße 4	Halle (Saale)	4734	4614	0178 8541427
+1	Zahnarztpraxis Heike und Uwe Guzinski	Kurt-Tucholsky-Straße 28	Halle (Saale)	4714	4614	0345 1213383	http://zahnarzt-halle.info	Mo, Mi 8:00–13:00; Di 11:00–19:00; Do 11:00–18:00; Fr 8:00–12:00
+33,43	Sport By Wosz	Torstraße 39-41	Halle (Saale)	4741	4615	03452900797	sport-by-wosz.de
+0,10	Internistische Hausarztpraxis	Wegscheiderstraße 15	Halle (Saale)	4730	4618	0345 77 56 80	www.internistische-hausarztpraxis-halle.de	Mo–Fr 8:00–12:00; Di 14:00–18:00; Mi 14:00–16:00; Feiertag zu
+3	Frauenarzt Solakov	Röpziger Straße 9		4727	4638	0345 298290		Mo 8:00–13:00, 16:00–18:00; Di 8:00–15:00; Mi 8:00–13:00; Do 10:00–16:00; Fr 8:00–12:00
+44				4695	4640
+1	Dr. Neigenfind Zahnarzt	Torstraße 15	Halle (Saale)	4736	4648
+28	S. Schröder Psychoterapeutin	Torstraße 15	Halle (Saale)	4736	4648			Nach Vereinbarung
+1	Zahnarztpraxis Aydoan Sherif	Wittestraße	Halle (Saale)	4728	4652			Mo, Di 8:00–18:00; Do 8:00–13:00; Fr 8:00–12:00; Mi 8:00–15:00
+44				4734	4657
+45				4734	4659
+1	Dr. med. dent. Heike Jerusel	Torstraße 3	Halle (Saale)	4737	4683
+1	Zahnarztpraxis Breitfeld	Beesener Straße 250	Halle (Saale)	4715	4684			Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do–Fr 8:00–12:00; Sa–So zu
+23	Gesundheitszentrum Halle-Glauchau			4749	4686	034520989984		Mo–Do 8:00–18:00; Fr 8:00–14:00
+0	Dr. med. B. Rommel	Beesener Straße 255	Halle (Saale)	4726	4686
+0	Dipl. med. Petra Susanne Wienke	Wörmlitzer Straße 5	Halle (Saale)	4732	4687	0345 2902327	www.hausarztpraxis-wienke.de	Mo–Fr 8:00–12:00; Sa–So zu
+1	Zahnarztpraxis Angela Schröder	Beesener Straße 4		4727	4691			Mo 8:00–12:00, 14:00–18:00; Di, Fr 8:00–12:00; Mi 8:00–12:00, 13:00–16:00; Do 14:00–20:00
+78	Krimzkrams			4687	4693	0345 17110996	krimzkrams-halle.de	Mo–Fr 14:00–18:00; Mi 10:00–14:00; Do zu
+0	Allgemeinmedizin Cornelia Dietrich	Beesener Straße 17	Halle (Saale)	4694	4696	0345503123	www.sanego.de/Arzt/Sachsen-Anhalt/6230-Halle-Saale/Allgemeinmedizin/40487-Dipl-Med-Cornelia-Dietrich/	Mo, Mi 8:00–13:00; Di 8:00–11:00, 15:00–17:00; Do 15:00–18:00; Fr 8:00–12:00
+1	Wolfgang Napp Zahnarzt	Beesener Straße 17	Halle (Saale)	4694	4697	0345 9594187	www.webadresse.de/zahnarzt-halle-napp	Mo, Do 8:00–11:00, 15:00–19:00; Di 12:00–16:00; Mi 8:00–12:00
+5	Dr. med. Stefan Möller	Steinweg 28	Halle (Saale)	4741	4700	03452025363		Mo, Mi 8:00–14:00; Di 15:00–19:00; Do 8:00–12:00, 14:00–18:00
+26	Therapie- und Betreuungs-Zentrum Ergotherapie	Steinweg 28	Halle (Saale)	4741	4700	034568250610		Mo–Fr 9:00–12:00, Mo–Do 14:00–17:00
+0	Berufsausübungsgemeinschaft für Allgemeinmedizin	Steinweg 28	Halle (Saale)	4742	4700
+32	Neugeborgen	Liebenauer Straße 179		4730	4700	0178 1650918	www.neugeborgen.de
+17	Stefan Wiegand	Steinweg 27	Halle (Saale)	4742	4700			Mo–Do 8:00–12:00, Do 14:00–18:00
+4	Dipl.-Med. Hendrik Altnau	Steinweg 27	Halle (Saale)	4743	4700	0345 2021457		Mo, Di 8:00–14:00; Mi 8:00–12:00; Do 14:00–18:00; Fr 8:00–13:00
+12	Pneumologische Praxis	Steinweg 27	Halle (Saale)	4743	4701	03456825860		Mo 7:30–11:30, Mo 12:30–15:30, Di 8:00–11:00, Di 12:30–14:00, Mi 8:00–13:00, Do 8:00–11:00, Do 12:30–14:00, Fr 8:00–12:00
+28	Benjamin Gerono	Liebenauer Straße 1	Halle (Saale)	4736	4701	034568586801	benjamingerono.de
+23	Dr. Witzmann	Beesener Straße 28	Halle (Saale)	4669	4703	0345 4441386		Mi–Mo 8:00–12:00, Di 15:00–18:00
+12,10	Lungenfacharztpraxis am Rannischen Platz	Willy-Brandt-Straße 89	Halle (Saale)	4737	4703	0345 58210418	www.lungenarzt-halle.de	Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–13:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–13:00
+0	Praxis Rebbe am Rannischen Platz	Willy-Brandt-Straße 89	Halle (Saale)	4737	4704	0345 290 80 20	praxis-rebbe.jimdofree.com	Mo 8:00–13:00; Di 10:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 10:00–12:00, 14:00–16:00; Fr 8:00–12:00
+23	Ärztehaus am Rannischen Platz	Willy-Brandt-Straße 89	Halle (Saale)	4737	4704
+5	Praxis Dr. Fiedler	Willy-Brandt-Straße 89	Halle (Saale)	4737	4704	0345 503142		Mo 8:00–11:00; Di 15:00–18:00; Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+1	Zahnarztpraxis Jakob Osada	Willy-Brandt-Straße 3	Halle (Saale)	4741	4708	0345 1317350	www.zahnarztpraxis-osada.de	Mo–Do 7:30–18:00; Fr 7:30–13:30
+45				4745	4713
+24	Physiotherapie Jagusch			4739	4714		www.physiotherapie-jagusch.de	Mo, Mi 8:30–17:30; Di, Do 8:30–16:00; Fr 8:00–16:00; Feiertag zu
+46				4746	4722
+31	Halle-Thai-Spa	Pfännerhöhe 8		4718	4741	015731431774
+28	Praxis für Psychotherapie	Bernhardystraße 9		4731	4741	03452093146
+33	Gladiator			4667	4751			Mo–So, Feiertag 6:00–23:00
+44	Tischtennisplatte Johannesplatz			4705	4753
+28	Hypnosepraxis Dr. rer. nat. Bernd Kordts	Bernhardystraße 56		4730	4754		www.hypnose-halle.de
+86	Karola Konvoi	Südstraße 5		4739	4773
+30,31	Gerhard Pieloth Gesundheits- und Massagepraxis	Pfännerhöhe 30	Halle (Saale)	4721	4782	0345 7763999	www.therapeuten.de/listen/info/id/7833/
+0	A. Clauß-Thurm	Lauchstädter Straße 14	Halle (Saale)	4653	4788			Mo–Mi, Fr 8:00–12:00, Mo 14:00–16:00, Do 15:00–19:00
+16,28	Stephan Jakob, Facharzt für Kinder- und Jugendpsychiatrie und -psychotherapie	Lutherstraße 80a	Halle (Saale)	4664	4789	0345 69463441	kinderpsychiater-jakob-halle.de	Mo–Do 8:00–13:00
+29	Studio Ines			4719	4794			Mo–Fr 8:00–12:00, 13:00–20:00; Sa 9:00–14:00
+1	Günter Merkel	Lauchstädter Straße 17	Halle (Saale)	4656	4796
+52				4667	4801
+0	Dr. med. Rasmus M. Sennewald	Lauchstädter Straße 20	Halle (Saale)	4656	4804
+1	Dr. I. Beyer-Dames / S. Beyer	Pfännerhöhe 40	Halle (Saale)	4721	4823	03452026716		Mo 8:00–12:00, Di 8:00–12:00, Mi 8:00–12:00, Mo 14:00–17:00, Di 14:00–17:00, Do 8:00–12:00, 14:00–17:00, Fr 8:00–12:00
+4	Romy Berg	Merseburger Straße 52	Halle (Saale)	4697	4830			Mo 8:00–12:00, 13:00–17:00; Di, Do 8:00–14:00; Mi 8:00–11:00, 14:00–16:00; Fr 8:00–12:00
+20	Dr. med. M. Kölbel	Merseburger Straße 46	Halle (Saale)	4702	4833
+21	Dr. Moritz, K. Rykow	Merseburger Straße 46	Halle (Saale)	4703	4833
+1	Zahnarztpraxis am Lutherbogen	Merseburger Straße 66	Halle (Saale)	4680	4834
+33	McFit			4678	4857
+24	Ulrike Lux und Anke Schmidt	Julius-Ebeling-Straße 8	Halle (Saale)	4666	4858	0345 1318235
+45				4696	4896
+49,67	IG Kletterturm			4668	4900
+50	Skatepark "Thüringer Bahnhof"			4678	4900
+44				4697	4900
+49	Fetter Kletter			4669	4900
+46				4689	4901
+66	Feuerwehrmuseum			4761	1333
+44				4765	1347
+67	Wachhügel			4834	1930
+66	KZ-Gedenkstätte Wansleben			4774	2440		http://www.kz-wansleben.de/German/start.html
+33	Smart Gym	Köchstedter Weg 11a	Teutschenthal	4794	2807		http://www.my-smart-gym.de
+86	Bürgerhaus			4755	3022
+53	Zur Alten Scheune			4811	3263			Mo–So ab 11:30
+67	Aussicht über Halle und Buna			4849	3837
+56	Reit- und Fahrbetrieb Uwe Ulrich	Eislebener Straße 42 e	Halle (Saale)	4820	3913	01772793135	pferdehof-halle.de
+68	Heidestrand			4847	3921
+39	FSV67 Halle	Osnabrücker Straße 33	Halle (Saale)	4780	3949
+44				4790	3953
+23	Ärztehaus	Braunschweiger Bogen 24	Halle (Saale)	4800	3974
+33	Reha-Sport Dr. Wolff Rückentraining			4813	3993
+73	Musikschule Coda	Zwillingstraße 3	Halle (Saale)	4845	4039	0177 6810868	www.muscoda.de	Mo–Fr 9:00–20:00
+66	Geschichtswerkstatt Halle-Neustadt			4811	4089		awo-spi.de/standorte/geschichtswerkstatt-halle-neustadt/
+47,45	SWH.arena	Nietlebener Straße 16	Halle (Saale)	4843	4110
+39	Sporthalle Bildungszentrum	Am Stadion 8	Halle (Saale)	4813	4127
+24	Physiotherapie Brödner GbR	Am Gastronom 15	Halle (Saale)	4765	4149	0345 6900065	www.physiotherapie-broedner.de	Mo–Fr 7:30–19:00
+40	Schwimmhalle Neustadt	An der Schwimmhalle 4	Halle (Saale)	4796	4149	034558173801	baden-in-halle.de/bad-sauna/hallenbaeder/schwimmhalle-neustadt	Mo 7:00–14:00; Di–Fr 7:00–22:00; Sa–So 8:00–18:00
+1	Anastasia Voas, Borghardt, Kriegel, Hofmann			4768	4150
+23	Ärztehaus			4767	4153
+23	Olaf Hölsken	Am Gastronom 14	Halle (Saale)	4766	4155	0345 6872047	www.hausarzt-neustadt.info
+27	Praxis für Logopädie Martina Brinkmann-Frenzel	Neustädter Passage 17c	Halle (Saale)	4810	4199	0345 13177603	xn--logopdie-halle-neustadt-z7b.de
+80	Prisma Cinema Halle-Neustadt	Neustädter Passage 17	Halle (Saale)	4793	4201	0345 209390	prisma-cinema.de
+1	Dr. med Matthias Lautner			4806	4202		www.mkg-chirurgie-lautner.de
+87	Kulturbühne Neustadt e.V.			4804	4220
+86	Passage 13	Neustädter Passage 13	Halle (Saale)	4803	4221		passage13.de	Mo–Fr 13:00–18:00
+33,34	halfit	Neustädter Passage 11	Halle (Saale)	4804	4228	0345 27976820	halfit.de
+1	IZV Halle	Neustädter Passage 6	Halle (Saale)	4814	4252	0345 8060418	izv-halle.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00, 13:00–15:30
+23	Gesundheitszentrum Halle-Neustadt	Albert-Einstein-Straße 3	Halle (Saale)	4813	4277		ghz-halle.de
+50	Skatepark Neustadt			4805	4279
+86	Kulturwerkstatt Grüne Villa	Am Treff 4	Halle (Saale)	4775	4284	034568675577	www.kulturwerkstatt-halle.de	Wechselnde Angebote siehe Website
+23	Ärtzehaus Am Treff	Am Treff 3	Halle (Saale)	4770	4288
+1	Syra Henke			4816	4317			Mo–Do 8:00–12:00, Mo 13:00–16:00, Di 13:00–18:00, Do 13:00–18:00
+8	Uwe Hollmann			4816	4317			Mo–Mi, Fr 8:00–12:00, Mo 14:00–16:00, Do 13:00–17:00
+23	Dr. Eckhard Seifert	Am Tulpenbrunnen 3	Halle (Saale)	4829	4324	0345 804 5068
+4	S. Lehmann	Am Tulpenbrunnen 3	Halle (Saale)	4829	4327
+4	Kinderarztpraxis Matthias Bernstädt	Am Tulpenbrunnen 3		4830	4328	0345 80 56 683	www.kinderarzt-bernstaedt.de/index.html	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00
+45				4775	4368
+86	Mehrgenerationenhaus Pusteblume	Zur Saaleaue 51a	Halle (Saale)	4836	4376		http://mghhalle.spi-ost.de
+72	Stadtteilbibliothek West	Zur Saaleaue 25a	Halle (Saale)	4836	4381		www.stadtbibliothek-halle.de/stadtbibliothek/Standorte-Oeffnung-07166/Stadtteilbibliothek-West/
+50	Fliparena	Begonienstraße 30	Halle (Saale)	4845	4392		www.halle-rollt.de/index.php?id=51
+87	Help 2007 e.V.	Am Meeresbrunnen 2	Halle (Saale)	4836	4406	034578232478		Mo–Mi 9:00–17:00; Fr 9:00–12:00
+39	Fechthalle am Rennbahnring			4762	4409
+29	Praxis für Podologie Monika Rockrohr & Anja Hülsmann	Rennbahnring 9	Halle (Saale)	4806	4420	0345 6902163	www.podologie-halle.de
+24	Pech M. Physiotherapie			4807	4420
+33	Clever fit	Rennbahnring 9	Halle (Saale)	4806	4425		www.clever-fit.com/de/fitnessstudio/halle-neustadt/
+45				4827	4433
+44				4828	4435
+1	Franka Böttcher	Unstrutstraße 3	Halle (Saale)	4848	4436	0345 8041895	zahnarzt-halle.biz	Mo 13:00–18:00; Di 8:00–16:00; Mi 8:15–18:00; Do 10:00–18:00; Fr 10:30–13:30
+4	Simone Trautmann	Unstrutstraße 3	Halle (Saale)	4848	4436	0345 8045650		Mo 8:00–18:00; Di 8:00–16:00; Mi 8:00–12:00; Do 8:00–14:00; Fr 15:00–19:00
+3	Ursula Bauerfeind	Unstrutstraße 3	Halle (Saale)	4847	4436	03458055162		Mo 8:00–12:00, 16:00–18:00; Di, Mi 7:30–14:00; Do 8:00–11:00, 14:30–17:00; Fr 7:30–12:00
+1	Claire Heinicke	Unstrutstraße 3	Halle (Saale)	4846	4437	0345 8042653		Mo–Mi, Fr 8:00–12:00, Do 8:00–14:00, Mo, Mi 14:00–18:00, Di 13:00–15:00
+3	Solveig Köller	Unstrutstraße 5	Halle (Saale)	4844	4437	0345 2097760
+0	Anne-Kathrin Wetzig	Unstrutstraße 1	Halle (Saale)	4843	4437	0345 8046145
+24	Marianne Roth	Weidaweg 13	Halle (Saale)	4848	4445
+24	Physio Punkt	Unstrutstraße 11	Halle (Saale)	4829	4450	0345 25175488	physiopunkt-halle.de
+39	Rennclub Halle (Saale) e.V.	Rennbahn-Passendorfer-Wiesen 1	Halle (Saale)	4773	4459	0345 6816000
+38	TC Sandanger e.V.	Mansfelder Straße 38	Halle (Saale)	4828	4510
+84	Landesanglerverband Sachsen-Anhalt e.V.	Mansfelder Straße 33	Halle (Saale)	4817	4511
+1		Mansfelder Straße 44	Halle (Saale)	4817	4565
+45				4783	4569
+40	Saline Bad und Sauna	Mansfelder Straße 50	Halle (Saale)	4829	4574	0345 58173831	baden-in-halle.de/hallenbaeder/saline	Mo, Mi, Fr 6:00–12:00, 14:00–22:00; Sa, So 8:00–18:00
+54	5 Welten	Holzplatz 10	Halle (Saale)	4799	4578	034513256159	www.5-welten.de	Do–So, Feiertag 14:00–21:00
+40	Freibad Saline	Mansfelder Straße 50	Halle (Saale)	4842	4578	0345 58173832	baden-in-halle.de/freibaeder/freibad-saline	Mo–So 9:00–20:00
+23	reha FLEX Saline Rehabilitationsklinik Halle/ Saale	Mansfelder Straße 52	Halle (Saale)	4825	4581	0345 2324612	reha-flex.de
+79	WUK Theater Quartier	Holzplatz 7a	Halle (Saale)	4773	4583		www.wuk-theater.de
+71	Planetarium Halle	Holzplatz 5	Halle (Saale)	4782	4589		www.planetarium-halle.de	Di 13:30–15:30; Mi 13:30–20:00; Do 10:30–15:30; Fr 13:30–19:30; Sa 10:30–18:30; So 10:30–17:00; Mo zu
+66	Experimente-Werkstatt Mathematik	Mansfelder Straße 15	Halle (Saale)	4812	4589		www.mathematik.uni-halle.de/werkstatt
+33	studiFIT Lührmann	Mansfelder Straße 15	Halle (Saale)	4814	4592	0345 5524418 20	usz.uni-halle.de/fitnessstudio/#luehrmann	Mo–Fr 8:00–22:00; Sa 10:00–21:00; So 15:00–21:00
+66	Halloren- und Salinemuseum	Mansfelder Straße 52	Halle (Saale)	4822	4596	0345 2093230	www.salinemuseum.de	Di–So 10:00–17:00
+53	Bowling im Ankerhof			4824	4614		www.ankerhof.de/htdocs/bowlingbar.shtml
+73	Gitarrenschule	Pfälzer Straße 20	Halle (Saale)	4840	4621
+61	Billard Lounge			4759	4622		www.billardlounge-halle.de	Feiertag, Mo–So ab 18:00
+75	Tanzhaus Halle a. d. Saale	Jacobstraße 39	Halle (Saale)	4758	4628	017621044117	www.tanzhaus-halle.de
+1	Dr. med. dent. Hanna Benkenstein	Robert-Franz-Ring 1c	Halle (Saale)	4834	4635			Mo, Mi 9:00–12:00; Di, Fr 8:00–13:00; Do 9:00–12:00
+45				4789	4637
+44				4786	4639
+1	Dipl.-Stom. Brigitta Ende	Lerchenfeldstraße 18	Halle (Saale)	4752	4640
+1	Adnan Ghanem	Lerchenfeldstraße 22	Halle (Saale)	4762	4640	0345 29 080 89	www.zahnarztpraxis-ghanem.de/cms/
+1	Dipl. stom. Constanze Günther	Spitze 2	Halle (Saale)	4826	4647			Mo, Mi 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Do 14:00–20:00; Fr 8:00–13:00
+66	Friedemann-Bach-Haus	Große Klausstraße 12	Halle (Saale)	4830	4651
+86	Reformhaus Halle e. V. - Haus der Bürgerbewegungen			4832	4651		www.reformhaus-halle.de
+30,25,0	Kinderosteopathie	Domplatz 7	Halle (Saale)	4841	4656	034568646157		Termin bitte nur telefonisch
+3	Zentrum für Pränatale Medizin Halle, Sabine Riße & Norma Manthey	Hallorenring 8	Halle (Saale)	4816	4657	0345 2082090	www.praenatalmedizin-halle.de
+4	Kinderarztpraxis Teichler	Hallorenring 8		4816	4657	0345 2906510	www.kinderarztpraxis-teichler.de/kinderpraxis/	Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00, Di 14:00–16:00
+0	Allgemeinmedizin Müller			4778	4658			Mo, Di, Do, Fr 8:00–13:00, Mo, Mi 14:00–18:00
+24	Physiotherapie Anne Schimpf	Talamtstraße 1	Halle (Saale)	4823	4659	0345 69499890	http://www.physiotherapie-schimpf.de
+28	Praxisgemeinschaft für Psychotherapie	Kanzleigasse 1	Halle (Saale)	4846	4659			Termine nach telefonischer Vereinbarung
+23	Saale-Klinik Halle	Steg 1	Halle (Saale)	4784	4659	0345 5125652	www.saale-klinik-halle.de
+1	Sebastian Paatz	Kanzleigasse 1	Halle (Saale)	4846	4659	03452024087	www.zahnarztpraxis-paatz.de/Unsere-Praxis/Sebastian-Paatz	Mo, Di, Do 7:30–12:00, 13:30–18:00; Mi 7:30–13:00; Fr 7:30–12:00
+34	YOU & THAI	Graseweg 4	Halle (Saale)	4830	4665		you-and-thai.de
+72	Hochschulbibliothek und Spezialbibliothek für Musik/Kirchenmusik			4847	4665
+23	Praxis für Humangenetik	Mauerstraße 5	Halle (Saale)	4777	4667	0345 2093380	www.genetik-halle.de	Mo, Do 8:30–16:00; Di, Mi 8:30–17:00; Fr 8:30–12:00
+34,33	Home for Healing			4840	4667			Siehe Kursplan
+72	Stadtbibliothek	Salzgrafenstraße 2	Halle (Saale)	4817	4667		http://www.stadtbibliothek-halle.de	Mo–Di 10:00–19:00; Mi 14:00–19:00; Do–Fr 10:00–19:00; Sa 10:00–14:00
+1	Dr. med. dent. Wolfram Reeg	Salzgrafenstraße 1	Halle (Saale)	4819	4669	0345 2908383	praxis-reeg.de	Mo, Di 8:00–12:00, 13:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+72	Bibliothek der Stiftung Händel-Haus			4849	4672	0345 50090253	haendelhaus.de/de/bibliothek/	Mo, Fr 11:00–17:00; Di, Do 13:00–17:00; Mi 14:00–17:00; Sa, So, Feiertag zu
+66	Händel-Haus	Große Nikolaistraße 5	Halle (Saale)	4842	4672	0345 500900	haendelhaus.de
+72	Musikbibliothek	Kleine Marktstraße 5	Halle (Saale)	4847	4673	0345 50090272	http://www.stadtbibliothek-halle.de/stadtbibliothek/Standorte-Oeffnung-07166/Musikbibliothek/	Mo, Fr 11:00–17:00; Di, Do 13:00–19:00; Mi 14:00–17:00; Sa 10:00–14:00; Feiertag zu
+72	Zweigbibliothek Musik	Kleine Marktstraße 7	Halle (Saale)	4849	4674	0345 5522078	bibliothek.uni-halle.de/zweigbib/ha38/	Mo, Do 14:00–18:00; Di, Fr, Sa 10:00–14:00
+15,16	Praxis für Nervenheilkunde Dr. Susanne Rosenkranz			4781	4674			Mo–Mi 8:00–12:00; Mo, Mi 13:00–15:00; Do 14:00–18:00
+26	Praxis für Ergotherapie	Kleine Marktstraße 3	Halle (Saale)	4845	4674		www.ergotherapie-frotscher.de
+1	Dr. med. dent. Jana Klapproth	Kleine Marktstraße 3	Halle (Saale)	4844	4675	0345503895
+77	Volkshochschule Adolf Reichwein	Oleariusstraße 7	Halle (Saale)	4815	4675	0345 2213389	http://www.vhs.halle.de
+28,16	Cornelia Nowak	Oleariusstraße 5	Halle (Saale)	4821	4675	034524980635		Nach Vereinbarung
+28	Dipl.-Psych. H.-P. Keck			4844	4675	03452026985
+28	Dipl.-Päd. Birgit Austermann	Oleariusstraße 5	Halle (Saale)	4820	4675	03451319415		Nach Vereinbarung
+13	Gastroenterologisch-onkologische Praxisklinik	Kleine Marktstraße 3	Halle (Saale)	4844	4676	0345299760
+38	run e. V.	Talamtstraße 7	Halle (Saale)	4827	4676
+3	Tatjana Weber	Kleine Marktstraße 3	Halle (Saale)	4844	4676	03452025465
+23	Ärztehaus Händelhauskarree	Kleine Marktstraße 3	Halle (Saale)	4845	4676
+10,12	Pneumologicum Halle	Kleine Marktstraße 3	Halle (Saale)	4845	4676	03451317940	www.pneumologicum-halle.de
+18,10	Rheumapraxis Dr. Thomas Feist			4844	4677	0345 8059326	http://www.dr-thomas-feist.de	Mo, Di, Do 8:00–12:00, Mi 8:00–15:00, Mo, Do 14:00–16:30, Di 15:00–20:00
+22	Christliches Klinikum Halle (Saale) - Standort St. Elisabeth	Mauerstraße 5	Halle (Saale)	4776	4682	0345 21330	www.krankenhaus-halle-saale.de
+73	Singschule Halle (Saale)			4805	4684
+66	Beatles Museum	Alter Markt 12	Halle (Saale)	4802	4684	0345 290390	beatlesmuseum.net	Di–So 10:00–18:00
+72	Marienbibliothek (Eingang)	An der Marienkirche 1	Halle (Saale)	4824	4685	03455170893	marienbibliothek-halle.de	Mo, Do 14:00–17:00
+67	Hausmannstürme			4827	4685			Mo–Sa 15:00–15:45, 16:00–16:45; So 12:00–12:45, 13:00–13:45; Feiertag 12:00–12:45, 13:00–13:45
+29	Podo-Praxis Gäbler			4777	4688			Mo–Do 8:00–16:00; Fr 8:00–13:00; Feiertag zu
+17	Urologie Seseke	Große Nikolaistraße 1	Halle (Saale)	4838	4689	0345 3881498	urologie-seseke.de	Mo, Di 9:00–18:00; Mi, Fr 9:00–13:00; Do 9:00–17:00
+3	Dr. med. Anne Stotz	Marktplatz 17	Halle (Saale)	4832	4690			Mo, Mi, Do 8:00–14:00; Di 14:00–18:00
+6	Augenärzte am Markt	Große Nikolaistraße 1	Halle (Saale)	4838	4690	0345 2024220	www.praxis-klinik-markt.de	Mo–Do 7:30–17:00; Fr 7:30–12:00
+0	Dr. med. Iris Kinitz	Marktplatz 17	Halle (Saale)	4832	4690			Mo, Mi 8:00–12:30; Di, Do 12:00–17:00; Fr 8:00–12:00
+10,13	Facharzt für Innere Medizin und Gastroenterologie	Große Ulrichstraße 1	Halle (Saale)	4839	4690	03452022607		Mo, Mi 7:30–16:00; Di, Do 7:30–16:00; Fr 7:30–14:00
+7,19	HNO Gemeinschaftspraxis	Große Ulrichstraße 1	Halle (Saale)	4839	4691	0345503463		Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 7:00–12:00; Fr 8:00–12:00
+23	Ärztehaus			4839	4691
+24	Body Setup	Große Ulrichstraße 1	Halle (Saale)	4840	4691	034577786591		Mo, Mi 13:00–18:00; Di, Do 10:00–17:00; Fr 10:00–14:00
+23	MVZ Elisabeth Ambulant	Mauerstraße 5	Halle (Saale)	4774	4691	0345 21330	www.krankenhaus-halle-saale.de/unser-krankenhaus/kliniken-abteilungen/mvz-elisabeth-ambulant
+3	Gabriele Räthe	Große Ulrichstraße 4	Halle (Saale)	4845	4692	0345 2090606		Mo 8:00–12:00, 14:00–18:00; Di 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–16:00
+1	Susanne Schirner	Große Ulrichstraße 4	Halle (Saale)	4845	4692			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+11,10	Kardiologische Praxis	Große Ulrichstraße 1	Halle (Saale)	4839	4692	03452026481		Mo–Do 8:00–14:00; Fr 8:00–11:30
+3	MVZ Elisabeth Ambulant gGmbH Frauenheilkunde	Große Ulrichstraße 1	Halle (Saale)	4839	4692	03452021324
+1	Zahnarztpraxis Hillebrand	Große Ulrichstraße 1	Halle (Saale)	4839	4692	0345503896		Mo 8:00–13:00, 14:00–18:00; Di 8:00–11:00, 14:00–20:00; Mi, Fr 8:00–13:00; Do 8:00–13:00, 14:00–18:00, Feiertag zu
+0	Praxis für Allgemeinmedizin	Große Ulrichstraße 1	Halle (Saale)	4840	4692	03452025878	hausaerzte.org/halle-saale/andrea-winterling-winkler/	Mo 8:00–12:00, 14:00–18:00; Di 8:00–13:00, 14:00–16:00; Mi, Do, Fr 8:00–12:00; Feiertag zu
+20	Radiologische Praxis	Kleinschmieden 6	Halle (Saale)	4836	4695
+1	Dr. med. dent. Nikolas Otto	Kleinschmieden 6	Halle (Saale)	4836	4696			Mo 8:00–15:00; Di 11:00–18:00; Mi 8:00–13:00; Do 8:00–14:00; Fr 7:00–12:00
+33	Activsports - Premium Fitnessstudio Halle	Große Ulrichstraße 59	Halle (Saale)	4844	4696	0345 2002441	www.activ-fitness-deutschland.de/halle/	Mo–Fr 8:00–22:30; Sa, So 9:00–19:00
+11	Gemeinschaftspraxis Kardiologie/Angiologie	Kleinschmieden 6	Halle (Saale)	4836	4696			Mo–Fr 9:00–13:00, Mo, Di 15:00–18:00, Do 14:00–18:00
+5	Ärztehaus Oskar Fromme	Kleinschmieden 6	Halle (Saale)	4836	4696
+1	Dr. Zeplin	Marktplatz 19	Halle (Saale)	4833	4696	03456782050		Mo, Mi, Fr 8:00–13:00; Di 10:00–19:00; Do 11:00–20:00
+1	Zaharzt Al-Shaleti	Steinweg 55	Halle (Saale)	4777	4698
+1	Zahnarzt Thomas Jakob	Steinweg 55	Halle (Saale)	4778	4698
+24	Physiotherapie Henrico Opel	Schmeerstraße 20	Halle (Saale)	4815	4700	0345 5170426		Nach Vereinbarung
+24	Physiotherapie Praxis Fröhlig	Steinweg 43	Halle (Saale)	4761	4701			Mo–Do 7:00–12:00, Mo–Do 13:00–19:00, Fr 7:00–12:00, Fr 13:00–16:00
+1	Kleine Helden	Große Ulrichstraße 60	Halle (Saale)	4840	4701	034527976591	milchzahnpraxis-halle.de	Di, Do 9:00–14:00; Mo, Mi 12:00–17:00; Feiertag zu; Nach Vereinbarung
+5,30	Susanne A. M. Millner	Steinweg 2	Halle (Saale)	4774	4702	0345 4700982	www.hautarzt-halle.de	Mo, Mi 8:15–14:00; Di, Do 14:00–19:00; Fr 8:15–13:00
+0	Kornelia Markau	Steinweg 2	Halle (Saale)	4775	4703	0345 2025708		Mo–Fr 8:00–11:30, Mo, Do 15:00–18:00
+3	Joachim Preuß	Steinweg 3	Halle (Saale)	4772	4703	0345 2099730		Mo, Do 7:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi, Fr 8:00–12:00
+1	Hans-Jörg Knoche	Alter Markt 4	Halle (Saale)	4803	4704	03452941900		Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00
+33	NEOSOMA			4799	4706
+24	Physiotherapie am Franckeplatz			4793	4707			Mo, Do 12:00–21:00; Di, Mi, Fr 8:00–17:00
+1	André Reißmann			4848	4708	0345 2090967	http://www.dr-reissmann.de
+66	Kunst- und Naturalienkammer	Franckeplatz 1	Halle (Saale)	4780	4710		www.francke-halle.de/de/ausstellung/kunst-und-naturalienkammer/
+72	Bibliothek Baudenkmalpflege des Landesamtes für Denkmalpflege und Archäologie			4813	4711
+72	Zweigbibliothek Franckeplatz	Franckeplatz 1	Halle (Saale)	4765	4712	0345 5522080	bibliothek.uni-halle.de/zweigbib/ha10/	Sa 10:00–20:00; So zu; Mo–Fr 8:00–21:00
+72	Stadtarchiv Halle (Saale)	Rathausstraße 1	Halle (Saale)	4828	4715	0345 2213300		Mo 10:00–15:00; Di–Do 10:00–18:00
+78	Stadtarchiv	Rathausstraße 1	Halle (Saale)	4828	4715	0345 2213300	halle.de
+66	Stadtmuseum Halle	Große Märkerstraße 10	Halle (Saale)	4806	4716	0345 2213030	http://www.stadtmuseum.halle.de	Mi–So, Feiertag 10:00–17:00
+1,2	Dr. M. Sterzik	Große Steinstraße 11	Halle (Saale)	4842	4717			Mo, Di, Do, Fr 8:00–11:00, Mo, Do 14:00–17:00, Di 14:00–16:00
+27	Ambulatorium Sprachtherapie	Franckeplatz 1	Halle (Saale)	4768	4721	0345 5523867	www.sprachtherapie.uni-halle.de
+1	Wiebke Reiner	Leipziger Straße 5	Halle (Saale)	4820	4721			Mo, Mi, Fr 8:00–12:00; Di, Do 10:00–18:00
+3	Dipl.-Med. Christine Hieke, Fachärztin für Gynäkologie und Geburtshilfe	Leipziger Straße 5	Halle (Saale)	4820	4721	0345 2090236	was.frauenaerzte.de/christinehieke	Mo 8:00–13:00, 14:00–17:00; Di 8:00–13:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–13:00, 14:00–16:00; Fr 8:00–12:00
+1	Dr. Henriette Peters	Leipziger Straße 5	Halle (Saale)	4820	4722			Mo 8:00–14:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+10	Dr. med. Tobias Hirsch	Leipziger Straße 5	Halle (Saale)	4820	4722			Mo 8:00–16:00; Di, Mi 8:00–13:00; Do 8:00–18:00; Fr 8:00–12:00
+45				4757	4724
+44				4753	4725
+28	Praxis für Psychotherapie	Große Steinstraße 16	Halle (Saale)	4846	4725	03452901015		Nach Vereinbarung
+1	Hanno Eisfeldt	Große Steinstraße 16	Halle (Saale)	4847	4726	03452024776		Mo, Fr 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Mi 7:30–12:00; Do 8:00–12:00, 14:00–18:00
+28	Psychotherapeutische Praxisgemeinschaft	Große Steinstraße 16	Halle (Saale)	4847	4726			Nach Vereinbarung
+72	Landesamt für Denkmalpflege und Archäologie, Bibliothek			4835	4732
+72	Zweigbibliothek Wirtschaftswissenschaften	Große Steinstraße 73	Halle (Saale)	4846	4732	0345 5522054	bibliothek.uni-halle.de/zweigbib/ha27/	Mo–Fr 8:00–21:00; Sa 8:00–21:00
+38,41	Hallescher Fußballclub	Rathausstraße 7	Halle (Saale)	4830	4733	0345 27955520	www.hallescherfc.de
+72	Historische Bibliothek	Franckeplatz 1	Halle (Saale)	4781	4735		www.francke-halle.de/kulissenbibliothek/einrichtungen-e-5.html
+72	Zweigbibliothek Europäische Aufklärung	Franckeplatz 1	Halle (Saale)	4776	4739	0345 5521779	bibliothek.uni-halle.de/zweigbib/ha179/	Mo–Fr 8:00–22:00
+3	Dr. med. Edith Yokota	Leipziger Straße 93	Halle (Saale)	4810	4740	0345 2025086	xn--gynkologin-halle-xnb.de	Mo 10:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Di, Mi, Fr 8:00–12:00
+1	Dr. med. dent. Eppendorf & Dr. Feldmann	Leipziger Straße 93	Halle (Saale)	4810	4740			Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–13:30
+1,2	Dr. Constanze Stubbe & Dr. Jana Jahn	Leipziger Straße 93	Halle (Saale)	4810	4741	0345 8048560	www.boulevard93.de
+28	Dipl.-Psych. Marion Schmidt	Leipziger Straße 93	Halle (Saale)	4810	4741			Nach Vereinbarung
+28,16	Steffen Hagen	Leipziger Straße 93	Halle (Saale)	4810	4741	0345 4704728		Nach Vereinbarung
+31	Qi Praxis Halle	Hansering 14	Halle (Saale)	4831	4743	0171 77 41 123	isa-chambovey.com	Termine nach Vereinbarung
+1	Zahnarztpraxis Bellstedt	Leipziger Straße 91		4807	4745	0345 2024142	www.zahnarztpraxis-bellstedt.de	Mo 8:00–15:00; Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–14:00; Fr 8:00–13:00
+27	Logopädie Wilenskaja	Hansering 5		4812	4753	03452033064	xn--logopdie-wilenskaja-kwb.de
+52				4830	4768
+20	Universitätsklinik und Poliklinik für Nuklearmedizin	Prof.-Friedrich-Hoffmann-Straße 1	Halle (Saale)	4758	4770
+70	Exit Games Halle	An der Waisenhausmauer 5	Halle (Saale)	4792	4770	034569494545	www.exitgames-halle.de
+20	MVZ Strahlentherapie Halle	Niemeyerstraße 24		4770	4774	0345 219852	strahlentherapie-halle.de	Mo–Fr 8:00–16:00
+23	Ärztehaus Niemeyerstraße			4769	4776
+33	Polefriends	Leipziger Straße 36	Halle (Saale)	4798	4780	015117217064	www.polefriends.de
+24	Physiotherapie Ines Walther	Augustastraße 7		4803	4788	0345 12276880	www.physiotherapie-walther.de	Mo–Fr 8:00–19:00
+1	ARTIS'DENT	Willy-Brandt-Straße 68	Halle (Saale)	4752	4788
+50,51	Skaterbahn			4831	4789
+33	Kieser Training	Charlottenstraße 8	Halle (Saale)	4801	4797
+53	American Bar & Bowling			4805	4798	0345 2003595	http://www.bowling-halle.de	Mo 11:00–23:00, Di–Do 16:00–23:00, Fr–So 15:00–24:00
+1	Dipl.-Stom. Dirk Hannig	Leipziger Straße 66	Halle (Saale)	4790	4801	03452029659		Mo, Di, Do 7:30–12:00, 14:00–18:00; Mi, Fr 7:30–13:30
+45				4836	4803
+46				4834	4804
+80	CinemaxX	Charlottenstraße 8	Halle (Saale)	4803	4804	0345 2255100	www.cinemaxx.de
+28,16	Dipl.-Psych. Anja Beinert	Leipziger Straße 64	Halle (Saale)	4789	4804	034568233389		Nach Vereinbarung
+28,16	Dipl.-Psych. Christin Weiland	Leipziger Straße 64	Halle (Saale)	4790	4804	034568233388		Nach Vereinbarung
+28,16	Dipl.-Psych. Ulrike Richter	Leipziger Straße 64	Halle (Saale)	4789	4806	034568233387		Nach Vereinbarung
+0	Dipl. med. Bettina Ullrich	Magdeburger Straße 37	Halle (Saale)	4835	4815	03452029174		Mo, Do 8:00–12:00, 15:00–18:00; Di, Fr 8:00–13:00; Mi 8:00–12:00
+72	Pädagogische Mediathek des Landesinstitut für Schulqualität und Lehrerbildung …	Riebeckplatz 9	Halle (Saale)	4788	4817	0345 2042333	http://www.lisa-halle.de	Mo 10:00–16:00; Di 13:00–17:00; Mi zu; Do 13:00–17:00; Fr 10:00–12:00; Sa–So zu
+24	Physiotherapie Petra Klysz	Willy-Brandt-Straße 58	Halle (Saale)	4754	4819
+80	Bel Etage			4753	4828
+4	Dr. med. Ina Zeddies	Ernst-Kamieth-Straße 11	Halle (Saale)	4760	4868	03452028732		Mo, Mi, Fr 8:00–12:00; Di 11:00–13:00, 15:00–18:00; Do 11:00–15:00, 16:00–18:00
+3	Katja Rockmann	Ernst-Kamieth-Straße 11	Halle (Saale)	4760	4869	03452026398		Mo 10:00–14:00, 15:00–19:00; Di, Do 8:00–12:00, 13:00–15:30; Mi, Fr 7:30–12:00
+5	Dr. med. Andreas Fahrig	Ernst-Kamieth-Straße 11	Halle (Saale)	4759	4869
+1	Dr. Henriette Schindler	Ernst-Kamieth-Straße 11	Halle (Saale)	4759	4869
+0	Dr. med. Volker Brinkmann	Ernst-Kamieth-Straße 11	Halle (Saale)	4759	4870	03455231923	www.arztpraxis-brinkmann.de	Mo–Mi 8:00–13:00; Do 14:00–18:00; Fr 8:00–12:00
+23	Ärztehaus	Ernst-Kamieth-Straße 11	Halle (Saale)	4759	4870
+15	Klaus Kappen & Evelin Eberhardt	Ernst-Kamieth-Straße 11	Halle (Saale)	4758	4871	03452028990		Mo–Fr 8:00–12:00, Mo 14:00–17:30, Di 15:00–17:30
+7	MVZ Halle-Hauptbahnhof	Ernst-Kamieth-Straße 11	Halle (Saale)	4757	4871	03452021654	www.kopfzentrum-gruppe.de
+6	Institut für Augenheilkunde	Ernst-Kamieth-Straße 11	Halle (Saale)	4757	4871
+78	Freiraumgalerie	Landsberger Straße 16	Halle (Saale)	4824	4922	015201770266	www.freiraumgalerie.com
+81	Eigenbaukombinat Halle e. V.	Landsberger Straße 3	Halle (Saale)	4799	4923		eigenbaukombinat.de
+86	Bürgertreff			4835	4932
+24	Physio Lounge			4843	4944			Mo–Fr 7:30–19:30
+38,35	la familia Fightclub	Freiimfelder Straße 80	Halle (Saale)	4845	4954	0345 24980344	la-familia-fightclub.de	Mo, Mi 8:00–12:00, 15:00–20:00; Di, Do 8:00–12:00, 15:00–21:00; Fr 8:00–12:00, 15:00–19:00; Sa ab 9:00; So, Feiertag zu
+61	1. Billardclub Halle (Saale) e.V.	Kanenaer Weg 7	Halle (Saale)	4766	4968		www.billardclub-halle.de
+78	Bürgerhaus Aseleben			4887	1708
+68	Strandbad			4940	1926
+68	FKK-Strand			4934	1955
+67	Kelterbergblick			4890	2300
+67	Schönste Weinsicht 2016			4903	2309
+67	Panoramablick			4924	2485
+83	Vereinshaus 29			4899	3378
+49	Kletterwald Schwindelfrei	Am Heidebad 10	Halle (Saale)	4853	3915		www.kletterwald-schwindelfrei.de/halle/home/kletterwald-halle-saale.php
+40	Heidebad			4868	3944
+44				4869	3951
+68	FKK-Strand			4870	3957
+56	Heide Ranch			4884	3999
+38,41,46	Nietlebener SV "Askania 09"	Heidestraße 30	Halle (Saale)	4911	4000		askania09.de
+56	Reiterhof Heide Ranch			4880	4000
+67	Seeblick			4869	4005
+39	Nietlebener SV "Askania 09" e.V.			4906	4009
+38,46	Nietlebener SV "Askania 09" Beachvolleyball	Heidestraße 30	Halle (Saale)	4901	4022		askania09.de/beachvolleyball/
+44				4860	4035
+24	Physiotherapie Heide-Süd	Blücherstraße 40	Halle (Saale)	4928	4313
+3	Fachärztin für Gynäkologie und Geburtshilfe MVZ Martha-Maria	Blücherstraße 40	Halle (Saale)	4928	4313	03456871100		Mo, Do 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–13:00
+1	Praxis für Zahnheilkunde Heide-Süd	Blücherstraße 40	Halle (Saale)	4928	4314	03455504848		Mo 8:00–13:00, 14:30–19:00; Di, Do 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Fr 8:00–12:00
+19,0	Facharzt für Allgemeinmedizin, Thotaxchirurgie	Blücherstraße 40	Halle (Saale)	4928	4314			Mo–Fr 8:00–12:00; Do 14:00–18:00
+44				4850	4328
+28	Psychotherapiepraxis Anne Much	Walter-Hülse-Straße 9	Halle (Saale)	4932	4329	034568641548
+45				4851	4332
+45				4859	4333
+46				4876	4341
+44				4860	4341
+50				4880	4350
+39	Sportkomplex SG Buna Halle e.V.		Halle (Saale)	4871	4354	0160 95522892	http://www.sg-buna-halle.de
+24	Physiotherapie Annerose Liebisch			4935	4385	03456902496	physiotherapie-liebisch-baumeier.de	Mo–Do 7:00–19:00; Fr 7:00–17:00
+59	Sparkassen-Eisdom	Selkestraße 1	Halle (Saale)	4881	4385
+39	Universitätssporthalle Selkestraße	Selkestraße 5	Halle (Saale)	4879	4402	0345 5524412
+0	Praxis Jakob Hamann	Unstrutstraße 1	Halle (Saale)	4851	4437	0345 13256890	praxis-hamann-halle.de	Mo, Di, Do 8:00–13:00, Mi, Fr 8:00–11:00, Di 15:00–18:00
+26	Ergotherapie J. Lindner			4850	4437			Mo, Di, Do 8:30–18:00; Mi, Fr 8:30–13:00
+67	Schwanenbrücke			4943	4449
+42	Hallescher Tennisclub Peißnitz e.V.			4924	4459
+79	Freilichtbühne Peißnitz			4920	4478		peissnitzinsel.com
+57	Bootsverleih Halle	Peißnitzstraße	Halle (Saale)	4928	4506	0345 20369087	bootsverleih-halle.de	Mai–Okt: Di–Fr 14:00–20:00; Sa, So, Feiertag 10:00–20:00
+44				4893	4510
+36				4923	4525
+38	Horkruxe Halle			4919	4525		www.instagram.com/horkruxehalle/
+45				4921	4534
+39	Universitätssportplatz Ziegelwiese			4910	4536
+26	Beate Grimm			4928	4567
+24	Yoga Praxis Monika Schlademann			4922	4573	0345 3880683	http://www.halle-yoga.de	Di 18:30–19:45, 20:15–21:45
+6	I. Wörner			4921	4573
+0	Katharina Brix - Hausärztliche Praxis			4921	4574	0345 3881402	www.hausarzt-brix.de	Mo–Di 8:00–13:00; Mi, Fr 8:00–12:00; Do 15:00–18:00
+45				4877	4584
+36	Fitnessparkour Würfelwiese			4878	4585
+22	Diakoniekrankenhaus Halle (Saale)	Mühlweg 7	Halle (Saale)	4943	4590		http://www.diakoniekrankenhaus-halle.de/kliniken/
+66	Roter Ochse			4915	4592			Mo, Fr 10:00–14:00; Di–Do 10:00–16:00
+44				4904	4597
+36				4947	4599			Immer offen
+24	Anke Klammt	Mühlweg 49	Halle (Saale)	4934	4600			Termine nach Vereinbarung
+16,28	Klinik für Psychosomatische Medizin und Psychotherapie			4941	4600
+1	Zahnarztpraxis Mohaupt	Mühlweg 48	Halle (Saale)	4934	4602			Mo–Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00
+28	Franziska Nolte	Ulestraße 15	Halle (Saale)	4929	4602	034597604154		Termine nach Vereinbarung
+28,16	Dr. med. Ulrike Gedeon-Maaz	Händelstraße 21	Halle (Saale)	4948	4611	034552384545		Tel. (0345) 52384545 Termine nach telefonischer Vereinbarung
+1	Peter Liske	Händelstraße 22	Halle (Saale)	4948	4613	03452029437	www.zahnarzt-dr-liske.de	Sprechstunde nach Vereinbarung
+74	Sängerschaft Fridericiana	Jägerplatz 14	Halle (Saale)	4874	4615		www.saengerschaft-fridericiana.de
+73	Musikschule "Robert Franz"	Robert-Franz-Ring 9b	Halle (Saale)	4852	4624	015122662235	www.musikschule-halle.de
+1	Dr. Frieder Lorenz	Hermannstraße 31	Halle (Saale)	4914	4628			Mo 9:00–18:00; Di, Do 9:00–16:00; Mi, Fr 9:00–13:00
+28	Praxis für Psychotherapie			4920	4631
+66	Kunstmuseum Moritzburg	Friedemann-Bach-Platz 5	Halle (Saale)	4865	4632	0345 2125970	stiftung-moritzburg.de	Mo–Di 10:00–18:00; Do–So 10:00–18:00
+24	Therapieimpuls-Halle	Mühlweg 41	Halle (Saale)	4935	4633	03455216103	www.therapieimpuls-halle.de	Mo–Do 7:00–20:00; Fr 8:00–13:00
+0	Dörte Dorant	Georg-Cantor-Straße 1	Halle (Saale)	4902	4634			Di–Mi, Fr 8:00–12:00; Do 8:00–13:30; Mo 8:00–12:00, 15:00–18:00
+27	Praxis für Logopädie	Blumenstraße 8a	Halle (Saale)	4922	4635	01707708555	http://www.elisabeth-lindauer.de
+72	Zweigbibliothek Vorderer Orient	Mühlweg 15	Halle (Saale)	4938	4636	0345 5522097	bibliothek.uni-halle.de/zweigbib/ha1/	Mo–Fr 8:00–18:00
+30,29	Irmela von Hasselbach	Karl-Liebknecht-Straße 11	Halle (Saale)	4935	4637			Termine nach Vereinbarung
+30	Praxis für Naturheilkunde	Karl-Liebknecht-Straße 11	Halle (Saale)	4935	4637			Termine nach Vereinbarung
+87	Dornrosa e.V.	Karl-Liebknecht-Straße 34	Halle (Saale)	4925	4646
+30,25	Dr. med. Annette Kreutzfeldt Fachärztin für Physikalische und Rehabilitative Medizin	Geiststraße 22	Halle (Saale)	4903	4651
+24	Kathleen Ernst - Praxis für Physiotherapie	Geiststraße 22	Halle (Saale)	4903	4651
+1	Frank Labitzke	Mühlweg 37	Halle (Saale)	4936	4651	03452908750		Mo 8:00–18:00; Mi, Fr 8:00–13:00; Do 12:00–20:00; Di 10:00–13:00, 14:00–18:00
+1,2	Heiko Goldbecher	Mühlweg 20	Halle (Saale)	4939	4653	03452021604	http://www.stolze-goldbecher.de	Mo–Do 8:00–15:00
+5	Hautarztpraxis Schönfeld & Hausmann	Mühlweg 20	Halle (Saale)	4939	4654	0345 5230001	www.hautarzt-halle-muehlweg.de	Mo, Di, Do 8:00–12:00, 13:30–17:00; Mi, Fr 8:00–12:00
+1	Zahnstudio Brauer & Friese	Geiststraße 32	Halle (Saale)	4915	4654		zahnstudio-halle.de
+17	Dr. med. Matthias Heise	Geiststraße 15	Halle (Saale)	4892	4654			Di, Do 14:00–18:00, Mo 7:00–12:00, Di 8:00–12:00, Mi 8:00–14:00, Fr 8:00–13:00
+1	Zahngesundheit Halle Zahnarzt Roger Barz	Geiststraße 32	Halle (Saale)	4915	4655		www.zahngesundheit-halle.de
+8,30	Dr. med. Madelaine Hildebrand	Geiststraße 15	Halle (Saale)	4892	4655	034556647496	http://orthopraxis-halle.de	Di, Do 12:30–14:30, 8:00–11:30; Mo 12:30–16:30; Mi 8:00–13:30
+3	Maren Schramm	Geiststraße 15	Halle (Saale)	4891	4655			Mo, Do 8:00–15:00; Di 14:00–20:00; Mi 8:00–12:00; Fr 8:00–12:00
+79	spielmitte e. V.	Geiststraße 22	Halle (Saale)	4902	4655		spielmitte.de
+7	Dr. med. Frank Matschiner	Geiststraße 15	Halle (Saale)	4892	4655			Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+24	Praxisgemeinschaft Hölperl / Steinacker / Grawunder			4891	4655			Mo–Fr 8:00–12:00, Mo–Do 13:00–18:00
+0	Alexander Eifler	Geiststraße 15		4891	4656	03452026601	www.hausarztpraxis-eifler.de	Mo–Fr 8:00–12:00; Do 15:00–18:00; Mo 14:00–16:00
+16	Praxis Diener	Geiststraße 22	Halle (Saale)	4903	4656	03455250810		Mo, Mi, Fr 8:00–12:30; Di, Do 8:00–12:00, 14:00–18:00
+14	Diabetologische Schwerpunktpraxis	Geiststraße 17	Halle (Saale)	4895	4656	03455220260	www.diabetespraxis-anders.de
+1	Natalie Hevisov	Geiststraße 16	Halle (Saale)	4893	4656
+29	die schuhmacher - Podologische Praxis Wölbing			4903	4657			Mo–Do 9:00–13:00, Fr 9:00–15:00, Mo–Do 14:00–18:00
+3	Dr. med. Constanze Schumann	Bernburger Straße 2	Halle (Saale)	4920	4657	034569492110		Mo, Di, Do 8:00–12:00, Mo, Do 14:00–17:30, Mi, Fr 7:00–12:00
+2	Kieferorthopädische Gemeinschaftspraxis Wuttig	Bernburger Straße 3	Halle (Saale)	4923	4657	03452025754		Mo, Di, Do 7:00–12:00, Mo–Do 13:00–18:00
+1	Gemeinschaftspraxis Giehler	Bernburger Straße 4	Halle (Saale)	4924	4658	0345 2029528	www.zahnarzt-giehler.de	Mo, Mi–Do 8:30–12:00, 13:30–16:00; Di 8:30–12:00, 13:30–17:00; Fr 8:30–13:00
+24	Sylke Kubik	Bernburger Straße 3	Halle (Saale)	4922	4658	03453880713		Mo–Do 7:30–19:30; Fr 7:30–17:00
+24	Physiotherapie Vera Patschke	Bernburger Straße 5	Halle (Saale)	4929	4658	0345 5231576	www.halle-physio.de	Mo–Fr 7:00–19:00
+33	Athletic Woman	Geiststraße 32	Halle (Saale)	4916	4658	0345 678 40 60	www.mrssporty.de/club/halle-mitte/	Mo–So 6:00–22:00
+78	Kunstforum / Literaturhaus	Bernburger Straße 8	Halle (Saale)	4935	4658	0345 13252513	literaturhaus-halle.de	Mo–Fr 9:00–16:00
+24	Asana KörperHaltung	Bernburger Straße 7	Halle (Saale)	4934	4658	034524981900	www.xn--asana-krperhaltung-j3b.de	Mo–Mi 9:00–17:00; Do 11:00–18:00
+33	Body Street			4897	4659			Mo–Fr 10:00–19:00; Sa 10:00–18:00
+31	Headspa Halle			4909	4660			Termine nach Vereinbarung
+79	Figurentheater Märchenteppich	Kleine Ulrichstraße 11	Halle (Saale)	4857	4660		maerchenteppich.de
+0	Dipl. med. Antje Lindner	Geiststraße 33	Halle (Saale)	4914	4662	0345 2090646	www.hallemed.de
+0	Dr. Ute Bartsch	Bernburger Straße 26	Halle (Saale)	4927	4662			Mo 7:00–12:00, 16:00–18:00; Di 8:00–12:00; Mi 10:00–14:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+86	Welcome-Treff	Geiststraße 58	Halle (Saale)	4882	4663		www.willkommen-in-halle.de
+29	Podologie-Praxis am Reileck	Bernburger Straße 21	Halle (Saale)	4943	4664	0345 6820229	http://www.podologie-am-reileck.de	Mo–Di 14:00–18:00; Mi–Fr 9:00–13:00; Sa–So zu
+73	Musikschule Coda	Geiststraße 60	Halle (Saale)	4879	4665	0176 32930902	www.muscoda.de	Mo–Fr 9:00–18:00
+1	Dr. Michael Rösel	Bernburger Straße 24	Halle (Saale)	4937	4665	03455233155		Di, Mi, Fr 8:00–12:00; Mo 9:00–12:00, 14:00–18:00; Do 13:00–16:30
+30,25	Praxis für Osteopathie			4869	4665	0176 47331606
+3	Frauenarztpraxis	Bernburger Straße 24	Halle (Saale)	4937	4665	03453880837	www.frauenaerztin-halle.de	Mo, Mi 11:00–18:30; Di, Do 7:00–13:00
+28	Praxis für Psychotherapie Friederike Kuppe-Heder			4861	4665
+49	Kletterthalia	Thaliapassage 3	Halle (Saale)	4904	4665		ig-klettern-halle.de	Mo–Fr 17:00–22:00; So 13:00–22:00; Mo–So 8:00–22:00 offen für Dauerkartenbesitzer
+10,14	Praxis für hormonelle Gesundheit und Stoffwechsel	Jägergasse 1	Halle (Saale)	4863	4669			Mo–Fr 8:00–12:00; Mo 13:00–18:00; Di 14:00–18:00; Do 14:00–16:00 Telefonsprechstunde Di 13:00–14:00
+1	Muhammad Tareq Alsamman	Große Ulrichstraße 36	Halle (Saale)	4871	4670			Mo, Mi, Do 7:30–12:00, 14:00–18:00; Di, Fr 7:30–13:00
+0	Almut von Poblozki	Große Ulrichstraße 23	Halle (Saale)	4860	4671
+1	Dr. med. dent. Annett Böckler	Neumarktstraße 9	Halle (Saale)	4883	4671	03453880673	zahnarzt-boeckler.de	Mo, Mi 8:00–12:00, Mo, Mi 14:00–18:00, Di, Do 8:00–14:00, Fr 8:00–12:00
+29		Ludwig-Wucherer-Straße 47	Halle (Saale)	4950	4673
+33	Gründler Medical Training	Große Ulrichstraße 23	Halle (Saale)	4860	4675		www.gruendlertraining.de
+3	Dr Überreiter	Harz 22	Halle (Saale)	4901	4676
+80	Puschkino			4918	4676		puschkino.de
+33	wellyou			4856	4677		wellyou.eu/fitnessstudio-halle-saale/
+79	Volksbühne Kaulenberg	Kaulenberg 1	Halle (Saale)	4865	4677		http://volksbuehnehalle.de	Di–Fr 10:00–14:00 bei Veranstaltungen 18:00–22:30
+27	Dr. Ute Schräpler – Sprachtherapeutische Praxis	Harz 51	Halle (Saale)	4882	4678	0345 67844953	xn--uteschrpler-r8a.de
+39	Aria Arte	Große Ulrichstraße 17	Halle (Saale)	4854	4679	034513507618	www.poledancehalle.de/ariaarte/
+30,25	Nicole Kraus-Schendegast Osteopathin D.O.	Harz 51	Halle (Saale)	4883	4679
+24,26	Ergotherapie Bebelviertel	Kardinal-Albrecht-Straße 37	Halle (Saale)	4916	4682			Mo–Do 8:00–18:00; Fr 8:00–14:00
+79	Thalia Theater	Große Ulrichstraße 51	Halle (Saale)	4856	4685	0345 204050	www.buehnen-halle.de/de/thalia-theater
+1	Levente Simó	August-Bebel-Straße 19	Halle (Saale)	4923	4685			Mo–Do 8:00–18:00, Fr 7:00–12:00, Mi 8:00–15:00
+1,2	Judith Czarnota	August-Bebel-Straße 35	Halle (Saale)	4933	4686			Mo, Fr 8:00–12:00, Mo 13:30–15:30, Di, Do 8:15–12:00, 13:30–18:30
+31	ZEN SPA stiller fluss - Wellness Massagen	Mühlweg 29	Halle (Saale)	4940	4686	0345 68458690	www.stillerfluss.de	Mo–Fr 8:00–20:00
+72	Zweigbibliothek Rechtswissenschaft	Universitätsplatz 3–5	Halle (Saale)	4859	4686	0345 5522100	bibliothek.uni-halle.de/zweigbib/ha11/	Mo–Sa 8:00–5:00; So 14:00–5:00
+79	Neues Theater	Große Ulrichstraße 51	Halle (Saale)	4857	4689	0345 5110777	http://www.buehnen-halle.de
+78	Kulturinsel			4856	4691
+79	Puppentheater	Universitätsplatz 2	Halle (Saale)	4856	4696		www.buehnen-halle.de/de/puppentheater
+28	Mitteldeutsches Institut für Psychoanalyse Halle e.V.	Ludwig-Wucherer-Straße 56	Halle (Saale)	4939	4698
+28	Mitteldeutsche Gesellschaft für Katathymes Bilderleben Halle e.V.	Ludwig-Wucherer-Straße 56	Halle (Saale)	4939	4698
+72	Zweigbibliothek Klassische Altertumswissenschaften	Universitätsplatz 12	Halle (Saale)	4863	4700	0345 5522044	bibliothek.uni-halle.de/zweigbib/ha26/	Mo–Do 8:00–20:00; Fr 8:00–15:00; Schulferien Mo–Do 8:00–17:00
+72	Universitäts- und Landesbibliothek Sachsen-Anhalt	August-Bebel-Straße 13	Halle (Saale)	4894	4700	0345 552 2001	bibliothek.uni-halle.de	Mo–Sa 8:00–23:00 offen Lesesaal ohne Ortsleihe; So 14:00–23:00 offen Lesesaal ohne Ortsleihe; Mo–Do 8:00–18:00; Fr 8:00–13:00
+1	Zahnarztpraxis Dr. Christoph Erbring	Ludwig-Wucherer-Straße 57	Halle (Saale)	4938	4700	03452025154	www.dr-erbring.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+66	Robertinum	Universitätsplatz 12	Halle (Saale)	4863	4701	0345 5524018	archaeologischesmuseum.uni-halle.de
+34,33	Yoga Atelier Halle	Barfüßerstraße 14	Halle (Saale)	4853	4703	0176 84507430	www.yoga-atelier-halle.de
+24	ZiP interdisziplinäre Praxen	Ludwig-Wucherer-Straße 28	Halle (Saale)	4931	4703	034544595974		Mo–Do 8:00–19:00; Fr 8:00–17:00
+24	Privatpraxis für Physiotheropie	Ludwig-Wucherer-Straße 28	Halle (Saale)	4931	4703	0345 47895854		Termine nach Vereinbarung 0176/47895854
+1	Dr. Ingrid Berger			4887	4705			Mo, Do 8:30–12:00, 13:30–18:30; Di 12:30–19:00; Mi, Fr 8:00–13:30
+66	Ausstellungskabinett der Leopoldina	August-Bebel-Straße 50a	Halle (Saale)	4888	4705
+30,25	Naturheilpraxis	Martha-Brautzsch-Straße 12	Halle (Saale)	4927	4706	03452002781		Termine täglich nach Vereinbarung
+72	Bibliothek der Deutschen Akademie der Naturforscher Leopoldina	August-Bebel-Straße	Halle (Saale)	4889	4706	0345 47239147	www.leopoldina.org/en/about-us/library/	Di–Do 9:00–18:00; Fr 9:00–16:00; Sa, So, Mo zu
+79	Opernhaus	Universitätsring 24	Halle (Saale)	4868	4710	0345 5110500	buehnen-halle.de/oper
+27	Logopädische Praxis	Ludwig-Wucherer-Straße 60	Halle (Saale)	4931	4712	03455224316	www.logopaedische-praxis-halle.de
+28	Dipl.-Psych. Christine Knaus	Ludwig-Wucherer-Straße 60	Halle (Saale)	4932	4712			Termine nach Vereinbarung
+1	Frank Weiner	Ludwig-Wucherer-Straße 60	Halle (Saale)	4931	4713	03455233939		Mo, Di, Do, Fr 8:00–12:00, Mo, Do 14:00–18:00, Di 14:00–16:00
+28	Dr. med. Maurice Kunz	Ludwig-Wucherer-Straße 60	Halle (Saale)	4931	4713	03454782381		Sprechstunden nach Vereinbarung
+24	Physiotherapie Genz			4894	4719
+23	Sportklinik	Weidenplan 17	Halle (Saale)	4885	4720		www.sportklinik-halle.de
+20	MVZ Nuklearmedizin & Hybridbildgebung	Adam-Kuckhoff-Straße 41	Halle (Saale)	4867	4726		www.nuklearmedizin-halle-saalekreis.de	Mo–Mi 8:00–18:00; Do 8:00–14:30; Fr 8:00–13:00; Feiertag zu; Nach Vereinbarung
+0	Praxis Dr. Cornelia Ebert	Willy-Lohmann-Straße 8		4947	4730	034552020146	hausarzt-ebert.de	Mo, Fr 7:30–11:00; Di 7:30–11:00, 13:00–15:00; Mi 10:00–13:00; Fr 7:30–12:00
+75	1STEP.dance	Schleiermacherstraße 15		4937	4734		ballroomlounge.wordpress.com
+34,33	Yoga Studio Ganesha	Ludwig-Wucherer-Straße 72	Halle (Saale)	4920	4739	015159445442	yogastudio-ganesha.de
+28	Psychotherapeutische Praxis	Viktor-Scheffel-Straße 7	Halle (Saale)	4933	4741	03455230182		Sprechzeiten nach Vereinbarung
+66	Museum für Haustierkunde „Julius Kühn“	Adam-Kuckhoff-Straße 35	Halle (Saale)	4891	4741	0345 5522326	www.verwaltung.uni-halle.de/museum/start.htm	Auf Anfrage
+0	Hausarztpraxis	Viktor-Scheffel-Straße 7	Halle (Saale)	4934	4741	03455233259		Mo–Mi, Fr 8:00–12:00, Mo 14:00–17:00, Do 15:00–18:00
+24	Sport-Physiotherapie Halle	Große Steinstraße 69		4855	4742	034558217130	www.spph.de	Termine nach Vereinbarung
+0	Hausärztliche Praxis	Viktor-Scheffel-Straße 7	Halle (Saale)	4934	4742	03455233603		Mo, Mi 8:00–14:00; Di, Do 12:00–18:00
+15	Michael Jakob	Gütchenstraße 20a	Halle (Saale)	4906	4742	0345 67820256	jakob-beratung.de	Termine nach Vereinbarung
+3	Dr. med. Vera Wolf	Viktor-Scheffel-Straße 10	Halle (Saale)	4931	4742	0345 5232026	www.wolf-frauenarzt.de	Mo, Fr 8:00–12:00; Di 8:00–14:00; Mi 10:00–18:00; Do 9:00–15:00; Sa, So, Feiertag zu
+24	Physiotherapie Susan Willkommen	Ludwig-Wucherer-Straße 11	Halle (Saale)	4913	4742	0345 1229697	http://www.physio-willkommen.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+4		Schleiermacherstraße 19	Halle (Saale)	4937	4743
+15	Dr. med. Christiane Wohlrab	Ludwig-Wucherer-Straße 10	Halle (Saale)	4913	4745			Mo–Do 8:00–13:00, Di 14:00–16:00; Sa, So, Feiertag zu
+16	Dr. med. Bettina Jakob	Ludwig-Wucherer-Straße 10	Halle (Saale)	4912	4745			Mo, Mi, Do 9:00–13:00; Di 9:00–12:00, 14:00–18:00; Sa, So, Feiertag zu
+0	Gerdes & Darmochwal	Ludwig-Wucherer-Straße 10	Halle (Saale)	4912	4745			Mo–Fr 8:00–11:30, Mo, Do 16:00–18:00, Sa 9:00–10:00, Di 15:00–18:00, Mi 15:00–17:00; So, Feiertag zu
+10,13	Dr. med. Christa-Maria Behrens	Ludwig-Wucherer-Straße 9	Halle (Saale)	4912	4746
+10,12	Dr. med. Kathrin Lauerwald	Ludwig-Wucherer-Straße 9	Halle (Saale)	4912	4746
+8,25	Dr. med. Kirsten Wanka	Ludwig-Wucherer-Straße 9	Halle (Saale)	4912	4747
+10,11	Dipl.-Med. Reda Antar	Ludwig-Wucherer-Straße 9	Halle (Saale)	4912	4747
+7	Dipl.-Med. Kathrin Stölzer	Ludwig-Wucherer-Straße 9	Halle (Saale)	4911	4747
+45				4882	4747
+5	Dr. med. Barbara Haase	Carl-von-Ossietzky-Straße 21	Halle (Saale)	4933	4749			Mo, Di 8:00–12:00, Mi, Fr 8:00–13:00, Mo 15:00–18:00, Do 14:00–18:00
+3	Dr. med. Barbara Schütte	Carl-von-Ossietzky-Straße 21	Halle (Saale)	4934	4749		frauenaerztin-schuette.de	Mo, Mi 8:30–13:30; Fr 9:00–13:00; Di, Do 14:00–19:00
+10	Dr. med. Kerstin Gentzel	Carl-von-Ossietzky-Straße 21	Halle (Saale)	4934	4749			Mo–Fr 8:00–12:00, Mo 16:00–18:00
+1	Sabine Wolf	Carl-von-Ossietzky-Straße 21	Halle (Saale)	4934	4749			Mo, Di, Do, Fr 8:00–12:00, Mo, Mi 14:00–18:00
+44				4880	4752
+28,16	Dipl.-Psych. C. Wagner	Herderstraße 9	Halle (Saale)	4936	4758	03452037997		Termine nach Vereinbarung
+28	Andrea Metzkow	Luisenstraße 8	Halle (Saale)	4889	4759	0345 3881076		Termine nach Vereinbarung
+28	Maila Metzkow-Meszaros	Luisenstraße 8	Halle (Saale)	4889	4759	015155561596		Termine nach Vereinbarung
+28	Nadja David	Luisenstraße 8	Halle (Saale)	4889	4760	034521389344	www.nadjadavid.de	Termine nach Vereinbarung
+28,16	Dr. med. Marina Hanusch	Herderstraße 8	Halle (Saale)	4935	4760			Mo–Do 9:00–13:00, Mo 15:00–18:00
+0	Susanne Büchel	Herderstraße 7	Halle (Saale)	4934	4760	03452029288		Mo 8:00–13:00; Di 12:30–17:30; Mi 8:00–13:00; Do 8:00–14:00; Fr 8:00–12:00
+0	Dr. med. Christine Kersten	Herderstraße 7	Halle (Saale)	4934	4761	03452029288		Mo, Fr 8:00–12:00; Di 13:30–17:30; Mi 8:00–11:00; Do 9:00–14:00
+1	Thomas Tamme	Ludwig-Wucherer-Straße 5	Halle (Saale)	4905	4761	0345 97721288	www.mein-zahnarzt-in-halle.de	Mo, Do 9:00–18:00; Di 9:00–16:00; Mi, Fr 8:00–12:00
+28	Anja Lippert-Orwatsch	Herderstraße 10	Halle (Saale)	4937	4761	03451228579		Nach Vereinbarung
+72	Zweigbibliothek Steintor-Campus	Emil-Abderhalden-Straße 25	Halle (Saale)	4898	4762	0345 5522031	bibliothek.uni-halle.de/zweigbib/ha18/	Mo–Sa 8:00–24:00; So 14:00–24:00
+34,33	Kundalini Yogazentrum	Humboldtstraße 14	Halle (Saale)	4943	4764		www.yogazentrum-halle.de/kurse.html	Wechselnde Kurse
+16,15	Gabriele Schäfer	Ludwig-Wucherer-Straße 80	Halle (Saale)	4906	4766			Nach Vereinbarung
+16	Annegret Brauer	Ludwig-Wucherer-Straße 80	Halle (Saale)	4905	4767	03455125129		Mo, Do, Fr 8:00–12:00, Mo, Do 13:00–16:00, Di 10:00–12:00, 13:00–17:00
+24	Interdisziplinäres Therapiezentrum Paulusviertel			4933	4767	0345 6787233		Mo–So 8:00–18:00
+72	Zweigbibliothek Anatomie und Zellbiologie	Große Steinstraße 52	Halle (Saale)	4871	4773	0345 5571703		Nach Absprache
+34,33	Lotos Yogaschule Halle			4887	4775	0345 5171036	http://www.yogaschulehalle.de
+24	Physiotherapie am Steintor			4887	4776			Mo–Do 7:00–18:00; Fr 7:00–16:00
+79	Steintor Varieté	Am Steintor 10	Halle (Saale)	4890	4779	0345 2093410	www.steintor-variete.de
+23	Betriebsärztlicher Dienst der MLU Halle-Wittenberg			4850	4780	0345 557 1829	www.betriebsarzt.uni-halle.de
+1	Uta Worms			4914	4783			Mo 13:00–19:00; Di 8:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00
+72	Zweigbibliothek Medizin-Campus	Magdeburger Straße 12	Halle (Saale)	4863	4784	0345 5571250	bibliothek.uni-halle.de/zweigbib/ha6/standort_ha6/	Mo–Fr 8:00–20:00; Sa 10:00–16:00 offen nur über den Haupteingang Magdeburger Str. zu erreichen
+26	Praxis für Ergotherapie	Ludwig-Wucherer-Straße 86	Halle (Saale)	4898	4784	03456857402	www.ergotherapie-halle-herten-ponndorf.de	Mo–Do 8:00–12:00, 13:00–18:00
+24	Praxis für Kinder- und Erwachsenentherapie	Ludwig-Wucherer-Straße 86	Halle (Saale)	4898	4784	03452024225		Mo, Do 8:00–20:00; Di, Mi 8:00–19:00; Fr 8:00–16:00
+28	Dipl.-Psych. Birgit Rose-Bloßfeld	Wielandstraße 2	Halle (Saale)	4942	4785			Termine nach telefonischer Vereinbarung
+31	Smiling Hands			4933	4790			Mo–Fr 10:00–18:00; Sa 10:00–14:00
+0	Stefan Hertwig	Am Steintor 23	Halle (Saale)	4876	4793	0345 2090646		Mo–Do 8:00–12:00, Do 15:00–18:00
+73	Sonate	Am Steintor 23	Halle (Saale)	4876	4794		musikschule-sonate.de
+24	Grit Helten	Am Steintor 23	Halle (Saale)	4876	4794	03455125148
+1	Haarstudio by Prinz	Humboldtstraße 6	Halle (Saale)	4931	4797			Mo–Fr 9:00–19:00; Sa 8:00–12:00
+1	Diana Stosberg	Humboldtstraße 6	Halle (Saale)	4931	4797			Mo–Fr 8:00–12:00, Mo, Di 14:00–18:00, Do 13:00–15:00
+44	Tischtennisplatte Rossplatz			4906	4807
+5	Dr. med. Eva Drunkenmölle	Krukenbergstraße 26	Halle (Saale)	4860	4810	03455170093	drunkenmoelle-haut.de/index.php	Mo, Di, Do 8:00–11:30, Di, Do 13:00–15:00, Mo 14:00–16:45, Mi 8:00–13:00
+1	Sabine Schauer	Krukenbergstraße 26	Halle (Saale)	4861	4812	03455126446	http://www.zahnaerztin-schauer.de
+79	Zirkuszelt			4905	4812
+48	Postsportverein Jahn-Halle			4900	4814		www.ptsv-turnen.de
+1	R. Frehse	Forsterstraße 20	Halle (Saale)	4858	4828	03455170194		Mo–Fr 8:00–12:00, 14:00–18:00
+66	DB Museum Halle (Saale)	Volkmannstraße 39	Halle (Saale)	4891	4861	0345 2397336	dbmuseum.de/halle/	Sa 10:00–16:00
+78	Hühnermanhattan	Hordorfer Straße 4	Halle (Saale)	4912	4863		www.huehnermanhattan.de.tl
+16,28	Universitätsklinik für Psychiatrie und Psychotherapie Halle (Saale)	Julius-Kühn-Straße 7	Halle (Saale)	4917	4890	0345 5573611	www.medizin.uni-halle.de/index.php?id=33
+53	Kegelbahn SG HTB Halle			4850	4986
+67	Seeblick			4967	1877
+44	Kreisplatte			4986	4286
+72	Zweigbibliothek Heide-Süd	Von-Danckelmann-Platz 1	Halle (Saale)	4986	4345	0345 55 22 065	bibliothek.uni-halle.de/zweigbib/ha4/	Mo–Fr 8:00–20:00; Sa 10:00–14:00
+72	Zweigbibliothek Geowissenschaften	Von-Seckendorff-Platz 3-4	Halle (Saale)	4967	4371	0345 5522069	bibliothek.uni-halle.de/zweigbib/ha19/	Mo–Fr 8:00–18:00
+72	Bibliothek des Leibniz-Institut für Pflanzenbiochemie	Weinberg 3	Halle (Saale)	4964	4441	0345 55821621	www.ipb-halle.de/deutsch/bibliothek/bibliothek.htm	Mo–Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00; Sa–So zu
+57	Bootshaus 5			4968	4517
+67	Heinrich-Heine-Felsen (Lehmannsfelsen)			4975	4518
+68	Saalestrand Ziegelwiese			4962	4519
+67	Aussichtspunkt Heinrich - Heine Felsen			4973	4523
+30,25	Körperschmied			4997	4548			Telefonische Terminvereinbarung
+0,10	Dr. med. Felix Höche	Burgstraße 32	Halle (Saale)	4959	4568	0345 5233409	http://www.praxis-hoeche.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+33	clever fit Halle-Mitte	Burgstraße 33	Halle (Saale)	4955	4569	0345 68459190	www.clever-fit.com	Mo–Fr 6:00–23:00; Sa, So 9:00–21:00
+28	Dipl.-Päd. Christiane Seuren			4988	4572			Termine nach Vereinbarung
+78	Volkspark (Galerie der Burg Giebichenstein Kunsthochschule Halle)	Schleifweg 8a	Halle (Saale)	4974	4574
+0	Dr. med. Stephanie Schmidt	Schleifweg 28	Halle (Saale)	4990	4575	03455233849		Mo–Mi, Fr 8:00–12:00, Mo 15:00–17:00, Do 13:00–17:00
+24	Thera π			4999	4580	03451711958	www.elp-halle.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
+39	Sporthalle Burgstraße	Burgstraße 35a	Halle (Saale)	4955	4588
+16	Dipl.-Psycholgin Katja Pangert			4963	4588			Nach telefonischer Vereinbarung
+28	Manuela Cornelius & Friederike Haupt			4962	4588			Nach telefonischer Vereinbarung
+72	Bibliothek des Max-Planck-Institut für ethnologische Forschung	Advokatenweg 36	Halle (Saale)	4968	4595	0345 2927503	www.eth.mpg.de	Mo–Do 9:00–12:00, 13:00–16:00; Fr 9:00–12:00; Sa–So zu
+30	Institut für Kinesologie			4985	4598			Nach Vereinbarung
+1	Zahnzentrum Halle	Lafontainestraße 20	Halle (Saale)	4953	4599	03452909002		Mo–Do 8:00–18:00; Fr 8:00–12:00
+28	Dipl.-Psych. Yvonne Weberling			4971	4613			Termine nach Vereinbarung
+28	M. Sc. Nadine Braumann			4971	4617			Nur nach telefonischer Vereinbarung
+1	Zahnarztpraxis am Landesmuseum	Reichardtstraße 21	Halle (Saale)	4972	4621	0345 47822990	www.zap-landesmuseum.de	Mo, Mi, Fr 8:00–13:00, 14:30–18:00; Di, Do 8:00–13:00; Feiertag zu
+66	Landesmuseum für Vorgeschichte	Richard-Wagner-Straße 9		4983	4624	0345 524730	http://www.lda-lsa.de	Di–Fr 9:00–17:00; Sa–So, Feiertag 10:00–18:00; 24. Dez, 31. Dez zu
+32	Zehn Monde	Reichardtstraße 22	Halle (Saale)	4973	4624	03456824888	www.zehn-monde.de
+0,10	Hausarztpraxis	Richard-Wagner-Straße 44	Halle (Saale)	4994	4627	03455238860	www.hausarztpraxis-giebichenstein.de	Mo–Fr 8:00–11:30, Mo, Do 15:30–18:00
+1	Sascha Glauer	Lafontainestraße 35	Halle (Saale)	4965	4631	03455320072	www.zahnarztpraxis-glauer.de	Mo–Fr 7:30–12:00, Mo, Do 13:00–18:00, Di 13:00–16:00
+45,44				4976	4637
+30	Almute Ahrends	Karl-Liebknecht-Straße 24	Halle (Saale)	4962	4637	03455233287		Mo, Do 8:00–12:00, 14:00–16:00; Di 10:00–12:00, 14:00–18:00; Mi 8:00–14:30
+44				4978	4638
+27	BeoLogo	Böckstraße 1	Halle (Saale)	4969	4642	0345 6820256	www.beologo.de	Termine nach Vereinbarung
+4	Sophia Saile und Juliane Schlemm			4985	4643		kinderarztpraxis-saile.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+28	Praxis für Psychotherapie	Clara-Zetkin-Straße 15	Halle (Saale)	4986	4643	034568240642	www.psychotherapie-feiereis.de	Termine nach telefonischer Vereinbarung
+1	Claudia Schönefeld	Clara-Zetkin-Straße 13	Halle (Saale)	4985	4647	03455126706		Mo, Fr 8:00–12:00, Mo 13:00–18:00, Di–Do 9:00–13:00, Do 14:00–18:00
+30	Naturheilpraxis Anna Postel	Händelstraße 33	Halle (Saale)	4951	4648	0176 85 93 67 00	naturheilpraxisannapostel.de
+0	Dr. Johanna Glüße und Nicole Knauf (Ehemalig Felicia Baum)	Mozartstraße 24	Halle (Saale)	4991	4650			Di, Do–Fr 8:00–12:00; Mo, Mi 8:00–12:00, 14:00–18:00
+33	Körperformen	Reilstraße 32	Halle (Saale)	4957	4655		www.xn--krperformen-rfb.com/studios/ems-training-halle-reileck/
+4	Uta Schaller	Kohlschütterstraße 7	Halle (Saale)	4983	4657	03455250121		Mo–Fr 8:00–12:00, Do 14:00–17:00
+72	Stadtteilbibliothek Nord	Reilstraße 28	Halle (Saale)	4999	4662			Mo, Do 13:00–18:00; Di 11:00–12:00, 13:00–16:00; Fr 10:00–12:00, 13:00–17:00
+0	Dr. med. Paul Adolphi	Reilstraße 134	Halle (Saale)	4953	4666			Di, Mi, Fr 8:00–12:00; Mo 8:00–13:00; Do 14:00–18:00
+1	Holm Rennert	Reilstraße 129	Halle (Saale)	4968	4666		www.za-rennert.de	Mo, Di, Fr 8:00–12:00, Mi, Do 7:30–14:00, Mo 14:00–18:00, Di 14:00–19:00
+16	Dr. med. Susanne Altstadt	Reilstraße 134	Halle (Saale)	4953	4666			Mo 8:00–16:00; Di–Do 9:00–13:00
+3	Friederike Peucker	Reilstraße 129	Halle (Saale)	4969	4667	03455223241		Mo, Di, Do 8:00–12:00, Mi, Fr 7:00–11:00, Di, Do 14:00–17:00
+0	Hecht + Putzbach	Ludwig-Wucherer-Straße 44	Halle (Saale)	4953	4668	03455125108	hecht-putzbach.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–13:00; Mi 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Feiertag zu
+23	Poli Reil	Reilstraße 129a	Halle (Saale)	4968	4672		www.poli-reil.de
+31	Sai Oo	Adolf-von-Harnack-Straße 11	Halle (Saale)	4967	4688		sai-oo-thaimassage.de	Mo–Fr 12:00–22:00, Sa 10:00–22:00; Feiertag zu
+24	Praxis für Physiotherapie	Feuerbachstraße 73	Halle (Saale)	4993	4693	03455321592		Mo, Mi 8:00–17:00; Di, Do 8:00–15:00; Fr 8:00–13:00
+28	Psychotherapie Feiereis	Thomas-Müntzer-Platz 6	Halle (Saale)	4975	4704	0345 68464224	www.psychotherapie-feiereis.de
+44				4954	4719
+67	Hasenberg			4959	4742		www.halle-entdecken.de/sehenswertes/berge/hasenberg-halle-saale.html
+28	Dipl.-Med. D. Pössel	Rathenauplatz 11	Halle (Saale)	4964	4751
+0	Dipl. med. Hubert Cersovsky	Heinrich-Heine-Straße 12	Halle (Saale)	4965	4752
+6	Dagmar Seige	Heinrich-Heine-Straße 12	Halle (Saale)	4965	4753
+6	Institut für Augenheilkunde	Rathenauplatz 12	Halle (Saale)	4962	4753	0345 5216280	www.augenheilkunde.de	Mo–Fr 9:00–12:00, Di, Do 14:00–17:00
+1	Dipl. Stom. Christian Horn	Heinrich-Heine-Straße 12	Halle (Saale)	4964	4753
+44				4958	4784
+83	Vereinshaus des „KGV Erholung 1920 e.V.“	Steffensstraße 18b	Halle (Saale)	4976	4797

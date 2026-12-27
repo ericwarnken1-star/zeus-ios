@@ -1,0 +1,15 @@
+37	Strandsauna Listland			141	3708		www.strandsauna.info
+67	Aussichtsdüne			246	4159
+40	Alte Schwimmhalle List			183	4247
+38	Lister Dartclub			174	4259
+1	Bianca Maus	Listlandstraße 25	List auf Sylt	153	4286	04651 870511	zahnaerzte-sylt.de
+0	Felix Tragatschnig	Am Brünk 1	List auf Sylt	217	4289	04651 870350
+66	Wattlabor			197	4385
+66	Erlebniszentrum Naturgewalten Sylt	Hafenstraße 37	List auf Sylt	194	4385	04651 836190	www.naturgewalten-sylt.de	Mo–So, Feiertag 10:00–18:00
+67	Königshafen			338	4108
+67	Weststrand			366	3851
+67	Ellenbogenberg			377	3875
+38,57	Camp One	Ellenbogen 33g	List auf Sylt	491	4287	04651 43375	campone-sylt.de	Mai–Okt Sonnenaufgang–Sonnenuntergang offen
+57	CampOne Sylt			493	4348		campone-sylt.de
+67	Ellenbogenspitze			459	4640
+67	Der nördlichste Punkt von Deutschland			587	4190

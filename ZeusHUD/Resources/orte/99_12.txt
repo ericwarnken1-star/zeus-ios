@@ -1,0 +1,80 @@
+56	Reiterhof am Bärenfels			12	4980
+39	Club Nautique du Luxembourg			213	3588		http://www.cnlwaterski.lu
+33	Happy Fit	Moselaue 2	Perl	159	3726
+66	Saarländisches Brennereimuseum	Lindenstraße 11	Perl	197	4200	06866 556	http://www.xn--saarlndisches-brennereimuseum-4pc.de
+66	Römisches Mosaik	Römerstraße 11	Perl	291	3847
+66	Westwallmuseum Sinz			355	4322		http://www.westwallmuseen-saar-mosel.eu/index.php?option=com_content&view=article&id=62&Itemid=80
+66	Bulldog- und Landmaschinenmuseum	Thornerstraße 7a	Palzem	515	4032
+86	Bürgerhaus Palzem	Römerstraße 5	Palzem	654	3740			Muss angemietet werden.
+67	Aussichtspavillon			835	3825
+23	Dr. Baumgarten			1052	4221
+45				1132	4229
+26	ergobombus	Fischer Wild 7	Nittel	1343	4449		http://ergobombus.de
+67	Hochwald-Hostebergblick			1268	4911
+27	Annette Löw			1351	4433		http://www.logopaedie-nittel.de	Termine nur nach Vereinbarung
+67	Kolmet			1433	4932
+67	Moorblick			1394	4960
+39	Watersports			1460	4344
+86	Bürgerhaus	Wiesenstraße 9	Nittel	1517	4426
+44				1515	4431
+0	Tilmann Unger	Gartenweg 10	Nittel	1524	4432	06584 824	www.hausarztpraxis-nittel.de
+1	Frank Wels			1541	4452		www.zahnarzt-nittel-mosel.de	Termine nach Vereinbarung. Di und Do Abendsprechstunde
+86	Bürgerhaus Onsdorf	Oberste Waasen 15	Onsdorf	1460	4870
+86	Bürgerhaus Wellen	Im Bungert 1	Wellen	1683	4337
+33	Fitness World Wellen	Josef-Schnuch-Straße 25	Wellen	1710	4403		http://www.fitness-world-wellen.de	Mo–Fr 9:00–21:00; Sa, So 9:00–14:00; Feiertag zu
+45				1706	4456
+38,41	TuS TKDZ Wellen	Am Sportplatz 2a	Wellen	1742	4537		http://www.tus-wellen.de
+33	Bodygym Temmels	Moselstraße 47	Temmels	1886	4584
+86	Bürgerhaus Temmels	Moselstraße 8	Temmels	1905	4604		www.temmels.de/buergerhaus.php
+52				1917	4630
+24	Praxis Lüdecke & Hein	Kirchstraße 9C	Temmels	1909	4647		physio-temmels.de
+39	Turnhalle			2228	4982
+45				2226	4984
+44				3119	4314
+46				3117	4318
+44				3147	4977
+39	Flugplatz Ernzen			3284	4348	06525 7453	www.ul-ernzen.de
+0	Praxis Dr. med. Doru Protopopescu und Valentina Fritzler	Auf Zweikreuz 2	Irrel	3318	4502	06525 93390		Mo 7:30–14:30; Di 7:30–14:00, 18:00–20:00; Mi 7:30–12:00; Do 7:30–14:00, 18:00–20:00; Fr 7:30–13:30
+40	Schwimmbad Camping Altschmiede			3417	3366	06526 375	www.camping-altschmiede.de	Mai–Aug Mo–So, Feiertag 8:00–20:00
+57	Kanuverleih Camping Altschmiede	Altschmiede 1	Bollendorf	3411	3375	06526 375	www.camping-altschmiede.de/kanuverleih/
+65	Dinosaurierpark Teufelsschlucht			3441	4364	06525 9339344	www.dinopark-teufelsschlucht.de	10:00–18:00
+80	Dinokino			3441	4369
+39	Judohalle			3409	4500
+67	Lingelslay			3548	3408
+46				3509	3486
+40	Freibad Bollendorf			3513	3500		www.bollendorf.de/freibad-bollendorf
+46				3517	3568
+24		Neuerburger Straße 10b	Bollendorf	3519	3573	06526 927892
+52				3512	3607
+67	Teufelsloch			3462	3794
+66	Naturparkzentrum Teufelsschlucht			3469	4351
+66	Westwall Museum Katzenkopf			3516	4536		www.westwallmuseum-irrel.de
+26,4,15,8	Praxis für Ergotherapie Simonis	Prümzurlayer Straße 5	Irrel	3466	4554	06525 934581	ergotherapie-simonis.de
+24	Physiotherapie Herbert Grün	Talstraße 1	Irrel	3469	4577	06525 93093
+33	eVital Fitness- & Gesundheitsstudio			3468	4581	06525 934433	www.evital-irrel.de	Mo–Fr 8:30–13:00, 15:00–22:00; Sa 10:00–16:00; So 10:00–14:00
+67	Kreuzlay			3649	3457
+36	Waldsportplatz			3585	3650
+67	Fahnenstange			3581	3650
+50	Bolzplatz & Minirampe Prümzurlay			3644	4365
+67	Sonnenlei			3654	3632
+41	Sportplatz Ferschweiler			3729	4018
+67	Prümtal Blick			3666	4437
+56	Barbara Quarter Horses	Schwarzenbruch 6	Kruchten	3858	3390
+52				3889	4643
+56	HD Stables Reithalle	Brückenstraße 2	Alsdorf	3888	4661	+352621199608
+34,33	Raum für Begegnung und Stille	Hauptstraße 23	Alsdorf	3899	4671	06568 9694228	www.raumfuerbegegnungundstille.de
+27	Sabine Ringelstein			4245	2581
+40	Freibad Körperich			4211	2619		koerperich.org/freibad/
+66	Ofenmuseum			4314	3002			1. Nov–Ostern Nach Vereinbarung; Ostern–31. Okt Mi–So 14:00–18:00
+52	Anemareiplaatz			4420	3971
+3,0	Ärztehaus	Frenkinger Platz 1	Bettingen	4419	3992			Mo–Fr 8:00–18:00
+33	VFA Bettingen 1990 e.V.			4419	3993
+86	Jugendheim	Maximinstraße 9a	Bettingen	4412	4005
+87	TC Bettingen	Prümtalstraße 19A	Bettingen	4396	4027
+38	SG Bettingen	Prümtalstraße 19B	Bettingen	4376	4049
+38	Sportheim SC Geichlingen	Auf der Rell 5A	Geichlingen	4538	2545
+40	Freibad Oberweis			4584	4248		www.pruemtal.de/schwimmbad
+36				4741	1892
+55	Golfclub Südeifel			4799	3767		golfclub-suedeifel.de
+63	Flugplatz Oberweis			4828	4169
+55	Golf Resort Bitburger Land			4994	4648

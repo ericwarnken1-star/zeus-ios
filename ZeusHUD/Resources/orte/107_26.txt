@@ -1,0 +1,317 @@
+1	Blohm	Warener Straße 14	Penzlin	41	829	03962 210304
+66	Voß Haus	Turmstraße 35	Penzlin	47	892		vosshaus-penzlin.de
+72	Bibliothek Penzlin	Turmstraße 36	Penzlin	45	892	03962 210515	www.amt-penzliner-land.de/B%c3%bcrgerinfo/Bibliothek	Mo, Di 9:00–12:00, 13:00–17:00; Do 9:00–12:00, 13:00–17:30
+44				36	941
+46				33	943
+39	Fichtenring Burg Stargard	Papiermühlenweg 9f	Burg Stargard	36	3079	015902421759	www.mc-fichtenring.de
+0	Döring	Puchower Chaussee 2	Penzlin	72	796	03962 210317
+0	Kasper	Puchower Chaussee 2	Penzlin	71	797	039928 872700
+24	Müritz Physio	Bahnhofstraße 4	Penzlin	53	833	03962 2217211
+33	Simple fit	Große Straße 58	Penzlin	51	861	017682349729	www.simplefit-penzlin.de	Immer offen
+45				63	862
+0,10	Schwandner	Große Straße 15	Penzlin	55	873	03963 210229
+66	Kulturhistorisches Museum für Alltagsmagie und Hexenverfolgungen	Alte Burg 1	Penzlin	69	887	03962 210494	http://alte-burg.amt-penzliner-land.de
+78	Neue Burg	Wilhelm-Scharff-Allee 6	Penzlin	76	893	03962 257902	www.amt-penzliner-land.de/Verwaltung/Adressen/Neue-Burg-Penzlin.php?ModID=9&FID=2225.33.1
+44				149	2067
+46				149	2069
+46				99	2842
+46				180	1282
+44				237	2518
+45				239	2520
+1	Christian Schneider			234	2563			Mo, Mi 8:00–13:00, 14:00–18:00; Di, Fr 8:00–13:00; Do 8:00–12:00, 13:00–16:00
+0	Völker	Ulmenring 45	Neubrandenburg	220	2582	0395 3696010	www.akupunkturpraxis-nb.de
+0,8		Platanenstraße 10	Neubrandenburg	247	2583
+3	Hünniger	Begonienstraße 4	Neubrandenburg	213	2658	0395 3680295	www.frauenaerztin-huenniger.de
+23	Lengle und Kuvikova	Begonienstraße 2	Neubrandenburg	208	2665			Mo–Fr 8:00–13:00; Di, Do 14:30–18:00; Sa, Feiertag zu
+40,68	FKK-Strand Buchort			338	2205			Immer offen
+67	Aussichtsturm Behmshöhe			280	2434
+58	Tauchspot Augustabad am FKK Strand			321	2452
+40,68	FKK Strand am Augustabad			323	2457
+54	Mini-Golf			319	2470			Mo–So 11:00–18:00
+45				324	2470
+46	Beachvolleyballplatz am Augustabad			323	2471
+58	Tauchschule Flossenträger			322	2480
+40,68	Augustabad			339	2505
+53	Ernst-Grube-Kegelbahn	Am Augustabad 13	Neubrandenburg	327	2514	01729014946	www.neubrandenburger-keglerverein.de
+35,33	Takeda-Kampfsportzentrum	Am Augustabad 11	Neubrandenburg	329	2518	015120578338	takeda-nb.de
+23	Dr.med. M. und C. Druse	Kirschenallee 51	Neubrandenburg	300	2609	0395 368 5149
+45				362	1434
+46				434	1671
+45				434	1674
+68	Hundestrand			354	2532			Immer offen
+57	SV Motor Süd	Lindenstraße 6a	Neubrandenburg	360	2544		www.motorsued.de/?p=abteilung_kanu
+58,68	Tauchspot Wassersportzentrum An der Mole			378	2549
+57	Bootsverleih			387	2549
+39	Tollensesee Angler e.V.	Augustastraße 1a	Neubrandenburg	371	2552		tollenseseeangler.de
+58	Pharma Tauchklub Neubrandenburg e.V.			380	2560
+54	Neon Minigolf	Nonnenhofer Straße 40	Neubrandenburg	395	2592	0800 1703300	www.baltic-adventures.de/neon-minigolf/
+70,62	Baltic Adventures	Nonnenhofer Straße 40	Neubrandenburg	395	2592	0800 1703300	www.baltic-adventures.de/spiel-auswahl/nb/escape_room/
+73	Kon.Centus Musikschule Haus am See	Baumhaselstraße 10-12	Neubrandenburg	353	2594	0395 57 087 4820	kon-centus.de
+53	Bowlingcenter Strike	Lindenstraße 57		372	2596	0395 368 23 36	http://strike-nb.de
+44				405	2657
+72	INITIATIVE ROSA-LILA			438	2663
+62	Kinder-Elektrokartbahn			439	2850			Di–Fr 14:00–17:30; Sa, Feiertag 11:00–17:30
+44				436	2856
+45				433	2857
+51	Mountainbikepark			354	2993		dirtforce.de
+46				355	3944
+39	Wilson Sportclub	Am Bahndamm 5	Wulkenzin	489	1716	0395 56839770	www.tennishalle-wulkenzin.de	Mo–Sa 10:00–23:00; So 10:00–20:00
+50	Skatespot			506	2130
+45				501	2133
+45				503	2235
+1	Iris Freytag	Ludwig-van-Beethoven-Ring 13	Neubrandenburg	525	2242			Mo 8:00–16:00; Di 12:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–16:00
+33	fit+	Ludwig-van-Beethoven-Ring 6	Neubrandenburg	533	2246		neubrandenburg.fitplus-club.de	Immer offen
+67	Belvedere			476	2358
+86	Alternatives Jugendzentrum Neubrandenburg			484	2366		www.ajz-nb.de
+68	Hundestrand			478	2379
+46	Beachvolleyballplatz am Brodaer Strand			483	2380
+44				500	2418
+40,68	Brodaer Strand			498	2427
+44				501	2459
+45				503	2461
+57	Boots- / Fahrradverleih und Freizeittreff "Winter"	Parkstraße 15	Neubrandenburg	495	2470	01739279731	bootsverleih-winter.beepworld.de
+39	Webasto-Arena	Binsenwerder 2	Neubrandenburg	537	2480
+52				465	2517
+51	wildride			504	2522			Immer offen
+64	Tierhof			521	2524		http://regenbogen-nb.de
+36				475	2537
+39	Jahnsportforum	Parkstraße 1	Neubrandenburg	497	2563
+41	neu.sw-Stadion			483	2567
+36				510	2571			Immer offen
+45				509	2573
+37	Sauna im Jahnsportforum	Parkstraße 1	Neubrandenburg	492	2573		www.vznb.de/veranstaltungshaeuser/jahnsportforum/sauna-im-jahnsportforum.html
+30	SR Peters	4.Ringstraße 38	Neubrandenburg	542	2619	0395 37939747	www.sr-peters.de
+24	Kücholl	Neustrelitzer Straße 20	Neubrandenburg	510	2628	0395 5823113
+78	Marstall	Behmenstraße 16	Neubrandenburg	543	2633		im-marstall.de
+36				502	2653
+40	neu.sw Schwimmhalle	Neustrelitzer Straße 5c	Neubrandenburg	504	2662	0395 3500240	www.neu-sw.de/schwimmhalle
+66	Brigitte-Reimann-Literaturhaus			535	2666	0395 571918 0	www.literaturzentrum-nb.de/018.html	Di 10:00–12:00, 13:00–18:00, Mi 10:00–12:00, 13:00–16:00; 1. Sa im Monat 10:00–16:00
+24	Sawicka	Am Kaufhof Süd	Neubrandenburg	472	2667	0395 36966077		Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+45				520	2680
+1	Thederahn	Ziegelbergstraße 5a	Neubrandenburg	550	2693	0395 5826565	http://zahnarztpraxis-thederahn.de	Mo–Do 7:30–12:00; Fr 8:00–11:00; Di, Do 14:00–18:00
+77	Volkshochschule MSE	Bienenweg 1	Neubrandenburg	545	2716	0395 35172001	www.vhs-mse.de
+0	Kayser	Wilhelm-Külz-Straße 40	Neubrandenburg	506	2726
+19,8	Geßner	Wilhelm-Külz-Straße 40	Neubrandenburg	505	2726
+10,12	Schikora	Wilhelm-Külz-Straße 20	Neubrandenburg	541	2726	0395 77748581	www.dr-schikora.de	Di, Mi, Fr 8:00–12:00; Mo 7:30–12:00, 14:00–16:00; Do 8:00–12:00, 14:30–16:30
+10,13	Trabandt	Wilhelm-Külz-Straße 20	Neubrandenburg	541	2726	0395 4226031	www.gastroenterologie-neubrandenburg.de	Mo, Mi 8:00–17:00; Di 8:00–14:00; Do 8:00–12:00; Fr 8:00–10:00
+28,16	Bibergeil	Wilhelm-Külz-Straße 20	Neubrandenburg	540	2726	0395 56306956		Nur nach Vereinbarung
+39	Sporthalle Ost I	Kopernikusstraße 2a	Neubrandenburg	507	2930
+23	Ärztehaus-Ost	Juri-Gagarin-Ring 22	Neubrandenburg	529	2930
+33	Basic-Fit			541	2942		www.basic-fit.com	Mo–Fr 6:00–22:30; Sa–So 9:00–19:00
+22	Dietrich-Bonhoeffer-Klinikum	Salvador-Allende-Straße 30	Neubrandenburg	456	2943		dbknb.de/standorte/neubrandenburg
+39	Sportpark Otto			516	2954		sportpark-otto.de
+1	Voigtländer	Robert-Koch-Straße 11	Neubrandenburg	480	2969	0395 7072938	zahn-schlaf-medizin.de	Mo 7:00–12:00, 13:00–16:00; Di 9:30–12:00, 14:00–18:00; Mi 8:00–13:00; Do 13:00–19:00
+24	Praxis für Physiotherapie	Humboldtstraße 65	Neubrandenburg	547	3004			Mo–Do 9:00–12:00; Mo–Do 12:30–18:00; Fr 8:00–13:00
+23	Medizinisches Versorgungszentrum Mitte Aussenstelle Ost	Petrosawodsker Straße 71	Neubrandenburg	525	3042		dbknb.de/pol/mvz-standorte/petrosawodsker-strasse	Mo–Fr 8:00–12:00; Mo, Do 15:00–17:00; Di 14:00–17:00
+50				512	3054
+62	Speedykart-Kartbahn			455	3208		www.racingo.de/kartbahnen/de/kartbahn-neubrandenburg	Mo–Di zu; Mi–So 11:00–18:00
+79	Theater mit Puppen			552	1405
+45				646	2089
+44				647	2091
+56	Reitplatz			614	2168
+67	Aussichtsplattform			580	2272
+45				556	2329
+44				565	2455
+45				554	2456
+33	Alpha Fitness	Brinkstraße 15	Neubrandenburg	596	2467	0395 5826037	http://www.alpha-fitness.de	Mo–Fr 8:00–22:00, Sa 8:00–16:00; Feiertag zu
+72	Hochschulbibliothek			555	2479	0395 5693 1510	www.hs-nb.de/bibliothek/	Mo–Fr 9:00–19:00; Sa 9:00–16:00
+1	Dr. Kathrin Rößner	Brodaer Straße 11	Neubrandenburg	556	2480	03955666832
+16,28	Neuhaus	Bachstraße 7	Neubrandenburg	589	2481	0395 5668830		Nach Vereinbarung
+4	Bahle	Torfsteg 11	Neubrandenburg	566	2497
+1	Kerschke	Torfsteg 11	Neubrandenburg	569	2500	0395 5441771
+39	SCN - Sportclub Neubrandenburg e.V.	2.Werderstraße 5	Neubrandenburg	553	2520	0395 5665660	www.sc-neubrandenburg.de
+1	Norbert Zahn			587	2523	0395 5442702	http://www.zahn-neubrandenburg.de	Mo–Di 7:00–11:00, 15:00–17:00; Mi, Fr 7:00–11:00; Do 10:00–17:00
+34	Yogastudio Solveig Atzl			574	2532
+1	Slatnow	Friedrich-Engels-Ring 35	Neubrandenburg	565	2534	0395 4691215	www.slatnow.de
+66	Museum Stadtgeschichte	Jahnstraße 3a	Neubrandenburg	571	2535		www.museum-neubrandenburg.de	Di–So 10:00–17:00; Mo zu
+1	Kerstin Gettel			614	2544	0395 5443789		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–11:00
+66	Treptower-Tor-Turm	Treptower Straße 38	Neubrandenburg	570	2550			Nach Voranmeldung
+66	Das wahrscheinlich kleinste Versicherungs-Museum der Welt	3.Ringstraße 25	Neubrandenburg	567	2551		www.mecklenburgische.de/versicherungsmuseum
+24	Träger	2.Ringstraße 22	Neubrandenburg	580	2553	0395 56307223	www.gesundheitszentrum-traeger.de	Mo–Do 7:00–19:00, Fr 7:00–16:00; Sa, Feiertag zu
+23	Hartmut Raguß			612	2554			Mo, Mi, Fr 8:00–11:30; Di, Do 8:00–11:30, 15:00–17:30
+23	Wolf-Diethard Pietruschka			612	2555			Di 8:30–12:30, 14:30–17:00; Fr 8:30–12:30
+23	Karin Böhm			612	2556			Mo 9:00–12:30, 14:30–17:30; Do, Fr 9:00–12:30
+66	Kunstsammlung Neubrandenburg	Große Wollweberstraße 24	Neubrandenburg	555	2563	0395 5551290	www.kunstsammlung-neubrandenburg.de	Mi–So 10:00–17:00; Mo, Di zu
+87	Soziokulturelles Bildungszentrum Neubrandenburg e.V.	2.Ringstraße 18	Neubrandenburg	589	2564	0395 5706453	www.skbz-nb.de
+23	Ärztehaus		Neubrandenburg	558	2585
+38	Polizeisportverein 90 Neubrandenburg e.V.	2.Ringstraße 206	Neubrandenburg	597	2589
+24	M. Hapke			650	2597			Mo–Do 7:00–18:00; Fr 7:00–13:00
+78	HKB - Haus der Kultur und Bildung	Marktplatz 1	Neubrandenburg	581	2602
+79	Konzertkirche Neubrandenburg			557	2604		www.konzertkirche-nb.de
+72	Regionalbibliothek Neubrandenburg	Marktplatz 1	Neubrandenburg	579	2608	0395 5551355	www.bibliothek-nb.de	Mo, Mi 13:00–18:00; Di, Do, Fr 10:00–18:00; Sa 10:00–14:00; Feiertag zu
+66	Regionalmuseum im Franziskanerkloster	Stargarder Straße	Neubrandenburg	600	2610	0395 5551270	www.museum-neubrandenburg.de	Mi–So 10:00–17:00; Mo–Di zu
+79	Gesellschaft der Liebhaber des Theaters e.V.	Poststraße 4	Neubrandenburg	596	2622	0395 7074041	http://www.gltev.de
+24		Wartlaustraße 6	Neubrandenburg	575	2633
+79	Schauspielhaus Neubrandenburg	Pfaffenstraße 22	Neubrandenburg	551	2633		tog.de
+81	Entität e.V.			600	2633	0395 57188351	entitaet.org
+1	Eichstädt und Schwermer	Wartlaustraße 1	Neubrandenburg	578	2635
+28	Lüth	Turmstraße 15	Neubrandenburg	573	2641	0395 57069167	http://www.psychotherapie-sucha.de	Nur nach vorheriger Terminvereinbarung
+28	Schreiber	Turmstraße 15	Neubrandenburg	573	2642	0395 45423225		Nur nach vorheriger Terminvereinbarung
+45				566	2642
+24,25	Dee	Neutorstraße 22	Neubrandenburg	561	2642	0395 55844373	www.dee-physio.de
+28	Sucha	Turmstraße 19	Neubrandenburg	573	2646	0395 57072578	http://www.psychotherapie-sucha.de	Nur nach vorheriger Terminvereinbarung
+1	Schneider	Neutorstraße 19	Neubrandenburg	563	2652	0395 4225665
+1,2,19	Wohlrab	Friedrich-Engels-Ring 2	Neubrandenburg	602	2654	0395 5441794	praxis-wohlrab.de
+15,16	Dreßler und Zinapold	Neutorstraße 21	Neubrandenburg	563	2656	0395 7612020
+87	Regenbogen e.V.	Am Pferdemarkt 1	Neubrandenburg	597	2662		http://regenbogen-nb.de
+24	Marina Friedrich			649	2664	0395 4229566		Mo–Fr 7:00–12:00, 12:30–19:00
+24	Elithera	Ziegelbergstraße 1	Neubrandenburg	553	2676	0395 570833281	www.elithera.de/sport-therapiezentrum-neubrandenburg/	Mo–Do 8:00–18:00; Fr 7:00–17:00; Sa, So, Feiertag zu
+80	Cinestar Neubrandenburg	Friedrich-Engels-Ring 55	Neubrandenburg	580	2677		www.cinestar.de/kino-neubrandenburg	Öffnet täglich 30 Minuten vor Start des ersten Filmes.
+1	Frey	Ziegelbergstraße 1a	Neubrandenburg	554	2678	0395 5666110		Mo–Di 7:30–12:00, 15:00–18:00, Mi, Fr 7:30–12:00, Do 7:30–12:00, 13:00–16:00; Sa, Feiertag zu
+0	Twal	Friedrich-Engels-Ring 52	Neubrandenburg	560	2678	0395 3682217
+24	Träger	Friedrich-Engels-Ring 52	Neubrandenburg	560	2678	0395 56307223	www.gesundheitszentrum-traeger.de
+33	Golden Gym	Friedrich-Engels-Ring 55	Neubrandenburg	582	2685		www.golden-gym.eu	Mo–Fr 8:00–22:00; Sa, Feiertag 8:00–17:00
+80	Kino Latücht und Medienwerkstatt	Große Krauthöferstraße 16	Neubrandenburg	585	2693	0395 56389026	www.latuecht.de
+25	Wegwerth	Ihlenfelder Straße 5	Neubrandenburg	632	2697	0395 4691730
+30	Berbig	Ihlenfelder Straße 5	Neubrandenburg	633	2697	0395 37938848	der-heilpraktiker-mv.de
+20,10	Bartsch	Ihlenfelder Straße 5	Neubrandenburg	632	2698	0395 43093693	www.gemeinschaftspraxis-bartsch.de
+23	Dipl.-Med. Kerstin Nonnenmacher			634	2706
+1,2	Schultz	Gebrüder-Boll-Straße 1D	Neubrandenburg	578	2709	0395 5445868
+1	Bülow	Ziegelbergstraße 7	Neubrandenburg	552	2710	0395 5666401	zahnarzt-buelow.de
+23	Dr. Putlitz/ Dr. Braun			567	2710
+28,16	Schmücker	Ziegelbergstraße 7a	Neubrandenburg	552	2711	0395 37999304	kinderpsychotherapie-neubrandenburg.de
+7	HNO Arzt			566	2712
+23	Ärztehaus	Katharinenstraße 11	Neubrandenburg	567	2713
+1	Kerstin Schmidt			646	2720
+39	Attitude Sports	Beseritzer Straße 13	Neubrandenburg	618	2723		www.attitudesports.de
+1	Kubetschek			560	2727	0395 5 44 23 32
+32	Hebammenhaus "Roter Mond"			641	2727
+45				576	2728
+24	Physiotherapie am Wolfswinkel	Wolfswinkelstraße 9	Neubrandenburg	641	2739	0395 4226748	http://www.physiotherapie-wolfswinkel.de
+33	Strong Vision	Woldegker Straße 27	Neubrandenburg	586	2745
+38	Sportgemeinschaft fit und gesund e.V.	Woldegker Straße 27	Neubrandenburg	588	2747
+73	Löffler	Woldegker Straße 27	Neubrandenburg	588	2750	0395 45424231
+24	Physiotherapie Riechert			560	2753
+38	Polizeisportverein 90 Neubrandenburg e.V.	Katharinenstraße 60b	Neubrandenburg	564	2787		www.psv90-neubrandenburg.de/seite/569143/gesch%C3%A4ftsstelle.html
+36				568	2793
+24	Physiotherapie Anja Schlottmann			647	2808			Mo–Do 7:00–18:00; Fr 7:00–13:30
+75	Tanzclub Tollensetal	Warliner Straße 6	Neubrandenburg	645	2890	01736882648	tanzclub-tollensetal.de
+53	Scala	An der Hochstraße 4	Neubrandenburg	583	2910		scala-bowling.de
+45				552	3040
+44				583	3249
+36				688	2522
+51,50				691	2523
+50	Skatespot			706	2533			Immer offen
+46				739	2561
+44				696	2562
+24	Michalea Hapke			672	2564
+45				696	2565
+44				723	2573
+45				682	2578
+39	Wasserskiseilbahn	Reitbahnweg 90	Neubrandenburg	739	2586	0395 4216161	www.wasserski-seilbahn.de
+45				706	2593
+39	Sporthalle Traberallee			686	2594
+29	Ch. Räth			670	2600
+44				681	2602
+1	Susanna Quitenski			653	2603	0395 4226677	www.zahnarztpraxis-quitenski.de	Mo 7:00–15:00; Di, Mi, Fr 7:00–12:00; Di 15:00–19:00; Do 7:00–16:00
+1	Heike Kuhl	Fasanenstraße 29	Neubrandenburg	673	2605	03954225538		Mo 7:30–12:00, 14:00–18:00; Di 7:30–13:00; Mi 7:30–12:00, 14:00–18:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–13:00
+6	Câmpean und Walha	Kranichstraße 36B	Neubrandenburg	657	2610	0395 4228591
+0,10	Kirchhof	Kranichstraße 36a	Neubrandenburg	657	2615	0395 4221977
+40,68	Reitbahnsee Strand			737	2623
+1	Gerhard Kersten			674	2624	03954691762		Mo 7:30–12:00, 14:00–18:00
+46				744	2627
+86	Arche N	Reitbahnweg 38	Neubrandenburg	739	2630	0395 5706453	www.skbz-nb.de/arche-n.html
+45				736	2632
+4	Anika Meinicke			691	2652
+1	Zahnkultur	An der Hürde 7	Neubrandenburg	698	2655	0395 4223932	zahnkultur-nb.de	Mo 8:30–11:30, 13:00–18:00; Di, Do 8:00–13:30; Mi 8:00–11:30, 13:00–17:00; Fr 8:00–11:30
+23	Carmen Lammich			694	2677	03954223822
+23	MEDICLIN - Tagesklinik für Kinder und Jugendliche	Atelierstraße 5-7	Neubrandenburg	745	2721		www.pestalozzi.schulen-nb.de/wpafznb/?page_id=287
+6	Augenarztpraxis Karsta Rehfeldt	Karlshagener Straße 7	Neubrandenburg	687	2721
+45				735	2722
+39	Hundesport Neubrandenburg e.V.			717	2735	01731850164	www.hundesport-nb.de
+50	Skatespot			671	2848
+41	Kreisfußballverband			657	2861	0395 4506660	kfv-m-sp.de	Di 16:30–18:00; Mi–Mo zu
+33	Maxx Gym	Warliner Straße 4	Neubrandenburg	653	2863	0395 5630760	maxxgym-nb.de	Mo–Fr 7:00–22:00; Sa–So 8:00–18:00; Feiertag 10:00–16:00
+75	Tanzstudio Hinrich	Ihlenfelder Straße 119	Neubrandenburg	747	2903	015115728384	www.tanzstudio-hinrich.de
+60	Schießsportanlage Burgholz			710	3058		www.sv-vier-tore.de
+39	Motorsportanlage Warlin			655	3894
+67	Sedanberg			827	558
+67	Seeberg			790	658
+56	Reiterhof Hoffschildt	Mühlenstraße 11	Zirzow	792	1934		www.reiterhof-und-pension-hoffschildt.de
+46				829	1977
+50,51	Skate- und Mehrsporthalle	Gerstenstraße 2	Neubrandenburg	800	2655		www.rollkollektiv4tore.de/skate-bmx-halle/
+45				804	2886
+24	Mentzel	Ihlenfelder Straße 133	Neubrandenburg	764	2908	0395 37937758	physioteam-mentzel.de	Mo–Fr 7:00–21:00; Sa, Feiertag zu
+78	Kulturscheune Buchholz			934	487
+67	Mörderberg			863	2238
+66	Interessenverein Luftfahrt Neuenkirchen	Am Gutshaus 17	Neuenkirchen	960	3703	0171 6824701	www.ivln.de	Apr–Okt Mi 18:00–20:00; nach telefonischer oder schriftlicher Vereinbarung
+78	Speicher	Hofstraße 3	Woggersin	1081	2295	0395 5639231	http://www.speicher-woggersin.de
+46				1077	2329
+23	Thomas Hanff	Otto-Lilienthal-Straße 3	Trollenhagen	1075	2893
+1	Marita Gune			1166	3313
+23	Andrea Just	Gartenstraße 31	Neverin	1182	3362
+45				1203	3407
+29	Gehwohl Fußpflege			1278	327
+23	Ulrike Rosch			1287	361
+1	Cornelia Ahlgrimm			1289	364	039602 20225
+23	Dipl. - med. Sylvia Hoth			1278	378
+45				1321	379
+67	Römerturm			1548	613
+46				1518	931
+46				1488	2315
+39	UL-Flugplatz Roggenhagen			1708	3995
+57	Treptower Eisvogel			1921	2549
+60	Schießsportanlage Grischow			1927	3355
+41,48	Sportplatz			2037	2483
+44				2006	2510
+46				2007	2511
+22	Dietrich-Bonhoeffer-Klinikum Altentreptow	Klosterberg 1a	Altentreptow	1966	2524		dbknb.de/altentreptow
+39	Mehrzweckhalle Altentreptow	Klosterberg 2	Altentreptow	1993	2541
+46				2125	2901
+46				2236	367
+44				2234	368
+23	Margitta Bergmann			2253	1441
+41,46	Fritz-Reuter-Sportpark			2306	3714
+38	SV Siedenbollentin	Schulstraße 21	Siedenbollentin	2299	3743		www.svsiedenbollentin.de
+1	Gesine Stöhlmacher			2322	3813
+23	Karin Schembra			2335	3826
+44				2401	183
+1	Christoph Jeromin	Am Landambulatorium 1	Burow	2749	2678
+0	Dumke und Thielke	Am Grünen Tor 3	Burow	2741	2721	03965 257580
+0	Baumann	Am Grünen Tor 1	Burow	2741	2727	03965 257574	http://arztpraxisbaumann.de
+67	Burg Klempenow			2906	3115
+57	Kanustation Klempenow	Klempenow 15	Bartow	2909	3124		www.kanustation-klempenow.m-vp.de
+67	Aussichtsturm Vorwerker Schweiz			3869	56
+56	Gestüt Schloss Cartlow			3927	2693		www.gestuet-cartlow.de
+40	Bad am Peenetal			3869	4655			Mo–Di 11:00–21:00, Fr 11:00–22:00; Sa 10:00–22:00; So 10:00–21:00
+22	Kreiskrankenhaus Demmin	Wollweberstraße 21	Demmin	4020	416		www.kkh-demmin.de
+23	Ärztehaus			4023	424
+33	Fitnessworld	Goethestraße 43	Demmin	4038	463		http://www.fitnessworld-demmin.de
+23	Ärztehaus	Adolf-Pompe-Straße 25	Demmin	4026	468
+0	van den Brandt	Adolf-Pompe-Straße 24	Demmin	4025	474	03998 2857031	www.hausarztpraxis-demmin.de
+80	Schautheater	Reiferstraße 1b	Demmin	4033	479
+66	Demminer Eisenbahnmuseum	Bahnhofstraße	Demmin	4038	488	03998 2279748	demminer-heimatverein.de/projekte/posten-120/
+50				4045	490
+39	Beermann Arena			4044	508
+39	Friesenhalle	Schützenstraße 1a	Demmin	4043	515
+53	Kegelbahn Tannenrestaurant	Sandbergtannen 1	Demmin	4016	564	03998 222529
+80	Waldbühne Demmin			4012	574
+60	Demminer Schützengilde 1699 e.V.			3992	703		http://www.schuetzengilde-demmin.de
+67	Utkiek			3976	721
+66	Hanseviertel			4059	284		www.hanseviertel-demmin.de
+40	Naturerlebnisbad *Biberburg*	Nordsackgasse 3a	Demmin	4123	363
+44				4054	384
+87	Demminer Heimatverein	Clara-Zetkin-Straße 7	Demmin	4064	401	03998 2279748	demminer-heimatverein.de
+87	T30			4061	407		www.t30-demmin.de
+33	Fitness Tini	Clara-Zetkin-Straße 16	Demmin	4055	452	01623434337	www.fitnesstini.de	Nur nach vorheriger Terminvereinbarung
+80	Filmeck	August-Bebel-Straße 6	Demmin	4061	463
+72	Hanse-Bibliothek	Pfarrer-Wessels-Straße 1	Demmin	4052	470		hansebibliothek-demmin.de
+66	DDR Museum Tutow	Erlenweg 42	Tutow	4144	2440		http://www.ddr-museum-tutow-mv.de
+67	Peeneblick			4095	4527
+42	Tennis- & Squash-Center der Hansestadt Demmin	Klänhammer-Weg 3a	Demmin	4214	242
+57	Kanuhaus	Meyenkrebs 15	Demmin	4171	281		www.kanuhaus.de
+1	Dr. med. dent. Bernd Thomaschewski			4233	3327
+57	Kanu und Bootsverleih			4248	3473
+46				4302	3167
+58	Tauchbasis Zarrenthin			4289	3171		www.tauchbasis-zarrenthin.de
+53	Caravan Resort Gützkow			4329	4253		caravan-guetzkow.de/das-resort-caravan-guetzkow/bowlingbahn/
+67	Vogelbeobachtungsturm Peenetal bei Randow			4354	613
+1	Dr. med. dent. Corinna Konschake	August-Bebel-Straße 12	Gützkow	4360	4132	038353 50630		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00; Mi, Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+23	Dr. med. Peter Konschake	August-Bebel-Straße 12	Gützkow	4360	4133	038353 50630		Mo 8:00–12:00, 15:30–18:00; Di, Mi 8:00–12:00; Do 14:30–18:00; Fr 8:00–12:00, 14:00–16:00; Feiertag zu
+60	Schießplatz Schützen-Compagnie Gützkow von 1858 e.V.			4354	4282		schuetzen-compagnie-guetzkow.de
+40	Badeanstalt Loitz			4671	1317
+66	Torfmuseum			4702	1335		http://www.torfkopp-museum.de/index.html	Sa–So 14:00–17:00
+67	Natur-Beobachtungsturm			4712	2631
+1	Christoph Nemitz	Goethestraße 37	Loitz	4754	1365	039998 10300
+39	Peenetalhalle	Sandfeldstraße 11a	Loitz	4773	1458
+60	Schützenverein 1990 e.V.	Hiddenhausener Straße 2	Loitz	4784	1530

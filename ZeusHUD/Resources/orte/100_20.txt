@@ -1,0 +1,865 @@
+39	TSV-Halle			11	1767
+72	Gemeindebibliothek Bergrheinfeld	Hauptstraße 36	Bergrheinfeld	48	1790
+1		Brückenstraße 13	Grafenrheinfeld	36	1967	09723 1010		Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+0	Ärztehaus Grafenrheinfeld	Schmiedgasse 3	Grafenrheinfeld	22	1975	09723 931000	hausarzt-sw.de	Mo–Do 7:00–18:00; Fr 7:00–13:00; Feiertag zu
+72	Gemeindebibliothek	Kirchplatz 1a	Grafenrheinfeld	20	1989	09723 913 345		Mo zu; Di, Do, Fr 10:00–13:00, 14:00–18:00; Mi 14:00–21:00; Sa 10:00–12:00; So zu
+86	Jugendclub Gadenbau			11	1991
+66	Schatzkammer	Kirchplatz 9	Grafenrheinfeld	14	1991		www.grafenrheinfeld.de/kultur-freizeit/freizeit/museum/
+24	Physio HelBa	Schweinfurter Straße 5	Grafenrheinfeld	32	1999			Mo–Do 9:00–18:00; Fr 9:00–13:00
+86	Jugendhilfezentrum Maria Schutz Grafenrheinfeld	An der Haak 11	Grafenrheinfeld	22	2020
+67	Aussichtsturm Vogelschutzgebiet			37	2192
+0	Das Hausarztzentrum	Schweinfurter Straße 31	Schwebheim	8	2430	09723 931000	hausarzt-sw.de/oeffnungszeiten-schwebheim/	Mo 7:30–13:00; Di 8:00–12:30, 14:30–17:00; Mi 7:30–13:00; Do 8:00–13:00; Fr, Feiertag zu
+36				11	2542
+44				7	3677
+41	DJK Eckartshausen			91	849
+44				73	937
+45				144	986
+1	Dr. Büchner	Hirtengasse 6	Bergrheinfeld	65	1794
+33,42	Tennis Point /Fitness Point Bergrheinfeld	Holderhecke 11	Bergrheinfeld	148	1795	09721 81577	www.tennispoint-bergrheinfeld.de	Mo–Fr 9:00–22:00; Sa 13:00–20:00; So, Feiertag 9:00–12:30, 15:00–20:00
+39	Turnhalle Holderhecke			139	1805
+0	Ärztehaus Bergrheinfeld	Hauptstraße 95	Bergrheinfeld	87	1815	09723 931000	hausarzt-sw.de	Mo, Di 8:00–12:30, 15:00–18:00, Mi 7:30–13:00, Do 8:00–12:00, 15:00–18:00, Fr 7:30–13:00; Feiertag zu
+1	Kupfer & Bitsch	Gartenstraße 41	Bergrheinfeld	96	1818	09721 99431	www.zahnarztpraxis-kupfer-bitsch.de	Mo, Di, Do 8:30–11:30, 14:30–17:30; Mi, Fr 8:30–14:00; Feiertag zu
+0	Hausärztliches MVZ Mainfranken Stefan Schlicht u. Partner	Schweinfurter Straße 1	Bergrheinfeld	100	1820		praxis-schlicht.de
+36				73	1909
+84	Vereinsheim Anglergemeinschaft Grafenrheinfeld	Dammweg	Grafenrheinfeld	68	1916		www.anglergemeinschaft-grafenrheinfeld.de
+52				67	1979
+53	SKK Doppelturm	Am Wehrbusch 2	Grafenrheinfeld	61	1980
+60	Schützenverein Grafenrheinfeld	Am Wehrbusch 4	Grafenrheinfeld	66	1982
+78	Kulturhalle Grafenrheinfeld	Hermasweg 1a	Grafenrheinfeld	60	2011
+39	Altmainsporthalle	Hermasweg 1	Grafenrheinfeld	60	2019
+50				79	2035
+45				71	2036
+46				96	2054
+39	Sportverein 1945 Untereuerheim e.V.			131	3527
+68	Horhäuser See Bademöglichkeit			131	4509
+46	Beachvolleyball			83	4697
+39	DJK Schwebenried	Kaistener Straße 20	Arnstein	210	85
+38,41	SG Schleerieth			164	957
+50				172	1839
+24	Praxis für Physiotherapie Tim Sörgel	Schweinfurter Straße 107	Bergrheinfeld	158	1871	09721 933342
+44				203	2352
+46				182	2357
+49	Hochseilgarten am Baggersee Schweinfurt	Am Baggersee 6	Schweinfurt	177	2366	0151 50628302	kletterwald-schweinfurt.de
+72	Katholische öffentliche Bücherei Gochsheim	Schweinfurter Straße 76	Gochsheim	213	2761
+23	Dr. E. Charlotte Krämer	Rückertstraße 1	Gochsheim	219	2766			Mo 8:00–11:00, 16:00–18:00; Di 8:00–11:00; Mi 9:00–11:00; Do 8:00–11:00, 16:00–18:00; Fr 8:00–11:00, 15:00–17:00
+0	Hausärztl. MVZ Mainfranken Stefan Schlicht & Partner	Bahnhofstraße 3c	Gochsheim	194	2783			Mo–Di 9:00–12:00, 15:00–17:00; Do 9:00–12:00, 15:00–19:00; Mi, Fr 9:00–13:00
+66	Reichsdorfmuseum			198	2823
+86	Kantorat - Evangelisches Jugendhaus	Schweinfurter Straße 1	Gochsheim	198	2826
+24	Therapiepunkt Gochsheim	Am Plan 1	Gochsheim	192	2827
+1	Dr. Gerhard Fenkl	Schonunger Straße 46	Gochsheim	235	2839			Mo–Fr 9:00–11:00, 15:00–17:00
+1	Dr. Nikolaus Häfner	Lönsstraße 4	Gochsheim	239	2843
+0	Hausärztliches MVZ Mainfranken			218	2845			Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi 8:00–12:30; Fr 8:00–12:30
+86	AWO Heim / Jugendtreff	Jahnstraße 14	Gochsheim	215	2860
+52				212	2861
+45				214	2864
+39	Fritz-Zeilein-Halle	Friedhofstraße 15	Gochsheim	221	2864
+39	Bolzplatz			227	2892			Immer offen
+40	Hallenbad Gochsheim	Frankenstraße 1	Gochsheim	237	2895
+45				233	2902
+50				227	2932
+45				232	2932
+44				220	3130
+41,48,44	SC 1947 Weyer e.V.	Grettstadter Weg 4	Gochsheim	189	3140	09721 63860	www.sc-weyer.de
+86	Jugendtreff Weyer	Hauptstraße 9	Gochsheim	228	3145
+72	Katholische öffentliche Bücherei Weyer	Hauptstraße 9	Gochsheim	227	3146			Mi 15:30–18:00, KW 01–53/2
+39	SC 47 Weyer			181	3150
+44				190	3162
+60	Schützenverein Hubertus	Am Sportzentrum 3	Untertheres	177	4142
+23	Dr. Armin Geissler			167	4172
+23	Dr. Alexandra Zull			186	4204
+39	Turnhalle + Sportplatz TV Obertheres			199	4439
+53	Kegelbahn SKC Obertheres			236	4495
+33	Bodygym Wonfurt	Altachweg 18	Wonfurt	206	4765
+85	Verein für Hundesport e.V.			161	4825
+39	FV Egenhausen			316	841
+44				320	862
+66	Fränkisches Bildstockzentrum			321	863
+33	INJOY	Kettelerstraße 18	Schweinfurt	311	2006		www.injoy-schweinfurt.de
+31	Anusara Thai-Massage	Hauptstraße 33	Schweinfurt	271	2009	09721 7385002	www.anusarathaimassage.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+44				296	2012
+86	Bürgerverein Oberndorf	Am Feldtor 1	Schweinfurt	278	2013
+34,33	Yogastudio Soham	Hauptstraße 7	Schweinfurt	281	2036	09721 4764420	www.yogastudio-soham.de
+72	Stadtbücherei Schweinfurt Zweigstelle Familienbücherei Oberndorf	Fuchsgasse 1	Schweinfurt	275	2056	09721 517989		Mo 9:00–12:00, 13:00–17:00
+38	Turnverein-Schweinfurt Oberndorf 1862 e.V.	Hermann-Gräf-Allee 1	Schweinfurt	275	2086	09721 88580
+66	Deutsches Bunkermuseum	Ernst-Sachs-Straße 73	Schweinfurt	297	2097	01726524537	www.deutsches-bunkermuseum.de	Nur nach vorheriger Buchung
+33	McFit	Rudolf-Diesel-Straße 14a	Schweinfurt	334	2316	097214741170	www.mcfit.com/de/fitnessstudios/studiosuche/studiodetails/studio/schweinfurt/	Immer offen
+33	ixmal	Friedrich-Gauß-Straße	Schweinfurt	327	2373
+39	Lebenshilfe Turnhalle			336	2434
+23	Mainbogenpraxis Sennfeld	Reichsdorfstraße 2-4	Sennfeld	330	2480
+23	Gemeinschaftspraxis Christian van Gelder Dr. Steffen van Gelder	Am Setzen 20	Gochsheim	255	2867			Mo–Fr 8:00–11:00
+1	Dr. med. dent. Stefanie Römmelt			406	1544
+66	Archäologisches Museum	Würzburger Straße 18	Geldersheim	412	1547		www.geldersheim.de/freizeit-kultur/museen-und-galerien/archaeologisches-museum.html	Mo–Fr 8:00–12:00; Mo, Do 8:00–12:00, 13:00–17:00
+46				420	1671
+44				399	1781
+45				408	1926
+46				415	1949
+38	Athleten-Club 1982 e.V.	Oskar-von-Miller-Straße 74	Schweinfurt	402	1961		www.ac82.de
+86	Kinder- und Jugendtreff WOODZ	Albert-Schweitzer-Straße 3a	Schweinfurt	399	2005	09721 51 7878	www.jugend-schweinfurt.de/einrichtungen/woodz/	Di–Do 16:00–20:00; Fr 13:00–17:00
+39	Turnhalle 2 Albert-Schweitzer-Schule			397	2006
+39	Turnhalle 1 Albert-Schweitzer-Schule			394	2009
+72	Stadtbücherei	Geschwister-Scholl-Straße 4	Schweinfurt	444	2011	09721 517986		Mo, Do 10:00–16:00; Di, Mi, Fr 10:00–14:00; Feiertag zu
+39	Gymnastikhalle Albert-Schweitzer-Schule			394	2014
+0	D.r-med. Dirk Konz Allgemeinmediziner			372	2016	09721 84182
+45				436	2051
+46				447	2058
+1	Dr.med.dent. Christoph Seith	Johann-Georg-Gademann-Straße 9	Schweinfurt	373	2088
+66	Bahnhofsbunker			369	2128
+1	MKG-Praxis	Friedrich-Stein-Straße 9	Schweinfurt	445	2242	09721 730033	www.mkg-schweinfurt.de	Mo–Fr 8:00–18:00; Feiertag zu
+7	HNO Praxis Dr. Stefan Kaulitz	Friedrich-Stein-Straße 9		446	2243	09721 21984	www.hno-sw.de
+2	Kieferorthopädie	Friedrich-Stein-Straße 7	Schweinfurt	446	2245	09721 7303804	www.kfo-schweinfurt.de	Mo–Do 8:00–12:00, 13:00–17:30; Fr 8:00–14:00; Feiertag zu
+10	Ambulanz Zentrum Internisten	Friedenstraße 14	Schweinfurt	432	2251		www.ambulanzzentrum-schweinfurt.de
+22	St. Josef Krankenhaus	Ludwigstraße 1	Schweinfurt	437	2253	09721 57 0	www.josef.de
+66	Kunsthalle	Rüfferstraße 4	Schweinfurt	436	2268		www.kunsthalle-schweinfurt.de	Di, Mi, Fr–So 10:00–17:00; Do 10:00–21:00
+16	PIA - Pflege Institut Ambulanz	Jägersbrunnen 6	Schweinfurt	432	2279			Mo 8:00–16:30; Di 8:00–15:30; Mi 8:00–15:30; Do 8:00–16:30; Fr 8:00–15:30
+17	Urologisches Zentrum	Jägersbrunnen 4	Schweinfurt	433	2282	09721 474229 0	http://www.urologie-schweinfurt.de	Mo–Do 8:30–12:00, 15:00–17:00; Fr 8:30–12:00
+7	Dr. med. Gebhardt	Hadergasse 6	Schweinfurt	438	2289	09721 26779	www.hno-gebhardt.de
+73	Musikschule Schweinfurt	Schultesstraße 17	Schweinfurt	419	2304	09721 51 599	www.musikschule-schweinfurt.de
+77	Volkshochschule Schweinfurt	Schultesstraße 19b	Schweinfurt	415	2304	09721 51 5444	www.vhs-schweinfurt.de
+1	Volker Schmeling			433	2307
+5	Dr. med. Anna Martin	Kirchgasse 1-5	Schweinfurt	448	2316	09721 287 87	hautarzt-sw.de
+30	Ursula Franz			445	2316
+1,0	Hausarztpraxis Dr. Sebastian Appold	Georg-Wichtermann-Platz 10	Schweinfurt	445	2316	05335294
+1	PC Dental			435	2317
+23	Privatpraxis für ganzheitliche Medizin	Georg-Wichtermann-Platz 2	Schweinfurt	439	2322	09721 370 65 63	ganzheitlich-sw.de	Nach Vereinbarung
+35	DragonGYM			430	2323
+29	Praxis für Podologie	Fischerrain 2	Schweinfurt	429	2326			Mo–Fr 9:00–17:00
+28	Unterfränkische Akademie für Psychotherapie	Lange Zehntstraße 1	Schweinfurt	440	2330	09721 2907563	ufrap.de
+5	Dr. med. Anna Martin	Fischerrain 19	Schweinfurt	431	2331	09721 28787	hautarzt-sw.de	Mo, Di, Do 8:30–12:00, 14:00–17:30; Mi 8:30–13:00; Fr 8:30–13:00
+79	Disharmonie	Gutermann-Promenade 7	Schweinfurt	429	2353	09721 7309898	www.disharmonie.de
+66	Museum Georg Schäfer	Brückenstraße 20	Schweinfurt	439	2361		www.museumgeorgschaefer.de	Mo zu; Di 10:00–20:00; Mi–So 10:00–17:00
+31	Saimay Thai Massage			446	2364			Mo–Fr 10:00–20:00; Sa 10:00–18:00
+66	Industriemuseum Schweinfurt	Gutermann-Promenade 1	Schweinfurt	433	2367		www.industriemuseum-schweinfurt.de	Apr–Okt 2. und 4. Sa im Monat 14:00–17:00
+86	Kultur- und Jugendhaus Spinnmühle	Gutermann-Promenade 1	Schweinfurt	433	2369
+72	Ebracher Hof	Brückenstraße 29	Schweinfurt	443	2371		www.schweinfurt.de/kultur-event/stadtbuecherei/index.html	Di–Fr 10:00–18:00; Sa 10:00–14:00
+66	Naturkundliches Museum			436	2373			Feiertag, Sa, So 10:00–17:00
+54	Bahnengolf-Zentrum Schweinfurt	Am Saumain 2	Schweinfurt	406	2388		www.minigolf-schweinfurt.com
+50	Skaterbahn Schweinfurt			447	2389
+44				449	2402
+44				412	2421
+46	FC Altstadt			407	2430
+52				432	2432
+38,57	DJK Schweinfurt - Paddelabteilung	Im I. Wehr 1 1/2	Schweinfurt	450	2446
+24,25,30	Praxis Ruhepunkt	Schweinfurter Straße 3	Sennfeld	389	2452
+50				420	2501
+1	zahnstark! Schwaab & Kollegen	Hauptstraße 93	Sennfeld	382	2537		www.praxisschwaab.de	Mo–Do 8:00–20:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+0	Herr Dr. med. Dipl.-Biol. Albrecht-Joachim Heitsch	Gartenstraße 5	Sennfeld	384	2566	09721 68252
+0	Hausarztpraxis Dr. Petra Maierhofer			385	2566	09721 68252
+39	Fankenhalle Sennfeld			396	2569
+39	Turnhalle Grund- und Hauptschule Sennfeld			394	2573
+26	Lisa Obergruber - Ergotherapie mit Herz			396	2580	09721 6053113	ergotherapie-obergruber.de
+15,17	Neurologische Praxis			397	2581	09721 298210	neurologie-schweinfurt.de
+31	Tina Thaimassage & Wellness			412	2585			Mo–Fr 10:00–20:00; Sa 10:00–18:00; So, Feiertag zu
+40	Familienbad Sennfeld			382	2613
+67	Aussichtskanzel Maintalblick			384	2886
+39	Botensteig-Arena			417	3303
+67	Steigerwaldblick			372	4547
+60	Schützenverein			407	4912
+45				360	4938
+53	Kegelcenter	Gelthari-Ring 15	Geldersheim	502	1494
+45				529	1934
+46				530	1936
+39	DJK Schweinfurt	Josef-Reuß-Straße 7	Schweinfurt	537	1936	09721 81357	www.djk-schweinfurt.de	Mo–Do 8:00–12:00
+87	FV Türkgücü e.V.	Euerbacher Straße 25	Schweinfurt	505	1943
+42	Tennis-Club Schweinfurt			523	1975
+56	Reitverein Schweinfurt	Willi-Kaidel-Straße 8	Schweinfurt	550	1992
+45				550	2005
+41	Sachs-Stadion	Ander-Kupfer-Platz 1	Schweinfurt	521	2009
+44				462	2019
+45				461	2019
+24	next level.	Floridastraße 3	Schweinfurt	548	2024		ihr-nextlevel.de	Mo–Fr 8:00–21:00; Sa 13:00–18:00; Mai–Okt So 9:00–13:00; Nov–Apr So 9:00–15:00
+45	Bolzplatz Florian-Geyer-Straße			470	2036
+44				468	2040
+45				504	2050
+39	Georg-Wichtermann-Halle	Paul-Gerhardt-Straße 2	Schweinfurt	451	2074
+32	Hebammenpraxis			481	2077	09721 7300016	www.hebammen-schweinfurt.de
+46	Carus-Allee | Ledward-Kaserne			504	2085
+45				502	2098
+80	KuK - Kino und Kneipe	Ignaz-Schön-Straße 32	Schweinfurt	457	2118	09721 82358	www.kuk-kino.de
+44				512	2144
+86	Jugendhaus FränZ	Franz-Schubert-Straße 26	Schweinfurt	509	2156	09721 51 7870	www.jugend-schweinfurt.de/einrichtungen/fraenz/
+44				458	2173
+45				464	2206
+44				501	2212
+80	Union			453	2237
+38,53	Sportkegelklub Dreieck 1921	Niederwerrner Straße 14	Schweinfurt	483	2264	09721 22700	skk-dreieck.de
+79	Theater der Stadt Schweinfurt	Roßbrunnstraße 2	Schweinfurt	458	2267
+6	Dr. Hofmann	Neutorstraße 4	Schweinfurt	459	2279	09721 25130	http://www.augenarzt-hofmann.de
+1	Dr. Hugo und Kollegen			455	2285
+24	Beugel Warmuth			460	2294
+44				478	2300
+8	Orthopädie Popp	Lange Zehntstraße 20	Schweinfurt	455	2324	09721 23669	www.orthopaedie-popp.de	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–13:00
+66	Altes Gymnasium			465	2326
+66	Museum Gunnar-Wester-Haus	Martin-Luther-Platz 5	Schweinfurt	459	2327			Fr–So 14:00–17:00; Sa–So 10:00–13:00
+19	Dr. Guderian	Zehntstraße 4	Schweinfurt	456	2330	09721 23394
+86	Mehrgenerationenhaus Schweinfurt	Markt 51	Schweinfurt	459	2332		www.mehrgenerationenhaus-schweinfurt.de
+33	City-Fitness	Obere Straße 15	Schweinfurt	469	2332
+23	Dr. Keute	Obere Straße 9	Schweinfurt	466	2335	09721 188108
+15,16	Prof. Dr. Schmidt	Obere Straße 9	Schweinfurt	466	2335
+44				489	2342
+12,10	Internistisch-Pneumologische Gemeinschaftspraxis Dr. Andreas Korupp, Dr. Guido Rose …	Markt 6	Schweinfurt	452	2347	0972121990	www.lungenaerzte-im-netz.de/aerzte/schweinfurt/korupp-rose/startseite.html
+80	Filmwelt Schweinfurt	Am Oberen Marienbach 3	Schweinfurt	472	2355	09721 7301130	http://filmweltschweinfurt.de	Feiertag, Mo–So 13:45–18:00
+80	Weltbio			454	2359	09721 22 140	weltbio-kino.de	Mo–So 14:00–22:00
+23	Dr. Rašev	Gartenstraße 12	Schweinfurt	482	2381	09721 82425
+23	Gemeinschaftspraxis für Pathologie	Alte Bahnhofstraße 1	Schweinfurt	458	2395		pathologie-schweinfurt.de
+50				465	2426
+44				505	2427
+78	Stattbahnhof	Alte Bahnhofstraße 8-12	Schweinfurt	464	2428		www.stattbahnhof.de
+22	Leopoldina-Krankenhaus			516	2433		www.leopoldina-krankenhaus.com
+23	MVZ Leopoldina	Robert-Koch-Straße 10	Schweinfurt	500	2436
+21	KfH-Nierenzentrum	Robert-Koch-Straße 5	Schweinfurt	506	2437			Mo, Mi, Fr 7:00–21:00; Di, Do, Sa 7:00–13:00; So zu
+38,57	Schweinfurter Ruder-Club Franken	Im I. Wehr 3	Schweinfurt	453	2461	09721 68281	http://www.reizt.de/rcfs/
+66	Museum Otto Schäfer	Judithstraße 16	Schweinfurt	514	2482			Mo zu; Di–Fr 13:00–17:00; Sa–So 13:00–18:00
+67	Beerhüterturm			528	2549
+72	Gemeindebibliothek Schonungen	Wenkheimgasse 4	Schonungen	516	3032	09721 50 91 53	www.schonungen.de/Bildung__Gemeindebibliothek.html	Di 15:00–18:00; Mi 10:00–13:00; Do 10:00–19:00; Fr 15:00–18:00
+4	Kinder- und Jugendarztzentrum Schonungen			510	3041	09721 50707	www.kinderaerzte-im-netz.de/aerzte/foesel-oberndorfer/hauptseite.html	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+23	Dr. Zirlik			516	3046
+45				459	3075
+46				459	3080
+23	Gesundheitseck Schonunger Bucht			464	3085
+39	Fightclub			464	3089
+1	Dr. med. dent .Irene Hofstetter			472	3089
+33	YOUNITE	Hauptstraße 58	Schonungen	465	3090			Immer offen
+40	Hallenbad Schonungen	An der Tann 6	Schonungen	500	3108			Mo 16:00–19:00; Di, Do–Fr 16:00–21:00; Mi 14:00–21:00; Sa 13:00–18:00; So 9:00–13:00
+38	RSV Schonungen			499	3137
+67	Buchner Höhe 405,8m			483	4124
+67	Aussicht ins Maintal und Steigerwald			468	4186
+38,44,41,48	SV Sömmersdorf 1946			611	924		www.sv-soemmersdorf.de
+79	Freilichtbühne Sömmersdorf			610	941
+72	Gemeindebücherei	Kirchgasse 2	Euerbach	623	1317			Mi, So 10:00–12:00, Mi 14:00–18:00
+1	Dr. Guido Oster	Rathausplatz 2	Euerbach	614	1368	09726 3051	www.drguidooster.de
+86	Jugendtreff Niederwerrn	Zeilstraße 6	Niederwerrn	641	1748	0160 98974618	www.niederwerrn.de/freizeit/einrichtungen/jugendtreff/774.Niederwerrn.html	Di, Do 16:00–20:00
+45				603	1754
+72	Gemeindebücherei Niederwerrn	Schweinfurter Straße 23	Niederwerrn	626	1760	09721 40860	www.niederwerrn.de/familie-soziales/bildung/bibliothek/index.html	Mo 13:00–17:00; Di zu; Mi, Do 13:00–17:00; Fr 9:00–17:00; Sa 9:00–12:00; So, Feiertag zu
+39	Hugo-von-Trimberg-Halle	Pestalozzistraße 11	Niederwerrn	631	1787		www.niederwerrn.de/freizeit/einrichtungen/turn--und-sportsttten/785.Hugo-von-Trimberg-Halle.html
+26	Praxis für Ergotherapie Anja Bauer-Schreiner	Schweinfurter Straße 68	Niederwerrn	605	1789	09721 3864690	bauer-ergotherapie.de	Mo–Fr 8:00–19:30
+0	Das HausarztZentrum Schweinfurt	Flemmingstraße 2		648	1823	09723 931000	www.hausarzt-sw.de/niederwerrn	Mo 7:30–13:30, 14:30–18:00; Mi 7:30–12:15; Di 7:30–13:00, 14:00–18:30; Do 7:30–13:00, 14:30–18:00; Fr 7:30–13:00; Feiertag zu
+1	Warkentin	Hainleinstraße 51	Niederwerrn	645	1832	09721 40210
+23	Dr. Abueyada			645	1834			Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00
+0	Dr. med Eva Maria Nied	Schweinfurter Straße 113	Niederwerrn	594	1858		www.praxis-nied.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00; Feiertag zu
+1	Schulze-Berge	Franz-Schubert-Straße 20	Niederwerrn	617	1892	09721 40210
+52,53	Extreme Bowling	Adolf-Ley-Straße 6	Schweinfurt	576	1932		schweinfurt.extreme-bowling.com/main/index.php	Mi–Do 15:00–23:00; Fr 15:00–0:00, Sa 14:00–1:00, So 10:00–22:00
+60	Bürgerliche Schützengesellschaft von 1433 Freischütz von 1875 e.V.	Hainigweg 5	Schweinfurt	553	1976
+45				579	1995
+38,75	DDC Factory	Floridastraße 1	Schweinfurt	553	2016	09721 4995927	www.ddc-factory.de
+50	Skaterplatz "Texasstraße"			578	2022			Mo–So Morgengrauen–Dämmerung
+45				579	2114
+44				580	2114
+44				551	2175
+23	Dr. Hezner			563	2183
+44				649	2189
+39	Freie Turnerschaft Schweinfurt			575	2197
+45				616	2203
+44				616	2208
+24	Physiotherapie Najak			584	2215			Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 10:00–12:00, 13:00–19:00; Fr 8:00–12:00
+44				638	2215
+44				629	2269
+44				605	2279
+16	Tagesklinik für Psychiatrie			551	2294
+1	Dr. Wiencke	Walther-von-der-Vogelweide-Straße 3	Schweinfurt	609	2300	09721 44855	dr-wiencke.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+44				594	2321
+39	Turngemeinde Schweinfurt 1848 e.V.	Lindenbrunnenweg 51	Schweinfurt	618	2342
+40	Sport- und Freizeitbad Silvana	An den Unteren Eichen 1	Schweinfurt	630	2376		www.stadtwerke-sw.de/freizeitbad	Mo–So, Feiertag 9:00–22:00
+46				638	2383
+44				625	2390
+25	Osteopathie Tropsch	Elsa-Brändström-Straße 76	Schweinfurt	625	2502		www.naturheilpraxis-tropsch.de
+44				636	2515
+67	Schindturm			570	2567
+67	Aussichtsterasse Bismarckhöhe			577	2692
+67	Mainblick			588	2774
+0	Dr. Ivan Zmiric Landarzt	Sömmersdorfer Straße 7	Euerbach	718	985	09726 1268
+46				658	1279
+39	SportTreff 2000	Am Lagerhaus 8	Niederwerrn	676	1525		www.sporttreff2000.de/fitness-in-schweinfurt/	Mo–Fr 8:00–23:00; Sa 10:00–21:00; So 8:00–13:00, 16:00–22:00
+62	InAction Oberwerrn	Am Lagerhaus 3	Niederwerrn	680	1536	09726 9068911	www.inaction-oberwerrn.de	Mo zu; Di–Fr 15:00–22:00; Sa–So 10:00–22:00; Feiertag 10:00–22:00; nach Vereinbarung
+1	Stephanie Hümmer-Frank	Rhönstraße 46	Niederwerrn	688	1540	09726 907290		Mo 7:30–18:00; Di 7:30–19:00; Mi 7:30–15:00; Do 7:30–19:30; Fr 7:30–13:00; Feiertag zu
+36				707	1540
+24,30	Physiotherapie u. Naturheilkunde Gessner & Albert	Hauptstraße 3	Niederwerrn	709	1571		http://www.physiotherapie-albert.de
+0	Helmerich	Hauptstraße 3	Niederwerrn	709	1572
+86	Jugendtreff Oberwerrn	Hauptstraße 2	Oberwerrn	709	1578	0160 98974618	www.niederwerrn.de/freizeit/einrichtungen/jugendtreff/775.Oberwerrn.html	Di, Do 12:00–16:00
+44				716	1590
+36				716	1613
+50	Skateanlage zwischen Kneippanlage OW und Friedhof NW			694	1638
+36				721	1683
+56	Frankenhof		Niederwerrn	696	1832	09721473134
+44				654	1883
+36				675	1924
+1	Zahnarztpraxis Stefanie Götz	Einsteinstraße 5	Niederwerrn	656	1929	09721 48210	zahnarztpraxis-niederwerrn.de	Mo 8:00–12:00, 14:00–18:00; Di 8:30–12:00, 15:00–19:00; Mi 8:00–13:00; Do 8:00–14:00; Fr 8:00–14:00; Feiertag zu
+30	Naturheilpraxis Caroline Borgolte	Thomas-Mann-Straße 6a	Schweinfurt	661	2154		caroline-borgolte.de	Nach Vereinbarung
+39	Marienbachzentrum	Am Steinig 1	Dittelbrunn	739	2158
+45				707	2158
+44				689	2166
+0	Die Hausärzte Dittelbrunn	Hauptstraße 3B	Dittelbrunn	709	2229
+36				698	2440
+49	Kletterzentrum Schweinfurt	Albin-Kitzinger-Straße 1	Schweinfurt	669	2478	09721 54 94 102	kletterzentrum-schweinfurt.de	Mo, Fr 14:30–22:30; Di, Mi 16:00–22:30; Do 8:00–13:30, 16:00–22:30; Sa, So, Feiertag 10:00–22:00
+42	Firlefanz - Jonglage und Artistikzentrum	Albin-Kitzinger-Straße 5	Schweinfurt	676	2481
+23	Praxis Thomas Zimmermann			673	2529			Mo, Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–13:00
+45				725	2554
+87	Kleintierzüchterverein Marktsteinach			726	3400
+44				672	3432
+46				711	3509
+41	TSV Obbach 1946			773	967		tsv-obbach.de
+50	Kützberger Skaterplatz			774	1187
+39	SV Oberwerrn			770	1600		sv-oberwerrn.de
+36				766	1637
+50				755	2156
+38,41	FC Wasserlosen, Vereinsheim			921	341
+46				917	350
+39	DJK Kronungen			871	1383	09726 3975	www.djkkronungen.de
+56	Naturerlebnis Weidenmühle	Hauptstraße 107	Poppenhausen	891	1437	09725 705099	www.naturerlebnis-weidenmuehle.de
+36				909	2494			Immer offen
+45				911	2497
+46				889	2615
+39	DjK Üchtelhausen	Schweinfurter Straße 31	Üchtelhausen	889	2619
+86	Jugendheim			912	2742
+40	Löschteich Kleinmünster			931	4515
+44				967	299
+39	Dr.-Maria-Probst-Halle	Friedhofstraße 18	Wasserlosen	968	311
+46				1037	1400
+45				1038	1404
+39	TSV Poppenhausen			1032	1409		tsv-poppenhausen-ufr.de
+24	Daniela Brand			998	1424	09725 5186
+0	Allgemeinärztliche Praxis	Dr.-Hermann-Hahn-Straße 3		972	1428
+72	Familienbücherei Poppenhausen	Obere Straße 5	Poppenhausen	1003	1452		www.buecherei-poppenhausen.com	Mi 9:00–10:00, 17:30–19:00; So 10:00–11:30
+56	Stengelsmühle			1027	1487		www.der-energie-laden.de
+56	Seufert-Ranch	Schafloch 6	Dittelbrunn	1021	2046	09725 7047376	www.seufert-ranch.de
+69	Atlantis-Abenteuerland	Im Büttnerstrich 6	Dittelbrunn	1042	2056	09725 4888	www.atlantis-abenteuerland.de
+66	Heimatmuseum Hambach	Hambacher Hauptstraße 17	Dittelbrunn	977	2078
+66	Radrennsport-Museum			955	2100		www.dittelbrunn.de/freizeit-umwelt/erleben/radrennsport-museum/
+45				995	2181
+55	Golfclub Schweinfurt e. V.	Ebertshäuser Straße 17	Schonungen	965	3578	09727 5889	www.golfclub-schweinfurt.de
+84	Angelverein Kreuzthal			1028	4051
+44				1050	4060
+50				1083	3192
+39	FC Kleinsteinach			1113	4398
+63	Modellflugplatz Ebenhausen		Ebenhausen	1187	1114
+38	Deutscher Alpenverein Sektion Schweinfurt			1163	2793		www.dav-schweinfurt.de
+52				1226	3870
+23	Dr. Uwe Pickert			1202	3875
+67	Knückelein			1303	764
+66	John-Bauer-Museum	Kirchstraße 1	Oerlenbach	1256	1329		museen-in-bayern.de/museen/detailseite-museum/john-bauer-museum	Apr–Okt: 1. So im Monat 13:00–16:00; Feiertag zu
+66	Heimatmuseum	Hennebergstraße 6	Oerlenbach	1255	1330		www.oerlenbach.de/home/buergerservice/a-z/5036.Heimatmuseum.html	Apr–Okt: 1. So im Monat 13:00–16:00; Feiertag zu
+44				1291	1333
+45				1294	1334
+46				1295	1342
+0	Hausartztpraxsis Ebenhausen	Bahnhofstraße 16	Oerlenbach	1301	1354	09725 856		Mo 8:00–12:00, 15:00–18:00; Di 9:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–17:00
+67	Pfändhausen Achtäcker			1317	2056
+56	CBS-Pferdesport			1361	450		www.cbs-pferdesport.de
+38	SV Ramsthal	Am Sportplatz 6	Ramsthal	1368	640
+67	St. Klausen			1382	742
+46				1399	1244
+67	Feldherrenhügel			1385	2430
+39	SC Ebertshausen			1356	3426
+24	Physio - Ergo - Logo Dr. Wahler & Kollegen	Hammelburger Straße 24	Euerdorf	1480	197	09704 603 90 20	www.physio-ergo-logo.de/unsere-praxis/	Mo, Mi–Fr 8:00–18:00; Di 8:00–20:00
+1	Dr. Wahler & Kollegen	Hammelburger Straße 24	Euerdorf	1480	197	09704 603 900	www.praxis-wahler.de/standorte-kontakt/euerdorf/	Mo, Mi–Fr 8:00–18:00; Di 8:00–20:00
+66	Terra Triassica	Gerichtsgasse 22	Euerdorf	1489	217		http://www.terra-triassica.de	Apr–Okt Feiertag, Sa, So 14:00–17:00
+50				1512	258
+50				1495	1274
+39	Wilhelm-Hegler-Halle	Am Feuerstein 37	Oerlenbach	1494	1280
+67	5-Dörfer-Blick			1518	1613
+63	MFG Condor e.V Schweinfurt			1483	1724
+68	Nordstrand			1502	3787
+46	Beachvolleyballfeld Ellertshäuser see			1507	3797
+49	Kletterwald Ellertshäuser See			1528	3803
+40	Naturbad Aura	Schulstraße	Aura a.d. Saale	1624	48		www.naturbad-aura-saale.de
+67	Wittelsbacher Turm			1625	763
+86	Kulturscheune			1580	1227
+67	Rhönblick			1630	1233
+78	Haus der Bäuerin	Untere Dorfstraße 6	Oerlenbach	1649	1606
+50	Skateboardanlage			1624	1625
+46				1605	3321
+46	Beachvolleyballfeld Altenmünster			1587	3665
+67	Fuschter Holz			1578	3782
+66	Brauhausmuseum Fuchsstadt - Ehem. Kommunbrauhaus	Zum See 18	Stadtlauringen	1583	4039
+39	SV Friesenhausen			1611	4935
+39	Lollbachhalle			1709	846
+67	Sternenkino Eltingshausen			1676	1312		verein-sternenpark-rhoen.de/himmelsschauplaetze/
+0,25,30	Dr. med. Waldemar Weber	Ringstraße 19	Rannungen	1661	1988	09738 219	dr-w-weber.de
+49	Hochseilgarten			1791	633		heiligenhof.de
+49	Kletterturm			1790	655
+55	Golfclub Bad Kissingen e.V.			1766	687		http://www.gckg.de
+60	Königlich Priv. Freihandschützen 1458			1789	708
+60	Schützenhaus	Euerdorfer Straße 10	Bad Kissingen	1792	714
+39	Dr. Hans Weiss Sportpark			1843	754
+40	Terrassenschwimmbad am Ballinghain			1846	812			Mo–Fr 9:00–19:00; Sa, So 8:00–19:00
+72	Bücherei			1838	1002
+31	Traditionelle Thai Massage			1837	2761
+86	Haus der Vereine			1834	2774
+79	Theater Schloss Maßbach	Parksiedlung 8		1811	2810	09735 235	www.theater-massbach.de
+1	Zahnarztpraxis Albert + Meinck	Garitzer Straße 13a	Bad Kissingen	1926	597	0971 7855152	www.albertundmeinck.de	Mo–Fr 8:00–20:00
+44				1938	597
+33	FitnessArena			1884	629		www.kisssalis.de	Mo–Fr 9:00–21:30; Sa, So 9:00–20:00
+40,37	KissSalis Therme	Heiligenfelder Allee 16	Bad Kissingen	1881	631	0971 1218000	kisssalis.de	Feiertag, So–Do 9:00–22:00; Fr, Sa 9:00–24:00
+22	Fachklinik Heiligenfeld	Euerdorfer Straße 4-6	Bad Kissingen	1875	704	0971 840	www.heiligenfeld.de/kliniken/bad-kissingen/fachklinik-heiligenfeld/
+22	Frankenpark Klinik Bad Kissingen	Bismarckstraße 68	Bad Kissingen	1914	705
+67	Balustrade			1941	712
+23	Parkklinik Heiligenfeld	Bismarckstraße 40-44	Bad Kissingen	1947	722	0971 84 4444	www.heiligenfeld.de/kliniken/bad-kissingen/parkklinik-heiligenfeld/#	Mo–Do 8:00–17:00; Fr 8:00–14:30
+46				1915	746
+42,40	Tennisclub Rot-Weiß Bad Kissingen			1915	759
+42,40	Tennisclub Rot-Weiß Bad Kissingen			1892	760
+16	Reha-Zentrum Bad Kissingen Klinik Rhön	Kurhausstraße 20	Bad Kissingen	1938	778	0971 8502
+22	Sankt Elisabeth Krankenhaus		Bad Kissingen	1896	829	0971 805 0
+42	Tennishalle			1914	877
+22	Deegenbergklinik Bad Kissingen	Burgstraße 21	Bad Kissingen	1928	878	0971 8210	deegenberg.de
+46				1916	883
+40,37	Schwimmbad			1902	895
+54	Minigolf Hotel Sonnenhügel			1894	916
+40	Freibad Maßbach			1856	2821	09735 1498	www.massbach.de/tourismus/freibad-massbach/index.html	Mai–Sep: Mo–Fr 13:00–20:00, Mai–Sep: Fr–So 10:00–20:00, Mai–Sep: Feiertag 10:00–20:00
+39	Multifunktionshalle			1860	3259
+1	Dr. v. Lindeiner			1880	3599
+66	Schüttbau	Kellereistraße 10	Stadtlauringen	1869	3618
+72	Gemeindebücherei			1870	3619
+0	Oberlandpraxis für Allgemeinmedizin	Sulzdorfer Straße 4a	Stadtlauringen	1865	3645
+78	Alter Pfarrgarten			1946	4092
+67	Keltenblick			1880	4650
+65	Duftwald			2010	448			Immer offen
+42	Tennisclub Garitz e. V.			2009	505
+67	Ludwigsthurm			2022	584
+22	Marbachtalklinik	Doktor-Georg-Heim-Straße 4	Bad Kissingen	1984	608	0971 8080	www.marbachtalklinik.de
+22	Hemera-Klinik	Schönbornstraße 16	Bad Kissingen	1978	687		www.hemera.de
+23	Rosengarten Klinik Heiligenfeld	Bismarckstraße 16	Bad Kissingen	1982	717	0971 840	www.heiligenfeld.de/kliniken/bad-kissingen/rosengarten-klinik-heiligenfeld/
+23	Luitpoldklinik Heiligenfeld	Bismarckstraße 24	Bad Kissingen	1972	719	0971 844145	www.heiligenfeld.de/kliniken/luitpoldklinik-heiligenfeld/
+67	Schweizerhausbrücke			2007	722
+40	Hallenbad	Reithausplatz 1	Bad Kissingen	2040	736
+79	Max-Littmann-Saal			1980	745
+66	Jüdisches Leben in Bad Kissingen			2018	750			Di 15:00–17:00; Feiertag zu
+79	Rossini-Saal			1975	752
+8	Orthopädische Praxis Dr. Haase	Salinenstraße 11	Bad Kissingen	2036	752		www.orthopaede-dr-haase.de
+23	Dr. Gruner	Salinenstraße 11	Bad Kissingen	2037	753
+24	Physiotherapie im GZ/ Athera	Salinenstraße 11	Bad Kissingen	2036	753
+23	Gesundheitszentrum Bad Kissingen	Salinenstraße 11	Bad Kissingen	2036	753
+23	Dr. Rickert	Salinenstraße 11	Bad Kissingen	2037	753	09715885	www.derma-rickert.de
+23	Dr.Nispel	Salinenstraße 11	Bad Kissingen	2036	753
+13	FA für Gastroenterologie	Salinenstraße 11	Bad Kissingen	2036	754
+7	DIE HNOPRAXIS	Ludwigstraße 5	Bad Kissingen	1988	757		www.die-hnopraxis.de
+1	Dr Thomas Siegmund			1986	762			Termine nach Absprache
+72	Stadtbücherei Bad Kissingen	Rathausplatz 5	Bad Kissingen	2009	765	0971 807 4221	webopac.winbiap.net/badkissingen/index.aspx	Di, Mi 10:00–13:00, 14:00–18:00; Do 14:00–18:00; Fr 13:00–17:00; Sa 10:00–13:00; Feiertag zu
+1	Dr. Christian Ebel			1994	774			Mo–Fr 9:00–12:30; Mo, Do 14:30–17:00; Di 15:30–19:00; Feiertag zu
+1,2	Dr. Michael Geiger			1979	780			Sprechzeiten nach Vereinbarung
+6	MVZ Bad Kissingen			1978	780			Nach Vereinbarung
+0,10	Hausarztpraxis am Marienplatz			2004	782	0971 89893945		Mo–Di, Do 8:30–12:15; Mi, Fr 8:00–12:30; Di, Do 14:30–17:30; Feiertag zu
+31	Thai Massage			1980	783			Mo–Sa 10:00–19:00
+18	Rehaklinik Am Kurpark	Kurhausstraße 9	Bad Kissingen	1959	787	09719190	www.rehaklinik-am-kurpark.de/startseite/
+24	Praxis für Physiotherapie			1997	794
+1	Praxis Dr. Wahler & Kollegen	Hemmerichstraße 12	Bad Kissingen	2024	797	0971 5590	www.praxis-wahler.de/standorte-kontakt/bad-kissingen/	Mo–Fr 7:30–20:00; Sa 8:00–13:00
+0	Hausarzt Michael Brendler	Kapellenstraße 3	Bad Kissingen	1998	797	0971 5169	hausarzt-bad-kissingen.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–17:00
+79	Kurtheater Bad Kissingen	Theaterplatz 1	Bad Kissingen	1992	798	0971 8048444	www.badkissingen.de
+75	Tanzstudio Drosd-Tessari	Groppstraße 5	Bad Kissingen	2029	802
+12	Schlaflabor, Lungenarzt Dr. med. Axel Gummert	Hemmerichstraße 8	Bad Kissingen	2019	809	0971 67170		Mo, Mi–Fr 8:00–12:00; Di 13:30–18:00
+45				2050	814
+11,8	Frankenklinik	Menzelstraße 5-7	Bad Kissingen	1976	814	0971 8250	www.frankenklinik.de/NBKFK/de/Navigation/0_home/home_node.html
+33	Fitness Aktiv Beck	Hartmannstraße 15	Bad Kissingen	2021	821	0971 68712		Mo–Di, Do 10:00–21:00; Mi, Fr 13:00–21:00; Sa 14:00–18:00; So 10:00–14:00
+23	Klinik Saale der Deutschen Rentenversicherung	Pfaffstraße 10	Bad Kissingen	1970	821	0971 8501	www.rzbk.de
+23	Ärztezentrum Heiligenfeld	Erhardstraße 13	Bad Kissingen	2027	829	0971 785700 0	mvz-badkissingen.de	Mo–Do 8:00–17:45, Fr 8:00–13:45
+39	Bibrahalle			2048	829
+8	OrthoCentrum Saale	Hartmannstraße 20a	Bad Kissingen	2018	831	0971 2815	www.orthocentrum-saale.de/praxen/bad-kissingen	Mo–Do 8:00–17:30; Fr 7:30–12:00
+22	Klinik Bavaria	Von-der-Tann-Straße 18-22	Bad Kissingen	1980	847	0971 829 0	kissingen.klinikbavaria.de
+33	GoFit	Röntgenstraße 1	Bad Kissingen	2027	901	0971 61011	www.gofit-badkissingen.de	Mo–Fr 8:30–22:00; Sa, So 10:00–18:00
+46				1972	3178
+50				1953	3182
+38	Vereinsheim TSV Thundorf	Kutschenweg 14	Thundorf i.UFr.	1950	3230
+39	Bayernhalle	Steinstraße 25	Bad Kissingen	2054	777
+53	Deluxe Bowling Center	Columbiastraße 19	Bad Kissingen	2078	796		deluxe-bowling-centre.com
+73	Städtische Musikschule Bad Kissingen	Geschwister-Scholl-Platz 3	Bad Kissingen	2064	811		www.badkissingen.de/stadt/bildung-und-soziales/bildungseinrichtungen/musikschule
+80	Universum Kino Palast	Geschwister-Scholl-Platz 2	Bad Kissingen	2058	815	0971 1400	www.kino-universum-bk.de	Fr, Sa 14:00–23:00; So–Di 14:00–20:15
+50				2063	838
+67	Bismarckturm Bad Kissingen			2121	897		www.bismarcktuerme.de/ebene4/bayern/badkiss.html
+66	Heimatmuseum Poppenlauer			2133	2348
+23	Dr. Uwe und Bettina Born	Hauptstraße 67	Maßbach	2114	2370	09733 9479
+38,41	FC Eintracht Poppenlauer			2146	2437
+67	Luchse			2244	378
+64	Wildpark Klaushof			2239	397			Apr–Okt Feiertag, Mo–So 9:00–17:45; Nov–März Feiertag, Mo–So 9:00–16:30
+65	Wald für die Seele			2176	543			Immer offen
+79	Naturbühne			2160	550
+66	Obere Saline	Obere Saline 20	Bad Kissingen	2217	694		www.badkissingen.de/kultur/museum-obere-saline	Mi–So 14:00–17:00
+72	Gemeindebücherei			2212	1240
+66	Heimatmuseum Nüdlingen			2208	1245
+1	Zahnarztpraxis Dr. Christian Hein	Schenkgasse 12	Nüdlingen	2221	1246
+60	Schützenhaus	Wurmerich 39		2150	1287
+39	Schlossberghalle	Josef-Willmann-Straße 7	Nüdlingen	2207	1301
+44				2210	1306
+46	Beachvolleyballplatz			2213	1307
+45				2210	1316
+39	Schulturnhalle	Josef-Willmann-Straße 9		2208	1317
+50				2198	1319
+52				2153	2372
+64	Streichelzone			2255	363
+67	Rotwild			2252	386
+38	TSVgg Hausen			2319	654
+67	Haarder Blick			2383	1293
+39	Mehrzweckhalle	Am Kleinfeldlein 1	Münnerstadt	2436	2108
+46				2390	4104
+66	Volkskundemuseum	Schloßstraße 26	Bad Bocklet	2546	605			Apr–Okt Di–Fr 14:00–17:00; Apr–Okt Feiertag, Sa–So 11:00–17:00; Apr–Okt Feiertag 1 Tag Di zu
+66	Museumsscheune			2548	606			Apr–Okt Di–Fr 14:00–17:00; Apr–Okt Feiertag, Sa–So 11:00–17:00; Apr–Okt Feiertag 1 Tag Di zu
+66	Schloss Aschach	Schloßstraße 24	Bad Bocklet	2546	613	09708 704188 20	www.museen-schloss-aschach.de
+66	Schulmuseum	Schloßstraße 22	Bad Bocklet	2549	616			Apr–Okt Di–Fr 14:00–17:00; Apr–Okt Feiertag, Sa–So 11:00–17:00; Apr–Okt Feiertag 1 Tag Di zu
+66	Graf-Luxburg-Museum	Schloßstraße 24	Bad Bocklet	2542	623			Apr–Okt Di–Fr 14:00–17:00; Apr–Okt Feiertag, Sa–So 11:00–17:00; Apr–Okt Feiertag 1 Tag Di zu
+34,33	Hill Yoga – Viola Hill	Weinbergweg 2	Münnerstadt	2501	1603	01515 612 48 49	hill-yoga.de
+67	Burghäuser Blick			2517	1606
+22	Thoraxzentrum Bezirk Unterfranken	Michelsberg 1	Münnerstadt	2511	1792	09733 620	www.tzbu.de/wir_ueber_uns/index.html
+24	Katja Bott			2500	1824
+16	Bettina Berger			2455	1923
+72	Stadtbibliothek			2500	1930
+23	Dr. Famulla			2511	1934
+29	Podologische Fußpflegepraxis Yvonne Sturmat	Am dicken Turm 14	Münnerstadt	2510	1935	09733 780500
+50				2525	1949
+66	Henneberg-Museum im Deutschordensschloss	Deutschherrnstraße 18	Münnerstadt	2499	1962	09733 8105 750	www.muennerstadt.de/freizeit-tourismus/museum/	Di–Fr 10:00–15:00; Sa, So, Feiertag 12:00–17:00; 24. Dez zu; 25. Dez zu; 31. Dez zu; 1. Jan zu; 7. Jan–31. März zu
+33	Fitnesswerkstatt Münnerstadt	Zentstraße 1	Münnerstadt	2535	1972
+67	Aussichtspunkt "Verlobungstempel"			2524	2012
+60	Bogenschießplatz Kgl. priv. Schützengesellschaft Münnerstadt 1356			2477	2055
+73	Musikschule	Schützenstraße 30	Münnerstadt	2466	2060		www.muennerstadt.de/leben-wohnen/bildungseinrichtungen/staedt-musikschule/
+41	FC 1946 Großwenkheim			2534	3087		www.fc46.de
+67	Grabfeldblick			2535	4578
+65	Märchenwald Sambachshof	Sambachshof 1	Bad Königshofen im Grabfeld	2451	4597	09761 2614	www.maerchenwald-sambachshof.de
+44,48,35,46	Zehnthalle	Neusetz 2	Bad Bocklet	2564	598
+72	Kath. Öffentl. Bücherei Aschach	Kirchplatz 4	Bad Bocklet	2569	641		aschach.koeb-unterfranken.de	Mi 17:00–18:30; 2. So im Monat 10:45–11:45; 4. So im Monat 10:45–11:45
+79	Neuer Pavillon			2622	780
+68	Saalestrand Bad Bocklet			2617	815
+41,40	TSV Bad Bocklet			2620	914
+67	Reichenbacher Blick			2560	1613
+56	Reit- und Fahrverein Großbardorf	Unterhofer Straße 13	Großbardorf	2644	3713
+39	Sulzfelder Sportplatz			2626	3978
+46				2673	695
+39	Beachvolleyball			2673	696
+44				2670	697
+24		Erlöserschwestern-Straße 6	Bad Bocklet	2677	730	09708 6304	horn-physiopraxis.de	Mo–Fr 8:00–20:00; Sa 8:00–12:00
+0,19	Praxis Dr. Stoll	Kleinfeldlein 3	Bad Bocklet	2677	733	09708 704310	praxis-drstoll.de	Mo–Do 8:00–11:30, 16:00–18:00; Mi 8:00–11:30; Fr 8:00–13:00; Feiertag zu
+10	Rehabilitations- & Präventionszentrum Bad Bocklet	Frankenstraße 36	Bad Bocklet	2705	815	09708 79 0	www.rehazentrum-bb.de
+39	Schulsportanlage			2667	815
+38,41,48	DJK WIndheim	Kreuzstraße 7	Münnerstadt	2653	1127		www.djk-windheim.de
+67	Michaelsbergblick			2738	2000
+67	Schlegelwarte			2656	2211
+52				2737	3666
+24,0	Physiotherapie Katja Demar	Raiffeisenstraße 35	Großbardorf	2705	3670	09766 9401258	physio-demar.de
+74	Musikheim	Raiffeisenstraße 35	Großbardorf	2707	3670
+29	Katy Lemmer Praxis für Podologie	Hauptstraße 25	Großbardorf	2683	3679	09766 9409939		Termine nach Vereinbarung
+53	TSV 1923 Großbardorf	Unterhofer Straße 11	Großbardorf	2655	3707		www.tsv-grossbardorf-kegeln.de
+39	Bioenergie Arena	Unterhofer Straße 11	Großbardorf	2655	3721		www.tsv-grossbardorf.de
+65	Kunstpark am Schloß			2734	4005
+67	Aussichtspunkt Grabfeldblick			2666	4313
+46				2842	140
+41,42,46	Sportplatz Wollbach			2844	156
+46				2826	929
+0	Stößel Hausarztpraxis	Riemenschneiderstraße 12	Bad Bocklet	2849	974	09708 248	www.hausarztpraxis-stoessel.de	Mo, Di 8:00–13:00, 15:30–17:00; Mi–Fr 8:00–13:00; Feiertag zu
+67	Lauertalblick			2769	1939
+24	MBphysio			2849	2322
+67	Aussichtspunkt Maria Bildhausen			2756	2905
+55	Golf Club Maria Bildhausen	Rindhof 1	Münnerstadt	2779	3061	09766 1601	www.golfclub-fahrenbach.de
+39	Sportheim DjK Kleinbardorf			2778	4137
+38	DJK Sportheim			2778	4139
+41	Sportheim Premich			2950	204
+39	Henneberg Sporthalle	Eckartspfad 1	Bad Bocklet	2883	974		badbocklet.de/unsere-marktgemeinde/infrastruktur/kommunale-einrichtungen/turnhallen/
+67	Dicker Turm			2872	1667
+38,41	SV Niederlauer	Turmstraße 1	Niederlauer	2948	1701
+87	Brieftaubentransportgemeinschaft Rhön e. V.	Am Erbiggraben		2939	1898
+67	Trau- und Aussichtspunkt			2855	2235
+67	Sky Walk			2896	2245
+23	Dr. med. Katalin Pánczél			3004	187	09701 9079643		Mi 8:00–12:00; Di 8:00–14:00; Fr 8:00–12:30; Mo 8:00–12:00, 14:00–18:30; Do 8:00–12:00, 13:00–17:00
+38	SV Unter-/Oberebersbach			3027	1233
+83	Haus- und Gartenfreunde Salz			2961	1932
+67	Panoramastein Rhönklub Zweigverein Salz			3049	2248
+38	DJK Löhrieth	Bildhauser Straße 40	Bad Neustadt an der Saale	2972	2532
+46				2981	4105
+38,60	Schützenhaus Schwabenklause			3002	4308		schwabenklause.bjvkoen.de/seiten/start/start.html
+24	Dümling	Kellereistraße 33	Bad Königshofen im Grabfeld	3002	4674
+44				3025	4685
+66	Museum für Grenzgänger	Martin-Reinhard-Straße 9	Bad Königshofen im Grabfeld	2999	4685
+66	Archäologisches Museum	Martin-Reinhard-Straße 9	Bad Königshofen im Grabfeld	2998	4686	09761 3979011	www.schranne.info/archaeologiemuseum/	Di–So 14:00–17:00
+44				3015	4696
+86	Jugendzentrum Bad Königshofen	Kellereistraße 59	Bad Königshofen im Grabfeld	3006	4698		www.jukunet.de/kontaktmoglichkeiten/
+23	Praxis Dr. Sauter	Eschenbachstraße 13	Bad Königshofen im Grabfeld	3044	4700	09761 2080		Mo, Do 8:30–12:00, 16:30–18:00; Di, Fr 10:00–12:00; Mi 8:30–12:00; nach Vereinbarung
+80	Stadtsaal-Lichtspiele	Kellereistraße 63	Bad Königshofen im Grabfeld	3008	4710		stadtsaal-kinos.de
+44	Shakehands-Arena			3032	4712
+33	Trainingspunkt			3002	4713
+24	Therapiepunkt			3002	4713
+50				2965	4725
+36				2967	4725
+36				3003	4729
+45				2963	4730
+40	Frankentherme			3009	4763		www.frankentherme.de
+66	Dorfmuseum Ipthausen	Linde 18	Bad Königshofen im Grabfeld	2997	4830
+72	Bücherei Hohenroth			3133	1730
+86	Bürgerhaus Hohenroth	Hauptstraße 11		3137	1732
+23	Kinesiologin Tanja Früh			3090	2065
+38	Vereinsheim Rhönklub Zweigverein Salz	Raiffeisenstraße 4	Salz	3066	2066		www.rhoenklub-salz.de	Jan–Dez Fr 19:00–0:00; Feiertag zu
+72	Bücherei Salz	Hauptstraße 12	Salz	3100	2095		salz.koeb-unterfranken.de
+30	Paola Campanelli			3067	2109
+33	Bodyform			3080	2110
+0	Dr. med Stefan Reiß	Hohe Markstraße 5	Salz	3071	2111	09771 5212
+1	Zahnarztpraxis Dr. Carmen Miholic	Frauenbergstraße 16	Salz	3074	2141	09771 6352863
+39	Schulturnhalle			3065	2157
+38	Vereinsheim DJK Salz	Hirtshorn 1	Salz	3066	2161
+60	Schützenverein Salz e.V.	Frauenbergstraße 26	Salz	3077	2169		www.schuetzenverein-salz.de
+46	Beachvolleyballfeld DJK Salz			3065	2179
+1	Zahnärztin Nancy Seufert	Stadtblick 17	Salz	3095	2187	09771 991500
+42	Tennishalle			3146	2200
+36				3139	2245
+67	Luitpold Höhe			3135	2275
+38	DJK Mühlbach e.V	Heuweg 50	Bad Neustadt an der Saale	3135	2290	09771 98692	www.djk-muehlbach.de
+41	Sportplatz			3134	3578
+0	Allgemeinmediziner Herr Baltzer			3145	3660
+0		Mittelweg 1	Saal a.d.Saale	3145	3660
+38	FSV Hohenroth	Am Sportplatz 28	Hohenroth	3180	1777
+1	Gemeinschaftspraxis Schmelmer			3164	1787
+0	Dr. med Günter Fröhling			3155	1789
+40	Schäferhundeverein Ortsgruppe Bad Neustadt			3158	1910
+27	Ludmila Barwitzki			3209	1973
+7	SHR Poliklinik Praxis	Berliner Straße 21a	Bad Neustadt an der Saale	3210	1977	09771 7049	www.poliklinik-srh.de	Mo–Do 8:30–11:30, 15:00–17:00; Mi, Fr 8:30–11:30
+27	Doris Halbig-Kolla	Mozartstraße 9	Bad Neustadt an der Saale	3211	2005
+39	Bürgermeister-Goebels-Halle	Schulstraße 14	Bad Neustadt an der Saale	3235	2023
+1	Dr. Med. Dent. Christian Schumann & Dr. Gross	Jahnstraße 1	Bad Neustadt an der Saale	3200	2056	09771 6355660		Mo–Mi 8:00–13:00, 14:30–18:00; Do 8:00–13:00, 14:30–17:00; Fr 8:00–15:00; Termine nach Vereinbarung
+46				3247	2064
+30	Heilpraktiker	Hedwig-Fichtel-Straße 18	Bad Neustadt an der Saale	3228	2066			Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+23	Dr. Delia Kuzman-Anton	Martin-Luther-Straße 12	Bad Neustadt an der Saale	3224	2088	09771 6876296		Mo, Do 8:30–13:00; Di, Mi 8:30–13:00, 14:00–17:00
+3	Gynäkologie Kolditz-Surkova	Hedwig-Fichtel-Straße 13	Bad Neustadt an der Saale	3229	2088
+30		Hedwig-Fichtel-Straße 4	Bad Neustadt an der Saale	3236	2100
+60	Königlich privilegierte Schützengesellschaft			3203	2103
+23	Gemeinschaftspraxis Dr. Weiher und Pladek-Weier	Goethestraße 15G	Bad Neustadt an der Saale	3243	2109			Mo, Di, Do 7:30–12:00, 16:00–18:00; Mi, Fr 7:30–12:00
+23	Bernd Weier	Goethestraße 15 g	Bad Neustadt an der Saale	3241	2111	09771 4099		Mo–Fr 7:30–12:00; Mo, Di, Do 16:00–17:30
+33	Body & Health Butler			3235	2128
+0	Dr. med. Paul Kokott	Bauerngasse 25	Bad Neustadt an der Saale	3227	2130	09771 8096		Mo–Fr 8:30–11:30, Di 16:00–17:30; nach Vereinbarung
+0	Dr. med. Markus Henzi	Bauerngasse 25	Bad Neustadt an der Saale	3227	2130	09771 8096		Mo–Fr 9:00–11:00, Di 15:30–16:30; nach Vereinbarung
+27	Logopädie Alexander Stäblein			3237	2131
+1,2	Dr. Gerhard Zeisner			3234	2137
+16	Ingo Ehret			3217	2138
+1	Andreas Hanshans			3233	2138
+33	EMSlounge			3214	2138
+4,8	Dr. med. Christian Rudolf und Dr. med. Stefanie Mölter	Otto-Hahn-Straße 1	Bad Neustadt an der Saale	3247	2139	09771 4040		Mo–Fr 7:30–8:00 Telefonsprechstunde; Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00, Di 15:00–17:00, Fr 14:00–16:00
+1	Dr. med. dent. Ulrich Dietz	Otto-Hahn-Straße 1	Bad Neustadt an der Saale	3247	2139	09771 2633		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+66	Wagstädter Heimatstuben			3211	2140
+72	Pfarrbücherei Mariä Himmelfahrt			3235	2142
+6	Dr. Rauch & Dr. Pfister	Mühlbacher Straße 4	Bad Neustadt an der Saale	3202	2145	09771 2026	www.augenarzt-badneustadt.de	Mo–Do 9:00–12:00; Fr 9:00–13:00; Mo, Di, Do 15:00–17:00; Außerhalb der Öffnungszeit nach telefonischer Vereinbarung
+36				3207	2145
+28,16	Praxis für Kinder- und Jugendlichenpsychotherapie	Hohnstraße 17	Bad Neustadt an der Saale	3216	2158	09771 9069599	www.psychotherapie-schwartz.de	Termine nur nach Vereinbarung
+77	VHS Bad Neustadt	Alte Pfarrgasse 3	Bad Neustadt an der Saale	3238	2159	09771 9106 401	www.vhs-nes.de
+72	Stadtbibliothek Bad Neustadt	Alte Pfarrgasse 3	Bad Neustadt an der Saale	3236	2162			Mo–Fr 10:00–18:00; Mi 14:00–18:00; Sa, So, Feiertag zu
+28	Dipl.-Psychologin Alexandra Gräter	Apothekengasse 5	Bad Neustadt an der Saale	3232	2167	09771 98414		Termin nach Vereinbarung
+0	Facharzt Thomas Weber	Apothekengasse 5	Bad Neustadt an der Saale	3232	2167	09771 5759		Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00, Di, Fr Nachmittag, nach Vereinbarung
+37	Sauna im Triamare			3206	2180		www.triamare.de	Mo–So, Feiertag 9:00–22:00, Di 9:00–22:00 offen Damensauna
+46				3192	2182
+1	weinreich + brandt	Spörleinstraße 4-6	Bad Neustadt an der Saale	3234	2184	09771 17370	www.weinreich-brandt.de
+40	Triamare	Mühlbacher Straße 15	Bad Neustadt an der Saale	3198	2187	09771 630995 0	www.triamare.de	Mo–So 9:00–21:00
+1	Marek Dembowski	Roßmarktstraße 27	Bad Neustadt an der Saale	3228	2194	09771 2612		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00, Fr 13:00–17:00
+46				3206	2198
+50	Skatepark			3213	2199
+14,21	Nieren Diabetes Praxis Dr. med. Wons	Am Zollberg 2-4	Bad Neustadt an der Saale	3236	2201	09771 6301130	nieren-diabetes-praxis.de
+45				3215	2204
+31	Orchideen Thai & Wellness Massage	Otto-Hahn-Straße 55	Bad Neustadt an der Saale	3237	2206			Di–Sa 10:00–19:00 Nur nach telefonischer Vereinbarung
+80	Starlight Kino	Meininger Straße 2	Bad Neustadt an der Saale	3248	2214	09771 996170	www.neskinos.de
+22	Psychosomatische Klinik Bad Neustadt	Kurhausstraße 31	Bad Neustadt an der Saale	3180	2249	09771 6770	psychosomatik.campus-nes.de
+28	Psychsomatik Tagesklinik			3184	2253		http://campus-nes.de/psychosomatische-klinik/behandlungsangebot/tagesklinik.html
+0	Dr. med. Mareike-Christine Noack	Schloßplatz 4	Bad Neustadt an der Saale	3187	2257	09771 990227		Mo–Fr 9:00–11:00; Sa, So zu, Mo, Do 16:00–18:00
+30	Ines Freifrau von u. zu Guttenberg			3189	2258	09771 6352835		Termin nach Vereinbarung
+28,22	Adaptionseinrichtung 'Maria Stern'	Kurhausstraße 32	Bad Neustadt an der Saale	3184	2261	09771 905 43100	saaletal.campus-nes.de/behandlungsangebot/unsere-kliniken/adaption-maria-stern.html
+30	Heilpraktikerin Larisa Wegmann	Waldweg 12	Bad Neustadt an der Saale	3182	2283	09771 9173525		Termin nach Vereinbarung
+22	Saaletalklinik	Salzburgweg 7	Bad Neustadt an der Saale	3240	2301	09771 905 0	saaletal.campus-nes.de/haus-saaletal-gmbh.html
+23	Dr. Waldemar Nied	Salzburgweg 13	Bad Neustadt an der Saale	3246	2323
+8	OrthoCentrum Saale	Von-Guttenberg-Straße 16	Bad Neustadt an der Saale	3238	2340	09771 6631100	www.orthocentrum-saale.de	Mo–Do 8:00–17:00 nach Vereinbarung; Mi, Fr 8:00–13:00 nach Vereinbarung; Feiertag zu
+22	Rhönklinikum			3237	2343		www.campus-nes.de/fileadmin/FILES/CAMPUS_NES/Aktuelles/Downloads/Flyer_Campus_Uebersicht_web.pdf
+1	dentaMEDIC	Von-Guttenberg-Straße 16	Bad Neustadt an der Saale	3236	2343	09771 63095140		Mo–Do 7:30–17:00, Fr 7:30–14:00, Sa, So, Feiertag zu
+23	Ärztlicher Notdienst Bereitschaftspraxis	von-Guttenberg-Straße 11	Bad Neustadt an der Saale	3228	2344			Mo, Di, Do 18:00–21:00; Mi, Fr 17:00–21:00; Sa, So, Feiertag 9:00–21:00
+12	Praxis Marlena Pivarciova	Von-Guttenberg-Straße 16	Bad Neustadt an der Saale	3238	2348	09771 6631150	www.campus-nes.de/medizin-pflege/praxen-und-ambulante-angebote/unsere-partner-im-zam.html	Mo, Di 8:30–12:00, 15:00–18:00; Mi, Fr 8:30–12:00; Do 8:30–12:00, 15:00–19:00
+22	Neurologische Klinik	von-Guttenberg-Straße 10	Bad Neustadt an der Saale	3245	2388	09771 908 83100	www.campus-nes.de/behandlungsangebot/unsere-kliniken/neurologie-und-neurologische-intensivmedizin.html
+86	Jugendraum Dürrnhof			3161	2576
+86	Jugendclub Rödelmaier	Schloßhof 4		3218	2779
+38,41	SV Eichenhausen			3211	3124
+23	Thomas Smolin;Annette Altmann;Jochen Wondra;Ulrike Müller;Ekkehard Görlich	Gartenstraße 55	Bad Neustadt an der Saale	3258	1990
+24	Physiotherapie- /Krankengymnasikpraxis Michael und Barbara Rosilius	Wiesenstraße 2	Bad Neustadt an der Saale	3262	1994		http://www.kgpraxis-rosilius.de
+24	Rosilius Michael & Barbara	Wiesenstraße 2	Bad Neustadt an der Saale	3262	1995
+33	Olymp Fitnesscenter			3263	2027
+2	Kieferorthopädie Orth			3270	2037
+23	Axel Reichelt			3320	2064
+23	Point Center	Gartenstraße 11	Bad Neustadt an der Saale	3263	2081		http://www.point-center.de
+23	Praxis Veszpremi	Gartenstraße 11	Bad Neustadt an der Saale	3262	2083
+23	NESSA Klinik			3263	2085		http://www.nessa-klinik.de/index.php/
+1	Tatjana Lazutin - dentaMEDIC	Gartenstraße 12	Bad Neustadt an der Saale	3266	2090			Mo–Fr 7:30–18:00
+38	TSV Brendlorenzen			3259	2123
+39	Landkreis Sporthalle	Franz-Marschall-Straße 8	Bad Neustadt an der Saale	3263	2185
+33	Gesundheitszentrum Swoboda	Industriestraße 15	Bad Neustadt an der Saale	3332	2250	09771 63 55 955	www.ergo-swoboda.de
+33	Zeus The Gym	Borsigstraße 19	Bad Neustadt an der Saale	3336	2290		www.zeus-gym.de
+21,14	Haus 12 - Ambulantes Dialyse- und Diabeteszentrum			3250	2318
+87	Fischerhaus	Königshofer Straße 2	Bad Neustadt an der Saale	3299	2342
+60	Burgschützen Herschfeld	Promenadenstraße 14	Bad Neustadt an der Saale	3287	2361
+1	Klaus Lierheimer	Friedhofstraße 2a	Bad Neustadt an der Saale	3305	2381	09771 991797	www.zahnarzt-lierheimer.de	Mo–Fr 8:00–12:00, 15:00–18:00
+72	Bücherei	Kirchstraße 9	Bad Neustadt an der Saale	3293	2393
+45				3275	2400
+16	Dr. med. Irmgard Mühlenkamp	Liebenthaler Straße 5	Bad Neustadt an der Saale	3288	2403	09771 991901		Sprechzeiten nur nach Vereinbarung
+45		Bergstraße	Bad Neustadt an der Saale	3262	2405
+31	Massagestudio WellNES	Finkenweg 2	Bad Neustadt an der Saale	3263	2425	09771 91 78 611	http://www.wellnes-massagestudio.de
+51	Bikepark			3310	3510
+39	Turnhalle			3303	4331
+45	Basketballplatz			3304	4345
+41	Sportheim Schmalwasser			3395	369
+41	DJK Windshausen 1957			3389	1343
+23	Dr.med. P. Metz			3367	1381			Mo, Do 9:00–11:00, 17:00–19:00; Di, Fr 9:00–11:00, 15:00–17:00; Mi 9:00–11:00
+38,60,40	Königlich Privilegierte Schützengesellschaft Bad Neustadt	Theodor-Jopp-Straße 3	Bad Neustadt an der Saale	3412	2223	097712328	www.sgnes.de	Di 19:00–22:00
+33	Athletics Fittnesstudio	Industriestraße 21	Bad Neustadt an der Saale	3370	2239	09771 6883056		Mo–Fr 8:30–22:00; Sa 10:00–17:00; So 10:00–15:00
+67	Rhönblick 2016			3435	3645
+67	Am weissen Turm			3435	3648
+40	Freischwimmbad			3395	3927
+1	Georg Vogel	Kreuzbergstraße 53a	Sandberg	3483	66			Nach Vereinbarung
+86	Bürgerhaus	Kirchweg 6	Schönau a.d.Brend	3547	1120
+46				3511	1230
+40	Badesee Burgwallbach			3518	1242		www.schoenau-brend.de/badesee-burgwallbach	Sonnenaufgang–Sonnenuntergang
+40,68	Burgwallbacher See			3520	1249		www.rhoentourist.de/burgwallbacher-see.html
+72	Pfarrbücherei	Bühlstraße 3	Heustreu	3547	2600		www.pfarrei-heustreu.de/pfarrbuecherei	Do 16:00–17:00; So 11:00–12:00; Feiertag zu
+33	Super Mama Fitness			3550	2831
+83	Obst- und Gartenbauverein Hollstadt			3519	2855
+72	Katholische Bücherei			3532	2890
+23	Dr. med. Ulla Mack-Ziegler	Hauptstraße 29	Hollstadt	3529	2892
+39	Sporthalle Hollstadt	Jahnstraße 1	Hollstadt	3495	2935
+22	Klinik Neumühle	Neumühle 3	Hollstadt	3503	3058		www.rhoen-klinikum-ag.com/rka/cms/stk_2/deu/57962.html
+46				3606	1832
+56	Reitclub Rhön e.V.	Gebsattelstraße 14	Bad Neustadt a.d.Saale	3628	1837
+38,60	Schützenverein Lebenhan			3628	1855
+24,26	Ergotherapie Tina Holzheimer			3607	1868
+39	Mehrzweckhalle Wollbach			3599	2272
+46				3600	2280
+60	Schützenverein Heustreu	Talstraße 25	Heustreu	3564	2647
+67	Aussichtspunkt Erntekrone			3568	2687
+86	Jugendheim			3565	3418
+78	Musikheim			3606	3540
+40	Schwimmbad	Schwimmbadstraße		3634	3597
+39	DJK Wargolshausen			3587	3616
+86	Jugend-Container			3622	3635
+60	Schützenverein Auerhahn	Altdorf 10	Höchheim	3585	4298		www.sv-auerhahn-gollmuthhausen.de
+46				3585	4302
+39	Sportplatz			3621	4510
+49	Kletter- & Erlebnispark Kreuzberg			3740	27	0151 52 543 840	www.kletterwaldrhoen.de
+23	Praxis Bayer/Leber/Hagen	Mühlweg 13	Wollbach	3691	2283	09773 911111	www.praxis-wollbach.de	Mo, Di, Do 8:30–12:00, 15:00–18:00; Mi, Fr 8:30–12:00
+38,60	Schützenverein Bahra			3819	3309
+86	Kloster Wechterswinkel			3870	2209
+67	Deutsch-deutsches Freilandmuseum			3900	4071
+39	Schulturnhalle			4003	24
+39	Helmut-Becker-Halle			4005	25
+33	Körper360	Marktplatz 13	Bischofsheim i.d.Rhön	4010	73
+0	Gemeinschaftspraxis Kahl/Knaier	Herrngasse 2	Bischofsheim i.d.Rhön	4017	76	09772 91250	www.wehming-kahl.de	Mo, Do 8:00–12:00, 16:00–17:00; Di 8:00–12:00, 16:00–20:00; Mi 8:00–12:00; Fr 8:00–13:00
+1	Dr. Thomas Weigand	Marktplatz 2	Bischofsheim i.d.Rhön	4008	82	09772 269	drthomasweigand.de	Mo–Do 7:00–12:00, 14:00–18:00; Fr 7:00–12:00, 14:00–16:30
+66	Ausstellung SACRA			4005	84
+23	BRK Rettungswache Bischofsheim			4004	106
+29	Gehwohl Fussplege			3995	123
+50,51,45	Funpark 4 seasons			3971	181
+40	Freibad Bischofsheim	Kissinger Straße 51	Bischofsheim i.d.Rhön	3963	193	09772 321	www.bischofsheim.info/natur-freizeit/wassersport
+46				3958	196
+67	Keltenwall			3951	2657
+74	Musikverein Oberstreu			4049	2859
+67	BTv 4x4			4037	4368
+60	Schützenhaus			4062	2339
+87	Behrunger Carnevals Verein	Bahrastraße 10	Grabfeld	4109	4142		bcv-behrungen.de
+45				4202	126
+44				4202	130
+67	Bischofsheim Blick			4224	228
+66	Dokumentationszentrum Hainbergkaserne	Wiesentalgraben 116	Mellrichstadt	4167	2838		www.dokumentationszentrum-hainbergkaserne.de
+10	Ute Schloe Ärztin, Internistin	Beethovenweg 12	Mellrichstadt	4234	2962
+44				4194	3006
+38,42	Tennis Clubhaus	Hendunger Straße 4	Mellrichstadt	4195	3022
+42	Tennisclub rot-Weiß Mellrichstadt e.V.	Hendunger Straße 4	Mellrichstadt	4198	3022
+38,42	Tennishalle Tennisclub	Hendunger Straße 4	Mellrichstadt	4193	3024
+67	Kreuzbergblick			4274	32
+57	Segelsportverein Mellrichstadt			4323	2894
+50				4251	2987
+23	Dr. Azad Saadat	Hauptstraße 60	Mellrichstadt	4265	3003	09776 7093570	kardiologie-mellrichstadt.de	Mo–Fr 8:00–12:15; Di, Do 8:00–12:15, 15:00–17:00
+0	Die Hausärzte - Praxis Mellrichstadt	Hauptstraße 60	Mellrichstadt	4265	3003	09776 5048	www.diehausaerzte-met.de
+66	Salzhaus Heimatmuseum			4253	3003		www.mellrichstadt.de/kultur-freizeit/museen	Mai–Okt: Mi 15:00–17:00; So 14:00–16:00
+33	Gesundheits- & Kampfkunstschule e.V.			4340	3004
+66	Fronhof	Fronhof 5	Mellrichstadt	4252	3004
+1	Dr.Gensler			4265	3011
+1	Dr. Y. Stelzel	Marktplatz 14	Mellrichstadt	4283	3017	09776 1337	dr-stelzel.de	Mo, Di 8:30–12:30, 14:00–18:00; Mi 8:30–12:30; Do 8:30–12:30, 14:00–18:00; Fr 8:30–12:30
+0	Dr.med. Dr.med.univ. Sebastian Dietl	Hauptstraße 40	Mellrichstadt	4274	3017
+74	Sängerverein Proberaum	Marktplatz 2	Mellrichstadt	4287	3022
+77	Volkshochschule	Marktplatz 2	Mellrichstadt	4285	3022
+86	Bürgerhaus			4285	3023
+1	dentaMEDIC Mellrichstadt (ZA David Streit)	Stockheimer Straße 12	Mellrichstadt	4340	3026
+1	Daria Zimmermann	Hauptstraße 33-35	Mellrichstadt	4285	3026
+0	Dr. Reinhold Haas/ Dr. Gloria Haas	Hauptstraße 29	Mellrichstadt	4287	3026	09776 233		Mo, Fr 9:00–11:00, 14:00–15:00; Di, Do 9:00–11:00, 16:00–18:00; Mi 9:00–11:00; nach Vereinbarung
+24	Gerd Filbig	Stockheimer Straße 12	Mellrichstadt	4338	3027
+66	Kreisgalerie			4300	3032
+72	Stadtbücherei	Bauerngasse 63	Mellrichstadt	4298	3039
+40	Wellenbad			4270	3068
+40	Freibad beheizt			4267	3070
+33	e2 Training & Prävention	Bahnhofstraße 17	Mellrichstadt	4269	3075	09776 7048470	e2-gesundheit.de	Mo 8:30–20:00; Di 8:30–13:00, 14:30–20:00; Mi 8:30–18:00; Do 8:30–13:00, 14:30–20:00; Fr 8:30–13:00, 14:30–18:00; Sa 8:30–12:00; So zu
+40	Sportbad Hallenbad Mellrichstadt	Bahnhofstraße 17	Mellrichstadt	4268	3075	09776 1315	www.mellrichstadt-rhoen.de/schwimmen.html	Mo, Mi–Fr 14:30–21:00; Di, Sa 14:30–18:00; So 9:00–18:00; Fr 7:00–8:00
+44				4312	3100
+87	Mellrichstädter Karnevalsverein MKG	Hohlweg 1	Mellrichstadt	4269	3105
+85	Hundefreunde Mellrichstadt e.V.			4312	3173
+39	Dreifach-Turnhalle	Sonnenlandstraße 25	Mellrichstadt	4300	3183
+46				4306	3184
+60	Schützenhaus			4253	3287
+86	Jugendclub Wolfmannshausen e. V.			4293	4582
+38,41	DJK Wolfmannshausen	Westenfelder Straße 10	Grabfeld	4285	4646		djk-w.jimdofree.com
+72	Landfrauenbibliothek Römhild			4322	4925	015207450080	www.mzh-westenfeld.de/bibliothek	Di 15:00–17:00
+66	Deutsches Tabakpfeifenmuseum	Rathgeberstraße 4	Oberelsbach	4418	1182			Geschlossen auf unbekannte Zeit
+1	Dr. Susanne Ritz	Oberwaldbehrunger Straße 20	Oberelsbach	4400	1236	09774 9206	www.ritz-dental.de
+0	Die Hausärzte Dr. Michael Günther	Oberwaldbehrunger Straße 20	Oberelsbach	4400	1237	09774 858 888 1
+56	Reithalle			4397	2412
+56	Reit- und Fahrverein Ostheim			4396	2413
+72	Gemeindebibliothek Berkach			4369	3999	036944 5820
+67	Ostheimer Warte			4476	1928
+42	Tenniscenter Ostheim/Rhön	Ludwig-Jahn-Straße 16	Ostheim vor der Rhön	4503	2222
+38,41	Vereinsheim und Fliegerhalle Segelfliegergemeinschaft Ostheim			4473	2558
+38,35	Taekwondo Rhön-Grabfeld e.V	Mellrichstädter Straße 17	Stockheim	4528	2793		http://www.taekwondo-rhoen.de
+67	Galgenturm			4475	3107
+24	Physiotherapie Kerstin Schmidt	Am Gemeinderasen 8	Mellrichstadt	4483	3454		http://www.physio-schmidt.net/Website/Willkommen.html
+44				4451	3464
+66	Heimatmuseum Nordheim	Ecke 6	Grabfeld	4533	4000	036944 51325
+87	Karnevalsverein Nordheim	Straße nach Berkach 15	Grabfeld	4528	4031
+84	Angelverein Nordheim/Grabfeld e.V.	Straße nach Berkach 9	Grabfeld	4533	4033
+24	Dagmar Otto	Nordheimer Straße 17	Grabfeld	4541	4313	036944 52383
+0	Dr. med. Anne-Kathrin Wolf	Nordheimer Straße 1	Ostheim vor der Rhön	4577	2261	09777 1311
+54	Miniaturgolfclub Ostheim			4606	2309			Di–Sa 17:30–21:00; So, Feiertag 11:00–21:00; Mo zu
+45				4613	2314
+1	Zahnarzt-Praxis Jana Hintz	Gartenstraße 20	Ostheim vor der Rhön	4565	2317	09777 553	zahnarztostheimrhoen.de	Mo, Di, Do, Fr 8:00–12:00; Mo, Do 14:00–18:00; Di 14:00–19:00
+66	Kirchenburgen Museum			4593	2318			Sa, So, Feiertag 14:00–17:00
+50				4604	2320
+40	Hallenbad Ostheim v.d.Rhön			4611	2321		www.ostheimrhoen.de/freizeit/hallenbad-2/	Di 16:00–18:30; Mi 16:00–20:00; Do 15:30–18:30; Fr 15:30–19:00; Sa 14:00–18:00
+46				4606	2321
+72	Stadtbücherei			4592	2322	09777 917060		Mo, Do 15:00–18:00; Di 14:00–19:00; Feiertag zu; Mi 15:00–18:00, 10:00–12:00; Fr 12:00–16:00
+45	Mini-Basketball- und Fußballplatz			4604	2324
+29	Kathrins Fußpflege			4576	2338
+0	Dr. Marcus Memmler	Marktstraße 2	Ostheim vor der Rhön	4581	2344	09777 737		Mo–Fr 9:00–13:00; Di, Do 17:00–19:00
+66	Orgelbaumuseum	Paulinenstraße 20	Ostheim vor der Rhön	4586	2350		orgelbaumuseum.de	Feiertag, Mi–So 13:00–17:00; Mi–Sa 10:00–12:00
+1	Zahnarzt-Praxis Dr. Topitsch/ Knab	Senselsweg 4	Ostheim vor der Rhön	4609	2358	09777 9229
+33,35	WingTsun Akademie Trabert	Hohe Straße 23	Ostheim vor der Rhön	4604	2393	09779 840	www.wingtsun-trabert.de
+39	TSV Stockheim			4622	2649
+44				4592	2734
+52				4591	2736
+84	Angelverein Schwickershausen e.V.	Zum Töpfermarkt 1	Grabfeld	4563	3704
+72	Gemeindebibliothek Schwickershausen			4564	3705	036944 5820
+87	Heimatverein Schwickershausen e.V.	Zum Töpfermarkt 3	Grabfeld	4565	3709	036944 50985
+0	Hausarztpraxis Michael Steiner	Hauptstraße 24	Grabfeld	4551	4362	036944 54265	www.hausarztpraxis-steiner.de	Mo 7:30–11:30, 15:00–18:00; Di 7:30–11:30; Mi, Fr 7:30–12:00; Do 7:30–11:30, 15:00–17:00
+67	Gebablick			4564	4731
+72	Gemeindebücherei Sondheim			4653	1578			Di 16:00–18:00
+84	Angelverein Nordheim v. d. Rhön			4699	1906
+38,60	Schützenverein Diana e.V.			4708	2464		schuetzenverein-diana-ostheim.de.tl
+38,60	Schützenhaus Stockheim			4653	2786
+44				4702	4390
+67	Turm Rother Kuppe			4811	1025
+67	Rother Kuppe auf dem Turm			4811	1026
+40	Rother Lagune			4789	1028
+53	Bowling im Wald			4798	1068			Mo–So, Feiertag 10:00–21:00
+39	Fun-Wiese			4814	1070
+46				4812	1072
+67	Silbersee			4838	1152
+86	Bürgersaal	Marktplatz	Nordheim v.d. Rhön	4779	1841			Belegung nur nach Buchung
+86	Bürgerkeller	Marktplatz	Nordheim v.d. Rhön	4779	1841			Belegung nur nach Buchung
+87	Obstkeller			4802	1843
+86	Kulturscheune	Marktplatz	Nordheim v.d. Rhön	4778	1843			Belegung nur nach Buchung
+74	Gesang- und Musikverein Nordheim			4786	1847
+24	Physiotherapie Hahner			4777	1850
+39	Turnhalle	Jahnstraße 4	Nordheim v.d. Rhön	4802	1853
+38,39	TSV Nordheim	Jahnstraße 4	Nordheim v.d. Rhön	4801	1853	09779 6366
+4	Kinderarztpraxis Nordheim	Neustädtleser Str. 1a		4815	1869	09779 8589148	www.kinderarztpraxis-nordheim.de	Mo, Di, Do 8:00–12:00, 14:00–16:30; Mi, Fr 8:00–13:00
+0	Praxis Weber/ Dombrowski	Neustädtleser Straße 1	Nordheim v.d. Rhön	4817	1870	09779 488		Mo–Fr 7:30–12:00, Di, Do 16:30–19:00
+67	Karl-Baier-Bank			4809	1912
+56	Reiterhof am Waldrand	Willmarser Straße 30		4778	2605	09777 3213	http://reiterhof-am-waldrand.de
+66	Grenzmuseum			4836	3356			Immer offen
+38,41	SV Jüchsen 05			4830	4951
+53	Kegelbahn			4786	4969
+67	ehem. US-Beobachtungsstellung			4881	3319
+24	Benedikt Schmitt			4999	48
+63,38	MSC Nordheim			4972	1795		www.msc-nordheim.de
+56	Reitstall Familie Virus	Graf-Alfred-von-Soden-Straße 15	Nordheim vor der Rhön	4960	2149	09779 858966
+79	Naturtheater Bauerbach	Straße zur Naturbühne 1	Grabfeld	4987	3762	036945 50000	http://www.naturtheater-bauerbach.de
+79	Waldbühne Bauerbach	Straße zur Naturbühne 1	Grabfeld	4987	3764		http://www.naturtheater-bauerbach.de
+66	Schiller-Museum Bauerbach			4986	3902
+39	SV Eintracht Wölfershausen e.V			4968	4356
+86	Bürgerzentrum Neubrunn			4989	4681
+72	Gemeindebibliothek Neubrunn			4985	4700	036843 7920	www.vg-dolmar-salzbruecke.de/verzeichnis/mandat.php?mandat=174795&kategorie=1	Mo 16:00–19:00

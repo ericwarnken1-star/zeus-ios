@@ -1,0 +1,2486 @@
+0	Dr. med. Björn Geldmacher	Westfalendamm 268	Dortmund	42	82	0231 9277590	www.dr-geldmacher.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+24	Physiopraxis und Ärztehaus Stadtkrone Ost	Europaplatz 11	Dortmund	16	223
+33	Caldea			7	225		caldea-dortmund.de
+20	Radiologische Praxis Dres. Med. N. Amirfallah & B. Knoben	Europaplatz 7		15	251	0231 7250500	www.die-radiologen.de	Mo–Do 8:00–20:00; Fr 8:00–18:00
+1	Praxisklinik Nilius	Londoner Bogen 6	Dortmund	9	254	0231 47644764	www.niliusklinik.de	Mo–Do 7:00–18:00; Fr 7:00–14:00; Sa, So, Feiertag zu
+24,30	panta rhei - Physiotherapie und Naturheilverfahren	Stockholmer Allee 18	Dortmund	40	255	023147777985	www.pantarhei-dortmund.de
+1	Lukas & Lukas			38	263
+1	Volker Bleuel			48	338	0231 9453530	http://www.zahnarzt-bleuel.de
+45				35	426
+44				39	431
+22	LWL-Klinik Dortmund Elisabeth-Klinik			27	475	0231 9130190	www.lwl-jugendpsychiatrie-dortmund.de
+22	Allgemeinpsychiatrische Tagesklinik	Allerstraße 1	Dortmund	46	482
+1	Dr. Leonie Höhl			1	561			Nach Vereinbarung
+44				46	578
+43,33,44,35	Elite Fitzone	Köln-Berliner Straße 144	Dortmund	2	730		elitefitzone.de
+27	Sophia Bettin			11	1152			Termine nach Vereinbarung
+29	Kapteinat			7	1158
+86	Familienbüro Holzwickede	Hauptstraße 28		18	1161	02303 272251
+50,45				47	1172
+1	Howi Zahnarztpraxis	Hauptstraße 3	Holzwickede	27	1174
+52				11	1178
+28	Praxis für Psychotherapie			29	1180
+27	Julia Bitter			28	1181
+23	Ärztehaus Holzwickede			5	1186
+33	ME T!ME			33	1190
+24	Hay Physio			40	1199
+44				47	1423
+46				46	1436
+72	Gemeindebibliothek			37	1723
+67	Bismarckturm Unna	Hubert-Biernat-Straße 3	Fröndenberg/Ruhr	4	2070		bismarckturm-unna.de	Apr–Okt: So, Feiertag 11:00–15:00; Nov–März: 1. So im Monat 13:00–15:00
+41	SV Bausenhagen			35	2935
+56	Theo Arndt / Reitverein Birkenbaum			14	3521
+46				3	3831
+50				5	3832
+63	MFC-Modellflug-Club Ense			21	4396
+44				41	4517
+51				12	4557
+33	MiLa Fit GmbH	Zur Waterlappe 7	Ense	15	4570
+8	Facharztpraxis für physikalische und rehabilative Medizin	Kirchplatz 16	Ense	39	4587	02938 97942 0	www.rehamedizin-ense.de	Mo–Do 8:00–12:00, 14:30–17:30; Mi, Fr 8:00–12:00
+24	Physiotherapie Ense	Am Spring 22	Ense	37	4590	02938 9875848	www.physiotherapie-ense.de	Mo–Do 7:30–20:00; Fr 7:30–14:00; nach Vereinbarung; Sa, So, Feiertag zu
+23	Dr. Groß	Paderborner Straße 81	Dortmund	150	56	0231 59 35 77	www.dr-michael-gross.de	Mo–Fr 8:00–11:30, Mo, Di 15:30–17:30
+1	Dr. med. dent. Carolin Wespel	Windmühlenweg 51	Dortmund	64	64	0231 595011	www.drwespel.de	Mo–Di 9:00–13:00, 15:00–19:00; Mi 7:00–12:00; Do 8:00–16:00; Fr 7:00–12:00
+44				133	96
+36				131	102
+86	Jugendtreff Winkelriedweg			86	106			Di–Fr 16:00–20:00
+44				78	112
+38	SV Körne 83 e.V.			87	120
+44				109	128
+34,33	Yoga-Haus			62	129			Mo, Fr 11:00–12:00
+39	Galopprennbahn Dortmund	Rennweg 70	Dortmund	149	284		dortmunder-rennverein.de
+44				116	322
+36				117	405
+22	LWL-Klinik Dortmund			71	505	0231 450301	www.lwl-klinik-dortmund.de
+22	Wilfried-Rasch-Klinik	Leni-Rommel-Straße 207	Dortmund	82	549	0231 450302	www.lwl-forensik-dortmund.de
+23	LWL Tagesklinik Suchttherapie			74	568
+29	G. Bloßfeld			133	593			Nach Vereinbarung
+1	Irina Radionova			89	1180
+41	Montanhydraulik-Stadion			50	1277
+38	Tus Elch Holzwickede Vereinsheim	Friedrich-Ebert-Straße 6	Holzwickede	121	1314
+44				139	1368
+40	Freibad Schöne Flöte			51	1408
+33	Fit'n Well			56	1427
+67	Billmerich Türkenstraße Aussicht SW-W-NW und O-NO			94	1737
+63	Modellflugplatz des Modellflugclub Albatros e.V.			146	3242
+55	Golfclub Werl e.V.	Am Golfplatz 1	Werl	149	3806	02377 6307	www.gc-werl.de
+56	Reiterhof Ruhne	Am Knapp 4	Ense-Ruhne	131	4540		http://www.reiterhof-ruhne.de
+52				93	4948
+6	MVZ Augenärzte	Körner Hellweg 34	Dortmund	156	17
+23	Praxis Wojkowiak			155	33			Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–17:00
+31	Baan Nong Traditionelle Thai Massage & Spa			161	45		www.baan-nong.de	Mo–Fr 10:00–19:00; Sa 10:00–17:00
+52				164	54
+44				232	62
+8,25,19	Thomas Hüfner	Körner Hellweg 74	Dortmund	161	63	023113715300	www.orthopaede-dortmund.net	Mo–Fr 8:00–12:00
+1	Dr. med. Fleischer	Körner Hellweg 74	Dortmund	162	65	0231 51 10 61	www.zahnarztpraxis-fleischer.de	Nach Vereinbarung
+1	ZMVZ Am Zehnthof	Körner Hellweg 91-93	Dortmund	163	93	0231595429	http://www.amzehnthof-zmvz.de	Mo–Fr 8:00–12:30, Mo, Di, Do 14:30–18:00
+28	Dipl. Psych. A. Yavuz			163	93			Mo–Fr 8:00–8:40
+33	SportBox	Alte Straße 29	Dortmund	191	109	0231 5620720	www.sportbox-dortmund.com	Mo–Do 9:00–22:00; Fr 9:00–21:00; Sa, So, Feiertag 10:00–18:00
+24	Physiotherapiepraxis Andreas & Bianca Weiner			180	114			Mo, Fr 7:30–15:30; Di, Do 7:30–20:15; Mi 7:30–16:30
+83	Gartenverein Friedlicher Nachbar e.V.			157	134	015770382052	http://www.gv-friedlicher-nachbar.de
+44				162	139
+0	Dr. Andreas Kocybik	Wambeler Hellweg 27	Dortmund	194	141	0231 597565	www.praxisdrkocybik.de	Mo–Do 7:30–11:30; Mo, Di, Do 15:00–17:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Dr. Bartling	Wambeler Hellweg 68	Dortmund	210	172	0231 590081	www.drbartling.de	Mo, Do 7:00–20:00; Di 8:00–12:15, 13:00–17:30; Mi 7:00–15:00; Fr 8:00–14:00
+44				154	183
+25	Hans Reddemann Osteopathie	Rüschebrinkstraße 59	Dortmund	249	193	0231561391	http://osteopathie-reddemann.de
+24	Ortho Reha Nussbaumweg			206	195			Nach Vereinbarung
+24	Physiotherapie Zentrum Dortmund			202	196			Mo–Do 8:00–18:00
+44				238	220
+83	Gartenverein "Am Nußbaumweg"	Akazienstraße 101	Dortmund	170	221	0231 599559	www.gv-nussbaumweg.de
+26	Ergotherapie Am Wambeler Hellweg			208	227			Mo–Do 8:00–18:00; Fr 8:00–16:00
+45				186	227
+37	DELUXE Spa-Center	Wambeler Hellweg 118	Dortmund	212	229	023158949901	deluxe-spacenter.de
+24	C. Haller	Breierspfad 122	Dortmund	202	231	0231591008	www.physiotherapie-haller-dortmund.de	Nach Vereinbarung
+58	Action-Sport Dortmund	Wambeler Hellweg 126	Dortmund	215	243			Mo, Di 12:00–19:00; Do, Fr 10:00–19:00; Sa 10:00–11:30, 14:30–16:00
+55	GolfRange Dortmund	Rennweg 70	Dortmund	153	281
+38	KickerEck	Sendstraße 100	Dortmund	246	285		kickereck.de	Di 18:00–22:00; Fr 18:00–22:00
+44				244	288
+44				207	308
+83	Gartenverein Wilhelm Hansmann e.V.	Breierspfad 155	Dortmund	208	311		www.wilhelm-hansmann.de
+75	Tanzschule Mennigmann	Brackeler Hellweg 20	Dortmund	228	317		www.tanzschule-mennigmann.de
+22	Knappschaft Kliniken Dortmund	Am Knappschaftskrankenhaus 1	Dortmund	197	333		www.knappschaft-kliniken.de/dortmund/
+1	Zoran Pantic	Breierspfad 204a	Dortmund	217	348	0231253598	http://zahnarzt-pantic.de	Mo, Di, Do 8:00–12:00, Mi, Fr 8:00–13:00, Mo, Di 15:00–19:00, Do 15:00–17:00
+75	Kindertanzoase	Wieckesweg 6	Dortmund	221	355	01638764506	www.kindertanzoase.de
+44				248	387
+31	med. Thai-Massage			225	388			Mo–Sa 9:00–18:00
+23	Carmen Thoms			226	404			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+29	Am Westheck			246	412
+0	Gemeinschaftspraxis Dr. Bock und Dr. Wille	Brackeler Hellweg 108	Dortmund	229	416	0231 257024	praxis-bock-wille.de	Mo 7:00–11:00, 15:00–17:00; Di 8:00–11:00, 15:00–19:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–17:00; Fr 8:00–11:00, 12:00–13:00; Feiertag zu
+19	Praxis Khadra	Brackeler Hellweg 91	Dortmund	226	418	0231 201084	www.praxis-khadra.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+23	Lamers und Kohlschein	Tackenstraße 7-9	Dortmund	241	440			Mo, Di, Do, Fr 9:00–12:00, Mo, Di, Do 16:00–18:00; Mi zu
+33	Fitomat	Brackeler Hellweg 115	Dortmund	232	442
+4	Kinderarztpraxis Brackel	Brackeler Hellweg 117	Dortmund	232	444	0231201055	www.kinderarztpraxis-brackel.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Fr 8:00–14:00
+78	Balou	Oberdorfstraße 23	Dortmund	221	448
+23	Centrum Vitae			234	451			Mo, Di, Do 7:00–12:00, 14:00–17:00; Mi, Fr 7:00–12:00
+72	Stadtteilbücherei Brackel	Oberdorfstraße 23	Dortmund	222	453			Di 10:00–12:00, 13:00–19:00; Mi 10:00–12:00, 13:00–17:00; Do 13:00–18:00; Fr 10:00–12:00, 13:00–17:00; Sa–Mo zu
+7	HNO-Praxis Dr. med Klaus-Michael Pape & Kollegen	Flughafenstraße 4	Dortmund	240	462	0231 201266	http://www.hno-pape.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Fr 8:00–13:00
+86	Arent-Rupe-Villa	Flughafenstraße 9	Dortmund	245	469		www.ev-kirche-brackel.de/gemeindeleben/kinder-und-jugendarbeit/arent-rupe-villa
+66	Heimatmuseum			238	471			Di–Fr 10:00–13:00
+1	Dr Wittbrodt	Brackeler Hellweg 143	Dortmund	232	479	0255860		Mo, Di 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00
+26	Levinson	Schimmelstraße 12	Dortmund	230	495			Nach Vereinbarung
+24	MEDI-aktiv			239	497
+73	Musikschule MUSE Dortmund	Brackeler Hellweg 162	Dortmund	243	520	02314388027	www.muse-musikschule.de	Nach Vereinbarung
+44				154	544
+73	Akademie für Gesang NRW	Hengsener Straße 8b	Dortmund	199	555	0231 96374162	www.akademie-gesang.de
+44				154	600
+83	Amselhütte	Westfälische Straße 245	Dortmund	224	636
+67	Westfalen-Kino			213	700
+67	Besucherterrasse Flughafen Dortmund			153	1129		www.dortmund-airport.de/besucherterrasse
+56	Reitsportzentrum Massener Heide	Massener Heide 10	Unna	199	1549
+26	Ergoteam	Tannenweg	Unna	245	1691
+24	Physioteam	Am Kastanienhof 4	Unna	246	1696			Mo–Do 8:00–13:00, 15:00–18:30; Fr 8:00–13:00
+44				229	1835
+52				201	2258
+38	Vereinsheim TC im TuS Brackel 1891 e.V.	Oberste-Wilms-Straße 8	Dortmund	347	326		tc-brackel.de
+44				339	359
+44				251	406
+44				290	463
+45				270	487
+40	Schwimmbad Brackel	Oesterstraße 68	Dortmund	286	502
+86	AWO-Begegnungsstätte Brackel			292	539
+44				293	544
+1	A. Alidadi Zahnarzt			277	818	0231 40 11 55		Mo, Do 8:00–12:00, 14:30–18:00; Di 8:00–12:00, 14:30–19:00; Mi 8:00–12:00
+16	Peter Santura	Asselner Hellweg 94 c	Dortmund	285	822	0231 276200	praxissantura.de
+1	Zahnarzt Thomas Getta			284	822	0231 27 15 00		Nach Vereinbarung
+16	Tanja Fokkink	Asselner Hellweg 94c	Dortmund	285	823	0231 13023051
+27	Praxisgemeinschaft für Logopädie			283	824	0231 2178437		Nach Vereinbarung
+23	Detlef-Richard Gollub			278	828	02311763340
+6	Praxis für Augenheilkunde	Asselner Hellweg 101	Dortmund	278	828	0231 270717	www.augenarzt-aretz.de	Mo–Do 8:00–12:00, Di, Mi 14:00–16:30; Fr 8:00–13:00; Feiertag zu
+0	Hausärztliche Gemeinschaftspraxis Dortmund-Asseln	Asselner Hellweg 101	Dortmund	278	828	0231 1763340	www.gemeinschaftspraxis-asseln.de
+29	Podologie Hofmann	Asselner Hellweg 101	Dortmund	279	831	023192738690
+24	Praxis für Physiotherapie Moratschke			286	839			Mo–Do 8:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Dr. Kiszka			283	839	0231 27 15 16		Mo–Fr 7:30–11:30; Mo, Di, Do 15:00–17:30
+31	Tan Tong	Asselner Hellweg 108	Dortmund	281	854	023156558730	tantong.de	Mo–Sa 10:00–19:00; Feiertag zu
+24	Hundephysio Siveras			282	858
+23	Praxis Kindler			279	865		hausarztpraxis-kindler.de
+38,41	TuRa Asseln 1912 e. V.			324	973		www.tura-asseln.de
+38,42	Tennisclub Grüningsweg e.V.	Grüningsweg 112	Dortmund	325	1017	0231 80422400	www.tc-g.de
+72	Kath. öffentliche Bücherei	Wickeder Hellweg 59	Dortmund	308	1065		www.koeb-wickede.de
+7	HNO-Ärztin Yvonne Hülsmann	Wickeder Hellweg 57	Dortmund	311	1066	0231 279302	hnodo.de	Mo, Di 8:00–11:30, 12:30–15:30; Mi 8:00–11:00; Do 10:00–13:00, 14:00–17:30; Fr 8:00–11:00; Feiertag zu
+0,14	Hausarztpraxis und Diabetologie	Wickeder Hellweg 70	Dortmund	320	1076		www.praxis-dortmund.de	Mo, Di, Do 7:00–12:00, 15:00–18:00; Mi, Fr 7:00–13:00; Sa, So, Feiertag zu
+33	Fitomat			321	1100		fitomat.com/de/fitnessstudios/fitomat-dortmund-wickede
+24	InterThera			321	1109
+31	Saiyan			327	1126
+0	Hausarztpraxis Keßler und Später	Wickeder Hellweg 108	Dortmund	327	1128	0231 21931		Mo–Fr 7:30–11:30, Mo, Di 14:15–17:00, Do 14:15–17:30; Feiertag zu
+1	Zahnarztpraxis Dr. Rothmann			329	1133			Mo, Di 8:30–12:00, 14:30–18:00; Mi 8:30–12:00; Do 8:30–12:00, 14:30–19:00; Fr 8:30–13:00; Sa, So, Feiertag zu
+33	MEDICO	Hildebrandstraße 7	Dortmund	323	1253		www.medico-fit.de
+49	Glücksgriff Boulderhalle	Zum Lonnenhohl 14	Dortmund	328	1310		www.gluecksgriff-boulderhalle.de	Mo–Fr 12:00–23:00; Sa–So 10:00–22:00; Feiertag 10:00–22:00
+86	Massener Bürgerhaus	Kleistraße 33b	Unna	349	1471		www.unsermassen.de/vereine-leben/eintrag/unternehmung/buergerhausverein-massen.html
+46	Baggerkiste EVC Massen			288	1476
+0	Jürgen Grzanna	Wilhelmstraße 1	Unna	311	1479	023035642
+0,10	Dr.med. Christoph Heider Facharzt für Innere Medizin	Karlstraße 1	Unna	310	1483	0230350156
+45				286	1484
+39	Sporthalle Sonnenschule			288	1488
+43,33	Sportcenter Lenz - Sauna Fitness Badminton	Hans-Böckler-Straße 26	Unna	303	1620
+62	BattleKart	Massener Straße 116	Unna	328	1710
+24	Vitalis Physiotherapie	Massener Straße 89	Unna	346	1748			Mo–Fr 8:00–12:00, 13:00–17:00
+23	Ärztehaus Campus Center Unna	Falkstraße 2	Unna	343	1758
+22	LWL Tagesklinik	Falkstraße 10	Unna	325	1758
+22	Christliches Klinikum Unna gGmbH / Standort West (CKU West)	Holbeinstraße 10	Unna	333	1765	02303 1000
+23	Ärztehaus	Holbeinstraße 10a	Unna	338	1770			Immer offen
+20	Evidia MVZ Radiologie Unna	Holbeinstraße 10a	Unna	338	1771	02303 332236	evidia.de/standorte/radiologie-unna
+87	SPI Unna			255	1805
+86	Kühlschiff	Rio-Reiser-Weg 1	Unna	349	1848
+80	Kinorama Unna	Massener Straße 32-38	Unna	344	1858	0230315728	www.kino-unna.de
+1	Dr. Jochen Brodt	Gürtelstraße 21	Unna	332	1870
+1	z-point	Bergpfad 7	Unna	311	1871
+33	all inclusive Fitness	Hertinger Straße 17	Unna	337	1873
+23	Dr. Henriette Soos	Gürtelstraße 18	Unna	333	1873
+38,48	Laufsportfreunde Unna 2000			266	1876		www.lsf-unna-2000.de	Di, Do 18:00–15:00
+52	Bouleplatz			323	1881
+53	Bowling-Center Unna	Flügelstraße 2-6	Unna	336	1885		www.bowlingunna.de	Mo, Do 16:00–22:00; Di, Mi 16:00–21:00; Fr 15:00–24:00; Sa 0:00–1:00, 14:00–24:00; So, Feiertag 0:00–2:00, 14:00–21:00
+33	TWINFIT EMS	Hertingerstraße 20	Unna	333	1890
+0	Bansi & Schmidt	Hertingerstraße 16	Unna	334	1890
+86	Seniorentreff Fäßchen	Hertingerstraße 12	Unna	336	1891	02303 1035010
+0	Beermann	Hertingerstraße 14	Unna	334	1892
+33	terra sports	Markt 14	Unna	350	1895
+40	Freibad Bornekamp			308	1897			Mo–So 11:00–19:00
+85	Verein für deutsche Schäferhunde e.V.			275	1902
+2	Kieferorthopädie Dr. Gette	Grabengasse 55	Unna	332	1906
+75	kx Kochtokrax	Schillerstraße 18	Unna	320	1908		www.kx-unna.de
+31	Pim Tong	Wasserstraße 15	Unna	338	1908
+32,3	Geburtshaus Unna	Wasserstraße 25	Unna	329	1920		http://www.geburtshausunna.de
+39	Taekwondo Zentrum Unna			308	1938		taekwondo-ksv.de
+39	Sporthalle EBG			308	1940
+39	Dreifachturnhalle			337	1953
+72	Schulbuecherei			344	1970
+39	Blaue Halle			337	1975
+56	Reit- und Fahrverein Wickede-Asseln-Sölde e.V.	Eschenwaldstraße 45	Dortmund	353	875
+44				380	1074
+44				408	1114
+83	Kleingartenverein Pleckenbrink	Pleckenbrink 72	Dortmund	400	1141
+44				351	1192
+70	Massen Escape Room			431	1401
+23	Stefanos Skondras	Kleistraße 2	Unna	379	1493
+40	Hellwegschwimmbad und Turnhalle			425	1532
+50,51	Skatepark Unna			412	1633
+60	Lasermaxx	Hochstraße 10	Unna	378	1731
+81	UN-Hack-Bar e.V.	Hochstraße 10	Unna	379	1731	02303 9280794	www.un-hack-bar.de	Do 19:00–22:00
+33	Team Fitness	Hansastraße 78c	Unna	408	1737
+31	Haus Orchidee	Mühlenstraße 6a	Unna	352	1764			Mo–Fr 10:00–19:00; Sa 10:00-nach Vereinbarung; So zu
+11	Schilling/Dr. Starke	Glückaufstraße 17	Unna	438	1819
+16	Rücker	Friedrich-Ebert-Straße 58	Unna	437	1821	02303 25661 0
+30	Naturheilpraxis	Friedrich-Ebert-Straße 49	Unna	436	1834	0230313616
+22	Christliches Klinikum Unna gGmbH / Standort Mitte (CKU Mitte)	Obere Husemannstraße 2	Unna	370	1849	02303 1000
+22	Palliativstation	Obere Husemannstraße 2	Unna	364	1851
+72	Stadtbibliothek	Lindenplatz 1	Unna	350	1857			Di–Fr 10:30–18:30; Sa 10:30–14:30; Mo zu
+7	HNO im MedicalCenter	Obere Husemannstraße 3	Unna	370	1863
+24	Physiotherapie Dupont Zick	Gerhart-Hauptmann-Straße 26	Unna	358	1878	02303 920627
+1	Reeke			408	1880
+1	Böcker & Mörlein	Schäferstraße 10	Unna	355	1893
+13	Rohrer	Schäferstraße 30	Unna	363	1896
+1	Spink & Trockels			361	1898			Mo–Fr 7:00–20:00
+3	Kaplun & Solotarevski	Schäferstraße 26	Unna	363	1898
+8	Bonmann	Schäferstraße 30	Unna	364	1899
+0,10	Praxis Dr. med. Ralf Kieninger	Nordring 3	Unna	379	1899
+31	Mai-Hom	Schäferstraße 34	Unna	365	1899
+33	FitX			388	1900	02303 9209441	fitx.de	Immer offen
+19	Alexander Heinicke	Hammer Straße 2	Unna	398	1901
+0	Behrend	Bahnhofstraße 46	Unna	386	1901
+5	Dres. Möller, Schramm, Tammer	Bahnhofstraße 46	Unna	386	1903
+39	Sporthalle Hansa Berufskolleg			450	1904
+6	Balmaceda Schickentanz	Niesenstraße 2	Unna	362	1906
+1	Dr. Dufentester	Bahnhofstraße 60	Unna	391	1907
+19	Springorum & Giese			360	1909
+1,2	Dr. Sabrina Lange	Hammer Straße 4	Unna	397	1912
+23	Begutachtungsstelle für Fahreignung des TÜV Nord			389	1918
+27	Logopädie Nicole Evers			389	1923
+66	Hellwegmuseum	Burgstraße 8	Unna	369	1925
+13	Peter Maß	Ostring 19	Unna	352	1932
+23	Dres. Plum	Ostring 31	Unna	367	1937
+23	Dres. Dormann	Ostring 35	Unna	372	1939
+44				440	2315
+45				439	2315
+38	TuS Hemmerde 1919 e.V.	Hemmerder Hellweg 2	Unna	430	3145	02308 933889	www.tushemmerde.de
+38,42	Vereinsheim TV Speckbrett Hemmerde;TV Speckbrett Hemmerde e.V.	Hemmerder Hellweg 2	Unna	437	3150	0176 39269327	www.tushemmerde.de
+46				438	3153
+78	Schützenscheune Werl	Wickeder Straße 50	Werl	423	4065		www.schuetzen-werl.de
+38,60	St. Sebastianus Schützenbruderschaft Werl e.V. von 1494			424	4065		www.schuetzen-werl.de/kontakt
+44				405	4127
+39	Motor Sport Club Werl			393	4333
+44				544	68
+44				543	306
+44				539	318
+44				521	340
+75	Städtischer Saalbau Scharnhorst	Gerader Weg 1	Dortmund	451	353
+45				504	379
+4	Gemeinschaftspraxis Windfuhr Piecha	Gleiwitzstraße 267	Dortmund	524	412	0231 231467	www.windfuhr-piecha.de	Mo, Di, Do 8:15–16:00; Mi 8:15–12:00; Fr 8:15–14:00; Feiertag zu
+40	Hallenbad Scharnhorst	Gleiwitzstraße 279a	Dortmund	518	442		sv-derne.de/index.php/hallenbad-die-welle/
+72	Stadtteilbibliothek Scharnhorst	Mackenrothweg 15	Dortmund	512	452	0231 5028149		Di, Do 10:00–12:00, Di 13:00–18:00, Mi–Fr 13:00–17:00; Sa 10:00–13:00; Feiertag zu
+38	SuS Derne Gewichtheben			509	463	0231 28766	sus-derne-gewichtheben.com	Mo, Mi, Fr 17:00–21:30; So 13:00–15:00
+44				491	472
+44				547	502
+44				525	507
+22	St.-Elisabeth Krankenhaus Dortmund-Kurl	Kurler Straße 130	Dortmund	543	829		www.elisabeth-dortmund.de
+44				536	876
+1	Zahnarztpraxis Iris Braun	Pöllerstraße 20	Dortmund	531	889	0231 28754	www.zahnarzt-braun-dortmund.de	Mo–Do 8:00–12:00, Mo 14:00–20:00, Di, Do 14:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+83	Vereinsheim Kleingartenverein Loheide e.V.	Wickeder Straße 245	Dortmund	529	1019	0231 281149
+44				534	1356
+45				532	1357
+1	Lutz Gerland & Meinolf Sowinski			546	1788			Mo–Di 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:30–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+77	VHS / Förderzentrum Unna (ehem. Harkortschule)	Friedrich-Ebert-Straße 78	Unna	460	1804		vhs-zib.de
+4,15,17	LZK - Haus 1 (Fachklinik für Kinderneurologie und Sozialpädiatrie)	Zimmerplatz 1	Unna	510	1816
+1	Dr. Ufer/Aretz	Friedrich-Ebert-Straße 108	Unna	497	1817
+24	P.J.J. van Schaik			548	1837	02303 66143
+4	Yaprak-Erim	Gabelsbergerstraße 5	Unna	514	1840
+23	Saliencenter			549	1841
+6	A. Rammhold			547	1843	02303 61061		Mo–Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+79	Zirkus Travados	Kurpark 8	Unna	489	1846		www.travados.net
+42	TC Unna 02 Grün-Weiß			458	1856
+0	MVZ Königsborn	Zechenstraße 2-8	Unna	548	1859		http://www.mvz-koenigsborn.de	Mo, Di 7:30–11:30, 15:00–18:00; Mi 7:30–11:30; Do 7:30–11:30, 15:00–19:00; Fr 7:30–13:00
+52				477	1864
+79	Freilichtbühne Jugendkunstschule		Unna	483	1867
+45				460	1868
+39	Kreissporthalle 1	Platanenallee 20	Unna	458	1874
+39	Kreissporthalle 2	Platanenallee 20a	Unna	458	1883
+50				510	1886
+23	Gregor Humpich	Berliner Allee 20	Unna	494	1922
+45				482	1923
+86	Stadtteilzentrum Nord "Die Brücke"	Berliner Allee 16	Unna	486	1924
+23	Oliver Kruse	Berliner Allee 20-22	Unna	494	1924
+86	Bürgerforum Königsborn			477	1925
+44				471	1935
+39	Hellwegsporthallen	Palaiseaustraße 1	Unna	458	1937
+45				466	1937
+44				462	1938
+44				537	1955
+1	unnadent	Frankfurter Straße 69	Unna	495	1955	02303 9610033	unnadent.de
+40	Schwimmsporthalle am Bergenkamp	Ligusterweg 7	Unna	460	1996		www.wirtschaftsbetriebe-unna.de/schwimmen	Mo–Fr 6:30–9:45, Fr 16:00–20:30, Sa–So 9:00–16:45; Schulferien abweichende Öffnungszeiten in den Schulferien; Feiertag zu
+40	Hellweg-Bad Lünern			480	2645		http://www.hellweg-bad.de
+52				492	2660
+44				492	2666
+0	Dr. Thomas Foltys	Westhemmerder Weg 28	Unna	490	3044	02308 871
+1	Dr. Schweppe & Kollegen	Westhemmerder Weg 49	Unna	487	3060	02308 399	www.dr-schweppe.de
+44				521	3080
+36				456	3108
+44				457	3108
+86	Bürgerhaus Arche	Hemmerder Dorfstraße 78	Unna	460	3113
+66	Spritzenhaus			455	3119
+24	Andrea Vordemvenne	Hemmerder Kirchplatz 1	Unna	464	3120	02308 9329591
+44				484	3836
+44				547	4037
+22	Mariannen-Hospital Werl	Unnaer Straße 15	Werl	513	4063		www.mariannen-hospital.de
+44				456	4071
+29	Podologische Praxis			534	4130
+73	Musikschule Werl	Marktstraße 18	Werl	528	4136
+77	Volkshochschule Werl-Wickede (Ruhr)-Ense	Kirchplatz 5	Werl	518	4137		www.vhs-werl.de
+66	Haus Rykenberg	Am Rykenberg 1	Werl	513	4138
+86	Kinder- und Jugendzentrum Werl	Steinerstraße 32	Werl	508	4139
+78	Malschule - Kunstwerkstatt Werl e.V.	Steinerstraße 30	Werl	509	4146		kunstwerkstatt-werl.de
+72	Stadtbücherei	Steinerstraße 30	Werl	510	4147		www.werl.de
+24	Physio Poggel			518	4149		physio-poggel.de/index.php
+1	Medizinisches Versorgungszentrum Am Hellweg GmbH			514	4149		www.krampe-zahnarzt.de
+33	Clever fit			505	4150		www.clever-fit.com/de/fitnessstudio/werl/	Mo–Fr 6:00–24:00; Sa, So 8:00–21:00
+2	KieFerOrthopädie			483	4174		www.praxiskfo.de	Mo–Sa 8:00–18:00
+42	Ski-Club e.V. Werl			463	4244	02922 4313	www.sc-werl.de
+72	Katholische öffentliche Bücherei			508	4606			Di 18:00–19:00; Fr 8:30–9:30; So 11:00–12:00
+0	Drs. Aleida Hakman	Werler Landstraße 317	Soest	471	4998
+29	Podologie Hillesheim	Werler Landstraße 315	Soest	472	4999
+44				556	421
+0	Hausarztpraxis Lars Rettstadt	Droote 48	Dortmund	577	437
+23	Facharztzentrum Droote 50	Droote 50	Dortmund	578	441
+17	Praxis Dr. K. Kempken	Droote 50	Dortmund	578	442	0231 526978	praxis-dr-kempken.de	Mo, Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+52				638	476
+83	Gartenverein "Im Weidkamp"	Werzenkamp 60	Dortmund	581	519	01621760320	gvimweidkamp.de
+44				557	524
+44				596	835
+44				558	907
+27	Praxis für Sprachtherapie	Husener Straße 27	Dortmund	577	919	0231 21787080	www.sprachtherapienetz.de
+30	Naturheilpraxis Dellenbach	Husener Straße 27	Dortmund	577	921	01634058310	www.naturheilpraxis-dellenbach.de
+0	Gemeinschaftspraxis Strathmann	Husener Straße 37	Dortmund	581	940	0231 28741	www.praxis-strathmann.de	Mo–Do 8:00–11:15, Mo, Di, Do 15:00–17:00; Fr 8:00–13:00; Feiertag zu
+28,16,15,17	Gemeinschaftspraxis für Neurologie und Psychiatrie	Husener Straße 52	Dortmund	595	960	0231 79903004	www.federlein-paolini.de	Mo–Fr 8:30–12:00, Mo, Di, Do 14:00–17:00; Sa, So, Feiertag zu
+29	Fuß-Zentrum Husen	Husener Straße 66	Dortmund	603	970	0151 50795030		Mo, Di, Do, Fr 9:00–18:00; Mi 9:00–13:00; Feiertag zu
+1	Zahnarztpraxis Böckling	Husener Straße 68	Dortmund	604	971	0231 281467	www.zahnarzt-boeckling.de	Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00; Fr 8:00–13:00; Feiertag zu
+1	Zahnarztpraxis Makowski	Husener Straße 69	Dortmund	606	978	0231 5341426	zahnarzt-makowski.de	Mo, Di 8:00–12:00, 14:30–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:30–19:00; Fr 8:00–13:00; Feiertag zu
+7	HNO-Praxis Schinkel	Denkmalstraße 8	Dortmund	607	987	0231 28781		Mo, Di, Do, Fr 8:30–12:00, 15:00–18:00; Mi 8:30–12:00; Feiertag zu
+87	Berthas Haus	Husener Straße 85	Dortmund	627	996	015568485479	berthas-haus.com
+0	Hausärztliche Praxis Baha Bsoul	Bauerholz 12	Dortmund	619	1002	0231 28707	www.hausarzt-husen.de	Mo–Do 8:00–11:00; Mo, Do 15:00–17:00; Di 16:00–19:00; Fr 8:00–13:00; Feiertag zu
+87	DPSG Husen	Bauerholz 36	Dortmund	621	1011	0151 57469977	dpsg-husen.de
+87	Sozialistische Jugend Deutschlands ‐ Die Falken	Bauerholz 36	Dortmund	621	1012	0231 104223	www.falkendo.de
+44				559	1355
+24	Kamil Woditsch			584	1821
+24	Praxis für ganzheitliche Physiotherapie Kamil Woditsch und Judith Bichmann GbR	Kamener Straße 42	Unna	579	1824	02303 2902282	http://www.physio-woditsch-bichmann.de
+24	Praxis Held			591	1829
+45				574	1835
+10	Andreas Schulte			594	1836			Mo–Di 8:00–11:30, 16:00–18:00; Mi 8:00–11:30; Do–Fr 8:00–11:30, 16:00–18:00; Sa, So, Feiertag zu
+1	Leonard Stevelmanns			552	1838	02303 68254		Mo zu; Di, Do 8:00–19:00; Sa, So, Feiertag zu
+23	Ralph Schönborn			552	1839			Mo 8:00–11:30, 16:00–18:30; Di 8:00–11:30, 15:00–17:30; Mi 8:00–12:00; Do 8:00–11:30, 15:00–17:30; Fr 8:00–13:00; Sa, So, Feiertag zu
+26	Ergotherapie Bosch & Redemann	Kamener Straße 20	Unna	552	1839	02303 303440	www.ergo-unna.de
+44				580	1842
+67	NABU-Teich			572	2393
+52				638	3776
+52				591	3997
+46				591	4005
+45				591	4009
+50				590	4012
+39	Dreifachsporthalle	Zum Salzbach 9	Werl	568	4014
+50	Inlineskates, Skateboard-Park			581	4026
+40	Freizeitbad Werl			596	4032
+36				550	4071		turnkiste.de
+44				563	4075
+23	Börde Klinik			607	4089		www.boerde-klinik.com
+72	Katholische öffentliche Bücherei St. Peter			603	4126	02922 872215		Di, Do 16:00–18:00; Mi 18:00–20:00; So 10:00–12:00
+24	Physio Lounge Werl	Grafenstraße 2	Werl	572	4130
+86	Kultur- und Eventzentrum Bahnhof Werl	Bahnhofstraße 1	Werl	579	4136		bahnhof-werl.de/home
+66	Museum Forum der Völker	Melsterstraße 15	Werl	551	4148
+40	Freibad Derne			747	23
+50				676	211
+45				678	213
+44				715	222
+24	Praxis für Physiotherapie Frank Lachnit	Altenderner Straße 18	Dortmund	686	255	0231 8644068	www.physiotherapie-lachnit.de
+27	Nina Böhmer - Praxis für Logopädie	Robert-Koch-Straße 6	Kamen	715	1017	02307 26 11 88 8	logopaedie-boehmer.de	Mo–Fr 9:00–18:00
+1	Zahnarztpraxis Dr. Hinz & Dr. Hinz-Knierim	In der Kaiserau 41	Kamen	708	1055	02307 32533	http://zahnarztpraxis-hinz-knierim.de	Mo–Fr 8:00–11:30, Mo, Di, Do 14:00–17:00; Feiertag zu
+46				658	1068
+52				720	1069
+42	Tennisclub Methler			662	1083		www.tc-methler.de
+45				669	1089
+46				669	1092
+10	Dr. Moutevelis	Einsteinstraße 1	Kamen	723	1097	02307 30003
+23	Dr. Brettschneider			725	1098	02307 39944		Mo–Fr 8:00–11:00; Mo, Di 15:00–17:00; Do 15:00–19:00
+23	Dr. Quinna / Dr. Olschewski	Germaniastraße 41	Kamen	723	1113	02307 285070		Mo–Fr 7:30–11:30, 15:00–17:30; Di 7:30–11:30, 16:00–19:00; Mi 7:30–11:30
+40	Hallenbad Methler			726	1119	02307 978360
+24	Physiofritz	Ringstraße 7	Kamen	653	1131	02307 2688355	www.physiofritz.de	Mo–Do 8:00–12:00, 14:00–20:00; Fr 8:00–13:00; Feiertag zu
+41,48	SportCentrum Kaiserau	Jakob-Koenen-Straße 2	Kamen	736	1132
+44				734	1538
+41	Könisgborner-Sport-Verein			651	1765
+34	YOGA-Raum	Südfeld 32		722	2145
+63	Modellflug-Club Hilbeck			676	3462
+69	Monkey Island	Walkmühlenstraße 5	Werl	703	4100		monkeyislandwerl.de
+86	Bürgerheim Oberbergstraße			679	4748
+86	Bürgerzentrum Gahmen			849	63
+44				850	67
+42	TG Gahmen e.V.			846	109		http://www.tg-gahmen.de
+33	Personal Trainer BuildYourBody	Derner Straße 81	Lünen	818	313	0175 6254660	http://buildyourbody.de/kontakt/	Mo–Fr 10:00–18:00; Sa 10:00–14:00
+45				821	609
+44				761	627
+52				763	632
+64	Hof Grundmann	Steinhofstraße 47	Dortmund	796	682		www.hof-grundmann.de
+3	Frauenärztin Larissa Galwas	Lindenallee 72	Kamen	794	989	02307 39622		Mo 8:30–15:30; Di 8:30–13:00, 15:00–19:00; Mi 8:30–13:00; Do 8:30–13:00, 15:00–18:00; Fr 8:30–14:00; Sa, So, Feiertag zu
+39	Sporthalle Jahnschule			757	1033
+50				769	1100
+38,51	RV Wanderlust Methler 1900 e.V.	Otto-Prein-Straße 29	Kamen	813	1112		www.rv-methler.de
+38,60	Schützenverein Methler 1830 e.V.			834	1116
+39	Sportschule Kaiserau			760	1137
+44				760	1278
+45				787	1533
+39	Sporthalle Süd			785	1539
+44				788	1578
+52				788	1581
+52				777	1621
+0	Dr. Brockmann	Unnaer Straße 29	Kamen	832	1650
+1	Zahnarztpraxis Nave			804	2058
+1	Zahnarztpraxis Roll	Mittelstraße 49	Kamen	812	2094	02307 9838392	http://www.zahnarztpraxis-roll.de
+52				760	2105
+0	Hausarztpraxis Heeren -	Märkische Straße 6	Kamen	781	2115		www.hausarztpraxis-heeren.de
+23	Dr. med. Iris Linke			782	2129		http://www.dr-iris-linke.de
+39	Turnhalle			796	2131
+44				824	2162
+46				828	2168
+39	Sporthalle Heeren	Heerener Straße 207	Kamen	842	2170
+24,30	Naturheilpraxis und Praxis für Physiotherapie Kindler	Bergstraße 25	Kamen	819	2182		www.praxis-kindler.de
+44				810	2587
+67	Informationsstele Seseke-Weg			817	2974
+38,42	Tennisheim			787	3599
+38,60	Schützenverein Hilbeck 1829 e.V.			790	3602
+39	Sporthalle Hilbeck	Siepenstraße 9	Werl	790	3604
+60	Vogelstand			786	3606
+52	Boulebahn			790	3612
+67	DDR-Grenzturm			757	4169
+67	Ruhepunkt West			865	131
+67	Ruhepunkt Ost			860	170
+23	Dlair Ahmad			919	316	02306 963765	www.praxis-dlairahmad-luenen.de	Mo, Do 8:00–10:30, 15:00–18:00; Di 8:00–10:30, 15:00–17:00; Mi, Fr 8:00–12:00
+31	Dilara			898	432		dilara-massage.de
+87	RepairCafe Lünen	Lanstroper Straße 6	Lünen	913	479	02306 959403	fablab-luenen.de	So [-1] 14:00–16:30 letzter So im Monat alle 2 Monate
+86	Bürgerhaus Horstmar	Lanstroper Straße 6	Lünen	912	479
+44				948	548
+45				927	755
+66	Kostede Museum für Überlebenskunst			914	918
+1	Dr. Sieper	Lünener Straße 73	Kamen	893	1393
+33	Isomed Kamen	Lünener Straße 64	Kamen	896	1409	02307 21111	www.isomeds.de	Mo–Fr 7:30–20:00; Sa 10:00–15:00; So 9:00–15:00
+30	Naturheilpraxis Judith Koch			929	1427
+38	Türkischer Sport-Club Kamen 1980 e.V.			946	1448
+56	Zucht-, Reit- und Fahrverein Kamen			855	1476		www.zrfv-kamen.de
+29	Podologische Praxis Manuela Eul	Kämertorstraße 32	Kamen	945	1553
+40	Sesekebad	Am Schwimmbad 10	Kamen	872	1564
+24	Physiotherapie Sabine Neunert			914	1566
+44				896	1570
+8,19	ONZ - Orthopädisch-Neurochirurgisches Zentrum			932	1571
+39	Sporthalle Am Koppelteich	Am Schwimmbad 5	Kamen	875	1576
+29	Podologische Gemeinschaftspraxis Eckardt / Cesare			921	1578
+8	Hegerfeld Orthopädie Schutechnik eK	Edelkirchenhof 11	Kamen	927	1579			Mo–Fr 8:00–13:00, Mo, Di, Do, Fr 15:00–18:00
+73	Städtische Musikschule Kamen			913	1585	02307 9133010	www.musikschule-kamen.de
+34,33	Yoga Baum Savitri			909	1600
+46				895	1606
+24	Anbringen & Rohovoy Physiotherapie	Schulstraße 4a	Kamen	922	1612			Nach Vereinbarung
+36				897	1614
+0,10,14	MKK Kamen	Westicker Straße 1	Kamen	864	1614	02307973720	www.mkk-kamen.de	Mo 8:00–12:00, 15:00–17:30; Di 8:00–12:00, 15:00–17:30, 17:30–20:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:30; Fr 8:00–12:00
+26	Praxis für Ergotherapie Anja Sobetzko			864	1620	02307 2611934	http://www.as-ergo.de	Termine nach Vereinbarung
+34	Yoga Raum Savitri			929	1623		www.yogaraumsavitri.de
+31	Dürni's Thai-Massage Grüner Elefant			929	1624	02307 9315737	duernis-thaimassage-kamen.de	Mo–Fr 9:30–19:00; Sa 10:00–16:00
+66	Haus der Stadtgeschichte			886	1625
+24	RM Physiotherapie + VitaLuxe	Willy-Brandt-Platz 13	Kamen	934	1630	02307 3639870	rm-physiotherapie.de/kamen/	Mo–Fr 8:00–19:00
+7	HNO Rezai			939	1632			Mo 8:00–13:00; Di 8:00–12:00, 14:30–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–13:00
+72	Stadtbücherei Kamen	Markt 12	Kamen	916	1640	02307 1487000	buecherei.kamen.de	Di, Do, Fr 10:00–18:00; Mi 14:00–18:00; Sa 10:00–13:00
+33	Fitness and More			925	1640			Mo–Fr 9:00–12:00, 15:30–22:00; Sa 12:00–17:00; So 10:00–14:00
+33	Mrs. Sporty	Bahnhofstraße 57	Kamen	911	1644	02307 9269810	www.mrssporty.de/club/kamen-stadtmitte/	Mo–So 6:00–21:00
+23	Praxis Rump & Bieber			915	1646			Mo–Do 8:00–11:00, Mo, Do 15:00–19:00, Di 15:00–17:00, Fr 8:00–13:00
+27	Logopädische Praxis Alexandra Mann	Oststraße 31	Kamen	934	1654
+86	Jugendkulturcafe Kamen			878	1660			Di–Do 15:00–19:30; Fr, Sa 15:00–24:00; Mo, So, Feiertag zu
+52				882	1665
+50				883	1670
+54	Minigolfpark Kamen	Dürerstraße 22	Kamen	887	1680	02307 2688648	vamosviva.de/minigolfpark-kamen/	Mi–Fr 14:00–19:00; Sa–So 11:00–19:00
+24	Melanie Peters	Derner Straße 8	Kamen	936	1693
+45				877	1759
+45				887	1787
+39	Sporthalle II			883	1788
+39	Sporthalle I			890	1792
+42	Melchers Padel Arena			850	2144		www.padel-arena.de
+51	Bike-Park Bönen			901	2495
+40	Hallenbad und Sauna	Wolfgang-Fräger-Straße 4	Bönen	942	2520
+39	Sporthalle	Wolfgang-Fräger-Straße 5	Bönen	947	2524
+50				947	2539
+78	design deele - Werbeagentur und Cafe	Kumper Landstraße 10		941	3441	0170 2 365 834	www.designdeele.com
+8	Praxis Lichtenwald			922	3729
+0	Hausarztpraxis Dr. med. Stephan Wismann			1049	234	02306 12495	praxis-wismann.de	Mo, Di, Do 7:30–11:00, 15:00–17:00; Mi 7:30–11:30; Fr 7:30–12:00
+44				991	297
+33	Fitnesshall GmbH			953	409
+36				985	560
+44				984	561
+73	Unterrichtsgebäude Albert-Schweitzer-Haus	Schulstraße 8	Bergkamen	1032	1179
+42	Tennisclub Weddinghofen			1031	1254		www.tcbw78.de
+69	Monkey Island	Häupenweg 27	Bergkamen	1028	1255	02307 4384976	monkeyislandbergkamen.com	Mo–Fr 14:00–19:00; Sa–So 10:00–19:00; Feiertag 10:00–19:00; Schulferien 10:00–19:00
+40	Häupenbad	Häupenweg 25	Bergkamen	1013	1263	02307 9783620	www.gsw-wasserwelt.de/hallenbaeder/haeupenbad-bergkamen
+59	Eishalle Bergkamen	Häupenweg 29	Bergkamen	1026	1269
+52	Boulodrome Kamen	Ludwig-Schröder-Straße 16	Kamen	957	1445
+45				1008	1547
+21	Diavital Nierenzentrum Kamen	Nordstraße 34		953	1620	02307 4384070
+22	Knappschaft Kliniken Kamen	Nordstraße 34	Kamen	954	1627
+39	Sporthalle 1/2			952	1651
+44				952	1664
+39	Sporthalle 3			962	1675
+44				959	1677
+38	Vereinsheim Am Rehbusch			1032	2479
+44				998	2524
+52				971	2526
+86	Go in	Poststraße 3		964	2583
+72	Gemeindebücherei Bönen			1018	2629	02383 5454	bibliotheca.boenen.de	Di 10:00–17:00; Mi, Fr 13:00–17:00; Do 13:00–18:00; Sa–Mo, Feiertag zu
+46				1021	2637
+38	Vereinsheim Naturfreunde Bönen			1020	2668
+39	Pestalozzi Sporthalle			957	2696
+78	Kulturzentrum Bönen			984	2714
+60	Schützenverein Bönen			979	2826
+42	Tennishalle			976	2826
+46	Volleyballplatz Rot Weiß Bönen			973	2828
+55	Golfclub Hamm			1020	3219		www.gc-hamm.de
+60	Schützenverein Osterflierich 1951 e.V.			1008	3369		xn--schtzenverein-osterflierich-k3c.de
+60	Schützenbruderschaft St. Hubertus Scheidingen	Schützenstraße 2	Welver	996	4314
+44				1033	4807
+86	Stadt-Insel			1108	9		juenger.stadt-insel.de
+39	Sporthalle Lippe Berufskolleg	Dortmunder Straße 46	Lünen	1107	91
+33	McFit	Viktoriastraße 49	Lünen	1089	122	02306 9279999	www.mcfit.com/de/studio/luenen/	Immer offen
+33	Liedtke Fitness&Fun			1083	167	02306 14562	liedtkefitness.de
+23	Dr. med. Jens Möller			1130	181	02306 12165	xn--docmller-q4a.de
+23	Haut- und Laserpraxis Dr. med. Marcus Happe			1102	185		hautarzt-luenen.de
+66	Museum Stadt Lünen			1145	200		www.luenen.de/de/mein-luenen/museum/
+1	Praxis Dr. Roos	Willy-Brandt-Platz 2H	Lünen	1141	225		www.zahnarztpraxis-luenen.de
+30	Schidorowitz			1139	238		http://naturheilpraxis-schidorowitz.de
+23	Ärztehaus			1141	239
+70	LippEscape	Am Christinentor 1	Lünen	1115	242		www.lippescape.de
+3	Daniele Weißenbach			1138	244
+77	Volkshochschule Lünen, Zentrale Verwaltung			1140	256
+77	Volkshochschule Lünen, Kursräume Stadttorstraße			1136	257
+53	Bowling Point			1058	258	02306 933003	www.bowlingpoint.com	Do–Sa ab 15:00; So, Feiertag ab 14:00
+50				1124	266
+39	Kupferkessel (ehem. Rundturnhalle Lünen)	Kurt-Schumacher-Straße 47	Lünen	1097	271
+79	Heinz-Hilpert-Theater	Kurt-Schumacher-Straße 41	Lünen	1113	274
+40	Relax Spa	Kurt-Schumacher-Straße 43	Lünen	1105	278	02306 2010 718	relax-spa-luenen.de	Mo, Do 17:00–21:30; Di–Mi, Fr 10:00–21:30; Sa 11:00–18:30; So 10:00–16:30
+54	Miniaturgolf Lünen			1100	287		http://minigolf-luenen.de	Di–So 11:00–22:00
+41	Stadion Schwansbell			1063	364
+23	Frau Dr. Med. Christine Wloczek	Am Kastellgraben 1	Bergkamen	1098	743
+73	Musikschule Bergkamen (Unterrichsstandort Burgschule)	Alisostraße 50	Bergkamen	1115	794		www.musikschule-bergkamen.de	Nach Vereinbarung
+39	Turnhalle Burgschule			1117	803
+33	Easy Fitness	Legionärstraße 1		1128	870			Mo–Fr 7:30–23:00; Sa, So 9:00–20:00
+50	Halfpipe Yellowstone			1123	871
+39	Römerberghalle	Legionärstraße 3	Bergkamen	1125	877
+27	Praxis für Sprachtherapie & Rehabilitation	Preinstraße 12	Bergkamen	1107	877	02306 996648	sprachtherapie-overhage.de
+73	Musikschule Bergkamen (Geschäftsstelle)	Jahnstraße 31	Bergkamen	1091	887	02306 3077 30	www.musikschule-bergkamen.de
+66	Stadtmuseum	Jahnstraße 31	Bergkamen	1093	895	02 306 30 60 21 0	www.stadtmuseum-bergkamen.de
+0,10	C&J Internisten			1106	1173		www.intermed-praxen.de	Mo, Fr 8:00–14:00; Di 8:00–12:30, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:30, 15:00–17:00
+78	Jugendheim Weddinghofen			1082	1203
+45				1128	1283
+44				1108	1335
+23	Dr. med. Fathi Odeh			1116	1361			Mo–Fr 8:30–11:30, Mo, Di 16:00–17:30, Do 17:00–18:00
+1	Daliri			1131	1442			Mo, Mi, Do 8:00–19:00; Di, Fr 8:00–18:00
+38,60	SV Kamen			1071	1537
+56	Sunray-Ranch			1124	1740		sunray-ranch.de
+45				1061	2535
+86	Bürgerhaus	Hohe Brücke 2a	Welver	1061	4854
+69	Kids Country Indoorspielplatz	Alstedder Straße 46	Lünen	1250	28	02306 959420	www.indoorspielplatz-im-ruhrgebiet.com	Di–Fr 14:00–19:00; Sa, So, Feiertag 10:00–19:00
+36				1169	150
+40	Lippe Bad	Konrad-Adenauer-Straße 28	Lünen	1166	175			Mo 6:15–19:45; Di 6:15–21:45; Mi 6:15–19:45; Do 6:15–21:45; Fr 6:15–19:45; Sa–So 6:15–18:45
+22	St.-Marien-Hospital			1188	180	02306 770	www.klinikum-luenen.de
+11	Kardiologie Lünen	Altstadtstraße 23b	Lünen	1185	194
+80	Cineworld Lünen	Im Hagen 3	Lünen	1152	224	02306 927280	www.cineworld-luenen.de	30 Minuten vor der ersten Vorstellung bis 15 Minuten nach der letzten Vorstellung
+23	Dr. med. Hüning	Borker Straße 11	Lünen	1184	234
+29	Fußpflege Brigitte Philipp			1161	235	02306 57171
+23	Praxis Dr Karad, Dudek			1182	243	02306 35259
+72	Stadtbücherei Lünen			1168	245
+86	Treffpunkt Neuland			1168	255		treffpunkt-neuland.de
+31	Royal Pho Thong			1174	257	02306 9126739	www.royal-photong.de	Mo–Fr 10:00–19:00; Sa 10:00–17:00
+23	Fachpraxis für Fußgesundheit Ute Gössing	Kurt-Schumacher-Straße 6	Lünen	1176	260		http://www.podologie-luenen.de
+23	Ärztezentrum Merschstraße	Merschstraße 22	Lünen	1151	278
+87	Verein für Integration und Bildung	Hüttenweg 11	Lünen	1213	290
+42	Tennishalle Lünen Center Court	Zwolle Allee 5	Lünen	1195	445	02306 71971	http://www.tennishalle-luenen.de
+33	IRON Club			1200	497		www.the-ironclub.de
+23	Dr. Reiman / Cramer			1210	510	02306 57364
+23	Dr. Bogdanov			1188	872			Mo 8:00–12:00
+39	Sporthalle Preinschule			1160	883
+22	LWL Ambulante Jugendpsychiatrie			1172	902
+33	Fitness Gym	Am Römerberg 31	Bergkamen	1155	902
+23	MVZ Bergkamen	Bruktererstraße 4	Bergkamen	1157	907
+23	Dr. Eick			1153	910
+1	Akyüz-Düwe			1169	975
+24	Praxis für Physiotherapie Böhm			1159	977	02306 80909
+44				1191	1045
+67	Adener Höhe			1228	1138
+39	Sporthalle 2			1154	1208
+39	Sporthalle 1	Hubert-Biernat-Straße 1	Bergkamen	1160	1226
+45				1174	1254
+33	Fitplus	Rathenaustraße 1	Bergkamen	1197	1333	02307 2872165	fitplus-bergkamen.de
+44				1180	1348
+78	AWO Heinrich-Martin-Heim			1170	1349
+2	Praxis für Kieferorthopädie Dres. Spary	Ebertstraße 22	Bergkamen	1162	1350			Termine nach Vereinbarung
+72	Stadtbücherei Bergkamen			1174	1375	02307 983500	bibliothek.bergkamen.de	Di, Mi 10:00–12:00, 14:00–18:00; Do 14:00–18:00; Fr 10:00–14:00; Sa 9:00–13:00; Mo zu
+73	Musikschule Bergkamen (Unterrichtsstandort Pestalozzihaus)	Pestalozzistraße 6	Bergkamen	1189	1376		www.musikschule-bergkamen.de	Nach Absprache
+39	Turrnhalle Pestalozzisstraße			1187	1380
+14,0,10	Gesundheitszentrum AM NORDBERG	Präsidentenstraße 38	Bergkamen	1201	1408		www.gz-nordberg.de
+46				1173	1437
+77	VHS-Bergkamen Treffpunkt	Lessingstraße 2	Bergkamen	1163	1444
+39	Stadion Sporthalle			1167	1448
+45				1230	1461
+44				1231	1464
+39	Sporthalle Am Friedrichsberg			1241	1489
+79	Studiotheater			1233	1504
+0	Hausärzte im Prisma	Geschwister-Scholl-Straße 4	Bergkamen	1170	1563
+19	Chirurgische Praxis Christoph Kwiatkowski	Geschwister-Scholl-Straße 4	Bergkamen	1170	1565
+44				1182	1629
+44				1182	4229
+60	Kyffhäuser- Kameradschaft Welver			1233	4531
+39	Sportplatz Welver			1233	4532
+38,60	Schützenverein "Horrido" Welver 1828 e.V.			1238	4545		schuetzenverein-horrido-welver.de
+44				1207	4646
+66	Heimathaus Kirchwelver	Klosterhof 10	Welver	1246	4648		heimathaus-welver.de
+33	Health & Fitness Center	Alstedder Straße 48	Lünen	1254	26	02306 7560600	health-fitnesscenter.de	Mo–Fr 7:00–23:00; Sa–So 8:00–20:00; Feiertag 10:00–15:00
+0	Praxis Neumann Kastner			1281	147
+39	Turnhalle			1271	179
+72	Die Bücherei St. Marien im Norbert-Treff			1283	243			Mi 15:00–17:00; So 11:30–12:30
+86	Norbert Treff	Ahornstraße 15a	Lünen	1283	243
+57	Tretbotverleih Cappenberger See			1327	372		www.fb.me/FreizeitanlageCappenbergerSee	Do–So 14:00–18:00
+38,40	Schwimmverein Lünen 08	Cappenberger See 1a	Lünen	1314	386		svluenen08.de
+40	Freibad Cappenberger See	Cappenberger See 1	Lünen	1330	390	02306 53269	www.baeder-luenen.de/freibad-cappenberger-see/infos-zum-freibad/
+39	Turnhalle Matthias-Claudius-Grundschule			1261	506
+40	Naturfreibad Heil			1337	775
+44				1283	1498
+60	Schießzentrum Unna-Hamm			1295	1738	02307 944 87 04	www.schiessstand-unna-hamm.de
+39	Sporthalle Overberge	Hansastraße 99		1272	1739
+56	Reit und Fahrverein Pelkum e.V.	An der Barbecke 45	Hamm	1319	2252	02381 490542	www.reitverein-pelkum.de
+36				1315	2280
+40	Freibad Selbachpark			1332	2287	02381 2742960	www.stadtwerke-hamm.de/privatkunden/baeder/freibaeder/freibad-selbachpark/
+60	Sorauer Armbrustschützengilde Hamm			1349	2303
+54	BGC Pelkum			1348	2314			Mo–So, Feiertag 14:00–18:00
+52				1349	2320
+1	Erwin Klassen			1280	3524	02385940320	zahnarztpraxis-klassen.de
+0,10	Dr. Schütte	Auf dem Rott 62	Hamm	1348	3529	02385 2469		Mo–Fr 8:00–11:00; Mo–Di 15:00–17:00; Do 16:00–18:00
+86	Jugendzentrum Rhynern	Unnaer Straße 14a	Hamm	1300	3529	02381 176386	www.jz-rhynern.de
+72	Bezirksbibliothek Rhynern	Unnaer Straße 10	Hamm	1301	3535
+20	MVZ Prof. Dr. Uhlenbrock und Partner			1298	3554
+0	Dr. Schlummer	Eschenbuschstraße 2a	Hamm	1342	3571
+36	Anytime Fitness			1300	3573
+1	Akkaya	Eschenbuschstraße 2	Hamm	1344	3575
+23	Dr. Dannbeck	An der Lohschule 4	Hamm	1306	3608
+39	Turnhalle			1304	3626
+56	Reiterverein Rhynern e. V.			1259	3680		www.rv-rhynern.de
+44				1322	4578
+66	Freilichtmuseum Loh-Hof			1313	4887
+39	California			1405	1368
+67	Info-Punkt Beversee			1380	1375
+51				1428	1390
+44				1433	1392
+50				1448	1407
+23	Praxis Bevers	Hafenweg 10b	Bergkamen	1415	1425
+33	Limitless			1432	1559	02389 9269009	limit-less.de/bergkamen
+39	Alte Turnhalle			1408	1667
+42	TV Blau Weiß Bergkamen			1365	1669		tvbergkamen79.de
+39	TC 69 Pelkum	Selbachstraße 4	Hamm	1353	2327
+45				1400	2433
+44				1398	2445
+50				1404	2450
+86	Bürgerhalle Pelkum	Am Pelkumer Bach 2	Hamm	1391	2468		http://www.buergerhalle-pelkum.de
+44				1390	2477
+0	Dr. med. E.-J. Hardt			1383	2482			Mo, Di, Do 7:30–11:00, 15:00–17:00; Mi 7:30–11:00; Fr 7:30–12:00
+45				1379	2547
+39	Alfred Delp Schule			1378	2553
+38,41	TuS 1910 Wiescherhöfen		Hamm	1448	2683		http://www.tus-wiescherhoefen.de
+44				1402	2797
+38,60	St. Hubertus Schützenbruderschaft Süddinker 1826 e.V.			1377	4186
+34	Yogapoint			1430	4588		www.yogapoint-welver.com
+42	TC Cappenberg e.V.			1520	299		tccappenberg.wordpress.com
+67	Freiherr-vom-Stein-Denkmal			1524	360
+67	Blickpunkt aufs Dreischfeld			1504	390
+66	Freiherr-von-Stein-Museum	Schloßberg 1b	Selm	1505	391
+44				1471	1485
+44				1475	1582
+1	Zahnarztpraxis Bernd Stüber			1455	1593	02389 2944	www.zahnarztpraxis-stueber.de	Mo, Do 7:00–11:00, 14:00–16:30; Di 7:00–11:00, 15:00–18:00; Mi, Fr 7:00–11:00
+1	Andreas Taege			1464	1622	02389 537500		Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00; und nach Vereinbarung
+60	Schützenheim Herringen Nordherringen 1863 e.V.			1543	2451		bocksheide.de
+44				1462	2594
+86	Jugendzentrum Casino	Wielandstraße 6	Hamm	1479	2646	02381 992940	www.casinodasjugendzentrum.de	Mo–Do 15:00–21:00; Fr 15:00–18:00
+56	Pink Ponyhof - AvT Westerntraining			1479	2771		avt-westerntraining.jimdo.com
+87	Vereinsgemeinschaft Lohauserholz			1455	3004		www.vg-lohauserholz.de
+85	Verein für deutsche Schäferhunde e.V.	Langewanneweg 254	Hamm	1545	3192		www.schaeferhunde.de/ortsgruppen/og-hamm-westf_640
+60	Schützengesellschaft Berge 1894 e.V.			1540	3216		www.schuetzengesellschaft-berge.de
+63	Modellflugplatz			1485	3262
+39	Hellweg-Schule Turnhalle	Fischerstraße 122	Hamm	1487	3298
+44				1490	3341
+50				1517	3348
+39	HSC 08 Vereinszentrum			1513	3357
+39	Franz-Voß-Halle	Am Südbad 7	Hamm	1514	3366
+44				1519	3370
+40	Freibad Süd			1516	3384	02381 274 29 50	www.stadtwerke-hamm.de/privatkunden/baeder/freibaeder/freibad-sued/	Mo–Fr 6:00–20:00; Sa–So 8:00–20:00; Feiertag offen
+44				1521	3384
+26	Praxis für Ergotherapie Hoffmann			1530	3526	02385 9427630		Termine nach Vereinbarung
+16	Dr. med. Klaus Heimann			1530	3526	02385 9226020	psg-heimann.de	Termine nach Vereinbarung
+15,16	Dr. med. Kerstin Schnuck			1530	3526	02385 9429967		Mo 8:00–12:00, 14:00–15:00; Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00; und nach Vereinbarung
+23	Nervenstark			1530	3527
+30,25	Maike Kastorf-Helbig			1530	3527	02381 3735857	osteopathie-kastorf.de
+52				1547	3549
+33	Physioline			1522	3618			Mo–Fr 7:00–21:30; Sa 10:00–17:00; So 10:00–14:00
+44				1516	3637
+72	Katholische öffentliche Bücherei Zur Heiligen Familie Westtünnen			1508	3659			Mi 15:30–16:30; So 12:00–13:00; Schulferien zu
+1	Praxis für Zahnheilkunde			1573	285
+30	Heilpraktikerin Petra Deutsch	Funnenstraße 3	Werne	1638	808		www.jameda.de/petra-deutsch/heilpraktiker/werne
+42	Padelbase			1646	1106	02389 9080112	www.padelbase.de	Mo–Sa 11:00–23:00, So 11:00–18:00; Feiertag 11:00–18:00
+39	Isomed	Wahrbrink 2	Werne	1612	1122
+64	Hirschgehege			1644	1125			Immer offen
+32	Geburtshaus Werne			1619	1146	02389 988260	www.geburtshaus-werne.de
+44				1596	1223
+39	Turnhalle Uhlandschule			1620	1248
+44				1626	1300
+39	Turnhalle Berufskolleg;Turnhalle Realschule			1632	1302
+40	Solebad Werne	Am Hagen 2	Werne	1588	1321	02389 98920	www.solebad-werne.de
+66	Karl-Pollender-Stadtmuseum			1634	1343	02389 780773	http://www.museum-werne.de	Di–Fr 10:00–12:00, 14:00–17:00; So 10:00–13:00
+26	Praxis Christopher Werner	Steinstr. 6		1624	1349	02389 4033570
+86	Familienbildungsstätte Werne			1640	1350	02389 400210	www.fbs-werne.de
+29	Fußpflege Althoff	Kirchhof 19	Werne	1632	1353	02389 952112		Termine nach Vereinbarung
+0	Dr. med. Thomas Rath	Kirchhof 17	Werne	1635	1353	02389 2730	www.dr-rath-werne.de	Mo–Do 8:00–12:00, Mo–Di 16:00–18:00, Do 16:00–19:00, Fr 8:00–13:00
+0	Dr. Peter Lenz	Moormannplatz 24	Werne	1638	1362
+31	Nit's Thaimassage			1643	1363
+33	Clever fit			1638	1367
+72	Stadtbücherei Werne			1637	1369	02389 925170		Mo, Do, Fr 10:00–12:00, 14:00–18:00; Mi 14:00–18:00; Sa 10:00–12:00
+31	Ying's Thai Massage Lanyamo			1631	1370	02389 9029453	http://www.lanyamo-massage.de	Mo–Fr 9:00–19:00; Sa 9:00–16:00; So, Feiertag zu
+80	Capitol Cinema Center Werne	Alte Münsterstraße 2	Werne	1648	1371	023893327	www.capitol-cinema-center.de
+79	Freilichtbühne Werne			1559	1380
+39	Turnhalle Wienbredeschule			1646	1381
+1	Dogan	Kamener Straße 44	Werne	1585	1386
+11,10	Praxis Dr. med. Julia Sult	Mühlenfeld 24	Werne	1618	1387
+79	Flöz-K			1574	1402
+33	Lady & Fitness			1625	1488	02389 59933	www.lady-fitness-werne.de	Mo 8:30–21:30; Di, Mi 9:00–21:30; Do 9:00–12:30, 15:30–21:30; Fr 9:00–20:00; Sa 9:00–15:00; So 10:00–14:00
+44				1624	1567
+44				1632	1582
+44				1619	1582
+60,38	Schützenverein Sandbochum 1850 e.V.			1574	1936		www.sandbochum.de/schutzenverein/
+29	Praxis für Podologie Kirsten Kolender			1599	2411	023812793344	www.herringen.info/podologie-kolender/	Nach Vereinbarung
+28	Praxis für Psychotherapie Nadine Schönfeld			1596	2418	02381 9622090	bewusste-lebensbalance.de
+86	Kulturbegegnungsstätte "Alter Bauhof"			1631	2419
+6	AAZ Hamm Schekeb Wasseh			1608	2421			Di–Fr 8:00–12:30, 14:00–17:30
+72	Bezirksbibliothek Herringen			1594	2422			Mo, Di, Do, Fr 14:30–18:00; Mi 9:00–12:00
+0	Dr. med. C. Grüneberg			1611	2436			Mo 8:00–12:00, 15:00–17:00; Di, Do 8:00–12:00, 14:00–16:00; Mi 8:00–11:00; Fr 8:00–12:00; Feiertag zu
+3	Frauenarztpraxis Zeliha Baran Dr. med. Anke Kaczmarek			1612	2436			Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00; Feiertag zu
+0,30,25	Praxis Bui			1612	2436	02381462355		Mo–Do 8:30–12:00, 15:00–17:00; Mi, Fr 8:30–12:00; Feiertag zu
+7	HNO-Gemeinschaftspraxis			1648	2436	02381 4385270	hno-herringen.de/unsere-hno-praxis-in-hamm.html
+0	Frau Derya Bal			1611	2436			Mo 8:00–12:00, 15:00–17:00; Di, Do 8:00–12:00, 14:00–16:00; Mi 8:00–11:00; Fr 8:00–12:00; Feiertag zu
+0,19	Dr. (TR) Cem Dinc			1611	2436
+27	Logopädie Sladjane Fraedrich			1612	2437	023818769090
+0,19	Erol Gürle			1612	2437			Mo 7:30–11:00, 15:00–19:00; Di 7:30–13:00; Mi, Fr 7:30–12:00; Do 7:30–11:00, 15:00–18:00; Feiertag zu
+28,16	Praxis Dr. Waniek			1611	2437	02381460161	www.prawani.de	Mo 12:00–18:00; Di, Do 8:00–15:00; Mi, Fr 9:00–13:00; Feiertag zu
+24	Physiotherapie Norbert Trieloff			1612	2437	023811495300		Mo–Do 8:00–19:00; Fr 8:00–15:00; Feiertag zu
+1	Zahnarztteam Hamm			1606	2439		zahnarztteam-hamm.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–14:00
+1	Zahnarztpraxis Hakan Uncu			1582	2439	02381 494492		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–15:00
+0	Hausärztliche Gemeinschaftspraxis Jasiurkowski			1647	2441	02381 998200	www.hamm-hausarzt.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+1	Zahnarzt Peter Elwert			1602	2445	02381 460025	www.zahnarzt-elwert.de	Mo, Di, Do, Fr 8:30–12:00, 14:30–18:00; Mi 8:30–12:00
+52				1627	2446
+17	Praxis für Urologie Yow-Chyi Wu			1602	2446	02381 462007	http://www.praxis-wurologie.de	Mi 8:00–13:00, Mo, Di, Do, Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–19:00
+40	Hallenbad Lagune Herringen	Fritz-Husemann-Straße 2a	Hamm	1637	2449	02381 2742930	www.stadtwerke-hamm.de/privatkunden/baeder/hallenbaeder/lagune-herringen/
+78	West.Kunst Büdchen	Dortmunder Straße 251	Hamm	1621	2455
+86	Haus der Jugend			1636	2464	02381 438168	www.hausderjugend-herringen.de	Mo–Fr 15:00–20:00
+39	Glückaufhalle	Am Jugendheim 5	Hamm	1645	2466
+67	Halde4			1575	2561
+35	Hammer Fight Club	Dortmunder Straße 110	Hamm	1631	2597	0159 01025263	www.hammerfightclub.com
+67	Halde3			1574	2677		http://www.route-industriekultur.de/panoramen/kissinger-hoehe/
+44				1593	2782
+41	TuS Lohhauserholz			1571	2862		www.germania-lohauserholz.de
+1	Zahnarztpraxis Alkemper			1630	2878	02381 440813	www.zahnarztpraxis-alkemper.de	Mo, Di, Fr 8:00–18:00; Do 8:00–19:00
+36				1630	2957
+78	Kulturwerkstatt Oberonstraße	Oberonstraße 20	Hamm	1627	2982		www.hoppegarden-hamm.de/kulturwerkstatt/
+39	vital-sports	Östingstraße 43	Hamm	1598	3063
+87	Vereinsheim Eisenbahner-Landwirtschaft	Gallberger Weg 47	Hamm	1638	3134
+64	Tierpark Hamm	Grünstraße 150	Hamm	1624	3153	02381 53132	www.tierpark-hamm.de	Apr–Okt 9:00–18:30; Nov–März 9:00–17:00
+49	Kletterpark Hamm			1634	3175		kletterpark-hamm.de
+44				1603	3212
+0,10	Praxis Dr. Schöttler	Langewanneweg 151	Hamm	1617	3222			Mo, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Fr 8:00–14:00
+73	Musikschule Zenses			1611	3303
+36				1603	3438
+36				1633	3463
+56	Schrieverhof	Rottwiese 1	Hamm	1569	3472
+39	Hammer SC			1584	3511
+42	Hammer SC Tennisanlage			1593	3517
+60	Schützenverein Westtünnen			1602	3523		www.schuetzenverein-westtuennen.de
+60	Bogensportzentrum Hammer SportClub 2008 e.V.			1598	3537
+36				1561	3576
+30	Meereszauber			1558	3635
+78	Otmar-Alt-Stiftung	Obere Rothe 7	Hamm	1635	4194
+86	Dorf-Treff Vellinghausen-Eilmsen	Vellinghauser Straße 11	Welver	1646	4826
+39	Sportanlage Grün-Schwarz Cappenberg			1652	368		www.gsc-online.info
+60	Schützenverein „Am Nierstenholz” e. V.			1736	746		www.nierstenholz.de
+45				1698	1172
+44				1700	1172
+54	Minigolf			1693	1174			Mo–Sa 14:00–21:00; So, Feiertag 10:00–21:00
+44				1671	1178
+46				1731	1180
+44				1717	1187
+72	Katholische Öffentliche Bücherei Maria Frieden			1663	1191			Do 15:00–17:00; So 9:30–11:30
+46	Beachvolleyballfeld			1697	1198
+39	Linderthalle			1701	1199
+39	Lindert			1703	1213
+75	Tanzschule Bleckmann			1707	1260
+30	Der Fürstenhof - Zentrum für Naturheilkunde			1653	1302	02389 3883	www.der-fuerstenhof.de
+26	Praxis für Ergotherapie und Lerntherapie	Bahnhofstraße 5	Werne	1665	1310	02389 4031690	lomoh.de	Mo–Fr 9:00–17:00
+77	VHS Werne			1661	1325
+50	Skateboardanlage			1665	1336
+45				1694	1416
+44				1728	1536
+38,41	Eintracht Werne 27/62 e.V.	Grote-Dahl-Weg 8	Werne	1688	1557		www.eintracht-werne.de
+45				1688	1571
+39	Sportcentrum Dahl			1677	1573
+51	Bikepark Wene Grote Dahlweg			1686	1584			9:00–22:00
+38,42	Werner Tennis-Club von 1975			1681	1601		wtc75.de
+42	Tennishalle Breer	An der Wiebecke 13	Werne	1687	1605		padelbox.de/werne/
+44				1690	1687
+45				1707	1916
+1	Zahnarztpraxis Sugioarto			1730	1928	02389 4754	www.zahnarztpraxis-sugioarto.de	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00; und nach Vereinbarung
+39	Sportzentrum Stockum			1689	1956		www.sv-stockum.de
+50				1696	1963
+72	Katholische Öffentliche Bücherei St. Sophia			1714	1987			Mi 15:00–17:00; So 10:00–12:00
+66	Ländliches Heimatmuseum	Werner Straße 93	Werne	1731	1988
+39	Bürgermeister-Abels Turnhalle	Boymerstraße 11	Werne	1706	1999
+39	Turnhalle an der Vogelstange	Werthweg 5	Werne	1700	2007
+39	Sportzentrum Stockum			1708	2010		www.sv-stockum.de
+29	Podologie Podomanie			1726	2428	02381 1491477	podologie-podomanie.de
+60	Schützenbund Herringen Nord 1927 e.V.			1696	2457
+67	Halde2			1724	2475
+38,41	SVF Herringen 03 e.V.	Schachtstraße 30	Hamm	1673	2478		svf-herringen.de
+51	BIKEPARK - Lippepark			1682	2483
+50,51	Skatepark			1661	2485
+38,57	Kanu-Verein 45 Herringen e.V.	Zum Wassersportzentrum 1	Hamm	1740	2487		www.kv45-herringen.de
+57	Yacht-Club Hamm e.V.			1747	2531		www.yachtclub-hamm.de
+69	Löffelglück Jahns	Lange Straße 335	Hamm	1681	2604
+41	Soccerhalle-Hamm	Spenglerstraße 7-9	Hamm	1674	2689	02381 944959	http://www.soccerhalle-hamm.de
+44				1672	2731
+72	Katholische Öffentliche Bücherei St. Bonifatius			1683	2786			Mi 15:00–17:00
+60	Schützenbund Hamm-Westenheide 1927 e.V.			1740	2794		http://www.westenheide1927.de
+44				1673	2852
+45				1700	2870
+36				1695	2934
+44				1737	2945
+38	Hammer Fight Club			1726	3014
+1	Raaed Hasan			1723	3015	02381 25288
+81	Fablab Hamm-Westfalen			1723	3070		fablab-hamm.de
+87	Clubheim	Östingstraße 7c	Hamm	1671	3104
+42	ESV Hamm - Eisenbahner Sportverein 1928 e. V.			1675	3105		www.esv-hamm.de
+66	Museumseisenbahn Hamm			1694	3173		www.museumseisenbahn-hamm.de
+27,24	Praxis für Logopädie und Physiotherapie			1694	3192
+1	Zahnarztpraxis Dr. Sibylle Pohlmann & Martin Schockenhoff	Borbergstraße 31	Hamm	1742	3192	02381 15050		Mo–Fr 8:00–12:00, Mo–Do 12:00–17:00
+10	Dres. Kemper	Schillerplatz 3	Hamm	1729	3192
+46				1672	3202
+31	Thai-Do Massage			1748	3233
+25	Neumann			1747	3233
+10	Dres. Sautmann			1729	3246
+23	radioX Strahlentherapie			1699	3256		www.radiox-med.de
+23	Facharztzentrum	Werler Straße 110		1706	3269
+22	Johanniter-Kliniken Hamm			1697	3272
+33	VITA Gesundheit			1705	3280
+78	Zentralhallen			1662	3283
+39	Sporthalle am Beisenkamp			1723	3289
+22	Klinik für Kinder- und Jugendmedizin			1691	3290
+60	Schützenverein Hamm Süden 1888 e.V.			1658	3307		xn--sdenerschtzen-wobi.de
+45				1719	3313
+33	all inclusive Fitness			1689	3345	02381 4365398	www.ai-fitness.de/fitnessstudios/studio-hamm	Mo–Fr 6:00–23:00; Sa, So 8:00–20:00; Feiertag 8:00–18:00
+44				1704	3682
+24	Therapiezentrum Hamm Osten			1747	3738	02381 3712712	www.therapiezentrum-hamm-osten.de
+46	Volleyballfeld Erlernbachschule			1736	3771
+44				1687	3813
+56	Reithalle			1841	824
+45				1824	1107
+42	Tennishalle Werne			1820	1126
+22	St. Christophorus-Krankenhaus			1753	1166	02389 787 0	www.krankenhaus-werne.de
+33	Feel-Fit-Werne	Fürstenhof 72		1768	1337
+44				1753	2021
+67	Halde1			1816	2528
+85	Schäferhunde Verein OG Bockum-Hövel	Römerstraße 2	Hamm	1836	2795		http://www.sv-bockum-hoevel.de
+33	FitX	Hafenstraße 30	Hamm	1789	2922	02381 3053637	www.fitx.de/studio/hamm-mitte	Immer offen
+50				1773	2978
+45				1772	2980
+49	climbing wall			1812	3037
+33	AKTIVITA Fitness-Club am City-Kai	Hafenstraße 12		1812	3040	02381 28886	www.aktivita.com
+42	HTC Hamm			1847	3084		htchamm.de
+79	Helios Theater	Willy-Brandt-Platz 1d	Hamm	1793	3086		www.helios-theater.de
+72	Stadtbücherei Hamm	Platz der Deutschen Einheit 1	Hamm	1786	3103	02381 175751	www.hamm.de/bildung-und-weiterbildung/stadtbuecherei/stadtbuechereistandorte/zentralbibliothek.html	Mo–Fr 10:00–19:00; Sa 10:00–14:00
+87	Hammer Geschichtsverein e. V.	Gustav-Heinemann-Straße 12	Hamm	1802	3104
+66	Gustav-Lübcke-Museum	Neue Bahnhofstraße 9	Hamm	1769	3105	02381 17 57 01	www.hamm.de/gustav-luebcke-museum.html	Mo zu; Di–Sa 10:00–17:00; So 10:00–18:00
+5	Dr. Susanne Heising			1783	3116
+1	Zahnarztpraxis Lewandowski	Friedrichstraße 29	Hamm	1772	3117	02381 12777	http://www.zahnarztpraxis-lewandowski.de	Mo–Fr 8:00–12:00, Mo 14:00–19:00, Di 14:00–20:00, Do 14:00–19:00
+44				1757	3117
+19	Hans-Jörg Hönig			1772	3117
+33	Die Fitnessinsel			1754	3120	02381 20612	http://www.diefitnessinselhamm.de	Mo–Do 9:00–12:00, 15:00–21:00; Fr 9:00–12:00, 14:00–20:00; Sa 10:00–14:00; So, Feiertag zu
+5	Dr. Szabó & Kollegen			1774	3122			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+19	MKG Chirurgie Allee Center Hamm			1812	3123	02381432432	www.mkg-chirugie-hamm.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+7	HNO-Gemeinschaftspraxis	Bahnhofstraße 4	Hamm	1798	3125			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+78	Galerie der Disziplinen			1778	3126
+1	Frank Konowski			1781	3127
+23	Ärztezentrum Citygalerie	Westring 2		1807	3129
+24	Therapie Grundmann			1792	3134
+33	terra sports			1801	3143	02381 9295276	www.terra-sports.de	Mo–Fr 10:00–19:00; Sa 10:00–16:00
+33	McFit			1771	3166	02381 3710616	www.mcfit.com/de/studiodetail/info/hamm.html
+75	Tanzschule Pape-Eicker/Schmidt	Bismarckstraße 22	Hamm	1775	3172	02381 23771	www.pape-eicker.de
+36				1827	3175
+50				1836	3179
+22	Johanniter-Kliniken Hamm	Nassauerstraße 13 - 19	Hamm	1791	3182	02381 180	www.johanniter.de/johanniter-kliniken/johanniter-kliniken-hamm/
+19	MVZ für Gefäßkrankheiten Hamm GbR	Nassauerstraße 1-3	Hamm	1795	3191			Mo–Do 8:00–17:00, Fr 8:00–13:00
+28	Psychotherapeutische Praxisgemeinschaft Eric Eigen & Kleinschnitger	Marktplatz 15		1808	3195	02381 926830	www.eigen-kleinschnitger.de
+17	UDGAH			1794	3196
+33	Fitness & Co.			1793	3197	02381 3049373	www.fitness-co.com	Mo–Fr 10:00–20:00; Sa 10:00–14:00; So zu
+24	Ina Ossenberg			1793	3205
+86	Kubus Jugendkulturzentrum	Südstraße 28	Hamm	1783	3206	02381 9736992	kubus-hamm.de
+80	Cineplex	Königstraße 16	Hamm	1803	3212		www.cineplex.de/hamm/	Mo–Do 13:30–21:00; Fr 13:30–23:30; Sa 11:30–23:30; So 11:30–21:00
+19	Dr. med. Stephan Düchting	Ostring 3		1795	3213	02381540022	www.praxisklinik-duechting.de
+23	Dr. Kroll	Oststraße 21	Hamm	1823	3215
+31	Melada			1822	3221	02381 9149533		Mo–Fr 10:00–19:00; Sa 10:00–18:00
+23	Praxis für Soziotherapie			1828	3222	02381 3602360
+1,2	Dr. W. Khan			1828	3225	02381 931037	praxis-khan.de
+79	Fabulart			1825	3234
+27	das kleine Wortatelier			1826	3237
+24	Standpunkt Gesundheit			1829	3248			Mo–Fr 8:00–21:30
+73	Städtische Musikschule Hamm	Kolpingstraße 1	Hamm	1842	3266		www.hamm.de/musikschule
+23	Dr. Kilhey / Harbecke			1847	3302
+46				1803	3319
+36				1786	3323		www.buglo.pl/en/products/outdoor-fitness/7801-inox
+6	AAZ Hamm			1757	3392
+56	Gut Lödding			1772	3458
+22	Tagesklinik Hamm			1850	3596
+60	Kirchspiel Märkischer Schützenverein			1835	3597		www.kirchspiel-mark.de
+26	Yvonne Schmölzing Praxis für Ergotherapie			1758	3648	02381 9284014	http://xn--ergotherapie-schmlzing-bic.de
+24	Sonja Luig Praxis für Physiotherapie			1758	3648	02381 3732128
+1	Zahnarzt Dr. Kastner	Soester Straße 258	Hamm	1754	3649	0238189700
+60	Allgemeiner Schützenverein 1954 e.V. Ostwennemar			1769	3701		www.schuetzenverein-ostwennemar.de
+23	Praxis Dr. Schlotmann	Kirchweg 52	Hamm	1751	3721	0238181386
+67	Glaselefant			1829	3816
+65	Maximilianpark	Alter Grenzweg 2	Hamm	1813	3823	02381 982100	http://www.maximilianpark.de	9:00–19:00
+64	Schmetterlingshaus		Hamm	1811	3836		www.maximilianpark.de/attraktion/schmetterlingshaus/	März–Okt 10:00–18:00
+67	Panoramaplattform			1797	3837
+46				1847	3839
+36				1843	4115
+42	Tennisclub Geithe e.V.			1800	4154
+55	Golfplatz Werne a.d. Lippe			1942	983		www.golfplatz-werne.de
+72	Katholische Öffentliche Bücherei St. Stephanus			1938	2325			Sa 16:00–17:15; So 10:00–12:00
+24	Physiotherapie Meling			1943	2334	02381 2795152	physiotherapie-meling.de
+0,10	S. Elia			1943	2334	02381 77625		Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–17:00; und nach Vereinbarung
+3	Jörg von Voss			1934	2445	02381 70551		Mo, Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–14:00; und nach Vereinbarung
+31	Sai-Thong - Traditionelle Thaimassage			1938	2451	02381 9296556	www.thaimassage-saithong.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+4	Alba Stasa			1936	2453	02381 8775988	www.kinderarztpraxis-stasa.de	Mo, Di 8:00–12:00, 14:30–17:00; Mi, Fr 8:00–12:00; Do 8:00–15:00
+44				1879	2454
+0	Dott. E. Hoxha			1939	2460	02381 76281	hausarztpraxis-hoxha.de	Mo, Di, Do 8:00–16:00; Mi, Fr 8:00–13:00
+0	Hausarztteam SV			1940	2467	02381 75020	www.hausarztteam-sv.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo, Di 15:00–17:30, Do 15:00–19:00
+3	Uwe Conrad			1940	2468	02381 780011	www.frauenarzt-conrad.de	Mo 8:00–17:00; Di 7:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 7:30–14:00
+4	Lutz Wentland			1940	2469	02381 70066	www.lutz-wentland.de
+1	Lache			1941	2472	02381 70848	www.zahnarzt-lache-hamm.de	Mo, Di, Do 8:00–17:30; Mi 8:00–15:00; Fr 8:00–14:00
+86	Jugend- und Stadtteilzentrum	Hammer Straße 95a	Hamm	1944	2477	02381 489323	www.justbockum-hoevel.de
+40	Hallenbad Sport-Aquarium Bockum-Hövel	Günter-Degelmann-Weg 1	Hamm	1917	2553	02381 2742910	www.stadtwerke-hamm.de/privatkunden/baeder/hallenbaeder/sport-aquarium-bockum-hoevel
+23	Dr. med. Rainer Fichtner			1925	2581	02381 71094
+1	Dr. Werz			1945	2592	02381 484010	www.zahnheilkunde-hamm.de	Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:30; Fr 8:00–14:00; Sa, So zu
+50				1941	2625
+44				1928	2701
+1	smileperfect	Hammer Straße 217	Hamm	1902	2713	02381 970970	www.smileperfect.de	Mo–Fr 8:00–20:00; Sa 9:00–15:00; So zu
+75	Tanzschule Pape-Eicker/Schmidt	Hüserstraße 5		1891	2764
+75	Tanzwerkstatt Mamrenko			1942	2773	02381978123	tanzwerkstatt-mamrenko.de
+50	Rollsportanlage			1901	2789
+39	Funpark Bockum-Hövel		Hamm	1903	2792
+66	Neues Museum			1882	2797
+46				1901	2798
+60	Allgemeiner Schützenverein Hamm Nordenfeldmark 1925 e.V.			1897	2856		http://nordenfeldmark1925.de
+86	Stadtteilzentrum Hamm-Norden			1911	2877		www.hammer-norden.de/stadtteilzentrum
+44				1908	2880
+24	Riedi med	Bockumer Weg 181	Hamm	1878	2901		http://www.riedi-med.de
+36				1925	2906
+44				1927	2914
+52				1938	2914
+51				1940	2916
+50				1931	2920
+24	Therapiezentrum Hamm			1886	2952	02381 307 5843	www.therapiezentrum-hamm.de
+26	Ergotherapie Christiane Rinas			1890	2984	02381 3601418	www.hammer-ergo.de
+50				1861	2992
+45				1929	3000
+31	Gold Thai Massage Hamm			1892	3022	02381 3040785	gold-thaimassage-hamm.de	Mo–Fr 10:00–19:00; Sa 10:00–17:00; So zu; Feiertag zu
+72	Pfarrbücherei am Karlsplatz			1913	3057
+44				1911	3065
+41	Ballspielverein 09 Hamm			1855	3095		www.bv09hamm.de
+0	Hausarztpraxis Dres. med. Latia			1892	3098	02381 32766	www.hausarztpraxishamm.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+49				1858	3129			Immer offen
+33	Basic Fit	Heessener Straße 35	Hamm	1920	3140
+44				1941	3164
+36				1887	3177
+57	Ruderclub Hamm von 1890 e.V.	Jupp-Eickhoff-Weg 2	Hamm	1878	3218		ruderclubhamm.de
+46				1886	3242
+24	reha bad hamm	Arthur-Dewitz-Straße 5	Hamm	1889	3300	02381 871150	www.reha-bad-hamm.de
+38,39	TuS 1859 Hamm e.V.			1870	3302	02381 13640	www.tus59hamm.de/sportanlage-am-rietzgarten/
+46				1875	3307
+39	Sportzentrum Hamm-Ost			1894	3346
+40,37	Maximare	Jürgen-Graef-Allee 2	Hamm	1878	3351	02381 8780	www.maximare.com	Mo–Fr 6:00–22:00; Sa, So 9:00–22:00
+52				1896	3386
+54	Cobigolf			1890	3391
+57	Kanu-Club-Heessen	Fährstraße 6	Hamm	1937	3419
+1	Dr. Lars Grychtol	Ostenallee 80	Hamm	1886	3428		http://www.dr-grychtol.de
+22	Klinik für Manuelle Therapie	Ostenallee 83	Hamm	1903	3431	02381 9860	www.kmt-hamm.de
+79	Kurhaus Bad Hamm	Ostenallee 87	Hamm	1903	3447
+1	dr. büschken			1861	3475	02381 85855	dr-bueschken.de
+21	Dialyse Zentrum	Ludwig-Teleky-Straße 3	Hamm	1867	3480		www.dialysezentrum-hamm.de
+22	Klinik für Manuelle Therapie Haus 2/3	Ostenallee 107	Hamm	1911	3499
+22	Johanniter-Kliniken Hamm	Knappenstraße 19		1884	3505	02381 181205
+44				1867	3609
+44				1932	3619
+22	LWL-Universitätsklinik Hamm	Heithofer Allee 64	Hamm	1854	3625
+33	VIVA Fitness Hamm	Alter Uentroper Weg 46-48		1911	3672		www.vivafitness.de	Mo–Fr 7:00–22:00; Sa, So 9:00–18:00; Feiertag 10:00–16:00
+24	PhysioPraxis Niggemann			1910	3684	02381 89725		Mo–Do 7:30–13:00, 13:45–19:00; Fr 7:30–14:00
+44				1926	3764
+45				1926	3766
+24	inBalance			1896	3834	02381 4929149	inbalance-hamm.de	Mo–Do 7:00–20:00; Fr 7:00–16:00
+24	Sportphysi-O+ West			1894	3841			Mo 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 15:00–18:00
+7	HNO-Gemeinschaftspraxis	Ostwennemarstraße 106	Hamm	1886	3846
+44				1850	3846
+39,59	WESTPRESS Arena	Ostwennemarstraße 100	Hamm	1877	3850
+44				1892	3861
+59	beta Finanz Eissportarena Hamm	Karl-Koßmann-Straße 1	Hamm	1869	3861	02381 950590
+39	Eishalle	Karl-Koßmann-Straße 1		1869	3862	02381 95059 0
+53	MaxiStrike GmbH & Co. KG	Karl-Koßmann-Straße 1	Hamm	1866	3863	023819043970	maxistrike.de	Mi–Do 16:00–22:00, Fr 16:00–23:00, Sa 14:00–0:00, So 14:00–21:00
+33	Körperformen			1903	3884	02381 2796081	www.xn--krperformen-rfb.com	Mo–Fr 9:00–20:00; Sa 9:00–15:00
+44				1858	3884
+29	Federleicht zu Fuß			1903	3886
+1	Zahnärztin Valentina Maier-Gorbowski			1901	3887	02381 496000	zahnarztpraxis-maier-gorbowski.de
+86	Jugendcafé Werries			1901	3895	02381 81721
+60	Schützenverein Werries 1922 e.V.			1930	3906		http://www.schuetzenverein-werries.de
+50	Funpark Werries			1922	3913
+84	Sportfischerverein Hamm e.V.			1924	3919		www.sportfischerverein-hamm.de
+39	Sporthalle Maximilianschule			1916	3939
+36				1908	3959
+38	TuS 46/68 Uentrop	Im Giesendahl 13	Hamm	1927	4302		tus-uentrop.de
+24	Praxis Steffi Sonntag			1901	4417	02388 8417711
+56	Reithalle Lippborg			1872	4907	02527 947 855
+53	Manhattan-Bowling	Nordlippestraße 54	Werne	1978	1716
+64	Wildgehege			2036	1956
+60	Bockumer Bürgerschützenverein e.V. 1912			1960	2121		www.bockumer-buergerschuetzenverein.de
+1	Dr. Axel Georg	Barsener Straße 3	Hamm	1951	2331	02381 970960	www.dr-axel-georg.de	Mo 8:00–17:00; Di, Do 8:00–18:00; Mi 8:00–12:00; Fr 8:00–16:00; Sa, So zu
+44				1988	2414
+39	Stefanhalle	Stefanstraße 75	Hamm	1982	2447
+38,61	Billard Vereinsheim BC Gelb Blau Hamm B.-Hövel 1974 e.V.			2016	2545
+86	Jugendhaus Uphof	Uphofstraße 36a	Hamm	2034	2548
+86	Haus der Begegnung	Friedrich-Ebert-Straße 23-25	Hamm	1961	2581
+72	Bezirksbücherei Bockum Hövel	Friedrich-Ebert-Straße 23-25	Hamm	1963	2582	02381 175771		Mo–Fr 15:00–18:00; Mi, Fr 10:00–12:00
+23	Praxis Werner			1964	2590	02381 787805
+0	Martin Kafczyk			1999	2592			Mo–Fr 8:00–11:00, Mo, Di, Do, Fr 15:00–17:00
+27	Kirsten Teschner			1976	2593	02381 76567
+1	Bozena Scharmach			1966	2595	02381 8761414		Mo, Do 8:30–12:30, 14:00–18:00; Di 8:30–12:30, 15:00–20:00; Mi 8:30–12:00; Fr 8:30–15:00; Sa, So, Feiertag zu
+6	Doctor-medic Samir Midlig			1976	2595	02381 966070	www.augenpraxis-hamm.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00; Mi nach Vereinbarung
+23	Gennadi Killert			1976	2596	02381 71522		Mo, Di, Do 8:00–14:00; Mi, Fr 8:00–12:00
+32	Hebammenpraxis R&S			1974	2596	02381 3733223	www.hebammenpraxis-rs.de
+3	Susanne Tewes			1976	2596	02381 70088	www.frauenarztpraxis-tewes.de	Mo, Di 8:00–15:00; Do 8:00–14:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Huhn			2024	2598
+26	Praxis fpr Ergotherapie & Handtherapie Lydia Wolf			1977	2599	02381 3713154	http://www.lydiawolff-ergotherapie.de
+7	HNO Praxis Schultz			1978	2601	02381 973730	http://www.hno-vor-ort.de	Mo, Di, Do 7:30–11:30, 13:30–17:00; Mi 8:00–11:00; Fr 7:30–11:30
+0,10	Gemeinschaftspraxis Ute Reckers-Kaminski & Viorel Valeanu			1976	2601	02381 71032		Mo, Di, Do 8:00–11:00, 15:00–17:00; Mi 8:00–11:00; Fr 8:00–12:00
+23	Dr. Paul Ahlbrandt	Uphofstraße 2	Hamm	2027	2605	02381 71269
+20	Radiologische Praxis Dr. Grabowski	Marinestraße 46	Hamm	1959	2608		www.grabowski-hamm.de/start
+1	Attila Szabo			2046	2611	02381 71900	www.familienzahnarzt-hamm.de
+1	Alice G.-Liegmann			1963	2613	02381 780800		Mo, Di, Do 8:00–12:00, 14:00–17:30; Mi 8:00–12:00; Fr 8:00–13:30; Sa, So, Feiertag zu
+17	Dr. med. Stefan Roman			1981	2617	02381 77888		Mo–Do 8:00–12:30, Mo, Di, Do 14:00–17:00, Fr 8:00–14:00
+0	Gemeinschaftspraxis Zielony			1980	2617			Mo 8:30–11:30, 16:00–20:00; Di, Do 8:30–11:30, 15:00–18:00; Mi 7:30–12:00; Fr 8:00–13:30
+72	Katholische Öffentliche Bücherei St. Pankratius			2023	2619			Fr 16:00–17:00; Sa 16:30–17:30; So 10:00–12:15
+1	Praxis Thomas Beruda			1971	2619	02381 75783	www.familienzahnarzt-beruda-hamm.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+38,61	Billard Verein BC Lange Bande Hamm			2030	2619
+1	Dr. Grigori Beteev	Overbergstraße 29	Hamm	2007	2620	02381 789491	www.zahnarzt-beteev.de	Mo, Di, Do 8:00–13:00, 15:00–18:30; Mi, Fr 8:00–13:00
+2	Kieferorthopädie Am Hallohpark			1977	2622		kfo-hallohpark.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+5	ÜBAG Hautärzte			1976	2622	02381 926463	hautaerzte-st.de	Mo–Fr 8:30–13:00, Mo, Di, Do 14:00–18:00
+24	PhysioVital			1954	2625	02381 4941733	www.physiovital-hamm.de	Mo–Do 7:20–20:00; Fr 7:20–16:00; Sa, So, Feiertag zu
+4	Ingrid Langer	Oswaldstraße 39	Hamm	1969	2638	02381 71664	http://www.ingrid-langer.de
+44				1992	2642
+23	MVZ Hamm Bockum-Hövel GmbH	Albert-Struck-Straße 17	Hamm	1981	2644		www.barbaraklinik.de/unsere-kompetenzen/medizinisches-versorgungszentrum/mvz-hamm-bockum-hoevel-gmbh.html
+24	Physioline			1954	2655	02381 8778606	physioline-hamm.de
+44				2014	2666
+36				1974	2673
+52				1963	2679
+33	Fitness First			1968	2730		www.fitnessfirst.de/clubs/hamm	Mo–Fr 6:00–23:00; Sa 9:00–20:00
+46				2024	2749
+29	Praxis für Podologie Kiesewalter			1963	3055	02381 38584
+60	Schützenverein 1839 Hamm-Nordenfeldmark e.V.			1974	3087		sv1839nordenfeldmark.de
+60	Handwerker Schützenverein Heessen 1910			2022	3237		http://www.hsvheessen1910.de
+72	Bezirksbücherei Heessen			2035	3324
+44				2044	3326
+36				2028	3330
+45				2020	3330
+26	Ergotherapie Mertens			2048	3337
+4	Hendrik Staender			2047	3339	02381 60220		Mo 8:00–12:00, 15:00–17:00; Di 9:00–12:00, 15:00–17:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 9:00–13:00
+10	Dr. med. Dieter Metzner			2047	3340	02381 32274		Mo 8:30–11:00, 17:00–19:00; Di, Do 8:30–11:00, 15:00–17:00; Mi, Fr 8:30–13:00
+34,33	Yoganesha Studio			2049	3340		www.yoganeshastudio.de
+0	Privatarztpraxis Jürgen Vogt			2048	3341	02381 5449558	www.praxis-vogt-hamm.de
+52				2013	3382
+72	Katholische Öffentliche Bücherei St. Stephanus			2044	3451			Mi 15:00–17:00; Sa 16:45–17:30; So 10:30–12:15
+38	Vereinsheim DJK Heessen			2023	3472
+46				1976	3474
+42	DJK Heessen-Tennis e. V.			2019	3475		djk-heessen.jimdofree.com
+56	Klaus Gräve Reitsport			1960	3818		www.klaus-graeve.de
+38,57	Kanu Verein Werries	Lippestraße 115	Hamm	1988	3831
+39	Westfälischer Turnerbund e.V.			2041	3889		www.wtb.de
+38,48	Westfälischer Turnerbund	Zum Schloss Oberwerries 1	Hamm	2042	3892	02388 300000	www.wtb.de
+39	Gesundheitshaus			2042	3892
+40	Wasserski Hamm / Seebad Eingang	Sundernstraße 10	Hamm	1989	4157
+46				1980	4173
+68	Wasserski Hamm Seebad			1985	4179
+37	Gut Sternholz			1970	4279		www.gut-sternholz.de
+57	Bootshaus Kanu-Verein Ahlen	Uentroper Straße 50	Ahlen	2038	4397	02388 2579
+44				2069	394
+52				2070	395
+51	Bikepark Südkirchen			2141	408
+39	Am Böckenbusch			2134	413
+1	Zahnarzt Eric Van Cauter			2103	463	02596 1277	www.zahnarzt-van-cauter.de	Mo, Di, Do, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+72	Katholische öffentliche Bücherei St. Pankratius Südkirchen			2111	465	02596 972918230	buecherei-suedkirchen.de	So 10:00–12:00
+23	Etzold	Kirchplatz 12	Nordkirchen	2106	478
+24	Riedi med			2092	500
+52				2096	523
+60,86	Bürgerschützenverein Hövel 1906 e.V.			2065	2612		www.xn--bsvhvel-d1a.de
+45				2091	3012
+44				2069	3155
+33	Schlüsselmoment			2141	3201	02381 9567660	www.schluesselmoment-hamm.de
+41	DJK Spielverein Eintracht 22/26 Heessen			2144	3205		www.sve-heessen.com
+32	Das Hebammen Eck			2122	3210		das-hebammeneck.de
+50	Skatepark am Hallenbad Heessen-Dasbeck		Hamm	2139	3223
+40	Hallenbad Familien-Oase Heessen	An der Marienkirche 12	Hamm	2149	3230	02381 274 2920	www.stadtwerke-hamm.de/privatkunden/baeder/hallenbaeder/familien-oase-heessen
+72	Katholische öffentliche Bücherei			2120	3235
+44				2138	3237
+45				2137	3240
+28	Praxis für Psychotherapie Dr. Johannes Bober			2056	3332	02381 943811		Termine nach telefonischer Vereinbarung
+1	Zahnarztpraxis Dr. Wackerbeck-Müller und Dr. Müller			2055	3332	02381 36811	zahnarzt-hamm-heessen.de	Mo 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00; Mi 8:00–14:00; Fr 8:00–13:00; und nach Vereinbarung
+6	Dr. med. Christa Kraemer			2056	3332	02381 29753		Mo, Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–14:00; Do 8:00–12:00
+0	Praxis Dr. Esther Abrams			2056	3333	02381 32655	http://www.allgemeinmedizin-hamm.de	Mo 9:00–12:00, 19:00–20:00; Di 9:00–12:00; Mi, Fr 9:00–13:00; Do 9:00–12:00, 19:00–20:00
+7	HNO Gemeinschaftspraxis			2055	3333	02381 34051	www.hno-hamm.de/standorte-und-leistungen/praxis-hamm	Mo, Di, Do, Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Sa, So, Feiertag zu
+10	Praxis Fritz-Ulrich Kewer			2054	3334	02381 36122	www.kewer.de	Mo, Do 9:00–11:00, 15:00–17:00; Di 9:00–11:00, 16:00–18:00; Mi 9:00–11:00; Fr 9:00–14:00; Sa, So, Feiertag zu
+0	Praxisteam Norbert Lepper			2056	3337	02381 32614	praxis-lepper.de	Mo, Di, Do 7:30–11:30, 16:00–18:00; Mi, Fr 7:30–11:30
+22	St. Barbara Klinik			2083	3410	02381 6810	www.barbaraklinik.de
+79	Waldbühne Heessen	Gebrüder-Funke-Weg 3	Hamm	2120	3495	02381 309090	waldbuehne-heessen.de
+38,39	SpVgg Dolberg e.V.	Heessener Straße 51	Ahlen	2068	4075	02388 2197
+36				2104	4189
+87	Heimathaus	Twieluchtstraße 15	Ahlen	2111	4202
+0	Familienpraxis Kühne			2085	4207		www.familienpraxis-kuehne.de
+56	Hof Hügemann			2177	423	02596 3091	www.hof-huegemann.de
+56	Hof Volkmann			2183	761		www.hof-volkmann.de
+64	Streichelzoo Wember-Mersmann			2184	1762
+63	MFC "Immelmann" e.V. Hamm			2235	3749		mfc-immelmann.de
+44				2319	176
+36	Fitnessplatz Ostgarten			2325	371
+38	Vereinsheim SC Capelle			2276	908
+39	SC 1971 Capelle			2276	910
+87	Heimathaus	Kirchstraße 3	Nordkirchen	2321	917
+24	Physiotherapie Linda Horstrup & Juliane Weber			2316	956		physio-nordkirchen.de
+44				2345	974
+53	Bowlingcenter	Hammer Straße 341	Ahlen	2323	3763
+33	Fit Flexx			2402	189		www.fitflexx.de
+1	Pilar Hubbertz-Angel			2370	227
+86	Jugend- & Kulturhaus Juno	Am Wehrturm 2	Nordkirchen	2380	239
+1	ZAS	Lüdinghauser Straße 5	Nordkirchen	2384	244	02596 9377650	www.zahnaerzteteam-am-schloss.de
+24	Krankengymnastik Guido Riediger			2376	246
+64	Streichelzoo			2412	263
+0	Dr. Homann	Schloßstraße 5	Nordkirchen	2382	264			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+72	Katholische öffentliche Bücherei St. Mauritius Nordkirchen			2390	267
+24	Praxis für Physiotherapie Julia Wienhöfer			2374	271
+1	Dr. Afchani			2389	280
+26	Ergotherapie Jennifer Sommer	An der Mühle 7	Nordkirchen	2387	282
+36				2391	298
+44				2393	314
+52				2409	326
+42	Isomed Tennis Park	Am Gorbach 10	Nordkirchen	2410	344
+50				2361	356
+39	FC Nordkirchen			2367	367
+54	Minigolf am Schloßpark			2357	383
+55	Golfplatz Wasserschloss Westerwinkel	Horn-Westerwinkel	Ascheberg	2363	1414	025 99 759323	gc-westerwinkel.de
+30	Kräuterschule Haumann			2388	1439		www.kleineheilpflanzenschule.de
+46				2442	1543
+39	Sportzentrum Siepen			2441	1551
+38,41	Vereinsheim SV Herbern	Siepenweg	Ascheberg	2434	1555
+23	Praxis Lohmann	Altenhammstraße 39	Ascheberg	2395	1562
+45				2407	1572
+44				2404	1572
+66	Museum Heimathaus Herbern	Altenhammstraße 20	Ascheberg	2409	1592
+45				2390	1592
+27	Kemmler & Wermke Logopädie			2408	1593		www.kemmler-wermke.de
+72	Katholische öffentliche Bücherei			2403	1595			Mi 15:30–17:00; So 10:00–11:30
+1	Zahnarzt Herbern	Edith-Stein-Straße 7	Ascheberg	2449	1615	02599 7272	www.zahnarzt-herbern.de
+1	Andres			2400	1617
+24	Praxis für Physiotherapie Petar Jakovljević			2389	1620	02599 1600	www.physio-herbern.de	Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di, Fr 8:00–12:00
+38,41	SV Herbern 1919 e.V.			2371	1621		www.svh-herbern.de
+86	Ju In			2394	1624
+44				2420	1625
+52				2406	1630
+38,41	Sportheim SV Herbern	Werner Straße 10	Ascheberg	2368	1630	02599 2868	www.svh-herbern.de
+24	Physiotherapie Meling	Merschstraße 23	Ascheberg	2418	1652	025997593389	physiotherapie-meling.de	Mo 8:00–16:00; Di 8:00–18:00; Mi 8:00–15:00; Do 8:00–18:00; Fr 8:00–15:00
+63	Modellflugplatz MFC-Hamm e.V.			2408	2220
+33	Feel Fit Ahlen	Kleiwellenfeld 27	Ahlen	2385	3795
+39	Hövenerort			2406	3864
+39	Boule / Pétanque - Club La Différence Ahlen e.V.	Im Hövenerort 125	Ahlen	2410	3876
+52				2409	3877
+36				2350	4050
+46	Volleyballfeld Ameke			2538	2631
+72	Katholische Öffentliche Bücherei St. Ludgeri			2466	3865	02382 760590		Mi 14:00–15:00; So 11:00–12:00
+0	Stefanie Franke Facharztin für Allgemeinmedizin und Geriatrie	Gemmericher Straße 36	Ahlen	2493	3867
+0	Dr. H. Untied Arzt für Allgemeinmedizin	Gemmericher Straße 93-95	Ahlen	2452	3877
+1	Eugen Nickel	Gemmericher Straße 93-95	Ahlen	2454	3881
+39	Turnhalle			2473	3903
+39	Südenkampfbahn	Zum Richterbach 84a	Ahlen	2466	3906
+46				2497	3921
+39	Turnhalle	Breslauer Straße 17	Ahlen	2507	3927
+36				2542	3948
+47	Friedrich-Ebert-Halle	Henry-Dunant-Weg 4	Ahlen	2546	3994
+39	HL-Sport Heinz Luthmann	Sachsenstraße 10	Ahlen	2498	4013
+42	Ahlener Tennisclub 75	Sachsenstraße 35	Ahlen	2511	4028
+42	Padelbox	Sachsenstraße 33	Ahlen	2509	4033
+38	RW Ahlen	August-Kirchner-Straße 14	Ahlen	2537	4038	02382 7665396	http://www.rotweissahlen.de
+39	Taubenzentrum Reisevereinigung Ahlen	Sachsenstraße 41	Ahlen	2509	4053
+33	NewFit24	Am Vatheuershof 33	Ahlen	2491	4074
+52				2484	4162
+45				2511	4168
+41	soccerkaue			2514	4183		http://www.soccerkaue.de
+56	Westernreiten - Green Elker -			2458	4886
+55	Golfclub Nordkirchen			2563	170		glc-nordkirchen.de
+22	Tagesklinik Walstedde			2618	2935
+45				2644	2936
+22	Klinik Walstedde	Nordholter Weg 3	Drensteinfurt	2621	2939
+4	Haus Walstedde - Kinderklinik	Nordholter Weg 3	Drensteinfurt	2623	2943	02387 91940	haus-walstedde.de
+72	Bücherei Walstedde			2617	2947		www.katholische-kirche-drensteinfurt.de/kirchen-einrichtungen/buecherei-walstedde
+86	Kulturscheune			2627	2947		kulturscheune-walstedde.de
+24	Hügemann Christiane Krankengymnastik	Nordholter Weg 7	Drensteinfurt	2632	2955
+1	Gemeinschaftspraxis Saiczek & Scholle			2617	2956			Mo–Fr 9:00–12:00, 15:00–18:00; Sa, So zu
+0,25,10	Gemeinschaftspraxis Walstedde	Nordholter Weg 10	Drensteinfurt	2630	2960	02387 662	www.gemeinschaftspraxis-walstedde.de	Mo–Di 7:30–18:00, Mi 7:30–12:00, Do 7:30–18:00, Fr 7:30–12:00
+44				2647	3713
+31	Dao's Wellness Oase			2631	3770	02382 8898940	http://daos-wellness-oase.de	Mo–Fr 9:30–20:00; Sa 9:30–19:00; So zu; Feiertag zu
+44				2604	3774
+1	Zahnarztpraxis Sunderkemper			2602	3801	02382 86565	www.ahlener-zahnarztpraxis.de	Mo–Do 8:00–17:00; Fr 8:00–15:00
+26	Ergotherapie Sabine Miketta	Richard-Wagner-Straße 5	Ahlen	2639	3824	02382 768922	www.ergopraktik.de	Mo–Fr 8:00–18:00
+4	Dr. med. Holger Möbius	Weststraße 120	Ahlen	2634	3825	02382 82616	www.ahlener-praxisnetzwerk.de/dr.-med.-holger-moebius-facharzt-fuer-kinder-und-jugendmedizin/index.html	Mo–Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Fr 8:00–13:00
+28,16	Gemeinschaftspraxis Dr. med. Rolf Bruckmann Christoph Thomas	Weststraße 114	Ahlen	2632	3834
+24	DW Physiotherapie	Weststraße 112	Ahlen	2632	3836	02382 8886071	dwphysiotherapie.de
+7	Nikolai Gorbachevski	Westfalendamm 32	Ahlen	2594	3839	02382 3635
+46,44	Sporthallen			2609	3845
+39	Lindensportplatz	Friedrich-Ebert-Straße 10	Ahlen	2602	3855
+66	Museumsgarten			2635	3858
+66	Kunstmuseum Ahlen	Museumsplatz 1	Ahlen	2632	3858	02382 91830	kunstmuseum-ahlen.de	Mi–Sa 15:00–18:00; So, Feiertag 11:00–17:00
+45				2605	3862
+32	Die Hebammenpraxis Ahlen			2625	3862
+1	Zahnarztpraxis Dres. Tilch	Westenmauer 9	Ahlen	2622	3865
+38,41,46,48,44	DJK "Vorwärts 19" Ahlen	Friedrich-Ebert-Straße 10	Ahlen	2602	3866	02382 85026	http://www.vorwaertsahlen.de
+79	Stadthalle	Westenmauer 10	Ahlen	2610	3872	02382 2677
+72	Stadtbücherei Ahlen	Südenmauer 21	Ahlen	2615	3875	02382 59292		Mo, Di, Do, Fr 10:00–18:00
+80	CinemAhlen	Alter Hof 11	Ahlen	2618	3880	02382 940 980 5	www.cinemahlen.de	Mo–Fr 15:00–22:00; Sa, So 10:00–22:00
+79	Bürgercampus			2611	3882
+1	Dr. Wasserloos			2622	3888
+3	Dr. Rolf Wermes			2622	3889
+66	Heimatmuseum	Wilhelmstraße 12	Ahlen	2616	3889	02382 59290
+33	terra sports EMS-Training	Markt 9	Ahlen	2626	3896		www.terra-sports.de/ems-training-ahlen
+73	Schule für Musik im Kreis Warendorf - Ahlen (Haus Sandgathe)	Südstraße 4	Ahlen	2618	3897
+5	Hautärzte	Südstraße 3	Ahlen	2623	3901
+1	Zahnärztin am Marktplatz	Nordstraße 1	Ahlen	2635	3901	02382 2022	www.zam-lewandowska.de	Mo 10:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 10:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+24	Holtz physio team	Südstraße 9	Ahlen	2620	3902
+19	Chirurgische Praxis Ahlen Msleh Batesh	Südstraße 13	Ahlen	2617	3903	02382 2988	www.chirurgische-praxis-ahlen.de	Mo, Di, Do 8:00–17:00, Mi 8:00–15:00, Fr 8:00–12:30; Sa, So zu
+72	Leseoase St. Marien			2638	3910			Di 15:30–17:00; Sa 10:00–11:30; So 10:30–11:30
+51	Dirt-Bike-Anlage im Berliner Park			2552	3912
+27	Praxis für Logopädie Antje Fischer	Nordstraße 23	Ahlen	2642	3919	02382 7727006		Nach Vereinbarung
+24	Physiotherapie Kai Wosnitza	Nordstraße 35	Ahlen	2648	3924	02382 9407674		Mo–Fr 7:00–20:00; Sa, So, Feiertag zu
+36				2616	3928
+31	Dao's Wellness Oase	Ostenmauer 8	Ahlen	2640	3941			Mo–Fr 9:30–19:00; Sa 9:30–16:00
+24	Physiotherapie Böker			2583	3943
+10	Dr. Offermann und Dr. Grothoff			2633	3950
+40	Parkbad	Dolberger Straße 66	Ahlen	2556	3951	02382 788249	www.baedergesellschaft-ahlen.de
+24	Praxis für Physiotherapie Ahmadzade	Dolberger Straße 34	Ahlen	2577	3951
+6	Augenärztliche Gemeinschaftspraxis			2620	3952
+52				2559	3959
+1	Dr. med. dent. Vossenberg	Bismarckstraße 9	Ahlen	2639	3960	02382 3380	zahnarzt-michalke.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+4	Gemeinschaftspraxis Dr. med. Ulrich Hüttermann Dr. med. Roland Licht	Bismarckstraße 12	Ahlen	2649	3963	02382 2251	www.ahlener-praxisnetzwerk.de/dr.-med.-ulrich-huettermann-dr.-med.-roland-licht-fachaerzte-fue/index.html	Mo, Di, Do 8:00–12:00, 14:30–17:30; Mi 8:00–13:00; Fr 8:00–13:00
+4	Agentur für Arbeit			2646	3968			Mo, Di, Do 8:00–12:00, 14:30–17:30; Mi, Fr 8:00–13:00
+86	Islamisches Jugendzentrum	Zeppelinstraße 25	Ahlen	2594	3973		www.saidnursi.de
+50				2552	3996
+46				2553	4002
+66	Fritz-Winter-Haus	Südberg 72-74	Ahlen	2586	4028	02382 61582
+38	ASG Aramäer Ahlen 1983 e. V.	Zeppelinstraße 52	Ahlen	2608	4033		http://www.aramaeer-ahlen.de
+33	marea Fitness	Beckumer Straße 59	Ahlen	2640	4062
+38	Gaye Gençlik Sport- und Kulturverein Ahlen e.V.			2598	4063
+44				2634	4122
+35	Sportverein O.K. e.V.	Wetterweg 38	Ahlen	2559	4139
+39	Turnhalle			2647	4207
+45				2569	4259
+39	UL-Flugplatz Drensteinfurt			2674	2462
+48	Turnhalle Walstedde	Böcken 22	Drensteinfurt	2655	2935
+39	Delta Studio Küpper	Parkstraße 145-147	Ahlen	2748	3812
+44				2678	3813
+23	Tagesklinik	Parkstraße 49	Ahlen	2696	3837
+22	Kinderklinik			2681	3842	02382858 0
+22	St. Franziskus Hospital	Robert-Koch-Straße 55	Ahlen	2673	3846	02382858 0
+23	Ärztehaus	Parkstraße 41	Ahlen	2675	3854
+24,31	Hinkämper-Kreul Bäder Massage	Parkstraße 8	Ahlen	2660	3883	02382 3988	www.hinkaemper-kreul.de	Mo–Fr 8:00–11:30, 14:30–18:30; Sa, So, Feiertag zu
+25,0,30	Gemeinschaftspraxis Kortmann & Greiwe	Penzberger Straße 16-18	Ahlen	2743	3894	02382 82322		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 15:00–17:00
+46				2749	3907
+30	Naturheilpraxis Schäfer	Nordenmauer 11	Ahlen	2657	3923
+29	Podologie und Med. Fußpflege Justina Fischer	Nordstraße 45	Ahlen	2654	3931	02382 9603484
+24	Holtz physio aktiv	Nordstraße 51	Ahlen	2660	3938			Mo–Do 7:00–21:00; Fr 7:00–19:00; Sa 10:00–15:00; So 8:00–15:00
+31	Mumei China Massage	Warendorfer Straße 46	Ahlen	2696	3954
+23	Referenz-Mammographie-Einheit Warendorf	Karlstraße 3	Ahlen	2683	3954	02382 8537616	www.mammographie-muenster.de/warendorf	Mo 7:30–18:00, Di 7:30–17:15, Mi 7:30–16:00, Do 7:30–18:45, Fr 7:30–12:30; Sa, So, Feiertag zu
+24	Physiotherapie Antretter	Moltkestraße 13	Ahlen	2651	3972
+30	Villa Beauty	Friedenstraße 5	Ahlen	2672	3996
+84	Haus Petri	Vorhelmer Weg 109	Ahlen	2749	4144		angelsportverein-ahlen-ev.de
+39	Turnhalle			2656	4166
+1	Praxis Berger			2673	4183	02382 6772		Mo, Fr 8:30–13:00, 14:00–17:00; Di 8:30–12:00, 14:00–19:00; Mi 8:30–13:00; Do 8:30–13:00, 15:00–17:30; Feiertag, Sa, So zu
+50				2845	1101
+40	Freibad Ahlen			2752	3907
+39	Sportpark Nord			2783	3931
+38	Ahlener Sportgemeinschaft '93 e.V.	Otto-Schott-Straße 10	Ahlen	2778	3936	02382 84455	www.ahlenersg.de
+42	Tennisclub Blau-Weiß 23 Ahlen e.V.			2757	4143
+39	Sportcenter Lenz	Industriestraße 19	Ascheberg	2904	1000		sportcenter-lenz.de/ascheberg/ascheberg.html
+75	Tanzwerkstatt Ruhmöller			2908	1068		www.tanzwerkstatt-ruhmoeller.de/home/ascheberg/
+33	4you Fitness- & Gesundheitszentrum	Lüdinghauser Straße 36	Ascheberg	2908	1079			Mo–So 5:00–24:00
+1	Zahnzentrum Ascheberg	Hattrupweg 2	Ascheberg	2891	1117		www.zahnzentrum-ascheberg.de
+44				2860	1122
+1	Tiāne Huus			2892	1170		www.tiaene-huus.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+24	Praxisgemeinschaft für Physiotherapie Monika Rösner + Jutta Port	Schlingermanns Hof 15	Ascheberg	2872	1170
+44				2939	1180
+32	Hebammenpraxis Ascheberg			2901	1195		hebammenpraxis-ascheberg.de
+72	Katholische öffentliche Bücherei	Lambertus-Kirchplatz 3	Ascheberg	2892	1200			Mi 16:00–18:00; So 9:30–12:00
+33	Fit & Happy	Appelhofstraße 1	Ascheberg	2899	1201			Kursplan hängt aus
+86	OJA im Burghof	Lambertus-Kirchplatz 20a	Ascheberg	2894	1206	02593 7821	www.oja-ascheberg.de
+46				2876	1247			8:00–20:00
+56	Rennbahn Drensteinfurt			2877	2468
+38,52	SVD Klack 09			2883	2486
+40	Freibad Erlbad			2890	2491
+42	Tennis-Club Drensteinfurt von 1972 e.V.			2877	2497
+46				2885	2498
+42	Tennisverein Drensteinfurt			2874	2499
+45				2887	2501
+38,63	Gleitschirmclub Diomedea e.V.			2938	3278		www.diomedea.de
+56	Red Blaze Ranch			2950	1134	02593 202880	redblaze.de	Mo–So 7:00–20:00
+0	Arzt für Allgemeinmedizin	An der Pferdebahn 7a	Drensteinfurt	2959	2277
+50	Skateranlage Heimstättenweg			2989	2283
+33	FitnessCenter Drensteinfurt	Raiffeisenstraße 1	Drensteinfurt	2983	2312		fitnesscenter-drensteinfurt.de	Mo–Fr 8:00–22:00; Sa 10:00–18:00; So 8:00–20:00
+66	Dat kleine Immenhuisken			3013	2322		museen.de/dat-kleine-immenhuisken-drensteinfurt.html	Do 14:00–18:00
+33	Wellness Oase Drensteinfurt	Raiffeisenstraße 4b	Drensteinfurt	2975	2335
+44				2994	2336
+36				2994	2337
+73	Schule für Musik im Kreis Warendorf	Bahnhofsplatz 2	Drensteinfurt	2991	2339
+15,17	Praxis für Neurologie			3001	2384	02508 997746	neurologie-koeneke.de	Mo–Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Feiertag zu
+0,11,8	MVZ Ärztehaus am Amtshofweg	Amtshofweg 12	Drensteinfurt	3001	2385	02508 98240	aerztehaus-drensteinfurt.de	Mo–Do 8:00–11:00, 15:30–18:00; Mi, Fr 8:00–11:00
+1	Dr. med. dent. Bernd Kramer			2980	2401			Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–12:00, 14:00–16:00; Sa, So, Feiertag zu
+31	Smile Thai Massage	Wagenfeldstraße 18	Drensteinfurt	2975	2405			Nach Vereinbarung
+0	Praxis Rolf Edelhoff			2987	2407	02508 244		Mo, Do 8:30–12:00, 14:00–17:00; Di 8:30–12:00, 16:00–19:00; Mi, Fr 8:30–12:00; und nach Vereinbarung
+3	Praxis Cornelia Edelhoff			2987	2408	02508 997100		Mo, Di, Do 8:30–12:00, 14:00–16:00; Mi, Fr 8:30–12:00; und nach Vereinbarung
+24	Matthias Oeding			2976	2411
+1	Zahnarztpraxis			2969	2416			Mo–Do 8:00–20:00; Fr 8:00–17:00; Sa 14-täglich 9:00–12:00
+25	Heilpraxis Hellenkemper			2974	2419	02508 9940079	http://www.heilpraxis-hellenkemper.de	Nach Vereinbarung
+36				2973	2420
+10	Arzt für Innere Medizin			2974	2424
+72	Katholische öffentliche Bücherei St. Regina			2970	2438	02508 99940415	www.katholische-kirche-drensteinfurt.de/kirchen-einrichtungen/buecherei-drensteinfurt	Di 18:00–19:30; Mi 16:00–17:00; Do 10:00–11:30; So 10:00–11:45
+84	Angelverein "Wersetal 80"			2987	2446		www.wersetal80.com
+87	Malteser Hilfsdienst Drensteinfurt	Sendenhorster Straße 6	Drensteinfurt	2974	2449
+87	DPSG Drensteinfurt			2990	2505		dpsg-drensteinfurt.de
+63	Modellflugclub Ahlen			3132	3807
+36				3061	4394
+24	Physiotherapie Ilka Krollpfeifer Physiomed	Schulstraße 14	Ahlen	3079	4420		physio-krollpfeifer.de
+48	Turnhalle	Schulstraße 20	Ahlen	3074	4421
+44				3067	4435
+72	Katholische öffentliche Bücherei			3096	4440			Do 15:00–16:00; So 10:15–11:30
+0	Hausarztpraxis Dr. med. Kersting			3052	4443			Mo, Di, Do 8:00–11:30, 15:00–17:30; Mi, Fr 8:00–11:30; Sa, So zu
+52				3079	4449
+44				3093	4465
+46				3105	4481
+39	TuS Westfalia Vorhelm			3114	4486
+38,41	TuS Westfalia Vorhelm e.V.	Ennigerstraße 44	Ahlen	3109	4491	02528 8381	twv.chayns.net
+63	Modellflugplatz MFC			3201	149
+44				3243	348
+36				3225	371
+52				3222	372
+44				3214	387
+23	Hibbe			3232	416
+72	Die Bücherei St. Urban Ottmarsbocholt			3234	422	02598 9187880		Di 18:00–19:00; Do 16:30–18:00; So 10:00–12:00
+44				3228	472
+44				3190	896
+44				3187	918
+72	Die Bücherei St. Anna Davensberg			3187	919		katholische-kirche-ascheberg.de/kirchen-einrichtungen/buechereien/buecherei-st-anna-davensberg.html	Mi 16:00–17:00; So 10:00–11:30
+55	Swin-Golf Davensberg			3239	923		www.gasthaus-eickholt.de/swin-golf/
+44				3160	942
+39	SV Davaria Davensberg			3200	1065		www.sv-davaria.de
+78	Kulturgut Samson	Tönnishäuschen 7	Ahlen	3200	4180		kulturgut-samson.de
+38,41	1. FC Tönnishäuschen	Tönnishäuschen 11	Ahlen	3216	4181
+46				3272	395
+39	S.C. Blau-Weiß 1946 Ottmarsbocholt e.V.			3280	397
+50				3271	399
+39	Sporthalle	Clemens-Hagemann-Straße 25	Senden	3280	405
+67	Himmelreichturm			3342	3194
+44				3350	3222
+55	SwinGolf Münsterland			3260	3264		http://www.landhotel-bartmann.de/swingolf
+44				3319	4447
+72	katholische öffentliche Bücherei St. Mauritius	Mauritiusstraße 5a	Ennigerloh	3328	4479
+44				3296	4495
+66	Mühlenmuseum	Eickenbeck 44	Drensteinfurt	3354	1804
+36				3420	1827
+0	Arzt für Allgemeinmedizin	Eickenbecker Straße 8	Drensteinfurt	3445	1851
+44				3418	1892
+56	Weidenhof			3366	1917		www.reitanlage-weidenhof.de
+39	Westtorhalle			3423	3171
+40	Hallenbad	Westtor 31	Sendenhorst	3424	3180
+22	St. Josef-Stift			3414	3211		www.st-josef-stift.de
+23	Reha-Zentrum am St. Josef-Stift			3415	3231
+26	Praxis für Ergotherapie Nicole Büsing			3444	3259
+72	Katholische Öffentliche Bücherei St. Martin			3442	3272		www.st-martinus-und-ludgerus.de/kirchen-einrichtungen/buecherei-st-martin	Mi 15:00–18:00; So 10:00–12:00
+56	Reithalle	Balhorn 1	Ennigerloh	3371	4349
+56	Reit- und Fahrverein Senden			3507	90
+45				3494	1762
+56	Reithalle Rinkerode			3506	1773
+1	Zahnarzt			3460	1804
+44				3473	1829
+72	Kath. Öffentliche Bibliothek St. Pankratius			3465	1852	02538 453
+73	Gitarrenschule Kolberg			3451	1870		luna3.de
+39	Sporhalle St.Martin	Jahnstraße 13	Sendenhorst	3457	3167
+56	Reitverein Sendenhorst			3469	3385
+44				3610	5
+44				3571	8
+55	SwinGolf Grothues			3578	28		www.hof-grothues-potthoff.de/hof-aktiv/swin-golf/
+36				3647	2304
+44				3610	2370
+56	Reit- und Fahrverein Albersloh			3694	2110		www.rv-albersloh.de
+39	DJK Grün-Weiß Albersloh 1954			3685	2224		gw-albersloh.de
+46				3684	2239
+86	Meet U Jugendtreff Albersloh			3661	2314		jugendzentrum-meetu.de
+36				3675	2316
+1	Zahnarztpraxis Tina Lerz			3676	2329
+1	Zahnärztin Linda Manzke			3681	2333	02535 719	www.zahnschutzteam.de/praxis-albersloh/
+72	Katholische Öffentliche Bücherei St. Ludgerus			3685	2345
+42	Pro Court	Buschkamp 6	Sendenhorst	3699	2455
+39	Fallschirmsportclub Münster			3690	3169	0176 21191188	www.fallschirm-muenster.de
+46				3695	4009
+39	Sportanlage Am Wiebusch			3691	4031
+36				3703	4126
+66	Stellmacherei	Lindenstraße 28	Warendorf	3733	4142		www.hoetmar.de/hoetmar/sehenswertes/die-stellmacherei?highlight=WyJzdGVsbG1hY2hlcmVpIl0=
+23	Christophorus Klinik			3793	558
+22	Alexianer Münster GmbH	Alexianerweg 9		3773	639
+66	Kunsthaus Kannen	Alexianerweg 5		3764	653
+36				3775	655
+56	Kinderreitschule Münster	Buddenbrink 70	Münster	3757	920	025015943788	http://kinderreitschule-muenster.de	Mo–Sa 8:00–18:00
+4	Kinderarzt	Ottmarsbocholter Straße		3818	1049
+1	Bossler			3828	1054		www.bossler-zahnarzt.de
+27	Barbara Flohr	Einkornweg 19	Münster	3768	1137
+66	alter Speicher	Westfalenstraße 488	Münster	3780	1494
+39	Ultraleichtfluggelände Everswinkel			3845	3380
+63	Modellflugplatz MFG Ernst Udet Senden e.V.			3946	267
+56	Zucht- und Reitverein St. Sebastian	Von-Renesse-Weg 20	Münster	3911	755	02501 5209	www.zrg-st-sebastian.de
+44				3941	785
+37	Eymann Sauna			3901	931	02501 5777	www.eymann-sauna.de	Mo, Mi–Fr 9:00–23:00; Sa, So, Feiertag 9:00–20:00
+56	Reitverein Amelsbüren			3904	1010		www.reitverein-amelsbueren.de
+38,41	DJK Grün-Weiß Amelsbüren 1928 e.V.	Zum Häpper 24	Münster	3861	1102		http://djk-gwa.de
+39	Sportanlage Zum Häpper	Zum Häpper 24	Münster	3856	1113	02501 588170	http://www.djk-gwa.de
+30,25	Die Scheune	Amelsbürener Straße 197	Münster	3919	1146	02501 9292541	www.diescheune-ms.de
+38,75	Tanzsportzentrum Die Residenz Münster e.V.	Hansestraße 74	Münster	3936	1364	02501 92462	die-residenz.dance
+57	Akademischer Ruder Club zu Münster e. V.	Hansestraße 80	Münster	3931	1374	0251 1620241	arc-ms.de
+55	Golfen in Hiltrup			3852	1424		www.golfen-in-hiltrup.de
+39	1. TC Hiltrup e.V.	Zum Hiltruper See 177	Münster	3872	1529		www.1tchiltrup.de
+40	Freibad Hiltrup			3899	1589
+44				3895	1594
+46				3898	1602
+56	Reitschule Hof Schulze Niehues			3944	4729		www.schulze-niehues.de
+55	Golfclub Münster-Tinnen e.V.	Am Kattwinkel 244	Münster	3954	456		www.gc-tinnen.de
+45				4021	1230
+39	ProVital	Meesenstiege 54b	Münster	4025	1252	02501 59410	www.provital-fitness.de
+45				3965	1255
+50				3966	1260
+86	Begegnungshaus 37 Grad	Rilkeweg 41	Münster	4026	1266	02501 986063	http://www.stadt-muenster.de/37grad	Di–Do 14:00–20:00; So 15:00–18:00; Mo 14:00–18:00; Fr 14:00–21:00
+50				4035	1270
+45				4035	1272
+44				4035	1272
+39	Sporthalle Ludgerusschule			4031	1276
+44				4001	1289
+44				3971	1346
+52				4048	1385
+23	OP-Zentrum / Südklinik			4036	1393	0250127031	http://anaesthesie.nrw
+19	Chirurgie Hiltrup			4032	1396	02501 8953	www.chirurgie-hiltrup.de/index.html	Mo, Di, Do 8:00–18:00; Mi 8:00–13:30; Fr 8:00–15:00
+23	Gesundheitszentrum Marktallee	Marktallee 11-13		4032	1396			Siehe Website / Aushang
+1	Zahnarztpraxis Dr. Haversath	Marktallee 15	Münster	4033	1399	02501 70661	www.zahnarztpraxis-haversath.de
+82	Schachklub 32	Westfalenstraße 197	Münster	4017	1401	0251 787151	sk32.de
+40	Hallenbad Hiltrup	Westfalenstraße 201	Münster	4007	1402
+48	Sportanlage Hiltrup Süd	Westfalenstraße 240	Münster	3963	1405
+23	Praxis an der Clemenskirche	Marktallee 19		4035	1405	025016055	www.kuiper-kempin.de	Mo–Di, Do 8:00–13:30, 15:30–18:00; Mi 7:00–13:00; Fr 8:00–13:00
+39	Dreifachhalle Schulzentrum			4008	1406
+39	Kant-Halle	Westfalenstraße 205	Münster	4001	1410
+72	Stadtteilbücherei St. Clemens Hiltrup	Hohe Geest 1b	Münster	4045	1411	02501 16253
+45				3957	1413
+50				3965	1414
+45				4018	1415
+1	Schüppel	Hohe Geest 2b	Münster	4043	1421	02501 13845	www.praxis-schueppel.de	Mo, Di, Do 8:00–12:30; Mi 8:00–12:30; Fr 9:00–14:00
+44				4008	1424
+6	Augenzentrum Marktallee	Marktallee 34	Münster	4039	1429		augenzentrum-marktallee.de	Nach Vereinbarung
+1	Dr. Weers			4044	1445			Mo, Di, Do 8:00–12:30, 14:00–18:00; Mi 8:00–12:30
+4	Burkhard Frase und Dr. Catrin Schulze Höping			4045	1457
+16	Dr. med. Eva-Maria Wedig			4046	1468			Nach Vereinbarung
+30	Sylvia Weller-Bulik			4048	1485			Nach Vereinbarung
+16	Franz York Haarmann			4048	1486			Nach Vereinbarung
+33	PROACTIV EMS-sports			4046	1487			Sa 9:00–14:00; Mo–Fr 9:00–20:30
+31	Nichaya			4044	1496			Nach Vereinbarung
+1	Dr. Jan Grabowski und Dr. Justine Guske			4047	1504			Mo, Di, Do 9:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+44				4043	1505
+24	Bensen Physiotherapeut			4047	1511			Laut Schild Termin nach Vereinbarung
+66	Kunsthalle Schnake	Max-Winkelmann-Straße 84	Münster	4033	1536		www.kunsthalle-schnake.de
+78	Kulturbahnhof Hiltrup	Bergiusstraße 15	Münster	4046	1541	02501 4414910	http://www.kulturbahnhof-hiltrup.de
+75	Tanzzentrum Hiltrup			4040	1737
+86	Begegnungsstätte „Emmerbach-Treff“			4042	1744		unser-quartier.de/hiltrup-ost/
+55	Golfklub Brückhausen			3965	2987		http://www.gc-brueckhausen.de
+56	Reiterhof Steinmeier			3969	3127	02582 300	http://www.fitdurchreiten.de
+63	Pielepoggen Airport			4046	4819		www.mfc-freckenhorst.de
+38,42	Albachten-Roxeler Tennisclub 74 E.v. (ARTC)	Steinbrede 1b	Münster	4136	283		http://www.artc.de
+41	Roccos Soccer Arena	Hünenburg 50	Münster	4110	1248		http://www.roccos-soccerarena.de	Mo–Do 16:00–22:00; Fr 16:00–21:00; Sa 10:00–18:00; So 10:00–19:00
+42	Hünenburger Tennisclub			4107	1263		www.huenenburger-tc.de
+45				4053	1322
+44				4050	1324
+23	Ärztehaus	Westfalenstraße 132	Münster	4066	1340
+26	Praxis für Ergotherapie Christina Strauß	Westfalenstraße 132	Münster	4065	1341	02501 29873
+22	Herz-Jesu-Krankenhaus			4099	1345	02501 170	www.hjk-muenster.de
+66	Hiltruper Museum	Zur Alten Feuerwache 26	Münster	4050	1389	02501 1205	www.hiltruper-museum.de	So 15:00–17:00
+25	Osteopathiepraxis Dr. Lükens	Hohe Geest 19	Münster	4058	1398	01579 2343718	osteo-drluekens.de
+39	Dreifachhalle Hiltrup Mitte	Bodelschwinghstraße 16	Münster	4058	1441
+48	TuS Zentrum	Moränenstraße 14	Münster	4056	1445	02501 8888	www.tus-hiltrup.de
+44				4063	1461
+1	Praxis für Zahn-, Mund- und Kieferheilkunde von Kalinowsky			4071	1494	02501 261084	zahnarztpraxis-von-kalinowsky.de	Mo, Di 7:30–12:30, 14:00–17:00; Mi 7:30–14:00; Do 7:30–12:30, 14:00–19:00; Fr 7:30–13:00
+31	Anja Scholz	Hülsebrockstraße 15	Münster	4067	1498	01577 1845542	esalen-anja-scholz.de
+86	Evangelisches Jugendzentrum Hiltrup			4073	1501	02501 987030	ev-kirche-hiltrup.de/?id=jugendzentrum
+87	VCP Münster-Hiltrup	An der Gräfte 3	Münster	4073	1503		vcp-ms.de
+42	Tennis Central	Osttor 4	Münster	4052	1557	02501 2212
+39	Sporthalle Marienschule			4079	1653
+7	HNO Praxis Thomas Küstermann			4056	1656	02501 27222	www.hno-muenster-hiltrup.de	Mo–Di 8:30–12:00, 13:30–18:00; Mi 8:30–13:00; Do 8:30–12:00, 13:30–17:00; Fr 8:30–13:00; Feiertag zu
+10,0	Hausarztpraxis am Osttor	Osttor 74	Münster	4057	1665	02501 70294
+72	Bücherei St. Marien			4068	1675			Di 9:00–11:00; Mi, Fr, Sa 16:00–18:00
+39	TUS Hiltrup			4084	1695	02501 8888	www.tus-hiltrup.de
+45				4148	1964
+46				4148	2114
+32	Geburtshaus Münster	Hiltruper Straße 63a	Münster	4112	2163	02506 5269076	geburtshaus-muenster.com
+45				4101	2177
+30	Naturheilpraxis Eva-Marie Thiäner			4134	2178	02506 3241	naturheilpraxis-thiaener.de	Mo–Fr 8:00–12:30, 14:00–18:30
+44				4143	2186
+36	Trimmanlage Tiergarten	Zumbuschstraße	Münster	4058	2206
+39	Bewegungsraum			4104	2208
+44				4145	2210
+86	Bahnhof Wolbeck	Am Steintor 58	Münster	4134	2264	02506 3460	www.bahnhof-wolbeck.de
+42	Tennisclub 66 e.V. Münster-Wolbeck	Alverskirchener Straße 10	Münster	4148	2474
+46				4101	3069
+39	DJK Rot-Weiß Alverskirchen			4101	3077		www.djkrwa.de
+1	Doctor Voges			4222	265
+0	Praxis für Allgemeinmedizin			4240	269
+39	Sporthalle Albachten	Hohe Geist 7a	Münster	4229	317
+72	Westdeutsche Bibliothek der Hörmedien	Harkortstraße 9	Münster	4239	622	0251 719901	wbh-online.com	Mo–Do 8:00–15:45; Fr 8:00–12:00
+1	Dr. med. dent. Andre Winkels			4209	730	0251 712000		Nach Vereinbarung
+33,75	Tanzstudio Schwerelos			4244	752		schwerelos-tanzstudio.de	Mo, Mi, Do 17:00–22:00, Di 16:00–21:00, So 13:00–16:30
+62	lasermaxx	Weseler Straße 675e	Münster	4239	753		www.lasermaxx.info
+3	Frauenarztpraxis Atia Hasan	Rockbusch 12		4203	762		frauenaerzte.org/muenster/atia-hasan/
+33	beneFit Münster Süd	Weseler Straße 649	Münster	4248	772		www.benefit-fitness.de/studio/muenster-sued/	Mo–Fr 7:00–23:00, Sa, So 8:00–20:00, Feiertag 10:00–20:00
+51	BMX Park Berg Fidel			4248	1131
+41	4Padel	Trauttmansdorffstraße 111	Münster	4242	1310	0251 3226790		Mo–Fr 10:00–0:00; Sa–So 10:00–22:00
+53	Mauritius Bowling	Trauttmansdorffstraße 101	Münster	4245	1327	0251 23908990	www.mauritius-bowling.com/bowling/muenster
+38,60	Rovers Bogenschützen Hiltrup e.V.	Sonnenbergweg 31	Münster	4223	1348
+32	Hebamme A. Tometten-Iseke			4205	1538	0251 628428	http://tometten-iseke.de
+39	ving tsun kung fu Schule	Krögerweg 16	Münster	4234	1579	0251 2035577	www.kungfu-ms.de	Mo, Di, Do 19:00–21:00; Sa 10:00–12:00
+36				4222	1621
+51				4167	1679
+45				4191	1691
+86	CVJM – New York	Wiegandweg 36	Münster	4242	1694		cvjmmuenster.de/janusz-korczak-haus-ot-new-york/ot-new-york.html
+44				4180	1760
+4	Dr Katrin Abshagen	Zum Erlenbusch 47	Münster	4215	1771	0251 6203040		Mo–Fr 8:00–12:00, 15:00–17:00
+0,10	Gemeinschaftspraxis "Ärztehaus Schlesienstraße"	Schlesienstraße 1	Münster	4186	1778	0251 61141	www.hausaerzte-muenster.de	Mo–Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+72	Bücherei Sankt Bernhard	Höftestraße 10	Münster	4219	1801		st-nikolaus-muenster.de/buecherei/#Buecherei_St_Nikolaus	Mi, Fr 17:00–18:00; So 11:00–12:30
+45				4217	1809
+45				4172	1820
+3	Sigrid Lefert-Grenzheuser	Clemens-August-Platz 14	Münster	4152	1892
+0	Fr. Dr. Alejandra Stollwerck	Clemens-August-Platz 14	Münster	4151	1892	0251 53 95 93 34		Mo 8:00–15:00; Di, Do 8:00–13:00; Mi, Fr 8:00–12:00
+57	Canu Camp Münster			4232	1954		www.canucamp-muenster.de
+39	Sportanlage Angelmodde			4153	1967
+66	Gallitzin-Haus	Angelmodder Weg 97	Münster	4230	2011
+24	Physiozentrale Angelmodde	Twenhövenweg 2a	Münster	4192	2032	02506 3311	www.physiozentrale-angelmodde.de
+39	Sportzentrum Wolbeck			4150	2132
+40	Hallenbad Wolbeck	Brandhoveweg 101		4157	2139
+1	Masslich			4157	2234			Termine nach Vereinbarung
+4	Stange			4157	2235			Sprechstunde nach Vereinbarung
+33	Mrs. Sporty	Münsterstraße 52a		4247	2254
+6	Augenarzt			4162	2256
+75	Tanzschule ADTV Victor	Am Steintor 4	Münster	4169	2276		www.tanzschule-victor.de
+25,0	Arzt Unbehaun	Münsterstraße 3	Münster	4172	2279		www.hausarzt-unbehaun.de
+1	Zahnarztpraxis Dr. Eickhoff	Münsterstraße 45	Münster	4197	2282	02506 1716
+61	AWO Darts Treff	Neustraße 3	Münster	4177	2287
+66	ZiBoMo Museum	Neustraße 15	Münster	4177	2296		zibomo.de	Nach Absprache
+52				4198	2297
+72	Pfarrbücherei St. Nikolaus			4185	2305
+86	Bauspieltreff Holtrode			4238	2324			Mo–Do 15:30–18:30; Fr 15:00–18:30; 2. und 4. Sa im Monat 14:00–18:00
+44				4195	3303
+38,60	Bürgerschützen- und Heimatverein St. Hubertus			4199	3319		http://www.bshv-everswinkel.de
+56	Reit- und Fahrverein Alverskirchen-Everswinkel			4212	3324		www.rufv-alverskirchen-everswinkel.de
+66	Mitmachmuseum Up'n Hoff	Wester 31	Everswinkel	4198	3326		heimatverein-everswinkel.de/museum/	Nur nach Anmeldung, Mitte April bis Mitte Oktober
+39	Sportpark Wester	Wester 30	Everswinkel	4172	3331	02582 8642	www.scdjk.de/de/verein/sportstaetten/sportpark-wester/
+46				4167	3333		volleyball-everswinkel.de/beachvolleyball/beachvolleyball/
+38	Clubraum SC DJK Everswinkel	Wester 30	Everswinkel	4181	3336
+46				4215	3386
+40	Vitus-Bad	Alverskirchener Straße 29	Everswinkel	4220	3386	02582 668518680	www.gemeindewerke-everswinkel.de/de/vitus-bad/
+44				4216	3389
+50	Skateboard-Park			4202	3392
+45				4244	3395
+38	SC DJK Everswinkel	Alverskirchener Straße 25	Everswinkel	4228	3396	02582 8642	www.scdjk.de/de/verein/geschaeftsstelle/	Mo 10:00–12:00; Do 16:15–17:30
+42,43,52,33	Vitus-Sport-Center	Alverskirchener Straße 25	Everswinkel	4230	3399		www.scdjk.de/de/verein/sportstaetten/vitus-sportcenter/
+39	Verbundschulhalle			4246	3409		www.scdjk.de/de/verein/sportstaetten/verbundschulhalle/
+36				4219	3409
+39	Kehlbachhalle	Alverskirchener Straße 15	Everswinkel	4234	3411		www.scdjk.de/de/verein/sportstaetten/kehlbachhalle/
+39	Grundschulhalle			4246	3420		www.scdjk.de/de/verein/sportstaetten/grundschulhalle/
+78	Festhalle	Alverskirchener Straße 14	Everswinkel	4244	3420		serviceportal.everswinkel.de/detail/-/vr-bis-detail/dienstleistung/653/show
+72	Katholische Öffentliche Bücherei St. Magnus	Kirchplatz 2	Everswinkel	4249	3446	02582 65341	www.magnus-agatha.de/einrichtungen_/st-magnus-everswinkel/buecherei-everswinkel/	Mi 10:00–12:00, 16:00–17:30; Fr 16:00–17:30; So 10:00–12:00
+53	Gasthof Everswinkel			4248	3457		www.gasthof-everswinkel.de/dart-und-kegeln
+60	Schießstand an der Bergstraße			4243	3484		www.scdjk.de/de/verein/sportstaetten/schiessstand/
+24	PhysiotherapiePRAXIS Everswinkel	Bergstraße 27b	Everswinkel	4236	3494	02582 660650	physio-evereswinkel.de
+0	Praxis an der Bergstraße	Bergstraße 27b	Everswinkel	4236	3494	02582 66060	praxis-bergstrasse.de	Mo, Di, Do 7:30–12:00, 15:00–17:30; Mi, Fr 7:30–12:00
+44				4189	3502
+33	Cross Rock Fitness	Boschweg 38	Everswinkel	4247	3571		www.crossrockfitness.de
+34,33	Yoga auf dem Hof König	Wieningen 1	Everswinkel	4192	3697	0251 1448900	hof-koenig.de/yoga/alexandra-koenig
+24	Weber & Twelenkamp Krankengymnastinnen			4218	4538
+1	Eisleben	Everswinkeler Straße 49	Warendorf	4209	4581
+11	Kardiologie Warendorf	Krumme Straße 1	Warendorf	4198	4642		www.jomed-mvz.de/kardiologie-warendorf/
+25,0	Gemeinschaftspraxis Anu Elpers & Dr. Thomas Cierpka	Industriestraße 35a	Warendorf	4244	4652	02581 44481		Mo, Di, Do, Fr 8:30–12:30, 15:30–17:30; Mi 8:30–12:30; Feiertag zu
+53	Schroeder's Sport- und Musikkneipe	Stiftsmarkt 16	Warendorf	4204	4669		xn--gaststtte-schroeders-gzb.de	Di–Do 18:00–23:00; Fr–Sa 18:00–3:00; So 18:00–23:00
+27	Logopädische Gemeinschaftspraxis			4210	4670		http://www.fachwerk-logopaedie.de
+23	Dr. med. Frank Roes			4216	4674		www.dr-frank-roes.de
+86	Bürgerhaus	Gänsestraße 1a	Warendorf	4226	4674
+1	Gemeinschaftspraxis Dr. Finkener			4216	4674		www.finkener.de
+72	Öffentliche Bücherei St. Bonifatius	Stiftsmarkt 12	Warendorf	4209	4675	02581 980267	www.bonifatius-lambertus.de/einrichtungen-gruppen/b%C3%BCcherei/	Di, Do 10:00–12:00, 15:00–18:00; Fr 15:00–18:00; So 10:00–12:30
+66	Stiftskammer			4210	4675		www.stiftskammer-freckenhorst.de	Apr–Okt So 15:00–16:30
+39	Sporthalle Grundschule			4178	4698			Nach Vereinbarung
+38,60	Bürgerschützenverein Freckenhorst			4188	4698	02581 941578	meinbsv.de
+56	Hengststation Holkenbrink	Oberort 20	Münster	4273	289		hengststation-holkenbrink.de
+50				4327	724
+45				4342	726
+46				4345	726
+46				4328	731
+86	Jugendtreff am Skatepark			4322	734
+45				4273	798
+4	Dr. med. Philip Fellner von Feldegg			4314	799	02517475580	www.kinderarzt-muenster.de
+44				4322	809
+1	Gemeinschaftspraxis Dr. Plöger			4305	810	0251 717050	www.praxis-dr-ploeger.de	Mo–Fr 8:30–12:30, Mo–Do 14:30–17:30
+39	Sport Center Borkstraße	Borkstraße 17b	Münster	4335	1022		http://www.sport-center-borkstrasse.de	Mo–Fr 12:00–23:00; Sa 14:00–23:00; So 14:00–22:00
+44				4303	1038
+36				4301	1120			Immer offen
+4	Kinder- und Jugendmedizinische Notfallpraxis	Düesbergweg 124	Münster	4323	1131	0251 9760		Mo, Di, Do 18:00–21:00; Mi, Fr 13:00–21:00; Sa, So 8:00–21:00
+22	Clemenshospital	Düesbergweg 124	Münster	4324	1140	0251 976 0	clemenshospital.de
+22	Medical Center			4321	1154
+73	Musikschule Crescendo	Rincklakeweg 23	Münster	4265	1206		www.musikschule-crescendo.de
+24	Praxis für Ergo & Physiotherapie	Düesbergweg 15	Münster	4334	1238	0251 7779090	www.ergotherapie-nuecklaus.de
+86	Stadtteilhaus Lorenz-Süd	Am Berg Fidel 53	Münster	4279	1239		www.stadt-muenster.de/lorenz/	Mo–Fr 9:00–20:00
+39	Sporthalle Berg Fidel	Am Berg Fidel 51	Münster	4286	1239
+50,45	Skatepark Berg Fidel	Am Berg Fidel 53	Münster	4282	1248		http://www.bergfidel.com
+46				4275	1253
+38,41	Geschäftsstelle SC Preußen Münster	Fiffi-Gerritzen-Weg 1	Münster	4310	1254		scpreussen-muenster.de/verein/geschaeftsstelle/	Di–Fr 9:00–13:00; Mi 10:00–18:00
+33	Clever fit	Hammer Straße 343	Münster	4306	1275	0251 37907104	clever-fit.com/de/fitnessstudio/muenster-sued/	Mo–Fr 6:00–24:00; Sa, So 8:00–22:00
+45				4337	1287
+39	Eisenbahner-Sportverein Schwarz-Weiß Münster 1927			4332	1291		esv-muenster.de
+38	Vereinsheim ESV Münster 1927	Robert-Bosch-Straße 1b	Münster	4333	1295
+33	FitX	Hammer Straße 385	Münster	4267	1296	0251 76249607	fitx.de/studio/muenster-berg-fidel	Immer offen
+33	KRAFTFELD sports & recovery	Robert-Bosch-Straße 2-4	Münster	4338	1318	0251 97431337	www.kraftfeldclub.com	Mo–Fr 6:00–23:00; Sa, So 7:00–20:00
+62	TAGTIX Lasertag Münster	Höltenweg 33	Münster	4259	1513	0251 20308577	tagtix.de/muenster	Mo–Do 15:00–22:00; Fr 14:00–24:00; Sa 10:00–24:00; So 10:00–21:00
+44				4250	1558
+45				4332	1606
+66	Pängelanton Eisenbahnmuseum	Erbdrostenweg 2	Münster	4312	1660	0251 609450	www.paengelanton.de/geschichte-der-k-g-paengelanton-e-v.html	Nach Vereinbarung
+23	Dr. Sebastian Hilgart	Essexweg 34	Münster	4293	1661	01511 7892975	betriebsarzt-hilgart.de/praxisstandort-muenster/
+34,33	Movement Yoga	Gremmendorfer Weg 7	Münster	4287	1679	01522 1769086	movement-yoga.de
+39	Sport Club Gremmendorf			4306	1687
+24	Fiebig			4278	1688	0251 614270	physiotherapie-gremmendorf.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+26	Praxis für Ergotherapie Linda Roreger			4278	1691	0251 3904130	ergo-team-gremmendorf.de
+4	Kinderarztpraxis Dr. Andreas Volbracht	Albersloher Weg 455	Münster	4273	1696	0251 61168	kinderarzt-volbracht.de	Mo, Di, Do 8:00–12:00, 14:30–17:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Dr Schick, Dr Mosler, Dr Altenkämper, Dr Eisenkopf	Albersloher Weg 467	Münster	4265	1701	0251 61328	www.hausaerzte-albersloher-weg.de	Mo–Di 7:30–17:30; Mi 7:30–12:30; Do 7:30–17:30; Fr 7:30–12:30
+31	Smile Thai Massage	Albersloher Weg 473	Münster	4262	1705	0251 52091889	www.smilethai-thaimassage.de	Mo–Fr 11:00–19:00; Sa 10:00–18:00
+1	Dr. Claudia Horstmann	Albersloher Weg 477	Münster	4261	1705	0251 626566	www.claudia-horstmann.de	Termine nach Vereinbarung
+1	Dr. Epperlein	Albersloher Weg 469	Münster	4265	1706	0251 61260	zahnarztpraxis-epperlein.de	Nach Vereinbarung
+44				4323	1735
+29	Detlef Webers	Paul-Engelhard-Weg 22-24	Münster	4264	1735			Nach Vereinbarung
+25,10	Praxis Dr. Mertens Facharzt für Innere Medizin	Gremmendorfer Weg 52	Münster	4301	1749	0251 614870	www.hausaerzte-muenster.de	Mo 8:00–11:30, 16:00–17:30; Di 8:00–11:30, 16:30–18:00; Mi–Fr 8:00–11:30
+3	Praxis Kerstin Sandmann	Gremmendorfer Weg 56	Münster	4302	1756	0251 617781	www.praxis-sandmann.de	Mo 8:30–12:30, 16:00–18:00; Di 8:30–12:30, 15:30–17:30; Mi 8:30–12:30; Do 8:30–12:30, 16:00–19:00; Fr 8:30–12:00, 13:00–15:00; Feiertag zu
+28,16	Spielraum Lernen	Böddingheideweg 1	Münster	4324	1818	0251 39995305	spielraum-lernen.de	Mo–Fr 10:00–12:00; Di zu; Do zu
+30	Naturheilpraxis Mangala Setfanie Klein	Angelmodder Weg 65	Münster	4292	1827	0251 2870922
+56	Reitverein St. Hubertus Wolbeck			4255	1892			Mo 17:00–18:00; Di 16:30–17:30, 18:30–20:00; Fr 16:00–18:00; Sa 11:00–13:00
+36				4286	1901			Immer offen
+44				4281	1905
+52				4284	1906
+39	Sport Club Gremmendorf 1946 e.V.			4290	1910
+46				4278	1912
+24	Marie-Louise Bohm	Am Hohen Ufer 2	Münster	4286	1953	02506 1451
+24	Praxis Meike aan de Stegge	Wolbecker Windmühle 13a	Münster	4281	2186		www.aandestegge.de
+45				4250	2334
+52				4251	2339
+46				4253	2341
+26	Praxis für Ergotherapie Silke Zitlau	Münsterstraße 44	Everswinkel	4275	3348	02582 4989434	http://ergotherapie-zitlau.de
+44				4296	3405
+44				4253	3410
+0	Gemeinschaftspraxis Dr. Künne & Bairu	Münsterstraße 18	Everswinkel	4270	3425	02582 361		Mo–Di, Do 7:30–11:30, 15:30–18:00; Mi, Fr 7:30–11:30
+36				4264	3440
+28,16	Praxis Schücker	Nordstraße 9	Everswinkel	4251	3442	0177 6467655	www.praxis-schuecker.de	Termine nach Vereinbarung
+1	Dr. Burchardt			4261	3449	02582 902227	http://www.zahnarzt-drburchardt.de	Mo, Do 8:30–12:30, 14:30–18:00; Di 8:30–12:30, 14:30–19:00; Mi 8:30–12:30; Fr 8:30–15:30
+3	Dr. Völker			4271	3451	02582 659481		Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 15:00–19:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 15:00–19:00
+1	Zahnarztpraxis Dr. Dirk Jüsgen	Hovestraße 13	Everswinkel	4273	3458	02582 8585	xn--praxis-dr-jsgen-9vb.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Fr 8:00–14:00
+1,2	Ghani	Am Magnusplatz 19	Everswinkel	4263	3458	02582 9967919		Mo–Do 9:00–12:00, Do 14:00–17:00
+53	Gasthof Diepenbrock			4253	3459	02582 383	www.gasthof-diepenbrock.de/kegelbahnen
+1	Dr. Wegmann	Am Magnusplatz 9a	Everswinkel	4260	3464	02582 9525	http://www.zahnarztpraxis-drwegmann.de	Mo, Di 8:00–15:30; Mi 12:00–18:30; Do 8:00–11:30, 15:00–18:30; Fr 8:00–12:30
+24	Physio Balance			4263	3478	02582 4989377	http://www.physiobalance-kreimer.de	Mo, Mi, Fr 8:00–13:00, 15:00–18:00; Di, Do 12:00–20:00
+1	Centrum für computergestützte Zahnheilkunde	Am Magnusplatz 18	Everswinkel	4261	3481	02582 9608	ccz-everswinkel.dental	Mo, Do 8:00–18:00; Di 8:00–20:00; Mi, Fr 8:00–15:00
+24	Physiotherapie Bellmann	Warendorfer Straße 7	Everswinkel	4259	3483	02582 9720	http://physiotherapie-bellmann.de.to	Mo–Fr 8:00–13:00, 14:30–19:00
+29	Praxis für Podologie Samroeng Körber			4268	3491
+0	Artzpraxis Reinhold Große	Auf dem Esch 24	Everswinkel	4261	3504	02582 99000	http://www.reinholdgrosse.de	Mo 7:30–11:30, 16:30–18:00; Di, Do 8:30–11:30, 16:30–18:00; Mi, Fr 8:30–13:00
+33	Casa Vital	Grothues 2	Everswinkel	4317	3529	02582 902590	www.casavital24.de	Mo–Fr 7:00–21:30; Feiertag, Sa, So 9:00–17:00; 1. Jan, 31. Dez 10:00–15:00
+72	Evangelische Bücherei			4291	3531
+75	Schule für Bühnentanz			4317	3563	02582 4439880	http://www.schulefuerbuehnentanz.de
+1	Zahnarztpraxis Chris van Dijk	Grothues 25	Everswinkel	4342	3578	02582 65205	http://zahnarztpraxis-vandijk.de	Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 14:00–19:00
+24	Therapiezentrum Lischka & Wolf	Grothues 27	Everswinkel	4341	3580	02582 6698694	http://www.physiotherapie-lischka.de	Mo–Fr 7:00–20:00; Sa 8:00–13:00
+27	Zentrum Ella	Grothues 29	Everswinkel	4342	3584	02582 9029670	http://ella-zentrum.de
+52				4337	4671
+39	Sportanlage am Feidiek			4332	4672		tus-freckenhorst.de
+39	DJK Wacker Mecklenbeck 1956 e.V.			4351	722		djk-wacker.de
+56	Reiterverein St. Georg			4409	844
+46				4360	908
+45				4363	914
+44				4364	921
+38,57	Segelclub Hansa Münster e.V.			4437	980	0251 798260	www.segelclub-hansa.de
+41	SV Blau-Weiß Aasee e.V			4411	1037
+35	Aikido Dojo Münster	Kappenberger Damm 46a	Münster	4386	1092		www.aikidojo.de
+0	Hausarztpraxis Dr. Peter Münster	Kappenberger Damm 16	Münster	4393	1098	0251 73926	http://www.praxisdrmuenster.de	Mo–Fr 7:30–13:00, Mo, Di, Do 16:15–18:00
+44				4387	1102
+28	Ulrike Petzold			4408	1103	0251 2634307	www.psychotherapie-petzold.de
+40	Südbad	Inselbogen 38	Münster	4394	1135		www.stadt-muenster.de/sportamt/baeder/suedbad	Mo zu; Di, Do 6:30–8:00; Mi 15:00–21:00; Fr 6:30–8:00, 15:00–21:00; Sa, So, Feiertag zu
+0	Hausarztpraxis auf der Geist			4399	1198		praxis-auf-der-geist.de	Mo, Di, Do 8:00–12:30, 14:30–18:30; Mi 8:00–12:30, 14:30–17:00; Fr 8:00–14:00
+86	Gemeinde Treffpunkt HEILIG GEIST			4400	1208
+52				4370	1211
+46				4384	1216
+38,39	DJK SV Borussia 07	Grevingstraße 32	Münster	4375	1221		www.borussia-ms.de
+52				4388	1225
+30	AESTHESIA	Hammer Straße 172	Münster	4421	1233			Nach Vereinbarung
+44				4351	1242
+45				4352	1249
+24	PRO Physio	Scheibenstraße 71	Münster	4423	1259	0251 7035795	pro-physio-muenster.de	Mo 7:30–20:00; Di–Mi 8:00–20:00; Do 7:30–19:00; Fr 7:30–15:00
+86	Bewohnertreff im Südviertel e.V.			4442	1272
+50,51	Skaters Palace	Dahlweg 126	Münster	4383	1292	0251 5200056	www.skaters-palace.de
+20	Radiologie Münster Centrum	Roddestraße 12	Münster	4430	1306	0251 91989700	rmc-ms.de	Mo–Do 9:00–13:00, 14:00–16:00; Mi, Fr 9:00–13:00; Und nach Vereinbarung
+24,25	Stellwerk Therapie und Praxis	Roddestraße 12	Münster	4431	1309	0251 97305010	www.stellwerk.ms	Mo–Do 8:00–20:00; Fr 8:00–18:30
+39	Ninfly	Robert-Bosch-Straße 16	Münster	4354	1350	0251 203188990	ninfly.de	Di 15:00–20:00; Mi 15:00–20:15; Do–Fr 15:00–20:00; Sa–So 10:00–19:30
+81	Warpzone.MS	Am Hawerkamp 31	Münster	4445	1389	0251 39500271	warpzone.ms
+82	Tabletop Gaming Münster e.V.	Eulerstraße 15	Münster	4390	1393	0251 93133553	tabletop-muenster.de	Do 18:00–23:00; So 13:00–18:00
+33	Benchmark	Eulerstraße 21	Münster	4413	1398		benchmark-muenster.de
+38,57	Marine-Jugend Münster e.V. 1964	Albersloher Weg 88	Münster	4445	1426	0251 39 50 541	http://marine-jugend-muenster.de
+49	Monolith	Eulerstraße 2	Münster	4378	1429	0251 74747655	monolith-boulderhalle.de	Mo–Fr 10:00–23:00; Sa–So 10:00–22:00
+66	Karnevalsmuseum	Heumannsweg 127	Münster	4443	1700	0251 315927	paohlbuerger.de/karnevalsmuseum/
+45	Ballsportplatz am Loddenbach			4357	1799
+38,42	Tennisverein Warendorf 1897			4369	4807		www.tv-warendorf.de
+46				4546	259
+40	Stadtbad Roxel	Tilbecker Straße 36	Münster	4546	265			So 8:00–18:00, Mo, Do, Fr 6:30–8:00, Mo, Fr 15:00–17:00, Sa 7:00–17:00
+44				4550	301
+23	Praxisgemeinschaft Roxel			4545	315
+24,25	balance	Tilbecker Straße 4	Münster	4543	322	02534 977550	physiotherapie-niedenfuehr.de
+28	Dipl. Psych. Dr. phil. Bernhard M. Schroer			4549	326	02534 9776355
+24	Maria Schlattmann			4547	326	02534 5393690	http://www.praxis-schlattmann.de	Mo–Fr 8:00–12:00; Mo–Do 15:00–18:00
+8	Orthopädische Praxis Roxel	Pantaleonstraße 1	Münster	4544	328	02534 5390144	oprms.de	Mi, Fr 15:00–18:00; Sa 10:00–13:00
+72	Autobücherei			4533	329	0251 492 4242	stadt-muenster.de/buecherei/buecherbusfahrplan.html	Fr 16:30–18:00
+72	St. Pantaleon			4540	332			Di 16:00–17:30; Mi 9:00–10:30; Do 17:00–18:30
+24	Anna Goecke			4538	334
+23	Dr. med. Heinz Kellinghaus			4537	334			Nach Vereinbarung
+23	Dr. med. Marianne Feldmeier			4549	338	02534 8722	http://www.posturologie-zentral.de
+1	Dr. med. dent. Joachim Stirnberg			4542	339	025349330	www.amalgamsanierung.com	Mo, Di, Do 7:00–12:00, 14:00–18:00; Mi, Fr 7:00–14:00
+73	Musikschule Roxel e.V.			4539	340
+29	V. Steiner			4538	341	02534 3880970
+29	Farida Anet			4536	345	02534 729665
+1	Dr. Axel Wesseling	Pantaleonplatz 1	Münster	4535	345	02534 7121	dr-wesseling.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–19:30; Mi, Fr 8:00–13:00; Do 8:00–12:00, 15:00–18:30
+23	Dr. med. G. Eggert			4524	348			Mo–Fr 8:00–12:00; Mo, Do 15:00–17:00; Di 16:00–19:00
+24	Physio Nockmann GmbH	Nottulner Landweg 56	Münster	4475	368	025341093	www.praxis-stracke.de	Mo–Do 8:00–20:00, Fr 8:00–14:00; Feiertag zu
+1	Oliver Krüger			4547	378	02534 9652
+23	Dr. med. H. Marguc			4547	379	02534 1645
+36	Trimmanlage Rohrbusch			4456	393
+54	Schwarzlicht Semester	Am Rohrbusch 81		4499	555	02534 6450308	schwarzlicht-semester.de	Di–Do 14:00–22:00; Fr–Sa 12:00–0:00; So 12:00–0:00
+39	Sportpark Roxel	Am Rohrbusch 81	Münster	4503	561	02534 7018	www.sportpark-roxel.de	Mo–Fr 8:30–22:30; Sa 9:30–18:00; So 9:30–20:00
+64	Allwetterzoo Münster	Sentruper Straße 315	Münster	4481	869	025189040	www.allwetterzoo.de	Mo–So 9:00–18:00
+66	Pferdemuseum	Sentruper Straße 311	Münster	4475	877	0251 484270	www.pferdemuseum.de
+64	Allwetterzoo Münster			4465	900		www.allwetterzoo.de
+66	LWL-Museum für Naturkunde	Sentruper Straße 285	Münster	4494	912	0251 59105	www.lwl-naturkundemuseum-muenster.de	Di–So 9:00–18:00
+71	Planetarium im LWL-Museum für Naturkunde	Sentruper Straße 285	Münster	4494	915		www.lwl-naturkundemuseum-muenster.de/planetarium/	Di–So, Feiertag 9:00–18:00
+44				4528	933
+52				4515	955		kfk-muenster.de
+39	Sportpark Sentruper Höhe	Sentruper Straße 155		4527	987		www.stadt-muenster.de/sportamt/sportstaetten
+66	Mühlenhof Freilichtmuseum	Theo-Breider-Weg 1	Münster	4501	992	0251 981200	www.muehlenhof-muenster.org
+46				4518	1003
+78	Baracke	Scharnhorststraße 106	Münster	4508	1077		baracke.ms	Mo 14:00–16:00 offen Präsenzzeit
+72	Bücherei im Aaseemarkt	Goerdelerstraße 51	Münster	4459	1084			Mo–Fr 10:00–12:00, 15:00–18:00; Sa 10:00–13:00
+72	Zweigbibliothek Sozialwissenschaften	Scharnhorststraße 109	Münster	4500	1086	0251 8329303	www.uni-muenster.de/ZBSoz/	Mo–Fr 8:00–20:00; Sa 10:00–18:00
+0	Dr. med. Dörte Rasch			4530	1129	0251 533262		Mo–Fr 8:30–12:00, Mo, Do 15:00–17:00
+44				4542	1139
+79	Charivaritheater			4547	1167	0251 521500	charivari-theater.de
+24	Adam Stebel – Praxis für Physiotherapie	Weseler Straße 111–113	Münster	4496	1172	0251 9743245	www.adamstebel.de
+24	Praxis für Physiotherapie Joachim Ilgner	Weseler Straße 77	Münster	4512	1183	0251 51444	www.physiotherapie-ilgner.de
+1	Dr. Peter Robotta	Weseler Straße 77		4512	1184	0251 776677	www.dr-robotta.de	Mo, Di, Do 9:00–12:00, 14:00–18:00; Mi 9:00–12:00; Fr 9:00–12:00, 14:00–16:00
+44				4473	1185
+33	Fitness First	Weseler Straße 71	Münster	4518	1187	0251 289160	www.fitnessfirst.de/clubs/muenster-aaseestadt
+31	T.C. Massage			4545	1197
+30	tcm hagemann	Weseler Straße 59	Münster	4531	1197	0251 144 85 00	http://tcm-hagemann.de
+53	Kegelbahn	Weseler Straße 51	Münster	4534	1203			S. Restaurant Weselerstraße 51
+1	Dr. Holtmann			4544	1211	0251 526312	praxis-dr-holtmann.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–16:00
+31	Orchidee Thai Massage	Geiststraße 49	Münster	4482	1222	025153558151	www.orchidee-muenster.de	Mo–Fr 10:00–19:00; Sa 9:00–16:00
+28	träum weiter	Geiststraße 51	Münster	4480	1222	0178 7903214	traeumweiter-kreativtherapie.de	Nach Kursplan und Vereinbarung
+44				4546	1231
+1	Zahnärztin Reissa Levertova			4475	1241	0251 97 42 97 42	www.levertova.com	Mo 8:30–12:30, 14:00–17:00; Di 8:30–12:30, 14:00–17:00; Mi 8:30–12:30; Do 8:30–12:30, 15:00–18:30; Fr 8:30–12:30
+1,2	Dr. med. dent. Dipl. Phys. A. M. Stefanec			4479	1242
+75	Bellettschule Orosz	Hammer Straße 91	Münster	4478	1242		www.ballettschule-orosz.de
+45				4543	1247
+5	Hautzentrum Hammerstrasse Münster	Hammer Straße 61	Münster	4505	1251	0251 46556	www.hautzentrumhammerstrasse.de	Mo, Di, Do 8:30–12:30, Mo, Di, Do 14:30–17:30, Mi 8:30–13:30, Fr 8:30–12:30
+31	Lelai Thai Wellness Massage	Hammer Straße 59	Münster	4506	1251			Mo–Fr 10:00–19:00; Sa 10:00–17:00
+3	Gynäkologie Wagenheim			4504	1252	0251 527 118	www.gyn-wagenheim.de	Mo, Do 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+1	Zahnarztpraxis Hertle + Bung	Hammer Straße 57	Münster	4508	1252	0251 526 562	hertle-bung.de	Mo–Fr 8:00–13:00, Mo, Di 14:00–18:00, Do 14:00–19:00, Fr 14:00–18:00
+1	Zahnarztpraxis Dr. Stefan Polgart			4525	1253	0251 523 233	zahnarzt-polgart.de	Mi 8:00–15:00; Mo, Do 8:00–12:30, 14:00–18:00; Di 14:00–19:00
+16,28	EOS-Klinik für Psychotherapie	Hammer Straße 18	Münster	4538	1256	0251 686022000	www.alexianer-muenster.de/leistungen/kliniken/psychotherapie-eos-klinik/
+1	Zahnarztpraxis Dr. Drosson	Jägerstraße 3	Münster	4510	1256	0251 526285		Mo–Do 8:30–13:00, 14:30–18:00; Fr 8:30–14:00
+39	Speckbrettplatz Südpark			4482	1258
+28	Praxis für Psychotherapie Münster - Dipl.Psych. Hung Bauscke, M. Sc. Psych. Andrea …	Hammer Straße 7	Münster	4546	1265
+52	Boulebahn im Südviertel			4450	1266
+28	Psychotherapeutische Praxis			4460	1305
+70	Adventurebox Münster	Friedrich-Ebert-Straße 114	Münster	4464	1306	0251 975 64 701	adventurebox-muenster.de
+24	REHAB FIVE MÜNSTER			4452	1307	0251 74788200	www.rehab-five.com	Mo–Do 8:00–20:00; Fr 8:00–18:00; Sa 9:00–15:00
+86	Gleis 22	Hafenstraße 34	Münster	4537	1314	0251 525941	www.gleis22.de	Mo–Fr 12:00–15:00
+86	Jugendinformations- und bildungszentrum	Hafenstraße 34	Münster	4536	1315		www.stadt-muenster.de/jib/startseite.html
+45				4512	1317
+35	United Fighters Academy	Von-Steuben-Straße 21	Münster	4543	1319		www.ufa-ms.de
+35	Kempokai	Friedrich-Ebert-Straße 55	Münster	4499	1320		www.kempokai.de
+26	Ergotherapiepraxis Michael Fleischer			4509	1321			Mo–Fr 9:00–18:00
+55	Next Golf	Hafenstraße 64	Münster	4493	1340		next-golf.de	Mo–Mi 10:00–22:00; Do 16:00–22:00; Fr 16:00–24:00; Sa 10:00–24:00; So 12:00–20:00
+61	Pool Hall	Hafenstraße 64	Münster	4500	1342	0251 2017642	www.pool-hall.de	Mo–Do 16:00–1:00, Fr 16:00–3:00, Sa 14:00–3:00, So 14:00–1:00
+80	Cineplex	Albersloher Weg 14	Münster	4505	1367	0251 98712333	www.cineplex.de/muenster/	Mo–Sa 14:00–23:30, So 10:00–23:30
+33	Fit for Life	Albersloher Weg 14	Münster	4503	1369	0251 6098386	www.fitforlife-sportpark.de	Mo–Fr 8:00–23:00; Sa, So 9:00–20:00
+50	Skateplatz "Stadtwerke"			4511	1375
+44				4539	1377			Mo–So 9:00–20:00
+28	Diplom Psychologin Susanne Laumeyer, Diplom Psychologe Klaus Tankow, Verkehrstherapie …			4540	1380
+73	Musikzentrum Zukunftsmusik			4456	1383	0251 661945	http://www.probezentrum.de
+78	SO 66	Soester Straße 66	Münster	4521	1388		www.so-66.de
+33	Power Sports Münster	Hafenweg 10	Münster	4521	1395	0251 664909	power-sports-muenster.de/der-beste-fitnessclub-in-muenster/	Mo–Fr 6:00–23:00; Sa–So 9:00–20:00; Feiertag 10:00–16:00
+79	Wolfgang-Borchert-Theater	Am Mittelhafen 10	Münster	4512	1401		www.wolfgang-borchert-theater.de
+73	[MA] Music Academy	Hafenweg 11a	Münster	4525	1410		www.music-academy.com/muenster	Mo–Do 11:00–17:00; Fr 12:00–16:00; Sa, So zu
+1	Dr. Wen-Ta Chu			4525	1431	0251 790966	www.drwentachu.de	Mo, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00; Di 8:00–12:00, 14:00–19:00
+24	Physiotherapie Hafenmarkt	Hansaring 54a		4533	1439	0251 20398442	www.physiotherapie-hafenmarkt.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+1	Dr. Heuermann			4534	1440
+3	Gynäkologische Gemeinschaftspraxis			4533	1440			Mo–Di, Do 8:00–18:30; Mi, Fr 8:00–13:00
+57	Ruderverein Münster von 1882 e.V.	Am Mittelhafen 40	Münster	4509	1444	0251 64263	rvm1882.de
+0	Hausarztpraxis am Hansaring	Hansaring 67	Münster	4544	1444	0251 64273	www.hausarztpraxis-am-hansaring.de	Mo–Do 7:30–12:00, Mo, Di, Do 15:00–18:00, Fr 7:30–13:00
+44	Tischtennisplatte Hubertistraße			4537	1502
+45				4536	1505
+36				4521	1508
+28	Zentrum für Psychotherapie Münster	Wolbecker Straße 138	Münster	4547	1514	0251 609879 13	zpt-muenster.de	Therapiezeiten nach Vereinbarung
+38,46,52,41,42	TUS Saxonia Münster von 1883 e.V.			4523	1535		tussaxonia.de
+87	Schovelkoten Münster	Lütkenbecker Weg 25	Münster	4490	1551	0173 3604497	schovelkoten.de
+31	Salzgrotte			4511	1698
+34	Tai Chi und Yoga-Schule Sternendojo	Peter-Rosegger-Weg 15	Münster	4524	1717	0251 3910197	www.sternendojo.de
+86	Cross Over	Hegerskamp 1	Münster	4504	1719
+56	Reitanlage Stapelskotten			4510	1849		http://www.reitanlage-stapelskotten.de
+46				4473	1896
+40	Freibad Stapelskotten	Laerer Werseufer 2	Münster	4475	1904		www.stadt-muenster.de/sportamt/baeder/freibad-stapelskotten	Mo 12:00–20:00; Di–Fr 7:00–20:00; Sa–So 9:00–20:00
+56	Ponyhof Georgenbruch			4491	4026	02582 1216	http://www.ponyhof-georgenbruch.de
+56	Reitanlage Katzheide	Neuwarendorf 64	Warendorf	4529	4571
+45				4478	4743
+40	Hallenbad Fechthalle	Von-Ketteler-Straße 30	Warendorf	4471	4752
+60	Eisenbahner Schießverein 1963 e.V.	Von-Ketteler-Straße 32	Warendorf	4469	4755
+45				4484	4782
+45				4468	4811
+2	Finkener Kieferorthopädie	Königsberger Straße 5	Warendorf	4472	4824	02581 44475	finkener-kieferorthopaedie.de/pages/warendorf	Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–17:00, Fr 13:00–16:00; Feiertag zu
+79	Theater am Wall			4524	4852
+1	Dr. med. dent. Kritzler			4527	4862			Mo–Fr 9:00–12:00, 13:00–17:00; Mi, Sa, So zu
+1	Schäfer			4518	4862			Mo–Do 9:00–18:00, Fr 9:00–13:00
+72	Stadtbücherei Warendorf	Kurze Kesselstraße 17	Warendorf	4510	4865	02581 5414 33		Di, Do, Fr 10:00–18:00; Mi 14:00–18:00; Sa 10:00–13:00
+66	Bürgerhaus des Historismus			4527	4872
+75	Balletschule Orosz	Freckenhorster Straße 26	Warendorf	4510	4884
+77	VHS Warendorf / Baudezernat	Freckenhorster Straße 43	Warendorf	4483	4889
+19	Chirurgische Gemeinschaftspraxis Warendorf	In den Lampen 6	Warendorf	4509	4889		chirurgie-warendorf.de
+5		Emsstraße 3	Warendorf	4530	4906
+66	Historisches Rathaus	Markt 1	Warendorf	4527	4909
+28	Psychologische Praxis Pietsch			4525	4911
+28	Dr. med. Roswitha Dockendorff			4512	4912	02581 7894889
+24	Silke Spicker			4510	4916	02581 6666
+24	TR Ergo Physio			4512	4917	02581 9574700	tr-ergo.de
+28	Dipl.-Psych. Kathrin Döpker			4513	4918	02581 5298138
+28	Dipl.-Psych. Iris van Bürck Dipl.-Psych. Katrin Steinigeweg	Oststraße 7a		4512	4918	02581 78060
+28	Dr. med. Berga Martins	Kletterpohl 9	Warendorf	4532	4920
+73	Pianokolleg Borbe			4509	4921	02581 4589700	pianokolleg.de
+80	Scala			4522	4928		scala-warendorf.de	Mo–Fr 15:00–23:00; Sa, So 14:00–23:00
+66	Bürgerhaus des Klassizismus			4522	4931			So 15:00–17:00
+28	Dr. med. Eva Füchtenbusch			4507	4939	02581 7876550		Termine nach Vereinbarung
+27	Inga Adler Logopädie			4503	4944	02581 7853232	logopaedie-adler.de
+35	Sportakademie Dr. Lee 10 Dan			4502	4947	0176 72972211
+66	Museum Heinrich Friederichs	Oststraße 47	Warendorf	4503	4947		http://heinrich-friederichs-museum.de	Mi, So 15:00–18:00
+66	Torschreiberhaus			4495	4951			So, Feiertag 15:00–17:00
+66	Gadem			4499	4951		www.warendorf.de/de/kultur/museen/dezentrales-stadtmuseum/	So, Feiertag 15:00–17:00
+66	Westpreußisches Landesmuseum	Klosterstraße 21	Warendorf	4513	4955	02581 927770	westpreussisches-landesmuseum.de/de/	Di–So 10:00–18:00
+39	Sportzentrum Roxel	Tilbecker Straße 34	Münster	4553	254
+39	Dreifachhalle Schulzentrum Roxel	Tilbecker Straße 24	Münster	4552	279
+46				4638	678
+50				4630	678
+44				4623	687
+45				4624	688
+45				4645	689
+50,51				4649	694
+4	Kinderärztliche Gemeinschaftspraxis Münster Dres. Groth / Jürgens / Wendt			4586	704	0251 861046	muenster-kinderarzt.de	Mo, Di, Do 8:30–12:30, 14:00–17:00; Mi, Fr 8:30–12:30
+23	Dr. Bärbel Ulitzka-Debus Innere			4587	704
+8	Dr. Drögsler	Dieckmannstraße 200	Münster	4587	705		ortho-am-forum.de
+2	KFO Concepts - Dr. Martina Bräutigam - Fachzahnärztin für Kieferorthopädie	Dieckmannstraße 200		4586	705		kfo-concepts.de
+52				4644	705
+39	Mühlenbeck			4555	710
+45				4642	723
+52				4627	729
+6	Augenärztinnen Münster			4646	747		www.augenarztpraxis-muenster.de	Mo 8:00–12:00, Mo 14:30–17:00, Di 8:00–12:00, Di 15:00–18:00, Mi 8:00–12:00, Do 8:00–12:00, Do 14:30–17:00, Fr 8:00–12:00
+1	Stephan Clasen	Waldeyerstraße 25	Münster	4568	933	02518809900		Mo 8:30–13:00, 14:30–18:00; Di 8:30–13:00, 15:00–18:00; Mi 8:30–13:00, 15:00–19:00; Do 8:30–13:00, 14:00–18:00; Fr 8:30–13:00
+44				4626	934
+0	Hausarztpraxis Sentruper Höhe	Waldeyerstraße 70	Münster	4567	936	0251 81518	hausarztpraxis-sentruperhoehe.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 16:00–18:00
+39	Fuji San	Waldeyerstraße 73	Münster	4564	938		karateschule-muenster.de
+39	Sporthalle Fliednerstraße			4627	945
+22	Universitätsklinikum Münster	Albert-Schweitzer-Straße 33	Münster	4626	957	0251 830	www.ukm.de
+4	Zentrum für Kinder- und Jugendmedizin			4607	964
+72	Medizin-Bibliothek	Albert-Schweitzer-Campus 1	Münster	4607	990		www.uni-muenster.de/ZBMed/	Mo–Fr 8:00–24:00; Sa–So 10:00–24:00
+8,0	Lohrasbi+Mundthal			4584	998	02511 353700	www.lohrasbi-mundthal.de	Mo–Di, Do 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–13:00
+24	Physiotherapie Christina Groll	Hüfferstraße 22	Münster	4613	1094	0251 39478268	http://www.physiotherapie-groll.de
+73	Westfälische Schule für Musik	Himmelreichallee 50	Münster	4603	1119	0251 981030	www.stadt-muenster.de/musikschule/startseite	Mo 10:00–22:00; Di 10:00–21:00; Mi 10:00–21:00; Do 10:00–22:00; Fr 10:00–20:00
+52				4574	1128
+57	Bootsverleih Overschmidt			4575	1145			Mo–Fr 12:00–19:00; Feiertag, Sa, So 10:00–19:00
+40	Hallenbad Mitte	Badestraße 8	Münster	4597	1163	0251 4841353	www.stadt-muenster.de/sportamt/baeder/hallenbad-mitte	Mo 10:00–22:00; Di, Do zu; Mi, Fr 6:30–22:00; Sa 10:00–17:00; So 8:00–16:00
+39	Sporthalle Gymnasium Paulinum			4598	1172
+66	Alter Fussgängertunnel			4629	1174
+44				4644	1192
+72	Evangelisch-Theologische Bibliothek			4613	1194	0251 8322511	www.uni-muenster.de/EvTheol/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+72	Wirtschaftswissenschaften			4618	1198			Mo–Fr 8:15–23:00; Sa–So 9:30–19:30
+72	Erziehungswissenschaft			4605	1200			Mo–Do 9:00–20:00; Fr 9:00–18:00; Sa 9:00–18:00
+30	Heilpraktikerin Joana Comino	Mühlenstraße 12-13	Münster	4587	1201	0251 92 26 68 50
+72	Rechtswissenschaften			4616	1205		www.jura.uni-muenster.de/de/fakultaet/bibliotheken/rws-i/	Mo–So 8:00–24:00
+33	Muscle Gym	Am Kanonengraben 3b	Münster	4556	1208
+44				4643	1208
+72	Universitäts- und Landesbibliothek	Krummer Timpen 3	Münster	4628	1209	0251 8324040	www.ulb.uni-muenster.de	Sa–So 10:00–18:00; Mo–Fr 8:00–22:00
+72	Kriminalwissenschaften			4609	1211			Mo–Fr 8:00–19:00; Sa 8:00–18:00
+35	Aikikai Münster	Katthagen 30	Münster	4648	1215		http://www.muenster.org/aikikai/index.html
+1	Heike Dykmann-Pühse	Aegidiistraße 32	Münster	4583	1216	0251 42259		Mo–Fr 9:00–12:00, Mo, Di, Do 14:00–16:30; Feiertag zu
+1	Dr. med. dent. N. Holtmann	Katthagen 31-32	Münster	4646	1217	0251 45742	www.praxis-holtmann.de	Mo 8:00–12:30, 13:30–18:00; Di 8:00–12:30, 13:30–19:00; Mi, Fr 8:00–13:00; Do 8:00–13:30, 14:30–17:00; Feiertag zu
+72	Diözesanbibliothek	Überwasserkirchplatz 2	Münster	4646	1222	0251 4956380	www.dioezesanbibliothek-muenster.de	Mo–Fr 10:00–18:00
+61	Pavillon	Hafenstraße 64	Münster	4606	1224	0251 2017642	pool-hall.de	Mo–Do 16:00–1:00; Fr 16:00–3:00; Sa 14:00–3:00; So 14:00–1:00
+72	Seminar für Alte Kirchengeschichte			4625	1225	0251 8322624	http://www.uni-muenster.de/FB2/altekg/
+1	Dr. Janine Pukkis	Moltkestraße 25	Münster	4554	1226	0251 523119	www.drpukkis.de	Mo–Fr 8:30–12:30, Mo–Di 14:30–19:00, Do 14:30–18:00
+79	Studio-Bühne	Domplatz 23		4627	1231
+1	Schulz	Aegidiistraße 14	Münster	4596	1231	0251 44155	www.praxis-schulz.de	Mo–Do 7:00–20:00; Fr 8:00–15:00
+75	Wichtrup			4596	1231
+72	Bibliothek des Instituts für Arabistik & Islamwissenschaft			4650	1232		www.uni-muenster.de/ArabistikIslam/Bibliothek/bibliothek.html	Mo–Do 10:00–16:00; Fr 10:00–14:00; Sa, So, Feiertag zu
+72	Philosophikum	Domplatz 23		4626	1232
+66	Geomuseum	Pferdegasse 3	Münster	4615	1234	0251 83 33900	www.uni-muenster.de/Geomuseum	Di–So 10:00–18:00; Feiertag zu
+66	Bibelmuseum	Pferdegasse 1	Münster	4612	1235	0251 83 22 580	www.uni-muenster.de/Bibelmuseum/	Di–So 10:00–18:00; 2. Fr im Monat 10:00–22:00; Mo zu
+77	Volkshochschule Münster	Aegidiistraße 70	Münster	4602	1235	0251 4924321	www.stadt-muenster.de/vhs/
+48	Gymnastikraum Aegidii-Ludgeri-Schule	Breite Gasse 2,3	Münster	4592	1236
+66	Archäologisches Museum			4620	1239	0251 83 245 88	www.uni-muenster.de/ArchaeologischesMuseum/	Di–So: 10–18Uhr, 2. Freitag im Monat 10–22 Uhr, Mo geschlossen
+45				4576	1241
+78	Westfälischer Kunstverein	Rothenburg 30	Münster	4608	1241	0251 46157	http://www.westfaelischer-kunstverein.de	Di–So 11:00–19:00
+44				4578	1242
+28	Praxis für Psychotherapie, Dipl.-Psych. Stefan Kunst	Schützenstraße 10	Münster	4573	1242	0251 20 15 03 2	praxis-kunst.de	Mo–Do 9:00–14:00
+66	LWL-Museum für Kunst und Kultur	Domplatz 10	Münster	4614	1244	0251 5907201	www.lwl.org/LWL/Kultur/LWL-Landesmuseum-Muenster/	Feiertag, Di–So 10:00–18:00; 2. Fr im Monat 10:00–24:00
+28	Psychologische GemeinschaftspraxisDipl.-Psych. Gabriele Engelmann und Dipl.-Psych. …	Rothenburg 35		4608	1253	0251 48166970	www.praxis-kerstin-schulte.de	Nach Vereinbarung
+27	Logopädische Praxis Büning & Bremer	Spiekerhof 6-8	Münster	4640	1257		bueningbremer.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
+12	Herr Dr. med. Andreas Lingenfelser	Königsstraße 60	Münster	4605	1259			Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–20:00; Fr 8:00–15:00
+1	Zahnärztinnen am Ludgerikreisel	Hammer Straße 2	Münster	4551	1261	0251 5255 10	www.xn--zahnrztinnen-mnster-jwb82c.de	Mo 8:00–16:00; Di–Mi 8:00–18:00; Do–Fr 8:00–13:00
+1	Prof. Dr. Happe und Kollegen			4570	1261	0251 45057	www.dr-happe.de	Mo–Fr 8:00–13:00, 14:00–18:00
+7	Dr. med. Alexander Bernhardt - HNO im Zentrum	Bergstraße 10	Münster	4649	1261	0251 57327	www.hno-bernhardt.de	Mo, Di, Do 8:00–12:00, Mo, Di 14:00–17:00, Do 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+11,10	Privatpraxis Dr. med. Heiner Stuckenborg Kardiologe & Internist	Bergstraße 10	Münster	4650	1262	025140955	www.kardiologe-muenster.de	Mo–Di, Do 7:30–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+66	Picassomuseum	Picassoplatz 1	Münster	4602	1264	0251 4144710	www.kunstmuseum-picasso-muenster.de	Di–So 10:00–18:00; Feiertag 10:00–18:00
+79	Boulevard Münster	Königsstraße 12-14	Münster	4594	1265	0251 4140400	www.boulevard-muenster.de
+5	Hautarztpraxis im Kiepenkerlviertel			4649	1265	0251 57985	www.hautarzt-in-muenster.de	Termine nach Vereinbarung
+27	Logolina - Praxis für Logopädie			4595	1272	0251 37991421	logolina.de	Mo–Fr 8:00–19:00, Sa 9:00–14:00
+3	Frauenärzte am Prinzipalmarkt	Prinzipalmarkt 20	Münster	4613	1273	0251 43233	www.frauenaerzteamprinzipalmarkt.de	Mo, Di, Do 8:00–19:00; Mi 8:00–14:00, Fr 8:00–14:00; Sa nach Vereinbarung
+23	Praxis für Akupunktur und Traditionelle Chinesische Medizin			4614	1273	0251 871480	www.tcm-kelker.de	Mo, Di, Do 8:30–19:00; Fr 8:30–14:00
+1	Dr. Saulin Vitali	Ludgeristraße 55	Münster	4575	1274	025155357	www.zahnarzt-saulin.de	Nach Vereinbarung
+16	Dr. med. Katrin Frese			4593	1276	0251 91979198
+28,16	Praxis für Psychotherapie Dipl.-Psych. Timo Leisegang	Prinzipalmarkt 30/31	Münster	4621	1277	0251 518709	www.psychotherapie-leisegang.de	Mo–Fr 9:00–20:00
+1	Gemeinschaftspraxis Dr. Durynek & Dr. Stake	Prinzipalmarkt 13/14		4613	1279	0251 40044	www.durynek-stake.de	Mo–Do 8:30–13:00, 14:00–17:30; Fr 8:30–13:30
+6	Augen-Zentrum Nordwest	Ludgeristraße 9	Münster	4601	1281	0251 57711	www.augen-zentrum-nordwest.de/standorte/augenpraxis-muenster/	Mo, Mi, Do 8:00–12:00, Di, Fr 8:00–13:00, Mo 15:00–17:30, Do 14:00–16:30
+6	Augenarztpraxis Grintzalis	Prinzipalmarkt 11	Münster	4614	1281	0251 44719	www.augenarzt-prinzipalmarkt.de	Mo–Di, Do 8:00–12:30, 13:45–16:30; Mi, Fr 8:00–12:30
+66	Historisches Rathaus Münster	Prinzipalmarkt 10	Münster	4616	1282	0251 492 2724	www.stadt-muenster.de/tourismus/sehenswertes/altstadt/rathaus-stadtweinhaus	Di–Fr 10:00–17:00; Sa, So, Feiertag 10:00–16:00; Mo zu
+23	Ärztehaus			4591	1284			Mo–Fr 8:00–19:30; Sa 9:00–19:30
+1	Dr. A. Wilmer			4633	1284
+6	Augenärzte Klosterstraße	Klosterstraße 53		4574	1287	0251414810	www.augenaerzte-muenster.de	Mo–Do 8:00–12:00, 14:00–16:00; Fr 8:00–13:00
+66	Internationales Kinderspielzeugmuseum Münster	Verspoel 7	Münster	4578	1288	0251666377
+20	Aristra – Dr. Ho	Harsewinkelgasse 19	Münster	4588	1288	0251 92871533	aristra.de/standorte/mrt-muenster/	Mo, Mi, Do 8:00–21:30; Di 7:30–21:30; Fr 8:00–16:00; Sa nach Vereinbarung
+5	Hautarztpraxis Salzstraße			4623	1292	0251 4904911	www.hautarztpraxis-salzstrasse.de	Mo 9:00–12:30, 13:00–17:30, 18:00–19:00; Di 8:30–18:00; Mi, Fr 9:00–14:00; Do 9:00–16:30, 17:00–19:00
+1	Brixius, Korkmaz, Lenz	Alter Fischmarkt	Münster	4637	1293
+3	MVZ Gynäkologie & Hormonzentrum			4625	1293			Mo, Di, Do 8:00–17:00; Mi 8:00–13:00; Fr 8:00–14:00
+1	Ulrich Staschel	Windthorststraße 48		4590	1295	0251 58416	www.zahnarzt-uli-staschel.de	Mo, Di 8:00–14:00; Mi 8:00–13:00; Do 0:00–18:00; Fr 8:00–13:00; Sa, So zu
+14	Schwerpunktpraxis Diabetologie Münster	Loerstraße 27	Münster	4592	1295	0251 5105353	www.diabetes-schwerpunkt-muenster.de	Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi 8:00–14:00; Fr 8:00–13:00; So, Feiertag zu
+79	Theater Münster	Neubrückenstraße 63	Münster	4648	1296	0251 5909205	www.theater-muenster.com
+19,8	Praxis für Orthopädie- und Unfallchirugie Dr. Mittmann	Schorlemerstraße 16	Münster	4561	1296	0251 9816750	www.ortho-ms.de
+1	Implantatzentrum Münster Dr. Reinhardt, Dr. Janzen, Dr. Broschk Fachzahnärzte für …	Schorlemerstraße 16	Münster	4562	1298	025155155	www.implantatzentrum.de	Mo 8:00–18:00; Di 8:00–17:30; Mi 8:00–14:00; Do 9:00–19:00; Fr 8:00–13:00
+72	Bibliothek im Haus der Niederlande			4632	1299			Mo–Fr 9:00–18:00
+13	Leber-Magen-Darm	Windthorststraße 31	Münster	4580	1299
+1	Loebel			4624	1302	0251 54373		Mo, Di 8:30–12:00, 13:30–17:30; Mi 8:30–14:00; Do 8:30–12:00, 14:00–18:30; Fr 8:30–12:00, 13:00–16:00; Sa, So, Feiertag zu
+8	Dr. med. Christian Baumgart	Windthorststraße 32		4582	1303			Mo–Do 8:00–12:00, Mi, Fr 8:00–13:00, Mo, Di, Do 15:00–17:00
+28	Psychotherapie Thiäner			4584	1304		www.psychotherapie-thiaener.de
+33	Kieser Training	Schorlemerstraße 26	Münster	4563	1304	02514829943	www.kieser-training.de/studios/muenster	Mo–Fr 7:00–21:00; Feiertag, Sa, So 9:00–16:00
+22	Raphaelsklinik			4591	1305	0251 5007 0	www.raphaelsklinik.de
+28	R. M. Kühnel	Bült 1	Münster	4644	1305
+1	Zahnarzt Dirk Hüttenbrink	Schorlemerstraße 26	Münster	4562	1306	0251 521075	http://www.zahnarzt-huettenbrink.de	Mo, Do 8:30–13:00, 14:30–18:00; Di 9:30–14:00, 15:30–19:00; Mi 8:30–13:00; Fr 7:30–14:00
+20	Radiologie Salzstraße	Salzstraße 9	Münster	4623	1306	0251 144765 0	radiologie-salzstrasse.de	Mo–Fr 7:00–19:00
+72	Stadtbücherei	Alter Steinweg 11	Münster	4629	1309	0251 4924242	www.stadt-muenster.de/buecherei/	Mo–Fr 10:00–18:00; Sa 10:00–17:00; So, Feiertag zu
+20	Radiologie Münster			4553	1313			Mo–Fr 7:00–19:00
+16,28	Psychotherapeutische Praxis			4614	1321	0251 13105892		Nach Vereinbarung
+16	Beratung im Zentrum			4614	1321	0251 93295256		Nach Vereinbarung
+2	Kieferorthopäden Dörr-Neudeck und Krysewski			4572	1322			Mo–Fr nach Vereinbarung
+28	Psychotherapeutische Praxis Dipl.-Psych. Margot Beckershoff	Mauritzstraße 8		4628	1323	0251 13302839
+23	Praxis Dr. med. Wolf Raub	Salzstraße 22	Münster	4613	1323	0251 43394	www.dr-raub.de	Mo–Fr 8:00–12:30, Mo, Di 14:30–18:00, Do 15:00–18:00
+8	Orthopädie Salzstraße			4614	1323	0251 531005	www.ortho-salzstrasse.de	Mo–Fr 9:00–13:00, Mo, Di, Do 14:00–17:00, Mi 14:00–16:00
+31	Tolija Thaimassage			4628	1324		www.solija-thaimassage.de
+0,28	Praxis Thomas Backhaus	Windthorststraße 16	Münster	4574	1324	0251 46881	www.med-backhaus.de	Mo, Di, Do, Fr 8:00–11:00, 15:00–17:00; Mi 9:00–12:00; Sa, So, Feiertag zu
+28,16	Praxisgemeinschaft für Kinder & Jugendlichen Psychologie			4570	1327
+28	Praxis für Psychosomatik und Psychotherapie			4570	1327			Nur nach Vereinbarung
+70	TeamEscape	Von-Vincke-Straße 4	Münster	4589	1328
+66	Stadtmuseum	Salzstraße 28	Münster	4608	1331	0251 4924503	www.stadt-muenster.de/museum/aktuelles	Di–Fr 10:00–18:00; Sa, So, Feiertag 11:00–18:00; Mo zu
+31	Hong Yun	Windthorststraße 8		4572	1332	015560 718643	www.chinamassagemuenster.de	Mo–Sa 9:30–21:00; So, Feiertag zu
+75	Salsomania	Mauritzstraße 30	Münster	4621	1332			Mo 17:30–21:30; Di 16:30–21:30; Mi 11:00–12:00, 16:15–20:30; Do 18:00–22:00; Fr 16:30–20:30; So 17:00–20:00
+78	CUBA			4576	1332		cuba-muenster.de
+76	Artcuisine			4593	1339	0251 869195	www.artcuisine.eu	Mi 10:00–18:00; Do, Fr 14:00–18:00; Sa, So 10:00–16:00
+79	GOP Varieté-Theater	Bahnhofstraße 20	Münster	4575	1341	0251 490 9090	www.variete.de/muenster
+1	Longerich & Partner	Von-Vincke-Straße 5-7	Münster	4594	1341	0251 45722		Mo, Di, Do 8:00–17:00; Mi 8:00–13:00; Fr 8:00–16:00
+31	Sunset Massage			4583	1350			Mo–Fr 10:00–19:00; Sa 10:00–18:00
+2	Kieferorthopädie Humborg	Friedrichstraße 5	Münster	4608	1363
+31	Shu-Yi Massage			4620	1370	0251 2870961		Mo–Sa 9:30–22:00; So 9:30–21:00
+0	Hausarztzentrum Münster			4590	1378	0251 43018	www.integrative-medizin.de	Mo 8:00–13:00, 14:00–19:00; Di, Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00; Mi 7:00–13:00
+8,19	OCP Praxis Münster	Schaumburgstraße 1	Münster	4590	1378		www.ocp-muenster.de	Mo–Fr 8:30–12:00, 13:00–17:00
+44				4561	1378
+33	McFit	Wolbecker Straße 16a	Münster	4583	1379	0251 6189288	www.mcfit.com/de/fitnessstudios/studiosuche/studiodetails/studio/muenster/	Immer offen
+0	Praxis Piusallee	Piusallee 30	Münster	4643	1381		www.praxis-piusallee.de	Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di 14:30–17:00, Do 16:00–19:00
+3	Gynäkologie Hansaviertel			4586	1384	0251 665557	www.gyn-hansaviertel.de	Mo 7:30–12:30, 14:00–18:00; Di 8:00–13:00, 14:00–16:00; Mi 9:00–12:00; Do 8:00–12:30, 13:00–15:30; Fr 8:00–13:00
+24	Dreiraum	Schillerstraße 31a	Münster	4574	1391	0251 32246655	dreiraummuenster.de
+24	Niels Hupe			4590	1396
+44				4581	1404
+73	La Musica	Sauerländer Weg 30a	Münster	4595	1408	0251 5389123
+79	Der Kleine Bühnenboden	Schillerstraße 48a	Münster	4557	1411	0251 661759	derkleinebuehnenboden.de
+22	LWL-Tagesklinik für Psychotherapie	Zumsandestraße 1	Münster	4614	1412	0251 91555 2760
+33	Proactive EMS Sport			4615	1414	0251 39486252	proactive-ems.de/studios/munster-mauritz/	Mo–Fr 8:30–21:00; Sa 8:30–16:00
+44				4595	1414
+3	Dr. med. Miriam Tender			4568	1416	0251 64680	www.praxis-tender.de	Mo 8:00–12:30, 13:30–16:30; Di 8:00–13:00, 14:00–17:00; Mi 8:00–13:00; Do 9:00–12:00, 16:00–20:00; Fr 9:00–13:00
+73	Kreativhaus	Diepenbrockstraße 28	Münster	4588	1417		www.kreativ-haus.de
+38,35	Shudokan-Ryu Karate-Do	Sternstraße 17	Münster	4585	1417	0251 6743630	shudokan.de
+44				4640	1419
+1	Jürgen Karsch	Warendorfer Straße 39	Münster	4620	1419	0251 36622	www.praxis-karsch.de	Mo, Di, Do, Fr 8:00–18:00; Mi 8:00–14:00
+0	Hausarztpraxis an der Wolbecker			4569	1422	0251 64748	hausarztpraxis-wolbecker.de	Mo–Do 7:45–13:00, 15:00–18:00; Mi, Fr 7:45–13:00
+74	Hansa Kapelle			4563	1424	0251 41938638	www.jesusfreaksmuenster.de
+1	Dr. Sabine Eberhardt-Maßmann	Wolbecker Straße 66	Münster	4564	1427	025165200	www.xn--zahnrztin-eberhardt-massmann-8mc.de	Mo 8:30–13:30, 15:00–19:00; Di–Fr 8:00–14:30
+80	Cinema & Kurbelkiste	Warendorfer Straße 45	Münster	4620	1427		http://www.cinema-muenster.de
+31	Leelawadee Thaimassage	Wolbecker Straße 66	Münster	4564	1427	0251 1331061	www.massage-land.de
+31	Inge Scholz	Staufenstraße 8		4646	1428
+24	Praxis für Physiotherapie Dorothée Teerstegge Susanne Plake	Warendorfer Straße 53	Münster	4621	1432	0251 379393	www.physiotherapie-terstegge-plake.de
+7	HNO im Hansaviertel			4563	1436	0251 66 48 66	www.hno-im-hansaviertel.de	Mo–Mi 8:00–13:00, 14:00–17:30; Do 8:00–13:00, 14:00–19:00; Fr 8:00–15:30
+45				4566	1442
+44				4567	1444
+44				4551	1445
+31	Wohlfühlort Münster	Warendorfer Straße 38	Münster	4622	1446	0251 38333656	wohlfuehl-ort.de	Mo, Di, Do, Fr 10:00–18:00; Mi 14:00–18:00; Sa, So 11:00–17:00
+36				4555	1447
+45				4597	1451
+39	Sporthalle	Kaiser-Wilhelm-Ring 1		4641	1455
+72	Bücherei am Hansaplatz	Wolbecker Straße 97	Münster	4557	1456		www.stadt-muenster.de/buecherei/startseite.html	Mo–Fr 15:00–18:00
+44				4638	1457
+10	Dr. med. Viktor Egen			4632	1457			Mo 6:30–10:30, 15:00–17:00; Di 6:30–10:30; Mi 6:30–10:30; Do 6:30–10:30, 15:00–17:00
+44				4623	1462
+33	Fitbox	Warendorfer Straße 60	Münster	4634	1467		fitbox.de/de/studios/fitbox-muenster-mauritzviertel	Mo–Fr 10:00–18:00; Sa 10:00–15:00; Mo–Sa Jederzeit nach individueller Vereinbarung
+5	Dermatologie Münster: Dres. Brinkmann & Fleischhauer	Hohenzollernring 10-12	Münster	4564	1467	0251 871580 80	dermatologie.ms	Mo–Do 8:30–13:00; Mi, Fr 8:30–14:00
+4	MVZ MediaVita	Hohenzollernring 57	Münster	4593	1469	0251 20557	www.kinderaerzte-im-netz.de/aerzte/munster/vosschulte/startseite.html
+23	Hohenzollernklinik	Hohenzollernring 57	Münster	4593	1470	0251 3789 0	www.hohenzollern-klinik.de
+5	Hautarztpraxis am Hohenzollernring	Hohenzollernring 59	Münster	4599	1470	0251 30254	www.hautarztpraxis-muenster.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+23	Facharztzentrum am Hohenzollernring	Hohenzollernring 59	Münster	4598	1471
+15,16	Dr. med. Christine Annen, Klaus Bade, Andreas Holling			4618	1472	0251 30366		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–14:00; Fr 8:00–15:00
+1	Zahnarztpraxis Dr. Frank Gerner			4609	1473			Mo, Do 8:00–13:00, 14:30–18:30; Di 8:00–13:00, 14:30–18:00; Mi, Fr 8:00–13:00
+7	HNO-Zentrum Münsterland	Warendorfer Straße 97	Münster	4642	1474	0251 3900450	www.hno-zentrum-muensterland.de
+24	Damm	Wolbecker Straße 100		4551	1475
+1	Gemeinschaftspraxis Dres. Engelke, Büchter und Immenkamp	Hohenzollernring 56	Münster	4593	1478	0251 662218	www.implantologie-engelke-buechter.de	Mo–Di, Do 8:00–19:00; Mi 8:00–18:00; Fr 8:00–13:00
+73	Antoine Morales	Hohenzollernring 62	Münster	4602	1479		antoine-morales-geige.de
+6	Augenärzte am Sankt Franziskus-Hospital			4620	1479	0251 9352711	www.augen-franziskus.de	Mo–Di, Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–15:00
+86	K.O.T.	Sankt-Mauritz-Freiheit 12	Münster	4624	1485		www.kot-mauritz.com
+45				4568	1486
+23	Franziskuscarré			4608	1493		www.sfh-muenster.de/fachbereiche-kompetenzen/praxen-mvz/franziskuscarre
+87	Die Linse e.V.	Warendorfer Straße 82	Münster	4643	1493	0251 39583159	www.dielinse.de
+33	ems-Punkt			4645	1500	0251 23779494	www.ems-punkt.de	Mo, Mi 8:00–13:00, 15:00–19:00; Di 8:00–13:00, 15:00–20:00; Do–Fr 8:00–13:00, 15:00–18:00; Sa 10:00–14:00
+22	Sankt Franziskus-Hospital			4613	1506	0251 9350	www.sfh-muenster.de
+31	Lampang Traditional Thai Massage			4550	1507
+24	aqua vitalis	Andreas-Hofer-Straße 72-76	Münster	4600	1536	0251 1323100	www.aqua-vitalis.de	Mo–Do 8:00–20:00; Fr 8:00–19:00; Sa 9:00–17:00; So 9:30–17:00
+46				4571	1558
+45				4605	1588
+50				4579	1589
+39	Sporthalle Münster-Ost	Manfred-von-Richthofen-Straße 60		4581	1589
+44				4603	1593
+38,39	SC Münster 08	Mauritz-Lindenweg 97	Münster	4602	1595		www.scmuenster08.de
+46				4608	1596
+35	Shotokan Karate-Dojo Münster			4600	1598		karate-muenster.de
+40	Hallenbad Ost	Mauritz-Lindenweg 101	Münster	4589	1598		www.stadt-muenster.de/sportamt/baeder/hallenbad-ost.html	Mo zu; Di 6:30–22:00; Mi zu; Do 6:30–22:00; Fr 10:00–22:00; Sa 10:00–17:00; So 9:00–16:00
+86	Stadtteilhaus Johannes-Busch-Haus	Merschkamp 23	Münster	4582	1656	0251 3111749	www.cvjmmuenster.de/johannes-busch-haus.html
+39	Johannes-Busch-Haus	Merschkamp 24	Münster	4585	1661
+31	Djai Dii Thai Massage	Im Drostebusch 27a	Münster	4565	1751	0251 2024419	www.djaidii-thaimassage.de	Mo–Fr 10:00–18:00; Sa 10:00–15:00
+0	Dr. med. Lida Priess	Mondstraße 132	Münster	4586	1760	0251 314734	www.praxis-lida-priess.de	Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+23	Praxis Dr. Ziegler und Kollegen			4572	1765	0251 31061	kinderaerzte-ziegler.de	Mo–Fr 8:00–12:30; Mo, Di, Do 14:00–17:30
+23	Ärtztehaus Mondstraße			4563	1773	0251 1332290	www.aerztehaus-mondstrasse.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+29	Podologische Praxis Claudia Webers			4588	1782	0251 97432696	http://www.podologe-muenster.de	Mo–Do 8:00–17:30; Fr 9:00–13:00
+44				4638	1783
+39	TC St. Mauritz			4637	1849		www.tcmauritz.de
+41	Eintracht Münster			4636	1858
+56	Reitclub St. Mauritz e.V.	Pleistermühlenweg 144	Münster	4614	1902	0251315181	www.reitclub-st-mauritz.de
+54	Pleister Mühle			4638	2011	0251 136760	www.pleistermuehle.de/freizeitangebote/	Mo–So 11:00–19:00
+57	Kanustation Pleister Mühle	Pleistermühlenweg 196	Münster	4638	2020		www.kanuverleih-pleistermuehle.de
+24	David Friesen	Alter Münsterweg 38a	Warendorf	4634	4035	02582 3892422	www.davidfriesen.de
+46				4618	4559
+38,57	Surfclub Warendorf	Neuwarendorf 22b	Warendorf	4627	4560		www.scwaf.de
+33	4you Fitness	August-Wessing-Damm 82	Warendorf	4555	4745			Mo, Mi, Fr 7:55–21:30; Di, Do 7:55–12:00, 15:30–21:30; Sa 13:00–18:00; So 10:00–15:00
+1	Dr. Kluck	Sassenberger Straße 9	Warendorf	4554	4950	02581 63590	http://www.zahnarztpraxis-kluck.de
+56	Nordrhein-Westfälisches Landgestüt			4566	4966		www.landgestuet.nrw.de
+56	Reit- und Fahrverein Roxel e.V.			4652	91
+45				4696	605
+44				4695	608
+1	Zahnarztpraxis Dr. Ralph-Steffen Kirchner			4734	639		http://www.zahnarztkirchner.de	Mo–Fr 8:00–12:00, Mo 14:00–17:00, Di, Do 14:00–18:00, Fr 14:00–16:00
+7	HNO-Arzt Enver Camuz			4731	640	025142007		Mo, Di, Do, Fr 8:00–18:00; Mi 8:00–14:00
+34,33	Soul Yoga	Rüschhausweg 186	Münster	4748	641	0251 39581275	www.soulyoga-ms.de
+72	Stadtteilbücherei Gievenbeck-Auenviertel	Dieckmannstraße 127	Münster	4661	658		www.stadt-muenster.de/buecherei/buechereien-in-gievenbeck#c41492	Mo–Fr 10:00–13:30, 14:00–18:00
+39	Sporthalle Mosaik-Schule	Dieckmannstraße 129	Münster	4658	666
+45				4656	669
+0	Hausärztinpraxis Grünastel	Toppheideweg 9	Münster	4748	705			Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00, Di 16:00–19:00
+39	Sportanlage Arnheimweg	Arnheimweg 40	Münster	4654	729
+46				4650	733
+44				4655	738
+78	Keramik- und Holzwerkstatt	Arnheimweg 42a	Münster	4653	739
+4	Bonenkamp Scheppoka	Arnheimweg 9	Münster	4669	789	0251 8712010	bonenkamp-scheppokat.de	Mo, Di, Do 8:30–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+72	Bücherei St. Michael	Enschedeweg 4	Münster	4678	794			Mo, Di 9:00–12:00; Mi–Fr 16:00–18:00; So 10:00–13:00
+39	1. FC Gievenbeck 1949 e.V.	Gievenbecker Weg 200	Münster	4730	814		www.1fcg.de	Mo 10:00–13:00; Mi 14:00–17:30; Do 14:00–16:00; Fr 13:00–15:30
+45				4680	821
+44				4676	821
+42	TSC Münster Gievenbeck e.V.		Münster	4710	823
+46			Münster	4720	827
+1	Dr. Ordelheide			4650	830	0251 861842	www.dr-ordelheide.de	Mo, Di 8:00–19:00; Mi, Fr 8:00–18:00; Do 8:00–20:00
+45			Münster	4719	832
+44				4738	928
+86	KREAKTIV Münster e.V.	Corrensstraße 25	Münster	4684	946		www.kreaktiv-muenster.de
+72	Bereichsbibliothek FHZ			4684	950		www.fh-muenster.de/bibliothek/bbfhz/index.php	Mo–Fr 8:00–21:00; Sa 9:00–16:00
+72	Bibliothek Geographie			4694	956			Feb–März, Aug–Sep Mo–Do 9:00–17:00; Feb–März, Aug–Sep Fr 9:00–13:00
+33	Sportzentrum / Campus Gym	Horstmarer Landweg 86b	Münster	4725	968	0251 8338390		8:00–22:00
+39	Ballsporthalle	Horstmarer Landweg 68b	Münster	4725	979
+46				4735	988
+72	Sportwissenschaft			4714	990			Mo–Do 10:00–16:00; Fr 10:00–14:00
+72	Sportbibliothek	Horstmarer Landweg 62	Münster	4715	990	0251 8332346	uni-muenster.de/Sportwissenschaft/bibliothek/	Mo–Do 10:00–16:00; Fr 10:00–14:00
+39	Universitätssportanlage			4721	992
+39	Sportgeräteausgabe	Horstmarer Landweg 62c	Münster	4728	992
+49,35,48,46	Universitätssporthalle	Horstmarer Landweg 51	Münster	4704	994
+72	Zweigbibliothek Chemie			4675	1001		www.uni-muenster.de/Chemie.bib005/index.shtml	Mo–Do 8:00–19:45; Fr 8:00–17:00
+48	Leichtathletikhalle	Horstmarer Landweg 45	Münster	4700	1005
+72	Universitäts- und Landesbibliothek			4730	1020
+72	Bibliothek für Architektur, Design und Kunst			4746	1025			Mo–Fr 8:30–20:00; Sa 10:00–16:00
+72	Bibliothek Mathematik			4658	1027			Mo–Fr 9:00–19:00
+44				4658	1037
+38	1. Triathlonverein Finish Münster 1985	Wilhelmstraße 60	Münster	4686	1060		http://www.trifinish.de
+1	Novacura Zahnärzte	Steinfurter Straße 100	Münster	4740	1063	0251 932100 0	www.novacura-zahnaerzte.de	Mo–Fr 7:30–20:00; Sa 8:30–14:00; So, Feiertag zu
+17	Urologen am Ring	Steinfurter Straße 100		4740	1063	0251 200710 0	www.die-urologen-am-ring.de	Mo–Fr 8:00–13:00, 14:00–19:00; Sa, So, Feiertag zu
+46	Steinfurter Straße Studierendenwerk			4725	1064
+23	Ärztehaus	Steinfurter Straße 100	Münster	4740	1065
+19	Praxis Dr. Gerhard Marx	Steinfurter Straße 100	Münster	4740	1066	0251 92450900	www.praxis-marx-muenster.com	Mo–Sa nach Vereinbarung; So, Feiertag zu
+24	PHYSIO LÖTTKER			4682	1074
+24	physiopunkt.			4728	1096	0251 1443737	www.physiopunkt-sauerbrey.de	Mo, Di, Do 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00
+33	Heinz Training	Steinfurter Straße 60b	Münster	4719	1097		heinztraining.de
+1	Oralchirurgie Gehrke	Steinfurter Straße 56	Münster	4716	1101	0251 27 05 77 66	www.ocgehrke.de	Mo–Di 8:00–17:00; Mi 8:00–13:30; Do 8:00–17:00; Fr 8:00–13:30; Feiertag zu
+36				4662	1102
+33	beneFit Münster York-Center	York-Ring 20		4736	1103	0251 97304382	www.benefit-fitness.de/studio/muenster-york-center/	Mo–Fr 7:00–23:00; Sa–So 8:00–20:00
+7	HNO Gemeinschaftspraxis im Vitalcenter			4721	1104		www.pp-hno.de
+16	Dr. Dirksen & Franke			4720	1104
+8	Ärzte für Orthopädie M. Ruprecht, B. Niemann			4720	1104
+24	Gaby Montag			4720	1104		www.gaby-montag.de
+37	West Sauna			4676	1113	0251 293333	www.west-sauna.de
+1	Zahnarztpraxis Ruhwinkel & Ruhwinkel			4740	1113	0251 2705400	www.zahnarztpraxis-ruhwinkel.de	Mo–Mi 8:00–18:00; Do 8:00–19:00; Fr 8:00–15:00
+1,2	MKG Plus - Zentrum für Kiefer- und Zahnmedizin	Gasselstiege 24		4718	1114	0251 93264059	mkgplus.de	Mo 8:00–13:30, 14:30–19:00; Di, Do 8:00–13:30, 14:30–17:00; Mi 8:00–11:30; Fr 8:00–13:30, 14:30–17:30; Sa, So, Feiertag zu
+52				4711	1136
+33	pure studios	Steinfurter Straße 9		4681	1136		www.purestudios-ms.de
+0,25	Gemeinschaftspraxis im Kreuzviertel - Dr. Jürgen Diehle & Maika Stranghöner	Altumstraße 15	Münster	4703	1139		www.praxis-kreuzviertel.de	Mo 15:00–18:00, Di 17:00–19:00, Do 15:30–18:00, Fr 8:30–13:00, Mo–Do 8:00–12:00
+80	Schloßtheater	Melchersstraße 81	Münster	4712	1141	051 98712333	www.cineplex.de/muenster/schlosstheater-muenster/infos-und-preise	Mo–Mi 15:00–21:15; Do, Fr 15:00–23:15; Sa 12:15–23:15; So 10:15–21:15
+44				4750	1155			Mo–Fr 14:00–21:00, Mo–Fr 14:00–Dämmerung; Schulferien Mo–Fr 9:00–21:00, Schulferien Mo–Fr 9:00–Dämmerung; Sa 9:00–18:00; Feiertag So zu
+44				4713	1159
+44				4727	1162
+4	Albers-Bremer	Melchersstraße 54	Münster	4717	1171			Sprechstunden nach Vereinbarung
+1	Roßnick			4681	1174	0251 22275	www.xn--zahn-arzt-mnster-tzb.de
+19	Praxis für funktionelle und ästhetische Nasenchirurgie Ulrich Möckel			4700	1176
+33,34	Pilates du Pin			4663	1182		pilates-du-pin.de
+7	Praxis Ulrich Möckel			4684	1195			Nach Vereinbarung
+44				4736	1198
+45				4733	1200
+44				4692	1203
+10	Gesund im Kreuzviertel	Gertrudenstraße 29	Münster	4709	1204	0251 53096910	dr-schriek.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–13:00; Fr 8:00–13:00
+45				4691	1212
+1	Michael Wefelmeier	Rosenplatz 10	Münster	4651	1216	0251 42859		Nach Vereinbarung
+0	Hausarztpraxis Willenborg Schäper	Raesfeldstraße 15	Münster	4709	1217	0251 9225150	willenborg-schaeper.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+2	Kieferorthopädie Kreuzviertel	Raesfeldstraße 15	Münster	4709	1217		www.kfo-kreuzviertel.de	Mo, Do 8:30–12:00, 13:30–17:30; Di 8:30–12:00; Mi, Fr 8:00–12:00
+23	Dalmis und Stöckmann	Nordstraße 22	Münster	4700	1224		hausarzt-in-muenster.de	Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–19:00
+23	Gemeinschaftspraxis Am Kreuztor	Am Kreuztor 6	Münster	4684	1229		www.praxis-am-kreuztor.de	Mo, Di, Do 8:00–13:00, 15:30–18:00; Mi, Fr 8:00–13:00
+5	Hautarztpraxis am Buddenturm	Rudolf-von-Langen-Straße 55	Münster	4679	1233	0251 925263		Mo, Di, Do, Fr 8:00–12:00, Mi 8:00–10:00, Mo, Di, Do 14:00–18:00
+32,3	Hebammenpraxis Münster			4720	1250		http://www.hebammenpraxis-muenster.de
+15,16	Dr. med. Markus Diedrich, Anja Diedrich, Ralf Kuphal	Wichernstraße 22		4730	1254	0251 524004		Mo–Do 8:00–12:00, Di 14:00–17:00, Fr 8:00–14:00, Mo, Do 15:00–18:00
+24	Praxis für Physiotherapie Sabine Beermann			4661	1262	0251 39630016	www.physio-muenster.de	Behandlungszeiten–Vereinbarung
+28	Christoph-Dornier-Klinik GmbH	Tibusstraße 7-11	Münster	4659	1262	0251 4810 0	www.christoph-dornier-klinik.de
+75	Heidi Sievert Ballettschule			4660	1262	0251 4829200	www.ballettschule-heidi-sievert.de
+86	Bonni Jugendtreff	An der Apostelkirche 5	Münster	4651	1274	0251 45385	bonni-muenster.de	Mo–Do 15:00–20:00
+6	Praxis Dr. Rademacher	Tibusplatz 5	Münster	4656	1275	0251 55665	www.augenarzt-muensterland.de	Mo, Di, Do 8:00–12:30, 14:00–17:30; Mi 8:00–12:30; Fr 8:00–13:00
+8	Orthopädische Privatpraxis Dr. Med. Hannes Müller-Ehrenberg			4655	1275	0251 6203756	www.triggerpunktzentrum.de	Mo, Di, Do 8:00–13:00, 14:30–17:00; Mi, Fr 8:00–13:00; Feiertag zu; nach Vereinbarung, appointment_only
+0	Allgemeinmedizin Gerd Mecklenburg	Tibusplatz 5	Münster	4656	1276	0251 42316	www.allgemeinmedizin-in-muenster.de	Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–13:00
+24,25	Dörthe Pferdekamp - Praxis für Physiotherapie & Osteopathie	Maximilianstraße 56		4703	1279	0251 2841488	www.physiotherapie-pferdekamp.de
+73	Musikschule SaitenKlang	Kerßenbrockstraße 12		4730	1281
+28	Psychotherapeutische Praxisgemeinschaft	Neubrückenstraße 60		4658	1297
+72	Katholische Öffentliche Bücherei St. Martini	Martinikirchhof 13	Münster	4657	1300			So 11:30–12:30
+28	Dipl.-Psych. Silke Anicker	Maximilianstraße 15a	Münster	4696	1316	0251 93396194	s-anicker.de
+1	Gemeinschaftspraxis Abeler	Kanalstraße 38	Münster	4705	1317	0251 2303545	zahnimplantologie-muenster.de	Mo–Fr 8:00–13:00, 14:00–17:00
+24,25	Körpergeist, Praxis für Physiotherapie	Kanalstraße 38	Münster	4706	1317	0251 3847939	koerpergeist-ms.de
+39	Turngemeinde Münster von 1862	Lotharingerstraße 17	Münster	4659	1320		tg-muenster.de
+44				4687	1343
+72	Landesarchiv Nordrhein-Westfalen, Abteilung Westfalen	Bohlweg 2	Münster	4653	1349		www.archive.nrw.de/landesarchiv-nrw/abteilung-westfalen-muenster	Mo–Di 8:30–16:30; Mi–Do 8:30–18:00; Fr 8:30–13:00
+44				4678	1355
+1	Baumheuer	Gartenstraße 81a		4719	1356	0251 89393	www.zahnarzt-baumheuer.de	Mo, Do 8:00–12:30, 14:00–17:00; Di 8:00–12:30, 14:00–20:00; Mi, Fr 8:00–13:00
+79	Pumpenhaus	Gartenstraße 123	Münster	4733	1361	0251 201380	www.pumpenhaus.de
+1	Witteler	Piusallee 27	Münster	4651	1379	0251 44558	www.dr-witteler.de	Mo, Di, Do, Fr 8:00–13:00, 14:00–18:00; Mi 9:30–13:00, 14:00–18:00; Sa, So, Feiertag zu
+1	Le Midi			4675	1425
+23	Dr. med. Thomas Duda	Bohlweg 59	Münster	4678	1441	0251 230 38 11	www.doc-duda.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 9:00–13:00
+66	Villa ten Hompel	Kaiser-Wilhelm-Ring 28a	Münster	4663	1466		www.stadt-muenster.de/villa-ten-hompel/	Mo, Mi, Do 18:00–21:00; Sa, So 14:00–17:00
+32	Geburtshaus in Münster	Ostmarkstraße 9	Münster	4682	1467	0251 760 26 285	www.geburtshaus-in-muenster.com
+45				4698	1527
+1	Zahnarzt Dr. Stephan Althaus	Konradstraße 11	Münster	4695	1533	0251 231410	www.dr-althaus-muenster.de	Mo 8:00–12:00, 14:30–17:30; Di 8:00–12:00, 14:30–17:30; Mi 8:00–12:00; Do 8:00–12:00, 14:30–17:30; Fr 8:00–12:00
+44				4729	1543
+27	Praxis für Logopädie	Warendorfer Straße 154	Münster	4667	1562			Mo–Fr 8:00–18:00
+1	Dr. André Büchter	Schifffahrter Damm 30	Münster	4689	1563	0251 235593	www.dr-buechter.de	Mo–Fr 8:15–12:00, Mo, Di, Do 14:15–18:00
+5	Wehrmann			4675	1566			Mo, Di, Do 8:30–13:00, 15:00–18:00; Mi 8:30–15:00; Fr 8:30–14:00
+23	Ärztehaus	Warendorfer Straße 185	Münster	4674	1570
+1	Zahnvital 28			4674	1572		zahnvital28-muenster.de
+4,12	Kinderarztpraxis Mauritz			4674	1572	0251 30343	kinderarztpraxis-mauritz.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+23	Humangenetische Praxis Münster			4674	1572		www.amedes-muenster.de
+86	Pipho Jugend	Lahnstraße 3	Münster	4689	1576		http://pipho-jugend.de
+38,57	Akademischer Ruder-Club zu Münster e. V.	Rheinstraße 40	Münster	4704	1626		www.arc-ms.de
+57	Paddelsport Münster	Wersetimpen 54	Münster	4737	1997		www.paddelsport-muenster.de
+60	Schützengilde Raestrup 1931			4670	3540		www.schuetzengilde-raestrup.de
+46				4735	3968
+38,41	Sportlerheim	Zum Emstal 2	Warendorf	4673	4026	02584 9346999	www.scmuessingen.de
+41	SC Müssingen 1949			4667	4028	02584 9346999	www.scmuessingen.de
+38,60	BSV-Warendorf e.V.			4725	4660		www.bsv-warendorf.de
+44				4720	4924
+36	Fitnessbereich			4719	4925
+39	Sporthalle E			4666	4967
+33	Fitnesshalle Sportschule			4687	4974
+33	Fitnessraum Olympiastützpunkt			4686	4981
+46				4661	4997
+64	Streichelzoo Huerländer			4825	487
+54	Haus Huerländer			4823	487
+56	Reiterhof Jankord	Am Gievenbach 60	Münster	4838	605	0251 98 16 233	www.pferdepension-jankord.de
+46				4763	633
+35	Kampfkunst-Akademie Yun			4750	700		gongkwon.de
+39	Gymnastikraum			4773	736
+72	Bereichsbibliothek Hüfferstiftung	Johann-Krane-Weg 23	Münster	4750	981	0251 8364894	fh-muenster.de/de/bib/standorte/bb-huefferstiftung/bereichsbibliothek-huefferstiftung	Mo–Fr 9:00–20:00; Sa 10:00–15:00
+20	nexmed			4765	995			Mo–Fr 8:00–16:00
+72	Bibliothek der Wirtschaftsinformatik	Leonardo-Campus 3	Münster	4761	1018	0251 8338181	www.wi.uni-muenster.de/de/institut/bibliothek	Mo–Do 9:00–19:30; Fr 9:00–18:00
+44				4753	1024
+38,60	Schießzentrum ABC Münster	Steinfurter Straße 104	Münster	4753	1062	0251 271701	www.abc-muenster.de	Mo, Do 19:00–22:00; Di, Fr 17:00–20:00
+46				4798	1079
+44				4798	1083
+49	KletterBar Münster	Grevener Straße 125b	Münster	4788	1085		kletterbar-muenster.de	Mo–Fr 10:00–22:00, Sa–So 9:00–22:00
+46				4811	1092
+40	Freibad Coburg			4797	1094	0251 62523879	www.stadt-muenster.de/sportamt/baeder/freibad-coburg	Mo, Di, Do, Fr 7:00–20:00; Mi 12:00–20:00; Sa, So, Feiertag 9:00–20:00; Okt–Apr zu
+75	Tanzsporthalle Campus Coburg - ZAR Campus Coburg			4786	1100
+44				4843	1104
+23	Zentrum für ambulante Operationen	Dorpatweg 7	Münster	4761	1106	0251 201003	http://www.op-zentrum-ms.de	Mo–Fr 8:00–14:00; Sa, So, Feiertag zu
+40	Zaubersee			4770	1107
+75	Rebeltanz			4771	1113
+31	Si Siam Thai Massage	Grevener Straße 169	Münster	4829	1115	025197434343	http://boabaanthaimassage.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+40,33	Fitness First			4765	1118	0251 210180	www.fitnessfirst.de/clubs/muenster-germania-campus	Mo–Fr 7:00–22:30; Sa–So 8:00–20:00; Feiertag 8:00–20:00
+0	Hausarzt am Germania Campus	Grevener Straße 105	Münster	4782	1118	0251 293852	www.hausarzt-am-germania-campus.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 17:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+23	ZaR – Zentrum für ambulante Rehabilitation	Grevener Straße 182	Münster	4790	1129
+75	Ballettschule Heidi Sievert	Salzmannstraße 53a	Münster	4822	1160	0251 296382	www.ballettschule-heidi-sievert.de
+25	Praxis Middendorf	Salzmannstraße 64	Münster	4835	1162			Nach Vereinbarung
+52				4780	1164
+75	Tanzschule Husemeyer			4826	1169
+39	Hall of Sports	Nienkamp 54	Münster	4834	1169	0251 272995	www.hall-of-sports.de	Mo–Do 8:00–23:00; Fr 8:00–22:00; Sa, So 10:00–20:00
+22	LWL-Klinik Münster	Friedrich-Wilhelm-Weber-Straße 30	Münster	4784	1176	0251 91555 0	www.lwl-klinik-muenster.de
+48	Sportanlage Wienburgstraße	Wienburgstraße 141		4794	1213
+38	Vereinsheim GW Marathon	Wienburgstraße 120		4794	1224
+45				4815	1225
+46				4816	1234
+1	Dr. Soraja Jensen & Dr. Siad Kanaan	Nevinghoff 14	Münster	4832	1339	0251 281203	www.dres-jensen-kanaan.de	Mo, Do 8:15–12:00, 14:00–19:00; Di 9:00–12:00, 14:00–18:30; Mi 8:00–12:00; Fr 8:15–12:00; Feiertag zu
+33	all inclusive Fitness Münster	Nevinghoff 16	Münster	4833	1342	01579 2633577	www.ai-fitness.de/studios/muenster	Mo–Fr 6:00–24:00; Sa–So 8:00–22:00; Feiertag 8:00–22:00
+44				4803	1430
+3	Frauenärztin Dr. Schröder-Stahlberg	Hoher Heckenweg 92a	Münster	4777	1431			Mo–Fr 8:00–12:00, Mo 15:00–17:00, Di 14:00–17:00, Do 15:00–18:00
+0	Dr. Christine Hellweg - Fachärztin für Allgemeinmedizin	Hoher Heckenweg 92b		4778	1434			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+24	Krankengymnastik & Physiotherapie Nolte und Hanle	Kösliner Straße 67		4773	1440	0251 234367
+1	Dr. Barbara Prangemeier	Kösliner Straße 67	Münster	4773	1441	0251 232161	zahnarztpraxis-prangemeier.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+1	Zahnärztin am Rumphorst	Hoher Heckenweg 139	Münster	4809	1446	0251 23 22 11	zahnaerztin-am-rumphorst.de	Mo 8:30–13:00, 14:00–18:00; Di 8:30–13:00, 14:00–18:00; Mi 8:30–14:00; Do 8:30–13:00, 14:00–18:00; Fr 9:00–12:00
+44				4780	1500
+36				4779	1518
+33	CyberHealth	Dieckstraße 71-75	Münster	4755	1554	0251 9287000	www.cyberhealth.de
+37	MyWellness Münster	Dieckstraße 71-75		4760	1560		mywellness.de/standorte/muenster-mauritz/
+33	Sports Place	Dieckstraße 71-75	Münster	4754	1562	0251 922 68 340	www.sportsplace.de	Mo–Fr 6:00–23:00; Sa, So 8:00–20:00
+56	Reitanlage Meckmann-Dorsel			4787	1574	0251 2301774	http://www.meckmann-dorsel.de/index.html
+38,39	DJK SV Mauritz 1906	Coppenrathsweg 19	Münster	4757	1662	0251 33250	www.sv-mauritz.de
+45				4834	1879
+44				4834	1881
+46				4837	1895
+69	Monkey Town	Gildenstraße 26	Münster	4782	2107		monkeytown.eu/de/munster/home	Mo–Do 9:00–18:00; Fr–Sa 9:00–20:00; So 9:00–19:00; Feiertag 9:00–20:00
+56	Reitanlage Holtkötter	Kötterstraße 120	Münster	4840	2121	0251 328505	www.reitanlage-holtkoetter.de/index.php
+56	Reithalle Vertherland			4827	2278
+44				4781	2615
+22	Sankt Rochus-Hospital Telgte			4790	2639		www.srh-telgte.de
+33	Viva Fitness	Orkotten 37b	Telgte	4810	2732	02504 9854009	www.vivafitness.de/studios/telgte/	Mo–Fr 8:00–22:00; Sa, So 10:00–16:00; Feiertag 10:00–13:00
+33	BodyButler	Orkotten 29	Telgte	4800	2779	02504 8803818	www.body-butler.com	Mo–Fr 8:00–22:00; Sa, So 10:00–18:00
+26,24,27	AlexReha Münsterland	Orkotten 25	Telgte	4801	2788	02504 9856725	alexrehamuensterland.de
+28	Praxis Katrin Herken	Orkotten 30	Telgte	4804	2798	02504 7399923	http://www.praxis-herken.de	Mo 9:30–14:30; Di, Do 11:00–13:00, 14:00–18:00; Mi, Fr 10:00–14:00
+8,19	Chirurgisch-Orthopädische Praxis	Bahnhofstraße 54	Telgte	4813	2801	02504 2727	www.cop-telgte.de	Mo, Di, Do 7:30–12:00, 14:30–17:00; Mi 7:30–12:00; Fr 7:30–13:00
+24	Physiotherapie Praxis Antonio Marinaccio	Bahnhofstraße 54	Telgte	4814	2801	02504 1449	http://physiotherapie-telgte.de	Mo–Fr 7:00–19:00
+28,16	Beyer & Lüdiger Praxisgemeinschaft für Psychotherapie	Bahnhofstraße 54	Telgte	4815	2802		www.telgte-psychotherapie.de	Termine nach Absprache
+24	MEDIFIT	Gildeweg 4a	Telgte	4809	2805	02504 8897553	www.medifit-telgte.de
+33	RE-Fit Gesundheitszentrum	Gildeweg 4a	Telgte	4808	2806	02504 8897553		Mo, Do 8:00–12:00, 15:00–21:00; Di, Mi, Fr 9:00–12:00, 15:00–21:00; Sa, So 10:00–14:00
+75	Tanzschule Ingrid	Gildeweg 4a	Telgte	4808	2807	02581 61503	www.tanzschule-ingrid.de
+2	Kieferorthopädie Katja Oelenberg			4818	2822	02504 9323255	www.kieferorthopaedie-telgte.de	Mo–Do 9:00–12:00, 13:30–17:30; Fr 8:00–12:00
+24	PhysioCare 360°			4818	2822	02504 9869527	physiocare360.de	Termin nach Vereinbarung
+8	Orthopädische Praxis Dr. med. Esther von Richthofen			4818	2822	02504 9869517	www.orthopaedie-richthofen.de	Nach Vereinbarung
+1	Zahnarztpraxis Dr. Lorscheid			4822	2823	02504 1875	www.drlorscheid.de	Mo–Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00; Und nach Vereinbarung
+28	Uwe Dießelberg			4825	2830	02504 737 424		Termine nach Vereinbarung
+3	Frauenarztpraxis Zeliha Driesch	Münsterstraße 25	Telgte	4848	2830	02504 2888	www.gynaekologie-telgte.de	Mo–Fr 8:00–13:00; Di, Do 8:00–13:00, 16:00–19:00
+28	Nicola Dießelberg			4825	2830	02504 737 426		Termine nach Vereinbarung
+28	Gisela Jaeschke-Werbeck			4824	2831	02504 9869300	jaeschke-werbeck.de	Termine nach telefonischer Vereinbarung
+24	Physiotherapie Telgte Vital	Königstraße 9		4845	2834	02504 7320557	www.physiotherapiepraxis-telgte.de
+1	Martin Schweppe	Königstraße 15	Telgte	4843	2838	025042111	www.schweppe.de	Mo 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00
+1	Emad Abdel Ghani	Juffernstiege 2b	Telgte	4845	2841	02504922677		Termine nach Vereinbarung
+28	Psychotherapie Behrenberg, Borgmann	Münsterstraße 16	Telgte	4848	2841	02504 739595	www.psychotherapie-telgte.de	Mo 8:30–10:00; Di–Fr 8:30–9:00
+16	Dr. med. B. Nitsche-Zakharov			4846	2844	02504 729329		Mo–Fr 9:00–12:00; Termine auch nach Vereinbarung
+28	Gemeinschaftspraxis Anne Lange-Stricker und Dr. Christoph Muck	Münsterstraße 11	Telgte	4846	2845	02504 729330	www.therapie-telgte.de	Sprechstunde nach Vereinbarung
+48,75	Ballettstudio Telgte			4849	2845		tv-friesen-telgte.de/sportarten/ballettstudio/
+0	Johannes Daniel Simon			4846	2848	02504 1727	www.hausarztpraxis-simon.de	Mo–Fr 8:00–12:00; Sowie nach Vereinbarung
+28	Wolfgang Gallmeister			4845	2848	02504 729172		Termine nach Vereinbarung
+66	Museum für alte Handarbeitstechniken	Münsterstraße 3	Telgte	4845	2849	02504 3461	http://event-telgte.de
+33	Fitbox	Bahnhofstraße 5	Telgte	4836	2849	02504 9869297	www.fitbox.de/de/studios/fitbox-telgte	Mo–Fr 9:00–19:30; Sa 9:00–15:00
+28	Dr. med. Almut Erz Praxis für Psychotherapie			4846	2850	02504 8897552	almuterz.de	Termine nach Vereinbarung
+17	Urologische Privatpraxis Stefan Kämpken			4842	2853	02504 5017	urologie-telgte.de
+27	Praxis für Logopädie Judith Haaler	Markt 6	Telgte	4842	2853	02504 7320618	www.logopaedie-haaler.de	Termine nach Vereinbarung
+24	Physiotherapie am Markt			4841	2854	02504 4988	www.physiotherapie-schoof.de	Termine nach Vereinbarung
+1	Rothenbächer Zahnärzte	Steinstraße 1	Telgte	4838	2854	025043154
+33	La Vita Fitness für Frauen	Wolbecker Straße 4	Telgte	4804	2855	02504 5580	www.frauenfitness-telgte.de
+72	Treffpunkt Telgte	Kapellenstraße 2	Telgte	4845	2858	02504 690110	www.telgte.de/portal/sitemap.html?naviID=900000100&brotID=900000100&id=900000007&navi_id=900000100	Mo, Di, Do, Fr 10:00–12:00, 15:00–17:30; Sa 10:00–12:00; Mi zu
+32	H. Uwis	Steinstraße 21	Telgte	4826	2859	015123532351
+32	D. Michalski	Steinstraße 21	Telgte	4826	2860	01628119967
+1	Zahnarztpraxis Dr. Florek-Faust & Dr. Schöppner	Markt 4	Telgte	4840	2860	02504 2436	www.zahnarzt-telgte.de	Mo, Di 8:00–19:00; Mi 8:00–16:30; Do 8:00–17:30; Fr 8:00–14:00
+10,0	Dr. med. Jens Huber	Steinstraße 21	Telgte	4827	2860	025041850		Mo 7:30–12:00, 15:00–18:00; Di 7:30–12:00, 15:00–19:00; Mi–Fr 7:30–12:00
+24	Heinz-Jürgen Weller	Steinstraße 21	Telgte	4826	2860	0250477811
+10,0	Dr. med. Christiane Mante, Dr. med. Claus Wegmann	Steinstraße 21	Telgte	4826	2861	02504 5066	www.internisten-telgte.de/sprechzeiten.html	Mo, Di, Do 7:00–12:00, 15:00–18:00; Mi, Fr 7:00–12:00
+4	Dr. med. Dietmar Wigger	Steinstraße 21	Telgte	4826	2861	025042236	www.kinderarzt-telgte.de	Mo–Do 8:00–17:00; Mi 8:00–12:00; Fr 8:00–14:00; Mo–Fr Nach Vereinbarung außerhalb der Sprechstunden
+53	Altes Gasthaus Pohlmeier	Steinstraße 30	Telgte	4822	2863	02504 4560
+66	Relígio			4848	2863	02504 93120	museum-telgte.de	Di–So 11:00–18:00; Mo zu
+28,16	Eva Dahlhaus	Lappenbrink 5	Telgte	4831	2867	02504985667
+78	Bürgerhaus	Baßfeld 9	Telgte	4828	2867		www.telgte.de/tourismus-kultur/buergerhaus/
+28,16	Hanna Lotz	Lappenbrink 5	Telgte	4831	2867	02504985667
+24	salvea	Lappenbrink 2	Telgte	4832	2868	02504674747
+26	Detlef Völlers - Praxis für Ergotherapie			4821	2872	02504 737549	www.ergotelgte.de	Termine nach Vereinbarung
+6	Dr. med. Werner Schmidt Augenarzt in Telgte	Baßfeld 14	Telgte	4822	2874	02504 2856	www.augenarzt-in-telgte.de	Mo–Do 9:00–13:00, 15:00–18:00; Mi, Fr 9:00–13:00
+77	Volkshochschule	Baßfeld 5	Telgte	4829	2875		www.vhs-warendorf.de
+28	Praxis für Psychotherapie Birthe Demal	Emsstraße 21-22	Telgte	4836	2875			Termine nach Vereinbarung
+28,16	Susanne Weilinghoff	Am Schilde 2	Telgte	4839	2876	01778964072	www.psychotherapie-weilinghoff.de
+1	Zahnarztpraxis Dr. Günther E. Buchholz & Anne-Kristin Knizia	Baßfeld 10	Telgte	4825	2876	025043028	http://www.praxis-buchholz.de	Mo 8:00–13:00, 15:00–18:00; Di 8:00–13:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–17:00; Fr 8:00–14:00
+24	Dr. Cordula Wesselmann	Am Schilde 3	Telgte	4838	2877	025047395062
+3	Dr. med. Volker Mempel	Am Schilde 3	Telgte	4837	2877	02504922460
+38,35	Taekwondo Schule Song	Baßfeld 8	Telgte	4826	2878	0176 53250218	www.kampfsport-muensterland-song.de/taekwondo-schulen/telgte.php	Mo, Mi, Fr 15:30–20:00
+1	Zahnarztpraxis Bastiani	Am Schilde 4	Telgte	4836	2879	025045508	zahnarzt-bastiani.de	Mo, Di 8:00–12:00, 14:00–18:00; Do 10:00–13:00, 15:00–20:00; Sa, So zu; Mi 7:00–12:00, 14:00–17:00; Fr 8:00–13:00
+7	HNO-Praxis in Telgte	Antoniusstraße 1	Telgte	4827	2881	02504 3013	hno-waltermann.de	Mo–Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+86	Kinder- und Jugendzentrum	Emstor 5	Telgte	4844	2897		jugendwerk-telgte.de/kinder-jugendarbeit/kinder-und-jugendzentrum
+1	Fachpraxis Dr. Jürgen Voßhans	Emstor 5a	Telgte	4845	2898	02504 985058	www.drvosshans.de	Mo–Di, Do 8:00–12:30, 14:00–17:00; Mi, Fr 8:00–13:00
+38,57	Paddelclub Telgte e.V.	Emsuferbleiche 3	Telgte	4835	2901
+38,42	Sport-Gemeinschaft Grün-Weiß Telgte			4847	3011		tennis-telgte.de
+36				4846	3029
+55	Golfclub Gut Hahues zu Telgte	Harkampsheide 5	Telgte	4834	3405	0250 472326	www.golfclub-telgte.de
+56	Reithaus am Emstal			4761	4072		reithausamemstal.de
+56	Deutsches Olympiade-Komitee für Reiterei / Deutsche Reiterliche Vereinigung			4751	4914
+66	Haus Rüschhaus	Am Rüschhaus 81		4856	512			Mi–So 10:00–16:00
+45				4910	569
+0	Dr. med. Heide Böggemeyer und Marion Saur	Am Pastorenbusch 2	Münster	4948	572
+46				4912	581
+51	Bikepark Nienberge		Münster	4926	754
+38,55	Golfclub Münster-Wilkinghege	Steinfurter Straße 448	Münster	4906	798
+55	Golfclub Münster-Wilkinghege	Steinfurter Straße 448	Münster	4921	832		golfclub-wilkinghege.de
+45				4937	906
+1	Dr. Ingelmann Zahnmedizinisches Zentrum	Am Burloh 99		4946	1017	0251 218292	www.dr-ingelmann.de	Mo, Mi 8:30–18:00; Di, Do 8:30–12:00, 14:00–19:00; Fr 8:30–16:00
+10	Internisten Kinderhaus	Am Burloh 95		4944	1021			Mi 8:00–12:00; Fr 8:00–13:00; Mo–Di, Do 16:00–18:00
+6	Valentin Beev Facharzt für Augenheilkunde	Am Burloh 95		4945	1021			Mo–Do 8:00–12:30, 14:30–18:30
+7	HNO Praxis Wünstel			4934	1036	0251 211615	www.hnodoc.info	Mo–Fr 8:00–13:00; Mo, Di, Do, Fr 15:00–18:00
+44				4907	1054
+1	Preuß	Rektoratsweg 63	Münster	4907	1081	0251 262980		Mo 8:00–19:30; Di 8:00–19:30; Do 8:00–19:30; Fr 8:00–13:00; Mi 8:00–13:30; sowie nach Vereinbarung
+33	FitX	Rektoratsweg 50	Münster	4890	1096		www.fitx.de/studio/muenster-kinderhaus	Immer offen
+46	Sporthalle Kompass-Schule	Bröderichweg 36	Münster	4926	1156
+42	Turngemeinde Münster von 1862			4855	1251		tg-muenster.de/sportangebote/taenzerisches-fitnesstraining-2/
+55	Golfübungsanlage - Handicap Hunter	Kanalstraße 294	Münster	4906	1257	025114912911	www.handicap-hunter.de	11:00–Sonnenuntergang
+46				4865	1422
+1	CMD-Zentrum Münster	Hamannplatz 12	Münster	4936	1473			Nach Vereinbarung
+23	Gemeinschaftspraxis Dr. M. Krösmann, Dr. K. Schilder, M. Bade	Hamannplatz 40	Münster	4942	1474	0251 24147	www.kroesmann-schilder-bade.de	Mo 7:45–12:00, 15:30–18:00; Di 7:45–12:00, 15:30–18:00; Mi 7:45–12:00; Do 7:45–12:00, 15:30–18:00; Fr 7:45–12:00
+1	Zahnarztpraxen Dr. J. Lachmann	Hamannplatz 19	Münster	4937	1477			Mo–Mi 8:00–16:30; Do 8:00–18:00; Fr 8:00–12:00; Sa, So zu; Feiertag zu
+0	Hausärztliche Praxisgem. Münster Nord	Hamannplatz 23		4938	1481		www.hausarztpraxis-kim.de	Mo, Do 8:00–12:30, Mo, Di, Do 14:30–17:00, Di, Mi, Fr 8:00–13:00
+72	Stadtbücherei	Hamannplatz 39	Münster	4945	1486	0251 4924266	www.stadt-muenster.de/buecherei/buecherei-coerde	Mo–Fr 15:00–18:00, Mo 10:00–13:00
+4	Kinderarztpraxis Coerde | Dr. Nike Strobelt & Dr. Annika Maatz	Hamannplatz 40	Münster	4943	1486	0251 975 99933	www.kinderarzt-coerde.de	Mo–Fr 8:30–12:30, Mo 13:30–16:00, Di 14:00–17:00, Do 15:00–18:00
+50				4861	1488
+45				4862	1491
+86	Begegnungszentrum Meerwiese	An der Meerwiese 25	Münster	4884	1511	0251 2892110	http://www.stadt-muenster.de/meerwiese	Mo–Do 9:00–17:00; Fr 9:00–13:00; Do 14:00–17:00 Sprechzeit; bei Veranstaltungen
+62	sport kart Münster			4946	1614
+39	Telekom Post Sportverein 1930 Münster e.V.			4883	1617		http://www.telekom-postsv.de
+49	boulder factory	Rudolf-Diesel-Straße 45	Münster	4886	1676	0251 49094055	www.boulderfactory.de	Mo 11:00–23:00; Di, Mi, Sa 10:00–23:00; Do 10:00–22:00; Fr 12:00–23:00; So 10:00–21:00; Feiertag 10:00–22:00
+86	Kulturquartier Münster	Rudolf-Diesel-Straße 41	Münster	4891	1684		www.kulturquartier-muenster.de
+1	Dr. Wersig	Vennemannstraße 3	Münster	4870	1975		www.dr-wersig.de	Mo–Do 8:00–12:00; Mo, Di, Do 14:30–18:00; Fr 8:00–13:00
+3	Dres. Gantert und Buller	Petronillaplatz 10	Münster	4876	1980	0251 326266	www.frauenaerztinnen-muenster-handorf.de
+6	ocuwersum	Handorfer Straße 23	Münster	4870	1988	0251 2101740	ocuwersum.de	Mo, Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:30; Feiertag zu; nach Vereinbarung
+29	Podologie Middler	Handorfer Straße 23	Münster	4871	1988
+26,8,4,15,16	Svenja Wolff Ergotherapie	Handorfer Straße 21	Münster	4872	1988	0251 26596854	svenjawolff-ergotherapie.de	Mo–Fr 8:00–19:00
+23	Dres. Oen, Austermann, Rauba	Handorfer Straße 20	Münster	4863	1990		www.medis-muenster.de/praxen/details/80	Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00, Fr 14:00–17:00
+38,57	Kanu-Verein Münster 1922 e.V.	Am Hof zur Linde 33	Münster	4915	1997		www.kanuverein-muenster.de
+1	Dr. Homölle Zahnarztpraxis	Handorfer Straße 32	Münster	4854	2000	0251 325452	www.dr-homoelle.de
+4	Praxis für Kinder- und Jugendmedizin	Dorbaumstraße 10	Münster	4898	2005	0251 5309 8888	kinderarzt-handorf.de
+0	Hausarzt Handorf	Kötterstraße 1	Münster	4853	2017	0251 9277055	hausarzt-handorf.de	Mo–Fr 8:00–12:00, Mo 15:00–17:00, Do 15:00–17:00
+42	Tennisclub Handorf e.V.			4879	2114
+45				4922	2120
+39	Sportzentrum TSV Handorf	Hobbeltstraße 132	Münster	4913	2127		www.neubau-tsvhandorf.de
+40	Bürgerbad Handorf	Hobbeltstraße 144	Münster	4940	2140
+56	Reitanlage Holtkötter			4870	2223	0251 92454258	www.reitanlage-holtkoetter.de
+56	Reitanlage Böckenholt			4858	2623	02504 4611	www.reitanlage-boeckenholt.de
+50				4882	2781
+39	Zweifach-Halle			4883	2784
+45				4875	2796
+39	Dreifachhalle			4880	2796
+44				4875	2798
+1	Markus Fischbach	August-Winkhaus-Straße 13	Telgte	4878	2810	02504 6146		Mo 8:00–12:00, 13:00–16:30; Di 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:00–20:00
+29	Astrid Thale	Münsterstraße 31	Telgte	4852	2826			Termine nach Vereinbarung
+28	Dr. Michael Schlüter			4856	2834	02504 7655		Mo–Fr 8:30–11:30; Di 8:30–11:30, 16:00–18:30; Mi zu
+15	Praxis Dr. Siebecker			4859	2841	02504690290	www.neurologie-telgte.de	Mo, Di 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–14:00
+6	Dr. Thomas Hoffmann			4859	2842			Mo–Do 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–19:00, Fr 8:00–19:00
+10	Dr. med. Reinhild Mense			4859	2842	025045018		Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+24	Telgte Vital			4860	2844	02504 7320557	www.physiotherapiepraxis-telgte.de	Mo, Di 7:00–17:00; Mi, Fr 7:00–15:00; Do 7:00–18:00
+10,0	Internistische Hausarztpraxis Egbrink, Hilker			4858	2847	025045008		Mo, Do 8:00–12:30, 15:00–17:00; Di 8:00–12:30, 15:00–18:00; Mi 8:00–12:30; Fr 8:00–14:00
+28	Praxisgemeinschaft für Psychotherapie Reimann-Richard & Mahlmann			4861	2847		www.psychotherapie-in-telgte.de
+5	Hautarztpraxis Telgte			4859	2847	02504 1511	www.hautarzt-telgte.de	Mo–Di 8:00–17:00; Mi 8:00–15:00; Do 8:00–13:00, 14:30–17:00; Fr 8:00–14:00; Feiertag zu
+4	Gemeinschaftspraxis Kolorz, Tietjen			4859	2847	025047637	http://www.praxis-kolorz-tietjen.de	Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+44				4937	2878
+40	Waldschwimmbad Klatenberg			4934	2888	02504 1891	www.telgte.de/portal/seiten/freibad-900000033-26900.html
+46				4931	2899
+1	zahnzentrum telgte	Fürstendiek 12	Telgte	4891	2960	02504 9847644	zahnzentrum-telgte.de
+24	Physiotherapie Zentrum Telgte	Fürstendiek 12	Telgte	4892	2962	02504 7390291	ptz-telgte.de
+26,24	TR Ergo Physio	Fürstendiek 12	Telgte	4892	2963		www.tr-ergo.de/about/standort-telgte/
+34,33	velapilates	Fürstendiek 12	Telgte	4891	2964		www.velapilates.de/studio/telgte
+27	Klangfarbe - Praxis für Logopädie	Fürstendiek 12	Telgte	4890	2964	025049229303	www.klangfarbe-telgte.de	Termine nach Vereinbarung
+0	Hausarztpraxis Fürstendiek	Fürstendiek 12	Telgte	4889	2965		http://www.hausarzt-telgte.de
+39	Zweifach-Halle Emsesch			4862	3004
+56	Reitanlage Tünte-Cappenberg			4900	3080	02532 7988	http://www.reitanlage-tuente-cappenberg.de
+22	Maria Frieden	Am Krankenhaus 1	Telgte	4880	3176	02504 670	www.maria-frieden-telgte.de
+45				4991	490
+46				4994	500
+1	Dr. Wegener, Dr. Markfort			4977	561	02533 2096	www.zahnarzt.ms	Mo–Fr 7:00–19:00
+33	feelFIT	Sebastianstraße 9	Münster	4980	587	02533 5260056	feelfit.coach
+72	Pfarrbücherei	Sebastianstraße 5b	Münster	4983	596	02533 931518	liebfrauen-muenster.de/orte/buechereien/	Mo, Do 15:30–17:00; Di 17:00–18:30; Fr 9:30–11:00; So 10:00–12:30
+44				4988	926
+86	Begegnungszentrum Kinderhaus	Sprickmannplatz 7	Münster	4990	944
+1	Zahnarztpraxis Husein & El Seid	Sprickmannplatz 2		4988	948	0251 212053	husein-seid.de	Mo–Di, Do–Fr 8:00–13:00, 15:00–19:00; Mi 8:00–13:00; Sa–So zu
+86	Internationaler Kulturverein Atrium e.V.	Sprickmannplatz 1		4987	950			Mo–Di, Do–Fr 9:00–14:00; Mi 9:00–12:00; Sa–So zu
+24	Oliver Geck & Silke Hayen	Kristiansandstraße 141	Münster	4968	1018
+23	Dr. med. Veronika Engelbertz-von Eiff	Idenbrockplatz 24		4954	1026			Mo–Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+1	Dr. med. dent. Stefanie Koestner	Idenbrockplatz 22		4953	1032		drkoestner.de	Mo–Di 9:00–20:00; Mi 9:00–15:00; Do 10:00–19:00; Fr 9:00–12:00
+72	Stadtbücherei			4954	1038			Mo–Fr 10:00–13:00, 14:30–18:00
+45				4992	1043
+40	Hallenbad Kinderhaus	Idenbrockplatz 7	Münster	4958	1044
+45				4957	1051
+66	Lepramuseum	Kinderhaus 15	Münster	4999	1118		www.lepramuseum.de
+66	Heimatmuseum	Kinderhaus 15	Münster	4999	1119	02512639625	www.heimatmuseum-kinderhaus.de	So 15:00–18:00
+23	Praxisklinik Dr. Borchard	Grevener Straße 440	Münster	4968	1136	0251213032	www.venenpraxis-muenster.de
+39	Sportanlage Wangerogeweeg			4967	1165
+45				4951	1187
+36				4996	1334
+45				4965	1377
+44				4996	1406
+45				4995	1408
+50				4999	1411
+39	Sportanlage Coerde	Coerheide 47	Münster	4998	1448		sv-teutonia-coerde.de
+0,16	Medicum Münster Dorbaum	Reinerskamp 1	Münster	4974	2108	0251 23938020	www.medicum-muenster-dorbaum.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di, Do 16:00–18:00
+36				4976	2131
+50	Skatepark Handorf			4973	2195
+51				4972	2201
+45				4994	2236
+24	Physio Milte	Ostbeverner Straße 10	Warendorf	4998	4421	02584940135	http://www.physio-milte.de
+38,39	DJK Rot-Weiß Milte 1958			4954	4475		djkmilte.de
+46				4958	4487

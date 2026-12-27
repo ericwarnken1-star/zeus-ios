@@ -1,0 +1,864 @@
+0		Hauptstraße 102	Reichenbach-Steegen	45	277
+50				3	309
+38,41	VfB Reichenbach 1921 e.V.	Schulstraße 11	Reichenbach-Steegen	10	310	06385 5477	www.vfbreichenbach.de
+1	Zahnarztpraxis Marc Heyl	Hauptstraße 66	Reichenbach-Steegen	27	368	063856325
+26	Praxis für Ergotherapie und Tiergestützte Therapie Ulrike Kraus - Kiefaber	Storcheneckerstraße 9	Katzweiler	30	1962	06301 7966802	http://ergo-im-lautertal.de	Nach Vereinbarung
+1	Dr. Kunz			21	1992			Termine nach Vereinbarung
+52				14	2003
+67	Himmelsblick			46	2166
+39	Sporthalle IGS			6	2644
+1	Dr. Stephan Bogner Praxis für Zahngesundheit	Schulstraße 1	Otterberg	6	2651
+66	Stadtmuseum			23	2728
+26	Praxis für Ergotherapie Simon Grüntgens	Mühlstraße 2	Otterberg	19	2729
+23	Dr. med. Huchzermeier			14	2740
+23	Praxis Dr med Brokamp und Kollegen	Mühlstraße 17-21		19	2744	06301 71100	www.hausarzt-otterberg.de	Mo–Di, Do 7:30–12:30, 16:00–18:00; Mi, Fr 7:30–12:30
+66	Parfüm-Museum	Kehrstraße 18	Mehlingen	29	3353	06303870160	http://www.parfuemmuseum.de
+44				28	3360
+38,60	Zur Zielscheibe - SV Sembach-Mehlingen 1969 e.V.	Lindbergh Allee 100	Sembach	49	3516
+67	Eulenkopfturm			57	1311
+66	Beerenwei(n)museum	Hauptstraße 8	Eulenbis	79	1392
+72	Lesestube Eulenbis	Hauptstraße 8	Eulenbis	78	1392	063745174
+86	Bürgerhaus Eulenbis			78	1392
+52				90	1441
+79	Freilichtbühne Katzweiler			99	1830
+39	Lautertalhalle	Schafmühle 5	Katzweiler	66	1870
+38,41	SV Otterberg			90	2792
+40	Naturbad Otterberg			82	2808		www.otterberg.de/stadtleben/
+42	Erster Tennisclub Otterberg	Schwimmbad	Otterberg	71	2836		1tco.de
+55	Fußballgolf Sembach	Kaiserstraße 1	Sembach	116	3492	01799107104	fussballgolf-sembach.de	Mo–Do zu; Fr–So, Schulferien 11:00–18:00
+66	50ccm Museum Nachtigall	Williams Road 24	Sembach	86	3620		www.50ccm-museum.de
+67	Spazierweg am Eiswoog			130	4831
+67	Aussichtspunkt Obersulzbach			211	1403
+24	Physio Praxis Leitner	Am Friedhof 1	Hirschhorn/Pfalz	212	1743		physiopraxisleitner.de
+39	Turnhalle	Turnerstraße 14A	Hirschhorn/Pfalz	219	1786
+52				163	4353
+63	Modellflugplatz			280	1764
+38,41	SV Mehlbach			265	2267
+60	Schützenverein Ramsen e.V.	An der Schleifmühle 1	Ramsen	331	4992
+40	Freibad Bosenbach			432	270
+86	Bürgerhaus	Eckstraße 28	Bosenbach	429	280
+87	Rudi-Walg-Hütte			435	830
+52				396	1581
+85	Schäferhunde Verein Ortsgruppe Olsbrücken und Umgebung			366	1926
+66	Bildhaus			426	2026
+86	Bürgerhaus	Hauptstraße 6	Winnweiler	415	3196
+56	Heuberg Ranch			436	3607		www.heuberg-ranch.de
+56	Reiterhof Neumühle			368	3884	06302 81111	www.islandpferdeneumuehle.de
+41	Sportplatz Bosenbach			480	258
+39	Selberghalle	Hintersehen 4	Rothselberg	462	905
+45				512	2983
+86	Bürgerraum Alte Schule	Kaiserstraße 23		506	3535
+38,85	Verein für Deutsche Schäferhunde e.V.			501	3684
+86	Bürgerhaus	Bahnpfad 1	Münchweiler an der Alsenz	510	3876
+86	Bürgerhaus	Hauptstraße 11	Gonbach	489	4054
+86	Haus der Vereine	Hauptstraße 26	Sippersfeld	541	4380
+72	Gemeindebücherei Sippersfeld			542	4381
+52	Boulefeld			610	632
+86	Bürgerhaus Eßweiler	Im Eck 3	Eßweiler	582	647
+67	Selbergturm			609	939			Immer offen
+67	Heidenburgwarte			601	1311
+86	Bürgerhaus	Eckstraße 8	Niederkirchen	559	1704
+63	Modellflugplatz Elkenkopf			600	2083		mfsv-schallodenbach.de
+66	Bauernmuseum			608	2156
+67	Reiserberg			552	2332
+40	Freibad Winnweiler	Am Schwimmbad 1	Winnweiler	628	3522
+46				632	3534
+24	Physiotherapie Thimo Iselborn			645	3557
+24	Physiotherapie-Zentrum Winnweiler	Industriestraße 8	Winnweiler	638	3586
+67	Drei-Länder-Eck			575	3965
+67	Sprengelburg			663	578			Immer offen
+39	ASV Winnweiler			687	3404
+0	Hausarzt Winnweiler	Marktplatz 1	Winnweiler	682	3526			Mo, Do 8:00–12:00, 15:30–18:00; Di 7:30–12:00, 14:30–15:30; Mi 7:30–12:00; Fr 8:00–12:00; So, Feiertag zu
+8,19	Dr. Maren van de Perck	Schulstraße 1	Winnweiler	705	3530
+66	Museum Winnweiler			702	3532	06302 1256	www.xn--jdisches-museum-winnweiler-yzc.de
+72	Gemeindebücherei	Schloßstraße 51	Winnweiler	708	3535			Di 16:00–19:00; Mi, Sa 10:00–12:00; Do 15:00–18:00
+1	Michael Stepp	Kirchstraße 22	Winnweiler	685	3549
+23	MVZ Nordpfalz	Jakobstraße 27a	Winnweiler	664	3551
+1	Dr. med. dent. Robert Riedt	Lorenz-Steinbrückner-Weg 4	Winnweiler	694	3556	06302 2118		Mo–Fr 9:00–16:00; Mi, Fr 9:00–13:00; nach Vereinbarung
+66	Museum für Fotografie und Fotografenhandwerk			719	3563	06302 2032	http://www.fotomuseum-winnweiler.de
+67	Kriegerdenkmal			710	3603			Immer offen
+66	Alte Museums-Schmiede	Kaiserstraße 11	Winnweiler	671	3838		http://www.alsenbrueck-langmeil.de/al/museumsschmiede.html	Letzter So im Monat 15:00–17:00
+39	Schulsporthalle			822	1039
+45				776	1046
+82	Schachclub Wolfstein	Am Rechtenberg 4a	Wolfstein	841	1055
+72	Stadtbücherei Wolfstein	Am Rathausplatz 2	Wolfstein	838	1060			Di 16:00–19:00; Fr 10:00–12:00
+23	Dr. Bubel	Im Tauchental 7	Wolfstein	831	1062
+6	Augenarzt MVZ Augenärzte Pfalz (vorm. Praxis Dr. W. Schäfer)	Hauptstraße 8	Wolfstein	838	1065	0630499010	www.augenklinik-online.de
+66	Kalkbergwerk am Königsberg	Hauptstraße 48	Wolfstein	813	1122	06382 791118	kalkbergwerk.com	Feiertag, So 13:00–18:00
+33	Simply Fitness	Am Schwimmbad 5		782	1175
+40	Schwimmbad Wolfstein			784	1187
+38	TSG Wolfstein-Rossbach	Am Schwimmbad 3	Wolfstein	789	1198
+67	Hochsteiner Kreuz			787	3433
+73	Musikschule Lill	Alsenzstraße 108	Winnweiler	763	3462
+66	Pfälzisches Bergbaumuseum	Ortsstraße 2	Imsbach	827	3805
+73	Musikwerkstatt Imsbach	Flurstraße 1		820	3839		www.musikwerkstatt-imsbach.de
+55	Golfclub am Donnersberg			840	4255
+60	Schützenhaus			949	472
+67	Eisenknopf			890	1088
+67	Sattelbergturm			927	2027		http://www.sattelbergturm.de
+67	Schieferfels			940	3336
+67	Schönes Echo			903	3577
+67	Blick Tagesweitung Grube Katharina I			930	3737
+67	Blick Tagesweitung Grube Katharina II			936	3741
+67	Scharfrück			897	3783
+67	Löwenbergs-Ruhe			940	4010
+50	Pumptrack			1045	84
+45	Streetball			1046	86
+36	Fitnesspark Sankt Julian			1047	88			Nur bei Tageslicht
+86	Bürgerhaus	Hauptstraße 6	Seelen	998	2141
+86	Bürgerhaus	Hahnenbachstraße 15	Reichsthal	976	2293
+67	Beutelfels			954	3988
+66	Keltendorf			954	4511		www.keltendorf-steinbach.de
+86	Bürgerhaus	Donnersberger Straße 25a	Steinbach am Donnersberg	975	4557
+52				1068	1385
+51	Bikepark Dörnbach			1119	3037
+67	Sattelhütte			1144	3323
+67	Rabenfels			1140	3724
+66	Keltengarten Steinbach			1052	4456		www.keltendorf-steinbach.de
+66	Puppenstubenmuseum			1128	4573		http://www.puppenstubenmuseum.de
+23	Medizinisches Zentrum	Schulweg 1	Offenbach-Hundheim	1246	571
+66	Steinemuseum			1202	2479
+86	Bürgerhaus	Hauptstraße 43	Rockenhausen	1161	2929
+38	Sportheim FV Rockenhausen			1212	3197		www.fv-rockenhausen.de
+39	Stadion Obermühle			1209	3205
+40	Naturerlebnisbad Rockenhausen			1222	3207			Di, Do 8:00–10:00, 11:00–19:00; Mi, Fr–So 10:00–20:00
+38	Vereinsheim TC Rockenhausen	Obermühle 3	Rockenhausen	1197	3228
+38,52	Boulodrome			1204	3440
+67	Ludwigsturm			1247	4266		www.dannenfels.de/index.php/ueber-die-region/donnersberg#ludwigsturm
+63	Fluggelände Donnersberg Moltkefelsen (Adlerbogen)			1207	4413
+67	Aussichtspunkt mit um 360 Grad drehbarer Panoramabank			1164	4706
+67	„Oma Horsch“			1222	4899
+86	Bürgerhaus	Hauptstraße 18	Heinzenhausen	1276	1052
+39	Johann-Heinrich-Roos-Halle	Hirtenstraße 12	Reipoltskirchen	1323	1634
+66	Alte Welt Museum	Bachstraße 2	Nußbach	1292	1960	06364 1756831	altewelt-museum-nussbach.de.tl	So [2] 14:00–17:00 oder nach Vereinbarung
+52				1331	3068
+6	Praxis Dr. Grewing/Dillinger und Kollegen Standort Rockenhausen	Krankenhausstraße 12	Rockenhausen	1310	3139		www.augenklinik-online.de/praxis-rockenhausen
+22	Krankenhaus Rockenhausen			1307	3145	06361 455 0	www.westpfalz-klinikum.de	Immer offen
+39	VTR-Halle	Krankenhausstraße 9	Rockenhausen	1310	3163
+66	Nordpfälzer Heimatmuseum	Bezirksamtsstraße 8	Rockenhausen	1296	3183		rockenhausen.de/heimatmuseum/	Do, So 14:30–17:30
+23	Dr. Sebastian / Bußmann			1308	3184
+33	Frau Aktiv			1313	3186
+24	PHYSIO FIT	Bahnhofstraße 2	Rockenhausen	1286	3194			Mo–Fr 8:00–20:00
+66	Museum für Zeit	Schloßstraße 10	Rockenhausen	1295	3204		http://www.museum-fuer-zeit.de	Di–So 14:30–17:30
+66	Museum für Kunst	Speyerstraße 3	Rockenhausen	1284	3210
+72	Stadtbücherei Rockenhausen	Kreuznacher Straße 18	Rockenhausen	1302	3211
+67	Ottes Plätzchen			1253	4435
+66	Donnersberghaus	Oberstraße 4	Dannenfels	1261	4440			So 14:00–18:00
+67	Bergfried			1352	1634
+39	Sonderlandeplatz Roßberg Becherbach			1430	1845		www.fsv-rossberg.de
+67	Zur Schönen Aussicht			1446	2837
+86	Bürgerhaus	Am Hofacker 8	Katzenbach	1446	3124
+86	Bürgerhaus "Alt Schul"	Amtsstraße 17	Rockenhausen	1351	3864
+38	Eisstockclub Lauterecken e.V.			1495	1061
+56	RVV Lauterecken			1491	1078
+52				1472	2513
+66	Dorfmuseum			1453	3127
+45				1543	3600
+86	Bürgerhaus Donnersbergblick	Hauptstraße 24	Ruppertsecken	1465	3821
+67	Kanzel			1521	4745
+67	Schöne Aussicht			1512	4813
+67	Guck			1542	4818
+23	Dr. Markus Hübenthal	Auf dem Schloß 4		1579	562	06382224		Mo, Fr 8:00–11:00, 17:00–19:00; Di–Do 8:00–11:00
+60	Schützenhaus Lauterecken			1577	993
+60	Schützenverein Edelweis Odenbach			1578	999
+67	Veldenzköpfchen			1606	1009
+86	Bürgerhaus Populär	In der Rabenhol 5	Würzweiler	1551	3617
+60	Schützenverein Tell 1908 e.V.	Am Michelsacker 1	Kirchheimbolanden	1608	4885
+45				1619	4989
+85	Verein der Hundefreunde Odenbach			1725	1435
+38,63	Modellflugplatz Mfv Falke e.V. Medard			1750	1002		http://www.mfv-falke.de
+84	ASV Odenheim			1765	1434
+23	Praxis Dr. Koch			1759	3699
+86	Bürgerhaus	Hauptstraße 45		1886	342
+36	Fit-Trail			1921	4971
+39	Turnhalle	Kirner Straße 13-17	Sien	1962	75
+57	Kanueinstieg Fun Con Action	Hinter der Hofstadt	Meisenheim	2020	1657	01708169464	www.fun-con-action.de/startseite.html	Mo–So 10:00–12:30
+52				2049	1712
+86	Bürgerhaus	Schmittweiler	Callbach	2017	1983
+66	Randeck Museum			1964	3012
+78	Kunst im Park	Friedhofstraße 3	Schmalfelderhof	1971	3403	06362 3555	http://www.ilojung.de
+86	Bürgerhaus	Glockenstraße 3	Schmalfelderhof	1962	3408
+67	Aussichtspunkt Ginkholz			2025	4129
+40	Freibad Meisenheim			2148	1591
+67	Juche			2054	1756
+23	Sprachheilzentrum			2064	1761	06753 96463 4502	www.gesundheitszentrum-glantal.de/sprachheilzentrum.html
+22	Gesundheitszentrum Glantal	Liebfrauenberg 32	Meisenheim	2066	1768	06753 910 0	www.gesundheitszentrum-glantal.de
+39	Alter Sportplatz			2060	4105
+44				2240	522
+38	Vereinsheim	Hauptstraße	Desloch	2181	1249
+39	Sporthalle - Turnverein Raumbach	Hauptstraße	Raumbach	2245	1628
+66	Pfälzisches Steinhauermuseum			2226	3129		http://steinhauermuseum.de
+66	Altes Rathaus & Historisches Museum Alsenz			2232	3133
+44				2213	4695
+38	TuS 1957 Nieder-Wiesen e.V.		Nieder-Wiesen	2227	4709
+39	Sportheim TuS Nieder-Wiesen			2227	4709
+45				2225	4711
+38,41	Vereinsheim FSV Rehborn			2290	1889
+38,42	Vereinsheim TC Rehborn			2289	1908
+72	Stadtbücherei Obermoschel			2272	2712
+66	Radiomuseum			2268	2717		radiomuseum-nordpfalz.de
+37	Burg-Hotel	Moschellandsberg 2	Obermoschel	2274	2845	06362 92100	burghotel-obermoschel.de
+33	Schwitzkasten			2264	3167	06362 6819966	schwitzkasten-alsenz.de
+74	GV 1848/79 e.V. Nieder-Wiesen	Hofweg 14	Nieder-Wiesen	2277	4754	06736 676
+24	Physiotherapie Praxis Nieder-Wiesen U. Sobieska	Zum Röthelstal 2	Nieder-Wiesen	2326	4764	06736 9097988		Nach tel. Vereinbarung
+86	Bürgerhaus	Kriegsfelder Straße 12	Nieder-Wiesen	2289	4767
+30	Praxis für energetisches Heilen	Karlstraße 5	Nieder-Wiesen	2331	4783	06736 960925	www.hypnoseheilpraktikerpraxispeil.de
+44				2303	4784
+46				2302	4785
+52				2304	4788
+30	Klangtasie Atelier	Wendelsheimer Straße 24	Nieder-Wiesen	2325	4790	0157 53280804	klangtasie-atelier.de	Mo–Fr 15:00–18:00; Do, Sa 10:00–19:00; Feiertag zu
+86	Bürgerhaus Alte Schule	Hauptstraße 45	Bärweiler	2413	995
+38	Vereinsheim SV Lauschied			2405	1292
+67	Donnersbergblick			2378	2535
+46			Nack	2491	4991
+38,42	TC Grün-Weiß Odernheim		Odernheim am Glan	2578	2073
+86	Bürgerhaus	Neugasse 7	Wendelsheim	2636	4899
+38	Vereinsheim			2742	194		www.flugsportverein-kirn.de
+67	Schönste Weinsicht			2715	932
+66	Rheinland-Pfälzisches Freilichtmuseum Bad Sobernheim	Nachtigallental 1	Bad Sobernheim	2708	1488
+53	Kegelbahn "Elsens Garten"			2715	1524
+87	Vereinsheim FN Odernheim am Glan			2659	2011
+23	Ärztehaus	Bahnhofstraße 2a	Odernheim am Glan	2666	2037
+39	Turnhalle	Turnhallstraße 6	Odernheim am Glan	2695	2039
+45				2690	2043
+87	Pallottinischer Freiwilligendienst	Staudernheimer Straße 1	Odernheim am Glan	2685	2051		pfdmaz.de
+1	Eaves			2674	2055
+67	Elsa Schmitt Turm			2655	4857		www.verschoenerungsverein-wendelsheim.de/projekte/
+67	Weinbergsturm Wendelsheim			2729	4991
+67	Zur schönen Aussicht			2829	71
+56	Reitanlage am alten Fahr	Meddersheimer Straße 51	Bad Sobernheim	2793	1378		http://www.reiten-macht-spass.de
+40,33	Sport & Fitness Center Bad Sobernheim	An der Brückenmühl 1	Bad Sobernheim	2821	1435
+42	Tennishalle			2778	1487
+40,42	Tennisclub Rot-Weiß e. V. Bad Sobernheim			2785	1504
+1	Dr. Ina Wallau-Schütt			2833	1530
+23	Dr. Gabriele Mayerhofer	Poststraße 33	Bad Sobernheim	2839	1555
+1	Drs. med. dent Chau The Van & Michael Löhnert	Münchwiesen 2	Bad Sobernheim	2829	1562
+37	Hubertussauna			2765	1564
+50				2788	1576
+23	Arztpraxis			2768	1582
+24	KPK Therapie und Training Krankengymnastik Praxis Kilz	Staudernheimer Straße 20	Bad Sobernheim	2842	1583
+54	Minigolf am Nohfels			2790	1600		nohfels-park.de/minigolf-bad-sobernheim
+40	TV-Halle Bad Sobernheim	Staudernheimer Straße 76	Bad Sobernheim	2832	1641
+40	Vereinsheim Hundesportverein Bad Sobernheim	Zum Staaren	Bad Sobernheim	2819	1647
+52				2825	1657
+39	Dr. Werner Dümmler Halle	Staudernheimer Straße	Bad Sobernheim	2831	1663
+40	Freibad am Rosenberg			2825	1725
+37	Saunarium Bad Sobernheim			2828	1726			Di–Do, Feiertag 10:00–22:00; Fr–Sa 10:00–23:00; So 10:00–20:00; Di 10:00–14:00 damensauna
+66	Mitmachmuseum "Nahe der Natur"			2763	1796		www.nahe-natur.com
+39	VFL Staudernheim Sporthalle			2773	1864
+0	Dr.med.Malcom Burls (Allgemeinmedizin)			2752	1905
+66	Kloster Disibodenberg			2764	2017
+66	Klostermuseum Scivias-Stiftung			2781	2038
+67	Hindenburgblick			2785	2216
+67	Montfortblick			2760	2603
+67	Rapunzelturm			2835	2608
+67	Alter Steinbruch Beutelfels			2821	2610
+67	Schlafender Riese			2840	2613
+67	Montfortblick			2788	2672
+46				2798	2985
+52				2797	2998
+56	Islandpferde-Reitschule		Altenbamberg	2791	3602	06709 911550	www.bruecklocherhof.de
+50				2813	3930
+67	Rabenkanzel			2814	3973
+23	Klaus Peper	Ibener Straße 28	Fürfeld	2756	3979		http://www.praxispeper.de	Mo–Fr 7:00–12:00, Mo 15:30–18:00, Do 15:30–19:00
+60	Schützenhaus des SV Wonsheim	An der L400	Wonsheim	2763	4333
+60	Schützenverein 1931 Wonsheim			2760	4335
+38	Sportlerheim des TSV Wonsheim	Fürfelder Straße	Wonsheim	2826	4562
+52				2822	4625
+29	Podologie Herzig			2829	4628			Mo–Fr 9:00–17:00
+26	Eva Scheuba			2817	4648	06703 3075300	www.systemaktiv.de
+56	Reithalle			2806	4685
+46				2939	843
+38	TuS 04 Monzingen e.V.	Zum Kaisergarten 4	Monzingen	2942	845		http://tus04monzingen.de
+0	Dorian Schulz	Hauptstraße 11	Monzingen	2948	920
+63,40	Modellflugverein Bad Sobernheim e. V.			2944	1406
+40	Wellness und Gesundheit Bad Sobernheim			2853	1467
+23	Dr. Willet			2878	1469
+66	Pförtnerhäuschen	Wilhelmstraße 37	Bad Sobernheim	2873	1492
+86	Kulturhaus Synagoge	Gymnasialstraße 9	Bad Sobernheim	2860	1503	06751 8545992	http://www.buecherei.bad-sobernheim.de
+23	Ärztehaus Bad Sobernheim	Malteserstraße 12	Bad Sobernheim	2866	1516
+87	So gut leben im Alter			2853	1523	06751 8566132	www.so-gut-leben-im-alter.de	Di 10:00–12:00, Do 14:00–16:00, Mo–So Nach Vereinbarung
+66	Heimatmuseum Priorhof	Priorhofstraße 16-18	Bad Sobernheim	2855	1536
+4		Steinhardter Straße 2	Bad Sobernheim	2851	1563
+52	Boule-Platz			2929	2189
+36				2867	2406
+39	Sporthalle TV Duchroth	Jahnstraße 1	Duchroth	2869	2424
+67	Lembergblick			2855	2669
+67	Aussichtspunkt Mercurtempel			2862	2679
+67	"Schönster Naheblick"			2889	2691
+67	Barbarablick			2923	2807
+55	Golfclub Nahetal			2947	3102		www.golfclub-nahetal.de
+86	Bürgerhaus Alsenztal	Burgstraße	Altenbamberg	2895	3354
+67	Winzeralm			2947	4357
+67	Martinstein			3041	387
+41	FCV Merxheim			2988	558
+46				2968	755
+52				2986	887
+39	Turnhalle	Beindestraße 18	Monzingen	2976	909		http://tus04monzingen.de
+24	Krankengymnastik Konrad Czarnowski	Birkenweg 8	Monzingen	3002	949	06751 6014
+67	Peterstich			3023	1058
+45				3000	1178
+55	Golf & Health Club Maasberg			3018	1516		www.golfclub-maasberg.de
+38	TUS Boos Vereinsheim			2968	2175
+67	Booser Blick			2962	2304
+67	Schönste Weinsicht 2020			2955	2734
+11,8	Drei-Burgen-Klinik	Zum Wacholder 2	Bad Kreuznach	3004	3370	06708 82 0	www.drei-burgen-klinik.de
+52				2997	3476
+67	Rotenfelsblick			3034	3511
+52				2977	4573
+39	Turnhalle			2968	4615
+66	Eckelsheimer Museum	Kirchstraße 6	Eckelsheim	2959	4840	06703 941799	http://www.eckelsheim.de/museum
+67	Rabenkanzel			3134	88
+67	Felsenköpfchen			3121	123
+86	Bürgerhaus			3141	215
+66	Altes Rathaus	Kreuzstraße 5	Simmertal	3146	218
+23	Praxis Dr. Becker			3070	284
+52				3082	307
+42	Vereinsheim Tennisfreunde Waldböckelheim e.V.			3083	2011
+38	Vereinsheim TUS Waldböckelheim			3105	2021
+50				3107	2028
+24	Praxis Sabine Weidmann, Krankengymnastik	Steinhardter Straße 43	Waldböckelheim	3122	2046
+0	Dr. med. Ulrich Niessen			3136	2144
+67	Heimbergturm			3088	2305
+67	Stauseeblick			3064	2891
+67	Weinbergshaus Kafels			3133	2948
+85	Vereinsheim SV Norheim e.V.			3140	3049
+38	ASV Heim			3106	3198
+66	Steinskulpturenpark			3082	3236		www.fondation-kubach-wilmsen.de
+66	Steinskulpturenmuseum			3082	3242		www.fondation-kubach-wilmsen.de
+50				3140	3327
+51	Redrock Pumptrack			3143	3331
+66	Künstlerbahnhof Ebernburg	Berliner Straße 77	Bad Kreuznach	3067	3408
+38,52	Bouleclub Rheingrafenstein	Alter Salinenweg 6	Bad Kreuznach	3086	3428
+67	Johanneslust			3062	3434
+23	Sven Sikora	Berliner Straße 66	Bad Kreuznach	3104	3435
+86	Begegnungsstätte Vielfalt	Kurhausstraße 43	Bad Kreuznach	3081	3439
+28	Praxis Falke	Bäderweg 1	Bad Kreuznach	3088	3442
+0,10	Dr. Bodo Winkler	Rheingrafenstraße 9	Bad Kreuznach	3105	3443
+1	Dr. Stefan Wild & Dr. Sabine Brück	Berliner Straße 60-64	Bad Kreuznach	3104	3445
+40	Thermalfreibad Rheingrafenstein			3078	3445		thermalfreibad-rheingrafenstein.de
+31	Dang's Thai-Massage	Schäferstraße 6	Bad Kreuznach	3114	3449
+22	Geriatrische Fachklinik Rheinhessen-Nahe			3107	3457
+29	Fußpflege Yvonne Weiser	Rotenfelser Straße 1	Bad Kreuznach	3116	3458
+23	Dr. Andreas Rabel	Goetheplatz 2	Bad Kreuznach	3111	3469
+57	Bootsverleih			3075	3471			Mi, Do 14:00–17:30; Fr–So, Feiertag 9:00–17:30
+1	Dr. Julian Schupp	Berliner Straße 18	Bad Kreuznach	3132	3480
+66	Naturstation Lebendige Nahe	Salinenhof 4	Bad Kreuznach	3092	3481		www.naturstation.org
+72	Evangelische öffentliche Bücherei	Nahestraße 21	Bad Kreuznach	3110	3482
+33	Champ's Sportcenter	Berliner Straße	Bad Kreuznach	3116	3482
+24	physioTEAM	Berliner Straße 7	Bad Kreuznach	3136	3485
+67	2-Bäder-Blick			3146	3537
+49	Hochseilgarten	Rheingrafenstraße 5414	Bad Kreuznach	3130	3710	0671 9208290	http://www.ropeventure.de
+60	Schützengesellschaft Wöllstein e.V.			3062	4467
+60	Schützengesellschaft Wöllstein 1928 e.V.	Barsac-Allee 99	Wöllstein	3062	4470
+67	Wasserturm Wöllstein			3059	4503
+40	Schwimmbad Wöllstein			3092	4516		www.woellstein.de/php/schwimmbad.php?=SID
+39	Sporthalle Realschule plus	Schulrat-Spang-Straße 7	Wöllstein	3085	4549
+0	Hausarztpraxis Kämper Wöllstein	Anton-Brüll-Weg 17	Wöllstein	3072	4579	067033484	www.hausarztpraxis-woellstein.de	Mo–Fr 7:00–12:00; Mo, Do 13:30–18:00; Di, Fr 13:30–15:30
+26	Praxis für Ergotherapie			3137	4596
+1	Dr. Erwin Aksoy			3145	4631
+86	Kulturhalle	Wöllsteiner Straße 6	Gumbsheim	3119	4848
+67	Jakobskanzel			3196	25
+67	Räuberblick			3195	30
+67	Falkenstein			3195	34
+67	Uhu-Warte			3171	50
+67	Felsengarten			3172	74
+0	Praxis Alla Schäfer	Weinbergsweg 2	Waldböckelheim	3192	2180		praxis-alla-schaefer.de
+1	Dr. A. Minninger			3171	2192
+52				3159	2198
+45				3151	2198
+36				3159	2199
+67	Götzenfelsblick			3150	3215
+67	Bastei			3173	3312
+67	Panoramatafel			3168	3354
+39	Stadion Salinental			3228	3541
+45				3233	3547
+46				3234	3552
+67	Münsterblick			3207	3592
+23	Dr. Ayman Hemeda			3232	4026
+42	TC Wöllstein			3158	4742
+67	Rabenkopf			3293	767
+66	Kleinbahnmuseum			3332	1817		rgebhard.de/seite230.htm
+52				3330	2146
+67	Schöne Aussicht			3275	2233
+23	Dr. med. Schreiner	Weinbergsblick 1	Weinsheim	3340	2671
+46				3322	2683
+52				3323	2687
+42	TC Weinsheim			3334	2701		www.weinsheim.de/index.php?id=161
+41,46,44	SG Weinsheim			3341	2702		www.sgweinsheim.de
+67	van Recums Blick			3326	3449
+57	Kanu-Slalomstrecke			3276	3492
+4	Klinik Viktoriastift	Cecilienhöhe 3	Bad Kreuznach	3297	3506	0671 83550	www.klinik-viktoriastift.de
+16	Valeara psychiatrische Tagesklinik	Salinenstraße 135	Bad Kreuznach	3315	3508		www.valeara.de/standorte-leistungen/valeara-bad-kreuznach
+40	Hallenbad	Saline Theodorshalle 17	Bad Kreuznach	3256	3516
+57	Kanu-Sport-Verein Bad Kreuznach			3272	3518
+40	Salinenbad			3255	3534
+73	Musikunterricht im Rebenhof	Salinenstraße 97	Bad Kreuznach	3347	3536		www.musikunterricht-im-rebenhof.de
+39	Sporthalle Berufsbildende Schulen	Ringstraße 13	Bad Kreuznach	3342	3545
+46				3250	3550
+1	Zahnarztpraxis Kessler			3337	3693
+1	Both	Rheinstraße 17	Bad Kreuznach	3338	3711
+39	Sporthalle	Kleiststraße	Bad Kreuznach	3293	3733
+1	Dr. med. dent. Julia Herrmann			3293	4033
+52				3262	4042
+50				3264	4045
+56	Semendishof			3427	382
+36				3371	1723
+1	Zahnarzt Dr. med. dent. Andreas Minninger	Winterburger Straße 12a	Bockenau	3370	1796
+24	Physiotherapeut Kawos Nassiri	Raiffeisenstraße 5	Weinsheim	3390	2800	06758 8785
+50				3428	3066
+40	Freibad Rüdesheim			3427	3072
+46				3429	3078
+52				3430	3078
+86	Bürgerhaus	Kurt-Schumacher-Straße 2	Rüdesheim	3440	3123
+40	Verein der Hundefreunde Bad Kreuznach und Umgebung e.V.			3385	3390		www.hundefreundebadkreuznach.de
+67	Karls Ruhe			3353	3472
+54	Minigolf im Oranienpark	Kaiser-Wilhelm-Straße 25	Bad Kreuznach	3377	3525	0175 3881492	www.bad-kreuznach-tourist.de/aktiv-und-natur/minigolf/	Fr–So 12:00–17:30
+40	crucenia thermen	Kurhausstraße 26	Bad Kreuznach	3420	3529	0671 99 1426	crucenia-thermen.de	Mo–So 8:00–21:00
+52	Boule			3365	3533
+36				3378	3534
+24	Crucenia Gesundheitszentrum			3424	3536
+79	Loge			3423	3539
+6	OCU PRO Augenärzte			3417	3546
+37	Bäderhaus	Kurhausstraße 23	Bad Kreuznach	3410	3548		baederhaus.de	Mi–Fr 13:00–22:00; Sa 10:00–22:00; So 10:00–20:00
+18	ACURA Rheuma-Ambulanz			3413	3550	0671 932266	kh-acura-kliniken.com
+22	ACURA Rheuma-Akutzentrum	Kaiser-Wilhelm-Straße 9-11	Bad Kreuznach	3403	3556	0671 930	kh-acura-kliniken.com
+1	Kessler			3385	3558
+8	Dr Matheis			3387	3563
+4	Kutzner/Rogoß			3386	3576			Nach Vereinbarung
+1	Zahnarztpraxis am Kurpark			3391	3579			Mo–Do 8:30–13:00, Mo, Di, Do 13:30–17:30, Fr 8:30–13:30
+72	Stadtbibliothek	Kreuzstraße 69	Bad Kreuznach	3418	3582		www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtbibliothek	Mo 14:00–18:00; Di–Fr 10:00–18:00; Sa 10:00–13:00
+77	VHS Bad Kreuznach	Kornmarkt 5	Bad Kreuznach	3439	3582	0671 800723	vhs-bad-kreuznach.de
+10	Ludwig Hain			3443	3583			Mo–Fr 7:30–12:00, Di 14:30–17:30
+66	Cauer-Haus	Rheingrafenstraße 1	Bad Kreuznach	3393	3583		www.cauer-haus.de
+66	Atelier			3392	3584
+80	Cineplex	Kreuzstraße 57-67	Bad Kreuznach	3420	3585		www.cineplex.de/bad-kreuznach/
+31	Tebpatan	Kreuzstraße 47	Bad Kreuznach	3428	3589		http://thaimassage-badkreuznach.com
+1	N. Huber			3405	3593
+5	Dr. Berger und Dr. Walkenbach	Kreuzstraße 36	Bad Kreuznach	3435	3597	0671 27527	www.hautaerzte-bad-kreuznach.de	Mo–Fr 7:30–11:30; Mo, Di, Do 14:30–17:00
+72	Wolfgangchor Heimatbibliothek			3422	3601
+28,16	Praxis für Kinder- und Jugendpsychiatrie	Kreuzstraße 24	Bad Kreuznach	3440	3605	0671 4821595
+2	Kieferorthopädie Franka Sickel	Kreuzstraße 24	Bad Kreuznach	3440	3606	0671 20353850	dr-sickel.de
+24	Rausch	Mannheimer Straße 146	Bad Kreuznach	3428	3606
+16,28	Praxis für Kinder- und Jugendpsychiatrie und -psychotherapie Dres. med. Steiner / …	Römerstraße 18-20	Bad Kreuznach	3435	3617	0671 4821595
+39	Theodor Fliedner Halle	Ringstraße 67	Bad Kreuznach	3371	3620
+0	Hausarztpraxis Kryston	Ringstraße 64a	Bad Kreuznach	3372	3632	0671 73066	www.praxiskryston.de	Mo, Di, Do 8:00–13:00, Mo, Do 16:00–18:00, Mi, Fr 8:00–12:00
+23	Facharzt-Zentrum	Ringstraße 60 a	Bad Kreuznach	3372	3634
+15	Neurozentrum Nahe			3373	3634		www.neurozentrum-nahe.de
+22	Diakonie Klinik	Ringstraße 64	Bad Kreuznach	3368	3636	0671 6050	www.kreuznacherdiakonie.de/diakonie-kliniken-bad-kreuznach
+10	Eissner Sormaz	Wilhelmstraße 74	Bad Kreuznach	3425	3638	0671 839090	http://www.praxis-eissner-sormaz.de	Mo 7:30–11:00; Mo 14:30–17:00; Di 7:30–11:00; Mi 7:30–11:00; Do 7:30–11:00; Do 14:30–17:00; Fr 7:30–11:00
+1	Dr. Goecke-Zosel			3425	3640			Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–11:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+3	Barbara Lunnebach		Bad Kreuznach	3435	3643
+27	Sprachimpuls - Praxis für Logopädie	Wilhelmstraße 84-86	Bad Kreuznach	3423	3644			Mo–Fr 8:45–18:00
+3	Dorothe Engers	Wilhelmstraße 84-86	Bad Kreuznach	3422	3645
+40	MTV Bad Kreuznach	Konrad-Frey-Straße 16	Bad Kreuznach	3397	3664
+45				3405	3684
+4	Kinderarzt		Bad Kreuznach	3356	3688			Mo–Fr 8:00–12:00
+39	Konrad-Frey-Halle			3405	3698
+33	Clever fit	Alzeyer Straße 23	Bad Kreuznach	3412	3726
+8	Das Gesundheitshaus Fuchs+Möller			3396	3730
+33	Fitness First	Hannah-Arendt-Straße 4	Bad Kreuznach	3406	3758		www.fitnessfirst.de/clubs/bad-kreuznach	Mo–Fr 6:00–24:00, Sa, So 9:00–21:00
+69	Bundesstützpunkt Trampolin	Hannah-Arendt-Straße 7	Bad Kreuznach	3407	3767
+36				3413	3782
+26	Praxis für Ergotherapie Kath & Köppe			3363	3787
+1	Dr. Geib & Fischer	Alzeyer Straße 81	Bad Kreuznach	3363	3788	0671 7948707	www.zahnarzt-dr-geib.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+0	Dr. med. Giehoff	Dürerstraße 21	Bad Kreuznach	3410	3824	0671 73073		Mo 8:00–11:00, 14:00–15:30; Di 8:00–11:00, 15:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–17:30; Fr–Sa 8:00–10:00
+45				3375	3842
+44				3407	3876
+40	Freibad Bosenheim			3432	4118
+44				3383	4528
+52				3483	466
+67	Wasserhaus Sandkaut			3478	1039
+56	Reitanlage Rehbach			3521	1504
+39	Turnhalle	Am Sportfeld 1	Rüdesheim	3468	3082
+38	Vereinsheim	Am Sportfeld	Rüdesheim	3463	3091
+39	Rosengartenhalle	Nahestraße 17	Rüdesheim	3455	3095
+1	Pogarell-Baum & Furkhard Baum	Nahestraße 37	Rüdesheim	3453	3126		ruedesheim-nahe.de/wirtschaft/gesundheit/zahnarzt-pogarell-baum-karin-baum-burkhard/
+72	Gemeindebücherei Rüdesheim			3457	3127
+0	Praxis Alla Schäfer	Nahestraße 43	Rüdesheim	3453	3133		praxis-alla-schaefer.de
+23	Dr. Stefan Kurz	Nahestraße 47	Rüdesheim	3453	3138		www.praxis-dr-kurz.de
+45				3471	3441
+50				3473	3446
+66	Römerhalle	Hüffelsheimer Straße 11	Bad Kreuznach	3457	3469			Di 10:00–13:00, Mi–Fr 10:00–16:00, Sa, So 11:00–17:00; Feb zu
+66	PuK Museum für PuppentheaterKultur	Hüffelsheimer Straße 5	Bad Kreuznach	3463	3475	0671 8459185		Di 10:00–13:00, Mi–Fr 10:00–16:00, Sa, So, Feiertag 11:00–17:00; Feb zu
+66	Schlossparkmuseum	Dessauer Straße 49	Bad Kreuznach	3466	3504
+24	Ortho Train			3478	3537			Mo–Fr 7:00–19:00
+78	Casa Una	Gerbergasse 1	Bad Kreuznach	3463	3554	0177 3033156	www.casa-una-in-bad-kreuznach.de
+86	Projekthaus KH			3463	3560		projekthaus-kh.de
+39	Jahnhalle	Hochstraße 27	Bad Kreuznach	3480	3568	0671 32278
+78	Kunstwerkstatt			3451	3575		kunstwerkstatt-kh.de
+44				3492	3582
+86	Jugend- und Kooperationszentrum Die Mühle	Mühlenstraße 23	Bad Kreuznach	3452	3594		www.die-muehle.net
+75	Tanzschule Daub-Volk	Kirschsteinanlage 2	Bad Kreuznach	3458	3602	0176 22233886	http://www.daubvolk.de
+23	Haus St. Elisabeth	Mühlenstraße 37	Bad Kreuznach	3460	3605
+21	Dialysezentrum	Mühlenstraße 47	Bad Kreuznach	3477	3619
+23	Ärztehaus Sankt Marienwörth	Mühlenstraße 41	Bad Kreuznach	3470	3621
+39	Sporthalle	Heidenmauer 14	Bad Kreuznach	3479	3659
+39	Jakob-Kiefer-Halle	Heidenmauer 12	Bad Kreuznach	3480	3694
+39	Friedrich-Moebus-Sport-Park			3537	3710
+33	NaheVital	Planiger Straße 100	Bad Kreuznach	3476	3716	0671 8963000	fitnessstudio-badkreuznach.de
+45				3536	3718
+53	Buddies Bowling	Planiger Straße 106	Bad Kreuznach	3475	3733		www.buddies-bowling.de
+33	Basic-Fit	Schwabenheimer Weg 103	Bad Kreuznach	3476	3795		www.basic-fit.com
+61	VfF Billard	Bosenheimer Straße 219	Bad Kreuznach	3467	3825		vff-badkreuznach.de	Fr 19:00–23:00
+44				3452	3848
+42	Tennis-/Squashhalle	Riegelgrube 2	Bad Kreuznach	3468	3894		sportcenter-bad-kreuznach.de
+33	Fitnesscenter Sports	Riegelgrube 4	Bad Kreuznach	3465	3900
+33	Fitnesscenter Mc Ladies	Riegelgrube 3a	Bad Kreuznach	3475	3910
+69	Madagasga	Industriestraße 10	Bad Kreuznach	3543	3913	0671 7967041	madagasga-kinderland.de
+49	Gravity Boulderhalle	Industriestraße 12	Bad Kreuznach	3547	3922	0671 970 43 618	www.gravity-kh.de	Mo–Sa 11:00–23:00; So, Feiertag 11:00–22:00
+33	Merkelbach			3520	3935
+8		Schwabenheimer Weg 66	Bad Kreuznach	3511	3939		www.faber-praxis.de
+0,10		An der Pforte 9	Bad Kreuznach	3479	4106		www.dspb.eu
+33	CrossFit	Vordere Gewerbestraße	Pfaffen-Schwabenheim	3500	4402		crossfitkh.com
+0		Klostergasse 14	Pfaffen-Schwabenheim	3502	4530
+56	Pferdepension Sonnenhof			3520	4599	06701 7877	http://www.pferdepension-sonnenhof.de
+42	Tennisclub 1972 e. V. Sprendlingen			3548	4849		www.tennisclub-sprendlingen.de
+40	Freibad Sprendlingen	Außerhalb 15	Sprendlingen	3539	4853
+60	Schießkino Soonwald	Industriepark Pferdsfeld 26	Bad Sobernheim	3602	1117		www.schiesskino-soonwald.de
+0		Mühlenstraße 3	Winterburg	3612	1529		www.ihrsportarzt.de
+23	Praxis Dr. Benahmesh	Hauptstraße 15	Roxheim	3646	3132
+44				3638	3221
+1	Dr. med. dent. S. Scharnow	In der Oberwiese 2	Hargesheim	3641	3229
+46				3587	3248
+72	Bücherei			3627	3285
+45				3631	4154
+0	Praxis am Wißberg	Am Schwabenheimer Weg 2	Sprendlingen	3614	4766	06701 7514	www.praxis-am-wissberg.de
+0	Prömper/ Kirchmeier-Hain, Allgemeinmedizin	Friedrich-Ebert-Straße 10		3603	4821	06701 1371	praxis-proemper-kirchmayer-hain.jimdo.com	Mo, Di, Do 7:30–14:00, 16:00–19:00; Mi 7:30–13:00; Fr 7:30–14:00; Feiertag zu
+77	Volkshochschule Sprendlingen		Sprendlingen	3615	4840
+86	Bürgerhaus Sprendlingen	Marktplatz 4	Sprendlingen	3604	4861
+66	Sprendlinger Heimatmuseum	St. Johanner Straße 14	Sprendlingen	3603	4882	06701 901134	www.sprendlingen.de/kultur/museen/
+45				3649	4898
+38	Vereinsheim TSG-Sprendlingen	Am Weiher	Sprendlingen	3640	4905
+73	Musikschule Sprendlingen	Schimmertstraße 6	Sprendlingen	3605	4909	06701 7058	www.ralf-worf.de
+73	Katrina Hahn Musikunterricht	Wassergasse 8	Sprendlingen	3612	4911	06701 911177
+53	Kegelbahn Wißberghalle			3609	4947	06701 1681		Nach Vereinbarung
+86	Kinder und Jugendcafe Sprendlingen	Stettiner Straße 1	Sprendlingen	3611	4950			Mo–Fr 8:00–12:00; Do 14:00–18:00
+56	Reiterhof "Am Wiesengrund"	Am Wiesengrund 9	Ippenschied	3665	1304	06756 1347	http://www.ippenschiedpferde.de
+67	Kanzel Hahn			3659	1514
+56	Reithalle			3670	2987
+67	XXL-Stuhl			3685	3030
+30,25	Osteopathie Tom Neu	Arthur-Rauner-Str. 4	Hargesheim	3692	3202		www.osteopathie-tomneu.de
+0	MVZ Forum Valentinum	Arthur-Rauner-Straße 4	Hargesheim	3692	3204	0671 92068600	www.centrichealth.de/standorte/mvz-forum-valentinum-hargesheim/
+26	Ergotherapie Silke Greß	Arthur-Rauner-Straße 4	Hargesheim	3693	3205		http://www.ergotherapie-gress.de
+8	Orthopädie Rhein-Nahe	Arthur-Rauner-Straße 4	Hargesheim	3693	3205	0671 4836990	www.orthopaedie-rhein-nahe.de/kontakt/hargesheim
+0	Praxis Alla Schäfer	Alfred-Delp-Straße 11	Hargesheim	3657	3320		praxis-alla-schaefer.de
+66	Scheune			3706	3664
+45				3655	4910
+67	Alteburgturm			3801	467			Immer offen
+39	Gemeindehalle			3781	1329
+40	Schwimmbad Winterbach			3794	1329		http://winterbachsoonwald.de/vereine/schwimmbad/
+40	Freibad			3826	1950
+52				3796	2979
+44				3791	2983
+66	Feldbahnmuseum Guldental			3813	3525		www.feldbahnmuseum-guldental.de	1. Mai; 3. Okt; Jun–Sep 1. So im Monat
+50				3756	3881
+40	Freibad Wallhausen			3897	2593
+50				3898	2612
+67	Soonwaldblick			3924	2619
+1	Dr. Scharnow	Mühlenstraße 14	Wallhausen	3904	2623		zahnarzt-in-wallhausen.de
+86	Jugendtreff Bunker	Hauptstraße 80	Wallhausen	3896	2660		http://bunker-wallhausen-ev.de
+0	Dr. Münch			3897	2682
+45				3881	2696
+67	Platz der Rotweinfreunde			3908	2702
+39	Gräfenbachtalhalle	Bahnhofstraße 5a	Wallhausen	3874	2708
+46	VSC Guldental			3900	3518
+45				3898	3523
+46				3883	3929
+40	Freibad Langenlonsheim	Am alten Mühlengraben 13	Langenlonsheim	3888	3932		freibad-lalo.de	Di–So 11:00–19:00
+38	TC Rot-Weiß Langenlonsheim - Vereinsheim	Am Alten Mühlengraben 9	Langenlonsheim	3894	3952
+42	Tennishalle	Am Hallenbad 10	Gensingen	3932	4250
+50				3928	4261
+45				3925	4266
+40	Hallenbad	Am Hallenbad 2	Gensingen	3941	4269
+46				3926	4270
+36				3916	4275
+27	Prolog			3926	4282	06727 896757	prolog-praxis.de	Termine nach Vereinbarung
+24	PhysioVital Gensingen			3927	4283	06727 8941552	www.physiovital-mainz.de	Termine nach Vereinbarung
+0,6,3,16	Medizinisches Versorgungszentrum Gensingen			3929	4283	06727 895888	mvz-gensingen.de	Mo, Di, Do 8:00–18:00, Mi 8:00–15:00, Fr 8:00–16:00
+23	Die Bandscheiben Klinik			3929	4284	06727 9339 0	bandscheiben.de	Mo–Mi 7:30–17:00, Do 7:30–18:00, Fr 7:30–13:00
+26	Ergotherapiepraxis Kerstin Scherer			3927	4284	06727 8976466	ergo-gensingen.de	Termine nach Vereinbarung
+8	Dr. med. Hans-Rudolf Weiß			3928	4284	06727 89404 0	skoliose-dr-weiss.com	Termine nach Vereinbarung
+1	Zahnarztpraxis Gensingen			3928	4284	06727 8111	www.zahnarztpraxis-gensingen.de	Mo, Di, Do 8:00–13:00, 14:30–18:00, Mi, Fr 8:00–13:00
+23	Schmerztherapie Klinge			3927	4284	06727 892796	www.schmerztherapie-klinge.de/schmerztherapie-bad-kreuznach/	Mo–Mi, Fr 8:30–12:30, Di 15:00–19:00
+67	PLACE DE JOSEFINE			3872	4681
+67	Plackenstein			4023	340
+46				4043	2024
+72	Bibliothek Spabrücken			3997	2124
+1	Zahnärztehaus Dr. med. dent. Georg Weigel	Kreuznacher Straße 21	Windesheim	4037	3170
+23	Dr. med. Margit Umbreit-Luik			4036	3172
+67	Kreuz			3985	3390
+67	Guldenbachblick			3961	3567
+72	Bibliothek Sprendlingen-Gensingen			3966	4232			Di 15:00–17:00; Mi 16:30–18:30; Do, Fr 10:00–13:00
+66	Weindorfmuseum	Backhausstraße 35	Horrweiler	3983	4663
+67	Hohe Klopp			4128	88
+67	Donnersberg-Blick			4097	2674
+56	Sohlwieser Hof	Sohlwieser Hof	Windesheim	4059	2681
+40	Schwimmbad Windesheim			4075	3109
+66	Orgel Art Museum	Hauptstraße 52	Windesheim	4116	3195	06707 2429700	www.orgelartmuseum.org	Fr–So, Feiertag 11:00–17:00
+67	Soonwaldblick			4130	3226
+36				4097	3638
+60	SV Langenlonsheim			4076	3736		www.sv-langenlonsheim.de
+67	Rheinblick			4129	3764
+72	Gemeinde-Bücherei			4077	4836
+86	Bürgerhaus Schöneberg	Hauptstraße 37	Schöneberg	4206	2502			Mo 18:00–19:00; Do 10:00–12:30, 14:00–17:00
+33	MYGYM PRIME	Lohrgraben 11	Waldlaubersheim	4238	3224
+63	MFC-Untere-Nahe			4153	3768
+72	Katholische öffentliche Bücherei	Steuerstraße 7	Bingen am Rhein	4226	4659
+67	Storchenbrunnen			4239	4754
+39	Sportpark			4294	193
+51	Übungsparcour Flowtrail			4291	2616
+24	Praxis Kieber			4326	2689	01512 0148484	www.praxiskieber.de	Mo–Do 14:00–20:00; Fr 7:00–20:00; Sa 8:00–20:00
+40	Soonwald Spa	Am Buchenring 6		4335	2717	06724 600490		Mo–So 7:00–21:00
+55	Golfanlage Stromberg Schindeldorf			4303	2723
+52				4327	2794
+46				4252	3308
+36				4293	3325
+44				4290	3327
+67	Dombergkuppel			4263	3337
+86	Bürgerhaus	Weinbergstraße 21	Dorsheim	4255	3752		www.dorsheim.de/html/buergerhaus.html
+67	Aussichtspunkt			4350	3894
+67	Aussichtspunkt			4305	3906
+33	Rhein-Nahe Sport & Fitness Center	Saarlandstraße 379	Bingen am Rhein	4345	4139
+67	Aussichtspunkt Friedenskreuz			4305	4745
+67	Dromersheimer Hörnchen			4274	4751
+67	Bismarckturm			4372	206		www.bismarcktuerme.de/ebene4/rhpf/sargenr.html
+40	Panorama-Bad	Neupfälzer Weg	Stromberg	4413	2694	06724 6057979	http://www.panorama-bad-stromberg.de	Di–So 10:00–20:00; Mo 14:00–20:00
+46				4409	2704
+24	Praxis für Physiotherapie Rupert Spaniol	Im Zwengel 8	Stromberg	4439	2707	06724 603855
+72	Öffentliche Bücherei Stromberg			4427	2721			Mo, Di, Do 16:00–18:30; Sa 9:30–11:30
+66	Heimatmuseum Stromberg	Gerbereistraße 20	Stromberg	4445	2725	06724 6447	heimatmuseum-stromberg.de	So, Do 15:00–17:00
+36				4351	2727
+67	Schöne Aussicht			4392	2819
+84	Angelsportverein Bingen am Rhein 1924 e.V.		Bingen am Rhein	4443	4003		www.asvbingen1924.de
+38	Sportheim SPVGG Dietersheim	Sandstraße 35	Bingen am Rhein	4358	4142
+66	Heimatmuseum Ockenheim			4431	4754
+45				4429	4757
+38,48	Turnverein 1895 e.V. Ockenheim			4434	4762		www.turnverein-ockenheim.de
+67	Balkon Rheinhessen			4374	4856
+67	Johannisberger Türmchen			4391	4954
+67	Unter den Birken			4474	549
+24,25	Osteopathie Martina Schultheiß			4465	2149		schultheiss-osteopathie.de
+58	Hunsfels-Tauchen			4479	2680		www.hunsfels-tauchen.de
+45				4472	2892
+50				4471	2893
+52				4461	2918
+42	Tennishalle „Zum Postpfad“			4489	3223
+1	Zahnarztpraxis Dr. med. dent. Ulla Westphal und Kolleginnen			4532	3314
+87	Malteser Hilfsdienst Ortsgruppe Waldalgesheim	Gartenstraße 14a	Waldalgesheim	4526	3319	06721 36100	www.malteser-waldalgesheim.de
+10,0	Internistisch-Hausärztliche Praxis (Iqbal A. Faqiryar)			4521	3348
+23	Altenheim Carpe Diem			4531	3359
+0	Allgemeinmedizin Münster-Sarmsheim			4474	3966	06721 97000	mvz-gensingen.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 16:00–18:00; Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+1	Dr. med. dent. Ingeborg Hornbach	Rheinstraße 20	Münster-Sarmsheim	4490	3967	06721 44088		Mo–Fr 8:30–12:30, Mo, Di, Do 14:30–18:00
+38	TRV "Rhenania" Bingen 1897 e.V.	Saarlandstraße	Bingen am Rhein	4545	3982
+33	Fitness Pur			4520	4004
+24	Physio Aktiv			4519	4005
+77	Volkshochschule und Musikschule Bingen am Rhein			4495	4033
+1	Dr. Stein	Hitchinstraße 29b	Bingen am Rhein	4503	4063	06721 994636	www.drstein.dental
+45				4480	4064
+45				4465	4067
+46				4461	4069
+33	California Fitness	Dromersheimer Chaussee 26	Bingen am Rhein	4463	4160	06721 41333	www.california-bingen.de
+23	Ärztliche Gemeinschaftspraxis Bingen	Dromersheimer Chaussee 29b	Bingen am Rhein	4459	4160	06721 41854	http://www.hausarzt-bingen.de
+38	Turnerschaft Alemannia e.V.	Berlinstraße 80	Bingen am Rhein	4534	4201		talemannia.de
+53	Am Bahnhof			4499	4658
+0	MVZ Gensingen, Praxis Ockenheim	Bahnweg 12	Ockenheim	4468	4676			Mo 8:00–12:00, 16:00–18:00, Di 8:00–12:00, 16:00–18:00, Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00, Fr 8:00–12:00
+1	Dr. Bremer			4450	4685
+46				4471	4721
+38	Vereinsheim TSV Riesweiler 04			4557	732
+40	Argenthaler Waldsee			4584	962		argenthal.de/waldsee	Mai–Sep Mo–So 9:00–21:00
+46				4590	966
+56	Soonwald Quarter Horses	Hellweg 27	Seibersbach	4618	2082	06724 6385	www.soonwald-quarter.eu
+39	Sporthalle	Soonwaldstraße 20	Seibersbach	4603	2105
+33	Fitnesshalle			4604	2110
+53	Kegelbahn			4599	2123
+40	Freibad Stromberg			4613	2131
+28	Praxis Michael Funk			4624	2133	0176 34105858	www.herzenshelfer.de
+72	Öffentliche Bücherei Seibersbach			4621	2184		http://www.buecherei-seibersbach.de	Mo 17:00–18:30; Do 8:30–9:30
+39	Sporthalle Grundschule			4645	2204
+56	Hofmann			4594	2281
+63	FMG Waldalgesheim			4597	3151
+0,9,25	Gemeinschaftspraxis Dr. Gerlach & Dr. Rimoldi			4560	3682		http://www.dr-klaus-gerlach.de
+40	Naturerlebnisbad Bingen	Wilhelm-Beumer-Weg	Weiler bei Bingen	4610	3758	0672132735	naturbad.rheinwelle.com
+86	Familienzentrum Josef Metzroth			4648	3863			Mo–Fr 8:00–16:30
+0	Praxis Hosam Azar	Koblenzer Straße 5	Bingen am Rhein	4643	3892		www.praxisazar.de	Mo–Fr 8:00–12:00, Di, Do 16:00–18:00
+67	Rhein-Nahe-Blick			4571	3904
+87	DRK Ortsverein Bingen / Rhein-Nahe	Stefan-George-Straße 18a	Bingen am Rhein	4634	3932	06721 994660	www.drkovbingen.de
+35	BVTBC	Gaustraße 20	Bingen am Rhein	4629	3937			Mo 19:30–22:00; Do 19:30–22:00
+39	Sporthalle Grundschule			4634	3993
+67	Kaiser-Friedrich-Turm		Bingen am Rhein	4589	4006
+39	Sporthalle SGG Bingen	Waldstraße 36A	Bingen am Rhein	4637	4006
+63	Flugplatz Albatros Modellfluggruppe Gau-Algesheim e.V.			4610	4981
+63	HMFV - Hunsrücker Modellflugverein Simmern e.V.			4702	420
+67	Hochfelschen			4699	2002
+45				4654	2532
+36				4682	3386
+67	Rheinblick			4676	3645
+67	Prinzenkopf			4697	3729
+67	Aussichtspunkt Elisenhöhe			4682	3775
+39	Sporthalle Grundschule am Mäuseturm	Herterstraße 35		4676	3807
+36				4700	3823
+79	Tunneltheater			4701	3827
+46				4695	3840
+50,51	BMX Skater			4693	3845
+0	Dr. (Rus) I. Gurvici	Schlossstraße 1	Bingen am Rhein	4665	3864	0672135665	sites.google.com/site/gurvici/home	Mo 8:00–12:30, Di–Fr 8:00–11:30, Di, Fr 15:00–17:30
+33	AG Essential	Koblenzer Straße 42	Bingen am Rhein	4667	3869		essential-fitnessstudio.de	Mo–Fr 5:00–24:00, Sa, So 7:00–24:00
+86	ZWOZWO Stadtteilzentrum Bingerbrück	Koblenzer Straße 22	Bingen am Rhein	4656	3881
+0,25	Arzt für Allgemeinmedizin, Chirotherapie und Notfallmedizin			4673	3890			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+30	VitaBrunn - Zentrum für Gesundheit und Ernährung			4672	3890			Mo, Do 7:30–13:00, 17:00–19:00; Di, Mi, Fr 7:30–13:00; Feiertag zu
+8,24	Orthopädie Rhein-Nahe Partnerschaft			4672	3890
+67	Visualisierung Kloster Rupertsberg			4673	3909
+77	Volkshochschule und Musikschule Bingen am Rhein	Freidhof 11	Bingen am Rhein	4671	3918
+86	Kulturzentrum	Freidhof 11	Bingen am Rhein	4672	3920
+66	Stefan-George-Haus	Freidhof 9	Bingen am Rhein	4674	3925		www.bingen.de/stadt/buergerservice-online/wichtige-adressen/d-stefan-george-museum-815446236	Sa 14:00–17:00
+66	Museum am Strom	Museumstraße 3	Bingen am Rhein	4697	3926	06721 184350		Di–So 10:00–17:00
+72	Bücherei³	Basilikastraße 6	Bingen am Rhein	4669	3928	06721 184 644	www.bingen.de/kultur/buecherei-3	Mo 14:00–18:00; Di 10:00–19:00; Do 14:00–19:00; Fr 10:00–13:00; Sa 10:00–14:00
+31	Ban Thai Massage und Fußpflege	Basilikastraße 10	Bingen am Rhein	4672	3929	06721 2017024 26		Mo, Di, Do, Fr 10:00–19:00; Mi 10:00–13:00
+1	Zahnärtze Dr. Ross			4673	3931	06721 799 000	www.zahnaerzte-roos.de
+31	Sala Long Thai-Massage			4673	3934			Mo–Fr 10:00–19:00; Sa 10:00–17:00
+86	Jugendhaus Bingen e.V.	Rheinstrasse 2	Bingen am Rhein	4686	3934	06721 2820	www.fsa-bingen.de/jugendhaus-bingen.html	Mo 8:00–20:00; Di–Do 13:00–20:00; Fr 16:00–20:00
+33	Körperformen			4689	3937	06721 201 98 20	www.xn--krperformen-rfb.com/studios/ems-training-bingen/
+23	Schmerztherapie Rieger			4673	3938			Mo–Do 8:00–13:00
+31	Sawasdee Massage			4685	3938	06721 497 898		Mo–Sa 10:00–17:00; Nach Vereinbarung; So, Mo, Feiertag zu
+24	sport med physio Bingen			4672	3939
+31	Siam Day Spa	Fruchtmarkt 7	Bingen am Rhein	4688	3939	06721 3093190	http://www.siam-day.de	Mo–Fr 10:00–20:00; Sa 10:00–16:00
+24	Theraphysis			4689	3942	06721 13867
+31	Suphap Massagen			4661	3942			Mo–Fr 10:00–18:00; Sa 10:00–14:00
+4	Fachärztin für Kinder- und Jugendmedizin			4689	3942			Mo–Do 8:30–12:00, Mo, Di, Do 14:30–18:00, Fr 8:30–14:00
+14	Diabeteszentrum Bingen	Salzstraße 29	Bingen	4680	3953	06721 153549	http://www.gemeinschaftspraxis-schwabenheim.de	Mi, Fr 8:30–12:00
+1,2	Dr. Hohensee & Kollegen	Salzstraße 29	Bingen	4680	3953	06721 990899	www.smile-function.de	Mo, Do 8:00–12:00, 13:00–17:00
+87	Studentische Verbindung Amicitia-Ceres e.V.	Vorstadt 16	Bingen am Rhein	4689	3964		http://amicitia-ceres.de
+67	Riedelruhe			4655	3965
+67	Bergfried			4659	3966			Nov–März zu; Apr–Okt Mo–So 8:00–18:00
+22	Heilig-Geist-Hospital Bingen	Kapuzinerstraße 15-17	Bingen am Rhein	4684	3968	06721 9070	www.heilig-geist-hospital.de
+23	Ärztehaus	Kapuzinerstraße 19	Bingen	4682	3973
+1	Zahnärztliche Praxisgemeinschaft Dr. med. dent. Oliver Weis und Armin Pothmann	Martinstraße 1	Bingen	4677	3982	06721 14466		Mo, Di, Do 9:00–13:00, 15:00–18:00; Mi, Fr 9:00–13:00
+78	Jazzclub Binger Bühne	Martinstraße 3	Bingen am Rhein	4674	3983
+80	Kikubi Programmkino Bingen	Mainzer Straße 9	Bingen am Rhein	4683	3987		kikubi.de	Programmkino, Terminplan auf website
+66	Lotsenhaus	Hindenburganlage	Bingen am Rhein	4702	3990	06727 8555	lotsenmuseum.de	Sa, So, Feiertag 13:00–17:00; sowie nach Vereinbarung
+1	Dr. Med. Dent. Thomas Trunk, Dr. Med. Dent. Taron Trunk	Schloßbergstraße 69		4657	3994	0672 114092	zahnarztpraxis-drtrunk.de	Mo–Fr 8:30–12:00, Mo 14:00–17:00, Di 14:00–18:00, Do 14:00–17:00
+7	HNO Kärcher/Kieras-Stuyvesant		Bingen am Rhein	4692	4010		www.hno-kaercher.de
+1	Dr. Torsten S. Conrad M.Sc.			4659	4011
+3	Frauenarztpraxis Böhm	Mainzer Straße 33	Bingen am Rhein	4688	4017		www.frauenarztpraxis-boehm.de
+1,2	Dr. Schlösser			4689	4033
+38	Eisenbahner Sportverein ESV	Espenschiedstraße 2	Bingen am Rhein	4694	4033
+6	OCU Pro Augenärzte MVZ, Dr. med. B. Schickel			4689	4034
+4	Kinderarztpraxis Dr. Birthe Fleck	Mainzer Straße 57-59	Bingen am Rhein	4692	4056		www.kinderarzt-bingen.de
+67	Raab Karcher-Laufkran			4708	4072
+3	Frauensache - Ihre Frauenarztpraxis	Mainzer Straße 71	Bingen am Rhein	4691	4080		frauensache-praxis.de
+37	Papa Rhein Spa			4703	4117			9:00–22:00
+86	JuZ Bingen	Mainzer Straße 103a	Bingen am Rhein	4695	4150	06721 921140	www.juz-bingen.de	Wenn mitglieder Theken veranstalten, Siehe Website
+78	Kulturzentrum Villa Sachsen	Mainzer Straße 184	Bingen am Rhein	4685	4259		www.sgi-d.org/villa-sachsen/
+67	Goethe-Ruhe			4674	4281
+39	FV Hassia-Kempten			4700	4366		www.hassiakempten.de
+81	/bin/hacken	Mainzer Straße 439		4654	4661		binhacken.de	Fr 19:00–23:30
+7	HNO-Arzt			4800	170
+1	MVZ-Nahe-Hunsrück			4799	170	06761 7979	www.mvz-nahe-hunsrueck.de/standorte/simmern/	Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 8:00–20:00; Fr 8:00–13:00; Feiertag zu
+6	Augenarzt			4799	171
+22	Hunsrück Klinik	Holzbacher Straße 1	Simmern/Hunsrück	4805	175	06761 81 0	www.kreuznacherdiakonie.de
+50	Halfpipe			4755	190
+3	Praxis Dr. med. Wandira	Gerbereistraße 2	Simmern	4836	192	06761 60 71
+33	Fitness u. Kampfsport Shodan			4775	193
+1	Zahnarztpraxis Dr. Tekyatan			4778	197
+23	Ärztl. Bereitschaftsdienst			4779	198			Mo 0:00–7:00; Mi 14:00–7:00; Fr 16:00–24:00; Feiertag, Sa, So 0:00–24:00
+23	Radiol. Inst. Dr. von Essen			4781	199	06761 9653010	www.dr-von-essen.de	Mo–Do 7:45–18:00; Fr 7:45–17:00
+66	Hunsrück-Museum	Schlossplatz	Simmern	4829	200	06761 837401	www.hunsrueck-museum.de
+72	Stadtbücherei			4828	203
+23	Ärztehaus Simmern Mitte			4843	211
+39	GFA-Arena			4755	220		gfa-arena.eu
+33	INSIDE Fitness	Schulstraße 12	Simmern/Hunsrück	4817	225
+80	Pro-Winzkino	Marktstraße 39	Simmern	4845	230	067617748	www.pro-winzkino.de
+23	Dr. med. Hans-Josef Sehn	Aulergasse 5	Simmern/Hunsrück	4834	236
+66	Edgar-Reitz-Filmhaus	Römerberg 24	Simmern/Hunsrück	4848	238
+40	Hunsrückbad	Schulstraße 7	Simmern/Hunsrück	4814	238	06761 837350	www.sim-rhb.de/tourismus/baeder/hunsrueckbad-simmern	Di 10:00–21:00; Mi–Fr 13:00–21:00; Sa 11:00–19:00; So 10:00–18:00
+39	Sportpark Hindenburg			4754	245
+40	Naturfreibad Simmern	Am Hindenburgpark	Simmern	4761	253	06761 908069	naturfreibad-simmern.de
+66	Schinderhannesturm			4840	253			Di–Fr 11:00–13:00; Sa 14:00–17:00; So, Feiertag 12:00–17:00
+23	Ärztehaus	Bingener Straße 23	Simmern/Hunsrück	4849	323
+73	Kreismusikschule Rhein-Hunsrück	Schmittbachstraße 15a	Simmern/Hunsrück	4842	339	06761 7068	kms-sim.de	Mo–Fr 8:30–11:30
+36				4837	1462
+67	Aussichtsturm Hochsteinchen			4791	1834		www.kuladig.de/Objektansicht/KLD-248526
+67	Damianskopf			4767	3603
+67	Binger-Loch-Blick			4787	3742
+67	Rittersaal			4803	3754
+67	Rossel			4794	3779
+67	Rastplatz Ehrenfelsblick			4768	3783
+67	Naheblick			4797	3797
+67	Hunsrückblick			4792	3923
+67	Binger Blick			4799	3978
+67	Ingelheimer - Blick			4798	4090
+33	Das Gym	Am Rottland 11	Rüdesheim am Rhein	4775	4156	06722 1034	http://www.dasgym.de
+66	Mechanicum	Am Rottland 6		4774	4157		mechanicum-asbachgasse.de	Mo–So 10:00–18:00
+66	Siegfrieds Mechanisches Musikkabinett	Oberstraße 29	Rüdesheim am Rhein	4792	4199	06722 49217	www.smmk.de	Mo–So 10:00–17:00
+72	Stadtbücherei	Markt 22	Rüdesheim am Rhein	4786	4225
+30,25	Praxis Osteopathie Rheingau	Dr.-Georg-Brömser-Straße 7	Rüdesheim am Rhein	4837	4231	06722 910 765	http://www.osteopathie-rheingau.com
+31	Phai Thong			4799	4258
+8	Orthopädische Klinikpraxis Rüdesheim	Eibinger Straße 9	Rüdesheim am Rhein	4830	4259	067225939	www.orthopaedie-rhein-nahe.de
+0	Ärztlicher Bereitschaftsdienst	Eibinger Straße 9	Rüdesheim am Rhein	4829	4262		www.bereitschaftsdienst-hessen.de	Mo zu; Di zu; Mi, Fr 14:00–20:00; Do zu; Sa–So, Feiertag 9:00–20:00
+7	Hals, Nasen- u. Ohrenheilkunde			4832	4265	06722 910555
+1	Gisela Muno	Kirchstraße 10	Rüdesheim am Rhein	4795	4265
+3	Dr. med. Hans-Eckart Gaberle	Burgundstraße	Rüdesheim am Rhein	4837	4267	06722 2248	http://www.dr-gaberle-gyn.de	Mo–Do 7:30–18:00; Mi, Fr 7:30–13:00
+22	St. Josefs-Hospital Rheingau	Eibinger Straße 9	Rüdesheim am Rhein	4834	4268		www.joho-rheingau.de
+23	Praxis Dr. Kurreck/Nachtwein	Hugo-Asbach-Straße 12	Rüdesheim am Rhein	4828	4288		www.nachtwein-kurreck.de
+1	Dr.med.dent. Michael Fleisch	Friedrichstraße 18	Rüdesheim am Rhein	4808	4303
+39	Studio K4	Kaiserstraße 4	Rüdesheim am Rhein	4793	4307		studio-k4.de
+87	Vogelzuchtverein			4826	4323
+52				4783	4325
+86	Jugendräume Rüdesheim			4790	4345
+24	Physio-Mobilé	An der Weißburg 1	Rüdesheim am Rhein	4794	4349		www.physiotherapie-mobile.de
+42	Rüdesheimer Tennisclub e. V.			4775	4354
+46				4774	4362
+54	Minigolf			4781	4365
+1	Die Zahnärzte Rheingau	Fürstbischof-Rudolf-Straße 10	Rüdesheim am Rhein	4832	4372	06722 7503535	www.die-zahnaerzte-rheingau.de	Mo, Di, Do 8:00–18:00; Mi 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+40	Asbach-Bad			4774	4372	06722 910040	www.asbach-bad.com	Mai, Sep Mo–So 9:00–19:00; Jun–Aug Mo–So 9:00–20:00
+41	VfR Germania Rüdesheim			4789	4373
+67	Hafenspitze			4770	4422
+40	Rheingau-Bad	Rüdesheimer Straße 1	Geisenheim	4813	4466	06722 910158	www.rheingau-bad.de	Mo–Mi 8:00–20:00; Do 8:00–16:00; Fr 8:00–20:00; Sa–So 9:00–18:00
+45				4831	4500
+39	Rheingaustadion "Kellersgrube"			4836	4504
+39	Sporthalle Rheingauschule			4816	4608
+44				4808	4612
+44				4814	4635
+72	Stadtbücherei Geisenheim	Beinstraße 11	Geisenheim	4836	4646		www.geisenheim.de/Startseite/Leben-und-Lernen-Bildung/Stadtbuecherei/K159.htm
+78	Die Scheune			4836	4646		www.geisenheim.de/Startseite/Leben-und-Lernen-Bildung/Kulturtreff-Die-Scheune/K156.htm
+38,57	Wassersportverein Geisenheim 1912 e. V.			4798	4660	06722 4526	wsv-geisenheim.de
+44				4798	4667
+33	Mrs. Sporty	Neustraße 1-5	Geisenheim	4836	4668	067229080988	www.mrssporty.de/club/geisenheim/
+28	Psychotherapeutische Praxis Katharina Groth	Winkeler Straße 57	Geisenheim	4839	4669	01522 795 29 89	www.kgroth-psychotherapie.de
+80	Linden-Theater	Winkeler Straße 54	Geisenheim	4842	4670	06722 8008	linden-theater.de
+26	Dr. med. Ulrich Holtappels, Dr. med. Nikolai Kolow, Dr. med. dent. Lukas Hagen, Lisa …	Winkeler Straße 57	Geisenheim	4840	4670
+86	Jugendzentrum Geisenheim	Am Rheinufer	Geisenheim	4797	4672	0672271840	www.geisenheim.de/leben-bildung/soziales/kinder-und-jugend/jugendzentren/juz-geisenheim/
+24	Praxis Fachinger	Bischof-Blum-Platz 2	Geisenheim	4823	4672		www.praxisfachinger.de/praxen/praxis-geisenheim.html
+3	Dr.med. Heike Ulte	Römerberg 5a	Geisenheim	4835	4674	06722 64242		Mo 7:00–14:00; Di, Do 8:30–13:00, 15:00–19:00; Mi, Fr 8:30–13:00
+52				4801	4681
+50				4804	4686
+28	Martina Fröbe Praxis	Kirchstraße 1b	Geisenheim	4832	4687	067229373308	http://www.xn--praxis-frbe-zfb.de
+86	Bürgerhaus Keidelheim	Hauptstraße 5	Keidelheim	4917	0
+86	Kulturscheune	Brunnenweg 6	Keidelheim	4916	1
+39	Turnhalle			4878	147
+39	Sporthalle HJG			4889	160
+39	Mehrzweckhalle			4890	167
+67	Stadtgarten			4861	205
+31	Sawadsdee Thai- und Wohlfühlmassage			4864	225	06761 9792727	www.sawadsdee-simmern.de	Mo–Fr 9:00–18:00; Sa 9:00–14:00
+67	Bastion			4854	237
+45				4900	386
+49	Kletterwald Lauschhütte			4941	2705		http://www.kletterwald-lauschhuette.de
+66	Burgmuseum			4936	3583			Mo–So 10:00–18:00
+67	Rheinstein-Blick			4948	3658
+37	Berg‘s Wellnessbereich			4885	3680			Mo–Fr 15:00–21:00; Sa 11:00–21:00
+67	Zwei-Burgen-Blick			4943	3685
+64	Wildpark Niederwald			4855	3809			Immer offen
+87	Vereinsheim	Marienthaler Straße 7	Rüdesheim am Rhein	4861	4290
+86	Vereinshaus/Bürgerhaus	Am Rech 6	Rüdesheim am Rhein	4948	4327
+39	Halle für Alle			4850	4358
+24,30	Manfred Hillmann Heilpraktiker	Heidestraße 54	Geisenheim	4910	4542	06722 71471
+67	Schönste Weinsicht 2012 Rheingau			4880	4625
+73	MUK (Musik- und Kunstschule)	Bahnstraße 1	Geisenheim	4859	4673		www.muk-rheingau.de
+78	WAAS.sche-Fabrik	Winkeler Straße 100a	Geisenheim	4875	4733		waas.sche-fabrik.de
+42	mowa Padel Club	Industriestraße 1	Geisenheim	4896	4756	015157605681	mowa-padel.de
+75	Tanzschule Axel Jolie	Chauvignystraße 12-16	Geisenheim	4880	4784		www.axeljolie.de
+77	Volkshochschule Rheingau-Taunus e.V.	Chauvignystraße 21	Geisenheim	4890	4810		www.vhs-rtk.de
+24	Uli Märten Die Praxis	Chauvignystraße 28	Geisenheim	4890	4821		www.praxis-maerten.de
+33	nxtone	Industriestraße 40	Geisenheim	4932	4836	06722 4025125	nxtone.de/geisenheim
+0	Ole Waller Facharzt für Allgemeinmedizin			4928	4994	06723 4037
+31	Lana Thai-Massage	Grund 36	Geisenheim	4980	4787		lana-thai-massage-geisenheim.de	Mo–Sa 9:00–20:00

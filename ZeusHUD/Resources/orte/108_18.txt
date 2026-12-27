@@ -1,0 +1,422 @@
+41	SV Quickborn-Brickeln			44	2333
+66	Waldmuseum	Waldstraße 141	Burg (Dithmarschen)	15	2438	04825 2985	burger-waldmuseum.de	Ostern -2 Tage–31. Okt: Di–So 11:00–17:00; Feiertag Mo 11:00–17:00
+67	Aussichtsturm			16	2440
+46				28	2485
+40	Waldschwimmbad	Am Sportplatz 10	Burg (Dithmarschen)	15	2537
+60	Schießsportzentrum			7	2549
+0		Bahnhofstraße 31	Burg (Dithmarschen)	10	2581	04825 9111		Mo 7:00–12:00, 14:00–18:00; Di 7:00–12:00, 14:00–19:00; Mi 7:00–12:00; Do 7:00–12:00, 14:00–18:00; Feiertag zu
+56	JB Silver Ranch	Dorfstraße 53	Barlt	113	586		www.jb-silverranch.de
+29				130	944	04857 9019800		Termine nur nach telefonischer Vereinbarung Mo–Fr 8:00–12:00 13:00–17:00
+60	Paintball Dithmarschen e.V.	Erwin-Behn-Straße 12	Burg (Dithmarschen)	83	2594		paintball-dithmarschen.de
+52				214	1121
+44				214	1126
+23	Anja Graf	Huuskoppel 2	Wacken	245	3722		hausarzt-wacken.de	Mo–Do 8:00–12:00, 17:00–19:00; Mi, Fr 8:00–12:00
+39	Erich-Koller-Stadion			234	3863
+46				163	3890
+40	Freibad Wacken			168	3892		wacken.de/wp/freizeit-kultur/freibad/
+68	Klein Westerland			312	2992
+41,42,56	Sportzentrum Windbergen			413	1136
+38,41	TV Windbergen 1929 e.V.	Gudendorfer Landweg 2	Windbergen	418	1140		http://www.tv-windbergen.de/index.php?option=com_joomgallery&func=viewcategory&catid=2&Itemid=118
+56	Reit- und Ferienhof Alte Dorfschule	Hohenhörner Straße 14	Holstenniendorf	444	3450		altedorfschule.de
+50				434	4726
+52				476	1154
+53	Kegelbahn			470	1207
+0		Hauptstraße 35	Süderhastedt	505	2095		landgang-dithmarschen.de/gemeinschaftspraxis-suederhastedt
+46				543	2471
+39	TSV Eggstedt			541	2476
+86	DRK-Begegnungsstätte	Hauptstraße 38	Eggstedt	541	2587
+40	Luisenbad Schenefeld			480	4649
+1	Zahnärztliche Gemeinschaftspraxis Brandt Rüdiger u. Spudat Angela	Holstenstraße 4	Schenefeld	507	4801
+0	Ärztepraxis Schenefeld	Holstenstraße 40	Schenefeld	464	4809	04892 522	aerztepraxis-schenefeld.de	Mo, Di 7:30–12:00, 15:30–17:30; Mi 7:30–12:00; Do 7:30–12:00, 15:30–17:30, 18:00–20:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+36				480	4822
+26	Ergotherapie Benning			468	4829	04892 2004953	www.ergotherapiebenning.de
+38,60	Schenefelder Schützengilde von 1904	Schützenweg 8	Schenefeld	483	4841		http://www.schenefelder-sgvon1904.de
+66	Dorfmuseum			564	2632
+86	Jugendtreff			718	473
+39	TSV Krumstedt			727	1898
+0		Friedrichshöferstraße 54	Meldorf	811	703	04832 9797714	gorfunkel.de	Mo, Mi 8:00–13:00; Di, Do, Fr 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Feiertag zu
+86	DRK Zentrum Begegnungsstätte	Dorfstraße 3	Schafstedt	808	2941
+56	Die Ponyfarm			785	2948		die-ponyfarm.de
+0				820	2963	04805 9016096	http://www.hausarztpraxis-schafstedt.de
+46				775	2981
+40	Schwimmbad Schafstedt			774	2985
+38	Meldorfer Sportfischer Verein			932	334		www.meldorfer-sportfischer-verein.de
+8	Orthopädische Praxis Dithmarschen	Nordseestraße 3	Meldorf	915	655	04832 979200	www.orthopaeden-dithmarschen.de	Mo, Di, Do 7:30–11:30, 15:00–18:00; Mi, Fr 7:30–11:30; Sa, So, Feiertag zu
+1		Hafenchaussee 15	Meldorf	921	661	04832 95740	www.woelber-burzin.de
+66	Dithmarscher Bauernhaus			913	667			Apr–Okt: Mo–Fr 10:00–16:00; Sa–So 11:00–16:00
+16		Von-Ankens-Weg 2	Meldorf	942	674	04832 9792800
+66	Schleswig-Holsteinisches Landwirtschaftsmuseum	Jungfernstieg 4	Meldorf	917	681	04832 979390	landwirtschaftsmuseum.sh	Di–So 10:00–17:00
+26	Praxis für Ergotherapie	Jungfernstieg 16	Meldorf	901	684	04832 55160	www.ergotherapie-meldorf.de
+73	Dithmarscher Musikschule - Zweigstelle Meldorf	Jungfernstieg 8	Meldorf	910	686		www.dithmarscher-musikschule.de
+29	Medizinische Fußpflege Zofia Born	Westerstraße 11	Meldorf	895	701	04832 9792190		Nach Vereinbarung
+1	Zahnarztpraxis Steffen Schmidtke	Südermarkt 11	Meldorf	902	707	04832 4142		Mo, Mi 8:30–12:00; Di, Do 10:30–13:00, 14:00–18:00, Fr 8:30–13:00; Feiertag zu
+78	Kulturzentrum Ditmarsia	Süderstraße 16	Meldorf	885	709
+79	Ditmarsia	Süderstraße 16	Meldorf	885	709
+80	Kino Meldorf - Deutsches Haus	Süderstraße 14	Meldorf	887	710
+77	Volkshochschule Meldorf	Süderstraße 16	Meldorf	885	711		www.vhs-meldorf.de
+45				947	723
+72	Stadtbücherei Meldorf	Rosenstraße 12	Meldorf	886	731			Mo 10:00–13:00, 14:00–18:00; Di, Do 14:00–18:00; Sa 10:00–13:00; Feiertag zu
+78	Altes Kulturzentrum Meldorf	Rosenstraße 12	Meldorf	886	731
+3	Frauenärzte Meldorf	Bütjestraße 6	Meldorf	917	732	04832 8844	www.frauenaerzte-meldorf.de	Mo–Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00; Feiertag zu
+1		Spreetstraße 11	Meldorf	899	733
+4	Kinderdocs Meldorf	Bütjestraße 10	Meldorf	922	733		kinderdocs-meldorf.de	Mo–Fr 8:00–9:00, Mo–Do 14:00–14:30, Mo–Do 9:00–11:30, Mo–Do 14:30–17:00, Fr 9:00–12:00
+0		Bütjestraße 6	Meldorf	917	734	04832 9040	http://www.praxis-reisenbuechler.de	Mo–Fr 7:30–12:30; Mo, Di, Do 14:30–18:00; Feiertag zu
+66	Dithmarscher Landesmuseum	Bütjestraße 2-4	Meldorf	914	736	04832 600060	www.landesmuseum-dithmarschen.de	Di, Do–So 10:00–17:00; Mi 10:00–19:00
+7		Rosenstraße 5a	Meldorf	891	752	04832 9229		Mo, Di, Do 9:00–12:00, 15:00–17:00; Mi 9:00–12:00; Fr 9:00–13:00; Feiertag zu
+1				875	764	04832 95090	www.xn--praxisfrzahnheilkundephilippdinkhauser-n7d.de	Mo–Do 8:00–12:00, 14:00–18:00; Feiertag zu
+5		Zingelstraße 32	Meldorf	892	775	04832 6011090	derma-meldorf.de	Mo, Do 8:00–13:00; Di 8:00–12:00, 13:15–15:30; Mi 8:00–12:00, 14:00–16:30; Fr nach Vereinbarung; Feiertag zu
+0		Österstraße 6	Meldorf	892	782	04832 9796770		Mo–Fr 8:00–12:00; Feiertag zu
+26	Praxis für Ergotherapie	Zingelstraße 50	Meldorf	888	796			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00; Feiertag zu
+24		Am Bahnhof 5	Meldorf	875	797	04832 979550	http://www.physiotherapie-rienaecker.de
+6	nordBLICK	Österstraße 6	Meldorf	888	828	04832 8855	www.nordblick.de/standorte/augenarztpraxen/meldorf/	Mo, Do 7:30–12:30, 14:00–17:00; Di 7:30–12:30, 14:00–18:00; Mi 7:30–11:30; Fr 7:30–12:30; Feiertag zu
+24	Physio plus	Österstraße 6	Meldorf	888	828	04832 1313	www.physioplus-meldorf.de	Mo–Fr 8:00–20:00; Sa 8:00–14:00; Feiertag zu
+28		Österstraße 6	Meldorf	888	828	04832 9514808		Nach Vereinbarung
+1		Österstraße 6	Meldorf	887	828	04832 9484	www.zahnaerzte-meldorf.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–17:00; Fr 8:00–14:00; Feiertag zu
+23	Ärztezentrum	Österstraße 6	Meldorf	886	831
+8		Österstraße 6	Meldorf	889	831	04832 95910	www.orthopaedie-meldorf.de	Mo, Di, Do 8:30–12:30, 15:00–17:30; Mi 8:00–12:30, 14:00–16:00; Fr 8:00–12:30; Feiertag zu
+0		Österstraße 6	Meldorf	886	834	04832 8128		Mo–Fr 8:00–12:30; Mo 17:00–18:00; Di, Do 17:00–18:30; Feiertag zu
+86	Jugendzentrum Meldorf	Klaus-Groth-Straße 6	Meldorf	861	852
+33	Motion Fit	Österstraße 32	Meldorf	885	871		www.motionfit-meldorf.de
+24	Praxis für Physiotherapie	Österstraße 57a	Meldorf	895	882	04832 6000777	www.therapie-und-training.de
+36				865	892
+86	Unser Treff			916	904
+30	Ralf Kemink	Hauptstraße 8	Nindorf	884	979	04832 555330
+56	Hof Beye	Hauptstraße 47	Nindorf	879	1095	04832 1549
+33	JanThos - fit for life	Hauptstraße 51	Nindorf	872	1129		www.janthos.de
+39	Sportplatz Nindorf			853	1203
+86	Crazy-Haus	Hauptstraße 74 c	Nindorf	864	1205		www.gemeinde-nindorf.de/leben-erleben/angebote-fuer-alle-generationen/jugendtreff-crazy-house
+52				945	1531
+46				971	664
+42	Tennisclub Meldorf e. V.	Otto-Nietsch-Weg 1	Meldorf	990	668
+87	Stamm Carsten Niebuhr	Otto-Nietsch-Weg	Meldorf	974	680		www.pfadfinder-meldorf.de
+52				962	691
+50	Skater-Anlage			988	699
+38	Sportlerheim	Grüner Weg 6	Epenwöhrden	1082	520
+39	SV Tensbüttel-Röst			1062	2368
+40	Freibad Batz	Batzer Weg 4	Thaden	1147	4223
+87	Kulturverein Albersdorf	Tensbüttler Straße 2	Tensbüttel-Röst	1248	2431		http://www.kulturverein-albersdorf.de
+56	Reit- und Fahrverein Hanerau-Hademarschen und Umgebung e. V.	Batzer Weg 1a	Thaden	1153	4257		www.rufv-hademarschen.de
+67	Gieselautal			1326	3066
+86	Bürgerhaus Ole School	Dorfstraße 60	Beldorf	1323	3509
+46				1279	4055
+72	Bücherei Hanerau-Hademarschen	Im Kloster 12	Hanerau-Hademarschen	1271	4120
+66	Heimatmuseum	Im Kloster 12	Hanerau-Hademarschen	1271	4120
+10	Praxis Magheli	Norderstraße 4	Hanerau-Hademarschen	1279	4125			Mo–Fr 8:00–12:00; Di 8:00–12:00, 16:00–18:00; Do 8:00–12:00, 13:00–16:00
+56	Dressurstall Zeyns	To Osten 22	Hemmingstedt	1429	750		www.dressurstallzeyns.de
+72	Gemeindebücherei	Süderstraße 23	Albersdorf	1423	2863
+66	Steinzeitpark Dithmarschen	Süderstraße 47	Albersdorf	1385	2934	04835 971097	steinzeitpark-dithmarschen.de	Di–So 11:00–17:00
+60	Schützenplatz			1454	725
+60	Schützenhaus SSV Bra-He-Lie e.V.			1451	725
+0	Hausarztpraxis Hemmingstedt	Baakenweg 76	Hemmingstedt	1495	790		www.hemmingmed.de	Mo, Di, Do 7:30–11:00, 15:30–18:00; Mo, Di, Do Nach Vereinbarung; Mi, Fr 7:30–11:00; Mi, Fr Nach Vereinbarung; Feiertag zu
+44				1513	843
+41,48,53,46,44	Sportzentrum Hemmingstedt	Bahnhofstraße 54	Hemmingstedt	1478	846
+40	Freibad Hemmingstedt	Neue Anlage 27	Hemmingstedt	1545	897		www.freibad-hemmingstedt.de	Mo 9:30–17:15; Di–So 9:30–19:00
+40	Freizeitbad Albersdorf			1523	2806	04835 972502	http://www.freizeitbad-albersdorf.de	Mo 13:30–20:00; Di–Fr 9:30–20:00; Sa, So, Feiertag, Schulferien 10:30–19:00; Okt–Apr zu
+46				1524	2812
+34,35	Lemmens Martial Arts	Friedrichstraße 5		1463	2823
+86	Jugendzentrum Albersdorf	Friedrichstraße 5	Albersdorf	1465	2824		http://jugendzentrum-albersdorf.de
+1	Dr. Krüger	Bergstraße 2	Albersdorf	1472	2824	04835 380	http://xn--zahnarzt-dr-krger-g3b.de
+1		Süderstraße 2	Albersdorf	1458	2838
+0		Süderstraße 2	Albersdorf	1458	2839	04835 95195		Mo–Mi 8:00–11:00, 16:00–17:30; Do 8:00–11:00, 17:00–18:00; Fr 8:00–11:00
+24	Physio Aktiv Gesundheitszentrum Scholz & Tolksdorf			1459	2843	04835 233	www.physio-aktiv-albersdorf.de	Mo–Fr 8:00–20:00; Sa 9:00–12:00
+86	Bürgerhaus	Österstraße 8	Albersdorf	1473	2858
+79	Waldbühne			1465	2897
+0	Rupp	Bahnhofstraße 30	Albersdorf	1457	2915
+39	SV Dithmarsia			1508	2923
+38	Sportheim Wöhrdener SV			1635	9
+45				1556	2705
+0	Dr. Wötzel	Hauptstraße 4	Nordhastedt	1733	1893	04804 218
+40	Quellenbad			1684	3229		www.quellenbad-bunsoh.de
+56	Hof Süderknöll		Offenbüttel	1697	3828	04802 750438	www.kutschen-suederknoell.de
+45				1734	4543
+33	Clever fit	Meldorfer Straße 191	Heide	1813	908		www.clever-fit.com/fitness-studios/clever-fit-heide.html
+33	Lady Line	Vogelweide 4	Heide	1843	1066		http://www.lady-line-heide.de
+41	Trainingsplatz Merjenhemmsweg			1759	1688
+45				1786	1786
+40	Waldschwimmbad			1773	2013
+56	Hof Nordwind			1848	3535
+39	Offenbüttel UL			1762	3778
+39	TSV Lohe-Rickelshof			1903	695
+1	Hendrik Fischbach	Große Westerstraße 42	Heide	1936	868
+33	wellyou	Meldorfer Straße 58	Heide	1889	892		wellyou.eu
+0		Meldorfer Straße 69	Heide	1883	905	0481 62181		Mo–Do 7:30–12:00; Di 7:30–12:00, 15:00–18:00; Fr 7:30–12:00, 15:00–16:30
+77	Volkshochschule Heide	Große Westerstraße 4	Heide	1945	907	0481 69839368	vhs.heide.de
+80	Lichtblick	Süderstraße 24	Heide	1929	909		www.kino-heide.de
+78	Pinselwerk			1924	910
+86	Buntes Haus			1935	910
+86	Bürgerhaus	Neue Anlage 5	Heide	1928	921
+1		Neue Anlage 2	Heide	1922	924	0481 64818		Termine nach Vereinbarung
+0	Hausarztpraxis Dorota Opaska	Markt 23	Heide	1941	933	0481 42153990	http://www.praxis-opaska.de	Di, Mi, Fr 8:30–11:30; Mo, Do 8:30–11:30, 16:00–18:00; Feiertag zu
+7	Jan Thoms	Markt 22	Heide	1941	934	0481 62426		Mo, Mi, Fr 8:00–12:00; Di 15:00–18:00; Do 8:00–12:00, 15:00–18:00; Feiertag zu
+1	Kupke + Kollegen	Markt 22a	Heide	1936	938	0481 63021	zahnheilkunde-kupke.de
+1		Beselerstraße 1	Heide	1890	939	0481 62969		Mo–Do 8:00–12:00, 14:00–18:00; Mo–Do nach Vereinbarung; Mi, Fr 8:00–12:00; Mi, Fr nach Vereinbarung; Feiertag zu
+36				1929	946		www.trimm-dich-pfad.com/standorte/verzeichnis/plz-2/25746-fitnesspark-heide
+72	Stadtbücherei	Himmelreichstraße 10	Heide	1935	948			Mo, Di, Do, Fr 11:00–17:00; Sa 9:00–12:00; Mi, So zu
+66	Museumsinsel			1931	962	0481 63742	www.heide.de/kultur-vhs/museumsinsel-luettenheid.html	Di–So 11:30–17:00; Fr 11:30–14:00; Sa 14:00–17:00; So 11:30–17:00
+66	Brahmshaus	Lüttenheid 34	Heide	1935	962		www.brahms-sh.de	Apr–Okt:Di–Fr 11:30–15:30; Mi zu; Sa 11:30–13:30
+5	Dr. Lau	Friedrichstraße 22	Heide	1947	963			Mo–Di, Do–Fr 8:00–12:00, 15:00–18:00
+1	Gemeinschaftspraxis Dres. med. dent. Marko Laskowski Fredric Adamski	Feldstraße 26	Heide	1914	979		www.l-a-hei.de	Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00; Fr 7:00–13:00; Feiertag zu
+1		Bahnhofstraße 2	Heide	1949	984			Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+45				1913	1013
+74	Verein Heider Musikfreunde	Hinrich-Schmidt-Straße 22	Heide	1853	1056
+30	Erika Meier	Rüsdorfer Straße 83	Heide	1915	1071	0481 7820824	naturheilpraxis-frauen.de	Nach Vereinbarung
+0	Dr. med. Sabine Hoffner-Eggers			1915	1071	0481 2250	http://www.praxis-hoffner-eggers.de	Mo–Fr 7:00–12:00; Mo, Do 15:30–18:00; Feiertag zu
+0,10	Stefanie Rot			1915	1072	0481 5433	http://www.praxisrot.de	Mo–Fr 7:00–11:00; Di 7:00–11:00, 16:00–18:00; Mi 7:00–11:00, 14:00–16:00; Feiertag zu
+56	Pony- und Reitclub Heide e.V.			1991	694
+87	VCP Heide			1987	726		vcp.sh/index.php/ueber-uns/staemme-im-land/heide
+21	Dialyse Institut für klinische Nephrologie	Hochfelder Weg 56	Heide	1973	755	0481 78040	www.dialyse-heide.de
+22	Westküstenklinikum Heide	Esmarchstraße 50	Heide	1999	777	0481 7850	www.westkuestenklinikum.de
+22	Westküstenklinikim Heide Dithmarschen			1997	804
+3		Esmarchstraße 51-53	Heide	1988	806
+23	Ärztehaus am WKK	Esmarchstraße 51-53	Heide	1988	808		www.westkuestenklinikum.de/medizin-pflege/medizinische-versorgungszentren-ambulante-praxen/mvz-heide
+16,15	Sabine Kalwa/Roland Zybur/Dr. med. Ulrike Zybur	Esmarchstraße 51-53		1987	808	0481 67680	neuro-praxis-hei.de
+13,11	Medizinischen Versorgungszentrum Heide	Esmarchstraße 50	Heide	2003	820
+4	Kinderarztpraxis Christine Schweda & Antje Hinsch	Norderstraße 82-86	Heide	1990	837		kinderaerztinnen-hei.de	Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+0		Norderstraße 73	Heide	1979	858
+87	DRK Ortsverein Heide	Poststraße 7	Heide	1981	869		www.drk-ovheide-bereitschaft.de
+44				1989	870
+24		Mittelstraße 10	Heide	1961	884	0481 7876470		Termine nach Vereinbarung
+79	Heider Stadttheater	Rosenstraße 15-19	Heide	1973	895		www.stadttheater-heide.de
+19	Medizinisches Versorgungszentrum Heide-Mitte	Markt 68	Heide	1959	930
+0,10		Markt 69	Heide	1959	934			Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00; Feiertag zu
+1		Markt 7	Heide	1953	948		heiderzaehne.de
+0	Dr. Baumgart	Schuhmacherort 21	Heide	1970	950			Mo, Di 8:00–12:00, 14:00–17:00; Mi 8:00–11:30; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00; Feiertag zu
+6		Markt 9	Heide	1951	950			Mo–Fr 8:00–11:00, 15:00–18:00; Feiertag zu
+7	HNO-Praxis Dr. Schauwienold	Bahnhofstraße 2a	Heide	1957	952	0481 64307	http://aerzte.hno-aerzte-im-netz.de/heide_schauwienold/
+33	Postsportverein Heide	Am Kirchhof 5	Heide	1981	953		psv692022.postsv-heide.de
+24	Therapiezentrum Heide	Am Kirchhof 1-5	Heide	1985	960
+0		Österweide 21	Heide	1968	967	0481 81116		Termine nach Vereinbarung
+1	Zahnarzt Meier	Österweide 15	Heide	1964	967	0481 73337		Termine nach Vereinbarung
+24	Bewegungswerk Heide	Heistedter Straße 48	Heide	1996	973		bewegungswerk-heide.de
+19		Rungholtstraße 5b	Heide	2049	991		http://www.dr-jancke.de	Mo 8:00–11:30, 14:00–16:30; Mi, Fr 8:00–11:30; Do 14:00–16:30
+44				2039	1004
+50				1961	1007
+73	Dithmarscher Musikschule	Bahnhofstraße 29	Heide	1959	1007		www.dithmarscher-musikschule.de
+86	Jugendzentrum Heide	Bahnhofstraße 29	Heide	1959	1009		www.jugendzentrum-hei.de	Mo, Fr 14:00–21:00; Di–Do 14:00–22:00
+24	KüstenPhysio	Am Kleinbahnhof 10	Heide	1974	1010		www.kuesten-physio.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Feiertag zu
+4		Hamburger Straße 27	Heide	1962	1036			Mo–Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00; Feiertag zu
+17		Hamburger Straße 27	Heide	1962	1036	0481 81088		Mo–Do 8:00–12:00, 13:30–17:00; Fr 8:00–13:00; Feiertag zu
+1		Hamburger Straße 29	Heide	1963	1038	0481 8557985	www.kfo-heide.de	Mo–Do 8:30–12:30, 13:30–18:00; Fr 8:30–12:30; Feiertag zu
+3		Hamburger Straße 29	Heide	1963	1038	0481 63030
+1	Zahn Richter	Hamburger Straße 32	Heide	1956	1044	0481 8178 7848	www.zahnrichter-heide.de
+33	Lemmens Martial Arts Academy Heide	Landvogt-Johannsen-Straße 1	Heide	2026	1061		www.lma.ac
+1	Dr. med. dent. Horst Stoltenberg	Hamburger Straße 61	Heide	1965	1067	0481 8562856	www.zahnarzt-dr-stoltenberg.de	Nach Vereinbarung
+52	Heider Rinds Boule			2031	1085
+0		Hamburger Straße 76	Heide	1965	1093
+42	Heider Tennis-Club	Ziegelhofweg 6	Heide	1982	1118
+45				1985	1136
+40	Dithmarscher Wasserwelt	Landvogt-Johannsen-Straße 61	Heide	2034	1140	0481 906300	dithmarscher-wasserwelt.de	Di, Do–Fr 6:30–21:00; Mi 15:00–21:00; Sa–So 9:00–19:00; 1. Jan, 24. Dez, 25. Dez, 31. Dez zu; 26. Dez 10:00–20:00
+53	Bowlingcenter Heide	Ziegelhofweg 3	Heide	1981	1141		www.bowling-heide.de
+79	Kulturforum	Friedrich-Elvers-Straße 7	Heide	1998	1148
+46				1955	1192
+56	Reitschule Matthiessen			2006	1503
+39	Sportplatz ABC Wesseln			2095	711
+20	Röntgenpraxis Heide	Rungholtstraße 5e+f	Heide	2050	983		www.roentgenpraxis-hei.de
+8	Orthopraxis Kiel-Heide	Rungholtstraße 5b	Heide	2051	991		www.orthopraxis-kiel.de/standorte/heide.html
+27	Logopädie Andrea Täubert	Rungholtstraße 6	Heide	2064	999		logo-heide.de
+56	Reitstall Dithmarsia			2094	1114		http://www.werner-busse.de
+38,56	Reit- und Traberclub Ditmarsia Heide e.V.			2091	1115		www.ditmarsia.de
+67	Fuchsberg			2071	1285
+66	Deutsche Zweiradsammlung Walter Thede			2196	1263		http://www.classic-motorrad.de/cm2004/Museum-Thede-web/	Auf Anfrage
+1		Kirchplatz 4	Tellingstedt	2199	2760
+6	Augenzentrum Tellingstedt	Hauptstraße 9	Tellingstedt	2200	2790	04838 7055181	www.azsh.de/tellingstedt.html
+1	Meyer-Stender	Hauptstraße 9	Tellingstedt	2199	2791
+11		Hauptstraße 25	Tellingstedt	2202	2816
+57	Yacht Club Eider e.V.	Lexfährer Straße 1	Prinzenmoor	2202	4393		www.yacht-club-eider.de
+60	Waffenschießanlage Schrum			2306	3021
+1	Dr. Christian Schormann	Dorfstraße 7	Weddingstedt	2392	877			Mo–Fr 8:00–12:00, Mo–Do 15:00–17:00
+0	Landarztpraxis Weddingstedt	Dorfstraße 8	Weddingstedt	2390	880	0481 3949		Mo, Di 8:00–11:30, 16:00–18:00; Mi 7:30–11:30; Do 8:00–11:30, 17:00–19:00; Fr 8:00–13:00; Feiertag zu
+40	Freibad Dellstedt			2355	3749
+67	Hellhornberg			2546	3323
+23	Ärztezentrum Pahlen-Dörpling	Mühlenkamp 17g		2641	2932
+40,46,44	Freibad Pahlen	Mühlenberg 45	Pahlen	2641	2987	04803 467	www.gemeinde-pahlen.de/schwimmbad/	Mai–Sep 14:00–20:00
+55	Gut Apeldör			2744	1936		www.apeldoer.de/golf/
+86	MarktTreff „Inne Merrn″	Kirchenstraße 7	Hennstedt	2839	1669		www.hennstedt-dithmarschen.de/freizeit/martktreff/
+0	Praxis Dr. Dagmar Gottkehaskamp und Frank Sieboldt	Tellingstedter Straße 3a	Hennstedt	2843	1704
+67	Hartshoper Moor			2821	4436
+39	Sportplatz			2879	1559
+38	Vereinsheim Seekoppel			2882	1571	04836 708	ssv-hennstedt.de
+40	Freibad Hennstedt	Kummerfeld 5	Hennstedt	2889	1624	04836 1221	www.hennstedt-dithmarschen.de/freizeit/schwimmbad/
+66	Landschaftsmuseum Stapelholm			3009	2782		www.landschaft-stapelholm.de/arbeitskreis-museum/	Mo–Do 9:00–16:00; Fr 9:00–13:00
+30	Barbara Kasprack, Heilpraktikerin			2962	4958
+1	Dr. Gerlof	Weidenstraße 1	Erfde	3082	3156
+39	Stapelholmhalle			3073	3237
+40	Freibad Erfde			3075	3252
+0,25	Medizinisches Versorgungszentrum (MVZ) Erfde	Heidkoppel 2	Erfde	3106	3307	04333 992460	mvz-erfde.de	Mo–Fr 8:00–11:30, Mo, Di, Do 16:00–18:00
+38,84	Angelsportverein "Gut Fang" Christiansholm-Meggerholm			3215	4022
+52	Boulebahn			3214	4028
+46	Multifunktionale Beacharena			3214	4030
+67	Königsmoor			3176	4407
+0	Ärztezentrum Lunden	Wilhelmstraße 86	Lunden	3319	229		aerztezentrum-lunden.de
+66	NaTour Centrum	Wilhelmstraße 18	Lunden	3260	244		http://www.museum-lunden.de
+40	Freibad Lunden	Brunnenstraße 68	Lunden	3255	298	04882 63042
+67	Delver Koog			3348	2463
+38,57	WSC Lunden e.V.			3360	1434		eider-hafen-nordfeld.de
+46				3478	2283
+72	Bücherstube Stapel			3536	2286		www.gemeinde-stapel.de/stapel/einrichtungen-und-bekanntmachungen-der-gemeinde/	Mo, Di, Fr 8:00–12:00, Do 8:00–12:00, 14:00–17:00; Feiertag zu
+67	Beobachtungsturm "Alte Sorge-Schleife"			3609	3502
+73	Musik-Atelier			3743	873
+28	Treffpunkt Lerntherapie			3743	875
+38	Ejder Viking Sydslesvig e.V.			3725	889
+19	Vincemus-Klinik	Brückenstraße 1a	Friedrichstadt	3749	919	04881 1717	www.vincemus-klinik.de
+66	Modellbahnzauber	Brückenstraße 18	Friedrichstadt	3723	953	04881 938858	http://www.modellbahn-zauber.de	So–Do 11:00–17:00; Fr, Sa zu
+38,57	Friedrichstaedter Rudergesellschaft e. V.	Tönninger Straße 2a	Friedrichstadt	3759	831	04881 1772	http://www.friedrichstaedter-rudergesellschaft.de
+57	Kayakomat			3767	835
+1	Dres. Krapf	Am Binnenhafen 3	Friedrichstadt	3751	856	04881 555	praxis-krapf.de	Mo–Fr 8:00–11:30, Mo, Di, Do 14:00–17:30
+78	Kultur- und Gedenkstätte Ehemalige Synagoge	Am Binnenhafen 17	Friedrichstadt	3765	860		gedenkstaetten-sh.de/gedenkstaetten/kultur-und-gedenkstaette-ehemalige-synagoge-2
+24	Wolf Ilsenstein			3781	868		physiotherapie-ilsenstein.de	Mo–Do 9:00–18:00; Fr 8:00–13:00
+66	Alte Münze	Am Mittelburgwall 23	Friedrichstadt	3768	869		www.museen-sh.de/museum/DE-MUS-464617
+33	fit+			3759	879
+31	Anne Maaß			3751	880		www.anne-maass.de
+72	Stadtbücherei	Am Markt 11	Friedrichstadt	3758	885		rathaus-friedrichstadt.de/buecherei/	Mo 10:00–13:00; Di 10:00–12:30, 14:30–18:00; Do 14:30–18:00; Feiertag zu
+23	Dr. med. Andreas Brüning			3760	894	04881 320		Mo–Fr 8:00–11:30, Mo, Di 15:00–17:00, Do 16:00–19:00
+66	Tischlereimuseum Friedrichstadt	Ostermarktstraße 15	Friedrichstadt	3755	894	0163 1730056	http://www.tischlereimuseum-friedrichstadt.de
+57	Friedrichstädter Grachten- u. Treeneschiffahrt & Bootsverleih			3792	901	04881 937597	www.grachtenfahrt.de
+57	Kunterbunt	Lohgerberstraße 35	Friedrichstadt	3755	908		www.kanu-kunterbunt.de
+57	Segelclub Friedrichstadt e.V.		Friedrichstadt	3794	913
+46				3795	922
+40	Treene-Freibad			3795	928
+67	Treeneblick			3884	2305
+40,68	Badestelle Fresendelf			3909	2575
+10,0	Dr. S. Schubert Sommer	Schloßstraße 6	Schwabstedt	3970	1832	04884 522		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+79	Freilichtbühne Nachtigallental			3971	2042
+86	Dörpstreff	Dorfstraße 21	Börm	4041	3780
+41	Spiel- und Sportverein Klein Bennebek	Friedrichsanbauer Straße 4	Klein Bennebek	4050	4610		www.ssvkleinbennebek.de
+40	Freibad Wohlde			4081	3065
+67	Beobachtungsturm "Börmer Koog"			4050	3388
+45				4095	4905
+0	Medizinisches Versorgungszentrum Gorch Fock	Gorch-Fock-Straße 15-19	Kropp	4135	4953	04624 8030 40	www.med-kropp.de
+24	Physiotherapie Liefländer	Boy-Lornsen-Ring 22	Kropp	4110	4966	04624 8030231	www.physio-lieflaender.de
+23	Gemeinschaftspraxis für Kinder und Jugendmedizin	Ohlkoppel 18	Kropp	4108	4976	04624 1221	kinderarzt-kropp.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–11:00
+46				4326	1288
+59	Eislaufbahn			4320	1289
+42	Vereinsheim Tennis			4321	1299		www.tsv-rantrum.de
+45				4335	1309
+28	Beratungspraxis	Wallgap 2	Rantrum	4415	1219		www.laouda.de
+84	Rantrumer Wehle			4480	1158
+86	MarktTreff	Carl-Heinz-Harmsen-Straße 2	Rantrum	4450	1278		markttreff-sh.de/de/markttreff-rantrum
+52				4649	939
+21	Dialysepraxis Mildstedthof	Allee 39	Mildstedt	4563	966	04841 665570	www.dialyse-husum.de
+39	Mildauhalle			4602	988
+78	Kreativatelier Kraftkollektiv	Mildstedthof	Mildstedt	4570	1003			Nach Vereinbarung
+24	M1-Physiotherapie	Maaschen 1	Mildstedt	4628	1034	04841 7727815	m1-physiotherapie.de	Mo–Do 9:00–12:00, 15:00–18:00; Fr 9:00–12:00
+24	Physiotherapie Ostenfeld	Hauptstraße 4b	Ostenfeld (Husum)	4634	2254	04845 790494
+1	Zahnarztpraxis Fischer	Hauptstraße 20b	Ostenfeld (Husum)	4619	2332
+0	Ärztliche Gemeinschaftspraxis Ostenfeld	Hauptstraße 34a	Ostenfeld (Husum)	4607	2389		www.praxis-ostenfeld.de	Mo, Do 9:00–12:00, 16:00–18:00; Di, Fr 9:00–12:00
+39	Sporthalle Ostenfeld			4586	2407
+79	Amphitheater			4601	2412
+50	Skateplatz Ostenfeld			4575	2423
+0	Frau Dr.Christiane Schmitz-Boye			4572	3342	04627 1066
+66	Hollinghus			4568	3343			Mo–So, Feiertag 8:00–18:00
+66	Schulhaus Museum	Klues 1	Hollingstedt	4565	3347		www.schulhausmuseum.de
+66	Haus der Fotografie	Am Außenhafen 28	Husum	4734	399	0170 9385657	photofactory.international	Di–Sa 11:00–17:00; So 11:00–16:00
+66	Nationalpark-Haus	Hafenstraße 3	Husum	4749	462	04841 668530	www.nationalparkhaus-husum.de	Mo–Sa 10:00–18:00; So, Feiertag 13:00–17:00
+28	Psychotherapeutische Praxis Andrea Gretschmal			4744	472	04841 7792760		Nach Vereinbarung
+8	Orthopädische Gemeinschaftspraxis			4744	474	04841 3664		Mo–Fr 7:30–12:30; Mo–Do 14:00–17:00
+38,57	Vereinsheim Husumer Segler-Verein	Rödemishallig	Husum	4724	481	04841 3052	www.hsrv-husum.de
+38	LAV Husum - Leichtathletik- und Ausdauersportvereinigung e.V.			4746	482		www.lav-husum.de
+1	Dres. Sibbersen	Danckwerthstraße 9	Husum	4750	544			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 14:00–17:00
+44				4674	599
+39	Rödemisser SV			4678	700
+50				4674	717
+74	Spielmannszug & Jugendblasorchester Rödemis e.V.			4685	717	04841 81112	www.roedemis.eu	Mo, Do 17:00–21:00
+51				4675	725
+45				4665	854
+69	Fun Center	Ostenfelder Straße 64	Husum	4696	883		www.funcenter-husum.de
+33	Mrs. Sporty			4697	891			Mo, Mi 8:00–18:00, Di, Do 8:00–0:30, Fr 8:00–13:00, Di 14:30–18:00
+23	Dr. med. Ernst-Helmut Müller	Am Ehrenhain 16	Mildstedt	4657	921
+23	Praxis Harald Körner	Mauweg 35	Mildstedt	4679	930
+1	Zahnarztpraxis Dr. Helge Peters	Langsteeven 3	Mildstedt	4681	949
+42,53	Bowling- & Tennis-Center	Langsteeven 11	Mildstedt	4680	972		http://www.bowling-tennis-mildstedt.de
+56	Mildstedter Reit- und Fahrtverein e.V.			4697	1005
+44				4795	40
+46				4791	49
+45				4806	54
+40	Hundestrand			4812	64
+75	Tanzstudio Husum	Brüggemannstraße	Husum	4830	421		www.tanzstudio-husum.de
+66	Weihnachtshaus Husum	Westerende 46	Husum	4772	440	04841 6685908	www.weihnachtshaus.info	Mo–So 11:00–17:00; 24., 31. Dez: 10:00–13:00; 7. Jan–15. Feb: zu; 16. Feb–31. März: 14:00–17:00
+66	Ostenfelder Bauernhaus	Nordhusumer Straße 13	Husum	4786	441	04841 2545	www.museumsverbund-nordfriesland.de/ostenfelder-bauernhaus/de/	Apr–Okt Di–So 14:00–17:00
+80	Kino-Center Husum	Neustadt 114	Husum	4815	462	04841 2569	kino-center-husum.de
+34	yoga			4818	464
+27,24,26	Logopäde Ergotherapie Physiotherapie Sönke Lorenz			4801	465
+31	wellness & praxis vital Michael Bartz			4800	465
+27,26	Logopädie und Ergotherapie			4805	466
+23	Dr. med. Roman Steinhart			4794	468	04841 6085		Mo 9:00–13:00; Di–Fr 9:00–12:00; Mo, Di 16:00–19:00; Do 18:00–19:00
+72	Dänische Bibliothek	Neustadt 81	Husum	4801	469
+67	Wasserturm	Marktstraße 2	Husum	4822	469
+78	Husumhus	Neustadt	Husum	4803	469		www.sh-landestheater.de/spielstaetten/husum/
+31	Sawadsee	Neustadt 30	Husum	4777	475		www.thaimassage-husum.de
+66	Theodor-Storm-Haus	Wasserreihe 31	Husum	4757	476	04841 8038630	www.storm-gesellschaft.de	Mo, So 14:00–17:00; Di–Fr 10:00–17:00; Sa 11:00–17:00
+78	Husumer Speicher	Hafenstraße 17	Husum	4752	477		www.speicher-husum.de
+1	Dr. med. Dr. med. dent. Bethmann	Neustadt	Husum	4769	483
+24	Carsten Stybalkovski			4789	483	04841 662726	www.stybalkowski.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; Termine nach Vereinbarung; Feiertag zu
+15,17	Neurologische Praxis Husum	Hohle Gasse 7	Husum	4765	485	04841 9811230	neurologische-praxis-husum.de	Mo–Di, Do 8:00–16:00; Mi, Fr 7:30–12:30; Sa–So zu
+31	Malai Thong	Großstraße 4	Husum	4766	486			Mo–Fr 10:00–18:00; Sa 10:00–15:00; So zu
+22	Klinikum Nordfriesland GmbH	Erichsenweg 16	Husum	4829	502	04841 6600	www.klinikum-nf.de
+66	Schloss vor Husum	König-Friedrich V-Allee	Husum	4798	502		www.museumsverbund-nordfriesland.de/schloss-vor-husum/de/	Di–So 11:00–17:00
+66	Poppenspäler Museum	König-Friedrich V-Allee	Husum	4799	502		www.pole-poppenspaeler.de/museum.html	Di–So 11:00–17:00
+24	physikalische Therapie Kambeck-Puchert	Schloßgang 12	Husum	4780	503
+86	Mädchentreff Husum			4772	505	04841 75252	http://www.husumcitygirlz.de	15:00–18:00
+7	Dr. med. A. H. Gerken			4771	505	04841 5561		Mo 10:00–13:00, 14:00–16:00; Di 8:30–13:00; Do 8:30–13:00, 14:00–17:30; Fr 8:30–12:30
+87	Pro Familia	Schloßgang 8	Husum	4778	505	04841 3671	http://www.profamilia.de
+30	Dörte Schirdewahn			4788	506
+78	Kulturkeller	Schloßgang 7	Husum	4781	507
+2	Kieferorthopäde engel und bengel			4758	508	04841 9388488
+24,29	Haus 1a - TZN Physiotherapie / Kinderphysiotherapie / Podologie (UG)			4823	509
+2	Kieferorthopäde Dr. Jörg Beyer			4768	510	04841 5310
+21	Haus 8 Dialysezentrum Klinik Husum			4834	512	04841 663542	www.klinikum-nf.de/standorte/klinik-niebuell/dialyse	Do, Di, Sa 6:00–15:00
+66	Schifffahrtsmuseum Nordfriesland			4755	512	04841 5257	www.schiffahrtsmuseum-nf.de	Mo–So 10:00–17:00
+36				4819	513			Immer offen
+17	Uro-Praxis-Nord			4831	514	04841 3288	www.dr-fuhrberg.de	Mo, Mi–Fr 8:00–12:30; Mo 14:00–17:00, Mi 15:00–17:00; Do 15:00–18:00
+23	Fachärztezentrum an der Klinik Husum	Erichsenweg 16	Husum	4830	514		www.shz.de/lokales/husumer-nachrichten/ein-aerztehaus-im-schatten-der-klinik-id9269441.html
+52				4818	516
+1,0	Dr. med. dent. Nicole Paulsen			4765	516	04841 6655901		Mo 8:00–12:00, 14:00–18:00; Do, Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–14:00
+5	Dr. med. Klaus Fösel			4765	516	04841 2556		Mo–Fr 8:00–12:30; Mo, Di, Do 14:00–18:00
+1	Zahnarztpraxis am Schlosspark			4788	516		zahnarztpraxis-schlosspark.de
+23	Praxis ohne Grenzen			4764	517	04841 9056891		Mi 15:00–17:00
+10	Priv. Doz. Dr. med. Karlheinz Kiehne			4766	517			Mo–Fr 8:00–12:00; Do, Di 15:00–17:00; Fr 15:00–16:00
+0,10	Dr. med. Christina Beiring & Rolf P. Beiring			4765	517	04841 5007		Mo–Fr 8:00–11:30; Mo, Di 15:00–17:30; Do 16:00–19:00
+39	Sporthalle (neu) Bürgerschule			4807	521
+7	Dr. med. Johann-Friedrich Werner			4775	524	04841 9389456		Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:30
+87	Villa Kunterbunt			4790	524
+39	Sporthalle Bürgerschule			4805	524
+1	Michaela Goldschmidt	Markt 19		4775	524	04841 3119	www.zahnarzt-in-husum.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa–So zu
+3	Barbara Dalmer & Liane Leuschner-Richter	Rote Pforte 14	Husum	4760	527	04841 4330		Mo–Fr 9:00–12:00; Mo–Do 15:00–17:00
+1	Dr. Dr. Matthias Gierloff			4760	527	04841 7702396	http://www.husum-mkg.de	Mo 8:00–18:00; Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+38,42	Husumer Tennisclub e.V.			4831	528		www.husumer-tc.de
+1	Dr. Mareen Bialy	Rote Pforte 1	Husum	4763	531	04841 3263		Mo–Mi 8:00–12:00, Mo, Di 14:00–18:00, Do 8:00–16:00, Fr 8:00–13:00
+73	BOE Music Academy			4823	531	0157 34743157	boemusicacademy.de
+48	TSV Husum 1875 e.V.	Adolf-Brütt-Straße 2	Husum	4835	534	04841 61444	www.tsvhusum.de
+23	Lucas Lomba	Schulstraße 4	Husum	4786	540
+25	Dr. Dehler			4779	549
+2	Dr. Wolfram Hussels Kieferorthopäde	Brinckmannstraße 35	Husum	4821	556	04841 2091
+23	Klinik Dr. Winkler	Brinckmannstraße 6	Husum	4800	558	04841 69110	http://www.klinik-winkler.de
+87	Islamisches Centrum Nordfriesland			4784	561
+66	NordseeMuseum Husum - Nissenhaus			4751	561		www.museumsverbund-nordfriesland.de	Di–So 11:00–17:00
+72	Stadtbibliothek Husum	Herzog-Adolf-Straße 25	Husum	4753	564		www.stadtbibliothek-husum.de	Mo, Di, Do, Fr 10:00–18:00; Sa 10:00–13:00
+24	Priaxs Vital	Süderstraße 126	Husum	4768	612		www.praxis-vital.de
+35	WingTsun			4794	624	04841 63570	www.wingtsun-husum.de
+70	Nordic Escape			4794	627	04841 7791300	nordic-escape.de
+31	Well Ocean	Osterende 72	Husum	4791	627
+73	The Window GbR			4792	629
+15	Theodor Formella			4792	630	04841 83830		Mo, Di, Do, Fr 10:00–12:00; Di, Do 15:00–17:00
+28	Psychologische Praxis Betina Smetsmers			4766	668	04841 804890		Nach Vereinbarung
+40	Husum Bad	Flensburger Chaussee 28	Husum	4826	688	04841 8997155	http://www.husumbad.de
+46				4842	689
+39	Sporthalle FTS			4841	696
+46				4841	764
+53	Kegelstuben	Schleswiger Chaussee 23	Husum	4829	787	04841 72727	kegelstuben.de
+44				4753	4082
+77,39	Volkshochschule Husum	Schobüller Straße 38-40	Husum	4909	376	04841 8359 0	www.vhs-husum.de
+33	wellyou	Adolf-Brütt-Straße 62	Husum	4853	452
+4	Tagesklinik Baumhaus	Theodor-Schäfer-Straße 1a	Husum	4863	500
+45				4884	505
+1	Dr. Peschel & Bierdümpel - Praxis für Zahngesundheit			4896	710
+23	Thomas Koch			4893	712
+23	Gemeinschaftspraxis Lubjuhn / Schiele			4893	713		http://www.praxis-ostenfeld.de
+33	First Fit GmbH & Co.KG			4893	743		www.clever-fit.com/fitness-studios/husum/
+6		Industriestraße 30	Husum	4884	745	04841 9811598	augenarzt-husum.de	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+0,25	Dr. med. Johannes Carstensen			4940	867	04841 65677	www.carstensen-husum.de
+55	Golfclub Husumer Bucht e. V.	Hohlacker 5	Schwesing	4929	1021	04841 72238	www.gc-husumer-bucht.de	Mo–Fr 9:00–17:00; Sa, So 9:00–14:00
+38,40	DLRG Husum e. V.	Marienhofweg 147	Husum	4959	675		husum.dlrg.de
+33	Fitnesscentrum Husum	Robert-Koch-Straße 36	Husum	4960	864		www.fitness-centrum-husum.de	Mo–Fr 9:00–21:45; Sa–So 10:00–18:15
