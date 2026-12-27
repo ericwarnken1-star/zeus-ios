@@ -51,8 +51,8 @@ werte-glas-zucker -screen werte -werte.tab 2 -zeus.design glas
 werte-glas-zucker-7 -screen werte -werte.tab 2 -sugar.days 7 -zeus.design glas
 werte-glas-zucker-90 -screen werte -werte.tab 2 -sugar.days 90 -zeus.design glas -scroll.y 500
 werte-glas-verlauf -screen werte-verlauf -zeus.design glas
-werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design glas
-werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.jpg -zeus.design glas -scroll.y 900
+werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.tsv -zeus.design glas
+werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.tsv -zeus.design glas -scroll.y 900
 werte-hell-labor -screen werte -werte.tab 1 -zeus.design hell
 werte-hell-zucker -screen werte -werte.tab 2 -zeus.design hell
 werte-cyber-uebersicht -screen werte -zeus.design cyber
