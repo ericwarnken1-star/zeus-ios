@@ -70,6 +70,9 @@ jobs:
       - name: Was tut mir gut, Allergien und Kalorienziel
         if: '!cancelled()'
         run: tests/neues/pruefen.sh
+      - name: Verbindung zur Uhr
+        if: '!cancelled()'
+        run: tests/verbindung/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

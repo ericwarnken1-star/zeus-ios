@@ -168,6 +168,7 @@ enum Screenshots {
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
         case "hud": ContentView(style: style).clockVeil()
+        case "uhr-protokoll": ZStack { HUDBackground(); ScrollView { LinkPanel(open: true, send: {}).padding(16) } }
         case "start": IntroView(style: style.wrappedValue)
         case "koerper": BodyView()
         case "ziele": GoalsView()

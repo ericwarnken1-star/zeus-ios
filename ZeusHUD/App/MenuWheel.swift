@@ -460,7 +460,7 @@ private struct MenuCard: View {
             let k = food.totals(on: Date()).kcal, goal = TuneStore.shared.goals().kcal
             return MenuValue(value: Int(k).formatted(), unit: "von \(Int(goal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, goal))
         case .uhr:
-            guard w.status == .connected || w.demo || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
+            guard w.linked || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
             var sub: [String] = []
             if let s = w.spo2 { sub.append("SpO₂ \(s) %") }
             if let b = w.battery { sub.append("Akku \(b) %") }

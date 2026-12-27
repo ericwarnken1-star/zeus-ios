@@ -1,0 +1,3 @@
+uhr-protokoll -screen uhr-protokoll -zeus.design glas
+uhr-protokoll-gross -screen uhr-protokoll -zeus.design hell -zeus.bigText YES
+uhr-seite -screen hud -zeus.design glas
