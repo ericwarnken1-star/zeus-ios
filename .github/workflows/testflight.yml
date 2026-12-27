@@ -2,21 +2,26 @@ name: TestFlight (App Store)
 
 on:
   push:
-    branches: [main]
+    branches: [main, testversion]   # testversion: nur fürs eigene iPhone
   workflow_dispatch:
 
+permissions:
+  contents: read
+  actions: read
+
 concurrency:
-  group: testflight
+  group: testflight-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   upload:
-    # Mehrere Mac-Typen gleichzeitig, weil GitHub zeitweise keine Macs zuteilt. Der erste fertige lädt hoch,
-    # ein zweiter Upload mit derselben Build-Nummer wird von Apple abgelehnt (harmlos).
+    name: upload (${{ matrix.os }})
+    # Mehrere Mac-Typen gleichzeitig, weil GitHub zeitweise keine Macs zuteilt. Der erste, der einen Mac bekommt, baut,
+    # die anderen hören gleich wieder auf. Kämen doch zwei durch, lehnt Apple die doppelte Build-Nummer ab (harmlos).
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-15-intel, macos-14, macos-26]
+        os: [macos-26, macos-26-intel, xcode-27, macos-15, macos-15-intel]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     env:
@@ -25,9 +30,18 @@ jobs:
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
     steps:
-      - name: Sind die Apple-Schlüssel eingetragen?
+      - name: Sind die Apple-Schlüssel eingetragen, und arbeitet noch kein anderer Mac?
         id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          # Zählt Macs, die schon hochgeladen haben oder früher angefangen haben. Bei Gleichstand baut so immer genau einer.
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '
+            (.jobs[] | select(.name | contains("(${{ matrix.os }})"))) as $ich | [.jobs[] | select(.id != $ich.id)
+            | select(any(.steps[]?; (.name | startswith("Bauen")) and .conclusion == "success")
+                     or (.status == "in_progress" and [.started_at, .id] < [$ich.started_at, $ich.id]))] | length' || echo 0)
+          echo "andere Macs bei der Arbeit: $n"
+          if [ "$n" != 0 ]; then echo "ok=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           for n in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 TEAM_ID; do
             if [ -z "${!n}" ]; then echo "fehlt: $n"; else echo "vorhanden: $n"; fi
           done
@@ -47,64 +61,25 @@ jobs:
           python3 -m pip install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || python3 -m pip install --quiet pyjwt cryptography
           python3 scripts/asc_prepare.py
 
+      - name: Neuestes Xcode wählen   # Apple nimmt nur noch Uploads ab Xcode 26 an
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          X=$(ls -d /Applications/Xcode_2[0-9]*.app 2>/dev/null | grep -vi beta | sort -V | tail -1)
+          if [ -n "$X" ]; then sudo xcode-select -s "$X/Contents/Developer"; fi
+          xcodebuild -version
+          SDK=$(xcrun --sdk iphoneos --show-sdk-version); echo "iOS-SDK $SDK"
+          [ "${SDK%%.*}" -ge 26 ]
+
       - name: XcodeGen holen und Projekt erzeugen
         if: steps.check.outputs.ok == 'true'
         run: |
           curl -fsSL -o xcodegen.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip
           unzip -q xcodegen.zip -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/xcodegen/bin/xcodegen" generate
-          xcodebuild -version
 
-      - name: API-Schlüssel ablegen
+      - name: Bauen, signieren und zu TestFlight hochladen
         if: steps.check.outputs.ok == 'true'
-        run: |
-          # asc_prepare.py hat den bereinigten Schlüssel schon abgelegt (KEY_PATH)
-          test -s "$KEY_PATH" && echo "Schlüssel liegt bereit"
-
-      - name: Archiv bauen
-        if: steps.check.outputs.ok == 'true'
-        run: |
-          set -o pipefail
-          BUILD_NO=$((1000 + ${{ github.run_number }}))
-          xcodebuild archive \
-            -project ZeusHUD.xcodeproj -scheme ZeusHUD -configuration Release \
-            -destination 'generic/platform=iOS' -archivePath build/DigiFit.xcarchive \
-            CURRENT_PROJECT_VERSION=$BUILD_NO DEVELOPMENT_TEAM=$(printf "%s" "$TEAM_ID" | tr -d "[:space:]") \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > archive.log 2>&1 || true
-          grep -E "error:|ARCHIVE (SUCCEEDED|FAILED)" archive.log || true
-          grep -q "ARCHIVE SUCCEEDED" archive.log
-          APP=build/DigiFit.xcarchive/Products/Applications/ZeusHUD.app
-          # Berechtigungen (HealthKit) mitgeben, Xcode signiert beim Export richtig
-          for X in "$APP"/PlugIns/*.appex; do [ -d "$X" ] && codesign --force --sign - --entitlements ZeusWidgets/ZeusWidgets.entitlements --timestamp=none "$X"; done
-          codesign --force --sign - --entitlements ZeusHUD/ZeusHUD.entitlements --timestamp=none "$APP"
-          echo "Build-Nummer: $BUILD_NO"
-
-      - name: Signieren und zu TestFlight hochladen
-        if: steps.check.outputs.ok == 'true'
-        run: |
-          set -o pipefail
-          # Eingefügte Werte ohne Leerzeichen/Zeilenumbrüche
-          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]'); ISS=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]'); TEAM_ID=$(printf '%s' "$TEAM_ID" | tr -d '[:space:]')
-          cat > ExportOptions.plist <<PLIST
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0"><dict>
-            <key>method</key><string>app-store-connect</string>
-            <key>destination</key><string>upload</string>
-            <key>teamID</key><string>${TEAM_ID}</string>
-            <key>signingStyle</key><string>automatic</string>
-            <key>manageAppVersionAndBuildNumber</key><false/>
-            <key>uploadSymbols</key><true/>
-            <key>testFlightInternalTestingOnly</key><false/>
-          </dict></plist>
-          PLIST
-          xcodebuild -exportArchive -archivePath build/DigiFit.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath build/export \
-            -allowProvisioningUpdates -authenticationKeyPath "$KEY_PATH" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" \
-            > export.log 2>&1 || { tail -60 export.log; \
-              for d in $(find "$TMPDIR" /var/folders -name "*.xcdistributionlogs" -maxdepth 6 2>/dev/null); do \
-                grep -hiE "auth|401|403|forbidden|agreement|denied|unauthor|error" "$d"/*.log 2>/dev/null | grep -v "^\s*$" | tail -40; done; exit 1; }
-          tail -20 export.log
-          echo "Hochgeladen. Apple prüft den Build jetzt (meist 5–20 Minuten), danach erscheint er in der TestFlight-App."
+        run: BUILD_NO=$((1000 + GITHUB_RUN_NUMBER)) ZWEIG="$GITHUB_REF_NAME" TMP_DIR="$RUNNER_TEMP" scripts/testflight.sh
 
       - name: Protokolle bei Fehler
         if: failure()
@@ -114,3 +89,4 @@ jobs:
           path: |
             archive.log
             export.log
+            upload.log
