@@ -572,20 +572,19 @@ extension SettingsArea {
         return [SettingsBlock(title: "Version", items: [stand]), SettingsBlock(title: "Hilfe", items: [hilfe, alle, mail, log]), SettingsBlock(title: "Rechtliches", items: [recht])]
     }
 
-    /// Treffer der Suche: nur Zeilen, in denen jedes Wort vorkommt
+    /// Alle Einstellungen für die Suche: Bereich, Einstellung und die Wörter, die auch zählen
+    static var searchable: [(area: SettingsArea, item: Setting, words: String)] {
+        allCases.flatMap { a in a.blocks.flatMap { b in b.items.filter { !$0.words.isEmpty }.map { (area: a, item: $0, words: "\($0.words) \(b.title) \(a.title)") } } }
+    }
+
+    /// Treffer der Suche nach Bereichen, der beste zuerst
     static func find(_ q: String) -> [(area: SettingsArea, items: [Setting])] {
-        let words = q.lowercased().split(separator: " ").map(String.init)
-        guard !words.isEmpty else { return [] }
-        return allCases.compactMap { a -> (area: SettingsArea, items: [Setting])? in
-            var hits: [Setting] = []
-            for b in a.blocks {
-                for s in b.items where !s.words.isEmpty {
-                    let text = "\(s.title) \(s.words) \(b.title) \(a.title)".lowercased()
-                    if words.allSatisfy({ text.contains($0) }) { hits.append(s) }
-                }
-            }
-            return hits.isEmpty ? nil : (area: a, items: hits)
+        let all = searchable
+        var out: [(area: SettingsArea, items: [Setting])] = []
+        for i in Finder.find(q, in: all.map { (title: $0.item.title, words: $0.words) }) {
+            if let n = out.firstIndex(where: { $0.area == all[i].area }) { out[n].items.append(all[i].item) } else { out.append((area: all[i].area, items: [all[i].item])) }
         }
+        return out
     }
 }
 

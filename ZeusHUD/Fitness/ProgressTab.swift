@@ -12,7 +12,6 @@ struct ProgressTab: View {
     @State private var vo2: (value: Double, measured: Bool)?
     @State private var shareImage: UIImage?
     @State private var showShare = false
-    @State private var showAccount = false
     @State private var week: [WeeklySummary.Line] = []
     @State private var records: [Records.Item] = []
     @Environment(\.dismiss) private var dismiss
@@ -26,6 +25,7 @@ struct ProgressTab: View {
                         TabHeader(title: "Mein Tag", subtitle: "Tagesform · Belastung · Schlaf · Serien")
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
                     }
+                    TodayCard()
                     if scores.sick { sickCard }
                     HeartGoalsPanel(goals: DayGoals.build(w))
                     readinessCard
@@ -48,8 +48,6 @@ struct ProgressTab: View {
                         Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
                         Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
                     }
-                    Button(Cloud.shared.loggedIn ? "Konto · Freunde · Rangliste" : "Konto erstellen · Freunde · Rangliste") { showAccount = true }
-                        .buttonStyle(HUDButtonStyle())
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
@@ -61,7 +59,6 @@ struct ProgressTab: View {
         .onReceive(w.$liveHR) { _ in recompute() }
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showShare) { if let img = shareImage { ShareSheet(items: [img]) } }
     }
 

@@ -58,6 +58,12 @@ jobs:
       - name: Gemeinsame Einkaufsliste
         if: '!cancelled()'
         run: tests/familienliste/pruefen.sh
+      - name: Suche
+        if: '!cancelled()'
+        run: tests/suche/pruefen.sh
+      - name: Heute steht an
+        if: '!cancelled()'
+        run: tests/heute/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py
