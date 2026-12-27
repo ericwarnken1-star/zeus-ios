@@ -40,7 +40,7 @@ final class Cloud: ObservableObject {
         if auth { try await refreshIfNeeded() }
         var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
         r.httpMethod = method
-        r.timeoutInterval = path == "/functions/v1/coach-essen" || path == "/functions/v1/angebote" ? 160 : 60 // ein ganzer Essensplan oder Prospekt braucht länger
+        r.timeoutInterval = ["/functions/v1/coach-essen", "/functions/v1/coach-training", "/functions/v1/angebote"].contains(path) ? 160 : 60 // ein ganzer Plan oder Prospekt braucht länger
         r.setValue(Self.anonKey, forHTTPHeaderField: "apikey")
         r.setValue("application/json", forHTTPHeaderField: "Content-Type")
         if auth, let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }

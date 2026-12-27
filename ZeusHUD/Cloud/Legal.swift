@@ -81,7 +81,7 @@ final class Consent: ObservableObject {
         get { d.bool(forKey: "consent.health.\(uid)") }
         set { setLocal("health", newValue); d.set(true, forKey: "consent.health.asked.\(uid)"); report("health", newValue) }
     }
-    /// Daten an Anthropic (USA) für Coach, Wochenplan, Fotos
+    /// Daten an Anthropic (USA) für Coach, Pläne, Fotos
     var ai: Bool {
         get { d.bool(forKey: "consent.ai.\(uid)") && d.string(forKey: "consent.ai.version.\(uid)") == Self.versions["ai"] }
         set { d.set(Self.versions["ai"], forKey: "consent.ai.version.\(uid)"); setLocal("ai", newValue); report("ai", newValue) }
@@ -162,7 +162,7 @@ final class Consent: ObservableObject {
         return health
     }
 
-    /// Vor Coach, Wochenplan und Foto-Erkennung
+    /// Vor Coach, Plänen und Foto-Erkennung
     func allowsAI() -> Bool {
         if ai || Screenshots.active { return true }
         ask = .ai
@@ -219,7 +219,7 @@ struct ConsentSheet: View {
         "Für Sicherung, Freunde, Ranglisten und Fluselo werden deine Messwerte auf deinem DigiFit-Server in der EU gespeichert. Das sind Gesundheitsdaten, deshalb fragen wir dich ausdrücklich. Ohne Einwilligung bleibt alles nur auf deinem iPhone und es wird nichts hochgeladen. Zyklus, Stimmung, Medikamente, das Blutdruck-Tagebuch, Laborwerte und Blutzucker werden nie hochgeladen."
     }
     private var aiText: String {
-        "Coach, KI-Wochenplan, Essensplan, Essen-Foto, Prospekt-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine gewählten Supermarkt-Ketten, was bald aufgebraucht werden soll, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
+        "Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto und Geräte-Scan werden von Claude beantwortet. Dafür gehen deine Frage, das Foto, deine gewählten Supermarkt-Ketten, was bald aufgebraucht werden soll, deine Essens-Vorlieben samt Unverträglichkeiten und Zielen, dein Alter und deine Trainings-Vorlieben samt dem, was du schonen möchtest, oder eine Zusammenfassung deiner Werte (vor allem Durchschnitte, dazu dein aktueller Puls) an Anthropic PBC in den USA. Anthropic nutzt die Daten nicht zum Training; sie können bis zu 30 Tage gespeichert werden. Die Hinweise ersetzen keine ärztliche Beratung."
     }
 }
 
@@ -264,7 +264,7 @@ struct PrivacyView: View {
                             Toggle(isOn: $consent.ai) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("KI über Anthropic (USA)").font(HUDFont.body(15))
-                                    Text("Coach, Wochenplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Text("Bereits hochgeladene Daten bleiben beim Widerruf auf dem Server, bis du sie mit „Konto löschen“ entfernst.")

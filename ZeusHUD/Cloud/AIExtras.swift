@@ -27,22 +27,12 @@ extension Cloud {
         if let e = r.error { throw CloudError(message: e) }
         return r.items ?? []
     }
-
-    func weekPlan(context: String) async throws -> AIPlan {
-        guard loggedIn else { throw CloudError(message: "Für den KI-Wochenplan bitte zuerst unter Mehr › Konto anmelden.") }
-        let d = try await raw("/functions/v1/coach", method: "POST", body: ["mode": "weekplan", "context": context])
-        struct R: Codable { var days: [AIPlanDay]?; var note: String?; var error: String? }
-        let r = try JSONDecoder().decode(R.self, from: d)
-        if let e = r.error { throw CloudError(message: e) }
-        guard let days = r.days, !days.isEmpty else { throw CloudError(message: "Der Coach hat keinen Plan geliefert.") }
-        return AIPlan(created: Date(), note: r.note ?? "", days: days.sorted { $0.day < $1.day })
-    }
 }
 
 extension Plans {
     static var aiPlan: AIPlan? { Storage.load("plan-ai.json", as: AIPlan.self) }
 
-    /// KI-Wochenplan als normaler Plan (eine Woche, eine Einheit pro Tag)
+    /// KI-Wochenplan bis Dezember 2026, jetzt gibt es dafür TrainPlans. Laufende Pläne gehen weiter.
     static var aiTraining: TrainingPlan? {
         guard let p = aiPlan else { return nil }
         let stamp = Int(p.created.timeIntervalSince1970)
@@ -61,12 +51,6 @@ extension Plans {
             return PlanSession(id: "ai\(stamp).\(i)", week: 1, title: "\(label) · \(d.title)", detail: d.detail, kind: kind)
         }
         return TrainingPlan(id: "ai", name: "KI-Wochenplan", goal: p.note, weeks: 1, sessions: s)
-    }
-
-    @MainActor func makeAIPlan(_ w: WatchManager) async throws {
-        let p = try await Cloud.shared.weekPlan(context: CoachContext.build(w))
-        Storage.save(p, "plan-ai.json")
-        start(Plans.aiTraining!)
     }
 }
 
@@ -151,29 +135,5 @@ struct MealPhotoView: View {
             n.add(FoodEntry(date: date, meal: meal, name: it.name, grams: it.grams, kcal100: it.kcal100, protein100: it.protein100, carbs100: it.carbs100, fat100: it.fat100, barcode: nil))
         }
         dismiss(); onDone()
-    }
-}
-
-// MARK: KI-Wochenplan erstellen
-
-struct AIPlanButton: View {
-    @EnvironmentObject var w: WatchManager
-    @State private var busy = false
-    @State private var error = ""
-    var done: () -> Void = {}
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Button(busy ? "Coach plant deine Woche …" : "✨ KI-Wochenplan nach Tagesform") {
-                busy = true; error = ""
-                Task {
-                    do { try await Plans.shared.makeAIPlan(w); done() }
-                    catch { self.error = (error as? Cloud.CloudError)?.message ?? error.localizedDescription }
-                    busy = false
-                }
-            }
-            .buttonStyle(HUDButtonStyle(filled: true)).disabled(busy)
-            if !error.isEmpty { Text(error).font(HUDFont.body(13)).foregroundColor(Palette.amber) }
-        }
     }
 }

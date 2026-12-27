@@ -34,6 +34,9 @@ jobs:
       - name: Entdecken
         if: '!cancelled()'
         run: tests/entdecken/pruefen.sh
+      - name: Trainingsplan
+        if: '!cancelled()'
+        run: tests/trainingsplan/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

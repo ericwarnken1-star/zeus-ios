@@ -2,16 +2,26 @@ import SwiftUI
 
 /// Trainingspläne: mehrere Wochen, je 3 Einheiten, passen sich der Tagesform an.
 struct PlanSession: Identifiable, Hashable {
-    enum Kind: Hashable { case run, mini(String), gym([String]), free }
+    enum Kind: Hashable {
+        case run, mini(String), gym([String]), free
+        /// Einheit aus dem KI-Trainingsplan: Woche und Wochentag, beide ab 0
+        case guided(Int, Int)
+    }
     let id: String
     let week: Int
     let title: String
     let detail: String
     let kind: Kind
     var intervalsRaw: [Int] = []   // abwechselnd Laufen/Gehen in Sekunden, beginnt mit Gehen (Aufwärmen)
+    /// Tag, an dem die Einheit geplant ist
+    var date: Date?
+    /// Sportart fürs GPS-Training, sonst Laufen
+    var sport: String?
+    var labels: [TrainInterval] = []
 
     var intervals: [(String, Int)] {
-        intervalsRaw.enumerated().map { ($0.offset % 2 == 0 ? "Gehen" : "Laufen", $0.element) }
+        if !labels.isEmpty { return labels.map { ($0.label, $0.secs) } }
+        return intervalsRaw.enumerated().map { ($0.offset % 2 == 0 ? "Gehen" : "Laufen", $0.element) }
     }
 }
 
@@ -30,8 +40,17 @@ final class Plans: ObservableObject {
     }
     @Published private(set) var done: Set<String> = Storage.load("plan-done.json", as: Set<String>.self) ?? []
 
-    var active: TrainingPlan? { Self.all.first { $0.id == activeID } }
-    var next: PlanSession? { active?.sessions.first { !done.contains($0.id) } }
+    /// KI-Trainingsplan als normaler Plan, setzt TrainPlans
+    @Published var guided: TrainingPlan? = Storage.load("train-plan.json", as: TrainPlan.self).map(TrainPlans.training)
+
+    /// Der KI-Trainingsplan geht vor, die fertigen danach
+    var active: TrainingPlan? { activeID == "kt" ? guided : (Self.all + [Self.aiTraining].compactMap { $0 }).first { $0.id == activeID } }
+    var next: PlanSession? {
+        let open = active?.sessions.filter { !done.contains($0.id) } ?? []
+        // Mit festen Tagen: heute dran, sonst die nächste. Sind nur noch alte offen, die erste davon.
+        let today = Calendar.current.startOfDay(for: Date())
+        return open.first { $0.date.map { $0 >= today } ?? false } ?? open.first
+    }
     func progress(_ p: TrainingPlan) -> Double { Double(p.sessions.filter { done.contains($0.id) }.count) / Double(max(1, p.sessions.count)) }
 
     func start(_ p: TrainingPlan) {
@@ -39,6 +58,8 @@ final class Plans: ObservableObject {
         done = done.filter { !$0.hasPrefix(p.id + ".") }
         Storage.save(done, "plan-done.json")
     }
+    /// Erledigt zurücknehmen
+    func reopen(_ id: String) { done.remove(id); Storage.save(done, "plan-done.json") }
     func complete(_ s: PlanSession) {
         done.insert(s.id); Storage.save(done, "plan-done.json")
         if let p = active, progress(p) >= 1 {
@@ -52,7 +73,7 @@ final class Plans: ObservableObject {
 
     // MARK: Pläne
 
-    static var all: [TrainingPlan] { [couchTo5k, bodyweight, gym] + (aiTraining.map { [$0] } ?? []) }
+    static var all: [TrainingPlan] { [couchTo5k, bodyweight, gym] }
 
     static var couchTo5k: TrainingPlan {
         // (Laufen s, Gehen s, Wiederholungen)
@@ -112,6 +133,11 @@ struct PlanCard: View {
     var readiness: Int?
 
     var body: some View {
+        // Ohne Plan oder mit dem KI-Trainingsplan steht hier dessen Karte
+        if plans.active == nil || plans.activeID == "kt" { TrainPlanCard() } else { panel }
+    }
+
+    private var panel: some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 if let p = plans.active {
@@ -135,15 +161,10 @@ struct PlanCard: View {
                         Label("Plan geschafft! Such dir den nächsten aus.", systemImage: "flag.checkered").font(HUDFont.body(15)).foregroundColor(Palette.green)
                     }
                     Button("Plan wechseln") { showPicker = true }.buttonStyle(HUDButtonStyle())
-                } else {
-                    Label2(text: "Trainingsplan")
-                    Text("Wähle einen Plan. Die App sagt dir jeden Tag, was dran ist, und nimmt Rücksicht auf deine Tagesform.")
-                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                    Button("Plan auswählen") { showPicker = true }.buttonStyle(HUDButtonStyle(filled: true))
                 }
             }
         }
-        .sheet(isPresented: $showPicker) { ProGate("Trainingspläne") { PlanPicker() }.environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $showPicker) { ProGate("Trainingspläne") { PlanPicker(sheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $runSession) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $gymLog) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
@@ -154,12 +175,14 @@ struct PlanCard: View {
         case .run: runSession = s
         case .mini(let id): mini = Catalog.minis.first { $0.id == id }
         case .gym: gymLog = true
-        case .free: plans.complete(s)
+        case .free, .guided: plans.complete(s)
         }
     }
 }
 
 struct PlanPicker: View {
+    /// Als Blatt geöffnet, sonst als Seite in der Navigation
+    var sheet = false
     @ObservedObject private var plans = Plans.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
@@ -173,13 +196,8 @@ struct PlanPicker: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
-                    Panel {
-                        VStack(alignment: .leading, spacing: 6) {
-                            Text("Persönliche Woche").font(HUDFont.display(15)).foregroundColor(pal.accent)
-                            Text("Der Coach plant die nächsten 7 Tage passend zu deiner Tagesform, deinem Schlaf und deinem bisherigen Training.").font(HUDFont.body(15))
-                            AIPlanButton { dismiss() }
-                        }
-                    }
+                    TrainPlanCard { if sheet { dismiss() } }
+                    SectionTitle(text: "Fertige Pläne")
                     ForEach(Plans.all) { p in
                         Panel {
                             VStack(alignment: .leading, spacing: 6) {

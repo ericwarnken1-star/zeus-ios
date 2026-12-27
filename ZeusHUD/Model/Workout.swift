@@ -104,6 +104,14 @@ final class WorkoutSession: ObservableObject {
         kcal += perMin * dt / 60
     }
 
+    /// Abbrechen, ohne das Training zu speichern
+    func discard() {
+        timer?.invalidate(); timer = nil
+        running = false; start = nil
+        LiveWorkout.free.end(saved: false)
+        WorkoutRescue.clear(WorkoutRescue.free)
+    }
+
     func finish(steps: Int?, meters: Double?, notify: Bool) {
         timer?.invalidate(); timer = nil
         running = false

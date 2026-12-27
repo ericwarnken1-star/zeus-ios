@@ -125,7 +125,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
                 lastInterval = idx
                 if idx >= 0 {
                     let iv = intervals[idx]
-                    say("\(iv.0), \(iv.1 >= 60 ? "\(iv.1 / 60) Minuten" : "\(iv.1) Sekunden")")
+                    say("\(iv.0), \(spokenTime(iv.1))")
                 } else { say("Intervalle geschafft. Locker auslaufen.") }
             }
             if idx >= 0 {
@@ -232,6 +232,11 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         u.voice = AVSpeechSynthesisVoice(language: "de-DE")
         voice.speak(u)
     }
+}
+
+/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“
+func spokenTime(_ s: Int) -> String {
+    s == 60 ? "eine Minute" : s % 60 == 0 ? "\(s / 60) Minuten" : s > 60 ? "\(s / 60 == 1 ? "eine Minute" : "\(s / 60) Minuten") \(s % 60)" : "\(s) Sekunden"
 }
 
 func paceText(_ secPerKm: Double?) -> String {
@@ -364,7 +369,7 @@ struct RunView: View {
             let wm = w
             run.bpmSource = { [weak wm] in wm?.bpm }
             run.weightKg = NutritionStore.shared.latestKg ?? 75
-            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by("run"); run.onSaved = { Plans.shared.complete(p) } }
+            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by(p.sport ?? "run"); run.onSaved = { Plans.shared.complete(p) } }
             if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
         }
         .sheet(isPresented: $sharing) {

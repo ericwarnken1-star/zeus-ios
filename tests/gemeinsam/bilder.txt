@@ -85,3 +85,11 @@ entdecken-merkliste -screen entdecken -entdecken.tab 2 -zeus.design glas
 entdecken-ort -screen entdecken-ort -zeus.design glas
 entdecken-aerzte-hell -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design hell
 entdecken-merkliste-cyber -screen entdecken -entdecken.tab 2 -zeus.design cyber -zeus.bigText YES
+training-neu -screen trainingsplan-neu -zeus.design glas
+training-neu-unten -screen trainingsplan-neu -zeus.design glas -scroll.y 900
+training-plan -screen trainingsplan -zeus.design glas
+training-plan-hell -screen trainingsplan -zeus.design hell
+training-tag -screen trainingsplan-tag -zeus.design glas
+training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
+training-satz -screen trainingsplan-satz -zeus.design glas
+training-satz-cyber -screen trainingsplan-satz -zeus.design cyber
