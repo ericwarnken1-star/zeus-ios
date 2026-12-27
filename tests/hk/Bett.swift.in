@@ -1,0 +1,15 @@
+import Foundation
+var got: Date?, bedtime = true
+func schedule(_ t: String, _ b: String, at: Date, id: String) { got = at > Date() ? at : nil }
+//HIER
+let cal = Calendar.current, now = Date()
+var bad = 0
+for (hh, mm) in [(0, 10), (0, 40), (2, 0), (5, 30)] {
+    got = nil; scheduleBedtime(cal.date(bySettingHour: hh, minute: mm, second: 0, of: now)!)
+    let fine = got.map { $0 > now && $0.timeIntervalSince(now) <= 25 * 3600 && cal.dateComponents([.hour, .minute], from: $0.addingTimeInterval(1800)) == DateComponents(hour: hh, minute: mm) } ?? false
+    if !fine { bad += 1 }; print(fine ? "ok" : "FEHLER", hh, mm, got as Any)
+}
+got = nil; let abend = cal.date(bySettingHour: 22, minute: 30, second: 0, of: now)!; scheduleBedtime(abend)
+let soll = abend.addingTimeInterval(-1800); let fine = got == (soll > now ? soll : nil)
+if !fine { bad += 1 }; print(fine ? "ok" : "FEHLER", "22 30", got as Any, "jetzt", cal.component(.hour, from: now))
+exit(bad == 0 ? 0 : 1)
