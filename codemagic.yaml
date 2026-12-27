@@ -16,7 +16,12 @@ workflows:
         - push
       branch_patterns:
         # testversion: fürs eigene iPhone, solange auf main noch die eingereichte Version liegt
-        - pattern: '{main,testversion}'
+        - pattern: main
+          include: true
+          source: true
+        - pattern: testversion
+          include: true
+          source: true
     scripts:
       - name: App Store Connect vorbereiten
         script: |
