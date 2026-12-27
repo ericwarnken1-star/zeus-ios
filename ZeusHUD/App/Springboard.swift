@@ -580,7 +580,7 @@ struct FolderIcon: View {
                     }
                 }
                 .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
-                Text(item.name).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text).lineLimit(1)
+                Text(item.name).font(.system(size: TextScale.f * 12, weight: .medium)).foregroundColor(Palette.text).lineLimit(1).minimumScaleFactor(0.75)
                     .shadow(color: AppDesign.current.light ? .clear : .black.opacity(0.6), radius: 2, y: 1)
             }
             .frame(maxWidth: .infinity)
