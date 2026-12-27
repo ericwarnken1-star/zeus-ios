@@ -17,6 +17,8 @@ enum Today {
 
     /// Wie viele Minuten vorher etwas schon dasteht
     private static let early = 60
+    /// So viele Tage steht eine verpasste Einheit noch da. Danach ist der Plan wohl zu Ende.
+    private static let overdue = 7
     /// Bis wann eine geplante Mahlzeit noch vorgeschlagen wird, in der Reihenfolge des Tages
     private static let until = [("breakfast", "Frühstück", 660), ("lunch", "Mittagessen", 900), ("snack", "Snack", 1080), ("dinner", "Abendessen", 1440)]
 
@@ -40,7 +42,7 @@ enum Today {
         if let bp, let b = bp.minutes.filter({ $0 <= now + early }).max(), !bp.done.contains(where: { $0 >= b - 120 }) {
             out.append(Item(kind: .bp, title: "Blutdruck messen", sub: when(b, now), due: b <= now, minute: b))
         }
-        if let u = train {
+        if let u = train, u.late <= overdue {
             out.append(Item(kind: .train, title: u.title, sub: u.late <= 0 ? "Heute im Trainingsplan" : u.late == 1 ? "Seit gestern offen" : "Seit \(u.late) Tagen offen"))
         }
         for (k, label, end) in until where now < end {

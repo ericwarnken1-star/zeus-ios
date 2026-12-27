@@ -19,6 +19,8 @@
   {"fall":"Einheit von heute","ein":{"now":600,"train":{"title":"Ganzkörper 1","late":0}},"aus":[{"kind":"TRAIN","title":"Ganzkörper 1","sub":"Heute im Trainingsplan","due":false,"minute":-1}]},
   {"fall":"Einheit seit gestern","ein":{"now":600,"train":{"title":"Ganzkörper 1","late":1}},"aus":[{"kind":"TRAIN","title":"Ganzkörper 1","sub":"Seit gestern offen","due":false,"minute":-1}]},
   {"fall":"Einheit seit vier Tagen","ein":{"now":600,"train":{"title":"Ganzkörper 1","late":4}},"aus":[{"kind":"TRAIN","title":"Ganzkörper 1","sub":"Seit 4 Tagen offen","due":false,"minute":-1}]},
+  {"fall":"Einheit seit sieben Tagen steht noch da","ein":{"now":600,"train":{"title":"Ganzkörper 1","late":7}},"aus":[{"kind":"TRAIN","title":"Ganzkörper 1","sub":"Seit 7 Tagen offen","due":false,"minute":-1}]},
+  {"fall":"nach acht Tagen nicht mehr","ein":{"now":600,"train":{"title":"Ganzkörper 1","late":8}},"aus":[]},
   {"fall":"Frühstück am Morgen","ein":{"now":600,"meals":[{"meal":"lunch","title":"Linsensuppe","eaten":false},{"meal":"breakfast","title":"Porridge","eaten":false}]},"aus":[{"kind":"MEAL","title":"Porridge","sub":"Frühstück aus dem Essensplan","due":false,"minute":-1}]},
   {"fall":"Frühstück gegessen, Mittag folgt","ein":{"now":600,"meals":[{"meal":"breakfast","title":"Porridge","eaten":true},{"meal":"lunch","title":"Linsensuppe","eaten":false}]},"aus":[{"kind":"MEAL","title":"Linsensuppe","sub":"Mittagessen aus dem Essensplan","due":false,"minute":-1}]},
   {"fall":"ab 11 Uhr kein Frühstück mehr","ein":{"now":660,"meals":[{"meal":"breakfast","title":"Porridge","eaten":false},{"meal":"dinner","title":"Lachs mit Reis","eaten":false}]},"aus":[{"kind":"MEAL","title":"Lachs mit Reis","sub":"Abendessen aus dem Essensplan","due":false,"minute":-1}]},
