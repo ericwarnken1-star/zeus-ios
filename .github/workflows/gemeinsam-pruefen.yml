@@ -137,5 +137,5 @@ jobs:
       - name: Umzugsdatei
         if: ${{ !cancelled() && env.SCHON != 'ja' }}
         run: swiftc ZeusHUD/Cloud/TransferFile.swift tests/umzug/main.swift -o umzug && ./umzug tests/umzug
-      - run: tests/umzug/simulator.sh   # dauert am längsten, mit „[ohne Umzug]“ in der Nachricht bleibt er weg
-        if: env.SCHON != 'ja' && !contains(github.event.head_commit.message, '[ohne Umzug]')
+      - run: tests/umzug/simulator.sh   # dauert am längsten, mit „[Umzug nur alt]“ in der Nachricht kommen die Bilder von „neu“ früher
+        if: env.SCHON != 'ja' && !(matrix.art == 'neu' && contains(github.event.head_commit.message, '[Umzug nur alt]'))
