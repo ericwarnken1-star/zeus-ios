@@ -51,6 +51,8 @@ struct ContentView: View {
                     AskCard(symbol: SettingsArea.setHinweise.symbol, color: SettingsArea.setHinweise.color, text: "Mitteilungen einstellen") { Router.shared.open(.setHinweise) }
                     SectionTitle(text: "Uhr-Funktionen")
                     functions
+                    SectionTitle(text: "Verbindung")
+                    LinkPanel { shareURL = w.linkReport() }
                     logView
                 }
                 .padding(.horizontal, 16).padding(.bottom, 30)
@@ -92,7 +94,10 @@ struct ContentView: View {
     }
 
     private var zone: (String, Color) {
-        guard let b = w.bpm else { return ("Warte auf Signal", Palette.dim) }
+        guard let b = w.bpm else {
+            if w.noPulse { return ("Kein Puls. Sitzt die Uhr eng?", Palette.amber) }
+            return (w.linked ? "Verbunden, warte auf Puls" : "Keine Verbindung", Palette.dim)
+        }
         switch b {
         case ..<60: return ("Ruhe", pal.accent)
         case ..<100: return ("Normal", Palette.green)

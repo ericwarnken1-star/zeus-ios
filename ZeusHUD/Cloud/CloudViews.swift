@@ -7,8 +7,6 @@ struct AccountView: View {
     @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
-    @State private var email = ""
-    @State private var password = ""
     @State private var username = ""
     @State private var displayName = ""
     @State private var friendName = ""
@@ -26,9 +24,10 @@ struct AccountView: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
-                    if cloud.loggedIn { loggedInContent } else { loginPanel }
+                    if cloud.loggedIn { loggedInContent } else { LoginPanel(done: afterLogin) }
                     if cloud.busy { ProgressView().tint(pal.accent) }
-                    if !cloud.status.isEmpty { Text(cloud.status).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                    // Beim Anmelden stehen die Meldungen direkt am Knopf (LoginPanel)
+                    if cloud.loggedIn && !cloud.status.isEmpty { Text(cloud.status).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     Text("Deine Daten liegen auf dem DigiFit-Server in der EU und werden verschlüsselt übertragen. Freunde sehen nur Summen für die Rangliste, Fluselo nur eine Tageszusammenfassung, nie deine einzelnen Messwerte.")
                         .font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 }
@@ -48,29 +47,6 @@ struct AccountView: View {
                 displayName = cloud.profile?.display_name ?? ""
                 await cloud.loadFriends()
                 await loadRanks()
-            }
-        }
-    }
-
-    private var loginPanel: some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 10) {
-                Label2(text: "Anmelden oder registrieren")
-                TextField("E-Mail", text: $email).textContentType(.emailAddress).keyboardType(.emailAddress)
-                    .textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
-                SecureField("Passwort (mind. 6 Zeichen)", text: $password).textContentType(.password).textFieldStyle(HUDFieldStyle()).submitLabel(.done)
-                HStack(spacing: 10) {
-                    Button("Anmelden") { Task { await cloud.signIn(email: email, password: password); await afterLogin() } }
-                        .buttonStyle(HUDButtonStyle(filled: true))
-                    Button("Registrieren") { Task { await cloud.signUp(email: email, password: password); await afterLogin() } }
-                        .buttonStyle(HUDButtonStyle())
-                }
-                .disabled(!email.contains("@") || password.count < 6 || cloud.busy)
-                Button("Passwort vergessen?") { Task { await cloud.resetPassword(email: email) } }
-                    .buttonStyle(HUDButtonStyle()).disabled(!email.contains("@") || cloud.busy)
-                Text("Mit Konto kannst du den KI-Coach nutzen und mit Pro deine Daten sichern, Freunde hinzufügen und in Ranglisten antreten. Mit der Registrierung akzeptierst du die AGB und hast die Datenschutzerklärung gelesen.")
-                    .font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                LegalLinks()
             }
         }
     }
@@ -104,7 +80,7 @@ struct AccountView: View {
                 Text(cloud.session?.email ?? "").font(HUDFont.body(16, bold: true))
                 TextField("Benutzername (für Freunde)", text: $username).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
                 TextField("Anzeigename", text: $displayName).textFieldStyle(HUDFieldStyle())
-                Button("Profil speichern") { Task { await cloud.saveProfile(username: username, displayName: displayName) } }.buttonStyle(HUDButtonStyle())
+                Button("Profil speichern") { Task { await cloud.saveProfile(username: username, displayName: displayName); Router.shared.flash(cloud.status) } }.buttonStyle(HUDButtonStyle())
                 HStack {
                     Text(cloud.lastSync.map { "Zuletzt gesichert: \($0.formatted(date: .abbreviated, time: .shortened))" } ?? "Noch nicht gesichert")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -116,6 +92,10 @@ struct AccountView: View {
                 }
                 Text("Blutdruck-Tagebuch, Laborwerte, Medikamente, Stimmung und Rezepte sind dort nicht dabei. Die nimmst du mit „Umzug aufs neue iPhone“ mit.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                page("Mit Fluselo verbinden", "link", .wusel)
+                page("Umzug aufs neue iPhone", "iphone.and.arrow.forward", .umzug)
+                page("Datensicherung", "externaldrive.fill", .backup)
+                page("Datenschutz & Konto löschen", "hand.raised.fill", .datenschutz)
             }
         }
         if cloud.profile?.username == nil {
@@ -141,6 +121,22 @@ struct AccountView: View {
         LegalLinks()
     }
 
+    /// Zeile, die eine andere Seite öffnet. Liegt das Konto als Fenster vorn, geht es vorher zu.
+    private func page(_ title: String, _ symbol: String, _ d: Dest) -> some View {
+        Button {
+            let r = Router.shared
+            if r.homePath.last != .konto && r.morePath.last != .konto { dismiss() }
+            r.open(d)
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: symbol).foregroundColor(pal.accent).frame(width: 26)
+                Text(title).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                Spacer()
+                Image(systemName: "chevron.right").font(.system(size: 13, weight: .semibold)).foregroundColor(Palette.dim)
+            }.frame(minHeight: 44).contentShape(Rectangle())
+        }.buttonStyle(SoftPress())
+    }
+
     private var leaderboard: some View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
@@ -164,7 +160,7 @@ struct AccountView: View {
     private func format(_ v: Double) -> String {
         switch metric {
         case "workout_minutes": return "\(Int(v)) min"
-        case "kcal": return "\(Int(v).formatted()) kcal"
+        case "kcal": return "\(Int(v).formatted(.number.locale(german))) kcal"
         default: return Int(v).formatted(.number.locale(german))
         }
     }
@@ -180,11 +176,17 @@ struct AccountView: View {
         Panel {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    TextField("Benutzername des Freundes", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
-                    Button("Hinzufügen") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
+                    TextField("Benutzername oder Link", text: $friendName).textInputAutocapitalization(.never).autocorrectionDisabled().textFieldStyle(HUDFieldStyle())
+                    Button("Hinzufügen") {
+                        // Bei einem Tippfehler bleibt der Name stehen
+                        Task { let before = cloud.friends.count; await cloud.addFriend(username: friendName); if cloud.friends.count > before { friendName = "" }; Router.shared.flash(cloud.status) }
+                    }
                         .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
                 }
-                if cloud.friends.isEmpty { EmptyNote("Noch keine Freunde.") }
+                if let me = cloud.profile?.username {
+                    ShareLink(item: AccountRules.inviteText(me)) { Label("Freund einladen", systemImage: "square.and.arrow.up") }.buttonStyle(HUDButtonStyle())
+                }
+                if cloud.friends.isEmpty { EmptyNote("Noch keine Freunde. Schick eine Einladung, dann findet ihr euch über deinen Benutzernamen.") }
                 ForEach(cloud.friends.filter { !mod.isBlocked($0.id) }) { f in
                     HStack {
                         Text(f.name).font(HUDFont.body(16))

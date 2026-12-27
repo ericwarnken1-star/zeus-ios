@@ -214,12 +214,15 @@ final class NutritionStore: ObservableObject {
     // MARK: Open Food Facts (kostenlose, offene Lebensmittel-Datenbank, kein Konto nötig)
     struct Product {
         let name: String; let kcal: Double; let protein: Double; let carbs: Double; let fat: Double; let barcode: String?
+        /// Nur bei Produkten aus der Datenbank
+        var allergy: Allergy.Facts?
         /// Portion und Packung in Gramm oder Milliliter, 0 = unbekannt
         var serving = 0.0, pack = 0.0
     }
+    private static let fields = "product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity,\(Allergy.fields)"
 
     func lookup(barcode: String) async -> Product? {
-        guard let url = URL(string: "https://world.openfoodfacts.org/api/v2/product/\(barcode).json?fields=product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity") else { return nil }
+        guard let url = URL(string: "https://world.openfoodfacts.org/api/v2/product/\(barcode).json?fields=\(Self.fields)") else { return nil }
         var r = URLRequest(url: url); r.setValue("ZeusHUD-iOS/1.0", forHTTPHeaderField: "User-Agent")
         guard let (data, _) = try? await URLSession.shared.data(for: r),
               let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
@@ -230,7 +233,7 @@ final class NutritionStore: ObservableObject {
     func search(_ text: String) async -> [Product] {
         var c = URLComponents(string: "https://world.openfoodfacts.org/cgi/search.pl")!
         c.queryItems = [.init(name: "search_terms", value: text), .init(name: "search_simple", value: "1"), .init(name: "json", value: "1"),
-                        .init(name: "page_size", value: "25"), .init(name: "fields", value: "code,product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity"), .init(name: "lc", value: "de")]
+                        .init(name: "page_size", value: "25"), .init(name: "fields", value: "code,\(Self.fields)"), .init(name: "lc", value: "de")]
         guard let url = c.url else { return [] }
         var r = URLRequest(url: url); r.setValue("ZeusHUD-iOS/1.0", forHTTPHeaderField: "User-Agent")
         guard let (data, _) = try? await URLSession.shared.data(for: r),
@@ -252,7 +255,7 @@ final class NutritionStore: ObservableObject {
         guard !name.isEmpty else { return nil }
         var kcal = num(n, "energy-kcal_100g")
         if kcal == 0 { kcal = num(n, "energy_100g") / 4.184 }
-        return Product(name: name, kcal: kcal, protein: num(n, "proteins_100g"), carbs: num(n, "carbohydrates_100g"), fat: num(n, "fat_100g"), barcode: barcode,
+        return Product(name: name, kcal: kcal, protein: num(n, "proteins_100g"), carbs: num(n, "carbohydrates_100g"), fat: num(n, "fat_100g"), barcode: barcode, allergy: Allergy.facts(p),
                        serving: Everyday.size(num(p, "serving_quantity"), 1, 2000), pack: Everyday.size(num(p, "product_quantity"), 10, 5000))
     }
 }

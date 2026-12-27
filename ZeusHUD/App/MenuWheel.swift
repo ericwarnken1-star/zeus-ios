@@ -58,33 +58,35 @@ enum MenuArea: Int, CaseIterable, Identifiable {
     }
     var items: [Dest] {
         switch self {
-        case .tag: return [.woche, .statistik, .bericht, .level]
-        case .training: return [.gps, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken]
-        case .essen: return [.essensplan, .einkauf, .angebote, .vorrat, .essen, .essenSprache, .fotoEssen, .wasser]
+        case .tag: return [.level, .buddy, .entdecken]
+        case .training: return [.gps, .kiplan, .kraft, .geraete, .routen, .nachtragen]
+        case .essen: return [.essen, .wasser, .einkauf, .essensplan, .rezepte, .ziele]
         case .uhr: return [.waagen, .importieren, .anleitung]
-        case .wohl: return Array(Dest.fWohl.children.prefix(8))
-        case .coach: return [.kiplan, .fotoEssen, .bericht]
-        case .freunde: return [.routen, .konto, .wusel]
+        case .wohl: return [.werte, .blutdruck, .stimmung, .medis, .atmen, .zyklus]
+        case .coach: return [.kiplan, .essensplan, .geraete]
+        case .freunde: return [.routen, .konto, .buddy]
         case .app: return [.aussehen, .konto, .importieren, .backup, .umzug, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
         }
     }
+
+    /// Karten ohne ausgeblendete Bereiche. Ihre Stelle in dieser Liste ist auch die Stelle auf der Scheibe.
+    @MainActor static func shown(_ areas: Areas) -> [MenuArea] { allCases.filter { $0.open.isFolder ? !areas.menu($0.items).isEmpty : !areas.hidden($0.open) } }
 }
 
 /// Maße der Scheibe (wie in der Zentrale)
 private enum Dial {
-    static let count = Double(MenuArea.allCases.count)
     static let step = 36.0            // Grad je Karte
     static let hub: CGFloat = 540     // Abstand Karte zur Nabe
     static let cardW: CGFloat = 280
     static let rim: CGFloat = 214     // Platz unter der Karte für die Scheibe
     static let minCard: CGFloat = 284
 
-    /// Kürzester Abstand auf der endlosen Scheibe
-    static func near(_ x: Double) -> Double {
-        let d = x - (x / count).rounded(.down) * count
-        return d > count / 2 ? d - count : d
+    /// Kürzester Abstand auf der endlosen Scheibe mit `n` Karten
+    static func near(_ x: Double, _ n: Int) -> Double {
+        let n = Double(n), d = x - (x / n).rounded(.down) * n
+        return d > n / 2 ? d - n : d
     }
-    static func wrap(_ i: Int) -> Int { let n = MenuArea.allCases.count; return ((i % n) + n) % n }
+    static func wrap(_ i: Int, _ n: Int) -> Int { ((i % n) + n) % n }
 }
 
 // MARK: - Reiter „Mehr“
@@ -93,18 +95,20 @@ struct MenuView: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
     @AppStorage("menu.list") private var asList = false
+    @ObservedObject private var areas = Areas.shared
     @State private var scores = DayScores()
     @State private var trainings: [LoggedWorkout] = []
     @State private var search = false
 
     var body: some View {
+        let shown = MenuArea.shown(areas)
         GeometryReader { g in
             // Zu wenig Platz (kleines iPhone mit großer Schrift): dann nur die Liste
             let fits = g.size.height - 60 - Dial.rim >= Dial.minCard * TextScale.f
             let list = asList || !fits
             VStack(spacing: 0) {
                 header(list: list, toggle: fits).frame(height: 60)
-                if list { MenuList(scores: scores, trainings: trainings) } else { MenuWheel(scores: scores, trainings: trainings) }
+                if list { MenuList(areas: shown, scores: scores, trainings: trainings) } else { MenuWheel(areas: shown, scores: scores, trainings: trainings) }
             }
         }
         .onAppear {
@@ -120,6 +124,7 @@ struct MenuView: View {
                 .accessibilityAddTraits(.isHeader)
             Spacer()
             round("magnifyingglass", "Suche") { search = true }
+            round("pencil", "Meine Bereiche") { Router.shared.open(.setBereiche) }
             if toggle {
                 round(list ? "dial.medium" : "rectangle.grid.1x2", list ? "Als Scheibe zeigen" : "Als Liste zeigen") {
                     withAnimation(.easeInOut(duration: 0.2)) { asList.toggle() }
@@ -139,12 +144,13 @@ struct MenuView: View {
 }
 
 private struct MenuList: View {
+    let areas: [MenuArea]
     let scores: DayScores
     let trainings: [LoggedWorkout]
     var body: some View {
         ScrollView {
             VStack(spacing: 14) {
-                ForEach(MenuArea.allCases) { a in
+                ForEach(areas) { a in
                     MenuCard(area: a, scores: scores, trainings: trainings, fill: false)
                         .background(GlassBackground(shape: menuCardShape, moving: true))
                         .contentShape(menuCardShape)
@@ -163,6 +169,7 @@ private struct MenuList: View {
 private final class DialNow { var pos = 0.0 }
 
 private struct MenuWheel: View {
+    let areas: [MenuArea]
     let scores: DayScores
     let trainings: [LoggedWorkout]
     /// Welche Karte vorn steht, bleibt beim Wechsel des Reiters erhalten
@@ -175,19 +182,20 @@ private struct MenuWheel: View {
     @State private var tick = 0
     private let haptic = UISelectionFeedbackGenerator()
 
-    init(scores: DayScores, trainings: [LoggedWorkout]) { self.scores = scores; self.trainings = trainings }
+    init(areas: [MenuArea], scores: DayScores, trainings: [LoggedWorkout]) { self.areas = areas; self.scores = scores; self.trainings = trainings }
 
     var body: some View {
         GeometryReader { g in
             let hubY = Self.hubY(g.size)
-            DialStage(pos: pos, size: g.size, scores: scores, trainings: trainings, now: now, turnTo: bring)
+            DialStage(pos: pos, areas: areas, size: g.size, scores: scores, trainings: trainings, now: now, turnTo: bring)
                 .contentShape(Rectangle())
                 .highPriorityGesture(drag(width: g.size.width, hubY: hubY))
                 .accessibilityElement(children: .contain)
                 .accessibilityAction(named: "Nächster Bereich") { turn(to: pos.rounded() + 1) }
                 .accessibilityAction(named: "Voriger Bereich") { turn(to: pos.rounded() - 1) }
         }
-        .onAppear { pos = Double(saved); now.pos = pos; tick = saved }
+        .onAppear { if saved >= areas.count { saved = 0 }; pos = Double(saved); now.pos = pos; tick = saved }
+        .onChange(of: areas) { _ in saved = 0; pos = 0; now.pos = 0; tick = 0 }
     }
 
     static func cardH(_ s: CGSize) -> CGFloat { min(384, max(Dial.minCard, s.height - Dial.rim)) }
@@ -195,11 +203,11 @@ private struct MenuWheel: View {
     static func hubY(_ s: CGSize) -> CGFloat { centerY(s) + Dial.hub }
 
     private func turn(to target: Double) {
-        saved = Dial.wrap(Int(target))
+        saved = Dial.wrap(Int(target), areas.count)
         if Int(target) != tick { tick = Int(target); haptic.selectionChanged() }
         if still { pos = target } else { withAnimation(.spring(response: 0.55, dampingFraction: 0.8)) { pos = target } }
     }
-    private func bring(_ i: Int) { let p = pos.rounded(); turn(to: p + Dial.near(Double(i) - p)) }
+    private func bring(_ i: Int) { let p = pos.rounded(); turn(to: p + Dial.near(Double(i) - p, areas.count)) }
 
     /// Der Finger zieht wie an einer echten Scheibe: gerechnet wird der Winkel um die Nabe
     private func drag(width: CGFloat, hubY: CGFloat) -> some Gesture {
@@ -227,6 +235,7 @@ private struct MenuWheel: View {
 /// Zeichnet die Scheibe für einen Stand. `Animatable`, damit sie beim Drehen für jedes Bild neu gerechnet wird.
 private struct DialStage: View, Animatable {
     var pos: Double
+    let areas: [MenuArea]
     let size: CGSize
     let scores: DayScores
     let trainings: [LoggedWorkout]
@@ -242,28 +251,28 @@ private struct DialStage: View, Animatable {
         now.pos = pos
         let cardH = MenuWheel.cardH(size), cy = MenuWheel.centerY(size), hubY = MenuWheel.hubY(size)
         let q = Dial.hub - cardH / 2 - 24
-        let front = Dial.wrap(Int(pos.rounded()))
+        let n = areas.count, front = Dial.wrap(Int(pos.rounded()), n)
         return ZStack {
-            DialDisc(q: q, turn: -pos * Dial.step, glow: MenuArea.allCases[front].face.color)
+            DialDisc(q: q, turn: -pos * Dial.step, glow: areas[front].face.color)
                 .frame(width: 2 * q, height: 2 * q)
                 .position(x: size.width / 2, y: hubY)
                 .allowsHitTesting(false)
-            ForEach(MenuArea.allCases) { a in
-                let d = Dial.near(Double(a.rawValue) - pos)
-                if abs(d) < 2.4 { name(a, d: d, front: a.rawValue == front, q: q).position(x: size.width / 2, y: hubY - q + 42) }
+            ForEach(Array(areas.enumerated()), id: \.element) { i, a in
+                let d = Dial.near(Double(i) - pos, n)
+                if abs(d) < 2.4 { name(a, i, d: d, front: i == front, q: q).position(x: size.width / 2, y: hubY - q + 42) }
             }
             Capsule().fill(Palette.text).frame(width: 4, height: 24)
                 .position(x: size.width / 2, y: cy + cardH / 2 + 21)
                 .allowsHitTesting(false).accessibilityHidden(true)
-            ForEach(MenuArea.allCases) { a in
-                let d = Dial.near(Double(a.rawValue) - pos)
-                if abs(d) < 1.9 { card(a, d: d, front: a.rawValue == front, height: cardH).position(x: size.width / 2, y: cy) }
+            ForEach(Array(areas.enumerated()), id: \.element) { i, a in
+                let d = Dial.near(Double(i) - pos, n)
+                if abs(d) < 1.9 { card(a, i, d: d, front: i == front, height: cardH).position(x: size.width / 2, y: cy) }
             }
         }
         .frame(width: size.width, height: size.height)
     }
 
-    private func name(_ a: MenuArea, d: Double, front: Bool, q: CGFloat) -> some View {
+    private func name(_ a: MenuArea, _ i: Int, d: Double, front: Bool, q: CGFloat) -> some View {
         let near = max(0, 1 - abs(d))
         return VStack(spacing: 5) {
             Image(systemName: a.face.symbol).font(.system(size: 22, weight: .semibold)).frame(height: 26).scaleEffect(1 + 0.2 * near)
@@ -273,22 +282,22 @@ private struct DialStage: View, Animatable {
         .padding(.top, 24)
         .frame(width: 104, height: 84, alignment: .top)
         .contentShape(Rectangle())
-        .onTapGesture { turnTo(a.rawValue) }
+        .onTapGesture { turnTo(i) }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(a.title).accessibilityAddTraits(.isButton)
-        .accessibilityAction { turnTo(a.rawValue) }
+        .accessibilityAction { turnTo(i) }
         .opacity(0.62 + 0.38 * near)
         .rotationEffect(.degrees(d * Dial.step), anchor: UnitPoint(x: 0.5, y: q / 84))
     }
 
-    private func card(_ a: MenuArea, d: Double, front: Bool, height: CGFloat) -> some View {
+    private func card(_ a: MenuArea, _ i: Int, d: Double, front: Bool, height: CGFloat) -> some View {
         let r = d * Dial.step * .pi / 180, side = min(1, abs(d))
         return MenuCard(area: a, scores: scores, trainings: trainings, fill: true)
             .allowsHitTesting(front)       // seitliche Karten drehen sich beim Antippen nur nach vorn
             .frame(width: Dial.cardW, height: height)
             .background(GlassBackground(shape: menuCardShape, moving: true))
             .contentShape(menuCardShape)
-            .onTapGesture { if front { Router.shared.open(a.open) } else { turnTo(a.rawValue) } }
+            .onTapGesture { if front { Router.shared.open(a.open) } else { turnTo(i) } }
             .accessibilityAction(named: "\(a.title) öffnen") { Router.shared.open(a.open) }
             .accessibilityHidden(!front)
             .scaleEffect(1 - 0.2 * side)
@@ -363,6 +372,7 @@ private struct MenuCard: View {
     @ObservedObject private var cloud = Cloud.shared
     @ObservedObject private var mood = Wellness.shared
     @ObservedObject private var bp = BPDiary.shared
+    @ObservedObject private var areas = Areas.shared
     /// Trainings der letzten 7 Tage
     private let trainings: [LoggedWorkout]
 
@@ -428,9 +438,9 @@ private struct MenuCard: View {
 
     private var grid: some View {
         // In der Liste ist Platz für vier in einer Reihe, auf der Scheibe für drei. Mehr als sechs stehen auch dort zu viert, sonst wird die Karte zu hoch, und vier, damit keins allein bleibt.
-        let many = area.items.count > 6 || area.items.count == 4
+        let items = areas.menu(area.items), many = items.count > 6 || items.count == 4
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: fill && !many ? 3 : 4), spacing: 10) {
-            ForEach(area.items) { d in AppIcon(dest: d, size: fill ? 44 : 50) { Router.shared.open(d) } }
+            ForEach(items) { d in AppIcon(dest: d, size: fill ? 44 : 50) { Router.shared.open(d) } }
         }
         .fixedSize(horizontal: false, vertical: true)
     }
@@ -460,7 +470,7 @@ private struct MenuCard: View {
             let k = food.totals(on: Date()).kcal, goal = TuneStore.shared.goals().kcal
             return MenuValue(value: Int(k).formatted(), unit: "von \(Int(goal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, goal))
         case .uhr:
-            guard w.status == .connected || w.demo || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
+            guard w.linked || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
             var sub: [String] = []
             if let s = w.spo2 { sub.append("SpO₂ \(s) %") }
             if let b = w.battery { sub.append("Akku \(b) %") }

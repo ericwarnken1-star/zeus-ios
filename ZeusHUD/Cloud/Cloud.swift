@@ -93,12 +93,20 @@ final class Cloud: ObservableObject {
         return data
     }
 
+    private static let unconfirmed = "Bitte erst den Link in der Bestätigungs-E-Mail antippen."
+    private static let known = "Zu dieser E-Mail gibt es schon ein Konto. Melde dich an oder setz dein Passwort neu."
+
     private static func german(_ m: String) -> String {
         let l = m.lowercased()
         if l.contains("invalid login") { return "E-Mail oder Passwort falsch." }
-        if l.contains("email not confirmed") { return "Bitte erst den Link in der Bestätigungs-E-Mail antippen." }
-        if l.contains("already registered") { return "Diese E-Mail ist schon registriert. Bitte anmelden." }
-        if l.contains("password should be") { return "Das Passwort muss mindestens 6 Zeichen haben." }
+        if l.contains("email not confirmed") { return unconfirmed }
+        if l.contains("already registered") { return known }
+        if l.contains("password should be") { return "Das Passwort ist zu kurz." }
+        if l.contains("weak") { return "Dieses Passwort ist zu leicht zu erraten. Bitte nimm ein anderes." }
+        if l.contains("validate email") { return "Diese E-Mail-Adresse stimmt nicht ganz. Bitte prüf sie noch einmal." }
+        if l.contains("not authorized") { return "An diese Adresse können wir gerade keine E-Mail schicken. Bitte schreib uns an \(Legal.supportMail)." }
+        if l.contains("only request this after") { return "Wir haben dir gerade erst eine E-Mail geschickt. Bitte warte eine Minute." }
+        if l.contains("email rate limit") { return "Gerade wurden zu viele E-Mails verschickt. Bitte versuch es in einer Stunde noch einmal." }
         if l.contains("duplicate key") && l.contains("username") { return "Dieser Benutzername ist schon vergeben." }
         if l.contains("rate limit") { return "Zu viele Versuche. Bitte kurz warten." }
         return m
@@ -150,22 +158,49 @@ final class Cloud: ObservableObject {
 
     private static func trim(_ s: String) -> String { s.trimmingCharacters(in: .whitespacesAndNewlines) }
 
+    /// Neues Konto, dessen Link in der E-Mail noch nicht angetippt ist. `sent`: zuletzt verschickt
+    struct Waiting: Equatable { var mail: String; var sent: Date }
+    @Published var waiting: Waiting?
+
+    /// Ohne diese Angabe führt der Link in der E-Mail auf eine Seite, die es nicht gibt
+    private static let confirmed = "?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fbestaetigt.html"
+
     func signUp(email: String, password: String) async {
         await run {
-            let d = try await self.request("/auth/v1/signup", method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
+            let d = try await self.request("/auth/v1/signup" + Self.confirmed, method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
             if (try? self.takeSession(d)) != nil {
                 self.status = "Konto erstellt und angemeldet."
                 await self.loadProfile()
             } else {
-                self.status = "Fast geschafft: Wir haben dir eine E-Mail geschickt. Tipp auf den Link darin und melde dich dann hier an."
+                // Bekannte Adresse: der Server meldet keinen Fehler, schickt aber auch keine E-Mail
+                let o = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any]
+                if let ids = (o?["user"] as? [String: Any] ?? o)?["identities"] as? [Any], ids.isEmpty { throw CloudError(message: Self.known) }
+                self.waiting = Waiting(mail: Self.trim(email), sent: Date())
             }
+        }
+    }
+
+    /// Die E-Mail mit dem Bestätigungs-Link noch einmal schicken
+    func resend() async {
+        guard let mail = waiting?.mail else { return }
+        await run {
+            _ = try await self.request("/auth/v1/resend" + Self.confirmed, method: "POST", body: self.json(["type": "signup", "email": mail]), auth: false)
+            self.waiting = Waiting(mail: mail, sent: Date())
+            self.status = "Die E-Mail ist noch einmal unterwegs."
         }
     }
 
     func signIn(email: String, password: String) async {
         await run {
-            let d = try await self.request("/auth/v1/token?grant_type=password", method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
+            let d: Data
+            do {
+                d = try await self.request("/auth/v1/token?grant_type=password", method: "POST", body: self.json(["email": Self.trim(email), "password": password]), auth: false)
+            } catch let e as CloudError where e.message == Self.unconfirmed {
+                if self.waiting == nil { self.waiting = Waiting(mail: Self.trim(email), sent: .distantPast) }
+                throw e
+            }
             try self.takeSession(d)
+            self.waiting = nil
             self.status = "Angemeldet."
             await self.loadProfile()
         }
@@ -360,9 +395,10 @@ final class Cloud: ObservableObject {
             .sorted { ($0.pending ? 0 : 1, $0.name.abcKey) < ($1.pending ? 0 : 1, $1.name.abcKey) }
     }
 
-    func addFriend(username: String) async {
+    func addFriend(username text: String) async {
+        let username = AccountRules.friendName(text)
         await run {
-            let d = try await self.request("/rest/v1/rpc/find_user", method: "POST", body: self.json(["name": username.lowercased()]))
+            let d = try await self.request("/rest/v1/rpc/find_user", method: "POST", body: self.json(["name": username]))
             guard let p = try JSONDecoder().decode([Profile].self, from: d).first else { throw CloudError(message: "Niemand mit dem Benutzernamen „\(username)“ gefunden.") }
             guard p.id != self.session?.userID else { throw CloudError(message: "Das bist du selbst.") }
             _ = try await self.request("/rest/v1/friendships", method: "POST", body: self.json(["requester": self.session!.userID, "addressee": p.id]),

@@ -344,6 +344,7 @@ final class MealPlans: ObservableObject {
         ] }
         week = MealWeek(start: Calendar.current.startOfDay(for: Date()), people: 2, note: "Viel Hähnchen, Eier und Haferflocken.", meals: days)
         shop = ShoppingState(checked: Set(Self.items(week).prefix(2).map(\.id)), own: [OwnItem(name: "Kaffee")])
+        often = ["Hafermilch", "Klopapier", "Toast"].map { OftenBought(name: $0, n: 3, last: Date()) }
         recipes = [Recipe(title: "Omas Lasagne", people: 4, ingredients: RecipeText.ingredients("500 g Hackfleisch\n1 Packung Lasagneplatten\n2 Zwiebeln\n1 Dose gehackte Tomaten\n500 ml Milch\n200 g Käse\nSalz"),
                           steps: "Hackfleisch mit Zwiebeln anbraten, Tomaten dazugeben. Im Wechsel schichten und 40 Minuten backen.")]
         keep(week!.meals[0], people: 2)

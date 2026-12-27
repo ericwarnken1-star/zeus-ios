@@ -6,13 +6,10 @@ struct ProgressTab: View {
     @Environment(\.palette) var pal
     @ObservedObject private var notes = Notifier.shared
     @State private var scores = DayScores()
-    @State private var showStats = false
-    @State private var showReport = false
     @State private var loaded = false
     @State private var vo2: (value: Double, measured: Bool)?
     @State private var shareImage: UIImage?
     @State private var showShare = false
-    @State private var showAccount = false
     @State private var week: [WeeklySummary.Line] = []
     @State private var records: [Records.Item] = []
     @Environment(\.dismiss) private var dismiss
@@ -22,10 +19,13 @@ struct ProgressTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    HStack(alignment: .top) {
-                        TabHeader(title: "Mein Tag", subtitle: "Tagesform · Belastung · Schlaf · Serien")
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                    PageHead {
+                        HStack(alignment: .top) {
+                            TabHeader(title: "Mein Tag")
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100).padding(.top, 8)
+                        }
                     }
+                    TodayCard()
                     if scores.sick { sickCard }
                     HeartGoalsPanel(goals: DayGoals.build(w))
                     readinessCard
@@ -43,13 +43,6 @@ struct ProgressTab: View {
                     SectionTitle(text: "Persönliche Rekorde")
                     recordsCard
                     Button("Tageskarte teilen") { share() }.buttonStyle(HUDButtonStyle())
-                    SectionTitle(text: "Auswertung")
-                    HStack(spacing: 10) {
-                        Button("Statistik") { showStats = true }.buttonStyle(HUDButtonStyle(filled: true))
-                        Button("Bericht") { showReport = true }.buttonStyle(HUDButtonStyle(filled: true))
-                    }
-                    Button(Cloud.shared.loggedIn ? "Konto · Freunde · Rangliste" : "Konto erstellen · Freunde · Rangliste") { showAccount = true }
-                        .buttonStyle(HUDButtonStyle())
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
@@ -59,9 +52,6 @@ struct ProgressTab: View {
         }
         .task { if !loaded { loaded = true; await load() } }
         .onReceive(w.$liveHR) { _ in recompute() }
-        .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
-        .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showShare) { if let img = shareImage { ShareSheet(items: [img]) } }
     }
 
@@ -268,36 +258,47 @@ struct ProgressTab: View {
     }
 }
 
-/// Bild zum Teilen im HUD-Look
+/// Bild zum Teilen: nur Werte, die es heute gibt, in „Cyber“ im HUD-Look, sonst als ruhige Nachtblau-Karte
 struct ShareCard: View {
     let scores: DayScores
     let steps: Int?
     let streak: Int
     let accent: Color
+    private var techy: Bool { AppDesign.current.techy }
+
+    private struct Item: Identifiable { let id: String; let value: String }
+    private var items: [Item] {
+        var l: [Item] = []
+        if let r = scores.readiness { l.append(Item(id: "Tagesform", value: "\(r) von 100")) }
+        if let s = scores.sleepScore { l.append(Item(id: "Schlaf", value: "\(s) von 100")) }
+        if let n = steps, n > 0 { l.append(Item(id: "Schritte", value: n.formatted(.number.locale(german)))) }
+        if scores.strain > 0 { l.append(Item(id: "Belastung", value: String(format: "%.1f", locale: german, scores.strain))) }
+        if streak > 1 { l.append(Item(id: "Trainings-Serie", value: "\(streak) 🔥")) }
+        return l
+    }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Text("DigiFit").font(HUDFont.display(14, black: true)).tracking(HUDFont.wide(4)).textCase(HUDFont.textCase).foregroundColor(accent)
-            Text(Date().formatted(date: .complete, time: .omitted)).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-            HStack(spacing: 18) {
-                item("Tagesform", scores.readiness.map(String.init) ?? "--")
-                item("Belastung", String(format: "%.1f", locale: german, scores.strain))
-                item("Schlaf", scores.sleepScore.map(String.init) ?? "--")
+        VStack(alignment: .leading, spacing: 18) {
+            HStack(spacing: 8) {
+                Image(systemName: "heart.fill").font(.system(size: 18)).foregroundColor(accent)
+                Text("DigiFit").font(HUDFont.display(16, black: true)).tracking(HUDFont.wide(4)).textCase(HUDFont.textCase).foregroundColor(techy ? accent : Color.white)
+                Spacer()
             }
-            HStack(spacing: 18) {
-                item("Schritte", steps.map { $0.formatted() } ?? "--")
-                item("Trainings-Serie", "\(streak) 🔥")
+            Text(Date().formatted(.dateTime.weekday(.wide).day().month(.wide).locale(german))).font(HUDFont.display(20)).foregroundColor(techy ? Palette.text : Color.white)
+            VStack(spacing: 12) {
+                ForEach(items) { i in
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(i.id).font(HUDFont.body(16)).foregroundColor(techy ? Palette.dim : Color.white.opacity(0.7))
+                        Spacer()
+                        Text(i.value).font(HUDFont.display(20)).foregroundColor(techy ? Palette.text : Color.white)
+                    }
+                }
             }
         }
         .padding(24)
         .frame(width: 360, alignment: .leading)
-        .background(Palette.bg)
-        .overlay(ChamferShape().stroke(accent, lineWidth: 2))
+        .background { if techy { Palette.bg } else { LinearGradient(colors: [Color(hex: 0x2b3f86), Color(hex: 0x141a3a), Color(hex: 0x080b18)], startPoint: .topLeading, endPoint: .bottomTrailing) } }
+        .overlay(ChamferShape().stroke(techy ? accent : Color.clear, lineWidth: 2))
         .clipShape(ChamferShape())
-    }
-    private func item(_ t: String, _ v: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(t).font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-            Text(v).font(HUDFont.display(24)).foregroundColor(Palette.text)
-        }
     }
 }

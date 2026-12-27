@@ -165,6 +165,7 @@ struct ProView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PageHead { EmptyView() }
                     HStack {
                         Text("DigiFit Pro").font(HUDFont.display(20, black: true)).foregroundColor(Palette.text)
                         Spacer()

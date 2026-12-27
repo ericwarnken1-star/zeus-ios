@@ -35,7 +35,7 @@ struct PantryView: View {
             PantryReminder()
             MealNote(text: "Geschätzte Daten sind nur ein grober Richtwert. Es zählt, was auf der Packung steht. Nach dem Mindesthaltbarkeitsdatum ist vieles noch gut, nach dem Verbrauchsdatum bitte nicht mehr essen. Dein Vorrat bleibt auf diesem iPhone.", size: 13)
         }
-        .sheet(item: $edit) { PantryItemView(item: $0).environment(\.palette, pal) }
+        .sheet(item: $edit) { PantryItemView(item: $0).environment(\.palette, pal).environment(\.pageTab, nil) }
         // Erst wenn der Scanner ganz zu ist, das nächste Fenster öffnen
         .sheet(isPresented: $scanning, onDismiss: lookup) {
             ZStack(alignment: .top) {
@@ -112,7 +112,12 @@ struct PantryView: View {
         guard let c = code else { return }
         code = nil
         Task {
-            if let p = await NutritionStore.shared.lookup(barcode: c) { add(p.name) } else { Router.shared.flash("Barcode nicht gefunden. Bitte den Namen eintippen.") }
+            if let p = await NutritionStore.shared.lookup(barcode: c) {
+                add(p.name)
+                if let x = Allergy.check(p.allergy, mine: MealPlans.shared.prefs.allergies), x.level == .has || x.level == .traces {
+                    Router.shared.flash("\(p.name.components(separatedBy: " · ").first ?? p.name): \(x.title)")
+                }
+            } else { Router.shared.flash("Barcode nicht gefunden. Bitte den Namen eintippen.") }
         }
     }
 }

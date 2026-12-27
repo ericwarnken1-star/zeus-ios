@@ -23,6 +23,8 @@ struct AddFoodView: View {
     @State private var query = ""
     @State private var hits = FoodHits()
     @State private var web: [SpokenItem]?
+    /// Allergene der Produkte aus dem Internet, nach Name
+    @State private var allergy: [String: Allergy.Facts] = [:]
     @State private var picked: SpokenItem?
     @State private var busy = false
     @State private var note = ""
@@ -54,7 +56,7 @@ struct AddFoodView: View {
                         Button(added.isEmpty ? "Schließen" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle(active: !added.isEmpty)).frame(width: 130)
                     }
                     if let p = picked {
-                        AmountPanel(food: p, again: added[p.name] != nil, close: { picked = nil }) { g in
+                        AmountPanel(food: p, allergy: allergy[p.name], again: added[p.name] != nil, close: { picked = nil }) { g in
                             var x = p; x.grams = g
                             back(p.name); enter(x)
                             picked = nil; query = ""
@@ -88,6 +90,9 @@ struct AddFoodView: View {
         own = (last + n.ownFoods() + MealPlans.shared.recipes.filter { $0.kcal > 0 }.map { OwnFood(Everyday.portion($0)) }).filter { seen.insert($0.name).inserted }
         recent = last.map { Everyday.item($0, fs) }
         speech = fs
+        #if targetEnvironment(simulator)
+        if GoodStore.demo { product(.init(name: "Nuss-Nougat-Creme · Beispiel", kcal: 539, protein: 6.3, carbs: 57.5, fat: 30.9, barcode: nil, allergy: .init(has: ["lactose", "nuts", "soy"], traces: ["peanuts"], known: true), serving: 15, pack: 450)) }
+        #endif
     }
 
     // MARK: Auswahl
@@ -147,6 +152,7 @@ struct AddFoodView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(x.name).font(HUDFont.body(16)).foregroundColor(Palette.text).lineLimit(2)
                     Text((done ? "Eingetragen · " : "") + x.amount + (x.water ? ", zählt zur Trinkmenge" : " · \(Int(x.kcal.rounded()).formatted()) kcal")).font(HUDFont.body(13)).foregroundColor(done ? Palette.green : Palette.dim)
+                    if let a = warning(x.name) { Text(a.title).font(HUDFont.body(13, bold: true)).foregroundColor(a.level == .has ? Palette.red : Palette.amber) }
                     if !x.likeName.isEmpty { Text("Gerechnet wie \(x.likeName)").font(HUDFont.body(13)).foregroundColor(Palette.amber) }
                 }
                 .multilineTextAlignment(.leading).frame(maxWidth: .infinity, minHeight: 54, alignment: .leading).contentShape(Rectangle())
@@ -160,9 +166,15 @@ struct AddFoodView: View {
         }
     }
 
+    /// Allergie-Hinweis schon in der Liste, weil das Plus ohne Umweg einträgt
+    private func warning(_ name: String) -> Allergy.Hint? {
+        allergy[name].flatMap { Allergy.check($0, mine: MealPlans.shared.prefs.allergies) }.flatMap { $0.level == .has || $0.level == .traces ? $0 : nil }
+    }
+
     // MARK: Eintragen und Nachschlagen
 
     private func pick(_ x: SpokenItem) { hideKeyboard(); picked = x }
+    private func product(_ p: NutritionStore.Product) { allergy[p.name] = p.allergy; pick(SpokenItem(p)) }
     private func enter(_ x: SpokenItem) {
         let n = NutritionStore.shared
         added[x.name] = x.water ? Entered(item: x, water: n.addWater(x.grams, on: day)) : Entered(item: x, food: n.enter(x, meal: meal, day: day))
@@ -179,12 +191,14 @@ struct AddFoodView: View {
         guard !busy, t.count >= 2 else { return }
         hideKeyboard(); busy = true; note = ""
         Task { @MainActor in
-            let l = await NutritionStore.shared.search(t).map { SpokenItem($0) }
+            let l = await NutritionStore.shared.search(t)
             busy = false
             guard t == word else { return }
             // Gleiche Namen zählen als ein Treffer
             var seen = Set<String>()
-            web = l.filter { seen.insert($0.name).inserted }
+            let once = l.filter { seen.insert($0.name).inserted }
+            for p in once { allergy[p.name] = p.allergy }
+            web = once.map { SpokenItem($0) }
             if l.isEmpty { note = "Dazu wurde im Internet nichts gefunden, oder die Verbindung fehlt gerade." }
         }
     }
@@ -195,7 +209,7 @@ struct AddFoodView: View {
         Task { @MainActor in
             let p = await NutritionStore.shared.lookup(barcode: code)
             busy = false
-            if let p { pick(SpokenItem(p)) } else { note = "Der Barcode \(code) steht nicht in Open Food Facts, oder das Internet fehlt gerade. Du kannst das Lebensmittel unten selbst eingeben." }
+            if let p { product(p) } else { note = "Der Barcode \(code) steht nicht in Open Food Facts, oder das Internet fehlt gerade. Du kannst das Lebensmittel unten selbst eingeben." }
         }
     }
 }
@@ -203,6 +217,7 @@ struct AddFoodView: View {
 /// Menge wählen: Stück, Scheibe, Portion, Packung oder genaue Gramm
 private struct AmountPanel: View {
     let food: SpokenItem
+    var allergy: Allergy.Facts?
     let again: Bool
     let close: () -> Void
     let done: (Double) -> Void
@@ -215,6 +230,7 @@ private struct AmountPanel: View {
             VStack(alignment: .leading, spacing: 12) {
                 Text(food.name).font(HUDFont.body(18, bold: true)).foregroundColor(pal.accent)
                 MealNote(text: food.water ? "Zählt zur Trinkmenge" : "Pro 100 \(ml): \(Int(food.kcal100.rounded())) kcal · E \(comma1(food.protein100)) g · K \(comma1(food.carbs100)) g · F \(comma1(food.fat100)) g", size: 13)
+                AllergyNote(facts: allergy)
                 ForEach(Array(stride(from: 0, to: l.count, by: 2)), id: \.self) { i in
                     HStack(spacing: 8) {
                         ForEach(i..<min(i + 2, l.count), id: \.self) { k in

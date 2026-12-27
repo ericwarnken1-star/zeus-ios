@@ -262,10 +262,11 @@ struct FluseloAtHeart: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var buddy = FluseloBuddy.shared
     @ObservedObject private var badges = Badges.shared
+    @ObservedObject private var areas = Areas.shared
     init(scores: DayScores, height: CGFloat, bubble: Bool = true) { self.scores = scores; self.height = height; self.bubble = bubble }
 
     var body: some View {
-        if buddy.saved.home && height > 40 {
+        if buddy.saved.home && !areas.hidden(.buddy) && height > 40 {
             let d = buddy.day(w, scores), fresh = buddy.fresh.count
             Button { Router.shared.open(.buddy) } label: {
                 VStack(spacing: 0) {

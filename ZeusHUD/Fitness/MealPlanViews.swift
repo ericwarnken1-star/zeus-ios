@@ -73,7 +73,7 @@ struct MealPage<C: View>: View {
         ZStack {
             HUDBackground()
             ScrollView {
-                VStack(alignment: .leading, spacing: 14) { TabHeader(title: title); content }
+                VStack(alignment: .leading, spacing: 14) { PageHead { TabHeader(title: title) }; content }
                     .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
             .scrollDismissesKeyboard(.interactively)
@@ -334,6 +334,7 @@ struct MealPrefsView: View {
                         }
                     }
                 }
+                MealNote(text: "Davor warnt DigiFit auch, wenn du Produkte scannst oder suchst.", size: 13)
             }
         }
     }
@@ -464,7 +465,7 @@ struct ShoppingView: View {
             } else { OwnShopping() }
             let fresh = Pantry.fresh(plans.items, plans.shop, pantry.state).count
             if fresh > 0 { Button("Eingekauftes in den Vorrat (\(fresh))") { Router.shared.open(.vorrat) }.buttonStyle(HUDButtonStyle(filled: true)) }
-            Button(offers.list.isEmpty ? "Angebote aus deinen Märkten" : "Wo was kaufen") { Router.shared.open(.angebote) }.buttonStyle(HUDButtonStyle())
+            if !offers.list.isEmpty { Button("Wo was kaufen") { Router.shared.open(.angebote) }.buttonStyle(HUDButtonStyle()) }
             Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HUDButtonStyle())
             if plans.week == nil { Button("Woche planen") { Router.shared.open(.essensplan) }.buttonStyle(HUDButtonStyle()) }
             ShareToZentrale()
