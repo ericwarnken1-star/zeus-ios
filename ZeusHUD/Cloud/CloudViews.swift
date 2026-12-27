@@ -353,10 +353,11 @@ enum CoachContext {
         if let s = w.steps { out.append("Schritte heute: \(s)") }
         // 7 Tage
         var lines: [String] = []
+        let nights = w.history.sleepHours(from: Date().addingTimeInterval(-9 * 86_400))
         for i in (0..<7).reversed() {
             let day = cal.date(byAdding: .day, value: -i, to: cal.startOfDay(for: Date()))!
-            let steps = w.history.steps.filter { cal.isDate($0.t, inSameDayAs: day) }.reduce(0) { $0 + $1.steps }
-            let sleep = w.history.sleep.filter { $0.stage != .awake && $0.night == day }.reduce(0.0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
+            let steps = w.history.steps(on: day)
+            let sleep = nights[day] ?? 0
             let kcal = n.totals(on: day).kcal
             lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(String(format: "%.1f", sleep)) h Schlaf, \(Int(kcal)) kcal gegessen")
         }

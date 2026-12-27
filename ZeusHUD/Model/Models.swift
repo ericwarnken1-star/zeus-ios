@@ -70,6 +70,24 @@ struct HistoryData: Codable {
     var stress: [Sample] = []
     var steps: [StepBlock] = []
     var sleep: [SleepSegment] = []
+
+    /// Schritte eines Tages. Von hinten gezählt: die Liste ist nach Zeit sortiert und kann Jahre lang sein.
+    func steps(on day: Date) -> Int {
+        let from = Calendar.current.startOfDay(for: day), to = Calendar.current.date(byAdding: .day, value: 1, to: from) ?? .distantFuture
+        var n = 0
+        for b in steps.reversed() {
+            if b.t < from { break }
+            if b.t < to { n += b.steps }
+        }
+        return n
+    }
+
+    /// Schlafstunden je Nacht ohne Wachphasen, seit `from`
+    func sleepHours(from: Date = .distantPast) -> [Date: Double] {
+        var out: [Date: Double] = [:]
+        for s in sleep where s.stage != .awake && s.end >= from { out[s.night, default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
+        return out
+    }
 }
 
 /// Live-Werte, die nur in Echtzeit kommen (Blutdruck, Atmung) und für Health gesammelt werden.

@@ -61,8 +61,13 @@ final class NutritionStore: ObservableObject {
     var latestKg: Double? { weights.max(by: { $0.date < $1.date })?.kg }
     var proteinGoal: Double { (latestKg ?? 75) * goals.proteinPerKg }
 
-    func foods(on day: Date) -> [FoodEntry] { foods.filter { cal.isDate($0.date, inSameDayAs: day) } }
-    func waterMl(on day: Date) -> Double { water.filter { cal.isDate($0.t, inSameDayAs: day) }.reduce(0) { $0 + $1.v } }
+    /// Grenzen einmal ausrechnen: die Startseite fragt bei jedem Pulswert, und das Tagebuch hat irgendwann Tausende Einträge
+    private func span(_ day: Date) -> (from: Date, to: Date) {
+        let from = cal.startOfDay(for: day)
+        return (from, cal.date(byAdding: .day, value: 1, to: from) ?? from.addingTimeInterval(86_400))
+    }
+    func foods(on day: Date) -> [FoodEntry] { let s = span(day); return foods.filter { $0.date >= s.from && $0.date < s.to } }
+    func waterMl(on day: Date) -> Double { let s = span(day); return water.reduce(0) { $1.t >= s.from && $1.t < s.to ? $0 + $1.v : $0 } }
     func totals(on day: Date) -> (kcal: Double, protein: Double, carbs: Double, fat: Double) {
         let f = foods(on: day)
         return (f.reduce(0) { $0 + $1.kcal }, f.reduce(0) { $0 + $1.protein }, f.reduce(0) { $0 + $1.carbs }, f.reduce(0) { $0 + $1.fat })

@@ -221,7 +221,7 @@ private struct DraftPanel: View {
         }
         Button(d.market.isEmpty ? "Bitte den Markt wählen" : n == 1 ? "1 Angebot übernehmen" : "\(n) Angebote übernehmen") { offers.take(d); Router.shared.flash("Angebote übernommen") }
             .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
-        Button("Verwerfen") { offers.draft = nil }.buttonStyle(HUDButtonStyle())
+        Button("Verwerfen") { offers.draft = nil; Router.shared.flash("Prospekt verworfen") { Offers.shared.draft = d } }.buttonStyle(HUDButtonStyle())
     }
 
     private func note(_ o: Offer) -> String {

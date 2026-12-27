@@ -72,7 +72,7 @@ struct ProgressTab: View {
         vo2 = await Fitness.vo2max(age: w.workout.age, resting: scores.restingBase ?? scores.restingHR)
     }
 
-    private func recompute() {
+    @MainActor private func recompute() {
         scores = Recovery.today(w)
         // Einmal je Minute reicht, beide gehen durch den ganzen Verlauf
         week = WeeklySummary.build(history: w.history, live: w.live)

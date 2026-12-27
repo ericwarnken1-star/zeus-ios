@@ -208,7 +208,7 @@ private struct BodyAim: View {
     }
 }
 
-private let privateNote = "Größe, Geschlecht, Bewegung und Ziel bleiben auf deinem iPhone. Alter und Gewicht verlassen es nur, wenn du die Sicherung oder den Coach erlaubst."
+private let privateNote = "Größe, Geschlecht, Bewegung und Ziel bleiben auf deinem iPhone. Alter und Gewicht verlassen es nur, wenn du die Sicherung oder die KI (Coach und Pläne) erlaubst."
 
 /// Körperdaten später eintragen oder ändern (aus „Ziele“ und „Training“)
 struct BodyView: View {

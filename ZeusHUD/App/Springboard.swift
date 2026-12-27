@@ -242,8 +242,7 @@ struct HomeTab: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
         }
         .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
-        .onAppear { scores = Recovery.today(w) }
-        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in scores = Recovery.today(w) }
+        .modifier(LiveScores(scores: $scores))
         .sheet(isPresented: $adding) { AddToHomeView(page: page).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
@@ -472,7 +471,7 @@ struct EditGestures: ViewModifier {
         } else {
             content
                 .contextMenu {
-                    Button { withAnimation { editing = true } } label: { Label("Home-Bildschirm bearbeiten", systemImage: "apps.iphone") }
+                    Button { withAnimation { editing = true } } label: { Label("Startseite bearbeiten", systemImage: "apps.iphone") }
                     if item.kind == .widget || item.kind == .heart { sizeButtons }
                     Button(role: .destructive) { withAnimation { store.undoable("Von der Startseite entfernt") { store.remove(item.id) } } } label: { Label("Entfernen", systemImage: "minus.circle") }
                 }
@@ -767,6 +766,7 @@ struct CoachBar: View {
                 Image(systemName: "arrow.up").font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(pal.onAccent)
                     .frame(width: 38, height: 38).background(Circle().fill(pal.accent))
             }
+            .accessibilityLabel(ask.isEmpty ? "Coach öffnen" : "Frage abschicken")
         }
         .padding(.leading, 14).padding(.trailing, 6).frame(height: 50)
         .background(GlassBackground(shape: Capsule()))
@@ -948,7 +948,9 @@ struct WidgetTile: View {
         let cal = Calendar.current, today = cal.startOfDay(for: Date())
         guard let from = cal.date(byAdding: .day, value: -6, to: today) else { return [] }
         var days = [Double](repeating: 0, count: 7)
-        for b in w.history.steps where b.t >= from {
+        // Von hinten, denn der Verlauf ist nach Zeit sortiert und kann Jahre lang sein
+        for b in w.history.steps.reversed() {
+            if b.t < from { break }
             let i = cal.dateComponents([.day], from: from, to: cal.startOfDay(for: b.t)).day ?? 0
             if days.indices.contains(i) { days[i] += Double(b.steps) }
         }

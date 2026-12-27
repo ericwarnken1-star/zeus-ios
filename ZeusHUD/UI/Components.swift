@@ -205,7 +205,7 @@ struct SectionTitle: View {
                 Text(text).font(HUDFont.mono(11)).tracking(3).textCase(.uppercase).foregroundColor(pal.accent)
                 Rectangle().fill(pal.accent.opacity(0.25)).frame(height: 1)
             }
-            .padding(.top, 8)
+            .padding(.top, 8).accessibilityElement(children: .combine).accessibilityAddTraits(.isHeader)
         } else {
             // Abschnitt wie in iOS: normale Schreibweise, fett, ohne Linien
             Text(text).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(Palette.text)

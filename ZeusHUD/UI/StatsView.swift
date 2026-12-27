@@ -17,7 +17,19 @@ struct StatsView: View {
     private var cal: Calendar { Calendar.current }
     private var from: Date { cal.date(byAdding: .day, value: -(days - 1), to: cal.startOfDay(for: Date()))! }
 
-    private var steps: [DayValue] {
+    /// Die fertigen Tage. Einmal gerechnet, denn die Seite zeichnet sich mit jedem Puls neu und der Verlauf hat oft Hunderttausende Werte.
+    private struct Days {
+        var steps: [DayValue] = [], heart: [DayRange] = [], sleep: [SleepDay] = [], resting: [DayValue] = [], spo2: [DayValue] = []
+    }
+    @State private var data = Days()
+    private var steps: [DayValue] { data.steps }
+    private var heart: [DayRange] { data.heart }
+    private var sleep: [SleepDay] { data.sleep }
+    private var resting: [DayValue] { data.resting }
+    private var spo2: [DayValue] { data.spo2 }
+    private func compute() { data = Days(steps: stepDays(), heart: heartDays(), sleep: sleepDays(), resting: restingDays(), spo2: spo2Days()) }
+
+    private func stepDays() -> [DayValue] {
         if fromHealth { return reader.steps.map { DayValue(day: $0.day, value: $0.value) } }
         var sum: [Date: Double] = [:]
         for b in w.history.steps where b.t >= from {
@@ -25,7 +37,7 @@ struct StatsView: View {
         }
         return sum.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
     }
-    private var heart: [DayRange] {
+    private func heartDays() -> [DayRange] {
         if fromHealth { return reader.heart.map { DayRange(day: $0.day, lo: $0.lo, avg: $0.avg, hi: $0.hi) } }
         var groups: [Date: [Double]] = [:]
         for p in w.history.hr where p.t >= from {
@@ -39,7 +51,7 @@ struct StatsView: View {
         return out.sorted { $0.day < $1.day }
     }
     /// Schlaf wird der Nacht zugeordnet, an deren Morgen er endet.
-    private var sleep: [SleepDay] {
+    private func sleepDays() -> [SleepDay] {
         if fromHealth { return stacked(reader.sleep.map { SleepDay(day: $0.day, stage: $0.stage, hours: $0.hours) }) }
         var out: [Date: [SleepStage: Double]] = [:]
         for s in w.history.sleep where s.night >= from {
@@ -52,13 +64,13 @@ struct StatsView: View {
         let order = SleepStage.allCases
         return days.sorted { a, b in a.day != b.day ? a.day < b.day : order.firstIndex(of: a.stage)! < order.firstIndex(of: b.stage)! }
     }
-    private var resting: [DayValue] {
+    private func restingDays() -> [DayValue] {
         if fromHealth { return reader.resting.map { DayValue(day: $0.day, value: $0.value) } }
         var last: [Date: Double] = [:]
         for p in w.live.restingHR where p.t >= from { last[cal.startOfDay(for: p.t)] = p.v }
         return last.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
     }
-    private var spo2: [DayValue] {
+    private func spo2Days() -> [DayValue] {
         if fromHealth { return reader.spo2.map { DayValue(day: $0.day, value: $0.value) } }
         var groups: [Date: [Double]] = [:]
         for p in w.history.spo2 where p.t >= from { groups[cal.startOfDay(for: p.t), default: []].append(p.v) }
@@ -133,9 +145,15 @@ struct StatsView: View {
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
+        .onAppear { compute() }
+        .onChange(of: [w.history.hr.last?.t, w.history.steps.last?.t, w.history.sleep.last?.end, w.history.spo2.last?.t]) { _ in if !fromHealth { compute() } }
     }
 
-    private func reload() { if fromHealth { Task { await reader.load(days: days) } } }
+    private func reload() {
+        compute()
+        guard fromHealth else { return }
+        Task { await reader.load(days: days); compute() }
+    }
     private func avg(_ d: [HealthReader.Day]) -> Double { d.isEmpty ? 0 : d.map(\.value).reduce(0, +) / Double(d.count) }
 
     private func avgText(_ v: [Double], digits: Int = 0) -> String? { v.isEmpty ? nil : number(v.reduce(0, +) / Double(v.count), digits) }

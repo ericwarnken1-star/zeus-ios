@@ -1,5 +1,6 @@
 import Foundation
 import HealthKit
+import SwiftUI
 
 /// Tagesform (0–100), Belastung (0–21), Schlaf-Score (0–100) und Schlafenszeit-Empfehlung.
 /// Lokal berechnet aus den Daten der Uhr und Apple Health, im Vergleich zu deinem eigenen Durchschnitt.
@@ -180,14 +181,25 @@ final class RecoveryHealth: ObservableObject {
         if let l = loaded, Date().timeIntervalSince(l) < 1800, Calendar.current.isDateInToday(l) { return }
         guard !busy, HealthExporter.shared.isAvailable else { return }
         busy = true; defer { busy = false }
-        if !ask {
-            let h = HealthExporter.shared
-            guard (try? await h.store.statusForAuthorizationRequest(toShare: h.writeTypes, read: HealthReader.readTypes)) == .unnecessary else { return }
-        }
+        if !ask { guard await HealthExporter.shared.permissionSettled else { return } }
         // Zuerst der Ruhepuls: dabei fragt iOS nach der Erlaubnis
         let r = await Recovery.healthResting(), v = await Recovery.hrv()
         resting = r; hrv = (today: v.0, base: v.1)
         loaded = Date()
+    }
+}
+
+/// Hält Tagesform und Schlaf einer Seite aktuell: beim Öffnen, nach dem Abgleich mit der Uhr und wenn die App am nächsten Morgen wieder aufgeht
+struct LiveScores: ViewModifier {
+    @EnvironmentObject private var w: WatchManager
+    @Binding var scores: DayScores
+    @MainActor private func load() { scores = Recovery.today(w) }
+    func body(content: Content) -> some View {
+        content
+            .onAppear(perform: load)
+            .onChange(of: w.history.sleep.last?.end) { _ in load() }
+            .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in load() }
+            .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in load() }
     }
 }
 

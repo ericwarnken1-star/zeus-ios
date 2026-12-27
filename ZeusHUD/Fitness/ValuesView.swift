@@ -757,7 +757,7 @@ private struct SugarTab: View {
         let n = s.below + s.above, p = Double(n) * 100 / Double(s.count)
         if n == 0 { return "alle Werte darin" }
         let share = p < 1 ? "unter 1" : "\(Int(p.rounded()))"
-        return "\(s.below) Werte darunter, \(s.above) darüber (\(share)\u{00A0}%\u{00A0}außerhalb)"
+        return "\(count(s.below)) darunter, \(s.above) darüber (\(share)\u{00A0}%\u{00A0}außerhalb)"
     }
 
     private var connect: some View {
@@ -825,8 +825,8 @@ private struct SugarTab: View {
                 if let r { new += store.addFile(r.values); skipped += r.skipped } else { bad += 1 }
             }
             var t: [String] = []
-            if bad < urls.count { t.append(new == 0 ? "Keine neuen Werte in der Datei." : "\(new) neue Werte übernommen.") }
-            if skipped > 0 { t.append("\(skipped) Zeilen ohne lesbaren Wert ausgelassen.") }
+            if bad < urls.count { t.append(new == 0 ? "Keine neuen Werte in der Datei." : new == 1 ? "1 neuer Wert übernommen." : "\(new.formatted(.number.locale(german))) neue Werte übernommen.") }
+            if skipped > 0 { t.append(skipped == 1 ? "1 Zeile ohne lesbaren Wert ausgelassen." : "\(skipped) Zeilen ohne lesbaren Wert ausgelassen.") }
             if bad > 0 { t.append("In \(bad == 1 ? "einer Datei" : "\(bad) Dateien") habe ich keine Glukosewerte gefunden. Es muss eine CSV-Tabelle sein, z. B. aus LibreView oder Dexcom Clarity.") }
             info = t.joined(separator: " ")
             now = Date()

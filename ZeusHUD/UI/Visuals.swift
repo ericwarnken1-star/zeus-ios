@@ -169,8 +169,8 @@ enum DayGoals {
     static let trainingMinutes = 30.0
 
     static func build(_ w: WatchManager) -> [HeartGoal] {
-        let cal = Calendar.current, n = NutritionStore.shared, run = RunSession.shared
-        let stored = w.demo ? 0 : w.history.steps.filter { cal.isDateInToday($0.t) }.reduce(0) { $0 + $1.steps }
+        let n = NutritionStore.shared, run = RunSession.shared
+        let stored = w.demo ? 0 : w.history.steps(on: Date())
         let steps = max(w.steps ?? 0, stored)
         var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.seconds / 60 }
         if run.running { minutes += run.elapsed / 60 }
