@@ -14,8 +14,13 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     @Published private(set) var meters: Double = 0
     @Published private(set) var elapsed: TimeInterval = 0
     @Published private(set) var splits: [TimeInterval] = []
+    /// Höhenmeter bergauf
+    @Published private(set) var climb = 0.0
+    private var climbNext = 0
     @Published private(set) var hr: [Sample] = []
     @Published var result = ""
+    /// Kennung des eben gespeicherten Trainings, für „Training ansehen“
+    @Published private(set) var saved: String?
     @Published var authDenied = false
     /// „Genauer Standort“ ist aus: iOS meldet dann nur die ungefähre Gegend, daraus wird keine Strecke
     @Published private(set) var roughOnly = false
@@ -106,7 +111,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     func begin() {
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         if lm.authorizationStatus == .denied || lm.authorizationStatus == .restricted { authDenied = true; return }
-        route = []; meters = 0; elapsed = 0; splits = []; hr = []; lastSplitAt = 0; result = ""
+        route = []; meters = 0; elapsed = 0; splits = []; hr = []; lastSplitAt = 0; result = ""; saved = nil; climb = 0; climbNext = 0
         intervalText = ""; lastInterval = -2; afterPause = false; gpsInfo = "Suche GPS-Signal …"
         zoneNow = 0; zoneSince = Date(); zoneSaid = .distantPast; lastStatusMin = 0; lastHR = .distantPast; pauseStart = nil; pauses = []
         start = Date(); lastTick = Date(); lastSnap = Date()
@@ -184,6 +189,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             route.append(l)
             if let t = raceStep(l) { raceSays.append(t) }
         }
+        // Die ganze Strecke geht in den Anstieg ein, deshalb nur alle zehn Punkte rechnen
+        if route.count >= climbNext { climb = WorkoutDetail.climb(route.map { TrackPoint($0) }); climbNext = route.count + 10 }
         if shareLive, let l = route.last, Date().timeIntervalSince(lastLive) > 15, let s = start {
             lastLive = Date()
             let b = bpmSource(), sp = sport.id, m = meters
@@ -247,6 +254,12 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
 
     /// Tempo in Sekunden pro km
     var pace: Double? { meters > 50 ? elapsed / (meters / 1000) : nil }
+    /// Tempo gerade eben, nil im Stehen und in der Pause
+    var paceNow: Double? {
+        guard running, !paused else { return nil }
+        let n = min(route.count, moved.count)
+        return WorkoutDetail.now((max(0, n - 45)..<n).map { TrackPoint(route[$0], s: moved[$0]) }, sec: elapsed)
+    }
     var kcal: Double {
         let met = sport.met
         return met * weightKg * elapsed / 3600
@@ -272,7 +285,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         guard running else { return }
         stopRecording()
         WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false)
-        route = []; moved = []; start = nil; result = "Verworfen."
+        route = []; moved = []; start = nil; result = "Verworfen."; saved = nil
         endRace()
     }
 
@@ -291,6 +304,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false); result = "Zu kurz, nicht gespeichert."; return }
         let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport, secs = elapsed, breaks = pauses
         let track = zip(route, moved).map { RacePoint($0, s: $1) }, won = engine?.summary
+        let trace = zip(route, moved).map { TrackPoint($0, s: $1) }
         endRace()
         let off = breaks.reduce(0) { $0 + $1.duration }
         // Eine Einheit aus dem Plan zählt erst ab 80 % der geplanten Zeit, ohne Intervalle ab 10 Minuten
@@ -306,6 +320,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max(), paused: off)
             WeekStories.keep(pts.map { ($0.coordinate.latitude, $0.coordinate.longitude) }, of: s)
             RaceStore.add(start: s, sport: k.id, route: track)
+            WorkoutTraces.keep(kind: k.id, start: s, hr: samples, route: trace)
+            self.saved = "\(k.id)-\(Int(s.timeIntervalSince1970))"
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
             var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(secs / 60), Int(energy))
@@ -477,37 +493,41 @@ struct RunView: View {
         ZStack {
             HUDBackground()
             ScrollView {
-            VStack(spacing: 12) {
-                HStack {
-                    Text("GPS-Training").font(HUDFont.title).foregroundColor(Palette.text)
-                    Spacer()
-                    Button(run.running ? "Minimieren" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
+                VStack(spacing: 12) {
+                    HStack {
+                        Text("GPS-Training").font(HUDFont.title).foregroundColor(Palette.text)
+                        Spacer()
+                        Button(run.running ? "Minimieren" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
+                    }
+                    if let f = follow { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                    RouteMap(route: run.route, color: UIColor(pal.accent), guide: guide, radar: radar, ghost: ghost)
+                        .frame(height: 260)
+                        .clipShape(ChamferShape())
+                        .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
+                    RadarBar(short: run.running)
+                    if run.running && run.raceMode != .off && run.intervals.isEmpty { RaceCard() }
+                    if let p = plan { Text(p.title).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                    if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
+                    ValueTiles(tiles: tiles)
+                    if run.running { Text(under).font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                    // Das Ergebnis steht direkt unter den Werten, nicht erst am Ende der Seite
+                    if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
+                    if !run.running {
+                        SavedWorkoutButton(id: run.saved)
+                        if run.route.count > 10 && follow == nil { Button("Strecke als Route teilen") { sharing = true }.buttonStyle(HUDButtonStyle()) }
+                    }
+                    if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                    if run.roughOnly { Text("„Genauer Standort“ ist für die App aus, so lässt sich keine Strecke messen. Bitte in Einstellungen › DigiFit › Standort einschalten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                    if !run.running && plan == nil && follow == nil { kindPicker }
+                    if !run.running { WeatherCard(sport: run.sport) }
+                    if !run.running && plan?.intervals.isEmpty ?? true { RaceCard() }
+                    options
                 }
-                if let f = follow { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
-                RouteMap(route: run.route, color: UIColor(pal.accent), guide: guide, radar: radar, ghost: ghost)
-                    .frame(height: 260)
-                    .clipShape(ChamferShape())
-                    .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
-                RadarBar()
-                if run.running && run.raceMode != .off && run.intervals.isEmpty { RaceCard() }
-                if let p = plan { Text(p.title).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
-                if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
-                stats
-                if run.running && !run.gpsInfo.isEmpty { Text(run.gpsInfo).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
-                if !run.running && plan == nil && follow == nil { kindPicker }
-                if !run.running { WeatherCard(sport: run.sport) }
-                if !run.running && plan?.intervals.isEmpty ?? true { RaceCard() }
-                options
-                controls
-                if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
-                if !run.running && run.route.count > 10 && follow == nil {
-                    Button("Strecke als Route teilen") { sharing = true }.buttonStyle(HUDButtonStyle(active: true))
-                }
-                if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                if run.roughOnly { Text("„Genauer Standort“ ist für die App aus, so lässt sich keine Strecke messen. Bitte in Einstellungen › DigiFit › Standort einschalten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                Spacer(minLength: 0)
+                .padding(16)
             }
-            .padding(16)
+            .safeAreaInset(edge: .bottom) {
+                TrainDock(running: run.running, paused: run.paused, soFar: String(format: "%.2f km in ", locale: german, run.meters / 1000) + durationText(Int(run.elapsed)),
+                          start: { run.begin() }, pause: { run.togglePause() }, finish: { run.finish() }, discard: { run.discard() })
             }
         }
         .onAppear {
@@ -531,28 +551,23 @@ struct RunView: View {
         return v.ghost
     }
 
-    private var stats: some View {
-        let cols = [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())]
-        return LazyVGrid(columns: cols, spacing: 10) {
-            tile("Distanz", String(format: "%.2f", locale: german, run.meters / 1000), "km")
-            tile("Zeit", durationText(Int(run.elapsed)), "")
-            speedTile
-            tile("Puls", w.bpm.map(String.init) ?? "--", "BPM")
-            tile("Kalorien", "\(Int(run.kcal))", "kcal")
-            tile("Letzter km", paceText(run.splits.last), "")
-        }
+    private var tiles: [ValueTile] {
+        let now = run.sport.tempo(run.paceNow), mean = run.sport.tempo(run.pace)
+        return [
+            ValueTile("Distanz", String(format: "%.2f", locale: german, run.meters / 1000), "km"),
+            ValueTile("Zeit", durationText(Int(run.elapsed))),
+            ValueTile("Puls", w.bpm.map(String.init) ?? "--", "BPM"),
+            ValueTile("Tempo jetzt", now.value, now.unit),
+            ValueTile("Ø Tempo", mean.value, mean.unit),
+            run.sport.paced ? ValueTile("Letzter km", paceText(run.splits.last)) : ValueTile("Anstieg", "\(Int(run.climb.rounded()))", "m"),
+        ]
     }
-
-    private func tile(_ t: String, _ v: String, _ u: String) -> some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 2) {
-                Label2(text: t)
-                HStack(alignment: .firstTextBaseline, spacing: 2) {
-                    Text(v).font(HUDFont.display(18)).monospacedDigit().foregroundColor(Palette.text).minimumScaleFactor(0.6).lineLimit(1)
-                    Text(u).font(HUDFont.mono(10)).foregroundColor(Palette.dim).lineLimit(1).fixedSize()
-                }
-            }
-        }
+    /// „312 kcal · 45 m Anstieg · GPS gut (5 m)“
+    private var under: String {
+        var out = ["\(Int(run.kcal)) kcal"]
+        if run.sport.paced && run.climb >= 10 { out.append("\(Int(run.climb.rounded())) m Anstieg") }
+        if !run.gpsInfo.isEmpty { out.append(run.gpsInfo) }
+        return out.joined(separator: " · ")
     }
 
     @State private var picking = false
@@ -560,17 +575,6 @@ struct RunView: View {
         Button("\(run.sport.icon) \(run.sport.name) · ändern") { picking = true }
             .buttonStyle(HUDButtonStyle(active: true))
             .sheet(isPresented: $picking) { SportPicker(selected: $run.sport, gpsOnly: true).environment(\.palette, pal) }
-    }
-
-    private var speedTile: some View {
-        let mps = run.elapsed > 0 ? run.meters / run.elapsed : 0
-        switch run.sport.speed {
-        case .kmh: return tile("Tempo", String(format: "%.1f", locale: german, mps * 3.6), "km/h")
-        case .knots: return tile("Tempo", String(format: "%.1f", locale: german, mps * 1.943844), "kn")
-        case .pace100m: return tile("Tempo", paceText(run.pace.map { $0 / 10 }), "/100 m")
-        case .pace: return tile("Tempo", paceText(run.pace), "/km")
-        case .none: return tile("Tempo", String(format: "%.1f", locale: german, mps * 3.6), "km/h")
-        }
     }
 
     @ViewBuilder private var options: some View {
@@ -598,19 +602,6 @@ struct RunView: View {
                     }
                 }
             }
-        }
-    }
-
-    @ViewBuilder private var controls: some View {
-        if run.running {
-            HStack(spacing: 10) {
-                Button(run.paused ? "Weiter" : "Pause") { Haptic.firm(); run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
-                Button("Beenden") { Haptic.success(); run.finish() }.buttonStyle(HUDButtonStyle(active: true))
-            }
-            AskButton(title: "Training verwerfen?", text: "Strecke und Zeit werden nicht gespeichert.", yes: "Verwerfen") { run.discard() } label: { Text("Verwerfen") }
-                .buttonStyle(HUDButtonStyle())
-        } else {
-            Button("Start") { Haptic.firm(); run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 }
