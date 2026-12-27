@@ -380,8 +380,9 @@ enum CoachContext {
         }
         let lifts = StrengthLog.shared.sets.filter { $0.date > Date().addingTimeInterval(-14 * 86_400) }
         if !lifts.isEmpty {
-            let byEx = Dictionary(grouping: lifts, by: \.exercise).map { ex, s in
-                "\(Catalog.exercise(ex).name): bestes \(String(format: "%.1f", s.map(\.kg).max() ?? 0)) kg, \(s.count) Sätze"
+            let byEx = Dictionary(grouping: lifts, by: \.exercise).map { ex, s -> String in
+                let kg = s.map(\.kg).max() ?? 0, best = kg > 0 ? String(format: "%.1f kg", kg) : LiftRules.short(LiftRules.kind(ex), s.map(\.work)) ?? "0"
+                return "\(Catalog.exercise(ex).name): bestes \(best), \(s.count) Sätze"
             }
             out.append("Krafttraining letzte 14 Tage: " + byEx.joined(separator: "; "))
         }

@@ -9,8 +9,6 @@ struct ContentView: View {
     @State private var showStats = false
     @State private var showReport = false
     @State private var shareURL: URL?
-    @State private var newAlarm = Calendar.current.date(bySettingHour: 7, minute: 0, second: 0, of: Date())!
-    @State private var newDays: UInt8 = 0
     @State private var beatToken = 0
     @ObservedObject private var router = Router.shared
 
@@ -45,7 +43,7 @@ struct ContentView: View {
                     GuideCard("health")
                     health
                     SectionTitle(text: "Wecker").id("anleitung-wecker")
-                    alarms
+                    AlarmPanel()
                     SectionTitle(text: "Erinnerungen & Messung")
                     reminders
                     AskCard(symbol: SettingsArea.setHinweise.symbol, color: SettingsArea.setHinweise.color, text: "Mitteilungen einstellen") { Router.shared.open(.setHinweise) }
@@ -234,53 +232,6 @@ struct ContentView: View {
                 if !w.healthInfo.isEmpty { Text(w.healthInfo).font(HUDFont.body(14)).foregroundColor(Palette.green) }
             }
         }
-    }
-
-    // MARK: Wecker
-    private var alarms: some View {
-        Panel {
-            VStack(alignment: .leading, spacing: 10) {
-                if w.alarms.isEmpty { Text("Keine Wecker. Nach dem Koppeln liest die App die Wecker der Uhr.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                ForEach(w.alarms) { a in
-                    HStack {
-                        Text(a.timeText).font(HUDFont.display(20)).foregroundColor(Palette.text)
-                        Text(a.daysText).font(HUDFont.mono(11)).foregroundColor(Palette.dim)
-                        Spacer()
-                        Button(a.enabled ? "An" : "Aus") { w.setAlarms(w.alarms.map { var x = $0; if x.id == a.id { x.enabled.toggle() }; return x }) }.buttonStyle(HUDButtonStyle(active: a.enabled)).frame(width: 70)
-                        Button("Löschen") { removeAlarm(a) }.buttonStyle(HUDButtonStyle()).frame(width: 90)
-                    }
-                }
-                Label2(text: "Neue Zeit")
-                DatePicker("", selection: $newAlarm, displayedComponents: .hourAndMinute).labelsHidden().datePickerStyle(.compact)
-                HStack(spacing: 6) {
-                    ForEach(0..<7) { i in
-                        let on = newDays & (1 << i) != 0
-                        Button(WatchAlarm.dayNames[i]) { newDays ^= (1 << i) }.buttonStyle(HUDButtonStyle(active: on))
-                    }
-                }
-                Button("Hinzufügen") { addAlarm() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(w.alarms.count >= AlarmSync.max)
-                if w.alarmNote != .none {
-                    Text(w.alarmNote.text).font(HUDFont.body(14))
-                        .foregroundColor(w.alarmNote == .saved ? Palette.green : w.alarmNote == .sending ? Palette.dim : Palette.amber)
-                }
-                Text("Jede Änderung geht von selbst an die Uhr.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
-            }
-        }
-    }
-
-    private func removeAlarm(_ a: WatchAlarm) {
-        w.setAlarms(w.alarms.filter { $0.id != a.id })
-        Router.shared.flash("Wecker \(a.timeText) gelöscht") {
-            if w.alarms.count < AlarmSync.max, !w.alarms.contains(where: { AlarmSync.key($0) == AlarmSync.key(a) }) { w.setAlarms(w.alarms + [a]) }
-        }
-    }
-    private func addAlarm() {
-        let c = Calendar.current.dateComponents([.hour, .minute], from: newAlarm)
-        let a = WatchAlarm(hour: c.hour ?? 7, minute: c.minute ?? 0, enabled: true, repeatMask: newDays)
-        // Denselben Wecker gibt es nur einmal: noch einmal hinzufügen schaltet ihn ein
-        if let i = w.alarms.firstIndex(where: { AlarmSync.key($0) == AlarmSync.key(a) }) {
-            var l = w.alarms; l[i].enabled = true; w.setAlarms(l)
-        } else { w.setAlarms(w.alarms + [a]) }
     }
 
     // MARK: Erinnerungen
