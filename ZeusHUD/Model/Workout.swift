@@ -27,6 +27,8 @@ final class WorkoutSession: ObservableObject {
     @Published private(set) var samples: [Sample] = []
     @Published private(set) var zoneSeconds: [Int: TimeInterval] = [:]
     @Published var result = ""
+    /// Kennung des eben gespeicherten Trainings, für „Training ansehen“
+    @Published private(set) var saved: String?
 
     /// Alter für die Pulszonen (max. Puls = 220 − Alter)
     @Published var age: Int = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30 {
@@ -62,7 +64,7 @@ final class WorkoutSession: ObservableObject {
         start = Date(); lastTick = Date(); lastSnap = Date(); elapsed = 0; pausedTotal = 0
         pauses = []; pauseStart = nil
         male = Storage.load("body.json", as: BodyInfo.self)?.male
-        samples = []; zoneSeconds = [:]; kcal = 0; fallbackKcal = 0; result = ""
+        samples = []; zoneSeconds = [:]; kcal = 0; fallbackKcal = 0; result = ""; saved = nil
         startSteps = steps; startMeters = meters
         running = true; paused = false
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in self?.tickClock() }
@@ -123,7 +125,7 @@ final class WorkoutSession: ObservableObject {
     /// Abbrechen, ohne das Training zu speichern
     func discard() {
         timer?.invalidate(); timer = nil
-        running = false; paused = false; start = nil; result = ""
+        running = false; paused = false; start = nil; result = ""; saved = nil
         LiveWorkout.free.end(saved: false)
         WorkoutRescue.clear(WorkoutRescue.free)
     }
@@ -148,6 +150,8 @@ final class WorkoutSession: ObservableObject {
         Task { @MainActor in
             // Zuerst in der App speichern, Apple Health danach getrennt
             WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init), paused: off)
+            WorkoutTraces.keep(kind: sp.id, start: s, hr: hrSamples)
+            self.saved = "\(sp.id)-\(Int(s.timeIntervalSince1970))"
             WorkoutRescue.clear(WorkoutRescue.free)
             Badges.shared.record(.workout)
             Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist, seconds: secs)
@@ -211,7 +215,7 @@ enum WorkoutLog {
         save(list)
     }
 
-    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }) }
+    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }); WorkoutTraces.remove(w) }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.

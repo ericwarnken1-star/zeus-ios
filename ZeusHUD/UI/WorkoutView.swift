@@ -11,7 +11,7 @@ struct WorkoutView: View {
     @ObservedObject private var me = BodyStore.shared
 
     /// Im hellen Design kräftigere Töne, das Neon ist auf Weiß nicht zu lesen
-    private static var zoneColors: [Int: Color] {
+    static var zoneColors: [Int: Color] {
         AppDesign.current.light ? [1: Color(hex: 0x5c6f7d), 2: Color(hex: 0x0071e3), 3: Palette.green, 4: Palette.amber, 5: Palette.red]
                                 : [1: Color(hex: 0x7fa6bd), 2: Color(hex: 0x29d9ff), 3: Color(hex: 0x3dffa2), 4: Color(hex: 0xffb23d), 5: Color(hex: 0xff2e4d)]
     }
@@ -26,13 +26,19 @@ struct WorkoutView: View {
                         Spacer()
                         Button(session.running ? "Minimieren" : "Zurück") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: session.running ? 130 : 110)
                     }
-                    if session.running { live } else { setup }
+                    if session.running { live }
                     if !session.result.isEmpty {
                         Text(session.result).font(HUDFont.body(16)).foregroundColor(Palette.green).multilineTextAlignment(.center)
                     }
+                    if !session.running { SavedWorkoutButton(id: session.saved); setup }
                 }
                 .padding(16)
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)
+            }
+            .safeAreaInset(edge: .bottom) {
+                TrainDock(running: session.running, paused: session.paused, soFar: "\(session.sport.name), " + timeString(session.elapsed),
+                          start: { session.begin(steps: w.steps, meters: w.meters) }, pause: { session.togglePause() },
+                          finish: { session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }, discard: { session.discard() })
             }
         }
         .flashBar()
@@ -55,9 +61,13 @@ struct WorkoutView: View {
                     if me.unknown {
                         Text("DigiFit rechnet noch mit Durchschnittswerten. Trag deine Daten ein, dann passen Pulszonen und Kalorien zu dir.").font(HUDFont.body(16)).foregroundColor(Palette.amber)
                         Button("Daten eintragen") { about = true }.buttonStyle(HUDButtonStyle(active: true))
+                    } else {
+                        HStack {
+                            Text("\(session.age) Jahre, \(session.weight) kg, max. Puls \(session.maxHR)").font(HUDFont.body(16)).foregroundColor(Palette.text)
+                            Spacer()
+                            Button("Ändern") { about = true }.font(HUDFont.body(16, bold: true)).foregroundColor(pal.accent).frame(minHeight: 44)
+                        }
                     }
-                    Stepper(value: $session.age, in: 10...99) { Text("Alter: \(session.age) (max. Puls \(session.maxHR))").font(HUDFont.body(16)) }
-                    Stepper(value: $session.weight, in: 30...250) { Text("Gewicht: \(session.weight) kg").font(HUDFont.body(16)) }
                     Text("Daraus berechnet die App Pulszonen und Kalorien. Das Training wird mit Pulsverlauf als Workout in Apple Health gespeichert.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
@@ -66,7 +76,6 @@ struct WorkoutView: View {
             if !w.hasLink && !w.demo {
                 Text("Erst mit der Uhr verbinden, damit der Live-Puls kommt.").font(HUDFont.body(15)).foregroundColor(Palette.amber)
             }
-            Button("Start") { Haptic.firm(); session.begin(steps: w.steps, meters: w.meters) }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 
@@ -91,26 +100,10 @@ struct WorkoutView: View {
             Panel {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Zeit in Zonen")
-                    let total = max(1, session.zoneSeconds.values.reduce(0, +))
-                    ForEach([5, 4, 3, 2, 1], id: \.self) { k in
-                        HStack(spacing: 8) {
-                            Text("Z\(k)").font(HUDFont.mono(11)).foregroundColor(Self.zoneColors[k]).frame(width: 26, alignment: .leading)
-                            GeometryReader { g in
-                                Rectangle().fill(Self.zoneColors[k]!).frame(width: g.size.width * (session.zoneSeconds[k] ?? 0) / total)
-                            }.frame(height: 8)
-                            Text(timeString(session.zoneSeconds[k] ?? 0)).font(HUDFont.mono(10)).foregroundColor(Palette.dim).frame(width: 56, alignment: .trailing)
-                        }
-                    }
+                    ZoneBars(seconds: (1...5).map { session.zoneSeconds[$0] ?? 0 })
                 }
             }
             HRChart(values: session.samples.suffix(300).map(\.v))
-            HStack(spacing: 10) {
-                Button(session.paused ? "Weiter" : "Pause") { Haptic.firm(); session.togglePause() }.buttonStyle(HUDButtonStyle(active: session.paused))
-                Button("Beenden & speichern") { Haptic.success(); session.finish(steps: w.steps, meters: w.meters, notify: notes.healthDone) }
-                    .buttonStyle(HUDButtonStyle(filled: true))
-            }
-            AskButton(title: "Training verwerfen?", text: "Das laufende Training wird nicht gespeichert.", yes: "Verwerfen") { session.discard() } label: { Text("Verwerfen") }
-                .buttonStyle(HUDButtonStyle())
         }
     }
 

@@ -186,8 +186,11 @@ struct ExerciseCard: View {
                 Text("Wofür: \(ex.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
                 ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
                 if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                Text("Empfehlung: 3 Sätze à 8–12 Wiederholungen, 60–90 s Pause.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
-                Button("Sätze eintragen", action: log).buttonStyle(HUDButtonStyle(active: true))
+                let kind = LiftRules.kind(ex.id)
+                if kind != .cardio {
+                    Text("Empfehlung: \(kind == .time ? "3 Sätze à 30–60 Sekunden" : kind == .body ? "3 Sätze mit sauberen Wiederholungen" : "3 Sätze à 8–12 Wiederholungen"), 60–90 s Pause.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                    Button("Sätze eintragen", action: log).buttonStyle(HUDButtonStyle(active: true))
+                }
             }
         }
     }
