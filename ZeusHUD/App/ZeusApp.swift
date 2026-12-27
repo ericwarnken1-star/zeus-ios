@@ -185,6 +185,7 @@ enum Screenshots {
         case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
         case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
+        case "buddy": NavigationStack { FluseloBuddyView() }.environment(\.pageTint, Dest.buddy.pageTint)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
