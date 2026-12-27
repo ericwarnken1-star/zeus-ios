@@ -214,6 +214,7 @@ final class WeekUi: ObservableObject {
         guard await HealthExporter.shared.permissionSettled else { return }
         let r = HealthReader()
         await r.load(days: 7 * (WeekStories.earlier + 2))
+        guard r.complete else { return }
         var h = WeekStories.Health()
         for d in r.steps { h.steps[d.day] = d.value }
         for d in r.resting { h.resting[d.day] = d.value }
