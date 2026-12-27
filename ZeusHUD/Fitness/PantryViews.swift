@@ -10,9 +10,13 @@ struct PantryView: View {
     @State private var edit: PantryItem?
     @State private var scanning = false
     @State private var code: String?
+    /// Was gerade weg ist, bleibt bis zum Verlassen der Seite stehen: zum Nachkaufen oder Zurückholen
+    @State private var gone: [PantryItem] = []
+
+    private var lost: [PantryItem] { gone.filter { g in !pantry.state.items.contains { $0.id == g.id } } }
 
     var body: some View {
-        let items = pantry.state.items, soon = Pantry.soon(items)
+        let items = pantry.state.items + lost, soon = Pantry.soon(items)
         MealPage(title: "Vorrat") {
             BoughtPanel()
             input
@@ -73,7 +77,26 @@ struct PantryView: View {
     }
 
     private func rows(_ l: [PantryItem]) -> some View {
-        Panel { VStack(alignment: .leading, spacing: 0) { ForEach(l) { i in ItemRow(i: i) { edit = i } } } }
+        let away = Set(lost.map(\.id))
+        return Panel {
+            VStack(alignment: .leading, spacing: 0) {
+                ForEach(l) { i in
+                    if away.contains(i.id) { goneRow(i) } else { ItemRow(i: i, open: { edit = i }) { gone.append(i); pantry.remove(i) } }
+                }
+            }
+        }
+    }
+
+    private func goneRow(_ i: PantryItem) -> some View {
+        HStack(spacing: 8) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(i.name).strikethrough().font(HUDFont.body(16)).foregroundColor(Palette.dim)
+                MealNote(text: "Ist weg")
+            }
+            .frame(maxWidth: .infinity, minHeight: 52, alignment: .leading)
+            Button("Zurück") { pantry.put(i); gone.removeAll { $0.id == i.id } }.buttonStyle(HUDButtonStyle()).frame(width: 84 * TextScale.f).accessibilityLabel("\(i.name) zurück in den Vorrat")
+            Button("Nachkaufen") { gone.removeAll { $0.id == i.id }; shopFor(i.name) }.buttonStyle(HUDButtonStyle(active: true)).frame(width: 116 * TextScale.f).accessibilityLabel("\(i.name) nachkaufen")
+        }
     }
 
     private func add(_ name: String) {
@@ -102,6 +125,7 @@ struct PantryView: View {
 private struct ItemRow: View {
     let i: PantryItem
     let open: () -> Void
+    let gone: () -> Void
     var body: some View {
         let n = Pantry.left(i)
         HStack(spacing: 10) {
@@ -113,11 +137,7 @@ private struct ItemRow: View {
                 .multilineTextAlignment(.leading).padding(.vertical, 6).frame(maxWidth: .infinity, minHeight: 52, alignment: .leading).contentShape(Rectangle())
             }
             .buttonStyle(.plain).accessibilityHint("Ändern")
-            Button("Ist weg") {
-                Pantry.shared.remove(i)
-                Router.shared.flash("\(i.name) ist aus dem Vorrat") { Pantry.shared.put(i) }
-            }
-            .buttonStyle(HUDButtonStyle()).frame(width: 92 * TextScale.f).accessibilityLabel("\(i.name) ist weg")
+            Button("Ist weg") { Haptic.tap(); gone() }.buttonStyle(HUDButtonStyle()).frame(width: 92 * TextScale.f).accessibilityLabel("\(i.name) ist weg")
         }
     }
 }

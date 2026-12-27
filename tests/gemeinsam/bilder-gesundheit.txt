@@ -1,0 +1,8 @@
+gesund-werte -screen werte -zeus.design glas
+gesund-medis -screen wellness -wellness.tab 2 -zeus.design glas
+gesund-medis-gross -screen wellness -wellness.tab 2 -zeus.design cyber -zeus.bigText YES
+gesund-stimmung -screen wellness -zeus.design hell
+gesund-nacht -screen stats -zeus.design glas -scroll.y 760
+gesund-arzttermin -screen arzttermin -zeus.design hell
+gesund-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design glas
+gesund-ort -screen entdecken-ort -zeus.design hell

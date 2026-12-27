@@ -12,12 +12,20 @@ struct Recipe: Codable, Equatable, Identifiable {
     var minutes = 0
     /// Je Person, 0 = unbekannt
     var kcal = 0.0
+    /// Nährwerte und Gewicht einer Portion, nil = unbekannt. Ältere gespeicherte Rezepte kennen das noch nicht.
+    var protein: Double?, carbs: Double?, fat: Double?, grams: Double?
     var serves: Int
     var onList = true
 
     init(title: String, people: Int, ingredients: [Ingredient], steps: String = "", minutes: Int = 0, kcal: Double = 0, serves: Int? = nil, onList: Bool = true) {
         self.title = title; self.people = people; self.ingredients = ingredients; self.steps = steps
         self.minutes = minutes; self.kcal = kcal; self.serves = serves ?? people; self.onList = onList
+    }
+
+    /// Aus einem Gericht der KI, mit Nährwerten und Gewicht einer Portion
+    init(_ m: PlanMeal, people: Int, onList: Bool) {
+        self.init(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal, onList: onList)
+        protein = m.protein; carbs = m.carbs; fat = m.fat; grams = m.grams
     }
 
     /// Zutaten umgerechnet auf die gewählte Personenzahl
@@ -34,6 +42,7 @@ enum RecipeText {
         "pck": "Packung", "pkg": "Packung", "päckchen": "Packung", "zehe": "Zehe", "zehen": "Zehe", "scheibe": "Scheibe", "scheiben": "Scheibe",
         "becher": "Becher", "glas": "Glas", "gläser": "Glas", "tasse": "Tasse", "tassen": "Tasse",
     ]
+    static func isUnit(_ w: String) -> Bool { units[w.lowercased()] != nil }
     private static let plural = ["Prise": "Prisen", "Dose": "Dosen", "Packung": "Packungen", "Zehe": "Zehen", "Scheibe": "Scheiben", "Glas": "Gläser", "Tasse": "Tassen"]
     /// Was man nur ganz kaufen kann
     static let whole: Set<String> = ["Stück", "Dose", "Bund", "Packung", "Zehe", "Scheibe", "Becher", "Glas"]

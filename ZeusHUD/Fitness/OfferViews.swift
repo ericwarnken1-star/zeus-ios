@@ -170,7 +170,7 @@ private struct MarketOffers: View {
             let word = o.keys.first ?? o.name
             HStack(spacing: 10) {
                 OfferRow(title: o.name, note: [Offers.size(o), Offers.perText(o), Offers.time(o), o.app ? Offers.appOnly : ""], offer: o)
-                Button { MealPlans.shared.addOwn(word); Router.shared.flash("\(word) steht auf der Einkaufsliste") } label: {
+                Button { shopFor(word) } label: {
                     Image(systemName: "plus").font(.system(size: 16, weight: .semibold)).foregroundColor(pal.accent).frame(width: 44, height: 44).background(Circle().fill(Palette.fill))
                 }
                 .buttonStyle(SoftPress()).accessibilityLabel("\(word) auf die Einkaufsliste")

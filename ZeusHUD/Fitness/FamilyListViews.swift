@@ -10,24 +10,6 @@ private let mineText = "Meine Einkaufsliste dazulegen"
     return [have, Offers.best(name, Offers.shared.list).map { Offers.line($0) }].compactMap { $0 }.joined(separator: "\n")
 }
 
-/// Feld mit Plus-Knopf
-struct AddField: View {
-    let hint: String
-    let add: (String) -> Void
-    @State private var text = ""
-    @Environment(\.palette) private var pal
-    var body: some View {
-        HStack(spacing: 10) {
-            TextField(hint, text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.done).onSubmit(go)
-            Button(action: go) {
-                Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent).frame(width: 46, height: 46).background(Circle().fill(pal.accent))
-            }
-            .buttonStyle(SoftPress()).accessibilityLabel("Eintrag hinzufügen")
-        }
-    }
-    private func go() { add(text); text = "" }
-}
-
 private extension View {
     /// Fragt regelmäßig nach Neuem, solange die Seite zu sehen ist
     @MainActor func followFamily(every seconds: Double) -> some View {
@@ -55,41 +37,36 @@ struct FamilyShopping: View {
     @Environment(\.palette) private var pal
 
     var body: some View {
-        let s = family.state, l = s.view, done = l.filter(\.done), open = l.count - done.count, others = s.others.map(\.name)
+        let s = family.state, rows = family.rows, open = rows.filter { !$0.done }.count, others = s.others.map(\.name)
         Panel {
             VStack(alignment: .leading, spacing: 8) {
-                Text(l.isEmpty ? "Noch nichts auf der Liste" : open == 0 ? "Alles erledigt" : "Noch \(open) von \(l.count)").font(HUDFont.display(19)).foregroundColor(Palette.text)
-                if !l.isEmpty { ValueBar(fraction: Double(done.count) / Double(l.count), color: Hue.of(Hue.food, pal), height: 8) }
+                Text(rows.isEmpty ? "Noch nichts auf der Liste" : open == 0 ? "Alles erledigt" : "Noch \(open) von \(rows.count)").font(HUDFont.display(19)).foregroundColor(Palette.text)
+                if !rows.isEmpty { ValueBar(fraction: Double(rows.count - open) / Double(rows.count), color: Hue.of(Hue.food, pal), height: 8) }
                 MealNote(text: others.isEmpty ? "Noch ist niemand dabei. Schick deiner Familie den Code." : "Gemeinsam mit \(FamilyRules.names(others))", size: 15)
                 FamilyOffline()
                 Button(others.isEmpty ? "Familie einladen" : "Liste verwalten") { Router.shared.open(.familie) }.buttonStyle(HUDButtonStyle(filled: others.isEmpty))
             }
         }
         .followFamily(every: 3)
-        AddField(hint: "Für alle dazuschreiben") { family.add($0) }
-        ForEach(MealPlans.cats, id: \.0) { c in
-            let g = l.filter { x in x.cat == c.0 || (c.0 == "sonst" && !MealPlans.cats.contains { $0.0 == x.cat }) }.sorted { ($0.name.abcKey, $0.id) < ($1.name.abcKey, $1.id) }
-            if !g.isEmpty {
-                Panel {
-                    VStack(alignment: .leading, spacing: 0) {
-                        Label2(text: c.1)
-                        ForEach(g) { x in
-                            HStack {
-                                CheckRow(name: x.name, amount: x.amount, done: x.done, note: note(x, s)) { family.check(x) }
-                                DeleteCross("\(x.name) entfernen") { Router.shared.flash("\(x.name) entfernt", undo: family.remove([x])) }
-                            }
-                        }
-                    }
-                }
-            }
+        ShopAdd(hint: "Für alle: Milch, Brot …", names: rows.filter { !$0.done }.map(\.name)) { family.add($0) }
+        ShopShelves(rows: rows, note: { r in item(r).map { note($0, s) } ?? "" }, check: { r in if let x = item(r) { family.check(x) } }, remove: { r in { remove(r) } }) { done in
+            Button("Erledigtes entfernen (\(done.count))") { Router.shared.flash("Erledigtes entfernt", undo: family.remove(done.compactMap { item($0) })) }.buttonStyle(HUDButtonStyle()).padding(.top, 8)
         }
-        if !done.isEmpty { Button("Erledigtes entfernen (\(done.count))") { Router.shared.flash("Erledigtes entfernt", undo: family.remove(done)) }.buttonStyle(HUDButtonStyle()) }
+    }
+
+    private func item(_ r: ShopRow) -> FamilyItem? { family.state.view.first { $0.id == r.id } }
+
+    private func remove(_ r: ShopRow) {
+        guard let x = item(r) else { return }
+        let often = MealPlans.shared.often, back = family.remove([x])
+        if !x.done, x.by == family.state.uid, x.amount.isEmpty { MealPlans.shared.often = Everyday.unbought(often, x.name) }
+        Router.shared.flash("\(x.name) entfernt") { back(); MealPlans.shared.often = often }
     }
 
     private func note(_ x: FamilyItem, _ s: FamilyState) -> String {
         func who(_ id: String?) -> String? { s.others.first { $0.id == id }?.name }
         if x.done { return who(x.done_by).map { "Abgehakt von \($0)" } ?? "" }
-        return [who(x.by).map { "Von \($0)" } ?? "", shopHint(RecipeText.ingredient(x.name)?.name ?? x.name)].filter { !$0.isEmpty }.joined(separator: "\n")
+        return [who(x.by).map { "Von \($0)" } ?? "", shopHint(Everyday.entry(x.name).name)].filter { !$0.isEmpty }.joined(separator: "\n")
     }
 }
 

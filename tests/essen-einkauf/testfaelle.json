@@ -1,0 +1,2367 @@
+{
+ "now": 1798369200000,
+ "split": [
+  {
+   "text": "Milch, Brot, 2 Eier",
+   "out": [
+    "Milch",
+    "Brot",
+    "2 Eier"
+   ]
+  },
+  {
+   "text": "1,5 l Milch, Brot und Butter",
+   "out": [
+    "1,5 l Milch",
+    "Brot",
+    "Butter"
+   ]
+  },
+  {
+   "text": "Eis mit Sahne und roter Soße",
+   "out": [
+    "Eis mit Sahne und roter Soße"
+   ]
+  },
+  {
+   "text": "Milch und 2 Eier",
+   "out": [
+    "Milch",
+    "2 Eier"
+   ]
+  },
+  {
+   "text": "salz; pfeffer\n- Zucker",
+   "out": [
+    "Salz",
+    "Pfeffer",
+    "Zucker"
+   ]
+  },
+  {
+   "text": " , ,",
+   "out": []
+  },
+  {
+   "text": "Brot",
+   "out": [
+    "Brot"
+   ]
+  },
+  {
+   "text": "Käse und Schinken Toast",
+   "out": [
+    "Käse und Schinken Toast"
+   ]
+  },
+  {
+   "text": "Haferflocken, 80 g",
+   "out": [
+    "80 g Haferflocken"
+   ]
+  },
+  {
+   "text": "Reis, 80 g, Milch, 1 l",
+   "out": [
+    "80 g Reis",
+    "1 l Milch"
+   ]
+  },
+  {
+   "text": "Eier,Milch",
+   "out": [
+    "Eier",
+    "Milch"
+   ]
+  },
+  {
+   "text": "äpfel UND birnen",
+   "out": [
+    "Äpfel",
+    "Birnen"
+   ]
+  },
+  {
+   "text": "Tomaten, 2",
+   "out": [
+    "2 Tomaten"
+   ]
+  },
+  {
+   "text": "•  Nudeln",
+   "out": [
+    "Nudeln"
+   ]
+  },
+  {
+   "text": "!!",
+   "out": []
+  }
+ ],
+ "entry": [
+  {
+   "text": "2 l Milch",
+   "name": "Milch",
+   "amount": "2 l"
+  },
+  {
+   "text": "Milch",
+   "name": "Milch",
+   "amount": ""
+  },
+  {
+   "text": "Milch, 2 l",
+   "name": "Milch",
+   "amount": "2 l"
+  },
+  {
+   "text": "Haferflocken, 80 g",
+   "name": "Haferflocken",
+   "amount": "80 g"
+  },
+  {
+   "text": "6 Eier",
+   "name": "Eier",
+   "amount": "6 Stück"
+  },
+  {
+   "text": "½ Bund Petersilie",
+   "name": "Petersilie",
+   "amount": "0,5 Bund"
+  },
+  {
+   "text": "WC-Reiniger",
+   "name": "WC-Reiniger",
+   "amount": ""
+  },
+  {
+   "text": "1500 g Kartoffeln",
+   "name": "Kartoffeln",
+   "amount": "1,5 kg"
+  },
+  {
+   "text": "Tomaten, gehackt",
+   "name": "Tomaten, gehackt",
+   "amount": ""
+  }
+ ],
+ "rows": [
+  {
+   "id": "1",
+   "name": "Milch",
+   "amount": "",
+   "done": false,
+   "own": true
+  },
+  {
+   "id": "2",
+   "name": "Brot",
+   "amount": "",
+   "done": true,
+   "own": true
+  },
+  {
+   "id": "3",
+   "name": "6 Eier",
+   "amount": "",
+   "done": false,
+   "own": true
+  },
+  {
+   "id": "p1",
+   "name": "Quark",
+   "amount": "250 g",
+   "done": false,
+   "own": false
+  },
+  {
+   "id": "p2",
+   "name": "Reis",
+   "amount": "80 g",
+   "done": true,
+   "own": false
+  }
+ ],
+ "take": [
+  {
+   "text": "Milch",
+   "out": {
+    "add": [],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Milch"
+    ]
+   },
+   "said": "Schon auf der Liste: Milch"
+  },
+  {
+   "text": "milch",
+   "out": {
+    "add": [],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Milch"
+    ]
+   },
+   "said": "Schon auf der Liste: Milch"
+  },
+  {
+   "text": "2 l Milch",
+   "out": {
+    "add": [
+     "2 l Milch"
+    ],
+    "open": [],
+    "drop": [
+     "1"
+    ],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Brot",
+   "out": {
+    "add": [],
+    "open": [
+     "2"
+    ],
+    "drop": [],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "2 Brot",
+   "out": {
+    "add": [
+     "2 Brot"
+    ],
+    "open": [],
+    "drop": [],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Quark",
+   "out": {
+    "add": [],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Quark"
+    ]
+   },
+   "said": "Schon auf der Liste: Quark"
+  },
+  {
+   "text": "500 g Quark",
+   "out": {
+    "add": [
+     "500 g Quark"
+    ],
+    "open": [],
+    "drop": [],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Reis",
+   "out": {
+    "add": [
+     "Reis"
+    ],
+    "open": [],
+    "drop": [],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Butter, butter, 2 Butter",
+   "out": {
+    "add": [
+     "2 Butter"
+    ],
+    "open": [],
+    "drop": [],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Salz, Milch, Brot",
+   "out": {
+    "add": [
+     "Salz"
+    ],
+    "open": [
+     "2"
+    ],
+    "drop": [],
+    "have": [
+     "Milch"
+    ]
+   },
+   "said": "Schon auf der Liste: Milch"
+  },
+  {
+   "text": "Eier",
+   "out": {
+    "add": [],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Eier"
+    ]
+   },
+   "said": "Schon auf der Liste: Eier"
+  },
+  {
+   "text": "6 Eier",
+   "out": {
+    "add": [],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Eier"
+    ]
+   },
+   "said": "Schon auf der Liste: Eier"
+  },
+  {
+   "text": "10 Eier",
+   "out": {
+    "add": [
+     "10 Eier"
+    ],
+    "open": [],
+    "drop": [
+     "3"
+    ],
+    "have": []
+   },
+   "said": ""
+  },
+  {
+   "text": "Brot, Brot",
+   "out": {
+    "add": [],
+    "open": [
+     "2"
+    ],
+    "drop": [],
+    "have": [
+     "Brot"
+    ]
+   },
+   "said": "Schon auf der Liste: Brot"
+  },
+  {
+   "text": "Milch, Quark und Zimt",
+   "out": {
+    "add": [
+     "Zimt"
+    ],
+    "open": [],
+    "drop": [],
+    "have": [
+     "Milch",
+     "Quark"
+    ]
+   },
+   "said": "Schon auf der Liste: Milch und Quark"
+  }
+ ],
+ "aisle": [
+  {
+   "name": "Milch",
+   "cat": "kuehl",
+   "out": "kuehl"
+  },
+  {
+   "name": "Klopapier",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Weißwein",
+   "cat": "vorrat",
+   "out": "getr"
+  },
+  {
+   "name": "Wein",
+   "cat": "vorrat",
+   "out": "getr"
+  },
+  {
+   "name": "Schwein",
+   "cat": "vorrat",
+   "out": "fleisch"
+  },
+  {
+   "name": "Schweinefilet",
+   "cat": "fleisch",
+   "out": "fleisch"
+  },
+  {
+   "name": "Weintrauben",
+   "cat": "vorrat",
+   "out": "obst"
+  },
+  {
+   "name": "Zitronensaft",
+   "cat": "obst",
+   "out": "obst"
+  },
+  {
+   "name": "Orangensaft",
+   "cat": "obst",
+   "out": "getr"
+  },
+  {
+   "name": "Mineralwasser",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Thunfisch im eigenen Saft",
+   "cat": "vorrat",
+   "out": "vorrat"
+  },
+  {
+   "name": "Kaffee",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Kaffeefilter",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Teebeutel",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Eis",
+   "cat": "sonst",
+   "out": "tk"
+  },
+  {
+   "name": "Reis",
+   "cat": "vorrat",
+   "out": "vorrat"
+  },
+  {
+   "name": "Mais",
+   "cat": "vorrat",
+   "out": "vorrat"
+  },
+  {
+   "name": "Vanilleeis",
+   "cat": "sonst",
+   "out": "tk"
+  },
+  {
+   "name": "Pommes",
+   "cat": "sonst",
+   "out": "tk"
+  },
+  {
+   "name": "Pizza",
+   "cat": "sonst",
+   "out": "tk"
+  },
+  {
+   "name": "Pizzateig",
+   "cat": "kuehl",
+   "out": "kuehl"
+  },
+  {
+   "name": "Chips",
+   "cat": "sonst",
+   "out": "vorrat"
+  },
+  {
+   "name": "Kartoffelchips",
+   "cat": "obst",
+   "out": "vorrat"
+  },
+  {
+   "name": "Birnen",
+   "cat": "sonst",
+   "out": "obst"
+  },
+  {
+   "name": "Trauben",
+   "cat": "sonst",
+   "out": "obst"
+  },
+  {
+   "name": "Deo",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Shampoo",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Crème fraîche",
+   "cat": "kuehl",
+   "out": "kuehl"
+  },
+  {
+   "name": "WC-Reiniger",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Batterien",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Fischstäbchen",
+   "cat": "fleisch",
+   "out": "tk"
+  },
+  {
+   "name": "Erdbeermarmelade",
+   "cat": "sonst",
+   "out": "vorrat"
+  },
+  {
+   "name": "Kekse",
+   "cat": "sonst",
+   "out": "vorrat"
+  },
+  {
+   "name": "Croissants",
+   "cat": "sonst",
+   "out": "brot"
+  },
+  {
+   "name": "Hafermilch",
+   "cat": "kuehl",
+   "out": "kuehl"
+  },
+  {
+   "name": "Cola",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Bier",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Kasten Wasser",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Olivenöl",
+   "cat": "gewuerz",
+   "out": "gewuerz"
+  },
+  {
+   "name": "Rosenkohl",
+   "cat": "obst",
+   "out": "obst"
+  },
+  {
+   "name": "Katzenfutter",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Eistee",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Steaks",
+   "cat": "sonst",
+   "out": "fleisch"
+  },
+  {
+   "name": "Müsli",
+   "cat": "vorrat",
+   "out": "vorrat"
+  },
+  {
+   "name": "Erdnussbutter",
+   "cat": "vorrat",
+   "out": "vorrat"
+  },
+  {
+   "name": "Schokoeis",
+   "cat": "sonst",
+   "out": "tk"
+  },
+  {
+   "name": "Tee",
+   "cat": "sonst",
+   "out": "getr"
+  },
+  {
+   "name": "Spülmaschinentabs",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Hack",
+   "cat": "fleisch",
+   "out": "fleisch"
+  },
+  {
+   "name": "Bananen",
+   "cat": "obst",
+   "out": "obst"
+  },
+  {
+   "name": "Gummibärchen",
+   "cat": "sonst",
+   "out": "vorrat"
+  },
+  {
+   "name": "Zimt",
+   "cat": "gewuerz",
+   "out": "gewuerz"
+  },
+  {
+   "name": "Nagellack",
+   "cat": "sonst",
+   "out": "sonst"
+  },
+  {
+   "name": "Wasser mit Kohlensäure",
+   "cat": "obst",
+   "out": "getr"
+  },
+  {
+   "name": "Teelichter",
+   "cat": "sonst",
+   "out": "haus"
+  },
+  {
+   "name": "Mandarinen",
+   "cat": "sonst",
+   "out": "obst"
+  },
+  {
+   "name": "TK-Erbsen",
+   "cat": "tk",
+   "out": "tk"
+  },
+  {
+   "name": "Brötchen",
+   "cat": "brot",
+   "out": "brot"
+  }
+ ],
+ "shelves": {
+  "rows": [
+   {
+    "id": "a",
+    "name": "Zwiebel",
+    "amount": "2 Stück",
+    "cat": "obst"
+   },
+   {
+    "id": "b",
+    "name": "3 Äpfel",
+    "amount": "",
+    "cat": "obst"
+   },
+   {
+    "id": "c",
+    "name": "Birnen",
+    "amount": "",
+    "cat": "sonst"
+   },
+   {
+    "id": "d",
+    "name": "Klopapier",
+    "amount": "",
+    "cat": "sonst"
+   },
+   {
+    "id": "e",
+    "name": "Kaffee",
+    "amount": "",
+    "cat": "sonst"
+   },
+   {
+    "id": "f",
+    "name": "Butter",
+    "amount": "",
+    "cat": "kuehl"
+   },
+   {
+    "id": "g",
+    "name": "Brot",
+    "amount": "",
+    "cat": "brot"
+   },
+   {
+    "id": "h",
+    "name": "Nagellack",
+    "amount": "",
+    "cat": "sonst"
+   }
+  ],
+  "out": [
+   {
+    "title": "Obst und Gemüse",
+    "ids": [
+     "b",
+     "c",
+     "a"
+    ]
+   },
+   {
+    "title": "Brot",
+    "ids": [
+     "g"
+    ]
+   },
+   {
+    "title": "Kühlregal",
+    "ids": [
+     "f"
+    ]
+   },
+   {
+    "title": "Getränke",
+    "ids": [
+     "e"
+    ]
+   },
+   {
+    "title": "Haushalt und Drogerie",
+    "ids": [
+     "d"
+    ]
+   },
+   {
+    "title": "Sonstiges",
+    "ids": [
+     "h"
+    ]
+   }
+  ]
+ },
+ "often": [
+  {
+   "name": "Klopapier",
+   "n": 3,
+   "last": 1797937200000
+  },
+  {
+   "name": "Joghurt",
+   "n": 5,
+   "last": 1798282800000
+  },
+  {
+   "name": "Hafermilch",
+   "n": 4,
+   "last": 1798196400000
+  },
+  {
+   "name": "Toast",
+   "n": 3,
+   "last": 1798282800000
+  },
+  {
+   "name": "Einmal",
+   "n": 1,
+   "last": 1798369200000
+  },
+  {
+   "name": "Grillkohle",
+   "n": 9,
+   "last": 1787914800000
+  }
+ ],
+ "bought": [
+  {
+   "names": [
+    "Milch"
+   ],
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 3,
+     "last": 1797937200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 4,
+     "last": 1798196400000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Einmal",
+     "n": 1,
+     "last": 1798369200000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    },
+    {
+     "name": "Milch",
+     "n": 1,
+     "last": 1798369200000
+    }
+   ]
+  },
+  {
+   "names": [
+    "2 l Hafermilch",
+    "Zimt"
+   ],
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 3,
+     "last": 1797937200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 5,
+     "last": 1798369200000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Einmal",
+     "n": 1,
+     "last": 1798369200000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    },
+    {
+     "name": "Zimt",
+     "n": 1,
+     "last": 1798369200000
+    }
+   ]
+  },
+  {
+   "names": [
+    "klopapier"
+   ],
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 4,
+     "last": 1798369200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 4,
+     "last": 1798196400000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Einmal",
+     "n": 1,
+     "last": 1798369200000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    }
+   ]
+  }
+ ],
+ "unbought": [
+  {
+   "text": "Einmal",
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 3,
+     "last": 1797937200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 4,
+     "last": 1798196400000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    }
+   ]
+  },
+  {
+   "text": "Hafermilch",
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 3,
+     "last": 1797937200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 3,
+     "last": 1798196400000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Einmal",
+     "n": 1,
+     "last": 1798369200000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    }
+   ]
+  },
+  {
+   "text": "Zimt",
+   "out": [
+    {
+     "name": "Klopapier",
+     "n": 3,
+     "last": 1797937200000
+    },
+    {
+     "name": "Joghurt",
+     "n": 5,
+     "last": 1798282800000
+    },
+    {
+     "name": "Hafermilch",
+     "n": 4,
+     "last": 1798196400000
+    },
+    {
+     "name": "Toast",
+     "n": 3,
+     "last": 1798282800000
+    },
+    {
+     "name": "Einmal",
+     "n": 1,
+     "last": 1798369200000
+    },
+    {
+     "name": "Grillkohle",
+     "n": 9,
+     "last": 1787914800000
+    }
+   ]
+  }
+ ],
+ "suggest": [
+  {
+   "onList": [],
+   "atHome": [],
+   "max": 8,
+   "out": [
+    "Joghurt",
+    "Hafermilch",
+    "Toast",
+    "Klopapier"
+   ]
+  },
+  {
+   "onList": [
+    "2 Toast"
+   ],
+   "atHome": [
+    "Joghurt"
+   ],
+   "max": 8,
+   "out": [
+    "Hafermilch",
+    "Klopapier"
+   ]
+  },
+  {
+   "onList": [],
+   "atHome": [],
+   "max": 2,
+   "out": [
+    "Joghurt",
+    "Hafermilch"
+   ]
+  }
+ ],
+ "own": [
+  {
+   "name": "Haferflocken",
+   "grams": 80,
+   "kcal": 370,
+   "protein": 13,
+   "carbs": 58,
+   "fat": 7,
+   "barcode": null
+  },
+  {
+   "name": "Skyr Natur · Milbona",
+   "grams": 200,
+   "kcal": 63,
+   "protein": 11,
+   "carbs": 4,
+   "fat": 0.2,
+   "barcode": "20"
+  },
+  {
+   "name": "Vollkornbrot",
+   "grams": 100,
+   "kcal": 220,
+   "protein": 8,
+   "carbs": 40,
+   "fat": 2,
+   "barcode": null
+  }
+ ],
+ "search": [
+  {
+   "text": "ban",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Banane",
+     "grams": 120,
+     "kcal": 89,
+     "step": 120,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Nudeln (gekocht)",
+     "grams": 200,
+     "kcal": 158,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Milchshake",
+     "grams": 300,
+     "kcal": 105,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "bananen",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Banane",
+     "grams": 120,
+     "kcal": 89,
+     "step": 120,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Milchshake",
+     "grams": 300,
+     "kcal": 105,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "zwei Eier",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Eier",
+     "grams": 110,
+     "kcal": 155,
+     "step": 55,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "skyr",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Skyr Natur · Milbona",
+     "grams": 200,
+     "kcal": 63,
+     "step": 0,
+     "unit": "",
+     "own": true,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": "20"
+    },
+    {
+     "name": "Skyr",
+     "grams": 150,
+     "kcal": 63,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "natur",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Skyr Natur · Milbona",
+     "grams": 200,
+     "kcal": 63,
+     "step": 0,
+     "unit": "",
+     "own": true,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": "20"
+    },
+    {
+     "name": "Joghurt",
+     "grams": 150,
+     "kcal": 65,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Skyr",
+     "grams": 150,
+     "kcal": 63,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "brot",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Vollkornbrot",
+     "grams": 100,
+     "kcal": 220,
+     "step": 50,
+     "unit": "sc",
+     "own": true,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Brot",
+     "grams": 50,
+     "kcal": 235,
+     "step": 50,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Brötchen",
+     "grams": 60,
+     "kcal": 272,
+     "step": 60,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Vegetarischer Aufstrich",
+     "grams": 25,
+     "kcal": 220,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Vollkornbrötchen",
+     "grams": 65,
+     "kcal": 245,
+     "step": 65,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Milchbrötchen",
+     "grams": 45,
+     "kcal": 315,
+     "step": 45,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Franzbrötchen",
+     "grams": 90,
+     "kcal": 385,
+     "step": 90,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Weißbrot",
+     "grams": 30,
+     "kcal": 255,
+     "step": 30,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Eiweißbrot",
+     "grams": 45,
+     "kcal": 265,
+     "step": 45,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Toast",
+     "grams": 25,
+     "kcal": 260,
+     "step": 25,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Vollkorntoast",
+     "grams": 28,
+     "kcal": 245,
+     "step": 28,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Baguette",
+     "grams": 60,
+     "kcal": 260,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "kaffee",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Kaffee",
+     "grams": 200,
+     "kcal": 2,
+     "step": 200,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Sahne",
+     "grams": 30,
+     "kcal": 300,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Milchkaffee",
+     "grams": 250,
+     "kcal": 40,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Eiskaffee",
+     "grams": 300,
+     "kcal": 100,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "wasser",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Wasser",
+     "grams": 250,
+     "kcal": 0,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": true,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Melone",
+     "grams": 250,
+     "kcal": 35,
+     "step": 250,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Fruchteis",
+     "grams": 75,
+     "kcal": 115,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Thunfisch",
+     "grams": 130,
+     "kcal": 115,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "200 g Nudeln",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Nudeln (gekocht)",
+     "grams": 200,
+     "kcal": 158,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "zwei Brötchen mit Käse und ein Kaffee",
+   "sentence": true,
+   "rows": []
+  },
+  {
+   "text": "Bananne",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Bananne",
+     "grams": 120,
+     "kcal": 89,
+     "step": 120,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "Banane",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "käse brot",
+   "sentence": true,
+   "rows": [
+    {
+     "name": "Leberkäsebrötchen",
+     "grams": 180,
+     "kcal": 275,
+     "step": 180,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "Käsebrot",
+   "sentence": true,
+   "rows": [
+    {
+     "name": "Leberkäsebrötchen",
+     "grams": 180,
+     "kcal": 275,
+     "step": 180,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "a",
+   "sentence": false,
+   "rows": []
+  },
+  {
+   "text": "20000001",
+   "sentence": false,
+   "rows": []
+  },
+  {
+   "text": "xyzq",
+   "sentence": false,
+   "rows": []
+  },
+  {
+   "text": "reis",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Reis (gekocht)",
+     "grams": 180,
+     "kcal": 130,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Reiswaffel",
+     "grams": 8,
+     "kcal": 385,
+     "step": 8,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Sojamilch",
+     "grams": 200,
+     "kcal": 35,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": true,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Nudeln (gekocht)",
+     "grams": 200,
+     "kcal": 158,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Gebratener Reis",
+     "grams": 350,
+     "kcal": 165,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Milchreis",
+     "grams": 200,
+     "kcal": 115,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Eis",
+     "grams": 100,
+     "kcal": 205,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Fruchteis",
+     "grams": 75,
+     "kcal": 115,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "Toast",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Toast",
+     "grams": 25,
+     "kcal": 260,
+     "step": 25,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Toast Hawaii",
+     "grams": 140,
+     "kcal": 225,
+     "step": 140,
+     "unit": "st",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Vollkorntoast",
+     "grams": 28,
+     "kcal": 245,
+     "step": 28,
+     "unit": "sc",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  },
+  {
+   "text": "oliven",
+   "sentence": false,
+   "rows": [
+    {
+     "name": "Oliven",
+     "grams": 30,
+     "kcal": 150,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    },
+    {
+     "name": "Olivenöl",
+     "grams": 10,
+     "kcal": 884,
+     "step": 0,
+     "unit": "",
+     "own": false,
+     "drink": false,
+     "water": false,
+     "likeName": "",
+     "barcode": null
+    }
+   ]
+  }
+ ],
+ "code": [
+  {
+   "text": "4008400401621",
+   "out": "4008400401621"
+  },
+  {
+   "text": "4008 4004 0162 1",
+   "out": "4008400401621"
+  },
+  {
+   "text": "20000001",
+   "out": "20000001"
+  },
+  {
+   "text": "1234567",
+   "out": ""
+  },
+  {
+   "text": "12345678a",
+   "out": ""
+  },
+  {
+   "text": "2 Eier",
+   "out": ""
+  },
+  {
+   "text": "123456789012345",
+   "out": ""
+  }
+ ],
+ "portions": [
+  {
+   "f": {
+    "step": 50,
+    "unit": "sc",
+    "serving": 0,
+    "pack": 0,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "1 Scheibe",
+     "grams": 50
+    },
+    {
+     "text": "2 Scheiben",
+     "grams": 100
+    },
+    {
+     "text": "3 Scheiben",
+     "grams": 150
+    },
+    {
+     "text": "4 Scheiben",
+     "grams": 200
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 150,
+    "unit": "st",
+    "serving": 0,
+    "pack": 0,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "½ Stück",
+     "grams": 75
+    },
+    {
+     "text": "1 Stück",
+     "grams": 150
+    },
+    {
+     "text": "2 Stück",
+     "grams": 300
+    },
+    {
+     "text": "3 Stück",
+     "grams": 450
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 200,
+    "unit": "",
+    "serving": 0,
+    "pack": 0,
+    "drink": true
+   },
+   "out": [
+    {
+     "text": "",
+     "grams": 200
+    },
+    {
+     "text": "",
+     "grams": 400
+    },
+    {
+     "text": "",
+     "grams": 250
+    },
+    {
+     "text": "",
+     "grams": 330
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 0,
+    "pack": 0,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "",
+     "grams": 50
+    },
+    {
+     "text": "",
+     "grams": 100
+    },
+    {
+     "text": "",
+     "grams": 150
+    },
+    {
+     "text": "",
+     "grams": 250
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 0,
+    "pack": 0,
+    "drink": true
+   },
+   "out": [
+    {
+     "text": "",
+     "grams": 200
+    },
+    {
+     "text": "",
+     "grams": 250
+    },
+    {
+     "text": "",
+     "grams": 330
+    },
+    {
+     "text": "",
+     "grams": 500
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 30,
+    "pack": 500,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "1 Portion",
+     "grams": 30
+    },
+    {
+     "text": "2 Portionen",
+     "grams": 60
+    },
+    {
+     "text": "Ganze Packung",
+     "grams": 500
+    },
+    {
+     "text": "Halbe Packung",
+     "grams": 250
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 0,
+    "pack": 1000,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "Ganze Packung",
+     "grams": 1000
+    },
+    {
+     "text": "Halbe Packung",
+     "grams": 500
+    },
+    {
+     "text": "",
+     "grams": 50
+    },
+    {
+     "text": "",
+     "grams": 100
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 125,
+    "pack": 125,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "1 Portion",
+     "grams": 125
+    },
+    {
+     "text": "2 Portionen",
+     "grams": 250
+    },
+    {
+     "text": "",
+     "grams": 50
+    },
+    {
+     "text": "",
+     "grams": 100
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 330,
+    "pack": 330,
+    "drink": true
+   },
+   "out": [
+    {
+     "text": "1 Portion",
+     "grams": 330
+    },
+    {
+     "text": "2 Portionen",
+     "grams": 660
+    },
+    {
+     "text": "",
+     "grams": 200
+    },
+    {
+     "text": "",
+     "grams": 250
+    }
+   ]
+  },
+  {
+   "f": {
+    "step": 0,
+    "unit": "",
+    "serving": 12.5,
+    "pack": 2000,
+    "drink": false
+   },
+   "out": [
+    {
+     "text": "1 Portion",
+     "grams": 13
+    },
+    {
+     "text": "2 Portionen",
+     "grams": 25
+    },
+    {
+     "text": "",
+     "grams": 50
+    },
+    {
+     "text": "",
+     "grams": 100
+    }
+   ]
+  }
+ ],
+ "size": [
+  {
+   "v": "30",
+   "min": 1,
+   "max": 2000,
+   "out": 30
+  },
+  {
+   "v": "0",
+   "min": 1,
+   "max": 2000,
+   "out": 0
+  },
+  {
+   "v": null,
+   "min": 1,
+   "max": 2000,
+   "out": 0
+  },
+  {
+   "v": "12,5",
+   "min": 1,
+   "max": 2000,
+   "out": 12.5
+  },
+  {
+   "v": "abc",
+   "min": 1,
+   "max": 2000,
+   "out": 0
+  },
+  {
+   "v": "9000",
+   "min": 10,
+   "max": 5000,
+   "out": 0
+  }
+ ],
+ "eaten": [
+  {
+   "name": "Müsli",
+   "meal": "BREAKFAST",
+   "ago": 1
+  },
+  {
+   "name": "Kaffee",
+   "meal": "BREAKFAST",
+   "ago": 1
+  },
+  {
+   "name": "Ei",
+   "meal": "BREAKFAST",
+   "ago": 2
+  },
+  {
+   "name": "Suppe",
+   "meal": "LUNCH",
+   "ago": 3
+  },
+  {
+   "name": "Pizza",
+   "meal": "DINNER",
+   "ago": 8
+  },
+  {
+   "name": "Pasta",
+   "meal": "LUNCH",
+   "ago": 0
+  }
+ ],
+ "lastMeal": [
+  {
+   "meal": "BREAKFAST",
+   "ago": 1,
+   "names": [
+    "Müsli",
+    "Kaffee"
+   ]
+  },
+  {
+   "meal": "LUNCH",
+   "ago": 3,
+   "names": [
+    "Suppe"
+   ]
+  },
+  {
+   "meal": "DINNER",
+   "ago": null,
+   "names": []
+  },
+  {
+   "meal": "SNACK",
+   "ago": null,
+   "names": []
+  }
+ ],
+ "ownWater": [
+  {
+   "water": [
+    {
+     "v": 250,
+     "hours": 1
+    },
+    {
+     "v": 750,
+     "hours": 30
+    },
+    {
+     "v": 500,
+     "hours": 2
+    }
+   ],
+   "out": 750
+  },
+  {
+   "water": [
+    {
+     "v": 750,
+     "hours": 30
+    },
+    {
+     "v": 400,
+     "hours": 10
+    }
+   ],
+   "out": 400
+  },
+  {
+   "water": [
+    {
+     "v": 750,
+     "hours": 744
+    }
+   ],
+   "out": 0
+  },
+  {
+   "water": [
+    {
+     "v": 250,
+     "hours": 1
+    }
+   ],
+   "out": 0
+  },
+  {
+   "water": [
+    {
+     "v": 20,
+     "hours": 1
+    },
+    {
+     "v": 5000,
+     "hours": 1
+    }
+   ],
+   "out": 0
+  }
+ ],
+ "portion": [
+  {
+   "people": 4,
+   "grams": 0,
+   "kcal": 690,
+   "text": "500 g Hackfleisch\n2 Zwiebeln\n1 Dose Tomaten\n12 Lasagneplatten\n200 g Käse",
+   "out": {
+    "grams": 530,
+    "kcal": 130.18867924528303,
+    "protein": 0
+   }
+  },
+  {
+   "people": 1,
+   "grams": 400,
+   "kcal": 500,
+   "protein": 30,
+   "carbs": 50,
+   "fat": 10,
+   "text": "80 g Reis",
+   "out": {
+    "grams": 400,
+    "kcal": 125,
+    "protein": 7.5
+   }
+  },
+  {
+   "people": 2,
+   "grams": 0,
+   "kcal": 300,
+   "text": "Salz\n1 EL Öl",
+   "out": {
+    "grams": 150,
+    "kcal": 200,
+    "protein": 0
+   }
+  },
+  {
+   "people": 1,
+   "grams": 0,
+   "kcal": 900,
+   "text": "2 kg Kartoffeln",
+   "out": {
+    "grams": 800,
+    "kcal": 112.5,
+    "protein": 0
+   }
+  }
+ ],
+ "meals": [
+  {
+   "day": 0,
+   "meal": "lunch",
+   "title": "Suppe"
+  },
+  {
+   "day": 0,
+   "meal": "dinner",
+   "title": "Pasta"
+  },
+  {
+   "day": 1,
+   "meal": "lunch",
+   "title": "Reis"
+  },
+  {
+   "day": 2,
+   "meal": "dinner",
+   "title": "Pizza"
+  }
+ ],
+ "move": [
+  {
+   "title": "Suppe",
+   "to": 1,
+   "out": [
+    "0 lunch Reis",
+    "0 dinner Pasta",
+    "1 lunch Suppe",
+    "2 dinner Pizza"
+   ]
+  },
+  {
+   "title": "Suppe",
+   "to": 5,
+   "out": [
+    "0 dinner Pasta",
+    "1 lunch Reis",
+    "2 dinner Pizza",
+    "5 lunch Suppe"
+   ]
+  },
+  {
+   "title": "Pizza",
+   "to": 0,
+   "out": [
+    "0 lunch Suppe",
+    "0 dinner Pizza",
+    "1 lunch Reis",
+    "2 dinner Pasta"
+   ]
+  },
+  {
+   "title": "Reis",
+   "to": 1,
+   "out": [
+    "0 lunch Suppe",
+    "0 dinner Pasta",
+    "1 lunch Reis",
+    "2 dinner Pizza"
+   ]
+  }
+ ],
+ "current": [
+  {
+   "since": 0,
+   "out": true
+  },
+  {
+   "since": 6,
+   "out": true
+  },
+  {
+   "since": 7,
+   "out": false
+  },
+  {
+   "since": -3,
+   "out": true
+  }
+ ]
+}

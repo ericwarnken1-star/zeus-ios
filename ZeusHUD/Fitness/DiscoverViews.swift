@@ -59,16 +59,18 @@ private struct SearchTab: View {
     @ObservedObject private var nearby = Nearby.shared
     @StateObject private var loc = OneShotLocation()
     @State private var kind: Int?
+    /// Nur was gerade geöffnet hat
+    @State private var now = false
     @State private var shown = 20
     @State private var found = Found()
     /// Wartet noch auf den Standort
     @State private var asked = false
 
     /// Treffer und die Arten, die es hier gibt, die häufigsten zuerst
-    private struct Found { var ask: Ask?; var hits: [Spot] = []; var kinds: [Int] = [] }
-    private struct Ask: Hashable { let query: String; let group: String; let kind: Int?; let loaded: Nearby.Search? }
+    private struct Found { var ask: Ask?; var hits: [Spot] = []; var kinds: [Int] = []; var timed = false }
+    private struct Ask: Hashable { let query: String; let group: String; let kind: Int?; let now: Bool; let loaded: Nearby.Search? }
     private var start: Bool { group.isEmpty && query.trimmingCharacters(in: .whitespaces).isEmpty }
-    private var ask: Ask { Ask(query: query, group: group, kind: kind, loaded: nearby.loaded) }
+    private var ask: Ask { Ask(query: query, group: group, kind: kind, now: now, loaded: nearby.loaded) }
 
     var body: some View {
         input
@@ -78,6 +80,7 @@ private struct SearchTab: View {
             .onChange(of: group) { _ in kind = nil; shown = 20 }
             .onChange(of: query) { _ in shown = 20 }
             .onChange(of: kind) { _ in shown = 20 }
+            .onChange(of: now) { _ in shown = 20 }
             .onReceive(loc.$coord) { c in if asked, let c { asked = false; nearby.located(.init(lat: c.latitude, lon: c.longitude)) } }
             .onReceive(loc.$failed) { f in if asked, f { asked = false; nearby.note = "Kein Standort. Erlaube ihn in den iPhone-Einstellungen oder gib deine PLZ ein." } }
         if start { groups } else { results }
@@ -139,8 +142,11 @@ private struct SearchTab: View {
         if nearby.center == nil {
             if nearby.note.isEmpty { MealNote(text: "Gib oben deine PLZ ein oder tippe auf „Standort“.", color: Palette.amber, size: 15) }
         } else {
-            if found.kinds.count > 1 {
-                chips { ForEach(found.kinds, id: \.self) { k in Chip(text: Discover.catalogue.arten[k].titel, on: k == kind, color: groupColor(group)) { kind = k == kind ? nil : k } } }
+            if found.kinds.count > 1 || found.timed || now {
+                chips {
+                    if found.timed || now { Chip(text: "Jetzt geöffnet", on: now, color: Palette.green) { now.toggle() } }
+                    ForEach(found.kinds.count > 1 ? found.kinds : [], id: \.self) { k in Chip(text: Discover.catalogue.arten[k].titel, on: k == kind, color: groupColor(group)) { kind = k == kind ? nil : k } }
+                }
             }
             if nearby.busy || found.ask?.loaded != nearby.loaded { MealNote(text: "Ich suche …", size: 15) } else { list }
             if group == "arzt" { DoctorHelp() }
@@ -151,10 +157,12 @@ private struct SearchTab: View {
     @ViewBuilder private var list: some View {
         let n = found.hits.count
         if n == 0 {
-            MealNote(text: "Im Umkreis von \(nearby.place.km) km ist dazu nichts eingetragen.", size: 15)
+            MealNote(text: "Im Umkreis von \(nearby.place.km) km " + (now ? "hat dazu gerade nichts geöffnet, soweit Zeiten eingetragen sind." : "ist dazu nichts eingetragen."), size: 15)
+            if now { Button("Auch geschlossene zeigen") { now = false }.buttonStyle(HUDButtonStyle()) }
             if nearby.place.km < 50 { Button("Bis 50 km suchen") { nearby.place.km = 50 }.buttonStyle(HUDButtonStyle()) }
         } else {
             MealNote(text: (n == 1 ? "1 Treffer" : "\(count(n)) Treffer, der nächste zuerst") + (nearby.gps ? "" : ". Gemessen ab der Mitte von \(nearby.place.plz)."))
+            if now { MealNote(text: "Orte ohne eingetragene Zeiten sind ausgeblendet.") }
             Panel { VStack(alignment: .leading, spacing: 0) { ForEach(found.hits.prefix(shown)) { s in SpotRow(spot: s, group: group, kind: kind) { open(s.place) } } } }
             if n > shown { Button("Mehr zeigen") { shown += 20 }.buttonStyle(HUDButtonStyle()) }
         }
@@ -171,7 +179,9 @@ private struct SearchTab: View {
             let all = Discover.find(spots, a.query, group: a.group)
             var n: [Int: Int] = [:]
             if !a.group.isEmpty { for s in all { for k in s.kinds where Discover.catalogue.arten[k].gruppe == a.group { n[k, default: 0] += 1 } } }
-            return Found(ask: a, hits: a.kind == nil ? all : all.filter { $0.kinds.contains(a.kind!) }, kinds: n.keys.sorted { (n[$1]!, $0) < (n[$0]!, $1) })
+            var hits = a.kind == nil ? all : all.filter { $0.kinds.contains(a.kind!) }
+            if a.now { let t = Date(); hits = hits.filter { OpenHours.status($0.place.hours, now: t)?.open == true } }
+            return Found(ask: a, hits: hits, kinds: n.keys.sorted { (n[$1]!, $0) < (n[$0]!, $1) }, timed: all.contains { !$0.place.hours.isEmpty })
         }.value
         if !Task.isCancelled { found = f }
     }
@@ -219,6 +229,7 @@ private struct SpotRow: View {
                     Text(p.title).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
                     MealNote(text: ([Discover.kmText(spot.km)] + names.prefix(2).filter { $0 != p.title }).joined(separator: " · "))
                     if !p.address.isEmpty { MealNote(text: p.address, size: 13) }
+                    if let s = OpenHours.status(p.hours) { MealNote(text: s.text, color: s.open ? Palette.green : Palette.dim, size: 13) }
                 }
                 .multilineTextAlignment(.leading).padding(.vertical, 8).frame(maxWidth: .infinity, minHeight: 56, alignment: .leading).contentShape(Rectangle())
             }
@@ -284,6 +295,7 @@ struct PlaceView: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 4) {
                         Label2(text: "Öffnungszeiten")
+                        if let s = OpenHours.status(p.hours) { MealNote(text: s.text, color: s.open ? Palette.green : Palette.dim, size: 17) }
                         ForEach(p.hours.components(separatedBy: "; "), id: \.self) { MealNote(text: $0, color: Palette.text, size: 16) }
                     }
                 }

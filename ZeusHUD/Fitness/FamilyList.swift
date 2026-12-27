@@ -164,15 +164,22 @@ final class FamilyList: ObservableObject {
     var open: Int { state.on && state.mine ? state.view.filter { !$0.done }.count : MealPlans.shared.open }
     /// Was offen auf der Liste steht, Name ohne Menge
     var openNames: [String] {
-        state.on && state.mine ? state.view.filter { !$0.done }.map { RecipeText.ingredient($0.name)?.name ?? $0.name }.once() : MealPlans.shared.openNames
+        state.on && state.mine ? state.view.filter { !$0.done }.map { Everyday.entry($0.name).name }.once() : MealPlans.shared.openNames
     }
 
     // MARK: Einträge auf der gemeinsamen Liste
 
     private func change(_ ops: [FamilyOp]) { var s = state; s.ops += marked(ops); put(s); merge(); sync() }
-    func add(_ text: String) {
-        let n = String(text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(80))
-        if !n.isEmpty { change([FamilyOp(op: "add", id: Self.newId(), name: n, amount: "", cat: Self.shelf(n))]) }
+    /// Die Liste als Zeilen. Ohne Menge ist es von Hand geschrieben.
+    var rows: [ShopRow] { state.view.map { ShopRow(id: $0.id, name: $0.name, amount: $0.amount, done: $0.done, cat: $0.cat, own: $0.amount.isEmpty) } }
+    /// Getipptes auf die Liste, auch mehreres auf einmal, ohne Doppeltes. Liefert, was passiert ist (Everyday.swift).
+    @discardableResult func add(_ text: String) -> ShopTake {
+        let t = Everyday.take(text, rows), p = MealPlans.shared
+        let ops = t.drop.map { FamilyOp(op: "del", id: $0) } + t.open.map { FamilyOp(op: "done", id: $0, done: false) }
+            + t.add.map { FamilyOp(op: "add", id: Self.newId(), name: $0, amount: "", cat: Self.shelf($0)) }
+        if !ops.isEmpty { change(ops) }
+        if !t.add.isEmpty { p.often = Everyday.bought(p.often, t.add, Date()) }
+        return t
     }
     func check(_ x: FamilyItem) { change([FamilyOp(op: "done", id: x.id, done: !x.done)]) }
 

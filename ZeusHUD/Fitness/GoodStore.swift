@@ -34,7 +34,8 @@ final class GoodStore: ObservableObject {
         // Unter 2 Stunden fehlt meist der größte Teil der Nacht
         for (t, v) in x.sleepHours where v >= 2 { out[number(t), default: .init()].sleep = v * 60 }
         for (t, v) in x.resting where v > 0 { out[number(t), default: .init()].pulse = v }
-        for m in moods { let d = number(m.date); out[d, default: .init()].mood = Double(m.mood); out[d, default: .init()].energy = Double(m.energy) }
+        // Energie 0 heißt nicht angegeben
+        for m in moods { let d = number(m.date); out[d, default: .init()].mood = Double(m.mood); if m.energy > 0 { out[d, default: .init()].energy = Double(m.energy) } }
         return out
     }
 

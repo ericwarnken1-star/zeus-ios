@@ -937,7 +937,9 @@ final class WatchManager: NSObject, ObservableObject {
         Task { @MainActor in
             if XP.shared.points == 0 { XP.shared.add(740, "Demo") }
             if Adventures.shared.activeID == nil { Adventures.shared.start(Adventures.all[0]); Adventures.shared.addMeters(87_400) }
-            if Wellness.shared.moods.isEmpty { Wellness.shared.addMood(4, energy: 3, note: "") }
+            #if targetEnvironment(simulator)
+            Wellness.shared.demo()
+            #endif
         }
     }
 

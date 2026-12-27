@@ -132,7 +132,7 @@ struct RootTabs: View {
                     switch d {
                     case .gps: RunView()
                     case .training: WorkoutView(session: w.workout)
-                    case .essen: AddFoodView(meal: .now(), day: Date())
+                    case .essen: AddFoodView(meal: .now(), day: Date(), choose: true)
                     case .essenSprache: FoodVoiceView(day: Date())
                     case .fotoEssen: MealPhotoView(meal: .now(), day: Date()) {}
                     default: EmptyView()
@@ -189,7 +189,7 @@ enum Screenshots {
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-ansagen": FoodVoiceView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
-        case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), demo: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), text: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-menge": EditFoodView(food: NutritionStore.shared.foods[0]).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "stats": NavigationStack { TabbedPage(.statistik) { _ in StatsView() } }
         case "design": NavigationStack { DesignView(style: style) }
@@ -198,12 +198,13 @@ enum Screenshots {
         case let a where SettingsArea(rawValue: a) != nil: NavigationStack { SettingsAreaView(area: SettingsArea(rawValue: a) ?? .setApp) }
         case "nachtragen": NavigationStack { AddWorkoutView() }.environment(\.pageTint, Dest.nachtragen.pageTint)
         case "level": NavigationStack { LevelView() }
-        case "wellness": NavigationStack { WellnessView() }
+        case "wellness": NavigationStack { WellnessView(tab: UserDefaults.standard.integer(forKey: "wellness.tab")) }
         case "blutdruck": NavigationStack { BPDiaryView() }
         case "blutdruck-pdf": BPPDFView(list: BPDiary.shared.entries)
         case "blutdruck-erinnerung": ZStack { HUDBackground(); BPReminderPanel().padding(16) }
         case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
         case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
+        case "arzttermin": DoctorView().environment(\.pageTint, Dest.werte.pageTint)
         case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "buddy": NavigationStack { FluseloBuddyView() }.environment(\.pageTint, Dest.buddy.pageTint)
