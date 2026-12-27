@@ -27,7 +27,7 @@ struct NutritionTab: View {
                     }
                     summary
                     Button { talking = true } label: { Label("Essen ansagen", systemImage: "mic.fill") }.buttonStyle(HUDButtonStyle(filled: true))
-                    if Calendar.current.isDateInToday(day) { AfterTrainingCard() }
+                    if Calendar.current.isDateInToday(day) { KcalCard(); AfterTrainingCard() }
                     MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
@@ -254,7 +254,12 @@ struct AddFoodView: View {
                 .padding(16)
             }
         }
-        .onAppear { if recents.isEmpty { recents = n.recents(for: meal) } }
+        .onAppear {
+            if recents.isEmpty { recents = n.recents(for: meal) }
+            #if targetEnvironment(simulator)
+            if GoodStore.demo { picked = .init(name: "Nuss-Nougat-Creme · Beispiel", kcal: 539, protein: 6.3, carbs: 57.5, fat: 30.9, barcode: nil, allergy: .init(has: ["lactose", "nuts", "soy"], traces: ["peanuts"], known: true)) }
+            #endif
+        }
         .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
         .fullScreenCover(isPresented: $talking) { FoodVoiceView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
@@ -334,6 +339,7 @@ struct AddFoodView: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text(p.name).font(HUDFont.body(18, bold: true)).foregroundColor(pal.accent)
                 Text("Pro 100 g: \(Int(p.kcal)) kcal · E \(fmt(p.protein)) g · K \(fmt(p.carbs)) g · F \(fmt(p.fat)) g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                AllergyNote(facts: p.allergy)
                 HStack {
                     TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 100)
                     Text("g  =  \(Int(p.kcal * g / 100).formatted()) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
@@ -385,7 +391,7 @@ struct GoalsView: View {
             HUDBackground()
             ScrollView { VStack(alignment: .leading, spacing: 14) {
                 HStack { Text("Ziele").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
-                Stepper(value: $n.goals.kcal, in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal).formatted()) kcal").font(HUDFont.body(16)) }
+                Stepper(value: Binding(get: { n.goals.kcal }, set: { n.goals.kcal = $0; KcalStore.shared.answered() }), in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal).formatted()) kcal").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", locale: german, n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.waterMl, in: 1000...5000, step: 250) { Text("Wasser: \(Int(n.goals.waterMl).formatted()) ml").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.steps, in: 2000...25000, step: 500) { Text("Schritte: \(Int(n.goals.steps).formatted())").font(HUDFont.body(16)) }
@@ -394,6 +400,7 @@ struct GoalsView: View {
                     TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 90)
                     Button("OK") { n.goals.targetKg = Double(target.replacingOccurrences(of: ",", with: ".")).flatMap { (20...300).contains($0) ? $0 : nil }; hideKeyboard() }.buttonStyle(HUDButtonStyle()).frame(width: 60)
                 }
+                KcalStatus()
                 Button("Kalorienziel ausrechnen") { about = true }.buttonStyle(HUDButtonStyle(filled: true))
                 Text("Tipp: Zum Abnehmen etwa 300–500 kcal unter dem Bedarf bleiben, Eiweiß hoch halten (1,6–2 g/kg).").font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }.padding(16) }

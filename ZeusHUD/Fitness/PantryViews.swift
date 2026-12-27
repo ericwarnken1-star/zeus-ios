@@ -89,7 +89,12 @@ struct PantryView: View {
         guard let c = code else { return }
         code = nil
         Task {
-            if let p = await NutritionStore.shared.lookup(barcode: c) { add(p.name) } else { Router.shared.flash("Barcode nicht gefunden. Bitte den Namen eintippen.") }
+            if let p = await NutritionStore.shared.lookup(barcode: c) {
+                add(p.name)
+                if let x = Allergy.check(p.allergy, mine: MealPlans.shared.prefs.allergies), x.level == .has || x.level == .traces {
+                    Router.shared.flash("\(p.name.components(separatedBy: " · ").first ?? p.name): \(x.title)")
+                }
+            } else { Router.shared.flash("Barcode nicht gefunden. Bitte den Namen eintippen.") }
         }
     }
 }
