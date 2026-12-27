@@ -186,7 +186,7 @@ final class Pantry: ObservableObject {
             guard let at = Calendar(identifier: .gregorian).date(from: when), at > Date() else { continue }
             let n = UNMutableNotificationContent()
             n.title = r.title; n.body = r.text; n.sound = .default
-            c.add(UNNotificationRequest(identifier: "\(Self.prefix)\(i)", content: n, trigger: UNCalendarNotificationTrigger(dateMatching: when, repeats: false)))
+            try? await c.add(UNNotificationRequest(identifier: "\(Self.prefix)\(i)", content: n, trigger: UNCalendarNotificationTrigger(dateMatching: when, repeats: false)))
         }
     }
     #else
