@@ -272,6 +272,19 @@ extension WeekData {
 
 // MARK: - Ansicht zum Durchtippen
 
+/// Vorlesen und Blättern mit VoiceOver: `go` bekommt 1 für weiter, -1 für zurück
+private struct StorySteps: ViewModifier {
+    let text: String
+    let go: (Int) -> Void
+    func body(content: Content) -> some View {
+        content
+            .accessibilityElement().accessibilityLabel(text).accessibilityAddTraits(.isImage)
+            .accessibilityAction { go(1) }
+            .accessibilityAction(named: "Voriges Bild") { go(-1) }
+            .accessibilityScrollAction { edge in go(edge == .leading || edge == .top ? -1 : 1) }
+    }
+}
+
 @MainActor
 struct WeekStoryView: View {
     let story: Story
@@ -282,7 +295,7 @@ struct WeekStoryView: View {
     @State private var busy = false
     @State private var shared: Shared?
     @State private var downAt: Date?
-    @GestureState private var pull: CGFloat?
+    @GestureState private var pull: CGFloat? = nil
     @State private var opened = Date()
     @Environment(\.dismiss) private var dismiss
     @Environment(\.scenePhase) private var phase
@@ -310,54 +323,85 @@ struct WeekStoryView: View {
         if voice { UIAccessibility.post(notification: .announcement, argument: spoken) }
     }
 
+    // In kleine Stücke geteilt, am Stück schafft es der Übersetzer nicht in seiner Zeit
     var body: some View {
-        GeometryReader { area in
-            let w = min(area.size.width, (area.size.height - 76) * 9 / 16), slim = w < area.size.width, down = pull ?? 0
-            let left = area.frame(in: .global).minX + (area.size.width - w) / 2
-            VStack(spacing: 0) {
-                Spacer(minLength: 0)
-                TimelineView(.animation(minimumInterval: nil, paused: calm)) { now in picture((paused ?? now.date).timeIntervalSince(began), now.date.timeIntervalSince(opened)) }
-                    .frame(width: w, height: w * 16 / 9)
-                    .clipShape(RoundedRectangle(cornerRadius: slim ? 22 : 18, style: .continuous))
-                    .contentShape(Rectangle())
-                    .gesture(touch(left, w))
-                    .accessibilityElement().accessibilityLabel(spoken).accessibilityAddTraits(.isImage)
-                    .accessibilityAction { go(at + 1) }
-                    .accessibilityAction(named: "Voriges Bild") { go(at - 1) }
-                    .accessibilityScrollAction { edge in go(at + (edge == .leading || edge == .top ? -1 : 1)) }
-                    .overlay(alignment: .topTrailing) {
-                        Button { dismiss() } label: { Image(systemName: "xmark").font(.system(size: 19, weight: .semibold)).foregroundColor(ink).frame(width: 48, height: 48).contentShape(Rectangle()) }
-                            .accessibilityLabel("Schließen").padding(.top, 14).padding(.trailing, 4)
-                    }
-                    .scaleEffect(1 - min(0.3, down / max(1, w * 16 / 9) * 0.4)).offset(y: down)
-                    .animation(.interactiveSpring(), value: down)
-                HStack(spacing: 10) {
-                    button(busy ? "Einen Moment …" : "Bild teilen", filled: true) { share([at]) }
-                    button("Alle teilen", filled: false) { share(Array(story.cards.indices)) }
-                }
-                .padding(.horizontal, slim ? 0 : 14).frame(width: w, height: 76)
-                Spacer(minLength: 0)
+        GeometryReader { area in page(area) }
+            .background(Color.black.ignoresSafeArea())
+            .environment(\.colorScheme, .dark)
+            .statusBarHidden()
+            .accessibilityAction(.escape) { dismiss() }
+            .onChange(of: waits) { on in hold(on) }
+            .task(id: Turn(at: at, began: began, waits: waits)) { await turn() }
+            .sheet(item: $shared) { ShareSheet(items: $0.files) }
+    }
+
+    /// Beim Anhalten merken, seit wann, danach den Beginn um die Pause nach hinten rücken
+    private func hold(_ on: Bool) {
+        if on { paused = Date(); return }
+        guard let p = paused else { return }
+        began = began.addingTimeInterval(Date().timeIntervalSince(p)); paused = nil
+    }
+    /// Wartet, bis das Bild zu Ende ist, und blättert weiter
+    private func turn() async {
+        guard !calm, !waits, at < last else { return }
+        let rest = max(0, Self.seconds - Date().timeIntervalSince(began))
+        try? await Task.sleep(nanoseconds: UInt64(rest * 1e9))
+        if !Task.isCancelled { go(at + 1) }
+    }
+
+    private func page(_ area: GeometryProxy) -> some View {
+        let full: CGFloat = area.size.width
+        let w: CGFloat = min(full, (area.size.height - 76) * 9 / 16)
+        let left: CGFloat = area.frame(in: .global).minX + (full - w) / 2
+        let slim: Bool = w < full
+        return VStack(spacing: 0) {
+            Spacer(minLength: 0)
+            card(w, left: left, slim: slim)
+            HStack(spacing: 10) {
+                button(busy ? "Einen Moment …" : "Bild teilen", filled: true) { share([at]) }
+                button("Alle teilen", filled: false) { share(Array(story.cards.indices)) }
             }
-            .frame(maxWidth: .infinity)
+            .padding(.horizontal, slim ? 0 : 14).frame(width: w, height: 76)
+            Spacer(minLength: 0)
         }
-        .background(Color.black.ignoresSafeArea())
-        .environment(\.colorScheme, .dark)
-        .statusBarHidden()
-        .accessibilityAction(.escape) { dismiss() }
-        .onChange(of: waits) { on in
-            if on { paused = Date() } else if let p = paused { began = began.addingTimeInterval(Date().timeIntervalSince(p)); paused = nil }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func card(_ w: CGFloat, left: CGFloat, slim: Bool) -> some View {
+        let h: CGFloat = w * 16 / 9, down: CGFloat = pull ?? 0
+        let small: CGFloat = min(0.3, down / max(1, h) * 0.4)
+        return moving
+            .frame(width: w, height: h)
+            .clipShape(RoundedRectangle(cornerRadius: slim ? 22 : 18, style: .continuous))
+            .contentShape(Rectangle())
+            .gesture(touch(left, w))
+            .modifier(StorySteps(text: spoken) { go(at + $0) })
+            .overlay(alignment: .topTrailing) { close }
+            .scaleEffect(1 - small).offset(y: down)
+            .animation(.interactiveSpring(), value: down)
+    }
+
+    private var moving: some View {
+        TimelineView(.animation(minimumInterval: nil, paused: calm)) { now in
+            picture((paused ?? now.date).timeIntervalSince(began), now.date.timeIntervalSince(opened))
         }
-        .task(id: Turn(at: at, began: began, waits: waits)) {
-            guard !calm, !waits, at < last else { return }
-            let rest = Self.seconds - Date().timeIntervalSince(began)
-            try? await Task.sleep(nanoseconds: UInt64(max(0, rest) * 1e9))
-            if !Task.isCancelled { go(at + 1) }
+    }
+
+    private var close: some View {
+        Button { dismiss() } label: {
+            Image(systemName: "xmark").font(.system(size: 19, weight: .semibold)).foregroundColor(ink).frame(width: 48, height: 48).contentShape(Rectangle())
         }
-        .sheet(item: $shared) { ShareSheet(items: $0.files) }
+        .accessibilityLabel("Schließen").padding(.top, 14).padding(.trailing, 4)
     }
 
     /// Fortschritt und Schließen: auf hellen Bildern dunkel, auf dunklen hell
     private var ink: Color { Self.light.contains(story.cards[at].id) ? .black : .white }
+
+    /// Wie weit der Strich von Bild `i` gefüllt ist, 0 bis 1
+    private func part(_ i: Int, _ t: Double) -> CGFloat {
+        if i != at { return i < at ? 1 : 0 }
+        return calm ? 1 : CGFloat(min(1, max(0, t / Self.seconds)))
+    }
 
     private func picture(_ t: Double, _ sec: Double) -> some View {
         let worn = FluseloBuddy.shared.worn, ops = story.scenes[at], ms = calm ? Double.infinity : max(0, t * 1000)
@@ -365,9 +409,9 @@ struct WeekStoryView: View {
             Canvas { ctx, size in StoryPainter.shared.draw(ops, ms: ms, sec: 1 + sec, still: calm, worn: worn, in: ctx, width: size.width) }
             HStack(spacing: 4) {
                 ForEach(story.cards.indices, id: \.self) { i in
-                    let part = i < at || (i == at && calm) ? 1 : i == at ? min(1, max(0, t / Self.seconds)) : 0
+                    let filled = part(i, t)
                     Capsule().fill(ink.opacity(0.28))
-                        .overlay(alignment: .leading) { GeometryReader { g in Rectangle().fill(ink.opacity(0.92)).frame(width: g.size.width * part) } }
+                        .overlay(alignment: .leading) { GeometryReader { g in Rectangle().fill(ink.opacity(0.92)).frame(width: g.size.width * filled) } }
                         .clipShape(Capsule())
                 }
             }
