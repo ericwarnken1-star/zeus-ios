@@ -52,7 +52,7 @@ struct Market: Codable, Hashable {
 final class MarketMap: Sendable {
     struct Near: Hashable { let market: Market; let km: Double }
     private struct Row { let lat: Double; let lon: Double; let line: Substring }
-    private struct Point { let lat: Double; let lon: Double }
+    struct Point { let lat: Double; let lon: Double }
 
     let date: String
     private let chains: [String]
@@ -78,7 +78,7 @@ final class MarketMap: Sendable {
     }
 
     /// Postfächer und einzelne neue PLZ fehlen in der Karte. Dann zählt die nächste Nummer mit denselben ersten drei Ziffern, die liegt gleich daneben.
-    private func center(_ plz: String) -> Point? {
+    func center(_ plz: String) -> Point? {
         if let c = centers[plz] { return c }
         guard plz.count == 5, let n = Int(plz) else { return nil }
         let start = plz.prefix(3)

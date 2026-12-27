@@ -1,0 +1,204 @@
+1	Dr. Wiesheu		Attenkirchen	45	2579
+56	Reitanlage Kreitenweis			96	1147		www.reitanlage-kreitenweis.de
+39	Stockschützenverein Schweinersdorf e.V.			88	3705
+1	Werner Lingner, Zahnarzt	Alpersdorfer Straße 8	Mauern	113	4040	08764 1444	zahnarztpraxis.chayns.site	Mo, Di, Do 8:00–12:00, 14:00–18:30; Mi, Fr 8:00–14:00
+33	Clever fit			245	338			Mo–Fr 6:00–23:00; Sa, So, Feiertag 9:00–21:00
+24	Physiotherapie Am Kuglhof Fabian Fiebig			241	362			nach Vereinbarung
+24	Physio-Wellness	Nandlstädter Straße 3	Mauern	171	3957	08764 948033	www.physio-praxis-mauern.de	Mo–Fr 8:30–20:00
+23	Doctor-medic Adina Maria Bangert	Bergstraße 5	Mauern	179	3981	08764 212	www.arztpraxis-adinabangert.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 16:00–18:00
+56	Lösing Ranch			228	4051
+0	Dr. med. Georg Paintner	Von-Schacky-Straße 14	Bruckberg	201	4919	08765 258		Mi, Fr 8:00–14:00; Mo, Di 8:00–12:00, 15:00–18:00; Do 7:00–12:00, 16:30–19:30
+1	Dr. Thomas Scheibenbogen	Dorfstraße 4A	Bruckberg	233	4946	08765 938545		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+33,36				235	4951
+0,10	Dr. med. Harald Fauser	Bergstraße 14A	Bruckberg	233	4964	08765 920007		Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+23	Dr. med. Gerhard Ritscher	Scheyerer Straße 28	Pfaffenhofen a.d. Ilm	283	27	08441 2114		Mo, Fr 10:00–12:00, 15:30–17:30
+24	Physio Praxis Wanke			300	33	08441 497777		Termine nach Vereinbarung
+30	Naturheilpraxis Caroline Schneider	Portenschlagerweg 23a	Pfaffenhofen a.d. Ilm	348	34	08441 805044	naturheilpraxis-drschneider.de
+3	Gynäkologische Gemeinschaftspraxis			290	36	08441 494111		Mo–Do 8:00–19:00, Fr 8:00–16:00
+23	Dr. med. Andreas Frisch			291	39	08441 8796440		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+33	Anastasia Fitness Club			311	45	08441 9086302	www.anastasia-fitness-club.de
+24	Krankengymnastik an der Oberen Stadtmauer			285	54
+1	Dr. Christoph Federl			290	57	08441 81303
+1	Dr. med. dent. Reinhard Vormittag			302	58	08441 860920		Mo–Fr 8:30–13:00, Mo, Di, Do 14:30–19:00
+23	Dr. med. Thomas Niesel			295	64	08441 495322	urologe-niesel.de	Mo–Mi, Fr 8:30–12:00, Do 8:30–11:00, Mi 14:30–17:00, Di 14:00–17:00
+1	Dres. Thomas Thalhammer und Alexander Zill			295	69	08441 6333		Termine nach Vereinbarung
+23	Dr. med. Roland Wastl			296	71	08441 82700		Mo–Fr 9:00–11:00, Mo, Do 16:00–18:30
+23	Dr. med. Michael Riedel			295	71	08441 3911		Fr 8:00–14:00, Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00
+1	Dr. Dr. Sigrid Lechner			294	71	08441 5777	http://www.praxis-lechner.de/	Nach Vereinbarung
+23	Dr. med. Thomas Hausberg			295	72	08441 3911		Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 8:00–14:00
+23	Dr. med. Barbara Simmet			295	72	08441 2022
+75	ADTV-Tanzschule Swing & Fun			281	73	08441 879 870	swing-fun.de
+24,8	Carolin Russ			302	74
+8	Dr. med. Yasser El-Laymony			303	74	08441 3366	www.orthopaedie-el-laymony.de
+1	Dr. med. dent. Jürgen Schneider			306	74	08441 81313	http://www.drjuergenschneider.de/	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–12:00
+8	Dres. Barbara und Walter Hauf			301	76	08441 3366	dr-hauf.de
+21	KfH-Nierenzentrum			337	79	08441 5000	www.kfh.de/nierenzentrum/pfaffenhofen/	Mo–Do 8:00–12:30, 14:30–17:30, Fr 8:00–12:30
+23	Dres. Stefan Kerscher und Harald Spiess			339	80	08441 83023		Nach Vereinbarung
+23	Dr. med. Michael Krapfl			346	81	08441 80070		Mo–Fr 8:00–11:00, Mo, Mi 15:00–18:00, Fr 15:00–17:00
+23	Dres. Christine Kestler und Maria Blumenstingl-Diener			345	81	08441 800720		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00, Fr 13:00–14:00
+1	Zahnarztpraxis Hörauf	Hauptplatz 9	Pfaffenhofen a.d. Ilm	292	83	08441 490180	www.zahnarzt-pfaffenhofen-an-der-ilm.de
+23	Dr. med. Josef Schleibinger			293	83	08441 490444
+23	Dres. med. Liebhardt			293	85	08441 9161	http://www.orthopaedie-pfaffenhofen.de/	Mo–Do 8:00–12:00, Mo 14:00–17:00, Di 14:00–18:00, Do 15:00–18:00, Fr 8:00–13:00
+1	Dr. med. dent. Teresa Galosi-Klein	Hauptplatz 2	Pfaffenhofen an der Ilm	300	88	08441 72700	www.zahnarztpfaffenhofen.de	Mo, Mi, Do, Fr 8:00–13:00, Di 8:00–12:00, Mo 14:00–17:00, Di 14:30–19:00, Do 14:00–19:00
+6	Augenzentrum auf der Insel	Münchener Straße 12	Pfaffenhofen a.d. Ilm	283	90	08441 6466	www.augeninsel.de	Mo–Fr 8:00–12:30, 13:30–18:00
+6	Dr. med. Annelie Grasbon			314	90	08441 6466		Mo–Fr 9:00–13:00, 14:00–18:30; Sa 9:00–13:00
+1	Dr. med. dent. Max. Weiland			311	95	08441 405560
+23	Wastl			283	102
+75	Watch Us Move	Stadtgraben 5		302	103		watch-us-move.de
+1	Dr. med. Christian Lohrer			314	104	08441 2887	www.zahnarzt-lohrer.de
+1	Dr. med. dent. Matthias Streussnig			301	107			nach Vereinbarung
+4	Dr. med. Michaela Maier			300	109	08441 490230	http://www.kinderarzt-maier.de	Mo 9:00–11:30, 15:00–17:30; Di–Mi 9:00–11:30; Do 9:00–11:30, 15:00–17:30; Fr 9:00–11:30, 14:00–15:30
+23	Dr. med. Angela Reber			271	110	08441 5555		Mo–Do 8:30–11:30, Fr 8:30–13:00, Mo, Do 15:30–19:00
+1	Dr. med. dent. Axel Krauß			279	112	08441 277097
+23	Eva Maute			272	118
+6	Augenarzt Dr. med. Jürgen Garus			274	128		www.garus.com
+41,36				277	205
+23	Dr. med Günther Gruber	Flachsbogen 6		306	259	08441 8595551	www.herzpraxis-gruber.de
+25	Ergott	Unterfeldweg 16	Pfaffenhofen a.d. Ilm	301	339	08441 7865765
+56	Islandpferdehof Buchenthal		Gammelsdorf	346	4481		www.islandpferdehof-buchenthal.de
+28,24	Praxis Jasmin Simons			440	28	0160 91315669
+81	Hopfenspace			378	62		hopfenspace.org
+40	Sprungbecken			381	92
+40	Sportbecken			381	96
+33,36	Nackenduschen			383	103
+33,36	Wellenbecken			383	103
+40	Erlebnisbecken			383	104
+40	Wasserpilz			382	104
+33,36	Strömungskanal			383	104
+40	Luftperlliegen			382	106
+33,36				366	112
+40	Kinderplanschbecken			390	117
+27	LogoTeam Logopädie Diener K. & Zingsheim M.			358	156
+24	Physiotherapie J. Sander Krankengymnastik			395	169
+23	Große-Hering	Marktstraße 15	Nandlstadt	362	3059	08756 1207	arzt-nandlstadt.de
+0	Allgemeinarztpraxis Seidenschwang	Pfarrer-Leibig-Straße 9	Nandlstadt	370	3069	08756 716	http://www.allgemeinaerzte-nandlstadt.de/
+40	Waldbad			382	3144		www.markt-nandlstadt.de/waldbad/	Immer offen
+56	Reiterhof Hopfenland Cowboy	Ortsstraße 9	Wolnzach	527	1676		www.wanderreiten-hopfenlandcowboy.de
+39	Hopfenlandhalle Au	Josef-Eberwein-Straße 2	Au i.d. Hallertau	536	2413		markt-au.de/hopfenlandhalle-au/
+39	Stockschützenhalle			522	2437
+23	Dr. med. Marina Kufner			546	2471
+1	Dreher	Freisinger Straße 5	Au i.d. Hallertau	540	2475	08752 230	www.zahnarzt-dreher.de	Mo–Mi, Fr 8:00–12:00, Mo, Mi, Fr 14:00–18:00, Di 15:00–20:00, Do 8:00–13:00; Sa, So, Feiertag zu
+23	Ostheopatie Sophie Sellmair			633	1210
+56	Reitanlage			551	2318
+56	Reitanlage Haslach	Haslach 1		599	4676		http://reitanlage-haslach.de
+56	Gut Rohregg			690	2154		www.rohregg.de
+55	Golfanlage Holledau			741	3152
+40	Freibad Tegernbach			818	3067		gemeinde-rudelzhausen.de/Freibad.n54.html	Mo–So 10:00–20:00
+32	Hebammenpraxis Auer Nest	Moosburger Straße 17	Rudelzhausen	867	3220
+28	Praxis für Psychotherapie Renate Wätzel	Paulinus-Fröhlich-Straße 2	Wolnzach	987	1192
+26	Praxis für Ergotherapie Elisabeth Sohl	Max-Eder-Ring 1	Wolnzach	996	1197
+1	Dr. Siegfried Seuffer			1026	1224
+1	Dr. Günter Knauer			1018	1230
+23	Dr. med. Thomas Lechleuthner			1032	1261
+40	Wasserpilz			965	1280
+54	Minigolf			970	1287
+30,25	Praxis für Naturheilkunde/Osteopathie			1035	1295	08442 67755155
+23	Gemeinschaftspraxis			1035	1297			Mo–Fr 8:30–12:00; Mo, Di, Fr 17:00–19:00
+1	Zahnärzte Wolnzach			1034	1297	08442 91090	www.zahnaerzte-wolnzach.de	Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Fr 9:00+
+24	PhysioTeam Wolnzach			1034	1297	08442 677550		Mo–Do 8:00–13:00, 14:00–20:00; Fr 8:00–12:00
+33,36				1044	2745
+24	Physio-Mayer	Landshuter Straße 4	Volkenschwand	997	3730		www.mayer-physio.de
+1	Klöpfer			1085	649
+23	Praxis Dr. Waller			1071	678
+33,36				1056	723
+29	Podologiepraxis Bogenrieder	Im Mühlgrund 4	Wolnzach	1149	1060	08442 2027	http://www.podologie-bogenrieder.de/
+40	Freibad Obersüßbach			1089	4522			Mo–So 10:00–20:00
+40	Freibad Leibersdorf			1257	3656
+56	Reitanlage Ried			1406	2601
+22	Ilmtalklinik Mainburg	Laurentiusweg 1	Mainburg	1430	2792	08751 780	http://www.krankenhaus-mainburg.de/
+23	Dr. med. M. Kistler			1434	2842
+23	Ärztehaus	Abensberger Straße 23	Mainburg	1433	2870
+55	WOD DiscGolf Parcours Mainburg			1487	2707
+40	Freibad Mainburg			1472	2811		http://www.freibad.mainburg.de/
+0	Dr. med. Manuela Rösch, Allgemeinmedizin	Moosburger Straße 38	Pfeffenhausen	1616	4640	08782 307		Mo 8:00–12:00, 16:00–17:30; Di 8:00–11:30, 16:00–17:30; Mi 8:00–11:30; Do 8:00–11:30, 16:00–19:00; Fr 8:00–12:30
+40	Hallenbad Geisenfeld	Am Bad 6		1790	1097
+1	Zahnarztpraxis Wolfgang Gärber	Stadtplatz 1	Geisenfeld	1839	1118	08452 730606		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, Fr 8:00–13:00
+0	Praxis Dr. Fleige	Kirchplatz 2	Geisenfeld	1837	1141	08452 2555	www.praxis-dr-fleige.de	Mo–Fr 8:00–12:00; Mo, Do 15:00–19:00; Di nach Vereinbarung
+4	Kinder- und Jugendarztpraxis Halwas	Bahnhofstraße 15		1790	1178	08452 70929		Mo–Di, Do 8:30–12:00, 15:00–18:00; Mi 8:30–12:00; Fr 8:30–13:30
+33	OXYGEN Fitness & Wellness	Im Gewerbegebiet 11	Geisenfeld	1810	1180	08452 7353009	fitness-oxygen.de	Mo–Fr 8:00–22:00; Sa 8:00–18:00; So 9:00–16:00; Feiertag 9:00–14:00
+23	DOLLESCHEL+TEAM			1942	1135
+1	Humulus Lupus Dent			1942	1138
+0	Hausarztpraxis Dr. med. Lorenz Eberle	Kleine Rosenstraße 1	Geisenfeld	1853	1140	08452 7177	www.doktoreberle.de
+23	Betriebsarzt			2065	119
+0				2147	371
+1	Praxis für Zahnerhaltung	Mainburger Straße 2	Elsendorf	2092	3097	08753 213	www.dr-anette-wehnert.de	Mo–Fr 8:00–12:00, Mo, Do 14:30–19:00; Di, Mi, Fr 12:30–17:00
+56	Reitanlage Schreiner			2317	857
+1	g			2352	736
+54	Minigolf			2623	286
+40	Warmbad Irsching			2638	750
+0	Dolleschel+Team	Hartackerstraße 35	Vohburg an der Donau	2649	1256	08457 9366790		Mo–Fr 8:00–12:00; Mo 15:00–17:00
+1				2638	1899
+33	Prä-Vita Gesundheits- und Fitnessstudio	Tassilostraße 58		2608	1916
+40	Freibad Siegenburg			2605	3488
+1	Dr.med.dent Milan Adam	Donaustraße 17	Vohburg an der Donau	2706	1179	08457 930025	www.zahnarztpraxis-dr-adam.de	Mo–Do 8:00–12:00, Mo, Di 14:00–18:00, Do 14:00–19:00, Fr 8:00–14:00
+23	Dr. Haller			2697	1201			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:30–17:00
+39	Agnes-Bernauer-Halle			2666	1240
+0	Dr. med. Peter Zeller	Lindenstraße 40	Münchsmünster	2689	1820
+40	Freibad			2725	4694
+33	Clever fit	Gewerbepark 17b	Neustadt an der Donau	2927	2640	09445 9918659	www.clever-fit.com/de/fitnessstudio/neustadt-a-d-donau/	Mo–Fr 7:00–22:00; Sa–So 9:00–21:00
+1	Zahnarztpraxis Dr. Claudia Groda	Sudetenstraße 5	Neustadt an der Donau	3038	2677	09445 7064	www.groda-zahnarztpraxis.de
+0	Thomas Lips	Obere Marktstraße 4	Kösching	3112	2	08456 8811		Mo–Do 8:00–12:00; Fr 8:00–13:00; Mo, Di 16:00–18:00; Do 17:00–20:00
+0	Dr. med. Bräunlein	Untere Marktstraße 2	Kösching	3109	14	08456 7070		Mo–Do 7:30–11:30; Fr 7:30–13:00; Do 15:00–18:00; Mo 14:30–17:00
+1	Dres Plank - Praxisteam für Zahnheilkunde	Untere Marktstraße 3	Kösching	3112	16		http://www.zahnarzt-koesching.de	Mo–Mi, Fr 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 16:00–19:00
+3	Frauenarztpraxis Schütz/Wilde/Borris	Krankenhausstraße 21	Kösching	3144	73	08456916111	http://www.frauenarztpraxis-schuetz-wilde-borris.de	Mo–Do 8:00–20:00; Fr 8:00–15:00
+54	Minigolf			3102	138
+40	Bad am Berg			3090	148		bad-am-berg.de
+0,10	Dr. med. Gunther Krause	Marktplatz 7	Pförring	3079	1888	08403 555		Mo–Do 8:30–11:30; Fr 8:30–12:00; Mo–Di 15:00–17:30; Do 15:00–18:00
+1	Zahnarztpaxis Dr. Emanuela Wagner	Bahnhofstraße 8	Neustadt an der Donau	3070	2633	09445 644	zahnarztpraxis-emanuela-wagner.de	Mo–Do 8:30–18:00; Mi, Fr 8:30–13:00
+0,14	Gemeinschaftspraxis Graf	Bahnhofstraße 8	Neustadt an der Donau	3069	2633	09445 2851	gemeinschaftspraxis-graf.de	Mo–Do 7:30–12:00, Mo–Di 15:00–18:00, Do 17:00–19:00, Fr 7:30–14:00
+1	Gemeinschaftspraxis HRS	Herzog-Ludwig-Straße 14	Neustadt an der Donau	3085	2638	09445 991 878	www.zahnaerzte-hrs.de
+23	Dr. Rudolf Hild	Regensburger Straße 1	Neustadt an der Donau	3092	2662			Mo 11:00–12:00
+24	Gabriele Specka			3146	3448	09443 5859
+9	Spielvogel Stephan Sportmedizin			3147	3448	09443 1225	www.orthopaedie-sportmedizin.de
+0	Gemeinschaftspraxis für Allgemeinmedizin	Frühlingstraße 1c	Abensberg	3149	3505		www.praxis-abensberg.de
+40	Freibad Abensberg			3118	3632
+33	Positiv Fitness	Rudolf-Diesel-Straße 11	Abensberg	3064	3780	09443 9281111	www.positiv-fitness.de/club-standorte/abensberg	Mo–Fr 8:00–22:00; Sa, So 8:00–18:00
+2,15,8	Ärztehaus Abensberg	Werner-von-Siemens-Straße 1	Abensberg	3075	3808		aerztehaus-abensberg.de
+33	Gesundheitsforum Offenstetten	Öxlau 5	Abensberg	3084	3930		gesundheitsforum.bayern
+22	Klinik Kösching	Krankenhausstraße 19	Kösching	3150	69	08456 710	http://www.klinik-koesching.de
+54	Spiel Golf			3237	2800
+23	Ärztehaus			3202	2837
+22	Hotelklinik Passauer Wolf			3202	2879
+40	Whirlpool 33°C			3187	2890		www.limes-therme.de
+40	Whirlpool 34°C			3190	2892		www.limes-therme.de
+40	Schwimmbecken 28°C			3187	2892		www.limes-therme.de
+40	Becken 34°C			3189	2893		www.limes-therme.de
+23	Passauer Wolf Fachklinik			3194	2917
+23	Dr. med. Rothenwallner / Dr. med. Schütz	Stadionstraße 24	Abensberg	3167	3539			Mo–Di 8:00–11:30, 16:00–18:00; Mi 8:00–11:30; Do–Fr 8:00–11:30, 16:00–18:00
+39	TSV Mehrzweckhalle			3174	3547
+23	Dr. Ramsauer	Kagrastraße 28a	Abensberg	3188	3619
+39	Ballspielhalle			3268	896		www.foerderverein-dolling.de
+23,22	Römerbad Klinik	Römerstraße	Neustadt an der Donau	3262	2782
+33	SC Mitterfecking Abteilung Kraftsport	Oberfeckinger Straße 6		3735	4472		www.sc-mitterfecking.de/index.php/sc-mitterfecking-kraftsport
+40	Freibad Saal			3942	4309
+40	Kinderbecken			3983	1444
+40	Freibad Altmannstein			3983	1448
+0	Dr. Michael Wördehoff Allgemeinarzt			3976	1501
+0	Markus Ott Facharzt für Allgemeinmedizin			3976	1501
+0	Dr. Schindlbeck Arztpraxis			3964	4249
+0	Dr. Bräutigam Arztpraxis			4002	4257
+7		Donaupark 20a		4133	3653
+1		Donaupark 20a		4133	3654
+1	Zahnwolke Kelheim	Donaupark 32	Kelheim	4116	3703	09441 6853780	www.zahnwolke.de	Mo–Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00, 13:00–16:30
+1,2,19	Mund- Kiefer- Gesichtschirurgie	Donaupark 3	Kelheim	4118	3707	094 41703595	www.mkg-kelheim.de	Mo–Fr 8:00–13:00, 14:00–17:00
+23	Haus der Gesundheit	Donaupark 6	Kelheim	4128	3717		www.hdg-kelheim.de
+54	Minigolfanlage	Am Altmühlfeld 3	Kelheim	4124	3862	09441 4269	minigolf-kelheim.de	Mo–Do 15:00–19:00; Fr, Sa 13:00–21:00; So, Feiertag 13:00–21:00
+40	Keldorado	Rennweg 60	Kelheim	4132	3868			Mai–Sep 9:00–21:00; Okt–Apr Mo–Fr 9:00–20:30, Sa–So 9:00–20:00; Dez 24–25 zu; Dez 31–Jan 01 zu
+39	Mehrzwecksporthalle			4126	3877
+23	Ärztehaus Kelheim	Finkenstraße 4	Kelheim	4147	3925
+55	Golfanlage Bad Abbach - Deutenhof	Gut Deutenhof	Bad Abbach	4066	4965	094 0595320	www.golf-badabbach.de
+1	Zahnarztpraxis Anja Ljunggren	Stadtknechtstraße 2		4167	3708		www.zahnarzt-donautor.de
+5	Hautarztpraxis Dr. Muth	Donaustraße 14	Kelheim	4179	3713	094 413325		Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 16:00–18:00; Do 9:00–11:45, 15:00–18:00; Fr 8:30–13:30
+2	Kieferorthopädie Dr. Julia Sänger	Alter Markt 20	Kelheim	4167	3724	094 412089430	www.kfo-saenger.de	Mo, Di, Do 8:30–18:00
+0	HDZ	Riedenburger Straße 2	Kelheim	4211	3740
+1	Dr. Dr. Miroslav Mrzilek	Friedhofstraße 9	Kelheim	4206	3755
+15	Dr. Florian Grum	Schäfflerstraße 4	Kelheim	4204	3825	094413052		Mo, Di, Do 8:30–12:30, 14:00–17:30; Mi, Fr 8:30–12:30
+30	Emeier	Schäfflerstraße 4	Kelheim	4204	3825	094416858820	http://www.heilpraktiker-emeier.de
+33	Positiv Fitness	Schäfflerstraße 1	Kelheim	4216	3832	094 416858411	www.positiv-fitness.de/club-standorte/kelheim	Mo–Fr 8:00–22:00; Sa, So, Feiertag 8:00–18:00
+22	Caritas-Krankenhaus St. Lukas	Traubenweg 3	Kelheim	4239	3858	09441 7020	csl-kelheim.de
+1	Zahnarzt Albin Melzl	Hauptstraße 1	Ihrlerstein	4406	3618			Mo, Di 8:30–12:30, 14:00–18:30; Mi, Fr 8:30–12:30; Do 8:30–12:30, 14:00–18:00
+56	Reitstall Dürnstetten			4520	4377		www.reitstall-duernstetten.de
+1	Dr. Christina Neubauer			4629	1844			Mo, Di 8:00–13:00, 14:00–17:30; Mi 8:00–12:00, 13:00–16:30; Do 8:00–12:00; Fr 8:00–13:00, 14:00–17:00
+39	Mehrzweckhalle Viehhausen	Am Klosterfeld 12		4817	4635
+40,68	Badesee St. Agatha			4884	1895		riedenburg.de/tourismus-kultur/aktivurlaub/baden/
+33,36				4961	3177

@@ -19,6 +19,11 @@ targets:
     platform: iOS
     sources:
       - path: ZeusHUD
+        excludes: [Resources/orte]
+      # Hunderte Kacheln mit Orten: als ganzer Ordner in die App
+      - path: ZeusHUD/Resources/orte
+        type: folder
+        buildPhase: resources
       - path: Shared
     entitlements:
       path: ZeusHUD/ZeusHUD.entitlements
@@ -57,7 +62,7 @@ targets:
           - JetBrainsMono-SemiBold.ttf
         NSBluetoothAlwaysUsageDescription: DigiFit verbindet sich per Bluetooth mit deiner Zeus 2.0, um Puls, Schritte, Schlaf und weitere Werte zu lesen.
         NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien, Fotos von Fitnessgeräten sowie Fotos vom Blutdruckmessgerät und von Laborbefunden, um die Werte zu übernehmen, und Fotos von Supermarkt-Prospekten und Haltbarkeitsdaten.
-        NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health.
+        NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health und um unter „Entdecken“ Orte in deiner Nähe zu zeigen.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
         NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Puls, Schlaf, SpO₂) in der Statistik und deinen Blutzucker unter „Meine Werte“ an.
         NSHealthUpdateUsageDescription: DigiFit speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr sowie Blutdruckwerte aus deinem Tagebuch in Apple Health.

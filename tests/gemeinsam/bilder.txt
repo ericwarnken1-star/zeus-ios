@@ -77,3 +77,11 @@ fluselo-schrank -screen buddy -zeus.design glas -scroll.y 620
 fluselo-seite-hell -screen buddy -zeus.design hell
 fluselo-schrank-cyber -screen buddy -zeus.design cyber -scroll.y 620
 fluselo-gross -screen buddy -zeus.design glas -zeus.bigText YES
+entdecken-start -screen entdecken -entdecken.plz 80331 -zeus.design glas
+entdecken-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design glas
+entdecken-klettern -screen entdecken -entdecken.plz 80331 -entdecken.suche klettern -zeus.design glas
+entdecken-ideen -screen entdecken -entdecken.tab 1 -zeus.design glas
+entdecken-merkliste -screen entdecken -entdecken.tab 2 -zeus.design glas
+entdecken-ort -screen entdecken-ort -zeus.design glas
+entdecken-aerzte-hell -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design hell
+entdecken-merkliste-cyber -screen entdecken -entdecken.tab 2 -zeus.design cyber -zeus.bigText YES

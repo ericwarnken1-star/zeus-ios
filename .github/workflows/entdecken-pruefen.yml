@@ -1,0 +1,27 @@
+name: Entdecken prüfen
+on:
+  push:
+    branches: [entdecken]
+permissions:
+  contents: read
+concurrency:
+  group: entdecken
+  cancel-in-progress: true
+jobs:
+  logik:   # ohne Mac: Schreibweise und Suche
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: tests/entdecken/pruefen.sh
+      - if: '!cancelled()'
+        run: python3 tests/umzug/schluessel.py
+  mac:   # nur ob alles zusammenpasst; App und Bilder baut „Gemeinsamen Stand prüfen“
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: App übersetzen ohne zu bauen
+        run: |
+          xcrun swiftc -typecheck -swift-version 5 -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)" -target arm64-apple-ios16.0-simulator $(find ZeusHUD Shared -name '*.swift') 2>&1 | grep -E "error:|Discover" | sort -u | tee fehler.txt
+          ! grep -q "error:" fehler.txt

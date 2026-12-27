@@ -6,7 +6,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case fAuswertung, fTraining, fWohl, fFreunde, fMehr
     // Seiten
     case tagesform, statistik, bericht, level, uhr
-    case gps, training, kraft, plan, geraete, atmen, routen
+    case gps, training, kraft, plan, geraete, atmen, routen, entdecken
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
@@ -34,6 +34,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .geraete: return "Geräte-Scan"
         case .atmen: return "Atmen"
         case .routen: return "Routen"
+        case .entdecken: return "Entdecken"
         case .essen: return "Essen +"
         case .fotoEssen: return "Essen-Foto"
         case .wasser: return "+250 ml"
@@ -86,6 +87,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .geraete: return "camera.viewfinder"
         case .atmen: return "wind"
         case .routen: return "point.topleft.down.curvedto.point.bottomright.up"
+        case .entdecken: return "mappin.and.ellipse"
         case .essen: return "fork.knife"
         case .fotoEssen: return "camera.fill"
         case .wasser: return "drop.fill"
@@ -130,6 +132,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .buddy: return Color(hex: 0xf0503f)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
         case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
+        case .entdecken: return Color(hex: 0x1db8a0)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
@@ -155,6 +158,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .geraete: return "foto fitnessgerät übungen gym"
         case .atmen: return "entspannen meditation stress"
         case .routen: return "verzeichnis teilen bewerten rekord"
+        case .entdecken: return "suche arzt ärzte zahnarzt physio physiotherapie fitnessstudio sport verein hobby hobbys aktivitäten ausflug freizeit in der nähe umkreis merkliste wunschliste möchte ich machen ideen kurs yoga klettern schwimmbad"
         case .essen: return "kalorien lebensmittel barcode mahlzeit"
         case .fotoEssen: return "kalorien schätzen ki foto"
         case .wasser: return "trinken"
@@ -191,8 +195,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var children: [Dest] {
         switch self {
         case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
-        case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
-        case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
+        case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
+        case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
         case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
@@ -321,6 +325,7 @@ struct DestView: View {
         case .geraete: GymView()
         case .atmen: BreathView()
         case .routen: RoutesView()
+        case .entdecken: DiscoverView()
         case .ziele: GoalsView()
         case .essensplan: MealPlanView()
         case .essensVorlieben: MealPrefsView()
