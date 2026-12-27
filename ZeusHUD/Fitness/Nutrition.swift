@@ -113,7 +113,7 @@ final class NutritionStore: ObservableObject {
     func importWeights(_ list: [WeightEntry]) {
         let have = Set(weights.map { Int($0.date.timeIntervalSince1970 / 60) })
         let new = list.filter { !have.contains(Int($0.date.timeIntervalSince1970 / 60)) }
-        if !new.isEmpty { weights = (weights + new).sorted { $0.date < $1.date } }
+        if !new.isEmpty { weights = (weights + new).sorted { $0.date < $1.date }; useLatestKg() }
     }
     func importFoods(_ list: [FoodEntry]) {
         let have = Set(foods.map { "\(Int($0.date.timeIntervalSince1970 / 60))\($0.name)\(Int($0.kcal))" })
@@ -158,12 +158,27 @@ final class NutritionStore: ObservableObject {
         let pred = HKQuery.predicateForSamples(withStart: t.addingTimeInterval(-0.5), end: t.addingTimeInterval(0.5))
         health { _ = try? await HealthExporter.shared.store.deleteObjects(of: HKQuantityType(.dietaryWater), predicate: pred) }
     }
-    func addWeight(_ kg: Double, fat: Double? = nil, source: String = "Manuell") {
+    @discardableResult func addWeight(_ kg: Double, fat: Double? = nil, source: String = "Manuell") -> WeightEntry {
         let w = WeightEntry(date: Date(), kg: kg, fatPercent: fat, source: source)
-        weights.append(w)
+        weights.append(w); useLatestKg()
         var s: [HKSample] = [HKQuantitySample(type: HKQuantityType(.bodyMass), quantity: HKQuantity(unit: .gramUnit(with: .kilo), doubleValue: kg), start: w.date, end: w.date)]
         if let fat { s.append(HKQuantitySample(type: HKQuantityType(.bodyFatPercentage), quantity: HKQuantity(unit: .percent(), doubleValue: fat / 100), start: w.date, end: w.date)) }
-        Task { await save(s) }
+        let samples = s
+        health { await self.save(samples) }
+        return w
+    }
+    /// Vertippt: Eintrag wieder weg, auch aus Apple Health. Danach gilt das Gewicht davor.
+    func removeWeight(_ w: WeightEntry) {
+        weights.removeAll { $0.id == w.id }; useLatestKg()
+        let pred = HKQuery.predicateForSamples(withStart: w.date.addingTimeInterval(-0.5), end: w.date.addingTimeInterval(0.5))
+        health { for t in [HKQuantityType(.bodyMass), HKQuantityType(.bodyFatPercentage)] { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) } }
+    }
+    /// Das neueste Gewicht gilt auch für den Kalorienverbrauch im Training
+    private func useLatestKg() {
+        guard let kg = latestKg else { return }
+        let v = min(250, max(30, Int(kg.rounded())))
+        guard let w = WatchManager.current?.workout else { UserDefaults.standard.set(v, forKey: "zeus.weight"); return }
+        if w.weight != v { w.weight = v }
     }
 
     private func writeFood(_ e: FoodEntry) async {

@@ -11,7 +11,7 @@ enum WidgetBridge {
         lastPush = Date()
         let d = Recovery.today(w)
         let n = NutritionStore.shared
-        DaySnapshot(bpm: w.bpm, steps: w.steps, stepGoal: StepGoal.value, readiness: Pro.shared.isPro ? d.readiness : nil, sleepH: d.sleepHours,
+        DaySnapshot(bpm: w.bpm, steps: w.stepsToday, stepGoal: StepGoal.value, readiness: Pro.shared.isPro ? d.readiness : nil, sleepH: d.sleepHours,
                     kcal: n.totals(on: Date()).kcal, kcalGoal: n.goals.kcal, water: n.waterMl(on: Date()), updated: Date()).save()
         WidgetCenter.shared.reloadAllTimelines()
     }

@@ -224,7 +224,12 @@ enum CSVImporter {
         return out.map { $0.trimmingCharacters(in: .whitespaces) }
     }
 
-    static func number(_ s: String) -> Double? { Double(s.replacingOccurrences(of: ",", with: ".").filter { "0123456789.-".contains($0) }) }
+    /// „1.234,5“ und „1,234.5“: Kommen Punkt und Komma vor, ist das hintere Zeichen das Komma
+    static func number(_ s: String) -> Double? {
+        var t = s.filter { "0123456789.,-".contains($0) }
+        if let dot = t.lastIndex(of: "."), let comma = t.lastIndex(of: ",") { let drop: Character = dot < comma ? "." : ","; t.removeAll { $0 == drop } }
+        return Double(t.replacingOccurrences(of: ",", with: "."))
+    }
 
     static func date(_ s: String) -> Date? {
         let fs = ["yyyy-MM-dd HH:mm:ss", "yyyy-MM-dd'T'HH:mm:ss", "yyyy-MM-dd HH:mm", "yyyy-MM-dd", "dd.MM.yyyy HH:mm", "dd.MM.yyyy", "MM/dd/yyyy HH:mm", "MM/dd/yyyy", "dd/MM/yyyy"]

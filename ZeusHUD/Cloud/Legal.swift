@@ -293,8 +293,8 @@ struct PrivacyView: View {
                             }.tint(pal.accent)
                             Toggle(isOn: $consent.ai) {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text("KI über Anthropic (USA)").font(HUDFont.body(15))
-                                    Text("Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                                    Text("KI-Funktionen (Coach, Pläne, Fotos)").font(HUDFont.body(15))
+                                    Text("Laufen über Anthropic (USA): Coach, Trainingsplan, Essensplan, Essen-Foto, Prospekt-Foto, Geräte-Scan. Daten können dort bis zu 30 Tage gespeichert werden.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                                 }
                             }.tint(pal.accent)
                             Text("Nach dem Widerruf lädt DigiFit nichts mehr hoch. Was schon auf dem Server liegt, löschst du weiter unten mit „Gesundheitsdaten löschen“.")

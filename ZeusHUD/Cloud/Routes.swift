@@ -316,7 +316,7 @@ struct RouteDetail: View {
                         if let r = route.rating { Text(String(format: "Ø %.1f", locale: german, r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
                     }
                     SectionTitle(text: "Bestenliste")
-                    if ranks.isEmpty { Text("Noch keine Zeiten. Hol dir den Rekord!").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                    if ranks.isEmpty { EmptyNote("Noch keine Zeiten. Hol dir den Rekord!") }
                     ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                         HStack {
                             Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)

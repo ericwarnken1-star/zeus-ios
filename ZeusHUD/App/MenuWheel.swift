@@ -443,11 +443,11 @@ private struct MenuCard: View {
     private var value: MenuValue {
         switch area {
         case .tag:
-            let steps = w.steps ?? 0, goal = StepGoal.value
+            let today = w.stepsToday, steps = today ?? 0, goal = StepGoal.value
             var sub: [String] = []
             if Pro.shared.isPro, let r = scores.readiness { sub.append("Tagesform \(r)") }
             if let s = scores.sleepHours { sub.append(String(format: "Schlaf %.1f Std.", locale: german, s)) }
-            return MenuValue(value: w.steps == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
+            return MenuValue(value: today == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
                              fraction: Double(steps) / Double(max(1, goal)), week: weekSteps)
         case .training:
             let week = trainings, min = Int(week.reduce(0) { $0 + $1.seconds } / 60)

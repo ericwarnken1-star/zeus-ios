@@ -34,6 +34,12 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var resp: Int?
     @Published var stress: Int?
     @Published var steps: Int?
+    /// Schritte von heute: live von der Uhr. Ist sie nicht verbunden, zählt der Verlauf (nil = noch keine)
+    var stepsToday: Int? {
+        if demo { return steps }
+        let n = max(steps ?? 0, history.steps(on: Date()))
+        return n > 0 || steps != nil ? n : nil
+    }
     @Published var meters: Double?
     @Published var kcal: Int?
     @Published var battery: Int?
@@ -683,7 +689,7 @@ final class WatchManager: NSObject, ObservableObject {
         history.sleep.forEach { rows.append("schlaf_\($0.stage.rawValue);\(iso.string(from: $0.start));;\(iso.string(from: $0.end))") }
         live.bp.forEach { rows.append("blutdruck;\(iso.string(from: $0.t));\($0.sys)/\($0.dia);") }
         live.resp.forEach { rows.append("atmung;\(iso.string(from: $0.t));\(Int($0.v));") }
-        let url = FileManager.default.temporaryDirectory.appendingPathComponent("zeus-verlauf.csv")
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("DigiFit-Verlauf.csv")
         try? rows.joined(separator: "\n").write(to: url, atomically: true, encoding: .utf8)
         return url
     }

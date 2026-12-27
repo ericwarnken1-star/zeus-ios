@@ -148,7 +148,7 @@ struct ProgressTab: View {
     }
 
     @MainActor private func share() {
-        let card = ShareCard(scores: scores, steps: w.steps, streak: Badges.shared.streak(.workout), accent: pal.accent)
+        let card = ShareCard(scores: scores, steps: w.stepsToday, streak: Badges.shared.streak(.workout), accent: pal.accent)
         let r = ImageRenderer(content: card)
         r.scale = 3
         shareImage = r.uiImage

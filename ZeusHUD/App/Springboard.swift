@@ -685,7 +685,7 @@ struct HeartWidget: View {
     private var values: some View {
         HStack(spacing: 0) {
             mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "Pro", "Tagesform", Hue.day)
-            mini("figure.walk", w.steps.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
+            mini("figure.walk", w.stepsToday.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
             mini("moon.fill", scores.sleepHours.map { "\(comma1($0)) h" } ?? "--", "Schlaf", Hue.sleep)
         }
         .padding(.vertical, 7).padding(.horizontal, 6)
@@ -856,7 +856,7 @@ struct WidgetTile: View {
             HRChart(values: w.liveHR.suffix(60).map(\.v), color: c, height: size == .large ? 200 : size == .medium ? 56 : 40)
         case .schritte:
             MiniBars(values: weekSteps, color: c, goal: Double(StepGoal.value)).padding(.top, 10).padding(.bottom, 6)
-            big(w.steps.map { $0.formatted() } ?? "--", size == .small ? "" : "von \(StepGoal.value.formatted())")
+            big(w.stepsToday.map { $0.formatted() } ?? "--", size == .small ? "" : "von \(StepGoal.value.formatted())")
         case .tagesform:
             ringRow(Double(scores.readiness ?? 0) / 100, scores.readiness.map(String.init) ?? "--", "von 100") { small(scores.readinessText, size == .large ? 8 : 4) }
         case .schlaf:

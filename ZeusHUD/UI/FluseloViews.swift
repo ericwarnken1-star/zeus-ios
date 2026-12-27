@@ -210,12 +210,11 @@ final class FluseloBuddy: ObservableObject {
     /// Fluselos Tag aus Uhr, Trainings und Schlaf
     func day(_ w: WatchManager, _ scores: DayScores) -> FluseloDay {
         let cal = Calendar.current, now = Date(), run = RunSession.shared, goal = StepGoal.value
-        let stored = w.demo ? 0 : w.history.steps(on: now)
         var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.seconds / 60 }
         if run.running { minutes += run.elapsed / 60 }
         if w.workout.running { minutes += w.workout.elapsed / 60 }
         let c = cal.dateComponents([.hour, .minute], from: now)
-        return FluseloDay(minute: (c.hour ?? 12) * 60 + (c.minute ?? 0), steps: max(w.steps ?? 0, stored), stepGoal: goal, trainMin: Int(minutes),
+        return FluseloDay(minute: (c.hour ?? 12) * 60 + (c.minute ?? 0), steps: w.stepsToday ?? 0, stepGoal: goal, trainMin: Int(minutes),
                           sleepHours: scores.sleepHours, week: week(w.history, goal, now), training: (run.running && !run.paused) || w.workout.running)
     }
 

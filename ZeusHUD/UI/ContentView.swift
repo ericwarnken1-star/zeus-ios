@@ -151,7 +151,7 @@ struct ContentView: View {
             StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true, symbol: "waveform.path.ecg", color: Hue.pressure)
             StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true, symbol: "wind", color: Hue.breath)
             StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true, symbol: "brain.head.profile", color: Hue.stress)
-            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
+            StatTile(title: "Schritte", value: w.stepsToday.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "", fraction: Double(w.stepsToday ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
             StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", locale: german, $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000, symbol: "point.topleft.down.curvedto.point.bottomright.up", color: Hue.distance)
             StatTile(title: "Kalorien", value: w.kcal.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal, symbol: "flame.fill", color: Hue.calories)
             StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% lädt" : "%", fraction: Double(w.battery ?? 0) / 100, symbol: "battery.75", color: Hue.battery)

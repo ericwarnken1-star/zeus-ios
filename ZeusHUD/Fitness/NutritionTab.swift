@@ -181,7 +181,11 @@ struct NutritionTab: View {
                 HStack {
                     TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Eintragen") {
-                        if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), (20...300).contains(v) { n.addWeight(v); weightText = ""; hideKeyboard() }
+                        guard let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), (20...300).contains(v) else {
+                            Router.shared.flash("Bitte ein Gewicht zwischen 20 und 300 kg eintragen"); return
+                        }
+                        let e = n.addWeight(v); weightText = ""; hideKeyboard()
+                        Router.shared.flash("\(comma1(v)) kg eingetragen") { n.removeWeight(e) }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                 }
                 Button("Bluetooth-Waage / Pulsgurt verbinden") { showDevices = true }.buttonStyle(HUDButtonStyle())

@@ -26,6 +26,9 @@ final class Cloud: ObservableObject {
     @Published var lastSync: Date? = Keychain.load().flatMap { UserDefaults.standard.object(forKey: "cloud.lastSync.\($0.userID)") as? Date }
 
     var loggedIn: Bool { session != nil }
+    /// Die letzte Abfrage kam nicht durch. Leere Listen sagen dann das statt „Noch nichts da“.
+    @Published private(set) var unreachable = false
+    private func reached(_ ok: Bool, _ path: String) { if path.hasPrefix("/rest"), unreachable == ok { unreachable = !ok } }
 
     /// Vorher war ein anderes Konto angemeldet: erst fragen, ob ältere Daten von diesem iPhone in das neue Konto sollen
     @Published var accountSwitch = false
@@ -69,9 +72,11 @@ final class Cloud: ObservableObject {
         r.httpBody = body
         let data: Data, resp: URLResponse
         do { (data, resp) = try await URLSession.shared.data(for: r) } catch let e as URLError where e.code != .cancelled {
+            reached(false, path)
             throw CloudError(message: e.code == .timedOut ? "Der Server antwortet gerade nicht. Bitte später noch einmal versuchen." : "Keine Verbindung zum Server. Ist Internet an?")
         }
         let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        reached(code < 500, path)
         guard (200..<300).contains(code) else {
             let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
             let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
