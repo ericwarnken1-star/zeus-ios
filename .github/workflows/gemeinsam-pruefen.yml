@@ -40,6 +40,9 @@ jobs:
       - name: Training nachtragen
         if: '!cancelled()'
         run: tests/nachtragen/pruefen.sh
+      - name: Wochen-Story
+        if: '!cancelled()'
+        run: tests/wochenstory/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

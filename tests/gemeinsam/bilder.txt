@@ -111,3 +111,13 @@ nachtragen -screen nachtragen -zeus.design glas
 nachtragen-unten -screen nachtragen -zeus.design glas -scroll.y 700
 nachtragen-gross -screen nachtragen -zeus.design hell -zeus.bigText YES
 nachtragen-cyber -screen nachtragen -zeus.design cyber
+woche-seite -screen woche -zeus.design glas
+woche-seite-hell -screen woche -zeus.design hell
+woche-seite-cyber -screen woche -zeus.design cyber -zeus.bigText YES
+woche-hinweis -screen woche-hinweis -zeus.design glas
+woche-start -screen woche-bild -woche.bild 0
+woche-schritte -screen woche-bild -woche.bild 1
+woche-strecke -screen woche-bild -woche.bild 4
+woche-schlaf -screen woche-bild -woche.bild 6
+woche-trinken -screen woche-bild -woche.bild 7
+woche-finale -screen woche-bild -woche.bild 12
