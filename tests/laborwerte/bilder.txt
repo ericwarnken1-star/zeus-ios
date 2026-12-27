@@ -6,8 +6,8 @@ glas-zucker -screen werte -werte.tab 2 -zeus.design glas
 glas-zucker-7 -screen werte -werte.tab 2 -sugar.days 7 -zeus.design glas
 glas-zucker-90 -screen werte -werte.tab 2 -sugar.days 90 -zeus.design glas -scroll.y 500
 glas-verlauf -screen werte-verlauf -zeus.design glas
-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design glas
-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.jpg -zeus.design glas -scroll.y 900
+glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.tsv -zeus.design glas
+glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.tsv -zeus.design glas -scroll.y 900
 hell-labor -screen werte -werte.tab 1 -zeus.design hell
 hell-zucker -screen werte -werte.tab 2 -zeus.design hell
 cyber-uebersicht -screen werte -zeus.design cyber
