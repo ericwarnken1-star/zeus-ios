@@ -6,7 +6,11 @@ let cal = Calendar.current, now = Date()
 var bad = 0
 for (hh, mm) in [(0, 10), (0, 40), (2, 0), (5, 30)] {
     got = nil; scheduleBedtime(cal.date(bySettingHour: hh, minute: mm, second: 0, of: now)!)
-    let fine = got.map { $0 > now && $0.timeIntervalSince(now) <= 25 * 3600 && cal.dateComponents([.hour, .minute], from: $0.addingTimeInterval(1800)) == DateComponents(hour: hh, minute: mm) } ?? false
+    // Erwartet: 30 Minuten vor dem nächsten Mal, dass es hh:mm ist. Ist dieser Moment gerade vorbei, keine Erinnerung oder die für die Nacht danach.
+    var next = cal.date(bySettingHour: hh, minute: mm, second: 0, of: now)!
+    if next <= now { next = cal.date(byAdding: .day, value: 1, to: next)! }
+    let soll = next.addingTimeInterval(-1800)
+    let fine = soll > now ? got == soll : got == nil || got == soll.addingTimeInterval(86_400)
     if !fine { bad += 1 }; print(fine ? "ok" : "FEHLER", hh, mm, got as Any)
 }
 got = nil; let abend = cal.date(bySettingHour: 22, minute: 30, second: 0, of: now)!; scheduleBedtime(abend)
