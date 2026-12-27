@@ -5,7 +5,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Ordner
     case fAuswertung, fTraining, fWohl, fFreunde, fMehr
     // Seiten
-    case tagesform, statistik, bericht, level, uhr
+    case tagesform, woche, statistik, bericht, level, uhr
     case gps, training, nachtragen, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
@@ -28,6 +28,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fFreunde: return "Freunde"
         case .fMehr: return "Mehr"
         case .tagesform: return "Mein Tag"
+        case .woche: return "Deine Woche"
         case .statistik: return "Statistik"
         case .bericht: return "Bericht"
         case .level: return "Level"
@@ -86,6 +87,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fFreunde: return "person.2.fill"
         case .fMehr: return "ellipsis"
         case .tagesform: return "sun.max.fill"
+        case .woche: return "play.rectangle.fill"
         case .statistik: return "chart.bar.xaxis"
         case .bericht: return "stethoscope"
         case .level: return "star.fill"
@@ -139,6 +141,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var color: Color {
         switch self {
         case .tagesform, .fAuswertung: return Color(hex: 0xff9f0a)
+        case .woche: return Color(hex: 0x8a3ffc)
         case .statistik, .bericht: return Color(hex: 0x2e8bff)
         case .level: return Color(hex: 0xffc02e)
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
@@ -163,6 +166,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var keywords: String {
         switch self {
         case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen tagesform"
+        case .woche: return "wochenrückblick rückblick story wochenbericht beste momente rekorde teilen bilder sonntag wrapped"
         case .statistik: return "verlauf woche monat schritte schlaf puls diagramm"
         case .bericht: return "gesundheit hinweise auffällig zusammenfassung auswertung schlaf ruhepuls stress spo2 trend"
         case .level: return "xp punkte abenteuer virtuelle strecken alpen jakobsweg herz stile freischalten"
@@ -214,7 +218,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var children: [Dest] {
         switch self {
-        case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
+        case .fAuswertung: return [.tagesform, .woche, .statistik, .bericht, .level]
         case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
         case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
@@ -342,6 +346,7 @@ struct DestView: View {
         switch dest {
         case .fAuswertung, .fTraining, .fWohl, .fFreunde, .fMehr: FolderView(folder: dest)
         case .tagesform: ProgressTab()
+        case .woche: WeekView()
         case .statistik: StatsView()
         case .bericht: InsightsView()
         case .level: LevelView()

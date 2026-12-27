@@ -17,7 +17,7 @@ final class Notifier: ObservableObject {
     @Published var restingWarn: Bool { didSet { save() } }
     @Published var restHigh: Int { didSet { save() } }
     @Published var restLow: Int { didSet { save() } }
-    @Published var weeklyReport: Bool { didSet { save() } }
+    @Published var weeklyReport: Bool { didSet { save(); Task { @MainActor in WeekUi.shared.plan() } } }
     @Published var bedtime: Bool { didSet { save(); if !bedtime { cancel("bedtime") } } }
 
     private let d = UserDefaults.standard
@@ -101,7 +101,7 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         done([.banner, .sound, .list])
     }
 
-    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. „Bald aufbrauchen“: den Vorrat. Medikamente: Seite öffnen, abhaken oder später erinnern
+    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. „Bald aufbrauchen“: den Vorrat. „Deine Woche ist da“: die Story. Medikamente: Seite öffnen, abhaken oder später erinnern
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive r: UNNotificationResponse, withCompletionHandler done: @escaping () -> Void) {
         let id = r.notification.request.identifier
         // Erst fertig melden, wenn das Abhaken gespeichert ist: iOS beendet die App sonst womöglich vorher
@@ -111,6 +111,9 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         }
         if id.hasPrefix(Pantry.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
             Task { @MainActor in Router.shared.show(.vorrat) }
+        }
+        if WeekUi.handles(id), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            Task { @MainActor in WeekUi.shared.fromNote() }
         }
         done()
     }

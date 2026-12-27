@@ -202,6 +202,7 @@ struct HomeTab: View {
             ZStack {
                 HUDBackground(wallpaper: true)
                 VStack(spacing: 0) {
+                    if !editing { WeekBanner().padding(.horizontal, 12).padding(.top, 4) }
                     topBar.padding(.horizontal, 16)
                     GeometryReader { area in
                         // Leiste und Seitenpunkte liegen über der Seite
