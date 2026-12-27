@@ -228,6 +228,11 @@ struct RoutesView: View {
         loading = false
     }
 
+    private func mark(_ symbol: String, _ text: String, _ spoken: String) -> some View {
+        HStack(spacing: 3) { Image(systemName: symbol); Text(text) }
+            .accessibilityElement(children: .ignore).accessibilityLabel(spoken + " " + text)
+    }
+
     private func row(_ r: SharedRoute) -> some View {
         Button { selected = r } label: {
             Panel {
@@ -239,9 +244,9 @@ struct RoutesView: View {
                     }
                     HStack(spacing: 10) {
                         if let a = r.away_km { Text(String(format: "%.1f km entfernt", locale: german, a)) }
-                        if let rt = r.rating { Text(String(format: "★ %.1f (%d)", locale: german, rt, r.ratings ?? 0)) }
-                        if let b = r.best_s { Text("🏆 \(durationText(b))") }
-                        if r.visibility == "friends" { Text("👥") }
+                        if let rt = r.rating { mark("star.fill", String(format: "%.1f (%d)", locale: german, rt, r.ratings ?? 0), "Bewertung") }
+                        if let b = r.best_s { mark("trophy.fill", durationText(b), "Bestzeit") }
+                        if r.visibility == "friends" { Image(systemName: "person.2.fill").accessibilityLabel("Nur für Freunde") }
                     }
                     .font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 }
@@ -290,7 +295,7 @@ struct RouteDetail: View {
                     HStack(spacing: 6) {
                         ForEach(1...5, id: \.self) { s in
                             Button { stars = s; Task { await cloud.rate(route.id, stars: s) } } label: {
-                                Text(s <= (stars ?? 0) ? "★" : "☆").font(.system(size: TextScale.f * 30)).foregroundColor(Palette.amber)
+                                Image(systemName: s <= (stars ?? 0) ? "star.fill" : "star").font(.system(size: TextScale.f * 24)).foregroundColor(Palette.amber).frame(minWidth: 40, minHeight: 44).accessibilityLabel("\(s) von 5 Sternen")
                             }
                         }
                         Spacer()

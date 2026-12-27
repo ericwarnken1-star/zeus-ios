@@ -496,7 +496,8 @@ struct MedsPanel: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 8) {
                         HStack {
-                            Text("💊 \(m.name)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
+                            IconChip(symbol: "pills.fill", color: Hue.of(Dest.medis.color, pal), size: 30)
+                            Text(m.name).font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                             if !m.dose.isEmpty { Text(m.dose).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                             Spacer()
                             Button("Ändern") { editing = m }.buttonStyle(HUDButtonStyle()).frame(width: 100)

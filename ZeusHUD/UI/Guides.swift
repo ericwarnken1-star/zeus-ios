@@ -26,6 +26,24 @@ struct Guide: Decodable, Identifiable {
         }
     }
 
+    /// Eigenes Zeichen und eigene Farbe je Anleitung, damit man sie in der Liste auf einen Blick findet
+    var look: (symbol: String, color: Color) {
+        switch id {
+        case "uhr": return ("applewatch", Dest.uhr.color)
+        case "koppeln": return ("moon.fill", Hue.sleep)
+        case "mitteilungen": return ("bell.fill", Hue.day)
+        case "gurt": return ("heart.fill", Hue.pulse)
+        case "waage": return ("scalemass.fill", Hue.weight)
+        case "health": return ("heart.text.square.fill", Hue.protein)
+        case "andere": return ("square.and.arrow.down.fill", Dest.backup.color)
+        case "strecken": return ("figure.run", Hue.distance)
+        case "essen": return ("fork.knife", Hue.food)
+        case "zucker": return ("drop.fill", Hue.breath)
+        case "zuckerdatei": return ("doc.text.fill", Hue.breath)
+        default: return (dest.symbol, dest.color)
+        }
+    }
+
     static let all: [Guide] = {
         guard let url = Bundle.main.url(forResource: "anleitungen", withExtension: "json"), let data = try? Data(contentsOf: url) else { return [] }
         return (try? JSONDecoder().decode([Guide].self, from: data)) ?? []
@@ -84,11 +102,12 @@ struct GuideCard: View {
 private struct GuideRow: View {
     let g: Guide
     @ObservedObject private var guides = Guides.shared
+    @Environment(\.palette) private var pal
     var body: some View {
         let on = guides.open == g.id
         VStack(alignment: .leading, spacing: 0) {
             FoldButton(open: on, action: { guides.open = on ? nil : g.id }) {
-                IconChip(symbol: "questionmark", color: g.dest.color, size: 32)
+                IconChip(symbol: g.look.symbol, color: Hue.of(g.look.color, pal), size: 32)
                 Text(g.titel).font(HUDFont.display(17)).foregroundColor(Palette.text)
             }
             .frame(minHeight: 54)
@@ -197,7 +216,7 @@ struct GuidesView: View {
                 VStack(alignment: .leading, spacing: 12) {
                     Text("Was möchtest du verbinden? Tippe es an. Du kommst auf die richtige Seite, und die Schritte sind dort schon offen.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
-                    ForEach(Guide.all) { g in AskCard(symbol: g.dest.symbol, color: g.dest.color, text: g.titel) { Guides.shared.show(g) } }
+                    ForEach(Guide.all) { g in AskCard(symbol: g.look.symbol, color: g.look.color, text: g.titel) { Guides.shared.show(g) } }
                     Button("Einführung noch einmal zeigen") { Intro.shared.open() }.buttonStyle(HUDButtonStyle()).padding(.top, 6)
                 }.padding(16).padding(.bottom, 40)
             }

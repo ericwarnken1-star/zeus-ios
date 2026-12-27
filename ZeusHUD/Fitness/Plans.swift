@@ -132,7 +132,7 @@ struct PlanCard: View {
                             Button("Erledigt") { plans.complete(n) }.buttonStyle(HUDButtonStyle())
                         }
                     } else {
-                        Text("Plan geschafft! 🏁 Such dir den nächsten aus.").font(HUDFont.body(15)).foregroundColor(Palette.green)
+                        Label("Plan geschafft! Such dir den nächsten aus.", systemImage: "flag.checkered").font(HUDFont.body(15)).foregroundColor(Palette.green)
                     }
                     Button("Plan wechseln") { showPicker = true }.buttonStyle(HUDButtonStyle())
                 } else {

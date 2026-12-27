@@ -254,10 +254,12 @@ struct FeedView: View {
                     if let h = p.avg_hr { stat("\(Int(h))", "Ø Puls") }
                 }
                 HStack(spacing: 10) {
-                    Button(p.my_kudos ? "👏 \(p.kudos)" : "👏 Kudos \(p.kudos > 0 ? "\(p.kudos)" : "")") {
-                        Task { await cloud.toggleKudos(p); await load() }
-                    }.buttonStyle(HUDButtonStyle(active: p.my_kudos))
-                    Button("💬 \(p.comments)") { open = p }.buttonStyle(HUDButtonStyle())
+                    Button { Task { await cloud.toggleKudos(p); await load() } } label: {
+                        Label(p.kudos > 0 ? "\(p.kudos)" : "Kudos", systemImage: p.my_kudos ? "hands.clap.fill" : "hands.clap")
+                    }
+                    .accessibilityLabel(p.my_kudos ? "Kudos zurücknehmen, \(p.kudos)" : "Kudos geben, \(p.kudos)")
+                    .buttonStyle(HUDButtonStyle(active: p.my_kudos))
+                    Button { open = p } label: { Label("\(p.comments)", systemImage: "bubble.left.fill") }.accessibilityLabel("Kommentare, \(p.comments)").buttonStyle(HUDButtonStyle())
                     if p.user_id == cloud.session?.userID {
                         AskButton(title: "Beitrag löschen?", text: "Deine Freunde sehen ihn dann nicht mehr. Dein Training bleibt gespeichert.", yes: "Löschen") {
                             Task { await cloud.deletePost(p); await load() }
@@ -359,7 +361,8 @@ struct ChallengesView: View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Text("🏆 \(c.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
+                    IconChip(symbol: "trophy.fill", color: Hue.of(Hue.level, pal), size: 30)
+                    Text(c.title).font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                     Spacer()
                     Text(c.running ? "Läuft" : (Date() < c.start ? "Startet bald" : "Beendet")).font(HUDFont.mono(10))
                         .foregroundColor(c.running ? Palette.green : Palette.dim)
