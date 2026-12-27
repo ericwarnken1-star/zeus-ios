@@ -28,6 +28,9 @@ jobs:
       - name: Angebote und Vorrat
         if: '!cancelled()'
         run: tests/angebote/pruefen.sh
+      - name: Entdecken
+        if: '!cancelled()'
+        run: tests/entdecken/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

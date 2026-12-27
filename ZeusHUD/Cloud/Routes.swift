@@ -154,16 +154,21 @@ extension Cloud {
 final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelegate {
     @Published var coord: CLLocationCoordinate2D?
     @Published var denied = false
+    @Published var failed = false
     private let lm = CLLocationManager()
     override init() { super.init(); lm.delegate = self; lm.desiredAccuracy = kCLLocationAccuracyHundredMeters }
     func request() {
+        failed = false
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         lm.requestLocation()
     }
+    /// Wie `request`, aber ohne den alten Standort noch einmal zu melden
+    func fresh() { coord = nil; request() }
     func locationManager(_ m: CLLocationManager, didUpdateLocations l: [CLLocation]) { coord = l.last?.coordinate }
-    func locationManager(_ m: CLLocationManager, didFailWithError e: Error) {}
+    func locationManager(_ m: CLLocationManager, didFailWithError e: Error) { if m.authorizationStatus != .notDetermined { failed = true } }
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         denied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
+        if denied { failed = true }
         if m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways { m.requestLocation() }
     }
 }

@@ -1,0 +1,18 @@
+name: Entdecken prüfen
+on:
+  push:
+    branches: [entdecken]
+permissions:
+  contents: read
+concurrency:
+  group: entdecken
+  cancel-in-progress: true
+jobs:
+  logik:   # ohne Mac: Schreibweise und Suche
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: tests/entdecken/pruefen.sh
+      - if: '!cancelled()'
+        run: python3 tests/umzug/schluessel.py

@@ -69,3 +69,11 @@ umzug-glas -screen umzug -zeus.design glas
 umzug-unten -screen umzug -zeus.design glas -scroll.y 900
 umzug-hell -screen umzug -zeus.design hell
 umzug-cyber-gross -screen umzug -zeus.design cyber -zeus.bigText YES
+entdecken-start -screen entdecken -entdecken.plz 80331 -zeus.design glas
+entdecken-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design glas
+entdecken-klettern -screen entdecken -entdecken.plz 80331 -entdecken.suche klettern -zeus.design glas
+entdecken-ideen -screen entdecken -entdecken.tab 1 -zeus.design glas
+entdecken-merkliste -screen entdecken -entdecken.tab 2 -zeus.design glas
+entdecken-ort -screen entdecken-ort -zeus.design glas
+entdecken-aerzte-hell -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design hell
+entdecken-merkliste-cyber -screen entdecken -entdecken.tab 2 -zeus.design cyber -zeus.bigText YES

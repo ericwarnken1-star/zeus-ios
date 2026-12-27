@@ -198,6 +198,8 @@ enum Screenshots {
         case "angebote-maerkte": NavigationStack { OffersView(choose: true) }.environment(\.pageTint, Dest.angebote.pageTint)
         case "angebote-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo(); Pantry.shared.demo() }
         case "vorrat": NavigationStack { PantryView() }.environment(\.pageTint, Dest.vorrat.pageTint).onAppear { MealPlans.shared.demo(); Pantry.shared.demo() }
+        case "entdecken": NavigationStack { DiscoverView() }.environment(\.pageTint, Dest.entdecken.pageTint).onAppear { Wishes.shared.demo() }
+        case "entdecken-ort": PlaceView(place: Place(name: "Physiotherapie Beispiel", kind: "Physiotherapie", street: "Beispielstraße 1", city: "Berlin", lat: 52.53, lon: 13.38, phone: "+49 30 1234567", web: "example.org", hours: "Mo–Fr 8–18 Uhr; Sa 9–12 Uhr")).environment(\.pageTint, Dest.entdecken.pageTint)
         case "vorrat-datum": PantryItemView(item: Pantry.suggest("Milch", "2 l", "kuehl"))
         #endif
         default: Text(s)

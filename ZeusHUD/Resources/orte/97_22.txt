@@ -1,0 +1,330 @@
+1	Zahnarztpraxis am Kloster Scheyern	Schyrenplatz 2a	Scheyern	14	4547		zahnarzt-am-kloster-scheyern.de/home
+0	Arzt für Allgemeinmedizin Höckmayr	Ludwigstraße 1b	Scheyern	24	4557			Mo, Do 8:00–12:00, 16:00–19:00; Di 8:00–12:00; Mi, Fr 8:00–13:00
+24	Physiotherapie Hermann Gürtner	Marienstraße 12	Scheyern	17	4570
+23	Dr. Kropp	Professor-Hegenauer-Straße 7	Inchenhofen	93	1132		inchenhofen.de/?id=433%2C58
+1	Dr. Hollisch			110	1158
+30	Neusiedl Brigitte Heilpraktikerin	Gartenstraße 8	Inchenhofen	129	1198
+56	Reitanlage Schwappacher	Reitberger Straße	Scheyern	93	4091		http://www.pferdefreunde-euernbach.de/reitanlage.html
+48	Sporthalle Peutenhausen	Schulstraße 18	Gachenbach	248	2315
+29	Reith			213	4897			Mo–Mi 15:00–19:00
+24,25	Gesundheitszentrum Wölz	Martin-Binder-Ring 3	Pfaffenhofen a.d. Ilm	222	4948	08441 804010	www.praxis-woelz.de
+4	Dr. med. Stephan Arenz und Dr. med. Tina Arenz	Martin-Binder-Ring 3	Pfaffenhofen a.d. Ilm	223	4949
+3	Dr. Hörner & Kollegen Frauenärzte MVZ GmbH	Martin-Binder-Ring 3	Pfaffenhofen a.d. Ilm	224	4950		www.dr-hoerner.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:30–13:00, 14:00–18:00; Do–Fr 8:00–13:00, 14:00–18:00
+0,7	Praxis für Allgemeinmedizin Dr. Christian Leitner			224	4957	08441 8811		Mo, Do 8:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–13:00; Fr 8:00–14:00
+0	Praxis Dr. Thiele	Niederscheyerer Straße 37	Pfaffenhofen a.d. Ilm	234	4967	08441 84232	www.dr-arvid-thiele.de	Mo–Fr 6:45–12:00, Mo–Mi 17:00–19:00
+28	Praxis für Psycho-Holistik			226	4969	08441 7849230		nach Vereinbarung
+22	Danuvius Klinik			185	4972	08441 4059 0	www.danuviusklinik.de/kliniken/pfaffenhofen/
+22	Ilmtalklinik			186	4987
+20	Med. Versorgungszentrum Kompetenzzentrum für Radiologie und Nuklearmedizin			186	4992	08441 4081 0
+56	Paulihof			309	1673		www.paulihof.eu
+33,36	Station 13			346	4643
+33,36	Station 9			342	4657
+33,36	Station 14			341	4658
+33,36	Station 8			329	4683
+33,36	Station 14			329	4684
+33,36	Station 7			320	4701
+33,36	Station 6			316	4717
+33,36	Station 16			316	4718
+33,36	Station 17			313	4728
+33,36	Station 5			319	4758
+33,36	Station 18			320	4777
+33,36	Station 4			321	4779
+33,36	Station 3			318	4798
+33,36	Station 2			310	4818
+33,36	Station 1			309	4828
+55	WOD DIscGolf Parcours Pfaffenhofen			347	4841
+30	Heilpraktikerin Christiane Buchberger			298	4893	08441 8792760
+10	Internistisches MVZ Pfaffenhofen			304	4995	08441 81066	www.internistenpfaffenhofen.de	Mo–Do 8:30–13:00, 14:30–17:00; Fr 8:30–13:00
+33,36	Station 11			369	4590
+33,36	Station 10			359	4609
+33,36	Station 12			359	4610
+28	Andrea Preschl-Mießl	Öder Weg 1	Schrobenhausen	468	1749
+24	Sven Wieprich Physiotherapie	Augsburger Straße 34		516	2656	082529157810
+56	Fuchsberg Ranch	Alte Straße 20	Schrobenhausen	490	2846		http://www.fuchsbergranch.de
+28	Psychotherapeutische Praxis Dr. med. Karl-Heinz Roth	Herzoganger 3a	Schrobenhausen	607	2612
+23	Dr. Kott	Bräuhiasengasse 3	Schrobenhausen	621	2639
+24	Corpus Physiotherapie	Lenbachstraße 24	Schrobenhausen	619	2643	08252 909595	www.corpus-physio-sob.de	Mo–Fr nach Vereinbarung
+23	Dr. Bauer			611	2643
+3	Ihre Frauenärztinnen	Regensburger Straße 4	Schrobenhausen	636	2644	08252 7890
+24	Körperwelten Schrobenhausen	Regensburger Straße 4	Schrobenhausen	637	2645
+6	Augenzentrum - OP Schrobenhausen			616	2650	08252 8811510	suedblick.de/standorte/augenzentrum-schrobenhausen/	Mo, Di 8:00–13:00; Mi, Do 8:00–12:00, 14:00–17:00; Fr, Sa, So, Feiertag zu
+23	Dr. Zeitner	Fraunhoferstraße 2	Schrobenhausen	643	2678	08252 1436	www.dr-zeitner.de/dr-zeitner/sprechzeiten.html	Mo 10:00–12:00, 16:00–20:00; Di 10:00–12:00; Mi 10:00–12:00, 16:00–19:00; Do 10:00–12:00; Fr 10:00–12:00, 16:00–18:00
+40	Hallenbad Schrobenhausen	Georg-Leinfelder-Straße 19	Schrobenhausen	572	2694
+40	Städtisches Freibad an der Schleifmühle			612	2710		www.schrobenhausen.de/index.php?id=283,52	9:00–20:00
+24,25	Thomas Sandmeier Physiotherapeut	Georg-Alber-Straße 17	Schrobenhausen	672	2616	08252 8827188	www.kg-sob.de	Mo–Mi 8:00–20:00; Do 8:00–17:00; Fr 8:00–18:00; Feiertag zu
+0	Medizin im Multipark			678	2622	08252 89980	mim-sob.de	Mo–Fr 7:30–18:00; Sa, So, Feiertag zu
+22	Kreiskrankenhaus Schrobenhausen	Högenauer Weg 5	Schrobenhausen	725	2637	08252 940	www.kkh-sob.de
+20	MVZ Kompetenzzentrum für Radiologie und Nuklearmedizin boos-moog GmbH	Högenauer Weg 5	Schrobenhausen	726	2646	08252 88050 0	www.boos-moog.de/standorte/radiologie-schrobenhausen/	Mo–Do 8:00–18:00; Fr 8:00–16:00; Feiertag zu
+33	Clever fit	Rudolf-Diesel-Straße 5	Schrobenhausen	666	2908		www.clever-fit.com/fitness-studios/clever-fit-schrobenhausen/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+28	Psychologische Praxis Dr. Eichner	Dr.-Franz-Hefele-Straße 29	Pöttmes	840	814	08253 548 90 62	www.dr-mepp.de/index.html
+10,18	Praxis für Innere Medizin und Rheumatologie			839	885			Mo 8:00–11:30, 13:30–18:00; Di, Do 8:00–11:30, 13:30–17:00; Mi nach Vereinbarung; Fr 8:00–11:30, 13:00–16:00
+10	Dr. Eva-Maria Weiske			840	885	08253 1616		Mo–Fr 8:00–12:00, Mo, Mi 15:00–18:00, Do 14:00–16:00; Feiertag zu
+23	Ärztehaus	Bürgermeister-Rohrmüller-Straße 2-4	Pöttmes	840	887
+0	Dr. Rita Mallison			840	888	08253 292		Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+24,25	Physiotherapie Huber	Neuburger Straße 1	Pöttmes	849	888		www.physio-huber.de
+20	Dr.med. Ursula Tscherne			825	891	08253 1210
+30	Praxis für Naturheilkunde	Erdweg 6	Pöttmes	829	895	08253 5249949	www.naturheilkunde-pasaric.de
+1	Hollisch und Partner	Sparkassenstraße 1	Pöttmes	837	913	08253 9959495	www.zahnarztpraxis-hollisch.de	Mo–Di 8:00–13:00, 15:00–20:00; Mi 8:00–13:00, 15:00–19:00; Do 8:00–13:00, 14:00–18:00; Fr 8:30–13:00
+23	Dr. Riemensperger	Marktstraße 3	Pöttmes	831	914
+24	ZiTT Pöttmes			823	921		zitt-poettmes.de
+0	Dr. med. Josef Baur			825	921		www.allgemeinarzt-poettmes-schrobenhausen.de
+33	Positive Fitness	Schrobenhausener Straße 54	Pöttmes	822	1020	08253 9978820		Mo–Fr 8:00–22:00; Sa, So, Feiertag 9:00–15:00
+56	PferdePark Pöttmes			884	872		www.pferdepark-poettmes.net
+30	Heilpraktikerin Brigitte Tyroller	Rosenstraße 5	Pöttmes	852	945
+1	Zahnarztpraxis Dr. Rodecki	Unterfeldstraße 25	Pöttmes	853	999	08253 7011	www.zahnarzt-rodecki.de	Mo 8:00–12:00, 14:00–18:00; Di, Fr 8:00–12:00; Mi, Do 8:00–12:00, 15:00–19:00
+0	Gemeinschaftspraxis Allgemeinmedizin	Marktplatz 6	Hohenwart	933	3814	08443 777
+11,10	Kardiologie und Innere Medizin	Marktplatz 17	Hohenwart	936	3825
+33	fit+ Hohenwart	Marktplatz 17	Hohenwart	935	3826
+0,10	Hausartztliche Gemeinschaftspraxis	Pfaffenhofener Straße 16B	Hohenwart	916	3829	08443 916160	www.gemeinschaftspraxis-hohenwart.com
+7	HNO Privatpraxis Dr. med. Galina Godin	Bachwiesenweg 4a	Schrobenhausen	1067	2611		www.hno-godin-sob.de
+34,33	Grünes Yogahaus			1094	2812
+33	Activ One	Neuburger Straße 16	Ehekirchen	1376	1051		www.activ-one.net	Mo–So 6:00–23:00
+0	Dr. med. Eugenia Gutiu	Neuburger Straße 12	Ehekirchen	1382	1053			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+0	Dr. med. Anton Wohlfart	Am Kaltenbrunnen 10	Ehekirchen	1395	1113			Mo–Fr 9:00–12:00, Mo 16:00–18:00, Do 16:00–18:00
+1	Müller & Cariaga	Xaveristraße 9a	Reichertshofen	1603	4662	08453 2877	www.zahnarzt-reichertshofen.de	Mo, Do 8:00–12:00, 13:00–18:00; Di, Fr 8:00–13:00; Mi 9:00–13:00, 14:00–20:00
+0	Hausärztliche Gemeinschaftspraxis	Herzog-Heinrich-Platz 4	Reichertshofen	1598	4673
+1	Dr. Franz Müller	Hauptstraße 114	Karlskron	1744	4224	08453 8555		Mo–Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–14:30
+23	Gem.-Praxis Baar-Ebenhausen, Dr. Stephanie Georg, Elke Maier	Brückenstraße 13a	Baar-Ebenhausen	1810	4687	08453 4369636	www.hausaerzte-be.de	Mo–Do 8:00–12:00, 14:30–17:30; Fr 8:00–12:00
+1	Zahnarztpraxis Dr. Manuela Schiller	Marktplatz 5	Burgheim	2006	165
+56	Reitstall am Anger			2039	4953
+1	Peter Fechner	Wallmeisterstraße 4	Ingolstadt	2126	4038	08450 901190		Mo–Do 8:00–12:30, 14:00–18:00; Mi 8:00–12:30; Fr 8:00–14:00
+0	Dr. med Nikolaus Kleßinger	Wallmeisterstraße 2	Ingolstadt	2127	4042	08450 555		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+23	Martina Hoffmann	Seehofer Straße 1		2135	4081	08450928870	www.hausarztpraxis-ingolstadt.de	Fr 8:00–12:00; Mi 7:30–12:00; Mo–Di, Do 15:00–17:00
+1	Zahnarztpraxis Dr. Tratz & Kollegen	Mitterstraße 16	Manching	2143	4768			Mo–Fr 8:00–18:00
+0	Praxis Dr. Walter	Paul-Winter-Straße 18	Neuburg an der Donau	2239	1949
+23	Dr. Altenbuchner	Am Eichet 1	Neuburg an der Donau	2189	2238
+55	Zieglers Golfplatz	Matthias-Bauer-Straße 108	Neuburg an der Donau	2216	2316	08431 5387844	http://www.zieglers-golfplatz.de/
+0	Arztpraxis Friedrich Höche	Am Wasserwerk 1	Weichering	2188	3141			Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–20:00; Fr 8:00–12:00; nach Vereinbarung
+42,48	SV Zuchering e.V.			2156	4115
+20	MVZ Kompetenzzentrum für Radiologie und Nuklearmedizin boos-moog GmbH	Grasweg 7	Manching	2159	4709	08441 408 10	www.boos-moog.de/standorte/radiologie-manching/	Mo–Do 8:00–16:00; Fr 8:00–15:00; Feiertag zu
+8	OCG Manching	Grasweg 7	Manching	2159	4713	08459333660	orthopaedie-manching.de	Mo–Do 7:30–19:00; Fr 7:30–16:00
+39	Turnhalle Donaufeld			2191	4746
+33	gym hub			2169	4858
+33,36				2165	4907
+20	Diagnosticum Bayern Mitte			2173	4926		www.diagnosticum-ingolstadt.de
+0,24	Hausärztliche Gemeinschaftspraxis Manching	Ingolstädter Straße 6A	Manching	2173	4926			Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00
+1				2170	4930
+40	Waldbad			2270	1105
+22	Kliniken St. Elisabeth	Müller-Gnadenegg-Weg 4	Neuburg a. d. Donau	2310	1746
+23	Ärztehaus I	Bahnhofstraße 103 b	Neuburg an der Donau	2314	1749
+23	Ärztehaus 2	Müller-Gnadenegg-Weg 4a	Neuburg an der Donau	2306	1751
+39	Städtische Turnhalle	Fünfzehnerstraße 18	Neuburg an der Donau	2338	1758
+22	Geriatrisches Rehazentrum Neuburg	Bahnhofstraße B 107	Neuburg an der Donau	2301	1765
+23	MVZ Dr. Klimek			2293	1814
+16	Psychiatrische Institutsambulanz Neuburg - Danuviusklinik	Neuhofstraße 232		2341	1847	08431907050	www.danuviusklinik.de/kliniken/neuburg/pia/	Mo, Do 8:00–12:00, 13:00–17:00; Mi 8:00–12:00, 13:00–16:00; Fr 8:00–13:00; Di 8:00–12:00, 14:00–17:00
+23	Gemeinschaftspraxis Hildebrandt Gumbrecht			2341	1847
+33	Clever fit	Längenmühlweg 28	Neuburg an der Donau	2259	1935
+55	Wittelsbacher Golfclub Rohrenfeld - Neuburg e.V.	Rohrenfeld 102		2251	2636	08431 90 859 0	www.wbgc.de
+33	fitnexx	Unterlettenweg 1	Ingolstadt	2288	4456	084195192524	www.fitnexx.eu/studios/studio-ingolstadt/	Mo–Fr 7:00–23:00; Sa–So 8:00–20:00
+40,46,41	Brandl Freibad	Unterer Brandl B 30 1/2	Neuburg an der Donau	2378	1662		stadtwerke-neuburg.de/freibad/	Mo–So 10:00–19:00
+1	Zahnarztpraxis Ego	Frauenplatz B 1	Neuburg a. d. Donau	2358	1757		www.zahnarztpraxis-ego.de
+1	Dr. Burak	Ingolstädter Straße 22	Neuburg a. d. Donau	2423	1827	08431646965	zahnarzt-neuburgdonau.de
+23	Dr. med. Mattias Fischer-Stabauer	Schrannenplatz C209	Neuburg an der Donau	2367	1838
+0	Hausarztpraxis Dr. Ludwig	Spitalplatz 155	Neuburg an der Donau	2361	1843	08431 2758	hausarztpraxis-ludwig.de
+33,36				2396	1875
+0	Dr.med.univ. Michaela Kraus, Fachärztin für Algemeinmedizin, Hausarztpraxis	Berliner Straße 18	Ingolstadt	2404	4098			Mo, Mi, Do 8:00–13:00; Fr 8:00–12:00; Di 8:00–12:00, 15:00–17:00
+0	Hausarztzentrum Ingolstadt	Berliner Straße 7b	Ingolstadt	2404	4123	0841 77596	www.hausarztzentrum-ingolstadt.de	Mo, Di 8:00–12:30, 14:00–16:30; Mi, Fr 8:00–13:00; Do 8:00–12:30, 15:30–18:30
+0	Dr.med. Robina Mick	Berliner Straße 7a	Ingolstadt	2405	4124	0841 78211		Mo–Do 8:30–12:30, Mo 16:00–19:00, Do 16:00–18:00, Fr 8:00–13:00
+1	Zahnärzte am Pulverl	Am Pulverl 18	Ingolstadt	2435	4306	0841 74077	zahnarzt-am-pulverl.de	Mo–Do 8:00–20:00; Fr 9:00–15:00
+23	Ortholetics	Am Pulverl 1	Ingolstadt	2442	4330			Mo–Mi 8:00–21:00; Do 8:00–18:00; Fr 8:00–14:00
+1	MKG Praxis Ingolstadt Dres. Camerer & Dr. Dr. Friedrich	Münchener Straße 97a		2429	4336	0841 95679000	www.mkg-praxis-ingolstadt.de	Mo–Fr 8:00–17:00
+23	Dr. Koch			2431	4343			Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–18:30; Feiertag zu
+1	Zahnarztpraxis Dr. Göller	Münchener Straße 115	Ingolstadt	2416	4351	0841 975100	http://www.dr-goeller.de	Mo–Fr 8:00–13:00, Mo 14:00–19:00, Di, Do 14:00–18:00
+23	Wiercinski & Avdicausevic			2391	4352			Mo–Fr 9:00–12:00, 14:00–18:00; Feiertag zu
+23	kbo-Heckscher-Klinikum	Münchener Straße 135		2393	4354		kbo-heckscher-klinikum.de/standorte/ingolstadt
+17	Dr. Cornelia Basista (Urologische Praxis)	Münchener Straße 155	Ingolstadt	2372	4375	0841 885515 0	www.urologie-basista.de
+5	Dr. Dorothea Haberer			2375	4382
+3	Dr. med. Beate Gackowski-Weimann			2374	4382
+33	Princess Fitness			2373	4382
+23	Dr. Mack-Müller	Canisiusstraße 1	Ingolstadt	2412	4455	0841 940293		Mo 8:00–11:30, 15:30–18:00; Di 8:00–11:30; Mi 8:00–11:30; Do 8:00–11:30, 15:00–18:00; Fr 8:00–14:00
+1				2437	4459
+53	Kegelverein Stepperg	Hatzenhofener Straße 38	Rennertshofen	2495	638		kegelverein-stepperg.de
+39	Stockschützenhalle der SpVgg Joshofen Bergheim	Nußschütt 4	Neuburg a. d. Donau	2459	2245
+33,36				2455	3436
+23	Dr. med. Andrea Theis-Menzel			2539	3480		www.praxis-theis-menzel.de	Mo 8:00 - 12:00, 15:00 - 18:00; Di 8:00 - 12:00; Mi 8:00 - 12:00, 14:00–16:00; Do 8:00 - 12:00, 15:00 - 18:00; Fr nach Vereinbarung
+42	Tennishalle			2522	4007
+54	Minigolf			2512	4008
+39	Sportzentrum Süd-West			2460	4230
+1	Wittmann			2515	4292
+1,2	Dental Studio Meniten Fechner und Josef Böhm GbR	Eigenheimstraße 14	Ingolstadt	2497	4293	0841 34474		Mo–Di 8:00–17:00, Mi 8:00–12:00, Do 8:00–17:00, Fr 8:00–12:00
+23	Dr. Bauer	Apianstraße 14	Ingolstadt	2521	4295			Mo, Mi–Fr 9:00–12:00; Di 17:00–20:00; Feiertag zu
+23	Dr. Christian Weber	Weningstraße 2	Ingolstadt	2546	4320	0841 9319970	www.drweber-in.de	Mo, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 17:00–19:00; Mi, Fr 8:00–12:00
+33	Bodystreet	Münchener Straße 47	Ingolstadt	2492	4331	0841 99389990	http://www.bodystreet.com/
+1	Wanninger			2490	4332
+6	Augenzentrum auf der Insel	Asamstraße 29	Ingolstadt	2536	4398	0841 66644	www.augeninsel.de	Mo–Fr 8:00–12:30, 13:30–17:00
+1	Medi Dent im Turm	Kothauer Straße 48	Ingolstadt	2522	4421	084162640	www.zahnarztingolstadt.de	Mo 7:00–20:00; Di 12:00–14:00; Mi–Fr 7:00–20:00; Sa, So, Feiertag zu
+36				2520	4491
+69	Bennis Playland	Eriagstraße 58	Ingolstadt	2460	4803	0841 13803660	www.bennis-playland.de	Mi–Fr 15:00–18:30; Sa, So, Feiertag 10:00–18:30
+23	Hausartzzentrum Ingolstadt Praxis Gerolfing			2554	3482			Mo 8:00 - 12:00, 16:00 - 18:00, Di 8:00 - 12:00, 16:00 - 18:00, Mi 8:00 - 12:00, Do 8:00 - 12:00, 16:00 - 18:00, Fr 8:00 - 12:00
+55	Golfclub Ingolstadt			2638	3686
+1				2645	3863
+23	Dr. Roland Zippelius	Gerolfinger Straße 115	Ingolstadt	2643	3950			Mo, Di, Do 8:00–11:30, 16:00–18:00; Mi, Fr 8:00–11:30
+40	Freibad Ingolstadt			2628	4167			Mi, Fr–Mo, Feiertag 8:00–20:00; Di, Do 6:30–20:00
+40	Wasserpilz			2620	4171
+34,33	Bright Yoga	Griesmühlstraße 2	Ingolstadt	2632	4206		www.brightyoga.de
+1	Kieferzentrum Gonnermann Dr. Dr. Achim Gonnermann und Dr. Heike Gonnermann			2637	4207	0841 1691	http://www.kieferzentrum-gonnermann.de/	Mo–Do 8:00–17:00; Fr 8:00–16:00
+23	AidA - Ambulanzzentrum in der Altstadt	Schulstraße 26		2644	4214	08413708550	www.danuviusklinik.de/mvz-aida-gmbh/	Mo, Do 8:00–12:00, 13:00–16:30; Di–Mi 8:00–12:00, 13:00–14:30; Fr 8:00–13:00
+1	Dr. Ulrich Berger MSc, Zahnarztpraxis			2641	4216	084132005
+75	ADTV Tanzschule Fischer	Kanalstraße 1a	Ingolstadt	2628	4223		http://www.tanzschule-fischer.de/ueber-tanzschule-fischer.htm	Mo–Sa 16:30–19:00; Aug zu
+34,33	Try2Fly	Schäffbräustraße 9	Ingolstadt	2623	4230		www.traudipich.de
+1,2	Dr. Anna Schroen			2647	4233		www.kfo-schroen.de
+22	Danuvius Klinik	Preysingstraße 3-5	Ingolstadt	2600	4237	0841 9339 0	http://www.danuvius-ingolstadt.de
+1	Zahnarztpraxis Dr.med.dent. Andrii Melnychenko	Ludwigstraße 5		2645	4249	0841 99397230	ingolstadt-dentalpraxis.de	Mo–Di, Do 8:30–12:00, 14:00–18:00; Mi 12:00–17:00; Fr 8:30–12:30
+5	Praxis Dr. Zeller & Dr. Tuttner - Hautärztinnen	Ludwigstraße 9		2644	4253	0841 32377		Mo–Di, Do 8:30–12:30, 15:00–18:00; Mi, Fr 8:30–12:00
+1	Dr. Drehmann	Rathausplatz 11	Ingolstadt	2622	4257	0841 34428
+1	Zahnärztin im Zehenthof	Pfarrgasse 6	Ingolstadt	2637	4259	0841 9313931	zahnersatz-ingolstadt.de	Mo–Fr 8:30–12:30; Di, Do 14:30–20:00; Mo 14:30–18:00
+11,10	Dr. med. Kehrwald			2637	4259		www.dr-kehrwald.de	Mo–Fr 8:00–12:00; Mo–Di, Do 14:00–17:00
+23	Praxisgemeinschaft Gutmann Wittmann	Pfarrgasse 6	Ingolstadt	2637	4259
+2	Kieferorthopädie - Schwerbrock			2647	4292
+33,36				2568	4364
+33	wasserKRAFT Fitness	Südliche Ringstraße 63		2627	4379	0841 3791141	wasserkraftfitness.de	Mo, Mi, Fr 8:00–22:00; Sa–So 9:00–19:00; Di, Do 6:00–22:00
+23	Dr. Ingeborg Spreng	Asamstraße 2	Ingolstadt	2565	4381
+40	Donautherme	Südliche Ringstraße 63	Ingolstadt	2623	4384	0841 37911 0	www.donautherme.de	Mo–So, Feiertag 10:00–22:00
+33	SPORTSELITE Klaus Reichel	Asamstraße 10A	Ingolstadt	2553	4392	0841 88658677	sportselite.de
+1	Dr. Evelyn Diensthuber	Schwäblstraße 30	Ingolstadt	2564	4396	0841 69666	www.dr-diensthuber.de
+15	Dr. med. Armin Stangl	Erni-Singerl-Straße 2a	Ingolstadt	2582	4413		www.neurochirurgie-stangl.de	nur mit Termin
+0	Allgemeinmedizin am DonauUfer	Peisserstraße	Ingolstadt	2628	4442	0841 67070	allgemeinmedizin-donauufer.de	Mo 7:30–12:00, 14:30–18:30; Di, Do 7:30–12:00, 14:00–17:30; Mi, Fr 7:30–12:30; Sa, So, Feiertag zu
+0	SanVersZ Ingolstadt			2552	4513
+33,36				2557	4809
+23	Strahlentherapie Ingolstadt	Levelingstraße 23	Ingolstadt	2712	3764		www.strahlentherapie-sued.de/index.php?pg=ingolstadt/ingolstadt.php
+22	Klinikum Ingolstadt	Krumenauerstraße 25	Ingolstadt	2698	3764	0841 8800	www.klinikum-ingolstadt.de
+22	Diagnosticum Ingolstadt	Levelingstraße 21	Ingolstadt	2713	3772		www.diagnosticum-ingolstadt.de
+11	Kardiologische Gemeinschaftspraxis Dr. Dietl, Dr. Fahn, Dr. Hellwig, Dr. Senner	Levelingstraße 102	Ingolstadt	2719	3783	0841 49028 0	http://www.kardio-in.de	Mo–Do 7:00–18:00; Fr 7:00–15:00
+1	Dr. med. dent. Christian Merk	Levelingstraße 102		2719	3784
+23	Geriatrie-und Rehazentrum Ingolstadt	Krumenauerstraße 21	Ingolstadt	2687	3787		www.klinikum-ingolstadt.de/zentren/geriatriezentrum/
+22	Passauer Wolf City-Reha Ingolstadt	Krumenauerstraße 38	Ingolstadt	2701	3817
+4	Dr. Gruber-Müller	Krumenauerstraße 42		2701	3819
+33	Kieser Training	Levelingstraße 40	Ingolstadt	2717	3841			Mo–Fr 7:30–21:30; Sa, So, Feiertag 9:00–18:00
+33	McFit	Friedrichshofener Straße 1	Ingolstadt	2729	3848		www.mcfit.com/studio/ingolstadt	Immer offen
+5	Hautärzte am Westpark			2734	3867
+33	Fitness First	Am Westpark 3	Ingolstadt	2741	3867		www.fitnessfirst.de/clubs/ingolstadt	Mo–So 6:00–21:00
+17	Dr. med. Peter Schmauß			2731	3870	0841 33553
+19	die neurochirurgen | Mark Peczkowski	Am Westpark 1	Ingolstadt	2734	3870	0841 981570	www.die-neurochirurgen.de	Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00 Nach Vereinbarung; Feiertag zu
+61,53	Cosmos Bowling Arena			2729	3957	0841 83670	www.cosmos-bowling-arena.de	Di–Do 15:00–22:00, Fr 15:00–24:00, Sa 14:00–24:00, So 14:00–22:00
+5	Hautarztzentrum Ingolstadt	Schlüterstraße 3a	Ingolstadt	2697	3977			Mo–Fr 7:30–19:00; Feiertag zu
+23	Blaues Ärztehaus	Schlüterstraße 3	Ingolstadt	2698	3980
+21				2680	4002
+33	Clever fit	Neuburger Straße 65	Ingolstadt	2687	4011		www.clever-fit.com/fitness-studios/clever-fit-ingolstadt/	Mo–Fr 6:00–24:00; Sa, So, Feiertag 9:00–21:00
+1	Dr. Kolles & Kollegen	Richard-Strauss-Straße 30	Ingolstadt	2725	4061	0841 43616	zahnaerzte-dr-kolles.de	Sa nach Vereinbarung, Mo–Mi 8:30–18:30, Do 8:30–19:30, Fr 8:30–16:00; Feiertag zu
+1	Dr. med. dent. Wolfgang Rauh	Gaimersheimer Straße 36	Ingolstadt	2739	4108
+23	Egon Höniges			2748	4160			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+55	Discgolf im Glacis Ingolstadt			2700	4181
+14	Gemeinschaftspraxis Gesmann Hainzinger Sieh	Nördliche Ringstraße 19	Ingolstadt	2725	4208	0841 931 933 0	www.diabetologie-ingolstadt.de	Mo 8:00–13:00, 15:00–18:00; Di 8:00–13:00, 15:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 15:00–18:00; Mi 8:00–13:00
+1	Dr. Reisig			2668	4215
+34,33	LaPilates	Harderstraße 20	Ingolstadt	2668	4227	017665204398	www.lapilates.de	Mo–So, Feiertag 12:00–17:00
+1	Dr. Fuchs			2676	4230
+3	Dr. Müller und Dr. Lang			2663	4232
+81	bytewerk	Proviantstraße 12a	Ingolstadt	2667	4259	0841 33072	www.bytewerk.org	Sa, Fr 19:00–4:00; Mi 19:00–23:00; Feiertag zu
+1	Dr. Rafiy	Holzmarkt 3		2656	4267
+1	Dr. Michael Maaß	Esplanade 13	Ingolstadt	2681	4300
+8	Dr. K.-H. Mayer, Orthopäde			2665	4390			Mo–Fr 7:30–13:00, Mo, Di 14:00–17:00
+4	Kinderärzte: Dr. med. Oliver Kolonko, Dr. Duschanka Goerlich, Dr. med. Norbert Knieß			2667	4393			Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–17:30
+3	Frauenärztin Tanja Ortner	Goethestraße 25	Ingolstadt	2721	4394
+33,36				2655	4488
+0	Claudia Haselbeck			2696	4704	0841 37444	praxis-dr-haselbeck.de
+1	Brüch Manfred & Dr. Birgit Herbst	Am Mailinger Moos 7	Ingolstadt	2726	4891		www.bruech-herbst.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+1	Dr. Liebscher	Ottostraße 7	Gaimersheim	2819	3796	0845830480	www.zahnarzt-liebscher.de
+1	Dres. Liebel & Suntov			2753	3841			Mo–Do 8:00–19:00; Fr 8:00–14:00; Sa, So zu
+48,33,34	LifePark Max (Westpark)	Am Westpark 6	Ingolstadt	2754	3903	084181333	lifepark-max.de	Mo–Fr 6:00–23:00; Sa 6:00–21:00; Feiertag, So 8:00–21:00
+0	Praxis Ingolstadt Nord	Gaimersheimer Straße 53	Ingolstadt	2771	4058		praxis-ingolstadt-nord.de
+1	Kroggel Wolfgang			2772	4065
+1	Hans Georg Kroß	Pfitznerstraße 19	Ingolstadt	2789	4097
+23	Gesundheitszentrum Süd			2843	4130	0841 32466
+33	Fitness & Wellness IN Company GmbH & Co. KG	Senefelderstraße 6	Ingolstadt	2810	4158		www.fitness-wellness-company.de
+0	Audi AG - Sanitätsstelle Süd-Ost			2818	4183	0841 91813
+33	INJOY	Theodor-Heuss-Straße 42	Ingolstadt	2789	4403
+33	Körperformen	Theodor-Heuss-Straße 35	Ingolstadt	2793	4406	0841 12814119	http://www.körperformen.com/	Mo–Fr 10:00–19:00; Sa 8:00–12:00
+23	Dr. med. Jedamzik, Dr. med. Barani, Dr. med. Sirma Tapli	Oberer Grasweg 45	Ingolstadt	2782	4414		www.hausaerzte-in.de
+23	Regionales Praxisnetz GOIN			2779	4415
+33,36				2846	4422
+0	Dr. med. Natalie Safarli	Uhlandstraße 18	Ingolstadt	2755	4434	08415 6190	http://www.praxis-Safarli.de	Mo, Mi–Fr 7:30–12:00, Mo, Di, Do 14:00–17:00, Di 7:00–12:00
+69	Jump Town Trampolinpark Ingolstadt	Marie-Curie-Straße 14	Ingolstadt	2834	4742	0841 93893180	www.jumptowningolstadt.de	Di–Fr 14:30–19:00; Sa–So, Feiertag 9:30–19:00
+56	Reitschule Gabel		Gaimersheim	2889	3396		www.reitschule-gabel.de
+33	CrossFit IN Town			2876	3425		http://www.crossfit-intown.de/
+23	Sanitätszentrale A50			2867	4086	0841 32213		Immer offen
+23	Sanitätsstelle Nord N50			2900	4212	0841 33666
+23	Gesundheitszentrum Nord N50			2901	4213	0841 44231
+56	Reiterhof Badermühle	Desching 8	Kösching	2936	4946
+39	Mehrzweckhalle			3030	2954
+42	Sander Hallentennis			3030	3585
+40	Aquamarin	Martin-Ludwig-Straße 15	Gaimersheim	3046	3623
+40	Nichtschwimmerbecken			3041	3626
+40	Sprungbecken			3039	3626
+40	Freibad Gaimersheim	Martin-Ludwig-Straße 15	Gaimersheim	3042	3628
+1	Dr. Hartung	Gartenstraße 9	Gaimersheim	3034	3707	08458 5312	www.zahnmedizin-gaimersheim.de
+56	Reiterhof Oberhaunstadt			2962	4381
+23	Praxis Dr. Schiele			3074	3688
+6	Dr. med. Anette Müller-Leimbach	Obere Marktstraße 15	Gaimersheim	3095	3694			Mo–Fr 8:00–11:30, Mo, Do 14:00–17:30; Mi zu
+0	Allgemeinarzt Dr. Aharinejad			3088	3694
+56	Reitanlage Adi Wagner			3057	3785
+1	Dr. med. dent. Christine Wöhler	Kipfenberger Straße 118	Ingolstadt	3051	4052	0841 9930450
+36	Trimm-Dich-Pfad Lenting			3107	4493
+1	Dr. med. dent. Hans-Joachim Klug	Auto-Union-Ring 1	Lenting	3118	4529			Mo–Fr 8:30–12:00, 14:30–18:00; Mi 8:30–12:00
+1	Dr. med. dent. Martina Klug	Auto-Union-Ring 1	Lenting	3118	4529
+23	Dr. Dikdur			3090	4579
+23	Dr. Wolfgang Hüttner			3090	4580
+34,33	Yogawerkstatt22	Ruppertswies 22	Kösching	3117	4821	01520 7887300	www.yogawerkstatt22.de
+23	Thiermann			3180	809
+23	Praxis Dr. Boehm			3223	4144
+23	Ärzte am Adlmannsberg	Ziegelberg 2		3160	4151		www.aerzte-wettstetten.de	Mo, Di, Do 8:00–18:00; Mi 8:00–17:00; Fr 8:00–15:00
+1		Kanalstraße 5	Wettstetten	3238	4159	08417 907 99
+0	Liane Kühle-Chemsi	Friedhofstraße 18	Hepberg	3229	4563			Mo, Do 8:00–12:00, 15:00–18:00; Di 7:00–12:00; Mi 8:00–13:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+39	Turnhalle			3236	4626
+1	Zahnarztpraxis Adrian Gebhardt			3239	4631
+56	Reiterhof Echenzell	Böhmfelder Straße 8	Wettstetten	3449	3934		www.reiterhof-echenzell.net	Di 9:00–10:30, 16:00–18:30; Mi–Fr 14:00–16:30, 18:00–19:30; Sa 9:00–12:00
+1	Praxis für Zahnmedizin	Edelweißstraße	Stammham	3519	4570
+1	Zahnarztpraxis Dr. Korn	Schulstraße 1	Stammham	3584	4540
+23	Praxis Dres. med Schönbauer			3553	4553
+23	Dr. Spiegel			3731	734	08422 01477
+1	Dr. Schamberger	Brückenstraße 13	Dollnstein	3736	750	08422 246
+56	Ponyerlebnishof Altmühltal	Schulstraße 17	Breitenfurt	3741	1023	017672349342	www.dollnstein.de/freizeit/a-z/ponyerlebnishof_altmuehltal-40327/
+33,36				3836	2018
+33	Positiv Eichstätt			3798	2080			Mo–Fr 8:30–22:00; Sa 13:00–20:00; So 10:00–18:00
+0	Schurer-Hudde	Sollnau 32	Eichstätt	3773	2124	08421 934 734
+19	Hudde	Sollnau 32	Eichstätt	3774	2124	08421 934 734
+23	Gesundheitszentrum Eichstätt			3777	2124
+8	Grunert	Sollnau 32		3778	2125	08421 909 988	http://www.dr-grunert-eichstaett.de/	Mo 9:00–12:00, 14:00–18:00; Di 9:00–12:00; Mi 10:30–12:00, 14:00–18:00; Do 9:00–12:00, 14:30–19:00; Fr 9:00–12:00; Feiertag zu
+10	Englmeier	Sollnau 32	Eichstätt	3775	2125	08421 934 740	www.lungenarzt-bayern.com	Mo, Di, Do 8:00–12:00, 14:30–17:30; Mi, Fr 8:00–12:00; Feiertag zu
+8,19	Zwingenberg	Sollnau 32		3777	2126	08421 900 680	www.dr-zwingenberg.de	Mo 8:30–12:30, 14:30–18:00; Di 9:00–11:00; Do 8:30–12:30, 14:30–17:00; Fr 8:00–12:30; Feiertag zu
+33	primeFIT	Sollnau 44	Eichstätt	3760	2130	08421 3030	www.primefit.de
+0	Dr. med. Martin Gailhofer	Winkelmannstraße 10	Walting	3829	2674	08426 98198
+1	Reinhard Trautenbach	Weißenburger Straße 17	Eichstätt	3944	1777	08421 2178	www.zahnarzt-trautenbach.de	Mo 8:00–13:00, 15:00–18:00; Di–Mi 8:00–12:00, 14:00–18:00; Do 8:00–13:00; Fr 8:00–12:00, 14:00–17:00
+10,3	Dres. Schuchart	Weißenburger Straße 14	Eichstätt	3936	1784		www.dr-schuchart.de
+6	Augen-OP-Zentrum Bayern Mitte	Weißenburger Straße 14	Eichstätt	3936	1785	08421 9375223
+33	aktiv			3932	1787	08421 907734	www.aktiv-eichstaett.de	Mo–Fr 8:30–21:00; Sa 13:00–20:00; So 9:00–13:00
+10	Internistische Gemeinschaftspraxis Eichstätt			3933	1789	08421 983010	www.internistisches-zentrum-eichstaett.de	Mo–Fr 7:30–13:00, Mo, Di, Do 15:00–17:30
+0,10	Praxis Dr. med. univ. Edelhoff			3940	1795	08421 707660	www.hausarztpraxis-edelhoff.de	Mo, Di 8:00–11:30, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 16:30–19:00; Fr 8:00–12:00
+5	Haut- und Laserzentrum Altmühltal			3935	1800	08421 9376033	www.hlza.de	Mo–Fr 8:30–11:30, Mo, Di 14:00–16:00, Do 16:00–18:00
+1,8	Eberhard Harald Dr. & Kollegen			3934	1800	08421 99787
+17,21	Nierenzentrum	Bahnhofplatz 26	Eichstätt	3931	1807	08421 707420	http://www.nierenzentrum-eichstaett.de/startseite/	Mo–Fr 8:00–12:00, Mo, Mi, Fr 14:00–17:00
+0	Boretzki	Bahnhofplatz 26	Eichstätt	3933	1808	08421 1650		Mo 17:00–19:00, Mo–Do 8:00–11:00, Di, Do 16:00–18:00, Fr 8:00–13:00; Feiertag zu
+23	MKG	Bahnhofplatz 26	Eichstätt	3932	1809	08421 965 170		Mo–Fr 8:00–18:00; Feiertag zu
+15,17	Neurologin Semmler	Westenstraße 2		3941	1836	08421 2838	www.neurologie-semmler.de	Mo, Do 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 17:00–19:00; Mi, Fr 8:00–12:00; Feiertag zu
+28	Psychotherapeutin Dietrich			3927	1837	0157 8452 3055		nach Vereinbarung
+1	Grimm			3941	1837			nach Vereinbarung
+4	Kinderärzte Bräutigam-Petsch	Westenstraße 2		3942	1837	08421 3360	www.kinderarzt-eichstaett.de	Mo, Di, Do 9:00–12:00, 14:00–17:00, Mi 9:00–12:00; Fr 9:00–12:00, 13:00–14:30; Feiertag zu
+23	Dr. Hiendl			3928	1844	08421 707550	www.dr-hiendl.de/unser-haus.php	By appointment
+1	Gemeinschaftspraxis Dümmler	Marktplatz 14	Eichstätt	3933	1844	08421 4208	www.zahnarzt-duemmler.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–14:00
+0	Allgemeinärztin Wunderlich	Pedettistraße 10	Eichstätt	3940	1845	08421 2864		Mo 8:30–12:00, 16:00–18:00; Di 9:00–13:00; Mi 8:00–12:00; Do 8:30–12:00, 17:00–19:00; Fr 8:30–12:00; Feiertag zu
+5	Alexander Klotz			3929	1846	08421 5900		Mo, Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00; Do 8:00–12:00, 15:00–19:00
+3	Frauenärzte Eschler-Kynast	Ostenstraße 31a	Eichstätt	3893	1915	08421 4495	www.frauenaerzte-eichstaett.net	Mo–Fr 8:00–11:30, 13:30–17:30
+22	Klinik Eichstätt	Ostenstraße 31	Eichstätt	3899	1926	08421 601 0	www.kna-online.de
+20	Diagnosticum Bayern Mitte	Grabmannstraße 11	Eichstätt	3901	1932	08421 90990	http://www.diagnosticum-ei.de	Mo–Fr 8:30–15:00
+39	Sporthalle Schulzentrum			3864	1960
+3,1	Frauenärztin Zahner	Schottenau 1	Eichstätt	3874	1973	08421 903 515		Mo–Do 8:00–13:00, Mo 15:00–18:00
+40	Inselbad			3977	1781		www.stadtwerke-eichstaett.de/inselbad/	8:00–20:00
+0	Dr. Weinhofer			3951	1831	08421 708300		Mo–Fr 7:30–11:00, Mo–Di 15:00–17:00, Do 16:30–19:00
+56	Schlossgut Inching			3982	2748		http://www.schloss-inching.de/
+33,36				4125	2286
+33,36				4199	933
+33,36				4190	939
+33,36				4188	960
+56	Rosenhof Bieswang			4313	379		www.rosenhof-reiten.de
+0	Allgemeinarztpraxis Denkendorf	Ringstraße 2		4282	4551		www.arzt-denkendorf.de
+0	Dr. med. Stephanie Hofmeier	Hafnerweg 3		4453	2065	08421 983004 0
+1	Dr. (Univ. Budapest) Agnes Mencsik	Försterstraße 42	Kipfenberg	4503	3896	08465 681		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+22	VITREA Klinik Kipfenberg	Konrad-Regler-Straße 1	Kipfenberg	4518	3949	084651750	www.vitrea-gesundheit.de/reha/kipfenberg/
+52,53	Kegelheim KRC	Bachgasse 28	Kipfenberg	4451	3950
+39	SV Aschbuch	Altenzeller Weg 5a	Beilngries	4824	4921
+33,36				4874	3607
+56	Reiterhof Biedermann			4933	4636		www.reiterhof-biedermann.de
