@@ -22,6 +22,9 @@ enum Today {
     /// Bis wann eine geplante Mahlzeit noch vorgeschlagen wird, in der Reihenfolge des Tages
     private static let until = [("breakfast", "Frühstück", 660), ("lunch", "Mittagessen", 900), ("snack", "Snack", 1080), ("dinner", "Abendessen", 1440)]
 
+    /// Zu welcher Mahlzeit eine Zeile gehört
+    static func meal(_ i: Item) -> String? { until.first { i.sub.hasPrefix($0.1) }?.0 }
+
     static func clock(_ m: Int) -> String { String(format: "%02d:%02d", m / 60, m % 60) }
     private static func when(_ t: Int, _ now: Int) -> String { t <= now ? "Seit \(clock(t)) Uhr offen" : "Um \(clock(t)) Uhr" }
     /// „A, B und C“, ab vier Namen „A, B und 2 weitere“

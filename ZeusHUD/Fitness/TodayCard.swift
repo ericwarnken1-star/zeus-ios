@@ -35,14 +35,12 @@ enum TodayList {
         Router.shared.flash("\(i.title): genommen") { l.forEach { w.setTaken($0, i.minute, false) } }
     }
 
-    private static func meal(_ i: Today.Item) -> PlanMeal? {
-        guard let w = MealPlans.shared.week, let d = MealPlans.todayIndex(w) else { return nil }
-        return w.meals.first { $0.day == d && $0.title == i.title }
-    }
+    /// Die geplante Mahlzeit ins Tagebuch. Das gleiche Gericht kann am selben Tag zweimal im Plan stehen, deshalb zählt die Mahlzeit.
     static func eat(_ i: Today.Item) {
-        guard let m = meal(i) else { return }
-        MealPlans.shared.toggleEaten(m)
-        Router.shared.flash("\(m.title) steht im Tagebuch") { if let m = meal(i) { MealPlans.shared.toggleEaten(m) } }
+        let p = MealPlans.shared
+        guard let w = p.week, let d = MealPlans.todayIndex(w), let m = w.meals.first(where: { $0.day == d && $0.title == i.title && $0.kind.rawValue == Today.meal(i) && !p.isEaten($0) }) else { return }
+        p.toggleEaten(m)
+        Router.shared.flash("\(m.title) steht im Tagebuch") { if let m = p.week?.meals.first(where: { $0.slot == m.slot }), p.isEaten(m) { p.toggleEaten(m) } }
     }
 }
 
