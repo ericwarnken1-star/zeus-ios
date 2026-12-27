@@ -1,0 +1,1960 @@
+31	Wellness Oase			38	78
+33	GesundZeit	Eggeweg 3	Bielefeld	50	110
+7	Praxis für Hals-Nasen-Ohrenheilkunde	Deckertstraße 52	Bielefeld	43	179	0521 86004	www.praxis-stiegemann.de
+0	Privatärztliche TeilGemeinschaftspraxis Bielefeld GbR	Deckertstraße 54	Bielefeld	41	180	0521 5577299	www.ptb-info.de
+27	Logopädische Praxis	Deckertstraße 52	Bielefeld	43	180	0521 9146046	http://www.grau-logopaedie.de
+16,28	Praxis für Kinder- und Jugendpsychiatrie, –psychosomatik und –psychotherapie	Deckertstraße 52	Bielefeld	43	180	0521 150716	http://www.kjpp.info
+28	Praxis für psychotherapeutische Medizin	Deckertstraße 52	Bielefeld	43	181	0521 98929599
+24	Praxis für Physiotherapie	Deckertstraße 54	Bielefeld	41	181	0521 1363198	physioaxon.de
+3,14	Gemeinschaftspraxis Frauenärztinnen	Deckertstraße 52	Bielefeld	43	181	0521 171400	www.frauenaerztinnen-deckertstrasse.de
+12,11,10	Praxis für Lunge, Herz und Schlaf	Deckertstraße 54	Bielefeld	41	181	0521 5575550	lunge-herz-schlaf.de	Mo, Di, Do 8:00–17:30, Mi 8:00–13:00, Fr 8:00–14:00; Feiertag zu
+17	Urologicum Bielefeld	Deckertstraße 52	Bielefeld	43	181	0521 1438383	www.urologicum-bielefeld.de
+23	Schlaflabor	Deckertstraße 54	Bielefeld	40	182	0521 55755530	lunge-herz-schlaf.de
+23	Medizinisches Forum Deckertstraße	Deckertstraße 53	Bielefeld	41	188		www.medizinisches-forum-deckertstrasse.de
+4	Gemeinschaftspraxis für Kinderheilkunde und Jugendmedizin	Deckertstraße 53	Bielefeld	42	188	0521 145050	www.paediatrischesforum.de
+1	Praxis für Zahnmedizin	Deckertstraße 53	Bielefeld	42	188	0521 15943	www.zahnarztpraxis-bielefeld.de
+0,10,18	Praxis für Allgemeinmedizin, Innere Medizin & Rheumatologie	Deckertstraße 53	Bielefeld	43	189	0521 15711	www.hausarzt-gadderbaum.de
+46				31	230
+40	Freibad Gadderbaum			24	234		http://www.freibad-gadderbaum.de
+36				20	262
+40	Hallenbad Jabbok			24	332
+16	Gilead IV	Remterweg 69, 71	Bielefeld	1	394	0521 772704	www.evkb.de/psychiatrie	Immer offen
+33	all inclusive Fitness	Detmolder Straße 228	Bielefeld	47	573		www.ai-fitness.de/studios/bielefeld-sieker
+1	Dr. Carsten Hahn & Somar Mahmod	Am Kämpchen 4	Bielefeld	17	574	0521 21313	bielefeld-zahnarzt.de
+1	Ayman Assaf	Osningstraße 25	Bielefeld	28	590	0521 54399830		Mo–Fr 8:00–13:00, Mo, Di, Do 15:00–18:00
+0	Goh	Osningstraße 3	Bielefeld	36	591
+1	Dr. med. dent. Klaus Rocholl - Zahnarztpraxis im Osningcenter	Osningstraße 3	Bielefeld	36	592	0521 2388170	http://www.dr-rocholl.de	Mo, Do 8:00–13:00, 14:00–18:00, Di 9:00–14:00, 15:00–19:00, Mi 8:00–15:00, Fr 8:00–13:00; Feiertag zu
+3	mein-gyn	Otto-Brenner-Straße 235	Bielefeld	47	600	052121504	mein-gyn.de
+75	Balettschule Bielefeld	Otto-Brenner-Straße 247	Bielefeld	49	601		http://www.ballettschule-bielefeld.de
+33	FitX	Detmolder Straße 279	Bielefeld	32	663	0521 93449284	www.fitx.de/studio/bielefeld-sieker	Immer offen
+44				10	674
+44				19	679
+86	Stadtteilküche Sieker	Greifswalder Straße 15	Bielefeld	37	703		skf-bielefeld.de/stadtteilkueche/
+86	Jugendhaus Sieker	Greifswalder Straße 17	Bielefeld	36	706		www.skf-bielefeld.de/jugendhaus-sieker/
+45				37	709
+72	Stadtteilbibliothek Stieghorst	Am Wortkamp 3	Bielefeld	9	836	0521 512934	stadtbibliothek-bielefeld.de/open/Bibliotheken/Stadtteilbibliotheken/Stieghorst
+23	Kovermann	Stieghorster Straße 59	Bielefeld	23	889	0521 200692		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+10,0	Überortliche Gemeinschaftspraxis | Oxana Berlin Dr. med. Lilia Schmidt FÄ für Innere …			11	909
+50				5	960
+63	Fluggelände „Am Flick“			22	2010
+38,60	Kreisjägerschaft Hubertus Bielefeld e.V.	Haller Weg 91	Bielefeld	81	1	0521 3296063	bielefeld.ljv-nrw.de/jagdliches-schiessen/schiessstand-am-schuerbusch/
+38,42	Tennis Club SuS Bielefeld 1909 e.V.			86	39	0521 152466	www.tcsusbielefeld.de
+1		Hohenzollernstraße 33	Bielefeld	122	73
+79	Movement Theater	Haller Weg 38	Bielefeld	105	96	0521 1438238	www.movement-bielefeld.com
+44				121	97
+0	Stephan Hübener	Langenhagen 36	Bielefeld	129	130	0521 152888		Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–17:30
+31	Jintana - Thaimassage	Friedrich-List-Straße 1	Bielefeld	114	159	0521 5608706	www.traditionellethaimassagebie.com
+1	Dr Neuhöffer	Sandhagen 17	Bielefeld	83	163		www.dr-neuhoeffer.de
+46				123	176
+1	dentikum	Artur-Ladebeck-Straße 81	Bielefeld	92	181	0521 98897280	www.dentikum.de	Mo–Fr 8:00–20:00; Sa 10:00–14:00
+23	Klinik Pniel	Hoffnungstaler Weg 10	Bielefeld	99	208	0521 77278771	www.evkb.de/psychiatrie
+16	Medizinisches Versorgungszentrum (MVZ) Bielefeld am EvKB - Kinder- und Jugendpsychiatrie	Gadderbaumer Straße 41	Bielefeld	126	215	0521 772 78405	evkb.de/kinderpsychiatrie
+1	Dr. Nawartschi			140	220
+16	Psychiatrische Institutsambulanz	Gadderbaumer Straße 33	Bielefeld	133	225	0521 77278526	www.evkb.de/pia
+23	Ambulante Suchthilfe Bethel	Gadderbaumer Straße 33	Bielefeld	132	226	0521 77278752	www.evkb.de/suchthilfe
+16,28	Tagesklinik West der Klinik für Psychiatrie und Psychotherapie	Gadderbaumer Straße 31	Bielefeld	133	226	0521 772 78526	www.evkb.de/psychiatrie
+16	Tagesklinik am Königsweg	Königsweg 5	Bielefeld	113	230	0521 77278540	evkb.de/psychiatrie
+66	Historische Sammlung Bethel	Kantensiek 9	Bielefeld	129	240	0521 1442024	www.bethel.de/ueber-uns/geschichte-bethels/historische-sammlung.html	Di–Do 15:00–17:00
+79	Theaterwerkstatt Bethel	Handwerkerstraße 5	Bielefeld	91	242	0521 1443040	www.theaterwerkstatt-bethel.de/start.html
+19	Medizinisches Versorgungszentrum Bielefeld (MVZ) für Neurochirurgie	Kantensiek 11	Bielefeld	127	245	0521 77278402	www.evkb.de/neurochirurgie
+72	Hauptarchiv der v. Bodelschwinghschen Stiftungen Bethel	Bethelplatz 2	Bielefeld	92	248	0521 144 3506	www.hauptarchiv-bethel.de
+72	Landeskirchliches Archiv	Bethelplatz 2	Bielefeld	93	249	0521 594 164	www.archiv-ekvw.de
+72	Bethel-Bücherei	Bethelplatz 1	Bielefeld	96	252	0521 144 3383	www.zionsgemeinde-bethel.de/ueber-uns/gemeindebuecherei-bethel.html	Di 15:00–18:00, Do 15:00–18:00, Sa 9:30–11:30
+22	Haus Gilead I	Burgsteig 13	Bielefeld	139	254	0521 772700	www.evkb.de	Immer offen
+22	Evangelisches Klinikum Bethel	Kantensiek 11	Bielefeld	135	255	0521 77278011	evkb.de
+23	ZAPA - Zentrum für Arbeitsmedizin, Prävention und Arbeitssicherheit	Maraweg 7	Bielefeld	79	278		www.zapa-bethel.de
+22	Krankenhaus Mara	Maraweg 21	Bielefeld	70	282	0521 772 701	www.mara.de
+21	PHV-Dialysezentrum	Kantensiek 25	Bielefeld	130	282	0521 98897290	www.phv-dialyse.de
+66	Grünes Haus	Am Sparrenberg 38b	Bielefeld	138	285	0521 516734	namu-ev.de	Nur nach Vereinbarung
+4	Sozialpädiatrisches Zentrum	Grenzweg 3	Bielefeld	128	292	0521 77278181	www.evkb.de/spz
+4	Notfallpraxis für Kinder und Jugendliche	Grenzweg 10	Bielefeld	124	297		bereitschaftspraxen.116117.de	Mi, Fr 16:00–21:00; Sa, So, Feiertag 9:00–21:00
+22	Kinderzentrum Bethel	Grenzweg 10	Bielefeld	119	300	0521 772 705	evkb.de/kliniken-zentren/zentren/kinderzentrum/
+3	Frauenärztinnen im Musikerviertel Bielefeld	Richard-Wagner-Straße 2		143	302	0521 5601111	www.frauenaerztinnen-musikerviertel.de	Mo 10:00–18:30; Di 8:15–18:00; Mi 9:00–14:00; Do 10:00–18:30; Fr 8:30–13:30
+23	Rehabilitationsklinik	Karl-Siebold-Weg 11	Bielefeld	67	302	0521 77278846	www.epilepsie-rehabilitation.de/startseite.html
+16	Haus Gilead III	Bethesdaweg 12	Bielefeld	108	305	0521 77277109	www.evkb.de/gerontopsychiatrie
+22	Kinderzentrum Haus 2	Grenzweg 14	Bielefeld	113	315	0521 77278050	evkb.de/kliniken-zentren/zentren/kinderzentrum/
+16	Haus Mosesberg	Remterweg 13a	Bielefeld	82	326	0521 772 76930	evkb.de/kinderpsychiatrie
+36				115	328			Immer offen
+28	Dipl.-Psych. Tatjana Rosenberger	Lessingstraße 46	Bielefeld	105	368
+27	Logopädische Praxisgemeinschaft Dr. Wittler & Borgolte			122	372	0521 2389293	www.logopaedie-therapie.de
+16	Höpp	Klusstraße 10	Bielefeld	107	374			Nach Vereinbarung
+28	Ludwina Poll	Lessingstraße 19a	Bielefeld	103	378
+44				130	389
+23	Dr. med. Luise Marie Prüfer-Krämer	Furtwänglerstraße 9	Bielefeld	84	396			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+28		Rohrteichstraße 52	Bielefeld	149	401	0521 5600760
+7	HNO-Praxis Landwehr	Lemgoer Straße 11	Bielefeld	123	431	0521 61927		Mo–Fr 8:30–12:30, Mo, Di, Do 15:00–18:00
+23	Praxis am Musikerviertel - Dr. Katharina Selbach, Brigitte M. Stolle	Am Ostpark 10	Bielefeld	93	434	0521 21133	hausarzt-bielefeld-mitte.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+22	Zentrale Notaufnahme	Teutoburger Straße 50	Bielefeld	143	435		www.klinikumbielefeld.de/die-zentralen-notaufnahmen-am-klinikum.html	Immer offen
+23	KV-Notfall Praxis (für Erwachsene)	Teutoburger Straße 50	Bielefeld	143	437	0521 1369292	www.klinikumbielefeld.de/infos-fuer-den-notfall.html	Mo, Di, Do 19:00–22:00; Mi, Fr 16:00–22:00; Sa, So, Feiertag 9:00–22:00
+7	HNO-Breitschaftsdienstpraxis	Teutoburger Straße 50	Bielefeld	142	438		www.klinikumbielefeld.de/hno-bereitschaftsdienstpraxis.html	Sa, So, Feiertag 9:00–13:00, 16:00–19:00
+22	Klinikum Bielefeld Mitte	Teutoburger Straße 50	Bielefeld	144	445	0521 581 0	www.klinikumbielefeld.de	Immer offen
+30	Walter Winterbur	Ehlentruper Weg 56	Bielefeld	120	458	0521 290708		Sprechzeiten nach Vereinbarung
+24	Praxis für Physiotherapie	Ehlentruper Weg 55	Bielefeld	121	461	0521 296742	www.brinkmann-steiner.de	Mo, Di, Do 8:00–20:00; Mi 8:00–19:00; Fr 8:00–16:00
+66	Krankenhausmuseum	Eduard-Windthorst-Straße 23	Bielefeld	142	462	0521 581 2267	www.krankenhausmuseum-bielefeld.de	So 14:00–17:00
+1	Dr. Thiesbrummel und Kollegen	Oelmühlenstraße 52	Bielefeld	148	477	0521 297980	www.zahnarzt-thiesbrummel.de	Mo–Fr 8:00–19:00
+30	Naturheilpraxis Bettina Mikulle	Fröbelstraße 42	Bielefeld	116	477	0177 5339226		Termine nach Vereinbarung
+24	Praxis für Physiotherapie Herrmann & Harm	Oelmühlenstraße 72		144	502	0521 923646	www.h-h-sportphysio.de
+86	Begegnungszentrum Prießallee			95	502	0521 2399902	www.bethel-regional.de/angebote-details/begegnungszentrum-priessallee.html
+33	myEMS	Detmolder Straße 168	Bielefeld	56	506	0521 54388660	www.myems-bielefeld.de	Mo 6:00–20:00; Di 8:00–22:00; Mi–Fr 8:00–20:00; Sa 9:00–16:00
+23	Praxis für Proktologie & Endoskopie	Lipper Hellweg 10	Bielefeld	51	506	0521 124420		Mo–Fr 7:00–13:00, Mo, Di, Do 13:00–16:00
+8,25	Unsere Praxis Bielefeld	Lipper Hellweg 10	Bielefeld	52	507	0521 16458899	www.unsere-praxis-bielefeld.de	Mo, Fr 9:00–15:00; Di 9:00–13:00; Mi 9:00–17:00; Do 9:00–13:00, 17:30–20:00
+3	Gemeinschaftspraxis für Gynäkologie und Geburtshilfe	Lipper Hellweg 10	Bielefeld	53	507	0521 9221919	www.drbresser-drelsnerdoerken.de	Mo–Fr 8:00–13:00, Mo–Do 14:30–18:30
+0	Dr. Matthias Drescher	Auf dem Calvinenfelde 20	Bielefeld	82	523	0521 21272		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+45				116	532
+66	Friseurmuseum Bielefeld	Detmolder Straße 194	Bielefeld	53	536	0170 2838290
+28	Konrad Rühling Praxis für Psychoanalyse und Psychotherapie	Wilbrandstraße 102	Bielefeld	89	539	0521 298890	http://www.ruehling-bielefeld.de/index.html
+44				91	569
+44				106	589
+39	Femina			63	612		www.femina-bielefeld.de	Mo–Fr 6:30–22:00; Sa, So 8:00–20:00
+34,33	Pilatica Studios	Otto-Brenner-Straße 201	Bielefeld	80	612		www.pilatica.com
+45				141	621			Mo–Fr 15:00–20:00, Sa 10:00–20:00
+46				143	621			Mo–Fr 15:00–20:00, Sa 10:00–20:00
+1	Bisspraxis , Praxis für Zahnmedizin	Otto-Brenner-Straße 122		142	650	0521 285714	bisspraxis.de
+5	MVZ Hautärzte Gemeinschaft	Otto-Brenner-Straße 112-114	Bielefeld	147	651	0521 3299320	mvz-owl.de
+1	Karina Gross	Otto-Brenner-Straße 119	Bielefeld	138	656	0521 429696		Nach Vereinbarung
+53	Kegelzentrum			149	656	0521 298315
+44				73	678
+45				66	716
+49	DAV Alpinzentrum Bielefeld	Meisenstraße 65a	Bielefeld	147	716		alpinzentrum-bielefeld.de	Mo–Fr 10:00–22:00, Sa, So, Feiertag 10:00–21:00
+86	Kultur- und Kommunikationszentrum Sieker	Meisenstraße 65	Bielefeld	143	720		kuks-bielefeld.de
+33	beneFit	Stieghorster Straße 115	Bielefeld	90	899		www.benefit-fitness.de/studios/bielefeld/	Mo–Fr 6:00–23:00; Sa–So 8:00–22:00
+38,61	1. Snooker & Billard Club Bielefeld e.V.	Reichenberger Straße 40	Bielefeld	68	928	0521 2388490	www.snookerclub-bielefeld.de
+42	Copa Padel Studios			142	930		www.copa-padel.com	Mo–So 7:00–22:00
+1	Zahnarztpraxis am Oldentruper Park	Oldentruper Straße 289	Bielefeld	123	1030	0521 202010	www.zahnarzt-oldentrup.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+29	Podologische Praxis Oldentrup	Oldentruper Straße 291	Bielefeld	122	1033	0521 92648874	podologie-oldentrup.de	Mo–Do 9:00–18:00; Fr 9:00–17:00
+38,42	Tura06 Tennisabteilung	Potsdamer Straße 175	Bielefeld	95	1044		tura06.de/tennis
+38,42	VfL Oldentrup Tennisabteilung	Potsdamer Straße 177	Bielefeld	96	1046		vfl-oldentrup.de/tennis/
+85	Verein für Deutsche Schäferhunde - Ortsgruppe Heepen/Oldentrup	Potsdamer Straße 200	Bielefeld	76	1050			Mi 17:00–20:00; Sa 15:00–19:00; So 10:00–13:00
+86	AWO Begegnungszentrum Oldentrup	Lüneburger Straße 5	Bielefeld	131	1057
+30	Dragan Čuturić	August-Fuhrmann-Straße 1	Bielefeld	118	1060	0521 2080329
+41	VfL Oldentrup Vereinsheim Fußballabteilung	Krähenwinkel 4	Bielefeld	104	1069		vfl-oldentrup.de
+48	Sportplatz Oldentrup			100	1079
+28,16		Herforder Straße 20		129	1972	052089599411
+24	Praxis für Physiotherapie Schwien	Schötmarsche Straße 7		130	2009	05208 38 198 38	www.xn--physiotherapie-leopoldshhe-zvc.de	Nach Vereinbarung
+73	Christliche Musikschule Leopoldshöhe			119	2026
+24	Margarete Braun			119	2026
+30	trance Vital			121	2031			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00
+23	Dr. Hoffmann			121	2031			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di 16:00–18:00, Do 16:30–18:30
+66	Heimathof			105	2062			Museumswarte ansprechen
+39	Sportplatz Waddenhausen			147	2590
+66	Auto-Museum "der kleine Lemgoer"			103	3364	05261 78160
+38	SG-Hörstmar-Lieme	Am Sportplatz 4	Lemgo	114	3474
+44				110	3483
+45	Bolzplatz Laubke			136	3799
+23	Kuhlmann	Hornscher Weg 100	Lemgo	143	4121
+0	Praxis Hornscher Weg	Hornscher Weg 114	Lemgo	131	4126			Mo–Fr 8:30–10:30, Mo 15:00–16:30, Di, Do 15:00–17:30
+39	Mehrzweckhalle Voßheide			78	4623
+64	Heimat-Tierpark Olderdissen	Dornberger Straße 149a	Bielefeld	196	27		http://www.bielefeld.de/de/un/tpo/	Apr–Sep 6:00–22:00; Okt–März 8:00–20:00
+66	Bauernhausmuseum	Dornberger Straße 82	Bielefeld	238	85	0521 5218550	www.bielefelder-bauernhausmuseum.de	1. Feb–23. Dez Mi–Fr 10:00–18:00; 1. Feb–23. Dez Sa, So, Feiertag 11:00–18:00; Jan zu
+44				192	124
+49	Kletterpark Bielefeld	Am Johannisberg 3	Bielefeld	197	158		www.interakteam.de/kletterpark/kletterpark-bielefeld/	Sa–So, Feiertag, Schulferien 10:00–20:00
+1	Zahnarzt Dr. Tobias May	Wertherstraße 50	Bielefeld	234	181	0521 121288	www.may-zahnarzt.de	Mo–Do 8:00–12:30, 14:00–18:00; Mi, Fr 8:00–13:00
+66	Dr. Oetker Welt	Lutterstraße 14	Bielefeld	154	212	0800 71727374	www.oetker.de/dr-oetker-welt/startseite.html	Nach Vereinbarung
+3	Frauenklinik Dr. Hartog	Kiskerstraße 15	Bielefeld	231	213	0521 124077	www.klinikdrhartog.de
+3	Dr. med. Elfi Liman	Kiskerstraße 15	Bielefeld	231	215	0521 9643251	www.frauenaerzte-im-netz.de/aerzte/arzt_3230_5.html
+3	Dr Hartog | Gass	Kiskerstraße 15	Bielefeld	231	216		www.klinikdrhartog.de
+28	Abel und Franke	Kiskerstraße 19	Bielefeld	231	221
+28	Heidi Rosenow	Kiskerstraße 19	Bielefeld	231	221
+28	Neumann und Meier	Kiskerstraße 19	Bielefeld	231	222	0521 5574240
+28	Ulrich Simon / Elke Lefeber	Kiskerstraße 19	Bielefeld	232	222
+28	Udo Baumann	Kiskerstraße 19	Bielefeld	231	222
+1	Wöhrmann	Kiskerstraße 19	Bielefeld	231	223
+27	Frühling Junker Muche	Kiskerstraße 19	Bielefeld	231	223
+7	HNO-Gemeinschaftspraxis im "Gesundheitszentrum am Franziskus Hospital"	Kiskerstraße 21	Bielefeld	233	225	0521 139992	www.bielefeld-hno.de	Mo, Di, Do 8:00–11:30, 15:00–17:30, Mi 8:00–12:00, Fr 8:00–11:00, 14:00–16:00; Feiertag zu
+0	Die Hausärzte am Klösterchen	Kiskerstraße 25	Bielefeld	235	227		www.hausaerzte-kloesterchen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:30
+30,25	Leonard Munoz	Stapenhorststraße 35	Bielefeld	247	230
+22	Franziskus Hospital	Kiskerstraße 26	Bielefeld	227	231	0521 589 0	http://www.franziskus.de	Immer offen
+15,16,17,28	Gemeinschaftspraxis Neurologie | Psychiatrie | Psychotherapie | Geriatrie	Kiskerstraße 23	Bielefeld	237	231		nervenaerzte.com	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+32,3	Geburtshaus Bielefeld	Wertherstraße 8	Bielefeld	203	236
+1,19	MKG Am Adenauerplatz	Gadderbaumer Straße 14	Bielefeld	163	237		www.mkg-owl.de	Mo–Fr 8:00–18:00
+16	Gerontopsychiatrisches Zentrum	Moltkestraße 3	Bielefeld	208	239	0521 133682	www.gerontopsychiatrie-bielefeld.de
+33	Neadzbeats	Stapenhorststraße 19	Bielefeld	234	245		neadzbeatz.com
+23	Annette Diekmann	Gadderbaumer Straße 9	Bielefeld	165	245		frauenaerztin-diekmann.de	Di–Fr 8:00–12:00, Mo 8:00–15:00, Di, Do 16:00–19:00
+1	Pijahn	Grünstraße 26	Bielefeld	227	246	05219620888	www.zahnarzt-pijahn.de
+75	flowtando	Gadderbaumer Straße 3	Bielefeld	168	252		flowtando.de
+66	NaMu - Naturkunde-Museum	Adenauerplatz 2	Bielefeld	175	254	0521 516734	namu-ev.de	Nur nach Vereinbarung
+17,20	ALTA Klinik	Alfred-Bozi-Straße 3	Bielefeld	204	260	0521 260555699	www.alta-klinik.de
+5,19	Gefäßzentrum	Alfred-Bozi-Straße 3	Bielefeld	204	261	0521 557582 0	www.gefaesszentrum-bielefeld.de
+66	Kunsthalle	Artur-Ladebeck-Straße 5	Bielefeld	181	261	0521 32999500	www.kunsthalle-bielefeld.de	Di–So 11:00–18:00, Mi 11:00–21:00, Sa 10:00–18:00
+72	Kunstbibliothek			180	261	0521 3299950 18	www.kunsthalle-bielefeld.de/index.php/kunsthalle/kunstbibliothek/	Di 14:00–18:00; Mi 11:00–13:00, 14:00–19:00; Do 14:00–18:00
+66	Kunstforum Hermann Stenner	Obernstraße 48	Bielefeld	199	267	0521 8006600	kunstforum-hermann-stenner.de
+52				204	269
+30,25,24	Praxis für Osteopathie & Physiotherapie | Peter Schröder	Alfred-Bozi-Straße 12	Bielefeld	221	274
+24	Dimitri Ens - Physiotherapie am Klosterplatz	Oberntorwall 4b	Bielefeld	208	274	0521 131777	physio-ens.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–10:00
+1	Mehrabadi / Hossain	Obernstraße 49	Bielefeld	195	282	0521 131573		Mo–Do 8:00–13:00, 14:00–18:30; Mi 8:00–13:00, 14:00–18:00; Fr 8:00–15:00
+66	NaMu - Naturkunde-Museum	Kreuzstraße 20	Bielefeld	171	283	0521 516734	namu-ev.de	Mo–Do 9:00–16:00; Fr 9:00–14:00
+45				184	285
+66	Kunstverein Bielefeld	Welle 61	Bielefeld	192	286	0521 178806	www.kunstverein-bielefeld.de/de/kvb/about/allgemein	Do–So 12:00–18:00; Feiertag zu
+65	Museum Waldhof	Welle 61	Bielefeld	192	286	0521 178806	www.bielefelder-kunstverein.de	Do, Fr 15:00–19:00; Sa, So 12:00–19:00
+1	Zahnärzte Wendt & Dr. Domscheit	Elsa-Brändström-Straße 1	Bielefeld	230	286	0521 61766	http://wendt-domscheit.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+79	Komödie Bielefeld	Ritterstraße 1	Bielefeld	213	287	0521 98872570	komoedie-bielefeld.de	Mo–Fr 10:00–18:00; Sa 12:00–18:00
+33	Clever fit	Ritterstraße 1	Bielefeld	213	288		www.clever-fit.com/de/fitnessstudio/bielefeld/	Mo–Fr 6:00–24:00; Sa, So, Feiertag 8:00–22:00
+0	Sami Elias			215	289		http://www.s-elias.com	Mo, Mi, Fr 8:00–12:00, Mo 14:00–17:00, Di, Do 8:00–14:00
+0	Volkan Zerey	Mercatorstraße 13-15	Bielefeld	249	293		www.praxis-zerey.de
+44				184	296
+17	Dr. Doderer	Alfred-Bozi-Straße 19	Bielefeld	235	300	0521 12011030	www.urologie-doderer.de
+28	Gemeinschaftspraxis Husstegge, Jander, Mergelkuhl & Breustedt	Goldstraße 5	Bielefeld	209	301	05215460710	www.pp-hu.de	Mo 15:30–17:30; Mi 9:00–11:00; Fr 9:00–11:00
+79	Volksbühne Bielefeld	Friedenstraße 15	Bielefeld	250	302	0521 60585	http://www.volksbuehne-bielefeld.homepage.t-online.de
+24,25	Praxis Russert	Friedenstraße 1	Bielefeld	239	302	0521 67010	www.praxis-rusert.de
+3	Praxis Dr. Reichel	Friedenstraße 1	Bielefeld	239	302	0521 65555	www.dr-jutta-reichel.de
+5	Praxis Dr. Grothaus	Friedenstraße 1	Bielefeld	238	302	0521 68004	www.hautarzt-city.de
+75	Tanzschule Weissenberg			167	302		www.weissenberg.de
+33	Bionic	Ritterstraße 14	Bielefeld	222	302	0521 98629831	bionic-sport.de
+6	Augenärztliche Gemeinschaftspraxis Dr. Darga/Cieschinger	Friedenstraße 1	Bielefeld	238	302	0521 171807	http://www.augenarztbielefeld.de
+17	Urologische Praxis Dr. Kreft/Stranghöner	Friedenstraße 1	Bielefeld	238	302	0521 557513 0	www.kreft-stranghoener.de
+8,19	Orthopädisch-Unfallchirurgische Gemeinschaftspraxis Dr. Brüntrup/Farhan/Börke	Friedenstraße 1	Bielefeld	237	302	0521 3295690	www.orthopaeden-im-zentrum.de
+0,10	Hausärztlich-Internistische-Gemeinschaftspraxis Dr. Jahnke/Scholand	Friedenstraße 1	Bielefeld	237	302	0521 179918	www.hausaerzte-im-zentrum.de
+15,17	Neurologisch-psychatrische Praxis im Zentrum - Dr. med. Vogelsang und Dr. med. Plate	Friedenstraße 1		237	302	0521 5573680	www.dr-med-vogelsang.de/praxis/	Mo 8:00–12:30, 14:00–16:30; Di 8:00–12:30, 14:00–16:45; Mi 8:00–12:45; Do 8:00–12:30, 14:30–18:30; Fr 8:00–12:45
+3	Frauenarztpraxis Dr. Krüger & Dr. Fischer			196	303			Mo, Di, Do 8:00–18:00, Mi 8:00–13:00, Fr 8:00–17:00
+1	Dr. Kai Zwanzig	Mauerstraße 8	Bielefeld	229	304		praxis-zwanzig.de
+66	Deutsches Fächermuseum	Am Bach 19	Bielefeld	187	305	0521 64186	www.faechermuseum.de	Mi, Do 14:30–17:30
+33	GETIMPULSE	Welle 15	Bielefeld	192	305	0521 77079955	www.getimpulse.de	Mo–Fr 8:00–20:00; Sa 9:00–14:00
+1	Dr. Kegel	Neustädter Straße 24	Bielefeld	198	306	0521 64909	www.dr-kegel.de	Mo–Do 8:00–13:00, 14:00–19:00; Mi 15:00–19:00; Fr 8:00–12:00
+6	Augenärztin Hummeny	Obernstraße 11	Bielefeld	202	307	0521 61514		Mo–Fr 8:30–11:00, Mo, Di, Do 15:00–17:00
+25,0	Herr Dr. med. Michael Eisenmeier			194	307
+1	Dr. Benz | Kollegen	Am Bach 20	Bielefeld	189	309	0521 986263 0	drbenz.de	Mo–Fr 8:30–13:00; Mo, Mi, Fr 14:00–18:00; Feiertag zu
+6	Gemeinschaftspraxis Dres. Kreutzer/Rümpler	Alfred-Bozi-Straße 21/22	Bielefeld	236	310	0521 9596870	www.augenklinik-am-jahnplatz.de/startseite/praxis/
+6	Augenklinik am Jahnplatz	Alfred-Bozi-Straße 21/22	Bielefeld	236	310	0521 9596870	www.augenklinik-am-jahnplatz.de/startseite/klinik/
+19	Praxisklinik Winkelmann & Kappel	Welle 10	Bielefeld	197	310	0521 68441	www.praxisklinik-winkelmann.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+19	Gefässmedizin im Crüwellhaus	Welle 10	Bielefeld	197	310	0521 32933110	www.gefaessmedizin-cruewellhaus.de	Mo, Di, Do 8:00–13:00, 15:00–17:30; Mi 8:00–13:00, 14:00–17:00; Fr 8:00–13:00
+8	Privatpraxis Dr. Peter Manz	Welle 10	Bielefeld	196	310	0521 91454131	www.praxis-peter-manz.de	Mo–Fr; nach Vereinbarung
+30,25	Praxis für Osteopathie	Welle 10	Bielefeld	196	310	0521 91453206	praxis-jonah-poelkemann.de	Mo 11:00–19:00; Di 8:00–14:00; Mi–Do 8:00–16:30; Fr 8:00–14:00
+11	Kardiologie am Bach	Am Bach 20	Bielefeld	190	311		www.kardiologie-am-bach.de/kontakt.html
+20	Diranuk	Welle 15	Bielefeld	193	311	0521 964530		Mo–Do 8:00–18:00, Fr 8:00–15:00
+34,33	onelove yogashala			175	311
+16	Gemeinschaftspraxis Ludger Hargarter Antje Schnaithmann			202	311	0521 177400	http://www.psychiatrie-psychotherapie-bielefeld.de	Sprechzeiten nach Vereinbarung
+78	Kunstraum Rampe	Neustädter Straße 9	Bielefeld	172	313	0521 298447	www.kunstraum-rampe.de	Nach Vereinbarung
+79	DansArt Theater	Am Bach 11	Bielefeld	186	314	0521175656	www.dansart.de
+34,33	yogawirkt	Niedernstraße 13	Bielefeld	214	315		www.yogawirkt.de
+33	Fitbox			231	315	0521 38360812	fitbox.de/de/studios/fitbox-bielefeld-jahnplatz	Mo–Fr 9:00–20:00, Sa 9:00–16:00
+1	Bäumer-König			219	319		www.paroplant.de	Mo–Fr 8:00–13:00, 14:00–18:00
+79	Theater am Alten Markt	Alter Markt 1	Bielefeld	205	320	0521 515454	theater-bielefeld.de
+33	25minutes	Am Bach 6	Bielefeld	188	320	0521 97798225	www.25minutes.de/DE/so_bielefeld.php	Mo, Mi 8:00–14:00, 16:00–20:00; Di, Do 10:00–14:00, 16:00–20:00; Fr 8:00–15:00, 16:00–19:00; Sa 10:00–14:00
+1	Praxis für ganzheitliche und innovative Zahnheilkunde	Niedernstraße 37	Bielefeld	225	321	0521 66669	http://www.stute-bielefeld.de	Mo, Di 8:30–13:00, 15:00–17:00; Mi, Fr 8:30–13:00; Do 8:30–16:00
+7	HNO am Jahnplatz - Dr. Braunstein und Lütke	Jahnplatz 10	Bielefeld	228	326	0521 5220130	www.hno-jahnplatz.de	Mo–Fr 7:45–12:00, 14:45–18:00
+39	ORTHO Training	Niederwall 2	Bielefeld	224	327		www.orthotraining-bielefeld.de
+23	Aesthetikforum am Bach Gbr	Am Bach 2	Bielefeld	186	329	0521 96876500	www.aesthetikforum-am-bach.de	Mo–Di 7:30–12:30, 14:30–17:45; Mi 7:30–13:00; Do 7:30–12:30, 14:30–17:45; Fr 7:30–13:00
+17	Uro Bielefeld	Am Bach 2	Bielefeld	185	329	0521 16390290	www.uro-bielefeld.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+15,16	Dr. med. Claudia Stasing	Niederwall 67	Bielefeld	168	334
+7	HNO Bielefeld Süd - Dr. med. S. Elies-Kramme, Dr. med. Stolle und Kollegen	Niederwall 67	Bielefeld	168	335	0521 61707	hno-bielefeld-sued.de
+8,25	Orthopädiepraxis - Dr. med. M. Winter	Niederwall 67	Bielefeld	168	336	0521 65852	www.doktor-winter.de
+0	Praxis Sami Elias	Niederwall 67	Bielefeld	167	336	0521 131200
+23	Ärztehaus am Niederwall 67	Niederwall 67	Bielefeld	167	336
+6	Augenärzte am Jahnplatz	Jahnplatz 6	Bielefeld	237	336	0521 177355	www.augenarzt-bielefeld.de
+1	Zahnarztpraxis für Implantologie	Niederwall 67	Bielefeld	168	337	0521 52 16 599	www.dr-elies.de
+27	Praxis für Logopädie - Tesche und Team	Niederwall 67	Bielefeld	167	337	0521 77029270	tesche-team.de
+0,10	Gemeinschaftspraxis Dr. Bade-Alberty und Baum	Niederwall 67	Bielefeld	167	338	0521 65141	www.baprax.de
+16,28	Psychotherapeutische Praxisgemeinschaft	Niederwall 18	Bielefeld	208	340
+7	HNO-Praxis am Theater	Niederwall 20	Bielefeld	206	340	0521 68473	http://www.dr-essing.de	Mo–Do 8:30–11:30; Mo, Di, Do 15:00–17:30; Fr 9:30–11:30, 15:00–16:30
+0,10,14	Gemeinschaftspraxis Dr. Sas & Hummel	Niederwall 20	Bielefeld	207	341	0521 62883	diabetes-bielefeld.de	Mo–Fr 8:00–11:30, Mo, Di, Do 15:00–17:30; Feiertag zu
+79	Bielefelder Puppenspiele	Herforder Straße 5-7	Bielefeld	243	341	0521 179605	www.selje-puppenspiele.de
+33	Bionic	Niederwall 43	Bielefeld	184	341	0521 77077051	bionic-sport.de
+17	Urologie Wippermann	Niederwall 20	Bielefeld	206	341	0521 63622	www.urologie-wippermann.de	Mo–Do 8:30–12:30, Mo, Di 14:00–17:00, Di 14:00–18:00, Fr 8:00–13:30; Feiertag zu
+31	Yuphas Thaimassage	Niederwall 39	Bielefeld	191	343	0521 5281891	bielefeld-thai-massage.de	Mo–Sa 10:00–19:00
+8	Orthopädie am Jahnplatz	Wilhelmstraße 1b	Bielefeld	237	344		www.orthopaedie-am-jahnplatz.de	Mo–Do 7:00–15:00; Mi, Fr 7:00–14:00
+23	Zentrum für Anästhesie und Schmerztherapie	Niederwall 39	Bielefeld	193	345	0521 32932670	www.zfas-bielefeld.de	Mo–Do 8:00–17:00; Mi, Fr 8:00–15:00
+24	ortho reha	Ravensberger Straße 10a	Bielefeld	174	348		www.ortho-reha-bielefeld.de
+10,0	Hausärzte am Stadttheater	Brunnenstraße 2	Bielefeld	199	351
+79	Stadttheater	Niederwall 27	Bielefeld	207	353	0521 515454	theater-bielefeld.de
+75	PARTSS			241	358		partss.de
+2	Dr. Heike Siekmann, Fachpraxis für Kieferorthopädie	Ravensberger Straße 12b		172	364	0521 9674670	www.kfo-siekmann.de	Mo, Mi–Do 8:15–18:00; Di 8:15–19:00; Fr 8:15–12:00
+87	Tabula e. V. Verein für Bildungsgerechtigkeit	Turnerstraße 5-9	Bielefeld	227	371	0521 3998212	tabula-bielefeld.de
+78	Atelier zur Esche	Mittelstraße 23	Bielefeld	158	372		www.tamaraimatelier.com/atelier
+30,28	Ylva Baumann - Heilpraktikerin (Psychotherapie)			190	376	0521 38444831	http://www.mein-innerer-pfad.de
+30	Jutta Schoppe	Ravensberger Straße 39	Bielefeld	174	382	0521 27710
+1	Inna Köppen & Waldemar Schmidt			221	383	0521 60370		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+34,33	Ora Soul Club	August-Schroeder-Straße 2	Bielefeld	209	383
+1	Jochen Ruschhaupt	Viktoriastraße 27	Bielefeld	214	385	0521 174525 35		Mo–Do 7:45–12:00, 14:00–17:00; Mi, Fr 7:45–12:00
+78	Portraitatelier Suzanne Austin	August-Bebel-Straße 154	Bielefeld	156	385
+36	Calisthenics Park Kesselbrink			239	388
+24	Praxis für Physiotherapie	August-Bebel-Straße 132	Bielefeld	169	390	0521 171632	www.physio-nettsied.de
+50,51	Bike- & Skatepark Kesselbrink			240	393
+80	Off-Kino			210	396			Fr 20:00–23:00
+80	Filmhaus Bielefeld e. V.	August-Bebel-Straße 94	Bielefeld	210	396		www.filmhaus-bielefeld.de
+29	Podologie Walbaum	August-Bebel-Straße 159	Bielefeld	173	399
+86	Mädchentreff	Alsenstraße 28	Bielefeld	156	401		http://www.maedchentreff-bielefeld.de
+31	Sannas Lomi	Kronenstraße 8	Bielefeld	220	411	017652215353	lomi-lomi-massage-bielefeld.de
+79	Theaterlabor Bielefeld	Hermann-Kleinewächter-Straße 4	Bielefeld	187	412	0521 2705607	theaterlabor.eu
+45				160	423
+66	Museum Wäschefabrik	Viktoriastraße 48a	Bielefeld	208	423	0521 60464	www.museum-waeschefabrik.de	So 11:00–18:00
+33	Vitalutions	Teutoburger Straße 111	Bielefeld	209	426	01573 7985102	vitalutions.de
+30,0	Hausarztpraxis Dr. med. Monika Niemann	Teutoburger Straße 60	Bielefeld	156	430	0521 329963 0		Fr 8:00–14:00; Mo, Di, Do 8:00–12:00, Mo, Di 15:30–18:00, Do 16:30–19:00; Mi 8:00–13:00
+12,11	Praxis für Lunge, Herz und Schlaf	Teutoburger Straße 60	Bielefeld	157	430	0521 55 75 55 0	lunge-herz-schlaf.de	Mi 7:45–13:00; Fr 7:45–14:00; Mo 7:45–17:30; Di, Do 7:45–17:00; Feiertag zu
+23	Ärtzehaus Teutoburger Str. 60	Teutoburger Straße 60	Bielefeld	155	431
+23	Wundzentrum Bielefeld	Teutoburger Straße 60	Bielefeld	157	432	0521 52208987	http://www.gvw-gmbh.de/standorte/wz-bielefeld.html	Mo–Fr 8:00–12:45, 13:45–17:00
+77	Volkshochschule Bielefeld	Ravensberger Park 1	Bielefeld	224	432	0521 512222	www.vhs-bielefeld.de	Mo–Mi 8:00–16:00; Do 8:00–18:00; Fr 8:00–12:00
+23	Onkologische Schwerpunktpraxis Bielefeld	Teutoburger Straße 60	Bielefeld	156	433	0521 98 87 77 0	www.onkologie-bielefeld.de	Mo, Mi, Do 8:00–18:00; Di 8:00–16:00; Fr 8:00–14:00
+78	BBK-Atelier	Ravensberger Park 1	Bielefeld	225	435		www.bbk-owl.de
+46				239	440
+66	Historisches Museum Bielefeld	Ravensberger Park 2	Bielefeld	224	441	0521 51 3635	www.historisches-museum-bielefeld.de	Di–Fr 10:00–17:00; Sa, So, Feiertag 11:00–18:00; Mo zu
+23	MVZ - Medizinisches Versorgungszentrum	Teutoburger Straße 50	Bielefeld	152	442		www.klinikumbielefeld.de/medizinisches-versorgungszentrum-am-klinikum-bielefeld-mitte.html
+23	STATTKlinik - Ambulantes OP-Zentrum	Teutoburger Straße 50	Bielefeld	152	444		www.klinikumbielefeld.de/ambulantes-op-zentrum.html
+28	Impulse	Werner-Bock-Straße 20	Bielefeld	250	445	0521 2603297		Montags–Samstags nach Vereinbarung
+80	Lichtwerk	Ravensberger Park 7	Bielefeld	221	446	0521 5576777	www.lichtwerkkino.de
+24	impulse Thearapiezentrum	Teutoburger Straße 50	Bielefeld	152	446	0521 16397820	impulse-therapiezentren.de
+80	Freiluftkino Luna	Ravensberger Park 7	Bielefeld	224	446	0521 5576777	www.lunakino.de	Ab 30 Minuten vor der nächsten Vorstellung
+40	Freibad Wiesenbad	Werner-Bock-Straße 34	Bielefeld	237	452	0521 511400	www.bielefelderbaeder.de/unsere-freibaeder/wiesenbad/	1. Mai–15. Sep: Feiertag, Sa, So 9:00–20:00, 1. Mai–15. Sep: Mo–Fr 6:00–20:00
+11	Gemeinschaftspraxis Kardiologie	Oelmühlenstraße 30	Bielefeld	155	454	0521 96787 0	www.kardiologie-bielefeld.de
+8,19	Praxis für Orthopädie und Unfallchirurgie Bielefeld	Oelmühlenstraße 30	Bielefeld	153	455	0521 5227670	www.orthopaedie-unfallchirurgie-bielefeld.de
+11,8,0,21	Campus Gesundheit: Ärztehaus Oelmühlenstraße 30	Oelmühlenstraße 30	Bielefeld	153	456
+0	Praxis Dr. med. Olivera Lindemann	Oelmühlenstraße 30	Bielefeld	154	457	0521 986888
+21,14	Zentrum für Diabetes, Nieren- und Hochdruck-Krankheiten MVZ GmbH	Oelmühlenstraße 30	Bielefeld	153	459	0521 96699 0	dialysezentrum-bielefeld.de
+66	Museum Huelsmann			226	460	0521 51 3766	www.museumhuelsmann.de	Mi–Sa 14:00–18:00; So 11:00–18:00
+23	Komfortklinik (Klinikum Bielefeld)	Oelmühlenstraße 30	Bielefeld	154	460	0521 5814621	www.klinikumbielefeld.de/komfortklinik-klinikum-bielefeld.html
+19	WZ® – WundZentrum Bielefeld	Oelmühlenstraße 30	Bielefeld	153	461	0521 522 08987	http://www.wundzentrum-bielefeld.de
+3	Praxis Christine Gass - Frauenheilkunde und Geburtshilfe	Oelmühlenstraße 30	Bielefeld	152	462	0521 32920060	www.praxis-christine-gass.de
+78	Ostblock - Kulturhaus Bielefeld e.V.	Werner-Bock-Straße 34c	Bielefeld	248	462	0521 77072975	kulturhaus-ostblock.de
+81	ACME Labs e.V.	Mühlenstraße 5	Bielefeld	205	465		acmelabs.space
+66	Ostblock	Werner-Bock-Straße 34c	Bielefeld	247	465	0521 77072975	kulturhaus-ostblock.de
+45,46				171	467
+46				169	468
+44				152	476
+45				154	477
+28	Praxis für Psychotherapie	Spindelstraße 37	Bielefeld	166	480	0521 5608639
+86	Jugendzentrum Kamp	Niedermühlenkamp 43	Bielefeld	187	487
+69	Monkey Town	Wilhelm-Bertelsmann-Straße 25	Bielefeld	242	495		www.monkeytown.eu/de/bielefeld/home	Mo–Do 9:00–18:00; Fr–Sa 9:00–20:00; So 9:00–19:00; Feiertag, Schulferien 9:00–20:00
+39	TSVE-Sporthalle	Am Niedermühlenhof 3	Bielefeld	177	512		www.tsve.de
+53	Elite Bowling Center	Huberstraße 25	Bielefeld	209	519	0521 61399	www.elite-bowling.de	Mo–Do 15:00–23:00, Fr 15:00–1:00, Sa 14:00–2:00, So, Feiertag 11:00–22:00
+28	Psychologische Praxis für Psychotherapie Nolting	Bleichstraße 81	Bielefeld	242	519		http://www.praxisnolting.de
+44				186	550
+86	AJZ	Heeper Straße 132	Bielefeld	219	563
+0	CQ med, Y. Charimo & Y. Qaid	Spindelstraße 81c	Bielefeld	169	568	0521 27855	cqmed.de	Mo–Fr 8:00–12:30, Mo, Di, Do 16:00–18:00; Feiertag zu
+28	Dip. Psych. Elke Miesen	Heeper Straße 115	Bielefeld	224	568	0521 9602822	elkemiesen-psychologie-praxis.de
+1	Dr. Höing & Dr. Mertens	Kleine Howe 11	Bielefeld	188	586	0521 295268	www.zahnarztpraxis-hoeing-mertens.de	Mo, Di, Do 7:45–13:00, 14:45–18:00; Mi, Fr 7:45–13:00
+36				226	613
+45				222	619
+61	Billardcafé Break Even	Heeper Straße 174-176	Bielefeld	231	628		http://www.breakeven-bielefeld.de	Mo–Do 16:00–24:00; Fr ab 16:00; Sa ab 14:00; So, Feiertag 14:00–24:00
+1	Sophident Zahnarztpraxis Dr. A. Alchekh	Heeper Straße 174	Bielefeld	230	628	0521 31161		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00; Feiertag zu
+8	Orthopäde Dr. Stadtmann	Heeper Straße 189	Bielefeld	240	642	0521 325510		Mo–Do 8:00–13:00, Mo–Di 14:30–18:30, Do 14:30–18:30, Fr 8:00–14:00
+24	Physiotherapie Büsing	Heeper Straße 188	Bielefeld	237	643	0521 34242	www.physiotherapiebuesing.de
+75	Tanzschmiede Deppermann	Heeper Straße 206a	Bielefeld	240	666		tanzschmiede-deppermann.de	So–Fr 10:00–22:00
+44				180	670
+23	Oliver Borchert	Otto-Brenner-Straße 63	Bielefeld	188	670	0521 55770855	http://www.arzt-oliver-borchert.de	Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–17:00
+36				212	728
+26	Praxis für Ergotherapie	Hofstraße 20	Bielefeld	244	746	0521 52129514	http://ergotherapie-bielefeld.de
+51	Mountainbike Trail Monte Scherbelino			206	808
+44				238	810
+38,41	Trainingsgelände Arminia Bielefeld			178	854
+31	Duean's Thai-Massage	Potsdamer Straße 58	Bielefeld	200	988	0521 38441815	dueans.de
+23	Dr. med. Michael Balduf	Heeperholz 1	Bielefeld	204	999	0521 4179170		Mo, Di, Do 9:00–12:00, 15:30–18:00; Di 9:00–12:00; Fr 9:00–12:00, 15:00–16:00
+24	PhysioConcept	Heeperholz 6	Bielefeld	200	1003		www.physioconcept-heepen.de	Mo, Di, Do 8:30–13:00, 15:00–18:00; Mi, Fr 8:30–14:00
+23	Sinner	Heeperholz 1	Bielefeld	203	1003	0521 331187
+1	Polat	Heeperholz 1	Bielefeld	204	1003	0521 336661
+30	Naturheilpraxis Birgit Rudolf			218	1170
+39	2-Fach-Halle	Schulstraße 19	Leopoldshöhe	174	1898
+72	Gemeindebücherei	Schulstraße 25b	Leopoldshöhe	186	1899	05208 991 330	www.leopoldshoehe.de/leben/kinder-jugend-familie/buechereien/
+39	3-fach-Halle Schulstraße 27	Schulstraße 27	Leopoldshöhe	183	1926
+46				190	1933
+86	Jugendzentrum	Schulstraße 33		178	1936
+51	BMX-Bahn			189	1962
+24	Kinderphysiotherapie Tasja-Kristin Simader	Kleine Horst 11	Leopoldshöhe	160	2050	0176 22130495	www.kinderphysio-simader.de	Mo–Fr 8:00–18:00
+86	Bürgertreff Waddenhausen	Altdorferstraße 58	Lage	166	2721
+52				181	2723
+39	Sporthalle Waddenhausen			174	2723
+40	Freibad Lieme			231	3213
+38	Vereinshaus Lieme	Bielefelder Straße 200	Lemgo	237	3229
+23	Ärztehaus Alt-Eben-Ezer			214	3822
+33	Buena Vista Fitnessclub	Lagesche Straße 54b	Lemgo	233	3868	05261 9201655	buena-vista-fitnessclub.de/fitnessstudios/fitnessstudio-lemgo/	Mo–Fr 8:00–22:00; Sa–So 10:00–18:00
+24	Lippe Reha Lippe aktiv			228	3917	05261 667766	http://lippe-reha.de
+33	EasyFitness	Lagesche Straße 10 - 14	Lemgo	233	3927	05261 779690	easyfitness.club/studio/lemgo	Mo–Fr 8:00–22:00; Sa 9:00–17:00; So 11:00–17:00; Feiertag 11:00–17:00
+75	Danceworks Lemgo	Lagesche Straße 15b	Lemgo	227	3928	05261 4942	http://danceworks-lemgo.de
+24	Körperbau – Therapie & Training	Lagesche Straße 10 - 14	Lemgo	233	3928	05261 6667764	koerperbau-lemgo.de	Mo–Do 8:00–19:00; Fr 8:00–18:00; und nach Vereinbarung
+27	engadina	Lagesche Straße 11 - 13	Lemgo	229	3929	05261 214896	http://engadina.de
+33	Sportschule Tosa Inu	Lagesche Straße 10-12	Lemgo	233	3929	05261 934373	sportschule-tosa-inu.de	Mo 17:00–20:45; Di 17:00–21:00; Mi 17:00–20:45, Do 16:00–21:00; Fr 17:00–19:30; Sa 13:00–17:00
+75	Tanzstudio Traumtänzer	Lagesche Straße 10	Lemgo	234	3930	05261 668442	http://tanzschule-lemgo.de
+8	Schnittker	Lagesche Straße 11	Lemgo	229	3931
+1,2	Moussa	Lagesche Straße 11	Lemgo	228	3931
+0	Dr. medic P. Schnittker	Lagesche Straße 11	Lemgo	228	3931	05261 189500	schnittker-hausarzt.de
+23	A. Taksijan	Lagesche Straße 11	Lemgo	229	3931
+27	U. Gülicher	Lagesche Straße 11	Lemgo	228	3932
+15	Uta Jäger-Priss	Lagesche Straße 11	Lemgo	228	3932
+13	Zschaler	Lagesche Straße 11	Lemgo	228	3932
+28	Schaaf-Saulin	Lagesche Straße 11	Lemgo	228	3933
+3	Buettner, Seebeck, Mirau	Lagesche Straße 11	Lemgo	228	3933
+6	Gemeinschaftspraxis Dres. Henneken und Sassenberg	Lagesche Straße 11	Lemgo	227	3933	05261 4960	hno-lemgo.de
+27	Ute Gülicher	Lagesche Straße 9	Lemgo	227	3935	05261 971910	http://logo-lemgo.de
+10	Tobias Schwering	Lagesche Straße 4	Lemgo	234	3942
+75	Ballettschule Lemgo	Engelbert-Kämpfer-Straße 60	Lemgo	235	3946	05261 9349099	http://ballettschule-lemgo.de
+79	Theater Stattgespräch..	Bahnhofsplatz 2	Lemgo	226	3949	05261 217458	stattgespraech.de
+23	Karin Ehbrecht	Paulinenstraße 20	Lemgo	233	3969			Mo–Fr 8:00–13:00, Di 14:00–16:30
+87	Verein Alt Lemgo			245	3993
+77	VHS Detmold-Lemgo AöR	Breite Straße 10	Lemgo	247	3997	05231 9778010	www.vhs-detmold-lemgo.de
+42	Tennis Club Blau-Weiß Lemgo	Steinstoß 35	Lemgo	201	3999
+46				243	4018
+39	Phoenix Contact Arena	Bunsenstraße 39	Lemgo	168	4081		http://www.lipperlandhalle.de
+57	Kanu- und Segel-Club Lemgo e.V.			243	4100		www.ksc-lemgo.de
+40,37	Eau Le	Pagenhelle 14	Lemgo	247	4110		www.eaule.de	Mo zu; Di–Do 6:00–20:30; Fr 6:00–18:00; Sa, So, Feiertag 8:00–20:30; Sonderöffnungszeiten siehe Homepage
+46				241	4124
+1	Hedi & Dr. Sabine Merz	Pagenhelle 49	Lemgo	217	4127	05261 17768
+1	Dr. Stichling			218	4128		www.dr-stichling.de
+50				244	4131
+45				241	4135
+66	Ölmühle mit Wasserrad			218	4142			Auf Anfrage
+0	Michael Makosch	Schloßstraße 4	Lemgo	185	4149	05261 87767		Mo, Di, Do 8:00–12:00, 15:00–18:00, Mi 8:00–12:00, Fr 8:00–13:00; Sa, So, Feiertag zu
+1	Joachim Schneiker	Lemgoer Straße 50	Lemgo	180	4153	05261 8272		Mo–Do 8:15–12:00, Mo–Di 14:30–18:00, Do 14:30–19:00, Fr 8:15–14:00
+52				155	4158
+30	Christian Behn	Braker Mitte 54	Lemgo	179	4159
+66	Weserrenaissance-Museum			214	4163			Feiertag, Di–So 10:00–18:00
+78	Städtische Galerie Eichenmüllerhaus	Braker Mitte 39	Lemgo	175	4176
+39	Walkenfeld			217	4247
+44				328	31
+83	Vereinsheim Kleingärtnerverein "Sieben Hügel" e.V.			276	59
+86	Begegnungszentrum Bültmannshof			346	70
+1	Amazonika - für natürliches Lächeln	Graf-von-Stauffenberg-Straße 9	Bielefeld	341	92	0521 75983344		Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa, So 10:00–20:00
+36				294	108
+46				319	113
+45				312	118
+44				315	119
+79	Rudolf-Oetker-Halle	Lampingstraße 16	Bielefeld	283	132	0521 512187	rudolf-oetker-halle.de
+44				302	133
+45				306	133
+52				277	135
+45				313	140
+87	Christliche Pfadfinderschaft Ravensberg zu Bielefeld	Wertherstraße 84	Bielefeld	252	140		www.cp-ravensberg.de
+44				313	143
+44				294	143
+45				299	147
+40	Almbad			304	151		bielefeld.dlrg.de/die-ortsgruppe/uebungsbetriebe/stapenhorstbad/
+39	Neue Almhalle	Stapenhorststraße 102	Bielefeld	307	152
+66	MAFA Museum/Archiv/Forum Arminia	Melanchthonstraße 31a	Bielefeld	314	171	0521 96611 270	altwww.arminia-bielefeld.de/startseite/verein/historie/mafa/	Do 14:00–18:00
+24	Therapie & Sport Greco	Stapenhorststraße 93	Bielefeld	280	172	0521 56095284	www.derphysio-greco.de	Mo–Do 7:00–13:00, 15:00–20:00; Fr 7:00–18:30; Sa 7:30–14:00
+44				293	178
+78	Community Atelier	Stapenhorststraße 83	Bielefeld	275	182		www.afrika-wakati.org/portfolio/community-atelier/	Mi 14:00–18:00; Do 10:00–13:00; So 15:00–18:00
+78	Atelierhaus Chaco			257	195		www.atelierhaus-chaco.de
+44				328	205
+30,16	Maja Johannsen	Meindersstraße 26	Bielefeld	308	209	0521 3296719	www.maja-johannsen.de	Nach Vereinbarung
+1	Lek.Dent. Mariusz Szypajlo	Schloßhofstraße 37	Bielefeld	319	219	0521 178979	http://zahnarzt-szypajlo.de	Mo–Do 8:30–12:00, 14:00–18:00; Fr 8:30–12:00
+86	Bürgerwache	Rolandstraße 16	Bielefeld	286	228		www.bi-buergerwache.de
+33	Circleone	Stapenhorststraße 34	Bielefeld	251	232		circleone.de/club-bielefeld-city-west/	5:00–24:00
+23	Dr. med. Katrin Kopatschek	Friedrichstraße 24	Bielefeld	276	240	0521 5212129	www.praxis-kopatschek.de	Mo 8:00–17:00; Di 8:00–24:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+44				259	242
+3	Frauenärztinnen Dres. Tormann & Thurm	Siechenmarschstraße 32	Bielefeld	271	256	0521137979	www.gyn-bielefeld.de	Mo–Fr 8:30–12:00, Mo–Do 15:00–18:00
+24,26	Praxis für Physiotherapie und Ergotherapie Rainer Wicht	Johanniskirchplatz 4-5	Bielefeld	309	256	0521 139095	www.physiotherapie-wicht.de	Mo–Fr 8:00–21:00; Sa–So 10:00–15:00
+86	Jugendetage			309	259
+28	Praxis für Psychotherapie und Psychoonkologie Konstanze Schlitt			293	259			Nach Vereinbarung
+79	AlarmTheater	Gustav-Adolf-Straße 17	Bielefeld	306	265	0521 137809	www.alarmtheater.de
+78	auto-kultur-werkstatt	Teichstraße 32	Bielefeld	292	268	0521 5214528	www.auto-kultur-werkstatt.de
+45				348	275
+45				281	280
+29	Hand und Fuß	Siegfriedstraße 87	Bielefeld	329	285			Nach Vereinbarung
+4	Dr. med J. Stachnik	Arndtstraße 11	Bielefeld	250	289	052166234		Mo–Fr 9:00–12:00; Mo, Di, Do, Fr 15:30–17:30
+80	Cinemaxx	Ostwestfalen-Platz 1	Bielefeld	296	311		http://www.cinnemaxx.de	Mo–Fr 13:30–23:30; Sa–So 11:30–23:30
+1	Dr Johanning & Partner			276	313
+40,33,34	Fitness First	Boulevard 1	Bielefeld	302	314	0521 525180	www.fitnessfirst.de/clubs/bielefeld-boulevard-1	Mo–Fr 6:30–23:00, Sa–So 8:00–20:00
+8	Orthopädie Dr. Dickob & Dr. Rieckel	Bahnhofstraße 30b		262	316
+53	The Strike Bielefeld	Boulevard 3	Bielefeld	304	318	0521 56098955	the-strike.de/bielefeld/	Mo–Do 15:00–23:00; Fr 15:00–2:00; Sa 12:00–2:00; So 12:00–22:00
+30	Praxisgemeinschaft Felicia Arcan, Susanne Bickerton, Cüneyt Göree, Carsten Kreft	Bahnhofstraße 48	Bielefeld	281	323
+27	Praxisgemeinschaft LogoZen	Am Bahnhof 6	Bielefeld	281	327	0521 9623737	http://www.xn--logopdie-logozen-znb.de
+37	Ishara Sauna	Europa Platz 1	Bielefeld	314	331		www.ishara.de/sauna.html	Di–So, Feiertag 10:00–23:00 , Mo 10:00–23:00 offen Damensauna (außer Feiertage, offen für alle)
+7	HNO-Zentrum am Bahnhof	Am Bahnhof 6	Bielefeld	282	332	0521 61598	hnobielefeld.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Mi 14:00–17:00; Feiertag zu
+61	Billardcafe	Feilenstraße 8	Bielefeld	275	333			Mo–So, Feiertag 17:00–24:00
+40	Ishara Sportlandschaft	Europa Platz 1	Bielefeld	314	337	0521 511420	www.ishara.de	Mo 13:00–15:00, Di 13:30–17:30, Mi 10:00–17:30, Do 13:30–17:30, Fr–So 10:00–20:00, Di–Fr 6:00–7:30, Fr 20:30–22:00
+24	Physiowell Bielefeld Ivan Bulanov	Feilenstraße 3	Bielefeld	267	339	0521 170 290	www.physiowell-bielefeld.de
+80	Kamera	Feilenstraße 2-4	Bielefeld	274	339		www.kamera-filmkunst.de
+79	Mobiles Theater	Feilenstraße 4	Bielefeld	275	339	0521 1640638	mobiles-theater-bielefeld.de	Die Abendkasse öffnet um 19.00 Uhr.
+15,16,17,28	Praxisgemeinschaft für Neurologie, Psychiatrie und Psychotherapie	Feilenstraße 1	Bielefeld	269	341		www.neuro-bielefeld.de
+23	Ärztezentrum Feilenstraße			269	342
+20	Diranuk	Feilenstraße 1	Bielefeld	270	342	0521 964530	www.diranuk.de	Mo–Do 8:00–17:00, Fr 8:00–13:00
+31	Siamrat			273	343		www.siamrat-thai-massage-bielefeld.de
+16,28	Tagesklinik Ost der Klinik für Psychiatrie und Psychotherapie	Herforder Straße 26	Bielefeld	266	356	0521 9228450	www.evkb.de/psychiatrie
+5	Dr. Lorenz		Bielefeld	272	358	0521 5205141	praxislorenz.de	Mo, Mi, Fr 9:00–13:00, Di, Do 14:00–18:00; Feiertag zu
+70	Raum&Zeit	Herforder Straße 22-24	Bielefeld	262	361		www.raumundzeit-owl.de
+1	The Dental Company	Neumarkt 3a	Bielefeld	258	370	0521 99989170	thedentalcompany.de	Mo–Fr 8:00–13:00, Mo 14:00–17:00, Di 14:00–19:00, Mi 14:00–16:00, Do 14:00–17:30
+72	Stadtbibliothek Bielefeld	Neumarkt 1	Bielefeld	267	371	0521 515000	www.stadtbibliothek-bielefeld.de	Mo–Sa 10:00–20:00; So 10:00–16:00; 24., 31. Dez zu; Feiertag zu
+45				310	388
+87	Welthaus Bielefeld e.V.	August-Bebel-Straße 62	Bielefeld	267	396	0521 98648 0	www.welthaus.de	Mo–Fr 9:00–13:00, 15:00–18:00
+29	Medizinische Fußpflege Paulin	Herforder Straße 93	Bielefeld	327	397	01522 3464511		Montag–Freitag Termine nach Vereinbarung
+31	Siri Thai Wellnessmassagen	August-Bebel-Straße 35	Bielefeld	297	399	0521 96781820		Mo–Fr 10:00–19:00, Sa 10:00–18:00
+48	Berufskolleg für Gymnastik	August-Bebel-Straße 57	Bielefeld	277	399
+70	room fox	Eckendorfer Straße 2-4	Bielefeld	307	446	0521 96289030	bielefeld.room-fox.de
+34,33	Flow Pilates	Dr. Viktoria-Steinbiß-Straße 11	Bielefeld	254	447		flow-bielefeld.de
+23	Substitutionspraxis Stephan Hübener	Borsigstraße 13	Bielefeld	295	453	0521 96780 91		Mo–Fr 12:30–15:30; Sa, So, Feiertag 11:00–12:00
+45				265	470
+33	A.I. Fitness	Werner-Bock-Straße 36	Bielefeld	251	490	0521 9779691	www.ai-fitness.de
+39	Seidensticker Halle	Werner-Bock-Straße 35	Bielefeld	257	511		http://www.seidensticker-halle.de/deu/fuer-veranstalter/seidensticker-halle/seidensticker-halle.html	Je nach Veranstaltung geöffnet.
+66	Feuerwehrmuseum	Am Stadtholz 18	Bielefeld	254	536	0521 512301	http://www.feuerwehr-museen.de/20-museen/bielefeld_info.html	Nach Vereinbarung
+38	TUS-Ost e.V.			278	622	0521 37922	www.tus-ost.de
+39	PAT	Bleichstraße 134	Bielefeld	299	690
+29	Fußpflegepraxis Petra Richter	Bleichstraße 134	Bielefeld	300	692	0521 321474
+1	Groß-Schuster	Bleichstraße 219	Bielefeld	312	715	0521 37913		Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+1	Dr.med.dent. Christian Oles	Meinolfstraße 6	Bielefeld	299	716	0521 3 72 26	www.zahnarzt-oles.de	Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00
+23	Dr. Thomas Schrewe	Meinolfstraße 4	Bielefeld	297	718	0521 322000	hausarztpraxis-meinolfstrasse.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+8	Orthopädische Praxis Brzostowska	Meinolfstraße 2	Bielefeld	295	720	0521 322040
+86	Nachbarschaftszentrum Meinolfstraße	Meinolfstraße 4	Bielefeld	297	720	0521 9320216	awo-bielefeld.org/blog/aktivitaetenzentrum-meinolfstrasse/	Mo–Do 9:30–17:00, Fr 9:30–14:00, So 14:00–17:00
+26	Active Ergo	Vogtweg 2	Bielefeld	301	720	0521 322024	ergo-trawinski.de	Mo–Mi 9:00–15:00, Fr 9:00–14:00; Feiertag zu
+32	Elisabeth Peters	Ziegelstraße 35a	Bielefeld	334	722	0521 4895149
+44				255	738
+0	C/O MEDIC	Am Venn 14	Bielefeld	278	772	0521 31031	www.co-medic.de	Mo–Do 8:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+36				270	774
+44				271	798
+39	Sport- und LernPark			348	822
+44				257	858
+49	Boulderhalle Bootshaus			296	895		www.boulderhallebootshaus.de
+0	Hausarztzentrum Heepen	Alter Postweg 34	Bielefeld	287	987	0521 332371	http://www.praxis-heepen.de	Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Krankengymnastik Gudrun Stettler	Alter Postweg 36	Bielefeld	285	993	0521 333155
+44				290	1001
+40	Familienbad & Sauna Heepen	Schlauden 11	Bielefeld	305	1001		www.bbf-online.de/baeder-und-saunen/familienbad-sauna-heepen.html
+3	Gyn Heepen	Robert-Koch-Straße 8	Bielefeld	276	1003			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+1	Dr. Michael Thomas	Robert-Koch-Straße 3	Bielefeld	280	1005	0521 330798
+44				287	1022
+45				333	1029
+1	Zahnarztpraxis Dr. Claudio Marinello	Potsdamer Straße 8	Bielefeld-Heepen	277	1030	052199988990	www.zahnarzt-heepen.de	Mo–Do 8:00–18:00, Fr 8:00–13:00
+2	Praxis für Kieferorthopädie Dr. Birgitta Marinello	Potsdamer Straße 8	Bielefeld-Heepen	277	1030	052199988980	www.kfo-heepen.de	Mo–Do 8:00–18:00, Fr 8:00–12:00
+38,82	Heeper Schachclub von 1973			324	1035		www.heeperschachklub.eu
+72	Stadtteilbibliothek Heepen	Heeper Straße 442	Bielefeld	324	1036	0521 512456	stadtbibliothek-bielefeld.de/open/Bibliotheken/Stadtteilbibliotheken/Heepen
+10	Michael Bexten	Potsdamer Straße 9	Bielefeld	273	1036	0521 332550
+7	Dr. med. Heiko Winkler	Potsdamer Straße 9	Bielefeld	273	1036	0521 331122		Mo, Di 8:30–12:00, 15:00–18:00; Mi 8:30–12:00; Do 8:30–12:00, 16:00–19:00; Fr 8:30–12:00, 14:00–16:00
+6	Augenarztpraxis Dr. med. Lutz Neumann	Potsdamer Straße 9	Bielefeld	275	1036	0521333484	http://www.augenarztheepen.de	Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+75	Tanzschule Detlef Lukas	Vogteistraße 2	Bielefeld	330	1036	0521 336099
+33	Easy Fitness Club			314	1043	0521 16413532	easyfitness.club/studio/easyfitness-ems-bielefeld/	Mo–Fr 10:00–20:00; Sa 10:00–14:00
+1	Dr. med. dent. Marc Kube	Salzufler Straße 8	Bielefeld	319	1048
+24	Physiotherapie Praxis Sascha Köstner	Salzufler Straße 11	Bielefeld	321	1049	0521 45366991	www.physio-heepen.de
+8	Dr. med. Holger Schwarz	Salzufler Straße 10	Bielefeld	317	1050	0521 332822		Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–17:00
+24	Ronald Wirenga	Salzufler Straße 10	Bielefeld	317	1050	0521 335480	http://www.wierenga.de	Mo–Fr 8:00–18:00
+8	Dr. med. H. Schröder	Salzufler Straße 12	Bielefeld	316	1051	0521 332822
+33	Fitomat			309	1051		fitomat.com/de/fitnessstudios/fitomat-bielefeld-heepen	Mo–So 6:00–22:00
+17	Junkermann & Palka	Salzufler Straße 12	Bielefeld	315	1052			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+33	fitbox	Hillegosser Straße 32	Bielefeld	300	1053		www.fitbox-heepen.de	Mo–Sa 9:00–14:00; Di, Mi, Fr 9:00–20:00
+86	HOTSPOT	Altenhagener Straße 8	Bielefeld	326	1056		evangelische-jugend-bielefeld.de
+24	Carina Sundermann Praxis für ganzheitliche Physiotherapie	Salzufler Straße 20	Bielefeld	311	1061	0521 96296560
+44				323	1074
+75	Linedance4all	Salzufler Straße 39	Bielefeld	305	1078		www.linedance4all.de
+27	Sprach-stark Praxis für Logopädie			276	1083
+29	Olga Epp			276	1083
+24	PhysioAktiv	Hillegosser Straße 69	Bielefeld	276	1083	0521 9875283
+31	Himmelsblume Massage Salon	Amtmann-Bullrich-Straße 10	Bielefeld	312	1091		himmelsblume-massage.de
+0,10,11	Hausärzte Heepen	Salzufler Straße 63	Bielefeld	289	1109	0521 332201	hausarzt-bielefeld.de	Mo–Fr 7:30–13:00; Mo, Di, Do 15:00–18:00
+38,41	Clubhaus Fußballabteilung SpVg Heepen	Lübrasser Weg 31	Bielefeld	269	1170		www.sv-heepen.com
+38,60	Schützengesellschaft des Amtes Heepen e.V.	Salzufler Straße 108	Bielefeld	269	1186
+60	Schießstand Schützenberg			269	1188
+42	Tennisplätze SpVg Heepen			259	1207		www.sv-heepen.com
+38,42	Clubhaus Tennisabteilung SpVg Heepen	Bentruperheider Weg 14	Bielefeld	257	1212		www.sv-heepen.com
+0	Gemeinschaftspraxis für Allgemeinmedizin	Bentruperheider Weg 7	Bielefeld	263	1221	0521 333312	arztpraxis-heepen.de	Mo–Do 8:00–12:30, 16:00–18:00; Mi, Fr 7:00–12:30
+46				308	2604
+86	Jugendtreff "Haus"	Max-Planck-Straße 76	Bad Salzuflen	311	2609
+45				308	2611
+44				311	2611
+44				270	2719
+87	CVJM Vereinsheim	Lambrachtweg 10	Lage	272	2722
+66	LWL-Museum Ziegelei Lage			252	2784	05232 9490 0	ziegelei-lage.lwl.org/en/	Di–So 10:00–18:00; Mo zu
+66	Ziegelei Lage	Sprikernheide 77	Lage	258	2790			Di–So 10:00–18:00; Mo zu
+45				279	3331
+23	Dr. med Lenger	Dorfstraße 18 A		253	3340	05261 68071
+45				325	3342
+24	Reha Lemgo	Am Bauhof 16	Lemgo	283	3709		www.reha-lemgo.de	Mo, Do 7:30–21:00, Di 7:30–20:30, Mi, Fr 7:30–19:00, Sa 9:00–13:00; So, Feiertag 10:00–14:00
+39	West-Alm			311	3718
+75	Tanz Treff Hey	Herforder Straße 43-45	Lemgo	290	3874	05261 12877
+31	Massagepraxis Irene Häger	Grünstraße 4	Lemgo	290	3910	05261 13663	praxis-irene-haeger.de
+5	Hautarztpraxis Ala Mohamed und Ahmad Almasri	Johannistorwall 1	Lemgo	288	3928	05261 6673210	dermatologiemohamed.de
+1	Rullmann	Engelbert-Kämpfer-Straße 10	Lemgo	275	3934
+0,10	Dr.med. Dannenberg	Engelbert-Kämpfer-Straße 10	Lemgo	274	3934	05261 16171		Mo–Fr 8:30–12:00, Di 16:00–18:00
+36				292	3936
+6	Augenarztpraxis Lemgo	Engelbert-Kämpfer-Straße 34	Lemgo	256	3939	05261 779988 0	doc4eye.de/die-klinik/praxis-lemgo	Mo–Fr 8:00–12:00; Mo, Do, Di 14:00–17:30
+24	Dr. Pohl - Physiotherapie Bangemann - Rehasport MobiLe	Klingenberg 18	Lemgo	274	3942
+3	Ärztehaus	Klingenberg 18	Lemgo	275	3942	05261 13310	dr-c-lehnert.de
+31	Thai Spa Lemgo	Mittelstraße 136	Lemgo	284	3942	052618086886		Di–Fr 10:00–18:00; Mo zu; Sa 10:00–16:00
+39	Sporthalle EKG			267	3949
+39	Neue Sporthalle EKG			273	3949
+73	Musikschule der Alten Hansestadt Lemgo	Slavertorwall 5-7	Lemgo	303	3951
+24	Maik Beckmeier	Echternstraße 126	Lemgo	297	3955	05261 4603	maiks-physio.de
+59	Lemgoer Eiswelt			281	3961		lemgoer-eiswelt.de
+26	Ergotherapie Meier & Pahne	Mittelstraße 118	Lemgo	285	3961	05261 187644	http://ergolemgo.de	Mo–Fr 10:00–18:00; So 10:00–16:00
+27	Wortwirbel			292	3966			Siehe Aushang
+4	Kinderarzt-Praxis Dr. med. Günter Menge & Dr. med. Martin Bruns	Mittelstraße 112	Lemgo	286	3967	05261 4156	http://kinderarztpraxis-menge-bruns.de	Mo–Fr 8:00–12:30, Mo, Do, Di 15:00–18:00; So, Feiertag zu
+24	Therapieforum Alexandra Sumbulidse	Puckewese 21a	Lemgo	308	3969		www.therapiepraxis-sumbulidse-lemgo.de
+29		Echternstraße 106	Lemgo	293	3981	0170 7134389
+30	Frauke Deppner			275	3990	05261 660380	praxis-depner.de	Termine nach Vereinbarung
+66	Museum Hexenbürgermeisterhaus			250	3992
+24	Anne Hunold	Echternstraße 76	Lemgo	293	4007	05261 14962
+80	Hansakino	Neue Torstraße 33	Lemgo	296	4007	05261 188500	kino-lemgo.de/kino/home/city160
+23	Dr. Gruß & Seebeck			301	4008
+10	Dr. med. Yan Willière	Leopoldstraße 1-3	Lemgo	302	4009	05261 4387		Mo, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+8	Dr. Hueck	Leopoldstraße 1-3	Lemgo	302	4009	05261 2889970	http://dr-hueck.de	Mo–Fr 8:00–12:00; nach Vereinbarung
+23	Dr. Trojca			302	4009
+31	Sangsuree's Thaispa & Beauty	Neue Torstraße 26	Lemgo	295	4009			Mo–Fr 10:00–18:00; Sa 10:00–16:00
+5	Dr. med. Karl-Hubertus Bonmann	Leopoldstraße 9	Lemgo	306	4009	05261 4307
+1	Dr. Giebel	Leopoldstraße 29	Lemgo	317	4011	05261 4872
+10,0	Internistische Gemeinschaftspraxis Dr. med. Hüttenbrink, Dr. med. Stückemann	Leopoldstraße 6a	Lemgo	304	4013	05261 4848		Mo–Fr 7:30–12:30, Mo, Di, Do 14:30–17:30
+24	Reha Am Wall	Leopoldstraße 2	Lemgo	301	4013	05261 6678412	http://reha-am-wall.de	Mo–Di 8:00–20:00; Fr 8:00–17:00; Sa, So, Feiertag zu
+3	Frauenärztin Dr.med. Elke Hoburg	Leopoldstraße 2	Lemgo	301	4013	05261 17999		Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+24	Praxis für Physiotherapie	Echternstraße 55	Lemgo	289	4019	05261 8088808	http://ganzheitlichetherapie-lemgo.de	Mo–Di 9:00–20:00; Feiertag zu
+17	Praxis für Urologie	Echternstraße 62	Lemgo	292	4020	05261 13044	http://urologie-lemgo.de	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00; und nach telefonischer Vereinbarung
+1	Kirsten Asmus	Mittelstraße 46	Lemgo	285	4022	05261 4028
+39	TV-Halle	Pideritstraße 19	Lemgo	318	4025
+1	Tellmanns	Papenstraße 18a	Lemgo	272	4030	05261 4430	www.tellmanns.de	Mo–Di, Do 8:00–12:00, 14:00–17:30; Mi 8:00–12:00; Fr 8:00–13:00
+0	Steffen de Witt	Mittelstraße 25	Lemgo	281	4041	05261 4928	http://steffen-de-witt.sutterpages.de	Mo–Fr 7:45–12:00, Mo 14:30–16:00, Di 15:30–18:00, Do 15:30–17:00
+1	F. Alam			280	4047			Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi 8:00–13:00; Fr 8:00–14:00
+39	Sportplatz Jahnplatz	Pideritstraße 15	Lemgo	309	4048
+72	Stadtbücherei Lemgo	Papenstraße 40	Lemgo	272	4050		http://www.stadtbuecherei-lemgo.de	Di–Do 10:00–13:00, 14:30–18:00; Fr 10:00–13:00; Sa 10:00–12:00
+1	Rottmann	Spiegelberg 2	Lemgo	334	4052			Mo, Di, Do 8:30–12:30, 14:30–18:00; Mi 8:30–13:00
+1	Praxis Dr. Christian M. Soyka	Papenstraße 42	Lemgo	272	4052	05261 17006	soyka-zahnheilkunde.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+1	Dr. Michl	Papenstraße 52	Lemgo	275	4061	05261 5311	doktor-z.net
+39	Volker-Zerbe-Sporthalle			326	4069
+1	Dr. Lorenz	Ostertor 1	Lemgo	275	4070	05261 10020		Mo, Di, Do 8:30–12:00, 16:00–18:00; Mi, Fr 8:30–12:00; Sa, So, Feiertag zu; nach Vereinbarung
+6	Mario Schmitz	Ostertor 1	Lemgo	275	4070	05261 940100	augenarzt-lemgo.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00; Sa, So, Feiertag zu; nach Vereinbarung
+30	Naturheilpraxis Muktí Dhan für Menschen	Ostertor 1	Lemgo	277	4070	05261 6673088	mukti-dhan.de	Nach Vereinbarung
+46				329	4070
+0,29	Gemeinschaftspraxis Diefenbach	Ostertor 1	Lemgo	276	4070	05261 5341		Mo–Fr 8:30–12:00; Mo, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+1	KFO Kieferchirogie	Ostertor 2	Lemgo	281	4072	05261 5554	kfodremmerich.de
+52				271	4073
+86	Seniorenbegegnungsstätte Kastanienhaus	Kastanienwall 7-9	Lemgo	273	4076	05261 5601	http://kastanienhaus.de	Mo–Fr 9:30–12:30, 13:30–17:30; Sa, So, Feiertag zu
+4	Holger Carsten Wiemers	Bismarckstraße 10	Lemgo	275	4085
+27	Andreas Burre			259	4121
+73	Musikschule Ingo Otte			260	4129
+66	Museum Junkerhaus Lemgo	Hamelner Straße 36	Lemgo	258	4176	05261 667695	http://junkerhaus.de	1. Apr–31. Okt Di–So 10:00–17:00, 1. Nov–31. März Fr–So 11:00–15:00
+45				312	4228
+44				310	4232
+0	Praxis Müller und Ratsch	Voltmannstraße 140	Bielefeld	445	50			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+1	Leibovici	Voltmannstraße 140	Bielefeld	445	51			Mo, Di, Do 8:30–12:30, 15:00–18:00; Mi, Fr 8:30–12:30
+5	Krefting	Voltmannstraße 140	Bielefeld	445	51			Mo–Do 9:00–12:00, Fr 9:00–13:00, Mo, Di, Do 15:00–18:00
+15,16,17,28	überörtliche Gemeinschaftspraxis Neurologie | Psychiatrie | Psychotherapie | Geriatrie	Voltmannstraße 140	Bielefeld	445	51		nervenaerzte.com	Mo–Fr 8:00–12:30, Mo, Di, Do 14:00–18:00
+3	Dr. Sklenarz	Kurt-Schumacher-Straße 17	Bielefeld	357	58	0521 104699	www.praxis-sklenarz.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+0	Gemeinschaftspraxis Dr. Adam & Dr. Diener	Kurt-Schumacher-Straße 17	Bielefeld	357	58	05213295300	http://praxis-adam-diener.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+8	Orthopädische Gemeinschaftspraxis am Bültmannshof	Kurt-Schumacher-Straße 17	Bielefeld	357	61	0521 101011	http://www.ogab.de	Mo–Fr 8:30–11:30; Mo, Di, Do 8:30–11:30, 15:00–17:00
+24	Physiotherapie am Bültmannshof	Jakob-Kaiser-Straße 3a	Bielefeld	355	74		www.physio-bueltmannshof.de
+44				393	79
+1	Zahnärzte am Bültmannshof	Jakob-Kaiser-Straße 8	Bielefeld	354	82			Mo–Fr 8:00–13:00, 14:00–18:00
+34,33	Personal Yoga Roland Graf			392	122
+34	Personal Yoga Graf	Schloßhofstraße 118	Bielefeld	391	123		yoga-graf.de
+44				353	136
+33	aktiv-Studio	Am Brodhagen 54	Bielefeld	429	144		www.btg-bielefeld.de/aktiv-studio/
+10	Internistin Dr. med Swetlana Friesen	Schloßhofstraße 90	Bielefeld	379	150
+29	med. Fußpflege & Kosmetik am Schloßhof	Schloßhofstraße 87a	Bielefeld	374	155	0521 888207
+38,42,46,48	Sportplatz am Brodhagen/BTG Sportplatz	Am Brodhagen 54	Bielefeld	434	157		www.btg-bielefeld.de
+44				426	162
+49		Am Brodhagen 36	Bielefeld	413	162
+45				423	164
+44				383	178
+1	Zahnarzt am Meierteich - Tobias Oschmann	Jöllenbecker Straße 165	Bielefeld	419	227	0521 880529	www.zahnarzt-oschmann.de	Mo, Do 8:00–13:00, 15:00–18:00; Di 8:00–13:00, 15:00–20:00; Mi, Fr 8:00–13:00
+86	Mehrgenerationshaus Heisenbergweg	Heisenbergweg 2	Bielefeld	354	229	0521 96207 03	www.awo-bielefeld.de/index.php?id=77
+1	Praxis Dr. Linke	Jöllenbecker Straße 119	Bielefeld	368	231
+7	HNO-Praxis Dr. Betow	Jöllenbecker Straße 119	Bielefeld	368	231
+0,30,10	Praxisgemeinschaft am Nordpark (Dr. Mielke und Dr. Delius-Balz)	Jöllenbecker Straße 119	Bielefeld	367	231	0521 88 97 88
+28	Guhra			379	233		http://www.praxis-konstanze-guhra.de
+24	Physio connect			380	233		physio-connect.de
+6	Steinhäuser	Apfelstraße 8	Bielefeld	381	251			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+86	Jugendkirche luca	Gunststraße 20	Bielefeld	448	254		http://luca-bielefeld.de
+36				433	254
+1	Dr. med. dent. Markiewicz	Apfelstraße 23a	Bielefeld	393	257	0521 89 13 31	http://www.dr-markiewicz.de	Mo 8:30–12:00, 14:30–18:00; Di 8:30–12:00, 15:00–19:00; Mi 8:30–12:00; Do 8:30–12:00, 15:00–18:00; Fr 8:30–13:00
+45				368	262
+44				373	265
+41	Sportanlage Sudbrack	Am Meierteich	Bielefeld	441	271		www.scb04-26.de
+44				444	285
+54	Filz-Miniaturgolfanlage Nordpark	Bünder Straße 25a	Bielefeld	385	297	0521 9850664	minigolf-bielefeld.de/nordpark	Apr–Okt Mo–Sa 14:00–20:00; Sa 14:00–20:00; So, Feiertag 11:00–20:00
+86	YAY Bielefeld	Meller Straße 77	Bielefeld	382	340		yay.plus	Mo 16:00–21:00; Di 16:00–21:00
+86	Frauenkulturzentrum	Sudbrackstraße	Bielefeld	385	340	0521 68667	fraze.de
+16,28	Klinik für Psychotherapeutische und Psychosomatische Medizin	Schildescher Straße 103p	Bielefeld	424	386	0521 772 75901	evkb.de/psychosomatik
+22	Johannesstift	Schildescher Straße 99	Bielefeld	424	402	0521 772 702	evkb.de/ueber-uns/standorte-anfahrt/johannesstift/
+45				370	458
+30,31	Ayurveda Massagen	Engersche Straße 23	Bielefeld	450	464		ayurveda-bielefeld.de
+33	Fitness First	Stadtheider Straße 10	Bielefeld	373	527	0521 93844362	www.fitnessfirst.de/clubs/bielefeld-mitte	Mo–Fr 6:00–23:00, Sa–So 9:00–20:00
+62	LaserZone Bielefeld LaserTag	Stadtheider Straße 14	Bielefeld	381	534	0521 14259130	www.laserzone.de
+49	Bloc Buster	Herforder Straße 265a	Bielefeld	396	660	0521 30449108	bielefeld.blocbuster.net	Mo 14:00–22:00; Di 10:00–22:00; Mi 14:00–22:00; Do 10:00–22:00; Fr 14:00–22:00; Sa–So 10:00–22:00; Feiertag 10:00–22:00
+33	FitX	Herforder Straße 271	Bielefeld	396	670	0521 98837023	www.fitx.de/fitnessstudios/bielefeld-mitte
+81	Hackerspace Bielefeld e.V.	Blomestraße 27	Bielefeld	369	691	0521 337 32 2 42	space.bi
+75	Let's Dance	Herforder Straße 285	Bielefeld	404	708	0521 9883708	www.lets-dance-tanzschule.de
+87	Bosniakischer Kulturverein Selam e. V.	Ziegelstraße 67	Bielefeld	360	713		dzemat-bielefeld.de.tl/Home.htm
+33	McFit	Eckendorfer Straße 85-87	Bielefeld	375	737			Immer offen
+69	Ballorig			388	741	0521 58811388	www.ballorig.de/bielefeld/kontakt
+21	Zentrum für Nierenerkrankungen, Bluthochdruck und Dialyse	Eckendorfer Straße 93	Bielefeld	387	761	0521 1360430	http://www.bielefelder-dialysezentrum.de
+13	Gastroenterologisches Zentrum Dr. Heuer	Eckendorfer Straße 93	Bielefeld	387	762	0521 40078 0	www.dr-med-heuer.de	Mo–Do 8:00–18:00; Mi, Fr 8:00–14:00
+24	Zentrum für Physiotherapie	Eckendorfer Straße 93	Bielefeld	388	763	0521 751243	www.zfp-bielefeld.de	Mo–Do 7:30–21:00; Fr 7:30–20:00
+33	Amboss Athletics	Töpferstraße 6	Bielefeld	397	799	01736661969	iamboss.de
+41	Soccer1			399	1040
+39	Turnhalle Leese	Wittighöfer Straße 1	Lemgo	436	3592
+45				369	3875
+31	Praxis für Energiearbeit	Johann-Sebastian-Bach-Straße 14	Lemgo	382	3946	05261 4827	http://elke-saada.de	Termine nach Vereinbarung
+29	Podologie Waldhoff	Slavertrift 27	Lemgo	356	3970	05261 2829441		Nach Vereinbarung
+31	Wellness Viktoria	Düsterntwete 18	Lemgo	429	3980	0151 11270871	www.wellness-viktoria.de
+22	Klinikum Lippe Lemgo	Rintelner Straße 85	Lemgo	377	4003
+23	Schlaflabor			394	4014
+16	Tagesklinik Lemgo	Rintelner Straße 83	Lemgo	381	4015	05261 77060 0	http://tk-lemgo.de	Mo–Fr 8:00–16:30; Termine nach Vereinbarung
+8,19	Dr. med. Jan-Hendrik Farwick	Rintelner Straße 83	Lemgo	380	4015	05261 17064	http://medicum-lemgo.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–17:00; Sa, So, Feiertag zu; nach Vereinbarung
+15	Neuropraxis Lemgo	Rintelner Straße 83	Lemgo	380	4015	05261 6607280	mvz-lippe.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 7:30–11:30; nach Vereinbarung
+8,19	Facharzt für Chirurgie und Unfallchirurgie Volker M.H. Broy	Rintelner Straße 83	Lemgo	380	4015			Mo–Fr 8:00–13:00, Mo–Di 15:00–18:00, Do–Fr 15:00–18:00; Sa, So, Feiertag zu
+21	PHV-Dialysezentrum Lemgo			379	4015		phv-dialyse.de/lemgo/	Mo 8:00–16:00, Di 8:00–12:00
+17	Wali Heleis	Rintelner Straße 83	Lemgo	379	4015		heleis-urologie.de	Mo, Di, Do 8:00–12:30, 15:00–18:00; Mi, Fr 8:00–12:30; Operationen Nach Vereinbarung
+29	Podologie im Medicum Lemgo	Rintelner Straße 83	Lemgo	379	4015	05261 7787553		Nach Vereinbarung
+0,25	Dr. med Ahmad Hassan	Rintelner Straße 83	Lemgo	379	4015	05261 9363 11	http://hassan-lemgo.de	Mo–Fr 7:30–12:00; Mo, Di, Do 15:00–17:00; Sa, So, Feiertag zu
+23	Geriatrische Tagesklinik			380	4017
+26,24	Rehaktivrügge	Rintelner Straße 83	Lemgo	380	4020	05261 2727	http://rehaktivruegge.de	Mo–Do 8:00–21:00, Fr 8:00–18:00; nach Vereinbarung
+45				355	4106
+50				353	4106
+45				361	4137
+51	Hansetrail #1		Lemgo	434	4296	05261 217082 0		Immer offen
+44				481	15
+1	Zahn & Seele	Voltmannstraße 157	Bielefeld	458	59	0521 55770030	www.zahn-seele.de	Mo–Fr 8:00–13:00, 14:00–18:00
+3	Sander	Voltmannstraße 158	Bielefeld	454	63			Mo–Do 8:30–11:00, Mo, Di 15:00–17:00, Do 16:00–19:00, Fr 9:30–14:00
+1	Schmelzer	Voltmannstraße 158	Bielefeld	454	63
+0	Hausarztpraxis Lilia Sander	Voltmannstraße 158	Bielefeld	455	64		www.praxissander.de	Mo, Do 7:30–12:00, 15:00–18:00; Di 7:30–14:00; Mi, Fr 7:30–12:00
+44				543	68
+28	Praxis für Psychotherapie Dominik Bruhn	Leiblstraße 21	Bielefeld	499	70		praxisbruhn.de
+44				457	74
+44				502	89
+36				474	152
+44				473	154
+4	Praxis für Kinder- und Jugendmedizin Babenhausen	Splittenbrede 1	Bielefeld	544	184	0521 890054	http://www.kinderaerzte-bielefeld-babenhausen.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00
+31	Moel Massagestudio	Straßburger Straße 5	Bielefeld	498	185	01607710001	moel-massage.de
+44				458	186
+86	Teestube Bielefeld	Weihestraße 13		451	192	0521 16398300	teestube-bielefeld.de	Fr 20:00–23:59
+1	Eck Zahn	Jöllenbecker Straße 289	Bielefeld	525	195		www.eckzahn-bielefeld.de
+0	Dr. med. Yvonne Winter	Jöllenbecker Straße 274	Bielefeld	514	209	0521 5215100	www.praxis-winter.net	Mo–Do 8:00–11:30; Mo–Di, Do 15:00–17:30; Fr 8:00–13:00
+44				501	336
+50				495	347
+52				504	349
+33	Fit im Freien	Hohes Feld 9	Bielefeld	456	356	0179 8004186	www.fit-im-freien.de
+45				460	424
+24,31	Praxis für Krankengymnastik / Massage	Beckhausstraße 122	Bielefeld	458	442
+72	Stadtteilbibliothek Schildesche	Apfelstraße 210	Bielefeld	542	444	0521 51 2454	www.stadtbibliothek-bielefeld.de/open/Bibliotheken/Stadtteilbibliotheken/Schildesche
+1	Zahnarztpraxis Matthias Einenckel	Beckhausstraße 210	Bielefeld	534	482
+44				517	542
+28	Praxis für Psychoanalyse und Psychotherapie Maria-Theresia Pilligrath	Auf der Feldbrede 29	Bielefeld	549	559	0521 872378	www.psychotherapie-praxis-pilligrath.de
+45				503	572
+28	Praxis für spirituelle Psychologie Vandan Ulf Münkemüller			477	873	05211 6449890		Mo–Fr 12:00–19:30
+23	Praxis Ulrich Falkenstein			478	873	05211 6449888
+44				457	921
+86	Kunst- und Kulturhaus	Rabenhof 71	Bielefeld	506	942		www.kuku-bielefeld.de
+72	Stadtteilbibliothek Baumheide	Rabenhof 76	Bielefeld	509	950	0521 51 3982	stadtbibliothek-bielefeld.de/open/Bibliotheken/Stadtteilbibliotheken/Baumheide
+36				505	1008
+38	TSV Altenhagen 03	Kafkastraße 90	Bielefeld	478	1521
+79	Retzer Bühne			491	3010		www.retzer-buehne.de
+29	Susanne Stratmann - Fußpflege	Knopheider Weg 28	Lemgo	502	3782	05261 17924
+45				495	3848
+23	Therapeutisches Zentrum	Volkeningweg 5	Lemgo	508	4034
+28	Psychologische Ambulanz im Haus Ahorn			490	4041
+23	allgemeine medizinische Ambulanz			520	4058
+39	Sporthalle	Alter Rintelner Weg 28a	Lemgo	498	4066
+64	Rotwild-Gehege			468	4155			Immer offen
+64	Wildschwein-Gehege			543	4158			Immer offen
+44				568	88
+33	Lebensraum EOS			580	160		lebensraum-eos.de
+10,14	Arztpraxis Nezatek Cevik	Horstheider Weg 91	Bielefeld	559	268
+10,14,13	Arztpraxis Dr. med. Horst Lindrath	Horstheider Weg 91	Bielefeld	558	268
+0,30	Arztpraxis Ralf Hunold	Horstheider Weg 91	Bielefeld	558	268		hausarzt-hunold.de
+1	Zahnarztpraxis Dr. Arnholz	Horstheider Weg 91	Bielefeld	558	269	0521 8949898	www.zahnaerzte-arnholz.com	Di 8:00–12:00, Mo, Di 14:30–19:00, Mo, Mi, Do 8:00–12:00, Mi, Do 14:30–18:00, Fr 8:00–13:00
+44				567	350
+42	Tennispark Bielefeld			612	428
+33	all inclusive Fitness	Apfelstraße 245	Bielefeld	577	428		www.ai-fitness.de/studios/bielefeld-schildesche	Mo–Fr 6:00–24:00; Sa–So 7:00–22:00; Feiertag 7:00–22:00
+70	Escape Game Bielefeld	Apfelstraße 245	Bielefeld	572	433		escapegame-bielefeld.de
+27	Sprachraum	Westerfeldstraße 37	Bielefeld	580	453	0521 58948384	sprachraum-praxis.de
+7	HNO-Praxis Dr. Schweppe	Beckhausstraße 236	Bielefeld	560	477	0521 8016161	hno-schweppe-bielefeld.de	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–17:30; Feiertag zu
+33	CircleOne			571	493		circleone.de/boutique-fitnessstudio-in-bielefeld/
+86	HOT Schildesche	Ringenbergstraße 14	Bielefeld	553	524		www.pv-schildesche-joellenbeck.de/pv-sj/index.php?ber_id=2209&inh_id=7022	Mo 15:00–19:00; Di–Mi 15:00–20:00; Do–Fr 13:30–20:00; Sa 12:00–18:00
+33	Bionic	Westerfeldstraße 1	Bielefeld	568	525	0521 39972518	bionic-sport.de
+3	Frauenärztin Dr. med. Anke Bochert	Engersche Straße 169		575	529	0521 82047	www.gyn-drbochert.de/kontakt-und-sprechzeiten	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00
+0	Hausarztpraxis Fethiye Baysal & Dr. med Angela Gilles	Engersche Straße 169		575	529	0521 81160	hausarztpraxis-schildesche.de	Mo 8:00–13:00, 15:00–17:00; Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+5	Hautarztpraxis Dr. med. Thomas Schrenker	Engersche Straße 175	Bielefeld	581	534	0521 85045		Mo–Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–14:00
+33	Vakushape	Engersche Straße 172	Bielefeld	578	536		www.vakushape.de	Mo–Fr 9:00–13:00, 15:00–19:00; Sa 9:00–13:00; So, Feiertag zu
+1	Zahnärzte am Obersee	Engersche Straße 197	Bielefeld	609	554
+54	Minigolfanlage Obersee			595	594
+46				586	596
+36				558	604			Immer offen
+67	Findlingsberg			599	821
+42,41,43	Sportlife Sport- und Gesundheitszentrum Bielefeld Milse			568	1088		www.sportlife-milse.de
+24	Gesundheitszentrum Physio-fit			569	1088		www.physio-fit-bielefeld.de
+23	Rolf Herbert Müller	Azorenstraße 10e	Bielefeld	621	1182	0521 9774774	r-h-mueller.de/r-h-mueller/
+45				581	1274
+44				579	1276
+56	Gut Vinnen	Vinnen 2	Bad Salzuflen	612	1730
+86	Jugendzentrum Lockhausen	Leopoldshöher Straße 5a	Bad Salzuflen	625	1821		www.pro-regio-verein.de/jz-lockhausen/index.shtml
+39	Schulsporthalle			638	1838
+23	Hans Ulrich Bautz	Brökerweg 1	Bad Salzuflen	590	2283	052 22 79 56 77
+1	Dietlind und Hannes Jost	Bielefelder Straße 27	Bad Salzuflen	587	2285	052 22 797 989
+1	Brand und Yildiran	Brökerweg 1	Bad Salzuflen	590	2285	052 22 73 311
+86	Kinder- und Jugendhaus Werl-Aspe	Brökerweg 2	Bad Salzuflen	596	2292	05222 70048	kjh-werl-aspe.de
+10	Dr. med. Thomas Möllers	Bielefelder Straße 34b	Bad Salzuflen	602	2319	052 22 7 35 15
+1	Claudia Säger	Bielefelder Straße 32	Bad Salzuflen	605	2326	05222 3683100	www.zahnarztpraxis-saeger.de	Mo 10:00–19:00, Di–Do 8:00–17:00, Fr 8:00–12:00
+46				636	2386
+24	Physiotherapie Carla Seeleke	Heinrich-Büscher-Straße 39	Bad Salzuflen	572	2389	052 22 81 60 1	seeleke.de
+87	Arbeitsgruppe Naturfotografie der Heerser Mühle			594	2499		foto-ag-heerser-muehle.de
+86	@On Jugendzentrum	Uferstraße 50	Bad Salzuflen	646	2536			Di–Fr 15:00–19:00
+45				637	2672
+44				639	2673
+38,41	Vereinheim FC Union Entrup	Entruper Weg 268	Lemgo	558	3846
+63	Modellflugplatz MFC Lemgo e.V.			637	4797
+1	Zahnarztpraxis Schöndent	Jöllenbecker Straße 404	Bielefeld	723	163	0521 887555	http://www.schoendent.de	Mo 8:00–12:30, 14:30–18:00; Di, Do 8:00–12:30, 14:30–19:00; Mi, Fr 8:00–14:00
+44				671	222
+38,41,42,44	VfL Theesen 1949 e. V.	Gaudigstraße 29	Bielefeld	665	257
+38	Vereinsheim "AUSSENRUM"			666	258
+39	Sportplatz Vilsendorf			707	502
+87	Rassegeflügelzuchtverein und Naturschutzverein Brake	Lohrenkamp 50	Bielefeld	747	920
+33	All Sports – Lady Sports			734	937
+87	Heimatverein Brake			709	957
+86	Kinder- und Jugendhaus Brake	Glückstädter Straße 25	Bielefeld	742	960		www.awo-kiju-brake.de	Mo 14:00–19:00; Di 14:00–20:00; Mi 15:00–19:00; Do zu; Fr 14:00–21:00
+45				742	963
+1	Zahnärzte Brake	Braker Straße 102	Bielefeld	711	971	0521 762 110	www.zahnaerzte-brake.de	Mo–Do 7:30–19:00, Fr 7:30–13:00; Feiertag zu
+23	Dr. Niekamp			704	997
+44				740	997
+23	Dr. med. Dirk Hoffmann	Stedefreunder Straße 6	Bielefeld	703	1021	0521 771164		Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+4	Franz Storms			702	1022
+23	Medicum Brake	Waagestraße 5	Bielefeld	694	1029	0521 76511	www.medicum-brake.de
+13	Zenga Zentrum für Gastroenterologie	Waagestraße 5	Bielefeld	693	1030	0521442433	www.zenga-bielefeld.de	Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+61	Taylor's			706	1055
+39	Sporthalle Schulzentrum Aspe			650	2329
+46				652	2392
+29	Praxis für Podologie Caroline Berger	Krumme Weide 67	Bad Salzuflen	690	2512	052 22 82 016
+31	Lanna Thai Massage & Spa			698	2523	05222 2369333	www.facebook.com/Lannathai.bs	Mo–Fr 10:00–19:00; Sa 10:00–17:00
+23	Dr. med. Anke Zachäus			702	2524	05222 84410		Mo–Fr 9:00–11:00, 15:30–17:30; Mi 9:00–11:00
+24	Physiotherapie Linden	Krumme Weide 49	Bad Salzuflen	699	2528	05222 8509690	http://www.physio-danielalinden.de
+50				744	2536
+23	Birgit Zimmer			708	2568	05222 3630505	www.praxis-birgit-zimmer.de	Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+3	Dr. med. Antje Schäfer			711	2576			Mo–Do 8:30–12:00, 13:00–16:00; Mi, Fr 8:30–13:00
+86	öffentliche Begegnungsstätte (ÖBS)	Schloßstraße 29	Bad Salzuflen	718	2581		http://www.schoetmar.net/index.php?id=18
+4	Dr. med Helge Holzhausen	Begastraße 2	Bad Salzuflen	712	2582	05222 82030
+33	soul club Pilates Studio	Schloßstraße 21	Bad Salzuflen	715	2583		de.egym-wellpass.com/de-de/gym-finder/badsalzuflen-soulcubpialtesstudio	Mo–Fr 18:00–21:00; Sa 9:00–13:00
+23	Dr. med. Stefan Freitag			714	2587	05222 8509400		Mo–Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–13:00, 14:00–16:00
+23	A. Rabeneck-Specht			703	2587			Mo–Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+0	Dr. Almut Ludewig			691	2593			Mo–Do 8:00–11:30, 16:00–18:00; Mi, Fr 8:00–11:30
+73	Musikschule Bad Salzuflen	Schloßstraße 2	Bad Salzuflen	699	2595		www.musikschule-bad-salzuflen.de/html/index.php
+24	Physio Pietsch GmbH			711	2601	05222 961414	www.physiotherapie-pietsch.com	Mo–Fr 7:30–20:00
+75	Tanzschule Römkens	Lehmkuhlstraße 21	Bad Salzuflen	712	2632		www.tanzschule-roemkens.de
+33	Empire Fitness	Lehmkuhlstraße 21	Bad Salzuflen	713	2633			Mo–Fr 8:30–22:00; Sa–So 10:00–18:00
+11,10	Dr. med. Dieter Waldschmidt	Lehmkuhlstraße 46	Bad Salzuflen	689	2645
+1	Radu			702	2660	05222 82137	zahnarztpraxisradu.de
+1	Bergmann	Wasserfuhr 85	Bad Salzuflen	694	2680	05222 83060	zahnaerzte-bergmann.de
+39	Sporthaus Ehrsen	Rotkehlchenweg 2a	Bad Salzuflen	676	2689
+60	Schießbahn KKSV Breden	Im Rosenbusch 22	Bad Salzuflen	746	2797		www.kksv-breden.de
+1	Frank Bierweller			750	512			Mo–Do 8:30–12:00, Mo 15:00–18:00, Di, Do 14:00–18:00, Fr 8:30–14:00
+56	Hof Wehmhöner			809	674		www.hofwehmhoener.de
+56	Krause-Rave			802	793
+24	Praxis für Physiotherapie Requardt			808	1068		www.praxis-requardt.de
+39	Sportplatz Elverdissen an der Elverdisser Straße			842	1513
+1	Dr. Kuhlmann, Dr. Göhner, Dr. König			822	1527
+40	Sportplatz Elverdissen am Freibad			844	1665
+82	electric friends e.V.			802	2191		www.electric-friends.de
+78	Kunstwerkstatt Klemme Design			839	2321
+33	ProVita+	Werler Straße 11	Bad Salzuflen	833	2379		www.provitaplus.de	Mo–Mi 9:00–12:30, 15:00–21:00; Do 15:00–21:00; Fr 9:00–12:30, 15:00–21:00; Sa 12:00–17:00; So, Feiertag 10:00–14:00
+70	Salzufler Unterwelt	Bahnhofstraße 41	Bad Salzuflen	818	2404	05222 8060080	www.salzufler-unterwelt.de	Mo–Fr 14:15–21:30; Sa–So 9:45–21:30
+77	Volkshochschule	Hermannstraße 32	Bad Salzuflen	826	2424	05222 952 941	www.vhs-badsalzuflen.de
+40	Bega-Bad			774	2429		www.stwbs.de/baeder/bega-bad/
+44				773	2434
+46				768	2434
+33	Medio Fitness	Bahnhofstraße 25	Bad Salzuflen	808	2448
+19	Ästhetik Genesis			836	2449
+21	Dialysezentrum			826	2465	05222 59699	weinert-wolter.de	Mo–Fr 6:00–18:45; Di–Sa 6:00–13:00
+10	Weinert / Wolter			825	2466	05222 50014	weinert-wolter.de	Mo 8:00–12:30, 15:00–17:00; Di–Fr 8:00–12:30
+1	Dorothea Ioannidou			844	2471	05222 959880
+31	Suthira Spa			846	2475
+29	Podologie Behling			830	2475	0176 61346554	http://podologie-behling.de
+3	Dr. med. Stefania Alex			801	2481	05222 72099	xn--frauenrztin-bad-salzuflen-qec.de	Mo 8:00–18:00; Di 8:00–17:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 7:00–11:00
+8	Privatpraxis Sergej Becker			799	2483		www.privat-orthopaedie-becker.de
+25	Stephan Galatis	Hoffmannstraße 6a	Bad Salzuflen	799	2483	05222 17712		Mo, Di, Do 9:00–12:00, 15:30–17:30; Mi, Fr 9:00–12:00
+72	Stadtbücherei			823	2485		www.stadtbuecherei.bad-salzuflen.de
+19	Zentrum für Handchirurgie	Hoffmannstraße 8	Bad Salzuflen	795	2486	05222 62930	www.handchirurgie-salzuflen.de
+20	Diranuk Radiologie	Hoffmannstraße 8a	Bad Salzuflen	793	2489		www.diranuk.de/kontakt/bad-salzuflen-radiologie-hoffmannstrasse.html
+1	Zahnarztpraxis Dr. Jan Schürmans	Hoffmannstraße 8a	Bad Salzuflen	798	2490	05222 625850	www.schuermans.de
+8	Dr. med. Claus-Dieter Schmidt (Orthopädie)			794	2490
+11	Dr. med. Claudia Bruelheide (Kardiologie)	Hoffmannstraße 8a	Bad Salzuflen	797	2491
+8	Dr. med. C. Kuhlmann - Dr. med. J. Gartemann (Privatpraxis)	Hoffmannstraße 8a	Bad Salzuflen	797	2491
+26,4	therapie-forum / die Kinderpraxis			794	2492
+11	Diranuk Innere/Kardiologie	Hoffmannstraße 8a	Bad Salzuflen	796	2492		www.kardio-diranuk-badsalzuflen.de
+8	Dr. med. Frank Eßers (Orthopädie)			795	2492
+5	DermaVen			795	2493	05222 10776	www.dermaven-owl.de
+18	Diranuk Rheumatologie			794	2493		www.rheumato-diranuk.de
+0,10	MVZ Hausärzte Osterstraße			814	2499	05222 233 4300	hausaerzte-osterstrasse.de	Mo, Di, Do 8:00–12:20, 15:00–18:00; Mi, Fr 8:00–12:20; Sa, So zu
+39	Shotokan Karate Dojo			779	2501		www.karate-salzuflen.de
+0	Hausarztpraxis Weber			814	2505	05222 61901	www.hausarztpraxis-weber-bs.de	Mo–Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+10,0	Praxis Haso	Hoffmannstraße 13	Bad Salzuflen	781	2522	05222 12889	praxishaso.de	Mo, Di, Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00
+5	Zoubie / Looks / Grübbel			782	2522	05222 10752	hautsache-zoubie.de/praxis-bad-salzuflen	Mo–Fr 8:30–12:30; Di, Do 8:30–12:30, 14:00–17:00
+3	Dr. med. Silvia Bellwon			781	2522	05222 61442	www.frauenaerztin-badsalzuflen.de	Mo 7:45–13:00; Di 7:45–16:00; Mi 7:45–12:00; Do 7:45–14:00; Fr 9:00–11:00
+7	Schwerdt / Fonon			781	2523	05222 50011	http://www.hno-im-hoffmannspark.de	Mo, Do 8:30–12:30, 15:00–16:30; Di 8:30–12:30, 14:00–17:30; Mi, Fr 8:30–12:30
+1	Dres. Dürholt	Marienstraße 1	Bad Salzuflen	807	2524		www.dr-duerholt.de
+33	Clever fit	Hoffmannstraße 19	Bad Salzuflen	777	2530	05222 8069770	www.clever-fit.com/de/fitnessstudio-in-der-naehe/bad-salzuflen/	Mo–Fr 6:00–23:00; Sa, So 9:00–20:00
+40	Hallenbad Lohfeld			765	2645		www.stadt-bad-salzuflen.de/freizeit-sport-kultur/sport-und-baeder/hallenbad-lohfeld.html
+39	Sporthalle Lohfeld I und II			765	2652
+41	Trainingsplatz (Asche)			778	2669
+56	Gut Ribbentrup			811	2839
+40	Freibad Kirchheide			845	3643
+45				826	3660
+44				823	3661
+24	Physio Harder	Salzufler Straße 91	Lemgo	845	3681	05266 923738	www.physio-harder.de	Mo–Fr 7:00–20:00
+56	Windmühlenhof	Bavenhauser Straße 75	Kalletal	809	4550
+56	Reiterhof Sonntag			935	818	05221 343060	www.reitschule-sonntag.de
+83	Vereinshaus	Im Heidsiek 108	Herford	900	1611
+40	Freibad Elverdissen			860	1661	05221 70166	www.herforder-freibaeder.de
+46				866	1665
+56	Reiterverein von Lützow Herford			942	1793		www.reiterverein-herford.de
+39	Turnhalle Ahmsen			895	1923
+39	Sportplatz Ahmsen			915	1944
+38	TuS Ahmsen	Am Sportplatz 1	Bad Salzuflen	909	1948		www.tus-ahmsen.de
+45				915	1961
+50				858	2249
+1	Dr. med. dent. Julia Dräger	Friedrich-Ebert-Straße 32	Bad Salzuflen	877	2424	05222 17114
+24	Werner			880	2428
+1	Dr. Vorhoff			856	2441
+22	vita nova Klinik	Roonstraße 9 - 13	Bad Salzuflen	872	2441	05222 343450	www.vitanova-kliniken.de
+80	Filmbühne			861	2443	05222 10 562	kino-bad-salzuflen.de/kino/home/city70
+24	SHB Physio			853	2444
+10	Dr. Stolterfoht			872	2451	05222 580150	http://praxis-mitherz.de	Mo–Do 8:15–12:00, 15:00–17:00; Mi, Fr 8:15–12:00
+29	Podologie Praxis Walkenhorst	Am Schliepsteiner Tor 4	Bad Salzuflen	871	2451	05222 9 238785
+28	Fachpraxis für Psychotherapie Carlson & Team			856	2461
+8	Salinenklinik Bad Salzuflen	Salinenstraße 2	Bad Salzuflen	883	2468	05222 9360	www.salinenklinik-badsalzuflen.de
+39	EWTO-Schule			858	2472
+23	Gesundwerk	Salinenstraße 1	Bad Salzuflen	892	2473		www.gesundwerk-bad-salzuflen.de	Immer offen
+79	Kur- und Stadttheater	Parkstraße 28	Bad Salzuflen	885	2496		www.staatsbad-salzuflen.de/bad-salzuflen/theater.html
+66	Stadtgeschichten			875	2517			9:00–18:00
+31	Baan Thai Arun			865	2518	05222 9830898	http://arun-thaimassage.de
+16	AMEOS Klinikum	Waldstraße 2	Bad Salzuflen	862	2524	05222 1880	www.ameos.de/klinikum-bad-salzuflen
+52				919	2533
+57	Ruderboote			911	2541
+22	Reha-Klinik Lipperland		Bad Salzuflen	901	2566	05222 620
+22	Klinik am Lietholz	Lietholzstraße 31	Bad Salzuflen	930	2567	05222 620	www.reha-klinik-am-lietholz.de/klinik/am_lietholz/startseite/startseite_node.html
+39	Jahnstraße			869	2589
+22	Salzetalklinik		Bad Salzuflen	942	2611	05222 186 0	salzetal.deutsche-rentenversicherung-reha-zentren.de
+56	Silber Ranch			904	2698		www.silber-ranch.de
+67	Bismarckturm Bad Salzuflen			861	2954
+56	Ponyhof Mühlengrund			937	3927	01704185252	http://ponyhof-muehlengrund.de
+56	Wanderreitstation Talle	Fliegenstraße 10	Kalletal	922	4097
+67	Taller Wichtel			883	4102
+56	SAGA Reitschule Kalletal	Broser Straße 29	Kalletal	940	4604		http://saga-reitschulen.de
+1	Haus der Zahnheilkunde	Dorfstraße 1	Bielefeld	977	137	05206 706799	http://www.haus-der-zahnheilkunde.de
+72	Stadtteilbibliothek Jöllenbeck	Amtsstraße 13	Bielefeld	953	157	0521 51 6615	stadtbibliothek-bielefeld.de/open/Bibliotheken/Stadtteilbibliotheken/J%C3%B6llenbeck
+44				1040	315
+45				985	1672
+44				985	1681
+33	AI Fitness Herford Süd	Hohe Warth 5	Herford	972	1801		www.ai-fitness.de
+44				1006	1811
+38,57	Seesportclub Marine-Jugend Herford e.V.	Gaußstraße 6b	Herford	1037	1840		seesportclub.de
+38,57	Herforder Kanu Klub			1029	1841	0152 27012444	hkk-herford.de
+39	Sportplätze am Stadion			1026	1885
+42	Tennisspielgemeinschaft Herford e.V.			1043	1913		www.tsg-herford.de
+33,42	EASY FITNESS	Ernstmeierstraße 13	Herford	1042	1919	05221 187788	easyfitness.club/studio/easyfitness-herford/	Mo–Fr 8:00–22:00; Sa–So 10:00–18:00; Feiertag 10:00–18:00
+1	Dr. Flocke			1045	1942
+0	Hausarztpraxis Mahmut Ayhan			1049	1987		www.hausarztpraxis-ayhan.de
+38,42	TC Herford	Waldfriedenstraße 60	Herford	1047	2124		www.tc-herford.de
+38,48	TG Herford	Waldfriedenstraße 62	Herford	1047	2131		www.tg-herford.de
+38,51	RC Endspurt Herford	Waldfriedenstraße 66	Herford	1050	2132		www.endspurt-herford.de
+39	Sportpark Waldfrieden			1050	2134
+48	Gymnastik			1046	2134
+53	Kegelsportanlage	Waldfriedenstraße 66	Herford	1049	2140	05221 855343	tgherford.de
+44				986	2245
+60	Schützengesellschaft Bad Salzuflen e.V.			977	2383
+22	MEDIAN Klinik NRZ Bad Salzuflen		Bad Salzuflen	971	2503	05222 398 0	www.median-kliniken.de/de/median-nrz-bad-salzuflen
+33	VitaSol FitnessClub	Extersche Straße 42	Bad Salzuflen	956	2521		www.vitasol.de/de/bereiche/fitnessclub.html	Mo–So 9:00–22:00; Mo, Mi, Fr 7:00–22:00; Feiertag 9:00–22:00
+37	VitaSol SaunaPark	Extersche Straße 42	Bad Salzuflen	952	2527	05222 807540	www.vitasol.de	Mo–So, Feiertag 9:00–22:00; Fr, Sa 9:00–24:00
+40	VitaSol ThermenLandschaft	Extersche Straße 42	Bad Salzuflen	957	2536	05222 807540	www.vitasol.de	Di–So, Feiertag 9:00–22:00; Mo, Mi 7:00–22:00; Fr 7:00–24:00; Sa 9:00–24:00
+36				961	2575
+22	MEDIAN Klinik am Burggraben Bad Salzuflen	Alte Vlothoer Straße 47-49	Bad Salzuflen	963	2616	05222 37 0	www.median-kliniken.de/de/median-klinik-am-burggraben-bad-salzuflen/
+23	Dr. med. Nashwan Mohammed			1014	2863	05222 6414	hausarzt-badsalzuflen.de	Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+24	Physiotherapie Borutta	Auf der Heide 2	Bad Salzuflen	1022	2901	05222 944151	www.praxis-borutta.de
+50				989	2985
+52				963	4083
+23	MVZ Kalletal	Im Roten Lith 3a	Kalletal	1004	4323	05264 657 92 90	mvz-kalletal.de	Mo 8:00–17:30; Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+46				1049	4367
+78	Deele Brosen			956	4572		http://deele-brosen.de
+34,33	Yogastudio Petra Hagen			1113	416
+55	Golfclub Ravensberger Land	Südstraße 96	Enger	1076	528	05224 79751	www.golfclub-ravensberger-land.de
+60	Schießstand Oldinghausen			1115	733
+46				1067	735
+45				1068	739
+39	Sporthalle Diebrock			1099	1213
+39	Sportanlage Diebrock			1101	1218
+44				1100	1513
+40	Freibad im Kleinen Felde	Westring 108	Herford	1145	1513	05221 99440 11	www.herforder-freibaeder.de
+46				1147	1514
+29	Fußpflege Wollersheim			1138	1591
+39	Kreissporthalle A2	Bielefelder Straße 29	Herford	1115	1616
+45				1103	1622
+39	Kreissporthalle A1	Hermannstraße 11	Herford	1104	1625	05221130
+8	Praxisklinik			1129	1633	05221 167 50	www.unfallchirurgie-herford.de	Mo–Fr 8:00–18:00
+17	Urologie Deeb			1126	1635		www.urologie-deeb.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–17:30, Di 16:00–18:30; Feiertag zu
+5	Hautsache Zoubie			1125	1635		hautsache-zoubie.de	Mo–Fr 8:00–13:00, Mo, Di, Do 13:30–17:00, Fr 8:00–13:30; Feiertag zu
+39	Kraftsinn			1064	1640
+45				1053	1642
+44				1053	1644
+1	Dr. Szönyi			1068	1658
+24	Antje Strehl Praxis für Physiotherapie	Radewiger Straße 16	Herford	1149	1671	05221 10 89 21
+6	Augenlicht			1149	1671	05221 535 22	augenlicht.clinic	Mo–Fr 8:30–12:30, Mo, Di, Do 15:00–18:00; Feiertag zu; nach Vereinbarung
+46				1120	1672			8:00–13:00, 15:00–22:00
+3	Dr. Susanne Rüther-Scholte			1132	1684		gyn-herford.de	Mo–Do 8:00–12:30, Fr 8:00–15:00, Mo, Di, Do 15:00–18:00; Feiertag zu; nach Vereinbarung
+86	Jugendzentrum Tott			1138	1685	05221 56692	www.tott.de	Mo 15:00–18:30, Di, Fr 17:00–21:00; Feiertag zu
+31	Anyamanee			1107	1688			Mo–Fr 9:30–18:00; Sa 10:00–17:00
+80	Capitol			1149	1691
+1	Dres. Reese			1134	1692	05221 545 44	zahnarzt-praxis.org
+33	Fitbox			1144	1694			Mo–Fr 9:00–20:00, Sa 9:00–16:00; Feiertag zu
+29	Bärbel Kuck Fußpflege			1127	1701
+30	Heilpraktiker Mario Vendramin			1131	1707
+38	KoMeT e.V.			1131	1707
+28	Diplom-Psychologe Klaus Rolfs			1130	1707
+28	Diplom-Pädagoginnen Eva Irina Lang, Jessica Felber			1124	1709
+29	Podologie Laubert			1134	1711			Nach Vereinbarung
+1	MKG am alten Markt			1136	1711			Mo–Fr 8:30–13:00, Mo, Di, Do 14:00–17:00, Fr 14:00–16:00; Feiertag zu
+29	Fußpflege Lindemeier			1134	1713
+1	Zahnarztpraxis Dr. Martin Witt			1146	1714			Mo 8:00–13:00, 13:30–17:30, Mi 8:00–13:00, 15:00–19:00, Do 8:00–12:00, 12:30–16:30, Di, Fr 8:00–13:00; Feiertag zu
+0	Dr. med. Izzettin Akay			1147	1714			Mo, Di, Do 8:00–12:00, 15:00–17:00, Mi, Fr 8:00–12:00; Feiertag zu
+86	Bürgerzentrum Haus unter den Linden	Unter den Linden 12	Herford	1118	1717
+6	Augenlicht			1141	1720	05221 144 490		Nach Vereinbarung
+8,29	Fußzentrum Herford			1141	1720	05221 174 890	www.fusszentrum-herford.de
+45				1058	1723
+31	Yuphas Nuad-Thai			1133	1727			Mo–Sa 9:30–18:30; Feiertag zu
+75	CreaDance Roemkens	Unter den Linden 3	Herford	1110	1731		www.roemkens.de
+32	Herforder Hebammenpraxis			1107	1733		herforder-hebammenpraxis.de
+1	Dr. Thielking & Dr. Hampe			1129	1738		www.zahnarzt-herford.com	Nach Vereinbarung
+29	Medizinische Fußpflege Salon Beata Wicek			1057	1740			Di–Fr 8:30–18:00; Feiertag zu
+23	Praxisklinik Dornberg			1112	1740			Mo–Fr 13:00–14:30, Sa 9:00–10:30 offen Substitution; Feiertag zu; Anästhesie: nach Vereinbarung; Feiertag zu
+33	Bionic			1139	1744			Mo–Fr 9:00–20:00; Sa 9:00–16:00; Feiertag zu
+0	MVZ Familienarzt GmbH			1098	1748			Mo, Di 8:00–12:00, 16:00–18:00, Mi–Fr 8:00–12:00; Feiertag zu; Mi, Do 16:00–18:00 nach Vereinbarung; Feiertag zu
+0	Eleanor Itoe			1098	1748			Mo, Di, Do 8:00–12:00, 16:00–18:00, Mi, Fr 8:00–12:00; Feiertag zu
+23	Dr. med. Wolfgang Stieler			1098	1748			Mo, Di, Do 8:00–12:00, 14:30–17:30; Feiertag zu; Mi, Fr nach Vereinbarung; Feiertag zu
+22	Mathilden-Hospital Herford			1120	1750	05221 593 0	www.mathilden-hospital.de/de/
+24	Physiopraxis Oberscheven			1144	1754		www.physiopraxis-oberscheven.de	Mo, Mi 8:00–19:00, Di, Do 8:00–18:00, Fr 8:00–13:00; Feiertag zu
+1	Praxiszentrum Brüderstraße			1144	1757		www.praxiszentrum-bruederstr.de	Mo–Do 7:30–20:00, Fr 7:30–19:00, Sa 9:00–14:00; Feiertag zu
+39	Turnhalle			1120	1800
+33	Circle One			1143	1802
+37	Saunawelt - H2O Herford	Wiesestraße 90	Herford	1058	1866		www.h2o-herford.de	Mo–Fr 10:00–23:00; Feiertag, Sa, So 9:00–23:00
+40	H2O Herford	Wiesestraße 90	Herford	1062	1868	05221 922277	www.h2o-herford.de	Mo–Fr 10:00–22:00; Feiertag, Sa, So 9:00–22:00
+1	Praxis für Zahnheilkunde Magnus Korff			1101	1973		http://www.zahn-un-zahn.cc
+44				1112	2040
+45				1115	2043
+46	Beachvolleyballplatz			1114	2053
+42	Tennishalle			1051	2124
+46	TG Herford Abt. Beachvolleyball			1050	2139
+45				1065	2163
+64	Tierpark Herford			1057	2173		www.tierpark-herford.de	März–Nov: 10:00–18:00
+55	Golf- und Landclub Bad Salzuflen	Schwaghof 4	Bad Salzuflen	1070	2494	05222 10773	www.golfclub-bad-salzuflen.de
+54	Loose			1144	2616		www.minigolf-loose.de
+56	Gut Steinbeck			1051	2647		http://www.reiten-gutsteinbeck.de
+40	Freibad Kalletal Hohenhausen	Römerweg 4	Kalletal	1052	4363	05264 759 4	http://www.freibad-kalletal.de
+0	Dr. med. Martin Schaefers			1052	4455	05264 8091
+24	Kallevital	Herforder Straße 11	Kalletal	1076	4463	05264 5151	http://www.kallevital.de	Mo–Do 8:00–19:00; Fr 8:00–16:00
+1	Dr. John	Lemgoer Straße 12	Kalletal	1064	4466	05264 333
+87	Stattlicher Stammtisch eV	Hohenhauser Straße 21	Kalletal	1054	4476			Nach Vereinbarung
+72	Corves Mühle	Küsterweg 2	Kalletal	1061	4481
+24	Physio-Praxis			1078	4497	05264 654919
+42	Tennis & Soccer Center Eickum			1218	1070
+44				1223	1096
+23	Dr.med. S. Alder			1186	1118			Mo–Fr 8:30–12:00, Mo, Do 16:00–18:00, Fr 16:00–17:00
+39	Sport- und Gymnastikhalle			1173	1465
+45				1163	1481
+19	Praxis Ludger Spors-Schroedter			1199	1489	05221 822 62	www.praxis-schroedter.de
+45				1154	1507
+39	Freizeitsportanlage Kleines Feld			1156	1512
+75	Das Unikat			1192	1543
+39	Kampfkunstakademie Herford			1194	1549		kampfkunstakademieherford.de
+44				1237	1560
+4	Kinderärzte Beckmann + Klinkert	Engerstraße 26	Herford	1191	1569	05221 1870990	http://www.beckmann-klinkert.de
+70	Adventure Games			1193	1589		www.adventuregames-herford.de
+46				1213	1613
+66	Daniel-Pöppelmann-Haus	Deichtorwall 2	Herford	1152	1634	05221 189 689	www.poeppelmannhaus.de	Di–So 11:00–18:00, 1. Do im Monat 11:00–20:00
+1	Praxis Siegfried Laag Zahnarzt	Deichtorwall 9	Herford	1151	1646
+31	Ananda			1165	1647			Mo–Fr 10:00–19:00, Sa 10:00–18:00; Feiertag zu
+26	Ergotherapiezentrum Herford			1169	1651		www.ergotherapiezentrum-hf.de
+52				1158	1660
+2	Facharztpraxis für Kieferorthopädie - Dr. Wrede			1185	1661		www.dr-wrede.net
+73	Musikschule Herford	Goebenstraße 1	Herford	1200	1662		www.musikschule.herford.de
+1	Zahnmedizinisches Zentrum Zoubie			1184	1669		www.zahnarzt-zoubie.de	Mo–Fr 8:00–12:00, Mo, Mi 13:00–18:00, Do 13:00–19:00; Feiertag zu; nach Vereinbarung
+24	Individuum			1211	1675		individuum-herford.de
+23	Dr. Grüger			1163	1676			Mo–Fr 9:00–12:00, Di, Do 15:00–17:00
+86	Jugendzentrum "Die 9"	Auf der Freiheit 9	Herford	1167	1677
+72	Christliche Bücherstube			1215	1677			Sa 10:00–14:00
+66	Marta Herford	Goebenstraße 4	Herford	1210	1683	05221 9944300	marta-herford.de	Di, Do–So, Feiertag 11:00–18:00; Mi 11:00–20:00; 1. Jan: 13:00–18:00; 24. Dez: zu; 25. Dez: zu; 31. Dez: zu; Ostern - 2 Tage: zu
+1	Zahnarztpraxis Jens-H. Lühring			1217	1684	05221 58090	http://www.praxisluehring.de	Mo 8:00–12:00, 14:30–18:00; Di 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00
+66	Schau zur Herforder Münzgeschichte			1157	1690			Immer offen
+6	Dr. med. Jens Lunecke, Dr. med. Christian Lunecke			1176	1695			Nach Vereinbarung
+66	Zellentrakt			1161	1696		www.zellentrakt.de
+6	Augenlicht - OP-Zentrum			1193	1697
+3	Dres. Sigrid Eilers-Schumann und Sabine Hones			1197	1706
+1	Dr. Eenhuis			1168	1707
+66	Archäologisches Fenster am Münster	Münsterkirchplatz 7	Herford	1162	1711		archaeologisches-fenster.de	Mo–So, Feiertag 8:00–20:00
+77	Volkshochschule	Münsterkirchplatz 1	Herford	1151	1717		vhsimkreisherford.de
+29	Elke Hösl			1185	1718
+28	Klaus Hösl			1186	1719
+39	Sporthalle der Wilhelm-Oberhaus-Schule			1177	1723
+2	Kieferorthopdie Berliner Straße 3			1175	1724		www.herford-kfo.de
+0	Die Hausärzte			1175	1727			Mo–Fr 8:00–12:00, Mo, Mi, Do 15:00–18:00; Feiertag zu
+29	Fußpflege A. Brand			1171	1728			Di, Do 8:00–17:00, Mi 8:00–12:00, Fr 8:00–16:00; Feiertag zu
+72	Stadtbibliothek Herford	Linnenbauerplatz 6	Herford	1159	1729		bibliothek.herford.de	Di–Fr 11:00–18:00, Sa 10:00–14:00; Feiertag zu
+28	Praxisgemeinschaft Nadja Palandt und Claus Roeske			1188	1731
+39	Sportanlage Friedrichs Gymnasium			1216	1738
+46				1217	1741
+34	Yoga in Herford			1169	1742
+1	Zahnarztpraxis Prashant Singh MSC	Augustinerplatz 10	Herford	1151	1744		www.zahnarzt-singh.de	Mo, Di, Do 8:00–13:00, 14:00–18:00, Mi, Fr 7:30–12:30; Feiertag zu
+8	Orth Herford			1180	1745	05221 9940590	orth-herford.de	Mo, Di, Do 8:00–12:30, Mi, Fr 8:00–13:30, Mo, Do 14:00–17:30, Di 16:00–19:30; Feiertag zu
+3	Gyn-Concept Frauenarztpraxis			1151	1745			Mo, Di, Do 8:00–12:00, 15:00–17:00, Mi, Fr 8:00–13:00; Feiertag zu
+1	ZahnVilla Petrov			1185	1749			Mo, Di, Do 8:00–13:00, 14:00–18:00, Mi, Fr 8:00–14:00; Feiertag zu
+15,17	Dr. Heiko Müller, Neurologe	Lübberstraße 25		1166	1751	05221 144822		Mo–Fr 8:00–11:30, Mo, Di, Do 15:00–17:30
+28	Dipl.-Psych. Johanna Walczak			1174	1752			Nach Vereinbarung
+28	Gemeinschaftspraxis Heisterborg			1174	1753		http://epsychotherapie.de	Nach Vereinbarung
+39	Willenskraft			1165	1754
+23	Praxisklinik Herford	Hansastraße 26	Herford	1215	1755
+1	Ewa Phillipps			1167	1755		www.zahnarzt-phillipps.com	Mo–Fr 8:00–13:00, Mo 14:00–18:00, Di 14:00–20:00, Do 14:00–19:00; Feiertag zu; nach Vereinbarung
+3	Dr. med. Kathrin Ludolf-Pönnighaus			1167	1757	05221 58666	frauenarztpraxis-herford.de	Mo, Mi, Fr 8:00–13:30; Di 8:00–13:00, 14:00–18:00; Do 8:00–13:30, 14:00–18:00
+29	Fußpflege I. Abramowski			1162	1758
+1	Nazih Tamer			1173	1759		www.zahnarzt-herford.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:30–18:00; Feiertag zu
+31	Dee Dee Thai Massage			1176	1763		http://deedeethaimassage.blogspot.de	Mo–Fr 9:30–18:00, Sa 9:30–16:00; Feiertag zu
+87	Kurdischer Kulturverein			1216	1773
+87	Mosaik e.V.			1185	1777
+79	Stadttheater Herford	Mindener Straße 11	Herford	1202	1786
+8	Dr. med. Oliver Hartmann			1191	1788
+4	Kinderarztpraxis Herford			1193	1791
+24	Physiothek Buchtmann			1198	1793		www.physiothek-buchtmann.de	Mo–Fr 8:00–13:00, 14:00–17:00, Mo, Mi, Do 14:00–19:00; Feiertag zu
+60	Schützengesellschaft zu Herford von 1832 e.V.	Stiftbergstraße 3	Herford	1169	1828
+23	Dres. S. Manegold, G. Plappert	Mindener Straße 72	Herford	1241	1832
+24	Physioteam Raman Lamatz	Mindener Straße 72	Herford	1242	1832
+44				1210	1842
+31	Su-Massage-Lounge			1156	1880			Mo–Fr 11:00–19:00, Sa 11:00–17:00; Feiertag zu; nach Vereinbarung
+82	Schachverein Königsspringer von 1917 e.V.			1158	1890		http://www.schach.com/herford/
+44				1168	1893
+45				1168	1894
+39	Neue Sporthalle			1165	1896
+38,48,46	SC Stiftberg			1156	1902		www.sportclub-stiftberg.de
+39	Alte Sporthalle			1157	1902
+54	Minigolfanlage Maiwiese			1221	1912	05221 23770		Sa, So, Feiertag 12:00–18:00; Di–Fr 15:00–18:00
+44				1221	1917
+45				1221	1919
+50	Skate- und Rollschuhbahn			1220	1920
+14	Diabetologische Schwerpunktpraxis Dr. med. Dirk Sommer Dr.med. Ioannis Karakalpakis	Bismarckstraße 78		1208	1943	05221 179010	www.diabetes-herford.de
+23	Fachärztin für Haut- und Geschlechtskrankheiten Allergologie Dr. med. Antje Stadelmann	Bismarckstraße 78		1208	1945		www.derma-herford.de	Mo–Di 8:00–12:00, 13:00–15:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+45				1157	1965
+67	Bismarckturm Herford			1205	2163	05221 92320	www.bismarckturm-herford.de	Apr–Okt: 1. So im Monat 11:00–17:00; Apr–Okt: 3. So im Monat 11:00–17:00; Apr–Okt: 5. So im Monat 11:00–17:00; Feiertag 11:00–17:00
+55	Golf am Heerhof	Finnebachstraße 31	Herford	1224	2428	05228 7507	golf-am-heerhof.de
+56	Reitverein Fridericus Rex Valdorf e.V.			1196	3622		www.reitverein-valdorf.de
+56	Rethemeier			1199	3627
+60	Schießstand Westerenger			1332	152
+46				1342	474
+45				1340	474
+50				1336	476
+43,42	Sportpark Enger			1342	483
+60	Schießstand Enger			1349	499
+40	GartenHallenbad Enger	Ringstraße 4	Enger	1350	538
+38	Frisch-Auf Herringhausen-Eickum			1296	1117		fa-herringhauseneickum.de
+39	Sportplatz Herringhausen			1298	1124
+45				1265	1177
+44				1280	1261
+24	Physio Bitter			1277	1266			Mo–Do 8:00–12:00, 14:00–20:00; Fr 8:00–12:00, 14:00–18:00
+24	Hund im Gleichgewicht			1278	1267			Nach Vereinbarung
+45				1285	1289
+44				1286	1289
+24	Physioforum Ines Eckel-Meyer			1333	1347
+44				1258	1387
+75	Ballettschule Albers			1262	1477
+81	GNU/Linux User Group Herford	Kiebitzstraße 33	Herford	1295	1488		glughf.de	KW 2–52/2 Mo 19:00–22:00
+33	AI Fitness Herford Nord	Kiebitzstraße 45	Herford	1300	1496		www.ai-fitness.de
+39	Sportplatz Sundern			1349	1498
+38	SV Sundern 08 e.V.			1347	1507		www.sv-sundern08.de
+38	Vereinsheim	Untere Wiesenstraße 59	Hiddenhausen	1347	1507
+69	Springolino	Ackerstraße 35	Herford	1299	1520	05221 692424	www.springolino.de
+33	Golden Gym			1313	1671
+33	Sportstudio Shotokan			1262	1712		http://www.shotokan-herford.de
+39	Sportplatz an der Feuerwache			1308	1734
+38	VfL Herford	Werrestraße 103c	Herford	1304	1737	05221 24838	http://www.vflherford.de
+38	Vereinsheim	Werrestraße 103c	Herford	1304	1737
+38,42	VfL Herford e.V.	Werrestraße 119	Herford	1322	1737	05221 65999	http://www.vflherford.de
+50	Skateranlage Werrestraße neben der Feuerwehr			1304	1743
+24	Physio Kniep			1266	1806
+24	Physio Schulz			1277	1857
+39	Sport- und Gymnastikhalle			1257	1859
+44				1252	1865
+1	Thomas Meier & Astrid Meier-Arendt			1278	1882
+1	Richter Zahngesundheit			1345	1953		richter-zahngesundheit.de	Mo, Di, Do 8:00–12:00, Mi 8:00–13:00, Fr 8:00–14:00, Mo 14:00–18:00, Di, Do 14:00–19:00; Feiertag zu
+36				1290	1987			Immer offen
+22	Kinderklinik			1263	1992
+22	Klinikum Herford			1270	1999	05221 94 0	www.klinikum-herford.de	Immer offen
+11	Kardiologische Gemeinschaftspraxis Herford			1257	2001
+16	Klinik für Psychiatrie	Schwarzenmoorstraße 100	Herford	1283	2020
+23	Medizinisches Versorgungszentrum			1267	2020
+23	Dr. med. Arne Müller	Landsberger Straße 41	Herford	1313	2021	05221 2011		Mo, Fr 7:30–15:00; Di, Do 7:30–12:00, 14:30–18:00; Mi 7:30–12:00
+23	Nieren- und Hochdruckzentrum			1264	2023
+23	Darmklinik Exter	Detmolder Straße 264	Vlotho	1341	2771	05228 9494 0	www.darmklinik.de	Feiertag, Mo–So 0:00–24:00 Für Notfälle; Mo, Di, Do 8:00–17:00, Mi, Fr 8:00–15:00
+42	Tennisclub Rot-Weiß Exter	Industriestraße 4	Vlotho	1325	2896		www.tcexter.de
+56	Reithalle	Zum Mergelbruch 2	Vlotho	1325	2947
+56	Reit- und Fahrverein "von Bismarck" Exter e.V.			1316	2964		www.rv-exter.de
+52	Boule-Anlage			1349	3627
+1	Halina Moroz-Sumper	Schillerstraße 1	Enger	1411	163
+33	Elke Heining Sportessa	Spenger Straße 267	Enger	1405	184
+44				1440	226
+44				1410	483
+39	Kleine Sporthalle			1415	491
+33	Fitness Factory	Spenger Straße 23	Enger	1380	532		www.fitnessfactories.de
+86	Evangelisches Kinder- und Jugendzentrum Enger	Ringstraße 65	Enger	1407	532	05224 979526	http://zebra-jz.de
+36				1370	534
+24	Physio-Aktiv	Spenger Straße 19	Enger	1380	535	05224 1513	www.physio-aktiv-enger.de	Mo–Fr 8:00–13:00; Mo–Do 15:00–20:00
+66	Kleinbahnmuseum	Bahnhofstraße 54	Enger	1373	547
+87	Neues Forum Enger e.V.			1375	553		neuesforumenger.de
+1	Thorsten Hellmann Zahnarzt	Bahnhofstraße 61	Enger	1364	566	05224 2782	www.zahnarzt-hellmann.com	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:30–17:00; Feiertag zu
+24	Janine Scholz			1398	573			Mo–Fr 8:00–13:00, 14:00–19:00
+24	aveo physio			1386	574			Mo–Do 8:00–19:30; Fr 8:00–17:00
+31	Benjaras			1384	574			Mo–Fr 10:00–18:30; Sa 10:00–17:00
+86	Haus der Kulturen	Brandstraße 11	Enger	1400	575		www.enger.de/Rathaus/Dienststellen/Haus-der-Kulturen-HdK-/
+28	Christian Gottfried Halm			1397	578			Nach Vereinbarung
+66	Gerberei Museum Enger	Hasenpatt 4	Enger	1369	578		www.gerbereimuseum.de
+72	Stadtbücherei Enger			1408	579			Mi, Fr 9:30–12:30, Mo–Fr 15:00–18:30
+6	Augenlicht			1383	580			Nach Vereinbarung
+0	Andreas Mrozek	Mathildenstraße 1	Enger	1382	580	05224 3588		Mo–Di, Do 8:00–12:00, 15:45–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+29	Nadine Zimpel			1400	582			Mo, Di, Do, Fr 9:00–12:30; Mi zu
+6	Dr. med. S. Prüssner-Egbers			1402	590			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+66	Widukind-Museum	Kirchplatz 10	Enger	1398	594	05224 910995	www.widukind-museum-enger.de	Di–Sa 15:00–18:00; So, Feiertag 11:00–18:00
+1,2	Janine Einenckel	Steinstraße 7	Enger	1397	597			Mo, Mi, Do 8:00–12:00, 13:30–18:00; Di, Fr 8:00–12:00
+1,0	Falko Dekkert			1424	603		www.zahnarztpraxis-dekkert.de
+52				1390	613
+23	Evangelisches Krankenhaus Enger	Hagenstraße 47	Enger	1397	647	05224 694 0	www.krankenhaus-enger.de
+22	Evangelische Krankenhaus Enger	Hagenstraße 47	Enger	1399	649		www.krankenhaus-enger.de
+73	Musikschule Enger-Spenge	Lehmkuhlenweg 16	Enger	1374	701
+23	Dr. med. Melanie Göding			1427	1142	05221 616 65		Mo–Fr 8:00–12:00, Mo, Di 16:00–18:00, Do 15:00–17:00
+0	Dr. med Bobe, Dr. med. Pönighaus und Ernoe Mehnert			1449	1194	05221 66646	http://www.bp-praxis.de
+52				1362	1499
+42	Tennisclub TSV Sundern e.V.			1354	1512		http://www.tsv-sundern.de
+23	Gemeinschaftspraxis Dr.med. Michael Seewald u. Ralf Frehe			1389	1556	05221 96780		Mo–Fr 9:00–11:00, Mo, Do 16:00–17:30; Feiertag zu
+29	Podologische Praxis Andreas Kühn			1351	1781
+45				1357	2008
+39	Sportplatz Senderstraße			1402	2390
+56	Fricke			1412	2406
+56	Reithalle			1380	2778
+39	Sportplatz FC Exter			1372	2806
+23	Dr. Schäfer (Eingang vom Königsfeld)			1383	2809
+46				1413	3561
+40	Waldfreibad Vlotho-Valdorf			1408	3569		www.freibad-vlotho.de/startseite.html	Mai–Aug Mo, Mi, Fr, Sa, So 7:00–19:45; Mai–Aug Di, Do 14:00–19:45
+56	Reitanlage			1365	3569
+66	Hammerschmiede Gnuse	Seebruchstraße 3	Vlotho	1370	3590		http://www.geschichtevlotho.de/html/hammerschmiede.htm
+56	Völkers Reiterhof	Plögereistraße 22	Vlotho	1355	3914	05733 880 7566	www.voelkers-reiterhof.de
+23	Dr. med. Rainer Didier	Nordhofstraße 173	Enger	1488	341
+24	Heike Weidenhammer Krankengymnastik-Praxis	Lönsweg 5	Enger	1506	642	05224 790122
+44				1547	766
+1	Axel Breder			1456	1111	05221 66699
+38	SV 06 Oetinghausen e.V.			1480	1227		www.sv06oetinghausen.de
+45				1531	1344
+50				1537	1370
+72	Gemeindebibliothek	Am Rathausplatz 15	Hiddenhausen	1529	1381			Di, Do 12:30–18:00; Mi 10:00–15:00; Fr 10:00–13:00, 14:00–18:00
+1	Igor Gobunov	Rathausplatz 11	Hiddenhausen	1527	1385	05221 666 22		Mo–Di 8:30–13:00, 14:00–18:00; Mi 8:30–13:00; Do 8:30–13:00, 14:00–18:00; Fr 8:30–13:00
+23	Dr. med. Burkhard Schütte	Rathausplatz 11	Hiddenhausen	1527	1385	05221 689 800		Mo–Di 9:00–12:00, 16:00–18:00; Mi 9:00–12:00; Di 9:00–12:00, 16:00–18:00; Fr 9:00–12:00
+86	Haus des Bürgers	Rathausplatz 15	Hiddenhausen	1528	1385
+29	Eva Steinberga			1526	1385			Nach Vereinbarung
+24	Olaf Schlüter	Rathausplatz 5	Hiddenhausen	1525	1385	05221 661 11		Nach Vereinbarung
+1	Dr. med. dent Maher Manssour			1497	1455	05221 611 82	http://www.zahnarztpraxis-manssour.de
+56	Reitsportanlage Berg	Lippinghauser Straße 101	Hiddenhausen	1468	1531		reitsportanlage-berg.de
+39	Reitsportverein Hiddenhausen e.V.	Reiterweg 6	Hiddenhausen	1475	1553	05221 64311	www.reitsportverein-hiddenhausen.de
+66	Museumsschule Hiddenhausen	Blumenstraße 60	Hiddenhausen	1533	1673	05221 964 352
+23	Klinikum Lippe Tagesklinik Herford	Johann-Wichern-Weg 8	Hiddenhausen	1541	1757	05221 187 9980	www.klinikum-lippe.de/kinder-und-jugendpsychiatrie-psychotherapie-und-psychosomatik/
+38,48	TK Herford	Im Tiefental 41	Herford	1471	1881		www.turnklub-herford.de
+55	Golfclub Herford	Heideholz 8	Vlotho	1547	2812	05228 7434	golfclubherford.de
+39	Sportplatz Dreyen			1569	132
+30	Naturheilpraxis			1647	450
+1	Zahnarzt Hammer	Grabenstraße 4	Enger	1563	783	05224 2744		Mo, Di, Do 8:00–12:00, 14:00–18:30, Mi, Fr 8:00–12:00
+1	Dr. Krause			1644	1224	05223 845 75	www.krause-zahnarzt.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; nach Vereinbarung
+38,41	FC Schlatt 02 e.V.	Schlattstraße 19	Hiddenhausen	1620	1229
+28	Martin Deter			1640	1255
+1	Dr. med. Astrid Michels	Kaiserweg 36	Hiddenhausen	1626	1605	05221 65511	www.dr-michels.eu	Mo–Fr 9:00–12:00; Mo–Do 15:00–18:00; sowie nach Vereinbarung
+45				1610	1644
+0	Dr. med. Christian Krehmeier			1616	1645	05221 969860		Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–14:30
+45				1581	1762
+23	Praxis Rehn	Salzuflener Straße 6	Vlotho	1554	3432		www.praxisrehn.de
+23	Dr. Martina Obrock	Herforder Straße 119	Vlotho	1572	3436	05733 878688	www.praxis-obrock.de
+33	Easyfitness	Valdorfer Straße 100	Vlotho	1574	3478		easyfitness.club/studio/easyfitness-vlotho/
+36	Calistenics Park	Herforder Straße	Vlotho	1646	3558			Immer offen
+39	Turnhalle			1636	3688
+39	Alte Sporthalle			1644	3699
+39	Sportplatz Hücker-Aschen			1667	110
+42	Tennis-Treff Hiddenhausen	Industriestraße 52	Hiddenhausen	1707	1021
+44				1689	1051
+64	Aquarienschau im Biologiezentrum Bustedt			1685	1055		www.at-bzb.de	So 11:00–13:00, Di 19:00–21:00, oder jederzeit während der Öffnung des Biologiezentrums
+66	Holzhandwerksmuseum I	Maschstraße 16	Hiddenhausen	1674	1150		http://wordpress.holzhandwerksmuseum.de
+40	Waldfreibad Hiddenhausen	Badstraße 13	Hiddenhausen	1738	1165	05223 83429	www.waldfreibad-hiddenhausen.de	Mo–Fr 7:00–20:00; Sa, So, Feiertag 7:00–19:00
+23	Dr. med. Martin Kampsmeyer			1652	1176	05223 8838	http://www.dr-kampsmeyer.de	Mo–Di 8:00–12:00, 17:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–18:00; Fr 8:00–13:00; Nach Vereinbarung
+23	Dr. med. Joachim Lehmann			1656	1201	05223 8000		Mo–Di 8:30–11:30, 16:30–17:30; Mi 8:30–11:30; Do 8:30–11:30, 16:30–17:30; Fr 8:30–11:30; Nach Vereinbarung
+39	Turnhalle	Schulstraße 31	Hiddenhausen	1706	1290
+24	Physiotherapie-Praxis	Bachstraße 7	Hiddenhausen	1662	1294	05223 830 75	www.foerdermann.de/index.php/physiotherapie
+1	Dr. Juliane Schäffer			1663	1324			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+0,10	Fischer & Possehn	Wasserfuhr 12	Hiddenhausen	1666	1339	05223 998080	gemeinschaftspraxis-eilshausen.de
+66	Rürupsmühle	Unter der Burg 43	Löhne	1706	2644		ruerupsmuehle.de
+55	Golf Club Widukind-Land	Auf dem Stickdorn 63	Löhne	1674	2662	05228 7050	widukindland.de
+39	Sportplatz Bonneberg			1679	3264
+56	Reithalle			1674	3341
+39	Jahnstadion			1722	3557
+39	Sporthalle Grundschule Vlotho			1651	3563
+0	Praxis am Weserblick	Lange Straße 138	Vlotho	1659	3590
+1	Birte Nagel			1666	3596			Termine nach Vereinbarung
+23	Roland Hornig & Dr. Andreas Feldhaus	Lange Straße 80	Vlotho	1690	3627	05733 95577	www.frauenarzt-vlotho.de
+78	Jugendkunstschule	Lange Straße 53	Vlotho	1709	3632	05733 3099	www.jks-vlotho.de	Mo–Do 12:30–15:30, Mi 9:00–12:00; Feiertag zu
+66	Heimatstube	Lange Straße 53	Vlotho	1709	3634
+72	Stadtbücherei	Lange Straße 53	Vlotho	1710	3634		http://www.stadtbuecherei-vlotho.de
+50	Skatepark Vlotho			1691	3655
+87	Vereinshaus des türkischen Arbeitnehmervereins			1672	3677
+23	Dr. med. Jörg Päßler	Mindener Straße 6	Vlotho	1730	3699			Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+38,42	Tennisclub Stemmen e.V.			1704	4988
+57	Bootsverleih Moorstrand Haus			1785	180
+57	Bootsverleih Beckmann			1790	206
+57	Bootsverleih Moor-Ranch			1788	221
+30	Naturheilpraxis	Wittholzstraße 4	Bünde	1762	428
+44				1768	744
+39	Sportanlage Bustedt			1777	979
+39	Sporthalle Bustedt			1776	985
+1,2	Matthias Krecker			1810	1847	05732 82088	zahnarztpraxis-krecker.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+66	Heimatmuseum Löhne	Alter Postweg 300	Löhne	1777	2275
+40	Freibad Lohe			1770	2925
+46	Beach-Volleyball			1772	2933
+39	Sporthalle Lohe	Berkenweg 20	Bad Oeynhausen	1780	2978
+1	Sassenberg & Wenzel	Mindener Straße 32	Vlotho	1755	3702
+23	Gesine Erdmann	Mindener Straße 32	Vlotho	1756	3704
+23	Praxis Sonnenzeit	Mindener Straße 91		1818	3711	05733 80088	sonnenzeit-vlotho.de	Mo 8:00–19:00; Di–Do 8:00–18:00; Fr 8:00–17:00
+85	Boxer-Klub e. V. - Sitz München			1818	4269		www.boxerklub-kalletal.de/index.html
+44				1799	4361
+45				1797	4361
+53	Red Bowl	Am Autohof 15	Bünde	1925	547
+50	Skateranlage am Autohof			1932	586
+46				1929	589
+45				1932	590
+1	Dr. Kay Uwe Koch			1872	893
+45				1908	936
+0	Stanislaus Zublewitz	Max-Planck-Straße 42	Bünde	1927	1081	05223 10033
+44				1881	1983
+46				1945	2090
+39	Grundschule Löhne Bahnhof			1923	2149
+39	Sunset Sport	Weihestraße 114		1876	2604
+67	Aussichtsforum			1939	2781
+52	Boule-Spielfeld			1941	2796
+79	Naturbühne			1947	2818
+49,40	Hochseilgarten Bad Oeynhausen			1911	2848		www.teammotion.de/hochseilgarten-bad-oeynhausen/	Apr–Okt Mo–Do zu; Fr 14:00–19:00; Sa, So, Feiertag 11:00–19:00
+54	Minigolf unter Palmen			1947	2904
+66	Museumshof			1907	2920
+72	Medizinische Bibliothek Herzzentrum Bad Oeynhausen	Georgstraße 11	Bad Oeynhausen	1925	2945	05731 971216
+22	Herz- und Diabeteszentrum NRW	Georgstraße 11	Bad Oeynhausen	1921	2953	05731 970	www.hdz-nrw.de	Immer offen
+22	Krankenhaus Bad Oeynhausen	Wielandstraße 28	Bad Oeynhausen	1935	2975	05731 770	www.muehlenkreiskliniken.de/krankenhaus-bad-oeynhausen
+10	MVZ für Innere Medizin			1916	3064		www.phv-dialyse.de/mvz-bad-oeynhausen/
+38,40	GHSV Bad Oeynhausen/Oberbecksen	An den Mühlwiesen 29	Bad Oeynhausen	1935	3300		www.ghsv-bad-oeynhausen-oberbecksen.de	Mo 16:00–19:00; Di 16:00–19:00; Mi 16:00–19:30; Do zu; Fr zu; Sa 15:00–18:00; So zu
+0	Gelinsky & Grünzig	Kirchstraße 7	Bünde	2012	215	05223 6715
+1	Zahnarztpraxis Kerstin Müller & Ralph Drechsler	Ahler Straße 33	Bünde	1978	226		www.zahnheilkunde-buende.de
+51				1968	294
+56	Reithalle RuF Bünde			1996	536
+54	Minigolfplatz im Dustholz			2020	539
+38	Bünder SV			2017	547
+40	Bünder Welle	Kloppenburgstraße 25	Bünde	2027	550
+48	Siegfrid - Moning - Halle			2047	556
+48	Sporthalle Realschule			2044	585
+78	Eichenkreuzheim	Holser Straße 9a	Bünde	2029	655
+23	Ärztehaus 20	Holzhauser Straße 20	Bünde	2047	665
+7	HNO Praxis Olga Zeides			2046	665	05223 142 83	http://www.gesundheit-buende.de/arztpraxen/hno-zeides.html
+15,17	Neurologie Dr. Heinemann			2046	665	05223 492 453	http://www.gesundheit-buende.de/arztpraxen/neurologie-dr-heinemann.html
+11	MVZ Kardiologie Bünde			2045	670		www.gesundheit-buende.de/arztpraxen/kardiologie-dres-ernst-and-miche.html
+12	Svetlana Reichert			2045	670		www.gesundheit-buende.de/arztpraxen/pneumologie-dr-reichert.html
+12	Bernd Roß			2037	676	05223 493 4080	www.lunge-buende.de
+23	Ärztehaus 4	Holzhauser Straße 4	Bünde	2037	678		www.gesundheit-buende.de
+23	Ärztehaus 6	Mühlenstraße 6	Bünde	2040	681
+33	Fitness-Factory	Blankener Straße 50	Bünde	1991	697
+87	Internationaler Kulturverein			2020	706
+6	Augenarztpraxis Dres. med. Krüger und Kupitz	Wilhelmstraße 27	Bünde	1998	707	05223 13320	www.gesund-sehen.de
+79	Universum	Hauptstraße 9	Bünde	2019	707
+10	Dr. Kai Könemann und Dr. Henrik Könemann	Wilhelmstraße 25	Bünde	1999	708	05223 14438	http://diabetes-buende.de	Mo–Fr 7:00–12:00, Mo, Fr 15:00–17:00
+87	Islamischer Kulturverein			2029	729
+31	Taralai Thai Massage			2011	744
+28	Dr. Döpke			1999	760		www.christin-doepke.de
+1	Dr. Breitenbürger			2000	761		http://www.implantatzentrum-buende.de
+33	Bionic			1991	768
+2	Kieferorthopädische Fachpraxis			1988	782
+72	Stadtbücherei Bünde	Bahnhofstraße 25	Bünde	1979	792
+38,57	Kanu- und Segelclub Bünde e.V.	Nordring 15	Bünde	1995	809
+80	BüLi	Bahnhofstraße 1	Bünde	1960	810	05223 5189	www.bueli.de
+33	Circleone			1997	814		circleone.de/boutique-fitnessstudio-in-buende/
+23	MediZentrum am Elsebogen	Nordring 17-21	Bünde	1998	814		medizentrum-elsebogen.de
+66	Deutsches Tabak- und Zigarrenmuseum			1955	816			Di–Fr 14:00–18:00, Sa–So 11:00–18:00
+66	Dobergmuseum - Geologisches Museum OWL			1952	817
+75	Tanzschule Schnelle	Wasserbreite 46	Bünde	2028	817		tanzschule-schnelle.de
+23	Bacara Ästhetik	Eschstraße 3	Bünde	1966	817	0174 6503271	bacara-aesthetik.de	Mo, Di, Do 10:00–20:00; Mi, Fr 12:00–19:00; Sa 9:00–14:00
+38,42	Bünder Tennisclub			2006	828		buendertc.de
+33	INJOY			1957	832
+86	Atlantis			1961	839	05223 290 1	www.buende.de/Atlantis	Mo 12:30–16:00; Di 12:30–17:00; Mi 12:30–19:00; Do 12:30–17:00; Fr 12:30–21:00; Feiertag zu
+44				1953	844
+0	Dr. med. Kleinemeier	Bismarckstraße 9	Bünde	1997	851			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+40	Bünder Freibad	Dellereistraße 9	Bünde	2020	852	05223 180 80610	www.buender-freibad.de
+1	Zahnarztpraxis Dr. Mirko Gaertner	Bismarckstraße 12	Bünde	2000	853	05223 12460	http://www.zahnarzt-dr-gaertner.de	Mo–Fr 8:00–13:00, Mo, Di, Do, Fr 14:30–18:00
+24	ProVitalis! Therapiezentrum			1997	854
+3	Facharzt für Frauenheilkunde und Geburtshilfe - Dr. M. Rabbatah			1996	855
+1,2	Dr. med. dent. Stefan Wedler			1991	856			Mo–Fr 8:00–12:00, Mo 13:30–17:30, Di, Do 14:00–18:00
+44				1950	860
+46	Volleyballfeld			2017	860
+38	Bünder Turnverein Westfalia e.V.			2023	867
+72	Stadtbücherei Bünde			1990	867
+79	Stadtgarten Bünde			1987	901	05223 178898	http://www.stadtgarten.tv
+22	Lukas-Krankenhaus	Hindenburgstraße 56	Bünde	1982	946	05223 167 0	http://www.lukas-krankenhaus.de
+42	TSG Kirchlengern-Randringhausen e.V.	Im Obrock 108	Kirchlengern	2005	1266		tsg-kirchlengern.de
+46				2026	1272
+54	Minigolf Espelpark			2012	1282		www.minigolf-kirchlengern.de
+73	Musikschule Kirchlengern			2000	1402
+24	Fabian Köster	Lübbecker Straße 83	Kirchlengern	2013	1408	05223 652 1845	http://www.fk-kgpraxis.de
+1	Zahnarztpraxis de Jonckheere	Lübbecker Straße 52		1991	1422	05223 761976	www.zahnaerzte-in-kirchlengern.net
+0	Familienarztzentrum Kirchlengern			1963	1428	05223 97694 0	http://www.faz-kirchlengern.de
+72	Bücherei	Ostermeiers Hof 1	Kirchlengern	1977	1434
+39	Kart 2000			1967	1554
+23	Dr. med. Joachim Harald Krähe	Bahnhofstraße 75		2032	2019	05732 16705		Mi, Fr 9:00–12:00; Mo–Di, Do 9:00–12:00, 15:00–17:00
+86	Jugendzentrum Riff	Alte Bünder Straße 14	Löhne	1985	2154		www.loehne.de/Leben-in-L%C3%B6hne/Bildung-und-Soziales/Kinder-und-Jugendzentrum-Riff/
+73	Musikschule Löhne	Findeisen-Platz 1	Löhne	1979	2161	05732 90040	www.loehne.de/Musikschule/
+72	Stadtbücherei Löhne	Alte Bünder Straße 6	Löhne	1982	2166	05732 100304	www.loehne.de/Freizeit-und-Tourismus/Stadtb%C3%BCcherei	Mo, Fr 11:00–13:00, 14:00–18:00; Di, Mi 14:00–18:00; Do 10:00–12:00, 14:00–18:00
+6	Iskandar Ghassan Dr. Arzt für Augenheilkunde	Lübbecker Straße 20	Löhne	1999	2169	05732 5666
+1,2	Ortho11	Lübbecker Straße 11	Löhne	1993	2170
+31	Ratschprük Thai-Massage			1985	2173
+40	Freibad Löhne			2029	2178	05732 904 554	http://www.loehne.de/index.php?object=tx%7C430.3852&ModID=9&FID=430.1189.1&NavID=430.378
+40	Hallenbad Löhne	Albert-Schweitzer-Straße 10	Löhne	2035	2181	05732 904554	http://www.loehne.de/index.php?object=tx%7C430.3852&ModID=9&FID=430.1189.1&NavID=430.378
+54	Minigolfanlage Löhne			2043	2185			Mo–Do ab 16:00; Fr–Sa ab 14:00; So ab 11:00
+38,57	Bootshaus Kanuclub Löhne	Albert-Schweitzer-Straße 18	Löhne	2030	2193
+72	Mediathek des Städtischen Gymnasiums Löhne			2039	2205
+42	Tennishalle			2017	2210
+41	Werretalstadion			2040	2224
+33	FitnessGesundheitsclub Aerofit Fitnessstudio	Rathausstraße 5	Löhne	2017	2253	05732 6868260
+1	Praxis Dr. Rahn			1981	2580
+1	TI Dents GmbH	Nordbahnstraße 2		1984	2585
+1	Irmschler	Nordbahnstraße 2		1985	2585
+0,10	Hausärzte Dr. Biesenbaum & Dr. Gerbaulet	Goethestraße 1	Löhne	1979	2594	05731 81482		Mo, Di 7:30–12:00, 15:00–18:00; Mi 7:30–13:00; Do 7:30–12:00, 16:00–18:00; Fr 7:30–12:00
+10	Dr. med. Stefan Gerdau Internist	Nordbahnstraße 20		1992	2605	05731 2543255	www.praxis-gerdau.de	Mo–Di, Do 8:30–12:30, 15:30–18:00; Mi 8:30–12:30; Fr 8:30–13:00
+24	Physio Praxis Marion Gräfe	Goethestraße 12	Löhne	1977	2609
+46				2001	2776
+20	Radiologisches Versorgungszentrum Ostwestfalen GbR	Koblenzer Straße 20a	Löhne	1993	2817	05731 842020	www.rvz.de	Mo–Do 8:00–18:00, Fr 8:00–17:00
+22	Klinik am Osterbach	Am Osterbach 2	Bad Oeynhausen	1980	2882	05731 159 0	www.klinik-am-osterbach.de
+23	Johanniter Ordenshäuser gem. GmbH	Johanniterstraße 7	Bad Oeynhausen	1996	2883	05731 151 0	www.ahb-klinik.de
+22	Johanniter Ordenshäuser	Johanniterstraße 7	Bad Oeynhausen	1995	2891	05731 1510	www.johanniter.de/johanniter-kliniken/johanniter-ordenshaeuser-bad-oeynhausen/
+6	Medizinisches Versorgungszentrum	Herforder Straße 29	Bad Oeynhausen	2018	2895		www.mvz-residenz.de/bad-oeynhausen/
+1	Zahnarzt Dr. Torsten Tenge	Herforder Straße 31	Bad Oeynhausen	2019	2897	05731260101
+10	Alina Lepilin - Fachärztin für Innere Medizin	Dr.-Braun-Straße 7	Bad Oeynhausen	2009	2899	05731 22536		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+22	Klinik am Park	Westkorso 14	Bad Oeynhausen	1992	2907	05731 248 0	www.median-kliniken.de
+38,40	BSG Bad Oeynhausen e.V.			2006	2909	05731 3871	www.bsg-bo.de
+22	Klinik am Rosengarten			1999	2926		www.klinikamrosengarten.de
+22	Gollwitzer-Meier-Klinik	Herforder Straße 43	Bad Oeynhausen	2028	2932	05731 249 0	www.gollwitzer-meier-klinik.de
+23	Ronald McDonald Haus	Westkorso 19	Bad Oeynhausen	1985	2933	05731 842270	www.mcdonalds-kinderhilfe.org
+40,37	Bali Therme	Morsbachallee 5	Bad Oeynhausen	1979	2944	05731 30530	www.balitherme.de	Mo–Do 10:00–22:00; Fr 10:00–23:00; Sa 9:00–23:00; So, Feiertag 9:00–22:00
+26	Ergotherapiepraxis Carla Dirschauer			2040	2959
+79	Theater im Park			2015	2959
+66	Deutsche Märchen- und Wesersagenmuseum	Am Kurpark 3	Bad Oeynhausen	2037	2960		http://maerchenmuseum.blogspot.com	Mi–So 10:00–12:00, 14:00–17:00; Mo–Di zu
+72	Stadtbücherei			2038	2965	05731 143450		Mo–Fr 10:00–18:00, Sa 10:00–13:00; Mi zu
+79	GOP Bad Oeynhausen	Im Kurgarten 8	Bad Oeynhausen	1988	2969	05731 74480	www.variete.de/bad-oeynhausen
+6	MVZ Augenpraxis-Klinik Bad Oeynhausen	Klosterstraße 21b		2026	2978	05731 27422	www.augenklinik-bo.de	Mo, Do 7:30–17:00; Di 7:30–16:00; Mi 7:30–15:30; Fr 7:30–12:00
+23	DarmGesundheitspraxis			2022	2981		darmgesundheitspraxisdrsteenfatt.de	Mo. - Fr.: Individuelle Terminvereinbarung
+52	Boule-Bahn			2007	2984
+22	Klinik am Korso	Ostkorso 4	Bad Oeynhausen	2016	2992	05731 1810	www.klinik-am-korso.de/#_
+1	Zahnärzte am Kurpark - ZA Negrea, Hashemi & Kollegen	Bahnhofstraße 21		2029	2992	05731 6073001	www.zukunftzahn.de/praxen/nordrhein-westfalen/bad-oeynhausen/kurpark/	Mo–Di, Do 8:00–12:30, 14:00–18:00; Mi 8:00–14:30; Fr 8:00–13:30
+18	Rheuma-Klinik Dr. Lauven	Bismarckstraße 7	Bad Oeynhausen	2012	2999	05731 2512 0	www.rheumaklinik-drlauven.de
+7	HNO-Praxis Krekeler/Schleinig			2038	3005		www.hno-bo.de
+11	Kardiologische Praxis Dr. Hüting			2005	3008		www.dr-hueting.de
+23	Dr. med. Thomas Püttmann			2039	3012
+77	VHS Minden - Bad Oeynhausen Geschäftsstelle Bad Oeynhausen	Kaiserstraße 14	Bad Oeynhausen	2036	3019	05731 869550	www.vhs-minden.de
+73	Musikschule	Dr.-Louis-Lehmann-Straße 3	Bad Oeynhausen	2033	3035
+22	Artemed Fachklinik			2039	3049		www.artemed-oeynhausen.de
+22	Klinik Porta Westfalica	Steinstraße 65	Bad Oeynhausen	1990	3057
+45				2036	3065
+24	Praxis Pilz			1957	3115
+39	'Alte Halle'			2032	3153
+39	'Neue Halle'			2019	3154
+39	Vereinszentrum Möllbergen	Schierholzstraße 8	Porta Westfalica	2047	4279
+39	Karl-Krüger-Halle	Sprengelweg 150	Porta Westfalica	1998	4566
+52				1993	4576
+33	Fitnesscenter Wilhelmshöhe			2089	511		www.hoehe-fitness.de
+44				2053	591
+48	Sporthalle Wirtsheide			2082	721
+33	Fitness First Bünde	Dünner Straße 2-12	Bünde	2089	933	05223 6544593	www.fitnessfirst.de/clubs/buende	Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+16	Sozial-Psychiatrische Rehabilitationseinrichtung			2104	955
+39	SV Spradow 1970 e.V.			2092	977
+39	Sportplatz Drosselhain			2147	2108
+23	Kathrin Kießling & Ayse Teker	Werster Straße 124	Löhne	2147	2377	05732 680930	http://www.gp-o.de
+56	Reithalle			2097	2440
+38	SV Eidinghausen-Werste e.V.			2093	2706	05731980820	sv-ew.de
+40,42	Tennisclub Rot-Weiss Bad Oeynhausen e.V.			2115	2710
+39	SEAT Boullier Sportpark			2094	2722
+38,60	Bürgerschützenverein Werste von 1901 e.V.	Kanutenweg 37	Bad Oeynhausen	2088	2731		www.bsv-werste.de
+85	Verein für deutsche Schäferhunde			2089	2734
+57,40	Kanu-Verein Bad Oeynhausen e.V.			2096	2782
+33	FITPARK			2062	2796
+33	Clever fit			2053	2830
+46	Beachvolleyballplatz			2086	2856
+22	Auguste-Viktoria-Klinik	Am Kokturkanal 2	Bad Oeynhausen	2073	2870
+8	Stadthaus Ambulanz	Lindenstraße 2	Bad Oeynhausen	2050	2912	05731 215 15	www.stadthaus-ambulanz.de
+45				2069	2957
+51				2064	2962
+46				2068	2964
+40	Sielbad			2069	2981
+23	Dr. med. Michael Claaßen			2051	2996			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00; Sa 9:00–12:00
+24	HypoCampus	Königstraße 9	Bad Oeynhausen	2052	3001
+1	tunkel&tunkel			2055	3019
+23	Ortsübergreifende Gemeinschaftspraxis Bünde-Herford-Enger-Bad Oeynhausen	Eidinghausener Straße 5	Bad Oeynhausen	2089	3041
+41	Sparkassen-Arena	Eidinghausener Straße 9	Bad Oeynhausen	2091	3056
+49,40	Felsmeister Boulderhalle Bad Oeynhausen	Königstraße 45	Bad Oeynhausen	2057	3096		felsmeister.de	Mo–Fr 14:00–21:30, Sa, So 10:00–21:00
+33	FitGym24			2102	3114
+80	UCI Kinowelt	Mindener Straße 36	Bad Oeynhausen	2140	3164	05731 15415	www.uci-kinowelt.de/home/bad-oeynhausen
+55	Golfplatz Bad Oeynhausen			2059	3200	01709693975	www.golfplatz-badoeynhausen.de
+24	Praxis für Physiotherapie Ann-Katrin Osterloh			2089	3231	05731 105826
+86	Bürgerhaus Rehme			2103	3239
+33	Vita-Media-fit e.V.	Vlothoer Straße 110	Bad Oeynhausen	2088	3427
+38,42	TuS Eisbergen			2064	4977
+60	Schützenhaus Muckum	Stempeldiek 2a	Bünde	2186	390
+39	Sportplatz Muckum			2183	392
+5	Dermatologie Löhne I Ala Mohamed	Am Kreuzkamp 5	Löhne	2194	2116	05732 9896022	dermatologiemohamed.de	Mo–Mi 8:00–13:00, 14:00–17:30; Do 8:00–14:00; Fr 8:00–11:30
+39	Sparkassen Sportpark VFL Mennighüffen			2207	2353
+56	Löhner Reitgemeinschaft am Osterfeld e.V.			2224	2478		www.rg-am-osterfeld.de
+39	CZYPU-DROM Indoor-Speedway			2154	2652	0160 90533852	http://www.czypu-drom.de
+73	Private Musikschule Katharina Ehlenbröker	Werster Straße 154	Bad Oeynhausen	2162	2716		www.privatemusikschuleke.de
+39	Sportzentrum			2186	2915
+44				2191	2945
+4	Kinderarztpraxis Dr. Katharina Roth			2239	2955			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:30
+23	Ärztehaus - Tagesklinik			2232	2962
+24	Ärztehaus			2227	2998
+1	Dr. Med. dent. Werner Huck	Hahnenkampstraße 100	Bad Oeynhausen	2226	3195	05731 752121	http://www.zahnarzt-huck.de
+66	Rehmer Heimathaus	Auf dem Köppen 26	Bad Oeynhausen	2161	3254		http://www.rehmer-heimatverein.de
+39	Stadion Rehmer Insel			2183	3298
+40	2tes Vereinsheim Aero Club Bad Oeynhausen-Löhne e.V.	Maschweg 45	Porta Westfalica	2242	3614		www.acbo-l.com
+40	1stes. Vereinsheim Aero Club Bad Oeynhausen-Löhne e.V.	Maschweg 43	Porta Westfalica	2246	3622		www.acbo-l.com
+38	Aero-Club Minden e.V.	Maschweg 41	Porta Westfalica	2247	3624		www.ac-minden.de
+24	Yoga-Porta			2241	3922
+56	Reithalle Dünne			2278	775
+0	Dr. Diekmann, Dr. Hense & Kollegen			2284	803	05223 276 6	www.diekmann-hense.de/unsere-praxen/praxis-duenne/
+1	Dr. Peter Freyer	Wiehenstraße 32	Bünde	2293	803	05223 44344		Di 12:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:30
+0	Dr. med. Gabriele Könemann	Kirschgarten 13	Bünde	2263	805	05223 1806830	www.hausarzt-duenne.de/arztpraxis/praxis-dr-med-gabriele-k%C3%B6nemann
+42	TSG Kirchlengern-Randringhausen e.V.	Kurweg	Bünde	2339	1075		tsg-kirchlengern.de
+66	Feuerwehrmuseum Kirchlengern	Häverstraße 188	Kirchlengern	2315	1683	05223 73792	feuerwehrmuseum-kirchlengern.jimdo.com
+86	Stadtteilzentrum Raps	Bergkirchener Straße 151a	Löhne	2278	2341		www.loehne.de/Leben-in-L%C3%B6hne/Bildung-und-Soziales/Stadtteilzentrum-Raps/
+56	Reithalle in Werste			2300	2581
+0	Hans-Ulrich Haasper	Bükerweg 2	Bad Oeynhausen	2286	3257
+24	Sabine Karsten			2271	3974
+31	Saart's Traditionelle Thai Massage			2285	3995	0571 39814568	www.saart-thaimassage.com	Di–Fr 10:00–19:00; Sa 10:00–18:00
+39	yoolieballz.de UG	Vogelparadies 16	Porta Westfalica	2332	3995		http://yoolieballz.de
+33	Smart Impuls	Vlothoer Straße 90	Porta Westfalica	2291	4026	0571 596 712 27	www.smartimpuls-pw.de
+46				2311	4225
+46				2263	4339
+40	Porta-Bad			2271	4343	0571 71409	www.stadtwerke-porta-westfalica.de/porta-bad/	Di, Mi, Fr 15:00–21:00; Sa–So 11:00–18:00; Mo zu; Do zu
+39	Turnhalle Bieren			2446	295
+39	Wiehenkampfbahn			2450	311
+56	Reitstall Ostermeyer	Donoer Straße 7	Rödinghausen	2408	366
+56	Hof am Wiehen		Rödinghausen	2442	444
+50				2408	1023
+23	Dr. Weitkamp			2414	1269
+1	Zahnärzte Könemann u. Wegener			2422	1270
+66	Herrenhaus	Am Herrenhaus 27	Kirchlengern	2401	1279
+66	Rauchfang	An der Stiftskirche 15	Kirchlengern	2411	1293
+23	Dr. Gundlach			2437	1294			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+39	Sporthalle	Stiftstraße 55	Kirchlengern	2414	1307
+66	Bauernbad Rehmerloh	Rehmerloher Straße 49	Kirchlengern	2434	1461
+56	Reithalle			2447	2797
+78	Jugendtreff Fo(u)r C	Hedingsener Straße 196	Bad Oeynhausen	2406	2860	05734 665286	http://www.jugendtreff-fourc.de
+36				2377	3020
+54	Adventuregolfanlage			2396	3051
+44				2400	3055
+23	Klinik Bad Oexen	Oexen 27	Bad Oeynhausen	2411	3087	05731 5370	badoexen.de
+44				2373	3376
+66	Dehmer Heimatstube			2370	3379			Nach Vereinbarung
+67	Silberblick			2448	4003
+50	Skateanlage Platte Weide			2405	4188
+73	Städtische Musikschule der Stadt Porta Westfalica	Kirchhofsweg 2	Porta Westfalica	2358	4194		musikschule-porta.de
+36				2368	4195
+38,48	Kneipp Verein Porta Westfalica e. V.			2390	4196
+72	Stadtbücherei			2360	4197			Di, Do 10:00–13:00, 15:00–18:00; Mi, Fr 15:00–18:00; Sa 10:00–13:00
+24	Physio-Praxis Berg			2392	4212
+0	Dr. Mölle			2393	4213	0571 70440	www.mein-hausarzt-in-porta.de	Mo–Fr 8:00–12:30; Mo, Do 15:00–18:00; Di 15:00–17:30; Feiertag zu
+5	Hautarztpraxis Dr. Mohme	Hauptstraße 31	Porta Westfalica	2387	4219	0571 7846930	www.hautarzt-in-porta.de
+23	Ärztehaus Hausberge			2387	4220			Mo 8:30–12:00, Di–Do 8:00–12:00, Fr 10:30–14:00
+67	Portakanzel			2434	4241
+44				2385	4305
+46				2386	4313
+46				2482	29
+45				2476	33
+39	Sporthalle Schwenningdorf	An der Stertwelle 27	Rödinghausen	2479	41
+39	Turnhalle			2469	44
+72	Gemeindebücherei Rödinghausen			2472	47			Mo 11:00–18:00, Mi 11:00–18:00, Do 11:00–14:00
+38	Vereinsheim SV Rödinghausen	Kirchsieksbrink 19	Rödinghausen	2454	308
+39	Reitanlage Lohoff			2450	2789
+0	Gerd Trysna, Facharzt für Allgemeinmedizin			2508	2810
+1	Rainer Nodzon, Zahnarzt			2508	2811
+30	Heike Schweppe-Pöppelmann			2549	2835	05733 7979180
+63	Drachenstartrampe			2468	3839		www.dcwiehengebirge.de/index.php/fluggelaende/startplatz-wittekindsburg
+67	Moltketurm			2461	3904
+60	Schützenverein Barkhausen			2454	4093
+79	Freilichtbühne Porta			2469	4095		www.portabuehne.de
+39	Bellisima			2526	4104
+32,3	Geburtshaus im Mühlenkreis	Lannertstraße 2	Porta Westfalica	2501	4116	0571 3887790	http://www.geburtshaus-porta.de
+56	Reithalle Porta Westfalica			2463	4117
+66	Am Ende des Tunnels kein Licht	Dr.-Jørgen-Kieler-Platz	Porta Westfalica	2464	4128		ausstellung.gedenkstaette-porta.de	Apr–Okt Sa, So 13:00–18:00, Nov–März Sa–So 13:00–16:00; Mo–So, Feiertag offen Außenbereich
+39	Sportplatz Barkhausen			2548	4163
+38,57	KSC Porta	An der Pforte 1a	Porta Westfalica	2459	4215		www.ksc-porta.de
+39	Sporthalle Wittekindshof	Pfarrer-Krekeler-Straße 10	Bad Oeynhausen	2573	2827	05734 61 0	www.wittekindshof.de
+10	Praxis Anke Richter - Innere Medizin	Wiehengebirgsstraße 76	Bad Oeynhausen	2602	2886	05734 613800	www.praxis-a-richter.de	Mo–Fr 8:00–11:00; Mo, Di, Do 16:00–18:00
+50	Sportplatz Wittekindshof			2600	2919
+66	Terra phänomenales			2634	3399		www.pottspark-minden.de/terra_phaenomenalis/
+65	Potts Park	Bergkirchener Straße 99	Minden	2632	3414	0571 51088	www.pottspark-minden.de	28. März–30. Sep Mo–So, Feiertag 10:00–18:00; 1.–31. Okt Mo–So, Feiertag 10:00–17:30
+86	Bürgerhaus Alte Schule Häverstädt	Widukindstraße 1	Minden	2595	3721
+39	Sporthalle Minden Süd			2646	3750
+72	Patientenbibliothek			2608	3893			Mo, Di, Do 14:00–16:00; Fr 10:00–12:00
+22	Johannes Wesling Klinikum Minden			2610	3897	0571 7900	www.muehlenkreiskliniken.de/johannes-wesling-klinikum-minden
+7,30	HNO-Heilkunde, Plastische Operationen, Naturheilkunde, Palliativmedizin	Flurweg 13	Porta Westfalica	2611	3953	0571 70959	www.hno-porta.de
+23	Medizinisches Zentrum am Klinikum	Flurweg 13	Porta Westfalica	2609	3954		www.medi-cen.de
+24	Body Logik			2594	4077	0571 95195166	www.body-logik.de	Mo–Fr 9:00–20:00; Sa zu; So 11:00–13:00
+23	Dr. med. Stefan Rapp	Meißener Straße 2	Porta Westfalica	2552	4314	0571 710814	praxis-porta.de
+31	Physiotherapie-Praxis Balance	Friedrichstraße 2	Porta Westfalica	2648	4339
+29	Verena Schilke Fußpflege	Meißener Straße 12	Porta Westfalica	2584	4353
+1	Zahnzentrum Porta	Kirchweg 45	Porta Westfalica	2577	4354	0571 70338	www.zahnarzt-porta-westfalica.de	Mo, Di, Do 8:00–20:00; Mi, Fr 8:00–18:00
+23	Dr. med. Birgit Bollmann	Eggetaler Straße 22	Preußisch Oldendorf	2741	108		www.xn--homopathie-dr-bollmann-whc.de
+27	Dorothee Grötzner	Fiegenburgweg 8	Preußisch Oldendorf	2715	128	05742 703933
+37	Neptun	Hohenstiege 5A	Preußisch Oldendorf	2749	144	05742 920717	sauna-neptun.de
+79	Freilichtbühne Kahle Wart			2698	950
+0	Roman Butowski, Arzt für Allgemeinmedizin	Oberbauerschafter Straße 180	Hüllhorst	2655	1076	05741 5563
+10	Beate Grabowsky Internistin	Hauptstraße 35	Hüllhorst	2749	1690	05744 1661	www.praxis-grabowsky.de	Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 7:30–12:00; Fr 9:00–12:00
+1	Wotschal Juri Zahnarzt	Osterstraße 4	Hüllhorst	2741	1716	05744 5092939	www.zahnarztpraxis-wotschal-huellhorst.de
+66	Heimat-Museum	Schnathorster Straße 3	Hüllhorst	2729	1731
+50	Alte Sporthalle Hüllhorst			2727	1733
+33	Terra Fitness GmbH	Löhner Straße 33	Hüllhorst	2684	1768	05744 5095576
+0	Dr. med. Ingrid Meyer	Im Wulfsiek 4	Hüllhorst	2749	2069	05744 92950		Mo–Fr 8:30–13:00, Mo, Di, Do, Fr 16:00–18:30
+23	Wittekind-Praxis	Tengerner Straße 21	Hüllhorst	2727	2105	05744 6469370	wittekind-praxis.de
+42	Tennisclub "Rot-Weiß" 'Schnathorst e.V.	Schnathorster Holz 22	Hüllhorst	2716	2215	05744 920 420	www.tc-schnathorst.com
+33	Fitness Lounge	Lübbecker Straße 200	Minden	2731	3655	0571 88914522	fitnesslounge-minden.de
+1	Dr. Sensmeier & Kollegen	Häverstädter Weg 4	Minden	2721	3675	0571 9722250	www.dr-sensmeier.de	Mo–Do 7:00–20:00; Fr 7:00–18:00
+58	Alexsi Tauchschule	Am Kohlgraben 41	Minden	2725	3948
+0	Dr. Birgit Bollmann	Burgstraße 6	Preußisch Oldendorf	2815	20	05742 6009880	www.xn--homopathie-dr-bollmann-whc.de
+38,56	Reiterverein Holzhausen, Heddinghausen und Umgeb. e.V.	Wiehenstraße 10	Preußisch Oldendorf	2795	514
+32	Dorothee Freye	Babilonieweg 5	Lübbecke	2820	803	05741297415	www.dorothee-freye.de
+30	Anja Inhoven-Terwesten	Steinbruchweg 21	Lübbecke	2801	846	05741 2334009
+67	Wartturm			2830	1151
+0	Geuchen H. Dr.med. Arzt für Allgemeinmedizin	Hauptstraße 50	Hüllhorst	2772	1683	05744 2171		Mo, Di, Do, Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+1	Huvendiek Claudia und Andreas Dres.med.dent. Zahnärzte	Kurze Straße 7	Hüllhorst	2753	1700	05744 2911	http://www.zahnaerzte-huellhorst.de
+39	Sportplatz Holsen			2810	1894
+39	Sporthalle Holsen			2817	1939
+1	Jan Drewitz	Wittekindstraße 9	Hüllhorst	2766	2070	05744 14 61	www.zahnarzt-jan-drewitz.de	Mo, Di, Do 8:00–12:00, 15:00–18:00, Mi, Fr 8:00–12:00
+67	Aussicht auf Bergsee und Tiefebene			2842	2286
+52				2785	2871
+75	Tanzhaus Minden	Hohenstaufenring 55	Minden	2836	3922	0571 29295	http://www.tanzhaus-minden.de
+44				2791	3991
+24	Solbad Minden	Portastraße 36	Minden	2764	4014	0571 9563386	renateschulwitz.de	Mo, Di, Do 8:30–18:00; Mi 8:15–16:30; Fr 9:00–13:00; Feiertag zu
+75	Tanzschule			2821	4016
+73	Musikschule Minden			2822	4076	0571 21995	http://www.musikminden.de
+23	Stadtambulanz	Simeonsplatz 17	Minden	2829	4085
+66	LWL-Preußenmuseum Minden	Simeonsplatz 12	Minden	2836	4087		www.lwl-preussenmuseum.de/de/	Di–So 10:00–18:00; Feiertag 10:00–18:00; Mo zu
+33	Relax Sports	Simeonsplatz 21	Minden	2825	4104
+81	MakerSpace Minden	Simeonscarré 2	Minden	2823	4106		www.makerspace-minden.de	Mo 17:00–0:00; Do 17:00–0:00; Feiertag zu
+16	Mindener Institut für Rehabilitation	Johansenstraße 1	Minden	2836	4161	0571 8294997	www.stiftungclub74.de/stationaere-angebote/
+40	Sommerbad	Johansenstraße 17-19	Minden	2800	4179	0571 9723100	http://sommerbad-minden.de
+44				2801	4185
+50	Skate Park			2825	4194
+39	KSG Minden e.V.			2836	4194			Nach Vereinbarung
+54	Minigolf Minden	Weserpromenade 6	Minden	2805	4195		http://www.minigolf-minden.de
+57	Faltboot- und Skiclub Minden e.V.			2811	4197
+57	Mindener Ruderverein von 1905 e.V.			2816	4200
+52				2847	4201
+44				2850	4358
+44				2859	321
+52				2856	321
+36				2861	324
+31	VAREE			2892	393		www.varee-thai-massage.de
+29	Kathrin Elsing	Sonnenweg 34	Preußisch Oldendorf	2871	408
+0	Dr. med. Fritz Heinicke	Sonnenweg 34	Preußisch Oldendorf	2870	409	05742 96940
+0	MVZ FAZ-Kirchlengern Familienarzt GmbH			2894	416		faz-kirchlengern.de	Mi, Fr 8:00–12:00; Mo–Di, Do 8:00–12:00, 16:00–18:00
+1	Jörn Willmann	Bahnhofstraße 38	Preußisch Oldendorf	2894	426	05742 922860	http://www.zahnarzt-willmann.de	Mo 8:00–12:00, 14:30–18:00; Di, Do 8:00–12:00, 14:30–20:00; Mi, Fr 8:00–12:00
+1	Mietling Sven Zahnarzt	Hauptstraße 117	Hille	2871	2396	05734 3104	www.zahnarzt-mietling.de/home.html	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–15:00; Fr 8:00–13:00
+39	Sportplatz Oberlübbe			2904	2453
+56	Mindener Pferdezucht - Reit- und Fahrverein e.V.	Mitteldamm 80	Minden	2877	3650
+56	Reithalle			2868	3702
+69	Hi! Jump Park			2930	3817	0571 911 94243	hi-jump.eu
+24	Physiotherapie Gertjan Gon			2905	3890	0571 23744
+23	Stange, Facharzt für Haut- und Geschlechtskrankheiten	Königstraße 120	Minden	2897	3954	0571 20038	http://www.hautarzt-stange.de	Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–18:00
+7	HNO Praxisklinik Minden im Facharztzentrum	Königstraße 120	Minden	2897	3954	0571 26471	www.hno-minden.de	Mo–Fr 8:00–12:00; Di, Do 15:00–18:00
+12	Helmut Troch			2895	3960
+23	Ärztehaus	Königstraße 116a	Minden	2895	3960
+3	Angelika Richter			2896	3961	0571 21181	http://www.frauenaerztin-minden.de	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+17	Dr. med. Klaus Rügge			2895	3961	0571 27093
+1	Dr. medic. (R) Dan Lucaciu			2895	3962	0571 28808
+19	Chirurgische Praxis Carsten Wendler	Königstraße 108	Minden	2890	3974	0571 20077		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+1	Dr. Wolf-Christian Hampe	Königstraße 108	Minden	2890	3976	0571 25786	http://www.minden-zahnarzt.de
+23	Gesundheitszentrum Bismarckstraße	Bismarckstraße 43	Minden	2910	3985
+23	Arheilger Birgit Dr. u. Leiste Dirk Dr.	Bismarckstraße 43	Minden	2912	3986	0571 21001		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+33	Impulsiv - die Körperschmiede			2883	3991
+73	Die Musikschmiede Minden	Bismarckstraße 39	Minden	2912	3995	0571 93427260	www.die-musikschmiede-minden.de	Mo–Fr 10:00–17:00
+24,29	Vita - Praxis für Physiotherapie und Podologie			2885	3999	0517 29799	http://www.physio-vita-minden.de	Mo–Fr 8:00–20:00; Sa–So zu
+20	Radiologisches Versorgungszentrum OWL	Ringstraße 44	Minden	2874	4015	0571 88950	www.rvz.de	Mo–Fr 8:00–18:00
+75	Ballettschule Voges			2857	4021
+75	Tanzhaus Minden			2940	4027		tanzhaus-minden.de
+1	Dr. Torsten W. Bartmann & Dr. Alexandra Schwandt			2881	4044	0571 22816	http://www.zahnarzt-minden.de	Mo–Fr 8:30–12:00; Mo, Di, Do 14:00–18:00
+16	Lütfiye Erel			2875	4048			Nach Vereinbarung
+0	Georg Happel	Hardenbergstraße 10	Minden	2876	4049	0571 26659		Mo–Fr 8:00–13:00, Mo, Di, Do 15:00–18:00
+4	Kinderärzte am Glacis	Hardenbergstraße 10	Minden	2876	4049	0571 23030	www.kinderaerzte-am-glacis.de	Mo–Fr 9:00–11:30, Mo, Di, Do 16:00–17:30
+30,25	Jessica Kühnen Osteopathie			2910	4066
+30	Dr. F. Reuter-Kosmowicz			2910	4067
+1	Zahnarzt-Praxis Dr. Tanja Winter	Königstraße 60	Minden	2875	4080	0571 24061	www.dr-winter.de	Mo–Fr 8:00–12:00, Mo, Di 14:00–17:00, Do 14:00–19:00, Fr 14:00–16:00
+44				2857	4085
+23	Ärztehaus			2869	4088
+77	VHS Minden - Bad Oeynhausen	Königswall 99	Minden	2860	4089	0571 837660	www.vhs-minden.de
+72	Stadtbücherei Minden	Königswall 99	Minden	2861	4090	0571 837910	www.minden.de/bildung-kultur-sport/stadtbibliothek/	Mo–Di 11:00–18:00; Mi zu; Do–Fr 11:00–18:00; Sa 10:00–13:00
+39	Otto-Michelsohn-Sportzentrum	Parkstraße 18	Minden	2884	4090
+1	Friederike Nennker	Hahler Straße 23	Minden	2923	4097	0571 26097	http://www.zahnarztpraxis-nennker.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+45				2906	4102
+39	Pöttcherhalle			2898	4115
+1	Zahnarztpraxis Dres. Kempka & Dr. Hülsmann			2887	4116	0571 21053	http://www.mindent.de
+0,30	HP Heilpraktiker Dagmar Horstmann	Brüderhof	Minden	2885	4120	0176 433 680 34	http://www.heilpraktiker24-minden.de	Termine nach Vereinbarung
+2	Kieferorthopädie Minden			2896	4122
+1	Zahnarztpraxis Dres. Koberg und Becker			2945	4128	0571 23966	http://www.dr-koberg.de
+66	Mindener Museum			2880	4139			Di–So 12:00–18:00
+1	Das Zahnteam	Stiftstraße 6	Minden	2917	4144	0571 23101	www.zahnaerzte-in-minden.net	Mo, Di, Do 8:00–19:00; Mi, Fr 8:00–16:00
+28	Praxis für Psychotherapie Engel, Weber, Gieshoidt	Kampstraße 32	Minden	2904	4148	0571 38636130	www.psychotherapieinminden.de
+1	Nicolaas Bosman			2904	4148
+80	Die Birke			2917	4154	0571 829 0588	http://www.mindener-kinos.de
+23	Praxis Reimar Wilhelm	Obermarktstraße 10	Minden	2872	4155	0571 25968		Mo–Fr 9:00–12:00, Di, Fr 16:00–18:00
+1	Dr. med. dent. Werner Baumann und Ellen C. Baumann			2918	4156
+0	Dr. Monika Ohene			2901	4160			Mo, Di, Do, Fr 7:30–12:00, 14:30–17:00; Mi 7:30–12:00
+1	Dr. Peter Kröncke			2901	4162	0571 22060	http://www.dr-kroencke.de	Nach Vereinbarung
+78	Stadthalle			2866	4162
+23	Dr. Rother & Dr. Rauscher			2877	4162
+30,25	Sabine Siebel Osteopathie			2900	4162	0151 12122395	http://www.sabine-siebel.de
+32	"Bauch & Baby" Hebammenpraxis Daniela Wandel			2900	4162	0571 38867330	http://www.hebamme-wandel.de
+23	Ärztehaus	Scharn 19-21	Minden	2900	4162
+33	EasyFitness	Hufschmiede 3	Minden	2903	4163		easyfitness.club/studio/easyfitness-ems-minden/	Mo–Fr 8:00–20:00; Sa 10:00–16:00; Feiertag zu
+0	Hausarztpraxis Arndt Middelschulte			2901	4163	0571 21408	http://www.praxis-vogt-middelschulte.de	Mo, Do 15:00–17:30, Mo–Fr 8:00–12:00
+1	Zahnarztpraxis Arnulf R. Gehrke	Markt 12	Minden	2880	4164	0571 3883021	www.zahnarzt-gehrke.de	Mo–Fr 8:00–12:00, Mo–Do 13:30–17:00
+20	Radiologieteam Minden - Überörtliche Gemeinschaftspraxis			2920	4164	0571 8377710	www.radiologieteam-minden.de	Mo, Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–13:00
+4	Stephanie Pagel			2920	4168	0571 26077	http://www.kinderheilkunde-mit-herz.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+1	Zahnarztpraxis Dr. Margarete Brückner			2920	4169	0571 23977	http://www.zahnarztpraxis-brueckner.com	Mo 8:00–13:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:30; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+16	Psychiatrische Tagesklinik	Rosentalstraße 3	Minden	2950	4172	0571 829920 0	http://www.muehlenkreiskliniken.de	Termine nach Vereinbarung
+61	PAPAGEI MINDEN Musiktreff am Beat e.V	Domstraße 7	Minden	2881	4179		papagei-am-beat.de
+33	Terra Sports			2898	4188
+79	Stadttheater	Tonhallenstraße 3	Minden	2876	4188
+30	Heilpraktiker Rainer & Thorsten Kegel			2901	4198
+38,43,45,61,55,35	SV 1860 Minden e. V.	Weserpromenade 26	Minden	2855	4203	0571 238 85	www.sv1860minden.de	Nach Vereinbarung
+38,51	ADFC Kreisverband Minden-Lübbecke e. V.			2894	4203	0571 880066	http://www.adfc-nrw.de/kreisverbaende/kv-minden/muehlenkreis-minden-luebbecke.html	Fr 16:00–18:00; Sa 10:00–13:00
+57	SV 1860 Minden			2855	4204
+36				2857	4206			Mo–So 8:00–21:00
+78	BÜZ			2912	4208		www.buezminden.de
+33	all inclusive Fitness Minden	Bäckerstraße 61	Minden	2904	4217			Mo–Fr 6:00–23:59; Sa, So 7:00–22:00
+46				2866	4231
+28	Dr. med. Gabriele Rau-Krüger			2934	4232
+40,68	Weserstrand			2875	4235
+46				2875	4238
+87	Modell-Eisenbahn Club Minden			2927	4355
+79	Tucholsky Bühne Minden			2946	4356		www.tucholsky-buehne.de
+23	Dr. med. Mohnke	Viktoriastraße 23		2892	4399			Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00; Mi 8:00–11:00; Do 8:00–12:00, 17:00–19:00; Fr 9:00–12:00
+0,14	Dr. med. Stefan Zimmermann	Am Exerzierplatz 7	Minden	2861	4497	0571 3883868		Mo–Fr 8:00–13:00; Mo, Do 16:00–18:00
+0	Dr. med. Erik Fischer			2861	4497		http://www.drfischerminden.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00
+4	Kinderärztliche Notfallpraxis Minden	Am Exerzierplatz 5		2856	4498	0571 95190586		Mo–Fr 8:00–13:00, Mo, Di, Do 16:00–19:00
+27	Sylke Bornemann			2861	4498	0571 8892755	http://www.logopaedie-bornemann.de
+24	Physiotherapie Keith Jones			2861	4498
+26	Ergotherapie Anke Gieseking			2864	4498
+0	Ivo Schmid	Am Exerzierplatz 7	Minden	2861	4498		hausaerzte-im-grillepark.de	Mo–Fr 8:00–13:00, Mo, Do 16:00–18:00
+8	Orthopädie im Grillepark Dr. T. Naassan			2862	4498
+32,3	Hebammenpraxis Storchennest			2865	4498		http://www.storchennest-minden.de
+23	Medicus Center Grillepark	Am Exerzierplatz 7-9	Minden	2863	4498		http://www.medicus-center.org
+1	Dr. Ingo David			2861	4499
+3	Frauenarztpraxis Dankersen	Steinkreuzstraße	Minden	2877	4544	0571 33733	www.frauenarztpraxis-dankersen.de	Mo, Fr 8:00–12:30; Di, Do 8:00–12:30, 16:00–18:30; Mi 8:00–12:00
+35	Karate- & Kobudô-Dôjô Koryûkai Minden e.V.			2867	4555
+73	Belcantolino			2937	4657			Nach Verbeinbarung
+72	Evangelische Gemeindebücherei			2913	4672			Di 16:00–17:00; Do 18:00–19:00; So 10:30–12:00
+7	HNO-Praxisklinik	Virchowstraße 65	Lübbecke	2956	1037	05741 235330	www.hno-luebbecke.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+21	Dialysezentrum PHV	Obernfelder Allee 2	Lübbecke	2975	1038	05741 809092	www.phv-dialyse.de
+22	Krankenhaus Lübbecke	Virchowstraße 65	Lübbecke	2958	1038	05741 350	www.muehlenkreiskliniken.de/krankenhaus-luebbecke.html	Immer offen
+20	RVZ Ostwestfalen GbR	Virchowstraße 65	Lübbecke	2962	1040	0571 88950	www.rvz.de	Mo–Fr 8:00–17:00
+36				2996	1056
+75	Alte Post	Osnabrücker Straße 3	Lübbecke	3034	1137
+33	Terra Sports			3034	1153
+72,66	Kultur- und Medienzentrum Lübbecke	Am Markt 3	Lübbecke	3030	1178	05741 276401	www.luebbecke.de/mediothek	Di 10:00–12:00, 13:00–18:00; Mi 10:00–13:00; Do 10:00–12:00, 13:00–18:00; Fr 10:00–12:00, 13:00–18:00; Sa 10:00–13:00
+66	Brauereimuseum Barre's Brauwelt	Berliner Straße	Lübbecke	2957	1178
+86	JaM - Jugendzentrum am Markt			3020	1180	05741 4583	http://www.cvjm-luebbecke.de	Do 15:00–18:00; Fr 15:00–18:00; So–Mi 15:00–19:00
+31	H-Hilot			3045	1180
+24	Novotergum	Am Markt 8	Lübbecke	3029	1188	05741 230384	www.novotergum.de	Mo–Do 7:00–20:00; Fr 7:00–18:00; Sa, So zu
+75	Tanzschule Patsy Hull	Bäckerstraße 19	Lübbecke	3036	1194	05741 8171	hull.de
+39	Waldsportplatz			3006	1257
+67	Blick aufs Große Torfmoor			2969	1764
+79	Freilichtbühne Hünenbrink			2986	1930
+79	Freilichtbühne Nettelstedt			2987	1930
+39	Hundesport Akademie Westfalen	Husener Straße 14a	Lübbecke	3048	2071
+10,0	Hausärztliche Praxis Dr. Melanie Zeyse			3008	3620		hausarzt-praxis-minden.de	Mo–Mi, Fr 7:30–13:00; Do 16:00–18:00
+86	CVJM Dornbusch			3003	3673
+45				3023	3870
+40	Melittabad			3018	3870	0571 41922	http://www.melittabad.de	Mo–Fr 6:00–22:00; Sa–So 8:00–20:00; Feiertag 8:00–20:00
+46				3022	3875
+86	Begegnungsstätte Bärenkämpen			3028	3887
+52				3016	3891
+40	Kreisschwimmhalle	Bayernring 52	Minden	2979	3920			Mo–Di 6:00–8:00; Mi–Fr 6:00–8:00, 15:00–21:00; Sa 7:00–8:30, 15:00–17:30; So 8:00–13:00
+39	Kampa-Halle	Hahler Straße 112	Minden	2973	3922			Veranstaltungsbezogen
+31	Sabaai Sabaai			3029	4063			Di–Fr 10:00–19:00, Sa 9:00–13:00
+23	Dr. Markus Hill			3025	4077	0571 649037	http://www.praxis-dr-hill.de	Mo–Fr 8:00–12:00; Mo, Di 15:00–18:00; Do 15:00–19:00; Sa–So zu
+23	Dr. Medic Wüllner			3044	4080
+33	FitX	Stiftsallee 3	Minden	3001	4099	0571 82941663	www.fitx.de/fitnessstudios/minden-innenstadt	Immer offen
+1	Cordula Kostadinow			2967	4119	0571 9340732		Mo, Di, Do 11:00–15:00; Mi, Fr 8:30–12:30
+87	Geschäftsstelle DRK-Kreisverband Minden			3009	4119	0571 83747 0	www.drk-kv-minden.de
+87	DRK-Ortsverein Minden e.V.			3009	4119	0571 21330	www.drk-minden.de	Mo–Mi 9:00–12:00
+1	Gemeinschaftspraxis Sasse & Schröder-Sasse	Marienstraße 68a	Minden	2983	4163	0571 97235511	http://www.zahnarzt-sasse.de	Mo–Fr 8:00–12:00; Mo 14:00–19:00; Di–Do 14:00–18:00
+19	Chirurgische Innenstadtklinik Minden	Brühlstraße 33	Minden	2965	4181	0571 8700 0	http://www.innenstadtklinik.de	Mo–Fr 8:00–12:00, 15:00–18:00; Sa–So 16:00–18:00
+38,57	Bessel-Ruder-Club Minden	Am Pumpwerk 2	Minden	3010	4277		www.besselrc.de
+67	Aussichtsplattform Wasserstraßenkreuz Minden			3032	4313
+46				3057	1008
+33	SportZone	Jahnstraße 2	Lübbecke	3089	1165	05741 8054855	www.sportzone-training.de	Mo–Do 9:00–13:00, 15:00–21:00; Fr 9:00–13:00, 15:00–21:00; Sa 10:00–14:00
+1	Dr. med. dent Oliver Speyer	Niederwall 9	Lübbecke	3055	1176	05741 126 22
+79	Stadthalle			3102	1178
+42	Tennisanlage Rote Mühle			3132	1198
+50	Rote Mühle			3124	1207
+39	Kreissporthalle	Rote Mühle 2	Lübbecke	3109	1210			Nur für Veranstaltungen
+39	Sportzentrum Rote Mühle			3117	1212
+2	SPÄGELE & SPÄGELE Zahnärzte & Kieferorthopädie	Ostertorstraße 13	Lübbecke	3053	1216	05741 5135	www.zahnarztluebbecke.de
+33	Fitnessstudio Outfit	Mindener Straße 4	Lübbecke	3102	1274	05741 2305575	luebbecke.outfit-fitnessstudio.de/home/
+0	Hartmann Franz Josef Dr.med. u. Woitelle Stefanie Dr.med. Fachärzte für …	Lindenstraße 34	Lübbecke	3113	1431	05741 6409	http://www.praxis-dr-hartmann-luebbecke.de	Mo, Di, Do 7:00–13:00, 14:00–19:00, Mi, Fr 7:00–13:00
+24	Praxis für Krankengymnastik			3129	3208
+1	Zahnfactum	Mindener Straße 447	Hille	3136	3219	0571 44030	www.zahnfactum.de	Mo 15:00–18:00, Di 15:00–19:00, Mo, Di 8:00–12:00, Mi, Fr 8:00–13:00, Do 8:00–19:00
+24	Physiominden - Praxis für Physiotherapie	Königstraße 393	Minden	3072	3467	0571 39817020		Mo–Fr 8:00–13:00, Mo 16:00–18:00, Do 17:00–19:00
+39	Sportplatz Zähringerallee			3088	3804
+66	Bibel Center Minden			3092	3818
+45				3115	3823
+66	BibelCenter Minden	Zähringerallee 131	Minden	3116	3830	0571 38698191	http://www.bibelcenter-minden.de	Do 16:00–20:00; Sa 10:00–15:00
+24	Physiotherapie Raulwing			3120	3872
+42	Freizeitcenter Minden			3120	3874		http://www.freizeitcenter-minden.de
+33	Genius Sport- und Gesundheitszentrum Raulwing			3120	3875			Mo–Do 7:00–22:00; Fr 7:00–20:00; Sa, So 9:00–15:00
+1	Zahnarztpraxis Bruno Kristof			3095	3933	0571 47116	http://www.zahnarzt-bruno-kristof.com	Mo–Fr 8:00–12:00, Mo, Do 14:30–17:30, Di 14:30–19:00
+23	Praxis Oliver Möller	Stiftsallee 93	Minden	3089	3947	0571 42905	www.praxisolivermoeller.de	Mo–Fr 8:00–12:30, 14:00–19:00
+33	Gym80 Sportsclub - Workout	Stiftsallee 93	Minden	3091	3948	0571 9419292	www.gym80sportsclubminden.de	Mo, Mi 8:00–21:30; Di, Do 9:00–21:30; Fr 8:00–20:00; Sa 12:00–16:00; So 10:00–15:00
+24	Gesundheitspraxis Siedo	Stiftsallee 53	Minden	3052	4014	0571 91199277
+33	Point of Fitness			3073	4056	0571 47279	http://www.point-of-fitness.de	Mo–Fr 8:00–22:00; Sa–So 10:00–18:00; Feiertag 10:00–13:00; 1. Jan zu
+1	Dr. Olaf Blum			3077	4064	0571 3988498	http://www.gernezumzahnarzt.de	Nach Vereinbarung
+38	Vereinsheim am Bierpohlsportplatz	Bierpohlweg 24a,24b	Minden	3062	4069		http://www.sg-minden-nordstadt.de
+0	Hausarztpraxis Marienstraße	Marienstraße 128	Minden	3078	4161	0571 9342690	www.hausarzt-marienstrasse.de	Mi, Fr 8:00–12:00; Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 14:00–16:30; Sa, So zu
+38,42	TC Leteln			3063	4360
+24	Physio Point			3126	4365
+44				3109	4526
+56	Lübbecke Reithalle			3171	1199
+67	Westturm			3238	1769
+67	Südturm			3178	1951
+66	Heimatstube im Müllerhaus			3213	2783		http://www.muehle-suedhemmern.de
+39	Premium Sports	Kutenhauser Straße 155A	Minden	3218	4080	0571 94190163	ps-minden.de
+0	Dr. med. Peter Gromotka			3174	4318			Mo–Fr 8:30–12:00, Di, Do 17:00–18:30
+40	Freibad Gehlenbeck	Frotheimer Straße 57	Lübbecke	3291	1688	05741 6610
+67	Nordturm			3295	1993
+39	Sporthalle Hille 2	Schlandorfstraße 24	Hille	3345	2377
+52				3337	2434
+10	Christopher Schmoller	Dorfstraße 30	Hille	3327	2447
+66	Sinnenpark Hille	Eickhorster Straße 12	Hille	3329	2476		http://www.sinnenpark-hille.de
+57	Bootswana			3336	4047	0571 404 9398	http://www.bootswana.de	Do 15:00–19:00; Fr 10:00–19:00; Sa 10:00–13:00; Mo 15:00–19:00; Di–Mi, So zu
+23	Dr. Kühne u. Partner	Kutenhauser Straße 193	Minden	3270	4074	0571 646960	www.gz-kutenhausen.de	Mo–Fr 8:30–12:00; Mo, Di, Do 16:00–18:30; Sa 10:30–12:00
+0	Dr. Gerke, Allgemeinmedizin	Graßhoffstraße 1A	Minden	3337	4101
+52				3349	4229
+38	Vereinsheim am Sportplatz Wietersheim	Am Sportplatz 10	Petershagen	3337	4556
+66	Deutsches Automatenmuseum	Schlossallee 1		3444	760	05743 9318222	www.deutsches-automatenmuseum.de	Di–Fr 10:00–17:00; Sa, So, Feiertag 11:00–18:00
+66	Brammeyers Scheune	Stellerieger Straße	Espelkamp	3427	1729
+46				3354	2371
+44				3355	2381
+1	Zahn Zentrum Hille	Mindener Straße 58	Hille	3375	2427	05703 3100	www.zahnzentrum-hille.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+66	Alte Brennerei	Mindener Straße 71	Hille	3371	2448		www.altebrennereihille.de
+39	Sporthalle Nordhemmern			3426	2959
+45				3368	3385
+86	Bürgerhalle Holzhausen II			3376	3386
+26	Gemeinschaftspraxis Kruse & Weßling für Ergotherapie			3353	3539
+40	Fritz-Homann-Freibad			3374	3743	0571 4049239	http://www.fritz-homann-bad.terralsoft.de/default.html
+39	Mehrzweckhalle Stemmer			3382	3747
+41	Sportpark SVKT 07 e.V.			3366	3967
+0	Volker Wittig, Allgemeinmedizin	Graßhoffstraße 33	Minden	3367	4191	0571 41591		Mo, Di, Do 8:00–12:00, 15:30–18:00; Mi, Fr 8:00–12:00
+44				3454	724
+52				3459	729
+39	Sportplatz Frotheim			3488	1743
+38,60	Schützenverein Frotheim			3493	1750
+1	Zahnarztpraxis Dr. Oliver Samson	Förthofstraße 1	Petershagen	3529	3539	05704 1300
+23	Praxis Dr. Dr. Alexander Thiel	Förthofstraße 5	Petershagen	3531	3548	05704 628		Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00
+66	Alte Klus	Kösterstraße 6	Espelkamp	3593	1678		www.isenstedt-frotheim.de
+56	1. Reit- und Fahrvereins Espelkamp e. V.			3685	593		www.rv-espelkamp.de
+55	Bauern- und Fußballgolf Gasthaus Rose			3704	624
+46	Beachvolleyball			3708	628
+45				3745	1308
+38	RSV Vereinsheim	Rahdener Postweg 106	Hille	3656	2651
+0	Dr. Andreas Heidemeyer	Friedrich-Daake-Straße 5	Petershagen	3730	4725
+27	Logopädie Lahde	Bahnhofstraße 10	Petershagen	3693	4945
+28	Praxis für physikalische Therapie			3697	4946
+46				3714	4967
+40	Freibad Lahde	Bultweg 8	Petershagen	3718	4970	05702 9840	www.freibad-lahde.de
+21	Patienten Heimversorgung Dialysezentrum	Schulstraße 25	Petershagen	3714	4983	05702 821603	www.phv-dialyse.de
+50				3815	971
+45				3809	977
+39	Grundschule am Auewald			3804	978
+1	Dr. med. dent. Michael Franke			3843	1103	05772 4466
+0	Dr. med. Andreas Eller	Gabelhorst 31a	Espelkamp	3846	1104	05772 3064
+17	Urologe Kai Moerkerk	Gabelhorst 31A	Espelkamp	3846	1104	05772 29735	www.uro-moerkerk.de	Mo, Di, Do 8:30–12:00, 14:30–17:30; Mi, Fr 8:30–12:00
+32	Hebammerei Frauke Werner-Winkelmeier + Irina Karsten			3756	1193
+23	Ostlandpraxis Dr. Bömke + Dr. Frodermann + Dr. Hosp	Ostlandstraße 20	Espelkamp	3756	1193	05772 8689		Mo, Di, Do 8:00–18:00, Mi, Fr 8:00–12:00
+7	Hals-, Nasen-, Ohren-Praxis Dr. Manesh			3755	1194			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+23	Gemeinschaftspraxis Olga und Lucy Pflugfelder	Ostlandstraße 20	Espelkamp	3754	1194	05772 9629960	www.pflugfelder-espelkamp.de/allgemeinmedizin-espelkamp.html	Mo, Di, Do 8:15–12:15, 16:00–18:00, Mi, Fr 8:15–12:15; Feiertag zu
+16	Psychiatrische Gemeinschaftspraxis Dr. Ina Kanzler + Petra Raabe-Banze			3754	1194			Mo 12:00–18:00; Di, Do 10:00–16:00; Fr 9:00–12:30
+4	Praxis für Kinder- und Jugendmedizin Dr. Jan-Pit Horst + Dr. Elmar Klusmeier	Ostlandstraße 20	Espelkamp	3755	1194	05772 3068	www.kinderaerzte-im-netz.de/aerzte/espelkamp/horst-klusmeier/startseite.html	Mo, Di, Do 8:00–12:00, 15:00–18:00, Mi, Fr 8:00–12:00; Feiertag zu
+23	Medici Ärztehaus	Ostlandstraße 20	Espelkamp	3755	1194
+29	Podologie Gabriele Dück			3754	1195			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+31	Physiotherapie Lisanne Knost			3756	1196
+36				3790	1204
+52				3786	1208
+24	Physio Wegner	Breslauer Straße 11a	Espelkamp	3778	1247	05772 978578	http://www.physiowegner.de
+42	TV Espelkamp			3816	1272
+72	Stadtbücherei Espelkamp	Wilhelm-Kern-Platz 14	Espelkamp	3776	1284	05772 562150		Di–Fr 10:00–12:00, 13:00–17:00
+79	Neues Theater	Trakehner Straße 1	Espelkamp	3823	1284	05772 4424
+50	ISY 7			3843	1285
+86	Bürgerhaus	Wilhelm-Kern-Platz 13	Espelkamp	3776	1286
+40	Waldfreibad			3806	1289	05772 97984 44	www.waldfreibad-espelkamp.de
+80	Elite Filmtheater			3764	1289
+40	Freizeitbad Atoll	Trakehner Straße 9	Espelkamp	3794	1289
+39	Rundturnhalle	Isenstedter Straße 77	Espelkamp	3818	1296
+33	XTRASPORT	Breslauer Straße 40	Espelkamp	3770	1299	05772 2034733	xtrasport-espelkamp.de
+29	Studio Unique			3775	1315
+39	Birger Forell Sekundarschule		Espelkamp	3795	1367
+84	Vereinsheim Sportfischereiverein Lübbecke	Ziegeleistraße 14	Hille	3768	2796
+87	Omega-Scheune	Brandenbeeke 2	Petershagen	3814	3722		www.omega-scheune-ev.de
+60	Diana Eldagsen			3822	4383
+72	Stadtbücherei	Hauptstraße 17	Petershagen	3782	4665	05707 1211	http://www.stadtbuecherei-petershagen.de	Mo 10:00–13:30, 14:00–18:00; Di 14:00–18:00; Do–Fr 10:00–13:30, 14:00–18:00; Sa 9:00–12:00
+27	Heike Rasche Logopädie	Hauptstraße 25	Petershagen	3777	4665	05707 939414	http://www.logopaedie-petershagen.de
+29,0	Podologiepraxis Valentina Horn	Schloßfreiheit 5	Petershagen	3789	4693	05707 9199112		Mo, Mi, Do 9:00–17:30; Di 9:00–19:00; Fr 9:00–14:00
+66	Alte Synagoge Petershagen	Goebenstraße 7	Petershagen	3774	4699		http://www.synagoge-petershagen.de	So 16:00–18:00; sowie jederzeit gerne nach Vereinbarung unter Tel.: (05707) 1378 oder 8232
+0	Hausarztpraxis Andreas Korte	Hohoffstraße 1	Petershagen	3763	4701	05707 555	www.praxis-korte.info	Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+46				3750	4743
+33	Fitness Studio K	Eugen-Gerstenmaier-Straße 6	Espelkamp	3916	1141
+30	Naturheilpraxis Wachholz			3856	1346
+38,60	Schießstand Wittloge			3863	2396
+78	Alte Schule			3868	4409
+67	Schöner Ausblick auf die Weser			3968	4872
+60	Schießstand Hollwede			4112	42
+66	LWL-Industriemuseum Glashütte Gernheim	Gernheim 12	Petershagen	4095	4741	05707 93110	glashuette-gernheim.lwl.org/de/	Di–So, Feiertag 10:00–18:00 offen letzter Einlass 17:00 h
+54	Zum goldenen Hecht - Minigolf			4216	623			Mo–Fr 16:00–18:00; Sa 14:00–18:00; So 11:00–18:00
+24	das PhysioVita			4223	1127
+38,60	Schuetzenverein Stelle-Stellerloh			4241	1401
+39	Eintracht-Sportpark Tonnenheide			4151	1705
+48	Dat Trimmhus	Amtshof 2		4190	2218
+39	Sportplatz MTV Diepenau			4184	2268
+23	Ärztehaus Vitaloh	Bahnhofstraße 11	Diepenau	4237	2367
+60	Schützenverein Lavelsloh e.V.	Buchenweg 14	Diepenau	4205	2393		www.schuetzenverein-lavelsloh.de
+31	Lavelsloher Physios	Bahnhofstraße 2	Diepenau	4242	2405	05775 966581		...passen unsere Öffnungszeiten dem Bedarf an...
+39	Sporthalle Lavelsloh	Am Sportplatz 3	Diepenau	4238	2452
+42	Tennisplatz Rahden			4333	973
+40	Hallen-, Freibad-Rahden	Am Freibad 24	Rahden	4340	1027	05771 1602
+1	Savenije+partner			4334	1081
+22	Krankenhaus Rahden	Hohe Mühle 3	Rahden	4305	1105
+1	Zahnärzte Dr. Anja Gode-Kornack u. Dr. Gernot Gode	Feldstraße 2	Rahden	4318	1107	05771 94740	www.zahnarztpraxis-gode.de	Mo, Di, Do 7:30–18:00, Mi 7:30–12:00, Fr 7:30–15:00
+8	Al-Nassre Thabed Dr.med.			4326	1109
+24,25	Schmerzfrei GbR Schierl Michaela			4325	1109
+19	Stefan Kerst Dr.med.			4325	1109
+39	Grundschul-Sporthalle Neu			4341	1109
+23	Adnan Hazouri Dr.			4325	1109
+39	Grundschul-Sporthalle Alt			4339	1110
+23	Praxis Horzella			4306	1112
+31	Wellness Eilers			4307	1112
+30	Strunk			4307	1112
+1	Zahnarzt Dr. Paul + de Jonckheere			4305	1112
+23	Praxis Dipl.-Med. Karin Hocher			4307	1113
+23	Gesundheitszentrum Hohe Mühle	Hohe Mühle 1	Rahden	4306	1113
+23	Michael Reifenscheid & Dr. med. Uta Poll	Feldstraße 7	Rahden	4317	1113
+11	Kardiologie Uzun			4305	1113
+23	Liev un Seel - Praxis Gottfriedsen + Seeger			4307	1113
+3	Frauenärzte Dr. Wahidi + Dr. F. Nellissen, Dr. S. Nelissen, Dr. Klee			4306	1113
+23	Praxis Rustmeier + Korte			4306	1113
+72	Stadtbibliothek	Am Schulplatz	Rahden	4333	1121			Di, Do 15:00–18:00; Mi 9:00–12:00, 15:00–18:00; Fr 10:00–12:00
+34	Yogastudio Rahden			4335	1130
+1	Hübner Thomas Dr. Zahnarztpraxis	Weberstraße 11	Rahden	4299	1150	05771 94870	www.zahnarztpraxis-rahden.de	Mo–Fr 7:45–13:00, 14:30–18:00
+33	FITOMAT Rahden			4326	1161
+80	Dersa Kino Rahden GmbH			4328	1170
+23	Dr. med. Narin Bari			4308	1177
+33	Aktiv Center			4274	1233
+77	VHS Schatulle / Bahnhof Rahden			4330	1237
+68	Strand			4333	4749
+46				4335	4756
+66	Museumshof Rahden	Museumshof 1	Rahden	4373	971	05771 2282	www.museumshof-rahden.de	Di–Sa 13:00–18:00; So 10:00–18:00; Mo zu
+38,60	Schützenverein Kleinendorf e.V. von 1926			4383	973
+52				4385	980
+23	Gemeinschaftspraxis Dr. med. Georg Rissling und Irina Krysanovski			4362	1112
+86	Jugendzentrum Rahden			4355	1118
+24	Körperhandwerk Florian Beck			4354	1121
+50				4376	1186
+45				4374	1187
+39	pumptrack			4376	1194
+42,41	Westfalen Hof			4404	1354
+40	Freibad Großenvörde			4406	3867
+66	Deutsches Windkraftmuseum	Mühlheide 14	Stemwede	4495	24		deutsches-windkraftmuseum.de
+46				4536	1605
+67	Gipfelkreuz			4517	2173
+40	Sporthalle + Hallenbad Essern	Schulweg	Diepenau	4581	2574
+40	Hallenband, Sporthalle, Sauna Warmsen	Rotdornweg 5	Warmsen	4565	3521
+39	Landes-Leistungs-Stützpunkt Schießsportzentrum Oppenwehe	Zum Märchenwald 16	Stemwede	4694	255		www.schuetzenverein-oppenwehe.de/index.php/llstp-oppenwehe
+38,60	Schützenverein Steinbrink e.V.			4772	2406
+67	Aussichtsturm Warmsen			4815	3082
+46				4949	3945
+39	Dreifachsporthalle Uchte	Hambruch 1	Uchte	4932	4132
+40	Freibad Uchte	Hammer Kirchweg 2	Uchte	4947	4158
+56	Reiterverein Preußisch Ströhen e.V.			4978	1553		rv-prstroehen.de
+46				4977	1574
+0	Dr. Hischam El Sobhi			4970	4033
+0	Andrew Vietheer - Praxis für Allgemeinmedizin			4991	4061

@@ -1,0 +1,789 @@
+49	Bouldermöglichkeit			47	3027
+39	ASV Stübig			71	678
+24	Gesundheitshaus PhysioFit			144	4988		www.physiofit-neudrossenfeld.de
+1	Familienzahnarztpraxis Heitzer	An den Rotmainauen 1	Neudrossenfeld	141	4991		familienzahnarztpraxis-heitzer.de
+67	Hohe Metze			161	327
+41	TSV Thurnau			195	3925
+40	Freibad Thurnau			190	3932
+46				188	3937
+79	Schlosstheater Thurnau			246	3944		www.schlosstheater-thurnau.de
+39	TC Weiß-Blau			192	3947
+24	Therapiezentrum am Schloss	Marktplatz 5	Thurnau	248	3949	09228 995005	www.praxis-birkel.de	Mo–Do 8:00–11:30, 15:00–19:00, Fr 8:00–11:30; Feiertag zu
+66	Töpfermuseum			247	3967		toepfermuseum-thurnau.byseum.de
+24	Physiotherapie HappyPhysio	Kulmbacher Straße 51	Neudrossenfeld	237	4981		www.happy-physio.de
+75	Tanzcenter Deuber		Weismain	335	2672
+67	Hirschensprung			305	3420
+55	Golfclub Oberfranken			315	3795
+23	Seitter Volker Dr.med., Tischer Anja Gemeinschaftspraxis			265	3902
+0	Witzgall Thomas Allgemeinärztliche Praxis			264	3922
+67	Viktoriafelsen			406	2107
+67	Zigeunerstube			445	2329
+45				376	3440
+86	CVJM Jugendtreff M2	Marktplatz 2	Kasendorf	365	3509		cvjm-kasendorf.de	Fr 19:30–23:00
+56	Sunshine Westernranch	Heubsch 3	Kasendorf	437	3690		www.sunshine-westernranch.de
+22	Fachklinik Haus Immanuel			392	4149
+39	SV Hutschdorf			441	4158
+67	Küpser Linde			492	443
+67	Schloßberg			484	884
+36				515	1390
+45				502	2579
+67	Maintal-Blick			537	3168
+38,41	Schwabthaler Sportverein e.V.			601	728	09573 4711
+67	Bittmannstein			639	884
+67	Maintal-Blick			615	3003
+67	Maintal-Blick			604	3031
+67	Maintal-Blick			578	3096
+67	Rauher Berg			563	4970
+67	Dornigspitze			691	345
+67	Sulligknöcklein			741	675
+22	Reha-Klinik Lautergrund			673	827
+46				730	3302
+39	B.C. Leuchau 1950 e.V.			665	4853
+60	Staffelsteiner Vorderlader-Schützen e.V.			782	772
+56	Deep Valley Ranch			848	1705
+1	Zahnärzte T.+Z. Todorim			809	2382			Mo–Fr 8:30–12:00, Mo, Di 14:30–19:00, Do 14:30–18:00
+30	Heilpraktikerin Andrea Wittke-Schneider			842	2389
+1	Zahnarztpraxis Marcus Güther	Von-Rudhart-Straße 29	Weismain	837	2393			Mo, Mi, Do 7:30–18:00; Di 8:30–12:00, 13:00–18:00; Fr 7:30–13:00
+24	Anja Sommer Physiotherapie	Hans-Wolf-Straße 2	Weismain	812	2401			Termine nach Vereinbarung
+67	Kalkberg			755	2411
+29	Fußpflege Bianca Hetzelt			824	2470
+39	VFR Katschenreuth			798	3938
+31	FUSSGLÜCK Sabrina Kraus			886	2309			Termine nach Vereinbarung
+0	Praxis Dr. T. & M. Müller	Bürgermeister-Kraus-Straße 8	Weismain	855	2364			Mo–Fr 8:00–12:00, Di, Do 16:00–19:00
+33	Goals-Gym			913	2393			Mo–Fr 6:00–24:00; Sa, So 8:00–22:00
+66	NordJURA-Museum	Kirchplatz 7	Weismain	855	2396			Mi, Fr 16:00–18:30; Sa 18:15–19:15
+72	Stadtbücherei St. Martin	Kirchplatz 9	Weismain	857	2396			Mi, Fr 16:00–18:30; Sa 18:15–19:15
+41	Waldstadion			894	2488
+41	TSV Motschenbach			937	3409
+82	Modellflug - Vereinsgebäude			946	3457
+39	TSV Melkendorf			882	4092
+39	TSV 1908 Kulmbach e.V.			939	4361
+45				906	4559
+39	ATS Kulmbach 1861 e.V.			894	4561
+45				890	4579
+39	Sporthalle Weiher	Alte Forstlahmer Straße 16	Kulmbach	903	4582
+39	DJK Kulmbach			894	4599
+56	Reit-und Fahrverein Kulmbach e.V.		Kulmbach	922	4679
+66	Stadtmuseum Bad Staffelstein			1032	5		www.bad-staffelstein.de/de/tourismus/veranstaltungen/museen/bad-staffelstein-stadtmuseum.php	Di 14:00–17:00; Sa 14:00–16:00
+8	Orthopädie Hertel	Bärengasse 5	Bad Staffelstein	1025	7
+1	Axel Christiansen			1017	21
+20	DiaCura Radiologie	Lichtenfelser Straße 22	Bad Staffelstein	1024	25
+30,25,9	THERAmed Zentrum für Therapie und Gesundheit	Lichtenfelser Straße 26	Bad Staffelstein	1025	30
+67	Maintal-Blick			1039	627
+41	Sportheim SpVgg Isling	Mönchkröttendorfer Straße 37	Lichtenfels	995	1592
+41	1. FC Baiersdorf			1048	2599		1-fc-baiersdorf.jimdosite.com
+44				972	3726
+46				972	3730
+40	Fritz-Hornschuch-Bad Mainleus	Wilmersreuther Straße 5	Mainleus	965	3732	09229 975855	www.freibad-mainleus.de	15. Mai–15. Sep Feiertag, Mo–So 7:00–20:00
+24	Main-Physio	Gartenstraße 10	Mainleus	1024	3749
+24	Main Physio	Konrad-Popp-Platz 10	Mainleus	1004	3753
+24,25	sanus manu	Stettiner Straße 2	Mainleus	1040	3780	09229 9793709	sanus-manu.de
+0	Praxis Päsler	Südstraße 3	Mainleus	974	3787	09229 206	www.praxis-paesler.de
+1	Zahnarztpraxis Dr. Peter und Katrin Bastobbe	Hauptstraße 75	Mainleus	993	3804
+0	Allgemeinmediziner			981	3836
+41,42,48	TSC Mainleus			1018	3837		http://www.tsc-mainleus.de
+1	Dr. Dr. Gugenberger und Dr.med.dent.M.Sc. Haas			985	3837			Mo 8:00–19:00; Di 7:00–18:00; Mi 8:00–18:00; Do 7:00–19:00; Fr 8:00–14:00; Feiertag, Sa, So zu
+48	Turnhalle	Holzstraße 3	Mainleus	1011	3847
+38,41,42	Turn- und Sport-Club Mainleus von 1910 e.V.	Holzstraße 3a	Mainleus	1012	3848	09229 3030240	http://www.tsc-mainleus.de
+0,23	Sabine Gäßlein	Holzstraße 9		1023	3856	09229 96440		Mo 8:00–12:00, 15:00–18:00; Di–Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+44				1013	3867
+57	SSC Oberauhof			972	3987		www.ssc-oberauhof.de
+56	Reitstall Hacker			1038	4015
+36	Rentnerspielplatz			989	4046			Immer offen
+46				978	4067
+43,33	KA2 - Sport-Freizeit-Gesundheit GbR	Am Goldenen Feld 24	Kulmbach	1008	4256	09221 90600	www.ka2-fitness.de	Mo–Fr 8:00–23:00, Sa 13:00–18:00; Okt–Apr So, Feiertag 9:00–18:00, Mai–Sep So, Feiertag 9:00–14:00
+33	KU Gym (CrossFit Kulmbach)	Vorwerkstraße 16	Kulmbach	1049	4265		www.ku-gym.de	Immer offen
+23	Martina Klein	Lichtenfelser Straße 43	Kulmbach	1044	4381	09221 75809		Mo–Fr 8:00–11:30, Mo, Do 15:00–17:00, Di 17:00–19:00; Feiertag, Sa, So zu
+23	Siedlerpraxis Kulmbach	Thurnauer Straße 18	Kulmbach	979	4403		www.siedlerpraxis.de
+1	Zahnarztpraxis am Landratsamt / Dr. K. Day	Orlamünderstraße 1	Kulmbach	1032	4408	09221 8212844	http://www.drday.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00; Feiertag zu
+1	Zahnarztpraxis, Kinderzahnheilkunde			1033	4437	09221 97979
+40	Hallenbad Kulmbach	Hardenbergstraße 43	Kulmbach	1028	4439		www.stadtwerke-kulmbach.de/index.php?id=93
+23	Praxis am Park	Hardenbergstraße 38	Kulmbach	1036	4443
+23	Dr. Markus Scholz			1021	4446
+0	Dr. med. Lothar Rößler			988	4449	09221 76250		Mo–Fr 8:00–12:00, Mo, Do 15:30–17:30; Feiertag zu
+24	Therapiezentrum Fares Day	Orlamünderstraße 5	Kulmbach	968	4461	09221 8215080	www.therapiezentrum-faresday.de	Mo–Do 7:00–20:00, Fr 7:00–18:00; Feiertag zu
+1	Zahnarztpraxis Dr. Gudrun König	Wilhelm-Meußdoerffer-Straße 10	Kulmbach	1012	4461	09221 74764	www.dr-gudrun-koenig.de
+33	fit' n fun			1049	4464	09221 877822	www.fit-n-fun.de	Mo, Mi, Fr 7:30–22:00, Di, Do 8:30–22:30, Sa 11:30–18:00, So 9:00–13:00, Sep–Mai So 13:00–16:30; Feiertag 9:00–12:30
+1	Praxis für Zahnheilkunde			1030	4464	09221 64455	www.groh-rosenbusch.de
+73	Städtische Musikschule	Wilhelm-Meußdoerffer-Straße 1	Kulmbach	1026	4477
+0	Phlebologisch - Lymphologische Praxis Dipl. med. Cornelia Lajtay			1047	4496	09221 81634	www.venen-praxis-kulmbach.de	Mo–Fr 9:00–12:00, Di, Do 15:00–17:30, Mo ab 12:00 Nachmittag nach Vereinbarung; Sa, So, Feiertag zu
+6	Augenarzt Dr. med. Martin Kaufmann	Friedhofstraße 1	Kulmbach	1048	4496	09221 2090		Mo–Fr 8:30–12:00, Di–Do 15:00–18:00; Sa, So, Feiertag zu
+45				1042	4612
+45				1046	4623
+67	Rehturm			1003	4700
+66	Heimatmuseum Klosterlangheim			1111	1122			Mo–Di zu; Mi–So 14:00–17:00
+41	1.FC Fortuna Roth			1051	1468
+41	1. FC Woffendorf			1120	2340
+86	Kulturstadel Prügel	Am Dorfweiher 36	Altenkunstadt	1140	2708
+39	1.FC Schwarzach			1099	3629
+56	Sabine Weich Reitstall Schloß Wernstein			1142	3829	09229 6195
+60	Schießplatz Mainleus			1058	4002
+39	SV Burghaig			1060	4097
+75	Tanzschule Barbic	Gummistraße 18	Kulmbach	1100	4443	09221 91356	www.tanzschule-barbic.de
+33	Clever fit			1119	4469			Mo–Fr 6:00–24:00; Sa–So, Feiertag 8:00–22:00
+24	Curantum			1105	4471
+72	Bücherei am Stadtpark			1063	4495		www.kulmbach.de/xist4c/web/Buecherei-am-Stadtpark_id_947_.htm	Mo 14:00–19:30; Di 10:00–17:00; Mi 9:30–14:00; Do 10:00–17:00; Fr 10:00–14:00
+5	Hautarzt Waldemar Grosch			1052	4502	09221 84244	www.hautarzt-grosch.de	Mo, Mi, Fr 8:00–12:00, Di, Do 7:50–12:00, Mo, Do 14:00–17:00, Di 14:00–18:00
+1	Dr. Susanne Brückner-Hoffmann			1066	4503			Mo–Fr 8:00–12:00; Feiertag zu
+24	Physiotherapiepraxis Andreas Valentin			1060	4504	09221 878636	www.valentin-physio.de
+8,9	Dr.Pensel Orthopädie/Sportmedizin			1067	4505	09221 93241	www.dr-pensel.de	Mo 8:30–14:30, Di–Fr 8:30–12:00, Di 14:30–17:30, Do 15:30–18:30; Feiertag zu
+5	Dermakulm	Hans-Hacker-Straße 1	Kulmbach	1071	4510	09221 3916717	www.dermakulm.de	Mo 7:30–18:30; Di 7:30–13:00, 14:00–18:30; Mi 7:30–13:00, 14:00–17:00; Do 7:30–13:00, 14:00–18:30; Fr 7:30–14:00
+1	Praxis für biologische Zahnmedizin Erik Pönisch			1071	4511	09221 3916711	zahnheilkunstpraxis.de	Mo, Mi, Fr 8:00–12:00, 14:00–18:00, Di 8:00–13:00, Do 14:00–19:00; Sa, So, Feiertag zu
+6	Augenarzt Petzold			1071	4511	09221 93333	http://www.augenarzt-petzold.de	Mo 10:00–17:00, Di, Do 8:00–15:00, Mi 8:00–14:00, Fr 8:00–14:30; Sa, So, Feiertag zu
+24,25	sanus-manu - Privatpraxis für Physiotherapie und Osteopathie Ines Sack	Wilhelm-Hoegner-Straße 9	Kulmbach	1053	4513	09221 7035977	www.sanus-manu.de
+86	Alte Spinnerei am Bahnhof			1096	4516			Di 8:00–16:30; Mi–Sa 14:00–20:00
+80	Cineplex	Kressenstein 21	Kulmbach	1072	4520			Feiertag, Mo–So 13:00–1:00
+6	Augenärzte Dr. med. Frank Ganzera; Gert-Philipp Lüdke; Dr. med. Alexander Decker, FEBO …			1075	4530	09221 2266	augenarzt-kulmbach.de	Mo–Do 8:00–11:30, 13:00–16:00; Fr 7:00–12:00; Sa, So, Feiertag zu
+0,25	Dr. Stefan Hammer			1078	4532	09221 1266
+8	Orthopädiepraxis Dr. R. J. Aman			1076	4547			Mo, Do 8:30–12:00, 14:00–15:30, Di, Mi, Fr 8:30–13:00, Di 15:30–18:00; Feiertag zu
+19	Dr. med Thomas Ehrnsperger	Holzmarkt 9	Kulmbach	1080	4548	09221 4079947		Mo, Di 8:00–16:00, Mi 8:00–12:00, Do 8:00–14:00; Do 17:00–19:00; Fr nach Vereinbarung; Sa, So, Feiertag zu
+0,10	Hausarztpraxis Stoll	Kronacher Straße 1	Kulmbach	1094	4554			Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00; Feiertag zu; Di 16:00–17:00
+2	Kieferorthopädie A.G. Mostaan			1084	4560	09221 3555	www.kfo-mostaan.de	Geschlossen zum 30.09.2026.
+23	Altstadtpraxis			1082	4561	09221 92220	altstadtpraxis-kulmbach.de	Mo, Do 8:00–12:00, 15:30–17:30; Mi, Fr 8:00–12:00; Di 8:00–12:00 nach Vereinbarung
+28	Praxis für Psychotherapie			1072	4562
+23	Dr. med. Bernd-W. Rosen	Langgasse 12	Kulmbach	1077	4563	09221 4558	www.doktor-rosen.de	Mo–Fr 8:00–12:00; Feiertag zu; und nach Vereinbarung
+7	HNO Operationen Dr. Katrin Gollner und Dr. Ulrich Gollner	Schießgraben 21	Kulmbach	1061	4565	09221 3837	www.hno-operationen.de	Mo–Fr 8:30–12:30, Mo–Do 14:30–17:30; Sa, So, Feiertag zu
+44				1148	4570
+10	Dr. med. Johannes Hofmann			1080	4575	09221 8274996	www.innere-medizin-kulmbach.de
+77	Volkshochschule	Bauergasse 4	Kulmbach	1057	4581
+7	HNO am Marktplatz	Marktplatz 2	Kulmbach	1071	4585	09221 86545	hno-kulmbach.de	Mo–Do 8:00–12:00, Mo, Mi 14:00–18:00, Di, Do 15:00–18:00, Fr 8:00–11:30, 13:30–17:00
+20	Dr. med. Klaus Pfaffenberger, Arzt, Radiologe			1090	4587			Termine nach Vereinbarung
+66	Badhaus			1058	4595		www.kulmbach.de/verzeichnis/visitenkarte.php?mandat=254444	Fr–So, Feiertag 13:00–17:00
+1	Dr. stom. Slobodan Djurdjevic			1141	4596			Sprechstunden: nach Vereinbarung
+67	Westrondell			1081	4626
+66	Landschaftsmuseum Obermain	Festungsberg 27	Kulmbach	1082	4633		plassenburg.de/de/die-museen/landschaftsmuseum-obermain	Mo–So, Feiertag 9:00–18:00
+50	Skatepark Kulmbach			1116	4640
+66	Armeemuseum Friedrich der Große	Festungsberg 27	Kulmbach	1081	4641		plassenburg.de/de/die-museen/armeemuseum-friedrich-der-grosse
+66	Museum Hohenzollern in Franken	Festungsberg 27	Kulmbach	1079	4642		plassenburg.de/de/die-museen/museum-hohenzollern-in-franken	Nur mit Führung
+66	Deutsches Zinnfigurenmuseum	Festungsberg 27	Kulmbach	1076	4643		plassenburg.de/de/die-museen/deutsches-zinnfigurenmuseum	Mo–So, Feiertag 9:00–18:00
+45				1114	4650			Mo–Sa 8:00–22:00; So 9:00–22:00
+33	1. Kulmbacher Fitness-Studio	Hofer Straße 13	Kulmbach	1135	4664	09221 3133	www.scheibe-kulmbach.de	Mo–Fr 7:00–21:00
+42	Tennisclub Rot-Weiß Kulmbach von 1899 e.V.			1150	4672
+17	Dr. Renard	Hofer Straße 20	Kulmbach	1145	4686
+66	Bayerisches Bäckereimuseum	Hofer Straße 20	Kulmbach	1150	4701			Di–So 10:00–17:00
+66	Deutsches Gewürzmuseum	Hofer Straße 20	Kulmbach	1147	4703			Di–So 10:00–17:00
+59	Kunsteisbahn			1103	4712			Mo–So 10:30–18:30; Fr–Sa 20:00–22:00
+40	Freibad Kulmbach	Am Schwimmbad 26	Kulmbach	1106	4732			Feiertag, Mo–So 8:00–20:00
+49	Kletterwand			1104	4734
+46				1106	4748
+39	BSC Kulmbach			1141	4771
+3	Frauenarztpraxis	Hofer Straße 20	Kulmbach	1142	4827			Mo–Do 8:00–13:00, 15:00–17:00; Fr 8:00–13:00
+30,25	Markus Ranninger			1142	4827			Termine nach Vereinbarung, alle Privatkassen
+39	Sportfreunde Schönbrunn			1166	50
+54	Fußballgolf Obermain			1186	424	09576 9257510	fussballgolf-obermain.de
+41	FV Mistelfeld			1181	1037		www.fvmistelfeld.de
+33	Clever fit			1199	2326			Mo–Fr 6:00–24:00; Sa, So 8:00–22:00; Feiertag zu
+0	Hausarztpraxis Daneschwar-Winter			1206	2334
+50				1199	2353
+86	Kath. Jugendhaus St. Heinrich			1226	3209
+31	Johanna Sommer	Wolfsleite 16	Mainleus	1160	3873	0176 23378491	http://www.johannasommer.de
+31	Casa Sabina	Am Steinloch 5	Mainleus	1203	3879	09229 223283	www.sabine-foertsch.de
+27	Graw - Müller Angelika			1185	3885
+78	Adam Schneider Saal			1196	3888
+29	Ina Fehn			1190	3890			Mo–Fr 8:00–18:00; So zu
+30	Naturheilpraxis Christian Fiebich	Rebenstraße 67	Kulmbach	1157	4286	092214079882	www.heilpraktiker-fiebich.de
+45				1236	4344
+60	Schützengesellschaft Ziegelhütten e.V.			1241	4356
+53	Kegelbahn, 20. Jhd.			1194	4376
+45				1232	4378
+53	Kegelbahn, 21.Jhd.			1194	4380
+79	Das Baumann			1231	4392	09221 93393	www.das-baumann.de
+53	Bundeskegelbahn			1247	4438
+53	Gaststätte Bauernfeind / Zum Hähnchen Wirt	Saalfelder Straße 6	Kulmbach	1153	4447	09221 2438	http://www.gaststaette-bauernfeind.de	Mo zu; Di–Sa 17:00–23:00; So 11:00–21:00
+30	Chinesische Naturheilkunde Akademie e.V.	Hans-Dill-Straße 9	Kulmbach	1181	4509
+36				1247	4645			Immer offen
+22	Klinikum Kulmbach			1178	4664		http://www.klinikum-kulmbach.de
+66	Bayerisches Brauereimuseum	Hofer Straße 20	Kulmbach	1151	4695	09221 805 14	http://www.kulmbacher-moenchshof.de	Di–So 10:00–17:00
+66	Museum Kloster Banz			1333	0		www.hss.de/museum-kloster-banz/
+68	Waldsee Reundorf			1315	140
+41	SV Borussia Siedlung Lichtenfels			1319	489
+66	Synagoge Altenkunstadt			1265	2465
+1	Ulrich Teichert	Max-Birner-Straße 20	Altenkunstadt	1301	2474
+67	Schaudichum			1279	3887
+36				1256	4586			Immer offen
+36				1286	4594			Immer offen
+74	TecNet Obermain e.V.			1377	426		tecnet-club.de
+56	Reitverein Maintal Lichtenfels			1450	519
+33	Sportpraxis Faulstich			1438	556
+27	Logopäde Hahn			1441	559
+28	psych. Psychotherapeutin			1448	593	095 71 9 73 77 45
+33	fit n fun Lichtenfels			1382	731	09571 7583325	neuefitness.de
+33	Lif-Fit			1375	751		lif-fit.de
+50				1442	811
+22	Helmuth-G.-Walther Klinikum			1378	813
+45				1442	815
+44				1439	826
+33	Sportclub Aktiv	Bahnhofstraße 28	Burgkunstadt	1387	2446			Mo–Fr 8:00–22:00; Sa 13:00–18:00; So 9:00–12:00
+23	Rettungsdienst			1414	2462
+42	BAUR Sporthalle			1382	2469
+23	Dr. Peter Schmied			1384	2469
+41	1. FC 1911 Burgkunstadt e.V.			1389	2488
+66	Schustermuseum			1409	2517	09572 4703	http://www.deutsches-schustermuseum.de	Di–Do 12:00–16:00
+54	Minigolf Burgkunstadt Hallenanlage			1351	2517	09572 382108	www.minigolf-burgkunstadt.de	Mo–Di zu; Mi–So, Feiertag 10:00–21:00
+45				1423	2518
+54	Minigolf Burgkunstadt Außenanlage			1356	2520	09572 382108	www.minigolf-burgkunstadt.de	Mo–Di zu; Mi–So, Feiertag 10:00–21:00
+24,31	Karl H.-G. Massagen Krankengymnastik und Physiotherapie	Kulmbacher Straße 73	Burgkunstadt	1365	2550
+40	Freibad Kunomare			1375	2585
+39	Obermainhalle	Kirchleiner Straße 18	Burgkunstadt	1386	2596
+34,33	Praxis Atem Körper Geist	Schaftrieb 4		1354	2605	015678986874	atemkoerpergeist.de	Immer offen
+44				1391	2605
+45				1391	2607
+36				1392	2608
+67	Kugelbaum			1370	2643
+56	Reitstall Michel			1397	4612
+42	Hofmann Tennis Center			1484	542
+50				1514	544
+39	TC Lichtenfels			1488	546
+86	Jugendzentrum Lichtenfels	Köstener Straße 6	Lichtenfels	1515	553		juz-lif.de	Mi, Do 14:00–19:30; Fr, Sa 14:00–20:30; So 13:00–19:30
+77	VHS Lichtenfels - Kursräume			1516	557
+41	1. FC Lichtenfels			1491	572
+39	AC Lichtenfels			1487	574
+78	Stadthalle Lichtenfels	Schützenplatz 10	Lichtenfels	1482	579		www.lichtenfels.de/kultur-und-tourismus/veranstaltungsorte/stadthalle
+7	Praxis Dr. Bodlaj	Bamberger Strasse 7	Lichtenfels	1450	609	09571 5885	www.schlafmedizin-praxis.de
+66	Stadtmuseum			1451	613
+80	Neue Filmbühne	Bamberger Straße 3	Lichtenfels	1451	618	09571 757 150	neue-filmbuehne.de
+72	Stadtbibliothek			1462	629
+66	Sammlung Fossilien des Jura			1468	664
+68	Flussbad Lichtenfels			1548	666
+33	Sportstudio Highlight	Pabstenweg 10	Lichtenfels	1478	666	09571739112	www.sportstudio-highlight.de
+1	Dr. Eichhorn & Dr. Westphal	Pabstenweg 10	Lichtenfels	1479	666
+1	Dr. Lagarie			1491	722
+40	Merania - Hallenbad			1453	804
+46				1459	811
+39	Schul- und Sportzentrum			1457	830
+45				1458	838
+39	Turnverein Oberwallenstadt TVO			1546	871
+46				1512	1710
+60	Schützengesellschaft Burgkunstadt 1905 e.V.			1458	2487
+39	FC Kirchlein			1528	3089
+39	TSV Gärtenroth			1465	3380
+39	VISIONS QUARTER HORSES			1483	4608
+67	Bismarckturm Lichtenfels			1591	458		www.bismarcktuerme.net/lichtenfels
+54	Minigolf			1578	564
+38,57	PSC Coburg			1582	720
+39	Turnverein Unterwallenstadt TVU			1562	735
+41	DJK Lichtenfels			1557	851		http://www.djk-franken-lichtenfels.de
+48	Angerturnhalle	Anger 11	Michelau i.OFr.	1609	1130
+66	Deutsches Korbmuseum			1627	1130	09571 83548	www.korbmuseum.de	21. März–18. Dez Di–So 10:00–16:30
+40	Hallenbad Michelau	Bachstraße 32	Michelau i.OFr.	1637	1169
+67	Aussichtsturm für Vogelbeobachtung			1568	1386
+45				1628	1495
+41	FC Horb			1558	2001
+50				1693	1211
+39	Mainfeldhalle	Am Sportzentrum 10	Michelau i.OFr.	1686	1226
+56	Reitstall Söllner			1709	1445
+41	SpVgg Lettenreuth			1737	1586
+53	Bowling Arena			1699	1657	09574 654403	www.actionarena.de
+62	Laser Arena			1696	1658	09574 654403	www.actionarena.de
+62	Kart Arena			1696	1664	09574 654403	www.actionarena.de
+39	TSV Marktzeuln			1651	1737		www.tsvmarktzeuln.de
+41	TSV Marktzeuln			1664	1761
+56	Reit- u. Fahrverein Marktzeuln e.V.	Hauptstraße 3		1690	1796
+23	Dr.med Stanislaus			1706	2008
+1	Dr. Uwe Fischer			1718	2030		www.dr-fischer-redwitz.de/index.html
+23	Gemeinschaftspraxis Drs. Wagner Quidenius			1693	2061
+1	Dr.Med. Fetzer			1702	2064		http://www.dr-fetzer.de/praxis/praxis-info.html	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–11:00; Fr 8:00–11:00, 14:00–17:00; und nach Vereinbarung
+23	Dr.Med. Sabine Kaltenecker			1736	2087
+39	Turnhalle Redwitz			1729	2100
+40	Freibad Redwitz			1741	2119
+46				1739	2129
+67	Holzfrauen-Stäffele			1698	2377
+39	1. FC Kirchleus			1695	3839
+41	VfB Neuensee			1818	1164		www.vfb-neuensee.de
+54	Minigolf Redwitz			1752	2110
+50				1764	2123
+41	1.FC Marktgraitz			1870	1968
+55	Golfclub Kronach			1908	2367
+41	SSV Unter-/Oberlangenstadt			1882	2610		ssv-ober-unterlangenstadt.de
+1	Markus Dreefs	Goethestraße 1a	Küps	1946	2726	09264 80284		Mo, Di, Do 8:00–13:00, Mo 14:00–17:00, Di 15:00–19:00, Mi 12:00–16:00, Do 15:00–19:00, Fr 8:00–12:00; Sa, So zu
+1	Zahnarztpraxis Renner			1923	2756	09264 8282	www.zahnarztpraxis-renner-kueps.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+40	Hallenbad Küps	Am Hirtengraben 7	Küps	1894	2805		www.kueps.de/Startseite/Das-Hallenbad-im-Schulzentrum-Kueps/K140.htm	Mo 18:00–20:00; Di, Fr 18:00–21:00; Mi 18:30–20:30; Do 18:00–20:00; So 9:00–11:00; Sa, Feiertag zu
+67	Grünbürg-Blick			1940	4997
+24	Physiotherapie Weidhausen	Hauptstraße 25	Weidhausen b.Coburg	2034	1368	09562400011
+30,24	PHYSIO PLUS Nadine Meusel			1956	2683	09264 5940861	physioplus-meusel.de	Mo–Fr 8:00–20:00; Feiertag zu
+33	Gym 80			1974	2753
+41	TSV Küps			1952	2775		http://www.tsv-kueps.de
+38,42	TC Küps	Industriestraße 13	Küps	2005	2785
+40	Schwimmbad Weißenbrunn			1980	3431		http://www.schwimmbad-weissenbrunn.de
+66	Brauerei- und Büttnermuseum	Paradies 3	Weißenbrunn	1997	3453	09261 91663
+1	Dr. E. Schwarz			2009	3493	09261 3700	prophylaxe-zahnarzt.com	Mo, Do 8:00–13:00, 14:30–18:00; Di 8:00–13:00, 14:30–19:00; Mi, Fr 8:00–13:00
+67	Festung Rosenberg			1986	4095
+23	Dr. Hofstetter, Jerzmann			2029	4592
+24	Physiopraxis Martin Hohner			2006	4621
+42	TTC Tischtennishalle			2024	4671
+67	Kloster-Banz-Blick			1962	4979
+39	SC Sylvia Ebersdorf			2144	633
+39	Kultur- und Sporthalle	Ehrlicherstraße 33	Ebersdorf b.Coburg	2138	873
+38,41,44,48	TSV Neuensorg	Forststraße 39	Weidhausen b.Coburg	2056	1096		www.neuensorg.de
+38,60	Schützengesellschaft 1965 e.V. Neuensorg	Forststraße 35	Weidhausen b.Coburg	2057	1106		sg-neuensorg.de
+38,42	TV 1863 Weidhausen	Forststraße 33	Weidhausen b.Coburg	2058	1116		www.tv-weidhausen.de
+39	AMC Sonnefeld - Motocross Übungsgelände			2116	1524		www.amc-sonnefeld.de
+41	TSV Schmölz			2087	2559		http://www.tsv-schmoelz.de
+41	TSF Theisennort			2119	2771		www.tsf-theisenort.de
+41	VFR Johannisthal			2103	2861
+38	Vereinsheim VFR Johannisthal	Kirchenstraße 10	Küps	2098	2864
+39	Sportverein Neuses b. Kronach 1905 eV			2107	3080
+67	Lucas-Cranach-Turm			2125	3270
+41	TSV Weißenbrunn			2057	3393
+39	ATS Wartenfels Bergstadion			2115	4879
+0	Dr. Boden allg. Arzt			2208	690
+0	Dr. Sperschneider allg. Arzt			2168	702
+87	BRK Bereitschaft Ebersdorf			2192	743
+60	Schützenhaus Ebersdorf			2162	767			Di, Do 19:00–22:00
+39	Frankenland-Halle	Am Sportplatz 14	Ebersdorf b.Coburg	2168	768
+69	Jump-O-Mania Kids World Frohnlach	Örtleinsgrund 6	Ebersdorf b.Coburg	2173	912
+72	Gemeindebücherei Sonnefeld			2222	1341
+40	Freibad Sonnefeld			2242	1409
+39	Oskar-Steiner-Anlage			2244	1430
+67	Blick ins Rodachtal			2228	2795
+56	Reiterhof Kachelmannsberg			2155	2949
+66	Dorfmuseum Neuses	Rodachstraße	Kronach	2153	3112	09261 4156		Nach Vereinbarung
+56	Lucky-Stable-Ranch			2182	3404	09261 2366	www.lucky-stable-ranch.de
+41	FC Seibelsdorf			2226	4200
+1	Praxis für Zahnheilkunde	Oberer Weg 1	Grub a.Forst	2290	231	09560 788	www.dr-reissenweber.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa–So zu
+44				2251	232
+66	Heimatmuseum			2282	255			Jeden 1. Sonntag im Monat von 14:00 bis 17:00 Uhr oder nach Vereinbarung
+0	Hausarztpraxis Anastasia Patuk			2304	275			Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00
+46				2271	301
+38,41	TSV 1862 Sonnefeld e.V.			2271	1264		tsvsonnefeld.de
+39	FC Gehülz			2349	2767
+67	Blick auf die Festung Rosenberg			2318	2857
+41	FSV Ziegelerden			2263	3007		http://www.fsv-ziegelerden.de
+50	LGS-Skatepark			2261	3158
+45				2261	3163
+67	Kronacher Stadt und Festung			2323	3167
+46				2348	3204
+24	Mikes Physiotherapie			2342	3227	09261 6739900	mikes-physiotherapie.de
+2	Kieferorthopädie Löwenzahn			2332	3238	09261 91365	www.loewenzahn-kronach.de	Mo, Di, Do 13:00–18:00, Di, Do 8:00–12:00, Mi 13:00–19:00; Sa, So zu
+39	FC Kronach			2303	3252
+86	Kreiskulturraum			2347	3290
+33	fit'n fun	Höfles 2a	Kronach	2346	3633		www.fit-n-fun.de	Mo–Fr 8:30–22:00; Di 9:00–22:30; Do 14:00–22:30; Sa 9:00–18:00; So 9:00–13:00, 17:00–20:00
+60	Schützenhaus			2290	3656
+41	SV Höfles-Vogtendorf			2327	3718
+38,60	Schützenverein Lützow Großgarnstadt 1919 e.V.			2392	803
+38	TSV Gestungshausen			2387	1738
+79	Seebühne			2352	3201
+19	Crana Chirurgie			2403	3212	09261 96405 00	cranachirurgie.de	Mo–Do 8:00–12:30, Mo–Mi 13:30–15:30, Do 14:00–17:30, Fr 8:00–13:30; Sa, So, Feiertag zu
+32	Hebammenpraxis	Güterstraße 10	Kronach	2416	3214		http://hebammenpraxis-kronach.com
+30	Naturheilpraxis Sabine Halwart			2398	3214	09261 627607		Mo 15:00–18:00; Di–Fr 9:00–12:00; nach Vereinbarung; Feiertag zu
+6	Dr. med. Siegfried Müller			2367	3216
+24	Schedel Joahnnes			2422	3218	09261 2282	www.johannes-schedel.de	Mo–Fr 8:00–12:00, 14:00–18:00; Do 8:00–12:00; Feiertag zu
+1	Zahnarztpraxis Schellenberg			2415	3220
+10,0	Dr. med. Karin Meier			2396	3220	09261 5010902	http://dr-meier-kronach.de	Mo–Fr 8:00–11:30; Di, Do 8:00–11:30, 16:00–18:00; nach Vereinbarung; Feiertag zu
+31	Chang Thai Massage			2400	3220	0160 1816833
+10	Köhler	Pfählangerstraße 17	Kronach	2375	3220	09261 2772
+7	Dr. med. Wolfgang Schott	Rosenau 15	Kronach	2400	3222
+3	Frauenarztpraxis Dr. med. Schilling	Klosterstraße 5	Kronach	2427	3225	09261 52190	frauenarztpraxis-schilling.de	Mo, Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–15:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+8	Dr. med. Brigitta Bär-Rothaupt			2402	3225		www.orthopaeden-coburg.de/kronach-zentrum/
+30	Kerstin Löffler			2427	3225		www.kerstin-loeffler.de
+30	Anja Möckel			2427	3225
+24	Crana Physio			2396	3226	09261 5726155	www.crana-physio.de	Mo 8:00–17:00; Di, Do 8:00–16:00; Mi 8:00–19:00; Fr 8:00–13:00
+1	Dr. Viktor Barausch			2408	3228	09261 627890	www.zahnarzt-dr-barausch-kronach.de	Mo–Do 8:00–18:00; Mi 8:00–12:00; Fr 8:00–17:00; Feiertag zu
+52				2403	3228
+1	Dr. Christian Löffler			2386	3228			Mo, Mi 8:00–12:30, Mo 14:00–19:00, Di 9:00–13:00, 14:30–19:00, Mi 14:00–18:00, Do, Fr 8:00–14:00; Sa, So zu
+6	Dr. med. Frank Ganzera & Gert-Philipp Lüdke			2408	3229	09261 9667191		Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:30–12:00; Feiertag zu
+1	Stefan Karl			2415	3230		zahnarzt-karl.de	Mo–Do 7:30–12:30, 14:00–18:30; Mi, Fr 7:30–12:30; Feiertag zu
+80	Filmburg			2437	3230		www.filmburg-kronach.de	Programmabhängig, 30 Minuten vor Beginn der 1. Vorstellung
+17	Kourmpanides Nukolaos			2414	3230			Mo–Do 7:00–12:00, 14:00–18:00; Mi, Fr 7:00–12:00
+33	Fitness World			2350	3231		caerobics.de	Mo–Do 8:30–21:00; Fr 8:30–19:30; Sa, So 9:00–15:00
+31	Spitzwegerich Wellness			2419	3233	09264 915044	http://www.spitzwegerich-wellness.de	Mo–Fr 9:00–18:00; Feiertag zu
+3	Frauenarztpraxis Dr. med. Blien			2393	3238			Mo–Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 16:00–19:00; Fr 8:00–12:15
+4	KroKi Kinder- & Jugendärzte Lebok & Hartnik	Kulmbacher Straße 4	Kronach	2375	3241	09261 9663875	kroki.info	Mo–Do 8:00–12:30, 13:30–17:30; Mi, Fr 8:00–12:30; Feiertag zu
+0	Dr. med. Horst-Peter Wittmann			2376	3242		http://www.dr-wittmann-kronach.de
+72	Büchertreff	Melchior-Otto-Platz 6	Kronach	2402	3245	09261 6106223		Mi, Fr 15:00–19:00; Do 10:00–13:00; So 10:00–12:00
+24	Heilpraxis für Physiotherapie			2393	3245	09261 9623495		Termin nach Vereinbarung
+72	Stadtbücherei			2377	3245
+77	Volkshochschule	Kulmbacher Straße 1	Kronach	2378	3252
+0	Steffen Fiedler			2371	3252
+66	Heimatstube Podersam-Jechnitz			2421	3252
+1	Dr. Barnickel			2397	3255	09261 4178	http://www.praxis-barnickel.de	Mo, Mi 6:00–15:00, 17:00–19:00; Di 6:00–17:00; Do 8:45–18:30; Fr 6:00–12:00
+1,2	MKG Kronach			2374	3256	09261 9654297	mkg-kronach.de	Mo, Mi 8:00–12:00, 13:00–17:00; Di 8:00–14:00; Do 12:00–19:00; Fr 11:00–18:00; Feiertag zu; nach Vereinbarung
+0	Michael Geißler			2374	3257	09261 627 833		Mo, Do 8:00–11:00, 17:00–18:00; Di, Mi, Fr 8:00–11:00; Feiertag zu
+1	Zahnärzte Weissbach			2403	3258	09261 91676	www.zahnaerzte-weissbach.de	Mo 7:30–18:00; Di, Do 7:30–19:00; Mi 7:30–15:30; Fr 7:30–12:00; nach Vereinbarung; Feiertag zu
+46				2365	3259
+66	Synagoge	Johann-Nikolaus-Zitter-Straße 27	Kronach	2397	3259		www.synagoge-kronach.de
+0	Dres. med. Rosenbauer			2382	3262			Mo–Fr 9:00–12:00, Di, Do 16:00–18:00; Sa, So zu
+30	Lisa Felsecker			2414	3263	09261 6772202	www.heilpraxis-kronach.de	Termin nach Vereinbarung
+39	Turnerheim			2377	3264
+38	Turnerschaft Kronach 1861 e.V.			2376	3265
+50				2366	3266
+0	Dr. med. Hans Heinrich Wittmann	Johann-Knoch-Gasse 18	Kronach	2394	3268		drwittmann-kc.de	Mo–Fr 9:00–12:00; Di, Do 9:00–12:00, 16:00–18:00
+31	Touch your Soul			2396	3269		www.touch-your-soul.info
+86	Jugend- und Kulturtreff Struwwelpeter	Rodacher Straße 10	Kronach	2368	3270	09261 515 11	struwwelpeters.de	Di 13:00–19:00; Mi, Do 13:00–21:00; Sa 13:00–22:00; So 13:00–19:00; Fr 13:00–24:00; Mo zu
+1	Praxis für Zahngesundheit			2367	3272		www.dr-fehlner.de
+66	Fränkische Galerie			2444	3276
+31	Reha Kronach			2367	3279			Mo–Do 7:00–19:00; Fr 7:00–18:00; Sa, So zu
+39	Kaspar-Zeuß-Gymnasium Sporthallen			2360	3282
+1	Dr. med. dent. Thomas M. Roppelt			2395	3283	09261 63333	www.roppelt.de/praxis.html	Mo, Di 7:30–18:30; Mi 7:30–18:00; Do 8:00–20:00; Fr 7:30–13:30; Feiertag zu
+3	Dr. med. A. Reinisch			2395	3283	09261 2306
+79	Rosenberg Festspiele			2439	3284		www.rosenbergfestspiele.de
+1	Frankenwaldzahnarzt			2389	3284		www.frankenwaldzahnarzt.de	Mo, Mi 7:30–12:30, 14:00–18:00; Di 7:30–12:30; Do 8:30–12:30, 14:00–19:00; Fr 7:30–13:30; Feiertag zu
+1	Implantatzentrum Kronach			2396	3284	09261 950944	www.roppelt.de/implantatzentrum.html	Mo, Di 7:30–18:30; Mi 7:30–18:00; Do 8:00–20:00; Fr 7:30–13:30; Feiertag zu
+24	Praxis für Physiotherapie Gentzsch u. Wolthoff			2388	3285	09261 506807	gewo-physio.de	Mo–Do 7:00–20:00; Fr 7:00–16:00; Feiertag zu
+2	Dres. Heß Kieferorthopäden			2380	3286	09261 9633314	www.drhessundpartner.de/zweigpraxis-kronach/	Di–Do 8:30–12:00, 13:00–17:30; Termin nach Vereinbarung; Feiertag zu
+4	Hans Dieter Eisner			2388	3286			Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; nach Vereinbarung
+27	Logopädische Praxis Sabine Thum			2397	3286	09261 628110	logopaedie-thum.de	Mo–Fr 8:00–17:00; Feiertag zu
+26	Frankenwald Ergotherapie			2398	3287	09261 627582	www.ergo-therapie-kronach.de	Mo–Fr 8:00–18:00; Sa, So zu
+75	Tanzschule Weinberg	Andreas-Limmer-Straße 26	Kronach	2402	3293
+1	Dr. Josef Loika Dr. Anne Lang			2389	3294			Mo, Fr 7:45–12:00, Di–Do 7:30–12:00, Mo, Di 14:00–18:30, Mi, Do 14:00–18:00, Fr 14:00–16:00; Sa, So zu
+12	Dr. med. Astrid Pfitzer			2361	3313	09261 3018	www.pneumologie-kronach.de	Mo 8:00–18:00; Di, Do 8:00–15:00; Mi 8:00–13:00; Fr nach Vereinbarung; Feiertag zu
+28	Praxis für Psychotherapie Wicklein			2361	3314			Mo–Fr 8:00–12:00, 13:00–18:00; Mi 8:00–12:00; Feiertag zu
+29	Praxis für Podologie Wicklein			2361	3314			Mo–Do 8:00–12:00, 13:00–18:00; Feiertag, Mi zu; Fr 8:00–12:00
+17	Dr. Jan Wolf			2433	3317	09261 597350	urologie-kronach.de	Mo, Di 7:30–11:30, 14:00–16:00; Do 8:30–11:30, 14:00–16:00; Fr 8:30–11:30
+0	Dr. med. Rupert Zenglein			2360	3317			Mo–Mi, Fr 8:00–12:00, Di 17:00–18:00, Do 15:00–19:00; Sa, So zu
+15	Praxis Anja Lehmann	Rodacher Straße 13a	Kronach	2360	3318	09261 1405		Mo–Do 7:30–15:00; Mi, Fr 7:30–12:00; Feiertag zu
+19,10,20	Medizinisches Versorgungszentrum Kronach	Friesener Straße 41	Kronach	2436	3318	09261 597360	www.helios-gesundheit.de/ambulant/mvz-kronach/	Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–16:00; Sa, So zu
+8,19	Orthopädisch Chirurgisches Zentrum Kronach			2436	3319		www.ocz-kronach.de	Mo–Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Feiertag zu
+21	Kuratorium f. Heimdialyse	Friesener Straße 37a	Kronach	2430	3319			Mo–Fr 7:30–12:30; Sa, So zu
+22	Helios Frankenwaldklinik Kronach	Friesener Straße 41	Kronach	2438	3322		www.helios-kliniken.de/klinik/kronach/
+1,2	Dr. Amely Eckstein			2396	3332	09261 6709021	kieferorthopaedie-kronach.de	Mo 13:00–18:00; Di–Do 9:00–12:00, 13:00–18:00; Fr nach Vereinbarung
+23	Onkologische Praxis Dr. Martina Stauch	Niederbronner Straße 2	Kronach	2443	3333		www.drstauch.de	Mo–Do 8:00–18:00; Mi, Fr 8:00–13:00; So zu; Feiertag zu
+7	Dr. med. Kerstin Sperschneider	Rodacher Straße 44	Kronach	2353	3333		www.hno-sperschneider.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00; Sa, So zu
+8	Dr. med. Mechthild Straub			2352	3334			Mo–Fr 8:30–11:00, Mo, Do 15:00–17:00, Di 15:00–18:00; Sa, So zu
+5	Dermatologie Murmann			2353	3334	09261 5523120	www.dermatologie-murmann.de	Mo 8:30–13:00, 14:00–18:00; Di 8:30–13:00; Mi 8:00–13:30; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+33	Fitness 24			2424	3353
+30	Li Lin			2430	3370	0151 56903375
+40	Lehrschwimmbecken			2358	3385
+46				2422	3398
+40	Crana Mare	Gottfried-Neukam-Straße 25	Kronach	2424	3423		crana-mare.de	Mo–Fr 6:30–20:00; Sa–So 8:00–20:00; Mai–Sep
+72	Kreisbibliothek			2353	3424			Mo, Di, Fr 10:00–17:00; Mi 10:00–16:00; Do 10:00–18:00
+46	Alf-Merkel-Anlage			2365	3443
+39	Mehrzweckturnhalle/Mensa			2360	3443
+67	Kreuzberg			2445	3446
+67	Kronach Blick			2430	3471
+5	Dr. med. Alina Kollmar			2365	3473	09261 51745	http://drkollmar.de	Mo–Do 7:30–12:00, 13:00–17:30; Feiertag, Mi zu; Fr 7:30–13:30; nach Vereinbarung
+44				2359	3482
+63	Radspitze			2352	4336		www.nbdf.de
+67	Radspitzturm			2351	4353
+1	Reiner Pechtold	Steinach 23	Mitwitz	2485	1965			Mo–Fr 8:00–16:30
+39	Turnhalle Schloßallee			2474	2060
+1	Lidia Marianna Kubicz	Coburger Straße 16	Mitwitz	2472	2082
+24	Physio Förster GbR			2470	2085	09266 6673	pt-foerster.de
+41,38	1. FC Mitwitz			2549	2094		fc-mitwitz.de
+0	Praxis Rudolph & Lingert			2484	2100	09266 291	hausarzt-mitwitz.de	Mo, Do 7:30–12:00, 15:00–18:00; Di, Mi, Fr 7:30–12:00; nach Vereinbarung; Feiertag zu
+46				2542	2108
+41	Hans Schmidt Sportanlage			2487	3055
+24,25	Uschi Föhrweiser-Wesolek			2451	3227	09261 51291	http://www.uschi-foehrweiser.de	Mo–Fr 8:00–17:00; Sa, So zu
+24	PHYSIOfit			2491	3777		physio-fit-marktrodach.de
+66	Flößermuseum			2503	3855		floessermuseum-unterrodach.byseum.de
+41	1.FC Unter- Oberrodach			2511	3906		http://fcuo1920.de
+46				2521	3906
+40	Freibad "Rodach Beach"			2519	3911
+38,42	Tennisverein Marktrodach e.V.			2543	3938
+11	Kardiologie Bice			2514	3938	09261 9104800	www.kardiologie-bice.de	Mo, Mi 8:00–12:00, 13:00–16:00; Di 13:00–17:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–15:00; nach Vereinbarung; Feiertag zu
+67	Achatfelsen			2596	177
+0	Dr. Reinhard Tschirge			2594	1858
+33	Charisma Fitness			2648	3079		www.charisma-fitnesszentrum.de
+86	Jugendheim Dörfles			2584	3471
+56	Reitverein Kronach e.V.			2571	3485
+39	Automobil-Club Kronach e. V.			2588	3560
+23	Dr. med. Birgitt Konrad			2562	3972
+1	Dr. Christine Müller-Hümmrich			2644	4769
+46	Volleyball Freibad			2639	4875
+50				2626	4878
+41	SV Knellendorf			2650	3036
+45				2702	4650
+86	Kulturzentrum	Jakob-Degen-Straße 1	Wallenfels	2669	4733
+24	Physiopraxis Magda Seitz			2680	4738
+53,42	Sportland Coburg	Ziegelei 10	Dörfles-Esbach	2848	35		www.sportland-coburg.de
+39	DJK / TSV Rödental e.V.			2774	206		djktsv-roedental.de
+39	VfB Einberg 1923 e.V.			2826	479		vfbeinberg.de
+60	Schützengesellschaft Einberg			2818	482		www.sg-einberg.de
+41	FC Wacker Haig			2787	2774
+41	TSV Gundelsdorf			2792	3011		tsv-gundelsdorf.de
+67	Fränkische Linie			2848	3514
+41	TSV Steinberg			2789	3670
+38	Kronach Royals			2764	3673		http://www.royals-baseball.de
+67	Zeyern - Blick			2829	4118
+60	Schützenhaus			2856	28			Di 18:30–24:00; Fr 18:30–24:00; So 10:00–12:00
+1,19	Chirurgische Praxisklinik Rödental			2879	195
+87	Modellbahnfreunde Rödental e.V.	Coburger Straße 7	Rödental	2868	234		xn--modellbahnfreunde-rdental-hsc.de
+65	Funtasy World	Coburger Straße 7	Rödental	2875	244		www.funtasy-roedental.de	Mo–Do 14:00–20:00; Fr 14:00–22:00; Sa 10:00–22:00; So 10:00–20:00
+39	SG Rödental			2893	251
+46				2911	276
+0	Praxis Dr. Schröter/ Dr. Seufert - Allgemeinmediziner	Oeslauer Straße 99	Rödental	2900	321	09563 2227	www.schroeter-seufert.de/praxisanschrift/
+1	Zahnarztpraxis am Kaulberg	Kaulberg 3	Rödental	2877	334	09563 2044
+24	PhysioTime Teodora Marinova	Oeslauer Straße 81	Rödental	2899	349	09563 50556	physiotime-teodora-marinova.de
+8	Dr. med. Dirk Weber Orthopäde	Bgm.-Ferdinand-Fischer-Straße 1	Rödental	2946	404	09563 50080
+17	Urologie Dr. Deeb	Thüringer Straße 5a	Rödental	2929	405	095 6350500	urologie-roedental.de
+24	Physiotherapie Tina Gundermann	Bgm.-Ferdinand-Fischer-Straße 1	Rödental	2945	407	09563 307546	www.physio-gundermann.de	Mo–Do 8:00–19:00; Fr 8:00–16:00
+40	Hallenbad Rödental	Bgm.-Ferdinand-Fischer-Straße 6	Rödental	2946	432	09563 9651	www.roedenbad.de
+24	Physiotherapie Schmück			2886	460
+0	Gunda Harnisch - Allgemeinmedizin	In der Au 20	Rödental	2891	485	09563 1318	www.praxis-dres-harnisch.de
+67	Horeb Johannisfeuer			2915	712
+29	Medizinische Fußpflege Größl	An der Steinach 17	Föritztal	2945	1503	036761 50118
+33	Sporthalle Mupperg			2929	1519
+41	1. FC Burggrub			2945	2560
+41	FC Teutonia Haßlach bei Kronach			2885	2911
+67	Jagdblick			2944	3430
+46				2898	4479
+40	Frei- & Hallenbad Erlebnisbad Steinwiesen			2901	4486
+66	Heimatmuseum			2938	4628		www.steinwiesen.de/freizeit/sehenswuerdigkeiten/heimatmuseum/
+39	Reitgemeinschaft Coburg-Rödental e.V.			2959	174
+56	Reitgemeinschaft e.V. Coburg-Rödental			2964	175	09563 8234
+66	Europäisches Museum für Modernes Glas	Rosenau 10	Rödental	2959	205		glasmuseum.kunstsammlungen-coburg.de
+66	Museumsshop			2983	221
+1	Dr. Andreas Neumann	Gnaileser Straße 36	Rödental	2986	421	09563 4063		Mo, Di, Do 8:00–12:00, 14:00–18:00, Mi, Fr 8:00–13:00
+7	Dr. med. Julius Leyde - HNO	Bürgerplatz 2	Rödental	2960	424	09563 4994	http://www.hno-leyde.de
+1	Dr. Horst Fischer, Zahnarzt	Bürgerplatz 2	Rödental	2961	424	09563 309495
+39	Franz-Goebel-Halle	Gnaileser Straße 37	Rödental	2967	428
+23	Druschke, Dr. Joachim			2983	432	09563 50102
+72	Heinrich-Schaumberger-Bibliothek			2963	433
+1	Zahnarztpraxis am Mahnberg	Mahnberg 5		2984	452	09563 3032	www.zahnarztpraxis-roedental.de
+0	Dr. Hasselkus - Allgemeinmediziner	Rothinestraße 9	Rödental	3005	574	09563 8300
+38,41,42,46,48	SV 1920 Mupperg			2963	1543	036761 50467	http://www.sv1920mupperg.de
+56	Reitschule Reitstall Rädlein	Oerlsdorfer Straße 46	Föritztal	2964	1564		reitstall.raedlein.org
+39	1. FC Stockheim			3045	2792		www.fc-stockheim.de
+39	TSV Wilhelmsthal			3034	3712		www.tsvwilhelmsthal.de
+66	Teichmühle Steinwiesen		Steinwiesen	3027	4642		teichmuehle-steinwiesen.byseum.de
+41	1.FC Oberwohlsbach			3118	231
+0	Arztpraxis Föritztal	Heubischer Ortsstraße 11	Föritztal	3125	1530
+50				3143	2388
+86	Kultursaal			3134	2404
+22	DRK-Vorsorge- und Rehaeinrichtung für Mutter und Kind - "Schloss Neuhaus"	Schloßbergring 1	Föritztal	3147	2447
+50				3110	2812
+0	Facharztpraxis für Allgemeinmedizin Dimitros N. Lazanakis			3059	2832
+39	FC Haarbrücken e.V.			3180	1034
+66	Museum der Deutschen Spielzeugindustrie			3233	1213
+39	Turngemeinde 1855 Neustadt bei Coburg e. V.			3181	1220
+67	Prinzregententurm			3244	1360
+46				3174	2412
+40	Freibad Neuhaus-Schierschnitz			3176	2417
+0	Allgemeinmedizin	Schießhausstraße 7a	Föritztal	3167	2470
+39	TSV Neukenroth			3220	2937
+41	DJK/SV Neufang			3181	4238
+46				3310	1099
+45				3306	1113
+50				3305	1118
+46				3308	1138
+40	Märchenbad Neustadt			3299	1146		www.bademehr.de/html/freibad1.html
+24	Bernd Sauer Physiotherape	Professor-Derra-Straße 18	Neustadt bei Coburg	3346	1151	095695002
+23	Bühling			3317	1209
+0,10	Dr. med. S. Stein u. G. Gerlaseynski	Heubischer Straße 2	Neustadt bei Coburg	3268	1220	09568 5460
+73	Musikstudio Heerlein			3319	1228
+6	Augenarztpraxis Dipl.-Med. Ulrich Nimz			3261	1229
+23	Zwick			3308	1230
+66	Bildungsstätte Innerdeutsche Grenze	Bahnhofstraße 22	Neustadt bei Coburg	3322	1232	0956881126		Mo, Do 8:30–12:30, 13:30–16:00; Di 8:30–12:00, 14:00–18:00; Mi 8:30–13:00; Fr 8:30–13:00
+77	vhs Coburg Stadt und Land, Außenstelle Neustadt	Bahnhofstraße 22	Neustadt bei Coburg	3321	1234	09568 81 145	www.vhs-coburg.net
+45				3325	1266
+49				3331	1270
+46				3329	1270
+22	Krankenhaus Neustadt bei Coburg			3268	1284
+40	Bademehr Familienbad	Wildenheider Straße 11	Neustadt bei Coburg	3341	1290		bademehr.de	Di 7:00–12:00, 14:00–20:00; Mo zu; Mi 8:00–12:00, 14:00–20:00; Do 7:00–12:00, 14:00–22:00; Fr 8:00–12:00, 14:00–20:00; Feiertag, Sa, So 8:00–19:00
+39	Frankenhalle	Wildenheider Straße 13	Neustadt bei Coburg	3347	1292
+39	SV TÜRKGÜCÜ e.V.			3341	1344
+87	FV! Neapolitania	Ebersdorfer Straße 19	Neustadt bei Coburg	3328	1347		www.neapolitania.de
+67	Sonneberger Blick			3253	1452
+53	Bowlingbahn im Rebhan's			3253	2832		hotel-rebhan.de/frankenwald/bowling/
+41	SV Gifting			3275	3531
+39	TSV Ketschenbach			3378	953
+6	Gabriele Blechschmidt	Am Schulhof 13	Neustadt bei Coburg	3450	1287		http://www.vrbank-coburg.de
+45				3364	1311
+39	Freisportanlage Neustadt b. Coburg			3359	1312
+39	TBVfL Neustadt-Wildenheid			3433	1325
+33	Aktiv Fitnessstudio			3361	1399
+33	Clever fit	Neustadter Straße 199	Sonneberg	3430	1469
+87	Heimatverein Oberlind e.V.	Thomas-Müntzer-Straße 8	Sonneberg	3406	1793
+23	Dr. med. Uwe Luthardt			3446	1820
+45				3449	3101
+67	Wasserturm Birnbaum			3368	4345			Apr–Okt
+41	FC Birnbaum			3383	4378
+23	KfH-Nierenzentrum			3537	1616		www.kfh.de/nierenzentrum/sonneberg/startseite/
+22	REGIOMED Klinikum Sonneberg/Neuhaus	Neustadter Straße 61	Sonneberg	3540	1627		www.regiomed-kliniken.de
+17	Urologische Praxis	Neustadter Straße 61	Sonneberg	3549	1636	03675 4270700	urologe-sonneberg.de
+23	MVZ Sonneberg	Neustadter Straße 61	Sonneberg	3547	1637
+86	Stadtteilzentrum Wolkenrasen - Wolke 14	Friesenstraße 14	Sonneberg	3519	1658
+45				3476	1659
+39	Staatliche Regelschule "Cuno Hoffmeister" Sonneberg			3498	1665
+46				3492	1718
+45				3493	1719
+45				3532	1752
+1	Katrin Richter			3474	1800
+24	Physiotherapie Mario Schnetter			3531	1913	03675 429 330
+1	Herr Dr. med. dent. Marcus Engelbrecht	Köppelsdorfer Straße 216b	Sonneberg	3541	2031	03675 744567
+39	Sporthalle der Staatlichen Berufsbildenden Schule Sonneberg			3515	2166
+27	Praxis für Logopädie Joffroy	Max-Planck-Straße 17	Sonneberg	3539	2168	03675 4694400	www.logopaedie-joffroy.de
+41	FC Welitsch			3485	2847		http://www.fc-welitsch.de
+39	FC Pressig			3461	3061		www.fc-pressig.de
+0	Hausarztzentrum Frankenwald	Am Rauhen Berg 4	Pressig	3454	3070		http://hausarztzentrum-frankenwald.de
+0	Dr. Albert Brayer			3483	3123
+39	SC Effelter			3517	4159		sc-effelter.de.tl
+46				3558	1623
+8	Orthopädische Gemeinschaftspraxis	Neustadter Straße 57	Sonneberg	3550	1639
+1	Zahnmedizin			3614	1640
+40	Sonnebad	Wiesenstraße 18	Sonneberg	3585	1645		www.sonnebad-sonneberg.de
+72	Stadtbibliothek Sonneberg			3564	1686	03675 880260	sonneberg.de/rathaus/verwaltung/stadtbibliothek.html	Mo 13:00–16:00; Di 10:00–12:00, 13:00–16:00; Do 13:00–18:00; Fr 10:00–15:00; Sa 9:00–12:00
+73	Musikschule des Landkreises Sonneberg	Weißer Rangen 34	Sonneberg	3614	1690		www.musikschule-sonneberg.de
+80	Kammer-Lichtspiele			3590	1698
+23	Ärztehaus			3582	1704
+23	Tagesklinik Sonneberg			3581	1737
+66	Deutsches Teddybären Museum	Bahnhofstraße 29	Sonneberg	3604	1737			Mo, So zu, Di–Do 10:30–16:00, Fr, Sa 10:30–13:00
+66	SOMSO-Museum	Beethovenstraße 29	Sonneberg	3590	1758
+1	Dr. med. Heiko Jentsch Alexander Jentsch			3585	1766	03675 703513	http://www.za-jentsch.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–13:00; Mi 8:00–12:00, 14:00–18:00; Do 8:00–14:00; Fr 8:00–12:00, 12:30–14:30
+66	Deutsches Spielzeugmuseum	Beethovenstraße 10	Sonneberg	3619	1775	03675 4226340	www.spielzeugmuseum-sonneberg.de	Di–So 9:00–17:00
+1	Dipl. Stom. Karl-Uwe Mraß			3553	1881
+67	Goethe-Blick			3578	1932
+67	Unionsgrotte			3584	1935
+66	Gedenkstätte Heinersdorf / Welitsch			3558	2777
+39	SV Rothenkirchen			3609	3217
+66	Elektro- und Heimatmuseum			3668	438			Nach Vereinbarung
+67	Eiche			3718	1061
+67	Generalsblick			3682	1101
+40	Freibad Baxenteich			3674	1541
+46				3672	1546
+45				3669	1673
+45				3655	1741
+64	Meeresaquarium Nautiland			3692	1768
+67	Neustadter Blick			3680	1813
+64	Tiergarten Sonneberg			3671	1895
+40	Naturerlebnisbad Rothenkirchen			3726	3147
+38	Sportlerheim SV 1960 Seltendorf	Sonneberger Straße 220	Frankenblick	3832	609	036766 20300	http://www.sv1960seltendorf.de
+38	Sportlerheim SC 09 Effelder	Sonneberger Straße 16	Frankenblick	3799	690	036766 20596	http://www.sc09effelder.de
+0	Praxis für Allgemeinmedizin	Schloßgasse 16	Frankenblick	3755	785	036766 22680
+66	Astronomiemuseum der Sternwarte Sonneberg			3770	1903		www.astronomiemuseum.de	Dez–Okt Di–Fr 13:00–17:00; Dez–Okt So 13:00–17:00; Apr–Okt Sa 13:00–17:00
+67	Frankenblick			3769	2397
+38	Sportverein Wickendorf e.V.	Sportplatzweg 3	Teuschnitz	3797	3687		www.sv-wickendorf.de
+74	Wickendorfer Musikanten e.V.	Sportplatzweg 1	Teuschnitz	3795	3699		www.wickendorfer.de
+56	Reiterhof Petzabach	Dorfstraße 41	Wickendorf	3837	3773	01520 2075480	http://www.reiterhof-petzabach.de
+87	Wanderfalken Wickendorf e.V.			3809	3773		www.wanderfalken-wickendorf.de
+1	Zahnarztpraxis Schwesinger	Sonneberger Straße 238	Frankenblick	3861	582	036766 22506
+23	Praxis Matthäi	Bahnhofsplatz 1	Frankenblick	3941	1178			Di 14:00–18:00; Fr 8:00–13:00
+60	Bogenschützen Mengersgereuth-Hämmern			3857	1296
+66	Mechanisches Spielzeug	Alte Handelsstraße 83	Föritztal	3917	2146		stiftung-judenbach.de/sammlung-weidner-mechanisches-spielzeug.html
+66	Ali Kurt Baumbach Ausstellung	Alte Handelsstraße 83	Föritztal	3916	2151		stiftung-judenbach.de/ali-kurt-baumgarten-museum/kunst-rebell.html
+0	Praxis für Allgemeinmedizin Hammerschmidt	Georgstraße 2	Föritztal	3892	2159	03675 423048
+5	Hautarztpraxis Hammerschmidt	Georgstraße 2	Föritztal	3892	2159	03675 423048
+72	Bibliothek Judenbach	Bellershöhe 1	Föritztal	3906	2168	03675 423816	foeritztal.de/2022/03/29/bibliothek-judenbach/	Di 14:00–18:00; Mo, Mi–So, Feiertag zu
+38,85	Hundesportverein Judenbach		Föritztal	3939	2343			So 9:30–12:00
+60	Kleinkaliber Schützenverein Förtschendorf			3903	3427
+63	Aero Club Teuschnitz e.V.			3891	3675
+1	Zahnarztpraxis			3992	15
+67	Galgenberg			4005	113
+28	iqdoo Atlaskorrektur	Bernhardstr. 11	Schalkau	3960	124	036766 840505	iqdoo.de
+0	Arztpraxis Eichhorn	Baumleite 17	Frankenblick	3972	395	036766 22272
+1	Zahnarztpraxis Probst	Ortsstraße 43	Frankenblick	3987	415	036766 22496
+1	M2 Zahnärzte	Bahnhofsallee 5	Frankenblick	3951	1174	03675 746203	www.m2-zahnaerzte.de	Mo 8:00–12:00, 13:30–19:00; Di 8:00–14:00; Mi 13:30–19:00; Do 8:00–14:30; Fr 8:00–9:00
+23	Dr. Martin			3962	1175
+10	Innere Medizin	Hämmerer Ortsstraße 2	Frankenblick	4002	1175	03675 746307	http://www.drmedmueller.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+0	Allgemeinmedizin	Hämmerer Ortsstraße 2	Frankenblick	4002	1175	03675 746307	http://www.drmedmueller.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+24	AWo Sano Thearpiezentrum	Bahnhofsallee 10	Frankenblick	3957	1180
+24	AWO Sano Therapiezentrum	Bahnhofsallee 10	Frankenblick	3957	1180
+79	Freilichtbühne			3974	2238
+38,41,46	SV Germania Judenbach	Jagdshofer Straße 19	Föritztal	3952	2333		germania-judenbach.de
+38,60	Schützenverein Judenbach e.V.	Weg am Sportplatz / Lutherweg		3965	2387
+23	Dipl.med. Rita Gläser und Dipl.med. Frank Gläser	Mittlere Straße 15	Teuschnitz	3974	3799
+72	Bibliothek im Alten Torhaus	Hauptstraße 42	Teuschnitz	3981	3813	09268 913434	www.bibliothek-teuschnitz.de	Mo 9:30–11:30; Fr 16:00–18:00; So 17:00–19:00
+23	Claudia Ilten	Rappoltengrüner Straße 4	Teuschnitz	3983	3815
+39	TSV Teuschnitz			3953	3824
+24	Physiotherapie Bayer	Schulstraße 1	Teuschnitz	3964	3845		www.bayer-physio.de
+1	Zahnarztpraxis Wilhelm	Bahnhofstraße 47	Frankenblick	4145	497	036766 80117	http://www.za-wilhelm.de	Mo 7:30–14:00, 17:00–19:00; Di, Do 7:30–11:00; Mi 7:30–11:00, 13:30–18:30; Fr
+67	Schaubergblick			4074	2599
+41	TSV Teuschnitz			4062	3869
+67	Auf der Wach			4051	4481
+44				4168	364
+53	Kegelbahn Urmel			4167	372
+40	Freibad Rauenstein	Im Grund 22	Frankenblick	4169	377	036766 80060	http://www.frankenblick.eu/leben-tourismus/freibad-rauenstein/
+24	Physiotherapie Anke Schmid			4160	468
+66	Schildkröt Puppenmuseum			4179	500
+0	Allgemeinarzt Hartmann	Reitgasse 6	Frankenblick	4180	506	036766 87633
+66	Porzellanmuseum	Schloßstraße 3	Frankenblick	4196	528		http://museum-rauenstein.de	Di, Do, So, Feiertag 13:00–16:00; Mo, Mi, Fr, Sa zu
+39	1. FC Hirschfeld			4202	3383
+39	SC Haßlach			4216	3956
+39	ATSV Reichenbach			4236	4068
+40	Löschteich			4305	260
+79	Waldbühne			4334	266
+66	Goldmuseum			4270	393		www.goldmuseum.de	Nach telefonischer Anmeldung
+67	Jägerhütte			4262	712
+67	Karlsblick			4332	1241
+36				4350	1430
+49	Hochseilgarten			4339	1460
+67	Blick vom Land			4347	1515
+44				4319	1548
+72	Stadtbibliothek Steinach	Dr.-Max-Volk-Straße 21	Steinach	4344	1555	036762 33213	www.steinach-thueringen.de/verzeichnis/visitenkarte.php?mandat=227084	Di 13:00–17:00; Mo, Mi–So, Feiertag zu
+66	Schiefermuseum Steinach	Dr.-Max-Volk-Straße 21	Steinach	4345	1556	036762 34813	www.deutsches-schiefermuseum.de	Di–Sa 13:00–17:00; Mo, So, Feiertag zu
+1	Zahnarztpraxis Gropp	Bahnhofstraße 7	Steinach	4329	1571	036762 32519	zahnarztpraxis-gropp.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00; Sa, So, Feiertag zu
+24,26	Knackpunkt - Praxis für Physio- & Ergotherapie	Bahnhofstraße 10	Steinach	4327	1572	036762 298929	http://praxis-knackpunkt.de	Mo–Do 7:00–20:00; Fr 7:00–14:00; Sa 8:00–12:00; So, Feiertag zu
+1	Zahnarztpraxis Dobmeier	Bürgerstraße 15	Steinach	4323	1600	036762 34821	dobmeier-stefan.weblocator.de	Mo, Mi–Fr 7:30–11:30; Di 7:30–11:30, 14:00–18:30; Sa, So, Feiertag zu
+39	TSV Windheim			4285	3438		www.tsv-windheim.de
+67	Pathelsbruch			4386	1351
+67	Felsenhäuschen			4382	1567
+65	Künstlerwald			4431	1810			Immer offen
+41	SC Rennsteig Steinbach am Wald			4370	3615
+46				4378	3698
+38,60	Schützenverein Rennsteig 1969			4412	3708
+67	Bergbaustollen			4392	3728
+40	GenerationenBad			4397	3730
+1	Zahnarztpraxis Götz	Rennsteigstraße 15	Steinbach am Wald	4432	3789	09263 7778	www.zahnarzt-steinbach-am-wald.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+67	Thüringen Blick			4474	22
+66	Aussichtsturm auf dem Bleßberg			4459	49			Sonnenaufgang–Sonnenuntergang
+67	Aussichtsturm Bleßberg			4459	50			Mo–So, Feiertag 0:00–23:59
+67	Blick zum Ewaldsbruch			4520	1684
+72	Gemeindebibliothek Haselbach			4523	1906
+39	SV Viktoria Kehlbach			4490	3212
+54	Minigolfanlage Ölschnitzsee			4458	3422
+0	Praxis für Allgemeinmedizin Neu			4466	3862	09263 1738	www.steinbach-am-wald.de/familie-bildung-und-einrichtungen/gesundheit-notdienste
+67	Altvaterturm	Am Wetzstein 1	Lehesten	4501	4557	06443 3386	http://www.altvaterturm.de
+66	Militärmuseum Steinheid, ehem. FuTK-512	Hohewartstraße 92	Neuhaus am Rennweg	4572	950
+67	Aussicht Pump			4562	1647
+66	Technisches Denkmal Thüringischer Schieferpark Lehesten – Staatsbruch	Staatsbruch 17	Lehesten	4608	4313	036653 26270	schiefer-denkmal-lehesten.de
+65	Thüringer Schieferpark Lehesten			4604	4366		schiefer-denkmal-lehesten.de
+30		Staatsbruch 6	Lehesten	4640	4371	01773056716
+39	Spielplatz			4719	574
+22	Gesundheitszentrum "Am Rennsteig"	Schanzweg 15	Neuhaus am Rennweg	4723	817	036704 8820	www.haus-am-rennsteig.de
+40	Erlebnisbad Steinachgrund			4745	1451
+46				4741	1461
+67	Stadtblick Zentrum			4730	1577
+0	Hausarztzentrum Frankenwald			4664	2600		http://hausarztzentrum-frankenwald.de
+66	Europäisches Flakonglasmuseum			4720	2844	09269 77100	www.glasbewahrer.de	Mo–Fr 10:00–17:00; Sa 10:00–16:00
+56	Parcours, Trail			4660	4368
+56	Roundpen			4650	4368
+67	Südthüringens schönste Aussichten			4751	728
+67	Brückenblick Nasse Telle			4773	1466
+67	Ochsenkopf Blick			4836	1513
+30	Sonnenturm	Straße der Jugend 75		4755	1553	036702 30173	http://www.sonnenturm-praxis.de
+67	Aussichtspunkt Eller			4754	1567
+78	Kulturhaus Lauscha	Hüttenplatz 6	Lauscha	4765	1607
+67	Kasimirhöhe			4751	1621
+24	Körperzeit	Köppleinstraße 79	Lauscha	4821	1628
+66	Museum für Glaskunst			4784	1650		www.glasmuseum-lauscha.de
+66	Farbglashütte	Straße des Friedens 46	Lauscha	4785	1653	036702 2810	www.farbglashuette-lauscha.de	Mo–Sa 10:00–17:00; So, Feiertag 11:00–17:00
+39	Sporthalle Obermühle			4820	1685
+67	Gründerblick			4830	1698
+67	Pappenheimer Blick			4793	1699
+39	TSV Tettau 1860			4755	2583
+39,38,41	ASV Kleintettau			4766	2819
+67	Aussichtskanzel			4814	3541
+39	TSV 1883 Ludwigsstadt			4789	3657		tsv-ludwigsstadt.de
+42	TC-Ludwigsstadt			4812	3702		www.tc-ludwigsstadt.de
+26	Ergotherapie Schade	Lindenstraße 6	Ludwigsstadt	4849	3876			Termine nach Vereinbarung
+1	Zahnarzt Daniel Pohl	Lindenstraße 6	Ludwigsstadt	4849	3877	09263 7577
+40	Freibad Ludwigsstadt			4783	3933
+46				4780	3934
+45				4819	3946
+86	Kulturhaus Lehesten	Breite Straße 1	Lehesten	4750	4476
+46				4756	4557
+44				4891	608
+67	Fernblick über Scheibe-Alsbach			4937	650
+67	Weidmannsheil			4925	967
+67	Hilpertsblick			4882	1196
+67	Blick zur Alten Mutter			4880	1432
+39	Sportpark Klaus Böhm			4882	1743
+23	Dr. med. Nicola Krebs	Flurstraße 60	Lauscha	4932	1799	036702 20686		Mo, Do 7:00–12:00, 17:00–18:00; Di–Fr 7:00–12:00
+39	Sportplatz Ernstthal			4939	1800
+67	Frankenwaldblick			4874	2002
+67	Triniusblick			4932	2127
+67	Altjäger Moor			4873	2698
+39	TSV Ebersdorf			4896	3499
+67	Blick auf Burg Lauenstein			4880	3634
+39	Hermann-Söllner-Halle			4880	3839
+66	Deutsches Schiefertafelmuseum	Lauensteiner Straße 44		4889	3850	09263 20974541	www.schiefermuseum.de	Di–So 13:00–17:00
+33	K-Fit			4882	3852
+60	Schützenhaus			4874	3858
+66	Profanierte Marienkapelle			4868	3878
+67	Aussicht Steinbruch			4902	4713
+66	KZ Gedenkstätte "Laura"	Fröhliches Tal 104	Lehesten	4908	4725	036653 264675	www.kz-gedenkstaette-laura.de	1. Apr–31. Okt Mi–Fr 14:00–17:30; 1. Apr–31. Okt Sa, So 10:00–17:30; und nach Vereinbarung
+66	Schieferdorfmuseum			4928	4792
+67	Thüringenblick			4981	2493
+87	Vereinshaus "Grüner Baum"	Lindenweg 17	Gräfenthal	4979	3111
+63	Flugplatz Modell-Flugsport-Club Ludwigsstadt e.V.			4985	3867		www.modellflieger-ludwigsstadt.de
+40	Waldbad Weitisberga			4995	4971

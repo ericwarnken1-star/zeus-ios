@@ -1,0 +1,992 @@
+44				40	308
+39	Model Buggy Rennbahn			19	502		http://www.buggy-club.modellbau-goldhacker.de
+51	Veloclub Ratisbona	Ziegetsdorfer Straße 46 a	Regensburg	8	610			Di 10:00–12:00, Mi 18:00–20:00
+42	Tennisclub Rot-Blau Regensburg	Dürerstraße 3	Regensburg	36	645		www.tc-rotblau.de
+42	Tennisanlage TC Rot-Blau Regensburg e.V.			32	647		www.tc-rotblau.de
+44				9	652
+87	Rengschburger Herzen e.V.	Dr.-Gessler-Straße 31	Regensburg	42	658	0941 70408434	rengschburgerherzen.de
+1	Zahnträumerei	Dr.-Gessler-Straße 29	Regensburg	40	665	0941 28077744	zahntraeumerei.de	Mo–Fr 8:00–18:00
+23	ZAR Regensburg	Dr.-Gessler-Straße 29	Regensburg	37	666	0941 29859 0	www.zar-regensburg.de	Mo, Do 8:00–18:00; Di, Mi 8:00–17:00; Fr 8:00–15:00
+44				46	686
+45				14	722
+44				7	724
+39	Sporthalle Königswiesen	Klenzestraße 31	Regensburg	36	727
+46				30	727
+46	Beachball			25	745
+44				40	745
+42,41	Sportpark Kaulbachweg			25	747
+48	SG Post/Süd			26	758
+23	Dr. med Vera Schnell	Boelckestraße 17-19	Regensburg	6	758			Mo–Sa 9:00–11:00, Mo–Mi, Fr 17:00–19:00
+44				16	815
+23	Dr. Bihler			9	825			Mo–Fr 8:30–11:30, Mo 16:00–18:00, Di, Do 15:00–18:00
+48	kleine Sporthalle St. Wolfgangschule			0	837
+44				10	852
+46				11	853
+72	Hochschulbibliothek			31	960		www.oth-regensburg.de/hochschule/einrichtungen/hochschulbibliothek.html	Mo–Fr 7:00–22:00; Sa 8:00–20:00; So 10:00–20:00
+46				4	998
+44				39	1003
+36				3	1005
+33	EasyFitness	Rudolf-Vogt-Straße 23	Regensburg	3	1055	0941 78836164	easyfitness.club/studio/easyfitness-regensburg/	Mo–So, Feiertag 5:00–24:00
+51	BMX Dirt Park			16	1077
+1	Dr. Schröpfer	Carl-Maria-von-Weber-Straße 2	Regensburg	32	1080		www.zahnarzt-schroepfer.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 16:00–20:00; Mi–Do 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+50				15	1084
+45				15	1086
+46				15	1088
+0	Praxis Dr. med. Petra Follmann	Hermann-Geib-Straße 67	Regensburg	26	1097	0941 72000	www.praxis-follmann.de	Mo, Do 9:00–11:00, 15:00–17:00; Di–Fr 9:00–11:00
+39	Sport-Club Regensburg e.V.			40	1113		www.scregensburg.de
+39	Kerschensteiner Sporthalle			49	1114
+44				21	1137
+39	Halle 37 - Freizeitsporthalle	Dieselstraße 10	Regensburg	44	1305		www.regensburg.de/halle37	Mo–Fr 14:00–20:00
+72	Gemeindebibliothek Barbing	Kirchstraße 1	Barbing	39	1993			Mi 15:00–18:00; Do 9:00–11:00; Fr 15:00–19:00; Sa 9:00–11:00
+38,42	SV Wiesent - Tennisabteilung	Bahnhofstraße	Wiesent	40	3748	09482 959999
+38	SV Wiesent - Stockabteilung	Bahnhofstraße	Wiesent	39	3752	09482 2237	www.sv-wiesent.de
+46	SV Wiesent - Volleyball			41	3756		www.sv-wiesent.de
+51	Bike-Park Wiesent			7	3765
+60	Schützenverein Edelweiß Wiesent	Bahnhofstraße 18	Wiesent	43	3766		www.sg-wiesent.de
+38,41	SV Wiesent e. V.	Bahnhofstraße 14	Wiesent	45	3768	09482 959342	www.sv-wiesent.de
+3	Frauenarzt Dr. Blaimer			10	3871		www.praxis-dr-blaimer.de
+24	Physioteam Biberger	Im Haslet 23 a	Wörth an der Donau	0	3898	09482 489	www.physioteam-biberger.de	Mo–Do 8:00–19:00; Fr 8:00–17:00
+56	Reitanlage Weinzierl			8	3912	094822363	http://www.reitanlage-weinzierl.com
+27	Logopädische Praxis Karoline Renard	Im Haslet 33	Wörth an der Donau	1	3919	09482 90842 0	logopaediewoerth.de	Mo–Fr 7:15–18:00
+0	Gemeinschaftspraxis Dres. Förch & Kollegen	Ludwigstraße	Wörth an der Donau	9	4008
+86	Bürgerhaus	Ludwigstraße 7	Wörth an der Donau	16	4008
+39	Turnhalle			33	4078
+72	Stadtbücherei Wörth an der Donau			37	4084
+40	Hallenbad Stadt Wörth	Gschwelltalstraße 10	Wörth an der Donau	44	4089	09482 3748	www.stadt-woerth.de/gemeinde.asp?NAVIID=B43CFC9A-03D4-4EF3-A758-05548F5A5FA3	Di, Mi 15:00–21:00; Do 15:00–17:15; Fr 15:00–21:00; Sa 14:00–18:00; Feiertag, So 14:00–18:00; Aug zu
+28,30	Christine Knarr Heilpraktikerin für Psychotherapie	Zur Marienhöhe 14	Sinzing	129	200	0941 3997779	christine-knarr.de
+49	Kletterwald Regensburg			50	209		www.kletterwald-regensburg.de
+67	Naabblick			141	246
+41	FSV Prüfening			140	350		www.fsvpruefening.de
+23	Dr. Susanne Meyer	Rennweg 17	Regensburg	127	454		www.dr-susanne-meyer.de	Mo–Fr 9:00–12:00; Mo, Di, Do 16:00–18:00
+45				131	495
+44				136	500
+33	Bodystreet	Rennweg 4	Regensburg	131	515	0941 38 00 34		Mo–Fr 9:00–20:00, Sa 9:00–14:00
+4	KInderärztin im REZ PD Dr. Castrop	Franz-von-Taxis-Ring 53	Regensburg	133	518	0941 38108838	www.kinderarzt-rez.de	Mo–Fr 8:30–12:00, Mo, Di, Do 14:00–16:30
+1	Dr. Hien	Franz-von-Taxis-Ring 53	Regensburg	133	518		www.zahnarzt-drhien.de	Mo 7:30–12:00, 13:00–17:00; Di, Do 7:30–12:00, 13:00–19:00; Mi 11:00–17:00; Fr 7:30–14:30
+27	Praxis für Logopädie, Rhetorik und Stimmtraining	Franz-von-Taxis-Ring 53	Regensburg	133	519	0941 38101454	froehlich-logopaedie.de/startseite.html
+0	Gemeinschaftspraxis am Rennplatz	Franz-von-Taxis-Ring 51	Regensburg	133	519	0941 307280	www.gemeinschaftspraxis-am-rennplatz.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo, Do 15:00–18:00, Di 13:00–16:00
+24,25	Therapiezentrum im REZ			133	520		therapiezentrum-im-rez.de	Sa 9:00–12:30; Fr 8:00–19:00; Mo–Do 8:00–20:30
+4	Privatpraxis Dr. Hochschau	Franz-von-Taxis-Ring 53	Regensburg	134	520	0941 37 86 010		Mo, Do 8:00–13:00, 15:00–17:00; Di, Mi, Fr 8:00–13:00 nachmittags Bestellsprechstunde
+1	Dr. Knörzer & Kollegen	Stromerstraße 2 a	Regensburg	133	538	0941 36025	regensburg-zahnarztpraxis.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00; Feiertag zu
+24	Reha am Rennplatz			132	545	0941 31866	http://www.reha-am-rennplatz.de	Mo, Di, Do 8:00–13:00, 13:40–19:00; Mi, Fr 8:00–14:00
+24	Integralis Physiotherapie & Sports Performance	Prüfeninger Straße 106	Regensburg	136	556	094159976708	www.integralis-psp.com
+23	Sport Doctors	Ziegetsdorfer Straße 113	Regensburg	99	580	0941 90230	www.sportdoctors.de	Mo, Do 8:00–12:00, 15:30–18:00; Di–Mi, Fr 8:00–12:00
+23	Ärztehaus West			100	581			Mo–Fr 8:00–19:00, Sa 8:00–13:00
+39	Funsporthalle Regensburg	Lilienthalstraße 4	Regensburg	116	603		www.funsporthalle-regensburg.de
+23	Gemeinschaftspraxis Dr. Med. Boniakowski	Dr.-Gessler-Straße 45	Regensburg	70	619			Mo–So 9:00–11:00, Mo–Fr 17:00–19:00
+33	Clever fit	Merianweg 4	Regensburg	59	623
+75	Dance Imperial	Dr.-Gessler-Straße 41	Regensburg	65	626	0941 91069966	www.danceimperial.de
+72	Stadtteilbücherei Süd	Dr.-Gessler-Straße 47	Regensburg	75	627	0941 5073476	www.regensburg.de/stadtbuecherei/	Di, Mi, Fr 12:00–18:00; Do 12:00–17:00; Sa 10:00–14:00; Mo zu
+86	Jugendzentrum Königswiesen	Dr.-Gessler-Straße 22	Regensburg	74	635		www.regensburg.de/jugendzentren/juz-koenigswiesen
+46				82	637
+24	Physioworld Regensburg	Dr.-Gessler-Straße 16a	Regensburg	64	641	0941 999 393	http://www.physioworld-regensburg.de	Mo–Do 7:00–19:00; Fr 8:00–18:00
+44				75	641
+44				127	645
+39	Eisenbahner Sportverein 1927 Regensburg e.V.			111	651
+39	Städtische Sporthalle Prüfeninger Straße	Prüfeninger Straße 83 a	Regensburg	148	656	0941 507 2241
+39	Sporthalle ESV 1927	Dechbettener Brücke 2	Regensburg	107	668	0941 35898	esv1927.de
+44				68	702
+45				94	714
+44				62	722
+1	Zahnarztpraxis Alexandra Grünert	Klenzestraße 25	Regensburg	69	741			Mo, Mi, Do 8:00–13:00, 14:00–18:00; Di, Fr 8:00–12:00
+1	Dr. Thomas Skandra	Hoppestraße 14	Regensburg	145	832			Mo, Mi 8:00–12:00; Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00; Feiertag zu
+6	Dr. Isabel Oberacher-Kohlhäufl	Hoppestraße 5	Regensburg	150	838	0941 86347	www.augenarztpraxis-regensburg.de	Mo 13:00–18:30; Di 9:00–16:00; Mi 7:30–16:30; Do 7:15–13:00; Fr 13:00–16:00
+44				79	845
+33	Fitness First	Kirchmeierstraße 8	Regensburg	103	854	094146539810	www.fitnessfirst.de/clubs/regensburg-kirchmeierstrasse	Di–Fr 6:00–23:00; Sa–Mo 7:00–21:00
+1	Dr. Ernestine Schückel			60	859			Mo–Do 9:00–13:00, Mo, Di, Do 14:00–18:00
+3	Kerstin Hannig / Dr.med. Anne Hirsch			61	859	094198666	http://frauenaerztin-hannig.de	Mo–Fr 9:00–12:00, Mo 14:00–16:00, Mi 15:00–17:00
+24	Schmidt			61	860			Mo, Do 8:00–20:00; Mi, Fr 8:00–13:00; Di 8:00–18:00
+6	Augenarzt MVZ Dr. Gamringer & Kollegen		Regensburg	54	863	0941 93747	www.regensburger-augenaerzte.de	Di–Do 8:00–12:00, Mo 8:00–15:00, Mi, Do 14:00–17:00
+0	Dres. med. Andreas Pöppl, Johann Pöppl, Nina Weber	Kumpfmühler Straße 50	Regensburg	75	866	0941 98585		Mo, Di 8:30–12:00, 17:00–19:00; Mi 8:30–12:00; Do 8:30–12:00; Fr 8:30–12:00
+1	Dr. Bernhard Lauerer	Kumpfmühler Straße 63	Regensburg	63	867	0941 90403	www.dr-lauerer.de	Mo–Do 8:00–12:00; Di, Do 13:30–18:00; Mo, Mi 12:30–16:00; Feiertag zu; Fr nach Vereinbarung
+28,16	Prof. Dr. Birgit Braun			79	870			Nach Vereinbarung
+1	Dr.med.dent. Christiane Kraatz			80	871			Mo, Mi 9:00–13:00; Di 9:00–17:00; Do 9:00–12:00, 13:00–17:00
+29	Praxis für Podologie			83	872			Mo, Di 10:00–14:00; Mi–Fr 10:00–18:00
+10,0	Gemeinschaftspraxis Dr. med. Gerhard Haas, Sabine Haas	Kumpfmühler Straße 45	Regensburg	79	874	0941 90206	haas-praxis.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Dr. Krieter	Kumpfmühler Straße 30	Regensburg	99	875	0941 553 58	www.dr-krieter.de	Mo–Do 8:15–12:15, 14:00–18:00; Fr 8:15–13:15
+33	InForm Frauenfitness			132	876
+33	JOHN REED Fitness			123	877		johnreed.fitness/clubs/regensburg	Mo–Fr 6:00–23:00; Sa–So 8:00–22:00
+0	Praxis Dr. Beck	Gutenbergstraße 11a	Regensburg	83	878	0941 991150	www.allgemeinarzt-beck.de	Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+19,8	Orthopäde Dr. Knut Bär	Gutenbergstraße 9a	Regensburg	83	880	0941 99 75 65	www.orthopaede-baer.de	Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00; Feiertag zu
+1	Dr. med. dent. Michaela Huber	Hofgartenweg 1a	Regensburg	59	893	0941 92255		Mo 8:00–14:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:30, 14:30–16:30; Do 8:00–13:00, 14:00–19:00; Fr 8:00–14:00
+1	Zahnärztliche Tagesklinik	Bischof-von-Henle-Straße 2 a	Regensburg	98	897	0941 280758 0	www.z-tagesklinik.de/standorte/zahnaerzte-in-regensburg/	Mo–Fr 7:00–21:00; Sa 8:00–18:00; So 9:00–12:00
+1	Dr. Bernhard Mauerer & Kollegen	Fritz-Fend-Straße 4	Regensburg	124	898	0941 795446	drmauerer.de	Mo 8:00–12:00, 14:00–17:30; Di 8:00–12:00, 13:30–18:00; Mi 7:30–13:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–13:00
+28	Psychotherapeutische Ambulanz der AVM gGmbH	Albertstraße 2	Regensburg	129	937	0941 5993599 0	www.psychotherapie-ambulanzen.de/content/ambulanz-regensburg	Mo–Do 9:00–17:00; Fr 9:00–14:00
+2	Kieferorthopädische Fachpraxis Prof. Dr. Berneburg	Albertstraße 5	Regensburg	133	947	0941 560240	www.kieferorthopaedie-berneburg.de	Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+15,16	Gemeinschaftspraxis Dr. Dusold & Dr. Kirzinger	Paracelsusstraße 2	Regensburg	109	967	0941 51341	neuro-regensburg.de	Mo–Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+12	Lungenfachärztliche Gemeinschaftspraxis	Paracelsusstraße 2	Regensburg	109	967	0941 595609 0		Mo 8:30–12:00, 14:00–16:30; Di 8:30–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–18:30
+24	Physiopark bei den Arcaden	Paracelsusstraße 2	Regensburg	108	968	0941 600 9630	http://www.physiopark-regensburg.de	Mo–Do 7:00–21:00; Fr 7:00–17:00
+23	GesundheitsForum	Paracelsusstraße 1,2	Regensburg	106	968		www.regensburger-gesundheitsforum.de	Mo–Sa 10:00–20:00
+17	Dr. med. Marie-Luise Götz	Paracelsusstraße 2	Regensburg	110	969	0941 53560		Mo, Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 16:00–19:00
+23	Dr. med. Laila Siam	Paracelsusstraße 1	Regensburg	105	969	0941 380910	praxis-dr-siam.de	Mo–Fr 8:30–12:00; Mo, Mi, Do 15:00–17:00
+8,19	Chirurgisch / Unfallchirurgische Gemeinschaftspraxis	Paracelsusstraße 2	Regensburg	109	969	0941 52588		Mo–Do 8:30–12:00, 15:00–18:00; Fr 8:30–12:00, 14:00–16:00
+78	Kulturzentrum Alte Mälzerei	Galgenbergstraße 20	Regensburg	71	996	0941 788810	http://www.alte-maelzerei.de
+61	Clixx Billard & Bar	Galgenbergstraße 2c	Regensburg	97	1001	0941 504 79 69	www.clixx-billard.de	Mo–Do 18:00–2:00, Fr, Sa 18:00–3:00, So 14:00–2:00
+23	Dr. Bächer & Kollegen			150	1004		www.praxis-baecher.de	Mo, Di, Do, Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Mi 7:00–12:00
+1	Zahnarzt am Galgenberg	Galgenbergstraße 25	Regensburg	65	1004	0941 942 942 00	www.zahnarzt-galgenberg.de	Mo, Do 8:30–12:30, 14:00–18:00; Di 8:30–12:30, 14:00–19:00; Mi, Fr 8:30–12:30
+23	Praxiszentrum Alte Mälzerei	Galgenbergstraße 25	Regensburg	66	1005	0941 920600	www.praxiszentrum-regensburg.de	Mo–Di, Do 8:30–12:00, 15:00–17:00; Mi, Fr 8:30–12:00
+23	Nils Lenuweit	Galgenbergstraße 2a	Regensburg	97	1008	0941 57144	http://www.praxis-lenuweit.de	Mo, Mi 9:00–12:00, 14:00–16:00; Di, Do 9:00–12:00, 17:00–19:00; Fr 9:00–14:00
+80	CinemaxX	Friedenstraße 25	Regensburg	105	1012			Mo, Di 14:00–20:45; Mi–Sa 14:00–23:00; So 12:00–20:45
+35	Vo Lam Kampfkunstschule	Haydnstraße 7	Regensburg	69	1014		http://www.volam-regensburg.de
+1	David Diaz	D.-Martin-Luther-Straße 17	Regensburg	146	1019	0941 54122		Mo, Do 8:00–12:00, Di, Mi, Fr 8:00–13:00, Mo, Do 13:00–17:00, Di 14:00–19:00
+3	KITZ KinderwunschTherapie im Zentrum	Hemauerstraße 1	Regensburg	135	1023	0941 992577 0	www.kitz-regensburg.de	Mo–Do 8:00–16:00; Fr 8:00–15:00
+0	Praxis Dr. med. Diana Bauer			130	1024	0941 53018	arb-med.de
+20	Medizinische Versorgungszentren Dr. Neumaier & Kollegen	Bahnhofstraße 24	Regensburg	127	1025	0941 59588 0	www.mvz-neumaier.de/standorte/regensburg-castra-regina-center	Mo–Fr 7:00–18:00
+7	HNO Regensburg	Bahnhofstraße 22	Regensburg	126	1025			Mo 8:00–12:00, 13:30–17:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:30; Do 8:00–13:00, 14:00–17:00; Fr 8:00–12:00
+33	Kieser Training	Furtmayrstraße 3	Regensburg	101	1028	0941 705700		Mo–Fr 7:30–21:30; Sa–So, Feiertag 9:00–18:00
+44				69	1036
+28	Dr. med Brigitte Andreesen & Dipl.-Psych. Monika Trauner			129	1040
+27	Praxis für Logopädie Cora Wolf	Landshuter Straße 14	Regensburg	147	1052	0941 89936345	www.corawolf.de
+1	Furch			135	1060
+23	Dr. med. Hans Kehrer			136	1062		www.drkehrer.de
+1	Zahnarztpraxis Böhmer/Rinner	Landshuter Straße 20	Regensburg	144	1066	0941565727	boehmer-rinner.de	Mo–Fr 8:30–17:30
+79	Antoniushaus			83	1093
+72	Stadtbücherei Ost im Kerschensteiner Berufsschulzentrum	Alfons-Auer-Straße 18	Regensburg	59	1096	0941 5073474	www.regensburg.de/stadtbuecherei/buechereien/ost	Mi, Fr 13:00–18:00
+23	Dr.med. Wolfgang Rumpf			149	1098
+1	Zahnärzte Dr. Erlenkötter & Dr.Löffler			125	1104		www.erlenkoetter.com
+1	Dr. J. Schmalhofer, Dr. J. Stoll	Hermann-Geib-Straße 2	Regensburg	102	1107	0941 73782	www.schmalhofer-stoll.de	Mo–Do 8:00–18:00, Fr 8:00–13:00
+87	Computerspende Regensburg e. V.	Graf-Spee-Straße 1	Regensburg	65	1107	0941 46391427	computerspende-regensburg.de	Mo, Fr 10:00–14:00, Di, Do 13:00–17:00
+33	Olympic Gym Regensburg	Landshuter Straße 46	Regensburg	97	1122	0941 20070303	www.olympic-gym-regensburg.de
+1	Dr. Armin Reith			81	1134
+24	BODYVITAL	Hornstraße 23	Regensburg	66	1149	0941 7060822	http://www.praxis-bodyvital.de	Mo–Do 9:00–19:00; Fr 9:00–13:00
+44				93	1159
+44				81	1183
+22	St. Josef, Caritas Krankenhaus Regensburg			69	1188
+22	Caritas-Krankenhaus Sankt Josef	Landshuter Straße 65	Regensburg	68	1190	0941 782 0	www.caritasstjosef.de
+81	Binary Kitchen	Walderdorffstraße 13b	Regensburg	98	1190	0941 37801740	binary-kitchen.de
+8	sporthopaedicum regensburg	Hildegard-von-Bingen-Straße 1	Regensburg	59	1192	0941 46392912	www.sporthopaedicum.de/standorte/regensburg/	Mo–Do 8:00–18:00; Fr 8:00–12:00
+0,6,13,3,14,11	Facharztzentrum Regensburg	Hildegard-von-Bingen-Straße 1	Regensburg	59	1194		www.facharztzentrum-regensburg.de
+21	KfH-Nierenzentrum Regensburg	Plato-Wild-Straße 12	Regensburg	76	1194	0941 788720	www.kfh.de/nierenzentrum/regensburg-plato-wild-strasse/
+0	Bereitschaftspraxis Regensburg	Hildegard-von-Bingen-Straße	Regensburg	64	1196		bereitschaftspraxen.116117.de/#/
+28	Praxis Birgitt Lehmke	Daimlerstraße 23a	Regensburg	74	1219	0941 46290309	www.birgitt-lehmke.de
+23	Dr. Schächinger + Kollegen	Straubinger Straße 24	Regensburg	139	1244	094160093610	www.dr-schaechinger.de	Mo 8:00–16:00; Di–Do 7:30–16:00; Fr 8:00–12:00
+86	Jugend- und Begegnungszentrum Guericke	Guerickestraße 79 d	Regensburg	98	1246		www.regensburg.de/zentrum-guericke
+23	CANDIS® Ärztehaus I	Straubinger Straße 24	Regensburg	137	1246		candis-quartier.de/candis-quartier/gewerbe/candis-aerztehaus-i	Mo–So, Feiertag ab 0:00
+1	Dr. Sandra Faltermeier	Straubinger Straße 24	Regensburg	138	1247	094160094420	www.drfaltermeier.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–13:00, 14:00–18:00; Mi 11:00–18:00; Do 8:00–12:00, 13:00–16:30
+23	CANDIS® Ärztehaus II	Straubinger Straße 26	Regensburg	136	1254		candis-quartier.de/candis-quartier/gewerbe/candis-aerztehaus-ii
+39	Bezirkssportanlage Ost			92	1259
+40	das Stadtwerk.Sportpark Ost			77	1276		www.das-stadtwerk-regensburg.de/sportpark-ost-bad	Mo–Fr 9:00–20:00; Sa, So, Feiertag 9:00–14:00; 2026 1. Aug–2026 14. Sep zu
+77	VHS Regensburg		Regensburg	136	1278
+72	Stadtteilbücherei Candis	Kastenmaierstraße 2	Regensburg	136	1279	0941 5073477	www.regensburg.de/stadtbuecherei	Di, Mi, Fr 12:00–18:00; Do 12:00–17:00; Sa 10:00–14:00
+45				129	1283
+44				97	1324
+75	Tanzstudio Ritmo	Belgrader Straße 2	Regensburg	139	1329
+75	Tanzschule Ingrid Huber	Liebigstraße 4	Regensburg	127	1331
+84	Anglerbund Regensburg	Belgrader Straße 9	Regensburg	142	1341		www.angler-regensburg.de	Fr 14:00–18:00
+44				119	1371
+46	Beach-Volleyball			80	1376
+39	VfR-Sportplatz			129	1380
+33	CrossFit Regensburg	Ditthornstraße 11	Regensburg	150	1387	0941 200 60000	www.crossfitregensburg.com	Mo, Mi 7:00–8:00, 17:00–20:00; Di, Do 17:00–20:00; Fr 7:00–8:00, 16:00–20:00; Sa 9:00–24:00
+24	Physioworld Regensburg	Siemensstraße 12	Regensburg	100	1422	0941 630 46 46 6	http://www.physioworld-regensburg.de	Mo–Di 8:00–18:00; Mi 6:00–14:00; Do 8:00–18:00; Fr 7:00–15:00
+67	Vogelbeobachtungsstation			113	1838
+41,33	TV Barbing	Regensburger Straße 28		58	1923		www.tv-barbing.com
+46				103	2830
+60	Schützenverein Donaustrand	Hauptstraße 12	Barbing	113	2831
+38	Vereinsheim/Sportgaststätte SpVgg Illkofen	Brennereiweg 1	Barbing	127	2976	09481 1656	http://www.xn--sportgaststtte-illkofen-57b.de
+39	SpVgg Illkofen			122	2983
+39	Turnhalle			96	3746
+72	Gemeindebücherei Mariä Himmelfahrt Wiesent	Frauenzeller Straße 1	Wiesent	77	3786	09482 8024490	www.wiesent.de/leben-in-wiesent/bildung/gemeinde-pfarrbuecherei/	Mi 18:00–19:30; Fr 15:00–16:30; Sa 19:00–20:00; So 10:00–11:30
+86	Bürgerhaus Wiesent	Bahnhofstraße 1a	Wiesent	61	3786
+24	Physiotherapie ATHERA Wiesent	Schloßplatz 6	Wiesent	72	3788	09482 9091177	athera.info/wiesent/start
+1	Zahnärzte am Schlossplatz	Schloßplatz 6	Wiesent	72	3789	09482 3347	www.zahnarzt-wiesent.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Nach Vereinbarung
+0	Dr. med. Vitalij Österle	Schloßplatz 6	Wiesent	72	3789	09482 2266
+66,67	Hudetz-Turm	Schloßplatz 1	Wiesent	76	3798		www.wiesent.de/kultur-und-tourismus/sehenswuerdigkeiten/hudetz-turm	So 14:00–17:00
+52				92	3955
+36				87	3966
+85	Verein für Deutsche Schäferhunde (SV) e.V. - Ortsgruppe Wörth/Donau			98	4009		www.schaeferhunde.de/ortsgruppen/og-woerth-donau_1730
+46				73	4090
+57	Paddelzeit Kanuverleih & Mehr	Naabstraße 2	Pettendorf	190	314		paddelzeit.com	KW 18–39 Di–So 9:00–18:00
+44				190	445
+44				233	453
+50				225	465
+45				225	470
+72	Pfarrbücherei St. Bonifaz / St. Georg			186	470	0941 30701101	http://www.buecherei-st-bonifaz-regensburg.de	Di 9:00–10:30; Mi 16:00–18:00; Fr 15:30–18:00
+46				227	477
+45				205	536
+44				204	539
+40	Westbad			245	539	0941 601 2944	www.das-stadtwerk-regensburg.de/westbad	9:00–22:00
+37	Sauna-Paradies	Messerschmittstraße 4	Regensburg	249	555	0941 601 2944	www.das-stadtwerk-regensburg.de/westbad-sauna	9:00–22:00, Mo 9:00–22:00 nur Damen; Jan–Dez: 1. Fr im Monat 22:00–2:00 Einlass: 21:30–22:30; Feiertag zu
+4	G. Judex, Dr. B. Meinel, Dr. J. Glöckner-Pagel			162	560		http://www.kinderarzt-regensburg.de	Mo–Fr 8:00–12:00, 14:00–17:00
+75	Swingmaniacs	Puricellistraße 40	Regensburg	229	574		www.swingmaniacs.de
+19,8,20,2	MVZ Kaiser	Puricellistraße 34	Regensburg	228	589		www.mvzkaiser.de
+4	Private Kinderarztpraxis Dr. Wagner	Puricellistraße 34	Regensburg	227	590	0941 78036676	http://www.kinderarzt-regensburg-west.de/herzlich-willkommen/	Mo, Fr 8:15–12:30; Di, Do 8:15–12:00; Di, Mi, Do 14:00–16:30; Feiertag zu
+39	DJK-Sportplatz			217	601
+35	Dojo - Raum für Wegkunst und Stille	Udetstraße 8	Regensburg	197	603		dojo-regensburg.de
+23	Peter Gerber			247	618			Mo–Fr 9:00–12:00; Mo, Di, Fr 16:00–18:00
+44				179	624
+1	Zahnarzt Dr. Tobias Werk	Dornierstraße 18	Regensburg	221	637	0941 27741	www.zahnarzt-regensburg-dr-werk.de	Mo 8:00–12:00, 13:15–17:00; Di 8:00–12:00, 13:15–19:00; Mi 8:00–12:00, 13:15–17:00; Do 8:00–12:00, 13:15–19:00
+3	Praxis für Frauengesundheit	Dornierstraße 12	Regensburg	213	638	0941 25656	www.dr-cornelia-angermeier.de	Mo–Mi, Fr 8:30–13:30; Do 14:30–19:30
+22	Paul-Gerhard-Haus - Zentrum für Altersmedizin	Prüfeninger Straße 86	Regensburg	159	642
+22	Krankenhaus der Barmherzigen Brüder	Haupteingang	Regensburg	169	643		www.barmherzige-regensburg.de
+17	Medizinisches Versorgungszentrum Urologie			181	656
+6	Augenklinik			181	658		augenarzt-regensburg.de
+39	Städtische Sportanlage Prüfeninger Straße			151	661
+31	Chiang Mai Massage			161	671	0941 378 057 30		Mo–Fr 9:00–20:00, Sa 9:00–19:00 offen Termin vereinbaren
+50				207	688
+72	Teilbibliothek	Prüfeninger Straße 58		165	698			Mo–Do 7:00–19:00, Fr 7:00–18:00; Mo–Fr 7:00–18:00 offen Semesterferien
+46				176	737
+1	Zahnärzte Ebenbeck	Hochweg 25	Regensburg	208	744	0941 297290	zahnaerzte-ebenbeck.de	Mo, Di, Do 8:00–12:00, 13:30–18:00; Mi, Fr 8:00–13:00
+39	Sporthalle Albertus-Magnus-Gymnasium			228	751
+38,46	Donau Volleys Regensburg	Hans-Sachs-Straße 6a	Regensburg	215	761	0941 46396370	www.volleyball-regensburg.de	Immer offen
+0	Dr.med. Elisabeth Deinlein			184	761
+1	Zahnarztpraxis Dr. Ulrich A. Zimmermann	Schillerstraße 16	Regensburg	181	769	0941 21555	www.zahnarzt-regensburg-west.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–15:00
+24	Hein Eßer	Prebrunnstraße 15	Regensburg	216	780	0941 28475
+44				181	780
+24	Petra Spangler	Schenkendorfstraße 8	Regensburg	210	782
+1	Dr. Dehen und Dr. Käser	Prüfeninger Straße 26	Regensburg	176	782	0941 566620	www.oralchirurgen-regensburg.de
+3	Frauenarztpraxis Ernst Hanauer	Prüfeninger Straße 26	Regensburg	176	783	0941 59067	http://www.xn--frauenrzte-regensburg-b2b.de	Mo 8:00–18:00; Di 8:00–15:00; Mi 8:00–14:00; Do 8:00–20:00; Fr 8:00–14:00
+22	Klinik St. Hedwig	Steinmetzstraße 1-3	Regensburg	168	788	0941 369 98	www.barmherzige-hedwig.de
+1	Dr. Iris Neuner			159	801			Nach Vereinbarung
+78	Kunstforum Ostdeutsche Galerie	Dr.-Johann-Maier-Straße 5	Regensburg	199	822	0941 297140	http://www.kog-regensburg.de	Di–So 10:00–17:00; Do 10:00–20:00
+79	Figurentheater			192	824
+0	Klaus-Peter Wendlberger	Prüfeninger Straße 7	Regensburg	182	824	0941 52363	www.wendlberger.de
+66	Naturkundemuseum Ostbayern	Am Prebrunntor 4	Regensburg	222	829	0941 507 3443	www.nmo-regensburg.de	Mo 9:00–12:00; Di–Fr 9:00–16:00; So 10:00–17:00
+24	Kalteis Physiotherapie	Dechbettener Straße 9	Regensburg	168	829	0941 38230423	www.kalteis-physio.de
+39	Städtische Sportanlage am Oberen Wöhrd			248	849
+46				246	859
+1	Dr. Dr. Marius Tigan			178	865
+30	Naturheilpraxis Klara J. Park	Wollwirkergasse 8	Regensburg	208	866
+10,21	Dr.med. Stefan Mehringer	Platz der Einheit 1	Regensburg	189	868	0941 51715	www.praxis-mehringer.de	Mo, Di, Do 8:30–12:00, 16:00–18:30, Mi, Fr 8:30–12:00; So, Feiertag zu
+24,1	Christiane Zahn			189	868			Nach Vereinbarung
+39	RT-Mehrzweckhalle	Lieblstraße 26	Regensburg	249	868
+73	Kampik Musik	Haaggasse 16	Regensburg	207	871		www.kampikmusik.de
+79	Velodrom	Arnulfsplatz 4b	Regensburg	199	874	0941 5072424	www.theater-regensburg.de/haus/spielstaetten/velodrom.html
+79	Statt Theater	Winklergasse 18	Regensburg	205	879	0941 53302	www.statt-theater.de
+87	Waldverein Regensburg e.V.	Fidelgasse 11	Regensburg	205	886
+79	Akademietheater Regensburg	Kreuzgasse 5	Regensburg	196	887		www.adk-bayern.com/akademietheater/akademietheater-1/akademietheater
+61	Billard Club	Schottenstraße 4	Regensburg	176	889	0941 53563	www.billardclub-regensburg.de	Mo–Fr 14:00–23:00, Sa 14:00–1:00, Feiertag 23:00–1:00 zu
+6	Augenärzte am Theater			194	891	0941 58278	augenarzt-regensburg.de/augenaerzte-am-theater/	Mo–Fr 8:00–12:00, 14:00–17:00
+16,28	Adam Gawlik	Weintingergasse 6	Regensburg	214	891		www.praxis-gawlik.de	Öffnungszeiten nach Terminvereimbarung
+28	Gabriele Heldmann			207	892			Nach Vereinbarung
+1	Zahnärztin am Theater			188	893		www.zahnaerztin-am-theater.de	Mo 8:00–12:00, 13:00–17:30; Di 8:00–12:00, 13:30–18:30; Mi 8:00–12:30; Do 8:00–12:30, 13:30–15:30; Fr 8:00–12:00
+73	Sing- und Musikschule im Haus der Musik	Bismarckplatz 1	Regensburg	180	894	0941 5071462	www.regensburg.de/singundmusikschule/
+31	Sabai Thai Massage	Zur Schönen Gelegenheit 16	Regensburg	202	896	0941 46171373	www.sabaithai-massage.de	Mo 13:00–19:00; Di 10:00–19:00; Mi 10:00–19:00; Do 13:00–19:00; Fr 10:00–19:00; Sa 10:00–18:00
+79	Junges Theater			180	896	0941 5072424	www.regensburg.de/singundmusikschule/das-haus/junges-theater
+79	Theater am Bismarckplatz	Bismarckplatz 7	Regensburg	193	896	0941 5072424	www.theater-regensburg.de/haus/spielstaetten/theater-am-bismarckplatz.html
+28	Franz Niedermüller	Zur Schönen Gelegenheit 10	Regensburg	206	896			Nach Vereinbarung
+23	Dr. Andreas Pfuhl			186	899	0941 560013	www.praxis-dr-pfuhl.de	Mo, Do 9:00–12:45, 14:30–18:00; Di 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+1	Zahnärzte am Armulfsplatz		Regensburg	199	900		www.zahnarzt-hansgeorg-herrmann.de	Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–13:00, 15:00–19:00; Mi, Fr 8:00–13:00
+0	Allgemeinmedizin im Zentrum	Ludwigstraße 8	Regensburg	199	901	0941 6308 240	www.medimzentrum.de	Mo, Di 7:30–13:00, Mo–Mi 15:00–18:00, Do 7:30–13:00, 15:00–20:00, Mi, Fr 7:30–13:00
+19	MVZ CRKremper GmbH	Ludwigstraße 8	Regensburg	199	902	0941 5862550	mvzcrkemper.de	Mo 8:30–13:00, 14:00–18:00; Do 10:00–13:00, 14:00–18:00; Fr 8:30–13:00
+7	Dr. Michelson, Dr. Schneider		Regensburg	199	902			Mo, Do 8:00–17:00; Di, Mi 8:00–18:00; Fr 8:00–12:30
+80	Garbo	Weißgerbergraben 11a	Regensburg	207	904	0941 57586	www.altstadtkinos.de
+8	Dr. Wolfgang Pförringer			216	904			Nach Vereinbarung
+72	Staatliche Bibliothek Regensburg	Gesandtenstraße 13	Regensburg	184	908	0941 630806 0	www.staatliche-bibliothek-regensburg.de	Mo–Fr 9:00–18:00; Sa 14:00–18:00
+24	Andreas Kobiella			196	912
+6	Dr.med. Roland Keller			175	912			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–17:00
+78	Alumneum (Haus der Kirche)	Am Ölberg 2	Regensburg	184	913
+66	Thurn und Taxis Schlossmuseum und Marstallmuseum	Emmeramsplatz 5	Regensburg	152	918
+87	Deutscher Mieterbund	Am Römling 7	Regensburg	201	919
+28	Dipl.-Psych. Henlein, Scheurich-Leiblein, Bogner			196	919			Nach Vereinbarung
+66	Fürstliche Schatzkammer Thurn und Taxis	Emmeramsplatz 6	Regensburg	156	919
+67	Nordturm			185	921		www.neupfarr-dreieinigkeitskirche.de/unsere-kirchen/dreieinigkeitskirche/turm-der-dreieinigkeitskirche	März letzter So im Monat - Okt letzter So im Monat - 1 Tag Di–So 12:00–18:00
+5	Privatpraxis für Dermatologie, Ästhetik und Lasermedizin	Emmeramsplatz 7	Regensburg	160	922
+16	Dres. Bernhard Heindl und Maria Strobel			195	924			Mo–Fr 8:30–12:00, Di 15:00–17:30
+68	Badestelle			244	925
+78	W1 - Zentrum für junge Kultur	Weingasse 1	Regensburg	206	929	0941 5072555	www.regensburg.de/w1
+72	Stadtbücherei	Haidplatz 8	Regensburg	201	933	0941 5072470	www.regensburg.de/stadtbuecherei/	Di–Fr 10:00–19:00; Sa 10:00–16:00; Feiertag zu
+77	Volkshochschule Regensburg	Haidplatz 8	Regensburg	204	934	0941 507 2433	vhs-regensburg.de
+78	Sigismundkapelle			202	934
+79	Theater am Haidplatz	Haidplatz 8	Regensburg	203	934	0941 5071415	www.theater-regensburg.de/haus/spielstaetten/theater-am-haidplatz.html
+66	document Kepler	Keplerstraße 5	Regensburg	211	935	0941 50794450	www.regensburg.de/museen/die-museen/documente/document-kepler	Di–So, Feiertag 10:00–16:00
+66	document Schnupftabakfabrik	Gesandtenstraße 5	Regensburg	184	935		www.regensburg.de/kultur/museen-in-regensburg/staedtische-museen/document-schnupftabakfabrik/39090	Fr–So ab 16:00
+33	Die Garage Regensburg	Deischgasse 1	Regensburg	176	935		die-garage-regensburg.de
+66	Reichstagsmuseum	Rathausplatz 1	Regensburg	203	943		www.regensburg.de/kultur/museen-in-regensburg/staedtische-museen/document-reichstag
+28	Dipl.-Psych. Univ. Jutta Metzger-Brewka	Müllerstraße 21	Regensburg	229	943		http://www.jutta-metzger-brewka.de	Nach Vereinbarung
+31	MAM Thaimassage	Keplerstraße 2	Regensburg	211	944		limage-kosmetik.de	Di–Sa 10:00–20:00; So 10:00–18:00; Mo zu
+66	Museum Obermünster	Emmeramsplatz 1	Regensburg	161	945	0941 597 2538	www.bistumsmuseen-regensburg.de/museen/museum-obermuenster.html
+31	Siam Orchidee			176	947			Mo–Fr 10:00–20:00; Sa 10:00–19:00; So 12:00–18:00
+24	Freiraum-Mensch	Obermünsterstraße 6	Regensburg	166	950		http://www.feldenkrais-regensburg.com
+66	Diözesanzentrum Obermünster	Obermünsterplatz 7	Regensburg	159	953	0941 5972249	www.bistum-regensburg.de/bistum/einrichtungen-a-z/dioezesanzentrum-obermuenster/
+72	Bischöfliche Zentralbibliothek	Sankt-Peters-Weg 11,13	Regensburg	157	956	0941 597 2513	www.bistum-regensburg.de/kunst-kultur/dioezesanbibliothek/	Mo–Mi 9:00–12:00, 13:00–17:00; Do 9:00–18:00
+28	Praxisgemeinschaft für Psychotherapie am Neupfarrplatz	Neupfarrplatz 3	Regensburg	185	958			Termine nach Vereinbarung
+31	Phuket Thai-Massage			165	960			Mo–Sa 9:30–20:00
+24	SB Physiotherapie			211	961
+7	HNO Zentrum Regensburg			179	961	0941 5993870	hno-zentrum-regensburg.de/stadtzentrum_regensburg/	Mo, Mi 7:30–18:00; Di 8:00–19:00; Fr 7:30–13:00; Do 8:00–18:00; Feiertag zu
+66	Schiffsdurchzug	Am Wiedfang 5a	Regensburg	213	963		http://www.schiffahrtsmuseum-regensburg.de/html/schiffsdurchzug.html
+31	Thai-Massage Pho Thong			169	963			Mo–Fr 10:00–19:00; Sa 10:00–18:00
+66	Golfmuseum Regensburg	Tändlergasse 3	Regensburg	196	964	0941 51074	www.golfmuseum.de	Mo–Sa 10:00–18:00
+66	document Neupfarrplatz	Neupfarrplatz 1a	Regensburg	185	964		www.regensburg.de/kultur/museen-in-regensburg/alle-museen/document-neupfarrplatz	Do–Sa ab 14:30, Jul–Aug So–Mo ab 14:30
+70	The RoomSolvers	Obermünsterstraße 10	Regensburg	164	964	0941 85087484	www.roomsolvers.de
+79	Turmtheater	Watmarkt 5	Regensburg	201	965	0941 562233	www.regensburgerturmtheater.de
+1	Zahnärzte Obermünsterstraße	Obermünsterstraße 11	Regensburg	166	967	0941 51091	www.kieferorthopaedie-regensburg.de	Mo–Fr 8:00–12:00; Mo, Do 13:00–18:00; Di 13:00–17:30; Mi 13:00–17:00; Fr 13:00–16:00
+31	Thai Massage			173	968
+15	Dr. Zacher	Watmarkt 9	Regensburg	201	970	0941 561672		Mo 8:00–12:00, 15:00–17:00; Di, Do 8:00–12:00, 15:30–17:30; Mi 8:00–12:00; Fr 8:00–12:00, 15:00–16:00
+66	Brückenturm-Museum			212	970		www.regensburg.de/museen/weitere-museen/brueckturm-museum	Apr–Okt: 10:00–18:00
+75	Tanzstudio Kotch & Rhapsody	Stadtamhof 1	Regensburg	246	972		kotch-and-rhapsody.de
+66	Besucherzentrum Welterbe	Weiße-Lamm-Gasse 1	Regensburg	211	974	0941 5075410	www.regensburg.de/welterbe/besucherzentrum	Mo–So 10:00–18:00
+6	Dr. Judit Gruber	Domplatz 5	Regensburg	191	975			Termine nach Vereinbarung
+66	Dackelmuseum			205	977	0941 30771773	www.dackelmuseum.de	Mo–So, Feiertag 10:00–17:00; 24., 31. Dez zu
+73	Die Musikschule Regensburg	Fröhliche-Türken-Straße 9	Regensburg	156	981	0941 565353	pmio.de	Mo–Fr 10:00–20:30; Sa 10:00–16:00
+0	Dr. med. Ralf & Mark Hauer	Fröhliche-Türken-Straße 3	Regensburg	163	983	0941 58615 0	www.praxis-hauer.de	Mo–Fr 7:30–11:00; Mo, Do 14:00–16:00; Di 15:00–18:00
+34,33	Yoga Prasad			203	984
+66	Domschatzmuseum	Krauterermarkt 3	Regensburg	198	986	0941 57645	www.domschatz-regensburg.de	Ab Mai 2027 wieder geöffnet
+24	Eder Müller Kerler	Königsstraße 4	Regensburg	167	986	0941 55579	www.edermuellerkerler.de	Mo–Do 7:00–19:30; Fr 7:00–16:00
+35	World of Martial Arts	Thundorferstraße 4	Regensburg	206	987
+31	Suriyothai Massage	Grasgasse 8	Regensburg	157	989	0941 5661 2868		Mo–Sa 10:00–19:00
+66	Museum Sankt Ulrich	Domplatz 2	Regensburg	192	993	0941 597 2530	www.domschatz-regensburg.de/museen/st-ulrich.html
+1,2	Dr. Julia Klemens (vorm. Dietrich)	Schwarze-Bären-Straße 10	Regensburg	178	996	0941 560808	www.tolles-lachen.de	Mo–Do 8:00–12:00, 13:00–18:00
+40	Sport- und Schwimmverein 1889 Regensburg e.V. - Schwimmabteilung			230	996
+1	Dr.med. Schicketanz	Maximilianstraße 16	Regensburg	164	1000	0941 565666	www.dr-schicketanz.de
+1	KL – Praxis für Zahnmedizin	Thundorferstraße 7	Regensburg	205	1000	0941 55980	zahnarzt-katrin-lang.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Fr 8:00–13:00
+78	M26			154	1001		m26kultur.org
+35	Choke&Chill			153	1003
+66	Donau-Schiffahrts-Museum Regensburg	Marc-Aurel-Ufer 1	Regensburg	209	1003		www.donau-schiffahrtsmuseum-regensburg.de	Apr–Okt: Mi–So 10:00–17:00
+1	Lydia Goldmann	Maximilianstraße 27	Regensburg	154	1003	0941 55300	www.lydia-goldmann.de	Mo 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–15:00; Fr 8:00–13:00
+80	Kinos im Andreasstadel	Andreasstraße 28	Regensburg	243	1006	0941 89799169	http://www.kinos-im-andreasstadel.de	Programm unter www.kinos-im-andreasstadel.de
+78	Künstlerhaus Andreasstadel	Andreasstraße 28	Regensburg	242	1006	0941 8905810	www.kuenstlerhaus-andreasstadel.de/stiftung/satzung.html
+26	Ergotherapie Laborn	Maximilianstraße 7	Regensburg	172	1007	0941 89848020
+28	Dr. phil. Nina Speicher	Maximilianstraße 7	Regensburg	172	1007	0941 38101030
+1	Dr. med. dent. Inge-Maria Schwab	Maximilianstraße 7	Regensburg	173	1007	0941 5999696
+23	Dr. Ehlert			162	1016
+66	Minoritenkirche	Dachauplatz 2	Regensburg	182	1023			Di–So 10:00–16:00
+66	Museum der Bayerischen Geschichte	Donaumarkt 1	Regensburg	201	1023		www.museum.bayern/museum.html	Di–So, Feiertag 9:00–18:00; 24., 25., 31. Dez, 1. Jan, Ostern -2 Tage zu
+66	Historisches Museum	Dachauplatz 2-4	Regensburg	178	1024	0941 5072448	www.regensburg.de/kultur/museen/alle-museen/historisches-museum	Di–So , Feiertag 10:00–16:00
+80	FilmGalerie - Kino im Leeren Beutel			184	1033	0941 2984563	www.kinoheld.de/kino-regensburg/filmgalerie-im-leeren-beutel/shows/movies
+16	Manfred Wurstner & Dr.med. Christina Islinger			152	1039			Mo–Fr 9:00–17:00
+39	Sporthalle der Mädchenrealschule Niedermünster	Gichtlgasse 1	Regensburg	196	1042
+0	Dr. med. Elke Kistner	Landshuter Straße 11	Regensburg	152	1043	0941 51635	www.praxis-drkistner.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00; Mi 16:00–18:00; Do 9:00–13:00, 15:00–17:00
+1	Dr. Michael Euringer	Von-der-Tann-Straße 26	Regensburg	163	1053			Mo–Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:00
+26	Alina Karger			165	1062
+46				187	1070
+16	Dr.med. Klaus Pillhatsch			170	1083
+23	Dr.med. Edmund Lamby			175	1086			Mi, Fr 14:00–18:00
+68	Badestelle			223	1091
+80	Ostentor-Kino	Adolf-Schmetzer-Straße 5	Regensburg	179	1097	0941 791974	www.altstadtkinos.de
+24	Praxis am Ostentor			178	1101			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+44				210	1107
+0	Hausarztpraxis am Ostentor			170	1115	0941 795393	www.hausarztpraxisamostentor.de	Mo 8:00–12:00, 16:00–18:30; Di 8:00–12:00; Mi 8:00–12:00, 15:00–17:00; Do 8:00–12:00, 15:30–17:30; Fr 8:00–12:00
+24	Physiotherapie Adamus	Adolf-Schmetzer-Straße 14	Regensburg	169	1116	0941 2086489	www.physiotherapie-adamus.de	Mo–Fr 8:00–19:00
+5	Dr. Matthias Wenig	Reichsstraße 23	Regensburg	157	1135	0941 798478	http://www.praxis-dr-wenig.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+1	Wolf + Pflaum Zahnärzte			157	1136			Mo, Di 8:30–12:00, 14:00–18:00; Mi, Fr 8:30–12:00; Do 8:00–12:00, 14:00–18:00
+68	Badestelle			223	1139
+33	Die Insel	Weichser Weg 5	Regensburg	248	1152	0941 297860	die-insel-regensburg.de	Mo–Fr 7:30–22:30; Sa, So 9:00–21:00
+79	DEZ-Bühne	Weichser Weg 5	Regensburg	248	1174		www.dezbuehne.de
+44				163	1175
+27	Claudia Schömberg Stimm- und Sprachtherapie			237	1180	0941 4612029		Nach Vereinbarung
+68	Badestelle			216	1185
+44				235	1248
+81	A42	Auweg 42a	Regensburg	160	1314		planraum.org
+81	Make:Labs	Auweg 42a	Regensburg	156	1314		www.make-labs.de
+81	Binary Kitchen Atelier			160	1316
+81	Binary Kitchen Workshop-Räume			159	1316		www.binary-kitchen.de
+81	Binary Kitchen Kühlhause			158	1316		www.binary-kitchen.de
+45				243	1469
+44				234	1476
+44				235	1498
+33	STREET-FIT GmbH	Bukarester Straße 9	Regensburg	150	1500	0941 63046466	www.street-fit.de
+0	Hausarztpraxis Tegernheim			226	1636
+24	Physiotherapie fischer²	Dahlienweg 4	Tegernheim	248	1689
+0	Arztpraxis Dr.Heinz & Chr.Spießl	Hauptstraße 89	Tegernheim	245	1722	09403 1432	http://www.meinhausarzt.net	Mo–Fr 8:00–12:00
+86	Haus der Begegnung	Kirchstraße 14	Tegernheim	207	1740
+72	Gemeindebücherei Tegernheim	Kirchstraße 14	Tegernheim	206	1740
+66	BaierWeinMuseum	Hauptstraße 1b	Bach an der Donau	209	2947		www.baierwein-museum.de	Mai - Sep So 14:00–17:00
+39	VFB Bach			200	2979
+67	Blick über Regensburg			350	588
+38,42	Regensburger Tennis-Klub von 1890	Weinweg 38		283	605	0941 85648	http://rtk-regensburg.de
+39	Städtische Sportanlage am Weinweg			291	621
+40,68	Schillerwiese			306	640			Immer offen
+38,42	Regensburger Hockey-und Tennis-Club			286	645		www.regensburger-htc.de
+44				292	677
+30	Heilpraxis Rott	Nürnberger Straße 192c	Regensburg	325	689
+38,57	Bootshaus Regensburger Kanu-Club e.V.	An der Schillerwiese 4	Regensburg	292	712		regensburger-kanuclub.de
+36	Trimmdichpfad			276	805
+44				274	807
+45				251	844
+40	Wöhrdbad	Lieblstraße 26	Regensburg	256	859	0941 6012922	www.das-stadtwerk-regensburg.de/woehrdbad	Mai–Sep 9:00–20:00; Sportbecken Mai bis September ab 7 Uhr
+33	Fitness First			282	860
+68	Badestelle			251	897
+44				258	915
+0	Hausärztliche Gemeinschaftspraxis für Allgemeinmedizin Regensburg/Steinweg	Alte Nürnberger Straße 28	Regensburg	298	931	0941 85952	www.praxis-pena-diaz-winkler.de	Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Praxis Jordan			297	939
+66	Walhalla of Whisky			296	954		walhallaofwhisky.de	Mo–Mi, So zu; Do 15:00–19:00; Fr–Sa 15:00–18:00; Gruppen auch individuell nach Absprache
+67	Dreifaltigkeitsberg			310	966
+31	Saloon5	Steinweg 26	Regensburg	284	970	0941 88991	www.saloon5.de	Mo–So 10:00–22:00
+32	Glück Ahoi! Hebammerei Schaller	Stadtamhof 16	Regensburg	256	975		www.hebammerei-schaller.de/beitrag/stadtamhof-regensburg
+23	Dr.med. Franz Mandlinger			291	978
+23	Graml + Diehl	Frankenstraße 9	Regensburg	279	987	0941 892 222	praxis-graml-diehl.de	Mo, Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–18:00
+1	Dr. Winkler & Kollegen	Frankenstraße 7a	Regensburg	278	997	0941 94233065	praxen.zukunftzahn.de/regensburg/frankenstrasse/	Mo, Di, Do 8:00–12:00, 13:00–19:00; Mi, Fr 8:00–12:00
+24	Andi Lieb			294	999
+39	Sportpark SG Walhalla			328	1001		www.sg-walhalla.de/index.php
+1	Dr. Beck	Bäckergasse 13	Regensburg	283	1009
+16	Dr.med. Maria Renner			330	1034
+39	Sporthalle	Reinhausen 42	Regensburg	337	1038
+80	Regina Filmtheater	Holzgartenstraße 22	Regensburg	284	1044	0941 41625	www.reginakino.de
+23	Dr. Golla-Ebert	Donaustaufer Straße 27	Regensburg	307	1057			Mo–Fr 8:30–11:30, Di, Do 16:00–18:00
+23	Regensburger Kinderzentrum St. Martin	Wieshuberstraße 4	Regensburg	314	1065	0941 46502 0	www.kinderzentrum-regensburg.de
+5	Dr.med. Stephanie Schmidt			273	1090		http://hautaerzte-regensburg.de
+19	Dr.med. Guido Lengfellner, Dr.med. Udo Vielsmeier, Ira Rabago			273	1090
+24	Vitalcenter			276	1091
+75	Tanzwelt Regensburg			276	1092
+15	Dr.med. Blersch, Dr.med. Redelstein			272	1095
+0	Dr.med. Daniela Cameron			273	1095
+73	MusicFactory Regensburg	Donaustaufer Straße 46b	Regensburg	295	1096	0941 20076911	www.musicfactory-regensburg.de
+3	Frauenarztpraxis Oxfort			273	1096	0941 41294	frauenarztpraxis-oxfort.de	Mo, Mi, Do, Fr 8:00–12:00; Mo 14:00–16:30; Di 8:00–14:00; Do 15:00–17:30; Feiertag zu
+1	Dental Concept I Zahnarzt Armin Futterer		Regensburg	272	1097	0941 78036530	zahnarzt-futterer.de	Mo 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 13:00–19:00; Mi 8:00–15:00; Fr 7:30–13:00
+4	Dr.med. Gudrun Fleck, Dr.med. Christian Dörfler			273	1097
+35	ChanDao Akademie	Donaustaufer Straße 46b	Regensburg	296	1097		www.chandao.de
+16	Dr. Griesbach & Kolleginnen			272	1097
+33	McFit			284	1113	0941 64089776	www.mcfit.com/de/fitnessstudios/studiosuche/studiodetails/studio/regensburg-reinhausen/	Immer offen
+55	Golf-Lounge	Abensstraße 8	Regensburg	267	1113
+72	Stadtteilbücherei Nord	Hans-Hayder-Straße 2	Regensburg	336	1131	0941 5073470	www.regensburg.de/stadtbuecherei/buechereien/nord	Di, Mi, Fr 12:00–18:00; Sa 10:00–14:00; Feiertag zu; Do 12:00–17:00
+61	Billardcafe 6-Pocket			282	1131	0941 37804560	www.6pocket.de
+33	Power & Fitness Center	Donaustaufer Straße 70	Regensburg	291	1135	0941 46291119	www.power-fitness-center.de	Immer offen
+24	Dagmar Stoll			338	1138	094144824	http://www.physio-dagmarstoll.de
+1	Dr. Jörg Schifferl Dr. Sabine Schindler	Isarstraße 1	Regensburg	339	1138	0941 44 71 60	www.mein-zahnarzt-regensburg.de	Mo–Do 7:30–19:00, Fr 7:30–17:00
+31	Relax Thai-Massage	Isarstraße 1	Regensburg	338	1140			Mo–Sa 10:00–19:00
+7	HNO Praxis im DEZ			258	1154	0941 45545	www.hno-dez.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+0,25	Drs. Carl Rauscher - Klaus Neumann	Isarstraße 6	Regensburg	335	1155	0941 400 100		Mo–Do 7:30–12:00, Mo, Di, Do 16:00–18:00, Fr 7:30–14:00
+0,10,14	Hausarztpraxis Dr. Janßen	Isarstraße 2	Regensburg	336	1156	0941 48111	www.hausarztpraxis-janssen.de	Mo–Fr 8:30–12:00; Mo, Do 16:00–18:00; Di 15:00–17:00
+1	Elena Schmidt	Sudetendeutsche Straße 1B	Regensburg	342	1160	0941 436 12	www.zahnarzt-schmidt-regensburg.de	Mo 8:30–12:30, 14:00–18:00; Di 14:00–18:00; Mi 8:30–12:00; Do 8:30–13:00, 15:00–19:00
+4	Dr. Marlene Volz-Fleckenstein	Sudetendeutsche Straße 1b	Regensburg	347	1162	0941 43551	www.kinderaerzte-im-netz.de/aerzte/regensburg/volz-fleckenstein/praxis.html	Mo–Fr 8:00–11:00; Mo, Mi, Do 14:30–17:00
+39	Städtische Sporthalle Nord	Isarstraße 24	Regensburg	320	1170
+39	Sportanlage DJK Regensburg Nord e.V.			312	1173
+46				307	1176
+39	Sporthalle Otterbachweg	Otterbachweg 11	Regensburg	311	1177
+46				317	1177
+24	Josef Troidl	Isarstraße 26	Regensburg	336	1187	0941 401818	http://www.physio-troidl.de	Mo–Do 8:00–18:30; Fr 8:00–13:00
+1	Aristidis Grigorakakis	Isarstraße 26	Regensburg	336	1188			Mo–Do 8:30–12:00, 13:00–18:00
+10,0	Ulrich Ebner	Isarstraße 26	Regensburg	336	1188			Mo–Fr 8:00–12:00, Mo, Mi 16:00–18:00
+24,30	Naturheilpraxis Kötterl	Innstraße 5	Regensburg	270	1200	0941 4616176
+38,48	Vereinsbüro LLC Marathon Regensburg e.V.	Donaustaufer Straße 120	Regensburg	289	1203	0941 78833990	www.llc-marathon-regensburg.de
+33	FitX			278	1208		www.fitx.de/fitnessstudios/regensburg-reinhausen	Immer offen
+38	Sportheim Isarstraße	Isarstraße 52	Regensburg	331	1220	0941 400328
+44				320	1222
+39	Boxfit	Donaustaufer Straße 146	Regensburg	286	1232	0941 20827747	www.boxfit.de	Mo–Fr 8:30–22:00; Sa, So 10:00–19:00
+11	Die Kardiologen	Im Gewerbepark C27	Regensburg	299	1241	0941 464590	www.die-kardiologen-regensburg.de	Mo–Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+7	Dr. med. Erich Gahleitner	Im Gewerbepark C27	Regensburg	298	1242	0941 54730	www.hno-arzt-regensburg.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–13:00, 14:00–18:00; Mi 8:00–15:00; Do 8:30–12:00, 14:00–18:00; Fr 8:00–12:30
+1	Zahnforum Regensburg	Im Gewerbepark C30	Regensburg	295	1242	0941 4618850	www.zahnforum-regensburg.de	Mo–Fr 8:00–13:00, Di, Do 15:00–18:00, Mo, Mi 15:00–17:00
+24	Physiodrom - Praxis für Krankengymnastik und Rehabilitation	Im Gewerbepark C10	Regensburg	304	1247	094140789	http://www.physiodrom-regensburg.de
+8	Orthopädie Regensburg MVZ	Im Gewerbepark C10	Regensburg	303	1248	0941 463170	www.orthopaedie-gewerbepark.de	Mo–Fr 8:00–18:00
+23	MediPark	Im Gewerbepark C25	Regensburg	299	1249	0941 4008 131	www.medipark-regensburg.de
+3	Frauenärzte im Gewerbepark	Im Gewerbepark C15	Regensburg	304	1252	0941 464440	www.frauenaerzte-im-gewerbepark.de	Mo–Di 7:00–19:00; Mi 7:00–14:00; Do 7:00–19:00; Fr 7:00–16:00; Sa 9:00–11:00
+10,13	Praxis Dr. Arnold Dr. Beer	Im Gewerbepark C15	Regensburg	304	1252	0941 560961	http://www.arnoldbeer.de	Mo, Di, Do 8:00–16:00; Mi, Fr 8:00–13:00
+15,16	Kariopp Prof. (W. Löhe Hochschule) Dr. med. Gunther	Im Gewerbepark C15	Regensburg	304	1252	0941 41048	www.medipark-regensburg.de/suche/detailansicht/kariopp-prof-w-loehe-hochschule-dr-med-gunther
+4	Dr. med. Eichhorn	Im Gewerbepark C15	Regensburg	304	1252	0941 4613032	www.kinderarztpraxis-eichhorn.de	Mo–Fr 8:30–12:30, 14:30–17:30
+12	Lungenärzte Im Gewerbepark	Im Gewerbepark C15	Regensburg	305	1252	0941 46508 0	lungenaerzte-gewerbepark.de	Mo–Fr 8:00–12:00; Mo, Di 14:00–17:00; Do 15:00–18:00
+27	Praxis für Logopädie Cornelia Müller	Im Gewerbepark C15	Regensburg	304	1253	0941 20053036	deine-logopaedie.de	Mo–Fr 8:00–18:00
+1	Dr. Dr. B. Ophoff	Im Gewerbepark C15	Regensburg	304	1253	0941 41337	www.medipark-regensburg.de/suche/detailansicht/ophoff-dr-dr-bernhard	Mo–Do 8:00–15:00
+41	Kick Arena	Im Gewerbepark D22	Regensburg	303	1265	0941 46122 44	www.kickarena.com
+33	fitnesspoint	Im Gewerbepark D9	Regensburg	313	1265
+58	Travel Divers	Im Gewerbepark D27	Regensburg	303	1273	0941 54400	http://www.travel-divers.de	Mo–Fr 10:00–13:00, 14:00–18:00; Mi, Sa 10:00–13:00
+49	Boulderwelt Regensburg	Im Gewerbepark A46	Regensburg	322	1286	0941 89963606	www.boulderwelt-regensburg.de	Mo–Fr 7:00–23:00; Sa–So 8:00–23:00
+45				329	1296
+24	Athera	An der Schergenbreite 1	Regensburg	284	1297	0941 41033	www.athera.info	Nach Vereinbarung
+53,61	Bowlingcenter Super Bowl	Im Gewerbepark D44	Regensburg	311	1298	0941 401077	superbowl.de	Mo–So 10:00–1:00
+44				330	1298
+39	RFZ Rückenzentrum Regensburg	Im Gewerbepark D50	Regensburg	312	1303	0941 49596	http://www.rfz-regensburg.de
+50	Skatepark			268	1395
+39	Sportpark Schwabelweis			255	1413
+23	Dr. Mantell	Donaustaufer Straße	Regensburg	253	1485	0941 48411	praxis-mantell.de
+67	Keilsteiner Hang			303	1600
+52				287	1666
+39	FC Tegernheim			285	1680		www.fc-tegernheim.de
+36	Bewegungsparcour			309	1690
+46				298	1694
+44				299	1697
+24	Physiotherapie Eder			258	1726
+31	Reiki & Nuad Thai Massage	Hauptstraße 60	Tegernheim	256	1751		www.abigale-hofmockel.com
+39	SV Donaustauf			291	1989		http://www.sv-donaustauf.de
+46				293	1993
+39	sporthalle donaustauf	Regensburger Straße 30	Donaustauf	287	1997	09403 3525
+1	Dr. Weindler			288	2092
+86	Jugendtreff Donaustauf	Wörther Straße 1	Donaustauf	300	2115
+72	Gemeindebücherei			300	2128
+1	Dr. Schulze	Mozartstraße 2	Donaustauf	302	2139		http://www.dr-schulze-donaustauf.de
+39	SV Sulzbach a. d. Donau			302	2446		http://www.svsulzbach-donau.de
+66	Schmucksteinbergwerk			282	2960
+39	TSV Kareth-Lappersdorf			438	856
+49	DAV Kletterzentrum Regensburg	Am Silbergarten 6	Lappersdorf	427	861	0941 280 050 85	kletterzentrum-regensburg.de	Mo–So 10:00–22:00
+45				443	867
+44				422	1060
+44				417	1076
+45	Bolzplatz Reinhausen			356	1098
+86	Jugendzentrum Fantasy	Taunusstraße 5	Regensburg	405	1157	0941 507 3551	www.regensburg.de/jugendzentren/juz-fantasy
+31	Praxis für Massage	Weinzierlstraße 29	Regensburg	380	1159
+23	Schabl			419	1181
+45				419	1193
+39	VfB Regensburg e.V.			425	1200
+60	Schießanlage Regensburg Nord	Aussiger Straße 24	Regensburg	419	1207
+23	Dr. Bürgin - Dr. Elsässer	Aussiger Straße 4 a	Regensburg	415	1247			Mo–Fr 8:00–12:00, Mo, Do 17:00–19:00, Di 16:00–18:00
+41	SV Fortuna Regensburg e.V.			357	1302		http://www.fortuna-regensburg.com
+44				406	1334
+41,53	BSC Regensburg			450	1337
+41	DJK SV Keilberg			414	1618		http://www.djk-sv-keilberg.de
+38	DJK Sportheim	Alfons-Sigl-Straße 28	Regensburg	411	1625
+38,60	Schützenheim SG Hohe Linie Keilberg	Am Hölzl 7	Regensburg	407	1628		sg-hohelinie-keilberg.de
+41	DJK SV Keilberg			405	1701		http://www.djk-sv-keilberg.de
+22	Caritas-Krankenhaus St. Maria	Ludwigstraße 68	Donaustauf	367	2080	09403 80 0	csm-donaustauf.de
+55	Golf- und Landclub Regensburg e.V.			380	2621	09403 505	www.golfclub-regensburg.de
+24	Straubinger Physiotherapie	Marienstraße 16	Pettendorf	474	102	09404 3003460	www.straubinger-regensburg.de
+38,60	Schützenverein	Karether Weg 2	Lappersdorf	517	469
+45				531	756
+72	Marktbücherei Lappersdorf	Kirchberg 3	Lappersdorf	496	900	0941 8979799		Di 13:00–18:00; Mi 9:00–14:00; Do–Fr 13:00–18:00; Sa 10:00–13:00
+75	Tanz'n Yoga	Regensburger Straße 4	Lappersdorf	499	900		www.tanzen-yoga.de
+23	Dr. Delia Barbian	Pielmühler Straße 3	Lappersdorf	513	902	0941 80560	www.praxis-drbarbian.de
+0	Christian Signer, Arzt für Allgemeinmedizin	Regensburger Straße 21		488	909	094181220	www.mein-hausarzt-lappersdorf.de	Mo–Di, Do 8:00–12:00, 16:00–17:00; Mi, Fr 8:00–12:00
+17	Praxis für Urologie, Dr. Mauerer	Regensburger Straße 29		484	913	094628784870	urologemaurer.de	Di 8:00–12:00, 13:00–17:00; Fr 8:00–14:00; Sa 9:00–11:00
+0	Dres. Lehmann & Kollegen	Regensburger Straße 29	Lappersdorf	484	913	0941 81765	http://www.hausarzt-lappersdorf.de	Mo 7:00–20:00; Di 7:00–18:00; Mi–Do 7:00–18:00; Fr 7:00–13:00; Sa 9:00–11:00
+0	Dr. Kohlmeyer | Kollegen (Allgemeinärzte)	Berliner Straße 18	Regensburg	471	1190		www.praxis-kohlmeyer.de
+0	Hausarztpraxis Wutzlhofen	Chamer Straße 206	Regensburg	499	1232	0941 66383	www.praxiswagner.org	Mo–Di 8:30–13:00, 17:00–19:00; Mi 8:30–13:00; Do 8:30–13:00, 17:00–19:00; Fr 8:30–15:00
+1	Dr. Hümmer			479	1267	0941 65618	www.dr-huemmer.de	Mo 8:00–12:30, 15:00–19:00; Di, Do 8:00–12:30, 14:00–18:00; Mi, Fr 8:00–12:30; Sa–So zu; Mittwoch zusätzlich nach Vereinbarung
+42	Tennis Center Grünthal			487	1483
+42	Badmintoncenter Grünthal			508	1518
+39	Funclub Grünthal			508	1522
+60	Almenrausch Grünthal			516	1522
+67	Totenkopf			466	3478
+0	Hausarztpraxis Pettendorf	Schloßstraße 36	Pettendorf	550	16	09409 760	www.hausarztpraxis-pettendorf.de
+26	Praxis für Ergotherapie	Am Weingert 5	Pettendorf	589	68	09409 777 3480	www.ergo-pettendorf.de
+24	Praxis für Krankengymnastik			602	114	09409 862599
+46				612	931
+56	Reitsportzentrum Hans Koder			586	1219
+62	Laser Circus Lasertag Regensburg	Auerbacher Straße 12	Regensburg	641	1341	0941 70813493	www.lasercircus-regensburg.de
+46				689	442
+28	Psychotherapeutische Praxis Dagmar Schmidt	Einhauser Straße 2	Lappersdorf	731	531	0941 89797210
+1	Dr. Geineder, Dr. Straile	Lorenzer Straße 10	Lappersdorf	723	553	0941 88280	www.zahnaerzte-hainsacker.de	Mo 8:00–12:00, 14:00–18:00, Di 10:00–13:00, 15:00–20:00, Mi, Fr 8:00–14:00, Do 8:00–13:00, 15:00–18:00
+55	WOD DiscGolf Parcours Wenzenbach Aue			674	1582
+60	Jagabluat Irlbach e.V.	Grünthaler Straße 8a	Wenzenbach	659	1620		www.jagabluat-irlbach.de
+0	Allgemeinarztpraxis Dr. med. Christoph Puchner	Raiffeisenstraße 5	Wenzenbach	708	1856	09407 90590	http://www.praxis-puchner.de	Mo–Fr 8:00–11:30, Mo, Di 15:00–17:00, Do 16:00–18:30
+24	Physiotherapie Regina Romanenko	Ludwigstraße 2	Wenzenbach	735	1928	09407 813185		Mo–Do 8:00–13:00, 15:00–20:00; Fr 8:00–13:00, 15:00–17:00
+1	Zahnarzt Dr. Elmar A. Rott	Ludwigstraße 2a	Wenzenbach	737	1929	09407 22 26	www.praxis-drrott.de	Mo–Fr 8:00–12:00, Mo 14:00–18:00, Di, Do 14:00–20:00
+1	Dr. Sebastian Ehbauer		Wenzenbach	738	1988	09407 2525	www.zahnarzt-ehbauer.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–20:00
+50				734	2066
+67	Holzsteg			733	4252
+45				790	129
+39	Turnhalle Hauptschule Wenzenbach	Roither Weg 15	Wenzenbach	763	1896
+1	Zahnärztin Dr. Renate Keller		Wenzenbach	753	1937	09407 90245		Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–19:30; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–17:00
+52				769	1939
+46	Beachvolleyballplatz			770	1953
+0	Allgemeinmedizin Dr. Wolfgang. Grampp		Wenzenbach	754	1966	09407 3280		Mo, Do 9:00–12:00, 16:30–18:30; Mi, Fr 9:00–12:00; Di 9:00–12:00, 17:00–19:00
+66	Haus der Musik	Schönberger Straße 8	Wenzenbach	778	1985
+56	Ponyhof			756	2178
+67	Blick zur Donau			822	2732
+67	Megalith - Menhir - Steinzeitkalender			845	3323
+67	Wackelstein - Schalensitz - Opferstelle			843	3325
+67	Felsengruppe			825	3360
+31	Stuberhof	Dosmühle 1	Brennberg	811	4135	09484 9529 69	www.stuberhof.de
+67	Naturschutzgebiet Hölle			842	4277
+57	Regendorf			925	1118
+51	BMX Bahn			887	1183
+44	Gemeindezentrum (Mehrzweckhalle)	Lauber Straße 1		890	1190
+36				927	2298
+23	Praxis Dr. Gold	Regensburger Straße 13	Bernhardswald	902	2415	09407 2853	www.praxis-gold.de	Mo, Di, Do 7:00–11:30, 15:00–17:30; Mi, Fr 7:00–11:30; Feiertag zu
+1	Praxis Dr.Susanne Betz	Zum alten Schloss 1	Bernhardswald	924	2469
+39	Sportheim TSV Bernhardswald	Kreuther Straße 24	Bernhardswald	855	2476
+23	Praxis Zentrum Bernhardswald	Am Eichelacker 13	Bernhardswald	900	2478	09407 707	www.praxis-bernhardswald.de
+0	Arztpraxis L.Lösch	Falkenstraße 20	Bernhardswald	926	2534		http://www.arztpraxis-loesch.de
+72	Bücherei Bernhardswald	Rathausplatz 1	Bernhardswald	934	2535
+1	Praxis Dr.Gräml	Rathausplatz 5	Bernhardswald	939	2542	09407 2322	zahnarzt-graeml.de	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–16:00; Feiertag zu
+56	Reiterhof Ühlin			937	2612
+66	Heimatmuseum Altenthann	Vorwaldstraße 22		917	3032			So 13:00–16:00
+67	Geotop Frankenberg			862	3980
+86	Alter Lokschuppen	Am Bahndamm 2	Falkenstein	949	4854	09462 5135	http://www.lokschuppen-falkenstein.de
+56	Reiterhof Dingstetten			1029	2573		www.wiedersehenswert.de
+67	Felsen			994	3436
+67	Wasserstein			1023	3440
+56	Little Valley Ranch	Zwiglhof 1	Wald	951	3469		www.sc-little-valley-ranch.de
+40	Freibad Falkenstein			990	4776		www.freibad-falkenstein.de
+46				998	4780
+67	Schanzl			1000	4848
+24	Physiotherapie Florian und Jänsch	Parkweg 4	Falkenstein	1001	4865	09462 942524
+0	Hausärzte Falkenstein	Bavariastraße 4	Falkenstein	959	4876	09462 5601		Mo, Fr 8:00–12:00, 17:00–18:00; Di, Do 8:00–12:00, 16:00–18:00; Mi 8:00–12:00
+1	Zahnarztpraxis Dr. Reisinger	Bavariastraße 4	Falkenstein	959	4877	09462 4139878	www.zahnarzt-reisinger.de
+1	Zahnarztpraxis Dr. dent. Fiorella Fries	Straubinger Straße 1	Falkenstein	971	4891	09462 1444
+46				1127	1339
+46				1114	1342
+72	Bibliothek	Dr.-Robert-Eckert-Straße 3	Regenstauf	1149	1371
+11,10,21,8,16,17	Gesundheitszentrum Eckert	Dr.-Robert-Eckert-Straße 1	Regenstauf	1144	1398		www.eckert-gesundheitszentrum.de
+0,10	Praxis Dres. med. Seiler			1140	1400		www.dr-seiler-regenstauf.de
+21	Dialysezentrum Regenstauf			1139	1400		www.dialysezentrum-schwandorf.de
+8	Ortho Docs Regenstauf			1138	1401		www.orthodocs.info/startseite/
+16	Dr. med. Gerhard Chmielewski			1137	1401		www.gchm.eu
+16	Dr. Sheila Martinez de Pangerl			1137	1403		drmartinez.de
+24	Physiofit Eckert			1137	1404		www.eckert-physiofit.de
+17	Urologische Praxis Regenstauf			1137	1405		www.uro-regenstauf.de
+67	Opferstein			1070	3541
+67	Plattnerberg			1050	3989
+45				1195	591
+33	Clever fit			1180	1268
+72	Marktbücherei			1225	1275			Mo, Mi–Fr 15:00–18:00; Di 10:00–13:00, 16:00–19:00
+75	Alena's Dance Studio			1162	1309
+39	Sport-Center-Regenstauf			1160	1344
+39	Stadion an der Bayernstraße			1163	1374
+50	Skaterpark Regenstauf			1157	1381
+67	Alpenblick (bei Föhn)			1193	2138
+67	Blick Marienstein			1194	4729
+38,60	Schützengesellschaft Waldeslust Regenstauf e.V.	Masurenweg 17	Regenstauf	1256	1255	09402 4717071	www.sg-waldeslust.de	Mo, Fr 19:00–22:00
+86	Mehrgenerationenhaus	Hauptstraße 34	Regenstauf	1272	1296			Mo–Fr 8:00–22:00; Feiertag zu
+67	Schlossbergturm			1262	1325
+46				1332	1417
+56	Die Ranch			1285	2134
+67	Leonardikreuz			1339	3859
+67	Aussichtsfelsen Sengersberg			1292	4718
+23	Malteser Rettungswache Wald	Nittenauer Straße 8		1449	3296		www.malteser-cham.de	Mo–So 8:00–20:00
+1	Zahnärztliche Gemeinschaftspraxis	Bahnhofstraße 1	Wald	1430	3331			Mo–Fr 8:00–18:00
+23	Gesundheitszentrum Roßbach			1431	3332
+0	Dr. med. Streubel	Irma-Holder-Platz 1	Wald	1447	3420
+24	Florian und Stenrüter	Irma-Holder-Platz 1	Wald	1446	3422
+39	ASV Holzheim			1524	39
+67	Granitfelsen			1491	2008
+56	Isländerhof Vindmylla			1483	2125
+72	Bücherei Wald	Hauptstraße 4	Wald	1500	3487
+67	Arberblick			1515	3728
+36				1612	971
+36				1584	997
+86	KLJB Beucherling	Am Sportplatz 2	Zell	1627	4323		www.kljb-beucherling.de
+41,48,35	Sportplatz Beucherling			1625	4338
+78	Paulus-Schmid-Haus	Eustachius-Kugler-Straße 2	Reichenbach	1810	3486
+66	Kreismuseum Walderbach	Kirchstraße 5	Walderbach	1842	3783
+45				1842	3807
+39	SV Kirchenrohrbach			1813	4065
+57	Zeltplatz am Regentalstrand			1785	4659	094611362	http://www.imhof-regentalstrand.de
+23	VillaVitalis			1942	406
+46				1925	433
+80	Starmexx	Im Naabtalpark 48	Burglengenfeld	1910	434	09471 308 987 97	www.starmexx.de
+33	Clever fit	Im Naabtalpark 50	Burglengenfeld	1908	445	09471 600 7550
+40	Bulmare Hallenbad	Im Naabtalpark 44	Burglengenfeld	1938	449	09471 601930	www.bulmare.de
+40	Bulmare Freibad			1932	450
+38,60	Schützenverein Waldeslust Roding e.V. Schützenverei	Raffastraße 50	Maxhütte-Haidhof	1904	625
+60	Schießsportzentrum Winkerling			1862	903
+24,30,25	Praxis Puchta	Am Bahndamm 10	Maxhütte-Haidhof	1945	1055	09471 6009740	www.praxis-puchta.de
+67	Blick zum Hohen Bogen			1853	2512
+23	Reha-Zentrum am Regenknie	Eichendorffstraße 21	Nittenau	1924	2658	09436 9500	http://www.reha-entrum-nittenau.de	Mo–Fr 7:30–13:00, Mo, Do 14:45–16:00
+23	Dr. medl. Hartl			1924	2667
+67	Deifelsbuxn			1871	3530
+1	Zahnarztpraxis	Ahornstraße 5	Walderbach	1875	3800
+0	Ärztliche Gemeinschaftspraxis	Blumenstraße 14	Walderbach	1871	3801
+67	Naturpark Oberer Bayerischer Wald			1923	4946
+39	Wandern und Kneippen	Heilbrünnl	Roding	1936	4950
+33	Olympia Gym	Gutenbergstraße 6	Burglengenfeld	1981	263
+18,10	Dr. med. Andreas Walberer			2035	352
+22	Krankenhaus Burglengenfeld	Doktor-Sauerbruch-Straße 1	Burglengenfeld	2036	353	09471 705 111	www.krankenhaus-burglengenfeld.de
+23	Dr. Hofmann/Meinhard	Regensburger Straße 24	Burglengenfeld	2045	427	09471 7755
+10,0	Gemeinschaftspraxis Buresch & Herrmann	Regensburger Straße 38b		2034	466	09471 5889	www.hausarztpraxis-burglengenfeld.de	Mo, Do 8:00–12:30, 15:00–17:00; Di 8:00–12:30, 17:00–18:30; Mi, Fr 8:00–12:30; Feiertag zu; Außerhalb der Sprechzeiten nach Vereinbarung
+75	ADTV Tanzcentrum			1977	567		http://www.tanzcentrum-burglengenfeld.de
+33	BUL-Aktiv			1978	568		http://bul-aktiv.de
+32	Hebammenpraxis Martina Mauerer			2046	617
+44				2015	631
+45				1999	635
+44				2009	644
+0	Praxis Dr. Thorsten Schmidt			1956	730		www.privatarzt-drschmidt.de
+72	Stadtbücherei			1985	934
+0	Elena Huber	Bahnhofstraße 3	Maxhütte-Haidhof	2020	944	09471 3338
+1	Dr. Karl-Heinz Saur			1962	944
+0	Hausärztliche Gemeinschaftspraxis Dr. med. Michael Brunner Mahin Moshtaghi-Boroujeni	Gartenweg 2	Maxhütte-Haidhof	2023	953	09471 2366	www.hausarzt-maxhuette.de	Mo–Fr 8:00–12:00; Mo, Di 16:30–18:30; Do 17:00–19:00
+39	FC Maxhütte-Haidhof			1956	971		http://www.fcmaxhuette-haidhof.de
+0	Dr. med. Alexander Seidl	Bahnhofstraße 23	Maxhütte-Haidhof	2008	992	09471 4444	praxis-maxhuette.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00; Di 17:00–19:00
+32	Hebamme MaMa	Bürgermeister-Humbs-Straße 5	Maxhütte-Haidhof	1951	1043	0176 24884795	hebammenpraxis-mama.de
+60	Schützenverein Jägerblut Rappenbügl			2039	1044
+67	Riedelhöhe			1965	1851
+80	Kinocenter	Regentalstraße 24	Nittenau	1978	2626		www.kinocenter-nittenau.de
+23	Ärztehaus	Hauptstraße 26	Nittenau	1970	2698
+1	Dr. med. dent. Werner Schottenhammel			1979	2699	09436 655	www.dr-schottenhammel.de	Mo–Fr 8:00–12:00, Mo, Di 14:00–17:45, Do 15:00–19:00, Fr 13:00–16:00
+23	Dr. med. Oskar Schmid sen.	Hauptstraße 26	Nittenau	1969	2699	09436 301 510		Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+23	Dr. med. Kirsten Trotnow	Hauptstraße 26	Nittenau	1969	2699	09436 301 510		Mo–Fr 8:00–13:00, Do 16:00–18:30
+23	Profesor visitante Universidad de Buenos Aires Dr. med. Oskar A. Schmid jun.	Hauptstraße 26	Nittenau	1969	2699	09436 301 510		Mo, Di, Do 8:00–18:00; Mi 8:00–12:00, 14:00–16:30; Fr 8:00–12:00
+46				2025	2700
+40	Freizeit- und Erholungsbad Nittenau	Lärchenweg 12	Nittenau	2022	2707	09436 82 47		Mai–Sep Mo–So 9:00–19:30
+66	Stadtmuseum	Kirchplatz 4	Nittenau	1977	2711	09436 90 27 29		Di–Do 9:00–11:00; Mi, Sa 14:00–17:00
+6	Anoar Al-Kobati	Marktplatz 3	Nittenau	1975	2713	09436 3025036	http://www.augenarztpraxis-alkobati.de	Mo, Di, Do–Sa 8:00–12:00; Di 14:00–18:00; Mi zu
+72	Stadtbücherei Nittenau	Marktplatz 3	Nittenau	1976	2713	09436 902730	stadtbuecherei-nittenau.de	Mo, Di 14:30–18:00; Di 10:00–12:00; Fr 14:30–17:30
+1	Zahnarztpraxis Dr. Cornelia Wagner	Marktplatz 4	Nittenau	1973	2714	09436 8260	www.zahnaerzte-wagner.de	Mo, Mi–Fr 8:30–12:00, Di 8:30–14:00, Mo, Do 14:00–18:00
+23	Dr. med. Platzer	Kolpingstraße 22	Nittenau	1961	2731			Mo–Fr 8:00–12:00, Di 17:00–19:00
+32	Anton Georg Heilingmeyer	Am Anger 14	Nittenau	1987	2743
+60	SG 1865 Nittenau			1953	2747
+45				1966	2753
+38,41	FC Bergham			1973	2770
+39	Regentalhalle	Jahnweg 20	Nittenau	1968	2773	09436 941 520
+1	Zahnarzt Hans Wagner	Brucker Straße 3	Nittenau	2014	2781	09436 300630	www.zahnarzt-hans-wagner-nittenau.de	Mo, Do 8:00–13:00, 15:00–19:00; Di 8:00–13:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+46				1966	2783
+52				1985	2796
+28,16	Psychotherapie Praxis Dorn	Walderbacher Straße 19	Nittenau	2002	2803	094 365399884	www.psychotherapie-praxis-dorn.de
+36				1970	2817
+24	Physio-Reha-Fialik			2033	2840	09436 300707		Nach Vereinbarung
+72	Stadtbibliothek	Rathausstraße 2	Burglengenfeld	2075	390	09471 70850		Mo, Fr 14:00–18:00; Di, Do 9:00–12:30; Mi 14:00–19:00; Sa 10:00–12:00
+40	Altes Flussbad Burglengenfeld			2126	393
+66	Oberpfälzer Volkskundemuseum			2094	406
+1	Grimm			2061	409		www.zahnarztgrimm.de	Termine nach Vereinbarung
+1	Leising			2059	410
+86	Jugendzentrum Burglengenfeld	Schwandorfer Straße 5		2127	507
+85	Hundezüchter-Verein			2085	601
+38,60	Feldbogenclub Teublitz e.V. Black Hill Bowhunters			2080	1097		www.blackhill-bowhunters.de
+67	Aussichtspunkt Peilstein			2129	1743
+38,53	TSV Sportheim 1FC Bergham, Kegelbahnen	Fischbacher Straße	Nittenau	2069	2670
+40	Musikschule und Jugendtreff	Fischbacher Straße 45	Nittenau	2057	2674
+39	TSV Nittenau			2069	2683
+67	Malerwinkel			2206	412
+41	SC Saltendorf			2222	645
+46				2235	650
+72	Stadtbücherei	Regensburger Straße 94	Teublitz	2204	816	09471 60 65 624		Di 10:00–12:30, 14:00–16:00, Do 16:00–19:00, Fr 16:00–19:00
+23	Dr.med. Kruse			2190	844
+67	Pavillon			2214	849
+1	Michael Birzer und Alexander Börzsönyi			2197	851		http://www.zahnaerzte-teublitz.de
+72	Rathaus			2212	851
+23	Dr. Med. Beate Schnall			2165	861
+60	Wurfscheibenanlage			2212	4831
+67	Muenchshofener Berg			2326	698
+39	SC Teublitz			2264	823		http://www.sc-teublitz.de
+0	Facharztpraxis Allgemeinmedizin Marko Pfaff & Eike Haas			2274	824
+38	Vereinsheim	Münchshofener Straße 31	Teublitz	2262	832
+1	Dr. med.dent. Johannes Kirschneck			2270	834
+64	Wildpark Höllohe	Höllohe 1		2336	883		wildpark-hoellohe.de	Mo–So 5:00–22:00
+64	Wild- und Freizeitpark Höllohe			2324	895		www.wildpark-hoellohe.de	Sonnenaufgang–Sonnenuntergang
+50	Skatepark			2318	922
+52	Bocciabahn			2290	922
+46				2291	924
+40	Naturbad Höllohe			2302	925
+85	Ortsgruppe Teublitz e.V. im Verein für Deutsche Schäferhunde	Buchtalstraße	Teublitz	2313	998		http://www.hundesport-bayern.de
+56	Reitverein Gestüt Tiefenhof			2283	2306		www.hengststation-roedl.de/turnierzentrum
+46				2316	3009
+40	Sandoase			2302	3021
+39	Freizeitzentrum Bruck i.d.OPf. mit Mehrzweckhalle			2437	3079
+50	Skateranlage			2428	3082
+46				2362	4205
+50				2365	4206
+40	Strandbad Neubäu			2360	4234
+67	Neubäu am See			2413	4287
+39	Sport und Erholung in Neubäu am See		Roding	2392	4320
+78	Countryclub			2524	1083
+41,42,45,46,82	SpVgg Bruck i.OPf.			2503	3012		http://www.spielvereinigung-bruck.de
+0	Gemeinschaftspraxis Bruck	Bodenwöhrer Straße 14	Bruck i.d.OPf.	2523	3056	0434 1355	http://praxis-pmd.de
+73	Musikschule Bruck i.d. OPf.			2492	3073
+72	Marktbücherei Bruck i. d. OPf.			2502	3087	09434 90 19 76
+66	Heimatmuseum Mappach			2537	3376
+67	Aussicht nach Neubäu am See			2526	4680
+0,10,30	Dr. med. Wolfgang Sinzker	Hohe Straße 34	Klardorf	2718	1059	09431 51444		Mo–Di 9:00–12:00, 15:00–17:00; Mi–Fr 9:00–12:00; Do 15:00–18:00; Fr 15:00–17:00
+39	TSV Klardorf			2734	1113
+57	Yachtclub Steinberg			2741	1658
+84	Natur- und Angelverein Steinberg			2695	1705
+41	Sportheim DJK Steinberg am See	Sportplatzstraße 12	Steinberg am See	2717	1789
+38,60	Schützenverein Auerhahn	Sportplatzstraße 11		2718	1793	09431 62212	auerhahn-schuetzen-steinberg.jimdofree.com	Fr 18:00–24:00
+46				2671	1805
+46				2727	3135
+60	Schützenverein			2669	4330
+66	Schulmuseum	Neukirchener Straße 2	Roding	2676	4357
+56	Reitplatz			2830	877
+57	Segelschule Steinberg			2836	1577
+57	Pizzeria und Biergarten Seeblick			2835	1577	09431 56295	www.segelschule-steinberg.de/index.php/ueber-uns/gaststaette-seeblick	Mo–Di zu; Mi–So 14:00–20:30
+57	Stand-Up-Paddling (SUP) Verleih			2814	1715	09431 759242	www.movinground-freizeitpark.de
+57	Tretboot Verleih			2814	1716	09431 759242	www.movinground-freizeitpark.de
+68	Beach Clup			2816	1721
+69	Trampolin	Am Steinberger See 6	Steinberg am See	2810	1722		www.movinground-freizeitpark.de
+65,40	Movin'Ground	Am Steinberger See 6	Steinberg am See	2812	1722	09431 759242	www.movinground-freizeitpark.de
+51	Sunshine Bikes	Seepromenade 9	Steinberg am See	2825	1776		www.sunshinebikes.de
+66	Heimat- und Braunkohlemuseum	Pfarrer-Gschwendtner-Straße 5	Steinberg am See	2760	1797
+0	Gemeinschaftspraxis Dr. Schwarz und Dr. Möckel	Nittenauer Straße 1	Steinberg am See	2768	1814
+1	Praxis Dr. Birgit Prescher und Dr. Klaus Bollwein	Nittenauer Straße 1	Steinberg am See	2768	1814
+39	Schulturnhalle			2766	1816
+72	Gemeindebücherei Steinberg am See	Heidestraße 4	Steinberg am See	2772	1822
+36	Parcours 18			2836	2954
+36	Parcours 19			2830	2960
+36	Parcours 20			2824	2964
+36	Parcours 1			2807	2967
+36	Parcours 17			2840	2969
+36	Parcours 2			2815	2972
+36	Parcours 16			2842	2983
+36	Parcours 3			2818	2983
+36	Parcours 15			2845	2995
+36	Parcours 4			2818	2995
+36	Parcours 5			2814	3005
+36	Parcours 14			2848	3012
+36	Parcours 13			2850	3022
+36	Parcours 6			2816	3022
+36	Parcours 7			2818	3035
+57	Bootsverleih am Hammersee			2756	3039
+36	Parcours 8			2819	3046
+36	Parcours 11			2848	3047
+36	Trimm-Dich Pfad 10			2835	3049
+36	Parcours 9			2823	3053
+65	inMotion PARK	In der Oder 7	Steinberg am See	2865	1549		dieholzkugel.de	Mo–So 9:30–Sonnenuntergang
+67	Die Holzkugel			2865	1549
+54	Stonehill Adventuregolf	In der Oder 1	Steinberg am See	2887	1589		http://www.wildwakeski.de/adventuregolf.html
+46				2898	1597
+57	WildWake&Ski	In der Oder 1	Steinberg am See	2892	1602	09431 790380	http://www.wildwakeski.de
+57	1. Steinberger Surfclub e.V.			2887	1650		www.steinberger-surfclub.de
+57	Bootsverleih Steinberg			2866	1696		http://www.bootsverleih-steinberg.de
+38	ESF Heselbach-Meldau e.V.	Steinberger Straße 30A	Wackersdorf	2867	1917		esf-heselbach-meldau.de
+39	ESF Heselbach-Meldau e.V Eisstocksport			2867	1917		esf-heselbach-meldau.de/Startseite/	Di, Fr 18:00–23:00
+36	Parcours 12			2854	3041
+64	Wildgehege			2911	4253
+67	Steinsbühl 553 üM			2900	4438
+38	Vereinsheim SpVgg			2850	4474
+40,68	Strandbad Klausensee			2967	1048
+66	Freiluft-Ausstellung Bayerische Bergbau Industrie AG			2993	1760			Immer offen
+39	SV Alten-/Neuenschwand			2989	2506
+41	Vereinsheim SVE			3042	3348
+45				3105	734
+83	Gartenbauverein			3113	736
+40	Hallenbad Dachelhofen	Hallenbadstraße 3	Schwandorf	3132	753
+1	Dr. Brunner			3108	763
+0	Allgemeinarzt Dr. Schuster	Dachelhofer Straße 129	Schwandorf	3118	787
+56	Luxi Stables Niederhof	Am Sollring 9		3121	1357		luxi-stables.de
+61	Vegas - Billard Bar Barbecue	Wiesenstraße 2	Wackersdorf	3122	1637	094315501845	http://vegas-wackersdorf.de	Mo–Do 16:00–1:00, Fr–Sa 16:00–3:00; So 16:00–24:00
+40	Kneippanlage Wackersdorf			3138	1776			Mai–Okt: 7:00–20:00; Nov–Apr: zu
+40	Panoramabad	Am Wasserturm 2	Wackersdorf	3140	1786	09431 75 55 50	http://www.fvg-wackersdorf.de	9:00–20:00
+56	Kollerhof			3137	3846	09672 2224
+22	Krankenhaus St. Barbara	Steinberger Straße 24	Schwandorf	3163	1139	09431 52 0	www.barmherzige-schwandorf.de
+72	Stadtbibliothek	Sandstraße 5	Schwandorf	3231	1174	09431 715 40		Mo–Di, Do–Fr 10:00–18:00; Sa 10:00–13:00
+60	Tell Schützenverein			3232	1212
+33	INJOY			3191	1246
+50				3181	1273
+45				3184	1294
+46				3203	1298
+40	Erlebnisbad Schwandorf	Schwimmbadstraße 1	Schwandorf	3206	1304	09431 94 42	www.schwandorf.de/Startseite/Erlebnisbad	Mai–Sep Mo–So 9:00–19:00
+42	Squash-Center			3205	1354
+42	TV "Glück-auf" Wackersdorf			3179	1791	06431 50 193	http://www.tv-wackersdorf.de
+39	SC Ettmannsdorf			3319	887		http://www.sportclub-ettmannsdorf.de
+39	1. FC Schwandorf			3312	926		http://fcschwandorf.de
+46				3302	947
+67	Blick an die Naab			3304	1015
+46				3306	1034
+2	Kieferorthopäden Dres. Rieder	Adolf-Kolping-Platz 2	Schwandorf	3294	1041	09431 41888	www.praxis-rieder.de
+23	Grahn			3277	1048
+57	Kanuverein Schwandorf			3313	1058
+66	Stadtmuseum Schwandorf			3297	1059
+1,19	Mund,- Kiefer,- und Gesichtschirurgie Palluck	Bahnhofstraße 12	Schwandorf	3270	1062	09431 999980	www.dr-palluck.de	Mo–Do 7:00–18:00; Fr 7:00–16:00; Sa, So, Feiertag zu
+3	Frauenarztpraxis Fadel	Bahnhofstraße 14	Schwandorf	3271	1064	09431 990091	www.frauenarzt-fadel.de
+17	Urologiezentrum Schwandorf	Bahnhofstraße 14	Schwandorf	3272	1064	09431 20676	www.urologiezentrum-schwandorf.de	Mo, Fr 8:00–16:30; Di, Mi 8:00–19:00; Do 8:00–15:30; Sa, So, Feiertag zu
+5	Frankerl			3266	1069		http://www.hautarzt-frankerl.de
+0	Hausarzt Schwandorf Dr. Thorsten Schmidt	Paststraße 10		3266	1070	09431 99098 03	www.hausarzt-schwandorf.de	Mo 8:00–12:00; Mi 8:00–11:30, 13:00–16:00; Fr 8:00–9:00
+1	Weber			3257	1070		www.dres-weber.de
+1	Zahnärzte Drs. Baringer	Schwaigerstraße 6	Schwandorf	3278	1077	0943142322
+80	Kino Schwandorf			3269	1079		kino-schwandorf.com
+1	Dres. Schinzel / Welke-Schinzel	Friedrich-Ebert-Straße 31	Schwandorf	3279	1085
+79	Felsenkeller Fronberger Str.			3335	1105
+67	Schwammerling			3316	1119
+67	Blick über Kronstetten			3269	1482
+62	ProKart Raceland	Industriestraße 8	Wackersdorf	3264	2150	0943175520	www.prokart-raceland.com/home/
+67	Aussichtsturm Hirschberg			3343	2772
+39	SV Seebarn			3318	4457
+38	Vereinsheim	Neunburger Straße 1	Neunburg vorm Wald	3320	4460
+56	Reitschule Fuchsenhof	Stettner Weg 7	Neunburg vorm Wald	3287	4524	09672 2000	www.fuchsenhof.de	8:00–18:00
+66	Bäuerliches Heimatmuseum	Kirchplatz 8	Neunburg vorm Wald	3310	4568		http://www.heimatverein-seebarn.de
+67	Blick über Fronberg			3358	1227
+66	Künstlerhaus	Fronberger Straße 31	Schwandorf	3410	1238
+38,60	ASV Fronberg Schützenverein	Olympiastraße 2a	Schwandorf	3397	1265
+38,53	ASV Fronberg Kegelbahn	Olympiastraße 2b	Schwandorf	3399	1268
+38,41,52	ASV Fronberg	Olympiastraße 2	Schwandorf	3403	1270	0151 70392078	www.asv-fronberg.de
+38,63	Flugsport-Club Schwandorf e.V.			3393	1847
+65	Oberpfälzer Märchenwald			3420	2067
+37	Turmsauna			3390	2614
+39	TC Neunburg vorm Wald			3443	3834
+46				3374	4432
+66	Seebarner Hammer			3407	4847
+66	Handwerksmuseum Hillstett			3424	4851
+55	Golfclub Wutzschleife	Hillstett 4	Rötz	3387	4905	09976 18 4460	http://www.golf-wutzschleife.de
+39	SV Haselbach			3465	267
+65	Erlebnispark Wasser-Fisch-Natur			3456	1953			Apr–Sep: Mo–So 8:00–20:00; Okt: 8:00–18:00
+67	Aussichtsturm			3535	1982
+68	Steg			3478	1995
+36				3503	2086
+57	Murano Boats Club			3471	2093	09435 307150	www.murano-beachclub.de	Mo–Fr 12:00–Sonnenuntergang; Sa, So, Feiertag 10:00–Sonnenuntergang
+54	Murano Minigolf			3453	2099
+40	Strandbad			3476	2103
+63	Modellflugplatz			3516	2177
+40	Hallenbad			3488	3729
+45				3493	3738
+1	Dr. von Wenz	Krankenhausstraße 2	Neunburg vorm Wald	3465	3793
+23	Ärztehaus Vorstadtzentrum	Ledererstraße 11	Neunburg vorm Wald	3476	3831
+1	Dr. med. dent. Thomas Kühnel			3485	3835			Mo–Fr 8:00–13:00, 14:00–18:00
+66	Schwarzacher Heimatmuseum	Im Berg 12	Neunburg vorm Wald	3491	3835
+79	Burgfestspiel "Vom Hussenkrieg"			3489	3837		hussiten.de
+50				3502	3838
+40	Freibad			3515	3852
+36	Barfußpfad			3497	3861
+24	Physiotherapie Porsch			3483	3881
+67	Bergfried			3543	4905
+67	Schwarzwihrberg			3543	4905
+67	Totentruhe			3529	4938
+54	Minigolfanlage Schwandorf	Irlaching 39	Schwandorf	3591	931	0943 141 579		Mo–So 13:00–21:00
+22	Klinik Lindenlohe			3594	1581
+55	Golf- und Landclub Oberpfälzer Wald	Ödengrub 1	Neunburg vorm Wald	3593	2673	09439 466	www.golf-oberpfalz.de
+67	Kupferplatte			3746	4151
+66	Dokumentationszentrum Slawische Besiedlung			3826	2144		www.oberpfaelzerwald.de/dokumentationszentrum-slawische-besiedlung	Mai–Okt So 10:00–12:00
+72	Marktbücherei	Schulstraße	Schwarzhofen	3777	3461	09672 91 56 17
+24		Amberger Straße 57	Schwarzenfeld	3881	1304
+1	Helmut Schwarz	Am Geißet 4	Schwarzenfeld	3949	1326	09435 901961		Mo, Di, Do 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–14:00
+23	Dr. med. Joachim Stammwitz	Dionys-Bartmann-Straße 11	Schwarzenfeld	3903	1327	09435 2286
+40	Hallenbad	Bahnhofstraße 18	Schwarzenfeld	3916	1345
+39	Schulturnhalle			3917	1347
+72	Bücherei Schwarzenfeld			3890	1362			Di 15:00–18:00; Do 16:00–18:00; So 9:00–10:30
+23	Dr. Med. Annemarie Gußmann	Nabburger Straße 21	Schwarzenfeld	3926	1363	09435 2206
+24	Physiotherapie Müller	Cäciliastraße 12	Schwarzenfeld	3942	1376	09435 2315	www.physiotherapie-mueller.de
+29	Projekt Fuß - Praxis für Podologie - Ulrike Chmel	Bahnhofstraße 3	Schwarzenfeld	3904	1376
+0,10	Dr. Med. Luger & Haug	Miesbergallee 12a	Schwarzenfeld	3931	1384	09435 2208		Mo–Fr 8:00–12:00; Di, Do 17:00–19:00; Mi nach Vereinbarung
+1	Dr. Klier			3892	1389
+23	Philipp Gussmann	Hauptstraße 25	Schwarzenfeld	3890	1395
+1	Dr. Maximilian Haseneder	Bergstraße 13	Schwarzenfeld	3920	1395
+1	Dr. Frank & Hofrichter			3879	1396	094 35 50 12 32	www.schneid-e-zahn.de	8:00–19:00
+66	Holnstein Archiv	Untere Ringstraße 53	Schwarzenfeld	3921	1442
+67	Sankt-Barbara-Kanzel			3932	1450
+60	Schützenverein Hubertus Knölling e.V 1922	Amberger Straße 4		4034	523		www.schuetzenverein-hubertus-knoelling.de
+39	Mehrzweckhalle im Sportpark	Nabburger Straße 52	Schwarzenfeld	3998	1349
+50	Halfpipe am Sportpark			4013	1351
+74	Musikerheim Musikkapelle Schwarzenfeld			3991	1353
+45				4013	1355
+46				4017	1357
+39	Sportpark 1. FC Schwarzenfeld			3994	1364		fcschwarzenfeld.de
+60	Schützengesellschaft Schwarzenfeld			3960	1408
+39	SV Altendorf			4033	2882
+56	Reitzentrum Stulln			4106	1577
+39	TSV Dieterskirchen			4148	4053		http://www.tsv-dieterskirchen.de
+39	1. FC Schmidgaden			4201	839		fc-schmidgaden.de
+60	Schützenheim			4197	840
+30	Stephanie Braukmüller, Heilprakterin	Kesselstraße 8	Schmidgaden	4246	947	09435 3079770	http://praxis-braukmueller.de
+46				4241	1502
+39	TSV Stulln			4234	1506		www.stulln.de/freizeit-kultur-tourismus/vereinsleben/sportgelaende-tsv-stulln
+67	Plentl-Kreuz			4316	1674
+66	Kunsthalle Pertolzhofen			4274	3447
+66	Dokumentationszentrum der Winklarner Hinterglasmalerei	Schulstraße 4	Winklarn	4281	4851		hinterglas-winklarn.vg-oberviechtach.de	Immer offen
+63	1. Modellflugsportclub Amberg e.V.			4428	312
+56	Kobelhof	Am Kobel 3	Schmidgaden	4352	673	09438 9411074	http://kobelhof.de
+66	Bergbaumuseum "Steigerhäusl" - Reichertschacht			4384	1073		http://reichhart-schacht.de
+66	Glyptothek Tempelmuseum			4451	151		www.tempel-museum.de	Di–So 10:00–17:00
+45				4536	1730
+44				4527	1754
+40	Hallenbad Nabburg			4525	1754
+66	Stadtmuseum Zehentstadel			4547	1794
+66	Schmidt-Haus	Oberer Markt 4	Nabburg	4537	1811
+66	Remise Nabburg	Oberer Markt 14	Nabburg	4545	1814
+53	TV Nabburg - Kegelbahn			4498	1842
+39	TV-1880 Nabburg Sportheim	Turnhallenweg 16	Nabburg	4501	1842
+45				4522	1957
+33	Fitness Studio			4538	1958
+39	SV Diendorf	Birkachstraße 21	Nabburg	4504	1985
+46				4541	4231
+40	Freibad Oberviechtach			4537	4241
+24	Physiotherapie K.-H. Spörl	Im Wiesengrund 22	Oberviechtach	4532	4246
+33	KB Aktiv	Im Wiesengrund 22	Oberviechtach	4532	4247
+83	Obst- und Gartenbauverein Oberviechtach			4534	4258
+85	Vereinsheim Schäferhunde Nabburg			4649	1699
+72	Pfarrbücherei Nabburg	Oberer Markt 34	Nabburg	4550	1800	09433 1511
+79	Theatergarten			4575	1804
+60	Schuetzenheim Koeniglich priv. Feuerschuetzen Nabburg	Schießstättenweg 17	Nabburg	4569	1808		www.fsg-nabburg.de
+40	Freibad Perschen	Neusather Straße 20	Nabburg	4648	1925	09433 6386	www.freibad-perschen.de	Mo–So 9:00–20:00, 9:00–11:00, 17:00–19:00; bei Schlechtwetter
+66	Freilandmuseum Oberpfalz		Nabburg	4650	2233		www.freilandmuseum-oberpfalz.de	15. März–8. Nov Feiertag, Di–So 9:00–18:00
+22	Krankenhaus Oberviechtach	Teunzer Straße 15	Oberviechtach	4617	4120	09671 9300	www.asklepios.com/klinik/default.aspx?name=Asklepios_Klinik_Oberviechtach
+33	Dailyfit- FITNESS AND MORE	Am Bahnhof 2a OG	Oberviechtach	4554	4160	0171 8203954		Mo 14:00–20:00, Di–Do 9:00–12:00, 14:00–20:00, Fr 9:00–12:00, 14:00–17:00
+74	Stadtkapelle Oberviechtach e. V.	Bezirksamtstraße 7	Oberviechtach	4592	4170		stadtkapelle-oberviechtach.de
+24	Physiovital	Zum Bahnhof 8	Oberviechtach	4571	4171	09671 8820706
+1	Zahnarztpraxis Stefan Gollwitzer	Zahlweingarten 1a	Oberviechtach	4582	4174	09671 8269520
+72	Stadtbibliothek Oberviechtach	Nabburger Straße 2	Oberviechtach	4607	4180	09671 30734		Di 13:30–16:00, Mi 9:00–12:00, Do 13:30–18:00, Fr 9:00–12:00
+24	Physiotherapie Brunner	Klostergasse 2a	Oberviechtach	4611	4180	096711675	www.praxis-brunner.de
+29	Praxis für Fußpflege & Wellness	Bahnhofstraße 18	Oberviechtach	4590	4187	09671 923731
+66	Dr. Eisenbarth u. Stadtmuseum			4615	4188
+80	Lichtspielhaus Oberviechtach			4601	4190
+1	Dr. Kristina Diermeier	Dr.-Max-Schwarz-Platz 1	Oberviechtach	4584	4190	09671 305653	www.zahnarztpraxis-dr-diermeier.de
+24	Physiodrom	Nunzenrieder Straße 15	Oberviechtach	4577	4210	09671 3004747
+53	Kegelbahn	Schönseer Straße 47	Oberviechtach	4635	4287
+66	Bauernmuseum Edelmannshof			4691	1865		www.freilandmuseum-oberpfalz.de/bauernhofmuseum-perschen	Fr–So, Feiertag 9:00–18:00
+46				4655	1932
+66	Freilandmuseum Oberpfalz		Nabburg	4664	2182			Di–So, Feiertag 9:00–18:00
+67	XXL-Panoramabank			4652	4282
+67	Aussichtstum KULM			4816	1111
+83	Schrebergartenanlage Obst- und Gartenbauverein Pfreimd			4842	1861
+63	Modellflugplatz MSC Naabtal			4766	2003
+0	Dr. Michael Bräutigam	Landgrafenstraße 12	Pfreimd	4930	1783
+56	Stetson Ranch			4898	1793	09606 8402
+72	Stadtbücherei Pfreimd	Schloßhof 13	Pfreimd	4944	1797	09606 889 54
+2	Dres. Mertins & Dr. Pamler Kieferorthopädie	Leuchtenberger Straße 8	Pfreimd	4939	1814	09606 82 22	www.kfo-mertins.de
+39	SpVgg Teunz			4895	3842
+39	SpVgg Pfreimd			4964	1781		http://www.spvgg-pfreimd.de
+67	An der Aussicht			4952	4019

@@ -1,0 +1,350 @@
+41	SV Olympia 1921 Schlanstedt	Aderstedter Straße	Huy	123	256		http://www.olympia-schlanstedt.de
+24	Physiotherapie Uhrlandt	Schmiedestraße 8	Huy	111	330	039401 51151		Mo 14:00–19:00; Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+87	Heimatverein "Sankt Martinus"	Breite Straße 50b	Huy	123	354	039401 703	http://www.heimatverein-schlanstedt.de
+38	SV Olympia 1921 Schlanstedt	Kampweg 10	Huy	147	385		http://www.olympia-schlanstedt.de
+87	Eisenbahnfreunde Hadmersleben e. V.	Am Bahnhof 22A	Oschersleben	79	3228		www.eisenbahnfreunde-hadmersleben.de
+66	Eisenbahnmuseum Feldmann	Am Bahnhof 22a	Oschersleben	82	3229		www.eisenbahnfreunde-hadmersleben.de
+46				60	3672
+87	Vereinigung Umwelt- und Naturschutz Großes Bruch e.V.	Am Löschteich 214	Am Großen Bruch	182	1289	039401 50643
+30	Praxis Natürlich Gesund	Poststraße 166	Am Großen Bruch	179	1316	039401 90078	http://www.natuerlich-gesund-praxis.de
+41	SG Germania Wulferstedt e.v.			220	1333
+57	Oschersleber Bootsverleih	Großalslebener Straße	Oschersleben	206	2246		festus-bode-boote.jimdosite.com
+56	Reiterhof Behrens	Althäuser Weg 3	Oschersleben	167	2259	03949 80009	reiterhof-behrens.jimdofree.com
+41	Sportplatz am Wiesenpark			203	2325	03949 4276	http://www.vfb-oschersleben.de
+64	Heimattierpark Wiesenpark			211	2377
+67	Deutsches Eck			218	2403
+87	Motorradfreunde Huy	Am Anger 147	Huy	305	43
+38,63	Fliegerclub Oschersleben e.V.			321	2087	03949 3024	http://edol-info.de/coms/
+16	AMEOS Klinikum Oschersleben	Seilerweg 3	Oschersleben	261	2237	03949 5141393	www.ameos.eu/standorte/ameos-ost/oschersleben/ameos-klinikum-oschersleben/
+0,14	Praxisteam Gartenstraße	Gartenstraße 43-44	Oschersleben (Bode)	292	2241		www.praxisteam-gartenstrasse.de
+6	Antje Krappe und Christin Lembke	Hackelberg 4-5	Oschersleben	280	2251	03949 96518		Mo 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 13:00–16:00; Mi–Fr 8:00–12:00
+10,12	Praxis Uta Ziiehn	Hackelberg 4-5	Oschersleben	279	2251	03949 96514	praxis-ziehn.de
+23	Dipl.-Med. Karola Miehe	Hackelberg 4-5	Oschersleben	279	2252	03949 96515		Mo 8:00–14:00; Di 8:00–18:00; Mi 8:00–12:00; Do 8:00–13:00, 14:00–18:00
+23	Ärztehaus			279	2252
+25,8	Thomas Wenzel	Hackelberg 4-5	Oschersleben	279	2252	03949 96516		Mo, Di 8:00–12:00, 15:00–18:00; Mi, Do 8:00–12:00
+19	Karen-Ulrike Krams	Hackelberg 4-5	Oschersleben	279	2252	03949 94160		Mo 8:00–12:00, 13:00–15:00; Di, Do 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Fr 8:00–11:00
+3	Dipl-Med. Petra Ebeling	Hackelberg 4-5	Oschersleben	279	2253	03949 98548		Mo 8:00–12:00, 14:00–17:15; Di 9:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–16:00; Do 8:00–13:00
+17	Intersektoralen Facharztzentrums für Urologie	Hackelberg 4-5	Oschersleben	279	2253	03949 97534	www.ifu-urologie.de	Mo 7:30–12:30, 14:00–16:00; Di, Do 7:30–12:30, 14:00–18:00; Mi 7:30–14:45; Fr 7:30–12:30
+72	Stadtbibliothek Oschersleben			264	2253
+23	Seiler Fussgesundheit			280	2254	03949 2413	http://www.seiler-ortho.de
+66	Museum der Stadt Oschersleben	Hornhäuser Straße 6	Oschersleben	266	2254
+73	Musikschule Kurt Masur	Halberstädter Straße 1	Oschersleben	301	2260	03949 3553	http://www.musikschule-boerdekreis.de
+0	Dr. med. Ekkehard Borrmann			342	2275
+23	Dr. Gummert & Dr. Gummert	Breitscheidstraße 27	Oschersleben	343	2276
+0	Mirjam Riebau	Alte Post 3	Oschersleben	310	2278	03949 2316		Mo, Do 7:30–11:30; Di, Mi, Fr 7:30–11:30
+40	BEWOS-BadeZentrum	Alte Post 1	Oschersleben (Bode)	313	2290	03949 9159920
+10	Dr. med. Andreas Heucke	Friedrichstraße 15	Oschersleben	327	2296	03949 948289		Mo, Di 8:00–11:00, 14:00–17:00; Mi, Fr 8:00–11:00; Do 8:00–11:00, 14:00–18:00
+45	Ballspielplatz			311	2299
+39	bewos-Sportzentrum	Puschkinstraße 11	Oschersleben	267	2328
+24	Physiotherapie			349	2334
+53	Bowlingscenter Oschersleben	Triftstraße 3	Oschersleben	283	2354	03949 81020	http://www.bowlingcenter-oschersleben.de
+24	Physiotherapie Andrea Russ	Seehäuser Weg 39	Oschersleben (Bode)	342	2373	03949 5141 384
+38	Oscherslebener Sportclub 1990 e.V.	Schermcker Straße 35	Oschersleben	338	2415	03949 2026	http://www.osc1990.de
+39	Jahnstadion	Schermcker Straße 35	Oschersleben	336	2420
+46	Beachvolleyball			328	2425
+40	Volksschwimmhalle	Peseckendorfer Weg 12	Oschersleben (Bode)	307	2512
+66	Ostalgie-Museum (Militärtechnik u.a.)			279	2523	0175 2882288
+38,60	Schützen-Club Oschersleben 1990 e.V.			286	2675
+60	Schießstand "Am Pfefferbach"			288	2676
+39	Motopark Academy			255	2769	03949 510570	http://www.motopark.com
+39	Motorsport Arena Oschersleben			278	2791		www.motorsportarena.com
+62	Kartbahn			252	2823
+66	Fernmeldemuseum	Walther-Rathenau-Straße 1a	Wanzleben-Börde	305	4318		http://fernmeldemuseum-bottmersdorf.de
+38,85	Hundefreunde Neuwegersleben e.V.			394	916
+39	SV Neuwegersleben			384	918
+66	Optische Telegraphenstation (18)	Neue Straße 22	Am Großen Bruch	414	1045		www.optische-telegrafie.de/station/
+28,24	Physiotherapie Anja Achilles	Straße der Einheit 70	Oschersleben	435	1724	03949 97315
+86	Kinder- und Jugendfreizeitzentrum "Der Treff"	Seelmannstraße 1	Oschersleben	364	2230	03949 3491		Mo–Do 14:00–19:00; Fr 14:00–18:30
+40	Sportplatz am Freibad			419	2339
+39	Sportanlage Wasserrenne	An der Wasserrenne 8	Oschersleben	366	2350
+40	Freibad Oschersleben	Breitscheidstraße 105	Oschersleben	443	2363
+87	THW-Helfervereinigung Oscherleben e.V.			374	2486	0178 8696458	http://www.thw-oschersleben.de/?page_id=107
+38,56	RFV Papelhof Bottmersdorf/Blumenberg	Pappelhof 1	Wanzleben-Börde	391	4318
+38,44	SV 1960 Gunsleben e.V.			490	247
+29	Ina Böttcher Praxis für Podologie	August-Bebel-Straße 26A	Oschersleben	466	1687	03949 512151
+0	Dr.med. Ulrich Wienecke	August-Bebel-Straße 26A	Oschersleben	466	1687	03949 2008
+39	Autocross- und Motocross-Strecke "An den Sieben Bergen"			513	2268
+42	TC Oschersleben	Breitscheidstraße	Oschersleben	453	2358
+46				451	2374
+38,60	Schützenverein Hamersleben 1819 e.V.	Fabrikstraße 11	Am Großen Bruch	643	837	039401 633102
+56	Pferdezucht und Ausbildungsstall Müller	An der Tankstelle 4A	Wanzleben-Börde	577	4289		reitstall-mueller.de
+10,14	Dr. med. Carola Zemlin	Darrhof 16	Wanzleben-Börde	600	4318	039209 20840	http://www.dr-zemlin.de	Mo, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–17:00
+40	Spaßbad Wanzleben	Raßbachplatz 2A	Wanzleben-Börde	577	4429		www.wanzleben-boerde.de/de/freizeit/das-spassbad-im-ortsteil-wanzleben.html
+46				583	4435
+1,2	Dr.med.dent. Steffi Stock	Die Lange Straße 20	Wanzleben-Börde	605	4437	039209 42664	www.kieferorthopaedie-drstock.de
+72	Stadt- und Kreisbibliothek Wanzleben	Raßbachplatz 1	Wanzleben-Börde	593	4441	039209 3055	www.bibliothek-wzl.de	Di, Do 10:00–18:00; Fr 10:00–16:00
+86	Kulturhaus Wanzleben	Raßbachplatz 1	Wanzleben-Börde	594	4444
+39	Bördestadion	Raßbachplatz 2b	Wanzleben-Börde	569	4448
+0	Dipl.-Med.Karin Schwarz	Straße der Freundschaft 12	Hötensleben	710	144
+40	Schwimmbad Wackersleben			696	274
+38,41	Fortuna Hamersleben			678	797
+38	Vereinsheim Fortuna Hamersleben	Columbusstraße 18A	Am Großen Bruch	673	805
+22	HELIOS Bördeklinik	Kreiskrankenhaus 4	Oschersleben	658	1905	03949 9350	www.helios-gesundheit.de/kliniken/boerdeklinik/
+21	PHV-Dialysezentrum Oschersleben-Neindorf	Kreiskrankenhaus 2A	Oschersleben	662	1921
+67	Umgebung von Oschersleben			708	2220
+41	SG Empor Klein Wanzleben	Zum Sportplatz 12	Wanzleben-Börde	709	3704
+1	ZahnZentrum Freese + Kollegen MVZ	Gewerbegebiet Hofbreite 4a	Wanzleben-Börde	740	3735	039209 879090	www.zahnzentrum-freese.de
+38,85	Hundesportverein Wanzleben e.V.			673	4392	039209 889529	www.hundesportverein-wanzleben.de
+38,41,48,44,46	SV Blau Gelb 1920 Ausleben e.V.	Waldblick	Ausleben	820	1198		www.svbga.de
+0		Straße der Einheit 11	Ausleben	901	1124
+38,60	Schützenverein Ausleben e.V.			923	1128
+56	Gestüt Helenenhof	Bauernwinkel 20	Ausleben	916	1139	039404 50214	www.vollblut-helenenhof.de
+56	Reiterhof Beitel	Lindenberg 13	Ausleben	864	1168	039404 50651
+38,56	Reit- und Fahrverein Ausleben	Lindenberg 13	Ausleben	859	1178	039404 50651
+0	Frau Dr. med. Ulrike Hiebsch	Lindenberg 1	Ausleben	861	1195
+39	SV 1884 Seehausen			945	2923
+86	Kulturhaus Domersleben	Martin-Selber-Straße 4	Wanzleben-Börde	941	4373
+24,25	antje studier - Praxis für Physiotherapie und Osteopathie	Eggenstedter Straße 6	Oschersleben	951	1590	039404 664733
+38,56	Reit-und Fahrverein Hohes Holz			955	1597	039404 50072
+39	Sportiv-Wellness Club Kaufmann			1009	2925		http://www.sportiv-wellness-club.de
+86	Jugendclub "Alte Waage"		Hötensleben	1148	227
+60	Schützenverein 1870 Seehausen e.V.			1093	2769
+38,56	Pferdesportverein Hohendodeleben e.V.	Magdeburger Straße 36B	Wanzleben-Börde	1055	4965		http://59657116.swh.strato-hosting.eu/Startseite/
+39	Glück-Auf-Stadion			1155	182
+0	Dipl.-Med. Madeleine Luther-Heising			1201	208
+45				1170	224
+44				1194	755
+87	Wormsdorfer Modellbahnfreunde			1334	1932
+41	Friedrich-Friesen-Stadion			1293	3272
+86	Ökumenische Begegnungsstätte Mauritiushaus	Walther-Rathenau-Straße 19A	Hohe Börde	1344	4952	039204 865790	www.mauritiushaus.de
+26	Ergotherapie Ute Männing			1480	2120
+66	Tischlereimuseum	Zimmermannplatz 5	Eilsleben	1477	2134
+40	Freibad Eilsleben	Ovelgünner Straße 7	Eilsleben	1490	2223
+24	Physiotherapie Deike			1470	2257
+86	Bürgerhaus "Dorfscheune"	Thomas-Müntzer-Straße 8A	Hohe Börde	1474	4406
+67	Bismarckturm			1513	4847
+66	Heimatmuseum	Alte Dorfstraße 3	Büddenstedt	1556	413
+22	Lebenshilfe Reinsdorf	Schwalbenweg 8	Büddenstedt	1558	423
+86	Jugendclub	Wormsdorfer Straße 3	Ummendorf	1551	1809	039409 934333
+66	Börde-Museum Burg Ummendorf	Meyendorffstraße 4	Ummendorf	1555	1825	039409 522	http://www.boerde-museum-burg-ummendorf.de	Di–Fr 9:00–15:00; Mo, Sa, So, Feiertag zu
+39	Sportpark am Wildpark			1642	4793
+45				1649	4798
+39	Sporthalle am Wildpark	Im Fuchstal 85A	Hohe Börde	1650	4804
+46				1643	4806
+1	Zahnarzt Krümmling	Im Fuchstal 90	Hohe Börde	1644	4825	039204 60918	http://www.zahnarztpraxis-kruemmling.de	Mo 8:00–18:00; Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–15:00
+0	Arztpraxis Mundhenke			1681	177
+87	Naturfreundehaus Glück auf	Wulfersdorfer Straße 19	Helmstedt	1713	230			So
+10	Arztpraxis Backhaus	Magdeburger Straße 60	Hohe Börde	1684	4067	039206 50210	www.helios-gesundheit.de/ambulant/magdeburg-elbe-mvz-fachaerzte/profil/person/veronika-backhaus/	Mo, Do 8:00–12:00, 14:30–17:30; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+60	Schützenverein Eichenbarleben von 1994	Magdeburger Straße 1A	Hohe Börde	1673	4154	039206 54080	sv-eichenbarleben.de
+1	Zahnarztpraxis Junge	Thomas-Mann-Straße 23	Wefensleben	1784	1603	039400 2128
+24	Praxis für Physiotherapie Massel	Bahnhofstraße 6a	Wefensleben	1820	1603	039400 3083	www.physiotherapie-massel.de	Mo, Mi, Do 8:00–19:00; Di 8:00–20:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+0	Gemeinschaftspraxis Heidemann	Thomas-Mann-Straße 24	Wefensleben	1785	1604	039400 2250	http://www.praxis-wefensleben.de	Mo 8:00–12:00, 16:00–18:00; Di, Fr 8:00–12:00; Mi 8:00–11:00; Do 8:00–12:00, 18:00–20:00; Sa, So, Feiertag zu
+62	Lasertag Arena Magdeburg			1803	4821	039206 220000	http://lasertag-elbepark.de	Mo–Do 15:00–22:00; Fr 15:00–24:00; Sa 10:00–24:00; So 12:00–20:00
+27	Logopädie Claudia Oswald	Berliner Allee 18	Hohe Börde	1787	4855		www.oswald-logopaedie.de
+33	Top Fit Gesundheits- & Bewegungszentrum	Berliner Allee 18A	Hohenwarsleben	1792	4858	03920455380	topfit-hohenwarsleben.de	Mo–Fr 8:00–21:00; Sa 9:00–14:00; So 9:00–15:00
+38,39	Verein für Deutsche Schäferhunde - OG Hohenwarsleben	Braunschweiger Straße 1	Hohe Börde	1806	4873		http://sv-ortsgruppe-hohenwarsleben.de
+0	Hiebsch			1900	442	039404 247		Di 14:00–16:00; Do 8:15–10:00; Feiertag zu
+24	Kublun			1897	444	039406 925999		Mo–Fr 9:00–14:00; Di, Do 15:00–18:00; Feiertag zu
+16	Schwaiger			1895	445
+66	Museumsstube Harbke			1908	445	039406 203		So 9:00–11:00
+1	Finck			1900	449			Mo–Do 8:00–11:30; Di, Do 15:00–19:00; Fr 9:00–13:00; Feiertag zu
+16	Simon			1898	450	0151 27090135
+67	Hufeisenplatz			1920	600
+39	SV Groß Santersleben 1924	Hauptstraße 2b	Hohe Börde	1917	4491	039206 53307	www.sv-santos.de
+44				1882	4511
+86	Mehrgenerationenhaus Hermsdorf	Kirchstraße 3	Hohe Börde	1856	4779
+67	Brockenblick			2004	960
+56	Zucht u. Ausbildungsstall Beschnidt	Ringweg 10	Hohe Börde	1983	4238	039206 51877
+67	Am Petersberg			2069	13
+66	Gedenkstätte Deutsche Teilung Marienborn	An der Bundesautobahn 2	Marienborn	2144	843			10:00–17:00
+52				2182	79
+38	TSV Fichte	Büddenstedter Weg 4	Helmstedt	2196	97
+66	Zonengrenzmuseum	Südertor 1	Helmstedt	2247	107			Di, Mi, Fr 15:00–17:00; Mi 10:00–12:00; Do 15:00–18:30; Sa, So 10:00–17:00
+23	Mohammad Sleiby			2245	119
+11	Praxis Dr Wiese	Büddenstedter Weg 2b	Helmstedt	2214	128
+24	Rehazentrum Roßstraße - Denise Postler	Roßstraße 4	Helmstedt	2229	158
+23	Praxis Dr Kersten	Max-Planck-Weg 7a	Helmstedt	2203	254
+6	Augenklinik Dr Hoffmann	Max-Planck-Weg 7b	Helmstedt	2201	257
+83	Vereinsheim KGV Magdeburger Tor			2185	301
+67	Magdeburger Warte			2164	450
+41	Sportplatz Eimersleben	Magdeburger Straße 73	Ingersleben	2216	1961
+56	Reitstall Köhler	Magdeburger Straße 79	Ingersleben	2232	1968	039052 98785	www.xn--khler-eimersleben-zzb.de
+10	Henrike Edler und Anne Mehne	Breite Straße 13	Erxleben	2201	2386
+86	Bürgerhaus	Parkstraße 4	Erxleben	2171	2424
+46				2169	2427
+39	Sportplatz am Schloß	Parkstraße 1	Erxleben	2180	2431
+40	Ökobad Nordgermersleben	Am Thie	Hohe Börde	2152	3288	039062 97818	www.hoheboerde.de/tourismus-freizeit-und-dorfleben/schwimmbaeder	Mai–Sep: Di–Fr 13:00–19:00; Mai–Sep: Sa, So, Feiertag 10:00–19:00; Mai–Sep Schulferien Di–So, Feiertag 10:00–19:00
+28	Psychotherapie am Rodelberg	Am Rodelberg 6	Hohe Börde	2244	4359	039202 169933	www.praxisamrodelberg.info	Mo, Di 18:00–19:00
+28	Hubbe	Am Rodelberg 5	Hohe Börde	2242	4363	039202 169860	www.praxisamrodelberg.info	Mo 18:00–19:00, Do 13:00–14:00
+24		Harsleber Torstraße 7	Helmstedt	2280	42
+30	Oasa Salzgrotte	Gröpern 40	Helmstedt	2292	56			Mo–Di, Fr–Sa 10:00–14:00; Mi 10:00–18:00; Do 10:00–20:00
+1	Dr. Lehmann	Schützenwall	Helmstedt	2295	62
+0	Barsch-Struppek			2265	63	05351 2001		Mo, Di, Do, Fr 7:30–11:00, Mi 7:00–9:00, Mo 15:00–17:30, Di, Do 17:00–18:00
+40	Julius-Bad			2288	66	05351 5385250		Di–Fr 6:30–20:00; Sa–So 9:00–17:00
+24	Physiotherapie am Nordertor "Anja Tangermann-Schulze"	Walbecker Straße 37a	Helmstedt	2332	67
+1	Dr. Schumann	Schützenwall	Helmstedt	2318	68	0535134048		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+80	Roxy			2327	71
+72	Stadtbücherei			2297	72	05351 5436 45	www.stadt-helmstedt.de/bildung/buecherei.html	Mo, Fr 10:00–12:30; Di 10:00–12:30, 14:00–19:00; Do 10:00–12:30, 14:00–17:00
+0	Dr. Müller	Nordstraße 1	Helmstedt	2347	75	05351 3514
+80	Camera			2267	85
+78	Juleum Saal			2294	86
+66	Juleum	Collegienplatz 1	Helmstedt	2293	86
+4	Kinderarzt Dr. Warnebold	Südertor 15	Helmstedt	2253	110			Mo 14:00–18:00; Di 14:30–17:00; Mi 9:00–12:00, 14:00–18:00; Fr 10:00–12:00
+16	Dr. Röckemann	Beguinenstraße 3	Helmstedt	2255	112
+6	Augenzentrum Wolfsburg	Papenberg 25	Helmstedt	2274	123
+52				2298	152
+46				2349	155
+56	Pferdestall			2266	159		pferdestall-helmstedt.de	Di–Do 12:00–20:00; Fr 12:00–24:00; Sa 15:00–24:00
+50				2251	197
+67	Zigarrenhöhe			2333	449
+83	Vereinsheim	Memelstraße 7b	Helmstedt	2373	69
+83	Vereinsheim Gartengemeinschaft "Im Hopfenkampe" e.V.			2403	116
+40	Waldbad Birkerteich			2403	230		www.waldbad-birkerteich.de
+46				2359	240
+55	Disc Golf Lappwald			2377	252		http://discgolf-helmstedt.de/index.php?CMD=Main_Block&The_Button=4010
+79	Brunnentheater	Brunnenweg 7	Helmstedt	2366	634	053 51 17 25 01	www.brunnentheater.de
+67	Kaffee-Turm			2401	3293
+67	Landratsturm			2396	3304
+0		Friedensstraße 106	Hohe Börde	2442	3492	039062 403
+64	Streichelzoo			2443	4500
+39	Sportplatz Kreuzberg			2495	2203
+66	Technisches Denkmal Alte Ziegelei	Jacob-Bührer-Straße 2	Haldensleben	2518	3902	03904 42835	www.ziegelei-hundisburg.de
+66	Schulmuseum			2481	3987
+86	Jugendclub Hundisburg	Thiestraße 1A	Haldensleben	2462	4002		www.haldensleben.de/Familie-Bildung/Jugend/Jugendclubs	Mo–Fr 15:00–19:00
+66	Haus des Waldes	Schloß 2A	Haldensleben	2496	4008	03904 725050	hausdeswaldes.sachsen-anhalt.de	Mo–Fr 9:00–15:00, Sa zu, So 14:00–17:00; Feiertag zu
+41	Hundisburger Parkstadion	Schloß 5	Haldensleben	2517	4049
+56	Pferde und Ponyhof Schwanefeld	Im Allertal 14	Oebisfelde-Weferlingen	2640	918
+42	Tennis-Anlage Klosterpark Althaldensleben			2635	4139
+86	Jugendmühle Althaldensleben	Neuhaldensleber Straße 46G	Haldensleben	2632	4218	03904 498801	http://www.xn--jugendmhle-geb.de	Mo–Fr 12:00–19:00
+10	Ilka Franz			2631	4224			Mo, Di 8:00–11:00; Mo 15:00–18:00; Mi 8:00–12:00; Do 9:00–11:00, 14:00–17:00; Fr 8:00–12:00
+0	Hausärztliche Gemeinschaftspraxis Born			2747	623	039061 2823
+40	Allerstrand			2735	625
+56	Islandpferdehof Allertal	Im Allertal 17	Oebisfelde-Weferlingen	2663	902	039050 97838	www.islandpferdehof-allertal.de
+87	Rassekaninchenzüchterverein G 4 Althaldensleben e. V.			2652	4380		http://kaninchenzucht-hdl.de
+38,41	SV Grün-Weiß 1926 Süplingen			2800	3276
+22	AMEOS Klinikum Haldensleben - Psychiatrie	Kiefholzstraße 4	Haldensleben	2822	3705	03904 4750	www.ameos.de/klinikum-haldensleben
+15,16	Poliklinik + Institutsambulanz			2818	3719	03904 475263	www.ameos.de/poliklinikum-haldensleben/praxen
+45	Sportplatz Süplinger Berg			2796	3877
+50				2808	3952
+40	Rolli-Bad Haldensleben	Waldring 117	Haldensleben	2803	3962	03904 498512	www.swhdl.de/rolli-bad	Mo–Fr 13:30–20:00
+33,35	Marco's Gym Fight for fit			2815	3967
+14,29	Diabeteszentrum	Klinggraben 7A	Haldensleben	2846	4019	03904 7108957	diab-z.de	Mo 8:00–12:00, Di 8:00–12:00, 15:00–18:00, Mi–Fr 8:00–12:00, Sa–So zu
+86	Jugendfreizeitzentrum „Der Club“	Hafenstraße 8	Haldensleben	2832	4048	03904 725677	http://derclubhdl.homepage.t-online.de/derclub/wordpress/	Mo–Fr 14:00–20:00; Sa, So, Feiertag Ehrenamtlich möglich
+3	Dr. Inwald/Neumeister	Rottmeisterstraße 1	Haldensleben	2837	4117	03904 2863	http://frauenaerzte-haldensleben.cgm-docsite.com	Mo–Do 8:00–18:00; Fr 8:00–13:00
+33	LuckyFitness	Gerikestraße 97A	Haldensleben	2809	4305	039304 7102130	luckyfitness.de/studios/haldensleben/
+46				2813	4313
+33	TopFit	Johann-Gottlob-Nathusius-Straße 31	Haldensleben	2795	4333
+0	Hausarztpraxis Behrens	Birkenweg 14	Westheide	2847	4754	03904 42222	www.hausarztpraxis-behrens-hillersleben.de
+23	Dr. med. Michael Köppe			2830	4776			Mo 8:00–11:30, 16:00–18:00; Di 8:00–11:30; Mi 8:00–11:30; Do 8:00–11:30, 17:00–19:00; Fr 8:00–11:30
+38	Sportheim	Birkenweg	Mariental	2911	37
+22	AMEOS Klinikum Haldensleben	Kiefholzstraße 27	Haldensleben	2855	3769	03904 4740	www.ameos.eu/standorte/ameos-ost/haldensleben/ameos-klinikum-haldensleben/
+39	Sportplatz an der Friedrich-Ludwig-Jahn-Allee	Friedrich-Ludwig-Jahn-Allee 8	Haldensleben	2888	3926
+38	Haldensleber Sportclub e.V.	Friedrich-Ludwig-Jahn-Allee 8	Haldensleben	2898	3931	03904 44479	haldensleber-sportclub.de
+16,15	Zentrum f. Sozialpsychiatrie	Hagenstraße 54A	Haldensleben	2882	4051	03904 6686850	www.ostebogen.de/haldensleben/	Mo–Di 8:00–17:00, Mi 8:00–15:30, Do 8:00–14:00, Fr 8:00–13:00
+27	Therapiezentrum HDL	Hagenstraße 58	Haldensleben	2875	4052	03904 710859	www.therapiezentrum-haldensleben.de/logopaedie/index.php	Mo–Do 8:00–18:00, Fr 8:00–14:00
+1	Dr. Frank	Peter-Wilhelm-Behrends-Straße 2	Haldensleben	2868	4053	03904 2693	dr-henning-frank.de	Mo 7:30–12:00, 13:00–18:00, Di 7:30–12:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–18:00
+1	Voigt	Peter-Wilhelm-Behrends-Straße 7A	Haldensleben	2868	4064	03904 72391		Mo 8:00–14:00, Di 11:00–18:00, Mi 8:00–14:00, Do 11:00–18:00
+17	Niklas	Gerikestraße 4	Haldensleben	2871	4065	03904 71454	www.urologie-niklas.de	Mo 8:00–12:00, 13:00–17:00, Di–Mi 8:00–12:00, Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00, Sa–So zu
+7	Dr. Dietz	Gerikestraße 4	Haldensleben	2873	4065	03904 725940		Mo 8:00–16:00, Di–Mi 8:00–12:00, Do 11:00–17:30, Fr 8:00–12:00, Sa–So zu
+73	Kreismusikschule	Maschenpromenade 4	Haldensleben	2909	4066	03904 7247971	musikschule-wms.landkreis-boerde.de/musikschule
+6	Dr. Feldberg/Sandmann	Gerikestraße 2	Haldensleben	2875	4066	03904 2740	xn--augenrzte-haldensleben-44b.de	Mo 8:00–13:00, Di 8:00–12:00, 13:00–17:30, Mi 8:00–13:00, Do 8:00–12:00, 13:00–17:30, Fr 8:00–12:00, Sa–So zu
+8	Dr. Hoffmann/Rimasch	Gerikestraße 4	Haldensleben	2873	4066	03904 499235	orthopaedie-haldensleben.de	Mo 8:00–16:00, Di 8:00–12:00, Mi 8:00–14:00, Do 8:00–12:00, 14:00–18:00, Fr 8:00–12:00, Sa–So zu
+4	Dr. Holtorff	Gerikestraße 4	Haldensleben	2872	4066	03904 41011	kinderarztpraxis-holtorff.de	Mo–Di 8:00–13:00, 14:00–16:00, Mi 8:00–11:30, Do 8:00–13:00, 14:00–16:00, Fr 8:00–11:30, Sa–So zu
+4	Dr. Krull	Gerikestraße 2	Haldensleben	2876	4066	03904 2292	kinderarzt-haldensleben.de	Mo–Fr 8:00–12:00, Di, Do 14:00–16:30, Sa–So zu
+0	Eckhardt	Gerikestraße 4	Haldensleben	2873	4066	03904 3450		Mo 8:00–11:00, Di 8:00–11:00, 15:00–18:00, Mi 8:00–11:00, Do 8:00–11:00, 15:00–18:00, Fr 8:00–11:00, Sa–So zu
+0	Dr. Grotjohann	Gerikestraße 4	Haldensleben	2875	4068	03904 724664	hausarzt-haldensleben.de	Mo 8:00–11:00, 15:00–17:00, Di 8:00–11:00, 16:00–18:00, Mi–Fr 8:00–11:00, Sa–So zu
+24	Swaton	Gerikestraße 4	Haldensleben	2875	4068	03904 71911	gesundheitszentrum-swaton.de	Mo–Di 8:00–18:30, Mi 8:00–18:00, Do 8:00–19:00, Fr 8:00–13:00, Sa–So zu
+7	Dr. Erb	Gerikestraße 4	Haldensleben	2874	4068	03904 498878		Mo 8:00–12:00, 15:00–18:00, Di 8:00–12:00, 13:00–16:00, Mi 8:00–12:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00, Sa–So zu
+0	Dr. Benda	Maschenpromenade 9	Haldensleben	2901	4069	03904 2777		Mo 8:00–11:30, 16:00–19:00, Di–Do 8:00–11:30, Fr 8:00–11:00, Sa–So zu
+0	Dr. Thurau	Gerikestraße 4	Haldensleben	2874	4070	03904 7207332	arztpraxis-thurau.de	Mo 7:30–11:30, 15:00–17:00, Di–Mi 7:30–11:30, Do 7:30–11:30, 14:00–16:00, Fr 7:30–11:30, Sa–So zu
+3	Dr. Schmidt	Gerikestraße 4	Haldensleben	2873	4070	03904 40351	frauenarzt-haldensleben.de	Mo 7:30–12:00, Di 7:30–12:00, 14:00–18:00, Mi 7:30–12:00, Do 7:30–12:00, 14:00–18:00, Fr 7:30–12:00, Sa–So zu
+11	Dr. Kloß	Gerikestraße 4	Haldensleben	2874	4070	03904 3426	www.herz-im-blick.de	Mo 8:00–14:00, 15:00–17:00, Di–Do 8:00–14:00, Fr–So zu
+5	Dermathie	Gerikestraße 4	Haldensleben	2873	4070	03904 7104020	www.dermathie.com	Nach Vereinbarung
+1	Dr. Düerkop	Nachthutstraße 6	Haldensleben	2865	4071	03904 71580	praxis-dueerkop.de	Mo–Di 8:00–12:00, 13:00–18:00, Mi 8:00–12:00, Do 8:00–12:00, 13:00–15:00, Fr 8:00–12:00, Sa–So zu
+15	Dr. Hütter	Gerikestraße 4	Haldensleben	2873	4071	03904 7243500	neurologie-haldensleben.de	Mo–Di 8:00–12:00, 13:00–16:00, Mi 8:00–13:00, Do 8:00–12:00, 13:00–16:00, Fr 8:00–13:00, Sa–So zu
+1	PCL	Gerikestraße 4	Haldensleben	2873	4071	03904 668581	www.zahnarztpraxis-pcl.de	Mo zu, Di–Mi 10:00–13:00, 14:00–18:00, Do 8:00–10:00, 11:00–15:00, Fr zu
+29	Waeke	Gerikestraße 4	Haldensleben	2872	4072	03904 40025
+18	Dr. Kühne	Gerikestraße 4	Haldensleben	2871	4072	03904 71628		Mo 8:30–14:00, Di 7:30–17:00, Mi 7:30–14:30, Do 7:30–15:30, Fr 8:00–11:00
+36				2916	4072
+3	Dipl.-Med. Jordan	Gerikestraße 4	Haldensleben	2872	4074	03904 71555		Mo 8:00–11:00, 13:00–15:00, Di 8:00–11:00, 15:00–18:00, Mi 9:30–10:30, Do 8:00–11:00, 15:00–18:00, Fr 8:00–11:00, Sa–So zu
+31	Supawinee	Bahnhofstraße 34	Haldensleben	2856	4077			Nach Vereinbarung
+86	Kulturfabrik	Gerikestraße 3A	Haldensleben	2880	4085	03904 40159	http://www.haldensleben.de/kulturfabrik	Mo 13:00–16:00, Di 10:00–18:00, Mi 13:00–16:00, Do 10:00–18:00, Fr 13:00–16:00, Sa 10:00–12:00, So zu
+72	Stadt- und Kreisbibliothek	Gerikestraße 3A	Haldensleben	2880	4086	03904 49530	www.haldensleben.de/bibliothek	Mo 13:00–16:00, Di 10:00–18:00, Mi zu, Do 10:00–18:00, Fr 13:00–16:00, Sa 10:00–12:00, So zu
+0	Dr. Friedemann	Lange Straße 44	Haldensleben	2918	4087	03904 462288		Mo 8:00–11:00, 15:00–16:30, Di 8:00–11:00, 14:00–15:00, Mi 8:00–11:00, Do 8:00–11:00, 13:00–14:30, Fr 8:00–11:00, Sa–So zu; Feiertag zu
+28	Hübner	Bülstringer Straße 21	Haldensleben	2923	4087	03904 8789795	www.huebner-psychotherapie.de	Mo–Do 12:00–12:30
+24	Kempka	Bahnhofstraße 20	Haldensleben	2867	4090	03904 463713	www.kempka.physio	Mo–Do 8:00–18:00, Fr 8:00–13:00, Sa–So zu
+86	Mehrgenerationenhaus "EHFA"	Gröperstraße 12	Haldensleben	2915	4097	03904 49840129	www.ehfa-haldensleben.de
+1	Dr. Seidl	Bahnhofstraße 16	Haldensleben	2871	4098	03904 71131		Mo 7:00–13:00, Di 8:00–12:30, 14:00–18:00, Mi 7:00–13:00, Do 8:00–12:30, 14:00–18:00, Fr 8:00–14:00, Sa–So zu
+2	Kieferorthopädie Katja Heidenreich	Bahnhofstraße 23	Haldensleben	2869	4100	03904 2458	www.kfo-praxis-heidenreich.de
+73	Musikschule Musikus	Hagenstraße 19	Haldensleben	2899	4100	03904 463465	boerdekreismusikschule.de
+26	Wünsch	Bülstringer Straße 11	Haldensleben	2917	4100	03904 8789622	www.ergotherapie-wuensch.de	Mo–Do 8:00–16:00, Fr 8:00–15:00, Sa–So zu
+26	Ripke	Bahnhofstraße 17	Haldensleben	2873	4106	03904 724844		Nach Vereinbarung
+24	Physio & Therapie	Bahnhofstraße 4	Haldensleben	2878	4108	03904 3878368		Mo 9:00–19:00, Di–Do 8:00–15:00, Fr–So zu
+28	Schattschneider	Bahnhofstraße 4	Haldensleben	2879	4109		www.psychotherapie-schattschneider.de	Mo 10:00–12:00, Mi 17:00–18:30
+29	Calma	Bülstringer Straße 2	Haldensleben	2914	4109			Mo–Fr 9:00–16:00, Sa–So zu
+66	Museum Haldensleben	Jacobstraße 12	Haldensleben	2894	4111		http://www.museumhaldensleben.de	Di–Fr 9:00–12:00, 14:00–17:00; So 10:00–12:00, 14:00–17:00
+34,33	Lotus Yoga	Lange Straße 15	Haldensleben	2892	4112		www.lotusyoga.de	Mo 17:00–20:10, Di 8:30–10:00, 18:20–21:30, Mi 17:00–21:15, Do 17:00–18:30, Fr–So zu
+26	Therapiezentrum Haldensleben	Bahnhofstraße 7-9	Haldensleben	2876	4114	03904 710694	therapiezentrum-haldensleben.de/ergotherapie/index.php	Mo–Do 8:00–18:00, Fr 8:00–16:00, Sa–So zu
+31	Saipin	Jacobstraße 25A	Haldensleben	2896	4114	03904 8789509		Mo–Fr 9:00–19:00, Sa 9:00–12:00, So zu
+0	Dr. Rakovská	Bahnhofstraße 7-9	Haldensleben	2877	4115	03904 7256516		Mo 8:00–11:00, 15:00–18:00, Di 8:00–12:00, Mi 8:00–11:00, Do 8:00–11:00, 14:00–17:30, Fr 8:00–11:00, Sa–So zu
+32	mama·lotus	Jacobstraße 25A	Haldensleben	2897	4115
+3	Scholz	Bahnhofstraße 7-9	Haldensleben	2877	4115	03904 71666	praxis-sabrina-scholz.de/start	Mo 7:00–12:00, 15:00–18:00, Di 7:00–16:00, Mi 7:00–13:00, Do 12:00–18:00, Fr 7:00–13:00, Sa–So zu
+24,29	Physiotherapie & Fußpflege	Bahnhofstraße 7-9	Haldensleben	2877	4117	03904 499945	physiotherapie-haldensleben.jimdosite.com	Mo–Di 8:00–18:00, Mi 8:00–15:00, Do 7:30–14:00, Fr 7:00–13:00, Sa–So zu
+24,25	Feel	Markt 5	Haldensleben	2910	4117	03904 7100750	www.feel-haldensleben.de	Mo–Do 8:00–18:00, Fr 8:00–13:00, Sa–So zu
+27	Bartsch	Lange Straße 115	Haldensleben	2929	4117	03904 498888
+24	Sarpe	Stendaler Straße 11	Haldensleben	2925	4121	03904 6685490		Mo–Fr nach Vereinbarung, Sa–So zu
+28	Knels	Stendaler Straße 3	Haldensleben	2921	4123	03904 3644021	hypnose-haldensleben.de	Di–Mi 12:00–13:00, Do 12:00–12:30
+52				2884	4127
+26	Körner-Ferge	Magdeburger Straße 15	Haldensleben	2903	4136	03904 499288		Mo 12:45–19:00, Di 12:30–18:45, Mi 8:45–15:00, Do 10:45–17:00, Fr–So zu
+1	Kutschmann	Magdeburger Straße 15a	Haldensleben	2904	4138	03904 2802	www.zahnarzt-hdl.de
+28	Stuhl	Magdeburger Straße 21	Haldensleben	2901	4143		http://www.psychotherapie-stuhl.de	Mo, Di 12:30–12:55, Mi 9:00–10:00
+68	Seefahrertraum			2865	4170
+44				2861	4178
+36				2860	4182
+39	Sportanlagen an der Ohrelandhalle			2894	4183
+46				2894	4187
+56	Sportpferde König	Bülstringer Straße 106A	Haldensleben	3016	3990
+50				3074	107
+46				3073	111
+40	Freibad Grasleben	Rottorfer Straße 16	Grasleben	3068	113		freibadgrasleben.de	Mo–Sa 9:00–20:00, So, Feiertag 9:00–19:00
+10	Weglowski			3052	197	05357 1253		Mo–Fr 8:00–11:00; Di, Do 15:00–16:30; Mo 16:30–17:30
+0,10	Hunold	Magdeburger Straße 20	Grasleben	3079	226	05357 251		Mo, Di, Do, Fr 8:00–12:00, Mi 8:00–13:00, Mo 15:00–16:00, Di, Do 15:00–18:00
+66	Heimat- und Apotheken Museum Weferlingen	Gutshof 4	Oebisfelde-Weferlingen	3130	566
+67	Aussichtsplattform Steinbruch Flechtingen			3133	2089
+39	Allertal-Halle	Geschwister-Scholl-Straße 4	Oebisfelde-Weferlingen	3194	575
+56	Reiterhof Schlubeck	Zernitzer Weg 14	Bülstringen	3206	3363		reiterhof-schlubeck.de
+38,56	Reit- und Fahrverein „St. Georg“ Bülstringen			3199	3372		reiterhof-schlubeck.de/unser-verein
+44				3194	3386
+86	Begegnungszentrums Bülstringen	Zernitzer Weg 13A	Bülstringen	3194	3388	039058 2342	http://www.gemeinde-buelstringen.de/Gemeinde_Buelstringen_Tourismus_Zentrum.html
+46				3281	2294
+86	Jugendzentrum Flechtingen	Zum Sportplatz 1	Flechtingen	3285	2318		www.luftkurortflechtingen.de/jugendangebote.html	Mo–Fr 15:00–19:00
+86	Haus der Jugend und Vereine Flechtingen	Zum Sportplatz 1	Flechtingen	3286	2321
+67	Kanonenplatz			3307	2375
+22	MEDIAN Klinik Flechtingen	Parkstraße 1-3	Flechtingen	3252	2383	039054 81999	www.median-kliniken.de/de/median-klinik-flechtingen/ueber-uns/
+57	Bootsverleih Hafenbar			3266	2402
+46				3295	2430
+56	Stall Ohretal	Hauptstraße 67B	Haldensleben	3299	3798	039058 18304	http://www.o-g-p.de
+67	Feuerwachturm			3287	4388
+67	Zackelberg			3308	4874
+45				3406	1524
+44				3406	1525
+56	Reit- und Fahrverein Uthmöden	Lange Straße 52	Haldensleben	3512	3531
+30	Heilpraktiker-Praxis Müller-Augustin	Lange Straße 35	Haldensleben	3538	3554		www.pxma.de	Mo–Fr 7:30–8:00 Termin telefonisch vereinbaren; Sa, So, Feiertag zu
+87	Uthmödener Traditions- und Heimatverein	Kleegartenstraße 9	Haldensleben	3532	3581
+52				3557	3548
+64	Wildtierpark Hütten			3556	4661
+56	SiLu-Ranch	Dorfstraße 39A	Oebisfelde-Weferlingen	3663	1432		www.silu-ranch.de
+46				3803	26
+36				3820	45
+60	SV Bahrdorf			3821	51
+56	Pferdepension Kapps	Im Sack 19	Oebisfelde-Weferlingen	3930	1638
+1	Zahnarztpraxis Claudia Märtens	Haldensleber Straße 46	Calvörde	3936	2931	039051 988777	xn--zahnarztpraxis-mrtens-l2b.de	Mo 8:30–12:00, 14:30–18:00; Di 8:30–12:00, 15:00–19:00; Mi, Fr 8:30–13:00; Do 8:30–12:00, 14:00–18:00
+0	Praxis für Allgemeinmedizin	Geschwister-Scholl-Straße 4	Calvörde	3949	2945
+50				4036	1072
+0	Facharzt für Allgemeinmedizin	Bahnhofstraße 1		3979	2938
+66	Calvörder Heimatstube	Neustadtstraße 19	Calvörde	3954	3036
+44				4140	676
+45				4144	679
+60	Schützenhaus „Hubertus“	Wegenstedter Straße 7	Calvörde	4056	2480
+38,60	Schützenverein Velsdorf e.V. 1910			4056	2482
+86	Jugendclub Elsebeck	Hauptstraße 10	Calvörde	4298	3028
+44				4438	3055
+39	SV Grün-Weiß Potzehne e.V.			4405	3385
+40	Freibad Potzehne	Am Bad		4404	3404
+39	MSC Letzlingen			4377	4735
+44				4596	1364
+44				4743	2608
+45				4744	2610
+45				4812	2125
+44				4866	361
+67	Teehäuschenhügel			4884	4860

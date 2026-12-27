@@ -1,0 +1,847 @@
+67	Brockenblick			2	74
+45				39	2220
+46	Beachvolleyballfeld			12	2338
+39	SC Hesserode			8	2343
+45	Basketballfeld			10	2345
+39	Ballspielhalle			15	2794
+44				28	2808
+46				26	2808
+1	Dipl.-Stom. Barbara Bartsch	Bochumer Straße 38	Nordhausen	15	2815	03631 688617
+0	Dr. med. Hans-Jürgen Dreher / FA für Allgemeinmedizin	Geseniusstraße 20	Nordhausen	5	2856	03631 983954		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; Feiertag zu
+1	Antje Kulas /Zahnärztin	Grimmelallee 12		40	2867	03631 988 729
+39	Sport- und Gesundheitsstudio Galaxy			30	2868
+1	Lutz Werther / Zahnarzt	Grimmelallee 49	Nordhausen	17	2868
+66	Echter Nordhäuser Traditionsbrennerei	Grimmelallee 11	Nordhausen	38	2869	03631 636 363	www.traditionsbrennerei.de
+19	Dr. med. Lutz Langenhan / Chirurg	Grimmelallee 10A	Nordhausen	30	2871
+1	Dr. med. Anja Möller / Dr. med. Marco Sieland	Grimmelallee 10a	Nordhausen	31	2871	03631 895133	http://www.zahnarztpraxis-sieland-moeller.de
+1	Manuela und Gerald Letzel/Zahnärzte	Grimmelallee 8	Nordhausen	20	2875
+33	INJOY	Grimmelallee 3	Nordhausen	5	2883
+20	Tumor Zentrum Nordthüringen	Grimmelallee 2a	Nordhausen	2	2885
+3	Dr. med. Patricia Michaelis (Frauenärztin)	Grimmelallee 4c	Nordhausen	5	2890	03631 986009	www.frauenarzt-nordhausen.de/nordhausen	Mo–Di, Do 7:30–12:30, 13:00–18:00; Mi, Fr 7:30–12:00
+8	Helios MVZ	Grimmelallee 4a	Nordhausen	10	2891		www.helios-gesundheit.de/ambulant/orthopaedie-neurologie-nordhausen
+8,25	FA Sascha Koch	Grimmelallee 4c	Nordhausen	1	2892
+75	Taimba			32	2905
+66	Tabakspeicher	Bäckerstraße 20	Nordhausen	23	2916		www.nordhausen.de/kultur/museen/museen.php?ID=22200	Di–So 10:00–17:00
+66	Flohburg - Das Nordhausen Museum	Barfüßerstraße 6	Nordhausen	47	2923	03631 472 5680	www.nordhausen.de/kultur/museen.php?ID=22199	Di–So 10:00–17:00
+24	Physiotherapie am Tabakspeicher	Markt 4	Nordhausen	24	2930
+72	Stadtbibliothek Nordhausen	Nikolaiplatz 1	Nordhausen	25	2935
+1	Beatrix Schulze / Zahnärztin	Rautenstraße 4	Nordhausen	19	2948	03631 984403
+80	Filmpalast Neue Zeit	Töpferstraße 1b	Nordhausen	23	2959	03631 694900	http://nordhausen.filmpalast-kino.de
+67	Petriturm		Nordhausen	4	2967
+50				9	2969
+49	Peterstein Kletterfelsen			11	2971
+79	Theater Nordhausen	Käthe-Kollwitz-Straße 15	Nordhausen	33	2973	03631 62600	theater-nordhausen.de	Di–Fr 10:00–18:30; Sa 16:00–18:30
+45				3	2977
+49	Hochseilgarten			11	2977
+8	Carsten Jäger / Orthopäde	Käthe-Kollwitz-Straße 7	Nordhausen	47	2977	03631 475792		Mo 8:00–12:00, 14:00–17:00; Di–Fr 8:00–13:00, Di, Do 14:00–18:00; Feiertag zu
+1	Frank Lindner / Zahnarzt	Käthe-Kollwitz-Straße 5	Nordhausen	44	2979	03631 685026
+2	Stefan Vogt/Kieferorthopäde			34	2994	03631 973775
+31	Wang's Asia Massage	Spiegelstraße 27	Nordhausen	31	2995	03631 4188818		Mo–Fr 9:00–18:00; Sa 10:00–15:00
+23	Dr. med. Steffi Stüber	August-Bebel-Platz 33	Nordhausen	32	3012	03631 465408		Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00; Feiertag zu
+23	Dr. med. Christina Voita	August-Bebel-Platz 33	Nordhausen	32	3012	03631 473311		Mo–Fr 8:00–12:00, Mo–Do 15:00–18:00; Feiertag zu
+29	Podologie			32	3027			Mo, Di 8:00–15:00; Do 8:00–18:00; Fr 8:00–14:00
+10	Matthias Knabe, Arzt, Internist	Kützingstraße 4	Nordhausen	36	3048	03631 988143
+0	Dr. med. Uwe Demel/Facharzt für Allgemeinmedizin	Förstemannstraße 5	Nordhausen	21	3051	03631 982176
+45				49	3103
+33	Sports Club			30	3145
+1	Irmgard Kamp/Zahnärztin	Conrad-Fromann-Straße 27	Nordhausen	20	3188	03631 985192
+4	Gemeinschaftspraxis Thekla Höpker & Claudia Terschluse-Knabe/Kinder- und Jugendmedizin	Conrad-Fromann-Straße 15	Nordhausen	22	3198	03631 895187
+45				2	3216
+29	Fußpflege Wernecke	Heerstall 13	Südharz	26	4802	034653 83870
+1	Zahnarztpraxis Birkefeld	Heerstall 15	Südharz	34	4805	034653 429	http://www.dr-birkefeld.de	Mo 8:30–12:00, 14:00–18:00; Di 14:00–18:00; Mi 8:30–12:00; Do, Fr 8:00–12:00, 14:00–16:00; Sa, So, Feiertag zu
+45				67	1120
+1	ZA Dr. Olaf Schulze / Dr. Elisabeth Schulze	Schubertplatz 1	Nordhausen	144	2757	03631 986994
+1	Dr. Evelyn Metze / Zahnärztin	Lilienweg 21	Nordhausen	100	2771	03631 984646
+45				63	2775
+5	Praxis für Dermatologie	Bochumer Straße 157	Nordhausen	114	2804	03631 988552	www.dermatologie-chirciu.de	Mo, Do 8:00–11:30, 12:30–14:30; Di 8:00–12:00, 13:00–16:30; Mi, Fr 8:00–11:30; Sa, So, Feiertag zu
+24	Physiotherapiepraxis Brandner	Bochumer Straße 157	Nordhausen	113	2805	03631 970333	www.physiotherapie-brandner.de	Mo–Do 7:00–20:00; Fr 7:00–16:00; Sa, So, Feiertag zu
+0,25	Praxis für Allgemeinmedizin Konschak	Bochumer Straße 157	Nordhausen	114	2808	03631 988657	www.dr-konschak.de	Mo–Fr 7:30–11:00, Mo 15:30–17:30; Sa, So, Feiertag zu
+0	Dr. med. Uwe Warmuth			114	2808
+40	Badehaus	Grimmelallee 40	Nordhausen	58	2842		www.badehaus-nordhausen.de
+19	Dr. med. Holger Bang	Gerhart-Hauptmann-Straße 1c	Nordhausen	94	2846	03631 4625530	www.dr-bang.de
+19	Facharzt Steffen Weise	Gerhart-Hauptmann-Straße 1c	Nordhausen	92	2846	03631 467896	weise-chirurgie.de	Mo 8:00–17:00; Di 7:30–10:00; Mi, Do 8:00–16:00; Fr 8:00–14:00; Sa 8:00–12:00
+2	Kieferorthopädie am Stadtpark	Gerhart-Hauptmann-Straße 1c	Nordhausen	91	2846	036314732280	nordhausen-kieferorthopaedie.de
+24	Phyiosiotherapiepraxis Toth	Gerhart-Hauptmann-Straße	Nordhausen	91	2849	03631466111
+28,16	Praxis für Psychotherapie Blanke	Gerhart-Hauptmann-Straße 1a	Nordhausen	91	2849	015202477526	www.blanke-praxis-psych.de
+26	PRAXIS FÜR ERGOTHERAPIE HERBST	Gerhart-Hauptmann-Straße 1a	Nordhausen	90	2849	03631461546	www.ergotherapie-silkeherbst.de/index.html
+23	Dr. med. Uwe Krieger	Behringstraße	Nordhausen	66	2856
+19	MVZ-Chirurgie	Behringstraße	Nordhausen	67	2857	03631 982544	www.mvz-nordhausen.de/fachbereiche/fachbereich.php?ID=245
+44				106	2866
+53	Kegelbahn			95	2873
+45				62	2874
+73	Musikschule Kolbe	Altendorf 10	Nordhausen	62	2904
+39	Spendekirchhofsporthalle	Münzgasse 1	Nordhausen	55	2912
+45				66	2933
+23	Dipl. Med. Matthias Münter / Anästhesist	Vor dem Hagentor 3	Nordhausen	56	2945	03631 902187		Mo 14:30–18:00; Mi, Fr 14:30–16:00
+21	Dialysezentrum Nordhausen	Wallrothstraße 5	Nordhausen	64	2958	03631 609 50
+30,25,24	Physiotherapie & Osteopathie Anja Enzian			60	2968			Mo–Do 7:30–18:30; Fr 7:30–14:00
+66	Kunsthaus Meyenburg	Alexander-Puschkin-Straße 31	Nordhausen	91	2992	03631 881 091
+10,0	Dr. med. Waltraud Ibe / Internistin			69	2994	03631 990206		Mo–Fr 8:00–12:00, Mo 16:00–18:00, Do 15:00–17:00
+8	Dr. Gerd Mackerodt, Orthopäde	Wilhelm-Nebelung-Straße 43	Nordhausen	54	2997	03631 971127		Mo, Di 8:00–12:00, 13:00–18:00; Mi, Do 8:00–13:00; Feiertag zu
+1	Dr. Dorett Mackerodt, Zahnärztin	Wilhelm-Nebelung-Straße 42	Nordhausen	54	2998	03631 974285
+0	Dres. Astler Fa. für Allgemeinmedizin	Meyenburgstraße 7	Nordhausen	83	2999	03631 894 180		Mo–Fr 8:00–12:00, Mo–Do 15:00–18:00
+27	Praxis für Logopädie Antje Rumpf	Stolberger Straße 34	Nordhausen	69	3009	03631 472927
+4	Dr. Uwe Ludwig/Kinderarzt	Stolberger Straße 36a	Nordhausen	73	3009	03631 982 281
+10,0	Bianca Bichbeimer/Internistin			101	3010	03631 881100		Mo–Fr 8:00–11:30, Mo, Do 16:00–18:00
+73	Musikunterricht Wieland Gruppe			116	3013	0172 7530073	www.wielandgruppe.de
+6	Augenärzte Dr. Heise/Dr. Gründel			65	3014	03631 983 475
+73	Musikschule Vladimirova			72	3015	03631 972889	www.musik-vladimirova.de
+0	Dr. med. Dirk Ludewig	Stolberger Straße 49	Nordhausen	78	3015	03631 988 756		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00; Feiertag zu
+86	Begegnungszentrum „Nordhaus“ (SWG)	Stolberger Straße 131	Nordhausen	142	3032		swg-nordhaus.de
+67	Teichtal			108	4073
+1	Dr. med. dent. Susann Korn-Stemme	Schiedunger Dorfstraße 14	Hohenstein	221	864	03633740301
+79	Freilichtbühne	Günzeröder Straße	Nordhausen	207	1986
+44				218	2358
+87	Jugendweihegemeinschaft e.V.	Vor dem Dorf	Nordhausen	192	2376	03631980646	www.jugendweihegemeinschaft.de
+39	FSG 99 Salza			235	2690
+53	Bowling Center Salza	Hauptstraße 89	Nordhausen	157	2719			Mo–Sa 16:00–23:00, So 16:00–22:00
+38,41	FSV Wacker 90 Nordhausen e.V.	Parkallee 8b	Nordhausen	207	2813
+64	Streichelzoo			186	2821
+64	Wildgehege		Nordhausen	179	2823
+41	Albert-Kuntz-Sportpark	Parkallee 8b	Nordhausen	206	2846		www.wacker90.de/verein/stadion/
+23	MVZ	Dr.-Robert-Koch-Straße 39	Nordhausen	150	2941
+22	Südharz Klinikum	Dr.-Robert-Koch-Straße 39	Nordhausen	160	2948	03631 410	www.suedharz-klinikum.de
+39	Turnhalle Nordhäuser SV	Albert-Traeger-Straße 69	Nordhausen	165	3001
+67	Helmetalblick			192	3550
+50				229	4428
+33	Physiotherapie & Fitnessstudio Florian Schlisio			163	4453
+1	Heike Bauer			167	4453	034653 83622
+1	Lindner			221	4455	034653 234
+23	Hentze			221	4459
+0	Praxis für Allgemeinmedizin - Katrin Bulk	Rottleberöder Dorfstraße 18a	Südharz	194	4472	034653 222
+66	Informationszentrum	Kohnsteinweg 20	Nordhausen	337	2523	03631 49580
+66	KZ-Gedenkstätte Mittelbau-Dora	Kohnsteinweg 20	Nordhausen	344	2540		www.dora.de
+44				254	2649
+40	Salzaquellbad			252	2651
+46				253	2654
+23	Dr. med. Katrin Schröter-Höch	Petersdorfer Straße	Nordhausen	310	3309
+38	Vereinshaus TSG Grün-Weiß Liebenrode	Scheldgasse 21	Hohenstein	445	1321
+67	Jörgs Ruh			411	1547
+67	Helmetalblick			395	1640
+38,60	Schützenverein Hörningen 1996 e. V.	Teichstraße	Nordhausen	387	2128
+44				394	2191
+38	SV Herrmannsacker 1907			410	3711
+40	Schwimmteich			375	4272
+67	Nusshaynblick			408	4468
+67	Blick zur Burg Lohra			547	125
+40	Freibad Klettenberg	Molkereiberg	Hohenstein	537	944		www.gemeindehohenstein-harz.de/index.php/freibad.html	Mo–So 13:00–19:00
+44,48	Sporthalle Klettenberg	Klettenberger Hauptstraße	Hohenstein	527	964
+38	Vereinshaus SV Hannovera			501	2628
+45				476	2649
+86	Begegnungsstätte Niedersachswerfen	Kirchplatz 2	Harztor	543	2659
+0	Arztpraxis Zyrus	Rhodomannstraße 1a	Harztor	527	2683	036331 31956	www.praxis-zyrus.de	Mo–Mi, Fr 7:30–11:00; Di, Do 7:30–11:00, 16:00–18:00
+24	Physio Schwartz	Rudolf-Breitscheid-Straße 16	Harztor	506	2684	036331 419613
+40	Freibad Niedersachswerfen	Am Kirchberg 1	Harztor	469	2723			10:00–20:00
+67	Brockenblick			630	775
+67	Wache auf dem Mühlberg			552	2608
+0,25	Gemeinschaftspraxis für Allgemeinmedizin	Neustädter Ring 5	Harztor	610	3274	036331 31450	www.arztpraxis-haas.de/gemeinschaftspraxis-in-neustadt-harz.html	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+55	Golfpark Neustadt	Rüdigsdorfer Weg 8a	Harztor	582	3296	03631 685026	www.golfpark-neustadt.de
+1	Praxis für Zahnheilkunde Schade	Stolberger Straße 8	Harztor	588	3364	036331 46711	www.zahnarzt-schade.de/zahnarzt-in-neustadt-am-harz.html	Mo, Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 14:00–18:00; Sa, So, Feiertag zu
+22	Lungenklinik Neustadt	Badestraße 23	Harztor	602	3402	036331 360	doceins.de/neustadt/
+39,40	Freizeitbad Thyragrotte	Thyratal 5A		642	4585
+67	Krummschlachttalklippen			555	4730
+67	Aussichtspunkt			713	539
+66	Kupferschiefer-Schaubergwerk „Lange Wand“	Uferstraße	Harztor	697	2874			Besichtigungen jeden Samstag 14:00 Uhr
+40	Waldbad Neustadt	An der Burg 4	Harztor	691	3298	036331 46750	www.harztor.de/baederdreieck/	Mo–So 10:00–20:00
+46				688	3302
+36				668	3337
+26	Praxis für Ergotherapie „Am Waldrand“	Burgstraße 34a	Harztor	657	3340		ergotherapie-amwaldrand.de
+67	Burgruine Hohnstein			701	3377
+67	Lutherbuche			718	4527
+66	Freie Ritterschaft zu Stolberg	Rittergasse 11	Südharz / OT Stolberg	736	4532		http://www.freie-ritter-stolberg.de
+66	Altes Bürgerhaus	Rittergasse 14	Südharz / OT Stolberg	737	4536
+79	Anderswelt Theater	Am Markt 2	Südharz	735	4553
+66	Alte Münze	Niedergasse 19	Südharz	723	4562	034654 454	gemeinde-suedharz.de/museum-alte-muenze-stolberg/	1. Nov–31. März Mo–So 10:00–16:00; 1. Apr–31. Okt Mi–So 10:00–17:00
+67	Brockenblick			828	582
+38,56	RFV Pferdefreunde Neuhof e. V.			763	804		rfvneuhof.de
+67	Sachsensteinblick			807	838
+67	Höllstein			834	1044
+23	Frau Dr. med. Friedland Klatt	Bahnhofstraße 21		841	1127
+66	ZisterzienserMuseum Kloster Walkenried	Steinweg 4a	Walkenried	830	1194	05525 9599064	www.kloster-walkenried.de
+67	Aussicht Hasenwinkel			830	1354
+67	Itelklippen			799	1436
+67	Hexentanzplatz			811	1459
+24	Physiotherapie Halina Schröter			846	1660
+1	Zahnarztpraxis Manig	Nordhäuser Straße 62	Ellrich	829	1662
+66	Stadtmuseum Ellrich	Hospitalstraße 40	Ellrich	844	1710		www.stadtmuseum-ellrich.de
+86	JUZE-Jugendzentrum			807	1733
+50				772	2808
+66	Heimatmuseum	Ilgerstraße 51	Harztor	825	2864
+67	Steinbergblick			812	2869
+1	Gemeinschaftspraxis Bäßler	Ilgerstraße 4	Harztor	777	2876			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–11:00
+52	Boule-Anlage			811	2891
+23	Gemeinschaftspraxis Dr. Korn/Steikert			768	2902
+67	Kappler Bank			836	3013
+67	Falkenstein			826	3168
+79	Freilichtbühne			761	4454
+66	Glasmuseum	Am Kirchplatz 2		932	175			Sa–So 15:00–17:00
+67	Harzklubhütte Talblick			893	245
+10,0,12	Dr. med. Norbert Graubner	Marktstraße 54	Bad Sachsa	943	573
+46				925	579
+50,45				920	584
+1	Hartfried Pietz			940	592	05523 8700
+86	AWO Familienzentrum	Ringstraße 48	Bad Sachsa	923	627		www.awo-familienzentrum-suedharz.de
+33	Tropic	Bahnhofstraße 67	Bad Sachsa	928	635	05523 3538	www.fitness-tropic.de	Mo, Mi, Fr 9:00–21:00, Di, Do 14:00–21:00, Sa 10:00–14:00, So zu
+1	Zahnarztpraxis Glässer	Sachsensteinstraße 1	Bad Sachsa	914	695	05523 9991700	zahnarztpraxis-glaesser.de
+40	Waldfreibad Priorteich			916	949			Jun–Sep Feiertag, Mo–So 11:00–18:00
+45				896	1056
+24	Torsten Schlote			860	1167
+39	Friesenhaus	Am Kronenberg 10	Walkenried	887	1217
+40	Knaus Hallenbad			892	1242
+24	OSGART Physiotherapie			886	1637
+66	Feuerwehrmuseum	Ravenstraße 15	Ellrich	889	1642		http://kulturoffensive-suedharz.de/feuerwehr.htm	Mai–Sep: 1. So im Monat 15:00–17:00
+1	Zahnarztpraxis Sabine Herrmann			873	1657	036332 20492
+1	Zahnarztpraxis Marie Külbel	Nordhäuser Straße 11	Ellrich	856	1658	036332 20465	zahnarztpraxis-ellrich.de
+0	Susanne Schärf	Am Markt 14	Ellrich	867	1658	036332 2960	www.arztpraxis-schaerf.de	Mo 7:30–12:00, 14:00–16:00; Di, Mi, Fr 7:30–12:00; Do 7:30–12:00, 15:00–18:00; Sa, So zu
+39	Südharzhalle Ellrich			855	1700
+67	Sandlüntzblick			890	2294
+45				941	2856
+40	Waldbad Ilfeld			943	2857
+46				938	2857
+67	Burschenklippe			867	2889
+67	Wetterfahne			873	2917
+67	Oberer Bielstein			860	3125
+67	Brockenblick			931	3128
+67	Kupfertalklippen			882	3154
+67	Poppenbergturm			881	3276
+67	Kanzel			1050	311
+52	Bouleplatz			963	405
+54	Minigolf			1025	417
+44				953	424
+59	Eislaufhalle			963	429
+40,59	Salztal Paradies	Talstraße 28	Bad Sachsa	962	440	05523 950902	www.salztal-paradies.de
+57	Bootshaus und Seeterrasse	Bismarckstraße 23		1004	455			Mo–Fr 14:00–17:00; Sa–So, Feiertag 11:00–18:00; 14:00–18:00 bei schönem Wetter Mo–Fr; zu bei schlechtem Wetter
+66	Grenzlandmuseum Bad Sachsa			997	478	0177 5319 231	www.grenzlandmuseum-badsachsa.de
+44				995	486
+60,40	Schützengesellschaft von 1814 Bad Sachsa e.V.	Ostertalstraße 1		1049	488	05523 94430	sg-bad-sachsa.de
+72	Stadtbibliothek	Hindenburgstraße 7	Bad Sachsa	983	490			Di, Fr 15:00–18:00; Do 10:00–12:00
+23	Ganzheitsmedizin Dr. Müller			970	514	05523 94 57 70	ganzheitsmedizin-dr-mueller.de	Mo–Do 7:30–18:00; Fr 7:30–13:30; Sa, So, Feiertag zu
+4	Dres. Webel			955	539
+0	Dr. med. Wolfgang Schwinzer	Schulstraße 6-7		955	540
+0,10	Becker/Nachtwey	Schulstraße 6-7		955	540
+23	MVZ Nikomedicum Bad Sachsa GmbH			956	541		www.nikomedicum.de
+0	Jens-Uwe Strathmann			955	541
+3	Diana Abu-Dayeh	Schulstraße 7		955	541	05523 3535
+24	Dr. Muschinsky			955	542
+49	clip 'n climb			954	557	05523 30000	www.ravensbergbasecamp.de
+85	Vereinsheim, Hundeverein	Wiedaer Straße	Walkenried	971	1073
+40	Waldbad Ellrich			966	1709	036332 729468	http://www.foerderverein-ellricher-waldbad.de
+67	Nordhäuserblick			1020	2236
+67	Steinmühlentalblick			993	2309
+67	Dreitälerblick			1015	2920
+64	Harzfalkenhof			1082	344
+65	Märchengrund Bad Sachsa	Katzentalstraße 3		1088	346
+22	Rehaklinik Zorge für Mutter-Vater-Kind	Schlesierstraße 34	Walkenried	1146	1226
+67	Kaiserblick			1086	1742
+67	Hohe Straße Fernblick			1054	1828
+49	Einstieg Kletterroute			1096	2287
+67	Giersberg			1063	2448
+67	Inselsbergblick			1184	278
+67	Wilhelmshöhe			1176	295
+0	Jens-Uwe Strathmann	Am Kreuztal 47	Walkenried	1236	803	05586 80060
+1	Claudia Fiedler	Am Kreuztal 46	Walkenried	1239	803
+60	Schützenhaus	Am Kreuztal 45	Walkenried	1246	806
+67	Brockenblick			1248	1574
+40	Waldschwimmbad			1344	756
+67	Aussicht Wieda			1305	814
+66	Glas- und Hüttenmuseum Wieda			1345	874
+67	Sülzhaynblick			1279	1659
+44				1318	2223
+67	Brockenblick			1293	4557
+66	Heimatmuseum Zorge			1362	1327
+67	Glockenturm			1361	1342
+45				1413	1454
+40	Waldschwimmbad Zorge			1414	1461			Mo–So 10:00–19:00
+65	HEX Erlebniswelt	Alte-Nordhäuser-Straße 26	Ellrich	1361	2212		hex-erlebniswelt.de	Mo–So 10:00–18:00
+67	Aussichtsturm „Hexenbesen“			1363	2219		hex-erlebniswelt.de	Mo–So 10:00–18:00
+67	Krolls Panoramablick			1375	4660
+40	Schwimmbad Bergsee			1415	4751
+66	Alte Schule	Burgstraße 37	Harzgerode	1419	4754	0152 25781218	http://xn--gntersberge-thb.info/index.php/alte-schule.html
+67	Sängerblick			1428	4801
+67	Höchster Punkt (501m)			1355	4802
+64	Eulenwelt Falkenhof Harz	Stolberger Weg 36 H	Harzgerode	1425	4888		www.eulenwelt-falkenhof-harz.de
+67	Opis schöne Aussicht			1533	1460
+36				1451	2383
+67	Aussichtspunkt Brocken-Panorama			1521	4123
+66	Mausefallen- und Kuriositätenmuseum	Klausstraße 38	Harzgerode	1451	4832		www.mausefallenmuseum.de	Sa–So 14:00–17:00
+67	Heimberg			1468	4869
+66	Heimatmuseum Hohegeiß	Lange Straße 54	Braunlage	1621	1677		www.braunlage.de/poi/heimatmuseum-hohegeiss	Mai–Okt: Mi, Sa 16:00–18:00
+40	Waldschwimmbad Hohegeiß	Bärenbachweg 12	Braunlage	1553	1679	05520 8049810	www.braunlage.de/erleben/poi/waldschwimmbad-hohegeiss	Mo–Fr 10:00–20:00; Sa–So 9:30–20:00
+53,42	Tennis und Kegelanlage			1587	2142
+79	Waldbühne Benneckenstein			1565	2166		theaternatur.de
+60	Schützenhaus	Nordhäuser Straße 10	Oberharz am Brocken	1636	2178
+67	Carlshausturm			1565	2968
+1	Zahnarztpraxis Lehner	Försterstraße 3	Oberharz am Brocken	1631	3851	039459 71949
+67	Aussichtspunkt Brockenblick			1665	1732
+24	Physiotherapie Heindorf			1742	2154
+1		Bahnhofstraße 20b	Oberharz am Brocken	1731	2155
+66	Bahnhofsmuseum Benneckenstein			1712	2160
+66	Ostdeutsches Fahrzeugmuseum Mario Tänzer	Wernigeröder Straße 10	Oberharz am Brocken	1749	2172	039457 2409	http://www.mts-oldtimermuseum.de	Apr–Okt: Mo, Do–So, Feiertag 10:00–16:00; Di, Mi zu
+66	Heimatstube			1678	2178
+56	Kalles Reiterhof	Wernigeröder Straße 6	Oberharz am Brocken	1770	2189	039457 2381	http://kalles-reiterhof.de
+67	Brockenblick			1817	2885
+45				1771	3360
+67	Brockenblick			1768	3393
+67	Brockenblick			1810	3496
+67	Meriansblick			1832	3571
+37	Wellness-Oase Hotel Harzer Land			1784	4661
+66	Grenzmuseum Sorge			1944	1761			Immer offen
+66	Dokumentationsstätte "Landhaus Weichelt"	Köhlerberg 4	Oberharz am Brocken	1934	1951
+66	Grenzmuseum Sorge			1933	1975		www.grenzmuseum-sorge.de
+66	Heimatstube			1875	2870
+67	Holdenkampsblick			1879	2892
+24	Physiotherapie Stiebe	Hagenstraße 10	Oberharz am Brocken	1925	3471	039459 72323
+24	Praxis für Physiotherapie König	Sellgraben 3	Oberharz am Brocken	1890	3471	039459 71160	http://www.xn--solveig-knig-physiotherapie-xyc.de
+1	Zahnarztpraxis Schmidt	Nordhäuser Straße 5	Oberharz am Brocken	1898	3481	039459 71397
+0	Praxis für Allgemeinmedizin	Nordhäuser Straße 3	Oberharz am Brocken	1892	3487	039459 71396	www.harz-med.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 16:00–18:00; Sa, So, Feiertag zu
+66	Historischer Lokschuppen Hasselfelde			1876	3499
+29	Fußpflege Fessel	Salzmarktstraße 8	Oberharz am Brocken	1894	3525	039459 70477
+74	Spielmannszug Hasselfelde 1965	Rathausstraße 2	Oberharz am Brocken	1906	3541	039459 76565	www.spielmannszug-hasselfelde.de
+29	Praxis für Podologie Bokeloh	Blumenaustraße 4	Oberharz am Brocken	1907	3564	039459 844694
+27	Sagenhaft Logopädie Oberharz	Stieger Straße 4	Oberharz am Brocken	1878	3586	039459 738880	www.logopaedie-oberharz.de
+1	Fachzahnarzt Lambrecht	Stieger Straße 11b	Oberharz am Brocken	1874	3619	039459 71219
+40,68	Teich			1998	2126			Immer offen
+37	Naturstammhaus - Sauna	Lindenwarte 20a	Oberharz am Brocken	1999	2128			Immer offen
+44				1998	2207
+86	Bürgerhaus Tanne	Bodetalstraße 33	Tanne	1971	2216		www.tanne-harz.de
+66	Heimatstube			1971	2217			Auf Anfrage
+67	Die Klippe			1990	2291
+46				2010	2304
+67	Brockenblick			2026	3598
+66	Western		Oberharz am Brocken	2027	3691
+65	Westernstadt Pullman City Harz	Am Rosentale 1	Oberharz am Brocken	2033	3691	039459 7310	www.pullmancityharz.de
+56	Showarena Crazy Horse			2032	3699
+66	Fire Department Museum		Oberharz am Brocken	2033	3705
+66	Blacksmith			2035	3705
+39	UL-Flugplatz Hasselfelde			2043	3752
+66	Catharina Neufang			2137	149		grube-samson.de/museen/catharina-neufang
+60	Schützengesellschaft von 1522 Sankt Andreasberg e.V.	Am Samson 5	Braunlage	2142	154
+66	Nationalparkhaus Sankt Andreasberg	Erzwäsche 1	Braunlage	2115	157		www.nationalparkhaus-sanktandreasberg.de	Apr–Okt: Mo–Fr 10:00–18:00, Apr–Okt: Sa–So 10:00–17:00; Nov–März Di–So 10:00–17:00; 24. Dez zu; 1. Jan zu
+66	Harzer Roller-Kanarien-Museum			2128	161	05582 1249	www.harzer-roller.de	Mo–Sa 9:00–12:30, 13:00–16:00; So 10:30–12:30, 14:00–16:00; 24. Dez zu; 1. Jan zu
+66	Bergwerksmuseum Grube Samson			2133	162	05582 1249	www.grube-samson.de
+38	Göttinger Skizunft e.V. Vereinshütte	Bergmanns Trost 1	Braunlage	2115	170	05582 1669
+67	Danielstraße			2103	179
+67	Herrenstraße			2098	181
+24	Praxis für Physio- und Schmerztherapie - Mike E. Debus			2097	181	05582 80949	http://www.physiotherapie-debus.de
+54	Minigolf im Kurpark			2127	191
+29	Medizinische Fußpflege			2139	235
+66	Lehrbergwerk Grube Roter Bär			2126	278		www.lehrbergwerk.de	Apr–Okt: Sa ab 14:00
+67	Adamsblick			2140	1164
+67	Kapitelsberg			2058	2400
+67	Kleine Rabenklippe			2137	3080
+49	Jangstel Jungle			2232	242		harz-hochseilgarten.de	Sa–So 11:00–17:00
+50				2243	1030
+60	Schießstand der Braunlager Schützengesellschaft von 1689 e.V.	Schützenstraße 21	Braunlage	2171	1084
+67	Steinsklippe			2235	1139
+33	EasyFitness	Am Buchholzplatz 5	Braunlage	2194	1164			Mo–So, Feiertag 6:00–24:00
+67	Brockenblick			2248	2107
+67	Große Rabenklippe			2163	3123
+66	Köhlereimuseum			2219	3966		http://www.harzkoehlerei.de/Koehlereimuseum
+67	Kuckucksklippe			2219	4317
+40	Freibad Altenbrak			2226	4404
+67	Hohe Sonne			2201	4449
+67	Aussichtspunkt Hohe Sonne			2199	4482
+67	Falkenklippe			2180	4594
+67	Albert-Schomburg-Platz			2205	4634
+67	Wilhelmsblick			2231	4661
+67	Dobblers Höhe			2220	4666
+67	Krügers Lust			2199	4695
+67	Hackelberensrast			2191	4713
+67	Weißer Hirsch			2169	4779
+23	Dr. med. Sonja Droste	Am Gehren 5	Braunlage	2309	1104	05520 929111
+26				2273	1109	05520923282
+1	André Schnierer			2264	1113	05520 2264	www.zahnarztpraxis-braunlage.de
+54	Fun- und Spaßpark mit Minigolf			2290	1119
+0	Andre Herff			2268	1120	05520 2720	www.praxis-andre-herff.de
+1	Volker Droste			2268	1120	05520 461
+51	Bikepark Braunlage			2318	1130	05520 99930	www.bikepark-braunlage.de
+44				2272	1130
+45				2273	1130
+72	Stadt- und Schulbücherei	Dr.-Kurt-Schroeder-Promenade 1	Braunlage	2270	1132	05520 1209	www.braunlage.city/leben-freizeit/stadt-und-schulbuecherei/	Mo–Do 10:00–12:00, 15:00–18:00; Fr 10:00–12:00; Sa–So zu
+66	Heimat- und FIS-Skimuseum Braunlage	Dr.-Kurt-Schroeder-Promenade 4	Braunlage	2260	1133	05520 1646	www.museum-braunlage.de	Di, Do 10:00–12:00
+67	Seeterrasse			2267	1141
+36	Sportgeräte im Kurpark			2251	1152
+40	Hallen- und Freizeitbad Braunlage/Harz	Ramsenweg 2	Braunlage	2265	1171	05520 2788		Mo zu; Di–Mi 10:00–19:00; Do 10:00–21:00; Fr 10:00–17:00; Sa 10:00–19:00; So 10:00–14:00
+16,22	Sanatorium Dr. Barner	Dr.-Barner-Straße 1	Braunlage	2294	1176	05520 804 0	psychosomatik-barner.de
+42	Tennishalle Braunlage	Elbingeröder Straße	Braunlage	2287	1205
+42	Tennisverein "Grün-Weiß" Braunlage			2289	1222		www.tennisclub-braunlage.de
+67	Präzeptorklippenblick			2309	3619
+67	Aussichtspunkt nach Wendefurth			2302	4134
+67	Danneskleef			2293	4351
+67	Brockenblick			2331	4388
+66	Dorfgemeinschaftshaus;Heimatstube	Unterdorf 5	Thale	2263	4445
+79	Waldbühne Altenbrak			2258	4477
+67	Böser Kleef			2300	4495
+67	Hahnenklee-Klippen			2354	631
+67	Jermerstein (Klippe)			2392	922
+24,31	Physiotherapie u. Massagepraxis D. Kruse u. M. Lapsker			2363	1114
+39	Schülerschanzen			2394	1120
+39	K 6			2394	1121
+39	K 14			2395	1123
+39	Brockenwegschanzen			2398	1124
+39	Mattenschanzen			2400	1125
+39	K 40			2404	1135
+39	K 58			2404	1137
+67	Talsperrenblick			2371	2964
+67	Susenburg			2417	3122
+80	5D-Kino Harzdrenalin			2419	3905
+67	SOLITAIR			2420	3907		harzdrenalin.de/solitair/	Mo–So, Feiertag 8:00–21:30
+67	Aussichtspunkt Rappbode-Talsperre			2416	3908
+57	Wendefurther Bootsverleih			2407	4158		http://www.erlebnis-talsperre-harz.de
+67	Herzogshöhe			2377	4985
+87	Hallische Hütte	Königskrug 11	Braunlage	2472	745
+67	Große Wurmbergklippe			2483	1145
+67	Schnarcherklippe			2546	1666
+67	Barenberg			2541	1713
+67	Aussichtskanzel Barenberg			2503	1751
+67	Ruine Elendsburg			2507	1791
+40	Waldbad Elend	Am Waldbad 1	Elend	2463	1966			1. Jun–31. Aug 10:00–18:00
+46				2467	1969
+67	Aussichtspunkt Weinklippe			2530	2473
+67	Talsperre			2520	2483
+67	Aussichtspunkt Teichtal			2523	2504
+66	Heimatstube Harzklub Königshütte			2452	2637
+67	Aussichtspavillon Hoher Kleef			2538	3461
+66	Hermannshöhlenmuseum			2549	3466
+60	Biathlon-Schießstand			2605	87
+67	Achtermannshöhe			2609	691
+67	Wurmbergturm			2565	1193
+67	Wurmbergbaude			2565	1195
+39	Rennrodelbahn Schierke			2627	1503
+60	Schützenverein Schierke am Brocken			2615	1610
+59	Schierker Feuerstein Arena	Am Winterbergtor 2	Wernigerode	2627	1623	03943 654777	www.schierker-feuerstein-arena.de	Di, Do, Fr 13:00–20:00; Mi 10:00–17:00; Sa 10:00–20:00; So, Feiertag 10:00–18:00; Mo zu
+65	Brocken Coaster	Hagenstraße 6	Wernigerode	2637	1667		www.brocken-coaster.de	Mo–So 10:00–18:00
+67	Tagebau Felswerke Elbingerode			2600	3017
+46				2584	3496
+40	Bodeperle	Blankenburger Straße 6	Oberharz am Brocken	2585	3502	039454 49142	www.erlebnisbad-bodeperle.de
+67	Schornsteinberg			2597	3505
+44				2583	3506
+66	Lokschuppen Rübeland			2558	3560		http://www.foerderverein-ruebelandbahn.de
+67	Krockstein			2577	3673
+67	Blick über Neuwerk			2561	3795
+67	Brockenblick			2631	3970
+45				2743	544
+67	Ahrensklint			2732	1669
+67	Trudenstein			2721	1965
+39	Bodfeld-Halle	Königshütter Straße 5	Oberharz am Brocken	2680	2892	039454 48161
+22	Diakonie-Krankenhaus Harz	Brockenstraße 1	Oberharz am Brocken	2721	2906
+23	Ärztehaus Oberharz	Brockenstraße 1	Oberharz am Brocken	2725	2917	039454 82100	www.mvz-harz.de
+86	Jugendclub Elbingerode	Unter den Birken 13a	Oberharz am Brocken	2736	2931
+60	Schützengesellschaft v.1541 e.V.			2745	2942
+72	Stadtbibliothek			2697	3018
+46				2710	3021
+66	Heimatstube	Steinweg	Oberharz am Brocken	2706	3021	039454 45282		Di 15:00–17:00; Do 10:00–12:00
+0	Sofia Hein			2708	3031		www.hausarzt-elbingerode.de	Di, Mi, Fr 8:00–12:00; Mo 8:00–12:00, 14:00–17:00; Do 8:00–11:00, 15:00–18:00
+1		Rohrbachstraße 15		2718	3039
+58	Tauchschule	Am Brockenblick 5	Oberharz am Brocken	2673	3051	039454 43067	www.tauchausbildung-harz.de
+38	Hüttenröder Ski-Verein	Hüttenröder Lange Straße 36	Blankenburg	2688	4047	03944 352537
+67	Blick n. Elbingerode			2775	3020
+65	Montaneum			2759	4063		www.montaneum.de	Nur zu Veranstaltungen
+67	Bielsteinklippe			2828	4254
+67	Wolfsklippe			2764	4275
+67	Luisenburg			2827	4542
+67	Oimlhang			2911	16
+67	Fotopoint HSB			2894	2357
+67	Peterstein			2922	2805
+67	Brockenblick			2852	2809
+67	Brockenblick			2910	2941
+67	Brockenblick			2911	4172
+67	Panorama Blick Oesig Bkankenburg von Wilhelm-Raabe-Warte			2928	4296
+67	Ziegenkopfturm			2883	4343
+0,3,6	Gesundheitszentrum Blankenburg	Ludwig-Rudolf-Straße 2	Blankenburg (Harz)	2929	4460		www.klosterapotheke-blankenburg.de/website/seite/gesundheitszentrum-851/
+24	Physiotherapie Blankenburg	Klosterstraße 23	Blankenburg (Harz)	2938	4490	03944 9546944	www.physiotherapie-blankenburg.com
+79	Parkbühne			2925	4498
+36				2921	4512
+45				2920	4514
+44				2919	4515
+72	Stadtbibliothek Blankenburg	Harzstraße 3	Blankenburg (Harz)	2883	4517	03944 943413
+73	Kreismusikschule Werckmeister			2881	4520
+22	Spezialisierte ambulante Palliativversorgung (SAPV)			2920	4543
+22	Harzklinikum Dorothea Christiane Erxleben	Thiestraße 7-10	Blankenburg (Harz)	2924	4553	03944 960	www.harzklinikum.com
+0	Oliver Hotopp - FA für Allgemeinmedizin	Thiestraße 7-10	Blankenburg (Harz)	2920	4556
+66	Herbergsmuseum	Bergstraße 15	Blankenburg (Harz)	2882	4570	03944 365007
+27	Katja Konvička-Schmidt			2895	4576
+0	Hausärztliche Praxis			2895	4576			Mo–Fr 8:00–12:00
+24	Rudolf Jackisch			2895	4576
+2	Kieferorthopädie Blankenburg			2895	4576			Mo, Mi 8:00–12:00, Di 14:00–16:00, Mo–Do 8:00–12:00, Do 14:00–17:30
+11,0,10	Hausarztpraxis	Herzogstraße 19	Blankenburg (Harz)	2922	4606	03944 369 80 99		Mo, Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–11:00 Privatsprechstunden nach Vereinbarung
+39	Turnhalle Hasselfelder Straße	Hasselfelder Straße 11	Blankenburg (Harz)	2863	4629
+67	Großvater			2864	4673
+67	Hedwigsblick			2953	143
+44				2999	335
+38	Skiklub Torfhaus e.V.			3019	361
+67	Harzturm	Torfhaus 14	Clausthal-Zellerfeld	3033	366	05320 3319090	harzturm.de	10:00–16:00
+67	Brockenblick			2970	477
+67	Aussichtsplattform über der Brockenherberge			2999	1154
+23	Brocken-Notfallstation			3004	1155
+66	Nationalpark-Besucherzentrum Brockenhaus		Wernigerode	3005	1156	039455 50005	http://www.nationalpark-brockenhaus.de	Mo–So 9:30–17:00
+67	Obere Zeterklippe			3030	1430
+67	Ottofelsen			2969	2119
+67	Betriebsbahnhof Drängetal			2988	2295
+67	Fotopoint HSB			2977	2297
+67	Elversstein			3047	2348
+67	Fichtenkopf			2969	2428
+67	Goldbachtalblick			2962	4159
+8	Teufelsbadklinik	Michaelstein 18	Blankenburg (Harz)	3041	4186	0800 4747204	http://www.teufelsbad-fachklinik.com
+86	Quartierszentrum des GVS	Bertolt-Brecht-Straße 2	Blankenburg (Harz)	3026	4513		www.gvs-blankenburg.de
+50				3006	4528
+39	Sportforum Blankenburg			2988	4546
+40	Freibad Am Thie			2954	4552
+38,42	Blankenburger Tennisclub e.V.	Weinbergsiedlung 1	Blankenburg (Harz)	2996	4558	03944 63433	http://www.blankenburger-tennisclub.de
+39	Sporthalle Gymnasium "Am Thie"			2960	4559
+46				2952	4561
+44				2955	4564
+1	Zahnarztpraxis Dr. Jensch & Dr. Röhl	Bahnhofstraße 2	Blankenburg (Harz)	2959	4603	0394463408	http://www.zahnarzt-blankenburg.de	Mo, Di, Do, Mi 8:00–18:00; Fr 8:00–16:00
+87	Arbeitsgemeinschaft Rübelandbahn	Bahnhofstraße 4	Blankenburg (Harz)	2955	4609	03944 9541190	arbeitsgemeinschaft-ruebelandbahn.de
+37	Holzbeheizte Sauna			2976	4621
+67	Sonnenklippen			3143	1570
+67	Hohe Wand			3103	1625
+67	Renneklippen			3076	2012
+67	Fotopoint HSB			3051	2284
+67	Fotopoint HSB			3129	2334
+67	Steinbergkopf			3079	2364
+67	Scharfenstein			3099	2984
+67	Merianblick			3142	4579
+67	Bismarckklippe			3155	1039
+67	Hermannsklippe			3225	1090
+67	Wernigeröder Fenster			3184	2163
+40	Brockenbad			3208	2572		hasseroeder-ferienpark.de/wasser-und-waerme/
+44				3203	2576
+45				3179	2579
+67	Kaiserturm			3163	2813
+67	Sängerbank			3157	2851
+39	Sprungschanzen "Zwölfmorgental"			3233	2856
+67	Bismarckturm			3187	2889
+56	Reiterhof Wernigerode	Friederikental 1		3181	3154
+67	Regensteinblick			3185	4673
+67	Scharfensteinklippe			3320	1012
+67	Sophienruh			3332	2086
+1	Zahnarztpraxis Alexandra Hena-Stein	Friedrichstraße 115a	Wernigerode	3273	2631	03943 90172	hena-stein.de	Mo, Do 8:00–13:00, 13:30–16:30; Di 8:00–16:30; Mi 9:00–14:00, 14:30–18:00; Fr 8:00–12:00; Feiertag zu
+0		Friedrichstraße 115	Wernigerode	3274	2633			Mo, Do 8:30–11:30, 15:00–17:00; Di 8:30–11:30, 15:00–18:00; Mi, Fr 8:30–11:30
+56	Abt.Pferdesport Wernigerode	Eisenberg 1		3316	2689
+1	Zahnarztpraxis Dr. Babett Tilch	Schillerstraße 1		3291	2691	03943 633129
+32	Hebamme Anne Wiecker	Brückengasse 4		3299	2732		http://www.hebamme-anne-wiecker.de
+23	Gemeinschaftspraxis Dr. med. Wibke König, Dr. med. Ulrike Letzel, Dr. med. Hans-Jürgen …	Mönchstieg 20		3314	2768
+39	Schulsporthalle des Landesgymnasiums für Musik	Salzbergstraße 43	Wernigerode	3261	2773
+44				3259	2776
+30	Praxis für Naturheilkunde Bernhard Kohl	Westernstraße 38	Wernigerode	3325	2811			Mo, Mi, Fr 9:00–13:00; Di 14:00–17:00; Do 14:00–18:00
+80	Volkslichtspiele Wernigerode	Salzbergstraße 1	Wernigerode	3312	2812		wernigerode-kino.de	Abhängig vom Programmplan. Montags geschlossen.
+45				3346	2815
+1	Dr. Alexander Brune			3330	2826			Mo–Do 8:00–11:00, 14:00–17:00
+72	Harzbücherei Wernigerode			3326	2833			Di, Do 10:00–12:00, 15:00–18:00
+72	Kinderbibliothek	Klintgasse 4a	Wernigerode	3324	2834	03943 654427		Di, Do 11:00–18:00; Fr 11:00–16:00; Sa 10:00–13:00; Mo, Mi zu
+72	Stadtbibliothek			3327	2834			Mo–Di, Do 11:00–18:00; Fr 11:00–16:00; Sa 10:00–13:00
+66	Harzmuseum			3327	2835		www.wernigerode.de/Stadtleben/Kultur/Museen-Galerien/Harzmuseum/	Di–Sa 10:00–17:00; So, Feiertag 11:00–16:00; Mo zu
+66	Schiefes Haus	Klintgasse 5	Wernigerode	3326	2844	03943 6911 0	http://www.museum-schiefes-haus.de	Di–So 11:00–17:00
+1	Scharipow	Oberpfarrkirchhof 14	Wernigerode	3317	2846			Mo, Do 8:00–12:00, 14:00–17:30; Di, Mi, Fr 8:00–12:00
+4	Kinderarzt Dr. Grunewald	Mittelstraße 4	Wernigerode	3348	2850	03943 34464		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–18:00
+79	Remise			3331	2854
+66	Kleinste Haus			3314	2872			Di–So, Feiertag 10:00–16:00
+7	Dr.med. Becher (HNO)			3331	2883
+24	Physiotherapie Ellen Borchert	Büchtingenstraße 35	Wernigerode	3317	2885
+1	Franziska Sommer und Karl-Ludwig Manger			3318	2893
+66	Feuerwehrmuseum			3338	2894	03943 601063	http://www.feuerwehrmuseum-wernigerode.de	Mo, Mi, Fr 10:00–14:00; Di 10:00–16:30; Fr 10:00–14:00; Sa 14:30–17:00
+39	Ringerhalle			3282	2916
+71	Harzplanetarium	Walther-Rathenau-Straße 9	Wernigerode	3341	2930	03943 654 418	www.harzplanetarium.de
+45				3330	2930
+72	Landeshauptarchiv Standort Wernigerode			3347	2957
+67	Agnesberg			3301	2979
+20	Wesirow Radiologie	Mühlental 15		3263	2985
+64	Wildpark Christianental			3267	3101		http://www.christianental.de	Immer offen
+38,60	Neues Nöschenröder Schützenhaus			3279	3122
+67	Heimburg Pavillon			3272	4108
+67	Burg Heimburg			3271	4109
+64	Wildkatzen-Gehege			3356	256			Mi, Fr 11:00–18:00; Do, Sa, So 11:00–16:00
+67	Marienteich			3381	318
+67	Sicht auf Brocken			3435	717
+67	Aussichtspunkt Paternosterklippe			3418	1578
+67	Ilsenburg-Blick			3426	1592
+67	Halberstädter Berg			3427	1894
+40	Waldbad	Im Sandtal		3400	2176			Mo–Fr 12:00–18:00; Sa, So 10:00–18:00
+39	Sporthalle Darlingerode	Am Schützenplatz 1	Ilsenburg	3421	2232
+66	Komturhof			3438	2299		www.komturhof-darlingerode.de
+0	Hausarztpraxis Valentin Aumann	Ilsenburger Straße 31c		3382	2676	03943 6300406	www.praxis-aumann.de	Mo 8:00–14:00; Di 12:00–19:00; Mi 8:00–12:00; Do 12:00–17:30; Fr 7:00–11:00
+39	Sporthalle Gießerweg	Gießerweg 6	Wernigerode	3406	2682
+40	Schwimmhalle			3365	2698
+66	form gestaltung in der ddr	Gießerweg 2a	Wernigerode	3402	2724		form-gestaltung-ddr.de	Sa–So 10:00–14:00
+66	Luftfahrtmuseum Wernigerode	Gießerweg 1	Wernigerode	3395	2729	03943 633126	www.luftfahrtmuseum-wernigerode.de	Mo–So 10:00–18:00
+10	Birgit Weiß			3375	2731		www.medinetz-harz.de/fach%C3%A4rzte/dr-birgit-wei%C3%9F/
+1	Petra Garm & Katja Deutschmann			3375	2731		http://www.praxis-garm-deutschmann.de
+4	Gumpelt, Böhme, Hörner & Römhild			3374	2732
+3	Florian Ernst			3374	2732
+1	Praxis Michl			3378	2737			Mo–Fr 8:00–12:00, Mo, Mi 15:00–18:00
+22	Harz-Klinikum Wernigerode	Ilsenburger Straße 15	Wernigerode	3357	2744	03943 610	http://www.harz-klinikum.de
+40	Waldhofbad			3361	2791			Sa–Do 9:00–18:00; Fr 7:00–18:00
+40,33	Gesundheitszentrum Zaunwiese	Zaunwiese 2	Wernigerode	3419	2803	03943 267774	www.therapiezentrum-wernigerode.de
+54	Minigolf			3448	2826
+75	Tanzschule Kastern			3368	2837
+15	Doctor medic Szilvia Para			3353	2858			Di–Do 7:30–13:30
+0	Dr. med. Katrin Kabelitz			3353	2858			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+15	Dr. med. H.-Reiner Schaller			3352	2858			Montag bis Freitag nur nach Vereinbarung
+15	Dr. med. Christine Köhler			3353	2858			Mittwoch nach Vereinbarung
+0	Dr. med. Barbara von Rosenberg			3353	2859			Mo 7:30–13:30; Di, Do 9:00–10:30, 14:00–18:00; Mi, Fr 7:30–12:30
+23	Ärztehaus	Albert-Bartels-Straße 10		3352	2859			Mo–Do 7:30–18:00; Fr 7:30–13:30
+19	Medizinisches Zentrum Harz	Albert-Bartels-Straße 16		3358	2861			Mo 8:00–12:00, 13:00–16:00; Di 10:00–12:00, 13:00–17:00; Do, Fr 8:00–12:00
+67	Bahnhof Harzer Schmalspurbahnen			3388	2870
+0	Gemeinschaftspraxis Homborg	Ringstraße 47	Wernigerode	3352	2873			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+75,73	Turbine 19	Feldstraße 19	Wernigerode	3412	2893			Mo–Fr 12:00–19:00; Sa 11:00–14:00
+33	Sportykus	Feldstraße 29	Wernigerode	3417	2901		sportykus.de
+73	Kreismusikschule	Bahnhofsplatz 3	Wernigerode	3400	2905		kmsharz.de
+44				3375	2916
+33	F1 First Fitness			3414	2929	03943 607560		Mo–Fr 9:00–21:00; Sa, So 10:00–16:00
+15	Dr.med. T. Eckert			3359	2931			Mo–Do 7:30–12:00, Mo, Do 13:30–17:00
+22	AMEOS Poliklinikum Wernigerode	Kohlgartenstraße 5	Wernigerode	3377	2938
+5	Arztpraxis Schneider	An der Orangerie 2	Wernigerode	3366	2983	03943 44022		Mo, Fr 8:30–13:00; Di, Do 8:30–13:00, 15:00–17:30; Mi, Sa, So, Feiertag zu
+10	Arztpraxis Hoffmann	An der Orangerie 2	Wernigerode	3364	2983	03943 44244		Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+73	Musikschule Schicker	Ernst-Pörner-Straße 2	Wernigerode	3432	2985		www.musikschule-schicker.de/start.html
+39	Stadtfeld			3395	2989
+39	Stadtfeldthalle			3449	2993
+23	Ärztehaus	Ernst-Pörner-Straße 6	Wernigerode	3437	2995
+67	Austbergturm			3377	3592
+67	Burgenblick			3375	3602
+67	Winterbergklippe			3534	531
+67	Wildtier-Beobachtungsstation am Molkenhaus			3538	660			1. Mai–30. Sep
+67	Bäumlersklippe			3549	1675
+67	Bothoblick			3512	1706
+49	Kletterwald Brocken	Ilsetal 16B	Ilsenburg (Harz)	3537	1709		kletterwald-brocken.de
+67	Annes Ruh			3506	1775
+23	Ärztehaus Öhrenfeld	Darlingeröder Goetheweg 23a		3456	2208	03943 601166	aerztehaus-oehrenfeld.de
+56	Reithalle Kuhn	Bahnhofstraße 16a	Ilsenburg	3491	2274	0160 4113105
+1	Zahnarztpraxis Oliver Meenken	Spielberg 1b	Ilsenburg	3476	2328
+4	Kinderarztpraxis Dipl.-Med. Dietlind Schmidt			3455	2329
+24		Spielberg	Ilsenburg	3483	2331
+44				3506	2372
+66	Harzer Baumkuchenhaus	Neustadter Ring 17		3493	2580	03943 632 726	www.harzer-baumkuchen.de	Di–Sa 10:00–18:00
+35	Amaya Fight Club			3497	2599		http://www.amaya-fightclub.de
+56	FBH Stables			3497	2616		www.fbhstables.online
+1	Beyer Mario Zahnarztpraxis	Am Barrenbach 3	Wernigerode	3459	2759
+64	Tiergehege Bürgerpark			3462	2815
+49	Kletterwand Bürgerpark			3456	2817
+33	FitnessLOFT			3477	2851
+39	Sportplatz Stadtfeld			3455	2993
+35	Kampfsportschule Bushido - Ryu	Am Kupferhammer 36	Wernigerode	3490	3007
+50				3463	3048
+65	Karls PopUp Festival			3472	3140		karls.de/wernigerode/	9:00–20:00
+67	Bocksberg			3528	4222
+67	Altenburg			3518	4862
+1	Jens Küchler	Quedlinburger Straße 10	Halberstadt	3521	4873	03941 30207		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+87	Merino Herdbuchzucht Heimburg 1861 e.V.	Quedlinburger Straße 28A	Langenstein	3514	4897		http://merinoev.de
+40	Sommerbad Langenstein			3545	4962
+67	Rudolfklippe			3550	570
+67	Rabenklippen			3646	1046
+67	Taubenklippe			3628	1178
+34,33	Körper & Seelen Werk			3589	1700
+24		Schickendamm 6a	Ilsenburg	3614	1742
+51	Pumptrack Ilsenburg			3582	1761
+15	Dr. med. Lars Jens Anders			3637	1787
+72	Ilsenburger Stadtbibliothek			3641	1788			Mo, Do 10:00–12:00, Mo, Fr 13:00–16:00, Di, Do 13:00–18:00
+1	Dr. med. C. Fuchs	Pfarrstraße 15	Ilsenburg (Harz)	3633	1788
+66	Hütten- und Technikmuseum (im Umbau)			3641	1789
+1	Dr.med.Marion Müller	Marienhöferstraße 17	Ilsenburg (Harz)	3637	1789		www.mm-zahnarztpraxis.de
+29		Pfarrstraße 18	Ilsenburg (Harz)	3634	1790
+24	Gemeinschaftspraxis Kolbe Eyermann			3645	1856
+86	Jugendtreff Cafe am Heizhaus	Am Tiergarten 21b	Ilsenburg	3600	1907		www.cafe-am-heizhaus.de
+56	Lindes Bauernhof			3582	2663	03943632566	www.bauer-lindes-planwagen.de
+38	RC Cars Wernigerode e.V.			3579	3024		rc-car-wr.de
+66	Museumshof "Ernst Koch" Silstedt	Am Plan 4A	Wernigerode	3614	3469	03943 22029	www.wernigerode.de/Stadtleben/Kultur/Museen-Galerien/Museumshof-Ernst-Koch-Silstedt/	Do 14:00–17:00; Sa 10:00–12:00
+39	Turnhalle	Harzstraße 29A	Wernigerode	3613	3511
+60	Silstedter Schützengesellschaft v.1765 e.V.	Mühlenstraße 1H	Wernigerode	3650	3547
+0	Steffen Donath	Bahnhofstraße 17	Halberstadt	3590	4830
+24	Physiotherapie Langenstein	Bahnhofstraße 16	Halberstadt	3588	4834	039415834169	www.physiotherapie-langenstein.com
+67	Blick Halberstadt			3596	4943
+36				3692	493
+59	Eisbahn Bad Harzburg			3700	583
+36				3725	592
+40	Bad Harzburger Sole-Therme mit Sauna-Erlebniswelt	Nordhäuser Straße 2A	Bad Harzburg	3710	592	05322 75360	www.bad-harzburg.de/wellness-gesundheit/bad-harzburger-sole-therme/	Mo–So 8:00–20:00
+31	Beauty & Wellness i.d. Sole-Therme	Nordhäuser Straße 2a	Bad Harzburg	3712	594	05322 75367	http://www.kosmetik-koerner.de
+24	Alina Kasten	Nordhäuser Straße 2a	Bad Harzburg	3712	594	05322 75388	www.physiokasten.de
+80	Flying Theatre			3712	607
+66	HarzWaldHaus (früher "Haus der Natur")	Nordhäuser Straße 2e	Bad Harzburg	3719	613	05322 784337	www.harzwaldhaus.de	Di–So, Feiertag 10:00–17:00
+29	Melanie Roithner			3749	613	05322 9053135		Termine nach Vereinbarung
+54	Adventure-Golf			3726	614			Apr–Okt Mo–So 10:00–18:00; Nov–März Mo–So 10:00–16:00
+30,25	Dr. med. Kathrin Rost			3749	614	05322 9049109		Termine nach Vereinbarung
+30	Heike Kummer			3749	615	0177 4677214		Termine nach Vereinbarung
+67	Ettersklippe			3657	616
+65	Märchenwald	Nordhäuser Straße 1a	Bad Harzburg	3703	626	05322 3590	http://www.maerchenwald-harz.de	März–Okt: Mo–So 10:00–19:00; Nov–Feb: Mo–So 10:00–17:00
+66	Harz-Sagen-Halle			3717	662			So, Feiertag 14:00–16:00
+67	Brockenblick			3710	674
+1	Zahnarzt G. Großhennig	Harzburger Straße 30	Ilsenburg	3671	1751			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+28,30	Praxis für Psychotherapie (Heilpraktikergesetz) Anne-Kathrin Janisch			3680	1763			Nach Vereinbarung
+0	allg. med. Christine Haertel	Harzburger Straße 1	Ilsenburg	3651	1769
+78	Harzlandhalle	Harzburger Straße 24a	Ilsenburg	3721	1771	03943 630385	harzlandhalle.com
+0	Gemeinschaftspraxis Hennecke	Faktoreistraße 12	Ilsenburg (Harz)	3673	1779
+0	Allg.med. Eugen Müller	Dr.-Thilo-Blick-Straße 10	Ilsenburg (Harz)	3702	1781	0394528188		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+24	König-Physio	Kroatenstraße 12	Ilsenburg	3651	1797	039452 803088	www.koenig-horb.de/therapie/physiotherapie	Mo–Do 8:00–19:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+33	Aktiv Leben	Kroatenstraße 12	Ilsenburg	3650	1798	039452 803099	aktivleben-ilsenburg.de	Mo, Mi 8:00–21:00; Di 8:00–12:30, 14:00–20:00; Do 8:00–12:30, 13:30–20:00; Fr 8:00–20:00; Sa 9:00–13:30; So, Feiertag zu
+24,26	Victors Physio- und Ergotherapie	Hochofenstraße 1	Ilsenburg (Harz)	3651	1815			Mo–Do 8:00–18:00; Fr 8:00–12:00
+29	Podologie Fusswerk			3697	1849		podologie-fusswerk.de
+1	Dr. med.dent. Heidrich	Eduard-Schott-Straße 1	Ilsenburg (Harz)	3695	1852
+32	Hebammenpraxis Unter dem Herzen	Eduard-Schott-Straße 1	Ilsenburg (Harz)	3695	1854
+33	Korper und Seelen Werk			3700	1857		www.koerper-seelen-werk.de
+66	Heimatstube Ilsenburg			3696	1859
+24	Physis	Eduard-Schott-Straße 1	Ilsenburg (Harz)	3695	1859
+67	Aussichtspunkt Wartberg			3654	2051
+67	Brockenblick			3682	3775
+66	Streuobstmuseum	Im Freien Felde	Derenburg	3663	3793			März–Okt Mo–So 10:00–18:00; Feiertag zu
+40	Freibad Derenburg			3653	4045
+66	Heimatstube Derenburg	Obermauerstraße 8	Derenburg	3704	4117	039453 50710	www.harztourist.de/sehenswuerdigkeiten/derenburg/heimatstube-derenburg/4_99_36.html
+67	Elfenstein			3793	277
+67	Harzburger Fenster			3790	307
+64	Wildgehege Bad Harzburg			3831	423			Immer offen
+64	Wildpark			3815	458			Immer offen
+1	Dr. Thorsten Bokeloh	Am Rodenberg 2a	Bad Harzburg	3829	553	05322 3425	www.zahnarzt-bokeloh-badharzburg.de
+1	Dr. med. dent. Inken Dürkop	Bismarckstraße 74	Bad Harzburg	3798	564	05322 2343	www.zahnarztpraxis-duerkop.de
+45,46				3757	565
+0	Dr. med. Florian Helm	Am Stadtpark 20	Bad Harzburg	3772	572	05322 1584
+23	Dr. Peter Koch	Rosenstraße 6	Bad Harzburg	3814	579	05322 3530
+1	Zahnarzt Irmer	Goslarsche Straße 17	Bad Harzburg	3792	585	05322 2262
+31	Udom Thai Massage	Herzog-Wilhelm-Straße 37	Bad Harzburg	3838	585	05322 5567863	www.udomthaimassage.com
+66	Alte Remise	Forstwiese 5	Bad Harzburg	3844	589	05322 2206		Mi ab 10:00; So 14:30–16:30
+72	Stadtbücherei im Kurzentrum	Herzog-Wilhelm-Straße 86	Bad Harzburg	3779	589	05322 901515	www.stadtbuecherei-badharzburg.de	Mo, Di, Do, Fr 10:00–13:00, 15:00–18:00; Mi 10:00–13:00; Sa 10:00–12:00; Feiertag zu
+23	Dr. med. Hans-Gerhard Schindler	Herzog-Wilhelm-Straße 86	Bad Harzburg	3778	590	05322 96400	www.doc-schindler.de	Mo–Fr 7:30–11:00, Mi 16:00–17:30
+5	Dr. med. Peter Walter			3779	590	05322 6070		Mo–Fr 8:00–13:00
+23	Dr. med. Nicola Braun	Herzog-Wilhelm-Straße 86	Bad Harzburg	3778	591	05322 5588490	www.arztpraxis-braun.de
+23	Stefanie Leßmann	Herzog-Wilhelm-Straße 86	Bad Harzburg	3778	591	05322 83399	www.allgemeinarztpraxis-lessmann.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:30–17:00; Feiertag zu
+3	Dr. med. Andrea Kulp	Herzog-Wilhelm-Straße 57	Bad Harzburg	3778	591	05322 51122		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 13:00–15:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:30
+23	Dr. med. Claudia Herbeck	Herzog-Wilhelm-Straße 86	Bad Harzburg	3778	593	05322 2011		Mo–Fr 8:30–11:00, Mo 16:30–17:30, Do 16:30–17:30
+6	Dr. Susann Holak	Herzog-Wilhelm-Straße 86	Bad Harzburg	3779	593	05341 48688
+24	Heike Harting			3779	593	05322 75350
+7	Dr. med. Peter Uhlig			3778	594	05322 2400	hno-uhlig.de
+23	Dr. med. Hans-Otto Lindler	Herzog-Wilhelm-Straße 86	Bad Harzburg	3779	594	05322 5539100	http://www.kgz-harz.de
+1	Dr. Anke Rilling & Kollegen Zahnarztpraxis	Herzog-Wilhelm-Straße 60	Bad Harzburg	3818	597	05322 52002		Termin nach Vereinbarung
+40	Kulturklub Bad Harzburg e.V.			3808	597	05322 1888	www.kulturklub-bad-harzburg.de	Mo–Di, Do 9:00–17:00; Mi 9:00–13:00; Feiertag zu
+24	Papke's Physio			3794	598	05322 9870300		Mo, Mi 8:00–18:00; Di, Do 8:00–19:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+29	Podologische Praxis an der Post	Herzog-Wilhelm-Straße 80		3794	599	05322 4143
+1,2	C. Linge	Herzog-Wilhelm-Straße 51	Bad Harzburg	3821	600	05322 6263		Termin nach Vereinbarung
+6	Augenklinik Dr. Hoffmann - Zweigpraxis	Herzog-Wilhelm-Straße 57	Bad Harzburg	3814	601	05322 55214	augenklinik-dr-hoffmann.de
+24	Papke's fit			3792	602	05322 9870300		Nach Vereinbarung
+24,26	Christine Seiler - Ergotherapie & Physiotherapie	Herzog-Wilhelm-Straße 61a	Bad Harzburg	3813	608	05322 8777150	www.christine-seiler.de
+66	Gründerzeitmuseum Villa Charlotte	Rudolf-Huch-Straße 10	Bad Harzburg	3786	611	0160 91074053	www.villa-charlotte.de	Sa–So 14:00–16:30
+66	Schatzkammer Drei:Kaiser Haus	Rudolf-Huch-Straße 1	Bad Harzburg	3797	612	0176 39858638	www.napoleon-museum.de	So, Mi 14:00–17:00
+1	Regine Vilsmeier	Rudolf-Huch-Straße 22		3772	613	05322 9503600		Mo–Di, Do 9:00–11:00, 15:00–18:00; Fr 9:00–11:00; Mi nach Vereinbarung; Feiertag zu
+24,26	Harzer Ergotherapie Zentrum			3821	619	05322 901703	harzer-ergotherapie.de
+52	Boccia			3774	621
+22	Barbarossa Klinik	Herzog-Julius-Straße 70-78		3778	632	05322790600	michelskliniken.de/kliniken/barbarossa-klinik/ihre-klinik/
+1	Zahnarztpraxis Westermann			3841	652	05322 50620
+33	Fitter Club	Ilsenburger Straße 16	Bad Harzburg	3848	654	0179 4605587	www.fitter-club.de
+38,40	MTK Bad Harzburg			3820	674
+39	MTK-Heim			3818	675
+30	Naturheilpraxis Sonja Wieczorek			3825	753	05322 962144		Mo–Fr 9:00–13:00
+24	Krankengymnastik & Physiotherapie Klein	Fritz-König-Straße 10	Bad Harzburg	3833	759
+67	Kattnäse			3794	1105
+67	Brockenblick			3767	1145
+67	Jürgen-Creutzig-Bank			3823	1304
+38,41	SV Göttingerode	Tönneckenkopf 27	Bad Harzburg	3945	100
+37	Harz Camp Sauna Oase			3920	117
+40	Silberbornbad			3940	293
+40	Galopprennbahn Bad Harzburg			3901	311		www.harzburger-rennverein.de
+40	Sportpark Bad Harzburg			3903	318		http://www.sportpark-bad-harzburg.de
+55	Golf-Club Harz e.V.	Am Breitenberg 107	Bad Harzburg	3854	382		gcharz.de
+48	Irmchen-Deike-Sporthalle			3907	449
+1	Zahnarztpraxis Dr. Lenzen	Breite Straße 35	Bad Harzburg	3932	464	05322 8565
+44				3889	471
+24	Physiotherapie Medicus	Dr.-Heinrich-Jasper-Straße 19	Bad Harzburg	3881	516	05322 9876176	www.physiotherapie-medicus.com
+24,25	PHYSIO Jürgen Kröppelin			3870	547	05322 52353	www.physiojuergenkroeppelin.de
+1	Hashem Gahdar			3864	558			Sprechstunden nach Vereinbarung
+17	Mohammad-Reza Rezaei-Jafari	Herzog-Julius-Straße 2	Bad Harzburg	3871	558	05322 6668		Termine nach Vereinbarung
+24	Praxis für Physiotherapie Chr. Wustlich			3860	560	05322 5538228		Termine nach Vereinbarung
+39	Sporthallen			3854	588
+34,33	Deep Yoga	Ilsenburger Straße 17	Bad Harzburg	3858	625	05322 5596658	www.deepyoga.de
+60,40	Schützengesellschaft Bad Harzburg v. 1662 e.V.	Schützenstraße 1	Bad Harzburg	3875	648
+8	Dr. Peter Gerhardt			3861	755	05322 7028
+22	Asklepios Harzklinik Bad Harzburg	Ilsenburger Straße 95	Bad Harzburg	3857	759		www.asklepios.com/badharzburg/
+0	Die Praxis Bad Harzburg	Ilsenburger Straße 95	Bad Harzburg	3852	763	05322 53000	www.diepraxis-harz.de
+10	Dr. med. Uwe Schirrmeister & Wolfgang Krüger			3854	764	05322 96370	www.phv-dialyse.de/mvz-badharzburg/
+0	Frauke Hahn			3851	766	05322 5545113
+56	Reitplatz			3865	890		http://pferdehof-im-harz.de
+56	Flaming Star	Ilsenburger Straße 111	Bad Harzburg	3861	892
+45				3945	2145
+46				3944	2147
+38,60	Schützenhaus Harlingerode	Göttingeröder Straße 20		4018	153
+50				4018	319
+33	Sport - & FitnessCenter	Breite Straße 132	Bad Harzburg	4007	328	05322 83200	www.sfc-evers.de
+39	Sporthalle Deilich			3984	415
+24	Simone Abel Krankengymnastin	Westeroder Straße 14c	Bad Harzburg	3965	485		http://www.simoneabel.de/index.htm
+56	Reit-Trainings-und Therapiezentrum Bad Harzburg	Hoher Weg 1	Bad Harzburg	4043	577		http://www.reiterzentrum-harz.de
+55	SwingGolf			4009	687
+65	Krodoland	Fasanenstraße 21	Bad Harzburg	4009	693	05322 877332	http://www.krodoland.de
+41	TSV Westerode			4016	708		tsvwesterode.de
+23	Dr. allg. med. Jürgen Schlegel			4022	1583
+39	Sporthalle Stapelburg	Am Anger 2	Nordharz	3976	1591
+38,60	Schützenverein Stapelburg			3981	1597
+66	Keller-Museum Stapelburg			4036	1692
+87	Harzer Roller Harlingerode	Landstraße 89	Bad Harzburg	4086	48
+29	Podologie Harlingerode	Landstraße 74	Bad Harzburg	4058	159
+44				4102	211
+1	Guntram Protze & Jörn Kuchenbecker	Meinigstraße 29a	Bad Harzburg	4082	211	05322 83344
+38	Sport Club 1918 e.V. Harlingerode	Planstraße 22	Bad Harzburg	4120	248
+42,41	Leichtathletikzentrum Harlingerode			4122	249
+23	Dr. Maya Polensky	Landstraße 9	Bad Harzburg	4053	257
+44,48	Sporthalle MTV von 1890 Bettingerode e.V.	Schlesierring 20A	Bad Harzburg	4114	714		mtvbettingerode.de
+38,63	MFC-Wernigerode			4115	2404
+38,41	TSV 1893 Langeln	Hinter den Gärten 1	Nordharz	4093	2907
+66	Heimat-Museum	Burgstraße	Nordharz	4100	2941
+38,60	Schießstand Langeln	Im Gänsekamp	Nordharz	4102	3013
+41,45,33	Fichte	Heerstraße 9	Nordharz	4095	3013
+39	Turnhalle			4136	4459
+66	Wassermühle Zimmermann			4186	1352
+40	Ilsestrandbad			4171	2476
+66	Schachmuseum			4165	4425
+39	Sportlerheim Grün-Gelb Ströbeck			4182	4446
+56	Reitschule und Pensionsstall Schimmerwald			4266	1228		www.reitschule-und-pensionsstall-schimmerwald.de
+66	Heimatmuseum			4250	1291
+44				4328	4501
+45				4329	4502
+60	Schützenhaus	Junkernweg 2	Goslar	4449	612
+32	House of Family	Stapelburger Straße 6	Osterwieck	4439	2155		www.hebamme-eva-osterwieck.de
+40	Freibad Schauen			4423	2203
+66	Harzer Bike Schmiede	Neue Sorge	Osterwieck	4437	3254	039458 4727	www.harzer-bike-schmiede.de/home.html
+40	Freibad Zilly			4436	3290
+45				4390	4897
+33	FitnessCenter Vienenburg			4503	437	05324 5848	www.fitnesscenter-vienenburg.de
+62	Harzer Kart-Center	Okerstraße 39		4492	451
+24	Physiotherapie M. Kapaun			4530	543	05324 7809330
+0	Arztpraxis Dr. Heskamp	Lierestraße 28	Goslar	4499	590	05324 2210	www.praxis-heskamp.de
+1	MVZ Dr. R. Riffelmacher GmbH	Radaustraße 16	Goslar	4518	621			Mo 8:00–13:00, 14:00–17:30; Di 8:00–12:30, 13:30–16:30; Mi 8:00–12:30; Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00
+86	Jugendzentrum			4490	637
+1	Goossens	Bismarckstraße 34	Goslar	4508	638
+56	Gut Wennerode	Gut Wennerode 1	Goslar	4525	1305
+67	Sargstedter Warte			4493	4683
+40	Freibad Vienenburg			4567	580
+54	Minigilf			4560	582
+72	Bücherei im Historischen Bahnhof	Bahnhofstraße 8	Goslar	4551	625			Mo 17:00–19:00; Di, Mi 10:00–12:00; Do, Fr 15:00–17:00
+66	Eisenbahnmuseum Vienenburg			4551	626		www.eisenbahnmuseum-vienenburg.de	Do–So 15:00–17:00
+66	Freigelände Eisenbahnmuseum Vienenburg			4554	636		www.eisenbahnmuseum-vienenburg.de	Immer offen
+40	Freibad Osterwieck			4648	2231
+67	Harlyturm			4672	429	05324 2769	igv-vienenburg.de/der-harlyturm	Gruppen nach Vereinbarung; So 10:00–16:00 - Frühjahr bis Herbst
+38,60	Schützenverein Lüttgenrode 2000			4738	1509
+39	Sportplatz Lüttgenrode			4705	1665
+45				4697	2042
+39	Sportzentrum Am Ratsgarten			4698	2056
+33	Vitalia Plus	Ziegeleiweg 3	Osterwieck	4658	2079	039421 61493	www.vitaliaplus.de	Mo–Fr 8:00–21:00; Sa zu; So 14:00–19:00
+66	Heimatmuseum	Am Markt 1	Osterwieck	4706	2095
+87	Kulturland Osterwieck e.V.	Mittelstraße 11	Osterwieck	4698	2111		www.kulturland-osterwieck.de/de/kulturland-osterwieck.html
+72	Stadtbibliothek			4681	2128
+78	Eventwerk			4668	2142		www.eventwerk-osterwieck.de
+30	Naturheilpraxis Katrin Schneider	Seeborn 33	Huy	4658	4153	039422 9732
+66	Heinrich-Meutefin-Museum			4667	4155
+74	Männergesangsverein Anderbeck	Krugstraße 32	Huy	4746	4770	039425 26 95
+41	Sportplatz Lengde			4848	484
+38,46	Volleyballverein Deersheim	Am Waldrand 11	Osterwieck	4763	2744	039421 77068
+74	Indy Deersheim	Neue Siedlung 9	Osterwieck	4826	2771	039421 72553	indy-deersheim.de
+38	TSV Deersheim 1912	Kirchstraße 141	Osterwieck	4842	2826	039421 75470
+38,60	Schützenverein Deersheim von 1884	Brücktor 109	Osterwieck	4841	2871
+40	Bad am Spring			4811	3847
+66	Tierarztmuseum	Paulsplan 3	Huy	4844	3905	039422 482
+87	Rassekaninchen Zuchtverein G 818	Leopoldshall 52	Huy	4763	4736	039425 2643
+24	Praxis für Physiotherapie Guse	Thiestraße 211a	Huy	4777	4806	039425 2757	physio-dingelstedt.de	Mo–Do 8:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+10	Arztpraxis Dr. med. Martin Köhler	Gartenweg 213b	Huy	4774	4817	039425 2182	www.helios-gesundheit.de/standorte-angebote/ambulant/mvz-huy/
+28	Kathrin Rasch	Im Winkel 6A	Bühne	4935	1571	017632636480	www.katrinrasch.de
+67	Bismarckturm Osterwieck			4869	2118
+64	Tiergehege am Fallstein			4873	2244	0170 5860663		Immer offen
+87	Kleintierzuchtverein von 1979 Deersheim	Am Lindentor 78	Osterwieck	4852	2808	039421 73619
+38,84	Angelsport Deersheim	Im Winkel 93	Osterwieck	4859	2819	039421 72588
+87	Deersheimer Narren Club 1952	Seidenbeutel 10	Osterwieck	4860	2846	039421 69350	deersheimer-karneval.de
+39	Flugplatz Dingelstedt			4863	4671		www.ul-flieger-dingelstedt.de
+0	Praxis für Allgemeinmedizin Meier-Kratochwil	Karl-Marx-Platz 127	Huy	4972	4925
+38,41	SV Eilsdorf von 1958	Huystraße 14f	Huy	4966	4952		http://www.sv-eilsdorf.de

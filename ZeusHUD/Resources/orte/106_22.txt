@@ -1,0 +1,211 @@
+56	Reiterhof Klaucke			133	3018	05848 468	http://www.reiterhof-klaucke.de
+67	Aussichtsturm / Blick in das Wildgatter			91	4365
+64	Wildgatter Gartow			104	4369		www.wildgatter-gartow.de	Immer offen
+67	Klaus-Bahlsen-Turm			123	4884
+44				238	4500
+86	Herbsthausen	Hahnenberger Straße 35-37	Gartow	220	4511		herbsthausen.org
+87	Schnacken & Schmökern	Am Schützenplatz 4	Gartow	240	4511		www.schnackenundschmoekern.de
+1	Dr. med. dent. Shirkhani	Am Quotum 6	Gartow	242	4548	058461733	www.zahnarztpraxis-shirkhani.de
+56	Reitzentrum Stehler	Schäferkamp 30	Gartow	216	4589		reitzentrum-stehler.de
+86,80	Café Grenzbereiche	Platenlaase 15	Jameln	333	805	05864 558	www.platenlaase.de	Wenn Veranstaltungen sind
+52				274	4421
+38,42	Tennisclub Gartow			277	4425
+54	Minigolf Gartow			273	4426			Mo–So 10:00–12:00; 14:00–18:00
+44				265	4427
+40	Familientherme Gartow			262	4444
+67	Beobachtungsplattform "Westufer"			338	4489
+68	Südstrand			296	4521
+50	Skatepark			292	4640
+57	Bootsverleih Gartower See			279	4655
+46				273	4670
+68	Nordstrand			270	4674
+42,41	Tus Gorleben			436	3435
+67	Beobachtungspunkt Elbholz			447	4824
+36				498	3856
+44				500	3857
+67	Blick vom Berg			608	112
+66	Historisches Feuerwehrmuseum			552	494		www.historisches-feuerwehrmuseum.de	Apr–Okt: Mo, Di zu; Mi–Fr 14:00–17:00; Sa, So, Feiertag 10:00–17:00
+78	Kulturverein Raum2 e.V.			598	606
+56	Reitsportanlage Vietze	Reitweg 1	Höhbeck	647	3999	058469803023	reitweg1.de
+52				711	4079
+67	Höhbeck Aussichtsturm Schwedenschanze			721	4383
+56	RFV Dannenberg			836	761		rfv-dannenberg.de
+22	Elbe-Jeetzel-Klinik	Hermann-Löns-Straße 2	Dannenberg (Elbe)	827	794		www.elbe-jeetzel-klinik.de
+41	SSV Gusborn			814	1987
+67	Grenzturm			802	4555
+50				926	909
+67	Aussichtsturm Langendorf			867	2829
+1	Dr. med. dent. Inge und Eckhard Dzikus			938	4736
+67	Burgturm Lenzen			901	4771
+66	Besucherzentrum Burg Lenzen			902	4772	038792 1221	www.burg-lenzen.de	Apr–Okt Di–So 11:00–17:00, Nov–Dez, Feb–März Do–So 11:00–16:00, Jan zu
+0	Gemeinschaftspraxis Dr. med. Bortels, Dr. med. Oldenburg	Prochaskaplatz 4	Dannenberg (Elbe)	963	899			Mo–Fr 8:00–13:00
+24	Maren Köpke	Mühlentor 14	Dannenberg (Elbe)	966	912	058619890788		Termine nach Vereinbarung
+23	Onkologisch-Hämatologisches Zentrum Wendland	Lauben 2	Dannenberg (Elbe)	963	920
+6	Gemeinsschaftspraxis Steiner	Lauben 1	Dannenberg (Elbe)	965	921
+87	Modelleisenbahner Lüchow-Dannenberg	Lange Straße 25	Dannenberg (Elbe)	974	925
+27	Praxis für Logopädie	Lange Straße 6	Dannenberg (Elbe)	983	948	05861 983771	http://www.rologo.de
+72	Nicolas-Born-Bibliothek	Adolfsplatz 3	Dannenberg (Elbe)	977	954
+3	Frauenarztpraxis Antje Bielefeld	Am Markt 1	Dannenberg (Elbe)	986	957			Mo 8:00–18:00; Di 8:00–13:00; Mi, Fr 8:00–14:00; Do 8:00–16:00
+4	Gemeinschaftspraxis Kinderärzte Dres. Borrek & Geerken	Am Markt 1	Dannenberg (Elbe)	986	957			Mo, Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–14:00
+1	Iwona Hallmann			985	962
+52				994	970
+33	FITWOMFITMOM	Kuhmarkt 1c	Dannenberg (Elbe)	995	975
+66,67	Waldemarturm			993	979			2. Apr - 1. Nov Do–So 12:00–17:00; 2. Apr - 1. Nov Feiertag 12:00–17:00
+0	Hausarztpraxis Leisle	Marschtorstraße 12	Dannenberg (Elbe)	1011	985		praxis-leisle.de
+30	Praxis für Naturheilkunde B. Arras	Marschtorstraße 11	Dannenberg (Elbe)	1008	986
+30	Heilpraktiker Martin Weyel	Marschtorstraße 11	Dannenberg (Elbe)	1008	986
+28	Praxis für Psychotherapie E. Draht	Marschtorstraße 11	Dannenberg (Elbe)	1008	986		www.therapie-dan.de
+11	Kardiologische Praxis Bad Bevensen - Dannenberg			1005	987
+7	Dr. med. Harry Wurzer			1005	987
+24	Gesine Ramm-Hermanski			1005	987
+1	Zahnarzpraxis Caroline Stahlbock			1003	990
+17	Reza Nowroozi			1004	991			Mo–Mi 9:00–16:00; Do 9:00–13:00, 14:00–18:00; Fr nach Vereinbarung; Feiertag zu
+40	Hallenbad Dannenberg			964	1007
+3	Frauenarztpraxis Bettina A. Delpiano	Marschtorstraße 33	Dannenberg (Elbe)	1014	1019		http://www.delpiano-gyn.de
+33	bestFIT Studio	Marschtorstraße 27b	Dannenberg (Elbe)	1019	1026		bestfit-studio.de
+23	Gemeinschaftspraxis Bargholz und Schmidt	Marschtorstraße 28C	Dannenberg (Elbe)	1023	1050			Mo–Fr 8:00–12:00
+56	Reit- und Fahrschule Dannenberg			1043	1195		http://www.reitschule-dannenberg.de
+0	Hausarztzentrum Temmler	Am Bahndamm 4a	Lenzen (Elbe)	998	4789	038792 7244	www.praxis-temmler.de	Mo, Di, Do 7:00–12:00; Mi, Fr 7:00–12:00, 16:00–18:00
+30	Naturheilpraxis Doris Franke			1124	749
+38,41	VfL Breese/Langendorf			1099	1404
+66	Rittergut Eldenburg			1119	4382
+67	Sanddüne Klein Schmölen			1243	3011
+39	Dömitzer SV 06 e.V.	Elbeweg 13	Dömitz	1314	2698
+39	Sport- und Freizeitzentrum	Elbeweg 12	Dömitz	1318	2700
+50				1323	2763
+45				1447	301
+78	Kulturtenne Damnatz	Achter Höfe 55	Damnatz	1358	1756	05865 980298	www.kulturtenne-damnatz.de
+30,25				1374	1785		osteopathie-weese.de
+67	Bastion Drache			1423	2442
+67	Bastion Greif			1431	2452
+67	Bastion Held			1415	2452
+67	Bastion Burg			1428	2467
+67	Bastion Cavalier			1419	2467
+23	Dr. Marion Schutrak			1406	2474
+72	Stadtbibliothek			1406	2479
+78	Kulturhaus	Promenade 5	Dömitz	1436	2490
+38,57	Dömitzer Kanu Verein e.V.			1408	2610		http://www.kanu-doemitz.de
+30,25	Jörn Böhme	Neue Straße 1b		1486	356
+0	Mareen von dem Bussche	Neue Straße 1b		1486	358
+1	Keil	Grünewaldstraße 3	Hitzacker (Elbe)	1504	365		www.zahnarzt-hitzacker.de
+39	Sportplatz Rieselweg			1456	374
+40	HIDDO-Freibad Hitzacker	Rieselweg 3	Hitzacker (Elbe)	1453	398	05862 7287	www.wasserverband-dan.de/hiddobad	15. Mai–31. Aug: Mo–So 10:00–20:00
+0	Dr. Nick	Am Weinberg 12		1513	446
+23	Kneipbecken			1517	455
+1	Winfried Glebe	Drawehnertorstraße 2	Hitzacker (Elbe)	1510	463
+30	Monika Voigt			1522	466		ayurveda-quantenheilung.de
+1	Praxis Bauer			1513	469			Termine nach Vereinbarung
+72	Nicolas-Born-Bibliothek	Brauhofstraße 3a	Hitzacker (Elbe)	1513	471	05862 985546		Do, Fr 11:00–17:00; Sa 10:00–13:00
+66	Archäologisches Zentrum			1471	471		www.archaeo-zentrum.de	Apr–Okt: Mo–So 10:00–17:00
+66	Museum im Alten Zollhaus			1523	472	05862 8838	museum-hitzacker.de	Apr–Okt: Mi–So 10:00–17:00
+23	Dr. Schmieta			1493	473
+50				1486	479
+68	Badestelle Laaker Brack			1547	732
+68	Badestelle Rüterberger Brack			1483	2055
+60	Schützenzunft zu Dömitz e.V.	Ludwigsluster Straße 28	Dömitz	1511	2367
+64	Damwildgehege			1558	315
+49	Hochseilgarten			1569	320
+0	Martina Weber	Ludwigsluster Straße 44	Neu Kaliß	1828	2943	03 87 58 2 65 95
+57	Bootsvermietung Westerholz			1777	2944
+38	Sportverein Kaarßen			1939	448
+0	Allgemeinmediziner Andreas Saß			1972	429
+67	Stixer Wanderdünen			2166	249
+60	Schützenverein Eldena e.V. 1993			2198	4215		http://www.schuetzenverein-eldena.de
+44				2297	2043
+67	Aussichtsturm Karenz			2262	3461
+67	Großer Berg			2258	3469
+67	Kleiner Berg			2251	3479
+39	Offroad Freizeit Camp Karenz			2252	3509		www.ofck.de
+66	Dat Lütt Museum	Kirchweg 15	Alt Jabel	2503	1708			Schulferien So 15:00–17:00
+46				2508	1712
+45				2509	1713
+44				2505	1715
+36				2506	1716
+45				2472	1754
+46	Beachvolleyball			2473	1755
+40	Waldbad Alt Jabel			2478	1757
+57	Wartesteg für Schleuse			2537	4781
+66	Burgwallmodell			2697	3122
+86	Jugendclub Leussow	Friedensstraße 5	Göhlen	2762	2874
+79	Kulturkate - Neu Lübtheen			2915	452
+41	Friedrich Ludwig Jahn Sportplatz			2942	927
+39	Schulsporthalle			3039	802
+50	Skaterplatz			2951	813
+66	Altes Küsterhaus / Heimatmuseum	Schulstraße 2	Lübtheen	3028	819
+0	Dirk Steinrück	Kirchenplatz		3015	826	038855 779 889		Mo–Fr 8:00–12:00; Di, Do 16:00–18:00; Feiertag zu
+3	Praxis Dr. Warnke			2997	830	038855 501 95	weiblichemedizin.de	Mo, Mi, Fr 8:00–13:00; Di, Do 8:00–12:00; Di 15:00–18:00; Do 14:30–18:00
+72	Bürgerhaus / Dat Olle Amtsgericht	Ernst-Thälmann-Platz 6	Lübtheen	3038	830
+1	Annika Wacker			3006	832
+23	Dr. med. Claus Kortum und Dr. med. Astrid Kortum			2968	838	038855 51064
+24	Praxis für Physiotherapie			2968	844	038855 51730		Nach Vereinbarung
+0	Gemeinschaftspraxis Becher/ Müller	Ernst-Thälmann-Platz 4	Lübtheen	3035	845	038855 504 00		Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 16:30–18:00; Feiertag zu
+1	Dr. Klaus-Peter Kasischke			2958	878
+44				3014	965
+24	Physiotherapiepraxis Lobetal			3035	1002
+57	Tretbootverleih			3007	1233
+40	Waldbad Probst Jesar	Probst Jesar 15	Lübtheen	3013	1234	038855 78444	www.luebtheen.de/portal/seiten/waldbad-probst-jesar-900000046-28870.html
+46				3009	1240
+56	Reitanlage Albrecht			3030	4866
+39	Feuerwehrsport			3044	4903
+39	Ringerhalle Lübtheen			3085	798
+39	Hans Oldag Halle	Rudolf-Breitscheid-Straße 30c	Lübtheen	3081	810
+36	Outdoor-Fitness Parcour Ludwigslust			3179	4821
+24	Sport- & Physiotherapie am Schloss			3241	4872	03874 3203476		Mo–Do 8:00–20:00; Fr 8:00–17:00; Feiertag, Sa, So zu
+66	Museum Schloss Ludwigslust			3249	4884			Di–So 10:00–18:00
+1	MKG			3249	4921		implantologie-ludwigslust.de	Mo–Do 9:00–12:00, 14:00–16:00; Fr 9:00–12:00
+45				3165	4949
+6	Dipl. Med. Sabine Koch			3247	4953			Mo–Fr 8:00–12:00, 14:00–17:00; Mi 8:00–13:00
+39	Sporthalle	Techentiner Straße 1	Ludwigslust	3191	4972
+66	Natureum	Schloßfreiheit 3a	Ludwigslust	3252	4892
+80	Luna Filmtheater	Kanalstraße 13	Ludwigslust	3264	4940	03874 570290	http://www.lunafilmtheater.de
+72	Stadtbibliothek			3251	4948		bibliothek.ludwigslust.de	Mo, Do 13:30–17:00; Di, Fr 10:00–12:00, 13:30–18:00
+0	Dipl.-Med. Beate Bley			3301	4965	03874 6636332		Mo, Do 8:00–12:30, 16:00–18:00; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+31	Rakkhana			3273	4968			Mo–Fr 9:00–18:00
+1	Dr. med. dent. Heidrun Brinkmann			3257	4969			Mo 9:00–12:30, 13:30–18:00; Di 8:00–13:00; Mi 9:00–12:30, 13:30–18:00; Do 8:00–12:30, 13:30–17:00
+29	Synke Beike	Lindenstraße 25	Ludwigslust	3257	4969	0176 380 915 09		Mo–Do 7:30–12:00, 13:00–18:00; Fr 7:30–12:00
+29	Isabelle's Praxis	Lindenstraße 25	Ludwigslust	3257	4969	0176 380 915 09		Mo–Mi 9:00–11:00; Fr 13:00–16:00
+1	Dr. med. dent. Katy Brauer			3257	4969			Mo, Mi 7:30–12:00, 13:00–18:00; Di 7:30–13:00; Do 7:30–12:00, 13:00–16:00; Fr 7:30–12:00
+8,1	Doreen Lemke			3257	4969			Mo 8:00–13:00, 14:00–16:00; Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+78	Zebef	Alexandrinenplatz 1	Ludwigslust	3250	4979	03874 571800	http://www.zebef.de
+22	Westmecklenburg Klinikum Helene von Bülow			3317	4981	03874 433 0	www.wmk-hvb.de/standort-ludwigslust/
+56	Paradeplatz			3404	1911
+56	alte Reithalle			3418	1917
+56	Reithalle			3415	1933
+86	Jugendclub Warlow	Parkstraße 1	Warlow	3445	4062	038751 33399	gemeindewarlow.wordpress.com/jugendclub/	Di–Fr 15:00–19:00; Mo, Sa, So, Feiertag zu
+39	Motodrom Ludwigslust			3380	4524		www.mc-ludwigslust.de
+38,41	SV Blau-Weiß 90 Melkof			3609	228
+79	Freilichttheater Kulturkate			3801	835	0152 34343479	www.kulturkate.de
+75	Tanzschule Buck	Am Sportplatz 3		4119	834		www.tanzschulebuck.de
+1	Renate Kirsch	Hagenower Straße 22	Hagenow	4076	2108			Mo–Fr 8:00–12:00; Mo–Di 14:00–18:00; Do–Fr 14:00–18:00
+22	Klinikum Helene von Bülow	Parkstraße 12	Hagenow	4343	1818	038837360	www.wmk-hvb.de/hagenow/start/
+6	Anja Reincke			4338	1834	038836646114
+66	Alte Synagoge & Hanna-Meinungen-Haus			4333	1866		museum-hagenow.de/wordpress/	Di–Do 9:00–12:00, 14:00–17:00; So 14:00–17:00
+17	Dr. Wolfgang Warnack			4306	1878	03883722122	http://www.urologie-hagenow.de	Mo 8:00–13:00, 15:00–18:30; Di 8:30–16:30; Mi 8:00–14:00; Do 8:00–13:00, 15:00–18:30 zu; Fr 8:00–13:00
+27	Praxis für Logopädie - Ariane Wejak	Poststraße 26	Hagenow	4303	1880
+32	Hebammenpraxis Benita Dähn			4343	1884		hebamme-benita.de
+24	Physiotherapie Carla Rohde			4321	1890
+23	Dr. Daniela Eckert			4320	1890
+78	Kultur-Klub-Hagenow e.V.			4323	1891		http://www.kultur-klub-hagenow.de
+66	Museum der Alltagskultur in der Griesen Gegend	Lange Straße 79	Hagenow	4333	1897		museum-hagenow.de/wordpress/	Di–Do 9:00–12:00, 14:00–17:00; So 14:00–17:00
+1	Liane Rosengarth Zahnärztin			4314	1899			Mo, Mi 9:00–13:00, 14:00–18:00; Di, Do 8:00–13:00; Fr 8:00–12:00, 13:00–18:00
+1	Dr. Wilfried Schultz			4329	1899
+24	Praxis für Physiotherapie - Birka Weber			4281	1900
+8	Dr. Marina Weber - Orthopädie			4282	1900			Mo, Di, Do, Fr 10:00–17:00
+6	Augenzentrum MV, Augenarztpraxis am Mühlenteich Hagenow	Wasserstraße 5	Hagenow	4316	1907	03883 510245	augenarztpraxis-hagenow.de
+6	Dipl.-Med. Elke Warncke	Wasserstraße 5	Hagenow	4316	1908	03883510245		Mo–Fr 8:00–12:00, Di 15:00–18:00, Mo 15:00–17:00
+1	Heike Matheja Zahnärztin			4329	1939
+7	HNO Praxis Hagenow	Möllner Straße 51b	Hagenow	4322	1965		www.hno-aerzte-im-netz.de/aerzte/hagenow/hagenow_marek/startseite.html
+23	Sanitätszentrum Hagenow			4384	1502
+40	Bad an der Bekow			4449	1860			Mo–So 13:00–19:00
+50				4420	2119
+45				4416	2124
+60	Hagenower Schützenzunft von 1794 e.V.	Zum Schützenhaus 1	Hagenow	4494	1499		http://www.schuetzen-hagenow.de
+46				4476	1509
+63	Modellflieger Verein Schwerin e.V.			4452	4604		www.mfv-schwerin.org
+1	Zahnarzt Rastow			4571	4307	03868 401 7949	www.zahnarzt-rastow.de
+0	Praxis Dr. Freund	Goldenstädter Straße 4	Rastow	4570	4340	03868 300 133	www.praxis-rastow.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+46				4702	2272
+38	Mirower Wurfholzarena			4741	4966		www.kubbmirow.de
+46				4835	2972
+39	Flugplatz Bobzin			4861	1683	038852 53525	airholiday.de
+0	Sandra Lübeck - Fachärztin für Allgemeinmedizin	Schweriner Straße 16a	Lübesse	4894	4573	03868 401 6510	www.hausarzt-luebesse.de

@@ -1,0 +1,280 @@
+45				14	3431
+86	Jugendclub Audenhain			16	3618
+56	Gut Göritz			66	66		gut-goeritz.de
+46				65	3088
+44				56	3093
+44,42	Tischtennisverein			100	3120
+66	Paltrockmühle Audenhain			58	3746		http://muehlen-nordsachsen.de/cms/index.php?option=com_content&task=view&id=14&Itemid=33
+55	Golf Platz Dübener Heide			253	714
+45				333	917
+0	Facharzt für Allgemeinmedizin			329	927			Mo 8:00–11:00; Di 8:00–11:00, 15:00–18:00; Mi 10:00–13:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–11:00
+1	Zahnmedizin, Zahn: Stomatologi			329	928			Mo 7:30–12:00; Di 7:30–11:30, 14:00–18:00; Mi 7:30–11:30, 14:00–18:00; Do 7:30–12:00; Fr 7:30–11:30, 14:00–18:00
+66	Heimatscheune	Hinter der Schlossbreite 2	Zschepplin	304	959		http://www.hohenpriessnitz.de
+24		Dorfplatz 7	Zschepplin	330	967		http://www.hohenpriessnitz.de/sehenswertes/pfarrhaus/pfarrhaus.html
+40	Freibad Gräfendorf			340	3596
+56	Reiterhof Wöllnau	Dorfstraße 8	Doberschütz OT Wöllnau	436	2033	0175 1168636	www.reiterhof-woellnau.de
+46				434	4952
+67	Besucherhochstand			547	2582
+56	Reitanlage Lützow Jäger 1813	Eilenburger Straße 76	Torgau	509	4704
+35	1. Boxclub Torgau			548	4789
+68	Stadtstrand Torgau			455	4869
+46				457	4882
+75	Rock n roll Tanzclub Ireen e.V.	Röhrweg 17	Torgau	536	4927
+87	Torgauer Geharnischtenverein	Dahlener Straße 17	Torgau	461	4954		www.torgauer-geharnischtenverein.de
+39	Sportparadies Großwig			589	3743
+46				594	3746
+45				583	3753
+38	SV Süptitz	Am Sportplatz	Dreiheide	608	4264	03421 778895	http://www.sv-sueptitz.de
+16,28	Tagesklinik für Psychiatrie und Psychotherapie	Husarenpark 5	Torgau	618	4820
+33	INJOY	Naundorfer Straße 7	Torgau	601	4882	034217049670	www.injoy-torgau.de	Mo–Sa 8:00–20:00
+73	Musikschule "Heinrich Schütz"	Eilenburger Straße 1	Torgau	569	4924
+24	Therapiezentrum Torgau	Bahnhofstraße 1	Torgau	614	4940	0162 5428228	www.therapiezentrum-torgau.com
+1	M. Sc. Christine Zielke-Banks	Bahnhofstraße	Torgau	618	4947			Mo–Di, Do–Fr 8:00–12:00; Mo–Di, Do 14:00–18:00
+36				626	4948
+6	Augenarztpraxis am Glacis	Bahnhofstraße 4	Torgau	616	4949	03421 90 25 52		Mo–Fr 7:30–12:00; Mo–Di 14:00–18:00; Do 14:00–17:00; Fr 14:00–16:00
+1	Ina Bock			598	4953
+1	Dr.med.dent. Birgit Rodemerk			575	4956
+39	Jahnturnhalle	Leipziger Wall 16	Torgau	586	4976
+24	Physiotherapeutisches Zentrum Britta Portsch	Rapitzweg 1	Torgau	556	4976			Mo–Do 7:30–19:00; Fr 7:30–18:00
+8	Bergholz			581	4992
+40	Aquavita | Sport- und Freizeitbad	Nordring 14	Torgau	624	4998	03421 773270	www.aquavita-torgau.de	Mi 7:00–10:00, 13:30–21:00; Di, Do, Fr 13:30–21:00; Sa, So, Feiertag 10:00–18:00
+45				663	4634
+44				658	4639
+86	Stadtteiltreff Torgau-Nordwest	Finkenweg 3		669	4696
+39	Sportplatz Pressel			800	2123
+39	Schießanlage Sportschiessen Neiden			846	4160
+39	Rennstrecke "Am Österreicher"			837	4203
+66	Landschaftsmuseum Dübener Heide	Neuhofstraße 3	Bad Düben	922	806			Mi–Fr 10:00–16:00; Nov–März Sa–So 10:00–16:00; Apr–Okt Sa 11:00–17:00
+30	Naturheilpraxis Anette Kneisel	Lutherstraße 6	Bad Düben	920	839
+1	Dr. med. dent. M. Funke	Mühlstraße 8	Bad Düben	931	844			Mo, Di, Do 7:30–12:00; Mo, Di 14:00–18:00; Do 13:00–16:00; Mi, Fr 7:30–13:00; nach Vereinbarung
+1		Markt 16	Bad Düben	911	849	034243 23692		Mo–Fr 7:00–12:30; Mo, Mi 14:00–18:00
+0		Markt 15	Bad Düben	912	849	034243 22460		Mo–Di, Do 8:00–14:00; Mi 10:00–18:00
+23	Praxis Dipl.-Med. J. Franke			913	849	034243 22151		Mo 7:00–10:00, 16:00–19:00; Di, Do, Fr 8:00–12:00; Mi 14:00–18:00
+29	Praxis für Podologie	Markt 2	Bad Düben	907	855	0176 61215535		Nach Vereinbarung
+3				918	857	034243 34880		Mo, Di, Do, Fr 8:00–12:00; Mo 13:00–15:00; Di 13:00–15:30; Mi 8:00–12:00, 16:00–18:00
+10	Praxis für ärztliche Medizin/Versorgung			908	859			Mo, Mi, Fr 8:00–11:00; Di 12:00–15:00; Do 15:00–18:00
+24	Physiotherapie Bartz			932	859
+2	Dr. med. dent. Marion Pankow Fachzahnärztin für Kieferorthopädie	Baderstraße	Bad Düben	914	872			Mo, Mi 9:00–12:00, 14:00–18:00; Di 13:00–18:00; Do 13:00–16:00; nach Vereinbarung
+32	Hebammenpraxis Evelin Bresack	Torgauer Straße 7		915	923	034243 21549
+38,60	Schießsportclub Neiden 1997 e.V.			864	4181		www.sportschiessen-neiden.de
+38	MSC Pflückuff e.V. im ADAC	Am Österreicher		856	4198
+40,37	Heide Spa			1001	788		www.heidespa.de	Mo–So, Feiertag 10:00–22:00
+21	MVZ DaVita Bad Düben GmbH	Bitterfelder Str. 24a-c	Bad Düben	967	809	034243 23058	www.davita.de/de/zentrum/davita-bad-dueben
+66	Museumsdorf Dübener Heide	Obermühle 1	Bad Düben	1023	818		www.museumsdorf-duebener-heide.de	Mo–So 10:00–18:00
+22	Waldkrankenhaus Bad Düben	Gustav-Adolf-Straße 15a	Bad Düben	985	822	034243 760	http://www.waldkrankenhaus-bad-dueben.de
+23	Reha-Zentrum Bad Düben	Gustav-Adolf-Straße 15	Bad Düben	986	826		www.reha-zentrum-bad-dueben.de
+36				984	830
+23	Dr. med. Ruf-Lehmann			1018	846
+33	Fitnessverein e.V.			979	873
+86	Kinder- und Jugendhaus Poly	Windmühlenweg 16	Bad Düben	979	874		www.awo-nordsachsen.de/familien/kinder-jugendhaeuser	Di, Do, Fr 14:00–21:00; Mi 14:00–19:00
+4	Dr. med. Christiane Leicht, FA für Kinder- und Jugendmedizin			951	882			Mo 8:00–11:30, 14:00–17:00; Di 8:00–11:30, 13:00–16:00; Mi 8:00–13:00; Do 8:00–11:30, 14:00–17:30; Fr 8:00–11:30; rund um die Uhr
+1	Dipl.-Stom. Grit Langer, Zahnärztin			952	882	034243 23532		Mo, Di, Do 7:30–12:00, 13:00–18:00; Mi 7:30–12:00; Fr 7:30–12:00, 13:00–16:00
+46				972	898
+44				970	900
+44				964	953
+45				995	1043
+45				1045	1078
+36				1094	859
+38,60,40	SG Bad Düben e.V.			1060	1230		www.sg1712.de
+60,40	Schießgelände SG Bad Düben e.V.			1065	1237		www.sg1712.de
+39	Sportplatz Trossin			1132	3265
+39	MSV Elsnig Motocross	Am Depot		1054	4120
+40	NaturSportBad	Wittenberger Straße 91c	Bad Düben	1184	821
+46				1181	824
+86	Jugendclub Kossa			1180	1882
+46				1185	1897
+24	Physiotherapie Habenstein	Dübener Landstraße 34	Muldestausee	1262	559
+40	Waldbad			1315	3540
+38	Vereinsheim VFL 96 Tornau			1372	852
+66	Heimatstube			1357	1406
+66	Bunker Militär-Museum Kossa			1428	2197
+46				1435	2760
+86	Heimat- und Kulturverein Dahlenberg			1383	2943
+45				1389	3773
+72	Stadt- und Schulbibliothek Dommitzsch	August-Bebel-Straße 19	Dommitzsch	1362	3827	034223 48701	www.dommitzsch.de	Mo 13:00–18:00; Di 10:00–15:00; Mi zu; Do 13:00–18:00; Fr 10:00–15:00; Sa–So zu
+72	Stadtbibliothek Annaburg – Zweigstelle Prettin			1608	4231		stadtbibliothek-annaburg.de
+66	Museum Schloss Lichtenburg	An der Lichtenburg 1		1618	4321	0491 5155047473	annaburg.info/museen/
+46				1673	4068
+46				1673	4190
+38,40	FSV Rot-Weiß Bad Schmiedeberg	Weberweg 19	Bad Schmiedeberg	1828	2224		fsv-rot-weiss-bad-schmiedeberg.de
+29	bar fuss			1846	2288	034925 74349
+45				1793	2289
+23	BfA-Klinik			1784	2295
+72	Stadtbibliothek			1832	2307			Mo, Di 10:00–12:00, 12:30–16:00; Do 11:00–12:00, 12:30–17:00; Fr 10:00–14:30
+56	Reiterplatz Kleinkorgau			1779	2609
+46				1878	2180
+1	Zahnarztpraxis Edelschnute	Leipziger Straße 25	Bad Schmiedeberg	1854	2341	034925 70740		Mo–Fr 7:00–18:00
+33	Vital & Fitness Lounge Altes Kaiserbad	Promenade 8e		1878	2404	034925999773	www.vital-und-fitness-lounge.de	Mo–So 6:00–0:00
+44				2010	3940
+1	Zahnärztliche Gemeinschaftspraxis Anja Pfaffe und Sebastian Wachmann			2171	2939
+86	Bürgerhaus			2167	3052
+66	Heimatmuseum			2166	3072			Mo–Fr 9:00–12:00, 14:00–16:00
+40	Schwimmhalle Pretzsch			2169	3092
+86	Altes Kulturhaus	Schlossbezirk 1	Bad Schmiedeberg	2161	3098
+39	Turnhalle Radis			2537	107
+72	Bibliothek Radis			2529	127
+1	Bernd Grunert			2521	194
+39	Motocross-Strecke Trebitz			2497	2175
+40	Freibad Trebitz			2451	2395
+39	SG 1919 Trebitz e.V.			2506	2468
+45				2572	104
+66	Burg Klöden			2596	3243
+67	Reudener Grube			2730	992
+67	Alte Badeanstalt Kemberg			2717	1245
+0	Hausarztpraxis Dr. Bettermann	Leipziger Straße 9	Kemberg	2693	1310
+0	Hausarztpraxis Baur	Leipziger Straße 63	Kemberg	2720	1326		hausarztpraxis-baur.de
+39	Turnhalle			2737	1342
+1	Katrin Weiss			2740	1365
+46				2787	1287
+38	SV Rot-Weiß Kemberg			2803	1299
+64	Tierpark Schwanenteich			2821	4534
+67	Landzunge			2861	615
+67	Scheideweg			2921	630
+67	Rastplatz Seeblick			2916	633
+44				2895	683
+46				2895	689
+67	Bergwitzsee			2863	711
+46				2929	770
+46				2932	812
+1	Zahnmedizin am Bergwitzsee Dr.med.dent. Kristin Seiltz	Lindenstraße 12	Kemberg	2948	918	034921 28226	www.zahnmedizin-bergwitzsee.de	Mo 8:00–12:00, 13:00–18:00; Di 8:00–13:00; Mi 10:00–12:00, 13:00–19:00; Do 8:00–13:00; Fr 8:00–12:00
+10	Dr. Schubert			2945	922
+60	Schützengilde Jessen e.V.	Mühlberger Straße 39	Jessen (Elster)	2907	4440		http://www.sgi-jessen.de
+72	Stadtbibliothek Jessen (Elster)	Mühlberger Straße 39	Jessen (Elster)	2905	4448	03537 214076	www.bibliothek-jessen.de
+38	Vereinsheim	Am Sportplatz 3	Jessen (Elster)	2887	4474
+44				2899	4487
+1	Dr. med Anette Trojant	Wittenberger Straße 67	Jessen (Elster)	2898	4547	03537 212366
+26	Praxis für Ergotherapie Mandy Schilder	Bahnhofstraße 16	Jessen (Elster)	2919	4548
+33	Family Gym Schumann-Fahl GbR	Bahnhofstraße 12-14	Jessen (Elster)	2917	4553	03537 216391	www.familygym.de
+86	ASB-Beratungstelle für Kinder, Jugendliche und Eltern			2855	4575	03537 2044047
+53	Schlosspark-Bowling			2869	4586	03537 200999	www.bowling-jessen.de	Mi–Fr 17:00–18:00; Sa, So, Feiertag 16:00–18:00
+79	Freilichtbühne im Schloßpark			2883	4591
+33	Fit+	Schlossweg 12F	Jessen (Elster)	2871	4600			Mo–So 6:00–23:00
+6	Augenarztpraxis Dr. med. Heidrun Gebhardt	Rosa-Luxemburg-Straße 30	Jessen (Elster)	2921	4618			Mo, Di, Fr 7:30–14:30; Mi 7:30–12:00; Do 15:30–19:30
+33	INJOY			2920	4629
+1	Zahnärztliche Gemeinschaftspraxis	Rosa-Luxemburg-Straße 53	Jessen (Elster)	2934	4637	03537 212460	http://www.zahnarzt-jessen.de/0111024/index.htm	Mo 8:00–14:00; Di–Do 8:00–12:00, 13:00–18:00
+3	Frauenarztpraxis Sarah Kullmann	Rosa-Luxemburg-Straße 73	Jessen (Elster)	2947	4679
+44				3002	761
+23	Medizinisches Versorgungszentrum Poliklinik Jessen			2955	4614
+39	Sportplatz Nordschule			2979	4626
+39	Mehrzweckhalle	Straße der Jugend	Jessen (Elster)	2977	4633
+86	Jugendklub Eutzsch	Eutzscher Dorfstraße 3	Kemberg	3199	1355			Mo–Fr 14:30–19:00
+38,41	SV Fortuna Eutzsch			3215	1410
+46				3217	1416
+41	Sportplatz Eutzsch			3214	1424
+39	Sportstätte "Gebrüder Grabsch"			3314	709
+67	Alte Fähre			3313	3014
+55	Crossgolfplatz Elster			3306	3042		2025.2.uhc-elster.de/category/crossgolf/	Mo–So, Feiertag ab 0:00
+38,41	SV Eintracht Elster e.V.			3332	3163
+41	Freizeitgelände			3344	3163
+45	Basket- / Volleyballfeld			3332	3176
+46				3275	3192
+38,57	Kanuverein "Harmonie" Elster/Elbe	Elbstraße 9p	Zahna-Elster	3279	3197	035383 21444	http://www.kv-harmonie-elster.de
+57	Kanuverein Harmonie e.V.			3271	3198
+0	Allgemeinmedizinische Praxis Göbel	Friedensstraße 26	Zahna-Elster	3284	3265	035383 20238
+66	Heimat-, Karneval- und Schifffahrtsmuseum Elster (Elbe)			3286	3270	035383 606474	www.stadt-zahna-elster.de/verzeichnis/visitenkarte.php?mandat=102911
+24	Praxis für Physiotherapie Breternitz	Friedensstraße 19	Zahna-Elster	3284	3277	035383 60581
+87	Unihockeyclub Elster e.V.	Albrechtstraße 12		3289	3375	03491 660607	uhc-elster.de
+45				3446	1395
+53	Kegelbahn Gallin			3367	2582
+67	Panzerberg			3434	4973
+24	Praxis für Physiotherapie Hollwitz	Jessener Straße 19	Zahna-Elster	3517	2536	034922 669858	xn--physiotherapie-mhlanger-rpc.de	Mo, Mi 8:00–18:00; Di 8:00–16:00; Do 8:00–15:30; Fr 8:00–13:00; Sa, So, Feiertag zu
+67	Elbe			3631	1094
+39	Sportzentrum Elbhafen	Am Hafen 1	Lutherstadt Wittenberg	3636	1150
+33	Fitness Arena	Dessauer Straße 13	Wittenberg	3642	1161
+46				3637	1455
+50				3649	1489			Mo–So 10:00–20:00
+1	Zahnarztpraxis St. Rochau	Collegienstraße 59 B	Wittenberg	3647	1514		www.zahnarztpraxis-rochau.de	Mo–Fr 8:00–13:00
+67	Bunkerberg			3637	1547
+57	Ruder Club Wittenberrg e.V.			3633	1671
+57	Ruder-Club Wittenberg e.V. E. Tilch	Dresdener Straße 160	Wittenberg	3636	1672
+6	Augenarztpraxis Dr. Kirsten Hausdorf	Dresdener Straße 39	Wittenberg	3645	1845
+36				3721	356
+86	Nebendran			3731	359
+23	Gesundheitszentrum Medicum	Dessauer Straße 127	Wittenberg	3688	853
+78	Piesteritzer Hof	Karl-Liebknecht-Platz 19	Wittenberg	3692	935
+86	Jugendclub Fräulein Karla	Fritz-Heckert-Straße 2	Wittenberg	3670	961			Mo–Fr 11:00–18:00
+72	Zweigbibliothek Piesteritz	Fritz-Heckert-Straße 2	Wittenberg	3668	962		stadtbibliothek-wittenberg.bibliotheca-open.de/Kontakt/Zweigbibliotheken	Mi 14:00–18:00; Fr 10:00–14:00
+24	therapiePunkt		Wittenberg	3692	969
+40	Schwimmhalle Piesteritz	Parkstraße 40	Wittenberg	3733	983
+3	Enawgaw Mengistae			3673	1006		www.frauenaerzte.de/enawgawmengistae
+23	Ärztehaus Wittenberg West	An der Christuskirche 9	Wittenberg	3686	1090
+15,16	Klinik Bosse Wittenberg	Hans-Lufft-Straße 5	Wittenberg	3702	1315	03491 4760	http://www.alexianer-sachsen-anhalt.de/unsere_angebote/klinik_bosse_wittenberg/
+35	Shu-Ha-Ri Sportzentrum	Puschkinstraße 25	Lutherstadt Wittenberg	3733	1332	03491 4546787	www.shu-ha-ri.de
+24	Physiotherapie Kroner			3698	1355
+67	Schlosskirche Wittenberg			3665	1377
+0	Hausarztpraxis Dr. med. Jana Melms	Berliner Straße 8	Wittenberg	3701	1391
+64	Aquarium im Tierpark	Juristenstraße	Wittenberg	3693	1408			Mo–So, Feiertag 9:30–18:00
+64	Tierpark und Elbe-Elster-Aquarium			3692	1409			Mo–So, Feiertag 9:30–18:00
+72	Stadtbibliothek Wittenberg	Schlossstraße 7	Lutherstadt Wittenberg	3662	1412	03491 402160	stadtbibliothek-wittenberg.bibliotheca-open.de	Mo 10:00–14:00; Di–Fr 10:00–18:00; Sa 10:00–13:00; Feiertag zu; 2. und 4. Sa im Monat zu
+66	Haus der Alltagsgeschichte	Schlossstraße 6	Wittenberg	3663	1415	03491 409004	http://www.pflug-ev.de	Mo–Di zu; Mi–So, Feiertag 11:15–17:00
+66	futurea Science Center	Markt 25	Wittenberg	3664	1427	03491 43270 0	www.futurea.de	Apr–Okt: Mo–Sa 10:00–17:00; Nov–März: Di–Sa 10:00–17:00; 24.–26. Dez zu; 31. Dez–1. Jan zu
+79	Clack Theater Wittenberg	Markt 1	Wittenberg	3661	1428		www.clack-theater.de
+66	Städtische Sammlungen Museum im Zeughaus	Juristenstraße 16 A	Wittenberg	3678	1429			Di–So 10:00–18:00
+66	ehem. Franziskanerkloster			3686	1433
+66	Christliche Kunst			3667	1437
+67	Schwanenteich			3686	1464
+23	Dipl.Med. Sylke Kunath-Pieper			3653	1473
+11	Kardiologische Gemeinschaftspraxis Dres. med. Gerhard Hoh & Angelika Tamm	Collegienstraße 76	Lutherstadt Wittenberg	3655	1474
+1	Zahnarzt			3652	1476
+24,12,15,17	Zentrum für Neurologie & Pneumologie	Collegienstraße 73	Lutherstadt Wittenberg	3654	1482			Mi–Do 9:00–16:00; 2. Fr im Monat 9:00–12:00
+46				3677	1482
+86	Jugendfreizeiteinrichtung "Pferdestall"	Mauerstraße 24	Wittenberg	3680	1482
+23	Ärztehaus Am Schwanenteich	Lutherstraße 53	Wittenberg	3691	1483
+44				3679	1484
+45				3672	1497
+72	Kreismedienzentrum Wittenberg			3708	1508
+86	Bildungszentrum Lindenfeld	Falkstraße 83	Wittenberg	3709	1511
+79	Phönix-Theater	Wichernstraße 11a	Wittenberg	3722	1516	03491 420702	www.theater-wittenberg.de
+4	Gemeinschaftliche Kinderarztpraxis Dr. med. Dejan List + Dr. med. Luise Poser			3750	1518
+0	Ralf Theunert, Allgemeinmediziner			3750	1521
+80	Central-Theater			3700	1534	03491 402221	http://centralkino-wittenberg.de
+1	Zahnarztpraxis S. Crepon	Wichernstraße 30	Wittenberg	3724	1549
+1	Zahnarztpraxis Crepon	Wichernstraße 30	Wittenberg	3723	1550	03491 410102
+22	Ev. Krankenhaus Paul Gerhardt Stift	Paul-Gerhardt-Straße 42-45	Wittenberg	3703	1559	03491 500	www.pgdiakonie.de/evangelisches-krankenhaus-paul-gerhardt-stift/
+23	MVZ KfH-Gesundheitszentrum Lutherstadt Wittenberg	Bahnstraße 11-12	Wittenberg	3676	1562
+86	Jugendklub Techna	Rooseveltstraße 15	Wittenberg	3741	1580
+39	Radsport & Skaterverein Wittenberg e.V.	Kreuzstraße 20	Wittenberg	3730	1601
+87	Gartensparte "An der Specke"			3739	1719
+65	Naturlehrpfad Glücksburger Heide			3719	4964
+67	Apollensberg			3822	374
+46				3812	925
+40	Schwimmbad Freibad Piesteritz			3807	930
+40	Sport- und Freizeitbad Piesteritz	Möllensdorfer Straße 13c	Wittenberg	3807	931	03491 669988
+14,10	Mengistae Katrin Dipl.-Med. Internistin, Diabetologin			3770	992
+39	Lucas-Cranach-Gymnasium Turnhalle Volkspark	Rothemarkstraße 140	Wittenberg	3782	992
+38,42	Tennis-Club Wittenberg e.V.	Möllensdorfer Straße 16	Wittenberg	3767	998
+64	Alaris Schmetterlingspark Wittenberg GmbH	Rothemarkstraße 131	Wittenberg	3773	1036
+64	Natur- und Erlebniszentrum Stadtwald	Reinsdorfer Weg 46	Luthertadt Wittenberg	3831	1160		stadtwald-wittenberg.de
+19	Praxis für Allgemeinchirurgie Franziska Bierwirth			3793	1360
+23	Gesundheitszentrum	Sternstraße 28	Wittenberg	3752	1527
+11	Dipl.-Med. Andreas Gänsicke	Sternstraße 28	Wittenberg	3751	1528			Mo, Do 8:00–14:00, 15:00–18:00; Di, Mi, Fr 8:00–14:00
+0,10	Internistische Hausarztpraxis			3788	1649
+66	Amtshaus			3827	4034
+46				3918	1020
+24	Ulrike Brohs	Berliner Chaussee 8 D	Wittenberg	3862	1593
+39	Sporthalle Abtsdorf			3877	2253
+1	Zahnarztpraxis Dr. Arendt			3898	2303			Di–Fr 8:00–11:30, Mi 13:00–18:00
+56	Pferdesportübungsanlage			3917	3880
+46				3990	1103
+40	Strandbad			3988	1109
+45				4044	1127
+67	Bismarckturm Coswig			4099	171
+72	Stadtbibliothek Zahna	Burgstraße 8	Zahna-Elster	4106	2884
+66	Bauernmuseum Zahna	Jüterboger Straße 37	Zahna-Elster	4133	3001	034924 21610	http://bauernmuseum-zahna.de	Mo–Fr 10:00–15:00
+40	Freibad Schwimm- und Erlebnisbad Zahna	Am Schwimmbad 4	Zahna-Elster	4241	2737
+24	Physiotherapie Danneberg-Prange	Bahnhofstraße 2	Zahna-Elster	4165	2854	034924 21384	http://physiotherapie-danneberg.de
+38,41,43,46	VfB Zahna 1921	Am Sportplatz 3 - 4	Zahna-Elster	4153	2985		http://www.vfb-zahna.de
+86	Bürgerhaus			4386	2576
+38,60	Schützengilde Flämingrand e. V. Rahnsdorf			4398	2803
+78	Kulturscheune Seehausen			4518	4134
+40,46	Schwimmbad Cobbelsdorf	Cobbelsdorfer Hauptstraße 25 a	Coswig (Anhalt)	4618	293	034923 20441	www.coswigonline.de/de/freibaeder/organisationseinheit/48/schwimmbad_cobbelsdorf.html	15. Mai–15. Sep: Mo–So, Feiertag 13:00–19:00 in den Sommerferien gelten besondere Zeiten
+39	Sporthalle Cobbelsdorf	Straße der Jugend 4	Coswig (Anhalt)	4616	311	034923 20201	www.coswigonline.de/de/organisationseinheit/organisationseinheit/63/schulturnhalle_cobbelsdorf.html
+1				4615	318	034923 20217
+23	Dr. Thor, Dr. Maslak-Lehmann, Dr. Zielke	Blönsdorf 7 B	Niedergörsdorf	4587	3814	033743 50225	www.hausarztpraxis-jueterbog.de/home/
+1	Kühne & Dr. Beckmann	Blönsdorf 8	Niedergörsdorf	4588	3823	033743 50208
+67	Rastplatz mit Aussicht			4718	1425
+24	Physiotherapie Patricia Maurer	Dorfstraße 14f	Niedergörsdorf	4767	4805	033741 80801
+1	Jakob Vos	Dorfstraße 26	Niedergörsdorf	4797	4855
+63	Fliegermeisterei Altes Lager	Mühlenweg 11		4880	4865
+38,63	Drachenflieger-Club Berlin			4985	4748		dcb.org
+62	GO102 – Die Kartbahn	Flugplatzweg 6	Niedergörsdorf	4986	4950	033741 72065	go102.de	Apr–Nov: Di–Sa 10:00–20:00; Apr–Nov: So 10:00–18:00

@@ -1,0 +1,213 @@
+40,68	Strand am Flachsberg			12	1657			Immer offen
+68	Strand			67	1850
+0	Hausarztpraxis Fr. A.-K. Barons			117	2168	033838 40228	www.gzb-brandenburg.de	Mo, Di, Mi, Fr 8:00–12:00; Do 14:00–18:00
+55	Potsdamer Golfclub e.V.			56	3196		www.potsdamer-golfclub.de
+67	Riewendsee-Blick			172	1988
+67	Beetzsee-Blick			168	2000
+57	GM - Kanuvermietung & Bootsservice	Etziner Dorfstraße 1	Ketzin/Havel	173	3541		www.kanuvermietung-milow.de	Mo–So 8:00–20:00
+52				156	4392
+45				210	4828
+67	Eichberg			172	4940
+46				252	2071
+68	Strand			344	2127
+68	Strand			261	2168
+23	Ambulatorium	Lindenallee 2	Nauen	322	2565
+66	Dorfmuseum	Heerstraße 6	Ketzin/Havel	278	3197		http://www.museumtremmen.de
+56	Reit-und Pensionsstall zu den Stellbergen	Knoblaucher Weg 8g	Wustermark	350	4230
+52				341	4323
+65	Karls Erlebnis-Dorf Elstal	Zur Döberitzer Heide 1	Wustermark	323	4965	033234 243030	karls.de/elstal/	8:00–19:00
+64	Streichelgehege			324	4970
+80	Erdbeer-Bus mit Kino			327	4971
+68	Strand			369	2191
+67	Aussichtspunkt Burgwall			417	2217
+41	Sportplatz			365	2518
+87	Historia Elstal e. V.			430	4860		www.historia-elstal.de
+39	Sporthalle	Rudi-Nowack-Straße 1	Wustermark	427	4915
+41	ESV Lokomotive Elstal e. V.	Ernst-Walter-Weg 39A	Wustermark	406	4932
+0	Hausarztpraxis Elstal Dr. med. Andreas Krukenberg			392	4974	033234 60237		Mo 7:30–12:00, 16:00–18:00; Di 7:30–12:00; Mi 8:30–12:00; Do 7:30–12:00, 16:00–18:00; Fr 8:30–12:00
+1	Klaus & Hahn	Rosa-Luxemburg-Allee 30	Wustermark	393	4974	03323 460457		Mo 8:00–13:00; Di 13:00–18:00; Mi 8:00–13:00; Do 13:00–18:00; Fr 8:00–13:00
+45				486	4418
+23	Berufsausübungsgemeinschaft	Mühlenweg 6	Wustermark	464	4437			Mo–Mi, Fr 8:00–13:00; Do 14:00–19:00
+1		Mühlenweg 5A	Wustermark	465	4442			Mo 8:00–12:30, 14:00–18:00; Di 11:00–18:00; Mi 8:00–12:30; Do 8:00–12:30, 14:00–18:00; Fr 8:00–12:30
+86	Wusterwerk e.V.	Friedrich-Rumpf-Straße 16	Wustermark	481	4474
+50				464	4900
+44				613	582
+36	Trimm-Dich-Pfad			581	592
+46				606	592
+79	Freilichtbühne Garlitz			657	556		www.garlitz.de/texte/seite.php?id=457120	Immer offen
+67	Trappen-Beobachtungsturm			695	729
+44				725	4607
+67	Trappen-Beobachtungsturm			795	762
+86	Treff 46			799	2328
+0	Medizinisches Dienstleistungszentrum	Behnitzer Dorfstraße 46	Nauen	800	2329	033239 20842	www.havelland-kliniken.de/Medizinisches-Dienstleistungszentrum-Havelland/arztpraxen-gross-behnitz.html	Mo, Do 8:00–11:30, 15:00–18:00; Di 8:00–11:30; Fr 8:00–11:00
+44				772	4818
+24	Physiotherapie Thurm	Forstweg 35	Brieselang	833	4928	033232 223434
+33	Sporttherapie Thurm GbR	Forstweg 35	Brieselang	833	4929	033232 149645	www.sporttherapie-thurm.de	Mo–So 5:00–24:00
+86	Jugendclub "Millennium" Brieselang	Wustermarker Allee 5	Brieselang	803	4976	033232 41199	www.freidenkerbund-havelland.de	Di–Sa 14:00–21:00
+72	Bibliothek Brieselang	Forstweg 9	Brieselang	808	4988	033232 33895	www.bibliothek-brieselang.de/index.php/gemeindebibliothek
+56	Pferdehof Pardemann			864	4232		www.pferdehof-pardemann.de
+86	Jugendklub "Big Family" Bredow	Oranienburger Straße 16	Brieselang	905	4300		www.freidenkerbund-havelland.de	Mo–Fr 15:00–19:00
+44				895	4768
+44		Thomas-Müntzer-Straße 31	Brieselang	916	4884
+44				885	4971
+39	Turnhalle			887	4987
+63	Modellflugplatz			981	2895		www.mfcnauen.de
+6	Praxis für Augenheilkunde Harald Wolff			1001	3727	03321 7487440	www.evb-gesundheit.de/mvzevb/augenheilkunde-nauen	Mo, Do 8:00–12:00, 13:00–17:30; Mi 8:00–12:00, 13:00–17:00; Fr 8:00–14:00
+72	Stadtbibliothek Nauen			1045	3733			Mo, Di 13:00–18:00; Do 11:00–18:00; Fr 10:00–16:00
+1	Sibylle Goth			1025	3746	03321 747901		Mo, Mi 8:00–14:00; Di, Do 8:00–12:00, 15:00–19:00
+22	Havellandklinik			998	3749	03321 421000	www.havelland-kliniken.de
+86	Jugendklub Nauen	Karl-Thon-Straße 42	Nauen	1026	3836
+40	Stadtbad Nauen	Karl-Thon-Straße 20	Nauen	1035	3866	03321 455067	http://www.stadtbad-nauen.de
+46				999	3874
+46				1041	3879
+45				993	3879
+50				976	3894
+44				969	4820
+45				1093	3665
+44				1092	3671
+87	Vereinslokal			1103	3675
+36				1081	3716
+45				1077	3718			Immer offen
+79	Freilichtbühne Nauen			1097	3719
+24	Panta Rhei			1081	3755			Mo–Do 8:00–19:00; Fr 8:00–14:00
+31	Milena Massage			1078	3786	03321 4291693	milena-massage-berlin.de	Mo–Fr 10:00–21:00; Sa, So 12:00–21:00
+33	Gym4us			1050	3788	03321 4319468	http://gym4us.de	Immer offen
+78	Kulturzentrum Haus Gartenstraße			1056	3796
+1	MVZ Zahnärzte Nauen	Dammstraße 11	Nauen	1097	3810			Mo–Do 8:00–20:00, Fr 8:00–16:00
+33	Clever fit	Dammstraße 27	Nauen	1119	3822	03321 7473500	www.clever-fit.com	Mo–Fr 6:00–23:00; Sa, So 9:00–20:00
+2	Kieferorthopädie Dr.med. Andreas Schlimpert			1121	3833	03321 453743		Mo 14:00–19:00; Di, Do 9:00–14:00; Mi 13:00–18:00
+6	Dr.med. Annemarie Schlimpert			1120	3833	03321 454156		Mo, Mi 9:00–12:00; Di, Do 9:00–12:00, 15:00–18:00
+45				1082	3849
+24,30	Heilpraktiker in der Lieper Mühle	Krieler Weg 1		1227	944	01749321359
+66	Schloss Ribbeck	Theodor-Fontane-Straße 10	Nauen	1257	2529		www.schlossribbeck.de	Mi–So 11:00–16:00
+65	Kinderbauernhof Marienhof	Marienhof 1	Nauen	1435	2522	033237 88891	www.marienhof-ribbeck.de	Mo–So, Feiertag 11:00–18:00
+39	Großer Ring			1495	4822
+65	MAFZ Erlebnispark Paaren			1500	4830
+79	Naturbühne			1505	4832
+45				1727	2126
+46				1728	2128
+44				1760	4684
+55	Golfplatz Kallin			1962	4723	033230 8940	golf-kallin.de	Di–So 9:00–17:00
+64	Zirkus Renz Winterquartier			2238	827
+44				2186	3548
+46				2345	842
+45				2340	842
+38,60	Schützenverein – Drei Eichen – Flatow 1993 e.V.	Staffelder Straße	Flatow	2331	4674		sv-flatow.de
+86	Bürgerzentrum	Wolfslaker Weg 2	Kremmen	2277	4910
+56	Landgestüt Schloß Staffelde			2288	4917
+86	AWO Hütte	Thiemannstraße 1a		2379	808		awo-friesack.de
+41	Sportplatz			2622	3645
+67	Aussichtskanzel			2581	3757		http://www.kraniche-linum.de/kranichbeobachtung-wo-und-wie/
+67	Aussichtsturm			2655	3774
+67	Aussichtsturm			2703	3819
+67	Aussichtsturm			2710	3863
+56	Pferdepension Duif - Wanderreitstation	Hauptstraße 6	Dreetz	2792	167	033970512225	www.pferdepension-duif.de
+67	Sternenpark Himmelskompass - Beobachtungsplatz 1			2867	1093
+66	Heimatmuseum	Rhinstraße 15	Fehrbellin	3150	2648		http://www.verwaltung.gemeinde-fehrbellin.de/ris/htmlself/heimatmuseum.htm	Do 16:00–18:00; Feiertag zu
+66	Herrenhaus Wall	Dorfstraße 47	Fehrbellin	3188	4601			Besichtigung nach Vereinbarung
+55	Golf in Wall	Am Königsgraben 1	Fehrbellin	3284	4635		www.golfinwall.de
+44	Sport- und Spielplatz			3351	1233
+45				3442	1699
+66	Dorf- und Torfmuseum			3410	2202
+56	Lindenhof			3531	1015
+56	ConsultingUP			3510	3591
+66	Brandenburg-Preußen-Museum	Eichenallee 7a	Fehrbellin	3479	3636	033925 70798	www.brandenburg-preussen-museum.de	Apr–Okt Di–So 10:00–18:00; Nov–März Di–So 10:00–16:00
+66	Heimatstube	Hohes Ende 20a	Fehrbellin	3496	3641
+57	Alte Fischerhütte	Zur Zugbrücke 7	Fehrbellin	3475	3886	033 925 70604	fischerhuette-altfriesack.de/de/bootsverleih/
+57	KanuCamp	Triftweg 3	Fehrbellin	3458	3890	033 925 90163	www.altfriesack.de/kanu.html	8:00–12:00, 13:00–18:00
+68	Badestelle			3917	3084
+68	Badestelle Gnewikow			3861	3308
+46				3863	3314
+46				3879	3351
+45				3880	3354
+30	Thera Medi - Therapie- und Bildungszentrum Neuruppin			3872	3716	03391 512511 0
+23	Haus G			4049	2970
+44				4025	4692
+0	Eveline Meinecke			3986	4698
+80	Dorfkino Lögow			4099	914		dorfkinoloegow.de
+39	TuS Dabergotz			4052	2217
+45				4147	2918
+23	Ärztehaus			4134	2931
+39	Sportplatz			4150	2956
+46				4146	2958
+22	ukrb Universitätsklinikum Ruppin-Brandenburg	Fehrbelliner Straße 38	Neuruppin	4066	2972	03391 39 0	www.ukrb.de
+53	Kegelhalle			4055	2984
+50	Skatepark			4086	3004
+45				4111	3039
+46				4101	3041
+38	Herzberger SV			4061	4589
+53	Hotspot Bowling			4183	2864
+80	UNION Filmtheater Neuruppin			4187	2865
+33	INJOY	Heinrich-Rau-Straße 34	Neuruppin	4187	2868		www.injoy-neuruppin.de	Mo–Fr 9:00–21:00; Sa–So 10:00–16:00
+46				4234	2960
+39	Sportplatz			4234	2962
+49	Kletterzentrum			4241	2963		www.dav-neuruppin.de/kletterzentrum/unsere-anlage.html	Mo 18:00–19:00, Di 17:30–19:30, Mi 17:00–18:00, Do 17:00–19:00, Fr 16:00–18:00
+0	Sandra Rose	Junckerstraße 10 a	Neuruppin	4188	2969
+23	Ärztehaus	Junckerstraße 10 a	Neuruppin	4187	2970
+1	Linda Stielow			4247	3000	03391 2464		Mo, Do 9:00–12:30, 13:00–18:00; Di, Mi 8:00–14:00; Fr–So, Feiertag zu
+78	Jugend Freizeit Zentrum			4175	3013
+6	Augenarztpraxis Kasper			4214	3013	03391 504222		Di–Mi, Fr 8:00–12:00; Mo 8:00–11:00, 14:00–17:00; Do 8:00–11:00, 15:00–18:00
+1	Richter Matthias Dr. Zahnarztpraxis Ärztehaus "Alte Druckerei"	Fontaneplatz 3c	Neuruppin	4210	3020			Mo 8:00–12:00, 14:00–18:00; Di 13:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–14:00
+75	Beatments Company	Feldmannstraße 22	Neuruppin	4189	3022	0162 4322579	beatments.de
+1	Zahnarzt Matthias Knappe			4236	3035
+19	Dr. med. Frank Wanjura	Trenckmannstraße 15	Neuruppin	4169	3036		www.chirurgie-wanjura.de
+34	Karma 77	Karl-Marx-Straße 77	Neuruppin	4237	3042		http://www.yogaashtanga.de/karma-77-raum-fuer-yoga-und-mehr/
+39	Sportcenter Neuruppin	Trenckmannstraße 14	Neuruppin	4159	3052	03391 822030	www.sportcenter-neuruppin.de
+45				4245	3053
+33	Fitnessclub			4157	3055
+40	Erlebnisbad			4154	3056			Mo–Fr 14:00–18:00; Di zu; Sa, So, Feiertag 9:00–21:00
+72	City library	Am Alten Gymnasium 1-3	Neuruppin	4246	3057	03391 355 5206	www.altes-gymnasium-neuruppin.de/seite/112475/stadtbibliothek.html	Mo, Fr 12:00–16:00; Di, Do 10:00–18:00; Feiertag, Mi, So zu; Sa 9:00–13:00
+40	Sportbad			4153	3057			Mo–Fr 18:00–21:00; Di 6:30–8:00, 18:00–22:00; Mi 6:30–8:00, 18:00–21:00
+73	Kreismusikschule Neuruppin	Am Alten Gymnasium 1-3	Neuruppin	4247	3060
+46				4173	3069
+45				4170	3070
+57,38	Regatta-Segler Neuruppin e. V.	Regattastraße 17	Neuruppin	4199	3084		r-s-n.org
+57	Kayakomat Neuruppin			4181	3088			Immer offen
+38,57	Kanuverein Neuruppin e. V.	Regattastraße 15	Neuruppin	4189	3088
+36				4168	3090
+78	Siechenhauskapelle	Siechenstraße	Neuruppin	4237	3108		www.siechenhauskapelle-neuruppin.de
+40	Fontane Therme	An der Seepromenade 21	Neuruppin	4241	3149	03391 40 350	www.resort-mark-brandenburg.de/fontane-therme/	Mo–So 12:00–22:00
+68	Lindenallee			4179	3231
+44				4239	3640
+46				4296	2431
+86	JugendWohnProjekt "MittenDrin"	Emil-Wendland-Platz 1	Neuruppin	4301	2988
+66	Museum Neuruppin	August-Bebel-Straße 14-15	Neuruppin	4252	3026	03391 3555100	http://www.museum-neuruppin.de	Do–Di 10:00–17:00
+33	Clever fit	August-Bebel-Straße 47	Neuruppin	4252	3038	03391 4051456		Mo–Fr 6:00–23:00; Sa, So 9:00–21:00
+78	Kulturkirche	Schinkelplatz 1	Neuruppin	4264	3084	03391 355 53 00	www.kulturkirche-neuruppin.de
+1	Dr. Ina Lenz	Karl-Marx-Straße 6	Neuruppin	4285	3099		www.dr-inalenz.de
+38,53	Bohle-Bowling-Club 91 Neuruppin e.V.	Karl-Marx-Straße 102	Neuruppin	4286	3108
+78	Kulturhaus	Karl-Marx-Straße 103	Neuruppin	4290	3115		www.kulturhaus-neuruppin.de/seite/103710/anfahrt.html
+39	Aktivhaus Neuruppin	Gartenstraße 7	Neuruppin	4320	3160	03391 358565
+24	Bewegungsexperten Neuruppin	Gartenstraße 7	Neuruppin	4321	3160	03391 5102078	bewegungsexperten-neuruppin.de
+38	Polizeisportverein Neuruppin e.V.	Rutscherweg 1	Neuruppin	4279	3171
+46				4273	3306
+42	Neuruppiner Tennisclub "Grün-Weiß"			4268	3308
+46				4422	1689
+1	Dr. Böckler			4399	3105	03391 357233	www.zahnaerzte-boeckler.de/kontakt/	Mo–Do 8:00–20:00; Fr 8:00–15:00
+87	MSV Neuruppin			4448	3154
+40	Seebadeanstalt "Jahnbad" Neuruppin	Jahnstraße 10	Neuruppin	4361	3247		www.seebadeanstalt-neuruppin.de	Di–Fr 13:00–18:00, Sa–So 9:00–18:00
+36				4383	3251
+68	Badestelle Stadtpark am Weinberg			4418	3287
+38,57	Alt Ruppiner Ruderclub von 1928 e.V.	Auf der Halbinsel 2	Neuruppin	4440	3404		arc1928.de
+24	Physiotherapie Doreen Schellenberg	Wuthenower Straße 2	Alt Ruppin	4449	3499		www.physiotherapie-schellenberg.de
+44				4472	3216
+39	Sporthalle OSZ			4473	3225
+40,68	Badestelle			4473	3364
+57	Rhinpaddel			4507	3420		www.rhinpaddel.de/verleihstation-alt-ruppin.html
+40,68	Seebad Alt Ruppin			4451	3424
+66	Waldzentrale Alt Ruppin	Friedrich-Engels-Straße 33a	Alt Ruppin	4471	3444
+24,25	Physiotherapie & Osteopathie Chris Pöthke	Breite Straße 13	Neuruppin	4491	3478	03391 771487	physiotherapie-poethke.de
+0	Dr.med. Susanne Wiegank	Breite Straße 53	Neuruppin	4494	3481
+46				4528	3527
+45,46				4664	4584
+22	salus klinik Lindow	Straße nach Gühlen 10	Lindow (Mark)	4671	4599	033933880	www.salus-kliniken.de/lindow/
+57	Lindower Regattasegler e.V.	Arthur-Fleury-Straße 51	Lindow (Mark)	4698	4655
+86	Bürgerhaus "Alte Schule" Lindow	Mittelstraße 33	Lindow (Mark)	4692	4849
+86	Quartiersbüro Lindow	Straße des Friedens 23	Lindow	4711	4882			Mo, Mi, Fr 10:00–13:00; Di, Do 15:00–18:00; Sa, So zu
+64	Vogelpark Lindow	Straße des Friedens 20	Lindow (Mark)	4703	4889	033933 702 97
+56	Reiterhof Stapel			4795	4959		ponyhofstapellindow.hpage.com
+84	Anglerverein Katerbow 91 e.V.			4888	1600
+22	Ruppiner Kliniken			4929	4576
+79	Temnitzkirche			4984	1397
+79	Theatersommer			4980	1400
+57	BergerTours	Rheinshagener Weg 0	Neuruppin	4962	3955	033931 2042	www.bergertours.de

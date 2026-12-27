@@ -1,0 +1,40 @@
+23	Dr. Hendrikus Mulder	Lägen Esch 2	Itterbeck	6	3058
+23	Jon Mulder	Lägen Esch 2	Itterbeck	6	3059
+33	TIME/OUT Uelsen			0	3632
+33,34	TIME/OUT! Fitness-Studio	Eisenstraße 10	Uelsen	1	3633	05942 988555	www.timeoutfitness.de	Mo 8:00–22:00, Di–Do 8:00–22:00, Fr 8:00–21:00, Sa–So 9:00–15:00
+67	Großer Grabhügel			30	4152
+33	Tatkraft Fitnessstudio	Mählersgrund 10	Neuenhaus	14	4649		www.tatkraft-fitness.de
+42	TC RW Neuenhaus	Papestraße 5	Neuenhaus	83	4749
+40	Badesee - Wilsumer Berge			170	3704
+45				175	3725
+54	Adventure Mini Golf			163	3735
+23	Dr. med. Jürgen Leschnik	Mühlenstraße 13	Neuenhaus	162	4963
+44				264	2263
+52				393	1973
+39	SV Esche e.V. 1976			377	4676
+23	Arztpraxis	Wilsumer Straße 3 e	Hoogstede	802	4447	05944 243
+1	Zahnarztpraxis Hoogstede Vechtetal Dr.Elisabeth Robbert	Wilsumer Straße 3c	Hoogstede	806	4451	05944 471
+38,86	Vereinsheim "Treffpunkt" SV Hoogstede	Bathorner Diek 10	Hoogstede	799	4509
+42	Tennisclub Blau-Weiß Emlichheim			1024	3282
+56	Reit- und Fahrverein Emlichheim			1028	3335
+73	Musikschule Niedergrafschaft	Kirchstraße 12	Emlichheim	1048	3526
+46	Vechtetalhalle			1029	3532
+39	Herbert-Taube-Halle	Lägen Diek 10	Emlichheim	1031	3535
+1	van der Veen	Moalenkamp 4	Emlichheim	1089	3422
+87	DRK-Ortsverein Emlichheim			1064	3425
+52				1061	3488
+72	Samtgemeindebücherei			1065	3489
+23	Dr. med Rudolf Mittelstädt	Dorfstraße 12a	Emlichheim	1068	3494
+1	Dr. Proll	Mühlenstraße 12	Emlichheim	1111	3537		www.praxis-proll.de
+33	Fitindustry Fitness	Wilsumer Straße 5	Emlichheim	1058	3546
+24,25	Therapiezentrum Sünnenberg	Sünnenberg 14	Emlichheim	1064	3558
+23	Drs. Schüürmann & Dr. kl. Balderhaar	Sünnenberg 10	Emlichheim	1059	3564
+75	ADTV Tanzschule Berends	Ringer Straße 53	Emlichheim	1084	3643
+51,50	Pumptrack Emlichheim			1167	3436
+40	Hallenbad Emlichheim	Berliner Straße 54	Emlichheim	1160	3441
+38,41	S.C. Union			1173	3449		http://www.scu-emlichheim.de
+0	Gemeinschaftspraxis Am Park			1152	3486			Mo–Di 7:30–12:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–13:00, 14:00–18:30; Fr 7:30–12:00; Feiertag zu
+60	Schützenverein Emlichhem	Emslandstraße 55	Emlichheim	1181	3575
+62,50	Skate- und Kartbahn			1183	3580
+33	Kraftvoll	Bertha-Benz-Straße 1	Emlichheim	1172	3737
+41,42,52	Sportpark Grenzland			1265	2784		www.sv-grenzland.de

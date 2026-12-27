@@ -1,0 +1,638 @@
+86	Kultursaal			37	2337
+22	Christliches Klinikum Halle (Saale) - Standort Dölau	Röntgenstraße 1	Halle (Saale)	31	3775
+41,53	SV Blau-Weiss Dölau e.V.			16	3869		www.sv-doelau.de
+67	Kolkturm			18	4105			Immer offen
+0	Dipl. med. Undine Siebert	Brandbergweg 9	Halle (Saale)	23	4312			Behandlung nach Terminvereinbarung
+1	Dr. Buchmann	Ernst-Grube-Straße 28	Halle (Saale)	3	4367	0345 550 68 90	www.drbuchmann.de
+24	Physio Sydow	Ernst-Grube-Straße 28	Halle (Saale)	2	4368	0345 688 769 40	http://www.physio-sydow.de
+22	Universitätsklinikum Halle (Saale)	Ernst-Grube-Straße 40	Halle (Saale)	18	4368	0345 5570	http://www.medizin.uni-halle.de/index.php?id=398
+28	Dr. Detlef Selle	Ernst-Grube-Straße 26	Halle (Saale)	3	4372	0345 5221566	www.jameda.de/halle/psychotherapeuten-psychologen/dr-detlef-selle/uebersicht/81027373_1/
+72	Zweigbibliothek Universitätsklinikum			9	4380
+34,33	Satya Yoga Halle	Ernst-Grube-Straße 23	Halle (Saale)	3	4382	01724250079	satya-yoga-halle.de
+24	Sport-Physiotherapie Halle			5	4402	034568303320	www.spph.de	Mo–Do 8:00–19:00; Fr 8:00–16:30
+35	Boxhalle			39	4411
+57	Wassertouristik Saaletal			36	4516	0170 2345100	www.halle-bootsverleih.de
+28	Petra Homok			8	4540			Termine nach telefonischer Vereinbarung (0345)51748872
+67	Torturm			34	4541
+28	Annett Götter	Burgstraße 5	Halle (Saale)	12	4549	03455169137
+24	Dörte Schnurpfeil	Burgstraße 3	Halle (Saale)	16	4550	03455226949		Mo–Do 8:00–18:30; Fr 8:00–13:00
+23	Arztpraxis Dr. M. Hein			9	4559			Mo–Fr 7:00–11:30, Mo 15:00–18:00, Do 15:00–18:00
+28	Weihrauch u. Otto	Große Brunnenstraße 4	Halle (Saale)	6	4566
+24	Praxis für Physiotherapie Juliane Ehrhardt	Große Brunnenstraße 62	Halle (Saale)	1	4575	0345 5220297	http://www.praxis-ehrhardt.de	Mo–Do 7:00–20:00; Fr 7:00–16:00
+36				35	4587
+67	Giebichensteinblick			23	4596
+45				6	4597
+87	Landesverband Sachsen-Anhalt der Interessenvereinigung Jugendweihe e.V.	Wittekindstraße 9	Halle (Saale)	41	4607		www.jugendweihe.info/halle
+24	Praxis für Physiotherapie	Richard-Wagner-Straße 33	Halle (Saale)	21	4613	0345232422		Mo, Mi 12:30–19:00; Di 8:00–19:00; Do 8:00–18:00; Fr 10:00–16:30; Sa–So zu
+1	Kerstin Fischer	Friedenstraße 6	Halle (Saale)	28	4626	0345 5233031		Mo 8:00–12:00, 15:00–18:00; Di 13:00–18:00; Mi 10:00–12:00; Do 8:00–11:00; KW 01–53/2 Fr 10:00–12:00; Feiertag zu
+23	Heike Wöllenweber	Wittekindstraße 15	Halle (Saale)	37	4634	034568464568	www.kinderchirurgie-woellenweber.de
+30,16	Praxis für Frühförderung	Wittekindstraße 15	Halle (Saale)	37	4634	034567820646		Mo–Do 9:00–17:00; Fr 9:00–14:00
+24,25	Therapiezentrum Wittekind	Wittekindstraße 15	Halle (Saale)	37	4635	0345 17 10 01 0	www.physio-rikirsch.dga-medien.com	Mo–Do 8:00–18:00; Fr 8:00–12:00
+78	Malschule Bolldorf	Große Brunnenstraße 19	Halle (Saale)	9	4642
+24,25	Praxis Auszeit	Kurallee 14	Halle (Saale)	45	4648	03455223605		Mo–Do 8:00–18:00; Fr 8:00–14:00
+23	Ärztehaus Kurallee			46	4649
+0,30	Dr. med. Pia-Lorette Kleine	Kurallee 14	Halle (Saale)	47	4649	03455221544		Mo 10:00–14:30, Di, Do, Fr 10:00–13:00, Mi 15:30–20:00, Fr 16:00–18:00
+8	Dr. med. Tarik Pescheck	Kurallee 14	Halle (Saale)	47	4649	03455223999		Mo, Mi 8:00–13:00, Di, Do 8:00–12:00, Di 13:00–18:00, Do 13:00–15:00
+15,16	Dr. med. Kathrin Traufeller	Kurallee 14	Halle (Saale)	47	4649	03455220101		Mo–Mi 8:00–13:00; Do 11:00–17:00
+1	Dr. med. dent. Ronny Heger	Reilstraße 31	Halle (Saale)	5	4662			Mo 8:00–16:00; Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–14:00
+28	Dipl.-Psych. Marlen Thome			20	4664			Termine nach Vereinbarung
+1	Dr. med. Kirsten Fuchs	Kurallee 1	Halle (Saale)	40	4666			Mo, Do 8:00–13:00; Di, Mi 10:00–18:00; Fr 8:00–12:00
+29	Med. Fußpflege	Fischer-von-Erlach-Straße 59	Halle (Saale)	26	4684	03455210177
+24	Flowmotion	Hegelstraße 74 a	Halle (Saale)	2	4688
+1	Zahnarztpraxis Reppel	Fischer-von-Erlach-Straße 29	Halle (Saale)	1	4693	03455323850	www.zahnarztreppel.de
+28	Dipl. Psych. A. Gesicki	Hegelstraße 9	Halle (Saale)	6	4697	03453881806		Nach Vereinbarung
+50				41	4762
+27	Logopädische Praxis	Dessauer Straße 5	Halle (Saale)	10	4845	034513511497
+10,14	Dr. med. Dagmar Jentzsch	Dessauer Straße 5	Halle (Saale)	10	4845	03455228040		Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00
+26	Ergotherapie Frohe Zukunft	Dessauer Straße 5	Halle (Saale)	9	4846	034513511497
+15,16	Dr. med. Kerstin Schlinsog	Dessauer Straße 5	Halle (Saale)	10	4846	0345523973		Mo–Fr 7:15–12:30, Mo, Di, Do 14:30–17:00
+0	Dr. med. Henriette Meinel	Dessauer Straße 5	Halle (Saale)	9	4846	03455227878		Mo–Mi 8:00–12:00; Do 15:00–18:00; Fr 8:00–12:00
+24	Praxis für Physiotherapie	Dessauer Straße 6	Halle (Saale)	10	4846	03455321080
+7	Dr. med. Susann Nettlau	Dessauer Straße 6	Halle (Saale)	10	4847	03455220293		Mo 8:00–15:00; Di 12:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+5	Dr. med. Marion Schobeß	Dessauer Straße 6	Halle (Saale)	10	4847	03455235040
+1	Zahnarzt Uwe und Tobias Brückner	Otto-von-Guericke-Straße 8	Halle (Saale)	29	4855	0345 5231934		Mo–Fr 8:00–12:00, Mo, Mi, Do 15:00–18:00
+23	Anästhesiepraxis Halle-Leipzig	Dessauer Straße 194	Halle (Saale)	17	4863			Termine nach Vereinbarung
+6	Augenzentrum "Frohe Zukunft"	Dessauer Straße 194	Halle (Saale)	17	4863	0345 4782550	http://www.augenzentrum-halle.de	Mo–Do 8:00–13:00, Mo 14:00–18:00, Fr 8:00–12:00
+46	Beachvolleyball			39	4923
+44				39	4926
+87	Heimatverein Wolferode	Gartenstraße 2	Lutherstadt Eisleben	113	103	03475 635374	http://heimatverein-wolferode.de
+38,41,53,44,46,48	Spiel- und Sportverein 1890 Wolferode	Wimmelburger Straße 19	Lutherstadt Eisleben	116	151		www.sportvereinwolferode.de
+66	Liboriushaus			82	793
+39	BuSG Aufbau Eisleben Spielstätte Strohhügel			65	842
+66	Landwirtschafts- und Heimatmuseum Zappendorf	Am Brunnen 12	Salzatal	119	2905	034609 23886	www.zappendorf.info/museum/	Apr–Okt Mi–Fr 15:00–18:00; Sa, So 10:00–17:00, Feiertag 10:00–17:00; Nov–März Mi–Fr 14:00–17:00; Sa, So 10:00–17:00, Feiertag 10:00–17:00
+58,40	Steinbruch Lieskau / Blaues Auge			64	3520
+30	Naturheilpraxis Aurelia L. Böhm MBA	Steinbruchweg 31	Salzatal	58	3562	0345 55 111 99	heilpraktiker-lieskau.de
+0	Hausarztpraxis Julia Kostyra	Ulmenstraße 2	Salzatal	54	3588
+24	Physiotherapie Dölau, M. Lamm			112	3789
+23	Gem.Praxis Dres. Elke Wolter u. Anke Winkler	Alfred-Oelßner-Straße 4	Halle (Saale)	93	3902			Mo–Fr 8:00–12:00, Di, Do 15:00–18:00
+37	Heidesauna	Kurt-Eichel-Straße 1	Halle (Saale)	97	3914	0345 5511552	heidesauna.de
+0	Praxis für Allgemeinmedizin	Heideweg 6b	Halle (Saale)	83	3933		www.hausarztpraxis-doelau.de
+67	Aussicht Teich			112	3999
+0	Dr. med. Ilona Weber Fachärztin für Allgemeinmedizin	Heidekrautweg 8	Halle (Saale)	146	4029	0345 5505231	xn--hausrztindrweberheidenord-oec.de	Mo 8:00–12:00; Di 14:00–18:00; Mi–Fr 8:00–12:00
+1	Dr. med. dent. Frank Severin	Heidekrautweg 8	Halle (Saale)	146	4031	03455505227	www.arzt-auskunft.de/arzt/zahnarzt/halle-an-der-saale/dr-frank-severin-1945901	Mo, Do 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+45				128	4043
+1	Zahnärzte im Waldstraßenviertel Praxis Dr. Gernhardt	Max-Sauerlandt-Ring 41	Halle (Saale)	137	4196			Mo 8:00–12:00, 13:00–18:00; Di 13:00–19:00; Mi, Do 8:00–13:00; Fr 8:00–12:00, 13:00–16:00
+67	Brandberge			93	4287
+48	Sporthalle Wurfzentrum Brandberge	Dölauer Straße 65	Halle (Saale)	66	4386
+48	Brandbergehalle	Kreuzvorwerk 30	Halle (Saale)	53	4397
+4	Ann-Kessy Thormann	Kröllwitzer Straße 35	Halle (Saale)	63	4464	0345 3880715	www.praxis-saalekind.de	Mo–Fr 8:00–12:00, Mo 13:00–17:00, Di 13:00–15:00, Do 13:00–16:00
+24	Physiotherapie Kröllwitz			63	4465	03455511499	www.physio-kadyck.de	Mo–Fr 7:00–19:00
+1	Praxis für Zahnerhaltung Dr. Ahrens			63	4471			Mo–Do 8:00–18:00; Fr 8:00–13:00
+0	Praxis für Allgemeinmedizin Markwart und Dlugosch			63	4472			Mo–Mi, Fr 8:00–12:00, Mo, Do 15:00–18:00
+23	Medikum Halle - Haus 4			67	4472		www.medikum-halle.de/ueber-uns/die-haeuser/medikum-4
+24	Therapiezentrum Kröllwitz	Kröllwitzer Straße 15	Halle (Saale)	63	4472	0345 23936226	www.xn--therapiezentrum-krllwitz-2oc.de	Mo–Do 7:00–20:00; Fr 7:00–17:00
+1	Praxis für Zahnheilkunde	Kröllwitzer Straße 40	Halle (Saale)	59	4474	03455504000	www.medikum-halle.de/zahnheilkunde.html	Mo, Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Di 14:00–18:00
+27,28	Praxis für Logopädie und psychologische Beratung	Kröllwitzer Straße 40	Halle (Saale)	58	4474		www.medikum-halle.de/logopaedie_psycholog_beratung.html
+3	Gemeinschaftspraxis Kettmann und Natusch	Kröllwitzer Straße 40	Halle (Saale)	59	4476	03455232015	www.medikum-halle.de/gynaekologie.html	Mo, Do 8:00–12:00, 14:00–18:00; Di, Mi 8:00–12:00, 14:00–17:00; Fr 7:00–12:00
+39	TSG Kröllwitz e.V.			109	4493
+67	Ochsenberg			105	4509
+24,15	Neurophysiotherapie Kröllwitzer Brücke	Kröllwitzer Straße 3	Halle (Saale)	56	4510	0345 5169853	neurophysio-halle.de
+23	Medikum Halle - Haus 3		Halle (Saale)	56	4511		www.medikum-halle.de/ueber-uns/die-haeuser/medikum-3
+17	Dr. med. Michael Steinacker	An der Petruskirche 16d	Halle (Saale)	58	4511
+40	Nordbad			102	4573
+46				106	4577
+44				108	4580
+24	Peter Wiedenhöft	Trothaer Straße 72	Halle (Saale)	140	4586
+48	SPORTPART	Emil-Eichhorn-Straße 6 a	Halle (Saale)	56	4588
+67	Eichendorff-Bank			71	4593
+80	Luchs	Seebener Straße 172	Halle (Saale)	60	4609	0345 5238631	www.luchskino.de
+67	Aussichtsturm Reilsberg			53	4622			So, Mo 9:00–15:30; Di–Sa 9:00–21:00
+29	PodoRelax	Trothaer Straße 104a	Halle (Saale)	98	4625	034568464000
+15,16	Dr. med. Gabriele Adler	Tiergartenstraße 2	Halle (Saale)	72	4628	03455483940		Mo–Fr 8:30–12:00
+64	Bergzoo Halle	Fasanenstraße 5a	Halle (Saale)	57	4628		zoo-halle.de	Mo–So 9:00–19:00
+28	Dipl.-Psych. Karin Kuczewski	Tiergartenstraße 2	Halle (Saale)	72	4629	03455216707		Termine nach Vereinbarung
+1	Anja Berger	Seebener Straße 77	Halle (Saale)	141	4632
+24	Physiotherapeutische Praxis	Tiergartenstraße 5	Halle (Saale)	73	4635			Mo–Fr 7:00–19:00
+30,25	Praxis für Naturheilkunde	Tiergartenstraße 5	Halle (Saale)	73	4635	03455220626		Termine nach Vereinbarung
+75	Tanzschule Eichelmann GbR	Reilstraße 59	Halle (Saale)	78	4641	0345 68 48 49 8	www.tanzschule-eichelmann.de
+28	Praxis für Psychotherapie	Platanenstraße 9	Halle (Saale)	54	4644	03455216707
+6	Dr. med. Liane Marquardt	Platanenstraße 9	Halle (Saale)	54	4645	0345 5220789	www.marquardt-augenarztpraxis.de	Mo–Do 8:00–14:00; Fr 8:00–9:00
+0	Dr. med. Eva Yvonne Brunner-Thiemann	Reilstraße 81	Halle (Saale)	66	4660	03455224747		Mo–Fr 8:00–12:00, Mo 16:00–19:00, Mi 16:00–18:00
+46				71	4683
+39	PSV Halle e.V.	Unterer Galgenbergweg 5		68	4689
+39	VfL Halle 96			105	4702
+45				109	4705
+39	SV Rotation Halle			93	4724
+67	Großer Galgenberg			64	4733
+10,21	Internistisch-nephrologische Gemeinschaftspraxis und Dialyse			110	4921
+24	Praxis für Physiotherapie und Kinderphysiotherapie Sebastian Klein-Urbainsky	Dessauer Straße 27	Halle (Saale)	76	4923	0345 6824477	http://www.physius.de/physius/Start.html	Mo–Do 7:00–19:00; Fr 7:00–15:00
+0	Carola Fuchs	Dessauer Straße 160	Halle (Saale)	75	4930	0345 5250125	http://www.arzt-auskunft.de/arzt/Halle-an-der-Saale/Allgemeinmedizin/Carola-Fuchs/634421
+39	Halle Falken / Halle Rugby Rovers	Dessauer Straße 151		109	4957		halle-rugby.de
+31	Nuy´s Thaimassage	Schulstraße 1A	Wimmelburg	205	115			Mo–Fr 9:00–18:00
+1	Dipl.-Med. Sabine Bruska	Friedensstraße 14	Lutherstadt Eisleben	214	433	03475 696318		Mo, Di, Do 8:30–11:30, 14:00–17:30; Mi 8:30–11:30; Fr 8:30–11:30, 13:00–15:00; Sa, So zu
+40	Schwimmhalle	Friedensstraße 13	Lutherstadt Eisleben	213	439	03475 602173	www.eisleber-baeder.de/schwimmhalle.html	Di, Do 13:00–16:00, 18:00–21:00; Mi 9:00–21:00; Fr 14:00–19:00; Sa, So 9:00–18:00; Mo zu
+53	Bowlingcenter Eisleben	Friedensstraße	Lutherstadt Eisleben	207	440
+46	Zwei-Feld Beach-Volleyball-Anlage			242	443		www.tvc99.de
+23	MedFit Eisleben	Friedensstraße 12	Lutherstadt Eisleben	211	446
+44				239	454
+39	Glück Auf Sporthalle			223	458
+52				234	482
+3	Dr. med. Bernd Axthelm	Bahnhofstraße 24	Lutherstadt Eisleben	239	525	03475 602951		Mo, Di, Do, Fr 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Sa, So zu
+10	Dipl.-Med. Ute Wendt	Bahnhofstraße 22	Lutherstadt Eisleben	236	527	03475 602725
+24	Physiotherapie Schlegel	Schillerstraße 38	Lutherstadt Eisleben	171	597
+17	Urologische Praxis Melchior	Schillerplatz 9	Salzatal	242	3522	034609 23279	www.urologie-halle.de	Mo 9:30–17:00; Di 9:30–16:00; Mi 9:30–13:00; Do 9:00–15:00; Fr 9:00–13:00; Sa, So, Feiertag zu
+10	Facharztpraxis Dietrich-Meyer	Schillerplatz 10	Salzatal	245	3527	034609 250980	angiologie-salzatal.de
+0	Arztpaxis Bodeutsch	Schillerplatz 10	Salzatal	244	3529	034609 25257		Mo, Mi 7:30–11:00; Di 13:30–18:30; Do 14:00–18:30
+11	Kardiologische Praxis Schirdewahn	Schillerplatz 12	Salzatal	242	3530	034609 149229	www.kardiologie-saalkreis.de	Mo, Do 8:00–17:00; Di, Mi 8:00–14:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis im Seepark	Seeparkstraße 1	Salzatal	242	3579	034609 20383	www.zap-im-seepark.de	Mo, Mi 8:30–12:00, 14:00–18:00; Di 13:30–19:00; Do 8:30–12:00, 13:00–16:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Dr. med. dent. Tobias Bau	Fischerstecherstraße 29	Halle (Saale)	158	4113	0345 5505283		Mo 7:00–15:00; Di 8:00–13:00; Mi, Do 11:00–18:00; Fr 8:00–15:00
+29	Podologie Steffi Becker	Fischerstecherstraße 29	Halle (Saale)	157	4114	01573 5702071		Mo 8:00–14:00; Di 9:00–13:00; Do 13:00–17:00; Fr 8:00–14:00
+0	Allgemeinarztpraxis Dr. med. Rajka Thoma	Fischerstecherstraße 29	Halle (Saale)	158	4116	0345 3881286		Mo 8:00–13:00; Di, Mi, Fr 8:00–12:00; Do 14:00–18:00
+1	Dr. Kerstin Godau	Hallbergsbreite 17	Halle (Saale)	221	4122			Mo 8:00–12:00; Mi 10:00–18:00; Do 10:00–18:00
+33	Heide Vital	Heideringpassage 2		157	4129	0345 6851812	heide-vital.de	Mo–Fr 8:00–21:00; Sa 15:00–19:00; So 9:00–15:00
+50				191	4129
+45				189	4132
+3	Facharzt für Frauenheilkunde	Heideringpassage 6		159	4135			Mo 8:00–12:00; Di 8:00–13:00, 15:00–19:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+24,26	ErgoTherapie PhysioTherapie Michaela Radsch Heide-Nord	Heideringpassage 6		158	4136	03455505999		Mo–Do 7:30–19:00; Fr 7:30–15:00
+39	VfB 07 Lettin e.V.			213	4137
+39	Sportkomplex Nordstraße	Nordstraße 66	Halle (Saale)	156	4173		www.sportinhalle.de/sportst%C3%A4tte/sportkomplex-nordstra%C3%9Fe
+45		Nordstraße 66	Halle (Saale)	159	4185
+39	Sporthalle Lettin	Nordstraße 66	Halle (Saale)	153	4188
+0	Hausarztpraxis Trotha	Trothaer Straße 69a	Halle (Saale)	152	4580	03455232321	www.hausarzt-trotha.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+45				218	4610
+44				218	4612
+67	Weinberg			280	367
+22	Klinik Lutherstadt Eisleben	Hohetorstraße 25	Lutherstadt Eisleben	328	416	03475 900	www.helios-gesundheit.de/kliniken/lutherstadt-eisleben/
+72	Bibliothek	Sangerhäuser Straße 14	Lutherstadt Eisleben	280	428
+1	Zahnarztpraxis Annette Eberhardt	Sangerhäuser Straße 1	Lutherstadt Eisleben	282	441	03475 6022 33	www.zahnarztpraxis-eberhardt-eisleben.de	Mo–Mi 8:00–12:30, 14:00–18:00; Do 8:00–15:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+66	Luthers Sterbehaus	Andreaskirchplatz 7	Lutherstadt Eisleben	281	443		www.luthermuseen.de/museen/luthers-sterbehaus	Apr–Okt: Mo–So 10:00–18:00; Nov–März: Di–So 10:00–17:00
+7	Petra Bubel	Plan 1	Lutherstadt Eisleben	279	495		www.hno-bubel.de
+72	Lutherarchiv	Seminarstraße 2	Lutherstadt Eisleben	265	498	03475 7147810	http://www.martinluther.de
+66	Luthers Geburtshaus	Lutherstraße 15-17	Lutherstadt Eisleben	268	501		www.martinluther.de	Di–So 10:00–17:00
+33	Fitnesswelt Eisleben GmbH	Lindenallee 45	Lutherstadt Eisleben	283	540	03475 636696	fitnesswelt-eisleben.de
+79	Theater Eisleben	Landwehr 5	Lutherstadt Eisleben	270	559
+40	Stadtbad			259	569
+83	Kleine Landwehr			267	625
+39	Städtisches Stadion			324	650
+38	Kreissportbund Mansfelder- Südharz e.V.	Wiesenweg 5	Lutherstadt Eisleben	296	658
+42	M. Roy Tenniscenter			299	674
+67	Belvedere Salzmünde		Salzatal	304	3223
+0,7	MVZ Martha-Maria			254	3229		mvz-salzmuende.kh-halle-doelau.de
+11	MVZ Saale-Klinik			255	3229
+24	Physiofreunde			262	3240
+15,17	Neurologe Dr. med. Stephan Maul	Johann-Gottfried-Boltze-Straße 1	Salzatal	263	3240	034609 403900
+3	Frauenarztpraxis Dr. med. Nicole Ohldrich	Johann-Gottfried-Boltze-Straße 1	Salzatal	265	3240	034609 250025
+10,0	Innere Medizin - Hausarzt Eric Hoffmann			264	3240
+4	Kinderarztpraxis Dr. Paul Weihe	Johann-Gottfried-Boltze-Straße 1	Salzatal	259	3246	034609 257777
+56	Reitverein Salzmünde			269	3266		www.reitverein-salzmuende.de
+46				341	3731
+67	Alpenblick			311	3827
+67	Saaletalblick			312	3867
+67	Lunzberge			280	3900
+67	Saaletalblick			333	4066
+56	Reiterhof Schurig			286	4070		www.reiterhof-schurig.de
+56	Zügelfrei e.V.			311	4112
+69,65	Jump Trampolinpark Halle	Magdeburger Chaussee 47	Halle (Saale)	290	4439		www.jump-halle.de	Di–Do 15:00–19:00; Fr 15:00–20:00; Sa 10:00–20:00; So 10:00–19:00; Schulferien Mo–So 10:00–20:00
+39	VfL Seeben e.V.			288	4740
+56	Reiterhof Gut Seeben			311	4779		http://www.reiterhof-gut-seeben.de
+78	Felsenbühne			356	3806		www.saalekiez.de/felsenbuehne/
+44				408	4540
+67	Spielberg Südblick			383	4616
+67	Spielberg Nordblick			400	4645
+67	Zur schönen Aussicht			469	3589
+74	Chorgemeinschaft Götschetal	Bahnhofstraße 6d	Petersberg	538	4567	034606 20390
+56	Reitanlage Birkenhof Oppin			512	4948	0172 985 106 2	www.pferde-halle-saale.de
+56	Reitanlage Almiro Oppin			515	4964
+46				632	521
+44				563	4524
+73	Musikschule Fröhlich	Hoher Weg 1	Petersberg	606	4528	034606 20026	www.musikschule-froehlich.com/vohs
+1	Zahnarztpraxis Kozlowski	Marx-Engels-Straße 23a	Petersberg	560	4530	034606 20357
+87	Oldtimerfreunde Halle-Teicha	Zum Kirchberg 3	Petersberg	587	4546		www.oldtimerfreunde-halle-teicha.de
+38,41,48,61,44	SV Traktor Teicha	An der Götsche 47	Petersberg	552	4557	034606 22617	www.sv-traktor-teicha.de
+0	Hausarztpraxis Teicha	Dorfplatz 10a	Petersberg	596	4560	034606 291260	www.hausarztpraxis-teicha.de	Mo, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Sa, So, Feiertag zu
+24	Physiotherapie Naglik-Koch	Dorfplatz 9	Petersberg	593	4567	034606 36888
+56	Reiterhof Teicha	Thomas-Müntzer-Platz 10	Petersberg	600	4658	034606 29944	www.reiterhof-teicha.de
+40	Freibad Polleben			746	989
+1	Burghard Lakomy			660	2261		www.zahnarzt-lakomy.de
+23	Constanze und Michael Schumann			689	2334	03477320226		Mo 8:00–12:00; 16:00–18:00; Di–Mi 8:00–12:00; Do 14:00–18:00; Fr 8:00–12:00
+67	Zürnberg			700	3326
+67	Saaletalblick			696	3345
+66	Windmühle Polleben			769	1086
+72	Burgbücherei	Burgstraße 4	Wettin-Löbejün	842	3076			Mo–Di 12:00–17:00, Do 12:00–18:00, Fr 11:00–15:00
+0	Zametschnik			810	3182		arztpraxis-zametschnik.de	Mo, Mi, Do 7:00–12:00, Fr 7:00–11:00, Mo 14:00–18:00, Di 7:00–12:00
+67	Saaletalblick			854	2908
+67	Bismarckturm Wettin			898	2946		www.bismarcktuerme.de/ebene4/sachsan/wettin.html
+39	Waldstadion			865	2972
+49	Goethebruch			950	4548
+64	Tiergarten Petersberg	Alte Hallesche Straße 28	Petersberg	938	4598	034606 20229		Nov–März Di–So, Feiertag 10:00–16:00; März–Okt Di–So, Feiertag 10:00–17:00
+24	Praxis Physiotherapie Nicola Feige	Mittelstraße 2	Gerbstedt	1034	448
+39	Glück-Auf Kampfbahn			1008	483
+40	Freibad Augsdorf			989	736			Mo–So 11:00–19:00
+79	Eulenbergscher Hof			950	1821
+1	Zahnarztpraxis Riedel	Dr.-Wilhelm-Külz-Platz 4	Wettin-Löbejün	1006	3864	034603 20406
+24	Praxis für Physiotherapie & Schmerztherapie	Dr.-Wilhelm-Külz-Platz 4	Wettin-Löbejün	1005	3865	034603 32766	www.schmerztherapie-halle.de
+49	Krosigker Bruch			1005	4437
+67	Bismarckturm Halle			954	4564			Mo–So 9:00–17:00
+66	Museum Petersberg	Alte Hallesche Straße 28	Petersberg	952	4666	034606 20229	www.museum-petersberg.de	Di–So 10:00–17:00
+39	SSV Neutz			1090	3483
+66	Heimatstube Krosigk			1088	4328
+67	Friedeburg- Blick			1244	2544
+67	Weiße Wand			1155	2634
+66	Mansfeld Museum	Schloßstraße 7	Hettstedt	1258	124		www.mansfeld-museum-hettstedt.de
+66	Stadtmuseum			1314	1285
+44				1327	1871
+44				1318	2118
+66	Hallesches Tor	Rathausstraße 17	Wettin-Löbejün	1333	4012
+23	Ellen Steindel	Untere Bahnhofstraße 9	Hettstedt	1432	125	03476 810268
+45				1357	639
+66	Taubenturm			1387	661
+67	Saale Durchbruchstal			1404	2498
+0				1418	3923		www.hausarzt-roth-loebejuen.de
+53	Bowling & Kegelcenter Löbejün	Holzweg 1	Löbejün	1440	3955
+39	Sportplatz Löbejün			1357	3965
+10,0	Carsten Reis-Wunderling Hausarzt, Internist	Bahnhofstraße 4	Wettin-Löbejün	1368	3975	034603 77296		Mo 8:00–14:00; Di 15:30–17:30; Mi 8:00–12:00; Do 8:00–13:00; Fr 8:00–12:00
+0,10	Reiß-Wunderling Hausarzt, Internist	Bahnhofstraße 4	Wettin-Löbejün	1368	3975
+1	Dr. Pilz Zahnärzte	An der Stadtmauer 3	Wettin-Löbejün	1351	3985
+24	Praxis Stefanie Söffler	An der Stadtmauer	Wettin-Löbejün	1356	3991
+86	Kunst- und Kulturscheune			1369	4000			Di 12:00–18:00, Mi–Do 10:00–16:00
+66	Carl-Loewe-Haus			1361	4030
+66	Carl-Loewe-Museum	Am Kirchhof 2	Wettin-Löbejün	1361	4030		www.saale-unstrut-tourismus.de/region/highlights/detail/carl-loewe-museum-wettin-loebejuen/	Di 14:30–17:00
+24	Torsten Körner	Löbejüner Burgstraße 1	Wettin-Löbejün	1357	4037
+32	Nicole Scheibel Hellfritsch Hebamme			1372	4068
+73	Musikschule Fröhlich	Am Schachtberg 5a	Wettin-Löbejün	1381	4089
+45				1541	25
+1	M. Gottschalk			1473	134		www.zahnarzt-hettstedt.de	Mo–Fr 8:00–12:00, Mo, Fr 13:00–17:00, Di, Do 13:00–18:00, Mi 13:00–15:00
+78	Gangolfkirche			1454	149		www.gangolfverein.de
+40	Freibad			1524	199
+60	Schießstand Bürgerschützen-Kompagnie Hettstedt 1441 e.V.			1548	296
+65	Industriegeschichte Rothenburg			1488	2557
+40	Freibad Glauzig	Am Mittelgraben 1	Glauzig	1508	4880
+46				1505	4882
+39	Turnhalle			1592	37
+45				1626	44
+66	Dorfmuseum Görzig	Schulstraße 7	Görzig	1627	4977			Sa 9:00–11:00
+66	Novalis-Museum	Schäfergasse 6	Arnstein	1664	310	03476 852720	http://www.novalis-gesellschaft.de	Di–So 10:00–16:00
+44				1720	1919
+24	Auszeit	Platz des Friedens 6	Könnern	1730	2724
+86	Kulturhaus Könnern			1695	2745
+66	Heimatstube	Magdeburger Straße 28	Könnern	1698	2754
+23	Ärztehaus			1737	2772
+44				1734	3847
+50				1673	4973
+67	Rodelberg			1680	4976
+46				1782	605
+0	Dipl. - Med. Erland Güllmeister			1764	671	034785 906670		Mo 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 14:00–18:00
+33	fit+	Bernburger Straße 10b	Könnern	1761	2728			Mo–So 6:00–23:00
+0	Dipl.-Med. Tcherkes	Am Bahnhof 3	Könnern	1752	2771
+38	VfB Gröbzig e.V.	Bernburger Straße 9	Südliches Anhalt	1850	3694
+66	Spinndüsenmuseum Gröbzig			1823	3702	034976 22210		Besichtigung nach telefonischer Anmeldung
+23	Andreas Petri			1829	3718
+30,25	Praxis für Osteopathie & Naturheilkunde - Claudia Beck	Gartenweg 2a	Südliches Anhalt	1824	3757
+66	Museum Synagoge Gröbzig	Lange Straße 8/10		1814	3764	034976 22209		Do–Fr 10:00–17:00; So 13:00–17:00; Feiertag 13:00–17:00
+67	Fuhneblick			1859	3601
+57	Seebad Edderitz			1930	4243
+40	Freibad Edderitz			1932	4249
+0	Dr. med. Monalisa-Elena Ghimici			2002	1734	03469221308
+53	Sport- & Bowlingcenter "Arctic"			2012	4340
+45				2141	1124
+44				2072	1729
+46,45,41,40,43,58	Freibad Alsleben	Theodor-Siebert-Platz 60c	Alsleben	2071	1742		www.instagram.com/freibad_alsleben	Mo–So 10:00–20:00
+46				2167	1885
+24,26	Praxis für Gesundheitsförderung Antje Sopart	Angerstraße 4a	Aschersleben	2263	46	03473 802301	praxis-sopart.de	Mo–Do 7:30–20:00; Fr 7:30–15:00; Sa nach Absprache
+44				2298	1968
+85	Vereinshaus HSV Köthen 98 e.V.			2250	4514
+85	Hundeplatz HSV Köthen 98 e.V.	Am Flugplatz	Köthen (Anhalt)	2258	4528	017676505544	http://www.sporthunde-koethen.de
+45				2370	912
+44				2365	914
+66	Schloss Plötzkau			2440	1886			So 13:00–16:00
+39	Sporthalle der Grundschule			2449	4530
+48	Sporthalle der Sekundarschule			2426	4571
+38,48,46	Freizeitsportverein Köthen e.V.	Finkenweg 3	Köthen (Anhalt)	2438	4583		http://www.fsv-koethen-anhalt.de	Di, Do, Fr 9:00–17:00
+45	Basketball- und Handballfeld			2447	4618			Mo–Fr 8:00–20:00; Sa, So, Feiertag 9:00–20:00
+23	Dr. Matthias Rubach	Mendelssohnstraße 22a	Köthen (Anhalt)	2447	4691	03496 551262		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+75	Partyraum	Edderitzer Straße 37	Köthen (Anhalt)	2438	4706
+38,58	Tauchclub Triton e.V.	Edderitzer Straße 41/42	Köthen (Anhalt)	2448	4707	03496 210105	www.tauchclub-koethen.de
+63	Flugsportverein Köthen e.V.	Edderitzer Straße 9	Köthen (Anhalt)	2431	4718	03496 212585	flugplatz-koethen.jimdo.com
+50	Skatepark im Jürgenpark			2440	4738
+87	Köthener Modell- und Eisenbahnfreunde e.V.	Rosa-Luxemburg-Straße 18	Köthen (Anhalt)	2450	4762	03496 685380	modellbahnfreunde-koethen.de
+44				2446	4788
+23	Nierenzentrum Köthen	Emil-von-Behring-Straße 9	Köthen (Anhalt)	2442	4823	03496 216582		Mo 7:00–20:00; Di 7:00–14:30; Mi 7:00–8:00; Do 7:00–14:30; Fr 7:00–20:00; Sa 7:00–14:30
+28	Psychotherapeutische Praxis Dipl.-Psych. Claudia Sambale			2443	4823	03496 402168
+24	Physiotherapie Matthias Goller	Emil-von-Behring-Straße 9	Köthen (Anhalt)	2442	4823	03496 556688		Mo, Mi 7:00–18:00; Di, Do 8:00–18:00; Fr 7:00–12:00
+1	Sabine Ladenberger	Emil-von-Behring-Straße 9	Köthen (Anhalt)	2442	4823	03496 550025		Mo 8:00–12:00, 15:00–19:00; Di, Fr 8:00–12:00; Mi, Do 8:00–12:00, 14:00–18:00
+0	Herr Dipl.-Med. Jürgen Richter	Emil-von-Behring-Straße 9	Köthen (Anhalt)	2443	4824	03496 554762		Mo 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–11:00
+38,41	TSV Rot-Weiß Köthen e.V.	Thomas-Müntzer-Straße 10	Köthen (Anhalt)	2419	4833	03496 550351
+86	Jugendclub Plötzkau	Am Bleichplan 1	Plötzkau	2483	1831		www.sos-kinderdorf.de/kinderdorf-sachsen-anhalt/angebot/kinder-und-familienzentren/ploetzkau	Mo–Fr 14:00–19:00, Schulferien nach Vereinbarung; Feiertag zu
+46				2489	2568
+45				2473	2571
+66	Van de Merwe-Museum			2527	3509	034722 30480	http://www.schlossbiendorf.de/de/home	Nur nach Voranmeldung
+66	Schloß Biendorf	Kaiser-Otto-Straße 2	Bernburg (Saale)	2524	3521		schlossbiendorf.de
+38	BSC Biendorf 1910 e.V.			2550	3535
+87	Modellbahnclub 62 Köthen/Anhalt e.V.	Biendorfer Bogen 13	Köthen (Anhalt)	2499	4461	03496 551474	http://www.modellbahn62-koethen.de
+23	Herr Ababii	Langenfelder Straße 23	Köthen (Anhalt)	2475	4480	03496 551746
+44	Außen-Tischtennisplatte			2514	4481
+1	Andreas Twieg	Langenfelder Straße 23	Köthen (Anhalt)	2477	4482	03496 573630		Mo, Do 9:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–13:00
+24	Physiotherapie Yvonne Bartke	Langenfelder Straße 25	Köthen (Anhalt)	2486	4484	03496 570728		Mo–Do 8:00–18:00; Fr 8:00–12:00
+24,26	Physio- und Ergotherapie Bartke	Langenfelder Straße 25	Köthen (Anhalt)	2486	4485			Mo–Do 8:00–18:00; Fr 8:00–12:00
+4	Dr. med. Claudia Prokop, Dr. med. Katrin Prokop			2536	4498	03496 213653		Mo, Do 11:00–18:00; Di 9:00–13:30; Mi, Fr 8:00–10:30
+87	AWO Kreisverband Köthen e.V.	Mühlenbreite 49	Köthen (Anhalt)	2479	4542	03496 302520
+24	Physiotherapie A. Tolstych & B. Kaulitzki	Anhaltische Straße 2	Köthen (Anhalt)	2462	4585	03496 558418	www.physiotherapie-tolstych-kaulitzki.com	Mo–Do 7:00–19:00; Fr 7:00–13:00
+23	Dr. Pavlovic	Anhaltische Straße 2	Köthen (Anhalt)	2463	4585	03496 551264		Mo 8:00–11:00, 16:00–18:00; Di 8:00–11:00, 15:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 14:00–16:00; Fr 8:00–11:00
+38,47	HG 85 Köthen e.V.	An der Rüsternbreite	Köthen (Anhalt)	2457	4599	03496 551322	www.hgkoethen.de	Mo, Mi 12:00–15:00; Do 14:00–18:00
+39	HG 85 Köthen, Heinz-Fricke-Sporthalle			2458	4599
+64	Tierpark Köthen	Fasanerie 1	Köthen (Anhalt)	2504	4613	03496 552664	www.tierpark-koethen.de	März–Okt: 9:00–18:00; Nov–Feb: 9:00–16:00
+38,42	Tennisclub Köthen e.V.	Sebastian-Bach-Straße 23	Köthen (Anhalt)	2481	4616
+87	Fotostammtisch Köthen	An der Rüsternbreite	Köthen (Anhalt)	2460	4617			Di 18:30–21:00
+38,41	Cöthener Fußballclub Germania 03 e.V.	Sebastian-Bach-Straße 23	Köthen (Anhalt)	2460	4618		www.coethenerfc.de
+0	Frau Dr. med. Dagmar Blencke	Sebastian-Bach-Straße 22	Köthen (Anhalt)	2459	4625			Mo 8:00–12:00; Di 8:00–12:00, 15:45–18:00; Mi 10:00–12:00; Do 7:30–11:30, 15:45–17:30; Fr 8:00–10:00
+1	Frau Dipl.-Stom. Sabine Schreiber	Trautmannstraße 1	Köthen (Anhalt)	2497	4637	03496 213734		Mo 8:00–12:00, 15:00–19:00; Di 7:00–11:00, 14:00–18:00; Mi 7:00–11:00, 13:00–16:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00
+39	Sporthalle (Gebäude 34)	Antoinettenstraße 21	Köthen (Anhalt)	2548	4651	03496675700	sport.hs-anhalt.de
+24	Physiotherapie Gudrun Steinecke			2486	4656	03496 556421		Mo 10:00–12:00, 14:00–17:00; Di, Do 10:00–12:00, 15:00–18:00; Mi 10:00–12:00
+1	Frau Dipl.-Stom. Caroline Weimer	Siebenbrünnenpromenade 31	Köthen (Anhalt)	2478	4657	03496 558848		Mo 8:30–13:00; Di, Mi 13:00–18:00; Do 8:30–14:00; Fr 8:30–12:00, 13:00–15:00
+36				2547	4659
+44				2544	4660
+5	Dipl. med. Tatjana Kersten	Siebenbrünnenpromenade 11	Köthen (Anhalt)	2469	4666	03496 216917		Mo–Fr 9:00–17:00
+1	Dipl.-Med. Charlotte Semisch			2490	4676	03496 218900		Mo 7:00–12:00, 13:00–18:00; Di, Mi, Fr 7:00–12:00; Do 13:00–18:00
+1	Claudia Sachse	Brunnenstraße 20	Köthen (Anhalt)	2464	4682	03496 218686		Mo 8:00–13:00, 14:00–18:00; Di 8:00–12:00; Mi 8:00–13:00, 14:00–16:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+38	Gesundsheit- und Rehasport Verein	Aribertstraße 21	Köthen (Anhalt)	2469	4695	03496 402149	http://web.rehasport-koethen.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+24	Physiotherapie Physio-Plus	Aribertstraße 21	Köthen (Anhalt)	2470	4695	03496 216299	http://www.physio-plus-koethen.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+72	Hochschulbibliothek der Hochschule Anhalt	Bernburger Straße 52-57	Köthen (Anhalt)	2544	4695	03496 675627	www.hs-anhalt.de/hochschule-anhalt/einrichtungen/bibliothek/willkommen.html	Mo–Fr 6:00–22:00
+23	Herr Dr. Eike Rosenkranz	Aribertstraße 34	Köthen (Anhalt)	2482	4695			Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+87	1. Köthener Karnevalsgesellschaft KUKAKÖ 1954 e.V.	Joachimiallee 2	Köthen (Anhalt)	2506	4701	03496 310170	www.kukakoe.de
+23	Herr Christoph Laurentius	Wallstraße 47	Köthen (Anhalt)	2533	4704	03496 402935
+38	Behinderten- und Senioren-Sportverein Köthen e.V.	Brunnenstraße 36,37	Köthen (Anhalt)	2466	4705	03496 4156919	bssv-koethen.de	Mo, Di, Do 11:00–15:30
+66	Hahnemannhaus Köthen			2533	4705	03496570664	http://www.hahnemannhaus.info	Mi 12:00–15:00; 1. Sa im Monat 10:00–12:00
+24	Physiotherapie Christin Pesth	Brunnenstraße 35	Köthen (Anhalt)	2466	4707	03496 3050152		Mo–Do 7:30–18:00, Fr 7:30–12:00
+0	Dr.med. Günter Ortmann	Wallstraße 38	Köthen (Anhalt)	2538	4708	03496 214323		Mo, Mi–Fr 8:00–12:00, Di 13:00–18:00, Do 15:00–18:00
+87	Betreuungsverein e. V. Köthen	Hallesche Straße 37	Köthen (Anhalt)	2458	4708	03496 210217
+17	MVZ-Urologie			2460	4709
+72	Europäische Bibliothek für Homöopathie	Wallstraße 48	Köthen (Anhalt)	2531	4709	03496512893	hombib-dzvhae.de	Mo 14:00–18:00; Di 11:00–14:00; Mi 14:00–18:00; Do 11:00–14:00; Fr–So zu
+23	Frau Nadjeschda Maschkin	Hallesche Straße 29	Köthen (Anhalt)	2467	4711	03496 521700
+23	Frau Dr. med. Ute Lincke	Hallesche Straße 29	Köthen (Anhalt)	2468	4711	03496 521700
+23	Dipl. Med. Jeanette Treffkorn	Wallstraße 71	Köthen (Anhalt)	2500	4718	03496 218129		Mo–Sa 9:00–17:00
+24	Physiotherapie Loyal & Schimmelpfennig	Hallesche Straße 29	Köthen (Anhalt)	2475	4726	03496 521052	www.xn--physio-kthen-cjb.de	Mo–Do 7:00–18:00; Fr 7:00–12:00
+24	Physiotherapie Anja Kubicki	Wallstraße 73	Köthen (Anhalt)	2498	4727	03496 512990	http://www.physiotherapie-im-forum.de	Mo–Do 8:00–18:00; Fr 7:00–13:00
+22	Klinik Köthen	Hallesche Straße 29	Köthen	2468	4728	03496 520	www.helios-gesundheit.de/kliniken/koethen/
+1	Nicole Bussenius	Magdeburger Straße 51/52	Köthen (Anhalt)	2519	4729	03496 211274		Mo 7:00–13:00; Di, Do 7:00–12:00, 14:00–18:00; Mi 10:00–14:30; Fr 7:00–12:00
+23	Frau Dipl.-Med. Renate Wiehle	Marktplatz 11	Köthen (Anhalt)	2509	4731	03496 212594		Mo 8:30–12:30; Di 8:15–11:30, 16:00–17:30; Mi 8:15–11:30, 16:00–17:30; Do 8:15–11:30; Fr 8:15–11:30; Feiertag zu
+24	Physiotherapie Doreen Künstler	Marktplatz 11	Köthen (Anhalt)	2509	4732	03496 212352
+24,4,29	Aktiva Physiotherapie & Fußpflege	Marktplatz 54	Köthen (Anhalt)	2516	4734	03496 5116417		Mo–Fr 8:00–18:00
+19	Herr Dr. med. Martin Möckel	Magdeburger Straße 54	Köthen (Anhalt)	2516	4735	03496 40620		Mo 10:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–15:30; Mi 8:00–12:00; Do 8:00–12:00, 14:00–15:30
+8	Dipl. Med. Andrea Baumann	Bärteichpromenade 32a	Köthen (Anhalt)	2496	4736	03496 210295		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00; Mi 12:00–18:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+83	Traumland e.V.	Hallesche Straße 7	Köthen (Anhalt)	2502	4736
+23	Dipl.-Med. Janko Amelew	Magdeburger Straße 54	Köthen (Anhalt)	2516	4736			Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–10:00
+1	Kerstin Jaeckel	Springstraße 49	Köthen (Anhalt)	2519	4738	03496 211444
+44				2451	4740
+12,10	Internist am Markt	Marktplatz 3-4	Köthen (Anhalt)	2505	4746	03496 405 7210		Mo–Do 8:00–14:00, 14:30–16:00; Fr 9:00–12:00
+87	Verein für Straffälligen- und Gefährdetenhilfe e. V.	Marktplatz 2	Köthen (Anhalt)	2510	4746	03496 216400
+13	Gastrozentrum am Markt	Marktplatz 3-4	Köthen (Anhalt)	2505	4747	03496 405 720	gastrozentrum-am-markt.de	Mo–Do 8:00–14:00, 14:30–16:00; Fr 9:00–12:00
+72	Stadtbibliothek	Marktplatz 1	Köthen (Anhalt)	2509	4748	03496 425 260		Mo 9:00–15:00; Di, Do, Fr 10:00–18:00; Mi zu
+24	Physiotherapie Heike Mrachacz	Ritterstraße 8	Köthen (Anhalt)	2523	4749	03496 217228		Mo–Do 7:30–18:00; Fr 7:30–12:00; Feiertag zu
+6	Annett Bariszlovich	Friedhofstraße 37	Köthen (Anhalt)	2478	4751	03496 212990		Mo, Di, Do 8:00–14:00; Mi 8:00–16:00; Fr 8:00–12:00
+1	Dipl.-Stom. Kerstin Stanislawiak			2517	4756	03496 216946		Mo 7:30–12:00, 14:00–16:00; Di, Mi 7:30–12:00, 14:00–18:00; Do 7:30–12:00, 14:00–16:30
+1	Dipl.-Stom. Evelyn Pelikan	Holzmarkt 1	Köthen (Anhalt)	2517	4756	03496 217947		Mo, Mi 8:00–12:30, 14:00–18:00; Di 8:00–13:30; Do 10:00–12:30, 14:00–19:00
+23	Frau Jana Kühlhorn	Ritterstraße 12	Köthen (Anhalt)	2523	4758	03496 700425		Mo 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+73	Förderverein der Musikschule Johann Sebastian Bach Köthen e.V.	Schloßplatz 4	Köthen (Anhalt)	2534	4759	03496 213068	www.musikschule-johann-sebastian-bach.de	Di, Do 14:00–17:00
+66	Erlebniswelt Deutsche Sprache	Schloßplatz 4	Köthen (Anhalt)	2535	4763	0349670099260	www.erlebniswelt-deutsche-sprache.de/inhalt-infos.html	Di–So 10:00–17:00
+23	Dr. med. Karin Beyer	Holzmarkt 7	Köthen (Anhalt)	2518	4766			Mo, Do 8:00–12:00; Di, Mi 14:00–17:00
+6	Dr. med. Silvia Klajé			2518	4767	03496 210224		Mo, Di 8:00–12:00, Do, Mi 8:00–12:00, 14:00–17:00
+66	Historisches Museum & Bachgedenkstätte	Schloßplatz 4	Köthen (Anhalt)	2535	4768	0349670099260	www.bachstadt-koethen.de	Di–So 10:00–17:00
+66	Naumann-Museum	Schlosshof	Köthen (Anhalt)	2540	4769	0349670099260	www.bachstadt-koethen.de/museen/naumann-museum	Di–So 10:00–17:00
+29	Podologie Heidelinde Braemer	Brauhausplatz 4	Köthen (Anhalt)	2527	4773	03496 7009241		Mo 8:00–16:00; Di 10:00–18:00; Mi 8:00–12:30; Do 8:00–12:30; Fr 8:00–15:00
+33	INJOY	Lindenstraße 10	Köthen (Anhalt)	2530	4773	03496 210056	www.injoy-koethen.de	Mo 9:00–21:00; Di 7:30–12:30, 15:00–22:00; Mi 9:00–22:00; Do 7:30–12:30, 15:00–22:00; Fr 9:00–21:00; Sa 10:00–15:00; So 10:00–13:00
+23	Dr. med. Barbara Ehrhardt & Steffi Herfurth	Schalaunische Straße 7	Köthen (Anhalt)	2517	4774	03496 210165		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+24	Physiotherapie in der Schlosspassage	Schalaunische Straße 6	Köthen (Anhalt)	2516	4775	03496 303593	http://www.pids-koethen.de	Mo 11:00–19:00; Di–Do 8:00–19:00; Fr 8:00–14:00
+1	Frau Dipl.-Med. Barbara Kamin	Friedhofstraße 21	Köthen (Anhalt)	2486	4775	03496 212242		Mo 8:00–12:00, 14:00–19:00; Di 8:00–13:00; Mi 8:00–15:30; Do 8:00–16:00; Fr 8:00–12:00
+0	Frau Dr. med. Elke Buch	Baasdorfer Straße 46	Köthen (Anhalt)	2493	4776	03496 510655		Mo 8:00–12:00, 13:00–16:00; Di 9:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+1	Frau Dr. med. dent. Monika Bittner	Baasdorfer Straße 1	Köthen (Anhalt)	2499	4778	03496 552367		Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi 8:00–12:00, 15:00–20:00; Fr 8:00–13:00
+24	Physiotherapie am Durchbruch	Durchbruch 1	Köthen (Anhalt)	2507	4778	03496 4071373	www.physiotherapie-am-durchbruch.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+1	Frau Mandy Wien			2530	4778	03496 552367		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 7:00–12:00; Fr 7:00–12:00, 13:00–15:00
+3	Frau Cornelia Friedrich	Baasdorfer Straße 15	Köthen (Anhalt)	2479	4784	03496 700922		Mo–Di 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+14,10	Dipl.-Med. Katrin Krause	Baasdorfer Straße 17	Köthen (Anhalt)	2477	4785	03496 405610	http://www.krause-diabetologie.de	Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 16:00–18:00; Mi, Do 8:00–12:00; Fr 8:00–11:00
+75	Studio für Tanz und Bewegung "Step by Step"	Lohmannstraße 37	Köthen (Anhalt)	2462	4786	03496405234	www.studiostepbystep.de	Mo–Fr 14:00–18:00
+24	Physiotherapie Fuhrmeister	Mühlenstraße 50	Köthen (Anhalt)	2492	4786	03496 212291		Mo 9:00–16:00; Di 9:00–17:00; Mi 9:00–16:00; Do 9:00–17:00; Fr 8:00–14:00
+38	Lohnsteuerhilfeverein Steuerring	Mühlenstraße 60	Köthen (Anhalt)	2501	4796	03496 405606		Di 9:00–12:30; Do 14:30–18:00; Feiertag zu
+0	Herr Dr. Ralf Hennen	Friedrichstraße 72	Köthen (Anhalt)	2532	4797	03496 511775		Mo 8:00–11:30, 15:00–18:00; Di 8:00–11:30, 15:00–17:00; Mi 8:00–11:30; Do 8:00–11:30, 15:00–18:00; Fr 8:00–11:30
+23	Dr. Baumgarten & Dr. Seide	Dr.-Krause-Straße 69	Köthen (Anhalt)	2505	4806	03496 4153886		Mo 7:30–13:00; Di 9:30–13:00, 14:00–18:30; Mi 7:30–12:30; Do 9:00–15:30; Fr 8:00–12:00
+78	Künstlerische Textilgestaltung e.V.	Weintraubenstraße 35	Köthen (Anhalt)	2509	4809
+23	Dr. Rüdiger Buchheim	Weintraubenstraße 12	Köthen (Anhalt)	2514	4811			Mo–Do 8:30–12:00, 15:00–18:00; Fr 8:30–12:00
+0	Herr Dipl. med. Florian Gernert	Weintraubenstraße 12	Köthen (Anhalt)	2514	4811	03496 404515		Mo–Do 8:30–12:00, 15:00–18:00; Fr 8:30–12:00
+24	Physiotherapie Köthen	Weintraubenstraße 12	Köthen (Anhalt)	2514	4811	034964051376	http://www.xn--physiotherapie-kthen-jbc.de	Mo–Do 7:30–18:00; Fr 7:30–13:00
+1	Dipl.-Med. Gerhard Thiele	Weintraubenstraße 12	Köthen (Anhalt)	2514	4812	03496 216899		Mo, Di 7:00–12:00, 13:00–18:00; Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–18:00; Fr 7:00–12:00
+1	Christian Barth	Weintraubenstraße 12	Köthen (Anhalt)	2514	4812	03496 404522		Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+87	Frühförderstelle der Lebenshilfe Dessau	Weintraubenstraße 14	Köthen (Anhalt)	2515	4814	03496 402930	www.lebenshilfe-dessau.de/fruehfoerderstelle.html
+80	Cine Circus			2517	4815
+87	Briefmarkensammlerverein Köthen 1877 e.V.	Dr.-Krause-Straße 8	Köthen (Anhalt)	2508	4817	03496 553947
+1	Dr. med. Sylvia Hölemann	Leipziger Straße 62	Köthen (Anhalt)	2493	4823	03496 218104		Mo 8:00–13:00, 14:00–17:00; Di, Mi 8:00–13:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+1	Elke Schulz Zahnarztpraxis	Augustenstraße 5	Köthen (Anhalt)	2526	4824	03496 212924		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–20:00; Fr 8:00–12:00
+23	Dr. med. Gerald Hölemann			2492	4824	03496 218172		Mo, Di 9:00–11:00, 15:00–17:00; Mi, Do 9:00–11:00
+38	TSV 06 Wörbzig e.V.	Franzstraße 11	Köthen (Anhalt)	2474	4824	03496 556876
+1	Dr. med. dent. Günter Borschel	Mittelstraße 49	Köthen (Anhalt)	2482	4827	03496 212083	www.zahnarztpraxis-borschel.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 14:00–20:00
+24	Physiotherapie Annett Giersberg	Karlstraße 49	Köthen (Anhalt)	2482	4829	03496554968	www.physiotherapie-giersberg.de	Mo–Do 8:00–18:00, Fr 8:00–12:00
+23	Frau Dipl. med. Angelika Meyer	Karlstraße 49	Köthen (Anhalt)	2483	4829	03496 557731
+23	Frau Sabine Pehle	Karlstraße 49	Köthen (Anhalt)	2482	4830	03496 557732		Mo 8:00–11:00, 14:00–16:00; Di 8:00–11:00; 14:00–17:30; Mi 8:00–11:00; Do 8:00–11:00, 14:00–16:00; Fr 8:00–12:00
+1	Zahnarztpraxis Dr. Michael Wieser	Augustenstraße 101	Köthen (Anhalt)	2514	4834	03496 212767		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+31	Pupees Thai-Massage	Friedrich-Ebert-Straße 4	Köthen (Anhalt)	2524	4836			Mo, Di 10:30–18:00; Mi–Fr 10:30–17:00; Feiertag zu
+75	Pro Dance Tanzstudio	Querstraße 15	Köthen (Anhalt)	2501	4837	01723272211	www.prodance-tanzstudio.de
+24	Physiotherapie Silke Leiser			2522	4837	03496 685335	http://www.physio-silke-leiser.de	Mo–Do 7:30–18:00; Fr 7:30–12:30; Feiertag zu
+1	Claudia Lippold	Dr.-Krause-Straße 40	Köthen (Anhalt)	2506	4838	03496 50330		Mo 9:00–13:00, 14:00–18:00; Di 7:30–10:30; Mi 8:00–12:30, 13:00–16:00; Do 7:30–13:30; Fr 7:30–13:00; Feiertag zu
+1	Frau Dipl.-Stom. Angela Brauer	Dr.-Krause-Straße 40	Köthen (Anhalt)	2506	4839	03496 50330		Mo, Mi 8:00–12:00, 13:00–15:00; Di, Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+24	Physiotherapie Corinna Matysiak	Dr.-Krause-Straße 40	Köthen (Anhalt)	2506	4839	03496 552678	http://www.physiotherapie-matysiak.de	Mo–Do 7:30–18:00; Fr 7:30–12:30; Feiertag zu
+87	1. Köthener Oldtimerstammtisch	Friedrichstraße 52	Köthen (Anhalt)	2541	4843
+33	Gesundheitsstudio Alte Fabrik	Dessauer Straße 9 - 10	Köthen (Anhalt)	2548	4845	03496212811	www.alte-fabrik-koethen.de	Mo 8:00–21:00; Di–Fr 9:00–21:00; Sa, So 10:00–13:00
+24	Physiotherapie Ellen Fleischer			2477	4848	03496 554968		Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+28,16	Psychotherapeutische Praxengemeinschaft			2528	4851	03496 210117
+1	Dr. Poppe			2522	4852
+66	Mitteldeutsches Sanitätsmuseum			2505	4866			Mo–So 14:00–18:00
+60	Bund Köthener Schützen 2000 e. V.	Leipziger Straße 37	Köthen (Anhalt)	2469	4874
+38,53	Kegelclub Lokomotive Köthen e.V.	Am Güterbahnhof 1	Köthen (Anhalt)	2452	4894	03496 700987	www.kc-lok.de	Mo, Do, So 14:00–20:00; Di, Mi 15:00–23:00; Fr, Sa 19:00–0:00
+46				2531	4909
+77	VHS-Bildungswerk	Hinsdorfer Straße 8	Köthen (Anhalt)	2504	4967	03496 410210	bildungswerk.de/koethen	Mo–Do 7:00–16:00; Fr 7:00–15:00; Feiertag zu
+23	Dr. Rüdiger Buchheim	Merziener Straße 13	Köthen (Anhalt)	2547	4979	03496 214175
+0	Allgemeinarztpraxis Ionescu	Bogenstraße 81	Giersleben	2633	603	034746 215
+56	Reitverein Bernburg-Roschwitz e.V.			2641	2649		reitverein-bernburg-roschwitz.com
+38,35	Karate Do und Gesundheitssport e.V.	Angerstraße 7	Köthen (Anhalt)	2581	4553	03496 217314
+24	Gudrun Steinecke	Maxdorfer Straße 26	Köthen (Anhalt)	2577	4630	03496211584
+31	Massagen- und Rainbow Reiki	Bandhauerstraße 14	Köthen (Anhalt)	2575	4640	03496 2049943
+24	Physiotherapie Fröschke	Bernburger Straße 17	Köthen (Anhalt)	2551	4689	03496 213648	http://www.physio-froeschke.de	Mo–Do 7:00–18:00; Fr 8:00–13:00
+1	Zahnarztpraxis Dr. Thomas Stephan	Bernburger Straße 17	Köthen (Anhalt)	2552	4689	03496 211491		Mo, Mi 8:00–14:00; Di, Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+39	Sport-Zentrum Ratswall Köthen			2588	4697
+38	Köthener Sport Verein 2009 e.V.	Ratswall 8B	Köthen (Anhalt)	2581	4698	03496 218072	www.koethenersv2009.de
+38,39	Cöthener Hockeyclub 02	Ratswall 8	Köthen (Anhalt)	2588	4716	03496 509806	chc02.de
+40	Köthener Badewelt	Ratswall 9	Köthen (Anhalt)	2595	4739
+0	Dr. Julia Rosenkranz			2565	4741
+26	Ergotherapie Hönig			2558	4746
+1	Dipl.-Stom. Heike Mauth	Wallstraße 64	Köthen (Anhalt)	2554	4749	03496 216891		Mo–Mi 8:00–12:00, 14:00–18:00; Do, Fr 8:00–12:00
+54	Minigolf-Anlage am Ratswall			2590	4765
+60	Priviligierte Schützengilde zu Köthen von 1443 e.V.	Augustenstraße 39	Köthen (Anhalt)	2573	4823	03496 21 33 11
+19,15	Dr. med Deeba Irshad Bhat	Kastanienstraße 23	Köthen (Anhalt)	2555	4859	03496 218172		Mo, Mi, Do 8:00–13:00; Di 8:00–13:00, 14:00–17:00
+23	Dr.med. Andreas Schütte	Akazienstraße 12	Köthen (Anhalt)	2572	4886			Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+23	Frau Dr. med. univ. Pecs Sylke Matthias	Akazienstraße 14	Köthen (Anhalt)	2561	4889	03496 210283		Mo 8:30–12:00, 14:00–16:00; Di 8:30–12:00; Mi 8:30–12:00; Do 14:00–17:30; Fr 8:30–12:00
+1	Zahnarzpraxis Oertel	Siedlung 240b	Giersleben	2686	557	034746 266		Mo–Mi 8:00–12:00, 14:00–18:00; Di, Fr 8:00–12:00; Sa, So, Feiertag zu
+45				2684	1952
+38,42	1. TC Trinum			2733	4147
+38,60	Privilegierte Schützengilde zu Cöthen von 1443 e.V.	Güterseeweg	Köthen	2681	4770	03496213311	www.xn--psg-kthen-47a.de
+72	Ortsteilbibliothek Aderstedt	Hauptstraße 8	Bernburg	2819	1981			Di 17:00–18:00; Mo–Mi, Fr–So, Feiertag zu
+40	Erlebnisbad "Saaleperle"	Am Stadtbad 65	Bernburg	2791	2122		www.bernburger-freizeit.de/freizeit-kultur/erlebnisbad/	14.–31. Mai Mo–Fr 11:00–19:00; 14.–31. Mai Sa, So, Feiertag 10:00–19:00; 1. Jun–30. Aug Mo–So, Feiertag 9:00–20:00; 31. Aug–6. Sep Mo–So, Feiertag 10:00–19:00
+44				2792	2129
+46				2783	2134
+38,41,46,48,61,60	SG Neuborna 62	Friedrich-List-Straße 29	Bernburg	2834	2191	03471 319170	www.sg-neuborna62.de
+22	Ameos Klinikum Bernburg	Kustrenaer Straße 98a		2824	2353		www.ameos.eu/standorte/ameos-ost/bernburg/ameos-klinikum-bernburg/
+33	Atrium	Kalistraße 11	Bernburg	2768	2361	034716242020	www.atrium-bernburg.de	Mo–Fr 6:00–0:00; Sa–So 9:00–18:00
+45				2780	2391
+3	Dr. Andrea Otto			2806	2536
+38	Zentrum für Sport und Gesundheit	Heinrich-Rau-Straße 10	Bernburg	2784	2538	01794588091
+50				2766	2562
+42	BEST Sport und Tourismuspark			2906	2022
+67	Keßlerturm	Ilberstedter Straße	Bernburg (Saale)	2930	2159
+22	Waldklinik	Keßlerstraße 8	Bernburg	2935	2184	03471 365 0	www.waldklinik-bernburg.de
+46				2932	2192
+39	PSV Bernburg			2937	2207
+33	HIGHLIGHT	Krumbholzallee 8	Bernburg	2943	2209	03471 366486	www.highlight-bernburg.de	Mo–Fr 8:30–21:00; Sa, So 9:00–13:00
+53	Sport- & Freizeitpark Wilhelmsgarten	Krumbholzallee 8	Bernburg	2944	2213	03471 36 61 81	www.wilhelmsgarten.de
+38,42	TC Krumbholz Bernburg e. V	Krumbholzallee	Bernburg	2914	2222	0347130180	www.tc-krumbholz.de
+38	Polizeisportverein Bernburg e.V.	Krumbholzallee 8	Bernburg	2939	2223	03471366180	http://psv-la-bernburg.de
+38,41,39	TV Askania Bernburg e.V.	Krumbholzallee 5	Bernburg	2925	2237	03471366019	http://www.tva-bernburg.de
+22	Maßregelvollzug Bernburg			2868	2244
+22	SALUS Fachklinikum Bernburg	Olga-Benario-Straße 16-18	Bernburg	2868	2270	03471343	www.salus-lsa.de/kliniken-einrichtungen-leistungen/fachklinikum-bernburg/
+38	Bernburger Maritimer Club	Brunnenstraße 12	Bernburg	2904	2272	01511 4501527	http://www.maritimer-club.de
+38,40	MBSV Wasserwandern Bernburg e. V.	Brunnenstraße 14	Bernburg	2906	2275	01636338978	wasserwandern-bernburg.de
+64	Tiergarten Bernburg			2943	2281		www.tiergarten-bernburg.de
+38,57	Bernburger Ruderclub e V	An der Überfahrt 2b	Bernburg	2917	2293	03471315081	www.bernburger-ruderclub.de
+39	Turnhalle Töpferwiese Gymnasium Carolinum	Brunnenstraße	Bernburg	2913	2303	03471622707	www.carolinum.net
+57	Funda - Bootsverleih			2924	2311		fundaboat.de	März–Nov: Fr–Mo ab 10:00; Di–Do nach Vereinbarung
+66	Museum Schloss Bernburg	Schloßstraße 24	Bernburg	2937	2343		museumschlossbernburg.de	Nov–März Mo–So 10:00–16:00; Apr–Okt Mo–So 10:00–17:00
+73	Vera Böhlk Musikpädagogik Bernburg	Schloßstraße 24	Bernburg	2936	2348		www.music-a-vera.de
+67	Eulenspiegelturm			2943	2349
+73	Musikschule Bernburg e.V.			2940	2352		www.musikschule-bernburg.com
+38,35	Kampfsportzentrum Bernburg e.V.	Waisenhausstraße 15	Bernburg	2915	2357	017631414984	www.ksz-bernburg.de	Mo 16:30–18:00; Di 18:00–19:30; Do 18:00–19:30; 16:00–22:00
+79	Carl-Maria-von-Weber-Theater	Schloßstraße 20	Bernburg (Saale)	2946	2368		www.theater-bernburg.de
+79	Metropol	Theaterstraße 15	Bernburg	2944	2374	03471 356490	www.theater-bernburg.de
+23	Dipl. Med. Cornelia Bieling			2937	2376			Mo–Fr 7:00–12:00
+38	RTC Bären e.V	Kustrenaer Straße 61	Bernburg	2876	2379	03471373356
+38,35	Kampfsport Verein Bernburg e.V.	Kustrenaer Straße 29	Bernburg	2901	2386		http://www.ksv-bernburg.de
+23	Dipl. Med. Christel Sieckmann			2949	2414
+33	SportPlatz	Steinstraße 1	Bernburg	2925	2415	01783461425	http://www.personal-training-bernburg.de	Mo–Fr 8:00–20:00
+23	Dr. med. Heiko Bauer			2943	2417
+7	Dr.med. Ulrike Kley			2949	2417
+1	Jürgen Schumann			2941	2418
+72	Stadtbibliothek Bernburg	Lindenplatz 5	Bernburg	2938	2420	03471 623001	www.bibliothek-bernburg.de	Mo 14:00–18:00; Di, Do, Fr 10:00–18:00; Mi, Sa 10:00–12:00; So, Feiertag zu
+80	Capitol	Auguststraße 14	Bernburg	2936	2451	03471 623832	www.capitolbernburg.de	So–Do 14:00–22:30, Fr–Sa 14:00–0:00
+38,41	Bernburger Fußball Club e.V.	Lindenstraße 25	Bernburg	2915	2453
+33	ACADEMY	Karlstraße 24	Bernburg	2928	2464	034716269841	www.academy-bernburg.de	Mo–So 6:00–24:00
+39	Grundschule Franz-Mehring Sporthalle	Hohe Straße 15	Bernburg	2911	2466
+34,33	Kundalini Yogazentrum	Zepziger Straße 23-25	Bernburg (Saale)	2890	2467	01797316327	www.yoga-zentrum-bernburg.jimdo.com
+38,52,53	Kegelklub Eintracht 92 Bernburg e.V.	Karl-Marx-Straße 8	Bernburg	2855	2509	03471312410
+38	WSF · Wrestling Sports Federation	Hegebreite 21	Bernburg (Saale)	2948	2573	034716284336	wsf-wrestling.de
+72	Stadtarchiv Bernburg	Thomas-Müntzer-Straße 1c	Bernburg	2850	2605
+38,60	Bernburger Schützenverein			2922	2632		www.bernburger-schuetzenverein.de
+45				2978	1131
+0	Frau Dipl.-Med. Birgit Wunderlich	Plan 6	Ilberstedt	2992	1699			Mo–Fr 7:00–11:30
+33	Lady Fitness	Breite Straße 71	Bernburg	3033	2302	03471 353262	http://www.lady-fitness-bbg.de	Mo 8:30–20:30; Di 8:45–20:30; Mi 9:00–20:30; Do 9:45–20:30; Fr 10:00–18:30
+78	Hotel Wien – Freiraum für Bewegung - Kulturzentrum für Bernburg	Krumbholzstraße 18-19	Bernburg	2988	2355		hotelwien.wordpress.com
+86	Schüler- und Freizeitzentrum Schülerland	Große Einsiedelsgasse 6a	Bernburg (Saale)	2962	2388		stejh.de/sfz-schuelerland
+39	Bruno Hinz Sporthalle	Vor dem Nienburger Tor 3	Bernburg	3013	2389	03471 353866
+38,47	SV Anhalt Bernburg e.V.	Nienburger Straße 16	Bernburg	3019	2393	03471351076	www.sv-anhalt-bernburg.de
+38,41	SV Rot-Weiß Bernburg-Dröbel e.V.	Große Einsiedelsgasse 7	Bernburg	2964	2395	03471624569
+1	Dipl.-Stom. Milan Liewehr			2953	2402
+5	Dr. med. Maria-Barbara Müller			2955	2404
+23	Dr. med. Olaf Latuscynski			2953	2409
+8	Dipl. med. Oliver Anton			2957	2409
+23	Dr. med. Heike Hüfner			2958	2411
+23	Dipl.-Med. Rebekka Liebaug			2954	2418
+23	Schmidt			2960	2421
+23	Dr. Pietschmann			2961	2421
+50,45	Bernburg Skateplatz	Annenstraße 6	Bernburg	2996	2426
+40	Schwimmhalle Bernburg		Bernburg	2989	2433	03471622098	www.bernburger-freizeit.de/Schwimmhalle.php	Mo–So 9:00–18:00
+3	Dipl.-Med. Marlis Johne			2955	2434
+1	Imbritt Zeidler			2965	2436
+23	Vaisbord			2965	2437
+1,2	Kiefermitte Bernburg			2969	2448
+86	Theodor-Hey-Haus der Kulturstiftung Bernburg	Friedrichstraße 27		2996	2454
+1	Dr. med. dent. Fred Döring			2974	2467
+1	Dipl.-Stom. Uwe Simon			2981	2470
+1	Dipl.Stom. Christian Johne			2967	2479
+33	Family-Fitness	Friedensallee 55	Bernburg	2981	2480	03471312204	www.family-fitness-bernburg.de	Mo–Fr 9:00–21:00; Sa 9:00–14:00; So 10:00–13:00
+23	Dr. Guntram Hennicke			2981	2546
+38	SV Serum Bernburg 1962 e.V.	Hegebreite 11	Bernburg (Saale)	2961	2569	03471626537	http://svserumbernburg.de
+85	Schäferhundverein Bernburg e.V.	Teichweg 6	Bernburg (Saale)	2975	2637		www.hundesportverin-bernburg.de
+45				3127	4057
+39	Oberdorf-Halle	Kastanienweg	Bernburg	3236	2045
+72	Hochschulbibliothek	Strenzfelder Allee 28	Bernburg	3240	2077			Mo–Fr 6:00–22:00
+1	Zahnarztpraxis Ohlinger	Rathmannsdorfer Straße 6	Staßfurt	3256	775	03925 301812
+83	Leopoldshall III			3327	899
+46				3347	2591
+40	Freibad Nienburg			3347	2597
+39	FSV "Eiche" Pobzig	Zuchauer Weg 2	Nienburg (Saale)	3279	3482
+87,66	Eisenbahnfreunde Traditionsbahnbetriebswerk Staßfurt	Güstener Weg 13	Staßfurt	3368	892	03925 383800	lokschuppen-stassfurt.de
+47	Sporthalle "Paul Merkewitz"	An der Liethe 1 a	Staßfurt	3380	1228
+39	Salzland Center			3501	784
+50				3541	795
+64	Tiergarten Staßfurt	Luisenplatz 11	Staßfurt	3476	805	03925 323063	www.tiergarten-stassfurt.de/tiergarten/	Feiertag, Mo–So 9:00–16:00
+79	Salzlandtheater	Tränental 6	Staßfurt	3520	849	03925 320018	www.salzlandtheater.de
+66	Stadt- und Bergbaumuseum	Pestalozzistraße 6	Staßfurt	3509	851
+7	Harald Jahns			3528	889
+4	Kathrin Jahns			3528	890
+6	Dr.med. Olaf Ulbricht	Blumenstraße 8	Staßfurt	3522	907
+22	Klinikum Staßfurt			3531	929	03925 262 0	www.kkl-as.de
+63	Modellflugplatz Hohenerxleben			3530	1220
+73	Kreismusikschule „Béla Bartók"	Am Schütz 5	Staßfurt	3614	548	03471 684624510	musikschule-salzlandkreis.de/service/stassfurt
+67	Rodelberg			3612	568
+38	Sportbüro HC Salzland 06	Straße der Solidarität 2	Staßfurt	3637	622
+66	Rundfunk- und Fernsehgerätesammlung Staßfurt	Löderburger Straße 73	Staßfurt	3619	682	03925 289280	rft-verein-stassfurt.de	Mo–Do 8:00–14:00; Fr 8:00–12:00; 1. Sa im Monat 9:30–12:30
+33	Taifun Fitnesscenter			3613	768
+66	Fahrzeugmuseum Staßfurt	Berlepschstraße 14	Staßfurt	3591	1015	03925 9469601	http://museum-stassfurt.de	Fr–So 11:00–18:00; nach Vereinbarung
+39	Turnhalle	Förderstedter Straße 35	Nienburg (Saale)	3552	2016
+55	Acamed-Golfplatz			3587	2047			Mo–Fr 7:00–21:00; Sa, So, Feiertag 7:30–20:00
+86	Bürgerhaus der Gemeinde Zuchau			3557	3566
+1	Michael Grüneberg			3776	375
+24	Physiotherapie Thomas Köppe			3965	1350
+22	Saale-Krankenhaus Calbe			4041	2682		krankenhaus-calbe.de
+0	Silvia Zähle Fachärztin für Allgemeinmedizin			3990	2746			Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi 8:00–12:00; Fr 8:00–12:00, 13:00–14:30
+66	Modellsammlung "Historische Calbenser Gebäude"			4015	2750
+0	Dipl. med. Sigrun Friedrich	Friedrich-Ebert-Straße 1	Calbe (Saale)	4109	2788
+45				4065	2807
+39	Heger-Sporthalle	Große Angergasse 5	Calbe (Saale)	4068	2815	039291 77837	www.calbe.de/freizeit-sport/sportstaetten/hegersporthalle.html
+40	Schwimmbad Heger	Heger 2/3	Calbe (Saale)	4095	2879	039291 769431	www.calbe.de/freizeit-sport/schwimmbad-heger/index.html
+38,44,41,46,48	Zentrale Landsport Gemeinschaft Atzendorf	Am Teich 3	Staßfurt	4163	941	039266 94691	www.zlg-atzendorf.de
+16	Kopf, Bauch & Wir	Hauptstraße 26	Staßfurt	4199	994	039266 990888	www.kopf-bauch-wir.de
+67	Bismarckturm	Wartenberg 8	Calbe (Saale)	4166	2190			Sa 14:00–17:00; So 10:00–17:00
+22	Hausarztteam NL Rosenburg	Hauptstraße 45	Groß Rosenburg	4157	3865
+23	Arzt			4158	3865
+39	Sportplatz des Dorfgemeinschaftshauses Breitenhagen			4213	4478
+45				4317	71
+66	Burgmuseum			4289	3855		burg-rosenburg.jimdofree.com/rundgang/museum-modell/
+0	Dres. med. Wolfgang und Cristiane Rössner			4504	599			Mo 16:00–19:00; Di 9:00–11:00; Mi 8:30–12:00; Do 15:00–16:30; Fr 14:30–17:00
+66	Museum für Bodenschätzung			4494	1747
+53	Bowlingbahn	Schützenstraße 20	Bördeland	4539	2143	039297 20601
+39	Sportzentrum "Am Mühlberg"	Zenser Straße 1	Bördeland	4478	2425		gem-boerdeland.de/einrichtung.htm
+72	Bibliothek Kleinmühlingen	Große Graue 13	Bördeland	4486	2431
+66	Radsportmuseum "Course de la Paix"	Grabenstraße 20	Bördeland	4471	2445	039291 465570	www.friedensfahrt-museum.de	Mi, So 13:00–17:00; Mo, Di, Do–Sa zu
+41	TSV Grün-Weiß Kleinmühlingen/Zens			4496	2506
+85	HSV Barby e.V.			4629	3957
+60	Bürger-Schützen-Gilde "Herzog Heinrich" zu Barby e. V.	An der Fähre 1	Barby (Elbe)	4619	3984		www.buergerschuetzengilde-barby.de
+57	SSV Blau-Weiß Barby e.V. Bootshaus			4592	4056
+39	Sportplatz Walternienburg			4649	4327
+1	Ines Holbaum	Am Sportplatz 1	Bördeland	4740	2054		http://www.zahnarztpraxis-hohlbaum.de
+40	Seepark Barby			4717	3604
+23	Rehabilitationsklinik Barby			4719	3829
+80	Cinema Barby	Goethestraße 8	Barby	4677	3834		cinema-barby.de	Öffnungszeiten zu Veranstaltungen: www.cinema-barby.de
+0	Dr. med. Christa Hildebrand			4677	3838
+1	Janet Celba			4672	3849			Mo 7:30–12:00, 14:00–19:00; Di 13:00–18:00; Mi 7:00–13:00; Do 7:30–15:00; Fr 7:30–12:00
+39	Sporthalle Grundschule am Prinzeßchen			4721	3859
+0	Praxis Schmalenberger	Marktplatz 3	Barby	4664	3868		praxis-schmalenberger.de
+38,60	Bogenschießen			4658	4349
+41	Vereinsheim FSV Blau Weiß Biere			4774	1533
+86	Bürgerhaus Eggersdorf			4766	2089
+46	SVP Beachcenter			4840	3557
+67	Bismarckturm Schönebeck	Bierer Berg	Schönebeck (Elbe)	4904	1951
+64	Tierpark "Bierer Berg"			4911	1960		www.bierer-berg.de	Okt–Apr: Mo–So, Feiertag 9:00–17:00; Mai–Sep: Mo–So, Feiertag 9:00–18:00
+79	Freilichtbühne Bierer Berg			4914	1967
+68	Strand			4906	4208
+75	Zur Scheune	Seestraße	Zerbst/Anhalt	4877	4277
+24	Praxis für Physiotherapie Gehrke	Unseburger Weg 30	Sülzetal	4958	327	039205 40998
+1	Zahnarztpraxis Siegel	Breite Straße 28a	Sülzetal	4979	353	039205 23207
+3	Praxis für Frauenheilkunde Hildebrandt	Breite Straße 28b	Sülzetal	4980	355	039205 20878
+41	Klemens Fendler Sportforum			4959	371
+0	Gemeinschaftspraxis Bischoff & Schubert	Bahrendorfer Weg 24a	Sülzetal	4979	381	039205 21226	http://praxis-kurch-bischoff.de	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 14:00–16:00; Do 8:00–12:00, 16:00–18:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Deike	Bahrendorfer Weg 24a	Sülzetal	4980	381	039205 21361	www.zahnarzt-deike.de	Mo 8:00–12:00; 16:00–18:00; Di, Fr 8:00–12:00; Mi, Do 8:00–12:00, 14:00–17:30; Sa, So, Feiertag zu
+0	Facharzt für Allgemeinmedizin Seidlitz	Weizengrund 3	Sülzetal	4964	390	039205 23208	dr-seidlitz-suelzetal.de	Mo, Do 8:00–12:00, 14:30–18:00; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+26	Praxis für Ergotherapie Herzig	Rispenweg 5	Sülzetal	4959	439	039205 279002	http://bianca-rothe.de
+66	Heimatstübchen, Stemmern			4968	726
+41,33,46	MTV-Welsleben	Turnplatz 13	Bördeland	4990	1335	039296 20206	www.mtv-welsleben.de
+10	AMEOS Klinikum Schönebeck - Innere Medizin			4962	2168
+0	Dr. Alesandra D'Alessandro			4987	2177
+44				4951	2178
+22	Rehabilitationsklinik Bad Salzelmen	Badepark 5	Schönebeck (Elbe)	4978	2193		www.rehaklinik-bad-salzelmen.de
+33	Fitomat Schönebeck	Calbesche Straße 31	Schönebeck (Elbe)	4969	2251	03928 4211599	fitomat-schoenebeck.de/fitomat-schoenebeck-calbesche-strasse-31/
+67	Aussichtsplattform Ringheiligtum Pömmelte			4965	3006

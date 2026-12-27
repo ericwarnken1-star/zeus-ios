@@ -1,0 +1,110 @@
+39	Sporthalle Gymnasium			45	2994
+41,45,46,44	Mehrzwecksporthalle			37	2996
+67	Ritter Kuno von Falkenstein-Blick			99	2886
+36				124	2900
+49	Kletterwand Freeclimbing			108	2905
+67	Große Kanzel			130	2953
+67	Beilsturm Turm			106	2959
+23	Gesundheitszentrum Neuerburg	Bitburger Straße 17	Neuerburg	75	2983	06564 69 17200	http://gesundheitszentrum-neuerburg.de
+72	Günther Förg	Hauptstraße 7	Weidingen	131	3790
+67	Leien			221	4174
+44				282	2735
+42	Tennis-Club Rot-Weiß Neuerburg 1979 e.V.			270	2750
+40	Aqua-Fun Neuerburg	Freizeitanlagen in der Enz 23	Leimbach	275	2755	06564 69115	neuerburg-eifel.de/index.php/freizeit-erlebnisbad	Mo–Fr 12:00–19:00; Sa–So 10:00–19:00; Schulferien Mo 12:00–19:00; Di–So 10:00–19:00
+38	SV Ringhuscheid 1960 e.V.			636	3372
+46				737	2073
+49	Hochseilgarten Waldpark Eifel			733	2080
+39	Stock car			660	3162
+86	Bürgerhaus Scheidchen	Waxweiler Straße 2	Lauperath	845	3236
+67	Prümtalblick			805	3921
+0	Dr. med. Jörg Barte	Rote-Kreuz-Straße 6	Arzfeld	892	2723	06550 92620		Di, Mi, Fr 8:00–13:00; Mo, Do 8:00–12:00, 16:00–18:00
+40	Freibad Waxweiler			924	3601
+66	Devonium			924	3629
+0	Dr. Markus Kremer	In der Gauch 29	Waxweiler	924	3721	06554 7997
+56	Jakobushof	Hauptstraße 39	Lambertsberg	931	3969
+0	Dr. Klaus Spies	Auf Staudigt 22	Waxweiler	966	3590	06554 92500
+61,53	Gasthaus Pütz	Kirchweg 9	Eschfeld	1129	2004	06559 250
+67	Lichtenborner Höhe			1148	2858
+38	FSV Eschfeld			1158	1989		www.fsv-eschfeld.de
+41	Sportplatz Eschfeld		Eschfeld	1160	1998
+38,41	FC Lützkampen		Lützkampen	1531	1838
+64	Eifel-Zoo	Reinigseifen 2	Lünebach	1521	3283		eifelzoo.info	Mo–So 10:00–18:00
+0	Dr. Ess	Auf dem Hostert 19	Schönecken	1539	4677	06553 2319		Mo–Fr 8:00–11:00, Di, Do 16:00–18:00
+1	Dr. Husemann			1548	4680	06553 2254		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+78	Museum in der wArtehalle			1578	1468		kult-our-tal-museum.de
+60	Schiesskino			1641	2060
+66	Freilicht-Eisenbahnmuseum Pronsfeld			1604	3334			Immer offen
+1		Bahnhofstraße 1	Pronsfeld	1616	3350	06556 676
+24	Christina Backes Physiotherapie			1581	4649
+0	Dr. Becker	Teichstraße 3	Schönecken	1572	4651	06553 2248		Mo–Fr 8:00–12:00, Mo, Di 14:00–17:00, Do 15:00–18:30
+67	Wilhelmshöhe			1595	4665
+39	Turnhalle			1571	4699
+86	Bürgerhaus Watzerath	Im Ehmet 1	Watzerath	1833	3604
+63	Modellflugplatz Giesdorf			1764	4634		http://www.mfv-pruem.de
+65	Skulpturenpark Kruft Niederprüm	St.-Vither-Straße 62	Prüm	1950	4091	06551 981638	www.skulpturenpark-kruft.de
+39	Stadion "In der Dell"			2028	4141
+33	FIT INN	Bahnhofstraße 20	Prüm	2050	4233
+22	St. Joseph-Krankenhaus Prüm			2119	4102	06551 15 0	http://www.krankenhaus-pruem.de
+5	Dr. Akst			2104	4159	06551 985223
+80	Eifel-Kino-Center Prüm	Tiergartenstraße 41	Prüm	2080	4182
+23	Dr. Kaldenbach			2080	4192	06551 541
+78	Konvikt - Haus der Kultur			2056	4209	06551 965814
+52				2130	4221
+44				2129	4222
+0,14	Dr. Zwerenz / Dr. Schier	Fuhrweg 25	Prüm	2058	4228	06551 95260
+4	Dr. Stahl / Dr. Hoffmann	Fuhrweg 25	Prüm	2058	4229	06551 971000
+3	Dr. Anna Maria Zwerenz	Fuhrweg 25	Prüm	2058	4229	06551 95260		Mo–Fr 7:30–12:00, Di, Do 14:00–18:00, Fr 14:00–15:30
+54	Minigolf			2139	4234
+45,46				2138	4238
+1	Dr. Wehse	Gartenstraße 20	Prüm	2085	4245
+1	Dr. Sebastian Telkes	Ritzstraße 1	Prüm	2080	4258			Mo, Di, Do 8:00–12:00, Mo, Di, Do 14:00–18:00, Fr 8:00–15:00
+0	Allgemeinmediziner Dr. Ebbertz & Dr. Ernst-Keen	Teichstraße 41	Prüm	2109	4273	06551 971200
+86	Haus der Jugend	Prümtalstraße 3	Prüm	2086	4275
+40	Freizeitbad Kurcenter Prüm			2108	4285	06551 96540	http://www.schwimmbad-pruem.de
+67	Eifel-Blicke			2229	4132
+23	Dr. med. Martin Scharm			2166	4185	06551 95770
+23	Salko Balihodzic			2167	4185	06551 980317
+24	Jan Burg			2166	4186	06551 4265
+39	Skateboard field			2172	4349			Immer offen
+42	Tennisclub Prüm e.V.			2179	4380
+40	Waldfreibad Prüm			2200	4404
+86	Bürgerhaus Dausfeld	Jakob-Fugger-Straße 5	Prüm	2158	4437
+44				2284	2061
+66	Besucherbergwerk Mühlenberg Stollen			2320	2856
+39	Turnhalle Weinsheim	Dausfelder Straße 8	Weinsheim	2260	4673
+67	Eifelblick			2381	3302
+67	Panoramablick Gondenbrett			2388	4221
+67	Eifelblick Schwarzer Mann			2472	3434
+56	Angelika Klein			2920	4909
+86	Bürgerhaus	Ulmenstraße 23	Ormont	3264	4433
+44				3264	4435
+45				3273	4440
+23	Dr. Valentina Deleski	Trierer Straße 20	Hallschlag	3515	4391	06557 900686
+60	St. Hubertus Schützenverein Hallschlag			3564	4433
+44				3599	4630
+46				3589	4659
+36				3588	4660
+38	SRV Kronenburg e.V.	Seeuferstraße 2a	Dahlem	3581	4668		http://www.srv-kronenburg.de/index.htm
+44				3614	4726
+52				3594	4739
+44				3590	4739
+45				3593	4742
+67	Sternenblick „Sternenstaub“			3680	4816
+32	Hebammenpraxis "Eifelwunder" Melanie Ströder	Kronenburger Straße 19	Dahlem	3711	4916	0170 34 910 79	hebammenpraxis-eifelwunder.de
+36				3712	4939
+44				3712	4940
+52				3714	4943
+45				3814	4589
+86	Bürgerhaus Berk	Dorfstraße 3	Dahlem	3841	4613
+56	Gestüt Quarter-B51	An Mospelt 8	Dahlem	4012	4579		quarter-b51.jimdofree.com
+67	City Tower			4085	3732			Immer offen
+49	Boulder wall			4085	3732
+66	Wetterpark	Am Weißer Stein 29	Hellenthal	4101	3737		www.wetterpark-weisser-stein.de
+67	SkyTower			4099	3738
+66	Besucherbergwerk Grube Wohlfahrt		Hellenthal	4331	4528		http://www.grubewohlfahrt.de	Feiertag, Mo–So 10:00–16:00
+44				4785	4244
+67	EifelBlicke			4771	4662
+23	Drs. Henrich, Suhr, Trimborn			4907	4415
+72	Gemeindebücherei			4900	4491			Di 15:00–17:00; So 10:30–12:00
+79	Waldbühne			4992	4278
+64	Wildfreigehege Hellenthal	Wildgehege 1	Hellenthal	4993	4287	02482 7240	http://www.greifvogelstation-hellenthal.de	Apr–Okt Mo–So, Feiertag 9:00–18:00; Nov–März Mo–So, Feiertag 10:00–16:00

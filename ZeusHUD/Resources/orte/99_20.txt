@@ -1,0 +1,795 @@
+23	Schreibelmayer	Berliner Straße 16	Bad Windsheim	21	4078	09841 5001
+78	Jugendtreff Schneiderscheune	Spitalwall 10	Bad Windsheim	26	4131		www.jugendtreff-schneiderscheune.de
+66	Spitalkirche / Museum Kirche in Franken	Rothenburger Straße 16	Bad Windsheim	7	4148		www.badwindsheim-evangelisch.de/pfarreien/bad-windsheim/kirchen.html
+73	Musikschule im Landkreis			13	4175			Di, Mi, Fr 9:00–11:00
+6	Thomas W. Schmidt, Karin+Peter Fischer	Schüsselmarkt 1	Bad Windsheim	28	4179			Mo–Fr 9:00–12:00, Mo, Di 14:00–17:00, Do 14:00–17:00
+24	AlfaFit			13	4183
+72	Stadtarchiv			27	4183
+21,10	Internistische Gemeinschaftspraxis, Dialyse-Centrum	Klosterplatz 1-2	Bad Windsheim	30	4185	09841 66670	www.dialysebw.de
+1	Svetla Kazarow	Schüsselmarkt 4a	Bad Windsheim	32	4186
+72	Stadtbibliothek			29	4187
+86	Haus der Begegnung	Husarengasse 1	Bad Windsheim	28	4190
+66	Reichsstadtmuseum			9	4211
+45				16	4228
+72	Kreisbücherei	Friedensweg 24	Bad Windsheim	20	4235	09841 4966	kreisbuecherei-nea-bw.internetopac.de	Di 10:00–13:00, 14:00–19:00; Mi 10:00–13:00, 14:00–17:00; Do 10:00–13:00, 14:00–19:00; Fr 10:00–13:00
+1	Die Zahnärzte am Neumühlenweg	Neumühlenweg 9	Bad Windsheim	2	4251	09841 3467	http://www.die-zahnaerzte-am-neumuehlenweg.de
+45				19	4283
+50				21	4283
+46				9	4508
+39	SV Bieberehren			119	73
+41	SV Hohlach			76	1461
+55	Golfclub "Reichsstadt Bad Windsheim"			106	3873	09841 5027	www.golf-bw.de
+55	6-Loch Platz			117	3966
+52				102	4099
+36				107	4105
+22	Dr. Becker Kiliani-Klinik	Schwarzallee 10	Bad Windsheim	93	4109
+54	Minigolf im Kurpark	Minigolfplatz 1	Bad Windsheim	72	4137	098415395
+22	Frankenland-Klinik	Schwarzallee 1	Bad Windsheim	86	4138	09841 95102	www.frankenland-klinik.de
+24	Marc Möller			57	4142
+40	Franken-Therme	Erkenbrechtallee 10	Bad Windsheim	137	4142	09841 40300	http://franken-therme.net	Mo–So 9:00–22:00
+40	Salzsee			142	4151
+86	Haus Martha & Maria St. Bonifaz - Erzbischöfliches Jugendamt	Nordring 20	Bad Windsheim	60	4180
+87	Karnevalsgesellschaft Windshemia	Im Häspelein 6	Bad Windsheim	109	4183		windshemia.de
+49,40	Kletterzentrum Bad Windsheim	Sporthallenweg 12	Bad Windsheim	58	4226			Mo–Do 16:30–22:00, Fr 15:00–22:00, Sa–So 10:00–21:00; Feiertag 10:00–21:00
+40	Schwimmhalle			66	4228
+39	Dreifach-Turnhalle	Galgenbuckweg 8	Bad Windsheim	62	4231
+33	Life Fitnesspark	Matthäus-Merian-Straße 5	Bad Windsheim	102	4239	09841 689644	http://life-parks.de/badwindsheim.htm
+67	Galgenbuck			84	4309
+67	Bad Windsheim-Blick			60	4980
+63,40	Modellflugplatz Bad Windsheim			153	3860
+22	Klinik Bad Windsheim			152	4112	09841 990	www.kliniken-nea.de/medizin-pflege/klinik-bad-windsheim
+23	Praxis Dr. Deichhardt	Waldstraße 19	Ipsheim	244	4871	09846 222	www.deichhardt.de
+67	Alter Berg			271	361
+66	Feuerwehrmuseum			342	673		http://www.feuerwehrmuseum-schloss-waldmannshofen.de	Sa 14:00–17:00; So [1, 3] 14:00–17:00; nach telefonischer Vereinbarung; Nov–Dez zu; Jan–März zu
+60	Schützenhaus Adelhofen		Simmershofen	341	1613
+63	Modellflugplatz Segelflugverein Uffenheim			256	2297
+60	Schützenverein Ipsheim	Am Kuhwasen 9	Ipsheim	292	4852
+1	Dentalzentrum Ipsheim	Saadstraße 1	Ipsheim	321	4917	09846 1566	www.dentalzentrum-ipsheim.de	Mo–Fr 8:00–13:00, Mo–Fr 14:30–19:00
+23	Praxis Altenburg	Eichenstraße 36		264	4919			Mo, Do 9:00–12:00, 16:00–19:00; Di, Mi, Fr 9:00–12:00
+38	TC Uffenheim			415	2211
+45				429	2232
+45				414	2235
+46				414	2239
+40	Hallenbad Uffenheim			411	2252		www.uffenheim.de/erleben/sport-freizeiteinrichtungen/hallenbad
+40	Freibad Uffenheim			435	2254	09842 985881		Mo–So, Feiertag 10:00–20:00, Di, Do 6:30–9:00
+38,41	1. FV Uffenheim 1926 e.V.			433	2262
+0	Arztpraxis Hoog	Im Krämersgarten 4	Uffenheim	421	2282
+66	Gollachgaumuseum Uffenheim	Schlossplatz 5	Uffenheim	431	2284	09842 952858	gollachgaumuseum.de
+72	Stadtbücherei Uffenheim	Schlossstraße 3	Uffenheim	449	2285	09842 952489		Mo, Mi, Fr 15:00–18:00, Mo 11:30–14:00, Mi 9:00–11:00
+28	Praxisgemeinschaft Hemm - Hofmann	Sparkassenstraße 2	Uffenheim	431	2303
+39	TaekWondo Schule	Friedrich-Ebert-Straße 2	Uffenheim	446	2307
+0	Hausarztpraxis Lohs	Ringstraße 3	Uffenheim	448	2329	09842 97880	praxis-lohs.de
+22	Heiligenfeld Klinik	Krankenhausstraße 1	Uffenheim	421	2354		www.heiligenfeld.de
+8	Promediz	Krankenhausstraße 1a	Uffenheim	417	2357	09842 209200
+39	Frankenhüpfer	Südring 31	Uffenheim	406	2466	09842 9531005	www.frankenhuepfer.de
+46				421	4678
+40	Freibad Baldersheim			522	386	09335 998838
+52	Boccia-Platz am Spitalgarten			527	622
+66	Fränkisches Spitalmuseum Aub	Hauptstraße 33	Aub	529	629		www.spitalmuseum.de
+1	Dr. K. Hellmuth			519	644
+78	ars-musica			524	656	09335 999 10	www.ars-musica.de
+30,25	Osteopathie Sunta I. Welker	Freiherr-von-Feilitzsch-Straße 16	Uffenheim	494	2274	09842 9534868	www.osteopathie-uffenheim.de
+0	Arztpraxis Espenschied-Raps	Würzburger Straße 22	Uffenheim	460	2280	09842 953320
+27	Logopädische Praxis Bernhard Zierhut	Würzburger Straße 8	Uffenheim	455	2284			Nach Vereinbarung
+24,16	Physiotherapie Braun	Ringstraße 25	Uffenheim	463	2288	09842 935855	www.braun-florian.de	Mo–Sa 8:00–12:00, 14:00–20:00
+33	Diamond Gym	Ringstraße 25	Uffenheim	464	2291		http://www.diamond-gym.de
+86	SBar	Marktplatz 8	Uffenheim	454	2298			Zusätzlich jedes zweite Wochenende von 17:00–1:00 Uhr geöffnet
+24	Physiotherapie Thomas Klein	Luitpoldstraße 1	Uffenheim	452	2306	09842 95 19 86
+1	Dr. Walter Köninger	Bahnhofstraße 1	Uffenheim	462	2322	09842 8278	http://www.dr-koeninger.de
+1	Zahnarzt im Gollach-Center	Bahnhofstraße 3	Uffenheim	464	2326	09842 2300	http://zahnarzt-gerner-beier.de
+24	Praxis Maria Däumler	Bahnhofstraße 3	Uffenheim	465	2328	09339 989840
+78	Gollach-Center			466	2330
+66	Museum für Zivil- und Wehrtechnik	Wiesenstraße 20	Uffenheim	484	2334		www.zivilundwehrtechnik.de	Apr–Okt: 1. So im Monat 10:00–16:00
+24,31	Krankengymnastik und Massage		Markt Nordheim	586	3002	09842 9535577	www.praxis-hess-kohl.de	Mo–Do 8:00–20:30, Fr 8:00–16:00, Sa nach Vereinbarung
+66	Osingmuseum			602	3458
+39	SV Gelchsheim			732	106
+46				698	191
+40	Freibad Gelchsheim			702	197
+67	West/Süd/Ost-Fernblick			676	2758
+67	Kunigundenturm			709	4421
+39	Sportverein Weigenheim			788	2609
+38	Sv Viktoria Weigenheim			782	2612
+41	Spielplatz Rodheim			858	1377
+60	Bürgerliche Schützengesellschaft	Seehaus 20	Markt Nordheim	893	3625
+41,39	TSV Markt Nordheim	Seehaus 20	Markt Nordheim	893	3625
+39	ASV Ippesheim			1029	2330
+67	Panzerturm			1045	3084		mgoesswein.de/panzerturm.html
+56	Sternberghof		Markt Nordheim	955	3622		http://www.sternberghof.de
+66	Spielzeugmuseum			1038	4392		http://www.spielzeugmuseum-sugenheim.de
+39	Flugplatz Ippesheim-UL			1105	2253		http://fsg-ippesheim.de
+39	RSV Sugenheim 1947 e.V.			1078	4431
+86	Haus der Vereine	Sommerrain 4	Gaukönigshofen	1160	320			Nur nach Bedarf
+39	Sportplatz			1154	328
+40	Freibad			1172	1848
+44				1171	1850
+67	Bullenheimer Blick			1234	2423
+67	Aussichtsturm Bullenheimer Berg			1245	2489
+67	Andreas-Därr-Turm			1215	3173			So, Feiertag; So 12:00–16:00
+46				1294	6
+86	Haus der Jugend			1336	43
+64	Arche Gaukönigshofen			1264	103			Mo–So, Feiertag 8:00–20:00
+56	Reiterhof Drechsler			1274	2272		www.reiterhof-drechsler.de
+67	Panoramabild Steinbruch			1299	2469
+67	Am Stöckig			1310	2967
+67	Aussichtsplattform			1330	3414
+67	König-Ludwig-Aussichtsturm			1333	4148
+60	Schützenheim			1364	2881
+41,34,48	SV Nenzenheim			1412	2905
+66	Kartäusermuseum	Konventstraße 3	Ochsenfurt	1530	250		www.ochsenfurt.de/de/tourismus-kultur/museen-und-austellungen/kartaeusermuseum
+67	Landturm			1508	770		wuerzburgwiki.de/wiki/Landturm_Ochsenfurt
+50				1549	783
+66	Fahrradmuseum	Hüttenheim 118		1485	2554	09326 348	xn--fahrradmuseum-httenheim-qpc.de
+30	Kneippbecken			1453	2622
+56	Reitverein Steigerwald Markt Bibart e.V.			1458	4083
+60	Schützenverein 1880 Markt Bibart e. V.			1494	4219		schuetzen-markt-bibart.de
+1	Zahnarztpraxis Marko Jakopec	Nürnberger Straße 21	Markt Bibart	1475	4285	09162 983313	www.praxis-jakopec.de
+23	Gemeinschaftspraxis Raupach	Nürnberger Straße 24	Markt Bibart	1470	4287	09162 8229	praxis-raupach.de	Mo 7:30–12:00; Di 7:30–12:00, 16:00–18:00; Do 7:30–12:00, 16:00–18:00
+33	nineseven - EMS Studio & Personal Training Ochsenfurt	Tückelhäuser Straße 10	Ochsenfurt	1647	577
+10,6	Innere / Augen - Gernert / Pröll			1648	579
+45				1637	613
+24	Physiotherapie Jörn Große			1649	618		http://krankengymnastik-grosse.de
+23	Ärztehaus			1650	618
+72	Stadtbibliothek	Brückenstraße 1	Ochsenfurt	1650	633
+0	Allgemeinärzte Wolfsteiner / Zimmermann	Hauptstraße 21	Ochsenfurt	1644	639
+6	Drs. Zeitz + Hahner	Hauptstraße 30	Ochsenfurt	1645	641	09331 5408
+16	Dr. Lensch	Hauptstraße 30	Ochsenfurt	1646	641	09331 2495
+28	Psychotherapie			1646	643
+1	Zahnärzte			1647	643
+24	Physiotherapie Binnen/Schraudolph			1643	665
+80	Casblanca Kino & Kneipe			1639	669	09331 5441	www.casa-kino.de
+39	Turnverein Ochsenfurt 1862 e. V			1649	673	01511 4941375	www.tvochsenfurt-leichtathletik.de
+31	Federleicht Massage			1639	700		www.federleicht-massage.de
+39	Dreifachturnhalle	Fabrikstraße 3	Ochsenfurt	1644	704
+8	Orthop. Praxis Hundeshagen			1641	744
+24	Main-Physio-Center Doreen Braun	Marktbreiter Straße 11	Ochsenfurt	1641	746	09331 9842488	www.main-physio-braun.de
+40	Sport- und Schwimmhalle			1606	759
+33	Fitness-Treff Groll	Marktbreiter Straße 11	Ochsenfurt	1640	760	09331 7211	fitness-groll.de
+36				1580	765
+45				1584	772
+23	Main-Klinik MVZ	Am Greinberg 25	Ochsenfurt	1607	880	09331 908 0
+22	Main-Klinik Ochsenfurt			1603	880
+21	Dialyse- und Nierenzentrum			1596	890
+39	Schulsporthalle			1650	1456
+50	Skate Funpark			1603	1578
+33	World of Gym			1604	1599
+60	Schützenverein Scheinfeld			1640	4649
+44				1686	453
+45				1685	455
+66	Trias-Museum an der Ochsenfurt			1737	482		www.fossilienmuseum-franken.de
+57	Segelhafen			1701	488
+67	Wartturm			1750	553		wuerzburgwiki.de/wiki/Wartturm_Kleinochsenfurt
+5	Dr. Arnold			1653	597
+30	Naturheilpraxen Kranl / Zenkel			1653	597
+23	Dr.Eckl		Ochsenfurt	1651	618
+66	Heimatmuseum			1660	633			Sa–So 14:30–16:30; Feiertag 14:30–16:30
+66	Trachtenmuseum	Spitalgasse 13	Ochsenfurt	1657	642		www.ochsenfurt.de/de/tourismus-kultur/museen-und-austellungen/trachtenmuseum	Sa, So, Feiertag 14:00–17:00
+50				1684	651
+23	Dr. B. Rudolf			1655	655
+46				1676	665
+38,42	TC Rot-Weiß Ochsenfurt		Ochsenfurt	1677	674	09331 804151	www.tennis-ochsenfurt.de
+60	Schützengeselschaft Ochsenfurt eV			1658	682
+27	Bätz / Nadler	Jahnstraße 5	Ochsenfurt	1651	684
+23	Main health center Ochsenfurt GmbH & Co. KG	Jahnstraße 5	Ochsenfurt	1652	686		www.mainaerztehaus.de
+56	Mainwiesenhof			1661	694
+53	Kegelbahn "Zur Maininsel"			1688	697
+40	Main Insel Bad			1680	724
+46				1680	736
+79	Freilicht			1685	752
+72	Gemeindebücherei	Hauptstraße 38	Frickenhausen a.Main	1706	939
+46				1656	952
+66	Museum Segeum	Sulzfelder Straße 3	Segnitz	1736	1423
+0	Gemeinschaftspraxis Dres. med. Grillmeier & Noller	Bahnhofstraße 8	Marktbreit	1662	1430
+39	TV Segnitz			1743	1439
+66	Malerwinkelhaus	Bachgasse 2	Marktbreit	1680	1440	09332 591596
+72	Stadtbücherei Marktbreit			1667	1442
+45				1711	1483
+44				1709	1486
+52				1719	1490
+39	Wohnmobilstellplätze Marktbreit			1719	1493
+68	Badestrand Marktbreit			1733	1495
+66	Kirchenburgmuseum			1673	2779			März–Okt Feiertag, Di–So 10:00–18:00; Nov–Dez Sa, So 10:00–16:00
+63	Fluggelände Modellfluggruppe Scheinfeld			1655	4431
+33	Fitness Oase 2000	Kirchstraße 80	Scheinfeld	1733	4577	09162 988943	fitness-oase-scheinfeld.de
+40	Freibad Scheinfeld	Badstraße 5	Scheinfeld	1742	4599	09162 988748	freibad-scheinfeld.de	Mo–Fr 10:00–20:00; Sa–So 9:00–20:00
+40	Hallenbad Scheinfeld	Lerchenbühlstraße 19	Scheinfeld	1726	4617
+24,26	Ergotherapie Jordan	Kirchstraße 39	Scheinfeld	1677	4624	09162922348	ergotherapie-scheinfeld.de
+72	Kreisbücherei Scheinfeld			1654	4625
+45				1733	4627
+39	SpVgg Thierberg-Klosterdorf			1710	4967
+45				1817	326
+41	TSV Frickenhausen			1754	845
+45				1781	1392
+39	SCM 1911			1750	1503
+56	Marktbreiter Hockeyclub			1840	1652
+40	Terrassenbad	Terrassenbad 1	Markt Einersheim	1808	2856
+0	Dr. Vogel			1847	4358
+63	Modellflugsport Johann-Aigner-Platz			1854	377
+40	Schwungseil und Sprungbaum			1851	1379
+39	Mehrzweckhalle Marktsteft			1943	1422
+44				1930	1788
+38	SV Michelfeld			1928	1800
+36				1931	1811
+45				1858	2891
+67	Vogelsang-Balkon			1912	2958
+24	Wittek			1864	3019
+73	Musikhäusle am Maintor			2050	227		http://www.musikhaeusle-am-maintor.de
+44				2016	227
+50				2016	228
+0	Dr. med. Rena Bolz			2048	244	09333 1353		Nach Vereinbarung
+44				2039	254
+46				2036	363
+39	TSV Sulzfeld			2042	1256
+68	Alte Fähre			1996	1319
+44				1979	1324
+45				1985	1326
+24	physio-tip Christoph Bellmann	Alte Reichsstraße 35	Iphofen	1966	2497			Mo–Do 8:00–19:00; Fr 8:00–13:00
+23	Dr. med. Hopfner	Ludwigstraße 13	Iphofen	2028	2598	09323 3042
+72	Stadtbücherei St. Veit			2049	2600
+1	Dr. Bolte	Marktplatz 21	Iphofen	2041	2605
+66	Knauf-Museum			2039	2605		www.knauf-museum.de	Di–Sa 10:00–17:00; So 11:00–17:00
+24,31	Physiotherapie & Massage Kerstin Reinlein	Marktplatz 15	Iphofen	2042	2614
+23	Ärzte- und Therapiehaus am Schwanberg	Birklinger Straße 10	Iphofen	2025	2657
+54	Minigolf "Seeblick"			2044	2680			Sa–So 13:00–20:00
+67	Kreuz "Flurbereinigung" auf der Kalb			2020	2864
+67	Aussichtspunkt Kalb			2028	2878
+86	Bürgerhaus			2068	129
+74	Musikkapelle Winterhausen			2096	159		www.musikkapelle-winterhausen.de
+46				2097	161
+79	Theater Sommerhaus	Kirchgasse 11	Winterhausen	2074	170	09333 9049867	www.theater-sommerhaus.de
+50				2087	179
+44				2068	214
+79	Torturmtheater			2068	239	09333 268	www.torturmtheater.de
+39	Willy-Supp-Halle	Jahnstraße 2	Sommerhausen	2075	241		tsg.sommerhausen.de/willy-supp-halle.html
+64	Tierpark Sommerhausen			2058	404		tierparksommerhausen.de
+39	SV Erlach			2081	842
+46				2087	1351
+45				2083	1352
+67	Weinhalla			2133	1897
+56	Reiterhof Reifenscheid			2127	2132		http://www.reiterhof-reifenscheid.de
+42	TSV Mainbernheim Tennis			2088	2148
+39	TSV Mainbernheim			2076	2157
+1	Dr. Sabine Wettengel-Lindner	Herrnstraße 41	Mainbernheim	2097	2186
+39	Mehrzweckhalle	Goldgrubenweg 14	Mainbernheim	2118	2199
+60	Königlich priviligierte Schützengesellschaft	Schützenstraße 11	Mainbernheim	2099	2200
+0	Dr. med. Claudia Bischlager, Dr. med. Michael Bedö, Allgemeinmedizin			2093	2201			Mo–Fr 8:00–18:00
+0	Dr. Peter Winkler Allgemeinmedizin			2073	2247
+66	Iphöfer Geschichtsscheune			2051	2608			Mo–So 11:00–17:00
+23	Dr. Schubert	Schützenstraße 1d	Iphofen	2064	2612	09323 89959
+38,60	Schützenheim	Schützenstraße 5	Iphofen	2065	2626
+39	Karl-Knauf-Halle	Schützenstraße 3	Iphofen	2068	2629
+31	Sila Thong	Kirchgasse 10		2055	2629	09323 5000		Mo–Fr 9:00–19:00; Sa 9:00–15:00
+41	Vereinsheim 1. FC Iphofen 1920 e. V.			2066	2635
+45				2087	2639
+40	Hallenbad			2081	2642
+46	beachvolleyball			2086	2650
+52				2055	2680
+0	Dr. Woidich	Langgasse 12		2111	4341
+39	SV Oberscheinfeld			2092	4383
+39	SV Oberscheinfeld			2097	4415
+67	Ruine Scharfeneck			2138	4446			Ostern–Okt 3. Mo im Monat: Mo–Sa zu; Ostern–Okt 3. Mo im Monat: So, Feiertag 13:00–17:00
+1	Dr. Uwe Neis			2228	28	09303 8338	www.zahnarzt-neis-eibelstadt.de
+44				2171	1636
+66	Officina Historica - Druckkunstmuseum	An der Sicker 7	Kitzingen	2217	1852	0170 5531691	officina-historica.de
+67	terroir f Iphofen			2205	2619
+67	Kreuz			2241	2664
+67	Conradseck			2204	2680
+67	Iphöfer Knuck			2166	2850
+60	Schützenhaus	Am Schützenhaus 6	Oberscheinfeld	2246	4093
+44	runde Tischtennisplatte			2256	7
+39	Sporthalle Grundschule Eibelstadt			2260	24
+45	Basketballplatz Grundschule Eibelstadt			2257	29
+42	Tennis-Club Blau-Weiß Eibelstadt			2267	165
+55	Golfclub Kitzingen			2297	1300
+10,12	Prof. Dr. Matthias Held	Steigweg 24	Kitzingen	2315	1472	09321 2682000	www.lungenhelden.de	Mo 7:30–12:00, 14:00–17:00; Di 7:30–16:00; Mi 7:30–12:00; Do 7:30–12:00, 14:00–17:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+15,16,17,28	Praxisgemeinschaft für Neurologie, Psychiatrie und Psychotherapie	Friedenstraße 7	Kitzingen	2340	1559
+20	Main Radiologie	Friedenstraße 7	Kitzingen	2339	1560
+23	Ärztehaus	Friedenstraße 7	Kitzingen	2340	1560	09321 26700	www.mainradiologie.de/index.php?we_objectID=45
+24	Krankengymnastik Barbara Bellwon	Friedenstraße 11	Kitzingen	2333	1561	09321 23732
+8	Dr Müller	Friedrich-Ebert-Straße 28	Kitzingen	2329	1562			Mo–Mi 8:00–12:00, Mo, Di 14:00–17:30, Do 8:00–14:00, Fr 9:00–13:00
+24	Ruppel Physiotherapie			2334	1567
+0,30	Naturheilkunde Dr. P. Hauser	Friedrich-Ebert-Straße 18		2341	1572	09321 4436
+73	Musikschule der Stadt Kitzingen			2307	1579
+23	Ärztehaus	Moltkestraße 9	Kitzingen	2338	1601
+12	Pneumologische Schwerpunktpraxis Kitzingen			2349	1617	09321 21833	www.pneumologie-kitzingen.de	Mo–Di 8:00–11:00, 14:30–17:00; Mi 8:00–11:00; Do 8:00–11:00, 14:30–18:00; Fr 7:30–14:00
+0	Hausärzte Kitzingen	Wörthstraße 17		2327	1633	09321 5466		Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+40	aqua-sole Freibad auf der Mondseeinsel	Marktbreiter Straße 12	Kitzingen	2338	1682	09321 36605		Mo, Mi 7:00–22:00; Di, Do 8:00–22:00; Fr 8:00–23:00; Sa 10:00–23:00; So 9:00–23:00
+44	Freibad Tischtennis			2340	1685
+37	aqua-sole Saunaparadies	Marktbreiter Straße 8	Kitzingen	2332	1708	09321 390070		Mo–Do 9:00–22:00; Fr–Sa 9:00–23:00; So 9:00–21:00
+40	aqua-sole Erlebnisbad			2334	1709	09321 390070		So–Di 8:00–21:00; Sa 10:00–21:00; Mi 8:00–22:00; Do–Fr 8:00–21:00
+40,37	aqua-sole Bade- und Saunaparadies	Marktbreiter Straße 8	Kitzingen	2334	1713
+39	Sportzentrum Sickergrund			2284	1780
+39	Sporthalle im Sickergrund	Sickershäuser Straße 4	Kitzingen	2286	1791
+50	Skatepark Sickerhalle			2283	1801
+51	Bikepark Kitzingen	Sickershäuser Straße 8	Kitzingen	2278	1810
+86	Sudetenheim			2319	1814
+44				2285	1826
+24	Physiotherapie Heilzentrum Bayern	Breslauer Straße 20	Kitzingen	2309	1841	09321 9271060	heilzentrumbayern.de
+1	Dr. Katja Hufnagel	Königsberger Straße 54	Kitzingen	2282	1878	09321 34784	praxis-hufnagel.de	Mo, Mi 8:00–14:00; Di, Do 8:00–19:00; Fr 8:00–12:00
+39	SSV Kitzingen			2340	1898
+31	Massagepraxis J. Raacke	Otto-Hahn-Straße 17	Kitzingen	2342	1937	09321 3830873	www.jora-hypno.de
+33	Bodypower			2344	1937
+75	Kenny's Dance School			2294	1945
+39	Sportplatz Hoheim			2269	2029
+45	Fröhstockheim Basketball			2312	2254
+78	Gemeindehaus Fröhstockheim	Richard-Rother-Straße 5	Rödelsee	2308	2299
+50	Skatepark Rödelsee			2285	2403
+66	Elfleinshäusla Dorfmuseum	An den Kirchen 18	Rödelsee	2287	2440
+30	Naturheilpraxis Christa Hübner	Im Grund 25	Rödelsee	2310	2475	09323 870248
+45				2277	2479
+44				2277	2485
+30	Naturheilpraxis Luise Koch	Am Weinberg 19	Rödelsee	2274	2515	09323 6947
+67	Kappelrangen			2269	2704
+46				2264	4118
+39	TG Kitzingen			2371	1369
+45				2407	1376
+22	Klinik Kitzinger Land	Keltenstraße 67		2437	1392	09321 7040	www.k-kl.de	Immer offen
+10	Dr. med. Kurt Bausewein Innere Medizin	Keltenstraße 69	Kitzingen	2443	1417
+23	KfH Nierenzentrum	Keltenstraße 69	Kitzingen	2443	1418
+29	Med. Fußpflege R. Dillig	Frankenweg 22	Kitzingen	2434	1434
+39	Florian-Geyer-Halle	Repperndorfer Straße 7	Kitzingen	2387	1508
+1	Dr. med. dent. Sebastian Will	Repperndorfer Straße 8a		2393	1518	09321 8843	www.dr-sebastian-will.de	Mo 10:00–19:00; Di 8:30–16:30; Mi 8:30–13:30; Do 9:00–18:00; Fr 8:30–13:00
+24,26	Ergotherapie Karin Keith			2377	1566
+0	Herr Dr. med. Wolfgang Dietrich	Kaiserstraße 43	Kitzingen	2376	1588
+0	Allgemeinarztpraxis Konrad Mittenzwei	Kaiserstraße 43	Kitzingen	2376	1588
+31	Melon's Nuadthai			2375	1594	09321 3086506	www.melonsnuadthai.de	Mo–Fr 10:00–17:00; Sa 10:00–15:00
+80	Roxy Kino	Rosenberg 3	Kitzingen	2374	1597	09321 1409600	www.dasroxy.de
+66	Deutsches Fastnachtmuseum	Rosenstraße 10	Kitzingen	2371	1597	09321 23355	deutsches-fastnachtmuseum.byseum.de/de/home
+7	Dr. Daniela Back - HNO mainfranken	Falterstraße 21	Kitzingen	2362	1598
+26	Ergotherapie Wirth			2362	1598
+24	City Physio Point	Obere Bachgasse 14	Kitzingen	2392	1600
+66	Deutsches Fastnachtsmuseum	Luitpoldstraße 4		2373	1601	09321 23355	deutsches-fastnachtmuseum.byseum.de/de/home	Di–So 13:00–17:00
+1	Kuhn, Andrea	Falterstraße 13		2364	1602	09321 4690		Nach Vereinbarung
+1	Dr. Kappelmann			2367	1605
+23	Frau Dr. Nicol Dudek	Königsplatz 7	Kitzingen	2380	1605
+1	Praxis für Oralchirugie	Königsplatz 7	Kitzingen	2381	1605
+5	Hautarztpraxis Prof. Dr. Dr. Susanne Grunewald & Dr. med. Eva Staegemeir- Deutzmann	Schmiedelstraße 7	Kitzingen	2352	1606
+23	Herr Heinrich Weisensee	Falterstraße 1	Kitzingen	2366	1609
+75	Kitzinger Tanzclub e. V.	Mainstockheimer Straße 1	Kitzingen	2421	1610
+23	Karin Müller	Ritterstraße 22	Kitzingen	2370	1610
+15	Eberlein Susanne Dr.	Herrnstraße 6	Kitzingen	2381	1613
+57	Kitzinger Ruderverein von 1897 e. V.	Mainstockheimer Straße 2	Kitzingen	2422	1616		www.ruderverein-kitzingen.de
+23	Herr Dr. med. Gerhard Klein	Marktstraße 25	Kitzingen	2389	1618
+3	Dr.med. Sabine Groß	Marktstraße 25	Kitzingen	2389	1618
+6	Dr. Weber	Grabkirchgasse 17	Kitzingen	2387	1618
+7	HNO-Praxis Armin Lauß & Dr. Peter Hahn	Marktstraße 25	Kitzingen	2388	1618	09321 6465	www.hno-kitzingen.de	Mo–Di, Do–Fr 8:00–12:00, 14:00–17:30; Mi 8:00–12:00
+2	Kieferorthopädische Praxis Dr. Lisa Fuchs	Grabkirchgasse 17	Kitzingen	2387	1618
+0	Praxis Dr. med. Sigho Özdil, Hausarzt	Marktstraße 25	Kitzingen	2389	1619
+77	Volkshochschule	Hindenburgring Süd 3	Kitzingen	2353	1621	09321 92994545	www.vhs.kitzingen.info	Mo 9:00–11:30, 14:00–17:00; Di 13:00–17:00; Mi, Fr 9:00–13:00; Do 9:00–17:00
+66	Conditorei Museum	Marktstraße 26	Kitzingen	2392	1621	09321 929435	www.conditorei-museum.de	Mo–Fr 8:00–18:00; Sa–So 8:00–17:00
+72	Stadtbücherei	Hindenburgring Süd 3	Kitzingen	2352	1621	09321 201930	www.stadt-kitzingen.de/bildung/stadtbuecherei	Mo 12:00–18:00; Di 10:00–18:00; Do 12:00–19:00; Fr 10:00–18:00; Sa 10:00–13:00
+23	Frau Dr. med. Susanne Herzog	Gustav-Adolf-Platz 2	Kitzingen	2398	1626
+1	Praxis Dr. Dr. Ulrich Pawlak	Ritterstraße 11		2374	1629	09321 3837080	www.kieferchirurgie-kitzingen.de	Do 10:30–18:00; Mo–Di 8:30–16:00; Mi 8:30–14:00; Fr 8:30–14:30
+3	Frauenarztpraxis Dr. med. Hanne Weinand	Ritterstraße 11-17		2374	1629
+2	Fachpraxis für Kieferorthopädie Dr. Maximilian Diemer	Ritterstraße 11-17		2374	1630
+1	Zahnarztpraxis Dr. Rainer Mülle	Ritterstraße 11-17	Kitzingen	2374	1630
+0	Gemeinschaftspraxis Dres. S. Konrad & A. Münch	Ritterstraße 11-17	Kitzingen	2373	1630
+23	Frau Dr. med. Gabriele Kinzlmeier-Setz	Ritterstraße 11	Kitzingen	2374	1631
+38	Vereinsheim F. Vgg. Bayern Kitzingen 1911 e. V.	Bleichwasen 14	Kitzingen	2449	1631
+36				2427	1637
+0	Herr Dr. med. Peter Kraus	Hindenburgring Süd 2	Kitzingen	2355	1639
+78	Katholisches Dekanatszentrum	Ritterstraße 5	Kitzingen	2372	1639
+8	Dr. med. Michael Matzer	Schrannenstraße 10	Kitzingen	2389	1639
+8	Herr Dr. med. Karl-Peter Hobräck	Schrannenstraße 10	Kitzingen	2389	1639
+8	OrthoMainfranken	Schrannenstraße 10	Kitzingen	2389	1639
+8	Orthopädiezentrum Kitzingen	Hindenburgring Süd 2		2354	1639	09321 390290	www.ozkt.de	Mo–Di, Do 7:00–18:00; Mi, Fr 7:00–12:00
+8	Dr. med. Norbert Gerhard	Hindenburgring Süd 2	Kitzingen	2354	1640
+8	Herr Dr. med. Robert Nowak	Hindenburgring Süd 2	Kitzingen	2354	1640
+38,41	Vereinsheim FC Rot-Weiß Kitzingen e. V.	Bleichwasen 10a	Kitzingen	2434	1647
+86	JUZ			2379	1648
+66	Archiv - Museum Kitzingen	Landwehrstraße 23	Kitzingen	2356	1648	09321 927062
+50	Skatepark Kitzingen			2422	1653
+44				2418	1659
+46				2419	1660
+45	Freibad Basketball			2356	1674
+67	Aussichtspunkt Winterhafendamm			2385	1676
+24,26	Praxis für Ergotherapie Sabine Schellhase	Mainbernheimer Straße 37	Kitzingen	2401	1691		www.ergotherapie-kitzingen.de
+22	Özden Bulut Fahrdienst			2350	1726
+33	Clever fit	Flugplatzstraße 25a	Kitzingen	2418	1840	09321 3909552	www.clever-fit.com/de/fitnessstudio-in-der-naehe/kitzingen/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+67	Beobachtungsturm			2398	2081
+67	Hardthütte			2441	2747
+63	MFGK Modellfluggelände			2449	2771
+60	Schützenhaus	Schützenhausstraße 1	Castell	2390	3508
+67	Schönste Weinsicht Frankens			2379	3564
+39	Jakobstalhalle	Randersackerer Straße	Theilheim	2525	172
+0	Prakt. Arzt;Dr. Böld	Tannenweg 14	Theilheim	2522	197
+24,25,26	Therapiehaus Theilheim	Reisgrube 2	Theilheim	2537	274	09303 980960	www.therapiehaus-ludwigstrasse.de
+50				2511	277
+39	TSV Repperndorf			2503	1169
+33	Lifestyle	Lochweg 22b	Kitzingen	2501	1749
+33	Fitnesslounge balance	Lochweg 12	Kitzingen	2472	1781
+56	Pferdedorf Richthofen Circle	Im Richthofen Circle 8	Kitzingen	2473	1878
+60	Schützenhaus	Kitzinger Straße 14	Großlangheim	2539	2337
+38,60	Sport+Schützenheim	Schießplatzstraße 8	Wiesenbronn	2467	3017
+67	Weinberghaus			2523	3328
+67	Weinberghaus			2467	3577
+56	Dressurstall Ulsamer			2497	3735
+67	Urlaubsturm			2560	82	09303 1543	www.urlaub-theilheim.de/urlaubsturm.html
+39	TSV 1972 Biebelried e. V.			2617	816
+56	Reiterhof Mellinger			2622	1351
+39	TSV Buchbrunn			2572	1418
+56	Reitanlage Pfriem			2607	2307		www.reitanlage-pfriem.de
+0	Praxis für Allgemeinmedizin Konrad Mittenzwei	Roßgasse 66	Großlangheim	2563	2342	09325 9 80 11 01	praxis-mittenzwei.de
+31	Bai-Thong Traditionelle Thai Massage	Hauptstraße 58	Großlangheim	2553	2378	0160 6725786
+50	Skatepark Grosslangheim			2584	2450
+45	Basketball Grosslangheim			2586	2451
+67	Frankenblick			2611	3834
+46	Beach Volleyball			2640	4617
+42	Tennisclub Mainstockheim			2704	1414
+1	Zahnärztliche Gemeinschaftspraxis Ebenhöh	Hauptstraße 66a	Mainstockheim	2724	1523	09321 2684666	zahnarztpraxis-ebenhoeh.de
+0	Praxisgemeinschaft Ahmadi			2727	1523
+46				2713	1528
+45				2712	1532
+39	FC Mainstockheim			2715	1536
+46				2678	1580
+39	Sportplatz Albertshofen			2680	1718
+45				2673	1729
+39	TSV Rüdenhausen			2655	3476
+46				2652	3479
+66	Horst-Kaulfuss-Museum			2716	3706		www.teefuchs.de
+39	TSV Abtswind			2726	3759
+46				2726	3770
+40	Abtswinder Schwimmbad			2721	3772		www.abtswind.de/tourismus/schwimmbad/
+69	Bambini Kinderwelt Würzburg	Mainfrankenpark 43-47	Dettelbach	2808	643	09302 6089940	www.bambini-wuerzburg.de
+80	Cineworld	Mainfrankenpark 21	Dettelbach	2780	703		www.cineplex.de/dettelbach/
+67	Panorama Blick			2789	1598
+27	Praxis für Logopädie Luisa Kraus			2762	2746
+50				2758	2815
+83	Obst- und Gartenbauverein	Bahnhofstraße 69	Kleinlangheim	2775	2823
+80	Quadroscope 4D			2810	4559
+79	Circus			2797	4574
+65	Freizeit-Land Geiselwind	Wiesentheider Straße 25	Geiselwind	2812	4576	09556 92110	freizeit-land.de	Öffnungszeiten sind auf der Webseite zu lesen, diese sind unterschiedlich
+79	Timeway Station			2799	4577
+64	Streichelzoo Ziegen			2816	4578
+64	Streichelzoo Lamas			2821	4582
+69	Bobo's Softball Safari			2812	4594
+0	Jörg Hußmann			2762	4693
+38	TSV Geiselwind e.V. 1947	Fütterseer Straße 6	Geiselwind	2756	4719
+55	Golfplatz Geiselwind			2814	4741
+1	Dr.Elias	Würzburger Straße 27b	Rottendorf	2905	215	09302 2110		Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 13:00–16:00
+23	Ärztehaus Rottendorf	Würzburger Straße 27b	Rottendorf	2905	216
+23	Dr. Deeg			2905	216	09302 2222
+31	Fay Walter			2929	219			Termine nach Vereinbarung
+1	Schuppert	Dürerstraße 2	Rottendorf	2948	232	09302 9897780		Mo 8:00–12:00; Di 13:00–18:00; Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:30
+1	Happydent	Würzburger Straße 16a	Rottendorf	2905	244	09302 3323	happydent-rottendorf.de	Mo–Fr 8:00–13:30; Di, Mi 8:00–12:00, 14:00–17:30
+86	Haus der Begegnung	Estenfelder Straße 1	Rottendorf	2943	253			Unterschiedliche Veranstaltungen zu unterschiedlichen Zeiten
+86	Jugendzentrum	Würzburger Straße 5	Rottendorf	2903	254		www.rottendorf.eu/verzeichnis/visitenkarte.php?mandat=200500
+39	Erasmus-Neustetter-Halle	Theilheimer Straße 1	Rottendorf	2897	258	09302 99994
+73	Sing- und Musikschule Rottendorf	Hauptstraße 9	Rottendorf	2919	258	09302 9090 25
+53	Bowling-Center Rottendorf	Würzburger Straße 1	Rottendorf	2901	266	09302 877	bowlingcenter-rottendorf.de	Mo–Mi 15:00–23:00; Do, Fr 15:00–24:00; Sa 0:00–1:00, 12:00–24:00; So, Feiertag 0:00–1:00, 12:00–23:00
+39	TSV-Halle	Jahnstraße 2	Rottendorf	2901	272
+72	Bücherei im Wasserschloss	Pfarrgasse 4	Rottendorf	2927	273			Mo, Fr 15:00–17:30; Di 9:00–11:00, 14:00–16:30; Mi 9:00–11:00, 15:00–19:00; Do 9:00–11:00, 15:00–17:30; Sa 10:00–12:00
+52				2904	285
+44				2903	288
+46				2881	309
+0	Dr. Legat	Edekastraße 4	Rottendorf	2920	319	09302 3096 143		Mo–Do 9:00–12:00, 14:00–16:00; Mi, Fr 9:00–12:00
+6	Augenzentrum Mainfranken	Ostring 2-4	Rottendorf	2888	347	0931 73044290	www.augenzentrum-mainfranken.de
+83	Obst- und Gartenbauverein			2934	362
+67	Josefshöhe			2922	1505
+55	Golfclub Schloss Mainsondheim e.V.	Schloßweg 3	Dettelbach	2926	1713	09324 4656	golf-mainsondheim.de
+46				2905	2160
+56	Reiter- & Ferienhof Bartel			2877	2998
+44				2871	3093
+45				2870	3094
+50				2870	3096
+46				2927	3396
+1	Die Praxis			2936	3413
+0	Hausarztzentrum			2864	3417
+33	fit+ Wiesentheid			2869	3432		wiesentheid.fitplus-club.de	Mo–So 6:00–23:00
+72	Carl-Stumpf-Bibliothek			2948	3437
+1	Fersch	Schönbornstraße 23		2925	3464
+39	Steigerwaldhalle	Jahnstraße 16	Wiesentheid	2919	3514
+46				2860	3788
+38	Vereinsheim TSV Rottendorf			2977	164
+38	Vereinsheim RTC Rottendorf			2978	165
+45				2970	166
+50				2970	171
+46				2972	173
+44				2970	174
+23	Dr. Kistler	Dürerstraße 3	Rottendorf	2952	228	09302 1500		Mo–Fr 8:00–11:00, Mo 16:30–17:30, Di, Do 16:00–18:00
+24	Sibylle Schuhmann	Oeggstraße 2	Rottendorf	2954	235	09302 988655	http://www.physiopraxis-rottendorf.de
+24	physioplus+	Am Dreschplatz 7	Rottendorf	2956	266	09302 98674 0		Mo–Fr 8:00–19:00
+39	VfR Bibergau			2976	1077
+67	Herz-Jesu-Höhe			3018	1513
+46				2974	1556
+52				2990	1586
+72	Stadtbibliothek Dettelbach			3023	1608
+86	Kultur- & Kommunikationszemtrum (KuK)	Rathausplatz 6	Dettelbach	3022	1608
+66	Museum Pilger & Wallfahrer	Markt 13	Dettelbach	3023	1611		www.dettelbach-entdecken.de/kunstmuseum-dettelbach
+66	Heimatmuseum			3022	1616
+66	Kolpingmuseum			3032	1637
+38,60	Schützengesellschaft Dettelbach von 1471 e.V.	Am Felsenkeller 1	Dettelbach	3031	1643			Di ab 19:00
+1	Dr. & Dr. Krombholz	Weingartenstraße 8	Dettelbach	3021	1679	09324 90111		Mo–Do 8:00–12:00, Fr 8:00–16:00, Mo, Do 14:00–18:00, Di 14:00–19:00
+23	Ärztehaus	Weingartenstraße 8	Dettelbach	3022	1679			Mo–Fr 8:00–11:00, Mo 14:00–16:00, Di, Do 17:00–19:00
+46				2965	1699
+39	SC Mainsondheim			2968	1707
+40	Dettelbacher Baggersee			3007	1765
+1	Zahnarzt Dr. Winfried Baier-v.Hunoltstein	Weingartenstraße 64	Dettelbach	3034	1767
+67	Aussichtsplattform			3035	2233
+45				3000	2253
+46				2998	2257
+52				2993	2269
+39	Schwarzachhalle			3030	2280
+38	SC Schwarzach	Kolpingstraße 8a	Schwarzach am Main	2978	2286
+87	DPSG Deutsche PfadfinderInnenschaft Sankt Georg	Weideweg 1	Schwarzach am Main	3049	2293		www.dpsg-schwarzach.de	Gruppenstunden siehe Website, keine Gruppenstunden in den Ferien
+0	Hausarztpraxis Schwarzach	Kirchgasse 13	Schwarzach am Main	2992	2322	09324 1521	www.hausarztpraxis-schwarzach.de
+46				2983	3466
+46				2954	3560
+67	Aussichtspunkt Glösberg			2958	4338
+56	Reitstall Fendel			3080	1543
+45				3079	1720
+44				3078	1723
+40	Hallenbad Dettelbach			3086	1725
+39	Maintalhalle	Luitpold-Baumann-Straße 52	Dettelbach	3079	1738
+31	Thongkham Thai Massage	Adenauerstraße 4	Schwarzach am Main	3079	2133	09324 4452	www.thongkhammassage.de	Mo–Fr 9:00–19:00; Sa 9:00–15:00
+38	SV-DJK Schwarzenau 1946 e.V.	Dettelbacher Straße 9	Schwarzach am Main	3061	2139
+1	Zähne groß und klein, Dr. Gunda Kaulitz	Gartenstraße 3	Schwarzach am Main	3077	2296
+66	Info-Zentrum	Schweinfurter Straße 40	Schwarzach am Main	3051	2301
+45				3067	2330
+79	Theater im Egbert-Gymnasium			3054	2330
+39	FC Reupelsdorf 1958			3126	2968
+56	MF Performance Horses			3102	3946
+39	SV Kirchschönbach 1926			3129	3951
+39	Weiße Mühle	Weiße Mühle 1	Estenfeld	3208	63
+45				3216	69
+74	Sängervereinigung 1890 Estenfeld	Lengfelder Straße 3	Estenfeld	3249	84		http://saengervgg-estenfeld.de
+60	Schützenhaus			3203	100
+46				3204	1117
+39	1. FCE Euerfeld 1946			3211	1121
+39	SC Schernau 1971			3226	1289
+66	Private Mineralienausstellung	Schulinstraße 28	Prichsenstadt	3171	3552
+56	Reitstall Blumhagen			3189	3604
+39	SV1948 Altenschönbach			3213	3956
+23	Herr Dr. med. Thomas Stein			3256	18
+3	Stefanie Schwietzer, Frauenärztin			3255	18
+23	Dr. Baumann und Dr. Peitsch	St.-Mauritius-Straße 12	Estenfeld	3268	37		praxis-dr-baumann-dr-peitsch.de
+67	Eichelein			3285	116
+46				3266	145
+39	FC Neuses am Berg 1966			3264	1836
+54	Minigolf am Camping Katzenkopf			3265	2017			Immer offen
+45				3263	2034
+36				3267	2035
+52				3268	2038
+72	Katholische öffentliche Bücherei Sommerach	Kirchplatz	Sommerach	3295	2038			Do 16:00–17:30
+46				3255	2038
+44				3312	2042
+23	Dr. Nüßlein & Kleinschnitz			3314	2051
+39	SpVgg Laub			3261	3216
+60	Schützenverein Ebrach			3266	4782
+39	DJK Großgressingen			3276	4797
+39	SV Kürnach 1946			3442	471
+60	SSV Kürnach			3435	477
+67	Aussichtsturm Katzenkopf			3386	2003
+39	DJK Stadelschwarzuach 1954			3386	3270
+39	PSC Neudorf			3434	3877
+39	DJK Siegendorf			3356	4101
+46				3485	401
+0	Dr. med. Joachim Stähler	Kirchberg 11	Kürnach	3461	413	09367 530	http://www.praxis-dr-staehler.de	Mo–Fr 8:00–12:00
+24	Physio Centrum Kürnach	Prosselsheimer Straße 23	Kürnach	3476	423	09367 99015	physio-centrum-kuernach.de	Mo–Fr 7:30–19:00; Sa 9:00–12:00
+67	Kreuzberg			3454	1948
+46				3495	2412
+39	SV Eichfeld 1973			3461	2948
+67	Baumwipfelpfad Turm			3510	4587
+38	Sportclub Ebrach e.V.			3456	4828
+46				3464	4837
+40	AcquaSana			3466	4843	09553 1370	www.acquasana.de
+50				3489	4849
+66	Museum der Geschichte Ebrachs			3474	4938
+39	FC Mühlhausen 1982			3569	113
+39	TSV Prosselsheim 1965			3623	1331
+68	Inselstrand Nordheim			3601	1789
+50				3601	1809
+46				3598	1810
+44				3599	1810
+39	TSV Nordheim am Main			3617	1869
+57	Water Walker Kanuverleih	Ländestraße 3	Volkach	3621	2222	09305 9882110	waterwalker.de	1. Mai–30. Okt: Mo–Fr 10:00–18:00; Sa–So 9:00–18:00
+78	Jugend- und Kulturspeicher	Bahnhofsplatz 5	Volkach	3638	2256
+31	MainThai			3647	2269
+1	Marquart			3626	2291
+60	Königlich Privilegierte Schützengesellschaft 1443 Volkach	Im Seelein 16		3576	2295
+23	Ärztehaus	Dr.-Eugen-Schön-Straße 11a	Volkach	3647	2298
+23	Dr. med. Unkelbach	Dr.-Eugen-Schön-Straße	Volkach	3646	2301
+23	Dr. med Pfaff	Dr.-Eugen-Schön-Straße	Volkach	3644	2303
+33	Fitness Center VIVA	Im Seelein 32	Volkach	3559	2316	09381 716611	http://www.viva-vital.de	Mo–Fr 9:00–22:00; Di, Do 7:00–22:00; Sa 9:00–18:00; Feiertag, So 9:00–15:00
+44				3602	2359
+44				3631	2368
+36				3629	2556
+38	DJK 1962 Rimbach	Tannenstraße 30	Volkach	3602	2922
+60	Schützenverein Bimbach		Prichsenstadt	3613	3792
+39	DJK Oberschwarzach			3612	4168
+67	Oberschwarzach-Blick			3585	4210
+67	Stollburg-Blick			3587	4212
+67	Geiersknuck-Panoramablick			3596	4234
+67	Panorama			3595	4284
+39	Mehrzweckhalle	Schulstraße 2	Unterpleichfeld	3698	373
+6	Augenzentrum Eckert	Kirchstraße 5	Unterpleichfeld	3666	462		augenzentrum-eckert.de/standorte/unterpleichfeld/	Mo–Fr 8:00–16:00
+24	Physiotherapie Oberpleichfeld	Johannistraße 25a	Oberpleichfeld	3739	900	09367 982382	physiotherapie-oberpleichfeld.de
+56	Hippolini			3690	1561
+42	Tennisclub Volkach e. V.			3689	2190
+40	Freibad Volkach	Fahrer Straße 1	Volkach	3685	2208			Mo–So 13:00–20:00
+46				3674	2209
+45				3666	2235
+24	Schopf und Anke Brand	Josef-Wächter-Straße 5	Volkach	3676	2241	09381718835	www.physio-schopf.de
+29	Fußpflege Kosmetik			3676	2253	09381 8461384
+24,26	Ergotherapie Sauer			3669	2262
+1	Dr. Silvia Maier-Sabo			3706	2265		dr-maier-sabo.de
+72	Schelfenhaus	Schelfengasse 1	Volkach	3666	2266			Mo, Do 15:00–18:00; Mi 15:00–19:00; Fr 9:00–13:00
+66	Barockscheune Volkach	Weinstraße 7	Volkach	3672	2267	09381 40112	www.museum-barockscheune.de	Fr 14:00–17:00; Feiertag, Sa, So 11:00–17:00
+1	Dr. Olaf Hiltl	Spitalstraße 18	Volkach	3655	2283	09381 6755		Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+44				3686	2286
+23	Dr. Trost	Gartenstraße 6	Volkach	3652	2304
+40	Hallenbad Volkach	Jahnstraße 3	Volkach	3664	2325	09381 9146
+39	Mainschleifenhalle	Obervolkacher Straße 11	Volkach	3655	2334
+45				3665	2336
+46				3664	2346
+39	Reit- umd Fahrverein Mainschleife			3736	2651
+39	SV Germania 1946 Lülsfeld			3743	3191
+38,41	Sportheim SV Germania Lülsfeld 1946	Seeweg 2	Lülsfeld	3684	3219			Mi 19:30–23:00; Do 19:00–24:00; Sa 15:15–21:00; So, Feiertag 10:00–12:00, 17:30–20:00
+67	Gaststätte m. Dachterasse			3737	4292
+66	Steigerwald-Zentrum		Oberschwarzach	3685	4428	09382 31998 0	steigerwald-zentrum.de	Di–So 10:00–18:00
+46				3836	880
+38,41	Sportverein Oberpleichfeld			3835	887
+50				3826	894
+84	Angel-Club Obervolkach			3791	2529
+39	SV 76 Krautheim			3836	2827
+84	Angelclub Frankenwinheim			3842	3187
+39	FC Schallfeld			3754	3627
+67	Lug ins Land / Alter Berg			3821	3895
+67	Heiliger Franziskus			3834	3936
+39	Willi-Sauer-Halle	Oberpleichfelder Straße 10	Bergtheim	3941	694		sv-bergtheim.de
+46				3940	715
+39	SC Obereisenheim			3948	1837
+39	Th2			3908	2234
+39	Th1			3904	2239
+39	SV Frankenwinheim			3872	3211
+1	Felix Aulbach	Berliner Straße 48	Gerolzhofen	3933	3448
+42	TC Rot Weiß Gerolzhofen			3902	3515
+50	Betonlandschaften			3895	3519
+45				3893	3519
+39	vitalo	Schallfelder Straße 48	Gerolzhofen	3904	3519
+39	Freizeitpark Gerolzhofen			3895	3521
+0	Ärztezentrum Gerolzhofen	Schwarzenbergstraße 3	Gerolzhofen	3948	3532	09382 310060	www.aez-geo.de
+4	Kinderarzt Stadler			3921	3535			Mo–Fr 9:00–12:00, Mo, Di, Do 14:30–18:00
+41	1. FC Gerolzhofen			3902	3548
+85	Allgemeiner Hundeverein Gerolzhofen			3900	3584
+63	Gerolzhofen Modelflug		Gerolzhofen	3877	3755
+36	Trimm-dich-Pfad			3902	3791
+36				3875	3802
+36				3864	3845
+22	Klinik am Steigerwald	Waldesruh	Gerolzhofen	3892	4084		www.tcmklinik.de
+0	Dr. Ertel	Echterstraße 11	Bergtheim	3961	642	09367 90990
+1	Dr. Rüdiger Jung	Florian-Geyer-Straße 15	Bergtheim	3953	654
+0	Dr. Kluge	Lindenallee 2	Bergtheim	3983	751	09367 3990
+39	DJK Dipbach			4003	1211
+86	Jugendheim	Am Weiher 3	Kolitzheim	4045	1937
+46				4048	2008
+39	SC 1946 Zeilitzheim			4028	2696
+52	Boule			4025	3449
+46				4048	3453
+1	Dr. Manfred Greger			4007	3459
+23	Dr. med. orth. Dittmar Schulz			4015	3464
+30	Eva Schleif Heilpraktikerin	Grabenstraße 8	Gerolzhofen	4015	3466
+23	Dr. Herrmann	Am Schießwasen 16	Gerolzhofen	3991	3471			Mo 8:30–13:00; Di 9:00–13:00, 16:30–18:00; Do 8:30–13:00, 14:30–16:00; Fr 9:00–13:00
+1	Dr. Hornung	Rügshöfer Straße 3		4024	3471
+31	Rattha Thai Massage	Marktstraße 7	Gerolzhofen	4013	3482
+6	Dr. Maier			4001	3485
+66	Kunst und Geist der Gotik	Kirchgasse 6	Gerolzhofen	4014	3489
+73	Musikschule in der Grundschule			3978	3496
+72	Stadtbibliothek	Spitalstraße 10	Gerolzhofen	4001	3496	09382 6665		Mo–Di, Fr 10:00–13:00, 14:00–18:00; Do 14:00–19:00; Sa 10:00–13:00
+66	Stadtmuseum Gerolzhofen			4008	3497
+79	Theaterhaus	Centgasse 4	Gerolzhofen	4013	3501		www.theaterhaus-gerolzhofen.de
+39	Zweifachsporthalle	Lülsfelder Weg 4	Gerolzhofen	3980	3504
+1	Dirk Seidenstücker	Bleichstraße 2		3992	3517
+22		Dingolshäuser Straße 5	Gerolzhofen	4006	3560	09382 6010	www.geomed-klinik.de/#
+40	Geomaris	Dingolshäuser Straße 2	Gerolzhofen	3992	3569	09382 261	geomaris.de
+46				3993	3585
+62	Kartbahn Gerolzhofen			4008	3647
+46				4022	3829
+67	Taubenherd			4022	4269
+24	Praxis für Physiotherapie, Yoga & Pilates Heike Wagner			3998	4401
+39	Mehrzweckhalle Erbshausen			4113	149
+66	Museum für Militär und Zeitgeschichte			4132	1915	09381 9255	museum-stammheim.de	15. Feb–31. Okt Di–So 10:00–18:00; Feiertag 10:00–18:00
+38,60	Hubertus 1895 Stammheim			4053	1987
+74	Musikverein Stammheim			4052	1987
+38	SV Stammheim		Kolitzheim	4054	1991
+39	SV Brünnstadt			4059	2999
+44				4054	3396
+33	FitnessLounge	Albert-Einstein-Straße 7	Gerolzhofen	4091	3420		fl-geo.de
+39	Dreifachsporthalle	Dr.-Georg-Schäfer-Straße 12	Gerolzhofen	4053	3452
+35	Kampfsportschule Müller			4062	3454		kampfsportschule-geo.de
+33	ZIO Sports	Dr.-Georg-Schäfer-Straße 5	Gerolzhofen	4064	3455		www.ziosports.de	Immer offen
+69	Takka-Tukka Abenteuerland	Dr.-Georg-Schäfer-Straße 3	Gerolzhofen	4069	3459
+45				4054	3462
+72	Kath. Öffentl. Bücherei Opferbaum	Lamberturweg 8	Bergtheim	4248	772
+39	SV Schwanfeld 1945			4202	1293
+66	Bandkeramikmuseum Schwanfeld			4194	1374		www.schwanfeld.de/kultur/bandkeramikmuseum/	Apr–Nov: 1. und 3. So im Monat 14:00–17:00
+31	Thai Massage			4241	1375
+60	SV 1969 Schwanfeld			4167	1577
+70	Outdoor Escape Tour Wipfeld	Birkenstraße 3	Wipfeld	4213	1705		www.mainfranken-escape.de/wipfeld
+39	FC Wipfeld			4178	1787
+56	Reitsportpark Wiederer			4241	2009
+1	Zahnarztpraxis Dr. Godulla	Lindenweg 2	Kolitzheim	4186	2399	09385 471	www.zahnarztpraxis-godulla.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–13:00; Do 9:00–12:00, 13:00–18:00
+46				4153	2438
+56	Eberhard Reichert			4245	3984	09382 319914
+39	DJK-TG 1948 Hausen			4287	302
+67	Funkerblick nach Schweinfurt			4309	1582
+46				4305	2028
+39	Sportzentrum SV Herlheim			4262	2920
+39	DJK Rieden 1947			4370	507
+41	Fussballplatz			4430	765
+45				4425	773
+46				4423	773
+44				4391	1469
+39	TSV Theilheim			4418	1515
+39	TSV Gernach 1928			4443	2303
+39	SV Mönchstockheim			4372	3721
+39	DJK Traustadt			4415	4108
+56	Steigerwald Erlebnishof	Neuhof 5	Michelau i.Steigerwald	4422	4445	09528 950208	www.steigerwald-bogenparcours.de
+39	DJK Binsbach			4508	64		www.djkbinsbach.de
+72	Katholische Öffentliche Bücherei Hirschfeld	Mainstraße 13		4454	1852			Mo 15:00–16:00; Mi 16:00–17:00
+39	DJK Hirschfeld 1928			4464	1913
+39	SV OG Heidenfeld/Hirschfeld			4538	1946
+39	Deutscher Doggenclub OG WÜ/SW			4537	1953
+39	SV DJK Unterspiesheim 1929			4503	2618
+0	MUDr Maria Banasova/Dr.med. Joachim Ruppin	Am Hag 33	Sulzheim	4491	3358	09382 1598
+1	Dres. Schütz, Spanos	Wilhelm-Behr-Straße 27	Sulzheim	4465	3394	09382 31142	http://www.schuetz-spanos.de	Mo, Di 8:30–12:00, 14:00–19:00; Mi 8:30–12:00, 14:00–18:00; Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:30, 14:00–17:00
+78	Gipsinformationszentum Sulzheim	Zehntstraße 19	Sulzheim	4469	3417			So, Feiertag 14:00–17:00
+67	Aussichtsturm am Zabelstein			4480	4463
+39	TSV Mühlhausen 1929			4627	556
+39	DJK Hergolshausen			4609	1526
+67	Aussichtsturm Vogelschutzgebiet Garstadt			4641	1881
+39	TSC Zeuzleben			4726	781
+39	Freizeitzentrum	Jahnstraße 101	Waigolshausen	4658	1171
+39	1. FC 1949 Garstadt			4727	1741
+23	Gemeinschaftspraxis Radak und Petrov Radak	Dorfstraße 3		4703	2073	097231303	praxis-heidenfeld.de
+36				4651	2252
+36				4662	2327
+39	FC Blau-Weiss 1922 Donnersdorf			4702	4126
+39	Judo Eltmann	An den Wolfhecken 59		4707	4250	09528 263	judo-eltmann.de
+79	Bescheuerte Weindunstbühne			4676	4729
+1	Dr. Gemperlein			4817	972
+16	Psychiatrische Institutsambulanz	Balthasar-Neumann-Platz 1	Werneck	4793	977	09722 211284	www.psychiatrie-werneck.de/ambulante-leistungen/ambulanz/index.html	Mo–Fr 8:00–16:30
+23	Dres. Full, Weinbeer	Spitalstraße 3	Werneck	4836	980
+1	Dres. Popp			4843	985
+1	Zahnarztpraxis Hahne			4839	989
+24	Physiotherapie			4816	991
+22	Krankenhaus für Psychiatrie, Psychotherapie und Psychosomatische Medizin Schloss Werneck	Balthasar-Neumann-Platz 1	Werneck	4787	991	09722 210	www.psychiatrie-werneck.de
+22	Krankenhaus Markt Werneck	Balthasar-Neumann-Platz 5	Werneck	4814	995	09722 590	www.krankenhaus-werneck.de
+11	Ärztehaus Werneck	Balthasar-Neumann-Platz 13	Werneck	4813	1001	09722 948940		Mo–Fr 7:30–17:00
+22	Orthopädisches Krankenhaus Schloss Werneck	Balthasar-Neumann-Platz 1	Werneck	4803	1004	09722 210	www.xn--orthopdie-werneck-vqb.de
+20	Prof. Dr. Eberhardt	Balthasar-Neumann-Platz 1	Werneck	4803	1009	09722 947324	mrt-kompetenzzentrum.de	Mo 8:00–16:00; Di–Do 8:00–18:00; Fr 8:00–13:00
+67	Blick auf Schloss Werneck			4786	1022
+67	Blick auf das Schloss Werneck			4766	1038
+22	Forensik Schloss Werneck			4804	1054
+50,45	Skateboardplatz			4833	1064
+39	Sporthalle Werneck			4844	1072
+40	Hallenbad Werneck	Bühlweg	Werneck	4841	1074	09722 9490315	www.werneck.de/Hallenbad-Werneck_Freizeit_46_kkdetail_view_freizeit.html?view_freizeit_vt
+24	Praxis für Physiotherapie Christine Kachelrieß	Frühlingstraße 12	Werneck	4813	1076
+39	TSV Ettleben 1920			4829	1230
+1	Theo De Jong	Lippertstraße 30a	Röthlein	4844	2180	09723 4242
+64	Gehege Kleintierzüchterverein Grettstadt			4796	3062			Immer offen
+39	TSV 07 Grettstadt			4793	3138
+72	Gemeindebibliothek	Bäckertorstraße 5	Röthlein	4857	2169		webopac.winbiap.de/roethlein/index.aspx	Mo, Mi, Fr 15:00–19:00; Feiertag zu
+31	Dao Thai Massage	Röthleiner Straße 4	Schwebheim	4920	2464	017632917897		Nach Vereinbarung
+1	Praxis für Zahnheilkunde und Oralchirurgie	Hauptstraße 57	Schwebheim	4929	2464			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+50				4942	2470
+37	Sauna Brigitte Neubert	Hauptstraße 13	Schwebheim	4899	2485
+31	Thai Massage	Hauptstraße 38	Schwebheim	4906	2486
+23	Dr. med. Jochen Leuner und Kunal Gupta	Schloßweg 5	Schwebheim	4919	2494	09723 931911		Mo, Di 8:00–12:00; Mi 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+66	Ortsgeschichtliche Sammlung Schwebheim			4913	2508
+67	Aussichtsturm am Schuttplatz			4908	2605			Immer offen
+39	SC Obereuerheim			4947	3592
+39	DJK Dampfach 1961			4913	4322
+40	Freibad Schraudenbach			4997	444	09722 9471938	www.werneck.de/leben-freizeit/schwimmbaeder/351.Freibad-Schraudenbach.html	Mo–Fr 11:00–13:30 In den Ferien, 13:30–19:00; Sa, So, Feiertag 11:00–19:00
+38	Sportheim TSV 04 Schwebheim	Schweinfurter Straße 29	Schwebheim	4998	2428
+24	Julian Mai			4984	2441
+75	TANZ AN!	Heideweg 7d	Schwebheim	4983	2455	09723 9019136	www.tanzan.de
+24,25,30	Praxis für Naturheilmedizin, ganzheitliche Physiotherapie und Osteopathie	Mittlere Heide 34	Schwebheim	4998	2458	09723 9370131		Nach Vereinbarung
+72	Gemeindebibliothek Schwebheim	Schulstraße 22	Schwebheim	4991	2507	09723 9386210		Mo, Mi 9:00–12:00, 14:00–19:00; Di, Do 14:00–19:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+44				4986	2508
+40	Hallenbad / Turnhalle	Schulstraße 20	Schwebheim	4988	2510	09723 912321		Mo zu; Di 17:00–20:00; Mi 15:00–17:00; Do 20:00–22:00; Fr 17:00–20:00; Sa 14:00–18:00; So 7:30–12:00; Feiertag zu
+45				4996	2519
+46				4992	2521
+36				4980	2556
+29	Podologische Praxis Daniela Zehe			4963	3591
+46				4955	3599
+39	Mühlbach-Arena Steinsfeld			4990	4616

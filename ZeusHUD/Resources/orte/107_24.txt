@@ -1,0 +1,224 @@
+46				40	1697
+66	Schau-Imkerei Bode	Rostocker Chaussee 61	Plau am See	49	2663		bienen-bode.de
+38	SV Gallin-Kuppentin e.V.			95	1261
+67	Sitzbank auf dem Steg			123	2848
+68	Badestelle			128	2870
+44				105	3439
+66	Agroneum Alt Schwerin	Dorfstraße 21	Alt Schwerin	124	3513		www.agroneum-altschwerin.de/home/	März–Okt: Mo–So, Feiertag 10:00–18:00
+66	Agroneum	Achter de Isenbahn 1	Alt Schwerin	125	3566			März–Okt: Mo–So, Feiertag 10:00–18:00
+66	Agrarhistorisches Museum Agroneum	Achter de Isenbahn 1	Alt Schwerin	136	3586	039932 47450	www.agroneum-altschwerin.de	März–Okt 10:00–18:00; Nov–Feb zu
+68	Hundestrand			52	4471
+46				56	4473
+44				84	4508
+46				85	4510
+44				219	4371
+36				220	4378
+66,65	Karower Meiler			295	2832	0385 58864860	www.nshfreunde.de/der-karower-meiler/	Mo–So 10:00–17:00
+67	Aussichtsturm Moorochse			263	3032
+41	Sportpark Hütte	Siedlung 25	Nossentiner Hütte	278	4290		http://www.sfv-nossentiner-huette.de
+38	Vereinsheim SV Karow	Zarchliner Straße 12	Plau am See	369	2558
+87	Karow-Lübzer Modellbahnclub			352	2559		www.modellbahnclub-karow.de
+41	Sportverein Karow	Zarchliner Straße 12	Plau am See	366	2567
+44				401	2692
+67	Kranichbeobachtungshütte Schneckenschöpfwerk			743	281
+67	Aussichtsturm Rothirsch			743	1867
+46				748	1966
+67	Kranichbeobachtungshütte			805	226
+66	Natur-Museum Goldberg mit Bauerngarten			925	916
+1	Zahnarzt			922	919
+67	Der große Stern			862	1975
+67	Aussichtsturm Seeadler			952	2691
+65	Skulpturen am Dobbertiner See			1147	599			Immer offen
+67	Blick in Richtung dobbertiner Kloster			1119	721
+67	Blick auf die Vogelinsel			1094	740
+67	Sternenpark			1148	1061
+66	Wolhynier Museum Linstow	Hofstraße 5	Dobbin-Linstow	1081	3844	038457 51963	www.umsiedlermuseum-wolhynien.de	Mi 14:00–16:00; Jun–Aug Sa–So 14:00–16:00
+46				1054	3869
+23	Dr. Kruse			1088	4182
+46				1104	4281
+68	Badestrand			1179	653
+57	Kanuverleih			1195	684
+68	Badestrand			1179	732
+39	Turnhalle Dobbertin			1225	738
+29	Praxis für Podologie			1227	748			Nach Vereinbarung
+67	Aussichtsturm am Hellberg			1153	1069
+67	Dr.-Neubauer-Blick			1217	2776
+67	Krakower See			1162	2844
+45				1203	3645
+37	Saunalandschaft mit Saunagarten			1194	3704		linstow.vandervalk.de/freizeit-spa/saunalandschaft	Mo 13:00–21:00; Di–So 11:00–21:00
+53	Bowlingcenter			1191	3718	038 457 70	linstow.vandervalk.de/freizeit-spa/freizeit/bowlingcenter	Mo–So 16:00–21:00
+46				1196	3719
+44				1181	3731
+67	Aussichtsturm Rohrsänger			1323	3010
+46				1433	2539
+68	Am Wadehäng			1418	2936
+67	Reuters Paradiesgartenblick am alten Melkstand			1430	3212
+56	Gestüt Ganschow Betriebsteil Alt-Sammit			1469	2372		wildrosenhof.com
+24	Physiotherapie Balancia	Güstrower Straße 1	Krakow am See	1547	2652
+24	D. Douber			1511	2667	038457 24444
+66	Alte Synagoge	Schulplatz 1	Krakow am See	1506	2697		http://krakow-am-see.de/de/krakow-am-see/stadtfuehrer/Alte-Synagoge.php	Mai–Sep Di–Sa 10:00–12:00, 13:00–17:00; Okt–Apr Di–Fr 10:00–12:00, 13:00–16:00
+72	Alte Schule	Schulplatz 2	Krakow am See	1503	2700			Mo, Mi 13:00–17:00; Di, Fr 10:00–12:00, Di 13:00–18:00
+66	Buchdruckmuseum und Heimatstube			1503	2701
+45				1471	2708
+23	Gemeinschaftspraxis	Dobbiner Chaussee 16a	Krakow am See	1490	2719
+24	Physiotherapie Elke Spotwind	Dobbiner Chaussee 16	Krakow am See	1488	2721	038457 50502
+57	Rudersportclub			1524	2744
+45				1512	2751
+50				1514	2755
+40,68	Insel Schwerin			1544	3022
+55	Van der Valk Golf Club	Dobbiner Weg 24		1542	3396			Immer offen
+67	Aussichtsturm auf dem Jörnberg			1610	2726		http://krakow-am-see.de/de/krakow-am-see/stadtfuehrer/Aussichtsturm.php	Apr–Mai: Mo–So 9:00–18:00; Jun–Aug: Mo–So 9:00–20:00; Sep–Okt: Mo–So 9:00–18:00; Nov–März: Mo–So 9:00–16:00
+39	Sportplatz Am Jörnberg			1608	2751
+40	Historische Badeanstalt Krakow am See	Jörnbergweg 23	Krakow am See	1585	2752	038457 519660	http://www.krakow-am-see.de/de/urlaubsthemen/wasserwelt/badeanstalt.php	Mo–So 10:00–18:00; 11. Sep–14. Mai zu
+40,68	Franzosen-Badestelle			1578	2910
+46				1641	3428
+40,68	Badestelle			1765	444
+66	Dorfmuseum Lohmen			1817	947		www.kulturverein-lohmen.de
+72	Bücherstube			1823	960
+26	Ergotherapie Charlottenthal			1843	2664
+26	Ergotherapie, Alpakatherapie und Ferienhof Charlottenthal	Unter den Linden 3	Krakow am See	1842	2664
+86	Jugendclub	Serrahner Straße 19b	Kuchelmiß	1763	3596
+0	Arzt für Allgemeinmedizin			1856	928
+46				1876	932
+56	Reiterhof Marienhof			1929	2113		reiterhof-marienhof.de
+48	Feuerwehrsport			1850	2651
+66	Wassermühle Kuchelmiß			1872	3446
+67	Aussichtsturm			2071	599
+67	Seeblick			2114	687
+78	Atelier Bunter Scherben	Krakower Straße 1	Krakow am See	2091	1914	038458 527 94
+66	Heimatmuseum			2152	628		http://www.seeblick-online.de/seeblick/ku/chronik.htm
+67	Tal der Nebel bei Hoppenrade			2244	2545
+56	Gestüt Ganschow			2400	985		www.gestuet-ganschow.de
+68	Badestelle			2487	3610
+56	Appaloosahof			2590	1327		http://appaloosahof-gutow.de.to
+56	Ponyhof am Inselsee			2635	2122
+53	K1 Bowlingcenter	Am Moehlendik 4b	Mühl Rosin	2615	2133
+1	Gundula Vogel	Koppelweg 1	Lalendorf	2581	3845
+72	Gemeindebibliothek Lalendorf	Schulstraße 15	Lalendorf	2572	3897			Mo, Mi 11:00–15:00; Di 12:30–15:00; Do 10:30–15:30; Fr 11:00–13:00; Sa, So, Feiertag zu
+45				2730	1788
+38	Bootshaus SV Einheit Güstrow e.V.			2750	1990
+78	Ausstellungsforum			2744	2102
+66	Ernst Barlach Atelierhaus und Ausstellungsforum	Heidberg 15	Güstrow	2745	2106		www.ernst-barlach-stiftung.de	Apr–Okt: Di–So, Feiertag 10:00–17:00; Nov–März: Di–So, Feiertag 11:00–16:00
+78	Ernst Barlach Atelierhaus	Heidberg 15	Güstrow	2747	2106
+46				2681	2154
+67	Utkiek			2685	2175		www.guestrow-tourismus.de/attraktion/aussichtsturm-utkiek/
+39	Sporthalle FHövpr			2844	1747
+23	Ärztehaus			2803	1760
+4	Kinder- und Jugendarzt Steffen Büchner			2806	1760
+33	Fitnesspoint			2771	1771
+72	Bibliothek FHövpr			2838	1773
+46				2818	1807
+50				2783	1835
+23	Ärztehaus am Pfahlweg	Pfahlweg 1	Güstrow	2756	1838
+57	Sportverein Einheit Güstrow	An den Bootshäusern 36	Güstrow	2751	1984		sveinheit.de
+46				2769	1991
+46				2773	2107
+44				2786	2110
+44				2780	2469
+33	Junior Schröder Gym			2922	1613
+77	Volkshochschule	John-Brinckman-Straße 4	Güstrow	2926	1660	03843 75540201	http://www.vhs-guestrow.de
+38,60	Schützenzunft Güstrow 1441 e.V.	Sonnenplatz 4a	Güstrow	2896	1670		www.xn--schtzenzunft-gstrow-1441-xscl.de
+56	Reitverein Güstrow e.V.	Sonnenplatz 4a	Güstrow	2895	1676		http://www.reitverein-guestrow.de/verein/ueberuns.php
+21,10	Gemeinschaftspraxis für Innere Medizin, Nephrologie, Dialyse	Krückmannstraße 4-5	Güstrow	2914	1689			Mo 8:30–11:30, 14:00–17:00; Di, Do, Fr 8:30–11:30
+42	Wille-Berse-Park			2904	1693
+1	Zahnarzt R. Noske			2943	1700			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+1	Zahnarzt F. Noske			2944	1700
+1	Zahnarzt R. Engel			2943	1700
+1	Zahnarztpraxis Düwel			2934	1715
+29	Podologie Nowak			2934	1715
+10,11	Internistische Gemeinschaftspraxis	Am Wall 1	Güstrow	2933	1715			Mo 7:30–12:00; Di 7:30–12:00, 14:00–17:00; Mi 7:30–12:00; Do 7:30–12:00, 14:00–17:00; Fr 7:30–12:00
+0	Allgemeinmedizin Schwartz			2934	1715
+72	Uwe Johnson Bibliothek	Am Wall 2	Güstrow	2927	1717		www.uwe-johnson-bibliothek.de	Sep–Mai Mo, Di, Do, Fr 10:00–18:00; Mi 10:00–14:00; Jun–Aug Mo, Di, Do 10:00–18:00; Mi 10:00–14:00; Fr 10:00–16:00; Feiertag zu
+24	Schulz und Drenckhan			2931	1718
+15,16	E. Bause	Grüner Winkel 12	Güstrow	2930	1720
+4	Veronika Ediger	Franz-Parr-Platz 6	Güstrow	2910	1750			Mo–Fr 8:00–12:00, Mo, Di 14:00–16:30, Do 14:00–17:00
+31	Handgemacht			2927	1751		www.mimosa-spa.de
+28	Wendepunkt			2924	1753
+79	Ernst-Barlach-Theater	Franz-Parr-Platz 8	Güstrow	2914	1761	03843684146	www.ernst-barlach-theater.de
+29	Praxis für Podologie C. Lettow			2942	1761
+66	Stadtmuseum Güstrow	Franz-Parr-Platz 10	Güstrow	2911	1761		www.guestrow.de/tourismus-kultur/kulturelle-einrichtungen/stadtmuseum/
+0	Catrin Bloch	Markt 23	Güstrow	2930	1762			Mo 8:00–13:00; Di 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–16:00
+1	Welldent Güstrow – Zahnarztpraxis			2936	1769			Mo–Do 8:00–18:00; Fr 8:00–12:00
+0,10	Dr. med. Anja Schröder	Markt 15	Güstrow	2934	1770			Mo, Mi–Fr 8:00–13:00, Do 14:00–16:00
+66	Norddeutsches Krippenmuseum	Heiligengeisthof 5	Güstrow	2918	1784		www.norddeutsches-krippenmuseum.de	Dez vorletzter So im Monat -21 Tage–15. Jan 11:00–17:00, 1. Jun–30. Sep 11:00–17:00, 16. Jan–31. Mai 11:00–16:00, 1. Okt–Dez vorletzter So im Monat -22 Tage 11:00–16:00
+23	Gesundheitszentrum am Schlosspark	Neuwieder Weg 1	Güstrow	2887	1789
+33	Hipoxi			2916	1792
+45				2917	1823
+50				2948	1829
+39	Speedway Güstrow	Plauer Chaussee 4	Güstrow	2864	2051		www.mcguestrow.de
+40	Oase Güstrow	Plauer Chaussee 7	Güstrow	2865	2124	03843 85580	oaseguestrow.de
+64	Wildpark-MV			2865	2310	03843 6999510	http://www.wildpark-mv.de	Mo–So 9:00–18:00
+38	Motorsportverein Güstrow e.V.			3032	1534
+39	Friedrich-Ludwig-Jahn-Stadion			3039	1615
+61	BARocktikum			2968	1621			Mo–So ab 17:00
+66	Gertrudenkapelle	Gertrudenplatz 1	Güstrow	2954	1692			Di–So 11:00–16:00; Mo zu
+73	Kreismusikschule	Speicherstraße 5	Güstrow	3006	1697
+35	Phönix Kung Fu und Tai Chi Schule Güstrow	Speicherstraße 4	Güstrow	3000	1700
+1	María Held-Pérez	Hafenstraße 4	Güstrow	2987	1711			Mo–Mi, Fr 8:00–12:00, Mo, Mi 13:00–18:00, Di 13:00–16:00; Do 8:00–13:45; Sa, So, Feiertag zu
+0	Prakt. Arzt G. Jacob			2959	1713
+1	Zahnarztpraxis Höpcke			2978	1717
+24	Bewegungszentrum			2979	1717
+14,0	Diabetologe und Hausarzt Dr. Bennöhr			2999	1717			Mo–Fr 7:30–12:00, Di 14:00–15:30, Do 14:30–17:30
+27	Logopädie M. Pakendorf	Eisenbahnstraße 18	Güstrow	2971	1721			Termine nach Vereinbarung
+0	Allgemeinmedizinerin K. Neick	Eisenbahnstraße 18	Güstrow	2971	1721			Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00
+2	Kieferorthopädie J. Tschierschke	Eisenbahnstraße 18	Güstrow	2971	1721
+80	Movie Star	Eisenbahnstraße 16	Güstrow	2976	1723		www.moviestarkino.de/guestrow/index.php	15 bis 25 Minuten vor der ersten Vorstellung
+61	K34	Krönchenhagen 34	Güstrow	2950	1733
+1,2	Susanne Thürmer	Pferdemarkt 16	Güstrow	2953	1735	03843 2298880	www.kieferorthopaedie-fuer-guestrow.de	Mo–Do 8:00–12:00; Mo, Mi 13:00–16:00; Di, Do 13:00–17:00
+19,8	OrthoChirurgie am Petershof	Schwaaner Straße 21	Güstrow	3047	1760	03843 68 25 36	www.orthochirurgie-am-petershof.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00, 14:00–15:00; Feiertag zu
+1	Antje Holz			2954	1801			Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do, Fr 8:00–13:00
+35,33	Allround Sport Gym	Lange Stege 57	Güstrow	2977	1849
+39	Sportkomplex Nordstadt			3042	1881
+1	Zahnarztpraxis S. Kopp	Niklotstraße 39	Güstrow	3048	1938	03843 214553	www.dreskopp.de	Mo–Fr 8:00–13:00; Di, Do 14:00–18:00
+24	Aktivphysio			3003	1961
+33	T&T Fitness- & Gesundheitsstudio			3003	1966
+24,25	Therapiezentrum Tannenhof	Neukruger Straße 49	Güstrow	3010	1979	03843 73 60 33 2		Mo–Do 7:30–20:00, Fr 7:30–16:00
+53	Meck-Bowl			3005	1990			Di–Do 16:00–18:00; Fr–So, Feiertag 15:00–18:00
+1	Zahnarztpraxis Michael Köhler	Ziegeleiweg 8	Güstrow	3023	2007	03843 210178		Mo 8:00–12:30, 13:30–16:30; Di 10:00–13:30, 15:00–20:00; Mi 8:00–12:00; Do 8:00–12:30, 13:30–16:30; Fr 8:30–12:00, 13:00–16:30
+75	FANatic Tanzstudio	Glasewitzer Chaussee 33c	Güstrow	2985	2189
+80	Autokino Güstrow		Güstrow	3008	2401
+72	Fahrbibliothek des Landkreises	Parumer Weg 35	Güstrow	3059	1496
+45				3086	1901
+86	Der Leuchtturm	Haselstraße 4a	Güstrow	3072	1911	038432471994	www.leuchtturm-guestrow.de
+22	KMG-Klinikum			3111	1995
+22	Notaufnahme	Friedrich-Trendelenburg-Allee 1	Güstrow	3116	1997
+38,60	Privilegierte Schützengesellschaft zu Güstrow e.V.			3105	2403	03843 728252	www.schiessplatz.de
+39	MSC Groß Schwiesow			3412	1161
+23	Gabriele Dinda			3398	1453			Mo 15:00–18:00; Di 8:00–11:00, 15:00–17:00; Mi, Do 8:00–12:00; Fr 8:00–11:00
+1	Frank Stahlfast			3398	1454			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+46				3895	2465
+45				3888	3305
+68	Badestelle			3912	4516
+66	Willkommen im Geschwader Steinhoff - Dienst für die 3. Dimension			4144	2865
+36	fit+			4246	3429		laage.fitplus-club.de
+39	Recknitz Kampfbahn			4207	3470
+39	Recknitz-Hallen			4197	3481
+23	Dipl.Med. Mathias Knabe	Breesener Straße 1	Laage	4233	3495
+23	Dipl.Med. Heike Kaduk	Breesener Straße 1	Laage	4233	3497			Mo–Fr 8:00–12:00; Mo 15:30–18:00
+79	Freilichtbühne			4221	3509
+60	Schützenzunft 1705 e.V. Laage			4205	3615		http://www.schuetzenzunft-laage.de
+56	Reiterhof Burmeister			4343	993		http://www.reiterhof-burmeister.de
+39	Sportplatz Schaffrusch			4254	1170		www.schwaaner-eintracht.com
+56	Melanies Ranch			4262	1188		www.melanies-ranch.de
+49	Kletter- und Erlebniswald Schwaan	Feldstraße 6a	Schwaan	4340	1212		kletterwald-schwaan.de
+68	Badestelle			4299	2162
+86	Kreativer Jugendtreff Kronskamp			4303	3126
+50,51	Skatepark Laage-Kronskamp			4302	3133
+86	Kreativer Jugendtreff Laage			4279	3439
+72	Stadtbibliothek			4289	3455			Di, Do 9:00–11:00, 13:00–18:00
+0	Hausärztliche Gemeinschaftspraxis Holle/Winter/Bobsin			4279	3457	038459 36238	www.xn--hausrztepraxis-laage-ezb.de
+1	Zahnarztpraxis Kathrin Plautz			4279	3458	038459 32025
+67	Wasserturm Laage			4296	3473
+46				4377	1000
+45				4389	1042
+72	Stadtbibliothek Schwaan	Wallstraße 42	Schwaan	4390	1046	03844 813938	www.schwaan.de/buergerinfo/bibliothek/	Di, Mi 9:30–12:00, 13:00–16:30; Do, Fr 11:30–16:00
+66	Kunstmuseum Schwaan	Mühlenstraße 12	Schwaan	4413	1064		www.schwaan.de/schwaaner-kuenstlerkolonie/kunstmuseum/	Apr–Okt: Di–Fr 10:00–17:00; Sa 13:00–17:00; So 11:00–17:00; Nov–März: Di–Fr 10:00–16:00; So 11:00–17:00
+33	Balanx			4390	1071
+46				4588	458
+78	Atellier im Milchhaus	Klein Grenzer Chaussee 1	Bröbberow	4585	472		http://www.atelier-im-milchhaus.de
+63	Modellflugclub Recknitztal			4718	3191		mfc-recknitztal.de
+39	MC Prisannewitz			4800	2152		mc-prisannewitz.jimdofree.com
+78	Keramik Steffen Werner			4851	1093		www.steffen-werner-keramik.de
+66	Museum „Bunker Tessin“			4897	4375		www.bunker-tessin.de
+56	Reit- und Hundeplatz			4935	4982
+60,38	Schützenzunft Tessin e.V. von 1704/1991			4990	4653		www.schuetzenzunft-tessin.de

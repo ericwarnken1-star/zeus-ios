@@ -1,0 +1,182 @@
+66	Haus am Strom	Am Kraftwerk 4	Untergriesbach	200	2094	08591 912890	hausamstrom.de	Mai–Sep Di–So 9:00–18:00; Okt–Apr Di–So 10:00–17:00
+67	Jochensteinblick (Fernrohr)			175	2143
+67	Aussicht am Ebenstein			225	2217
+72	Gemeindebücherei Obernzell			547	1367			Di 18:00–19:00; Fr 16:00–18:00
+66	Keramikmuseum			538	1415	08591 10 66	www.bayerisches-nationalmuseum.de/index.php?id=75	Di–So, Feiertag 10:00–17:00
+36				538	1434
+46				538	1897
+40	Freibad Lämmersdorf			534	1902			Mo–So, Feiertag 10:00–20:00
+38	Vereinsheim Wasserskiteam Obernzell e.V.	Am Hafen	Obernzell	579	1217
+40	Freibad Obernzell			580	1230
+46				578	1235
+67	Kanzel			587	1515
+1	zph Reinhard Hohl			720	1595			Mo 10:00–13:00, 15:00–19:00; Di 8:30–12:00, 13:30–18:00; Mi 8:30–12:00; Do 8:30–12:00, 13:30–18:00; Fr 8:30–11:00, 13:00–16:00
+0	Dr. Luise Andraschko			714	1631			Mo 8:00–12:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 9:00–12:00; Fr 8:00–12:00, 15:00–17:00
+0	Hausärztliche Gemeinschaftspraxis Christian und Annette Grünberger			739	1682			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+1	Dr. Matthias Baierl			736	1684
+24	Simone Knollmüller			736	1684
+57	Bootsverleih			692	2625
+46				706	2625
+40	Wasserrutsche			696	2628
+67	Donaublick			849	358
+54	Minigolf König-Max-Höhe			845	551
+67	Donaublick			926	77
+41	Turnhalle / Mehrzweckgebäude Kellberg			947	509
+67	Maxhöhe			853	565
+22	Klinik Prof. Schedel	Prof.-Dr.-Schedel-Straße 2	Thyrnau	933	636	085 018 090	www.klinik-prof-schedel.de
+53	Bowling Bistro			935	2808
+40	Raßbach Badeweiher			1041	526
+40	Raßbacher Naturbadeweiher			1041	526
+46				1037	531
+45				1010	1424
+67	Aussichtspunkt "Alpenblick"			1005	2775
+67	Panoramablick			1015	2790
+22	Krankenhaus Wegscheid	Marktstraße 50	Wegscheid	1013	2931	08592 880 0	http://www.krankenhaus-wegscheid.de
+55	Golfclub Passau Raßbach	Raßbach 8	Thyrnau	1079	561	08501 91313	www.golf-passau.de
+84	Vereinsheim FK Salzweg	Judenhof 15	Salzweg	1223	244	085019144 22	fk-salzweg.de
+72	Gemeindebücherei			1156	411
+24	Physiotherapie Manuel Mader			1152	968	08586 9859190
+66	Schnapsmuseum			1280	1359
+66	Dinkel-Bier Museum			1388	1344		www.apostelbraeu.de/museum/
+66	Kaffeekannenmuseum		Büchlberg	1525	199		www.buechlberg.de/index.php/kaffeekannenmuseum.html	Mo–Fr 10:00–17:00; Sa 14:00–17:00
+66	Granitmuseum "Steinwelten"			1474	1210		granitzentrum.bayern
+1	Dr. Ritt Zahnheilkunde	Am Rathaus 7	Hauzenberg	1519	1239
+67	Aussichtsturm "Pinnochio"			1452	1297
+52				1458	1299
+45				1479	1306
+79	Adalbert-Stifter-Halle			1534	1319
+67	Aussichtsturm			1512	1510
+67	Aussichtsturm Friedrichsberg			1546	2964
+3,5,16	Facharztzentrum Hauzenberg	Florianstraße 6	Hauzenberg	1563	1307		www.faz-hauzenberg.de
+46	Volleyball			1623	1370
+46				1558	2784
+67	Joslplatte			1577	2985
+30	Heilpraktiker	Kohlstatt 75		1609	3175
+23	Dr. Flohe			1671	86
+66	Steinbruchmuseum			1697	119	08505 900812	www.stoabruch-buechlberg.de/granitmuseum.html
+46				1657	131
+67	Aussichtsturm Büchlberg			1704	133		www.buechlberg.de/freizeit-tourismus/aussichtsturm-buechlberg/
+38,42	DJK TC Büchlberg	Badstraße 4	Büchlberg	1651	136		www.djk-tc-buechlberg.de
+40	Freibad Büchlberg			1661	137
+50				1650	145
+38	Vereinsheim DJK Holzfreyung	Holzfreyung 46	Waldkirchen	1848	1047		www.djk-holzfreyung.de
+67	Aussichtsturm Oberfrauenwald			1850	1577
+39	Nordisches Zentrum Breitenberg/Jägerbild			1823	2589		www.bayerischer-wald.de/Media/Attraktionen/Nordisches-Zentrum-Breitenberg-Jaegerbild
+60	Bogenschießen-Parkours			1924	1532
+33	Fitness- und Gesundheitszentrum Sonnen	Dr.-Vogt-Straße 5	Sonnen	1859	2227
+31	Wellness & Kosmetik Simona Seibold	Stocking 5	Waldkirchen	2010	929	08581987227	www.simona-seibold.de
+40	Jacuzzi	Stocking 5	Waldkirchen	2009	930
+72	Bücherei Breitenberg	Dreisesselstraße 10	Breitenberg	2041	2945
+45				2143	84
+66	Kaffeekannen Museum			2096	1968
+39	Sprungschanzen Rastbüchl			2055	2482		rastbuechl.com
+46				2061	2643
+66	Webereimuseum Breitenberg			2072	2657
+80	Kino	Saßbach 2	Waldkirchen	2216	908		www.penninger.de/besucherzentrum/
+46				2210	1022
+59	Karoli-Eishalle	VdK-Heim-Straße 1	Waldkirchen	2216	1035		urlaub-in-waldkirchen.de/eishalle/
+40	Karoli-Badepark			2211	1035	08581986990	urlaub-in-waldkirchen.de/badepark/	10:00–22:00
+67	Karoli			2212	1068
+44				2165	1319
+46				2158	1322
+46				2330	254
+23	Gesundheitszentrum Waldkirchen			2273	983
+22		Erlenhain 6	Waldkirchen	2273	986
+0	Dr. med. Leonhard Bürger	Bahnhofstraße 10	Waldkirchen	2315	1005
+66	Am Goldenen Steig	Büchl 22	Waldkirchen	2289	1007	08581 920551		Mai–Okt. Sa, So 14.00–17.00; Palmso., Weißer So. u. 25. Dez.-6. Jan. Di.-So. 14.00–16.00
+23	Dr. Ünel			2317	1017
+1	Drs. Knollmüller & Rieger			2316	1017
+78	Pfarrheim	Büchl 1	Waldkirchen	2293	1020
+23	Dr. Wimmer			2288	1021
+23	MUDr. Vyskovsky			2289	1026
+67	Aussichtsturm Wasserreserve			2261	1028
+28,16	Feltesse Ariane, Psychologin und Jugendlichenpsychotherapeutin			2305	1029
+39	Dreifachturnhalle			2337	1053
+39	Doppelturnhalle			2273	1072
+36				2274	1080
+46				2275	1111
+46				2277	1849
+66	Emerenz Meier Haus	Dorfplatz 9	Waldkirchen	2391	940		born-in-schiefweg.de	Mi–So, Feiertag 11:00–20:00
+55	Golfplatz Poppenreut			2414	1658		www.gc-bayerwald.de
+68	Liegewiese am Stausee			2493	2795
+56	Forellen- und Reiterhof			2485	2830		www.forellen-reiterhof.de
+78	Haus der Böhmerwälder — Adolf Webinger-Haus	Lackenhäuser 130	Neureichenau	2501	3143		http://www.webingerhaus.de/Zhaus.html
+66	Museum 'Stifter und der Wald'	Lackenhäuser 146	Neureichenau	2517	3163
+23	Fachklinik Schlehreut gGmbH	Lackenhäuser 129	Neureichenau	2478	3193
+67	Natur-Beobachtungspunkt			2508	3203
+41	Osterbachtal Stadion			2593	1246
+46				2744	741
+38	SV-DJK Karlsbach e.V.	Kirchberg 26	Waldkirchen	2705	873
+60	SG "Hubertus" Böhmzwiesel e.V.	Am Goldenen Steig 82	Waldkirchen	2692	1306
+67	Klausgupf-Alpenblick			2748	2712
+63	Modellfluggruppe Freyung Kleinwiesen			2818	227
+46				2794	1465
+46				2763	2356
+67	Hochstein			2848	3028
+67	Aussichtsturm Geyersberg			2943	358
+36				2921	361
+59	Eishalle	Solla 2a	Freyung	3017	405
+23	KfH Nierenzentrum	Geyersberger Straße 13	Freyung	3048	455
+23	Gemeinschaftspraxis Dr.med.Gerhard Stömmer Dr.med.Wolfgang Buhr und Konstanze Wallstab	Bahnhofstraße 24	Freyung	3044	478	08551 4242		Mo, Di, Do 14:00–17:00, Di–Fr 8:00–11:30, Mi 8:00–11:30; Feiertag zu
+33,35	SANKAN Sport und Kampfkunst	Bahnhofstraße 33	Freyung	3031	481			Mo–Fr 15:00–21:00
+39	happy sports			3031	501
+56	Göttlhof	Unterseilberg 21	Grainet	3014	1257	08585 497	www.goettlhof.de
+40	Naturbad Freyung	Zuppinger Straße	Freyung	3064	401
+40	Freyunger Naturbad			3066	403
+37	Saunaoase Freyung	Zuppinger Straße 1	Freyung	3056	403	08551 3473950	www.saunaoase-freyung.de	Mo–Di 15:00–22:00; Do–Sa 15:00–22:00; So, Feiertag 14:00–20:00
+66	Jagd Land Fluss - Museum im Schloss Wolfstein	Wolfkerstraße 3	Freyung	3132	425		www.jagd-land-fluss.de	Di–So 10:00–17:00; 30. Okt–25. Dez zu; 28. Feb–13. Apr zu
+79	Freybühne	Am Markt 1	Freyung	3077	450		www.freybuehne.de
+1	Dr. Agathe Ascher	Geyersberger Straße 4	Freyung	3064	453
+22	Krankenhaus Freyung	Krankenhausstraße 6	Freyung	3054	461	08551 9770	www.frg-kliniken.de
+66	TonYversum	Schulgasse 18	Freyung	3084	464		www.tonyversum.de
+23	Herr Dr. med. Peter Nemes	Passauer Straße 5	Freyung	3071	466	08551 4859		Mo–Fr 8:00–12:00; Feiertag zu
+80	Cineplex Freyung			3086	466		www.cineplex.de/kino/programm/city75/?scope=week	Mo–Do 15:00–22:30; Fr 15:00–0:30; Sa 13:00–0:30; So, Feiertag, Schulferien 13:00–22:30
+33	Fitnessworld Freyung	Bahnhofstraße 12	Freyung	3060	468
+1,2	zähne zeigen	Stadtplatz 8-10	Freyung	3085	469		www.zz-dental.de/freyung.html
+23	Dr Attila Vogl	Krankenhausstraße 11a	Freyung	3056	471	08551 910133		Mo–Fr 8:00–12:00, 15:00–17:00; Feiertag zu
+26	Praxis für Ergotherapie	Bahnhofstraße 10	Freyung	3062	471	08551 911880	www.ergotherapie-kroiss.de
+1	Bayerwaldzahn	Grafenauer Straße 9	Freyung	3098	472	08551 6850
+77	Volkshochschule des Landkreises Freyung-Grafenau			3060	473
+66	Winterberger Heimatmuseum			3087	477
+66	Wolfsteiner Heimatmuseum			3067	479		www.freyung.de/de/kultur-und-kulinarik/sehenswertes/schramlhaus-mit-heimatmuseum.html	26. Dez–14. Mai Di, Do, Sa 13:00–16:00; 15. Mai–31. Okt Di, Do, Sa 13:00–17:00; 1.–25. Nov, 31. Dez zu; Feiertag zu
+73	Volksmusikakademie	Langgasse 7	Freyung	3090	492		www.volksmusikakademie.de
+46				3097	497
+0	Dr. med. Richard Hofmann	Waldkirchener Straße 6	Freyung	3091	518	08551 7400
+24	PhysioAktiv Simon Toso	Waldkirchener Straße 7	Freyung	3094	526	08551 911111	www.physioaktiv-toso.de
+45				3094	544
+72	Kreisbibliothek Freyung	St.-Gunther-Straße 54	Freyung	3123	553
+39	Dreifachturnhalle			3116	559
+39	TV Freyung 1893			3123	569		www.tv-freyung.de
+60	Feuerschützengesellschaft 1625 Freyung e.V.	Am Goldenen Steig 25	Freyung	3202	423
+22	Chirurgische Tagesklinik		Freyung	3182	481
+25,30,0	Dr Vorreiter Klinik	Säumerweg 5	Hinterschmiding	3182	977	08551 911057	http://vorreiter.doctor	Mo–Fr 9:00–17:00
+67	Aussichtspunkt Kronetfeld			3165	984
+0	Dr. Veronika Przesdzink	Scheibenweg 10		3244	986	08551 6691
+1	Isabella Vorreiter	Dorfplatz 34	Hinterschmiding	3227	1011	08551 7441
+72	Gemeindebücherei Hinterschmiding	Dorfplatz 36		3229	1014	08551 4385		Mo 18:00–19:00; Fr 15:30–16:30
+45				3230	1019
+67	Haidel Aussichtsturm			3182	1787
+72	Bücherstube	Ludwigsreut 9	Haidmühle	3168	2720			Immer offen
+68	Kreuzbachsee			3205	2740
+67	Aussichtsplattform Saulorn, Alpenblick			3332	37			Immer offen
+56	Feriengut Bauer			3286	829
+46				3307	1036
+86	Jugendtreff Herzogsreut "Haidl Buam"			3316	1433
+60	Schützenverein Hochwald Haidmühle e.V.	Kirchbergstraße 156	Haidmühle	3277	2776
+78	Gruppenhaus Haidhäusl	Kirchbergstraße 1	Haidmühle	3266	2810	0170 9967 980	http://xn--haidhusl-4za.de
+56	Matthiasl-Ranch	Unteres Dorf 16	Haidmühle	3550	2391		www.matthiasl.de
+66	Hinterglaseum		Hohenau	3627	331		hinterglaseum.de
+46				3630	1784
+36				3627	1788
+36				3651	1697
+36				3691	1730
+87	Soldaten- und Kriegerverein			3694	1798	08550 921829	http://www.skv-philippsreut.de
+38,60	Schützengilde Philippsreut	Böhmerwaldstraße 3	Philippsreut	3690	1836	08550 704	sg-philippsreut.de
+87	Geflügelzuchtverein Vorderfirmiansreut e.V.			3787	1671	08557 1334	gzv-vorderfirmiansreut.hpage.com
+68	Badesee Mauth			3877	765
+67	Aussichtsfelsen am Almberg			3863	1414
+56	Herzigs Ferienhaus Mitterdorf			3941	1498	08557 733	ferienhaus-mitterdorf.de
+66	Freilichtmuseum Finsterau	Museumsstraße 51	Mauth	4346	621		www.freilichtmuseum.de	25. Dez–30. Apr 11:00–16:00; Mai–Sep 9:00–18:00; Okt 9:00–17:00
+67	Lusen			4392	68
+67	Lusenblick			4426	678
+46				4401	688

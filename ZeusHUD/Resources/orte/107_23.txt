@@ -1,0 +1,179 @@
+56	Reiterhof Lange			68	13
+1	Zahnarztpraxis Andreas Maul	Straße des Friedens 5	Banzkow	229	154
+87	Störtal Banzkow e.V.	Straße des Friedens 12	Banzkow	232	159		www.stoertal-banzkow.de
+36				214	162
+57	Lewitzboot Kanucamp Banzkow			181	288
+45				261	18
+50	Skatepark Banzkow			261	19
+23	Dipl. med. Fred Radusch	Am Mittelfeld 26	Banzkow	289	236
+36				261	294
+56	Reitanlage Mühlenberg	Am Reiterhof 1	Friedrichsruhe	252	2461		reitanlage-muehlenberg.de
+23	Familienpraxis Behrendt	Plater Burg 1	Plate	506	9	03861 537	www.familienpraxis-behrendt.de
+1	Dr. G. Reichelt M.Sc. & Chr. Reichelt-Bohse	Wiesenweg 3a	Plate	459	9	03861 21 81	www.zahnarztpraxisplate.de	Mo, Mi, Do 7:00–11:30, 13:00–18:30; Di, Fr 7:00–11:30
+72	Bibliothek Plate			527	21			Di 15:00–17:00; Mi 15:00–18:00; Do 10:00–12:00, 14:00–16:00
+38	SV Plate e.V.	Am Preisteracker 11	Plate	489	186
+45	Basketballplatz Plate			495	186
+50	Skatepark Plate			494	188
+46				580	1644
+36	Fitnesspark Crivitz			780	1452
+22	Krankenhaus am Crivitzer See			754	1481	03863 520 0	www.krankenhaus-am-crivitzer-see.de
+44				763	1525
+39	Vitas	Residence-Park 5	Raben Steinfeld	992	8		vitas.fit
+40	Badesstelle			1001	336			Immer offen
+44,42	Tennishalle	Am Stall 1	Pinnow	988	561
+1	Zahnarztpraxis Dipl.-Stom. Klaudiusz Orlik			1021	595	03860 238		Mo–Di 8:00–11:30, 13:00–17:00; Mi 8:30–11:30, 14:30–17:00, Do 8:30–11:30, 14:30–17:30; Fr 8:00–11:30
+56	Reitverein Hubertus e.V.	Leezener Straße 18	Raben Steinfeld	1074	76		www.reitverein-hubertus.de
+40	Badesstelle			1059	380
+36				1123	442
+36				1090	459
+45				1176	389
+68	Badestelle Pinnower See			1166	394
+46				1168	398
+44				1167	398
+67	Blick auf Schwerin			1408	109
+56	Reitstall Gut Vorbeck			1444	820	03860502996	www.ponyhof-vorbeck.de
+68	Kleine Badebucht			1412	1360
+66	Konversions- und Raketenmuseum	Ziolkowskiring 50	Demen	1357	2325		www.raketenmuseum.de	Sa 9:00–12:00
+55	Winstongolf			1521	943		www.winstongolf.de
+68	Schwimmen			1450	1433
+40	Freibad Langen Brütz			1640	388
+46				1642	392
+66	Waldglasmuseum			1569	570
+67	Aussichtsturm Jülchendorfer Heide			1632	2444
+73	Musikschule Fröhlich	Herrenweg 2	Dabel	1574	3949	038485 50131	www.musikschule-froehlich.com/muellerh/	Mo–Fr 8:00–20:00; Sa, So, Feiertag zu
+0	Dr. Elke Brandt			1594	4021		http://www.arztpraxis-brandt.de	Mo–Do 8:00–11:30, 15:30–17:00; Mi, Fr 8:00–11:30; Sa 8:00–10:00
+1	Zahnarztpraxis Brandt	Am Mattenstieg 1	Dabel	1594	4022	038485 20424	http://www.arztpraxis-brandt.de	Mo 8:00–12:30, 14:00–16:00; Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+24,25	Praxis für Osteopathie & Physiotherapie Karrasch	Am Mattenstieg 1c	Dabel	1601	4024	038485 50757	physio-dabel.de	Mo–Do 8:00–20:00; Fr 8:00–17:00; Sa, So, Feiertag zu
+67	Steg			1573	4609
+67	Höhe 78			1715	936
+66	DDR Museum Mecklenburg	Lindenstraße 13a	Dabel	1692	3881		http://www.ddr-museum-mecklenburg.de	Mi, Fr, So 12:00–17:00; Feiertag zu
+53	Kegelbahn			1681	3975
+68	Badestelle Zittow			1769	319
+39	Sporthalle Kobrow	Schönfelder Weg 41	Kobrow	1766	3111
+56	Pferdeschule Liberté	Dorfstraße 7	Dabel	1764	3754		catrinfreyaczerwon.wixsite.com/pferdeschulelibert
+66	Kutschenmuseum	Am Dorfteich 10	Kobrow	1891	3215		www.kutschenmuseum-mv.de
+66	Agrarmuseum Kobrow II	Am Dorfteich 10	Kobrow	1897	3229
+67	Aussichtsturm (Holz)			2029	2973
+45				1980	4714
+68	Wohnmobilhafen Camping Sternberger Seenland			2139	3126	03847 2534	www.camping-sternberg.de/camping/wohnmobil/
+86	Jugendclub			2107	3183
+1				2118	3208	03847 5350	www.zahnarzt-sternberg.de
+1	Praxis Fels			2140	3249	03847 5353
+45				2142	3263
+29	Fachpraxis für Podologie			2120	3267	0176 31614323
+23	Allgemein Medizin, Dr. Vagt			2119	3275			Mo–Fr 7:30–12:00, Di, Do 15:00–18:00
+26				2109	3290	03847 435212	http://www.ergotherapie-sternberg.de
+23	Ärztehaus			2121	3294
+0		Seestraße 1	Sternberg	2140	3299			Mo, Do 7:30–12:00, 14:00–18:00; Di, Mi, Fr 7:30–12:00
+1	Zahnarzt Zander			2149	3307
+66	Heimatmuseum Sternberg	Mühlenstraße 6	Sternberg	2114	3307	038475520038	www.heimatmuseum.stadt-sternberg.de	Mo, Do–So 11:00–16:00; Mo, Do–So 13:00–16:00; Mo, Do 13:00–16:00
+67	Kugelberg			2059	3379
+38,60	Brüeler Schützengilde 1425 e.V.	Weg zum Roten See 19	Brüel	2232	2209		http://www.xn--breler-schtzengilde-69bi.de
+68	FKK-Strand			2160	3119
+39	Sporthalle Am Finkenkamp	Finkenkamp 21	Sternberg	2153	3246
+84	Anglerheim	Kietz 13	Witzin	2231	4165
+86	Sport- und Kulturzentrum Witzin	Gartensteig 2a	Witzin	2221	4181
+86	Jugendkeller			2231	4193
+44				2233	4193
+46				2287	0
+46				2306	4
+45				2347	24
+46				2349	25
+44				2340	97
+1		Schweriner Straße 57b	Brüel	2322	2130	038483 22215	zahngesundheit-bruel.de
+1		Weg zum Roten See 1a	Brüel	2304	2133
+66	Oldtimer-Museum	Dorfstraße 2a	Sternberg	2342	3628	03847 311805	http://www.oldtimermuseum-grossraden.de
+36				2288	3852
+44				2290	3853
+36				2253	4197
+56	Gut Häven			2391	1317	038483 29822	http://guthaeven.blogspot.de
+2	Praxis für Zahnerhaltung und Kieferorthopädie - Dr. Ronald Möbius MSc. & Sebastian Möbius	Bergstraße 1a	Brüel	2434	2103	038483 3150	www.moebius-dental.de	Mo–Do 7:00–12:00, 13:00–18:00
+45				2350	3711
+66	Archäologisches Freilichtmuseum Groß Raden - Besucherzentrum	Kastanienallee 49	Sternberg	2359	3716		www.freilichtmuseum-gross-raden.de	Apr–Okt Mo–So 10:00–17:30; Nov–März Di–So 10:00–16:30; 24. Dez zu; 31. Dez zu
+66	Archäologisches Freilichtmuseum Groß Raden			2364	3776		www.freilichtmuseum-gross-raden.de	Apr–Okt Mo–So 10:00–17:30; Nov–März Di–So 10:00–16:30; 24. Dez zu; 31. Dez zu
+66	Burgwall			2377	3780			Apr–Okt Mo–So 10:00–17:30; Nov–März Di–So 10:00–16:30; 24. Dez zu; 31. Dez zu
+67	Badestelle Langer See			2674	153
+68	Badestelle Langer See			2671	190
+67	Aussichtsturm Neuhofer See			2722	1453
+57	Kanuverleih			2747	2413
+67	Zum Bronzenen Hirsch			2673	2625
+44				2665	3447
+79	Freiluftbühne			2807	71
+46				2806	79
+39	Angelverein Hohen Viecheln e.V.			2809	95
+39	Bootshausgemeinschaft Hohen Viecheln			2813	101
+39	Segelsportverein Hohen Viecheln e.V.			2816	109		www.svhv.de
+39	Sporthalle Ventschow			2818	736		www.sg-ventschow.de
+24	Haus "Silvana"			2917	1314		www.der-anfang-ist-gemacht.com/haus-silvana
+46				2877	2489
+44				2878	2496
+46				2852	3402
+86	Kulturhaus Warnow	Dorfstraße 61	Warnow	2855	3850
+46				2865	4684
+1		Wismarsche Straße 56	Warin	3009	1994
+86	Haus der Zukunft - Haus der Jugend			3013	2030		www.felicitas-wismar.de/de/kinder_jugendarbeit/jugendfreizeitarbeit
+72	Stadtbibliothek Warin	Am Markt 4a	Warin	3016	2039	038482 60509	www.stadt-warin.eu/verzeichnis/visitenkarte.php?mandat=102825	Mo–Fr 9:00–11:30; Di, Do 9:00–11:30, 14:00–17:30
+23	Dr. med. Regina Winkler	Am Markt 11	Warin	3012	2043	038482 60277
+0	HAUSARZTPRAXIS | WARIN	Lange Straße 38	Warin	3007	2080	03848 2222555	hausarzt-warin.de	Mo 8:00–12:00, 16:00–18:00; Di, Fr 8:00–12:00; Mi 8:00–12:00, 16:00–19:00; Do 7:00–12:00
+39	Arena am Glammsee			2994	2095
+33	Leibwächter Fitness			2997	2131		www.leibwaechter.fitness
+66	Alte Dorfschule Laase			3002	3209			Mo–Fr 10:00–12:00, 14:00–17:00
+38	Drachenbootverein Warin e.V.			3057	2041		www.dbv-warin.de
+45	Streetball			3330	4642
+33,34	Yogawerkstatt Ines Becker	Vierburgweg 23	Bützow	3335	4915
+65	Miniaturstadt			3254	4969
+46				3433	4274
+46				3378	4524
+24	Physiotherapie Wichmann			3416	4734	038461 912105	http://physiowichmann.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+22	Warnow Klinik	Am Forsthof 3	Bützow	3440	4750		http://www.warnowklinik-buetzow.de
+8	Orthopädische Praxis	Am Forsthof 22	Bützow	3420	4775
+0	Hausärztliche Praxis	Am Forsthof 22	Bützow	3422	4776
+1	Zahnarztpraxis	Am Forsthof 22	Bützow	3421	4776			Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 8:00–12:00; Do 14:00–18:30; Fr 8:00–12:00
+27	Logopädin	Am Forsthof 22	Bützow	3420	4776
+24	Physiotherapie Heike Lehmann	Am Forsthof 22	Bützow	3421	4777
+10	Internist	Am Forsthof 22	Bützow	3420	4778
+30	Naturheilpraxis Vita Mare			3415	4979		www.vitamarerostock.de
+45				3541	4658
+45				3508	4658
+23	Karsten Thiemann	Wismarsche Straße 4	Bützow	3458	4719		medikamendo.de/praxis-dres-thiemann
+44				3458	4753
+50				3468	4767
+72	Stadtbibliothek			3472	4777		www.krummes-haus-buetzow.de/index.php/stadtbibliothek.html	Mo, Di 10:00–12:00, 13:00–17:00; Do, Fr 10:00–12:00, 13:00–16:00
+66	Heimatmuseum			3471	4778		www.krummes-haus-buetzow.de/index.php/heimatmuseum.html
+24	Physiotherapie Wichmann			3480	4779	038461 913450	http://physiowichmann.de	Mo–Do 8:00–17:00; Fr 8:00–14:00
+86	Domizil	Gartenstraße 29a	Bützow	3455	4797
+45				3457	4797
+57	Kanuclub Bützow			3528	4803		www.xn--kanu-btzow-feb.de
+0	Hefftler	Langestraße 36	Bützow	3481	4824
+73	Kreismusikschule Güstrow, Arbeitsstätte Bützow	Ellernbruch 8		3500	4840
+78	Kunsthaus	Langestraße 20		3479	4844	038461 91822	http://www.kunsthaus-buetzow.de	Mo, Feiertag zu; Di–Fr 11:00–16:00; Sa–So 12:00–16:00
+39	Phönix Kung Fu			3476	4849	0381 8008326	www.kungfu-mv.de/index.php/buetzow.html
+86	Pferdemarktquartier	Pferdemarkt 8	Bützow	3499	4869		www.pferdemarktquartier.de
+1	Sandra Köpke			3457	4916
+1	Cornelia Kühn			3457	4916
+72	Stadtbücherei Neukloster			3643	1847			Di 10:00–12:00, 13:00–18:00; Do 10:00–12:00, 13:00–17:00; Fr 10:00–12:00, 13:00–15:00
+49	Hochseilgarten			3606	1861		http://www.schullandheim-neukloster.de/index.php?option=com_content&view=article&id=133&catid=9
+29	Podologische Praxis Sylvia Straßmann	Alter Markt 12	Neukloster	3642	1863		http://podologie-strassmann.de
+46				3617	1872
+29	Kosmetikstudio Mona Richter			3649	1872	038422 20398
+23	Gemeinschaftspraxis Dr. med, Hannelore Lemke Dr. med. Mathias Lemke Dr. med. Ronald Lemke			3637	1873			Mo–Do 7:30–11:30, 16:00–18:00; Mi, Fr 7:30–11:30
+39	Stadthalle Neukloster	Alte Gärtnerei 2	Neukloster	3612	1942
+57	Ankerplatz am Neuklostersee			3643	2010
+46				3641	2031
+46				3698	4104
+31	Pulelehua – Ulrike Auerbach	Nevern 9	Neukloster	3836	1606	0160 977 341 87	http://www.pulelehua-lomi-lomi.de
+44				3833	3412
+46				3834	3414
+56	Reiterhof			3911	2648
+56	Pferdehof Benz			4118	812
+67	Tower Flugplatz Wismar			4163	22
+66	Agrar-Museum Viezen			4151	3861
+44				4436	933
+67	Blick auf Berg			4356	1642
+39	Sporthalle	Schulstraße 17a	Klein Belitz	4372	4659
+56	Hofgut Redentiner Mühle	Redentiner Mühle 1	Krusenhagen	4481	171		www.hofgut-redentiner-muehle.de
+78	Klanghaus Ilow	Ilow 18	Neuburg	4602	1335
+28,30	Praxis "Weg zu Dir" Heilpraktikerpraxis für Psychotherapie	Heidekaten 4b	Blowatz	4775	360	038427 389809	weg-zu-dir.eu
+44	Gemeinde Carinerland			4860	2304
+45				4859	2305
+36				4906	3904

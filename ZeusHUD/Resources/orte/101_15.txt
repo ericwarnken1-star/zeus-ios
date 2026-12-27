@@ -1,0 +1,715 @@
+40	Freibad Rengsdorf	Gebückstraße	Rengsdorf	43	22	02634 8202	freibad-rengsdorf.de	Mo–Fr 8:00–20:00, Feiertag, Sa, So 8:00–19:00, Di, Do 6:30–8:00
+67	Nonnenley			4	23
+39	Haiderbachhalle	Schulstraße 40	Wittgert	22	2000
+56	Reitanlage Petershof	Buchenstraße 6	Anhausen	115	686
+44				69	2204
+52				67	2205
+45	Basketballplatz			150	2261
+44				129	3139
+78	Sonnenberghalle			134	3170
+56	Gestüt Falkenhorst			82	3213
+39	Mehrzweckhalle			74	4227
+36				190	16
+36				153	52
+44				235	148
+44				171	2261
+45				165	3505
+86	Jugendheim			233	3886
+67	Burg Weltersburg			224	4553
+67	Zum Burgberg			223	4553
+41	Stadion Girkenroth			218	4650
+50				295	2513
+0	Ärztehaus am Saynbach	Am Saynbach 2	Selters (Westerwald)	308	2556
+14	Praxis Dr. Bohley			310	2557
+72	Stadtbücherei			297	2563
+22	Ev. u. Johanniter-Krankenhaus Dierdorf/Selters			293	2592		www.khsds.de
+66	MU*SE			331	2615
+60	Schützenhaus			290	2621
+56	Reiterhof			305	3453
+86	Bürgerhaus Guckheim	Hauptstraße 24	Guckheim	286	4471
+45				412	122
+1		Schulstraße 16	Straßenhaus	424	126
+0	MVZ Straßenhaus	Birkenstraße 6	Straßenhaus	424	132
+45				447	1628
+45				449	1645
+56	Reithalle			433	1716
+72	Gemeindebücherei Maxsain			434	2872			Mi 16:00–18:00
+56	Reitanlage Sahm			444	2993
+86	Bürgerhaus Weidenhahn	Hauptstraße 16	Weidenhahn	446	3340
+63	Modellflugplatz			378	3346
+44				437	4562
+66	Martin-Luther Haus			390	4783
+40	Naturschwimmbad Niederhonnefeld			456	73
+44				526	162
+60	SSG Honnefeld	Ellinger Straße 2	Straßenhaus	468	209	02634 5484	http://ssg-honnefeld1956.de
+86	Dorftreff Alte Feuerwache			502	354		www.oberraden.de
+24	Michael Kloft			478	1564	02689 972070	www.krankengymnastik-kloft.de	Nach Vereinbarung
+1	Dr. Radu Stan	Hauptstraße 24		477	1565	02689 979020	zahnarztpraxis-dierdorf.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+40	Aquafit Dierdorf	Neuwieder Straße 60		517	1584	02689 922799	www.aquafit-dierdorf.de	Mo 14:00–20:00; Mi 7:30–21:00; Do 14:00–21:00; Fr 10:00–22:00; Sa 10:00–21:00; So 9:00–20:00
+46				526	1586
+22	Evangelisches Krankenhaus Dierdorf	Hachenburger Straße 16	Dierdorf	481	1617	02689 270	www.ekw-kh.de	Mo–So 10:00–19:00
+39	Schulsporthalle			455	1625
+73	Klangwerk	Gymnasialstraße 12	Dierdorf	461	1644
+4	Kinderärztin			479	1660
+30	Naturheilpraxis Ernährung			523	3224
+38	SV Weidenhahn		Weidenhahn	477	3422		www.svweidenhahn.de
+67	Aussichtsturm Helleberg			528	3571			Immer offen
+38,60	Gut Ziel Kaden e.V.			464	4188		www.sv-kaden.de
+24	Markus Pelke	Hauptstraße 67	Kölbingen	491	4231	02663 9148814
+50				562	226
+33	Elm's Gym	Westerwaldstraße 17	Oberhonnefeld-Gierend	614	266	02634 9434770	www.elms-gym.de	Mo–So 6:00–24:00
+33	easyfit	Über dem Stellweg 8	Oberhonnefeld-Gierend	580	283	02634 5286	http://easy-fit-studio.de	Mo, Mi, Fr 10:00–12:00, 16:00–21:00; Di, Do 16:00–21:00; Sa 14:00–16:00; So 10:00–12:00
+86	Kultur- und Jugendzentrum Oberhonnefeld-Gierend	Über dem Stellweg 9	Oberhonnefeld-Gierend	586	284
+40	Freibad Urbach			636	827
+44				645	3133
+45				645	3135
+40	Strandbad Freilingen			641	3235			1. Jun–31. Aug: Mo–Fr 10:00–20:00, Sa–So 9:00–19:00
+46				646	3245
+0	Allgemeinarztzentrum Freilingen	Jahnstraße 3 A	Freilingen	584	3336			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+66	Erlebnisbahnhof Westerwald	Bahnhofstraße 46 c	Westerburg	578	4673		http://www.erlebnisbahnhof-westerwald.de/index.php?nav=176
+33	fit+			638	4712
+75	BorgersBallett	Neustraße 19 A	Westerburg	637	4713		www.borgersballett.de
+50				582	4738
+1	MediCastle			632	4746
+33	Fitness Forum Westerburg			576	4806
+67	Katzenstein			641	4830
+24	Physiotherapie Göbel			615	4853
+45				590	4855
+40	Westerwaldbad			593	4870
+66	Grube Georg	Grubenstraße 9	Willroth	674	221		www.bergbau-willroth.de	Apr–Okt 3. Sa im Monat 14:30–17:00; Feiertag zu
+67	Förderturm Schacht II			673	223
+56	Wonnenberger Hof		Linkenbach	676	573
+1	Zahnarztpraxis Dr. Kayser + Menges	Poststraße 2	Raubach	748	1239	02684 5799	zaehne-erhalten.de
+0	Gemeinschaftspraxis Schmidt			749	1242
+39	Turnhalle Raubach	Schulstraße 5	Raubach	730	1257
+77	vhs/bücherei/vb.wasserwerke			659	4720			9:00–16:00; Sa zu
+75	BorgersBallett			670	4725		www.borgersballett.de	Mo–Fr 14:00–18:00
+66	Heimat- und Trachtenmuseum	Neustraße 40	Westerburg	655	4733
+86	Jugendzentrum Westerburg	Neustraße 39	Westerburg	652	4736		www.juz-westerburg.com	Di 15:00–18:00; Do 16:00–19:00
+50	Green House Skatehalle	Industriepark 30	Horhausen (Westerwald)	785	189		http://www.myspace.com/greenhouseskatehalle	Do–Fr 15:00–20:00; Sa–So 12:00–20:00
+56	Reitanlage Scheffel			769	1151
+86	Bürgerhaus	Erlenstraße 28	Dierdorf	782	1664	02689 1261
+50				823	2375
+40	Erlebnisbad Herschbach			825	2395
+23	Praxis Dr. Laila-Sider-madenov			825	4209
+0	Hausarztpraxis Sebastian Schiffgens	In der Pfuhlwiese 12	Horhausen (Westerwald)	883	296	02687 2012	http://www.praxis-pietsch.de	Mo, Di, Do 8:00–12:00, 15:00–19:00; Mi 8:00–15:00; Fr 8:00–12:00, 13:00–16:00
+73	Musikschule Musicline	Alter Weg 4a	Horhausen (Westerwald)	894	299		www.musicinbalance.de
+1	Kinder-Zahn-Zentrum	Rheinstraße 37a	Horhausen (Westerwald)	890	310	02687 926849	http://www.kinder-zahn-zentrum.de	Mo–Fr 9:00–18:00
+27	Praxis für Logopädie Laura Frauzem	Rheinstraße 47	Horhausen (Westerwald)	906	313	02687 9271954	www.logopaedie-frauzem.de	Termine nach Vereinbarung
+6	Rheinblick Augenzentrum	Forststraße 2	Horhausen (Westerwald)	887	316			Mo, Do 8:00–18:00; Di 8:00–13:00; Mi, Fr nach Absprache
+15,16,17,28	Praxis für Neurologie, Psychiatrie, Psychotherapie	Rheinstraße 35 A	Horhausen (Westerwald)	890	319	02687 921000	www.dr-kugel.com	Mo–Mi, Fr 9:00–11:00; Do 17:00–18:00
+67	Vogelbeobachtungsturm 7			883	3324			Immer offen
+30	Hypnosepraxis Frank Breburda			1006	60	02687 921666	www.hypno-balance.de
+34	Yogastudio Grube Louise			1038	99		http://www.yogastudio-grubelouise.de
+39	Raiffeisenhalle Güllesheim	Steinstraße 2a	Güllesheim	960	231
+0	Christiane Franz	Im Bruch 1	Puderbach	983	1101
+1	Zahnärztin Silvia Gatzemeier			980	1111	02684 8270
+0	Thomas Lederer	Zum Rousten 2	Puderbach	962	1133		ledererthomas.de
+40	Hallenbad Puderbach	Schulstraße 25	Puderbach	991	1152
+67	Aussichtsplattform Feuchtwiesenthal Mündersbach			1010	2133
+23	Bell			1041	2327
+45				1042	2378
+55	Golfanlage Dreifelden			986	3371		www.golfclub-westerwald.de
+52				988	3749
+86	Jugendraum			1037	3816		http://rotenhain.de/kinder-und-jugend/jugendraum/
+38	FSV Ailertchen			969	4466
+67	Grenzbachtal			1097	441
+34,33	Yoga Vidya Westerwald		Döttesfeld	1139	448	02685 80020	www.yoga-vidya.de
+30	Heilpraktikerin Marliese Schütz	Schulstraße 1	Mündersbach	1057	2313	02680 8706		Nach Vereinbarung
+50				1127	3603
+67	Aussichtsturm Stöffel			1083	3986			Immer offen
+45				1077	4016
+50				1084	4016
+39	Götzenberghalle			1073	4040
+23	Margarete Radacki	Bahnhofstraße 63	Oberlahr	1216	152			Mo–Fr 8:00–11:30; Mo, Do 16:00–17:30; Di 16:30–18:30
+24	Physiotherapie Andrea Neffgen	Bahnhofstraße 53	Oberlahr	1213	173
+41	Soccer Halle Westerwald			1193	293
+66	TERTIÄRUM			1192	3872
+65	Stöffelpark	Stöffelstraße	Enspel	1171	3900		stoeffelpark.de/de/	März–Okt: Di–Do 10:00–17:00; März–Okt: Fr–So 10:00–18:00; März–Okt: Feiertag 10:00–18:00; Jan–Feb: zu; Nov–Dez: zu
+65	Kleiner Erlebnispark			1171	3913
+44				1234	4528
+0	Dres. Richter und Nies Partnerschaftsgesellschaft	Am Gewerbepark 1	Höhn	1171	4811	02661 8031	richter-nies.de	Mo 7:30–12:00, Di 7:30–12:00, Di 15:30–18:00, Mi 7:30–11:00, Do 7:30–12:00, Do 16:00–18:00, Fr 7:30–12:00
+29	Podologische Praxis Katja Schäfer	Höhenweg 11	Höhn	1178	4833	026619811426
+1	Zahnarzt			1199	4908
+23	Kliniken Wied			1316	2662
+67	Aussichtsturm Gräbersberg			1254	3509
+0	Praxis Dr. Haacker und Berrit Maas	Schulstraße 25	Alpenrod	1332	3745
+24	Phys. Therapie Schmidt	Hornisterstraße 1b		1288	3901
+1	Zahnarztpraxis Dr. Naghibi	Hornisterstraße 1c		1287	3902
+86	Bürgerhaus Hirtscheid	Weiherweg 22	Alpenrod	1325	3904
+72	Katholische öffentliche Bücherei Nistertal			1261	3923
+86	Bürgerhaus Nistertal	Am Sportplatz 4a	Nistertal	1274	3973
+87	WDEF - Westerwälder Dampf-Eisenbahn-Freunde			1322	4710
+79	Rotes Haus Seelbach	Bahnhofstraße 8	Seelbach (Westerwald)	1382	611		rotes-haus-seelbach.de/haus-und-historie/
+66	Traktormuseum			1436	2383
+86	Jugendtreff	Hauptstraße 4	Gehlert	1403	3287
+86	Bürgerhaus Alpenrod	Dehlinger Weg 22	Alpenrod	1364	3696
+24	Physiotherapie F.WAGNER			1363	4196
+42	Tennis-Center			1415	4312
+40	Marienbad	Bismarckstraße 65	Bad Marienberg (Westerwald)	1438	4360		www.marienbad-info.de	Mo 8:00–14:30; Di–So 9:00–21:00
+45				1439	4430
+87	Vereinshaus Langenbach			1378	4435
+24	Burkhard Bold			1462	251
+0	Arzt Schülgen & Geiger	Raiffeisenstraße 5	Flammersfeld	1468	263
+86	Bürgerhaus	Rheinstraße 44	Flammersfeld	1473	270
+66	Raiffeisenhaus	Raiffeisenstraße 11	Flammersfeld	1468	271
+1	Zahnarztpraxis am Bürgerhaus			1474	275	02685 985 955	www.zahnarzt-flammersfeld.de
+67	Aussichtspunkt Bergkreuz Altstadt			1532	3081
+0	prakt. Arzt S. Paffrath			1509	4050
+40	Freibad Unnau	Schwimmbadstraße		1535	4127		www.marienbad-info.de/cms/schwimmbad/freibad-unnau/
+49	Kletterwald am Wildpark			1524	4304
+67	Hedwigsturm			1498	4328
+87	IG ParkEisenBahn		Bad Marienberg	1507	4347			Fr–So Feiertage ab ca. 14 Uhr bis ca. 17Uhr
+64	Wildpark Bad Marienberg			1508	4351		http://www.wildpark-badmarienberg.de
+33,39	Atlas	Gartenstraße 47	Bad Marienberg (Westerwald)	1456	4464
+31	Saijai Thai Massage	Bismarckstraße 32a	Bad Marienberg (Westerwald)	1480	4479		http://saijai-thaimassage.simplesite.com/429409023
+53	Marienberg - Bowling	Bismarckstraße 24	Bad Marienberg (Westerwald)	1490	4492
+26	Praxis für Ergotherapie			1486	4505
+23	Kaczmarek-Stein			1508	4512
+23	Ärztehaus			1503	4515
+79	Bühne			1508	4528
+79	Konzertmuschel			1520	4535
+72	Stadtbücherei			1525	4539
+66	Heimatstuben Bad Marienberg			1514	4540
+60	Schützenhaus			1499	4646
+67	Schöne Aussicht			1648	1355
+1	Praxis für Zahnheilkunde Christof Lauf			1553	3028			Termine nach Vereinbarung
+75	Ballettstudio Celeste	Lindenstraße 26E	Hachenburg	1568	3090		www.ballett-celeste.de
+24	Praxis für Physiotherapie Ansen-Hoffmann	Lindenstraße 26		1567	3091	02662 4434	www.ansen-osteopathie.de
+27	Praxis für Logopädie Bahlmann & Graf-Krämer GbR	Lindenstraße 26B	Hachenburg	1567	3094	02662 5076400	www.logopaedie-bahlmann.de
+24	Praxis für Physiotherapie Hartmut Heiligendorff	Lindenstraße 26	Hachenburg	1564	3097	02662 9494580	www.praxis-heiligendorff.de
+5	Dr. Uehre			1573	3098
+53	Bowlingcenter Hachenburg			1608	3108	02662 942500	www.bowlingcenter-hachenburg.de	Mi
+33	EasyFitness	Adolf-Münch-Weg 5	Hachenburg	1634	3141	02662 5089866	easyfitness.club	Mo–Fr 8:00–22:00; Sa–So 10:00–18:00
+87	Vereinshaus Altstadt	Mühlenweg 1a		1579	3144
+41	Rundsporthalle			1560	3186
+15,17	Dr. Heidrun Simon Neurologie			1597	3192
+6	Augenarzt Ohlhorst			1631	3197
+80	Kino Cinexx	Nisterstraße 4	Hachenburg	1644	3197	02662 945050	www.cinexx.de	Mo–Fr 13:30–20:00; Sa, So 10:00–20:00
+1	Thomas Wickmann			1632	3198
+86	Jugendzentrum			1566	3201
+0	Praxis für Allgemeinmedizin - Philipp Kratz	Tilmannstraße 4	Hachenburg	1617	3203	02662 6440	www.westerwaldpraxen.de	Mo–Fr 8:00–12:00, Mo–Di 15:00–17:00, Do 15:00–17:00 , Feiertag zu
+23	Alexander Braun & Iris Wagner			1626	3204
+1	Markus Krema	Graf-Heinrich-Straße 1	Hachenburg	1620	3206
+4	Manuela Fleckenstein Kinderärztin	Steinweg 10	Hachenburg	1609	3211
+19	MVZ Dierdorf - Standort/Außenstelle Hachenburg - Chirurgie	Steinweg 8	Hachenburg	1610	3212	02662 9443322	mvz-selters.de	Immer offen
+24,30	Rabe Praxis für Physiotherapie + Naturheilkunde			1622	3216			Mo–Do 7:30–20:00; Fr 7:30–18:00
+1	Zahnarztpraxis Schretzmair	Johann-August-Ring 2	Hachenburg	1605	3222	02662 7009	zahnarztpraxis-schretzmair.de	Mo 8:00–12:00, 14:00–19:00; Di 9:00–13:00, 15:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+24,25	Nicoletta Faust Praxis für Physiotherapie und Osteopathie	Johann-August-Ring 2	Hachenburg	1606	3223	02662 9468695	http://www.osteopathie-ww.de
+11	Kardiologische Praxis Dr. med. Saridakis	Johann-August-Ring 2	Hachenburg	1606	3223	02662 944493		Mo 9:00–17:00; Di 9:00–17:00; Mi 9:00–12:00; Do 9:00–17:00; Fr 9:00–12:00
+0	Gemeinschaftspraxis Mai-Gindi-Mai	Neugasse 4	Hachenburg	1608	3226	026627066		Mo, Do 7:00–12:00, 14:00–18:00; Di 7:00–12:00, 14:00–20:00; Mi, Fr 7:00–12:00; Sa 10:00–12:00
+1	Arnd Stauber & Jürgen Müller			1625	3229			Sprechstunden nach Vereinbarung
+72	Stadtbücherei	Mittelstraße 2		1603	3236		www.stadtbuecherei-hachenburg.de	Mo, Fr 14:00–18:00; Di, Do 10:00–12:30, 14:00–18:00; Mi, So, Feiertag zu; Sa 10:00–12:30
+24	Physiotherapie Martens			1622	3236			Mo–Fr 8:00–20:00
+33	Körperformen	Alter Markt 22		1608	3245			Nach Terminvereinbarung
+40	Löwen Bad	Lohmühle		1580	3246	02662 6677	loewenbad.hachenburg.info	Mo–Fr 10:00–20:00; Sa–So, Feiertag 10:00–19:00
+77	Volkshochschule Hachenburg e.V.	Friedrichstraße 4	Hachenburg	1607	3248		www.vhs-ww.de/ueber-uns/eigenstaendige-vhs-im-westerwaldkreis
+23	Georg R. Meyer			1625	3250
+54	Minigolf			1631	3262
+3	Dr. Norbert Kohout Gynäkologie & Geburtshilfe			1618	3294			Mo–Fr 8–13 Uhr und nach Vereinbarung
+22	Evang. Klinikum Westerwald GmbH	Alte Frankfurter Straße 12	Hachenburg	1565	3303	02662 85 0
+66	Landschaftsmuseum Westerwald	Leipziger Straße 1	Hachenburg	1624	3307		www.landschaftsmuseum-westerwald.de	Di–So 10:00–17:00
+23	Ärztliche Bereitschaftspraxis			1572	3315			Mi 14:00–22:00; Fr 16:00–22:00; Sa, So, Feiertag 9:00–22:00
+67	Kleiner Wolfstein			1564	4335
+67	Großer Wolfstein			1619	4375
+36				1600	4392
+39	Große Sporthalle	Ewiger Weg 5	Bad Marienberg (Westerwald)	1602	4515
+45				1603	4526
+39	Kleine Sporthalle	Kirburger Straße 3b	Bad Marienberg (Westerwald)	1602	4538
+46				1607	4541
+50				1622	4549		skateaid-westerwald.org
+77	Volkshochschule Bad Marienberg e.V.	Kirburger Straße 4	Bad Marienberg (Westerwald)	1564	4552		www.vhs-ww.de/ueber-uns/eigenstaendige-vhs-im-westerwaldkreis
+56	Reit-, Zucht- und Fahrverein Oberwesterwald			1639	4755		reitvereinoberwesterwald.de
+80	Wied-Scala Programmkino & Café	Südstraße 1	Neitersen	1663	893		wied-scala.de	Do–So
+56	Gestüt im Engels			1683	915		www.gestuet-im-engels.de/%C3%BCber-uns
+56	Rothbachtaler Reitclub e.V.			1652	2653
+45				1735	3376
+39	Sporthalle Norken			1747	4023
+87	Vereinshaus	Hauptstraße 13	Lautzenbrücken	1730	4657
+87	Vereinshüttchen Östra			1753	1006
+44				1756	1230
+23	MVZ Ärztehaus Altenkirchen	Leuzbacher Weg 31	Altenkirchen	1836	1299
+14,10	Diabetologische Schwerpunktpraxis Altenkirchen	Leuzbacher Weg 31		1835	1301	02681 3039	www.diabetologie-altenkirchen.de	Mo 7:00–12:30, 14:30–19:00; Di 7:00–12:30, 14:30–17:30; Mi 7:00–12:30; Do 7:00–12:30, 14:30–17:30; Fr 7:00–12:30
+22	Diakonie-Klinikum Altenkirchen	Leuzbacher Weg 21	Altenkirchen	1829	1303	02681 88 0		Mo–Fr 7:30–17:00
+24	Sandra Edinger & Simone Seelbach			1825	1333	02681 9842770	www.s2physiotherapie.de
+8	Dieter Schott	Koblenzer Straße 25	Altenkirchen (Westerwald)	1830	1419	02681 2888	www.orthopaedie-ak.de	Mo, Di 8:00–12:00, 14:00–17:00; Mi–Fr 8:00–12:00
+38,60	Schützenhaus Altenkirchen			1827	1443
+60	Landesjagdverband Schießstand			1757	1499
+23	Dr. Adrian & Dr. med. Gisela Hopps	Schulstraße 40	Müschenbach	1802	2799
+67	Schöne Aussicht			1846	2955
+39	Sporthalle Priv. Gymnasium Marienstatt			1836	2990
+79	Freilichtbühne			1853	101
+21	NEPHROLOGISCHE PRAXIS IN HELMENZEN	Bornenweg 38	Helmenzen	1919	1184
+10,0	Gjocaj Teuta Dr. Allgemeinmedizin	Koblenzer Straße 1	Altenkirchen (Westerwald)	1862	1415
+72	Öffentliche evangelische Bücherei			1875	1458
+45				1915	1461
+52				1917	1464
+23	Dr. Matthias Schäufle			1869	1470			Mo–Fr 9:00–11:00, 15:00–17:00; Mi 9:00–11:00
+1	Gilbert Henning			1868	1471			Mo–Fr 8:30–12:00, 14:00–18:00; Mi 8:30–12:00
+39	Schulsporthalle			1919	1557
+39	Großsporthalle Glockenspitze			1932	1584
+42	Tennishalle			1926	1585
+46	Beacharena			1924	1591	02681 8005 700	www.srsonline.de/index.php?id=1389
+56	Reithalle			1935	1611
+42	Tennis ASG Altenkirchen Halle			1931	1641
+1	Zahnzentrum Kroppach	Hauptstraße 37a		1927	2360		www.zahnzentrum-kroppach.de	Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–18:30; Fr 13:30–15:30
+67	Asberg			1964	516
+67	Hohe Ley			1979	2864
+66	Besucherbergwerk Edelstein			2031	3313	02662 5089999	www.westerwald.info/d/besucherbergwerk-grube-edelstein/	2. So im Monat 14:00–17:00; Feiertag zu
+86	Bürgerhaus	Schulstraße 9 A	Mörlen	1985	3861		www.moerlen-westerwald.de
+23	Dr. Grübl			2043	4063
+86	Bürgerhaus	Hauptstraße 22	Hasselbach	2126	283
+86	Bürgerhaus			2113	467
+78	Raiffeisen-Begegnungs-Zentrum			2124	499	02662 961220
+38	Vereinsheim SSV Weyerbusch			2097	509
+24	ProTherapie			2084	4578		www.pro-therapie.de
+39	Turnhalle			2075	4635
+1	Dr. P. Dallo			2153	524	02686 989242
+23	Ärztehaus	Beckersweg 9	Weyerbusch	2152	525
+23	Gemeinschaftspraxis			2152	525
+86	Bürgerhaus			2245	837
+45				2192	971
+45				2172	986
+62	Westerwaldring			2158	2165
+67	Stein Ley			2235	2414
+67	Barbaraturm			2210	3227			Immer offen
+1	Zahnärztin Eva Spitzer	Mittelstraße 13		2243	4304
+84	Evangelisches Vereinshaus EG	Kirchweg 10	Weitefeld	2236	4345		http://www.eg-weitefeld.de
+48	TSG Sportschule	Dreisbachtal 6		2231	4388
+67	Bickenberg			2335	1063
+86	Bürgerhaus Helenenhof	Hauptstraße 31	Heupelzen	2260	1201
+67	Raiffeisenturm			2318	1253
+86	Dreidörfer-Bürgerhaus	Sonnenplatz 5	Isert	2306	1949
+67	Weltende			2299	2246
+86	Bürgerhaus			2256	2645
+74	Musikverein Brunken			2347	2673			Proben regulär Sonntags 10:00 Uhr - 12:00 Uhr
+56	Reitplatz			2262	2774
+56	Reithalle			2255	2804
+67	Quelle Selbach			2284	2995
+66	Besucherbergwerk Grube Bindweide			2325	3296	02741 7845	www.bindweide.de	Mi–So 14:00–17:00
+12	Heilstollen der Grube Bindweide			2325	3297	02741 291118	www.bindweide.de
+45				2271	3786
+50				2325	3826
+46				2349	4863
+50				2331	4895
+66	Alte Schmiede & Zinnfigurenkabinett			2426	938
+86	Bürgerhaus	Schulstraße 5A	Birkenbeul	2395	1250
+67	Schöne Aussicht			2412	2472
+23	Dr. Fink, Kohlhaas	Hachenburger Straße 23	Gebhardshain	2444	3168
+39	Sporthalle	Steinebacher Straße 14	Gebhardshain	2409	3252
+66	Westerwald-Museum für Motorrad und Technik	Hauptstraße 21	Steinebach/Sieg	2354	3275	02747 2435	westerwaldmuseum.de	9:00–18:00
+40	Freibad Dickendorf	Talstraße 33	Dickendorf	2360	3507
+67	Schöne Aussicht			2356	4122
+40	Freibad Niederdreisbach			2436	4331			Mo–So 11:00–19:00
+67	Rohland			2361	4535
+0	Strüder & Lindenbeck			2437	4611
+14,10	Dr. Hadem / Dr. Spreda / Dr. Nonhoff	Betzdorfer Straße 59	Daaden	2437	4611
+27	TheraVoice	Im Schützenhof 1	Daaden	2382	4671	02743 932375	www.theravoice.de
+66	Heimatmuseum Daaden	Im Schützenhof 10		2382	4679	027432105
+86	Bürgerhaus Daaden			2382	4681
+31	Namaste			2376	4684			Mi, Do 16:30–18:00
+1	Dr Lopez			2381	4693			Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+39	Arthur Knautz Sporthalle			2416	4717
+40	Hallenbad Daaden			2418	4728
+39	Jahn Turnhalle	Jahnstraße 22	Daaden	2393	4729
+40	Freibad Daaden	Saynische Straße 60	Daaden	2352	4856	02743 6573	www.daaden-herdorf.de/aktivitaeten/schwimmbaeder/informationen-freibad-daaden	Mai–Aug, Dez Feiertag, Mo–So 9:00–20:00
+63	MFC Windeck e.V.			2474	535		www.mfc-windeck.de
+63	Modellflugplatz "MFC Windeck e.V."			2467	538		www.mfc-windeck.de
+56	Reitanlage Weissenbrüchen	Gartenstraße 16	Birkenbeul	2453	1288	0178 7213856	www.reitanlage-weissenbruechen.de
+72	Evangelische Bibliothek			2454	3196
+72	katholische Bibliothek			2462	3208
+86,66	Bürgerforum/Dorfmuseum			2473	3226
+33	impuls			2470	4560
+44				2621	1536
+40	Waldschwimmbad Thalhauser Mühle			2563	1761		www.hamm-sieg.de/de/freizeit-tourismus/waldschwimmbad-thalhausermuehle/
+60	Schützengesellschaft v. 1841 e.V. Hamm			2643	1867
+50				2563	4113
+86	Bürgerhaus			2718	1399
+66	Deutsches Raiffeisenmuseum	Raiffeisenstraße 10	Hamm (Sieg)	2666	1711	02682 969789	www.hamm-sieg.de/de/raiffeisen-sehen-erleben/deutsches-raiffeisenmuseum/	Mo–Fr 8:30–13:00, Mo–Mi 14:00–16:00, Do, 1. So im Monat 14:00–18:00; Feiertag zu
+33	Gymstar	Auf der Bitze 1	Hamm (Sieg)	2653	1756
+33	Fitness- und Wellnessclub Körperwelt	Gewerbepark-Betzdorf 7	Betzdorf	2680	3567		koerperwelt.net
+66	Kreisbergbaumuseum Sassenroth	Schulstraße 13	Herdorf	2703	4171	02744 6389	www.kreis-altenkirchen.de/?NavID=2154.140	1. Apr–31. Okt Feiertag, So 11:00–17:00
+60	Schützenhaus Altenseelbach	Lohbergsweg 15	Neunkirchen	2745	4980
+67	Düsseldorfer Hütte			2758	46
+45				2792	59
+57	Tretbootverleih			2795	95
+54	Minigolfplatz Herchen			2798	96
+72	Herchen Malkasten			2807	108			Di 15:30–17:30; Fr 16:00–18:00
+0	Hausarztpraxis Windeck-Herchen	Siegtalstraße 25	Windeck	2808	114	02243 929390	arztzentrum-windeck.de/herzlich-willkommen-im-arztzentrum-windeck/praxis-windeck-herchen/	Mo–Fr 8:00–12:00, Mo 14:00–18:00, Do 13:00–16:00
+44				2778	162
+45				2769	194
+67	Leuscheider Höhe			2794	610
+52				2757	1633
+36				2755	1634
+67	Kanzels Ley			2831	1959
+67	Nistermündung			2758	2083
+57	Bootshaus KC-Wissen			2842	2188
+46				2845	2192
+40	Siegtalbad	Stadionstraße 42	Wissen	2848	2210		www.siegtalbad.de
+67	Deubachmündung			2772	2215
+50				2826	2238
+22		Talstraße 18	Wissen	2813	2311	02742 706183
+22	St. Antonius Krankenhaus	Auf der Rahm 17	Wissen	2818	2325
+1	Heidi Koop	Rathausstraße 77	Wissen	2810	2344		http://zahnarztpraxis-koop.de
+30	Naturheilpraxis Safi Wahab			2811	2378
+31	Fußpflege Holzapfel			2810	2396
+1	Frank Scheffer	Rathausstraße 23	Wissen	2818	2409		zahnarzt-wissen.com
+78,79	Kulturwerk Wissen	Walzwerkstraße 22	Wissen	2828	2413		http://www.kulturwerk-wissen.de
+38,60	Schützenhaus			2841	3351
+0	Dr. med. Wolfgang Schumacher			2798	3775	02741 23066
+39	Sporthalle	Hauptstraße 55	Alsdorf	2782	3818
+86	Bürgerhaus Alsdorf			2762	3828
+59	Eis-, Rollschuhbahn			2764	4039
+39	Ludwig Wolker Sportanlage	Berghardt 15	Herdorf	2779	4365		www.djkherdorf.de/djk.html
+77	Volkshochschule Herdorf e.V.	Am Rathaus 1	Herdorf	2791	4517		www.herdorf.de/kultur-bildung-erziehung/volkshochschule/
+79	Hüttenhaus	Schneiderstraße 26	Herdorf	2812	4582
+39	Großturnhalle Herdorf	Schneiderstraße 13	Herdorf	2823	4593
+1		Schneiderstraße 17	Herdorf	2827	4602
+30	Naturheilpraxis Hahn, Steffen	Breitelbachstraße 4	Neunkirchen	2799	4951
+30	Naturheilpraxis Stolz			2842	4964
+31	Massagestudio Svetlana Krieger	Leinstraße 5	Windeck	2937	1055
+27	Logopädie Gran	Leinstraße 5	Windeck	2937	1055		logopaedie-gran.de
+38,42	Tennisanlage des TVR	Lindenpützer Straße 2	Windeck	2946	1073	022925746	tennis-rosbach.de
+45				2944	1096
+38,41	Spielvereinigung Hurst-Rosbach 1919 e.V.	Am Freibad 2	Windeck	2950	1114		hurst-rosbach.de
+45				2949	1126
+52				2917	1135
+46				2947	1139
+40	Freibad			2943	1140		freibad-windeck.de
+33	Rückenzentrum Windeck	Siegstraße 16	Windeck	2950	1185		www.janlock.de	Mo–Fr 8:00–11:00, 15:00–20:00; Sa 12:00–16:00; Feiertag zu
+67	Startplatz Drachenflieger			2947	1283
+28,16	Praxis für Psychotherapie Margret Hain	Poststraße 3	Bitzen	2938	1911	026829681274	www.praxis-margrethain.de
+86	Bergtreff	Schulstraße 24	Bitzen	2862	1978
+67	Aussicht Hof Auen			2853	2514
+67	Steckensteiner Kopf			2852	2933
+23	Gemeinschaftspraxis Henning Weil und Dr. Frank Neugebauer	Kirchstraße 17	Scheuerfeld	2865	3415			Mo–Fr 8:00–12:00
+1	Zahnarzt	Josef-Wagner-Straße 25	Scheuerfeld	2854	3418
+39	Turnhalle			2943	3674
+33	ATLAS Sport	Schützenstraße 8	Betzdorf	2918	3700		www.atlassport-betzdorf.de
+72	ökumenische Bücherei			2890	3731
+77	Volkshochschule Betzdorf-Gebhardshain	Hellerstraße 2	Betzdorf	2878	3742		www.vg-bg.de/lebenswert/bildung-betreuung/volkshochschule-betzdorf-gebhardshain/
+33	Be Fit	Hellerstraße 29-31	Betzdorf	2860	3762	02741 975959	www.befit-fitness.com/Betzdorf/	Mo–Fr 7:00–22:00; Sa–So 8:00–22:00
+79	Stadthalle Betzdorf	Hellerstraße 34	Betzdorf	2862	3768
+54	Minigolfanlage "Imhäusertal"	Am Forellenteich 1	Kirchen (Sieg)	2885	3940
+67	Abraumhalde			2901	4660
+67	Halde Jäckel			2876	4822
+66	Museum des Freien Grundes	Am Leyhof 2	Neunkirchen	2910	4964			Unregelmäßig u. auf Nachfrage / Bekanntgabe
+86	Bürgerhaus			2892	4989
+36				2901	4990
+29	Fuß im Glück			3043	582
+86	Bürgerzentrum Windeck	Dreifelder Kirchweg 3	Windeck	3022	624		www.buergerzentrum-windeck.de
+1	Zahnarztpraxis drs. Schouten	Rathausstraße 41	Windeck	3001	1075		www.zahnarzt-in-windeck.de
+29	Fits Cosmetics			3000	1076		www.fits-cosmetics.de	Mo–Fr 8:30–13:00, 14:00–18:00; Feiertag zu
+1	Zahnärzte Hamood & Nassif-Hamood	Rathausstraße 25	Windeck	2973	1090		www.zahnaerzte-windeck.de	Mo, Di, Do 8:30–12:00, 14:30–17:00; Mi 8:30–15:00; Fr 8:30–12:00; Feiertag zu
+0	Hr. Dr. Bammann & Fr. Dr. Med. Nussholz	Rathausstraße 25	Windeck	2973	1090		praxis-windeck.de	Mo, Do, Fr 8:00–10:00, 10:30–12:30, Do 15:00–17:30; Di 10:30–12:30, 15:30–17:30; Mi 8:30–10:00; Feiertag zu
+33	Gymstar	Gerhart-Hauptmann-Straße 4	Windeck	3029	1094		www.gymstar.de	Mo–So 6:00–22:00
+0,10	Gemeinschaftspraxis Reiner Wrasse und Hans Mezger	Holzgasse 4	Windeck	2978	1094			Mo–Fr 8:30–11:30; Feiertag zu
+32		Mittelstraße 27	Windeck	2999	1095		http://www.bauchgefuehl-windeck.de
+0	Dr. med. H.-D. Gerhards	Mittelstraße 25	Windeck	2997	1095
+24	Krankengymnastik Sylvia Müller	Holzgasse 1	Windeck	2975	1096
+28,16	Praxis für Kinder und Jugendlichenpsychotherapie- Verhaltenstherapie	Mittelstraße 11	Windeck	2985	1101		http://www.psychotherapie-felske.de
+24	Rosbacher Reha Physio-Sport	Mittelstraße 8-10	Windeck	2988	1104		www.rosbacher-reha.com	Mo–Fr 8:00–13:00, 14:00–19:00; Feiertag zu
+86	1A JugendTreff	Am Freibad 1	Windeck	2950	1123
+1	Praxis für Zahngesundheit Herbert Böddeker	Hurster Straße 16	Windeck	3004	1123		http://www.boeddeker.de	Mo–Do 8:30–12:00, Mo, Do 14:30–17:00, Di 14:30–19:00; Fr 8:30–15:00; Feiertag zu
+66	Gedenkstätte Landjuden an der Sieg	Bergstraße 9	Windeck	2978	1123		www.rhein-sieg-kreis.de/gedenkstaette	Mi 14:00–16:00 vom 1.März–30.November, sowie nach Vereinbarung Tel. 02241/132567
+32	Hebammerei Windeck	Hermann-Löns-Straße 2	Windeck	2990	1153		www.hebammerei-windeck.de
+79	Hobby-Bühne Hurst	Auf dem Kamm 7	Windeck	2961	1439		hobbybuehne.de
+65	Flippolino	Auf dem Molzberg 5-7	Kirchen (Sieg)	3029	3712		www.flippolino.de
+39	Molzbergsporthalle	Auf dem Molzberg 9	Kirchen (Sieg)	3041	3732
+40,37	Freizeitbad Molzberg	Auf dem Molzberg 6	Kirchen (Sieg)	3019	3735
+46				3015	3742
+39	Turnhalle der Martin-Luther-Grundschule			2957	3747
+73	Kreismusikschule	Auf dem Molzberg 2	Kirchen (Sieg)	3025	3757
+1	Zahnarztpraxis am Struthof	Kirchener Straße 34	Betzdorf	2956	3775	02741 9919219
+53	Bowling Center			2997	3790
+39	Turnhalle der Integrierten Gesamtschule Betzdorf-Kirchen			2961	3791
+48	Sportstudio Kirchen			3023	3829
+82	Klickerhütte			3042	3865
+56	Reiterhof			2973	4112
+45				3029	4640
+41,42	Sportpark Germania			3083	512		www.germania-windeck.de
+38,41,42,48,35	Vereinsheim TSV Germania Windeck	Sportplatzweg 2	Windeck	3083	524		www.germania-windeck.de
+1	Zahnarztpraxis Möllnitz	Hauptstraße 118	Dattenfeld	3055	580
+40	Hallenbad Dattenfeld	Bergische Straße 21	Windeck	3075	608
+46				3073	608
+52				3069	612
+44				3113	749
+66	Heimatmuseum Altwindeck	Im Thal Windeck 17	Windeck	3122	758	02292 3888	www.heimatmuseum-windeck.de	Sa, So 14:00–18:00 1.April–30.November
+65	Museumsdorf Altwindeck			3120	761		www.windeck-bewegt.de/windeck-tourismus/sehenswert/museumsdorf-altwindeck/heimatmuseum.html
+67	Panoramafenster			3136	787
+86	Bürger- und Kulturzentrum kabelmetal	Schönecker Weg 5	Windeck	3056	881		www.kabelmetal.de
+67	Siegfall			3058	896
+45				3114	931
+29	Fachfußpflge Sonja Conrad	Waldbröler Straße 10	Windeck	3074	932		www.sonja-conrad-fusspflege.de
+27	Mundwerk	Waldbröler Straße 8	Windeck	3074	933		www.logo-mundwerk.de	Mo–Fr 8:00–18:00; Feiertag zu
+67	Siegblick			3102	980
+67	Panorama Siegschleife			3075	2875
+38,60	Schützenhaus			3115	3043
+56	Shire Connection Schönborn			3134	3177
+22	Diakonie Klinikum Kirchen	Bahnhofstraße 24	Kirchen (Sieg)	3061	3792	02741 682 0	www.drk-kh-kirchen.de
+23	Kirchener Gemeinschaftspraxis	Bahnhofstraße 36	Kirchen (Sieg)	3057	3810	02741 95790	www.kirchener-gp.de
+39	Jahnhalle	Jahnstraße 4	Kirchen (Sieg)	3064	3833
+66	Heimatmuseum Kirchen	Wiesenstraße 7	Kirchen (Sieg)	3072	3857		www.stadt-kirchen.de/museum-der-stadt-kirchen-sieg.html	Die ersten drei Sonntage im Monat von 14:00 bis 17:00 Uhr, sonst nach Absprache unter Tel.: 02741/63543 oder 61705
+60	Schützenverein Tell Kirchen-Wehbach e.V.	Hardtkopfstraße 4	Kirchen (Sieg)	3137	3908
+86	Bürgerhaus	Dorfstraße 75	Kirchen (Sieg)	3136	4106
+67	Gierzhagener Berg			3181	1096
+66	Grube Silberhardt	Eisenbergstraße 29	Windeck	3231	1425		www.grube-silberhardt.de	Sa 11:00–17:00; So 10:00–17:00
+46				3198	2948
+44				3199	2951
+86	Bürgerhaus Wehbach	Bachstraße 13	Kirchen (Sieg)	3154	3522
+86	Bürgerhaus			3200	3896
+23	Gemeinschaftspraxis Dr. med. Rainer Pohl			3231	4428
+44,48	Peter-Hussing-Halle	Konrad-Adenauer-Straße 3	Brachbach	3189	4432
+1	Renate Leinberger			3248	4468
+38,60	Schützenhaus Brachbach			3173	4566
+67	Hohe Ley			3235	4587
+34,33	Yogahaus am Wald			3170	4892		www.yogahaus-am-wald.de
+46				3247	4975
+40	Naturfreibad Eiserfeld			3240	4977		www.eiserfelder-freibad.de
+67	Römerquelle			3281	276
+60	Schützenhaus Freusburg	Wilhelminenweg 9	Kirchen (Sieg)	3304	3723
+54	Minigolfplatz, außer Betrieb			3307	3807			Außer Betrieb
+66	Otto-Pfeiffer-Museum	Burgstraße 11	Kirchen (Sieg)	3260	3828		http://www.otto-pfeiffer-museum-freusburg.de	1. Mi im Monat 16:00–18:00; Schulferien zu
+86	Bürgerhaus Ortsgemeinde Mudersbach	Alte Schulstraße 5	Mudersbach	3340	4602
+67	Birkerley			3344	4682
+45				3256	4953
+46				3399	1854
+67	Wasenecke			3437	3785
+42	TC Niederschelderhütte	Weiherstraße 27	Mudersbach	3446	4549	0151 55656396	http://www.tc-niederschelderhuette.de
+72	Katholische öffentliche Bücherei			3389	4614
+31	Thaimassage Su Muelln	Am Erlenwald 18	Mudersbach	3413	4618	0271 38781130
+38,48	Turnverein Niederschelden 1882 e.V.	Jahnstraße 18	Mudersbach	3406	4642	0271 351601	www.tv-niederschelden.de
+30	Praxis für Naturheilkunde René Schuhen	Mittelstraße 51	Mudersbach	3429	4656	0271 3177523	www.lebenspunkt-naturheilpraxis.de	Mo, Mi 8:30–18:00; Fr 8:30–13:00
+24	lebenspunkt			3428	4657			Mo, Mi 7:30–18:00; Di, Do 7:30–19:00; Fr 7:30–13:00
+31	Thai Med	Kölner Straße 35	Mudersbach	3404	4658
+10,0	Schelder Gesundheitshaus	Siegtalstraße 204		3445	4687	0271 357723		Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00
+67	Sandhalde Niederschelden			3357	4726
+40	Schwimmbad Eiserfeld	Eiserfelder Straße 418	Siegen	3381	4867
+1	Dr. Silja Stötzel, Dr. Cynthia Six			3375	4881			Nach Vereinbarung
+67	Gilbergturm			3445	4998			Immer offen
+44				3519	597
+44				3512	2424
+45				3513	2426
+38,42	Tennis Club Niederfischbach	In der Kräm 9A	Niederfischbach	3457	3614	02734 60707	http://www.tcniederfischbach.de
+38	SV Adler 09 Niederfischbach 1909 e.V.	Schlesingstraße 59	Niederfischbach	3497	3880	02734 572371	www.svadler09.de
+64	Tierpark Niederfischbach e.V.	Schlesingstraße	Niederfischbach	3509	3885	02734 571026	www.tierpark-niederfischbach.de	Mo–So 10:00–18:00
+27	Logopädische Praxis Dr. med. vet. Julia Kämpfer	Weiherstraße 14	Mudersbach	3458	4532	0271 38789712	www.logo-siegtal.de
+39	Rundturnhalle	Höllenwaldstraße 99	Siegen	3469	4831
+23	Hans-Georg Micheel, Johanna Rubertus			3464	4872
+50	Skatepark Boneyard	An der Siegtalbrücke 10	Siegen	3501	4899
+35	Boneyard Sports	An der Siegtalbrücke 10	Siegen	3501	4901		www.cc-siegen.de/dienste/boneyard-skatehalle/	Do 18:00–19:15, Do 19:30–22:00, Fr 18:00–22:00, Sa 16:00–18:30, Sa 18:45–21:15
+50	Skateanlage			3512	4925
+52				3635	777
+67	Panarbora-Turm			3592	1067
+67	Panarbora Baumwipfelpfad und Aussichtsturm			3592	1067
+65	Panarbora	Nutscheidstraße 1	Waldbröl	3604	1074	02291 908650	panarbora.de
+44				3603	1090
+66	Bruchhauser Mühle	Mühlengraben 6	Waldbröl	3646	1604
+45				3637	2192
+35	Hammer Martial Arts	Wisseraue 1	Morsbach	3639	2227	01517 0691682	kampfsport-morsbach.de
+67	Aussichtsturm Morsbach			3607	2230		www.morsbach.de/index.php?id=975
+67	Müeschbejer Repu-BLICK			3580	2270
+54	Kurpark			3630	2273			Mo–So, Feiertag 6:00–19:00
+45				3624	2274
+33	100% FITNESS	Waldbröler Straße 4	Morsbach	3648	2275
+72	Gemeindebücherei	Bahnhofstraße 2	Morsbach	3640	2278	02294 699 360
+1	Sascha Berger			3635	2292	02294 909666
+23	Dr. med. Hans Henkel	Alzener Weg 9	Morsbach	3635	2293	02294 1342
+0	Tatjana Ochs	Alzener Weg 9	Morsbach	3636	2295	02294 8022
+39	Sportplatz Waldstadion			3637	3444
+66	Eisenbahnmuseum			3568	3739
+52				3565	3764
+23	Gemeinschaftspraxis am Rothenberg	Rothenbergstraße 7	Niederfischbach	3553	3791
+1	Dr. Clemens Otterbach	Konrad-Adenauer-Straße 138	Niederfischbach	3560	3793
+23	Dr. med. Stephan Blad	Konrad-Adenauer-Straße 144	Niederfischbach	3564	3799
+1	Zahnarztpraxis Dr. Stephanie Zöller	Bachstraße 3A	Niederfischbach	3572	3812	02734 55843
+24	Markus Herting	Konrad-Adenauer-Straße 166	Niederfischbach	3581	3818	02734 572259
+1	Dr. med. dent. Gülcan Ceri	Konrad-Adenauer-Straße 139	Niederfischbach	3585	3819
+45				3610	3838
+50				3610	3840
+56	Reitverein Giebelwald e.V.	Auf der Hube 20	Freudenberg	3645	4105		rv-giebelwald.de
+33	Fit & Fun	Am Mühlenteich 2	Waldbröl	3701	1016	02291 926266	www.fitundfun-waldbroel.de	Mo–Fr 8:00–22:00; Sa–So 10:00–17:00
+46				3735	1052
+36				3741	1053
+44				3735	1062
+45				3739	1070
+40	Balneo Waldbröl	Vennstraße 38	Waldbröl	3745	1078
+46				3748	1094
+4	Gemeinschaftspraxis für Kinder- und Jugendmedizin Nothnick, Dr. medic (RO) Luister, Dr. …	In der Baumwiese 1	Waldbröl	3750	1109
+67	Die Mauer			3683	1207		de.wikipedia.org/wiki/Adolf-Hitler-Schulen
+45				3706	1260
+40	Dolphi Bad	Hahner Straße 31	Morsbach	3677	2223
+45				3689	2336
+67	Aussicht auf Stadt Siegen			3695	4963
+73	Musikschule Waldbröl	Johann-Gottfried-Herder-Straße 8	Waldbröl	3761	1059		www.musikschule-waldbroel.de
+1	Gemeinschaftspraxis Berka & Neifer	Körnerstraße 3	Waldbröl	3783	1126			Mo 8:00–12:00, 14:00–19:00; Do 8:00–12:00, 14:00–19:00; Di–Mi 8:00–19:00; Fr 9:00–13:00
+53	Bowling am Wirtshaus	Brölbahnstraße 1	Waldbröl	3753	1140
+72	Stadtbücherei			3788	1224		www.buecherei-waldbroel.de	Mo 11:00–19:00; Di 14:00–18:00; Do 10:00–18:00
+75	Tanzschule Fabian Schuster			3800	1225		http://www.fabian-schuster.com
+33	by linzenich Waldbröl	Otto-Eichhorn-Straße 5	Waldbröl	3802	1230	02291 9278050	www.sportsclub4.de
+22	Kreiskrankenhaus Waldbröl	Dr.-Goldenbogen-Straße 10	Waldbröl	3781	1314
+86	Bürgerhaus	Freudenberger Straße 490	Siegen	3833	4653
+79	Open-Air-Bühne			3767	4856
+51,50				3785	4950
+86	Kinder-, Jugend- und Familienhilfe Zentrum			3776	4990
+49	Kletterwald			3920	3704
+60	Schützenverein			3949	3787
+46				3885	4409
+40	Seelbacher Weiher			3888	4421	02734 8650	http://seelbacher-weiher.de	Mo–Sa 13:00–19:30, So, Feiertag 10:00–19:30, Schulferien 10:00–19:30
+60	Lasertag Arena Siegen	Alcher Straße 53	Siegen	3893	4512	0271 31759575	www.lasertag-arena-siegen.de	Di–Do 17:00–22:00, Fr 16:00–23:00, Sa 13:00–23:00, So 13:00–22:00; 1. Nov zu; 24. Dez zu; 31. Dez zu; Feiertag zu
+39	GWN Arena	Mateh-Yehuda-Straße 3a	Nümbrecht	4042	339
+72	Bücherei Nümbrecht			4046	346			Mo 11:00–15:00; Di 9:00–12:00; Mi 9:00–17:00; Do 12:00–19:00
+40	Element Nümbrecht	Mateh-Yehuda-Straße 1	Nümbrecht	4039	356	02293 913065
+4	Dr. Bergmann			4036	413
+66	Haus der Kunst			4013	414		www.kunstverein-nuembrecht.de
+55	Golf-Park Nümbrecht	Höhenstraße 40	Nümbrecht	4028	505			Mo–Fr 9:00–22:00; Sa, So 8:00–21:00
+39	Sportpark Nümbrecht			4035	512
+50,51	Skate- und Bikepark Waldbröl	Oberbrölstraße 100	Waldbröl	3951	1283
+22	Bethesda Krankenhaus	Euelsbruchstraße 39	Freudenberg	3993	3647	02734 2790
+86	Chilli - Jugendtreff Freudenberg			3988	3713
+39	Jahn-Lagemann Halle	Krottorfer Straße 21a	Freudenberg	3975	3720	02734 7919	www.tv-freudenberg.de
+66	4FACHWERK MITTENDRIN MUSEUM	Mittelstraße 4	Freudenberg	3982	3742	02734 7223	4fachwerk.de	Mi, Sa, So 14:00–17:00
+72	KulTourBackes	Kölner Straße 1	Freudenberg	3991	3744	02734 43200		Mo, Di, Mi 10:00–16:00; Do 10:00–18:00
+24	Physio Schlüter			3963	3752
+45				4009	3755
+36				4011	3757
+67	Fotoblick "Alter Flecken"			3995	3757
+1	weißraum clinic - Schöne Zähne und Implantate Siegerland	Lohmühle 3-5	Freudenberg	3967	3760	02734 3770	www.weissraum-siegerland.de	Mo–Di 7:00–20:00; Fr 7:00–15:00; Sa–So zu
+24	IhrPhysio	Färberstraße 7	Freudenberg	3985	3770	027344794015	ihrphysio-freudenberg.de/start	Mo 8:00–18:00; Di, Do 8:00–19:00; Mi, Fr 8:00–14:00
+79	Freilichtbühne Freudenberg	Kuhlenbergstraße 26	Freudenberg	3967	3789	02734 47973333	www.freilichtbuehne-freudenberg.de
+87	Vereinshaus Freunde historischer Fahrzeuge Freudenberg e.V.			4036	3841
+66	Technikmuseum	Olper Straße 5	Freudenberg	4032	3841
+44				3998	4442
+63	Siegerländer Modellflugplatz			3994	4694		smc-siegen.de
+86	Bürgerhaus	Am Nöchel 11	Siegen	4032	4879
+54	Minigolf Nümbrecht			4054	462			Mo–Fr 10:00–21:00; Sa–So 10:00–22:00
+85	Verein für Deutsche Schäferhunde (SV) e.V. OG Waldbröl			4072	1254
+74	Musikverein "Concordia" Friesenhagen 1904 e.V			4051	3096
+46				4063	3753
+40	Warmwasserfreibad Freudenberg			4060	3759
+86	Bürgerhaus Büschergrund	Hermann-Vomhof-Straße 1	Freudenberg	4091	3867
+24	Sichermann	Triftstraße 7	Freudenberg	4068	3872	02734437576	www.resi-physiotherapie.de	Mo–Do 8:00–19:00; Fr 8:00–18:00
+36				4094	3968
+38	SV Fortuna Freudenberg	Wendinger Straße 100	Freudenberg	4137	4020		www.svfortunafreudenberg.de/vereinsheim/
+86	Jugendbegegnungsstätte	Wildrosenallee 14	Siegen	4104	4836
+1	Roland Stich			4120	4956
+67	Hasenberg			4246	86
+67	Lebensraum Eiche			4195	354
+67	Ischeroth			4208	4110
+46				4216	4975
+40	Warmwasserfreibad Geisweid			4208	4983	0271 8707182	www.siegen.de/standard/page.sys/310.htm
+46				4325	4812
+41	SSV Sohlbach-Buchen			4321	4816
+67	Siegerlandblick			4314	4862
+1	Dr. Münter & Partner	Gewerbestraße 11	Siegen	4274	4980		www.mundpartner.de
+67	Lug ins Land			4375	281
+64	Wildpark Wiehl			4400	513		www.wildpark-wiehl.de
+33	Injoy	Am Hans-Teich 14	Wiehl	4443	850
+39	Sportpark am See	Am Hans-Teich 18	Wiehl	4439	856	02262 751550	http://sportparkamsee.de
+67	Krombacher-Insel			4446	2221
+23	Dr. Udo Steiniger	Frohnenberg 1	Reichshof	4392	2473
+23	Praxis Dr. Mohammed Hasse	Fritz-Schulte-Straße 2	Reichshof	4369	2487
+55	Golfclub Siegen-Olpe e.V.			4368	3537
+1	Zahnarzt Batal	Siegener Straße 52a		4395	3907	02762 8042
+23	Arztpraxis Spieren & Kollegen	Im Buchwald 1	Wenden	4379	3940
+38,60	Schützenverein Meiswinkel	Heestalstraße 50	Siegen	4379	4424
+69	Coco Island	Buchener Straße 1	Siegen	4361	4835		www.cocoislandsiegen.de	Mi–Fr 14:00–18:30; Sa–So 11:00–19:00
+50	Wheelpark	Brucher Straße	Wiehl	4490	420		wheelparkverein.jimdofree.com	8:00–20:00; Mit Beleuchtung bis 22:00
+67	Bismarckturm Wiehl			4451	433
+17	Dr. Werner Franzen, Peter Nelles, Stephan Canis, Urologen	Hauptstraße 15	Wiehl	4496	463
+10	Dr. Thomas Busch, Innere Medizin			4497	466
+4	Claudia Lepperhoff, Dr. med. Astrid Jung, Kinderärzte			4496	466
+3	Monika Trué, Frauenheilkunde			4497	467
+23	Dr. med. Katja Witscher, Thomas Schirp, Neulogen			4498	467
+5	Dr. med. Klaus Schmitter, Hautarzt			4498	467
+10	Peter Christian Schimming, Innere Medizin			4520	476
+6	Dr. Herbert Klöckner, Augenarzt			4491	498
+72	Bücherei	Hauptstraße 43	Wiehl	4492	505	02262 970110	www.wiehl.de/leben/bildung/stadtbuecherei	Mo, Di, Do 10:00–13:00, 14:00–18:00; Fr 10:00–13:00; Mi, Sa, So, Feiertag zu
+23	Medicenter am Wiehlpark			4477	505		http://www.medicenter-wiehlpark.de
+79	Schau-Spiel-Studio Oberberg	Warthstraße 1	Wiehl	4502	510		www.theater-wiehl.de
+46				4475	532
+40	Wiehler Wasser Welt			4474	543		wiehler-wasser-welt.de	Di–Fr 13:00–21:30; Di, Do 6:30–8:00; Feiertag, Sa, So 10:00–19:00
+59	Eissporthalle Wiehl	Mühlenstraße 23	Wiehl	4471	553		www.fsw-wiehl.de/eishalle-wiehl.php
+66	BPW, Achse,Rad & Wagen			4465	631
+23	Dr. Bürger			4473	644
+0	Prof. Dr. Bödecker & Posanski	Oberwiehler Straße 53	Wiehl	4454	821	02262 9025	http://boedecker-achilles.de/cms/front_content.php	Mo–Fr 8:30–11:00; Mo, Do 15:00–16:30; Di 15:00–18:00
+45				4486	877
+39	Sportplatz Pützberg			4487	885
+44				4486	886
+46				4488	887
+67	Am Knippchen			4505	3014
+55	Golfclub Siegerland e.V.	Berghäuser Weg	Kreuztal	4510	4441		www.golfclub-siegerland.de
+56	Reitstall Goller			4469	4517		reitstall-goller.de
+46				4607	84
+40	Freibad Bielstein			4603	90
+55	Golfplatz Reichshof Hassel			4605	2317
+55	Golfplatz Reichshof Hassel			4622	2373
+55	Golfplatz Reichshof Hassel			4625	2421
+56	Gut Hahnenseifen	Dohlenweg 1	Reichshof	4614	2617
+39	FC Altenhof			4618	3955
+86	Bürgertreff	Am Sträßchen 5	Kreuztal	4603	4432
+60	Kyffhäuser Vereinsheim			4633	4629		www.facebook.com/SchuetzenkameradschaftKreuztal/
+23	Familydocs Fellinghausen	Fellinghausener Straße 15	Kreuztal	4613	4784	0273221043	familydocs.de	Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–13:00
+30	Hans-Joachim Grahlert	Auf dem Hainchen 4		4626	4785	0172 4379033	www.theracur.com/index.html	Termine nach Vereinbarung
+24	Krankengymnastik Wunderlich	Mühlbergstraße 7	Kreuztal	4584	4856	02732 3322		Mo, Di, Do 8:00–18:00; Mi 8:00–13:00; Fr 8:00–17:00
+33	Loft	Hagener Straße 3	Kreuztal	4600	4891	0160 96437636	www.loft.fitness
+33	Fitomat			4603	4896		fitomat.club	Immer offen
+1	Zahnarztpraxis Irena Nickel	Siegener Straße 1	Kreuztal	4597	4901
+17	Immel und Weil	Marburger Straße 9	Kreuztal	4603	4902	0271 2390270	http://www.urologie-siegen.de	Mo–Do 8:15–12:00
+72	Stadtbücherei Kreuztal	Marburger Straße 10	Kreuztal	4598	4915			Di, Mi, Fr 10:00–18:30; Do 9:00–18:30; So 14:00–18:00
+33	Mrs. Sporty	Marburger Straße 10	Kreuztal	4599	4916
+1,2	Dr. Dominique Kunert	Marburger Straße 10	Kreuztal	4599	4916			Mo 8:00–11:00, 13:30–17:30; Di, Do 8:00–11:00, 13:30–17:00; Mi, Fr 8:00–11:00
+24	annenvita	Marburger Straße 19	Kreuztal	4611	4917	02732 7687960	annenvita.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+16	Dr. Med. Ralf Grebe	Marburger Straße 19	Kreuztal	4611	4919	02732 5879213	www.dr-grebe.com
+8	Marien Ambulant	Marburger Straße 19	Kreuztal	4611	4919	02732 5899 20	www.marien-ambulant.de/praxen/chirurgie-kreuztal	Mo–Di, Do 8:00–12:00, 15:00–17:00
+1	Stephan Schipper	Marburger Straße 19	Kreuztal	4611	4920	02732 2207		Mo 8:00–13:00, 15:00–17:00; Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+39	Zweifachhalle Kreuztal	Djurslandweg 1	Kreuztal	4631	4921
+39	Dreifachhalle Kreuztal	Hessengarten 15	Kreuztal	4636	4925
+50				4632	4929
+7	Dr. med. Arpad Takacs	Roonstraße 12	Kreuztal	4594	4931	0273228028	hnopraxis-kreuztal.de	Mo, Di, Do 7:30–12:00, 14:30–17:30; Mi, Fr 7:30–12:00
+39	Otto Flick Halle	Moltkestraße 12	Kreuztal	4594	4951
+38,41	FC Kreuztal	Moltkestraße 24	Kreuztal	4605	4957		www.fckreuztal.de
+78	Kunst Kabinett Hespert	Platz der Künste 1	Reichshof	4702	2323
+55	Golfplatz Reichshof Hassel			4663	2368
+39	Kartbahn Oberberg			4701	2622
+66	Wendener Hütte	Hochofenstraße 6	Wenden	4709	3281			Apr–Okt: Di–So 15:00–18:00
+33	Aktiva Premium . Wenden - Sport, Fitness, Freizeit			4706	3661		www.aktiva-olpe.de
+73	Musikschule der Gemeinde Wenden	Geschwister-Scholl-Straße 36		4747	4040
+67	Theis-Blick			4697	4446
+60	Schützenheim	In der Ickenbach 25	Kreuztal	4720	4486
+45				4698	4966
+10	Antje Pflüger	Marie-Juchacz-Straße 2	Gummersbach	4821	317			Mo, Di, Do 7:30–13:00, 15:00–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+10	Christine Hempel-Overhage	Marie-Juchacz-Straße 2	Gummersbach	4821	317			Mo, Di, Do 7:30–13:00, 15:00–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+10,11,0	Frank Wachendorf	Marie-Juchacz-Straße 2	Gummersbach	4821	317			Mo, Di, Do 7:30–13:00, 15:00–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+0	Dr. med. Caroline Kendel	Marie-Juchacz-Straße 2	Gummersbach	4821	318			Mo, Di, Do 7:30–13:00, 15:00–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+10	Dr. med. Eva Strauch	Marie-Juchacz-Straße 2	Gummersbach	4821	318			Mo, Di, Do 7:30–13:00, 15:00–18:00; Mi, Fr 7:30–13:00; Feiertag zu
+66	Eisenbahnmuseum Dieringhausen	Hohler Straße 2	Gummersbach	4839	344	02261 7 75 97	www.eisenbahnmuseum-dieringhausen.de
+39	Sporthalle Gewerbliche Schulen			4830	472
+39	Turnhalle Marienhagen	Zum Böckelte 35	Wiehl	4844	798
+44				4787	2112
+39	HSG Hillmicke	Alter Weg 1	Wenden	4758	3171		http://hsg-hillmicke.de
+40	Hallenbad Wenden	Peter-Dassis-Ring 45	Wenden	4774	3663
+39	VSV Wenden			4828	4136
+44				4811	4606
+39	Vereinshalle TV Eichen	Jahnstraße 11	Kreuztal	4803	4639
+1	Eichenklinik - Praxisklinik für Zahnmedizin	Eichener Straße 69	Kreuztal	4763	4715	02732 765610	www.eichenklinik.de
+40	Naturfreibad Eichen			4776	4813
+67	Meerhardtturm			4881	159
+45				4897	487
+33	TopFit			4891	547
+36				4886	1621
+50	BMX Park Eckenhagen			4928	1883
+54	Minigolfanlage in Eckenhagen			4935	1906		www.ferienland-reichshof.de/natur-freizeit/freizeittipps/minigolfanlage.html
+37	Sibirische Banja			4934	1912
+66	Heimatmuseum			4877	1917
+23	Arztpraxis Dr. med. R. Glase	Rodener Platz 1	Reichshof	4868	1936
+23	Arztpraxis A. Schulz	Rodener Platz 3	Reichshof	4866	1940
+41	SpVg. Iseringhausen 1982 e.V.			4929	2763
+38	Vereinsheim TV Krombach	Herrenwiese 8	Kreuztal	4925	4580
+87	Wanderheim			4939	4933
+64	Affen- und Vogelpark Eckenhagen	Am Bromberg 6	Reichshof	4969	1897	02265 8786	www.affen-und-vogelpark.de	Mo–So 9:00–19:00
+44				4970	3304
+45				4969	3305
+42	Tennisclub Krombach			4988	4600
+40	Naturfreibad Krombach			4993	4610
+0	familydocs Kreuztal-Krombach	Auf dem Stück 36	Kreuztal	4961	4613	0273280063	www.familydocs.de/standorte/krombach	Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–13:00

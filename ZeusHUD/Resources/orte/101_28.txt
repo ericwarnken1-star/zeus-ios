@@ -1,0 +1,291 @@
+67	Grenzplatte			3127	470
+49	Bouldervariante			3295	557
+67	Sachsenstein			3428	389
+67	Johanniswacht			3406	405
+67	Bielablick			3433	426
+67	Kaiser-Wilhelm-Feste			3433	426
+67	Herkules Säulen Rosenthal			3415	460
+67	Kanzelsteinaussicht			3398	470
+56	Natur- und Reiterhof Ruppert	Mühlweg 1	Rosenthal-Bielatal	3422	649	035033 72847	naturhof-ruppert.de/index.php
+67	Nachbar			3484	424
+67	Berthablick			3504	430
+67	Kleine Bastei			3501	436
+67	Wetterfahnenfels			3497	445
+86	Jugendclub „Las Vegas“			3510	540		http://lasvegas-rosenthal.de
+46				3513	543
+24	Landphysiotherapie Bauer	Alte Tetschener Straße 8	Rosenthal-Bielatal	3525	551	035033 76889	http://www.landphysiotherapie-bauer.de	Mo, Di 8:00–19:30; Mi, Fr 8:00–13:00; Do 8:00–19:00; Sa, So, Feiertag zu
+44				3472	592
+32	Hebamme Reinke-Thomas	Königsteiner Straße 72	Rosenthal-Bielatal	3453	643	035033 71550	www.hebamme-rosenthal-bielatal.de
+1	Zahnarztpraxis Uhlmann	Talstraße 36	Rosenthal-Bielatal	3598	407	035033 71296	www.zahnarztpraxis-uhlmann.de/unsere-praxis/bielatal.html	Mo 8:00–11:00; Di, Mi 9:00–13:00; Do 12:00–18:00; Fr–So, Feiertag zu
+67	Tauberts Aussicht			3607	2209
+68	Flussbad Hammergut			3666	440
+67	Schneebergaussicht			3723	718
+67	Katzfels			3704	993
+67	Schneebergblick			3667	996
+67	Signal			3736	1011
+66	Kleines Wäschemuseum			3740	1606
+67	Panoramablick Bernhardstein			3847	349
+87	Faschingsclub Bielatal	Nikolsdorfer Weg 4	Rosenthal-Bielatal	3825	393		faschingsclub-bielatal.de
+24	Physiotherapie Bielatal	Schulstraße 1a	Rosenthal-Bielatal	3770	435	035033 71613	physiotherapie-bielatal.de	Mo, Mi 8:00–12:00, 13:00–18:00; Di, Do 8:00–12:00, 13:00–14:00; Fr 8:00–12:00, 13:00–16:00
+67	Aussichtspunkt Kleiner Kirchberg			3820	511
+67	Spitzstein			3781	920
+87	Narrenhäus'l	Cunnersdorfer Straße 2e	Gohrisch	3760	1128
+40	Waldbad Cunnersdorf			3772	1149		www.gohrisch.de/tourismus/waldbad-cunnersdorf.html	Rund um die Uhr zu
+44				3842	1540
+44				3845	1562
+39	SG Reinhardtsdorf Waldstadion			3842	1989
+45				3846	1994
+40	Waldbad Schöna	Waldbadstraße	Reinhardtsdorf-Schöna	3778	2027		www.reinhardtsdorf-schoena.de/natur/aktivitaeten-reinhardtsdorf-schoena/aktivitaet-waldbad.html
+66	Oldtimer-Museum	Schulweg 13	Reinhardtsdorf-Schöna	3848	2138
+56	Reiter- und Ferienhof Wacker	Hauptstraße 31	Reinhardtsdorf-Schöna	3839	2152	035028 85818	www.landurlaub-schoena.de
+67	Zirkelstein			3787	2207
+46				3757	2227
+67	Aussicht vom Forsthaus			3940	64
+66	Heimatstube Langenhennersdorf	Am Berg 5	Bad Gottleuba-Berggießhübel	3876	73		http://www.langenhennersdorf.net
+44				3856	1501
+67	Aussichtspunkt Wolfsberg			3887	1863
+87	Zentralrezeption	Schmilka 23		3917	2310	0350229130	www.schmilka.de	Mo–So 8:00–21:30
+38,49	T.K. Berglust 06 e.V.	Schmilka	Bad Schandau OT Schmilka	3927	2348	0173 3737736	www.berglust06.de	Immer offen
+67	Kipphornaussicht			3915	2508
+67	Panoramablick			4003	357
+67	Stelzchen			4037	361
+44				4036	386
+67	Teufelskessel			3996	784
+67	Aussichtsturm			3992	806			Laut Aushang Schließung um 17 Uhr, vermutlich dieselben Öffnungszeiten wie die Berggaststätte
+67	Wetterfahne			4017	1106
+67	Pavillon			4008	1126
+67	Hunskirchenblick			4018	1196
+67	Bergsteigerchorgesangspunkt			4040	1306
+66	Feuerwehrmuseum			3964	1309
+67	Schrammsteinblick			4012	1316
+64	Damwildgehege			4022	1321			Immer offen
+79	Freilichtbühne			3990	1321
+67	Kanigstein			4025	1689
+56	Reiterhof Frank Fischer	Krippenberg 96	Reinhardtsdorf-Schöna	3978	1787	035028 80959	www.pferdehof-frank-fischer.de
+67	Hunskirche			3953	2206
+67	Kleine Bastei			3982	2261
+67	Aussichtsturm Großer Winterberg			3964	2596
+67	Rabensteinaussicht			3999	3598
+67	Hermannseck			4034	3866
+44				4056	257
+72	Bücherstube			4057	289
+67	Spanghornaussicht			4087	462
+1	Zahnarztpraxis Hering	Bielatalstraße 40	Königstein	4134	693	035021 67401		Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di, Fr 8:00–13:00
+67	Pfannei			4146	742
+67	Onkel Pauls Ruhe			4068	1031
+0	Praxis für Allgemeinmedizin	Neue Hauptstraße 116a	Gohrisch	4110	1058
+46				4144	1068
+44				4146	1070
+1	Zahnarztpraxis Angela Kratzer			4094	1097	035021 68327	www.zahnaerztin-kratzer.de	Mo–Fr 8:00–13:00, Mo–Di 14:00–18:30
+67	Riedelaussicht			4081	1248
+67	Schusterbänkel			4065	1263
+44				4094	1390
+67	Keller-Felsen			4069	1641
+24,26,27	Therapie-Zentrum Krippen	Friedrich-Gottlob-Keller-Straße 59	Bad Schandau	4058	1658	035028 868501	www.therapiezentrumkrippen.com
+53	Bowling Bahn			4102	1678
+67	Carolahöhe			4100	1694
+46,45				4121	1695
+44				4123	1696
+67	Kleine Bastei			4070	1827
+24	Physiotherapie Rosenhof			4111	1832
+67	Emmabank			4121	1848
+67	Sicht zum lehnenden Fels			4136	2003
+67	Frühstücksplatz			4125	2009
+67	Schrammsteinaussicht			4124	2043
+67	Elbaussicht			4123	2054
+67	Breite-Kluft-Aussicht			4066	2220
+67	Carolafelsen			4130	2344
+67	Frühstücksplatz			4086	2415
+67	Frühlingsaussicht			4078	2441
+67	Goldsteinaussicht			4050	2862
+67	Teichsteinblick			4101	2966
+67	Brüdersteine			4111	3432
+67	Lindigtblick			4097	3443
+67	Königsplatz			4086	3621
+67	Grünstelle			4091	3657
+49	Kletterwald Königstein	Am Königsstein 1A		4208	481	03521 189951	www.kletterwald-koenigstein.de	Mo–So 10:00–18:00
+54	Minigolf am Königstein			4217	515		www.minigolfamkoenigstein.de
+67	Horn			4200	551
+66	Ausstellung			4206	566
+66	In Lapide Regis - Auf dem Stein des Königs - 800 Jahre Festung Königstein			4199	568			Apr–Okt 10:00–18:00; Nov–März 9:00–17:00
+66	Ausstellung des Militärhistorischen Museums der Bundeswehr			4198	574			Apr–Okt 10:00–18:00; Nov–März 9:00–17:00
+67	Zobels Eck			4175	576
+67	Blitzeichenplateau			4190	613
+67	Königsnase			4183	622
+0	Praxis für Allgemeinmedizin	Dresdner Straße 9	Königstein	4193	691	035021 68757		Mo–Do 7:30–11:30, 15:00–17:30
+1	Zahnarztpraxis Herschel	Dresdner Straße 9	Königstein	4193	692	035021 68324
+0	Arztpraxis Rast	Pirnaer Straße 31	Königstein	4193	700	035021 68323
+1	Zahnarztpraxis Trost	Pirnaer Straße 31	Königstein	4193	700	035021 68532
+86	Werkstatt 26	Pirnaer Straße 26	Königstein	4192	707		www.werkstatt26.de	Mo–Fr 9:00–14:00
+24	Therapiezentrum - Physiotherapie	Pirnaer Straße 5	Königstein	4185	726	035021 59191	www.therapiezentrum-koenigstein.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
+24	Physiotherapie Frank	Pfaffenberg 6	Königstein	4173	738	035021 61110
+67	Schöne Aussicht			4162	789
+49	Kanu Aktiv Tours - Indoor-Hochseilgarten	Schandauer Straße 19	Königstein	4209	856	03502 1599960	www.kanu-aktiv-tours.de
+46				4235	862
+44				4234	862
+53	Kegelbahn			4235	865
+67	Liliensteinblick			4203	1019
+67	Annas Ruhe			4200	1231
+1	Zahnarztpraxis Honnes	Schulberg 2	Rathmannsdorf	4246	1336	035022 43185	www.zahnarztpraxis-honnes.de	Mo, Do 8:00–12:30, 14:00–19:00; Di, Mi, Fr 7:30–13:00
+37	Salis-Oase			4188	1402		http://www.salzoase-bad-schandau.de/index.html
+0,10	Enrico Frenzel Facharzt für Innere Medizin	Dresdner Straße 9b	Bad Schandau	4193	1472	035022 42410	praxis-frenzel.de
+67	Panoramablick			4238	1474
+67	Zaukenhorn			4197	1519
+72	Stadtbibliothek Bad Schandau			4177	1524	035022 90055		Fr 9:00–13:00; Di 9:00–12:00, 13:00–18:00; Mi 13:00–18:00
+31	NATTs Traditionelle Thaimassage	Marktstraße 7		4184	1528	0176 43370084		Mo–Fr 9:30–18:00; Sa–So, Feiertag zu
+67	Schlossbastei			4187	1547
+40	Toskana Therme Bad Schandau	Rudolf-Sendig-Straße 8a	Bad Schandau	4165	1562	035022 54610	www.toskanaworld.net	So–Fr 10:00–22:00; Sa 10:00–23:00
+67	Karls Ruh			4177	1574
+79	Parktheater			4197	1578
+46				4159	1582
+44				4218	1586
+66	Erich Wustmann Museum	Badallee 10	Bad Schandau	4204	1587	035022 42173		Mai–Okt: Di–Fr 14:00–17:00; Sa, So 10:00–17:00; Nov–Apr: Di–So 14:00–17:00
+67	historischer Personenaufzug Bad Schandau			4167	1613		http://bad-schandau.de/personenaufzug-2/
+22	Kirnitzschtal-Klinik	Kirnitzschtalstraße 6	Bad Schandau	4236	1614		www.kirnitzschtal-klinik.de
+67	Sendig-Blick			4173	1663
+36				4168	1719
+22	Falkenstein-Klinik			4190	1730
+66	Neumannmühle			4236	2840		www.neumann-muehle.de
+66	Buschmühle			4248	2879			Fr–Mi 9:00–18:00
+66	Waldarbeiterstube	Neudorfstraße 2	Sebnitz	4242	3596			Sa–So, Feiertag 14:00–17:00
+67	Taubenstein			4166	3841
+1	Dipl.-Stom. Lothar Eisolt	Hohe Straße 83	Struppen	4339	139
+67	Johann-Alexander-Thiele-Aussicht			4320	546
+67	Westecke			4308	817
+49	Kletterberg mit Rutsche			4276	972
+65	Elbe-Freizeitland			4275	973		www.elbefreizeitland-koenigstein.de
+64	Falknerei			4274	981			Mi–So 11:00–11:30, 13:00–13:30, 15:00–15:30
+66	Feuerwehrmuseum			4297	1432		http://fwrathmannsdorf.de
+67	Rathmannsdorfer Aussichtsturm			4288	1465
+67	Schillerblick			4267	1635
+67	Aussichtspunkt Schaarwiese			4315	2305
+67	Talblick			4295	2405
+67	Aussicht Kuhstall			4256	2571
+67	Großstein			4290	2730
+67	Tägers Wonne			4274	2949
+67	Kleinstein oben			4292	3086
+67	Kleinstein unten			4290	3088
+67	Sturmbauers Eck			4288	3154
+67	Pohlshornaussicht			4315	3455
+67	Sonnenhofaussicht			4315	3461
+44				4252	3589
+86	Haus des Gastes	Weifbergstraße 1	Sebnitz	4261	3591
+23	Ringel Gloria Dipl.-Med.			4275	3593
+67	Emmabank			4279	3685
+49	Klettergarten Ochelbaude			4423	1402
+44				4358	1789
+45				4373	2031
+66	Ausstellung Sputh-Mühle Mittelndorf	Panoramastraße 13	Sebnitz	4376	2037			Sa 13:00–17:00; und nach Vereinbarung
+67	Wüsterbe			4386	3305
+67	Weifbergturm			4369	3653
+67	Kaltenbergblick			4364	3677
+67	Panoramablick			4536	127
+67	Wilkeaussicht			4538	192
+44				4533	277
+46				4536	279
+40	Erlebnisbad Stadt Wehlen	Saarstraße 5		4534	284	035020 70249	www.wehlen-online.de/freibad/	Jun–Aug: Mo–So 10:00–19:00
+66	Robert-Sterl-Haus	Robert-Sterl-Straße 30	Struppen	4541	387	0351 2501275	www.robert-sterl-haus.de	Mai–Okt Do–So 9:30–17:00
+67	Leopoldsnase			4491	890
+83	Kleingärtnerverein "Frohsinn" Porschdorf			4472	1173
+67	Waitzdorfer Aussicht			4535	1352
+0	Dr. med. Martina Müller-Balogh	Neue Straße 4b	Sebnitz	4462	2398			Mo, Mi, Fr 8:00–12:00; Di, Do 13:30–18:00
+30	Deine Fasten Reise			4454	2853		deine.fasten.reise
+67	Saupsdorfblick			4472	3317
+65	Miniaturpark "Die Kleine Sächsische Schweiz"	Schustergasse 8	Stadt Wehlen	4586	67	035024 70631	kleine-saechsische-schweiz.de
+39	TuS Wehlen			4597	257
+66	Pflanzengarten und Heimatmuseum Stadt Wehlen	Lohmener Straße 18	Stadt Wehlen	4585	313		www.wehlen-online.de/erlebnisangebote/pflanzengarten-museen/pflanzengarten-heimatmuseum/	8:00–18:00
+78	Kunsthandwerk Heidrun Müller	Schanzenweg 2	Stadt Wehlen	4574	316
+57	Einsetzstelle für Kanus und Schlauchboote			4564	337
+67	Dieter-Schink-Aussicht			4582	365
+67	Schwarzberg			4607	457
+57	DKV-Zeltplatz			4584	504
+67	Wehlsteinaussicht			4637	698
+67	Basteiaussicht			4617	720
+67	Ferdinandaussicht			4628	728
+67	Basteibrücke			4618	731
+79	Felsenbühne Rathen			4635	735
+67	Kanapee			4611	749
+67	Felsenburg			4618	752
+67	Tiedgeaussicht			4608	755
+36				4569	781			Immer offen
+44				4569	782
+65	Eisenbahnwelten	Elbweg 10	Kurort Rathen	4556	787	035021 59428	www.eisenbahnwelten-rathen.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00
+0	Arztpraxis Dres. Wegner	Elbweg 13		4559	788	03502168424
+57	Bootsverleih			4640	793
+80	Freiluftkino			4580	815
+67	Kleine Bastei			4563	840
+67	Gamrig			4582	971
+67	Brandaussicht			4558	1264
+67	Aussicht Hafersäcke			4566	1296
+67	Liliensteinblick			4564	1337
+44				4557	1382
+66	Historischer Landwirtschaftlicher Lehrpfad			4557	1638			Immer offen
+40	Freibad Goßdorf e.V.			4559	1652
+1	Praxisgemeinschaft Angelika Tänzer und Kerstin Keidel	Hertigswalde 26	Sebnitz	4640	2781
+67	Alter Rosengartenblick			4649	3018
+67	Pavillonaussicht			4659	724
+67	Napoleonschanze			4735	1209
+56	Reiterhof Katja Rößler	Hohnsteiner Straße 8	Sebnitz	4678	2420	03597157815	www.reiterhof-roessler.de
+24	Karla Weber Physiotherapie			4700	2483		www.physiotherapie-karlaweber.de
+66	Deutsche Kunstblume Sebnitz	Neustädter Weg 10	Sebnitz	4707	2697		www.deutsche-kunstblume-sebnitz.de	Di–So 10:00–17:00; Feiertag 10:00–17:00
+72	Stadtbibliothek Sebnitz	Schandauer Straße 8b	Sebnitz	4714	2702	035971 57792		Mo–Di 10:00–18:00; Mi zu; Do 10:00–20:00; Fr 10:00–18:00; Sa–So zu
+31	Löwen Thaimassage			4704	2705	0174 7605708		Mo–Fr 8:00–18:00
+24	PHYSIOaktiv			4691	2708			Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–12:00
+79	Theatre Libre	Schillerstraße 3	Sebnitz	4698	2708		www.theatre-libre.de
+26	Ergotherapie Koslowsky			4689	2710
+24	Physiotherapie am Schillerplatz			4689	2710
+29	Ines Brettschneider			4690	2710
+73	Musikschule Sächsische Schweiz e. V. Gesch.-St. Sebnitz	Schillerstraße 3	Sebnitz	4698	2712		www.musikschule-saechsische-schweiz.de
+66	Kunstblumen- und Heimatmuseum	Hertigswalder Straße 12 - 14	Sebnitz	4698	2720		http://www.staedtische-sammlungen-sebnitz.de	Mi–Sa 10:00–16:00
+48	Jahnturnhalle	Turnerstraße 1	Sebnitz	4738	2721
+31	Thai Massage			4706	2722			Mo–Fr 9:00–11:00, 14:00–18:00; Sa 9:00–12:00
+0	Christian Schleucher			4732	2730
+1	Zahnarzt Hommel			4736	2733	035971 52127	www.zahnarzt-sebnitz.de
+1	Zahnarzt Pflug			4735	2733	035971 52127	www.zahnarzt-sebnitz.de
+44				4704	2742
+4	Ildiko Hollós - Kinderärztin	Rosenstraße 16	Sebnitz	4725	2744
+1	Zahnarztpraxis Uhlmann	Hertigswalde 16	Sebnitz	4652	2749		www.zahnarztpraxis-uhlmann.de
+66	Modellbahngalerie	Lange Straße 60	Sebnitz	4733	2794	035971 90327	www.tillig.com
+44				4685	2809
+67	Buchberg			4683	2840
+83	Kleingärtnerverein "Forellenschenke"			4748	2911
+54	Minigolf			4729	2942			Sa–So 10:00–18:00
+67	Spitzbergsicht			4667	2980
+40	Erlebnisbad Rathewalde	Schulweg 4	Hohnstein	4841	732	035975 80994	www.hohnstein.de/de/Tourismus/aktiv-Erleben/Schwimmen
+46				4841	739
+0,10	Praxis Rathewalde Matthias Großer	Zum Amselgrund 39	Hohnstein	4829	760	035975 81207	http://www.praxis-rathewalde.de	Mo, Fr 8:00–12:00; Di 13:00–18:00; Mi 8:00–11:00; Do 8:00–12:00, 16:00–19:00; Sa, So, Feiertag zu
+67	Hocksteinaussicht			4801	1019
+79	Freilichtbühne im Burggarten			4796	1076
+44				4796	1080
+67	Turmaussicht			4793	1082
+67	Turmhaus			4793	1082
+49	Kletterwand			4794	1083
+67	Bärengarten			4794	1095
+67	Ritterfelsen			4776	1098
+0	Facharztpraxis Junghannß	Rathausstraße 3	Hohnstein	4802	1116	035975 842238
+1	Zahnarztpraxis Trobisch	Rathausstraße 3	Hohnstein	4802	1116	035975 81319		Mo, Mi 8:00–12:00, 15:00–18:00; Di 15:00–18:00; Do, Fr 8:00–12:00; Sa, So, Feiertag zu
+44				4789	1136
+79	Max-Jacob-Theater			4786	1149		www.max-jacob-theater.de
+40	Stadtbad Hohnstein			4782	1189
+83	Kleingärtnerverein "Schrebergärten Hasenberg"			4796	2599		http://hasenberg-sebnitz.npage.de
+45				4843	2600
+39	Sporthalle "Am Knöchel"			4756	2625
+33	Sebnitzer Sport- und Freizeitzentrum			4845	2627
+23	Ärztehaus	Götzingerstraße 8	Sebnitz	4755	2645
+10	Praxis Dipl.-Med. Peter Seidel	Götzingerstraße 1	Sebnitz	4764	2649		www.med-seidel.de
+44				4779	2652
+22	Asklepios Klinik Sebnitz	Doktor-Steudner-Straße 75b	Sebnitz	4829	2669
+83	Kleingärtnerverein „Am Neidberg“			4776	2707
+66	Zündfunke	Bahnhofstraße 17	Sebnitz	4760	2720		http://www.oldtimertouren-sebnitz.de	Di–So 10:00–17:00
+1	Petra Meintzschel			4768	2739			Mo, Mi, Do 8:00–12:00, 14:00–18:00
+1	Margitta Diener			4767	2740			Mo–Fr 8:00–12:00, 14:00–17:00
+40	Kräutervitalbad Sebnitz	Hammerstraße 1	Sebnitz	4753	2793	035971 52533	www.kraeutervitalbad.de	Sa, So 10:00–20:00; Di–Fr 12:00–20:00; Mo zu
+1	Dipl.-Stom. U. Fasold Zahnarzt			4759	2800	035971 52185		Mo, Di 9:00–12:00, 15:00–18:00, Mi 8:00–12:00, Do 14:00–18:00
+0	Steffen Wenke			4760	2801	035971 52189		Mo, Mi, Fr 8:00–12:00; Di 8:00–11:00, 14:00–18:00, Do 14:00–18:00
+65	Urzeitpark Sebnitz	Forstweg 14	Sebnitz	4766	2904	035935 20818	www.urzeitpark.com	Mai–Okt: 10:00–17:00
+65	Bastei Erlebnis Steinreich	An der Tankstelle 2	Hohnstein	4871	536		www.bastei-erlebnis-steinreich.de
+67	Hohburkersdorfer Rundblick			4933	744
+44				4904	2023
+56	Western Village			4859	2538		www.western-village-sebnitz.de
+67	Konstanzes Weitblick			4957	1963
+67	Prinz-Georg-Turm (Ungerturm)			4971	2295

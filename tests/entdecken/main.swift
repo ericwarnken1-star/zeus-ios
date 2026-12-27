@@ -29,7 +29,7 @@ func nr(_ t: String) -> Int { c.arten.firstIndex { $0.titel == t }! }
         }
     }
     for (la, lo) in [(48.137, 11.575), (48.499, 11.499)] {
-        for km in [2.0, 25] {
+        for km in [5.0, 50] {
             let f = cos(la * .pi / 180), want = all.filter { hypot($0.0 - la, ($0.1 - lo) * f) * 111.2 <= km }.count
             let t = Date(), got = Discover.near(la, lo, km)
             same(got.count, want, "\(km) km um \(la): \(got.count) Orte in \(Int(Date().timeIntervalSince(t) * 1000)) ms")

@@ -1,0 +1,737 @@
+39	Sportplatz Marzahna			7	2718
+66	Neue Energien Forum Feldheim	Lindenstraße 11	Treuenbrietzen	128	3199		nef-feldheim.info
+52				120	4263
+39	Spielplatz			64	4360
+36				125	4374
+38,41	Malterhausener Sport Verein 1953 e.V.	Malterhausen Siedlung 25a	Niedergörsdorf	127	4376		http://malterhausener-sv.de
+38,86	Sportlertreff			144	4854		www.blauweiss-altes-lager.de
+86	Kinder- und Jugendtreff Jump			98	4914	033741 803001	www.gemeinde-niedergoersdorf.de/gemeinde-leben/jugendeinrichtungen/	Di, Mi, Do 14:00–18:00
+78	Kulturzentrum DAS HAUS	Kastanienallee 21	Niedergörsdorf	78	4933	033741 71304	www.dashaus-alteslager.de
+66	Burg Rabenstein			344	792			Sa, So 11:00–16:00
+64	Fläming-Falknerei Burg Rabenstein	Zur Burg 46	Rabenstein/Fläming	343	826		http://flaemingfalknerei.de
+40	Flämingbad			332	3127
+40	Freibad			333	3128
+60	Schießplatz Schützenverein Felgentreu			341	4746
+46				408	782
+64	Mufflongehege			529	1206
+72	Flämingbibliothek			540	1226			Fr–Di 11:00–14:00, 16:00–18:00
+66	Landmaschinenmuseum			541	1226			Wenn Gasthof geöffnet ist
+60	Schützengilde zu Niemegk 1710 e.V.			570	1781		http://raedigke.de/verein/start.htm
+44				563	4031
+86	Kulturhaus			734	1890		www.kulturhaus-niemegk.de
+40	Paul-Temming-Badeanstalt Niemegk	Straße der Jugend 7a	Niemegk	701	1925
+45				714	2012
+39	Waldstadion			721	2018
+39	Sporthalle Pechüle	In der Gasse 10	Treuenbrietzen	747	4479
+38,42	Treuenbrietzener Tennisclub Blau-Weiß 91 e.V.	Steinmühlenstraße 143	Treuenbrietzen	846	3651		www.tennis-treuenbrietzen.de
+22	Johanniter Krankenhaus Treuenbrietzen	Johanniterstraße 20/28		818	3767	033748 82368
+56	Naturhof Frey	Pechüler Dorfstraße 46	Treuenbrietzen	760	4525	033748 13235	naturhoffrey.jimdoweb.com
+67	Keilberg-Aussicht			833	4852
+0	Dipl.-Troph. Grit Hoyer	Bahnhofstraße 5	Treuenbrietzen	925	3581	033748 15288		Mo–Fr 8:00–12:00; Mo 15:00–18:00; Do 14:00–16:00; Feiertag zu
+23	Dr. med Jörg Höckert	Gertraudstraße 1	Treuenbrietzen	941	3629	033748 15391		Mo–Di 8:30–12:00, 14:00–17:00; Mi 8:30–12:00; Do 14:00–18:00; Fr 8:30–12:00
+0,10	Dr. (Rus) Elina Feist	Leipziger Straße 12	Treuenbrietzen	937	3644	033748 23830
+25	Sergei Feist	Leipziger Straße 12	Treuenbrietzen	937	3645	033748 23830
+45				946	3676
+44				950	3677
+24				936	3687	033748 15291
+40	Freibad Treuenbrietzen	Parkstraße 1	Treuenbrietzen	933	3691
+46				931	3695
+41	Parkstadion	Jüterboger Straße 31a	Treuenbrietzen	930	3710
+1	Zahnarztpraxis Ralph Rottstock	Bäckerstraße 14/15	Treuenbrietzen	949	3715			Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+53	Kegelbahn KSV Treuenbrietzen			930	3717		http://www.ksv-treuenbrietzen.de
+44				1025	548
+86	Arthok	Werderstraße 8d	Planetal	989	1705		www.arthok-dahnsdorf.de
+80	Kammerspiele	Leipziger Straße 214	Treuenbrietzen	954	3661		www.kammerspiele-treuenbrietzen.de
+1	Peisker, Thomas			956	3664	033748 70777		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+50				951	3674
+66	Heimatmuseum	Großstraße 1a	Treuenbrietzen	962	3678	033748 70506	www.heimatverein-treuenbrietzen.de
+24	Praxis für Physiotherapie Beatrix Teltsch			966	3690	03374870136		Mo–Fr nach Vereinbarung; Sa, So, Feiertag zu
+30	Ines Sieberhein Heilpraktikerin			966	3703	0173 9039734	hp-praxis-sieberhein.de	Nach Vereinbarung
+0,10	Dipl.-Med. Ch.Torges	Großstraße 18	Treuenbrietzen	974	3707	033748 10156		Mo 8:30–11:30, 15:00–17:00; Di, Do 8:30–11:30, 15:00–18:00; Mi 8:30–11:30; Feiertag zu
+27	Praxis für Logopädie Meißner			975	3708
+86	Bürgerhaus „Alte Feuerwehr“	Breite Straße 71	Treuenbrietzen	953	3717		www.treuenbrietzen.de/verzeichnis/visitenkarte.php?mandat=193849
+1	Päpke	Großstraße 69	Treuenbrietzen	978	3729			Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 8:00–13:00; Do 8:00–15:00; Fr 8:00–12:00
+1	Peisker			990	3736			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di 13:00–16:00
+3	Dr. med. D. Roßner			989	3736			Mo–Fr 8:00–12:00, Di, Do 14:00–18:00
+33	Großsport 39			990	3737			Mo–Fr 9:00–12:00, 16:00–22:00; Sa 9:00–22:00; So 16:00–19:00
+24	Schritt-für-Schritt Physiotherapie Treuenbrietzen	Großstraße 61-63	Treuenbrietzen	982	3743		www.schrittfuerschritt-physiotherapie.de
+45				990	3776
+39	Stadthalle Treuenbrietzen	Burgwallstraße 1a	Treuenbrietzen	991	3789		www.treuenbrietzen.de/verzeichnis/visitenkarte.php?mandat=193847
+28	Freiraumzeit - Zentrum für lebendige Weisheit	Gruboer Straße 17	Bad Belzig	1115	360	033841 456567	www.mariohirt.de
+41	Waldstadion	Berliner Chaussee 17	Treuenbrietzen	1098	3840		tsv-treuenbrietzen.de
+39	Sonderlandeplatz Locktow			1166	2097		http://www.flugsport-locktow.de
+31	Wellnessmassagen in Bad Belzig	Flämingweg 1	Bad Belzig	1342	914		beruehrung-tut-gut.de	Mo–Fr 10:00–18:00; Sa, So 10:00–12:00
+67	Hagelberg			1386	171
+66	Heimatmuseum in der Burg Eisenhardt	Wittenberger Straße 14	Bad Belzig	1372	845		www.burgeisenhardt.de/sehen-entdecken/museum_bibliothek.php	Mi–Fr 13:00–17:00; Sa–So 11:00–16:00
+6	Augenärztin Sylke Westfahl	Niemöllerstraße 5	Bad Belzig	1429	856			Di, Do, Fr 8:00–12:00, Mi 8:00–13:00, Mo 14:00–19:00, Di 15:00–17:00, Do 14:00–17:00
+86	Sandberger Kreativstudio	Sandberger Straße 7	Bad Belzig	1394	880		sandberger.studio
+80	Hofgarten	Puschkinstraße 1	Bad Belzig	1430	882		www.hofgarten-belzig.de
+23	Jens Reimann	Straße der Einheit 28	Bad Belzig	1412	884	033841 42512		Mo 9:00–11:00, 15:00–17:00 offen sprechstunde ohne terminal, Stand März 2024; Feiertag
+4	Kinderarzt Dr. Burkhart Kroll	Straße der Einheit 28	Bad Belzig	1412	886	033841 42187	www.kinderpraxis-kroll.de
+16,28	Tagesklinik für Psychiatrie und Psychotherapie			1384	897
+66	Roger-Loewig-Museum	Flämingweg 6	Bad Belzig	1362	901	033841636860	http://www.roger-loewig.de/museum
+1	Zahnärztin Dr. Jacqueline Herberger	Karl-Marx-Straße 10a	Bad Belzig	1378	966	033841 380360		Mo 7:30–15:00; Di 11:00–18:00; Mi, Fr 7:30–13:00; Do 11:30–19:00; nach Vereinbarung
+72	Kreiskrankenhaus Belzig, Fach- und Patientenbibliothek	Niemegker Straße 45	Bad Belzig	1402	979	033841 930245		Mo–So zu
+22	Klinik Ernst von Bergmann Bad Belzig			1406	991	033841 93 0	www.klinikevb-badbelzig.de	Immer offen
+45				1498	793
+39	Heinrich-Rau-Stadion			1490	814
+72	Stadtbibliothek	Weitzgrunder Straße 4	Bad Belzig	1456	913	033841 42461		Mo 13:00–16:00; Di 10:00–13:00, 14:00–18:00; Do 10:00–12:00, 13:00–16:00
+40	Freizeit- und Erlebnisbad Bad Belzig	Weitzgrunder Straße 8	Bad Belzig	1463	914	03381 31011
+52	Relaxare	Martin-Luther-Straße 12	Bad Belzig	1465	922		www.relaxare.de
+46				1459	924
+40,37	SteinTherme Bad Belzig	Am Kurpark 15	Bad Belzig	1501	965	033841 38800	www.steintherme.de	Mo–So 10:00–22:00; Fr, Sa 10:00–23:00; 24. Dez zu; 25.–26. Dez 10:00–22:00; 31. Dez 10:00–18:00; 1. Jan 11:00–22:00
+22	REHA-Klinik "Hoher Fläming"	Hermann-Lielje-Straße 3	Bad Belzig	1651	867	033841 54 0	oberlin-rehaklinik.de
+56	Reitstall Peters	Im Winkel 16/22	Brück	1707	1778	033841 33874	reitstall-peters.de
+56	Islandpferde vom Líf	Kemnitzer Weg 30	Beelitz	1735	4795		www.islandpferde-lif.de
+67	Teichblick			1794	1171
+44				1782	4732
+56	Pferdehof Cassiopeia	Wittbrietzener Dorfstraße 20	Beelitz	1777	4742		www.hof-cassiopeia.de
+0	Dipl.-Med. Ramona Wendland	Neubauernstraße 25	Beelitz	1800	4771	033204 42630		Do 8:30–12:00; Feiertag zu
+40	Freibad Fredersdorf	Schulstraße 3	Bad Belzig	1893	1390		http://www.freibad-fredersdorf.de
+46				1891	1393
+86	AWO Mehrgenerationenhaus „Alte Korbmacherei“	Friedrich-Ludwig-Jahn-Straße	Brück	1861	2551	033844 447	awo-potsdam.de/de/standort/awo-mehrgenerationenhaus-alte-korbmacherei/	Mo–Fr 10:00–17:00
+40	Naturbad Brück			1907	2572	033844 75303	www.naturbad-brueck.de
+33	fit+ Brück	Heinrich-Heine-Straße 1	Brück	1865	2589		brueck.fitplus-club.de	Mo–So 6:00–0:00
+72	Bibliothek Brück	Ernst-Thälmann-Straße	Brück	1948	2625	033844 328	www.amt-brueck.de/verzeichnis/visitenkarte/93324/bibliothek-brueck	Mo zu; Di 9:00–12:00, 14:00–18:00; Mi zu; Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00
+1	Susann Grandt			1947	2625	033844 379	zahnaerztin-susanngrandt.de	Mo, Do 7:00–12:00, 13:00–18:00; Di 7:00–15:00; Mi 7:00–12:00
+1	Katrin Schulze			1948	2626	033844 281	www.zahnaerztin-susanngrandt.de	Mo 7:30–11:00, 13:00–15:00; Di, Do 7:30–11:00, 13:00–18:00; Mi, Fr 7:30–11:00
+23	Nicole Lips			1950	2626	033844 220	arzt-brueck.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi–Fr 8:00–12:00
+46				1962	1055
+66	Altes Haus	Chausseestraße 44	Bad Belzig	1991	1073		http://www.altes-haus-ev.de
+86	Die Frieda	Straße des Friedens 85	Brück	1964	2656		die-frieda.org
+46,45	Sportplatz Elsholz			2011	4602
+45				2117	2955
+46				2115	2957
+66	Das 5 Min Museum			2104	3992
+56	Reitschule Vier-Eichenhof	Dorfstraße 3	Beelitz	2103	4039	033204 35616	beelitz.de/tourismus/reiten-in-beelitz/
+56	Zucht- und Ausbildungsstall Rosencarree	Dorfstraße 2	Beelitz	2118	4093	033204 41910	www.rosencarree.de
+46				2188	964
+40	Naturbad Dippmannsdorf			2189	966
+46				2181	989
+67	Vogel Beobachtungsturm "Großtrappe"			2172	1969		http://schattenblick.net/infopool/unterhlt/reisen/t-tip927.html
+46				2290	2128
+66	Hans-Grade-Museum	Am Flugplatz 1	Borkheide	2310	3502	033845 41946	www.grade-museum.de	Nov–Feb zu; Sa, So, Feiertag 14:00–17:00
+38,41	Borkheider SV 90			2251	3532
+86	Jugendraum Borkheide	Friedrich-Engels-Straße 20		2279	3561	0160 92188028		Mo, Mi, Sa–So zu; Di, Do–Fr 16:00–20:00
+33	Fitomat	Friedrich-Engels-Straße 24		2274	3564			Immer offen
+46				2257	3593
+40	Waldbad Borkheide			2255	3596		www.waldbad-borkheide.de
+34,33	manari.Studio Yoga & Pilates			2319	4749		manari.studio
+1	Zahnarztpraxis Mietz	Poststraße 26	Beelitz	2323	4759	033204 33176	www.beelitz-zahnarzt-mietz.de	Mo 8:00–13:00; Di, Mi 12:00–19:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00; Feiertag, Sa, So zu
+66	Museum „Alte Posthalterei“	Poststraße 16	Beelitz	2322	4776	033204 39154	beelitz.de/tourismus/museen-2/	Mi, Fr 11:00–17:00; nach Vereinbarung
+66	Beelitzer Spargelmuseum	Mauerstraße 12	Beelitz	2317	4779	033204 39154	beelitz.de/spargelmuseum/	Apr–Okt: Mi–So 11:00–17:00; nach Vereinbarung
+0	Arztpraxis Drs. Anja und Christian Hartung	Ragösener Straße 45	Bad Belzig	2431	816	033846 40058	arztpraxis-hartung.de
+1	Dipl. stom. Sabine Ruß	Ragösener Straße 46	Bad Belzig	2429	820	033846 40282
+45				2434	4531
+27	Antje von Witzleben	Thälmannstraße 4	Beelitz	2415	4573	033204 630095
+44				2401	4644
+40	Freibad Wasserturmpark	Brücker Straße 40	Beelitz	2394	4657		beelitz.de/der-beelitzer-wasserturmpark-mit-freibad/	Mai–Sep Mo–So 9:00–20:00
+44				2407	4659
+50				2402	4663
+36				2433	4671
+1	Zahnarztpraxis Johann Pahl	Virchowstraße 44d	Beelitz	2389	4703	033204 42416	www.zahnarzt-beelitz.de	Mo, Mi 9:00–19:00; Di, Do 8:00–18:00; Fr 8:00–13:30; Sa, So, Feiertag zu
+50				2382	4732
+80	Neues Lichtspielhaus Beelitz	Clara-Zetkin-Straße 194	Beelitz	2361	4738		beelitz.de/neues-lichtspielhaus/
+1	Dr. Hanno Manthey			2361	4740			Mo 8:00–16:00; Di, Mi 13:00–19:00; Do 8:00–14:00
+1	Zahnarztpraxis Thilo & Monika Pasch			2360	4741	033204 33629	www.zahnarztpraxis-pasch.de	Mo, Di 11:00–18:00; Mi, Do 8:00–12:00; Fr 13:00–18:00; Sa, So, Feiertag zu
+79	Tiedemannsaal	Clara-Zetkin-Straße 16	Beelitz	2363	4753	033204 39153
+1	Kleinvogel – Zahnmedizin in Beelitz	Clara-Zetkin-Straße 16	Beelitz	2362	4757	033204 33916	kleinvogel.de	Mo–Do 8:00–12:00, 13:00–17:00; Fr 7:30–13:30; Sa, So, Feiertag zu
+44				2356	4761
+45				2355	4763
+0		Berliner Straße 55	Beelitz	2404	4793			Mo, Di, Do 8:00–13:00, 14:00–17:00; Mi, Fr, Sa, So, Feiertag zu
+5	Praxis für Dermatologie			2359	4851	0331 24166071		Mo, Mi 8:00–12:00
+3	Dr. med. Bärbel Heimrich (Frauenärztin)	Trebbiner Straße 22	Beelitz	2355	4855	033204 34688		Mo 8:00–13:00; Di, Do 8:00–11:00, 15:00–18:00; Mi, Fr 7:15–11:00; Feiertag zu
+6	Dr. med. Jörg Leu (Augenarzt)	Trebbiner Straße 22	Beelitz	2355	4855	033204 34 687		Mo–Do 8:00–12:00; Mo, Di 13:30–16:00; Do 13:00–18:00; Fr 8:00–13:00; Feiertag zu
+0	Hausarzt Wendland	Trebbiner Straße 22	Beelitz	2355	4855	033204 630130		Mo–Mi, Fr 8:30–12:30; Di 14:30–18:30; Feiertag zu
+7	Dr. med. Sabine Schildhauer (HNO-Praxis)	Trebbiner Straße 22	Beelitz	2354	4855	033204 35665		Mo–Do 8:00–12:00; Di 16:00–18:00; Do 15:00–17:00; Fr 9:00–11:00; Feiertag zu
+26	Ergotherapiepraxis Iris Sackewitz	Trebbiner Straße 22	Beelitz	2356	4855	033204 60 358
+4	Dipl. med. Dagmar Trebuth (Kinder- und Jugendmedizin)	Trebbiner Straße 22	Beelitz	2354	4855	033204 34 705		Mo 8:00–11:30, 14:00–16:00; Di 15:00–18:00; Mi 8:00–11:30; Do 8:00–11:30, 15:00–17:00; Fr 8:30–11:30
+10	MU Dr. Jarmila Pasch (Internistin)	Trebbiner Straße 22	Beelitz	2354	4855	033204 42630		Mo–Mi, Fr 8:00–12:00; Mo 17:00–20:00; Do 8:00–13:00; Feiertag zu
+67	Aussichtsturm "Schöne Aussicht"			2548	210
+46				2455	1993
+72	Bibliothek Borkwalde	Astrid-Lindgren-Platz 9	Borkwalde	2545	3362	033845 918045	borkwalde.de/bibliothek-borkwalde/	Mo–Mi, Fr–So zu; Do 15:00–17:00
+86	Begegnungszentrum Borkwalde	Astrid-Lindgren-Platz 9	Borkwalde	2544	3364		www.amt-brueck.de/verzeichnis/visitenkarte/249247/begegnungszentrum-borkwalde-bzb
+44				2527	3374
+45				2527	3375
+0	Dipl. med. Sabine Schröder	Selma-Lagerlöf-Ring 51b	Borkwalde	2510	3423		http://www.aerztin-borkwalde.de/index.php	Mo 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00; Do 15:00–18:00
+12	Dipl. med. Kathrin Lohse	Straße nach Fichtenwalde 16 C	Beelitz	2547	4300	033204 21441		Mo 12:00–16:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+0	MVZ Beelitz	Straße nach Fichtenwalde 16 C (Haus 103)		2546	4319	033204 22929		Mo, Di, Do 8:30–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+46				2495	4428
+46				2457	4650
+38	SG Blau Weiß Beelitz 1912/90 e.V.			2465	4656		www.sg-beelitz.de
+38,42	TVG „Sally Bein“ Beelitz e. V.			2470	4675		www.tennisinbeelitz.de
+63	Modellflugplatz Damelang	L 85	Planebruch	2550	1865		www.brandenburger-mfv.de
+78	Jugendclub			2561	3272
+65	Barfußpark Beelitz-Heilstätten			2636	4165		derbarfusspark.de	Apr–Sep: Mo–Fr 10:00–18:00; Apr–Sep: Sa, So 10:00–19:00
+40	Wassertreten			2623	4168
+67	Aussichtsturm	Straße nach Fichtenwalde 13	Beelitz	2637	4178
+29	Podologikum Heilstätten	Straße am Bahnhof 4	Beelitz-Heilstätten	2616	4264	033204 773947	podologikum-heilstaetten.de	Mo, Di, Do 8:00–17:30; Mi 8:00–13:00; Fr–So zu
+28,30	Psychotherapeutische Heilpraktikerin	Straße nach Fichtenwalde 7	Beelitz-Heilstätten	2596	4269	0177 7004244	emdr-spirale.de
+66	Nebula	Straße nach Fichtenwalde 1	Beelitz-Heilstätten	2585	4283		intonebula.com	Fr–So 10:00–20:00
+22	Neurologisches Fachkrankenhaus für Bewegungsstörungen / Parkinson			2554	4294
+33	Beelvital	Dr.-Herrmann-Straße 4d	Beelitz-Heilstätten	2658	4246	033204 298026	http://www.beelvitalfit.de	Mo–Fr 8:00–20:00; Sa 9:00–14:00; So zu
+30	Herzwerk	Dr.-Herrmann-Straße 4d	Beelitz-Heilstätten	2658	4247		www.herzwerk-healing.de
+22	Neurologische Rehabilitationsklinik Beelitz-Heilstätten	Paracelsusring	Beelitz	2672	4247
+24	Beelvita	Dr.-Herrmann-Straße 4d	Beelitz-Heilstätten	2658	4248		beelvita.de
+22	Recura Kliniken SE	Paracelsusring 8	Beelitz	2663	4265
+40	Freibad Golzow			2757	1016
+46				2756	1020
+64	Krokodilstation Golzow	Brandenburger Straße 82e	Golzow	2825	1028		www.krokodilstation-golzow.de	Di–So 13:00–18:00 nur nach Voranmeldung per E–Mail oder Telefon
+0	Fachärzte f. Allgemeinmedizin Dr. med. Irmela Minuth, Kathrin Meiburg			2802	1064
+67	Beobachtungsturm Rauhe Berg			2797	2780
+30	Klang - Emotion	Lindenweg 4	Beelitz	2816	3769	033206 60314	http://www.klang-emotion.de
+32	Hebamme Josefin	Eichenstraße 9	Beelitz	2783	3783	0170 9483840	www.hebamme-josefin.de	Immer offen
+0	Buhr	Am Markt 2 b	Beelitz	2804	3832
+1		Am Markt	Beelitz	2802	3832	033206219688
+24	Physiotherapie Schultz	Klaistower Straße 2	Beelitz	2843	3856	033206 4838	physio-schultz.de
+25	Dipl.-Med. Hartmut Stottmeier	Berliner Allee 84	Beelitz	2780	3914	033206 4762		Nach Vereinbarung
+30	Naturheilpraxis	August-Bebel-Straße 47	Beelitz	2763	4008	033206 58360	http://www.naturheilpraxis-johannink.de
+45				2949	2450
+41	SG FC Blau Weiss Rädel e.V.			2931	2507
+67	Aussichtspunkt "Zitztel"			2887	2786
+56	Reitschule Klaistow	Dorfaue 5	Beelitz	2887	3527	033206 20455	beelitz.de/tourismus/reiten-in-beelitz/
+30	Naturheilpraxis	Uhlandstraße 23	Beelitz	2869	3845	033206 209550	heilpraxis-hille.de
+60	Schützengilde Fichtenwalde			2924	3849	01771 703828	http://www.schuetzengilde-fichtenwalde.de
+1	Dr. med. Christian Ziegener			2876	4865
+0	Dr. med. Anneke Vad			2888	4901			Mo, Mi, Do, Fr 8:00–16:00
+44				2879	4927
+1	K. Gerbrand			2870	4933
+50,51,45	Skatepark Seddiner See Neuseddin	Hans-Beimler-Straße 53	Seddiner See	2877	4947
+66	Historische Backöfen	Emstaler Hauptstraße 29	Kloster Lehnin	3017	2790		backofen-emstal.de	Ostern -2 Tage -31. Okt: So 14:00–16:00
+56	Reit- und Fahranlage Emstal	Hohes Steinfeld 2	Kloster Lehnin	3033	2930
+67	Aussichtsplattform Wildgehege			3004	3568
+49	CLIMB UP! - Kletterwald Klaistow	Glindower Straße 28	Beelitz	3015	3584	0152 56788991	www.climbup.de/kletterpark-klaistow/	März–Nov 10:00–19:00 Ende März bis Anfang November, nahezu täglich
+64	Gehege Ziegen			2975	3588
+67	Aussichtspunkt und Kinderrutsche			2952	3590
+30	Heilpraktikerin Heinecke	Hohlweg 26	Kloster Lehnin	3116	2298	03382 741131		Mo, Do, Fr 8:00–16:00; Di 14:00–21:00; Mi, Sa, So, Feiertag zu
+56	Pferdehof Kemnitzer Heide			3117	4056		www.reitstall-ferch.de
+66	Museum der Havelländischen Malerkolonie	Beelitzer Straße 1	Schwielowsee	3113	4297	03320921025	havellaendische-malerkolonie.de	Mai–Okt: Do–So 12:00–16:00; Nov–Apr: Sa–So 12:00–16:00
+36				3136	4312
+79	Fercher Obstkistenbühne	Dorfstraße 3a	Schwielowsee	3125	4317	033209 71440	www.fercherobstkistenbuehne.de
+57	Kapitänsclub Ferch	Dorfstraße	Schwielowsee	3141	4389
+68	Strandbad Ferch			3140	4411		www.strandferch.de	10:00–20:00
+67	Aussichtsturm Wietkiekenberg			3075	4501			Immer offen
+33	vital.in	Am Bahnhof 2	Kloster Lehnin	3205	2347	03382 7040288	www.vitalpunktin.de	Mo–Fr 10:00–20:00; Sa 10:00–14:00; So, Feiertag zu
+30	Praxis Balance	Friedensstraße 26	Kloster Lehnin	3175	2426
+30	Naturheilpraxis Eichel	Friedensstraße 7	Kloster Lehnin	3174	2429	03382 701162	www.naturheilpraxis-eichel.de
+3	Frauenarztpraxis im Kloster Busch	Klosterkirchplatz 11	Kloster Lehnin	3213	2434	03382 346	frauenarztpraxis-im-kloster.de	Mo–Do 8:30–12:30
+1	Zahnarztpraxis am Kloster	Bahnhofstraße 2	Kloster Lehnin	3190	2439	03382 438	www.zahnarztpraxis-am-kloster.de	Mo, Mi 8:00–18:00; Di, Do 9:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+19	Ambulantes OP-Zentrum Kloster Lehnin	Klosterkirchplatz 9	Kloster Lehnin	3219	2442	03382 70 43 83	http://www.opzentrum-lehnin.de	Mo, Do, Fr 9:00–12:00, Mo, Di, Do 15:00–18:00
+66	Amtshaus	Klosterkirchplatz 4	Kloster Lehnin	3214	2443		http://www.museum-kloster-lehnin.de	10:00–17:00; So 13:00–17:00
+22	Evangelische Kliniken Luise-Henrietten-Stift Lehnin	Klosterkirchplatz 8a	Kloster Lehnin	3224	2447	03382 786138	www.diakonissenhaus.de/menu/krankenhaeuser/kliniken-lehnin/
+52				3181	2448
+28	Psychotherapie Ziegs			3191	2450	03392 9990252	http://www.psychotherapie-lehnin.de
+1		Kurfürstenstraße 39	Kloster Lehnin	3202	2457
+24	Physiotherapie Lange	Emstaler Landstraße 39	Kloster Lehnin	3188	2462	03382 741808	http://www.lange-physiologisch.de	Mo–Do 8:00–20:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+27	Praxis für Logoopädie Montag	Emstaler Landstraße 39	Kloster Lehnin	3187	2462	03382 999145	logopaedie-lehnin.de
+45				3156	2463
+36				3202	2470
+41	SV Kloster Lehnin			3218	2603		www.svklosterlehnin.de
+40,68	Badestelle Lehnin			3247	2940
+40,68	FKK-Badestelle Kolpinsee			3248	2991
+39	SV Ferch	Glindower Weg 41	Schwielowsee	3184	4256
+41	Sportplatz am Schwielowsee			3194	4262
+44				3218	4295
+52				3220	4296
+46				3308	2451
+79	Seebühne			3279	2457
+40,68	Badestelle Göhlsdorf			3299	2926
+39	MSC Schwielowsee	Flottstelle 31	Schwielowsee	3292	4768	0163 1761760	http://www.mbtrautmann.de
+66	Rochow-Museum	Reckahner Dorfstraße 27	Kloster Lehnin	3370	401	033835 606 72	reckahner-museen.byseum.de/de/rochow-museum
+66	Schulmuseum			3363	441	033835 606 72	reckahner-museen.byseum.de/de/schulmuseum
+87	Dorf- und Heimatverein Grebs	Dorfanger 12	Kloster Lehnin	3377	1606	03382 741572	http://www.grebserdreiseitenhof.de	Sa 14:00–16:00; Mo–Fr, So, Feiertag zu
+38	Grebser Turn- und Sportverein	Netzener Straße 20	Kloster Lehnin	3390	1645	03382 705964	grebser-tsv.de
+79	Kulturstall Netzen	Netzener Dorfstraße 9A	Kloster Lehnin	3438	1827		theater-weites-feld.de
+44				3433	1847
+46,61,41	Sportgemeinschaft Rot-Weiss Netzen e.V.			3445	1876		rot-weiss-netzen.com
+66	Spritzenhaus			3376	2257		www.klosterlehnin.de/verzeichnis/visitenkarte.php?mandat=59384
+23	Gemeinschaftspraxis Nahmitz	Dorfstraße 34	Kloster Lehnin	3372	2261		endres-hunder.de
+46				3360	3673
+53	Kegelbahn			3449	4365
+67	Aussichtsplattform Caputher Gemünde			3428	4789
+1	Kanitz	Friedrich-Ebert-Straße 53	Schwielowsee	3434	4865	033209 70689		Mo, Do 9:00–12:00, 15:00–19:00; Di 9:00–14:00; Mi 13:00–19:00; Feiertag zu
+24,31	Praxis für Physiotherapie und Massage			3443	4895			Mo, Di, Do 8:30–19:00; Mi 8:00–13:00; Fr 8:00–12:00
+72	Gemeindebibliothek Prützke	Pernitzer Straße 9	Kloster Lehnin	3490	1277
+68	Badestrand Netzen			3488	2066
+45				3466	4057
+57	Kajakverleih am Glindower See	Zum Inselparadies 9-12	Werder (Havel)	3481	4386	0176 45024338	kajakverleih-glindowsee.de	Mo zu; Di–So 10:00–18:00; Feiertag 10:00–18:00
+46				3479	4387
+79	Freilichtbühne			3476	4389
+68	Summer Lounge	Weg zum Strandbad 1	Schwielowsee	3453	4805	033209 80851	www.seebad-caputh.de	Mo–Fr ab 16:00; Sa, So ab 13:00
+46				3461	4807
+24,25	Capuvita Therapiezentrum Caputh	Weinbergstraße 9	Schwielowsee	3464	4877		www.capuvita.de
+39	Sporthalle Caputh	Schulstraße 1	Schwielowsee	3461	4936
+1	Zahnarztpraxis Hüller			3477	4941	033209 21221	www.zahnaerzte-hueller.de
+0	Dr. Uta Schlichting	Straße der Einheit 39	Schwielowsee	3476	4942
+0	Allgemeinmedizinerin Dr. med. Kalus			3477	4942	033209 2294 4	http://www.allgemeinmedizin-schwielowsee.de	Mo, Fr 8:00–12:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–9:30; Do 8:00–12:00, 15:00–18:00
+0	Hausarztpraxis Teichmann			3463	4944	033209 70269	www.hausarztpraxis-teichmann.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi 8:00–13:00; Do 14:00–19:00; Fr 8:00–12:00
+23	Heydthausen	Straße der Einheit 37	Schwielowsee	3474	4946	033209 70376	arztpraxis-heydthausen.de	Mo 8:30–12:00, 16:00–18:00; Di, Mi, Fr 8:30–12:30; Do 15:00–20:00
+44				3507	4957
+66	Heimathaus	Krughof 28	Schwielowsee	3498	4970			Apr–Okt Sa–So 15:00–18:00
+1	Zahnarztpraxis Mosig			3478	4991			Mo 11:00–18:00; Di, Mi, Fr 8:00–12:00; Do 12:00–19:00
+67	Beobachtungsturm Strengsee			3574	1882
+67	Aussichtspunkt Netzener See			3554	2100
+32	Hebamme Heinicke	Von-Knobelsdorff-Straße 35	Kloster Lehnin	3650	2180		www.hebamme-ailin.de
+66	Stellmachermuseum			3606	2487			Nach Vereinbarung
+79	Waldbühne Damsdorf			3575	2490
+30	Heilpaktikerin Müller	Lehniner Straße 57	Kloster Lehnin	3566	2659	03382 741553
+44				3598	3001
+30	Heilpraktiker Bohnet	Kirchstraße 17	Kloster Lehnin	3615	3011	03382 8369017
+0	Katja Klemm			3609	3032	033207 32604		Mo–Fr 8:00–11:00; Mo, Di, Do 16:00–18:00
+39	Flugplatz Plötzin			3556	3246
+60	Bogenschießplatz des Schützenverein zu Glindow 1924 e. V. "Schützenpark Wilfried Nebert"	Glindower Mühlenstraße 19E	Werder (Havel)	3633	3945		www.sv-glindow.de
+24	Naturium	Ziemensstraße 103	Werder (Havel)	3581	4086			Mo–Fr 7:00–20:00; Feiertag, Sa, So zu
+48,34	Yogaschule Werder	Luise-Jahn-Straße 6a	Werder (Havel)	3642	4119	03327 567450	yogaschule-werder.de
+40	Badestelle am Jahnufer I			3636	4137
+67	Belvedere			3552	4159
+40	Glindower Strandbad			3611	4166		badestellen.brandenburg.de/badestelle/-/details/184
+46				3611	4166
+40	Badestelle am Jahnufer II			3577	4201
+33	Enjoy Fitnessclub	Auf dem Strengfeld 6	Werder (Havel)	3633	4340	03327 669150	www.enjoy-fitnessclub.de	Mo–Fr 7:00–22:00; Sa 10:00–17:00; So 9:00–16:00
+1	Zahnarztpraxis Ulf Mahlke	Berliner Straße 11	Werder (Havel)	3641	4419	03327 668242	www.zahnarzt-werder.de	Mo nur bestellte Prophylaxe; Di 9:00–16:00; Mi 10:30–19:30; Do 12:00–20:00; Fr 8:00–15:00; Sa, So zu
+29	Studio Moments	Berliner Chaussee 30	Werder (Havel)	3585	4508	03327 570755	studio-moments-werder.webador.de	Nach telefonischer Vereinbarung
+54	Minigolf Werder	Am Pappeltor	Schwielowsee	3645	4678		www.minigolf-werder.de	Mo zu; Di–Fr 12:00–18:00; Sa–So 11:00–19:00; Schulferien Mo–So 11:00–19:00; Bei schlechtem Wetter bleibt die Anlage geschlossen.
+39	Turnhalle Meusebach-Schule			3648	4720
+1	Zahnarzt Stephan Haas	Siedlerstraße 7	Schwielowsee	3620	4729			Mo–Fr 8:00–18:00; Sa, So, Feiertag zu
+1	Gemeinschaftspraxis Dr. Mertens	Caputher Chaussee 3	Schwielowsee	3617	4735	03327 550 62	http://www.zahnarzt-geltow.de	Mo–Do 8:00–20:00; Mi 7:00–13:00; Fr 8:00–17:00; Feiertag, Sa, So zu
+0	Dr. Paulenz	Caputher Chaussee 3	Schwielowsee	3618	4735
+75	Tanzschule Fairtanzt			3612	4746
+67	Feuerwachturm			3696	24
+36				3723	138
+31	Wellness-Massage-Therapie Eigene Scholle	Birkenweg 114A	Brandenburg an der Havel	3746	357	0174 3940199	www.wellness-eigene-scholle.de
+67	Vogelbeobachtungsturm Rietzer See			3691	1333
+56	Mühlenberg Reiterhof Trechwitz	Schenkenberger Straße 24	Kloster Lehnin	3703	2194	033837 04666
+67	Weinberg			3694	2265
+63	Modellflugplatz			3719	3257		www.fmc-hans-grade-potsdam.de
+67	Fuchsberg			3668	3855
+60	Schießhalle Schützenverein zu Glindow 1924 e. V.	Plötziner Straße 69	Werder (Havel)	3660	3995
+57	Bootsverleih Kühn			3737	4077		www.fischerhof-kuehn.de
+87	FSV Eintracht Glindow	Dr.-Külz-Straße 54	Werder (Havel)	3682	4117	03327 401 63	http://fsv-eintracht-glindow.de
+66	Heimatmuseum Glindow	Kietz 3	Werder (Havel)	3657	4121	03327 44820	http://www.glindow.net/museen.html
+38,39	Anglerverein Glindow e.V.	Jahnufer 1	Werder (Havel)	3656	4135
+24	Stay Physical	Brandenburger Straße 99	Werder (Havel)	3724	4209			Mo–Do 9:00–18:00
+0,4	Dr. Winnie Berlin	Hamburger Ring 25	Werder (Havel)	3727	4325
+24	Physiotherapie Andreas Pieske	Hamburger Ring 25	Werder (Havel)	3730	4327	03327 741 4015
+37	Sauna in Geltow	Am Wasser 21	Schwielowsee	3678	4556	03327 55279	http://www.nominell.alfahosting.org
+66	Handweberei Geltow			3661	4563		http://www.handweberei-geltow.de
+23	Oberberg Fachklinik	Elisenweg 2	Potsdam	3737	4833	0331879039030	www.oberbergkliniken.de/fachkliniken/potsdam
+38,41	SV Empor Brandenburg e.V.	Am Turnerheim 17A	Brandenburg an der Havel	3768	221	03381 30 66 078	http://www.empor-brandenburg.de
+30,25	Praxis für Chiropraktik Mario Hermann	Göttiner Landstraße 167	Brandenburg an der Havel	3800	443	03381 22 43 88	chiropraktik-brandenburg.de
+44				3816	2928
+54	Tannen Minigolf			3786	3657		werderaner-tannenhof.com/tannen-minigolf/
+64	Tannen Tierpark	Lehniner Chaussee	Werder (Havel)	3786	3657		werderaner-tannenhof.com/tannen-tierpark/
+44				3841	3773
+46				3790	4084
+50				3753	4196
+45				3802	4246
+45				3809	4270
+67	Aussichtsturm Bismarckhöhe			3805	4295
+22	Ambulante Psychosomatik & Familienclearing GmbH	Brandenburger Straße 12	Werder (Havel)	3755	4299
+80	Scala	Eisenbahnstraße 182	Werder (Havel)	3819	4329		www.scala-werder.de
+79	Comédie Soleil	Eisenbahnstraße 210	Werder (Havel)	3768	4331	03327 547 235	www.comediesoleil.de
+72	Stadtbibliothek	Brandenburger Straße 1a	Werder (Havel)	3763	4331	03327 423 83	www.werder-havel.de/jugend-familie-soziales/stadtbibliothek.html	Mo, Di, Fr 13:00–17:00; Do 13:00–19:00; 1. Sa im Monat 9:00–12:00; Feiertag, Mi, So zu
+1	Zahnarztpraxis Dr. Milde			3779	4335			Mo, Di 7:00–15:00; Mi, Do 11:00–18:00
+39	Havelauenhalle	Brandenburger Straße	Werder (Havel)	3756	4352
+23	Gesundheitszentrum	Bernhard-Kellermann-Straße 17	Werder (Havel)	3782	4352			Mo–Fr 7:30–18:00
+36				3788	4364
+0,10	Hausarztpraxis Unter den Linden	Unter den Linden 1	Werder (Havel)	3775	4370	03327 45609	http://www.hausarzt-hoerger.de	Mo, Mi, Fr 8:00–12:00; Di 10:00–12:00, 15:00–19:00; Do 8:00–12:00, 14:00–17:00
+7	HNO-Praxis Weisbach	Unter den Linden 1a	Werder (Havel)	3775	4375	03327 72997		Mo–Fr 8:00–13:00
+57	Bootsvermietung Krüger & Till			3779	4379	03327 42422	www.wassersport-werder.de
+16	Annette Pauer			3766	4380	033277310018	psychotherapeutin-werder.de
+44				3810	4386
+38,41	Werderaner FC Viktoria 1920	Werderwiesen 16	Werder (Havel)	3818	4415	03327 6681737	www.werderanerfc.de
+45				3813	4417
+66	Bockwindmühle			3771	4429			Nur zu Veranstaltungen geöffnet.
+38,57	Seglervereinigung Einheit Werder 1952 e.V.	Werderwiesen 22	Werder (Havel)	3827	4430	03327 72326	sv-einheit-werder.de
+8	Wolf Albrecht - Facharzt für Orthopädie	Wilhelmsdorfer Landstraße 37	Brandenburg an der Havel	3950	411	03381 667077	http://www.praxisgemeinschaft-albrecht-pichelbauer.de/pichelbauer.html
+21	Dialysepraxis Brandenburg - Dr. med. Volkmar Jenke / Dipl.-Med. Frank Sprenger / Gunter …	Göttiner Straße 28	Brandenburg an der Havel	3945	458	03381 663830	http://www.dialyse-brandenburg.de
+78	Landschaftspark Rietzer Berg	Rietzer Siedlung 11	Kloster Lehnin	3922	1135	03381 211438	rietzerberg.de	Mo–Fr 9:00–15:00
+42	Tennisanlage Schenkenberg			3918	2020
+53,82,41,44	Armin Bach Sportplatz			3866	2086
+46				3907	2132
+46				3864	3628
+46				3904	4135
+30	Dr. Christian Sachse - HeilkundePraxis Werder	Eisenbahnstraße 104	Werder (Havel)	3918	4247	015128994404	www.heilkundepraxis-werder.de
+70	KI-EscapeRoom			3927	4265	03327 565 80	digitalzentrum-berlin.de/escaperoom
+33	Basic-Fit			3921	4275	03327 731 4244		Mo–Fr 6:00–22:30; Sa, So, Feiertag 9:00–19:00
+87	Traumfänger Werder	Adolf-Damaschke-Straße 69-79		3907	4277		www.traumfaenger-werder.de
+87	Kulturschalte e. V.	Eisenbahnstraße 73	Werder (Havel)	3869	4296		kulturschalte.de
+75	TANZWERK Werder	Eisenbahnstraße 73	Werder (Havel)	3868	4296		tanzwerk-werder.de
+87	Freunde der Vulkan-Fiber-Fabrik Werder/Havel e.V.	Adolf-Damaschke-Straße 56/58	Werder (Havel)	3916	4297	03327 5724458
+49	Boulderwerft	Adolf-Damaschke-Straße 58	Werder (Havel)	3919	4309		boulderwerft-ev.de	Sa, So 10:00–16:00
+86	Jugendclub „Club 01“	Adolf-Damaschke-Straße 35-37	Werder (Havel)	3886	4316		www.stiftung-job.de/freizeit-mehr/jugendhaus-club-01-werder-havel/	Fr, Sa 14:00–21:00; Mo–Do 13:00–21:00
+86	Familienzentrum „Haus am See“	Adolf-Damaschke-Straße 35-37	Werder (Havel)	3885	4317		www.stiftung-job.de/fz-werder/
+57	Yachtcharter Werder	Adolf-Damaschke-Straße 35	Werder (Havel)	3894	4329	03327 549 072	yachtcharter-werder.de	Mo–Fr 8:00–17:00
+45				4007	285
+0	Kirsten Pichelbauer - Fachärztin für Allgemeinmedizin	Wilhelmsdorfer Landstraße 37	Brandenburg an der Havel	3950	411	03381 667077	http://www.praxisgemeinschaft-albrecht-pichelbauer.de/pichelbauer.html
+8	Dr. med. Matthias Pichelbauer - Facharzt für Orthopädie	Wilhelmsdorfer Landstraße 37	Brandenburg an der Havel	3950	412	03381 6198188	http://www.pichelbauer.de	Mo 8:00–13:00; Di 13:00–18:00; Do–Fr 8:00–12:00
+39	Sporthalle Am Wiesenweg	Wiesenweg 2	Brandenburg an der Havel	4038	466
+45				4045	476
+0	Arztpraxisgemeinschaft Dr. med. Hans-Joachim Riechardt und Nicola Lutze	Wilhelmsdorfer Straße 57	Brandenburg an der Havel	3988	483	03381 660214
+24	PhysioWerk	Wilhelmsdorfer Straße 62	Brandenburg an der Havel	3994	490	03381 890 18 70	physio-werk.de	Mo 7:00–18:00; Di–Mi 7:00–19:00; Do 7:00–16:00; Fr 7:00–14:30
+78	Wredowsche Zeichenschule	Wredowplatz 1	Brandenburg an der Havel	4029	544	03381 52 21 04	www.stiftung-wredowsche-zeichenschule.de
+4	Arztpraxisgemeinschaft Dipl.-Med. Bianka Krause und Anja Mollenhauer - Fachärztinnen …	Jacobstraße 14	Brandenburg an der Havel	4036	554	03381 521510		Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–17:00
+1,0	Zahnarzt Brandenburg	Jacobstraße 13	Brandenburg an der Havel	4037	555	03381 663490		Mo–Fr 8:00–11:00, Mo 15:00–17:00, Di 16:00–18:00, Do 13:00–15:00
+86	Akademie 2. Lebenshälfte	Jacobstraße 12		4038	557	03381 410088	akademie2.lebenshaelfte.de/kontaktstellen/brandenburg-an-der-havel
+5	Dr. med. Carola Niemann - Dermatologin und Venerologin	Jacobstraße 10	Brandenburg an der Havel	4042	562	03381 524207	http://www.hautarzt-niemann.de	Nach Vereinbarung
+1	Zahnarztpraxis Kanzler	Jacobstraße 10	Brandenburg an der Havel	4043	563	03381 524184	http://zahnarztpraxis-kanzler.de	Mo–Mi 7:30–12:00, 14:00–18:00; Do 7:30–12:00, 13:00–15:00
+24	Physiotherapie Stenczel	Jacobstraße 8	Brandenburg an der Havel	4045	565	03381 223335	www.physio-stenczel.de	Mo, Mi, Do 7:30–18:00; Di 7:30–16:00; Fr 7:30–12:00
+0	Dr. med. Kristina Ulbricht - Fachärztin für Allgemeinmedizin	Trauerberg 27	Brandenburg an der Havel	4027	573	03381 224452
+3	Dr. med. Christina Bernard - Fachärztin für Gynäkologie und Geburtshilfe	Trauerberg 27	Brandenburg an der Havel	4028	573	03381 661512	www.praxis-dr-bernard.de	Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+10,13	Dr. med. Johannes Behrendt - Facharzt für Innere Medizin und Gastroenterologie	Trauerberg 27-28	Brandenburg an der Havel	4028	574	03381 224304
+45				4018	575
+28	Praxis für Psychotherapie	Große Gartenstraße 44	Brandenburg an der Havel	4026	623		praxis-birzer.de
+24,26	physio-station	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	645	03381 3278775	www.physio-station.de	Mo–Do 7:00–19:00; Fr 7:00–14:30
+4	Jana Neinert - Fachärztin für Kinder- und Jugendmedizin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	645	03381 2147150	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/jana-neinert/	Mo 8:30–12:00, 15:00–17:00; Di–Mi 8:30–12:00; Do 8:30–12:00, 15:00–17:00; Fr 8:30–12:00
+7	Dr. med. Yvonne Gießmann - Fachärztin für HNO	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	646	03381 2147140	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-yvonne-giessmann/	Mo 8:00–12:00, 13:00–16:00; Di 8:00–13:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00
+1	Dipl.-Stom. Frank Bauermeister - Zahnarzt	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	646	03381 89 00 842		Mo 7:30–12:00, 13:00–15:30; Di 7:30–12:00, 14:00–18:00; Mi 7:30–11:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00
+1	Maren Wolter - Zahnärztin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	647	03381 2147 350
+10,12	Dr. med. Nina Harbisch - Fachärztin für Innere Medizin / Pneumologie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	647	03381 8040274		Mo 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+27	Logopädische Praxis Katrin Zitzmann	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	647	03381 89 00 546	http://www.logopaedie-zitzmann.de/wir-ueber-uns/standorte/gesundheitszentrum.html	Mo–Fr 8:00–18:00
+0	Dr. med. Milena Schaeffer-Kurepkat - Fachärztin für Allgemeinmedizin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4014	647	03381 2147230	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-milena-schaeffer-kurepkat/	Di 10:00–14:00
+15,17	Dipl. med. Peter Krause - Facharzt für Neurologie und spezielle neurologische …	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	648	03381 224402		Mo–Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00
+16,15,17	Antje Merck - Fachärztin für Neurologie und spezielle Neurologische Intensivmedizin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	648	03381 224402		Mo–Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00
+16	Sabine Riedel - Fachärztin für Psychiatrie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	648	03381 224402		Mo–Do 8:00–13:00, 14:00–17:00; Fr 8:00–13:00
+23	Gesundheitszentrum am Hauptbahnhof	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	648	03381 2147 118	www.gesundheitszentrum-hauptbahnhof.de
+23	Dr. med. Wolfgang Achtelik - Fachpraxis für Haut- und Geschlechtskrankheiten …	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	649	03381 2147120	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dermatologische-praxis/	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+6	Dr. med. Luise Langhans - Fachärztin für Augenheilkunde	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4018	649	03381 2147200	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-luise-langhans/	Mo 7:30–12:00, 13:00–15:00; Di 8:00–12:00, 13:00–14:30; Mi 7:30–12:00, 13:00–16:00; Fr 8:00–12:00
+8	Orthopädische Gemeinschaftspraxis - Dr. Dahlmann | Lisson	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	649	03381 224444	www.evb-gesundheit.de/mvzevb/orthopaedie-brandenburg	Mo 8:00–14:00; Di 8:00–13:30; Mi 8:00–12:00, 13:00–16:00; Do 8:00–13:00, 14:00–17:00; Fr 8:00–12:00
+6	Roswitha Lukas-Heger - Fachärztin für Augenheilkunde	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4018	649	03381 2147200	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/roswitha-lukas-heger/	Di, Do 8:00–12:00, 13:00–16:00
+6	Dr. med. Sophia Arndt - Fachärztin für Augenheilkunde	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4018	649	03381 2147200
+16,28	Dipl.-Med. Stefan Weiß - Facharzt für Anästhesiologie/ Schmerztherapie/ …	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	649	03381 8915640		Mo 8:00–13:00; Di 13:00–17:00; Mi 8:00–13:00; Do 13:00–17:00; Fr 8:00–13:00
+33	Bodystreet	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	650	03381 7942300	www.bodystreet.de/studio/bodystreet-brandenburg-gesundheitszentrum	Mo zu; Di 9:00–19:00; Mi 7:00–19:00; Do–Fr 9:00–19:00; Sa 8:00–13:00; So zu
+19	Dr. med. Christian Hermann - Facharzt für Chirurgie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4018	650	03381 2147310	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-christian-herrmann/	Mo–Di 7:30–14:30; Do 7:30–12:30, 13:30–18:00
+8,19	Dr. med. Andre Kutz - Facharzt für Orthopädie und Unfallchirurgie, D-Arzt	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4015	650	03381 2147300	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-andre-kutz/	Mo 8:00–12:00, 14:00–18:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+0	Senol Günaltan - Facharzt für Allgemeinmedizin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	651	03381 2147230	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/senol-guenaltan/	Mo 8:00–12:00, 14:00–16:00; Di 8:00–14:00; Mi 8:00–12:30; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+0,10	Dipl.-Med. Ingolf Amelung - Facharzt für Innere Medizin / Hausarzt	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	651	03381 2147210	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dipl-med-ingolf-amelung/	Mo 8:00–13:00, 15:00–17:00; Mi 7:30–13:30; Do 8:00–13:00, 14:00–17:00
+0,10	Dr. med. Birgit Jeske - Fachärztin für Innere Medizin / Hausärztin	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4017	651	03381 2147220	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-birgit-jeske/	Mo 8:00–13:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–12:30; Fr 7:30–12:00
+3	Dipl.-Med. Ina Grasemann - Fachärztin für Frauenheilkunde und Geburtshilfe	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	651	03381 8903030		Mo 8:00–13:00; Di 8:00–13:00, 15:00–19:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+3	Anke Möckel - Fachärztin für Frauenheilkunde und Geburtshilfe	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	651	03381 70 34 22		Mo–Di 7:30–12:00; Mi 7:30–12:00, 14:00–18:00; Do 13:30–18:00; Fr 7:30–12:00
+10,18	Dr. med. Susann Patschan - Fachärztin für Innere Medizin / Rheumatologie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	652	03381 2147160	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/pd-dr-med-susann-patschan/	Mo–Fr 8:00–13:00
+10,18	Dr. med. Gabriele Zeidler - Fachärztin für Innere Medizin / Rheumatologie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	652	03381 2147160	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-gabriele-zeidler/	Mo 9:00–13:00, 14:00–19:00
+10,18	Katrin Bluhm - Fachärztin für Innere Medizin / Rheumatologie	Johann-Carl-Sybel-Straße 1	Brandenburg an der Havel	4016	652	03381 2147160	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/katrin-bluhm/	Mo 8:00–13:00, 14:00–16:00; Di 8:00–13:00, 14:00–16:00; Do 8:00–13:00, 14:00–17:00
+0	Dipl.med. K. Grimmer - Fachärztin für Allgemeinmedizin	Geschwister-Scholl-Straße 32	Brandenburg an der Havel	4033	688	03381 224461
+0,10	Dr.med. H. Hoffmann - Facharzt für Innere Medizin / Hausarzt	Geschwister-Scholl-Straße 32	Brandenburg an der Havel	4033	688	03381 8901480	www.praxis-hoffmann-brandenburg.de	Mo 8:00–12:00, 15:00–18:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+24	Physiotherapie Wölffing	Rapunzelweg 4	Brandenburg an der Havel	3966	985	03381 2182534		Mo–Do 9:00–15:30; Fr 9:00–14:00
+34,33	Yoga mit Stephan Evers	Göhlsdorfer Straße 45 A	Groß Kreutz (Havel)	4034	2139	0151 24087223	yoga.stephanevers.de	Mo–Fr 9:00–17:00
+23	Gemeinschaftspraxis Claus Endres Dr. med. Arwed Hunder	Brandenburger Straße 18a	Groß Kreutz (Havel)	4042	2741	033207 30329	endres-hunder.de	Mo 8:00–12:00; Mi 8:00–12:00; Do 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+44				4032	2759
+36				4033	2760
+66	Heimatmuseum	Bochower Straße 27a	Groß Kreutz (Havel)	4031	2771		www.kultur-grosskreutz.de/index.php/heimatmuseum
+24	Physiotherapie Kötschau	Potsdamer Straße 3a	Groß Kreutz (Havel)	4033	2789			Mo–Do 8:00–18:00; Fr 8:00–16:00; Feiertag zu
+66	Lilienthal-Museum	Am Derwitzer Dorfplatz	Werder (Havel)	4034	3251		www.reiseland-brandenburg.de/poi/havelland/museen/lilienthal-museum-in-derwitz/
+85	Dackelplatz	An der Phöbener Chaussee	Werder (Havel)	4036	4029		www.teckelgruppe-werder.de
+44				4019	4069
+45				4023	4073
+23	Riva Dent			3997	4198			Mo 8:00–15:00; Di 8:00–14:00; Mi 12:00–19:00; Do 12:00–19:00; Fr 8:00–13:00
+24	Physio Riva	Zum Großen Zernsee 6	Werder (Havel)	3997	4203	03327 726 3717	www.physio-riva.de	Mo–Do 7:00–20:00; Fr 7:00–15:00; Feiertag zu
+40	Havel-Therme	Zum Großen Zernsee 15	Werder (Havel)	3995	4243	03327724920	havel-therme.de	Mo–Do 9:00–0:00; Fr–Sa 9:00–2:00; So 9:00–0:00
+67	Hafenpromenade	Hafenpromenade	Werder (Havel)	4011	4260
+38	Windsurfverein Werder/Havel e.V.	Elsastraße	Werder (Havel)	3970	4261		www.wsv-werder.de
+42	USV Potsdam e.V. Abt. Tennis		Potsdam	4004	4755		http://www.usv-potsdam-tennis.de/anlage.html
+1	Jan Pohl			4046	4899	0331 505 4224		Mo 7:30–11:30, 12:30–19:30; Di 8:30–11:30, 12:30–19:30; Mi 10:30–18:00; Do 12:30–19:30; Fr 8:00–14:00; 1. Sa im Monat 9:00–13:00; Feiertag, So zu
+1	Lubos Sedivy	Kaiser-Friedrich-Straße 102a	Potsdam	4046	4924	0331 5053751	www.za-mitherz.de	Mo–Do 8:00–13:00, Di, Do 14:00–19:00; Fr nach Vereinbarung; Sa, So, Feiertag zu
+27	Sprachhaus - Praxis für Logopädie	Kaiser-Friedrich-Straße 102a	Potsdam	4046	4925	0331 550 7781	www.logopaedie-sprachhaus.de/logopaedie-potsdam/	Termine nach Vereinbarung
+0	Dr. Kang-Hyeb Lee	Kaiser-Friedrich-Straße 102a	Potsdam	4047	4925	0331 601 1767		Mo–Fr 9:00–12:00, Di, Do 15:00–18:00
+39	Sporthalle Am Neuendorfer Sand	Am Neuendorfer Sand 39	Brandenburg an der Havel	4082	38
+38	Sportgemeinschaft Stahl Brandenburg e.V.	Bremer Straße 9	Brandenburg an der Havel	4074	46	03381 30 32 68	www.sg-stahl.de
+27	Logopädie diriskops	Hessenweg 23	Brandenburg an der Havel	4122	54	03381 79 335 88	www.logopaedie-brandenburg.de
+0	Dr. med. C. Zimny - Facharzt für Allgemeinmedizin	Thüringer Straße 3	Brandenburg an der Havel	4117	182	03381 300333
+0,10	Mariana Stojanova - Fachärztin für Innere Medizin / Hausärztin	Gustav-Nachtigal-Straße 3	Brandenburg an der Havel	4125	188	03381 302903
+0,10	Peter Stojanow - Facharzt für Innere Medizin / Hausarzt	Gustav-Nachtigal-Straße 1	Brandenburg an der Havel	4128	188	03381 3253701
+4	Dr. med. Christiane Pache - Fachärztin für Kinder- und Jugendmedizin	Magdeburger Landstraße 5	Brandenburg an der Havel	4138	225	03381 302902	www.kinderaerzte-im-netz.de/aerzte/brandenburg/pache/startseite.html
+23	Ärztehaus West			4136	227
+0	Dr. med. Lutz Fochtmann - Facharzt für Allgemeinmedizin	Magdeburger Landstraße 5	Brandenburg an der Havel	4135	227	03381 213731
+0	Dipl.-Med. Wulf-Eckahard Grasemann - Facharzt für Allgemeinmedizin	Magdeburger Landstraße 5	Brandenburg an der Havel	4135	227	03381 300776
+3	Frauenarztpraxis Dr. med. Dagmar Zinke	Magdeburger Landstraße 5	Brandenburg an der Havel	4136	227	03381 300774	www.frauenarzt-zinke.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+19	Priv. Doz. Dr. med. Gert Pistor - Kinderchirurg und Chirurg	Magdeburger Landstraße 5	Brandenburg an der Havel	4137	227	03381 302902	www.kinderchirurgie-berlin.eu
+5	Swetlana Osadtschy - Dermatologin und Venerologin	Magdeburger Landstraße 5	Brandenburg an der Havel	4137	227	03381 304803	www.hautarzt-in-brandenburg.de	Mo, Do 9:00–12:00, 14:00–19:00; Di 9:00–13:00
+44				4125	273
+45				4071	274
+45				4125	276
+46				4079	327
+44				4101	352
+36				4131	375
+81	Offene Werkstatt der THB	Magdeburger Straße 50	Brandenburg an der Havel	4110	375	03381 355877	offene-werkstatt.th-brandenburg.de	Di 14:00–17:00; Mi 14:00–18:00
+36				4055	382
+72	Reitstall - Hochschulbibliothek (Haus B)			4115	383	03381 355 167	bibliothek.th-brandenburg.de	Mo–Fr 10:00–16:00
+39	Sporthalle (Haus H)			4095	387
+78	Haus der Offiziere	Magdeburger Straße 15	Brandenburg an der Havel	4124	393	03381 3358011	www.jukufa.de
+24	Aeterna Wellness Studio	Karl-Liebknecht-Straße 1	Brandenburg an der Havel	4097	418	03381 797028	aeternawellness.de	Mo–Do 9:00–16:00
+38,57	Segler-Club Nord-West 1908 e.V.	Wiesenweg 19	Brandenburg an der Havel	4056	445		www.scnw1908.de
+45				4091	453
+3	Dr. med. Thomas Resch - Facharzt für Frauenheilkunde und Geburtshilfe	Gertrud-Piter-Platz 6	Brandenburg an der Havel	4122	456	03381 300905	www.frauenaerzte-im-netz.de/aerzte/brandenburg-an-der-havel/resch/h-a-u-p-t-s-e-i-t-e-home.html	Mo, Do 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–19:00; Mi 8:00–13:00; Fr 8:00–13:00
+22	Universitätsklinikum Brandenburg an der Havel	Hochstraße 29	Brandenburg an der Havel	4138	461	03381 4110	www.klinikum-brandenburg.de
+25,0	Dipl.-Med. Karin Finger - Allgemeinmedizinische Praxis	Gertrud-Piter-Platz 3	Brandenburg an der Havel	4121	463	03381 300875		Mo 8:15–11:00; Di 14:00–17:30; Mi 8:15–11:30; Do 8:15–11:00; Fr 8:15–11:30
+10	Onkologische Schwerpunktpraxis	Hochstraße 29	Brandenburg an der Havel	4132	472	03381 411228	www.onkologie-brandenburg.de	Mo 8:00–12:00, 13:00–15:30; Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 9:00–13:00, 14:00–17:00; Fr 8:00–12:00
+0	Ärztliche Bereitschaftspraxis	Hochstraße 29	Brandenburg an der Havel	4139	473
+23	Haus 6 - Institut für Laboratoriumsmedizin	Hochstraße 29	Brandenburg an der Havel	4127	475	03381 41 24 00	http://www.labor-brandenburg.de
+6	Dr. med. Bernhard Wolff	Nicolaiplatz 9	Brandenburg an der Havel	4114	487	03381 300928
+5	Dr. med. Ulrike Wolff - Dermatologin und Venerologin	Nicolaiplatz 9	Brandenburg an der Havel	4114	488	03381 300928		Mo 8:00–11:30, 14:00–18:00; Di 8:00–11:30, 14:00–17:00; Mi 8:00–11:30; Do 8:00–11:30, 14:00–17:00
+44				4128	490
+46				4064	492
+1	Zahnarztpraxis Dr. Deichsel	Luckenberger Straße 3	Brandenburg an der Havel	4085	493	03381 223711	www.dr-deichsel.de	Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–13:00
+24	Weber Physiotherapie	Am Rosenhag 1	Brandenburg an der Havel	4117	501	03381 32 87 501	http://weber-physiotherapie.com	Mo–Do 8:00–19:00; Fr 8:00–15:00
+66	Straßenbahnmuseum	Bauhofstraße 2-4	Brandenburg an der Havel	4069	504			Do, Sa 10:00–16:00
+66	Gedenkstätte für die Opfer der Euthanasie-Morde in Brandenburg an der Havel	Nicolaiplatz 28	Brandenburg an der Havel	4111	507	03381 7935 112	www.brandenburg-euthanasie-sbg.de	Mo–Mi zu; Do–Fr 13:00–17:00; Sa–So 10:00–17:00
+8	Dr. med. Marco Weiland - Facharzt für Orthopädie	Kanalstraße 8-9	Brandenburg an der Havel	4079	512	03381 8040490	www.praxis-weiland.de	Mo 9:00–13:00, 14:00–17:00; Di–Mi 9:00–13:00; Do 9:00–13:00, 14:00–17:00; Fr 9:00–12:00
+0	Dr. med. Janette Mühlbach - Fachärztin für Allgemeinmedizin	Kanalstraße 9	Brandenburg an der Havel	4079	512	03381 804090	www.praxis-weiland.de	Mo 9:00–13:00, 14:00–17:00; Di–Mi 9:00–13:00; Do 9:00–13:00, 14:00–17:00; Fr 9:00–12:00
+6	Dr. med. Petra Reinsch - Fachärztin für Augenheilkunde	Kanalstraße 9	Brandenburg an der Havel	4078	512	03381 524528
+4	Dr. med. Jürgen Mey - Facharzt für Kinder- und Jugendmedizin	Kanalstraße 9	Brandenburg an der Havel	4077	513	03381 524752
+0,10	Dipl.-Med. Carola Kettner - Fachärztin für Innere Medizin / Hausärztin	Kanalstraße 9	Brandenburg an der Havel	4077	514	03381 524470
+65	Slawendorf Brandenburg an der Havel			4098	515	03381 20874080	http://www.slawendorf-brandenburg.de	Fr–So 10:00–12:30, 13:30–18:00
+30,25	Thomas Proksch Praxis für Osteopathie und sanfte Chiropraktik	Plauer Straße 2	Brandenburg an der Havel	4123	519	03381 804259
+7	Andrea Weber - Fachärztin für HNO	Bauhofstraße 9	Brandenburg an der Havel	4062	528	03381 225090	www.hno-praxis-havelkiez.de	Mo 8:00–12:30, 13:30–15:30; Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:30; Sa–So zu
+38,35	Karate-Team-Mittelmark e.V.	Schillerstraße 1-2	Brandenburg an der Havel	4080	531	03381 21 25 53	www.ssb-brandenburg.de/verein/club/karate-team-mittelmark-ev-81.html
+10,11	Dr. med. Jürgen Haase - Facharzt für Innere Medizin und Kardiologie	Altstädtischer Markt 5	Brandenburg an der Havel	4138	533	03381 521028
+3	Dipl.-Med. Heike Ludwig - Fachärztin für Gynäkologie und Geburtshilfe	Altstädtischer Markt 5	Brandenburg an der Havel	4138	533	03381 223665	www.frauenaerzte-im-netz.de/aerzte/brandenburg-an-der-havel---ziesar/h-ludwig/uber-uns.html	Mo, Mi 8:00–13:00, 15:00–20:00; Di 8:00–12:00; Do, Fr 8:00–13:00
+10	Dr. med. Michael Engst - Facharzt für Innere Medizin und Angiologie	Altstädtischer Markt 5	Brandenburg an der Havel	4138	533	03381 521028		Mo–Do 8:00–12:00, 14:00–17:00; Di 8:00–12:00; Fr 8:00–15:00
+19	Dr. med. Norbert Kuhl - Facharzt für Chirurgie	Altstädtischer Markt 5	Brandenburg an der Havel	4137	533	03381 208300		Mo–Do 8:00–12:00, 14:00–17:00; Di, Fr 8:00–12:00
+28	Deine Zeit-Räume Praxis für systemische Beratung & Therapie	Altstädtischer Markt 5	Brandenburg an der Havel	4137	534	01525 9698423	www.deine-zeit-raeume.de
+28	Psychologische Praxengemeinschaft			4137	534	03381 221048
+5	Aesthetic Therapeutin Anita Hanschke			4137	535
+66	Museum im Frey-Haus	Ritterstraße 96	Brandenburg an der Havel	4125	539	03381 584501	stadtmuseum.stadt-brandenburg.de/stadtmuseum/frey-haus	Di–So, Feiertag 13:00–17:00
+28	Praxis Mitgefühl			4138	540	03381 3469619	www.praxis-mitgefuehl.de	Nach Vereinbarung
+72	Fouqué-Bibliothek	Altstädtischer Markt 8	Brandenburg an der Havel	4138	541	03381 584203	bibliothek.stadt-brandenburg.de	Mo, Di, Do, Fr 10:00–18:00; Mi zu; Sa 10:00–14:00
+6	Dr. med. Tanja Wach - Fachärztin für Augenheilkunde	Havelstraße 9	Brandenburg an der Havel	4086	546	03381 224335
+24	Promnitz	Johanniskirchplatz 3	Brandenburg an der Havel	4119	548	03381 70 19 64 200	www.promnitz.de/standorte/standort-altstadt/	Mo–Do 7:00–20:00; Fr 7:00–17:00
+32	Hebammenpraxis Bauchgefühl	Bäckerstraße 30	Brandenburg an der Havel	4129	550	0152 05753751	www.hebammenpraxis-brandenburg.de
+0,10	Dr. med. Susanne Küpper - Fachärztin für Innere Medizin / Hausärztin	Havelstraße 3	Brandenburg an der Havel	4089	551	03381 521016	sites.google.com/view/hausarztpraxis-kuepper-de/	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00; Mi 8:00–10:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+0	Hausarztpraxis Katharina Schmalowski	Bäckerstraße 9	Brandenburg an der Havel	4143	553	03381 2810010	praxis-schmalowski.de	Mo–Fr 8:00–12:00; Mo, Do 14:00–17:00
+31	Generation Thai Massage	Bäckerstraße 38	Brandenburg an der Havel	4138	554	0177 40 14 530	www.generation-thai-massage.de
+0	Mechthild Neubert - Fachärztin für Allgemeinmedizin	Bäckerstraße 44	Brandenburg an der Havel	4145	556	03381 213501
+80	Fontane Kino	Ritterstraße 69	Brandenburg an der Havel	4120	560	03381 793277	www.event-theater.de/fontane-kino/
+79	Brandenburger Theater	Grabenstraße 14	Brandenburg an der Havel	4078	562	03381 511111	brandenburgertheater.de
+78	CulturCongressCentrum			4078	562
+33	Fitnesspoint Brandenburg	Jacobstraße 2-3	Brandenburg an der Havel	4052	573	03381 7930 086	www.fitnesspoint-brandenburg.de	Mo–Fr 7:00–22:00; Sa–So 8:00–20:00; Feiertag 10:00–16:00
+16	Dr. med. Christiane Jahn und Dr. med. Florian Connolly - Fachärtze für Nervenheilkunde …	Grabenstraße 15	Brandenburg an der Havel	4093	578	03381 220006
+16	Dr. med. Kerstin Kühl - Fachärztin für Kinder- und Jugendpsychiatrie	Hauptstraße 58	Brandenburg an der Havel	4108	579	03381 229044		Mo 8:00–12:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+32	Hebammenpraxis Nancy Thoms	Wollenweberstraße 17	Brandenburg an der Havel	4090	579	03381 55 16 16	http://www.thoms.bplaced.net
+66,67	Steintorturm	Steinstraße 37	Brandenburg an der Havel	4058	583
+6	Dr. med. Holger Siggel und Dr. med. M.-G. Theophil - Augentagesklinik Brandenburg	Packhofstraße 32	Brandenburg an der Havel	4114	585	03381 403694	augentagesklinik-brandenburg.de/praxis/praxis-brandenburg-an-der-havel/
+23	Dipl.-Med. Udo Schumann - Facharzt für Anästhesiologie	Packhofstraße 32	Brandenburg an der Havel	4114	585	03381 222940
+3	Dr. med. Frank Günther - Facharzt für Frauenheilkunde und Geburtshilfe	Kurstraße 15	Brandenburg an der Havel	4081	589	03381 223685	www.frauenaerzte-im-netz.de/aerzte/brandenburg/dr-guenther/startseite.html	Mo 8:00–13:00; Di, Mi 8:00–12:00, 14:00–18:30; Do 8:00–13:00; Fr 7:30–12:00
+1,2	Praxis Dr. Eigenwillig	Kurstraße 14	Brandenburg an der Havel	4082	590	03381 224429	eigenwillig.net	Mo 9:00–12:00, 13:00–18:00; Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Feiertag zu
+24	Physiotherapie Iris Paitz	Hauptstraße 38	Brandenburg an der Havel	4101	594
+10,11	Dr. med. Ulrich Huber und Jan Heinrich Köneke - Facharzt für Innere Medizin und …	Hauptstraße 34	Brandenburg an der Havel	4097	594	03381 524115
+23	Praxisgemeinschaft Dr. Franziska Schönig und Katharina Tugendreich	Hauptstraße 34a	Brandenburg an der Havel	4096	595	03381 223712	dermatologie-brandenburg.de	Mo–Di 9:00–13:00, 14:00–18:00; Mi 9:00–13:00; Do 9:00–13:00, 14:00–18:00
+24	Weber Therapiezentrum	Petersilienstraße 12	Brandenburg an der Havel	4103	599	03381 2182490	weber-physiotherapie.com	Mo–Do 8:00–19:00; Fr 8:00–16:00
+0	Hausarzt Dr. Zerbaum & Kollegen MVZ	Petersilienstraße 12	Brandenburg an der Havel	4103	600	03381 7931111	www.hausarzt-zerbaum.de	Mo–Fr 8:00–10:00; Mo–Fr 10:00–13:00 offen nur mit Termin; Mo, Do 14:00–18:00 offen nur mit Termin; Di 14:00–19:00 offen nur mit Termin
+80	CineMotion Brandenburg	Steinstraße 19	Brandenburg an der Havel	4074	600		brandenburg.cinemotion-kino.de
+16,28	Sascha Kahrau - Psychotherapeutisch tätiger Arzt	Packhofstraße 25	Brandenburg an der Havel	4119	600	03381 5515566
+8	Dr. med. Christoph Kloth - Facharzt für Orthopädie	Steinstraße 60	Brandenburg an der Havel	4075	614	03381 703497	http://www.orthopaedie-kloth.de	Mo 8:00–12:00, 14:00–16:00; Di 14:00–18:00; Do 8:00–12:00, 14:00–18:00; Fr 7:00–12:00
+19	Dr. med. Kirstin Menzel - Gefäßchirurgie	Steinstraße 60	Brandenburg an der Havel	4076	614	03381 2099690	www.gefaessambulanz-brandenburg-menzel.de	Mo 8:00–13:00; Di 7:30–12:00, 13:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Sa–So zu
+24	Physiotherapie Bärenstark	Steinstraße 60	Brandenburg an der Havel	4075	614	03381 7965128	physiotherapie-baerenstark.de	Mo–Do 7:00–20:00; Fr 7:00–16:00
+3	Susanne Heindorf - Fachärztin für Gynäkologie und Geburtshilfe	Große Münzenstraße 2	Brandenburg an der Havel	4097	620	03381 302131	http://www.frauenarztpraxis-heindorf.de	Mo 7:30–14:00; Di 7:30–13:00, 14:00–18:00; Mi 7:30–14:00; Do 7:30–13:00, 14:00–16:00; Fr 7:00–12:00
+66	Marienkapelle und Liberey			4063	625
+38,57	Ruder-Club-Havel Brandenburg e.V.			4126	626	03381 524365	rch-brandenburg.de
+0,10	Hausarztpraxis Dr. med. Mario Zerbaum und Kollegen	Molkenmarkt 32	Brandenburg an der Havel	4092	628	03381 7931111	www.hausarzt-zerbaum.de	Mo 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+66	Archäologisches Landesmuseum Brandenburg	Neustädtische Heidestraße 28		4062	631	03381 4104112		Di–So, Feiertag 10:00–17:00; 1. Jan, Ostern -2 Tage, 24. Dez, 31. Dez zu
+32	Hebammengemeinschaft Havelwiege	Molkenmarkt 25	Brandenburg an der Havel	4098	636		www.havelwiege-brandenburg.de
+45				4114	636
+67	Entspannungsdeck			4113	640
+1	Zahnarzt Marcus Fiedler	Sankt-Annen-Straße 30	Brandenburg an der Havel	4080	642	03381 662150	http://zahnarzt-mf.de	Mo–Di 8:00–12:00; Mi 8:00–18:00; Do–Fr 8:00–12:00
+3	Katri Pichelbauer - Fachärztin für Gynäkologie und Geburtshilfe	Neustädtischer Markt 7-8	Brandenburg an der Havel	4093	646	03381 8900489
+7	Dr. med. Frank Böhm - Facharzt für HNO	Neustädtischer Markt 7-8	Brandenburg an der Havel	4094	647	03381 661815	hno-boehm.de	Mo 7:30–12:00, 13:00–15:00; Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–19:00; Fr 7:30–12:00
+0,25	Dr. med. Mathias Zurke - Facharzt für Allgemeinmedizin	Neustädtischer Markt 7-8	Brandenburg an der Havel	4092	652	03381 2147230	http://www.zurke.net	Mo 8:00–12:00, 15:00–19:00; Di–Mi 8:00–12:00; Do 8:00–10:00, 15:00–19:00; Fr 8:00–12:00
+17	Urologische Gemeinschaftspraxis			4090	654
+57	Wassersport Geisler	Mühlendamm 1	Brandenburg an der Havel	4111	654			Apr–Okt: Mo–So 10:00–19:00; Nov–März: Mo, Di, Do, Fr 10:00–13:00, 14:00–17:00
+4	Dr. med. Linda Walther - Fachärztin für Kinder- und Jugendmedizin	Deutsches Dorf 47	Brandenburg an der Havel	4085	659	03381 521030	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-linda-walther/	Mo 8:00–12:00; Di 13:00–17:00; Do–Fr 8:00–12:00
+0	Dr. med. Ralf Damwerth - Facharzt für Allgemeinmedizin	Deutsches Dorf 47	Brandenburg an der Havel	4085	660	03381 521087	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-ralf-damwerth/	Mo 7:30–12:00, 15:00–18:00; Di–Fr 7:30–12:00
+31	Sabay Praxis für traditionelle Thai-Massage	Neustädtische Wassertorstraße 27	Brandenburg an der Havel	4107	661	03381 3423100	www.sabay-brb.de	Di–Fr 10:00–18:30
+24	Phydeon Physiotherapie Arndt	Deutsches Dorf 47	Brandenburg an der Havel	4084	661	03381 5598186	phydeon.de	Mo 8:00–16:00; Di 8:00–15:00; Mi 8:00–16:00; Do 8:00–13:00; Fr 8:00–14:00
+3	Dr. med. Peter Ledwon & Dr. med. Cornelia Müller & Jessica Schröder - Praxis für …	Deutsches Dorf 46	Brandenburg an der Havel	4085	662	03381 208360	www.xn--gynkologisches-tumorzentrum-brandenburg-njd.de/therapeutische-moeglichkeiten.html
+0,10,14	Arztpraxisgemeinschaft Lutz Jenek und Kathrin Meiburg für Allgemeinmedizin und …	Kirchhofstraße 3-7	Brandenburg an der Havel	4055	664	03381 669050	www.diabetespraxis-brandenburg.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+57	Bootsverleih am Pfaffe-Kai	Neustädtische Wassertorstraße 24	Brandenburg an der Havel	4109	671
+45				4139	1094
+80	Movietown	An der Bundesstraße 1 9	Brandenburg an der Havel	4091	1142		kino-movietown.de
+39,33	Sport-In	An der Bundesstraße 1 10	Brandenburg an der Havel	4086	1163
+44				4141	1425
+38	Fire Boots Line Dance	Grüner Weg 4	Groß Kreutz (Havel)	4103	1999		http://www.fireboots.club
+86	Bürgerhaus Jeserig			4101	2014
+45				4103	2016
+39	FSV Groß Kreutz			4055	2671		www.fsvgrosskreutz.de
+46				4056	2687
+45				4059	2728
+30	Homöopathische Privatarztpraxis	Dorfaue 15	Groß Kreutz (Havel)	4057	2800	033207 313 262	www.liebscher-bracht.com/schmerztherapeut/wp/de/bb/gross-kreutz-havel/friedgard-von-pilsach/
+55	Fontane Course			4143	3661		www.dermaerkische.de
+55	Lenné Course			4142	3793		www.dermaerkische.de
+67	Pavillon			4059	4458
+67	Storchenbank			4078	4625
+24,25	Praxis für Physiotherapie Nicole Menk	Reiherbergstraße 31	Potsdam	4071	4657	0331 500357		Mo 8:00–19:30; Di 8:00–20:00; Mi 8:00–19:00; Do 8:00–18:00; Fr 8:00–16:00; Feiertag zu
+10	Dr. Berit Böttcher	Reiherbergstraße 18	Potsdam	4075	4658	0331 550 7080	www.arztpraxis-golm.de	Mo 8:00–12:00; Di, Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–11:00; Feiertag zu
+44				4114	4663
+45				4116	4664
+72	Brandenburgisches Landeshauptarchiv, Bibliothek	Am Mühlenberg 3	Potsdam	4138	4706	0331 567 4257	blha.brandenburg.de	Mo–Mi 8:00–16:00; Do 10:00–18:00; Fr 8:00–14:00; Feiertag, Sa, So zu; 24. Dez–1. Jan zu
+67	Aussichtsturm Science Park			4101	4729
+72	Universitätsbibliothek (IKMZ)	Karl-Liebknecht-Straße 24-25	Potsdam	4085	4732	0331 977 2594	www.ub.uni-potsdam.de/de/benutzung/standorte-oeffnungszeiten/campus-ii-golm-ikmz	Mo–Do 9:00–21:00; Fr 9:00–20:00; Sa 10:00–18:00
+72	Bereichsbibliothek Golm im IKMZ (Informations-, Kommunikations- und Medienzentrum)			4084	4732			Mo–Do 9:00–21:00; Fr 9:00–20:00; Sa 10:00–18:00
+44				4130	4746
+39	Haus 19	Karl-Liebknecht-Straße 24-25	Potsdam	4062	4753		www.uni-potsdam.de/de/hochschulsport/
+44				4073	4757
+46				4072	4760
+36				4075	4765
+33	goFIT studentischer Fitnessclub			4075	4765
+33	Studentischer Fitnessclub			4072	4769		www.uni-potsdam.de/de/hochschulsport/fitnessclub-gofit-teamevents-bildung/fitnessclub-gofit
+46				4128	4811
+39	AWO Grundschule			4121	4823
+44				4134	4912
+73	Klavierunterricht Andrea Jennert			4120	4936	0331 243 49712	klavierunterricht-potsdam.de
+44				4245	33
+66	Industriemuseum Brandenburg	August-Sonntag-Straße 5	Brandenburg an der Havel	4165	57	03381 304646	www.industriemuseum-brandenburg.de	Di–So, Feiertag 10:00–17:00; Nov–Feb: Di–So, Feiertag 10:00–16:00
+0	Stephanie Koßmehl-Müller Fachärztin für Allgemeinmedizin	Gladiolenweg 28	Brandenburg an der Havel	4232	78	03381 701980	www.praxis-kossmehl.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 8:00–11:00; Do 8:00–14:00; Fr 8:00–11:00
+1	Dr. Frank Schwerin	Lilienweg 7	Brandenburg an der Havel	4238	190	03381 70 18 78	http://www.zahnarztpraxis-drschwerin.de	Mo 8:00–13:00, 14:00–18:00; Di 8:00–12:00; Mi 8:00–13:00, 14:00–18:00; Do 8:00–19:00; Fr 8:00–13:00
+24	Promnitz	Lilienweg 1	Brandenburg an der Havel	4247	193	03381 70 19 64 400	www.promnitz.de/standorte/standort-lilienweg	Mo–Di, Do 7:00–18:00; Mi 7:00–19:00; Fr 7:00–13:00
+57	Rollyboot	Gottfried-Krüger-Straße 2	Brandenburg an der Havel	4163	206
+87	Brandenburger Modellbahn-Freunde e.V.	Handwerkerhof 1	Brandenburg an der Havel	4151	291		www.bmfev.de	Fr 17:00–22:00; Feiertag zu
+1	Zahnärztin Stephanie Baluch	Handwerkerhof 1	Brandenburg an der Havel	4153	291	03381 301296		Mo 8:00–15:00; Di 8:30–18:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–12:00
+33	21 Fitness	Am Gallberg 21	Brandenburg an der Havel	4224	329	03381 3425025	21fitness.de	Mo–Fr 6:00–22:00; Sa–So 7:00–20:00
+24,26	Promnitz	Am Gallberg 21	Brandenburg an der Havel	4224	332	033813423030	www.promnitz.de/standorte/standort-gallberg/	Mo–Di, Do 7:00–20:00; Mi, Fr 7:00–16:00
+46				4169	415
+40	Funbad			4157	415		www.marienbad-brandenburg.de	Mo 10:00–21:30; Di–Fr 9:00–21:30; Sa, So, Feiertag 9:00–20:00
+44				4199	418
+40	Sportbad - 25 m Schwimmhalle			4161	418		www.marienbad-brandenburg.de	Mo 10:00–21:30; Di–Fr 9:00–21:30; Sa, So, Feiertag 9:00–20:00
+45				4198	420
+40	Sportbad - 50 m Schwimmhalle	Sprengelstraße 1	Brandenburg an der Havel	4159	427	03381 322780	www.marienbad-brandenburg.de	Mo–So, Feiertag 10:00–20:00
+44				4187	474
+79	Freilichtbühne			4170	479
+72	Stadtteilbibliothek Nord	Werner-Seelenbinder-Straße 53	Brandenburg an der Havel	4226	485	03381 584242	bibliothek.stadt-brandenburg.de/ihr-besuch/stadtteilbibliothek-nord/	Mo–Fr 9:00–15:00
+67	Friedenswarte	Marienberg 3	Brandenburg an der Havel	4150	488		www.stadt-brandenburg.de/stadt/sehenswertes/friedenswarte
+24	Physiotherapie Nord	Werner-Seelenbinder-Straße 53	Brandenburg an der Havel	4224	490	03381 79 36 66	www.physio-nord.de
+0	Arztpraxisgemeinschaft Dr. med. Marianne Eisenschmidt und Dipl.-Med. Detlef Marx	Lilli-Friesicke-Straße 2	Brandenburg an der Havel	4209	498	03381 302130
+8	Praxis für Orthopädie/Traumatologie Dr. Ann-Kathrin Keidel / Andreas Denecke	Lilli-Friesicke-Straße 2	Brandenburg an der Havel	4209	499	03381 302127		Mo 8:00–13:00, 15:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+24	Physiotherapie Franziska Genth	Lilli-Friesicke-Straße 2	Brandenburg an der Havel	4208	501	03381 302133	www.physio-genth.de	Mo–Fr 7:00–15:00
+45				4193	505
+22	St. Marienkrankenhaus Brandenburg	Bergstraße 1-3	Brandenburg an der Havel	4151	519	03381 3660	caritas-klinik-marien.de
+33	Clever fit	Willi-Sänger-Straße 15	Brandenburg an der Havel	4176	522	03381 8901881	www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-brandenburg/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+0,10	Dr. med. Katharina Zumbusch - Fachärztin für Innere Medizin / Hausärztin	Bergstraße 6	Brandenburg an der Havel	4163	522	03381 7996844
+26	Praxis für Ergotheraphie Claudia Werner	Rathenower Straße 7A	Brandenburg an der Havel	4152	554	03381 8907100	www.brandenburg-ergotherapie-werner.de
+0	Dr. med. Grit Dummann - Fachärztin für Allgemeinmedizin	Brielower Straße 59	Brandenburg an der Havel	4181	555	03381 301316
+78	Kinder-und Jugendgalerie Sonnensegel	Gotthardtkirchplatz 5	Brandenburg an der Havel	4158	558	03381 522837	www.sonnensegel-ev.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
+78	DRUCK-LADEN (Galerie Sonnensegel)	Mühlentorstraße 55	Brandenburg an der Havel	4155	561	03381 79 40 94	sonnensegel-ev.de/index.php?druckladen	Mo–Do 8:00–16:00
+86	Interkulturelles Bildungs- und Begegnungszentrum	Gotthardtkirchplatz 10	Brandenburg an der Havel	4166	564	03381 222 988	bbag-ev.de
+73	Musikschule "Vicco von Bülow"			4208	602	03381 309966	http://www.musikschule-brandenburg.de
+44				4241	611
+38	Vereinshaus	Grillendamm 16	Brandenburg an der Havel	4184	632
+68	Badestelle Grillendamm			4189	652
+45				4169	656
+57	Bootshaus am Dom			4162	668			Di–Fr 10:00–18:00; Sa–So 10:00–18:00
+66	Dommuseum			4156	676
+38,57	Brandenburger Sport- und Ruder-Klub (BSRK) 1883 e.V.	Krakauer Straße 14	Brandenburg an der Havel	4204	695	03381 224366	www.bsrk.de
+53	Delta Bowling	Krakauer Straße 16	Brandenburg an der Havel	4198	705	03381 22 41 74	www.delta-bowling.de	Mo–Do 15:00–23:00; Fr 15:00–24:00; Sa 15:00–1:00; So, Feiertag 10:00–22:00
+86	Begegnungsstätte Schloss Gollwitz	Schlossallee 101	Brandenburg an der Havel	4220	1467		www.schlossgollwitz.de
+1	Aginard Scherbarth			4197	2172
+23	Azita Lainer			4196	2173			Mo, Do 8:00–11:00, 16:00–18:00; Di, Mi, Fr 8:00–11:00; Feiertag zu
+23	Michael Rüger			4180	2202	033207 56595	www.arztpraxis-rueger.de	Mo 8:00–12:00; Di, Mi 8:00–13:00; Do 8:00–11:00, 15:00–19:00; Fr 8:00–12:30; Feiertag zu
+26	Praxis für Ergotherapie			4179	2210	033207 564696
+46				4176	2920
+56	Polo- & Reitanlage Phöben			4211	3942	03327 573 2440	http://poloundreitanlage.de
+57	Rollyboot Charter	An der Havel 38	Werder (Havel)	4175	4172		www.rollyboot-charter.de
+44				4169	4699
+46				4171	4700
+33	KÖRPERWERK Bornim	Rückertstraße 36	Potsdam	4243	4994		xn--krperwerk-bornim-mwb.de
+45				4251	31
+16	Dipl.-Med. Knut Baum - Facharzt für Nervenheilkunde / Psychiatrie	Veilchenweg 2	Brandenburg an der Havel	4262	35	03381 709736
+0	Artzpraxisgemeinschaft Sabine Glatz und Birgit Frahm	Veilchenweg 3	Brandenburg an der Havel	4261	35	03381 739708
+16	Dr. med. Cornelia Baum - Fachärztin für Kinder- und Jugendpsychiatrie	Veilchenweg 2	Brandenburg an der Havel	4262	35	03381 709736
+24	Promnitz	Gördenallee 34	Brandenburg an der Havel	4270	68	03381 70 19 64	www.promnitz.de/standorte/goerdenallee	Mo–Do 7:00–19:00; Fr 7:00–17:00
+1	Andreas Helmke	Gördenallee 37	Brandenburg an der Havel	4264	68	03381 70 19 07
+28	Dr. med. Mathias Müller	Geranienweg 6	Brandenburg an der Havel	4270	89	03381 710876
+44				4286	94
+1	Dipl.-Stom. Lissy Leue	Gördenallee 50A	Brandenburg an der Havel	4266	99
+0	Dr. Karin Arp - Fachärztin für Allgemeinmedizin	Gördenallee 58	Brandenburg an der Havel	4265	112
+1	Dipl.-Stom. Michael Denke	Gördenallee 58	Brandenburg an der Havel	4265	112
+22	VITREA Klinik Hohenstücken			4335	127	03381 79 0	www.vitrea-gesundheit.de/reha/hohenstuecken/
+44				4333	135
+24	Christine Petsch	Brahmsstraße 2	Brandenburg an der Havel	4272	139			Mo–Do 7:00–18:00; Fr 7:00–12:00
+2	Nadine Schirren	Rosa-Luxemburg-Allee 77	Brandenburg an der Havel	4306	168	03381 700926
+38,35	Karate Dachverband Land Brandenburg e.V.	Sophienstraße 49	Brandenburg an der Havel	4349	175	03381 7994877	kdb-brandenburg.de
+1	Dr. med. Beate Henschke	Rosa-Luxemburg-Allee 69A	Brandenburg an der Havel	4309	178	03381 700914		Mo, Mi 8:00–12:00, 13:00–18:00; Di, Do 7:30–12:00; Do [1] 13:00–18:00
+1	Dr. med. Torsten Henschke	Rosa-Luxemburg-Allee 69A	Brandenburg an der Havel	4309	178	03381 700914		Mo, Mi, Fr 7:30–12:00; Di, Do 9:00–12:00, 13:00–18:00
+39	Schulsporthalle	Max-Herm-Straße 6	Brandenburg an der Havel	4337	187
+10,0	Internistische Hausarztpraxis Dr. Thomas Denke	Haydnstraße 17	Brandenburg an der Havel	4264	188	03381 702215	www.praxis-denke.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–11:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+86	Bürgerhaus Hohenstücken	Walther-Ausländer-Straße 1	Brandenburg an der Havel	4346	238	03381 208 740 80	http://www.buergerhaus-hohenstuecken.de
+45				4272	250
+50				4337	265
+45				4334	266
+87	Johanniter-Unfall-Hilfe Regionalverband Brandenburg-Nordwest	Warschauer Straße 17	Brandenburg an der Havel	4295	303	03381 701017	www.johanniter.de/juh/lv-bb/rv-brandenburg-nordwest/
+0	Dr. med.Regina Rusch - Praxis für Allgemeinmedizin	Rosa-Luxemburg-Allee 2	Brandenburg an der Havel	4317	315	03381 300783	http://www.praxis-rusch.de	Mo 7:00–11:30, 13:30–15:30; Di–Mi 7:00–11:30; Do 7:00–11:30, 13:30–15:30; Fr 7:00–10:00
+50				4327	318
+77	Volkshochschule	Upstallstraße 25	Brandenburg an der Havel	4314	333	03381 5843 10	www.vhs-brandenburg.de
+33	Theos Gym	Upstallstraße 17	Brandenburg an der Havel	4322	344	0151 107 903 20	www.theosgym.de	Immer offen
+0,10	Dr. med. Alexander Schmidtchen - Facharzt für Innere Medizin / Hausarzt	Upstallstraße 13	Brandenburg an der Havel	4315	468	03381 3424346	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/dr-med-alexander-schmidtchen/	Di, Do 9:00–13:00
+24,0	Praxis Sinnenreich	Upstallstraße 2a	Brandenburg an der Havel	4296	520	03381 2589296		Termine nach Vereinbarung
+38,41	FC Borussia Brandenburg	Massowburg 1	Brandenburg an der Havel	4277	582	0172 87 18 36 9	www.fc-borussia-brandenburg.de
+46				4271	631
+68	Seeperle			4297	694
+87	Heimatverein Phöben			4267	3796
+45				4298	4038
+37	Sauna-Bad Schleenvoigt	An der Havel 8a	Werder (Havel)	4286	4075	033 202 60 53 1	http://www.sauna-schleenvoigt.de
+23	Dr. Holger Kamp			4340	4091
+24	PhysioKids			4322	4123	033202 669895	physiokids-werder.de
+45				4328	4567
+44				4329	4568
+50				4363	187
+45				4407	199
+10,14	Mandy Hopf - Fachärztin für Innere Medizin / Diabetologie	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4353	225	03381 3469185	www.diabetespraxis-hopf.de	Mo 8:00–12:00, 14:00–16:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+3	Dr. med. Andreas Rzadkiewicz - Facharzt für Gynäkologie und Geburtshilfe	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4355	225	03381 730909
+4	Dr. med. Kristin Kahrau - Fachärztin für Kinder- und Jugendmedizin	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4356	225	03381 703430
+4	Kristina Penkawa - Fachärztin für Kinder- und Jugendmedizin	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4357	225	03381 703430	kinderarztpraxis-penkawa.de	Mo–Fr 8:00–12:00; Mo 13:30–17:00; Do 13:30–17:00
+0	Dipl.-Med. Torsten Christoph - Facharzt für Allgemeinmedizin	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4355	225	03381 738802
+7	Cathrin Uhl - Fachärztin für HNO	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4353	225	03381 703432	www.gzb-brandenburg.de/aerzte/brandenburg-an-der-havel/cathrin-uhl/	Mo 7:00–12:00, 14:00–16:00; Di 7:00–12:00, 14:00–17:00; Mi 7:00–12:00; Do 7:00–12:00, 14:00–17:00
+0	Dipl.-Med. Helga Jennrich - Fachärztin für Allgemeinmedizin	Walther-Ausländer-Straße 4	Brandenburg an der Havel	4354	226	03381 703420
+0	Dipl.-Med. Rita Mey - Fachärztin für Allgemeinmedizin	Walther-Ausländer-Straße 2	Brandenburg an der Havel	4351	226	03381 703427
+86	Haus der Kinder, Jugend und Familie	Willibald-Alexis-Straße 28	Brandenburg an der Havel	4370	263	03381 730380	http://www.kiju-club.de/index.html
+45				4356	386
+46	Volleyballfeld			4442	571
+57	Regattastrecke Beetzsee	An der Regattastrecke 1	Brandenburg an der Havel	4388	632
+67	Aussichtsturm "Götzer Berg"			4358	2273
+56	Distanzreithof Nuthetal	Dorfrandsiedlung 3b	Groß Kreutz (Havel)	4357	2648		http://distanzreithof-nuthetal.de
+67	Mühlenberg			4430	2721
+38,41	FC Deetz e.V.	Schmergower Straße 31	Groß Kreutz (Havel)	4439	2828		www.fcdeetz.de
+56	Reitanlage Pappelhof	Neue Straße 6	Werder (Havel)	4377	3690	0172 3009447	www.pappelhof-in-phoeben.de
+39	Reitanlage Töplitz	Am Alten Weinberg 1	Werder (Havel)	4424	4045
+39	Sportplatz Töplitz	Neu-Töplitzer Straße	Werder (Havel)	4353	4047
+39	Hundesport Insel Töplitz			4352	4284
+56	Reiterhof Leest			4356	4444		http://www.reiterhof-leest.de
+3	Dr. med. Nicki Gießmann - Facharzt für Gynäkologie und Geburtshilfe	Brielower Aue 22	Brandenburg an der Havel	4485	197	03381 727001	www.praxis-giessmann.de	Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 9:00–12:00; Fr 7:00–11:00
+24	Physiotherapie Giessmann	Chausseestraße 33	Beetzsee	4514	391	03381 2588925	www.physiotherapie-giessmann.de
+24	TheraPrax Katrin Hartmann	Chausseestraße 33a	Beetzsee	4507	392	03381 2589414
+0	Dr. med. Nadine Kopf	Chausseestraße 33a	Beetzsee	4506	393	03381 7976869		Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 8:00–12:00; Do 8:00–14:00; Fr 8:00–11:00; Feiertag zu
+67	Havelblick			4494	2347
+66	Heimatmuseum			4459	2709
+46				4456	2820
+46				4518	3105
+44				4522	3118
+57	KAYAK24 – Station „Marquardt“			4522	4832		kayak24.de
+67	Blick nach Radewege			4560	655
+46	Spielfeld			4606	744
+64	Tiergehege und Volieren			4643	952			Immer offen
+1	Dr. Loewe	Ernst-Thälmann-Straße 13a	Roskow	4646	1644
+46				4551	4617
+39	Turnhalle			4610	4628
+86	Kulturscheune	Fahrländer Straße 1C	Potsdam	4588	4664
+56	Ponyhof Leipert	Gutenpaarener Dorfstraße 59		4735	2546		www.ponyhof-leipert.de
+44				4706	3465
+0	Praxisgemeinschaft Ketzin	Potsdamer Straße 8	Ketzin/Havel	4742	3484		www.praxis-ketzin.de
+56	Reitverein Luisenhof Paretz e.V.	Werderdammstraße 3	Ketzin/Havel	4678	3748		http://www.rv-luisenhof.de
+56	Reitsportzentrum Uetz			4749	4337
+56	Barockpferdehof Huschke			4736	4866	033208 64182
+64	Ponys			4789	757
+46				4794	806
+68	FKK-Strand			4757	813
+57	Hausboot Beetzsee GbR			4799	823		www.vermietung-hausboot.de	Apr–Okt: Mo–So, Feiertag 8:00–22:00
+46	Spielfeld			4772	2133
+68	Strand			4775	2136
+72	Stadtbibliothek Potsdam	Rathausstraße 24	Ketzin/Havel	4776	3412
+33	Sportstudio Ketzin	Feldstraße 4	Ketzin/Havel	4775	3454		www.sportstudio-ketzin.de
+53	Zum Ketziner			4827	3461
+3	Dr. med. Ursula Münstermann	Paretzhofer Straße 42	Ketzin/Havel	4762	3841	033233 746 830	http://www.praxismuenstermann.de	Mo 12:30–20:00; Di, Fr 8:00–13:00; Do 12:30–20:00
+67	Beetzsee-Blick			4903	711
+68	Strand			4858	988
+68	Strand			4914	1331
+44				4903	1656
+68	Badestelle			4925	3325
+44				4955	1287
+67	Blick nach Ketzür			4983	1459
+40,68	Strand am Flachsberg			4998	1639			Immer offen

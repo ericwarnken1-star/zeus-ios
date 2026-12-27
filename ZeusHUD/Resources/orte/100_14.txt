@@ -1,0 +1,981 @@
+67	Moselpanorama "Birkensteinchen"			3	1094
+38,41	Clubhaus FC Kinderbeuern			92	147
+86	Bürgerhaus Kinderbeuern	Dorfstraße 17	Kinderbeuern	87	238
+38,42	Tennisclub Blau-Weiß Bengel			118	595
+67	Aussichtspunkt Heißer Stein			145	1125
+31	Nuy Thai-Massage			110	1233	06541 8669245	www.nuy-thaimassage.de
+67	Wilhelmshöhe			100	1600
+66	Kulturhistorisches Museum Neuerkirch	Alterkülzer Straße 2	Neuerkirch	142	4908
+45				113	4941
+44				64	4965
+56	Reit- und Zuchtverein Alftal			165	17
+46				177	673
+67	Eulenturm			231	1484
+67	Moselblick			170	1524
+38,57	Ruderverein Zell			151	1727
+80	Kultur-Kino Kaimt			249	1774
+37	VitalReich "Heißer Stein"			265	1122
+33	Hill Fitness			272	1615			Mo–Fr 8:00–22:00; Sa, So 9:00–17:00
+45				285	1690
+44				286	1691
+1	Samanek			278	1773			Nach Vereinbarung
+23	Dr.med. Thomas Keuthen			292	1812	06542 4259	www.praxis-dr-keuthen.de	Mo, Do 8:00–12:30, 16:30–18:00; Di, Mi, Fr 8:00–12:30
+66	Wein-und Heimatmuseum			258	1819			Mi, Fr, Sa 14:00–17:00
+67	Schöne Aussicht			305	1882
+39	UL-Flugplatz Bell-Hundheim			275	4217		www.diamantenwerft.de
+52				327	4641
+44				437	1277
+67	Lönshöhe			397	1778
+67	Hohe Felsen			437	3577
+38,41	Sportheim Alterkülz			367	4766	06762 5565
+56	Ausbildungsstall Riecke		Hontheim	496	75	02674 913899	www.ausbildungsstall-riecke.de
+66	Burgmuseum Arras		Alf	527	1059		www.arras.de/index.php/museum	Mo–Fr 10:00–18:00; Sa–So 9:00–18:00; Jan–Feb zu
+67	Leofelsen			498	1120
+67	Pündericher Aussicht			467	1199
+45				548	1239
+67	Prinzenkopftunnel/Pündericher Galerie			464	1247
+67	Margarethenhöhe			532	1264
+67	Prinzenkopfturm			470	1290
+67	Aussichtsturm Moselschleife			471	1290			Immer offen
+67	Prinzenkopftunnel (459 m)			478	1317
+1	Dr. V.R. Jöckel			548	1330
+5	Dr. A. Jöckel			547	1331
+23	Dr. Ruhl			545	1357
+45				540	1378
+46				532	1379
+67	Viermoselblick			469	1489
+64	Tier-Erlebnispark, Bell	Am Markt 1	Bell	528	4146	06762 8035	www.tier-erlebnisparkbell.de	Mi–So 10:00–18:00
+80	ATUN Kino			537	4169			Mi–So, Feiertag 11:30–15:30
+67	Kapellchen			582	1259
+66	Dorfmuseum			579	1273
+67	Steinkopftempel			597	1374
+67	Galgenturm			552	3462
+72	Bücherei	Johann-Steffen-Straße 10	Mastershausen	649	3551			Mo 17:00–19:00; Sa 17:00–18:00
+38,41	SVC 1919 Kastellaun e.V.			604	4438
+38,60	Schützenverein "Wilhelm Tell" Kastellaun 1567/1879 e.V.			611	4446		schuetzenverein-kastellaun.de
+67	Soonwald-Blick			563	4625
+23	Elfenmaar Klinik	Auf der Sees	Bad Bertrich	722	234	02674 181 0	www.elfenmaar-klinik.de
+23	Klinik Sonnenberg	Auf der Sees	Bad Bertrich	712	238	02674 181 613	www.klinik-bad-bertrich.de/die-klinik
+23	Median Klinik Haus Fortuna	Kurfürstenstraße 11	Bad Bertrich	711	281	02674 1820	www.median-kliniken.de/de/median-reha-zentrum-bad-bertrich/ueber-uns/
+23	Median Klinik Haus Meduna	Clara-Viebig-Straße 4	Bad Bertrich	705	301	02674 1820	www.median-kliniken.de/de/median-reha-zentrum-bad-bertrich/ueber-uns/
+40	Vulkaneifel-Therme			694	309	02674 913070	www.vulkaneifeltherme.de
+67	Ruflay			729	313
+66	Clara Viebig Pavillon	Kurfürstenstraße 21	Bad Bertrich	702	316	06542 963 331	www.clara-viebig-gesellschaft.de	Fr 15:00–16:00
+67	Viktoriahöhe			717	324
+37	Palais Belle Époque			704	339			Mo–Do 13:00–19:00; Fr 13:00–20:00; Sa–So 12:00–20:00; 7:00–21:00 swimming pool
+67	Kränzchen			714	339
+23	Capio MVZ Venenzentrum	Bäderstraße 1	Bad Bertrich	706	343	02674 940 0	www.venen.de/startseite/mvz/
+23	Capio Mosel-Eifel-Klinik	Kurfürstenstraße 40	Bad Bertrich	703	346	02674 940 0	www.venen.de/startseite/
+30,25	Osteopathie Lisa Castor			702	349
+23	Capio Mosel-Eifel-Klinik Haus Sonnenberg	Sonnenstraße 6	Bad Bertrich	724	350	02674 940 0	www.venen.de/startseite/mvz/rheumatologie/
+52	Boule für Jedermann			709	360
+67	Panoramablick			742	365
+23	Median Klinik am Park			721	366	02674 1820	www.median-kliniken.de/de/median-reha-zentrum-bad-bertrich/ueber-uns/
+66	Foto- und Filmmuseum			711	375	02674 913809	www.foto-filmmuseum.info	Apr- Okt 14:00–18:00, Mo zu
+31	Health and Spa by Doro			705	408
+36				715	416
+44				717	419
+67	Marthashöhe			745	420
+67	Hohenzollernturm			737	434
+67	Kuckuckslay			744	564
+38,60	Schützenverein Mastershausen e.V.	Friedhofsweg 1	Mastershausen	676	3527		www.gearloose.de/sv/v2/startseite.001.html
+86	Jugendraum			682	3531
+86	Bürgerhalle	Johann-Steffen-Straße 10	Mastershausen	651	3554
+38	Sportfreunde Mastershausen		Mastershausen	687	3561	06545 6668	www.sportfreundemastershausen.de
+24	PhysioMotion			663	3564	06545 9149040	physiomotion-mastershausen.de
+79	Spectakel Theaterscheune	Mühlenweg 18		674	3617
+45	Basketballfeld			746	3947
+67	Beller Aussichtsturm			652	4199
+67	Südturm			706	4381
+67	Kastellaun			714	4385
+66	Das Haus der regionalen Geschichte			710	4389			März–Okt: Do–So, Feiertag 12:00–17:00
+40	AquaFit Kastellaun	Laubacher Straße 42	Kastellaun	709	4469		www.hallenbad-aqua-fit.de
+8	Praxis Dr. med. Alexander Friedland			705	4484	06762 2977
+54	Minigolfanlage der Stadt Kastellaun			702	4492			Mo–Sa 14:00–17:30; So, Feiertag 13:00–17:30
+49	Waldabenteuer Hochseilgarten	Südstraße 26	Kastellaun	661	4550	06762 40880	www.waldabenteuer.de
+67	Hohley			820	7
+67	Wilhelmshöhe			780	163
+67	Falkenlay			832	217
+67	Geierblick			755	229
+67	Moselblick			812	321
+67	Oase der Ruhe			755	370
+67	Heinrich-Raulwing-Platz			804	1248
+67	Josefshöhe			842	1270
+44				821	1930
+86	Bürgerhaus			820	1932
+52				833	2065
+42	Tennisplatz Senheim			842	2094
+66	Wein + Museum Schlagkamp-Desoye GmbH	Zeller Straße 11		837	2114	02673 4381	www.schlagkamp-wein.de	Mo–Sa 9:00–17:00
+67	Klaudi's Lieblingsbank			826	3471
+67	Hexentürmchen			766	3648
+45				871	181
+86	Bürgerhaus Falkenlay	Birkenweg 12	Bad Bertrich	894	198
+67	Klidinger Wasserfall			878	380
+86	Bürgerhaus	Schulstraße 4	Beuren	947	803
+67	Heiligenhäuschen			867	1298
+67	Calmontblick			887	1306
+1	Hand-Held Dahmen			918	1390
+67	Pavillon			917	1561
+37	Villa Spa			867	2027		www.wellness-villa1894.de/wellness-mosel.html	11:00–18:00; 7:30–19:00 swimming pool
+67	Gelbe Bank			888	2059
+67	Eisernes Kreuz			895	2075
+67	Aussichtspunkt			904	2092
+86	Bürgerhaus	Am Gestade 6	Senheim	858	2106
+66	Heimatmuseum Mittelstrimmig	Museumstraße 1	Mittelstrimmig	903	2809		mittelstrimmig.de/heimatmuseum-mittelstrimmig	Mai–Sep So, Feiertag 14:30–16:30
+86	Bürgerhaus Mittelstrimmig			906	2830
+86	Bürgerhaus Altstrimmig			931	2908
+67	Aussichtspunkt			928	3262
+67	Kellerlay			900	3385
+67	Geierlay			885	3396
+67	Geierlay			914	3422
+52				930	3883
+67	Holly‘s Place			1021	1120
+39	Sporthalle Bremm	Auf Cales 27	Bremm	977	1190
+52	Boule			1000	1192
+39	SG Bremm			969	1244
+46				975	1248
+30	Heilpraktikerin - Ulrike Nichts	Moselstraße 66	Bremm	978	1265
+67	Eulenköpfchen			982	1349
+67	Aussichtspunkt Gipfelkreuz			961	1406
+52				1013	1410
+57	Mosel-Kanutours			989	1437	02671 5551	http://www.mosel-kanutours.de
+46				978	1507
+86	Bürgerhaus	Am Pfirsichgarten 39	Ediger-Eller	985	1508
+50				976	1508
+67	pavillon			999	1529
+67	Blick auf die Kirche St. Martin			979	1575
+67	Blick auf Ediger			975	1593
+44				984	1967
+67	Schellenberg			1020	2210
+67	Waldeslust			1023	2300
+67	Moselblick			1027	2518
+67	Große Kanzel			958	2701
+67	Burgberg Panorama			1040	2766
+67	Stefan's Tiefblick			1040	2771
+56	Fa. Nolilane N.V., Pferdegestüt	Borwiese 1	Altstrimmig	982	2826
+66	Heimatmuseum			1022	3427		http://www.heimatmuseum-moersdorf.de
+67	Kaisertsbank			1047	3739
+67	Reifenmühle			999	3850
+67	Hauslay			997	3871
+86	Jugendheim Beltheim	Lehnenstraße 9	Beltheim	1049	4591
+39	Motocross-Strecke Urschmitt			1143	597
+67	Blick auf Moselschleife Calmont			1069	1147
+63	Startpunkt Paraglider			1069	1148
+67	Vier-Seen-Blick			1087	1257
+67	Amphitrion-Aussichtspunkt			1060	1316
+67	Eller Todesangst			1058	1355
+60	St. Sebastianus Schützenbruderschaft Eller-Mosel			1119	1434
+67	Sieben-Dörfer-Blick			1055	1856
+86	Bürgerhaus Poltersdorf			1085	2229
+41	SSV Ellenz-Poltersdorf			1100	2275
+40	Freibad Ellenz-Poltersdorf			1120	2299
+67	Aussichtspunkt Rabenlay			1149	3484
+67	Aussichtsplattform			1095	3684
+67	Schöne Aussicht			1079	3695
+44				1098	3738
+24	Physio-Fit Fuhrmann	Zum Kehr 9	Lutzerath	1216	45	02677 951515
+67	schöne Aussicht Richtung Eller			1210	1492
+55	Course "Eifel"			1196	1596
+55	Course "Eifel"			1186	1647
+55	Course "Mosel"			1152	1662
+55	Course "Mosel"			1221	1684
+52				1156	2338
+67	Lützerlei			1194	3466
+67	Laafheck			1157	3745
+39	Sportplatz Sabershausen			1199	4187
+86	Bürgerhaus Zum Uessbachtal			1300	95
+23	Dr. Plamen Shenkov	Trierer Straße 3A	Lutzerath	1289	97	02677 910000		Mo–Fr 8:00–12:00
+29	Fußpflege Heinz	Birkenweg 3	Lutzerath	1267	101	02677 665
+45				1305	146
+30	Heilpraktiker Elsen & Rehnelt	Unterdorfstraße 6		1325	176	02677 457	http://www.elsen-rehnelt.de
+86	Bürgerhaus			1338	218
+29	Podologische Praxis Fiedler	Driescher Straße 12		1340	224	02677 951996
+42	Sportpark Cochem-Dohr	Hauptstraße 1	Dohr	1338	1291	02671 4500	www.sportpark-cochem.de
+24	Wohnpark Cochem-Brauheck	Immelmannstraße 9	Cochem	1339	1322	02671 605180
+0	Dr. med Gabriele Müller de Cornejo	Buchenweg 5	Bruttig-Fankel	1319	2308	02671 3097		Mo–Mi 8:00–11:30, Mo 17:30–19:30, Fr 8:00–11:30, 17:30–19:30
+72	Bruttig-Fankeler Bücher Box			1293	2311			Immer offen
+67	Panorama Hütte		Bruttig-Fankel	1311	2436
+67	Fenners Ruh			1317	3254
+67	Silberlei			1283	3265
+67	Barreterlei			1341	4664
+86	Bürgerhaus und Jugendraum	Hauptstraße 2	Weiler	1415	766
+60	St. Sebastianus Schützenbruderschaft Faid 1965 e.V.			1409	1010
+26	Lebenshilfe für geistig Behinderte e. V	Beim Weißen Stein 2 - 4	Faid	1424	1221	02671 975600	lebenshilfe-rlp.de/db_okvview.php?tbl=okvdata&tbl_key=LH%20Cochem-Zell&tbl_xxxx=xxxx
+0	Dr. med. A. H. Amin	Boelkestraße 2	Cochem	1374	1322	02671 285
+31	Massagepraxis Manfred Wiese	Am Eichenhain	Cochem	1378	1322	02671 989023	www.massagepraxis-wiese.de
+1	Zahnarztpraxis Reimund Bossong	Am Eichenhain	Cochem	1376	1322	02671 8454	www.zahnarzt-bossong.de
+56	Forsterhof		Cochem	1404	1452	02671 8762	http://www.forsterhof-cochem.de
+67	Aussichtspunkt Hubertushöhe			1409	1554
+44				1427	1648
+24	Praxis Claudia Gerlach	Sehler Anlagen 5	Cochem	1383	1753	02671 8600	http://praxis-claudia-gerlach.org	Termine nach Vereinbarung
+30	Naturheilpraxis Alexa Hilger			1383	1757			Termine nach Vereinbarung
+38,57	Cochemer Rudergesellschaft 1905 e.V.			1383	1777	02671 7319	www.cochemer-rudergesellschaft.de
+67	Brauselay			1409	1783
+38	TV Cochem			1370	1798
+86	Bürgerhaus	Wäldchesweg 9	Cochem	1371	1799
+37	Keßler-Meyer Spa			1368	1811			Mo–So 8:00–22:00
+67	Schöne Aussicht auf Ernst/Mosel			1380	2102
+66	Altes Spritzenhaus			1435	2103
+86	Bürgerhaus	Moselstraße 46	Ernst	1449	2245
+24,25	Physiotherapie Jobelius	Brückenstraße 16	Ernst	1428	2247	02671 916163	www.physiosteo-jobelius.de
+67	Saengerblick			1362	2251
+41	SSV Moselland Ernst e.V.			1426	2268
+37	Pollmanns-Mosel-Saunalandschaft			1448	2269			8:00–20:00
+66	Moselland Museum	Weingartenstraße 91	Ernst	1440	2312	02671 6078377	www.moselland-museum.de	Mi–So 11:00–18:00; Fr, Sa 11:00–20:00
+67	Buckelsripp			1434	3034
+86	Bürgerhaus Dommershausen	Hauptstraße	Dommershausen	1441	3988
+66	Familienstiftung Pies-Archiv	An der Kirche 1	Dommershausen	1431	3990
+60	Schützenhalle Dorweiler			1353	4167
+86	Bürgerhaus Dorweiler	Dorweilerstraße 20	Dommershausen	1401	4220
+67	Schmausemühlenblick			1351	4537
+67	Mühlenberg			1364	4852
+67	Wolfsberg			1390	4958
+72,66	Haus der Dorfgeschichte & Buecherei	Hauptstraße 21	Gevenich	1529	850
+24	Krankengymnastik Physio Brost	Hauptstraße 55	Gevenich	1546	861	02678 9536780
+86	Bürgerhaus	Queter 1	Faid	1454	1181
+67	Winneburgblick			1517	1466
+67	Wilhelmshöhe			1512	1468
+67	Aussichtspunkt Reichsburg Cochem			1460	1582
+24	Praxis für Physiotherapie Jürgen Zaar	Endertstraße 84	Cochem	1499	1583	02671 603716		Mo 8:00–12:30, 13:00–17:00; Di, Do 8:00–12:30, 13:00–19:00; Mi, Fr 8:00–13:00
+31	Coco's Thai-Massage	Endertstraße 25	Cochem	1475	1626			Mo–Sa 11:00–19:00; Feiertag zu
+67	Pinnerkreuz;Aussicht Pinnerkreuz			1500	1631
+80	Apollo Kinos Cochem	Brückenstraße 8	Cochem	1475	1643	02671 980988	apollo-kino-cochem.de
+78	Kulturzentrum Kapuzinerkloster	Klosterberg 5		1459	1651
+1	Zahnarztpraxis Am Marktplatz Cochem	Markt 12	Cochem	1454	1657	02671 1701	http://www.zahnarzt-cochem.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00, 13:00–15:00
+6	Dr. med. Christoph König	Markt 12	Cochem	1454	1657	02671 3010		Mo 7:30–17:00; Di 7:30–19:00; Mi 7:30–16:00; Do 7:30–19:00; Fr 7:30–17:00
+2	Dr. Maria Allkämper	Josef-Steib-Platz 1	Cochem	1471	1658	02671 91397		Nach Vereinbarung, Mo–Do 8:00–12:00, 13:30–17:00, Fr 8:00–12:00
+24,29	Physiotherapie Anna Penner + Fußpflege Julia Warwein			1477	1658	02671 7446
+73	Kreativ-musikschule Cochem Anna Piechotta			1479	1658
+72	Stadtbücherei			1459	1659			Mo–Do 15:00–17:00; Do 10:00–12:00
+24	Praxis für Physiotherapie	Ravenéstraße 29	Cochem	1494	1661	02671 7446		Termine nach Vereinbarung
+1	Dr. dent Carlos Anetsberger	Ravenéstraße 29	Cochem	1495	1661	02671 7424	http://www.zahnarztseiten.de/praxis/anetsberger/	Mo, Di, Mi 8:00–12:30, 14:00–17:30; Do 10:00–13:30, 15:00–18:30; Fr 8:00–12:30
+0	Dr. med. Ulrike Borrmann-Zinn			1495	1662	02671 2329830		Mo–Fr 7:30–12:00; Di 17:00–19:00; Do 14:00–16:00; Feiertag zu
+27	Praxis für Sprachtherapie	Ravenéstraße 35	Cochem	1500	1662	02671 915326		Nach Vereinbarung
+28,16	Dipl.-Psychologin Jennifer Schmitz	Ravenéstraße 35	Cochem	1500	1662	02671 9167316		Termine nach Vereinbarung
+0	Dr. med Elke Musial	Ravenéstraße 35	Cochem	1501	1662	02671 8073		Mo–Fr 8:00–12:00, Di 17:00–18:00
+26	Ergotherapeutische Praxis Helmes-Krischer-Schmitt	Ravenéstraße 35A	Cochem	1500	1663	02671 915341
+19,8	Praxis Dr. med. Rainer Saßmann	Ravenéstraße 35	Cochem	1500	1663	02671 4414	http://www.dr-sassmann.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+23	Dr. Achim Betzenberger	Ravenéstraße 35	Cochem	1501	1663	02671 916318	http://www.schmerztherapie-cochem.de	Mo 12:00–16:00, Di 8:00–12:00, Mi 8:00–12:00, Do 8:00–12:00; nach Vereinbarung
+0	Dr. med. Remi Herberz	Ravenéstraße 41	Cochem	1507	1664	02671 3966		Mo–Fr 7:30–13:00
+24	Physiosteo Anette Jobelius			1506	1665	02671 9154519		Termine nach Vereinbarung
+50				1540	1666
+24	medActiv	Ravenéstraße 26	Cochem	1505	1667	02671 4893	http://cochem.medactiv-physio.de	Mo–Fr 8:00–20:00
+0	Dr. Dr. med R. Gartner	Ravenéstraße 18, 20	Cochem	1502	1668	02671 8500	http://www.drgartner.de	Mo–Fr 8:30–11:00; Mo, Di, Do 16:00–17:00
+1	Zahnzentrum Cochem;Gräfen Kellerei- und Weinbaubedarf	Ravenéstraße 28	Cochem	1505	1668	02671 980200	http://www.graefen-kellereibedarf.de/index.php	Mo–Di 8:00–12:30, 13:15–18:00; Mi 8:00–13:00; Do 9:00–13:30, 14:15–19:00; Fr 8:00–12:30, 13:15–16:15
+26	Ergotherapie Anna Skala	Ravenéstraße 30	Cochem	1506	1669	02671 9153550	http://www.ergo-skala.de	Termine nach Vereinbarung
+75	Kölsch-Bud	Bergstraße 1	Cochem	1475	1699
+66	Bundesbank-Bunker Cochem	Am Wald 35	Cochem	1519	1748	02671 9153540	http://www.bundesbank-bunker.de	Mo–So, Feiertag 10:00–15:00
+16	Rhein-Mosel-Fachklinik Tagesklinik Cochem	Avallonstraße 30	Cochem	1548	1781	02671 914020
+57	Mosel-Kanutours			1454	2241	02671 5551	www.mosel-kanutours.de/index.php/fahrradverleih	10:00–19:00
+46				1454	2251
+67	Eiserner Mast			1462	2377
+67	Josefsblick			1460	3643
+67	Schlossblick			1513	4310
+67	Köpfchen			1490	4334
+67	Windräderblick			1493	4757
+86	Bürgerhaus Gevenich	Auf der Gasse 1	Gevenich	1557	869
+60	Sankt Hubertus Schuetzenbruederschaft Gevenich e.V.			1569	933
+67	Wackelei			1585	1513
+65	Wild- und Freizeitpark Klotten	Wildparkstraße 1	Klotten	1605	1619		www.klotti.de
+39	Spvgg Cochem			1572	1742
+46				1588	1761
+40	Moselbad			1582	1766		moselbad.de	Di, Do 10:00–20:00; Mi 14:00–20:00; Fr 10:00–21:00; Sa, So 10:00–19:00
+20	Radiologie Hunsrück-Mosel			1556	1794	02671 985188		Mo–Fr 8:00–16:00, Termine nach Vereinbarung
+22	Marienkrankenhaus Cochem			1556	1794	02671 985 0	http://www.marienkrankenhaus-cochem.de
+17	Dr. med Schmidt Bernd			1557	1803	02671 605500		Mo, Do 16:00–18:00, Di 8:00–12:00, 15:00–18:00, Mi 8:00–13:00, Fr 8:00–15:00, nach Vereinbarung
+3,8	Medizinisches Versorgungszentrum Cochem-Zell	Avallonstraße 34		1557	1803	02671 6079 0	http://www.vitamed-cochem.de
+0,10	Dr. med. Simon Theiß			1557	1804	02671 915130	http://www.simontheiss.de/Startseite	Mo 7:30–13:30, 15:00–18:00, Di 7:30–13:30, 17:00–20:00, Mi 7:30–13:30, Do 7:30–13:30, 15:00–18:00, Fr 7:30–13:30
+86	Bürgerhaus			1631	1980
+48	Turnhalle			1640	1991
+87	DRK Ortsverein Klotten	Moselstraße 26	Klotten	1650	2030		http://drk-klotten.de
+67	Otto-Andreas-Turm			1627	3846
+67	Aussichtspunkt "Beulicher Kegelbahn"			1568	4348
+67	Eifelblick			1614	4796
+86	Jugendraum Alflen			1744	415			Mo–Do 17:30–22:00, Fr, Sa 16:00–24:00, So 13:00–22:00
+86	Bürgerhaus Büchel	Schulstraße 6	Büchel	1738	842
+67	Zickelslei			1713	1350
+38,60	Sankt Sebastianus Schützengesellschaft 1881 e.V. Klotten			1694	1642		http://www.tausendschoenkosmetik.de/schuetzen.pdf
+67	Moselschieferblick			1670	2018
+67	Off'm Kasteschkopp			1704	2152
+67	Fahrlei			1745	2896
+40	Freibad Treis			1691	2974
+54	Minigolfanlage			1732	2982			Di–So, Feiertag 11:00–21:00
+39	Sporthalle Treis-Karden	Im Schafsberg 23	Treis-Karden	1679	3030
+67	Treis-Karden Mosel View			1723	3088
+67	Hauslay			1665	3505
+36	Fitness-Hotspot Gondershausen			1662	4935
+66	Heimatmuseum			1758	424
+45				1845	582
+0	Dr. Andrea Trüchler	Hauptstraße 36A	Büchel	1752	814	02678 875		Mo–Di 8:00–12:00, 15:00–17:00, Do 8:00–12:00, 15:00–17:00, Fr 8:00–12:00
+66	Nachbau eines Tempels			1789	2863			Fr–So 11:00–17:00
+67	Sankt-Castor-Blick			1840	2975
+37	Belle Etage "Wellness, Wein & Wohlfühlen"			1807	2992			10:00–19:00
+78	Atelier Marotte	Am Buttermarkt 6	Treis-Karden	1838	3008
+66	Stiftsmuseum	Kernstraße 8	Treis-Karden	1839	3015			Mai–Okt: Fr, Sa, So 15:00–17:30
+67	Aussichtspunkt Eierberg			1807	3093
+67	Morshausener Eselchen			1833	4313
+67	Teufelskanzel			1848	4754
+86	Bürgerhaus Auderath	Gartenstraße 1	Auderath	1881	32		www.auderath.de
+56	Stall Waldfrieden	Waldfrieden 3	Auderath	1927	117
+41	Sportplatz Auderath			1899	145
+67	Kompuskopf			1882	3064
+67	Krabauns Kopf			1879	3254
+67	Simonts Kopf			1883	3320
+67	Druidenstein Aussichtsplattform			1902	3737
+67	Druidenstein Kreuz			1902	3741
+67	Beulslay			1948	4648
+67	Mermuther Eck			1870	4660
+67	Vogelsang			1862	4772
+67	Peterslay			1853	4809
+24	Physiotherapie-Praxis Gilles	Im Steinacker 16	Illerich	2008	1746	02653 9119455	physiotherapie-gilles.de
+86	Bürgerhaus	Kastorstraße 2	Illerich	2001	1794
+86	Bürgerhaus	Hauptstraße 18	Wirfus	1995	2061
+67	Georgslay			2000	2249
+67	Panoramablick in den Hunsrück			2011	3939
+67	Jagdhaus			2004	4123
+38,44,42,41	Niederkirchspielhalle Oppenhausen	Pastor-Wiegand-Straße 5	Boppard	2035	4900		sve-o.de
+86	Bürgerhaus			2143	177
+67	Haldenpanorama			2118	767
+60	St. Sebastianus Schützenverein 1887 Binningen e.V.			2053	2362
+67	Blick zur Burg Eltz			2063	3291
+67	Burg Eltz			2065	3344
+67	Blick zur Burg Eltz			2073	3367
+67	Moselblick			2081	3901
+67	Kreuzblick			2125	3921
+67	Maringelblick			2100	3960
+67	Ehrenburgblick			2082	4480
+67	Kanzel			2130	4917
+67	Buchhöller Kopf			2146	4940
+67	Pankratiusblick			2141	4968
+56	Reitanlage Maria-Schacht			2153	800	017670028734	www.maria-schacht.de
+67	Pommerbach Aussicht			2171	1702
+24	Physioteam Gemeinschaftspraxis	Hainbuchenstraße 4	Hambuch	2236	1777	02653 912961
+52	Boule-Platz			2230	1802
+44	8-eckige Tischtennisplatte			2243	1829
+38,60	Schützenhalle Dünfus			2228	2339
+86	Bürgerhaus	In der Hohl 3	Forst (Eifel)	2185	2502
+86	Jugendraum			2204	2786
+67	Moselpanorama - Säßchen			2249	4228
+67	Ehrenmal			2239	4426
+67	Gilbertslay			2225	4451
+67	Talblick			2195	4682
+67	Grünemühle-Blick			2190	4724
+39	SG Vordereifel			2333	698
+87	Kulturverein e.V. Helmut Bettiner			2302	1283
+30	Naturheilpraxis Ruth Schneider	Pommerbachstraße 6	Kaisersesch	2289	1314	02653 913200	www.naturheilpraxis-ruthschneider.de	Termine nach Vereinbarung
+86	Mehrgenerationenhaus Schieferland Kaisersesch	Bahnhofstraße 47	Kaisersesch	2303	1320	02653 9151731		Mo–Mi 9:00–12:30, 14:00–17:00; Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:00; Feiertag zu
+24	Praxis für Physikalische Therapie	Bahnhofstraße	Kaisersesch	2307	1321	02653 8805	http://www.massage-kaisersesch.de	Termine nach Vereinbarung
+26	Praxis Stein Ergotherapie	Eichenstraße 5	Kaisersesch	2314	1328	02653 910755	www.ergotherapie-kaisersesch.de	Termine nach Vereinbarung
+1	Praxis für Zahnmedizin Awad	Eichenstraße 7	Kaisersesch	2316	1329			Mo–Fr 8:00–12:00; Mo–Do 14:00–18:00
+37	Eiszeit-Kältesauna	Amselweg	Kaisersesch	2341	1339	01573 9693289	http://www.eiszeit-kaisersesch.de
+1	Zahnärztin Gabriele Henneberger	Erlenweg 11	Kaisersesch	2318	1344	02653 910502		Termine nach Vereinbarung
+73	Musikschule Wagner	Bahnhofstraße 14	Kaisersesch	2305	1362	0261 9734244	http://www.musikschulewagner.de
+30	Heilpraktikerin Johanna Palm			2288	1362	02653 8299		Termin nach Vereinbarung
+30	Gemeinschaftspraxis für Naturheilkunde	Bahnhofstraße 7A	Kaisersesch	2300	1367	02653 6677	www.naturheilpraxis-wilhelmy.de	Termin nach Vereinbarung
+30	Naturheilpraxis Ellen Berenz-Wilhelmy	Bahnhofstraße 7	Kaisersesch	2302	1368	02653 913915		Termine nach Vereinbarung
+24	Physiozeit - Dorner & Melzer	Masburger Straße 1c	Kaisersesch	2308	1369	02653 3306		Mo, Mi, Fr 7:00–20:00; Di, Do 7:00–19:30
+23	Gemeinschaftspraxis Isolde & Uwe Kramer	Im Bliesblink 18	Kaisersesch	2321	1371	02653 3444	http://www.praxis-kramer.com	Mo–Fr 8:00–12:00; und nach Vereinbarung
+30,28	Edith Marra - Heilpraktikerin der Psychotherapie	Bahnhofstraße 3	Kaisersesch	2300	1374	02653 910264
+28	Psychotherapeutische Praxis Karczewski	Bahnhofstraße 2	Kaisersesch	2302	1377	02653 911272		Termine nach telefonischer Vereinbarung
+6	Augenzentrum Kaisersesch	Bahnhofstraße 1	Kaisersesch	2298	1380	02653 913913	augenzentrum-kaisersesch.de	Di, Do 8:00–12:00, 13:00–16:00; Mo, Mi, Fr 8:00–13:00
+0	Praxis für allg. Medizin Dr. med. Paul Johann	Masburger Straße 2	Kaisersesch	2301	1383	02653 98950		Mo–Fr 7:30–13:00; Di 17:00–19:00
+24	Krankengymnastik Barbara Miesen	Hinter der Mauer 5A	Kaisersesch	2318	1407	02653 910420
+28	Dipl.-Päd. Andrea Binder	Koblenzer Straße 58	Kaisersesch	2304	1407	02653 2650048		Mo–Fr 10:00–12:00, 14:00–19:00; Termine nach Vereinbarung
+0	Dr. med. Christiane Buff	Cochemer Straße 13	Kaisersesch	2288	1407	02653 6006		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+38,42	Vereinsheim TUS Kaisersesch, Abt. Tennis	Pankratiusstraße	Kaisersesch	2349	1408
+1	Zahnarztpraxis Dr. med. dent.Gerhard Feige			2298	1415	02653 910880		Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 14:00–17:00
+0	Dr. med. Olaf Möller		Kaisersesch	2299	1416	02653 7660	http://www.praxis-dr-moeller.de	Mo–Fr 8:00–12:00; Mo, Di 16:00–18:00; Do 14:00–16:00
+24	Physiotherapie Wehner-Helbach	Koblenzer Straße 40	Kaisersesch	2316	1418	02653 3679	http://wehner-helbach.de
+66	Heimatmuseum	Balduinstraße 7	Kaisersesch	2308	1419		www.stadt-kaisersesch.de
+74	Misic & Friends e.V.			2315	1428
+28	Psychotherapeutische Praxis für Kinder und Jugendliche			2315	1429	02653 7169882		Termine nach Vereinbarung
+28	Dipl.-Päd. Andrea Binder Kinder- u. Jugendlichenpsychotherapeutin			2315	1429			Termine nach Vereinbarung
+72	Kath. öffentliche Bücherei St. Pankratius	Koblenzer Straße 30	Kaisersesch	2323	1429		eopac.net/BGX580054	So 10:30–11:30; Mi 17:30–19:00
+28	KJP Reuter	Gartenstraße 1	Kaisersesch	2297	1430	02653 913983	www.kjp-reuter.de	Termine nach Vereinbarung
+28	KJP Braun	Gartenstraße 1	Kaisersesch	2296	1431	02653 282804	www.kjp-braun.de	Termine nach Vereinbarung
+52				2329	1432
+24	Physiotherapie Thielen	Koblenzer Straße 21	Kaisersesch	2323	1433	02653 8855
+27,26	Praxisgem. für Logopädie & Ergotherapie Reichertz & Wingender	Gartenstraße 5	Kaisersesch	2302	1434	02653 910520	www.logo-ergo-kaisersesch.de
+3	Privatpraxis für Gynäkologie und Geburtshilfe Dr. med. Bettina Nowak	Koblenzer Straße 22	Kaisersesch	2330	1435	02653 7189894	praxisnowak.de/gynaekologie/	Mo–Fr 8:00–18:00
+0	Praxis für Allgemeinmedizin Dr. med. Martin Nowak	Koblenzer Straße 22	Kaisersesch	2331	1436	02653 7189898	praxisnowak.de/allgemeinmedizin/	Mo–Fr 8:00–12:00; Mo–Di, Do–Fr 15:30–17:30
+28	Dr. phil. Richard Wagner			2328	1438	026537169738
+67	Huppe			2312	1444
+67	Panoramablick			2298	1501
+60	St. Sebastianus Schützenbruderschaft Hambuch 1894 e.V.			2280	1673		schuetzenbruderschaft-hambuch.jimdo.com
+30	Naturheilpraxis Sabine Trumpler	Brunnenstraße 1	Hambuch	2254	1820	02653 9169259		Termine nach Vereinbarung
+30	Naturheilpraxis Lydia Trierweiler	Brunnenstraße 1	Hambuch	2255	1822	02653 7179592		'Termine nach Vereinbarung
+39	Sporthalle Hambuch			2283	1869
+38,60	Schützenhalle			2349	2334
+86	Bürger- und Feuerwehrgerätehaus Wierschem	In den Wiesen 2	Wierschem	2259	3471
+44				2260	3473
+41,46	Sportplatz Wierschem			2305	3530
+67	Kreuzlay			2296	4149
+67	Rabenlay			2283	4296
+39	Alzbach-Stadion			2342	4372
+37	Parkhotel Krähennest Spa			2299	4410			Mo–Do 11:00–19:00; Mo–Do swimming pool
+67	Hubertushöhe			2260	4468
+67	Teufelslay			2337	4503
+67	Johannsblick			2339	4535
+72	offener Bücherschrank der Gemeinde Masburg			2415	1175			Immer offen
+33	Olympia 2000 Fitness Center			2397	1192
+60	Schützenhalle			2361	1311
+41	Waldsportplatz			2390	1359
+24,25	Osteopathie &Physiotherapie Monika Martin	Schwalbenweg	Kaisersesch	2357	1377	02653 914333		Termine nach Vereinbarung
+24	medactiv Physio GmbH	Wilhelm-Conrad-Röntgen-Straße 4	Kaisersesch	2359	1494	02653 3330	kaisersesch.medactiv-physio.de
+33	Hill-Fitness	Düngenheimer Weg 2	Kaisersesch	2377	1511	02653 7177470	www.hill-fitness.de	Mo–Fr 6:00–0:00; Sa–So 9:00–18:00; Feiertag Abweichend (nach Aushang)
+28,30	Junglas & Olbrich Heilpraktiker für Psychotherapie			2372	1544	02653 9168568	http://www.astrid-junglas.de
+86	Bürgerhaus	Borngasse 7	Gamlen	2396	2030
+63	Modellflugplatz			2384	2432
+86	Bürgerhaus Roes	Schulstraße 21	Roes	2435	2569
+67	Bergfried			2375	2879
+42	Tennisclub Münstermaifeld			2447	3551
+39	Turnhalle			2434	3625
+37	Lellmann			2354	4432			8:00–21:00
+67	Weißer Lay			2422	4776
+46				2354	4922
+86	Bürgerhaus			2542	86
+66	Nostalgikum	Lindenstraße 1	Uersfeld	2542	97
+86	Bürgerhaus	Hauptstraße 5	Kaperich	2497	243
+44				2494	735
+23	Praxis am Elztal	Am Franzgarten 17		2470	2216
+31	Kesinee's Wellness-Lounge			2480	2244	02653 7179012
+40	Erlebnisbad Münstermaifeld			2457	3579
+66	Heimat- und Erlebnismuseum Münstermaifeld	Münsterplatz 4	Münstermaifeld	2470	3624		www.muenstermaifeld.de/museen/heimatmuseum
+1	Dr. med. dent. Klaus Roth	Münsterplatz 6	Münstermaifeld	2471	3627	02605 4910
+66	Archäologisches Museum Maifeld	Münsterplatz 6	Münstermaifeld	2471	3628		www.muenstermaifeld.de/museen/archaeologisches-museum
+0	Landarztpraxis Dr. Simon	Frankenstraße 1	Münstermaifeld	2464	3644		http://www.landarzt-dr-simon.de
+67	Burgenblick			2452	4412
+86	Bürgerhaus	Schulstraße 1	Alken	2471	4485
+60	Schützenhalle			2494	4544
+67	Kurfürsten-Ruh			2525	4589
+39	Modellflugplatz			2547	4756
+24	Praxis für Physiotherapie Tatjana Osterholz	Hauptstraße 12	Kalenborn	2594	798	02653 7179197	www.physiotherapie-osterholz.de	Termine nach Vereinbarung
+38	Vereinsheim Sportverein Urmersbach			2586	1278
+40	Zeno Bad			2640	1525
+39	Hundesportverein Düngenheim e.V.			2633	1800
+67	Ausoniusstein			2613	4383
+67	Moselblick			2602	4398
+67	Aussichtspunkt			2624	4403
+23	Timmermanns	Im Klos 62	Oberfell	2638	4501		www.hausarztpraxis-oberfell.de
+86	Bürgersaal	Schulstraße 8	Retterath	2711	176
+67	Sonnenalm			2665	2092
+39	Alter Sportplatz			2743	2209
+60	Schützenhalle			2694	2595
+86	Dorftreff			2670	3936
+44				2671	3973
+45				2668	3976
+66	Römisches Museum			2836	829
+67	Hochbermel			2822	934
+86	Bürgerhaus	Polcher Straße 1	Kehrig	2800	2227
+67	Achterbusch Blick			2782	4305
+46				2821	4497
+67	Hubertushöhe			2810	4519
+39	Turnhalle Lehmen			2835	4522
+67	Hitzlay			2795	4638
+67	Röderkapelle			2762	4689
+67	Thürelzblick			2863	1415
+67	Pfadfinderkreuz / Bank			2887	3416
+50				2880	3748
+52				2878	3748
+38	Vereinsheim SV OG Rüber			2863	3839
+67	Im Winkel			2940	4483
+66	Historisches Wein- & Heimatmuseum Gondorf	Von der Leyen-Platz 1a	Kobern-Gondorf	2914	4587		www.kultur-heimatverein-gondorf.de/wein-heimatmuseum
+67	Aussichtsturm Mönch-Felix-Hütte			2925	4662			Immer offen
+56	Reiterpension Karduck	Ackerweg 1	Anschau	3024	746	026561443	www.reiterpension-karduck.de/home/
+38,60	St. Matthias Haus			2997	940
+67	Burgruine Burg Löwenburg			3004	1604
+66	Heimatmuseum Christinas Stube	Im Bienengarten 6	Polch	3027	3053		heimatmuseum-polch.de
+52				3042	3105
+33	Fitnesstreff Lothar Noll	Klöppelstraße 17	Polch	3001	3112
+86	Forum Polch			3032	3209
+38,60	Schützenbruderschaft St. Sebastianus 1214 e.V. Polch			2983	3255
+39	MSC Dreckenach			2960	4186		msc-dreckenach.de
+54	Indoor Abenteuer Golf Kobern-Gondorf			3024	4611		www.abenteuergolf-kobern-gondorf.de	Mo–Fr 14:00–18:30; Feiertag, Sa, So 11:00–18:30
+38,57	Wassersportclub Untermosel e.V.			3028	4615
+56	Thomashof			3116	2085
+33	Fit-Up Sportcenter			3074	3058
+23	Praxis Dres. med. Armin Lay & Kristina Lante	Untermarkstraße 6		3060	4584		http://www.hausaerzte-kobern-gondorf.de
+23	Gesundheitszentrum Dieblich	Bundesstraße 20	Dieblich	3145	4672		gz-dieblich.de
+87	Treverer	Kirchstraße	Dieblich	3117	4674		www.stamm-treverer.de
+38,60	Schützenhalle Luxem			3214	1116
+38,60	Schützenhalle			3173	1599
+67	Lindbüscheck			3182	1641
+44				3218	2192
+30	Naturheilpraxis Golumbeck			3217	2286		naturheilpraxis-golumbeck.de
+39	Sporthalle "In der Weiersbach"			3240	2287
+33	Fit-Up Sportcenter	Polcher Straße 166	Mayen	3190	2346	02651 903420	fit-up-sportcenter.de	Mo–Fr 8:30–22:00; Sa, So 10:00–16:00
+52				3160	2399
+83	Gartenbauverein Mayen			3235	2419
+67	Nette-Viadukt			3175	2767
+67	Aussichts- und Rastplatz "Burgkopf"			3213	2827
+56	Nettehof			3248	2847		www.nettehof.de
+67	Aussichts- und Rastplatz Nettehof			3215	2882
+67	Aussichts- und Rastplatz "Im Burgberg"			3218	2914
+67	Felssporn Kretzer's Lay			3248	2922
+56	Trimbser Mühle	Hauptstraße 1	Trimbs	3224	2975		www.trimbsermuehle.de
+67	Kastesch Bersch			3246	3033
+67	Trimbser Schweiz			3244	3041
+67	Antike Treppe			3235	3054
+67	Aussichts- und Rastplatz "Mühlenberg"			3231	3055
+86	Bürgertreff „Off‘m Eck“	Köhlerstraße 5		3202	3489
+44				3171	4751
+52	Boulodrome			3162	4779
+67	Blums Lay			3177	4944
+86	Bürgerhaus	Hauptstraße 4a	Nitz	3332	224
+67	Ausblick am Lebensturm, alte Hexenverbrennungsstätte			3286	723
+49	Freiraum Kletterwald Vulkanpark			3338	1718	02622 9869260	kletterwald-vulkanpark.de
+44				3284	2083
+45				3286	2134
+21	Dialyse Mayen	Kelberger Straße 39	Mayen	3257	2172	02651 901880	my-niere.de	Mo 7:00–17:00, Di 7:00–12:00, Mi 7:00–17:00, Do 7:00–12:00, Fr 7:00–17:00, Sa 7:00–12:00
+87	DRK Kreisverband Mayen-Koblenz e.V.	Westbahnhofstraße 7	Mayen	3276	2172	026 51 70 08 0	www.mayen-koblenz.drk.de
+23	Onkologie Mayen-Koblenz	Kelberger Straße 39	Mayen	3256	2173	02651 701250	haematologie-onkologie-mayen-koblenz.de	Mo–Do 7:45–16:00, Fr 7:45–13:00
+36				3346	2174
+22	Gemeinschaftsklinikum Koblenz-Mayen St. Elisabeth Mayen			3254	2181
+72	Stadtbücherei Mayen	Boemundring 6	Mayen	3279	2189			Di, Mi, Fr 9:00–17:00; So, Feiertag zu
+1	Praxis Dr. Rott und Brinker	Habsburgring 76	Mayen	3302	2190	02651 43781	www.rott-brinker.de	Mo–Fr 8:00–12:00, Mo 13:30–17:30, Di 13:30–19:00, Do–Fr 13:30–17:30
+1	Zahnärzte am Ring	Habsburgring 66	Mayen	3305	2195	02651 76454	www.zahnaerzteamring66.de
+0	Dr. Büttner, Allgemeinmediziner	Im Möhren 1	Mayen	3307	2198	02651 2272		Mo 8:00–17:00; Di, Do 8:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+1	Zahnarzt Andreas Schäfer	Rosengasse 12	Mayen	3288	2204	02651 902530		Mo, Di, Do 8:00–12:00, 15:00–18:00, Mi, Fr 8:00–12:00
+40	Nettebad	Bachstraße 44	Mayen	3342	2205
+77	Volkshochschule Mayen	Rosengasse 2	Mayen	3299	2207
+29	Podologische Praxis Daraio	Wittbende 8	Mayen	3316	2207	02651 705 41 08	www.nicole-daraio.de	Mo–Do 8:00–15:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+67	Goloturm			3267	2207
+33	Medlon	Marktplatz 32-34	Mayen	3276	2208		http://www.medlon.de
+2	Apeldorn Kieferorthopädie	Am Wittbender Tor 1	Mayen	3306	2209	02651 730 21	http://www.apeldorn.de	Mo–Mi 8:15–12:15, 13:15–18:00; Do 8:15–12:15, 13:15–17:30
+66	Eifelmuseum			3266	2209		www.mayen.de/kultur-tourismus/tourismus/eifelmuseum/	Sa–Do 10:00–17:00
+35	EWTO-Schule Mayen	Stehbach 25	Mayen	3304	2211
+52				3261	2214
+39	Sen5	Bachstraße 40	Mayen	3330	2214	02651 4010144	www.sen5.de
+81	MY Makerspace	Göbelstraße 12	Mayen	3294	2220	02651 7011941	mymakerspace.de	Di–Do 14:00–19:00
+46				3337	2221
+24	Physiotherapie Neidig	Brückenstraße 21	Mayen	3306	2227	02651 2367
+33	M.A.N.D.U.	Brückenstraße 13	Mayen	3303	2231	02651 4014916	www.mandu.de/Standorte/Mayen
+1	Zahnarzt Volker Rüth	Bäckerstraße 5	Mayen	3277	2233	02651 2265
+24	Praxisgemeinschaft für Physiotherapie Ingo Patscheider und Michael Schütz	Bleichenweg 5	Mayen	3328	2234
+1	Zahnarzt Dr. Mohamad Rezmeh	Marktstraße 29	Mayen	3303	2235	02651 7427	www.zahnarzt-mayen.de	Mo, Di 8:00–12:30; Mi, Fr 8:00–14:00; Do 8:00–12:30, 13:30–19:00
+87	DRK Ortsverein Mayen e.V.	Neustraße 18	Mayen	3279	2235	02651 3904	www.ov-mayen.drk.de
+73	Musikschule Böckling	Entenpfuhl 10	Mayen	3287	2237	02651 705499	www.xn--musikschule-bckling-26b.de
+10	Gemeinschaftspraxis Engels u. Ewald			3289	2238			Mo–Fr 8:00–12:00; Mo–Di, Do 15:00–17:00; Feiertag zu
+31	Siht Wat Pho			3306	2239
+34,33	LEONINA Reformer Pilates	Brückenstraße 14	Mayen	3302	2240		taplink.cc/leonina	Mo 17:00–19:00; Di 18:00–20:00; Mi 7:00–8:00; Do 17:00–20:00; Fr 9:00–10:30, 17:00–18:30; Sa, So 9:00–12:00
+6	Dr. med. W. Dunkel u. Dr. med. G. Hart-Runkel			3278	2240			Mo–Di, Do 7:30–17:30; Mi, Fr 7:30–12:00; Feiertag zu
+31	Bin Nee Thaimassage	Neustraße 9	Mayen	3274	2242
+27	Praxis für Logopädie Nicole Engels	Im Keutel 35	Mayen	3298	2246	02651 498 92 85	http://www.mylogopraxis.de
+86	Kultur- und Vereinsheim Mayen	Brückenstraße 1	Mayen	3299	2247
+86	Jugendhaus Mayen	Im Hombrich 3	Mayen	3288	2248	02651 904787
+24	Praxis für Physio- und physikalische Therapie Junglas			3269	2253	+2651700042	www.physiomayen.de
+17	Dr. med. S. Lutherer u. C. Lutherer			3267	2254	02651 77881	www.urologie-lutherer.de	Mo–Fr 8:00–12:00; Mo–Di, Do 15:00–17:00; Feiertag zu
+1	Dr.med.dent. Dax	Wasserpförtchen 6	Mayen	3287	2254	02651 900 380	http://www.zahnarztpraxis-dax.de	Mo–Do 8:00–12:00, 14:45–18:00; Mi, Fr 8:00–12:00
+80	Corso	Koblenzer Straße 25	Mayen	3301	2273		http://www.corso-mayen.de
+23	Dr. med. Vitali Franzen	Alleestraße 1	Mayen	3285	2276
+28,30	Anna Katharina Bethmann Heilpraktikerin für Psychotherapie Mayen Frei-Raum	Konner Pfad 3	Mayen	3270	2300	0178 1411202	mein-frei-raum.de
+0,17	Arztpraxis Dr. med. Carsten Schauerte	St.-Veit-Straße 36	Mayen	3288	2306	02651 7013583	http://www.schauerte-mayen.de	Mo–Fr 8:00–12:00; Mo 12:00–13:00 Hausbesuche; Di, Do 15:00–17:00; Fr 15:00–16:00 nach Vereinbarung
+0	Arztpraxis Thomas Wilbert	An der Lay 14	Mayen	3323	2346	02651 73723	http://praxis-wilbert.de
+66	Erlebniswelten Grubenfeld	An den Mühlsteinen 7	Mayen	3329	2378	02651 491506	www.mayen.de/Tourismus-und-Events/Museen/Erlebniswelten-Grubenfeld/	Feiertag, Di–So 10:00–17:00
+38,60	Bogenschützenverein			3346	2407
+39	Shape	Alter Andernacher Weg	Mayen	3302	2450
+62	BattleKart Mayen-Koblenz			3304	2465
+65	Tolli-Park	Nikolaus-Otto-Straße 11	Mayen	3344	2645		www.tolli-park.de
+60	St. Sebastianus Schützenbruderschaft			3309	2795
+39	Angelsportanlage ASV - Biss auf Biss e. V. - Mayen-Hausen			3250	2801	02651 48276	www.mayen.de/strukturierte-daten/sportanlagen/angelsportanlage-angelsportverein-biss-auf-biss-hausen/
+67	Rast- und Aussichtsplatz "Kretzer's Lay"			3251	2926
+67	Aussichtspunkt Burberg			3289	2953
+67	Hochkreuz			3345	3157
+56	Erlenberghof			3285	3280
+67	Nettetalblick			3338	3564
+45				3409	38
+66	Heimat- & Bauernmuseum			3416	783
+52				3426	804
+1	Praxis Beata Schmitt	Fernblick 10	Mayen	3396	1642	02651 4952125	http://xn--schmitt-kieferorthopdie-f8b.de
+67	Bürresheimblick			3395	1913
+36				3425	1989
+45				3372	2118
+42	Tennishalle			3369	2126
+39	TuS-Platz			3362	2144
+39	Waldstadion			3415	2469
+67	Goloring			3399	4409
+40	Hotel und Kongresszentrum Wanderath			3510	414
+39	Sportpark Baar			3470	481
+67	Nitztalblick			3458	1581
+67	Bürresheim Blick			3485	1831
+87	DRK Ortsverein Ettringen	Mayener Straße 23a	Ettringen	3537	2221
+49	Kletterpark Ettringer Lay			3465	2230
+39	Schulsportanlage	Schulstraße 2	Kottenheim	3481	2580
+86	Bürgerhaus			3471	2592
+39	Jakob-Vogt Stadion			3466	3745
+39	Wernerseckhalle			3497	3867
+1	Dr. Weyer			3494	3909
+0	Dr. med. Massoud Osmani	Koblenzer Straße 1	Ochtendung	3495	3911	02625 9545383
+50				3537	3948
+66	Grube Bendisberg			3607	1024	02655 962996	http://grube-bendisberg.de
+67	Nitzblick			3573	1404
+63	Modellflugplatz St. Johann			3553	1881
+67	Blick Silbersand			3599	1962
+67	Fernblick 90km			3602	2025
+67	Hochsimmerturm			3602	2025
+67	Simmer-Hütte			3600	2054
+67	Fernblick zum Rheintal			3606	2055
+56	Reitsportcenter Ettringen			3633	2224
+39	Mehrzweck-Halle			3599	2743
+62	Airfield Art Kart - Mendig City	Am alten Fort 110	Mendig	3591	3072		www.kart.art	Do, Fr 15:00–21:30; Sa, So 13:30–21:30
+56	Eichenhof		Bassenheim	3590	4498	02625 3089995	www.eichenhof-bassenheim.de
+60	Schützenhalle			3566	4518
+23	Therapiezentrum für Suchtkrankheiten	Hospitalstraße 16	Bassenheim	3607	4574
+66	Martinus Museum	Walpot-Platz 3	Bassenheim	3606	4596
+33	fit+ Bassenheim	Koblenzer Straße 48	Bassenheim	3596	4615		bassenheim.fitplus-club.de
+63	Modellflugplatz			3554	4965		mfg-koblenz.de
+67	Brünnchen			3704	57
+86	Jugendhaus			3695	718
+86	Bürgerhaus Kirchwald	Escher Straße 40	Kirchwald	3712	1551
+67	Traumblick Sulzbusch			3732	1945
+67	Aussichtspunkt Genovevahöhle			3725	2173
+67	Fernblick Traumpfad			3696	2182
+39	Kreissporthalle Mayen-Koblenz-Kreis	Fallerstraße 65	Mendig	3698	2665
+44				3732	2705
+72	Stadtbücherei			3718	2801
+31	Tipa Massage			3729	2804			Mo–Fr 10:00–19:00; Sa 10:00–16:00
+30,25	Tim Siekmann Praxis für Osteopathie			3724	2814
+26	Praxis Bell			3724	2815
+23	Dr. Wüstenberg, Siebold	Bahnstraße 52	Mendig	3703	2844		www.praxis-siebold-wuestenberg.de
+1	Wesselmann			3702	2865			Mo–Di 7:15–11:15, 14:00–16:30; Mi 7:15–11:15; Do 7:15–11:15, 14:00–16:30; Fr 7:15–11:15
+42	Padelarena Mendig			3663	2964		www.padelarena-mendig.de
+33	Vitafun Fitnessstudio	Robert-Bosch-Straße 5	Mendig	3661	2974
+86	Bürgerhaus	Schulstraße 6	Arft	3836	843
+67	Wabelsbergblick			3846	979
+67	Aussicht Nettetal			3836	1028
+67	Falklayblick			3827	1227
+56	Roderhöfe			3794	2073	0177 2752190
+54	Minigolf am Hansa-Hotel	Laacher-See-Straße 11	Mendig	3804	2776	02652 97080	www.mendighansahotel.de/minigolf.html
+40	Vulkanbad Mendig	Laachgraben	Mendig	3826	2799	02652 52438	www.stadt-mendig.de/vulkanbad-mendig	Di–So 10:00–19:00 nur bei gutem Wetter
+66	Vulkan Brauerei			3774	2821
+66	Lava-Dome	Brauerstraße 1	Mendig	3757	2827	02652 939922 2	www.lavadome.de	Di–So 10:00–17:30
+39	Junglas Baumaschinen Stadion			3767	2829
+66	Museumslay			3791	2868		http://www.lava-dome.de/staticsite/staticsite.php?menuid=9&topmenu=9	Immer offen
+45				3828	3988
+56	RZV Saffig und Umgebung	Plaidter Straße 6	Saffig	3804	4136		saffig.de/freizeit
+86	Jugendzentrum Saffig			3790	4145
+22	Barmherzige Brüder Saffig	Hauptstraße 33	Saffig	3779	4196		http://www.bb-saffig.de
+63	MFC Pellenz 1975			3794	4366		www.mfc-pellenz.de	Mo–Sa 8:00–20:00; Feiertag, So 9:00–13:00, 15:00–19:00
+24	Tierphysio Bianca Gesellgen	Mühlenstraße 3	Mülheim-Kärlich	3823	4966	0160 70006640	www.tierphysio-bg.de
+67	Kaiser-Wilhelm-Turm			3861	113
+66	Classic-Race Museum			3904	288		classic-race.de	Sa, So 10:00–17:00
+67	Riethelkreuz			3875	1508
+36				3918	1637
+67	Udelsheck			3866	1736
+38	Vereinshaus TV Rieden	Am Schorenberg 18	Rieden	3920	1849
+67	Maifeldblick			3886	2061
+38,60	Schützenhalle	Gänsehalsstraße	Bell	3899	2191
+44				3870	2717
+50				3892	3367
+1	Zahnarztpraxis Georg Wojtkowiak	Am Römerbrunnen 5	Kruft	3873	3485	026526641	www.zahnarzt-kruft.de	Mo, Do 8:00–13:00, 14:30–18:00; Di 8:00–13:00, 14:30–19:00; Mi, Fr 8:00–13:00; Feiertag zu
+45				3871	3838
+31	Thai Massage	Alter Kirchplatz 4	Plaidt	3909	3898
+77	VHS Plaidt		Plaidt	3883	3908		www.kvhs-myk.de/ueber-uns/unsere-aussenstellen/vhs-plaidt.html
+50				3874	3909
+45				3869	3942
+23	Dr. Maisant-Gehrke/Dr. Höfer	Miesenheimer Straße 12b	Plaidt	3911	3942
+40	Freibad Pellenz	Rauscherstraße 98	Andernach	3890	4074	02632 5674	www.pellenz.de/freibad-pellenz
+46				3893	4079
+60	Schützenbruderschaft St. Sebastianus			3903	4776
+45				3893	4876
+1	Zahn/Mund/Kiefer	Kurfürstenstraße 86	Mülheim-Kärlich	3891	4921
+33	Outdoorsport Personaltraining , RehaSport Susanne Wolf	Reihe Bäume 15	Mülheim-Kärlich	3929	4977		www.susannewolf-gpt.de
+1		Kurfürstenstraße 13-19	Mülheim-Kärlich	3880	4985
+5	Gemeinschaftspraxis C&G	Kurfürstenstraße 13 - 19	Mülheim-Kärlich	3881	4985	02630 957229
+52				4043	2511
+72	Bibliothek			4010	2517
+67	Aussichtspunkt Laacher See			4038	2812
+67	Teufelskanzel			4006	2957
+66	Römerbergwerk Meurin	Nickenicher Straße	Kretz	3963	3533		www.roemerbergwerk.de
+56	Reitanlage Birkenhain			4046	3997
+86	Bürgerhaus Miesenheim			3969	4042
+39	TV Miesenheim			4019	4168		tvmiesenheim.de
+52				4023	4172
+60	Schützenhalle			3955	4176
+60	St. Sebastianus Schützenbruderschaft			4030	4597
+86	Bürgerhaus	Hauptstraße 2	Kettig	3977	4610		kettig.org
+0	Praxis für Allgemeinmedizin F. Al-Nasiri	Bachstraße 16	Kettig	3964	4626	02637 5522
+45				4022	4696
+40	Tauris Freizeitbad			3962	4958	02630 955970	www.tauris.net
+42	Tenniszentrum Zeidan	Judengäßchen 1	Mülheim-Kärlich	3973	4989	02630 3313	http://www.tennisschule-zeidan.de
+46				3975	4994
+86	Jugendhaus Mülheim-Kärlich	Judengäßchen 9	Mülheim-Kärlich	3977	4994	02630 964644	muelheim-kaerlich.de/pages/einrichtungen/jugendhaus.php
+40	Freizeitbad Brohltal	Hommersbergstraße 95	Weibern	4129	1304	02655 3223	www.freizeitbad-brohltal.de	10:00–22:00
+39	Robert-Wolff-Halle			4053	1424
+67	Katzenkopf			4077	1433
+66	Tuffsteinmuseum	Tuffsteinstraße	Weibern	4083	1503
+1	Zahnarztpraxis Dr. Oliver Cordes	Bahnhofstraße 93	Weibern	4087	1527	02655 2420	zahnarzt-cordes.de	Mo 8:00–11:30, 14:00–16:30; Di, Do 8:00–11:30, 14:00–18:30; Mi, Fr 8:00–11:30
+57	Bootsverleih Laacher See / Maria Laach			4066	2566		www.maria-laach.de/bootsverleih/	Apr–Sep 10:00–18:00
+58,57	Laacher See			4126	2705
+67	Aussichtspunkt auf Laacher See (wenn Bäume ohne Laub)			4074	2902
+38,60	Schützenhalle			4148	3140
+42	Sportpark			4101	4548
+39	Stadthalle Weißenthurm	Kirchstraße 3	Weißenthurm	4132	4610	02637 92020
+52	Boulodrome Weißenthurm			4130	4655
+77	Volkshochschule der Verbandsgemeinde Weißenthurm	Kärlicher Straße 4	Weißenthurm	4076	4719
+56	Kuhnigks Ranch			4224	789
+39	Leyberghalle	Leyberggasse 6	Kempenich	4191	1225
+56	Appentalerhof			4208	1707
+57	Segel Club Laacher See			4203	2626		www.sclm.de/Willkommen.html
+44				4232	2706
+4,5	Bell			4232	4007
+6	Augenzentrum Andernach	Buchenstraße 5	Andernach	4195	4062	02632 946880	augenzentrum-andernach.de	Mo, Di, Do 7:30–12:00, 13:00–17:00; Mi 7:30–12:00; Fr 7:30–12:00, 12:30–14:00
+50	Skatepark JUZ			4249	4236
+46				4242	4352
+50				4172	4497
+45				4170	4501
+60	St. Hubertus-Schützenhalle			4169	4518
+67	Pegelturm			4243	4575
+39	Neuwieder Kanu-Club 1920 e.V.			4242	4584		www.nkc-neuwied.de
+52				4234	4599
+86	Bürgerhaus			4323	220	02691 7741	herschbach-eifel.webnode.page/kopie-von-reiseratgeber/
+86	Bürgerhaus			4265	1492
+67	Geysir-Blick			4340	2207
+30	Heilpraktikerin Sabine Raquet Heilpraktiker			4337	2425	02636 80 74 296	www.heilpraktikerin-sabine-raquet.de
+46				4273	2509
+44				4272	2510
+67	Lydia-Turm			4270	2725
+60	St.-Hubertus-Schützenverein Wassenach 1930			4271	2780
+42	Klieburghalle	Zehntgasse 10	Wassenach	4338	2816
+67	Nastberg			4301	3423
+1	Kirchberg-Klinik MVZ			4283	3807	02632 94680	www.zahnklinik-andernach.de	Mo–Do 7:00–20:00; Fr 7:00–18:00; Sa 9:00–13:00; Feiertag zu
+19	Fernando Montenegro			4284	3808	02632 989189	www.drmontenegro.de
+37	Monte Mare Sauna & Spa	Klingelswiese 1	Andernach	4265	3848			Mo–Sa 9:00–22:00; So 9:00–20:00
+48	Monte Mare			4265	3848
+22	Klinisches Zentrum			4286	3965
+22	Rhein-Mosel-Fachklinik			4277	3977
+66	Johann Winter-Museum Heilkundemuseum e.V.			4347	3979
+30	Heilpraktikerin Ulrike Heyl			4346	3980
+23	Rhein-Mosel-Fachklinik Andernach			4284	3993	02632 407 0	www.rhein-mosel-fachklinik-andernach.de
+24	Physiotherapie Wermann			4349	4022
+1	MundWerk			4350	4023
+8	Klein	Breite Straße 70	Andernach	4346	4023	02632 45891	www.orthopaedie-klein.de
+15,16	Sackenheim			4348	4025
+0	Dörr			4344	4027
+15	Nadermann			4344	4027
+23	Keppler			4343	4027
+17	Koriakovskiy			4346	4031
+30	Fachpraxis für Hypnosetherapie			4343	4033	02632 7382852	hypnosetherapie-kesselem.de	Mo–Fr 8:00–17:00
+5	Nickolay-Neuser	Breite Straße 88		4342	4035
+3	Canan Azak			4339	4044			Mo–Fr 8:00–12:30, Mo, Di 15:00–18:00
+81	haxko	Kurfürstendamm 1	Andernach	4345	4045		haxko.space	3. Sa im Monat 19:30–23:00 LUG MYK; 1. Di im Monat 19:30–23:00 Freifunk MYK; KW 01–53/2 Sa 18:00–1:00; KW 02–52/2 Fr 18:00–1:00
+73	Kreismusikschule	Breite Straße 109	Andernach	4337	4060	02632 957400	www.kms-myk.de
+26	Praxis Martina Vermassen Ergotherapie	Breite Straße 113	Andernach	4334	4062	02632 949510
+45				4324	4067
+26	Ergotherapie Anja Schneider-Kohl	St.-Thomaser-Hohl 54	Andernach	4299	4081	02632 1355	www.ergotherapie-andernach.de
+39	Sporthalle August Horch Schule			4318	4102
+87	Wagenbauerhalle			4337	4111
+38	Turner Bund 1867 e.V.			4252	4113
+37	Praxis Gouverneur	Schillerring 9		4317	4120		www.praxis-gouverneur.de/sauna-2/	Herrensauna Fr 9:00–19:00; Damensauna Do 12:00–19:00
+40	Hallenbad Andernach	Schillerring 9	Andernach	4317	4124	02632 298270	www.stadtwerke-andernach.de/und-mehr/hallenbad/	Mo 11:00–14:00; Di 8:00–18:00; Mi 8:00–21:00; Do 8:00–17:00; Fr 8:00–21:00; Sa 7:00–13:00; So 8:00–13:00
+33	24K Fitness			4343	4184
+39	Stadion SG 99 Andernach			4266	4200
+46				4259	4211
+40	Freibad Andernach	Stadionstraße	Andernach	4261	4222	02632 43685	www.andernach.de/stadt/sport-und-baeder/freibad/	Mo–So 10:00–19:00
+46				4256	4226
+38,42	DJK Tennis Andernach	Stadionstraße 73	Andernach	4281	4227		www.djk-tennis-andernach.de
+49	Freiraum Basecamp	Stadionstraße 77	Andernach	4269	4229	02632 9869260	www.freiraum-basecamp.de	11:00–21:00
+42	Tennishalle			4281	4229
+38,42	Andernacher Tennisclub 1926 e.V.	Stadionstraße 75	Andernach	4266	4233		www.andernacher-tennisclub.de
+42	PadelCity Andernach	Stadionstraße 87	Andernach	4265	4233			Mo–Fr 16:00–22:00, Sa 9:00–20:00
+42	Tennishalle Mittelrhein	Stadionstraße 75	Andernach	4269	4235
+86	Jugendzentrum Andernach	Stadionstraße 88	Andernach	4253	4241		www.juzliveclub.de
+45				4250	4243
+75	Schloss Tanzschule	Schloßstraße 4	Neuwied	4285	4552	026315118941	www.schlosstanzschule.de
+79	Schloßtheater Neuwied	Theaterplatz 3	Neuwied	4298	4557	02631 22288	schlosstheater.de
+29,8	Koch Orthopädie			4317	4572		www.ost-koch.com	Mo, Di, Do, Fr 9:00–18:00; Mi 9:00–13:00; Sa, So, Feiertag zu
+14	Diabetes Zentrum Neuwied			4317	4572	02631 969420	diazentrum.de	Mo–Do 7:30–17:00; Fr 7:30–14:00; Sa, So, Feiertag zu
+6	Augenzentrum Am Schloss			4315	4574	0263128018	www.augenzentrum-am-schloss.de
+29,8	Walter Orthopädie Schuhtechnik			4271	4574
+33	McFit			4309	4578	02631 9698798	www.mcfit.com/studio/neuwied	Immer offen
+72	Altes Rathaus/Stadtbibliothek	Pfarrstraße 8	Neuwied	4260	4579			Mo–Fr 10:00–18:00
+75	Implus Tanzschule			4308	4616	02631 9270599	impuls-neuwied.de
+8	Orthopädie am Rhein			4268	4618
+24	Physio-Fit			4269	4620
+66	Deutsches Flippermuseum	Hermannstraße 9	Neuwied	4307	4622	02631 358183	flippermuseum.eu	Sa–So 14:00–18:00
+80	Metropol	Heddesdorfer Straße 2	Neuwied	4304	4628	02631 24332	www.kinoneuwied.de
+73	Musikschule Neuwied	Heddesdorfer Straße 33	Neuwied	4331	4645	02631 3989 19	musikschule-neuwied.de/startseite.html
+22	Marienhaus Klinikum St. Matthias Neuwied	Marktstraße 104	Neuwied	4295	4649	02631 82 0	www.marienhaus-klinikum.de
+16	Johanniter-Zentrum für Kinder- und Jugendpsychiatrie			4252	4650	02631 3944 0	www.johanniter.de
+86	Mehrgenerationenhaus Neuwied	Wilhelm-Leuschner-Straße 5	Neuwied	4308	4654	02631 344596	mgh-neuwied.de	Mo–Do 9:00–12:30, 14:00–17:00
+45	Soccer Cage	Museumstraße 4a	Neuwied	4284	4675
+1	Deichstadtpraxis	Elisabethstraße 4	Neuwied	4257	4677	02631 978600	deichstadtpraxis.de
+22	Marienhaus Klinikum St. Elisabeth Neuwied			4276	4712	02631 82 0	http://marienhaus-klinikum.de
+66	Roentgen-Museum	Raiffeisenplatz 1a	Neuwied	4296	4718			Mo–Fr 11:00–17:00; Sa, So, Feiertag 14:00–17:00
+20	Radiologische Gemeinschaftspraxis Neuwied			4284	4802	02631 83 77 0	www.radiologie-neuwied.de
+33	WingTzun Gym	Insterburger Straße 1	Neuwied	4325	4819
+33	Five Star Fitness	Danziger Straße 3	Neuwied	4333	4845			Mo–Fr 8:00–23:00, Sa–So 9:00–21:00
+52	Boulodrom			4340	4983
+38,42,52	TC Rot-Weiss Neuwied e.V.	Krasnaer Straße 3	Neuwied	4336	4983		www.rot-weiss-neuwied.de/startseite
+38	CV Performance Group	Im Stiefelfeld 16	Niederzissen	4434	2282	02636 5379099	racing.cvpg.de
+39	Motorradfreunde Olbrück e.V. im ADAC			4428	2305	0175 7655767
+49	Westblöcke			4377	2493
+49	Südblöcke			4373	2501
+49	Mordor			4381	2510
+49	Terra incognita			4381	2558
+49	Labyrinth			4390	2577
+49	Romani ite domum			4399	2602
+49	Lichtung			4425	2643
+49	Kruzifix			4433	2659
+67	Siebengebirgsblick			4384	2956
+56	Reitschule Stefanie Lay	In der Felster 75	Andernach	4396	3808
+67	Weinsicht			4439	3830
+38	Jüpp Neuhaus Sport und Jugendheim			4423	3876
+67	Krahnenberg			4431	3889
+36				4420	3957
+86	Kath Jugendclub Tresor			4392	3964
+73	Musikschule Wagner	Kirchstraße 2	Andernach	4384	3965	02632 492098	www.musikschulenwagner.de/standorte-1/andernach/
+23	Baar			4368	3976
+31	Thai Massage Studio			4392	4000
+72	Stadtbücherei			4397	4001			Di–Fr 10:00–12:00, 14:00–18:00; Sa 9:00–13:00
+10	Drs. Fries und Kirchrath			4353	4005
+34,33	Qi-Life Yogastudio	Bahnhofstraße		4363	4008
+20	Praxis für Strahlentherapie			4393	4011
+35	WingTsun-Zentrum Andernach			4373	4011	0152 29944527
+1	Krause			4372	4014
+1	Dr. Dr. Helf			4369	4015
+77	VHS	Am Stadtgraben 40	Andernach	4385	4019
+23	Konduktive Förderung	Drususstraße 16	Andernach	4375	4021
+23	Ärzte			4397	4025
+66	Geysir-Zentrum	Konrad-Adenauer-Allee 40	Andernach	4411	4027	02632 9580080	www.geysir-andernach.de	Mo–So 9:00–17:30
+0	Doc Eins			4382	4031
+77	Volkshochschule Andernach	Am Stadtgraben 29	Andernach	4383	4032	02632 922 0	vhs-andernach.de
+17	Gemeinschaftspraxis Fachärzte Urologie			4396	4034
+0	Förger			4363	4038
+66	Stadtmuseum			4395	4038			Di–Fr 10:00–16:00; Sa, So, Feiertag 14:00–17:00; Mo zu
+21	Dr. Grieger et.al.			4409	4043	02632 493526	http://www.dialyse-andernach.de
+52				4388	4046
+22	St. Nikolaus-Stiftshospital			4404	4048	02632 4040	www.stiftshospital-andernach.de
+19,8,17,11,10	MVZ St. Nikolaus Stiftskrankenhaus	Ernestus-Platz 1	Andernach	4404	4050
+4	Kinderarztpraxis Weinzheimer und Reinfeld			4402	4051			Mo, Di, Do 8:30–12:00, 14:00–17:00, Mi, Fr 8:30–12:00; Feiertag zu
+31	Fu Ya Wellness Massagen			4392	4069			Mo–Sa 9:00–21:00
+33	Intrain			4386	4113			8:00–22:00
+74	Clubheim moderner Fanfarenzug Irlich	Rhein-Wied-Eck 25	Neuwied	4411	4506
+40	Deichwelle			4358	4626
+40	Deichwelle Allwetterbad	Andernacher Straße 55	Neuwied	4354	4634			Di, Do 7:00–21:00; Mi, Fr–So 9:00–21:00
+45	Streetballplatz / Basketballplatz	Andernacher Straße 111	Neuwied	4381	4644
+39	Raiffeisen Stadion			4371	4648
+59	Eissporthalle "IceHouse"	Andernacher Straße 111	Neuwied	4387	4652
+31	Thai-Massage Thongdee			4352	4665
+87	Regenbogenhaus			4358	4667		kinderschutzbund-neuwied.de/regenbogenhaus/
+80	Schauburg			4360	4667
+1	Kurt Donecker			4395	4723
+36				4356	4795
+33	Motion Fitness Für Die Frau			4355	4894
+38,35,33	Punch Up Boxing & Fitness Gym	Görlitzer Straße 6	Neuwied	4367	4919
+33	Medicon Sport u. Gesundheitscenter	Carl-Borgward-Straße 21	Neuwied	4439	4977	02631 39390	medicon-fitness.de/neuwied/	Mo, Mi, Fr 9:00–23:00; Di, Do 7:00–23:00; Sa, So 10:00–18:00
+56	Reitstall Dauerböck			4544	1652
+67	Bergfried			4511	1697			März–Okt: 10:00–18:00
+78	Burghalle	Dorfstraße 13	Niederdürenbach	4500	1779
+66	Heimatmuseum	Kirchberg 8	Oberzissen	4530	1976
+24	Physiotherapie Nerger & Luca			4548	2003	02636 9640326	http://www.physio-nerger-luca.de
+38,41	SV Oberzissen	Im Bröhl 10	Oberzissen	4537	2027		www.sv-oberzissen.de
+60	Schützenhalle Oberzissen	Im Bröhl 22	Oberzissen	4534	2036
+45				4544	2132
+60	St. Hubertus Schützenbruderschaft Niederzissen e.V.			4538	2150		http://www.schuetzen-niederzissen.de
+60	St. Hubertus Schützenhaus			4466	2700
+49	Bleusard			4453	2720
+67	Siebengebirgsblick			4508	3553
+1	Zahnarzt Katharina Kops			4505	3856
+66	Leutesdorfer Dorfmuseum	Oelbergstraße 12a	Leutesdorf	4502	3863		www.leutesdorf-rhein.de/dorfmuseum/	Jan–Nov letzter So im Monat 14:00–17:00
+74	Vereinshaus Musikzug Bau-Weiss			4512	3869		musikverein-leutesdorf.de
+39	Clubhaus SV Hüllenberg			4517	4089		http://www.sportverein-huellenberg.de
+30,25	Jens Martienssen			4462	4207	02634 57891
+86	Jugendheim VCP Feldkirchen	Karl-Marx-Straße 2	Neuwied	4499	4221		vcp-feldkirchen.de
+0	Praxis Drs Carsten Kutscher & Georg Mock Allgemeinmedizin			4507	4235	02631 7 20 15		Mo, Di, Do 8:00–12:00, Mo, Di, Do 15:00–17:00, Mi 8:00–12:00, Fr 8:00–12:00, Fr 14:00–16:00
+87	Deutsche Pfadfinderschaft Sankt Georg			4491	4243
+87	Stamm Pilgrim Falkoni	Am Wennenberg 2	Neuwied	4542	4927
+55	Swin Golf-Anlage Am Neuen Maarhof			4617	1811
+73	Way Of Music	Am Bowenberg 27	Niederzissen	4593	2128
+39	Gymstar Niederzissen	Kapellenstraße 5	Niederzissen	4587	2160		www.gymstar.de	Mo 8:00–22:00; Di 8:00–22:00; Mi 8:00–22:00; Do 8:00–22:00; Fr 8:00–22:00; Sa 9:00–17:00; So 9:00–17:00
+66	Henks Mühle			4582	2181
+66	Ehem. Synagoge	Mittelstraße 30	Niederzissen	4580	2206		www.ehem-synagoge-niederzissen.de
+0	E. Tomsen, Facharzt für Allgemeinmedizin	Brohltalstraße 96	Niederzissen	4598	2209	02636807670		Mo–Fr 7:30–11:30; Mo 16:00–18:30; Do 15:00–17:00
+0	Olga Gruber Allgemeinmedizin	Mittelstraße 25	Niederzissen	4580	2213
+72	Katholische Pfarrbücherei			4573	2216
+1	Olaf Giesen	Brohltalstraße 82	Niederzissen	4603	2220
+66	Heimatmuseum	Marktplatz 1	Niederzissen	4587	2228
+38	Vereinsheim TuS Niederoberweiler			4597	2627
+46				4601	2633
+39	Brohltal-Sporthalle			4576	2659
+33	Drei Sechzig 360°	Gleeser Straße 1	Burgbrohl	4566	2750		gym-360.de	Mo–So 6:00–22:00
+24	Physio Hoffbauer	Brohltalstraße 79	Burgbrohl	4573	2764	02636 3670	physio-hoffbauer-gbr-physiotherapie.weblocator.de	Mo–Fr 7:30–19:00; Sa, So, Feiertag zu
+86	Haus der Kultur	Brohltalstraße 77	Burgbrohl	4574	2765		www.burgbrohl.de/index.php/component/jem/venue/15-haus-der-kultur
+22	Brohltal-Klinik St. Josef	Kirchstraße 16	Burgbrohl	4560	2790	02636 530	www.marienhaus-klinikum-ahr.de
+23	Buley Dr. & Kollegen	Brohltalstraße 27	Burgbrohl	4575	2815	02636 8080890	www.buley-kollegen.de	Mo 8:00–12:00, 14:00–18:00; Di, Mi 8:00–13:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+67	Schöne Aussicht			4580	3007
+67	Schweppenburgblick			4604	3068
+60	Schützenplatz Leutesdorf			4583	3840
+67	Schöne Aussicht			4601	3853
+67	Rheintalaussicht an der Brombeerschenke			4604	3966
+60	Schützenheim			4573	4229
+63	Fliegerberg			4603	4391
+63	Modellflugplatz Feldkirchen			4595	4419		www.modellflugfreunde-wollendorf.de
+39	Sportplatz Rodenbach			4592	4495
+46				4596	4501
+39	Sporthalle Rodenbach	Auf den Wiesen 17	Neuwied	4614	4508
+1	Dr. Clever-Fischer	Wiedbachstraße 60a	Neuwied	4611	4695	02631 52326
+23	Dr. Koßmann	Gartenstraße 2	Neuwied	4615	4700	02631 53871
+86	Bürgerhaus Torney	Westpreußenstraße 2	Neuwied	4633	4894
+56	Reitanlage Oberdürenbach			4673	1612
+45				4667	1660
+60	Schützenplatz Oberlützingen			4657	2730		www.xn--schtzenverein-oberltzingen-0zcq.de
+78	Kunstpavillon Burgbrohl	Herchenbergweg 6a	Burgbrohl	4657	2782	02636 2640	www.kunstpavillonburgbrohl.de
+38,41	FC Luzencia Niederlützingen 1919 e.V.	St. Lambertusstraße 4	Brohl-Lützing	4708	3005	02636 929143	www.fc-luzencia.de
+73	Klavierschule & Musikunterricht	Schweppenburg	Brohl-Lützing	4672	3081	01515 7406609		Mo–Do 9:00–19:00; Fr 9:00–17:00; Sa, So, Feiertag zu
+67	Burg Hammerstein			4702	3575
+86	Bürgerhaus Segendorf (Alte Schule)	Nodhausener Straße 148	Neuwied	4685	4571
+24	Physiotherapie Engel			4674	4605			Termine nach Vereinbarung
+44				4733	4608
+45				4673	4670
+39	Sporthalle Neuwied	Augustenthaler Straße 23	Neuwied	4655	4675
+50				4651	4678
+87	Pfadfinderheim	Grafenwiese 100	Neuwied	4710	4884
+41	Sportplatz des VFL Oberbieber			4738	4982
+67	Aussichtsturm Weiselstein			4785	1412
+24	Praxis Jana Kröger			4834	1689
+60	Schützenplatz Gönnersdorf			4783	2663
+63	Modellflugplatz Lützinger Höhe			4835	3079	0172 2436341	http://msv-luetzing.de
+60	Schützenhalle			4805	3262	02633 1376	www.schuetzen-brohl-rhein.de
+87	Kulturverein Brohl Aalschokker Katharina e.V.	Büngertchen 18	Brohl-Lützing	4836	3266	02633 1822	kulturvereinbrohl.de
+60	St. Matthias Schützenbruderschaft Brohl am Rhein 1867 e. V.	Josef-Leusch-Straße 52	Brohl-Lützing	4849	3270	02633 1598	www.schuetzen-brohl-rhein.de
+1	Zahnarzt Brohltal - Anas Ali	Josef-Leusch-Straße 24	Brohl-Lützing	4840	3280	02633 1411	www.zahnarzt-brohltal.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr, Sa, So, Feiertag zu
+87	Vulkan-Express	Brohltalstraße	Brohl-Lützing	4824	3298	02636 80303	www.vulkan-express.de	Mo–Fr 8:00–13:00
+30,25	Heilkundepraxis Alexandra Segl	Bahnhofstraße 13	Brohl-Lützing	4823	3307	02633 4219999	heilkundepraxis-alexandra-segl.de
+67	Schöne Aussicht			4792	3523
+66	MONREPOS | Archäologisches Forschungszentrum & Museum	Monrepos 2	Neuwied	4811	4429	02631 97720	www.monrepos-rgzm.de	Do–So, Feiertag 10:00–17:00
+56	Gut Monrepos			4795	4436
+67	Auf der Nür			4878	933
+67	Schauinsland			4884	1641
+87	Karnevalsgesellschaft Jeckige Globistere Waldorf e. V.	Königsfelder Straße 9	Waldorf	4858	2273	0157 37434527	www.karneval-waldorf.de
+66	Heimatmuseum	Kleingasse 2	Waldorf	4859	2317		www.heimatverein-waldorf.de/html/heimatmuseum.html
+80	Sommerkino			4862	2328
+56	Reitstall Marienhof			4925	2404		www.reitstall-marienhof-franken.de
+56	Reit- und Zuchtverein Waldgut Rheineck e.V.			4865	3001
+60	St. Hubertus Rheineck	Mühlenstraße	Bad Breisig	4941	3111	02633 97506	hubertus-rheineck.de	Mo–Mi zu, Do ab 18:00, Fr–So zu
+67	Reutersley			4936	3159
+0	Dr. Porz	Lützinger Straße 1	Brohl-Lützing	4891	3223	02633 47570	dr-porz.de
+44				4873	3281
+45				4872	3283
+38,52	Boule Trans Rhenum	Poststraße 4		4923	3324
+0	Dr. med. Jürgen Stertz			4936	3331			Mo, Mi, Fr 7:30–11:30; Di 7:30–11:30, 16:00–19:00; Do 7:30–11:30, 16:00–18:00; Sa–So zu
+33	Cardio Gym	Hauptstraße 50	Rheinbrohl	4935	3333			Mo, Mi 8:30–22:00; Di, Do 8:30–12:00, 16:00–22:00; Fr 8:30–12:00, 15:00–21:00; Sa 13:00–16:00; So, Feiertag 10:00–13:00
+16,28	Dr. med. Sandra Borzyk			4913	3343			Nach Vereinbarung
+10,11	Dr. med. Achim Kaulhausen			4913	3344			Mo–Fr 7:00–11:30; Mo, Di, Do 14:00–18:00
+67	Rheinbrohler Ley			4852	3396
+67	Mitten am Rhein			4867	3397
+84	Angelfreunde Altwied e.V.			4852	4680
+33	Pfeifers Train Station			4908	4784		pfeiffers-trainstation.de
+42	TV Melsbach			4919	4824
+86	Bürgerhaus Melsbach			4926	4824
+52				4984	1753
+50				4982	1757
+86	Bürgerhaus	Burgstraße 4	Königsfeld	4984	1763
+60	Schützenhaus St. Sebastianus Schützenverein Franken e.V.	Maisgasse 23	Sinzig	4997	2362
+67	Aussicht Burg Rheineck			4960	3042
+67	Am alten Waldfriedhof			4981	3111
+67	Hollenbusch			4999	4619
+67	Almblick			4958	4724
+32	Hebammenpraxis Familienglück	Eifelblick 31	Rengsdorf	4993	4849	02634945582	praxis-familienglueck.de	Mo–Fr 9:00–12:00; Feiertag zu
+39	Turnhalle Rengsdorf			4996	4971
+45				4985	4979

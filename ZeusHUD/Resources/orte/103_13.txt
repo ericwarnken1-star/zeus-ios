@@ -1,0 +1,1588 @@
+39	SV Alemania Kamp			16	123
+79	Bühne69			40	157		buehne69.de
+66	Ordensmuseum Abtei Kamp			39	162
+87	Freunde der Abteikirche Kamp e.V.	Abteiplatz 13	Kamp-Lintfort	26	163		www.freunde-der-abteikirche-kamp.de
+36				49	313		www.spielplatztreff.de/spielplatz/spielstationen-walkenried-strasse-in-kamp-lintfort_22702
+42	TC Blau-Weiss			20	336		tcbw.club
+46				4	364
+72	Mediathek	Freiherr-vom-Stein-Straße 26		38	456	02842 927950		Mo, Fr 14:30–18:00; Di, Do 10:00–13:00, 14:30–18:00; Mi, So zu; Sa 10:00–13:00
+72	Hochschule Rhein-Waal, Zweigbibliothek Kamp-Lintfort	Friedrich-Heinrich-Allee 25	Kamp-Lintfort	8	456
+81	FabLab Kamp-Lintfort			3	457		www.hochschule-rhein-waal.de/fakultaet-kommunikation-und-umwelt/forschung-und-labore/labore/fablab.html
+0	Dr. med. Manfred Peters und Barbara Sungen - Gemeinschaftspraxis	Freiherr-vom-Stein-Straße 10	Kamp-Lintfort	34	461	02842 91933	aerztehaus-kamp-lintfort.de/de/kontakt-peters-kamp-lintfort.php
+7	HNO Moers - Dr. Bohndorf	Am Rathaus 10	Kamp-Lintfort	35	462	02842 91717	www.hno-moers.com	Mo 9:00–17:00; Di 9:00–18:00; Mi 9:00–12:00
+0	Ansgar Krumscheid	Freiherr-vom-Stein-Straße 8	Kamp-Lintfort	34	463	02842 13500	www.praxis-krumscheid.de
+33	Körperformen			26	464			Mo–Fr 11:00–20:00; Sa 9:00–14:00
+77	Volkshochschule Moers - Kamp-Lintfort	Kamperdickstraße 10	Kamp-Lintfort	30	481	02842 10818	vhs-moers.de
+4	Kinderarztpraxis Ch. Moysiadis	Markgrafenstraße 4	Kamp-Lintfort	18	491			Mo–Fr 8:30–12:00, Mo, Mi, Do 13:00–15:30
+1	Zahnarztpraxis Santamaria	Königstraße 2	Kamp-Lintfort	20	495		zahnarzt-santamaria.de	Mo 8:00–13:00, 14:00–18:00, Di, Do 8:00–13:00, 14:00–19:00, Mi 8:00–12:00, Fr 8:00–13:00, Mi 13:00–18:00; Sa, So, Feiertag zu
+23	Dr. Peter Flür	Königstraße 4		20	498	02842 975630		Mo–Di, Do 7:30–10:00, 15:00–17:00; Mi, Fr 7:30–10:00; Sa–So zu
+23	Volker Müntel	Königstraße 4		19	498	02842 9273310		Mo–Di, Do 7:30–11:00, 15:00–17:00; Mi, Fr 7:30–11:00; Sa–So zu
+33	Fit for Fun	Moerser Straße 286	Kamp-Lintfort	3	500			Mo–Do 9:00–21:30; Fr–So 9:00–17:30
+58	Taucher Kamp-Lintfort e.V.			18	712		www.tkl.de
+38,57	Seglervereinigung Kamp-Lintfort von 1971 e.V. am Rossenrayer-See	Bendenstraße	Kamp-Lintfort	20	724		www.segeln-in-kali.de
+38,57	Seglergemeinschaft Lohheider See	Orsoyer Allee 121	Duisburg	45	1645	0284180496	lohheider-see.de	Immer offen
+39	Schwelgernstadion	Willy-Brandt-Ring 44		21	2441
+36				16	2461
+1	Fair Doctors	Grillostraße 2	Duisburg	15	2574	0203 92876884	fair-doctors.de/zahnarzt-in-marxloh/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+1	Fair Doctors	Kaiser-Friedrich-Straße 39	Duisburg	46	2611	0203 400895	fair-doctors.de/zahnarzt-in-duisburg-marxloh/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+44				23	2671
+50				9	2955
+45				45	3266
+38,85	MV Oberhausen Buschhausen e.V.	Eichenstraße 5	Oberhausen	13	3524		www.dvg-mv-oberhausen-buschhausen.de
+66	Museum Eisenheim	Berliner Straße 10a	Oberhausen	37	3640
+67	Aussichtsturm			10	3732
+46				10	3768
+44				13	3771
+45				12	3774
+44				12	3797
+0	Gemeinschaftspraxis Dr. Emschermann & Dr. Stahl-Reschke	Marktplatz Osterfeld 16	Oberhausen	19	3828	0208 892580	www.gemeinschaftspraxis-emschermann.de/kontakt/index.php	Mo–Di, Do 8:30–10:00, 15:30–17:00; Mi, Fr 8:30–13:00
+6	Augenarzt-Praxis Ute Peine	Gildenstraße 7	Oberhausen	13	3853	0208 890948	www.artemiskliniken.de/standorte/artemis-augenarzt-praxis-oberhausen-gildenstrasse/	Mo–Mi 8:30–13:00, 14:00–17:00
+24,30	Praxis für Krankengymnastik Heilpraktikerin für Physiotherapie	Gildenstraße 1	Oberhausen	7	3856
+22	St. Marien-Hospital	Nürnberger Straße 10	Oberhausen	21	3897	0208 8991 0	http://www.kk-ob.de/standorte/st-marien-hospital.html
+7	HNO in Oberhausen: Praxis Osterfeld	Bottroper Straße 196	Oberhausen	18	3911		www.hno-in-oberhausen.de/index.htm	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi 14:00–18:00; Fr 8:00–12:00
+0	Hausärztliche Gemeinschaftspraxis Osterfeld	Bottroper Straße 244	Oberhausen	40	3959		http://www.arztpraxis-oberhausen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–17:30
+60	Vereinsheim BSV 1882 Osterfeld e.V.	Hochstraße 55	Oberhausen	27	3998
+60	Vereinsheim BSV Waidmannsheil 1956 e.V.	Hochstraße 53	Oberhausen	28	4001		www.bsv-waidmannsheil-1956.de
+87	Vereinsheim BSV Vonderort	Vonderbergstraße 160	Bottrop	43	4206
+42	BSV Vonderort			44	4212
+44				44	4269
+78	Matthiashaus			3	4462
+38	1. Snookerclub Essen	Schnieringshof 12	Essen	0	4969		snooker-essen.de
+37	Saunapark Kamperbrück	Hoerstgener Straße 132	Kamp-Lintfort	73	21	02842 42412	http://www.saunapark-kamperbrueck.de
+55	Golfclub am Kloster Kamp			113	213
+1	Zahnärztin Ricarda Terkatz-Ullenboom			136	334
+50	Skateranlage Schulzentrum Kamper Dreieck			54	389		www.spielplatztreff.de/spielplatz/skateranlage-schulzentrum-kamper-dreieck-in-kamp-lintfort_22041
+44				65	417
+44				93	534
+45				56	2444
+38	Vereinsheim Rhenania Hamborn			113	2618
+46				132	2646
+45				114	2674
+27	Logopädie Oehm & Sommer	Holsteiner Straße 11	Duisburg	79	2682	0203 405070	sprachtherapie-duisburg.de	Mo–Fr 9:00–18:00
+36	Mehrgenerationenspielplatz			95	2707			Immer offen
+0	Rebwaar Salih	Röttgersbachstraße 89	Duisburg	129	2750
+31	Bunraksa Thaimassage	Am Bischofskamp 55	Duisburg Röttgersbach	115	2787	0176 87657888		Mo–Sa 10:00–19:00
+38	Clubhaus Golfclub Röttgersbach	Ardesstraße 82	Duisburg	121	2995
+55	Golfclub Röttgersbach e.V.	Ardesstraße 82	Duisburg	123	3003	0203 4846725	gc-roettgersbach.de
+56	Reit- und Fahrverein Hubertus 1950, neugegründet 2007 e.V.			53	3091		www.reit-fahrverein-hubertus.de
+47	Biefanghalle	Biefangstraße 56	Oberhausen	123	3305
+1	Dr. Heinz-W. Buchholz	Neumühler Straße 59	Oberhausen	105	3363	0208 632232	doktor-buchholz.de	Mo, Do 9:00–11:30, Di, Mi, Fr 8:00–11:30, Mo, Di, Do 14:30–17:15
+73	TON Akademie			65	3366
+34,33	yogakollektiv	Preussenstr. 49	Oberhausen	138	3376		yogakollektiv.de
+75	Mettler	Neumühler Straße 42	Oberhausen	109	3384		http://www.tanztreff-oberhausen.de
+37	Pure Spa			143	3392		pure-spa.de
+19,8	POST-Praxisgemeinschaft Oberhausen Sterkrade	Zur Post 4-6	Oberhausen	127	3448		post-praxen.de
+11	Dr. med. Jutta Roth und Horst Franzen			111	3505
+22	Johanniter-Krankenhaus			96	3539
+21	KfH Kuratorium für Dialyse und Nierentransplantation	Dorstener Straße 49	Oberhausen	93	3555
+61	Wanner Darthouse	Wanner Straße 25		88	3589	0208 6358507	www.facebook.com/wannerdarthouse
+73	Städtische Musikschule Oberhausen	Hertastraße 35	Oberhausen	90	3713		www.oberhausen.de/musikschule.php
+45				107	3771
+38,60	Schützenverein Klosterhardt 1925 e. V.			147	3786		http://www.sv-klosterhardt-1925.de
+39	Sportanlage Friesenhügel			138	3812
+87	Weg der Hoffnung e.V.			104	3817		wegderhoffnung.org
+46				134	3820
+44				68	3854
+33	GEO Gesundheitssport Oberhausen e.V.			120	3927	0208 9692939	www.geo-ev.info
+38,60	Schützenverein Rothebusch 1922 e.V.	Nürnberger Straße 99	Oberhausen	91	3964		www.sv-rothebusch.de
+52				76	3979
+45				91	3991
+50	Pflugbeil Arena Inline Skater Hockey	Bottroper Straße 303	Oberhausen	71	4001
+40	Wellenbad			78	4016
+37,40	Solebad Vonderort			83	4023		revierpark.com/index.php/sauna-sole-wellness/das-solbad
+15,17	Neurologisches Zentrum	Osterfelder Straße 157b	Bottrop	144	4058
+29	Podologie Praxis Tanja Kurze	Osterfelder Straße 166a	Bottrop	145	4089		www.podologischepraxis-tanjakurze.de
+42	TC Waldhof			126	4090
+23	allgem.Mediziner			61	4124
+55	Golf House			111	4245
+44				139	4287
+45				126	4303
+33	McFit			107	4353	02041 761134	www.mcfit.com/studio/bottrop	Immer offen
+3,1,8,13,0,7	Gesundheitszentrum	Südring-Center-Promenade 1		99	4354
+44				69	4367
+23	Dr. med. Klaus Hoffmann	In der Welheimer Mark 11	Bottrop	101	4647	02041 62619	www.dr-hoffmann.info	Mo–Di 8:00–11:00, 15:00–17:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–13:00
+1	C. Bock	In der Welheimer Mark 27	Bottrop	106	4665	02041 60893		Mo 8:00–12:00, 14:00–18:00; Di 9:00–12:00, 14:00–19:00; Mi 9:00–12:00, 13:00–17:00; Do 8:00–12:00, 14:00–18:00; Fr 9:00–14:00
+67	Essen Skyline			132	4789
+56	Pferdepension Landwehrs	Eschweg 59	Kamp-Lintfort	224	173
+86	Familienzentrum Arche	Fasanenstraße 10a	Kamp-Lintfort	151	338
+38,63	Modellflugplatz			221	641
+39	Adalbert-Hoffmeier-Sportstätte	Am Gildenkamp 30	Rheinberg	211	1765
+67	Kleine-Emscher- Mündung und Südhafenblick			187	2173
+46				226	2409
+41	Sportheim	Schulstraße 11	Duisburg	224	2410
+23	Praxis für Frauen	Friedrich-Ebert-Straße 2	Duisburg	165	2410	0203 7138680	www.praxisfuerfrauen.de
+27	Logopädie Oehm & Sommer	Prinzenstraße 5	Duisburg	246	2418	0203 405090	sprachtherapie-duisburg.de	Mo–Fr 8:00–18:00
+27,6	Augenklinik Walsum	Prinzenstraße 5	Duisburg	246	2419
+77	VHS Walsum	Friedrich-Ebert-Straße 117	Duisburg	227	2423
+22	Evangelisches Krankenhaus Duisburg-Nord	Fahrner Straße 133	Duisburg	154	2657	020350800	www.evkln.de/ueber-uns/unsere-standorte/evangelisches-krankenhaus-duisburg-nord/
+66	Niederrheinisches Karnevalsmuseum	Wehofer Straße 45	Duisburg	216	2740		www.duisburg.de/tourismus/stadt_erleben/museen/karnevalsmuseum	Di 15:00–18:00; So 10:00–13:00
+45				235	2762
+40,37	Niederrhein-Therme	Wehofer Straße 42	Duisburg	217	2783	0203 590141	niederrhein-therme.de	Mo–So 8:30–23:00; 24. Dez zu; 31. Dez zu
+36				170	2784
+56	Ponyreiten			201	2797
+46	TV Biefang 1912 e.V.			158	3179
+47	Vereinsheim Turnverein Biefang 1912 e.V.	Erlenstraße 9	Oberhausen	160	3184		http://www.tvbiefang.de
+49	Boulderbar Oberhausen	Erlenstraße 14	Oberhausen	162	3211		www.neoliet.de/boulderbar-oberhausen/	Mo–Mi, Fr 12:00–22:00; Do, Sa, So, Feiertag 10:00–22:00
+69	Tobebox			199	3311		tobebox.de	Mo–Fr 14:00–19:00; Feiertag, Schulferien, Sa, So 9:00–19:00
+33	A.I. FITNESS			203	3312		www.ai-fitness.de/fitnessstudios/studio-oberhausen	Mo–Fr 6:00–24:00; Sa, So, Feiertag 7:00–22:00
+46				230	3322
+38	TC Sterkrade 69	Turnerweg 3	Oberhausen	194	3410	0208 669397	tc69.de	Mo 10:00–13:00; Mi 17:00–19:00
+22	AMEOS Klinikum St. Clemens			179	3449		www.ameos.eu/standorte/ameos-west/oberhausen/ameos-klinikum-st-clemens-oberhausen/
+23	Dr. med. Ertan Saracbasi-Zender	Robert-Koch-Straße 19		185	3452	0208 74011891
+18,24	Reha-Zentrum	Robert-Koch-Straße 19	Oberhausen	189	3452
+72	Stadtteilbibliothek Sterkrade			155	3453		www.oberhausen.de/de/index/kultur-bildung/bildung/stadtbibliothek/bibliotheken/sterkrade_kopie.php
+0,3	Sterkrader Gemeinschaftspraxis			182	3464		steg-ob.de	Mo–Fr 8:00–11:00, Mo, Di 15:00–17:00, Do 15:00–18:00
+17,1,10,12,3	Ärztehaus Finanzstr. 8	Finanzstraße 8	Oberhausen	158	3467		www.urologe-oberhausen.de
+79	Kleinstädter-Bühne			157	3474
+3,8,24,4,16	Medizinisches Kinder und Familiezentrum am St. Clemens	Eugen-zur-Nieden-Ring 1	Oberhausen	169	3482
+5,0,25,10,8,19	Ärztezentrum			152	3491
+40	Hallenbad Sterkrade	Holtener Straße 2	Oberhausen	173	3555		www.ogm.de/freizeitbad_sterkrade.html	Mo 6:30–16:30; Di, Do, Fr 6:30–17:00; Mi 6:30–22:00; Sa, 1. und 3. So im Monat 8:00–15:00
+86	Die Kurbel	Dorstener Straße 211	Oberhausen	190	3582		www.die-kurbel-oberhausen.de
+0	Dr.med. Sprafke			217	3621
+24	Praxis Für Krankengymnastik Rolf Dickel	Teutoburger Straße 69	Oberhausen	150	3636	0208 633256
+0,10	Dr. Thomas Schroerschwarz	Dorstener Straße 330	Oberhausen	248	3664			Mo, Di 9:00–11:00, 15:00–17:00, Mi 9:00–11:00, Do, Fr 9:00–11:00, 15:00–17:00
+66	Industriearchäologische Ausgrabung			194	3717
+66	Museum St. Antony Hütte	Antoniestraße 32-34	Oberhausen	193	3724	02234 9921555	industriemuseum.lvr.de/de/die_museen/st__antony/st_antony_huette.html	Di–Fr 10:00–17:00; Sa, So, Feiertag 11:00–18:00; Mo zu
+42	Arnold-Germar-Stadion			155	3745
+38,41	BV Osterfeld 1919 e.V.			153	3747
+1	Dr.med.dent. Rosenke			216	3755	0208 6252690		Mo 9:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 9:00–13:00; Do 8:00–12:00, 15:00–18:00
+38,41	DJK Arminia Klosterhardt 1923 e.V	Hans-Wagner-Weg 3-5	Oberhausen	154	3774		arminia-klosterhardt.de
+0,11	MVZ Yohannan	Bergstraße 199	Oberhausen	178	3842	0208 98992627	www.praxis-yohannan.de	Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–18:00
+10	Dr. Anton Bertel	Teutoburger Straße 250	Oberhausen	186	3872	0208 600468
+55	POTTGOLF Oberhausen			235	3890		pott-golf.de/standorte/pottgolf-oberhausen/
+52				232	3919
+46				233	3924
+39	Spiel und Sportlandschaft Jacobi			243	3933
+44				185	3959
+21	KfH-Nierenzentrum	Osterfelder Straße 155a	Bottrop	160	4065		www.kfh.de/nierenzentrum/bottrop/startseite/
+22	Knappschaft Kliniken Bottrop	Osterfelder Straße 157	Bottrop	151	4071
+45				178	4173
+33	Kingz Gym			219	4216
+80	Kommunales Kino			231	4222
+78	Kulturzentrum August Everding			234	4223	02041 703948
+73	Musikschule Bottrop			233	4223
+72	Lebendige Bibliothek	Böckenhoffstraße 30	Bottrop	236	4225		http://www.lebendige-bibliothek.de
+6	Schumacher & Farghaly	Blumenstraße 6	Bottrop	226	4228
+78	B12	Böckenhoffstraße 12a	Bottrop	234	4229
+19	FCK Allgemeinchirugie			208	4239
+24	Physioteam Bottrop			226	4242
+23	Zns			209	4242
+1	Zentrum für Zahnmedizin Dr. von der Gathen			209	4243		drvondergathen.de
+33	terra sports	Osterfelder Straße 6		222	4250	02041 9797870	www.terra-sports.de/ems-training-bottrop
+29	Podologie Karla Malcherik			240	4251			Mo, Di, Do, Fr 8:00–14:00; Mi 8:00–18:00; Sa, So, Feiertag zu
+29	Podologie Beatrix Guske			232	4256
+33	Easyfittness	Altmarkt 6	Bottrop	227	4258
+20	borad Radiologie & Nuklearmedizin			201	4258			Mo–Fr 8:00–16:00
+24	PhysioCenter	Horster Straße 8		232	4271	02041 21554	physiocenterbottrop.de	Mo–Do 7:00–20:00; Fr 7:00–17:00
+33,69	Jump Academy			187	4277
+79	Kleinkunstbühne Gladbecker Straße			243	4283
+11	Kardiologische Gemeinschaftspraxis Bottrop	Berliner Platz 6	Bottrop	219	4284	02041 182503	www.kardiologie-bottrop.de	Mo–Fr 8:00–17:00
+50	Skatepark im Ehrenpark			208	4306
+24	Cornelia Borgs Krankengymnastik			164	4314			Mo–Fr 9:00–12:00, 15:00–18:00
+31	Sawadee	Essener Straße 70	Bottrop	153	4322
+33	FitX	Prosperstraße 50	Bottrop	192	4325		www.fitx.de/fitnessstudios/bottrop-stadtmitte	Immer offen
+86	Spielraum Bottrop	Prosperstraße 71	Bottrop	205	4338		http://www.spielraum-bottrop.de
+45				168	4376
+33	All Incusive	Gildestraße 8	Bottrop	191	4378
+23	Gemeinschaftspraxis Prosper			201	4427	02041 63409
+28,16	Kinder- und Jugendlichenpsychotherapeutische Praxis Dr. Ruff	Möddericher Straße 58	Bottrop	244	4471
+56	Reitverein Seydlitz Kamp 1884 e.V.	Xantener Straße 78	Kamp-Lintfort	290	218
+86	Bürgerhaus Budberg			275	1359
+38	Vereinshaus	Raiffeisenstraße 10c	Rheinberg	264	1370
+87	DRK-Heim Budberg	Rheinkamper Straße 7	Rheinberg	322	1382	02843 860971	www.drk-rhbg.de/das-drk/kontakt/kontaktformular.html
+56	Reit- und Fahrverein- Graf von Schmettow Eversael	Sandweg 11	Rheinberg	298	1498		http://rufv-eversael.de
+63	Modellflugplatz			347	1949	02841 80540	www.mfg-mercator.de/docs201508/index.cfm
+16	Fachklinik St. Camillus			310	2081	0203479070
+40	Allwetterbad Walsum			333	2248
+86	Städtisches Kinder- und Jugendzentrum Driesenbusch	Beckersloh 15	Duisburg	333	2395	0203 495070	www.duisburg.de/wohnenleben/jugendzentren/staedtisches-kinder-und-jugendzentrum-driesenbusch
+23	MVZ Duisburg-Walsum			257	2430
+72	Bezirksbibliothek Walsum	Kometenplatz 32	Duisburg	258	2450	0203 4829988	www.duisburg.de/microsites/stadtbibliothek/standorte/walsum	Di–Fr 10:30–13:00, 14:00–18:30; Sa 10:00–13:00; Feiertag zu
+86	Alte Schmiede - Städtisches Kinder- und Jugendzentrum	Schachtstraße 31a	Duisburg	306	2625	0203 494 899	www.duisburg.de/wohnenleben/jugendzentren/staedtisches-kinder-und-jugendzentrum-alte-schmiede	Mo–Do 13:30–17:30; Fr 13:30–17:00; Mo, Mi 18:00–20:00; Di, Fr 18:00–21:00
+78	Kultur und Freizeitzentrum Wehofen	Dr.-Hans-Böckler-Straße 289	Duisburg	283	2655
+41	TUS Grün-Weiss Holten	Lützowstraße 12	Oberhausen	286	2910
+50	Pool	Flugstraße 1-11	Oberhausen	272	2930
+86	Jugendzentrum	Flugstraße 5	Oberhausen	270	2936
+46				312	3362
+45				303	3375
+42	Tennis Club Sterkrade Blau Weiss e.V.			308	3448
+42	Sterkrader Tennis Court			334	3566
+42	TK 1978 Oberhausen e.V.	Bromberger Straße 26	Oberhausen	341	3574	0208 605058
+41,42	RSV/GA Klosterhardt 1929 e.V.			285	3832		http://www.rsvklosterhardt.de
+23	Drs. Luerweg, Joiko, Müller	Goethestraße 10	Bottrop	311	3900			Mo, Di, Do 7:00–17:00; Mi, Fr 7:00–12:00, 13:00–17:00
+31	Massagen & Thaimassage Bambus Oase Bottrop			302	3923
+24	Hoorde & Wöhrmann			297	3923
+1	Dr. Osiander			303	3926
+29	Fußpflege			296	3926
+23	S. Poyraz	Lindhorststraße 258	Bottrop	304	3940
+44				331	3971
+42	T.C. Heide			257	3989
+56	Reit- und Fahrverein Bottrop e. V	Beisenstraße 18	Bottrop	299	4062
+66	Eiszeithalle			311	4176
+66	Josef-Albers-Museum/Quadrat	Anni-Albers-Platz 1	Bottrop	316	4178		quadrat.bottrop.de	Di–Sa 11:00–17:00; So 10:00–17:00
+66	Museum für Ur- und Ortsgeschichte (Quadrat)	Anni-Albers-Platz 1	Bottrop	309	4179
+42	Tennisverein Blau-Weiß Bottrop e.V.			296	4180		www.tvbw-bottrop.de
+22	Marienhospital Bottrop			341	4180
+66	Museumszentrum Quadrat	Anni-Albers-Platz 1	Bottrop	311	4180	02041 297 16	quadrat.bottrop.de	Di–Sa 11:00–17:00; So 10:00–17:00
+4	Kinderklinik			336	4180
+40	Hallenbad im Sportpark	Parkstraße 41	Bottrop	269	4183
+66	Moderne Galerie			312	4184
+48	Jahnstadion			261	4189
+23	Dr. Schürks			254	4237
+23	Praxis Metzelder	Gerichtsstraße 22	Bottrop	258	4266	02041 20581	www.hausaerztin-bottrop.de	Mo–Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+39	Sporthalle an der Berufsschule	Gladbecker Straße 81	Bottrop	289	4285
+44				271	4318
+45				333	4343
+44				261	4384
+28	Psychologische Praxis Körper | Psyche | Geist	Sonnenschein 50	Bottrop	254	4419	020413766557	wieczorrek.blogspot.com	Mo–Fr 9:00–11:00, Di, Do 16:00–19:00
+86	Begegnungsstätte Bürgerhaus Batenbrock	Ziegelstraße 15	Bottrop	284	4448		www.awo-gelsenkirchen.de/quartier_soziales/begegnungsstaetten/buergerhaus-batenbrock
+45				287	4483
+44				287	4484
+44				255	4534
+45				344	4576
+44				347	4579
+67	Tetraeder	Beckstraße 1	Bottrop	275	4599	02041 7669513	http://www.marketing-bottrop.de
+49	Hochseilklettergarten			251	4688
+45				292	4769
+36				290	4772
+40	Hallenbad Boy/Welheim			251	4778
+1	Wagner			281	4811
+45				293	4860
+7	Dr. med. Anne Schriefers	Römerstraße 16-18	Rheinberg	406	867	02843 90730		Mo 8:15–12:00, 14:30–18:00; Di 8:15–12:20, 14:30–17:00; Mi 8:15–13:00; Do 8:15–12:30, 14:30–17:00; Fr 8:15–13:00
+45				421	876
+1	Holger Müller	Römerstraße 10	Rheinberg	401	877			Mo–Fr 8:00–12:00, Di, Do 14:00–18:00, Mo 14:00–17:00; Sa, So zu
+23	Gemeinschaftspraxis Dres. Marta Meitert und Oana-S. Donescu	Allensteiner Straße 95		440	905	02843 860315		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; So zu
+0	Carl W. Schulz	Bahnhofstraße 48		419	947	02843 2244	schulz-hausarzt.de	Mo–Fr 8:30–11:00, Mo, Di, Do 15:00–17:00; Sa, So, Feiertag zu
+52				422	986
+40	Underbergbad		Rheinberg	410	1003			Mo–Fr 12:00–19:00; Sa, So 10:00–19:00
+1	Zahnarztzentrum Rheinberg Ciftci & Kollegen	Orsoyer Straße 13-15	Rheinberg	446	1033			Mo–Fr 7:30–17:00; Sa, So zu
+36				382	1033
+33	Fittnessstudio StayFit	An der Neuweide 28	Rheinberg	355	1081	02843 9587558	stayfit-rheinberg.de	Mo–Fr 7:00–23:00; Sa–So 10:00–20:00
+22	St. Nikolaus Hospital Rheinberg	Orsoyer Straße 55	Rheinberg	415	1082	02843 17 90	www.st-josef-moers.de/psychiatrie-und-psychotherapie-st-nikolaus-hospital-rheinberg
+39	Active-Sports			357	1104
+64	TerraZoo Rheinberg			382	1139	02843 901 685	www.terrazoo.de	Mo zu; Di–So, Feiertag 10:00–18:00; 24.–25. Dez zu, 31. Dez zu; 1. Jan zu
+27	Logopädie Oehm & Sommer	Franz-Lenze-Platz 61a	Duisburg	394	2212	0203 29641055	sprachtherapie-duisburg.de	Mo–Fr 8:00–18:00
+72	Stadtteilbibliothek Vierlinden	Franz-Lenze-Platz 43	Duisburg	382	2222	0203 473380	www.duisburg.de/microsites/stadtbibliothek/standorte/vierlinden	Di 14:00–18:00; Mi 10:30–13:00, 14:00–18:00; Fr 14:00–18:00; Sa 10:00–13:00; Feiertag zu
+66	Knappenverein Walsum			354	2227
+44				378	2241
+36				438	2627
+36				421	2666
+37	Neptun Bad Oberhausen	Lütticher Straße 35	Oberhausen	373	3095
+7	HNO in Oberhausen: Praxis Schmachtendorf	Dudelerstraße 22	Oberhausen	434	3167	0208 688459	www.hno-in-oberhausen.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+1	Fair Doctors	Schmachtendorfer Straße 150	Oberhausen	423	3196	0208 683479	fair-doctors.de/zahnarzt-in-oberhausen-schmachtendorf/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+38,41	BSG Eintracht Waldhuck 1962 e.V.			424	3229
+45				424	3236
+36				425	3240
+46				415	3248
+46				446	4273
+45				445	4278
+38,60	Bogensport-Club Bottrop 1980 e.V.			444	4285
+38	Sporthalle der Willy-Brandt-Gesamtschule Bottrop	Brömerstraße 12	Bottrop	437	4298
+1	Zahnarztpraxis Zalgai	Gladbecker Straße 162	Bottrop	363	4329	02041 33345	www.zahnarztpraxis-zalgai.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00
+39	Turnhalle Paulschule			441	4333
+44				380	4478
+42	Tennis-Centrum Rheinbaben	Rheinbabenstraße 83/1	Bottrop	448	4536		http://www.tennis-centrum-rheinbaben.de
+83	Vereinsheim Kleingärtnerverein Krähenbusch	Scharnhölzstraße 335	Bottrop	433	4600	02041 41040	http://www.kraehenbusch.de
+1	bo-dent	Horster Straße 367	Bottrop	359	4661	02041 48682	bo-dent.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00; Sa 8:00–16:00; Feiertag So zu
+10	Dr. med. Wilhelm Tinnefeld			366	4671			Mo–Fr 7:30–11:30, Mo, Di, Do 14:30–17:30
+23	MVZ Johannesstraße Bottrop			363	4718		st-augustinus-mvz.eu/unsere-mvz-standorte/orthopaedie/mvz-johannesstrasse-bottrop-orthopaedie
+87	Vereinsheim BSV Bottrop-Boy e.V.			368	4723
+60	Sport- und Jagdschützenclub Bottrop e.V.			368	4725
+86	Einstein	Ruhrölstraße 3a	Bottrop	355	4801		www.bottrop.de/kinder-und-schule/freizeiteinrichtungen/Einstein.php	Di, Do 17:00–21:00; Sa 15:00–21:00
+1	Zahnarzt Vogel & Booth	Annastraße 46		479	876			Mo–Fr 8:00–12:00, Di, Do 15:00–18:00, Mo 14:00–19:00; Sa, So zu
+23	Alexander Böhm			479	876	02843 80777		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; Sa, So zu
+44				464	880
+39	Turnhalle Schulstraße	Schulstraße 6	Rheinberg	468	908
+41	Sportplätze			535	913
+40	Solvay Hallenbad	Friedrich-Stender-Weg 4	Rheinberg	494	928	02843 5107	www.rheinberg.de/oeffnungszeiten-frei-und-hallenbad	Mo–Fr 6:00–8:00, Di, Do 13:30–21:00, Mi 13:30–15:30
+45				512	934
+39	Großraumturnhalle Schulzentrum	Dr.-Aloys-Wittrup-Straße 11	Rheinberg	507	935
+86	ZUFF!07 Jugendzentrum Rheinberg	Xantener Straße 99	Rheinberg	535	938	02843 60706	www.zuff07.de/index.php	Di–Do 13:00–21:00; Mo 9:00–16:00; Fr 13:00–22:00
+44				497	945
+50				534	946
+72	Stadtbücherei Rheinberg		Rheinberg	491	953			Do, Fr 11:00–17:00; Sa 10:00–12:00; Di, Mi 11:00–13:30, 15:00–18:30; So, Mo zu
+39	Ergotherapie Anna Neuhaus			500	974
+27	Logopädische Praxis Stefan Koch		Rheinberg	498	976			Fr 8:30–15:00; Mo–Do 8:30–18:30; Sa, So zu
+39	Yvonne Liehr Sonnenstudio			451	989
+24	Gesundheitspunkt Leon Swinkels	Außenwall 114	Rheinberg	481	995			Mo–Do 8:00–20:00; Fr 8:00–20:00; Sa 9:00–12:00; So zu
+26	Zentrum für Ergotherapie Susanne Tuschen	Außenwall 114	Rheinberg	482	996			Mo–Fr 9:00–18:00; Sa, So zu
+1	Zahnmedizin Rheinberg MVZ	Xantener Straße 2	Rheinberg	487	997			Mo, Di, Do 8:30–20:00; Mi, Fr 8:30–12:30
+31	Thai Massage Sunee	Rheinstraße 34		473	1009	02843 7149012	suneethaimassage.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+45				482	1041
+38,60,86	Vereinsheim - Bürger Schützen Verein	Feldstraße 3	Rheinberg	465	1565
+1	Peter Giemza			460	2125
+33	Wellness-Garden			458	2129
+38,51	Radsportclub Dinslaken	Alleestraße 3	Dinslaken	532	2315		rsc1922.de
+75	Rautenberg	Alleestraße 64	Dinslaken	544	2355
+75	Ballhaus Hubertus	Alleestraße 64	Dinslaken	545	2356
+42	DTG Blau Weiss Dinslaken			541	2373
+1		Averbruchstraße 81	Dinslaken	513	2466
+24	Hiesfelder Physioraum	Försterstraße 11	Dinslaken	522	2781	01577 5980112	www.physioraum-dinslaken.de
+60	BSV Barmingholten 1913 e.V.	Sterkrader Straße 12a	Dinslaken	492	2809	02064 9947973	www.bsv-barmingholten1913.de
+75	TSV Kastell Dinslaken			486	2822	02064 80103
+52				496	3350
+44				470	3518
+2	Kieferorthopädische Praxis	Königshardter Straße 8		484	3530		kfo-oberhausen.de	Mo–Fr 9:00–12:00, 14:00–17:00
+41	Sportfreunde Königshardt 1930 e.V.			481	3598
+42	TV Jahn 1911 Königshardt e.V.			474	3615
+46				487	4476
+33	Fitness Farm Gladbeck	Europastraße 20	Gladbeck	528	4889	02043 786 000 0	http://www.fitness-farm-peppers.de	Mo–Fr 6:00–22:00; Sa, So 8:00–18:00; Feiertag 10:00–15:00
+46				520	4985
+44				600	475
+60	Schießsportzentrum Berka	Römerstraße 200	Rheinberg	634	567
+27	Logopädie Oehm & Sommer	Eppinkstraße 165a	Dinslaken	641	2053	02064 141 7868	sprachtherapie-duisburg.de	Mo–Fr 8:00–18:00
+1	Dr. Christian Korten	Eppinkstraße 167	Dinslaken	639	2055
+41,48	Bezirkssportanlage			644	2200
+42	TC Rot Weiss			634	2235
+24	Physiotherapie Kinderleicht - Wibke Limke	Voerder Straße 79	Dinslaken	648	2256	02064 8285999	www.bewegung-kinderleicht.de	Mo–Do 7:00–20:00; Fr 7:00–14:00
+22	St. Vinzenz-Hospital Dinslaken			592	2275
+86	ND Jugendzentrum Dinslaken			619	2278
+44				636	2299
+22	Evangelisches Krankenhaus Dinslaken			584	2303	02064 42 0	www.evkln.de/startseite/ev-krankenhaus-dinslaken/
+44				625	2305
+79	Burgtheater Dinslaken			623	2314
+31	Sakina Massage & Spa			612	2321
+5	MVZ Haut & Allergie	Friedrich-Ebert-Straße 60	Dinslaken	638	2343	02064 40164	dermatologie-dinslaken.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–14:00; Fr 8:00–13:00; Feiertag zu
+86	Dein Treff			626	2350
+66	Museum Voswinckelshof	Elmar-Sierp-Platz 6	Dinslaken	603	2351		www.dinslaken.de/bildung-gesellschaft/kultur/museum-voswinckelshof	Di–So 14:00–18:00
+77	Volkshochschule Dinslaken - Voerde - Hünxe	Friedrich-Ebert-Straße 84	Dinslaken	616	2351	02064 41350	vhs-dinslaken.de
+72	Stadtbibliothek Dinslaken	Friedrich-Ebert-Straße 84	Dinslaken	617	2351		www.dinslaken.de/bildung-gesellschaft/kultur/stadtbibliothek
+24	gelenkich			630	2365		www.gelenkich.de
+1	Fair Doctors	Saarstraße 10-14	Dinslaken	622	2391	02064 7789242	fair-doctors.de/zahnarzt-in-dinslaken/	Mo–Do 8:00–20:00; Fr 8:00–18:00
+33	all inclusive Fitness	Saarstraße 15	Dinslaken	614	2395		www.ai-fitness.de/studios/dinslaken	Mo–Fr 6:00–24:00; Sa, So 7:00–22:00
+0	Dr. med. M. Härter			632	2396	02064 57625		Mo 8:00–14:00; Di 8:30–11:30, 16:00–19:00; Mi zu; Do 8:30–11:30, 15:00–17:00; Fr 8:00–11:00
+24	KörperKonzept			632	2396	02064 4723380
+80	Lichtburg-Center	Am Neutor 24	Dinslaken	628	2411		kino-dinslaken.de
+13,10	Jonas M. Kundakji, Dr. med. Norbert Krämer	Hans-Böckler-Straße 20	Dinslaken	618	2412	02064 621880		Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–13:00
+33	McFit	Hans-Böckler-Straße 19a	Dinslaken	610	2422		www.mcfit.com/studio/dinslaken	Immer offen
+45				618	2441
+39	Lifefit			598	2466
+53	Super Bowl	Drei Eichen 2	Dinslaken	550	2474		www.superbowl-nrw.de	Mo–Do 15:00–24:00; Fr 14:00–2:00; Sa 10:00–2:00; So 10:00–24:00
+62	Kartarena	Thyssenstraße 83	Dinslaken	594	2500	02064 4736800	kartarena-dinslaken.de
+33	Fitnesscenter im Gesundheitszentrum Lang			636	2531
+75	Uta Keup			642	2540		www.tanzschule-uta-keup.de	Mo–Fr 15:00–20:00
+17	Hanna Jum	Sterkrader Straße 283	Dinslaken	632	2629	02064 95495	www.mvzmh.de/de/urologie/	Mo, Do 8:00–13:00, 14:00–17:00; Di 13:00–17:00; Mi, Fr 8:00–12:00
+44				565	2641
+1	Dr. Hartwig Messinger	Sterkrader Straße 271	Dinslaken	626	2641
+29	Auszeit Hiesfeld			615	2643
+19,5	laser + lift			605	2643
+29	Hiesfelder Wellness Oase			597	2645			Mo–Do 8:00–18:00; Fr 9:00–16:00; Sa, So, Feiertag zu
+1	Alp Karabi			617	2645
+23	Facharztzentrum Niederrhein			604	2646			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00; Sa, So, Feiertag zu
+29	Ihr Fuß in guter Hand			620	2652
+86	Evangelisches Familienzentrum Hiesfeld	Kirchstraße 13	Dinslaken	634	2653		evangelische-kinderwelt.de/dinslaken/ev-fz-hiesfeld/konzept/
+3	Thiermann			622	2653
+10	Lydia Sojka-Kocurek			622	2655
+4	K.-Joachim Graebe	Mittelfeldstraße 7	Dinslaken	622	2655	02064 96282
+39	Sporthalle 2			648	2680
+45				644	2682
+39	Sporthalle 1			642	2684
+52				563	2713
+45				569	2847
+39	Ladyfit	Schöttmannshof 1	Dinslaken	584	2951
+39	Lifefit	Kurt-Schumacher-Straße 275	Dinslaken	587	2966
+54	Minigolf, Beach & Event Bottrop			562	4343
+46				563	4352
+40	Stenkhoffbad	Stenkhoffstraße 135	Bottrop	563	4369
+87	DARC Ortsverband Gladbeck (L03)	Weusters Weg 3	Gladbeck	575	4599		www.darc.de/der-club/distrikte/L/ortsverbaende/03	Fr 19:00–20:00
+54	Miniaturgolf am Wittringer Wald			593	4719			März–Okt Mo–So 10:00–21:00; Feiertag 10:00–21:00; Nov–Feb zu
+54	BGSC " Gut Schlag" Gladbeck e.V.			559	4728			Apr–Sep: Mo–Fr 14:00–18:00; Apr–Sep: Sa, So, Feiertag 10:00–18:00
+44				577	4758
+64	Streichelzoo			583	4786
+64	Vogelinsel			597	4805			März–Okt: Di–So 10:00–17:45; Mo, Feiertag zu
+66	Wasserschloss Wittringen	Burgstraße 64	Gladbeck	601	4813
+39	TC Haus Wittringen Gladbeck e. V.			584	4841
+40	Freibad Gladbeck			637	4861
+46				644	4864
+44				583	4918
+36	MYGYM Lady	Helmutstraße 41	Gladbeck	550	4966		www.mygym-lady.de	Mo–Fr 8:00–21:30; Sa, So 10:00–17:00
+0	Dr. Heil	Horster Straße 87	Gladbeck	628	4988
+1	Dr. med. dent. C. J. Hayim			636	4999
+87	DPSG St. Ulrich Alpen		Alpen	734	71		www.pfadfinder-alpen.de
+0	Norbert Koch - Allgemeinmedizin			747	106			Mo–Fr 8:00–13:00, Mo, Di, Do 16:00–18:00; Sa, So zu
+24	Physiotherapie Seuß			748	106
+30	Heilpraktiker Buck			749	119
+72	Gemeindebücherei			749	123			Mo 15:00–18:00; Mi 17:00–18:00; Fr 10:00–12:00, 15:00–17:00
+4	Julia Götsch - Kinder und Jugendmedizin			745	125			Mo–Fr 8:00–12:00, Mo, Mi 14:00–17:00; Sa, So zu
+1	Zahnarzt Dr. Volker Koppitsch			748	139
+24	Physiotherapie Jutta Dorrenbach			747	144
+39	Sportcenter SV Concordia Ossenberg	Kapellenfeldstraße 7	Rheinberg	702	836	02843 80669	www.svconcordia-ossenberg.de
+25	Osteopathie Manfred Knors	Emanuel-Geibel-Straße 19		689	2213	02064 601392	www.osteopathie-knors.de
+45				740	2226
+44				668	2241
+45				668	2245
+45				707	2249
+44				705	2257
+44				686	2264
+33	Lifefit	Am Alten Drahtwerk 8	Dinslaken	708	2300
+50	Skatepark am Stadtbad			748	2343
+39	Eissporthalle Dinslaken			748	2354	02064 70003	www.eishalle-dinslaken.de
+79	Burghofbühne Dinslaken	Gerhard-Malina-Straße 108	Dinslaken	728	2358		www.burghofbuehne-dinslaken.de
+53	Kegelsportanlage Dinslaken			748	2358	02064 13031	dinslakener-sportkegler.de
+86	Familienbüro der Stadt Dinslaken	Friedrich-Ebert-Straße 20	Dinslaken	661	2365
+4	Sung-Ho Park			666	2378	02064 70068		Mo–Di 8:30–12:00, 14:30–17:30; Mi 8:30–12:00; Do 8:30–12:00, 14:30–17:30; Fr 8:30–12:00; nach Vereinbarung
+35	Kampfsportakademie Dinslaken			673	2549
+73	Musikschule Dinslaken	Otto-Lilienthal-Straße 38b	Dinslaken	675	2559		http://www.musikschule-dinslaken.de	Di 9:00–12:00; Mi 16:00–18:00; Do 9:00–12:00
+45				655	2645
+46				653	2710
+66	Mühlenmuseum Hiesfeld			665	2760		www.muehlenmuseum-dinslaken-hiesfeld.de	So 10:00–12:30
+50				672	2768
+60	Bürgerschützenverein Hiesfeld 1654 e.V.	Am Freibad 16	Dinslaken	673	2794		http://www.bsv-hiesfeld.de
+38,41,40,42	Vereinshaus TV Jahn Hiesfeld	Dorfstraße 22	Dinslaken	661	2814
+56	Reit- und Fahrverein 1947 e.V. Dinslaken			667	2838
+65	Grafenmühle			674	3748
+54	Golf Mühle			667	3749
+51	Dirt-Gelände DJK Adler07 Bottrop e.V.			694	3852
+23	Sepanta R. Khadjenouri			748	4037			Mo, Do, Fr 8:30–11:00, 15:00–17:00; Di 8:30–11:00, 15:00–18:30; Mi 8:30–11:00
+23	Britta Reinders			748	4044			Mo, Di 8:00–11:00, 15:00–17:30; Mi 8:00–12:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–14:00; Feiertag zu
+39	Sportplatz Hegestraße			749	4547
+41	Pieper Soccer-Arena			721	4723		http://www.soccer-arena.com
+40	Eduard-Michelis-Haus			681	4770
+28,16	Praxis Sanders			737	4842		praxis-sanders.com
+40	Hallenbad Gladbeck	Bottroper Straße 33	Gladbeck	721	4866
+22	St. Barbara-Hospital	Barbarastraße 1	Gladbeck	748	4874		st-barbara-hospital.eu
+72	Stadtbücherei Gladbeck	Friedrich-Ebert-Straße 8	Gladbeck	711	4895	02043 992640	stadtbuecherei-gladbeck.de
+33	FitX	Hochstraße 10	Gladbeck	731	4901	02043 378 0877	www.fitx.de/fitnessstudios/gladbeck-mitte	Immer offen
+0	Dr. med. Jens Reese	Lambertistraße 23	Gladbeck	720	4904		http://www.doc-reese.de
+33	terra sports			715	4921		www.terra-sports.de/ems-training-gladbeck
+4	Kinder und Jugendärzte			740	4927	02043 23023	http://www.praxis-grubeundpartner.de/kontakt.html
+17	Dr. med. C. Konstantinou	Horster Straße 27	Gladbeck	717	4940	02043 65706	http://dr-konstantinou.de
+33	McFit	Wilhelmstraße 30	Gladbeck	705	4949		www.mcfit.com/de/studios/studiosuche/studiodetails/studio/gladbeck/	Immer offen
+2	KFO in Gladbeck - Praxis für Kieferorthopädie	Hochstraße 52	Gladbeck	739	4949
+39	Lamberti Schule			725	4952
+45				679	4961
+50	Skaterplatz			676	4961
+44				678	4971
+27	Sprachtherapie Strüngmann			756	122
+1	Zahnarzt Gudde			756	123
+24	Schwarz Physio+			756	124
+0	Hausarzt Gagel & Vohn			756	125
+29	Fußpflege Nitz			758	128
+3	Krohn Frauenheilkunde			758	128
+26	Ergotherapie Fuß			765	134
+52				751	148
+45				772	172
+52				786	186
+33	INJOY Fitnessstudio	Burgstraße 70	Alpen	801	197
+39	Großraumturnhalle			774	208
+85	Niederrheinischer Hundesportverein			754	307			Nach Vereinbarung
+56	Reit u. Fahrverein Sankt Georg Alpen	Römerstraße 301a	Alpen	794	446
+56	Reit- und Fahrverein St. Georg Alpen			799	449		www.reiterverein-alpen.de
+60	Schützenhalle Mehrum			786	1238
+85	Verein für Deutsche Schäferhunde	Friedrichstraße 2	Voerde (Niederrhein)	756	1893
+0,10	Dr.med. Tamer El-Hadad, Dr.med. Zohair Al-Tahan, Arif Qerozi	Am Biesen 32	Voerde (Niederrhein)	803	1909	02855 17122	www.hausarzt-voerde.de/index.php	Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+44				812	1934
+72	Bücherei Möllen	Schlesierstraße 31a	Voerde (Niederrhein)	809	1941	02855 4367	www.voerde.de/bildung-kultur/buechereien-voerde	Di–Do 15:00–18:30
+39	SV Glückauf 1952 Möllen e.V.	Rahmstraße 123	Voerde (Niederrhein)	838	1948
+24	Physio-Aktiv	Dinslakener Straße 182 a		842	1977	02855 304007	www.physio-aktiv-voerde.de	Mo–Do 7:30–20:00; Fr 7:30–18:00; Sa 9:00–13:00
+45				837	2159
+44				838	2161
+40	DINamare			755	2343	02064 605470	www.dinamare-dinslaken.de//	Mo 6:00–13:00; Di–So 6:00–21:30
+45				783	2347
+45				802	2503
+50				803	2505
+45				752	2509
+85	Verein für Deutsche Schäferhunde SV e.V.	Augustastraße 281	Dinslaken	764	2569
+72	Bücherstube Lohberg			838	2593		www.dinslaken.de/bildung-gesellschaft/kultur/stadtbibliothek/buecherstube-lohberg
+78	Atelier Freiart	Hünxer Straße 374	Dinslaken	822	2619		atelier-freiart.de
+36	Parkour Anlage			843	2659
+44				764	2813
+45				834	3095
+42,41	VfL Grafenwald 28/68 e.V.	Sensenfeld 96	Bottrop	815	3889		www.vfl-grafenwald.de
+1	Dr. med. dent. Vadim Karayusuf	Zur Grafenmühle 4		751	3956	02045 5454	zahnarzt-grafenwald.de	Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+39	TC Rentfort-Gladbeck e.V.			828	4536		http://www.tcrg.de
+44				847	4570
+23	Gesundheitszentrum Rentfort	Kirchhellener Straße 45	Gladbeck	777	4616	02043 42814	www.hausarzt-rentfort.de	Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00
+0	Dr. (CS) Viera Al Kassab			813	4617			Mo–Do 7:30–11:00, 15:00–17:00; Di 7:30–11:00, 16:00–18:00; Fr 7:30–11:00, 14:00–16:00
+1	Dr. Joachim Rietkötter, Ina Rietkötter			813	4617			Mo–Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:30–16:30
+28	Gesundheitszentrum Herzmann GmbH			805	4627	02043 957 3557		Mo–Fr 7:00–21:00
+39	Artur-Schirrmacher-Sporthalle			763	4795
+45				779	4800
+44				838	4803
+46				789	4808
+36				798	4823
+3	Frauenarztpraxis Tatiana Riegel			781	4952	02043 64591		Mo, Di 8:30–12:30, 14:30–18:00; Mi, Fr 8:30–13:00; Do 8:30–15:00
+60	de alde School	Küpperstraße 24	Voerde (Niederrhein)	917	1547
+60	Schützenheim Germania Voerde	Breiter Deich 8	Voerde (Niederrhein)	922	1672
+44				947	1739
+44				903	1915
+46				944	2144
+39	Clubhaus GC Bruckmannshof e.V.			948	2526
+38,60	BSV Oberlohberg e.V. 1907			908	2985		www.bsv-oberlohberg1907.de
+45				894	4546
+14,10	Sancar Gemeinschaftspraxis Fachärzte für Innere Medizin und Diabetologie			911	4847	02043 59600	http://praxis-sancar.de	Mo–Fr 7:00–12:00, 14:30–17:00
+1	Zahnarztpraxis Jörg Koch	Dorstener Straße 9	Gladbeck	916	4859		http://www.zahnarzt-koch.de/index.php/kontakt	Mo, Di 8:30–12:00, 14:00–18:00; Mi 8:30–13:00, Do 8:30–12:00, 14:00–19:00; Fr 8:30–13:00
+0	Hausärztliche Gemeinschaftspraxis	Dorstener Straße 14	Gladbeck	914	4862	02043989234	www.arztpraxis-gladbeck.de	Mo, Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00
+44				911	4903
+60	Schützenhaus „Am Wippött“	Schulstraße 59h	Alpen	1022	67
+60	Schützenhaus St. Heinrich - Bönning-Rill			972	301
+39	SV Spellen 1920 e.V.			984	1218		www.sv-spellen.de
+86	Stockumer Schule	Schafstege 41	Voerde (Niederrhein)	1029	1646		www.stockumer-schule.de
+50				1022	1654
+56	Reitstall Neukäter	Grünstraße 43	Voerde (Niederrhein)	1020	1686
+3	Dirk Sudowe	Bahnhofstraße 2	Voerde (Niederrhein)	963	1688	02855 7466	sudowegyn.de
+6	Dr. Benninghoff	Bahnhofstraße 2	Voerde (Niederrhein)	963	1688		www.augenarztonline.eu
+17	Prostatazentrum Niederrhein	Bahnhofstraße 2aa	Voerde (Niederrhein)	961	1688		www.urologie-wesel.de/standorte/praxis-voerde/	Mo, Mi, Do 8:00–12:00, Mo 15:00–16:30, Di, Do 15:00–17:00
+0,10	Dr.Scheufens	Tönningstraße 40	Voerde (Niederrhein)	991	1739	02855 7210
+46				956	1741
+36				1018	1749
+40	Hermann-Breymann-Bad			951	1750
+44				987	1771
+1	Dr. Dersen			977	1802
+10,12		Im Osterfeld 1	Voerde (Niederrhein)	967	1807
+77	VHS - Geschäftsstelle Voerde	Im Osterfeld 22	Voerde (Niederrhein)	985	1807
+72	Stadtbibliothek Voerde	Im Osterfeld 22	Voerde (Niederrhein)	986	1807
+7	Stanimir Yonov	Tillmannsweg 1	Voerde (Niederrhein)	960	1815		www.hnoarzt-yonov-voerde.de
+1	Dental Concept, Standort 2	Tillmannsweg 3	Voerde (Niederrhein)	960	1819
+1	Dental Concept, Standort 1	Bahnhofstraße 65	Voerde (Niederrhein)	970	1824
+46				995	1833
+50				996	1836
+69	Kindercafe Little Fruits	Friedrichsfelder Straße 20	Voerde (Niederrhein)	977	1842			Di–So 9:30–14:00, 15:00–17:00
+1	Dental Concept, Standort 3	Friedrichsfelder Straße 18	Voerde (Niederrhein)	977	1842
+23	Jörg M. Ingenhoff			978	1843
+31	Meigui Asia Massage	Friedrichsfelder Straße 4	Voerde (Niederrhein)	974	1845	01521 7287661		Mo–Fr 10:00–22:00, Sa 10:00–20:00
+3	Dr. med. Sieglinde Manuela Reinelt	Kleine Bahnstraße 14	Voerde (Niederrhein)	965	1849	02855 7984		Mo–Fr 9:00–11:00; Di, Do 9:00–11:00, 15:00–17:00
+24	MeDi Physiotherapie	Bahnhofstraße 85	Voerde (Niederrhein)	974	1854	02855 82822	mediphysiotherapiegbr.de
+39	Gesundheitszentrum Wellness Garden	Alnwicker Ring 16	Voerde (Niederrhein)	986	1863	02855 307482	www.wellness-garden-voerde.de
+24	Koskamp	Alnwicker Ring 16	Voerde (Niederrhein)	985	1865	02855 3088898	www.tz-koskamp.de
+1	Drs. Gerritz	Voshalsfeld 63	Voerde (Niederrhein)	1009	1890	02855 4141		Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 9:00–13:00, 15:00–20:00; Fr 9:00–14:00
+0	Ärztin Jutta Kreilkamp	Friedhofstraße 9	Voerde (Niederrhein)	996	1895	02855 3503		Mo, Di 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 15:00–17:15; Sa, So, Feiertag zu
+87	DRK Bereitschaft Voerde	Ringstraße 14	Voerde (Niederrhein)	1021	1964		www.drk-voerde.de
+40,68	Strandbad Tenderingssee			952	2148
+48	Turnverein Bruckhausen e. V.	Waldweg 63	Hünxe	1019	2470	02064 35360
+1	Dr. Kinzel			1001	2566
+23	MVZ Ärzte am Niederrhein GmbH			1000	2566
+63	Modellflugplatz R/C Club Bottrop			977	3842
+42	VfB Kirchhellen			1007	4129
+42	TC in Himmel			1019	4136
+44				1018	4180
+7	dasKopfwerk			1034	4193			Mo, Di, Do 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Fr 8:30–15:00; Feiertag zu
+24	Physio Moche			1036	4199		physio-moche.de
+66	Heimathaus Kirchhellen	Wellbraucksweg 2	Bottrop	1025	4201
+44				991	4213
+2	Kieferorthopädische Facharztpraxis Dr. Hanne Schmänk	Hauptstraße 70a		1046	4250	02045 412670	www.kfo-kirchhellen.de	Mo–Fr 9:00–11:30, 13:00–18:00
+86	Das F!	Hackfurthstraße 52	Bottrop	1008	4254		dasf-re.de	Mo–Fr 14:00–21:00
+33	Topic Fitness & Wellness	Schanzenhof 7	Gladbeck	987	4642	02043 98360	http://topicfitness.de/index.html	Mo–Fr 8:00–22:00; Sa, So 9:00–18:00
+44				968	4870
+1	Zahnarztpraxis Schoenberg	Friedrich-Wilhelm-Straße 7		1100	1162
+72	Bücherei Spellen			1108	1167
+56	Krüsterhof Hinnemann GmbH & Co. KG	Krüsterhof 1	Voerde (Niederrhein)	1085	1811
+50	Skaterplatz Kirchhellen			1119	4152
+46				1096	4179
+38	Vereinsheim VfB Kirchhellen	Loewenfeldstraße 16	Bottrop	1101	4180		www.vfb-kirchhellen.de/home
+40	Hallenbad Kirchhellen			1066	4205
+16	St. Antonius-Krankenhaus			1059	4224	02045 891 0	st-antonius-krankenhaus.eu
+87	Förderverein KiTa St. Mariä Himmelfahrt e. V.	Am Kuhberg 14c	Bottrop	1085	4625		fv-kindergarten-feldhausen.de
+44				1111	4674
+44				1120	4703
+45				1119	4704
+38	Vereinsheim TSV Feldhausen 66	Marienstraße 31	Bottrop	1114	4742		tsv-feldhausen.de	Zu den Trainingszeiten
+65	Freizeitpark Schloss Beck	Am Dornbusch 39	Bottrop	1140	4795		www.schloss-beck.de
+23	Praxis Dr. Tammo Müller			1167	294
+66	Turm "Büdericher Feld"	Büdericher Landwehr 24		1241	722
+50				1166	1455
+45				1165	1456
+38,63	Modellflug-Sportclub Testerberge e.V.	Sternweg	Hünxe	1201	2249		www.mfsc-testerberge.de/contao/
+63	Modellflugplatz MFSC Testerberge e. V.			1195	2252
+56	Stall zur Linde			1170	3978		stall-zur-linde.de
+65	Movie Park Germany	Warner-Allee 1	Bottrop	1222	4741		www.movieparkgermany.de
+80	Roxy 4D Kino			1206	4742
+79	Studio 7			1237	4753
+79	Warsteiner Saloon			1229	4763
+38	Vereinshaus Windsurfen Alpen			1311	436
+1	Dr. Lutz Fastenrath			1287	701	02803 804642		Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00; Fr 14:00–16:00
+38,42	TC Wesel-Büderich 1970 e.V.			1275	742		http://www.tc-buederich.de
+39	Turnhalle GGS Büderich	Petristraße 8	Wesel	1277	747
+31	Buaban	Pastor-Bergmann-Straße 19	Wesel	1291	792
+72	Katholische öffentliche Bücherei			1301	809
+0	Dr. Hans Wickum	Rheinallee 1	Wesel	1292	816	02803 296
+23	Dr. Michael Vieth	Rheinallee 1	Wesel	1292	816	02803 296
+0	Dr. Christiane Weineck	Schützenstraße 29	Wesel	1277	827
+0	Dr. Peter Weineck	Schützenstraße 29	Wesel	1278	828
+38,41	SV Büderich 1919 e.V.			1260	832		http://www.bsv1919ev.de
+38,57	Kanu-Club Friedrichsfeld e.V.	Gehrstraße 25	Voerde (Niederrhein)	1286	1406	028140540971	www.kanuclub-friedrichsfeld.de/wp/
+27	Ninas Sprachwerkstatt	Poststraße 3	Voerde (Niederrhein)	1278	1440	0281 47364549	http://ninas-sprachwerkstatt.de
+23	Gemeinschaftspraxis P. Koslowsky, M. R. Hermo-Koslowsky	Poststraße 37b	Voerde (Niederrhein)	1289	1464			Feiertag zu; Mo–Fr 8:00–12:00, Mo, Di 15:00–17:00
+19,8	Ozobia S. Mgbor	Poststraße 37a	Voerde (Niederrhein)	1291	1467		www.unfallchirurgie-orthopaedie-voerde.de
+1	Daniel Bocianiak	Bülowstraße 6	Voerde (Niederrhein)	1286	1480	0281 43040	www.zahnarztpraxis-bocianiak.de	Mo, Di, Do 8:00–13:30, 14:00–17:00; Mi, Fr 8:00–12:00
+23	Ärztehaus Voerde	Bülowstraße 5	Voerde (Niederrhein)	1288	1493
+3	Frauenärztin am Markt			1279	1515
+72	Stadtbücherei			1282	1515			Mo–Di 14:30–18:00, Mi 10:00–13:00, Fr 14:30–18:00
+24		Kurierweg 47	Voerde (Niederrhein)	1322	1672	0281 1549539
+24	KLR - Therapie & Gesundheit	Lippestraße 45	Voerde (Niederrhein)	1281	1745	0281 41411	klr-therapie.de
+38,56	Reit- und Fahrverein Hünxe e.V.	Sternweg 140	Hünxe	1279	2158
+46				1348	2692
+55	Golfclub Hünxerwald			1285	3019
+55	Golfclub Schwarze Heide Bottrop-Kirchhellen e.V.	Gahlener Straße 44	Bottrop	1335	4187	02045 82488	www.gc-schwarze-heide.de
+39	Tennenplatz Ginderich			1445	369
+39	Turnhalle GGS Büderich			1442	377
+50				1413	485
+60	Gemeinschafts-Schießsport-Anlage Hünxe	Weseler Straße 78	Hünxe	1433	2464
+23	Dr. med. M. Wefelnberg			1435	2611
+66	Heimatmuseum Hünxe	Friedrich-Endemann-Straße 4	Hünxe	1373	2631
+23	Dr. med. Daniel Jakobs			1421	2664
+1	Dr. Frank Wernecke			1422	2664
+1	Dr. Michael Mann			1423	2664
+77	Volkshochschule Dinslaken-Voerde-Hünxe	Dorstener Straße 13	Hünxe	1426	2674	02858 1272	vhs-dinslaken.de/Artikel/autowert-cmx5ffda851a8113
+39	Sporthalle	In den Elsen 28	Hünxe	1358	2688
+23	Dr. Gabriele Wienkoop	Donnersbergstege 13	Hünxe	1434	2688
+1	Ralf Pothmann	Dorstener Straße 33	Hünxe	1435	2705
+44				1429	4232
+67	Artenschutzturm Bislicher Insel		Xanten	1543	10
+66	NaturForum Bislicher Insel	Bislicher Insel 11	Xanten	1542	19	02801 988230	www.rvr.ruhr/themen/oekologie-umwelt/startseite-bislicher-insel/ueber-uns-das-naturforum/	Apr–Okt: Di–So 10:00–18:00; Nov–März: Di–So 10:00–17:00; Mo zu; 24. Dez–1. Jan zu
+38,63	Modellflug-Gemeinschaft Ginderich			1478	535		www.mfg-ginderich.de
+39	Turnhalle Hansaring			1547	1088
+4	Sozialpädiatrisches Zentrum Niederrhein	Breslauer Straße 20	Wesel	1525	1126		prohomine.de/marien-hospital-wesel/kliniken-fachbereiche/sozialpaediatrisches-zentrum-spz-niederrhein/
+66	LVR-Niederrheinmuseum Wesel	An der Zitadelle 14-20	Wesel	1513	1144		niederrheinmuseum-wesel.lvr.de	Di–So 11:00–17:00
+45				1538	1150
+39	Lippestadion			1486	1166
+23	Dr. Wolf-Dieter Steffek	Esplanade 29	Wesel	1550	1172
+0	Dr. Franz-Joachim Weyers	Kreuzstraße 19	Wesel	1547	1172			Mo–Fr 9:00–11:30; Mo–Do 15:00–18:00
+0	Dr. Magdalene Tomberg	Kreuzstraße 19	Wesel	1547	1172			Mo–Fr 9:00–11:30; Mo–Do 15:00–18:00
+24	Aktivita Sporthep			1546	1173
+1	Petra Volger			1528	1181			Mo–Fr 8:15–11:15, 14:00–17:00
+0	Dr. Irina Reichel			1511	1219	0281 89655		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+4	Dr. Björn Nehlsen	Luisenstraße 11	Wesel	1537	1229	0281 24227		Mo–Fr 9:00–12:00; Mo, Di, Do 15:00–17:00
+24	Barbara Zymner	Luisenstraße 15	Wesel	1530	1230
+1	Dr. Jasmin Kesseler			1525	1231	0281 25000
+1	Marie-Christine van Doren			1524	1231	0281 25000
+16,28	Kinder- und Jugendpsychiatrie und Psychotherapie (KJPP)	Dinslakener Landstraße 8-10	Wesel	1545	1247
+28	Detlef de Jonghe	Dinslakener Landstraße 5	Wesel	1550	1255
+23	Dr. Jörk Stemmann	Dinslakener Landstraße 5	Wesel	1549	1255
+3	Dr. Ingeborg Wagemann-Fobbe	Dinslakener Landstraße 5	Wesel	1550	1256
+3	Dr. Andreas Gruber	Dinslakener Landstraße 5	Wesel	1549	1256
+0	Dr. M. Wefelnberg	Dinslakener Landstraße 11-13	Wesel	1541	1257			Mo–Fr 12:00–13:00; Sa–So 6:45–7:30
+0	Dr. H. Dziwisch	Dinslakener Landstraße 11-13	Wesel	1540	1258			Mo–Fr 12:00–13:00; Sa–So 6:45–7:30
+0	Dr. Hildegard Petrias	Dammweg 4	Wesel	1518	1261
+30,25	Naturheilzentrum Wesel	Dinslakener Landstraße 11-13	Wesel	1541	1261	0281 47360620	www.naturheilzentrum-wesel.de
+39	Rundsporthalle Wesel	An de Tent 11	Wesel	1518	1334	0281 530666
+38	Otto Vorberg Haus	Am Lippehafen 16	Wesel	1503	1464
+57	Kanu-Freunde-Lippe e.V. Wesel	Am Lippehafen 16	Wesel	1498	1465
+56	Rheinisch Westfälischer Schleppjagdverein	Schwarzensteiner Weg 73	Hünxe	1493	2246		www.rheinisch-westfaelischer-schleppjagdverein.de
+57	PadL-Station			1507	2578
+67	Aussichtspunkt Brückenpfeiler			1469	2606
+56	Reittherapie			1493	2767
+56	Reitanlage am Rehrbach	Am Rehrbach 96-98	Schermbeck	1536	3758		reitanlage-am-rehrbach.de
+56	Reiterbetriebe Hoffrogge			1513	4366
+44				1516	4495
+44				1509	4543
+46				1543	4548
+45				1534	4552
+33	Olymp Sportpark	Kirchhellener Allee 100	Dorsten	1519	4592	02362 25683	olymp-sportpark.de	Mo, Do 7:00–21:30; Di, Mi, Fr 8:00–21:30; Sa, So 10:00–16:00
+38,41	Rot-Weiss Dorsten 1919 e.V.	Am Jahnplatz 4	Dorsten	1513	4608
+60	Allgemeiner BürgerschützenvereinDorsten Feldmark I. und II. e.V.	Wilhelm-Norres-Straße 7	Dorsten	1461	4677
+42	TV Feldmark e.V.	Wilhelm-Norres-Straße 13-17	Dorsten	1461	4681
+36				1534	4706
+28	Psychotherapeutische Praxis Rüland	Händelstraße 160	Dorsten	1529	4814	02362 7939129	www.praxis-rueland.de
+52				1521	4866
+67	NaturBeobachtungsStand			1642	500
+64	Streichelzoo			1649	603
+67	RTGW			1635	860
+57	Ruderer RTGW			1628	864
+40,37	RheinBad Wesel	Rheinpromenade 9	Wesel	1601	898		rheinbad-wesel.de	Mo 6:00–8:00, 12:00–20:00; Di–Fr 6:00–8:00, 10:00–20:00; Sa–So 8:00–20:00; Feiertag 8:00–20:00
+52				1590	925
+67	Pfeiler der Alten Eisenbahnbrücke			1577	965
+73	Krachgarten	Delogstraße 30	Wesel	1610	1031		http://krachgarten-wesel.jimdo.com
+24	Peter Gruhn	Hansaring 9	Wesel	1584	1085
+24	Ulrike Ridder	Hansaring 9	Wesel	1585	1085
+87	Modellbahnfreunde Niederrhein e.V.			1562	1092		http://www.modellbahnfreunde.de
+1	Dr. Andreas Blank	Klever-Tor-Platz 3	Wesel	1588	1105
+0	Dr. Ahmad Nasser	Johannisstraße 4	Wesel	1583	1106
+61	JD's Inn	Johannisstraße 4	Wesel	1583	1107		http://www.jd-inn.de
+7	Dr. Michael Otte	Großer Markt 9-11	Wesel	1566	1109
+3	Dr. Leon Müller	Großer Markt 12	Wesel	1570	1110	0281 338540	http://www.frauenarzt-wesel.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+22	Marien-Hospital	Pastor-Janßen-Straße 8-38	Wesel	1555	1111
+19	Dr. Steffen Löser	Großer Markt 9-11	Wesel	1566	1111			Termine nach Vereinbarung
+1	Dr. Harald Schwyrz	Großer Markt 8	Wesel	1570	1113
+28	Anne Broede	Großer Markt 5	Wesel	1566	1114
+81	Alon Akademie	Großer Markt 5	Wesel	1566	1115		www.alonakademie.com
+66	Städtisches Museum - Galerie im Centrum	Ritterstraße 12-14	Wesel	1585	1116
+0	Dr. Annette Eckholt	Großer Markt 2	Wesel	1571	1117	0281 25049	http://praxis-eckholt.com	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+4	Dr. Markus Eckholt	Großer Markt 2	Wesel	1570	1117	0281 25049	http://praxis-eckholt.com	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+72	Stadtbücherei Wesel	Ritterstraße 14	Wesel	1584	1117			Di–Fr 10:30–18:30; Sa 10:00–13:00; So, Mo zu
+23	Dr. Reinhard Riemann			1563	1118			Mo–Fr 8:00–12:00; Mo, Di, Do 14:30–18:00
+18	Dr. Brigitte Otte			1563	1118			Mo–Do 8:30–12:30; Mo, Do 14:00–16:30
+23	Haus der Gesundheit	Pastor-Janßen-Straße 2	Wesel	1562	1119	0281 104 0	www.prohomine.de
+10	Dr. Elke Bachus			1563	1120			Mo, Di, Do 8:00–15:00; Mi, Fr 8:00–12:00
+19	Albrecht Meiners			1563	1120			Mo–Fr 8:00–18:00
+19	Uwe Bürskens			1562	1120			Mo–Fr 8:00–18:00
+79	Städtisches Bühnenhaus	Ritterstraße 12-14	Wesel	1589	1120
+10	Dr. Mathias-Reinhard Hoiczyk	Pastor-Janßen-Straße 2	Wesel	1562	1120			Mo–Fr 8:30–12:30; Mo, Do 14:00–16:30
+15	Dr. Wolfram Herscu			1561	1121			Mo–Fr 8:30–12:30; Mo, Do 14:00–16:30
+45				1605	1121
+77	Volkshochschule Wesel	Ritterstraße 14	Wesel	1584	1122	0281 203 2590	http://www.vhswesel.de
+1	Sandor Boga	Brückstraße 21	Wesel	1570	1134	0281 22499	http://www.zahnarzt-boga.de	Termine nach Vereinbarung
+45				1595	1136
+44				1593	1138
+86	Jugendzentrum Karo	Herzogenring 12	Wesel	1614	1138
+6	Dr. Manfred Erbe	Brückstraße 19	Wesel	1569	1139
+28	Elke Niesen	Sandstraße 24	Wesel	1559	1142
+4	Dr. med. Fahmi Sharabati			1574	1143	0281 24245		Mo–Fr 8:30–12:30, 15:00–18:00; Mi 8:30–12:30
+33	Bodystreet			1572	1146			Mo–Fr 9:00–20:30; Sa 9:00–14:00
+80	Comet Kinos Wesel	Auf dem Dudel 8	Wesel	1567	1159		http://www.cometkinos-wesel.com
+1	Dietrich-Gerolf Tischer	Penningstraße 6	Wesel	1566	1160	0281 25039	www.zahnarztpraxis-tischer.de
+50				1610	1162
+38,75	Tanzclub Let's Dance Wesel e.V.	Kreuzstraße 8	Wesel	1571	1166
+33	Hakim's Tiger Sports Gym	Korbmacherstraße 22	Wesel	1593	1166
+1	Dr. Annette Kruse	Kreuzstraße 36	Wesel	1559	1167	0281 21340	www.zahnarztpraxis-dr-kruse.de
+1	Dr. Yama Mangal	Kreuzstraße 9	Wesel	1559	1170			Mo, Di 8:00–13:00, Mo, Di 14:30–18:00, Mi, Do 8:00–14:30, Fr 8:00–13:30
+1	Dr. Erling A. Burk	Kreuzstraße 5	Wesel	1563	1171
+24	Praxis für Krankengymnastik S. Besnik	Esplanade 29	Wesel	1551	1172	0281 1635107
+34	Yogaschule Dagmar Holsteg	Beguinenstraße 6	Wesel	1581	1174
+33	World of Fitness	Esplanade 22	Wesel	1556	1175
+1	Dr. Marie-Beatrice Langheim	Blankenburgstraße 6	Wesel	1631	1189	0281 25757	http://www.zahnarzt-langheim.de
+1	Dr. Paul Wittinghofer	Blankenburgstraße 6	Wesel	1631	1189	0281 25757	http://www.zahnarzt-langheim.de
+1	Dr. Teodor Totorean			1571	1190
+10	Dr. Peter Brömmling	Hohe Straße 27	Wesel	1574	1192	0281 22228		Mo–Fr 9:00–12:00; Mo, Di, Do 15:00–17:00
+7	Dr .Lara van Bebber	Hohe Straße 27	Wesel	1574	1193	0281 21226		Mo, Di, Do 8:30–12:00, 15:00–17:30; Mi, Fr 8:30–13:00
+0	Dr. Barbara Vogel	Brandstraße 15	Wesel	1569	1194
+10	Dr. Reiner Vogel	Brandstraße 15	Wesel	1569	1194
+19	Praxis für Neurochirurgie & Wirbelsäule Chirurgie (Dr. Eyad Al-Kahlout)	Apollopassage 3	Wesel	1577	1197			Mo–Fr 8:00–16:00
+1	Dr. Tim Kötter	Bismarckstraße 6	Wesel	1565	1223
+8	Dr. Thomas W. Eppe			1575	1227
+8	Michael von Abercron			1575	1228
+79	Scala Kulturspielhaus	Wilhelmstraße 8-10	Wesel	1565	1238		scala-kulturspielhaus.de
+19	Dr. Reinhard Kleintz	Wilhelmstraße 9	Wesel	1570	1238
+33	Kieser Training	Friedrichstraße 6a	Wesel	1572	1238
+24	Physiotherapiezentrum Jennifer Rothehüser	Augustastraße 12	Wesel	1557	1238	0281 15769	http://www.physiotherapie-rothehueser.de
+30	Edgar Vogel	Franz-Etzel-Platz 12	Wesel	1555	1245
+30	Alexander Vogel	Franz-Etzel-Platz 12	Wesel	1554	1245
+11	Dr med. Peter Sondermann			1578	1250			Mo, Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+4	Praxis Dr. Ann-Kathrin Plumbaum			1577	1251			Mo–Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+23	Dr. med. (Syr) Alma Madani			1578	1251
+11	Dr med. Ralph Sprenger			1578	1251			Mo, Di, Do 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+0	Dr. med. Thomas Schlomberg			1582	1251			Mo, Di, Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+17	Urologische Gemeinschaftspraxis			1581	1251			Mo, Di, Do 8:00–13:00, Mo, Di, Do 14:30–18:00, Mi, Fr 8:00–13:00
+1	Zahnarztpraxis Karsten Finck	Kaiserring 20	Wesel	1598	1255	0281 1637600		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00; Sa, So zu
+0	Dr. Martin Lübbe	Friedenstraße 36	Wesel	1572	1290	0281 53691		Sprechstunden nach Vereinbarung
+24	VITALuxe	Schermbecker Landstraße 18	Wesel	1592	1375	0281 14797530	vitaluxe.de/wesel/	Mo–Do 9:00–19:00; Fr 9:00–16:30
+1	Zahnarztpraxis Emine Sahin	Schermbecker Landstraße 34-36	Wesel	1595	1404	0281 94864760	www.rundum-zahn.de	Mo–Di 8:00–13:30, 14:30–18:00; Mi 8:00–13:00; Do 8:00–13:30, 14:30–18:00; Fr 8:00–13:00
+29	Podologische Praxis Meyer	Schepersweg 77	Wesel	1635	1409		http://www.podologie-meyer-wesel.de
+33	Weselfit	Schepersweg 73	Wesel	1642	1409		wesel.fit
+75	ADTV Tanzschule Golla	Schepersweg 73	Wesel	1641	1409
+23	Therapiezentrum & Ärztehaus Visalis	Schermbecker Landstraße 88a	Wesel	1597	1538	0281 1062071		Mo–Do 8:00–20:00; Fr 8:00–18:00
+20	Strahlentherapie Wesel	Schermbecker Landstraße 88	Wesel	1593	1542	0281 2067570	http://www.strahlentherapie-wesel.com
+22	Evangelisches Krankenhaus Wesel	Schermbecker Landstraße 88	Wesel	1597	1551	0281 106 1	http://www.evkwesel.de
+21	KfH-Nierenzentrum Wesel	Aaper Weg 10	Wesel	1593	1568	0281 2067160	www.kfh.de/nierenzentrum/wesel	Mo, Do 8:30–12:30, 14:00–16:00; Di, Mi, Fr 8:30–12:30
+1	Dr. Andreas König			1599	1576	0281 82424		Mo–Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 15:00–19:00; Fr 8:00–13:00
+60	Schützenverein Obrighoven			1610	1631
+39	Turnhalle GGS Am Buttendick			1607	1636
+45				1603	1650
+38	Vereinsheim	Am Reitplatz 7b	Wesel	1560	1730
+41	TUS Drevenack			1621	2396
+44				1607	2475
+44				1644	2476
+38,60	BSV Gartrop-Bühl 1612 e.V	Gahlener Straße 126	Hünxe	1593	3085	02858 1011	http://bsv-gartrop.de/schuetzenhaus/
+56	kl. Reithalle	Nierleistraße 20	Dorsten	1561	4037
+0	Gemeinschaftspraxis Voigt & Finke	Hardtstraße 8	Dorsten	1564	4108		www.voigt-finke.de	Mo, Di, Do, Fr 8:30–11:00; Mo, Di 15:00–17:00; Do 15:00–19:00; Fr 14:00–15:00; Mi 7:00–11:00
+57	Kanu Freunde Wiking Gladbeck e.V.	Brückenweg 265	Dorsten	1625	4121		www.kanufreunde-wiking.de
+38,57	Ruderverein Dorsten			1609	4277
+57	Kanu Club Glabeck			1642	4415
+24	Physiotherapie Stremzsky	Klosterstraße 88b	Dorsten	1606	4469	02362 9697213		Mo, Di, Do 8:00–12:00; Mi 8:00–14:00; Fr 8:00–13:00; Mo 14:00–18:00; Di, Fr 14:00–20:00
+1	Zahnarzt Turowski	Klosterstraße 88	Dorsten	1606	4470	02362 954299		Mo–Do 8:00–12:00; Fr 8:00–14:00; Mo, Di 15:00–18:00; Do 16:00–20:00
+38	Vereinsheim SV Dorsten-Hardt	Storchsbaumstraße 59	Dorsten	1582	4503
+52	Hanse-Marina-Dorsten			1638	4556
+22	St. Elisabeth-Krankenhaus			1572	4564	02362 290	st-elisabeth-krankenhaus-dorsten.de
+23	Uniqum - Mund, Kiefer & Gesichts-Chirugie	Pfarrer-Wilhelm-Schmitz-Straße 1a		1570	4570	02362 9988944	mkg-uniqum.de	Mo 8:00–13:00, 14:00–17:00; Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–15:00
+38,57	Kanu-Freunde Dorsten	Im Werth 57	Dorsten	1649	4576
+1	Sawas			1596	4595
+44				1624	4606
+28	Praxis für Psychotherapie			1589	4610
+23	Gemeinschaftspraxis Teupe			1593	4611		docteupe.blogspot.com
+44				1646	4629
+86	franz*	Lippestraße 5	Dorsten	1610	4630		www.franz-kultur.de	Fr 14:00–18:00; Sa 11:00–14:00
+1	Zahnärztin Dr. Surholt	Patersgasse 5	Dorsten	1604	4630	02362 954448	www.dr-janina-surholt.de
+31	Saifon Thai-Massage & Spa	Gahlener Straße 5	Dorsten	1588	4632			Mo–Sa 10:00–19:00; Feiertag zu
+28	Rosczich			1582	4633	02362 403030
+1	Lumodent	Lippestraße 2	Dorsten	1607	4638	02362 23421	www.lumodent.de	Mo 8:00–12:30, 14:00–20:00; Di 8:00–12:30, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:30, 14:00–18:00; Fr 8:00–15:00; Sa 8:00–11:00; Feiertag zu
+5	Kerstin Güldner	Lippestraße 31	Dorsten	1624	4640	02362 26199		Siehe Aushang
+36				1647	4643
+39	Crazy Tigers Muathai	Lippestraße 39	Dorsten	1628	4643
+33	terra sports	Essener Straße 17	Dorsten	1593	4644
+31	Tuk Tuk	Wiesenstraße 2	Dorsten	1608	4649			Mo–Fr 9:00–20:00; Sa nach Vereinbarung
+73	Kiekenbeck			1624	4657			Mo–Fr 15:00–19:30; Feiertag zu
+1	Gemeinschaftspraxis Tempelmann-Bandura	Ostwall 35	Dorsten	1626	4661	02362 43892	www.tempelmann-bandura.de	Mo 8:00–13:00, 15:00–19:00; Di 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–14:00; Do 8:00–13:00, 16:00–20:00; Feiertag zu
+10,13	Gemeinschaftspraxis Köhl Börsch Gülker Siebold-Brauckmann	Recklinghäuser Straße 14	Dorsten	1602	4662	02362 23467	dr-koehl.de	Mo–Di 7:00–11:30, 13:30–16:30; Mi, Fr 7:00–11:30; Do 7:00–11:30, 13:30–17:30
+45	Sportplatz			1620	4666
+49	Klettergarten Treffpunkt Altstadt			1566	4670	02362 50967	www.treffpunkt-altstadt.de/index.php/kletterpark
+30,25	Thomas Leinich	Schiffbauerstraße 5-7	Dorsten	1629	4673		www.osteopathie-dorsten.de
+66	Jüdisches Museum Westfalen	Julius-Ambrunn-Straße 1	Dorsten	1592	4673	02362 45279	www.jmw-dorsten.de	Di–Fr 10:00–12:30, 14:00–17:00; Sa, So, Feiertag 14:00–17:00
+50				1577	4680
+6	Kellermann und Orazem	Platz der Deutschen Einheit 8	Dorsten	1602	4687	02362 45222	http://www.kellermann-orazem.de
+38,84	Angel- und Sportverein Dorsten	Lippetal 22	Dorsten	1639	4692	02362 43879	asv-dorsten.de
+36				1589	4698
+75	Tanzschule Höfken	Gelsenkirchener Straße 37	Dorsten	1553	4727		http://ts-hoefken.de
+33	WORKERS HALL Fitness	Gelsenkirchener Straße 37	Dorsten	1559	4727		http://www.workers-hall.de	Mo–Do 8:30–22:00; Fr 8:30–22:00; Sa, So 10:00–16:00
+24	Handarbeit	Marler Straße 3	Dorsten	1603	4735	02362 7891591	handarbeit.physio	Mo, Do 8:00–20:00; Di 8:00–19:00; Mi, Fr 8:00–14:00; Feiertag zu
+45				1580	4759
+39	Sporthalle Petrinum			1578	4766
+44				1600	4863
+44				1559	4884
+54	Minigolf am Sweetspot Auesee	Auedamm 39	Wesel	1654	878
+40	Strandbad Auesee	Auedamm	Wesel	1670	896	0281 27229	www.wesel-tourismus.de/mark/themen/auesee/
+46				1651	901
+45				1652	909
+39	Trendsportanlage am Auesee			1652	910
+36				1652	913
+50,51	Skate- und Bikepark am Auesee			1651	941
+45				1669	977
+85	Sportverein für Hundefreunde (SfH) Wesel e.V.			1733	1047		http://www.xn--sportverein-fr-hundefreunde-sfh-wesel-93d.de
+33	Inches Health & Fitness	Freybergweg 4	Wesel	1732	1073
+0	Raphael Praxis			1749	1098		www.raphael-praxis.de
+30	Irmengard Schaffeld	Alexander-Hegius-Straße 12	Wesel	1746	1224
+33	Fitness Place	Am Blaufuß 24	Wesel	1693	1264
+75	Tanzschule Casino	Am Blaufuß 22a	Wesel	1691	1269	0281 27 888	www.casino-tanzschule.de
+87	Malteser Stadtverband Wesel			1670	1289		www.malteser-muenster.de/unsere-standorte/wesel.html
+86	Jugendcafe Schepersfeld	Andreas-Vesalius-Straße 15	Wesel	1672	1343
+0,10	Dr. Klaus Delmich			1702	1365
+24	Therapiezentrum Wolters	Blücherstraße 84	Wesel	1659	1389	0281 20685300	www.tz-wolters.de
+30	Praxis für Naturheilverfahren			1718	1413			Mo, Di, Do, Fr 9:00–12:30, Mo, Fr 15:00–18:00
+30	Naturheilpraxis Birte Bonde			1708	1452	0281 56893
+24	Robert Hurtienne			1739	1454
+1	Dr. Claus			1749	1471			Mo–Do 8:00–12:00, Mo, Di, Do 14:00–18:00; Fr 8:00–16:00
+28	Dr. Claudia Happe			1734	1474	0281 23211
+0	Dr. Schnitzler			1739	1475
+10	Dr. Seebohm-Gieshoff			1739	1477
+0	Dr. Constantin Nikolas			1737	1484
+0	Dr. Sorina Nikolas			1737	1485
+39	Sporthalle Ost I			1702	1512
+39	Sporthalle Ost II			1698	1512
+41	Sportplatz Ost			1693	1523
+45				1661	2001
+31	Areeya Thai Massage & Wellness	Hünxer Straße 9	Hünxe	1676	2429
+44				1662	2467
+56	Reiterverein Wanderfalke Drevenack e.V.			1743	2636
+45				1741	3732
+1	Dr. Britt von Estorff	Kirchstraße 93	Schermbeck	1658	3737
+41	TuS Gahlen 1912 eV.			1721	3789	02853 39723	www.tusgahlen.de
+46	Beachvolleyball			1736	3791
+87	Vereinsheim	Im Aap 53	Schermbeck	1726	3792
+67	Stadtkrone			1655	4530
+36				1656	4570
+86	Vereinsheim im Bürgerpark	Im Werth 59	Dorsten	1653	4577
+38	Vereinsheim VfL RW Dorsten	Kurt-Schumacher-Straße 27	Dorsten	1662	4601
+39	Sporthalle St. Ursula Gymnasium	Kurt-Schumacher-Straße 25	Dorsten	1669	4608
+42	Tennishalle			1653	4613
+38,42	Dorstener Tennisclub 1912 e.V.	Im Werth 25	Dorsten	1652	4618
+77	Volkshochschule			1662	4634	02362664160	www.vhsundkultur-dorsten.de/vhs/kontakt-team/servicebuero	Mo–Do 8:00–12:00, 14:00–16:00; Fr 8:00–13:00
+72	Stadtbibliothek			1659	4637	02362664107	www.vhsundkultur-dorsten.de/stadtbibliothek	Di–Fr 10:00–18:00; Sa 10:00–13:00; letzter Fr im Monat 10:00–22:00
+40,37	Atlantis	Konrad-Adenauer-Platz 1	Dorsten	1667	4637		atlantis-dorsten.de	Mo 10:00–21:30; Di–Do 8:00–21:30; Fr 8:00–23:00; Sa 10:00–23:00; So 9:00–21:00; Feiertag 9:00–22:00
+73	Musikschule der Stadt Dorsten			1658	4638	02362663880	www.vhsundkultur-dorsten.de/musikschule	Mo–Fr 8:00–12:00, Mo–Do 14:00–16:00
+24	Praxis für Krankengymnastik & Physiotherapie Hedwig Möller	Borkener Straße 43c	Dorsten	1690	4642
+45				1650	4647
+33	FitX			1689	4648		www.fitx.de/fitnessstudios/dorsten-mitte	Immer offen
+1	Zahnteam Brilo			1705	4672	02362 63357	www.dr-brilo.de	Mo–Di 8:00–20:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–15:00; Feiertag zu
+59	Eissporthalle	Crawleystraße 10-12	Dorsten	1662	4678	02362 27682	www.eissporthalle-dorsten.de	Mi 15:00–22:00; Do 15:00–18:00; Fr 14:00–19:00, 20:00–23:00; Sa 12:00–18:00, 19:00–22:00; So 10:00–19:00; Mo, Di zu
+45				1681	4695
+44				1681	4697
+33	Fitness Camp	Am Katenberg 10	Dorsten	1691	4700
+33	BE FIT	Am Güterbahnhof 2	Dorsten	1725	4713	02362 9526092	http://www.befit-fitness.com/Dorsten/	Mo–So 6:00–24:00
+23	La Vie - 360° Gesundheit Facharzt.zentrum	Halterner Straße 17-31	Dorsten	1704	4722		www.haus-lavie.de
+0,10	Gemeinschaftspraxis Schattka Nierhoff	Halterner Straße 23	Dorsten	1701	4724	02362 6776770	www.praxis-schattka-nierhoff.de	Mo, Do 8:00–11:00, 15:00–17:00; Di 8:00–11:00, 16:00–18:30; Mi, Fr 8:00–11:00; Feiertag zu
+0,10,13	eViedenz Gemeinschaftspraxis Tillenburg Hoof	Halterner Straße 29	Dorsten	1703	4727		eviedenz.de
+15,17	Neurologie Ntasiou Sassinek	Halterner Straße 29	Dorsten	1702	4727	02362 3897	mvznet.de/praxen/dr-med-torsten-sassinek	Mo–Fr 8:00–12:30; Mo 14:00–18:00; Di, Do 14:00–17:00; Feiertag zu
+45				1694	4767
+33	Basic-Fit	Halterner Straße 63	Dorsten	1706	4777
+1	Zahnarzt Dr. Eichmann	Halterner Straße 64	Dorsten	1701	4777	0236298133	www.zahnarzt-dorsten.de	Mo–Fr 8:00–12:30, Mo, Do 14:00–18:00; Di 14:00–19:00; Fr 13:30–16:00; Feiertag zu
+75	Reece-Studio-Theater-Schule	Glück-Auf-Straße 27	Dorsten	1686	4805
+39	Krav Maga Defcon Dorsten	Im Harsewinkel 16	Dorsten	1693	4807
+24	Hartling & Röttger Physiopraxis	Im Harsewinkel 29		1685	4812	02362 69582	www.hartling-roettger.de
+44				1661	4822
+33	Fitness First	Fürst-Leopold-Allee 77	Dorsten	1735	4851	02362 7031300	www.fitnessfirst.de
+44				1726	4851
+36	Parkour Park - Bahntrasse			1735	4878			Immer offen
+44				1736	4879
+36				1699	4884
+45				1704	4955
+52	BoulePlatz			1705	4958
+0	Hausarztpraxis Nader Kayali	Glück-Auf-Straße 162	Dorsten	1700	4962	02362 71700	www.hausarzt-kayali.de	Mo–Fr 7:30–12:00, Mo, Di, Do 14:30–17:30
+39	SuS Hervest Dorsten			1679	4966
+38,41	SuS Hervest Dorsten Club- und Jugendheim	Ellerbruchstraße 24	Dorsten	1684	4967
+36				1667	4983
+45				1691	4991
+44				1691	4998
+36				1693	4999
+38,42	T.C. Blau-Weiss Wesel-Flüren e.V.			1795	531		http://www.tcbw-flueren.de
+39	Waldstadion Flüren			1801	568
+38	BSV Grün-Weiß Wesel-Flüren e.V.	Waldstraße 1a	Wesel	1812	574		http://www.gw-wesel-flueren.de
+33	Joga Studio	Flürener Weg 47	Wesel	1833	688
+39	Turnhalle Theodor-Heuss-GGS			1811	714
+24	Praxis für Physiotherapie Petra Abels	Schillerstraße 1	Wesel	1811	723
+24,31	Massagepraxis Hackstein	Goethestraße 7	Wesel	1815	729
+30	LASER MED24	Reeser Landstraße 211	Wesel	1850	751
+1	Katharina Franke	Reeser Landstraße 211	Wesel	1849	752	0281 70933	http://www.scharnweber-franke.de
+1	Jörg Scharnweber	Reeser Landstraße 211	Wesel	1850	753	0281 70933	www.scharnweber-franke.de
+5	Dr. Fokko C. Jansen	Reeser Landstraße 211	Wesel	1849	755	0281 16499133
+67	Vogelniest-Beobachtungsplatz			1774	775
+44				1807	989
+45				1806	991
+39	Sportplatz Nord			1819	995
+46				1817	1016
+50				1815	1017
+59	Eissporthalle	Ackerstraße 149	Wesel	1815	1024
+27	Praxis für Logopädie Moice Weiser	Marktplatz Feldmark 5	Wesel	1764	1095
+45				1771	1102
+3	AIDA Frauenärztliche Gemeinschaftspraxis	Marktplatz Feldmark 47	Wesel	1754	1103			Mo–Mi, Fr 8:00–12:00, Mo 15:30–18:30, Di 14:30–17:00, Do 8:00–11:00, 13:30–17:00
+1	Dr. Dörte Schwepper	Marktplatz Feldmark 47	Wesel	1754	1103			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+0	Dr. Wevers	Marktplatz Feldmark 43	Wesel	1755	1106			Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00
+52				1757	1112
+27	Wortwelt Wesel	Holzweg 24	Wesel	1757	1131	0281 40548997	www.wortweltwesel.de	Mo–Fr 7:30–19:00
+1	Dr. Marc Hetzel	Julius-Leber-Straße 8	Wesel	1790	1249	0281 46091130	www.dr-hetzel.de
+24	Therapiezentrum Bonnema	Julius-Leber-Straße 8	Wesel	1791	1250	0281 8110890	www.tzb-wesel.de
+8	Dr. Hans Werner Schreiber	Julius-Leber-Straße 8	Wesel	1791	1251	0281 1644710	http://www.dr-schreiber-wesel.de
+26	Hendrik Zukowski	Handwerkerstraße 13	Wesel	1752	1251	0281 4773496
+13	Gemeinschaftspraxis Dr. W. Lynker & Dr. J.C. Lynker	Julius-Leber-Straße 8	Wesel	1791	1252
+0	Dr. Nina Saathoff	Lübecker Straße 24	Wesel	1757	1256	0281 1633919		Mo–Fr 8:30–11:30, Mo 16:00–20:00; Do 16:00–18:00
+33	Fit Point	Handwerkerstraße 2	Wesel	1752	1258	0281 9666340		Mo–Fr 8:00–23:00; Sa 8:00–21:00; So 9:00–21:00
+23	Pathologie im Hanseviertel Wesel	Lübecker Straße 29	Wesel	1751	1273
+4	Dr. Eva-Maria Nienhaus	Lübecker Straße 29	Wesel	1752	1273	0281 60409		Mo–Do 8:30–12:00, Mo, Di, Do 15:00–18:00; Fr 8:30–13:00
+1	Dr. Carla Niesmann	Konrad-Duden-Straße 17	Wesel	1769	1277
+1	Dres. Bernd Weinrich	Konrad-Duden-Straße 17	Wesel	1768	1278
+38,41	PSV Wesel-Lackhausen 1928 e.V.			1795	1411		http://www.psv-wesel.de
+66	Strommuseum Damm	Zum Elsenberg 17B	Schermbeck	1818	2983		www.turmverein-damm.de	Auf Anfrage
+39	BVH Dorsten			1836	4483
+44				1754	4484
+44				1752	4516
+10	Dr. med. Ingmar Prütz			1816	4527	02362 64220	http://internist-pruetz.de
+24	impuls Dorsten			1829	4547	02362 9838840	www.impuls-dorsten.de
+1	Dr. Möller-Morlang	Borkener Straße 171	Dorsten	1827	4549	02362 9988755	zahnmundkiefer.com	Mo–Fr 8:00–13:00, Mo, Di 14:00–18:00, Do 14:00–19:00; Feiertag zu
+24	Praxis Park	Annettestraße 2	Dorsten	1811	4558	02362 7891040	www.physiotherapie-praxis-park.de
+31	Wassana Thaimassage Dorsten	Borkener Straße 151	Dorsten	1813	4563	02362 9660546	www.wassana-thaimassage-dorsten.de	Mo–Fr 9:00–19:00, Sa 9:00–14:00
+29	Wolfrath	Borkener Straße 143	Dorsten	1807	4569
+80	Central Kino Center	Borkener Straße 137	Dorsten	1802	4573
+20	Radiologische Praxis Dorsten	Borkener Straße 130	Dorsten	1807	4577	02362 94410	radiologie-dorsten.com
+39	Dr. Fit Gesundheitszentrum	Borkener Straße 114	Dorsten	1800	4581
+1	Zahnarztpraxis Dr Lau	Borkener Straße 114	Dorsten	1801	4581	02362 602992	zahnimplantate-dorsten.de	Mo–Di, Do 8:30–13:00, 14:30–18:00; Mi 8:30–13:00
+23	Ärztehaus Holsterhausen	Borkener Straße 114	Dorsten	1801	4582			Mo–Do 8:30–12:30, Mo, Di 15:00–17:00, Do 15:00–18:30; Fr 8:00–15:00
+3	Dr. Sajaczkowski	Borkener Straße 114	Dorsten	1800	4582	02362 64748	www.frauenaerzte.de/rolfsajaczkowski
+0	Praxis Strickling	Borkener Straße 114	Dorsten	1800	4582
+45,39	Juliussporthalle	Juliusstraße 12	Dorsten	1766	4590
+24	Physiotherapie Physio Kompass			1784	4592
+45	Basketballplatz			1767	4598
+50	Skatebahn			1766	4606
+24	Praxis für Physiotherapie Irmhild Kopleck Rodenstein	Borkener Straße 54	Dorsten	1753	4644	02362 998788	wellness-in-dorsten.de
+39	Injoy			1758	4650
+87	Vereinshaus	Feldwicker Weg 60	Wesel	1869	60
+38,58	SV Bislich e. V. 1926/46			1869	61		www.sv-bislich.de
+57	Hausboot Niederrhein	Schüttwich 19	Wesel	1893	214	02859 170211	www.hausboot-niederrhein.de
+66	Eiskeller	Am Schloß 1a	Wesel	1890	442
+86	Ezidisches Kulturzentrum Wesel	Ackerstraße 242	Wesel	1858	998		eziden-wesel.de
+53	Weseler Keglerverein 1955	Ackerstraße 244	Wesel	1858	1003	0281 63210
+38,42	SUS Wesel 1920/75	Ackerstraße 246	Wesel	1865	1017		www.sus-wesel.de/tennis/
+40	Aqua-Silva Spa	Am Tannenhäuschen 7	Wesel	1859	1034			9:00–21:30
+46				1931	1047
+24	Wolfgang Caris	Hamminkelner Landstraße 171	Wesel	1901	1080
+10	Dr. Karsten Becker	Hamminkelner Landstraße 171	Wesel	1903	1080
+27	Wortzeit Praxis für Logopädie	Hamminkelner Landstraße 159	Wesel	1891	1086		www.logopaedie-wortzeit.de
+39	Turnhalle GGS Blumenkamp			1938	1093
+45				1945	1094
+0	Dr. Horst Steinbring	Hermann-Hesse-Straße 12	Wesel	1892	1097
+73	Musikschule Obermann	Landwehr 42	Wesel	1921	1136
+60	Schützenverein Damm			1855	2911
+46				1894	3652
+40	Hallenbad	Weseler Straße 11	Schermbeck	1894	3659
+0	Hausarztpraxis Jung	Weseler Straße 5a	Schermbeck	1901	3672
+86	YOU Schermbeck	Kempkesstege 2	Schermbeck	1905	3685		www.kirche-schermbeck.de/kns-it/index.php?content=5&task=view
+23	Praxis Dr. Ammenwerth	Burgstraße 4	Schermbeck	1929	3697
+66	Heimatmuseum Schermbeck	Steintorstraße 17	Schermbeck	1930	3703		www.heimatverein-schermbeck.de	So 10:00–13:00
+30	Praxis für Naturheilkunde	Mittelstraße 36	Schermbeck	1928	3708	02853 498868	www.hp-hundt.de	Nach Vereinbarung
+29	Fußbehandler			1930	3709
+31	Thaimassage Schermbeck	Mittelstraße 42	Schermbeck	1929	3713	02853 446191	www.beautynailhairsalons.com/DE/Schermbeck/595930813941191/Thaimassage-Schermbeck	Mo–Fr 9:00–19:00; Sa 9:00–14:00; Feiertag zu
+75	Tanz Akademie Grün-Weiß			1938	3714
+24	Markus Bußmann			1937	3716			Mo–Fr 8:00–20:00; Feiertag zu
+33	Bestens Betreut - EMS	Mittelstraße 43	Schermbeck	1933	3716		www.emsstudios.de/ems-training-schermbeck/bestens-betreut-dein-ems-studio-in-schermbeck	Mo–Fr 8:00–12:00, 16:00–20:00
+24	Spürbar			1932	3719
+44				1917	3756
+1	Dorr-Sommer Ursula Dr. , Dorr Elisabeth Dr.	Alte Dorstener Straße 18	Schermbeck	1939	3787	02853 3686
+39	Sportplatz			1853	4652
+44				1852	4661
+67	Wildbeobachtungspunkt			2044	467
+63	Modell-Flug-Gruppe Wesel e. V.			2015	1766		mfg-wesel.jimdo.com
+72	Pfarrbücherei St. Ludgerus			1951	3736
+39	Sporthalle	Schloßstraße 2	Schermbeck	1963	3752
+39	SV Schermbeck e.V. 1912			1993	3848
+46				2001	3854
+50				1998	3859
+42	Inside In(n) Tenniscenter	Raiffeisenweg 34	Schermbeck	1988	3872		www.tennishalle-schermbeck.de
+38,42	TC Deuten	Birkenallee 65	Dorsten	2030	4712	02369 22701	tcdeuten.de
+66	Otto-Pankok-Museum	Otto-Pankok-Weg 4	Hünxe	2100	1997	02856 754	www.pankok-museum-esselt.de
+55	Golfclub Weselerwald	Steenbecksweg 14	Schermbeck	2139	2248	02856 91370	www.gcww.de/cms/
+87	Heimatverein Deuten	Soerheide 38	Dorsten	2129	4589	02369 9848645	www.heimatverein-deuten.de
+38,41	RW Deuten	Weseler Straße 327	Dorsten	2076	4741	02369 3783	www.rwdeuten.de
+41	Sparkassen Sportpark			2245	801
+38	Vereinsheim Golfclub Weselerwald e.V.			2223	2163
+55	Golfclub Weselerwald e.V.			2199	2190
+67	Wildbeobachtungsplattform			2243	4052
+40	Hallenbad Hamminkeln	Diersfordter Straße 34	Hamminkeln	2260	884
+27	Logopädie Bönneken	Raiffeisenstraße 7	Hamminkeln	2294	899	02852 509 000	www.logopaedie-boenneken.de
+72	Bücherei Hamminkeln			2285	900
+1	Dr. med. dent. Frank Wilhelm Lanzen Zahnarztpraxis	Hamminkelner Straße 8	Hamminkeln	2264	1784
+1	Dr.-medic stom.(RO) Dikmen Mihcioglu	Weseler Straße 77a	Hamminkeln	2258	1796	02856 909554	www.zahn-hamminkeln.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:00
+46				2296	1833
+33	Active Fitness	Bahnhofstraße 47	Hamminkeln	2396	114
+72	Bücherbox			2387	116
+42	Tennis			2356	1007
+39	SV Schwarz Weiß Ringenberg 1949 e.V.			2443	1206		www.sv-ringenberg.de
+60	Vogelstange Erler Bürgerschützenverein			2443	3557		www.bsv-erle.de	Montags, eine Woche nach Pfingsten
+62	Kartbahn			2355	3822
+66	Schlossmuseum	Schloss 2	Dorsten	2434	4991	02369 7167		Ostern–31. Okt: Sa–So, Feiertag 11:00–16:00
+66	Heimatmuseum	Schloss 2	Dorsten	2432	4992		www.lembeck.de/heimatverein/heimatmuseum/	Ostern -2 Tage–1. Nov: Sa–So, Feiertag 13:00–18:00
+39	VfR Mehrhoog			2459	150		www.vfr-mehrhoog.de
+39	Hogenbuschhalle	Halderner Straße 30		2452	158
+42	Tennis-Club Mehrhoog e.V.			2450	178
+41	HSC Berg			2511	1401
+38	Vereinsheim	Schlootweg 36	Hamminkeln	2517	1402
+41	HSC Berg			2547	1421
+23	Dr. Wittwer, Dr. Göllmann	Silvesterstraße 6	Raesfeld	2462	3652	02865 10100		Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+86	Jugendhaus Erle	Silvesterstraße 20	Raesfeld	2456	3666	02865 4399773	http://www.jugendwerk-raesfeld.de
+56	Reiterhof Erler Heide	Alter Postweg 10	Raesfeld	2473	3927		http://www.reiterhof-erler-heide.de
+86	Jugendtreff Rhade	Urbanusring 17	Dorsten	2508	4283
+72	Katholische Öffentliche Bücherei			2507	4286
+86	Wohngruppe für Jugendliche			2504	4296
+23	Gemeinschaftspraxis Rhade	Debbingstraße 11	Dorsten	2506	4299	028664535	www.praxis-rhade.de	Mo–Di, Do–Fr 7:30–11:30, 14:30–17:30; Mi 7:30–11:30; Feiertag zu
+38,56	Zucht-, Reit-, & Fahr-Verein Lembeck	Zur Reithalle 83	Dorsten	2535	4919		www.reitverein-lembeck.com
+38,41,42,48,51	SV Schwarz-Weiß Lembeck	Am Hagen 29	Dorsten	2505	4932	02369 76554	svlembeck.de
+46				2609	2033
+66	Museum am Schloss	Freiheit 19	Raesfeld	2643	3286		www.heimatverein-raesfeld.de/museum.html	Ostern -2 Tage–31. Okt: Sa, So, Feiertag 14:30–18:00
+41	Eintracht Erle 69 e.V.			2551	3555
+41	SSV Rhade 1925 e.V.			2579	4372
+42	TV Rhade			2586	4391
+24	Warnshuis	Am Pastorat 2	Dorsten	2567	4996
+1	Zahnmedizin Lembeck			2575	4998	02369 8420	zahnmedizin-lembeck.de
+86	Bürgerhaus	Elsholtweg 8	Hamminkeln	2729	646
+66	Heimathaus Dingden			2701	1112
+66	Humberghaus	Hohe Straße 1		2703	1114		www.humberghaus.de	So 14:00–18:00
+40	Freibad Dingden			2721	1212
+84	Angelverein Krechting	Steenofenkamp	Rhede	2701	2233		angelverein-krechting.de
+36				2662	3301
+52				2662	3307
+50				2685	3344
+82	SG Turm Raesfeld/Erle			2688	3356
+30	Sabine Koller/Albert Koller	Weseler Straße 18	Raesfeld	2689	3376	02865 9591150	koller-naturheilkunde.de
+0	Dr. Nikola Sühling	Weseler Straße 18	Raesfeld	2690	3376	02865 8030
+5	Dr. med Kai Thomas/Kevin Bockholt	Weseler Straße 18	Raesfeld	2690	3376	02865 2046914
+3	Aida Frauenärzliche Praxis			2699	3392
+45				2718	3416
+39	Zweifachturnhalle	Zum Michael 20	Raesfeld	2723	3425
+39	TSV Raesfeld			2743	3435
+50				2715	3447
+60	SpSch Raesfeld	Hübers Kamp 7	Raesfeld	2721	3486
+33	Erlebniswelt Sport	Droste-Hülshoff-Straße 4	Raesfeld	2660	3487
+41,46,47,33,45	SETEX-Sportpark	Höingsweg 3	Hamminkeln	2763	1247			Sonnenaufgang–Sonnenuntergang
+38	Vereinsheim Blau-Weiß Dingden	Höingsweg 3	Hamminkeln	2762	1252
+46				2754	1254
+67	Aussichtskanzel Zum Schießstand			2847	1574
+67	Ausichtskanzel Zum Venn			2761	1770		dingdener-heide.com/index.php/attraktionen/kanzel-zum-venn
+86	Bürgerhaus	Schulstraße 12	Hamminkeln	2923	292
+41	F.C. Grün Weiss Lankern 1975 e.V.	Lankerner Schulweg 9	Hamminkeln	2871	893		www.lankern.de
+41	FC Grün-Weiß Lankern 1975 e.V.			2867	902
+56	Reiterverein Rhede e.V.			3025	2156		www.rv-rhede.de
+56	Reit- und Fahrverein Rhede Krommert	Raesfelder Weg 7	Rhede	3048	2250		www.rufrhede-krommert.de
+63	Vereinsheim Modellfluggruppe Borken	Heideweg 11	Borken	2985	2732		www.mfg-borken.de
+63	Flugfeld Modellfluggruppe Borken			2984	2741		www.mfg-borken.de
+86	Jugendheim St. Michael	Marbecker Straße 83		3022	3876
+72	Bücherei Maria Trösterin	Am Marienplatz 4	Bocholt	3141	799	02871 21793148	www.st-josef-bocholt.de/einrichtungen/buechereien/mt-buch	Mi 16:00–17:30; So 9:30–11:00
+66	Heimathaus Mussum	Am Marienplatz 1	Bocholt	3138	805	0175 4012628		Nach Vereinbarung
+45				3129	808
+70	Mission House	Zum Waldschlösschen 16	Bocholt	3104	1145	0178 5574446	mission-house.de
+86	Bürgerzentrum	Willi-Pattberg-Ring 2	Bocholt	3148	1171		http://www.buergerverein-biemenhorst.de
+1	Rage-Holm	Willi-Pattberg-Ring 63	Bocholt	3147	1182	02871 220824	www.rage-holm.de	Mo–Do 7:30–17:30; Fr 7:30–17:00
+41	SV Biemenhorst 1926 e.V			3139	1242
+41	FC Marbeck 58 e.V.			3144	3787		www.fc-marbeck.de
+66	Heimathaus Marbeck	Schulstraße 1b	Borken	3108	4027		marbeck.de/heimatverein/heimathaus/
+0,10	Dr. med. univ. Maurice Selhorst			3178	91	02873 1324	http://dr-selhorst.de
+24	Physiotherapie Werth			3199	96	02873 599	http://www.physio-werth.de	Mo–Do 8:00–12:00, 13:00–19:00; Fr 8:00–12:00
+1	Dr.med.dent. Günter Seelen			3192	97	02873 1501
+28	Dipl.-Psych. Saskia Czornik			3200	98	02873 9487588	www.psychotherapie-czornik.de	Nach Vereinbarung
+72	Stadtbücherei Werth			3201	100			Di 17:00–19:00; Do 16:00–18:00
+46,41	SV Werth 1929 e.V.			3188	140		www.svwerth.de
+87	Vereinsheim Tambourkorps Werth			3196	142		http://www.tambourcorps-werth.de
+38	Vereinsheim SV Werth	Pendeweg 28	Isselburg	3186	151
+39	Stadthalle Werth			3185	157
+41	SC TuB Mussum 1926 e.V.			3156	880
+45				3210	1103
+0	Praxis Oliver Beutel, Eva Zabelberg			3153	1147	02871 182424	www.doctolib.de/allgemeinmedizin/bocholt/oliver-beutel
+0	Hausarztpraxis Dr. med. Benedikt Buß, Matthias Kipp, Gülden Türker			3153	1147	02871 5318	www.doctolib.de/gemeinschaftspraxis/bocholt/hausarztpraxis-dr-med-benedikt-buss-matthias-kipp
+1	Dr. R. Schöttle & Katrin Pasedag Gemeinschaftspraxis			3153	1149		www.aerztehaus-bocholt.de
+3	Frau Dr. med. Urda Dinger			3153	1149	02871 7337
+30	TCM Praxis			3187	1179
+44				3233	1194
+45				3232	1197
+38	S.V. Biemenhorst			3151	1254	02871 16583	sv-biemenhorst.de
+72	Bücherei Ewaldi	Schulstraße 7	Bocholt	3167	1274	02871 2393818	www.st-josef-bocholt.de/kirchen-treffpunkte/buechereien.html	Mo, Mi, Do 16:00–18:00; Mi 8:30–10:00; So 10:00–12:00
+38	Sportheim	Finkestraße 31	Rhede	3227	1904
+1	Dr. med. dent. Tobias Bongard	Bahnhofstraße 6	Heiden	3249	4311	02867959195		Mo–Di 8:00–12:00, 14:30–17:30; Mi 8:00–12:00; Do 8:00–12:00, 14:30–17:30; Fr 8:00–12:00, 13:00–16:00
+64	Vogelpark			3244	4332			Immer offen
+38,42	TC Heiden	Auf der Weide 15	Heiden	3203	4340		tc-heiden.de
+45				3202	4351
+44				3205	4352
+39	Sport- und Freizeitzentrum			3210	4358
+46				3209	4364
+50	Skatepark Heiden			3203	4368
+40	Frei- und Wellenbad			3213	4369
+40	Turnhalle/Schwimmbecken			3228	4371
+38,41	DJK TuS 1909 Liedern			3335	384		djk-liedern.de
+73	IKL e.V.	Anholter Postweg 3	Bocholt	3332	491
+0	Dr.med. Ekkehard Funke	Kempkesweg 10	Bocholt	3337	793	02871 40384
+31	Trieschmann Thaimassage	Werther Straße 223	Bocholt	3345	795		trieschmann-thaimassage.de
+30,0	Naturheilpraxis Fenchel & Melisse	Böggeringstraße 31	Bocholt	3336	841	02871 182920	www.heilpraktikerin-benning-bocholt.de
+39	TuB Bocholt 1907 e.V.			3325	953
+87	Vereinsheim TuB Bocholt 1907 e.V.	Lowicker Straße 19c	Bocholt	3331	955
+46	Beachvolleyballfelder TuB Bocholt Nr. 6 bis 8			3336	957
+46	Beachvolleyballfelder TuB Bocholt Nr. 1 bis 3			3330	964
+46	Beachvolleyballfelder TuB Bocholt Nr. 4 bis 5			3331	970
+0	Dr.med. Thomas Larisch			3308	1047	02871 180892
+45				3298	1049
+1	Dr. med. dent. Jörg Dieckmann			3286	1055	02871 998800	www.praxis-dr-dieckmann.de
+45				3272	1104
+72	Katholische öffentliche Bücherei St. Josef	Karolingerstraße 14	Bocholt	3338	1137	02871 21793138	www.st-josef-bocholt.de/einrichtungen/buechereien/st-josef-2	Mi 16:00–18:00; So 10:00–12:00; letzter Mi im Monat 9:00–10:30
+1	Praxisgemeinschaft Siekenhofstraße			3326	1141	02871 247720	www.zahnaerzte-siekenhofstrasse.de
+66	Bocholter Handwerksmuseum			3312	1215	0176 96444317	bocholter-handwerksmuseum.de	Do 15:00–18:00; So 14:00–18:00; nach Vereinbarung
+0	Dr.Snezana Buschfort			3305	1216	02871 185600
+39	Fildeken-Sporthalle			3281	1224
+44				3273	1228
+1	Praxis Dr. Dirk Paus			3305	1228	02871 182088	zahnarzt-paus.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00
+40	Fildekenbad	Rheinstraße 6	Bocholt	3277	1229
+45				3273	1231
+36				3270	1240
+66	LWL-Industriemuseum TextilWerk Bocholt - Spinnerei	Industriestraße 5	Bocholt	3343	1242	02871 21611 0	textilwerk.lwl.org/de/	März–Okt: Di–So 10:00–18:00
+46				3271	1243
+67	Dachterrasse Skylounge			3344	1244
+49	Kraftraum Bocholt	Siegstraße 8	Bocholt	3276	1267		http://kraftraum-bocholt.de	Mo–Fr 14:00–22:00; Sa–So 12:00–20:00
+35	Sportcenter Hatzky			3283	1273	02871 6337		Mo–Fr 15:30–21:00
+61	Pyramide Billard Club			3310	1284			Di–Do 15:00–23:00; Fr, Sa 15:00–3:00; So 13:00–22:00
+33	Reha- und Gesundheitsstützpunkt Bocholt e.V.	Im Königsesch 12	Bocholt	3303	1288	02871 486 89	www.reha-bocholt.de
+33	Clever fit			3300	1289	02871 2944944		Mo–Fr 6:00–24:00; Sa, So 9:00–21:00
+24	RGB Physiotherapie	Franzstraße 115	Bocholt	3258	1291	02871 2747564	rgb.gelenktraining.de	Mo–Fr 7:00–21:00; Sa 9:30–14:30; So 9:30–15:30
+53,61	Bowling 2000	Im Königsesch 7	Bocholt	3311	1293	02871294188	bowling-2000.com
+36	Bewegungspark Sektor Süd			3268	1333
+54	Freizeitanlage Aa-See Bocholt e.V.			3339	1333
+39	Freizeitanlage Aasee			3344	1336
+36	Bewegungspark Sektor Nord			3273	1337
+45,51,50,49	Rollsportanlage			3338	1341
+40,68	Badestrand			3287	1422
+38	Vereinsheim DJK Rhede	Am Sportzentrum 4	Rhede	3347	1755
+40	Hallen- und Freibad Rhede			3311	1857		www.hallenundfreibad-rhede.de
+46				3307	1863
+31	Faszienbehandlung und Massage Praxis Silviana Boon	Krommerter Weg 66	Rhede	3280	2041		faszienundmassagepraxis.de
+33	BE FIT			3275	2074			Mo–So 7:00–23:00
+49	Kletterwald Borken			3340	2861
+52				3274	3874
+46				3275	3876
+23	Haus der Gesundheit	Alter Kirchplatz 1	Heiden	3262	4316			Siehe Aushang / Website
+48	TG Heiden			3274	4336		www.turngemeinde-heiden.de
+39	Turnhalle	Mozartstraße 70	Heiden	3297	4339
+86	Haus der Begegnung / Ludgerus-Forum	Velener Straße 29	Heiden	3293	4345
+16,28	Werner Büttgen - Psychiatrie, Psychotherapie	Hedwigstraße 12	Heiden	3279	4449	02867 9092270
+46				3392	670
+38,41	DJK SV Lowick 1930 e.V.	Eichenallee 31	Bocholt	3387	684
+72	Kath. Bücherei St. Bernhard			3379	737
+38	SC 26 Bocholt e.V.	Werther Straße 103	Bocholt	3356	920
+41	SC TuB Mussum 1926 e.V.			3351	922
+45				3433	923
+44				3439	926
+24	Judith Meiering Physiotherapie			3421	941	02871 2366916	www.osteopathie-meiering.de
+0	Dr.med. Winfried Feldberg			3424	951	02871 43043
+24	Therapiezentrum Bocholt GmbH & Co. KG			3441	977	02871 487275	www.therapiezentrum-bocholt.de
+79	Kulturort Alte Molkerei	Werther Straße 16	Bocholt	3380	990	02871 2357515	www.alte-molkerei.info
+77	VHS-Sprachenzentrum	Isselburger Straße 64	Bocholt	3357	991	02871 2185012	vhs-bocholt.de	Mo, Di 9:00–12:00; Do 9:00–12:00, 13:30–16:00
+36				3358	1039
+44				3360	1046
+1	Dr. med. dent. Carlo Fürer			3410	1077	02871 44461	www.fuerer.de
+8	Hossein Shah Passand	Dinxperloer Straße 32	Bocholt	3411	1081	02871 4139
+24	Elbers Physioteam GbR			3389	1082	02871 4896341	www.elbers-physioteam.com
+86	Café Karton	Am Vredepool 7	Bocholt	3421	1084		http://www.cafe-karton.de	Mo–Do 12:30–18:30; Fr 12:30–20:00
+80	Kinodrom	Meckenemstraße 8	Bocholt	3380	1086		www.kinodrom.de	Mo–Sa 14:45–21:00; So 12:30–21:00
+23	Herr Dr. med. Thomas Schmidt	Kurfürstenstraße 40	Bocholt	3417	1095	02871 43209	www.kinderaerzte-im-netz.de/aerzte/bocholt/drthomasschmidt/hauptseite.html	Mo–Do 8:00–12:00; Mo, Di, Do 15:00–17:00; Fr 8:00–13:00
+24	Anita und Dick Riphagen			3402	1097	02871 182181	www.physiotherapiepraxis-riphagen.de
+44				3376	1101
+45				3375	1102
+50				3381	1102
+1	Zahnarztpraxis Wilhelm Brinkman	Nordwall 34	Bocholt	3409	1118	02871 43966	www.zahnarzt-brinkman.de	Mo–Do 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–19:30; Mi, Fr 8:00–13:00
+79	Stadttheater	Berliner Platz 1	Bocholt	3366	1118		www.stadttheater-bocholt.de
+3	LARA - Praxis für Frauengesundheit			3408	1130	02871 2934422	www.frauenarzt-bocholt.de
+31	Siam Wellness			3386	1135	02871 9957585	www.thaimassage-bocholt.de	Mo–Fr 10:00–20:00; Sa 10:00–17:00
+5,7	Praxisgemeinschaft Dreyer			3370	1137	02871 15028	www.dres-dreyer.de
+33	AGHOCH2			3389	1140			Mo–Fr 8:00–14:00, 16:00–20:00; Sa 10:00–14:00
+1	Kleinsman / Varzideh Dental Center			3365	1142	02871 236800	www.kleinsman.de
+1	Dr. Edgar Trübenbach			3367	1144	02871 1007	www.zahnarzt-truebenbach.de
+1	Dental Zirkel			3389	1150		www.dentalzirkel.com	Mo–Do 7:30–19:00; Fr 7:30–14:00
+2	Dr. Hessling			3386	1150	02871 14048	www.dr-hessling.de	Termine nach Vereinbarung
+6	Franz-Joachim Kellermann			3380	1152	02871 227934	www.praxisklinik-bocholt.de	Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00
+1	Praxisklinik Rage-Holm			3439	1152	02871 236790	www.rage-holm.de
+0,10	Dr. med. Björn Sigmund			3382	1154	02871 181505		Termine nach Vereinbarung
+7	Dr. med. Mario Koopmann			3385	1154
+1	Zahnarztpraxis Dr. Homann			3372	1164	02871 182222	www.zahnarzt-homann.de
+20	Dr. med. Heinrich Koop			3386	1165	02871 225160
+0	Dr.med. Michael Adam			3417	1173	02871 38247
+10,13,0	Hausarztpraxis Doctor-Medic Ioan-Bogdan Niculici	Kreuzstraße 9	Bocholt	3356	1174	02871 237 01 14
+19	Dr.med. Susanne Dörner			3382	1175	02871 185052	www.praxisklinik-bocholt.de
+6	Dr. med. Martin Dörner			3382	1176	02871 185051	www.laser-24.de
+1	Zahnarztpraxis Raphael Bauer			3383	1182	02871 2395968	www.zahnarzt-bauer-bocholt.de
+24	Angelika Lütkenhorst-Weibring			3354	1182		physio-inn.de
+19,8	Dr. med. Matthias Berns und Christian Bennör	Kreuzstraße 15	Bocholt	3355	1182	02871 9959030	www.chirurgie-bocholt.de
+0	Dr. med. Oehmen			3385	1185	02871 2347750	www.dr-oehmen.com
+78	Euregio Kunsthaus Bocholt	Osterstraße 69	Bocholt	3386	1206		www.euregio-kunsthaus-bocholt.de	Di–So 11:00–13:00, 15:00–18:00
+66	Stadtmuseum Bocholt	Osterstraße 66	Bocholt	3384	1206		www.stadtmuseum-bocholt.de
+17	Dr. Peter E. van de Velde			3387	1209	02871 6996
+0,10	Dr. med. Ulrich Holtkamp			3386	1210	02871 7520	www.praxis-dr-holtkamp.de
+73	Musikschule Bocholt - Isselburg	Industriestraße 1	Bocholt	3353	1218	02871 953 2266	www.bocholt.de/musikschule	Mo–Do 10:00–12:00, 14:00–16:00; Fr 10:00–12:00
+77	VHS Bocholt, Rhede, Isselburg	Industriestraße 1	Bocholt	3353	1219	02871 953 7697	vhs-bocholt.de	Mo, Di 8:30–12:30, 14:00–16:30; Mi, Fr 8:30–12:30; Do 8:30–12:30, 14:00–18:00
+24	Physiotherapiepraxis Silvia & Michael Berninger			3414	1227	02871 2394932	www.physiopraxis-bocholt.de
+1	Zahnärztin Dr. Carolin Ulbricht-Landwehr			3435	1244	02871 39968	zahnarzt-ulbricht.de	Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 15:00–20:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–13:00
+0,16	M.D. Omar Dakik			3378	1272	02871 13389	http://www.praxis-dakik.de
+67	Foto-Punkt Podiumsbrücke Kubaai			3351	1277
+36				3357	1277
+66	LWL-Industriemuseum TextilWerk Bocholt - Weberei	Uhlandstraße 50	Bocholt	3351	1284	02871 21611 0	textilwerk.lwl.org/de/	Di–So 10:00–18:00
+33	Fitbox	Münsterstraße 62a	Bocholt	3380	1285
+86	Kreuzbergheim	Am Kreuzberg 2	Bocholt	3377	1313
+44				3446	1355
+45				3387	1509
+62	Cockpit Kartarena			3351	1549		www.cockpit-kartarena.de
+41	DJK Rhede 57 e.V.			3357	1752
+38	Vereinsheim VfL Rhede	Am Sportzentrum 3	Rhede	3365	1782
+41	Vfl Rhede			3364	1802
+87	Rassegeflügelzuchtverein Rhede e.V	Heetkamp 9	Rhede	3436	1802	015780583673	www.ngometa.com/DE/Rhede/354926498304525/RGZV-Rhede-e.v
+0	Gemeinschaftspraxis Geutingshof			3351	1926	02872 9499 10
+22	St. Vinzenz-Hospital Rhede			3398	1927
+1	Kempers/Krain	Schmöldersstraße 28	Rhede	3351	1929	02872 6061	www.kempers-krain.de	Mo–Fr 8:00–20:00; Feiertag zu
+4	Dr.med. Berend Feddersen			3385	1940	02872 91044
+0	Hausarztpraxis Hasib Rahimi			3395	1953	02872 92960
+24	Herr Robert Paul Lanjouw	Kettelerstraße 1	Rhede	3375	1954	02872 4855
+39	Budo Sport Rhede			3367	1954		budo-sport-rhede.de
+26	Praxis für Ergotherapie	Auf der Kirchwiese 8	Rhede	3377	1955		ergotherapie-rhede.de
+72	Bücherei St. Gudula	Hohe Straße 10	Rhede	3396	1959
+3	Dr. med. Harald Richer			3377	1961	02872 4381	www.frauenaerzte.de/haraldricher
+6	Augenpraxis Rhede			3376	1962	02872 9496133	www.augenklinik.de
+1	Zahnarztpraxis Skupin	Bahnhofstraße 27	Rhede	3374	1967	02872 2306	www.zahnarztpraxis-rhede.de
+7	Dipl.Med. Isolde Siegenbruk			3431	1973	02872 8137
+23	Dr. med. Guido Euting	Kocksgasse 14	Rhede	3400	1980	02872 2241	www.hausarzt-euting.de
+66	Medizin- und Apothekenmuseum Rhede	Markt 14	Rhede	3404	1986			Di–So 14:00–17:00
+1	Dr. H. Schulze-Buxloh			3367	1988	02872 4085	vitale-zaehne-rhede.de
+57	Bootshaus Pröbstingsee			3375	3033		http://bootshaus-proebstingsee.de	15. März–15. Okt Fr–Mi 10:00–18:00; Do zu
+16	Schloßklinik Pröbsting	Pröbstinger Allee 14	Borken	3396	3068		schlossklinik.de
+52				3394	3073
+56	Zucht-, Reit- und Fahrverein Borken	Pröbstinger Allee 10	Borken	3377	3087		www.zrfv-borken.de
+33	Ai Fitness	Nordring 232	Borken	3406	3315	015792635431	www.ai-fitness.de/studios/borken	Mo–Fr 6:00–24:00; Sa–So 7:00–22:00
+33	Clever fit	Nina-Winkel-Straße 2	Borken	3354	3316	02861 8051171	www.clever-fit.com/fitness-studios/clever-fit-borken/	Mo–Fr 6:00–24:00, Sa, So 9:00–21:00
+44				3386	3380
+45				3385	3383
+44				3351	3417
+44				3405	3427
+44				3443	3435
+10,0	Felicitas Pospiech	Weseler Landstraße 41	Borken	3396	3518	02861 808380		Mo–Do 8:30–11:30, Mo, Do 15:00–17:00, Di 16:00–19:00
+24	Louis Govaarts	Weseler Landstraße 41a	Borken	3395	3520	02861 7366		Mo, Mi 8:25–18:50, Di, Do 8:25–18:00, Fr 8:25–14:00
+1	Gemeinschaftspraxis Dr. Künstler, Dr. Ebbing - Zahnmedizin	Butenwall 55	Borken	3449	3544	02861 2596	www.dr-kuenstler.de
+10,0	Gemeinschaftspraxis Dr. Martha Praum, Dr. Alexander Fein - Innere Medizin …	Weseler Landstraße 5	Borken	3415	3548	02861 3401	www.praxis-praum-fein.de	Mo–Do 8:00–12:00, Mo 17:00–19:00, Di, Do 16:00–18:00, Fr 8:00–14:00
+3	Ingo Rauer	Butenwall 47	Borken	3439	3549	02861 5555		Mo–Fr 7:00–12:00, Mo, Di, Do, Fr 14:00–18:00
+1	Zahnvisionen	Butenwall 43	Borken	3438	3549	02861 902780	www.zahnvisionen.de
+24	Praxis für Krankengymnastik Marco Aalbers	Brinkstraße 44	Borken	3446	3553	02861 4994		Nach Vereinbarung
+0	Stanislav Gawronski - Allgemeinmedizin	Turmstraße 1	Borken	3448	3554	02861 91940
+16	Helme Abuhsin - Kinder- und Jugendpsychiatrie	Turmstraße 1	Borken	3447	3554	02861 929629
+24	Physiotherapie Wolfgang Janssen	Wallstraße 32	Borken	3442	3558			Mo–Do 7:30–13:00, 14:30–18:00
+1	Zahnarzt Praxis Dr.Buss	Wallstraße 26	Borken	3439	3560	02861 2225	zahnarzt-buss.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+3	Dr. Paul Peter Wüst - Frauenheilkunde und Geburtshilfe	Neutor 32	Borken	3428	3562	02861 7091	frauenarzt-borken.de/de/index.php
+19	Dr. Christana Müller - Gefäßchirurgie	Neutor 28-32	Borken	3427	3562	02861 9027830
+17	Gemeinschaftspraxis Dr. Rüssel, Dr. Amiri - Urologie	Neutor 32	Borken	3427	3563	02861 5862	www.urologie-borken.de
+3	Harald Balken	Butenwall 26	Borken	3424	3563	02861 5951		Mo, Mi 8:00–12:00, Mo 15:00–18:00, Di, Do 7:00–11:00, 15:00–19:00, Fr 8:00–13:00
+10,9,18	Dr. Franz Niehoff	Butenwall 26	Borken	3423	3563	02861 7128		Mo–Do 7:30–13:00, Mo, Di, Do 15:30–18:00, Fr 7:30–14:00
+0	Dr. Thorsten Dost - Allgemeinmedizin	Neutor 28-32	Borken	3428	3565	02861 5858
+6	Dr. Reiner Buß - Augenheilkunde	Wallstraße 6	Borken	3431	3565	02861 61191
+6	Augen-Zentrum-Nordwest	Wallstraße 6	Borken	3431	3566	02861 61191
+31	Thaimassage Sala Thai	Brinkstraße 28	Borken	3447	3566	02861 7039634	www.sala-thai-borken.de/Thai-Massage-Salon	Mo–Fr 10:00–20:00; Sa 10:00–14:00; So, Feiertag zu
+30	Heilpraktiker	Heilig-Geist-Straße 13	Borken	3445	3568		www.heilpraktiker-von-leliwa.de
+33	Mrs. Sporty			3435	3572
+0	Dr. Andreas Niehoff - Allgemeinmedizin	Butenwall 12a	Borken	3417	3572	02861 65170
+34	Yoga Zeit	Commende	Borken	3438	3573
+1	Zahnteam Dr. Niehoff	Butenwall 12	Borken	3417	3573	02861 5678	zahnteam-dr-niehoff.de	Mo, Di, Do 8:30–12:00, 14:30–18:00; Mi 7:30–12:00; Fr 8:30–12:00, 13:30–16:00
+24	Barbara Polch Physiotherapie	Butenwall 10	Borken	3415	3575
+27	Schwers	Sternstraße 6	Borken	3432	3576
+0,10	Hausärztliche Gemeinschaftspraxis	Brinkstraße 16	Borken	3450	3578	02861 65044		Di 8:00–19:00; Mo, Do 8:00–18:00; Fr 8:00–13:00; Mi 8:00–13:00
+6	Dr. Sabine Pöstgens	Butenwall 6	Borken	3413	3580	02861 929 8330	http://www.augenaerzte-borken.de/impressum.html
+23	Dr. Herbert Onstein	Sternstraße 1	Borken	3432	3580	02861 7073		Mo–Mi 8:30–12:30, Mo, Di 14:00–17:00, Do 14:00–18:30, Fr 8:30–13:00
+66	Stadtmuseum Borken	Marktpassage 6	Borken	3442	3580	02861 939242	farb.borken.de
+66	Bolkenhain Stuben			3445	3580			Nach Vereinbarung
+6	Augenärzte			3416	3582	02861 929833 0		Mo, Mi–Fr 8:00–13:00, Di 7:00–13:00, Mo–Do 14:00–18:00
+1	Joachim Sieland	Kornmarkt 6-8	Borken	3424	3582	02861 2272	www.praxis-sieland.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 14:00–17:00
+31	Thaimassage Orchidee	Brinkstraße 5	Borken	3449	3583			Mo–Fr 9:00–19:00; Sa 11:00–15:00
+11	"mitherz"	An der Alten Windmühle 5	Borken	3416	3583	02861 8042015		Nach Vereinbarung
+19	Dr. Margret Dehn - Chirurgie	An der Alten Windmühle 3	Borken	3414	3584	02861 1513
+1,2	KFO Borken - Dr. Elke Vieth	An der Alten Windmühle 1	Borken	3414	3585	02861 64061	http://www.kfo-borken.de	Mo–Do 8:30–12:00, 14:00–17:30; Fr Nach Vereinbarung; Feiertag zu
+1	Gemeinschaftspraxis Dr. Cichon, Dr. Crawford	Johann-Walling-Straße 1-3	Borken	3445	3586	02861 5151		Mo–Fr 8:00–12:00, Mo–Do 14:00–18:00
+33	AG2	Markt 4a	Borken	3438	3587	02861 8239985		Mo–Fr 9:00–19:00, Sa 9:00–16:00
+1	Karsten Masuch	Johann-Walling-Straße 7	Borken	3447	3587	02861 929960	http://www.zahnarzt-masuch.de	Mo–Do 8:00–20:00, Fr 8:00–14:00
+38	TV Borken 1922 e. V.	Johann-Walling-Straße 2	Borken	3445	3588			Mo, Do 16:00–18:00, Di 10:00–12:00
+15,16,17	Dr. Horst Körner - Neurologie, Psychiatrie			3426	3590
+72	Remigius-Bücherei		Borken	3422	3590	02861 93180	www.remigius-buecherei.de	Di–So 10:00–12:00, Di–Fr 14:00–18:00
+62	Paintball Borken	Parkstraße 8	Borken	3362	3592	02861 903040	www.paintball-borken.de
+39	Mergelsberghalle	Parkstraße 9	Borken	3372	3598
+1	Ulrich Geuking - Zahnmedizin	Remigiusstraße 14	Borken	3439	3599	02861 7676
+20	Dr. Kay Schwieren			3420	3601	02861 973190
+16,28	Dr. Theresia Heiming	Mönkenstiege 17	Borken	3426	3603	02861 974 902
+2	Dr. Ralph Hoehr	Mühlenstraße 23	Borken	3447	3607	02861 64061	kfo-hoehr.de	Mo–Do 8:30–12:00, 13:30–18:00
+22	St. Marien-Hospital Borken			3421	3609	02861 970	www.hospital-borken.de
+10,14	Dr. Johannes Heidemann - Innere Medizin, Diabetologie	Propst-Sievert-Weg 7	Borken	3409	3609	02861 94270	dr-heidemann.de
+7	Gemeinschaftspraxis Dr. Oliver König, Dr. Barbara König - Hals-, Nasen-, Ohrenheilkunde	Propst-Sievert-Weg 9	Borken	3413	3609	02861 974190
+23	Dr. Corinna Beckelmann - Anästhesie, Schmerztherapie	Propst-Sievert-Weg 9	Borken	3412	3610	02861 974391
+19	PD Dr. Josef Pospiech - Neurochirurgie	Propst-Sievert-Weg 9	Borken	3412	3610	02861 974391
+23	Ärztehaus	Propst-Sievert-Weg 9	Borken	3412	3610
+28	Martina Dräger - Psychotherapie	Propst-Sievert-Weg 9	Borken	3413	3610	02861 974581
+15,16,17,28	Überörtliche Praxis für Neurologie, Psychiatrie und Psychotherapie	Propst-Sievert-Weg 7	Borken	3410	3610		www.zns-bocholt-borken.de
+10	Gemeinschaftspraxis Dr. Burkhard Alkemper, Dr. Ralf Kellner - Innere Medizin …	Propst-Sievert-Weg 9	Borken	3411	3611	02861 974481	www.onkologie-borken.de
+13,10	Gemeinschaftspraxis Dr. Gabriele Ackers, Haiko Schmidt - Gastroenterologie, Innere Medizin	Propst-Sievert-Weg 9	Borken	3413	3611	02861 974480
+23	Harald Staub - Anästhesie, Schmerztherapie	Propst-Sievert-Weg 9	Borken	3412	3611	02861 974391
+50				3378	3618
+40	Freizeitbad Aquarius	Parkstraße 20	Borken	3360	3626	02861 9350	http://www.aquarius-borken.de
+39	Trier (Doppelturnhalle)	Feldmark 5	Borken	3371	3637
+64	Vogelpark Borken			3400	3640			Immer offen
+1	Dr. Aldiek			3425	3650
+49				3405	3652
+39	Doppelturnhalle			3405	3655
+1	Gemeinschaftspraxis Dr. Heinrich Meis, Dr. Andre Meis, Dr. Annette Stumborg-Minte …	Heidener Straße 53	Borken	3427	3656	02861 1227
+2	Gemeinschaftspraxis Dr.. Nolting - Kieferorthopädie	Propst-Pricking-Straße 1a	Borken	3417	3660	02861 808510	kfo-nolting.de
+46				3394	3661
+0,10,9	Hausarztpraxis Wilmers, Dalhaus & Kolleg*innen	Heidener Straße 59	Borken	3423	3664	02861 7087	www.wilmers-dalhaus.de	Mo, Di, Do 8:00–12:30, 15:00–18:00; Mi, Fr 8:00–12:30
+39	Dreifachhalle			3383	3665
+46				3401	3680
+77	VHS-Forum	Heidener Straße 88	Borken	3404	3687	02861 939 238	vhs.borken.de
+8	Gemeinschaftspraxis Dr. Paus, Dr. Körsgen, Dr. Backhaus - Orthopädie	Duesbergstraße 1	Borken	3399	3698	02861 5761	www.orthopaedie-borken.de
+33	Sport- und Rehazentrum			3402	3699		sport-reha-zentrum.de
+44				3400	3732
+33	EMS Room 1	Dülmener Weg 69	Borken	3429	3751	02861 9033002	www.emsroom.de	Mo–Fr 8:00–20:00; Sa 8:00–16:00; So zu
+38,56	Reit- und Fahrverein Heiden	Reitweg 4	Heiden	3361	4482	02867 532	www.reitverein-heiden.de
+63	Modellflugplatz Suderwick			3495	140		modellbaugruppe-bocholt.de
+43,33,42	SportOase Am Hünting			3542	1060		www.sportoase-bocholt.de
+41	Clubhaus FC Olympia	Am Hünting 15	Bocholt	3547	1103
+44				3530	1136
+54	Minigolfplatz Hemdener Weg / Up de Welle (zur Zeit außer Betrieb)			3548	1138
+24	Physiotherapie Berninger	Stenerner Weg 63	Bocholt	3485	1199	028712394932
+4	Gemeinschaftspraxis für Kinder - und Jugendmedizin	Sertürnerstraße 1	Bocholt	3532	1226	02871 30333	www.kinderaerzte-im-netz.de/aerzte/bocholt/klett-wiese/hauptseite.html	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+0	Dr./Univ. Damaskus Samer Ladkany	Sertürnerstraße 1	Bocholt	3532	1227	0287138667		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+29	Praxis für Podologie Corinna Konkel			3533	1235			Termine nach Vereinbarung
+21	Ärztehaus 1 - Dialysezentrum	Barloer Weg 123	Bocholt	3542	1281
+23	Ärztehaus 3	Barloer Weg 123b	Bocholt	3546	1283			Mehrere Arztpraxen und Gesundheitszentrum mit unterschiedlichen Öffnungszeiten
+33	Gesundheitszentrum Westmünsterland			3546	1284			Mo–Fr 7:00–21:00; Sa 8:00–14:00; So 10:00–16:00
+87,41	B.V. BORUSSIA BOCHOLT 1960 E.V.	In der Hardt 10	Bocholt	3464	1329
+42	Bocholter TC Blau-Weiss e.V.			3510	1586
+39	Stadtwald Sportpark	Am Ziegelofen 6	Bocholt	3517	1604	02871 2496 0	www.stadtwaldsportpark.de
+40	Vereinsbad Tonwerke - Bocholter Wassersportverein 1920 e.V.			3503	1643		www.bocholter-wsv.de/index.php/vereinsbad-tonwerke-2
+46				3510	1656
+44				3465	3369
+44				3459	3404
+52				3522	3454
+35	Thai-Gym	Boumannstraße 26	Borken	3508	3493
+39	Vital-Sportstudio	Boumannstraße 28	Borken	3506	3496
+39	Sporthalle Schönstätter Marienschule	Jahnstraße 11	Borken	3488	3527
+31	WANA			3480	3537	02861 65619		10:00–19:00
+28,16	Christina Emmerich			3466	3547	02861 8085481		Mo–Fr 9:00–12:00, 14:00–18:00
+4	Dr. Matthias Kellner - Kinder- und Jugendmedizin	An der Aa 31	Borken	3500	3571	02861 2600		Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–13:00
+28	Praxis für Psychotherapie			3454	3590	02861 66672
+28,16	Annette Kappenberg			3454	3590	02861 9085487
+1	Jörg Zimmermann - Zahnmedizin	Johann-Walling-Straße 37	Borken	3477	3594	02861 624 92
+80	Kinocenter Borken			3472	3601
+4	Dr. Christa Lütkenhaus - Kinder- und Jugendmedizin	Nordring 10	Borken	3492	3611	02861 63140		Mo–Do 8:00–12:00, 14:30–17:30 offen Voranmeldung erbeten.; Mi, Fr 8:00–12:00 offen Voranmeldung erbeten.; Feiertag zu
+0	Dr. Volker Grützner - Allgemeinmedizin	Nordring 10	Borken	3492	3612	02861 2085		Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu; Di, Do, Fr Nach Vereinbarung.
+23	Dr. med. Susanne Empting	Am Kuhm 37	Borken	3453	3613
+8	Orthopädische Privatpraxis: Dr. Paus, Dr. Körsgen, Dr. Backhaus	Heidener Straße 42	Borken	3453	3633	02861 903 810	www.orthopaedie-borken.de
+44				3521	3695
+24	Therapiezentrum Pick	Heinrich-Hertz-Straße 2a	Borken-Gemen	3535	3718	02861 8095998	www.therapiezentrum-pick.de
+33	Gemeinsam Fit Borken	Heinrich-Hertz-Straße 8	Borken	3536	3733		gemeinsam-fit-borken.de	Mo–Fr 8:00–21:00; Sa, So 9:00–18:00
+39	Multisport Borken e. V.	Heinrich-Hertz-Straße 20	Borken	3540	3764	0286190590	www.multi-sport-borken.de	Mo–Fr 5:00–22:00; Sa–So 8:00–18:00
+87	Malteser Hilfsdienst Ortsgruppe Borken	Hansestraße 28	Borken	3485	3857
+16	Tagesklinik LWL	Landwehr 105	Borken	3483	3951	0286194240	www.lwl-kjp-marl.de/de/die-klinik/tageskliniken/lwl-tagesklinik-borken/	Mo–Fr 7:00–16:00
+5	Reggy Schift	Alter Kasernenring 4a	Borken	3490	3960	02861 929 991
+60	Schmeink & Sohn e.K.	Dinxperloer Straße 356	Bocholt	3632	397
+33	CrossFit	Heinrich-Hertz-Straße 19	Bocholt	3605	836		crossfitbocholt.com
+60	Schützenverein Holtwick e.V.	Proppertweg 30	Bocholt	3559	839	02871 46505	schuetzenvereinholtwick.de
+38,60	Bocholter Bogenschützen Club e.V.	Finkenberg 6	Bocholt	3604	1072		www.bbc-bocholt.de
+87	Vereinsheim RC77	Moddenborgstraße 30	Bocholt	3575	1085		www.rc77.de
+41	Stadiongelände „Am Hünting“			3562	1091
+46				3610	1091
+40,37	Inselbad Bahia	Hemdener Weg 169	Bocholt	3617	1094		www.bahia.de	Mo–Fr 9:00–22:00; So, Feiertag 9:00–21:00
+41	1. FC Bocholt	Am Hünting 19	Bocholt	3553	1108
+45				3561	1109
+38,39	TSV Bocholt	Hemdener Weg 163	Bocholt	3565	1126
+46				3560	1129
+38,41	DJK TuS Stenern 1955 e.V.	Hemdener Weg 165	Bocholt	3574	1135
+22	St. Agnes Hospital	Barloer Weg 125	Bocholt	3556	1271	02871 20 0	www.klinikum-westmuensterland.de/bocholt/	Immer offen
+23	Notfalldienst Borken - Bocholt	Barloer Weg 125	Bocholt	3550	1273		www.kvwl.de	Mo–Do 18:00–22:00; Mi, Fr 13:00–22:00; Sa, So 8:00–22:00
+10,17	Ärztehaus 2	Barloer Weg 127a	Bocholt	3560	1285
+56	Dressurstall Zimmermann	Alter Kirchweg 45	Rhede	3607	2385		http://dressurstall-zimmermann.de
+45				3608	3437
+4	Dr. Klaus Hante	Ahauser Straße 140	Borken	3627	3619	02861 1839		Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–13:00
+24	reha			3609	3622
+1	Anna Karlisch - Zahnmedizin	Langenkamp 27	Borken	3568	3624	02861 1350
+0	Dr. A. & J. Osman Praxis Gemen	Ahauser Straße 117	Borken	3610	3626	028619032536	hausarzt-gemen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+11	Meier			3609	3627
+24	Daniel Brun			3614	3635
+52	Boule- / Pétanqueplatz			3590	3638
+1	Dr. Hilmar von Schwertführer	Neustraße 6	Borken	3613	3641	02861 3969	www.zahnarzt-gemen.de
+1	Dr. Ingrid Schrager	Holzplatz 9	Borken	3604	3644	02861 3228		Nach Vereinbarung
+10	Gemeinschaftspraxis Dr. Birgit Attig, Peter Demes - Innere Medizin	Ahauser Straße 83	Borken	3589	3652	02861 65001	http://www.gemeinschaftspraxis-gemen.de
+66	Heimathaus Gemen	Achter de Waake 13	Borken	3611	3655
+44				3623	3656
+45				3638	3658
+46				3643	3669
+44				3622	3671
+38,41,44,42,43	SV Westfalia Gemen	Coesfelder Straße 17	Borken	3623	3701	02861 8910650	www.westfalia-gemen.de	Mo, Mi 10:30–12:30
+41	Westfalia Gemen	Coesfelder Straße 17	Borken	3634	3716
+44				3605	3733
+41	Grün-Weiß Vardingholt	Im Kappenhagen 10	Rhede	3684	2329		gw-vardingholt.de
+41	Grün-Weiß Vardingholt			3695	2352
+45				3696	3581
+44				3659	3614
+41	Hemdener SV 1972 e.V.			3758	956		www.hsv72.de
+63	Gemen-Kirchspiel (Borken) UL			3790	3551		www.motorschirm-muensterland.de
+66	Lebendiges Museum: Dorfgemeinschaftshaus			3841	4056
+66	Sägemühle Gut Roß			3808	4919		www.industriewerk.eu/de/entdecken/standorte/lebendiges-museum-saegemuehle-gut-ross	Apr–Okt: So 15:00–17:00
+0	Lydia Arndt			3860	1632	02871 1898009
+41	DJK Barlo 1959 eV			3854	1729
+38	DJK Barlo 1959 eV Vereinsheim	Am Bahnhof 29	Bocholt	3858	1736
+41	DJK Barlo 1959 eV			3857	1779
+46				3862	1783
+66	Museum Burg Ramsdorf	Burgplatz 4	Velen	3866	4193	02863 926219	lebendige-museen.de	Apr–Okt: Di–Sa 15:00–17:00, Apr–Okt: So 14:00–17:00
+38,41	VfL Ramsdorf			3933	4207		www.vfl-ramsdorf.de
+72	Katholische Öffentliche Bücherei St. Walburga	Ravendyk 11	Velen	3889	4216	02863 760262	www.st-pup.de/buecherei/715-katholische-oeffentliche-buecherei-st-walburga	Mi 15:00–18:30; So 10:00–12:30
+40	Freibad Ramsdorf	Velener Straße 47	Velen	3898	4249		www.aquarius-borken.de/freibaeder/ramsdorf
+44				3899	4251
+44				3902	4752
+40	Freibad Velen			3898	4753		www.aquarius-borken.de/index.php?id=88
+72	Andreas-Bücherei			3942	4830			Mi 9:30–11:30, Mi 16:00–19:00; So 9:30–12:30; Do, Fr 16:00–18:00
+39	Sporthalle Grundschule			3948	4843
+33	A.N.D. Letics Fitnessstudio			3935	4874
+1	Dr. Karl Rößing	Dunkerstraße 4a	Borken	4043	2866	02862 422 39
+86	Gleis 36	Im Thomas 6	Borken	4044	3542			Di, Do 15:00–20:00; Mi 15:00–18:00; Fr 15:00–21:00
+40	Schwimmhalle Weseke	Im Thomas 15	Borken	4040	3542		www.aquarius-borken.de/schwimmhalle-weseke	Di 15:00–20:00; Mi 17:00–21:00; Schulferien zu
+87	Weseker Heimatverein	Hans-Sachs-Straße 16	Borken	4012	3571	01573 9336980	www.weseker-heimatverein.de
+66	Heimathaus Weseke			4012	3571		www.weseker-heimatverein.de/post-with-separate-sections/	So 10:00–12:30
+0	Bartzke, Achaz - Allgemeinmedizin	Buchenweg 1	Borken	4031	3598	02862 91040
+36				3988	4827
+28,15,16,17	Praxis für Neurologie und Psychiatrie	Am Kuhm	Velen	3974	4853
+24	P. Braakhuis - Boland	Ignatiusstraße 8	Velen	3972	4857	02863 4400	www.reha-velen.de	Mo, Di, Do 7:30–21:00, Mi 7:00–21:00, Fr 7:00–17:00
+2	Dr. med. dent. B. Krumme	Ignatiusstraße 8	Velen	3972	4857	02863 3812850	www.kommt-gerade-richtig.de	Mo–Fr 9:00–12:00, Mo–Mi 14:00–17:30, Do 14:00–18:30
+19,8,9	Überörtliche Gemeinschaftspraxis Velen	Ignatiusstraße 8	Velen	3971	4857	02863 923200	chirurgie-ortho.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+20	Dr. med. Horst Hartmann	Ignatiusstraße 8	Velen	3971	4858
+1	Dr. med. dent. D. Trabert	Ignatiusstraße 8	Velen	3970	4858
+23	Hans-Erich Robert	Ignatiusstraße 8	Velen	3971	4858	02863 923400
+19	Überortliche Gemeinschaftspraxis	Ignatiusstraße 8	Velen	3972	4858
+4	Dipl. Me A. Schrodt	Ignatiusstraße 8	Velen	3970	4859	02863 2875	http://www.kinderarzt-a-schrodt.de	Mo, Di, Do 8:30–18:00, Mi 8:30–12:00, Fr 8:30–13:00
+0	Dr. med. A. Lenze	Ignatiusstraße 8	Velen	3972	4859
+27	Doris Smyra	Ignatiusstraße 8	Velen	3971	4859	02863 924656	www.logopaedie-velen.de
+10	Dr. med. Gregor Dresemann	Ignatiusstraße 8	Velen	3970	4859	02863 923300
+23	Ärztehaus Velen	Ignatiusstraße 8,10	Velen	3970	4859		www.aerztehaus-velen.de
+23	J. Späker	Ignatiusstraße 8	Velen	3971	4859	02863 2767	www.ergo-spaeker.de
+6	Dr. med. H. Pöstgens	Ignatiusstraße 8	Velen	3970	4860	02861 9298330
+0,19	Dr. med. L. Föcking	Ignatiusstraße 8	Velen	3971	4860	02863 923100
+24	G. Braakhuis	Ignatiusstraße 8	Velen	3970	4860
+3	GYNVELEN	Ignatiusstraße 8	Velen	3970	4861	02863 2850	gynvelen.de	Mo, Di, Do 7:30–18:30, Mi 7:30–15:30, Fr 7:30–14:00
+1	Dr. med. dent. Thomas Tünte	Coesfelder Straße 46	Velen	3974	4884	0286 380675		Mo–Fr 9:00–12:00, Mo, Do 14:00–18:00, Di 15:00–19:00
+39	SV Burlo 49 e.V.			4068	2731		www.sv-burlo.com
+38	Vereinsheim SV Burlo 49 e.V.			4059	2741
+50				4070	2744
+87	Heimatverein Burlo-Borkenwirthe	Vennweg 10	Borken	4057	2769		www.heimatverein-burlo-bowi.de
+0,25	Gemeinschaftspraxis Dr. Alexander Darui, Dr. Bärbel Darui - Allgemeinmedizin	Oblatenstraße 45	Borken	4053	2875	02862 42175	dr-darui.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Fr 8:00–15:00
+36				4102	3437
+38,41,42,46,40,43	SV Adler Weseke	Prozessionsweg 36	Borken	4106	3438	01577 2374758	adlerweseke.de
+50				4055	3526
+39	Alte Sporthalle			4052	3543
+0	Gemeinschaftspraxis Dr. Michael Bathe, Dr. Leo Bathe	Everhardstraße 41	Borken	4100	3575	02862 2737	www.hausarzt-bathe.de	Mo, Di, Do 9:30–12:00, 16:30–18:00; Mi, Fr 9:30–12:00
+1	Zahnmedizin am Lindenbuschring (ehm. Ochsenfarth)	Lindenbuschring 9	Borken	4086	3590	02862 414 541	zahnmedizin-am-lindenbuschring.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–15:00
+38,41	SF Nordvelen	Nordvelener Straße 137a	Velen	4185	4609		www.sf-nordvelen.de
+66	Lebendiges Museum :Hof Picker/Warnsing			4176	4847
+87	Heimatverein Oeding			4342	3112		http://www.heimatverein-suedlohn.de
+72	Katholische Öffentliche Bücherei	Burgring 29	Südlohn	4342	3126	02862 4199640	www.kath-kirche-suedlohn.de/kirchen-einrichtungen/buechereien	Mi 15:00–18:00; So 10:00–12:00; Feiertag zu
+38,41,44,43	FC Oeding	Winterswyker Straße 66	Südlohn	4374	2957		fcoeding.de
+39	GERMAN WINDOWS Grenzstadion			4370	2985
+86	Tipi	Lindenstraße 21	Südlohn	4372	3061	02862 589038	jugendwerk.suedlohn.de/jugendhaeuser/jugendhaus-tipi	Mo–Do 14:30–19:30
+38,56	RFV Südlohn-Oeding	Pingelerhook 26	Südlohn	4391	3368		rv-suedlohn-oeding.de
+39	SC Südlohn 28			4435	3574		sc-suedlohn.de
+38,41,44,48,43	SC Südlohn			4434	3588		sc-suedlohn.de
+0	Arztpraxis Franz Tophof	Doornte 6	Südlohn	4445	3626		praxis-tophof.de	Mo–Di, Do 7:30–12:30, 15:00–18:30; Mi, Fr 7:30–12:30
+72	Katholische Öffentliche Bücherei	Kirchstraße 9	Südlohn	4445	3652		www.buecherei-stadtlohn.de	Do 15:00–18:00; So 10:00–12:00; Feiertag zu
+86	Begegnungsstätte Haus Wilmers	Kirchplatz 9	Südlohn	4443	3654		www.suedlohn.de/gemeinde-einrichtungen/tagungsraeume/haus-wilmers/ueber-das-haus-wilmers
+42	TC Grün-Weiß Südlohn			4379	3659
+44				4502	3644
+74	Musikkapelle Südlohn	Nordring 12	Südlohn	4459	3657		musikkapelle-suedlohn.de
+44				4478	4873
+36				4477	4876
+44				4508	4897
+79	Theater- und Konzertsaal Gescher	Borkener Damm 48	Gescher	4505	4909
+44				4513	4912
+39	Sportplatz Borkener Damm			4478	4917
+46				4468	4919
+44				4518	4926
+73	Swinging Pool	Borkener Damm 46	Gescher	4522	4928		www.musikzug-gescher.de
+23	Dr. med. Thomas Heisterkamp			4541	4981
+1	Dr. med. Dietmar Arndt			4540	4981
+23	Dr. G. Al-Romhein			4543	4983
+33	Gesundheitszentrum Westmünsterland			4542	4983			Mo–Do 8:00–20:30; Fr 8:00–19:30; Sa 9:00–13:00
+23	Bertram W. Kai Dr. u. Hohner Stephan Dr.			4542	4985
+33	Vitadrom	Daimlerstraße 8	Gescher	4590	4869		vitadromgruppe.de
+44				4569	4909
+39	La Femme			4554	4934
+33	Temple Gym			4824	4012			Mo–Fr 7:00–22:00; Sa 9:00–20:00; So 9:00–18:00; Feiertag 9:00–18:00
+42	HILDA's Padelcourt	Schützenweg 62	Stadtlohn	4886	3841
+66	Siku-, Audi- und Oldtimermuseum	Von-Ardenne-Straße 42	Stadtlohn	4859	3894
+41	DJK Eintracht Stadtlohn 1920 e.V.			4901	3901
+46				4903	3909
+60	Schützenverein Wessendorf St. Liudger 1834 e.V.			4885	3922
+33	ELAN Sport- und Vitalzentrum			4889	4003
+24	Praxis für Physiotherapie Thomas Kamps	Weststraße 72	Stadtlohn	4876	4059
+24	Gesundheitszentrum Westmünsterland - Physiotherapiezentrum			4907	4082
+15	Smaranda Zaharia	Josefstraße 41	Stadtlohn	4916	4084
+15,16	Olga Zvolinscaia	Josefstraße 41	Stadtlohn	4916	4084
+3	Praxis für Gynäkologie und Geburtshilfe	Josefstraße 41	Stadtlohn	4917	4084
+0	Daniela Sperlbaum	Josefstraße 41	Stadtlohn	4917	4084
+10	Dr.med. Andre Sperlbaum	Josefstraße 41	Stadtlohn	4917	4084
+23	Gesundheitscampus Maria-Hilf	Vredener Straße 58	Stadtlohn	4912	4087
+23	Dr. Bülsing	Schanzring 41	Stadtlohn	4939	4102
+24	kern.gesund Therapie & Training	Vredener Straße 39	Stadtlohn	4908	4112
+73	Musikschule Stadtlohn	Josefstraße 9	Stadtlohn	4922	4133
+1,2	KFO-Stadtlohn Kieferprthopädie			4896	4147
+1	Andreas Wullers	Grabenstraße 34	Stadtlohn	4923	4152	02563 3492	www.za-wullers.de
+38	DJK Judozentrum	Südstraße 1	Stadtlohn	4898	4162
+23	Ursula Schulze-Iking	Rezepterstraße 1	Stadtlohn	4920	4164
+28,26	Zentrum für Ergotherapie	Neustraße 4	Stadtlohn	4925	4168
+23	Gemeinschaftspraxis Kuckuck	Otgeristraße 9	Stadtlohn	4898	4172
+6	Augenärzte Gerl & Kollegen	Klosterstraße 14	Stadtlohn	4907	4175	025636677		Mo 8:00–13:00, 14:00–19:00; Di 8:00–13:00, 14:00–18:00; Mi zu; Do 8:00–13:00, 14:00–19:30; Fr 8:00–13:00
+2	Kieferorthopädie Dr. René Müller			4905	4177
+77	vhs, aktuelles forum	Klosterstraße 18	Stadtlohn	4908	4179
+0	Hausarztpraxis Bettina Rahn	Klosterstraße 22	Stadtlohn	4911	4185		www.hausarzt-stadtlohn.de
+66	1623 - 400 Jahre Schlacht im Lohner Bruch	Dufkampstraße 14	Stadtlohn	4931	4186		www.stadtmarketing-stadtlohn.de/freizeit-tourismus/sehenswertes/diorama-zur-schlacht-im-lohner-bruch/	Nach Anmeldung beim Heimatverein oder Stadtarchiv
+78	Malkasten	Dufkampstraße 16	Stadtlohn	4932	4187
+78	Kulturpalast	Dufkampstraße 18	Stadtlohn	4931	4189
+72	Öffentliche Bücherei St. Otger	Dufkampstraße 33	Stadtlohn	4940	4208
+86	Jump In			4938	4213
+86	Jugendwerk	Gartenstraße 3	Stadtlohn	4928	4218
+38	DJK Sporttreff	Kreuzwegstraße 3	Stadtlohn	4923	4238
+39	Gesundheitszentrum Westmünsterland -Standort Stadtlohn			4950	4239
+1	Zahnarztpraxis Dr. Jabs	Dufkampstraße 66	Stadtlohn	4927	4251
+74	Haus der Musik	Am Bach 9	Stadtlohn	4861	4263
+24	Anja Terliesner			4947	4273
+23	Dr. med. Manfred Terbrack	Sprakelstraße 22	Stadtlohn	4948	4273
+44				4866	4282
+45				4861	4289
+66	Eisenbahnmusem			4916	4291
+63	Fliegerclub-Stadtlohn e. V.	Wenningfeld 41	Stadtlohn	4964	3452		www.fliegerclub-stadtlohn.de
+1	Dr. Anke Dorszyk			4987	4131		zahnarzt-in-stadtlohn.de
+8	Orthopädie Büscher	Steinkamp 7	Stadtlohn	4974	4143
+23	Dr. med. Andreas Grüter			4962	4155
+39	Dreifach-Sporthalle Burgstraße	Burgstraße 29	Stadtlohn	4953	4202
+44				4962	4203
+36	Generationenpark			4983	4223
+56	Reittherapiezentrum Fortuna e.V.	Engelbert-Sundermann-Straße 27	Stadtlohn	4972	4223
+57	Kanusportverein Stadtlohn e.V.			4971	4229
+56	ZRFV St. Martin Stadtlohn e.V.	Losberg 1	Stadtlohn	4997	4238
+40	Losbergbad			4973	4240		lokalwerke.de/baeder/stadtlohn/
+54	Minigolfanlage			4982	4245
+46	Beachvolleyballfeld			4976	4249
+40	Hallenbad Stadtlohn	Engelbert-Sundermann-Straße 31	Stadtlohn	4969	4250		lokalwerke.de/baeder/stadtlohn/
+44				4981	4252
+50	Skateanlage			4984	4260
+50	Skatebowl			4992	4262
+45	Basketballfeld			4984	4263
+46	Beachvolleyballfeld			4992	4267
+0	Dr. med. Ch. Dischinger	Kalterweg 43	Stadtlohn	4955	4269
+38	Vereinsheim	Engelbert-Sundermann-Straße 37	Stadtlohn	4980	4282
+42	Tennisverein Blau-Weiß Stadtlohn e.V.	Uferstraße 37		4979	4290
+41,33	SuS Stadtlohn 19/20 e.V.	Losberg 4	Stadtlohn	4997	4295
+39	Trial-Club Stadtlohn e.V.	Engelbert-Sundermann-Straße		4985	4306

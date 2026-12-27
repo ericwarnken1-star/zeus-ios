@@ -1,0 +1,53 @@
+53	Bowlingcenter Sassnitz	Gewerbepark 14	Sassnitz	143	1012	038392 32161	www.bowling-sassnitz.de	Di–Sa 15:00–21:00
+45				106	1169
+64	Schmetterlingspark	Straße der Jugend 6	Sassnitz	89	1251		http://schmetterlingspark-sassnitz.eu	Apr–Okt: Mo–So 10:00–17:00; Sa zu
+41,45,46	Sporthalle Dwasieden	Sporthalle 1	Sassnitz	98	1313
+67	Sachsenblick			134	1407
+66	U-Boot H.M.S. Otus			120	1416		www.hms-otus.com	Jan–Apr: Mo–So 10:00–16:00; Mai–Okt: Mo–So 10:00–18:00; Nov: Mo–So 10:00–16:00; Dez Mo–Fr 10:00–16:00, Sa, So zu
+67	Hafenblick			94	1418
+40	Rügen-Therme	Seestraße 1	Sassnitz	141	1422		www.ruegen-hotel.de/wellness-spa/
+80	Kino Lichtspiele Sassnitz e.V.	Seestraße 3	Sassnitz	149	1432		www.kino-lichtspiele-sassnitz.de	Fr 19:30–23:00
+66	Fischerei- und Hafenmuseum	Hafenstraße 12G	Sassnitz	146	1490			Jun–Okt Mo–So 11:00–18:00
+2	ORTHODENTS - Praxis für Kieferorthopädie	Hafenstraße 12d	Sassnitz	146	1495	038392 568989	orthodents.de/ruegen/
+23	Dr.med. Ulf Schlichting			247	526			Mo, Di, Do 7:00–12:00, 15:00–18:00; Mi, Fr 7:00–12:00
+45				211	1143
+0	Arztpraxis Piecha & Lilienthal	Rügener Ring 35	Sassnitz	157	1199
+1		Hiddenseer Straße 25	Sassnitz	156	1224
+0	Hausärztliche Praxis			155	1392			Mo–Fr 7:30–12:00, Mo, Do 16:00–19:00, Di 16:00–18:00
+3	Gynäkologisch Arztpraxis			155	1393			Mo, Do 8:00–16:00; Di 11:00–19:00; Mi, Fr 8:00–12:00
+10,0	Arztpraxis Dr. Ilona Neef	Rügen-Galerie 14	Sassnitz	159	1409	038392 22387		Mo–Fr 7:00–12:00, Mo 14:00–16:00, Di 14:00–16:00, Do 14:00–16:00
+33,34	BFC Sassnitz	Rügen-Galerie 5	Sassnitz	156	1412	038392 373867	www.bfc-sassnitz.de
+1	Zahnarztpraxis Vaßmer	Radvanstraße 7	Sassnitz	161	1428	038392 22803
+1	Torsten Pahl	Hauptstraße 12	Sassnitz	160	1437	038392 33095
+15,17	Praxis für Neurologie und Geriatrie	Hauptstraße 61	Sassnitz	165	1437	038 392 64 71 10		Mo 9:30–13:00, 15:00–17:30; Di, Do, Fr 9:30–13:30; Mi 9:30–13:00, 15:00–18:30 Termine nach Vereinbarung
+0	Dr. Erik Goldstein	Hauptstraße 12	Sassnitz	161	1438	038392 634222		Mo–Fr 8:00–11:00, Mo 16:00–18:00, Di 16:00–18:00, Do 16:00–18:00
+3	Dr. med. Johanna Schwarz	Hauptstraße 11	Sassnitz	158	1441
+24	Physiotherapie Nicola Dankert	Hauptstraße 11	Sassnitz	159	1443	038392 22444
+26	Praxis für Ergotherapie Kathrin Thomann	Hauptstraße 17	Sassnitz	169	1448	038392 663836
+6	Dr. med. Martin Subklew	Hermann-Bebert-Straße 2	Sassnitz	176	1474	038392 22219	www.augenarzt-subklew-sassnitz.com	Mo, Mi, Do 8:00–12:00; Fr 8:00–11:00; Di 8:00–12:00, 15:00–17:00
+72	Stadtbibliothek	Hauptstraße 34	Sassnitz	185	1522			Jan–Dez: Mo 9:00–12:00, 13:00–16:00; Jan–Dez: Di, Do 9:00–12:00, 13:00–18:00; Jan–Dez: Fr 9:00–12:00
+52				164	1536
+64	Tierpark Sassnitz	Steinbachweg 3		215	1551	038392 661610	www.tierpark-sassnitz.de	Apr–Okt 10:00–18:00, Nov–März 11:00–16:00
+68	Badestelle Neudorf			315	100
+1	Frank Nörenberg			288	555
+67	Aussichtspunkt am Kreidebruch			415	943
+67	Wissower Klinken			363	1779
+67	Ernst-Moritz-Arndt Aussicht			400	1788
+67	Tempelberg			504	277
+40	Erlebniswelt SPLASH	Quoltitzer Straße 2	Sagard	509	681		splash-ruegen.de	Mo–So 10:00–21:00
+64	Streichelgehege			512	718			Mo–So 7:00–19:00
+66	Kreidemuseum	Gummanz 3a	Sagard	545	764	038302 56229	www.kreidemuseum.de
+67	Auguste-Viktoria-Sicht			531	1759
+67	Karin-Christiane-Sicht			474	1786
+65	Dinosaurierland Rügen	Am Spycker See 2a	Glowe	640	266	038302 719 87 4	www.dinosaurierland-ruegen.de/cms/	März: 10:00–15:00; Apr–Mai: 10:00–17:00; Jun–Aug: 10:00–18:00; Sep–Okt: 10:00–17:00; Fr zu
+67	Kleiner Königsstuhl			560	783
+67	Kikberg			589	813
+67	Arkonablick			719	1014
+67	Grabhügel Magelowberg			731	1161
+67	Königsstuhl			730	1618
+67	Victoria-Sicht			709	1659
+30	Heilpraktiker Frank Sievert			828	1118
+78	Haus Linde	Arkonastraße 31	Lohme	827	1119	038302 88855	www.lohme.de
+52				841	1139
+56	Pferdehof Zum Königsstuhl	Ranzower Weg 3	Lohme	798	1238	0172 1951764	http://www.pferdehof-koenigsstuhl.de
+55	Golf Schloss Ranzow			801	1280		www.golf-schloss-ranzow.de

@@ -1,0 +1,148 @@
+60	Schießanlage Angermünde "Buchsrode"			2	269
+8	Orthopädin Ursel Jarchow	Am Friedenspark 1	Angermünde	148	21	03331 298168
+24	Physiotherapie Steffen Müller			146	21	03331 3018640	www.physio-angermuende.de	Mo 7:30–16:00; Di–Mi 7:30–14:00; Do 7:30–16:00; Fr 7:30–11:30
+39	Flugplatz Crussow			134	707		www.flugplatzcrussow.de
+66	Nationalparkhaus			121	2228		www.nationalpark-unteres-odertal.eu/besucher/nationalparkhaus/	Apr–Okt: Mo–So 9:00–17:00; Nov–März: Fr–So 10:00–17:00
+36	TheosGym – Dein 24/7 Gym			163	2	0176 66630236		Immer offen
+72	Stadtbibliothek Angermünde	Berliner Straße 57	Angermünde	176	7	03331 32651		Mo–Fr 14:00–18:00; Mi zu; Do 9:00–13:00; Sa 9:00–12:00
+52				151	15
+26	Praxis für Ergotherapie Klemer			205	24	033312999688
+0	Praxis Kochetkova	Klosterstraße 23	Angermünde	158	29	03331 3017500	www.praxis-kochetkova.de	Mo 13:00–17:00; Mi 7:30–12:30
+66	Museum Angermünde	Hoher Steinweg 17	Angermünde	183	33	03331 297660	www.museumangermuende.de	Apr–Okt: Mo–Fr 9:00–18:00; Apr–Okt: Sa–So 10:00–17:00; Nov–März: Mo–Fr 10:00–16:00; Nov–März: Sa–So 13:00–16:00
+36				213	43
+72	Stadtarchiv	Seestraße 28	Angermünde	201	48
+86	Haus mit Zukunft	Schwedter Straße 14	Angermünde	167	112	03331 2983386	hausmitzukunft.org
+44				209	135
+44				220	303
+46				161	2123
+46				312	1693
+53	Bowl-In-Meyenburg	Schwedter Allee 24	Schwedt/Oder	428	2473	03332 291844
+39	Lebensräume Uckermark	Ackerstraße 2	Schwedt/Oder	452	2666
+22	Asklepios Klinikum Uckermark	Am Klinikum 1	Schwedt/Oder	529	2759
+23	Ärztehaus	Auguststraße 24a	Schwedt/Oder	543	2775
+68	Flussbadestelle Schwedt			519	2848		flussbadestelle-schwedt.de
+23	Arztpraxis Dr. med. Andreas Fischer	Gerberstraße 14	Schwedt/Oder	535	2861	03332 32583
+46				602	823
+0	Dr. med. Amin Ballouz	Schmiedeweg 10	Pinnow	596	830	033335 319321	www.dr-ballouz.eu	Mi, Fr 14:00–18:00; Sa 8:00–12:00; So, Feiertag zu
+66	Telefon- und Raketenmuseum Pinnow	Industrie- und Gewerbegebiet 9	Pinnow	629	1082		www.uckermark-region.de/kultur/museum/pinnow-raketenmuseum.htm
+45				617	2486
+45				616	2535
+35	Uckermärkischer Boxverein 1948 Schwedt e.V	Grambauerstraße 29	Schwedt/Oder	605	2548
+45				633	2565
+40	AquariUM	Am Aquarium 4	Schwedt/Oder	620	2655		www.aquarium-schwedt.de
+40,33,34,43	AquariUM Schwedt	Am Aquarium 6	Schwedt/Oder	623	2664		www.aquarium-schwedt.de	Mo–Fr 8:00–22:00; Sa, So 10:00–22:00
+46				632	2670
+53	Strike Bowling	Am Aquarium 8	Schwedt/Oder	620	2678
+33	CleverFit	Landgrabenpark 1		647	2730	033328359350	www.clever-fit.com/de/fitnessstudio/schwedt	Mo–So 4:00–0:00
+0	Praxis im Park	Friedlieb-Ferdinand-Runge-Straße 1a	Schwedt/Oder	597	2756
+24	Physiotherapie Dustin Freude	Marie-Curie-Straße 1a	Schwedt/Oder	625	2789			Mo–Do 8:00–16:00; Fr 8:00–12:00
+39	Sporthalle Dreiklang	Hanns-Eisler-Weg 19 a	Schwedt/Oder	586	2797
+50				587	2807
+23	Arztpraxis Dipl. Med. Michael Seeger	Auguststraße 15		558	2817	03332 291840	http://praxisseeger.de	Mo 13:00–14:00; Di–Fr 8:00–9:00
+1	Gemeinschaftspraxis Bernd Blümke & Manuela Blümke	Auguststraße 15		558	2817			Mo–Di, Do 7:30–12:00, 13:00–18:00; Mi, Fr 7:30–12:00
+33	FitINN			609	2838		fitinn-fitness.de/studio/schwedt/
+1	Dr. Stumpf	Louis-Harlan-Straße 8A	Schwedt/Oder	569	2846	03332 516143	http://www.zahnaerzteteam-stumpf.de	Mo–Do 7:30–19:00; Fr 7:30–12:00
+24	Ute Wendland Krankengymnastik-Praxis	Stadtpark 6	Schwedt/Oder	598	2860	03332 523636		Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–12:00
+66	Stadtmuseum Schwedt	Jüdenstraße 17	Schwedt/Oder	557	2860	03332 23460		Mo–Fr 10:00–17:00; So 14:00–16:00
+1	Zahnärzte in der alten Post	Oderstraße 43	Schwedt/Oder	571	2873	03332 581110	http://www.zahnaerzte-in-der-post.de	Mo 8:00–18:00; Di, Do 8:00–17:00; Mi 8:00–15:00; Fr 8:00–12:00
+72	Stadtbibliothek Schwedt/Oder	Lindenallee 36	Schwedt/Oder	602	2874			Di–Fr 10:00–18:00
+1	Praxis Boiko	Oderstraße 33	Schwedt/Oder	566	2879			Mo–Mi 8:00–14:30; Do, Fr 8:00–11:30
+86	Mehrgenerationenhaus	Bahnhofstraße 11b	Schwedt/Oder	599	2891		http://www.mgh-schwedt.de
+79	Uckermärkische Bühnen Schwedt	Berliner Straße 46-48		560	2921		www.theater-schwedt.de
+79	Odertalbühne			553	2931		www.theater-schwedt.de
+79	Theater Stolperdraht	Berliner Straße 52	Schwedt/Oder	583	2943	03332 23551	theaterstolperdraht.de
+38,57,39	Wassersport PCK Schwedt e. V.	Regattastraße 3	Schwedt/Oder	574	2996		www.wassersport-schwedt.de/rudern
+39	Sportplatz Külzviertel			660	2465
+50	Skatepark Schwedt			666	2474
+39	Sporthalle Külzviertel	Dr.-Wilhelm-Külz-Viertel 2b	Schwedt/Oder	666	2481
+20	Ralph Schrader			670	2558	03334 691838		Mi 13:00–16:30
+0,10	Sabrina Kolbe			671	2558	03332 435432	seelig.cc/hausarzt-offnungszeiten/	Mo 8:00–12:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr Nach Vereinbarung; Sa, So, Feiertag zu
+23	Ärztehaus	Bertolt-Brecht-Platz 1a	Schwedt/Oder	670	2558
+1,19	MKG Chirurgie Schwedt Dr. Rüdiger Jähnichen			670	2559	03332 268516	www.mkg-jaehnichen.com	Mo 10:00–17:00; Di 8:00–14:00; Mi Nach Vereinbarung; Do 10:00–17:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+1	Dipl.-Stom. Kristin Falk und Irene Steffen			670	2559	03332 414567	www.zahnaerzte-falk-steffen.de	Mo–Do 7:30–19:30; Fr 7:30–13:15; Sa, So, Feiertag zu
+0	Ljubov Saikov			671	2559	03332 268464
+11,10	Dr. med. Christine Seelig			671	2559	03332 435454	seelig.cc/kardiologie-home/	Mo 9:00–12:00, 14:00–17:00; Di 8:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr Nach Vereinbarung; Sa, So, Feiertag zu
+0	Dr. med. Amin Ballouz			672	2559	03332 268777	www.dr-ballouz.eu	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+1,2	Dr. Bittner & Ninnemann			670	2559	03332 32357	www.praxis-ninnemann.de	Mo, Di 8:00–12:00, 13:00–18:00; Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Katrin Gläser			670	2560	03332 32357	www.zahnarztpraxis-glaeser.de
+19	Dipl.-Med. Hartmut Rohde			671	2560	03332 417723
+10	Dr. Joanna Jedrzychowska-Baraniak			671	2560	03332 416530
+8	Dr. med. Kai Seelig			671	2560	03332 43540	seelig.cc/94-2/	Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr Nach Vereinbarung; Sa, So, Feiertag zu
+10	Dr. Anna Pikul			671	2560	03332 416530
+42	Tennishalle	Breite Allee 3	Schwedt/Oder	734	2625
+59	Eisarena Schwedt	Handelsstraße 22	Schwedt/Oder	675	2644		www.eisarenaschwedt.de
+80	FilmforUM Schwedt	Handelsstraße 23	Schwedt/Oder	688	2655		filmforum-schwedt.de
+64	Vogelpark Schwedt	Monplaisir 3		717	2693		vogelpark-schwedt.de.tl	Apr–Okt: Sa–So, Feiertag 9:00–18:00; Nov–März zu
+75	TanzForUM Schwedt	Am Heizwerk 4	Schwedt/Oder	678	2699		tanzsport-schwedt.de
+44				689	2907
+39	Neue Zeit	Ferdinand-von-Schill-Straße 17	Schwedt/Oder	674	2944
+46				700	2971
+67	Beobachtungsturm			710	3564
+60	Trapp-Schießanlage Schützengilde Schwedt			763	2635
+67	Kappenberg			863	1396
+66	Tabakmuseum Vierraden	Breite Straße 14	Schwedt/Oder	950	2929	03332 250991	http://www.tabakmuseum-vierraden.de	Apr–Sep: Do–So 10:00–17:00; nach Vereinbarung; Feiertag zu
+46				1004	3146
+39	Motocross-Strecke in den Müllerbergen			1250	2856		www.motorsportclub-schwedt.de
+56	Reitanlage Passow			1445	1137		www.reitanlage-passow.de
+66	Uckermärkisches Feuerwehrmuseum	Kunower Dorfstraße 23	Schwedt/Oder	1385	2565		www.feuerwehrhistorik-kunow.de
+56	Pferdehof Stendell	Hauptstraße 7a	Schwedt/Oder	1462	1638	0172 3953343	http://www.pferdehof-stendell.de
+41	Rot-Weiß Schönow			1815	1501
+86	Jugendclub	Anna-Karbe-Straße 10	Gramzow	2132	122
+66	Klein- und Privatbahn-Museum Gramzow			2134	202	039861 70159	http://www.eisenbahnmuseumgramzow.de
+45				2095	3760
+44				2090	3876
+72	Stadtbibliothek			2099	3939			Di 14:00–17:00
+66	Ackerbürgermuseum	Stettiner Straße 14	Gartz (Oder)	2095	3939			Mo–Fr 9:00–14:00
+46				2107	4006
+39	Sportplatz Geschwister Scholl			2107	4018
+86	Jugendclub			2289	3301
+86	Jugendclub	Gutsweg 12a	Gramzow	2387	447
+46				2423	447
+67	Seeberg			2424	4233
+66	Salvey Mühle	Salveymühle 3	Gartz (Oder)	2515	3613
+67	Stettiner Berg			2519	4322
+66	Mahlsteinmuseum Neu Kleinow			2570	119		mahlsteinmuseum.de
+67	Aussichtsturm			2560	4415
+66	Alte Dorfschmiede			2846	1784
+46				2922	2338
+66	Schlossmusem Penkun			2988	2327
+72	Bücherei			2973	2357
+78	Deltahaus	Am Bahnhof 4		3147	3753		delta-haus.org
+67	Kapellen-blick			3293	2461
+66	Oldtimer Museum Krackow			3430	2621	01525 7690883	oldtimer-krackow.de
+72	Buchhaltestelle			3723	3283
+40	Schwimmbad Klockow			3956	12		schwimmbad-klockow.de
+46				3953	13
+56	Reithalle			4003	88
+40	Freibad			4038	1151
+79	Freilichtbühne Brüssow	Prenzlauer Straße 19	Brüssow	4044	1166
+86	Kulturhaus Kino Brüssow			4006	1226
+66	Heimat- und Auswanderungsmuseum			3989	1265
+72	Stadtbibliothek			3982	1277		www.amt-bruessow.de/verzeichnis/objekt.php?mandat=23771
+79	Freilichtbühne Menkin			4152	1992
+46				4154	2160
+23	Dr. T. Wendt	Chausseestraße 103	Löcknitz	4542	2067
+24	Physiotherapie Nicole Wendlandt			4540	2082
+72	Bürgermeister Gemeinde Löcknitz	Marktstraße 4	Löcknitz	4533	2083
+72	Bibliothek Löcknitz	Marktstraße 4	Löcknitz	4533	2083
+24	Physiotherapie Kathleen Melech	Zum Wasserturm 14	Löcknitz	4546	2123
+23	Dipl.-med. Heidrun Körk	Zum Wasserturm 14	Löcknitz	4546	2124
+23	Dr. Artur Sobejko	Chausseestraße 29	Löcknitz	4533	2135
+24	Physiotherapeutische Praxis Jana Gühlke	Ernst-Thälmann-Straße 7a	Löcknitz	4540	2156
+26,0	Ergotherapie-Praxis Izabela Kappy-Guty	Chausseestraße 32	Löcknitz	4531	2162	039754 526010	ergotherapie-loecknitz.eu
+46				4468	2162
+39	Gerhart-Eisler-Sporthalle			4496	2163
+40	Badeanstalt Löcknitz			4468	2168
+30	Heilpraktikerin U. Michalsky			4540	2173
+79	Freilichtbühne Löcknitz			4484	2195
+39	SV „Einheit“ Löcknitz – Sektion Kanusport			4480	2195
+39	Randow-Halle	Friedrich-Engels-Straße 6b	Löcknitz	4506	2211
+33	Fitnessstudio Steffi Haack	August-Bebel-Straße 4	Löcknitz	4544	2231
+39	Judohalle			4525	2246
+78	Kulturgut Schloss Bröllin			4610	504		broellin.de
+78	Mehrzweckhalle			4912	2439
+66	Heimatstube Boock			4911	2446
+44				4985	9
+40	Lindenbad			4984	16
+46				4978	20
+46				4982	3093

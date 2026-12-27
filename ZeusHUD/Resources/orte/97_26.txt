@@ -1,0 +1,610 @@
+40	AquaQuell SPA		Fürstenzell	129	3029	08502 918 66 73	aquaquell-badpilzweg.de/spa
+23	Allgemeinpraxis Neuburg am Inn			105	4419	08507 701	http://www.allgemeinpraxisneuburg.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00
+24,26	Ergotherapie Innblick			109	4422
+1	Zahnarzt Dr. Maximilian Antel	Passauer Straße 9	Neuburg a.Inn	105	4432		www.zahnarzt-antel.de
+1	Jürgen Pietsch, Dr.med.dent.			79	4459
+67	Aussichtspunkt Söller			58	4513
+40	Freibad Amsham			152	723		www.egglham.de/freibad.html
+38	Deutscher Alpenverein - Sektion Passau - Ortsgruppe Rainding			169	1808		www.dav-rainding.de
+38,41	DJK-SV Dorfbach e.V.			240	2414
+74	Passauer Konzertverein e. V	Johannes-Schletterer-Weg 3	Fürstenzell	244	3087		www.passauer-konzertverein.de
+23	Dres. Stark/Lipp			222	3175
+1	Dr. med. dent. Josef Niederfeilner	Marktplatz 3	Fürstenzell	229	3177
+1	Dres. Geiger	Hofgasse 2	Fürstenzell	216	3177
+50,52	Pump Track by IOUramps			248	3191
+4	Kinderarztpraxis Seegerer	Marienplatz 12	Fürstenzell	212	3192
+40	Freibad Fürstenzell			242	3204			Jun–Sep Mo–So, Feiertag 10:00–20:00
+33	Heimos			223	3207
+60	Kellerschützen Fürstenzell			238	3212
+39	Doppelturnhalle			239	3240
+73	Musikschule	Schulstraße 21	Fürstenzell	207	3248		www.landkreis-passau.de/musikschule
+1	Zahnartzpraxis Barbara Endl	Passauer Straße 25	Fürstenzell	234	3249	08502 688	www.zahnarztpraxis-endl.de	Mo–Do 8:00–12:30, Mo, Di 13:00–17:00, Do 13:00–18:00
+45				211	3257
+38,48,41,46	FC Fürstenzell	Schulstraße 28	Fürstenzell	201	3268
+24	Physiotherapie Christian Zaglauer	Blumenthalstraße 1	Neuburg am Inn	201	3734		www.physio-zaglauer.de
+50				281	530
+38	Sportverein Rainding		Haarbach	324	1839		www.sv-rainding.de
+52				325	1840
+46				324	1849
+0		Schloßweg 3 a	Ortenburg	275	2391
+44				259	3194
+23	Alexander Topal Facharzt für Arbeitsmedizin			318	3202	08502 9186760	www.betriebsaerzte-bayern.de
+23	KfH-Nierenzentrum Fürstenzell	Gruberfeld 2	Fürstenzell	269	3273	08502 914890	www.kfh.de/nierenzentrum/fuerstenzell/startseite	Mo, Mi, Fr 8:00–15:00; Di, Do 8:00–13:00; Sa, So, Feiertag zu
+24,33	PhysioFit - Das Bewegungszentrum Ortenburg	Griesbacher Straße 51a	Ortenburg	389	2184	08542898455	www.physiofit-ortenburg.de	Mo–Do 8:00–19:00; Fr 8:00–18:00
+44				406	2222
+1	Baitinger	Untermarkt 16	Ortenburg	441	2250	08542 686	www.zahnarztpraxis-baitinger.de
+38	ASV Ortenburg	Sattlerberg	Ortenburg	433	2358
+84	Angelfreunde Fürstenzell			381	3065
+55	Panorama Golf			439	3425		www.panorama-golf.info
+38,55	Panorama Golf Passau GmbH & CO. KG		Fürstenzell	420	3481	08502 917160	www.panorama-golf.info	Mo–So 10:00–16:00
+40	Freibad Unteriglbach	Unteröd 10	Ortenburg	524	2102	08542 16425	www.gemeinde-ortenburg.de
+38,42	TC Unteriglbach e.V.	Aufeld 9	Ortenburg	517	2106
+54	Minigolfplatz			521	2113
+46				530	2113
+30				546	2207	08542 91610	http://www.gesundheitspraxis-pindel.de
+24	Krankengymnastik Gerhard Klinger	Vilshofener Straße 48	Ortenburg	516	2207
+33,75	Ballettstudio Luna Loferer			459	2224
+72	Gemeindebücherei			464	2234
+66	Schlossmuseum Ortenburg	Vorderschloss 1	Ortenburg	507	2304	085428987432	www.schloss-ortenburg.de/seite/66614/%C3%B6ffnungszeiten-preise.html
+64	Wildpark Ortenburg		Ortenburg	508	2330	08542 7171	http://wildpark-ortenburg.de	Apr–Nov 9:00–17:30
+36				496	4052
+75	Tanzschule Schwarz			545	4116		www.tanzschule-schwarz.de
+38,84	Bezirksfischereiverein Passau und Umgebung e.V.	Innstraße 130	Passau	528	4333
+57	Passauer Ruderverein von 1874 e.V.	Innstraße 123	Passau	496	4363		www.passauer-ruderverein.de
+57	Ruder- und Kanuanlage Universität Passau			486	4367
+36	Motorikpark Ingling			468	4375
+64	Tierpark Irgenöd			623	2513	085 42 71 30	http://www.tierpark-irgenoed.de	Apr–Nov 9:00–17:30
+44				581	4081
+40,37	Passauer Erlebnisbad (PEB)			588	4093
+46				578	4105
+45				577	4107
+44				581	4107
+59	EisArena Passau	Dr.-Ernst-Derra-Straße 6	Passau	573	4123
+17	Urologisches Zentrum Passau			556	4127		www.urologisches-zentrum-passau.de
+23	Onkologisches Zentrum Passau			557	4131		www.onkologisches-zentrum-passau.de
+75	Some Simple Steps			566	4145		www.tanzschule-passau.de
+33	Kieser Training	Dr.-Emil-Brichta-Straße 7	Passau	564	4147
+49	Boulderhalle Steinbock	Südtiroler Straße 2	Passau	587	4226		www.dersteinbock-passau.de	Mo–Fr 10:00–23:00; Sa, So, Feiertag 9:00–22:00
+39	Dreiflüssestadion			648	4231
+6	Dr. Silvia Chaber	Südtiroler Straße 1a	Passau	588	4235	0851 32322	www.passau-augenarzt.de
+24	Praxis Joachim Schweitzer	Neuburger Straße 108	Passau	624	4268		www.joachim-schweitzer.de
+70	youexit	Neuburger Straße 102F	Passau	645	4321	0851 21247090	www.youexit.de
+30,25	Osteopathie und Sporttherapie Passau - Mensch statt Krankheit	Innstraße 71	Passau	624	4439	0851 37939273	osteopathie-passau.com	Mo–Fr 8:00–18:00
+46				639	4471
+49				650	4475
+23	Dr. med. Hubert Baumann	Haidenburger Straße 23		692	806	085439199661		Mo–Di, Do 7:30–12:00, 16:00–18:00; Mi, Fr 7:30–12:00
+31	Blue-Ocean-Thaimassage	Haidenburger Straße 15	Aidenbach	693	815		www.blue-ocean-thaimassage.de
+27	Franz Lichtinger	Marktplatz 43	Aidenbach	679	866
+40	Hallenbad Aidenbach	Schulstraße 4		662	866			Mo–Fr 15:30–21:00, Sa, So, Feiertag 14:00–19:00
+87	Creative Impact e.V.			676	878		creativeimpact-npo.com
+56	HorseHill-Pony-Motion	Kühhügel 3	Ortenburg	722	2353		www.horsehill.de
+44				722	3900
+45	Streetballplatz			748	3923
+38	EC Passau Neustift	Neustift 3b	Passau	672	3935	08514904603	www.ec-passau-neustift.de
+20	RadioLog Neustift			736	3944			Mo–Fr 8:00–12:00, Mo 16:00–18:00, Do 14:00–18:00
+50	Skatepark Passau			749	4150
+33	Easy Fit Trainings KG			713	4197	0851 851 94 55	easyfit-passau.de/easy-fit-passau-west	Mo–Fr 7:00–23:00, Sa–So 8:00–21:00, Feiertag 8:00–21:00
+33	all inklusive Fitness			738	4253
+33	Bodyfit Fitness & Mehr			716	4286
+14	Zentrum für Endokrinologie und Stoffwechsel	Schießstattweg 60a	Passau	693	4321		www.endokrinologie.bayern/passau/endokrinologie-stoffwechsel
+23	Radio-Log			694	4327		www.radio-log.de
+23	Dr. med. Manfred Haendel			693	4328
+45				690	4335
+51				692	4339
+39	Dreifachturnhalle	Neuburger Straße 96d	Passau	664	4349
+87	Passauer Eisenbahnfreunde e.V.	Haitzinger Straße 12	Passau	726	4370		www.passauer-eisenbahn.de
+22	Klinikum Passau	Innstraße 76	Passau	650	4448
+22	Kinderklinik Dritter Orden			661	4461
+22	Bezirkskrankenhaus Passau	Wörthstraße 5	Passau	666	4471		www.bkh-passau.de
+22	Klinikum Passau - Hellge Klinik	Hochstraße 6	Passau	698	4476	0851 5300 91000	www.klinikum-passau.de/kliniken-institute/fachabteilungen/hellge-klinik
+46				651	4476
+45,46				654	4492
+78	Kulturtransport Passau e.V.	Innstraße 45a	Passau	663	4504		uni-passau.de/kulturtransport
+44				664	4504
+23	praxis passau	Leopoldstraße 9	Passau	717	4513		praxis-passau.de
+1,19	MKG - Chirurgie für Mund, Kiefer und Gesicht	Bahnhofstraße 24	Passau	745	4522	0851 71088	www.mkg-passau.de	Mo, Do 7:30–19:00, Di 7:00–18:00, Mi 7:30–12:30, 14:00–17:00, Fr 7:30–16:00
+33	John Reed	Bahnhofstraße 28	Passau	746	4524	0851 37930048	johnreed.fitness/clubs/passau	Mo–Fr 6:00–23:00; Sa, So 8:00–22:00
+0,10	Hausarzt- Internist Praxis	Firmianstraße 6	Passau	725	4528		http://www.hausarztzentrum-stadler.de
+86	Zentrum für ambulante Kultur und Kommunikation	Firmianstraße 10	Passau	719	4529		zakk-passau.org
+80	Film Theater Metropolis			715	4534	0851 9883550	www.cineplex.de/kino/tree/node1727/city41/	Derzeit geschlossen
+78	Kultursalon	Dr.-Hans-Kapfinger-Straße 30	Passau	718	4540		stwno.de/de/kultur/kultur-in-passau
+1	Zahnarztpraxis Priv.-Doz. Dr. Jonas Lorenz und Kollegen	Erhardstraße 4	Passau	728	4541		www.zahnarzt-passau.de	Mo–Do 8:00–13:00, 14:00–18:00, Fr 8:00–13:00
+1	Praxis Wendl/Puttkammer-Wendl	Dr.-Hans-Kapfinger-Straße 28	Passau	718	4546	085156993	www.dr-wendl.de
+1	Zahnarztpraxis Dr. Hartmann			729	4547		al-dente-plus.de
+0,10	Gemeinschaftspraxis Dr.Arpad Geller und Maja Despotoska			720	4547
+70	youexit	Dr.-Hans-Kapfinger-Straße 28	Passau	718	4549	0851 21247090	www.youexit.de/standorte/passau/
+7	HNO-Ärzte im Stadtturm			723	4564		www.hno-stadtturm.de
+17	Urologische Praxis Dr. Froschermaier	Nibelungenplatz 1	Passau	723	4564	0851 57333	uro-passau.de
+0	Hausarztpraxis Wolfgang Gradel			719	4569		www.praxis-gradel.de
+80	Cineplex			723	4571	0851 9883550	www.cineplex.de/passau/
+39	Oasis			725	4571	0851 988 31 13 0	http://oasis-passau.de	Mo–Fr 7:30–22:30; Sa–So 9:00–20:00
+24	Physiotherapie Maximilian Öller			729	4575
+23	Dr. Lischke, Dr. Thaller			740	4575
+14	Diabetes Praxis Dr. Reiter			713	4576		www.praxis-diabetes.com	Mo 8:00–14:00; Di, Do 8:00–12:30, 13:00–17:30; Mi 8:00–12:30, 13:00–15:00; Fr 8:00–12:00
+0	Dres. Hafner			713	4576		www.hausarzt-passau.com	Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 17:00–19:00; Do 8:00–12:00, 15:00–17:00
+1	Dr. Hüsken	Nibelungenplatz 4	Passau	720	4582	0851 36662	www.zahnarztpraxis-neuemitte.de	Mo–Fr 8:00–13:00; Mo–Mi 14:00–18:00
+3	Christian Raab			743	4585
+4	Dr. Georg Handwerker	Ludwigstraße 18	Passau	742	4586	0851 20426670
+6	Dr. Martina Demmler-Hackenberg;Dr. Christine Tacke	Ludwigstraße 18		742	4586	0851 33145	www.augenpraxis-passau.de	Mo, Mi–Fr 8:00–12:00, 14:30–16:30; Di 8:00–12:00, 15:00–17:00
+0	Dr. Andrea Wettstein			743	4587
+0	Kirmayer Dana-Alexandra			721	4591	0851 956640	www.allgemeinarzt-passau.de	Mo 8:00–15:00; Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Dr. Nothaft			744	4591
+31	Monthika Thai Massage	Heiliggeistgasse 1	Passau	738	4592
+72	Europa-Bücherei	Schießgrabengasse 2	Passau	727	4599			Di–Fr 10:00–18:00; Sa 10:00–13:00
+77	Volkshochschule Passau	Nikolastraße 18	Passau	719	4604		vhs-passau.de
+86	Zeughaus	Heiliggeistgasse 12	Passau	728	4604
+1	Zahnärztliche Gemeinschaftspraxis Dr. Klaus Ritzinger Dr. Tobias Suttner			742	4613
+31	soulmassage by Jess			742	4616
+66	RömerMuseum Kastell Boiotro - Passau			699	4621		http://www.stadtarchaeologie.de/museum/	1. März–15. Nov: Di–So 10:00–16:00
+75	Ballettschule Isabelle Logelin			733	4621	01520 4430999	www.isabellelogelin.com
+44				697	4631
+79	Stadttheater Passau	Gottfried-Schäffer-Straße 2-4	Passau	737	4650		www.landestheater-niederbayern.de/content/stadttheater-passau
+78	Redoute	Gottfried-Schäffer-Straße 2	Passau	737	4651	0851 9291936	http://www.redoute.de/saele.html
+1	Dr. Antje Ueding	Mariahilfstraße 2	Passau	714	4659	0851 4909 544	www.zahnaesthetik-passau.de
+1	Richard und Sabrina Kitzinger	Kirchenplatz 2	Passau	710	4660			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+31	Bie Bie Original Thai Massage	Große Messergasse 10	Passau	747	4661
+75	MC Salsa Die Salsa Tanzschule in Passau			736	4662	0175 6036146	http://www.mcsalsa.de
+81	Innwerk - offene Werkstatt	Mariahilfstraße 6	Passau	708	4663	015678796828	innwerk.org	Mo–Di, Do 17:00–19:00; Mi, Fr–So zu
+78	Scharfrichterhaus "Theater"	Milchgasse 2	Passau	748	4693	085135900	scharfrichterhaus.de/theater/
+34,33	Innside Yoga	Schustergasse 21	Passau	739	4701		http://innside-yoga.de
+35	Wing Chun Kung Fu	Michaeligasse 10	Passau	742	4702
+39	Kung Fu Akademie	Michaeligasse 10	Passau	743	4702	0170 8901911	http://chi-point.de	Mo 19:00–21:00; Do 19:00–21:00
+72	Staatliche Bibliothek Passau	Michaeligasse 11	Passau	743	4707			Mo–Do 7:30–16:30; Fr 7:30–13:30
+0	Gemeinschaftspraxis Dres. Haversath	Kapuzinerstraße 2a	Passau	707	4709	0851 36555	www.hausarzt-innstadt.de	Mo, Di, Do 7:00–18:00, Mi, Fr 7:00–13:00
+28	Psychotherapie Abel	Kapuzinerstraße 2a	Passau	707	4711	085175681335	http://www.daniel-abel.de
+39	Sporthalle Leopoldinum	Klosterwinkel 4	Passau	734	4715
+74	Musikförderverein Passau e. V.			687	4718
+66	Museum Moderner Kunst	Bräugasse 17	Passau	746	4728		www.mmk-passau.de	Di–So 10:00–18:00
+67	Stephankreuz			681	4749
+33	Batavia Fitness			702	4750		batavia-fitness.de
+67	Dreiflüsseeck			737	4768
+23	Klinik Jesuitenschlößl	Kapuzinerstraße 34	Passau	704	4773
+61	Café Alibi	Kapuzinerstraße 36a	Passau	708	4785	085131771	www.cafe-alibi.de	Di–Do 17:00–24:00, Fr 17:00–1:00, Sa 17:00–2:00, So 17:00–23:00
+68	Innstrand			719	4827
+72	Bücherei Neustift			813	1938			Mi 18:00–19:15; Mo 10:00–11:00
+44				800	3899
+44				773	3919
+39	SpVgg Hackelberg	Lüftlbergstraße 4	Passau	791	4326		www.spvgg-hacklberg.de
+42	TC Rot-Weiß Passau e.V.			794	4467
+45				800	4473
+46				799	4482
+44				798	4484
+34,33	cleo	Braitfischwinkel 8		753	4577
+31	Wellness-Thai-Massage	Bratfischwinkel 3	Passau	752	4579	0851 966 788 33	www.wellness-thai-massage.com	Nach Vereinbarung
+66	Mittelalterliches Foltermuseum			777	4583		foltermuseum-passau.de
+1	Rolf Linseisen; Tilo Schmiedl			752	4596
+0,28,30	Gemeinschaftspraxis Glasenapp	Steinweg 6a	Passau	751	4651	08519666444		Mo–Fr 8:00–12:00; Mo, Di 14:00–17:00; Do 12:00–16:00
+39	Doppelturnhalle Gisela-Schulen			788	4663
+67	Wetterpilz			778	4670
+67	Wassertörlschanze			778	4683
+66	Passauer Glasmuseum			751	4684		www.glasmuseum.de	Mo–So 9:00–17:00
+44				838	4693
+67	Aussichtsturm Georgsberg			784	4704
+66	Oberhausmuseum	Oberhaus 125	Passau	774	4708			3. März - 15. Nov: Mo–Fr 9:00–17:00; Sa–So 10:00–18:00; Feiertag 10:00–18:00; 25. Dez - 6. Jan: 10:00–16:00
+38,57	Kanu-Club TV Passau			819	4740	085141457	www.kanu-club-passau.de
+46				812	4747
+44				813	4749
+45				804	4752
+52				811	4753
+23	Dr. Wimplinger	Alte Straße 11	Passau	836	4799
+23	Püschel	Abteistraße 8	Passau	829	4813
+31	Praxisgemeinschaft für Krankengymnastik Massage Lymphdrainage			838	4813
+1	Zahnarztzentrum Passau - Dres. Bauer, Eichinger & Kollegen	Prinz-Eugen-Straße 2	Passau	844	4820	0851 93493054	praxen.zukunftzahn.de/passau/grubweg	Di–Fr 8:00–18:00; Mo 8:00–19:00; Sa, So, Feiertag zu
+69	Indoor Inhalatorium			844	4821
+1	Zahnspezialisten Passau	Prinz-Eugen-Straße 3	Passau	850	4835	0851 96688011	www.zahnspezialisten-passau.de	Mo, Di, Do 8:00–18:00; Mi, Fr 9:00–13:00; Sa, So, Feiertag zu
+44				848	4849
+56	Reiterhof	Abteistraße 26	Passau	833	4863	0851 41887	http://www.reiten-passau.de	8:00–21:00
+67	Donaublick			766	4918
+39	Stockcarbahn Aldersbach			874	526		scca.de/rennbahn/
+24	Seizew Physiotherapie	Dietmar-von-Ayst-Straße 4	Aldersbach	914	872	08543 4944	www.seizew-physiotherapie.de
+23	VR-Gesundheitszentrum	Bahnhofstraße 4	Aldersbach	905	897
+24	Physiotherapie Stark	Knorrstraße 9	Aldersbach	912	983	085439182090	www.physiotherapie-stark.info	Mo–Fr 8:00–13:00
+39	SV Schalding-Heining			881	3735
+65	Babalu Funpark Passau	Schaldinger Straße 1	Passau	866	3904	0851 98868760	babalu-passau.de	Mo–Fr 14:00–19:00; Sa–So 10:00–19:00
+68	Halser Ilzschleifen			900	4595
+30	Friedrich Ritzer Heilpraktiker / Homöopath			855	4785	0851 40484	homoeopathieforschung.de/praxis-ritzer
+45				859	4799
+0	Dr. med. Thomas Lehmann	Alte Straße 69	Passau	913	4826	0851 46567	www.doclehmann.de	Mo–Fr 8:00–11:30, Mo, Do 16:00–18:00; nach Vereinbarung; Sa, So, Feiertag zu
+10	Dr. med. Andreas Püschel	Alte Straße 69	Passau	912	4826	0851 41144	www.internist-passau.de	Mo–Fr 8:00–13:00, Mo, Di 14:00–16:00, Do 14:00–18:00; Fr 13:00–18:00 nach Vereinbarung; Sa, So, Feiertag zu
+28,30	Bernd Mehringer | sektoraler Heilpraktiker	Alte Straße 69	Passau	913	4827	0851 9886873	www.krankengymnastikpassau.de	Mo, Di, Do 7:00–19:00; Mi, Fr 7:00–15:00; Sa, So, Feiertag zu
+1	Klier und Schweller			874	4831
+0	Hausärztliche Praxis Dr. Manfred Kronawitter	Prinz-Eugen-Straße 3	Passau	850	4835	0851 493490	www.hausarzt-passau.de	Mo–Fr 8:00–12:00, Mo 16:00–18:00, Mi 13:00–16:00, Do 15:00–18:00; Sa, So, Feiertag zu
+60	FSG Passau	Schützenstraße 25	Passau	897	4969		www.fsg-passau.de	Mi–Mo 10:00–21:00
+42	Tennishalle	Schützenstraße 27	Passau	897	4983
+63	Modellflugplatz MFC Aldersbach			972	999		mfc.aldersbach.de
+72	Bücherei Aunkirchen			994	1387
+30	Auszeit Leben	Kutschenreutherstraße 9	Passau	958	3661		meditierenlernen.org
+26	Praxis für Ergotherapie Thomas Bauer	Kastenreuth 6	Passau	954	4798	0851 7569509
+33	NRQi Sport & Gesundheit	Alte Straße 101	Passau	959	4809	0851 4906666	www.nrqi.de	Mo–So, Feiertag 6:00–23:00
+26	Praxis für Ergotherapie Jose Bodensteiner	Alte Straße 99a	Passau	956	4810	0851 96684204	www.ergotherapie-passau.de
+56	Reiterhof Schönerting	Schönerting 4	Vilshofen an der Donau	1062	1155		www.reiterhof-schoenerting.de
+67	Piske-Turm			1072	1309
+72	Bücherei Sandbach	Sandbacher Straße 68	Vilshofen an der Donau	1061	2724
+38	DJK SC Sandbach			1085	2862
+40,68	Stausee Oberilzmühle			1083	4434
+68	Stauwehr Oberilzmühle			1085	4440
+23	Dr. Lenhart			1146	4793
+1	Dr. Thomas Horsch Zahnarzt	Georg-Knon-Straße 15	Salzweg	1135	4823	085143126	zahnarzt-salzweg.de	Nach Vereinbarung
+23	15 Ärztehaus Salzweg	Georg-Knon-Straße 15	Salzweg	1134	4823
+45				1239	1875
+39	Dreifachturnhalle Vilshofen	Asamstraße 30	Vilshofen an der Donau	1234	1887
+46				1229	1887
+23	Betriebsmedizin Dr. Stuchlik		Vilshofen an der Donau	1231	2103	08541 9689851	www.arbeitsmedizin-stuchlik.de
+72	Bücherei Windorf			1243	2219
+86	Bürger- und Kulturhaus	Marktplatz 32	Windorf	1243	2219
+46				1227	2291
+38,39	EV Weiss-Blau Windorf e.V	Passauer Straße 41		1215	2327
+23	Gemeinschaftspraxis Dr. Paulik	Pilgrimstraße 4		1243	3971	08509 1624		Mo, Mi–Fr 8:00–11:30; Mo–Di, Do 15:30–18:00
+60	Sportschützen Tiefenbach			1246	3980
+30	Naturheilpraxis am Weiherberg			1240	4038
+46	Beachplatz Tiefenbach			1227	4109
+1	Dr. Markus Oberneder	Passauer Straße 28	Salzweg	1164	4824	0851 45161	http://www.oberneder-fuchs.de	Mo 7:30–19:00; Di 7:30–20:00; Mi 7:30–19:00; Di 7:30–20:00; Fr 7:30–18:00
+40	Freibad Forsthart			1346	294
+87	Motorradclub Osterhofen			1272	583
+66	Afrikamuseum			1292	1751		www.schwarzafrikamuseum.de	Mo–So 13:30–17:00
+46				1257	1759
+59	Eishockeyplatz Vilshofen			1260	1760
+40	Freibad Vilshofen			1258	1764
+40	Hallenbad Vilshofen			1260	1771
+50				1283	1783
+45				1286	1785
+0	Allgemeinarztpraxis Dres. Vöckl			1255	1863	08541 8017	www.dr-voeckl.de
+1	Dr. Pellkofer	Furtgasse 25	Vilshofen an der Donau	1311	1871
+23	Cardiologie Praxis	Stadtplatz 26		1335	1873	08541 8437
+23	Gemeinschaftspraxis Bauer Stang Weinzierl Vesper	Stadtplatz 26		1335	1873	08541 7263
+1	Zahnarztpraxis am Mauttor	Donaugasse 14		1342	1874			Mo, Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–12:00, 12:30–16:00; Mi 8:00–12:00
+24	Physiotherapie Sonja Kersten	Stadtplatz 31		1337	1874	08541 967185
+35	East to West Martial Arts	Aidenbacher Straße 2	Vilshofen an der Donau	1295	1877	0160 8368998	http://www.e2w-maa.de
+66	Computeum	Donaugasse 8		1338	1881		computeum.org	So 14:00–17:00
+6	Augenarztpraxis Rothbächer	Stadtplatz 45		1333	1884	08541 7766	http://www.dr-rothbaecher.de	Mo 8:30–11:00, 14:00–17:30; Di 9:00–12:00, 15:00–19:00; Mi 8:30–11:00; Do 8:30–11:00, 14:30–18:00; Fr 8:30–12:00
+68	Donaustrand			1334	1912
+1	Manfred Brückner			1301	1914			Mo–Di, Do 8:00–12:00; Mi, Fr 8:00–13:00
+46				1281	1925
+45				1282	1930
+22	Krankenhaus Vilshofen	Krankenhausstraße 32	Vilshofen an der Donau	1277	1984	085412060
+0,10	Dr. Namdar Askari			1263	2194
+24	Diana Wimmer			1264	2194
+30	Heilpraktikerin Bauer			1263	2196
+30	Naturheilpraxis Weidinger			1257	2218
+38,57	Ruderclub Vilshofen 1913 e.V.	Am Flugplatz 5	Vilshofen an der Donau	1373	1882		www.ruderclub-vilshofen.de
+67	Aussichtsturm Ebersberg			1394	3012
+46				1405	3965
+44				1412	3968
+40	Freibad Haselbach	Sonnenstraße		1412	3970	08509644	www.gemeinde-tiefenbach.de/freizeit-und-sport/sportlich-unterwegs/freibad-haselbach
+39	Turnhalle			1354	4763
+30	Hans Kreipl			1532	4087	015788488710
+45				1533	4117
+24,26	Karin Anetzberger			1468	4118	08509 938893
+30,25	Naturheilpraxis Werner Dorfner			1479	4129		www.osteopathie-dorfner.de
+67	Klettergarten (Felswand)			1485	4362
+40	Freibad Pleinting			1608	1099
+46				1618	1101
+79	Alte Kirche Pleinting	Hauptstraße 34	Vilshofen an der Donau	1608	1230		alte-kirche-pleinting.de
+86	Bürgerhaus	Schulstraße 3	Windorf	1585	2486
+79	Alte Pfarrkirche St. Ulrich	Ostmarkstraße 4	Windorf	1576	2505
+39	SV Rathsmannsdorf			1638	2522
+38,60	Vereinsheim Sportschützen Ruderting von 1966 e.V.	Petzersberger Straße 3	Ruderting	1567	4152
+66	Modellbahnhaus Rocktäschl			1613	4341
+36				1605	4383
+40,68	Badeplatz Fischhaus			1611	4386
+29	Roswitha Leitner			1654	691	08549 971383
+31	Agnes Wellness Massage Studio	Girchinger Straße 27		1652	777		agnes-wellness5.webnode.page
+66	Museum Quintana	Osterhofener Straße 2	Künzing	1689	786		www.museum-quintana.de	Mo–Di zu; Mi–So 10:00–16:00
+39	SV Hofkirchen			1735	1212
+75	High-Knee - Urban Dance Artist, Hip Hop Activist & Social Worker		Windorf	1705	2240	0176 63834082
+41,44,46	SV Aicha vorm Wald			1712	2897		www.svaicha.de
+1	Herr Dr. Gotthard Seidl	Hofmarkstraße 18	Aicha vorm Wald	1718	2914	08544 7377		Mo 7:45–11:00, 15:00–18:00; Di 7:45–11:00; Mi 7:45–11:00, 15:00–17:00; Do 7:45–11:00, 15:00–18:00; Fr 7:45–11:30; Sa, So, Feiertag zu
+0	Dr. Kessler			1718	2934	08544 8041		Mo–Di 8:00–11:30, 15:00–17:00, Do 8:00–11:30, 15:00–18:00, Fr 8:00–11:30, 14:00–16:00
+39	Turnhalle			1687	4701
+50				1695	4732
+46				1706	4746
+33	Energy-Fitness			1711	4753
+23	Dr. H. Preinfalk	Kringeller Straße 5		1738	4759	085051206
+23	Praxisklinik Hutthurm	Goldener Steig 43	Hutthurm	1676	4868
+40	Freibad Hofkirchen			1798	1197
+46				1800	1203
+40	Badehans			1842	1936
+40	Freibad Garham			1842	1936
+30,0	Heilpraktikerin Barbara Westermeier		Aicha vorm Wald	1803	3096	08544 916414	www.heilpraktikerin-barbara-westermeier.de
+28	Bayar Systemische Beratung	Asamstraße 1	Osterhofen	1901	251		bayar-systemische-beratung.de
+24	Franz Neukunft			1881	257		physiotherapie-neukunft.de
+38	DJK Neßlbach	Schillerstraße 9	Winzer	1936	1157	08545 1233	www.djk-nesslbach.de
+45				1869	1954
+46				1860	3721
+23	Dr. Monika Blüml	Zum Burgenblick	Neukirchen vorm Wald	1873	3816
+1	Dr. Helena Eichler	Passauer Straße 2	Neukirchen vorm Wald	1871	3828
+38,60	Dettenbachschützen			1888	3865
+75	Tanzschule Bianca Steinecker-Heller	Am Stadtwald 51	Osterhofen	1960	62		http://www.tanzschule-osterhofen.de
+46				2031	75
+40	Freibad Osterhofen	Lahrstraße 20	Osterhofen	2035	81
+36				1950	119
+23	Fachklinik Osterhofen	Plattlinger Straße 29	Osterhofen	2046	127		www.fachklinik-osterhofen.de
+36				2010	145
+45				1998	163
+39	Markus-Stöger-Halle	Seewiesen 16	Osterhofen	1985	181
+40	Hallenbad Osterhofen	Seewiesen 2 1/2	Osterhofen	2008	185
+48	Zweifachturnhalle	Seewiesen 2	Osterhofen	2009	186
+0,10	Altstadtpraxis Hill	Stadtplatz 2	Osterhofen	2015	207	09932 2352	altstadtpraxis-hill.de	Mo 9:00–14:00; Mi, Fr 9:00–13:00; Di, Do 9:00–12:00, 16:00–18:00; Sa, So, Feiertag zu
+72	Stadtbücherei			2013	220
+60	Königlich priveligierte Feuerschützengesellschaft Osterhofen			1958	229
+40,68	Sattlinger Weiher			1993	1083		www.landkreis-deggendorf.de/tourismus-kultur/freizeit-aktiv/wasserwelt/badeseen/badeweiher-sattling/
+87	Motorradclub Iggensbach			1952	1931
+56,65	Pullman City			1963	2659		www.pullmancity.de
+56	Reithalle			2023	3904
+56	Reitsportzentrum Witzmannsberg	Hof 14	Witzmannsberg	2026	3905
+66	Ziegel- und Kalkmuseum Flintsbach			2141	1065		http://www.ziegel-kalkmuseum.de
+23	Praxis Dr. Schuberl			2122	2697
+72	Pfarrheim, Jugendheim und Pfarrbücherei			2133	2710
+10,0	Internistische Hausarztpraxis Stamm & Winkler	Wilhelm-Busch-Straße 7	Eging am See	2132	2753	08544 8911		Mo–Fr 7:00–12:00; Di 7:00–12:00, 13:00–19:00; Do 7:00–12:00, 13:00–18:00; Sa, So, Feiertag zu
+39	Vitalis			2122	2791
+38,41	1. FC Eging	Wilhelm-Busch-Straße 50		2098	2803		http://www.fc-eging.de
+30,0	Fachpraxis für Naturheilkunde	Lehenstraße 13	Fürstenstein	2054	3123	08544 974440	naturheilpraxis-paster.de
+67	Preminger Höhe			2130	3767
+23	Dr. Rödle	Passauer Straße 62	Winzer	2244	740
+23	Dr. Reitzner	Passauer Straße 62	Winzer	2243	743
+50				2180	840
+38	SV Winzer 1921 e.v.			2182	843
+45				2185	847
+38,60	Bergschützen Handlab		Iggensbach	2167	1473	09903 94049	bergschuetzen-handlab.de.tl
+46				2218	2715
+36				2167	2728		eging.de/index.php/touristik/freizeit-aktiv/bewegungsparcour.html
+40	Strandbad Eginger See			2219	2729
+40	Sonnen-Therme			2192	2760		eging.de/urlaub-freizeit/sonnen-therme	Mo–Di, Do–So, Feiertag 10:00–20:00; Mi 10:00–21:00
+46				2176	3323
+0	Arztpraxis Dr. Franz Lang und Franz Bauer			2213	3777
+33	Fitnessstudio			2218	3799
+86	Bürgerhaus Aicha	St.-Thomas-Straße 10		2339	175
+38,60	Schlossbergschützen Winzer e.V.	Sportplatzweg 2	Winzer	2250	724
+50				2306	3708
+23	Dr. med. Frank Vlatten			2304	3724
+45				2281	3757
+39	Turnhalle			2279	3767
+40	Hallenbad mit Sauna und Vereinsheim	Theodor-Heuss-Straße 7	Tittling	2279	3773			Di 17:00–20:00; Fr 15:00–20:00; Mai–Sep zu
+45				2274	3778
+1	Dr Imrich Rajec	Marktplatz 5	Tittling	2284	3805			Mo 8:00–17:00; Di, Do 8:00–19:00; Mi 8:00–12:00; Fr 8:00–14:00; Sa nach Vereinbarung
+2	Dr. Spitzauer & Dr. Kohler Kieferorthopädie	Passauer Straße 20	Tittling	2255	3813			Mo–Mi 8:00–13:00, 14:00–19:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00
+1	Praxis Dr. Neubauer&Kollegen			2256	3814		www.zahnarzt-tittling.de	Mo–Mi 8:00–13:00, 14:00–19:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00
+1	Dr. E. Kujat			2268	3814
+87	Brieftaubenverein Tittling			2262	3821
+87	Geflügelzuchtverein Tittling 1960 e.V.			2262	3821
+67	Blümersberg			2303	3829
+23	Dr. K. Dobos			2260	3840
+1	Dr. Beate Würfl			2260	3841
+24	Krankengymnastik Albert Luckner			2260	3842
+56	Reitschule Gerhard	Göttersberg 28	Tittling	2280	3887
+53	Kegelbahn			2327	4618
+66	Museumsdorf Bayerischer Wald	Am Dreiburgensee	Tittling	2400	3506	08504 8482	http://www.museumsdorf.com	Apr–Okt: 9:00–17:00
+36				2605	291
+40	Freibad Schöllnach			2562	1738
+72	Gemeindebücherei Schöllnach			2557	1749
+67	Aussichtsturm Ochsenstiegl			2555	3073
+56	Ferienhof Rauscher			2570	3555
+86	Jugendhaus	Schreinergasse 1		2661	217		www.niederalteich.de/einrichtungen-in-niederalteich/jugendhaus/
+66	Gerhard-Neumann-Flugzeugmuseum	Hengersberger Straße 5	Niederalteich	2665	258		www.f-104.de
+38	Spielvereinigung Niederalteich e.V.	Am Sportplatz 10		2696	274		www.spvgg-niederalteich.de
+87	KULTUR.BODEN Niederalteich	Mauritiushof 2	Niederalteich	2665	290		www.kulturboden-niederalteich.de
+38,60	Donauschützen Niederalteich	Bachstraße 27		2716	302
+38	Skiclub Niederalteich			2718	302		sites.google.com/site/skiclubniederalteich/home
+38,42	TC Niederalteich e. V.	Bachstraße 29		2725	311		tc-niederalteich.de
+45				2670	320
+44				2657	320
+38	E.C. Niederalteich e.V.	Bachstraße 31		2724	321
+38,42	TC Hengersberg			2736	436
+45,46				2732	437
+38,42	TC Hengesberg			2740	438
+0	MUDr. Richard Vrhel	Passauer Straße 6	Hengersberg	2736	502	099016116		Mo 8:00–12:00, 16:00–18:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00
+1	Zahnarztpraxis Dr. Zimmermann			2742	507	09901 7884	http://zahnarztpraxis-drzimmermann.de	Mo–Fr 7:45–12:00, Mo–Fr 13:30–18:00
+39	TSV Hengersberg E.V. Eisstock			2686	524
+64	Damwild Gehege			2683	2794
+1	Zahnarztpraxis Victoria Landstorfer	Kirchstraße 9	Thurmansbang	2651	3163	08504 2929
+67	Aussichtsturm			2748	3537
+44				2746	3545
+45				2744	3549
+46				2710	3586
+64	Wildgehege			2660	3603
+44				2767	476
+36				2768	478
+40	Wellenfreibad Hengersberg			2780	497
+38,60	Kgl. priv. fsg. Hengersberg	Am Ohewehr 15	Hengersberg	2768	501
+36				2791	503
+46				2790	506
+39	Turnhalle			2762	530
+1	Bayerwaldzahn MVZ	Kranzlweg 9	Perlesreut	2804	4356	08555 8505
+30	Naturheilpraxis Manuela Pinker			2781	4362
+23	Dr. Serbanescu	Oberer-Markt 8	Perlesreut	2815	4385	08555 8288
+40	Ilztalperle Inklusionsbad			2846	4427
+40	Ilztalperle			2849	4431
+23	Dr. Empl	Marktplatz 9	Perlesreut	2788	4434	08555 1330
+33	Gesundheitspark Perlesreut			2849	4434
+24,31	Massagepraxis			2785	4475
+60	SG 1802 Perlesreut			2766	4501
+39	MCC Röhrnbach-Reisersberg			2798	4911
+56	Reiterhof Habereder			2867	2184		www.reiterhof-habereder.de
+0	Dr. med. Stephanus Vollath	Sankt-Jakobus-Weg 2		2892	2594			Mo–Fr 8:00–11:30; Mo, Do 17:00–18:30
+56	Freizeitstall Kapellenhof			2877	4608	0171 4772113
+60	SG Neureut			2936	4897
+44				2975	132
+39	Waldsportanlage			2974	142
+30	Praxis für Naturheilkunde			3010	272	09901 6743	www.dr-m-andres.de
+86	Bürgerzentrum	Büchelsteiner Straße 1		3043	1539		grattersdorf.de
+87	Motorradfreunde Eberhardsreuth		Saldenburg	2980	3395
+56	Reiterhof Mühlbauer	Untere Hofmark 36		3071	1474	09904 846510	www.reiterhof-muehlbauer.de
+1		Untere Hofmark 16	Grattersdorf	3053	1505	09904 846388	www.zahnarzt-ganzheitlich-birgit-baer.de	Nach Vereinbarung
+67	Kleiner Büchelstein			3105	1642
+67	Büchelstein			3083	1755
+44				3106	4574
+73	Proberaum und für Instrumente der Blasmusikkapelle			3123	4698
+1	Dr. Armin Seidl			3130	4703		www.logodent-world.de
+0	Dr. med Hermer Uwe	Dorfstraße 19	Ringelai	3131	4710
+67	Aussichtsturm Brotjacklriegel			3172	2162
+38,60	Schloßschützen Eberhardsreuth			3157	3615
+60	Bogenschießen			3168	3670
+67	Langfurt			3339	2046
+36				3320	3268
+83	Gartenbauverein			3321	3423
+72	Bücherei			3430	668
+86	Bürgerstadl			3432	681
+0	Theresa Frank-Schengili	Jägerhölzlstraße 27	Lalling	3430	1338
+38,42	Tennisclub Lallinger Winkel e.V.	Waldstraße 1		3409	1380		tc-lalling.de
+36				3403	1400
+38,41	S.V. Lalling			3429	1405
+38,60	Winkler Schützen Lalling e.V.	Hauptstraße 8		3446	1410		www.winkler-schuetzen-lalling.de
+56	L&B Ranch			3383	1414
+31	Fußpflege - I. Steinbeisser			3428	1579
+0	Gemeinschaftspraxis-Hausarzt			3401	2302
+72	Bücherei			3398	2306
+56	Islandpferdehof Sonnenwald	Kniereit 41	Schöfweg	3371	2530	09908 469	www.isihof-sonnenwald.de
+49	Die Erlebnis Akademie (Hochseilgarten)			3448	3267		http://www.die-erlebnis-akademie.de
+1	Eisner	Weberstraße	Schönberg	3410	3272
+67	Kadernberg-Aussichtsturm			3448	3274
+40	EBS Erlebnisbad Schönberg			3430	3359
+72	Bücherei			3401	3362
+78	KuK Schönberg			3423	3363
+23	Fr. Dr. med.Kronschnabel			3393	3372
+1	Zahnarztpraxis			3392	3378
+39	Doppelturnhalle			3375	3381
+23	Dr. med. Wojczenko			3399	3387
+38	TSV Schönberg	Klebsteiner Weg 15	Schönberg	3423	3393
+1	Bayerwald Zahn	Luitpoldplatz 15	Schönberg	3400	3396
+23	Dr. med. Veit			3388	3407
+42	Tennisclub Schönberg e.V.			3391	3436
+56	Reithalle Schreinerhof			3396	3502
+40	Wasserwelt Schreinerhof			3389	3504
+67	Aussichtsstein am Frauenberg			3446	3806
+46				3431	4903
+38,41	Sportverein Schaufling S.V.			3522	587		www.sv-schaufling.com
+66	Fahrzeug- und Kunstmuseum Streicher			3467	1055
+1	Zahnarzt Dr. Andreas Polei	Hauptstraße 36b	Lalling	3461	1353	09904 344
+30		Hauptstraße 17		3454	1402	099286179906		Nach Vereinbarung
+72	Gemeindebücherei Lalling	Hauptstraße 12		3450	1410			So 9:00–11:00; Mi 16:00–18:00
+65	Streuobsterlebnispfad Panholling			3521	1456			Immer offen
+72	Pfarr- und Gemeindebücherei			3519	2759
+65	Bärenbob			3514	3933
+66	Schnupftabak- und Stadtmuseum			3545	3951	08552 962343	www.grafenau.de/tourismus-grafenau/de/urlaubsthemen/kulturelles/schnupftabak-und-stadtmuseum	Nach Vereinbarung
+66	Bauernmöbelmuseum	Parkweg 6	Grafenau	3533	3963	08552 962343	www.grafenau.de
+46				3529	3975
+40	Erlebnisfreibad Bärenwelle	Seesteig 5	Grafenau	3526	3980		www.grafenau.de/baereal
+79	Bärena	Rathausgasse 1	Grafenau	3545	3998
+36				3541	4006
+42	Tennishalle Grafenau	Sonnenstraße 2	Grafenau	3504	4011
+50				3540	4034
+67	Augenweide			3515	4045
+42,53,61	Sportpark Neudorf			3518	4346	08552 91815	www.sportpark-neudorf.de	Mo–So 14:30–23:00; Do zu
+41	Sportplatz			3541	4860
+41	Mehrfachturnhalle			3489	4916
+0	Hausarztpraxis Hohenau	Breittrümmerstraße 10	Hohenau	3493	4931
+22	ASKLEPIOS Klinik Schaufling	Hausstein 2	Schaufling	3629	675	09904 770	www.asklepios.com/schaufling
+67	Aussichtsturm			3588	1988
+56	Pummerhof	Pummerhof 1	Schönberg	3553	3163	08554 94 24 51
+77	Volkshochschule		Grafenau	3561	3846
+39	Star Fit			3574	3884
+8	Gemeinschaftspraxis Dres. Primbs-Albert			3586	3923
+0	MVZ Grafenau			3584	3931
+22	Krankenhaus Grafenau	Schwarzmaierstraße 21	Grafenau	3589	3931	08581 981 0
+6	Dr. med. Peter Swoboda			3584	3934
+10	Dr.med. Andreas Müller			3597	3937
+4	Dr. Stöhr - Kinderarzt			3591	3937
+23	Dr.med.Plach			3552	3950
+0	Gemeinschaftspraxis im Bayerwald Grafenau	Bahnhofstraße 22	Grafenau	3552	3950	08552 3662	praxis-bayerwald.de/unsere-praxen/grafenau/	Mo 8:00–12:00, 14:00–16:00; Di, Mi, Fr 8:00–12:00; Mo 8:00–12:00, 15:00–17:00
+1	Bayerwaldzahn			3591	3959		bayerwaldzahn-mvz.de/bayerwaldzahn-mvz-grafenau/
+22	Dr. Gerd Pöschl - Zahnheilkunde Grafenau	Stadtplatz 16	Grafenau	3565	3974	08552 4325	www.zahnheilkundegrafenau.de
+72	Stadtbücherei	Rathausgasse 1	Grafenau	3559	3982
+67	Bärta			3550	3995
+40	Hallenbad	Rachelweg	Grafenau	3621	4016		www.grafenau.de/tourismus-grafenau/de/aktivitaeten/badespass/hallenbad-im-schulzentrum/	Mo 16:00–21:00; Mi, Fr 14:00–21:00; Sa 14:00–19:00; Jun, Jul, Aug, Sep zu
+44				3628	4248
+44				3709	290
+38,60	Fröhliche Bergler Greising e.V.			3712	291		www.svgreising.de
+67	Geßinger Stein			3686	622
+67	Königstein			3680	699
+60	Birkenschützen Quetsch e.V.			3719	3488
+37	Bio- und Finnische Sauna, Dampfbad			3719	4154
+44				3716	4177
+55	Golfclub Deggendorf			3795	836		www.deggendorfer-golfclub.de
+66	Mineralien-Ausstellung			3838	3769
+55	Golfclub am Nationalpark Bayerischer Wald	Haslach 43	Grafenau	3764	4440	08558 974980	gcanp.de
+67	View to Baumwipfel-Ei			3802	4512
+87	Weiß / Blau Königstreu Bayerwald Rohrmünz e.V.			3938	281		www.koenigstreu.com
+38,60	Schützenheim Seiboldsried			3933	1078
+44				3939	1837
+52				3945	1918
+44				3868	2765
+44				3893	3036
+46				3900	3039
+64	Pferdepension Hirschlagerhof			3923	3495
+46				3887	4248
+66	Waldgeschichtliches Museum St. Oswald	Klosterallee 4	Sankt Oswald	3915	4277	08552 974889 0	www.nationalpark-bayerischer-wald.de/wgm/	Di–So, Feiertag 9:00–17:00; 23.–25. Dez zu
+40	Solebad			3900	4293
+45				3860	4784
+67	Baumwipfelpfad			3916	4842		www.baumwipfelpfade.de/bayerischer-wald/
+67	Aussichtsturm Baumwipfelpfad (Ei)			3909	4847
+78	Hans-Eisenmann-Haus			3903	4865
+67	Dreitannenriegel			3973	221
+39	MX Schule Bayern			4028	1570	09921 8147
+23	Gemeinschaftspraxis Kirchberg	Ferdinand-Neumaier-Straße 9	Kirchberg im Wald	3992	1822		gemeinschafts-praxis-kirchberg.de	Mo–Fr 8:00–12:00, Mo 17:00–19:00, Di–Do 16:00–18:00
+23	Praxis Bayerwald	Am Alten Sportplatz 3	Kirchberg im Wald	3983	1827	09927 441	praxis-bayerwald.de/unsere-praxen/kirchberg/
+33	Fitness Oase Kirchberg	Florianweg 3	Kirchberg im Wald	3978	1838
+87	Kaninchenzuchtverein Oberkreuzberg			3968	3422
+38,41,48	SpVgg Oberkreuzberg	Hohe-Tann-Straße 18		3971	3423		http://www.spvgg-oberkreuzberg.de
+67	Aussichtsturm Spiegelau-Oberkreuzberg			3952	3453			Okt–März: 8:00–16:30; Apr–Sep: 8:00–20:00
+28	Praxis im Wald	Schönauerstrasse 47	Neuschönau	3997	4497	085529748215	praxisimwald.de/meine-leistungen/
+64	Nationalparkzentrum Lusen Tier-Freigelände			4002	4808		www.ferienregion-nationalpark.de/themen/tier-freigelaende-neuschoenau.html	Immer offen
+38,44,41,42,51	Sportverein Bischofsmais e.V. 1950	Regener Straße 55	Bischofsmais	4095	1039	09920 903865	sv-bischofsmais.de
+38,41	Vereinsheim FC Trametsried			4127	2364
+23	Arztpraxis			4065	2710
+42	Tennisclub Spiegelau			4139	3464
+38,42	Tennisverein Spiegelau	Auf der List 26	Spiegelau	4142	3468
+46				4120	3553
+40	Naturbad Spiegelau			4120	3558
+67	Marien-Höhe			4054	3603
+0	Dres. Karl-Heinz und Frauke Haberer			4126	3616	08553 2713
+66	Schnapsmuseum Spiegelau	Dr.-Geiger-Straße 8	Spiegelau	4115	3661	08553979101	www.penninger.de	Nov–Dez: Mo–Sa 10:00–13:00; Mai–Okt Mo–So 10:00–17:00, Sa 10:00–13:00, So , Feiertag 13:00–16:00
+1	Dr. dent. Denk	Hammerberg 2	Sankt Oswald-Riedlhütte	4070	3840	08553 69 31
+23	Doktor med. Wendelin Trs			4063	3864
+67	Geißkopfturm			4238	374
+0	Praxis Dr. Hofmann	Hauptstraße 30	Bischofsmais	4185	813			Mo 8:00–12:00, 16:30–18:00; Di 8:00–12:00; Mi 8:00–12:00, 16:30–18:00; Do–Fr 8:00–12:00, Feiertag zu
+1	Bayerwaldzahn MVZ Bischofsmais			4184	816			Mo 8:00–12:00; Di–Fr 8:00–12:00, 13:00–17:00; Sa–So zu; Feiertag zu
+0	Pineda O. Silvia Allgemeinarztpraxis			4192	826	09920902050		Mo 8:00–12:00, 16:00–18:00; Di–Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00; Sa–So zu; Feiertag zu
+1	Dr. Fritz Schließl	Josef-Schuster-Steig 3	Spiegelau	4152	3611	08553 1234
+67	Aussichtsplattform 4x6 m			4163	4116
+45				4244	4667
+56	Pfefferhof	Großloitzenried 8	Rinchnach	4329	1659
+66	Skulpturenpark und Galerie für Heinz Theuerjahr	Lusenstraße 41	Neuschönau	4268	4698		theuerjahr.de
+66	Burgruine Weißenstein			4507	1417		regen.de/startseite/unserestadt/faszination-weissenstein/burgruine-weissenstein
+66	Museum Weißenstein zum fressenden Haus	Weißenstein 16	Regen	4505	1427
+23	Peter Reisinger	Johannesstraße 52	Rinchnach	4492	1968
+23	Gerhard Bernecker			4485	1969
+46				4487	2055
+59	Eissportzentrum Franz-Zwiebel-Halle	Poschetsrieder Straße 45	Regen	4631	1507
+39	BLSV Sportcamp			4665	1051		blsvsportcampregen.de
+46				4661	1134
+40	Freibad Regen	Badstraße 16	Zwiesel	4664	1148	09921 7800	www.regen.de/erlebnis-regen/sportlich-aktiv/freibad.html
+33	oooase Regen	Osserstraße 3	Regen	4747	1186		oooase.de	Mo–So 5:00–23:00
+45				4682	1189
+66	Niederbayerisches Landwirtschaftsmuseum	Schulgasse 2	Regen	4702	1253		nlm-regen.de	Mo–Fr 8:00–17:00; Sa, So 10:00–17:00
+1,0	Praxis Dr. Reichermeier & Dr. Hardt	Stadtplatz 9	Regen	4704	1263	099219595890	www.zahnaerzte-regen.de	Mo–Fr 7:30–18:00
+23	Derma Arberland			4706	1265
+77	VHS Arberland	Amtsgerichtstraße 6-8	Regen	4723	1277		www.vhs-arberland.de
+72	Stadtbücherei	Kirchplatz 20	Regen	4702	1281		www.stadtbuecherei-regen.de	Mi 10:00–16:00; Do–Fr 14:00–18:00; So 9:30–11:30
+38,35	Karate Geiger	Moizerlitzplatz 24	Regen	4689	1300		karate-geiger.de	Mo 16:00–20:00; Fr 15:00–19:00
+0	Dr. Waininger	Moizerlitzplatz 26	Regen	4691	1302		www.dr-waininger.de
+6	Dr. med. Werner Heid			4715	1321
+1	Maderer Zahnärzte	Auwiesenweg 15	Regen	4717	1325	09921 5959
+80	Kinocenter	Kinoweg 10	Regen	4695	1325		www.kino-regen.de
+0	Dr. med. Anna Maria Kirschteuer	Auwiesenweg 17	Regen	4722	1330	09921 1874	www.praxis-kirschteuer-regen.de	Mo–Mi 8:30–12:00; Do 8:30–12:00, 16:00–18:00; Fr 8:30–13:00
+31	Carina's Wellnessraum	V.D.K.-Straße 9	Regen	4750	1340		www.carinaswellnessraum.de
+23	MVZ Arberland			4717	1346
+0	Gemeinschaftspraxis Dr. Eckhardt & Bummer	Zwieseler Straße 51	Regen	4726	1389		www.dr-eckhardt-bummer.de
+57	squatty			4735	1398
+67	Seeblick			4748	3875
+75	MovingArt	Bürgerholzstraße 36	Regen	4782	1377
+38,41	SV March			4851	708
+41	SpVgg Schweinhuett			4891	1778		http://www.spvgg-schweinhuett.de
+79	Freilichtbühne			4918	1873
+84	Fischereiverein Frauenau			4907	2964
+66	Glasmuseum Frauenau			4884	2984			Di–So, Feiertag 9:00–17:00
+23	Dr. Maurer, Dr. Brunner			4921	3016
+78	Bild-Werk Frauenau e.V.			4858	3022	09926 180895	http://www.bild-werk-frauenau.de
+23	Dr. Pinker			4908	3029
+39	KSC Frauenau			4867	3039		www.ksc-frauenau.de
+46				4944	3064
+40	Freibad Frauenau			4940	3066	09926 1806960		Mai–Aug: 9:00–19:00; Feiertag 9:00–19:00

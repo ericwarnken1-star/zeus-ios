@@ -1,0 +1,460 @@
+40	Schwimmhalle Uesen	Alte Dorfstraße 1	Achim	22	492
+60	Schützenverein Uesen	Verdener Straße 1A	Achim	32	524
+51	Dirtpark Achim			42	613
+31	Massagepraxis Werner Kießling			11	620
+41	Sportplatz SV Baden	Poststraße 43	Achim	0	757
+46				4	945
+56	Reithof Moorhoff			33	1810
+56	Reitverein Alte Aller e.V.			41	1853		http://rv-alte-aller.de
+56	Reithalle			43	1854
+60	Schützenverein Bierden	In den Bergen 1	Achim	121	23
+38	BSV Achim			116	94	04202 4721	www.bsv-achim.de	Mo 9:00–11:00
+38	TSV Bierden			116	95	04202 2274	www.tsv-bierden.de	Mo 11:00–13:00, Do 18:00–19:00
+1	Dr. Möllenberg & Baessmann-Bischoff	Steinweg 46	Achim	128	103	04202 84411	www.praxis-moellenberg-baessmann-bischoff.de	Mo 8:00–12:00, 14:30–18:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00
+39	Sportplatz Grundschule Bierden	Steinweg	Achim	140	143
+6	Augenarztpraxis Manojlović & Osterholz	Bremer Straße 1	Achim	126	296	04202 80480	www.augenarztpraxis-achim.de	Mo–Do 8:30–12:00, 15:00–17:00; Fr 8:30–12:00
+16,28	Praxis für Kinder- und Jugendlichenpsychotherapie	Obernstraße 2	Achim	128	306	04202 988 5751		Mo–Fr 9:00–15:00; Feiertag, Sa, So zu
+0	Dr. Hans-Hinrich Jung	Obernstraße 5a	Achim	125	310	04202 500222
+1	Zahnarztpraxis Düweling & Kollegen	Zum Achimer Bahnhof 23	Achim	140	324	04202 82030	zahnaerzte-achim.de	Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–12:30
+8	Dr. Carsten Nolting	Zum Achimer Bahnhof 27	Achim	138	325	04202 4848		Mo–Fr 8:00–12:00; Mo, Di, Do 15:30–18:00; Feiertag zu
+73	Kreismusikschule	Zum Achimer Bahnhof 18	Achim	140	333	04231 15 363
+24	Nadine Kloster			124	335	042025219881	http://physiotherapie.nadine.kloster.com.de
+33	Easyfitness			142	342			Sa, So 9:00–20:00; Mo–Fr 6:00–23:00
+72	Stadtbibliothek			120	370	04202 9160533	open.achim.de	Mo zu; Di–Do 9:00–18:00; Fr–Sa 9:00–13:30
+45				127	383
+46				127	385
+78	Kulturhaus Alter Schützenhof	Bergstraße 2	Achim	113	387	04202 511883 0	kasch-achim.de	Mo–Sa 10:00–13:00, Di–Do 16:00–18:00
+0	Dr. Jochen Havliza			104	389
+80	KoKi	Bergstraße 2	Achim	114	390	04202 5118830	www.koki-achim.de
+52				84	397
+40	Achimer Hallenbad	Bergstraße 26	Achim	114	408		www.achimer-baeder.de
+21,7	Ärztehaus Achim Obernstraße	Obernstraße 86	Achim	88	419		www.xn--rztehaus-achim-4hb.de
+78	Aula			117	426
+5,3,6,17	Ärztehaus Achim Meislahnstraße	Meislahnstraße 2-4	Achim	86	428		www.xn--rztehaus-achim-4hb.de
+45				137	431
+45				128	440
+44				74	583
+38	TSV Uesen	Worpsweder Straße 200	Achim	68	596	04202 96900	www.tsv-uesen.de
+39	Sportzentrum Uesen	Worpsweder Straße 200	Achim	73	596
+42	TG Uesen	Herbert-Ludwig-Straße 7	Achim	141	711		tg-uesen.de
+43,33	Fitness-& Squash Center	Finienweg 17	Achim	115	781
+60	Schützenhaus Langwedeler Moor			55	1838
+38,60	Schützenverein Völkersen 1905 e.V.			57	2287
+38,63	MSV-Verden Aller e.V.	Wedehof	Kirchlinteln	128	3208
+22	Krankenhaus Achim	Bierdener Mühle 2	Achim	180	48	04202 998 0	www.aller-weser-klinik.de/klinik-achim/
+45				201	124
+39	Sportzentrum Bierden			198	129
+46				201	134
+10,0	Hausarztpraxis Bierden	Bierdener Kämpe 2	Achim	164	155	04202 83531
+1	Praxis für Zahnheilkunde			166	163	04202 910404	zahnarztpraxis-schlake.de	Mo–Di 8:00–17:30; Mi 8:00–14:30; Do 8:00–18:30; Fr 8:00–12:30
+84	Anglerverein Achim	Achimer Bruch 9	Achim	193	188	04202 61969	www.anglerverein-achim.de	Sep–Mai: Di 18:00–20:00; Jun–Aug: 1. Di im Monat 18:00–19:00
+44				191	255
+0	ZAM-Nord Zentrum für Arbeitsmedizin Nord	Gaswerkstraße 1d	Achim	165	301		www.zam-nord.de
+6	Augenarztpraxis Dres. Manojlovic-King/Osterholz	Königsworther Straße 1	Achim	166	313	04202 80480	augenarztpraxis-achim.de
+1	Zahnarztpraxis Dr. Dunker & Dr. Gronewold	Embser Landstraße 25	Achim	193	318	04202 63628	www.dunker-gronewold.de	Mo, Do 8:30–12:30, 14:00–19:00; Di 8:00–12:00, 14:30–19:00; Mi 8:00–12:30, 14:00–19:00; Fr 8:00–15:00; Feiertag zu
+33	Clever fit	Fritz-Lieken-Eck 2	Achim	169	324	04202 8886431		Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+40	Achimer Freibad	Am Freibad 8	Achim	216	336		www.achimer-baeder.de
+46				218	346
+39	TSV Achim 1860	Am Freibad 10	Achim	209	360	04202 3287	www.tsv-achim.de
+52				219	363
+40	Sportzentrum am Freibad	Am Freibad 10	Achim	217	387
+46				224	389
+38,60	Schützenverein Achim e.V. von 1857	Am Freibad 20	Achim	218	404
+0	Dr. med. Matthias Raby	Feldstraße 35a	Achim	160	424			Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+44				190	430
+45	Basketballanlage Magdeburger Viertel			189	439
+86	Bürgerzentrum Magdeburger Viertel	Magdeburger Straße 11	Achim	195	440			Mo–Fr 9:00–17:00
+67	Naturschutzgebiet Wolfsgrund			240	3195
+1	Dr. Edda Gräfin von Wedel			209	3936	04269 9221000	zahnarztpraxis-kirchwalsede.de
+0	Schwinge Volkhard			205	3936	04269 1232
+60	Schießstand Kirchwalsede			226	3957
+44				210	3966
+39	Mehrzweckhalle			214	3968
+55	Golf Club Achim			322	988		www.achimergolfclub.de
+41	Sportplatz Badenermoor	Roedenbeckstraße	Achim	302	1153
+38,60	Schützenverein Steinberg			252	1365		http://www.schuetzenverein-steinberg.de
+46				307	3559
+39	Sportplatz Westerwalsede			304	3572
+60	Schützenverein Embsen	Zum Moor	Achim	391	202
+41	Bergkicker Oyten	Zum Moor	Achim	385	222
+56	Hof Steller Berg			372	1056
+40,68	Badestelle Oyter See			464	11
+46				464	32
+44				462	39
+54	Minigolf Oyter See	Oyter See	Oyten	461	41
+45				527	150
+44				528	155
+53	bolingo	An der Autobahn 3	Oyten	539	332	04207 68860	www.bolingo.de	Mo–Do 15:00–22:00; Sa 13:00–24:00; So 12:00–20:00; Fr 15:00–24:00
+42	Tennishalle Eversen			463	3217
+60	Schützenverein Eversen			474	3244
+67	Wildtiere-Beobachtungsturm			507	4012
+5	hautwelten			584	67	04207 699805	hautwelten.de
+4	Timo Schumacher			585	67
+0	Hausärzteteam Beethovenstraße			583	72	04207 6433988	www.hausaerzteteam.net	Mo 9:00–12:00, 14:00–19:00; Di, Do 9:00–12:00, 16:00–18:00; Mi 9:00–13:00; nach Vereinbarung
+1	Zahnarztpraxis Dr. Safikhani			584	72	04207 9099600	www.dr-safikhani.com	Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Fr 8:00–12:00; Sa, So zu
+24	Physiotherapie Kirsten Elfers			592	88
+60	Schützenverein Oyten von 1906 e.V.	Jahnstraße 8	Oyten	570	121	04207 7750	http://www.schuetzenverein-oyten.de
+0	Hausarztpraxis Oyten			595	129	04207 2766	www.hausarztpraxis-oyten.de
+28	Praxis für Psychotherapie			594	129	04207 6022433
+27	Dialog			594	130	04207 6695956	http://www.dialog-oyten.de
+1	Stephanie Franke, Dr. med. dent. Valeska Kunst			589	134	04207 988668	www.zahnaerzte-oyten.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+1	Gangolf Gering	Hauptstraße	Oyten	596	161	04207 5567	http://www.zahnarzt-oyten.de	Mo 8:00–13:00, 14:00–19:00; Di 7:00–13:00, 15:00–18:00; Mi 13:00–20:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–16:00
+28	Sarah B. Rotermund			603	165			Nach Vereinbarung
+36				615	192
+45				614	193
+86	FreiRaum - Kinder- und Jugendfreizeithaus	Hauptstraße 63	Oyten	612	195	04207 914070
+52				610	207
+72	Gemeindebücherei Oyten			615	209	04207 914080	http://www.oyten.de/gemeindebuecherei/	Mo zu; Di–Do 10:00–18:00; Fr 10:00–13:30
+3	Praxis Dr. med. Marvin Döring			605	226	04207 3066		Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–14:00; Sa, So zu
+0	Praxis A. Grefe und Dr. med. N. Atangana			610	240	04207 91470	www.hausarzt-oyten.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; sowie nach Individueller Vereinbarung
+33	EasyFitness	Wehlacker 2-6	Oyten	596	273	04207 695134	http://sports-corner.de
+33	Enjoy Fitness			590	469	04207 803737	enjoy-fitness.de
+60	Schützenverein Posthausen e.V.	Posthausen 10	Ottersberg	592	1732	04297 244
+60	Schützenverein Ahausen			617	3114
+46				567	3126
+39	Sporthalle Ahausen			569	3131
+46				699	86
+50				715	104
+45				711	123
+44				714	365
+78	Blocks Huus e.V.	Feldstraße 4	Oyten	651	837
+86	Heimat- und Kulturhaus (HuK)			733	2474
+39	Turn- und Sportverein Hellwege			733	2482
+34	Yogahof Grafel	Grafel 2	Rotenburg (Wümme)	745	3866		www.yogahof-grafel.de
+38,42	TuS Bothel Tennis			693	4959
+86	Bürgerhaus			702	4967
+45				711	4967
+40	Freibad Bothel			718	4976			Zur Zeit geschlossen
+0	Hausarztpraxis Joachim Nikolaus Amthor			708	4999	042661616	www.praxis-bothel.de	Mo 8:00–12:00, 16:00–19:00; Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+42	Tennispark Sagehorn	Kirchweyher Straße 12	Oyten	793	41	04207 3041
+60	Schützenverein Sagehorn von 1906 e.V.	Schwarzer Weg 7	Oyten	832	106	04207 4411
+57	Kanuverleih Hellwege			753	2326	04264 399 992	www.kanuverleih-hellwege.de
+41,45,44,43,46,48	Sportplatz Unterstedt			752	3497
+60	Bogenschießanlage	Buschenstücken 14	Rotenburg (Wümme)	759	3499
+66	Ünnerstedter Spieker	Voßstraße 3	Rotenburg (Wümme)	788	3549
+16,28	Klinik für Kinder- und Jugendpsychiatrie und Psychotherapie	Verdener Straße 200	Rotenburg (Wümme)	900	3639		www.diako-online.de/Kinder-Jugendpsyc.6449.0.html
+42	TC Grün-Weiß Rotenburg v. 1919			931	4176
+30,25	Heilpraktiker Gemeinschaftspraxis Tempel	Krummer Acker 6	Hemsbünde	855	4526	04261 6401188	www.naturheilpraxis-tempel.de	Mo, Di, Do, Fr 9:00–12:30, 14:30–17:00; Feiertag zu
+39	Mehrzweckanlage Gemeinde Hemsbünde	Dorfstraße 28	Hemsbünde	896	4693
+39	TuS Hemsbünde			853	4747
+39	Verein für Deutsche Schäferhunde OG - Oyten			980	581	04202 953631	http://www.sv-og-oyten.de
+87	Bund Deutscher Pfadfinder_innen Niedersachsen	Verdener Straße 4	Ottersberg	963	1318		www.bdp-niedersachsen.org
+72	Medienzentrum	Verdener Straße		973	3762	04261 9833640
+33	Clever fit	Verdener Straße 75	Rotenburg	983	3797		www.clever-fit.com/fitness-studios/clever-fit-rotenburg-wuemme/	Mo–Fr 6:00–23:00; Sa–So 8:00–22:00
+23	Kassenärztliche Bereitschaftspraxis Rotenburg	Verdener Straße 5		1029	3960			Sa, So, Feiertag 9:00–13:00, 17:00–20:00
+45				970	4024
+1	Zahnärzte am Mühlenende			990	4029
+44				970	4036
+24	Gesundheitszentrum Fischerhude	Im Pool 1a	Ottersberg-Fischerhude	1137	508	04293 3277027	g-z-f.de
+39	Vereinsheim	Im Alten Dorf 2	Ottersberg	1122	543
+66	Otto-Modersohn-Museum	In der Bredenau 95	Ottersberg	1129	834		www.otto-modersohn-museum.de	Mo–So 10:00–18:00; 24., 25., 31. Dez zu
+38,57	Ottersberger Kanu-Club e.V.	Fährwisch 9	Ottersberg	1075	1355		www.ottersberger-kanu-club.de
+24,25	Osteopathie & Physiotherapie Thomas Kon	Lange Straße 15	Ottersberg	1116	1363	04205 59 15 771	osteo-kon.de
+40	Otterbad	Fährwisch 7	Ottersberg	1080	1365	04205 7000	www.otterbad.de
+36				1089	1365
+45				1052	1378
+46				1080	1383
+46				1053	1404
+0	Praxis für anthroposophische und hausärztliche Medizin	Am Damm 8	Ottersberg	1129	1416		www.hofinga-menke.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+30,16	W.I.R. Praxisschule	Am Damm 8	Ottersberg	1129	1420	04205 779167	www.karin-inama.de/bildung/index.php
+36				1101	1436
+1	Dres. Thea und Henning Warnecke			1090	1443	04205 1995	www.ottersberg-zahnarzt.de	Mo–Fr 8:00–13:00, Mo–Mi 14:00–17:30, Do 14:00–19:00
+31	Thaimassage			1087	1470
+24	Physiotherapie Michaela Böttger-Nissen	Große Straße 85	Ottersberg	1072	1582
+72	Bibliothek der HKS Ottersberg			1066	1621		www.hks-ottersberg.de/hochschule/bibliothek
+46				1133	2208
+40	Freibad Sottrum			1136	2213
+39	C-Anlage			1128	2215
+39	Haus in der Worth			1138	3136
+39	Sportanlagen in der Ahe			1088	3819
+87	Igelpflege Rotenburg/Wümme e.V.	Bremer Straße 11	Rotenburg (Wümme)	1145	3890	042 61 84 64 64	www.xn--igelpflege-rotenburg-wmme-0wc.org
+45				1051	3915
+50				1133	3966
+23	Ärztehaus			1088	3969
+45				1134	3970
+21	Dialysezentrum Rotenburg	Burgstraße 5	Rotenburg (Wümme)	1080	3972		www.dialyse-rotenburg.de	Mo, Mi, Fr 6:30–19:00; Di, Do, Sa 6:30–13:00
+67	Rathausturm			1091	3993
+38,57	Kanuwanderer Rotenburg	Nödenstraße 15a	Rotenburg (Wümme)	1141	3998		http://kanuwanderer-rotenburg.de
+40	Erlebnisbad Ronolulu			1127	4003	04261 67570	www.ronolulu.de	Mo–Fr 6:00–20:00; Sa, So, Feiertag 8:00–20:00
+86	Simbav	Am Pferdemarkt 3	Rotenburg (Wümme)	1080	4003
+66	Rudolf Schäfer Haus	Große Straße 15	Rotenburg (Wümme)	1098	4007		www.rudolf-schaefer-verein.de
+31	Sunisa Wellness Thaimassage	Am Wasser 9	Rotenburg (Wümme)	1090	4020	042613055225
+0	Praxis Lehmann			1107	4021			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+23	Praxis Dreger			1105	4048
+66	Cohn-Scheune			1095	4053			Mi, So 14:30–17:00
+77	Volkshochschule			1086	4055			Mo–Mi, Fr 8:30–12:00; Do 8:30–18:00
+72	Stadtbibliothek Rotenburg/Wümme	Am Kirchhof 10	Rotenburg (Wümme)	1084	4055		www.rotenburg-wuemme.de/city_info/webaccessibility/index.cfm?region_id=165&&item_id=860938	Mo 15:00–18:00; Di, Mi 9:00–12:00, 15:00–18:00; Do 9:00–18:00; Fr zu; Sa 9:00–12:00
+1	M. Jacobs & Partner			1107	4068
+23	Gemeinschaftspraxis Qualmann, Seidel, Pilz			1106	4068
+20	MVZ Klinik Dr. Hanken Rotenburg	Bergstraße 12	Rotenburg (Wümme)	1099	4074	04261 414240	www.hancken.de/klinik/mvz-dr-hancken-rotenburg/	Mo–Fr 6:00–19:00
+75	Ballettschule Güttel			1107	4079
+86	Jugendzentrum	Bergstraße 20	Rotenburg (Wümme)	1101	4084	04261 2276	www.jz-row.de	Mo–Fr 15:00–21:00
+31	Udom traditionelle Thaimassage	Am Sande 9	Rotenburg (Wümme)	1103	4098
+23	Praxisgemeinschaft Große Gartenstraße			1117	4109
+22	Agaplesion Diakonieklinikum Rotenburg	Elise-Averdieck-Straße 17		1052	4135		www.diako-online.de
+45				1143	4167
+39	Adolf-Rinck-Sporthalle			1105	4168
+80	Stadtkino			1103	4172		www.kir-row.de/info/sparten/stadt-landkino	Do 20:00–23:00
+38,60	Schützenverein Fischerhude und Umgebung e.V.			1175	319
+39	Vereinsturnhalle			1188	564
+66	Archiv Fischerhude			1155	569			Mo 16:00–18:00
+66	Heimathaus Irmintraut	Kirchstraße 2	Ottersberg	1160	580			Fr–Mo 11:00–13:00, 15:00–17:00
+86	forum fischerhude	In der Bredenau 1a	Fischerhude	1169	594		www.forum-fischerhude.de
+60	Schießsportanlage Quelkhorn	An den Fuhren 4	Ottersberg	1250	744
+23	Kuper, Hornemann und Tietjen			1153	1423	04205 316711	www.gempraxis.de	Mi 8:00–12:00; Mo, Di, Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00, 15:00–17:00
+60	Ottersberger Schützenkorps von 1856 e.V.	Kreuzbuchen	Ottersberg	1248	1498	04205 1296	www.ottersberger-schuetzenkorps.de
+66	Heimathaus			1175	2300		heimatverein-sottrum.de
+23	Dr. med Manfred Buckmann			1156	2331
+1	Zahnarztpraxis Dr. Angela Pößnecker	Große Straße 40	Sottrum	1159	2340	04264 660	www.dr-poessnecker.de
+33	Highlight aktiv und gesund Rotenburg	Rudolf-Diesel-Straße 8	Rotenburg (Wümme)	1175	3845		www.highlight-rotenburg.de	Mo–Fr 8:00–23:00; Sa–So 10:00–19:00
+60	Jagd und Wurftaubenclub Rotenburg e.V.			1164	4456
+38	VFR Seebergen-Rautendorf	Am Sportplatz 26d		1291	18		http://www.vfr-seebergen.de
+39	Sportplatz Seebergen			1292	26
+56	Reiterhof Grimm			1271	250
+0	Hausarztpraxis Dr. E. Atangana	Losberg 29	Quelkhorn	1332	748	04293 3109960	www.praxisamlosberg.de	Mo 8:00–14:00; Di, Do 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–13:00
+39	TuS Reeßum			1321	2068
+38,63	Verein für Luftsport e.V. Rotenburg (Wümme)	Zevener Straße 1	Rotenburg (Wümme)	1263	3657		www.vfl-rotenburg.de
+60	Schützenverein Wohlsdorf	Up'n Brink 18	Scheeßel	1314	4595
+56	Sührens Hof Pensionsstall und Hannoveraner Zuchtbetrieb	Hohe Eichen 2	Scheeßel	1284	4599
+86	Landjugend Wohlsdorf			1277	4633
+60	Schützenhalle Bartelsdorf	Vor der Brake 10	Scheeßel	1269	4888
+39	Bartelsdorfer Sportverein	Vor der Brake 10	Scheeßel	1270	4891
+44				1351	368
+56	Reitstallhof Henke			1357	833
+46				1396	3110
+60	Schützenverein Bötersen			1351	3142
+56	Voltigierschule-Bötersen			1365	3164
+38	Vereinshaus TSV Dannenberg	Dannenberger Straße 20	Grasberg	1512	3		www.tsv-dannenberg.de	Mo–So 9:00–22:00
+39	Turnhalle TSV Dannenberg			1504	3
+39	Turnhalle			1593	2053
+55	Golfclub Wümme			1620	3857		www.golfclub-wuemme.de
+39	Sporthaus "SV Jeersdorf"	Luhner Weg 30	Scheeßel	1647	4510
+31	Nongnut Thai Massage	Bremer Straße 10	Scheeßel	1640	4766
+38,60	Schützenverein Huxfeld von 1876 e.V.			1684	227		www.sv-huxfeld.de
+39	Wümmering			1697	2889
+39	Sportplatz Westerholz			1716	4042
+39	Sportplatz Westerholz			1670	4121
+39	Sportplatz Jeersdorf			1657	4505
+30	Naturheilpraxis Anke Kraas	Schäperstieg 15	Scheeßel	1680	4624
+32	Margret Seddig Hebammenpraxis	Eichenallee 14	Scheeßel	1703	4662
+66	Heimatmuseum	Zevener Straße 18	Scheeßel	1719	4774			Mai–Sep: Sa–So 11:00–17:00
+66	Meyerhof	Am Meyerhof 1	Scheeßel	1696	4777			Mai–Okt: Sa–So 11:00–17:00
+1	Zahnärzte am Marktplatz	Marktstraße 5	Scheeßel	1688	4797			Mo–Do 7:00–21:00; Fr 7:00–18:00
+31	Petra Dormann Massagen	Mühlenstraße 8	Scheeßel	1681	4800
+0	Dr Jan Gerlach Allgemeinarzt	Am Meyerhof 7	Scheeßel	1685	4800	042639859780	hausarzt-scheessel.de
+6	Dr. Joachim Haritz Augenarzt	Am Meyerhof 7	Scheeßel	1685	4801
+23	Dr. Rainer Krause Chirugie	Am Meyerhof 7	Scheeßel	1684	4803
+0	Hausarztpraxis Schulstraße	Schulstraße 10	Scheeßel	1716	4804	04263 93200	hapsch.de
+26	Ergotherapie Wallentowitz und Vogel	Zevener Straße 5B	Scheeßel	1687	4808
+1	Plöthner Zahnheilkunde	Bahnhofstraße 6	Scheeßel	1677	4825
+3	Dr. Rainer Schwarzkopf Gynäkologie	Bahnhofstraße 6	Scheeßel	1678	4826
+30	Karl-Ludwig Pietrucha Heilpraktiker	Bahnhofstraße 5	Scheeßel	1682	4831
+24	Physio Point Scheeßel	Bahnhofstraße 5	Scheeßel	1681	4831
+24	Physio Handwerk	Veerser Weg 11	Scheeßel	1655	4836
+1	Wümme Dental	Bahnhofstraße 9a	Scheeßel	1682	4836
+23	Dr. Dammast und Streit	Miesners Hof 1	Scheeßel	1685	4847
+31	Head Spa	Große Straße 6	Scheeßel	1690	4848
+1	Dr. Dreyer und Dr. Nerger Zahnärzte	Poststraße 1	Scheeßel	1673	4849
+30	Rainer Baumbach Heilpraktiker	Poststraße 1	Scheeßel	1672	4849
+0	Hausarztzentrum Scheeßel	Harburger Straße 2	Scheeßel	1690	4863
+24	Physio Point Scheeßel	Vahlder Weg 2	Scheeßel	1687	4864
+23	Dr. Marlene Heuer-Pattschull	Bahnhofstraße 34B	Scheeßel	1669	4881
+46				1818	2017
+40	Freibad Scheeßel			1807	4842
+39	Stadion Waidmannsruh			1820	4847
+79	Theatersaal Eichenschule			1772	4853
+39	Sporthalle Scheeßel			1754	4864
+39	Sporthalle Eichenschule			1750	4865
+33	Freedom Fitness	Helvesieker Weg 70	Scheeßel	1829	4880	04263 3023400	www.freedom-fitness.de	Mo–Fr 9:00–22:00; Sa–So 10:00–19:00
+23	Lerntherapie Jonna Schorn	Vor der Eulenkammer 6a	Scheeßel	1805	4927
+24	Physio Praxis Grüner	Hirschberger Straße 22	Scheeßel	1766	4929
+0	Landarztpraxis Wilstedt	Löhbergstraße 1	Wilstedt	1949	937	04283 5500		Mo, Di, Do 8:00–12:00, 14:30–17:00; Mi 8:00–12:00; Fr 8:00–14:00; Sa, So zu
+38,60	Wilstedter Schützenverein von 1880 e.V.			1892	1006
+39	MTV Wilstedt			1906	1028
+46				1895	1033
+40	Heidebad			1882	1051
+23	Dr. Agnes Naber			1936	1056
+38,42	Tennisclub Wilstedt			1892	1066
+31	Britta Gehse Fusspflege	Hinterm Dorf 5b	Scheeßel	1888	4489
+60	Schützenhalle Westeresch	Dorfstraße 22	Scheeßel	1902	4519
+60	Schützenverein Winkeldorf			2018	1981
+43,44,33	Turnhalle des TuS Nartum von 1921	Am Brink 4	Gyhum	2036	2445		www.tus-nartum.de
+41,42	TuS Nartum von 1921			2043	2451		www.tus-nartum.de
+39	Sporthalle Hesedorf			2025	3438
+66	Heimathausgelände Hesedorf			2032	3445		http://www.heimatverein-hesedorf.de/index.php?option=com_content&view=article&id=84&Itemid=94
+60	Schießstand des Schützenverein Abbendorf Hetzwege			1957	3936
+42	Sportverein Grün-Weiß Helvesiek	Schulstraße 2	Helvesiek	2122	4922
+60	Schützenverein Helvesiek	Große Straße 2	Helvesiek	2138	4924
+24,25	Physio Proaktiv Häfner Gesundheitszentrum	Bremer Landstraße 3a	Tarmstedt	2219	762	04283 6082899	www.physio-proaktiv-haefner.de
+0	Praxis Dr. Steiner	Cloppenburger Straße 2	Tarmstedt	2235	811
+0	Praxis am Wendohweg	Wendohweg 40A	Tarmstedt	2214	821			Mo–Fr 8:00–12:00, Mo–Di 16:30–18:00, Do 17:00–19:00
+1	Dres. Ronald Schulz & Antje Coldeway-Schulz			2214	867
+38	TuS Tarmstedt Vereinheim			2218	993
+39	TuS Tarmstedt			2218	1020
+32	Hebamme Heike Röhrs	Große Straße 12	Bülstedt	2207	2050	04288 928533
+67	Utkiek Stellingsmoor			2218	2419
+60	Schützenverein Gyhum und Umgebung e.V.			2155	2959
+72	Schul- und Samtgemeindebücherei Tarmstedt	Kleine Trift 13		2310	847	04283 1773	www.kgs-tarmstedt.de/buecherei-start	Mo–Di 14:00–17:00; Do 14:00–19:00; Fr 10:00–12:00
+45				2323	857
+46				2328	857
+42	Tennis-Center Tarmstedt	Kleine Trift	Tarmstedt	2323	865
+33	physio und fitness Tarmstedt	Ostentor 7	Tarmstedt	2269	865	04283 68095	www.physioundfitness.com
+62	Frontline Paintball			2280	1268		frontline-paintball.de	Mo–Fr 8:00–19:00, Sa–So 10:00–19:00
+56	Partnerpferde - Reittherapie & Ponyspaß	Gyhumer Straße 7	Gyhum	2327	2897		www.partnerpferde.de	Mo–Fr 8:00–18:00
+38,60	Schützenverein Elsdorf und Umgegend			2406	3578
+38,63	Vereinsheim Segelfluggruppe Bremen e.V.	Westertimker Weg 1	Hepstedt	2538	1134		www.sfg-bremen.de
+46				2500	1443
+60	BSC Heps			2575	555		www.bsc-heps.de
+60	Schützenverein Brüttendorf e.V.	Rotenburger Straße 13		2604	2807		www.xn--sv-brttendorf-0ob.de
+46				2679	1035
+40	Ummelbad			2679	1040	04283 8869	http://www.ummelbad.de
+65	Kliemannsland			2736	3948		www.kliemannsland.de	Sa, So 11:00–17:00
+38,41	FC Rüspel/Weertzen - Tus Rüspel			2724	3961
+60	Schützenverein Rüspel, Volkensen und Umgebung	Eichenstraße 14	Elsdorf	2734	3964
+46				2738	3967
+55	Golfclub Königshof Sittensen e.V.	Alpershausener Weg 60	Sittensen	2728	4831	04282 3266	www.golfclub-sittensen.de
+23	Schmidt-Pohlmann Pysiotherapie	Alpershausener Weg 23	Sittensen	2722	4932
+39	Fußballplatz Oldendorf			2815	2465
+45				2839	2786
+46				2806	2884
+39	Katana			2767	2926
+51				2829	3112
+79	Waldbühne Sittensen			2754	4925
+39	Waldbad Königshof			2773	4962
+67	Wetterpilz			2914	2089
+56	Oak Stables	Ovelgönner Str. 1a	Zeven	2920	2234	01714440248	http://oak-stables.de	Mo–So 7:00–18:00
+36				2889	2314
+66	Feuerwehrmuseum Zeven	Meyerhöfen 7	Zeven	2946	2712		www.feuerwehrmuseum-zeven.de/index.html
+1	Aida Engelhardt			2947	2783	04281 2442	www.praxisengelhardt.de
+33	Clever fit			2936	2783		www.clever-fit.com/de/fitnessstudio/zeven/
+33	EMS-Lounge			2922	2784		www.ems-lounge.de/de/standorte/zeven
+80	Central-Theater Zeven			2948	2807
+66	Königin-Christinen-Haus	Lindenstraße 11	Zeven	2947	2810			Do, So 14:30–17:30
+24	Praxis für Physiotherapie Rakowitz			2928	2820
+60	Schützenverin Rhadereistedt e.V.	Bahnhofstraße 28		3044	1344
+39	Sportanlage Kanalstraße	Kanalstraße 45	Zeven	2992	2623
+44				3020	2643
+40	AquaFit	Goethestraße 3	Zeven	2961	2678
+1	Maria Kantorek			2977	2741			Mo–Fr 7:30–12:00, Mo, Do 14:00–17:00, Di 14:00–18:00
+38,43,61,41,47,35	TuS Zeven Geschäftsstelle	Auf dem Berge 8	Zeven	2964	2765	04281 1881	http://tuszeven.de	Di 9:00–11:00; Do 15:00–18:00
+46		Auf dem Berge 8	Zeven	2967	2773
+72	Bibliothek Zeven	Am Markt 4	Zeven	2956	2797
+66	Klostermuseum Zeven			2970	2807			Do, So 14:30–17:30
+77	Volkshochschule	Am Klostergang 4	Zeven	2971	2821		www.vhs-zeven.de
+22	OsteMed MVZ Zeven			3029	2839	04281 711 0	www.ostemed-mvz-zeven.de
+36				2957	2844
+60	Schützenverein Zeven von 1848 e.V.	Mückenburg 30A	Zeven	3029	2883
+40	Naturbad Zeven	Sonnenkamp 15	Zeven	3048	2962		www.naturbad-zeven.de
+46				3051	2955
+40	Freibad Heeslingen	Bremer Straße 2	Heeslingen	3130	3306
+48	Kay Schnackenbergs Energie	Bremer Straße 1	Heeslingen	3131	3330	04281 9593113	http://www.kay-schnackenbergs-energie.de
+22	Maßregelvollzugszentrum Niedersachsen - Brauel	Bremervörder Straße 1	Zeven	3241	2624	04281 949 0	www.mrvzn-brauel.niedersachsen.de
+24	Physiotherapie Kay Schnackenberg			3179	3372
+0	Hausarztzentrum Heeslingen Dr. Knigge			3184	3374			Mo–Do 8:00–12:00, Mo 15:30–18:30, Do 15:30–17:30, Fr 8:00–11:00
+30,12	Praxis für Shiatsu-Behandlungen Inh. Tanja Pieplow			3161	3387	042819579674		Mo–Fr 7:00–7:30, Mo–Do 19:00–19:30
+39	TSV Rhade			3304	1120
+56	Reitanlage			3264	1200
+66	Einraumschule Karlshöfen	Hanstedter Weg 1	Gnarrenburg	3515	252
+34,33	Hafen Urvertrauen	Falkenbergstraße 1	Gnarrenburg	3492	619	0162 3252720	www.hafen-urvertrauen.de
+50				3494	2273
+67	Moorturm Huvenhoopsmoor			3647	891
+56	Reitverein Selsingen e.V.		Selsingen	3724	2073		www.reitverein-selsingen-ev.de/startseite.html
+24	Physiotherapie Grafelmann	Dahldorfer Straße 2a	Gnarrenburg	3820	15	047639379437	www.physio-gnarrenburg.de
+33	EasyFitness			3850	19
+66	Glasmuseum Gnarrenburg	Bahnhofstraße 15	Gnarrenburg	3812	80		glasmuseum-gnarrenburg.de	So 14:00–18:00
+50				3756	2152
+56	Reit- und Fahrverein Bokel und Umgebung e.V.	Mühlendamm 21	Bokel	3764	4456		www.reitverein-bokel.de
+24	MyPhysioFit Gnarrenburg	Hindenburgstraße 80	Gnarrenburg	3851	24	047639376969	www.myphysiofit-gnarrenburg.de
+40	Waldbad Gnarrenburg			3932	80		www.gnarrenburg.de/rathaus-buergerservice/einrichtungen/waldbad/
+42	TC Auetal Ahlerstedt e.V.	Büntweg 7		4008	4458
+40	Schwimmhalle			4000	4469
+38,60	Schützenverein Ahlerstedt			4033	4515		schuetzenverein-ahlerstedt.de
+79	Mehrzweckhalle Ahrensmoor			3957	4888
+39	Sportplatz Ahrensmoor			3952	4901
+38	Vereinsheim GSV Brillit			4136	18
+56	Reitverein Sandbostel			4072	1386		www.reitverein-sandbostel.de
+52				4069	4502
+60	Schützenverein Klenkendorf e.V.	klenkendorf 4a	Gnarrenburg	4283	887
+66	Heimathausanlage Plönjeshausen	Beverwehr 31	Bremervörde	4313	2030	04767 920000	www.ploenjeshausen.net/navi/museum.htm	Mai–Sep: So 14:00–17:00
+56	Hof Michaelis			4433	1		http://www.hof-michaelis.de
+66	Ziegelei Pape	Malstedter Straße 38	Bremervörde	4378	1877		www.ziegelei-bevern.de	Mai–Sep: 1. So im Monat 14:00–17:00; Mai–Sep: 3. So im Monat 14:00–17:00; Feiertag 10:00–15:00; nach Vereinbarung; Feiertag zu
+39	Sportplatz Hollenbeck			4404	4684
+43,33	Sportpark			4432	4922
+65	Kidsplanet	Jahnstraße 17	Harsefeld	4434	4923			Mo–Fr 14:00–19:00; Mi, Sa, So 10:00–19:00
+56	Reitsportanlage Brakenhof	Brakenweg 1	Harsefeld	4417	4932
+56	Brakenhof	Brakenweg 1	Harsefeld	4428	4934
+44				4439	4937
+44				4425	4949
+45				4426	4952
+50	Skaterplatz			4410	4954
+46				4411	4965
+46				4459	229
+86	Freizeit- und Begegnungsstätte Oese			4457	230
+44				4456	235
+1	Nikutowski			4537	4893
+39	Waldstadion			4453	4902
+60	Schützenverein Harsefeld	Im Wieh 2	Harsefeld	4501	4910		sv-harsefeld.de
+39	TuS Sportzentrum	Jahnstraße 17	Harsefeld	4456	4917
+39	Sporthalle Jahnstraße			4452	4929
+87	BdP-Stamm Horse	Kleine Gartenstraße 3	Harsefeld	4521	4965		http://www.stamm-horse.de
+1	Konstantin Gergert	Herrenstraße 3	Harsefeld	4530	4999
+60	Schützenverein Aspe	Zum Bullhof 10	Kutenholz	4608	3745		www.sv-aspe.de
+45				4606	4407
+44				4601	4411
+52	Boule Platz			4570	4837
+40	Freibad Harsefeld	Quellenweg	Harsefeld	4573	4932		www.harsefeld.de/sport-familie-soziales/sportstaetten/freibad-harsefeld/
+59	Eissporthalle Harsefeld			4564	4936
+40	Freibad			4668	412
+22	OsteMed Klinik Bremervörde			4712	1353		www.ostemed.de/index.php/kliniken/klinik-bremervoerde
+39	Sportplatz am Sprakel			4741	2241
+60	Schützenhalle	Am Ackerberg 1	Oerel	4839	579	04765 830788
+39	Turnhalle			4837	611
+39	Tetjus-Tügel-Halle			4795	1328
+45				4801	1345
+39	Sporthalle Birkenweg			4797	1346
+39	Sporthalle Gnarrenburger Straße			4801	1380
+38,35	Shintai-Judoschule Bremervörde e.V.	Gnarrenburger Straße 33	Bremervörde	4795	1405		http://www.judo-bremervoerde.de
+0,10	Gemeinschaftspraxis Müller & Schäfer-Haas	Gnarrenburger Straße 24	Bremervörde	4805	1406			Mo–Fr 7:30–12:00, Mo, Do 16:30–18:00
+6	Wehner	Ernst-Bode-Straße	Bremervörde	4843	1407
+23	Neubauer	Bahnhofstraße 6	Bremervörde	4841	1422			Mo–Fr 8:00–12:00, Do, Fr 17:00–18:00
+73	Kreismusikschule Bremervörde			4833	1423
+23	Icken	Bahnhofstraße 19	Bremervörde	4840	1428
+46				4760	1429
+23	Praxis Dr. Marc Hanefeld	Bahnhofstraße 18	Bremervörde	4843	1430	04761 3110	praxis-hanefeld.com
+40	Delphino Familienbad	Am Lagerberg 36	Bremervörde	4766	1431		www.delphino-bremervoerde.de	Mo, Di, Do 6:15–8:00, 14:00–21:00; Mi 6:15–8:00, 10:00–12:00, 14:00–21:00; Fr 6:15–8:00, 13:00–21:00; Sa, So, Feiertag 9:00–17:00
+7	Lörz u. Kluthe-Jansen	Bremer Straße 36	Bremervörde	4829	1432
+17	Dr. Med Knut Rodewald			4824	1440
+4	Ingo Kronfeld	Bremer Straße 20	Bremervörde	4839	1442		ingo-kronfeld.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00; 14:00–17:00; Fr 8:00–12:00
+24	Physiotherapie Axel Ketzner	Bürgermeister-Hey-Straße 6	Bremervörde	4829	1448	04761 5257
+35	New Life Taekwondo	Alte Straße 96	Bremervörde	4846	1476	0151 15722499	www.taekwondo-himmelpforten.de	Mo, Mi, Fr 17:00–19:00
+75	Tanzschule Witassek	Alte Straße 97	Bremervörde	4845	1477	04761 9823175	www.tanzschule-witassek.de
+66	Bachmann-Museum Bremervörde	Amtsallee 8	Bremervörde	4829	1513	04761 9834603	www.bachmann-museum.de	Di–Fr 9:00–12:00, 14:00–17:00; Sa, So, Feiertag 14:00–17:00
+66	Stuhmer Museum	Vorwerkstraße 17	Bremervörde	4800	1557		http://heimatkreis-stuhm.de/heimatmuseum
+39	Viking Healthcare			4816	1594	04761 92411
+56	Reitverein Kutenholz und Umgebung e.V.			4821	3140		reitverein-kutenholz.jimdofree.com
+60	Festhalle Kutenholz	Schützenstraße 26	Kutenholz	4815	3143
+33	My Time Fitness	Wesermünder Straße 60	Bremervörde	4919	1314	047611680	mytime-fitness-brv.de
+1	Detlef Wilhelm Berg	Ludwigstraße 21	Bremervörde	4860	1399	04761 71230	winter-zahnarztpraxis.de
+33	clever fit	Ludwigstraße 14	Bremervörde	4873	1405	04761 8719673	www.clever-fit.com/de/fitnessstudio-in-der-naehe/bremervoerde/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+24	Physiotherapie Klöpfel	Neue Straße 79	Bremervörde	4883	1419	04761 748886
+23	Dr. Heine	Brunnenstraße 4a	Bremervörde	4865	1447
+1	Meyer	Neue Straße 38	Bremervörde	4876	1451
+23	Dr. Raabe			4877	1457
+23	Arztpraxis Dr. Kayser			4872	1464
+72	Stadtbücherei Bremervörde	Rathausmarkt 1	Bremervörde	4860	1471			Mo, Mi 15:00–18:00, Di 10:00–18:00, Do 15:00–19:00, Fr 10:00–12:30, Do 10:00–12:00
+54	Minigolfplatz Seebistro		Bremervörde	4913	1478
+23	Hoppe-Seyler & Mende	Neue Straße 24	Bremervörde	4867	1482	04761 5001
+36				4904	1485
+23	Petra Janssen	Neue Straße 23	Bremervörde	4867	1486	04761 1233		Mo, Di, Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+46				4941	1487
+24	Gesundheitszentrum Bianca Burfeindt	Neue Straße 14	Bremervörde	4859	1508
+79	Seebühne			4944	1517
+87	DLRG Vereinsheim Kiebitzweg			4947	1519
+38,57	Windsurfclub Bremervörde e.V.			4947	1520
+33	Highlight Bremervörde	Stader Straße 29	Bremervörde	4869	1607		mein-highlight.de/studios-bremervoerde
+39	Modellflugplatz			4907	3643
+60	Schießstand Ohrensen			4896	4868		jaegerschaft-stade.de/jagdliches-schiessen/
+45				4966	1197
+67	Ostewiesen			4975	1664
+56	Bremervörder Reitsportzentrum			4956	1829
+38,60	Schützenverein Wedel e.V.	Am Schießstand 32		4992	4083		schuetzenverein-wedel.de

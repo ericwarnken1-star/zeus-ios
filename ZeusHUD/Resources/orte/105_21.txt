@@ -1,0 +1,374 @@
+39	Sportzentrum Nord	Bruno-Kuhn-Straße 41	Gifhorn	10	305	0171 7319831
+39	Sassenburg Sporthalle	Hauptstraße 120	Sassenburg	26	1128
+44	Tischtennisplatte 1			17	1138
+44	Tischtennisplatte 2			17	1140
+45	Basketball-Spielfeld			18	1143
+44	Tischtennisplatte 4			15	1153
+44	Tischtennisplatte 3			14	1153
+39	Richard Gennies Sportanlagen			2	2574
+52				12	2589
+63	MFC Gifhorn e.V.			103	128
+75	C & P Dance	Carl-Zeiss-Straße 7	Gifhorn	70	298	0151 54161014	www.cp-dance.com	Mo–Fr 9:30–21:30
+30	Naturheilpraxis Linek			59	314		www.linek-naturheilpraxen.de/gifhorn/
+33	V8 fitness	Carl-Zeiss-Straße 8	Gifhorn	73	320		gifhorn.v8fitness.de	Mo, Mi, Fr 6:00–22:00; Di, Do 8:00–22:00; Sa–So 9:00–18:00
+1	Zahnarztpraxis Gifhorner Land	Hamburger Straße 5b	Gifhorn	142	401
+0	Dr. med. Arnold Z. Goldwerth	Zum Holzplatz 2	Sassenburg	129	815	05371 6194446		Mo–Fr 8:00–12:00, Di 16:00–18:00, Mo, Do 15:00–18:00
+1	Zahnärzte Dr. Jörg und Annett Bischoff	Lönsweg 1	Sassenburg	94	856	05371 96920	http://www.zahnarzt-sassenburg.de
+56	Reiterhof Lindental			77	1128
+56	Little Horse Ranch			78	1173
+56	Little Horse Range			78	1177
+31	beYou! cosmetics	Quellengrund 7	Sassenburg	85	1224	05371 618366		Termin nach Vereinbarung
+1	Marit Lehr	Kleine Dorfstraße 20a	Sassenburg	102	1250	05371 618015
+30	Na-Na-Katu's Feengarten	Hinter den Grashöfen 74	Sassenburg	66	1255	05371 96506	http://www.feengarten-sassenburg.de
+0,10	Gemeinschaftspraxis Westerbeck	Kleine Dorfstraße 6	Sassenburg	100	1281	05371 6066	http://www.hausarztpraxis-westerbeck.de	Mo 8:00–13:30, 16:30–18:00; Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–13:00
+27	Wortsalat & Zahlenmix - Legasthenie- und Dyskalkulietraining	Dannenbütteler Weg 14	Sassenburg	76	1295	05371 9902065	wortsalat-zahlenmix.de
+67	Elm- und Brockenblick (bei klarer Luft)			57	1302
+24	Physio Seelig	Ringstraße 7	Sassenburg	101	1304	05371 63201	www.physio-seelig.de	Mo–Fr 9:00–13:00, 14:00–18:00
+39	Mehrzweckhalle Westerbeck			104	1325
+31	Kappmeyer Massagen			125	1335	05371 619798
+52	Boccia-/ Boule-Spielfeld			94	1353
+44				104	1357
+42	Tennishalle	Bokensdorfer Weg 20	Sassenburg	97	1361	05371 61456
+39	Sporthalle und Vereinsheim Westerbeck			94	1369
+39	Sportzentrum Westerbeck			94	1374
+24	Praxis Schönfisch			176	322	05371 588646	www.praxis-schoenfisch.de
+0	Dr. Wendt	Ummersche Heerstraße 34	Gifhorn	164	331
+67	Aussichtsturm			182	1160			Immer offen
+60	Schützenheim Westerbeck			163	1312
+67	Hoher Berg			234	2712
+67	Aussichtsturm			171	4800
+39	Ute-Lehner-Halle	Am Brömmelkamp 7	Gifhorn	342	168		www.mtv-gamsen.de/CMS/index.php/aktuelles/aktuelles-vom-mtv
+39	MTV Gamsen			340	175
+36				284	1568
+60	Schießanlage Westerbeck			298	1650
+56	Reithalle BoldeckerLand	Tiddischer Straße 11A	Barwedel	261	2801
+86	Bürgerzentrum Parsau			322	3854
+60	Schützenheim Neudorf-Platendorf			353	1001
+46	Beachvolleyballfeld			359	1002			Mo–Sa 9:00–13:00, 15:00–21:00
+86	Kinder-Jugendcafé Neudorf-Platendorf	Dorfstraße 83	Sassenburg	352	1004	05378 653		Mo–Fr 16:00–20:00; Mi zu; Do zu
+38	Vereinsheim TuS Neudorf-Platendorf			355	1004
+49	Kletterwand			352	1012
+78	Eventhalle Bullentränke	Dorfstraße 134b	Sassenburg	449	1122	05378 604	http://ingo-schulze.de
+31	Krankengymnastik Anke Knieling	Schmiedestraße 5	Parsau	396	3946	05368 970078
+56	Goting Cliff			502	292	05376 7633	www.goting-cliff.de
+72	Bücherschrank			484	1985			Immer offen
+0	Arzt für Allgemeinmedizin Carsten Steinkamp-Brokat	Im Tütfeld 1	Sassenburg	488	2030			Mo, Do 8:00–12:00, 17:00–19:00; Di–Mi 8:00–12:00; Fr 8:00–12:00
+66	ET Zweiradmuseum	Birkenweg 18	Sassenburg	467	2042	05379 1669		Nach telefonischer Vereinbarung
+39	Sporthalle Grußendorf			478	2100
+86	Jugendcafé Grußendorf	Lindenstraße 39a	Sassenburg	463	2114	05379 1716
+32	Hebamme Ulrike Gimkiewicz	Immengarten 30	Sassenburg	470	2155	05379 1650
+63	Modellflugplatz Grußendorf	Dämmeweg	Sassenburg	460	2285		http://www.mfc-grussendorf.de
+67	Stich durch Torfrückenprofil			552	1225
+65	Moormuseum	Dorfstraße 170	Sassenburg	563	1228		www.foerderverein-grosses-moor.de	Immer offen
+67	Beobachtungsturm			563	1232			Immer offen
+58	Tauchen im Bernsteinsee			602	1673
+68	Bernsteinsee Strand			605	1678			Mo–So 8:00–22:00
+46,40	Wasserski Bernsteinsee	Bernsteinallee 7	Sassenburg	593	1689	05379 9814014	www.wasserski-bernsteinsee.com
+46	Beachvolleyballplatz			596	1694
+67	Seeterrasse			603	1696
+46	Beachvolleyballfeld			609	1696
+54	Adventure Golf am BernsteinSee	Bernsteinallee 5-7	Sassenburg	614	1699	05379 9816794	http://abenteuergolf-bernsteinsee.de	Mo–So 14:00–21:00
+72	BücherZelle			607	1708			Immer offen
+39	Beule Indoor Kart am Bernsteinsee	Bernsteinallee 3	Sassenburg	598	1732	05379 9819800	http://www.beule-indoor-kart.de	Di–Sa 14:30–22:00; So 10:00–22:00
+56	Reiterhof am Bernsteinsee			588	1734
+52				563	1750
+44	Tischtennisplatte			562	1774
+56	Förenhof	Zollhausweg 1	Barwedel	572	2344
+64	Wildgehege			608	4287
+66	Grenzanlagen			575	4433
+60	Artchers Lake			745	1769		http://www.artchers-land.de
+44	Runde Tischtennisplatte			660	1794
+60	Schützenheim Lessien	Dorfstraße 24C	Ehra-Lessien	664	2545
+78	Mosaik	Gifhorner Straße 6	Ehra-Lessien	689	2861
+27,1	Praxis für Logopädie - Franziska Zahn	Am Rapsfeld 5	Ehra-Lessien	685	2931	05377 9845106	www.logopaedie-zahn.de
+66	Museum für Grenze und Landwirtschaft			697	4440
+39	UL-Flugplatz Kunrau/Jahrstedt			677	4955
+60	Schießanlage WTC Wolfsburg			848	2784
+24	Therapiezentrum Wesendorf	Gifhorner Straße 20	Wesendorf	898	325
+29	Wellness & Fusspflege Team Terre			908	337	053762399821	http://www.fusspflege-team-terre.de
+1	Zahnarztpraxis Rita und Leo Ebert	Fliederweg 1	Wesendorf	893	380	05376 1574		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–18:00
+50	Skateanlage			943	419
+42	Tennishalle			1003	363
+23	Dr. Mahdy			965	366			Mo–Do 8:00–19:00; Fr 8:00–12:00
+39	Heideland Stadion			954	429
+31	Mediterrane Kosmetik & Fußpflege			973	4288
+24	Physiotherapie Gehring			978	4302	05833 7354		Mo–Fr 8:00–12:30, Mo, Mi, Fr 13:00–19:00 u. n. Vereinbarung
+33	ran-fitness			986	4337
+1	Dr. H.-H. Leopold			998	4347	05833 7626		Mo, Fr 8:00–11:00, 14:00–16:00; Di, Mi 9:00–12:00, 15:00–18:00; Do 8:00–11:00
+31	Baby- und Kindermassage			997	4356
+1	Sven Riepensell			1004	4378	05833 1616		Nach Vereinbarung
+40	Freibad	Mühlenstraße 4	Brome	1036	4422
+46				1038	4436
+66	Burg Brome	Junkerende 0	Brome	1031	4486	05833 1820	http://www.museen-gifhorn.de/burgbrome/burgbrome_start.php	Di–Fr 13:00–17:00; Sa, So 11:00–17:00; Feiertag 11:00–17:00
+42	Open-Air Tennis-Centre			1054	410
+86	Bürgerhaus Wahrenholz	An der Sägemühle 1	Wahrenholz	1147	990
+0	Landarztpraxis Wahrenholz	Hauptstraße 45	Wahrenholz	1127	1008
+67	Aussichtsbalkon ins Naturschutz-Gebiet			1107	4306
+67	Aussichtsturm am Ohresee			1055	4324
+24	Praxisteam Wahrenholz			1159	977		www.praxisteam-wahrenholz.de
+1	Zahnarztpraxis Wahrenholz	Im Söhregrund 12	Wahrenholz	1199	1006		www.zahnarztpraxis-wahrenholz.de
+24	Praxisteam Wahrenholz			1160	1010		www.praxisteam-wahrenholz.de
+30	Naturheilpraxis und Gesundheitsschule Hesterberghof Orenz		Wittingen	1238	1955		http://www.naturheilpraxis-orenz.de.rs
+44				1169	4242
+56	Hof Waldersee - Ausbildungsstall TraninsWulfshof	Bauerneck 8	Wahrenholz	1275	953		www.ausbildungsstall-tranins.de
+39	Sportzentrum	Schützenstraße 9		1349	1266
+39	Sporthalle Radenbeck			1449	3664
+60	Schützengesellschaft von 1872 Schneflingen-Teschendorf-Küstorf e. V.			1618	3056		www.schnekueste.de
+44				1714	1907
+40	Strandbad Knesebeck			1720	1909
+52				1710	1912
+46				1709	1914
+22	Fachklinik Oerrel	Feldstraße 5	Dedelstorf	1840	707	05832 820	http://www.haus-niedersachsen.de/auf-einen-blick-oerrel.html
+66	Jagdmuseum Wulff	Hässelmühler Straße 28	Dedelstorf	1840	841	05832 2233	http://www.jagdmuseum-wulff.de	Di–Fr 14:00–18:00; Sa, So 13:00–18:00
+64	Wildpark Jagdmuseum Wulff			1829	847
+1	Erik Lühe	Gifhorner Straße 12	Wittingen	1767	1948
+24	Praxis Körperwerkstatt Physiotherapie	Gifhorner Straße 3	Wittingen	1775	1977		www.praxis-koerperwerkstatt.de/impressum
+38,60	Schießsportgruppe Knesebeck			1811	2002
+60	Schützenhaus	Schützenplatz 2	Wittingen	1811	2008
+86	Jugendtreff			1791	2021
+24		Lindenstraße 7	Wittingen	1783	2032
+40	Klein-Schwimmhalle Knesebeck	Kirchstraße 8	Wittingen	1771	2054	05834 6376
+24		Kirchstraße 27	Wittingen	1763	2077
+39	Ernst-Hiestermann-Platz			1864	1997
+45				1867	3621
+60	Schützenheim	Mahrenholzer Weg 11		2005	21
+63	Modellflugclub Phönix Knesebeck e.V.			1974	2165		mfc-knesebeck.jimdofree.com
+66	TradGem Dedelstorf	Dedelstorfer Allee 1	Dedelstorf	2147	158		www.richthofenkaserne.de	Auf Anfrage
+86	Haus der Vereine	Schmiedestraße 10	Hankensbüttel	2233	928
+51	Bike Park Wittingen			2228	2205
+39	Stackmann-Stadion			2248	2250
+40	Ernst-Siemer-Bad			2235	2258			Vorübergehend geschlossen
+37	Saunafreunde Wittingen	Spörkenstraße 50	Wittingen	2239	2258		http://www.saunafreunde-wittingen.de
+1	Gemeinschaftspraxis Mahlke	Mozartweg 11	Wittingen	2243	2405		www.zahnaerzte-wittingen.de	Mo, Di, Mi, Fr 8:00–12:00, 14:00–19:00; Do 8:00–12:00; Sa, So, Feiertag zu
+39	FC Jübar-Bornsen			2174	4174
+56	Reit- und Fahrverein Isenhagener Land e.V.			2328	243		http://www.ruf-isenhagenerland.de/Kontakt/kontakt.html
+26	Handlungswerk - Ergotherapeutische Praxis	Hindenburgstraße 7	Hankensbüttel	2318	1039		www.ergotherapie-hankensbuettel.de
+23	Dr. Rainer Schrader	Mühlenstraße 11	Hankensbüttel	2295	1043		sf-praxis.de
+23	Praxis Dagmar Fuchs-Pfeifer	Wittinger Straße 15	Hankensbüttel	2326	1089		fp-praxis.de
+24,29	Physiotherapie Podologie Haus der Gesundheit	Arthur-Müller-Straße 8	Hankensbüttel	2342	1090
+28	Dipl.-Psych. Gabriele Fischer	Wittinger Straße 17	Hankensbüttel	2326	1092
+44				2300	1102
+44				2308	1103
+39	Stadion am Gymnasium Hankensbüttel			2312	1111
+1	Zahnarztpraxis Kerstin Hanf	Hagengarten 1	Hankensbüttel	2293	1113		www.praxis-hanf.de
+46				2344	1138
+50				2347	1141
+67	Steinmarder			2327	1159
+67	Fischotter			2326	1171
+67	Iltis			2314	1175
+67	Mink			2320	1176
+67	Hermeline			2324	1180
+67	Dachse			2328	1189
+46				2275	1194
+67	Beobachtungspunkt für Storchennest			2313	1195
+40	Waldbad Hankensbüttel			2278	1197		www.sg-hankensbuettel.de/portal/seiten/waldbad-hankensbuettel-904000064-20751.html
+64	OTTER-ZENTRUM	Sudendorfallee 1		2318	1200	05832 98080	otterzentrum.de/otter-zentrum	Mo–So 9:30–17:00
+72	Bibliothek Claus Reuther			2319	1201
+66	Klosterhofmuseum			2259	1201
+38,57	Ruderverein Isenhagener Land e. V.	Am Elbe-Seitenkanal 1	Wittingen	2337	1641		www.rvil.de
+86	Bürgerhaus Glüsingen			2297	2056
+33	Sport Point Wittingen	Bahnhofstraße 50	Wittingen	2285	2259	05831 992633	www.sportpoint-lachendorf.de
+23	Al-Wassiti R. Dr. Univ (Ph. D.)	Bahnhofstraße 48	Wittingen	2288	2265	05831 7700		Mo, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+39	Sporthalle IGS Wittingen			2265	2272
+23	Dr. med. Carmen Gutowski	Carl-Peters-Straße 5	Wittingen	2281	2275		www.gutowski-wittingen.de	Mo, Di, Do 8:00–12:00, 15:30–18:00; Mi, Fr 8:00–12:00; nach Vereinbarung; Feiertag zu
+72	Stadtbücherei			2259	2277			Di, Mi 9:00–13:00; Do, Fr 13:00–18:00
+86	Jugendtreff	Bahnhofstraße 25	Wittingen	2288	2310			Winterpause bis 09.01.2023
+1	Zahnarztpraxis am Hindenburgwall	Hindenburgwall 5	Wittingen	2281	2357		www.zahnarztpraxis-am-hindenburgwall.de
+78	Tagestreff der Ambulanten Krankenpflege Harms	Dammstraße 23	Wittingen	2308	2360	05831 992510		Di, Do 8:00–16:00
+23	Dr.med. Wolf J. Steiniger	Dammstraße 23	Wittingen	2310	2361	05831 1024		Mo–Fr 7:30–12:00, 16:00–18:00
+61	Cappuccino Bar & Café	Junkerstraße 1	Wittingen	2287	2368	05831251328		Mo zu; Di–Sa 10:00–13:00, ab 15:00, So ab 15:00
+24	Physiotherapiepraxis Schnöckel			2285	2372
+66	Junkerhof	Gustav-Dobberkau-Straße 2	Wittingen	2308	2380	05831 7187
+28	Dipl.-Psych. Christian Hamke	Hindenburgwall 21	Wittingen	2267	2388			Nach Vereinbarung
+1,2	Praxis für Zahngesundheit	Hindenburgwall 21	Wittingen	2267	2388		www.zahngesund-alan-imberg.de	Mo–Fr 8:00–19:00
+22	Helios Klinik Wittingen	Gustav-Dobberkau-Straße 5	Wittingen	2303	2396	05831 22 0	www.helios-kliniken.de/wittingen
+1	Zahnärztliches Gesundheitszentrum	Mozartweg 3a	Wittingen	2256	2403
+29	Podologische Praxis	Mozartweg 5	Wittingen	2252	2404
+24	Physiotherapie Biernacka-Szepat	Lange Straße 38	Wittingen	2281	2408
+1	Zahnarztpraxis Al Matt			2288	2411	05831 1231	zahnarztpraxis-wittingen.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+6	Augenklinik Dr. Hoffmann	Gänsemarkt 6	Wittingen	2279	2425		augenklinik-dr-hoffmann.de
+0	Christoph Möhlmann			2286	2439			Mo–Fr 7:30–13:00, Mo, Do 16:30–19:00
+80	Wittinger Lichtspiele			2270	2445		www.kino-wittingen.de
+66	Grenzmuseum			2316	2899
+0	Praxis am Ahornweg			2374	1029	05832 6066	www.praxis-am-ahornweg.net	Mo 8:00–13:00; Di 9:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–16:00
+3	Gemeinschaftspraxis de Haan			2437	2552
+46				2436	3831
+40	Erlebnisbad Diesdorf			2441	3834
+66	Freilichtmuseum Diesdorf			2442	3845		www.museen-altmarkkreis.de/freilichtmuseum-diesdorf/	Nov–März: zu; Apr–Okt Di–So 10:00–17:00
+1,0	Dr. Behrens			2502	3766
+50				2532	3808
+86	Jugendclub			2453	3832
+38	Sportlerheim Diesdorfer Sportverein e.V.			2546	3833
+46				2633	2085
+45				2550	3843
+66	Museum im Dorf			2721	2458	05831 2115		So 13:00–17:00
+46,41,44	Sport- und Gemeinschaftszentrum Höddelsen			2779	3208
+67	Aussichtsturm Schweimker Moor			2869	1304
+40	Waldbad und Campingplatz Dähre			2939	3853		gemeinde-daehre.de/waldbad/	Mo–Fr 15:00–18:00; Sa–So 11:00–19:00
+40	Waldbad Dähre			2943	3864
+27	Logopädische Praxis Fabian Meyer	Eickhorster Weg 17	Dähre	2940	3977	039031 957664
+24	Physiotherapiepraxis Scheper			2993	4060
+38,60	St.-Hubertus-Schützenbruderschaft Bokel e. V. 1886			3109	487
+22	Seepark Klinik	Sebastian-Kneipp-Straße 1	Bad Bodenteich	3235	1831	05824 21 0	http://www.seepark-klinik.de
+24	Physiotherapiepraxis Unterberg	Bergstraße 8	Bad Bodenteich	3328	1747		www.physiotherapiepraxis-unterberg.de
+54	Minigolfanlage			3306	1765
+57	Tretbootverleih			3307	1772
+52				3298	1779
+24	Therapiezentrum	Hauptstraße 7	Bad Bodenteich	3336	1807
+26	Ergotherapie Laura Petereit	Lüdersche Straße 14	Bad Bodenteich	3283	1822		www.ergotherapie-petereit.de
+30,25	Naturheilpraxis Christina Prange	Lüdersche Straße 14	Bad Bodenteich	3283	1822		www.naturheilpraxis-prange.de
+53	Just for Fun			3272	1834
+0	Hausarztpraxis Dr. Jörg Feiler	Eichhornweg 1	Bad Bodenteich	3377	1618		www.hausarztpraxis-bad-bodenteich.de/kontakt
+24	Masseurin und Bademeisterin Annegret Bock	Eichhornweg 1	Bad Bodenteich	3377	1621
+24	Physioteam Mit Hand und Herz	Eichhornweg 1	Bad Bodenteich	3377	1624		physioteam-mithandundherz.de
+40	Waldbad	Am Waldbad 1	Bad Bodenteich	3401	1680	05824 3642
+10	Dr. med. Bogan	Häcklinger Straße 5	Bad Bodenteich	3380	1748
+1	Dr. Berthold Jacobs	Schützenstraße 10n	Bad Bodenteich	3359	1754
+26	R.u.Th. Ergotherapie	Schützenstraße 10h	Bad Bodenteich	3355	1757		www.ergopraxis-uelzen.de
+1	Dr. Korden			3357	1814	05824 9654089
+0	André Delekat	Neustädter Straße 27	Bad Bodenteich	3368	1819
+56	Reit- und Ferienhof Dahrendorf	Dahrendorf 18	Dähre	3432	3662	039039 95585	www.reithof-dahrendorf.de
+23	Dr. med. Astrid Quiring			3416	4664
+67	St. Marien-Blick			3517	183
+60	Schützenheim			3621	3673
+39	SV Stadensen			3743	498
+40	Freibad			3730	501
+87	Heimat & Kulturverein Varbitz e.V.	Am Eichenhain 8	Soltendieck	3801	3031
+0	Dr. med. Friedrich Wilhelm von Gottberg			3833	3929
+46				3926	1486
+40,45,46	Sommerbad Wieren	Ernst-Rust-Straße 13	Wrestedt	3924	1513		www.sommerbad-wieren.de
+23	Dr.Friedel Rennekamp			3910	1531
+1	Zahnarztpraxis Wieren			3894	1558		krebs-ribbat-partner.de
+1	Malchartzeck C.-R. und Gennat J.			3905	4545			Mo, Do 9:00–17:30; Di 12:00–17:30; Mi, Fr 9:00–14:30; Sa, So, Feiertag zu
+67	Aussichtsturm Bergen			3867	4563
+23	Dr. med. Martin Zingel			3908	4627
+46				3873	4654
+40	Tannenbad			3869	4661
+60	Schützengilde Bergen/Dumme von 1838 e.V.	Breite Straße 80		3890	4689		www.sgbergendumme.de
+56	Reit- und Ferienhof Schulz			3908	4690
+1	Gemeinschaftspraxis Kristin Tresko & Dr. M. Schulz			4047	770
+67	Panoramablick auf Klein Bollensen			3981	1192
+66	"Swinmark" Grenzlandmuseum e.V.	Göhr 13	Schnega	4011	3752		www.swinmark-grenzlandmuseum.de	1. Mai–3. Okt 13:00–18:00
+0	Landarztpraxis Wrestedt			4063	824	05802 228		Mo–Fr 9:00–12:00; Mo, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+44				4062	882
+45				4057	889
+46				4058	913
+39	Sportzentrum Wrestedt			4053	922
+67	Schleusenanlage Uelzen			4103	1138
+1	Dr. Michael Rump	Holdenstedter Straße 50	Uelzen	4244	269	0581 3892226		Fr–So, Feiertag zu
+60	Schützenplatz Holdenstedt			4200	284
+66	Handwerksmuseum	Mühlenweg 15	Suhlendorf	4246	2548		http://www.handwerksmuseum-suhlendorf.de	Di–So 10:00–17:00
+23	Schafferus Bögel Allg.Med	Tannenweg 1	Uelzen	4297	261	0581 76251
+63	Modellflugplatz			4343	1175
+26,24	Praxis für Therapie und Prävention	Ringstraße 1	Suhlendorf	4251	2616		therapie-baeuerle.de
+27	Logopädische Praxis Rotraud Rossa	Uelzener Straße 10	Suhlendorf	4276	2660		www.praxis-rossa.de
+23	Gemeinschaftspraxispraxis Dr. Franke und Werwein			4273	2697	05820 611	www.praxis-suhlendorf.de	Mo, Do 8:00–12:00, 16:30–19:00; Di, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Dr. Carolyn Curdt			4270	2719
+38	Reit- und Fahrverein Clenze e.V.			4287	4462
+38	FSG Südkreis Clenze, Bergen, Schnegar			4292	4469
+38	SV Eintracht Clenze e.V.			4293	4470
+44				4300	4470
+46				4298	4475
+1	Gemeinschaftspraxis Kohl & v.d. Knesebeck			4309	4520		zahnaerzte-clenze.de	Mo–Do 8:00–18:00; Fr 8:00–14:00; Feiertag zu
+29	Podologische Praxis Dorothee Neuling			4320	4527
+1	Djamila Ehlers			4328	4534
+72	Bücherei Clenze	Lange Straße 40	Clenze	4347	4545			Di, Mi 9:00–12:00; Do, Fr 15:00–18:00; Mo, Sa, So, Feiertag zu
+45				4348	4550
+52				4346	4554
+66	Das Blaue Haus	Kapellenstraße 7	Clenze	4349	4556		http://www.museum-clenze.de	Mai–Okt: Mi, Sa 16:00–18:00
+60	Schützengilde zu Clenze von 1848 und Umgebung e.V.			4345	4638	05864 1306	http://www.schuetzengilde-clenze.de/Schutzenverein_Clenze/Home.html
+38,42	Vereinsheim Tennis			4359	155		sportverein-holdenstedt.de
+38,41	Vereinsheim			4355	157		sportverein-holdenstedt.de
+67	""Loreley""			4397	563
+67	Kippe Hungerpfuhl			4368	1092
+24	Physio Therapie Clenze			4352	4541			Mo 8:00–18:00, Di–Fr 8:00–13:00, Mi 15:00–18:00, Di, Do 14:00–19:00
+23	Praxis am Schützenholz	Schützenholzstraße 9	Clenze	4353	4581		www.praxisamschuetzenholz.de	Mo–Fr 10:00–13:00; Di, Mi 16:00–18:00; Feiertag zu
+23	Praxis Clenze	Mühlenstraße 6	Clenze	4380	4591		http://praxis-clenze.de
+40	Freibad			4402	4618
+38,42	Tennisclub Clenze e.V.			4408	4620
+46				4404	4623
+24	Praxis für Physiotherapie Serkan Savran	Celler Straße 24	Uelzen	4537	480	0581 97369300	www.physiotherapie-savran.de	Mo–Do 7:00–19:00; Fr 7:00–14:00; Sa 8:00–12:00
+86	Pfadfinder Uelzen	Celler Straße 9A	Uelzen	4547	492		pfadfinder-uelzen.de
+67	Günneitberg			4461	4086
+50				4645	429
+4	Dr. med. Andreas Hebestreit	Kirchstraße 7	Uelzen	4555	434
+33	Clever fit	Bohldamm 61	Uelzen	4612	448	05819 7127277	www.clever-fit.com/de/fitnessstudio/uelzen/	Mo–Fr: 6:00–0:00, Sa–So: 8:00–22:00
+75	ADTV Tanzschule Krüger - J. Bode	Alewinstraße 50	Uelzen	4608	494
+75	ADTV Tanzschule Krüger - J. Bode	Alewinstraße 18	Uelzen	4648	536		www.xn--tanzschule-krger-vzb.de
+75	Tanzschule Krüger ADTV - J. Bode	Alewinstraße 18	Uelzen	4648	537	0581 99033	http://www.xn--tanzschule-krger-vzb.de
+40	Badeland Uelzen BADUE	Veerßer Straße 77		4586	544	0581 960311	www.stadtwerke-uelzen.de/schwimmen
+8,25	Dr. med. Peter Brucks, Facharzt für Orthopädie in Uelzen	Dieterichsstraße 10	Uelzen	4626	556	058177085		Mo–Di 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Do 8:30–12:30, 15:00–18:00; Fr 8:30–12:30
+23	Autismusambulanz	Dieterichsstraße 1	Uelzen	4622	565		lebenleben.de/spektral/
+24	Physiotherapie Karsten Wunsch	Brauerstraße 21	Uelzen	4621	566	0581 30066	http://physiotherapie-wunsch.de
+1	Gemeinschaftspraxis Dr. Scholz & Dr. Heins	Ringstraße 9	Uelzen	4639	570		http://www.implantatzentrum-uelzen.de	Mo, Mi 8:00–17:00; Di, Do 8:00–18:00; Fr 8:00–14:00
+6	Augenärztliche Praxis Dr. med. Carmen Pfitzner	Ringstraße 5	Uelzen	4634	574		http://augenarzt-uelzen.de	Mo–Fr 8:00–11:30
+6	Dr. med. Thomas Damms	Ringstraße 5	Uelzen	4634	574		www.azlg.de	Mo–Fr 8:00–11:30
+10,11	Hansepraxis Uelzen	Veerßer Straße 40	Uelzen	4632	583		www.hausarzt-uelzen-teuber.de	Mo–Do 8:30–12:30, 15:00–17:30, Di 8:30–15:00, Mi, Fr 8:30–12:30
+4	Martin Neugebohren & Dr. med. Ulrike Ramachers	Veerßer Straße 40	Uelzen	4632	583			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 15:00–18:00
+7	HNO-Praxis Dr. med. Joachim Klee	Veerßer Straße 40	Uelzen	4632	583			Mo–Fr 8:00–11:30, Mo, Di, Do 15:00–17:30
+23	Überörtliche Gemeinschaftspraxis für Anästhesie Dr. med. Jens Neth und Markus Klasen	Veerßer Straße 40	Uelzen	4632	583			Di–Fr 8:00–12:00
+1	Dr. U. Kublun	Veerßer Straße 40	Uelzen	4632	584			Mo–Do 8:00–11:00, Mo, Di 14:30–17:00, Do 16:00–18:00, Fr 8:00–11:30
+24	Carola Bührke	Veerßer Straße 34	Uelzen	4635	588
+30	Naturheilpraxis So-Min Lee	Veerßer Straße 34	Uelzen	4635	588		www.naturheilpraxis-sominlee.de
+72	Bücherei für Stadt und Kreis Uelzen			4643	589
+1	Tagesklinik für Implantologie	Veerßer Straße 30	Uelzen	4638	591	0581 444 11	http://www.tagesklinik-fuer-implantologie.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; und nach Vereinbarung
+45				4622	599
+28	Dipl.-Psych Henning Siemens			4649	600			Termine nach Vereinbarung
+28	Dipl.-Psych Dörte Schubert			4649	600			Termine nach Vereinbarung
+28	Dipl.-Psych Stefan Schubert			4649	600			Termine nach Vereinbarung
+28	Dipl.-Psych Angelika Schilling			4649	600			Termine nach Vereinbarung
+5	Sebastian Fochler	Schuhstraße 36	Uelzen	4635	602			Mo–Do 8:00–12:00, 14:30–17:30; Mi 8:00–12:00
+28	Praxis für systemische Psychotherapie	Gudesstraße 8	Uelzen	4648	613		www.therapie-uelzen.de	Sprechzeiten nach Vereinbarung
+79	Theater an der Ilmenau			4596	614
+29	Podologische Praxis Niemann			4641	614
+1	Dr.med.dent. Frank Leinenbach			4581	617		http://www.zahnw-a.de
+3	Frauenarztpraxis Am Königsberg	Am Königsberg 1	Uelzen	4581	618	0581 9739740	http://www.frauenarzt-uelzen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:30
+31	Thaimassage Po Thong			4649	634		http://www.baan-pothong.de
+10	Heike Beckwilm			4649	659
+0,10,3,4	Medizinisches Versorgungszentrum Uelzen	Hambrocker Straße 53	Uelzen	4602	682		www.mvz-uelzen.de
+87	DRK Bereitschaft Uelzen			4638	775
+57	Ruderverein Uelzen e.V.			4571	951
+46				4552	1033
+56	Reiterhof Seelwig			4592	4540	05844 382	http://reiterhof-seelwig.de
+64	Wildgehege Uelzen Stadtwald			4684	252			Immer offen
+67	Wildschweine			4694	270
+22	Psychiatrische Klinik Uelzen	An den Zehn Eichen 50	Uelzen	4670	286	0581 3895 0	www.psychiatrische-klinik-uelzen.de
+22	HELIOS Klinikum Uelzen	Hagenskamp 34	Uelzen	4720	322	0581 83 0	www.helios-gesundheit.de/standorte-angebote/kliniken/uelzen/
+1	Zahnarztpraxis Dirk Niemeyer	Medingstraße 2	Uelzen	4732	443	0581 75220
+78	Jabelmann-Halle	Eschemannstraße 5	Uelzen	4682	473
+16	Psychiatrische Klink Uelzen - Ambulanz & Tagesklink			4652	525	0581 3895 250	www.bruecke-uelzen.de/behandlung/tageskliniken/tagesklinik-uelzen
+33	gym80	Bahnhofstraße 2	Uelzen	4671	527
+16	Psychiatrische Klink Uelzen	Alewinstraße 19	Uelzen	4650	533
+53	Atlantis Bowlingtempel	Bahnhofstraße 6	Uelzen	4670	541	0581 9712720		Di–Fr 15:00–22:00, Fr 15:00–23:30, Sa, So 15:00–22:30
+80	Central-Theater	Bahnhofstraße 7	Uelzen	4673	552		http://www.central-theater-uelzen.de
+2	Kieferorthopädie zur Kaiserlichen Post			4655	565	058138959580	zahnschloesschen.de/uelzen-zur-kaiserlichen-post/	Mo–Do 8:00–12:00, Mo, Di, Do 14:00–16:00, Fr 9:00–11:00
+33	Körperformen			4657	569	0581 20888996	www.xn--krperformen-rfb.com/studios/ems-training-uelzen/
+1	Zahnarztpraxis für Implantologie in Uelzen – Björn Vorpahl	Bahnhofstraße 31a	Uelzen	4656	573	0581 70061	zahnarztpraxis-uelzen.de
+78	Kulturn-Halle			4710	582
+6	AOB Augenärzte			4665	584	0581 5011	www.aob.net/augenarzt-uelzen-ii-de-368.html	Mo–Fr 9:00–11:30, Mo–Do 14:00–16:00
+66	Uelzen Museum			4654	585			Di–Sa 13:00–17:00; So, Feiertag 11:00–17:00; Mo zu
+79	Neues Schauspielhaus			4665	589
+16	Ulrich Scheel			4673	594
+1	Zahnärztliche Gemeinschaftspraxis Lüneburger Tor			4673	604		www.zahnaerzte-lueneburger-tor.de	Mo–Do 8:00–13:00, Fr 8:00–14:30, Mo, Di, Do 14:30–19:00
+6	AOB Augenarztpraxis Uelzen			4673	605			Mo–Fr 8:00–12:00, Mo–Do 13:30–15:30
+1	Noormann und Glißmann			4651	612			Sprechstunde nach Vereinbarung
+24	Physio-Vital			4658	612		physiotherapie-uelzen.com
+33,75	Ballett & Gym Studio Karin Graaf			4658	614		www.studiograaf.de
+24,25	Osteopathische & Manuelle Therapie	Rademacherstraße 2	Uelzen	4652	619
+1	Dr. med. dent. Stefanie Scheuren	Rademacherstraße 2	Uelzen	4653	619
+1	Zahnarztpraxis Aldalsa	Schnellenmarkt 2	Uelzen	4660	620		www.zahnarzt-schnellenmarkt-uelzen.de
+24	Dirk Mädge	Schnellenmarkt 2	Uelzen	4660	620		ifk.de/praxis/dirk-maedge
+56	Ferien & Reiterhof "Fünf Eichen"			4656	3994	05844 1802	http://www.fuenf-eichen.de
+46				4778	812
+68	Oldenstädter See (West)			4812	844
+68	Oldenstädter See (Nord)			4848	883
+68	Oldenstädter See (Ost)			4840	910
+50				4839	915
+38	SC Uelzen und TV Uelzen			4850	365
+23	Medizinisches Versorungszentrum	Am Funkturm 9	Uelzen	4885	398
+33	Joy Fitness	Im Grund 7	Uelzen	4914	468		www.joyfitness.de
+33	INJOY	Nordallee 4	Uelzen	4863	487
+38,84	Angelsportverein "Stip in" zu Oldenstadt			4861	900		asv-stipin-oldenstadt.de
+31	Massagepraxis Voß & Helms	Lüchower Straße 2	Rosche	4868	2541
+87	Wildes WIr - Lebens- und Begegnungshof e.V.		Waddeweitz	4922	4593		http://www.wildes-wir.de
+45				4998	121

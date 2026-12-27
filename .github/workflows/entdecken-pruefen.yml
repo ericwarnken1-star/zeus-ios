@@ -2,6 +2,7 @@ name: Entdecken prüfen
 on:
   push:
     branches: [entdecken]
+  workflow_dispatch:   # nach einem Push mit [skip ci] von Hand starten, dann baut kein Mac mit
 permissions:
   contents: read
 concurrency:

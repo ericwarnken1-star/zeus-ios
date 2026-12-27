@@ -1,0 +1,49 @@
+67	Aussichtspunkt Obersee			77	188
+67	Aussichtspunkt Jenner			753	199
+67	Aussicht am Vogelstein			802	242
+33	Clever fit	Triftplatz 3	Schönau am Königssee	1246	1			Mo–Fr 8:00–22:00; Sa, So 8:00–20:00; Feiertag 8:00–20:00
+67	Aussicht auf Watzmann und Berchtesgaden			1211	191
+33	ShapeUp			1264	1	08652 6012966	www.shapeup-fitness.de	Mo–Fr 5:00–24:00; Sa, So 6:00–21:00
+72	Marktbücherei	Am Anger 2	Berchtesgaden	1309	2	08652 63688	www.gemeinde.berchtesgaden.de/marktbuecherei
+7	Dr. med. Annette Schramm	Maximilianstraße 17	Berchtesgaden	1285	3	08652 948833	www.hno-berchtesgaden.de	Mo, Mi, Do 9:00–12:00, 15:00–18:00; Fr 9:00–12:00
+25,24	Handwerk	Franziskanerplatz 4	Berchtesgaden	1298	4		www.osteopathiealtmann.com
+61	Cleriq	Maximilianstraße 16	Berchtesgaden	1288	5			Mo–Di zu; Mi–Do 17:00–24:00; Fr–Sa 17:00–1:00
+61	Soundcafe	Maximilianstraße 15 1/2	Berchtesgaden	1286	6	08652 4811	http://www.soundcafe.info	20:00–3:00
+24	Hajo Friederich	Maximilianstraße 6	Berchtesgaden	1297	7	0160 4848483	www.hajo-friederich.de	Di 9:00–12:00, Mi 9:00–13:00, Mo, Di, Do 14:00–19:00
+0	Hausärztliche Gemeinschaftspraxis	Maximilianstraße 6	Berchtesgaden	1298	7	08652 66014	hausarzt-bgd.de	Mo–Fr 8:15–12:00, Mo, Fr 15:00–18:00, Mi 15:00–19:00
+28	Sabine Nützel	Maximilianstraße 6	Berchtesgaden	1297	7	0163 1608949	www.sabine-nuetzel.com	Nach Vereinbarung
+79	Bauerntheater	Franziskanerplatz 2	Berchtesgaden	1303	8	086522858	www.berchtesgadener-bauerntheater.de
+1	Dr. med. dent. Brandner & Dr. Denk			1320	9	08652 964620	brandner-denk.de
+1	DR. Kunze	Maximilianstraße 6	Berchtesgaden	1310	12	08652 2949	www.zahnarzt-kunze.com	Nach Vereinbarung
+6	Augenarzt Beausencourt	Maximilianstraße 8		1307	12	08652 2432		Mo, Di, Do 8:00–11:30, Mi, Do 14:45–17:30
+80	Kino Berchtesgaden	Maximilianstraße 9	Berchtesgaden	1316	23	08652 6556911	kino-berchtesgaden.de
+66	Rehmuseum	Schloßplatz 2	Berchtesgaden	1334	27		www.schloss-berchtesgaden.de/de/rehmuseum/
+0	Dr. Med. Katja Wendl			1312	38		www.dr-katjawendl.de	Termine nach Vereinbarung
+59	Eishalle Berchtesgaden	An der Schießstätte 7	Berchtesgaden	1314	84
+46				1345	103
+40	Watzmanntherme	Bergwerkstraße 54	Berchtesgaden	1346	108		www.watzmann-therme.de	10:00–22:00
+66	Dokumentation Obersalzberg	Salzbergstraße	Berchtesgaden	1317	408		www.obersalzberg.de	Apr–Okt Mo–So 9:00–17:00; Nov–März Di–So 10:00–15:00
+64	Adlergehege Berchtesgaden		Berchtesgaden	1331	482		adlergehege-berchtesgaden.de	Mai–Okt: Di–So 11:00–16:00
+50				1318	615
+36				1312	652
+67	Lockstein			1363	36
+22	Kliniken Südostbayern - Fachklinik Berchtesgaden	Locksteinstraße 16	Berchtesgaden	1402	52	08652 570	www.kliniken-suedostbayern.de/de/leistung/fachklinik-berchtesgaden.htm
+1	Dr. med. dent. Peter Budzisch			1356	52
+31	Alpen Massage	Nonntal 23	Berchtesgaden	1367	57		alpenmassage.de	Termine nach Vereinbarung
+39	Breitwiese	Bergwerkstraße 53	Berchtesgaden	1355	101
+39	Sportplatz Breitwiese			1358	121
+66	Museum Schloss Adelsheim	Schroffenbergallee 6	Berchtesgaden	1397	122	08652 4410	www.berchtesgaden.de/pois/museum-schloss-adelsheim	Mo–Mi zu; Do–So 10:00–16:00
+42	Tennisclub Berchtesgaden			1424	219
+67	Aussichtspunkt am Mooslahnerkopf			1396	366
+55	Golfclub Berchtesgaden			1364	380	08652 2100	www.golfclub-berchtesgaden.de
+67	Marxenhöhe			1472	107
+38	Sportgemeinschaft Au 85 e.V.	Vockenbichlweg 1	Berchtesgaden	1493	619		www.sg-au.com
+39	Sportplatz SG Au			1495	625
+0	Praxis Dr. Neuhaus	Roßfeldstraße 22	Berchtesgaden	1521	634		hausarzt-neuhaus.de
+67	Salzburgblick			1585	195
+67	Lärchecker Wand			1618	580
+60	Bogenschießplatz			1704	764
+38	SG Scheffau-Schellenberg	Doffenleitenweg 3		1755	665
+40	Freibad Marktschellenberg			1850	451
+30	Homöopathische Praxis Sabine Waldherr-Bliem	Marktplatz 11	Marktschellenberg	1947	472
+67	Denkmal			2138	147

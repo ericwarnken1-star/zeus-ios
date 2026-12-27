@@ -1,0 +1,122 @@
+67	Grenzturm Bömenzien			30	120
+38,60	Schützengilde	Parkstraße 31a	Wittenberge	29	2448
+1	Stefan Wolf			17	2467
+23	Gesundheitszentrum			8	2563
+1	Dr. Jürgen-Walter Schimko			43	2569
+86	KiJuKuZ	Schillerstraße 5a	Wittenberge	4	2606		www.sos-kinderdorf.de/kinderdorf-prignitz/angebote/offene-angebote/jugendkulturzentrum
+39	Schulsportanlage Jahnschule			8	2620
+1	Dr. Christine Pingel			60	2437
+39	Funtasy World	Weisener Straße 31	Wittenberge	136	2476	03877 564 666	www.funtasy-wittenberge.de
+40	Prignitzer Badewelt	An der Schwimmhalle 5b	Wittenberge	67	2585
+33	Clever Fit	Lindenberger Straße 12	Wittenberge	169	2359	03877 5645484		Mo–Fr 7:00–23:00; Sa–So 8:00–20:00
+66	Heimatstube			319	1578
+44				389	558
+36				389	560
+38	VSB Schnackenburg e. V.	An der Brücke 1	Schnackenburg	360	661		vsb-schnackenburg.beepworld.de
+66	Grenzlandmuseum Schnackenburg	Am Markt 4	Schnackenburg	370	677			Apr–Okt: Mo–So 10:00–17:00
+67	Aussichtsturm Schnackenburg			358	716
+67	Grenzturm			497	200		http://www.grenzstreife.de/Grenztruppen/Tuerme_I/tuerme_i.html
+64	Tierpark Perleberg	Wilsnacker Chaussee 1	Perleberg	613	3593	03876 789892	www.tierparkperleberg.de
+78	Bühne			587	3593
+66	Jahn-Gedenkstätte			723	980		http://www.jahn-museum.de/index.php/gedenkstaetten/lanz-geburtshaus
+56	Sportpferde Bruhns	Lindenallee 13	Lanz	748	1296		sportpferde-bruhns.de
+39	Turnhalle			727	3470
+66	DDR-Geschichtsmuseum	Feldstraße 98a	Perleberg	732	3527	03876 616393	http://www.ddr-museum-perleberg.de	Do, Fr 10:00–13:00; Feiertag, Sa, So 13:00–16:00
+0	Schmidt			721	3536
+66	Oldtimermuseum			733	3636			So 14:00–17:00
+1	Zahnärztliche Gemeinschaftspraxis			749	3671	03876 612572	http://www.implantate-glatz.de	Nach Vereinbarung
+50	Scaterpark			696	3706
+40	Freibad Perleberg	Karlstraße 15	Perleberg	698	3724		www.gwg-perleberg.de/schwimmbad
+22	Kreiskrankenhaus Prignitz			735	3738	03876 30 30	www.krankenhaus-prignitz.de	Immer offen
+39	Rolandhalle	Karl-Liebknecht-Straße 14	Perleberg	786	3533
+39	BÄNG-Halle	Lindenstraße 19	Perleberg	767	3548
+66	Stadt- und Regionalmuseum Perleberg			762	3610	03876 781422	www.stadtmuseum-perleberg.de	Di–Fr 10:00–16:00; So 11:00–16:00
+80	Moviestarkino Perleberg	Wollweberstraße 10	Perleberg	751	3624	03876 6186425	www.moviestarkino.de/perleberg
+72	BONA Stadtbibliothek Perleberg	Puschkinstraße 14	Perleberg	770	3648	03876 612927	www.stadtbibliothek-perleberg.de
+73	Kreismusikschule			763	3671		www.landkreis-prignitz.de/de/kreismusikschule/startseite_kms.php
+23	Ärztehaus am Krankenhaus			757	3724
+57	Segelverein Lenzen e.V.			997	12
+60	Schützengilde Lenzen/Elbe von 1848 e.V.			975	38
+67	Rudower Seeblick			1127	450			Immer offen
+44				1061	4028
+22	Haus Klein Linde		Groß Pankow (Prignitz)	1094	4450		www.suchthilfe-brandenburg.de
+45				1269	3211
+44				1404	2089
+53	Dahses Kuhstall			1356	2830
+70	Escaperoom: Die Akte "Mellen"	Karstädter Straße 19	Lenzen (Elbe)	1525	888		scen.ar/io/SCN2GH	Mo–So 10:00–22:00
+56	Reitplatz Blüthen			1623	3068
+66	Pfarrhausmuseum Blüthen	Lindenstraße 20	Karstädt	1635	3106		pfarrhausmuseum.de
+40	Freibad Karstädt			1657	2529
+0	Dr. med Conrad Staeck	Pröttliner Hauptstraße 25	Karstädt	1973	791	03878850423	www.gemeinde-karstaedt.de/verzeichnis/visitenkarte.php?mandat=20516
+56	Pferde und Ferienhof Schörfke			2345	1671	03878850813	www.xn--pferdehofschrfke-xwb.de
+86	Begegnungsstätte Speicher	Parkstraße 8	Dambeck	2381	2684
+64	Elefantenhof Platschow			2534	3456		www.elefantenhof-platschow.de
+45				2747	674
+86	KUK (Kultur- und Kommunikationszentrum)			2662	2181
+86	Mehrgenerationenhaus "Fritz Reuter"	Kießerdamm 19a	Grabow	2807	629
+66	Museum Grabow	Marktstraße 19	Grabow	2799	629			Di, Fr 9:00–11:00; Mi, So, Feiertag 14:00–16:00
+86	Jugendclub			2808	630
+1	Birgit Zahn			2766	635
+29	FUSSPFLEGE Finja Maehden			2787	635			Termine nach Vereinbarung
+86	Bürgercenter			2791	640			Mo, Di, Do, Fr 9:00–12:00, Di 14:00–16:00, Do 14:00–18:00
+38	Die Grabower Grizzlys (Zur Bärenhöhle)			2783	647
+40	Waldbad Grabow	Goethestraße 29	Grabow	2890	686		www.grabow.de/stadt-grabow/waldbad/
+46				2900	687
+46				2881	693
+67	Aussichtsturm Ruhner Berge			2971	4047
+68	Sand			3144	1100
+33	meck.Power	Garnisonsstraße 3	Ludwigslust	3200	33
+60	Schützenverein LWL			3300	213		www.sv-lwl.de
+45				3434	4143
+67	Blick über die Felder			3628	1843
+39	Stadion der Lederwerker			3726	903
+50	Skaterfläche			3721	918
+39	Sporthalle Zur Kuhdrift	Zur Kuhdrift 1	Neustadt-Glewe	3746	940
+23	MVZ Neustadt-Glewe			3827	783
+72	Stadtbilbiothek			3834	851
+66	Burgmuseum			3817	859		www.neustadt-glewe.de/verzeichnis/objekt.php?mandat=32080
+33	fit plus			3824	869		neustadt-glewe.fitplus-club.de
+72	Bibliothek Neustadt-Glewe	Thälmannstraße 17a	Neustadt-Glewe	3785	898
+30,25	Ostheopathie Schön			3772	919		osteopathie-schoen.de
+33	gympod Neustadt-Glewe			3786	938
+1	Mandy Wagner	Neuhöfer Straße 1a	Neustadt-Glewe	3794	941
+62	Paint Park Wöbbelin	Am Funkamt 10	Wöbbelin	3949	190		http://paint-park.de
+36	Sportanlagen			3896	692
+68	Barracuda Beach			3914	770
+45				3919	780
+44				3927	781
+46				3917	788
+68	Hohes Ufer			3934	3825
+66	Mahn und Gedenkstätten Wöbbelin			3990	33
+79	Freiluftbühne			4122	3538
+57	Wasserwanderrastplatz Neuburg			4089	4172
+50				4247	3186
+39	Weststadt Sporthalle	Geschwister-Scholl-Straße 1a	Parchim	4247	3220
+42	Tennishalle Parchim			4194	3243
+45				4200	3249
+39	Sporthalle Gymnasium			4212	3275
+50				4203	3400
+45				4193	3402
+80	Moviestar Parchim	Gneisenaustraße 2	Parchim	4208	3403
+86	Haus der Jugend	Dragonerstraße 1	Parchim	4195	3408
+45				4249	3440
+72	Stadtbibliothek Parchim	Putlitzer Straße 57	Parchim	4244	3470	03871 7 14 40	www.fachstelle-mv.de
+7	Dr. Jörg Menschikowski	Buchholzallee 3	Parchim	4235	3487	03871 21 27 60	www.hno-praxis-menschikowski-parchim.de
+1	Dr. Susann Behrens			4227	3490
+40	Waldbad Dreenkrögen			4259	74
+86	AJP	Schwarzer Weg 10	Parchim	4281	3178
+46				4335	3291
+79	Kulturmühle Parchim - Theater & Museum	Fischerdamm 2	Parchim	4262	3438		www.mecklenburgisches-staatstheater.de/start.html
+39	Sporthalle am Fischerdamm	Am Fischerdamm 1	Parchim	4253	3440
+39	Sporthalle der Fritz Reuter Schule			4267	3448
+32	Herzhebamme Marie	Schuhmarkt 4a	Parchim	4270	3473
+22	Asklepios Klinik Parchim			4299	3541	03871 37 0	www.asklepios.com/parchim	Immer offen
+46				4256	3660
+45				4319	3666
+40	Freibad			4363	3540
+57	Parchimer Segelfreunde			4357	3541
+40	Cafe am Wockersee			4403	3571
+67	Fangelturm			4597	4050
+66	Pingelhof			4687	2431
+86	Jugendförderverein Parchim/Lübz e.V.	Dargelützer Weg 15c	Parchim	4679	3482		www.jfv-pch.de
+45				4675	3489

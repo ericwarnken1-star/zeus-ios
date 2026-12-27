@@ -1,0 +1,979 @@
+38	MTG MOTOR - TOURISTIK - GEMEINSCHAFT KIEFERSFELDEN e.V.			1116	1464
+79	Ritterschauspiele Kiefersfelden	Theaterweg 7	Kiefersfelden	1094	1827	08033 976545	http://www.ritterschauspiele-kiefersfelden.de
+24	Physiotherapie Herrmann			1077	1895
+40	Innsola	Rathausplatz 5	Kiefersfelden	1123	1898	08033 976530		Mo 18:00–22:00; Di–Fr 11:00–22:00; Sa, So 9:00–22:00
+33	NOW FIT	Bahnhofstraße 32	Kiefersfelden	1100	1903			Immer offen
+66	Industriemuseum Blaahaus	Innstraße 52	Kiefersfelden	1075	1951		industriemuseum-blaahaus.de/de/das-museum	Do, So 14:00–17:00
+79	Kieferer Puppentheater			1158	1897
+49	Gamsblock			1200	2002		gamsblock.de
+46				1276	1898
+40	Strandbad Luegsteinsee			1403	1704
+40	Wasserrutsche			1405	1712
+46	Beachvolleyball am Luegsteinsee			1421	1714
+66	Museum im Burgtor			1442	1756			Di 14:00–18:00; Fr 14:00–18:00; Okt–Apr zu
+49	Waldseilgarten Oberaudorf			1495	1488	0157 88211389	www.waldseilgarten-oberaudorf.de
+24	KaiserPhysio	Sankt-Josef-Spital-Straße 6	Oberaudorf	1469	1699
+79	Freilichtbühne Oberaudorf			1496	1714
+39	Sport Schweinsteiger			1489	1721			Mo–Do 9:00–12:30, 14:30–18:00; Fr 9:00–12:30, 14:00–18:00; Sa 9:00–12:30
+23	Heilpraxis Bernhardt			1487	1721
+33	X-Pack Fitnessstudio			1491	1722
+29	Podologie & Kosmetik Fabienne Philipp	Oberfeldweg 12		1455	1724	08033 3085334	www.podologie-philipp.de	Mo–Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–12:00
+72	Pfarr- und Gemeindebücherei Oberaudorf			1470	1724	0151 10556761		Di, Do 16:00–18:00; So 10:00–11:00
+24	Physio Angerer			1494	1725			Mo–Do 8:00–12:00, Mo 14:00–17:00, Di 15:00–18:00, Mi 14:00–18:00
+24	Physiotherapie im Sportwerk			1514	1731		www.physio-sportwerk.de
+33	Bea's Fitness	Rosenheimer Straße 30	Oberaudorf	1515	1733		www.beas-fitness.de	Mo–Fr 6:00–21:30; Sa–So 6:00–20:00
+48	Schulturnhalle			1460	1736
+42	Casa Padel Wilder Kaiser	Sportplatzstraße 19	Oberaudorf	1466	1809		http://www.tennisland-wilder-kaiser.de
+44				1587	1544
+23	Medizinisches Versorgunszentrum InnMed	Bad-Trißl-Straße 73	Oberaudorf	1575	1547
+22	Klinik Bad Trissl	Bad-Trißl-Straße 73		1580	1547		www.klinik-bad-trissl.de
+56	Reitanlage Angerer			1554	1788
+60	Sportanlage Gustl Braun			1730	74
+23	Praxis Hans Schönberger			1737	135			Nach Vereinbarung
+72	Gemeindebücherei			1735	146		gemeinde.bayrischzell.de/de/leben/oeffentliche-einrichtungen/gemeindliche-einrichtungen/buecherei	Mo, Do 15:00–17:00
+80	Kino			1739	150
+2	Kieferorthopädische Praxis Dr. Hans H. Hoffrogge			1730	155
+1	Dr. med. dent. Harald Pechtl			1730	156			Mo 8:00–12:00, 16:00–19:30; Di, Do 8:00–12:00, 14:00–17:00; Mi 8:00–12:30; Fr 8:00–12:00
+67	Felix-Köpfl			1727	1477
+67	Pavillon			1652	1605
+55	GC Reit im Winkl			1741	4483	+43 5375 628535	www.gcreit.de
+41	FC Reit im Winkl	Tiroler Straße 25a	Reit im Winkl	1749	4676
+42	Harry's Tenniscamp	Am Tennispark	Reit im Winkl	1721	4862
+67	Nogg			1820	20
+23	Dr. univ. med. Jürgen Rottmann			1751	108			Mo, Mi, Fr 9:00–12:00, 16:00–18:00; Di, Do 9:00–12:00
+30,25	Heilpraktikerpraxis Volker und Florian Müller	Kranzerstraße 13	Bayrischzell	1767	123	08023 733
+40	Warm-Freibad		Bayrischzell	1762	148		gemeinde.bayrischzell.de/de/leben/oeffentliche-einrichtungen/gemeindliche-einrichtungen/freibad	Mo–So 8:00–19:00
+45				1757	149
+24,25	Die Behandler	Sudelfeldstraße 33	Bayrischzell	1761	205		www.diebehandler.com
+67	Dreifaltigkeit			1814	1334
+67	Jochstein			1821	1342
+38	WSV Reit im Winkl e.V.	Tiroler Straße 35	Reit im Winkl	1753	4666		wsv-reitimwinkl.de
+1	Dr. Karl Scherer			1759	4700	08640 8406
+0,10	Dr. med. Behr & Kollegen			1778	4700	08640 1333	www.aerztehaus-reit-im-winkl.bayern	Mo–Fr 8:00–12:00, 16:00–18:00; Feiertag zu
+1	Dr. Peter Neumeier			1778	4700	08640 7979719	www.zahnarzt-chiemgau.de/zahnarzt-dr-peter-neumeier.html	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi 8:00–13:00; Feiertag zu
+31	Praxis für physikalische Therapie	Gartenstraße 9	Reit im Winkl	1763	4701	08640 8800	http://www.massage-funkhauser.de
+24	physio+			1787	4702	08640 9809797	www.physioplus-reitimwinkl.de
+72	Gemeindebücherei	Rathausplatz 1	Reit im Winkl	1776	4703
+31	Massagepraxis Franz Bauer			1764	4703	08640 8675		Mo–Fr 9:00–11:00, 14:00–18:00; Feiertag zu
+24	Dorfpraxis Reit im Winkl	Gartenstraße 3	Reit im Winkl	1757	4707	08649 797470		Mo–Fr 8:00–12:00, 14:00–17:00; Feiertag zu
+31	Entspannung beim Nuihausa			1774	4709	08640 796374	www.nuihausa.de/gesundheit_beauty_reitimwinkl/	Mo–Fr 9:00–12:00, 14:00–18:00; Mi, Sa 10:00–12:00; Feiertag zu
+31	NaturReich	Kirchplatz 2	Reit im Winkl	1781	4711		www.naturreich-wellness.de
+0,10,19	Praxisklinik Reit im Winkl	Weitseestraße 8	Reit im Winkl	1763	4711	08640 985000	www.arzt-reit-im-winkl.de	Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00; Dez–März Sa 10:00–12:00; Feiertag zu
+33	Fitness Stube - Mia san fit in Reit im Winkl	Weitseestraße 16		1757	4713	0157 54272004	fitness-stube.studio	Mo–So 7:00–22:00
+66	Heimatmuseum Hausenhäusl	Weitseestraße 11	Reit im Winkl	1760	4718	08640 80027	www.reitimwinkl.de/heimatmuseum	Jun–Okt: Fr 14:00–16:00
+66	Skimuseum			1791	4721	08640 80020
+39	Turnhalle	Schulweg 3	Reit im Winkl	1790	4723
+40	Freibad Reit im Winkl			1782	4742	08640 8355	http://freibad-reit-im-winkl.de
+46				1782	4753
+67	Chiemseeblick			1844	4864
+66	Müllner Peter Museum	Müllner-Peter-Weg 3	Aschau i. Chiemgau	1900	2625
+67	Gacher Blick			2018	119
+67	Gipfelterrasse			2035	122
+67	Geigelsteinblick			2024	4191		www.peakfinder.org/?lat=47.7025&lng=12.4191&ele=1000&name=Kroatenwiese&zoom=4&dir=284
+67	Taubensee-Blick			1981	4366
+67	Chiemsee-Blick			1963	4449
+67	Flügelschlag			2079	389
+48	Turnhalle TSV Fischbach	Am Wasserfall 8	Flintsbach am Inn	2107	1402
+66	Plättenstadl			2076	1614			Immer offen
+38,56	Pferdezuchtverein oberes Achental			2108	3968
+38,60	SG Hochwand Oberwössen e.V.	Dorfstraße 19	Unterwössen	2075	4807		sghochwand-oberwoessen.de
+67	Wasserfall			2180	60
+56	Ponyreithof Sankt Margarethen	Gembachau 5	Brannenburg	2187	798	08034 2909	ponyreithof.de
+87	Stock-Alm	Sudelfeldstraße 112	Brannenburg	2233	914
+38,42	Tennisclub Brannenburg	Sudelfeldstraße 110	Brannenburg	2237	923
+49	Klettergarten Flintsbach (Sektion C - Kuhwiese)			2176	1231
+49	Klettergarten Flintsbach (Sektion B - Fliegenschieß)			2175	1239
+49	Klettergarten Flintsbach (Sektion A - Steinbruch)			2174	1249
+79	Volkstheater Flintsbach	Theaterweg 2	Flintsbach am Inn	2231	1260	08034 8333
+49	Klettergarten Flintsbach (Sektor Musikwand)			2164	1272
+0	Praxis Dr. Bonke	Lindenweg 4	Flintsbach am Inn	2232	1272	08034 4594	www.drbonke.de	Mo 8:00–18:30; Di, Mi 8:00–16:30; Do 8:00–17:30; Fr 7:30–16:00
+23	Dr. Stefan Dachauer			2208	1279	08034 8183
+23	Wolf Schuck			2206	1282
+39	Sportplatz ASV Flintsbach			2232	1308
+50				2168	3923
+86	Bürgersaal	Schulstraße 4	Schleching	2198	3942
+67	Chiemseeblick			2230	4362
+67	Chiemseeblick			2154	4643
+40	Kleine Pools im Fluss			2259	297
+44				2257	932
+50				2259	934
+83	Gartenbauverein Brannenburg-Flintsbach e.V.			2255	934
+51	Bikespielplatz Brannenburg			2265	939		www.brannenburg.de/erleben-entdecken/radfahren/#bikepark	6:00–22:00
+39	Hauptschulturnhalle	Kirchenstraße	Brannenburg	2338	1003
+39	Realschulturnhalle	Kirchenstraße	Brannenburg	2335	1005
+39	Sporthalle	Kirchenstraße	Brannenburg	2339	1008
+72	Kath. öffentl. Bücherei Degerndorf/Brannenburg			2341	1029
+30	Marinus am Stein	Biberstraße 30	Brannenburg	2265	1102
+63	Flugschule Hochries	Flintsbacher Straße 6	Brannenburg	2322	1118	080346079618	www.flugschule-hochries.de	Mo–Sa 9:00–17:00
+39	Sportpark TSV Brannenburg			2336	1158		http://www.tsv-sportpark-brannenburg.de
+72	Bücherei	Kirchplatz 5a	Flintsbach am Inn	2273	1224			So 10:00–11:00; Mi 15:00–16:00
+66	Pfarrmuseum	Kirchplatz 5a	Flintsbach am Inn	2272	1225	08034 707202	www.flintsbach.de/flintsbach-erleben-und-entdecken/pfarrmuseum.html
+46				2276	1255
+40	Freibad Flintsbach			2268	1256	08034 908574
+40	Freibad Nußdorf	Am Schwimmbad	Nußdorf am Inn	2337	1567	08034 3625
+46				2335	1574
+39	Sportverein Nußdorf e.V			2344	1577
+67	Vogelschau			2316	3940
+30	Naturheilpraxis Beate Sachs	Brandlstraße 21	Schleching	2339	4073	08649 1455	www.naturheilpraxis-sachs.de
+60	Gebirgsschützen Kompanie Wössen-Achental			2314	4498
+87	GTEV			2341	4508		http://gtev-unterwoessen.de
+42	Tennisverein Unterwössen e.V.	Streichenweg 18	Unterwössen	2341	4513		tennis-unterwoessen.de
+0	Hausärztliche Gemeinschaftspraxis Dr. Schmied und Dr. Schrempff	Rathausplatz 5	Unterwössen	2350	4563			Mo–Fr 8:00–12:00, 16:00–18:30
+74	Musikpavillon Unterwössen			2346	4601		www.musikkapelle-woessen.de
+23	Dr. Wiebke Balken	Schmidfeldweg 14	Unterwössen	2286	4624
+87	Motorradclub Unterwössen (MCU)			2256	4665
+73	Musiksfchule Wössen			2299	4674	08641 697938	www.grassau.de/zweigstelle-unterwoessen
+68	Wössner See			2265	4715		www.woessner-see.de
+84	Seegenossenschaft			2257	4728
+44				2407	923
+22	Veramed Klinik am Wendelstein	Mühlenstraße 60	Brannenburg	2392	925		www.veramed.de
+24	Physiotherapie Bichler			2416	992	08034 7088209	www.physiotherapie-bichler.de	Mo–Fr 8:00–12:00, 15:00–18:00; Feiertag zu
+1	Zahnarztpraxis Dr. med. dent. Udo Bloching			2389	1022	08034 2988	www.bloching.net
+26	Praxis für Ergotherapie Sabine Stephan			2448	1024	08034 7056910
+27	Logopädie Fredriksdotter			2375	1039	08034 9088661	www.sprache-logopaedie.de
+72	Pfarrbücherei			2360	1039			Mo 10:00–11:00, 16:00–19:00, Do 15:00–18:00, So 11:00–12:00
+0	Dr. Leticia Siqueira-Kroder			2374	1042	08034 4222
+52				2362	1047
+36				2362	1048
+28	Psychosomatik im Inntal Dr. med. Andrea Buchberger			2403	1051	08034 6368447
+28	Dr. rer. nat. Anja Gottschalk Psychologische Psychotherapeutin			2403	1052	0176 44729277	www.dr-anja-gottschalk.de
+4	Kinderarztpraxis Brannenburg	Rosenheimer Straße 23	Brannenburg	2364	1053	08034 3577	www.kinderarztpraxis-brannenburg.de	Mo–Mi 8:00–12:00, 14:00–17:00; Do 8:00–11:00; Fr 8:00–12:00, 14:00–16:00; Sa–So zu
+0	Dr. med. Volker Winkelmann			2365	1053	08034 8222	www.allgemeinarzt-brannenburg.de
+3	Dr. med. Christian Döring			2364	1053	08034 3368
+8	Praxisgemeinschaft Inntal			2365	1054	08034 706830	http://www.orthopaediepraxis-inntal.de
+0	Dr. med. Christine Grübler			2364	1054	08034 3546
+24	Therapiezentrum Reuter			2373	1054	08034 309430	www.therapiezentrum-reuter.de	Mo–Do 8:00–20:00; Fr 8:00–17:00; Feiertag zu
+30,25	Praxis für Osteopathie			2364	1054	08034 9097289	www.osteopathie-brannenburg.de
+30	Sandra Kaltschmid, Angelika Ißlinger			2364	1054
+33	Generations	Rosenheimer Straße 19	Brannenburg	2360	1058	08034 7096210	www.generations-fitness.de	Mo–Fr 6:30–23:00, Sa, So 9:00–21:00; Feiertag 9:00–21:00
+17	Urologie in Rosenheim Praxis Inntal/Brannenburg			2356	1060	08034 4714	www.urologie-in-rosenheim.de
+28	Psychotherapie Barbara Sachse			2379	1061	08034 6079944	www.psychotherapie-sachse.de
+1	Zahnarzt Heinrich Oberländer			2358	1061	08034 9250
+36				2446	1068
+30	Homöopathischer Arzt Dr. med. Peter Regehr			2375	1071
+30,25	Praxis für Osteopathie Eva-Maria Schäfer			2351	1075	08034 708763
+38	Sportheim S.V. Unterwössen	Zollweg 17	Unterwössen	2352	4511		svunterwoessen.de
+39	SV Unterwössen e.V.	Zollweg 17	Unterwössen	2351	4514		svunterwoessen.de
+46				2353	4522
+45				2358	4522
+39	Turnhalle Unterwössen	Zollweg 13	Unterwössen	2360	4526
+28	Psychotherapie Dr. Stein	Rathausplatz 5	Unterwössen	2350	4564		www.arzt-uw.de/index.php/psychotherapie-info
+33	Oberauer	Hauptstraße 48	Unterwössen	2372	4569	08641 8217	http://www.edelweiss-unterwoessen.de/fitness/
+38,55	GC Unterwössen e.V.			2361	4573
+5	Andreas Katzemich			2458	1009	08034 4900	hautarzt-katzemich.de	Mo, Di, Do, Fr 8:00–12:00; Mo, Di, Do 13:00–17:00; Feiertag zu
+1	Dr. Kathrin Thamm, Dr. Wolfgang Giess, Zahnärztliche Gemeinschaftspraxis			2459	1014	08034 4525	http://www.thamm-giess.de
+63	Nordoststart			2483	2507
+67	Auerhahnwandlblick			2462	4010
+67	Teufelsstein			2470	4063
+67	Kaiserblick			2522	4319
+67	Minaruh			2548	4516
+22	Chiemgau Klinik Marquartstein		Marquartstein	2486	4601	08641 6290
+42	TSV Marquartstein Tennis & Stockschießen		Marquartstein	2506	4617		tennis-tsv-marquartstein.de
+45				2514	4644
+46				2514	4648
+45				2525	4695
+39	Sportanlage Großholzhausen			2586	764		www.asv-grossholzhausen.de
+40	Freibad Großholzhausen			2604	786
+40	Schwimmbad Großholzhausen			2598	787
+56	Koasa Hof			2637	806		www.reiten-fuer-die-seele.com
+46				2611	1345
+40	Freibad Roßholzen			2568	1870
+67	"Das Gipfelkreuz"			2575	3507		www.br.de/mediathek/video/video/das-gipfelkreuz-100.html
+65	Märchen-Erlebnispark Marquartstein	Jägerweg 14	Grassau	2647	4380	08641 7105	www.maerchenpark.de
+45				2613	4386
+84	Außenstelle Sportfischerverein Grassau			2559	4470
+0	Dr. Bader	Loitshauser Straße 33a	Marquartstein	2622	4561			Mo, Mi–Do 8:00–12:00; Di 8:00–12:00, 17:00–19:00; Fr 8:00–12:00, 14:00–16:00
+45				2575	4583
+44				2593	4610
+0,25	Arztpraxis Dr. Miriam v. Legat	Pettendorfer Straße 1	Marquartstein	2589	4614
+67	Windeck			2571	4772
+23	Haus Schwarzenberg	Schwarzenbergstraße 17	Bad Feilnbach	2703	28		www.suchthilfe-chiemgau.de
+23	Blumenhof Klinik	Breitensteinstraße 10	Bad Feilnbach	2738	32
+39	Ineofit GmbH & Co. KG	Kufsteiner Straße 18	Bad Feilnbach	2740	61		ineofit.de
+72	Bücherei Bad Feilnbach			2729	63		www.buecherei-bad-feilnbach.de	Di, Fr 16:00–18:00
+1	Die Feilnbacher Zahnärzte	Kufsteiner Straße 26	Bad Feilnbach	2734	71	08066 1350		Nach Vereinbarung
+0	Hausärzte Bad Feilnbach	Kufsteiner Straße 36a	Bad Feilnbach	2732	79	08066 231	www.hausarzt-feilnbach.de	Mo, Di, Do 8:00–16:30; Mi 8:00–18:00; Fr 8:00–13:00; 24. Dez, 31. Dez zu; Feiertag zu
+79	Pavillon im Kurpark			2740	95
+77	Volkshochschule Bad Feilnbach			2742	99
+66	Urweltmuseum	Steinbrucker Straße 4	Raubling	2681	660	08034 1894	http://www.urweltmuseum.com
+79	Pfarrstadl	Pfarrhofweg 6	Raubling	2659	808
+1	Dr. Ossmann und Dr. Böhm	Marktplatz 32	Neubeuern	2749	1378	08035 4555	www.zahnaerzte-neubeuern.de
+67	Haschlberg			2731	1385
+66	Innschifffahrtsmuseum	Marktplatz 4	Neubeuern	2745	1388	08035 2165	neubeuern.de	Apr–Sep: Di–Do 10:00–14:00, Sa 9:00–12:00, Okt–März: Di, Do 10:00–14:00
+23	Klinik Sonnenbichl (Mutter-Kind-Kurklinik)	Am Sonnenbichl 1	Aschau im Chiemgau	2714	3148		www.klinik-sonnenbichl-aschau.de
+0	Hausarztraxis Dr. Kroeger	Zellerhornstraße 33	Aschau im Chiemgau	2748	3201	08052 717
+64	Falknerei Burghohenaschau			2650	3214	08052 951 691	http://www.falknerei-burghohenaschau.de
+66	Prientalmuseum			2659	3215
+72	Haus des Gastes	Kampenwandstraße 36	Aschau im Chiemgau	2736	3244			Mo–So, Feiertag 9:00–18:00
+1	CHIEMGAU LACHT Zahnärzte | Standort Aschau	Kampenwandstraße 37	Aschau im Chiemgau	2733	3252	08052 1636	chiemgau-lacht-zahnaerzte.de/standort-aschau/	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+49				2661	3437
+63	Drachenflugrampe Oststart			2674	4210		www.dfca.eu
+67	Zeppelinhöhe			2726	4343
+67	Chiemseeblick			2680	4396
+46				2734	4616
+42	Tennisplatz vom Tennis-Club Staudach-Egerndach.			2740	4838
+23	Psychosomatische Praxis Mangfalltal	Kufsteiner Straße 1	Bad Feilnbach	2753	25
+23	Dr. Kunrady Thong-Wach	Kufsteiner Straße 1	Bad Feilnbach	2753	26	08066 88 59 20
+39	Jenbachhalle	Ackerpointstraße 9	Bad Feilnbach	2810	50
+46				2763	80
+40	Freibad Bad Feilnbach			2770	85	08066 906578
+67	Vogelbeobachtungsstation			2830	483
+46				2810	1039
+45				2819	1049
+49				2759	1394
+45				2760	1395
+42	TSV Neubeuern e.V.			2790	1406
+42	Tennishalle Neubeuern	Am Sportplatz 6	Neubeuern	2776	1422	08035 2163
+56	Reitanlage Paul			2764	1500		reitanlage-paul.de
+79	Freilichtbühne			2792	1524
+67	Luitpoldeiche			2833	2057
+24	Physiotherapie Bauernschmitt	Birkenweg 23	Samerberg	2789	2078		www.physio-samerberg.de
+0,11	Praxis am Samerberg	Zur Aussicht 32	Samerberg	2832	2093	08032 999910	www.arzt-samerberg.de	Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00
+72	Bücherei			2805	2119			So 9:30–11:00; Do 17:00–18:30
+40	Naturbad Samerberger Filze			2793	2242
+10,11,12	Dr.med. Klement Hinke	Dreilindenweg 19	Aschau im Chiemgau	2806	3164	08052 5106
+45				2763	3169
+41	Sportplatz WSV Aschau			2770	3173		www.wsv-aschau.de
+39	WSV Aschau			2765	3175
+28	Juanita Runte	Sommerstraße 3a	Aschau im Chiemgau	2804	3199
+0	Hausarztraxis Dr. Olbrich, Dr. Pfaller	Feuerhausstraße 4	Aschau im Chiemgau	2788	3231	08052 767		Mo 8:00–16:00; Di, Mi 8:00–12:00; Do 8:00–15:00; Fr 8:00–11:00
+24	Schindler, Schmid Physiotherapie	Bahnhofstraße 20	Aschau im Chiemgau	2785	3243	08052 59 85
+24,25	Katrin Hoffmann Physiotherapie und Osteopathie	Bahnhofstraße 1	Aschau im Chiemgau	2807	3246	08052 956521	physiohoffmann.de
+1	Zahnmedizin Jens Robanske	Bahnhofstraße 1	Aschau im Chiemgau	2808	3247	08052 9571240	http://www.dr-robanske.de
+0	Hausärzteliche Gemeinschaftspraxis im Ärztehaus Aschau	Bahnhofstraße 5	Aschau im Chiemgau	2802	3250		www.hausarztpraxis-aschau.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Fr 8:00–15:00; Feiertag zu
+24	Quadratus Physio	Kampenwandstraße 15	Aschau im Chiemgau	2760	3251	08052 956099	www.quadratusphysio.de
+22	Orthopädische Kinderklinik Aschau	Bernauer Straße 18	Aschau im Chiemgau	2826	3278
+49	Chiemgauer Hochseilgarten			2827	3335		www.chiemgauer-hochseilgarten.de
+46				2831	3341
+40	Naturbad Aschau			2836	3341
+87	Stamm Schwarzer Mustang	Hinterm Bichl 19	Grassau	2779	4381		http://stamm-sma.de
+78	Wolfgang-Sawallisch-Stiftung			2779	4407	08641 6998553	www.sawallisch-stiftung.de
+78	Heftersaal	Theodor-von-Hötzendorff-Straße 3	Grassau	2796	4498	08641 6979660	www.grassau.de/heftersaal-1
+24,25	Körper & Co.			2795	4501	08641 695695		Nach Vereinbarung
+24	AS Physiotherapie Susanne Aschenbrenner			2794	4502	08641 59 69 607		Mo–Fr 8:00–12:00, Di, Do 14:00–16:00
+5	Hautarztpraxis Elena Mertens & Elena Shvets			2794	4503	08641 5555		Mo, Mi 8:15–16:00; Di 8:15–12:30, 14:00–18:00; Do nur nach Vereinbarung; Fr 8:15–12:00
+72	Gemeindebücherei Grassau			2794	4504	08641 694450	buecherei.grassau.de	Mo, Fr, Sa 10:00–11:00; Di 15:00–17:00; Mi 10:00–11:00, 19:00–20:00; Do 17:00–19:00
+6	Dr. med. Anita Dallmann-Kusche			2793	4504	08641 2072		Mo, Di, Do 8:00–12:00, 13:00–16:30; Fr 8:00–12:00; nach Vereinbarung
+0,25,30,28	Praxisgemeinschaft Grassau	Bahnhofstraße 2	Grassau	2783	4522		www.praxisgemeinschaft-grassau.de
+73	Musikschule Grassau		Grassau	2796	4525	08641 697940	www.musikschule-grassau.de	Mo–Do 9:00–12:00
+1	Zahnarztpraxis Gradl & Tengler			2781	4551	08641 2577	zahnarzt-gradl.de	Mo, Do 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–13:00; Fr 8:00–14:00; nach Vereinbarung
+3	Dr. med. Wolfgang Lehnert			2788	4553	08641 3110	dr-lehnert-grassau.de	Mo, Mi 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00; nach Vereinbarung
+73	chiemgau beats			2771	4583	08641 6090415	www.chiemgau-beats.de
+45				2832	4605
+39	ASV Grassau e.V.	Mietenkamer Straße 57	Grassau	2838	4611		www.asv-grassau.de
+38	ASV Grassau Sportheim	Mietenkamer Straße 57	Grassau	2844	4628		www.asv-grassau.de
+42	TCA Tennisclub Achental-Grassau	Mietenkamer Straße 51	Grassau	2838	4631		tca-grassau.de
+50				2840	4632
+87	Integer e.V.			2778	4689		www.integer-grassau.de
+33	BeFit Bodybuilding	Bahnhofstraße 110	Grassau	2784	4702
+0,8,24,5	Ärztehaus AD INTEGRUM			2797	4719
+24	Therapiezentrum RenkMed Grassau	Eichelreuth 7	Grassau	2801	4740			Mo–Fr 8:00–18:00
+0,25	Praxis Dr. Hörterer	Bahnhofstraße 10	Staudach-Egerndach	2795	4851		www.praxis-hoerterer.de	Mo–Fr 8:00–11:30; Mo, Mi, Do 16:00–17:30; Di 17:00–18:30
+29	Claudia Fritzenwenger			2812	4907	08641 592660	podologie-chiemgau.de
+67	Hochwandl			2755	4921
+22	Medical Park Reithofpark			2885	77	08066 18 0
+67	Vogelbeobachtungsstation Schwarzkehlchenpfad			2894	592
+39	FC Nickelheim			2909	707
+77	Volkshochschule Raubling			2890	1101		vhs-rosenheim-inntal.de/Kontakt/cmx644792c123387.html
+72	Gemeindebücherei			2932	1105			Mo–Fr 16:00–18:00, Mi 10:00–11:00, 1. Sa im Monat 10:00–12:00; Feiertag zu
+7	Dr. Roland Airainer			2881	1108	08035 98098	www.hno-raubling.de	Mo 8:30–12:00, 15:00–18:00; Di, Fr 8:30–12:00; Mi 10:00–12:00, 15:00–18:00; Do 8:30–12:00, 16:00–19:00
+0	Dr. Martina Stinshoff			2878	1108	08035 5378	www.arztpraxis-stinshoff.de	Mo, Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 17:00–19:00
+1	Dr. Jörg Tchorz			2880	1110	08035 8180	www.zahnarzt-raubling.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–20:00
+0,10	Dr. Rittner & Kollegen			2915	1114	08035 3232	www.hausarzt-raubling.de	Mo, Do 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00
+35	KwonRo			2923	1136
+0	Dr. Michael Gierlinger	Friedrich-Fuckel-Straße 4	Raubling	2918	1141	08035 2025		Mo–Fr 8:00–12:00, 15:00–18:00; Di 8:00–12:00; Do 9:00–10:00, 15:00–20:00; Sa 11:00–12:00
+24	Physiolounge Raubling	Friedrich-Fuckel-Straße 4a	Raubling	2917	1142	08035 5009 698	physiolounge-raubling.de
+38	TuS Raubling e.V. Geschäftsstelle			2905	1168		http://www.tus-raubling.de
+38	Vereinsheim TuS Raubling	Rosenheimer Straße 2c	Raubling	2906	1169
+64	Ziegen + Hasen			2915	3311
+40	Natur-Moorschwimmbad Aschau			2903	3322
+66	Museum Salz & Moor	Klaushäusl 11	Grassau	2850	4269	08641 4008 18	www.grassau.de/klaushaeusl	1. Mai–15. Okt: Feiertag, Di–So 10:00–17:00
+38,55	Clubhaus Golffreunde Achental			2904	4565
+55	Golf Resort Achental			2909	4614	08641 401717	www.golf-resort-achental.com/golf-hotel-chiemsee/	8:00–21:00
+67	Vogelbeobachtungsstation Braunkehlchenpfad			2962	627
+66	Fuizn Museum			2993	725
+87	Nicklheimer Torfkulturverein D´Fuizler			2985	730		http://www.fuizler.net
+56	Nadine's Reit- und Therapiestall		Raubling	2998	1044	01522 3940476
+8	opm Inntal	Rosenheimer Straße 35	Raubling	2957	1196	08035 965660	www.opm-inntal.de	Mo–Do 9:00–18:00; Fr 9:00–14:00
+41	Vereinsheim Fußball			2953	1623
+39	Turner Hölzl	Georg-Wiesböck-Platz 1	Rohrdorf	2955	1634
+0	Biller	Angermühlstraße 4	Rohrdorf	2993	1646	080325201	www.dr-biller.com	Mo–Fr 7:30–9:00, Mo, Di, Do, Fr 13:30–17:30, Mo, Do 17:30–18:30
+74	Musikkapelle Rohrdorf	Bgm.-Tischner-Platz 1	Rohrdorf	2997	1679		www.mk-rohrdorf.de
+66	Bauernhausmuseum	Bgm.-Tischner-Platz 4	Rohrdorf	2998	1687		achentaler-heimathaus.byseum.de	Mai–Okt: Sa 14:00–17:00
+72	Gemeindebücherei Höhenmoos			3040	2214
+45				3029	2833
+23	Christine Pfaller	Simsseestraße 10	Frasdorf	3037	2843	08052 5641	praxis-dr-pfaller.de
+1	Georg Gemeinhardt	Simsseestraße 6	Frasdorf	3036	2848	08052 991 14	www.zahnarzt-frasdorf.de
+66	Dorf- und Höhlenmuseum	Schulstraße 7	Frasdorf	3024	2857	08052 179625	frasdorfmuseen.de	Jul–Aug: So 16:00–18:00; Okt–Jul: letzter So im Monat 16:00–18:00
+56	Farbinger Hof			3042	3933
+67	Aussichtsplattform Kendlmühlfilzen			2988	4478
+30	Michael Scheidle			2969	4753			Nach Vereinbarung
+33	NOW-FIT Fitnessstudio Raubling			3052	1193	08035 9579 110	www.now-fit.at/raubling/	Mo–Fr 9:00–21:00; Sa–So, Feiertag 9:00–19:00
+46				3100	1368
+42	Tennisclub Lauterbach			3112	1881
+27,25	Praxis am Chiemsee			3121	3728		praxis-am-chiemsee.de
+1	Dr. Hartmut Dick	Chiemseestraße 19	Bernau am Chiemsee	3139	3754	0805189130
+23	Ärztezentrum	Kastanienallee 1	Bernau am Chiemsee	3148	3763
+25,8	Orthopädische Privatpraxis Dr. Beckert	Kastanienallee 1	Bernau am Chiemsee	3148	3763		orthopaedie-chiemsee.de	Mo, Mi, Fr 8:00–13:00; Di, Do 13:00–18:00
+0,10	Dr. med. Flaischlen	Kastanienallee 1	Bernau am Chiemsee	3149	3764	080517594	www.allgemeinmedizin-bernau.de	Mo–Fr 8:00–12:00; Mo 15:00–20:00; Do 15:00–19:00
+0	Dr. med. Rupert Althaus + Dr. med. Darko Zagorac	Kastanienallee 1	Bernau am Chiemsee	3148	3764		internisten-bernau.de
+54	Minigolfplatz Bernau			3109	3767		www.chiemsee-kaufmann.de
+40,37	Hallenbad BernaMare	Erlenstraße 14	Bernau am Chiemsee	3082	3787	08051 7230	www.bernau-am-chiemsee.de/de/bernamare-1	Mi–Fr 14:00–21:00; Sa, So 14:00–19:00; Mo, Di zu
+42	Tenniszentrum Bernau			3096	3814
+49	DAV Kletterhalle Bernau	Buchenstraße 17	Bernau am Chiemsee	3094	3818	08051 9614920
+66	Modellautomuseum Bernau	Buchenstraße 17c	Bernau am Chiemsee	3097	3825			Apr–Okt: Fr–So 13:00–17:00; Nov–März: Sa, So 13:00–17:00
+39	Sport- und Mehrzweckhalle	Buchenstraße 19	Bernau am Chiemsee	3102	3830
+33	GYM 2000	Am Anger 32	Bernau am Chiemsee	3130	3878	08051 80931	www.gym2000-bernau.de
+66	Museum Torfbahnhof			3130	4284		www.museum-torfbahnhof.de
+67	Chiemseeblick			3116	4652
+85	Boxer-Klub Rosenheim E.V.		Rosenheim	3160	451		www.bk-rosenheim.de
+55	Golfanlage Patting-Hochriesblick	Patting 1	Riedering	3195	2352	08032 1030	www.golf-patting.de
+1	Mahlstedt			3153	3677	08051 654422	www.zahnarzt-mahlstedt.de
+38,63	Modellflugplatz Übersee			3218	4640
+72	Gemeindebücherei St. Nikolaus	Ringstraße 37a	Übersee	3195	4789	08642 1231		Mai–Okt: Di 17:30–19:00; Mai–Okt: Do 17:30–19:00; Nov–Apr: Di 15:00–17:00; Nov–Apr: Do 17:30–19:00
+36				3217	4802
+52				3216	4809
+0	Hausarztzentrum Übersee	Dorfstraße 4	Übersee	3218	4816		www.hausarztzentrum-uebersee.de	Mo, Di, Do, Fr 8:00–13:00, 15:00–18:00; Mi 8:00–12:00
+0	MVZ Medicus	Grassauer Straße 13	Übersee	3191	4817
+73	Musikschule Übersee			3205	4945
+85	Verein für Deutsche Schäferhunde Ortsgruppe Kolbermoor e.V.			3293	132		www.sv-og-kolbermoor.de
+56	Reitanlage Schlarbhofen			3313	411		http://www.reitanlage-schlarbhofen.de
+39	SV Pang			3260	816
+45				3252	917
+0	Drs. Weber/Feldmann	Panger Straße 26	Rosenheim	3260	953	0803167263	www.hausaerztepang.de	Mo–Fr 8:00–12:00
+72	Katholische Öffentliche Bücherei Pang			3254	999
+23	Gemeinschaftspraxis Dres. Brockmann u. Martin			3263	1003		www.hom-ro-sued.de	Mo 9:00–12:00, 14:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–15:00
+1	Zahnarztpraxis Dr. Karin Eickholt	Aisinger Straße 85	Rosenheim	3291	1073	08031 66990	www.zahnarztpraxis-eickholt.de	Mo, Do 7:30–16:00, Di, Mi 8:30–12:30, Di 14:00–19:00, Fr 8:30–12:30
+38	Skiclub Aising-Pang e.V.	Aisinger Straße 76	Rosenheim	3295	1074	08031 65160	www.skiclub-aising-pang.net
+0,19	Allgemeinarztpraxis Dr. med. S. Wagner & Kollegen	Aisinger Straße 81	Rosenheim	3294	1079	08031 69606	hausarzt-aising.de	Mo–Do 8:00–11:00, Mo 16:00–18:30, Di, Do 15:00–17:30, Fr 8:00–13:30
+36				3299	1095
+38	Vereinsheim ASV Happing	Eichfeldstraße 20	Rosenheim	3326	1304
+39	ASV Happing 1960 e.V.			3332	1318
+33	Cross-Fit Rosenheim	Eichfeldstraße 22	Rosenheim	3328	1325	0177 1966311	www.crossfit-rosenheim.com
+69	RambaZamba Fun-Park			3328	1327		www.rambazamba-funpark.de/rambazamba-fun-park-rosenheim-1/	Mi–Fr 14:00–19:00; Sa–So 10:00–19:00
+69	AirStyle	Eichfeldstraße 22	Rosenheim	3331	1329		www.airstyle-trampolinpark.de	Di–Fr 14:00–19:00; Sa–So 10:00–19:00
+55	City Golf Rosenheim	Moosbachstraße 1	Rosenheim	3337	1384	08031 26697	www.citygolf.de
+46				3322	1408
+68	FKK Happingerau See			3293	1416
+46				3271	1482
+79	Theater-Zelt Ringsgwandl	Tinninger Straße 50	Riedering	3292	2155		e-und-e-ringsgwandl.de
+50				3298	2161
+56	Pferdeabenteuer Pfaffenbichl			3252	2592		pferdeabenteuer-pfaffenbichl.de
+55	Golfplatz Bauernberg			3304	3289
+67	Beobachtungsturm Irschener Winkel			3315	3787
+22	Haus Kampenwand			3301	3802
+22	Medical Park Klinik Chiemsee			3304	3804	0800 6337275	www.medicalpark.de/de/Kliniken_und_Zentren/Chiemsee__Bernau-Felden.html
+46				3313	3808
+57	Chiemsee Bootsverleih			3318	3810
+22	Haus Fraueninsel			3304	3813
+52				3309	3836
+68	Hunde Badestrand			3318	3841
+57	SUP-Verleih Kaufmann	Rasthausstraße 29	Bernau am Chiemsee	3319	3847	080517777	www.chiemsee-kaufmann.de
+72	Gemeindebücherei Bernau	Chiemseestraße 92	Bernau am Chiemsee	3254	3862			Mo, Do 15:30–18:30; Sa 9:00–12:00
+22	Medical Park Klinik Chiemseeblick	Rasthausstraße 25	Bernau am Chiemsee	3336	3917	0800 5800850	www.medicalpark.de/de/Kliniken_und_Zentren/Chiemseeblick__Bernau-Felden.html
+56	Reitanlage Uli Hacker	Aiblinger Au 13a	Kolbermoor	3441	365	08061 69 04	http://www.uli-hacker.de/reitanlage.html
+45				3445	612
+39	Sportanlage Am Rothbachl			3409	612
+45				3412	615
+50	Skate Park Kolbermoor	Am Waldrand 25	Kolbermoor	3416	621
+33	Bavarese	Carl-Jordan-Straße 18a	Kolbermoor	3435	633	08031 299170	www.fitnessclub-kolbermoor.de
+61	Karo Castle	Carl-Jordan-Straße 18	Kolbermoor	3443	638	08031 920363	http://karo-castle.com	Mo–Do 17:00–1:00, Fr 17:00–2:00, Sa 14:00–2:00, So, Feiertag 14:00–1:00, Jun–Sep Sa 16:00–2:00, Jun–Sep So, Feiertag 16:00–1:00
+8	Mangfall Orthopädie			3441	647		mangfall-orthopaedie.de
+1	DAS Rosenheim			3441	647	08031 9418700	www.dasrosenheim.de	Mo–Fr 7:00–21:00; Sa–So 10:00–17:00; Feiertag 10:00–17:00
+0	Mangfallpraxis	Carl-Jordan-Straße 16	Kolbermoor	3442	648	0803199735	mangfallpraxis.de
+28	Heilkunst Vlcek	Fraunhoferstraße 6	Kolbermoor	3407	740		heilarbeit.de
+53	Inn Bowling			3431	853	08031 3040575	www.inn-bowling.de	Mo–Do 16:00–1:00; Fr 16:00–2:00; Sa 10:00–2:00; So 10:00–23:00
+66	Börsen Museum	Dr.-Steinbeißer-Straße 8	Rosenheim	3445	854		www.boersenmuseum.de	Mo–Fr 10:00–17:00
+50				3445	1048
+0	Allgemeinarztpraxis Dr. Kuppler & Dr. Heinz	Mangfallstraße 20	Rosenheim	3435	1114	08031 44488	allgemeinmedizin-rosenheim.de	Mo–Fr 8:00–11:00; Mo 16:00–18:00; Di 15:00–17:00; Do 16:00–18:00; Fr 15:00–17:00
+86	Jugendtreff "Chill Mill"	Happinger Straße 85	Rosenheim	3401	1240			Di–Fr 16:00–20:00
+78	Bürgerhaus Happing	Happinger Straße 83	Rosenheim	3400	1244	08031 237575	www.die-happinger.de
+33	Himmelblau Loft	Isarstraße 2	Rosenheim	3409	1245	08031 9011799	himmeblau.fitness	Mo–Fr 6:00–23:00, Sa–So 9:00–21:00
+1	Zahnarztpraxis Dr. Thomas Schmid	Happinger Straße 98	Rosenheim	3403	1248	08031 354940	www.dr-thomas-schmid.de	Mo–Do 8:30–19:30; Fr 8:30–16:00
+23	Panorama Gesundheitszentrum	Happinger Straße 98	Rosenheim	3403	1248
+0	Hausarztpraxis D. W. Fischer & Kollegen	Happinger Straße 78	Rosenheim	3392	1259	08031 64781	www.arzt-rosenheim.de	Mo, Mi–Do 8:00–16:30; Di, Fr 8:00–13:00
+38,60	Schützengesellschaft Waldfrieden Kastenau			3449	1446		http://kastenauer-schuetzen.de
+38,57	Rudersport-Club Rosenheim e.V.	Ahornstraße 6	Rohrdorf	3353	1537		rsc-rosenheim.de
+58	Tauchclub Octopus	Ahornstraße 6 1/2	Rohrdorf	3359	1545
+1	Dr. Mraz	Rosenheimer Straße 3	Riedering	3387	2071
+23	Gemeinschaftspraxis Dr. Kölbl, Dr. Fichtl, Dr. Niedermeier	Buchenweg 2	Riedering	3372	2098
+38,39	SV Söllhuben			3362	2651		http://www.sv-soellhuben.de
+38,60	Club Kentucky			3362	3364
+50	Skatinganlage Prien			3430	3505
+16	Neurozentrum Chiemsee für Kinder und Jugendliche	Dickertsmühlstraße 17	Prien am Chiemsee	3402	3507	08051 961350	http://www.kinderpsychiatrie-bayern.de
+23	Drs. Tremel, Laub, Granel	Dickertsmühlstraße 19	Prien am Chiemsee	3404	3508		www.kiju-chiemsee.de	Mo–Fr 8:00–11:30; Mo, Di, Do 14:00–16:30
+34,33	Chiemsee Yoga Atelier	Dickertsmühlstraße 19	Prien am Chiemsee	3403	3509	08051 6639983	http://www.yoga-therapie-prien.de	Nach Kursplan, bzw nach Vereinbarung
+38,57	Regatta-Surf-Club Chiemsee			3406	3736
+38,57	Priener Windsurfing-Club			3406	3737
+68	Strandbad Schöllkopf			3362	3743
+68	FKK Chiemsee			3394	4658
+44				3408	4732
+45				3405	4736
+46				3402	4740
+57	parker outdoor			3437	4772
+57	Bootsverleih Feldwieser Bucht			3418	4777	01744147507		Di–So 10:00–18:00; Mo 14:00–18:00
+66	Julius-Exter-Haus	Blumenweg 5	Übersee	3358	4840	08642 895083	www.schloesser.bayern.de/deutsch/schloss/objekte/ub_exter.htm	4. Jul–13. Sep: Sa–So 13:00–17:00
+45				3545	32
+46				3546	33
+23	Fachklinik Ghersburg	Ghersburgstraße 9	Bad Aibling	3518	215	08061 494 0	www.ghersburgklinik.de
+34	Yoga Zentrum Kolbermoor			3505	502		www.yoga-kolbermoor.de
+51	X-Park			3525	517		www.bmx-kolbermoor.de
+40	Freibad Kolbermoor			3476	521
+44				3524	538
+45				3525	541
+41	Turneralm			3532	557
+24	Therapiezentrum Alte Spinnerei			3498	572		www.therapiezentrum-alte-spinnerei.de
+6	Chiemsee Augen Tagesklinik Praxis Kolbermoor			3499	574	08031 4007230	www.chiemseeaugentagesklinik.de
+75	Tanzschule Mangfalltal			3508	575	080314697927	tanzschulemangfalltal.de
+1	Praxisklinik für Oralchirurgie und Implantologie			3499	577		www.praxisklinik-oralchirurgie.de
+0	Hausärzte an der Alten Spinnerei			3503	587
+1	Zahnarzt Michael Bichler	An der Alten Spinnerei 3	Kolbermoor	3503	593	0803191258		Mo 8:30–15:00, Di 8:00–16:00, Mi–Do 8:00–12:30, Mi–Do 15:00–18:30, Fr 8:00–13:00
+1	Zahnärzte Kolbermoor			3480	594		www.zahnaerzte-kolbermoor.de	Termine nach Vereinbarung
+45				3458	622
+46				3450	623
+44				3468	624
+23	Dipl.-Psych. R. Endraß			3499	627		www.endrasspraxis.de/home.html
+73	Musikschule Kolbermoor	Rosenheimer Straße 1	Kolbermoor	3507	628	08031 95776	www.musikschule-kolbermoor.de
+79	Mareis Saal	Rosenheimer Straße 8	Kolbermoor	3501	631
+4	Kinderarztpraxis Dres. Rehe	Friedrich-Ebert-Straße 7	Kolbermoor	3496	644
+0	Dr. med. Bernhard Oberacher			3508	645		aenro.de/Aerzte.php?submenu=x&name=sub173
+66	Heimat- und Industriemuseum	Bahnhofstraße 12	Kolbermoor	3516	646	08031 920485	heimatmuseum-kolbermoor.byseum.de/de/foerderverein	Sa, So 14:00–17:00
+31	Monlaya's Thai-Massagen			3510	647		http://thaimassagen.rocks	Sa 10:00–18:00; Mo–Fr 10:00–19:00
+1	Dr. Schloßer			3510	651		www.zahnarzt-dr-schlosser.de
+77	VHS			3505	653
+33	Lifestyle Ladies			3501	656		www.lifestyleladies.com/standorte/studiodetails/238/83059-kolbermoor-rosenheimer-strasse-22/
+0	Dr. Urbas			3501	656		www.arzt-kolbermoor.de
+24	Impuls Physiotherapie	Carl-Jordan-Straße 9	Kolbermoor	3456	663	08031 357077	www.impulsphysio.de
+1	DentoDoc	Carl-Jordan-Straße 9	Kolbermoor	3454	666	08031 807523	www.dentodoc.de
+72	Stadtbücherei Kolbermoor			3494	685		webopac.winbiap.net/kolbermoor/	Di 10:00–13:00; Di–Fr 14:00–18:30; Sa 10:00–13:00, So, Feiertag zu
+77	VHS			3493	687
+33	Clever fit			3483	773		www.clever-fit.com/fitness-studios/clever-fit-kolbermoor/
+35	Kampfsport Kornhass			3489	789		kampfsport-kornhass.de
+39	Quest Club	Rosenheimer Straße 70	Kolbermoor	3480	800
+23	Dr. Marcus Aicher			3493	803
+33	all inclusive Fitness	Georg-Aicher-Straße 12-16	Rosenheim	3487	886			Mo–Fr 6:00–24:00; Sa–So 7:00–22:00
+49,33	Stuntwerk	Grubholzer Straße 12	Rosenheim	3501	896	08031 79 69 813	stuntwerk-rosenheim.de	Mo–Fr 10:00–23:00, Sa, So, Feiertag 9:00–21:00
+24	Neuro Rosenheim			3505	924		www.neuro-rosenheim.de	Mo, Di, Do 8:00–18:00; Mi 8:00–17:00; Fr 8:00–16:00
+8	Orthopädie-Zentrum Rosenheim	Äußere Münchener Straße 94	Rosenheim	3491	930
+72	Katholische Pfarrbücherei St. Quirinus	Am Gangsteig 1	Rosenheim	3532	968			Di, Fr 16:00–19:00, So 11:00–12:00
+39	MTV Rosenheim			3451	981
+1	Artemis Lemm			3524	1002	08031 44947	www.zahnarztpraxis-rosenheim.de	Mo–Do 8:30–12:30, 14:00–18:00; Fr 8:30–12:30
+1	Dr. Christian Westerhaus	Am Graspoint 73	Rosenheim	3497	1066	0803144424	www.zahnarzt-rosenheim-westerhaus.de	Mo, Di 8:00–13:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+44				3484	1080
+39	ESV Rosenheim			3496	1081
+1	Zahnzentrum Kunstmühle	Kunstmühlstraße 16	Rosenheim	3475	1131		zahnzentrum-kunstmuehle.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00, 13:00–17:00
+70	Black Fox Escape Games	Klepperstraße 18	Rosenheim	3491	1155	08031 5818670	www.blackfoxworld.de/erlebnisse/escape-games	Mo–So 15:00–21:00
+44				3536	1158
+66	Kleppermuseum	Klepperstraße 18d	Rosenheim	3483	1162			Fr 14:00–17:00
+23	Wundzentrum Rosenheim	Luitpoldstraße 4	Rosenheim	3516	1162	08031 8303740	www.wundzentren.de/rosenheim/	Mo–Fr 8:00–17:00; nach Vereinbarung; Feiertag zu
+20	AlpRad	Luitpoldstraße 4	Rosenheim	3516	1163	08031 619950	www.alprad-radiologie.de/alprad-rosenheim	Mo–Fr 7:30–16:30; Feiertag zu
+6	FOKUS AUGE	Luitpoldstraße 4	Rosenheim	3515	1163	08031 381028	www.fokusauge.de
+8	Sportortho Rosenheim	Luitpoldstraße 4	Rosenheim	3515	1164	08031 900 640	sportortho-ro.de/fachaerzte-fuer-orthopaedie/	Nach Vereinbarung
+12	INNternistikum	Luitpoldstraße 4	Rosenheim	3515	1164	08031 35064044	www.innternisticum.de
+1	CHIEMGAU LACHT Zahnärzte MVZ GmbH | Standort Rosenheim	Luitpoldstraße 4-6	Rosenheim	3516	1164	08031 271710	chiemgau-lacht-zahnaerzte.de/standort-rosenheim/	Mo–Do 8:00–18:00, Fr 8:00–16:00
+19	AMOSARO Dr. Sandweg	Luitpoldstraße 4	Rosenheim	3515	1165	08031 2009844	www.amosaro.de	Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00; Feiertag zu
+7	HNO-Zentrum Mangfall-Inn	Luitpoldstraße 4	Rosenheim	3515	1165	08031 12425	hno-mangfall-inn.de/praxis-rosenheim/	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr nachmittag nach Vereinbarung; Feiertag zu
+1	INN TAL MKG	Luitpoldstraße 4	Rosenheim	3515	1166	08031 271700	www.inntal-mkg.de/kontakt/	Mo, Di, Do 8:00–12:00, Mo, Di, Do 13:00–17:00, Mi 9:00–13:00, Mi 14:00–18:00, Fr 8:00–14:00; Feiertag zu
+1	KFO CUBE	Luitpoldstraße 4	Rosenheim	3514	1167		www.kfo-cube.de
+33	McFit			3516	1170
+11	Kardiologie in Rosenheim	Klepperstraße 18a	Rosenheim	3486	1181	08031 16100	www.kardiologie-in-rosenheim.de
+39	Freie Turnerschaft Rosenheim			3465	1182
+38	Vereinsheim Freie Turnerschaft Rosenheim	Klepperstraße 18z	Rosenheim	3463	1193
+8	Orthopädie Rosenheim			3514	1199		ortho-rosenheim.de
+6	Augenzentrum Rosenheim			3516	1200		www.augencentrum.de
+33	Ambulantes Reha- und Gesundheitszentrum Rosenheim	Bahnhofstraße 12	Rosenheim	3514	1200	08031 396760	www.rehazentrum-rosenheim.de	Mo–Do 7:00–20:00, Fr 7:00–16:00
+73	Drum & Percussion School Rosenheim	Am Roßacker 13	Rosenheim	3543	1201
+15,16,28	b ö h m - p e t e r s	Münchener Straße 35	Rosenheim	3532	1204	08031 2213000	www.neurologen-und-psychiater-im-netz.org/aerzte/rosenheim/kns-rosenheim/praxis-b-o-h-m-p-e-t-e-r-s.html
+52				3458	1209
+34	Yoga Schule Rosenheim	Am Roßacker 7	Rosenheim	3549	1213	08031 33419	yoga-rosenheim.de
+35	Shusoku Aikido Schule Rosenheim	Am Roßacker 7	Rosenheim	3549	1213	08031 33419	aikido-rosenheim.de
+0	Dr. med. Martin Sicklinger			3532	1214			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+36				3458	1215
+75	Tanzschule Kordon	Am Roßacker 7	Rosenheim	3548	1216		www.tanzschule-kordon.de
+8	Dr. med. Markus Geyer	Bahnhofstraße 17	Rosenheim	3520	1219	08031 4090205	www.sporthodoc.de	Sprechzeiten nach Vereinbarung
+0,10	Hausarztpraxis Stephan Bautz	Münchener Straße 36	Rosenheim	3535	1219	08031 34737	http://stephan-bautz.de	Mo, Di, Do, Fr 8:00–12:00, Mo 16:00–17:30, Di 16:00–18:00, Do 16:00–18:30
+5	Haut- & Laserzentrum am Salinplatz	Salinstraße 10b	Rosenheim	3521	1221	08031 15322	hautzentrum-rosenheim.de	Mo, Di, Do 8:00–12:00, Mi, Fr 8:00–13:00, Mo, Di 15:00–18:00, Do 15:00–19:00
+23	Dr. Ludwig			3530	1229		www.dr-ludwig-ro.de
+81	H3cke			3547	1229		h3cke.de
+23	Dr. med. Alexander Zwickl	Salinstraße 10	Rosenheim	3523	1232		www.hno-zwickl-rosenheim.de	Mo 14:00–17:00, Di, Do 8:00–12:00, Mi 8:30–13:00, Fr 8:00–13:00, Di, Do 15:30–18:30
+23	Dipl. med. Marion Kleinert			3522	1233		arztpraxis-kleinert.de
+31	Jasmin Thaimassage	Am Esbaum 11	Rosenheim	3548	1234	08031 8075400		Mo–Sa 9:00–19:00
+4	Dr. med. Jost Dieckerhoff	Salinstraße 3	Rosenheim	3524	1237	08031 37555
+75	Tanzschule Kesmarki	Salinstraße 34	Rosenheim	3500	1237	08031 45100	www.kesmarki.de
+1	Salin 11			3509	1242		www.salin11.de
+0	Klecker			3508	1243
+5	Roth			3508	1243
+24	Silke Metzler | Jan Metzler			3509	1243
+15	Granel			3508	1244
+24	Carolin Schulze | Davor Dujic			3508	1244
+1	D-TOX Zahnzentrum - Biologische Zahnmedizin	Salinstraße 11A	Rosenheim	3509	1244			Mo–Fr 8:00–12:00, 13:30–17:00
+70	Escape Room Rosenheim	Münchener Straße 14	Rosenheim	3542	1244	08031 7969360	www.escaperoom-rosenheim.de	Di–Do 12:00–20:30; Fr–Sa 11:30–23:00; So, Feiertag 12:00–22:00
+23	Ärztehaus			3508	1245
+33	Kieser Training			3470	1247	08031 382828	www.kieser-training.de	Mo–Fr 7:30–21:30; Sa, So 9:00–18:00
+78	Kultur+Kongresszentrum Rosenheim	Kufsteiner Straße 4	Rosenheim	3528	1249	08031 365 04	www.kuko.de
+1	Dr. Michael Preißler	Münchener Straße 1a	Rosenheim	3547	1258		www.zahnarzt-preissler.de	Mo–Do 8:30–13:00, 14:00–17:15; Fr 8:15–12:00; Sa, So, Feiertag zu
+3	Dr. med. Heike Ulbrich	Münchener Straße 1a	Rosenheim	3548	1258	08031 17616	www.doktor-ulbrich.de	Mo 7:30–12:00, 13:00–16:30; Di 8:30–12:00, 14:00–18:00; Mi 7:30–13:00; Do 15:00–18:30; Fr 8:30–13:00
+23	Oliver Sauer			3530	1263
+1,2	Dürr			3528	1265
+23	Dr. Eva Kupe-Komoroczy			3528	1265
+80	Kinopolis	Kufsteiner Straße 34	Rosenheim	3507	1268	08031 400800	www.kinopolis.de/ro	Mo–Do 13:30–21:00; Fr–Sa 13:30–23:30; So 10:00–21:00
+5	Haut + Venen Praxisklinik			3532	1271		www.hautaerzte-rosenheim.de
+1	Zahnärzte am Riedergarten	Rathausstraße 18	Rosenheim	3538	1275	08031 381655	www.zahnaerzte-am-riedergarten.de
+87	Tauschbörse Rosenheim e.V.			3517	1283		http://www.tbro.de
+33	All inclusive Fitness			3489	1286	015792613101	www.ai-fitness.de/studios/rosenheim-city	Mo–Fr 6:00–0:00; Sa, So 7:00–22:00
+75	Hermann's Tanzpalast	Kufsteiner Straße 55	Rosenheim	3488	1287	08031 381818	www.tanzpalast.de
+66	Lokschuppen	Rathausstraße 24	Rosenheim	3527	1288	08031 3659036	www.lokschuppen.de	Mo–So, Feiertag 10:00–17:00; 24. Dez, 31. Dez zu
+44				3457	1288
+39	TSV 1860 Rosenheim			3482	1293
+31	PhisioCoaching - Andrea Jobe	Innstraße 18	Rosenheim	3548	1304	08031 380601	physiocoaching-jobe.de
+31	Shiatsu - Christine Pröbstl	Innstraße 18	Rosenheim	3548	1304	08031 220 8745	http://www.shiatsu-proebstl.de
+38	TSV 1860	Jahnstraße 25	Rosenheim	3485	1304
+1	Jürgen Berchtold, Ralf Gutensohn, Lisa-Sophie Triltsch,	Sonnenstraße 3	Rosenheim	3537	1340		www.diefeinekunst.de
+35	Kickboxen Rosenheim	Innstraße 43	Rosenheim	3546	1351	0160 96455189		Mo, Mi 17:30–21:30; Di, Do 18:00–21:30; So 10:00–13:00
+46				3516	1353
+40	Freibad Rosenheim			3522	1360	08031 36 2840	www.swro.de/baeder/freibad.html
+79	Theaterinsel	Chiemseestraße 8	Rosenheim	3533	1375
+79	TAM OST	Chiemseestraße 31	Rosenheim	3509	1380	08031 234180	www.tam-ost.de
+66	Inn-Museum			3548	1411		www.wwa-ro.bayern.de/themen/inn_museum/
+66	Inn-Museum-Freigelände			3543	1428		http://www.inn-museum.bayern.de	Immer offen
+38,57	Bootshaus Kajak-Klub	Eichenweg 40	Rosenheim	3506	1467		www.kajak-klub-rosenheim.de
+57	Kajak-Klub Rosenheim e. V.			3511	1473
+49	Kletterhalle Rosenheim	Finsterwalderstraße 4	Stephanskirchen	3473	1655	08031 8094850	www.kletterhalle-rosenheim.de	Mo–Fr 9:00–22:30; Feiertag, Sa, So 9:00–21:30
+49,33	Boulder-Halle	Finsterwalderstraße 4	Stephanskirchen	3471	1657	08031 8094850	www.kletterhalle-rosenheim.de	Mo–Fr 9:00–22:30; Feiertag, Sa, So 9:00–21:30
+33,34	SimsLab yoga + fitness			3470	1660	0151 12582574	www.simslab.de
+30,25	Naturheilraum Manuela Esterl			3549	2360		www.naturheilraum.net
+60	Kgl. Priv. Feuerschützen Prien	Au 3	Prien am Chiemsee	3527	3349		www.fsg-prien.de
+36				3547	3364
+38,42	Tennis Vereinsheim			3536	3367
+78	Chiemsee Saal	Alte Rathausstraße 11	Prien am Chiemsee	3549	3422		www.tourismus.prien.de/chiemsee-saal/
+75	Wangler			3528	3426
+10,8	Medical Park Kronprinz	Alte Rathausstraße 9	Prien am Chiemsee	3548	3428	08075 91311 0	www.medicalpark.de/de/Kliniken_und_Zentren/Prien_Kronprinz__Prien.html	6:00–20:00
+1	Blattl-Bieling Sybille	Geigelsteinstraße 8	Prien am Chiemsee	3535	3438			Mo–Fr 8:30–12:30, Mo, Di, Do 13:30–17:30
+87	Stamm Alemannen			3510	3441		http://www.alemannen-prien.de
+31	Phatchari Thai Massage Prien	Geigelsteinstraße 12	Prien am Chiemsee	3532	3444	08051 6610092	www.phatchari-massage.de	Mo–Sa 10:00–19:00
+5	Dr. med. Rupprecht von Zumbusch / Dr. Alexandra Grob	Bernauer Straße 22	Prien am Chiemsee	3531	3445	08051 5667		Mo 8:00–15:00; Di 8:00–16:00; Mi 8:00–14:00; Do 8:00–17:00; Fr 8:00–13:00
+0	Hausarztpraxis Dr.med Mario Zöllner	Bernauer Straße 24	Prien am Chiemsee	3528	3445		www.zoellner-prien.de	Mo–Fr 8:00–11:30, Mi 15:00–17:00
+6	Chiemsee Augentagesklinik			3541	3445			Mo–Fr 8:00–12:30, 14:00–17:00
+15	Neurozentrum Prien	Bernauer Straße 12	Prien am Chiemsee	3544	3447	08051 1811		Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–15:00
+1	Raimund Kollarczyk	Bernauer Straße 14	Prien am Chiemsee	3543	3448			Nach Vereinbarung
+27	Logopädie Chiemsee			3526	3450			Nach Vereinbarung
+20	Radiologie Prien			3521	3451	08051965636	www.radiologie-prien.de
+80	Mike's Kino	Bernauer Straße 13a	Prien am Chiemsee	3537	3451	08051 966676	www.mikes-kino.de
+33	X-pack	Am Mühlbach 6	Prien am Chiemsee	3472	3452	08051 6638817	xpack-fitness.de/prien/	Immer offen
+24	Aktiva Medici	Hochfellnstraße 1	Prien am Chiemsee	3520	3453	08051 9656 880	aktiva-medici.de	Mo–Fr 6:30–21:00; Sa 9:00–18:00
+1	Zahnarztpraxis Dr. Wittmann und Kollegen	Postweg 6	Prien am Chiemsee	3546	3457	08051 92142	www.chiemsee-zahnarzt.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; sowie nach Vereinbarung
+1	Dr. Stiebler			3531	3461
+73	Musikschule Prien	Bahnhofplatz 3	Prien am Chiemsee	3546	3464	08051 1470	www.musikschule-prien.de
+6	Chiemsee Augenarzt Praxis	Geigelsteinstraße 26	Prien am Chiemsee	3531	3465	08051 4608	www.chiemseeaugentagesklinik.de/augenarztpraxis-prien/	Mo–Fr 8:30–12:00, 14:30–17:00
+6	Strobel Peters Ladwig	Hochriesstraße 7	Prien am Chiemsee	3537	3468
+30	Andrea Fabel			3538	3468			NachVereinbarung
+1	Dr. med. dent. Schuldenzucker	Hochriesstraße 7	Prien am Chiemsee	3538	3468	08051 5246	zahnarztpraxis-schuldenzucker.de
+87	Stamm Alemannen			3540	3471		http://www.alemannen-prien.de
+77	Volkshochschule			3517	3474
+7	HNO-Praxiszentrum Prien	Hochgernstraße 14	Prien am Chiemsee	3514	3476	08051 961820	www.hno-prien.de	Mo, Di, Do 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–19:00, Mi 8:00–13:00, Fr 8:00–14:00
+33	Mediana	Systemformstraße 1	Prien am Chiemsee	3472	3489		www.mediana-zentrum.de
+57	Bootsverleih Schraml	Harrasser Straße 39	Prien am Chiemsee	3539	3683	08051 4575	www.schraml-chiemsee.de/bootsverleih.html
+46,40	Strandbad Schraml	Harrasser Straße 39	Prien am Chiemsee	3545	3684		www.schraml-chiemsee.de/badeplatz.html
+22	RoMed-Klinik Prien			3500	3686	08051 6000	www.romed-kliniken.de/de/prien/die-klinik-im-ueberblick.htm
+40	Chiemsee Yacht Club	Seglerweg 9	Prien am Chiemsee	3481	3697	08051 2559	www.cyc-prien.de
+67	Ottos Ruh			3543	3876
+67	Pauls Ruh			3538	4096
+68	Schweinebucht			3530	4735
+49	Parker Hochseilgarten	Julius-Exter-Promenade 23	Übersee	3474	4761		parkeroutdoor.com/hochseilgarten-uebersee/
+57	red paddle			3471	4764
+67	Panoramablick über den Chiemsee			3456	4765
+44				3615	4
+33	WellGym	Westendstraße 9	Bad Aibling	3645	6	08061 93 94 988	wellgym.club/wellgym-bad-aibling/	Mo–Fr 6:00–21:30, Sa, So, Feiertag 11:00–17:00
+45				3625	9
+40,37	Lutzis Schwimmschule	Lindenstraße 32	Bad Aibling	3577	23		www.therme-bad-aibling.de/therme/kurse/schwimmkurs
+0	Gemeinschaftspraxis Dr. med. Elisabeth Hörl und Dr. med. Elisabeth Rollhausen			3619	24			Mo–Fr 8:00–11:30, Di 16:00–19:00, Do 16:00–18:00, Mo 16:00–18:00 nur nach Vereinbarung, Fr 16:00–17:00 nur nach Vereinbarung; Sa, So, Feiertag zu
+32	life is growing	Maximiliansplatz 2	Bad Aibling	3620	26		www.die-hebammenpraxis.com
+40	Therme Bad Aibling	Lindenstraße 32	Bad Aibling	3576	27	08061 90 60 200	www.therme-bad-aibling.de	Mo–Do 10:00–22:00, Fr 10:00–22:30, Sa 9:30–22:30, So, Feiertag 9:30–22:00
+24,25	Physio+ Zißler	Maximiliansplatz 2	Bad Aibling	3619	28	08061 54 58	www.physioplus-zissler.de	Mo–Fr 7:30–12:00, 13:00–17:00; Sa, So, Feiertag zu
+40	Freibad an der Therme	Lindenstraße 32	Bad Aibling	3582	28	08061 90 66 200	www.therme-bad-aibling.de/freibad/	Mai–Sep: Mo–So 9:00–20:00
+26	Ergotherapie Christiane Zißler	Maximiliansplatz 1	Bad Aibling	3622	31	08061 938 38 86	ergotherapie-zissler.de	Mo 8:00–20:00, Di, Mi 8:00–18:00, Do 8:00–18:30, Fr 8:00–14:00; Sa, So, Feiertag zu
+59,40	Eishalle Bad Aibling	Lindenstraße 32	Bad Aibling	3573	39		www.stadtwerke-bad-aibling.de/de/Eishalle/	Nov–März: Do 20:00–22:00, Nov–März: Sa 13:30–15:30, 19:15–21:15, Nov–März: So 13:30–15:30
+77	VHS	Heubergstraße 2	Bad Aibling	3559	45
+23	Praxisklinik Frank Daudert	Frühlingstraße 30	Bad Aibling	3629	52	08061 49 78 0	www.prolife-center.de/praxisklinik/kontakt/	Mo–Fr 9:00–12:00, Mo–Do 14:00–17:00; Sa, So, Feiertag zu
+80	Aibvision Filmtheater	Bahnhofstraße 15	Bad Aibling	3621	53	08061 37635	www.kino-aibling.de
+1	Praxis Dr. Stephan Anders	Sedanstraße 3	Bad Aibling	3629	55	08061 24 95	www.dr-anders.de	Mo–Do 8:00–12:00, 14:30–18:00, Fr 8:00–11:00; Sa, So, Feiertag zu
+0	Gemeinschaftspraxis Dr. Christoph und Christine Weimann	Lindenstraße 15	Bad Aibling	3602	61	08061 31 31		Mo, Di 9:00–12:00, 16:00–18:00; Do 9:00–12:00, 17:00–19:00; Fr 10:00–13:00; Sa 10:00–12:00; Feiertag zu
+15	Dr. med. T. Ackermann	Bahnhofstraße 9	Bad Aibling	3624	63	08061 3 63 63		Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00; Feiertag, Sa, So zu
+26	Ergotherapie Felzmann	Bahnhofstraße 9	Bad Aibling	3624	64	08061 982 94 61	www.ergo-herz-hand.de/bad-aibling/	Mo–Fr 8:00–16:00
+23	Ärztehaus Bad Aibling			3623	65		www.xn--rztehaus-bad-aibling-9yb.de
+16,28	Praxis für Psychotherapie	Lindenstraße 2	Bad Aibling	3623	67		http://psychotherapie-in-aibling.de	Nach Vereinbarung
+1	Stefan Sräga	Frühlingstraße 1	Bad Aibling	3650	68	08061 355 69	www.zahnarzt-in-bad-aibling.de	Mo 8:00–12:00, 14:00–20:00; Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+24,25	Fenics	Bahnhofstraße 9	Bad Aibling	3626	68	08061 939 06 14		Mo–Fr 7:00–20:00; Sa, So, Feiertag zu
+24,26,25	Physiotherapie Bahnhofstraße	Bahnhofstraße 5	Bad Aibling	3627	72	08061 93 97 6 96	www.osteopathieundphysio.de
+0	Klaus Weinhart	Meggendorferstraße 9	Bad Aibling	3616	74	08061 2579		Mo, Di, Do 8:00–12:30, 15:00–17:30, Mi 8:00–12:00; Fr, Sa, So, Feiertag zu
+30	Heilpraktiker Armin Schönach und Jürgen Schönach	Meggendorferstraße 7	Bad Aibling	3619	74
+28	Elena Nowotny	Meggendorferstraße 11	Bad Aibling	3608	76	08061 936 95 90
+15,16	Dr. med. Hans Novotny	Meggendorferstraße 11	Bad Aibling	3608	76	08061 34 34 35
+1	Kids-First	Münchner Straße 5	Bad Aibling	3644	79	08061 93 99 242	kids-first.dentist	Mo–Do 8:00–12:00, 13:00–18:00, Fr 8:00–13:30; Feiertag, Sa, So zu
+0	Hausarztpraxis Bad Aibling	Münchner Straße 5	Bad Aibling	3644	79	08061 85 55	www.hausarztpraxis-badaibling.de	Mo–Fr 8:00–12:00, Mo 16:00–19:00, Di 14:00–16:30, Do 16:00–18:00; Feiertag, Sa zu
+0	Privatpraxis Ulrike Richter	Münchner Straße 5	Bad Aibling	3645	80	08061 93 77 207	www.praxisulrikerichter.de	Mo 9:00–16:00, Di, Do 9:00–18:00, Fr 9:00–14:00; Mi, Sa, So, Feiertag zu
+66	Heimatmuseum Bad Aibling	Wilhelm-Leibl-Platz 2	Bad Aibling	3616	82	08061 4614	www.rathaus-bad-aibling.de/Unser-Bad-Aibling/Heimatmuseum
+11,21	Dr. med. Bernhard P. Lorenz	Bahnhofstraße 4	Bad Aibling	3641	83	08061 39 24 0	www.dialyse-mit-herz.de	Mo–Fr 8:00–11:30, Mo, Mi, Fr 15:00–17:00; Sa, So, Feiertag zu
+75	Bad Aiblinger Ballettschule	Münchner Straße 6	Bad Aibling	3646	85	08061 55 35	badaiblinger-ballettschule.de	Nach Vereinbarung
+1	Dr. Florian Kupper	Münchner Straße 4	Bad Aibling	3644	88	08061 33 31	www.zahnarzt-bad-aibling.com	Mo, Di, Do, Fr 8:00–12:30, Mo, Di 13:30–18:00, Mi 8:00–13:30, 14:30–18:00; Feiertag, Sa, So zu
+31	Wang Kam	Irlachstraße 12	Bad Aibling	3631	88	08061 34 98 969	http://thaimassage-wang-kam.de	Mo–Sa 10:00–19:00; Feiertag, So zu
+7	HNO Zentrum Mangfall Inn Bad Aibling	Münchner Straße 2	Bad Aibling	3642	91	08061 93 84 93	hno-mangfall-inn.de/praxis-bad-aibling/	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:30, Di 13:30–16:30; Feiertag zu
+0	Dr. h.c. Zsolt Metzger	Münchner Straße 2	Bad Aibling	3643	91	08061 22 11		Mo–Fr 8:00–12:00, Mo, Fr 15:00–17:00, Di 16:00–19:00, Do 15:00–18:00; Feiertag zu
+1	Dr. med dent. Berit Seher	Münchner Straße 2	Bad Aibling	3644	92	08061 5688	www.zahnaerztin-seher.de	Mo, Mi 11:00–19:00; Di, Do, Fr 8:00–15:00; Feiertag zu
+0,10	Kleoniki Daoula-Find	Färbergasse 3	Bad Aibling	3649	95	08061 82 82		Mo, Di 7:30–12:30, 16:30–19:00; Mi, Fr 7:00–12:30; Do 7:30–13:00; Feiertag, Sa, So zu
+87	Haus und Grund	Marienplatz 11	Bad Aibling	3637	96	08061 30943	www.hausundgrund.de/verein/bad-aibling	Di 17:00–18:30, Fr 13:30–15:00; Feiertag zu
+72	Stadtbücherei	Marienplatz 1	Bad Aibling	3640	96	08061 4901 140	rathaus.bad-aibling.de/bildung-kultur/stadtbuecherei/	Di, Fr, Sa 9:00–13:00, Di, Mi, Do, Fr 14:00–18:00; So, Mo, Feiertag zu
+24	Physio Halser	Marienplatz 9	Bad Aibling	3637	98	08061 34 98 605		Mo, Mi 12:00–20:00, Di, Do, Fr 8:00–17:00; Sa, So, Feiertag zu
+5	Dermatologie Mangfalltal	Marienplatz 8	Bad Aibling	3635	102	08061 28 141 60	dermatologie-mangfalltal.de	Mo–Do 8:00–12:00, Mo, Mi, Do 12:30–15:30; Fr, Sa, So, Feiertag zu
+33	Schilcher Training	Marienplatz 8	Bad Aibling	3635	102		schilcher-training.com
+22	Gesundheitszentrum Klinik St. Georg	Rosenheimer Straße 6 - 8	Bad Aibling	3624	104	08061 398 0	www.klinik-st-georg.de
+31	Mee Dee Thaimassage	Marienplatz 7	Bad Aibling	3637	105	08061 38 98 141	meedee-thaimassage.de	Di–Sa 10:00–19:30; Mo, So, Feiertag zu
+6	Augenpraxisklinik Auro	Rosenheimer Straße 3	Bad Aibling	3634	109	08061 300 53	www.auro-augenpraxisklinik.de/unsere-standorte/augenpraxis-bad-aibling	Mo–Fr 8:00–12:00, Mo–Mi 14:00–17:00, Do 14:00–18:00; Sa, So, Feiertag zu
+10	Zentrum Innere Medizin	Rosenheimer Straße 3	Bad Aibling	3634	109	08061 300 10	www.dr-balan.de	Mo–Fr 7:30–12:00, Mo, Di 14:00–17:00, Do 14:00–16:00; Sa, So, Feiertag zu
+4	Gemeinschaftspraxis Dr. Christian Becker, Isabel Meyer	Kirchzeile 4	Bad Aibling	3641	112	08061 93 58 0	kinderarzt-aibling.de	Mo, Di, Do, Fr 8:00–12:00, 15:00–17:00, Mi 8:00–11:30; Feiertag, Sa, So zu
+0	Dr. med. Gabriele Steinberger	Rosenheimer Straße 13	Bad Aibling	3630	117	08061 88 27		Mo–Fr 8:00–12:00, Di 15:00–17:00, Do 16:00–19:00; Sa, So, Feiertag zu
+86	JiM's Bergwerk			3629	120		www.jims-bergwerk.de	Fr, Sa 20:00–24:00
+18	Rheumazentrum Bad Aibling	Kellerstraße 6	Bad Aibling	3628	127	08061 90 58 0	rz-badaibling.de	Mo–Fr 8:00–12:00, Mo–Do 15:00–17:00; Sa, So, Feiertag zu
+52				3584	130
+36				3589	132
+6	Dr. med. Andrea Straßner, Dr. med. Hubert Straßner	Rosenheimer Straße 42	Bad Aibling	3603	134	08061 8184	www.augenarzt-strassner.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00, Di 14:00–16:00; Feiertag zu
+54	Minigolfplatz Bad Aibling			3581	136	08051 7777	www.chiemsee-kaufmann.de/de/minigolf/standorte.htm#2708	Mo–Fr 13:00–Sonnenuntergang; Feiertag, Schulferien, Sa, So 10:00–Sonnenuntergang; Jul 10:00–Sonnenuntergang; 4.–31. Okt 13:00–Sonnenuntergang; Nov–Feb So 13:00–Sonnenuntergang; März 13:00–Sonnenuntergang
+28	Dipl.psych. Heinrich Schneidzik	Rosenheimer Straße 41a	Bad Aibling	3607	140
+28,30	Dr. Christian Heimerl - Heilpraktiker für Psychotherapie	Rosenheimer Straße 41c	Bad Aibling	3607	142	08061 345 50 97	psychotherapie-heimerl.de
+19	Dr.med. Dieter Galewski	Rosenheimer Straße 41d	Bad Aibling	3609	144	08061 93360		Mo–Sa 8:00–12:00, 14:00–18:00; Mi, Sa 14:00–18:00 zu; Feiertag zu
+19	Dr. med. Daniel Chaudhry	Rosenheimer Straße 55	Bad Aibling	3586	150	08061 3 92 39 26		Mo–Do 8:15–12:00, Di–Do 13:30–17:30, Fr 8:15–12:30; Sa, So, Feiertag zu
+0,10	Dr. med. Frank-Dieter Hellmund	Rosenheimer Straße 47	Bad Aibling	3599	151	08061 36 192	http://www.dr-hellmund.de	Mo–Fr 8:00–11:00, Mo 16:00–19:00, Do 16:00–18:00; Feiertag, Sa, So zu
+1	Birgit Jacoby	Rosenheimer Straße 55a	Bad Aibling	3587	158	08061 49 12 36		Mo, Di, Fr 8:00–13:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–16:00; Feiertag zu
+24	Kurmittelhaus Egger	Rosenheimer Straße 55a	Bad Aibling	3588	159	08061 2526
+8	Praxisklinik Dr. Rohrer	Rosenheimer Straße 55a	Bad Aibling	3587	159	08061 91 777	www.xn--orthopdie-bad-aibling-b2b.de/praxisklinik/	Mo–Fr 8:00–12:00, Di, Do 14:00–17:00; Sa, So, Feiertag zu
+23	Fachklinik Alpenland	Rosenheimer Straße 61	Bad Aibling	3569	161	08061 28 142 0	www.rosenheim-suchthilfe.de
+45				3569	163
+45				3619	187
+23	Reha-Zentrum Bad Aibling Klinik Wendelstein	Kolbermoorer Straße 56	Bad Aibling	3580	262	08061 27 0	www.reha-klinik-wendelstein.de	Immer offen
+8	Orthopädie Harthausen	Kolbermoorer Straße 72	Bad Aibling	3568	295	08061 9396990	www.orthopaedie-harthausen.de	Mo, Di, Do 8:00–19:00; Mi 8:00–15:00; Fr 8:00–14:00; Feiertag zu
+22	Schön Klinik Bad Aibling-Harthausen	Kolbermoorer Straße 72	Bad Aibling	3570	296	08061 903 0	www.schoen-klinik.de/bad-aibling-harthausen
+44				3598	309
+40	Schwimmbad Harthausen			3599	319	08061 22 76	rathaus.bad-aibling.de/adressen-links/schwimmbad-harthausen/	Mo–So 10:00–19:00
+46				3597	324
+50				3597	326
+65	Beachclub			3571	339			Jun–Aug Do, Fr 16:00–20:00, Jun–Aug Sa, So, Feiertag 14:00–20:00
+42	Tennisclub Kolbermoor e. V.			3611	520
+67	Schöne Aussicht			3608	949
+87	Transition Initiative Chiemgau - Chiemgau im Wandel		Rosenheim	3553	973		http://transition-chiemgau.de
+42	Tenniscenter Rosenheim	Pürstlingstraße 47a	Rosenheim	3646	1008		www.tenniscenter-rosenheim.de
+27,0	Logomamu Sprachtherapie	Pürstlingstraße 11	Rosenheim	3585	1043	08031 9082151	http://www.logomamu.de	Mo–Fr 8:00–19:00
+44				3608	1057
+38,60	Königlich privilegierte Feuerschützengesellschaft Rosenheim von 1486			3585	1083		www.fsg-rosenheim.de
+39	DJK/SBR Wolfgang Pohle Halle	Schießstattstraße 9,11	Rosenheim	3613	1084
+45	Hartplatz Jugendtreff			3609	1115
+1	Dres. Schwittay			3585	1135	08031 381965
+72	Bibliothek Christkönig			3564	1143		www.erzbistum-muenchen.de/pfarrei/stk-rosenheim-am-zug/cont/97424	Mo, Fr 9:00–11:00; Fr 16:00–18:00; So 10:30–12:00; Feiertag zu
+33	Mrs. Sporty			3590	1166	08031 7966688	www.mrssporty.de	Mo–So 6:00–22:00
+1	Dr. Grimm	Prinzregentenstraße 41	Rosenheim	3589	1168	080 31 13196	praxis-dr-grimm.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:00
+44				3645	1169
+46				3574	1180
+40	Hans-Klepper Hallenbad	Stemplingerstraße 1	Rosenheim	3567	1192		www.swro.de/de/baeder/hallenbad
+39	Luitpoldhalle	Stemplingerstraße 3	Rosenheim	3573	1194
+52				3570	1204
+44				3581	1205
+30,25	Simone und Sören Lüders			3551	1207
+45				3577	1216
+1,2	Dr. Steigerwald			3575	1230		www.kieferorthopaedie-steigerwald.de
+24	Mediana Rosenheim	Heilig-Geist-Straße 23	Rosenheim	3573	1233	08031 79 66 99 1	www.mediana-zentrum.de
+39	Gaborhalle	Ebersberger Straße 32a	Rosenheim	3643	1238
+23	Dr. Sigrun Gabius - Onkologische Schwerpunktpraxis	Sternstraße 12	Rosenheim	3581	1239	08031 12361	gabius-onkologie.de
+31	Chonti	Heilig-Geist-Straße 17	Rosenheim	3570	1242	08031 5801922	chonti-thaimassage.de	Mo–Sa 10:00–19:00; Feiertag zu
+11	Praxis für Kardiologie und Angiologie			3568	1254	08031 589520	http://www.kardioangio.de	Offen Sprechzeiten nach Vereinbarung; Feiertag zu
+12	MVZ Lungen-, Bronchialheilkunde, Allergologie Filialpraxis	Prinzregentenstraße 2	Rosenheim	3556	1255	08031 124 55	www.romed-mvz.de/de/die-fachbereiche/lungenheilkunde-allergologie.htm	Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 13:00–16:30; Mi 8:00–12:00, 13:00–16:00; Do 8:00–12:00, 13:00–16:30; Fr 8:00–12:00
+22	Tagesklinik Rosenheim des Inn-Salzach-Klinikums	Freiherr-vom-Stein-Straße 2	Rosenheim	3623	1258
+0,10	Dr. med. univ. G. van Meel	Max-Josefs-Platz 1	Rosenheim	3555	1259	08031 7966 370	www.privatpraxis-vanmeel.de	Termine nach Vereinbarung
+17	Urologie in Rosenheim	Stollstraße 3	Rosenheim	3567	1259	08031 32200		Mo–Fr 8:00–12:30; Mo 15:00–17:00; Di 15:00–17:00; Do 15:00–17:00
+1	Gemeinschaftspraxis Alice Zygmunt & Jolanthe Zygmunt			3554	1259	08031 381524
+1,2	Dr. Matthias Fuchs, Dr. Wolfgang Setzer			3554	1259		www.fuchs-setzer.de
+1	Zahnarztpraxis Dr. Dr. Chmelitschek	Stollstraße 6	Rosenheim	3568	1262	08031 333 66	dr-chmelitschek.de	Mo–Do 7:45–18:00; Fr 7:45–14:00
+23	Ärztehaus Stadtmitte			3568	1264
+66	Holztechnisches Museum	Max-Josefs-Platz 4	Rosenheim	3551	1264	08031 16900	www.htmverein.de	Di–So 12:00–17:00; Feiertag zu
+72	Stadtbibliothek Rosenheim	Salzstadel 15	Rosenheim	3575	1274	08031 3651443	stadtbibliothek.rosenheim.de	Di–Fr 10:00–19:00; Sa 10:00–13:00
+33	Pulse Fitness			3590	1279		pulse-fitness.club	Feiertag, Mo–So 8:00–22:00
+28	Sabine Prentl	Max-Josefs-Platz 23	Rosenheim	3563	1280	08031 35 26 85
+66	Städtisches Museum Rosenheim	Ludwigsplatz 26	Rosenheim	3565	1282		museum.rosenheim.de	Di–So 12:00–17:00; Feiertag zu
+73	Singstitut			3570	1285
+28	Dr. Letterio Manna			3573	1292	08131 395150		Termine nach tel. Vereinbarung
+79	Theater Rosenheim			3558	1294
+23	Rust			3575	1295			Mo–Fr 9:00–12:00, Mo, Di, Do, Fr 15:00–18:00
+23	Dr. med. Peter Schweiger	Innstraße 8	Rosenheim	3552	1297	08031 33 083	www.praxis-dr-schweiger.com	Mo–Fr 8:00–11:30; Mo, Di, Do 15:00–17:30
+79	künstlerhof			3568	1297
+73	Franzl's Musikbo	Innstraße 12a	Rosenheim	3551	1298
+0	Die Hausarztpraxis Dr. Ihler - Dr. Miersch	Erlenaustraße 11	Rosenheim	3638	1317	08031 81017	www.praxis-ihler.de	Mo–Do 8:00–11:30; Mo 16:00–19:00; Di, Do 15:00–18:00; Fr 10:00–13:00
+22	RoMed Klinikum Rosenheim	Pettenkoferstraße 10	Rosenheim	3602	1325	08031 36 02
+61	Jackpot am Schlossberg / Schlossbergkeller	Salzburger Straße 13	Stephanskirchen	3581	1465	08031 8099946		Mo–Sa 9:00–3:00; So, Feiertag 11:00–3:00
+23	Praxis Pletschacher	Kuglmoosstraße 5	Stephanskirchen	3572	1488
+0	Dr. med. univ. Hermann Maier	Salinweg 61b	Stephanskirchen	3557	1529	08031 279294	hausarzt-schlossberg.de	Mo 7:00–12:00, 12:30–14:30; Di 8:00–12:00, 15:30–17:30; Mi 8:30–12:00; Do 8:30–12:00, 16:00–19:00; Fr 8:30–12:00
+27	Praxis für Logopädie Sabine Westenthanner	Salzburger Straße 59	Stephanskirchen	3599	1537
+1	Hochleitner Zahnärzte	Haidenholzstraße 2	Stephanskirchen	3636	1656	08036 3039530	www.dr-hochleitner.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+33	Mediana			3638	1659		www.mediana-zentrum.de
+73	David Schäl Musikunterricht	Filzenweg 31		3566	1697		http://www.davidschael.com	Mo–Do 10:00–19:00
+0	Allgemeinarztpraxis Dr. Adelheid Kellerer	Hermann-Löns-Straße 6		3596	1730	08036 3456	www.hausarzt-kellerer.de	Mo–Di 7:40–12:00; Mo 16:00–19:00; Di 14:00–16:00; Do 16:00–19:00; Fr 7:40–12:30
+0	Dr. med. Andreas Nour-El-Din	Haidenholzstraße 31	Stephanskirchen	3615	1734	08036 2039	www.praxis-noureldin.de
+33	Now-Fit	Schlesierstraße 4	Stephanskirchen	3598	1742	08035 957 9110	www.now-fit.at/studios-1/stephanskirchen/	Immer offen
+54	Minigolf Gocklwirt	Weinbergstraße	Stephanskirchen	3596	2044
+46				3630	2147
+46				3639	2392
+56	Reitanlage Gut Moosen		Riedering	3637	2572		micheneumayr.wixsite.com/website
+72	Bücherei			3551	3424			Di zu
+24,25	Praxis für Osteopathie und Physiotherapie	Alte Rathausstraße 10	Prien am Chiemsee	3556	3426	08051 9679 339	praxisjonasvogt.de	Nach Vereinbarung
+29	Angela Schwankl	Alte Rathausstraße 10	Prien am Chiemsee	3557	3427	08051 9658274		Nach Terminvereinbarung
+23	Dr. med. Brigitte-Claudia Wania	Alte Rathausstraße 8	Prien am Chiemsee	3556	3429	08051 4560		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:30, 15:00–17:00; Do, Fr 7:45–12:00; Mi Arbeitsmedizinische Sprechstunde in Betrieben; Sa, So, Feiertag zu
+66	Heimatmuseum	Valdagno-Platz 2	Prien am Chiemsee	3564	3440			Apr–Okt: Di–So 10:00–17:00
+39	Realschulhalle	Friedhofweg 13	Prien am Chiemsee	3577	3443
+1	Zahnärztin Christine Schlehhuber	Marktplatz 5	Prien am Chiemsee	3560	3444	08051 963 4060	zahnarzt-prien.de	Nach Terminabsprache
+19	Dr. Stefan Söllner	Seestraße 11	Prien am Chiemsee	3565	3478	08051 5411
+39	Franziska-Hager-Sporthalle	Franziska-Hager-Straße 1		3557	3487
+24	Strate	Seestraße 50	Prien am Chiemsee	3584	3528			Nach Vereinbarung
+67	Aussichtsplateau			3583	3573
+45				3633	3605
+22		Seestraße 89	Prien am Chiemsee	3603	3609
+22	Schön Klinik Roseneck	Am Roseneck 6	Prien am Chiemsee	3596	3623	08051 680	www.schoen-klinik.de/roseneck
+54	Chiemsee Kaufmann			3609	3632
+8,25	Prienamed	Harrasser Straße 6	Prien am Chiemsee	3595	3640		prienamed.de/de
+22	Klinik St. Irmingard			3618	3646
+49	Kletterwald Prien am Chiemsee	Harrasser Straße 39	Prien am Chiemsee	3558	3654	08071 1035150	www.kletterwald-prien.de
+46				3642	3663
+31	Massage & Therapie			3634	3667
+57	Bootsverleih			3620	3669	0176 31618888	www.bootsverleih-prien.de	9:00–19:00
+40	Prienavera	Seestraße 120	Prien am Chiemsee	3639	3670	08051 609570	www.prienavera.de/de/
+57	Bootsverleih Schwarz			3626	3671	08051 61063	gaestehaus-schwarz.de
+57	Bootsverleih Stöffl			3622	3673	08051 2000	www.stoeffl.de	Feiertag, Mo–So 9:00–19:00
+64	Wildgehege			3577	4009			Immer offen
+66	Ludwig-II-Museum			3602	4018		www.herrenchiemsee.de/deutsch/n_schloss/l2mus.htm
+68	Beckerscheim			3594	4768
+33	fit+	Münchner Straße 48	Bad Aibling	3663	35		badaibling.fitplus-club.de	Mo–So, Feiertag 6:00–23:00
+86	Kultur-Garten	Pentenriederstraße 4	Bad Aibling	3653	45
+1	Zahnarztpraxis Thomas Gmeiner	Rennbahnstraße 2	Bad Aibling	3663	52	08061 85 98	gmeiner.dental	Mo–Fr 8:00–12:00, 14:50–18:00; Mi, Fr 14:50–18:00 zu; Sa, So, Feiertag zu
+17	Urologisches Zentrum Chiemgau Praxis Bad Aibling	Rennbahnstraße 2	Bad Aibling	3662	54	08061 15 55	urologisches-centrum-chiemgau.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00; Sa, So, Feiertag zu
+77	VHS Kunstraum	Münchner Straße 36	Bad Aibling	3657	56	08061 44 44	www.vhs-bad-aibling.de
+1	Praxis für Ästhetische Zahnheilkunde	Münchner Straße 17	Bad Aibling	3653	60	08061 90 92 0	www.zahnarzt-meiler.de	Mo, Di, Do, Fr 9:00–12:00, Mo, Di, Do 15:00–18:00; Mi, Sa, So, Feiertag zu
+8,14,21	med.center	Münchner Straße 17	Bad Aibling	3652	60	08061 30072	www.medcenter-aibling.de	Mo–Fr 8:30–13:00, Mo 16:30–18:00
+14,0,10	Diabeteszentrum Bad Aibling	Münchner Straße 17	Bad Aibling	3652	61	08061 93 70 80	www.diabeteszentrum.net	Mo 8:30–13:00, 16:30–19:30, Di 8:30–16:00, Mi 8:30–13:00, 15:00–18:00, Do 8:30–15:00, Fr nach Vereinbarung; Sa, So, Feiertag zu
+21	Prof. Dr. med Stephan Orth, Dr. med. Renate Bolley	Frühlingstraße 2	Bad Aibling	3651	63	08061 300 72	www.davita.de/de/zentrum/davita-bad-aibling	Mo–Fr 8:00–12:00, 13:00–14:00; Sa, So, Feiertag zu
+39	Sportanlage Jahnstraße			3674	67
+29	Zentrum für medizinische Fußpflege	Frühlingstraße 1	Bad Aibling	3650	68	08061 34 12 76		Mo–Fr 8:00–13:00, Mo–Do 14:00–18:00; Sa, So, Feiertag zu
+24	TheraMove Physiotherapie	Jahnstraße 1	Bad Aibling	3654	73	08061 280 33 02	www.theramove-physio.de	Mo, Di, Mi 7:00–19:00, Do 8:00–19:00, Fr 7:00–14:00; Feiertag, Sa, So zu
+33,40	Speedfitness Bad Aibling	Münchner Straße 22	Bad Aibling	3652	74	08061 93 76 450	speedfitness-badaibling.de	Mo–Fr 8:00–23:00; Feiertag, Sa, So 8:00–22:00
+15,16	Neurozentrum Bad Aibling	Münchner Straße 22	Bad Aibling	3651	76	08061 30 30 1	neurozentrum-badaibling.de	Di, Do 8:30–12:30, Mo, Mi 8:30–13:00, Di 15:00–18:00, Do 15:00–19:00; Fr, Sa, So, Feiertag zu
+27	Logopädie Bad Aibling	Münchner Straße 22	Bad Aibling	3652	77	08061 345 289 6	www.logopaedie-bad-aibling.de	Mo–Fr 8:00–17:00; Feiertag, Sa, So zu
+45				3703	136
+33	SlimMissima	Ellmosener Straße 34	Bad Aibling	3714	151	08061 93 918 55	slimmissima.de	Mo–Fr 6:00–22:00, Sa 6:00–21:00, So, Feiertag 8:00–19:00
+22	RoMed Klinik Bad Aibling	Harthauser Straße 16	Bad Aibling	3658	172	08061 930 0	www.romed-kliniken.de/de/bad-aibling/die-klinik-im-ueberblick.htm
+85	Schäferhundeverein OG Rosenheim e.V.			3653	852
+66	Technisches Museum BGS	Kapellenweg 9	Rosenheim	3688	962		bgs-technikmuseum.de	1. Sa im Monat 10:00–13:30; nach Vereinbarung; Nov–Apr zu
+39	Sportbund DJK Rosenheim Campus			3652	1012
+39	TSV 1860 Rosenheim			3653	1013
+50	Skate- und Streetball-Anlage			3667	1039
+66	Schuh- und Zeitgeschichte Museum			3684	1063			Do–Sa 10:00–16:00
+87	DPSG Pfadfinder St. Michael	Westerndorfer Straße 43		3685	1098		www.scouting-rosenheim.de
+86	Bürgerhaus Miteinander	Lessingstraße 77	Rosenheim	3662	1113	08031 237878	http://www.sozialestadt-rosenheim.de/rosenheim-nord/	Mo, Mi 9:00–13:00; Di, Fr 9:00–12:00; Do 10:00–12:00, 16:00–18:00
+0	Dr. med. Fabian Jander			3656	1118	08031 890184		Mo–Fr 9:00–11:30; Mo, Di, Do 16:00–18:00
+37	Sauna Stadl	Lessingstraße 18	Rosenheim	3650	1124			Mi 13:00–21:30; Do, Sa, So 14:00–21:30; Fr 15:00–21:30
+1	Rodent			3710	1154	08031 28686	www.zahnaerzte-rosenheim.de	Mo, Do 8:00–13:00, 14:00–18:30, Di 8:00–14:00, Do 8:00–13:00, 14:00–18:00
+22	Schön Klinik	Droste-Hülshoff-Straße 4	Rosenheim	3664	1200
+0,10,14	Günter Wittekind			3717	1202	08031 32464		Mo–Fr 8:30–12:00, Mo 17:00–19:00, Di, Do 16:00–18:00
+31	Pure Harmonie			3671	1213		www.pure-harmonie.com	Nach Vereinbarung
+45				3680	1235
+56	Reit- und Fahrverein Rosenheim			3749	1270		www.rfv-rosenheim.de
+32	Geburtshaus Rosenheim	Erlenaustraße 27	Rosenheim	3655	1302		www.geburtshaus-rosenheim.de
+50	Funpark Waldering			3655	1737
+86	Die Box Jugendtreff	Walderinger Straße	Stephanskirchen	3651	1743	015141348534
+39	Sportverein Schloßberg-Stephanskirchen e.V.			3660	1750		www.sv-schlossberg.de
+57	Segler- und Ruderclub Simssee			3693	2217
+67	Aussichtsturm Ratzinger Höhe			3675	2933
+39	Jugend Trainings & Regatta Zentrum			3673	3636
+39	Bootshaus RV Prien			3657	3654
+66	Augustiner-Chorherrenstift		Chiemsee	3673	3969	08051 6887400	www.herren-chiemsee.de
+38,57	Wassersportverein Fraueninsel		Chiemsee	3734	4241
+66	Torhalle		Chiemsee	3729	4248			Mo–So, Feiertag 11:00–17:00
+67	Venedigerblick			3773	242
+39	Sportverein Westerndorf St. Peter			3783	1161		www.sv-westerndorf.de
+38	Vereinsheim SV Westerndorf St. Peter	Römerstraße 5	Rosenheim	3784	1168
+56	Thum			3779	1256		www.thum-reitanlage.com
+56	Reitanlage Murnauer			3815	1257		www.reitsportclub-rosenheim.de/index.php/2-uncategorised/33-weberhof
+56	Reitsportanlage Rauch im Holz			3848	1609		www.rauch-im-holz.de
+67	Ratzinger Höhe			3767	3040
+67	Ludwigshöhe			3824	3323
+39	Turnhalle Rimsting	Priener Straße 6	Rimsting	3770	3367
+33	fit+			3809	3371			Mo–So, Feiertag 6:00–23:00
+28		Hochfellnstraße 2a	Rimsting	3753	3404
+38,60	Vereinsheim der Stockschützen			3756	3509
+45				3756	3532
+46				3758	3537
+52				3757	3540
+44				3752	3567
+67	Prienmündung			3758	3585
+46				3821	3864
+57	SUP Chiemsee			3819	3865		http://sup-chiemsee.de/breitbrunn-verleih/	Mai–Sep
+67	Urfahrner Spitz			3752	3887
+67	Beobachtungsturm Ganszipfel	Seeplatz 5	Gstadt am Chiemsee	3760	4086		www.chiemseeagenda.de/archiv/98/artikel/naturbeobachtungsturm-ganszipfel
+57	Heistracher Georg			3829	4174	016 0128 6345		Mo–So 9:00–19:00
+57	Elektroboote Josef Rappl			3831	4179
+57	Gruenaeugel			3834	4189
+57	Bootsverleih Menzl			3843	4201
+57	Bootsverleih Wölkhammer			3845	4203
+39	SV Solidarität Großkarolinenfeld			3912	754
+38	Sportheim Großkarolinenfeld	Bürgermeister-Fuglein-Straße 1	Großkarolinenfeld	3896	757
+39	TuS Großkarolinenfeld			3908	760
+50				3906	766
+45	Streetball-Platz			3906	770
+52				3925	809
+0	Hausärzte Großkarolinenfeld	Hochplattenstraße 1b	Großkarolinenfeld	3860	868	08031 5141	www.xn--hausrzte-grosskarolinenfeld-ekc.de	Mo 8:00–12:00, 15:00–16:00; Di 8:00–12:00, 17:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00; Feiertag zu
+87	Eisenbahnclub Rosenheim e.V.			3868	869
+56	Ponyhof St. Peter			3870	935		http://www.ponyhof-st-peter.de
+56	Leisure Ranch Barbarino			3862	952		www.sarahbarbarinobodenarbeitundreitkunst.de/leisure-ranch-barbarino/
+67	Aussichtsturm am Moor			3942	1696
+23	Dr. Wimmer-Steger			3924	2018
+67	Aussichtsturm Eichen			3925	2654
+56	Golden Horseland		Rimsting	3857	3252		http://www.golden-horseland.de
+45				3865	3346
+45				3910	3970
+0	Hausärzte am Chiemsee			3887	3996	08054 7007	hausarzt-breitbrunn.de/anfahrt-kontakt/
+1	Dr. med. dent. Philip Bürgel			3902	3998		zahnarzt-chiemsee.com
+72	Bücherei / Tourist Info	Gollenshausener Straße 1a	Breitbrunn am Chiemsee	3915	4011			Mo 17:00–19:00; Do 14:00–15:00
+67	Chiemsee-Blick			3858	4123
+46				3856	4204
+57	Chiemsee-Surfcenter Gstadt			3859	4209
+67	Chiemsees "Point of Nemo"			3873	4698
+1	Zahnarzt Dr. Attila Rethelyi	Marienberger Straße 42	Großkarolinenfeld	3986	894
+31	Thai Massage Wiederer			3977	905
+72	Pfarr- und Gemeindebücherei			3953	2007		pv-prutting-vogtareuth.de/locations/pfarr-und-gemeindebuecherei-prutting/	Di 8:30–9:30, Fr 16:00–17:30, So 10:00–11:00
+57	Flyer Catamarans	Gewerbegebiet 2	Söchtenau	4028	2227	08053 798888	flyer-cat.de
+56	Westernreitschule Laukemper			4001	2532
+22	Simsseeklinik Bad Endorf	Klinikstraße 18a	Bad Endorf	4019	2977	08053 2000	www.simssee-klinik.de
+8,16	Haus B	Klinikstraße 18b	Bad Endorf	4018	2981	08053 2000	www.simssee-klinik.de
+40,37	Chiemgau Thermen	Ströbinger Straße 18	Bad Endorf	4010	2985	08053 200900	www.chiemgau-thermen.de	Mo–So 9:00–22:00
+30	Heilpraktiker Barthof			4046	2994	08053 798470
+46				3990	3001
+23	Ärztehaus Bad Endorf			4040	3039	080537947711	www.aerztehaus-bad-endorf.de	Mo–Do 8:00–19:00; Fr 8:00–13:00
+8	Ortho Zentrum Rosenheim	Chiemseestraße 5a	Bad Endorf	4042	3042	08053 7994334		Mo–Di, Do 8:00–12:00, 13:00–17:00, Mi, Fr 8:00–13:00
+8	Fazientherapie Chiemgau	Chiemseestraße 5a	Bad Endorf	4042	3042	08053 7980530	www.faszientherapie-chiemgau.de	Mo–Do 8:00–17:00; Fr 8:00–13:00
+19	Neurochirurgie Chiemgau	Chiemseestraße 5a	Bad Endorf	4043	3044	08053 7955447		Mo–Do 8:00–17:00; Fr 8:00–13:00
+40,68	Badeplatz Stock			4033	3608
+56	Reitanlage Jakobsberg			4134	43	08067 881760	reitanlage-jakobsberg.de
+30	Mobile Tierheilpraxis - Dagmar Gellert			4080	1188	08031 86305	www.thp-dagmar-gellert.de
+68	Badeplatz Rinssee Südostufer			4116	2097
+46	Beachvolleyball			4147	2930
+50	Skatepark Bad Endorf			4145	2932
+38,41,48,49,43,46	TSV Bad Endorf 1892 e.V.	Hans-Kögl-Straße 1	Bad Endorf	4121	2941		tsv-bad-endorf.de
+79	Volkstheater Bad Endorf	Rosenheimer Straße 6	Bad Endorf	4090	2961	08053 3743	www.theater-endorf.de
+72	Pfarr- und Gemeindebücherei			4084	2979			Di 16:00–18:00; Do 17:00–19:00; So 9:00–11:30
+6	Chiemsee Augen Tagesklinik	Traunsteiner Straße 9	Bad Endorf	4094	2988	08053 798870	www.chiemseeaugentagesklinik.de/augenarztpraxis-bad-endorf/	Do 8:00–14:00; Mo–Mi, Fr 8:00–12:30, 14:00–17:00
+1	Dr. Witt	Bahnhofstraße	Bad Endorf	4068	2995
+80	Marias Kino	Eisenbartlinger Weg 4	Bad Endorf	4090	2996	08053 9318	www.marias-kino.de	Mo–So 20:00–22:00
+1	Dr. Groß			4061	3018	08053 1881		Mo–Fr 8:00–12:00, Mo 13:30–18:00, Di–Do 1:30–19:00, Fr 13:00–16:00
+28	Monika und Michael Buchholz			4060	3019	08053 209787
+28	Johannes Müller			4060	3019	08053 4334
+30,28	Praxis Antje Puchert, Heilpraktikerin für Psychotherapie	Kautseestraße 2	Bad Endorf	4133	3077		praxis-antje-puchert.de	Nach Vereinbarung
+40	Strandbad Gollenshausen			4134	4378
+37	Sauna Marienberg	Marienberg 21	Schechen	4152	1138	08031 83167	www.sauna-marienberg.de	So–Di 16:00–22:00
+45				4238	1240
+79	Immling Festival		Halfing	4249	2632	08055 9034 0	www.immling.de/de/gut-immling
+38,42,40	Tennisclub Bad Endorf e.V.	Hans-Kögl-Straße 4	Bad Endorf	4153	2930		tc-bad-endorf.de
+33	Fitness-Alm	Im Gewerbegebiet 12	Bad Endorf	4177	2931	08053 9292	www.fitnessalm.de	Mo–Fr 6:00–21:30; Sa–So 9:00–18:00
+40	Freibad Tuntenhausen			4345	171
+56	Reitanlage Aubenhausen			4324	531		aubenhausen.de
+39	Sportanlage Schechen			4266	1276
+87	KLJB Söchtenau	Vogtareuther Straße 7	Söchtenau	4318	2295
+72	Gemeindebücherei	Schulstraße 2	Söchtenau	4325	2308
+46				4276	2354
+57	Ringmaier Boote			4283	3711		www.ringmaier-boote.de
+46				4300	3732
+44				4301	3735
+45				4303	3736
+39	Hartseehalle	Obinger Straße 5b	Eggstätt	4275	3774
+0	Hausarztpraxis Woernle	Birner Leitn 5	Eggstätt	4266	3774		www.arztpraxis-eggstaett.de
+72	Gemeindebücherei Eggstätt	Obinger Straße 5	Eggstätt	4273	3778	08056 482		Mo 9:30–11:30; Mi 17:30–19:30; Do 15:00–17:00
+31	Saymai Thai Massage			4265	3788	0157 84997431
+24	Praxis für Physiotherapie	Kirchplatz 6	Eggstätt	4269	3801	08624 891389
+67	Vogelbeobachtungsturm Seebruck			4316	4731
+66	Römerzeitliche Darre	Römerstraße 27	Seebruck	4330	4735			Mo–So, Feiertag 0:00–0:00
+66	Heinrich Kirchner Galerie	Am Anger 1	Seebruck	4345	4745		www.seeon-seebruck.de/heinrich-kirchner-skulpturen
+22	Klinik ChiemseeWinkel Seebruck GmbH	Römerstraße 17	Seebruck	4327	4756	08667 8793014	www.klinik-chiemseewinkel.de
+66	Römermuseum Bedaium Seebruck	Römerstraße 3	Seebruck	4333	4768	08667 7503	roemermuseum-bedaium.byseum.de/de	Mi–Fr 10:00–13:00, 14:00–17:00; Sa–So 10:00–15:00; Mo–Di zu
+46				4311	4779
+44				4313	4782
+57	Chiemsee-Segelschule Seebruck	Am Chiemseepark 7a	Seebruck	4315	4790	08667 7462	www.chiemsee-segelschule.de
+57	Seebrucker Regatta-Verein	Am Chiemseepark 15	Seebruck	4302	4807		www.seebrucker-regatta-verein.de
+57	Bootsverleih Kirchmeier			4332	4808			Mi–Fr 9:00–13:00, 14:00–18:00; Sa 9:00–12:00
+54	Minigolf Seebruck Chiemsee Kaufmann			4341	4812		www.chiemsee-kaufmann.de/de/minigolf/minigolf-spielen.htm
+57	Franz Huber			4333	4823	08667 7462
+57	Boote Wächter	Traunsteiner Straße 30	Seebruck	4331	4839	08667879470
+39	Sportplatz Landschulheim Schloss Ising			4261	4950
+46				4262	4958
+44				4353	152
+56	Reituntericht und Beritt	Bahnweg	Tuntenhausen	4361	197	01714456458	teresa-sarnow.de/leistungen/
+45				4427	311
+39	SV Ostermünchen			4419	320		http://www.sv-ostermuenchen.de
+56	Reitanlage Mayer			4411	644	08067 327
+39	SV-Schechen			4420	1317
+50	Skatepark			4445	2745
+46				4444	2766
+67	Alpenpanorama - vom Chiemgau bis Garmisch			4356	2904
+75	Chiemgau Tanzschule	Almertsham 37	Höslwang	4376	3126		www.chiemgau-tanzschule.de
+67	Aussichtspunkt Alpenpanorama			4432	3137
+49	Pelhamer Hochseilgarten			4352	3420		http://www.hochseilgarten-pelham.de
+67	Beobachtungsstand			4373	4426
+66	Keltisches Gehöft			4434	4927		www.seeon-seebruck.de/keltengehoeft-stoeffling-1	Immer offen
+23	Bunse Reiner Dr.med.	Rainer Straße 2	Tuntenhausen	4496	353
+30	Praxis für Naturheilkunde Anzenhofer	Wendelsteinstraße 37	Tuntenhausen	4452	385	08067 7090841	praxis-anzenhofer.de
+44				4451	445
+46				4469	1763
+22	Schön Klinik Vogtareuth	Krankenhausstraße 20	Vogtareuth	4478	1882	08038 900	www.schoen-klinik.de/vogtareuth
+0	Samuel Dietl - Arzt für Allgemeinmedizin	Bussardstraße 8	Halfing	4493	2746
+72	Gemeindebücherei			4520	2747			So 9:30–11:00; Di 19:00–20:30; Fr 16:00–17:30
+45				4500	2754
+1	Zahnärztin Halfing Marie-Luise Klotz	Chiemseestraße 30	Halfing	4491	2776	08055 358	zahnarztpraxis-halfing.de
+56	Lucky Horse Ranch			4560	170		www.facebook.com/LuckyHorseRanchStephanskirchen
+46				4607	1515
+23	Dr. med. Dietmar von Bressensdorf			4566	3319	08055 1033	www.arztpraxis-hoeslwang.de	Mo–Fr 8:00–11:30; Di, Do 17:00–19:00
+66	Hilgerhof			4637	4069		www.hilgerhof.de
+31	Phatchari Thai Massage Truchtlaching	Rieder Straße 4	Truchtlaching	4616	4997	0163 314 0174	www.phatchari-massage.de	Mo–Sa 10:00–19:00, So 10:00–19:00
+30	Manfred Wendlinger Heilpraktiker			4611	4999
+38,63	Hochstätter-Modellflug-Freunde Rott am Inn e.V			4679	1228		www.hmf-rott.de
+67	Aussichtsplattform Hochmoor			4713	2752
+55	Golf Club Höslwang im Chiemgau	Kronberg 4	Höslwang	4653	3350	08075 7 14	www.golfclub-hoeslwang.de
+41	Spielvereinigung Pittenhart			4723	3845
+56	Reitanlage Grünweg			4669	4477		gruenweg.de
+78	Kloster Seeon, Kultur- und Bildungszentrum des Bezirks Oberbayern	Klosterweg 1, 2	Seeon	4747	4480		www.kloster-seeon.de
+63	Modellbauclub Assling e.V.		Aßling	4803	137
+26	Praxis für Ergotherapie Bärbel Fischer	Rottmooser Straße 1a	Rott am Inn	4827	1267	08039 9014561	ergotherapie-rott.de
+72	Rotter Bücherei			4825	1289
+56	Reitsportanlage Michi Mayer	Kornau 2a	Griesstätt	4798	2031		reitsport-mayer.de
+44				4840	2477
+78	Schloss Amerang	Schloßplatz 1	Amerang	4819	3066	08075 91920	www.schlossamerang.de	Zu geöffnet nur für Veranstaltungen
+67	Weinberg-Aussicht			4784	4464
+1	Zahnarztpraxis Caroline Göllert	Kreuzfeldweg 25		4908	12	08092 3947
+0	Dr. med. Peter Jell	Rosenheimer Straße 11	Aßling	4909	48	08092 1818		Mo, Do 8:00–11:00, 17:00–19:00; Di, Fr 8:00–11:00; Feiertag zu
+1	Zahnarztpraxis Dr. Knefel	Rosenheimer Straße 1		4920	57	08092 32277	www.dr-knefel.com	Mo 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–13:00; Feiertag zu
+33	fit+ Aßling	Kirchplatz 11	Aßling	4928	67		assling.fitplus-club.de
+38,42	Tennisclub Aßling e. V.	Klärwerkstraße 3		4871	72		tc-assling.de
+0,10	Facharztpraxen Aßling	Grafinger Straße 1		4934	73	08092 31014	www.facharztpraxis-assling.de	Mo 8:00–13:00, 17:00–19:00; Di 8:00–12:00; Mi, Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00; Feiertag zu
+11	Herzpraxis Dr. med. Ingrid Eichert	Grafinger Straße 1		4933	73	08092 31014	www.dr-eichert-kardiologie.de	Mo, Do 8:00–12:00, 16:30–19:00; Di, Mi, Fr 8:00–12:00; Feiertag zu
+52				4901	76
+24		Rotter Straße 5		4938	100
+50				4873	1258
+39	Allgemeiner Sportverein Rott am Inn			4881	1266		asv-rott.de
+87	Pfadfinder Rott Tipi			4927	1336		www.pfadfinder-rott.de
+39	ASV Rott a. Inn			4878	1347
+65	Besucherpark Confiserie Dengel			4914	1449	08039 909319	www.confiserie-dengel.de/de/besucherpark/	Mo–So 9:00–18:00
+1	Dr.med.dent. Maria Betzl	Alpenstraße 28	Griesstätt	4880	1806
+39	Mehrzweckhalle Griesstätt			4914	1811		http://www.djksv-griesstaett.de
+60	Schützengesellschaft Griesstätt			4915	1813		http://xn--sg-griessttt-pcb.de
+0	Chia-Shun Hsieh - Allgemeinmedizin	Alpenstraße 25	Griesstätt	4885	1814
+67	Aussichtspodest Verlandungszone			4905	2831
+39	SV Amerang			4934	3087
+46				4934	3093
+38	TSV Assling Vereinsheim	Am Büchsenberg 14	Aßling	4967	101		tsv-assling.de
+42,41	TSV Emmering	Am Sportplatz 15		4980	524		tsv-emmering-tennis.de
+66	EFA Mobile Zeiten	Wasserburger Straße 38	Amerang	4960	3075	08075 8141	www.efa-mobile-zeiten.de	1. Apr–13. Sep: Mi–So 10:00–17:00, Feiertag 10:00–17:00; 14. Sep–8. Nov: Sa, So 10:00–17:00
+67	Haiming			4971	3851
+0	Dr. med. Dominik Pfister	Bahnhofstraße 5	Obing	4999	4058	086242199	www.praxis-dr-pfister.de	Mo–Fr 8:00–12:00; Mo, Fr 15:30–17:30; Do 16:30–19:00
+38,60	Schützengesellschaft Obing	Brunnerweg 7	Obing	4984	4086	08624879774	www.sg-obing.de
+39	Mehrzweckhalle Obing			4985	4091

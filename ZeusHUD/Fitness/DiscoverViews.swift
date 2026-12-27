@@ -98,7 +98,7 @@ private struct SearchTab: View {
                     }
                     .buttonStyle(HUDButtonStyle(active: nearby.gps))
                 }
-                Segmented(options: [2, 5, 10, 25].map { ($0, "\($0) km") }, selection: $nearby.place.km)
+                Segmented(options: [5, 10, 25, 50].map { ($0, "\($0) km") }, selection: $nearby.place.km)
                 if nearby.note.isEmpty { MealNote(text: "Deine Suche und dein Standort bleiben auf dem iPhone.", size: 13) }
                 else { MealNote(text: nearby.note, color: Palette.amber, size: 15) }
             }
@@ -152,7 +152,7 @@ private struct SearchTab: View {
         let n = found.hits.count
         if n == 0 {
             MealNote(text: "Im Umkreis von \(nearby.place.km) km ist dazu nichts eingetragen.", size: 15)
-            if nearby.place.km < 25 { Button("Bis 25 km suchen") { nearby.place.km = 25 }.buttonStyle(HUDButtonStyle()) }
+            if nearby.place.km < 50 { Button("Bis 50 km suchen") { nearby.place.km = 50 }.buttonStyle(HUDButtonStyle()) }
         } else {
             MealNote(text: (n == 1 ? "1 Treffer" : "\(count(n)) Treffer, der nächste zuerst") + (nearby.gps ? "" : ". Gemessen ab der Mitte von \(nearby.place.plz)."))
             Panel { VStack(alignment: .leading, spacing: 0) { ForEach(found.hits.prefix(shown)) { s in SpotRow(spot: s, group: group, kind: kind) { open(s.place) } } } }

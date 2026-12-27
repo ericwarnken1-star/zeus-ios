@@ -1,0 +1,707 @@
+33	Fitnessstudio Mainfitness	Telefunkenstraße 12	Zeil am Main	37	1049		mainfitness.de
+67	Steintisch			15	1270
+67	Hünenhügel - Marienstatue - Heilig Länder Blick			12	1684
+67	Kraiberg-Blick			28	3640
+67	Aussichtsturm am Sichelsee			104	364
+1	Zahnarzt Dr. Hartwig	Gröbera 2	Zeil am Main	112	869
+46	TV Zeil			87	898
+39	Mehrzweckhalle	Tuchanger 1	Zeil am Main	97	899
+48	Schulturnhalle			113	923
+67	Hexenturm			105	929
+66	Dokumentationszentrum Zeiler Hexenturm	Obere Torstraße 14	Zeil am Main	106	929		www.zeiler-hexenturm.de
+72	Stadtbibliothek Zeil			110	933
+23	Praxis am Markt			103	943
+0	Hausarztpraxis Zeil a. Main	Haardtweg 8		131	945		www.hausarzt-zeil.de
+42	Tennisclub Zeil	Mittelweg 2a	Zeil am Main	67	952		www.tczeil.de
+80	Capitol Theater			88	968
+67	Zeiler Käppele			95	1018
+67	Maintal-Blick			54	1092
+45				146	2046
+1	Zahnarztpraxis Dr. Dr. Hans Jürgen Müller	Bamberger Straße 8	Rattelsdorf	129	3844			Mo–Di, Do 8:00–12:30, 14:00–18:00; Mi 8:00–13:00; Fr 8:00–16:00
+45				115	3898
+39	Schulturnhalle			142	3900
+46				126	3902
+39	Abtenberghalle	Ebinger Straße 20	Rattelsdorf	124	3949
+33	Fitness-Point OnTop Rattelsdorf	Im Stock 1	Rattelsdorf	119	3957	09547 8738900	www.fitness-ontop.de/studios/rattelsdorf/	Mo–Fr 8:00–22:00; Sa–So 8:00–20:00
+25,9,14	Gemeinschaftspraxis Rattelsdorf	Ebinger Hauptstraße 25	Rattelsdorf	120	3968	09547 87070	www.praxis-rattelsdorf.de/willkommen.html	Mo–Fr 7:30–12:00; Mo, Di, Do 14:30–18:00
+40	Aquarena Zapfendorf			109	4354
+38,39	Fallschirm-Sport-Zentrum Haßfurt	Flugplatzstraße 20a	Haßfurt	169	276	09521 3375	fsz-hassfurt.de	Sa, So, Feiertag 10:00–20:00
+50				218	912
+67	Blick auf Kloster Banz			208	2225
+67	Veitenstein			160	2564		hassbergverein-veitenstein.de.tl/Der-Veitenstein.htm
+42	TC Reckendorf			204	3225
+50				187	3334
+86	Pfarrjugend- und Ministrantenraum			167	3860
+44				166	3860
+31	Itzgrundsauna Stefan Schneider	Amselweg 6	Rattelsdorf	188	3904
+50				166	4286
+39	SV Zapfendorf 1920 e.V.			236	4368		www.sv-zapfendorf.de
+3	Frauenärzte am Unteren Turm, Dr. med. Peter Jung und Kollegen	Hauptstraße 88	Haßfurt	317	28	09521 619800	www.frauenaerzte-hassfurt.de	Mo 9:30–13:30, 15:00–19:00; Di–Fr 8:00–12:00
+0	Dr. W. Schorb und Kollegen, Hausarztpraxis Haßfurt	Hauptstraße 88	Haßfurt	318	29	09521 9535166	www.schorb-kollegen.de	Mo–Fr 8:00–12:00, Di, Do 15:00–18:30
+17	Dr. med. Michael Straßner, Urologe	Hauptstraße 88	Haßfurt	317	29	09521 3223
+39	1. FC Haßfurt	An der Flutbrücke 2	Haßfurt	280	38		fchassfurt.de
+31	Thunmanee			315	49	09521 9598103
+72	Bibliotheks- und Informationszentrum Haßfurt	Marktplatz 10	Haßfurt	324	59	09521 951960	www.biz-hassfurt.de/bibliothek.html	Mo–Di 10:00–18:00; Mi 10:00–13:00; Do 10:00–19:00; Fr 10:00–18:00; Sa 10:00–13:00
+36	Fitness Parcours Haßfurt	Promenade	Haßfurt	334	62
+21	KfH-Nierenzentrum	Brückenstraße 14	Haßfurt	305	67	09521 9235300	www.kfh.de/nierenzentrum/hassfurt/dialyse/	Mo, Mi, Fr 6:30–23:00; Di, Do, Sa 6:30–13:30
+0,10	MVZ KfH-Gesundheitszentrum Haßfurt	Brückenstraße 14	Haßfurt	306	67	09521 9235 100	www.kfh.de/mvz/hassfurt/hausarzt/
+73	Dreiklang e.V.	Brückenstraße 17	Haßfurt	305	71		www.dreiklang-ev.de
+29	Beate Schnitzer	Zwerchmaingasse 2	Haßfurt	308	73	09521 9547316		Nach Vereinbarung
+16	Drs. Althaus und Ringel	Hauptstraße 36	Haßfurt	317	74	09521 958508
+15,16,17	neurologisch-psychatrische Facharztpraxis Dr. med. Rainer Wiegand	Zwerchmaingasse 11	Haßfurt	310	82	09521 954550	http://neurologie-wiegand.de	Mo, Di, Do, Fr 8:00–13:00, Mi 8:00–12:00, Mo, Di, Do 15:00–17:00
+3	Dr. med. Roswitha Uhl Frauenheilkunde	Hauptstraße 16	Haßfurt	316	85	09521 953495		Mo–Fr 9:00–18:00; Sa 9:30–14:00
+1	Zahnarztpraxis Tim Biella	Schlesingerstraße 2a	Haßfurt	324	89	09521 8793	www.zahnarztpraxis-tim-biella.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+1,2	Zahnschieber	Truchseßgasse 5	Haßfurt	321	89	09521 61 511	www.kieferorthopaedie-hassfurt.de	Nach Vereinbarung
+29	Nails Artist Spa			316	92			Mo–Fr 9:00–19:00; Sa 9:00–17:00
+53	Oberreuters Garten			300	92
+1	Fachzahnarzt Dr. Baha Kasem Dr. Christine Ilzhöfer	Am Torgraben 3	Haßfurt	320	93	09521 3999	www.zahnarzt-hassfurt.de	Mo, Di, Do 8:00–12:30, 13:30–18:00; Mi 8:30–13:00; Fr 9:00–14:00
+0	Hausarztpraxis Dr. Fritzenkötter	Am Torgraben 3	Haßfurt	320	93	09521 1504	www.hausarzt-hassfurt.de/#contacts	Mo–Fr 7:30–11:30, Mo 16:00–17:30, Di 16:00–17:00, Do 16:00–18:00
+79	Theaterwerkstatt Haßfurt			311	96		www.theaterwerkstatt-hassfurt.de
+0	Allgemeinarztpraxis Dr. med. Antonia Tietz	Tränkberg 12	Haßfurt	304	101	09521 8303	www.allgemeinmedizin-tietz.de	Di–Fr 8:00–12:00, Mo 8:00–13:00, Di, Do 16:00–18:00; Sa, So, Feiertag zu
+8	Dr. med. Thomas Börner Facharzt für Orthopädie	Obere Vorstadt 4	Haßfurt	314	103	09521 951200	praxis-dr-boerner.de
+66	Dokumentationszentrum Ritterkapelle			321	116		www.hassberge-tourismus.de/detail/id=5fbe0f46593cfa2c7c6a1d6c	So 14:00–17:00
+5	Hautarzt Dr. B.Bauer			338	133
+1	Dr. E.Kalb	Hofheimer Straße 3	Haßfurt	337	135	09521 1475	drkalb.de	Mo–Fr 8:00–12:00, 14:00–18:00
+86	Dragons Club			299	137
+45				298	137
+1	Praxis für Zahnheilkunde Wolf	Zeiler Straße 3	Haßfurt	326	142	09521 4406	www.zahnarzt-wolf-has.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+24	Mainaktiv			349	167			Nach vereinbarung
+62	Area50Fun	Am Sterzelbach 9	Haßfurt	311	307		area50fun.de	Mi–Fr 17:00–22:00; Sa, So 14:00–22:00; nach Vereinbarung
+53	Kegelheim	Moosanger 4	Haßfurt	270	340	09521 610 364	http://www.skk-hassfurt.de
+39	Modellauto-Offroadstrecke			261	348		www.orf-hassfurt.eu/unsere-strecken.html
+56	Reit- und Fahrverein Haßfurt e.V.	Augsfelder Straße 30	Haßfurt	279	411	09521 4344	www.reitverein-hassfurt.de
+53	Bowling Center Haßfurt	Augsfelder Straße 17	Haßfurt	290	412		www.bowlingcenter-hassfurt.de
+33	Fit4Life	Lautensee 1	Haßfurt	253	554	09521959901	www.fit4life-hassfurt.de
+44				365	17
+46				365	51
+40	Erlebnisbad Haßfurt	Großer Anger 33	Haßfurt	373	53	09521 94570	www.stwhas.de/freizeitzentrum-hassfurt/erlebnisbad/	Feiertag, Mo–So 14:00–21:00
+44				365	54
+22	Haßberg-Kliniken Haus Hassfurt	Hofheimer Straße 69	Haßfurt	404	146	09521 28 511	www.hassberg-kliniken.de
+77	Volkshochschule Landkreis Hassberge e.V.	Hofheimer Straße 20	Haßfurt	357	149	09521 9420 0	www.vhs-hassberge.de
+19,8,10,11,3,1	Ärztehaus I			402	153		mvz-hassfurt.de/vorschalt/mvz-hassfurt.html
+23	Ärztehaus II			399	153
+6	Praxis für Augenheilkunde und ambulante Operationen Dr. med. Armin Büttner & Alexey …	Goethestraße 26	Haßfurt	379	181	09521 3092	augenzentrum-hassfurt.de
+26	Ergotherapie Matthias Hofmann			369	183
+39	Turnhalle West			360	257
+39	Turnhalle Ost			360	263
+44				377	266
+45				360	268
+40	Hallenbad "Die Welle"			386	269
+39	Dreifach-Turnhalle			381	270
+66	Schmiedemuseum			440	2178			Nach Vereinbarung
+41	FSV Unterleiterbach 1953 e.V.			371	4412		http://www.fsv-unterleiterbach.de
+45				508	209
+63	Modelflugplatz der MSG-Hassberge Modellsportgruppe			474	411		www.msg-hassberge.de
+67	Wachthügel			531	669
+67	Rauchberg			534	796
+39	Bernhard Geier Sportanlage Vfr Kirchlauter	Haßbergstraße 6		457	2193	09536 707	www.vfr-kirchlauter.de
+67	Obermaintal-Blick			509	3608
+67	Itzgrund-Blick			532	3618
+86	Bürgerhaus Medlitz		Rattelsdorf	481	3850
+22	Bezirksklinikum Obermain			495	4712	09547 810	www.gebo-med.de/standorte/bezirksklinikum-obermain
+39	TSV Prappach	Lindenstraße 2	Haßfurt	561	640		tsvprappach.de
+30	Heilpraktikerin Anja Maria Schneider	An der Röthen 10	Königsberg i.Bay.	605	885	09525 980848	http://anja-maria-schneider.de
+39	Sportplatz Altershausen			621	960
+67	Blick über die "Heiligen Länder"			562	1973
+1	Gemeinschaftspraxis Ebensfeld	St.-Veit-Straße 1	Ebensfeld	622	4607	09573 1011	www.gpz-ebensfeld.de	Mo–Mi 7:00–18:00; Do 7:00–19:00; Fr 7:00–14:00
+0	Dr. med. Zivojin Vidojevic	Steinleite 1	Ebensfeld	625	4619
+1	Volker Sommer	Kellerstraße 25	Ebensfeld	639	4624
+67	Wart			719	696
+86	Kath.Jugend- und Pfarrheim Mariä Verkündigung Ebensfeld			668	4571
+0,10	Dr. med. Severin Huf	Kirchgasse 4	Ebensfeld	667	4580		www.hausarzt-huf.de
+46				707	4585
+38	Sportheim TSV 1947 Ebensfeld	Himmelreichstraße 32	Ebensfeld	717	4591
+45				705	4598
+0	Landarztpraxis Ebensfeld	Rosenstraße 18	Ebensfeld	682	4599		www.landarztpraxis-ebensfeld.de
+45				716	4604
+72	Bücherei Königsberg	Alleestraße 1a	Königsberg in Bayern	798	661	09525 9829774	www.buecherei-koenigsberg.de	Di 10:00–16:00, Do 15:00–18:00
+52				827	678
+40	Hallenbad Königsberg	Alleestraße 7	Königsberg in Bayern	795	680	09525 8452	hallenbad-koenigsberg.de	Mo 15:30–21:30; Di 9:30–14:00; Mi 15:30–21:30; Fr 15:30–20:30; So 8:30–13:30
+66	Regiomontanus-Ausstellung	Salzmarkt 2		813	705		www.koenigsberg.de/regiomontanus/oeffnungszeiten-mehr	So 14:00–17:00; Mo–Sa zu
+40,44,68	Badestelle Ebensfeld	Badweg 1	Ebensfeld	762	4559		www.ebensfeld.de/de/tourismus/naturbad.php
+60	Schützenverein Unfinden	Am Schützenhaus 2		928	683		sv-unfinden.de/schuetzenhaus.html
+84	Königsberger Anglerverein			868	695
+1	Gem.praxis Dr. Ingrid Schneider & Dr. Jacqueline Sommer	Am Gründelberg 18	Königsberg in Bayern	872	702	09525 1716	zahnaerztinnen.de
+39	TV Königsberg 1862			856	714		www.tvkoenigsberg.de
+67	Steinernes Kreuz			924	1180
+67	Aussichtsplattform			870	1787
+85	Vereinsheim Dt. Schäferhunde OG-Heubach			910	2799
+39	Hundeübungsplatz			910	2799
+33	Fitomat			923	2860			Mo–So ab 0:00
+61	DC Gipsy Ebern			937	2904
+24	Körperwerkstatt Barth			940	2907
+61	SDC Ebern			943	2935
+61	Veracruz	Marktplatz 18	Ebern	943	2935	09531 944914	veracruz-ebern.de	Di–So 18:00–24:00
+36				920	2938
+23	Dr. Florian Elflein			930	2939
+72	Stadtbücherei	Kirchplatz 2	Ebern	947	2942			Mo, Fr 14:00–18:00, Di, Do 15:00–18:00, Di 10:00–13:30, Do 10:00–12:30
+66	Heimatmuseum Ebern			933	2945			So, Feiertag 14:00–17:00
+6	Augenarzt Dr. Schinzel			945	2951			Mo–Fr 9:00–11:00, Mo, Di, Do 14:00–17:00
+77	VHS Volkshochschule Ebern			934	2962
+52				946	2963
+0	Gotscha Koch	Gleusdorfer Straße 11	Ebern	929	2988
+46	Beach-Volleyball			854	3003
+69,40	Freibad Ebern			869	3006
+39	Dreifach-Turnhalle			937	3034
+45				931	3047
+50	Skateplatz Ebern			932	3048
+60	Schützenverein Ebern			918	3084
+38,60	Freihand-Schützenverein	Pferdsfelder Weg 45	Bad Staffelstein	946	4947
+45				944	4958
+50				944	4961
+45				1005	405
+67	Huthäuschen			958	727
+44				975	2574
+59	Eiswiese			967	2912
+73	Musikschule Ebern			956	2931
+66	ebern galerie			955	2933			So 13:00–17:00
+1	Inge Traber			957	2934			Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–12:00
+33	Sportstudio Schorn			967	2954
+36				958	2958
+40	Hallenbad Ebern			967	2965
+45				952	2966
+39	Städtische Turnhalle	Georg-Nadler-Straße 7	Ebern	951	2970
+24	Klüpfel Krankengymnastik			959	2978
+24	Praxis für Physiotherapie Svenja Klüpfel	Georg-Nadler-Straße 24	Ebern	957	2978	09531 9446635	http://www.svenja-kluepfel.de
+0	Dr. Bolibruch	Georg-Nadler-Straße 24	Ebern	959	2979	09531 759
+22	Haßberg-Kliniken Haus Ebern	Coburger Straße 21	Ebern	972	2983	09531 628 0	www.hassberg-kliniken.de/kliniken-hausebn.html
+67	Ebern-Blick			1044	3006
+44				963	3008
+1	Zahnarztpraxis Ziegler	Georg-Einwag-Weg 3	Ebern	953	3090		zaehne-ziegler.de/unsere-praxis.html
+45				955	3111
+53	Kegelbahn Lahm	An der Allee 1	Itzgrund	1039	3690
+67	Itzgrund-Blick			1005	4234
+1	Marco Lausberg	Alexander-Von-Rotenhan-Straße 1	Bad Staffelstein	1025	4868			Mo–Fr 8:00–13:00, Mo, Di, Do 15:00–18:00
+0	Gabriele Frey	Angerstraße 61	Bad Staffelstein	1028	4913
+23	Harald Hartmann	St.-Georg-Straße 4	Bad Staffelstein	1035	4918
+14,4,10,0	Ärztegemeinschaft	Unterzettlitzer Straße 31	Bad Staffelstein	987	4925
+26	Ergotherapie Roland Scheidig	Am Hochgericht 15	Bad Staffelstein	976	4939
+3	Regiomed-Gynäkologie	Am Hochgericht 15	Bad Staffelstein	977	4942
+31	Chinesiche Massage	Am Hochgericht 15	Bad Staffelstein	978	4943
+24	Physiotherapie Adam-Riese-med	Bamberger Straße 42	Bad Staffelstein	989	4954
+48,41,43,46,44,45	TSV 1860 Staffelstein e. V.			1046	4955
+0	Andreas Karkazis	Bamberger Straße 35	Bad Staffelstein	995	4979	09573 7442
+86	Kath. Jugendheim			1041	4983
+72	Stadtbücherei	Bamberger Straße 14	Bad Staffelstein	1011	4986
+78	Alte Darre	Bamberger Straße 25	Bad Staffelstein	1006	4987		www.kis-badstaffelstein.info
+1	Gemeinschaftspraxis GbR			1025	4996
+1	Andreas Mulatsch	Ringstraße 18	Bad Staffelstein	1040	4999	09573 5150
+86	Tagungs- und Kulturzentrum Schüttbau	Lange Pfalzgasse 3	Hofheim in Unterfranken	1104	109		www.schuettbau.de
+39	ASC Eyrichshof			1101	2812
+67	Aussichtspunkt Windräder			1067	3393
+67	Unterer Berg			1077	3437
+67	Itzgrund-Blick			1126	3822
+63	model aerodrome MFIG Nedensdorf e. V.			1120	4523
+67	Trimeusel			1130	4637
+38	Clubhaus Angersee	Am Ochsenanger 7	Bad Staffelstein	1076	4791	09573 5973
+56	Reit- und Fahrverein Staffelstein	Am Ochsenanger 3	Bad Staffelstein	1068	4797
+46				1140	4804
+38,41	TSV 1860 Staffelstein e. V.			1083	4814
+40,68	Badesee Ostsee			1141	4830		www.aquariese.de	1. Jun–15. Sep Mo–So 10:00–20:00
+84	Riedseehütte			1102	4839
+38,42	TC Staffelstein			1077	4845
+40	Aqua Riese			1130	4848	09573 222996	aquariese.jimdo.com	Mo–Fr 14:00–20:00; Feiertag, Sa, So 10:00–20:00
+45	Funarena			1126	4852
+33	Fitomat	Oberauer Straße 13	Bad Staffelstein	1071	4871
+79	Brückentheater			1109	4878
+36	Vitapark			1087	4887
+78	Seebühne			1093	4889
+40,37	Obermain Therme	Am Kurpark 1	Bad Staffelstein	1100	4903	09573 96190	www.obermaintherme.de	So–Mi 8:00–21:00; Do–Sa 8:00–23:00
+24	Therapiezentrum	Am Kurpark 1	Bad Staffelstein	1093	4915
+22	Schön Klinik	Am Kurpark 11	Bad Staffelstein	1111	4925	09573 560	www.schoen-klinik.de/bad-staffelstein
+36				1072	4929
+48,43,45,47,41,46	Adam-Riese-Halle			1051	4949
+6	Augenpraxis Moratin & Tanase	Bahnhofstraße 87	Bad Staffelstein	1061	4961
+29	Andrea Körösi			1064	4969
+31	Tetyanas Wellness Massagen	Bahnhofstraße 60	Bad Staffelstein	1059	4970
+1,19,25,30,24,7	Gesundheitszentrum	Untere Gartenstraße 7	Bad Staffelstein	1075	4975
+38	Vereinsheim SV Bischwind	Bei den Linden 14	Bischwind am Raueneck	1173	1719
+38,41	1. FC Frickendorf	Frickendorfer Weg 5	Ebern	1203	2197
+63	Modellflugplatz Ebern			1168	2703
+23	Ulrich Zuber			1233	3789	09533 216
+24	Jony Salameh			1231	3795
+67	Itzgrund-Blick			1166	4385
+67	Veste Coburg-Blick			1186	4418
+67	Maintal-Blick			1181	4419
+39	Sportanlage TSV Lendershausen			1328	125
+66	Eisenbahnmuseum Lehmann			1348	215
+39	SV Ostheim			1252	398
+39	TSV 1862 Goßmannsdorf			1323	664		www.gossmannsdorf-hassberge.de/seite/209428/turn-und-sportverein.html
+38	TSV 1862 Goßmannsdorf Vereinsheim	Johann Laubenderstraße 8	Hofheim in Unterfranken	1327	675
+67	Aussichtspunkt Panoramaweg Buch			1251	3074
+67	Panoramablick			1274	3080
+23	Dr. med. Roland Giessel			1273	3549
+1	Martin Kotschenreuther			1288	3555	09533 242
+27	Logopädie Untermerzbach			1257	3568	09533 980958
+72	KOMM	Bachgasse 2	Untermerzbach	1259	3571	09533 982314	untermerzbach.de/index.php	Mo 9:00–11:00; Di–Do 16:00–18:00; Fr 10:00–14:00
+67	Himmelreich			1271	3968
+56	Paddock Hill Ranch			1318	3998
+56	Willow Creek Ranch			1313	4011
+67	Maintalblick			1259	4947
+40	Freibad Hofheim			1425	183
+40	Hallenbad Hofheim	Johannisstraße 30	Hofheim in Unterfranken	1420	191		stadt-hofheim.de/tourismus-freizeitgestaltung/hallenbad
+10	Internistisches Zentrum Hofheim Dr. Leucht	Johannisstraße 26	Hofheim in Unterfranken	1428	209	095231242	www.iz-hofheim.de	Mo, Di 8:00–12:00, 13:00–17:00; Mi–Fr 8:00–13:00
+38	Sportheim SV 1919 Hofheim			1413	213
+1	Zahnarztpraxis Dr. Jürgen Welsch und Peter Troll	Grüne Marktstraße 10	Hofheim in Unterfranken	1375	226	09523 464	www.zahnarzt-hofheim-ufr.de	Mo–Do 8:00–18:00; Fr 8:00–13:00
+72	Stadtbücherei Hofheim	Marktplatz 1	Hofheim in Unterfranken	1370	230		stadt-hofheim.de/tourismus-freizeitgestaltung/buechereien
+17	Dr. med Dietmar Sebeikat			1416	253
+1	Zahnärzte Dr.Stefan Wettengel, Dr. Kirsten Wettengel			1403	263	0952 3332	www.zahnarztpraxis-wettengel.de
+10,11	Haßberg-Kliniken Haus Hofheim			1406	272	09523 501 4530
+60	Schützenhaus			1355	328
+38	Grillhütte TSV	Fitzendorfer Straße	Burgpreppach	1398	1428
+38,41,34	TSV 1919 Burgpreppach e.V.	Fitzendorfer Straße 3	Burgpreppach	1392	1433	095341222	www.tsv-burgpreppach.de
+0	Gemeinschaftspraxis Burgpreppach	Hauptstraße	Burgpreppach	1408	1535
+1	Dr. Birgit Büttner, Dr. Norman Köcher	Hauptstraße 78	Burgpreppach	1410	1540	09534 1312	zahnarzt-burgpreppach.de	Nach Vereinbarung
+67	Aussichtsturm Baunachaue			1427	2287
+66	Fundstücke			1416	2794
+41	SV Memmelsdorf/Ufr.			1412	3552
+41	TSV Gleußen			1363	3987
+49	Waldklettergarten Banz			1367	4977	09573 222570	http://www.waldklettergarten-banz.de	Do–Fr 13:00–18:00; Sa–So 10:00–18:00; Schulferien, Di–So 10:00–18:00
+39	SV Gemeinfeld			1546	1581
+38,41	Sportheim TSV Pfarrweisach	Lohrer Straße 11	Pfarrweisach	1466	2331		http://www.tsv-pfarrweisach.de
+1	Zahnarzt Krauß			1461	2440
+67	Banzer Blick			1485	3332
+23	Fachklinik Schloss Eichelsdorf	Schloßstraße 1	Hofheim in Unterfranken	1593	311
+67	Christenstein			1633	3362
+78	Holzwurmhalle			1620	3972
+38	Vereinsheim TSV Rossach			1609	4409
+0	Roland Schätzl	Altenbanzer Weg 3	Großheirath	1618	4416	09565 1272
+67	Schwedenschanze			1741	179		www.hassberge.de/674.html	Ostern -2 Tage–2. Nov Sa, So, Feiertag 10:00–18:00 und nach Vereinbarung
+86	Jugendhilfezentrum Dominikus Savio			1706	2156		www.jugendhilfezentrum-pfaffendorf.de
+39	TSV Pfaffendorf			1688	2175
+66	Burgeninformationszentrum Altenstein			1721	2334		deutscher-burgenwinkel.de/erleben/burgeninformationszentrum.html	Mi–So 10:00–17:00
+67	Rundblick Hassberge			1713	2337
+40	Altenstein-Freibad			1747	2384
+38,48	TV Neuses an den Eichen			1703	3974
+45				1662	4394
+60	Bogensport Übungsgelände			1665	4454
+36				1765	1960
+39	HSV Altenstein			1763	2487
+38,48	TV Neuses an den Eichen	Welsberger Straße 25	Großheirath	1753	4051
+86	Haus der Begegnung	Itzstraße 5	Großheirath	1764	4466
+0	Ahmad Elhussain	Ringstraße 3	Großheirath	1772	4486
+86	Stöckacher Bürgerhaus			1870	497
+39	SV Schweinshaupten 1949			1856	696
+39	SV Schweinshaupten 1949			1890	735
+23	Dr. med. Leonore Jahn			1936	1628			Mo, Fr 8:00–11:00, 14:00–17:00; Di, Do 8:00–11:00, 16:00–19:00; Mi 8:00–11:00
+41	SV Hafenpreppach			1928	2645
+23	Regio Med MVZ Seßlach			1906	3378
+41	DJK/FC Seßlach			1881	3382
+66	Heimatmuseum			1886	3425	09659 922540	www.sesslach.de
+72	Pfarr und Stadtbücherei			1886	3425
+66	Heimat & Stadtmuseum	Luitpoldstraße 7	Seßlach	1883	3433
+56	Islandpferde Coburger Land			1935	3549	0151 42341534
+44				1892	3874
+1	Dr.med.dent. Georgi			1980	1582
+38,60	Schützenverein Eckartshausen e.V.	Am Schulberg	Maroldsweisach	2019	1961
+39	TSV Scherneck			2018	4496		www.tsv-scherneck.de
+33	CrossFit			1957	4604		www.crossfit.com/gym/30868/coburg-crossfit
+23	Arztpraxis Dr. Rudolph	Rathausplatz 1	Untersiemau	1963	4646
+1	Praxis für Zahnmedizin Roman-Alexander Nitsche	Thüringer Straße 3a	Untersiemau	1953	4685
+30	Gesundheitsförderung Nicole Götz	Alter Coburger Weg 26	Untersiemau	1983	4756	09565 610622	www.gesundheitsfoerderung-goetz.de	Kurstermine nach Vereinbarung
+39	FC Bundorf 1946			2142	259
+60	Schützenverein Serrfeld			2099	719
+38,60	Schützenverein Serrfeld	Schulstraße 1		2128	728
+39	SbVgg. Ermershausen 1947			2097	1191
+46				2090	1196
+0	Frank Schweinfest			2072	1264	09532 202
+36				2077	1266
+33	EIK's GESUNDHEITSWELT	Bingerwiesen 10	Ermershausen	2091	1303			Termine nach Vereinbarung
+33	Active World	Jean-Paul-Weg 4	Niederfüllbach	2145	4850	09565 616797	www.active-world.de
+41	TSV Gemünda			2224	3057		www.gemuenda.de/ortsvereine/tsv-gemuenda/
+30	Tanja Richter			2212	3173
+41	SpVgg Dietersdorf			2203	3274
+86	Kinder und Jugendbücherei Witzmannsberg - Begegnungsstätte Papst Johannes XXIII			2230	4017
+0	Dr. Rosenthal			2175	4847	09565 921177	www.praxisrosenthal.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+72	Gemeindebücherei	Parkstraße 36	Niederfüllbach	2200	4917	09565 922415		Mi 15:00–18:00
+41,46,43	TSG Niederfüllbach			2212	4932		www.tsg-niederfuellbach.de
+42	Coburger Turnerschaft 1861			2227	4956		www.ct-tennis.de
+55	Golf-Club Coburg eV Schloß Tambach			2350	3556
+67	Elch			2287	3605
+67	Aussichtsplattform Wolfsgehege			2292	3686
+64	Wildpark Schloss Tambach			2257	3710		www.wildpark-tambach.de	8:00–18:00
+44				2312	3757
+39	SpVgg Eicha			2254	4026
+78	Kulturhalle Witzmannsberg	Badstraße 20A	Ahorn	2254	4029	09561 8141 25	www.ahorn.de/tourismus-freizeit/veranstaltungsraeume/kulturhalle-witzmannsberg/
+39	SpVgg Eicha			2273	4095
+38	Sportvereinigung Eicha 1947 e.V.			2277	4101	09561 27227	www.spvg-eicha.de
+66	Alte Schäferei			2316	4488		http://www.geraetemuseum-ahorn.de
+38,60	Schützenverein 1963 e.V. Creidlitz	Creidlitzer Straße 119b	Coburg	2296	4827		http://schuetzenverein-creidlitz.de
+39	SpVgg. Rot-Weiss Sulzdorf a.d. Lederhecke 1947			2372	550
+39	VfB Autenhausen			2377	2897
+40	Autilus Naturbad Autenhausen	Badweg 1	Seßlach	2398	2944	09567 9811110	www.coburg-rennsteig.de/poi/autilus-naturbad-autenhausen	Mo–So 10:00–19:00
+0	Allgemeinärzte Dr. Abele-Mayer	Hauptstraße 64	Ahorn	2363	4454
+86	Bürgerhaus Linde			2368	4528
+60	Schützengesellschaft Coburg 1354 e.V.	Weichengereuth 50a	Coburg	2445	4611		sgcoburg.de
+39	Sportvereinigung Ahorn 1910 e.V.			2355	4625		www.spvgahorn.de
+32	Hebammenpraxis Hellingen	Riether Straße 34	Heldburg	2548	1783	036875 60889	http://www.hebamme-hellingen.de
+66	Heimatmuseum	Straße der Einheit 42	Heldburg	2494	1851
+38,44,41,46	TSV Germania 06 Hellingen	Volkmannshäuser Straße 3	Heldburg	2509	1856	036871 29103
+46	TSV Germania Hellingen/ Volleybären			2540	1896
+39	TSV Coburg-Scheuerfeld	Hirtengasse 12	Coburg	2543	4241	09561 33700	tsv-scheuerfeld.de
+51	Natur-BMX-Bahn			2481	4368
+45				2477	4376
+44				2495	4474
+45				2496	4474
+36				2494	4483
+23	Arztpraxis Wüstenahorn	Karl-Türk-Straße 19a	Coburg	2462	4500		www.arztpraxis-wuestenahorn.de	Mo–Do 8:00–12:00; Di, Fr 8:00–12:00, 16:00–18:00; Feiertag zu
+79	Alte Kühlhalle	Schlachthofstraße 2	Coburg	2538	4596
+78	Dein Ding	Samuel-Schmidt-Straße 10a	Coburg	2469	4596		www.ding-werkstatt.com	Mo–So 10:00–22:00
+81	CREAPOLIS	Schlachthofstraße 1	Coburg	2535	4596		www.creapolis-coburg.de	Di 14:00–18:00; Mi 9:00–20:00; Do 9:00–18:00; Feiertag zu
+45				2509	4633
+39	Angersporthalle	Karchestraße 4	Coburg	2512	4633
+86	Cosmos			2545	4633
+39	Benno-Benz-Sportanlage			2516	4639
+33	Fitnessfabrik	Karchestraße 7	Coburg	2504	4640		www.fitnessfabrik-coburg.de	Mo–Fr 6:00–24:00; Sa, So 8:00–21:00
+1	Dr. Michael Pampel	Ketschendorfer Straße 24	Coburg	2521	4651	09561 1369	www.dr-pampel.de	Mo–Mi, Fr 8:00–12:00; Do 8:30–12:00, Mo, 1. Fr im Monat 14:30–17:30, Di 13:00–16:30, Mi, Do 14:30–18:30; Sa, So, Feiertag zu
+8	Orthopädie am Rosengarten	Alexandrinenstraße 13	Coburg	2516	4669
+22	Klinikum Coburg	Ketschendorfer Straße 33	Coburg	2469	4732	09561 220
+44				2542	4741
+16,28	Tagesklinik für Psychiatrie und Psychotherapie	Gustav-Hirschfeld-Ring 9	Coburg	2496	4745
+39	Pestalozzisporthalle	Seidmannsdorfer Straße 72	Coburg	2529	4757
+0	Dr. Nizar Barmo - Ganzheitliche Medizin am Klinikum	Dr.-Hans-Schack-Straße 19	Coburg	2474	4766		www.dr-barmo.de
+46				2476	4826
+44,46,33	Kurt-Heller-Halle	Dr.-Walter-Langer-Straße 4	Coburg	2455	4839	09561 6756211	www.tv-ketschendorf.de
+67	Eckardtsturm			2532	4840
+44				2480	4944
+60	Schützenheim Sternberg			2639	778
+66	Turmuhrenmuseum	Riether Hauptstraße 28	Heldburg	2635	1316
+72	Dorfbücherei	Schlettacher Straße 13	Weitramsdorf	2565	3786
+60	Schützenhaus			2607	3801
+30	Naturheilpraxis Coburg Christoph Schmalz, HP	Vorderer Mühlberg 16	Weitramsdorf	2584	3815	09561 2341692	www.naturheilpraxis-coburg.de
+87	Siedlerplatz Scheuerfeld	Altenhofer Weg 4a	Coburg	2575	4275		www.verband-wohneigentum.de/coburg-scheuerfeld/on211447
+45				2589	4309
+42	TC Weiß-Rot Coburg			2581	4395
+67	Bismarckturm Coburg	Himmelsacker 63	Coburg	2569	4437		www.bismarcktuerme.de/ebene4/bayern/coburg.html
+54	Miniatur-Golfanlage	Hildburghäuser Weg 15	Coburg	2616	4562		www.miniaturgolf-coburg.de
+33,34	Athletik Fitness Coburg			2634	4577			Mo–So, Feiertag 6:30–21:00
+67	Vesteblick			2620	4578
+26	Praxis für Ergotherapie Martina Martin	Lossaustraße 9	Coburg	2642	4579	09561 509200	www.ergotherapie-martina-martin.de	Termine nach Vereinbarung
+11	Dr. med. univ. Konstantin Zintl	Lossaustraße 5	Coburg	2625	4586	09561 10519	www.kardiologie-internist-coburg.de	Mo–Fr 8:00–12:00
+18	Dr. med. Sebastian Schuh	Lossaustraße 5	Coburg	2624	4586	09561 10519	www.rheumatologie-coburg.de	Terminsprechstunde nach telefonischer Vereinbarung
+0	Klaus Kinzinger - Praxis für Allgemeinmedizin und Akupunktur	Bahnhofsplatz 2	Coburg	2626	4588	09561 95768	www.arztpraxis-kinzinger.de/home.html
+30,25	Privatpraxis Bittner	Bahnhofsplatz 4	Coburg	2629	4591	0176 87850840	http://www.co-praxis-bittner.de
+4	K'itz Kinder- und Jugendmedizin an der Itz	Judengasse 49	Coburg	2593	4592	09561 94620	www.kitz-coburg.de	Mo, Do 8:00–11:00, 14:00–18:00; Di, Fr 8:00–11:00, 14:00–17:00; Mi 8:00–12:00; Sa, So, Feiertag zu
+27	LoginVoice Logopädiepraxis und Stimmtraining Nina Ruppelt			2590	4592	09561 319683	www.loginvoice.de
+30,25	Morton Chiropraktik	Judengasse 49	Coburg	2591	4592	09561 4269134	www.morton-chiropraktik.de	Mo, Mi 11:00–14:00, 16:00–19:00; Di 14:00–18:00; Do 10:00–14:00; Fr, Sa, So, Feiertag zu
+23	Facharztzentrum Sonneberg-Coburg	Bahnhofsplatz 6	Coburg	2629	4592
+1	Dr. Panhans	Mohrenstraße 3	Coburg	2622	4593	09561 95866	http://www.drpanhans.de	Mo–Do 8:00–13:00, 14:00–17:00; Fr 8:00–12:00
+23	Dr. med Thomas Zöller			2622	4593		onkologie-coburg.de
+15	Dr. med Reinhard Rieger	Mohrenstraße 3	Coburg	2622	4593	09561 99887
+23	Tim Krüger			2592	4601			Mo–Fr 9:00–12:00; Mo, Di, Do 14:00–17:00
+23	Ärztehaus an der Mohrenbrücke			2621	4605
+6	Augenzentrum Eckert			2624	4605	09561 92790	augenzentrum-eckert.de/standorte/coburg/
+23	Dr. med. Ivette Molz			2624	4607	09561 90180	http://www.dr-molz.de	Mo, Do 8:00–11:00, 16:00–17:30; Di, Mi 8:00–11:00; Fr 8:00–12:00
+1	Gunnar Gleixner			2583	4608	09561 92892	www.gunnar-gleixner.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Gyula Karl Takacs			2631	4608
+7	Dr. Nikolaus Kohles	Mohrenstraße 12	Coburg	2616	4612	09561 75052	www.hno-kohles.de	Mo, Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Sa, So, Feiertag zu
+27	Logopädie Uta Haeffner	Löwenstraße 21	Coburg	2600	4612	09561233491	logopaedie-haeffner.de
+75	Move & Dance Center	Mohrenstraße 12	Coburg	2615	4612	09561 3524756
+26	Praxis für Ergotherapie Springer	Mohrenstraße 10	Coburg	2618	4612	09561 98 28 708	www.ergotherapie-coburg.de	Mo–Do 9:00–17:00; Fr 9:00–11:30; Sa, So, Feiertag zu
+1	Dr. Jochen Weiß	Mohrenstraße 12	Coburg	2616	4612	09561 74030
+0	Marilena Höfer	Mohrenstraße 10	Coburg	2617	4612	09561 4043090
+39	ZENit Zentrum für KungFu und Qi Gong			2616	4613	09561 792670	www.zenit-coburg.de
+28,30	Heilpraktikerin für Psychotherapie Carmen Taubmann	Mohrenstraße 9b	Coburg	2620	4614	09561 7097207	www.hp-taubmann.de
+23	Praxis Gudrun Löffler	Ernstplatz 5	Coburg	2576	4615			Mo–Fr 8:00–12:30, Mo, Di, Do, Fr 15:00–18:30; Sa, So, Feiertag zu
+7	HNO Dr. med. Karin Gewalt	Bahnhofstraße 28	Coburg	2635	4615	09561 7994930	www.hno-gewalt.de	Mo 8:30–12:00, 14:30–19:00; Di, Do 8:30–12:00, 14:00–17:00; Mi, Fr 8:30–12:00; Sa, So, Feiertag zu
+6	Augenarzt Dr. med. Peter Hötte	Bahnhofstraße 26	Coburg	2636	4618	09561 871687		Mo, Di, Do, Fr 8:30–12:00, 14:30–17:30; Mi 8:00–12:00; Sa, So, Feiertag zu
+5	Hautarztpraxis Thomas Sochor	Bahnhofstraße 26	Coburg	2636	4619	09561 92815	www.hautarzt-coburg.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 13:00–15:00; Mi 8:00–13:00; Do 11:00–18:00; Fr nach Vereinbarung; Sa, So, Feiertag zu
+1	Dr. Stefan Wulf & Dr. Andre Jacob	Seifartshofstraße 36	Coburg	2620	4619	09561 90264	www.coburg-zahnaerzte.de
+77	vhs Coburg	Löwenstraße 15	Coburg	2607	4622	09561 88250	www.vhs-coburg.net	Mo–Do 8:30–13:00, 13:30–17:00; Fr 8:30–13:00; Sa, So, Feiertag zu
+1	Dr. Matthias Hein	Seifartshofstraße 34	Coburg	2621	4622	09561 90444
+10	Dr. med. Cornelia Reidemeister	Löwenstraße 12	Coburg	2612	4623	09561 90426		Mo, Di, Do 8:30–12:00, 16:00–18:00; Mi 8:30–12:00; Fr 8:30–12:00, 14:00–16:00; Sa, So, Feiertag zu
+28	Praxis für Psychotherapie Andrea Fuhrmann	Ernstplatz 2	Coburg	2577	4623	09561 790140	www.wegelernen.de
+29	Podologische Praxis Grünbeck	Bahnhofstraße 22	Coburg	2636	4624	09561 7958020	podologie-gruenbeck.de	Mo–Fr 8:00–13:00; Mo, Mi 14:00–18:00; Sa, So, Feiertag zu
+1	Zahnärztliche Gemeinschaftspraxis Dr. Schneiderbanger & Dr. Uebel	Löwenstraße 11	Coburg	2611	4625	09561 95464	www.schneiderbanger-uebel.de	Mo–Fr 8:00–13:00, 14:00–19:00; Sa, So, Feiertag zu
+30,24	Kerstin Heller	Ernstplatz 1	Coburg	2575	4625	09561 7958166	www.kerstin-heller.de
+28	Ina Werhahn Beratung und Coaching	Ernstplatz 1	Coburg	2576	4626	09561 420586	www.raum-fuer-perspektiven.de	Termine nach telefonischer Vereinbarung
+27	Freya Sprechen			2588	4626			Mo–Do 8:00–18:00; Fr 8:00–16:00
+23	Dr. med. dent. Andreas Höllein	Callenberger Straße 1	Coburg	2639	4630
+32	Hebammenpraxis Momente Hoch Drei	Mohrenstraße 23	Coburg	2609	4634		momentehochdrei.de
+24	Privatpraxis für Physiotherapie Zentrum für Körper- und Bewusstseinsbildung Dagmar Pauer	Mohrenstraße 23	Coburg	2609	4635	09561 7944634	www.dagmar-pauer.de
+28	Psychologischer Psychotherapeut Dr.Joachim Grabolus	Mohrenstraße 25	Coburg	2608	4636	09561 74011
+28	Dipl.-Psych. Anika Hacker	Mohrenstraße 25	Coburg	2608	4636	09561 74011
+34,33	YOGATE – Nadja Kücker	Webergasse 32	Coburg	2600	4640	09561 630878	www.yogate.de	Siehe Kursplan auf Webseite
+28	Wolfgang Dünninger	Markt 6	Coburg	2584	4640	09561 234744
+19	Praxis für Gefäßmedizin Dr. med. Ulrich Eberlein	Ketschengasse 22-24	Coburg	2569	4641	09561 799022	www.phlebo-co.de	Mo, Di, Do 8:00–12:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+24	PHYSIO TEC Coburg	Ketschengasse 22-24	Coburg	2570	4641	09561 790311	www.physiotec-coburg.de	Mo–Fr 7:00–20:00; Sa 7:00–14:00; So, Feiertag zu
+23	ortho sport zentrum Überregionale Gemeinschaftspraxis	Ketschengasse 22-24	Coburg	2570	4641	09561 23340	http://www.orthopaeden-coburg.de
+23	ortho sport stadthaus	Ketschengasse 25	Coburg	2567	4642	09561 23340	http://www.orthopaeden-coburg.de
+33	BodyStreet	Bahnhofstraße 14	Coburg	2638	4643	09561 9734466		Mo 8:00–19:30; Di–Do 9:00–19:00; Fr 8:00–18:00; Sa 9:00–13:00; So, Feiertag zu
+28	Praxis für Psychotherapie Dipl.-Psych.Britta Hansen	Bahnhofstraße 12	Coburg	2638	4646	09561 6139556
+4	Zentrum für Kinder- & Jugendmedizin Gemeinschaftspraxis Dr. Frank & Dr. Zimmer	Bahnhofstraße 10	Coburg	2638	4647	09561 23063	www.kinderzentrum-coburg.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+28	Psychotherapeutische Praxis für Kinder und Jugendliche Dr. Wünn, Uhlmann & Kirchner	Bahnhofstraße 10	Coburg	2638	4647	09561 6799563	www.psychotherapie-kinder-jugendliche-coburg.de
+7	Dr. med. Beate Schellhorn	Bahnhofstraße 10	Coburg	2638	4647	09561 90040
+19	Chirurgie Kühn u. Bergenthal	Hindenburgstraße 10	Coburg	2631	4651	09561 75353
+19,8,29,20	MVZ Coburg			2633	4651		www.mvz-coburg.de	Mo–Fr 8:00–12:00, 13:00–17:00
+86	Jugendbüro	Steinweg 25	Coburg	2614	4652
+15	Dr. med. Michael Wunderlich	Spitalgasse 22	Coburg	2597	4653	09561 95544	www.neurologie-coburg.de	Mo–Do 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00
+36				2611	4655
+0	Dr. med. Peter Schnaus	Herrngasse 7	Coburg	2586	4656	09561 793660
+75	Ninis Tanzfabrik	Kleine Johannisgasse 1	Coburg	2596	4657	09561 4261746	www.ninistanzfabrik.de
+81	Hackzogtum Coburg	Heiligkreuzstraße 3	Coburg	2632	4661		hackzogtum-coburg.de	Di 19:00–23:42
+72	Stadtbücherei Coburg	Herrngasse 17	Coburg	2585	4665	09561 891420	www.coburg.de/stadtbuecherei	Mo, Di, Do, Fr 12:00–17:30; Mi 9:00–13:00; Sa 9:00–12:00
+86	AWO Treff am Bürglaßschlösschen	Oberer Bürglaß 3	Coburg	2605	4665	09561 94415	http://www.awo-treff-coburg.de
+27	Logopädische Praxis Cornelia Selle	Allee 4a	Coburg	2634	4667	09561 76698		Termine nach Vereinbarung
+1	Fachzahnarzt für Oralchirurgie Michael Freitag	Allee 4b	Coburg	2633	4668	09561 790240	www.freitag-michael.de	Mo–Do 8:00–16:30; Fr 8:00–12:30; Sa, So, Feiertag zu
+66	Grabungsmuseum Kirchhof	Steingasse 18	Coburg	2571	4669		www.coburg.de/coburg-erleben/sehenswuerdigkeiten/museen/inhaltsseiten/grabungsmuseum-kirchhof.php
+79	Landestheater Coburg	Schloßplatz 6	Coburg	2598	4671	09561 898989	www.landestheater-coburg.de
+72	Landesbibliothek Coburg	Schloßplatz 1	Coburg	2579	4673		www.landesbibliothek-coburg.de	Mo–Do 10:00–17:00; Fr 10:00–15:00; Sa 10:00–13:00
+66	Schloßmuseum	Schloßplatz 1	Coburg	2580	4674	09561 808832	schloesser-coburg.de/deutsch/ehrenburg/index.htm
+80	Kino Utopolis	Hahnweg 2	Coburg	2634	4677		www.utopolis-coburg.com	Mo, Di, Fr, Sa, So 14:00–23:00; Mi 14:00–21:00; Do 16:00–21:00
+79	Reithalle	Schloßplatz 3	Coburg	2582	4690
+24	Vita Sana Gesundheitspraxis	Leopoldstraße 32	Coburg	2575	4711	09561 2343318
+79	Amphitheater am Kunstverein Coburg	Park 4a	Coburg	2577	4731		veranstaltungen.coburg.de/details/ort/amphitheater-am-kunstverein-coburg.html
+78	Kunstverein Coburg	Park 4a	Coburg	2580	4732		www.kunstverein-coburg.de
+66	Naturkundemuseum	Park 6	Coburg	2617	4751	09561 80810	http://www.naturkunde-museum-coburg.de	Mo–So 9:00–17:00; 24.–26. Dez, 31. Dez zu; 1. Jan zu; Feiertag 9:00–17:00 Faschingsdienstag nur bis 12 Uhr, Karfreitag geschlossen
+67	Bärenbastei			2643	4792
+66	Kunstsammlungen der Veste Coburg			2636	4806		www.kunstsammlungen-coburg.de
+67	Bastei "Rautenkranz"			2632	4812
+67	Hohe Bastei			2642	4824
+66	Dorfmuseum	Wirthsrangen 4	Bad Königshofen im Grabfeld	2729	250
+67	Aussichtspunkt Büchelberg			2655	799
+67	Bayernturm			2665	839
+23	Dr.med. Oliver Welke			2651	4009
+39	SV Weidach			2667	4151		svweidach.de
+45				2684	4377
+44				2685	4377
+41	FC Anadoluspor Coburg			2723	4401
+24	fitinkludio	Heimatring 56	Coburg	2678	4454
+24	Werner Wenzel			2694	4455	09561 42 96 10
+24	Physiotherapie & Schmerztherapie Andreas Berger	Sonnenleite 19b	Coburg	2694	4461		physio-plus-coburg.de
+24	Praxis für Physiotherapie Maximilian Melville, B. Sc.	Sonnenleite 35	Coburg	2688	4487	09561 7334060	physiotherapie-melville.de	Mo–Do 8:00–12:00, 13:00–18:30; Fr 8:00–11:00, 12:00–14:00
+66	Friedrich-Rückert-Gedächtnisstätte			2749	4495	09561 66308
+39	TSC Schwarz-Gelb-Coburg e.V.	Friedrich-Rückert-Straße 1	Coburg	2740	4499		www.tsc-schwarz-gelb-coburg.de
+24	Medau physio			2665	4526
+24	Physio Obrovski	Rodacher Straße 87b	Coburg	2728	4545
+38	Vereinshaus Coburg Locals	Rodacher Straße 67	Coburg	2720	4559
+39	Coburg Locals e.V.			2719	4570
+50,51	Skatepark Coburg			2731	4577
+1	Dr. Han Tran-Vinh			2656	4596		tv-zahnarzt.de
+75	Tanzschule Weinberg	Kasernenstraße 19c	Coburg	2676	4640	09561 92869	www.ts-weinberg.de
+73	Musikschule Coburg			2711	4670		www.musikschule-coburg.de
+43,33	Ruppert Sportanlagen			2690	4687
+17	Dr. Schütz & Dr.Rosenkranz			2665	4688
+45				2682	4689
+20	DiaCura			2664	4690		www.diacura-radiologie.de
+39	Dr.-Stocke-Anlage			2678	4694
+3	Dr.med S. Seibold Dr. med. St. Trölitzsch			2664	4694
+1	Dr. Dressel			2653	4695
+11	Kardiologische Gemeinschaftspraxis			2663	4697
+5	Dr. Hoffmann			2661	4701
+45				2689	4718
+86	CoJe	Rosenauer Straße 45	Coburg	2695	4719
+50				2690	4726
+49	Kletterzentrum	Dammweg 4	Coburg	2697	4726
+40	Aquaria Hallen- und Freibad			2689	4742			Mai–Aug Feiertag, Mo–So 10:00–19:00, Sep–Apr Feiertag, Fr–So 8:00–21:00, Sep–Apr Di, Do 6:00–8:00, Sep–Apr Di–Do 11:00–21:00, Sep–Apr Mo 13:00–21:00
+46				2697	4754
+38	SV Bosporus Coburg	Hinterer Floßanger 12	Coburg	2725	4754
+45				2697	4755
+45				2700	4849
+87	Vereinsheim V2 Freunde Coburg			2736	4982
+1	Zahnarztpraxis A. & R. Krug			2797	2239
+24,26	Praxis für Physio & Ergotherapie Heldburger Land	Häfenmarkt 170	Heldburg	2807	2250
+27	papperlapapp			2807	2250
+44				2818	4226
+66	Schützenmuseum und Sammlung Herzoglicher Kunstbesitze			2779	4229		www.schloss-callenberg.com/deutsches-schutzenmuseum/
+36				2817	4237
+87	Pfadfinderzentrum Callenberg			2796	4245
+67	Vogelbeobachtungsturm			2845	4434
+38	Hütte TVN	Friedrich-Ludwig-Jahn-Straße 11a	Coburg	2760	4469
+44,48,61	Erwin Fischer Halle	Friedrich-Ludwig-Jahn-Straße 11a	Coburg	2761	4473
+23	Gemeinschaftspraxis Gregor Müller Pohl			2784	4515
+45				2782	4687
+52				2812	4730
+1	Dr. Martin Peschla, Oralchirurgie, Implantologie	Max-Böhme-Ring 1	Coburg	2800	4734	09561 94010	www.oralchirurgie-coburg.de
+39	BGS-Halle			2824	4790
+39	BGS-Sporthalle	Willhelm-Ruß-Straße 4	Coburg	2823	4790
+36				2836	4806
+39	Vitadrom			2752	4880
+78	Kulturfabrik Cortendorf			2765	4927
+73	Aipalé – Die Axé Sambaschule			2763	4928
+86	Bürgerhaus Dörfles-Esbach	Parkstraße 1	Dörfles-Esbach	2842	4932		doerfles-esbach.de
+35,33	MC Boxing			2761	4935
+33	MC Pole Dance			2762	4936
+33,34	Loft3			2762	4936
+0	Dr. Hillenbrand / Frau Dr. Wendler	Am Hang 6	Dörfles-Esbach	2807	4957	09561 60553
+24	Praxis für Physiotherapie	Rosenauer Straße 1a	Dörfles-Esbach	2830	4991	095615137577		Mo–Do 8:00–18:00; Fr 8:00–15:00
+23	Christopher Sauer		Heldburg	2853	2279
+67	Veste Heldburg Richtung Gleichberge			2891	2286
+67	Thüringer Blick			2869	4186
+45				2865	4609
+50				2863	4612
+87	Bürgerverein Bertelsdorf-Glend e.V.	Esbacher Straße 7	Coburg	2853	4671
+38,41	TSV Bertelsdorf	Esbacher Straße 11	Coburg	2856	4690		tsvbertelsdorf.de
+39	HUK-COBURG arena	Oudenaarder Straße 1	Coburg	2875	4795
+24	Praxis für Physiotherapie M. Krieger			2854	4904
+30	Naturheilpraxis Siegfried Rothe	Eisfelder Straße 8	Dörfles-Esbach	2866	4982
+36				2893	4982
+56	ponyhof			2914	4997
+67	Blankenberg			2970	48
+39	Flugplatz Westhausen			3040	1801
+39	LTV Gauerstadt			3043	3031		www.ltv-gauerstadt.de
+63	Modellfluggelände Glend			2969	4570		www.mfccoburg.de
+39	TSV Unterlauter			2975	4721		tsvunterlauter.de
+45				3045	4824
+1	Dr. med. Susan Barthelmes	Am Lyssen 11	Lautertal	3015	4854
+67	Grabfeld			3141	834
+67	Weinbergberg			3054	1238
+63	Modellflugplatz Aero Club Coburg			3106	4265
+41	TSV Oberlauter			3080	4767		http://tsv-oberlauter.de
+67	Spanshügel			3223	966
+67	Henneberger Warte			3241	2591
+40	Waldbad			3200	2723
+38,44,48	Sportheim TSV 05 Großwalbur e.V.	Breitenauer Straße 6	Meeder	3249	3483		http://tsv-grosswalbur.de
+66	Friedensmuseum Meeder			3223	4021		www.friedensmuseum-meeder.de	So 14:00–17:00
+1	Dr. med. dent. Dragisa Obradovic	Bahnhofstraße 22a		3173	4068
+0	Praxis Dr. Wicht	Hirtenhof 15		3194	4105		http://www.drwicht.de
+74	Musikverein Herbstadt	Eller 1	Herbstadt	3281	3
+86	HaPlaHü Herbstadt			3271	23
+67	Fußberg			3344	964
+40	ThermeNatur Bad Rodach			3327	2644	09564 9232 0	www.therme-natur.de
+40	ThermeNatur	Thermalbadstraße 18	Bad Rodach	3334	2646	09564 92320	www.therme-natur.de
+22	Medical Park Bad Rodach	Kurring 16	Bad Rodach	3310	2665
+24	Physiotherapie Praxis am Storchennest			3349	2738
+50				3348	2766
+29	Podologie Fußglück Julija Prosch			3298	3502	09566 807 4840
+44				3415	1048
+38,60	Schützenverein Linden 94	Lindener Dorfstraße 95	Straufhain	3402	1049
+46				3375	1446
+85	Hundesportverein Streufdorf			3397	1755		www.hundesport-streufdorf.de
+23	Gemeinschaftspraxis Heike Möbius und Reinhard Faßhauer			3362	2759			Mo–Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00; Sa 8:00–10:00
+1	Mathias Frieß			3363	2759	09564 80160		Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+33	bodyfit	Alexandrinenstraße 3a	Bad Rodach	3401	2771			Mo–Fr 9:00–21:30; Di, Do 9:00–12:00, 16:00–21:30; Sa 14:00–18:00; So 9:00–12:00
+1	Sabine Gutjahr;Stefanie Stegner	Heldburger Straße 1	Bad Rodach	3403	2782	09564 80380
+72	Stadtbücherei Bad Rodach			3424	2783
+1	Nancy Rose-Geuther			3416	2793	09564 804141		Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00; Fr 8:00–13:00, 14:00–19:00
+36				3425	2802			Immer offen
+52				3414	2805
+1	Annett Kauczor			3433	2810	09564 232
+39	TSV Elsa			3387	3089
+24	Lisa Eder			3386	3171		www.lisa-eder.de
+87	Elsa47	Walburer Weg 10	Bad Rodach	3385	3191		www.elsa47.de
+66	Zweiländermuseum Rodachtal	Pfarrberg 5	Straufhain	3532	1829	036875 506 51	www.zweilaendermuseum.de	Apr–Okt: Do–Sa 13:00–18:00; So, Feiertag 10:00–18:00; März, Nov: Do–Sa 13:00–17:00; So, Feiertag 10:00–17:00; Dez: Sa, So 13:00–17:00; Jan–Feb: zu
+1	Dr. Schwenk			3535	1829
+39	Bayernhalle			3451	2787
+86	Ev. Jugendbildungsstätte Neukirchen			3461	4689
+67	Vogelwarte			3636	2249
+67	Beobachtungsturm Bischofsau			3603	2458
+79	Waldbühne Heldritt			3645	3063
+38	TSV 1861 Heldritt			3639	3068
+39	Reitanlage			3559	3095
+67	Max Müller Stein			3610	4330
+39	Sportverein 07 Milz			3740	361		www.sv07-milz.de
+79	Naturbühne			3744	919
+23	Dr. Sommer			3718	962	036875 69929		Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+1	Dres. Zitzmann			3718	963	036875 69932		Mo 9:00–12:00, 13:30–17:00; Di, Do 9:00–12:00, 13:30–18:30; Mi 9:00–13:00
+24	Elvi Schüler			3718	964	036875 60470
+86	Jugendklub Gleichamberg			3682	967
+39	Turnhalle Grosser Gleichberg			3704	1033
+38	Sportfreunde Grattstadt			3733	3376
+59,60	Sportfreunde Grattstadt e.V.			3725	3378
+67	Habichtskanzel			3810	886
+67	Frankenblick			3811	886
+67	Heckrinder Infostand			3789	2074
+56	Grabfeld Reitanlage			3881	633		reiten-roemhild.de
+22	MEDIAN Klinik Römhild	Am Großen Gleichberg 2	Römhild	3898	663	036948 87 0	www.median-kliniken.de/de/klinik-roemhild
+67	Rhönblick			3900	883
+67	Thüringenblick			3898	921
+53	Bowlingbahn Bedheim	Hauptstraße 31	Römhild	3879	1559	03685 706926
+38,41,44	TSV Blau - Weiß Bedheim e. V.	Krautweg 10	Römhild	3877	1596	03685 708575	http://www.tsv-blau-weiss-bedheim.de
+39	Motocrossstrecke Bedheim			3853	1672
+67	Thüringer Wald Blick			3876	4079
+67	Eisfelder Höhe			3871	4087
+66	Gedenkstätte Innerdeutsche Grenze, Grenzübergangsstelle Eisfeld-Rottenbach		Eisfeld	3928	4218			8:00–18:00
+46				3933	4984
+40	Freibad Schalkau			3934	4992
+39	Sportstätte zu den Gleichbergen			3952	397
+39	Gleichberghalle			3951	430
+46				4002	700
+40	Waldbad Römhild	Schwimmbad 1	Römhild	4004	702
+66	Steinsburgmuseum	Waldhaussiedlung 8	Römhild	3994	911		steinsburgmuseum.de	Di–So 9:00–17:00
+39	Motocross Veilsdorf			3985	3160
+67	Kleiner Gleichberg			4101	923
+33	MAXX Fitness & Gesundheit	Coburger Straße 124	Eisfeld	4131	4177	03686 300118	maxx-eisfeld.de	Mo, Mi, Fr 9:00–21:30; Di, Do 9:00–12:00, 15:30–21:30; Sa, So 14:00–19:00
+44				4091	4812
+45				4091	4815
+39	Hainaer SV			4198	363
+87	Kleintierzuchtverein Haina	Landstraße 26	Römhild	4185	394
+67	Bismarckturm Hildburghausen			4166	2221		www.bismarcktuerme.net/hildburghausen
+79	Stadttheater Hildburghausen	Coburger Straße 22	Hildburghausen	4225	2315		www.stadttheater-hildburghausen.de
+46				4194	3166
+40	Freibad Veilsdorf			4192	3167
+72	Gemeindebibliothek Dingsleben			4334	944	036873 20098
+67	Blick über Häselrieth			4338	1894
+39	Kleinsportanlage Hildburghausen			4318	2195
+1	Zahnarztpraxis Vonderlind			4255	2225	03685 706307
+2	Kieferorthopätische Praxis Vonderlind			4256	2226	03685 403636
+23	Fachärztinnen für Kinder und Jugendheilkunde			4265	2263			Mo, Do 8:00–12:00, 14:00–18:00; Di–Fr 8:00–12:00
+0,19,8	Gemeinschaftspraxis (Dr. Med. MICHAEL DONNER)	Schloßparkpassage 6	Hildburghausen	4252	2264	03685 404142	http://www.neidnicht-donner.de/seite/626203/team.html	Mo, Do 8:00–10:00; Di 16:00–18:00
+0	Allgemeinmedizin (Dr. med. Heiko Neidnicht)	Schloßparkpassage 6	Hildburghausen	4252	2265	03685 404142
+1	Löhnert Silke	Schloßparkpassage 6		4252	2265	03685 702084		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–19:00
+1	Dr.med. Eberhard Mai			4270	2267			Mo, Do 7:30–12:00, 14:00–18:00; Di 13:00–18:00; Mi 7:00–13:00; Fr 13:00–19:00
+44				4266	2276
+0,10	Nikolay Kanchev - Facharzt für Innere Medizin	Markt 1	Hildburghausen	4262	2282	03685 409460		Mo 8:00–12:00, 15:30–18:00; Di–Mi, Fr 8:00–12:00; Do 8:00–10:00; Sa–So zu
+23	Dr. Thieme - Facharzt Angiologie	Markt 1		4263	2282	03685 409460		Di 8:00–12:00, 13:00–16:00
+0,10	Franziska Sedding - Fachärztin Für Innere Medizin	Markt 1		4263	2283	03685 409460		Mo, Mi, Fr 8:00–12:00; Di 13:00–18:00; Do 9:00–12:00; Sa–So zu
+0,10	REGIOMED MVZ - Am Markt	Markt 1	Hildburghausen	4262	2283	03685 409460
+17	Dr. medic. Andrei-Valentin Rusmir	Markt 1	Hildburghausen	4262	2283	03685 701363	www.zentralklinikum-suhl.de/fachbereich-finden/praxen/urologie-andrei-rusmir-hildburghausen/	Mo, Di 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–13:00
+0	Fachärztin für Allgemeinmedizin (Anne Seyffert)	Schleusinger Straße 23	Hildburghausen	4297	2284	03685406691		Mo, Do 8:00–12:00, 15:00–17:00; Di, Mi, Fr 8:00–12:00
+20	Praxis für Radiologie	Schleusinger Straße 23	Hildburghausen	4297	2285	03685 773 561		Mo, Di 7:00–12:00, 13:00–16:00; Mi, Fr 7:00–12:00; Do 7:00–12:00, 13:30–17:00
+22	REGIOMED Klinikum Hildburghausen	Schleusinger Straße 17	Hildburghausen	4292	2285	03685 7730	www.henneberg-kliniken.de/henneberg-klinik-hildburghausen/
+10,12	Internist, Pneumologe & Allergologe (Dr. med. Ingo Brachmann)	Schleusinger Straße 23	Hildburghausen	4298	2285	03685 705405		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–18:00
+5	Fachärztin für Haut & Geschlechtskrankheiten (Dr. med. Sabine Laube)	Schleusinger Straße 23	Hildburghausen	4297	2285	03685 404688		Mo 8:00–12:00, 13:00–16:00; Di 9:00–12:00, 14:00–18:00; Mi 13:00–16:00; Do 8:00–12:00; Fr 8:00–12:00, 13:00–18:00
+10,13	Praxis für Klinische Diagnostik (Dr. med. Manuela Hiller)	Schleusinger Straße 23	Hildburghausen	4298	2286	03685 4049223		Mo 8:00–12:00, 13:30–15:00; Di 8:00–12:00, 14:00–16:30; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–15:30
+10	Fachärztin Innere Medizin (Dr. med. Kerstin Link)	Schleusinger Straße 23	Hildburghausen	4297	2286	03685 773 561		Mo 8:00–12:00, 14:30–18:00; Di 8:00–12:00, 14:00–17:30; Mi 8:00–12:00; Do 8:00–12:00, 13:30–15:30; Fr 8:00–11:00
+0,20,14,3	MVZ Hildburghausen	Schleusinger Straße 23	Hildburghausen	4298	2287
+23	Fachärztin Anästhesiologie & Intensivmedizin	Schleusinger Straße 23	Hildburghausen	4298	2287	03685 773 561		Mo, Di 9:00–12:00, 14:00–17:00; Mi 9:00–12:30; Do 9:00–12:00, 14:30–18:00; Fr 9:00–12:00
+3	Fachärztin Frauenheilkunde & Geburtshilfe (Dr. med. Annette Kost)	Schleusinger Straße 23	Hildburghausen	4297	2287	03685 773576		Mo 10:00–12:00, 13:00–17:00; Di 8:00–13:00; Mi 8:00–12:00, 13:30–15:30; Do 10:00–12:00, 13:00–16:30; Fr 8:00–12:00
+23	Ärztehaus	Schleusinger Straße 21	Hildburghausen	4294	2289			Mo, Mi, Do 8:00–14:00; Di 8:00–18:00; Fr 8:00–13:00
+1	Zahnarztpraxis Dr. Claudia Herbertz	Schleusinger Straße 21	Hildburghausen	4295	2290	03685 700484	www.zahnarztpraxis-herbertz.de	Mo–Do 8:00–14:00; Di 10:00–18:00; Fr 8:00–12:00
+66	Stadtmuseum	Apothekergasse 11	Hildburghausen	4271	2295		http://www.museum-hildburghausen.de	Di–So 10:00–17:00
+72	Stadt- und Kreisbibliothek 'Joseph Meyer'	Markt 25	Hildburghausen	4260	2300	03685 774188	www.hildburghausen.de/seite/873642/bibliothek.html	Mo, Fr 10:00–14:00; Di 13:00–18:00; Do 10:00–18:00
+15	MVZ Medizinisches Versorgungszentrum Hildburghausen	Markt 19	Hildburghausen	4263	2301	03685 781980	www.medzentrum-hildburghausen.de	Mo, Do 8:00–11:30, 13:00–15:30; Di 8:00–11:30, 13:00–17:30; Mi 8:00–12:30; Fr 8:00–11:30
+73	Kreismusikschule Carl-Maria von Weber			4254	2312	03685 706850	www.musikschule-hildburghausen.de
+0	Allgemeinmedizin			4254	2321
+66	Milch- und Reklamemuseum	Knappengasse 24	Hildburghausen	4268	2325
+40	Werra Sport- und Freizeitbad Hildburghausen	Oberes Kleinodsfeld 16	Hildburghausen	4310	2359	03685 404333	www.sprung-frei.de
+46				4314	2362
+39	Stadion			4300	2364
+22	Helios Fachklinken Hildburghausen	Eisfelder Straße	Hildburghausen	4251	2420	03685 7760	www.helios-gesundheit.de/standorte-angebote/kliniken/hildburghausen/
+23	Armann, Otto Dr. med.	Am Thomasberg 3	Eisfeld	4278	3999
+72	Stadtbibliothek Eisfeld	Marktplatz 1	Eisfeld	4275	4072	03686 615469	www.stadt-eisfeld.de/seite/491761/stadtbibliothek.html	Di 10:00–15:00; Do 13:00–18:00
+66	Museum Eisfeld	Marktplatz 2	Eisfeld	4278	4074		www.museum-eisfeld.info	Di–Fr 10:00–16:00; Sa, So 13:00–17:00
+24,26	Praxis für Physiotherapie & Ergotherapie	Pelhrimover Straße 4	Hildburghausen	4356	2204	03685 4064488
+64	Wildgehege			4369	2402
+66	Murmelmuseum	Zur Märbelmühle 1	Eisfeld	4425	4382		www.murmelmuseum.info	Nach Vereinbarung
+66	Kamera-Museum Reurieth	Reuriether Dorfstraße 62	Reurieth	4525	1534	03685 405476	www.kamera-museum-reurieth.de
+60	Schützenverein Alemania e.V.	Burggasse 3	Auengrund	4539	3840	03686 301714
+72	Gemeindebibliothek Auengrund			4532	3858	03686 39120	www.auengrund.de/verzeichnis/visitenkarte.php?mandat=236046#content	Do 13:00–14:30
+38,41	SV Edelweiss Crock e.V.	Schützenhofstraße 35	Auengrund	4475	3866	03686 300890
+79	Waldbühne Crock	Hirschgraben	Auengrund	4585	3860			Immer offen
+87	Gemeinsam für Crock e.V.	Hirschgraben	Auengrund	4590	3864
+46				4553	4661
+86	Kulturhaus Beinerstadt			4725	936
+1	Zahnarztpraxis Weißflog	Schleusinger Straße 64	Auengrund	4738	3464	036878 69015
+73	Jugendmusikverein Jüchsen e. V.			4801	4
+72	Gemeindebibliothek Grabfeld			4799	5	036944 5820
+24	avvita · Gesundheitszentrum	Markt 6	Grabfeld	4809	14	036947 524827	www.avvita.de
+0	Gemeinschaftspraxis Thorwarth	Markt 1	Grabfeld	4813	17	036947 51228	familienpraxis-thorwarth.de	Mo, Di, Do 7:00–13:00, 15:00–18:00; Mi, Fr 7:00–13:00; Sa, So, Feiertag zu
+86	Kulturhaus			4794	44
+39	Feuerwehrsportzentrum			4816	3333
+38	Empor Schwarzbach Vereinshaus	Kirchstraße 28	Auengrund	4819	3337
+41	Waldstadion			4813	3338
+45				4755	4125
+44				4755	4126
+67	Hirschkanzel			4786	4671
+67	Schöne Aussicht			4924	1193
+67	Schweizer Höhe			4910	1196
+46				4922	2888
+46				4908	2915
+67	Panoramablick			4991	1113
+0	Praxix für Allgemeinmedizin Kühnel	Friedensstraße 13	Masserberg	4964	4010	036874 71608
+66	Heimatstube			4977	4017
+24	Physiotherapie & Sport Aktiv Koch	Schnetter Straße 1	Masserberg	4957	4170	036874 254120
+0	Dr. med. Sigurd Elstner	Talstraße 30	Masserberg	4980	4408	036870 50429		Mo–Fr 8:00–12:00; Di 16:00–18:00; Do 8:00–12:00, 16:00–18:00; Sa, So, Feiertag zu; nach Vereinbarung
+29	Christine Jacob	Talstraße 11	Masserberg	4990	4415	0170 2104430
+72	Bibliothek im Bürgerhaus Fehrenbach	Talstraße 9	Masserberg	4993	4417	036870 5700		Di 16:30–17:30

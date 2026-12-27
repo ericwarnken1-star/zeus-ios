@@ -1,0 +1,191 @@
+66	Rungholtmuseum Bahnsen	Westerschütting 2	Pellworm	45	1159
+54	KAYGOLF Minigolf und Boule	Kaydeich 15a	Pellworm	24	1546	0152 58135723
+52				27	1548
+86	Pellwormer Bürgerhus	Kaydeich 15a	Pellworm	22	1555
+80	Kino Klub Pellworm	Kaydeich 15a	Pellworm	21	1555	0175 345 0405	kino-pellworm.de
+67	Mitteldeichshörn			32	3136
+52				34	3229
+40	Schwimmbad Nordstrand	Am Kurhaus 27	Nordstrand	44	3234		www.nordstrand.de/erleben/schwimmbad-und-sauna.html	Mo 7:30–9:00; Di, Do 15:00–18:30; Mi, Fr 7:30–9:00, 15:00–18:30; Sa, So 10:00–15:00
+45				37	3237
+24,25	Physiotherapie Andreas Hansen			43	3237		physiotherapie-nordstrand.de	Mo, Di 8:00–13:00, 15:00–18:00; Mi 8:00–15:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+44				37	3238
+67	Damm 1933 - 35 erbaut			134	4458
+40	Pellewelle	Uthlandestraße 6	Pellworm	188	1837	04844 990449	www.pellworm.de/service/pellewelle/
+66	Inselmuseum			202	1838
+61	Die Schwarze 8	Rungholtweg 2	Pellworm	227	1847
+0	Medizinisches Versorgungszentrum Pellworm	Uthlandestraße 7	Pellworm	196	1847	04844 9010		Mo–Fr 8:00–11:00, Mo 16:00–18:00, Fr 16:00–17:00
+66	Schifffahrtsmuseum	Tammensiel 5	Pellworm	215	1861			Apr–Okt 10:00–17:00
+56	Friesengestüt Nordstrand	Elisabeth-Sophien-Koog 16	Nordstrand	206	3717
+68	Badestelle Holmer Siel			322	3728
+67	Sternenkiek			431	1415
+68	Badestelle Lüttmoorsiel			612	3707
+66	Integrierte Station Westküste			610	3719
+67	Aussichtsturm Kranz			617	4365
+57	Ruderanlegesteg Schafdeichbrücke			636	4572
+86	Markttreff Hallig Hooge			662	493		markttreff-sh.de/de/markttreff-hallig-hooge
+80	Hooger Sturmflutkino		Hallig Hooge	662	500	04849 271	www.sturmflutkino.de
+66	Königspesel		Hallig Hooge	658	504	04849 219	www.museen-sh.de/Museum/DE-MUS-152918
+67	Vogelbeobachtungshütte			684	4129
+24,26	NFE Breklum			1018	4837
+86	Jugendzentrum Altes E-Werk			1002	4864
+33	Olympia Fitness Aerobic	Süderstraße 75	Bredstedt	1127	4725
+40	Erlebnisfreibad Bredstedt			1135	4725
+46				1139	4730
+39	Harald-Nommensen-Halle			1124	4733
+72	Breklumer Bücherstube			1068	4850
+46				1111	4954
+39	Trainingsgelände Germania Breklum			1118	4964
+0,10	Dres. Katrin Breckling (Internistin) und Angelika Sauter (Allgemeinmedizinerin)	Gerichtstraße 30	Bredstedt	1213	4578
+6	Augenarztpraxis Bredstedt			1212	4579
+1	Ihr Zahnarzt Mikkel Ro Larsen			1190	4615
+1	Zahnarztpraxis Gundula Jobst	Bohnenstraße 2	Bredstedt	1183	4627
+23	Praxis Dr. med. Fred Clausen	Markt 31	Bredstedt	1183	4632
+23	Praxis Matthias Hilbert	Süderstraße 5	Bredstedt	1173	4645
+1	Zahnärzte Larsen	Markt 17	Bredstedt	1180	4646	04671 3055
+66	Nordfriisk Futuur			1166	4646
+33	Fitnesscenter Bredstedt	Markt 15	Bredstedt	1180	4650
+72	Stadtbücherei Bredstedt			1162	4652
+86	Bürgerhaus	Süderstraße 36	Bredstedt	1162	4652
+79	Halligtorbühne			1162	4652
+23	Gemeinschaftspraxis am Markt, Ernst/Paulsen/Dimoglou	Markt 9	Bredstedt	1180	4657
+39	Sporthalle Grundschule			1163	4674
+24	Physiotherapie E. Janssen-Breckling			1193	4680
+86	Jugendzentrum Bredstedt	Gartenstraße 13	Bredstedt	1160	4680		www.juz-bredstedt.de
+1	Zahnarztpraxis Svenja Erichsen			1174	4687
+66	Naturzentrum Mittleres Nordfriesland	Bahnhofstraße 23	Bredstedt	1211	4690		www.naturzentrum-nf.de	Mo–Fr 13:00–17:00
+23	Jörg Laubach			1161	4696
+24	Burkhard Lenz Physiotherapie			1158	4698
+66	Oldtimer-Museum Bredstedt			1215	4707		http://oldtimermuseum-hansen.de
+42	Tennishalle Bredstedt			1240	4758
+22	DIAKO Fachklinik für Psychiatrie und Psychosomatik	Gammeltoft 8-15	Breklum	1170	4850		www.diako-nf.de/unsere-angebote/breklumer-fachklinik-fuer-psychiatrie-psychosomatik/
+78	Altes Heizwerk - Kultur & Veranstaltungszentrum	Jens-Patent-Weg 3-7	Bredstedt	1314	4826		www.altes-heizwerk.de
+39	BGS-Halle			1311	4840
+66	Kapitän - Tadsen Museum			1383	940			Mo–Do 10:00–12:00, 13:30–15:00
+46				1386	4250
+40	Freibad Bordelum			1388	4254
+23	Eltern-Kind-Fachklinik Norderheide	Norderweg 1	Bordelum	1376	4262	07661 93210	www.ak-familienhilfe.de/unsere-fachkliniken/fachklinik-norderheide-nahe-nordsee/unsere-klinik/
+67	Turm Halligblick			1436	4438
+67	Fernmeldeturm Bredstedt			1439	4441
+38,42	Tennis-Club Bredstedt e.V.			1418	4810		www.tennisclub-bredstedt.de
+56	Reithalle Stollberg			1461	4426
+38,63	Vereinsheim	Heideweg	Bordelum	1554	4739		mfg-bredstedt.de
+63	Modellflugplatz			1550	4745		mfg-bredstedt.de
+72	Bücherei Oland			1744	1866	04667 454		Mo, Do 16:30–17:00
+31	Engelmar	Marktstraat 57	Langenhorn	1679	4022		www.engelmar.net
+68	Hundestrand			1817	269
+68	Raucherstrand			1808	378
+62	FöhrRing Kartbahn	Fehrstieg 100	Wyk auf Föhr	1848	378	04681 9929829	www.foehrring.de
+45				1826	407
+68	Drachenstrand			1803	420
+67	Aufstiegsmauerwerk			1803	478
+45				1849	497
+36				1805	601
+40	Aquaföhr	Stockmannsweg 1	Wyk auf Föhr	1830	673	04681 3048	www.foehr.de/aquafoehr/	Mo–Fr 10:00–21:00; Do 10:00–17:00; Sa, So 10:00–18:00
+86	Haus der Jugend Langenhorn	Schoolstraat 8	Langenhorn	1795	4327
+45				1791	4357
+55	Golf Club Föhr e.V.	Grevelingstieg 6	Nieblum	1880	195		www.golfclubfoehr.de
+46				1852	502
+27	Logopädische Praxis Föhr	Strandstraße 41	Wyk auf Föhr	1905	535
+24	Physio-Föhr			1906	536		physio-foehr.de
+42	WTB Tennisanlage	Rugstieg 14	Wyk auf Föhr	1898	546
+45				1916	562
+66	Dr.-Carl-Häberlin-Friesen-Museum	Rebbelstieg 34	Wyk auf Föhr	1870	627	04681 2571	www.friesen-museum.de	Jul–Aug: Mo–So 10:00–17:00; 16. März–31. Okt: Di–So 10:00–17:00; 1. Nov–15. März: Di–So 14:00–17:00
+22	Inselklinik Föhr-Amrum	Rebbelstieg 24	Wyk auf Föhr	1853	643	04681 480	www.klinikum-nf.de/kliniken-praxen/inselklinik-foehr-amrum
+64	Storchenpark			1875	647	04681 59200	www.elmeere.de	Immer offen
+23	Dr. med. Immo Borth	Sankt-Nicolai-Straße 1	Wyk auf Föhr	1914	650			Mo–Fr 9:30–11:00, Mo, Mi, Do 16:00–17:30
+33	Kurts Fitness	Sankt-Nicolai-Straße 1	Wyk auf Föhr	1912	652	04681 2524	kurts-fitness.de
+31	Lanna			1907	668		www.thaimassagefoehr.de	Mo–Sa 10:00–18:00
+1	Dr. Daniel Filippow	Boldixumer Straße 2	Wyk auf Föhr	1913	669
+45				1900	671
+72	Stadtbücherei Wyk	Mittelstraße 33	Wyk auf Föhr	1898	674	04681 3400	www.foehr.de/stadtbuecherei-wyk-auf-foehr	März–Okt Mo, Di, Do–Sa 10:00–12:30, März–Okt Mo, Di, Do, Fr 14:30–18:00, Nov–Feb Mo, Di, Do–Sa 10:00–12:30, Nov–Feb Mo, Di, Do, Fr 14:30–17:00
+87	Klar Kiming	Mittelstraße 24	Wyk auf Föhr	1901	684
+31	moris			1862	685
+31	Wellnesspoint Andreas Tierling	Große Straße 28	Wyk auf Föhr	1906	687
+80	Filmtheater am Sandwall	Sandwall 40	Wyk auf Föhr	1876	695	04681 3663		Ab 30 Minuten vor der ersten Vorstelung des Tages
+46				1886	708
+29	Hans-J. Hansen	Große Straße 3	Wyk auf Föhr	1900	709
+68,40	Hundestrand			1916	752
+33	Fit bi Dirk un Dirk	An der B 5 6d	Langenhorn	1866	4567
+45				1954	530
+33	Body & Soul			1968	668
+44				1991	3294
+66	Windmühle Aeolus	Moose 2	Bargum	2009	4681
+72	Ferring Stiftung	Hauptstraße 7	Alkersum	2087	83		ferring-stiftung.de
+66	Museum Kunst der Westküste	Hauptstraße 1	Alkersum	2082	97	04681 747400	www.mkdw.de	Di–So 10:00–17:00
+56	Reiterhof Jacobs			2078	122		www.reiterhof-jacobs.com
+0	Gemeinschaftspraxis Midlum	Schulweg 3	Midlum	2148	225	04681 4555	gemeinschaftspraxis-midlum.de
+45				2078	322
+44				2078	329
+55	Crossgolfplatz			2110	353			Immer offen
+68	Badedeich Dagebüll			2244	1960
+68	Badedeich Dagebüll FKK-Strand			2243	2002
+68	Badedeich Dagebüll Hundestrand			2243	2013
+68	Badedeich Dagebüll			2276	1913
+68	Beach Dagebüll			2282	1923
+68	Badestrand Dagebüll			2271	1926
+38	SV Enge-Sande			2297	4692
+66	Elmeere e.V.			2448	113		www.elmeere.de	Mo–So, Feiertag 0:00–24:00
+67	Andelhof			2448	114		www.elmeere.de
+40	Freibad Risum	Dorfstraße 183		2466	3423		risum-lindholm.info/schwimmbad.html
+46				2461	4705
+56	Ostermooringer Reitverein			2581	3595
+24	Physiopraxis Schmörholm	Fasanenweg 5	Leck	2635	4818	04662 698700	www.physiopraxis-schmoerholm.de
+39	Friesenhalle	Dorfstraße 256		2670	3781
+1	Zahnarzt Thomas Jensen	Holme 3		2660	3805		www.ihr-zahnarzt-jensen.de/kontakt.php
+1		Dorfstraße 269		2684	3823
+24	René Slomp	Wiesenklee 18	Leck	2674	4584	04662 77288	www.physio-slomp.de
+0,10,25	Hausarztzentrum Leck			2743	4706	04662 882050	www.hausarztzentrum-leck.de	Mo, Di, Do 7:30–18:00; Mi, Fr 7:30–13:00
+72	Bücherei Leck	Hauptstraße 31	Leck	2724	4734
+80	Kino Deli	Markt 6	Leck	2716	4745	04662 70020	deli-kino-leck.jimdo.com
+1	Dr. med. dent. Rainer Walz	Flensburger Straße 6	Leck	2692	4774	04662 617
+39	MTV Leck Sportlerheim am Stadion	Flensburger Straße 22	Leck	2662	4793
+52				2715	4796
+33	Well-Gym	Am Stadion 1	Leck	2672	4803	04662 6147844	www.well-gym.de/studio-leck	Mo–Do 9:00–13:00, 15:00–21:30; Fr 9:00–21:30; Sa 10:00–17:00; So 10:00–16:00
+40	Erlebnisbad Leck	Am Stadion 3	Leck	2677	4807	04662 2310	www.sw-nf.de/erlebnisbad/uebersicht	Di 15:00–21:00; Mi 6:30–8:30, 10:00–21:00; Do, Fr 6:30–21:00; Sa 10:00–18:00
+1	Dr. med. dent. Martin Reiser	Osterstraße 1	Leck	2716	4815			Mo–Do 9:00–12:30, 14:00–19:00; Mi 8:30–12:30; Fr 8:00–13:00
+86	Haus der Jugend	Am Süderholz 13c	Leck	2676	4823	04662 1205	www.leck.de/haus-der-jugend/	Mo–Do 12:15–19:30; Fr 14:00–19:30
+39	Nordfrieslandhalle	Am Süderholz 13e	Leck	2670	4833
+50	Skatepark Leck			2662	4841
+45				2748	4871
+40	Gretel und Ralf´s Schwimmschule	Osterstraße 33	Leck	2707	4896	04662 4374	de.sportsgrounds.me/orte/gretel-und-ralf-s-schwimmschule-offentliches-schwimmbad-leck-deutschland
+66	Naturkundemuseum Niebüll	Hauptstraße 108	Niebüll	2818	3218	04661 5691	www.nkm-niebuell.de	Feiertag, Di–So 14:00–17:30
+66	Friesenmuseum Niebüll	Osterweg 76	Niebüll	2800	3223	0175 4146185	friesisches-museum.de
+24	Vital Physiotherapie Tanja Schmidt-Grimm	Bahnhofstraße 11	Niebüll	2824	3309	04661 605931
+73	Musikschule Niebüll	Bahnhofstraße 9		2831	3313		www.musikschule-niebuell.de
+33	Body-Form	Rudolf-Diesel-Straße 18	Leck	2789	4756	04662 4442
+0	Farschad Tavassoli-Asly	Büllsbüller Chaussee 7	Leck	2770	4828
+45				2868	3101
+40,68	Naturbad »Wehle«			2854	3126		www.niebuell.de/Tourismus/Wasserspa%C3%9F
+50				2950	3183
+86	Haus der Jugend			2858	3211
+23	Gemeinschaftspraxis Dr.Burow			2918	3229
+45				2869	3230
+40	Hallenbad Niebüll			2886	3236			Mo, Do, Fr 6:30–20:30; Di 6:15–20:30; Mi 6:15–17:00; Sa 16:00–19:00; So 8:00–13:00
+1	Torben Dippmann	Westersteig 4	Niebüll	2868	3259	04661 67660	www.cdc-niebuell.de
+6	Augenarztpraxis	Hauptstraße 59	Niebüll	2853	3266	04661 8450	www.augenklinik-rd.de/de/augenarztpraxen/augenarztpraxis-niebuell/	Mo–Di, Do 7:45–12:00, 13:30–17:30; Mi 7:45–12:30; Fr 7:45–12:00
+72	Stadtbücherei Niebüll	Hauptstraße 46	Niebüll	2859	3268	04661 5175	www.stadtbuecherei-niebuell.de	Mo–Di, Do–Fr 9:30–13:00, 15:00–18:00; Sa 10:00–12:00
+66	Richard-Haizmann-Museum	Rathausplatz 2	Niebüll	2859	3277			Di–Fr 11:00–16:30; Sa 11:00–13:00; Feiertag, So 14:00–17:00
+80	Eck's Kino	Hauptstraße 37a	Niebüll	2872	3280	04661 4004	www.filmtheater-niebuell.de
+23	Bantin & Weinhonig	Gather Landstraße 27	Niebüll	2916	3334	046613096	bantinweinhonig.de
+22	Klinikum Nordfriesland - Klinik Niebüll	Gather Landstraße 75	Niebüll	2931	3438	04661 150	www.klinikum-nf.de
+21	Facharztpraxis und Dialysezentrum Klinik Niebüll			2928	3444	04661 607685	www.klinikum-nf.de/standorte/klinik-niebuell/dialyse	Mo, Mi, Fr 8:00–18:00
+68	Südwesthörn			2957	1606
+56	Pferdesportverein Niebüll e.V.	Gotteskoogstraße 62	Niebüll	2965	3200		www.pferdesportverein-niebuell.de
+45				2951	3241
+84	Angelverein Niebüll			3075	3009		av-niebuell.de
+67	"Richie-Hügel"			3389	2996
+0	Doktor Ralf Büchner Facharzt für Allgemeinmedizin	Am Bahnhof 14	Klanxbüll	3622	1801			Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00; Feiertag zu
+39	Schießstand Westre			3618	4648
+78	Charlottenhof	Osterklanxbüll 4	Klanxbüll	3668	1802		www.dercharlottenhof.de
+24	Physiotherapie Max Heldt	Wiedingharder Weg 3	Neukirchen	3692	2371	04664 95571	www.physiotherapiemaxheldt.de
+66	Deichmuseum			3736	2412
+23	Dr. Uhe	Hauptstraße 7	Humptrup	3659	3794
+67	Posberg			3717	3976
+39	Mehrzweckhalle			3736	4031
+0	Hausarztpraxis Dr. Büchner			3711	4077			Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00
+24	Physiotherapie Nord			3739	4082
+1	Zahnarztpraxis Marc Ziriakus			3692	4084
+40,68	Badestelle Hülltofter Tief			3808	2638
+66	Nolde Stiftung Seebüll	Seebüll 33	Neukirchen	3834	2724	04664 983930	www.nolde-stiftung.de	März–Okt: Mo–So, Feiertag 10:00–18:00
+66	Historisches Noldehaus	Seebüll	Neukirchen	3841	2736			März–Okt Mo–So, Feiertag 10:00–18:00
+75	Tanzschule Liebenow	Gewerbestraße 18	Süderlügum	3819	4134	04663 388	www.dali-eventcenter.de

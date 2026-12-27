@@ -1,0 +1,2128 @@
+44				1	878
+67	Renchtal-Blick			19	2230
+67	Sprungschanze			30	3544
+33	Smartgym			43	3726
+66	Hauffs Märchen Museum Baiersbronn			41	3761			Mi, Sa, So 14:00–17:00
+63	Modellflugplatz Staufenberg-Adler			108	10
+41	SV Nesselried	Weiherstraße 9	Appenweier	126	134
+64	Illentaler Eselberg			78	263		illentalereselberg.wordpress.com/anfahrt/
+67	Rheintalblick			73	310
+67	Geigerskopfturm			56	563
+36				94	896
+44				86	896
+67	Vorderes Renchtal			60	1417
+67	Badköpfle			147	1548
+67	Pilatus			85	1572
+67	Sulzbacher Grat			90	1611
+42	TC Mitteltal			116	3146
+87	Züchterheim	Ahornweg 64	Baiersbronn	147	3185		ktzv-mitteltal-obertal.de
+67	Fegfeuerhütte			87	3421
+65	Walderlebnis Baiersbronn			92	3468
+67	Allmand-Blick			109	3510
+33	Allegro	Bildstöckleweg 52	Baiersbronn	88	3624
+67	Rinkenturm			150	3657
+40	Freibad Baiersbronn			92	3663			Mo–So, Feiertag 10:00–21:00
+54	Minigolfanlage B.-Sankenbachstraße			61	3696
+0	Hausärzte am Spritzenhaus	Freudenstädter Straße 36	Baiersbronn	55	3712	07442 2704	hausaerzte-am-spritzenhaus.de
+24	Therapiezentrum Iven	Neumühleweg 9	Baiersbronn	98	3715	07442 81138	www.gabriele-iven.de
+46				135	3743
+51	Bike-Area			107	3754		www.baiersbronn.de/poi/pumptrack-baiersbronn
+87	Vereinsheim	Saarstraße 12	Baiersbronn	142	3755
+44				102	3773
+46				109	3774
+39	Murgtalhalle	Nogent-le-Rotrou-Straße 10	Baiersbronn	113	3783
+67	Simonsbrunnen			116	4147
+40	Freibad Oberkirch			236	895
+44				237	907
+46				235	909
+46				182	1146
+52				183	1147
+41	Sportplatz Lautenbach			186	1150
+36				187	1159
+78	Kulturbühne			192	1192
+24	Bayer-Faisst	Ruhesteinstraße 320	Baiersbronn	219	3208
+23	Dr. Beilharz	Ellbachstraße 13	Baiersbronn	192	3243
+44				243	3248
+52				212	3279
+40	Freibad Klosterreichenbach			241	4046
+39	Kronguthalle	Nesselrieder Straße 17	Oberkirch	333	201
+67	Aussichtspunkt Hohwacht			288	414
+85	SV OG Oberkirch - Schäferhundeverein	Butschbacher Straße 48	Oberkirch	296	682	01775017624	http://www.sv-og-oberkirch.de
+73	Musik- und Kunstschule Achern/Oberkirch	Butschbacher Straße 48d	Oberkirch	279	687		musik-und-kunst-schule-achern-oberkirch.de
+60	Schützenverein Oberkirch e.V.	Raiffeisenstraße 1a	Oberkirch	304	692
+49	Kletterwand Skiclub Oberkirch			291	694
+41	Renchtalstadion			301	709
+42	Herbert Burow Halle	Renchallee 8	Oberkirch	293	721
+6	Dr. Oppermann und Kollegen, Augenärzte	Renchener Straße 4	Oberkirch	323	776	07802 3308	www.augenarzt-oberkirch.de	Mo, Do 8:30–12:00, 14:30–17:00; Di 8:30–12:30; Mi 8:30–14:00; Fr 8:30–12:00
+4	Gemeinschaftspraxis Dr. Bernd Schindler & Dr. Beatrix Panter	Neumatt 2	Oberkirch	279	780	07802 50005	www.schindler-panter.de	Mo–Fr 8:00–18:00
+10	Internistische Gemeinschaftspraxis Dr. med. Stadge, Dr. med. Heß	Renchener Straße 1	Oberkirch	323	780	07802 4644	www.praxis-stadge-hess.de	Mo, Do 7:00–12:00, 15:00–18:00; Di 7:00–12:00, 15:00–19:00; Mi, Fr 7:00–12:00
+78	Glasmalerei Manuela Bijanfar	Kirchplatz 1a	Oberkirch	317	784	07802 90234	www.bijanfar.de	Mo–Fr 10:00–18:00
+3	Dr. med. Jürgen Kornmeier	Hauptstraße 36	Oberkirch	308	785	07802 2922		Mo, Di 8:00–13:00, 14:30–18:30; Mi, Fr 8:00–13:00; Do 8:00–13:00, 15:30–19:00
+77	Volkshochschule Ortenau	Eisenbahnstraße 1	Oberkirch	294	785		www.vhs-ortenau.de
+1	Zahnarztpraxis Michael Kammann	Südring 6	Oberkirch	297	786	07802 3302	http://www.zahnarzt-kammann.de	Mo, Di 8:00–13:00, 14:30–17:30; Mi 8:00–13:00; Do 8:00–13:00, 14:30–19:00; Fr 9:00–12:00, 13:30–16:30
+66	Heimat- und Grimmelshausenmuseum	Hauptstraße 32	Oberkirch	306	788	07802 82109	www.oberkirch.de/de/freizeit/kultur/heimat-und-grimmelshausenmuseum/	Di–Do 15:00–19:00; So 10:00–12:30, 14:00–17:00
+0	Praxis Prof. Dr. J.P. Borde & Kollegen	Am Marktplatz 8	Oberkirch	293	794	07802 9179 700	www.dr-borde.de	Mo–Do 7:00–13:00, 14:00–19:00; Fr 7:00–13:00
+0	Hausärztliche Gemeinschaftspraxis Dr. med. Jürgen Brommer, Albrecht Weisser, Dr. med. …	Hauptstraße 37	Oberkirch	306	795	07802 93630	meine-hausaerzte.de	Mo, Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–19:00
+23	Ärztehaus Oberkirch	Am Marktplatz 8	Oberkirch	292	795		www.gesundheitszentrum-oberkirch.de
+24	Physio Zirkel	Hauptstraße 37	Oberkirch	306	795
+23	Zentrum für Gesundheit (Notfallsprechstunde Oberkirch)	Franz-Schubert-Straße 15		349	796			Mo–Fr 19:00–21:00; Sa, So, Feiertag 9:00–11:00
+31	Pansee Thai-Massage	Am Marktplatz 3	Oberkirch	295	802	07802 7090041	www.pansee.de	Mo–Sa 9:30–20:30
+86	BürgerTreff Oberkirch	Am Marktplatz 3	Oberkirch	295	804	07802 91804	www.oberkirch.de/de/buerger/leben-und-wohnen/buergertreff/	Mo, Di, Fr 14:30–17:30; Do 8:30–11:00
+72	Mediathek	Hauptstraße 12	Oberkirch	294	813	07802 82175	mediathek.oberkirch.de	Di, Fr 13:00–18:00; Do 10:00–18:00; Mi, Sa 10:00–13:00
+66	Ihringer Ölstampfe			273	815
+33	fit+	Hauptstraße 9	Oberkirch	291	828			Mo–So, Feiertag 6:00–23:00
+42	Tennisplatz			256	837
+36				316	845
+44				302	855
+52	Boccia			297	859
+67	Stümmelfelsen			311	1006
+67	Engelskanzel			310	1880
+67	Wattenstein			325	1882
+67	Studentenfelsen			304	1901
+67	Aussichtsplattform Steinmauerle			297	2124
+66	Glashütte Buhlbach	Glashütte 3	Baiersbronn	266	2633		www.baiersbronn.de/entdecken-erleben/glashuette
+40	Freibad Obertal-Buhlbach			278	2778		gemeindewerke-baiersbronn.de/freibad-eisbahn/obertal	Mai–Sep: 10:00–20:00
+54	Freibad Obertal-Buchlbach			279	2780
+37	Waldhotel Sommerberg	Hirschauerwald 23	Baiersbronn	343	2806	07449 9265 0	waldhotel-sommerberg.de
+23	Rechtmurg 27	Rechtmurgstraße 27	Baiersbronn	319	2853	07449 9139200	rechtmurg27.de
+60	Schützenverein Obertal	Im Weiher 1	Baiersbronn	291	2882		schuetzenverein-obertal.de
+46				260	3061
+40	Naturbad Mitteltal			258	3068		www.naturbad-mitteltal.de
+64	Damwildgehege			253	3299			Immer offen
+44				255	3639
+44				293	3977
+39	VfR Klosterreichenbach			300	3978		vfr-klosterreichenbach.de
+1	Susan Müller			265	3994
+54	Naturgolf Klosterreichenberg			259	4026			Do, Fr ab 14:00; Sa, So, Feiertag ab 11:00
+67	Augenblickrunde Kälberbronn			318	4932
+33	HuZe Muskelschmiede			373	227	01702884365		Immer offen
+50	Skatepark Oberkirch			359	568
+23	Proktologisches Zentrum Oberkirch	Appenweierer Straße 45	Oberkirch	359	685	078027037531	www.proktologie-linares.de
+38,47,46,75	Geschäftsstelle Turnverein 1861 Oberkirch e.V.	Straßburger Straße 3	Oberkirch	368	705	07802 1666	www.turnverein-oberkirch.de	Mo, Mi, Fr 9:00–12:00; Di 18:30–20:00
+38,82	SK Oberkirch			369	706		http://www.schachklub-oberkirch.de
+39	Realschul Sporthalle			358	760
+1	Zahnärztliche Praxis im Georgenfeld MVZ	Uta-von-Schauenburg-Straße 14	Oberkirch	352	809	07802 4641	zahnaerztliche-praxis-im-georgenfeld.de	Mo, Mi 8:00–13:00, 14:00–18:00; Di, Do 8:00–13:00, 14:00–19:00; Fr 8:00–14:00
+44				365	849
+67	Schauenburg			393	941
+56	Reitschule Hofer	Heidenbach 13	Ottenhöfen im Schwarzwald	371	1480	07842 600187	http://www.reitschule-hofer.de
+66	Allerheiligen			368	1938
+67	Schliffkopf			353	2152
+67	Panoramaschaukel			366	2906
+67	Blick nach Obertal			399	3138
+67	Höllkopf			429	3735
+38	VfR Zusenhofen	Am Sportplatz 16	Oberkirch	521	199	078053707	http://www.vfrzusenhofen.de
+41,42	Waldmatten-Sportpark			521	208
+38,56	Reit- und Fahrverein Nußbach		Oberkirch	464	334
+67	Rappenschrofen			493	1262
+67	Spitzfelsen			541	1307
+66	Kohlenmeiler			490	3379
+64	Hirschgehege			546	3389			Immer offen
+67	Kanzel			465	3426
+67	Pudelstein			468	3456
+67	Genussplatz am Oberen Zinken			538	3504
+68	Nagoldtalsperre Vorsee			508	4801
+57	Bootsverleih			499	4849
+46	Beachvolleyball-Feld Erzgrube			495	4850
+46	Mührigwald-Sportpark			566	256
+38	Sportverein Stadelhofen	Am Mührigwald 1	Oberkirch	562	257	078022786	http://www.sv-stadelhofen.de
+46				558	266
+56	Maienhof			629	625			Private Reitanlage für Stallmieter - daher keine öffentliche Öffnungszeiten
+84	Angelverein Haslach			627	718
+67	Palmfelsen			612	1127
+67	Sesselfelsen			586	1311
+41	Sportplatz Ottenhöfen			606	1492
+44				623	1513
+40	Naturerlebnisbad Ottenhöfen			602	1521		www.ottenhoefen.de/de/leben/naturerlebnisbad	1. Mai–14. Jun, 16. Aug–30. Sep 9:00–19:00, 15. Jun–15. Aug 9:00–20:00
+44				608	1537
+67	Gottschläg			568	1783
+67	Herrenschrofen			603	1815
+67	Eichhaldenfirst			621	1829
+66	Nationalparkzentrum	Ruhestein 1	Baiersbronn	605	2231		www.nationalpark-schwarzwald.de/erleben/nationalparkzentrum	Mai–Okt: Di–So 10:00–18:00; Nov–Apr: Di–So 10:00–17:00
+55	Golfclub Urloffen			713	62
+46				731	520
+67	Hafelochköpfle			711	702
+67	Klingelberger Hütte			703	779
+67	Bürstenstein			726	1167
+72	Gemeinde– und Jugendbücherei			663	1506		www.ottenhoefen.de/de/leben/gemeindebuecherei/buecherei	Mo–Fr 9:00–12:00, 14:30–16:30, Mai–Okt: Sa 10:00–12:00
+86,66	Bürgerhaus Ottenhöfen	Großmatt 15	Ottenhöfen im Schwarzwald	663	1506			Mo–Fr 9:00–12:00, 14:30–16:30; Sa 10:00–12:00
+33	Sanogym	Am Bahnhof 2		670	1509
+1	Dr. Ferstl	Sonnenhalde 2	Ottenhöfen im Schwarzwald	679	1548
+23	Gemeinschaftspraxis Dr. Joerger und Dr. Volz-Wetzel	Sonnenhalde 10	Ottenhöfen im Schwarzwald	684	1550
+16	Median Achertal-Klinik Ottenhöfen	Markgraf-Bernhard-Straße 2	Ottenhöfen im Schwarzwald	656	1552	07842 9490	www.median-kliniken.de/de/median-achertal-klinik-ottenhoefen/
+67	Aussicht Köningerhof			664	1560
+67	Schloßhof			654	1604
+67	Brennte Schrofen			674	1834
+67	Scherzenfelsen			712	1945
+67	Wildseeblick			706	2357
+67	Huzenbacher Seeblick			718	3453
+67	Sulzwaldhütte			700	3908
+41	Sportverein Renchen 1920			795	30		www.svrenchen.de
+1	Zahnärztehaus	Carl-Benz-Straße 18	Renchen	784	93
+54	Renchener Minigolf			824	123		http://www.minigolf-renchen.de	Mo–Sa 14:00–20:00; Feiertag, So 13:00–20:00
+52				827	124
+44				823	126
+36				822	128
+40	Freizeitbad Renchen			812	132	07843 469	www.renchen.de/freizeit-sport/freizeitbad/	Mai–Sep: Mo, Mi, Fr–So 9:00–20:00; Di, Do 9:00–21:00
+46				811	137
+33	Fitness IQ	Schwarzwaldstraße 7a	Renchen	800	138		www.fitness-im-quartier.de	Mo–Fr 8:30–22:30; Sa 9:30–17:00; So 9:30–17:00
+23	Reha-Fachklinik Haus Renchtal	Renchtalstraße 14	Renchen	816	182	07843 949113	www.bw-lv.de/de/fachkliniken/fachklinik-haus-renchtal/
+39	Sportverein Ulm 1930 e. V.			798	468
+56	Reitzentrum			769	576
+67	Kusseich			771	741
+67	Waldulmer Weinblick			753	911
+46				839	1263
+40	Schwimmbad Kappelrodeck	Hauptstraße 190	Kappelrodeck	844	1266	07842 80232	www.schwimmbad-kappelrodeck.de	Mai–Sep: 9:00–20:00
+38,82	SC Ottenhöfen-Seebach			759	1374		www.sc-ottenhoefen-seebach.de
+67	Hutstülpen			800	1561
+66	Besucherbergwerk Silbergründle			802	1681		bergwerk-seebach.de
+36				820	1698
+44				803	1757
+67	Achertal-Blick			767	2216
+86	Evangelisches Gemeindehaus/Jugendhaus	Altensteiger Straße 29	Seewald	799	4700
+66	Stadtgeschichtliche Ausstellung	Hauptstraße 77	Renchen	856	104		www.renchen.de/kultur-stadtgeschichte/stadtgeschichtliche-ausstellung/	So 15:00–18:00
+1	Eduard Hemmerling	Hauptstraße 56	Renchen	863	110	07843 2600		Mo, Do 10:00–13:00, 14:00–19:00; Di, Mi 7:00–13:00; Fr 14:00–19:00; 1. Sa im Monat 8:00–13:00; Feiertag zu
+23	Elsa Müller	Hauptstraße 69	Renchen	860	110			Mo, Do 8:00–12:00, 16:30–18:30; Di 15:30–17:30; Mi, Fr 8:00–12:00; Feiertag zu
+66	Simplicissimus-Haus	Hauptstraße 59	Renchen	861	119		http://www.simplicissimushaus.de	So 15:00–18:00; Mo–Sa zu
+45				892	137
+39	Gummiplatz			892	137			Mo–Fr 9:00–13:00, 15:00–20:00; Sa 9:00–13:00, 15:00–19:00; So, Feiertag zu
+29	Gudrun Walz	Hauptstraße 24	Renchen	884	138
+87	DRK Ortsverein Renchen			887	138
+46				920	623
+39	Drei-Kirschen-Halle Mösbach	Ulm-Mösbach 71	Achern	920	632
+38	Vereinsheim SV Mösbach			916	641
+67	Herzliege			890	972
+1	Dr. Christoph Riermeier	Am Kirchplatz 12	Kappelrodeck	896	1176	07842 3713	www.praxis-riermeier.de
+87	Touristeninformation			912	1178
+56	Wander-Reitstation Simmehof		Kappelrodeck	921	1313		www.wanderreitstation-simmehof.de
+64	Basgarde-Hof	Muttert 14	Ottenhöfen im Schwarzwald	859	1556	07842 996265	www.basgarde-hof.de	Do 14:00–19:00; Fr 14:00–22:00; Sa, So 11:00–19:00; Feiertag 11:00–19:00
+44				904	1582
+67	Hohfelsen			942	1844
+46				886	4135
+24	Verena Pietsch	Freudenstädter Straße 40	Seewald	944	4156	07447 291410		Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 7:30–13:00
+1	Fachzahnarzt Mario Mihr	Freudenstädter Straße 38	Seewald	945	4160	07447 1202	zahnarzt-mihr.de/zahnarztpraxis_mario_mihr
+0	Dr. med. Peter Schilling	Freudenstädter Straße 38	Seewald	947	4162	07447 2059		Mo, Di, Mi, Fr 8:30–12:00; Di, Do 16:00–19:00; nach Vereinbarung
+34,33	Joachim Bär Yoga und Coaching	Im Katzenfeld 6	Achern	1041	328	07841 270694	yoga-akademie-baden.de
+30	Akasha Zentrum Önsbach	Mösbacher Straße 4	Achern	1048	331	07841 679506	http://akasha-zentrum.de
+66	Heimatmuseum Mösbach	Waldulmer Straße 19	Achern	967	682	07841 26810	moesbach.achern.de/de/Moesbach/Heimatmuseum
+50				976	1107
+67	Dasenstein			953	1235
+67	Mummelsee			950	1955
+67	Mummelseeblick			1004	2004		www.naturpark-augenblicke.de/augenblicke/seebach.html
+67	Hornisgrindeturm			1015	2006
+36				965	2007
+22	Neurologische Klinik Selzer	Schifferstraße 74	Baiersbronn	1046	3584
+46				1014	3734
+40	Murgauenbad			1009	3735
+36				1132	309
+66	Haus Hund - Verein für Ortsgeschichte	Offenburger Straße 38		1060	331		http://www.vfog-oensbach.de/index.php/das-museum/
+67	Naturpark-AugenBlick Bienenbuckel			1105	907
+67	Jockele Guck			1117	935
+67	Annaruh			1099	954
+41	Alde Gott Arena			1142	1096
+54	Minigolfplatz Sasbachwalden	In den Höfen 5	Sasbachwalden	1144	1306		www.sasbachwalden.de/Media/Attraktionen/Minigolfplatz-Sasbachwalden	1. Apr–30. Okt: Mo–So 11:00–22:00
+40	Erlebnisfreibad Sasbachwalden	Talstraße 53	Sasbachwalden	1149	1315			Mai–Sep: Mo 10:00–20:00; Mai–Sep: Di–Sa 8:00–20:00; Mai–Sep: So 9:00–20:00
+46				1143	1322
+67	Gleitschirm-Startplatz			1096	1526
+67	Brigittenschloss			1112	1527
+67	Fuchsschrofen			1102	1528
+67	Bismarckturm Sasbach Hornisgrinde			1057	2021
+67	Schurmseeblick			1148	3125
+15,17	Neurologische Klinik Selzer	Murgtalstraße 656	Baiersbronn	1111	3641	07447 27 0	www.selzer.de
+67	Verlobungsfels			1089	3691
+39	SV Fautenbach			1207	448
+39	TC Fautenbach			1211	458
+6	Augenärztliche Gemeinschaftspraxis Neuburger / Schmidt / Burau	Kapellenstraße 39	Achern	1248	732	07841 25570	www.augenaerzte-achern.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+40	Freibad Achern	Badstraße 6	Achern	1233	734	07841 5206	www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Freibad	Mo–So 9:00–20:00
+46				1231	740
+24	Hohmann	Rennwiese 1		1242	751	07841 280033	physio-hohmann.de	Mo–Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+33	CeOS medical Fitness			1240	752
+23	Dr. Alfred Spieker			1241	752
+4	Dr. med. Markus Wössner / Kinder- und Jugendarzt			1237	797
+24	Physiotherapie Hohmann Achern	Illenauer Straße 47	Achern	1245	807	07841 280033	www.physio-hohmann.de
+28	Psychologische Beratungsstelle	Illenauer Allee 57	Achern	1244	821	07841 60484400
+52	Boule Club Achern			1236	831
+77	VHS Acher-Renchtal	Oberacherner Straße 19	Achern	1188	832
+30	Praxis und Zentrum für Energie- und Bewusstseinsarbeit Sabine Selina Weber	Karl-Hergt-Straße 22	Achern	1234	843	07841 280353	www.sabineweber.de
+66	Illenau Arkaden Museum	Illenauer Allee 75	Achern	1247	848		www.illenau-arkaden.de	Mo–So 8:30–17:00
+60	Sportschützenverein Oberachern SSVO e.V.			1154	939
+41	Sportplatz am Waldsee	Waldstraße 5	Achern	1192	942		www.svoberachern.de
+60	Schützenhaus Schützengilde Freischütz			1222	1054
+67	Münsterblick			1229	1142
+42	Tennisplatz TC Sasbachwalden			1202	1150
+46				1204	1150
+67	Alde Gott Dachterrasse			1203	1212
+36				1166	1279
+52	Boules Boccia Petanque			1156	1304
+79	Pavillon	Talstraße 53a	Sasbachwalden	1154	1308
+44				1151	1309
+67	Badische Bank			1156	1342		www.sasbachwalden.de/Media/Attraktionen/Badische-Bank
+67	Naturpark-AugenBlick Hörchenberg			1150	1415		www.naturpark-augenblicke.de/augenblicke/sasbachwalden.html
+44				1175	2833
+46				1175	2836
+33	Hygia Loft - Studio Achern	Güterhallenstraße 15a	Achern	1295	574	07841 6641818	www.hygia-loft.de/studio-achern	Mo–Fr 7:00–22:00; Sa 11:00–18:00; So 9:00–16:00
+33	FactorGym	Fautenbacher Straße 7	Achern	1294	630	07841 29296	www.factorgym.de	Mo–Fr 9:00–22:30; Sa–So 9:00–18:00; Feiertag 10:00–14:00
+22	Ortenauklinikum Achern	Josef-Wurzler-Straße 7	Achern	1254	660	07841 7000	achern-oberkirch.ortenau-klinikum.de
+24	Valeofit	Eisenbahnstraße 28	Achern	1313	672	07841 6406686	www.valeofit.de	Mo–Do 8:00–12:00, 14:00–20:00; Fr 8:00–12:00, 14:00–18:00; Sa 9:00–12:00
+26,27	Ergotherapie & Logopädie Reininger			1305	683			Nach Vereinbarung
+33	FactorGym	Zum Klauskirchl 7	Achern	1298	686	07841 26633	www.factorgym.de	Mo–Fr 9:00–12:30, 15:00–22:00; Sa, So 9:30–16:00; Feiertag 10:00–13:00
+1	Oralchirurgie, Implantologie Dr. Heitz + Dr. Mikhail			1308	689
+33	Body Street	Kapellenstraße 1	Achern	1286	693	07841 8340209	www.bodystreet.com/de/standorte/deutschland/bodystreet-achern/
+23	Dr. Klaus Zürn + Dr. Daniel Legat			1310	694			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+73	Musikschule Achern	Kaiser-Wilhelm-Straße 5	Achern	1304	696	07841 6421920	musik-und-kunst-schule-achern-oberkirch.de
+26	Elisabeth Reike Praxis für Kunst- und Ergotherapie	Hauptstraße 16	Achern	1294	702
+27	Logopädische Praxis Mundinger	Hauptstraße 16	Achern	1294	702	07841 6015761	logopaedie-achern.de
+26	Praxis für Ergotherapie Jens Huth	Am Markt 2	Achern	1278	712	07841 3295	http://huth-tut-gut.de	Mo–Di, Do–Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00
+26	Praxis für Ergotherapie Ina Fiedler	Am Markt 2	Achern	1277	712	07841 280867	http://ergofiedler.de
+23	Facharztzentrum	Berliner Straße 1	Achern	1314	713
+23	Dr. med. Nicole Weber			1298	716	078416349960	www.gynpraxis-achern.de	Mo 8:30–14:00, Di–Mi 14:00–19:00, Do 8:30–14:00, Fr 8:30–12:00, Sa–So zu
+72	Stadtbibliothek Achern	Rathausplatz 1	Achern	1283	717	07841 642 1420	www.achern.de/de/Leben+Lernen/Stadtbibliothek	Di–Fr 10:00–13:00, 14:00–18:00; Sa 10:00–13:00
+23	Gemeinschaftspraxis Dr. med. Thomas Kohler, Dr. med. Regine Schwall-Geier, Dr. med. …	Ratskellerstraße 9-11	Achern	1276	725	07841 62640	www.gemeinschaftspraxis-achern.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00, 14:30–16:30; Mi 8:00–12:00
+1	Zahnärztliche Praxis Dr. Schöntag	Hauptstraße 70	Achern	1290	727	07841 62900	www.zahnarzt-schoentag.de	Mo, Mi, Fr 8:00–13:00, 14:00–18:00; Di, Do 8:00–13:00, 14:00–19:00
+80	Tivoli	Ratskellerstraße 2B	Achern	1284	727	07841 25252	tivoli-achern.de
+24,25	Frank Behnke Chiropraktik und Physiotherapie	Ratskellerstraße 8	Achern	1279	728	07841 28373	behnke-chiropraktik.de
+75	Tanzschule Becker	Hauptstraße 70	Achern	1293	729	07841 26234	http://tanzschule-becker.de
+24,31	Curt Vierneisel Physiotherapie Massage	Ratskellerstraße 16	Achern	1270	734
+23	Dr. Günther Hörth			1283	738
+1	Dr. Karla Schuster	Hauptstraße 61	Achern	1284	739	07841 641105	http://www.ihre-zahnaerztin.com
+3	Seifried/Faber	Am Stadtgarten 28	Achern	1297	743	07841 22566	www.gyn-achern.de	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–12:00, 14:00–16:00; Feiertag zu
+1	Kurz/Kortlang/Luz	Am Stadtgarten 28	Achern	1297	743	07841 25211	zahnarztpraxis-am-stadtgarten.de
+4	Schöttgen/Schürmann	Am Stadtgarten 28	Achern	1296	743	07841 3069		Mo, Di, Do 8:30–12:00, 15:00–17:00; Mi 8:30–12:00; Fr 8:30–12:00, 15:00–16:00; Feiertag zu
+75	The School	Hauptstraße 82	Achern	1288	743	0160 4779737	theschool.dance/achern/
+23	Gesundheitszentrum Am Stadtgarten	Am Stadtgarten 28	Achern	1297	744
+30,25	Borrelli	Am Stadtgarten 28	Achern	1297	744	07841 6730815	osteo-borrelli.de
+1	Antje Blüthner Praxis für Zahnmedizin	Hauptstraße 77	Achern	1286	755	07841 24902	www.zahnmedizin-achern.de	Mo, Mi 12:00–18:00; Di, Do 8:00–14:00; Fr 8:00–12:00
+0	Winfried Hoggenmüller	Allerheiligenstraße 17		1255	760
+27	Gabriele Mundinger / Logopädie	Allerheiligenstraße 19		1254	761		www.logopaedie-achern.de
+0	Edelbert Duy	Hauptstraße 89	Achern	1288	768	07841 5570
+24	Valeofit	Hauptstraße 89	Achern	1288	768	07841 6406686	www.valeofit.de	Mo–Do 8:00–12:00, 14:00–20:00; Fr 8:00–12:00, 14:00–18:00; Sa 9:00–12:00
+1	Dipl. Stomat. Norbert Jank	Hauptstraße 89	Achern	1288	769	07841 21246
+23	Dr. Gerhard Helferich	Rosenstraße 23	Achern	1315	769		http://www.dr-helferich.de
+66	Sensen- und Heimatmuseum	Berliner Straße 31	Achern	1338	784
+21	Dialyse-Gemeinschaftspraxis Bott Pindl Heim			1283	788
+23	Dr. Philipp Schindler-Harrer			1274	788
+21	Dialysezentrum Achern			1282	788
+0	Praxis Margarita Gottfried	Hauptstraße 124-126	Achern	1293	790	07841 3858	http://praxis-gottfried.de	Mo–Mi, Fr 8:00–13:00; Do 14:00–19:00; Sa, So, Feiertag zu
+24	Physiotherapie Manuel Kirschner	Rosenstraße 2	Achern	1296	791	07841 3998	www.physio-kirschner.de
+3	Dr. Birgit Amberger, Praxis für Frauenheilkunde	Hauptstraße 124-126	Achern	1293	791	07841 6730210	www.gynaekologie-amberger.de	Mo, Di, Do 9:00–13:00, 15:00–17:00; Mi, Fr 9:00–13:00; Sa, So, Feiertag zu
+23	Dr. med. Edgar Berbuer	Illenauer Straße 70	Achern	1285	805
+1	Dr. med. dent. Mehran Vafi	Sasbacher Straße 13	Achern	1300	809	07841 62970
+44				1349	929
+30	Marko Dinger Leben in Balance	Klammsbosch 9	Sasbach	1319	1009	07841 6645555	www.markodinger.de
+39	Dimico Fechtschule	Klammsbosch 9	Sasbach	1320	1010	07841 6339948	tv-achern.de/fechten
+66	Toni-Merz-Museum	Schulstraße 25	Sasbach	1326	1078		toni-merz-museum.de
+63	Modellflugplatz Achern			1382	171
+62	Paintball Achern	Zum Schießstand 17	Achern	1361	230		http://www.paintball-achern.de
+40,68	Strandbad am Achersee	Am Achernsee	Achern	1428	347		www.achern.de/de/Freizeit-Tourismus/Sport-Freizeit/Badestelle-am-Achernsee	Mai–Sep: Mo–So, Feiertag 8:00–20:00; Okt–Apr: zu
+46				1424	356
+36				1419	371
+56	Reitclub Achern e.V.	Am Autobahnzubringer 1	Achern	1371	440	07841 3040	www.reitclub-achern.de
+33	EasyFitness	Severinstraße 2	Achern	1350	636	07841 6047388	easyfitness.club/studio/easyfitness-achern/	Mo–Fr 6:00–24:00; Sa, So 9:00–21:00
+33	Sportstudio Zarbo	Neulandstraße 16	Achern	1372	644	07841 26738	www.sportstudio-zarbo.de
+42	Tennisclub Rot-Weiss Achern	Morezstraße 3	Achern	1357	763		www.tc-achern.de
+46				1360	766
+45				1357	766
+53	Kegelbahnen			1355	769
+42	Tennishalle Achern			1351	771
+39	Blue Arrows Arena Sasbach	Sasbachrieder Straße 93	Sasbach	1448	802		www.bluearrows.de
+45				1377	806
+39	Hornisgrindehalle			1365	815
+49				1367	818
+0	Dr. med. Vera Haungs	Hauptstraße 19	Sasbach	1361	892	078 41 2 55 85
+72	Lender-Gymnasium - Bibliothek	Friedhofstraße 10	Sasbach	1354	916
+38,82	SF Sasbach			1374	932		www.schachfreunde-sasbach.de
+66	Turenne-Museum			1359	961
+5	Dr. Heinzelmann Dermatologie Erlenbad	Erlenbadstraße 75d	Sasbach	1394	1129	07841 6719333	dermatologie-erlenbad.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+30,28	Gabi Margstein Heilpraktikerin Psychotherapie Hypnose	Erlenbadstraße 75b	Sasbach	1389	1132	01512 1017003	www.therapiepraxis-margstein.com
+50				1412	1175
+60	Schützengilde Lauf			1407	1181
+67	Naturpark-AugenBlick Obersasbach			1363	1248		www.naturpark-augenblicke.de/augenblicke/obersasbach.html
+66	Elektromuseum			1397	1475
+67	Hirschfelsen			1376	1695
+67	Felsenblick			1416	1729
+67	Straßburger Münster			1356	1773
+87	Pfadfinderzentrum Raumünzach		Forbach	1396	3502		www.raumuenzach.de
+50				1531	487
+48	Neuwindeckhalle	Schulstraße 9		1519	1302
+33	fit+ Lauf	Hauptstraße 61	Lauf	1488	1307		lauf.fitplus-club.de	6:00–23:00
+86	Jugend- und Vereinshaus	Prälat-Fischer-Straße 12		1486	1309
+74	Musikverein Lauf, Probelokal	Schulstraße	Lauf	1516	1315
+66	Alte Trotte			1517	1391			1. Mai–31. Okt: So, Feiertag 14:00–18:00
+67	Mantelstein			1455	1607
+59	Kunsteisbahn am Wiedenfelsen			1546	2172
+67	Mehliskopfturm			1491	2361
+67	Blick auf Herrenwies und St. Antonius			1459	2652
+57	Schwarzenbachtalsperre Bootsverleih			1535	3276		http://schwarzenbach-bootsverleih.de
+39	SV Enzklösterle			1528	4588		sv-enzkloesterle.de
+42	TC Enzklösterle			1537	4594
+31	Praxis für Podologie Rita Großmann	Lange Straße 85	Achern	1591	176
+39	Qigongschule 'House of Qigong'	Lange Straße 106	Achern	1615	184	07841 27936	house-of-qigong.de
+41	Kasto-Arena	Eichbühnstraße 27	Achern	1580	217		http://www.fv-g.de
+46	Beachvolleyballplatz Sasbachried			1627	808
+44				1570	837
+45				1649	1125
+22	Klinikum Mittelbaden Hub	Hubstraße 66	Ottersweier	1647	1353	07223 810	www.klinikum-mittelbaden.de/de/pflegeangebote/klinikum-mittelbaden-hub/index.php
+66	Stadtgeschichtliches Institut Schloss Waldsteg	Otto-Stemmler-Straße 6	Bühl	1596	1488
+44				1592	1493
+67	Sickenwalder Horn			1589	2099
+67	Wiedenfelsen			1602	2191
+49	Klettergarten			1573	2440
+66	Kulturerbe Schwarzwaldhochstraße e.V.			1602	2656
+66	Heimatmuseum 's Eicher-Wilhelme Hus	Bachstraße 1	Ottersweier	1681	1095		www.hbv-ottersweier.de	Nach Vereinbarung
+31	Charondee Thai Massage & Wellness	Eisenbahnstraße 6	Ottersweier	1686	1103	07223 8064273	www.thai-massage-buehl.de
+1	Dr. Joachim Kowollik	Laufer Straße 8	Ottersweier	1678	1106
+75	Tanzkraftwerk	Hauptstraße 27	Ottersweier	1686	1106	0176 63427632	www.tanzkraftwerk.de/orte/ottersweier/
+86	Gruppenraum Ministranten St. Johannes d. T. Ottersweier			1679	1126
+24	Anette Riman Krankengymnastik	Johannesgasse 3	Ottersweier	1684	1130	07223 30923	http://www.krankengymnastik-riman.de
+23	Dr. med. Katja Thieme und Dr. med. Gernot Groß			1681	1180
+67	Blick nach Ottersweier			1747	1432
+67	Bergfried			1722	1580
+23	Max-Grundig-Klinik	Schwarzwaldhochstraße 1	Bühl	1716	2319	07226 54 0	www.max-grundig-klinik.de
+67	Märchenwiese			1719	2369
+67	Adlerhorst			1722	2415
+67	Friedrichsturm		Baden-Baden	1688	2751			Immer offen
+67	Zweiseenblick			1679	2909
+67	Blick zur Schwarzenbachtalsperre			1658	3003
+64	Hirschtal Rotwildgehege Enzklösterle			1717	4560
+49	Kletterwald			1685	4616	0152 088 75 260	www.abamagx.de
+54	Adventure-Golfpark			1681	4740
+67	Fischweier			1821	383
+30	Naturheilpraxis Braun	Dr.-Burkhart-Straße 10		1751	1110	07223 9129236	www.naturheilpraxis-braun.com
+60	Schützenhaus Ottersweier	Dieselstraße 11	Ottersweier	1769	1116
+60	Wettkampfleitung		Ottersweier	1769	1117
+38,42	TC Ottersweier 1990 e.V.			1798	1146		tc-ottersweier.de
+38	SV Ottersweier - Vereinsheim	Industriestraße 20		1793	1195
+24	Frenzel Physiotherapie	Hubstraße 98	Bühl	1800	1363	07223 239 68	www.frenzelphysio.de
+67	Blick nach Bühl			1754	1426
+67	Bühlerstein			1803	1704
+39	Budo - Kai Bühlertal			1841	1901
+1	Michaela Neumann-Wojnar	Hauptstraße 151	Bühlertal	1838	1908	072237741	www.zahnarzt-buehlertal.de	Mo, Mi 8:30–12:00, 14:00–18:00; Di, Fr 8:00–12:00, 14:00–18:00; Do 8:30–13:00, 16:00–19:00
+0	Dr. med. Michael Hammes	Hauptstraße 151	Bühlertal	1838	1909	0722373353		Mo–Fr 9:00–11:00, Mo–Di, Do 16:00–17:00
+24	Krankengymnastik Ilka Roy	Hauptstraße 151	Bühlertal	1836	1912	07223 74915
+0	Dr. Heinrich Schnitzer	Haabergstraße 1	Bühlertal	1823	1913	07223 99660
+27	Logopädie Sprechzeit	Hauptstraße 155	Bühlertal	1834	1915	07223 8018712	logopaedie-sprechzeit.de	Mo–Fr 8:00–18:00
+73	Musikschule W. Kölmel	Hauptstraße 146	Bühlertal	1818	1918		www.musikschule-koelmel.de
+0	Dr. med. Heinrich Schnitzer, Dr. med. Christiane Meyer	Hauptstraße 159	Bühlertal	1831	1920	07223 99660		Mo, Di 8:00–12:00, 16:00–18:00; Mi–Fr 8:00–12:00
+10,0	Elena Zolotovitskaya, Dr. med. Alois Schneider und Dr. med. Thomas Zittel	Hauptstraße 146	Bühlertal	1818	1920	0722372220		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+27	Sprechzeit - Praxis für Logopädie	Hauptstraße 148	Bühlertal	1817	1921	072238018712
+60	Schützenverein Bühlertal	Hirschbachstraße 70	Bühlertal	1775	2074		http://www.schuetzenverein-buehlertal.de
+51	BMX-Bahn			1813	2115
+42	TC Bühlertal			1823	2132		tcbuehlertal.de
+67	Bühlertal			1819	2195
+44				1767	2381
+67	Wollsackfelsen			1754	2430
+42	Tennisclub Blau-Weiß Forbach			1776	3474
+60	Schützenverein Forbach 1922			1755	3478		http://www.schuetzenverein-forbach.de
+38,60	Schützenhaus Forbach			1755	3480		http://www.schuetzenverein-forbach.de
+67	Blick auf Forbach			1792	3482
+45				1773	3498
+22		Friedrichstraße 17	Forbach	1826	3579
+39	Sporthalle	Hauptstraße 76	Forbach	1812	3585
+1	Dr. med. dent. Alexander Nerz, Dr. med. dent. Christian Bisseling			1774	3596	07228 1760
+67	Blick auf Holzbrücke			1787	3614
+31	Srichuang Jarin u. Charoendee Thai Massage	Zeller Straße 11	Ottersweier	1883	580
+39	Sport- und Festhalle			1894	612
+39	VfB Unzhurst 1931			1908	639
+69	OKIDOKI-Kinderland	Hägenichstraße 5	Bühl	1887	1229	07223 8014255	www.okidoki-buehl.de	Mo–Fr 14:30–19:00; Sa, So, Feiertag 10:00–19:00; Schulferien 12:00–19:00
+42	Tennisclub Bühl	Hägenichstraße 10	Bühl	1877	1231	07223 3185	tcbuehl.de
+54	Gartengolf in Bühl	Hägenichstraße 5	Bühl	1883	1236	07223 8014255	www.okidoki-buehl.de/minigolf	Apr–Okt: Mo–Fr 14:00–19:00; Sa, So, Feiertag 10:00–19:00
+52	Bühler Boule-Club	Hägenichstraße 3	Bühl	1889	1257		buehler-boule-club.de
+59	Natureisbahn			1950	1262
+40	Schwarzwaldbad Bühl - Freibad	Ludwig-Jahn-Straße 8	Bühl	1871	1283	07223 808140	www.schwarzwaldbad-buehl.de	Mai–Sep: Mo–So 8:00–20:30
+40	Schwarzwaldbad Bühl - Hallenbad	Ludwig-Jahn-Straße 8	Bühl	1877	1290	07223 808140	www.schwarzwaldbad-buehl.de
+45				1881	1301
+44				1914	1301
+8,19	Orthopäde Bühl - Privatpraxis Dr. Tümkaya	Hauptstraße 1b	Bühl	1912	1328	07223 3009875	www.orthopaede-buehl.de	Mo, Mi 8:00–12:00, 14:00–17:00; Di 8:00–13:00; Do 8:00–12:00, 14:30–17:30; Fr 8:00–12:00
+29	MediFuss Podologie Bühl	Hauptstraße 1b	Bühl	1913	1328	07223 9576066	www.medifuss-buehl.de
+15,17	Bäuerle Neurologie	Hauptstraße 1b	Bühl	1914	1329	07223 7671540	www.neurologie-buehl.de	Mo, Di, Do 8:00–12:00, 14:30–16:30; Mi, Fr 8:00–12:00
+28	Psychotherapeutische Praxis	Hauptstraße 1b		1913	1329	07223 7696655	www.praxis-eichstaedt.de	Mo–Do 9:00–12:00, 13:00–17:00; Fr 9:00–14:00
+17	Urologisches Zentrum Mittelbaden	Hauptstraße 1b	Bühl	1914	1329	07223 24214	www.urologie-mittelbaden.de/praxis-buehl/	Mo–Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00
+16,15,17,28	Dr. Stefanie Steinbeck, Fachärztin für Psychiatrie, Psychotherapie und Neurologie	Hauptstraße 2a	Bühl	1914	1334	07223 20122	www.doktor-steinbeck.de	Mo, Di, Mi, Fr 8:00–12:00; Do 14:00–18:00
+0,30	Dr. med. Martin Kuhlmann & Karin Borho, Fachärzte für Allgemeinmedizin & …	Hauptstraße 2e	Bühl	1914	1335	07223 801331		Mo, Mi 8:00–12:00, 15:00–18:00; Di, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+28	Dipl. Psych. Thea Heiliö-Eberl	Hauptstraße 2e	Bühl	1914	1335	07223 26775		Nach Vereinbarung
+7	HNO-Wendenburg	Hauptstraße 1e	Bühl	1923	1337	07223 27377	hno-wendenburg.de	Mo 8:30–11:30, 14:00–17:00; Di 8:30–11:30, 16:00–18:00; Do 9:30–11:30, 16:30–19:00; Fr 8:30–11:30
+24	Fin Physiotherapie und Saunalandschaft	Bühlertalstraße 2a	Bühl	1936	1355	07223 24207	www.fin-buehl.de
+77	Volkshochschule			1923	1362
+5	Dr. med. Oliver Oser	Burg-Windeck-Straße 5	Bühl	1930	1374
+0	Dr. Alexander Doll (Allgemeinmedizin)	Schlossstraße 20	Bühl	1930	1394
+23	Ärztehaus	Robert-Koch-Straße 70c	Bühl	1861	1413
+33	Fitline Bühl			1932	1419	07223 21440	www.fitline-buehl.de
+44				1869	1422
+38,35	Taekwondo Schule Olymp e.V.		Bühl	1910	1433		www.sicherundstark.org
+67	Naturpark-AugenBlick Bühl			1874	1604		www.naturpark-augenblicke.de/augenblicke/buehl.html
+39	Mittelberghalle			1876	1737
+24	Body Balance Katja Stehle	Hauptstraße 24	Bühlertal	1945	1767		www.body-balance-stehle.de
+87	Zunftstube Schwarzwaldhexen Bühlertal e.V.	Schulstraße 2	Bühlertal	1950	1773		http://www.schwarzwaldhexen.com
+1	Gemeinschaftspraxis Dres. Vera und Holger Hüttemann	Hauptstraße 32	Bühlertal	1940	1775	07223 991515	www.zahnarzt-huettemann.de	Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+38,82	SC Bühlertal			1949	1775		http://www.schachclub-buehlertal.de
+66	Museum Geiserschmiede	Hauptstraße 68	Bühlertal	1905	1813		http://museum-geiserschmiede.de	2. So im Monat, 4. So im Monat 14:00–17:00
+40	Bühlot-Bad	Hauptstraße 90	Bühlertal	1868	1860		www.buehlot-bad.de
+46				1865	1869
+67	Naturpark-AugenBlick Bühlertal Engelsberg			1879	1883
+67	Aussichtsplattform Engelsfelsen			1872	1890
+67	Emil-Kern-Hütte			1891	1903
+67	Aussicht zum Straßburger Münster			1946	1908
+45				1883	2049
+44				1883	2051
+67	Betende Haende			1912	2952
+64	Wildgehege Bermersbach	Mühlweg	Forbach	1934	3316			Immer offen
+87	Vereinsheim T.V. Bermersbach			1901	3373
+66	Murgtal-Museum	Kirchstraße 15	Forbach	1923	3455		http://www.murgtalmuseum-bermersbach.de
+67	Giersteine			1915	3511
+40	Montana-Badezentrum	Murgtalstraße 1a	Forbach	1918	3580		montana.forbach.de
+67	Kleiner Latschigfelsen			1926	3787
+67	Latschigfelsen			1931	3792
+86	Freizeitheim Sprollenhaus	Kegeltal 1	Bad Wildbad	1944	4851		freizeitheim-sprollenhaus.de
+86	Bürgersaal	Kapellenstraße 27	Bühl	2007	1095
+48	Sporthalle der Gewerbeschule Bühl			1955	1195
+45	Basketballfeld der Gewerbeschule Bühl			1953	1199
+78	Jugend- und Kommunikationszentrum der Stadt Bühl - Komm	Fridolin-Stiegler-Straße 9b	Bühl	2045	1269	07223 957631
+52	Boule			1958	1275
+36				1961	1278
+4	Dr. med. Elke Regina Maritz	Gartenstraße 15	Bühl	1955	1304			Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00; Mi–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+30	Heilpraktikerin Silke Herboldt	Gartenstraße 12		1959	1305	07223 8005412	www.silke-herboldt.de
+24	Physiotherapiezentrum Gabriele Lieb Markus Walter	Eisenbahnstraße 37a	Bühl	1967	1305
+1	Denta Vitalis - Dr. Steinkopf und Kollegen	Eisenbahnstraße 37a	Bühl	1967	1305	07223 8000555	www.denta-vitalis.de
+75	Tanzschule Fromme	Eisenbahnstraße 37a	Bühl	1967	1306	07223 9948015	tanzschulefromme.de
+3	Dr. med. Johannes Schneider - Frauenheilkunde und Geburtshilfe	Gartenstraße 15	Bühl	1955	1307	07223 21122	http://www.frauenarzt-buehl-dr-schneider.de	Mo, Do 8:00–12:30, 14:30–18:30; Di 8:30–12:30, 16:00–19:00; Mi 8:30–12:30, 14:00–16:00; Fr 8:30–12:30
+20	Radiologisches Institut Bühl	Gartenstraße 15	Bühl	1954	1307	07223 800250	www.radiologie-buehl.de/kontakt/roentgeninstitut-buehl.html	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+15,17	Dr. Biro (Neurologe)	Gartenstraße 15	Bühl	1956	1307	07223 8075332	www.neurologie-biro.de
+8	Dr. med. Ulrich Großmann - Facharzt für Orthopädie	Gartenstraße 15	Bühl	1955	1307	07223 4200	http://www.grossmann-orthopaedie-buehl.de	Mo 8:30–11:00, 17:00–19:00; Di 9:00–13:00; Mi 8:30–12:00; Do 8:30–11:00, 15:00–17:00; Fr 8:30–11:00
+23	Gesundheitszentrum Bühl	Gartenstraße 15	Bühl	1956	1308
+1	Praxis für Zahnmedizin Dr. Hanna Heusinger von Waldegg	Eisenbahnstraße 33	Bühl	1969	1310	07223 8585	www.praxis-dr-hvw.de	Mo–Fr 8:00–13:00, 14:00–19:00
+30	Naturheilpraxis Susanne Berger	Eisenbahnstraße 29	Bühl	1967	1314	07223 9790805	www.naturheilpraxis-berger.com
+30	Rosen-Methode Körperarbeit	Eisenbahnstraße 29	Bühl	1968	1314	07223 250460	www.rosenmethode.de
+28,30	Heilpraktiker Psychotherapie Markus Schneider	Eisenbahnstraße 29	Bühl	1968	1314	07223 9790807	www.neuen-weg-gehen.de
+26	Praxis für Ergotherapie Petra Bleich	Eisenbahnstraße 27	Bühl	1967	1317	07223 900220	www.ergotherapie-bleich.de
+23	Dr. Sygo	Gartenstraße 4	Bühl	1955	1319	07223 902318
+1	Zahnarztpraxis Dr. Markus Nothelfer & Dr. Evelyn Brandes & Dr. Daniel Grimm	Eisenbahnstraße 28	Bühl	1970	1321	07223 801890	zahnheilkunde-nothelfer.de	Termine nach Vereinbarung
+34,33	Yoga mit Denise	Schulstraße 2		1962	1323	01520 2864920	www.yoga-mit-denise.de
+34,33	Shanti Zentrum Manuela Scherer	Schulstraße 2		1962	1323	07223 953763	http://manuela-scherer.de
+28	Dipl. Psych. Axel Dewald	Schulstraße 2		1963	1323	07223 9535853
+24	Haus der Sinne	Schulstraße 3		1954	1324	07223 830999	www.haus-der-sinne-buehl.de	Nach Vereinbarung
+33	Hygia	Schulstraße 1a	Bühl	1958	1326	07223 9918955	hygia-loft.de/studio-buehl.html	Mo–Fr 8:00–21:45; Sa 9:00–14:00; So 9:00–14:00
+30	Abnehmen im Liegen	Eisenbahnstraße 24		1968	1326	01515 6520101	abnehmenimliegen-buehl.de
+87	Der Narrenkeller zu Bühl	Eisenbahnstraße 24		1968	1327		narrhalla1826.de
+39	Großsporthalle Bühl	Steinstraße 7	Bühl	2009	1327	07223 935302
+72	Mediathek Bühl	Platz Vilafranca 3a	Bühl	1978	1329	07223 911153	www.buehl.de/de/Kultur-Freizeit/Kulturelle-Einrichtungen/Mediathek	Di, Do 10:00–18:00; Mi 14:00–18:00; Fr 12:00–18:00; Sa 10:00–13:00
+33	Clever fit	Meister-Erwin-Straße 29	Bühl	2020	1333	07223 9535289	www.clever-fit.com
+86	Bürgerhaus Neuer Markt	Europaplatz	Bühl	1976	1337	07223 9316799	www.buehl.de/buergerhaus
+39	Turnhalle Aloys-Schreiber-Schule	Elisabethenstraße 1	Bühl	1981	1347
+1	Dr. dent. Michael Dulisch	Friedrichstraße 3	Bühl	1971	1348	07223 23216	www.zahnarzt-dulisch.de
+35	Bushido Bühl	Elisabethenstraße 1	Bühl	1981	1348		bushido-buehl.de
+19	Dr. med. Oliver Mohr	Marktstraße 1	Bühl	1973	1348		www.chirurgie-mohr.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 7:45–12:00
+6	Augenzentrum Dr. med. Liliana Rothmann			1977	1350			Mo–Fr 8:00–12:00, Mo–Do 14:00–17:00
+23	Dorothee Weber			1976	1351			Mo–Mi 8:00–13:00, Do, Fr 8:00–12:00, Do 14:00–17:00
+73	Musikschule Bühl - Haus der Musik	Steinstraße 30/32	Bühl	2017	1351	07223 935416
+1	Dr. med. Gabriel R. Snounou			1976	1352	07223 800380
+1	Isolde Beyer	Friedrichstraße 11	Bühl	1979	1353	07223 23643		Mo, Do 8:00–12:00, 14:30–18:30; Di 8:00–12:00, 14:00–19:30; Mi 8:00–12:00; Fr 8:00–13:00
+27	Erika Bechthold Logopädie	Friedrichstraße 13	Bühl	1981	1354	07223 1286	http://www.logopaedie-buehl.com
+3	Fachärzte für Frauenheilkunde und Geburtshilfe Dr. med. Angelika Kern	Eisenbahnstraße 4		1959	1355	07223 1755
+31	The Moon Thai Massage	Rheinstraße 13	Bühl	1983	1359	07223 9194583		Mo–Fr 10:00–19:00; Sa 10:00–17:00; So zu
+24	FreiRaum Praxis für Physiotherapie	Hauptstraße 38	Bühl	1951	1359	07223 9195278	praxis-freiraum.one	Mo–Fr 8:00–20:00; Sa 8:00–20:00
+1	Dr. Daniel Huber Fachzahnarzt für Oralchirurgie	Hauptstraße 38	Bühl	1951	1359	07223 8008800	www.oralchirurgie-huber.de
+31	Zen Shiatsu bodywork Roland Küstner	Hauptstraße 38	Bühl	1951	1360	0174 9020343	zen-shiatsu-bodywork.de
+30,25	Praxis für osteopathische Medizin Jörg Wittig	Hauptstraße 38	Bühl	1951	1360	07223 8087444	http://www.osteopathie-wittig.de
+30	Rosen-Methode Körperarbeit Manuela Dreßel	Hauptstraße 38	Bühl	1951	1360	0176 24708918	www.rosenmethode-dressel.de
+34,33	PilatesCoaching	Franz-Conrad-Straße 8	Bühl	1964	1360	07223 2831884	pilatescoaching.de
+23	Dr. med. Gudrun Aulmann	Schwanenstraße 7	Bühl	1955	1370	07223 27555
+1	K&K Zahnärzte	Rheinstraße 1	Bühl	1979	1370	07223 2816500	www.kuk-zahnarzt.de	Mo–Mi 8:00–18:00; Do 8:00–17:00; Fr 8:00–12:00; Sa–So zu
+66	Stadtmuseum Bühl	Schwanenstraße 11	Bühl	1955	1374			Di 9:00–13:00; Do, So 14:00–18:00
+75	Citi Tanzschule Bühl	Dreherstraße 3	Bühl	1966	1375	07223 9793424	www.cititanzschule.de
+33	Body Performance	Johannes-Passage 8	Bühl	1965	1382	07223 9435353	www.bodyperformance-bh.com
+23	Dr. med. Beatrice Andrea Hezel-Kuen	Johannesplatz 10	Bühl	1959	1386
+61	Superjoker	Mühlenstraße 8	Bühl	1959	1395	07223 26217
+67	Carl-Netter-Turm			2045	1497
+66	Rohrhirschmühle			2000	1657		altschweier.de/index.php/freizeit-kultur/rohrhirschmuehle
+67	Winzerpavillon			1989	1818
+67	Dr. Egon Sattler Bank			2024	1846
+67	Baumanns Bank			2024	1847
+38	Turnverein Langenbrand 1911	Bahnhofstraße 6	Forbach	2034	3549
+1	Dorbandt	Alte Straße 11		2036	3621	07228 2100
+40	Kneippanlage, Tretbecken			1993	3744
+63	Modellflugplatz MSV Bühl			2087	572		msv-buehl-moos.de
+56	Reiterhof Schwär	Schultheißenstraße 13	Bühl	2138	967	0176 72484746	reiterhof-schwaer.jimdo.com
+39	Birgit Hauser	Hurststraße 27	Bühl	2133	1219	07223 830223	www.birgit-hauser.de
+56	Reit- und Fahrverein "St. Leonhard" Bühl			2119	1249		www.reitverein-buehl.de
+50	Jugend- und Kommunikationszentrum der Stadt Bühl - Komm (Scaterhalle)			2052	1270
+87	Vereinshaus Bühl	Fridolin-Stiegler-Straße 11	Bühl	2057	1284
+33	Workout	Steinfeldweg 41	Bühl	2073	1358	07223 900184	workout-buehl.de	Mo–Fr 6:00–23:00; Sa, So, Feiertag 9:00–20:00
+23	Praxis für Physikalische und Rehabilitative Medizin Alexander Tanskij	Steinfeldweg 43	Bühl	2075	1361	07223 807511	www.prm-praxis-buehl.de	Mo–Fr 8:00–12:00, 14:00–17:00
+23	Erste Schritte Gesundheitszentrum	Steinfeldweg 43	Bühl	2074	1363	07223 807510		Mo–Do 8:00–19:00; Fr 8:00–18:00; Sa, So, Feiertag zu
+38,60	Schützenverein "Schartenberg" Eisental 1921 e.V.	Engertweg 10	Bühl	2136	1382	07223 30169	schuetzenverein-eisental.jimdo.com
+85	Verein für Deutsche Schäferhunde (SV)	Engertweg 8	Bühl	2143	1402	07227 505432	www.svog-eisental.de
+67	Denkmal des Zweiten Unterelsässischen Feldartillerie-Regiments 67 in Eisental			2064	1488
+46				2145	1622
+67	Weindenkmal			2091	1712
+67	Eichelburger Stein			2065	1878
+67	Helbingfelsen			2113	2381
+67	Geroldsauer Wasserfall			2129	2497
+67	Kreuzfelsen			2104	2555
+67	Füllenfelsen			2111	3582
+67	Kreuzfelsen			2149	3676
+67	Hohe Schaar			2101	3825
+67	Hohlohturm			2099	4157
+66	Infozentrum Kaltenbronn			2065	4335		www.infozentrum-kaltenbronn.de	Apr–Nov Feiertag, Mi–So 10:00–17:00; Dez–März Mi–Fr 13:00–17:00; Dez–März Feiertag, Sa, So 10:00–17:00
+24	Martina Parpart-Huck - Physiotherapie	Sommerfeldstraße 6	Lichtenau	2234	13			Fr 8:00–12:00; Mo–Mi 8:00–12:00, 15:30–18:00; Do 8:00–12:00, 16:00–18:00
+1	Zahnarztpraxis Andreas Bogner	Schwarzwaldstraße 9	Lichtenau	2212	23	07227 2339
+24	Ergo-Phys	Goethestraße 8	Lichtenau	2213	34	07227 8521	www.ergo-phys.de
+60	Schützenverein 1929 e.V.			2192	43
+35	Samurai Lichtenau e.V.	Benshurststraße 11		2243	103	07227 1707	www.samurai-lichtenau.de
+39	Sportverein Ulm			2222	235
+78	Karl-Reinfried-Halle	Bachstraße 9		2177	683
+45	Basketballfeld			2174	685
+32	Leppert			2220	858
+50	Skate und Streetballfeld			2205	1067
+42	Tennis-Club Vimbuch e.V	Seimelstraße 14	Bühl	2181	1079	07223 23050	www.tc-vimbuch.de
+41	SV Vimbuch	Am Sportplatz 1	Bühl	2200	1079	07223 4636	www.svvimbuch.de
+0	Dr. med. Veit Koch	Weidmattenstraße 17	Bühl	2222	1093	07223 24001		Mo–Fr 8:00–8:30, 12:00–13:00
+39	Tullahalle			2204	1099
+23	Dr. Hermann Woger M.Sc., M.Sc.	Seimelstraße 1	Bühl	2185	1115	07223 8010329
+0	Dr. Bara und Dr. Vatran	Fritz-Hönig-Straße 16	Bühl	2179	1121	07223 21077		Mo–Fr 10:00–12:00; Mo, Mi, Do 15:00–17:00
+38,82	SV Vimbuch			2179	1156		www.sv-vimbuch.de/de/Sportarten.html?sport_id=97
+30	Naturheilpraxis Friedhelm Peschke			2200	1790	07223 9537100
+39	Turn- und Festhalle			2201	1823
+79	Freilichtbühne Rebland			2206	1848
+19,0	Hausarztpraxis Dr. med. Gert Scheumann Facharzt für Allgemeinmedizin Facharzt für …	Mauerbergstraße 101	Baden-Baden	2217	1863		www.dr-scheumann.de
+67	AugenBlick Neuweier			2174	1875		tour.naturpark-augenblicke.de/?startscene=scene_baden-baden-gigapixel
+87	Naturfreundehaus Bonora	An der Roten Lache	Weisenbach	2152	3278	07276 91 82 40	www.naturfreunde.de/haus/naturfreundehaus-bonora
+36	Bewegungsparcours			2246	3409
+44				2226	3435
+74	Sängerheim	Waldstraße 7	Weisenbach	2218	3563
+67	Panoramaweg			2177	4242
+67	Wildsee			2184	4582
+67	Hornsee			2190	4596
+66	Heimatmuseum Lichtenau "Hans-Michel-Hus"	Hauptstraße 74	Lichtenau	2253	31	07227 990675	http://www.heimatverein-medicus.de
+10,0	Internistischen Hausarztpraxis Janine Wahl	Hauptstraße 19	Lichtenau	2259	79	07227 9946187		Mo, Mi 8:00–13:00; Di 8:00–13:00, 14:30–17:00; Do 8:00–13:00, 16:00–18:00; Fr 7:00–12:00
+1	Zahnarztpraxis Maksym Kostei	Hauptstraße 11	Lichtenau	2263	84	07227 2280	zahnarzt-kostei.de	Mo 8:00–12:30; Di 8:00–12:30, 14:00–19:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 13:00–17:00
+78	Pater Wieland Haus	Dekan-Nöltner-Straße 8	Lichtenau	2267	155
+56	Reithalle/temporär Frihol			2264	910
+57	Kanux Kanuverleih	Dr.-Rudolf-Eberle-Straße 3		2345	1454	07223 32817777	www.kanux.de
+10	Praxis Dres. Anja und Christian Plonz	Steinbacher Straße 63	Baden-Baden	2277	1592	07223 963 963	www.plonz.de	Mo–Fr 8:30–12:00, Mo, Do 15:30–17:30
+66	Rebland Museum		Baden-Baden	2285	1601		historischer-verein-yburg.de/rebland%20Museum	1. So im Monat 15:00–17:00
+52				2295	1608
+44				2298	1610
+86	Quartier Baden-Badener Rebland - Begegnungszentrum Steinbach	Steinbacher Straße 10	Baden-Baden Steinbach	2316	1637		www.paul-gerhardt-werk-offenburg.de/sonstige-bereiche/quartier-baden-badener-rebland/
+44				2304	1648
+39	Stadthalle Steinbach			2297	1652
+39	Südbadische Sportschule Steinbach Haus 3	Yburgstraße 115	Baden-Baden	2254	1704		www.sportschule-steinbach.de
+39	Südbadische Sportschule Steinbach Haus 4	Yburgstraße 115	Baden-Baden	2257	1705		www.sportschule-steinbach.de
+40,46	Freibad Steinbach	Yburgstraße 113	Baden-Baden	2271	1707		www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/schwimmbaeder/freibad-steinbach.php	14. Mai–15. Sep: Mo–Fr 10:00–20:00, Sa, So 9:00–20:00
+36				2291	1850
+36				2306	1888
+67	Terrasse Restaurant Yburg			2307	2001
+67	Yburg Plattform unten			2305	2002
+67	Westlicher Bergfried			2306	2003
+45				2284	2488
+39	Sporthalle Weisenbach	Gaisbachstraße 57	Weisenbach	2270	3470		www.weisenbach.de/weisenbach_online/Leben+_+Wohnen/Sportzentrum.html
+39	Sportanlagen Weisenbach			2263	3471		www.weisenbach.de/weisenbach_online/Leben+_+Wohnen/Sportzentrum.html
+79	Theater in der alten Turnhalle			2332	3520	07224 9946033	alteturnhalle.de
+44				2264	3522
+66	Heimatstub'			2295	3538
+1	Dr. med. dent. Volker Mai Praxis für Zahnheilkunde	Schützenstraße 7	Weisenbach	2260	3565	07224 3449	www.zahnarzt-weisenbach.de
+60	Schützenhaus Weisenbach			2303	3570		http://www.weisenbach.de/freizeit/sport/schuetzen/svw.htm
+46				2267	3618
+40	Latschigbad		Weisenbach	2266	3626	07224 1213	http://www.latschigbad-weisenbach.de	Mai–Sep Mo–So 10:30–19:30, Sa 19:30–21:30 bei gutem Wetter
+67	Kapfblick			2285	3670
+66	Waldmuseum			2288	3885		www.gernsbach.de/startseite/erleben/waldmuseum+reichental.html	Mai–Okt: So 14:00–18:00
+40	Freibad			2337	4022
+67	Dobler-Blick			2256	4694
+39	Sportgelände "Pitz" Realschule Schwarzach			2420	438
+40	Badestelle Weitenung			2440	1130
+39	Sportplatz SV Weitenung			2427	1155		svweitenung.de
+87	Deutsch-Kanadischer Club			2384	1282
+38,82	SC Weitenung			2400	1292		www.schachclub-weitenung.de
+66	Heimatmuseum			2396	1296			2. So im Monat 15:00–17:00
+23	Dr. Markus Becker	Ottenhofener Straße 2a	Bühl	2362	1306
+60	Schützenvereinigung Steinbach von 1863 e.V	Alte Landstraße 25	Baden-Baden	2360	1639		http://www.sv-steinbach1863.de
+44				2355	1829
+67	Korbmattfelsen			2436	2178
+60	SV Oostal 1905 e.V.	Steinbruchweg 20	Baden-Baden	2392	2541		www.sv-oostal.de
+24	Aufrecht by Tati	Steinbruchweg 2	Baden-Baden	2406	2575	07221 9954020	http://www.aufrecht-by-tati.de
+0	Dr. Ingo Wiedenluebbert	Hauptstraße 64	Baden-Baden	2444	2592	07221 71010	dr-wiedenluebbert.de	Mo 8:00–12:00, 15:00–17:00; Di 9:00–12:00, 16:00–18:00; Mi 7:00–12:00; Do 9:00–12:00, 15:00–17:00; Fr 8:00–12:00
+38,82	SF Baden-Lichtental			2447	2592		http://schachfreundelichtental.blogspot.com
+66	Brahmshaus	Maximilianstraße 85	Baden-Baden	2445	2611		www.brahms-baden-baden.de	Mo–Fr 15:00–17:00; Di zu; Do zu; So 10:00–13:00
+38,41	Fußballclub Lichtental			2447	2651
+86	Bürgerhaus Oberbeuern	Maiersbachweg 8		2391	2762
+38,60	Schützenverein 1927 Obertsrot e.V.			2433	3358		sv-obertsrot.de
+38,41	FC Obertsrot			2391	3390		www.fcobertsrot.de
+46				2402	3403
+40	Freibad Obertsrot	Am Schwimmbad 3	Gernsbach	2406	3412		www.gernsbach.de/4133479.html	11. Mai–8. Sep: Mo, Di, Do–Sa 10:00–19:30; 11. Mai–8. Sep: So, Feiertag 9:30–19:30
+39	Ebersteinhalle	Obertsroter Straße 42	Gernsbach	2420	3452	07224 40440	http://www.gernsbach.de/servlet/PB/menu/1327684_l1/index.html
+67	Dachsstein			2406	3751
+67	Orgelfelsen			2383	4074
+67	Alwin-Wieland-Blick			2404	4222
+42	Tennisclub Greffern e.V.	Zur Rheinfähre 40		2510	0		www.tc-greffern.de
+46				2513	7
+0	Hausarztpraxis Ulrike Balzer	Ringstraße 4	Rheinmünster	2460	12
+50	Fahrradübungsplatz / Rollschuhplatz Greffern			2526	18
+66	Schifffahrtsmuseum	Zur Rheinfähre 24	Rheinmünster	2519	54
+1	Manuel Hantsche	Ringstraße 46	Rheinmünster	2497	62		www.zahnarztpraxis-hantsche.de
+38,41	FC Germania Schwarzach			2548	484
+39	FC Germania Schwarzach 1920 e.V.			2547	488		www.fcg-schwarzach.de
+64	Straußenfarm Lindenhof	Siedlerhof 2	Rheinmünster	2481	613		kamele-lindenhof.de
+56	Pferdepension "Lucky Horse"			2464	634		www.kamele-lindenhof.de/s5_2_zimmer.html
+74	Bernhardussaal/Sangesfreunde Müllhofen e. V.	Bürdunger Straße 1	Sinzheim	2476	1380	07223 57168	mgvmuellhofen.simigos.com
+83	Obst- und Gartenbauverein e.V. Sinzheim			2544	1612
+33	Phönix-Fitness-Zentrum	Müllhofener Straße 15	Sinzheim	2549	1628
+46				2540	1661
+67	Fremersbergturm	Fremersberg Turm 2	Baden-Baden	2528	2023
+55	Golf Club Baden-Baden e.V.			2462	2111
+38,42	Tennisclub Blau-Weiß	Fremersbergstraße 74	Baden-Baden	2487	2144
+23	cts Klinik Korbmattfelsenhof	Fremersbergstraße 115	Baden-Baden	2489	2183
+22	NEXUS-Klinik Baden-Baden	Hermann-Sielcken-Straße 80	Baden-Baden	2486	2184		www.nexusklinik.de
+23	Nexus-Klinik	Hermann-Sielcken-Straße 80	Baden-Baden	2489	2189
+42	Tennisclub Rot-Weiss	Lichtentaler Allee 5	Baden-Baden	2533	2400	07221 24141	tc-rw-baden-baden.de
+40	Bertholdbad Freibad	Ludwig-Wilhelm-Straße 24	Baden-Baden	2543	2406		www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/schwimmbaeder/bertholdbad.php	Mai–Sep: Mo–So 7:30–20:00; Okt–Apr: Mo–So zu
+40	Bertholdbad Hallenbad	Ludwig-Wilhelm-Straße 24	Baden-Baden	2543	2410		www.stadtwerke-baden-baden.de/de/mobilitaet-freizeit/schwimmbaeder/bertholdbad.php	Sep–Mai: Di, Do, Fr 13:00–20:00; Sep–Mai: Mi 13:00–21:00; Sep–Mai: Sa 7:30–15:00; Sep–Mai: So 7:30–13:00; Sep–Mai: Mo zu; Okt–Apr: zu
+52				2523	2411
+34,33	Jaswaga Yoga			2547	2412
+23	Klinik am Leisberg	Gunzenbachstraße 8	Baden-Baden	2474	2439	07221 393930	www.leisberg-klinik.de
+22	MEDIAN Klinik Gunzenbachhof	Gunzenbachstraße 6	Baden-Baden	2486	2440	07221 9360	www.median-kliniken.de/de/median-klinik-gunzenbachhof-baden-baden/
+24	Yvonne Lang	Lichtentaler Straße 82	Baden-Baden	2530	2458	07221 3961573	www.yvonne-lang.de
+36				2482	2500			Immer offen
+30,25	Naturheilpraxis Schneider	Maximilianstraße 48	Baden-Baden	2498	2540	07221 3774200	http://till-moritz-schneider-osteo.de
+24	Physiotherapie Dagmar Göller	Hauptstraße 36		2475	2550
+28	A. Fütterer-Eberle			2460	2555
+67	Engelskanzel			2532	3403
+41	FC Gernsbach			2544	3419
+67	Schloss Eberstein			2494	3426
+30	Naturheilpraxis für ganzheitliche Medizin, Heilpraktiker Peter Graf	Friedrichstraße 36	Gernsbach	2540	3458	07224 6585 106	http://praxispetergraf.de
+67	Grafensprung			2487	3470
+44				2550	3505
+67	Lautenfelsen			2518	3784
+38,41	Clubhaus FV 1920 Stollhofen e.V.			2582	495
+39	FV 1920 Stollhofen e.V.			2583	502		www.fv-stollhofen.de
+38,51	Motocross-Verein Stollhofen			2630	677
+42	Tennisclub Sinzheim	Jägerstraße 11	Sinzheim	2598	1044		www.tc-sinzheim.de
+39	Turnhalle			2604	1400
+44				2607	1598
+54	Erlebnisminigolf Sinzheim	Pfarrer-Kiefer-Weg 2		2614	1602	07221 982490	erlebnisminigolf-sinzheim.de
+44				2610	1623
+39	Altenburghalle			2566	1634
+39	Vital JA - Bewegung zum Wohlfühlen	Hauptstraße 59	Sinzheim	2600	1634			Mo–Fr 8:00–20:00, Sa 8:00–12:00
+39	Fremersberghalle	Müllhofener Straße 16	Sinzheim	2563	1641
+1	Dr. Katharina Huber	Hauptstraße 64	Sinzheim	2617	1648	07221 987777	www.rundumzahngesund.de	Mo–Do 10:00–18:00; Mi 8:30–13:30; Fr 8:00–13:00
+31	Coco's Thai Massage	Hauptstraße 78	Sinzheim	2624	1649	07221 9436403		Mo–Fr 10:30–19:00; Sa 10:30–18:00
+50				2554	1659
+45				2555	1661
+30,25	Praxis für Osteopathie Rosanella Schütz	Eisenbahnstraße 21		2641	1673	07221 9711945	http://osteopathie-rosanella.de	Mo–Di, Do 8:30–13:30, 15:00–18:00; Mi, Fr 8:30–13:30
+39	Turnerbund Sinzheim 1897 e.V.	Landstraße 19	Sinzheim	2598	1682
+1	Zahnarztpraxis Breuer Schütte	Landstraße 15		2591	1682	07221 85967	www.zahnarzt-sinzheim.de
+60	Schützenverein Sinzheim (Vereinsheim)	Bergstraße 7	Sinzheim	2626	1716
+23	Klinik Dr. Dengler			2645	2341	07221 3510	www.dengler.de
+79	Weinbrennersaal			2603	2364		http://www.kurhauscasino.de/de/feiern-weinbrennersaal
+66	Muße-Literaturmuseum	Luisenstraße 34	Baden-Baden	2634	2371		www.baden-baden.de/stadtbibliothek/musse-literaturmuseum/	Di–Fr 10:00–18:00; Sa 10:00–14:00
+24	The Legend Gesundheitszentrum	Luisenstraße 32		2628	2371
+72	Stadtbibliothek Baden-Baden	Luisenstraße 34	Baden-Baden	2635	2372	07221 932260	www.baden-baden.de/stadtbibliothek/	Di–Fr 10:00–18:00; Sa 10:00–14:00
+1	Zahnarzt Dr. G. Bareiss, Dr. Ch. Pergande Bareiss	Lange Straße 48	Baden-Baden	2646	2375	07221 31833		Mo, Mi 8:00–12:00, 14:00–18:00; Di 9:00–12:00, 16:00–20:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00
+30	CGE - Centrum für Gesundheit und Entwicklung	Lange Straße 43	Baden-Baden	2637	2376	0176 70201777	www.cge-baden-baden.de
+6	Augenzentrum Wippermann & Dr. Mayer	Lange Straße 40-42	Baden-Baden	2638	2377	07221 24122	www.augenzentrum-baden.de/praxis-baden-baden/	Mo, Di, Do 8:30–12:00, 14:30–17:00; Mi, Fr 8:30–12:00; Sa, So, Feiertag zu
+3	Dr. med. Nuray Frey	Lange Straße 40-42	Baden-Baden	2639	2378	07221 8045140
+28	Dr. Aborowa MVZ GmbH Psychotherapie+Psychosomatik	Lange Straße 40-42	Baden-Baden	2638	2378	07221 9227903	www.my-mvzpraxis.de/baden-baden/	Mo–Mi 9:00–12:00, 14:00–17:00; Do 15:00–19:00; Fr 9:00–14:00; Sa, So, Feiertag zu
+66	Museum Frieder Burda	Lichtentaler Allee 8b	Baden-Baden	2580	2378		www.museum-frieder-burda.de	Di–So, Feiertag 10:00–18:00
+66	Stadtmuseum	Lichtentaler Allee 10	Baden-Baden	2551	2378	07221 93 22 72	www.baden-baden.de/stadtportrait/kultur/stadtmuseum-archiv/stadtmuseum/	Di–So 11:00–18:00
+79	Theater Baden-Baden	Goetheplatz 1	Baden-Baden	2597	2379			8:00–1:00
+66	Staatliche Kunsthalle	Lichtentaler Allee 8a	Baden-Baden	2584	2379		www.kunsthalle-baden-baden.de	Di–So, Feiertag 10:00–18:00
+66	LA8 - Museum für Kunst und Technik	Lichtentaler Allee 8	Baden-Baden	2592	2379		la8.de/museum/	Di–So 11:00–18:00
+30	Praxis für Schmerztherapie & TCM & IHHT	Lange Straße 34	Baden-Baden	2634	2381	07221 8589828	www.schmerztherapie-baden-baden.de	Mo–Fr 9:00–18:00
+33	Stahlwerk Bodybuilding	Lange Straße 27		2626	2381			Mo–Fr 10:00–21:00; Sa–So 10:00–18:00
+7	HNO Baden-Baden Praxis Dragan Kopanja	Lange Straße 24-26	Baden-Baden	2627	2384	07221 24100	www.hno-baden-baden.de	Mo, Di 8:00–12:30, 13:30–16:00; Mi, Fr 8:00–11:30; Do 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+7	Tinnituspraxis NTR Baden-Baden	Lange Straße 24-26	Baden-Baden	2627	2384	07221 24100	www.dr-schlemm.de/tinnituspraxis_baden_baden.html	Mo–Di 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00
+82	Schachzentrum Baden-Baden	Lichtentaler Allee 8	Baden-Baden	2591	2385		www.schachzentrum-baden-baden.de
+38,82	OSG Baden-Baden 1922	Lichtentaler Allee 8	Baden-Baden	2591	2385		www.zugzwang.de
+5	Hautarzt und Proktologie Otten	Lange Straße 20	Baden-Baden	2625	2385		hautarzt-otten.de	Mo, Di 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–13:00, 14:00–19:00; Sa, So, Feiertag zu
+24	Physiotherapie Manual Praktika	Lange Straße 16	Baden-Baden	2623	2387	07221 9269983	manual-praktika.com
+33	Fitbox	Lange Straße 12	Baden-Baden	2622	2391	07221 7792506	fitbox.de/de/ems-studios/fitbox-baden-baden-zentrum	Mo–Fr 8:00–20:00; Sa 9:00–14:30; So, Feiertag zu
+24,26	Marco Campus Ergotherapie & Physiotherapie	Lange Straße 13	Baden-Baden	2618	2391	07221 9706396	campus-ergotherapie.de
+24	Physiotherapie Min Boyé	Lange Straße 13	Baden-Baden	2618	2391	07221 9705888	www.physiotherapie-boye.de	Mo–Do 8:30–13:00, 14:30–19:00; Fr 8:30–16:00; Sa, So, Feiertag zu
+30	Naturheilpraxis Oskar Zieger	Lange Straße 9	Baden-Baden	2617	2394	07221 25233
+87	We love Baden-Baden e.V.	Lange Straße 8	Baden-Baden	2620	2394	07221 2815913	welovebadenbaden.com
+28	Psychotherapeutische Privatpraxis Teresa Toro	Hirschstraße 16	Baden-Baden	2628	2398	07221 8589730	www.psychotherapiebadenbaden.de
+29	Rimsberger	Lichtentaler Straße 2	Baden-Baden	2607	2398	07221 9927425	podologie-baden-baden.de	Mo–Mi 9:00–12:00, 13:45–17:00; Fr 9:00–11:00
+1	Praxis für Zahnmedizin Kozaeva	Lichtentaler Straße 4	Baden-Baden	2606	2399	07221 23265	www.praxiskozaeva.de	Mo–Do 9:00–17:00; Fr 9:00–13:00; Sa, So, Feiertag zu
+8	Dr. med. Jürgen Sperling	Lichtentaler Straße 2	Baden-Baden	2607	2399	07221 3007800	www.drsperling.de
+72	Stadtarchiv			2626	2399
+24	Praxis für Krankengymnastik Beutler	Lichtentaler Straße 4	Baden-Baden	2606	2400	07221 28381	http://brittabeutler.de	Mo–Fr 9:00–17:00; Sa, So, Feiertag zu
+1	Zahnklee	Schloßstraße 4	Baden-Baden	2629	2401		www.zahnklee-baden-baden.de
+11	Dr. med. Thomas Doerr	Sophienstraße 3		2613	2402	07221 9962500	www.1a-cardiologicum.com
+11	Prof. Dr. med. W. Kelling, Facharzt für Kardiologie und Gastroenteelogie	Sophienstraße 3		2613	2402	07221 300670	wwwdr-kelling.de
+1	Dental 21	Sophienstraße 3		2614	2402	07221 973480	www.dental21-badenbaden.de
+8	Ortho Medic - Privatpraxis Dr. med. Nabegh G. Assad	Lichtentaler Straße 1	Baden-Baden	2606	2403	07221 7027814	www.orthopaede-baden-baden.de
+17	Urologisches Zentrum Mittelbaden	Lichtentaler Straße 3	Baden-Baden	2604	2404	07221 2002	www.urologie-mittelbaden.de/urologisches-zentrum-mittelbaden-baden-baden/	Mo, Do, Fr 9:00–12:00; Mo, Di, Do 14:00–17:00
+4	Dr. med. Kirsten Zeder	Sophienstraße 3a		2614	2404	07221 26707		Mo–Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00; Sa–So zu
+31	Lucia Huber Privatmassagepraxis	Sophienstraße 12		2609	2404	07221 29273
+11	Herzpraxis Baden-Baden	Lichtentaler Straße 3	Baden-Baden	2605	2404	07221 7020193	herzpraxis-baden-baden.de
+1,2	Dr. Peter Kohlhase Dr. Claudia Obijou-Kohlhas	Sophienstraße 12		2609	2405	07221 290129	www.dr-kohlhas.de
+6	OSG Augenpraxis Baden-Baden-Innenstadt	Lichtentaler Straße 3	Baden-Baden	2605	2405	07221 24919	www.osg.de/osg-augenpraxis-baden-baden-innenstadt/
+7	Praxis am Leo Dr. Claudia Oser			2610	2405	07221 25788	www.hno-am-leo.de	Mo–Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–13:00; Sa–So zu
+3	Praxis Prof. Siemer	Sophienstraße 3a	Baden-Baden	2615	2405	07221 973973 0	professor-siemer.de	Mo, Mi 8:30–12:00, Do, Fr 8:30–12:30, Di 8:30–14:00, Mo, Mi, Do 14:00–18:00, Fr 14:00–17:00
+19	Zentrum für Ästhetische Medizin Dr. med. Norbert Neubauer	Sophienstraße 12		2608	2405	0172 7338575	www.praxis-neubauer.de
+75	Ballettschule Baden-Baden	Sophienstraße 12		2609	2405		www.ballettschule-baden-baden.de
+7	Dr. med. Edith Neubauer	Sophienstraße 12		2610	2406	07221 25788
+10	Dr. med. Egon Burg	Sophienstraße 3a		2615	2406	07221 278274		Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa–So zu
+67	Stadtblick am Neuen Schloss			2637	2408
+10	Dr. med. Univ. Semmelweis Budapest Erika Baranyi	Sophienstraße 7		2617	2410
+7	Lumomed - Therapiezentrum für Tinnitus, Schwindel und Schwerhörigkeit	Sophienstraße 7		2617	2410	07221 398554	www.lumomed.com
+15,16,17	Dr. med. J.C. Haas, Facharzt für Neurologie und Psychiatrie	Sophienstraße 7		2617	2411
+5	Prof. Dr. med. Yared Herouy - Dermatologe, Venenheilkunde, Allergologie	Sophienstraße 7		2617	2411	07221 271127	www.herouy.de	Mo–Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00; Sa–So zu
+1	G11 Zahnmedizin & Oralchirurgie	Gernsbacher Straße 11	Baden-Baden	2621	2411	07221 31343	www.g11-baden-baden.de	Mo–Do 8:00–13:00, 14:00–19:00; Fr 8:00–15:00; Sa–So zu
+16	Barbara Haas-Szalkowski - Ärztin für Psychiatrie	Sophienstraße 7		2617	2412
+24	Physio Praxis Nela Zimmermann	Sophienstraße 9		2617	2413	07221 31406	www.physiotherapie-nela-zimmermann.de	Mo–Fr 8:00–18:00; Sa–So zu
+1	Praxis für Zahnheilkunde Stephanie Moebius	Sophienstraße 18		2614	2414	07221 25221
+31	Lymphdrainage und Massagepraxis Jessica Hack	Sophienstraße 18		2614	2415	07221 23470		Mo–Fr 9:00–18:00; Sa–So zu
+1	PraeCura Zahnärzte	Gernsbacher Straße 13	Baden-Baden	2622	2415	07221 8589985	praecura.com
+78	Altes Dampfbad	Marktplatz 13	Baden-Baden	2634	2417
+27	Nawrocki	Steinstraße 1	Baden-Baden	2626	2419	07221 9708278
+80	moviac	Sophienstraße 22	Baden-Baden	2615	2420	07221 9203920	www.moviac.de
+2	Pauls Kieferorthopädie	Sophienstraße 22	Baden-Baden	2615	2420	07221 22387	http://www.dr-pauls.de
+40	Friedrichsbad	Römerplatz 1	Baden-Baden	2631	2422		friedrichsbad.eu	Mo–So 9:00–22:00
+28	Frau Dipl.-Psych. Silke Hippen	Maria-Viktoria-Straße 19	Baden-Baden	2556	2426	07221302926	praxis-hippen.de
+44				2603	2427
+73	Clara Schumann Musikschule	Stephanienstraße 16	Baden-Baden	2598	2428		http://www.clara-schumann.de
+31	Thai Massage Lee La Wadee	Sophienstraße 28		2620	2431	07221 9708284		Mo–Fr 10:00–20:00; Sa 10:00–18:00; So zu
+66	Römische Badruinen			2630	2431	07221 275934	friedrichsbad.eu/roemische-badruinen/	16. März–15. Nov 11:00–12:00, 15:00–16:00; 16. Nov–15. März zu
+31	Thai Massage by Sopa	Sophienstraße 27-29		2623	2432
+78	Kinderkunstwerkstatt Museum Burda			2554	2434
+66	Fabergé-Museum	Sophienstraße 30	Baden-Baden	2621	2434		http://www.fabergemuseum.de	11:00–18:00
+39	Sporthalle Vincentischule			2620	2448
+40	Caracalla Therme	Römerplatz 11	Baden-Baden	2638	2449		caracalla.de	Mo–So 8:00–22:00
+22	Rheumazentrum	Rotenbachtalstraße 5	Baden-Baden	2643	2467	07221 352 0	www.acura-kliniken.com/baden-baden/rheumazentrum/
+22	Acura Kliniken			2642	2468
+67	Friedrichsbad-blick am Paradies			2634	2491
+67	Rotwild und Mufflon			2574	2654
+67	Rotwild und Mufflon			2581	2696
+64	Wildgehege im Stadtwald			2574	2754
+67	Merkur			2646	2803
+38,42	Vereinsheim Tennisclub Gernsbach	Badener Straße 19	Gernsbach	2606	3218	07224 4868	www.tcgernsbach.de
+42	TC Gernsbach			2606	3222	07224 4868	www.tcgernsbach.de
+87	Clubhaus Hockey Club Gernsbach	Forstgartenweg 22	Gernsbach	2618	3259	07224 40300	hockey-club-gernsbach.de
+39	Hockey Club Gernsbach			2620	3266	07224 40300	hockey-club-gernsbach.de
+38	Clubhaus Skiclub Gernsbach	Badener Straße 13	Gernsbach	2621	3276		www.skiclub-gernsbach.de
+87	Vereinsheim Schwarzwaldverein Gernsbach	Faltergasse 11	Gernsbach	2599	3321
+72	Kirchliche Öffentliche Bücherei	Kornhausstraße 28	Gernsbach	2640	3329	07224 2054	www.buecherei-gernsbach.de
+78	Kunstraum Annegret Kalvelage	Hauptstraße 23	Gernsbach	2636	3341	0176 93130618	www.kalvelage-steinkultur.de/kunstraum/
+86	Treffpunkt Vielfalt			2634	3352
+5	Hautarztpraxis Dr. med. Michael Loth	Hofstätte 4	Gernsbach	2632	3360	07224 3374	hautarzt-gernsbach.de
+1	Implantarium Gernsbach Kirill Fuchsmann	Bleichstraße 6-8	Gernsbach	2639	3371		http://implantarium-gernsbach.de
+24,25	Praxis für Osteopathie Katharina Wedekind	Bleichstraße 6-8	Gernsbach	2638	3371	07224 9944160	www.osteopathie-gernsbach.de
+0	Dr. Christian Becky Facharzt für Allgemeinmedizin	Igelbachstraße 3	Gernsbach	2635	3376	07224 2777	www.dr-becky.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+3	Dr. med. Ina Gabriele Ilkhanipur			2645	3376	07224 9929840	www.frauenaerzte.de/inagabrieleilkhanipur	Mo–Fr 9:00–12:00; Mo 18:00–20:00; Di 14:00–15:45 offen mit Termin; Di 16:00–17:45 offen ohne Termin; Mi 14:00–16:00 nach Vereinbarung
+4	Gemeinschaftspraxis für Kinder- und Jugendmedizin Anja Ebbing Thomas Krittian	Igelbachstraße 7	Gernsbach	2633	3378	07222 2109		Mo–Do 8:00–12:00, 13:30–18:00; Fr 8:00–12:00, 13:00–16:00
+1	Zahnarztpraxis Tillmann Duffing	Igelbachstraße 10	Gernsbach	2630	3381	07224 655155	www.duffing.de
+16	Facharzt für Psychiatrie (Alle Kassen)	Gottlieb-Klumpp-Straße 16	Gernsbach	2636	3385	07224 9320853	drjaeckel.jimdo.com
+52				2601	3395
+1	Claus Hertweck			2601	3413	07224 1655
+56	Pferdehof Vrohmberg			2646	3460	07224 656410
+40	Igelbachbad	Hildastraße 5	Gernsbach	2625	3508	07224 655315	http://www.igelbachbad.de	Mo, Mi–Sa 10:00–19:30; Di zu; So 9:30–19:30
+46				2629	3516
+44				2630	3518
+67	Fechtenbuckel			2598	3524
+67	Katzenstaffel			2575	3651
+86	Bürgerhaus	Eichenstraße 25	Gernsbach	2576	3700
+31	Rüanthai thailändische Gesundheitsmassage			2574	3704			Mo–Sa 10–20 Uhr Termine nur nach Vereinbarung
+63	Modellflugplatz			2597	3713
+40	Schwimmbad Lautenbach			2576	3716
+36				2562	3794
+67	Teufelsmühlenturm			2573	4077
+67	Aussichtsplattform Kurzhüttensteigle			2587	4432
+54	Minigolf			2726	394
+45				2729	400
+44				2651	514
+60	Baden Bowmen			2696	654		www.baden-bowmen.de
+66	Deutsch-Kanadisches Luftwaffenmuseum	Victoria Boulevard E 8	Rheinmünster	2679	848			So 13:00–17:00
+44				2735	1645
+52				2737	1649
+39	Dr. Bienzle Gesundheitszentrum			2711	1728	07221 85081	http://www.drbientzle-sinzheim.de	Mo–Fr 7:00–22:30; Sa, So, Feiertag 9:00–19:30
+41,48	Aumattstadion	Aumattstraße 36	Baden-Baden	2736	2180
+42	Dr. Ertl Halle TC Rot-Weiss	Aumattstraße 38	Baden-Baden	2732	2189		tc-rw-baden-baden.de
+38,42	TC Grün-Weiss	Aumattstraße 34	Baden-Baden	2732	2195		http://www.tennishalle-baden-baden.de
+44				2692	2262
+4	Kinderarzt Dr. Kaiser	Balzenbergstraße 73	Baden-Baden	2729	2263	07221 181101	http://www.dr-christoph-kaiser-baden-baden.de	Mo–Fr 8:30–12:00, 16:00–18:00; Di, Do 8:30–12:00
+66	Miniaturwelt	Hermannstraße 9		2718	2289	072219711532	www.miniaturwelt-baden-baden.de	Fr 13:00–18:00, Sa–So 11:00–18:00
+26	Therapiewerk Baden-Baden	Lange Straße 89a		2689	2304	07221 3956220	therapiewerk-badenbaden.de
+11,13,15,8,12,20	Medical Center Baden-Baden (Ärztehaus)	Beethovenstraße 2	Baden-Baden	2692	2319		www.medical-center-baden-baden.de
+66	Toccarion Kinder-Musik-Welt	Beim Alten Bahnhof 2	Baden-Baden	2674	2322		toccarion.de
+24	Physiotherapie Beate Schnaidt	Lange Straße 61	Baden-Baden	2661	2349
+78	Galerie Schottmüller	Lange Straße 53	Baden-Baden	2658	2356	07221 9715570	http://www.galerie-baden-baden.de
+67	Hasensprung			2684	2516
+22	pzm Physiotherapie Zentrum Mittelbaden	Lilienmattstraße 5	Baden-Baden	2658	2542
+39	Sportanlage Pädagogium			2684	2585
+45				2683	2590
+67	Kapffelsen (Naturdenkmal)			2747	2652
+67	Engelskanzel			2738	2729
+67	Teufelskanzel			2727	2738
+41	Sportplatz Staufenberg	Auweg 1		2714	2951	07224 4455	www.svstaufenberg.de/de/index.php
+52	Bocciaplatz			2669	3035
+86	Treffpunkt Staufenberg e.V.			2670	3037
+67	Aussichtspunkt Galgenbusch			2738	3243
+15,17	MediClin Reha-Zentrum Neurologie			2654	3262	0722462010	www.reha-zentrum-gernsbach.de/Home/Themen/Medizin/Neurologische-Rehabilitation/uebersicht-46927-1.aspx
+38,82	SK Gernsbach 1949			2665	3281
+49	Kletterwand			2661	3286
+22	MediClin Reha-Zentrum			2711	3312	07224 9920	http://reha-zentrum-gernsbach.de
+39	Stadionhalle	Von-Drais-Straße 1b	Gernsbach	2662	3320
+45				2660	3321
+39	Stadion			2658	3326
+73	Musikschule	Färbertorstraße 11	Gernsbach	2652	3339	07224 40460	http://www.musikschule-murgtal.de
+44				2650	3340
+23	MVZ Dr. Ursel GmbH	Weinauer Straße 37	Gernsbach	2711	3342	07224 40250	dr-norbert-ursel.de/standort-gernsbach/	Mo–Fr 8:00–12:00, Mo–Do 14:00–17:30
+80	Kinocenter Gernsbach	Bleichstraße 40	Gernsbach	2658	3365	07224 2115	www.kinocentergernsbach.de
+86	Internationaler Bund (IB)	Schwarzwaldstraße 11	Gernsbach	2679	3368			Mo–Fr 13:00–20:00, Fr 20:00–22:00
+67	Bergle			2748	3813
+52				2733	3826
+0,10	Dr. med. Torsten Zuther	Heiligenackerweg 4	Loffenau	2724	3863	07083 2440	www.doczuther.de	Mo–Mi 7:00–11:30, 14:30–17:00; Do 7:00–11:30, 17:00–20:00; Fr 8:00–12:00
+83	Obst- und Gartenbauverein Loffenau	Rheinblick 20	Loffenau	2685	3885		www.ogvloffenau.de
+38,42	TC Loffenau	Weg zum Dachsfelsen 2	Loffenau	2679	3889
+39	Turnhalle Loffenau	Neuer Schulweg 27	Loffenau	2726	3896		tsv-loffenau.de/turnen/
+56	Reit und Fahrverein Loffenau			2682	3905		www.rfv-loffenau.de
+31	Ann Thaimassage			2745	3928
+44				2738	3969
+67	Bockstein			2708	4031
+67	Schweizerkopf			2685	4577
+0	Eva Hoffmann / Klaus Müller (Allgemeinmedizin)	Neue Straße 3a	Rheinmünster	2795	584
+38,41	Fußballverein Rheinlust Söllingen 1920			2811	612
+42	Tennisclub Söllingen			2807	629		www.tc-soellingen.de
+67	Besucherterrasse			2796	890
+59	Baden-Airpark Eisarena	Victoria Boulevard B 101	Rheinmünster	2821	971
+33	Move Finest Fitness	Stolzenbergstraße 13	Baden-Baden	2842	1853	07221 60547	www.move-baden-baden.de	Mo–Fr 7:00–22:00; Sa, So 8:00–18:00
+23	OP-Zentrum Cité			2798	1945
+33,40	Oxygym Fitness & Health Club	Ortenaustraße 14	Baden-Baden	2816	1952	07221 8011010	www.oxygym.de	Mo–So 8:00–22:00
+78	Akademiebühne	Allee Cité 5	Baden-Baden	2802	1953		www.euraka.de/akademie/akademiebuehne/
+80	Cineplex Baden-Baden	Ortenaustraße 14	Baden-Baden	2817	1953		www.cineplex.de/baden-baden/	Mo–Sa ab 12:00, So ab 10:30
+77	VHS Baden-Baden	Jägerweg 10	Baden-Baden	2791	1968	07221 9965 360	www.vhs-baden-baden.de
+36				2842	1984
+45				2835	1985
+45	Streetball			2790	1995
+50	Skateboard-Anlage			2788	1995
+44				2791	1999
+44				2822	2016
+30	Prof. Dr. Heping Yuan Traditionelle Chinesische Medizin	Hubertusstraße 35	Baden-Baden	2791	2023
+4	Dr. Andrea Müller u. Dr. Jens Rüggeberg	Pariser Ring 5	Baden-Baden	2797	2059	07221 968690	www.kinderaerzte-im-netz.de/aerzte/baden-baden/dr-rueggeberg/startseite.html	Mo–Di 8:00–18:00; Mi 8:00–13:00; nach Vereinbarung; Do 8:00–18:00; Fr 8:00–15:00; nach Vereinbarung; Feiertag zu
+1	Zahnarztpraxis Martin Jacob	Pariser Ring 5	Baden-Baden	2795	2060	07221 9716110	cite-zahnaerzte.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+39	Sporthalle im Schulzentrum West	Balger Straße 15	Baden-Baden	2850	2071
+45				2811	2098
+44				2813	2099
+44				2845	2119
+3	Frauenheilkunde & Geburtshilfe Klinikum Mittelbaden	Balger Straße 50	Baden-Baden	2842	2162	07221 912552	www.klinikum-mittelbaden.de/klinik-fachbereiche/frauenheilkunde-geburtshilfe/
+21	Nierenzentrum, Dialyse Klinikum Mittelbaden	Balger Straße 50	Baden-Baden	2844	2164	07221 912502
+23	Geburtszentrum Klinikum Mittelbaden	Balger Straße 50	Baden-Baden	2842	2164	07221 912551	www.klinikum-mittelbaden.de/standort-zentren/geburtszentrum/
+22	Klinikum Balg	Balger Straße 50	Baden-Baden	2842	2165	07221 910	www.klinikum-mittelbaden.de/uebersicht-klinik/?filter_standorte_medizin_standort_taxo=klinik-balg	Immer offen
+23	MVZ Onkologie Klinikum Mittelbaden	Balger Straße 50	Baden-Baden	2847	2167	07221 914114	www.klinikum-mittelbaden.de/standort-zentren/onkologie/
+4	Kinderklinik Kinder- und Jugendmedizin Klinikum Mittelbaden	Balger Straße 50	Baden-Baden	2841	2168	07221 912601	www.klinikum-mittelbaden.de/klinik-fachbereiche/kinder-und-jugendmedizin/
+0	Allgemeinärztlicher Bereitschaftsdienst	Balger Straße 50	Baden-Baden	2844	2172		www.baden-baden.de/buergerservice/notlagen/notdienste-rufnummern/medizinische-notdienste/	Sa–So 8:00–22:00; Feiertag 8:00–22:00
+4	Kinderärztlicher Bereitschaftsdienst	Balger Straße 50	Baden-Baden	2844	2173			Mo–Do 19:00–22:00; Fr 18:00–22:00; Sa–So 8:00–22:00; Feiertag 8:00–22:00
+24	Therapiezentrum Klaus Blumstein	Rheinstraße 58	Baden-Baden	2779	2183	07221 833933	xn--contra-rckenschmerzen-gic.de	Mo–Fr 9:00–13:00, Mo, Di, Do, Fr 14:00–19:00
+0	Praxis Dr. med. Rolf Steib, Dr. med. Anja Dehmel	Fürstenbergallee 50a	Baden-Baden	2754	2196	07221 967400	www.arztpraxis-steib.de	Mo 8:00–11:30, 16:00–18:30; Di, Do 8:00–11:30, 15:00–17:30; Mi, Fr 8:00–11:30
+31	Thai Massage Orchidee	Rheinstraße 40	Baden-Baden	2762	2205	07221 3965555	www.orchideebaden.de
+29	Podo-Med Fußzentrum Galic	Rheinstraße 26	Baden-Baden	2753	2217	07221 972627
+86	Krabbelwiese Baden-Baden	Hardbergstraße 17	Baden-Baden	2772	2227	01517 2107183	www.krabbelwiese-baden-baden.de	Di 14:30–16:00 Krabbelgruppe; Mi 14:30–15:30 Krabbelgruppe; Do–Sa 10:00–11:30 Krabbelgruppe
+40	Hardbergbad	Hardbergstraße 30	Baden-Baden	2770	2267
+46				2780	2268
+44				2788	2707
+23	Klinikum Ebersteinburg	Dr.-Rumpf-Weg 7	Baden-Baden	2763	2743
+39	TV Ebersteinburg 1906			2817	2757		www.tv-ebersteinburg.de
+67	Lukas-Hütte			2809	2845
+87	Vereinsheim Selbach	Brunnenstraße 76	Gaggenau	2809	3086
+29	PodoPlus	Brunnenstraße 55	Gaggenau	2802	3120	07225 1839368		Mo–Fr 9:00–16:30
+56	Kleine Akademie			2767	3327	0157 80955236	www.kleine-akademie.de
+39	Turnverein 1896 Hörden			2805	3386
+24	NeoKinetik	Landstraße 4	Gaggenau	2820	3431
+66	Haus Kast - Flößermuseum	Landstraße 43	Gaggenau	2817	3435	07224 656302	www.murgtal.org/themen/sehenswertes/museen/museum_haus_kast_hoerden	So 14:00–17:00
+50	Skateplatz			2760	3453
+38,82	Schachfreunde Hörden 1954 e.V.			2820	3469
+67	Pfarrberg			2752	3855
+55	Baden Hills Golf und Curling Club e.V.			2861	822		www.baden-hills.de
+1	Kremer	Bannwaldstraße 2	Hügelsheim	2938	1097	07229 189266
+39	TC Hügelsheim			2876	1158
+57	Aeroclub Baden-Baden			2946	1850		http://www.aeroclub-baden-baden.de
+66	Kunstmuseum Gehrke-Remund	Güterbahnhofstraße 9	Baden-Baden	2866	1876		www.kunstmuseum-gehrke-remund.org	Di–So 11:00–17:00
+49	DAV Kletterzentrum Baden-Baden	Flugstraße 17	Baden-Baden	2898	1885		http://www.kletterzentrum-baden-baden.de	Jun–Aug: Mo–Fr 16:00–22:00; Sa, So 14:00–20:00; Sep–Mai: Mo–Fr 14:00–22:00; Sa, So 10:00–22:00
+33	EasyFitness	Flugstraße 7 7	Baden-Baden	2926	1909	07221 9921472	easyfitness.club/studio/easyfitness-baden-baden/	Mo–Fr 6:00–24:00; Sa–So, Feiertag 9:00–20:00
+24	Physiotherapeutische Praxis Sandra Perrot-Eichler und Torsten Eichler			2886	1915
+23	Schnaibel	Ooser Bahnhofstraße 14	Baden-Baden	2875	1916	07221 53331
+23	Proktologie Baden-Baden			2877	1923	07221 1636	proktologie-baden-baden.de	Mo, Do 7:30–19:00; Di 7:30–18:00; Mi 7:30–15:30; Fr 7:30–13:30
+1	Zahnarzt Pfeifer	Westendstraße 2	Baden-Baden	2875	1926	07221 62661	www.zahnarztpraxis-pfeifer.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+1	Zahnarzt Hutsch	Ooser Bahnhofstraße 22	Baden-Baden	2873	1935	07221 61105	www.dr-hutsch.de	Nach tel. Vereinbarung
+31	Sabaidee Thai Massage	Ooser Hauptstraße 5		2881	1941	07221 9431245	www.thai-massage-sabaidee.de
+24	Krankengymnastik Bettina Wannenmacher	Ooser Hauptstraße 6a		2888	1942	07221 995045
+38,82	SF Oos			2894	1944
+44				2867	2090
+44				2895	2252
+60	Schützenhaus Balg	Buchenweg 2	Baden-Baden	2882	2280	07221 65531	http://schuetzenverein-balg.jimdo.com
+56	Reitclub Baden-Baden e.V.	Buchenweg 42	Baden-Baden	2903	2345
+39	TC Blau-Weiß Gaggenau			2926	3101		tennisclub-blauweiss-gaggenau.de
+42	Tennishalle Blau Weiß	Am Waldsportplatz 2	Gaggenau	2924	3106
+60	Schützenhaus Ottenau	Am Schießstand 1	Gaggenau	2882	3208		http://www.xn--schtzenverein-ottenau-bic.de
+41	Sportvereinigung Ottenau			2934	3251		www.spvgg-ottenau.de
+1	Gemeinschaftspraxis Zahnärzte			2895	3336			Mo, Di, Do 8:00–11:00, 15:00–18:00; Mi, Fr 7:30–11:00
+80	Merkur Film Center	Beethovenstraße 80	Gaggenau	2901	3343	07225 1720	http://www.kino-ottenau.de
+39	Merkurhalle			2886	3351
+24	Praxis für Physiotherapie ANDREAS MENRATH	Furtwänglerstraße 14	Gaggenau	2894	3352	07225 3332	www.andreasmenrath.de	Nach Vereinbarung
+38,82	SK Ottenau			2905	3374
+46				2918	4244
+52				2914	4254
+40	Waldfreibad Bad Herrenalb	Schwimmbadstraße 34	Bad Herrenalb	2918	4255	07083 2480	www.stw-badherrenalb.de/de/stadtwerke/waldfreibad/	Mai–Sep: Mo, Mi, Fr, Sa, So 10:00–20:00 offen witterungsbedingt; Mai–Sep: Di, Do 7:00–8:00, 10:00–20:00 offen witterungsbedingt
+41,40	SV Bad Herrenalb 1920			2917	4268		www.svbadherrenalb.de
+45				2933	4848
+44				2933	4850
+46				2933	4852
+67	Wasserturm			2946	4902			Apr–Okt: 7:00–19:00
+40	Badestelle Erländersee			3014	918
+38	TUS Hügelsheim			2990	1038
+23	Groh	Blumenstraße 4	Hügelsheim	2989	1082	07229 189696
+31	Waas-Physiotherapie	Hammweg 9	Hügelsheim	3006	1108		waas-physiotherapie.de
+23	Schülke	Römerstraße 20	Hügelsheim	2996	1125	07229 2256
+36				3016	1337
+36				2986	1369
+36				3011	1388
+36	Fitness-Station Sandweier Nelkenstraße			3045	1934
+45				2966	1945
+85	Vereinsheim Pudelfreunde	Im Ried 2	Baden-Baden	2956	2057
+1	Schaaf	Zollernweg 1	Baden-Baden	3038	2194	07221 55644
+72	Katholische öffentliche Bücherei im Pfarrsaal	Eberbachstraße 10a	Baden-Baden	3048	2229		www.koeb-haueneberstein.de
+42	TC Eberstein			2954	2320		www.tc-eberstein.de
+46				2991	2946
+44				2989	2949
+40	Waldseebad			2983	2961		www.waldseebad-gaggenau.de	Mai–Sep: Mo–So 9:00–20:00; Okt–Apr: zu
+42	Tennisanlage Turnerbund Gaggenau			3011	3033		www.tbgaggenau.de
+24,25	ProAktiv-Praxis für private Physiotherapie, osteopathische und kinderosteopathische …	Am Weißen Stein 13	Gaggenau	2957	3053	07225 9701113	www.proaktiv-gaggenau.de	Nach Vereinbarung
+45				3004	3064
+39	Traischbachhalle	Waldstraße 38	Gaggenau	3012	3066
+50				3013	3086
+0	Dr. D. von der Hülst & L. Sandru	Bismarckstraße 53	Gaggenau	3040	3107	07225 3208	hausarzt-gaggenau.de	Mo–Fr 8:00–12:00, Mo, Mi 15:00–18:00, Di 15:00–19:00
+30,29	Heilpraktiker für Podologie	Schulstraße 9	Gaggenau	3041	3150	07225 70153
+1	Dr. Harald Metzner			3033	3166	07225 71177	http://www.zahnarztpraxis-dr-metzner.de/home.html
+52				3003	3173
+40	Murgana	Konrad-Adenauer-Straße 2	Gaggenau	3043	3181		www.stadtwerke-gaggenau.de/de/Murganabad/	Di, Fr 8:00–19:00, Mi–Do 8:00–21:30; Sa, So, Feiertag 10:00–17:30; Mo zu
+39	Murganabad			3042	3181
+38,82	SC Gaggenau			3038	3188
+77	Volkshochschule Allgemeiner Sozialer Dienst	Hauptstraße 36a	Gaggenau	3035	3192		www.vhs-landkreis-rastatt.de/programm/kurse-in-den-aussenstellen/aussenstelle/11
+72	Stadtbibliothek	Hauptstraße 73	Gaggenau	3028	3202	07225 962 520	www.stadtbibliothek-gaggenau.de	Di 14:00–19:00; Mi 9:30–17:00; Do 14:00–18:00; Fr 10:00–13:00; Sa 9:30–13:00
+1	Zahnärzte am Marktplatz			3034	3202			Mo–Fr 8:00–12:00, Mo–Do 14:30–18:00
+73	Musikschmiede Gaggenau	Hauptstraße 81	Gaggenau	3023	3205		www.musikschmiede-gaggenau.de
+24	Relax-Physiotherapie	Klehestraße 3	Gaggenau	3023	3211	07225 9882533		Mo, Do 8:00–19:00; Di, Mi, Fr 8:00–18:00
+3		Hildastraße 31b	Gaggenau	3050	3211	07225 68978310		MoDiDo 8:00–12:00 15:00–18:00; Mi im Wechsel: entweder: 8:00–12:00 oder 14:00–18:00; Fr 8:00–12:00
+6		Hildastraße 31b	Gaggenau	3050	3211	07225 68978410	www.augenarzt-fetscher.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:30–17:00
+29	Fußpflege-Praxis Eisenrauch-Bongiorno	Klehestraße 5	Gaggenau	3022	3212	07225 75112
+15,17	Praxis für Neurologie	Hauptstraße 91	Gaggenau	3014	3213	07225 7904100	www.neurobaden.de	Mo–Fr 8:00–10:00
+0	Dres. Abele / Rogge	Hauptstraße 93	Gaggenau	3011	3217	07225 1301	hausarztgaggenau.de
+26	Praxis für Ergotherapie Angelika Flammer	August-Schneider-Straße 25	Gaggenau	3019	3220	07225 4462	http://ergotherapie-gaggenau.de
+44				3046	3322
+45				3045	3531
+50	Skater-Möglichkeiten			3046	3533
+0	Dr. Rainer Hofmeister	Gernsbacher Straße 10	Bad Herrenalb	2974	4354	07083 1646		Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+31	Chada Thai Massage	Bernsteinweg 1a	Bad Herrenalb	2986	4359	07083 7411005	www.chada-thaimassage.com	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+66	Ziegelmuseum	Im Kloster 2	Bad Herrenalb	2968	4359		www.museum-bad-herrenalb.de	Apr–Dez: So 14:00–17:00, Mai–Okt: Mi 14:30–17:00
+22	SRH Gesundheitszentrum Bad Herrenalb	Falkenburgstraße 2	Bad Herrenalb	3013	4359
+0	Dr. Künzel-Schneider, Dr. Greiner			2977	4367			Mo–Fr 8:00–11:30, Mo, Di, Do 14:00–17:00
+24	Praxis für Physiotherapie Peter Dürrmeier	Im Kloster 20	Bad Herrenalb	2957	4368	07083 500357		Mo–Do 8:00–12:00, 13:30–19:00; Fr 8:00–12:00
+78	Kurhaus			2985	4373			Mo–Sa 9:00–18:30; So, Feiertag 9:30–18:30
+72	Evangelische Gemeindebibliothek	Im Kloster 39	Bad Herrenalb	2960	4378		www.bad-herrenalb-evangelisch.de/angebote/evangelische-gemeindebuecherei-bad-herrenalb/	Fr 15:30–17:30
+4	Kinderarztpraxis Bad Herrenalb	Dobler Straße 8	Bad Herrenalb	2975	4379	07083 9300017		Mo, Fr 13:00–18:00; Di–Do 8:00–13:00
+1	Zahnartpraxis im Forsthaus	Dobler Straße 8	Bad Herrenalb	2975	4380	07083 9250824		Mo, Di 8:00–15:00; Mi, Fr 8:00–12:00; Do 15:00–19:00
+33,40	fit+ Bad Herrenalb	Kurpromenade 27	Bad Herrenalb	3001	4394		badherrenalb.fitplus-club.de	6:00–22:00
+31	Nipa Thai Massage	Kurpromenade 27	Bad Herrenalb	3002	4395	07083 9324019	nipa-thai-massage.de	Di–Sa 10:00–20:00, So 10:00–14:30
+16,15	SANIMA Klinik	Alte Dobler Straße 8	Bad Herrenalb	2981	4398	07083 748 0
+23	Celenus-Klinik	Schweizerwiese 2	Bad Herrenalb	3024	4407	07083 74390	www.celenus-kliniken.de/schweizerwiese/
+40	Siebentäler Therme			3042	4418	07083 92590	www.siebentaelertherme.de	Mo–Di 9:00–19:00; Mi–Do 9:00–21:00; Fr–So 9:00–22:00
+1	Zahnärztin Janika Klamser	Ettlinger Straße 4	Bad Herrenalb	3017	4423	07083 7966		Mo, Do 8:00–13:00, 14:00–18:00; Di, Mi 8:00–14:00; Fr 8:00–12:00
+23	Celenus Klinik Bad Herrenalb	Lindenweg 21	Bad Herrenalb	3010	4423	07083 509 0	www.klinik-bad-herrenalb.de
+24	Physiotherapiepraxis M. & R. Barth	Ettlinger Straße 12	Bad Herrenalb	3026	4429	07083 7667	http://physiotherapie-barth.eu/13701.html	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–19:00
+24	Physiotherapiepraxis Wolfgang Lorberg	Ettlinger Straße 16	Bad Herrenalb	3029	4432	07083 924578		Mo–Fr 8:00–13:00; Mo–Di 15:00–18:00; Do–Fr 15:00–18:00
+0,10	Praxis Christiane Dupuis	Ettlinger Straße 18	Bad Herrenalb	3031	4433	07083 92470		Mo–Fr 7:30–11:30, Mo, Di 16:00–18:00, Do 16:00–19:00
+34,33	Pilates Philosophie	Dobeltal 28	Bad Herrenalb	3049	4511	0173 7230808	pilatesphilosophie.de
+33,40	Fitnessforum Bad Herrenalb	Dobeltal 30	Bad Herrenalb	3049	4515	07083 1888	http://www.fitnessforum-badherrenalb.de	Mo, Mi, Fr 9:00–12:00, 16:00–21:30; Di, Do 16:00–21:30; Sa 11:00–16:00; So 10:00–14:00
+64	Hirschgehege			3033	4633			Immer offen
+42	TC Dobel	Neue Herrenalber Straße 19	Dobel	2970	4907		www.tc-dobel.de
+31	Jiranan Thaimassage	Hauptstraße 6	Dobel	2971	4945	07083 9269986	www.jiranan-thaimassage.de	Di–Sa 10:00–19:00
+60	Schützenhaus Iffezheim			3067	1365		schuetzenverein-iffezheim.de
+36	Trim-Pfad Start			3064	1371
+36	Trim-Pfad Station Tower			3055	1376
+36				3097	1811
+0,10	Dres. Ullrich und Dr. Siehnert	Oberfeldstraße 26	Baden-Baden	3074	1884	07221 64223		Mo 8:00–12:00, 14:30–18:00; Di 7:00–12:00; Mi 8:00–12:00, 16:00–19:30; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00; Feiertag, Sa, So zu
+66	Ölmühle			3069	1911
+87	Heimatverein Sandweier e.V.	Römerstraße 24	Baden-Baden	3069	1913		heimatverein.sandweier.de/heimatverein/
+66	Altes Jagdhaus	Römerstraße 24	Baden-Baden	3068	1913
+66	Ökonomiegebäude	Römerstraße 20a	Baden-Baden	3070	1913
+45				3100	1913
+44				3095	1914
+66	Heimatmuseum Sandweier	Römerstraße 24	Baden-Baden	3069	1914		heimatverein.sandweier.de/heimatmuseum/
+24,25	Praxis für Krankengymnastik, Manuelle Therapie, Osteopathie Judith Lippert			3120	1918			Behandlung nach Vereinbarung
+39	Turnhalle	Iffezheimer Straße 10	Baden-Baden	3093	1921
+1	Bamberger	Nordring 2	Baden-Baden	3127	1950	07221 1515		Mo, Mi–Fr 8:00–12:00, Mo, Mi, Do 14:00–18:00, Di 8:00–13:30
+39	Rheintalhalle	Rheintalstraße 34	Baden-Baden	3066	1981
+60,38	Schützenverein - PSC Waidmannslust 1908 Sandweier e.V.	Hauenebersteiner Straße 15	Baden-Baden	3129	1994		http://svpsc.gmxhome.de
+73	Musikschule Hans und Susanne Kraft	Belchenstraße 13	Baden-Baden	3116	1994
+0	Dr. med. Franziska Schäfer	Im Kohlacker 2	Baden-Baden	3056	2170
+23	Dr. Lotte Martin und Anna Biegler	Großer Maien 14	Baden-Baden	3067	2170			Mo–Do 9:00–12:00, 15:30–18:00; Mi, Fr 8:30–12:00
+33	adam & eve	Bertha-Benz-Straße 7	Baden-Baden	3126	2171	07221 9958619		Immer offen
+44				3093	2177
+66	Heimatmuseum	Alte Dorfstraße 6	Baden-Baden	3062	2206		http://www.haueneberstein.de
+53	Hirsch	Karlsruher Straße 34	Baden-Baden	3065	2226	07221 65082	www.hirsch-haueneberstein.de	Mo–So 17:00–21:00, So 11:30–14:00
+41	FV Haueneberstein 1919			3133	2229		www.fvh1919.de
+1	Reiß	Karlsruher Straße 59	Baden-Baden	3083	2243	07221 66004		Mo–Mi 8:00–12:00, 14:00–18:00; Do 14:00–20:00; Fr 7:30–13:00
+83	Obst- und Gartenbauverein Haueneberstein e.V.			3103	2285
+60	Schützengilde Haueneberstein 1964 e.V.	Waldstraße 30	Baden-Baden	3058	2309		http://www.schuetzengilde-haueneberstein.de
+46				3111	3003
+41,40	FV Bad Rotenfels			3131	3003		www.fvbadrotenfels.de
+54	Minigolf Christoph Bräu			3115	3003			Mo–So, Feiertag 14:00–23:00
+40,37	Rotherma	Badstraße 9	Gaggenau	3100	3026	07225 97880	www.rotherma.de	Mo–Fr 9:00–22:00; So, Feiertag 9:00–20:00
+31	Tuina China Massage	Murgtalstraße 37a		3125	3061	0176 36914333	www.chinamassage-gaggenau.de	Mo–Sa 10:00–21:00
+31	THAI BAAN	Mühlstraße 73	Gaggenau	3115	3082	07225 3616909		Di–Fr 9:00–19:00; Sa 9:00–16:00
+10,0	Praxis Dr. med. Martin Obergfell	Weinbrennerstraße 1	Gaggenau	3110	3100	07225 2011	internist-obergfell.de	Mo–Fr 8:00–13:00, Di, Do 16:30–18:30
+1	Strebel	Medienplatz 2	Gaggenau	3080	3129	07225 9729494	zahnarztpraxis-stebel.de	Mo 11:00–18:00; Di, Do 8:00–14:00; Mi 12:00–20:00; Fr 8:00–12:00
+29	Podologin Martina Klee-Webster	Murgtalstraße 129	Gaggenau	3075	3163	07225 9884455
+86	JuFaZ Gaggenau	Hauptstraße 1	Gaggenau	3071	3167	07225 77481	http://kindgenau.de	Di–Fr 15:00–20:00; Mo 15:00–18:00
+1	Storch & Kollegen	Hauptstraße 11	Gaggenau	3063	3175	07225 97460	www.zahnarzt-storch.de	Nach Vereinbarung
+33	Sport Prinz		Gaggenau	3059	3181		www.sportprinz-fitness.de/clubs/gaggenau/	Mo–So 8:00–22:00; Feiertag 10:00–20:00
+4	Praxis Dr.med. Sonja Krämer			3056	3184			Mo–Fr 8:30–12:00, Mo, Di, Do 14:30–17:00
+1	Salwerk			3087	3188
+24,25	Impulse - Das Gesundheitszentrum an der Murg	Luisenstraße 41	Gaggenau	3087	3188	07225 9729044	gz-gaggenau.de	Mo–Fr 7:00–20:00
+0,30	Praxis Götz	Bahnhofstraße 3	Gaggenau	3053	3189	07225 9187060	www.praxis-goetz-tcm.de	Mo–Fr 8:00–13:00, Mo 15:00–19:00, Di 14:00–16:00, Do 16:00–18:00
+30	Heilpraktikerin Sabine Lust	Luisenstraße 41	Gaggenau	3086	3189	07225 9729044	www.myo-in-balance.de
+30,25	Praxis für Osteopathie Simone Huss	Luisenstraße 41	Gaggenau	3085	3191		www.huss-osteopathie.de
+4	Gemeinschaftspraxis Boltz und Mürdter			3070	3197	07225 983616		Mo–Do 8:30–12:00, Mo–Mi 14:00–17:00, Fr 8:30–14:00
+29	Fußpflege Huber	Florenz-Maisch-Straße 13d	Gaggenau	3118	3208	07225 9864540
+5	Hautpraxis Gaggenau	Hildastraße 31b	Gaggenau	3050	3211	07225 68978210		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+17	UroMB	Hildastraße 31b	Gaggenau	3051	3211		www.urologie-mittelbaden.de	Mo, Di, Do 8:00–18:30; Mi 8:00–13:30; Fr 8:00–12:00
+7		Hildastraße 31b	Gaggenau	3051	3211	07225 3210
+27	LOGOpädie Martina Breitfeld	Hildastraße 31b	Gaggenau	3051	3211	07225 68978340	www.gesundheitszentrum-gaggenau.de/logopaedie-martina-breitfeld/
+0		Hildastraße 31b	Gaggenau	3051	3211	07225 68978230		Mo–Fr 8:00–11:00; Mo, Di, Do 16:00–18:00
+33	Move Light Fitness	Leopoldstraße 1	Gaggenau	3057	3214	0157 52422291	www.move-gaggenau.de	Immer offen
+75	TIM	Luisenstraße 17	Gaggenau	3060	3217		http://www.tanzen-im-murgtal.de
+79	klag-Bühne	Luisenstraße 17	Gaggenau	3059	3218	07221 398011	rantastic.com/klag-buehne/
+44				3055	3323
+39	Turnhalle Sulzbach			3061	3615
+38	Vereinsheim Sulzbach	Straussgasse 8	Gaggenau	3060	3617
+40	Freibad Sulzbach			3095	3701
+40	Bernsteinbad	Dorfstraße 143	Gaggenau	3099	3707	07225 1839388	bernsteinbad.com	Mo–Fr 13:00–19:00; Sa, So 11:00–19:00; Schulferien 11:00–19:00
+46				3103	3714
+55	Golfclub Bad Herrenalb-Bernbach e.V	Bernbacher Straße 61	Bad Herrenalb	3136	4316
+42,40	TC Bad Herrenalb			3054	4428		www.tc-badherrenalb.de
+40	Bezirks-Bienenzüchterverein Bad Herrenalb e. V.			3077	4468		bad-herrenalb.lvwi.de
+39	Dobeltalhalle	Dobeltal 24	Bad Herrenalb	3055	4498
+67	Blick auf Bad Herrenalb			3122	4504
+56	Reitverein Rotensol e.V.			3132	4536		rv-rotensol.de
+67	Schöne Aussicht			3130	4632
+67	Neusatzer Pfütz	Neusatzer Pfütz 1	Bad Herrenalb	3131	4880
+38,41	FV Iffezheim			3229	1343		www.fviffezheim.de
+1	Annelore Kind	Hauptstraße 109a	Iffezheim	3243	1373	07229 61112
+33	MC Shape Iffezheim	Karlstraße 34		3197	1393	07229 6992590	mcshape.com
+42	Tennisclub Iffezheim	Karlstraße 40	Iffezheim	3192	1398
+3	Gynäkologische Gemeinschaftspraxis Dr. med. Isabel Dietrich, Frau Sandra Busch, Dr. …	Hügelsheimer Straße 4	Iffezheim	3225	1403	07229 181842		Mo, Di, Do 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00
+1	Zahnärztin Juliane Steudel	Hügelsheimer Straße 4	Iffezheim	3225	1403	07229 3434	zahnarztpraxis-steudel.de	Mo, Do 9:00–15:00; Di 11:00–17:00; Mi 13:30–19:00
+0	Allgemeinärztliche Praxis Dr. med. Alfred Schäufele	Hügelsheimer Straße 4	Iffezheim	3225	1403	07229 181730		Mo, Di, Do 8:00–11:00
+72	Iffothek	Hauptstraße 54	Iffezheim	3229	1405			Di–Do 14:00–18:00; Fr 10:00–15:00; Sa 10:00–13:00
+87	DRK Ortsverein Iffezheim	Hügelsheimer Straße 31	Iffezheim	3181	1428
+38,82	SC Iffezheim			3221	1449		www.sc-iffezheim.de
+0	Arztpraxis Drs. med. Kratzer, Jockers, Stutte	Bruchweg 28	Iffezheim	3164	1457		hausarzt-kratzer.de
+67	Blick über die Rennbahn			3224	1479
+45				3227	1530
+38	ASV Sandweier			3223	1732
+44				3181	1805
+46				3181	1808
+40	Strandbad Sandweier			3179	1822
+45				3161	1990
+63	ModellFlugGruppe Haueneberstein			3199	2193		www.mfg-h.de
+66	Schloss Favorite	Am Schloss Favorite 1	Rastatt	3224	2400		www.schloss-favorite.de	Apr–Sep: Di–Do 11:00–17:00; Fr–So 10:00–17:00, Okt: Di–So, Feiertag 11:00–16:00
+60	Schützengilde Kuppenheim 1863 e.V.			3217	2614		http://www.sgi-kuppenheim.de
+66	Unimog-Museum	An der B 462 2		3174	2951	07225 98131 0	http://www.unimog-museum.com	Mo zu, Di–So 10:00–17:00
+39	Alte Turnhalle			3167	3030
+44				3157	3102
+39	Sporthalle im Schulzentrum Dachgrub			3157	3119
+36				3196	3434
+67	Schlossköpfel			3216	3488
+31	Praxis für Massage und Energiearbeit	Rudolf-Preißler-Straße 10b	Gaggenau	3157	3488	04972 2576365
+66	Heimatmuseum	Otto-Hirth-Straße 6	Gaggenau	3187	3530
+23	Fachklinik Fischer-Haus	Mönchkopfstraße 21	Gaggenau	3208	3598		www.fischer-haus.de
+56	Walkenbachhof	Walkenbach 9	Gaggenau	3180	3642		http://www.walkenbachhof.de/start.html
+38,82,40	SF Bad Herrenalb			3202	4629
+50	Skateanlage Iffezheim			3280	1469
+56	Reit- und Rennverein St. Georg			3308	1486		reitverein-iffezheim.de
+39	Galopprennbahn Iffezheim			3279	1515		www.badengalopp.de
+52	Boule-Club-Rastatt	Badener Straße 70	Rastatt	3339	1970		www.bouleclub-rastatt.de
+52				3265	2313
+52				3266	2524
+72	KÖB		Kuppenheim	3275	2543		http://koeb-kuppenheim.de	Mi 17:00–19:00; Do 10:00–12:00; So 11:00–12:00
+23	Praxis Klimm	Ringstraße 20F	Kuppenheim	3260	2548	07222 94 59 0	http://justatest2.jimdo.com	Mo–Fr 7:30–12:30, Mo 15:00–18:00, Do 15:00–18:00
+44				3323	2550
+50				3321	2552
+38,82	SGEM Rochade Kuppenheim			3276	2553		www.rochade-kuppenheim.de
+45				3323	2554
+23	Jochen Kapinsky	Frühgartenstraße 2	Kuppenheim	3258	2562	07222 4545		Mo–Fr 8:00–12:00, Mo, Do 15:00–18:30
+66	Heimatmuseum	Murgtalstraße 8	Kuppenheim	3277	2562		www.historischer-verein.com
+38,41	Wörtel-Stadion			3317	2568		www.sv08-kuppenheim.de
+27	Logopädie Christine Berndt-Behnert	Friedrichstraße 53	Kuppenheim	3297	2643	07222 5950195	www.logopaedie-kuppenheim.de	Nach Vereinbarung
+87	Pfadfinder DPSG St. Sebastian	Wörtelstraße 44	Kuppenheim	3302	2670		pfadfinder-kuppenheim.de
+44				3295	2685
+44				3294	2698
+46				3293	2703
+38,42	TC Kuppenheim	Großaustraße 5	Kuppenheim	3314	2705		tc-kuppenheim.de
+50				3308	2713
+41	Soccer-Palace	Großaustraße 7	Kuppenheim	3315	2734
+1	Praxisklinik Dres. Behle	Leopold-Dony-Straße 21	Kuppenheim	3285	2749	07225 9881230	www.praxisklinik-behle.de	Mo–Do 8:00–13:00, 14:00–18:00, Fr 8:00–12:00
+33	McShape	August-Scherer-Straße 7	Kuppenheim	3279	2807	015153162895	www.mcshape.com/fitnessstudio/kuppenheim/	Immer offen
+39	Skiclub Bischweier Abteilung Eisstocksport			3343	2838
+41	VfR Bischweier			3346	2901		www.vfr-bischweier1919.de
+56	Winklerhof			3348	3084		www.winklerhof.de
+52				3338	3126
+63	Althof Drachenflieger Landewiese			3293	3952
+44				3262	4199
+46				3403	1305
+38,84	Angelsportverein Rastatt e.V.			3380	1906
+66	Westwall-Bunker			3422	1938		http://www.hist-ver-rastatt.de
+24	Physio Forum	Donaustraße 1	Rastatt	3386	2009	07222 934435		Mo–Fr 8:00–19:00
+44				3405	2022
+45				3404	2023
+67	Aussichtsplattform Tunnelbau			3432	2141
+44				3436	2160
+45				3406	2197
+39	SV Niederbühl			3440	2250
+1	Dr. Greiner			3354	2816
+0	Praxis Prcic-Belancic	Friedrichstraße 11	Bischweier	3363	2840	07222 48383
+67	Mahlbergturm			3357	3770			Immer offen
+22	Reha-Klinik Freiolsheim Psychosoziales Zentrum	Max-Hildebrandt-Straße 55	Gaggenau	3443	3799
+44				3359	3923
+39	SC Schielberg			3384	4461		sc-schielberg.de
+44				3428	4462
+38,41,42	Clubhaus SC Schielberg	Waldstraße 34	Marxzell	3388	4468
+38,41	Sport Club Wintersdorf 1932 e.V.	Sandbachstraße	Rastatt	3456	1278		http://www.scwintersdorf.de
+38,60	Schützengesellschaft 1726 Waidmannslust Rastatt	Ottersdorfer Straße 99	Rastatt	3532	1765
+56	Riederhof			3517	1804		riederhof-rastatt.com
+39	Sporthalle Augusta-Sibylla-Schule			3550	1947
+50	Skate-Anlage Stadtpark			3475	2013
+44				3484	2023
+86	Haus der Vereine	Badener Straße 9	Rastatt	3454	2023			Jeder Verein hat seine eigenen Öffnungszeiten/Übungsstunden
+38,82	SC Rastatt	Badener Straße 9/2	Rastatt	3453	2024		www.schachclubrastatt.de
+39	Sporthalle der August-Renner-Realschule	Lützowerstraße 8	Rastatt	3497	2089
+66	Archäologisches Landesmuseum BW, Außenstelle Rastatt	Lützowerstraße 10	Rastatt	3492	2097
+36				3537	2124
+39	Sporthalle Niederbühl			3450	2133
+50				3518	2152
+39	RTV-Sporthalle			3492	2166
+42	Rauentaler Tennis Club e.V.			3521	2432
+39	Oberwaldhalle			3524	2447
+83	Mustergarten des Obst- und Gartenbauvereins Oberweier eV			3456	2993
+30,25	Praxis Holger Wipfler Vitalistische Chiropraktik	Ortsstraße 69	Gaggenau	3469	3052	07222 40 82 98	www.vital-im-puls.de
+39	Eichelberghalle	Hauleweg 1	Gaggenau	3478	3061
+39	FV Langenalb			3454	4851		www.fv-langenalb.de
+83	Obst & Gartenbauverein Langenalb			3456	4868
+44				3456	4963
+39	Turn- und Festhalle Langenalb	Auf der Metter 3	Straubenhardt	3457	4963
+39	Schulsportanlage Ottersdorf			3580	1504
+66	Riedmuseum	Am Kirchplatz 6-8	Rastatt	3606	1541	07222 9728400	www.rastatt.de/kultur-und-freizeit/museen-bibliotheken-und-archiv/riedmuseum	März–Okt: Fr–So, Feiertag 14:00–18:00
+1	Bott	Girrlenweg 5		3628	1610	07222 26633
+41	FV Ottersdorf			3595	1627
+23	Werksarzt			3606	1831
+39	The Rock! Rastatt			3625	1858		www.mercedes-benz.de/passengercars/customer-center/fahrerlebnisse.html#a-rock-rastatt
+36				3590	1962
+1	Thomas Volz	Wilhelm-Busch-Straße 4	Rastatt	3633	1963	07222 151500		Termine nach Vereinbarung
+44				3614	1979
+66	Städtische Galerie Fruchthalle	Kaiserstraße 48	Rastatt	3596	2011			Do–Sa 12:00–17:00; So, Feiertag 11:00–17:00
+39	Sportplatz Hansjakobschule			3626	2013
+23	Engelstr. 29, Rastatt	Engelstraße 29	Rastatt	3602	2019	07222938844	www.augenpraxis-kotkowski.de	Mo–Fr 8:00–17:00
+86	Jugendtreff	Herrenstraße 28	Rastatt	3597	2028
+73	Musikschule	Herrenstraße 26	Rastatt	3596	2029		www.rastatt.de/index.php?id=137	Mo–Fr 9:00–12:00, 13:00–17:00
+72	Stadtbibliothek Rastatt	Herrenstraße 24	Rastatt	3595	2031		www.rastatt.de/mein-rastatt/bildung/stadtbibliothek	Di, Do 10:00–18:00; Mi, Fr 12:00–18:00; Sa 10:00–13:00
+79	Kellertheater	Herrenstraße 24	Rastatt	3596	2031
+39	Turnhalle Ludwig-Wilhelm-Gymnasium	Engelstraße 6	Rastatt	3605	2038
+66	Stadtmuseum	Herrenstraße 11	Rastatt	3579	2040	07222 972 8400	www.rastatt.de/index.php?id=256	Do–Sa 12:00–17:00; So 11:00–17:00
+23	Notdienstzentrale Rastatt			3616	2042			Mo–Fr 19:00–7:00; Sa–So 0:00–24:00; Feiertag 0:00–24:00
+1	Avdeeva			3554	2043	0722230606	www.praxis-avdeeva.de	Mo–Fr 9:00–13:00, Mo, Di, Do 14:00–18:00
+23	Gesundheitszentrum Rastatt	Engelstraße 41	Rastatt	3619	2047
+66	Schloss Rastatt	Lyzeumstraße 14	Rastatt	3587	2048		www.schloss-rastatt.de	Apr–Okt Di–So 10:00–17:00, Okt–März Di–So 10:00–16:00
+66	Wehrgeschichtliches Museum			3582	2048	07222 34244	www.wgm-rastatt.de	Apr–Okt: Feiertag, Di–So 10:00–17:30; Nov–März: Feiertag, Di–So 10:00–16:30
+19	Medizinisches Versorgungszentrum	Engelstraße 39d	Rastatt	3618	2049
+66	Erinnerungsstätte für die Freiheitsbewegungen in der deutschen Geschichte			3592	2052		www.bundesarchiv.de/erinnerungsstaette/	Mo–So 9:30–17:00; Fr 9:30–14:00; Sa zu
+44				3600	2053
+22	Kreiskrankenhaus Rastatt	Engelstraße 39	Rastatt	3614	2057
+32	Hebammenpraxis mit Geburtshaus	Herrenstraße 4	Rastatt	3563	2061		hebammenpraxis-geburtshaus-rastatt.de
+31	Jasmine Thai Massage	Bahnhofstraße 2	Rastatt	3577	2072			Mo–Fr 10:00–19:00; Sa 10:00–16:00
+78	BadnerHalle	Kapellenstraße 20 - 22	Rastatt	3555	2072		http://www.badnerhalle.de
+6	MVZ am Schlossplatz, Wippermann			3587	2074			Mo–Fr 8:00–12:30, Di, Mi 13:30–17:00, Do 13:30–15:00; Sa, So, Feiertag zu
+12	MVZ am Schlossplatz, Dr. Hietter			3587	2074			Mo–Fr 8:30–11:30, Mo, Di 14:00–17:00, Mi, Fr 13:00–14:00, Do 13:00–16:30; Sa, So, Feiertag zu
+33	Clever fit			3578	2074			Mo–Fr 6:00–0:30, Sa, So, Feiertag 9:00–22:00
+8	MVZ am Schlossplatz, Dr.Janoszka, HR. Speck			3587	2074			Mo–Fr 8:00–12:00, Mo 13:00–17:00, Di 14:00–18:00, Mi 12:30–15:00, Do 12:30–16:00, Fr 12:30–15:00; Sa, So, Feiertag zu
+42	Tennisclub Blau-Gold Rastatt			3629	2098		tc-blaugold-rastatt.de
+33	adam & eve	Bahnhofstraße 20		3587	2100
+38,42	TC Blau-Gold Rastatt	Langemarckstraße 2a	Rastatt	3632	2104		http://www.tc-blau-gold-rastatt.de
+75	Müller's Tanzschule	Moltkestraße 1	Rastatt	3593	2123	07222 34266	www.muellers-tanzschule.de
+39	Sporthalle Karlschule			3564	2126
+77	vhs	Am Schloßplatz 5	Rastatt	3608	2127	07222 381 3500	www.vhs-landkreis-rastatt.de	Mo–Do 7:30–17:00; Fr 7:30–13:00
+78	Reithalle	Am Schlossplatz 9	Rastatt	3614	2132
+42	Hallen-Tennis-Gemeinschaft Rastatt HTG	Jahnallee 13	Rastatt	3560	2140
+35	Taekwondo Club Rastatt	Lochfeldstraße 5	Rastatt	3593	2183	07222 949919	http://www.tkd-rastatt.de
+33	Sportprinz	Lochfeldstraße 5	Rastatt	3599	2183	07222 7809506		Mo–So, Feiertag 8:00–22:00
+19	Chirugie am Bahndamm		Rastatt	3643	2196	07222 31358	www.chirurgie-am-bahndamm.de	Mo–Fr 7:00–12:00, 15:00–18:00
+63	Modellflugplatz MFC Zaunkönig e.V.			3611	2599
+64	Tiergehege			3648	2839
+60	Schützenhaus Muggensturm	In der Schmalhardt 1	Muggensturm	3647	2907
+44				3625	3307
+44				3617	3340
+41	Sportverein Waldprechtsweier	Waldenfelsstraße 3	Malsch	3625	3383		www.svw1946.com
+56	Wiesenhof	Wiesenhof 1	Marxzell	3636	4250	07248 934090	islandpferdezentrum-wiesenhof.de
+66	Fahrzeugmuseum Marxzell	Neuenbürger Straße 1	Marxzell	3608	4488	07248 6262	http://www.fahrzeugmuseum-marxzell.de	Mo–So 14:00–17:00
+66	Dorfmuseum			3598	4599
+39	TSV Pfaffenrot 1905 e.V.			3636	4708		www.tsv-pfaffenrot.de
+60	Sportschützenverein Karlsbad e.V.			3650	4949
+55	Golfclub Altrhein Rastatt			3702	1424		http://www.gcaltrhein.de
+46				3718	1487
+52				3729	1487
+84	Fischergilde Plittersdorf e.V.	Im Teilergrund 2	Rastatt	3745	1503		fischergilde-plittersdorf.de
+24	Therapiezentrum Oberwald	Gutenbergstraße 4		3685	1888
+33	Gymnasion Fitness- und Gesundheitscenter	Dr.-Schleyer-Straße 1	Rastatt	3675	1894		www.gymnasion.de	Mo–Fr 6:00–23:00; Sa, So, Feiertag 8:00–21:00
+75	Dance Passion		Rastatt	3660	1894		www.dancepassion-rastatt.de
+38	TV Rastatt-Rheinau 1919	Altmurgweg 19	Rastatt	3711	1910		www.tv-rastatt-rheinau.de
+39	Turnvernein Rastatt-Rheinau 1919			3708	1919
+23	Dr. med. Jürgen Schönit	Rheinauer Ring 160/1	Rastatt	3736	1976	0722292345		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+1	Team Dent	Rheinauer Ring 160/4	Rastatt	3735	1979	07222 27711	team-dent.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–12:30, 13:00–16:00; Fr 8:00–13:00
+39	Sporthalle HLA			3689	2071
+52	Petanque-Freunde Rastatt			3711	2113
+39	Sporthalle Josef-Durler-Schule		Rastatt	3672	2125
+33	Fitbox	Franz-Philipp-Straße 1	Rastatt	3682	2126	0160 96846673	fitbox.de/de/ems-studios/fitbox-rastatt-roettererberg	Mo–Fr 8:00–20:00; Sa 8:00–15:00
+39	Sporthalle Hans-Thoma-Schule		Rastatt	3674	2126
+39	Sporthalle Tulla-Gymnasium			3668	2157
+42	Tennisclub Fohlenweide			3745	2190		http://intelliwebs.de/vereine/tc-fohlenweide/
+33	Get Fitness	Karlsruher Straße 27	Rastatt	3652	2190	07222 5027888	get-fitness.club/Rastatt/	Mo–Fr 6:00–1:00; Sa–So 9:00–20:00
+42	Tennis-Center-Rastatt	Ötigheimer Weg 57	Rastatt	3744	2194
+80	FORUM	Ettlinger Straße 5	Rastatt	3663	2245	0180 5 367860	http://www.forumcinemas.de	Di–Do, Sa ab 12:30; So, Mo, Fr ab 10:30
+44				3720	2747
+24	Christine Winter - Praxis für Physiotherapie	Karlsruher Straße 14	Muggensturm	3695	2783	07222 82247	physio-winter.de
+38,82	SK Röss'l Muggensturm			3723	2798		http://www.schachclub-muggensturm.de
+1	Richard Trzeciak	Friedrich-Ebert-Straße 5	Muggensturm	3716	2807	07222 820484		Mo, Do 8:00–19:00, Di 8:00–14:00, Mi, Fr 8:00–12:00
+0	Gemeinschaftspraxis Riedel & Weber & Falliano	Friedenstraße 26	Muggensturm	3747	2814	07222 95300	gemeinschaftspraxis-muggensturm.de
+0	Dr. med M. Wienströer	Sofienstraße 39	Muggensturm	3734	2823	07222 52018
+64	Tiergehege			3666	2862
+52				3675	2864
+50				3679	2865
+45				3676	2867
+39	Wolf-Eberstein-Halle	Am Freizeitgelände 5	Muggensturm	3680	2879
+42,46,40	Freibad Malsch	Hinterbach 7	Malsch	3697	3383		www.malsch.de	9:30–20:00
+38,42	Tennisclub Malsch	Hinterbach 9	Malsch	3687	3402		tennisclubmalsch-online.de
+60	Schützengesellschaft Malsch 1921			3704	3403		www.sg-malsch.de
+46				3659	3929
+39	Sportverein Völkersbach			3659	3937		sv-voelkersbach.de
+45				3663	3937
+66	Völkersbacher Heimatmuseum	Gässle 6	Malsch	3706	3963			Nach Vereinbarung
+86	Bürgerhalle Klosterhof	Schwarzwaldhochstraße 1	Malsch	3695	3987
+42	Tennisanlage TC Völkersbach			3677	3989
+45				3687	3991
+44				3687	3992
+50				3685	3993
+67	Steinmaueräcker			3713	4250
+72	Katholische Öffentliche Bücherei St. Peter und Paul	Pfarrstraße 7	Marxzell	3698	4385
+45				3786	1510
+45				3778	1974
+79	Volksschauspiele Ötigheim	Oberer Tellplatzweg 3		3832	2318		www.volksschauspiele.de
+45				3849	2321
+33	Consanus	Vogesenstraße 67	Muggensturm	3781	2862	07222 9880807	www.konsanus.de
+44				3783	2880
+46				3792	2881
+39	Sporthalle Hans-Thoma-Schule			3836	3248
+38,41	Fußballverein Malsch 1910 e.V.			3795	3249		fv-malsch.de
+38	TV Malsch 1897 e.V.	Dieter-Süss-Straße 28	Malsch	3791	3266		www.tv-malsch.de
+50				3834	3273
+36				3830	3297			Immer offen
+72	Theresienhaus	Muggensturmer Straße 6	Malsch	3802	3323
+75	Ballettstudio Müller-Weichold			3811	3344
+33	Move Light Fitness	Kreuzstraße 14	Malsch	3809	3345	0157 524 222 91	www.movemalsch.de	Mo–So 6:00–23:00
+1	Dr. Pohlmann & Dr. Reiss			3805	3350
+24	Bennos Reha-Fit	Waldprechtsstraße 1	Malsch	3803	3351	07246 305866	http://www.bennos-reha-fit.de	Mo–Do 8:00–20:00; Fr 8:00–15:00
+33	fit+ Malsch	Hauptstraße 26	Malsch	3805	3351		malsch.fitplus-club.de	Mo–So 6:00–23:00
+66	Stadtmühle			3796	3353
+23	Dr. med. Nicholas Löwer			3807	3355		drloewer.de/de
+26	Praxis für Ergotherapie Heidrun Rupp	Beethovenstraße 11	Malsch	3846	3363	07246 3097777	www.malsch-ergotherapie.de	7:00–20:00
+67	Langwiesenberg / Malschauen			3781	3659
+44				3759	4363
+45				3760	4363
+39	Windeckhalle			3762	4370
+39	Sportpark Windeck			3765	4372
+38,39	FV Germania Plittersdorf	Fährstraße 58	Rastatt	3875	1464
+60	Schützenhaus Edelweiß Plittersdorf			3894	1499
+45				3926	1947
+50				3929	1949
+38,42	Ötigheimer Tennisclub			3936	2255
+46				3871	2294
+49	Bouldertower Ötigheim			3878	2299
+45	Basketballplatz Ötigheim			3881	2300
+39	Brüchelwaldhalle			3875	2316	07222 91 97 24	fv-oetigheim.de
+79	Volksschauspiele kleine Bühne	Kirchstraße 5	Ötigheim	3919	2325
+38,82	SC Ötigheim			3917	2325		http://schachclub-oetigheim.de
+24	Physiotherapie Trixi Krannich			3923	2335	07222 6100
+1	Dr. med. dent. Yuriy Nekrashevych	Bahnhofstraße 42	Ötigheim	3912	2351	07222 28370
+39	Mehrzweckhalle Ötigheim	Schulstraße 5	Ötigheim	3895	2364	07222 9197 24	www.oetigheim.de/pb/startseite/erleben+_+freizeit/oeffentliche+einrichtungen_.html
+0,12,10	Praxisgemeinschaft Ötigheim Dr. Licht und Herr Woll	Kiefernweg 16	Ötigheim	3946	2388	07222 17002	praxis-licht.com	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00
+0	Arztpraxis Dr. Enderle und Dr. Müller-Mall	Bahnhofstraße 3a	Ötigheim	3877	2389	07222 22200	http://arztpraxis-oetigheim.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00
+0	Arztpraxis Dr. Dern			3861	3190		dr-dern.de
+56	Pferdefreunde Malsch			3937	3395		pferdefreunde-malsch.de
+30	Naturheilpraxis Caroline Kölker	Am Tankgraben 1	Malsch	3931	3470	07246 943681		Termine nach Vereinbarung
+45				3947	3711
+39	TSV Schöllbronn 1907	Mittelbergstraße 41	Ettlingen	3927	4111	07243 29143	www.tsv-schoellbronn.de
+46				3864	4167
+83	Vereinsheim Kleingartenverein			3938	4622
+86	Kleverhaus Begegnungsstätte	Spichstraße 5	Steinmauern	4012	1918
+24,31	Massagepraxis Wolfgang Lohrke	Elchesheimer Straße 1	Steinmauern	4009	1976	07222 27041
+23	Dr. Werner Rudlof	Plittersdorfer Straße 2a	Steinmauern	4003	1986	07222 29666
+1	Leberl	Plittersdorfer Straße 2a	Steinmauern	4003	1986	07222 17370
+66	Flößereimuseum	Hauptstraße 82	Steinmauern	4004	1991
+86	Bürgerhaus Alte Schule	Hauptstraße 75	Steinmauern	4006	1997
+39	Turn- und Festhalle Steinmauern			4014	1999
+85	Verein für deutsche Schäferhunde e.V. SV. IG Ötigheim			3959	2296
+36				4014	2785
+36				4021	2833
+36				4045	2865
+36				4004	2881
+36				4036	2906
+63	Modellfluggelände FSV1910 Neumalsch			4045	3251		www.fsv-karlsruhe.de/index.php/modellflug
+63	Modellflugplatz (Verein Ettlingen)			3975	3372		mfsv-ettlingen.de
+46				3965	4045
+0	Dr. med. Hubertus Sarbacher	Schwester-Baptista-Straße 27a	Ettlingen	3996	4190	07243 20385	http://www.dr-sarbacher.de	Mo–Fr 8:00–11:00, Mo, Do 16:00–18:00, Di 16:00–19:00; nach Vereinbarung
+67	Ausblick ins Albtal			4036	4470
+39	Sportverein Spielberg 1920 e. V.			4009	4626		sv-spielberg1920.de
+85	Vereinsheim Hundefreunde			4005	4645		www.hfspielberg.de
+52				3980	4705			Mo–So 8:00–22:00 offen bis Einbruch der Dunkelheit; Feiertag zu
+45				3988	4737
+46				4033	4987
+22	Rehabilitationseinrichtung für psychisch Kranke	Guttmannstraße 4	Karlsbad	4030	4991
+63	Modellfluggelände MFV Steinmauern			4120	2112		www.mfv-steinmauern.de
+86	Bietigheimer Bienenstock	Ötigheimer Weg 2	Bietigheim	4062	2480		www.bibi.djks.de
+29		Kirchstraße 34	Bietigheim	4138	2496
+1	Nold	Rosenstraße 1	Bietigheim	4105	2516	07245 7171
+10,0	Hausarztpraxis Christian Woll	Malscher Straße 30	Bietigheim	4109	2520	07245 2363		Mo 8:00–12:00, 15:00–18:00; Di 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00
+0	Hausarztpraxis S. Peters	Rastatter Straße 2	Bietigheim	4101	2527			Mo–Fr 8:00–18:00
+1	Kiefer	Industriestraße 21	Bietigheim	4078	2527	07245 2210
+73	Musikschule "Music home"	Badenstraße 21a	Bietigheim	4117	2539
+23	Hardthaus			4123	2541
+36	Fitnessparcours Birkig			4055	2553
+63	Modellflugplatz Bietigheim			4082	2748
+36				4063	2896
+38,41	Fußballverein Sulzbach	Alte Reute 1	Malsch	4083	3614
+38,41	FV Sulzbach			4083	3617		fvsulzbach.de
+39	TSV Spessart			4059	4322
+52				4056	4339
+36				4054	4366			Immer offen
+40	Pamukkale Hamam	Fabrikstraße 94	Waldbronn	4110	4537		pamukkale-hamam.de
+44				4140	4654
+1	Ganz			4120	4666	07243 61870
+39	TSV Etzenrot			4073	4672		www.tsv-etzenrot.de
+38	Vereinsheim TSV Etzenrot 1907 e.V.	Jahnstraße 32	Waldbronn	4076	4678
+45				4103	4725
+44				4103	4725
+86	Jugendzentrum Karlsbad	Am Schelmenbusch 22	Karlsbad	4134	4934		http://www.juze-karlsbad.de
+46	Beachfeld			4149	4935
+39	Becker Halle	Am Schelmenbusch 19	Karlsbad	4124	4950	07202 8499
+39	Schelmenbusch Halle	Am Schelmenbusch 18	Karlsbad	4128	4956
+39	Jahnhalle			4132	4958	07202 8499
+45	Käfig			4135	4958
+44				4130	4961
+70	Escape Reality	Kurfürstenbadstraße 1	Karlsbad	4056	4986	07202 9377686	www.escapereality.game
+24	Theapiezenturm Sproß Gmbh	Kurfürstenbadstraße 1	Karlsbad	4058	4987	07202 3904122	www.therapiezentrum-spross.de
+44				4128	4991
+38,57	Ruder-Club Rastatt 1898 e.V.			4188	1812	07245 2169	http://www.ruder-club-rastatt.de
+57	Paddelclub Illingen			4236	1844
+60	Schützenclub Elchesheim e.V.	Waldstraße 15	Elchesheim-Illingen	4248	2136
+60	Schützenverein	Stöckwiese 2	Bietigheim	4173	2460
+38	Clubhaus SV Germania			4180	2472
+50				4169	2482
+39	Handballverein Frisch Auf			4202	2493
+38	Clubhaus TUS			4175	2501
+33	Finest Fitness Label	Malscher Straße 18	Durmersheim	4233	2728
+56	Reitanlage im Herrschaftsfeld			4171	2871		www.reitanlage-herrschaftsfeld.de
+39	TC Blau-Weiss Bruchhausen e.V.			4192	3642
+39	FV Alemannia 1919 Bruchhausen			4183	3659
+44				4234	3663
+39	Franz-Kühn-Halle	Teichweg 2	Ettlingen	4202	3669
+45				4198	3682
+56	Kutschenfreunde Ettlingen e.V.	Am Baggersee 9	Ettlingen	4159	3707
+29	Steffi Albrecht	Matthias-Hess-Weg 18	Ettlingen	4247	3894	07243 597966	http://www.fusspflege-ettlingen.de	Termine und Hausbesuche nach telefonischer Vereinbarung
+50	Skateranlage Spessart	Im Stecken	Ettlingen	4150	4276
+16,28	Praxis Leonhard Zimmer - Facharzt für Psychiatrie und Psychotherapie	Gartenstraße 4		4246	4717	07243 66665		Mo 9:00–12:00; Di 15:00–18:00; Mi, Fr 8:00–11:00
+52				4196	4737
+44				4205	4739
+86	Kurhaus Waldbronn	Etzenroter Straße 3		4215	4747
+33	easyfit	Pforzheimer Straße 30		4235	4752	072439499959	www.easyfit-waldbronn.de	Mo, Mi, Fr 8:00–12:00, 16:00–20:00; Di, Do 10:00–14:00, 17:00–21:00; Sa 10:00–14:00; Feiertag zu; nach Vereinbarung
+1,2	Dr. Bettina Wilke			4228	4757	07243 63570	www.schoenstes-laecheln.net	Di, Mi, Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00
+39	Weckenmann			4213	4834
+64	Kleintierzuchtverein Reichenbach			4173	4879
+57	Segel-Kameradschaft Pfortzheim			4305	1801		skp-info.de
+23	Dr.-med. Maria Madalina Cinca			4345	2085	07245 6218	praxis-cinca.de	So, Mi 8:00–11:00, 15:30–15:30; Mo 8:00–11:00, 16:00–18:30; Di, Do 8:00–12:00
+0	Dr. med Schmidt	Kirchstraße 15	Elchesheim-Illingen	4345	2086	07245 6218
+24	Reiner Fritz	Hauptstraße 23	Elchesheim-Illingen	4289	2119	07245 109988
+86	Bürgerhaus alte Kirche Elchesheim	Pfarrstraße 4	Elchesheim-Illingen	4292	2125
+41	Fußballverein 1929 Rot-Weiß Elchesheim	Waldstraße 11	Elchesheim-Illingen	4252	2131
+0	Dr. med. Markant/Dr. med Hoh	Raiffeisenstraße 9	Elchesheim-Illingen	4284	2144	072451465
+46				4275	2577
+1	Dr. med. dent. Ganz			4350	2589
+33	Fit in 12 Minuten	Hauptstraße 30		4273	2662
+66	Hardtmuseum			4313	2667		www.ak-heimatpflege-durmersheim.de	Feb–Dez: 1. So im Monat 14:00–17:00
+23	Dr. Schäfer-Wegert und Dr. Pawlak	Hauptstraße 93		4329	2691	07245809500	www.hausarzt-durmersheim.de
+1	Praxis Pasemann			4308	2695	07245 2245
+23	Ärztehaus	Poststraße 1	Durmersheim	4308	2696
+31	Wanchaidee			4342	2703
+24	Roland Neukum	Poststraße 11	Durmersheim	4299	2715	07245 938269
+38,82	SC Durmersheim			4338	2727
+87	Kleintierzuchtverein Bruchhausen	Herbststraße 24a	Ettlingen	4285	3613
+44				4269	3616
+52				4269	3617
+85	Verein für Deutsche Schäferhunde (OG Bruchhausen)	Herbststraße 24	Ettlingen	4280	3618	07243 766445	www.og-bruchhausen.de
+50				4274	3727
+39	FV Ettlingenweier			4275	3805
+1	Zahnarztpraxis Ettlingenweier	Ettlinger Straße 33	Ettlingen	4261	3887	07243 90077	zahnarztpraxis-ettlingenweier.de	Termine nach Vereinbarung
+0	Dr. med. Oliver Marx	Ettlinger Straße 31	Ettlingen	4265	3888			Mo, Do 7:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; und nach Vereinbarung
+39	Schulsporthalle			4295	3915
+45				4329	4190
+49	Kletterpark Abenteuerturm	Schöllbronner Straße 78	Ettlingen	4337	4192
+60	Schützenverein Ettlingen e.V.			4306	4208		www.sv-ettlingen.de
+87	Pfadfinderbund Nordbaden Stamm Vaganten			4332	4219
+44				4303	4466
+45				4302	4468
+23	Doris Wanka	Waldstraße 64		4319	4535	07243 9477199	www.doris-wanka.de
+29	Podologie-Praxis Lisa Dennig			4314	4609	07243 94 69 162	podologie-praxis-dennig.jimdofree.com
+1	Zahnarztpraxis Jan Ploke			4331	4610	07243 572323	www.drploke.de
+36				4276	4628
+38,41	FC Busenbach 1920 e.V.			4310	4683
+7	Dr. med. Robert Schrotzke			4294	4686	07243 606464		Mo, Do 9:00–12:00, 15:00–18:00; Di, Mi, Fr 9:00–14:00; nach Vereinbarung; Feiertag zu
+45				4258	4695
+36	Outdoor-Fitnesspark			4251	4696
+44				4257	4700
+22	SRH Gesundheitszentrum Waldbronn			4259	4701
+40,37	Albtherme	Bergstraße 30	Waldbronn	4276	4704	07243 652661		Mo–Sa 10:00–22:00; So, Feiertag 9:00–20:00
+0	Allgemeinmedizin Waldbronn	Marktplatz 1	Waldbronn	4298	4705	07243 615676		Mo, Di, Do, Fr 8:00–12:30
+1	Praxis Dr. Ellen Roth			4310	4705		www.xn--zahnrztinnen-im-beckener-tbc.de	Mo 8:30–11:30, Di 8:30–11:30, 15:00–18:00, Do 8:30–11:30, 15:00–18:00, Fr 8:30–11:30, 14:00–16:00
+33	fit+ Waldbronn			4299	4706			Mo–So, Feiertag 6:00–23:00
+23	Dr. Michaela Otto	Marktplatz 6	Waldbronn	4295	4706	07243 68099	www.dr-michaela-otto.de	Mo–Fr 8:30–12:30, Mo, Di 15:00–18:00, Do 17:00–20:00
+48	Therapie Zentrum Waldbronn	Marktplatz 5	Waldbronn	4294	4707	07243 63 80 7
+72	Bücherzimmer der Albtherme			4276	4710			Mo–So 10:00–18:00
+23	MVZ Waldbronn	Marktplatz 9	Waldbronn	4292	4725			Mo, Fr 10:00–12:00
+23	Dr. Haug	Marktplatz 3	Waldbronn	4298	4726	07243 6 69 31		Mo–Fr 9:00–11:30, Mo, Di 15:00–17:30, Do 15:00–19:00
+1	Zahnärtze am Rathausmarkt	Marktplatz 8	Waldbronn	4297	4726	07243 67200	zahnaerzte-waldbronn.de	Montag - Freitag nach Vereinbarung
+52				4291	4730
+6	Augenzentrum Ettlingen	Talstraße 9A	Waldbronn	4296	4741	07243 63838	http://www.augen-ettlingen.de/index.php/praxisstandorte/waldbronn	Mo–Fr 8:00–12:30
+42	Tennisanlage Talstrasse			4306	4757
+46				4319	4766
+86	Kulturtreff Waldbronn	Stuttgarter Straße 25a	Waldbronn	4252	4767			Kursangebote zu verschiedenen Zeiten
+72	Lesetreff Waldbronn	Stuttgarter Straße 25	Waldbronn	4250	4769	07243 9398215	lesetreff-waldbronn.de	Di, Fr 15:30–17:30; Sa 10:00–12:30
+59	Eistreff Waldbronn	Ermlis-Allee 1	Waldbronn	4325	4773	07243 766622	www.eistreff-waldbronn.de
+45	Bolzplatz			4314	4775
+40	Freibad Waldbronn			4322	4778
+23	Dr. med. Burkart			4352	2590
+39	Gymnasiumsporthalle	Weißenburger Straße 46	Durmersheim	4365	2684
+41,48	Federbachstadion			4377	2686
+39	FC Phönix 06 Durmersheim			4444	2729
+40	Quelle 1			4443	2737
+40	Quelle 2			4442	2739
+40	Freibad Durmersheim			4443	2744		www.durmersheim.de/web/leben_freibad.html
+44				4445	2746
+46				4447	2751
+23	Praxis Popowitsch			4398	2786			Mo–Fr 9:00–11:30; Mo, Do, Fr 16:00–18:00
+39	Hardtsporthalle	Triftstraße 11	Durmersheim	4382	2802
+62	Lasertag Factory Ettlingen	Einsteinstraße 55	Ettlingen	4426	3692	07243 9398511	www.lasertag-ettlingen.com	Mi 15:00–22:00; Do 15:00–20:00; Fr 14:00–23:00; Sa 12:00–23:00; So 12:00–20:00; Mo, Di zu
+54	Funnygolf	Einsteinstraße 55	Ettlingen	4427	3694	07243 9398510	funnygolf-ettlingen.de	Mi–Do 15:00–22:00; Fr 14:00–22:00; Sa 12:00–24:00; So 12:00–20:00
+42	Ski-Club Ettlingen - Tennis & Squash			4375	3883
+45				4371	3883
+33	Fitnessstudio			4374	3886
+44				4373	3887
+38	Ski-Club Ettlingen	Im Sportpark 11	Ettlingen	4376	3888	07243 17377	ski-club-ettlingen.de	Di 14:00–16:00; Do 16:00–18:00; Sa 11:00–13:00
+46				4374	3913
+39	Sportpark Ettlingen			4383	3914
+75	Urban Dance School	Dieselstraße 54	Ettlingen	4443	3929		www.udse.net
+24	physio team göhring	Zehntwiesenstraße 33	Ettlingen	4443	3952	07243 3424479	www.physiogoehring.de	Mo, Di, Do 7:30–18:30; Mi 8:30–12:30; Fr, Sa, So zu
+39	Kreissporthalle	Karl-Friedrich-Straße 29	Ettlingen	4416	3961
+75	Ballettschule Pahlmann	Karl-Friedrich-Straße 14	Ettlingen	4435	3974	07243 715401	www.ballettschuleettlingen.de
+10	Dr. med. Ludwig Lumpp	Karl-Friedrich-Straße 14	Ettlingen	4435	3976			Mo–Fr 7:30–11:00, Mo, Di, Do, Fr 15:00–17:00
+3	Frauenarztpraxis Soder	Zehntwiesenstraße 5	Ettlingen	4427	3998	07243 13633
+23	Dr. Plathow			4417	4002
+23	Dr. Klotz			4417	4002
+23	Dr. Harloff			4417	4003
+4	Dr. Kroth, Dr. Bosch	Schleinkoferstraße 2a	Ettlingen	4417	4003	07243 4011	www.kinderaerzte-im-netz.de/aerzte/ettlingen/kroth-bosch/startseite.html
+1	Dr. Kühn			4417	4003
+36				4360	4003
+23	Dr. Benedict			4417	4003
+23	Dr. Keller, Dr. Mairhöfer			4417	4004	07243 57890
+69	Meerida			4410	4006
+6	Dr. Kirstin Schubert			4410	4008	07243 3504020	www.schubert-ettlingen.de
+45				4361	4008
+79	Kleine Bühne	Goethestraße 10	Ettlingen	4415	4011		www.kleinebuehneettlingen.de
+39	Sporthalle Eichendorff-Gymnasium			4413	4013
+46				4354	4026
+66	Museum Ettlingen	Schlossplatz 3	Ettlingen	4403	4055	07243 101 273	www.ettlingen.de/erleben/kultur/museum	Mai–Aug: Mi–So 13:00–18:00; Sep–Apr: Mi–So 11:00–18:00
+0	Hausarzt Ettlingen	Scheffelstraße 19a	Ettlingen	4444	4056
+34,33	Mind in Motion	Erwin-Vetter-Platz 7	Ettlingen	4414	4061			Nach Vereinbarung
+17	Urologische Praxis Dr. med. Gerhard Rimmelspacher	Marktstraße 8	Ettlingen	4410	4071	07243 78035	http://www.urologe-ettlingen.de
+72	Stadtbibliothek	Obere Zwingergasse 12	Ettlingen	4394	4075			Di, Do, Fr 12:00–18:00; Mi 10:00–18:00; Sa 10:00–13:00
+1	Mund Meister			4403	4079
+66	Museum am Lauerturm	Lauergasse 23	Ettlingen	4433	4080			Mai–Sep So 14:00–17:00
+4	Dr. med. M. Schönauer	Thiebauthstraße 14	Ettlingen	4392	4081	07243 374255
+86	BeLa der Begegnungsladen			4408	4081
+6	Augenzentrum am Stadtbahnhof Ettlingen	Thiebauthstraße 8	Ettlingen	4391	4085	07243 93889 0	http://www.augen-ettlingen.de	Mo–Fr 8:00–12:30; Di, Do 14:00–16:00
+8	Dr. med. Robert P. Melcher	Thiebauthstraße 8	Ettlingen	4391	4085	07243 79966	www.praxis-melcher.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:30–18:00
+17	Ettlingen Urologie	Thiebauthstraße 8	Ettlingen	4391	4086	07243 16622	ettlingen-urologie.de	Mo, Di, Do 8:30–12:00, 14:00–17:00; Mi, Fr 8:30–13:00
+10	Prof. Dr. med. Rafael Adam	Thiebauthstraße 6-8	Ettlingen	4391	4086	07243 374162	praxis-adam.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:30–17:00
+0	Medizinisches Versorgungszentrum	Am Stadtbahnhof 8	Ettlingen	4383	4092	07243 5232441	mvz-ettlingen.de	Mo, Di, Do 18:00–21:00; Mi, Fr 16:30–21:00; Sa 10:00–14:00, 15:00–18:00; Feiertag zu
+5	Dr. Andreas Kist			4396	4093	07243 78070	hautarzt-kist.de
+5	DermaSana Hautärztliche Gemeinschaftspraxis			4387	4104
+23	Dr. med. A. Lindemann	Wilhelmstraße 1	Ettlingen	4390	4106	07243 374650	onkologie-ettlingen.de/Home.html
+1,2	Käding	Wilhelmstraße 7	Ettlingen	4384	4107	07243 9396888	m.praxisklinik-kaeding.de	Mo 8:30–18:00; Di–Fr 8:00–18:00; Feiertag zu
+24	BALANCE Physiotherapie Ettlingen	Wilhelmstraße 1	Ettlingen	4391	4107	07243 332134	www.balance-physiotherapie.de
+16	Dr med B Kopp			4390	4107
+20	Radiologie Ettlingen			4390	4107
+8	Am Stadtgarten			4390	4108
+24	Physiotherapie Sidowski			4393	4108			Nach Vereinbarung
+37,40	Albgaubad	Luisenstraße 14	Ettlingen	4378	4162		www.baeder-ettlingen.de/albgaubad/sauna/die-sauna
+46				4361	4191
+42	Tennis-Club Ettlingen e.V.			4357	4204		tennisclub-ettlingen.chayns.site
+67	Bismarckturm Ettlingen			4428	4214			Apr–Sep: 3. So im Monat 11:00–17:00; Der Schlüssel kann gegen Kaution beim Museum Ettlingen ausgeliehen werden
+56	Pferdehof Vogel	Im oberen Wingertfeld 3	Waldbronn	4375	4701		www.pferdehof-vogel.de
+39	TSV Palmbach 1905 e.V.			4449	4784		www.tsv-palmbach.de
+39	Sporthalle TSV Palmbach	Waldbronner Straße 12	Karlsruhe	4444	4790
+44				4424	4841
+44				4422	4863
+38	SV Au am Rhein	Oberwaldstraße 6	Au am Rhein	4497	2280
+44				4510	2335
+23	Dr. Schäfer-Wegert und Dr. Pawlak	Hauptstraße 3		4513	2390	07245809500	www.hausarzt-durmersheim.de
+44				4546	2444
+33	Vitalis-Sportclub			4461	2493
+38,56	Reit- und Fahrverein Durmersheim e.V.			4451	2658
+41	SV Mörsch			4547	2839		sv-moersch.de
+66	Besucher-Informationszentrum			4502	3335
+87	Brieftaubenverein Heimatliebe 01795 e.V.			4517	3765	07243 79889
+45				4515	3769
+83	Kleingartenverein Ettlingen e.V. Geschäftsstelle	Hohewiesenstraße 50a	Ettlingen	4540	3792	07243 31389	kv-ettlingen.de
+44				4518	3797
+52				4517	3803
+44				4492	3829
+33	Ortner Sport	Lindenweg 1	Ettlingen	4479	3832	07243 1851476	www.ortnersport.de
+0	Dr. med. Benno Greiner	Lindenweg 4a	Ettlingen	4498	3848
+50,51				4482	3861	07243 101361
+45				4506	3877
+87	Ulmer Eisenbahnfreunde e.V. (UEF) - Dampfnostalgie Karlsruhe	Bahnhofstraße 12	Ettlingen	4455	3880	072 43 7 15 96 86	danoka.de
+33	Fitness First	Zehntwiesenstraße 47	Ettlingen	4457	3899		www.fitnessfirst.de/clubs/ettlingen	Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+73	Musikstudio 89			4463	3907	07243 13952	www.musikstudio89.de
+31	Gesund & Aktiv Massage	Zehntwiesenstraße 66	Ettlingen	4459	3915	0157 86604780	gesund-und-aktiv-massage.de	Di–Sa 10:00–18:00; Termine nach Vereinbarung
+31	Thai Massage			4468	3935
+33	Personal Trainer Samuel Orlet	Rheinstraße 107	Ettlingen	4461	3957	0176 23667570	www.sotrainiertman.de	Mo–So 7:00–21:00
+24	simone beese			4459	3960			Mo–Fr 9:00–18:00
+44				4481	3965
+1	David Pauly			4457	3968			Mo–Fr 8:00–12:00, Mo 14:30–18:00, Di, Do 14:30–19:00
+50				4465	3978
+23	Dr. med. Claudia Wieland			4499	3998
+44				4515	4015
+1	SmilingSolutions	Epernayer Straße 32	Ettlingen	4490	4024	07243 7655464	www.smilingsolutions.de
+52				4501	4032
+86	ABW Treffpunkt	Berliner Platz 2-4	Ettlingen	4492	4033	07243 7289350	www.hwk.com
+86	Bürgertreff Neuwiesenreben	Berliner Platz 2	Ettlingen	4495	4033
+24	Michael Auer			4491	4033		www.therapieundtraining.eu
+45				4498	4039
+16,28	Sabrina Milkoviĉ, Praxis für Kinder- und Jugendpsychiatrie und Psychotherapie			4469	4080
+24	Tobias Hüttenberger, Praxis für Krankengymnastik			4469	4080
+4	Dr. med Andreas Zedelius, Dr. med. Manuela Damm, Fachärzte für Kinder- und Jugendmedizin	Am Dickhäuterplatz 1	Ettlingen	4469	4080	072434748	www.kinderarztpraxis-ettlingen.de
+19	Dr. Marlies Willborn, Ärztin für Plastische Chirugie, Handchirugie und Kosmetische …			4468	4080
+10,0	Dr. Stephen Hanfmann, Dr. Renate Weis, Dr. Manuel F. Keßler, Hausarztpraxis Ettlingen …			4468	4081
+23	Gesundheitszentrum	Am Dickhäuterplatz 1	Ettlingen	4468	4081
+10	Dr. med. Gonca T.-Raach, Fachärzting für Innere Medizin			4468	4081
+0	Adelheid Steffens, Fachärztin für Allgemeinmedizin			4468	4081
+3	Dr. Reinhold Schenkl, Dr. Annette Dier, Fachärzte für Geburtshilfe und Frauenheilkunde			4467	4081
+26	Monika Kunz, Praxis für Ergotherapie			4467	4081
+8	Dr. med. Jan Marc Lemke, Facharzt für Orthopädie und Unfallchirugie	Am Dickhäuterplatz 1	Ettlingen	4467	4081
+32	Frauke Jünger			4467	4081
+80	Kulisse	Am Dickhäuterplatz 16	Ettlingen	4461	4104			Mo–So 14:30–23:00
+44				4450	4110
+69	Guguli	Durlacher Straße 27		4458	4110			Mo–Di, Do–Fr 9:30–12:00, 13:00–17:30; Sa–So 9:30–17:30
+36				4545	4474
+24	Die Physiopraxis Chistin Hemberg			4522	4711	0721 46721427	die-physiopraxis.info
+52				4508	4726
+44				4469	4760
+10,0	Dr. Ascherl, Fröhlich	Im Kloth 38	Karlsruhe	4465	4765	0721 450045		Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00 Nach Vereinbarung; Feiertag zu
+44	ASC Grünwettersbach - ASC Arena Tischtenniszentrum	Thüringer Straße 11	Karlsruhe	4530	4780		http://www.asv-gruenwettersbach.com
+52				4452	4781
+45				4533	4782
+45				4453	4782
+31	Wellness Brecht			4495	4784	07214765375		Nach Vereinbarung
+46				4543	4808
+50	Skate- und BMX-Platz Grünwettersbach			4520	4816
+87	Pfadfinderstamm Kondor			4474	4827		stamm-kondor.de
+66	Badisches Schulmuseum Karlsruhe			4471	4827		http://www.badisches-schulmuseum.de	1. So im Monat 13:00–17:00
+68	Tomateninseln			4583	2014
+45				4555	2351
+50	Skatepark			4554	2353
+39	Reit- und Fahrverein Rheinstetten			4569	2722
+85	Verein für deutsche Schäferhunde O.G. Mörsch			4580	2732
+39	Schäferhunde Sportverein			4573	2733
+60	Schützenhaus			4581	2738
+60	Schützenclub Mörsch			4576	2743
+39	MSC Taifun Mörsch			4580	2753
+39	Bogenfreunde Rheinstetten			4594	2763
+30	Luisa M. Bohlayer			4590	2813	07242 5869	www.2-im-einklang.de
+24	Frank Purreiter			4590	2820			Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+1	Dr. Wolfgang Koch			4590	2822	07242 6088	www.zahnarzt-dr-wolfgang-koch.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+33	Sporttherapeutisches Trainingszentrum	Boschstraße 2	Rheinstetten	4613	2824	07242 1487	http://stzrheinstetten.de
+61	crazY			4640	2825
+28	Theresia Melzer			4592	2827			Nach Vereinbarung
+31	Swasdee			4591	2829
+75	Ballettstudio Véronique	Daimler-Benz-Straße 2	Rheinstetten	4638	2835	07242 6783	ballett-veronique.de
+54	Minigolffreunde Rheinstetten 02	Am Wasen	Rheinstetten	4636	2849	0721 9512316	www.mgwr02.de	Mo zu, Feiertag offen; Di–Fr 16:00–21:30; Sa 14:00–21:30; So, Feiertag 13:00–21:30
+74	Harmonikaspielring Mörsch	Am Werren 2	Rheinstetten	4593	2857
+24	Andreas Hildebrand	Römerstraße 18	Rheinstetten	4617	2910	07242 933318	www.therapieteamhildebrand.de	Mo–Fr 7:00–21:00
+7	Dr. med. Jürgen Neuburger, HNO	Fränznickstraße 16	Rheinstetten	4606	2919		hno-rheinstetten.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00
+30	Schönthaler Naturheilpraxis			4619	3002
+33	Fitness Forum	Industriestraße 17c	Rheinstetten	4607	3018	07242 2045	www.fitness-forum.org	Mo, Mi 9:00–12:30, 15:00–22:00; Di, Do 8:00–22:00; Fr 9:00–22:00; Sa 10:00–17:00; So 10:00–16:00
+6	Augenzentrum Eckert	Gewerbering 47	Rheinstetten	4618	3062	07242 1820	augenzentrum-eckert.de/standorte/rheinstetten/	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:00
+84	Sportfischerverein Rheinstetten-Forchheim			4606	3257		www.sportfischerverein-rheinstetten.de
+73	Max Siegmund Schlagzeugunterricht			4625	3344
+24,0	Physiotherapiepraxis Nina Koller	Häfenweg 22	Rheinstetten	4637	3372	0721 20483041	http://koller-physio.de
+35	Wingtsun-Schule			4629	3400
+38	Clubhaus KSC Dart	Akazienweg 8	Rheinstetten	4641	3402		ev.ksc.de/abteilungen/dart/allgemeines
+78	kreativstreifen			4633	3417
+39	Minidrom			4567	3876
+44				4637	3999
+39	AMC Ettlingen e.V.			4579	4032
+44				4642	4059
+10,0	Internistische Hausarztpraxis Johannes Herrmann	Nikolaus-Lenau-Straße 14	Karlsruhe	4648	4083	0721 883227		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Und nach telefonischer Vereinbarung
+24	Physio Volk	Nikolaus-Lenau-Straße 20	Karlsruhe	4648	4087	0721 883664	xn--physiotherapie-rppurr-oic.de	Mo–Do 7:30–20:00; Fr zu
+1	Zahnarztpraxis Winter	Nikolaus-Lenau-Straße 22	Karlsruhe	4648	4089	0721 885885	www.karlsruhe-zahnarztpraxis.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00; Sprechstunden nach Vereinbarung
+1	Praxisklinik Bucur			4648	4091	0721 9579280	www.praxisklinik-bucur.de	Mo–Fr 8:00–13:00; Weitere Termine nach individueller Vereinbarung möglich
+24,25	Osteopathie & Physiotherapie Brandt	Reinhold-Schneider-Straße 73	Karlsruhe	4647	4091	0721 66775645	www.therapie-brandt.de
+24	bello physio	Reinhold-Schneider-Straße 73	Karlsruhe	4647	4096		bellophysio.de
+36				4572	4478
+23	Dr. med. Iris Joos-Fritz			4550	4689
+0	Hausarztpraxis Grünwettersbach, Dr. Simone Füchsel	Busenbacher Straße 11	Karlsruhe	4551	4691	0721 45980	www.hausarztpraxis-gruenwettersbach.de
+39	ASC Grünwettersbach - Sportplatz Heidenheimer Straße			4588	4743		asc-gw.de
+38	ASV Grünwettersbach			4589	4751
+0,10	Dr. Christine Voucko-Glockner	Lindenstraße 19	Karlsruhe	4642	4780	0721 472216	hausarzt-bergdoerfer.de	Mo–Fr 8:00–11:00; Di, Do 15:30–18:30
+46				4562	4801
+39	ASC Grünwettersbach - Sportpark Tannweg			4555	4802		asc-gw.de
+36				4571	4820
+55	Golfpark Karlsruhe Gut Batzenhof			4578	4858	0721 90999780	www.golf-absolute.de/karlsruhe/
+56	Reitstall Batzenhof			4597	4946		http://gut-batzenhof.de
+63	Modellflugplatz			4738	2392
+39	SC Neuburgweier			4711	2599		www.scneuburgweier.de
+1	Pawel Kublik	Rheinstraße 33		4718	2646	07242 2327
+44				4705	2649
+42	TC Neuburgweier	Wörthwiesen 101	Rheinstetten	4660	2658	0172 7607790	www.tc-neuburgweier.de
+44				4689	2675
+66	Museum für Siedlungsgeschichte im PAMINA-Raum			4702	2680		www.rheinstetten.de/museum	1. und 3. So im Monat 14:00–17:00
+23	Gemeinschaftspraxis Dr Winter & Dr Deck			4700	2684
+44				4657	2911
+39	Keltenhalle	Am Tummelplatz 6	Rheinstetten	4660	2921
+86	Jugendzentrum			4664	2923
+45				4665	2924
+50				4664	2927
+46				4670	2937
+42	Treffpunkt Tennishütte TV Mörsch	Am Sportpark 4	Rheinstetten	4677	2964
+53	Restaurant TV Mörsch	Am Sportpark 4	Rheinstetten	4678	2964	07242 5457	www.tv-moersch.de/restaurant/	Di–So 11:00–14:30, 17:00–24:00
+87	Naturfreundehaus Rheinebene	Unterer Legel 1b	Rheinstetten	4651	2967	07242 6222
+39	TV Mörsch			4677	2975
+0	Manjora, Allgemein Arzt	Maxauer Straße 2	Rheinstetten	4659	3015			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Di 15:00–17:00, Do 16:00–19:00
+0,10	Maniura / Dr. med. Jasmin Claire Weisenburger			4658	3015	07242 3230	www.arztpraxis-weisenburger.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+3	Dr. Siegfried Schönian			4659	3027	07242 888	www.dr-schoenian.de	Mo, Di, Do 8:00–11:00, 15:00–18:00; Mi, Fr 8:00–11:00
+42	Tennis-Club Forchheim			4739	3034
+52	Bouleplatz Navarrenx			4683	3049
+72	Stadtbibliothek Rheinstetten			4674	3060	07242 9514170		Mo 14:30–19:00; Mi 14:30–18:00; Fr 14:30–18:00; Sa 9:30–12:00; Feiertag zu
+23	Ilona Brecht			4703	3061	0721 51151		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+31	Kessarin Thaimassage			4725	3089	0174 8510275	http://kessarin-thaimassage.de
+1	Larissa Barg			4733	3103	0721 519929
+68	FKK-Strand			4670	3206
+57	Surfverein Rheinstetten			4652	3293		surfverein-rheinstetten.de
+46				4670	3298
+63	Luftsportgemeinschaft Rheinstetten	Kutschenweg 40	Rheinstetten	4729	3393	0721 519024	http://lsg-rheinstetten.de
+55	Golfclub Hofgut Scheibenhardt			4720	3664		www.hofgut-scheibenhardt.de
+39	SG Rüppurr	Brunnenstückweg 2	Karlsruhe	4690	3897	0721 881715	www.sg-rueppurr.de
+52				4694	3898
+44				4694	3900
+10	Dr. med. Johannes Printz	Hinterm Dorf 33	Karlsruhe	4651	3968	0721 881333	praxis-printz.de	Mo–Fr 8:00–12:30, Mo 16:30–18:30, Do 16:30–18:00; Feiertag zu
+34	Yogaraum Rüppurr	Hinterm Dorf 21	Karlsruhe	4655	3985		www.kundalini-karlsruhe.de
+0	Hausarztpraxis Rüppurr, Dr. Lüdke, von der Groeben	Lange Straße 2		4727	4026	0721 27667250	hausarztpraxis-rueppurr.de	Mo 8:00–13:00, 14:00–17:00; Di, Do 8:00–13:00, 14:00–16:00; Mi, Fr 8:00–13:00
+1	Dr. med. dent. Thomas Mayer			4695	4028	0721 890807
+73	toniKa	Lange Straße 6	Karlsruhe	4722	4029	0176 70912844	toni-ka.de
+78	Facettenreich			4710	4037	0171 6505828	facettenreich-ka.jimdofree.com
+23	Gesundheitspraxis-Karlsruhe			4712	4038	0721 46716308	gesundheitspraxis-karlsruhe.de
+1	Dr. Verena Lehmann-Bürk			4695	4039	0721 887730	zahnarzt-rueppurr.de	Feiertag zu; Mo 7:00–16:00; Di 9:00–18:00; Mi 7:00–14:00; Do 10:00–19:00; Fr 8:00–13:00
+6	Dr. med. Anke Golenhofen-Galke, Rene Goubeaud			4701	4039	0721 883300	http://www.xn--augenrzte-ka-kcb.de	Mo–Di, Do 8:30–12:00, 15:00–18:00 nur nach Vereinbarung; Mi, Fr 8:30–12:00 nur nach Vereinbarung; Feiertag zu
+3	Dr.med. Laura Staffa und Dr.med. Sophia Sarin	Diakonissenstraße 1	Karlsruhe	4725	4052	0721 885678		Sprechstunden nach Vereinbarung
+4	Kinderärzte an der Alb	Hedwigstraße 2		4744	4055	0721 883477	www.kinderaerzte-alb.de	Mo–Di, Do 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Fr 8:00–15:00
+45				4652	4057
+3	4women Frauenheilkunde			4709	4061		4women-frauenheilkunde.de
+0	B. Kochendoerfer			4728	4067			Mo–Fr 8:00–11:30; Mo, Do 15:00–18:00
+22	Augenklinik OP-Zentrum			4711	4088
+22	ViDia Christliche Kliniken Standort Diakonissenstraße	Diakonissenstraße 28	Karlsruhe	4711	4106		www.vidia-kliniken.de
+44				4731	4109
+7	MVZ HNO	Diakonissenstraße 28	Karlsruhe	4718	4112	0721 8893550	www.vidia-kliniken.de/mvz-hno	Mo–Mi 9:00–12:00, 13:30–16:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–11:00; Sa, So, Feiertag zu
+15,17	Neurologie am Diakonissenkrankenhaus	Graf-Eberstein-Straße 2e	Karlsruhe	4714	4112	0721 96194940	http://www.neurologie-am-diak.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–17:00
+5	Hautarztpraxis Pfisterer	Graf-Eberstein-Straße 2c	Karlsruhe	4711	4112	0721 38484850	www.hautarztpraxis-pfisterer.com	Termine nach Vereinbarung
+12	MVZ Pneumologie			4716	4113
+16	Dr. Sabine Schenkel			4715	4117	0721 598422540	praxis-sabineschenkl.de
+42	Tennisclub Rüppurr 1929 e.V.			4680	4122		www.tcr.de
+44				4653	4123
+52	Boules - Petanques			4729	4152
+46				4736	4163
+39	Turn- und Sportverein 1874 Rüppurr	Steinmannstraße 1	Karlsruhe	4736	4171	0721 884501	www.tus-rueppurr.de
+46				4744	4177
+87	Western-Club Dakota	Battstraße 81	Karlsruhe	4703	4214		dakota-karlsruhe.de
+41,42	ASV Wolfartsweier			4702	4435		www.asv-wolfartsweier.de
+38,60	Schützenclub Wolfartsweier	Horbenloch 3	Karlsruhe	4695	4450		sc-wolfartsweier.de
+86	Begegnungsstätte Wolfartsweier	Rathausstraße 2a	Karlsruhe	4749	4525
+40	Freibad Wolfartsweier			4724	4534		freibad-wolfartsweier.com
+44				4744	4650
+44				4722	4670
+44				4714	4675
+39	Lustgartenhalle	Am Lustgarten 12	Karlsruhe	4664	4783
+44				4705	4801
+45				4658	4804
+50				4828	1392
+66	Zollmuseum	Hagenbacher Straße 5a	Neulauterburg - Berg (Pfalz)	4782	1825			Di–So 12:00–22:00
+38,57	Kanu-Club Berg		Berg (Pfalz)	4811	2096
+57	Kanugesellschaft Karlsruhe			4789	2611
+83	Obst- und Gartenbauverein Forchheim e.V.			4766	3014
+41	Freie Turner Forchheim			4752	3045
+74	Gesangverein Liederkranz 1883 Forchheim e.V.	Dammfeld 4c	Rheinstetten	4775	3050	0721 5705222	liederkranz-forchheim.de
+74	Gesangverein Freiheit Forchheim 1907 e.V.	Dammfeld 4b	Rheinstetten	4771	3050	0721 515120	http://cms.gesangverein-freiheit.de
+74	Harmonika Spielring Forchheim e.V.	Dammfeld 4a	Rheinstetten	4767	3051	0724 3373954	www.harmonika-spielring-forchheim.de
+38,51	RSV Concordia Forchheim e.V.	Dammfeld 4	Rheinstetten	4766	3051		http://rsv-forchheim.de
+0	Dr. Hoffmanns			4752	3123	0721 510909	www.dr-hoffmanns.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Jürgen Koffler			4753	3123	072193516565	www.praxis-koffler.de
+1	Michael Schmidt	Hauptstraße 43	Rheinstetten	4752	3131	0721 519627
+44				4791	3138
+0	Praxis für Allgemeinmedizin	Karlsruherstraße 54	Rheinstetten	4762	3142	0721 510011	http://www.mulica.de	Mo 8:00–12:00, 16:00–19:00; Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+4	Kinderarzt Dr. Kaplan			4762	3142			Mo–Fr 8:30–12:00, Mo, Di, Do, Fr 14:00–17:30
+29	Podologiepraxis Stieber	Vogesenstraße 29	Rheinstetten	4796	3159	0721 60998127		Termine nach Vereinbarung
+39	Turnhalle			4792	3160
+24	Wolff Physiotherapie	Vogesenstraße 35	Rheinstetten	4797	3162	0721 82476161	http://wolff-physiotherapie.com
+1	Zahnarztpraxis Margarete Spunar	Vogesenstraße 37	Rheinstetten	4797	3163	0721 578686	www.zahnarztpraxis-rheinstetten.de	Mo, Di, Do 8:30–11:30, 14:30–17:30; Mi, Fr 8:30–11:30
+40	Hallenbad Forchheim	Vogesenstraße 22a	Rheinstetten	4789	3163	0721 9517650	www.rheinstetten.de/hallenbad
+0	Praxis für Allgemeinmedizin Koller-Müller Hovestadt	Bienwaldstraße 47	Rheinstetten	4820	3166	0721 515627		Mo–Fr 8:00–12:00; Mo, Do 8:00–12:00, 16:00–18:00
+44				4795	3191
+41	Sportfreunde Forchheim			4791	3197
+55	Golf-T-Ball			4843	3374		golfclub-rheinstetten.de
+44				4829	3575
+44				4845	3595
+44				4798	3630
+45				4797	3633
+36				4796	3636
+0,4	YouMedic	Hermann-Müller-Würtz-Straße 6	Karlsruhe	4835	3655	0721 9862444	www.youmedic.eu	Mo–Fr 8:00–12:00, 14:00–16:30
+29	Podologie Praxis	Wilhelm-Leuschner-Straße 45a	Karlsruhe	4830	3667	0721 49975280	www.fusspflege-arnold.de	Termine nur nach Vereinbarung
+31	LymphoCare	Wilhelm-Leuschner-Straße 45	Karlsruhe	4830	3668	0721 49975281
+50	Spiel- und Sportanlage Wilhelm-Leuschner-Straße 65			4829	3701			8:00–22:00
+44				4781	3707
+85	Verein für Deutsche Schäferhunde (OG Karlsruhe-West)	Lohwiesenweg 4	Karlsruhe	4793	3760	0721 861010	www.svog-karlsruhe-west.de
+39	Bulacher SC			4804	3784		scbulach.de
+87	Vereinsheim Dampflokfreunde Karlsruhe			4836	3805		www.dampflokfreunde.com
+60	Schützenabteilung der ESG Frankonia Karlsruhe			4841	3864		http://www.esg-schuetzen.de
+28,16	Praxis für Kinder- und Jugendlichenpsychotherapie	Donaustraße 34	Karlsruhe	4829	3899			Termine nach Vereinbarung
+24	Therapie-Team Weiherfeld	Donaustraße 34	Karlsruhe	4829	3899	0721 886606	www.therapie-team-weiherfeld.de	Termine nach Vereinbarung
+1	Thomas Metzinger	Donaustraße 35	Karlsruhe	4827	3900	0721 882446		Sprechzeiten nach Vereinbarung
+0	Daniela Török	Donaustraße 35	Karlsruhe	4826	3900	0721 5984808	www.hausarztpraxis-weiherfeld.de	Mo–Fr 8:00–12:00; Di, Do 16:00–18:00; Sa, So, Feiertag zu
+26	Praxis Popp	Belchenstraße 57	Karlsruhe	4821	3911	0721 883101
+1	Ralf Wahl			4838	3962	0721 881380	zahnarzt-wahl.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00; Mi 8:00–12:00, 15:00–17:00; Do 15:00–19:00; Fr 8:00–12:00; Feiertag zu
+44				4835	3979
+45				4832	3979
+30,25	Osteopathie Küpper	Rechts der Alb 34	Karlsruhe	4826	3985	0721 98969727	osteopathie-kuepper.de	Termine nach Vereinbarung
+40	Freibad Rüppurr	Heidelberger Straße 1	Karlsruhe	4804	3999	0721 1335232	www.ka-baeder.de/freibaeder/freibad-rueppurr.html	Sa–Do, Feiertag 9:00–20:00; Fr 7:00–20:00
+44				4805	4005
+46				4792	4017
+33	PSD Bank-Halle			4845	4045			Mo, Mi, Fr 9:00–22:00, Di, Do 7:00–22:00, Sa 9:00–16:00, So 10:00–13:00, Feiertag 10:00–13:00
+30	Naturheilpraxis Erika Müller	Am Rüppurrer Schloss 3d	Karlsruhe	4825	4047
+38	PSK Geschäftsstelle			4840	4047	0721 887444	online-psk.de	Mo 10:00–12:00; Di 15:00–17:00; Do 10:00–12:00, 15:00–17:00; Mi, Sa, So, Feiertag zu
+30	Stelzenhaus	Rastatter Straße 39		4774	4049		www.stelzenhaus-ka.de
+34	Regina Fuhr - TiefVerliebtInsLeben	Rastatter Straße 39		4774	4049
+19	Praxis Dr. med. Obst	Am Rüppurrer Schloss 1	Karlsruhe	4812	4050	0721 8931244	dr-obst.de	Mo, Do 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Hausarztpraxis am Rüppurrer Schloss	Am Rüppurrer Schloss 1	Karlsruhe	4814	4050	0721 881288	http://www.hausarztpraxis-r1.de	Mo, Mi, Fr 9:00–12:00; Di, Do 9:00–12:00, 15:00–18:00
+24	Aktivio Med	Am Rüppurrer Schloss 1	Karlsruhe	4815	4052	0721 4706266	aktiviomed.de	Mo–Do 7:00–20:00; Fr 7:00–18:00
+52				4846	4054
+45				4829	4055
+33	Activio Sport			4822	4055	0721 60953899	www.aktiviosport.de	Mo, Mi 7:00–21:00; Di, Do, Fr 7:00–20:00; Sa 9:00–14:00; So 9:00–14:00; Feiertag zu
+39	Post Südstadt Karlsruhe			4836	4061		online-psk.de
+1	Dr. med. dent. Christoph Höver	Ostendorfstraße 4	Karlsruhe	4755	4061	0721 9890634	www.drhoever.de	Nach Vereinbarung
+36				4843	4065
+39	SG Rüppurr			4819	4071	0721 881715	www.sg-rueppurr.de
+16	J. Walbrach-Fickler			4810	4098
+40,37	Oberwaldbad	Erlenweg 2	Karlsruhe	4821	4107	0721 8801609	online-psk.de/oberwaldbad/
+0,10	Dr. med. Gertrud Wiegand			4750	4113	0721 883600		Mo–Fr 8:00–12:00; Di, Do 15:00–18:00; Feiertag zu
+67	Sternwarte Karlsruhe auf dem Max-Planck-Gymnasium			4763	4145		avka.de
+39	Eichelgartenhalle	Rosenweg 1	Karlsruhe	4759	4155			School gym
+36				4837	4155
+46				4763	4155
+38	Geschäftsstelle	Erlachseeweg 1	Karlsruhe	4850	4396	0721 496124	spvgg-durlach-aue.de/geschaftsstaelle/	Mo–Mi 9:00–14:00; Do 17:00–19:00
+74	Musikverein 1956 Durlach-Aue e.V.	Steiermärker Straße 19	Karlsruhe	4844	4535	0721 497341	mv-aue.de
+44				4774	4548
+45				4814	4620
+44				4814	4626
+87	Tiefentalhütte			4764	4679		stamm-kondor.de
+67	AugenBlick Karlsruhe			4761	4804
+39	Gemeinschaftshalle Berg			4901	2060
+39	FC Berg 1920			4907	2079
+56	Fohlenhof			4855	2126		fohlenhof-berg.jimdofree.com
+1	Zahnarztpraxis Dr. Klaus Kupper und Frank Rebstock			4919	2430
+67	Aussichtsplattform Sumpfschildkröte ohne Grenzen			4938	2446
+67	Beobachtungsplattform Sumpfschildkröte ohne Grenzen			4929	2467
+46				4904	3321
+24	Rheinstrandpraxis	Kastanienallee 28f	Karlsruhe	4935	3370	0721 9767127	www.rheinstrandpraxis.de	Mo–Do 8:00–19:00; Fr 8:00–16:00; und nach Vereinbarung
+44				4910	3370
+75	tanzloft	Durmersheimer Straße 159	Karlsruhe	4945	3444		karlsruhe.tanz-loft.de
+0	Hausarztpraxis Hohlohstrasse	Hohlohstraße 7	Karlsruhe	4934	3457	0721 96314464	hausarzt-hohlohstrasse.de	Mo, Di, Do 9:00–12:00, 12:30–17:00; Fr 9:00–13:00; Mi nach Vereinbarung
+87	Kleintierzuchtverein C98 Grünwinkel			4877	3460
+44				4907	3503
+87	Verein der Siedler und Eigenheimer Heidenstücker			4896	3516		http://www.siedlerheim-ka.de	Mo zu; Di–So, Feiertag 11:00–23:00
+44				4924	3573
+44				4885	3578
+36				4863	3581
+45				4888	3583
+42	TC Heidenstücker e.V.	Joachim-Kurzaj-Weg 1	Karlsruhe	4943	3599		tc-heidenstuecker.de
+44				4917	3601
+0	Dr.med. Michael Emmerich	Albert-Braun-Straße 9b	Karlsruhe	4892	3610	0721 862918	praxis-dr-michael-emmerich.docsite.de	Mo–Do 9:00–12:00, 16:00–18:00; Fr 9:00–13:00; Mi nach Vereinbarung
+39	Karlsruher FV	Joachim-Kurzaj-Weg 5	Karlsruhe	4945	3613		karlsruher-fv.de
+44				4914	3618
+52				4939	3627
+83	Kleingärtnerverein Pulverhausstraße e.V.	Joachim-Kurzaj-Weg 9	Karlsruhe	4936	3629		www.kgv-pulverhausstrasse.de
+1	Zahnarztpraxis Weiss	Otto-Wels-Straße 27	Karlsruhe	4860	3632	0721 861286	www.z-ka.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–16:00
+24	TherapieCentrum	Otto-Wels-Straße 35	Karlsruhe	4854	3632	0721 1832603	therapie-centrum-boch.de	Termine nach Vereinbarung
+45				4884	3634
+87	Brieftauben-Einsatzstelle Karlsruhe	Joachim-Kurzaj-Weg 7	Karlsruhe	4946	3634
+29	Fußpflege Valentina			4858	3634	0721 4709832		Termine nur nach Vereinbarung
+86	Jugend- und Gemeinschaftszentrum Weiße Rose	Otto-Wels-Straße 31	Karlsruhe	4854	3639	0721 1335651	stja.de/weisserose/
+72	Ökumenische Bücherei Oberreut	Bernhard-Lichtenberg-Straße 46-48	Karlsruhe	4858	3641	0721 86489632	www.eopac.net/ka-oberreut/	Mi 16:00–17:00; Do 17:00–18:00; So 10:30–11:30
+44				4853	3645
+44				4873	3654
+45				4874	3654
+44				4889	3654
+49				4873	3657
+52	Cortés-Schätzle-Platz			4862	3657
+46				4877	3665
+73	Mein Musikgarten			4864	3669		http://www.meinmusikgarten.de
+36	Spiel- und Sportanlage Otto-Wels-Straße/Helmut-Kern-Allee			4904	3679			Mo–So 8:00–22:00
+29	Daniel Essig, Fußpflege und Podologie	Eva-Maria-Buch-Straße 55	Karlsruhe	4859	3681	0721 17472634	www.danielessig.de
+86	Jugendgarten Oberreut			4916	3689
+42	Tennisclub Grünwinkel	Mittelschmallen	Karlsruhe	4905	3692		http://www.tc-gruenwinkel.de
+66	RetroGames e.V	Schauenburgstraße 5	Karlsruhe	4890	3719		www.retrogames.info	Sa 16:00–22:00; Mo–Fr, So, Feiertag zu
+78	Kunst- und Kulturzentrum "Die Kulturdose"	Schauenburgstraße 5	Karlsruhe	4888	3720	0721 60543511	kulturdose.de
+44				4855	3741
+33	Sportprinz	Unterweingartenfeld 6	Karlsruhe	4923	3742	0721 9209227	www.sportprinz-fitness.de/clubs/karlsruhe-sued/	Immer offen
+44				4865	3758
+1	Frau Dr. Barbara Fischer	Grünwinkler Straße 11	Karlsruhe	4883	3785	0721 864854 5	www.praxis-fischer.de	Mo, Mi 8:00–12:00, 13:30–18:00; Di, Do 12:00–19:00; Fr 8:00–14:00
+28	Jutta Anna Mühlig	Laurentiusstraße 43	Karlsruhe	4872	3793		www.juttamuehlig.de
+39	Sporthalle Grundschule Bulach			4888	3794
+44				4885	3798
+45				4883	3799
+75	Caricia	Breite Straße 155	Karlsruhe	4929	3822		caricia.de
+0	Dr. med. Melanie Kunz	Neue-Anlage-Straße 2	Karlsruhe	4906	3845	0721 867273	www.kunz-hausarztpraxis.de	Mo–Di 8:00–12:00, 15:00–17:00; Mi–Do 8:00–12:00; Fr 8:00–11:00
+44				4945	3856
+52				4904	3859
+39	Turnhalle Beiertheim-Grundschule	Marie-Alexandra-Straße 53	Karlsruhe	4928	3861
+39	TSV Bulach	Sankt-Florian-Straße 12-14	Karlsruhe	4904	3862	0721 95976100	tsv-bulach.de
+44				4941	3870
+28	Praxis für Lebensenergie Karlsruhe	Marie-Alexandra-Straße 34	Karlsruhe	4929	3903	0721 75989296	http://www.praxis-fuer-lebensenergie-karlsruhe.de
+52				4851	3905
+29	Fußpflege Andrea Klein	Ebertstraße 27	Karlsruhe	4946	3912	0721 17459973	fusspflege-andrea-klein.de	Termine nach Vereinbarung
+34,33	Studio Mama	Ebertstraße 17a	Karlsruhe	4943	3926		www.studiomama.de
+27	Brigitte Metz Logopädin	Karlstraße 160		4930	3931	0721 9379090		Nur nach Vereinbarung
+24	Kerstin Ehrler	Neckarstraße 25	Karlsruhe	4860	3933	0721 6051953	www.beckenbodentraining-karlsruhe.de	Termine nach Vereinbarung
+30	Martina Busch	Neckarstraße 25	Karlsruhe	4861	3933	0721 89357760	www.heilpraxis-busch.de	Termine nach Vereinbarung
+19	Plastische Chirurgie Dr. Reus	Kurfürstenstraße 18	Karlsruhe	4948	3944	0721 96887535	www.plastischechirurgiereus.de	Mo, Mi, Fr 9:00–18:00; Di, Do 9:00–20:00; Sa 9:00–15:00
+0	Beata Korzen			4944	3944	0721 357753		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; nach Vereinbarung
+1	Zahnarzt Thumulka	Ebertstraße 11	Karlsruhe	4944	3945	0721 30577	http://www.zahnarzt-thumulka.de	Mo 8:00–14:00; Di 10:00–16:00; Mi 14:00–20:00; Do 9:00–15:00; Fr 7:00–13:00
+45				4900	3951
+1	Zahnarztpraxis am Albtalbahnhof	Schwarzwaldstraße 39	Karlsruhe	4934	3968	0721 47048948	www.zahnarztpraxis-albtalbahnhof.de	Mo, Di 8:00–17:00; Mi 11:00–19:00; Do 7:00–15:00; Fr 7:00–14:00
+0	Hausarztzentrum am Albtalbahnhof	Ebertstraße 7	Karlsruhe	4942	3970	0721 30531	http://hausarztzentrum-karlsruhe.de	Mo, Di, Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Mi, Fr 8:00–13:00
+31	Acth Thian	Ebertstraße 7	Karlsruhe	4942	3972	0721 3529493	thaimassage-karlsruhe-achtthian.de	Mo, Di 10:00–20:00; Do–Sa 10:00–20:00; Mi, So, Feiertag zu
+0	Ursula Kappler	Rechts der Alb 27	Karlsruhe	4851	3980	0721 891176		Mo–Fr 9:00–11:00; nach Vereinbarung; Feiertag zu
+3,30	Gemeinschaftspraxis für Frauenheilkunde und Naturheilverfahren	Bahnhofplatz 8	Karlsruhe	4947	3995			Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–13:00
+13	Gastroenterologie im Dammerstock	Offenburger Straße 47	Karlsruhe	4851	4017	0721 48690460	www.magen-darm-karlsruhe.de	Mo–Fr 8:00–12:30; Mo, Di, Do nach Vereinbarung; Feiertag zu
+28	Praxis für Kinder- und Jugendlichen-Psychotherapie - Verhaltenstherapie -	Offenburger Straße 47	Karlsruhe	4852	4018	0721 18336174		Termine nach Vereinbarung
+24	Praxis für Physiotherapie Julia Ullrich	Offenburger Straße 47	Karlsruhe	4852	4019	0721 816856	julia-ullrich2.wixsite.com/physiotherapie	Termine nach Vereinbarung
+44				4863	4031
+38	BFS			4888	4042
+38,41	FC Südstern Geschäftsstelle	Ettlinger Allee 7	Karlsruhe	4855	4045	0721 882381	www.fc-suedstern.de	Mi 15:00–18:00
+39	BFS Karlsruhe			4885	4046	07232 8618	www.bfs-karlsruhe.de
+45				4889	4048
+46				4879	4050
+39	FC Südstern			4859	4054	0721 882381	www.fc-suedstern.de
+33	Gymnastikraum III			4892	4057
+39	Post Südstadt Karlsruhe			4891	4062		online-psk.de
+87	Mühlburger Carnevals Gesellschaft e.V. ("Die Narreschell")	Langenbruchweg 9	Karlsruhe	4920	4075		www.mcg-ka.de
+66	Wasser- und Brunnenmuseum			4930	4142	0721 599 3202		Mi 15:00–17:00
+36				4907	4167
+36				4859	4186
+44				4896	4187
+64	Tierpark Oberwald			4895	4217		zoo-karlsruhe.de/erlebniswelten/tierpark-oberwald/	Immer offen
+38	Geschäftsstelle Polizeisportverein Karlsruhe e.V.	Edgar-Heller-Straße 19	Karlsruhe	4942	4312		www.psv-karlsruhe.de
+38	Polizeisportverein Karlsruhe	Edgar-Heller-Straße 19	Karlsruhe	4944	4315	0721 94420 0	www.psv-karlsruhe.de
+36	Outdoor-Sportanlage			4936	4318
+46				4934	4330
+49	The Rock Boulderhalle	Erlachseeweg 1		4852	4382	0721 94088737	www.boulderhallekarlsruhe.de	Mo–So 10:00–23:00
+39	Spielvereinigung 1910 Durlach-Aue e.V.	Erlachseeweg 1	Karlsruhe	4859	4392	0721 496124	spvgg-durlach-aue.de
+75	Teddy Bears	Erlachseeweg 1	Karlsruhe	4858	4395		rrc-teddy-bears.de
+49	AWO - EPA Hochseil- und Klettergarten			4906	4429
+50	Skate- und BMX-Platz Durlach-Aue			4893	4477			8:00–22:00
+44				4903	4525
+45				4926	4550
+36				4926	4554
+86	Kinder- und Jugendhaus Lohn-Lissen	Ellmendinger Straße 1	Karlsruhe	4920	4561		stja.de/kjh-lohnlissen/
+44				4945	4561
+74	Gesangverein 1872 Durlach-Aue e.V.	Ellmendinger Straße 4	Karlsruhe	4913	4570	0721 472035	http://www.gesangverein-aue.de
+29	Podologie Praxis "Hoffnung"			4940	4586	017655409483		Mo, Di, Do, Fr 9:00–14:00; Sa, So zu
+38,48	Turngemeinde Aue 1895 e.V.	Brühlstraße 36a	Karlsruhe	4866	4638
+33,69	Jumping Fitness Karlsruhe	Badener Straße 64	Karlsruhe	4906	4721	0170 4729356	www.jumpingfitnesskarlsruhe.de
+79	Kunsthaus-Durlach	Geigersbergstraße 12	Karlsruhe	4926	4762		http://www.kunsthaus-durlach.de
+44				4894	4764
+6	Dr. Kerstin Thomas	Strählerweg 57	Karlsruhe	4923	4825		www.auge-durlach.de
+67	Aussichtsturm Sumpfschildkröte ohne Grenzen - Cistude sans frontieres			4959	2395
+38,84	Vereinsheim Anglerfreunde			4953	2423
+87	Vereinsheim DLRG Stadtgruppe Karlsruhe	Hermann-Schneider-Allee 53	Karlsruhe	4974	2920		karlsruhe.dlrg.de	Keine öffentlichen Öffnungszeiten
+40	Rheinstrandbad Rappenwört	Hermann-Schneider-Allee 54	Karlsruhe	4996	2925		www.ka-baeder.de	Mo–So 9:00–20:00
+38	Ski-Club Karlsruhe			4972	2925		skiclubkarlsruhe.de
+44				4985	2935
+38,57	Kanuclub Maxau	Hermann-Schneider-Allee 49a	Karlsruhe	4966	2937		www.kanuclub-maxau.de
+52				4994	2938
+57	Strandgut			4998	2943
+66	Naturschutzzentrum Rappenwört	Hermann-Schneider-Allee 47	Karlsruhe	4963	3036		www.nazka.de	Apr–Sep Di–Fr 12:00–17:00; So, Feiertag 11:00–17:00; Jan–März, Okt–Dez Di–Fr 12:00–17:00; So, Feiertag 11:00–17:00
+39	DJK Daxlanden	Im Jagdgrund 10	Karlsruhe	4998	3280		www.sgdaxlanden.de
+24	Praxis für Krankengymnastik	Pappelallee 24	Karlsruhe	4964	3356	0721 61937319		Nach telefonischer Terminvereinbarung
+44				4972	3370
+46				4972	3376
+45				4975	3380
+36				4973	3386
+39	Rheinstrandhalle	Lindenallee 12	Karlsruhe	4985	3391
+45				4995	3393
+86	KJH West	Lindenallee 10	Karlsruhe	4983	3396		stja.de/kjh-west/
+44				4985	3399
+0	Hausärztliche Gemeinschaftspraxis Dr. Geisler und Dr. Wenzler			4982	3425			Mo, Di 8:30–12:00, 15:00–18:00; Mi, Fr 8:30–12:00; Do 8:30–15:00
+75	TSC Rot-Weiss Karlsruhe e.V.	Eichelbergstraße 34	Karlsruhe	4984	3485		rotweiss-karlsruhe.de
+10,0	Gemeinschaftspraxis Dr. Schobel / Dr. Floarea	Eichelbergstraße 19	Karlsruhe	4968	3489	0721 574357		Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00; nach Vereinbarung
+72	Katholische öffentliche Bücherei			4986	3509
+1	Dr. med. dent. Robert & Ulrike Heiden	Mauzenbergstraße 15	Karlsruhe	4955	3516	0721 501805		Mo, Di, Do 8:00–11:00, 14:00–17:00; Mi, Fr 8:00–11:00
+28	Psychologiepraxis Heft-Oschwald			4996	3520
+10	Dr. med. H. Q. Pham	Bernsteinstraße 6	Karlsruhe	4966	3530	0721 502121		Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+29	Sylvia Friemelt	Herrmann-Leichtlin-Straße 9	Karlsruhe	4976	3585	0721 503206		Termine nach Vereinbarung
+49	Boulderhalle Steil			4989	3615	0721 83175900	boulderhalle-steil.com	Sa, So 9:00–22:00; Mo, Mi 10:00–23:00; Di, Do 8:00–23:00; Fr 10:00–22:00
+44				4976	3634
+30	Naturheilpraxis Brigitte Schwartz	Ahornweg 18	Karlsruhe	4955	3674	0721 1830815	http://www.naturheilpraxis-schwartz.de
+46				4994	3742
+45				4985	3743
+44				4985	3750
+49				4986	3750
+67	Mount Klotz			4977	3753
+50	Skate- und BMX-Platz Günther-Klotz-Anlage			4988	3760			8:00–22:00
+40,37	Europabad	Hermann-Veit-Straße 5	Karlsruhe	4956	3762	0721 16022400	www.ka-europabad.de	Mo–Sa 10:00–23:00; So 10:00–21:00; Di, Do 6:30–9:30
+50	Inlineskateplatz			4979	3769		www.skatesite.de
+46				4962	3774
+52				4954	3779
+39	SV Karlsruhe-Beiertheim			4952	3782		sv-karlsruhe-beiertheim.de
+38	Geschäftsstelle SVK	Hermann-Veit-Straße 3	Karlsruhe	4957	3784	0721 826512	sv-karlsruhe-beiertheim.de	Fr 9:00–11:00; Di 16:00–18:00
+46				4958	3786
+44				4984	3789
+22	ViDia Christliche Kliniken Standort Steinhäuserstraße			4999	3790		http://www.vidia-kliniken.de
+39	Lina-Radke-Halle	Steinhäuserstraße 29	Karlsruhe	4966	3818
+1	Praxisklinik am ZKM - Zahnarztpraxis Karlsruhe	Lorenzstraße 29	Karlsruhe	4999	3833	0721 1613871	http://www.praxisklinik-am-zkm.de
+45	Calisthenics Area			4981	3849
+28	Ärztehaus Drs. Schnorpfeil, Klarhof u.a.			4985	3864			Mo–Fr 8:30–11:00
+21	Nephrologische Gemeinschaftspraxis und Dialysezentrum			4985	3864	0721 981390	http://www.nephrologie-karlsruhe.de	Mo–Fr 6:00–16:00
+15,17	Neurologie am ZKM	Südendstraße 47	Karlsruhe	4985	3864			Mo–Fr 8:30–11:00
+3	Facharzte fur Frauenheilkunde und geburtshilfe	Südendstraße 47	Karlsruhe	4985	3864	0721 811217		Mo, Di, Do 8:00–12:00, 13:00–16:00; Mi 8:00–12:00; Fr 10:00–12:00
+21	Nierenzentrum am ZKM	Südendstraße 47	Karlsruhe	4984	3864			Mo–Fr 8:00–13:00, Mo, Fr 14:00–15:30, Mi 15:30–17:30
+23	Ärztehaus am ZKM	Südendstraße 47	Karlsruhe	4985	3864
+33	Fit-in	Ebertstraße 52	Karlsruhe	4956	3865	0721 812251	fit-in.de/ebertstrasse.html	Mo–Fr 6:00–23:00; Sa, So, Feiertag 8:00–20:00
+30,25	Praxis für Osteopathie	Ebertstraße 48a	Karlsruhe	4955	3872
+34,33	our.class	Ebertstraße 44	Karlsruhe	4954	3876		www.ourclass.de	Mo–Fr ab 7:00; Sa ab 9:00
+22	ViDia Christliche Kliniken Standort Südendstraße	Südendstraße 32	Karlsruhe	4992	3893		http://www.vidia-kliniken.de
+12	Lungenpraxis Karlsruhe - Dr. med. Markus Hauber	Südendstraße 32	Karlsruhe	4992	3903	0721 57058685	http://lungenpraxis-karlsruhe.de
+19	Privatpraxis Roxana Pätzold	Hirschstraße 105	Karlsruhe	4991	3909	0721 48073888	www.gefaesschirurgie-karlsruhe.de	Mo–Fr nach Vereinbarung
+1	Zahnärzte Dr. Patrick Trautner Prof. Dr. H. J. Schindler	Hirschstraße 105	Karlsruhe	4992	3909	0721 357885		Mo–Fr nach Vereinbarung
+24	Häffner Physiotherapie	Gebhardstraße 14	Karlsruhe	4960	3917	0721 2045049	www.haeffner-physio.de	Mo–Do 8:00–13:00, 14:00–19:00; Fr 8:00–14:00
+7	Dr. Wartan Bekeredjian	Südendstraße 19	Karlsruhe	4983	3922	0721 818736	www.hnopraxis-ka.de	Mo, Di, Do 8:30–12:30, 14:30–17:30; Mi 8:00–12:00; Fr 8:00–13:00
+38	ADFC Karlsruhe			4960	3923		karlsruhe.adfc.de
+1	dr. ka	Leibnizstraße 5	Karlsruhe	4978	3931	0721 811158	dr-ka.de	Termine nach Vereinbarung
+1	Julia Reichmann	Südendstraße 10	Karlsruhe	4985	3933	0721 357525	www.zahnarzt-suedweststadt.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+24	PhysioThera	Südendstraße 10	Karlsruhe	4985	3933	0721 357235		Mo, Mi, Fr 9:00–14:00; Di, Do 9:00–13:00, 15:30–19:00
+30	Pro-Vita	Südendstraße 10	Karlsruhe	4985	3933		www.provita-praxis.de
+29	Fußpflege Praxis Natali Hallmaier	Welfenstraße 9	Karlsruhe	4959	3934			Mi–Fr 8:00–14:00; sonstige Termine nach Vereinbarung
+20	Diagnostische Gemeinschaftspraxis	Karlstraße 104-106	Karlsruhe	4991	3936		http://www.radiologie-karlsruhe.de	Mo–Do 7:00–19:00; Fr 7:00–18:00; Sa, So, Feiertag zu
+23	Mammographie Screening	Albtalstraße 2	Karlsruhe	4969	3939		http://www.mammographie-ka.de	Mo, Do 8:00–16:00, Di, Mi 8:00–11:00, Fr 8:00–12:00, Di, Mi 13:30–16:00
+24	Physiokompass	Karlstraße 97/99	Karlsruhe	4981	3940	0721 46461962	www.physiokompass-karlsruhe.de	Mo–Do 8:00–19:00; Fr 8:00–15:30
+1	Cevirgen	Karlstraße 99	Karlsruhe	4981	3940	0721 386938	www.zahnarzt-kolpingplatz.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+10	Privatpraxis Dr. med. Bernhard Kessler	Karlstraße 97/99	Karlsruhe	4982	3940	0721 3524190		Mo 9:00–11:00, 15:00–18:00; Di 9:00–12:00, 15:00–19:00; Mi, Do 9:00–12:00; Fr 9:00–14:00
+31	Naree Thai-Massage			4993	3942			Mo–Fr 10:00–19:00; Sa 10:00–20:00
+0,8	Praxis am Kolpingplatz	Karlstraße 115	Karlsruhe	4971	3942	0721 38312353	www.praxis-am-kolpingplatz.de
+0,9	Hausarztpraxis Iris Wiechel			4970	3942			Mo–Fr 8:00–13:00, Mo, Di 13:00–16:00, Do 13:00–18:00
+1	Zahnärzte Engel	Beiertheimer Allee 58	Karlsruhe	4951	3955	0721 373757	www.zahnaerzte-engel.de	Mo–Do 8:00–12:30, 13:30–17:00; Fr 8:00–12:00
+44				4978	3970
+73	Kreativraum			4959	3990			Nach Vereinbarung
+28	Barbara Ziegler	Bahnhofstraße 44	Karlsruhe	4961	3993	0721 856009	barbara-ziegler.de	Termine nach Vereinbarung
+64	Zoologischer Stadtgarten			4984	4009		zoo-karlsruhe.de	Mo–So, Feiertag 9:00–Dämmerung; Apr–Sep Mo–So, Feiertag 8:30–Dämmerung
+67	Aussichtspunkt Lauterberg			4966	4021
+1,2	Dr. Hermann B. Bäuerle			4954	4023	0721 33663	kieferorthopaedie-karlsruhe.info	Mo–Do 8:30–12:00, 13:30–16:30
+1	Finkenberger			4954	4023	0721 9333831	zahnarztpraxis-finkenberger.de	Mo 8:00–13:00, 14:30–19:00; Di 8:00–12:00, 13:00–16:00; Mi 8:00–13:00, 14:30–19:00; Do 8:00–14:00; Fr 8:00–12:00
+24	Physiotherapiepraxis Frank Schiebel			4956	4035	0721 9117709
+30	Naturheilpraxis Sandra & Frank Schiebel			4955	4035	0721 9117711	www.naturheilpraxis-schiebel.de
+28	Psychologische Praxis Wilfried Wehrle			4955	4035	0721 9374900		Termine nur nach Vereinbarung
+27	Logopädische Praxis am Zoo	Ettlinger Straße 27	Karlsruhe	4989	4040	0721 68066926		Termine nach Vereinbarung
+77	Volkshochschule im Landkreis Karlsruhe	Ettlinger Straße 27	Karlsruhe	4988	4040			Mo–Fr 9:00–12:30, Mo, Di, Do 14:00–16:30
+4	Kinderarztpraxis am Zoo	Ettlinger Straße 27	Karlsruhe	4989	4040	0721 34722		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:30–17:00
+38	In Nae	Augartenstraße 1	Karlsruhe	4996	4044		http://www.innae.de
+33	Basis Karlsruhe			4956	4052		basis-karlsruhe.de
+28,16	Dipl.-Psych. Franziska Scheck	Nebeniusstraße 8	Karlsruhe	4973	4053	0721 20053	franziskascheck.de	Termine nach Vereinbarung
+28	Praxis für Psychotherapie			4965	4063	0721 8317431
+28	Psychotherapeutische Praxisgemeinschaft			4965	4064	0175 7565410
+45				4999	4064
+44				4968	4073
+0	Praxis Dr. med. Ulf Lenk	Winterstraße 29	Karlsruhe	4984	4074		http://www.hausarzt-karlsruhe.de	Mo, Mi, Fr 8:00–11:00; Di, Do 9:00–12:00, 16:00–18:00
+28	mutig lieben			4984	4074	0151 10336670	mutiglieben.de
+28	Christliche Lebensberatung für Männer			4984	4075	0151 10336670	dth4men.de
+39	Nebeniusschule			4969	4076
+86	Bürger-Gesellschaft der Südstadt	Nebeniusstraße 22	Karlsruhe	4967	4079	0179 7265585	www.bg-suedstadt.de	Mo 17:00–19:00
+44				4998	4086
+31	Tui Na			4962	4088	0176 47671741	www.tuina-massage-karlsruhe.de
+28	Therapieraum			4982	4091	0721 467299 92	www.therapieraum-karlsruhe.de
+29	Podologie am Tivoli			4962	4093		www.podologie-tivoli.de
+44				4970	4139
+44				4981	4169
+44				4950	4508
+0	Sergej Höschele	Pfaffstraße 1	Karlsruhe	4981	4580	0721 41681	allgemeinmedizin-hoeschele.de	Mo–Fr 8:30–12:00, Mo, Do 15:00–18:00, Di 16:00–19:00
+0	CEMEDI	Raiherwiesenstraße 21	Karlsruhe	4976	4595	0721 9439940	http://www.cemedi.de	Mo 15:00–18:00; Sa, So, Feiertag zu, Mo 8:00–11:30, Di, Mi 8:00–11:00
+4	Kinderärzte an der Raumfabrik	An der RaumFabrik 6	Karlsruhe	4981	4635		kinderaerzte-raumfabrik.de	Mo, Di, Do 8:15–12:00, 14:15–17:30; Mi, Fr 8:15–12:00
+3	Dr. med. Alexander Fertig	An der RaumFabrik 34	Karlsruhe	4965	4637	07219430570	www.frauenarzt-drfertig.de	Mo, Mi, Fr 8:00–14:00; Di, Do 8:00–12:00, 14:00–19:00
+33	one to one	Amalienbadstraße 41	Karlsruhe	4958	4639	0721 20323640	www.onetoonesports.de
+1,2	KFObyBörner	An der RaumFabrik 33c	Karlsruhe	4967	4639	0721 86481118	www.kfo-durlach.de
+39	Fit-in	An der RaumFabrik 32	Karlsruhe	4976	4642			Mo–Fr 9:00–23:00; Di, Do 7:00–23:00; Sa, So 9:00–20:00
+1	Zahnarztpraxis Dr. Ernst Hell	Ernst-Friedrich-Straße 1a		4996	4645		www.dr-hell.de
+4,0	Gemeinschaftspraxis Karagül/Karagül-Kesici	Gritznerstraße 11	Karlsruhe	4988	4651	0721 6803800	www.dr-karaguel.de	Mo–Fr 8:30–12:30, Mo, Di, Do 14:00–17:00; Feiertag, So, Sa zu
+8	Botterer	Gritznerstraße 11	Karlsruhe	4988	4652	0721 4930049	www.botterer.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+6	ARGUS-Augenklinik	Gritznerstraße 11		4987	4654			Nach Vereinbarung
+44				4973	4681
+28	Carolin Richardson			4989	4696			Nach Vereinbarung
+6	Dr. med. Marion Kremer			4992	4696			Mo–Fr 8:00–12:00, Mo, Di 14:00–17:00, Do 15:00–19:00
+23	Dr. Atiya Aras	Pfinztalstraße 56a	Karlsruhe	4994	4714	0721 41891	www.praxis-aras.de	Mo–Di 8:00–13:00, 16:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 16:00–19:00; Fr 8:00–16:00; Sa 8:00–11:00
+79	Die Spiegelfechter	Amthausstraße 17-19	Karlsruhe	4978	4715	0721 4762718	spiegelfechter.de
+40,37	Weiherhofbad	Weiherhof 13	Karlsruhe	4971	4716	0721 1335227	www.ka-baeder.de	Mo–Do 13:00–22:00; Mi, Fr 6:30–10:00, 13:00–22:00; Sa 9:00–20:00; So, Feiertag 9:00–17:00
+78	Orgelfabrik Verein	Amthausstraße 17-19		4978	4716		www.orgelfabrik-verein.de
+86	Orgelfabrik			4979	4717
+79	Theater in der Orgelfabrik	Amthausstraße 19	Karlsruhe	4979	4718	0721 401443	www.theaterinderorgelfabrik.de
+44				4966	4721
+36				4967	4722
+15,17	Dr. med. Volker Schenk (Neurologe)	Marstallstraße 18a	Karlsruhe	4975	4729	0721 9424770	http://www.nap-schenk.de	Mo, Do 8:30–12:30, 14:00–17:00; Di 8:30–12:30, 15:00–18:00; Mi, Fr 8:30–13:30
+39	Weiherhofhalle	Weiherhof 1	Karlsruhe	4971	4730
+3	Frauenärztin Durlach	Ochsentorstraße 4	Karlsruhe	4996	4731		http://frauenaerztin-durlach.de	Mo–Fr 8:00–13:00, Mo, Do 14:00–17:00, Di 14:00–18:00
+1	Zahnheilkunde am Ochsentor Dr. Heil/Iliev	Ochsentorstraße 4	Karlsruhe	4996	4731		www.zahnheilkunde-am-ochsentor.de	Termine nach Vereinbarung
+0	Praxis Atiya Aras	Ochsentorstraße 4	Karlsruhe	4996	4731		praxis-aras.de	Mo–Fr 8:00–13:00, Mo, Di, Do 16:00–18:00
+46				4966	4731
+44				4967	4734
+8	Börner	Pfinztalstraße 26	Karlsruhe	4993	4736		sportorthopaedie-karlsruhe.de	Mo–Fr 8:00–13:00, Mo 14:00–17:00, Di, Do 15:00–17:00
+66	Pfinzgaumuseum	Pfinztalstraße 9	Karlsruhe	4984	4738			Mi 10:00–18:00; Sa 14:00–18:00; So 11:00–18:00
+72	Stadtteilbibliothek Durlach	Pfinztalstraße 9	Karlsruhe	4986	4739		stadtbibliothek.karlsruhe.de/standorte/stadtteilbibliothek-durlach	Mo–Fr 14:00–18:00; Mi 10:00–13:00; Do 13:00–17:00; Feiertag zu
+28	Psychologische Privatpraxis vamos	Jägerstraße 2	Karlsruhe	4994	4739		vamos-praxis.de
+45				4980	4743
+44				4980	4744
+8	Orthopädie Durlach	Pfinztalstraße 7	Karlsruhe	4991	4746	0721 405533		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00; Sa, So, Feiertag zu
+1	Zahnärzte in Durlach			4988	4747			Nach termin
+44				4960	4748
+29	Podologie Durlach	Pfinztalstraße 6	Karlsruhe	4994	4751		www.podologie-durlach.de
+0	Dr. med. Doris Bauer Hausarztpraxis			4982	4756	0721 42159	www.hausarztpraxis-durlach.de	Mo–Di 8:00–11:00, 15:00–18:00; Do 8:00–11:00, 14:00–16:00; Mi, Fr 8:00–11:00; Sa, So, Feiertag zu; nach Vereinbarung
+1	Dr. Joachim Haus			4969	4767	07219414191	zahnarzt-durlach.de	Mo 15:00–19:30; Di 8:30–15:30; Mi 9:00–14:00; Do–Fr nach Vereinbarung
+1	Dr. Rufener	Nonnenbühl 1		4970	4777		www.zahnaerztin-durlach.de	Nach Vereinbarung
+30	Homöopathische Praxis Armin Seideneder	Bergbahnstraße 7	Karlsruhe	4992	4807		www.seideneder.de
+67	Turmberg Terrasse			4972	4850
+67	Turmberg			4969	4855		ka.stadtwiki.net/Turmberg	16. Apr–14. Okt 7:00–20:00; 15. Okt–15. Apr 9:00–16:00
+38,41	Badischer Fußballverband e.V.	Sepp-Herberger-Weg 2	Karlsruhe	4972	4873
+52				4970	4884
+39	Sportschule Schöneck			4981	4896	0721 409040	www.sportschule-schoeneck.de
+46				4985	4919
+44				4954	4920
+49	Waldseilpark Karlsruhe			4968	4922		www.waldseilpark-karlsruhe.de
+60	Schützengesellschaft Durlach e.V. gegr. 1601	Jean-Ritzert-Straße 8		4950	4931	0721 1837950

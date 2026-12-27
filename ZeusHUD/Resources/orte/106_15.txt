@@ -1,0 +1,545 @@
+36				49	4
+46				46	14
+68	Strand am Surwolder Freizeitsee			41	21
+46				20	3667
+1	Dr. med. dent. Peter Oltmann und Ulrike Rolfes	Bahnhofstraße 30		23	4498			Mo–Mi 7:30–12:30, 14:00–17:30; Do 7:30–12:30, 15:00–17:30; Fr 7:30–12:30; Sa, So, Feiertag zu
+45				42	4513
+0	Praxisgemeinschaft für Allgemeinmedizin	Am Kirchplatz 20		42	4556
+4	Kinderarztpraxis Fridtjof M. Heidorn	Am Kirchplatz 20		42	4556
+0,30	Dr. med. H. Josef Schiffgens			41	4568	04494 1233	http://www.praxis-schiffgens.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:30–18:00; oder nach Vereinbarung
+10,0	Dr. med. Markus Arens			40	4569			Mo–Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+40	Hallenbad Bösel			41	4589
+39	Sporthalle Bösel			44	4590
+60	Bürgerschützenverein Bösel e. V.			50	4604		http://www.bsv-boesel.de
+42	TV-Bösel			46	4631
+56	Reit- und Fahrverein Bösel e.V.			10	4666		www.ruf-boesel.de
+67	Aussichtspunkt Moor-Lehrpfad			96	1398
+66	Gedenkstätte Esterwegen	Hinterm Busch 1	Esterwegen	88	1410	05955 988950	www.gedenkstaette-esterwegen.de
+72	Katholische Bücherei Altenoythe	Franziskusstraße 1	Friesoythe	68	2616
+60	Schützenverein Neuscharrel			92	2653
+41	BV Neuscharrel			100	2691
+40	aquaferrum	Thüler Straße 28a	Friesoythe	115	3609	04491 78478 0	www.aquaferrum.de
+46				111	3610
+1	Frank Holubek	Friesoyther Straße 3		57	4532			Mo, Fr 8:00–12:00, 14:00–18:00, Di 8:00–12:00, 14:00–20:00, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Hausarztpraxis Zimmermann	Am Kirchplatz 4		55	4540
+66	Dat Heimathuus	Overlaher Straße 10	Bösel	74	4547		www.dat-heimathuus.de
+65	Am Pallert			75	4553
+45				55	4604
+39	BiB-Arena Bösel	Garreler Straße 11	Bösel	58	4610
+67	Feldherrenhügel			207	1456
+33	Clever fit			204	3527
+22	St.-Marien-Hospital			219	3544	04491 940 0	www.marienstift-friesoythe.de/st--marien-hospital
+23	Thomas Hanisch			198	3545
+23	F.-P. Zimmermann			198	3546
+30,25	Chiropraxis Sharaf Beitar	Heinrich-von-Oytha-Straße 1	Friesoythe	212	3550	04491 4529	praxis-beitar.de
+86	Jugendtreff			241	3557
+23	Implantat-Zentrum			216	3566
+1	Dr. Balaom Mundgesund Friesoythe	Bürgermeister-Krose-Straße 5	Friesoythe	216	3567	04491 3029	mundgesund-friesoythe.de	Mo–Fr 8:00–19:30; Sa 8:00–15:00; So, Feiertag zu
+33	Prime	Bahnhofstraße 8	Friesoythe	229	3574	04491 8673470	www.prime-sportclub.de	Mo–Fr 8:00–22:00; Sa, So 8:00–16:00; Feiertag 9:00–13:00
+73	Musikschule Breer			200	3575	05955 1234	musikschule-breer.de	Unterrichtsstunden nach Absprache
+1	Zahnarztpraxis Friesoythe	Thüler Straße 1b	Friesoythe	183	3576	04491 4544	www.zahnarztpraxis-friesoythe.de	Mo 12:00–19:00; Di 8:00–16:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+77	VHS Cloppenburg - Außenstelle Friesoythe	Moorstraße 12	Friesoythe	196	3577			Mo, Do, Fr 10:00–12:00; Mi 17:00–19:00; Feiertag, Di, Sa, So zu
+28,16	Marc-Oliver Tobien			199	3577			Termine nach Vereinbarung
+28	Annika Staneck	Moorstraße 2	Friesoythe	201	3580	04491 9398550		Termine nach tel. Vereinbarung
+6	Dr. Rießelmann	Am Hollgraben 2	Friesoythe	180	3582	04491 3026	www.augenarzt-dr-riesselmann.de	Mo, Di, Do, Fr 9:00–12:00, Mo, Di, Do 15:00–17:00; und nach Vereinbarung
+66	Postgeschichtliches Museum	Lange Straße 1a	Friesoythe	203	3583	04491 1442	pgmu-friesoythe.de	März–Okt Mo–Fr 8:00–11:30; Nov–Feb Besichtigung nach vorheriger Anmeldung 04491 1442
+72	Bücherei Franziskushaus			199	3589
+33	Körper Formen			206	3597
+4	Dr. med Jörg Haupt	Burkamp 17		226	3606
+10	Gemeinschaftspraxis Drs. Kellermann & Hayduk	Gerichtsstraße 6	Friesoythe	202	3610	04491 93310	www.praxis-kellermann-hayduk.de	8:00–12:00, 15:00–19:00
+15	Paulina Banaszczyk	Kirchstraße 23		224	3610			Mo–Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa–So zu
+10	Grzegorz Banaszczyk	Kirchstraße 23		224	3611			Mo–Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+7	HNO Zentrum Oldenburger Münsterland	Kirchstraße 31	Friesoythe	231	3614		hno-om.de	Mo–Di, Do 8:30–12:30, 14:00–17:00; Mi, Fr 8:30–12:30; Sa–So, Feiertag zu
+52				167	3617
+36				166	3617
+1	Dr. H. Meyer	Am Hellegarten 2	Friesoythe	197	3619			Mo 14:00–19:00; Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–13:00
+87	Kreis der Freunde & Förderer des Don Bosco Kindergartens Friesoythe			165	3714
+50	Spielplatz + Skaterbahn "Großer Kamp West"			270	3513
+38,42	Tennisverein Friesoythe			284	3514
+46				279	3524
+38	HSG Vereinsheim			275	3530
+33	Dat Sporthuus			287	3547
+1	Weigelt Zahnärzte	Scheefenkamp 2	Friesoythe	256	3553	04491 9330505	www.schoenezaehne-friesoythe.de	Mo, Mi 8:15–14:00; Di 8:15–13:00, 15:00–19:00; Do 8:15–13:00, 15:30–19:00; Fr 8:15–13:00; nach Vereinbarung; Sa, So, Feiertag zu
+1	Dr. Carolin Degener			312	3564	04491 9330499		Mo 8:00–12:30, 14:00–18:00; Di, Do 8:00–12:30, 14:00–19:00; Mi, Fr 8:00–12:30; Sa, So, Feiertag zu
+10	Dr. med Annette Gründing und Dr. med Thorsten Pancratz	Bookgastweg 67	Friesoythe	315	3566	04491 40202	www.zahnarztpraxis-dr-carolin-degener.de	Mo 8:00–13:00, 16:00–19:00; Di, Do 7:30–13:00, 16:00–18:00; Mi, Fr 7:30–13:00, 16:00–18:00; Sa, So, Feiertag zu
+72	Ev.-öff. Bücherei Friesoythe	Grüner Hof 29	Friesoythe	253	3674
+72	Kath. öffentl. Bücherei Sedelsberg	Kaplan-Meyer-Straße 3	Saterland	438	2392
+39	Turnhalle Sedelsberg			432	2396
+38,60	Schützenverein Sedelsberg v.1920	Moorgutsweg 5a	Saterland	379	2410	04492915953	www.schuetzenverein-sedelsberg.de
+45				356	2431
+50				359	2434
+36				356	2443
+1	Dr. Wahlmann und Kollegen	Hauptstraße 2b		370	2452			Mo 10:00–17:00; Di 12:00–18:00; Mi 8:00–14:00; Do 13:00–19:00; Fr 8:00–13:00; Sa–So, Feiertag zu
+44				391	3754
+45				391	3756
+11,10,0	Praxis am Glockenturm	Kellerdamm 4	Friesoythe	362	3790	044913259		Mo–Di 8:00–18:00; Mi 8:00–12:00; Do 8:00–18:00; Fr 8:00–12:00; Feiertag zu
+1	Christoph Kreilkamp	Schulstraße 10	Friesoythe	387	3810	04491 91955 4	zahnarzt-kreilkamp.de	Mo 10:00–12:00, 16:00–19:00; Di 8:00–12:00, 16:00–19:00; Mi, Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+44				396	3822
+24	Jens Michels	Beethovenstraße 7	Friesoythe	381	3831	04491 938176		Mo–Do 8:00–19:00; Fr 8:00–13:00
+44				409	3856
+38,60	Schützenverein Altenoythe e.V.			374	3877		http://www.schuetzenverein-altenoythe.de
+39	SV Altenoythe			373	3993
+24		Asternstraße 26	Saterland	477	2454
+67	Aussichtsturm			575	2944
+66	Mühlen- und Heimatmuseum Scharrel			706	2058
+72	Kath. öffentliche Bücherei Scharrel	An der Kirche 8	Saterland	694	2076
+56	Seelter Houngstestaal Loanghoarst	Knülke 2	Saterland - Seelterlound	724	2110	04492921017	http://seelterhoungstestaalloanghoarst.de
+38	SC Kampe-Kamperfehn	Röbkenberg 4a	Friesoythe	825	3428
+39	Sportclub Kampe-Kamperfehn e.V.			820	3444
+39	TuS Süddorf-Edewechterdamm			842	4455
+38	TuS Süddorf-Edewechterdamm e. V. v.1937			847	4458
+60	SV Edewechter Damm v. 1937			850	4459
+38,60	Schützenverein "Tell" Hollen e.V.			918	1954	04498 925515
+38,60	SV Reekenfeld-Kamperfehn	Buchenstraße 4	Barßel	932	2835
+38,60	Schützenhalle Schützenverein Reekenfeld-Kamperfehn	Buchenstraße 4	Barßel	932	2835
+57	Bootsclub Kamperfehn e. V.	Kanalstraße Nord	Friesoythe	890	2970
+44				853	3025
+56	Reiterhof Schmiemann	Königsrolle 16	Friesoythe	931	3189		www.reiterhof-schmiemann.de
+38,60	Schützenverein Ahrensdorf e.V.			923	3992		derasb.de/schuetzenbund/schuetzenvereine/sv-ahrensdorf/
+41	TSG Husbäke			859	4890
+39	Turnhalle	Zur Turnhalle 4	Edewecht	862	4896
+60	Schützenverein Husbäke e.V.	Zur Turnhalle 1B	Edewecht	862	4905		derasb.de/schuetzenbund/schuetzenvereine/sv-husbaeke/
+42	Tennisverein Saterland	Mootzenstraße 15	Saterland	992	1777
+72	köb			1013	1786			Di 17:00–18:30
+0	Haasnoot	Schulstraße 8	Saterland	1001	1787			Mo 8:30–12:00, 16:30–19:00; Di, Do 8:30–12:00, 16:30–18:00; Mi, Fr 8:30–12:00; Sa–So zu
+40	Freizeitbad Saterland	Schulstraße 7	Saterland	982	1791
+0,10	Dr. med. W. Schmidt, C. Gerdesmeyer	Marktstraße 6	Saterland	1025	1802			Mo, Di 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 16:00–19:00; Sa, So, Feiertag zu
+1	Dr. Balaom Mundgesund			1010	1806			Mo–Fr 8:00–13:00, 15:00–18:00; Sa, So, Feiertag zu
+39	Saterland-Stadion			980	1812
+1	Galina Segal	Hauptstraße 497	Saterland	1000	1821
+24	Vitality			999	1831			Mo–Do 8:00–19:00; Fr 8:00–18:00; Sa–So, Feiertag zu
+64	Seelter Reptilienhuus			1035	1988		seelter-reptilienhuus.de
+86	Jugend- und Kulturzentrum Rhauderfehn e.V.	Kirchstraße 1	Rhauderfehn	1080	794	04952 9974010	www.jukz-rhauderfehn.de	Ist unregelmäßig und abhängig von der Initiative der Jugendlichen
+87	Alte Volksschule II / Vereins und Gemeindezentrum	Kirchstraße 221	Ostrhauderfehn	1135	1185
+38,60	Schützenvereine Ostrhauderfehn e.V	Kirchstraße 221	Ostrhauderfehn	1136	1188		www.schuetzenverein-ostrhauderfehn.de
+33	aktiv fitnessclub Studio Ramsloh	Ferdinand-Porsche-Straße 2	Saterland	1128	1691	04498 7501	www.fitnessclub-aktiv.de/unsere-studios/ramsloh.html	Mo–Do 8:00–22:00, Fr 8:00–21:00, Sa–So 10:00–16:00
+62	Kartbahn	Industriestraße 8	Saterland	1079	1695	04498 91030	http://www.ramsloh-karting.de
+38	SV Viktoria Elisabethfehn	Kuckuckstraße 1a	Barßel	1196	2438	04499 919636	www.svv-efehn.de
+45				1234	2442
+72	KÖB - St. Ansgar Elisabethfehn-Süd	Ramsloher Straße 6	Barßel	1201	2473		www.stansgarbarssel.de/einrichtungen/buechereien
+56	Reiterhof Sieve			1161	2599
+38,42	Tennisheim			1220	3051
+65	Barfußpark Harkebrügge	Am Fuhrenkamp 1a	Barßel	1219	3112	044927079835	www.barfusspark-harkebruegge.de
+1	Matthias und Kerstin Koch	Dorfstraße 20	Barßel	1214	3178			Mo, Di, Fr 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Do 10:00–12:00, 14:30–20:00; Feiertag zu
+0	Gemeinschaftspraxis Treiling / Staack	Am Karlsberg 2	Barßel	1158	3239	0449792400		Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+60	Schützenverein Tell Scheps e.V.			1241	4241		www.tell-scheps.de
+39	Stadion Edewecht			1208	4684
+46				1200	4690
+42	Tennisclub Edewecht			1218	4696		www.tcedewecht.de
+40	Frei- und Hallenbad Edewecht			1200	4699			Mai–Sep: Mo–Fr 6:00–21:00, Mai–Sep: Sa 7:00–18:00, Mai–Sep: So 8:00–18:00
+78	Haus der Begegnung			1245	4809
+67	Aussichtsturm			1157	4826
+45				1212	4832
+39	Schulsporthalle			1208	4839
+86	Jugendzentrum			1225	4901			Di 15:00–18:00; Mi, Do 16:00–17:30
+41	Sportplatz des VfB Rajen	Rajen 159	Rhauderfehn	1294	197
+1		Schwarzmoorstraße 8	Rhauderfehn	1338	361
+50				1267	1141
+42	Tennisverein Ostrhauderfehn-Idafehn	Utender Damm 4	Ostrhauderfehn	1303	1371		www.tvoi.de
+38,41,39	TSV Ostrhauderfehn	Utender Damm 6	Ostrhauderfehn	1301	1398		www.tsv-ostrhauderfehn.de
+39	Sportzentrum SV Strücklingen			1268	1634
+72	Kath. öffentl. Bücherei St. Georg Strücklingen	Kolpingstraße 2b	Saterland	1250	1675			Do 16:00–17:30; So 10:30–12:30; Schulferien zu
+66	Waagehäuschen	Oldenburger Straße	Barßel	1315	2352		www.barssel-saterland.de/torfkokswerk-in-elisabethfehn/50611
+45				1288	2379
+44				1293	2380
+38,60	Schützenhalle Elisabethfehn	Oldenburger Straße 65b	Barßel	1263	2414
+38,60	Schützenverein Elisabethfehn	Oldenburger Straße 65b	Barßel	1263	2416	044999358383	www.efehn.de
+67	Landschaftsfenster Mühlen			1301	3803
+38,41	VfL Edewecht			1304	4754		www.vfl-edewecht.de
+41,48	Edewechter Sportzentrum			1306	4757
+33	redfit			1266	4797
+38,60	Schützenverein Edewecht			1279	4833
+72	Ev.-luth. Kirchengemeinde "Haus der offenen Tür" mit Gemeindebücherei			1300	4859			Mo 15:30–17:30, Di 15:30–17:30, Do 15:30–17:30, Fr 15:30–18:30, Sa 9:30–12:00
+1	Zentrum für Zahnmedizin Edewecht Dr. Wahlmann & Kollegen	Oldenburger Straße 13	Edewecht	1266	4877	04405 2084001	www.zahnzentrum-edewecht.de	Mo–Fr 7:00–19:30
+33	aktivo fitnessdiscounter			1375	704
+66	Fehn- und Schiffahrtsmuseum (Villa Graepel)	Rajen 5	Rhauderfehn	1354	718	04952 952708	fehn-schiffahrtsmuseum.de	Mi, Do, Fr, So 11:00–17:00
+23	Onkologische Praxis	Rhauderwieke 3	Rhauderfehn	1366	720		onkologie-westerstede.de/praxen/
+10	Praxis Dr. Richter-Klug	Rhauderwieke 3	Rhauderfehn	1366	723	04952 2173
+6	Augenrzt Dr. Scheffler	Rhauderwieke 3	Rhauderfehn	1367	724	04952 828900		Mo, Di, Fr 8:00–12:00; Do 9:00–12:00; Feiertag zu
+23	MCR	Rhauderwieke 3	Rhauderfehn	1367	725
+0	Dr. med. Ennno Mammen	Rudolf-Eucken-Straße 33	Rhauderfehn	1406	734
+52	Boule-Platz			1388	871		http://www.cafe-rhauderfehn.de
+24	Refit	Schulstraße 170a	Ostrhauderfehn	1431	1064	04952 8905533
+24	Physio Vital - Körperkraft	Hauptstraße 50	Ostrhauderfehn	1394	1097	04952 8295647
+23	Hansjörg Kröger	Hauptstraße 50	Ostrhauderfehn	1394	1099	04952 5543
+8	MVZ Ostrhauderfehn	Hauptstraße 72	Ostrhauderfehn	1397	1130
+1,2	Fachklinik für Zahnheilkunde	Hauptstraße 71	Ostrhauderfehn	1392	1141	04952 951540		Mo–Fr 8:00–20:00; Feiertag zu
+1	Zahnärztliche Gemeinschaftspraxis	Hauptstraße 75	Ostrhauderfehn	1394	1145
+28	Psychologische Praxis Andrea Franke	Wilhelmine-Siefkes-Straße 10	Ostrhauderfehn	1424	1152
+1	Tido Jan Harders	Offenbachstraße 6	Ostrhauderfehn	1381	1170
+23	Okechukwu Isaac Opurum	Hauptstraße 134	Ostrhauderfehn	1407	1235	04952 8288070
+26	Ergotherapie Gesa Meyer-Brüna	Liebigstraße 18	Ostrhauderfehn	1385	1273
+0	Hausarztpraxis Noseleit	Hahnstraße 34	Ostrhauderfehn	1365	1276	04952 8024760	www.hausarztpraxis-noseleit.de
+26	Ergotherapie Sabrina Einhaus	Idafehn-Mitte 1D	Ostrhauderfehn	1388	1324	04952 8909870	praxis-ostrhauderfehn.de	Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+24	Physiopraxis van der Meulen	Idafehn-Mitte 3	Ostrhauderfehn	1386	1326	04952 5000	http://physiopraxis-vandermeulen.de	Mo–Fr 8:30–12:00, ab 14:30
+0	Hausärztezentrum Idafehn			1393	1330
+0	Hausarztpraxis Graef	Hauptstraße 200	Ostrhauderfehn	1404	1355
+87	Stamm Tjalken			1404	1365
+56	Julias Ponyhof	Am Ponyhof 2	Bad Zwischenahn	1439	4389
+54	Minigolfanlage Dänikhorst	Am Ponyhof	Bad Zwischenahn	1442	4396
+73	Musikschule Takt und Ton	Rhauderwieke 101	Rhauderfehn	1460	641		musikschule-tut.de
+36				1535	1413
+10	Dr. med Karl Meiners			1511	2100			Mo–Fr 10:00–12:00; und nach Vereinbarung
+66	Moor- und Fehnmuseum Elisabethfehn	Oldenburger Straße 1	Barßel	1513	2127	044992222	http://www.fehnmuseum.de	15. März–31. Okt: Di–So 10:00–18:00; Feiertag 10:00–18:00; nach Vereinbarung
+38,41,44,46	SV Viktoria Elisabethfehn	Schleusenstraße 4a	Barßel	1511	2159	04499919636	www.svv-efehn.de	Do 20:00–22:00; Dez - Jan zu
+66	Tollhus up´n Wurnbarg	Wittenberger Straße 14	Edewecht	1478	3658	044056970	www.edewecht-touristik.de/poi/freilichtmuseum-tollhus-upn-wurnbarg
+50				1622	275
+42	TuS Collinghorst Tennis			1610	282
+33	RedFit	Jahnstraße 8	Barßel	1638	2530
+38,41	Clubhaus STV Barßel e.V.	Feldstraße 1B		1631	2559
+60	Schützengilde Barßel e.V.	Buchenallee 1A	Barßel	1640	2563		http://www.xn--schtzengilde-barssel-rec.de
+38	Vereinsheim Tus Ekerm	Im Vieh 6a		1554	4839
+38,60	Schützenverein Ekern seit 1919			1582	4968		http://www.sv-ekern.de
+84	Fischereiverein Barßel			1691	2320
+67	Aussichtsturm			1692	2322
+86	Jugend- und Begegnungszentrum Barßel	Westmarkstraße 3c	Barßel	1660	2372	04499 937205	www.jubz-barssel.de	Mo–Fr 15:00–20:00
+42	Tennisverein Barßel e.V.			1680	2403
+50				1665	2404
+24	ba Vital Hus	Lange Straße 2		1693	2415	04499 9261130	www.ba-vital-hus.de	Mo–Di, Fr 8:00–12:00; Mi–Do 14:00–18:00
+38,57	Ruderverein Barßel			1660	2430
+72	Pfarrbücherei St. Ansgar Barßel	Marienstraße 12	Barßel	1700	2431
+23	Gesundheitszentrum St. Elisabeth Stift	Lange Straße 38	Barßel	1671	2452
+3	Dr. Irina Kluck			1706	2488
+53	Bowling Center Barßel	Ammerländer Straße 31	Barßel	1715	2499		www.bowlingcenter-barssel.de	Mo–Di zu; Mi–Do 16:00–23:00; Fr 14:00–3:00, Sa 14:00–3:00, So 14:00–23:00
+52				1705	4651
+38,60	Schützenverein Ohrwege e.V.			1705	4656		derasb.de/schuetzenbund/schuetzenvereine/sv-ohrwege/
+35	Tora Hombu Dojo	Am Busch 20	Bad Zwischenahn	1713	4993		tora-ryu.de
+46	S.V. Potshausen			1835	1123
+86	Evangelische Jugend	Potshauser Straße 18	Ostrhauderfehn	1850	1123	049579287144
+67	Landschaftsfenster Tange			1781	2249
+38,60	Schützenverein Godensholt			1754	3251		sv-godensholt.de
+39	Sporthalle Godensholt	Edewechter Straße 2	Apen	1751	3264	04409 552
+46				1789	4968
+50				1785	4974
+45				1789	4979
+44				1788	4989
+40	'Hallenbad'			1794	4991
+44				1778	4991
+86	Jugendzentrum Stellwerk	Pastor-Schulze-Straße 3	Bad Zwischenahn	1827	4999	04403 1752	www.jz-stellwerk.de
+86	Bürgerhaus Backemoor	Groot Karkweg 1	Rhauderfehn	1880	267
+39	S.V. Potshausen	Potshauser Straße 11	Ostrhauderfehn	1871	1120
+53	Kegelbahn			1873	1123
+39	Schulsporthalle Nordloh			1856	2614
+79	Freilichtbühne Howiek			1872	3936
+7	Dr. med. Ulf Burmeister - Facharzt für HNO	Weetkornstraße 18A	Bad Zwischenahn	1928	4771	04403 4428	hno-badzwischenahn.de	Mi, Do 8:00–12:00; Mo 10:30–12:00, 13:30–18:00; Di 9:30–12:00
+80	Motormühle Rostrup	Alpenrosenweg 1	Bad Zwischenahn	1923	4829	04403 620438
+39	Schulsporthalle			1905	4836
+44				1909	4840
+23	Praxis Dr. Jan-P. Berner			1927	4861			Mo 8:00–14:00, Di–Fr 8:00–12:00, Di, Do 16:00–19:00
+42,40	TV Grün-Weiß Bad Zwischenahn			1872	4939
+38,40	Clubheim TV Grün-Weiß Bad Zwischenahn	Am Delf 28	Bad Zwischenahn	1877	4941
+40	Badepark			1869	4984		www.bad-zwischenahn.de/de/leben-in-bad-zwischenahn/freizeit-sport/Badepark.php	Mai–Okt
+42	Tennishalle TV Ocholt	Mittelstroth 5	Westerstede	1981	3845
+0	Hausarztpraxis Peitzmeier & Remmert	Godensholter Straße 2	Westerstede	2020	3853		www.peitzmeier-remmert.de
+86	Jugendzentrum Ocholt	Am Bahnhof 2	Westerstede	2025	3873		www.juz-ocholt.de
+38,60	Schützenverein Ocholt-Howiek e.V.			1998	3980		sv-ocholt-howiek.de
+38	SG am Meer	Elmendorfer Damm 18	Bad Zwischenahn	2032	4825		www.sgammeer.de
+38	Sportanlage in Rostrup	Elmendorfer Damm 18	Bad Zwischenahn	2031	4826
+38,60	Schützenverein Rostrup	Elmendorfer Damm 16	Bad Zwischenahn	2026	4835		www.schuetzenverein-rostrup.de
+67	Blick auf den See			2000	4851
+65	Park der Gärten			2008	4895	04403 8196 0	www.park-der-gaerten.de
+55	Golfclub am Meer			2045	4930
+50				2111	1400
+39	Tus Detern e.V.			2099	1615
+1	Dr. Dominik Rindermann	Westerlandstraße 29	Detern	2121	1619	04957 990316	http://rindermann.g-o-z.de	Mo, Di, Do 8:00–13:00, Mo, Do 14:30–18:00, Di 14:00–16:00, Mi, Fr 8:00–14:00
+30	Karl-Heinz Peper - Heilpraktiker und Dozent für Naturheilkunde	Wördestraße 16	Detern	2092	1779	04957 8625	www.naturheilpraxis-peper.de/index.htm
+67	Ausdeichungsfläche am Aper Tief			2051	2233
+67	Aussichtsturm West Aper Tief			2106	2708
+63	Modellflugplatz vom Modellbauclub Ocholt-Howiek			2063	3530		www.mbc-ocholt.de
+56	Reithalle			2121	3854
+40	Luftsportverein Oldenburg - Bad Zwischenahn e.V.	Ebereschenstraße 7	Westerstede	2084	4788
+55	Golfclub am Meer			2092	4924
+60	Ostfriesischer Jagd- und Wurftaubenclub Loga e.V.			2237	303
+62	Kartbahn Stickhausen			2212	1409
+1	Waldemar Markus	Schillerstraße 1	Apen	2170	2555		za-markus.de
+39	Mehrzweckhalle Augustfehn			2197	2562
+86	Bürgerschule Augustfehn	Mühlenstraße 25A	Apen	2189	2569	04489 3513	www.buergerschule.com
+46				2224	2572
+39	Turnhalle IGS OBS Augustfehn Schulstraße	Schulstraße 2A	Apen	2224	2611
+46				2231	2611
+50				2247	2619
+65	base of fun - LaserTag-Arena	Hauptstraße 406	Apen	2152	2692	04489 9419533	www.base-of-fun.de
+33	redfit fitness & sports Augustfehn	Marktstraße 4	Apen	2166	2719
+79	Männeken-Theater & Annes Bühne	Hauptstraße 377	Apen	2164	2745	04489 3194	www.maenneken-theater.de
+40	Freibad Hengstforde			2175	2849
+84	Sportfischer-Verein Apen e.V.	Zur Festung 18	Apen	2197	2974	04489 5130	www.sfv-apen.de
+38,60	Schützenverein Apen von 1900 e.V.			2198	2976	04489 5507	sv-apen.de
+24	Praxis für Physiotherapie Ansvee Harpain			2181	3036
+8,19	Praxis Dr. Rüter	Traubenweg 1a	Apen	2184	3040	04489 9425803	http://praxis-dr-rueter.de
+66	Schinkenmuseum	Hauptstraße 212	Apen	2180	3048	04489 6501	schinkenmuseum.de
+39	Sporthalle Apen			2196	3057
+87	Motorradfreunde Apen e.V. seit 1974			2226	3064
+1	Lutovsky, Frank	Sonnenweg 4	Apen	2187	3083
+66	Landwirtschaftsmuseum Behlen			2153	3654
+56	Mühlenhof			2190	3868		http://www.muehlenhof-pony.de
+56	Fehnstall Apen	Hinterm Esch 4	Apen	2297	2404	04489 941960	www.fehnstall.de
+38,60	Schützenverein Augustfehn-Bokel e.V.			2274	2480		derasb.de/schuetzenbund/schuetzenvereine/sv-augustfehn-bokel/
+30	Naturheilpraxis Hildegard Janke	Bußweg 8	Westerstede	2280	3981	04488 1562
+65	Landerlebnis Janßen	Seghorner Weg 6	Westerstede	2326	4392	04488 8420071	landerlebnis.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00; Nov–März: Fr–So, Feiertag 10:00–18:00
+56	Pony und Ferienhof Jaspers	Fikensolterfeld 3	Westerstede	2339	4405	04488 3427	www.ponyhof-jaspers.de
+56	Sportpferde Brune	Stubberei 6	Westerstede	2254	4675		www.gestuet-brune.com
+38,60	Schützenverein Loga e.V.	Mühlenweg 7	Leer (Ostfriesland)	2405	74
+75	Tanzschule Schmitt	Am Damm 1a		2429	191
+39	Blau Weiß Filsum e.V.	Osterende 25	Filsum	2423	1240
+45				2432	1247
+24	Praxis van der Meulen &Bock			2418	1271
+67	Aussichtsplattform			2371	2578
+56	Trainingsplatz des Ammerländer Reitclubs			2373	4289
+46,45	Fortuna Logabirum			2536	213
+39	SV Nortmoor			2502	595
+46				2511	607
+56	Fahr- u. Reitverein Filsum u.U.			2498	1254
+30	Heilpraktiker Anton Park	Zum Wallacker 1	Uplengen	2544	2150	04489 942670
+39	Hössen Sporthalle			2543	4134
+39	Hössen-Sportanlage			2547	4135
+46				2550	4135
+40	Hössen Schwimmbad	Jahnallee 2	Westerstede	2540	4139
+50				2548	4142
+86	Zentrum für Kinder und Jugend	An der Hössen 22	Westerstede	2550	4148	04488 6098
+23	Onkologie Westerstede	Kuhlenstraße 53d	Westerstede	2536	4173	04488 5218880
+20	Radiologie Westerstede	Kuhlenstraße 53b	Westerstede	2536	4175
+44				2537	4266
+1	Dr. Uwe Hollinderbäumer			2544	4281
+1	Dr. Schütz			2512	4294
+23	Dr. Matthias Kreft			2547	4303
+60	Schützenverein Westerstede e.V.	Süderstraße 2a	Westerstede	2509	4343		derasb.de/schuetzenbund/schuetzenvereine/sv-westerstede/
+46				2545	4367
+39	Schulsporthalle Brakenhoffschule			2543	4373
+1	Feldmann, Rainer	Goethestraße 15	Westerstede	2521	4387	04488 73377
+67	Landschaftsfenster Rhododendron			2461	4477			Immer offen
+56	Ebkenhof - Reit- und Pensionsstall	Eibenstraße 9	Westerstede	2594	3345	04488 840796	www.ebkenhof.de
+52	Pétanque WBT Westerstede			2570	4139		www.westerstederbouletreff.de
+38	FSV Westerstede	An der Hössen 24	Westerstede	2551	4144
+28	Klinik für Psychosomatische Medizin und Psychotherapie	An der Hössen 23	Westerstede	2567	4160	0441 9615 1611
+21	Gemeinschaftspraxis Nierenzentrum Ammerland			2573	4167	04488 8441 0	www.dialysewesterstede.info	Mo, Mi, Fr 6:30–16:00; Do, Di, Sa 6:30–13:30
+23	Zentrum für Strahlentherapie und Radioonkologie	An der Hössen 34	Westerstede	2574	4170	04488 8423266	strahlentherapie-nord.com	Mo–Do 7:30–16:00, Fr 7:30–14:00, Feiertag zu
+23	Ammerland-Klinik			2584	4175	04488 50 0	www.ammerland-klinik.de
+23	Bundeswehrkrankenhaus Westerstede			2577	4184		www.bwkrankenhaus.de/de/bundeswehrkrankenhaus-westerstede
+22	Klinikzentrum Westerstede			2583	4185	04488 50 0		Immer offen
+66	Ammerländer Spielzeugmuseum	Kuhlenstraße 17	Westerstede	2560	4221		www.xn--ammerlnder-spielzeugmuseum-lhc.de
+1	Dr. Niels Götzke	Lange Straße 31	Westerstede	2580	4223
+1	Gemeinschaftspraxis Meißner, Feth & Efkes			2568	4234		www.zahnaerzte-westerstede.de
+23	Lübbehusen & Strangmann			2576	4237
+23	Schmidt / Scheepker / Fortmann	Lange Straße 23	Westerstede	2576	4238	04488 2474		Mo 8:00–13:00, 15:30–18:00; Di 8:00–13:00, 15:30–18:00; Mi 8:00–13:00; Do 8:00–13:00, 15:30–19:00; Fr 8:00–13:00
+29	Das Fußstübchen			2573	4248
+72	Stadtbücherei Westerstede	Poststraße 7	Westerstede	2561	4257
+24	Physikalische Therapie Jens Machens			2572	4266
+0	Hausärztliche Gemeinschaftspraxis Am Rechter			2589	4280
+45	Basketballplatz Oberschule Westerstede			2640	4282
+26	Ergotherapie Maren Hedemann			2588	4282
+23	Praxis Lars Oldsen	Kirchenstraße 20	Westerstede	2589	4307		www.praxis-oldsen.de
+77	Volkshochschule	Am Esch 10	Westerstede	2624	4315		www.kvhs-ammerland.de/startseite
+73	Musikschule Ammerland	Am Röttgen 60	Westerstede	2624	4315
+38	Vereinsheim SG Gießelhorst-Hüllstede 1978 e.V.	Am Sünderkamp 5a	Westerstede	2647	4477
+55,54	Minigolf Sonnenhof			2587	4494
+87	DRK Bereitschaft Westerstede			2608	4505
+56	Reiterhof Zimmer	Siebenbergen 107		2712	137		www.freizeit-reiterhof.de
+41	TSV-Lammertsfehn e.V.	Kielweg 4	Filsum	2666	1730
+56	Reit- und Fahrstall Jelden GbR	Kürvenweg 11A	Uplengen	2704	2646
+33	Redfit Westerstede			2662	4387
+1	Dr. Steffen Hartleib	Süderstraße 42	Holtland	2755	815	04950 990102
+39	Indoor Sporthalle SV Holtland e. V.	Schulstraße 2	Holtland	2771	840
+65	Wasserpark Hasselt			2767	1276			Immer offen
+60	Schützenverein Linswege-Petersfeld v.1924	Zum Hullen 44B	Westerstede	2814	4774		derasb.de/schuetzenbund/schuetzenvereine/sv-linkswege-petersfeld/
+39	Sportplatz SV Holtland			2886	743
+68	FKK-Bereich Großsander			2922	3205
+67	Aussichtsturm			2946	3248
+65	Bienenpark Hollriede	Leerer Straße 28	Westerstede	2919	3680	04488 6940
+56	Reithalle Felde			2935	4370	0170 8647065
+33	Fitnessstudio 24/7 Moormerland	Dr.-Warsing-Straße 295	Moormerland	3018	72	04954 942634	www.247moormerland.de	Immer offen
+1	Dr.Peter Schuberth	Im Brink 11	Hesel	2999	953		www.zahnarzt-schuberth.de
+26	Praxis für Ergotherapie	Im Brink 17	Hesel	2985	957		www.ergo-hesel.de
+19	Dr. Veit	Brinkweg 2a	Hesel	2978	961	04950 9957870	dr-veit.eu
+23	Dr. Enno Grebe	Mühlenstraße 14	Hesel	3010	973
+1	Arend Duis	Raiffeisenstraße 28	Uplengen	3016	2515
+24	Johnny van Dijk	Gerhart-Hauptmann-Straße 18	Moormerland	3084	10
+1	von der Kaus	Dr.-Warsing-Straße 187	Moormerland	3107	20			Mo–Di, Do 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:00
+30,25	Matthias von Ehrenstein	Dr.-Warsing-Straße 220	Moormerland	3079	50
+0	Hausarztpraxis Dr. Liebsch	Dr.-von-Jhering-Straße 5	Moormerland	3092	51			Mo 6:30–11:00, 15:30–17:30; Di–Fr 6:30–11:00; Mi zu; Feiertag zu
+87	Gasthuus	Möwenstraße 2	Moormerland	3149	148	0152 22673740
+29	Fußpflege Immken	Altebeek Siedlung 2	Moormerland	3066	312	04954 938671
+60	Schieß-Stand			3089	383
+40	Schwimmbad Hesel	Rüschenweg 1a	Hesel	3082	874		schwimmbad.hesel.de	Mo zu; Di 18:30–21:30; Mi 16:30–18:30; Do 17:30–20:30; Fr 18:30–20:30; Sa 13:30–18:00; So 8:00–12:00
+26	Praxis für Ergotherapie			3061	899	04950 995823	http://www.ergotherapie-hesel.de
+27	Praxis für Logopädie	Kirchstraße 26	Hesel	3061	899	04950 995835
+21	Nephrologische Gemeinschaftspraxis und Dialyse	Stikelkamper Straße 9	Hesel	3060	922	04950 805888 0	www.dialyseleer.de	Mo, Mi, Fr 7:00–18:00; Di, Do, Sa 7:30–13:00
+60	Schützenverein Hesel			3068	950
+23	Dr. med. Gerhard Motz			3087	953			Mo, Do 8:30–12:00, 16:30–19:00; Di–Mi, Fr 8:30–12:00
+73	freie Musikschule			3101	954	04950 3545
+25	Praxis für Osteopathie Dr. Anja Bouman	Friedewaldstraße 39	Hesel	3102	1000
+39	TSV Hesel e. V.			3129	1015
+31	Massagepraxis Janshen	Schützenstraße 13	Uplengen	3122	2388	04956 1203
+38	Vereinsheim VFB Uplengen e.V.	Höststraße 7	Uplengen	3059	2422
+23	Dres. Grebe & Arends	Höststraße 6	Uplengen	3060	2434
+23	Dr. med. Stefan Brettschneider	Alter Postweg 59	Uplengen	3054	2439			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+23	Dr. med. Rainer Loysa	Alter Postweg 44	Uplengen	3052	2449	04956 4383		Mo–Di 9:00–12:00, 15:00–17:00, Mi 9:00–12:00, Do 9:00–12:00, 15:00–19:00, Fr 9:00–12:00
+60	Uplengener Schützenverein e.V.	Schützenstraße 7	Uplengen	3071	2455
+23	Dr. med. Rühle-Klingenstein			3057	2468
+52				3055	2507
+86	Upkamer Uplengen	Bismarckstraße 17	Uplengen	3084	2536		uplengen.de/Upkamer/
+1	Dr.Udo Sitnikow	Alter Postweg 112	Uplengen	3081	2561
+23	Bendermacher / Dr. Riegel	Alter Postweg 138	Uplengen	3087	2608
+56	Mariannenhof			3113	4152		www.reiterferien-mariannenhof.de
+38,42	Vereinsheim SG Halsbek - Tennisabteilung			3106	4181
+60	Schützenverein Halsbek e.V.	Wittenheimstraße 59	Westerstede	3101	4183		www.halsbeker-schuetzenverein.de
+39	Sportpark SG Halsbek			3107	4190
+55	Swin Golf Friesland Klosterhof Jührden			3106	4731	04488 983959
+24,25	Heikens - Osteopathie und Physiotherapie	Rudolfswieke 41	Moormerland	3197	277	04954 9559927
+56	Uplengener Reit- und Fahrverein e.V.	Dorfstraße 19	Uplengen	3255	2273	04956 3745	www.ruf-uplengen.de
+39	SV Stikelkamp			3391	582
+41	Sportplatz Neufirrel			3432	1952
+38,44	TTC Neudorf	Neudorfer Straße 3	Uplengen	3439	2647	04956 2175
+87	Dorfverein Bagband	Harmsweg 3	Großefehn	3486	1053
+30	Heilpraktikerin Eleonore Bölts	Voerstad 5	Großefehn	3475	1079	04946 9169170
+66	Ostfriesen Bräu	Voerstad 8	Großefehn	3502	1111	04946 203	www.ostfriesenbraeu.de	Mo–Do 16:00–22:00; Fr–So 11:00–22:00
+39	VfL Ockenhausen			3529	3076
+67	Aussichtsturm Moorerlebnispfad			3451	3470
+38,57	Gelände Paddelfreunde Timmel			3594	109		paddelfreunde-timmel.de
+68	Strand am Timmeler Meer			3604	126
+37	Strandsauna Timmel			3606	139		www.strandsauna-timmeler-meer.de
+57	Paddel- und Pedal-Station			3601	143
+67	Aussichtsturm			3571	162
+56	Reitsport-Touristik-Centrum	Am Reitsportcentrum 1	Großefehn	3625	305		www.rtc-grossefehn.de
+39	Spiel- und Sportverein Timmel e.V. von 1967			3616	338
+39	Stadion Süderfenne	Süderfenne 2	Großefehn	3618	343		sus-timmel.de/startseite.html
+67	Aussichtsturm Neudorfer Moor			3575	2919
+23	Dr. med. Michael Poetzsch	An der Kirche 10	Großefehn	3665	237	04945 1293
+23	Dr. med. Lukas Bockelmann	An der Kirche 10	Großefehn	3663	238	04945 1293		Mo–Fr 8:00–12:00
+23	Dr. med. Virginia Poetzsch	An der Kirche 10	Großefehn	3664	238
+67	Das Lengener Meer			3681	3531
+66	Oldtimerfeuerwehr Neuenburg mit Feuergarten und Wasserpark			3709	4469
+66	Altes Klinkerzentrum			3666	4934
+23	Ute Döhr			3683	4966	04452 8412
+35	Selbstverteidigungsschule Yujin	Leerer Landstraße 14	Großefehn	3792	287	04945 915555
+39	Sporthalle Astrid-Lindgren Grundschule			3837	4562
+67	Vogelbeobachtungsturm			3864	128
+66	Fehnmuseum Eiland			3862	188	04945 9169431	www.fehnmuseumeiland.de	Di–So 13:00–17:00
+39	Turnhalle Grundschule Spetzerfehn			3928	1339
+56	Reitergemeinschaft Happy Horse e.V.			3859	1869		www.rg-happy-horse.de
+55	Golfclub Ostfriesland e.V.	Am Golfplatz 4	Wiesmoor	3888	2312	04944 6440	http://www.golfclub-ostfriesland.de
+56	Mullberger Hof	Birkhahnweg 76	Wiesmoor	3921	2745	04944 426736	www.mullbergerhof.com
+66	Heimatmuseum Neuenburg			3884	4496		www.zetel.de/tourismus_kultur_und_natur/museen__galerien/91-schloss_neuenburg.html
+1	M. Schlicht / Dr. C. Jahnke			3875	4505	04452 948939	www.zahn-neuenburg.de
+28	Jennifer Fejes Praxis für psychologische Beratung			3903	4521
+24		Lindenstraße 11	Zetel	3885	4539
+79	Niederdeutsche Bühne Neuenburg e.V.			3909	4570
+39	Sporthalle Alte Schule Neuenburg			3912	4575
+66	Historische Schmiede	Kanalstraße Nord 67	Großefehn	4031	982		schmiede-striek.de
+1	Gemeinschaftspraxis Dres. S. u. O. Poppe			4017	1057		www.praxis-dr-poppe.de
+39	Turnhalle	Am Schulzentrum 4	Großefehn	4030	1072
+67	Arendshügel			4004	1207
+56	Reitsportanlage Wiesmoor	Burenweg 4	Wiesmoor	3957	1925
+38,42	Tennisverein Zetel e.V.	Oldenburger Straße 89	Zetel	4043	4776	04453 2135	www.tvzetel.de
+40	Erlebnisbad Bockhorn am Urwald			3978	4992
+54	Minigolf Bockhorn			3992	4994
+40	Erlebnisbad Bockhorn	Urwaldstraße 34	Bockhorn	3977	4999	04453 7460	www.bockhorn.de/freizeit-touristik/erlebnisbad
+41	Sportplatz Ostgroßefehn			4060	1065
+39	Sporthalle Grundschule Am Ottermeer	Am Ottermeer 4	Wiesmoor	4095	1937
+67	Aussichtsturm am Ottermeer			4143	2069
+40,68	Strandbad Ottermeer			4143	2107
+46				4140	2120
+57	Tretbootverleih			4138	2121
+39	TG Wiesmoor	Am Stadion 35	Wiesmoor	4065	2217	04944 1423	www.tg-wiesmoor.de
+31	Physio aktiv	Mohnblumenweg 13	Wiesmoor	4112	2222	04944 946699	physio-aktiv-wiesmoor.de	Mo–Fr 7:30–20:00; Sa 9:00–14:00
+23	Dr.med. Friederike Steckstor	Am Rathaus 23	Wiesmoor	4116	2256	04944 914 7677
+23	Dr. med. Regina Schymik			4108	2278	04944 2442
+31	Praxis Wellness für die Füße	Hauptstraße 218	Wiesmoor	4099	2279
+72	Stadtbibliothek Wiesmoor			4102	2292		www.stadt-wiesmoor.de/Bildung-Familie-und-Sport/Stadtbibliothek.htm
+1		Dahlienstraße 12	Wiesmoor	4148	2302
+33	Fitmacher Wiesmoor	Hauptstraße 168	Wiesmoor	4148	2355	049443094996	www.fitmacherwiesmoor.de
+33	quick-fit	Hauptstraße 187	Wiesmoor	4145	2358		www.quick-fit.de	Fr 7:00–22:00; Sa–So 10:00–18:00
+23	Praxis Ralf Zimmermann			4135	2368	04944 91030		Mo 8:00–12:00, 16:30–18:00; Di 8:00–12:00, 16:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–18:30; Fr 8:00–12:00
+46				4070	2717
+66	Nordwestdeutsches Schulmuseum Zetel-Bohlenbergerfeld			4132	4206		www.schlossmuseum.de/schulmuseum/	Di–So 11:00–18:00
+60	Schützenverein Aurich-Oldendorf e.V.	Moorlager Weg 18	Großefehn	4238	1349
+1	Zahnärztezentrum Wiesmoor	Neuer Weg 80	Wiesmoor	4167	2163	04944 2009	www.zahnaerztezentrum-wiesmoor.de	Mo 8:00–17:00; Di 8:00–21:00; Mi 8:00–13:30; Do 8:00–21:00; Fr 8:00–13:30
+79	Freilichtbühne Wiesmoor			4213	2166		www.stadt-wiesmoor.de/Freizeit-Kultur-und-Gesundheit/Kultur/Freilichtbuehne.htm
+87	Pfadfinder Hüttendorf Stamm Birkhahn			4204	2187
+66	Torf- und Siedlungsmuseum	Resedaweg 18	Wiesmoor	4181	2252		www.torf-und-siedlungsmuseum.de
+66	Eingang und Fehnkneipe	Resedaweg 18	Wiesmoor	4177	2252	04944 912 253	www.torf-und-siedlungsmuseum.de/startseite/die-haeuser/1-fehnkneipe/	Di–So 10:00–18:00
+54	Erlebnisgolfanlage			4154	2260		www.tourismus-wiesmoor.de/erlebnisgolf	Mo–So 10:00–16:00
+87	Verkehrs- und Heimatverein	Dahlienstraße 26	Wiesmoor	4150	2277	044 91980	bluetenfest-wiesmoor.de
+40	Hallenbad Wiesmoor	Wittmunder Straße 63	Wiesmoor	4205	2288
+23	Gemeinschaftspraxis Dres. Limbeck & Höllge	Rotdornstraße 3	Wiesmoor	4157	2311	04944 891		Mo 8:00–12:00; Di 8:00–12:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00
+23	Dr. Carsten Brinkmann	Schulstraße 42	Wiesmoor	4211	2317	04944 6181	www.hausarzt-brinkmann-moormerland.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+23	Dr. med Patrick Hädicke			4211	2317	04944 6181
+23	Andrea Radde-Reinhard	Wittmunder Straße 27	Wiesmoor	4166	2320	04944 5429
+33	redfit	Amaryllisweg 14	Wiesmoor	4203	2347		www.redfit-fitness.de/standort/redfit-wiesmoor	Mo–Fr 5:00–23:00, Sa–So, Feiertag 7:00–22:00
+5	Praxis Dr.med.Viktoria Jacobi Fachärztin für Dermatologie	Hauptstraße 142	Wiesmoor	4168	2384	049445707		Mo–Fr 9:00–11:00; Mo–Di 15:00–17:00; Do 15:00–17:00
+17	Fachpraxis Urologie Ahmad Archoukia	Hauptstraße 159	Wiesmoor	4168	2396	04944990603		Mo 9:00–12:00, 15:00–17:00; Di 9:00–12:00, 17:00–19:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–17:00; Fr 9:00–12:00
+87	BiUs Generationentreff | Wiesmoorer Generationen	Hauptstraße 120	Wiesmoor	4185	2412		wiesmoorer-generationen.de
+23	Dr. Möller	Hauptstraße 147	Wiesmoor	4180	2413	04944 5255	mvz-aurich-norden.de	Mo 8:00–17:00; Di 8:00–17:00; Mi 8:00–12:00; Do 8:00–16:00; Fr 8:00–12:00; Feiertag zu
+5	Hautarztpraxis Katharina Hasselbusch	Hauptstraße 149	Wiesmoor	4179	2413	04944 91930	www.hautarztpraxis-wiesmoor.de
+23	Dr. Nehring	Hauptstraße 149	Wiesmoor	4179	2413	04944 6086
+31	Nietsch und Hühn Physiotherapie	Hauptstraße 147	Wiesmoor	4180	2413	04944 3144
+23	Dr. Riad Kabbany	Hauptstraße 149	Wiesmoor	4178	2414
+87	Arbeitskreis der Pflege und Adoptiveltern Landkreis Friesland	Abelers Kamp 1	Zetel	4213	4518
+41	Eschstadion FC Zetel			4216	4648		www.fc-zetel.de
+38,41	Vereinsheim FC Zetel	Westerende 2A	Zetel	4209	4669	04453 487723	www.fc-zetel.de
+72	Öffentliche Bücherei Mediathek Zetel	Kronshausen 6	Zetel	4192	4673			Mo–Mi 10:00–13:30; Di 17:00–19:00; Do 13:30–19:00
+45				4182	4677
+33	Fitmacher Zetel			4154	4689	04453 986996
+45				4164	4695
+52				4166	4705
+78	Alte Feuerwehr	Markthamm 5	Zetel	4174	4709
+78	Kommunikationszentrum "Alte Schule"	Marschstraße 6A	Zetel	4238	4713
+10	Dr. Monica Codausi			4188	4716
+87	Heimatverein Zetel e.V.	Bohlenberger Straße 7	Zetel	4190	4717
+0	Hausarztpraxis			4175	4730
+1	Zahnarzt Dr. Kaempfe			4154	4734
+23	Ärztehaus Zetel			4191	4735
+80	Zeli			4194	4735		zeteler-lichtspielhaus.appyourself.net/website/
+24	Krankengymnastik Praxis Ligthart			4207	4760		www.praxis-ligthart-zetel.de
+46				4180	4833
+68	Naturfreibad Zetel			4171	4837
+40	Naturbadepark Südliches Friesland			4171	4858
+84	SFV Friesische Wehde e.V, Zetel			4188	4876		www.sfv-friesischewehde-zetel.de
+23	Dipl.-Med. Christine Kretschmer			4315	602
+1	Zahnarztpraxis A. Kletzsch	Postweg 61	Großefehn	4317	632	049434056717	www.zahnarzt-grossefehn.de
+40	Freibad Holtrop	Gosjüchtweg 3	Großefehn	4308	725		www.grossefehn-touristik.de/erleben/wasser/freibad.html
+66	Oll Reef Hus	Moorlager Weg 4	Großefehn	4271	918	04943 1411	http://www.ollreefhus.de	So 10:00–18:00
+63	Flug- und Schiffsmodellbauclub Sande e.V.			4258	3889
+14	Diabetologische Gemeinschaftspraxis Leemhuis & Nothnagel			4395	193
+0	Hausarztpraxis Schirum	Alte Molkereistraße 4	Aurich	4457	41	04941930100	hausarztpraxis-schirum.de
+4	Martin Brachmann	Alte Molkereistraße 2	Aurich	4455	41		www.kinderarzt-aurich.de
+67	Wieseder Lehmweide			4455	2581
+56	Reit und Fahrklub Altes Amt Friedeburg	Rußlandweg 78	Friedeburg	4481	3042
+66	Automobilmuseum Topolino	Industriestraße 23	Friedeburg	4512	3068		topolino-club.de/oeffnung-fiat-topolino-museum-friedeburg
+24	Hinrich Behrends Krankengymnastik	Friedeburger Forstweg 5	Friedeburg	4453	3207
+39	Dreifach-Sporthalle	Lüttmoorland 4	Friedeburg	4547	3295
+40	Freibad Friedeburg			4544	3314
+1	Zahnarzt Dr. med dent. Frank Olaf Lübbe	Wieseder Straße 23	Friedeburg	4502	3351
+24	Physiotherapie Martina Albers	Dorfmitte 12	Friedeburg	4518	3370	04465 944634	www.albers-physio.de
+1	Zahnärzte Dr. Alexander Bannasch und Dr. Claudia Bannasch	Am Dorfplatz 7,9	Friedeburg	4519	3374	04465 8412	http://www.zahnarzt-friedeburg.de
+1	Vasi Clinic	Dorfmitte 2,4	Friedeburg	4526	3374
+75	Tanzschule Dunse			4537	3380
+23	MVZ Dr. med. Rudolph			4540	3383
+60	Schützenverein Friedeburg e.V.			4549	3383		www.schuetzenverein-friedeburg.de
+66	Heimatkundliches Museum Friedeburg	Friedeburger Hauptstraße 60	Friedeburg	4515	3401	04465 219	heimatmuseum-friedeburg.hpage.de	Di–Do 15:00–17:00, So 10:00–12:00
+65	Leguano Barfußpark			4500	3695		www.leguano-barfusspark.eu
+39	Sporthalle der Grundschule Wiesede			4557	2665
+39	Sportplatz Friedeburg			4555	3319
+44				4625	3366
+60	Schießstand Schützenverein Etzel	Albertus-Seba-Straße 11	Friedeburg	4641	3920
+21	DaVita Zentrum Aurich	Wallinghausener Straße 14	Aurich	4682	11	04941 939211	www.davita.de/de/zentrum/davita-aurich	Mo, Mi, Fr 7:00–1:00, Di, Do, Sa 7:00–13:00; So zu
+21	Praxis DaVita Aurich	Wallinghausener Straße 14	Aurich	4680	12	04941 93920	www.davita.de/de/zentrum/davita-aurich	Mo–Do 8:00–14:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+0	Dr. Reck			4726	161
+23	Dr. Naumann			4726	164
+4		Heerenkamp 1b	Aurich	4724	177
+39	SG Egels/Popens			4658	296
+39	Sporthalle der IGS und TuS Aurich Ost			4717	318
+57	Paddel- & Pedalstation Friedeburg	Borgweg	Friedeburg	4749	3211	04421 75505913	www.suedliches-ostfriesland.de/sehenswuerdigkeiten/paddel-und-pedalstation-friedeburg-friedeburg	10:00–16:00
+24	Krankengymnastik Ippen	Hoher Berg 6	Aurich	4845	75
+39	SV Wallinghausen			4752	114
+33,35	Sportschule TAO	Hoher Berg 19	Aurich	4818	122	04941 10 333	www.tao-aurich.de	Mo–Fr 7:00–22:00; Sa 10:00–18:00; So 10:00–14:00
+49	Kletterwald Kraxelmaxel	Hoheberger Weg 165	Aurich	4813	177	049419748812
+36				4826	201
+36				4842	241
+56	Reitverein Birkenhof e.V	Wallinghausener Straße 153	Aurich	4828	321
+56	Reitclub Aurich Upstalsboom			4811	387		rcau.de
+60	Schützenverein Tannengrün Wallinghausen	Wallinghausener Straße 172	Aurich	4842	390
+52				4797	4831
+66	Museum im Landrichterhaus Neustadtgödens	Brückstraße 19	Sande	4802	4871	04422 4199	www.sande.de/neustadtgoedens
+24	Physiotherapie Lenffer & Lührs	Kirchstraße 14	Sande	4790	4879	04422 999396
+66	Erinnerungsort ehemalige Synagoge in Neustadtgödens	Kirchstraße 47	Sande	4767	4900
+36				4856	286

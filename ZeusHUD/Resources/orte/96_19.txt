@@ -1,0 +1,1430 @@
+67	3-Landkreis-Eck			37	1051
+67	Bussenblick			29	1302
+40	Naturfreibad Zellersee			12	1462
+44				21	1493
+38,51,40	Rad- und Motorsportverein Bad Schussenried e.V.			21	1542		rmsv.jimdofree.com
+29	Steffi Scherer			48	1579	0176 40494113
+66	Bierkrugmuseum			42	1582			Mi–So 11:00–16:00
+0	Hausärzte Eberhardzell - Gemeinschaftspraxis Michael Mersinger, Dr. med. Annette …	Fischbacher Straße 12	Eberhardzell	29	3255	07355 2331	xn--hausrzte-eberhardzell-81b.de
+45				11	3266
+39	Sport- und Festhalle			15	3275
+45				20	3294
+67	Hohbäumle			44	3863
+72	Stadtbibliothek Bad Saulgau	Hauptstraße 102/1	Bad Saulgau	148	19	07581 207163	www.bad-saulgau.de/de/schule-bildung-kinderbetreuung/stadtbibliothek/	Di 10:00–13:00, 14:00–18:00; Mi 12:00–18:00; Do, Sa 10:00–13:00; Fr 14:00–18:00
+66	Städtische Galerie "Die Fähre"	Hauptstraße 102/1	Bad Saulgau	149	19		www.bad-saulgau.de/de/kultur-freizeit-einkaufen/kultur/galerie-faehre/	Di–So 14:00–17:00
+78	Altes Kloster Bad Saulgau	Hauptstraße 102/1	Bad Saulgau	148	20	07581 207160	www.barrierefreies-bad-saulgau.de/Altes-Kloster.htm
+73	Musikschule			147	21			Mo–Do 13:00–16:30
+1	Dr. Wolfgang E. Krug	Hauptstraße 117	Bad Saulgau	135	32	07581 7633	www.zahnarzt-dr-krug.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:30–18:30; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–18:00
+1,19	Praxisklinik für Mund-, Kiefer-, und Gesichtschirurgie Dr. med. Dr. med. dent Christian …	Breitenlohweg 1	Bad Saulgau	108	49	07581 9005080	http://www.praxisklinik-adam.de
+10	Dr. Claudia Maier - Internist	Hindenburgstraße 22	Bad Saulgau	147	58	07581 7676
+33	Clever fit	Schwarzenbacher Straße 1	Bad Saulgau	73	73	07581 5285942	www.clever-fit.com/fitness-studios/clever-fit-bad-saulgau/	Mo–Fr 6:00–0:00; Sa–So 9:00–21:00
+60	Schützengilde Bad Saulgau			109	169	07581 4540	http://www.sgi-badsaulgau.de	Mi 19:00–22:00, Sa 14:00–17:00, So 9:00–12:00; Feiertag, Mo, Di, Do, Fr zu
+67	Schorrenbänkle			126	1468
+45				50	1502
+33	Finals Fitnessstudio			97	1541	07583 7309400		Mo–So 9:00–12:00; Mo–Fr 17:00–21:00
+1	Zahnarztpraxis Dr. Wolfgang Käßmeyer	Gartenstraße 2	Bad Schussenried	53	1550	07583 2361	www.zahnarzt-kaessmeyer.de
+10	Schwabenpraxis	Wilhelm-Schussen-Straße 40	Bad Schussenried	68	1556	07583 94050	schwabenpraxis.de	Mo 8:00–12:00; Di, Do 8:00–17:00; Mi 7:00–13:00; Fr 7:00–16:00; Feiertag zu
+16,28	Klinik für Forensische Psychiatrie und Psychotherapie Donau-Riss	Pfarrer-Leube-Straße 29	Bad Schussenried	100	1570		www.zfp-web.de/fachgebiete/forensische-psychiatrie/bad-schussenried/klinik
+72,66	Klostermuseum und Bibliothekssaal			75	1582		www.kloster-schussenried.de
+16	ZfP Südwürttemberg	Pfarrer-Leube-Straße 29	Bad Schussenried	86	1586		www.zfp-web.de/fachgebiete/allgemeine-psychiatrie/bad-schussenried/abteilung/
+67	Blasius-Erler-Bank-AP			140	1889
+68	Niklassee FKK			107	1966
+45				56	2418
+0	Dr. Gerber, Allgemeinmedizin			68	2422	07355 7555
+60,38	Schützenverein Essendorf e.V.	Hochdorfer Straße 30	Hochdorf	122	2755
+50				61	3240
+60	Bogenschießhalle			61	3245
+38,60	Schützengesellschaft Hummertsried 1855 e.V.	Fischbacher Straße 41	Eberhardzell	61	3245
+39	Sportverein Eberhardzell 1922 e.V.			63	3264
+87	Motorradfreunde Eberhardzell	Fischbacher Straße 45/1	Eberhardzell	75	3275
+38,42	Vereinsheim Tennis	Fischbacher Straße 37	Eberhardzell	70	3277
+46				94	4056
+16,28	KiJu, Praxis für Kinder- und Jugendlichenpsychotherapie	Schützenstraße 11	Bad Saulgau	178	0	07581 9296426	www.praxis-kiju.de/Kontakt.html
+40	Stadtmusik Bad Saulgau e.V.	Oberamteistraße 16	Bad Saulgau	190	3		stadtmusik-bad-saulgau.de	Fr 19:30–21:30
+27	SAPA Logopädie-Team	Werderstraße 3	Bad Saulgau	157	4
+1	Dr. Arnd-Steffen Gruber	Werderstraße 3	Bad Saulgau	158	4	07581 7108
+80	Kino Saulgau	Poststraße 6	Bad Saulgau	151	8	07581 8751	www.kino-saulgau.de	30min vor Veranstaltung
+1	Dr. Hans Neher	Schützenstraße 4	Bad Saulgau	179	8	07581 7672
+6	Augenzentrum Eckert	Kaiserstraße 58	Bad Saulgau	170	24	07581 529 570 0	augenzentrum-eckert.de/standorte/bad-saulgau/	Mo–Fr 8:00–18:00
+23	Dr. med. Erhard Zoll	Schulstraße 20	Bad Saulgau	167	44	07581 48810	http://www.dr-zoll.de
+39	Sporthalle am Birkenweg	Schützenstraße 30	Bad Saulgau	203	74
+39	Sporthalle im Kronried	Schützenstraße 63	Bad Saulgau	217	77
+40	Hallenbad Bad Saulgau	Schützenstraße 32	Bad Saulgau	211	77		http://www.bad-saulgau.de/buerger/sport_freizeit_erholung/hallenbad.htm
+46				217	85
+67	Panoramakarte			203	1655
+67	Hans-Zuckle-Bank			204	1700
+46				221	4503
+72	Bücherei Steinhausen			241	4531		st-benedikt-ochsenhausen.drs.de/buecherei.html	Mi 15:00–17:00
+39	Skydive Saulgau			291	49	07581 7019	www.skydive-saulgau.de
+39	Turn und Festhalle Ingoldingen	Niederbergstraße 11	Ingoldingen	276	2417
+39	TSV Hochdorf 1971 e.V.			284	2827
+0	Hausärztliche Gemeinschaftspraxis Goos - Maier - Tech	Hauptstraße 24	Hochdorf	252	2872		http://www.hausaerzte-hochdorf.de
+23	Ärztehaus Hochdorf	Hauptstraße 24	Hochdorf	252	2872
+38,60	Schützenverein Umlachtal Fischbach e.V.		Ummendorf	291	3415		http://www.sv-umlachtal.de
+39	Gemeinde- und Sporthalle	von-Aberle-Straße 13	Steinhausen an der Rottum	333	4213
+46				338	4220
+39	SV Muttensweiler			400	2153
+46				402	2161
+67	Ausichtsturm Kappeler Höhe			507	1020
+39	Turn und Festhalle	Heuweg 2	Ochsenhausen	478	3802
+58,40	Vereinsheim TSC Bad Buchau e.V.	Wuhrstraße 18		627	1065		http://www.tauchclub-bad-buchau.de/index.php
+40	Thermenlandschaft der Adelindis Therme	Thermenweg 2	Bad Buchau	648	1066	07582 800 1395	adelindistherme.de/therme/	Mo–So 10:00–22:00
+37	Saunabad Adelindis Therme	Thermenweg 2	Bad Buchau	649	1069		adelindistherme.de/therme/	Mo–So 13:00–22:00
+39	Federseestadion			604	1080
+40	TC Bad Buchau e.V.			646	1158
+40	Freibad	Friedhofstraße 17	Bad Buchau	637	1165
+33,40	Fitnessworld Bad Buchau			598	1167	075 82 17 62	www.fitnessworld-badbuchau.de/index.htm
+38,46,44,41,42,48	TSV Ummendorf	Schulstraße 30	Ummendorf	611	3267	07351 373657	tsvummendorf.de
+39	Hermann-Dörflinger-Halle (Sporthalle)	Schulstraße 30	Ummendorf	613	3269
+39	Turn- & Festhalle	Schulstraße 29	Ummendorf	613	3282
+38	Sportheim	Hopfengarten 1	Ochsenhausen	631	4477
+46				628	4478
+39	Sportplatz Hopfengarten			623	4485
+66	Klostermuseum Ochsenhausen	Schloßbezirk	Ochsenhausen	647	4505			1. Apr–31. Okt: Di–So, Feiertag 12:00–17:00
+72	Musikbibliothek			648	4508		www.landesakademie-ochsenhausen.de/de/akademie/musikbibliothek	Mo 13:00–16:00, Di 8:30–10:00, 13:00–16:00, Mi 8:30–10:00, 13:00–14:00, Do 8:30–10:00, 13:00–15:30, Fr 8:30–12:00
+44				566	4521
+46				565	4522
+40	Ziegelweiher			567	4533			Mo–So 6:00–22:00
+50	Skatertreff Ochsenhausen			568	4556
+52				676	1058
+0,10	Familienpraxis Lipke/Diemer	Am Kurpark 2	Bad Buchau	674	1080
+1	Dr. Ralph Neher			656	1100	07582 93170
+0	MBA Vivion Koppatsch	Hofgartenstraße 9	Bad Buchau	654	1107	07582 721	ihrehausaerztin.de	Mo 8:15–16:00; Di 8:15–12:00; Mi 8:15–18:00; Do 8:15–14:00; Fr 8:15–12:00
+22	Schlossklinik Bad Buchau	Schloßplatz 2	Bad Buchau	677	1109		schlossklinik-buchau.de
+66	Federseemuseum	August-Gröber-Platz 1	Bad Buchau	698	1111	07582 8350	www.federseemuseum.de	1. Apr–1. Nov Di–So 10:00–18:00; 2. Nov–31. März So 10:00–16:00; Feiertag 10:00–18:00; Mo zu; 24. Dez, 25. Dez, 1. Jan zu
+72	Bücherei Bad Buchau			663	1122		www.evkirche-badbuchau.de/gruppen-kreise-und-angebote/buecherei	Mo–Fr 9:30–16:30
+45				667	1123
+66	Stiftsmuseum	Oggelshauser Straße 13	Bad Buchau	666	1127
+46				697	2587
+40	Badesee Ummendorf			672	3158		badesee-ummendorf.de
+67	Prälatenhöhe			701	3307
+66	Nistkasten- und Vogelschutzmuseum	Ummendorfer Straße 4	Biberach an der Riß	742	3776	07352 2579	www.nistkastenmuseum.de
+66	Museum der Waschfrauen			714	4478		http://neu.waschfrauen.de	Mai–Okt: So 11:30–16:00
+72	Bücherei St. Georg Ochsenhausen			708	4485		http://www.buecherei-ochsenhausen.de	Di 15:00–18:00; Mi 16:30–18:30; Do 16:30–18:30; Fr 9:00–10:00
+3	Dr. Torremante			711	4506
+39	Kapfhalle	Jahnstraße 1	Ochsenhausen	675	4517
+86	s'8er Jugendhaus Ochsenhausen		Ochsenhausen	656	4553
+39	Dr.-Hans-Liebherr-Halle	Riedstraße 44	Ochsenhausen	652	4573
+66	Bachritterburg			803	588		www.bachritterburg.de
+24	Praxis Artemis	Klingenäcker 11	Mittelbiberach	830	2429	073514579994	www.praxisartemis.de
+87	Royal Rangers Biberach	Furtweg		810	2458
+42	WTB	Hermann-Volz-Straße 66	Biberach an der Riß	794	2754
+44	TV Biberach-Hühnerfeld e.V.			792	2763
+46				787	2785
+23	Dr. med. Volker Reichardt			843	2886	07351 440940	www.praxis-dr-reichardt.de	Mo, Di, Do 7:30–12:00, Mi, Fr 7:30–13:00, Mo, Di 15:00–17:00, Do 16:00–19:00
+1	Zahnarztpraxis Romer	Köhlesrain 86	Biberach an der Riß	830	2896	07351 23788	www.zahnarztpraxisromer.de	Mo–Do 8:30–18:00
+40	Jordanbad			752	3225	07351 343 0	www.jordanbad.com	So–Do, Feiertag 9:00–22:00; Fr, Sa 9:00–23:00
+39	Dürnachhalle	Bronner Straße 24	Biberach an der Riß	792	3780
+46				787	3785
+60	Schützenheim	Felsenrain 10	Biberach an der Riß	794	3827
+67	Aussichtsplattform Federsee			893	1469
+86	Ventil-Bar Jugendtreff Tiefenbach	Buchauer Straße 10	Tiefenbach	885	1522		www.tiefenbach-federsee.de/index.php?tp=vereine
+39	TC Stafflangen			944	2033
+85	Ortsgruppe Mittelbiberach e.V. im Verein für Deutsche Schäferhunde (SV) e.V	Am langen Berg 1	Mittelbiberach	871	2281		www.ortsgruppe-mittelbiberach.de
+85	Verein f. Deutsche Schäferhunde - OG Mittelbiberach	Am langen Berg 1	Mittelbiberach	871	2281	07351 4570136	www.ortsgruppe-mittelbiberach.de
+39	Sportplatz Mittelbiberach			854	2444
+38,41	FC Vereinsheim			859	2464		www.fc-mittelbiberach.de	Mo–Fr 17:00–22:00
+38,41,48,44,34	FC Mittelbiberach 1924 e.V.	Oberdorfer Straße 9	Mittelbiberach	859	2464
+1	Dr.-med. dent. Elke Dreher	Biberacher Straße 102	Mittelbiberach	879	2522			Mo, Mi 12:00–19:00; Di, Do 8:00–15:00; Fr 8:00–13:00
+42	Sportfabrik			945	2591	07351 5876693	http://sportfabrik-bc.de
+50				939	2597
+45				929	2779
+72	Bibliothek der Hochschule Biberach	Karlstraße 9	Biberach an der Riß	941	2877	07351 582160	www.hochschule-biberach.de/hochschule/einrichtungen/bibliothek	Mo–Do 8:00–20:00; Fr 8:00–16:00
+23	Praxis Dres. Marlene und Christoph Haas	Mühlweg 7/3		924	2937		www.doc-haas.de
+22	Nova-Clinic	Eichendorffweg 5	Biberach an der Riß	855	2942
+39	Mali Sporthalle			939	2954
+46				950	2965
+39	Paul-Heckmann-Sporthalle	Leipzigstraße 7	Biberach an der Riß	885	2975
+39	Sporthalle Dollinger Realschule	Hans-Liebherr-Straße 15	Biberach an der Riß	915	2985
+49	Sparkassen Dome Biberach	Hans-Liebherr-Straße 17	Biberach an der Riß	913	2995	07351 3207573	sparkassen-dome-biberach.de	Mo–Fr 16:00–22:30; Sa 10:00–22:30, So 10:00–21:00; Feiertag 10:00–21:00
+50	Skatepark Biberach			901	3000
+51	BMX-Gelände			861	3029		www.bmx-bc.de
+40	Hallensportbad	Memminger Straße 71	Biberach an der Riß	939	3032		www.swbc.de/baeder/hallensportbad.php	Di, Do 12:00–22:00; Mi 12:00–20:00; Fr–So 9:00–20:00
+56	Ponyhof Bareis			903	4199
+44				1050	1411
+38,56	Reitervereinigung Biberach e.V.			1034	2640
+86	Stadtteilhaus Gaisental	Banatstraße 34	Biberach an der Riß	1031	2715
+75	Tanzschule Deswemeer	Krummer Weg 19	Biberach an der Riß	1037	2740	07351 474050	www.desweemer.de	Mo–So 16:00–22:00; Di 13:30–22:00
+23	Strahlentherapie Biberach	Ziegelhausstraße 56	Biberach an der Riß	979	2752	07351 5298200	www.sana.de/biberach/medizin-pflege/strahlentherapie	Mo–Do 8:00–16:00; Fr 8:00–14:00; Sa, So zu
+67	Aussichtspunkt Lindele			1026	2769
+42	TC Biberach e. V.			979	2806
+79	Rondell			971	2852
+67	Pavillon			989	2853
+73	Bruno-Frey-Musikschule	Wielandstraße 23	Biberach an der Riß	1008	2857
+86	Jugendhaus abseitz	Ehinger Straße 19	Biberach an der Riß	1021	2867		http://www.jugendaktiv-biberach.eu
+0	Gemeinschaftspraxis Pfender, Dr. Müllhofer, Dr. Schneider	Marktplatz 41	Biberach an der Riß	969	2870	07351 12321	www.hausarztpraxis-biberach.com	Mo 8:00–12:30, 14:00–17:00; Di 8:00–11:30, 14:00–17:00; Mi 8:00–11:30; Do 8:00–11:30, 14:00–16:00; Fr 8:00–14:00
+86	Altenbegegnungsstätte Ochsenhauser Hof	Gymnasiumstraße 28	Biberach an der Riß	992	2871	07351 51272	http://ochsenhauserhof-bc.de	Mo–Fr 13:30–17:30
+1	Zahnarztpraxis Dr. Rusteberg	Marktplatz 17		978	2882	07351 168750	zahnarzt-rusteberg.de	Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi 7:30–14:00; Fr 7:30–13:00; Sa, So zu
+23	Dr. med. Stephan Gemmer	Bleicherstraße 1	Biberach an der Riß	1014	2886	07351 7983		Fr 8:00–12:00; Mo, Mi 8:00–12:00, 16:00–19:00; Di, Do 8:00–12:00, 15:00–17:00; Sa, So, Feiertag zu
+77	Volkshochschule Biberach			967	2886
+78	Jugendkunstschule Biberach	Hindenburgstraße 34	Biberach an der Riß	965	2894	07351 301984	www.juksbiberach.de	Mo–Fr 9:00–12:30, Di, Mi 14:00–16:00; Feiertag zu
+75	Passion Danceschool	Hindenburgstraße	Biberach an der Riß	974	2894		www.passiondanceschool.com
+74	St.-Martins-Chorknaben Biberach	Kirchplatz 4	Biberach an der Riß	991	2895		www.chorknaben-biberach.de/#!/uberuns
+15,16,20	Neurozentrum Biberach	Waaghausstraße 9-11	Biberach an der Riß	984	2901	07351 7833	neurozentrum-biberach.de
+66	Museum Biberach	Museumstraße 6	Biberach an der Riß	980	2902	07351 51331	www.museum-biberach.de	Di–Fr 10:00–13:00, 14:00–17:00; Do 10:00–13:00, 14:00–20:00; Sa, So 11:00–18:00
+31	Orchidee Thai-Massage	Bachgasse 7	Biberach an der Riß	989	2903	07351 5299867	www.orchidee-thai-massagen.de	Mo–Mi, Fr 9:00–18:00; Do 9:00–19:00; Sa 9:00–17:00; So zu
+1	Zahnarztpraxis Kudernatsch			989	2904	07351 73760	zahnarzt-biberach.de	Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+80	Cineplex Biberach	Waldseer Straße 3	Biberach an der Riß	960	2905	07351 13050	www.cineplex.de/biberach/	Mo–So Von: 15 Minuten vor Beginn der ersten Vorstellung. Bis: 30 Minuten nach Beginn der letzten Vorstellung.
+72	Stadtbücherei Biberach	Viehmarktstraße 8	Biberach an der Riß	972	2907	07351 51498	www.medienzentrum-biberach.de	Di–Fr 10:00–19:00; Sa 10:00–14:00
+12	Lungenärzte Biberach	Ulmer-Tor-Straße 5	Biberach an der Riß	997	2909	07351 9485	www.lungenarzt-biberach.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+79	Komödienhaus	Viehmarktstraße 10		975	2910
+86	Jugend-Treff	Viehmarktstraße 10/1	Biberach an der Riß	975	2912			Mo, Di, Do 14:00–17:00; Mi 14:00–16:00; Fr 10:00–13:00
+66	Wieland-Gartenhaus	Saudengasse 10/1	Biberach an der Riß	958	2913		http://www.wieland-museum.de	Apr–Nov: Mi–So 14:00–17:00; nach Vereinbarung
+16	Michaela Gielow	Bahnhofstraße 29	Biberach an der Riß	1016	2919	015170509121
+1	Netzer Zahnärzte			997	2919	07351 75071	drnetzer.de	Mo 8:00–12:30, 14:30–17:30; Di, Do 8:00–11:30, 13:00–17:30; Mi 8:00–11:30, 14:00–18:30, Fr 8:00–11:30; Sa, So zu
+16,28	Praxis für Kinder- und Jugendlichenpsychotherapie Steffen Lörcher	Bahnhofstraße 29	Biberach an der Riß	1015	2919	073515777256	www.kinderpsychologe-biberach.de	Mo, Di, Mi, Do, Fr 14:10–17:20; nach Vereinbarung
+87	Betreuungsverein Landkreis Biberach e.V.	Bahnhofstraße 29	Biberach an der Riß	1015	2920	0735117869	www.betreuungsverein-bc.de
+3	Irina Brönner	Bahnhofstraße 25	Biberach an der Riß	1013	2920	07351 74848		Mo–Di, Do 8:00–11:30, 14:00–18:00; Mi, Fr 8:00–11:30; Sa–So zu
+3	Dr. med. Isabel Hage	Bahnhofstraße 27	Biberach an der Riß	1015	2922	07351 168816	xn--frauenrztin-hage-0nb.de	Mo, Mi 7:30–12:30; Di 7:30–12:00, 13:00–17:00; Do 7:30–12:30, 14:00–18:00
+24	Privatpraxis für Physiotherapie Regine Lotz	Bahnhofstraße 27	Biberach an der Riß	1015	2923	07351 5771669	bewusst-heilen.de	Nach Vereinbarung
+23	Ärztehaus	Zeppelinring 7	Biberach an der Riß	996	2931		www.aerztehaus-biberach.de
+5	Hautarztpraxis Dr. Matthias Zumdick	Prinz-Eugen-Weg 17	Biberach an der Riß	992	2940	07351 73842	www.hautarzt-biberach.de
+39	Sporthalle Wieland-Gymnasium	Adenauerallee 3	Biberach an der Riß	963	2946
+19	Handchirurgie Biberach Dr. med. Christian Ziegler			1027	2951
+39	Sporthalle Pestalozzi-Gymnasium	Breslaustraße 12	Biberach an der Riß	966	2953
+78	Abdera	Breslaustraße 13	Biberach an der Riß	977	2955
+86	Jugendhaus Biberach	Breslaustraße 19	Biberach an der Riß	966	2962
+44				960	3009
+40	Freibad Biberach		Biberach an der Riß	952	3021		www.swbc.de/baeder/freibad.php
+44				1027	3063
+49	Kletterturm			964	3127
+38,60	Schützenverein Alleshausen			1062	1251
+44				1125	1280
+24,8	Lothar Hiller Krankengymnastik	Gairenweg 14	Seekirch	1083	1405	07582 926434
+63	Modellflugplatz Seekirch			1128	1556
+23	DRK-Rettungswache	Marie-Curie-Straße 6	Biberach an der Riß	1127	2780
+23	Ärztezentrum am Klinikum (AZK)	Marie-Curie-Straße 6	Biberach an der Riß	1119	2783		www.azkbc.de
+23	Notfallpraxis Biberach	Marie-Curie-Straße 6	Biberach an der Riß	1118	2785			Sa–So 8:00–22:00
+22	PHY-Dialysezentrum	Paracelsusweg 1	Biberach an der Riß	1109	2794	07351 587860	www.phv-dialyse.de/biberach	Mo, Mi, Fr 6:00–20:30; Di, Do, Sa 6:00–14:00; So, Feiertag zu
+22	Sana Klinikum Landkreis Biberach	Marie-Curie-Straße 4	Biberach an der Riß	1120	2796	07351 550	www.sana.de/biberach
+20	Radiologische Praxis Biberach	Paracelsusweg 2	Biberach an der Riß	1106	2800	07351 809980	http://www.radiologen-biberach.de	Mo–Do 8:00–12:00, 13:00–16:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+28,16	Zentrum für Psychiatrie Südwürttemberg	Paracelsusweg 3	Biberach an der Riß	1115	2808
+28	Medizinisches Versorgungszentrum Biberach (MVZ)	Paracelsusweg 3	Biberach an der Riß	1117	2813	07351 5047113	www.mvz-bc.de	Mo–Fr 8:00–12:00, 13:00–16:00; Sa, So, Feiertag zu
+33	U29	Freiburger Straße 55	Biberach an der Riß	1078	2926		www.u29fitness.de
+43	Squash-Center Biberach	Freiburger Straße 71	Biberach an der Riß	1092	2932
+38,33	CrossFit Biberach	Haberhäuslestraße 14	Biberach an der Riß	1057	2950	0176 48016622	crossfit-biberach.com	Mo–Fr 16:00–20:45; Sa 8:00–12:45; So 11:15–12:15
+24,25	Gauss Medical	Birkendorfer Straße 42		1089	2990	07351 578888	www.gauss-medical.de
+38,51	RSC 1962 Biberach e.V.			1088	3194		www.rsc-biberach.de
+41	SGM-Sportanlage			1093	3301
+40	Naturfreibad Ellmannsweiler			1122	3607
+46				1085	4977
+39	SV Dürmentingen			1185	275
+45				1192	286
+23	Rehaklinik Schwabenland	Bussenstraße 46	Dürmentingen	1189	364	0761 4539039	www.klinikschwabenland.de
+49	Kletterwald Biberach			1184	2425	0151 12553987	http://www.kletterwald-biberach.de
+38,60	Schützenverein Birkenhard 1924 e. V.			1240	2598
+42	Vita-Sport	Biberacher Straße 63		1212	2955
+39	Sportverein Laupertshausen			1152	3737
+46				1335	157
+36				1267	1561
+44				1271	1565
+40	Karl-Sauter-Freibad	Birkenharder Straße 80		1267	2837		freibad-warthausen.de
+46				1267	2843
+30,25,24	Physiotherapie u. Osteopathie Leben ist Bewegung	Ehinger Straße 9	Warthausen	1300	2971	07351 501702	www.leben-ist-bewegung.com
+1	Dr. med. dent. Gerd Weiler	Bäckerweg 3	Warthausen	1298	2973	07351 73123	http://gerd-weiler.com
+39	TSV Warthausen			1335	3010
+66	Öchsle Museumsschmalspurbahn			1295	3017		oechsle-bahn.de
+33	Fitness First	Obere Stegwiesen 10	Biberach an der Riß	1284	3022	074 729873951	www.fitnessfirst.de/clubs/biberach	Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+33	Clever Fit	Untere Stegwiesen 14	Warthausen	1334	3044	07351 3400838	www.clever-fit.com/de/fitnessstudio/biberach/?ved=2ahUKEwieiqv757mIAxW_gv0HHfQiC4EQgU96BAhDEAg	Mo–Fr 6:00–0:00; Sa–So 6:00–22:00
+24	Römmich			1345	3837
+40	Naturfreibad Uttenweiler			1379	1178		www.uttenweiler.de/freizeiteinrichtungen/3/
+41,46,48	Turn- und Festhalle			1360	1968
+72	Gemeinde-Bücherei	Syrlinstraße 3/1		1472	1119
+23	Dr. V. Bonto	Hauptstraße 25	Uttenweiler	1473	1135			Mo 8:30–12:00, 16:30–19:00; Di 8:30–12:00, 16:30–18:30; Mi 8:30–12:00; Do 8:30–12:00, 16:30–19:00; Fr 8:30–12:00, 12:30–14:30
+1	Zahnarztpraxis Dittrich	Hauptstraße 25	Uttenweiler	1474	1138	07374 9203789
+38,60	Schützenhaus	Hauptstraße 31/1		1482	1147
+74	Vereinsheim	Hauptstraße 31		1480	1148
+39	Turn- und Festhalle			1498	1179
+38,39	Sportheim	Sailerstraße 100	Uttenweiler	1521	1218
+38,42	Tennisheim			1522	1225
+39	Sportplatz SV Uttenweiler			1517	1229
+86	Bürgerhaus Rupertshofen	Hauptstraße 22	Attenweiler	1495	1669
+39	Mehrzweckhalle			1536	2455
+66	Museumle			1602	551	07374 353	http://www.museumle.de	1. So im Monat 14:00–17:00; und nach Vereinbarung
+45				1589	2661
+39	SV Altheim 1930			1572	2707
+63	Modellflugplatz Äpfingen			1598	3278
+45				1606	3606
+39	Mehrzweckhalle Äpfingen	Auhaldenstraße 9	Maselheim	1599	3606
+46				1609	3608
+87	Narrenzunft Äpfingen	Auhaldenstraße 15/1	Maselheim	1596	3618
+56	Reitverein Sulmingen			1625	3673
+40	Naturbad Schönebürg			1562	4409
+39	Sportverein Unlingen e. V.			1729	195
+45				1725	200
+38	Sportheim Sportverein Unlingen e. V.	Alte Landstraße 1	Unlingen	1732	209
+1	Zahnarztpraxis Gomez & Schäfer	Wagnergässle 9	Unlingen	1684	224	07371 8413
+63	Flugplatz ModellFliegerFreunde Riedlingen e.V.			1653	986
+56	Reitverein Moosbeuren			1739	2245
+74	Musikverein Schemmerhofen e.V.	Im Winkel 12	Schemmerhofen	1728	2886		www.musikverein-schemmerhofen.de
+33	Hype Fitness	Alte Biberacher Straße 51/3		1673	2892	073569378730	www.hype-fitness.de	Mo–So 5:00–0:00
+33	Gesundheitszentrum Schäfer			1671	2893		http://www.gesundheitszentrum-schaefer.de
+0	Hausarztpraxis Schemmerhofen	Alte Biberacher Straße 13	Schemmerhofen	1733	2906	07356 936520	hausarzt-schemmerhofen.de	Mo 8:30–11:30, 16:00–18:30; Di 8:00–11:30, 15:00–18:00; Mi 8:00–11:30, 16:00–18:00; Do 8:00–11:30, 16:00–18:00; Fr 8:00–11:30; Sa, So, Feiertag zu
+72	Bücherei Schemmerhofen			1745	2943		www.schemmerhofen.de/Home/Leben+_+Wohnen/Buecherei.html
+38	Sportverein Schemmerhofen e.V. (Geschäftsstelle)	Pflugstraße 35	Schemmerhofen	1728	3049	07356 938793	www.sv-schemmerhofen.de	Do 18:00–19:00
+41	Sportverein Schemmerhofen e.V. (Sportheim Fußball)	Am Sportplatz 2	Schemmerhofen	1688	3118		fussball.sv-schemmerhofen.de
+41,42	SV Schemmerhofen			1683	3125
+42	Sportverein Schemmerhofen e.V. (Sportheim Tennis)	Altes Ried 2	Schemmerhofen	1672	3133		tennis.sv-schemmerhofen.de
+46				1705	3559
+44				1704	3561
+72	Pfarrbücherei			1746	3645			Mi 16:00–18:00
+66	Erinnerungsstätte Baltringer Haufen – Bauernkrieg in Oberschwaben	Baltringer Hauptstraße 19	Mietingen	1728	3653	07356 2578	baltringer-haufen.de/erinnerungsstaette/	Mo, Do, Fr 8:30–12:00; Di 8:30–12:00, 16:30–18:00
+44				1742	3675
+87	DRK-Ortsverein Schwendi			1732	4746		www.drk-schwendi.de
+79	Kleine Bühne			1748	4756
+56	Reit- und Fahrverein Schwendi	Schochengraben 2		1653	4822		www.rfv-schwendi.de
+39	Sportplatz Sportfreunde Bussen e.V.			1773	1015
+60	Schützenverein Dieterskirch e.V.			1820	1147		http://www.schuetzenkreis-ehingen.de/Ueber-uns/Kreisvereine/Dieterskirch/
+45				1756	2993
+39	Schulsportplatz Schemmerhofen			1755	2996
+33	Fitnesstreff V. Maucher	Adolf-Kolping-Straße 11	Schemmerhofen	1848	3328
+39	Turnhalle	Schulstraße 8	Mietingen	1755	3653
+78	Don Bosco Haus			1836	4018
+23	Ärztehaus			1766	4732
+39	Sporthalle Schwendi	Hauptstraße 74	Schwendi	1820	4755
+27	Praxis für Logopädie Schwendi	Biberacher Straße 2	Schwendi	1755	4755
+39	BMX-Hindernisbahn			1815	4822
+60	Schützenverein Hundersingen e.V.	Hohenbergäcker 1		1895	1492
+86	Haus der Vereine	Bühlstraße 2		1875	1908
+72	Bücherei			1857	1909
+66	Christoph-von-Schmid-Gedenkstätte			1857	1909
+1	Zahnarzt			1856	1910
+66	Krippenmuseum			1863	1918		www.krippen-museum.de
+0	Arzt Dr. Frankenhauser			1858	1942
+38,41	Vereinsheim SV Altheim	Krumme Äcker 1	Schemmerhofen	1884	2981
+45				1921	3216
+38,42	Tennisverein Schemmerberg			1861	3361
+39	Sportplatz SV Schemmerberg			1855	3368
+1	Praxis Thomas Wamprecht	Robert-Bosch-Straße 12	Mietingen	1870	3937
+23	Dr. med Anita Bommer und Dr. med Inga Glück	Robert-Bosch-Straße 10	Mietingen	1873	3944	07392 3052
+39	Mehrzweckhalle	Rinnenwiesen 10	Mietingen	1853	4006
+46				1907	4209
+56	Pony-Ranch Walpertshofen			1897	4276		www.pony-ranch-walpertshofen.de
+86	Bürgerhaus Zell-Bechingen	Toreschle 2	Riedlingen	2019	65
+72	Katholische öffentliche Bücherei			2003	2716		se-schemmerhofen.drs.de/gemeindeleben-spirituelles-leben/katholische-buecherei-ingerkingen.html	Mi 16:00–18:00; Feiertag zu
+39	Turn- und Festhalle Ingerkingen	Schlägweidestraße 3	Schemmerhofen	2021	2770
+39	Römerhalle	Wachinger Straße 64	Emerkingen	2089	1562
+66,67	Römerturm	Schloßstraße 12		2114	1572
+65	MobiPark Laupheim			2124	3411		www.mobipark-laupheim.de
+40	Baggersee Südsee Südseite			2130	3476
+38,46	Volleyballclub Baustetten e. V.			2099	3852		volleyball-baustetten.de
+41	SV Baustetten			2089	3864
+39	Turnhalle Baustetten	Bühler Staige 1	Laupheim	2068	3875
+46				2075	3882
+79	Festspiele Burgrieden	Am Flugplatz 29	Burgrieden	2115	4259		festspiele-burgrieden.de
+45				2130	4578
+39	Wing Tsun Kuen Kung-Fu	Beim Sportplatz 9	Laupheim	2237	3263		http://www.wing-tsun-kuen.com	Di 20:00–21:30, Fr 20:00–21:30
+39	Mehrzweckhalle	Obersulmetinger Straße 56	Laupheim	2238	3264
+39	Sportplatz SV Sulmetingen			2227	3266
+48	Sportzentrum SV Sulmetingen	Obersulmetinger Straße 64	Laupheim	2232	3279
+78	Musikverein Obersulmetingen			2165	3280
+87	Natur- Vogelschutzverein	Bischof-Ulrich-Straße 36	Laupheim	2180	3282
+39	Turnhalle Obersulmetingen	Cölestin-Frener-Platz 7	Laupheim	2172	3282
+46				2160	3490
+66	Tresormuseum Laupheim			2247	3770		www.tresormuseum-laupheim.de
+39	SPORTPARK Laupheim			2156	3778	07392 7335	http://www.sportpark-laupheim.de
+45				2191	3808
+42	TC Laupheim 1904	Herrenmahd 2	Laupheim	2241	3818		tc-laupheim.de
+46				2217	3827
+64	Wildpark			2209	3829
+40	Parkbad Laupheim			2222	3835
+71	Planetarium & Sternwarte	Milchstraße 1	Laupheim	2193	3836	07392 91059	www.planetarium-laupheim.de
+39	Herrenmahd	Laubachweg 48	Laupheim	2237	3843
+39	Neue Mehrzweckhalle	Laubachweg 50	Laupheim	2231	3847
+39	Rottumhalle	Laubachweg 52	Laupheim	2228	3850
+60	Schützenverein SV Laupheim 1864	Weihertalstraße 77	Laupheim	2173	3990	07392 80229	www.schuetzenverein-laupheim.de
+41	FV Rot b. Laupheim			2237	4460
+72	Bücherstube			2247	4515		lebensqualitaet-burgrieden.de/lq/buecherkarussell/
+66	Museum Villa Rot	Schloßweg 2		2228	4591	07392 8335	http://www.villa-rot.de
+36				2344	192
+86	Bürgerhaus	Stampfenwiesenweg 5	Emeringen	2344	211
+54	M3ELF Adventure Park			2297	690		m3elf.de
+39	Sportverein Untermarchtal e. V. 1946			2342	1112
+67	Warme Quellen			2299	1253
+68	Inselbad			2335	1413
+87	Royal Rangers Munderkingen	Hausener Straße 38	Munderkingen	2291	1413		royal-rangers-munderkingen.de	Fr 18:00–20:00
+57	Sportheim Kanu	Badstubenweg 12	Munderkingen	2343	1421
+23	Zentrum für Medizin, Pflege + Soziales	Schillerstraße 14	Munderkingen	2334	1440
+1	Joachim W. Baur			2348	1440
+1	Dr.Warwas Dr.Dr.Braungart			2342	1446
+1	Simone Lay			2326	1464
+39	Donaustadion			2325	1481
+39	Donauhalle	Stauffenbergstraße 10	Munderkingen	2310	1482
+39	VfL Munderkingen e.V.			2333	1553
+38,42	Sportheim Tennis	Kugelwert 17	Munderkingen	2329	1568
+60	Schützenhaus Rottenacker		Rottenacker	2292	1689
+39	Turn- und Festhalle Rottenacker	Schulstraße 5	Rottenacker	2333	1825
+74	Musikerheim Edelweiß Rottenacker	Schulstraße 3	Rottenacker	2332	1829
+66	Heimatmuseum Wirtles Haus	Bühlstraße 7/1	Rottenacker	2349	1893
+45				2303	2267
+38	Sportheim	Prälat-Walter-Straße 90	Ehingen (Donau)	2299	2268
+46				2297	2270
+39	Sporthalle	Volkersheimer Straße 14	Ehingen (Donau)	2315	2365
+56	Reitstall Grafenholz			2251	3175		http://www.reitstall-grafenholz.de
+33	Clever fit	Biberacher Straße 9	Laupheim	2268	3776	07392 1503106	www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-laupheim/	Mo–Fr 6:00–24:00; Sa–So 9:00–21:00
+24	Bernd Rodloff			2271	3778
+7	HNO Melzer Mager	Schmiedstraße 16	Laupheim	2292	3800	07392 9640 0	hno-laupheim.de	Mo, Di, Do 8:30–11:00, 14:00–16:00; Mi 8:30–11:00; Fr 9:30–11:30
+33	VIVID PLUS Gesundheitszentrum	Mittelstraße 37	Laupheim	2275	3800	07392 9680395	vividplus.de/team/
+33	frau+figur			2281	3800	07392 9381742	fraufigur.com/frauen-fitnessstudio-laupheim
+24	Gesundheitszentrum am Lindenplatz	Schmiedstraße 16	Laupheim	2292	3801	07392 93588	www.gesundheitszentrum-am-lindenplatz.de
+72	Katholische öffentliche Bücherei			2283	3804		stpetruspaulus-laupheim.drs.de/gruppendummie/katholische-oeffentliche-buecherei-koeb.html	Mo 16:00–18:30
+1	Dr. Markus P. Traub	Radstraße 24	Laupheim	2306	3805	07392 2507	dr-traub.de	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:30
+30	Naturheilpraxis			2288	3814	01733006664	schwarzenbach-laupheim.de
+31	Natcha thai massage			2288	3814	073 929 279 488	www.natchathaimassage.de	Mo–Fr 9:00–19:00; Sa 9:00–18:00
+72	Schulmediothek			2271	3819	07392 704205	www.laupheim.de/kultur-freizeit/stadtbibliothek/schulmediothek	Mo–Fr 9:30–14:00
+72	Stadtbibliothek Laupheim			2303	3825	07392 704205	www.laupheim.de/kultur-freizeit/stadtbibliothek	Di, Mi, Fr 14:00–18:00; Do 9:30–12:00, 14:00–18:00; Sa 9:30–12:30
+6	Augenarzt Laupheim	Mittelstraße 4	Laupheim	2297	3831	07392 955020	augenzentrum-eckert.de/standorte/laupheim/	Mo–Fr 8:00–18:00
+1	Dr. med. dent. Helmut Krebs	Kapellenstraße 9	Laupheim	2307	3835	07392 8355		Mo–Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Do 8:00–16:00
+17	Dres. med. Gero Kuss Markus Schmidt-Gawaz	Kapellenstraße 9	Laupheim	2306	3836	07392 9779330		Mo 8:00–12:00, 14:00–16:30; Mi 8:20–11:30, 13:20–16:00; Fr 8:00–12:00
+0	Dr. med. Philipp Trach	Kapellenstraße 9	Laupheim	2306	3836	07392 8938		Mo 8:00–12:00, 15:00–18:00; Di 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00
+24	PROPHYLAXX	Kapellenstraße 9	Laupheim	2305	3837	07392 938 24 52	prophylaxx.de	Mo–Do 8:00–19:00; Fr 8:00–16:00
+24	Deine Praxis für Physiotherapie	Markplatz 12	Laupheim	2290	3850	07392 938 6580	www.physio-schelbert.de	Mo, Mi, Fr 7:00–16:00; Di 10:00–19:00; Do 7:00–19:00
+28	Dr. med. Saadet Arda			2280	3853	07392 9395730		Mo–Fr 7:00–13:00
+66	Galerie Schranne	Marktplatz 17	Laupheim	2289	3859		schranne-laupheim.de
+39	Turnhalle Bronner Berg	Bronner Straße 35/2	Laupheim	2338	3867
+78	Kulturhaus Laupheim	Claus-Graf-Stauffenberg-Straße 15	Laupheim	2303	3877		kulturhaus-laupheim.de
+66	Museum "Christen und Juden"			2307	3879
+78	Juze			2309	3881
+78	Museum			2306	3884
+39	Turnhalle Bühler Straße	Bühler Straße 20	Laupheim	2281	3902
+39	Olympia Stadion			2263	3914
+46				2256	4022
+49	DAV Kletterbrücke Laupheim			2325	4023
+50				2270	4024
+38,42	Tennisheim	Riedweg 14	Burgrieden	2267	4546
+67	Kloster Obermarchtal			2368	694
+66	Museum Marchtal	Hauptstraße 2	Obermarchtal	2350	698		http://www.museum-marchtal.de	So 13:00–17:00 und nach Vereinbarung mit dem Bürgermeisteramt Obermarchtal Telefon 07375 / 205
+45				2358	726
+66	Maschinen unterm Münster			2420	773
+72	Pfarrbücherei Untermarchtal			2380	1094		se-marchtal.drs.de/kirchengemeinden/untermarchtal/pfarrbuecherei.html
+36				2369	1153
+67	Kreuzfelsen			2382	1178
+72	Mediathek			2367	1427	07393 9534580		Di 10:00–12:00, 15:15–19:00; Mi, Do 11:00–13:00; Fr 9:00–12:00, 15:00–18:00; Sa 9:00–12:00
+66	Städtisches Museum			2367	1434		www.museum-munderkingen.de
+24	Hepp			2363	1442
+74	Musikerheim	Angerweg 30	Munderkingen	2356	1467
+73	Schlagzeugschule Rhythmpoint	Uhlmannstraße 47	Laupheim	2384	3745	07392 18204	http://rhythmpoint.de
+38,35	Karateverein Laupheim	Uhlmannstraße 51	Laupheim	2385	3752	0172 74 76 338	www.karateverein-laupheim.de
+73	Musikschule Gregorianum			2361	3829
+5	Dr. med. Madeleine Schunter	Leibnizstraße 5	Laupheim	2378	3918	07392 10001	www.schunter.de	Mo 7:30–11:00, 14:30–17:00; Di 7:30–11:00, 14:30–16:30; Mi 7:30–11:00; Do 7:30–11:00, 15:00–17:30
+45				2404	3920
+86	Bürgersaal Burgrieden			2371	4339
+0	Praxis für Allgemeinmedizin Burgrieden	Rathausplatz 4		2369	4341	07392 9550460	www.allgemeinmedizin-burgrieden.de
+24	Rehaphysiomed	Fritz-Leitz-Weg 20		2357	4343	07392 914891	http://www.rehaphysiomed.de
+0	Erwin-Alexander Hörmann	Fritz-Leitz-Weg 28	Burgrieden	2364	4345	07392 913344	hausarzt-burgrieden.de	Mo–Fr 8:00–12:00; Mo, Di, Do 16:00–18:00
+1	Zahnarztpraxis Dr. med. dent. Fritz-Josef Willmes	Rathausplatz 3/1		2369	4346	07392 168186	zahnaerzte-burgrieden.de
+63	Modellflieger Burgrieden-Rot EV.			2358	4512	01511 7690150	http://www.mf-burgrieden-rot.de
+67	Hochberg			2518	633
+46				2536	845
+39	Sportclub Lauterach e.V.			2498	867
+63	Modellflugfreunde Munderkingen-Ehingen			2507	910		modellflugfreunde.clubdesk.com
+66	Kalkofenmuseum Untermarchtal			2464	1141		schwaebischer-heimatbund.de/denkmalschutz-baukultur/eigene-kulturdenkmale/kalkofen-untermarchtal/	So 13:00–17:00
+85	Verein für Deutsche Schäferhunde, OG Laupheim	Neue Welt 10	Laupheim	2501	3721		www.og-laupheim.de
+56	Gestüt Mönchhof			2511	4035		http://www.reitschule-moenchhof.de
+41	Sportvereinszentrum Sportfreunde Bronnen 1949 e.V.	Oberer Espach 1	Achstetten	2477	4116
+66	Besenmuseum			2645	1043
+66	Museum im alten Brauhaus			2624	2351
+55	Golfplatz Donau-Riß	Herrschaftslüssen 1	Ehingen (Donau)	2638	3130	07392 7006995	golfclub-donau-riss.de
+64	Damwildpark Achstetten			2599	3943			Immer offen
+41	Sportheim TSG Achstetten 1862 e.V.	Hauptstraße 48	Achstetten	2626	3962
+56	Reit- und Sportgemeinschaft Achstetten	Rotgäßle 23		2647	3966
+74	Probeheim Musikverein Achstetten e.V.			2613	3974	07392 10503	www.mv-achstetten.de
+45				2618	3978
+44	Tischtennisplatte			2616	3981
+38,42	Tennisheim TSG Achstetten 1862 e.V.			2619	3982
+35,33	TKD Fitness Academy	Rappengasse 12	Ehingen (Donau)	2743	1269		www.tkd-fitness.de
+72	KöB St. Martinus Kirchen	Brunnenstraße 34	Ehingen (Donau)	2736	1292		www.bibkat.de/kob-kirchen	Mi 16:00–17:00; So 9:45–10:45; Mo, Di, Do–Sa, Feiertag zu
+33	Clever fit	Biberacher Straße 67	Ehingen (Donau)	2724	2261		www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-ehingen/	Mo–Fr 6:00–24:00; Sa–So 9:00–21:00
+1	Oralchirugie Ehingen			2720	2310	07391 5803500	www.oralchirurgie-ehingen.de	Mo–Fr 8:00–12:00; Mo–Do, Sa 13:00–15:00
+38	TSV Rißtissen			2748	3231		tsv-risstissen.de
+1	alma	Beim Rißkanal 10	Ehingen (Donau)	2718	3234		www.alma-zahnzentrum.de
+74	Musikverein Rißtissen			2706	3261		www.mv-risstissen.com
+24	Am Parkweg			2700	3284	07392 9386176	www.amparkweg.de
+66	Römermuseum in der Schule			2689	3333
+56	Pferdestall			2739	4971
+56	Reithalle			2735	4972
+67	Heumacherfels			2751	272
+74	Musikkapelle Kirchen	Hirtenberg 30	Ehingen (Donau)	2750	1376	07393 598314	musikkapelle-kirchen.de
+39	Sporthalle	Weiherstraße 8	Ehingen (Donau)	2839	2046
+22	Kreiskrankenhaus Ehingen			2798	2188
+0	Gemeinschaftspraxis Dr. med. Marie-Therese Gast und Holger Gast	Spitalstraße 29	Ehingen (Donau)	2809	2188
+6	Augenzentrum Ehingen			2809	2189
+39	S29			2808	2190
+66	Kunstsammlung Franz Hermann Widmer			2815	2190
+32	Ehinger Hebammenpraxis			2796	2194
+11,13,10	Internistische Praxisgemeinschaft Ehingen	Hopfenhausstraße 2	Ehingen (Donau)	2804	2196	07391 58790 0	http://internisten-ehingen.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–16:30; Fr 15:00–16:00
+4	Gemeinschaftspraxis für Kinder und Jugendliche			2796	2197			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:00–17:00
+66	Museum Ehingen			2835	2232	07391 503 531	museum.ehingen.de	So 14:00–17:00; Mi 10:00–12:00; 14:00–17:00
+31	Nings Thaimassage	Hauptstraße 93/1	Ehingen (Donau)	2825	2244	07391 504418	http://www.thaimassage-ehingen-bei-ning.de	Mo–Fr 9:00–19:00; Sa 9:00–17:00; So, Feiertag zu
+80	Central-Center Kino Ehingen	Weitzmannstraße 5		2805	2246	07391 1412	www.kino-ehingen.de	Variable
+1	Dr. Kugler Weidner	Bahnhofstraße 6	Ehingen (Donau)	2848	2248	07391 4022	www.dr-kugler-weidner.de	Mo–Fr 8:30–12:00; Mo–Di 14:00–18:00; Mi 15:00–18:00; Do 15:30–19:00
+23	Ingeborg und Dieter Gralla			2846	2249			Mo–Fr 9:00–12:00; Mo, Di, Fr 15:30–18:00
+1	Dr. Jan Ruprecht	Lindenstraße 66	Ehingen (Donau)	2816	2249	07391 6090	www.zahnarzt-ruprecht.de
+7	HNO-Arzt Ehingen			2831	2251			Mo, Di, Do 8:00–12:00, 14:00–17:30; Fr 8:00–12:00
+1,2	Spatzenpraxis			2816	2252
+87	Club PAOK Ehingen			2842	2255
+31	Deine Zeit - bei Brigitte Fussaktiv & Wellness			2829	2258	07391 77 29 040	www.fussaktiv.com	Termine nach Vereinbarung
+24	Gumina Erwin			2828	2258	07391 7819763
+6	Augenzentrum Eckert: Ehingen Augenarzt	Marktplatz 5	Ehingen (Donau)	2834	2258	07391 4733	augenzentrum-eckert.de/standorte/ehingen/	Mo–Fr 8:00–18:00
+1	Zahnarztpraxis Ehingen	Schillerstraße 2	Ehingen (Donau)	2811	2259	07391 1888	www.zahnarztehingen.de
+45				2806	2260
+3	Praxis für ganzheitliche Frauenheilkunde	Lindenstraße 58	Ehingen (Donau)	2819	2261	07391 703370	www.dr-breitenbach.de	Mo–Mi 8:30–15:00; Do 8:30–14:00; Fr–So, Feiertag zu
+46				2804	2265
+24	Akzent	Hauptstraße 68	Ehingen (Donau)	2837	2266	07391 7714328	www.akzent-physiotherapie.de	Termine nach Vereinbarung
+23	Dr. med. Götz Kitzig			2837	2266			Mo–Do 9:00–11:00, Mo, Do 16:00–19:00, Di 15:00–18:00, Fr 9:00–14:00
+1	Kohlschmitt	Hauptstraße 68	Ehingen (Donau)	2837	2267	07391 5254 5	www.zahn-und-implantat.de	Termine nach Vereinbarung
+66	Städtische Galerie			2847	2269
+24	relaxx	Schwanengasse 6	Ehingen (Donau)	2829	2271	07391 7817440	www.physiotherapie-relaxx.de
+28	Dipl. Psych. Andreas Groß	Gymnasiumstraße 4	Ehingen (Donau)	2843	2280	07391 756112	http://gross-ehingen.de
+67	Wolfertturm			2791	2284			1. So im Monat 10:00–12:00, 14:00–16:00; Ostern 1 Tag 10:00–12:00, 14:00–16:00 Ostermontag bis Oktober
+39	TC Ehingen			2764	2284
+23	Praxis Dr. Schmucker, Mayer & Ziller			2822	2284
+2	Gemeinschaftspraxis für Kieferorthopädie			2842	2289	07391 54000	http://kfo-ehingen.com
+1	Zahnarzt Schick			2842	2290	0180 5 911601	www.zahnarztschick.de	Mo–Di, Do 8:00–11:45, 14:00–17:45, Mi, Fr 8:00–12:45
+72	Stadtbücherei			2848	2291	07391 503 560	buecherei.ehingen.de	Di 9:00–18:00; Mi, Fr 14:30–18:00; Do 14:30–19:00
+31	Siam Thai Massage			2840	2293
+15,16,17	Praxis für Neurologie und Psychiatrie Drs. med. Volker Bretschneider und Jochen Karitzky	Sternplatz 1	Ehingen (Donau)	2841	2293	0739172646	www.neurologie-psychiatrie-ehingen.de
+5	Hautarzt Dr. Rimmele-Schick Dr. Rampf	Lindenstraße 35	Ehingen (Donau)	2831	2295	07391 2920	http://www.hautarzt-ehingen.de	Mo 8:30–12:30; Di–Fr 8:00–12:30; Mo, Di, Do 14:00–18:00
+31	Baan Thai			2845	2295
+1	Dr. Wolfgang Kögl & Dr. Anke Kögl	Gymnasiumstraße 22	Ehingen (Donau)	2826	2296	07391 3222	zahnarzt-ehingen.de	Mo–Do 8:00–12:00, 14:00–18:00
+33	EMS Fitness			2847	2297
+46				2761	2315
+40	Freibad Ehingen			2768	2320
+45				2793	2348
+54	Minigolfplatz Gamerschwang	Zum Täle 7	Ehingen (Donau)	2846	2797	07391 3661	http://www.minigolf-gamerschwang.de	Fr 18:00–20:00; Sa 17:00–20:00; So 10:00–20:00
+56	Sportpferde Füß			2824	3056
+78	Musikverein Stetten			2758	4102
+74	Musikerheim Musikverein			2790	4481		mv-h.de
+79	Theater im Wiesengässle	Wiesengässle 8	Ehingen (Donau)	2883	779		www.theaterimwiesengaessle.de
+66	Technikmuseum Alte Säge			2852	866		www.outdooractive.com/de/poi/schwaebische-alb/alte-saege-mundingen/1635198/
+39	Längenfeld Sporthalle	Wittumweg 17	Ehingen (Donau)	2894	1975
+0,9	Dr. med. Wilhelm A. Meyer	Stoffelbergstraße 29	Ehingen (Donau)	2911	2020	07391 2910		Mo, Do 8:00–12:00, 16:00–18:00; Di, Mi 8:00–12:00; Fr 8:00–12:00, 16:00–17:00; Feiertag zu
+50				2918	2097
+39	Wenzelsteinhalle	Adlerstraße 46	Ehingen (Donau)	2897	2099
+39	Life Sportsclub	Nobelstraße 56		2947	2194
+87	Fotoclub Ehingen	Bahnhofstraße 1	Ehingen (Donau)	2851	2250		www.fotoclub-ehingen.de
+86	Jugendzentrum E.Go			2852	2250
+74	Musikverein Lyra	Bahnhofstraße 1	Ehingen (Donau)	2850	2250		musikverein-ehingen.de
+50	Ehinger Skatepark im Berkacher Grund			2905	2274		www.junges-ehingen.de/projekte/ehinger-skatepark
+42	Tennis 83 Ehingen e.V.	Nelkenweg 2	Ehingen (Donau)	2933	2284
+45				2885	2397
+86	Jugendtreff Öpfingen	Darrengasse 2	Öpfingen	2905	2995		www.oepfingen.de/freizeit-kultur/jugendtreff
+86	Jugendhaus Öpfingen	Darrengasse 2	Öpfingen	2905	2995
+72	Gemeindebücherei	Schloßhofstraße 12	Öpfingen	2861	3007	07391 7558264	www.oepfingen.de/leben-wohnen/gemeindebuecherei	Di, Sa 10:00–11:00; Mi 16:00–19:00; Do, Fr 15:00–17:00
+1	Praxis am Schloss	Schloßhofstraße 12	Öpfingen	2862	3009	07391 5879925	zahnarzt-boellinger.de	Mo 9:00–12:00, 12:30–17:00; Di 8:00–15:30; Mi 12:00–20:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+0	Allgemeinarztpraxis Mathias Koch	Schloßhofstraße 8	Öpfingen	2859	3020	07305 5034		Mo, Do, Fr 8:00–12:00, Mi 7:30–12:00, Mo 15:00–19:00, Di 14:30–17:30, Do 15:00–16:00
+72	Gemeindebücherei			2928	3555		www.evkirche-ersingen.de/gruppen-und-kreise/evang-gemeindebuecherei-ersingen	Di 16:00–18:00, Fr 16:00–18:00
+39	Sportgemeinschaft Ersingen 1924 e.V.	Dellmensinger Straße		2948	3621
+56	Reit- und Fahrverein Ehingens e.V.			2971	1782		www.rfv-ehingen.de
+60	Hist. Bürgerwache Ehingen (Donau) e.V..			3035	1985
+0	Dr. med. Dietmar Schubert	Nobelstraße 74	Ehingen (Donau)	2966	2195	07391 7714700	www.dr-dietmar-schubert.de	Mo–Fr 7:00–18:00; Sa 8:00–12:00; So 8:00–12:00
+60	Schützenhaus Ehingen			2963	2339
+67	Kuschelecke			2982	2365
+23	Dr. Metzger			3046	3287
+74	Musikverein Oberdischingen e.V.	Ziegelweg 15	Oberdischingen	2989	3318
+1	Dr. Haselhofer			3013	3396
+46				3026	4036
+23	Drs. Katrin u. Nikolaus Schneiderhan	Alte Landstraße 47	Erbach	3045	4060
+46				2982	4814
+52				3005	4821
+33	fiss Das Fitness- und Gesundheitszentrum	Jahnstraße 18	Staig	2989	4825	07346 924363	meinfiss.de
+39	Gemeindehalle	Jahnstraße 16	Staig	2996	4827
+51,50	Pumptrack Altheim/Staig			2992	4837
+72	Gemeindebücherei Staig			2997	4880			Di 15:00–19:00; Do 14:00–17:00
+78	Galerie Marienkirche Staig / Klangraum			2997	4893		klangraum-staig.de/klangraum/lokation/
+1	Dres. med. dent. Linder Rainer und Linder Harald	Kirchstraße 12	Staig	2998	4897	07346 8555	www.zahnaerzte-linder.de
+0	Dres. med. Kalbfleisch Werner und Pfalzgraf Horst	Kirchstraße 7	Staig	2994	4897	07346 436		Mo–Fr 9:00–11:00, Mo 14:00–15:00, Di 16:00–19:00, Do 15:00–18:00
+39	Turnhalle Steinberg	Bergstraße 26	Staig	2992	4995
+66	Modemuseum Feigel			3096	692
+66	Turmuhrenmuseum Granheim	Pfarrgasse 20	Ehingen (Donau)	3091	716		www.turmuhrenmuseum-granheim.de
+64	Wildgehege			3066	758
+39	Mehrzweckhalle			3094	785
+46				3052	1073
+56	Reitstall Gröll			3133	3657
+27	Logoplus	Dieselstraße 34	Erbach	3117	3916	07305 95 63 60	www.logopaedie-erbach.de
+45				3106	4090
+39	Sportgelände Dellmensingen			3106	4091
+74	Vereinsheim Staiger Gugga-Bätscher e.V.	Unterweiler Straße 99	Staig	3087	4713		http://guggamusik-staig.de
+66	Radiomuseum			3061	4927	07346 2800	www.staig.de/de/freizeit/museen-ausstellungen/radiomuseum.php	Nach Vereinbarung
+74	Musikerheim MV Harmonia Allmendingen	Marienstraße 12	Allmendingen	3234	2181
+60	Schützenheim	Marienstraße 14	Allmendingen	3245	2181
+39	Turn- und Festhalle Allmendingen	Marienstraße 16	Allmendingen	3246	2185
+87	Zunfthaus der NZ Allmendingen Zigeunergruppe e.V.	Marienstraße 8	Allmendingen	3233	2186
+38,42	Tennisheim			3234	2195
+67	Allmendingen			3184	2426
+66	Schlossmuseum			3230	3856
+79	Schloss-Theater Erbach			3232	3858
+23	Praxis Dres. Brendle / Krauss	Ehinger Straße 40	Erbach	3240	3904			Mo–Fr 9:00–11:00; Di 16:00–18:30; Do 16:00–18:30; Fr 15:00–17:00
+50,51	Skatepark			3218	3922
+45				3222	3941
+44				3219	3942
+40,68	Badestelle Erbach			3214	3944	07305 3621	www.erbach-donau.de/cms/GaesteFreizeit-Badestelle-Erbach.html	Mai–Sep 10:00–20:00
+46				3217	3944
+42	Tennisclub Erbach e.V.			3231	3948		www.tcerbach.de
+46				3234	3962
+51				3205	4345
+57	Boothaus Bichishausen			3337	11		www.kanutouren.com
+67	Nägelesstein			3268	1894
+40	Waldfreibad Allmendingen			3308	2131		allmendingen.de/freizeit/einrichtungen/waldfreibad/
+46				3314	2131
+54	Minigolfanlage Allmendingen			3318	2133		www.minigolfanlage-allmendingen.de	Mo–Fr 17:00–20:00; Sa 14:00–20:00; So 10:00–20:00
+0	Gemeinschaftspraxis für Allgemeinmedizin			3278	2235	07391 70370	praxis-blankenhorn.de	Mo–Do 8:00–12:00; Fr 8:00–14:00; Mo 16:00–19:00; Di 14:00–18:00; Do 15:00–18:30
+1	Dr. Roland Detzel & Kollegen			3290	2244	07391 3233	www.drdetzel.com	Mo–Do 8:00–18:00; Fr 8:00–16:00
+86	Bürgerhaus	Hauptstraße 18		3285	2246
+72	Bücherei Altheim			3285	2695		altheim-info.de/freizeittipps/einrichtungen/buecherei-altheim/	Mi 17:00–19:00
+56	PSF Graumershof Bach			3289	3561
+56	Reitclub Bach			3290	3581
+56	Reithalle			3278	3590
+36				3305	3751
+7	HNO Praxis Erbach	Erlenbachstraße 48/2		3287	3890	07305 9348170	hno-zentrum-ulm.de
+26,27,28	PäPsy Erbach	Erlenbachstraße 48/2	Erbach	3288	3890		www.paepsy-erbach.de	Nach Vereinbarung
+1	Dr. med. dent. Andreas Schilling Zahnarzt	Erlenbachstraße 40		3286	3894	07305 4643	dr-andreas-schilling.de	Mo–Fr 8:30–18:30; Sa 8:30–13:00
+73	Jahnschule	Jahnstraße 28	Erbach	3298	3912		www.erbach-donau.de/cms/front_content.php?idcat=52&idartlang=52&changeclient=1&changelang=1
+72	Stadtbücherei Erbach			3274	3922			Di–Do 10:00–18:00; Fr 8:00–18:00; Sa 10:00–13:00
+24	Physiotherapie Fleiner&Schazmann			3264	3929
+1	Dr. med. dent Anton Traub	Bahnhofstraße 14	Erbach	3260	3933		www.zahnarzt-erbach.de
+33	Vicus Sportsclub			3262	3960
+84	Vereinsgelände Fischereiverein Erbach e.V.			3279	4103
+84	Vereinsgelände Fischereiverein Ulm/Neu-Ulm e.V.			3298	4113
+84	Vereinsgelände Schwippe-Angler Dagersheim e.V			3289	4143
+39	Sportzentrum Halde			3344	4338
+50	Skate & BMX-Park			3337	4350
+45				3336	4351
+44				3344	4365
+45				3316	4666
+50				3314	4672
+56	Sommerhof			3302	4775		http://sommerhof-pferdepension.de.to
+56	Fischbachhof			3316	4789
+0	Praxis Vidasana	Schelmenweg 1B	Illerkirchberg	3344	4990	0172 4546034	praxis-vidasana.de	Mo–Fr 9:00–12:00
+32	Hebammenpraxis Elke Schreier	Schelmenweg 1B	Illerkirchberg	3345	4992	07346 919444
+86	Jugend-Treff	Dürrenstetter Straße 4	Münsingen	3420	387
+52				3414	400
+67	Schneckenhäule			3396	1046
+72	Bücherei			3446	3133		se-erbach.drs.de/ringingen-mariae-himmelfahrt/gruppen.html	Do 16:30–18:30
+56	Pferdesportverein St.Georg			3434	3173
+63	Luftsportverein Erbach e.V.			3430	4146		www.lsv-erbach.de
+45				3352	4336
+0	Hausarztpraxis Gögglingen	Kirchberger Straße 12	Ulm	3409	4429	07305 931443	www.hausarztpraxis-goegglingen.de
+56	Birkenmayer			3381	4598
+45				3447	4685
+24	Erika Straub Krankengymnastik-Praxis	Robert-Bosch-Straße 4	Illerkirchberg	3375	4934	07346 919491	osteopathie-straub.de
+1	Zahnarztpraxis Rolka	Hauptstraße 2/1	Illerkirchberg	3413	4986	07346 6600
+24	Physiotherapie Jörg Anhorn	Hauptstraße 49	Illerkirchberg	3368	4990	07346 922223
+23	Dr. med Bernd Schebesta / Dr. med Heinrich Gruber	Hauptstraße 45/1	Illerkirchberg	3377	4992	07346 439
+1	Zahnarztpraxis Dr. Wanner	Beim Mühlbach 5	Illerkirchberg	3353	4995	07346 9 20 59 25
+30	Naturheilpraxis Petra Heier	Beim Mühlbach 5	Illerkirchberg	3354	4996	07346 9257491
+67	Schmiechener See			3475	2397
+87	Narrenzunft Wasaschomberler Einsingen e.V.			3530	3987		www.wasaschomberler.de
+1	Zahnarztpraxis Dr. Baumgärtner			3537	4030		http://www.thum-ulm.de	Mo–Do 8:00–12:30, 14:30–18:00, Fr 8:00–12:30 nach Vereinbarung
+0	Hausarztpraxis Einsingen			3528	4060
+52				3549	4647
+24	Physio Vital			3502	4678		www.physiovital-ulm.de
+44				3505	4715
+44				3484	4734
+1	Ihre Zahnärzte am Tannenplatz			3511	4735	0731 45055	www.zahnarzt-wiblingen.de	Mo–Fr 8:00–20:00; Sa 9:00–14:00
+0	Hausärzte Dr.Reuter+Dr.Hellwig			3512	4735			Mo–Fr 8:00–12:00, Mo–Mi 15:00–18:00, Fr 14:00–16:00
+0	Allgemeinpraxis Wiblingen			3512	4740		allgemeinpraxis-wiblingen.de
+4	Kinderarzt Dr. Müller			3515	4743			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+3	Frauenarzt Dr. Kranz			3516	4743
+86	Jugendhaus			3522	4743
+15,16,17	Dr. Trendel (Neurologie, Psychiatrie)			3515	4743			Mo–Fr 13:00–17:00
+0	Allgemeinarzt Dr. Koerber			3516	4743			Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+24	Physiotherapie Michael C.Böck			3513	4744
+1	Zahnärztin Dr.Glasauer			3514	4746
+44				3534	4748
+86	Bürgerzentrum Wiblingen			3519	4749
+72	Stadtteilbibliothek Wiblingen			3531	4755		stadtbibliothek.ulm.de/vor-ort/wiblingen	Di, Mi 14:30–17:30; Do 13:00–17:30; Fr 10:00–12:00, 14:30–17:30
+44				3527	4756
+45				3460	4770
+67	Friedenskönigin			3632	2133
+39	Turn- und Festhalle			3624	2181
+74	Musikerheim	Am Steinsberg 5	Schelklingen	3619	2215
+38,42	Tennisheim	Am Steinsberg 4	Schelklingen	3617	2218
+38,41	Sportheim	Am Steinsberg 6	Schelklingen	3606	2225
+56	Reitanlage Reuter			3556	3948		www.reitanlage-einsingen.de
+74	Musikverein Einsingen			3556	3985		http://www.musikverein-einsingen.de
+33	Fitz			3553	3986			Mo–Fr 14:00–21:00; Do 11:00–21:00; Okt–Mai Sa 11:00–14:00
+40	Schwimmbad Einsingen			3553	3989			Fr 19:00–22:00; Sa 8:00–11:00
+39	Sportanlage SV Grimmelfingen			3639	4472
+23	B·A·D Gesundheitsvorsorge und Sicherheitstechnik GmbH			3633	4505		www.bad-gmbh.de
+39	Bezirkssportanlage TV Wiblingen			3561	4663		http://www.tv-wiblingen.de
+36				3556	4674
+45				3563	4675
+74	Musikverein Wiblingen			3561	4690
+33	Sportsclub 72			3605	4725	0731 9404094	http://www.fitness-herzog.de	Mo–Fr 10:00–22:00; Sa, So 10:00–20:00
+75	Imladris Studio für Tribal, Tanz und Feuershow			3575	4750	0176 85050556
+24	PhysioSpot Wiblingen			3598	4754
+44				3612	4764
+44				3627	4774
+50				3625	4776
+45				3624	4778
+45				3581	4792
+44				3579	4792
+31	enerChi			3615	4817	0731 2076698	http://www.enerchi-wellness.de	Nach Vereinbarung
+0	Dr. Haydar Süslu, Dr. Gereon Jacobsen, Christiane Siebein, FÄ für Allgemeinmedizin			3607	4843		www.aerzte-wiblingen.de	Mo–Fr 8:00–11:30, Mo 15:30–18:00; Di, Do 16:00–18:00; Fr 15:30–17:00
+32	Birgit Otto, Hebamme			3606	4843		www.hebammen-ulm-wiblingen.de
+1	Dr. Reisenauer, Dr. Welz			3607	4844	0731 42221	www.zahnmedizin-reisenauer.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–15:00; Fr 9:00–13:00
+8,19	Dr. Britta Baier, FÄ für Orthopädie, Dr.Volker Ebert, FA für Chirurgie und Orthopädie			3607	4846	0731 9809648 0	wiblingen-praxis.de	Mo, Di, Do 8:00–12:00, 13:30–17:00; Mi 8:00–12:00; Fr 8:00–13:00
+56	Reithalle	Schleifmühleweg 51	Ulm	3648	4847
+38,56	Reit- und Fahrverein Ulm-Wiblingen			3648	4848		www.rufv-ulm-wiblingen.de
+26	Ergotherapie Claudia Heinle & Michaela Höret			3607	4849		www.ergotherapie-ulm.de
+1	Drs. Seidel, Schoger: Zahnärzte			3603	4854		http://www.zahnaerzte-wiblingen.de
+24	Laufsport Ulm			3606	4867	0731 1752702	www.laufsport-ulm.de
+16	Dr. Silke Fischer			3606	4868	0731 47074	neurologie-silke-fischer.de	Mo–Fr 8:00–16:00
+0				3633	4884		www.hausarztpraxis-wiblingen.de	Mo–Fr 8:30–12:00, Mo 14:00–16:00, Di, Do 17:00–19:00, Fr 13:00–14:00
+30,25	Praxis für Osteopathie Kleinwort			3608	4885	0731 14412901
+24	Praxis für Physiotherapie Eckhardt			3609	4885	0731 46990	www.eckhardt-physio.de	Mo–Fr 7:30–19:00
+8	einfach machen			3630	4893		www.technische-kinderorthopaedie-ulm.de
+66	Museum im Konventbau			3615	4913		www.kloster-wiblingen.de
+72	Bibliothekssaal im Kloster Wiblingen			3619	4917		www.kloster-wiblingen.de/erlebnis-kloster-garten/kloster-garten/gebaeude/bibliothekssaal/
+66	Mikroskop Museum			3606	4917
+86	Jugendhaus Schlossstall Wiblingen			3604	4919
+38,42	Vereinsheim Tennis	Kutschenberg 38	Ulm	3552	4924
+54	Minigolfanlage am Binsenweiher			3556	4937
+56	Pferdeparadies Ulm	Platzmahd 16a	Ulm	3604	4975		http://www.pferdeparadies-ulm.de
+67	Schmiechtalblick			3683	1374
+66	Museum Pumpwerk Teuringshofen			3670	1752
+42	Tennisclub Schelklingen			3715	2302
+26	muenchsystem orthocenter Ergotherapie Keller/Hirschle	Ehinger Straße 16	Schelklingen	3709	2323
+79	Kleinkunst im Stellwerk			3716	2349
+38	SV Pappelau/Beiningen			3731	3040		www.svpappelau-beiningen.de
+39	Sportplatz Eggingen			3687	3787
+86	Bürgersaal			3703	4377
+69	Jumptown Ulm	Benzstraße 24	Ulm	3654	4427			Di–Fr 14:30–19:00; Sa, So, Feiertag 9:30–19:00
+48	Get Moving			3653	4429	0731 40300336	get-moving.de	Mo–Fr 9:00–23:00; Sa–So, Feiertag 10:00–18:00
+42	Post-Sportverein Ulm - Tennis-Abteilung			3652	4440		http://www.post-sv-ulm.de/Tennis/
+68	Kiesbank Illerbrücke			3704	4882
+56	Illerbrücke			3725	4885
+66	Heimatmuseum			3770	633
+0	Hausärztin Dr. Andrea Münkle-Krimly	Marktplatz 11	Mehrstetten	3763	666	07381 2483
+86	Jugendzentrum			3766	667
+67	Alpenpanorama Mehrstetten			3764	745
+50				3849	1546
+39	Junge Halle			3804	2174
+72	Stadtbücherei Schelklingen	Marktstraße 8	Schelklingen	3756	2325	07394 916190	www.stadtbuecherei-schelklingen.de	Di–Fr 15:00–18:00; Mi 10:00–12:00, 15:00–18:00
+50				3792	2335
+74	Musikerheim Schelklingen	Im Längental 8		3814	2337
+38	Sportheim am Schlossberg	Im Längental 1		3781	2339
+87	Eisenbahnfreunde Schelklingen	Im Längental 10		3821	2339
+46				3794	2340
+40	Freibad Schelklingen			3752	2433			KW 22–36 Mo–So 10:00–20:00
+33	fitness center	Blaubeurer Straße 94		3800	2485
+52				3819	3050
+67	Alpenblick			3752	3219
+39	Sportgelände Markbronn			3806	3606
+39	Sportplatz Salenhau			3765	3836
+45				3822	3943
+67	Alpenpanorama			3766	3975
+38,56	Reit- und Fahrverein Ulm-Söflingen	Johannes-Hafner-Weg 1		3819	4198		http://www.xn--reitverein-ulm-sflingen-nlc.de
+56	Reithalle			3818	4201
+67	Aussichtspunkt Römerhof			3790	4344
+60,38	Kleinkaliber Schützenverein Ulm-Söflingen 1928 e.V.			3832	4408		http://www.kks-soeflingen.de
+66	HfG-Archiv Ulm			3814	4485		hfg-archiv.museumulm.de	Di–So 11:00–17:00; Do 11:00–20:00
+66	Festungsmuseum Fort Oberer Kuhberk (Werk XXXII)	Am Hochsträß 1	Ulm	3822	4502	0731 1598779	http://www.festung-ulm.de	1. So im Monat 14:00–15:30
+66	KZ-Gedenkstätte Oberer Kuhberg	Am Hochsträß 1	Ulm	3824	4509	0731 21312	dzok-ulm.de	So 14:00–17:00
+67	BlickPilz Kuhberg Schlittenhang			3842	4516
+44				3849	4550
+67	Hans-Reyhing-Linden			3778	4554
+39	Sportzentrum Kuhberg			3822	4563
+45				3808	4584
+44				3807	4585
+67	BlickPilz Barbaralinde			3808	4618
+45				3839	4684			8:00–12:00, 14:00–20:00
+44				3837	4686
+38	Kuhbergverein 1912 Ulm e.V.	Unterer Kuhberg 20	Ulm	3842	4736	0731 34 17 7	www.kuhbergverein.de
+59	Eishalle	Wiblinger Straße 59	Neu-Ulm	3843	4845
+59	Donaubad Eissportanlage			3846	4848	0731 98599 0	www.donaubad.de	Mo–Di zu; Mi–Do 14:00–21:00; Fr 10:00–22:00; Sa 10:00–22:00 Eisdisco; So 10:00–21:00; Mo–Sa, Schulferien 10:00–22:00; So, Feiertag 10:00–21:00; Apr–Sep zu
+59	Eispiste	Wiblinger Straße 57	Neu-Ulm	3848	4849		www.donaubad.de
+85	Verein für dt. Schäferhunde - Ulm/Neu-Ulm	Am Muthenhölzle 25	Neu-Ulm	3786	4972	0731 83278	www.og-ulm-nu.de
+38	TSV 1880 Neu-Ulm e. V.	Europastraße 15	Neu-Ulm	3801	4993	0731 9807012	http://www.tsv-neu-ulm.de	Mi 10:00–12:00, Do 17:00–19:00
+79	Theater Ingstetten	Am Sportplatz 3	Schelklingen	3948	1459		www.theater-ingstetten.de
+73	Musikschule Bolach		Schelklingen	3876	1640
+24	Physio Goll			3908	3602		www.physio-goll.de	Mo–Fr 7:30–20:00; Sa, So zu
+87	Christliche Pfadfinderschaft Royal Rangers	Fuchsweg		3901	4534		rr102.de
+23	Maximilian Haas	Kapellengasse 5		3947	4545	0731 79036400	haasgfa.de
+24	Benjamin Ehinger	Kapellengasse 5		3947	4545	0731 38867976
+1	Dr. Petra Tillmann	Neue Gasse 34		3946	4555	0731 383531
+0	Ileana Steluta Konerth	Neue Gasse 19		3944	4562		praxis-konerth.de	Mo, Do 8:00–12:00, 15:30–18:00; Di–Fr 8:00–12:00
+48	BodyNumber1	Neue Gasse 20	Ulm	3946	4562	0731 49216624	www.bodynumber1.de	Mo–Fr 12:00–19:00; Sa 9:00–14:00; sowie nach Vereinbarung
+29	Fusswerk Ulm			3947	4573
+8	SPORTklinik Ulm			3947	4573
+24	Mack			3947	4573		www.pt-mack.de
+30	Heilpraktikerin Regina Mayer			3948	4573		www.praxis-reginamayer.de
+24	Physiotherapie In Balance	Söflinger Straße 250	Ulm	3949	4582	0731 14001547
+0	Dr. Pamela Grenzner, Dr. Marion Grünler	Söflinger Straße 250	Ulm	3948	4582	0731381081
+1	Dr.Susanne Rück, Dr. Bernd Rück	Söflinger Straße 248		3948	4587	0731 3885500
+23	Optik Salzmann	Söflinger Straße 248		3948	4587	0731 3885570	optik-salzmann.de	Mo–Fr 10:00–18:00; Sa 10:00–13:00
+0	Hausarztpraxis West	Jauchertweg 2	Ulm	3923	4597		hausarztpraxiswest.de
+31	Sala Thaimassage	Söflinger Straße 223	Ulm	3945	4601	0731 3752233	www.salathai-massagepraxis.de	Mo–Fr 9:00–20:00; Sa 9:00–17:00; So, Feiertag zu
+1	Dr. Martin Krötz	Söflinger Straße 197	Ulm	3942	4639	0731384385	http://zahnarztpraxis-kroetz.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00
+6	Augenlaserzentrum Accuratis			3918	4644		www.accuratis-ulm.de
+24,25	bunzpascher + partner	Magirusstraße 35/2	Ulm	3950	4645	0731 931 69 90
+5	Linner, Alexandra - Dermatologin			3949	4645			Mo–Fr 8:00–12:00, Di, Fr 14:00–18:00
+33	Mrs. Sporty			3950	4645		www.mrssporty.de
+23	Tagesklinik Söflingen	Söflinger Straße 174		3947	4645		tagesklinik.de	Mo, Mi–Fr 7:00–16:00; Di 7:00–19:00
+28	Praxis Anja Hirth	Söflinger Straße 174		3946	4647		www.praxisanjahirth.de
+1	Drs. Andreas Borst	Söflinger Straße 174	Ulm	3946	4647	0731 880 490 0	www.dr-borst.de	Mo, Di, Do 8:00–12:00, 13:30–17:30; Mi 7:30–13:30; Fr 7:30–12:30
+39	Nautilus Training	Magirusstraße 45		3928	4649
+11	Herzklinik Ulm	Magirusstraße 49		3920	4651
+7	Boger-Conrad - HNO			3946	4655	0731 37238
+3	Dr. Schlee			3946	4655
+13	Dr. Böck / Dr. Hägele			3946	4655
+23	Dr. med. Antje Herold	Resi-Weglein-Gasse 3	Ulm	3867	4658
+73	Masters & Arts	Saarlandstraße 83	Ulm	3893	4666		www.mastersandarts.com/musikschule-ulm/
+40	Westbad	Moltkestraße 30		3920	4666	0731 1613480	http://www.ulm.de/leben_in_ulm/freizeit_sport/westbad.3636.3076,3665,4319,3620,3636.htm	Mo 10:30–13:30; Mi 7:00–21:30; Sa 12:00–18:00; So 9:00–15:00
+45				3915	4667
+51				3868	4667
+44				3915	4668
+72	Stadtteilbibliothek Weststadt			3933	4669		stadtbibliothek.ulm.de/vor-ort/weststadt	Di 10:00–12:00, 14:30–18:00; Mi–Fr 14:30–18:00
+29	Podologie Barbara Kübler	Saarlandstraße 56	Ulm	3894	4673
+31	Tawan Thaimassage	Wagnerstraße 106	Ulm	3943	4700	0731 96919434	www.tawanthai-massage.de	Mo–Sa 9:00–20:00; So, Feiertag zu
+44				3865	4707
+29	Podologie Sabine Kehm-Appt			3938	4710		http://www.meinepodologin.de
+44				3851	4713
+31	Pie Thaimassage	Haßlerstraße 4	Ulm	3903	4752	0731 37839822	www.thaimassage-pie.de	Mo–Sa 11:30–22:00
+0	Allgemeinärztin Dr. Stahl	Elisabethenstraße 8	Ulm	3915	4753
+23	Fischer, Stahl, Rausch			3915	4753			Mo, Do, Fr 8:00–13:00, Mo 14:00–18:00, Di 8:00–14:00, Mi 8:00–13:30, Do 14:00–17:00, Fr 14:00–16:00; Sa, So, Feiertag zu
+24	Praxisgemeinschaft für Physiotherapie köhler.schnell.schiller			3918	4754		www.ulm-physiotherapie.com
+4	Kinderarzt Dr. Jungwirth	Haßlerstraße 5A		3906	4760	07331222
+48	Aktivposten	Haßlerstraße 15		3899	4776
+67	Aussicht Galgenberg			3855	4779
+44				3910	4786
+79	Altes Theater			3930	4797
+44				3935	4800
+44				3918	4817
+35	Banzai Ulm			3948	4825		banzai-ulm.de
+33	Fitgroup	Ehinger Straße 19a	Ulm	3950	4829	0731 68262	www.fitgroup.de/fitgroup_fitness_studios/fitgroup_ulm/index.php	Mo–Do 6:00–22:00; Di, Mi, Fr 9:00–22:00; Sa 10:00–18:00; So 9:00–18:00
+86	Stadtjugendring Ulm			3925	4832		www.sjr-ulm.de
+33	relaks - Raum für Bewegung und Entspannung	Schillerstraße 1/5	Ulm	3924	4833	0731 550 5894	www.relaks.de
+45				3913	4833
+1	Prof. Dr. med. dent. Ulrich Keller	Schillerstraße 1/15	Ulm	3924	4839	0731 1400750		Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi, Fr 8:00–12:00, 14:00–16:00; Do 8:00–12:00, 15:00–19:00
+50,56	Reithalle			3915	4846		www.reithalle-ulm.de
+79	Theaterwerkstatt			3924	4849
+79	Theater Ulüm			3923	4850		http://www.theater-uluem.de
+66	Donauschwäbisches Zentralmuseum	Schillerstraße 1	Ulm	3924	4852	0731 962540	www.dzm-museum.de	Di–Fr 11:00–17:00; Sa–So 10:00–18:00
+80	Obscura	Schillerstraße 1		3919	4854		www.cineplex.de/ulm/obscura-ulm
+33	Vitapuls Ulm	Wiblinger Straße 55	Neu-Ulm	3854	4854	0731 9807078	www.vitapuls-ulm.de	Mo, Mi, Fr 7:00–22:30; Di, Do 9:00–22:30; Sa, So 10:00–19:00; Feiertag 10:00–18:00
+78	Roxy			3917	4856		www.roxy.ulm.de
+40	Donaubad	Wiblinger Straße 55	Neu-Ulm	3858	4856	0731 98599 0	www.donaubad.de
+45				3878	4863
+40	Donaubad Freibad			3870	4863
+36				3880	4864
+33	OrangeGym	Wiblinger Straße 37	Neu-Ulm	3877	4867	0731 921487912	www.orangegym.one	Immer offen
+38,57	Ulmer Ruder Club »Donau« e.V.			3903	4881	0731 87852	www.ulmer-ruderclub.de
+38,57	Ulmer Paddler e.V.	Bootshausstraße 5	Neu-Ulm	3912	4883	0731 83404	www.ulmer-paddler.de
+52				3945	4892
+67	Bastion Lauseck / Wilhelmshöhe			3946	4896
+38,57	Ulmer Kanufahrer e.V.			3930	4900		www.ukf-ulm.de
+45				3879	4910
+87	Naturfreundehaus Vereinsheim Neu-Ulm	Parkstraße 3	Neu-Ulm	3892	4920
+19,14	GPS – Zentrum für onkologische, endokrine und minimalinvasive Chirurgie			3925	4925
+30	Tanja Spießhofer, Heilpraktikerin			3925	4925
+23	Medizinisches Versorgungszentrum Neu-Ulm, Abteilung Psychosomatik, Dr. Gans			3926	4927		http://www.mvz-neu-ulm.de
+0	Hausärzte in der Donauklinik (Neu-Ulm)	Krankenhausstraße 11	Neu-Ulm	3939	4928		praxis-yildiz.de/standorte-oeffnungszeiten/hausaerzte-in-der-donauklinik-neu-ulm/	Mo, Di, Do 8:15–12:00, 14:30–18:00; Mi, Fr 8:15–12:00
+3	Medizinisches Versorgungszentrum Neu-Ulm			3938	4928	0731 75071	http://www.mvz-neu-ulm.de
+22	Donauklinik	Krankenhausstraße 11	Neu-Ulm	3941	4938	0731 8040	www.donauklinik-neu-ulm.de
+67	Donau KKH			3948	4939
+33	Mrs. Sporty	Schützenstraße 46	Neu-Ulm	3927	4963	0731 97757550	www.mrssporty.de	Mo 9:00–13:00, 15:00–19:00; Di–Fr 9:00–13:00, 16:00–19:00; Do 9:00–13:00, 16:00–20:00; Sa 10:00–13:00
+0	Dr. med. Johannes Höß	Marienstraße 1	Neu-Ulm	3947	4965	0731 77464
+24	Physio GmbH Kursstudio	Krankenhausstraße 1		3944	4967		www.physio-gmbh.de
+52				3888	4971
+79	Theater Neu-Ulm	Hermann-Köhl-Straße 1-5	Neu-Ulm	3943	4976	0731 553412	theater-neu-ulm.de
+23	Arthros Klinik	Gartenstraße 36	Neu-Ulm	3910	4978
+23	Gemeinschaftspraxis Dr. Hammann, Dr. Klatt, Dr. Dikopoulos	Gartenstraße 36	Neu-Ulm	3910	4978		gastro-neu-ulm.de
+1	Dein Dental	Schützenstraße 1	Neu-Ulm	3941	4979			Mo–Fr 7:00–21:00; Sa, So, Feiertag zu
+7	HNO Praxis Dr. med. Daniela Pfaue	Marienstraße 2	Neu-Ulm	3950	4979	0731 77185	http://www.hno-nu.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–13:00; Mi 8:00–12:00, 13:00–15:30; Do 8:00–12:00, 13:00–15:30; Fr 8:00–12:00, 13:00–15:00
+1	Zahnzentrum Grashoff			3949	4980	0731 77460	www.zahn-zentrum-grashoff.de	Mo–Do 7:30–20:00; Fr 7:30–17:00; Sa Nur mit Termin; So, Feiertag zu
+23	Dr. Max Weindler			3911	4980
+24	Rehapro			3910	4980		rehapro-online.de
+31	Thaimassage Ulm	Petrusplatz 1	Neu-Ulm	3943	4981	0731 35887	www.thai-massage-ulm.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00; So, Feiertag zu
+16,28	Psychiatrische Praxis Neu-Ulm	Gartenstraße 36	Neu-Ulm	3911	4982
+1		Friedenstraße 17	Neu-Ulm	3931	4987
+33	Fit+	Gartenstraße 30-32	Neu-Ulm	3915	4988		neu-ulm.fitplus-club.de	6:00–23:00
+66	Edwin-Scharff-Museum	Petrusplatz 4	Neu-Ulm	3936	4991	0731 9726180	www.edwinscharffmuseum.de	Di–Mi 13:00–17:00; Do–Fr 13:00–18:00; Sa–So, Feiertag 10:00–18:00
+17	Dr. med. Peter Flohr	Petrusplatz 7	Neu-Ulm	3943	4991		dr-peter-flohr.de	Mo, Di, Do 8:00–13:00, 13:30–16:00; Mi 8:00–13:00; Fr 8:00–12:00 OP-/Hausbesuchstag; Sa, So, Feiertag zu
+24	Physio GmbH Krankengymnastik			3949	4991		www.physio-gmbh.de
+48	BodyNumber1	Augsburger Straße 1	Neu-Ulm	3944	4992	0731 8022270	www.bodynumber1.de	Mo–Do 10:00–20:00; Fr 12:00–20:00; Sa 9:00–17:00; sowie nach Vereinbarung
+4	Ildiko Leuthe-Vogel und Dr. med. Christine Bartmuß	Augsburger Straße 6	Neu-Ulm	3949	4992
+44				3892	4995
+73	Musikschule Neu-Ulm	Gartenstraße 13	Neu-Ulm	3927	4997	0731 7050 2402	nu.neu-ulm.de/buerger-service/bildung/musikschule/
+33	P15 Fitness Club	Petrusplatz 15	Neu-Ulm	3939	4997	0731 76006	www.p15.de	Mo–Do 6:00–23:00; Fr 6:00–22:00; 1. Apr–30. Sep Sa–So 9:00–17:00; 1. Okt–31. März Sa–So 9:00–19:00; Feiertag 9:00–13:00
+46				4033	46
+67	Bischoffelsen			3962	2728
+48	Cardstudio Blaubeuren			4022	2896
+29	Gemeinschaftspraxis für Podologie	Bahnhofstraße 8	Blaubeuren	4040	2913
+67	Bismarck			4049	2940
+67	Schillerstein			3988	2943
+39	Sportplatz Gerhausen			4023	2966
+45				3986	3055
+87	Pfadfinder DPSG Stamm Ulm-Söflingen	Harthauser Straße 119	Ulm	3974	4403
+46				3980	4411
+56	Pony Reitschule Ulm	Harthauser Straße 120	Ulm	3993	4418	015787477810	www.ponyreitschule-ulm.de
+39	TSG Söflingen			3974	4439
+49	Kletterhalle			3974	4442
+33	1864-G.U.T DIE geräteunterstützte Trainingsfläche			3974	4450		www.tsg-soeflingen.de/tsg-sportwelt/sportkurse/1864-gut/	Mo, Mi, Fr 7:00–22:00; Di, Do 8:00–22:00; Sa 14:00–18:00; Apr–Sep Feiertag, So 9:00–13:00; Okt–März Feiertag, So 9:00–17:00
+39	Erwin-Lander-Halle			3972	4454
+50	Skatepark Ulm			4038	4475
+86	Alevitischer Kulturverein			4010	4485
+36				3977	4510
+39	Meinloh-Halle			3976	4521
+33	Clever fit	In der Wanne 47	Ulm	4038	4523
+39	Fit Group			4003	4537
+66	Museum in der Klostermühle			3972	4539		http://www.museum-soeflingen.de	Feiertag, So 14:00–17:00
+73	Musikschule der Stadt Ulm			3972	4540
+4	Steinmacher	Gemeindeplatz 2	Ulm	3959	4544	0731 936600		Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+0	Hausärzte am Klosterhof			3958	4544
+17	UrologieTeam Ulm			3957	4544	0731 88031320		Mo–Do 8:00–12:00, 14:00–16:30; Fr 8:00–12:00
+30	Dr. Birgit Kopp-Schroth	Kapellengasse 10	Ulm	3950	4550	0731 93627632	www.birgit-kopp-schroth.de
+30	Dr. Regine Schuster			3960	4550		www.birgit-kopp-schroth.de
+24,25	Stephan Liss			3960	4554	0731 386450
+1	Dr. Eichhorn	Schlossergasse 6		3950	4567	0731 385690		Mo, Do 8:00–19:00; Di, Mi 7:00–20:00; Fr 8:00–13:00
+14	Endokrinologie Zentrum Ulm	Weinbergweg 41	Ulm	4049	4569		www.endokrinologie-ulm.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–17:00
+69	Trampopolis	Magirus-Deutz-Straße 10	Ulm	3993	4576
+75	Tanzstudio Hip-Twist	Magirus-Deutz-Straße 10	Ulm	3990	4583	0731 9642777	www.tanzschule-ulm.de	Mo–So 16:00–23:00
+33	BFF Training	Pfarrer-Weiß-Weg 18		3959	4589	0176 20331029	bff-training.premiumplaner.de
+79	KCC Restaurant-Theater			3959	4592	0731 3870767	www.kcctheater.de
+38,35	TATORT-Zentrum ULM			3959	4594	0731 6021709	www.tatort-zentrum.de
+8,11	ZAR Ulm Zentrum für ambulante Rehabilitation	Pfarrer-Weiß-Weg 10	Ulm	3954	4594		www.zar.de/ulm/
+33	Athletic Gym	Einsteinstraße 55	Ulm	3969	4597
+23	Dr. Wieja	Magirus-Deutz-Straße		3986	4599
+39	Eisenbahn-Sport-Club Ulm e.V.			3981	4618		www.esc-ulm.de/index.cfm
+38,35	Traditionelles Taekwon Do Ulm/Neu-Ulm e.V.			3963	4622
+49	einstein Boulderhalle	Blaubeurer Straße 100	Ulm	4007	4627	0731 60278082	ulm.einstein-boulder.com	10:00–23:00
+35	Hipp Kampfkunst			3999	4631		www.hipp-kampfkunst.de
+35	Muay-Thai Akademie Ulm	Magirusstraße 35/1	Ulm	3951	4644	0171 190 59 89	www.muay-thai-ulm.de
+1	Zahnarzt Dr. Petra Aicham	Magirusstraße 31	Ulm	3956	4645	0731 935850	www.dr-aicham.de	Mo 8:00–18:00; Di 8:00–19:00; Mi 8:00–12:00; Do 8:00–19:00, Fr 8:00–12:00
+86	Jugendhaus Insel	Beim B'scheid 1		3990	4699		www.ulm.de/leben-in-ulm/kinder,-jugend,-familie/jugendarbeit/jugendh%C3%A4user/inseltreff-weststadt	Di, Fr 16:00–20:00; Mi 15:30–20:00
+45				3990	4705
+61	Kässbohrerstraße 9			3958	4707
+33	FitX	Blaubeurer Straße 14-26	Ulm	4029	4719			Immer offen
+45				3955	4756
+45				3987	4778
+44				3985	4780
+58	Sporttauchergruppe Ulm/Neu-Ulm e. V.			3971	4782		www.sporttauchergruppe.de
+39	Blauringhalle			3966	4783
+16	Psychiatrische Institutsambulanz			4006	4800
+39	Wing-Tsun-Schule Sifu (Selbstverteidgung)			4002	4807
+78	Gleis44	Schillerstraße 44	Ulm	3998	4809	0731 60284810	gleis44.de
+75	WE dance			3954	4836	0731 94020123	wendt-tanzen-ulm.de
+23	Praxis Shtokfish / Yildiz	Bahnhofplatz 6		3995	4846	073153106	praxis-yildiz.de	Mo–Di, Do 7:00–18:00; Mi 7:00–16:00; Fr 7:00–14:00
+1	Thomas R. Röll			4001	4851	0731 66190	ganzheitliche-zahnmedizin-ulm.de	Mo 13:00–18:00, Di 8:00–13:00, Do 13:00–18:00, Fr 9:00–13:00
+1	Ganzenmüller	Olgastraße 62		4001	4851	0731 66190	http://www.ulm-zahn.de	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:30; Sa–So zu
+80	Xinedome Ulm	Am Lederhof 1		3973	4854	0731 140200	www.xinedome.de	Feiertag, Mo–So 12:00–23:00
+33	TopFit	Keltergasse 11		3999	4856	0731 93127570	www.topfit.fitness/ulm/	Immer offen
+28,16	Psychotherapeutische Hochschulambulanz	Bahnhofstraße 8	Ulm	3988	4861	0731 5031601	www.uni-ulm.de/in/phsa/
+79	Theater Ulm	Herbert-von-Karajan-Platz 1	Ulm	4015	4864	0731 1614444	www.theater-ulm.de
+31	Sukho Thaimassage	Neutorstraße 22	Ulm	4027	4867	0731 9642797	www.sukho.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00; So, Feiertag zu
+1	Ulmadent	Glöcklerstraße 4	Ulm	3978	4867	0731 63410	ulmadent.de	Mo–Do 7:45–13:00, 14:00–17:30; Fr 7:45–12:00
+28	Gemeinschaftspraxis Dr. Eff, Dr. Rehbaum	Wengengasse 21-23	Ulm	3995	4869		www.praxis-rehbaum.de
+0	Dr. med. Uwe Franke & Anna Eirich Gemeinschaftspraxis für Allgemeinmedizin	Gresenhofgasse 1	Ulm	3968	4869	0731 63551	www.arztulm.de
+1,2	Dr. Tarabain KFO-Praxis	Bahnhofstraße 1	Ulm	3981	4870	0731 66820	kfo-ulm-donau.de	Mo 9:00–12:00, 13:00–18:00; Di, Do 8:00–12:00, 13:00–18:00; Mi 9:00–12:00; Fr 8:00–12:00, 13:00–17:00
+24	Gelenkpunkt			3995	4870		gelenkpunkt-ulm.de
+0	Dr. Akyürek Allgemeinmedizin			3997	4871		doktorbora.de	Mo–Do 7:00–19:00; Fr 7:00–14:00
+7	HNO Zentrum Ulm	Keltergasse 1	Ulm	4004	4872	0731 61213	www.hno-zentrum-ulm.de	Mo–Di 8:00–13:00, 14:00–18:00; Fr 8:00–16:00; Sa 9:00–13:00; Feiertag zu
+13,18,3	Endoskopiepraxis Ulm	Keltergasse 1	Ulm	4005	4873	0731 6 88 20	praxis-dr-von-dewitz.com	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+14,3	Endokrinologikum Ulm	Keltergasse 1	Ulm	4005	4873		www.endokrinologikum-ulm.de	Mo, Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–14:00, 15:00–18:00; Fr 8:00–13:00
+23	Betz Medical Diagnostik-Klinik			3970	4874		www.checkupklinik.de
+24	Hans-Jürgen Wölfinger Praxis für Physiotherapie	Bessererstraße 15		4031	4874	0731 610234
+6	Augenzentrum Ulm Dres. Schütte & Nietgen	Glöcklerstraße 1	Ulm	3980	4876	0731 1405960	www.augenzentrum-ulm.de	Mo–Fr 8:00–17:00
+6	Augenzentrum Eckert	Hirschstraße 23	Ulm	3982	4876	0731 622 82	augenzentrum-eckert.de/standorte/ulm/	Mo 7:30–18:30; Di 7:30–17:00; Mi 7:30–18:30; Do 8:00–12:00; Fr 7:30–17:00
+29	Praxis für Podologie und Fußpflege			4042	4877
+5	Hautarztpraxis Hirschstraße			3982	4878	0731 69033	www.hautaerzte-ulm.de	Mo, Mi 8:00–16:00; Di, Do 8:00–17:00; Fr 8:00–13:30
+1	Zahnärzte im Wengentor			4008	4878		zahnaerzte-ulm.de
+80	Atlantik-Kino	Ulmergasse 7	Ulm	3988	4880			Mo–Do 10:00–22:00; Fr, Sa 10:00–24:00; So 13:00–22:00
+3	Frauenärztin Monika Krahner-Pilat			3998	4880			Mo, Di 9:00–11:00, 15:00–17:00; Mi 9:00–12:00; Do 14:00–19:00; Fr 9:00–13:00
+31	Swasdee Ka			3990	4882			Mo–Fr 9:00–20:00; Sa 9:00–18:00
+33	Muhi's Gym			4004	4882		wwp.immobilien
+12	Lungenzentrum Ulm	Olgastraße 83		4015	4884	0731 967940	www.lungenzentrum-ulm.de
+23	Ärztehaus			4015	4884
+33	Core Reform by K Studio			4003	4884
+70	Escape Rooms Ulm			3985	4885	0731 85073770	www.teamescape.com/ulm
+86	Kulturgut am Karle	Ensingerstraße 19		4032	4887
+5	Dr. Junghans Enddarmpraxis	Sterngasse 1		3999	4888	0731 601001	www.enddarmpraxis-ulm.de	Mo–Mi 8:00–12:00, 14:00–17:00; Do 8:00–12:00
+4	u-kidz Zentrum für Kinder- und Jugendmedizin Dr. Gaissmaier, Dr. Voßbeck & Dr. Uray	Olgastraße 87	Ulm	4016	4889
+1	Ulmer 16 Zahnarztpraxis	Ulmergasse 16		3997	4890	0731 9609070	www.ulmer16.de	Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa–So zu
+1	Dr. Kauch			3959	4892
+34,33	Arts of Yoga			4023	4892	0731 7187589	www.artsofyoga.de
+1	Dr. Beate Lerach	Fischergasse 3		3960	4892	0731 62060	drlerach.de	Mo–Di, Do 8:00–17:00; Mi 9:00–13:00; Fr 8:00–12:00; Sa–So zu
+1	Dr. Astrid Langer	Fischergasse 3		3960	4892	073162752	www.langer-ulm.de	Mo–Fr 8:00–12:00, Mo, Di, Do 13:30–17:30
+31	Siam Massage	Weinhofberg 10	Ulm	3965	4892	0731 1407054	http://thaimassage-siam.de	Di–Fr 10:00–21:00; Sa 10:00–18:00; So, Mo, Feiertag zu
+31	Thai-Massagepraxis Lanong	Salzstadelgasse 5	Ulm	4004	4895	0151 20255743	www.massagepraxis-thawinrak.de	Mo–Fr 9:00–19:00; nach Vereinbarung
+34,33	Pure By K Studio			4001	4896
+23	Dr. med. Gabriele Dieudonné			3953	4896			Mo–Do 9:00–17:00
+0	Dr. med. Ulrike Breyer	Lautenberg 1	Ulm	3978	4896	0731 6023748		Mo, Mi 9:00–12:00, 15:00–17:30; Di 9:00–12:00; Do nach Vereinbarung possible; Fr 9:00–12:00, 14:30–16:00
+1	Zahnärztliche Tagesklinik Dr. Eichenseer			3980	4899		www.z-tagesklinik.de	Mo–Fr 7:00–21:00; Sa 8:00–18:00
+6	accuratis Augenlaserzentrum Ulm	Hirschstraße 1		3980	4899	0731 28065680	accuratis-ulm.de/kontakt/
+30	Naturheilpraxis DEINE ZEIT ULM			3956	4899	0731 7110722	www.deine-zeit-ulm.de	Nach Vereinbarung
+1	Zahnheilkundepraxis Mellinghoff			3993	4900		dr-mellinghoff.de
+15	Nervenfachärztliche Gemeinschaftspraxis			3990	4900		www.neurologie-ulm.de
+28	Praxis Dr. Bernheim	Pfauengasse 24	Ulm	3998	4900	073139897750	praxis-dr-bernheim.de
+66	Museum Brot und Kunst			4010	4901		www.museumbrotundkunst.de	Mo 10:00–15:00; Mi 10:00–19:00; Do–So 10:00–17:00
+28	Psychotherapeutische Ambulanz der AVM gGmbH	Neue Straße 60	Ulm	3970	4902	07 31 93 80 69 0 0
+32	A. Panse-Görg			3985	4903
+81	Verschwörhaus	Weinhof 9		3965	4903		www.verschwoerhaus.de	Fr 18:00–22:00; Sa–Do zu
+3	Frauenarztpraxis Dr. Görg	Münsterplatz 3		3985	4904	0731 66110	www.frauenarztpraxis-ulm.de	Mo 8:30–12:00, 13:00–16:00; Di 9:00–13:00, 14:00–18:00; Mi 8:00–12:00; Do 9:00–12:00, 14:00–18:00; Fr 8:30–13:00
+0,14,10	Medicover Ulm MVZ	Münsterplatz 6		3989	4904	0731 14063 0	www.medicover.de/de/facilities/medicover-ulm-mvz/about	Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 15:00–18:00
+66	Haus der Stadtgeschichte			3962	4905			Di–So 11:00–17:00; Feiertag zu
+45				4031	4905
+1	Ciko Zahnarztpraxis	Syrlinstraße 5	Ulm	4024	4908	0731 66693	zahnarzt-ciko.de	Mo, Do 8:00–12:00, 14:00–19:00; Di 11:00–15:00, 16:30–20:30; Mi 8:00–15:00; Fr 8:00–14:00; Sa, So nach Vereinbarung
+17	PD Dr. Dr. Martini / Lutz			3993	4912	0731 63688	www.urologie-praxis-ulm.de
+30	Naturheilpraxis Ulm	Herrenkellergasse 1	Ulm	4002	4912	0731 2079760	www.nhp-ulm.de
+86	Büchsenstadel			4005	4912	0731 1517428	www.ulm.de/leben_in_ulm/kinder_jugend_familie/jugendhaus_buechsenstadel.3532.3076,3665,3885,3683,3532.htm
+81	Hackerspace Ulm	Platzgasse 18	Ulm	4005	4913		frrm.de	Mo, Do ab 20:00
+7	Dres. med. Roland & Katharina Bader	Olgastraße 103	Ulm	4020	4913		hno-bader-ulm.de
+17	Dr. Lutz			3994	4913		www.urologie-praxis-ulm.de
+66	Die Einsteins	Weinhof 19	Ulm	3959	4914	0731 1614273	einsteins.museum	Di, Mi, Fr 11:00–17:00; Do 11:00–19:00; Sa, So, Feiertag 11:00–18:00
+34,33	For The Love Of	Kohlgasse 1		3996	4914		www.fortheloveof.space	Nach Vereinbarung/Kursbelegung
+79	erstes Ulmer Kasperle Theater	Büchsengasse 3	Ulm	4008	4917	0731 6022264	kasperletheaterulm.de
+1	Dr. Victor Eberle	Münsterplatz 33	Ulm	3978	4919	0731 63732	www.dr-victor-eberle.de	Nach Vereinbarung
+78	Medien Schmiede	Rabengasse 7	Ulm	3995	4923		medienschmiede-ulm.de
+1	Opus DC dental clinic	Neue Straße 72-74		3971	4923	0731 140160	www.opus-dc.de/neue-strasse-zentrale	Mo–Fr 7:30–21:00; Sa 9:00–17:00; So zu
+79	Freilichtforum der Glaspyramide			3967	4924
+67	Stadtmauer			3955	4924
+8	Dr. Axel Hagenmaier	Neue Straße 73	Ulm	3976	4925	0731 64993
+87	Frauentreff Ulm e.V.			4009	4926
+66	DZOK			4007	4926		dzok-ulm.de
+44				4038	4926
+72	Zentralbibliothek Ulm	Vestgasse 1		3967	4926	0731 1614140	stadtbibliothek.ulm.de	Di–Fr 10:00–19:00; Sa 10:00–19:00
+45				4038	4927
+81	Makerspace Stadtbibliothek Ulm			3966	4928	0731 1614222	stadtbibliothek.ulm.de/vor-ort/makerspace	Di–Sa 10:00–19:00
+0	citypraxis	Münsterplatz 20	Ulm	3993	4929	0731 6028870	www.citypraxis.de	Mo–Fr 7:00–21:00; Sa 9:00–11:00
+24	Physiopraxis am Rathaus	Kronengasse 14		3964	4930	0731 610505	www.physio-stroebele.de	Mo–Fr 7:30–19:30; Sa nach Vereinbarung; So zu
+19	Caelistic	Kronengasse 14		3965	4930	01511 5412327	www.caelistic.de/caelistic-ulm/	Nach Vereinbarung
+45				4029	4931
+86	Jugend am Münster			3992	4933		www.kirchenbezirk-ulm.de/einrichtungen/jugendliche/
+23	Dr. Nadia Rinaldi			4002	4934
+73	Musikschule der Stadt Ulm			3962	4936
+15,16	Praxis Dr. Rausch	Schaffnerstraße 13		4035	4937	0731 69616	www.dr-rausch-ulm.de	Mo–Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa–So, Feiertag zu
+66	Kunsthalle Weishaupt	Hans-und-Sophie-Scholl-Platz 1	Ulm	3975	4940	0731 1614360	http://www.kunsthalle-weishaupt.de	Mo zu; Di–So 11:00–17:00; Do 11:00–20:00
+66	m25 - Birdly	Münsterplatz 25		3984	4941	0731 60270003	www.ulm.de/tourismus/m25/birdly-m25	Fr, So 14:00–18:00; Sa 10:00–18:00
+30	Naturheilpraxis DIE GANZHEITLICHE	Neue Straße 91	Ulm	3978	4942	073126506931	www.die-ganzheitliche.de	Mo zu; Di, Mi, Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00
+28	Praxis für Psychotherapie	Neue Straße 91	Ulm	3978	4942	017613861085	ulm-verhaltenstherapie.de
+0	Praxis Thomas Geisse Facharzt für Allgemeinmedizin	Neue Straße 91	Ulm	3978	4942	073166240		Nach Vereinbarung
+15,17	Neurologie Neue Mitte Ulm	Neue Straße 91	Ulm	3978	4942	073164337		Mo, Di, Do 8:00–17:00; Mi 8:00–13:00; Fr 8:00–15:00
+30,28	Annerose Wildermuth	Neue Straße 91	Ulm	3978	4942	015561495977	www.annerose-wildermuth.de
+28,16	Dr. med. Britta Walther	Neue Straße 91	Ulm	3978	4942	07316023518	praxis-walther-ulm.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00
+86	Bürgerhaus Mitte	Schaffnerstraße 17		4036	4942	0731 1615164
+45				4050	4942
+77	Ulmer Volkshochschule			4001	4945	0731153011	www.vh-ulm.de
+1	Zahnärzte Rosengasse	Rosengasse 5		4011	4947	0731 6026612	www.zahnaerzte-rosengasse.de	Mo 8:00–12:30, 14:00–18:00; Di, Do 8:00–12:30, 14:00–19:00; Mi 8:00–12:30; Fr 8:00–13:00; Sa–So, Feiertag zu
+66	Museum Ulm	Marktplatz 9	Ulm	3971	4947		museumulm.de
+44				4039	4949
+1	Dr. med. dent. Silke Spiller	Schelergasse 6		3967	4951	0731 63302	www.dr-spiller-zahnaerztin.de	Mo 8:00–15:00; Di 8:00–18:00; Mi 12:00–19:00; Do 8:00–17:00; Fr 8:00–13:00; Sa–So zu
+75	Tanzschule Ten-Dance	Neue Straße 103	Ulm	3978	4952	0731 60066	www.tanzen-ulm.de
+33	Bestform	Judenhof 8		3985	4952	0731 8021321	www.bestform-ulm.de	Mo–Do 7:30–20:00; Fr 7:00–18:00; Sa 8:30–11:00; So 9:00–10:00
+1	Dr. Wolfram Widmaier			3972	4952
+1	Dr. Bütow			4011	4953		www.dr-buetow.de
+24	Donau-Physiotherapie	Donaustraße 4	Ulm	3972	4953	0731 64990	http://www.donauphysiotherapie.de	Nach Vereinbarung
+80	Mephisto	Rosengasse 15		4011	4953		www.cineplex.de/ulm/obscura-ulm	Die Kinokasse ist circa 45 Minuten vor Vorstellungsbeginn geöffnet.
+66	Naturmuseum Ulm	Kornhausgasse 3		3999	4957	0731 1614742	www.naturmuseum-ulm.de	Mo zu; Di 14:00–20:00; Mi–Fr 10:00–16:00; Sa–So 11:00–17:00
+1	Zahnarztpraxis im Gindele	Neue Straße 100		3974	4958	0731 28888	www.zahnarzt-im-gindele.de	Mo–Di, Do 8:00–13:00, 14:00–17:30; Mi 8:00–14:00; Fr 8:00–12:30
+31	Thong Sook			4034	4959			Mo–Sa 10:00–19:00
+24	Schnabl-Kuhnle Petra Physiotherapie	Heimstraße 17	Ulm	4019	4959	073169898	http://physioteam-ulm.de	Mo 11:30–14:30; Di, Do 11:30–13:30; Mi 11:30–13:00
+32	Geburtshaus Vulvarium Ulm	Heimstraße 19	Ulm	4019	4962	073179038070	www.vulvarium-ulm.de	Mo–Fr 8:30–12:00
+28	Praxis für Psychotherapie und Psychoanalyse	Heimstraße 19	Ulm	4019	4962	073160266519
+78	Künstlerhaus Ulm	Grüner Hof 5	Ulm	3971	4963	0731 6020138	www.kuenstlerhaus-ulm.de	Do–Fr 14:00–18:00; Sa–So 11:00–16:00
+45				4049	4963
+6	Augenzentrum Eckert	Insel 2	Neu-Ulm	3956	4966	0731 26207010	augenzentrum-eckert.de/standorte/neu-ulm/	Mo–Fr 8:00–18:00
+8	Dr. med. Christoph Buck			4008	4966	0731 69640		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+24	PhysioWerk			3991	4967			Mo, Di 8:00–19:30, Mi 8:00–13:00, Mi 14:00–19:30, Do 7:30–19:30, Fr 7:30–15:00
+86	Haus der Begegnung	Grüner Hof 7	Ulm	3974	4972	0731 920000	www.hdbulm.de	Mo–Fr 8:00–18:00
+16	Klinik Dr. Schwarz, Fachklinik für Psychiatrie	Steingasse 11	Ulm	3992	4974	0731 922660	http://www.klinik-schwarz.de
+15	TPS-Zentrum	Bockgasse 4	Ulm	3995	4974			Nach Vereinbarung
+24	Alexander Smolka Praxis für Physiotherapie	Steingasse 14		3989	4978	0731 1538995	as-physiopraxis.de	Nach Vereinbarung
+31	Lotus Thaimassage	Radgasse 29	Ulm	4000	4986	0731 49248963	http://www.thai-massagepraxis.de	Mo–Sa 10:00–21:30; So, Feiertag zu
+23	GSH Ulm Institut für Präventionsmedizin	Olgastraße 139		4028	4986	0731 9228490	gsh-ulm.de	Di 7:30–19:00
+10	Dr. Frank Wagner	Olgastraße 139		4028	4986	0731 88000381	dr-frank-wagner.de	Mo, Mi, Fr 8:00–13:00; Di, Do 8:00–13:00, 15:00–18:30
+24	Donauvital	Olgastraße 139		4029	4986	0731 14390064	www.donau-vital.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+0	Stephanie Rapp	Olgastraße 139		4028	4986	0731 7170777	www.rapp-allgemeinmedizin-ulm.de	Mo–Di 8:00–12:30, 15:00–18:00; Mi, Fr 8:00–12:30; Do 8:00–12:30, 15:00–20:00
+17	Uropraxis Ulm	Olgastraße 139		4028	4986	0731 922840	www.uropraxis-ulm.de	Mo–Mi 8:00–13:00, 14:00–18:00; Do 8:00–13:00, 14:00–15:00; Fr 8:00–13:00
+5	Hautarztpraxis Olgastraße	Olgastraße 139		4029	4987	0731 92157418	www.hautarztpraxis-olgastrasse.de	Mo–Do 9:00–13:00, 14:30–17:00; Fr 9:00–12:00
+86	Mobile Jugendarbeit Mitte/Ost	Bockgasse 16	Ulm	3995	4987		www.ulm.de/leben-in-ulm/kinder,-jugend,-familie/jugendarbeit/mobile-jugendarbeit
+20	Radiologie Parkstrasse Ulm	Parkstraße 10		4035	4988	0731 920440	www.radiologiepraxis-ulm.de	Mo–Fr 6:00–22:00; Sa 7:00–15:00
+31	Thaimassage	Bockgasse 31	Ulm	3996	4992	017631027461	thaimassage-ulm-bockgasse31.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+34,33	Herzenskreis	Olgastraße 143		4028	4992	01573 8833839	www.herzenskreisyoga.de
+26	Praxis für Ergotherapie	Heimstraße 41	Ulm	4020	4993	07316022181		Nach Vereinbarung
+5	Hautarztpraxis Neu-Ulm / Ulm	Augsburger Straße 6	Neu-Ulm	3950	4993	0731 75556	www.hautaerzte-neu-ulm.de/kontakt/	Mo–Fr 8:00–12:00, Mo 14:00–18:00, Di 14:00–16:00, Do 14:00–17:00
+16	Junge Helden			3954	4994	0731 9723773	www.praxis-jungehelden.de	Nach Vereinbarung
+23	Diagnostik und Therapie von Blutgerinnungsstörungen	Friedenstraße 1	Ulm	4032	4994	07317051370	blutgerinnung-ulm.de	Mo–Do 7:30–16:30; nach Vereinbarung; Fr 7:30–15:00; nach Vereinbarung
+24	Steffi Colditz	Am Zundeltor 3	Ulm	4024	4995	07319214320		Mo–Do 8:00–19:00; Fr 8:00–13:00
+44				3982	4996
+30	Naturheilpraxis Katja Maier	Hahnengasse 32	Ulm	4003	4996	07319274642	maier-ulm.eu	Nach Vereinbarung
+30	Reiki Ulm	Hahnengasse 32	Ulm	4003	4996	01741557286	www.reikiulm.com
+31	Massagepraxis Gertrud Kern	Griesbadgasse 28	Ulm	4011	4998	073122394	massage-kern.de	Nach Vereinbarung
+29	Podologie Dorothee Ebner	Griesbadgasse 28	Ulm	4011	4998	01604452319	podologie-ebner.de	Nach telefonischer Vereinbarung
+66	Wassermuseum	Griesbadgasse 30	Ulm	4015	4999			Nach Vereinbarung
+39	Alenberghalle	Beutenlaystraße 3	Münsingen	4082	7
+39	Beutenlayhalle	Beutenlaystraße 11	Münsingen	4066	15
+69	CocoBambino	Auinger Weg 39	Münsingen	4122	39		cocobambino.de
+40	Hallenbad Münsingen	Lehenstraße 30	Münsingen	4113	40
+33	AlbGym	Auinger Weg 39	Münsingen	4125	43		alb-gym.de
+33	TopFit	Gewerbestraße 16-18		4123	55		www.topfit.fitness/muensingen/	Immer offen
+45				4146	65
+39	Sportgelände SV Auingen			4144	156
+46				4147	158
+66	Biosphärenzentrum Schwäbische Alb			4136	355
+67	Sternenbergturm			4138	561		www.muensingen.com/attraktion/turm-sternenberg-e166f9709f	15. März–15. Nov: So, Feiertag
+67	Beobachtungsturm SB 7			4140	811
+67	Turm Alpenblick			4130	868
+33	Open-Air-Fitness-Studio Magolsheim			4123	936
+39	Ultraleichtfluggelände Magolsheim			4050	1224
+67	Impferenstein			4066	2308
+38,41,42	Vereinsheim TSV Seißen	Reservoirstraße 66		4074	2421		www.tsv-seissen.de
+86	Jugendhaus Blaubeuren	Marktstraße 49	Blaubeuren	4143	2786		juha-blb.de	Fr 21:00–24:00
+72	Stadtbücherei Blaubeuren			4121	2839	07344 921031	http://www.blaubeuren.de/de/Stadtleben/B%C3%BCcherei
+86	Kleines Großes Haus	Webergasse 11	Blaubeuren	4118	2839		www.kleines-grosses-haus.de
+66	Urgeschichtliches Museum	Kirchplatz 10	Blaubeuren	4117	2850		www.urmu.de	Apr–Nov: Di–So 10:00–17:00; Dez–März: Di, Sa 14:00–17:00; Dez–März: So 10:00–17:00
+31	Siri Lanna Thai Massage			4123	2858	01523 6375065
+79	Theater in der Talmühle	Karlstraße 44	Blaubeuren	4094	2862	07344 919326	marionettentheater-blaubeuren.de
+1	Dr. Hardy Höffner	Karlstraße 80	Blaubeuren	4061	2890	07344 919 406	www.dr-hoeffner-blaubeuren.de	Mo, Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:30–18:00; Fr 7:30–15:00; Sa, So, Feiertag zu
+22	Alb-Donau Klinikum	Ulmer Straße 26	Blaubeuren	4085	2895
+23	Gesundheitszentrum Blaubeuren			4087	2899
+7	HNO Hehl & Köhler	Ulmer Straße 26	Blaubeuren	4087	2900	07344 5035	hno-hehl-koehler.de
+6	Augenarzt			4086	2902
+67	Ruckenkreuz			4097	2903
+67	Rusenschloss			4060	3017
+67	Aussicht Blautal/Nägelesfels			4135	3426
+39	Sportplatz Arnegg			4141	3717
+60	Schützenverein "Hubertus" Arnegg e.V. 1959			4083	3723
+38,41	Sportverein Arnegg 1923 e.V.	Oberer Wiesenweg 6	Blaustein	4133	3723
+22	Venenklinik Blaustein			4144	4194
+16,28	Praxis für Psychotherapie			4143	4196	07304 434882
+1,19	Praxisklinik Rogg	Juraweg 3	Blaustein	4141	4198			Mo–Fr 8:00–13:00; Mo–Fr 14:00–17:00
+4	Dr. Christian Buck und Dr. Ines Riegger	Hummelstraße 7	Blaustein	4148	4203	07304 920310
+0	Dr. Silvia Wagner und Achim Behr	Hummelstraße 7	Blaustein	4149	4204	07304 8038890		Mo 8:00–12:00, 15:00–20:00; Di–Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00; Sa–So zu
+1	Dr. Jürgen Haug	Hummelstraße 7	Blaustein	4147	4204	07304 42383
+0	Nadine Muse	Hummelstraße 7	Blaustein	4148	4205	07304 9283280	www.praxis-blaustein.de
+24	4You Vitasyo	Hummelstraße 7	Blaustein	4147	4205	07304 5992		Mo–Do 6:00–20:00; Fr 6:00–17:00
+33	milon	Hummelstraße 9	Blaustein	4144	4208			Mo–Fr 8:00–21:00; Sa, So 9:00–17:00
+31	Baan Ariya	Max-Hilsenbeck-Straße 2/2	Blaustein	4125	4217		thaimassage-baanariya.de
+66	Steinzeitdorf Ehrenstein			4108	4226		www.steinzeitdorf-ehrenstein.de
+19	Dr. Samir Sayour	Am Hofgut 15	Blaustein	4147	4229	07304 9288787
+28,16	Dr. Brigitte Sayour	Am Hofgut 15	Blaustein	4147	4230	07304 9288787	www.seelenheil-ulm.de
+23	Ärztehaus	Höhwiesen 3	Blaustein	4145	4245
+5	HautVenen	Höhwiesen 3	Blaustein	4144	4246
+39	Olympia Family Fit	Am Schinderwasen 2	Blaustein	4120	4274		www.olympia-ulm.de
+33	Olympia Fitness	Am Schinderwasen 2	Blaustein	4120	4275			Immer offen
+24	Privatpraxis für Schmerz- und Physiotherapie	Edith-Stein-Weg 6	Blaustein	4123	4334		physio-aigle.de	Mo, Di, Do 8:00–13:00; Mi 15:00–19:00; Fr 8:00–20:00 Termine auf Anfrage
+24	Physio Therapie Praxis	Erhard-Grözinger-Straße 2	Blaustein	4102	4336
+0	Hausarztpraxis an der Linde	Ingeborg-Bachmann-Straße 55	Blaustein	4115	4350			Mo–Fr 8:00–13:00
+86	Bürgerzentrum Pfaffenhau	Erhard-Grözinger-Straße 55	Blaustein	4103	4372
+73	Musikschule Scholz-Grathwohl	Hölderlinstraße 32	Blaustein	4090	4415		www.grathwohl-online.de
+22	Capio Blausteinklinik	Erhard-Grözinger-Straße 102	Blaustein	4113	4415	0731 95350	www.capio-blausteinklinik.de
+38	VfB Rugby Ulm	In der Wanne 100	Ulm	4074	4443		www.vfb-ulm.de/sportangebot/rugby/	Di, Do 19:30–22:30
+0	Dr.med. Jochen Förstner			4149	4449	0731 553233		Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00; Do 16:00–19:00
+35,33	Chon-Ji	Virchowstraße 3		4142	4451
+1	Zahnarzt Dr. Schuster	Ehrensteiner Feld 16		4119	4451	073154013	www.zahnarzt-dr-schuster.de	Nach Vereinbarung
+24	physiolino			4141	4452
+30,25	Osteopathie in Ulm			4140	4452
+1	Dr. Michael Merz	Virchowstraße 1		4140	4453			Sprechzeiten nach telefonischer Vereinbarung
+24	physioaktiv			4141	4453
+0	Marion Andrea Lutz	Virchowstraße 1		4140	4454			Montag bis Freitag nach Vereinbarung
+86	Bürgerzentrum Eselsberg			4144	4455			Mo–Fr 7:30–22:00
+24	Eselsberg Physiotherapie			4143	4458			Mo–Do 8:00–20:00; Fr 8:00–18:00
+44				4138	4461
+52				4131	4466
+28	Fürstenberg	Margarethe-von-Wrangell-Weg 58a	Ulm	4138	4470
+16,28	Dres. med. Ellen und Hartmut Kammerer	Margarethe-von-Wrangell-Weg 58	Ulm	4138	4471	0731 554970		Mo–Fr 12:00–12:30, 19:30–20:00 offen Telefonische Sprechzeit; Feiertag zu
+45				4071	4481
+44				4125	4517
+1	Dr. Wolfgang Kohl	Kelternweg 122		4129	4520			Sprechstunde nach Vereinbarung
+60	Jägervereinigung Ulm			4088	4520
+44				4072	4545
+45				4076	4545			8:00–20:00
+50				4073	4545			8:00–20:00
+44				4113	4553
+42	VfB Ulm Tennishalle	Weinbergweg 75	Ulm	4064	4562		vfbulm.ebusy.de/court-module/58	Mo–So 6:00–23:00
+45				4065	4570
+46	Mehrzweckhalle Eselsberg	Weinbergweg 40	Ulm	4052	4579		www.ulm.de/leben-in-ulm/freizeit-und-sport/sport/sporthallen-in-ulm/mehrzweckhalle-eselsberg
+38	VfB Ulm Geschäftsstelle	Weinbergweg 42	Ulm	4055	4579	0731 58151	vfb-ulm.de
+39	VfB Ulm			4058	4579
+86	Quartierszentrale			4091	4596			Aktuelle Termine siehe Schaufenster
+45				4121	4601
+72	Stadtteilbibliothek Eselsberg			4089	4606		stadtbibliothek.ulm.de/vor-ort/eselsberg	Di 10:00–12:00, 14:30–18:00; Mi–Fr 14:30–18:00; Feiertag zu
+44				4110	4615
+24	physio art			4127	4624		www.physioart-ulm.de
+27	Bucher Logopädie			4125	4626	0731 14003393	www.bucher-logopaedie.de
+36				4097	4637			Immer offen
+38	Jet Sparrows Ulm	Mähringer Weg 75	Ulm	4104	4640		jet-sparrows.de	Fr
+44				4097	4650
+23	Güler Süslü/Dr. med. Bora Akyürek	Stifterweg 5	Ulm	4085	4672	0731 14616	doktorbora.de	Mo–Do 7:00–19:00; Fr 7:00–14:00; Sa, So, Feiertag zu
+44				4135	4746
+33	cool sports			4080	4750
+86	Evangelisches Freizeitheim Ruhetal	Ruhetal 18	Ulm	4136	4751		www.ruhetal.de
+60,38	Schützengilde Ulm e.V.			4076	4791		www.schuetzengilde-ulm.de
+67	Trommelwiese			4110	4796
+66	Museumsinsel	Prittwitzstraße 100	Ulm	4114	4832			3. So im Monat 11:30–13:00
+67	König-Wilhelm-Turm			4112	4840
+33	Stronghold Gym	Prittwitzstraße 100	Ulm	4119	4841	0731 29879424	strongholdgym.de	Nach Vereinbarung
+67	Aussichtsplattform Michelsberg			4074	4841
+44				4104	4842
+3	Frauenarzt Dr. Keim			4068	4849
+1	Zahnärztin Dr.Mösch	Lichtensteinstraße 14		4082	4872	0731 61166	ulm.dr-moesch.de	Mo–Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00; Sa–So zu
+67	Schillerhöhe			4083	4878
+8	Dr. med. Martin Kaiser			4058	4889	0731 175 88 40	http://ortho-kaiser.de	Mo–Do 7:30–12:30, 13:30–18:00
+33	Kieser Training	Syrlinstraße 35		4055	4889	0731 140 86 10	www.kieser-training.de	Mo–Fr 7:30–21:30; Sa–So 9:00–18:00
+27,26	Praxis für Logopädie und Ergotherapie	Syrlinstraße 38	Ulm	4056	4896	073160444	www.logo-ergo-ulm.de
+5	Dermatologie am Michelsberg			4117	4924	0731 62265	dermatologie-michelsberg.de
+22	HNO-Klinik	Frauensteige 12	Ulm	4092	4925
+4	Kinderklinik			4109	4926
+31	Janthara Thaimassage	Keplerstraße 28		4050	4926	0731 93629845		Mo–Sa 10:00–20:00
+22	Kliniken Michelsberg			4098	4927
+24	M1 Physiotherapie			4076	4930
+3	Kinderwunschzentrum UniFee	Prittwitzstraße 43	Ulm	4107	4933
+6	Augenklinik	Prittwitzstraße 43	Ulm	4097	4933		www.uniklinik-ulm.de/augenheilkunde.html
+22	Frauenklinik	Prittwitzstraße 43	Ulm	4104	4934		www.uniklinik-ulm.de/frauenheilkunde-und-geburtshilfe
+86	Hartmut-Blauw-Elternhaus			4110	4935	0731 966090	www.foerderkreis-ulm.org/einrichtungen/hartmut-blauw-elternhaus
+39	Sporthalle UvE & MSS	Frauenstraße 109	Ulm	4052	4941
+23	Kreißsaal			4099	4943			Feiertag, Mo–So 0:00–24:00
+81	temporärhaus	Gaisenbergstraße 29	Ulm	4065	4943		temporaerhaus.de
+8	Scultetus Support Orthopädietechnik	Frauenstraße 114	Ulm	4056	4947	0731176090	scultetus-ulm.de	Mo, Di, Do 9:00–17:00; Mi, Fr 9:00–15:00
+87	Tierheim Ulm	Örlinger-Tal-Weg 40	Ulm	4132	4957	0731 65906	www.tierheim-ulm.de	Mo–Fr 8:00–13:00, 14:00–17:00; Sa–So 14:00–16:00
+16	Andreas Sauter	Prittwitzstraße 13-17	Ulm	4081	4963	0179 9817519	www.psychotherapie-sauter.de
+24	Physiotherapie Michael Bothe	Karlstraße 90	Ulm	4063	4970	073121141	http://bothe-ulm.de	Nach Vereinbarung
+72	Hochschulbibliothek Ulm			4085	4987			Mo–Do 8:00–17:00; Fr 8:00–14:00
+34,33	AYInstitute Ulm			4111	4988		de.ashtangayoga.info/ayi-institute-ulm/
+32	Geburtshaus Ulm	Schülinstraße 8	Ulm	4052	4990		geburtshaus-ulm.de
+30,25		Schülinstraße 10	Ulm	4053	4991	01735335902	osteopathie-praxis-ulm.de
+31	China Tui Na Massage			4052	4992
+87	Ashram Brindavon	König-Wilhelm-Straße 35	Ulm	4063	4998	07319217000	ashram.de/de/ashram/brindavon
+67	Eckenlauh			4245	105
+66	TrÜPl Museum (OF5)	Biosphärenallee 10		4150	356		albgut.de/project/truppenuebungsplatz_museum/	So 10:00–18:00
+66	Museum Altes Lager (BT34)			4188	390			Auf Anfrage
+80	Tonfilm-Theater Münsingen	Hahnensteig 11	Münsingen	4155	394	0163 4973785	www.kraft2go.de
+66	Magirus Iveco Museum (S3)			4195	404		albgut.de/project/magirus-museum/	3. So im Monat 10:00–16:00
+67	Großer Fels			4192	1988
+56	Blue Sky Ranch			4187	2427
+56	Reit- und Fahrverein Blaubeuren und Umgebung			4247	2752		www.reitverein-blaubeuren.de
+56	Schillingshof			4239	2754
+67	Blaufels			4155	2808
+66	Heimatmuseum			4153	2856
+39	Dieter-Baumann-Sporthalle	Dodelweg 18	Blaubeuren	4151	2898
+40	Christian Schmidbleicher Bad	Mühlweg 16	Blaubeuren	4160	2908		www.tw-blaubeuren.de
+38,60	Schützenverein Wippingen	Wippinger Heusteige 4	Blaustein	4212	3677		http://www.svwippingen.com
+66	Museum Lebenslinien	Lindenhof 2	Blaustein	4194	3957		www.blaustein.de/de/kultur-tourismus/kultur-entdecken/museum-lebenslinien	1. So im Monat 14:00–17:00; 3. So im Monat 14:00–17:00
+79	Theaterei	Oberherrlinger Straße 22	Blaustein	4214	3959		theaterei.de
+45				4191	3966
+44				4203	3967
+1	Dres. Kiess	Bahnhofstraße 10		4190	3981	07304 6619	zahnaerzte-dres-kiess.de
+0	Hausarztpraxis Dr. Luible	Bahnhofstraße 3	Blaustein	4191	3987		hausarztpraxis-blaustein.de	Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+87	CVJM Blaustein	Lixstraße 1		4195	4080		www.cvjm-blaustein.de
+46				4193	4135
+39	Lixpark			4197	4146
+45				4191	4155
+39	Lixhalle	Boschstraße 10	Blaustein	4178	4175
+40	Bad Blau	Boschstraße 12	Blaustein	4184	4180		www.badblau.de	Mo–Fr 10:00–22:00; Sa, So 9:00–22:00
+66	Ausstellung Steinzeitdorf Ehrenstein			4164	4185
+33	Fitness- & Therapie-Zentrum			4177	4185		www.olympia-ulm.de
+33	Next Level Fitness	Marktplatz 9/2	Blaustein	4157	4189		www.nextlevel-blaustein.de	Immer offen
+72	Lesecafé der Stadtbücherei Blaustein	Marktplatz 1/1	Blaustein	4162	4190	07304 8026117	www.blaustein.de/leben-in-blaustein/stadtbuecherei	Mo zu; Di–Fr 10:00–12:00, 14:00–18:00
+24	Physio M8			4158	4194
+1	Dr. Schraivogel	Hummelstraße 8	Blaustein	4152	4195
+23	Dr. med. Philipp Lang	Marktplatz 8	Blaustein	4156	4197		www.lang-allgemeinmedizin.de
+8	Dr. med. Martin Beck	Hummelstraße 2	Blaustein	4158	4206	07304 921919	www.beck-blaustein.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:30; Sa, So zu
+28	Praxis für Psychotherapie	Martinstraße 24	Blaustein	4172	4206
+28	Dr. S. Grellmann			4157	4207			Mo–Do 8:00–12:00, Di, Do 15:00–17:30, Fr 8:00–13:30; Sa, So zu
+6	Augenzentrum Ulm - Zweigpraxis Blaustein	Hummelstraße 2	Blaustein	4158	4207	07304 921847	www.augenzentrum-ulm.de	Mo, Di, Do, Fr 8:00–12:00; nach Vereinbarung
+15	Dr. Jochen Grellmann	Hummelstraße 2	Blaustein	4158	4208	07304 919797		Mo 8:00–12:00; Di, Do 8:00–12:00, 15:00–17:30; Fr 8:00–13:30; Sa, So zu
+31	Thaimassage Warin Volz	Martinstraße 6	Blaustein	4160	4209	07304 929200	http://www.thai-massage-blaustein.de	Mo–Sa 9:00–19:00; So, Feiertag zu
+67	Aussicht auf Blaustein			4166	4213
+1	Dr. Armin Eisermann	Hofstraße 1/1	Blaustein	4156	4216	07304 3434	www.dr-eisermann-blaustein.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–12:00, 14:00–16:00; Sa–So zu
+30	Sabine Weckerle	Burgsteige 7	Blaustein	4180	4216	0151 65 76 97 59
+44				4172	4235
+38,60	Schützenverein Ehrenstein			4228	4241
+67	Aussichtsturm			4245	4249
+46				4191	4432
+44				4191	4433
+22	Universitäts- und Rehabilitationskliniken Ulm			4244	4445	0731 177 0	http://rku.de
+45				4240	4460
+22	Bundeswehrkrankenhaus Ulm	Oberer Eselsberg 40	Ulm	4250	4476	0731 17100	ulm.bwkrankenhaus.de
+0	Notfallpraxis der Kassenärztlichen Vereinigung	Oberer Eselsberg 40	Ulm	4249	4479	0731 1710 26520	ulm.bwkrankenhaus.de/startseite/kliniken/notfallpraxis-der-kassenaerztlichen-vereinigung.html	Mo–Fr 18:00–22:00; Sa–So 8:00–23:00
+72	Bibliotheks-Zentrale Universität-West	Albert-Einstein-Allee 37	Ulm	4215	4486	0731 5015543	www.uni-ulm.de/io/abschluss-promotion/willkommen-in-ulm/universitaet-ulm/bibliothek	Mo–Do 8:00–21:00; Fr 8:00–18:00; Sa 10:00–19:00
+46				4160	4486
+45				4160	4492
+22	Universitätsklinikum Ulm			4222	4522
+28	Universitätsklinik für Psychosomatische Medizin und Psychotherapie			4208	4536
+67	Aussichtspunkt Panoramaweg Eselsberg			4166	4541
+33	UNIfit	James-Franck-Ring 9	Ulm	4223	4560		sport.uni-ulm.de/de/unifit/information	Mo–Do 7:30–20:00, Fr 7:30–18:00, Sa 8:30–12:00
+67	Aussicht Wilhelmsburg West			4178	4767
+40	Bundeswehrhallenbad			4211	4843
+56	Little T Ranch	Hörvelsinger Weg 32	Ulm	4230	4881
+45				4193	4981
+44				4190	4988
+67	Gänsewag			4302	353
+67	Turm Falkenhausen			4302	949		www.leo-bw.de/detail-gis/-/Detail/details/DOKUMENT/LandApp/357958/Turm%20Falkenhausen
+86	Freizeitheim Himmelreich	Oberes Himmelreich 1		4282	2686			Nach Absprache
+46	Beachvolleyballfeld Tagungszentrum Blaubeuren			4333	2724
+38	Sportheim SV Wippingen	Beurer Talweg 22	Blaustein	4285	3446
+39	Sportplatz Wippingen			4281	3451
+56	Pferdepension Schlenk	Gairengasse 6	Blaustein	4257	3628		http://www.turnierpferde-wippingen.12see.de
+44				4258	3660
+45				4256	3664
+67	Steinbruch			4281	4206
+51	SWU-Trail Blaustein	Mähringer Straße	Blaustein	4251	4244
+39	Sporthalle Ulm Nord	Talstraße 51	Ulm	4280	4577
+39	Sportpark Ulm Nord			4283	4589
+72	Bibliothek Helmholtzstraße	Helmholtzstraße 18	Ulm	4254	4636	0731 5023580	www.uni-ulm.de/einrichtungen/kiz/home/service-points/service-point-bibliothek-helmholtzstrasse/	Mo–Fr 8:00–16:00; Sa–So zu
+44				4332	4665
+23	Dr. Michael Vogel			4338	4667	0731 66911	http://www.dr-vogel-ulm.de	Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00
+39	Schönenberghalle	Stöcklenstraße 3	Ulm	4326	4672
+36				4332	4672
+30,25	Osteopathie Schreiner	Loherstraße 12	Ulm	4339	4686	0731 66387	www.schreiner-osteopathie.de
+38,47	Handball-Förderverein-Lehr 1993 e. V.	Ringstraße 11	Ulm	4349	4742		www.hfl.cc
+38	Sport-Club Lehr 1967 e. V.	Ringstraße 11	Ulm	4349	4743	0731 618762	www.sc-lehr.de
+83	Gartenfreunde Ulm Lehr e.V.			4282	4745
+44				4314	4768
+67	Aussichtspunkt Loser			4320	4944
+67	Turm Seeckt			4361	705
+67	Turm Lené			4383	880
+67	Turm Reinhardt			4413	1069
+86	Jugendclub Heroldstatt	Am Berg 12	Heroldstatt	4444	1600
+50	Skateplatz			4446	1601
+46				4443	1603
+39	Berghalle	Am Berg 3	Heroldstatt	4417	1604
+45				4446	1604
+72	Gemeindebücherei	Am Berg 9/2	Heroldstatt	4427	1607
+23	Praxis Dr. med. Zimmermann	Am Berg 11	Heroldstatt	4424	1608			Mo–Fr 7:30–11:30; Mo, Di, Do 13:30–15:30
+1	ZEUG Zahnmedizin			4421	1610	07389 90174	www.zeug-zahnmedizin.de
+67	Teufels Backofen			4378	1821
+46				4403	3193
+44				4396	3196
+66	Landwirtschaftliches Museum in Adlerwirts Stadel	Bei der Hüle 4/1	Blaubeuren	4376	3196
+39	Sportanlage am Schneckenberg			4368	3974
+67	Zuckerhut			4399	4067
+56	Mittelfeld (zum Georgshof)			4355	4284		http://www.pferde-ulm.de
+56	Georgshof			4368	4342		http://www.pferde-ulm.de
+66	Heimatmuseum			4377	4398
+39	Tobeltalhalle			4374	4439
+1	Zahnärzte Lehr	Ringstraße 5	Ulm	4356	4736		http://www.zahnarzt-ulm-lehr.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo 13:30–18:00, Di, Do 13:30–17:00, Mi 14:00–18:30
+42	Tennishalle Ulm-Lehr	Industriestraße 5/1	Ulm	4373	4739
+45				4440	4812
+50				4441	4813
+46				4428	4814
+39	Sportanlagen SV Jungingen			4432	4826
+38	Vereinsheim	Lindenweg 20	Ulm	4440	4836
+38,33	JuFit Sportvereinzentrum	Lindenweg 30		4430	4837	0731 6023563	www.ju-fit.de	Mo–Fr 8:00–22:00; Sa–So 9:00–14:00
+1	Dr. Bettina Schuster	Lehrer Straße 6	Ulm	4426	4856		zahnarztpraxis-ulm.com
+87	Oberlin e.V.	Albstraße 8	Ulm	4429	4860	0731 850 74 700	oberlin-ulm.org
+0	Hausarztzentrum Ulm-Jungingen	Albstraße 6	Ulm	4431	4863	0731 610466		Mo, Fr 8:00–14:00; Di, Do 8:00–12:00, 16:00–18:00; Mi 8:00–12:00
+1	Praxis Strahlezahn	Beimerstetter Straße 3	Ulm	4438	4864	0731 64533	www.zahnarzt-ulm-jungingen.de
+66	Heimatgeschichtliche Sammlung Jungingen			4421	4866			1. So im Monat 14:00–17:00
+66	Museum Gruorn			4496	32
+67	Heroldstatt-Turm			4467	1244			Immer offen
+56	Restaurant Wiesenhof	Lange Straße 35	Heroldstatt	4460	1665		www.restaurant-wiesenhof.de
+33	Fitnesstudio Medicus	Lange Straße 36	Heroldstatt	4456	1674
+67	Hoher-Felsen-Blick			4542	3411
+67	"Verweil a Weile"			4511	3584
+38	Sportheim des VfL 1921 Bollingen			4481	4080
+39	DAV-Biathlonzentrum			4549	4487
+46				4499	4603
+45				4493	4607
+86	Jugendhaus			4472	4832
+39	Ulmer Alb-Halle			4452	4868
+45	Bolzplatz Albhalle			4451	4875
+72	Ökumenische Gemeindebücherei Ulm-Jungingen			4453	4883		www.ev-kirche-ulm-jungingen.de/gemeindebuecherei	Mi 16:00–18:00, So 10:00–12:00
+67	Turm Lindequist			4555	828
+39	Skihütte			4577	1412
+56	Reitstall Albhof			4639	1767
+66	Zehntscheuer	Sontheimer Straße 15-17	Laichingen	4575	2097		www.laichingen.de/de/Tourismus/Zehntscheuer-Suppingen
+86	Jugendhaus Berghülen	Sinkenbreite	Berghülen	4647	2527
+72	Bücherei			4642	2609		www.berghuelen.de/leben-wohnen/buecherei	Di, Fr 15:00–17:00
+45				4636	2691
+38,41	Vereinsheim TSV Berghülen	Treffensbucher Straße 4		4646	2703		www.tsvberghuelen.de
+46				4640	2708
+67	So schea isch osra Hoimat			4589	3288
+67	Lautertalblick			4560	3340
+41	Sportplatz Bermaringen			4553	3390
+38	Sportheim TSV Bermaringen	Kirchgaßäcker 1	Blaustein	4557	3393
+86	Jugendhaus Club 70	Friedhofweg 21	Blaustein	4571	3406
+72	Bücherei Bermaringen			4587	3407		www.ev-kirche-bermaringen.de/gemeindeleben/buecherei	Di 15:00–17:00, Schulferien zu
+56	Reithalle			4602	3635
+56	Reiterhof Ziegelhof			4607	3648		http://www.ziegelhof.de
+38,60	Sportschützen Dornstadt-Bollingen	Weidacher Straße 30	Dornstadt	4554	4025
+50				4594	4075
+44				4588	4075
+45				4593	4076
+1		Rathausgasse 1	Dornstadt	4647	4420	07348 407645	http://dornstadt-zahnarzt.de	Mo–Mi 9:00–13:00, 14:00–18:00; Do 9:00–13:00, 14:00–20:00; Fr 9:00–13:00
+10	Ludwig & Güthle			4595	4529			Mo–Do 8:00–17:00
+61,54	Poolice Indoorfreizeitpark	Dieselstraße 15	Dornstadt	4594	4547	07348 24161	www.poolice.de
+67	Hursch-Turm			4706	304			15. März–15. Nov: So, Feiertag; ansonsten Schlüssel bei 07382388 oder 497382396/49738293980
+67	Waldgreutturm			4712	671			3. März–15. Nov: So, Feiertag; ansonsten Schlüssel bei 07382388 oder 07382396
+85	Verein f. deutsche Schäferhunde OG Feldstetten			4698	1359
+63	Modellfluggelände			4721	2691
+38,42	TSV Berghülen Tennisheim	Treffensbucher Straße 5		4657	2700		www.tsvberghuelen.de
+30	Naturheilpraxis Heckmann	Aichelbergweg 5	Dornstadt	4691	4341	07348 928282
+52				4712	4348
+45				4710	4352
+86	Bürgersaal			4668	4378
+38	Sportfreunde Dornstadt e.V.	Im Mittelbühl 29	Dornstadt	4662	4388		sfd-dornstadt.de
+46				4672	4389
+10	Rauh Gemeinschaftspraxis	Hauffstraße 21	Dornstadt	4722	4395	07348 24286	http://arztpraxis-dornstadt.de	Mo–Fr 8:00–12:00, Mo–Fr 15:00–18:00
+44				4680	4397
+45				4661	4397
+72	Bücherei Gemeinde Dornstadt	Tomerdinger Straße 17	Dornstadt	4678	4398			Di 9:30–12:00, 15:00–18:00; Mi 15:00–19:00; Do 9:30–12:00, 15:00–18:00; Fr 12:00–18:00
+1	Zahnarztpraxis Dr. Fassler	Tomerdinger Straße 25	Dornstadt	4688	4398	07348 98780	www.dr-fassler.de
+24	Physiotherapie Burkhardt	Lange Straße 42	Dornstadt	4659	4409	07348 24220	physiotherapie-burkhardt.de	Mo 10:00–20:00; Di, Mi 7:30–17:30; Do 10:00–19:00; Fr 7:30–15:00
+40	Hallenbad	Tomerdinger Straße 17	Dornstadt	4678	4410	07348 9670573	www.dornstadt.de/freizeit-erlebnis/hallenbad/im-ueberblick	Mo 9:00–13:00; Di, Mi, Fr 9:00–13:00, 14:30–20:30, Do 7:00–13:00, 14:30–20:30; Sa, So 9:00–18:00
+24	Physiotherapie Dornstadt	Tomerdinger Straße 12	Dornstadt	4680	4416	07348 4084408	www.physiotherapie-dornstadt.de	Mo, Do 7:00–19:00; Di 7:00–20:00; Mi 7:00–18:00; Fr 7:00–14:30
+31	Sukho Thaimassage	Kreuzstraße 3	Dornstadt	4656	4419	07348 9492880	www.sukho.de	Mo–Fr 10:00–20:00; Sa 10:00–18:00; So, Feiertag zu
+86	Familien- und Generationenzentrum Dornstadt (FGZ)	Jahnweg 5	Dornstadt	4675	4432
+23	Dr. med. Yvonne Pfohmann-Denk	Lange Straße 14a	Dornstadt	4679	4454
+1	Zahnarztpraxis Gronewald	Alte Landstraße 1	Dornstadt	4677	4462		www.zahnaerzte-gronewald.de	Mo, Di, Do, Fr 8:00–12:30, 13:30–19:00; Mi 8:00–13:00; 13:30–19:00; Sa, So, Feiertag zu
+38	Vereinsheim TSV Beimerstetten	Auf der Egert 2	Beimerstetten	4746	4869		tsv-beimerstetten.de/sportheim-donnerstag	Do ab 17:00
+56	Camazo Westernreiten.Horsemanship			4743	4892		http://www.friendship-fairness.de
+60	Schützenhaus Zainingen			4801	317
+0	Arztpraxis	Schillerstraße 8	Römerstein	4821	440
+67	Sterngucker-Platz Zainigen			4756	661
+39	Delauhalle	Delaustraße 21	Laichingen	4795	1209
+48	Muskelkater	Delaustraße 7	Laichingen	4778	1215	07333 3400	www.muskelkater.com/cms/front_content.php
+49	Kletterwald Laichingen			4773	1908
+66	Höhlenkundliches Museum			4786	1934		www.tiefenhoehle.de	Apr–Nov: Mo–So, Feiertag 10:00–18:00
+65	Pony & Märchenpark Zwergental	Beim Ponyhof 1	Laichingen	4790	2384		ponymaerchenpark.de	Feiertag, Mo–So 9:00–18:00
+54	Ferienwiese			4776	2456
+36	vitaparcours 9			4845	2631
+36	vitaparcours 8			4848	2672
+38,41	Vereinsheim	Haldenweg 13	Dornstadt	4798	4091		sv-tomerdingen.de
+87	Schwäbischer Albverein, Ortsgruppe Tomerdingen	Haldenweg 13	Dornstadt	4798	4092		tomerdingen.albverein.eu
+67	Beobachtungswarte			4788	4450
+1	Zahnarzt Dr. med. dent. Ralf Baiker			4815	4807	07348 408640
+39	Lindenberghalle	Dornstadter Straße 13	Beimerstetten	4802	4817
+50				4760	4839
+39	Auf der Egert			4750	4865
+1	Listander			4835	4867
+24	Praxis für Physiotherapie	Aglishardter Straße 15	Römerstein	4931	128
+24	Ptock Physiotherapie			4950	140
+78	Ev. Gemeindehaus	Untere Kirchstraße 20	Römerstein	4942	154
+64	Wildschweingehege			4905	1656			Immer offen
+64	Wildpark			4923	1666			Immer offen
+36				4900	1731		www.laichingen.de/de/Laichingen-besuchen/Sehen-und-Erleben/Erholungswald-Westerlau
+39	Daniel-Schwenkmezger-Halle	Beim Käppele 6	Laichingen	4890	1778
+40	Kleinschwimmhalle Laichingen	Beim Käppele 4	Laichingen	4886	1784
+1	Oesterle Zahnarztpraxis	Feldstetter Straße 86	Laichingen	4883	1791	07333 8053800
+23	Dr. Niebel	Hinter Alenberg 21	Laichingen	4918	1806		www.albdoktor.de
+23	Praxiszentrum Laichingen Dr. U. Spaniol, Dr. M. Stiegeler, K. Hollenbach und Kolleginnen			4889	1813
+87	DRK Ortsverein Laichingen			4897	1815
+29	Auszeit Laichingen	Feldstetter Straße 15	Laichingen	4892	1843		auszeit-laichingen.de
+1	Zahnarztpraxis Kupfer-Nickel	Weite Straße 4	Laichingen	4905	1858	07333 210321	www.praxis-kupfer-nickel.de
+66	Weberei- und Heimatmuseum			4920	1860
+23	Dr. Rebstock	Radstraße 3	Laichingen	4903	1866	07333 5276
+77	VHS-Mitte	Weberstraße 10	Laichingen	4907	1872	07333 92520 0	www.vhs-lai.de
+72	Stadtbücherei Laichingen			4905	1872			Di, Do 10:00–18:00; Mi, Fr 14:00–18:00; Sa 9:00–12:00
+24	Heilemann			4896	1876
+1	Dr. Reiner Lukas	Hindenburgstraße 27	Laichingen	4868	1887	07333 4061		Mo, Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:30–17:00; Fr 8:00–13:00; nach Vereinbarung
+33	Inform Fitness	Gottlieb-Daimler-Straße 13		4909	2057		inform-laichingen.de
+67	Wasserturm Machtolsheim			4915	2384
+36	vitaparcours 10			4853	2632
+36	vitaparcours 11			4855	2649
+36	vitaparcours 12			4858	2664
+36	vitaparcours 13			4879	2670
+36	vitaparcours 14			4885	2683
+36	vitaparcours 7			4853	2687
+36	vitaparcours 1/15			4894	2690
+38,60	Schützenverein Machtolsheim			4895	2698
+36	vitaparcours 2			4882	2699
+36	vitaparcours 6			4856	2705
+36	vitaparcours 5			4859	2722
+36	vitaparcours 3			4875	2739
+36	vitaparcours 4			4865	2740
+36				4945	4004
+87	Deutsches Rotes Kreuz - Ortsverein Weidenstetten/Beimerstetten	Krautgartenweg 2	Beimerstetten	4859	4877
+75	Wendt	Graf-von-Zeppelin-Straße 23	Laichingen	4960	2104

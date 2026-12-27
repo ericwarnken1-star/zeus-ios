@@ -1,0 +1,95 @@
+67	Otto Hermann Böhm Turm			3903	70
+67	Auersbergblick			4110	1439
+44				4167	2062
+36				4214	4432
+39	Große Fichtelbergschanze			4231	4601
+39	Fichtelbergschanzen			4228	4618
+54	Minigolf			4204	4635
+59	Eis- und Sportarena am Fichtelberg			4208	4683
+66	Wiesenthaler K3			4192	4691	037348 1550 50		Feiertag, Mo–So 9:30–17:00
+23	Dr. med. Undine Höfer	Markt 1a	Kurort Oberwiesenthal	4189	4702	037348 8396
+23	Dipl.-Med. Silke Mynett	Markt 14	Kurort Oberwiesenthal	4188	4710	037348 7101
+53	Bowling "Zur Krone"			4192	4741	037348 22450
+86	Familienzentrum Oberwiesenthal e.V.	Annaberger Straße 85	Kurort Oberwiesenthal	4249	4855	037348 8714
+24	Physiotherapie Kerstin Ott			4349	896	037752 6988
+44				4313	1999
+46				4314	2002
+40	Naturbad am Schwefelbach			4311	2015
+39	Erzgebirgsschanze			4262	2031
+66	Förderverein Pferdegöpel	Am Pferdegöpel 1		4303	2097		www.pferdegoepel.de	Mo, Fr zu; Di–Do, Sa–So 9:00–16:00
+1	Silke Menge			4340	2099
+23	Grießner Gabriele			4339	2101
+72	Bibliothek Johanngeorgenstadt			4327	2103
+73	Musikschule Johanngeorgenstadt	Eibenstocker Straße 67	Johanngeorgenstadt	4324	2108		www.musikschule-johanngeorgenstadt.de
+39	Sport- und Begegnungsstätte „Franz Mering“			4306	2201
+66	Schaubergwerk Glöckl	Wittigsthalstraße 15	Johanngeorgenstadt	4285	2315		www.frisch-glueck.de
+49	Kraftwerk Erz Block	Pachthausstraße 16	Johanngeorgenstadt	4322	2329		www.kraftwerkerzblock.de	Di, Do 10:00–17:30; Mi, Fr–So 10:00–21:00
+64	Meeresaquarium am Fichtelberg			4277	4689	0172 7809551	http://www.meeresaquarium-oberwiesenthal.de	10:00–17:00 offen letzter Einlass 16:30; 24. Dez, 31. Dez zu
+50				4277	4700
+45				4284	4719
+44				4267	4754
+56	Reithalle, Ponyhof			4273	4769
+41	Ausweichplatz			4449	37
+44				4351	849
+1	Zahnarztpraxis Thomas Mißler	Eibenstocker Straße 72	Johanngeorgenstadt	4375	2070
+67	Tellerhäuserblick			4388	3880
+67	Amtssteigfelsen			4403	4548
+67	Auersbergturm			4561	1467			Mo–Fr 11:00–16:00; Sa, So, Feiertag 11:00–17:00
+49	Baumkletterpark			4569	2371
+46				4550	2403
+45				4568	2411
+44				4557	2426
+39	Sportpark Rabenberg e.V.	Neue Rabenberger Straße	Breitenbrunn/Erzgeb.	4553	2427	0377561710	www.sportpark-rabenberg.de
+37	Wellness			4566	2728
+66	Technisches Museum Papiermühle Weigel			4644	3108
+67	Rittersgrün			4614	3198
+40	Freibad Rittersgrün			4642	3213
+22	Kliniken Erlabrunn	Am Märzenberg 1a	Breitenbrunn/Erzgeb.	4743	2091	03773 60	www.erlabrunn.de
+45,46				4745	2594
+86	Familien- und Freizeittreff "Markus Beyer"	Hauptstraße 112	Breitenbrunn/Erzgebirge	4745	2631
+66	Eisenbahnmuseum Rittersgrün	Kirchstraße 4		4741	3032
+54	Minigolfanlage Neudorf	Kohlweg 24	Sehmatal	4666	4695	037342 8125		Mai–Okt Sa, Feiertag 13:00–18:00; Mai–Okt So, Feiertag 13:30–17:30
+44				4757	1920
+44				4799	2464
+66	Bergbauausstellung "Zr Haamit"	Hauptstraße 105	Breitenbrunn/Erzgebirge	4753	2642	037756 17527	bergbauausstellung.de.tl	Mo–Fr 16:30–18:00; Mi zu
+67	Riedelfelsen			4802	2769
+67	Fichtelbergblick			4767	2835
+67	Blick auf Rittersgrün			4802	3101
+38,41,46,44,48	SV Neudorf	Richterstraße 6	Sehmatal	4849	4732	037342 7891	www.svneudorf.net
+66	Suppenmuseum	Karlsbader Straße 164	Sehmatal	4801	4737	037342 16045	www.suppenmuseum-neudorf.de	Mo–Sa 10:30–15:30; Feiertag, So 11:00–15:00
+24	Praxis für Physiotherapie Beyer	Am Bahnhof 6	Sehmatal	4788	4740	037342 18934		Mo 10:00–18:00; Di–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+24	Physiotherapie Bau	Karlsbader Straße 144	Sehmatal	4828	4741	037342 8449	http://www.physio-bau.de
+1	Zahnarztpraxis Steinberger	Karlsbader Straße 163	Sehmatal	4813	4742	037342 8157	www.zahnarzt-dr-steinberger.de	Mo–Fr 7:15–11:00, Mo, Do 13:00–17:00
+72	Bibliothek Sehmatal-Neudorf	Karlsbader Straße 171	Sehmatal	4807	4745	037342 16047		Di, Do 13:00–17:00; Feiertag, Mo, Mi, Fr–So zu
+60	Schützenverein Neudorf e.V.			4836	4748
+53	Kegelbahn			4833	4752
+67	Blick zur Neudorfer Kirche			4818	4759
+56	Pferdehof Bretschneider			4776	4780
+78	Schnitzerheim	Bürgermeister-Hesse-Straße 7a	Eibenstock	4942	935
+67	Bilderrahmen			4859	940
+65	Wurzelrudis Erlebniswelt	Lohgasse	Eibenstock	4878	959	037752 69492	www.wurzelrudi.de	Mo–So, Feiertag 9:30–18:00
+49	Wurzelrudis Kletterpark			4892	977
+64	Haustierzoo			4891	979
+29	Grit Gläß Podologische Praxis	Bergstraße 5	Eibenstock	4935	984	037752559988
+72	Stadtbibliothek			4942	1006	037752 69845		Di 13:00–18:00; Mi 9:00–12:00; Do 9:00–11:00, 13:00–20:00; Sa 9:00–12:00
+79	Kulturzentrum "Glück auf"			4939	1008
+51				4864	1081
+67	Seydewitzblick			4897	1466
+79	Freilichtbühne Sosa			4902	1473
+66	Erlebnis-Köhlerei Sosa			4886	1530		www.erlebniskoehlerei-sosa.de
+66	historisches Handwerk			4883	1535
+58	Crottentaucher e.V.	Joachimsthaler Straße 294A	Crottendorf	4868	4285		http://www.crottentaucher.de
+0	Arztpraxis Seupel	Siedlung 1	Sehmatal	4855	4716	037342 8193		Mo, Fr 8:00–12:00, Mo, Do 15:00–19:00; Di 8:00–13:00
+1	Zahnarztpraxis Müller	Siedlung 1	Sehmatal	4855	4716	037342 8194		Mo, Di, Do 7:30–12:00, 14:30–18:00; Mi, Fr 7:30–12:00
+44				4961	911
+33	All Time Fitness			4967	952
+54	Minigolf Eibenstock			4966	955	03775261990
+39	Auersberghalle	Schulstraße 1a	Eibenstock	4952	961
+23	Dr. med. Franziska Pecher-Werner			4958	985	0377523102		Mo–Fr 7:30–12:00
+24	Physiotherapie Beck	Platz des Friedens 9	Eibenstock	4968	991			Mo–Do 8:00–18:00; Fr 8:00–13:00
+26	Ergotherapie Heyn	Schneeberger Straße 16	Eibenstock	4964	1006
+23	Ärztehaus			4972	1008
+1	Zahnarztpraxis Matthes	Clara-Angermann-Straße 8	Eibenstock	4955	1013	037752 2067		Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 13:00–16:00
+67	Sonneneck			4971	1214
+0	Hausarztpraxis Stepponat	Hillering 7	Eibenstock	4995	1486	037752 2040	www.erlabrunn.de
+46				4964	2617

@@ -1,0 +1,1505 @@
+45				25	27
+44				25	29
+87	TC Rotation Friedrichsfelde e.V.			26	45		http://tc-rotation.de
+44				23	47
+46				35	48
+36				29	50
+45				20	52
+50	Skate-Elemente			23	53
+49				28	53
+44				29	57
+38	SC Borussia 1920 Friedrichsfelde	Eggersdorfer Straße 22	Berlin	40	68	030 33891770	www.sc-borussia.de
+44				16	88
+44				29	105
+1	Zahnärzte im Gesundheitszentrum	Rummelsburger Straße 13	Berlin	42	119	030 51069507	za-sana.de	Mo–Do 8:00–19:00; Fr 8:00–13:00
+16,15	Dr. med. Roland Distl	Rummelsburger Straße 13	Berlin	39	125			Mo, Mi 9:00–13:00, Mo, Di 14:00–18:00, Do 13:00–18:00
+45				39	133
+44				17	198
+66	Museum Schloß Friedrichsfelde	Am Tierpark 41	Berlin	47	234		www.schlossfriedrichsfelde.com	Fr–So 11:00–15:00
+64	Tierpark Berlin	Am Tierpark 125	Berlin	24	296	030 515310	www.tierpark-berlin.de
+79	Freilichtbühne			1	315
+44				22	465
+46	Beachvolleyball			24	466
+3	Praxis für Gynäkologische Onkologie	Elsterwerdaer Platz 1	Berlin	47	577
+1	CenDenta	Elsterwerdaer Platz 3		50	583	030 21960970	cendenta.de	Mo–Fr 8:00–19:00
+52				12	686
+45				9	739
+50	Skateboard			9	741
+33	Die Bewegungsebene	Alt-Kaulsdorf 18	Berlin	47	822	030 48638959	die-bewegungsebene.de	Mo–Fr 9:45–20:45 geschätzte Öffnungszeiten; Feiertag zu
+69	Monkey Town	Am Niederfeld 9	Berlin	43	849		monkeytown.eu/de/berlin_ost/
+39	Sportplatz Lassaner Straße			1	884
+31	Idylle Massagen	Alt-Kaulsdorf 52	Berlin	47	885	030 49958816	idylle-massage.de	Mo–Fr 10:00–21:00; Sa, So 12:00–19:00
+67	Berliner Balkon			29	1061
+45				16	1121
+66	Gründerzeitmuseum im Gutshaus Mahlsdorf	Hultschiner Damm 333	Berlin	25	1139	030 5678329	http://www.gruenderzeitmuseum-mahlsdorf.de	Mi, So 10:00–18:00
+45				1	1200
+44				3	1202
+22	MEDIAN-Klinik Hoppegarten	Rennbahnallee 107	Hoppegarten	46	1604	03342 353 0	www.median-kliniken.de/de/standorte/median-klinik-hoppegarten/klinikprofil/
+40,68	Badestelle			35	2611
+44				27	4231
+0	Andreas Bär	Bietzkestraße 1	Berlin	53	0	0305251703		Mo 8:00–13:00; Di, Mi, Fr 8:00–12:00; Do 13:00–18:00
+50				104	1
+86	Kiezgarten	Heinrichstraße 32	Berlin	62	2
+1	Praxis Dr.med. Martina Schüler Zahnärztin			126	3			Di 10:30–12:30, 13:00–20:00; Mi 9:00–15:00; Do 12:00–20:00; Fr 9:00–14:00
+23	open.med Berlin-Lichtenberg	Irenenstraße 20		93	7	030 20 60 696 00	www.aerztederwelt.org/wem-wir-beistehen/hilfe-fuer-patientinnen	Mo 11:00–15:00; Mi 14:00–18:00
+24	Physiotherapie Nührig			99	24	03064462853		Mo–Do 7:00–19:00, Fr 7:00–15:30
+86	SportJugendClub Lichtenberg	Frankfurter Allee 276	Berlin	106	28
+44				90	33
+3	Dr. med. Jana Böldt	Einbecker Straße 37	Berlin	99	34	030 5251660	www.frauenarzt-boeldt.de	Mo, Do 13:00–19:00; Di, Mi 8:00–13:00; Fr 8:00–11:00
+0	Dr. med. Jeanette Zimmermann	Rosenfelder Straße 18	Berlin	105	48	0305251235	zimmermann-arztpraxis.de	Mo 8:00–12:00, 13:00–16:00; Di 14:00–18:00; Mi–Fr 8:00–12:00
+3	Beate Wegner			105	51			Mo 7:30–13:00; Di, Do 13:00–18:00; Mi 7:30–12:00; Fr 7:30–10:00
+44				65	61
+44				86	89
+23	Ärztehaus			119	94
+66	Ausstellung			146	95			Immer offen
+1	Praxisgemeinschaft Dr. med. dent. Barbara Kunth Dr. med. dent. Axel Kunth			70	122	0305100432		Mo 8:00–18:30; Di 8:00–16:00; Mi 8:00–18:30; Do 8:00–16:00; Fr 8:00–12:00
+44				98	131
+23	Avi Medical Friedrichsfelde	Einbecker Straße 119	Berlin	58	135	030 220127110	www.avimedical.com/praxis/berlin-friedrichsfelde
+6	Dr. Med Knut Milek			54	156	0305251482		Mo, Do 15:00–18:00; Di, Mi, Fr 7:00–12:00
+33	Mrs. Sporty			54	157	030 35127250		Mo, Mi 8:00–19:00; Di 9:00–19:00; Do 9:00–15:00; Fr 9:00–18:00
+44				108	160
+44				111	172
+44				70	177
+24	City-Physiotherapie			131	180	030 5252770	city-physiotherapie.de	Mo–Fr 7:00–18:00
+1	Zahnarztpraxis Hans-Peter Fenske	Rhinstraße 15	Berlin	130	180	030 3445040	www.zahnarzt-berlin-fenske.de	Mo 8:30–12:00, 14:00–18:00; Di 12:00–18:00; Mi 8:30–14:00; Do 12:00–18:00; Sa 9:00–14:00; Fr zu; Feiertag zu
+1	Zahnarztpraxis Dr. Karin Wolf	Rhinstraße 15	Berlin	129	180	030 5251068		Mo 12:00–19:00; Di 9:00–17:00; Mi 9:00–13:00; Do 8:00–12:00; Fr zu; Sa zu; Feiertag zu
+44				88	219
+44				112	227
+45				113	251
+44				133	253
+86	Jugendfreizeiteinrichtung	Gensinger Straße 56A	Berlin	120	257
+86	Falkenburg Lichtenberg			120	258	030 513 45 23	falken-berlin.de/mitmachen/kidscourage/_node/einrichtungen/lich_falkenburg.html	Mo–Do 14:00–19:00; Fr 13:00–18:00
+44				122	264
+72	HWR Bibliothek Campus Lichtenberg	Alt-Friedrichsfelde 60	Berlin	79	264	030 30877 2598	http://www.hwr-berlin.de/service/bibliothek/campus-lichtenberg/	Mo 10:00–18:00; Di–Do 10:00–19:00; Fr 10:00–17:00
+72	Haus 6C	Alt-Friedrichsfelde 60	Berlin	79	264
+45				122	265
+44				80	272
+33	Frauenfitness balance	Alt-Friedrichsfelde 65D	Berlin	106	346	03051067707	http://www.frauenfitness-balance.de	Mo–Fr 9:00–13:00, Sa, So 10:00–13:00, Mo–Fr 17:00–21:00
+67	Aussichtsberg			66	350
+39	VfB Fortuna Biesdorf			56	513
+86	Stadtteilzentrum Biesdorf			89	522	030 526784593	ball-ev-berlin.de/projekte-im-ball-e-v/stadtteilzentrum-biesdorf/
+24	Frehe + Watzl	Weißenhöher Straße 64	Berlin	73	535	030 522808890	frehe-watzl.de/berlin-biesdorf/	Mo–Fr 7:00–20:30; Sa 9:00–13:00; Feiertag zu
+2	Kieferorthopädie Korb	Oberfeldstraße 2	Berlin	138	543	030 54979800	kieferorthopaedie-berlin-biesdorf.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr nach Vereinbarung; Feiertag zu
+1	Dr. med. dent. Alexander Korb			138	543
+24	Physiotherapie Marina Geier	Oberfeldstraße 5	Berlin	146	545	030 54989386	www.physiotherapie-geier.de	Mo, Di, Do 8:00–19:00; Mi, Fr 8:00–15:00; Feiertag zu
+44				114	554
+23	Bauchzentrum Biesdorf	Elsterwerdaer Platz 1		53	575	030 5633322	http://bauchzentrum-biesdorf.de
+23	Polimedica			50	576
+66	Schloss Biesdorf	Alt-Biesdorf 55	Berlin	98	576	030 516 56 77 90	schlossbiesdorf.de	Mi, Do, Sa–Mo 10:00–18:00; Fr 12:00–21:00
+79	Biesdorfer Parkbühne	Nordpromenade 5	Berlin	117	593		www.biesdorfer-parkbuehne.de
+33	Health Gym Berlin			85	599
+33	FitX	Weißenhöher Straße 108	Berlin	62	603		www.fitx.de/studio/berlin-biesdorf	Immer offen
+38,51	SmileyTrails e.V.	Alt-Biesdorf 30	Berlin	82	609		smileytrails.de	Fr–So 12:00–19:00 offen Trails bei Regen und Nässe geschlossen.
+28	Catharina Warth – Psychologische Psychotherapeutin für Verhaltenstherapie	Blumberger Damm 2F		146	636		therapie-warth.de
+79	Theater am Park	Frankenholzer Weg 4	Berlin	110	647	0305143714	www.tap-biesdorf.de
+22	Augenklinik Berlin Marzahn	Brebacher Weg 15	Berlin	143	676	030 568400	http://www.augenklinik-berlin.de
+51				109	754
+44				101	841
+24	Physiotherapie Susanne Ringer			148	842	030 56298750	www.physio-ringer.de	Mo–Do 8:00–19:00, Fr 8:00–14:00; Feiertag zu; nach Vereinbarung
+35	Sport-Dojo Berlin e.V. - Trainingsstätte Kaulsdorf			77	850		www.sport-dojo-berlin.de
+31	Diana-Massagen	Alt-Kaulsdorf 41	Berlin	52	863		http://diana-massage.de
+24	Physiotherapie Mensch			89	876
+1				108	881	030 5677932		Mo, Di 8:00–14:00; Mi 12:00–19:00; Do 13:00–19:00; Fr 8:00–13:00; nach Vereinbarung; Feiertag zu
+29	Podologie-Praxis			107	882	030 56588382		Termine nach Vereinbarung
+1	Jörg Sommer Zahnarzt	Mädewalder Weg 22	Berlin	70	885	030 5678927		Mo 8:30–13:30, Di 9:00–13:00, Di 14:00–19:00, Do 10:00–16:00, Fr 8:00–13:00
+44				100	885
+28	Frau Krone	Heinrich-Grüber-Straße 8	Berlin	127	892		www.frau-krone.de
+23	Helios Arthropädicum Kaulsdorf	Heinrich-Grüber-Straße 17	Berlin	136	896	030 54707477	www.helios-gesundheit.de/ambulant/berlin-kaulsdorf-arthropaedicum-fachaerzte/	Mo–Fr 8:00–13:00, 14:00–18:00, Sa 8:00–11:00; Feiertag zu
+24	Therapiezentrum Kaulsdorf PLUS	Heinrich-Grüber-Straße 12A	Berlin	128	898	0171 78 23 768	privatpraxis-kaulsdorf.de
+24	Therapiezentrum Kaulsdorf			137	900	030 56292688	thz-kaulsdorf.de	Mo–Do 7:00–20:00, Fr 7:00–14:30; Feiertag zu
+23	Ärztehaus	Myslowitzer Straße 59	Berlin	61	916
+23	Facharztzentrum	Myslowitzer Straße 49	Berlin	71	924
+44				53	925
+8	Orthopädische Praxis Dr. Hensel	Myslowitzer Straße 49	Berlin	70	926	030 5612033	orthopaedie-dr-hensel.de/#kontakt	Mo, Di, Do 8:00–12:00, 12:30–16:30, Mi 14:00–18:00, Fr 8:00–12:00; Feiertag zu
+22	Vivantes Klinikum Kaulsdorf	Myslowitzer Straße 45	Berlin	67	939		www.vivantes.de/khd
+6	Augenarzt Dr. med. Bashar Moustafa	Münsterberger Weg 122	Berlin	70	985		augenarztberlin.info	Mo 8:00–14:00; Di 8:00–14:00; Mi 13:00–18:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+45				59	1102
+23	Ärztehaus Mahlsdorf	Treskowstraße 73		111	1121
+24	Körperwohl Berlin			145	1122
+33	McFit	Alt-Mahlsdorf 24	Berlin	52	1124	030 5659 2494		Immer offen
+2	Kieferorthopädie Dr. Käppler & Dres. Kossack	Hönower Straße 74	Berlin	112	1126	030 9917062	kfo-behandlung.de	Mo–Do 8:00–12:00, 14:00–18:00; Feiertag zu
+1	Dr. med. dent. Karl-Heinz Kossack			112	1126
+1	Dr. med. dent. Kathrin Käppler			112	1126
+1	Dr. med. dent. Christoph Kossack			112	1126
+28,1	Psychotherapiezentrum Marzahn-Hellersdorf	Hönower Straße 72	Berlin	111	1127	030 20607940	www.sanmelio.de/kontakt/ptz_marzahn_hellersdorf/
+24	theramas	Hönower Straße 70	Berlin	108	1128			Mo 8:30–20:00; Di 8:30–14:30; Mi 8:30–19:00; Do 8:00–14:00
+72	Stadtteilbibliothek Mahlsdorf	Alt-Mahlsdorf 24-26	Berlin	56	1128	030 5676866	www.berlin.de/bibliotheken-mh/bibliotheken/stadtteilbibliothek-mahlsdorf/	Mo 13:00–17:00; Di 13:00–19:00; Mi 10:00–14:00; Do 13:00–19:00; Fr 10:00–14:00; Feiertag zu
+5	ÜBAG Hautarztpraxis	Hönower Straße 16	Berlin	63	1130	030 55158060	http://www.kosmoderma-berlin.de	Mo 9:00–13:00, 14:00–19:00; Di–Do 8:00–14:00; Fr 8:00–12:00
+23	Ärztezentrum Mahlsdorf	Hönower Straße 16	Berlin	64	1131		www.aerztezentrum-mahlsdorf.de
+5	Derma Berlin	Hönower Straße 48	Berlin	87	1136	030 5146683	derma-berlin.com	Mo, Mi, Fr 8:00–13:00, Di 10:00–15:00, Do 12:00–17:00; Feiertag zu
+1				87	1136	030 5445424	www.zahnarztpraxis-mahlsdorf.de
+4	Kinderarztpraxis Dipl.med.Ulrike Kröber	Hönower Straße 54	Berlin	93	1139	030 5632499	www.kinderaerzte-im-netz.de/aerzte/berlin/kroeber/startseite.html
+86	Stadtteilzentrum PestalozziTreff	Pestalozzistraße 1A	Berlin	101	1139	030 56586920	pestalozzitreff.de
+0		Hönower Straße 54	Berlin	93	1139
+44				85	1145
+23	Ärztehaus	Fritz-Reuter-Straße 8/9	Berlin	109	1146
+53	Bowling-Center Dahlwitz-Hoppegarten	Neubauernweg 4	Hoppegarten	77	1489	03342 301043	http://www.bowlingcenter-hoppegarten.de	Mo–Do 16:00–23:00, Fr 15:00–1:30, Sa 14:00–1:30, So 10:00–22:00
+44				103	1601
+44				148	1608
+33	Mrs. Sporty	Lindenallee 62 A	Hoppegarten	122	1616			Mo–Mi 8:00–20:00; Do, Fr 8:00–19:00; Sa 8:00–12:00
+35	Judoverein Dynamo Hoppegarten	Lindenallee 51 A	Hoppegarten	96	1620
+38,60	Neuenhagen-Hoppegartener Schützengilde 1927 e.V.	Lindenallee 51 B	Hoppegarten	90	1624		nhsg1927.com
+56	Reithalle			148	1646
+32,30	Heilpraktiker- und Hebammenpraxis	Lindenallee 22	Hoppegarten	141	1663	0174 3244454
+11	HELIOS Privatpraxis Hoppegarten Angiologie & Kardiologie	Lindenallee 22	Hoppegarten	142	1663	03342 309540	gesundheitszentrum-hoppegarten.de/anbieter/helios-privatpraxis-fuer-angiologie-kardiologie/	Mo 13:00–18:00; Mi 13:00–15:30
+23	Angiologiepraxis T. Hiller	Lindenallee 22	Hoppegarten	141	1663		gesundheitszentrum-hoppegarten.de/anbieter/angiologiepraxis-t-hiller/	Mo, Mi 8:00–12:00, 12:40–16:00; Di 8:00–13:00, 14:00–17:00; Do 14:00–18:00; Fr 8:00–13:00
+4	Facharzt für Kinder- und Jugendmedizin	Lindenallee 9	Hoppegarten	147	1670	03342 7976	http://www.kinderarzt-neuenhagen.de	An momentane Situation angepasst. Telefonisch nach Öffnung fragen.
+6	Augenärzte Drs. Killias & Fetter - Privatpraxis	Lindenallee 7	Hoppegarten	147	1671	03342 420260	augenarzt-hoppegarten.de	Mo–Fr 8:00–13:00, Mo, Do 14:00–16:00
+8,0	Gelenk- & Wirbelsäulenzentrum	Lindenallee 9	Hoppegarten	146	1671	03342 300799	www.gelenk-wirbelsaeulenzentrum.de	Mo, Di, Do, Fr 8:00–12:00, Mi 9:00–12:00, Mo 14:00–18:00, Di 14:00–16:00, Do 14:00–15:30
+5	Facharzt für Haut und Geschlechtskrankheiten	Lindenallee 9	Hoppegarten	145	1672	03342 80335	www.janossy.de	Mo 8:30–18:00, Di–Fr 8:30–13:00, Di, Do 13:30–18:00
+24	Medizinische Trainingstherapie Hoppegarten	Lindenallee 9	Hoppegarten	146	1672
+8	Privatpraxis für Orthopädie & Wirbelsäulenmedizin	Lindenallee 9	Hoppegarten	146	1673	03342 303149	www.orthopaedie-wirbelsaeulenchirurgie.de/praxis/	Mo–Do 8:00–12:00, Mo 14:00–18:00, Di 14:00–16:00
+0,10	Praxis Johannes Backer	Lindenallee 7	Hoppegarten	148	1675	03342 3070547		Mo, Fr 8:00–12:00; Di 13:00–18:00; Mi 8:00–13:00; Do 15:00–16:00
+0	MVZ am Helios Klinikum Bad Saarow / Zweigpraxis Hoppegarten	Lindenallee 4	Hoppegarten	148	1675	03342 30952310	www.helios-gesundheit.de/ambulant/mvz-hoppegarten/	Mo, Do 7:30–12:00; Di 7:30–15:00; Mi 8:00–15:00; Fr 7:30–13:00
+1	Zahnarztpraxis Katrin Stecker	Lindenallee 4	Hoppegarten	149	1676	03342 300606		Mo, Di 13:00–19:00; Mi–Fr 8:00–13:00
+29	Kosmetiksalon und Fußpflegestudio	Lindenallee 7	Hoppegarten	149	1679	03342 80335		Mo–Fr 9:00–18:00
+24	Rehazentren KFG GmbH & Co. KG	Lindenallee 7	Hoppegarten	148	1679	03342 300813	www.physiotherapie-hoppegarten.de	Mo–Fr 7:00–20:00
+15,17	Praxis für Neurologie	Lindenallee 7	Hoppegarten	150	1679	03342 420260		Mo, Do 9:00–13:00, 14:30–17:00; Mi 9:00–13:00, 14:30–18:00
+23	HELIOS Gesundheitszentrum Hoppegarten	Lindenallee 7	Hoppegarten	150	1681	03342 309540		Mo, Di, Do 8:00–12:00, Mo 13:00–16:00, Mi 8:00–12:00, 13:00–15:30, Fr 7:40–13:00
+18,11	Rheumatologie & Kardiologie Hoppegarten	Lindenallee 7	Hoppegarten	149	1681	03342 3092440		Mo 8:00–12:30, 13:00–15:00; Di 8:00–18:00; Mi 8:00–14:00, 15:00–18:00; Fr 8:00–12:00, 12:30–14:30
+6	Augenzentrum Hoppegarten MVZ GbR	Lindenallee 7	Hoppegarten	148	1681	03342 420260	gesundheitszentrum-hoppegarten.de/anbieter/augenzentrum-hoppegarten-mvz/	Mo–Fr 8:00–13:00, Mo, Do 14:00–16:00
+39	Rennbahn Hoppegarten		Neuenhagen bei Berlin	91	1721		www.hoppegarten.com
+0	Praxis Bürger Nothroff	Dorfstraße 11	Neuenhagen bei Berlin	141	2089	033427982	www.buerger-nothroff.de
+1	Zahnarztpraxis Kirsten Meyer			139	2090
+86	Jugendhaus Blaupause	Dorfstraße 8	Neuenhagen bei Berlin	150	2108			Di 13:00–19:00; Mi 13:00–20:00; Do 13:00–20:00; Fr 13:00–20:00; Sa 14:00–20:00; Mo 13:00–18:00
+33	Bodyoase	Fliederstraße 29	Neuenhagen bei Berlin	69	2118		http://frauenfitness-body-oase.de	Mo 9:00–12:00, 17:00–20:45; Di 18:00–20:00; Mi 9:00–12:00, 17:30–21:00; Do 9:00–12:00, 18:00–20:00
+39	LebensWert Gesundheitsstudio			131	2452
+24	Physiotherapie Anett Gallasch			133	2459
+39	Sportplatz Vogelsdorf			103	2491
+68	Strand Gummiwiese			129	3356
+44				57	3409
+46				58	3413
+66	Heimatmuseum Hennickendorf	Berliner Straße 3	Rüdersdorf bei Berlin	53	3439			Letzter Sa im Monat 15:00–18:00
+67	Wachtelturm			96	3455			Apr–Okt Mo–So, Feiertag 10:00–17:00
+40,68	Badestelle Kleiner Stienitzsee			106	3536
+86	Kinder- und Jugendfreizeiteinrichtung Siegfriedstraße			183	3
+86	Magda Caritas-Jugendzentrum			183	5	030 66633741	www.caritas.de/adressen/magda-caritas-jugendzentrum/caritas-erzbistum-berlin/10365-berlin/85960	Mo–Fr 14:00–20:00
+86	kids-OASE			184	10		www.frauen-dfb.de/kids_oase.html	Mo–Fr 13:00–18:00
+44				170	10
+39	Sporthalle	Hagenstraße 26	Berlin	178	12
+45				169	18
+44				158	28
+44				177	33
+44				159	44
+44				173	50
+44				187	77
+44				250	175
+36	Calisthenics Park Studentenwohnheim			248	175			Immer offen
+69	MYJUMP Berlin – Ost	Allee der Kosmonauten	Berlin	250	285		myjump.de/myjump-ost
+44				187	302
+44				215	438
+1		Marchwitzastraße 26	Berlin	225	451	030 5441051	zahnarztpraxis-nicoleschmidt.de	Mo–Do 8:00–20:00; Feiertag zu
+86	Bürgerhaus Südspitze	Marchwitzastraße 24-26	Berlin	224	451	030 54989113	ball-ev-berlin.de/projekte-im-ball-e-v/buergerhaus-suedspitze/
+39	Sportkomplex Eugen-Roth-Weg			188	451
+44				226	469
+30,25	Naturheilpraxis Frauen & Kinder	Otto-Nagel-Straße 122	Berlin	174	512	03023938221	naturheilpraxis-frauen-und-kinder.de	Mo–Fr 9:00–18:00
+42	TC Berolina Biesdorf			180	529		www.tc-berolina.de
+0	Ärtinnen und Arzt			228	562
+22	Arona Klinik für Altersmedizin	Blumberger Damm 26	Berlin	155	640	030 5497570	arona-kliniken.de
+6	Praxis für Augenheilkunde			191	645	030 56 04 53 46	www.videetvade.de/praxen#vev_praxisnav_114	Mo 12:00–16:30; Di 9:00–13:30; 14:00–18:30
+0	Allgemeinmedizin			191	645	030 5616172		Mo 7:30–13:00; Di 13:00–19:00; Mi 6:30–12:00; Do 11:00–19:00
+8,4,6,7,0,5	Therapiezentrum am UKB			192	645	030 32529929	www.bg-kliniken.de/gesundheitszentrum-ukb/therapiezentrum/	Mo–Fr 8:00–19:00; nach Vereinbarung
+0,6,19,5,7,15	Poliklinik am ukb			195	645	030 201815100	www.bg-kliniken.de/gesundheitszentrum-ukb/poliklinik/
+23	Praxis für Onkologie und Hämatologie			193	647	030 5629 5588	www.onkologie-hellersdorf.de	Di 9:00–15:00; Mi 10:00–16:00; Do 9:00–16:00
+23	Gesundheitszentrum am ukb	Warener Straße 1	Berlin	194	647	030 201815100	www.bg-kliniken.de/gesundheitszentrum-ukb
+1,2	Dentalzentrum Plus			191	649	030 56 49 28 61	dentalzentrumplus.de/standorte/marzahn/	Mo–Fr 8:00–19:00; Sa 9:00–14:00
+28	Gesundheitspraxis Dr. Petra Brüggemann			192	650	030 39870807	www.gesundheitspraxis-berlin.com	Nur mit Termin. Terminvergabe dienstags 13:00–17:00 Uhr per Telefon.
+3	Kompetenzzentrum für Gynäkologie und Geburtshilfe			192	651	030 5633 438		Mo 14:00–19:00; Di 9:00–15:00; Mi 9:00–14:00; Do 8:00–19:00; Fr 9:00–14:00
+22	Unfallkrankenhaus Berlin	Warener Straße 7	Berlin	191	685	030 56810	http://www.ukb.de	Immer offen
+22	Heiligenfeld Klinik Berlin			178	695		www.heiligenfeld.de/kliniken/heiligenfeld-klinik-berlin/
+64	Kleintierhof Wuhletal	Brebacher Weg 15	Berlin	182	713		http://www.u-s-e.org	Mo–So 9:00–15:30
+39	Stadion Wuhletal			194	784
+39	FV Rot-Weiß 90 Hellersdorf			210	792
+45				151	802
+44				204	816
+45				220	818
+50				205	818
+45				205	819
+44				189	820
+24	Physiotherapie	Lion-Feuchtwanger-Straße 22	Berlin	176	830
+45				227	836
+23	Dipl.-Med. Berit Kempf	Teterower Ring 60	Berlin	212	838	030 56400797		Mo 9:00–13:00; Di 7:00–12:00; Mi 8:00–12:00; Do 14:00–18:00
+23	Die Helle Praxis	Teterower Ring 58	Berlin	212	839	030 5612024	www.diehellepraxis.de	Mo–Fr 8:00–12:00, Mo–Fr 8:00–9:00 offen Akutsprechstunde, Mo, Mi 15:00–18:00; Feiertag zu
+4	Kinderärztliche Praxisgemeinschaft	Teterower Ring 48	Berlin	214	848	030 5610024		Mo 8:00–17:00, Di 8:00–16:00, Mi 8:00–17:30, 8:30–17:00, Fr 8:00–12:00; Feiertag zu
+40	Schwimmbad Kaulsdorf			210	855
+40	Schwimmhalle Kaulsdorf	Clara-Zetkin-Weg 13		210	855	03022190011	www.berlinerbaeder.de/baeder/schwimmhalle-kaulsdorf/	Mo, Di, Do, Fr 6:30–8:00; Mi, Do 15:00–21:30; Do 15:00–21:30, 6:30–13:00; Sa, So 10:00–17:00
+45				200	857
+44				186	859
+30	Kaeru	Teterower Ring 35	Berlin	228	861	030 55101235
+29	Kosmetikstudio Nabiar	Teterower Ring 39	Berlin	223	862	030 55128616	meentzen.de/studio/cm-s-5095.html	Mo–Do 9:00–18:00, Fr 9:00–16:00; nach Vereinbarung; Feiertag zu
+24	Physiotherapie Nabiar	Teterower Ring 39	Berlin	221	863	030 55492440		Mo–Do 8:00–19:00, Fr 8:00–16:00; Feiertag zu
+1	Dr. med. dent. Beate Viol	Teterower Ring 41	Berlin	220	864	030 5622169		Mo 8:00–15:00; Di 8:00–18:00; Mi 12:00–18:00; Do 12:00–18:00; Fr 8:00–12:00
+86	Kieztreff Kaulsdorf	Teterower Ring 43	Berlin	217	864		www.handinhand-alltagshelfer.de	Mo, Mi, Fr 9:00–17:30; Di, Do 9:00–19:30
+33	skyfit-Club	Hellersdorfer Straße 83	Berlin	232	864	030 56493956	www.skyfit-club.de/hellersdorf/	Mo–Fr 7:00–22:00; Sa–So 9:00–20:00; Feiertag 9:00–20:00
+1	Dipl.-Med. B. Spuhle	Teterower Ring 41	Berlin	219	864	030 5622029		Mo 12:00–17:00, Di, Fr 8:00–12:00, Di 13:00–15:00, Mi 7:30–12:00, Do 11:00–13:00, 14:00–18:00; Feiertag zu
+24,27,26	Therapiezentrum Berlin-Hellersdorf	Hellersdorfer Straße 81	Berlin	229	870	030 403676750	theraphysia.de	Mo–Fr 8:00–18:00; Feiertag zu
+27	Logopädische Praxis	Hellersdorfer Straße 77-83	Berlin	214	872	030 86804191
+20	Röntgenpraxis	Hellersdorfer Straße 77-83	Berlin	211	872	030 5688150	www.berlin-roentgen.de	Mo, Di 8:00–16:00, Mi, Fr 8:00–12:00, Do 8:00–17:00; Feiertag zu
+86	Kinder- und Jugendfreizeiteinrichtung Villa Pelikan	Hellersdorfer Straße 27	Berlin	164	883	030 5627027
+44				246	906
+75	Tanzstudio Hellersdorf			216	919	030 340 89010	www.tanzsportstudio.de	Mo–Do 16:00–22:00, Sa 14:00–19:00; Feiertag zu
+39	Sporthalle	Am Baltenring 1E	Berlin	213	952
+44				210	953
+45				208	988
+44				204	1019
+0,4		Hugo-Distler-Straße 24	Berlin	207	1020	030 5630260
+8	Orthopädie Dr. Ralf Schröder	Ridbacher Straße 28	Berlin	167	1090
+27	Astrid Metten & Kerstin Peters Logopädische Praxis	Hönower Straße 126	Berlin	156	1134	030 56299390	http://www.petersmetten.de
+23	Dr. Fehrend			213	1187
+3	Gynäkologische Arztpraxis Dr. Günterberg			237	1212		http://dr-guenterberg.de/cms/
+1,2	Dr. Angela Petzold	Florastraße 20	Berlin	185	1217
+24	Physiotherapie Kathrin Jesche	Lemkestraße 190	Berlin	159	1241
+38	BSV Eintracht Mahlsdorf e.V.			249	1244
+1	Dipl. Med. Christiane Lechler	Lemkestraße 188	Berlin	163	1246		http://www.zapclechler.de
+44				183	1327
+24	Physiotherapie Liane Kahlert	Lemkestraße 150	Berlin	230	1336		http://www.physiotherapie-kahlert.de	Nach Vereinbarung are made Mondays between 16–18 o'clock
+44				160	1444
+1	Zahnarztpraxis Förster & Schröder	Hönower Weg 28	Hoppegarten	196	1480		zahnarztpraxisfoersterschroeder.de	Mo–Do 8:00–19:00
+56	Trainingsbahn			217	1629
+39	Gartenstadt Halle	Dahlwitzer Straße 81	Neuenhagen bei Berlin	222	1705
+44				237	1722
+39	Sporthalle	Dahlwitzer Straße 68	Neuenhagen bei Berlin	238	1726			Nicht öffentlich, gehört zum Gymnasium
+0	Dr. med. Matthias Beier	Lindenstraße 12a	Neuenhagen bei Berlin	239	1737	03342 200058	www.hausarzt-neuenhagen.de
+33	höhenflug			230	1776
+56	Reithalle			159	1777
+44				219	1866
+39	Turnhalle	Rathausstraße 28	Neuenhagen bei Berlin	213	1892
+1	Horst Sternickel			246	1917
+23	Ellen Ortmann			245	1918
+28	Psychotherapie Jana Lange & Katrin Schüler			203	1940			Termine nach telefonischer Vereinbarung
+1	Anne Bohmeyer - Praxis für Zahnheilkunde	Schulstraße 15	Neuenhagen bei Berlin	207	1946	03342 21440	zahnarztpraxis-bohmeyer.de	Mo–Do 8:00–19:00; Fr 8:00–13:00
+1	Kleine Zahnvilla	Ernst-Thälmann-Straße 33	Neuenhagen bei Berlin	230	1948			Mo–Di, Do 8:00–19:00; Mi, Fr 8:00–13:00
+1	Norbert Garbe			227	1955
+31	Asia Massage			227	1956
+1	Burkhard Schilke			246	1979	03342 80220
+1	Petra Seidlitz	Ernst-Thälmann-Straße 5	Neuenhagen bei Berlin	212	1982
+19	Dr. Heiko Specht	Hauptstraße 42C	Neuenhagen bei Berlin	243	1989	03342 80838	aerztehaus-neuenhagen.org
+40	Freibad Neuenhagen	Liebermannweg 1	Neuenhagen bei Berlin	189	2016	03342 202943
+44				188	2019
+46				190	2025
+44				205	2027
+78	Fermate Studio	Goethestraße 21	Neuenhagen bei Berlin	157	2031
+4	Kinderarztpraxis Andrea Meine	Hauptstraße 1	Neuenhagen bei Berlin	213	2033	03342 4248333		Mo, Do 8:00–12:00, 15:00–18:00; Di, Fr 8:00–12:00; Mi 8:00–10:00
+13,10	doktorikum MVZ GmbH	Hauptstraße 1	Neuenhagen bei Berlin	213	2033	03342 23780	doktorikum.de	Mo, Di, Do 8:00–13:00, 2:00–18:00; Mi, Fr 8:00–13:00, 2:00–16:00
+24	Physiotherapie Görke & Schulz GbR	Hauptstraße 1	Neuenhagen bei Berlin	214	2033	03342 5028740		Mo, Mi 8:00–14:30; Di, Do 13:00–19:00; Fr 8:00–13:00
+23	Christian Sturm			219	2034
+1	Oralchirurgie Dr. Heerde & Kollegen	Hauptstraße 1	Neuenhagen bei Berlin	213	2036	03342 3070247	www.oralchirurgie-neuenhagen.de	Mo 12:00–19:00; Di, Do 8:00–15:00; Mi 11:00–18:00; Fr 8:00–12:00
+26	Praxis für Ergotherapie Christin Döring-Hauf	Hauptstraße 6	Neuenhagen bei Berlin	216	2036	03342 422760	www.ergotherapie-neuenhagen.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+3	Praxis Levenhagen und Spitzer	Fichtestraße 1	Neuenhagen bei Berlin	221	2037	03342 209377	www.frauenaerzte-in-neuenhagen.de	Mo, Do 8:00–19:00; Di 8:00–12:00, 14:00–19:00; Fr 8:00–14:00; Mi ab 8:00; Sa, So zu
+23	Angelika Zander			216	2037
+23	Michael Kreißig			217	2038			Mo, Do 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+86	Bürgerhaus	Hauptstraße 2	Neuenhagen bei Berlin	214	2047		www.buergerhaus-neuenhagen.de
+72	Anna-Ditzen-Bibliothek		Neuenhagen bei Berlin	213	2048	03342 80435	www.bibliothek-neuenhagen.de	Mo 10:00–12:00, 13:00–17:00; Di 10:00–12:00, 13:00–19:00; Do 9:00–12:00, 13:00–17:00; Fr 10:00–12:00, 13:00–18:00
+86	Jugend-Kultur-Haus	Ziegelstraße 7	Neuenhagen bei Berlin	214	2062
+16	Praxis Inga Selbig & Holger Lange	Ziegelstraße 19	Neuenhagen bei Berlin	217	2085	03342 201028
+23	Gisela Briesemeister			228	2100
+33	fit+			194	2114
+45				233	2117
+23	Dr. med. Cordula Tomalik	Schäferplatz 2	Neuenhagen bei Berlin	152	2125
+39	Sportplatz „Am Schäferplatz“			158	2148
+44				196	2444
+39	Sportplatz Fredersdorf			239	2482
+78	Kulturscheune			197	2523
+28,24	Physiotherapie Kathrin Jesche			211	2575
+8,19	Orthopädie & Unfallchirurgie Heike Petersen	Brückenstraße	Fredersdorf-Vogelsdorf	249	2626			Mo–Do 8:00–13:00, 14:00–16:00
+64	Kinderbauernhof Mümmelmann	Dorfstraße 33-34	Petershagen/Eggersdorf	209	2694	03343977678	http://www.kinderbauernhof-muemmelmann.de	Di–So 10:00–18:00
+29	Blank Podologie u. Kosmetik - Podologie	Lindenstraße 17	Petershagen/Eggersdorf	242	2712	033439 145456	www.fusspflege-podologie.com/petershagen.197691.html	Mo–Do 8:00–19:00
+27	Praxis für Sprach-, Sprech- und Schlucktherapie	Lindenstraße 16	Petershagen/Eggersdorf	243	2716			Mo, Di, Do, Fr 9:00–12:00, 13:00–18:00
+4	Kinderarztpraxis Petershagen			201	2720
+0	Hausarztpraxis Fr. Dr. Michaela Gühlow	Eggersdorfer Straße 2	Petershagen/Eggersdorf	239	2731	033439 4390		Mo 13:00–18:30; Di 13:00–18:30; Mi 8:00–12:00; Do 8:00–13:00
+29,5	Relaxe (Kosmetik - Wellness - Fusspflege)	Wilhelm-Pieck-Straße 18	Petershagen/Eggersdorf	201	2756	033439 54435	relaxe-kosmetik.de	Termin nach telefonischer Absprache
+30,25	Praxis für Osteopathie, Gabriele Gurski D.O.B.T.			203	2768
+72	Bibliothek Petershagen			231	2790
+39	Waldsportplatz			190	3012
+46				189	3020
+45				242	3391
+44				242	3392
+33,35	Ringside	Herzbergstraße 87-99		270	2		ringsidegym.de
+44				298	5
+39	BVB-Stadion			298	18		www.svbvg49.de
+49				294	24
+46				306	25
+20	Radiologische Praxis am KEH	Herzbergstraße 79	Berlin	273	73	030 5472 4580
+22	Evangelisches Krankenhaus Königin Elisabeth Herzberge	Herzbergstraße 79	Berlin	274	95		www.keh-berlin.de
+72	KEH Bibliothek			281	121
+66	Museum Kesselhaus	Herzbergstraße 79	Berlin	279	121	030 54722424	http://www.museumkesselhaus.de	Nach Terminabsprache
+44				265	123
+44				321	170
+45				321	174
+44				296	178
+86	Familientreff Rhine	Rhinstraße 91		272	183		www.flibb-berlin.de/programm-rhine/
+33	Pyramide Fitness World	Alte Rhinstraße 16	Berlin	332	195	030 54986401	www.pyramide-fitness-world.de	Mo–Fr 8:00–22:00; Sa 9:00–16:00; So 10:00–20:00
+66	DDR Museum Depot			339	268		www.ddr-museum.de/de/sammlung/depotbesichtigung	Di 11:00–15:00; Do 14:00–19:00; So 11:00–16:00
+45				300	323
+23	Gesundheitszentrum Springpfuhl	Allee der Kosmonauten 47	Berlin	263	344			Mo, Mi–Fr 5:45–20:30; Di 5:45–21:00; Sa 8:00–12:00
+37	Relax-Insel Marzahn	Allee der Kosmonauten 47	Berlin	261	346	030 50016072	http://www.sauna-marzahn.de
+33	McFit	Märkische Allee 160a	Berlin	324	372	03053029982	www.mcfit.com/de/studiodetail/info/berlin-marzahn.html
+45				283	380
+44				303	384
+1	Zahnklinik Ost	Helene-Weigel-Platz 2	Berlin	276	386	030 54701061	http://www.zahnklinik-ost.de	Mo–Fr 7:00–22:00; Sa, So, Feiertag 10:00–18:00
+72	Stadtteilbibliothek Erich Weinert	Helene-Weigel-Platz 4	Berlin	282	387	030 5429251	www.berlin.de/bibliotheken-mh/bibliotheken/stadtteilbibliothek-erich-weinert/	Mo 11:00–18:00; Di 11:00–18:00; Mi 9:00–13:00; Do 11:00–18:00; Fr 9:00–13:00; Feiertag zu
+33	clever fit Berlin-Marzahn	Helene-Weigel-Platz 5	Berlin	281	390	030 21453303	www.clever-fit.com/de/fitnessstudio/berlin-marzahn/	Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+44				329	405
+44				319	416
+23	Dr. med. Heidrun Höppner	Helene-Weigel-Platz 10	Berlin	277	418	030 5423042		Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 16:00–19:00; Sa, So, Feiertag zu
+40	Schwimmhalle am Helene-Weigel-Platz „Helmut Behrendt“	Helene-Weigel-Platz 9	Berlin	281	419		www.berlinerbaeder.de/baeder/detail/schwimmhalle-helene-weigel-platz-helmut-behrendt/	Check website
+1	Sana Gesundheitszentrum Marzahn "Ernst Ludwig Heim"	Helene-Weigel-Platz 10	Berlin	275	420		www.sana.de/gesundheitszentren-berlin/standorte-fachbereiche/marzahn/helene-weigel-platz
+24	Physiotherapie Schoknecht und Sylke Zimmermann	Helene-Weigel-Platz 10	Berlin	277	421	030 5455432		Mo–Do 6:30–20:00; Fr 6:30–14:30; Sa, So, Feiertag zu
+45				320	423
+17	Dr. med. Christiane Sachse und Dr. med. Stefan Prollius Urologie	Helene-Weigel-Platz 11	Berlin	269	424
+23	Ärztehaus am Helene-Weigel-Platz	Helene-Weigel-Platz 11	Berlin	270	425
+44				288	426
+44				284	446
+44				326	450
+1	Michael Heine			269	465
+44				337	470
+44				327	480
+86	Treffpunkt Geißenweide	Allee der Kosmonauten 151	Berlin	346	513
+73	Hans-Werner-Henze Musikschule			322	522		www.berlin.de/musikschule-mh/
+45				278	544
+44				278	551
+33	Sportstudio			305	585
+39	Sportanlage Cecilienstraße			285	598
+37	Sauna Idyll	Annenstraße 63	Berlin	319	605	030 5455267	http://www.sauna-idyll-biesdorf.de	Mo 12:00–22:00; Di 13:00–22:00; Mi–So 15:00–22:00
+44				269	676
+44				255	677
+36				256	677
+44				254	699
+44				275	719
+44				251	720
+86	Kinder- und Jugendhaus an der Wuhle			260	727
+44				314	755
+36				347	797
+67	Wolkenhain			348	811
+67	Stahlknoten			347	812
+36				336	840
+44				251	852
+45				278	860
+44				277	863
+44				288	868
+39	Kiezsporthalle			278	869
+52,53	Bowling Hellersdorf	Feldberger Ring 5	Berlin	276	876		www.bowling-hellersdorf.de
+44				349	880
+39	Sporthalle der Caspar-David-Friedrich-Oberschule Hellersdorf			348	885
+44				257	906
+86	Jugend-Club			341	907
+50				335	908
+45				258	913
+78	Kulturforum Hellersdorf	Carola-Neher-Straße 1	Berlin	307	925
+44				285	927
+72	Stadtteilbibliothek Kaulsdorf - Nord	Neue Grottkauer Straße 5	Berlin	294	929		www.berlin.de/bibliotheken-mh/bibliotheken/stadtteilbibliothek-kaulsdorf-nord/	Mo 12:00–19:00; Di 12:00–19:00; Mi 9:00–13:00; Do 12:00–19:00; Fr 9:00–13:00; Feiertag zu
+66	DDR-Museumswohnung WBS 70	Hellersdorfer Straße 179	Berlin	343	930		stadtundland.de/unternehmen/museumswohnung	So 14:00–16:00; oder nach Vereinbarung unter 49 151 16114440
+86	Jugendclub			261	937
+44				345	938
+44				289	979
+45				336	988
+50				334	990
+86	Jugendclub U5	Auerbacher Ring 25	Berlin	332	992		http://www.u5-hellersdorf.de	Di–Do 13:00–20:00; Fr, Sa 14:00–21:00
+44				291	995
+32	Geburtshaus am Kienberg	Stollberger Straße 83/85	Berlin	341	1031		www.geburtshaus-am-kienberg.de
+44				339	1037
+44				308	1044
+44				289	1078
+23	Dr. med. Wolfgang Heidler	Rathener Straße 6		347	1095	0309913043	www.dr-heidler-berlin.de	Mo, Do 8:00–11:00, 15:00–17:00; Di 15:00–17:00; Mi 8:00–11:00
+44				334	1122
+44				314	1140
+44				345	1143
+44				331	1146
+10	Dr. Frank Mielke und Dr. Marion Mielke	Mittweidaer Straße 11-15	Berlin	298	1188	030 921099950		Mo–Fr 8:00–12:00, Di 15:00–19:00, Do 15:00–18:00; Feiertag zu
+4	Dipl.-Med. Gundra Harnisch	Mittweidaer Straße 11	Berlin	300	1189	030 9918149		Mo, Di, Fr 8:00–13:00, Mi, Do 13:00–18:00; Feiertag zu; nach Vereinbarung
+44				349	1199
+44				317	1200
+1	MEINDENTIST-Praxis Hellersdorf	Adele-Sandrock-Straße 5	Berlin	329	1210	030 9912014	meindentist.de/berlin/hellersdorf/adele-sandrock-str/
+75	Swing and Move		Berlin	302	1213		www.swingandmove.de
+1	Zahnarztpraxis Helledent	Louis-Lewin-Straße 8	Berlin	316	1219	0309917090	helledent.de	Mo, Mi 12:30–18:30; Di 8:30–12:30, 13:00–15:00; Do 8:30–12:30, 13:00–15:30
+44				347	1246
+39	Sportanlage Am Rosenhag			262	1250
+46				262	1261
+31	Jacky´s Oase	Mahlsdorfer Straße 8	Hoppegarten	316	1286	03342 2501549	http://www.jackys-oase.de	Mo–Fr 9:30–18:00; Sa 11:00–16:00
+0	Hausarztpraxis Hönow	Ginsterstraße 9b	Hoppegarten	325	1361	03342 83314	www.hausarztpraxis-hoenow.de
+1	Ralf Engel			274	1849
+56	Reitanlage Neuenhagen			350	1898
+78	Arche	Carl-Schmäcke-Straße 33	Neuenhagen bei Berlin	320	1921
+86	Haus der Begegnungen und des Lernens	Rüdesheimer Straße 1	Neuenhagen bei Berlin	269	1959	03342 245870	www.haus-der-begegnungen-und-des-lernens.de
+87	Deutscher Amateur und Radio Club e.V. (DARC) Ortsverband Neuenhagen	Koblenzer Straße 2	Neuenhagen bei Berlin	256	1985		www.darc.de
+50				274	2055
+39	Jahnsportplatz			262	2063
+51	Radrennbahn Fredersdorf			266	2456
+1		Platanenstraße 37	Fredersdorf-Vogelsdorf	252	2546
+1	Allgemein-/Zahnarzt			290	2577			Mo 8:00–15:00; Di 13:00–20:00; Mi 13:00–19:00; Do 8:00–15:00
+39	Sportstudio S5			270	2582
+30,25	Praxis für Osteopathie - Julia Kostial			265	2601
+3	Frauenarztpraxis	Altlandsberger Chaussee 126	Fredersdorf-Vogelsdorf	274	2602			Mo, Do 13:00–18:00; Mi, Fr 9:00–12:00; Di 9:00–14:00
+16,28	Praxis für Psychotherapie			274	2602	0176 80249472
+30,25	Raum für Osteopathie - Franziska Trost			265	2603
+24	Physiotherapie	Altlandsberger Chaussee 127	Fredersdorf-Vogelsdorf	273	2604			Mo–Do 7:00–20:00; Fr 7:00–16:00
+15,16	Nervenarztpraxis am Mühlenfließ	Brückenstraße 7	Fredersdorf-Vogelsdorf	251	2628	033439 183601		Mo 13:00–18:00; Di–Fr 8:00–13:00
+26	Ergotherapiepraxis Fredersdorf	Brückenstraße 7	Fredersdorf-Vogelsdorf	252	2628	033439 545882	www.ergotherapie-timmer-berlin.de	Mo 9:00–16:00; Di, Mi 8:00–17:00; Do 8:00–16:30; Fr 8:00–16:00
+0	Hausarztpraxis am Mühlenfließ	Brückenstraße 7	Fredersdorf-Vogelsdorf	251	2629	033439 515470	xn--hausarztpraxis-am-mhlenfliess-3bd.de	Mo–Fr 9:00–13:00, Di, Do 14:00–18:00; nach Vereinbarung
+1	Zahnarztpraxis Ines Gronmeyer	Brückenstraße 9	Fredersdorf-Vogelsdorf	253	2636	033439 543050		Mo–Do 8:00–20:00; Fr 8:00–12:00
+24	Physiotherapiepraxis Kerstin Alisch & Carmen Stolzenberg	Brückenstraße 9	Fredersdorf-Vogelsdorf	253	2636	033439 542477		Mo–Do 8:00–16:00; Fr 8:00–13:00; nach Vereinbarung
+44				305	2818
+45				305	2819
+44				312	2830
+2	Praxis für Kieferorthopädie	Eggersdorfer Straße 96	Petershagen/Eggersdorf	264	2850	033439 146360	http://www.kieferorthopaedie-galen.de	Mo, Mi 14:00–18:00; Di, Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+86	Jugendclub Petershagen	Elbestraße 1	Petershagen/Eggersdorf	277	2854		http://jugendimdoppeldorf.de	Di–Do 14:00–19:00; Fr 15:00–20:00
+50				268	2857
+38,75	SV Blau-Weiß Petershagen/Eggersdorf e.V., Abteilung Tanzen			274	2860		www.tanzen-im-doppeldorf.de
+44				269	2865
+45	Bolzplatz FAWZ			272	2870			Sa–So Sonnenaufgang–Sonnenuntergang
+39	Giebelseehalle	Elbestraße 1	Petershagen/Eggersdorf	276	2870
+24	Physiotherapie Mähnent			268	2886			Mo, Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+73	Musikschule Hugo Distler	Bahnhofstraße 39	Petershagen/Eggersdorf	347	3180
+46				300	3280
+24	Physiotherapie Reeck	Heinrich-Dorrenbach-Straße 2a	Strausberg	350	3379	03341445625		Mo–Do 8:00–19:00; Fr 8:00–14:00
+16,15	Praxis Dr. med. Katrin Miltkau	Bahnhofstraße 20	Strausberg	321	3425			Mo–Mi 9:00–14:00 offen; Do 13:00–18:00 offen; Fr nach Vereinbarung; So, Feiertag zu
+0	Vera-Marina Polster	Bahnhofstraße 20	Strausberg	320	3425			Mo–Mi 8:00–13:00, Do 13:00–15:00; Fr 8:00–12:00; So, Feiertag zu
+45				321	4110
+0,4	Praxis Bennewitz			292	4144		www.praxis-bennewitz.de
+50				289	4194
+45				288	4197
+24	Therapiezentrum Rehfelde - Physiotherapie	Ernst-Thälmann-Straße 13	Rehfelde	293	4215	033435 770720	http://www.tzr-physiotherapie.de	Mo–Fr 7:00–21:00; Sa 8:00–12:00
+33	Fitomat			301	4224
+86	Familienzentrum Rehfelde			289	4225		www.kultus-verein.de/familienarbeit-zentrum/
+1	Zahnarztpraxis	Bahnstraße 1c	Rehfelde	286	4227	033435 532	www.zahnarztpraxis-buhl.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+72	Gemeindebibliothek Rehfelde			279	4244	033433 150417		Mo, Di 14:00–17:00; Do 14:00–18:00
+0,14,30,10	Gemeinschaftspraxis Rehfelde	Elsholzstraße 10	Rehfelde	311	4245	033435 534		Mo–Di 8:00–11:00, 16:00–18:00; Mi 8:00–12:00; Do–Fr 8:00–11:00
+86	Bürgerzentrum Rehfelde			307	4249
+38,41	SG Grün-Weiss Rehfelde e.V.	Elsholzstraße 6	Rehfelde	310	4250	033435 159080	www.gruen-weiss-rehfelde.de
+66	Gedenkstätte Berlin-Hohenschönhausen			418	13		www.stiftung-hsh.de	Mo–So 9:00–18:00
+45				381	22
+44				380	22
+44				372	40
+44				357	51
+1	Dr. Thomas Badke & Partner			397	57	030 9799522 0	familienpraxis.berlin
+44				375	79
+39	Fechtsportzentrum PSV Berlin e.V.	Bruno-Baum-Straße 72	Berlin	356	411		www.psvberlin-fechten.de
+44				393	417
+53	American Bowl Berlin	Märkische Allee 178	Berlin	419	418	030 920 92 09 2	american-bowl-berlin.de	Mo–Do 12:00–23:00, Fr 12:00–1:00, Sa 10:00–1:00, So 10:00–21:00
+69	Kutumba Familienerlebniswelt	Märkische Allee 176-178	Berlin	417	419	091606830	kutumba.de	Di–Fr 14:00–19:00; Sa, So, Schulferien, Feiertag 10:00–19:00
+80	UCI Am Eastgate	Märkische Allee 176-178	Berlin	418	420	030 93030260	www.uci-kinowelt.de/kinoprogramm/berlin-am-eastgate/44	30min vor Vorstellungsbeginn
+33	Ladycompany			419	421		http://www.ladycompany.de/frauenfitness-studios-berlin/	Mo–Fr 8:00–22:00; Sa, So 10:00–20:00; Feiertag 10:00–16:00
+44				434	470
+33	Kieser Training			438	486			Mo–Fr 7:00–21:00; Sa, So, Feiertag 9:00–16:00
+23	Arztpraxis Schmalfuss	Fichtelbergstraße 11		353	522	03054985132	arztpraxis-schmalfuss.de	Mo 8:00–16:00; Di, Mi 8:00–15:00; Do 10:00–18:00
+86	Jugendclub	Fichtelbergstraße 18B	Berlin	361	536			Mo–Fr 13:00–20:00
+44				391	551
+44				407	571
+86	KulturGut Alt-Marzahn	Alt-Marzahn 23	Berlin	444	583		www.agrar-boerse-ev.de/kulturgut.html	Mo, Mi–Fr 9:00–16:00; Di 9:00–18:00
+86	Jugendhaus Trinity	Blenheimstraße 33	Berlin	409	592
+45				427	595
+44				395	598
+66	Bezirksmuseum Marzahn-Hellersdorf, Haus 1	Alt-Marzahn 51	Berlin	432	610		www.kultur-marzahn-hellersdorf.de/BEZIRKSMUSEUM-MARZAHN.11.0.html	Mo–Fr 10:00–18:00; Feiertag zu
+44				410	610
+66	Bezirksmuseum Marzahn-Hellersdorf, Haus 2			435	619		www.kultur-marzahn-hellersdorf.de/BEZIRKSMUSEUM-MARZAHN.11.0.html	Mo–Fr 10:00–18:00
+44				359	621
+65	Historische Landtechnik			436	629			Immer offen
+39	Beach Zone			402	633
+44				376	650
+44				422	656
+44				398	656
+44				403	675
+44				440	678
+24,30	Heilpraktikerin für Physiotherapie Simone Kracht	Bärensteinstraße 44		405	687	03091538158		Mo 15:00–18:00; Di 7:30–9:00; Do 7:30–9:00, 15:00–18:00
+35	Boxring SC Eintracht Berlin e.V.	Eisenacher Straße 123	Berlin	397	702
+39	Haus des Sports, der Bildung und Bewegung	Eisenacher Straße 125	Berlin	401	703
+82	SC Eintracht Berlin;Abt. Schach	Eisenacher Straße 125		402	705		http://www.eintrachtberlinschach.de	Do 16:30–20:00
+44				415	711
+79	Arena			388	715
+35	Dragons Sport e. V.			421	717
+44				410	723
+24	Physiotherapie Cornelia Fehre			416	727
+46				362	730
+44				412	737
+44				432	744
+65,67	Gärten der Welt		Berlin	373	747		gruen-berlin.de/gaerten-der-welt	Mo–So 9:00–Sonnenuntergang
+44				448	753
+44				435	759
+44				407	761
+86	Jugendfreizeiteinrichtung "Anna Landsberger"	Prötzeler Ring 13	Berlin	447	775	030 54989368	roter-baum.berlin/jugendarbeit/anna-landsberger/	Mo–Fr 13:00–21:00; Sa projektbezogen geöffnet; Feiertag zu
+46				447	782
+45				449	786
+67	Marzahner Ausguck			374	802
+67	Zwei Personen balancieren			374	808
+50				428	837
+44				401	876
+44				376	878
+45				426	882
+79	Grüne Bühne	Luckenwalder Straße 5	Berlin	437	895		www.gruene-buehne.berlin
+39	Sporthalle Kyritzer Straße			420	902
+36				411	908
+1		Alt-Hellersdorf 1	Berlin	394	924		densante.de/standorte/hellersdorf/
+44				354	927
+44				411	929
+44				362	937
+44		Alte Hellersdorfer Straße 108P		426	937
+86	BerufeHaus Sonneneck			373	943		http://www.kids-und-co.de/berufehaus
+39	Kiezsporthalle	Neuruppiner Straße 21	Berlin	416	948
+44				418	954
+44				427	955
+50,51				378	957
+44				355	974
+44				401	976
+86	Senfte 10			387	980
+44				435	980
+44				384	985
+44				425	986
+50				388	987
+45				401	992
+44				396	992
+86	Kinderforscherzentrum Helleum			408	994		www.helleum-berlin.de
+86	Nachbarschaftshaus Kastanienallee	Kastanienallee 55	Berlin	401	996	030 72293549	www.helle-orte.de/orte/familienhaus-kastanie	Mo, Di 8:00–13:00; Mi 8:00–13:00, 15:00–17:00; Do 8:00–13:00, 15:00–18:30; Fr 8:00–12:00
+86	Kieztreff Kastanie	Kastanienallee 55	Berlin	401	1000		www.pad-berlin.de/demokratie/kieztreff-kastanie.html
+24	Evelyn Kalwert Physiotherapie	Kastanienallee 16		379	1010
+30	AnyWeed	Kastanienallee 14		375	1011		http://anyweed.de	Mo–Sa 10:00–22:00; So 12:00–18:00
+1	Dr. med. Peter Czaikowski Fachzahnarzt	Senftenberger Straße 1	Berlin	383	1012	030 208983114	www.arzttermine.de/arzt/dr-peter-czaikowski	Mo, Di 8:00–12:00, 15:00–19:00, Mi 8:00–13:00, Do 15:00–20:00, Fr 8:00–13:00; Feiertag zu
+20	Herr Dr. med. Andreas Meinecke	Janusz-Korczak-Straße 12	Berlin	379	1020		strahlentherapie-berlin.de	Mo–Fr 9:00–17:00
+1	MEINDENTIST-Praxis Hellersdorf	Janusz-Korczak-Straße 17	Berlin	386	1021	030 403613161	meindentist.de/hellersdorf-2/ueber-die-praxis/praxisphilosophie/	Mo–Fr 8:00–20:00; Feiertag zu
+23	Ärztezentrum Haus B			379	1022
+44				432	1022
+86	Kinder- und Jugendzentrum MaHe	Stendaler Straße 43	Berlin	402	1026	0151 18406605	www.roter-baum-berlin.de
+33	FitX	Hellersdorfer Straße 235	Berlin	363	1027	030 2099289130	www.fitx.de/studio/berlin-hellersdorf	Immer offen
+3	MVZ für Gynäkologie Helle-Mitte	Fritz-Lang-Straße 2	Berlin	371	1032	030 99400694	berliner-frauenarzt.de/de/	Mo–Do 7:30–19:00, Fr 7:30–13:30; Feiertag zu
+23	Klinik Helle Mitte	Alice-Salomon-Platz 2	Berlin	370	1033	030 99401847	www.klinik-helle-mitte.de
+23	Ärztezentrum Haus A			368	1034
+86	LINKER TREFF	Henny-Porten-Straße 10-12	Berlin	390	1037	030 5412130	dielinke-mahe.de/aktuelles/	Di 11:00–16:00; Mi 13:00–16:00; Feiertag zu
+49	Bergwerk Berlin	Stendaler Straße 25	Berlin	377	1039	030 99274373	bergwerk.berlin	Do–So 14:00–20:00
+80	CineStar			378	1041
+45				406	1044
+44				435	1045
+13	Sahar Fazeli-Marinkovic	Peter-Weiss-Gasse 1	Berlin	374	1056		www.sana.de/gesundheitszentren-berlin/standorte-fachbereiche/marzahn/mehrower-allee-1-1
+29	Silke Thielemann	Peter-Weiss-Gasse 1	Berlin	375	1056	030 99283012		Mo–Mi 8:00–18:00, Do–Fr 8:00–15:00; nach Vereinbarung
+86	Die Arche - Christliches Kinder- und Jugendwerk			448	1057
+44				437	1059
+0,10	err Malte Schneiders Facharzt für Allgemeinmedizin, Facharzt für Innere Medizin	Hellersdorfer Promenade 28	Berlin	422	1066	03048474642
+72	Peter-Weiss-Bibliothek	Hellersdorfer Promenade 24	Berlin	416	1068	030 99282525	www.peter-weiss-bibliothek.de	Di, Mi 14:00–18:00; Feiertag zu; nach Vereinbarung
+24	Physiotherapie			370	1069	030 99901415
+86	Buntes Haus	Hellersdorfer Promenade 14	Berlin	408	1070	030 28868938	www.roter-baum-berlin.de/de/buntes-haus/
+44				427	1074
+33	Elixia	Heidenauer Straße 26	Berlin	354	1074	030 99277600	elixia.de/studio/hellersdorf/	Mo–Fr 6:30–23:00; Sa, So 9:00–21:00; Feiertag 9:00–20:00
+86	Eastend-Jugendzentrum			387	1090
+44				409	1090
+44				381	1091
+52				381	1091
+33	Power Factory GmbH	Tangermünder Straße 129	Berlin	378	1093		www.powerfactory-berlin.de
+86	Die Klinke	Heidenauer Straße 10	Berlin	361	1094	030 5422045	klubdieklinke.com
+44				424	1097
+77	Volkshochschule Marzahn-Hellersdorf	Mark-Twain-Straße 27	Berlin	360	1106	030 902932590	http://www.vhs-marzahn-hellersdorf.de
+44				391	1107
+44				418	1114
+50				417	1114
+45				418	1117
+64	Tierhof „Mensch – Natur“	Oschatzer Ring 1	Berlin	409	1133	030 20214077	http://www.mensch-natur.eu	Mo 8:00–18:30; Di–Fr 8:30–18:30; Sa, So 10:30–17:30
+45				417	1134
+44				357	1134
+38	HFC Berlin e.V.			419	1143	01577 1588151	www.hfcberlin.de	Mo–Di 17:00–20:00; Mi 17:00–21:30; Do 17:00–20:00; Fr 17:00–21:30; Sa 8:00–16:00
+1	Zahnarztpraxis Nancy Mallkowsky	Oschatzer Ring 10	Berlin	415	1150	0309918065	zahnaerztin-hellersdorf.de
+6	Augenarzt - Irina Bill - Lasermed	Oschatzer Ring 10	Berlin	415	1151	030555753111	augenarzt.lasermed.de/berlin/hellersdorf-oschatzer-ring/	Mo 10:00–12:30, 13:30–18:00, Di 10:00–12:30, 13:15–16:00, Mi 10:00–12:30, 13:15–15:30, Do 10:00–12:30, 13:30–18:00, Fr 9:00–14:00; Feiertag zu
+3	Frauenarztpraxis Kerstin Kroll	Oschatzer Ring 14	Berlin	415	1154
+44				413	1155
+24	Carolin Jacob Krankengymnastik-Praxis	Oschatzer Ring 14	Berlin	414	1155	0309918025		Mo–Fr 8:00–12:00; Feiertag zu
+44				414	1176
+29	Mobile Fußpflege Scholz Bettina	Wurzener Straße 13	Berlin	417	1180	030 9980290	mobilefusspflege-online.de	Mo–Do 10:00–18:00, Fr 10:00–13:00; Feiertag zu
+0	Gemeinschaftspraxis, Dr. med. J. Klinkmüller/ Dr. med. St. Dix	Louis-Lewin-Straße 125	Berlin	406	1188	030 9918063	www.praxisklinkmueller-dix-giersch.de
+86	Stadtteilzentrum Hellersdorf-Ost	Albert-Kuntz-Straße 42	Berlin	372	1189	030 99498691	www.ev-mittendrin.de/stadtteilzentrum-hellersdorf-ost/	Mo, Di 9:00–17:00, Mi, Do 9:00–19:00, Fr 9:00–16:00; Feiertag zu
+44				426	1189
+1	Zahnärztin Christiane Wehnert	Adele-Sandrock-Straße 113	Berlin	369	1200	030 9915163		Mo, Fr 8:00–12:00, Di 8:00–16:00, Mi, Do 11:00–19:00; Feiertag zu
+24	Aequilibrium	Böhlener Straße 3	Berlin	401	1204	03091201682	physiotherapie-aequilibrium.de	Mo–Do 8:00–20:00; Fr 8:00–18:00
+44				406	1216
+44				372	1228
+45				358	1281
+44				411	1295
+40	Schwimmschule im Blockhaus			371	1301		www.schwimmschule-im-blockhaus.de
+39	Sporthalle Eilenburger Straße	Eilenburger Straße 3	Berlin	407	1302
+19,8	Praxis für Chirurgie und Unfallchirurgie Hönow	Mahlsdorfer Straße 61	Hoppegarten	368	1323	0309917123	www.chirurgie-hoenow.de
+7	HNO-Praxis Dr. Naser Ghannam	Mahlsdorfer Straße 61e	Hoppegarten OT Hönow	368	1323	030 86 20 37 70		Mo, Mi 8:00–14:00; Di, Do 13:00–18:00; Fr 8:00–13:00
+33	247Fitness	Mahlsdorfer Straße 61	Hoppegarten OT Hönow	364	1328		247-fitness.de/studios/hoenow/
+17	Urologie Hönow	Mahlsdorfer Straße 61	Hoppegarten OT Hönow	366	1330	030 99 29 050		Mo, Do 8:00–18:00; Di 8:00–14:00; Mi, Fr 8:00–12:00
+1	Zahnarztpraxis Dr. Mutze	Mahlsdorfer Straße 61C	Hoppegarten	375	1330	030 9985924	www.zahnarzt-hoenow.de	Mo 8:00–13:00; Di–Do 8:00–19:00; Fr 8:00–12:00
+0	Praxis Kathleen Laabs	Am Grünzug 2	Hoppegarten	392	1398	03342 4248862	www.praxis-am-gruenzug.de	Mo, Do 8:00–12:00, 14:00–18:00, Di, Fr 8:00–12:00; Mi, Sa, So, Feiertag zu
+50				417	1405
+0	Arztpraxis Dr. Sandra Ernst			394	1418		ernst-allgemeinmedizin-hoenow.de
+44				411	1449
+8	Praxis für Orthopädie in Hönow	Am Grünzug 25	Hoppegarten OT Hönow	405	1466	03342 3170655	www.mvz-mol.de/sprechzeiten-detail.php?id=41	Mo 8:00–14:00; Di 8:00–12:00, 13:00–14:30; Do 8:00–12:00, 13:00–14:30
+1	Zahnärztin Ines Wenke	Am Wall 83	Hoppegarten	414	1505			Mo 8:00–13:00; Di, Do 12:00–19:00; Mi 10:00–13:00; Fr 9:00–13:00; Sa, So, Feiertag zu
+44				376	1517
+45	Bolzplatz			366	2421
+0	Dr. Marina Hentschel	Fredersdorfer Chaussee 98	Fredersdorf-Vogelsdorf	392	2490	033439 53340
+44				418	2547
+36				442	2879
+1	Anke Krüger Zahnärztin			370	2934			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
+29	Füße & Ko.smetik	Am Markt 7	Petershagen/Eggersdorf	385	3171	03341 48209		Nach Vereinbarung
+33	HELENA Fit	Am Markt 17	Petershagen/Eggersdorf	384	3176	03341 304637		Mo–Mi 9:00–12:00, 15:00–20:00, Do, Fr 9:00–12:00, Fr 15:00–19:00, Sa 9:00–12:00
+24	Physiotherapie Daniela Hüttner			387	3177
+34,33	MeineYogaKurse			388	3178
+72	Gemeindebibliothek Petershagen/Eggersdorf	Am Markt 18/19	Petershagen/Eggersdorf	385	3179	03341 4149 314	doppeldorf.de/freizeit-und-touristik/bibliothek/	Mo, Mi zu; Di, Do 10:00–12:00, 14:00–18:00; Fr 10:00–12:00, 14:00–17:00; 1. Sa im Monat 10:00–12:00
+31	Lalitas Thaimassage	Am Markt 21	Eggersdorf	390	3182		lalitas-thaimassage.eu	Mo–Sa 10:00–19:00
+1	Zahnärztin Sandy Riewaldt-Hahn	Am Markt 21	Eggersdorf	391	3183	03341 48205	zahnarzt-eggersdorf.de	Mo 8:00–17:00; Di 8:00–13:00, 15:00–19:00; Mi 14:00–20:00; Do 8:00–14:00
+28	Psychotherapie Eugenia Marten	Am Markt 21	Petershagen/Eggersdorf	391	3183	0159 05271255	psychotherapie-praxis-marten.de	Mo, Di 14:30–14:55; Mi 12:10–13:00
+45				405	3190
+39	Mühlenfließhalle	Rotdornstraße 1	Petershagen/Eggersdorf	410	3192		doppeldorf.de/fileadmin/user_upload/ortsportraet/Ortszeitung/Dodo/Dodo-2026-03.pdf
+31	Siam Maruey - Thai Massage			394	3207			Mo–Sa 9:30–19:00
+45				410	3215
+3	Gynäkologische Praxis Sabine Lösler	Karl-Liebknecht-Straße 55a	Petershagen/Eggersdorf	396	3227	03341 4200506	www.frauenaerzte-im-netz.de/aerzte/eggersdorf/loesler/startseite.html
+24	Physiotherapie Thurk und Mais			399	3243			Di, Do, Fr 8:00–20:00; Mo 8:00–17:00; Mi 8:00–19:00
+30,28	Heilpraktiker für Psychotherapie - Aromatherapie - Therapiepraxis Bewer	Bötzseestraße 119	Petershagen/Eggersdorf	395	3316	03341 4272788	www.therapiepraxis-bewer.de	Nach Vereinbarung
+30	NATURHEILPRAXIS - Akupunktur & Chinesische Kräuter	Bötzseestraße 119	Petershagen/Eggersdorf	395	3316	03341 3562963	www.hirschmann-naturheilpraxis.de
+0	Hausarztpraxis	Bötzseestraße 119	Petershagen/Eggersdorf	398	3316	03341 4499211	http://hausarztpraxis-gensitz.com	Mo–Fr 8:00–12:00; Mo 14:00–18:00; Do 14:00–16:00
+28,24	Physiotherapie	Bötzseestraße 119	Petershagen/Eggersdorf	398	3317	03341 3056742
+1	Zahnärztin Nadine Jänisch			360	3335			Mo, Mi 10:00–18:00; Do, Fr 10:00–14:00; Di 10:00–15:00
+24	Physio Vorstadt			363	3335			Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+44				358	3355
+87	OMCD e.V.	Sport- und Erholungspark 13	Strausberg	433	3367		omcd-strausberg.de
+35	Judohalle	Sport- und Erholungspark 7	Strausberg	407	3370
+39	Friedrich-Ludwig-Jahn-Halle	Sport- und Erholungspark 8	Strausberg	413	3377
+38,41	GSt. FC Strausberg e. V.			420	3378
+39	Ernst-Grube-Sporthalle	Sport- und Erholungspark 18	Strausberg	427	3383
+50				396	3384
+36				394	3384			Feiertag, Mo–So 7:30–21:00
+60	Schützengilde Strausberg	Sport- und Erholungspark 23	Strausberg	442	3391		http://www.schuetzengilde-strausberg.de
+39	Sport- und Erholungspark			414	3398		www.sep-strausberg.de
+38	Vereinsheim und KK-Stand	Sport- und Erholungspark 21	Strausberg	435	3403
+43,42,53,44	Sportwelt Strausberg	Sport- und Erholungspark 29	Strausberg	402	3406	03341 4208 0	http://www.sportwelt-strausberg.de
+49	CLIMB UP! - Bergwelt Strausberg	Sport- und Erholungspark 32	Strausberg	418	3426	0152 56788990	www.climbup.de/kletterfelsen-bergwelt-berlin/	Sa, So 10:00–19:00 Events auf Anfrage
+49	CLIMB UP! - Kletterwald Strausberg	Sport- und Erholungspark 32	Strausberg	404	3426	0152 56788990	www.climbup.de/kletterpark-strausberg/	März–Nov 10:00–19:00 Ende März bis Anfang November, nahezu täglich
+62	Go Paintball Adventure Park			416	4319		www.go-paintball.de
+44				464	9
+45				483	28
+0	Praxisgemeinschaft Dr. Kleina / Dr. Lück			508	101
+44				541	119
+44				542	149
+44				519	149
+45				533	168
+44				542	188
+44				525	423
+44				464	466
+44				451	471
+79,39	Cabuwazi	Otto-Rosenberg-Straße 2	Berlin	519	476		cabuwazi.de
+44				485	484
+44				464	501
+86	Schul- und SportJugendclub	Franz-Stenzer-Straße 39	Berlin	460	510
+45				513	512
+44				516	518
+45				476	521
+75	Outfaced Dance Studio	Marzahner Promenade 40	Berlin	454	521		outfaced-dancestudio.de
+41	Sportplatz Franz-Stenzer-Straße			470	526
+44				451	532
+46				525	539
+39	Sportplatz Walter-Felsenstein-Straße			533	539
+39	Kiezsporthalle Alfred-Döblin-Straße			515	541
+36	Bewegungspark			455	542
+46				538	544
+86	Rosa Interkultureller Frauentreff			460	546
+35	WingTsun			461	552
+35	Satori Kampfsportschule Berlin e.V			459	553
+40	Schwimmhalle im Freizeitforum Marzahn			470	556		www.freizeitforum-marzahn.com/schwimmhalle-sauna/
+44				501	557
+53	Kegelsportanlage			471	558
+86	Freizeitforum Marzahn			471	561		www.freizeitforum-marzahn.com	Mo–Fr 11:45–18:00; Sa 9:30–14:00
+72	Bezirkszentralbibliothek Mark Twain	Marzahner Promenade 54	Berlin	472	567	030 54704154	www.berlin.de/bibliotheken-mh/bibliotheken/bezirkszentralbibliothek-mark-twain/	Mo 10:00–19:30; Di 10:00–19:30; Mi 14:00–19:30; Do 10:00–19:30; Fr 10:00–19:30; Sa 10:00–14:00; Feiertag zu
+44				538	572
+44				467	581
+67	Skywalk Marzahner Promenade			468	586		www.degewo.de/mieterservice/angebote/skywalk
+44				542	596
+44				487	609
+45				544	611
+44				530	611
+50				517	615
+24	Die familiäre Praxis für Physiotherapie Martina Hirschfeld	Lea-Grundig-Straße 20		502	622	0305426799		Mo–Do 7:30–19:30; Fr 7:00–13:00
+40	Platsch Kinderbad			520	624		http://www.berlinerbaederbetriebe.de/125.html
+45				532	626
+45				542	628
+44				541	629
+45				525	635
+33	Fitness Inform			481	670		www.fitness-inform-berlin.de
+24	Gernold Peters	Rudolf-Leonhard-Straße 10	Berlin	508	674			Nach Vereinbarung
+1	MVZ Densante Marzahn	Rudolf-Leonhard-Straße 10	Berlin	507	675	030 2400066200	densante.de/standorte/zahnarztpraxis-marzahn/
+45				519	695
+44				510	696
+39	Berliner Sportclub Marzahn e. V.	Rudolf-Leonhard-Straße 15	Berlin	517	705
+44				455	708
+44				538	716
+44				486	716
+41	Sportanlage Schönagelstraße			496	717
+1	Joselowitsch dental			453	719	030 9317062	www.dr-zahnarzt.berlin	Mo 8:00–13:00, 14:00–19:00; Di 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–19:00; Fr 8:00–13:00
+0	Dr. med. Virginia Fusco	Blumberger Damm 245	Berlin	528	728	030 9317080	http://arzt-marzahn.de	Mo 8:00–13:00, Di 8:00–12:00, 14:00–18:00, Do, Fr 8:00–12:00; Feiertag zu
+1	Zahnarztpraxis Winter	Blumberger Damm 166		477	730	030 9321138	zahnarzt-winter-berlin.de	Mo–Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–12:00
+44				485	735
+24	Physiotherapie Brunner	Blumberger Damm 186	Berlin	510	742	030 69504841	physio-nbrunner.de	Mo, Mi 8:00–20:00; Di, Do 8:00–16:00; Fr 8:00–12:00
+45				504	749
+44				542	758
+44				516	758
+44				524	764
+86	Kinder- und Jugendhaus Bolle	Hohensaatener Straße 20/20A	Berlin	505	776		www.strassenkinder-ev.de/bolle0.html	Mo–Mi 13:00–18:45; Do, Fr 13:00–19:15; Sa 11:00–17:00; So zu
+44				524	788
+44				498	801
+44				520	805
+44				534	815
+44				496	820
+44				514	826
+45				514	827
+67	Kleiner Ahrensfelder Berg			545	833
+44				463	847
+45				486	891
+86	Kinder- und Jugendclub Tresor			460	894
+44				476	903
+33	CITI-Frauen-Fitness	Alte Hellersdorfer Straße 119		453	911			Mo–So 6:00–24:00
+45				485	913
+72	Mittelpunktbibliothek Ehm Welk	Alte Hellersdorfer Straße 125	Berlin	463	915	030 9989526	www.berlin.de/bibliotheken-mh/bibliotheken/mittelpunktbibliothek-ehm-welk/	Mo 13:00–19:00; Di 13:00–19:00; Mi 11:00–15:00; Do 13:00–19:00; Fr 11:00–15:00; Feiertag zu
+23	Familienpraxis am Kaufpark Eiche	Landsberger Chaussee 14	Ahrensfelde	489	923	030 51730017	familienpraxis-kaufpark.de
+23	Ärztehaus Eiche	Landsberger Chaussee 14	Ahrensfelde	489	923		www.aerztehaus-eiche.de
+11	Kardiologie Kopetschke	Birkenring 52	Ahrensfelde	512	931	030 9918093	kardiologie-kopetschke.jimdofree.com
+50				474	943
+23	Gesundheitszentrum "Am grünen Band"	Klausdorfer Straße 2	Berlin	451	944		gesundheitszentrum-am-gruenen-band.de	Mo–Fr 7:00–18:00
+46				461	964
+44				472	980
+45				472	981
+50				468	1005
+45				467	1011
+56	Islandpferdegestüt			502	1392		www.islandpferde-hoenow.de
+41	SG 47 Bruchmühle e.V.	Landsberger Straße 30	Altlandsberg	519	2765
+36				495	3300
+79	"Die Andere Welt Bühne" (ehemaliges "Wasserwerk" auf dem "Alten Postgelände")			488	3538		dieandereweltbuehne.de
+72	Heinrich-Mann-Bibliothek / Zweigbibliothek	Am Annatal 57	Strausberg	473	3637		strausberg.bibliotheca-open.de	Mo 10:00–12:00, 13:00–17:00; Di 13:00–18:00; Do 10:00–12:00, 13:00–18:00; Fr 10:00–12:00
+23	Ambulatorium			488	3643
+86	AWO Familienzentrum	Am Annatal 52a	Strausberg	478	3644	03341 44 89 077	www.familienzentrum-strausberg.de
+44				495	3654
+50				499	3671
+45				503	3672
+45				514	3678
+50				513	3681
+66	DDR & Nostalgie Museum	Am Haussee 3	Garzau-Garzin	495	4800
+46				487	4823
+53	Kangaroo’s Land	Hansastraße 236	Berlin	608	2
+44				634	17
+0	Dr. Darouich, Facharzt für Allgemeinmedizin	Zingster Straße 1A		637	37	030 9289109	http://lichtenbergpraxis.de	Mo 10:00–14:00, Di 12:00–16:00, Mi 12:00–16:00, Do 10:00–14:00, Fr zu, Sa zu, So zu
+15,16	Dr. med. Kathrin Görmer	Zingster Straße 1a		637	37	030 9285047
+1	Astrid Richter	Zingster Straße 1		635	39
+5	Praxis für Dermatologie Eicholtz & Börner	Zingster Straße 2		647	41		hautarzt-in-berlin.de
+1	Zahnärzte am Prerower Platz	Prerower Platz 12	Berlin	649	48	030 9280080	zahnaerzte-am-prerowerplatz.de
+31	Remass			643	54
+72	Anna-Seghers-Bibliothek	Prerower Platz 2	Berlin	650	61	030 92796410	www.berlin.de/stadtbibliothek-lichtenberg/standorte/anna-seghers-bibliothek/	Mo 9:00–19:00; Di 9:00–19:00; Mi 13:00–19:00; Do 9:00–18:00; Fr 9:00–18:00; Sa 9:00–19:00; Feiertag zu
+44				615	67
+4	Praxis für Kinder Sana MVZ Mühlengrund	Rotkamp 6	Berlin	614	93
+44				634	94
+45				641	123
+44				626	123
+46				619	137
+45				649	185
+44				614	223
+44				634	223
+44				624	234
+39	Sporthalle Seehausener Straße	Seehausener Straße 5	Berlin	619	253		lsb-berlin.net/service/sportstaetten/sportstaetten-details/sportstaette/sporthalle-seehausener-str/
+86	JFE Welseclub	Vincent-van-Gogh-Straße 36	Berlin	627	268		pad-berlin.de/jugend/jfe-welseclub.html
+44				649	269
+44				615	270
+46				617	273
+44				633	279
+36	Fitnessplatz Krugwiesen			618	290
+44				563	556
+45				581	572
+44				591	578
+44				572	593
+44				592	597
+45				576	600
+44				613	602
+23	Ärztehaus	Mehrower Allee 22	Berlin	555	613
+29	Zach Podologie			552	615	030 93494091	zach-podologie.de	Mo–Fr 8:00–13:00, 13:45–18:00
+44				588	620
+44				606	624
+44				648	630
+23	Ärztehaus Mehrower Allee	Mehrower Allee 34	Berlin	557	632
+44				553	643
+45				621	654
+44				586	664
+50	Wuhletalskatepark			606	670
+39	Sportplatz Wittenberger Straße			629	683
+41	FC Borussia berlin	Wittenberger Straße 48	Berlin	631	690
+54	Citygolf Berlin	Wittenberger Straße 50	Berlin	628	691	030 93497395	www.citygolfberlin.de	Mo–Fr 13:00–21:00; Sa–So 11:00–21:00
+44				645	692
+45				588	694
+44				590	697
+44				599	704
+11	Dr. med. Tilman Günther	Oberweißbacher Straße 7	Berlin	575	707	030 93 494456
+44				586	709
+44				604	725
+45				604	726
+44				575	735
+44				564	735
+44				588	739
+86	Blockhaus Rabenhorst			650	744
+44				629	749
+44				565	765
+45				581	767
+44				640	768
+49				639	816
+67	Großer Ahrensfelder Berg			563	818		www.berlin.de/sehenswuerdigkeiten/4678519-3558930-ahrensfelder-berge.html
+45				593	866
+67	Mega Observation Platform			597	942
+39	Erlengrundhalle	Zum Erlengrund 2	Altlandsberg	628	2197
+87	Heimatverein Altlandsberg			626	2238
+45				621	2240
+35	Yuukikai Karatedo	Poststraße 1	Altlandsberg	642	2252		www.yuukikai.de	Mo 16:00–20:00; Mi 19:00–20:00; Do 16:00–20:00
+56	Erlebnishof Wolfsland	Wolfshagen 1a		640	2523
+44				583	3294
+40	Strandbad Bötzsee	Altlandsberger Chaussee	Eggersdorf	583	3300		doppeldorf.de/freizeit-und-touristik/baeder-sportstaetten/strandbad-boetzsee/	Mo–So 10:00–20:00
+57	Strandbad Bötzsee - Bootsverleih			577	3311			Mai–Jun, Sep: Mo–Fr 11:00–18:00; Mai–Jun, Sep: Sa, So 10:00–18:00; Jul–Aug: Mo–Fr 11:00–18:00; Jul–Aug: Sa, So 10:00–18:00
+44				631	3660
+44				744	2
+44				710	13
+86	Nachbarschaftshaus im Ostseeviertel	Ribnitzer Straße 1b	Berlin	720	24
+40	Schwimmhalle Zingster Straße	Zingster Straße 16	Berlin	663	30	03022190011	www.berlinerbaeder.de/baeder/schwimmhalle-zingster-strasse/
+38,35	Judo Club 03 Berlin e.V. Hauptdojo	Ribnitzer Straße 1	Berlin	722	32	030 99271591	jc03.de	Mo, Di 17:00–20:00; Mi, Fr 16:30–20:00; Do 17:00–19:30
+86	Jugendclub Mikado	Egon-Erwin-Kisch-Straße 1A	Berlin	747	37
+44				685	45
+36				712	47
+73	Schostakowitsch-Musikschule	Wustrower Straße 26	Berlin	673	75		www.schostakowitsch-musikschule.de
+23	Gesundheitszentrum Prerower Platz	Prerower Platz 4	Berlin	651	75
+50				711	83
+14,10	Diabetes & Gefäßzentrum Ost - DGZO I Dr. Fiedler & Dr. Stützer	Wustrower Straße 20	Berlin	665	87			Mo–Fr 8:00–13:00, Mo–Di 14:00–18:00
+80	CineMotion	Wartenberger Straße 174	Berlin	662	89	030 9624 3100	cinemotion-kino.de/berlin/
+45				709	89
+44				710	92
+36				708	94
+33	Mrs. Sporty	Rostocker Straße 15	Berlin	745	96		www.mrssporty.de/club/berlin-wartenberg/
+86	Kinderzirkus CABUWAZI	Wartenberger Straße 175	Berlin	659	103		cabuwazi.de
+44				701	103
+44				731	111
+44				708	115
+45				676	126
+44				652	130
+45				651	132
+44				714	143
+75	Tanzschule Magic Dance			684	153
+73	Musikschule			685	155
+44				703	162
+38	Wartenberg Club - Bewegung			690	166
+35	Kimura Shukokai Karate			689	166		www.kimura-karate.de
+1	Ines Bergmann	Warnitzer Straße 28	Berlin	667	168	030 9290221	http://www.zahnarztpraxis-bergmann.de	Mo 8:00–16:00; Di 11:00–19:00; Mi 8:00–12:00; Do 11:00–19:00; Fr nach Vereinbarung
+35	Karate Schule			693	168
+0	Allgemeinärztin Annette Gurzynski	Neubrandenburger Straße 86	Berlin	721	173	0309288020
+50				709	178
+44				651	179
+24	Physiotherapie Egon Kasch	Warnitzer Straße 18	Berlin	674	181	030 92 90 00 69	http://www.physiotherapie-kasch.de/praxen.html	Mo, Mi 8:00–15:00; Di, Do 14:00–19:00
+44				706	182
+44				695	188
+44				717	192
+86	Begegnungsstätte Warnitzer Bogen	Warnitzer Straße 8	Berlin	666	194	030 9290284	http://www.vav-hhausen.de/SBS-Warnitzer-Bogen/sbst-warnitzer-start.html
+36				675	207
+50				672	208
+45				673	210
+44				672	212
+44				669	241
+23	Ärztehaus	Falkenberger Chaussee 134-136	Berlin	678	256
+44				669	296
+44				662	309
+44				681	309
+44				682	491
+46				684	491
+86	Jugendclub Wurzel	Dessauer Straße 1	Berlin	686	500
+56	Pferdehof Falkenberg	Hausvaterweg 51	Berlin	729	505		http://www.pferdehof-falkenberg.de
+1	Ärztehaus Marzahn-West	Schwarzwurzelstraße 1	Berlin	686	507
+44				683	513
+36				656	532
+44				674	572
+45				689	572
+44				690	582
+44				682	593
+41	Sportplatz Geraer Ring			660	597
+45				729	619
+44				730	623
+39	Schulturnhalle			701	625
+44				717	639
+37	Russische Sauna „Teremok“	Märkische Allee 388	Berlin	710	671	030 60930103	http://sauna-teremok.de
+36				667	675
+1	Zahnzentrum Ahrensfelde	Märkische Allee 408	Berlin	714	676	030 933 93 83	zahnzentrum-ahrensfelde.de	Mo 9:00–15:00; Di 9:00–19:00; Mi 9:00–18:00; Do 9:00–16:00
+31	Jidapa Thai-Massage			695	678
+86	Jugendfreizeiteinrichtung UNO			723	681	030 9323111	www.pad-berlin.de/standorte/index.php?option=com_k2&view=item&id=80&Itemid=243	Mo–Sa 12:00–19:00
+79	Berliner Tschechow Theater	Märkische Allee 410	Berlin	714	683
+44				723	685
+44				662	699
+45				660	699
+44				700	701
+44				722	702
+28,16	Praxis Julia Gräßer	Havemannstraße 24	Berlin	679	721	030 5770 5553 0	praxis.juliagraesser.de	Nach Vereinbarung
+1	VitaHaus Marzahn	Havemannstraße 24	Berlin	678	723		www.gewobag.de/fuer-mieter-und-mietinteressenten/mietangebote-finden/vitahaus-marzahn/
+75	Tanzschule Sieglinde Kotzur	Havemannstraße 17a	Berlin	685	729	0177 2834746	www.adtv-ahrensfelde.de
+72	Stadtteilbibliothek Heinrich von Kleist	Havemannstraße 17B	Berlin	683	740	030 9339380	www.berlin.de/bibliotheken-mh/bibliotheken/stadtteilbibliothek-heinrich-von-kleist/	Mo 13:00–18:00; Di 13:00–18:00; Mi 9:00–14:00; Do 13:00–19:00; Fr 9:00–14:00; Feiertag zu
+44				697	742
+44				664	747
+44				674	773
+44				655	926
+44				709	1164
+0	Allgemeinarzt	Mehrower Dorfstraße 8	Ahrensfelde	706	1171			Mo, Mi, Fr 8:00–13:00; Di, Do 14:00–18:00
+1	Marion Rosenberg	Berliner Straße 26	Altlandsberg	651	2254	033438 60005		Mo 10:00–12:00, 13:00–19:00; Di 7:00–10:00, 15:00–18:00; Mi 13:00–19:00; Do 8:00–15:00; Fr 8:00–12:00
+36				667	2297
+56	Reit & Freizeithof	Triftweg 1	Altlandsberg	719	2378	0178 7484295	www.reiterhof-altlandsberg.de
+56	Reiterhof Waldkante	Waldkante 3	Altlandsberg	691	2621	0173 4471226	waldkante.de
+68	FKK-Strand			668	3312
+44				696	3723
+1	Dr. med. Kerstin Kulse	Weinbergstraße 6	Strausberg	730	3744	03341 311059		Mo 8:00–16:00; Di 8:00–15:00; Mi 13:00–20:00; Do 13:00–19:00
+66	Stadtmuseum Strausberg	August-Bebel-Straße 33	Strausberg	721	3763		www.museen-brandenburg.de/206.0.html	Mai–Sep: Di–Fr 10:00–16:00; Sa–So 10:00–15:00; Okt–Apr: Di–Sa 10:00–15:00
+57	Bootsverleih Strausberg			744	3774		strausberger-baeder.de/bootsverleih-strausberg
+10,0	Saskia Richter	August-Bebel-Straße 28	Strausberg	723	3774	03341 22420		Mo, Mi, Fr 8:00–12:00; Di 9:00–12:00, 14:00–17:00; Do 8:00–13:00
+28	Praxis Roman Janda	August-Bebel-Straße 45	Strausberg	737	3779	03341 2013195
+28	Praxis Christiane Hegemann	August-Bebel-Straße 45	Strausberg	737	3779	0176 36322452
+29	Podologie Strausberg	August-Bebel-Straße 12		745	3793	03341 2014869
+44				747	3863
+1	Zahnarztpraxis Westphal	Hohensteiner Chaussee 100	Strausberg	740	3967		www.zahnarztpraxis-westphal.de	Mo, Di, Do 10:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+56	Ewaldhof GbR - Jürgen & Kirsten Ewald	Alt-Ruhlsdorf 14	Strausberg	689	4902
+44				767	22
+50	Skatetrapez Wartenberg			782	50
+45	Mannschafts-Trapez			789	80
+44				761	81
+86	Jugendclub Jump	Schweriner Ring 27	Berlin	775	94		jfejump.wordpress.com	Mo–Do 14:00–18:00
+46				774	96
+45				775	97
+46				775	119
+39	Wartenberger SV 1974			779	139
+45				779	145
+39	Jahnsportstätte Ahrensfelde			776	659
+10,11	Dr. med. Heiner Loos			784	704
+10,11	Immanuel MVZ Barnim	Ulmenallee 17	Ahrensfelde	784	705		mvz-barnim.immanuel.de/standort-ahrensfelde/praxis-fuer-kardiologie/	Mo 8:00–14:00; Di 10:00–16:00; Mi 8:00–14:00; Do 13:00–19:00; Fr 9:00–13:00
+28,16	Dipl.-Psych Sophia Müller			784	705	030 40574755
+36				762	741
+72	Ortsteilbibliothek	Lindenberger Straße 1b	Ahrensfelde	758	746			Mo 10:00–12:00; Di 15:00–19:00, Do 15:00–18:00; 1. Sa im Monat 10:00–12:00; Feiertag zu
+24	Physiotherapie			765	816
+44				776	835
+45				777	836
+56	Reitschule am Walde	Am Walde 1		757	1700
+22	Nachsorgeklinik am Straussee	Amselweg 8	Strausberg	808	3701	03341 34943 0	nachsorgeklinik.de
+40	Freibad Strausberg	Fichteplatz 1	Strausberg	750	3781		www.strausberger-baeder.de/freibad-strausberg
+44				760	3793
+29	Fachpraxis für Podologie	August-Bebel-Straße 50		755	3797	03341 3566321		Di–Do 10:00–19:00; Fr 10:00–16:00
+46				839	3802
+58	Tauchbasis "1A-Tauchcenter"	Wriezener Straße 2	Strausberg	830	3806		www.1a-tauchcenter.de
+70	Escape Room Ticking Clock			776	3807
+28	Psychologische Psychotherapeutin Verhaltenstherapie			773	3812			Termine nach Vereinbarung
+28,16	Praxis für Psychotherapie Dr. med. Anne Dietel	Große Straße 13	Strausberg	786	3814	03341 308 12 23	psychotherapie-dietel.de	Nach telefonischer Vereinbarung
+11	Kardiologie am Landsberger Tor			773	3817			Mo, Di 8:00–17:00; Mi 8:00–14:00; Do 8:00–14:30; Fr 8:00–13:00
+0,10	Marina Hebes - Fachärztin für Innere Medizin			773	3817			Mo, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–11:00
+24	physio area	Große Straße 61	Strausberg	797	3817
+23	Sana Tagesklinik Strausberg	Große Straße 38	Strausberg	819	3818
+33	fitbox			778	3818			Mo, Di, Do, Fr 8:00–19:00
+16	Psychiatrische Tagesklinik Strausberg	Große Straße 38	Strausberg	819	3819	03341 227 1313		Mo–Fr 7:30–16:00
+10,0	Internistische Praxis Ulrike Pilz	Große Straße 38	Strausberg	818	3819	03341 421477		Di–Do 8:00–12:30; Feiertag zu
+11	Kardiologische Facharztpraxis	Große Straße 38	Strausberg	819	3819	03341 421477	www.kardiologie-strausberg.de	Mo, Do 8:00–18:00; Di, Mi, Fr 8:00–14:00
+16	Psychiatrische Institutsambulanz (PIA)	Große Straße 38	Strausberg	819	3819	03341 227 1315		Mo 8:00–12:00, 13:00–16:00; Di 9:00–12:00
+24	Straus.Physio	Hegermühlenstraße 58	Strausberg	754	3822	03341 49 64 00	www.straus-physio.de
+72	Heinrich-Mann-Bibliothek Strausberg	Hegermühlenstraße 58	Strausberg	752	3823	03341 38 12 62	stadtbibliothek-strausberg.bibliotheca-open.de	Mo 13:00–18:00; Di, Do 9:00–12:00, 13:00–18:00; Mi 13:00–17:00, Sa 9:00–12:00; So, Feiertag zu
+34,33	Hormon Yoga			779	3824
+6	Augenarzt Dipl.-Med. Mohammed Bittar	Hegermühlenstraße 58	Strausberg	759	3825
+33	Clever Fit	Grünstraße 6	Strausberg	775	3825		www.clever-fit.com/fitness-studios/clever-fit-strausberg/	Mo–Fr 6:00–23:00, Sa–So 9:00–20:00
+1	Strausberg, Zahn B	Hegermühlenstraße 58	Strausberg	756	3825		zahn-b.de/praxisstandort/zahn-b-strausberg/
+39	Mehrzweckhalle Oberstufenzentrum	Wriezener Straße	Strausberg	846	3872
+38,41	FC Strausberg			846	3877
+46,41	Mühlenberghalle	Kirschallee 1 c	Strausberg	759	3891
+45				840	3904
+30,0	Praxis Dania Prütz - Fachärztin für Allgemeinmedizin, Naturheilkunde, Homöopathie und …	Otto-Grotewohl-Ring 2b	Strausberg	761	3925	03341 27539	praxis-dania-pruetz.de	Mo 13:00–19:00; Di, Mi, Fr 8:00–12:00; Do 13:00–18:00
+29	Wellnesstik	Philipp-Müller-Straße	Strausberg	835	3930	03341 2069844
+1	Zahnarztpraxis Dipl.-Stom. Rosiza M. Simowa, M.A.	Otto-Grotewohl-Ring 3	Strausberg	762	3931	03341 312128	www.zahnarztpraxis-simowa.de	Mo, Mi, Fr 7:00–12:00; Di, Do 13:00–19:00
+10,0,17,12	Ärztehaus Kastanienallee	Kastanienallee 34C	Strausberg	825	3940		www.aerztehaus-kastanienallee.de	Mo–Fr 8:00–16:00
+56	Reiterhof Groke	Lindenberger Straße 29	Ahrensfelde	851	600		http://www.reiterhof-groke.de
+56	Reitschule Petsch			949	1351
+40	Strausbad	Wriezener Straße 30a	Strausberg	851	3880	03341 3901019	www.strausberger-baeder.de/strausbad-strausberg/schwimmhalle	Mo 13:30–15:00, 19:00–21:00; Mi 16:00–21:00; Do 19:00–21:00; Fr 11:30–13:00, 16:30–21:00; Sa–So 10:00–17:00; Feiertag zu
+36				886	3882
+0	Praxis Dr. Gabriele Brömmer	Philipp-Müller-Straße 59	Strausberg	875	3942	03341 23185		Mo–Do 7:00–12:00; Fr 7:00–11:00; Mo, Di 15:00–18:00; Do 15:00–20:00
+79	Tanztheater Strausberg	Parkstraße 6	Strausberg	863	3962	03341 250387	www.tanztheater-strausberg.de
+0,10	Hausarztpraxis Birgit Hanisch	Prötzeler Chaussee 5	Strausberg	884	3998			Mo, Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr nach Vereinbarung; Sa, So, Feiertag zu
+22	Krankenhaus Märkisch-Oderland			888	4008
+23	Medizent I	Prötzeler Chaussee 5	Strausberg	893	4016		www.mvz-mol.de/standorte.htm&st=strausberg
+23	Medizent II	Prötzeler Chaussee 6	Strausberg	895	4024		www.mvz-mol.de/standorte.htm&st=strausberg
+44				938	4075
+45				924	4143
+72	Fachinformationsstelle Strausberg	Prötzeler Chaussee 20	Strausberg	949	4144	03341 58 1700		Mo 10:00–16:00; Di, Do 10:00–18:00; Mi 10:00–19:00
+66	Flugplatzmuseum			868	4181
+23	Gesundheitszentrum	Prötzeler Chaussee 8b	Strausberg	942	4206
+30,25	Praxis für Alternative Therapie und Osteopathie	Am Wald 2	Oberbarnim	949	4463
+38	SG Klosterdorf 75 e.V.	Straße zum Sportplatz 1A	Oberbarnim	903	4481
+0	Praxis am Dorfteich	Karl-Marx-Straße 34	Ahrensfelde	1019	209	030 863242260	www.praxis-am-dorfteich.de
+1	Dr. Marion Moisel	Alte Schulstraße 2	Ahrensfelde	986	229	030 94396073	http://moisel.eu	Mo–Di 8:00–18:00; Mi 8:00–15:00; Do 8:00–12:00, 15:00–18:30; Fr 8:00–14:00
+39	Turnhalle TSV Lindenberg	Ahrensfelder Straße 5	Ahrensfelde	1025	311
+46	Beachvolleyball			1005	324
+60	Bogensportanlage TSV Lindenberg			1002	333		www.tsvlindenberg.de
+72	Bibliothek	Kleine Bahnhofstraße 13	Ahrensfelde	1043	1161			Di 15:00–17:00
+0	Allgemeinarzt	Berliner Platz 3	Ahrensfelde	1022	1170	033394 579140		Mo 8:00–12:00; Di 13:00–18:00; Mi 8:00–12:00; Do 13:00–18:00; Fr 8:00–12:00; Sa–So zu
+66	Schulmuseum Blumberg			1022	1184
+45				1030	1225
+60	Bogenscheune “Bull's Eye”			972	1917
+44				967	1953
+44				1007	2584
+44				1007	3136
+56	Carmaque-Pferde-Hof Wesendahl			993	3178		www.camarguepferdehof.de
+68	Badestelle Ihlandsee			1045	3907
+56	Reitanlage Klosterdorf			977	4383		http://www.reitanlage-klosterdorf.de/reitverein.html
+69	Indoor-Spielplatz im Holland-Park			1209	445
+59	Eisbahn im Holland-Park	Dorftstraße 30	Panketal	1200	453			Mo–Do 9:00–19:00, Fr 9:00–22:00, Sa–So 9:00–19:00
+65	Holland-Park	Dorfstraße 30	Panketal	1212	453	030 515 654 0	www.hollandpark.de	Mo–So 9:00–19:00
+62	Kinder Karts im Holland-Park			1204	457			Mo–So 9:00–19:00
+66	Mühlenmuseum			1201	464			Mo–So 10:00–18:00
+69	Indoor-Spielplatz "Käsefabrik"			1204	465
+64	Dschungelhalle im Holland-Park			1201	466			Mo–Fr 10:00–18:00
+54	Abenteuer Minigolf	Dorftstraße 30	Panketal	1217	470			Mo–So 10:00–18:00
+24	Physiotherapie Arlett Franken	Eichenstraße 1	Werneuchen	1199	1733
+66	Radiomuseum Berlin in Brandenburg	Krummenseer Chaussee 27	Werneuchen	1161	1787	0163 8207377	radiomuseum.fred-frohberg-stiftung.de	So 12:00–18:00
+40,68	Badestelle am Haussee			1237	1796
+40,68	Badewiese Löhmer Chaussee			1242	1827	033398 81624
+45				1247	2612
+55	Golfpark Schloss Wilkendorf	Am Weiher 1	Altlandsberg	1184	4116	03341 330960	www.golfpark-schloss-wilkendorf.com
+44				1270	27
+44				1292	28
+45				1315	36
+45				1299	37
+44				1314	38
+44				1298	42
+44				1334	46
+23	Hochschulambulanz Charité Buch			1267	71
+22	HELIOS Klinikum Berlin Buch	Schwanebecker Chaussee 50	Berlin	1312	83	030 94010	www.helios-kliniken.de/klinik/berlin-buch.html
+1	Zahnarztpraxis Schwanezahn	Neue Kärntner Straße 2		1301	283	030 91202161	schwanezahn.de
+1	Zahnarztpraxis Insa Riechers	Wiener Straße 41	Panketal	1298	290
+39	SG Schwanebeck 98 e.V.	Dorfstraße 14e	Panketal	1294	479
+39	Schwanenhalle Schwanebeck	Dorfstraße 14e	Panketal	1292	480
+39	Sportmensa Schwanebeck	Dorfstraße 14e	Panketal	1295	482
+39	SG Schwanebeck 98 e.V. Sportplatz			1299	492
+44				1268	752
+63	Segel- und Elektroflugplatz Birkholz			1293	818		http://www.mv-reinickendorf.de
+36				1315	1052
+44				1315	1055
+45				1314	1055
+60	Bogenschützen Heleneau			1337	1345
+44				1284	1737
+45				1283	1739
+44				1283	1774
+72	Bibliothek Werneuchen			1312	2312
+73	Musikschule Werneuchen			1313	2313
+1	Dr. med. dent. Junghans		Werneuchen	1311	2324
+3	Redlin Sabine Dipl.-Med. Fachärztin für Gynäkologie und Geburtshilfe	Altstadt 17	Werneuchen	1321	2341	033398 90289
+1	Dr. med. dent. Carsten Fleischfresser	Ledebourstraße 7	Werneuchen	1257	2400
+27	Doreen Raschke Praxis für Sprachtherapie			1258	2405
+1	Dr. Mandy Mohwald			1343	2435
+46				1264	2592
+60	Korporative Schützengilde Werneuchen von 1848 e.V.	Reichweinstraße	Werneuchen	1276	2719		www.schuetzengilde-werneuchen.de
+44				1353	9
+1	Dr. K & K Zahnärzte	Alt-Buch 57	Berlin	1364	24	03094413544	dr-krause.jimdofree.com	Mo 8:00–17:00; Di, Do 12:00–20:30; Mi, Fr 8:00–12:00; Feiertag zu
+1	Dr. K & K Zahnärzte	Zepernicker Straße 56	Berlin	1411	127	0309490084	dr-krause.jimdofree.com	Mo 12:30–20:30; Di 7:00–19:00; Mi 8:00–20:30; Do 7:00–15:00; Fr 8:00–12:00; Feiertag zu
+72	Bibliothek Panketal	Genfer Platz 2	Panketal	1385	263
+5	Hautarztpraxis Dr. med. Norbert Behnke			1446	410	030 91142258	www.hautarzt-panketal.de	Mo 8:00–11:00, 17:00–19:00; Di 8:00–13:00, 14:00–16:00; Mi 8:00–13:00; Do 8:30–13:30; Feiertag zu
+30,25	Heilpraxis Anne Behnke			1446	411
+44				1427	442
+30		Kieler Straße 16	Panketal	1442	507
+56	Reiterhof Helenenau	Helenenauer Weg 10		1373	1366		www.helenenau.de
+62	Feld 10 Szenario Halle			1396	1834
+44				1377	2982
+26	Ergotherapie Katrin Adamski			1488	155	030 40908040	http://ergotherapie-in-panketal.de	Mo, Mi, Fr 8:00–16:00; Di, Do 8:00–18:00; Feiertag zu
+1	Zahnarztpraxis-Panketal	Heinestraße 52a	Panketal	1488	155	030 9444171		Mo, Mi 8:30–15:00; Di, Do 11:00–19:00; Feiertag zu; Fr 8:30–13:00
+10,14	Diabetis Panketal Dr.-Med. Kati Voigt	Heinestraße 49	Panketal	1493	161	030 40908690		Mo 14:00–19:00; Di 10:00–13:00, 15:00–18:00; Feiertag zu; Mi 7:30–12:30; Do 8:00–13:00
+1	Donat Krösche			1494	162			Mo 13:00–19:00; Di, Mi 8:30–12:00, 14:30–19:00; Do 8:30–12:00, 12:30–15:00; Fr 9:00–12:00, 12:30–15:00
+24	Marco Kalinke			1493	164
+3	Frauenarztpraxis Andra Bachnik			1497	166		www.frauenarztpraxis-panketal.de	Mo 8:00–11:00; Di, Do 8:00–11:00, 15:00–18:00; Feiertag zu
+27	Logopädie Lautstark	Bahnhofstraße	Panketal	1495	169	030 65838390	logopaedie-lautstark.de
+4	Dipl. Med. Marianne Kreibig	Bahnhofstraße 80	Panketal	1492	176	030 94798604	http://www.marianne-kreibig.de	Mo 14:00–18:30; Mi–Fr 10:00–12:30
+6	Augentagesklinik Panketal			1497	180	030 61794611	www.augen.de/standorte/panketal	Mo, Mi–Do 7:30–18:00; Di 7:30–16:00; Fr 7:30–13:00; Feiertag zu
+0	Walter Jacobi	Birkenallee 1		1548	183	030 9445703	www.hausarztpraxis-panketal.de
+23	Dr. Anja Rambow	Ahornallee 6	Panketal	1543	218			Mi, Fr 9:00–12:00; Di 9:00–13:00; Mo 9:00–12:00, 15:00–19:00; Do 16:00–19:00
+10	Dr. Doris Lampert			1542	219			Mo, Mi, Fr 9:00–12:00; Mo 15:00–19:00; Di 16:00–20:00; Do 16:00–19:00; Feiertag zu
+28	Wolfgang Nowak	Elisabethstraße 3	Panketal	1535	244
+0	Dr. med. Wolfram F. Scheller	Heinestraße 8	Panketal	1528	269
+44				1523	286
+33	Life Fitness Panketal			1469	318
+23	Dr. med. Margrit Nitschke	Oetztaler Straße 11	Panketal	1489	350
+38,60	SG Einheit Zepernick Sektion Sportschießen			1536	357		bogensport-zepernick.de
+46	SGEZ e.V. Abt. Volleyball			1521	358
+56	Zepernicker Pferdesportzentrum			1545	374		zepernicker-pferdesportzentrum.de
+31	Schönheits- und Gesundheitspflege Wedekind			1503	412	030 94419187		Mo–Fr 8:00–18:00; Feiertag zu
+30,25	Schmerzdoc Panketal			1546	417	030 209663366	www.schmerzdoc-panketal.de	Mo 10:00–17:00; Di–Do 8:00–14:00; Feiertag zu
+24,25	Juliette Rost			1533	421	030 94797760
+31	Nagel fein			1547	422	01520 6261528		Mo–Fr 8:00–18:00; 9:00–17:00; Feiertag zu
+31	Physiotherapie Max Uhlig			1483	423	030 94700720		Feiertag zu
+83	Vereinshaus KGA An der Dranse	Zelterstraße 63	Panketal	1516	639
+44				1519	640
+56	Reitanlage Elisenau	Alte Bernauer Straße 30		1464	970		www.reitanlage-elisenau.de
+56	Reithalle			1467	978
+62	Camp Heidekrug	Heidekrug 1	Prötzel	1481	3553		www.camp-heidekrug.de
+29	Kosmetische Fußpflege Manuela Hahne			1594	323	030 74924040
+72	Bibliothek Panketal			1599	331	030 945 111 90	panketal.bibliotheca-open.de
+44				1598	334
+24	PhysioVita			1585	335			Mo–Do 7:30–20:00; Fr 7:30–13:00; Feiertag zu
+4	Dr. Stephanie Lehmann			1585	335	030 89563098	http://www.kinderarzt-panketal.de	Mo, Mi, Fr 8:00–13:00; Di 10:00–16:00; Do 14:00–18:00; Feiertag zu
+27	Logo.Praxis Tina Walter-Stetefeld			1601	336	030 91704031	www.logopaedie-panketal.de
+30	Heilpraktikerin Katrin Schräpler - Schmerztherapie			1602	336	030 94419308	www.schmerztherapie.net
+24,25	Praxis Monika Kruschinski			1580	339		therapie-coaching-panketal.de/praxis-kontakt	Di 15:30–19:00; Mi 10:00–17:30; Feiertag zu
+26	Praxis Beate Müller			1580	340	030 94878598	http://ergotherapie-panketal.de	Mo–Do 8:00–18:00; Fr 8:00–15:00; Feiertag zu
+39	Gesu Vital			1606	344
+1	Kathrin Geschke			1566	350
+23	Dr. Lehr			1574	355	030 9446106		Mo, Do 8:00–11:00, 15:00–18:00; Di 8:00–10:00, 13:00–16:00; Mi, Fr 8:00–12:00; Feiertag zu
+23	Ärztehaus Zepernick	Schönower Straße 49	Panketal	1574	355
+1	Dr. Katharina Lehr			1574	355	030 9416674		Mo, Mi 12:00–19:00; Di, Do 8:00–13:30; Fr 7:30–11:30; Feiertag zu
+26	Ergotherapie Katrin Stolze	Schönerlinder Straße 60	Panketal	1558	356
+10	Arztpraxis Dr. med. Robert Ehrlich			1581	356	030 9445383		Mo–Fr 9:00–12:00; Mo 16:00–18:00; Feiertag zu
+39	Sporthalle Gymnasium Panketal			1582	390
+53	7 Lanes	Bernauer Straße 19	Panketal	1583	499
+24,25	Sylvia Lohse	Wilhelm-Weitling-Straße 29	Bernau bei Berlin	1625	821	03338 3599009	physio-lohse.de
+64	Kinderbauernhof Börnicke			1611	1317
+66	Gutshof Börnicke	Ernst-Thälmann-Straße 2b	Bernau bei Berlin	1631	1343
+66	Historische Landmaschinen-Ausstellung			1630	1350
+66	Historische Bügeleisen-Ausstellung			1628	1354
+44				1609	1417
+46				1608	1421
+45				1605	1426
+44				1638	1835
+38	SV RW Schönow e.V.	Schönerlinder Straße 25a	Bernau bei Berlin	1742	302	03338 709407	www.rot-weiss-schoenow.de	Do 17:30–19:00
+72	Bibliothek Schönow	Schönerlinder Straße 25a	Bernau bei Berlin	1743	305	03338 459536	www.bernau-bei-berlin.de/de/buergerportal/bildung/bibliotheken/bibliothek_schoenow.html	Mo 13:00–16:00; Di 10:00–12:00, 14:00–19:00, Do 10:00–12:00, 14:00–18:00
+39	Sportplatz Schönow			1748	307
+1	Odonto Zahnzentrum Bernau	Bernauer Allee 1	Bernau bei Berlin	1748	383		www.odonto.de	Mo–Do 9:00–19:00, Fr 9:00–14:00
+45				1665	523
+44				1671	531
+39	Kampfkunstschule Bernau	Friedenstaler Platz 32	Bernau bei Berlin	1716	532
+46				1671	537
+45				1748	713
+42,40,33	Sportforum			1729	738			Mo–So 8:00–22:00
+1	Zahnarztpraxis Dr. Arndt Kumpf	An der Tränke 18	Bernau bei Berlin	1739	738	03338 8888	www.zahnarzt-kumpf-bernau.de
+38,60	Schützengilde 1418 zu Bernau e. V.	An der Viehtrift 11	Bernau bei Berlin	1726	802	03338 708407	www.sgi1418.de	Di, Do 15:00–19:00
+86	Jugendtreff Dosto	Breitscheidstraße 43c	Bernau bei Berlin	1747	882	03338 5590	www.dosto.de
+67	Feuwerwachturm			1675	3888
+67	Feuerwachturm			1730	4897
+67	Aussichtsplattform			1831	214
+1	Dr. med. dent. Tim Lucke			1754	330
+24	Praxis für Physiotherapie Medenwald-Hecht	Dorfstraße 38c	Bernau bei Berlin	1758	367	03338 754943
+0	MVZ Schönow	Dorfstraße 38c	Bernau bei Berlin	1759	370	03338 3027	www.mvz-schoenow.de	Mo 9:00–11:00; Di 9:00–11:00, 15:00–17:00; Mi 9:00–11:00; Do 9:00–11:00, 15:00–17:00; Fr 9:00–11:00
+26	Praxis f. Ergotherapie Antje Eylers			1765	374	03338 702892	ergotherapie-barnim.de
+24	Physiotherapie Unrath	Dorfstraße 41	Bernau bei Berlin	1752	377	03338 709 66 38
+50	Skatepark Rehberge Bernau			1842	678
+45				1841	684
+86	Erich-Wünsch-Halle	Heinersdorfer Straße 52	Bernau bei Berlin	1752	746
+48,39	Sportplatz am Wasserturm	Oranienburger Straße 1	Bernau bei Berlin	1831	766	03338 365331
+45,47,41,48,46	Sporthalle am Wasserturm	Oranienburger Straße 1	Bernau bei Berlin	1828	777	03338 365331
+1	Zahnarzt Omar Shalabi	Karl-Marx-Straße 85	Bernau bei Berlin	1778	783
+75	Tanzclub Bernau	Weinbergstraße 3	Bernau bei Berlin	1767	817		www.tanzclub-bernau.de
+22	Immanuel Klinikum Bernau Herzzentrum Brandenburg	Ladeburger Chaussee 17	Bernau bei Berlin	1832	827			Immer offen
+27	Logopädie Bernau	Lohmühlenstraße 4	Bernau bei Berlin	1772	827
+21	Dialyse-Praxis			1824	830
+3	Frauenärztin Astrid Gottschalk	Ladeburger Straße 21	Bernau bei Berlin	1834	836			Mo–Do 8:00–10:30, 15:00–17:00
+23	Ärztehaus Bernau	Ladeburger Straße 21	Bernau bei Berlin	1835	838
+3	Frauenarztpraxis H. Eipper			1775	844	03338 8793		Mo–Di, Do 8:00–12:00, 15:00–19:00; Mi OP–Tag; Fr nach Vereinbarung
+29	Podologie Widike	Berliner Straße 52b	Bernau bei Berlin	1771	844	03338 73375
+1	Zahnarztpraxis Ch. Heumann			1774	844	03338 756078		Mo, Mi 8:00–14:00; Di, Do 11:00–19:00; und nach Vereinbarung
+22	Hausarztpraxis-Bernau	Berliner Straße 69	Bernau bei Berlin	1769	845
+66	Wolf-Kahlen-Museum			1790	847			Mi–So 15:00–18:00
+44				1782	848
+36				1779	849
+66	Henkerhaus	Am Henkerhaus 1	Bernau bei Berlin	1798	853			Sa, So 10:00–13:00, 14:00–17:00; Mo–Fr 9:00–12:00, 14:00–17:00; Feiertag 9:00–12:00, 14:00–17:00
+50				1838	855
+23	Ortho Bernau	Ladeburger Chaussee 71	Bernau bei Berlin	1826	858	03338 36970	www.ortho-bernau.de	Mo 9:00–13:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–16:00; Do 9:00–12:00, 14:00–18:00; Fr 8:00–13:00
+1,2	Zahnarztpraxis Dres. Weßlau & Kollegen	Jahnstraße 52	Bernau bei Berlin	1822	861	0333875270	www.wesslau-zahnaerzte.de	Mo–Fr 7:30–20:00
+23	Rollbergeck	Neuer Schulweg 12	Bernau bei Berlin	1830	866
+44				1818	867
+86	Offene Hütte	Kirchplatz 10	Bernau	1801	867	0157 7358 4258	www.kirche-barnim.de/handeln/jugend	Di 16:00–20:00
+39	Top Spin Bernau e.V.	Jahnstraße 51	Bernau bei Berlin	1816	868
+45				1818	869
+67	Aussichtsplatform			1793	870
+78	FRAKIMA			1759	880
+72	Stadtbibliothek Bernau	Breitscheidstraße 43 b	Bernau bei Berlin	1754	886	03338 763520	www.bernau.de/de/mein-bernau/bildung-soziales/stadtbibliothek/stadtbibliothek-bernau.html
+78	Treff 23	Breitscheidstraße 41a	Bernau bei Berlin	1756	886
+86	Stadtmauertreff	An der Stadtmauer 12	Bernau bei Berlin	1773	893
+1,2,8	Kiefernorthopädische Praxis	Rollenhagenstraße 4	Bernau bei Berlin	1820	906
+11,19	Hochschulambulanz Herz- und Gefäßchirurgie Hochschulambulanz Kardiologie	Berliner Straße 3	Bernau bei Berlin	1783	914
+15,16	Dipl.-Med. Thomas Badow	Berliner Straße 3	Bernau bei Berlin	1783	914	033385884		Mo–Di 8:00–12:00, 13:00–16:00; Do 8:00–12:00, 13:00–16:00
+15,16	Grit Lehmann	Berliner Straße 3	Bernau bei Berlin	1783	915	033383388180	neuro-bernau.de
+24	Praxis für Physiotheraphie Heike Henke	Berliner Straße 3	Bernau bei Berlin	1783	915	03338 760936	www.physiotherapie-heike-henke.de	Mo 9:30–20:00; Di 8:00–20:00; Mi 7:00–16:00; Do 8:00–20:00; Fr 7:00–15:30
+75	Ballettschule La Sylphide	Breitscheidstraße 13		1767	917	03338 6197118	ballettschule-bernau.de
+66	Steintor (Heimatmuseum Bernau)	Hussitenstraße 1		1785	920			Di–Fr 9:00–12:00, 14:00–17:00; Sa, So, Feiertag 10:00–13:00, 14:00–17:00
+2	Kieferorthopädie Dr. A. Orthey	August-Bebel-Straße 14		1804	925	03338 38562	www.kieferorthopaedie-bernau.de	Mo 8:00–18:30; Di 7:00–16:00; Mi 7:00–13:00; Do 13:00–18:30; Fr nach Vereinbarung
+40	Plansche	An der Plansche 7	Bernau bei Berlin	1809	931
+27	Logopädie Dr. Ulkrike Horbank	Ulitzkastraße 9	Bernau bei Berlin	1771	933	03338769098	www.sprachtherapie-bernau.de
+26	Ergotherapie am Bahnhof Bernau	Ulitzkastraße 9	Bernau bei Berlin	1771	934			Mo–Do 8:00–18:00, Fr 9:00–16:00
+34,35	Dojo Spielraum	Ulitzkastraße 9a	Bernau bei Berlin	1772	936		www.taiji-impuls-bernau.de
+24	Praxis für Physiothearapie Monika Neumann	Ulitzkastraße 9a	Bernau bei Berlin	1772	937	017634415778	www.kinderphysiobernau.de
+28	Kunsttherapie Katrin Brokow B.A.	Ulitzkastraße 9a	Bernau bei Berlin	1772	937
+80	Filmpalast Bernau	Börnicker Chaussee 1	Bernau bei Berlin	1762	959		filmpalast-bernau.de
+33	Clever fit			1765	961
+45				1774	995
+79	Amphitheater			1809	1038
+73	Musikschule Barnim	Schönfelder Weg 10	Bernau bei Berlin	1771	1038		musikschulebarnim.de
+46				1815	1045
+44				1793	1049
+44				1820	1053
+44				1805	1055
+36				1815	1056
+45				1775	1083
+68	Badestelle Gamensee			1785	3522			Mo–So 7:00–22:00
+66	Museumseisenbahnverein Sternebeck			1768	4966
+67	Aussichtsplatform Schönower Heide			1858	160		www.berlin.de/forsten/walderlebnis/schoenower-heide/
+38	"FSV Bernau e.V."	Johann-Friedrich-A.-Borsig-Straße 13	Bernau bei Berlin	1855	643		http://www.fsvbernau.de
+36				1866	848
+56	Reitverein Integration Ladeburg e.V.	Pankstraße 21	Bernau bei Berlin	1872	1037	0152 559 056 45	www.integrationsreitenbernau.de
+44				1863	1110
+63	Modellflugplatz			1886	1355
+67	Malerblick			1878	3638
+66	Atombunker Harnekop	Lindenallee 1	Prötzel	1932	4778		http://www.bunker-harnekop.de
+66	NVA-Museum Harnekop	Lindenallee 2	Prötzel	1937	4817	033436 37765	www.nva-harnekop.de
+66	Autopark Harnekop	Lindenallee 3	Prötzel	1932	4832		http://autopark-harnekop-nva.npage.de
+66	NVA-Museum	Lindenallee 4	Prötzel	1912	4879		www.nva-harnekop.de
+38,61	SV Grün-Weiß Bernau Waldfrieden 1951 e.V.	Franz-Mehring-Straße 8a	Bernau bei Berlin	2050	466		http://www.billardkegelverband.de/de/Vereine/KFA-Barnim/Bernau/SV-Gruen-Weiss-Bernau-Waldfrieden-1951-eV.html
+56	Pferdehof Papke	Rüdnitzer Straße 21	Bernau bei Berlin	2040	898		www.pferdehof-papke.de
+56	Reitstall Verworner			2048	957		www.reitstall-verworner.de
+62	Speedracer e. V. Motodrom Bernau			1977	1207
+44				1985	1560
+36				2037	3868
+44				2067	424
+40	Freibad Waldfrieden			2072	461
+39	Turnhalle Waldfrieden	Hans-Wittwer-Straße 28	Bernau bei Berlin	2071	472
+46				2066	473
+38,41	SV Blau-Weiß Ladeburg	Am Wasserturm 4a	Bernau bei Berlin	2055	842		www.blau-weiss-ladeburg.de
+62	MB Paintball			2076	3134			Mo–So 9:00–18:00
+66	Bunker Ladeburg			2181	1006		www.bunker-ladeburg.de
+72	Bürger-Bibliothek Rüdnitz			2220	1303			Mo–Fr 16:00–18:30
+44				2207	1306
+56	Reitanlage Rüdnitz	Bahnhofstraße 21	Rüdnitz	2175	1401		http://www.xn--reitanlage-rdnitz-e3b.de
+72	Bibliothek in der alten Scheune			2282	920			Mo, Fr 15:30–17:00
+64	Kleintierzoo		Lobetal	2261	934
+44				2283	965
+56	Reiterhof Brunow	Heckelberger Straße 6	Heckelberg-Brunow	2306	3672		reiterhofbrunow.de
+75	Festscheune Mühlenhof			2389	3377		festscheune-muehlenhof.de
+66	Militärhistorisches Sonderobjekt 301 Wollenberg e.V.			2409	4618		http://www.bunker-wollenberg.eu
+38,41	SV 1969 Melchow/Grüntal e.V.	Am Postweg 5	Sydower Fließ	2521	2279		sv-1969-melchow-gruental.de
+66	Fachwerkkirche Tuchen	Kirchstraße 12	Breydin	2545	2878		http://www.fachwerkkirche-tuchen.de
+39	SV Titania Kruge			2516	3813
+39	Bogenparcours Torgelow (Mark)			2540	4542		www.bogenparcours-torgelow-mark.com
+56	Stutenstall Elchniederung	Wandlitzer Straße 16	Wandlitz	2582	241
+44				2571	312
+46				2575	320
+1	Kordula Wichmann	Rudolf-Breitscheid-Straße 1a	Biesenthal	2623	1487			Mo, Mi, Do 8:00–13:00, 15:00–19:00; Di, Fr 8:00–13:00; Sa, So, Feiertag zu
+24		Rudolf-Breitscheid-Straße 1c	Biesenthal	2620	1492
+44				2617	1523
+84	Anglerverein „Petri-Jünger“ e.V.			2553	1555	0173 237 3308	http://www.biesenthaler-anglerverein.de
+84	Angelverein „Lange Rute“ e.V.			2568	1585	03337 407 51	http://www.angelverein-langerute.de
+74	Gemischter Chor Biesenthal e.V.			2561	1650	03337 22 37
+78	Kulturbahnhof Biesenthal	Bahnhofsplatz 1	Biesenthal	2551	1740		www.bahnhof-biesenthal.de
+27	Praxis für Sprachtherapie	Bahnhofsplatz 1	Biesenthal	2552	1741		http://www.xn--logopdie-biesenthal-kwb.de
+44				2583	2834
+40,68	Strandbad Wukensee			2744	1117		strandbad-wukensee.com
+1	Ingrid Praus	Ruhlsdorfer Straße 4	Biesenthal	2674	1174
+1	Brigitte Corsing	Ruhlsdorfer Straße 4	Biesenthal	2673	1175
+23	Silvia Baumgart	Ruhlsdorfer Straße 4	Biesenthal	2674	1175
+23	Ärztehaus Biesenthal	Ruhlsdorfer Straße 4	Biesenthal	2674	1175
+24	Carmen Möhwald	Ruhlsdorfer Straße 4	Biesenthal	2672	1176
+23	Irene Warmuth	Ruhlsdorfer Straße 4	Biesenthal	2673	1177
+67	Kaiser-Friedrich-Turm			2680	1267			Apr–Okt: Mo–So 9:00–19:00
+66	Heimatmuseum	Am Markt 1	Biesenthal	2655	1315	03337 31 62	biesenthal.de/?p=ku	Do 10:00–12:00; sowie nach Vereinbarung
+26	Jana Gebhardt	August-Bebel-Straße 19	Biesenthal	2665	1349			Nach telefonischer Vereinbarung
+72	Stadtbibliothek Biesenthal	August-Bebel-Straße 19	Biesenthal	2665	1352	03337 451 007	biesenthal.de/?p=bi,bib.htm	Mo 13:00–16:00; Di, Mi 13:00–18:00; Do 10:00–17:00
+0	Dipl. med. Annelore Pagel	Bahnhofstraße 154	Biesenthal	2663	1423		www.arztpraxis-pagel.de	Mo–Fr 8:00–11:00, Mo 15:00–18:00
+45				2679	1447
+50				2664	1451
+86	Kulti Biesenthal	Bahnhofstraße 152	Biesenthal	2662	1453	03337 41770	http://www.kulti-biesenthal.de	Di–Do 14:00–19:00; Fr, Sa 14:00–20:00
+85	Verein für Deutsche Schäferhunde OG - Melchow			2713	1935
+60	Schießsportanlagen Prenden	Am Stromberg 27a		2834	375
+55	Golfclub Prenden	Waldweg 3	Wandlitz	2848	681		www.golfplatz-prenden.de
+39	In den Wukuhlen			2751	957		www.mc-klosterfelde.de
+56	Reiterhof Biesenthal	Kirschallee 10	Biesenthal	2769	1405	03337 430790	www.reiterhof-biesenthal.de
+44				2801	2600
+64	Wildgehege			2876	548
+86	das-gut.org		Falkenberg	2934	4359		das-gut.org	Apr–Okt Fr–So 10:00–18:00
+67	Bismarckturm Bad Freienwalde			2923	4885			Apr–Okt: Di–So, Feiertag 10:00–17:00
+67	Lug ins Land			2981	4533
+46				3102	22
+40,68	Badestelle Kleiner Lottschesee			3102	28
+68	Badestelle Schwärzesee			3122	2232
+60	Schießplatz "Leuenberger Wiesen"			3109	3425		http://www.schuetzenbund-oberbarnim-ev.de
+41	SV Tornow 90			3138	3797
+67	Liebenstein			3149	4415
+68	BeachZone Ruhlsdorf			3198	730
+87	Feriendorf Dorado	Eiserbuder Weg 12	Marienwerder	3238	742	03339 57199910	http://www.feriendorf-dorado.de
+57,40	Ruhlesee			3214	750
+46				3230	760
+44				3197	769
+46				3197	777
+58	Tauchbasis "Tauch In"			3198	800	033397 22558	http://www.tauchin.de
+64	Schilderwels, Guppy, Ringelhand-Garnele			3231	2802
+64	Beo, Loris, Tigerpython, Flughunde, Graue Erdnatter, Beulenkrokodil, Grüner Leguan			3231	2803
+64	Zoologischer Garten Eberswalde	Am Wasserfall 1	Eberswalde	3230	2830	03334 227 33	http://www.zoo.eberswalde.de	9:00–Sonnenuntergang
+42	Eberswalder Tennis-Club			3247	3022		www.eberswalder-tennis-club.de
+44				3247	3095
+45				3248	3095
+46				3205	3201		www.osv-eberswal.de
+44				3203	3206		www.osv-eberswal.de
+38,39	Ostender Sportverein Eberswalde e.V.	Bernauer Heerstraße 59	Eberswalde	3205	3207		www.osv-eberswal.de
+36				3221	3217
+66	Luftfahrtmuseum Finowfurt	Museumsstraße 1	Schorfheide	3329	1770	03335 7233	luftfahrtmuseum-finowfurt.de	1. Apr–31. Okt: Di–So 10:00–17:00
+44				3330	2446
+87	WBG Vereinshaus			3307	2544
+50				3282	2638
+24,29	P & P Liedke Physiotherapie & Podologie	Spreewaldstraße 2	Eberswalde	3283	2649	03334 34491	physiotherapie-eberswalde.de	Mo–Do 8:00–20:00; Fr 8:00–14:00; Feiertag zu
+39	SV Medizin Eberswalde e.V.	Schorfheidestraße 30	Eberswalde	3322	2656
+75	Tanzhaus Eberswalde			3331	2693		www.tanzhaus-eberswalde.de
+78	Zainhammermühle			3255	2899		www.diemuehle.de
+22	Werner Forßmann Krankenhaus	Rudolf-Breitscheid-Straße 100	Eberswalde	3287	2906	03334690	www.glg-gesundheit.de/krankenhaeuser/glg-werner-forssmann-klinikum-eberswalde/
+33	TheosGym	Am Krankenhaus 21	Eberswalde	3302	2953	0176 66630236	www.theosgym.de	Immer offen
+53	Kegelbahn am Fritz-Lesch-Stadion	Am Stadion 1a	Eberswalde	3295	2996		eberswalder-sportclub.de/kegeln/
+45				3301	3013
+38,41	FSV Lok Eberswalde e.V.	Alfred-Dengler-Straße 11	Eberswalde	3303	3018		navonne.lokeberswalde.de
+1	Claudia Rohde			3332	3041	03334 22635	www.claudia-rohde-zahnmedizin.de/standorte/eberswalde/
+34,33	Juhu endlich yoga			3311	3086			Mo 18:00–20:15; Mi 18:00–19:00
+1	Silke Zech	Rudolf-Breitscheid-Straße 6	Eberswalde	3317	3093	0333422105
+0	Dr. med. Konstantin Zellmer (Facharzt für Allgemeinmedizin)	Karl-Liebknecht-Straße 2	Eberswalde	3322	3096	03334 212983		Mo 8:00–15:00; Di–Mi 8:00–13:00; Do 13:00–18:00; Fr 8:00–11:00
+23	Dagmar Juncken	Rudolf-Breitscheid-Straße 2	Eberswalde	3320	3096	03334212447
+23	Andreas Hering + André Hasenbein			3322	3097
+23	Jacqueline Stampka & Nikolai Staufenbiel			3322	3097
+3	Silke Großmann			3322	3097
+15	Petra Rybarczyk			3322	3097
+10	Petra + Thomas Krüger	Ludwig-Sandberg-Straße 4	Eberswalde	3323	3098	0333423403
+7	Ralf Hoffmann	Ludwig-Sandberg-Straße 4	Eberswalde	3323	3098	03334212100
+10	Martina Otto	Ludwig-Sandberg-Straße 4	Eberswalde	3322	3098	03334278333
+10	Anke Sommer			3322	3098
+15	Susanne Kruopis			3322	3098
+23	Dirk-Amelung-Haus	Ludwig-Sandberg-Straße 4	Eberswalde	3322	3098
+23	Rita Röthke			3322	3099
+23	Dr. med. Anna-Friederike Groß	Ludwig-Sandberg-Straße 4		3323	3099	03334 3892191
+8,19	Praxis Dr.med. Anna-Friederike Groß Fachärztin für Orthopädie und Unfallchirurgie	Ludwig-Sandberg-Straße 4		3323	3099	03334 3892191
+5	Birgit Berendt	Ludwig-Sandberg-Straße 4	Eberswalde	3323	3099	03334212822		Mo, Do 8:00–11:30, 14:00–18:00; Di 8:00–11:30; Mi, Fr 8:00–12:30
+30	Judith Grützke	Ludwig-Sandberg-Straße 4	Eberswalde	3323	3099	03334288013
+6	Liane Hartmann	Ludwig-Sandberg-Straße 4	Eberswalde	3322	3099	03334212449
+30	Sabine Reimann	Ludwig-Sandberg-Straße 4	Eberswalde	3322	3099	0333433076
+87	Haus Sozialer Integration	Eisenbahnstraße 86	Eberswalde	3339	3100		www.hsi-ev.de
+15	NEUROPRAXIS LILIENFEIN			3315	3109
+75	Tanzsalon Zippel			3335	3133
+1	Dr. Trautmann & Dr. Liebenow	Puschkinstraße 14	Eberswalde	3332	3134	03334 22104	www.zahnarzt-eberswalde.de	Mo, Di 8:00–12:00, 13:30–18:00; Do 8:00–12:00, 13:30–19:00; Mi, Fr 8:00–12:00
+45				3307	3136
+72	Stadtbibliothek Eberswalde	Puschkinstraße 13	Eberswalde	3330	3137	03334 64 420	www.eberswalde.de/Bibliothek.1721.0.html	Mo 14:00–18:00; Di 10:00–18:00; Mi zu; Sa 10:00–14:00; So zu; Do 10:00–18:00; Fr 14:00–18:00
+44				3308	3138
+86	Bürgerbildungszentrum Amadeu Antonio	Puschkinstraße 13	Eberswalde	3330	3139		www.eberswalde.de/start/bildung-und-soziales/buergerbildungszentrum-amadeu-antonio
+28				3329	3143		ppp-eberswalde.de
+3	Pia Müller			3344	3148
+10	Heiko Müller			3344	3148
+24	BeautySpa			3345	3155
+28	Praxisgemeinschaft York			3344	3155
+72	Hochschulbibliothek	Friedrich-Ebert-Straße		3334	3169
+44				3327	3173
+61	Studentenclub	Schicklerstraße 1	Eberswalde	3326	3184		myspace.com/studentenclubeberswalde	Mi–Fr 20:00–1:00
+24	Mai-Villa			3307	3188		www.mai-villa.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
+1	Zahnarztpraxis Leukhardt	Kirchstraße 8	Eberswalde	3321	3195	03334287243	zahnarztpraxis-leukhardt.de	Mo–Do 8:00–19:00; Fr 8:00–13:00
+45				3266	3197			8:00–20:00
+66	Museum Eberswalde			3345	3201		www.museum-eberswalde.de	Di–Fr 10:00–13:00, 14:00–17:00; Sa 10:00–13:00; So 13:00–17:00
+67	Aussichtspunkt am Drachenkopf			3293	3220
+1	Christian Brauns	Breite Straße 15	Eberswalde	3315	3239	03334 212134	http://www.zahnarzt-brauns.de	Mo 7:00–16:00; Di, Do 7:00–18:00; Mi, Fr 7:00–12:00
+0	Hausarztpraxis Dashti	Am Paschenberg 30	Eberswalde	3281	3266	03334 6358278	www.hausarztpraxis-dashti.de	Mo 8:00–12:00, 13:00–17:00; Di, Mi, Fr 8:00–12:00; Do 11:00–16:00; Akutsprechstunde: täglich jeweils in der ersten Sprechstunde
+32	Geburtshaus Eberswalde	Saarstraße 64	Eberswalde	3337	3434		www.geburtshaus-eberswalde.de
+78	Kultur-Konsum			3338	4296
+66	Motorrad Museum Marienwerder	Klandorfer Straße 13	Marienwerder	3444	979	01723806453
+1	Zahnarztpraxis Antje Wesch	Klandorfer Straße 58		3426	993	03335 326958	www.arzt-auskunft.de/arzt/zahnaerztin/marienwerder/antje-wesch-1813451	Mo, Do 9:00–14:00; Di–Mi 14:00–18:00; Fr 9:00–12:00
+50				3411	1965
+38,57	SV Stahl Finow e. V. Kanu	Altenhofer Straße 55	Eberswalde	3444	2240	017631329666	www.kanu-finow.de	Mo–Fr 16:00–18:00
+30	Marion Tründelberg	Altenhofer Straße 81	Eberswalde	3395	2306	03334352918	http://www.netzwerk-natuerlichheilen.de/Persoenlich_BAR/Truendelberg_Marion.php
+39	Sporthalle der Grundschule Finow	Bahnhofstraße 20	Eberswalde	3369	2321
+44				3382	2335
+66	Wäschereimuseum Targatz	Angermünder Straße 20	Eberswalde	3437	2391	03334 38327 40	waescherei-eberswalde.de/waeschereimuseum-eberswalde/	Mo–Do 7:00–16:00; Fr 7:00–13:00
+45				3379	2392
+39	Sporthalle Finow	Fritz-Weineck-Straße		3374	2403
+67	Schleuse Wolfswinkel			3421	2570
+33	Fitness Company			3396	2636
+69	Indoor-Kinderspielwelt Fitolino	Coppistraße 1g	Eberswalde	3439	2662	03334 207450	fitolino.de
+39	Fit & Fun Sport- und Gesundheitspark	Coppistraße 1e	Eberswalde	3441	2666
+55	Disc Golf Parcours			3426	2703
+87	Exil	Am Bahnhof Eisenspalterei	Eberswalde	3420	2716		http://www.exil-eberswalde.de
+65	Familiengarten Eberswalde	Am Alten Walzwerk 1		3437	2728	03334384910	www.familiengarten-eberswalde.de	Apr–Okt: Mo–So 10:00–18:00
+79	Freilichtbühne			3432	2729
+46				3444	2729
+67	Großer Montagekran			3426	2742		www.familiengarten-eberswalde.de/attraktionen/montage-eberkran/
+38,41	Bernhard-Hensch-Haus			3384	2778
+38	FV Preussen Eberswalde			3386	2778
+40	baff-bad	Heegermühler Straße 69a	Eberswalde	3382	2784		www.baff-bad.de	Mo–Fr 7:00–21:00; Sa 8:00–21:00; So, Feiertag 10:00–17:00
+47	Sportzentrum Westend	Heegermühler Straße 69a	Eberswalde	3380	2791
+73	Private Musikschule Eberswalde			3363	2864
+80	Movie Magic Eberswalde	Heegermühler Straße 25	Eberswalde	3364	2868	03334239764	http://www.kino-eberswalde.de	30 Minuten vor Beginn der ersten Vorstellung
+86	STINO	Heegermühler Straße 2	Eberswalde	3354	2958			Di–Fr 13:00–19:00
+1,2	LB1	Leibnizstraße 1b	Eberswalde	3377	3095		lb1-eberswalde.de
+1	Matthias Müller			3376	3096
+26	Feldt & Kochmann	Leibnizstraße 1b	Eberswalde	3377	3098
+33	FitnessStudio Colosseum	Bergerstraße 10	Eberswalde	3351	3131	0333429203	www.colosseum-eberswalde.com	Mo–Mi, Fr 8:00–21:30; Do 14:00–21:30; Sa–So, Feiertag 9:00–15:00
+23	GLG-Ärztehaus	Georg-Friedrich-Hegel-Straße 20	Eberswalde	3402	3138		www.glg-gesundheit.de/standorte/medizinische-versorgungszentren-und-praxen
+45				3403	3148
+44				3401	3160
+44				3395	3171
+57	Triangel Camping	Dorfstraße 31	Niederfinow	3405	4002	033326 704307	camping-niederfinow.de	Apr–Okt:8:15–10:30, 12:00–13:30, 14:30–20:30
+45				3539	179
+57	Bootshaus Lotti	Am Finowkanal 4	Marienwerder	3452	430		www.bootshaus-lotti.de	Rund um die Uhr online Buchung
+57	Wasserwanderrastplatz Finowfurt	Erzbergerplatz 2	Finowfurt	3460	1815	0160 9333 7942	bootsverleih-schorfheide.de
+46				3453	2233
+66	Wasserturm Finow	Am Wasserturm 2	Eberswalde	3473	2246		wasserturm-finow.de	Sa, So, Feiertag 10:00–17:00
+33	Project Barnim by Fitnesspoint1	Altenhofer Straße 13a	Eberswalde	3486	2271	03334 306 33 3	www.project-barnim.de
+0,10	Markus & Winnie Winkler	Rosa-Luxemburg-Straße 6	Eberswalde	3482	3138	03334 212992
+45				3466	3174
+44				3494	3181
+22	Martin-Gropius-Krankenhaus	Oderberger Straße 8	Eberswalde	3454	3283	03334530	www.glg-mbh.de/Martin-Gropius-Krankenhaus.15.0.html
+66	Infozentrum	Hebewerkstraße 70a	Niederfinow	3483	4410		schiffshebewerk-niederfinow.com/infozentrum/
+57	TiBo Kanushop & Bootsverleih	Kanalstraße 11	Wandlitz	3567	46	033395 70099	www.am-langen-troedel.de
+30	Erdenengel – Praxis für Energiearbeit und Klangtherapie	Alfred-Nobel-Straße 1, Haus 20	Eberswalde	3555	2747	0160 5774991	erdenengel-kathleen.de
+38,57	Eberswalder SV Empor e.V. Kanu	Wassertorbrücke 3	Eberswalde	3571	3345		kanu-eberswalde.de
+44				3578	4528
+45				3614	4731
+23	Cornelia Rünzel			3668	2492
+78	Schloss Lichterfelde	Britzer Straße 3	Schorfheide	3676	2507
+53,41	SV Lichterfelde e.V.	Oderberger Straße 33	Schorfheide	3692	2518
+24	Physiotherapie Michel Spitzer			3741	3206		www.physiospitzer.de	Mo–Fr 7:00–15:00
+39	Turnhalle Max-Kienitz-Schule			3760	3140
+0	Wencke Hoffmann	Waldstraße 1	Britz	3779	3194
+44				3830	3744
+56	Reiterhof Blütenberg	Blütenberg 1	Blütenberg	3890	2721	0172 9048959
+56	Ponyhof Britz	Kirchstraße 5	Britz	3860	3150
+66	Kloster Chorin			3930	3840
+67	Aussicht Choriner Knack			3903	3896
+45				3955	1425
+44				3955	1426
+67	Askanierturm			4040	1500
+0	Dr.med. R. Schrambke			4099	283
+10	Arztpraxis Peter Schrambke			4098	283
+66	Jagdschloss Groß Schönebeck	Schloßstraße 7	Schorfheide	4050	315	033393 65272	jagdschloss-schorfheide.de
+66	Museumsscheune			4057	317
+0	Dr.med. Wilhelm Röck			4063	320
+1	Victoria Peukert			4057	329	033393 524		Di 10:00–19:00; Do 9:00–15:00
+57	Bootsverleih – Campingplatz Berolina am Werbellinsee			4061	1579		www.berolina-camping.de
+46				4110	1669
+46				4133	2070
+36				4134	2085
+57	Bootshaus Am Breten	Altenhofer Dorfstraße 3	Schorfheide	4142	2099		http://www.altenhof-werbellinsee.de
+46				4111	3008
+67	Stabhüttenbrücher			4144	3706
+32	Cordula Brockmann			4122	4608
+49	Kletterwald Schorfheide			4223	495		www.kletterwald-schorfheide.de
+64	Wildpark Schorfheide	Prenzlauer Straße 16	Schorfheide	4199	582	033393 658 55	http://www.wildpark-schorfheide.de	Feiertag, Mo–So 9:00–19:00
+64	Wildgehege			4216	1662
+40,68	Badestrand			4174	2163
+57	Bootshaus an der EJB	Joachimsthaler Straße 20	Schorfheide	4197	2226
+58	Tauchbasis EJB (Wasserrettungspunkt 1-16)			4210	2244
+44				4221	2255
+46	Beach- und Vollyball			4217	2259
+45	Fun-Court			4280	2238
+67	Diebelsee			4266	2390
+78	Kult-Ur-Scheune Schönhof	Schönhof 6-7		4258	3059	03334 429292	spilwut.de/schoenhof-spilwut.html
+40,68	Badestelle Großer Glasowsee			4498	79
+46				4524	2209
+38,84	Angelverein "alter Barsch"			4515	3366			Immer offen
+78	Hörspielbahnhof			4638	2547		http://www.hoerspielbahnhof.de
+39	Waldsportanlage SC Althüttendorf			4633	2977
+44				4643	3051
+67	Drebitzberg			4604	4380
+67	Wasserturm BIORAMA-Projekt	Am Wasserturm 1	Joachimsthal	4717	2535	033361 64931	http://www.biorama-projekt.org	Mai–Okt Do–So, Feiertag 11:00–18:00
+54	Peter Pans Indoor Abenteuer			4746	2558		www.bungis.de/peter-pans-indoor/
+54	BUNGIS Adventure Golf			4692	2641
+40,68	Badestelle			4720	2668
+46				4717	2669
+67	Naturbeobachtungsstation Grimnitzsee "Eulenturm"			4672	3067
+65	Geopark Eiszeitland am Oderrand Sperlingsherberge			4733	3589			Immer offen
+44				4701	4824
+53	Hotel Wenzelhof - Kegelbahn	Schönebecker Straße 24	Joachimsthal	4763	2383	033361 6290	http://www.infotheken.net/Hotel-Wenzelhof/
+44				4792	2416
+50				4789	2417
+86	Kulturhaus Heidekrug 2.0	Brunoldstraße 1	Joachimsthal	4763	2424	033361 645 4848	http://www.heidekrug.org
+0	Kochetkova			4776	2443		www.praxis-kochetkova.de
+0	Barbara Ehm			4759	2462	033361 70544
+1	Zahnarztpraxis Fischer	Glockenstraße 14	Joachimsthal	4785	2470	033361 241	http://www.zahnarzt-joachimsthal.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+29	Kittler-Fussfit			4783	2571		www.kittler-fussfit.de
+68	Badestelle Grimnitz Joachimsthal			4790	2620
+84	Anglerverein Am Grimnitzsee Joachimsthal e.V.	Hövelstraße 13a	Joachimsthal	4769	2620		www.angelverein-am-grimnitzsee.jimdo.com
+44				4927	247
+40,68	Ochsenwerder FFK			4874	2619

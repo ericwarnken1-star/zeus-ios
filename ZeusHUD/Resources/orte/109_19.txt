@@ -1,0 +1,349 @@
+1	Ralf Schmidt u. Jens Schütte	Bahnhofstraße 3	Schleswig	36	407
+24	Physiotherapie Grochla			40	416
+79	Schleswiger Speeldeel	Friedrichstraße 60a	Schleswig	21	426		http://www.schleswiger-speeldeel.de
+24	Dirk Manthai	Friedrichstraße 77	Schleswig	24	438	04621 25040	www.kg-manthei.de	Nach Vereinbarung
+26	Ergotherapie Kathrin Kunz			22	439	04621 852522	http://www.ergotherapie-kunz.de	Nach Vereinbarung
+0	Antje Stibbe, Dr. Dörte Schmidt-Sulzer, Natalia Klinkhamels-Kern			20	442			Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+29	Gisela Grapatin			20	446	04621 4875514		Mo, Mi, Do 8:00–18:00
+74	Spielmannszug der Bugenhagenschule			13	468		http://www.sz-bugenhagenschule.de
+39	TSV Friedrichsberg-Busdorf			42	476
+57	Fahrdorfer Segler-Verein e.V. - Clubhaus			27	869
+23	Kerstin Hofer	Dorfstraße 52	Fahrdorf	47	962	04621 24234
+24,30	Physiotherapeut und Heilpraktiker Marco Geißlinger	Alt-Bremland 8	Fahrdorf	38	1070	04621 3929747	praxis-geisslinger.de
+23	Dr. med. Eckard Weber	Langacker 29	Fahrdorf	48	1129	04621 989122
+52	Boulebahn Ziegelei Borgwedel			45	1678	04354 800926
+39	Sportplatz Barkelsby			32	3342
+66	Nydamhalle			118	399
+66	Landesmuseum Schleswig-Holstein	Schlossinsel 1		117	414	04621 813222	museum-fuer-kunst-und-kulturgeschichte.de	Di–Fr 10:00–16:00; Sa–So 10:00–17:00
+66	Galerie der klassischen Moderne	Schlossallee 1		117	418		museum-fuer-kunst-und-kulturgeschichte.de/de/galerie-der-moderne	Di–So 11:00–17:00
+66	Stadtmuseum Schleswig	Friedrichstraße 9-11	Schleswig	55	422	04621 9368 20	www.stadtmuseum-schleswig.de
+1	Fischbach	Gottorfstraße 9	Schleswig	88	424			Termine nach Vereinbarung
+79	Theater Schleswig			121	478		www.sh-landestheater.de
+53	Wiking Bowling- und Kegelcenter	Wikingeck 2	Schleswig	78	478		http://www.wikingbowling.de
+29	Podologie Skirde	Lollfuß 79	Schleswig	129	488	04621 9891988	http://www.podologie-schleswig.de	Mo–Fr 8:00–18:00
+23	Dr. med. Anja Grapengiesser			132	500	04621 22 038	www.hno-schleswig.de
+79	Trauminsel	Lollfuß 53	Schleswig	136	527
+86	TiLo - Treff im Lollfuß	Lollfuß 48	Schleswig	150	534
+57	Ahoi Segelclub	Luisenbad 3	Schleswig	114	569		www.segel-club-ahoi.de
+38,57	Schleswiger Kanu Club "Haithabu" e.V.	Luisenbad 1a	Schleswig	112	570	04621 22980	http://www.skc-schleswig.de
+57	Schlei-Segel-Club e.V.	Luisenbad 4	Schleswig	118	572		www.schlei-segel-club.de
+57	Slesvig Roklub	Luisenbad 6	Schleswig	121	574	04621 25431	slesvig-roklub.dk
+38,57	Domschulruderclub Schleswig	Luisenbad 1b	Schleswig	112	574	04621 200884	www.drc-schleswig.de
+1	Wagenknecht und Fildebrandt	Königstraße 32	Schleswig	147	585	04621 27271
+38,40	DLRG			112	586
+40,68	Luisenbad			112	591
+67	Aussichtsturm Schleswig			134	619
+2	Kieferorthopädie an der Schlei	Königstraße 20	Schleswig	149	625		kfo-schlei.de/kontakt/
+6	Carola Ackermann	Königstraße 20a	Schleswig	148	625	04621 984480	www.augenarztackermann.de	Di 9:30–11:00, 15:00–17:00; Mi 9:30–11:00; Do 9:30–11:00, 15:00–17:00; Feiertag zu
+36				130	639
+86	Jugendzentrum Schleswig	Wiesenstraße 5	Schleswig	139	648			Mo–Fr 12:00–19:00
+50				130	652
+33	wellyou	Königstraße 13	Schleswig	146	657	04621 3076600	www.wellyou.eu	Mo–Fr 6:00–23:00; Sa, So 8:00–23:00; Feiertag 9:00–21:00
+8	Orthopädie und Schmerztherapie am Dom	Königstraße 7	Schleswig	148	672	04621 20482		Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr–So, Feiertag zu
+24	Praxis Markhoff - Physiotherapie	Königstraße 7	Schleswig	146	672	04621 20409	www.praxis-markhoff.de
+24,25,30	Praxis Markhoff - Osteopathie, Mesologie, Naturheilverfahren			143	678	04621 290400	www.praxis-markhoff.de
+66	Holm-Museum	Süderholmstraße 2	Schleswig	130	735			Mo–So 10:00–18:00
+12	Lungenpraxis Schleswig	Auf der Freiheit 4	Schleswig	119	834	04621 4819916	www.lungenpraxis-schleswig.de	Mi, Fr 8:00–12:00; Mo, Di, Do 8:00–12:00, 14:00–18:00; Feiertag, Sa, So zu
+67	Kap der Freiheit			103	867
+50				139	867
+1	Dr. Nicole Westendorf	Neddersweg 1	Fahrdorf	50	1002	04621 31666		Mo, Mi 9:00–18:00; Di, Do 8:00–15:00; Fr 8:00–13:00
+68	Bäckerstrand			63	1003
+23	Dr. med. Heidemarie Rüpping	Dorfstraße 64	Fahrdorf	53	1011	04621 36100
+23	Dr. med. Frauke Apel	Schleiweg 1	Fahrdorf	61	1031	04621 37892
+10,24	Privatpraxis Dr. Uwe Wächtler	Strandholm 16	Fahrdorf	60	1094		www.dr-waechtler.de	Mo–Sa nach Vereinbarung; So, Feiertag zu
+57	Kayakomat			76	1113			Immer offen
+36				61	4704
+54	Minigolf Stampfmühle			165	376		www.minigolf-schleswig.de
+39	Haus L - Kreissporthalle	Eisteich 4	Schleswig	228	401
+66	Globushaus			176	401			Apr–Okt: Di–Fr 11:00–17:00; Apr–Okt: Sa, So 11:00–18:00
+21,10	Internistische Gemeinschaftspraxis und Dialyse-Zentrum	Flensburger Straße 15	Schleswig	208	433	04621 28024	http://www.dialyse-schleswig.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00; Mi 9:00–12:00, 15:00–18:00; Do 9:00–12:00; Fr 9:00–12:00, 15:00–18:00
+1	Dr. Christian Hansen & Kollegen	Flensburger Straße 32	Schleswig	180	438	04621 23439	www.zahnarzt-schleswig.de	Mo–Fr 7:30–19:00
+0	Allgemeinärztin Kathrin Jung	Flensburger Straße 80	Schleswig	231	442	04621 9896201
+40	Fjordarium	Friedrich-Ebert-Straße 1	Schleswig	191	508		www.fjordarium.de
+28	Praxis für Psychotherapie Verhaltenstherapie			150	542
+39	Bellmannhalle	Bellmannstraße 30	Schleswig	181	544		www.tsvschleswig.de
+30	Eva Engel			152	548
+46				163	558
+33	Clever fit	Berliner Straße 39	Schleswig	242	566	04621 9892894		Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+19	Vasabaltica - Dr. Melzer	Breslauer Straße 2	Schleswig	243	573	04621 3070450
+1	Praxis für Zahnheilkunde Dr. Becker & Dr. Olbert	Breslauer Straße 2	Schleswig	242	575
+1	Dr. Gabriela Haas			153	576			Termine nach Vereinbarung
+72	Stadtbücherei Schleswig	Moltkestraße 1	Schleswig	158	582	04621 24491	www.stadtbuecherei-schleswig.de	Mo 14:30–18:30; Di, Do, Fr 10:00–13:30, 14:30–18:30; Sa 10:00–13:00; Mi zu
+11,10	Dres. Falk und Schomburg			205	582			Mo 8:00–18:00; Di 8:00–13:00, 14:00–17:00; Mi 8:00–13:00; Do, Fr 8:00–16:00
+28	Ina Tikalsky			177	582	04621 9433624	psychotherapie-schleswig.de	Nach Vereinbarung
+7	Dr. Med. Anja Hüper			205	582
+1,2	Dr. med. Sabine Jonas			205	583
+10	Radtke, Hien, Dr. Petersen			205	583
+6	AZE	Stadtweg 72-76	Schleswig	161	585	04621 96510	www.aze-web.de	Mo–Do 8:00–17:30; Fr 8:00–13:30
+77	Volkshochschule Schleswig	Königstraße 30	Schleswig	151	588	04621 9662 0	www.vhs-schleswig.de	Mo, Di, Do 10:00–13:00, 16:00–18:00; Mi 10:00–13:00
+66	Museum für Outsiderkunst	Stadtweg 57	Schleswig	157	593	046210 850839	www.stadtmuseum-schleswig.de/museum-fuer-outsiderkunst	Do–Fr 14:30–17:00
+75	Tanzhaus Schleswig	Poststraße 3	Schleswig	154	601	04621 4216 393	www.tanzhaus-schleswig.de
+45				190	605
+23	Dr. med. Ronald Laag			160	606
+5	Hautarztpraxis Schleswig-Flensburg	Stadtweg 58	Schleswig	164	612	04621 26698	www.haut-schleswig-flensburg.de
+23	Dres. Berger, Bender	Am Damm 2b	Schleswig	233	638	04621 984646		Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+23	Dr. Reußner	Stadtweg 27a	Schleswig	164	639
+39	Vitalien	Stadtfeld 2	Schleswig	215	642		www.vitalien-schleswig.de
+72	Slesvig Bibliotek			191	645			Jan–Dez Mo, Do 11:00–18:00; Sep–März Sa 10:00–13:00
+8	Orthopädicum - Dr. med. Thomas Kosegarten			199	647
+1,2	Zahnarzt110	Stadtweg 20	Schleswig	169	651	04621 25960	zahnarzt110.de	Mo, Mi, Fr 7:30–13:00, 14:00–19:00; Di 14:00–18:30; Do 14:00–18:00; Feiertag, Sa, So zu
+80	Capitol Filmpalast	Capitolplatz 4	Schleswig	162	656	04621 20500
+1	Zahnmedizin im Zentrum	Capitolplatz 1	Schleswig	166	657	04621 99120	www.deine-zahnarztpraxis.de	Mo–Fr 7:30–19:30; Sa, So 9:00–12:30
+4	Dr. Alexander Lothar Gick Kinder- und Jugendärztliche Gemeinschaftspraxis	Plessenstraße 13	Schleswig	157	659	04621 23041	www.kinderaerzte-schleswig.de	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi 8:00–12:00; Fr 8:00–14:00
+23	Ärztehaus Schleswig	Plessenstraße 13	Schleswig	158	660
+1,2		Plessenstraße 22	Schleswig	158	668	04621290020
+20	Radiologische Gemeinschaftspraxis Schleswig	Sankt-Jürgener-Straße 1-3	Schleswig	222	698	04621 96930	http://www.radiologische-gemeinschaftspraxis-schleswig.de	Mo, Di, Do 8:00–16:30; Mi 8:00–12:30; Fr 8:00–14:00; Sa, So zu
+23	KVSH Anlaufpraxis			225	699			Mo–Do 19:00–21:00; Mi, Fr 17:00–21:00; Sa, So 9:00–13:00, 17:00–20:00
+15,17	Neurologisches MVZ Schleswig	Sankt-Jürgener-Straße 1-3	Schleswig	220	703
+0	Dres. Knaack, Hillebrand-Knaack	Am Brautsee 47	Schleswig	248	745			Mo–Fr 7:30–11:30, Mo, Di, Do 15:00–17:00
+38,57	SCS Clubhaus	Ilensee 19	Schleswig	185	856
+79	Heimat	Auf der Freiheit 86	Schleswig	164	914	04621 12345 10	www.heimat-freiheit.de
+67	Missunde Selfie Standort			165	2137
+38,57	Slesvik Roklub			232	2139
+46				244	2220
+78	Zu den drei Brüdern			220	3755
+86	Bürgerbegegnungsstätte	Mühlenweg 1c	Loose	192	3895
+23	Dr. med. Ulrich Amann	Marderweg 4	Schleswig	298	400	04621 95520		Mo, Mi, Fr 9:00–11:00; Di 18:00–20:00; Do 17:00–18:00; Sa, So, Feiertag zu
+39	Sporthalle Schule Nord	Schützenredder 14	Schleswig	256	448
+0	Dr. Ralf-Günter Wegers	Memeler Straße 12	Schleswig	257	504	04621 52544	www.dr-wegers-schleswig.de/praxis/	Mo–Fr 10:00–20:00; Mo, Di, Do 14:30–18:30
+22	HELIOS Klinikum Schleswig	Sankt-Jürgener-Straße 1-3	Schleswig	251	663	04621 8120	www.helios-kliniken.de/klinik/schleswig.html
+45				257	734
+33	Fit for Life	Sankt-Jürgener-Straße 55a	Schleswig	339	747	04621 957555	www.fitforlife-schleswig.de	Mo–Fr 8:00–22:00; Sa–So 10:00–19:00
+68	Badestelle Winningmay			284	1315
+68	Badestrand Brodersby-Burg			257	1997
+55	Swingolf Sophienhof			254	4497		www.gutsophienhof.de
+67	Aussichtspunkt NABU			378	513
+62	Schleswig-Ring			354	832		www.kartbahn-schleswig.de
+1	Alla Abraham	Dorfstraße 6a	Schaalby	428	1125	04621 52368		Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00; Feiertag, Sa, So zu
+66	Dorfmuseum			366	2056			Sa 14:00–17:00
+66	Heimatmuseum Rieseby			431	3033			Sa–So 14:00–17:00
+23	Hendrik Metzger	Dorfstraße 56	Rieseby	420	3094	04355 435	www.arzt-rieseby.de	Mo 8:00–12:00, 17:00–18:00; Di, Mi, Fr 8:00–11:30; Do 8:00–11:30, 17:00–18:00
+1	Schulz	Hufeisenweg 62	Rieseby	438	3097
+23	Praxisgemeinschaft	Dorfstraße 32	Rieseby	418	3142
+39	Wilhelm-Bronnmann-Halle			440	3143
+38	Vereinsheim TSV Waabs			390	4897
+62	Paintball Arena Schleswig	Klosterreihe 56	Neuberend	499	233
+66	Wassermühle Schaalby			466	1390
+66	Museum Bauerngarten	Hestoft 24	Ulsnis	533	2352		www.ulsnis.de/touristische-weiterentwicklung/dorfmuseum-hestoft/
+1	Torsten Wardius	Dorfstraße 21	Nübel	551	625	04621 53452
+66	Phonomuseum Alte Schule	Seeholz 40	Holzdorf	607	4062	04352 9117848	www.phonomuseumseeholz.de	Mai–Sep Do–So 14:00–18:00
+66	Dorfmuseum Ulsnis			691	2484	04641 9894362	www.museen-sh.de/Museum/DE-MUS-744418	Ostern–31. Okt: Feiertag, So 14:00–17:00
+36				708	2640
+68	Strand Hagab			694	2643
+1	Zahnarztpraxis Harrs und Mahrenholtz	Auf der Höhe 26	Damp	687	4579
+0	Hausarztpraxis Damp			713	4611	04352 2344		Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 15:00–18:00
+52	IPC Smiet weg			841	94		ipc-smiet-weg.de
+38,60	Fahrenstedter Schützengilde von 1956			819	859		fahrenstedter-schuetzengilde.jimdofree.com
+65	Tolk-Schau	Tolkschau 1	Tolk	790	1224	046 22 9 22	www.tolk-schau.de
+65	Tolk-Schau			758	1279		tolk-schau.de
+24	Praxis für Physiotherapie Pahlplatz	Hauptstraße 29	Taarstedt	782	1895	04622 189332
+68	Badestelle Gunneby			755	2770
+67	Schneiderhaken			804	3114
+66	Automuseum Collection Schwansen		Thumby	836	4036	0170 2306280	collection-schwansen.de	Mai–Aug Fr–So 12:00–18:00
+1	Zahnärztliche Gemeinschaftspraxis			852	138	04625 187770		Mo–Do 8:00–12:00, 14:30–18:00; Fr 8:00–12:00, 14:30–17:00; Sa, So, Feiertag zu
+32	Geburtshaus Nordlicht	Dorfstraße 7	Twedt	928	1739		www.geburtshaus-nordlicht.de
+44				1035	766
+23	Link und Ehrich	Satruper Straße 3	Böklund	1044	834	04623 1311
+33	FITOMAT	Schleswiger Straße 5-7	Böklund	1029	841		fitomat.club/de/studios/boeklund	Immer offen
+1	Zahnmedizin im Zentrum	Schleswiger Straße 5	Böklund	1032	842	04623 1525	www.deine-zahnarztpraxis.de	Mo–Fr 7:30–19:30; Sa, So, Feiertag zu
+86	Take off	Satruper Straße 2a	Böklund	1048	842		http://jaz97.de
+38,41	TSV Böklund v. 1926			1045	900		www.tsv-boeklund.de
+86	Bürgerhaus	Alte Landstraße 7	Twedt	967	1759
+44				971	1763
+87	Borne-Huus			1124	3155	04641 1888		Fr, So 19:00–23:00
+56	Akeby's Dressurpferde Hein GbR			1128	3429	04641 462779	http://www.akebys-dressurpferde.de
+60	Schützenheim	Hollmühle 37	Struxdorf	1237	1219
+56	Reitschule Güderott	Güderott 2	Boren	1221	2932	04641 2361	www.reitschule-guederott.de
+56	Reithalle Güderott			1228	2959		www.rv-suedangeln.de
+67	Ekenisser Schleiblick			1159	3594
+24	Krankengymnastik Britta Kutscher	Eckernförder Straße 37	Karby	1236	4742	04644 1408	http://www.physiokutscher.de
+46				1223	4767
+45				1218	4774
+0	Landarztpraxis Dörphof	Dorfstraße 11	Dörphof	1182	4783
+24	PHYSIO? - logisch! Physiotherapie und Heilpraxis	Karlberger Straße 8	Dörphof	1183	4789	046441408		Mo–Fr 9:00–19:00
+60	Bogensport Hegger (Fabian)			1290	1969	0178 5135535	www.bogensport-hegger.de
+1	Zahnmedizin im Zentrum	Holmer Straße 11	Süderbrarup	1341	2814	04641 9879141	www.deine-zahnarztpraxis.de	Mo–Fr 7:30–19:30; Sa, So, Feiertag zu
+0	Andreas Schulze Wilms	Mühlenstraße 2	Süderbrarup	1341	2819	04641 986652
+52				1278	4281
+39	Halle 4	Gewerbestraße 8	Süderbrarup	1358	2566		www.halle-4gbr.de	Mo, Mi, Fr 8:30–22:00; Di, Do 8:30–12:30, 15:00–22:00; Sa, So 10:00–15:00
+38,61	DC Scharfes Auge e.V.	team Allee 12	Süderbrarup	1399	2622		www.dc-scharfes-auge.de
+0	Hausarztpraxis Dr. Florence Skyum	team Allee 16-20	Süderbrarup	1411	2625	04641 9890940	www.hausarzt-skyum.de	Mo 7:30–12:30; Di, Do 7:30–12:30, 14:00–17:00; Mi, Fr 7:30–11:30; Sa, So, Feiertag zu
+23	MEDINA	team Allee 16-20	Süderbrarup	1410	2625		zaev-suederbrarup.de/medina/
+23	Dr. med. Uwe Fischer	Raiffeisenstraße 8	Süderbrarup	1376	2676	04641 8686	http://gemeinschaftspraxis-suederbrarup.de	Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00; Sa, So, Feiertag zu
+23	Sebastian Schneider und Silja Wielsch	Schleswiger Straße 24	Süderbrarup	1368	2681	04641 422		Mo, Di, Do 8:00–10:30, 16:00–18:00; Mi, Fr 8:00–10:30; Feiertag, Sa, So zu
+23	Nicole Lischka	Schleswiger Straße 2	Süderbrarup	1359	2710
+72	Gemeindebücherei Süderbrarup	Bahnhofstraße 16a	Süderbrarup	1370	2720	04641 1080	www.gemeinde-buecherei-suederbrarup.de	Di 10:00–13:20, 15:00–19:00; Do 10:00–13:30, 15:00–18:00; Fr 15:00–18:00; Mo, Mi, Sa, So, Feiertag zu
+24	Krankengymnastik Martin Deppe	Bahnhofstraße 14	Süderbrarup	1367	2723	04641 989800	physiotherapie-deppe.de	Mo–Do 7:00–19:00; Fr 7:00–13:00; Feiertag, Sa, So zu
+1	Dres. med. dent. Grobleben	Große Straße 8a	Süderbrarup	1350	2726	04641 2243
+24	Physiotherapie Werner und Michaelis	Große Straße 13	Süderbrarup	1354	2734
+40	Freibad "Zur heiligen Quelle"	Quellenstraße	Süderbrarup	1402	2831	04641 3660	www.amt-suederbrarup.de/gemeinden/suederbrarup/freibad	Mai–Sep Mo–Fr 5:45–8:30, 14:00–20:00; Sa, So 5:45–9:30, 14:00–20:00
+86	Bürgerhaus Süderbrarup	Kappelner Straße 27	Süderbrarup	1376	2836
+24	Henrike Peters			1374	2898	046 41 987 380
+33	Balance Fitness	Kappelner Straße 54a	Süderbrarup	1376	2900	04641 8400	balance-fitness.de/suederbrarup/	Mo–Fr 8:30–21:00; Sa, So 10:00–15:00
+67	Heidberg			1465	2585
+55	Golfplatz Stenerberg	Morgensterner Straße 6	Rabenkirchen-Faulück	1450	3643	04642 9212422	www.golfplatz-stenerberg.de
+73	MusikMobil			1547	4325	04642 965699	musikmobil-kappeln.de
+66	Museumshafen Kappeln			1544	4361	04642 4664	www.museumshafen-kappeln.de	Immer offen
+38	Vereinsheim SV Koppersby e.V. 1968	Bernard-Liening-Straße 11	Kappeln	1529	4500
+33	Balance Fitness	Bernard-Liening-Straße 22	Kappeln	1526	4503		balance-fitness.de/kappeln/	Immer offen
+33	4 Fun Fitness	Bernard-Liening-Straße 24	Kappeln	1523	4509	04642 8400		Mo–Mi, Fr 8:30–12:00, 14:30–22:00; Do 8:30–12:00, 13:30–22:00; Sa, So 10:00–18:00
+86	Bürgerhaus	Uelsbyer Straße 11	Mittelangeln	1611	601
+64	Rasse- und Ziergeflügelpark Kathy	Kathy 1	Schnarup-Thumby	1572	1536	04623 829	www.rassegefluegelzucht.de	Mai–Sep: Sa, So 10:00–18:00
+66	Knüttel-Museum	Knüttelallee 1a	Norderbrarup	1561	2682
+44				1557	4212
+22	Margarethen-Klinik	Konsul-Lorentzen-Straße 3	Kappeln	1584	4240	04642 52 100
+23	KVSH Anlaufpraxis			1586	4246			Mi, Fr 17:00–21:00; Sa, So 10:00–13:00, 17:00–20:00
+23	Ärztezentrum Kappeln	Flensburger Straße 3a+b	Kappeln	1631	4248		www.aerztezentrum-kappeln.de
+10,14,30,0	Ärzte-Haus	Konsul-Lorentzen-Straße 9	Kappeln	1572	4250	04642 1404	www.gloge-kappeln.de	Mo–Fr 8:30–11:00, Mo–Di 16:30–18:00, Do 16:30–18:00
+66	Historisches Sägewerk			1610	4262	04642 920102		Mo–Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00, 13:00–14:00
+72	Stadtarchiv			1632	4295			Di–Do 9:00–11:00
+3	Christian Sellig			1607	4314	04642 5666
+72	Stadtbücherei Kappeln	Schmiedestraße 13	Kappeln	1625	4315	04642 1697	stadtbuecherei-kappeln.de	Sa 10:00–13:00; Mo 10:00–13:00, 15:00–18:00; Di 15:00–19:00; Do 9:00–13:00, 15:00–18:00; Fr 10:00–16:00; Mi zu
+24,25	Michaela Hink - Praxis für Osteopathie	Jöns-Hof-Passage 1c	Kappeln	1607	4316	0162 5208545	www.praxis-michaela-hink.de
+23	MKG Häfelein			1615	4318	04642 92133 0	www.mkg-haefelein.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+7	Dr. med. Christian Lang	Mühlenstraße 24	Kappeln	1602	4319	04642 1444		Mo, Do 8:00–11:00, 14:00–17:00; Di 8:00–11:00, 14:00–18:00; Mi, Fr 8:00–12:00; Feiertag, Sa, So zu
+6	Nordblick Praxis Kappeln Dr. med. Klaus-Jürgen Paul	Mühlenstraße 24	Kappeln	1603	4319	04642 2324	www.nordblick.de	Mo, Di 8:00–11:15, 14:00–16:30; Mi 8:00–12:00; Do 8:00–11:15, 15:00–17:30; Fr 7:00–10:30; Feiertag, Sa, So zu
+0	Dr. Braun	Hohlweg 1	Kappeln	1598	4324
+80	Capitol	Poststraße 10	Kappeln	1611	4325	04642 1664	capitol-kappeln.de
+23	Facharztzentrum	Bahnhofsweg 38	Kappeln	1586	4335
+78	Alte Maschinenhalle	Bahnhofsweg 36a	Kappeln	1583	4336	04642 9144 589	www.alte-maschinenhalle.de
+66	Angelner Dampfeisenbahn			1581	4346		www.angelner-dampfeisenbahn.de
+86	Begegnungszentrum Ellenberg	Ellenberger Straße 27	Kappeln	1618	4453	04642 921915	www.bez-kappeln.de
+1	Matzen	Sylter Straße 19	Kappeln	1607	4458
+31	Massage & Krankengymnastik Kirchner & Föh	Sylter Straße 5	Kappeln	1610	4461	04642 81055	www.massagepraxis-kirchner-foeh.de	Mo–Do 7:00–12:00, 14:00–19:00; Fr 7:00–13:00; Sa, So, Feiertag zu
+29	Fussfit	Ellenberger Straße 20b	Kappeln	1616	4466	04642 8202454
+0	Dr. Birte Kugler	Kieler Straße 4	Kappeln	1616	4470	04642 81500
+52				1721	2062
+33	Dank Fitness	Flensburger Straße 75	Kappeln	1670	4118		http://www.dankstudio.de	Mo–Fr 8:00–20:00; Sa 9:00–18:00
+36				1713	4301
+38,57	Rudervereinigung Kappeln			1686	4376		http://rudervereinigung-kappeln.de
+30,0	Schleiklang	Raiffeisenstraße 1	Mittelangeln	1831	1042	01716865051	www.schleiklang.de
+66	Dorfmuseum Mohrkirch			1755	2127
+67	Rabelsund			1778	4562
+44				1834	4934
+72	Bücherei Satrup	Flensburger Straße 29	Mittelangeln	1937	963	04633 285		Mo, Di 14:30–18:00; Mi zu; Do, Fr 9:30–12:30, 14:30–18:00; Feiertag, Sa, So zu
+24	Physiotherapie Beskidt	Flensburger Straße 26a	Mittelangeln	1931	966	04633 1385	www.physiotherapie-satrup.de
+23	Detlefsen	Flensburger Straße 25	Mittelangeln	1936	974	04633 303		Mo, Do 9:00–11:00, 16:00–18:00; Di 9:00–11:00, 17:00–19:00; Mi, Fr 9:00–11:00; Sa–So zu
+1	Dr. Hasenpusch	Flensburger Straße 11	Mittelangeln	1928	1007	04633 512	zahnarztmittelangeln.de	Mo, Di, Do 8:00–12:00, 14:30–18:30; Mi, Fr 8:00–12:00; Feiertag, Sa, So zu
+66	Satruphuus	Flensburger Straße 8	Mittelangeln	1922	1015	04633 9687733	www.satruphuus.de	Feiertag, So 10:30–12:00
+39	Sunset Fit	Schleswiger Straße 24	Mittelangeln	1883	1032	04633 966333	www.sunset-fit.de	Mo–Fr 9:00–21:00; Sa 9:00–18:00; So, Feiertag 11:00–15:00
+87	Pfadfinderhaus Stamm Nimrod	Flensburger Straße 1	Mittelangeln	1924	1034		www.vcp-stamm-nimrod.de
+10	Dr. Daniela Meyer	Glücksburger Straße 3	Mittelangeln	1927	1042	04633 1406		Mo, Do 8:00–11:00, 15:00–18:00; Di 8:00–11:00, 18:00–20:00; Mi 8:00–11:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+23	Dr. Arne Eick	Glücksburger Straße 3	Mittelangeln	1928	1042	04633 1075	dr-arne-eick.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+1	Zahnmedizin im Zentrum			1927	1045	04633 9686949		Mo, Mi 9:00–17:00; Di 11:00–19:00; Do 8:15–17:00; Fr 7:30–14:00; Feiertag, Sa, So zu
+23	abts+partner	Glücksburger Straße 1a	Mittelangeln	1924	1049	04633 966520
+23	Praxisgemeinschaft an der Lindenkate - Dres. Hansen, Hansen und Borrmann	An der Lindenkate 5	Mittelangeln	1929	1052
+6	Augenarzt Dr. Rau	Meiereistraße 19	Mittelangeln	1937	1064	04633 9440	www.augenarzt-satrup.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–12:00; Mi 8:00–12:00, 14:00–17:00; Fr 8:00–10:00; Sa, So zu
+24	PhysioMed Diebold	Meiereistraße 15	Mittelangeln	1931	1069	04633 966911
+40,68	Hundestrand			1869	4989
+86	Jugend-Treff Großsolt	Schleswiger Landstraße 20a	Großsolt	1991	96
+50				2006	165
+40	Freibad Satrup	Zum Schwimmbad 6	Mittelangeln	1957	949	04633 9688562	www.gemeinde-mittelangeln.de/seite/581646/freibad-satrup.html
+1	Dr. Eisermann	Glücksburger Straße 57	Mittelangeln	1987	1062	04633 8398
+60	Schützenhalle	Am Markt 9	Sörup	2145	1726
+66	Dorfmuseum Wippendorf	Wippendorf 17	Esgrus	2098	3283
+46				2139	4938
+39	Heinz-Hankiewicz-Halle			2169	1652
+72	Bücherei Sörup			2160	1663	04635 2268	gb-soerup.lmscloud.net	Mo, Do 9:30–12:30, 14:30–18:30; Mi 9:30–12:30; Fr 14:30–18:00; Sa, So, Di, Feiertag zu
+28	Psychologie Saggau, Steffen-Vogtherr	Schulstraße 3	Sörup	2154	1672
+1	Zahnmedizin am Südensee	Schleswiger Straße 4	Sörup	2167	1684	04635 484	zahnmedizin-am-suedensee.de	Mo–Di 8:00–12:30, 14:30–19:00; Mi 8:00–12:30, 14:30–18:30; Do 8:00–12:30, 13:30–17:30; Fr 8:00–12:30
+77	Volkshochschule	Schleswiger Straße 1	Sörup	2165	1691
+1	Sönke Brix	Bahnhofstraße 1	Sörup	2176	1692	04635 2360	zahnarztpraxis-soerup.de
+24	Physiotherapie Jürgen Krebs	Bahnhofstraße 30	Sörup	2178	1748	04635 2628
+60	Schießstand Rundhof			2239	3490
+36				2190	4878
+68	Hunde Strand			2180	4891
+66	Obstmuseum Pomarium Anglicum			2340	1179	04635 2745	alte-obstsorten.de	Nach Absprache
+23	Gemeinschaftspraxis Sterup	Alte Dorfstraße 5	Sterup	2291	2376	04637 95950	www.praxis-sterup.de	Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00; Feiertag, Sa, So zu
+68	Hundestrand			2343	4809
+47	Sporthalle Hürup	Bahnhofstraße 14	Hürup	2471	206
+0	Gülcan-Mülligans	Holmlück 15a	Steinbergkirche	2527	2585			Mo, Di, Do 16:30–18:30, Mi 8:00–13:00, Mo, Di, Do, Fr 8:00–12:00
+86	Bürgerzentrum	Gintofter Straße 1b	Steinbergkirche	2548	2586
+28,24	PhysioCentral	Am Wasserwerk 1	Steinbergkirche	2542	2589	04632 8762626
+1	Monika Serafin	Nordstraße 2	Steinbergkirche	2544	2602	04632 278		Mo 8:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi, Fr 8:00–14:00; Do 9:00–13:00, 14:00–18:00
+86	Jugendtreff STBK	Bredegatter Straße 12b	Steinbergkirche	2533	2647
+28	Psychotherapie-Praxis	Süderlück 4	Steinbergkirche	2529	2656	04632 8767886
+36				2487	3926
+52				2481	3967
+26	Praxis für Ergotherapie	Norderholm 5	Gelting	2471	3974	04643 186330	www.ergotherapie-gelting.de	Mo–Fr 8:00–18:00
+0,6,19,3,7,10	Gemeinschaftspraxis Gelting	Schmiedestraße 4	Gelting	2497	3975	04643 188888		Mo 7:30–10:30, 16:00–18:00; Di, Do 7:30–10:30, 17:00–19:00; Mi, Fr 7:30–10:30
+24	Physiotherapie Carina Sörensen	Nordstraße 18	Gelting	2458	3982	04643 9039545	http://www.physiotherapie-soerensen.de
+1	Thomsen	Raiffeisenstraße 1	Gelting	2469	3982	04643 2322		Mo, Di 7:30–12:30, 13:00–17:00; Mi 7:30–13:00; Do 7:30–12:00, 13:00–18:00
+72	Bücherei Gelting			2504	3999			Di 15:00–18:00
+46				2464	4787
+23	Medizinisches Versorgungszentrum im Amt Hürup	Kirchstraße 2	Husby	2639	790	04634 225	mvz-amthuerup.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00; Feiertag, Sa, So zu
+24	Kai Lehuniak	Flensburger Straße 16	Husby	2645	803	04634 406
+67	Bismarckturm Scheersberg			2623	2243
+1	Dr. Brunkhorst	Gintofter Straße 2	Steinbergkirche	2556	2605	04632 87360	www.dr-brunkhorst.de	Termine nach Vereinbarung
+46				2561	3776
+68	Hundebereich			2644	4699
+68	Hundestrand			2626	4715
+68	FKK Strand Niedamm / Golsmaas			2603	4740
+38,60	Schützenverein Neukrug			2722	250
+50				2659	719
+52				2674	721
+42	Tennishalle TSV Husby	Norderfelder Straße 15	Husby	2678	722
+45				2659	724
+1	Zahnärztliche Gemeinschaftspraxis Husby	Schulstraße 12	Husby	2659	802	04634 411		Mo–Do 7:30–19:30; Fr 7:30–17:30; Feiertag, Sa, So zu
+72	Bücherei Husby	Schulstraße 16	Husby	2671	818
+45				2661	822
+86	Bürgerhaus Grundhof	Holnisser Weg 2a	Grundhof	2743	1530
+67	Peters Höh			2680	2432
+66	Kleines Bauernmuseum	Gintoft 10	Steinbergkirche	2652	2586	04632 7416	www.kiek-an.com/heimatmuseen-sammlungen-muehlen/details/kleines-bauernmuseum	Nur nach Vereinbarung
+68	Hundestrand			2693	4641
+56	Reiterhof Nedderby Husbyharde e.V.			2771	820
+44				2838	1738
+68	Norgaardholz			2882	2991
+40	Seebadeanstalt Norgaardholz			2858	2995
+46				2857	2996
+45				3036	40
+24	Physio-Vital	Raiffeisenstraße 6	Langballig	2973	1399	04636 977788	physiovital-langballig.de
+66	Landschaftsmuseum Angeln/Unewatt	Unewatter Straße 1a	Langballig	2951	1504	04636 1021	unewatt.kultur-schleswig-flensburg.de	Apr, Okt: Fr–So 10:00–17:00; Mai–Sep: Di–So 10:00–17:00; Nov–März: zu
+67	Alte Seebrücke Quern			3013	2562
+67	Birk-Nack			2952	4107
+0,4	Praxis Schadwinkel	Birkland 2	Wees	3066	147	04631 61500	dr-schadwinkel.de	Mo 8:00–11:30, 15:00–19:00; Di, Do 8:00–11:30, 15:00–18:00; Mi 8:00–11:30; Fr 8:00–14:00; So, Feiertag zu
+52				3093	204
+46				3090	207
+44				3097	208
+38,42	Weeser Tennis-Club	Norderstraße 8	Wees	3092	221		www.weesertc.de
+39	Schulsporthalle			3063	556
+31	Massagepraxis Dieter Ratz	Hafflücke 5	Westerholz	3072	2050	04636 977827
+68	Badestrand Dollerupholz			3093	2086
+68	Kallebyer Strand			3061	2296
+38,57	Yachtclub Langballigau e.V.	Am Hafen 9a	Langballig	3213	1512
+36				3222	1572			Immer offen
+67	Feldherrenhügel			3199	1710
+39	Rudehalle	Ruhetaler Weg 2c	Glücksburg	3277	414
+50				3290	426
+45				3292	428
+66	Schloss Glücksburg			3320	435		www.schloss-gluecksburg.de	Nov–März Sa–So 11:00–16:00; Apr Mo–So 11:00–16:00; Mai–Jun Mo–So 11:00–17:00; Jul–Aug Mo–So 11:00–18:00; Sep–Okt Mo–So 11:00–17:00
+1	Dr. Dirk Czubayko und Marc-H. Grages	Ruhetaler Weg 2b	Glücksburg	3273	437			Mo–Fr 8:00–20:00
+30	Dr. med. Dieter Schmidt			3271	438
+24	Bewegt Leben	Ruhetaler Weg 2b	Glücksburg	3272	438
+24	Physiotherapie Irene Dehner	Rathausstraße 6	Glücksburg	3349	483			Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+0	Gemeinschaftspraxis Glücksburg	Bahnhofstraße 5	Glücksburg	3338	486			Mo–Fr 7:30–12:00, Mo–Do 16:00–18:00, Fr 13:00–15:00
+72	Stadtbücherei Glücksburg	Bahnhofstraße 6	Glücksburg	3336	501	04631 2464	www.stadtbuecherei-gluecksburg.de	Mo, Do, Fr 10:00–13:00, 14:30–18:30
+38,60	Glücksburgische Friedrichsgarde von 1801 e.V.	Gorch-Fock-Straße 1a	Glücksburg	3335	526		www.friedrichsgarde.de
+55	Förde-Golf-Club e.V. Glücksburg	Bockholm 23	Glücksburg	3341	933		www.foerdegolfclub.de
+67	Yachthafen			3386	182
+67	Herzog-Carls-Höhe			3400	274
+46				3376	281
+44				3380	286
+68	Strand Sandwig			3423	305
+0	Praxis am Meer	Sandwigstraße 1a	Glücksburg	3368	335	046314061140	praxis-am-meer.net	Di 8:00–11:00, 16:00–18:00; Do 8:00–11:00, 17:00–18:00; Fr 8:00–12:00
+0,8	Medimaris	Sandwigstraße 1a	Glücksburg	3372	337		medimaris.de
+19	Dr. Dr. W. Neugebauer	Sandwigstraße 1a	Glücksburg	3370	338		www.drdrneugebauer.de
+30	Salztempel Roswitha Schreiber	Sandwigstraße 1a	Glücksburg	3369	338
+24	Medimaris Physiotherapie	Sandwigstraße 1a	Glücksburg	3371	339
+40,37	Fördelandtherme	Sandwigstraße 1a	Glücksburg	3375	341		www.foerdelandtherme.de
+46				3375	345
+24	Katja Röse Krankengymnastik	Paulinenallee 23	Glücksburg	3433	368
+1	Zahnarztpraxis Ulrike und Stefan Jessen	Waldstraße 7a	Glücksburg (Ostsee)	3352	478	04631 2265	www.jessen-praxis.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo, Do 15:00–18:00, Di 15:00–19:00
+64	Wildschweingehege Glücksburg			3441	485			Immer offen
+66	Waldmuseum Glücksburg	Holnisstraße 2	Glücksburg	3378	530			Apr–Okt: Sa, So 11:00–16:00
+66	artefact	Bremsbergallee 35	Glücksburg	3352	638	04631 6116 0	www.artefact.de
+52				3463	395
+68	Strand Drei			3552	922
+54	Adventure Fjordgolf	An der Promenade	Glücksburg	3602	923		fjordgolf-holnis.de	Apr–Mai, Sep–Okt Mo–Fr 12:00–17:00, Sa, So 10:00–17:00; Jun–Aug 10:00–19:00; Nov–März zu
+68	FKK-Strand			3634	966
+57	Wassersport Holnis	An der Promenade 8		3654	980		www.wassersport-holnis.de

@@ -1,0 +1,4 @@
+41	soccer center			4883	162
+0	Dr. Ulrike Bernhardt	Oberwiesenthaler Straße 14	Bärenstein	4966	272	037347 1277		Mo 7:30–12:00, 14:30–17:00; Di–Fr 7:30–12:00; Sa, So, Feiertag zu
+23	Ärztehaus	Grenzstraße 4	Bärenstein	4975	281
+72	Gemeindebücherei Bärenstein	Sächsischer Platz 1	Bärenstein	4988	283	037347 84226	www.baerenstein-erzgebirge.de/gemeinde-rathaus/einrichtungen/buecherei/	Mo 9:00–12:00; Di 9:00–12:00, 13:00–17:00; Feiertag, Mi–So zu

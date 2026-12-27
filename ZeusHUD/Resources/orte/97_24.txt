@@ -1,0 +1,920 @@
+67	Aussichtsturm "Isarstauseen"			2	374
+0	Hausärzte Tiefenbach	Hauptstraße 49a	Tiefenbach	14	1010	08709 949930	www.hausaerzte-tiefenbach.de
+1	Zahnärzte Hirsch + Bauer	Goldinger Straße 2	Tiefenbach	11	1011
+39	SC Bruckberg			117	3
+83	Gartenbauverein Bruckberg	Isarstraße 1	Bruckberg	123	52
+39	Speedwaystadion			127	436
+39	TSV Tiefenbach			104	937		www.tsv-tiefenbach.de
+46				140	1101
+56	Pferdepension Aign	Aign 3	Tiefenbach	131	1239
+1	Frau Dr. Schwarz			97	1542
+86	Bürgerhaus Kumhausen			76	1591
+52				140	2215
+86	Landjugendheim Hohenegglkofen	Hauptstraße 10	Kumhausen	141	2224
+56	Wurzel-Ranch			53	2932
+46				54	4205
+64	Tiergehege		Landshut	166	443			Immer offen
+36				237	1185
+31	Raum für Meridianbalance	Drosselweg 6	Landshut	233	1393	0170 3534659	www.meridiane-in-balance.de
+30	Thorsten Bischoff	Pettenkoferstraße 15	Landshut	241	1409		www.bischoff-thorsten.de
+27	Praxis für Logopädie - Sabine Weichselgärtner	Bachstraße 38	Landshut	231	1436	0871 3306050	http://www.logopaedie-weichselgaertner.de
+6	Augen-Medizinisches Versorgungszentrum Landshut	Veldener Straße 16a	Landshut	240	1448	0871 943000	www.augenoperationen.de
+11	Cardio Centrum	Achdorfer Weg 5		231	1482	0871 430300	www.landshut-kardiologie.de
+23	Ärztehaus Landshut-Achdorf	Achdorfer Weg 5	Landshut	230	1482		lakumed.de
+22	Kreiskrankenhaus Achdorf	Achdorfer Weg 3	Landshut	233	1500	0871 4040	www.lakumed.de/achdorf/fachbereiche/fb_start.html
+23	Strahlentherapie Mühleninsel im KKH Achdorf	Achdorfer Weg 3	Landshut	229	1501	0871 92 340 226
+23	Allgemeine Ärztliche Bereitschaftspraxis	Achdorfer Weg 3	Landshut	231	1507		www.kvb.de/service/patienten/aerztlicher-bereitschaftsdienst/bereitschaftspraxen/niederbayern/landshut/	Fr 13:00–21:00; Sa, So, Feiertag 9:00–21:00
+28	Romana Müller	Pfarrfeldstraße 49	Landshut	214	1516	0171 2888547	www.ptm-mueller.de
+42,35	VfL Landshut-Achdorf e.V.	Veldener Straße 90	Landshut	162	1517	0871 41164	www.vfl-landshut-achdorf.de
+28	Ursula Drassl-Riegert	Pfarrfeldstraße 41	Landshut	211	1528	0871 4303611	www.psychotherapie-landshut.net
+28	Dipl.-Psychologin Gabriele Brugger	Plieningenweg 1	Landshut	226	1545	0871 41460	www.psychotherapie-landshut.org
+60	SG Treue Bayern Landshut-Berg e.V.	Weickmannshöhe 4	Landshut	248	1678
+39	SC Berg			225	1703
+87	DL0LA, Clubstation Ortsverband U08 des DARC	Weickmannshöhe 22	Landshut	224	1717
+56	Matls Pferderanch			232	2023
+44	Alte Schulturnhalle	Schulstraße	Bruckberg	343	290
+60	Sport- und Schützenheim			345	373
+38	Vereinsheim SV Landshut-Münchnerau e. V.	Am Eisweiher 30	Landshut	288	880
+36				256	1231
+24,25	TherapieWest Praxis für Physiotherapie	Reiteralpeweg 1	Landshut	339	1238	0871 2769922	www.therapiewest.de	Termine nach Vereinbarung
+51	Bibertrails	Hammerbachweg	Landshut	282	1299	0871 29617	www.rclandshut.de/bibertrails/
+24	Therapie West			332	1325		www.therapiewest.de	Mo, Di, Do 9:00–16:00; Mi, Fr 9:00–12:00
+36	Trimm-Dich Pfad Landshut			279	1331
+50	Lions Skater Park			302	1345
+46				347	1351
+36				350	1360
+46				309	1367
+38,57	ETSV 09 Abt. Kanu	Gutenbergweg 33	Landshut	296	1371
+59	Halle 2			296	1375
+39	Sportzentrum West	Sandnerstraße 7	Landshut	311	1378
+34	Studio P	Innere Münchener Straße 32	Landshut	291	1444		studiop-landshut.de
+38,57	Faltboot-Klub Landshut e.V. (FKL)	Gutenbergweg 5a	Landshut	341	1448
+86	Mobile Jugendarbeit Landshut	Innere Münchener Straße 12	Landshut	300	1470	0871 14210883	landshut.de/leben/kinder-jugendliche/jugendarbeit-freizeit/mobile-jugendarbeit
+5	MVZ Lakumed (Dr. med. Zeno Gaigl)	Innere Münchener Straße 17	Landshut	297	1470	0871 44221
+5	MVZ Lakumed (Dr. med. Katrin Krause)	Innere Münchener Straße 17	Landshut	298	1471	0871 44221
+1	Dr. med. Klaus Schneider	Innere Münchener Straße 17	Landshut	298	1472	0871 2768130	www.strahlend-lachen.de	Mo, Mi 8:00–18:00; Di 8:00–17:30; Do 8:00–18:30; Fr 8:00–13:00
+28	Dr. Margit Staudinger-Pfeffer	Innere Münchener Straße 10	Landshut	303	1473	0871 2763859	www.praxis-pfeffer-staudinger.de	Mo, Di, Do 8:00–13:00, 15:00–17:00; Mi, Fr 8:00–14:00
+39	WINTAEKWONDO	Innere Münchener Straße 15		300	1474
+1	Praxis Zahnheilkunde	Innere Münchener Straße 15	Landshut	300	1474	0871 276 84 84	http://www.praxiszahnheilkunde.de
+77	Volkshochschule Landshut	Ländgasse 41, 42	Landshut	337	1493			Je nach Kursprogramm
+7	Dr. med. I. Charalampakis	Dreifaltigkeitsplatz 175	Landshut	320	1494		hno-altstadt.de
+8	Orthopädische Gemeinschaftspraxis	Dreifaltigkeitsplatz 175	Landshut	320	1494	0871 29797	www.orthopaeden-in-landshut.de
+5	Hautzentrum Landshut	Dreifaltigkeitsplatz 175	Landshut	320	1494	0871 24440	http://www.hautaerzte-landshut.de	Mo–Fr 8:00–12:30, 14:00–18:00
+3	Dr. Stefanie Engl	Alte Bergstraße 174b	Landshut	318	1496		www.frauenarztpraxis-engl.de
+28	Praxis Freis	Alte Bergstraße 150	Landshut	316	1496	0151 42346788	www.martina-freis.de
+24,25	Rezazentrum Limmer	Alte Bergstraße 174c	Landshut	318	1497		rehazentrum-limmer.de
+34,33	Yoga & Mehr	Dreifaltigkeitsplatz 176	Landshut	322	1498		www.yoga-und-mehr.me
+23	Dr. med. B. Kapzan	Dreifaltigkeitsplatz 177	Landshut	328	1501	0871 89599	www.kapzan.com	Mo–Mi 8:00–18:00; Do 8:00–16:00
+28	Elisabeth Farokhfar	Altstadt 28	Landshut	340	1502	0871 97493223	www.therapie-ef.de
+1	Zahnarztpraxis Landshut Altstadt	Altstadt 29	Landshut	341	1502	0871 9750 360	http://www.zahnarzt.la	Mo, Mi, Fr 8:30–12:00, 13:30–18:00; Di, Do 8:30–12:00, 13:30–19:00
+1,2	Dr. med. dent. Helmut Anhalt	Altstadt 194	Landshut	333	1503	0871 21868	dr-anhalt.de	Mo 8:00–12:00, 13:30–18:00; Di–Do 7:30–11:30, 13:00–17:30; Fr 8:00–11:30
+3	Regina Müller	Altstadt 194	Landshut	333	1503		http://www.frauengesundheit-landshut.de	Mo, Do 9:00–13:00, 15:00–18:00; Di 9:00–13:00, 15:00–19:00; Mi 7:30–13:00; Fr 7:30–12:00
+28	Claudia Michel-Pszczólkowska	Altstadt 67	Landshut	349	1506			Termine nach Vereinbarung
+1	Kinderzahnarztpraxis Löwenzahn	Altstadt 218	Landshut	340	1506		www.kinderzahnarztpraxis-landshut.de
+75	Pole Dance	Nahensteig 191a	Landshut	332	1509
+7	Dr. Ioannis Charalampakis	Altstadt 195a	Landshut	335	1510	0871 29900	hno-altstadt.de
+1	Zahnarztpraxis Dr. Engelhardt	Altstadt 195a	Landshut	334	1511	0871 9247955	praxis-engelhardt.de	Mo–Mi nach Vereinbarung, Mo–Do 8:00–12:00, Do 14:00–18:00, Feiertag zu
+6	Dr. Ziegler	Altstadt 195a	Landshut	335	1511			Mo–Fr 8:00–12:00
+67	Burg			317	1513
+80	Kinoptikum	Nahensteig 189	Landshut	331	1514	0871 2761074	www.kinoptikum.de
+28	Kerstin Hausberger	Spiegelgasse 203	Landshut	332	1519
+28	Praxis Ruffer	Spiegelgasse 203	Landshut	334	1520	0179 6616701	praxis-ruffer.de
+30,25	Georg Waldherr	Schirmgasse 269	Landshut	350	1523		www.heilpraxis-waldherr.de
+66	Kunst- und Wunderkammer		Landshut	318	1525		www.bayerisches-nationalmuseum.de/besuch/zweigmuseen/kunst-und-wunderkammer
+78	LAProjects	Kirchgasse 239	Landshut	345	1529		http://www.laprojects.de
+0	Dr. med. Reiner Sollfrank	Weinzierlstraße 16	Landshut	273	1535
+67	Schanzl			325	1542
+66	LANDSHUTmuseum	Alter Franziskanerplatz 483	Landshut	341	1550		landshutmuseum.museen-landshut.de	Di–So 10:00–17:00
+66	Altes Franziskanerkloster			341	1552
+66	Königmuseum im Hofberg	Am Prantlgarten 1	Landshut	332	1553		koenigmuseum.de
+66	KASiMiR-Museum	Alter Franziskanerplatz 484	Landshut	340	1555		kasimirmuseum.de	Mo zu; Di–So 10:00–17:00
+67	Stadtblick			329	1573
+64	Tiergehege		Landshut	326	1595
+27	Stimmwerk! Praxen für Logopädie	Hofgarten 1	Landshut	316	1595	0871 97507257	www.stimmwerk-landshut.de
+22	Kinderkrankenhaus Sankt Marien	Grillparzerstraße 9	Landshut	346	1646	0871 8520	www.kinderkrankenhaus-landshut.de
+0	Dr. med. Margit Stoiber	Pönaiergasse 2	Landshut	262	1652		www.praxis-stoiber.de
+40,68	Badeplatz Jenkofen			315	2399		www.adlkofen.de/freizeit-und-tourismus/freizeitangebote/	Mo–So 8:00–21:00
+23	Konrad Rief			292	4658
+23	Praxisklinik Münchnerau	Weiherbachstraße 2	Landshut	353	847		praxisklinik-muenchnerau.de
+24	Markus Frank	Weiherbachstraße 2	Landshut	353	849	0871 14352177	www.physiotherapie-frank.de	Mo, Mi 7:00–16:00; Di, Do 9:00–19:00; Fr 7:00–18:00
+26,24	Therapiezentrum Magic World	Opalstraße 32	Altdorf	449	929	0871 97697150	physiotherapie-altdorf.de
+1	Dr. Georg Pahl			450	949
+1,2	Dr. Melitta Schmidt	Opalstraße 25	Altdorf	449	950		kfo-altdorf.de
+24	Tausche & Minge			450	951		physiopraxis-altdorf.de
+33	clever fit	Ludwig-Erhard-Straße 36	Landshut	407	1075	0871 96699393	www.clever-fit.com/de/fitnessstudio/landshut-west/	Mo–Fr 6:00–23:00; Sa–So 8:00–21:00
+45,46				408	1106
+30	Dorothea Ritterbusch	Rennweg 111		391	1264			Nach Vereinbarung
+45				362	1301
+22	Bezirkskrankenhaus Landshut	Prof.-Buchner-Straße 22	Landshut	365	1332	0871 6008 0	www.bkh-landshut.de
+28	Antonia Hecht-Jackl	Rennweg 61	Landshut	407	1342			Sprechstunde nach Vereinbarung
+86	Jugendrotkreuz-Hütte	Prof.-Buchner-Straße 20	Landshut	373	1349
+40	Stadtbad Landshut			351	1359			Mi, Sa–Mo 8:00–20:00; Di, Do 6:00–21:00; Fr 8:00–21:00
+33	Fit Stop Landshut			446	1375			Mo–Fr 6:00–24:00; Sa, So 8:00–22:00
+39	Fit Stop	Luitpoldstraße 73	Landshut	445	1375
+22	LA-Regio Kliniken - Klinik Landshut-Mitte	Robert-Koch-Straße 1	Landshut	377	1376	0871 6980	www.la-regio-kliniken.de
+23	Allgemeine Ärztliche Bereitschaftspraxis	Robert-Koch-Straße 1	Landshut	382	1379		www.kvb.de/service/patienten/aerztlicher-bereitschaftsdienst/bereitschaftspraxen/niederbayern/landshut/	Fr 13:00–21:00; Sa, So, Feiertag 9:00–21:00
+23	Gesundheitszentrum am Klinikum			387	1382			Mo, Di, Do 7:30–12:30, 13:30–16:00; Mi, Fr 7:30–12:00
+40	Hallenbad Stadtbad Landshut	Dammstraße 28		356	1384
+24	Physiotherapie Praxis Zeilbeck	Luitpoldstraße 47	Landshut	414	1402	0871 33005757	physiotherapie-zeilbeck.de	Mo–Fr ab 8:00; Sa ab 10:00; Feiertag zu
+0	Dr. Sternfeld			370	1440			Mo–Fr 8:00–12:00, Mo 15:00–17:00, Do 15:00–18:00
+24	Die Reha	Seligenthaler Straße 17	Landshut	444	1448	0871 640401	http://www.reha-landshut.de	Mo–Do 7:00–19:30, Fr 7:00–16:00; Feiertag zu
+39	Turnhallen Seligenthal	Nikolastraße 10	Landshut	413	1449
+27	Evelin Schnellhorn	Seligenthaler Straße 15		445	1452	0871 6877 655	http://www.logopaedie-schellhorn.de
+30	Christine Beier	Seligenthaler Straße 15	Landshut	444	1452
+23	Dr. med. H. Mössmer	Seligenthaler Straße 11	Landshut	443	1459			Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 8:00–14:00
+30,25,24	Dirk Mahler	Seligenthaler Straße 30a	Landshut	448	1460	0871 1408709	www.osteopathie-landshut.de
+1	GemeinschaftsZahnarztPraxis	Seligenthaler Straße 9	Landshut	443	1461	0871 62490	zahnarztpraxis-landshut.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+30,25	Geltinger	Hohe Gred 5	Landshut	399	1461
+7,19	Prof. Dr. med. Karl Götte	Papiererstraße 1a	Landshut	365	1462	0871 6606690	hno-arzt-landshut.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–13:00 offene Sprechstunde; nach Vereinbarung
+79	Zauberraum	Hohe Gred 5	Landshut	399	1462		www.zauberraum-landshut.com
+44				387	1464
+3	Dr. med. Jörg Sandl & Dr. med. Wolfgang Grum	Johannisstraße 26	Landshut	435	1465	0871 69015		Mo–Fr 9:00–12:00, Mo–Do 15:00–18:00; nach Vereinbarung; Feiertag zu
+44				415	1472
+45				414	1473
+72	Zentralbibliothek Seligenthal	Bismarckplatz 14	Landshut	418	1473
+87	ZAK e. V. Zentrum für Arbeit und Kultur			442	1473
+39	Kampfkunstschule Eisheuer	Seligenthaler Straße 22	Landshut	443	1475		www.kyokushinkai.de	Mo, Mi 9:30–22:00; Di, Do 14:00–22:00; Fr 9:30–21:00; Sa 9:30–19:00; So 9:30–14:00
+8	Dr. Schönecker & Dr. Knödl	Seligenthaler Straße 8		431	1484		orthopaeden-landshut.de
+27	Stimmwerk! Praxen für Logopädie	Seligenthaler Straße 8	Landshut	430	1484	0871 97507257	www.stimmwerk-landshut.de
+7	Dr Rojas, Wimmer, Sturm	Seligenthaler Straße 8	Landshut	431	1485	0871 21470	www.hno-landshut.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+24	Dr. Hofe	Seligenthaler Straße 8		430	1486
+1	Astrid Mund	Seligenthaler Straße 8		431	1486
+1	Dr. Josef Dirr und Kollegen	Bismarckplatz 16	Landshut	421	1492	0871 25271	www.zahnaerzte-bismarckplatz.de	Mo, Di, Do 7:30–12:00, 14:00–18:00; Mi, Fr 7:30–12:00
+33,34	Reformer Pilates	Bismarckplatz 20	Landshut	417	1495
+33	New Mountains	Bismarckplatz 20	Landshut	417	1495
+24	Physiotherapie Mühleninsel Maximilian Lechner	Fischergasse 666	Landshut	393	1497	0871 9659962	www.osteopathie.la/standorte/standort-landshut-muehleninsel/	Mo, Do 7:30–18:30; Di, Mi 7:30–19:00; Fr 7:30–12:00
+28	Dr. Hedwig Brun	Fischergasse 668	Landshut	394	1500	0173 5382383	www.psychotherapie-landshut.com	Nach Vereinbarung
+31	Brigitte Brenneis	Zweibrückenstraße 685		405	1500			Nach Vereinbarung
+6	Dr. Müller-Bardoff	Zweibrückenstraße 685		405	1501			Mo–Do 8:00–11:30, 13:30–17:00; Fr 8:00–11:30
+1	Florian Cira	Zweibrückenstraße 685		405	1501			Nach Vereinbarung
+17	Urologie Zentrum Landshut	Mühlenstraße 4	Landshut	388	1503			Mo, Di, Do 7:30–19:00; Mi 7:30–16:00; Fr 7:30–13:00
+31	Isar Head Spa & Thai Massage	Ländgasse 125	Landshut	368	1503			Mo–Sa 11:00–20:00
+0	Hausarztpraxis Mühleninsel	Fischergasse 660	Landshut	393	1504	0871 96284070	hausaerztemuehleninsel.de	Mo 8:30–12:30, 13:00–18:00; Di 8:00–12:30, 14:00–18:00; Mi 8:00–12:00; Do 8:30–12:30; Fr 8:30–12:00
+0,10	Dr. Christian Russ	Zweibrückenstraße 684	Landshut	404	1504			Mo–Do 8:00–13:00; Fr 8:00–12:00
+20	Radiologie Mühleninsel	Mühlenstraße 4	Landshut	389	1505	0871 923400		Mo–Do 8:00–17:00, Fr 8:00–15:00; Feiertag zu
+24	Julia Höpfl			365	1505
+30,25	Gregor Hahn	Zweibrückenstraße 655	Landshut	395	1508		www.osteopathiepraxis.la
+1	Zahnmedizin Mühleninsel	Zweibrückenstraße 655	Landshut	394	1509		www.zahnmedizin-muehleninsel.de
+29	Stockinger Podologische Fachpraxis	Zweibrückenstraße 721	Landshut	401	1509		fusspflege-stockinger.de
+6	Dr. Verena Thalgott	Zweibrückenstraße 655	Landshut	394	1510
+31	Ping Payom - Traditional Thai Massage	Zweibrückenstraße 724	Landshut	398	1512			Di–Fr 10:00–19:30; Sa 10:00–17:00
+66	Museen Stadtresidenz	Altstadt 79	Landshut	361	1512		www.schloesser.bayern.de/deutsch/schloss/objekte/la_res.htm	Apr–Sep: Di–So 9:00–18:00; Okt–März: 10:00–16:00
+31	Classic Thai Massage	Isargestade 729	Landshut	397	1518	0871 477 34567	www.classic-thaimassage.de	Mo–Sa 9:00–20:00
+30	Naturheilpraxis & Energiezentrum Schötz & Hold	Altstadt 93	Landshut	373	1518		www.naturheilpraxis-landshut.de
+28	Psychologische Beratung	Altstadt 93	Landshut	373	1518		mpu-vogelsang.de
+28	Praxis für Psychotherapie	Altstadt 93	Landshut	373	1518	0871 9657142	landshut-psychotherapie.de
+1	Dr. Christ	Grasgasse 334	Landshut	364	1523
+31	Baan Thai	Altstadt 390		382	1525			Mo–Fr 9:00–20:00; Sa 10:00–20:00
+1	Reiter	Börmergasse 361	Landshut	373	1526			Termine nach Vereinbarung
+78,66	Heilig Geist	Altstadt 394	Landshut	387	1526			Di–So 10:00–17:00
+23	Dr. med. Mica Fuchs-Endo	Altstadt 392	Landshut	384	1526			Mo, Do, Fr 8:00–12:00, Mo, Do 15:00–18:00, Mi 8:00–13:00
+3	Dr. med. Claudia Müller-Aufdemkamp	Altstadt 361	Landshut	373	1526		www.dr-mueller-aufdemkamp.de
+31	Zen Tara Thaimassage	Grasgasse 331	Landshut	363	1527		zentarathaimassage.de
+16	Dipl.-Psych. Christiane Renner	Herrngasse 369	Landshut	380	1529
+72	Stadtbücherei im Salzstadel	Steckengasse 308	Landshut	356	1529	0871 22877	www.landshut.de/stadtbuecherei	Mo zu; Di, Mi, Fr 10:00–18:00; Do 10:00–19:00; Sa 10:00–15:00
+16	Dr. med. Christoph Löffler	Herrngasse 369	Landshut	380	1529
+72	Volksbücherei	Taubengäßchen 342	Landshut	366	1529
+1	Zahnarztpraxis Grasgasse			362	1531
+1	Dr. Falkenstein	Rosengasse 354	Landshut	372	1531
+23	Stefan Brunner, Heino Sator	Innere Regensburger Straße 12	Landshut	435	1533
+75	Ballettschule Nadja Mandl	Herrngasse 375	Landshut	380	1534	0871 9750266	http://www.ballettstudio-mandl.de
+24	Annette Lainer	Neustadt 468	Landshut	351	1534
+3	Johannes Wührl	Neustadt 463	Landshut	351	1534
+78	Kunstverein Landshut e.V.	Herrngasse 375	Landshut	381	1534		www.kunstverein-landshut.de
+15,16	Fachärztliche Gemeinschaftspraxis			357	1536
+23	Dr. Schmeer			357	1536
+28	Ursula Feller	Neustadt 459	Landshut	359	1538
+29	Kosmetik, Fußpflege			386	1539			Nach Vereinbarung
+75	Tanzforum Eva Hornberger	Neustadt 455	Landshut	364	1539	0871 24530	www.tanz-forum.de
+28,16	Praxis für Kinder- und Jugendpsychiatrie und -psychotherapie	Heilig-Geist-Gasse 411	Landshut	388	1540	0871 276680	www.kiju-la.de	Mo–Fr 8:15–12:30, 14:00–17:00
+39	Turnhalle Ursulinen-Realschule			392	1540
+78	Kunstgalerie Hackl	Neustadt 447	Landshut	372	1540	0871 2761459	www.kunstgalerie-hackl.de	Di–Fr 10:00–18:00; Apr–Sep Sa 10:00–14:00; Okt–März Sa 10:00–16:00
+28	Coaching Dipl. Psychologin Marianne Wintersteller	Neustadt 449	Landshut	370	1540	0871 9657317	www.wintersteller-coaching.de
+1	Wibke Weinel			351	1541	0151 29880020	dentosophie-landshut.de	Nach Vereinbarung
+29	Simone Brunner - Podologin	Neustadt 444	Landshut	375	1541
+7	Olaf Jung, Maximilian Jung	Neustadt 521	Landshut	365	1543	0871 22929		Nach Vereinbarung
+28	Anne Lang	Neustadt 506	Landshut	388	1544
+0	Katrin Leonhardt, F.X. Hierlmeier	Heilig-Geist-Gasse 421	Landshut	388	1545	0871 24987		Mo–Fr 9:00–12:00; Mo, Di 15:00–17:00; Do 17:00–19:00, Fr 13:00–15:00
+17	Kiumars Mirzapour	Heilig-Geist-Gasse 421	Landshut	388	1545	0871 2013		Mo–Fr 8:30–12:00; Mo, Di, Do 15:00–18:00
+28	Therapya			388	1545
+3	Dr. med. Philipp Neissner	Neustadt 523	Landshut	368	1546	0871 24058	dr-neissner.de	Mo–Mi 8:00–12:30, 14:00–17:30; Do 8:00–12:30, 14:00–18:30
+1	Veronika Pfliegler	Neustadt 525		369	1546		zahnarztpraxis-pfliegler.de	Mo 8:00–12:00, 13:00–17:00; Di 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 14:00–19:00; Sa–So zu
+23	Labor Becker	Neustadt 532	Landshut	375	1546	0871 96267 0	http://www.labor-bo.de/labor-becker-olgemoeller-kollegen/wir-ueber-uns/so-erreichen-sie-uns.html	Mo–Fr 8:00–18:00; Feiertag zu
+32	Hebammenpraxis und Geburtshaus in der Ussar Villa	Isargestade 748	Landshut	408	1546	0871 96688472	www.geburtshaus-landshut.de
+79	Das Kleine Theater	Bauhofstraße 1	Landshut	392	1547	0871 29465	www.kleinestheater.de	Di–Fr 17:00–19:00
+75	Tanzschule Peterhansl - Le Bal	Regierungsplatz 542	Landshut	369	1556	0871 21641	http://www.tanzschulepeterhansl.de
+30,25	Manfred Lechner	Kramergasse 558	Landshut	362	1559	0871 95362866		Nach Vereinbarung
+34,33	PURITÉ Pilates Studio	Am Alten Viehmarkt 5	Landshut	396	1563		puritepilates.de	Mo–Fr 9:00–20:00; Sa 9:00–14:00; So, Feiertag zu
+80	Kinopolis Landshut	Am Alten Viehmarkt 5	Landshut	394	1569		www.kinopolis.de/lh
+24	La Novita	Maximilianstraße 6	Landshut	372	1572	0871 43019440		Nach Vereinbarung
+78	Konzertsaal Heilig-Kreuz-Kirche	Freyung 630	Landshut	363	1585
+26,24,27,4	Therapya junior			383	1588	0871 2762726	therapya.de
+8,18,25	Dr. Roßbauer	Podewilsstraße 8	Landshut	378	1594	0871 96549818	rossbauer.net
+39	Turnhalle (HCG)			359	1599
+56	Gestüt Landshut			397	1642
+4	Sozialpädiatrisches Zentrum	Grillparzerstraße 9		356	1651		www.spz-landshut.de
+86	Müze Familienzentrum Landshut	Schützenstraße 2	Landshut	433	1653	0871 96549280	familienzentrum-landshut.de	Mo–Fr 9:00–12:00
+8	Facharztzentrum Wirbelsäule und Gelenke	Niedermayerstraße 8	Landshut	414	1658	0871 21001	orthopaedie-landshut.de	Mo, Di, Do 8:00–19:00, Mi 8:00–18:00, Fr 8:00–15:00; Feiertag zu
+24	Krankengymnastik Ines Ebner	Niedermayerstraße 8	Landshut	414	1658	0871 21008	krankengymnastik-ebner.de
+10	Dr. Königbauer Internist	Niedermayerstraße 8	Landshut	414	1658
+23	Ärztehaus Florian	Niedermayerstraße 8	Landshut	414	1659
+24	Physio-Zentrum Landshut	Niedermayerstraße 10	Landshut	416	1663	0871 14227440	www.physio-zentrum-landshut.de	Mo–Do 8:00–20:00, Fr 8:00–15:00; Feiertag zu
+8	Orthopädie Dr. Scheidt	Marschallstraße 19	Landshut	412	1665	0871 89949	www.orthopaedie-scheidt.de	Mo 8:00–12:00, 13:00–17:00; Di 7:00–12:00, 13:00–16:00; Mi 7:30–12:00, 13:00–16:00; Do 7:00–12:00, 13:00–16:00; Fr 7:00–12:00; Feiertag zu
+20	Dr. Geßl Radiologie	Marschallstraße 19	Landshut	413	1665	0871 2764390
+45				409	1679
+67	Carossahöhe			396	1688
+24	Steinmaier	Niedermayerstraße 24	Landshut	431	1716			Nur ach Vereinbarung
+10	Hobelsberger			435	1717			Nach Vereinbarung
+30	Frank Stadler			435	1717			Mo–Fr nach Vereinbarung
+28	Carole Widenka	Holzgasse 2a	Landshut	390	1766	0175 3643537	www.carole-widenka.de
+30	Katharina Knau	Am Vogelherd 6	Landshut	375	1769		www.knau-hypnose.de
+30	Tannenburg	Am Vogelherd 1	Landshut	381	1773
+56	Reittherapiezentrum Natur & Pur		Adlkofen	419	3227	0176 32317199	www.reittherapiezentrumnaturundpur.de
+56	Erlebnishof Betl		Adlkofen	416	3234		www.betl.de
+75	Tanzparadies	Bernsteinstraße 40	Altdorf	475	933	0871 20 21 98 15	tanzpa.de
+1	Bartsch, Dr., Zahnarztpraxis	Bernsteinstraße 40	Altdorf	475	935	0871 34950		Mo 8:00–12:00, 14:00–20:00; Di 7:00–12:00, 13:00–17:00; Mi 7:00–13:00, 14:00–17:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–14:00
+26	Ergotherapie Altdorf	Opalstraße 25	Altdorf	450	950
+0	Hausärztliche Gemeinschaftspraxis Witzko/Wenzler/Matthiesen/Goresch	Opalstraße 25	Altdorf	450	951	0871 9315590	www.altdorf-doctor.de
+33	Kindler Reha Fit	Kristallstraße 7	Altdorf	464	952	0871 9357526	www.kindler-reha-fit.de/standorte/landshut-altdorf/	Mo–Fr 7:30–21:00; Sa–So 10:00–18:00
+34,33	Yogaschule Landshut	Opalstraße 14	Altdorf	461	967	08702 8627	yogaschule-landshut.de
+23	Praxis Dr. Müllerott	Moosstraße 19	Altdorf	496	997	0871 932430
+30	Benno Geißler	Am Einfang 17		503	1006		www.benno-geissler.de
+84	Anglerverein			480	1043
+83	Pressanlage Gartenbauverein Altdorf			479	1044
+38,60	Hubertusschützen Altdorf	Sonnenring 30	Altdorf	478	1046
+29	Beate Reiter	Dekan-Wagner-Straße 28	Altdorf	540	1053			Mo 9:00–12:00, 14:00–16:00; Mi 9:00–12:00; Do 9:00–12:00
+72	Bücherei	Dekan-Wagner-Straße 15	Altdorf	546	1074	0871 95389319	www.markt-altdorf.de	Mo, Do, Fr 14:00–17:00; Di 14:00–19:00; Mi 9:00–11:00
+81	Repair Café Altdorf			546	1074		http://www.repaircafe-landshut.de
+86	Bürgersaal	Dekan-Wagner-Straße 13	Altdorf	545	1075			Mo–Fr 8:00–12:00, Di 14:00–16:00, Do 14:00–18:00
+24	Köferl	Schlesierstraße 1	Altdorf	541	1092
+38	DJK Altdorf e.V.	Böhmerwaldstraße 31A	Altdorf	532	1103
+0	Dr. med. Gabriele Pfann	Goethestraße 1	Landshut	547	1183	0871 95372898		Di–So 11:00–14:00, 17:00–22:00
+35	Taekwondo-Allkampf Pierre Walther		Landshut	549	1183
+24	Peter Nowikow	Goethestraße	Landshut	547	1183	0871 2767135		Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–13:00; Sa zu; So zu
+1	Dr. Roland Körösy	Füttererstraße 75	Landshut	503	1272	0871 72515
+23	Radosai	Dr.-Gerlich-Straße 18	Landshut	509	1346	0871 79762	krankengymnastik-radosai.de	Mo–Fr 7:45–12:00, Mo, Di, Do 13:00–19:00, Mi 13:00–18:30; Feiertag zu, Fr 13:00–18:00
+4	Kinderarzt Gemeinschaftspraxis Dres. Wiesheu/Buckl/Paul/Popp	Sankt-Wolfgang-Platz 13	Landshut	496	1348	0871 9661780		Mi nachmittags Vorsorgetermine, Mo–Fr 7:30–12:00, Mo, Di, Do, Fr 14:00–17:30; Feiertag zu
+0	Dr. med. Sebastian Timmer			518	1372			Mo, Di, Do 7:30–12:00, 14:15–18:00; Mi 7:30–12:00; Fr 7:30–13:00
+33	Clever fit			503	1379
+1	Zahnarztpraxis Dr. Robert Wittmann	Altdorfer Straße 13	Landshut	524	1385	0871 78877	http://zahnarztpraxis-dr-wittmann.de	Mo, Di, Do 7:30–12:00, 13:30–18:00; Mi, Fr 7:30–12:00
+24	Natalia Lind	Altdorfer Straße 8	Landshut	518	1392
+0	Hausarztpraxis Dr. med. Schnurer	Altdorfer Straße 8	Landshut	517	1393	0871 770311	http://www.praxis-schnurer.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:00
+35	Karate Altinger			509	1395
+0	Allgemeinarztpraxis Katharina Schrank			455	1399		nikolapraxis.de	Mo–Fr 8:00–12:00, Mo, Di 15:30–18:00
+31	Skin & Body Boutique	Seligenthaler Straße 33	Landshut	452	1423			Mo–Sa 10:00–20:00; Feiertag, So 11:00–17:00
+6	Smile Eyes Augenärzte	Seligenthaler Straße 54	Landshut	453	1427		www.augenaerzte-muenchen.de/landshut/	Mo–Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+86	AWO Mehrgenerationenhaus und Stadtteilzentrum Nikola	Ludmillastraße 15	Landshut	461	1432		www.awo-landshut.de/beratung.php?page=Mehrgenerationenhaus
+28	Astrid Metko	Schillerstraße 2	Landshut	458	1446	0871 3199838	www.praxismetko.de	Termine nach Vereinbarung
+38,41,48	ETSV 09 Landshut (Geschläftsstelle)	Siemensstraße 2	Landshut	529	1447	0871 71416	www.etsv09landshut.de
+39	ETSV09 - Sparda-Bank Sporthalle			523	1448
+53	LA Bowling	Röntgenstraße 12	Landshut	502	1459	0871 14349851	www.la-bowling.de
+1	Dr. Christina Schätzl	Ludmillastraße 26	Landshut	462	1476	0871 25370	www.xn--zahnrztin-schtzl-ynbj.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, 14:00–19:00; Do 8:00–14:00; Fr 7:30–14:00
+33	Almina Fitness	Siemensstraße 14	Landshut	550	1515		almina-fitness.de
+75	Feli's Tanztreff	Ottostraße 15	Landshut	506	1535
+31	vitabalance			456	1552
+35	Altinger	Porschestraße 21		540	1557
+33	Clever Fit	Porschestraße 21		540	1558
+34,33	Yin Balance	Stethaimerstraße 51		474	1564
+24	PhysioOase	Piflaser Weg 27	Landshut	465	1598	0871 9664221	http://www.physiooase.la/index.php?id=physiooase	Mo–Do 8:00–18:00; Fr 8:00–12:00
+24	Praxis für Physiotherapie Manfred Wiesmeier	Alte Regensburger Straße 14	Ergolding	503	1618	0871 96618060	www.physio-wiesmeier.de	Mo–Do 8:00–20:00; Fr 8:00–15:00
+6	Dr. Glashauser			522	1662	0871 71703	http://www.dr-glashauser.de	Mo 14:00–18:00; Di 8:30–12:30, 14:00–18:00; Mi 8:30–12:30; Fr 8:30–12:30
+5	Dr. Ludolph-Hauser	Gustl-Waldau-Straße 60	Ergolding	524	1665	0871 74013	hautverstehen.de	Mo, Mi 8:00–19:00; Di 8:00–18:00; Do 8:00–17:00; Fr nach Vereinbarung; Feiertag zu
+19	Dr. Bettina Geßner	Gustl-Waldau-Straße 60	Ergolding	524	1665	0171 514 77 90		Nach Vereinbarung
+19	Dr. Kunzelmann	Gustl-Waldau-Straße 60	Ergolding	523	1665	0871 73027	www.mvz-lakumed.de	Mo, Do 8:00–12:30, 14:30–16:30; Di nach Vereinbarung; Mi 8:00–13:00; Fr 8:00–12:00; Feiertag zu
+32	Kindersegen	Gustl-Waldau-Straße 60		524	1665	0871 96618059	www.hebvital.de
+23	Medicentrum Piflas	Gustl-Waldau-Straße 60	Ergolding	523	1665
+31	Annette Walter-Kilian	Gustl-Waldau-Straße 60	Ergolding	523	1665	0871 770464	www.walter-kilian.de	Nach Vereinbarung
+30	Roman Huber	Johannisweg 12	Ergolding	505	1666
+3	Dr. Daira Blasi	Gustl-Waldau-Straße 60	Ergolding	524	1666	0871 974300	praxis-blasi.de	Nach Vereinbarung
+38,60	Königlich privilegierte Feuerschützengesellschaft 1425 Landshut			455	1725
+24	Kommans, Langer		Landshut	454	1738
+38,42	Tennisclub Weiß-Blau Landshut e.V.			532	1751
+38	TC Weiss-Blau Landshut e.V.	Breslauer Straße 125	Landshut	533	1764
+0	Hausarztpraxis Dr. med. Gerda Wiedemann	Ritter-von-Schoch-Straße	Landshut	459	1779
+24	Physiotherapie am Kaserneneck	Ritter-von-Schoch-Straße 21a	Landshut	458	1780	0871 97692222	www.kaserneneck.de
+27	Logopädie am Kaserneneck			457	1780
+23	ONKOZENTRUM am Kaserneneck	Ritter-von-Schoch-Straße 21	Landshut	456	1781	0871 97517588	www.onkozentrum-landshut.de	Mo, Do 8:00–16:00; Di 8:00–15:30; Mi, Fr 8:00–15:00, Feiertag zu
+57	Landshuter Ruderverein			540	1799
+35	Boxverein Bavaria Landshut	Liesl-Karlstadt-Weg 3	Landshut	481	1811
+81	Repair Café Landshut	Liesl-Karlstadt-Weg 4	Landshut	487	1813		http://www.repaircafe-landshut.de	1. So im Monat 15:00–18:00
+86	Alte Kaserne	Liesl-Karlstadt-Weg 4	Landshut	485	1814
+49	DAV Kletterhalle (Sektion Landshut)	Karl-Valentin-Weg 6	Landshut	479	1820		www.kletterzentrum-landshut.de
+73	Städtische Musikschule	Niedermayerstraße 59	Landshut	470	1836
+45	Ritter-von-Schoch-Straße			490	1839			Mai–Sep 9:00–21:00; Okt–Apr 9:00–19:00
+45				464	1860
+33	Smart Gym	E.ON-Allee 5	Landshut	513	1873		landshut.smart-gyms.com
+87	Gesellschaft- und Brettspiele Landshut e.V.	Kiem-Pauli-Straße 8	Landshut	526	1876		brettspiele-landshut.de	Sa–So 14:00–23:00
+38	Vereinsheim SSV 63 La.-Schönbrunn e. V.	Sandstraße 35	Landshut	546	1876
+79	Theaterzelt des Stadttheaters Landshut	Niedermayerstraße 101	Landshut	511	1897
+46				544	2009
+66	Automobil- und Motorrad Museum	Frauenberger Straße 14	Adlkofen	488	2610	0160 8352009	www.automuseum-adlkofen.de
+0	Dr. med. Selma Maierhofer - Fachärztin für Allgemeinmedizin	Königbauerstraße 2	Adlkofen	478	2628
+0	ZIAM Zentrum für Innere & Allgemeinmedizin	Hauptstraße 22	Adlkofen	456	2644	08707 9394777	ziam-hausarzt-landshut.de	Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–12:00
+53	Westermeier			530	2767
+56	Oedhof	Oed 3	Adlkofen	501	2885	08707 1803	www.oedhof.de
+44				547	3645
+45				546	3647
+40	Freibad Wendelskirchen			527	4095
+45				519	4172
+78	Künsterhaus Ganslberg		Altdorf	605	884		fritzkoenigganslberg.de
+66	Altdorf Museum			553	1021		http://www.museum-altdorf.de
+73	Musikschule Altdorf - 'Villa Musica'	Rottenburger Straße 28	Altdorf	631	1057	0871 30310	www.markt-altdorf.de	Mo, Mi, Do 9:00–12:00, Mo, Do 15:00–17:00
+86	Jugendtreff Ziegelei	Rottenburger Straße 24	Altdorf	630	1061			Mo 15:00–19:30
+1	Isabelle Hamburger	Hauptstraße 11	Altdorf	573	1081
+27	Logopädie Walter & Team			556	1089
+1	Dr. Einhellig	Landshuter Straße 2a	Altdorf	560	1106		www.dr-einhellig.de
+0	Dr. Kronschnabl	Landshuter Straße 2a	Altdorf	559	1107		www.arztpraxis-kronschnabl.de
+31	Chinesische Massage Qi Gong	Franz-von-Kobell-Straße 2	Landshut	552	1189	0871 2769902
+72	Stadtbücherei	Weilerstraße 23	Landshut	551	1327		www.landshut.de/kultur-sport/stadtbuecherei
+28	Paartherapie Landshut	Ingolstädter Straße 15	Landshut	631	1364	0871 97478655	www.paartherapie-landshut.de
+39	Fit Plus Quality Club			593	1372
+24	Praxis für Physiotherapie Stefan Zoll	Falkensteinstraße 27	Landshut	579	1376	0871 78859	physio-zoll.de	Mo–Do 7:45–12:30, 13:45–20:00, Fr 7:45–12:00; Feiertag zu
+42	Breitensportanlage TC Rot-Weiss	Waldkirchener Straße 4	Landshut	601	1385
+23	Betriebsarzt BMW Werk			609	1527
+33	GYM10	Industriestraße 38		580	1553		gym10.de/de/fitnessstudio-landshut
+24	Lehner	Industriestraße 33		594	1585	0871 78870	www.krankengymnastik-ergolding.de	Mo–Di 9:00–20:00, Mi 9:00–14:00, Do 9:00–20:00, Fr 9:00–18:00
+1	Birgit Schürmann	Industriestraße 33		595	1585	0871 79935
+61	Karo LA	Industriestraße 16	Ergolding	634	1611
+1	Dr. Obermeier Sebastian, Amberger Hermann	Landshuter Straße 96	Ergolding	625	1623	0871 79229	www.zahnaerzte-ergolding.de	Mo–Fr 8:00–12:30, 14:30–18:00
+0	Zentrum für Innere & Allgemeinmedizin Dr. Wild	Alte Regensburger Straße 47	Ergolding	567	1630	0871 73308	ziam-hausarzt-landshut.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+70	Escape Project	Industriestraße 11	Ergolding	631	1632		www.escape-project.de	Mi–So 10:00–24:00
+30	Elisabeth Lenker	Amselstraße 7	Ergolding	601	1633	0871 9679994
+33	4eva			633	1638
+8	Dr. Pföhler, Dr. Schellin	Industriestraße 11		634	1638	0871 975540	orthopaedie-schellin.de	Mo–Di 7:30–13:00, 15:00–18:00; Mi 7:30–13:00; Do 7:30–13:00, 15:00–18:00; Fr 7:30–13:00
+24,25	Manfred Lechner	Industriestraße 11	Ergolding	633	1639		leos.la
+0	Dr. med. Uta Rzehak	Industriestraße 11		634	1639	0871 43071490	www.hausarzt-industriestrasse.de	Mo–Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 16:30–19:00; Fr 8:00–12:00
+30	Andreas Hangl	Wiesenstraße 1 b		583	1640
+24	Hangl & Fischer	Wiesenstraße 1 b		584	1640	0871 75214
+30	Melanie Stadler	Landshuter Straße 104	Ergolding	600	1644	0871 14231896	www.be-pure.bayern
+33	Kieser Training Landshut	Industriestraße 9	Ergolding	639	1646		www.kieser.de/studios/landshut/
+27	Ergoldinger Logopäden	Industriestraße 9	Ergolding	639	1649		www.ergoldinger-logopaeden.de
+24,25	Physiotherapie und Sport-Osteopathie Morris Truntschka	Festplatzstraße 17	Ergolding	615	1651		www.osteopathielandshut.de
+1	Dr. Igor Miksch			550	1658	0871 73696	dr-miksch.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 16:00–20:00; Mi 8:00–14:00; Do 14:00–18:00; Fr 8:00–13:00
+33	Gym 80			636	1663		www.fitness-landshut.de
+49	Peak7	Untere Sonnenstraße 7		602	1666		boulderhalle-landshut.de
+46				635	1681
+40	Ergomar	Industriestraße 7		650	1682		www.ergomar-ergolding.de
+45				641	1718
+38,42	Tennisclub			647	1757
+38,53	FC Ergolding	Etzstraße 41		644	1766
+54	1. Bahnengolf-Club Landshut e.V.			550	1791
+46				576	1949
+38	LA eRacing e.V.	Am Lurzenhof 1	Landshut	564	1971		www.la-eracing.de
+72	Hochschulbibliothek	Am Lurzenhof 1	Landshut	562	1985			Immer offen
+46				579	2038
+45	Basketballfeld			643	2054
+46				553	3523
+38	Sportclub Pfettrach	Talstraße 18	Altdorf	723	749		sc-pfettrach.de
+23	Dr. med. Christoph Reiter			737	784	08704 291		Mo, Do 7:00–20:00, Di 7:00–17:00, Mi–Fr 7:00–13:00
+24	Therapie Baumgartner	Keplerring 8a	Ergolding	684	1531	0871 34099814	therapie-baumgartner.de
+24	Winterling & Peckl	Mendelstraße 2		675	1554	0871 20285259	schmerzfrei-landshut.de
+24,25	Tamara Hendrich	Biberstraße 36		697	1600		www.osteopathie-tamarahendrich.de
+27	Ingrid Dotzler-Metz	Landshuter Straße 8	Ergolding	722	1612	0871 97477813
+0	Dr. Hofmann	Ahornstraße 111		654	1636	0871 1432250	www.dr-hofmann-ergolding.de	Mo–Di 7:30–11:00, 16:00–18:00; Mi 7:30–11:00; Do 7:30–11:00, 16:00–18:00; Fr 7:30–11:00
+24	Physiopraxis Am Gänsgraben	Am Gänsgraben 59	Ergolding	713	1639	0871 4301600	physio-ergolding.de	Mo–Do 8:00–19:00, Fr 8:00–14:00
+0	Dr. Thomas	Am Gänsgraben 59	Ergolding	713	1639	0871 975690	docta.de	Mo–Di 8:00–12:00, 15:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+30,28	Hypnosepraxis Markus Götz			723	1646	0871 14295231	www.hypnose-praxis-landshut.de	Nach Vereinbarung
+27,26	Daniel Gmahl, Ergotherapie	Lindenstraße 64a		746	1649		ergotherapie-gmahl.de	Nach Vereinbarung
+17,30	Dr. Jochen Zierke, Urologe, Naturheilverfahren	Lindenstraße 64	Ergolding	747	1651			Mo, Di 8:00–11:00, 15:00–18:00; Mi, Fr 8:00–14:00; Do 8:00–11:00, 17:00–20:00
+1	Dr. Kellner	Lindenstraße 64	Ergolding	747	1651	0871 1431114	www.za-lindenstrasse.de	Mo 9:30–14:00, 15:00–19:00; Di 8:00–14:00; Mi–Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+1	Michael Ullmann	Fürstenstraße 15		684	1677		ullmann-zahnarzt.de
+30	Margit Erlacher			744	1679			Di, Mi, Fr, Sa 9:00–12:00, 16:00–19:00
+4	Stelle Salama	Industriestraße 10a		657	1684	0871 72024
+3	Elvira Mukhametzyanova	Industriestraße 10a		658	1685	0871 75045	www.dr-elvira.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–14:00
+10	Fachinternistisches Zentrum	Industriestraße 10a	Ergolding	657	1685	0871 75066	www.fiz-praxis.de/standorte/ergolding-industriestrasse.php	Mo–Do 7:30–12:00, Mo, Di, Do 16:00–18:00, Fr 7:30–11:00
+32	Birgit Maurberger	Industriestraße 10a	Ergolding	658	1686	0871 75045
+26	Praxis für Ergotherapie & Handtherapie Susanne Bloos	Industriestraße 10a	Ergolding	657	1686	0871 97507251	www.ergo-sh.de
+0	Dr. med. Christoph Rieß	Kirschenstraße 1	Ergolding	691	1692	0871 77441	www.dr-riess-ergolding.de	Mo–Di 8:00–11:00, 15:00–18:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–18:00; Fr 8:00–11:00
+72	Gemeindebücherei Ergolding	Bauhofstraße 1a		708	1701			Di 12:00–18:00; Mi 9:00–14:00; Do, Fr 15:00–18:00; Sa 10:00–12:00
+45				654	1719
+38,60	Adlerhortstschützen			711	1744
+30	Manuela Riedeberger	Industriestraße 1a		679	1755	0871 9733581
+30	Elisabeth Stockl	Heimgartenstraße 4	Ergolding	719	1758
+30	Fiorella Pratelli			716	1771	0871 20946011
+30	BWM Amritpal	Donaustraße 31		678	2045	0176 5767 6539	bwm-amrit.de
+10	Praxis Dr. med. Galina Hivrenko	Neißestraße 1b	Landshut	659	2061	0871 952770	praxis-hivrenko.de	Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 14:00–17:00
+24	Elementis Physiotherapie	Neckarplatz 2	Landshut	660	2064		www.elementis-physiotherapie.de	Mo–Do 8:00–13:00, 14:00–19:00; Fr 9:00–14:00; Feiertag zu
+87	Landshuter Umweltzentrum	Neckarplatz 4	Landshut	659	2066		www.la-umweltzentrum.de
+1	Zahnarztpraxis Dr. Peter Hoffmann & Kollegen	Duniwang 7b	Landshut	677	2145	0871 9511944	zahnarzt-hoffmann-landshut.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+44				690	2183
+38,41	Sportheim TSV Landshut-Auloh	Duniwang 3a	Landshut	686	2191
+67	Plaikaturm			655	2219
+68	Badesee Gretlmühle			747	2289
+29	Podologie Zimmer	Leithenstraße 8a	Altdorf	778	708	01512 8806537	podologie-zimmer.de
+27	Sabine Gasch-Wagemann	Therese-Giehse-Straße 16	Ergolding	774	1641	0871 4305883
+30	Beate Seebauer			769	1659	0871 6875334	www.beateseebauer.com
+38,60	Bayerlandschützen			771	1691
+86	Bürgersaal Ergolding	Lindenstraße 40	Ergolding	768	1693
+78	Heimathaus Ergolding			776	1719
+87	Ergoldinger Eisenbahnfreunde e.V.	Rottenburger Straße 14	Ergolding	770	1722		www.ergoldinger-eisenbahnfreunde.de
+24	arcus Krankengymnastik	Rottenburger Straße 31	Ergolding	751	1742	0871 14399939	www.arcus-krankengymnastik.de
+38	FSG Isar e.V.	Duniwang 10	Landshut	780	2188		www.fsg-isar.de
+38,84	Kreis-Fischerverein-Landshut			823	2206
+63	Modellplatz LSV Landshut			826	2696		http://www.lsv-landshut.de/modellflug/
+42,41	DJK SV Furth			904	176		djk-furth.de
+1	Zahnarztpraxis Dr. Benda	Hauptstraße 3	Furth	893	234		www.dr-benda.de
+23	Dr. Eberl und Endrös	Neuhauser Straße 5	Furth	903	236	08704 913040	www.hausarztpraxis-furth.de
+0	Hausarztpraxis am Holledauer Tor	Neuhauser Straße 2	Furth	901	245	08704 1050	praxis-ausmann.de	Mo 8:00–12:00, 15:00–19:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Am Rathausplatz	Maristenhof 4	Furth	904	253		www.physio-furth.de	Mo 9:00–20:00; Di 7:20–10:00; Mi 7:20–14:00; Do 8:00–19:00; Fr 7:20–15:00
+1	ZAHN Mißlinger	Am Rathaus 16	Furth	903	260	08704 620	www.zahn-misslinger.de	Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–12:30
+39	Turnhalle GMS Furth			922	261
+46	Beachvolleyballplatz Furth			935	262
+72	Bücherei Furth	Klosterstraße 9		922	262	08704 927860	www.buecherei-furth.de	Mo 16:00–18:00; Do 17:00–19:00; So 10:00–12:00
+36				913	277
+44				922	282
+24	Physiotherapie Am Mammutbaum	Am Klosterberg 7	Furth	911	283
+46				928	287
+40	Freibad Weigendorf			908	4262
+38	SV Frauenbiburg	Oberbubach 60	Dingolfing	942	4923		www.sv-frauenbiburg.de
+42	Tennishäusl			931	4934
+86	Bürgersaal		Weihmichl	1029	427
+55	Golfclub Landshut e.V.	Oberlippach 2	Furth	953	702	08704 8378	www.golf-landshut.de
+30	Stefan Lackermeier	Käufelkofen-Siedlung 17	Ergolding	1030	1254	0871 9679994
+44				1026	2463
+66	Schulmuseum Ahrain	Landshuter Straße 8B	Essenbach	1023	2470		schulmuseum-ahrain.de
+40	Freibad Ahrain	Badstraße 22a	Essenbach	979	2511
+46				978	2514
+67	Hohe Bürg			971	2981
+60	Schützenheim St. Hubertus Niederaichbach	Prinz-Anselm-Allee 5	Niederaichbach	1017	3163		hubertus-niederaichbach.de	Mi 19:00–22:00
+87	KLJB Frauenbiburg	Frauenbiburger Straße 24	Dingolfing	959	4842
+60	Hubertusschützen			1056	1240
+60	Sendlbachschützen			1106	1829
+30	Naturheilpraxis Annemarie Beck	Am Ring 23		1129	1876	08703 906799
+60	Altschützen Mirskofen			1145	1884
+31	Ruhe- und Entspannungsoase	Obere Sendlbachstraße 9		1135	1899		www.ruhe-und-entspannungsoase.de
+39	Sporthalle (2)			1102	2133
+78	Eskara	Savigneuxplatz 4		1093	2135		www.eskara.de
+72	Bücherei	Savigneuxplatz 2a	Essenbach	1096	2143
+24	ESIO	Ahrainer Straße 2	Essenbach	1111	2145	08703 9899388	www.physiotherapie-esio.de
+79	Bühne am Schardthof			1116	2147		www.buehne-am-schardthof.de
+73	Musikschule Essenbach			1089	2149
+86	Pfarrjugendheim	Ahrainer Straße 10	Essenbach	1107	2155			Nach Vereinbarung
+66	Archäologisches Museum Essenbach			1123	2164		www.essenbach.de/freizeit-kultur/archaeolog-museum/
+24	Praxis für Physiotherapie	Ahrainer Straße 12	Essenbach	1104	2171
+0	ZIAM - Zentrum für Innere und Allgemeinmedizin	Landshuter Straße 8	Essenbach	1130	2173	08703 4651910	ziam-hausarzt-landshut.de	Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 16:00–19:00; Mi, Fr 8:00–12:00
+1	Engelmann	Ahrainer Straße 16	Essenbach	1108	2175
+38,42,61,41	Sportverein Essenbach			1089	2226
+23	Dr. Pomarius			1147	2236	08703 1414	hausarzt-pomarius-essenbach.de
+23	Dr. Liebl			1061	3153
+66	Heimatmuseum			1055	3156
+53	Gemeinschaftshaus			1052	3164
+46				1067	3216
+67	Schloesselberg			1084	3340
+25,0,30	Arztpraxis Dr. med. Erwin Schneider	Hauptstraße 66	Niederviehbach	1121	3818	08702 1249	http://dr-erwin-schneider.de	Mo, Di, Do 8:00–12:00, 16:00–19:00; Mi 8:00–13:00; Fr 8:00–12:00, 13:00–15:00
+40	Freibad Mirskofen	Steinmühle 4	Essenbach	1207	1840	08703 907650		Mai–Sep: Mo–Fr 10:00–20:00; Sa, So 9:00–20:00
+46				1201	1843
+38	Sportheim Mirskofen	Obere Sendlbachstraße 20		1167	1856
+65	Natur und Waldlehrpfad Mirskofen			1187	1894
+38,63	MfV			1223	1984
+35	Yongsant Taekwondo	Alte Landstraße 2		1161	2194
+1	Dr. Müller	Landshuter Straße 32	Wörth a.d.Isar	1230	3386
+26,27	Isar Logopäden			1231	3387
+66	Heimatmuseum Wörth an der Isar	Am Kellerberg 2a	Wörth a.d.Isar	1226	3399		www.heimatsmuseum-woerth-isar.de
+46				1181	3789
+45				1181	3795
+50				1217	3824
+83	Obst- und Gartenbauverein			1218	4327
+45	Bolzplatz			1206	4785
+22	Donauisar Klinikum Dingolfing	Teisbacher Straße 1	Dingolfing	1218	4901	08731 880	http://www.donau-isar-klinikum.de/unser-klinikum/standort-dingolfing/
+46				1260	3571
+60	Schützenverein "Zur See"			1253	3793
+1	Dzierzan			1340	4253
+50				1254	4323
+36	Fitnesspark			1252	4329
+40	Freibad Kronwieden			1322	4339
+42	Tennisverein Kronwieden			1321	4350
+45				1317	4350
+45				1268	4624
+36				1307	4904
+23	Villa Medica	Fischerei 23	Dingolfing	1311	4944	08731 3268190	pschick-group.de/dgf/
+1	Dr. Georg Huber	Fischerei 23	Dingolfing	1311	4945	08731 60611	www.zahnarzt-dingolfing.com	Mo, Mi 8:00–12:00, 13:00–18:00, Di 8:00–12:00, Do 8:00–12:00, 14:00–20:00, Fr 10:00–15:00
+30,25	Wohlrab Osteopathie	Fischerei 14	Dingolfing	1305	4950	08731 3953958	www.osteopathie-wohlrab.de
+30	Praxis für Kosmetik und Naturheilkunde Alvina Burson	Fischerei 18	Dingolfing	1307	4951	08731 39 79399
+26	Robert Härtinger mit Team	Fischerei 18	Dingolfing	1307	4951	08731 326 0458
+0	Dr. med. Yanlin Zhong	Fischerei 18	Dingolfing	1307	4951	08731 2852		Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–17:00
+0	Xiaofei Wei	Fischerei 18	Dingolfing	1307	4951	08731 326 0458
+1	Şerban Stanciu			1297	4953
+50	Skatepark (Dingolfing)			1324	4955
+66	Museum Dingolfing	Obere Stadt 19	Dingolfing	1270	4957		www.museum-dingolfing.de
+28	Praxis für Kinder- und Jugendpsychotherapie	Bruckstraße 22	Dingolfing	1298	4966	0873 130 99958	http://www.kinder-jugend-psychotherapie-krippner-dingolfing.de
+24	Physiotherapie Biehler	Griesgasse 15	Dingolfing	1276	4977		www.physiotherapie-biehler.de
+72	Kreis- und Stadtbibliothek Dingolfing	Marienplatz 2	Dingolfing	1290	4984
+23	Margit Wiesmann			1298	4989
+4	Kinderärzte im Zentrum			1294	4993
+1	Zähne zeigen			1299	4996
+23	Dr. P. Miltschitzky / Dr. F. Mansour			1296	4999	08731 6881
+75	Tanzstudio Patricia			1381	4254
+0	Hausarztpraxis Dr. Langgärtner und Dr. Diezinger	Bahnhofstraße 37	Loiching	1350	4290	0873 166 99		Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+87	Freunde des Kinderspielplatzes Kronwieden			1357	4297
+60	Schützenverein Isartaler Kronwieden			1357	4299		www.isartaler-kronwieden.de
+52				1355	4299
+36				1351	4299
+33	CheckPoint-Fitness			1374	4588
+20	Radiologie Mühleninsel Dingolfing	Keltenstraße 8	Dingolfing	1399	4678			Mo–Do 8:00–17:00; Fr 8:00–15:00
+33	Taekwon-Do Dingolfing			1404	4702
+82	SC Dingolfing e.V.			1406	4728
+38,60	SV Isargrün Goben e.V.			1405	4733
+75	MTTY Studios	Bayernwerkstraße 14	Dingolfing	1386	4864	08731 9384341	www.mttystudios.com	Mo–Fr 16:00–21:15; So 14:00–20:00
+75	RDC			1414	4877
+31	Massage- und Krankengymnastikpraxis in Dingolfing-Höll	Boschstraße 20	Dingolfing	1449	4927	08731 74807		Mo–Fr 7:30–19:00
+24	Paweł Miszczynski	Bahnhofstraße 47	Dingolfing	1390	4949		http://www.physiodingolfing.de
+45	Streetballfeld			1443	4958
+86	Stadtteilzentrum Nord	St.-Josef-Platz 4	Dingolfing	1441	4958	08731 326623	http://quartiermanagement-dingolfing.de
+39	Dreifachturnhalle Höll-Ost			1444	4964
+23	Dr. med. Hans Hulla	Schillerstraße 22	Dingolfing	1425	4966	08731 75152	http://drhulla.de	Mo, Di, Do 8:30–12:00, 16:00–18:00; Mi 8:30–12:00; Fr 8:30–12:00, 14:00–16:00
+73	Städtische Musikschule Dingolfing	Dr.-Martin-Luther-Platz 5	Dingolfing	1377	4969		www.musikschule-dingolfing.de
+28	Praxis für Psychotherapie			1361	4969	01512 9780525
+45				1384	4984
+46				1476	3279
+45				1475	3282
+39	SC Postau	Moosweg 2	Postau	1478	3291		www.sc-postau.de
+39	Eisstock Club Unholzing e.V.			1517	3351
+80	cinema filmpalais	Mengkofener Straße 1	Dingolfing	1469	4868	08731 3261160	cinema-dgf.de
+28	Praxis Franziska Bichlmayer			1647	876	087849695314		Nach Vereinbarung
+46				1604	957
+40	Hohenthann Freibad	Volksbadstraße 14	Hohenthann	1600	959
+23	ambulantes Schlaflabor			1657	912
+55	Golf Leonhardshaun		Ergoldsbach	1659	2261	08771 4096380	www.golfplatz-leonhardshaun.de
+63	Modell Flugplatz			1758	948
+50				1836	2013
+39	TSV Ergoldsbach			1846	2016
+1	Dr. med. dent. Fridtjof Glatzel	Moosstraße 3	Moosthenning	1764	4964			Mo 8:30–12:00; Di, Do 8:30–12:00, 14:00–17:30
+45				1763	4966
+44				1761	4968
+33	my-fit24	Benzstraße 2	Rottenburg a. d. Laaber	1930	287			Mo–So 6:00–23:00
+42	Tennishalle TV Ergoldsbach			1859	1999
+66	Goldbach MUSEUM	Rosemeyerstraße 1	Ergoldsbach	1914	2006	08771 4094339	www.goldbachmuseum.de	3. So im Monat 14:00–16:00; Feiertag zu; nach Vereinbarung
+26	Hand- und Ergotherapie Laborn	Bahnhofstraße 4	Ergoldsbach	1935	2029	08771409866	http://www.ergo-hand-therapie-landshut.de
+1	Zahnarztpraxis Dr. Horst Scharfenberg, Birgit Melzl	Hauptstraße 17	Ergoldsbach	1912	2032	087711565	www.zahnarzt-ergoldsbach.de	Mo 8:00–12:00, 14:00–20:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+3	Frauenarztpraxis Dr. Christine Schröer	Hauptstraße 45	Ergoldsbach	1935	2035	08771 2393		Mo, Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00
+36	Freiluft Fitness Fläche			1852	2038
+24	physioelementa	Hauptstraße 16	Ergoldsbach	1908	2041	08771 4096616	www.physioelementa.de	Mo 8:00–21:00; Di–Do 7:00–20:00; Fr 7:00–14:00
+33	Fit für zwoa	Hauptstraße 22	Ergoldsbach	1911	2053
+33,34	GYM	Bayerbacher Straße 7	Ergoldsbach	1927	2059	08771 409703	www.fitness-ergoldsbach.de	Mo–Do 9:00–13:00, 16:00–22:00; Fr 16:00–22:00; Sa 16:00–20:00; So 9:00–13:00
+0,10,4	Hausarzt Ruhland	Jahnstraße 2	Ergoldsbach	1943	2060	08771 409260	www.hausarztpraxis-ruhland.de	Mo, Di 8:00–12:30, 16:00–18:30; Mi 8:00–12:30; Do 8:00–12:30, 16:00–20:00; Fr 8:00–12:30, 14:00–16:00
+73	Musikschule Heinz Summer	Landshuter Straße 11	Ergoldsbach	1871	2063
+38,60	WSK Landau			1873	4790		www.wsk-landau.de
+23	Praxis an der Schlossklinik			1984	32		www.mvz-lakumed.de/praxis-an-der-schlossklinik/
+22	Schlossklinik Rottenburg	Schloßstraße 1	Rottenburg a. d. Laaber	1980	33	08781 94990	www.lakumed.de/fachgebiete/schlossklinik-rottenburg/
+39	Turnhalle	Pater-Wilhelm-Fink-Straße 20a	Rottenburg a. d. Laaber	2045	191
+81	Repair Café Rottenburg	Bischof-Ketteler-Straße 5	Rottenburg a.d. Laaber	2032	252			1. So im Monat 15:00–18:00
+32	Kindersegen	Max-von-Müller-Straße 21	Rottenburg a.d. Laaber	2050	256		http://www.hebammenpraxis-jobst.de
+3	Aulbach, Takacs	Max-von-Müller-Straße 21	Rottenburg a.d. Laaber	2049	258
+6	Augen-Medizinisches Versorgungszentrum Landshut-Rottenburg	Max-von-Müller-Straße 19	Rottenburg a.d. Laaber	2046	259			Mo–Fr 8:30–12:00, 13:30–15:30
+0	Anton J. Beck	Max-von-Müller-Straße 19	Rottenburg a.d. Laaber	2046	260
+32,24	Pritscher	Marktstraße 9	Rottenburg a.d. Laaber	2015	269
+66	Heimat- und Handwerksmuseum Rottenburg	Pfarrstraße 5	Rottenburg a.d. Laaber	2020	280		http://www.heimatmuseum-rottenburg.de
+66	Radiomuseum Rottenburg	Neufahrner Straße 3	Rottenburg a.d. Laaber	2025	287		www.radiomuseum-rottenburg.de
+24	Physiotherapie Pritsch	Ahornstraße 2	Rottenburg	1966	314
+86	Haus der Vereine	Georg-Pöschl-Straße 16	Rottenburg a.d.Laaber	2038	410
+45	Baketballkorb			2064	178
+50	Skateanlage Rottenburg & Verkehrsübungsplatz			2064	178
+45	Basketballkörbe			2055	185
+40	Freibad			2065	197
+72	Stadtbibliothek Rottenburg	Pater-Wilhelm-Fink-Straße 18	Rottenburg a. d. Laaber	2053	199		www.rottenburg-laaber.de/kultur-freizeit/stadtbibliothek
+73	Musikschule	Pater-Wilhelm-Fink-Straße 18		2054	199
+23	St. Marien	Max-von-Müller-Straße 35a	Rottenburg a.d. Laaber	2070	243
+0	Hausarztpraxis Alte Ziegelei	Max-von-Müller-Straße 21	Rottenburg a.d. Laaber	2051	257
+38,60	Schützenheim			2050	323
+46				2062	1994
+77	Volkshochschule Ergoldsbach-Neufahrn-Bayerbach			2067	2005
+40	Freibad Ergoldsbch			2069	2011
+41,42,44	TSV Bayerbach			2064	2903	08774 969050	www.tsv-bayerbach.de
+0,10	Gemeinschaftspraxis Dr. Glatz, Dr. Forster	Sportplatzsiedlung 11	Bayerbach bei Ergoldsbach	2057	2924	08774910005		Mo, Mi, Fr 8:00–11:00; Di 8:00–11:00, 15:30–17:00; Do 8:00–11:00, 17:00–18:30; Feiertag zu
+1	Dr. Sebastian Buczovsky	Hans-Spielbauer-Straße 1	Mengkofen	2143	4311		www.zahnarzt-mengkofen.de
+38	Sportheim Ettenkofen			2220	1352
+85	Hundesportverein			2166	1920
+26	Praxis für Ergotherapie Robert Härtinger			2168	4350
+1	Praxisklinik Aitrachtal Dr. Rabald und Kollegen	Dr.-Mayr-Straße 4	Mengkofen	2162	4377	08733 930050	http://www.implantate-mengkofen.de
+23	Gemeinschaftspraxis Mengkofen			2201	4394
+24	PhysioKlinik im Aitrachtal	Am Bräugraben 4	Mengkofen	2190	4419		www.physioklinik.de/stationaere_reha/
+40	Hallenbad			2180	4428
+87	Heimatpflege Neufahrn i.NB. e.V.			2325	1848
+23	Dr. med Peter Hamoshi - Praxis für Arbeits- und Verkehrsmedizin	Aposteigweg 4	Neufahrn in Niederbayern	2300	1881	08773 910110	verkehrsmedizin-bayern.regionalinfo.app
+32	Iris Teens Hebammenpraxis	Hauptstraße 62	Neufahrn in Niederbayern	2338	1895
+86	Jugendtreff Lokschuppen			2304	1902
+56	Mensch & Pferd			2445	552	08785 657 9001
+46				2434	852
+54	Mini Golf Neufahrn			2374	1869	01605500407	minigolfneufahrn.wixsite.com/website	Mo–So 13:00–22:00; So 10:00–22:00; Feiertag zu
+1,0	Zahnärzte im alten Rathaus	Hauptstraße 46	Neufahrn in Niederbayern	2360	1904	08773 1022	www.zahnarzt-neufahrn.com	Mo, Mi, Fr 8:00–12:00, Di, Do 7:00–12:00, Mo 14:00–19:00, Mi 13:00–18:00, Fr 13:00–17:00
+46				2374	1944
+24	Praxis für Physiotherapie Wild	Niederfeldstraße 9	Neufahrn in Niederbayern	2384	1947	08773 7078749
+40	Aitrachtaler Freibad Puchhausen			2507	4948		www.mengkofen.de/index.php?id=59
+46				2510	4951
+38,60	Edelweißschützen Haimelkofen		Laberweinting	2585	2994
+39	TSV Hofkirchen			2626	3080
+1	Dres. Michael Penzkofer und Harald Hamoshi	Steinrainer Straße 12	Mallersdorf-Pfaffenberg	2689	2253	08772 8034 50	www.zahnaerzte-pfaffenberg.de	Mo–Do 8:00–19:00; Fr 8:00–15:00; Feiertag zu
+33	Fitnessclub Pfaffenberg			2690	2278	017670677860	fitnessclub-pfaffenberg.de	Mo–So 6:00–23:00
+8	MedArtes	Laberstraße 16	Mallersdorf-Pfaffenberg	2679	2285	08772 5836	www.medartes.de/orthopaedie-landshut/	Mo–Do 8:00–17:00; Mi 8:00–13:00; Fr 8:00–15:00
+1	Praxis für ganzheitliche Zahnheilkunde	Straubinger Straße 20	Mallersdorf-Pfaffenberg	2703	2319	08772 408	www.zahnmueller.de
+46				2743	2333
+45				2741	2335
+40	Freibad Pfaffenberg	Holztraubacher Straße 10	Mallersdorf-Pfaffenberg	2742	2343
+50				2724	2345
+40	Hallenbad			2732	2352
+72	Stadtbibliothek	Straubinger Straße 37	Mallersdorf-Pfaffenberg	2714	2366	08772 8 04 23 41	www.mallersdorf-pfaffenberg.de/kultur-und-freizeit/buecherei.html
+39	Turnhalle			2727	2379
+46				2720	2380
+38,41,42,45	TV Mallersdorf	Bahnhofstraße 35	Mallersdorf-Pfaffenberg	2712	2561		www.tv-mallersdorf.de
+30,25,0	Daniela Beutlhauser	Eichenstraße 26	Mallersdorf-Pfaffenberg	2755	2402		www.naturheilpraxis-beutlhauser.de/kontakt.htm
+21	Nephrologische Praxis	Krankenhausstraße 6	Mallersdorf-Pfaffenberg	2778	2461	08772 80351 0	www.praxen-dr-braun.de/standorte/mallersdorf.aspx
+15,17	Neurologische Praxis	Krankenhausstraße 6	Mallersdorf-Pfaffenberg	2779	2462	08772802858
+16	Psychiatrische Praxis	Krankenhausstraße 6	Mallersdorf-Pfaffenberg	2778	2462	09443 9182829	www.praxisnetz-labertal.de/mitglieder/praxen/psychotherapie/dr-helga-schulte/
+20	Kernspintomographie	Krankenhausstraße 6	Mallersdorf-Pfaffenberg	2777	2463		www.radiologie-regensburg.de/Standorte/Mallersdorf
+22	Kreisklinik Mallersdorf			2778	2465
+18	Rheumatologische Ambulanz	Krankenhausstraße 6	Mallersdorf-Pfaffenberg	2781	2467	08772 981375		Nach Termin
+34,33	Ollis Yoga	Buchetweg 7	Mallersdorf-Pfaffenberg	2763	2467		ollis-yoga.de
+33	natural fit	Buchetweg 7	Mallersdorf-Pfaffenberg	2762	2476
+38	SV Adlhausen			2889	86
+39	SC Grafentraubach			2889	2852
+38,41	Vereinsheim SV Grafentraubach			2891	2859
+67	13-Türme-Blick			2998	160
+45				3143	1725
+60	Schützenverein Langquaid			3199	350
+23	Dr. med. Limmer	Rottenburger Straße 4	Langquaid	3205	499
+72	Gemeindebücherei Langquaid	Marktplatz 1	Langquaid	3207	503
+23	Gemeinschaftspraxis Risse	Marktplatz 18	Langquaid	3221	514
+1	Zieglmeier und Forster	Marktplatz 18	Langquaid	3222	515
+67	Napoleonshöhe			3240	2026
+38	Sportverein Sallach 1922 eV.			3156	3651
+24	Dreier Rückenzentrum			3218	3995
+46				3271	480
+39	SV Niederleierndorf			3259	806
+0	Medizinisches Versorgungszentrum Geiselhöring	Stadtplatz 8	Geiselhöring	3261	3932	09423 9435699	www.kreiskliniken-bogen-mallersdorf.de/klinik-mallersdorf/mvz-geiselhoering.html	Mo–Fr 7:30–12:00; Mo, Do 15:00–18:00
+66	Museum der Seefahrt			3259	3933
+0	Hausarztpraxis Dr. Garhammer			3253	3956
+40	Hallenbad Geiselhöring	Wittelsbacherstraße 1a	Geiselhöring	3253	3972
+46				3327	4022
+40	Freibad "Laberrutsch’n"	Badstraße 1	Geiselhöring	3324	4026	09423 903799	www.geiselhoering.de/hauptmenue/tourismus-freizeit-sport-kultur/freibad.html
+44				3321	4030
+23	MVZ Schierling	Rathausplatz 25	Schierling	3371	1391
+38	Vereinsheim TV Schierling	Untere Austraße 14		3368	1425		www.tv-schierling-1911.de
+46				3365	1440
+38,42	Vereinsheim TC Aufhausen			3566	2767
+66	Heimatmuseum Sünching	Zum Heimatmuseum 1	Sünching	3596	3808	09480 619	www.heimatmuseum-suenching.de
+45				3598	4407
+0	Hausarztpraxis Sünching - Dr. Hermann Franz Fertig	Regensburger Straße 47 a	Sünching	3827	3489	09480 324	www.praxisfertig.de	Mo, Do 7:00–12:30; Di 7:00–12:30, 16:30–17:45; Mi 7:00–11:00; Fr 7:00–12:30, 15:30–17:30
+1	Dr. med. dent. Christina Fertig	Regensburger Straße 38 a	Sünching	3832	3490	09480 939989		Mo, Do, Fr 8:30–12:00, 14:00–18:00; Di 8:30–12:00, 15:00–19:00; Mi 8:30–12:00
+45				3801	3498
+0	Gemeinschaftspraxis Dr. Steinbauer und Dr. Stoiber	Bahnhofstraße 3	Sünching	3809	3539	09480 1000	hausarzt-steinbauer.de	Mo, Mi, Fr 8:00–11:00; Di 8:00–11:00, 16:00–18:00; Do 8:00–11:00, 16:00–18:30
+1	Dr. med. dent. Birgit Meyer	Kirchstraße 10	Sünching	3796	3543
+86	Vereins- und Jugendhaus Sünching	Bahnhofstraße 41	Sünching	3844	3551
+38,41,39	FC Teugn	Kreutweg 13	Teugn	3905	174
+50				3900	196
+72	Gemeindebücherei			3944	2188		http://www.pfarrgemeinde.hagelstadt.de/html/body_bucherei.html	So 10:20–11:20; Mi 16:00–18:00
+60	BJV Schießanlage Bockenberg			4042	1106
+1	Dr. med. dent. Anita Maćków	Langenerlinger Straße 14	Hagelstadt	3956	2172	09453 998382	www.zahnarzt-hagelstadt.de	Mo, Di, Do 8:30–12:30, 14:00–18:00; Mi, Fr 8:30–14:00
+73	MUSI Cool			3957	2179
+39	Mehrzweckhalle			3963	2190
+0	Hausarztpraxis Irina Eisinger	Gailsbacher Straße 3		3961	2194		irina-eisinger.de
+38,41	Sportheim FC Mötzing e.V.	Am Sportplatz 6	Mötzing	3968	3728
+39	Sportplatz FC Mötzing e.V.			3970	3734
+46				4041	4786
+0	Gemeinschaftspraxis Dr. Markus Hantschel & Bruno Ratter	Scherfeldstraße 18	Thalmassing	4124	1517	09453 99 60 55	hausarzt-thalmassing.de
+36				4060	1926
+28,16	Dr. med. Renate Kausch	Wiesengrund 4	Rain	4070	4718	09429 9472266	www.kinder-jugend-psychiatrie-straubing.de	Mo–Do 9:00–12:00
+39	Sportanlage Rain			4052	4790
+38,41,42	Vereinsheim Peisinger SC	Gartenstraße 9	Bad Abbach	4180	613	09405 961474	http://www.peisinger-sc.de
+51	BMX Bahn			4203	1903
+1	Dr. med. dent. Anton Achhammer	Jahnstraße 14	Alteglofsheim	4180	2029	09453 8679
+23	Dr. med. Heidrun Spitzer	Jahnstraße 14	Alteglofsheim	4178	2031	09453 9666
+24	Praxis Helge Scherg	Jahnstraße 14	Alteglofsheim	4177	2036	09453 999661	www.praxis-scherg.de
+33	TSV Fitness- und Gesundheitszentrum			4178	2036
+46	Beachvolleyballplatz			4161	2038
+73	Bayerische Musikakademie Schloß Alteglofsheim			4189	2040		www.musikakademie.bayern/home/
+1	Praxis für moderne Zahnmedizin	Am Ziegelfeld D7	Alteglofsheim	4240	2122	09453 371	www.dres-berthold.de
+39	Sportanlage Moosham			4235	2806
+46				4204	3497
+39	Stockhalle			4154	4237
+64	Tiergehege			4294	332			Di, Do, Sa 15:00–16:00; So 15:00–17:00
+44				4306	340
+22	Asklepios Zentrum für Rehabilitation			4307	380
+22	Asklepios Klinik Bad Abbach	Kaiser-Karl-V.-Allee 3	Bad Abbach	4327	382		www.asklepios.com/bad-abbach/klinik/
+40	Kaiser Therme			4286	404		www.kaiser-therme.de/home	Mo–Fr 9:00–21:00; Feiertag, Sa, So 9:00–20:00
+45				4322	1983
+23	Dr. med. Bruno Brandscherdt	Dendorferstraße 6	Köfering	4345	2017		www.gemeinschaftspraxis-koefering.de
+33	Natural Fit Köfering	Straßäcker 7	Köfering	4328	2025
+38,41	Sportheim	Ringstraße 10	Aholfing	4309	4936	09429 1490
+40	Inselbad			4361	325
+46				4368	325
+38,40	TSV Bad Abbach Vereinsheim	Inselstraße 2	Bad Abbach	4351	326
+40	TSV Bad Abbach	Inselstraße		4366	340		http://www.tsv-bad-abbach.de
+1	Dr. Tungl + Dr. Hubel Zahnarztpraxis	Am Markt 24	Bad Abbach	4359	406		zahnarzt-abbach.de
+43,42	Sportpark Goldtal	Goldtalstraße 8	Bad Abbach	4373	543	09405 961010	www.ghupft-wia-gsprunga.de	Mi–Fr 14:00–19:00; Sa–So 10:00–19:00
+1	Dr. med. dent. Thomas Frank	Gutenbergring 2	Bad Abbach	4360	557
+56	Reithof Alzinger			4369	773		alzinger-gemling.de
+39	SSV Köfering			4383	1999		http://ssv-koefering1926.de
+1	Dr. med. dent. Peter Götzfried	Am Bahndamm 3	Köfering	4383	2032
+60	Schützenverein Aholfing "Alte Kameraden" e.V.	Sankt-Lukas-Straße 2a	Aholfing	4426	4700
+60	Gauschützenheim			4493	1103		http://www.ksv-donaugau.de
+66	Heimat und Bauernmuseum	Hauptstraße	Obertraubling	4539	1311
+41	FC Oberhinkofen			4521	1345		http://fc-oberhinkofen.de
+39	FC Mintraching			4517	2367
+39	Mehrzweckhalle	Schmiedgasse 15	Mintraching	4522	2383
+23	Dr. med. Thomas Mauch	Stadlergasse 2a	Mintraching	4541	2396
+39	Sportplatz Aholfing			4469	4662
+40	TSV Bad			4474	4662
+38,42	Dorf- und Vereinshaus Aholfing	Kellerstraße 9	Aholfing	4472	4674		tsv-aholfing.de/dorf-und-vereinshaus-aholfing
+45	Basketballkorb			4610	1279
+44				4601	1439
+45				4603	1761
+63	Modellflugplatz VM Regensburg			4575	2078		http://neu.modellflug-regensburg.de
+33	Fitness Center Mintraching	Rosenhofer Straße 16	Mintraching	4579	2392			Mo–Fr 9:00–22:00; Sa 9:30–17:30
+0	Dr. med. Ernst Horsch	Hauptstraße 2	Mintraching	4550	2394	09406 1630		Mo 8:00–11:30, 15:30–18:30; Di, Mi 8:00–11:30; Do 8:00–11:30, 13:00–18:30; Fr 8:00–11:30, 15:00–17:00
+1	Dr. med. dent. Stephanie Kley	Marktstraße 7	Mintraching	4554	2399	09406 2121	zahnarzt-mintraching.de	Mo, Mi 8:00–14:00; Di, Do 8:00–12:00, 13:00–18:00
+38,41	Vereinsheim SV Pfatter	Jahnstraße 34	Pfatter	4594	3724
+39	Turnhalle Pfatter			4602	3736
+24	Physio-Fit-Sulzer	Maiszanter Weg 39	Pfatter	4598	3855	09481 942095	physio-fit-sulzer.de	Mo–Do 8:00–19:00; Fr 8:00–14:00
+24	Physiozentrum Ostbayern	Straubinger Straße 28b	Pfatter	4606	3920	09481 942030 4	physiozentrum-ostbayern.de	Mo–Do 7:00–18:00; Fr 7:00–14:00; Sa nach Vereinbarung; So, Feiertag zu
+46				4612	3928
+39	MSC-Sportgelände			4611	3930
+38	Stockhäusl			4612	3932		www.msc-pfatter.de
+38,42	Tennisvereinsheim M-S-C Pfatter	Straubinger Straße	Pfatter	4609	3934		www.msc-pfatter.de
+86	Jugendtreff Pfatter	Straubinger Straße 31 a	Pfatter	4611	3938
+85	Hundesportfreunde Pfatter e.V.			4563	3998
+68	Badestrand			4650	29
+23	Gemeinschaftspraxis Dr. Ina Winter & Dr. Georg Preininger	Kunigundenweg 3	Pentling	4668	540	0941 99433	www.praxis-winter-preininger.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–13:00; Fr 8:00–12:00
+46	Beachvolleyball Pentling			4749	586		pentling.de/sportanlagen.html
+44				4650	725
+44				4691	1577
+72	Gemeinde- und Pfarrbücherei			4661	1621			Di 8:30–10:30, 15:00–17:30; Do 16:00–18:30; So 9:30–11:30
+46	SVO Beachvolleyball-Feld			4714	1759
+50	Skaterbahn			4719	1762
+39	Mehrzweckhalle Obertraubling	Walhallastraße 22	Obertraubling	4715	1764		http://www.obertraubling.de/gemeinde.asp?naviid=&ORGID=%7B7F705C7A-04BD-4264-B65D-6151AAC054C3%7D
+39	Sportzentrum Obertraubling			4719	1769		www.sv-obertraubling.de
+45				4722	1775
+45				4711	1775
+68	Sandstrand			4727	2200
+46				4749	2238
+46				4744	2767
+46				4718	3250
+38,41	Sportheim TV Geisling e.V.			4720	3271
+73	Musikschule Pfatter			4651	3840
+24	Physio-Fit	Haidauer Straße 33	Pfatter	4655	3841	09481 942095	physio-fit-sulzer.de	Mo, Di, Do 8:00–12:00, 13:00–19:00; Mi, Fr 8:00–14:00
+0	Dr. med. Grau & Dr. med. Lermer	Nikolastraße 20	Pfatter	4670	3894	09481 500	hausaerzte-pfatter.de	Mo, Mi, Fr 8:00–11:30; Di, Do 8:00–11:30, 17:00–19:30
+1	Dr. med. dent. Lermer	Birkenweg 16	Pfatter	4655	3907	09481 216		Mo, Do 8:00–11:30, 14:00–17:00; Di 8:00–11:30, 14:00–18:30; Mi 8:00–11:30; Fr 8:00–13:30
+51	Dirtpark Gmünd			4691	4345
+24,31	Physikalische Therapie & Massage			4746	4972		http://www.massage-breithaupt.de
+55	Golf Sinzing am Gut Minoritenhof	Minoritenhof 1	Sinzing	4776	283	0941 37 86 100	www.golfsinzing.de
+50	Skaterbahn Pentling			4752	586		pentling.de/sportanlagen.html
+0,4,10	Ärztehaus Pentling	Hölkeringer Straße 7	Pentling	4814	600
+39	TSV Großberg e.V.			4752	604
+20	Privatradiologie Regensburg	Hohengebrachinger Straße 26	Pentling	4793	672	0941 946 8660	www.privatradiologie-regensburg.de	Mo–Do 8:00–18:00; Fr 8:00–14:00
+1	Zahnarztpraxis Dorner	Hohengebrachinger Straße 22	Pentling	4788	672	0941 9428 222	www.zahnaerzte-dorner.de	Mo, Do 8:00–12:00, 13:00–19:00; Di, Fr 8:00–12:00, 13:00–17:00
+45				4817	838
+39	TSV Oberisling e.V.	Lieperkingstraße 4	Regensburg	4816	967
+41,42	TSV Oberisling			4813	976
+44				4817	980
+24	Physiotheraphie Oberisling	Rauberstraße 1	Regensburg	4826	1008
+28	Dr. med. Annette Overbeck-Kurzidim			4835	1015			Nach telefonischer Vereinbarung
+44				4838	1331
+44				4828	1356
+44				4824	1434
+46				4771	1578
+33	Fitness Club Megasports	Ernst-Frenzel-Straße 14	Obertraubling	4771	1583	09401 6767	www.megasports-regensburg.de	Mo–So 9:00–24:00
+33	Gym 80	Neusatzer Straße 10	Neutraubling	4769	1881	09401 2985	http://www.gym80studios.com/gym-80-neutraubling/	Mo–Fr 7:00–23:00; Di, Do 8:00–23:00; Sa, So 9:00–20:00
+3	Frauenarztpraxis Dr. (Univ. Triest) Ricarda Prößl	Stettiner Straße 3	Neutraubling	4809	1901	09401 93940 0	www.frauenaerztin-neutraubling.de	Mo 9:00–16:00; Di 13:00–18:00; Mi, Fr 9:00–13:00; Do 9:00–15:00
+15,17	Neurologische Praxis Dr. Benkowitsch	Stettiner Straße 3	Neutraubling	4805	1910	09401 527837 0		Mo–Do 8:00–12:00, 14:00–18:00; Fr–So zu
+33	Clever fit	Pommernstraße 2	Neutraubling	4828	1941
+24	Physiozentrum am Kaufpark	Pommernstraße 11	Neutraubling	4815	1944	09401 5339467	www.physiozentrum-am-kaufpark.de	Mo–Do 7:00–18:00; Fr 7:00–14:00
+54	3D Funhouse	Pommernstraße 7/9	Neutraubling	4818	1948		3d-funhouse.de	Mo–Do 13:00–22:00; Fr, Sa 11:00–23:00; So 11:00–22:00
+49	Boulderhalle Projekt Eins	Pommernstraße 1	Neutraubling	4824	1955	09401 5280096	www.boulderhalle-projekt-eins.de	Mo–Di 16:00–20:00; Do 16:00–20:00
+4	Kinder- und Jugendarztpraxis Neutraubling Dr. med. Katrina Harnacke	Kastanienallee 11b	Neutraubling	4838	2006		www.kinderarztpraxis-neutraubling.de
+45				4809	2108
+44				4810	2109
+46	Beachvolleyball			4764	2178
+50	Skateboardbahn			4835	2199
+68	Sandstrand			4815	2218
+39	Sportanlage Rosenhof			4770	2430
+42	Tennisclub Geisling e. V.			4753	3127
+56	Reithalle			4894	148
+56	Reit- und Springplatz			4892	152
+56	Reitsportzentrum Bruckdorf e. V	Bahnweg 1A	Sinzing	4894	153	0170 2340433	www.reitsportzentrum-bruckdorf.de
+39	Sportclub Sinzing			4921	231
+50				4917	273
+51	Dirtpark Sinzing			4916	281
+15	Dr. Peter Pöschl	Bruckdorfer Straße 10	Sinzing	4905	308	0941 20900853	www.neurologie-sinzing.de	Mo, Di, Do 8:00–12:00, 14:00–17:00, Mi, Fr 8:00–12:00
+23	Gemeinschaftspraxis Dr. Angermeier & Dr. Hinrichs	Bruckdorfer Straße 7a		4903	323	0941 280 4050		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+39	Sporthalle Sinzing			4882	339
+23	Seniorendomizil Haus Maria	Minoritenweg 6	Sinzing	4897	361
+68	Badestelle			4886	435
+67	Hoppefelsen			4924	466
+44				4883	720
+44				4925	813
+0,10	Hausarztpraxis Neuprüll	Karl-Stieler-Straße 50	Regensburg	4948	831	094120917442	www.hausarzt-neupruell.de	Mo–Fr 8:00–11:30, Mo, Di 15:00–17:00, Do 15:00–18:00
+24	Martin Lommer	Karl-Stieler-Straße 56	Regensburg	4945	836			Mo–Mi 8:30–12:00, Mo–Mi 14:00–18:00, Fr 8:00–13:00
+22	Universitätsklinikum Regensburg	Franz-Josef-Strauß-Allee 11	Regensburg	4879	876	0941 944 0	www.uniklinikum-regensburg.de
+72	Teilbibliothek Medizin			4880	903			Mo–Fr 8:00–20:00; Sa 9:00–13:00; Feiertag, So zu
+23	Klinikum der Universität Regensburg, Haupteingang	Franz-Josef-Strauß-Allee 11	Regensburg	4880	905	0941 944 0	www.ukr.de	Mo–Do 7:15–16:00; Fr 7:15–12:00
+46				4922	941
+49	Kletterturm			4926	973
+39	Sportzentrum Uni Regensburg			4928	979
+46				4930	995
+45				4948	1045
+44				4949	1054
+33	all inclusive Fitness Regensburg	Bajuwarenstraße 29	Regensburg	4939	1140		www.ai-fitness.de/studios/regensburg	Mo–Fr 6:00–24:00; Sa–So 7:00–22:00
+33	Reebok Fitness Club			4950	1141
+44				4893	1253
+39	Sportanlage Burgweinting			4937	1301
+46				4930	1324
+46				4869	1330
+45				4937	1353
+39	Sporthalle Grundschule Burgweinting			4918	1373
+44				4931	1399
+1	eDEL weiss zahnkosmetik	Obertraublinger Straße 39	Regensburg	4893	1400	09416903352	edel-weiss-zahnkosmetik.de
+0,25	Gemeinschaftspraxis Dr. A. Karrer/ R. Steiner	Hartinger Straße 3	Regensburg	4895	1411			Mo 8:30–12:00, 16:00–19:00; Di, Do 8:30–12:00, 16:00–18:00; Mi, Fr 8:30–12:00
+72	Stadtbücherei	Friedrich-Viehbacher-Allee 3	Regensburg	4887	1418	09415073471		Di, Mi, Fr 12:00–18:00; Do 12:00–17:00; Sa 10:00–12:30
+44				4876	1454
+50				4867	1498
+44				4893	1692
+38,60	Schützengesellschaft Turmfalke Harting e. V.	Neutraublinger Straße 12	Regensburg	4863	1707		http://www.turmfalke-harting.de
+39	Sportverein Harting e.V.			4896	1747
+45				4920	1927
+1	Herbert Markgraf			4883	1936
+19	Chirurgie- und VenenCentrum	Regensburger Straße 13	Neutraubling	4940	1942	09401 607969 10	www.chirurgie-venen-centrum.de	Mo–Fr 9:00–18:00
+8	MedArtes	Regensburger Straße 13	Neutraubling	4940	1943	09401 60795 0	www.medartes.de/orthopaedie-regensburg/	Mo–Do 8:00–18:00; Fr 8:00–17:00
+1	Dr. Patrick Hennen - Praxis für Oralchirurgie & Implantologie			4941	1943		www.oral-chirurgie.com
+1	Herbert Markgraf			4908	1946
+23	Haus der Gesundheit Tagesklinik			4943	1946
+1	Dr.Achammer			4903	1948		neutraubling.zahnarzt-achhammer.de
+29	Tanja Krieger - Podologie	Sudetenstraße 26	Neutraubling	4915	1957	09401 91 17 660	www.podologie-krieger.de	Mo–Fr Nach Absprache
+82	1. ReMaTa (1. Regensburger Magic und Tabletop Verein)	Sudetenstraße 26	Neutraubling	4916	1958		remata.de	Mi, Fr, Sa 20:00–22:00
+25,0,24,30	Zentrum der Naturheilkunde	Sudetenstraße 26	Neutraubling	4917	1959
+24,25,8,30	Stefanie Rochelt - Deine Heilpraktikerin	Sudetenstraße 26	Neutraubling	4917	1959	09401 9120350	www.koerperkun.de	Mo–Fr 8:30–13:00, Mo, Do 15:00–18:00
+1	Dr. Benjamin Duschl			4853	1962		www.zahnarzt-neutraubling.de
+0	Dr. Enhuber Allgemeinarzt	Aussiger Straße 11	Neutraubling	4876	1971
+35	Nam Wah Pai Neutraubling	Aussiger Straße 13	Neutraubling	4874	1975
+73	Städt. Sing- und Musikschule			4920	1975	09401 539418 0	www.stadt-neutraubling.de/kultur-freizeit-veranstaltungen/musikschule/	Mo, Mi–Do 8:00–12:00; Di 8:00–13:00, 13:30–16:00
+6	Dr. Roesen Augenarzt	Aussiger Straße 13	Neutraubling	4875	1976
+72	Stadtbücherei			4922	1977	09401 539418 54	www.stadt-neutraubling.de/kultur-freizeit-veranstaltungen/stadtbuecherei/	Di 15:00–19:00; Mi 10:00–13:00; Do 14:00–18:00; Fr 15:00–18:00; 1. Sa im Monat 10:00–12:00
+7	Holler Klaus (HNO)	Aussiger Straße 13	Neutraubling	4874	1977
+1	Dr.med.dent. Rupert Zach Zahnarzt			4870	1981		www.zahnarzt-neutraubling.com
+1	Norbert Listl Zahnarzt			4874	1990
+5	Dermatologie Neutraubling	Neudeker Straße 4a	Neutraubling	4875	1991	09401 915555	www.dermatologie-neutraubling.de	Mo 9:00–13:00, 14:00–17:00, Di 9:00–12:00, 13:00–17:00, Mi 9:00–12:00, Do 9:00–12:00, 13:00–17:00, Fr 9:00–13:00
+23	Ärztehaus am Marktplatz	Hans-Watzlik-Straße 5	Neutraubling	4924	1997
+7	HNO Neutraubling	Hans-Watzlik-Straße 5	Neutraubling	4923	1997	09401 51951	http://www.hno-neutraubling.de	Mo 8:30–12:00, 15:00–18:00; Di 9:00–12:00, 15:00–18:00; Mi, Fr 8:30–13:00; Do 9:00–12:00, 15:00–19:00
+23	Praxis Dr. Gerd Kelly			4882	1997	09401 2037	www.dr-gerd-kelly.de
+1	Frau Dr. Maria Theresia Gehring	Waldenburger Straße 3	Neutraubling	4914	1997		www.zahnarzt-oberpfalz.de/regensburg/93073-neutraubling/dr-maria-theresia-gehring.html
+2	Kieferorthopädie am Marktplatz	Marktplatz 5	Neutraubling	4928	2000	09401 8955 0	www.kieferorthopaedie-neutraubling.de	Mo–Fr 9:00–18:00
+23	Geschäfts- und Ärztezentrum			4921	2000
+1	Dr. med. dent. Christian E. Schmid	Waldenburger Straße 7	Neutraubling	4912	2002
+1	Dr.med.dent. Ingeborg Schmidt	Anton-Günther-Straße 2a	Neutraubling	4924	2003		www.dr-ingeborg-schmidt.de
+1	Frau Dr. Susanne Muhr	Waldenburger Straße 9	Neutraubling	4910	2003			Mo, Mi 8:30–12:00, 13:30–18:00; Di 8:30–12:00, 13:00–16:00; Do 8:30–12:00, 13:00–17:00
+24	Heimrath Physio	Oder-Neiße-Straße 1	Neutraubling	4901	2011		www.physio-heimrath.de
+45				4886	2019
+45				4876	2027
+46				4878	2037
+52				4886	2042
+46				4856	2091
+40	Hallenbad Neutraubling	Haidauer Straße 1	Neutraubling	4871	2096	09401 800 741	www.stadt-neutraubling.de/kultur-freizeit-veranstaltungen/hallenbad/	Mo zu; Di 14:00–21:00; Mi, Fr 6:00–7:45, 14:00–21:00; Do 14:00–17:30; Sa, So 9:00–18:00
+83	Restaurant Dalmacija	Haidauer Straße 9	Neutraubling	4861	2105	09401 7448	www.kleingartenverein-neutraubling.de/gastst%C3%A4tte/	Di–Sa 17:00–22:00; So 11:00–15:00, 17:00–20:00; Küchenschluss eine Stunde vor Schließzeit
+42	Tennisanlage Neutraubling			4850	2149		tc-neutraubling.de
+45				4854	2178
+39	TSV Sportpark			4859	2195		www.tsv-neutraubling.de
+54	BGC Neutraubling	Am Sportpark 3	Neutraubling	4857	2225		www.minigolf-neutraubling.de
+38	Vereinsheim Eltheim	Kapellenstraße 21	Barbing	4870	3086
+36	Trimm-Dich-Pfad			4999	649
+24	Praxis für Physiotherapie Stefan Lindner			4968	683	0941 4611900	http://www.physiolindner.de	Mo–Do 8:00–13:00, Fr 8:00–12:00, 13:00–16:00, Mi, Do 14:00–19:00, Mo 14:00–18:00, Di 14:00–17:00
+86	Treffpunkt Seniorenbüro (TPS) Aktivzentrum	Theodor-Heuss-Platz 4	Regensburg	4979	693
+29	Desiree Lommer Podologie und med. Fußpflege	Konrad-Adenauer-Allee 30	Regensburg	4979	701	0941 63086931
+26	Ergotherapie Achatz	Konrad-Adenauer-Allee 30	Regensburg	4979	701	0941 99 25 23 66	ergotherapie-achatz.de
+0	Praxis am Ziegetsberg	Konrad-Adenauer-Allee 30	Regensburg	4979	701	0941 999756	praxisamziegetsberg.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–15:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+79	Regensburger Bauerntheater	Wilhelm-Raabe-Straße 1	Regensburg	4991	780	0941 85958	http://www.regensburger-bauerntheater.de
+28	Praxis für Psychotherapie Kreuzpointner	Wilhelm-Busch-Straße 13	Regensburg	4998	815			Termine nach Vereinbarung
+16	Haus 12: Psychiatrische Institutsambulanz, Gedächtnisambulanz, Personalrat	Universitätsstraße 84	Regensburg	4985	852			Mo–Fr 8:30–12:15, Mo–Fr 12:45–17:00
+45				4998	868
+46				4962	868
+22	medbo Bezirksklinikum Regensburg	Universitätsstraße 84	Regensburg	4979	879		www.medbo.de/standorte/regensburg.html
+39	Haus 37: Mehrzweckhalle			4988	879
+16	Dr. med. Johanna Kirchberg	Universitätsstraße 84	Regensburg	4971	884	0941 9411200
+15,17	Zentrum für Neurologische Rehabilitation	Universitätsstraße 84	Regensburg	4995	905
+72	Bibliothek Recht II			4995	928			Mo–So 8:00–22:00
+79	Theater an der Uni	Albertus-Magnus-Straße 4	Regensburg	4982	936		http://www.theateranderuni.de
+72	Universitätsbibliotheken Recht & Wirtschaft			4999	937			Mo–Fr 8:00–23:00; Sa, So 8:00–22:00
+72	Allgemeiner Lesesaal			4979	956		www.uni-regensburg.de/bibliothek/faecher/zentralbibliothek/allgemeiner-lesesaal/	Mo–Fr 8:00–22:00; Sa 10:00–18:00
+72	Teilbibliothek Chemie und Pharmazie			4958	956			Mo–Fr 8:00–20:00
+72	Multimediazentrum Universitätsbibliothek			4982	957		www.uni-regensburg.de/bibliothek/digitalisierung/multimediazentrum/
+72	Zentralbibliothek Universität Regensburg	Universitätsstraße 31	Regensburg	4981	960	0941 943 3990	www.uni-regensburg.de/bibliothek/index.html	Mo–Fr 6:00–22:00; Sa 10:00–18:00
+72	Lesesaal Philosophicum 1			4989	960			Mo–Fr 8:00–22:00; Sa 10:00–18:00; So 10:00–16:00
+72	Lesesaal Philosophicum 2			4996	962			Mo–Fr 8:00–22:00; Sa 10:00–18:00; So 10:00–16:00
+72	Infozentrum Universitätsbibliothek Regensburg			4981	963		www.uni-regensburg.de/bibliothek/auskunft-und-fachinformationen/	Mo–Fr 8:00–20:00
+44				4994	1035
+86	Bürgerhaus Humboldtstraße	Humboldtstraße 34	Regensburg	4963	1071
+39	FOS/BOS Sporthalle			4987	1076
+45				4999	1077
+46				4999	1082
+39	Sportanlage Bischof-Wittmann-Schule			4954	1105
+75	Tanzatelier Regensburg	Bajuwarenstraße 12	Regensburg	4967	1168	0941 760090	www.tanzatelier-regensburg.de
+44				4996	1187
+33	4Fitness	Bajuwarenstraße 7	Regensburg	4963	1199		www.4fitnesstraining.de/regensburg
+45				4983	1244
+45				4999	1262
+23	Therapiecenter Cinisi	Benzstraße 5	Regensburg	4974	1276		www.cinisi.de
+44				4965	1865
+0,10	Hausarztpraxis Dr. Marco Gärtner	Bischof-Sailer-Straße 5-7	Barbing	4999	1951	09401 911323 2	www.hausarzt-barbing.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Zahnarztpraxis Dr. Duschl M. Sc. & Kollegen	Bischof-Sailer-Straße 3-7	Barbing	4999	1952	09401 5394522	zahnarzt-barbing.de	Mo, Mi 8:00–12:00, 13:00–19:00; Di, Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+75	Tanzstudio Ritmo	Von-Miller-Straße 2	Barbing	4961	2325		http://barbing.tanzstudio-ritmo.de/ritmo-barbing
+39	Body Fit Wörth	Im Haslet 23	Wörth an der Donau	4999	3899	09482 444	http://www.body-fit-woerth.de
+29	Podologische Praxis Reinhold Gritschmeier	Im Haslet 44	Wörth an der Donau	4996	3926	09482 1383	www.podologie-woerth.de	Mo–Fr 8:00–18:00
+80	Do-Li	Donaustraße 7	Wörth an der Donau	4985	3970	09482 2720	www.do-li.de
+22	Kreisklinik Wörth an der Donau	Krankenhausstraße 2	Wörth an der Donau	4987	3995	09482 202 0	www.kreisklinik-woerth.de
