@@ -25,6 +25,9 @@ jobs:
       - name: Essensplan
         if: '!cancelled()'
         run: tests/essensplan/pruefen.sh
+      - name: Angebote und Vorrat
+        if: '!cancelled()'
+        run: tests/angebote/pruefen.sh
       - name: Wecker-Regeln
         if: '!cancelled()'
         run: |

@@ -60,7 +60,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         switch self {
         case .tag: return [.statistik, .bericht, .level]
         case .training: return [.gps, .kraft, .plan, .geraete, .routen]
-        case .essen: return [.essensplan, .einkauf, .essen, .fotoEssen, .wasser, .ziele]
+        case .essen: return [.essensplan, .einkauf, .angebote, .vorrat, .essen, .fotoEssen, .wasser, .ziele]
         case .uhr: return [.waagen, .importieren, .anleitung]
         case .wohl: return Array(Dest.fWohl.children.prefix(6))
         case .coach: return [.plan, .fotoEssen, .bericht]
@@ -419,8 +419,9 @@ private struct MenuCard: View {
     }
 
     private var grid: some View {
-        // In der Liste ist Platz für vier in einer Reihe, auf der Scheibe für drei
-        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: fill ? 3 : 4), spacing: 10) {
+        // In der Liste ist Platz für vier in einer Reihe, auf der Scheibe für drei. Mehr als sechs stehen auch dort zu viert, sonst wird die Karte zu hoch.
+        let many = area.items.count > 6
+        return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: fill && !many ? 3 : 4), spacing: 10) {
             ForEach(area.items) { d in AppIcon(dest: d, size: fill ? 44 : 50) { Router.shared.open(d) } }
         }
         .fixedSize(horizontal: false, vertical: true)

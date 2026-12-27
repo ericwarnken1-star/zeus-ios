@@ -33,13 +33,14 @@ final class Cloud: ObservableObject {
 
     private func request(_ path: String, method: String = "GET", body: Data? = nil, auth: Bool = true,
                          headers: [String: String] = [:]) async throws -> Data {
-        if path.hasPrefix("/functions/v1/coach") && !Consent.shared.allowsAI() {
+        let ai = path.hasPrefix("/functions/v1/coach") || path == "/functions/v1/angebote"
+        if ai && !Consent.shared.allowsAI() {
             throw CloudError(message: "Bitte zuerst der Übermittlung an Anthropic zustimmen.")
         }
         if auth { try await refreshIfNeeded() }
         var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
         r.httpMethod = method
-        r.timeoutInterval = path == "/functions/v1/coach-essen" ? 160 : 60 // ein ganzer Essensplan braucht länger
+        r.timeoutInterval = path == "/functions/v1/coach-essen" || path == "/functions/v1/angebote" ? 160 : 60 // ein ganzer Essensplan oder Prospekt braucht länger
         r.setValue(Self.anonKey, forHTTPHeaderField: "apikey")
         r.setValue("application/json", forHTTPHeaderField: "Content-Type")
         if auth, let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }
@@ -52,7 +53,7 @@ final class Cloud: ObservableObject {
             let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
                 ?? (obj?["message"] as? String) ?? "Serverfehler \(code)"
             if code == 401 && auth && path.hasPrefix("/rest") { session = nil; Keychain.save(nil) }
-            if code == 429 && path.hasPrefix("/functions/v1/coach") {
+            if code == 429 && ai {
                 let lim = (obj?["limit"] as? Int) ?? (Pro.shared.isPro ? Pro.proCoachPerDay : Pro.freeCoachPerDay)
                 Pro.shared.coachLimitReached()
                 throw CloudError(message: (Pro.shared.isPro || !Pro.salesEnabled)
