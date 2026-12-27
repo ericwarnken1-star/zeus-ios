@@ -203,6 +203,7 @@ enum Screenshots {
         case "woche": NavigationStack { WeekView() }.environment(\.pageTint, Dest.woche.pageTint).onAppear { WeekUi.shared.demo() }
         case "woche-hinweis": HomeTab(style: style).onAppear { WeekUi.shared.demo() }
         case "woche-bild": if let s = Story(.sample) { WeekStoryView(.init(story: s, at: UserDefaults.standard.integer(forKey: "woche.bild"))) }
+        case "rennen": RunView().onAppear { RunSession.shared.demoRace() }
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
