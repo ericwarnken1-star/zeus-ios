@@ -46,7 +46,7 @@ struct NutritionTab: View {
         .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
             if Calendar.current.isDateInYesterday(day) { day = Date() }
         }
-        .fullScreenCover(isPresented: $talking) { FoodVoiceView(day: day).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(day: day).clockVeil().environment(\.palette, pal) }
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
         .sheet(item: $editing) { EditFoodView(food: $0).environment(\.palette, pal) }
         .sheet(isPresented: $showGoals) { GoalsView().environment(\.palette, pal) }
@@ -249,8 +249,8 @@ struct AddFoodView: View {
             }
         }
         .onAppear { if recents.isEmpty { recents = n.recents(for: meal) } }
-        .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
-        .fullScreenCover(isPresented: $talking) { FoodVoiceView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
                 BarcodeScanner { code in scanning = false; lookup(code) }.ignoresSafeArea()

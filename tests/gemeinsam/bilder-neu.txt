@@ -58,3 +58,7 @@ woche-finale -screen woche-bild -woche.bild 12
 rennen-wahl -screen run -zeus.design glas -scroll.y 420
 rennen -screen rennen -zeus.design glas
 rennen-hell-gross -screen rennen -zeus.design hell -zeus.bigText YES
+essen-ansagen -screen essen-ansagen -zeus.design glas
+essen-ansagen-liste -screen essen-ansagen-liste -zeus.design glas
+essen-ansagen-hell-gross -screen essen-ansagen-liste -zeus.design hell -zeus.bigText YES
+essen-ansagen-cyber -screen essen-ansagen-liste -zeus.design cyber

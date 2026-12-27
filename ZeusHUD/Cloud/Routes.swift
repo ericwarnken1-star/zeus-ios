@@ -343,7 +343,7 @@ struct RouteDetail: View {
             stars = await cloud.myRating(route.id)
         }
         .fullScreenCover(isPresented: $go, onDismiss: { Task { ranks = await cloud.routeLeaderboard(route.id) } }) {
-            RunView(follow: route, followPoints: points).environmentObject(w).environment(\.palette, pal)
+            RunView(follow: route, followPoints: points).clockVeil().environmentObject(w).environment(\.palette, pal)
         }
     }
 }

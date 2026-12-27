@@ -209,8 +209,8 @@ struct TrainDayView: View {
             readiness = Recovery.today(w).readiness
             if let r = readiness, r < 34 { light = true }
         }
-        .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(item: $gps) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $gps) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
     }
 

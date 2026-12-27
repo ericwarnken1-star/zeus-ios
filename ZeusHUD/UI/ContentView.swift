@@ -60,7 +60,7 @@ struct ContentView: View {
         }
         .sheet(isPresented: $showScan) { scanSheet }
         .fullScreenCover(isPresented: $showWorkout) {
-            WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal)
+            WorkoutView(session: w.workout).clockVeil().environmentObject(w).environment(\.palette, pal)
         }
         .sheet(isPresented: $showReport) { InsightsView().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStats) { StatsView().environmentObject(w).environment(\.palette, pal) }

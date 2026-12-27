@@ -50,11 +50,11 @@ struct TrainingTab: View {
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
-        .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $late) { NavigationStack { AddWorkoutView(asSheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
-        .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showRun) { RunView().clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
