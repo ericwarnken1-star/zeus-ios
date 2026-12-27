@@ -375,6 +375,7 @@ struct ImportView: View {
                         notes.append("\(t.name): war schon da"); continue
                     }
                     RaceStore.add(start: s, sport: t.sport.id, route: t.points.map { RacePoint($0) })
+                    WorkoutTraces.keep(kind: t.sport.id, start: s, hr: t.hr, route: t.points.map { TrackPoint($0) })
                     if meters > 0, ["run", "cycle", "walk"].contains(t.sport.id) { Records.shared.noteRun(meters: meters, seconds: e.timeIntervalSince(s), splits: [], quiet: true) }
                     if e > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: s) }
                     Cloud.shared.uploadWorkout(kind: t.sport.id, start: s, end: e, kcal: kcal, avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: meters)

@@ -22,15 +22,25 @@ struct StatsView: View {
 
     /// Die fertigen Tage. Einmal gerechnet, denn die Seite zeichnet sich mit jedem Puls neu und der Verlauf hat oft Hunderttausende Werte.
     private struct Days {
-        var steps: [DayValue] = [], heart: [DayRange] = [], sleep: [SleepDay] = [], resting: [DayValue] = [], spo2: [DayValue] = []
+        var steps: [DayValue] = [], heart: [DayRange] = [], sleep: [SleepDay] = [], resting: [DayValue] = [], spo2: [DayValue] = [], work: [DayValue] = []
     }
     @State private var data = Days()
+    /// Angetippter Tag, gilt für alle Karten
+    @State private var picked: Date?
     private var steps: [DayValue] { data.steps }
     private var heart: [DayRange] { data.heart }
     private var sleep: [SleepDay] { data.sleep }
     private var resting: [DayValue] { data.resting }
     private var spo2: [DayValue] { data.spo2 }
-    private func compute() { data = Days(steps: stepDays(), heart: heartDays(), sleep: sleepDays(), resting: restingDays(), spo2: spo2Days()) }
+    private var work: [DayValue] { data.work }
+    private func compute() { data = Days(steps: stepDays(), heart: heartDays(), sleep: sleepDays(), resting: restingDays(), spo2: spo2Days(), work: workDays()) }
+
+    /// Trainingsminuten je Tag, ohne Pausen
+    private func workDays() -> [DayValue] {
+        var sum: [Date: Double] = [:]
+        for x in WorkoutLog.all() where x.start >= from { sum[cal.startOfDay(for: x.start), default: 0] += x.seconds / 60 }
+        return sum.map { DayValue(day: $0.key, value: $0.value) }.sorted { $0.day < $1.day }
+    }
 
     private func stepDays() -> [DayValue] {
         if fromHealth { return reader.steps.map { DayValue(day: $0.day, value: $0.value) } }
@@ -101,6 +111,7 @@ struct StatsView: View {
                     Segmented(options: [(7, "Woche"), (30, Pro.shared.isPro ? "Monat" : "Monat 🔒")], selection: Binding(get: { days }, set: { d in
                         if d == 7 || Pro.shared.isPro { days = d; reload() } else { Pro.shared.requirePro() }
                     }))
+                    Text("Tippe in einem Diagramm auf einen Tag, dann steht oben sein genauer Wert.").font(HUDFont.body(14)).foregroundColor(Palette.dim).frame(maxWidth: .infinity, alignment: .leading)
                     if fromHealth {
                         HStack {
                             if reader.loading { ProgressView().tint(pal.accent) }
@@ -108,7 +119,7 @@ struct StatsView: View {
                         }
                     }
                     card("Schritte", "figure.walk", Hue.steps, empty: steps.isEmpty, average: avgText(steps.map(\.value)), unit: "Schritte am Tag",
-                         best: steps.map(\.value).max().map { ("Bester Tag", number($0)) }) {
+                         best: steps.map(\.value).max().map { ("Bester Tag", number($0)) }, day: { d in value(steps, d).map { (number($0), "Schritte") } }) {
                         Chart {
                             ForEach(steps) { d in
                                 BarMark(x: .value("Tag", d.day, unit: .day), y: .value("Schritte", d.value), width: .ratio(0.62))
@@ -117,9 +128,16 @@ struct StatsView: View {
                             RuleMark(y: .value("Ziel", Double(StepGoal.value))).lineStyle(StrokeStyle(lineWidth: 1.5, dash: [5, 5])).foregroundStyle(Palette.text.opacity(0.55))
                         }
                     }
+                    card("Training", "figure.run", Hue.training, empty: work.isEmpty, average: workTotal, unit: work.count == 1 ? "an einem Tag" : "an \(work.count) Tagen",
+                         best: work.map(\.value).max().map { ("Längster Tag", spanText($0 * 60)) }, day: { d in value(work, d).map { (spanText($0 * 60), "") } }) {
+                        Chart(work) { d in
+                            BarMark(x: .value("Tag", d.day, unit: .day), y: .value("Minuten", d.value), width: .ratio(0.62))
+                                .foregroundStyle(fill(Hue.training)).cornerRadius(days > 7 ? 3 : 7)
+                        }
+                    }
                     if !fromHealth { SleepNights().id("Nacht") }
                     card("Schlaf", "moon.fill", Hue.sleep, empty: sleep.isEmpty, average: avgText(sleepHoursPerNight, digits: 1), unit: "Stunden pro Nacht",
-                         best: sleepHoursPerNight.max().map { ("Längste Nacht", number($0, 1) + " h") }) {
+                         best: sleepHoursPerNight.max().map { ("Längste Nacht", number($0, 1) + " h") }, day: slept) {
                         Chart(sleep) { d in
                             BarMark(x: .value("Nacht", d.day, unit: .day), y: .value("Stunden", d.hours), width: .ratio(0.62))
                                 .foregroundStyle(by: .value("Phase", d.stage.label)).cornerRadius(days > 7 ? 1 : 3)
@@ -127,7 +145,8 @@ struct StatsView: View {
                         .chartForegroundStyleScale(["Tief": Hypnogram.color(.deep, pal), "Leicht": Hypnogram.color(.light, pal), "REM": Hypnogram.color(.rem, pal), "Wach": Hypnogram.color(.awake, pal)])
                     }
                     card("Puls", "heart.fill", Hue.pulse, empty: heart.isEmpty, average: avgText(heart.map(\.avg)), unit: "BPM im Schnitt",
-                         best: heart.map(\.hi).max().map { ("Höchster", number($0)) }) {
+                         best: heart.map(\.hi).max().map { ("Höchster", number($0)) },
+                         day: beats) {
                         Chart(heart) { d in
                             RuleMark(x: .value("Tag", d.day, unit: .day), yStart: .value("Min", d.lo), yEnd: .value("Max", d.hi))
                                 .foregroundStyle(fill(Hue.pulse)).lineStyle(StrokeStyle(lineWidth: days > 7 ? 5 : 11, lineCap: .round)).opacity(0.75)
@@ -135,9 +154,9 @@ struct StatsView: View {
                         }
                     }
                     card("Ruhepuls", "bed.double.fill", Hue.pressure, empty: resting.isEmpty, average: avgText(resting.map(\.value)), unit: "BPM im Schnitt",
-                         best: resting.map(\.value).min().map { ("Tiefster", number($0)) }) { line(resting, Hue.pressure) }
+                         best: resting.map(\.value).min().map { ("Tiefster", number($0)) }, day: { d in value(resting, d).map { (number($0), "BPM") } }) { line(resting, Hue.pressure) }
                     card("SpO₂", "lungs.fill", Hue.oxygen, empty: spo2.isEmpty, average: avgText(spo2.map(\.value)), unit: "% im Schnitt",
-                         best: spo2.map(\.value).min().map { ("Tiefster", number($0) + " %") }) { line(spo2, Hue.oxygen) }
+                         best: spo2.map(\.value).min().map { ("Tiefster", number($0) + " %") }, day: { d in value(spo2, d).map { (number($0) + " %", "") } }) { line(spo2, Hue.oxygen) }
                     if fromHealth {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
                             StatTile(title: "Ø Distanz", value: String(format: "%.1f", locale: german, avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8, symbol: "map.fill", color: Hue.distance)
@@ -155,6 +174,17 @@ struct StatsView: View {
         .onChange(of: [w.history.hr.last?.t, w.history.steps.last?.t, w.history.sleep.last?.end, w.history.spo2.last?.t]) { _ in if !fromHealth { compute() } }
     }
 
+    private func value(_ l: [DayValue], _ day: Date) -> Double? { l.first { cal.isDate($0.day, inSameDayAs: day) }?.value }
+    private func slept(_ day: Date) -> (String, String)? {
+        let l = sleep.filter { cal.isDate($0.day, inSameDayAs: day) && $0.stage != .awake }
+        return l.isEmpty ? nil : (spanText(l.reduce(0) { $0 + $1.hours * 3600 }), "")
+    }
+    private func beats(_ day: Date) -> (String, String)? {
+        guard let x = heart.first(where: { cal.isDate($0.day, inSameDayAs: day) }) else { return nil }
+        return ("Ø " + number(x.avg), "\(number(x.lo)) bis \(number(x.hi)) BPM")
+    }
+    private var workTotal: String? { work.isEmpty ? nil : spanText(work.map(\.value).reduce(0, +) * 60) }
+
     private func start(_ proxy: ScrollViewProxy) {
         guard var card = StatsStart.card else { return }
         StatsStart.card = nil
@@ -163,6 +193,7 @@ struct StatsView: View {
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { withAnimation { proxy.scrollTo(card, anchor: .top) } }
     }
     private func reload() {
+        picked = nil
         compute()
         guard fromHealth else { return }
         Task { await loadHealth() }
@@ -202,7 +233,32 @@ struct StatsView: View {
         .chartYScale(domain: (lo - pad)...(hi + pad))
     }
 
-    private func card<C: View>(_ title: String, _ symbol: String, _ color: Color, empty: Bool, average: String?, unit: String, best: (String, String)?, @ViewBuilder chart: () -> C) -> some View {
+    /// „Di., 23. Dez. · Schritte“
+    private func under(_ d: Date, _ more: String?) -> String {
+        let t = d.formatted(Date.FormatStyle(locale: german).weekday(.abbreviated).day().month(.abbreviated))
+        guard let more else { return t + " · keine Daten" }
+        return more.isEmpty ? t : t + " · " + more
+    }
+
+    /// Antippen wählt den Tag, noch einmal antippen hebt es wieder auf
+    @ViewBuilder private func touch(_ p: ChartProxy, _ g: GeometryProxy) -> some View {
+        let area = g[p.plotAreaFrame], wide = area.width / CGFloat(max(1, days))
+        ZStack(alignment: .topLeading) {
+            if let d = picked, let i = cal.dateComponents([.day], from: from, to: d).day {
+                RoundedRectangle(cornerRadius: AppDesign.current.techy ? 0 : 8).fill(Palette.text.opacity(AppDesign.current.light ? 0.09 : 0.14))
+                    .frame(width: wide, height: area.height).offset(x: area.minX + wide * CGFloat(i), y: area.minY)
+            }
+            Color.clear.contentShape(Rectangle()).onTapGesture { at in
+                let i = min(days - 1, max(0, Int((at.x - area.minX) / wide)))
+                guard let d = cal.date(byAdding: .day, value: i, to: from) else { return }
+                picked = picked == d ? nil : d
+            }
+        }
+        .accessibilityHidden(true)
+    }
+
+    private func card<C: View>(_ title: String, _ symbol: String, _ color: Color, empty: Bool, average: String?, unit: String, best: (String, String)?, day: (Date) -> (String, String)?,
+                               @ViewBuilder chart: () -> C) -> some View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(spacing: 9) {
@@ -211,9 +267,11 @@ struct StatsView: View {
                 }
                 if let average {
                     HStack(alignment: .bottom) {
+                        // Ein angetippter Tag steht an der Stelle des Schnitts, so springt nichts
+                        let own = picked.flatMap { day($0) }
                         VStack(alignment: .leading, spacing: 0) {
-                            Text(average).font(HUDFont.display(30)).foregroundColor(Palette.text)
-                            Text(unit).font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                            Text(picked == nil ? average : own?.0 ?? "–").font(HUDFont.display(30)).foregroundColor(Palette.text)
+                            Text(picked.map { under($0, own?.1) } ?? unit).font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }
                         Spacer()
                         if let best {
@@ -232,6 +290,7 @@ struct StatsView: View {
                         .chartXAxis { AxisMarks(values: .stride(by: .day, count: days > 7 ? 5 : 1)) { _ in
                             AxisValueLabel(format: axisFormat, centered: days == 7) } }
                         .chartYAxis { AxisMarks { _ in AxisGridLine().foregroundStyle(Palette.dim.opacity(0.2)); AxisValueLabel() } }
+                        .chartOverlay { p in GeometryReader { g in touch(p, g) } }
                         .frame(height: 170)
                 }
             }

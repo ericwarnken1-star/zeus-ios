@@ -48,8 +48,9 @@ final class Records: ObservableObject {
         let lifts = StrengthLog.shared.sets
         let byEx = Dictionary(grouping: lifts, by: \.exercise)
         for (ex, sets) in byEx.sorted(by: { $0.key < $1.key }) {
-            if let b = sets.max(by: { $0.oneRM < $1.oneRM }) {
-                out.append(Item(title: Catalog.exercise(ex).name, value: String(format: "%.1f kg × %d", locale: german, b.kg, b.reps), when: b.date))
+            let kind = LiftRules.kind(ex), reps = LiftRules.byReps(kind, sets.map(\.work))
+            if let b = sets.filter({ !reps || $0.kg <= 0 }).max(by: { reps ? $0.reps < $1.reps : $0.oneRM < $1.oneRM }) {
+                out.append(Item(title: Catalog.exercise(ex).name, value: LiftRules.set(kind, b.work), when: b.date))
             }
         }
         return out

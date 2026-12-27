@@ -40,6 +40,9 @@ jobs:
       - name: Trainingsplan
         if: '!cancelled()'
         run: tests/trainingsplan/pruefen.sh
+      - name: Einzelnes Training, Kraft-Logbuch und Wecker
+        if: '!cancelled()'
+        run: tests/training/pruefen.sh
       - name: Training nachtragen
         if: '!cancelled()'
         run: tests/nachtragen/pruefen.sh
@@ -94,12 +97,12 @@ jobs:
       matrix:   # GitHub teilt nicht immer jede Mac-Art zu. Von „neu“ und „alt“ arbeitet je der erste, der einen Mac bekommt.
         include:
           # neu: Xcode 26 oder 27 wie bei Codemagic für den App Store, mit dem Glas-Aussehen von iOS 26
-          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
-          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
-          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-update.txt}
+          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-runde.txt}
+          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-runde.txt}
+          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-runde.txt}
           # alt: Xcode 16.4 mit iOS 18
-          - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder-neu.txt}
-          - {os: macos-15-intel, art: alt, bilder: tests/gemeinsam/bilder-neu.txt}
+          - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder-bereiche.txt}
+          - {os: macos-15-intel, art: alt, bilder: tests/gemeinsam/bilder-bereiche.txt}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 200
     permissions:
@@ -131,5 +134,5 @@ jobs:
       - name: Umzugsdatei
         if: ${{ !cancelled() && env.SCHON != 'ja' }}
         run: swiftc ZeusHUD/Cloud/TransferFile.swift tests/umzug/main.swift -o umzug && ./umzug tests/umzug
-      - run: tests/umzug/simulator.sh
-        if: env.SCHON != 'ja'
+      - run: tests/umzug/simulator.sh   # dauert am längsten, mit „[ohne Umzug]“ in der Nachricht bleibt er weg
+        if: env.SCHON != 'ja' && !contains(github.event.head_commit.message, '[ohne Umzug]')

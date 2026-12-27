@@ -928,6 +928,9 @@ final class WatchManager: NSObject, ObservableObject {
         }
         if Plans.shared.activeID == nil { Plans.shared.activeID = "c25k" }
         if WorkoutLog.all().isEmpty {
+            #if targetEnvironment(simulator)
+            WorkoutDemo.seed()
+            #endif
             let start = Date().addingTimeInterval(-40 * 60)
             WorkoutLog.add(kind: "run", start: start, end: start.addingTimeInterval(24 * 60), kcal: 262, meters: 4100, avgHR: 142, maxHR: 168)
         }

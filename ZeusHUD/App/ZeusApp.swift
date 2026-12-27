@@ -215,6 +215,11 @@ enum Screenshots {
         case "woche-hinweis": HomeTab(style: style).onAppear { WeekUi.shared.demo() }
         case "woche-bild": if let s = Story(.sample) { WeekStoryView(.init(story: s, at: UserDefaults.standard.integer(forKey: "woche.bild"))) }
         case "rennen": RunView().clockVeil().onAppear { RunSession.shared.demoRace() }
+        case "training-liste": WorkoutsView()
+        case "training-seite": if let r = WorkoutDemo.run { WorkoutDetailView(workout: r) }
+        case "kraft": StrengthView()
+        case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
+        case "wecker": AlarmEditor(old: nil)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }
