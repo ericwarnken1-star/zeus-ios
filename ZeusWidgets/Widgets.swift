@@ -1,49 +1,47 @@
 import WidgetKit
 import SwiftUI
 
-/// Werte, die die App für die Widgets ablegt (App-Gruppe)
-struct Snapshot: Codable {
-    var bpm: Int?
-    var steps: Int?
-    var stepGoal: Int = 10_000
-    var readiness: Int?
-    var sleepH: Double?
-    var kcal: Double?
-    var kcalGoal: Double?
-    var water: Double?
-    var updated: Date = .distantPast
-
-    static func load() -> Snapshot {
-        guard let d = UserDefaults(suiteName: "group.de.zeushud.app")?.data(forKey: "widget.snapshot"),
-              let s = try? JSONDecoder().decode(Snapshot.self, from: d) else { return Snapshot() }
-        return s
-    }
-}
-
 struct Entry: TimelineEntry {
     let date: Date
-    let s: Snapshot
+    let s: DaySnapshot
 }
 
 struct Provider: TimelineProvider {
     func placeholder(in context: Context) -> Entry {
-        Entry(date: Date(), s: Snapshot(bpm: 68, steps: 6420, readiness: 72, sleepH: 7.2, kcal: 1450, kcalGoal: 2200, water: 1250))
+        Entry(date: Date(), s: DaySnapshot(bpm: 68, steps: 6420, readiness: 72, sleepH: 7.2, kcal: 1450, kcalGoal: 2200, water: 1250))
     }
     func getSnapshot(in context: Context, completion: @escaping (Entry) -> Void) {
-        completion(context.isPreview ? placeholder(in: context) : Entry(date: Date(), s: Snapshot.load()))
+        completion(context.isPreview ? placeholder(in: context) : Entry(date: Date(), s: DaySnapshot.load().valid(at: Date())))
     }
+    /// Auch ohne die App: nach einer Stunde verschwindet der Puls, um Mitternacht beginnt der neue Tag
     func getTimeline(in context: Context, completion: @escaping (Timeline<Entry>) -> Void) {
-        let e = Entry(date: Date(), s: Snapshot.load())
-        completion(Timeline(entries: [e], policy: .after(Date().addingTimeInterval(15 * 60))))
+        let s = DaySnapshot.load(), now = Date()
+        let midnight = Calendar.current.startOfDay(for: Calendar.current.date(byAdding: .day, value: 1, to: now)!)
+        let times = [now, s.updated.addingTimeInterval(3601), midnight].filter { $0 >= now }.sorted()
+        completion(Timeline(entries: times.map { Entry(date: $0, s: s.valid(at: $0)) }, policy: .after(now.addingTimeInterval(30 * 60))))
+    }
+}
+
+/// Ganze Zahl mit Tausenderpunkt, ohne Wert zwei Striche
+private func count(_ v: Int?) -> String { v.map { $0.formatted(.number.locale(german)) } ?? "--" }
+private func count(_ v: Double?) -> String { count(v.map { Int($0.rounded()) }) }
+
+/// Farbverlauf hinter den Widgets. Vor iOS 17 gehört er samt Rand selbst dazu, sonst stünde weiße Schrift auf Weiß.
+struct WidgetBackground: ViewModifier {
+    @Environment(\.widgetFamily) private var family
+    private let colors = LinearGradient(colors: [Color(red: 0.25, green: 0.18, blue: 0.5), Color(red: 0.75, green: 0.3, blue: 0.5)], startPoint: .topLeading, endPoint: .bottomTrailing)
+
+    func body(content: Content) -> some View {
+        if #available(iOSApplicationExtension 17.0, *) {
+            content.containerBackground(for: .widget) { colors }
+        } else if family == .systemSmall || family == .systemMedium {
+            content.padding(16).background(colors)
+        } else { content }
     }
 }
 
 extension View {
-    @ViewBuilder func widgetBG() -> some View {
-        if #available(iOSApplicationExtension 17.0, *) {
-            containerBackground(for: .widget) { LinearGradient(colors: [Color(red: 0.25, green: 0.18, blue: 0.5), Color(red: 0.75, green: 0.3, blue: 0.5)], startPoint: .topLeading, endPoint: .bottomTrailing) }
-        } else { self }
-    }
+    func widgetBG() -> some View { modifier(WidgetBackground()) }
 }
 
 // MARK: Puls & Tagesform
@@ -106,20 +104,20 @@ struct StepsView: View {
             }
             .gaugeStyle(.accessoryCircular)
         case .accessoryInline:
-            Label("\(e.s.steps ?? 0) Schritte", systemImage: "figure.walk")
+            Label("\(count(e.s.steps)) Schritte", systemImage: "figure.walk")
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 2) {
-                Label("\(e.s.steps ?? 0) Schritte", systemImage: "figure.walk").font(.system(size: 13, weight: .semibold))
+                Label("\(count(e.s.steps)) Schritte", systemImage: "figure.walk").font(.system(size: 13, weight: .semibold))
                 Gauge(value: min(1, frac)) { EmptyView() }.gaugeStyle(.accessoryLinearCapacity)
-                Text("\(Int(e.s.kcal ?? 0)) kcal gegessen · \(Int(e.s.water ?? 0)) ml").font(.system(size: 11)).lineLimit(1)
+                Text("\(count(e.s.kcal)) kcal gegessen · \(count(e.s.water)) ml").font(.system(size: 11)).lineLimit(1)
             }
         default:
             VStack(alignment: .leading, spacing: 6) {
                 Label("Schritte", systemImage: "figure.walk").font(.system(size: 13, weight: .semibold)).foregroundColor(.green)
-                Text("\(e.s.steps ?? 0)").font(.system(size: 30, weight: .heavy, design: .rounded)).foregroundColor(.white).minimumScaleFactor(0.6)
+                Text(count(e.s.steps)).font(.system(size: 30, weight: .heavy, design: .rounded)).foregroundColor(.white).minimumScaleFactor(0.6)
                 ProgressView(value: min(1, frac)).tint(.green)
                 Spacer(minLength: 0)
-                Text("\(Int(e.s.kcal ?? 0)) / \(Int(e.s.kcalGoal ?? 0)) kcal").font(.system(size: 12)).foregroundColor(.white.opacity(0.8))
+                Text("\(count(e.s.kcal)) von \(count(e.s.kcalGoal)) kcal").font(.system(size: 12)).foregroundColor(.white.opacity(0.8))
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
@@ -135,11 +133,53 @@ struct StepsWidget: Widget {
     }
 }
 
+// MARK: Heute mit Wasser-Knopf (wie das Widget „Heute“ auf Android)
+
+struct DayView: View {
+    let e: Entry
+    private func cell(_ v: String, _ t: String, _ icon: String, _ c: Color) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Label(t, systemImage: icon).font(.system(size: 13, weight: .semibold)).foregroundColor(c)
+            Text(v).font(.system(size: 24, weight: .heavy, design: .rounded)).foregroundColor(.white)
+        }
+        .lineLimit(1).minimumScaleFactor(0.6).frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
+    }
+    var body: some View {
+        HStack(spacing: 12) {
+            VStack(spacing: 8) {
+                HStack { cell(count(e.s.steps), "Schritte", "figure.walk", .green); cell(e.s.bpm.map(String.init) ?? "--", "Puls", "heart.fill", .pink) }
+                HStack { cell(count(e.s.kcal), "kcal", "fork.knife", .orange); cell(count(e.s.water), "ml Wasser", "drop.fill", .cyan) }
+            }
+            Link(destination: URL(string: "digifit://wasser")!) {
+                VStack(spacing: 4) {
+                    Image(systemName: "drop.fill").font(.system(size: 20))
+                    Text("+250 ml").font(.system(size: 14, weight: .bold)).lineLimit(1).minimumScaleFactor(0.7)
+                }
+                .foregroundColor(.white).frame(width: 78).frame(maxHeight: .infinity)
+                .background(Color.white.opacity(0.18)).clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .accessibilityElement(children: .ignore).accessibilityLabel("250 Milliliter Wasser eintragen")
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+}
+
+struct DayWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "DigiFitHeute", provider: Provider()) { e in DayView(e: e).widgetBG() }
+            .configurationDisplayName("Heute")
+            .description("Schritte, Puls, Essen und Wasser, mit Knopf für +250 ml.")
+            .supportedFamilies([.systemMedium])
+    }
+}
+
 @main
 struct DigiFitWidgets: WidgetBundle {
     var body: some Widget {
         PulseWidget()
         StepsWidget()
+        DayWidget()
         if #available(iOSApplicationExtension 16.2, *) { WorkoutLive() }
     }
 }

@@ -7,6 +7,9 @@ essen-neu -screen essen-neu -zeus.design glas
 essen-menge -screen essen-menge -zeus.design glas
 essen-neu-hell -screen essen-neu -zeus.design hell
 essen-menge-cyber -screen essen-menge -zeus.design cyber
+design-gym -screen gym -zeus.design glas
+design-herzen -screen design -zeus.design hell -scroll.y 900
+anl-liste-hell -screen anleitungen -zeus.design hell
 plan-essen -zeus.tab 2 -zeus.design glas
 plan-plan -screen essensplan -zeus.design glas
 plan-vorlieben -screen vorlieben -zeus.design glas
@@ -69,3 +72,24 @@ umzug-glas -screen umzug -zeus.design glas
 umzug-unten -screen umzug -zeus.design glas -scroll.y 900
 umzug-hell -screen umzug -zeus.design hell
 umzug-cyber-gross -screen umzug -zeus.design cyber -zeus.bigText YES
+fluselo-seite -screen buddy -zeus.design glas
+fluselo-schrank -screen buddy -zeus.design glas -scroll.y 620
+fluselo-seite-hell -screen buddy -zeus.design hell
+fluselo-schrank-cyber -screen buddy -zeus.design cyber -scroll.y 620
+fluselo-gross -screen buddy -zeus.design glas -zeus.bigText YES
+entdecken-start -screen entdecken -entdecken.plz 80331 -zeus.design glas
+entdecken-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design glas
+entdecken-klettern -screen entdecken -entdecken.plz 80331 -entdecken.suche klettern -zeus.design glas
+entdecken-ideen -screen entdecken -entdecken.tab 1 -zeus.design glas
+entdecken-merkliste -screen entdecken -entdecken.tab 2 -zeus.design glas
+entdecken-ort -screen entdecken-ort -zeus.design glas
+entdecken-aerzte-hell -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design hell
+entdecken-merkliste-cyber -screen entdecken -entdecken.tab 2 -zeus.design cyber -zeus.bigText YES
+training-neu -screen trainingsplan-neu -zeus.design glas
+training-neu-unten -screen trainingsplan-neu -zeus.design glas -scroll.y 900
+training-plan -screen trainingsplan -zeus.design glas
+training-plan-hell -screen trainingsplan -zeus.design hell
+training-tag -screen trainingsplan-tag -zeus.design glas
+training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
+training-satz -screen trainingsplan-satz -zeus.design glas
+training-satz-cyber -screen trainingsplan-satz -zeus.design cyber

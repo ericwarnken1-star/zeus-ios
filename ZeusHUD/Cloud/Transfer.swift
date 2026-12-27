@@ -12,7 +12,7 @@ enum Transfer {
                        "goal.steps", "home.bp", "home.werte", "menu.", "pantry.", "recents", "run.",
                        "zeus.age", "zeus.bigText", "zeus.contrast", "zeus.design", "zeus.fast.", "zeus.heartStyle", "zeus.n.", "zeus.onboarded", "zeus.plan", "zeus.sports.", "zeus.weight"]
     /// Bleibt auf dem alten iPhone: Anmeldung, Einwilligungen, eigene Schlüssel, Pro, gekoppelte Geräte, Merker dieses iPhones und Schalter der Prüf-Abläufe
-    static let stay = ["anleitung", "backup.last", "backup.ok.", "blocked.users", "bp.out", "bp.photo", "bp.test", "cloud.", "coach.", "consent.", "glucose.asked", "gym.test", "home.edit", "home.page",
+    static let stay = ["anleitung", "backup.last", "backup.ok.", "blocked.users", "bp.out", "bp.photo", "bp.test", "cloud.", "coach.", "consent.", "entdecken.", "glucose.asked", "gym.test", "home.edit", "home.page",
                        "import.days.", "intro.page", "lab.photo", "lockscreen.interval", "pro.", "rescue.test", "screen", "scroll.y", "start.test", "sugar.days", "switcher", "transfer.", "werte.tab",
                        "widget.snapshot", "zeus.autoHealth", "zeus.central", "zeus.claudeKey", "zeus.health.", "zeus.med.actions", "zeus.noprompt", "zeus.peripheral", "zeus.sensors", "zeus.tab", "zeus.token"]
     /// Wecker stehen auf der Uhr und werden von dort gelesen, laufende Trainings bleiben hier
@@ -224,7 +224,7 @@ private struct TransferSave: View {
                 if let hint { Text(hint).font(HUDFont.body(16)).foregroundColor(Palette.amber) }
                 Text("Merk dir das Passwort gut. Ohne das Passwort kommt niemand an die Daten, auch wir nicht.").font(HUDFont.body(16)).foregroundColor(Palette.text)
                 Button(busy ? "Einen Moment …" : "Datei sichern oder senden") { make() }
-                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready).opacity(ready ? 1 : 0.5)
+                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
                 if !info.isEmpty { Text(info).font(HUDFont.body(16)).foregroundColor(good ? Palette.green : Palette.amber) }
                 if let last { Text("Zuletzt gesichert: \(last.formatted(date: .long, time: .shortened)) Uhr").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
             }
@@ -291,7 +291,7 @@ struct TransferLoad: View {
             Text("Datei gefunden. Gib jetzt das Passwort ein, das du dir auf dem alten iPhone ausgedacht hast.").font(HUDFont.body(16)).foregroundColor(Palette.text)
             PasswordField(hint: "Passwort", text: $pw, show: show)
             Toggle("Passwort zeigen", isOn: $show).tint(Palette.green).font(HUDFont.body(17)).foregroundColor(Palette.text)
-            Button(busy ? "Einen Moment …" : "Öffnen") { open() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || pw.isEmpty).opacity(pw.isEmpty ? 0.5 : 1)
+            Button(busy ? "Einen Moment …" : "Öffnen") { open() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || pw.isEmpty)
         }
         Button(file == nil ? "Datei auswählen" : "Andere Datei auswählen") { hideKeyboard(); error = ""; picking = true }.buttonStyle(HUDButtonStyle(filled: file == nil)).disabled(busy)
     }
@@ -299,7 +299,7 @@ struct TransferLoad: View {
     @ViewBuilder private func confirm(_ c: TransferFile.Content) -> some View {
         Text("Diese Daten zurückholen?").font(HUDFont.body(19, bold: true)).foregroundColor(Palette.text)
         Text("Gesichert am \(c.created.formatted(date: .long, time: .shortened)) Uhr" + (c.summary.isEmpty ? "." : ":\n" + c.summary.joined(separator: "\n"))).font(HUDFont.body(17)).foregroundColor(Palette.text)
-        Text("Alles, was jetzt in DigiFit auf diesem iPhone steht, wird ersetzt. 30 Tage lang kannst du unter „Umzug“ zum jetzigen Stand zurück.").font(HUDFont.body(16)).foregroundColor(Palette.text)
+        Text("Alles, was jetzt in DigiFit auf diesem iPhone steht, wird ersetzt. Danach schließt du DigiFit einmal und öffnest es neu. 30 Tage lang kannst du unter „Umzug“ zum jetzigen Stand zurück.").font(HUDFont.body(16)).foregroundColor(Palette.text)
         Button("Zurückholen") {
             do { try Transfer.restore(c) } catch { content = nil; self.error = error.localizedDescription }
         }

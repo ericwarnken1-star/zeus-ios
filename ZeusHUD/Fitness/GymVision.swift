@@ -28,7 +28,7 @@ enum GymVision {
     }
 
     private static func identifyLocal(_ image: UIImage) async -> (matches: [Match], source: String) {
-        return (onDevice(image), "iPhone-Erkennung")
+        return (onDevice(image.upright(maxSide: 1024)), "iPhone-Erkennung")
     }
 
     // MARK: Apple Vision (auf dem Gerät)
@@ -56,5 +56,11 @@ extension UIImage {
         guard s > maxSide else { return self }
         let f = maxSide / s, ns = CGSize(width: size.width * f, height: size.height * f)
         return UIGraphicsImageRenderer(size: ns).image { _ in draw(in: CGRect(origin: .zero, size: ns)) }
+    }
+    /// Hochkant-Fotos liegen im Speicher quer. Für die Erkennung wirklich aufrecht drehen.
+    func upright(maxSide: CGFloat) -> UIImage {
+        let f = min(1, maxSide / max(size.width, size.height)), ns = CGSize(width: size.width * f, height: size.height * f)
+        let fmt = UIGraphicsImageRendererFormat(); fmt.scale = 1
+        return UIGraphicsImageRenderer(size: ns, format: fmt).image { _ in draw(in: CGRect(origin: .zero, size: ns)) }
     }
 }

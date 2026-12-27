@@ -35,8 +35,10 @@ struct ZeusApp: App {
                     IntroView(style: style).environment(\.palette, pal)
                 }
                 .onChange(of: phase) { p in
+                    if p == .background { WidgetBridge.push(watch, force: true) }
                     if p == .active {
                         WidgetBridge.push(watch)
+                        Task { await RecoveryHealth.shared.load(); WidgetBridge.push(watch, force: true) }
                         Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
@@ -83,6 +85,8 @@ struct ZeusApp: App {
 /// Antippen der Anzeige auf dem Sperrbildschirm öffnet das laufende Training
 @MainActor private func openWorkout(_ url: URL) {
     guard url.scheme == "digifit" else { return }
+    // Knopf „+250 ml“ im Widget „Heute“
+    if url.host == "wasser" { Router.shared.open(.wasser); return }
     // Ist schon ein Fenster offen (meist das Training selbst), nichts darüberlegen
     let root = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first { $0.isKeyWindow } }.first?.rootViewController
     guard root?.presentedViewController == nil else { return }
@@ -185,10 +189,15 @@ enum Screenshots {
         case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
         case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
+        case "buddy": NavigationStack { FluseloBuddyView() }.environment(\.pageTint, Dest.buddy.pageTint)
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
+        case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
+        case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
+        case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
+        case "trainingsplan-satz": TrainPlayerView(ref: TrainPlans.shared.demoDay, light: false).onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { TrainRun.shared.demo() } }
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
@@ -198,6 +207,8 @@ enum Screenshots {
         case "angebote-maerkte": NavigationStack { OffersView(choose: true) }.environment(\.pageTint, Dest.angebote.pageTint)
         case "angebote-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo(); Pantry.shared.demo() }
         case "vorrat": NavigationStack { PantryView() }.environment(\.pageTint, Dest.vorrat.pageTint).onAppear { MealPlans.shared.demo(); Pantry.shared.demo() }
+        case "entdecken": NavigationStack { DiscoverView() }.environment(\.pageTint, Dest.entdecken.pageTint).onAppear { Wishes.shared.demo() }
+        case "entdecken-ort": PlaceView(place: Place(name: "Physiotherapie Beispiel", kind: "Physiotherapie", street: "Beispielstraße 1", city: "Berlin", lat: 52.53, lon: 13.38, phone: "+49 30 1234567", web: "example.org", hours: "Mo–Fr 8–18 Uhr; Sa 9–12 Uhr")).environment(\.pageTint, Dest.entdecken.pageTint)
         case "vorrat-datum": PantryItemView(item: Pantry.suggest("Milch", "2 l", "kuehl"))
         #endif
         default: Text(s)

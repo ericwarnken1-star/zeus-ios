@@ -8,7 +8,9 @@ struct AddWaterIntent: AppIntent {
     @Parameter(title: "Milliliter", default: 250) var ml: Int
 
     @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        let ml = min(3000, max(1, ml))
         NutritionStore.shared.addWater(Double(ml))
+        WidgetBridge.food()
         let total = Int(NutritionStore.shared.waterMl(on: Date()))
         return .result(dialog: "\(ml) ml eingetragen. Heute bisher \(total) ml.")
     }
@@ -23,7 +25,9 @@ struct ReadinessIntent: AppIntent {
         let h = Storage.load("history.json", as: HistoryData.self) ?? HistoryData()
         let l = Storage.load("live.json", as: LiveLog.self) ?? LiveLog()
         let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
-        let d = Recovery.compute(history: h, live: l, liveHR: [], age: age, hrv: (today: nil, base: nil), healthResting: [:])
+        await RecoveryHealth.shared.load()
+        let health = RecoveryHealth.shared
+        let d = Recovery.compute(history: h, live: l, liveHR: [], age: age, hrv: health.hrv, healthResting: health.resting)
         guard let r = d.readiness else { return .result(dialog: "Für die Tagesform fehlen noch Daten. Trag die Uhr eine Nacht und hol den Verlauf.") }
         let sleep = d.sleepScore.map { " Schlaf-Score \($0)." } ?? ""
         return .result(dialog: "Tagesform \(r) von 100. \(d.readinessText)\(sleep)")

@@ -41,12 +41,12 @@ enum RecipeText {
 
     private static let halves: [Character: Double] = ["½": 0.5, "¼": 0.25, "¾": 0.75]
     private static let line = try! NSRegularExpression(
-        pattern: #"^(?:ca\.?\s*)?(\d+\s+\d/\d|\d+/\d+|\d+(?:[.,]\d+)?[½¼¾]?|[½¼¾])(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(.*)$"#, options: .caseInsensitive)
+        pattern: #"^(?:ca\.?\s*)?(\d+\s*[½¼¾]|\d+\s+\d/\d|\d+/\d+|\d+(?:[.,]\d+)?[½¼¾]?|[½¼¾])(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(.*)$"#, options: .caseInsensitive)
 
     private static func number(_ s: String) -> Double {
         let t = s.trimmingCharacters(in: .whitespaces)
         func d(_ x: String) -> Double { Double(x.replacingOccurrences(of: ",", with: ".")) ?? 0 }
-        if let c = t.last, let h = halves[c] { return h + d(String(t.dropLast())) }
+        if let c = t.last, let h = halves[c] { return h + d(t.dropLast().trimmingCharacters(in: .whitespaces)) }
         if t.contains("/") {
             let p = t.split(whereSeparator: \.isWhitespace).map(String.init), f = p.last!.split(separator: "/").map { d(String($0)) }
             return (p.count > 1 ? d(p[0]) : 0) + (f.count == 2 && f[1] > 0 ? f[0] / f[1] : 0)
@@ -54,7 +54,7 @@ enum RecipeText {
         return d(t)
     }
 
-    /// „200 g Reis“, „2 Eier“, „½ Bund Petersilie“ oder nur „Salz“ (Menge 0 = ohne Angabe)
+    /// „200 g Reis“, „2 Eier“, „1 ½ TL Salz“, „½ Bund Petersilie“ oder nur „Salz“ (Menge 0 = ohne Angabe)
     static func ingredient(_ text: String) -> Ingredient? {
         let bullets: Set<Character> = ["-", "•", "*", "–", " "]
         let t = String(text.trimmingCharacters(in: .whitespacesAndNewlines).drop { bullets.contains($0) })

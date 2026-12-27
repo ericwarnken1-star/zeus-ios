@@ -152,7 +152,7 @@ struct ProView: View {
         ("Uhr, Live-Puls, SpO₂, Schritte, Schlaf, Training", "✓", "✓"),
         ("Apple Health", "✓", "✓"),
         ("Verlauf und Statistik", "7 Tage", "alles"),
-        ("KI-Coach (Chat, Fotos, Wochenplan)", "3 / Tag", "25 / Tag"),
+        ("KI-Coach (Chat, Fotos, Pläne)", "3 / Tag", "25 / Tag"),
         ("Tagesform, Belastung, Schlaf-Score", "–", "✓"),
         ("Trainingspläne, Kraft-Logbuch, Routen", "–", "✓"),
         ("Cloud-Sicherung", "–", "✓"),

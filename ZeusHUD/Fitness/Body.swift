@@ -32,6 +32,23 @@ enum BodyGoal {
     }
 }
 
+/// Pulszone und Kalorien aus dem Puls. Auf Android (`model/Workout.kt`) gleich.
+enum PulseMath {
+    /// Zone 1 bis 5 nach Prozent vom Maximalpuls (50, 60, 70, 80, 90). 0 = unter Zone 1.
+    static func zone(_ bpm: Int, age: Int) -> Int {
+        let p = bpm * 100 / max(1, 220 - age)
+        return p >= 90 ? 5 : p >= 80 ? 4 : p >= 70 ? 3 : p >= 60 ? 2 : p >= 50 ? 1 : 0
+    }
+
+    /// kcal pro Minute nach Keytel et al. (2005). Ohne Angabe zum Geschlecht der Mittelwert aus beiden Formeln.
+    static func kcalPerMin(bpm: Int, kg: Double, age: Int, male: Bool?) -> Double {
+        let b = Double(bpm), a = Double(age)
+        let m = max(0, (-55.0969 + 0.6309 * b + 0.1988 * kg + 0.2017 * a) / 4.184)
+        let w = max(0, (-20.4022 + 0.4472 * b - 0.1263 * kg + 0.074 * a) / 4.184)
+        return male == true ? m : male == false ? w : (m + w) / 2
+    }
+}
+
 /// Eingaben für Körperdaten und Ziel als Text, so wie sie im Feld stehen
 struct BodyInput: Equatable {
     var age = "", cm = "", kg = ""

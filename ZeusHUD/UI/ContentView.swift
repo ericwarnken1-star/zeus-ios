@@ -151,10 +151,10 @@ struct ContentView: View {
             StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true, symbol: "waveform.path.ecg", color: Hue.pressure)
             StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true, symbol: "wind", color: Hue.breath)
             StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true, symbol: "brain.head.profile", color: Hue.stress)
-            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(Locale(identifier: "de_DE"))) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
+            StatTile(title: "Schritte", value: w.steps.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "", fraction: Double(w.steps ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
             StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", locale: german, $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000, symbol: "point.topleft.down.curvedto.point.bottomright.up", color: Hue.distance)
-            StatTile(title: "Kalorien", value: w.kcal.map(String.init) ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal, symbol: "flame.fill", color: Hue.calories)
-            StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% ⚡" : "%", fraction: Double(w.battery ?? 0) / 100, symbol: "battery.75", color: Hue.battery)
+            StatTile(title: "Kalorien", value: w.kcal.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal, symbol: "flame.fill", color: Hue.calories)
+            StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% lädt" : "%", fraction: Double(w.battery ?? 0) / 100, symbol: "battery.75", color: Hue.battery)
         }
     }
 
@@ -237,7 +237,7 @@ struct ContentView: View {
     private var alarms: some View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
-                if w.alarms.isEmpty { Text("Noch keine Wecker.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                if w.alarms.isEmpty { Text("Keine Wecker. Nach dem Koppeln liest die App die Wecker der Uhr.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
                 ForEach(w.alarms) { a in
                     HStack {
                         Text(a.timeText).font(HUDFont.display(20)).foregroundColor(Palette.text)
@@ -317,6 +317,16 @@ struct ContentView: View {
                 }
                 noteToggle("Uhr-Akku unter 20 %", $notes.lowBattery)
                 noteToggle("Ruhepuls auffällig", $notes.restingWarn)
+                if notes.restingWarn {
+                    Stepper(value: $notes.restHigh, in: 70...150, step: 5) {
+                        Text("Obergrenze: \(notes.restHigh) BPM").font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                    }
+                    Stepper(value: $notes.restLow, in: 30...60, step: 5) {
+                        Text("Untergrenze: \(notes.restLow) BPM").font(HUDFont.body(15)).foregroundColor(Palette.dim)
+                    }
+                    Text("Meldet einen Ruhepuls außerhalb der Grenzen und einen Puls, der 10 Minuten lang ohne Training darüber oder darunter liegt. Ersetzt keine ärztliche Untersuchung.")
+                        .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                }
                 noteToggle("Schlafbericht am Morgen", $notes.sleepReport)
                 noteToggle("Wochenbericht am Sonntag", $notes.weeklyReport)
                 noteToggle("Schrittziel erreicht", $notes.stepGoal)
@@ -415,8 +425,6 @@ struct ContentView: View {
         .environment(\.palette, pal)
         .presentationDetents([.medium, .large])
     }
-
-    // MARK: Uhr sucht Handy
 }
 
 /// „Hier bin ich!“ über allem, wenn die Uhr das iPhone sucht

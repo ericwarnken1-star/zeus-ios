@@ -25,5 +25,14 @@ i.cm = "165"; i.kg = "70,5"; i.sex = 0; i.activity = 1; i.aim = -1
 check("Komma beim Gewicht", i.problem == nil && i.kgN == 70.5 && i.goal?.kcal == 1650)
 i.kg = "7o"; check("Unsinn beim Gewicht", i.problem != nil)
 i.kg = "70"; i.aim = 2; check("ohne Ziel kein Vorschlag", i.goal == nil)
+
+// Puls und Kalorien im Training, wie auf Android (PulseMath)
+check("Zone nach Alter", PulseMath.zone(162, age: 40) == 5 && PulseMath.zone(161, age: 40) == 4 && PulseMath.zone(90, age: 40) == 1 && PulseMath.zone(89, age: 40) == 0)
+let man = PulseMath.kcalPerMin(bpm: 140, kg: 80, age: 40, male: true), woman = PulseMath.kcalPerMin(bpm: 140, kg: 80, age: 40, male: false)
+check("Mann bei Puls 140", abs(man - 13.67) < 0.02)
+check("Frau bei Puls 140", abs(woman - 8.38) < 0.02)
+check("ohne Angabe der Mittelwert", abs(PulseMath.kcalPerMin(bpm: 140, kg: 80, age: 40, male: nil) - (man + woman) / 2) < 0.001)
+check("nie unter null", PulseMath.kcalPerMin(bpm: 40, kg: 60, age: 20, male: nil) == 0)
+
 print(bad == 0 ? "Kalorienziel: alles richtig" : "\(bad) Fehler")
 exit(bad == 0 ? 0 : 1)

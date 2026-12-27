@@ -6,10 +6,10 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case fAuswertung, fTraining, fWohl, fFreunde, fMehr
     // Seiten
     case tagesform, statistik, bericht, level, uhr
-    case gps, training, kraft, plan, geraete, atmen, routen
+    case gps, training, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
-    case stimmung, zyklus, medis, blutdruck, werte
+    case buddy, stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
     case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung
 
@@ -30,10 +30,13 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps: return "GPS-Training"
         case .training: return "Training"
         case .kraft: return "Kraft"
+        case .kiplan: return "Trainingsplan"
+        case .trainVorlieben: return "Trainings-Vorlieben"
         case .plan: return "Pläne"
         case .geraete: return "Geräte-Scan"
         case .atmen: return "Atmen"
         case .routen: return "Routen"
+        case .entdecken: return "Entdecken"
         case .essen: return "Essen +"
         case .fotoEssen: return "Essen-Foto"
         case .wasser: return "+250 ml"
@@ -47,6 +50,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .vorrat: return "Vorrat"
         case .waagen: return "Waagen & Gurte"
         case .coach: return "Coach"
+        case .buddy: return "Mein Fluselo"
         case .stimmung: return "Stimmung"
         case .zyklus: return "Zyklus"
         case .medis: return "Medikamente"
@@ -81,10 +85,13 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps: return "map.fill"
         case .training: return "stopwatch.fill"
         case .kraft: return "dumbbell.fill"
+        case .kiplan: return "sparkles"
+        case .trainVorlieben: return "heart.fill"
         case .plan: return "calendar"
         case .geraete: return "camera.viewfinder"
         case .atmen: return "wind"
         case .routen: return "point.topleft.down.curvedto.point.bottomright.up"
+        case .entdecken: return "mappin.and.ellipse"
         case .essen: return "fork.knife"
         case .fotoEssen: return "camera.fill"
         case .wasser: return "drop.fill"
@@ -98,6 +105,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .vorrat: return "refrigerator.fill"
         case .waagen: return "scalemass.fill"
         case .coach: return "sparkles"
+        case .buddy: return "pawprint.fill"
         case .stimmung: return "face.smiling"
         case .zyklus: return "circle.dotted"
         case .medis: return "pills.fill"
@@ -124,9 +132,11 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .level: return Color(hex: 0xffc02e)
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
         case .gps, .routen: return Color(hex: 0x22b573)
-        case .training, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
+        case .training, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
+        case .buddy: return Color(hex: 0xf0503f)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
         case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
+        case .entdecken: return Color(hex: 0x1db8a0)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
@@ -140,45 +150,49 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     /// Suchbegriffe
     var keywords: String {
         switch self {
-        case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen"
-        case .statistik: return "woche monat schritte schlaf puls diagramm"
-        case .bericht: return "gesundheit hinweise auffällig zusammenfassung"
-        case .level: return "xp abenteuer virtuelle strecke alpen jakobsweg herz stil"
-        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku"
-        case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak"
-        case .training: return "workout puls zonen sportart"
+        case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen tagesform"
+        case .statistik: return "verlauf woche monat schritte schlaf puls diagramm"
+        case .bericht: return "gesundheit hinweise auffällig zusammenfassung auswertung schlaf ruhepuls stress spo2 trend"
+        case .level: return "xp punkte abenteuer virtuelle strecken alpen jakobsweg herz stile freischalten"
+        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress"
+        case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu"
+        case .training: return "workout puls zonen sportart starten"
         case .kraft: return "gewichte sätze logbuch gym"
-        case .plan: return "trainingsplan couch 5k ki wochenplan"
-        case .geraete: return "foto fitnessgerät übungen gym"
-        case .atmen: return "entspannen meditation stress"
-        case .routen: return "verzeichnis teilen bewerten rekord"
-        case .essen: return "kalorien lebensmittel barcode mahlzeit"
-        case .fotoEssen: return "kalorien schätzen ki foto"
-        case .wasser: return "trinken"
+        case .kiplan: return "ki trainingsplan plan erstellen workout kraft ausdauer beweglichkeit dehnen yoga pilates hiit tabata zirkel intervalle supersatz gleichgewicht wochenplan muskelaufbau abnehmen bodybuilding dreikampf calisthenics klimmzug liegestütz halbmarathon marathon triathlon trainingsziel spagat handstand haltung beckenboden"
+        case .trainVorlieben: return "ziel tage geräte methoden schonen"
+        case .plan: return "trainingsplan couch 5k gym einsteiger wochenplan fertige pläne"
+        case .geraete: return "foto fitnessgerät übungen gym kamera"
+        case .atmen: return "entspannen meditation stress ruhe"
+        case .routen: return "verzeichnis teilen bewerten rekord bestenliste strecke nachlaufen"
+        case .entdecken: return "suche arzt ärzte zahnarzt physio physiotherapie fitnessstudio sport verein hobby hobbys aktivitäten ausflug freizeit in der nähe umkreis merkliste wunschliste möchte ich machen ideen kurs yoga klettern schwimmbad"
+        case .essen: return "kalorien lebensmittel barcode mahlzeit eintragen"
+        case .fotoEssen: return "kalorien schätzen ki foto mahlzeit"
+        case .wasser: return "trinken wasser"
         case .ernaehrung: return "kalorien nährwerte fasten gewicht"
-        case .ziele: return "kalorienziel wasserziel zielgewicht"
-        case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge"
+        case .ziele: return "kalorienziel wasserziel zielgewicht schrittziel"
+        case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge vorlieben allergie mag ich nicht"
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
         case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
-        case .rezepte: return "rezept kochen kochbuch gerichte zutaten einkaufsliste"
+        case .rezepte: return "rezept kochen backen kochbuch gerichte zutaten einkaufsliste ki idee"
         case .angebote: return "supermarkt prospekt sparen einkaufen plz markt rewe edeka lidl aldi netto penny kaufland preis"
         case .vorrat: return "mhd mindesthaltbarkeit haltbar kühlschrank ablaufen verbrauchsdatum lebensmittel aufbrauchen einfrieren"
         case .waagen: return "waage brustgurt sensoren bluetooth"
-        case .coach: return "ki fragen tipps claude"
-        case .stimmung: return "tagebuch energie laune"
-        case .zyklus: return "periode menstruation"
-        case .medis: return "tabletten supplements vitamine erinnerung"
+        case .coach: return "ki fragen tipps claude chat"
+        case .buddy: return "fluselo maskottchen figur begleiter outfit kleiderschrank belohnung laune motivation fit müde"
+        case .stimmung: return "laune gefühl energie tagebuch wohlbefinden mood"
+        case .zyklus: return "periode menstruation regel eisprung frauen"
+        case .medis: return "tabletten pillen supplements supplemente vitamine erinnerung einnahme"
         case .blutdruck: return "messgerät foto systolisch diastolisch mmhg rr puls tagebuch übersicht"
-        case .werte: return "labor laborwerte befund blutbild blutwerte blutzucker glukose sensor cgm libre dexcom cholesterin verlauf übersicht"
-        case .freunde: return "feed kudos kommentare challenges live standort"
-        case .konto: return "anmelden registrieren sync freunde rangliste"
+        case .werte: return "labor laborwerte befund blutbild blutwerte blutzucker glukose sensor cgm libre dexcom cholesterin hba1c verlauf übersicht foto pdf"
+        case .freunde: return "feed kudos kommentare challenges live standort freunde"
+        case .konto: return "anmelden registrieren sync sicherung freunde rangliste löschen einwilligung"
         case .wusel: return "verbinden app"
-        case .importieren: return "apple health strava garmin gpx csv vergangenheit"
-        case .aussehen: return "design farben herz stil hell dunkel schrift größe kontrast lesbarkeit"
-        case .backup: return "datensicherung backup wiederherstellen"
+        case .importieren: return "importieren apple health strava garmin komoot myfitnesspal gpx tcx csv vergangenheit"
+        case .aussehen: return "design farben herz stil hell dunkel glas warm cyber schrift größe groß kontrast lesbarkeit"
+        case .backup: return "datensicherung backup sichern wiederherstellen"
         case .umzug: return "handywechsel neues iphone altes handy übertragen mitnehmen sichern zurückholen datei passwort export"
         case .pro: return "abo kaufen premium preis kündigen free"
-        case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren"
+        case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren hilfe kontakt support e-mail"
         case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
         default: return ""
         }
@@ -187,8 +201,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var children: [Dest] {
         switch self {
         case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
-        case .fTraining: return [.gps, .training, .kraft, .plan, .geraete, .routen, .atmen]
-        case .fWohl: return [.werte, .blutdruck, .stimmung, .zyklus, .medis, .atmen]
+        case .fTraining: return [.gps, .training, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
+        case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
         case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
@@ -256,7 +270,7 @@ final class Router: ObservableObject {
         case .gps, .training, .essen, .fotoEssen: cover = d
         case .wasser:
             NutritionStore.shared.addWater(250)
-            flash("💧 250 ml eingetragen")
+            flash("250 ml Wasser eingetragen") { NutritionStore.shared.undoWater() }
         case .coach: select(tab: 3)
         case .ernaehrung: select(tab: 2)
         default:
@@ -313,10 +327,13 @@ struct DestView: View {
         case .level: LevelView()
         case .uhr: ContentView(style: $style)
         case .kraft: StrengthView()
+        case .kiplan: TrainPlanView()
+        case .trainVorlieben: TrainPrefsView()
         case .plan: PlanPicker()
         case .geraete: GymView()
         case .atmen: BreathView()
         case .routen: RoutesView()
+        case .entdecken: DiscoverView()
         case .ziele: GoalsView()
         case .essensplan: MealPlanView()
         case .essensVorlieben: MealPrefsView()
@@ -325,6 +342,7 @@ struct DestView: View {
         case .angebote: OffersView()
         case .vorrat: PantryView()
         case .waagen: DevicesView()
+        case .buddy: FluseloBuddyView()
         case .stimmung: WellnessView(tab: 0)
         case .zyklus: WellnessView(tab: 1)
         case .medis: WellnessView(tab: 2)
@@ -511,7 +529,10 @@ struct DesignView: View {
                                 VStack(spacing: 4) {
                                     Circle().fill(Color(hex: s.c)).frame(width: 34, height: 34)
                                         .overlay(Circle().stroke(Color.white, lineWidth: s == style ? 3 : 0))
-                                    Text(free ? s.label.capitalized : "🔒 L\(XP.unlockLevel(s))").font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
+                                    HStack(spacing: 3) {
+                                        if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)).accessibilityLabel("Gesperrt bis") }
+                                        Text(free ? s.label.capitalized : "L\(XP.unlockLevel(s))")
+                                    }.font(.system(size: TextScale.f * 11, weight: .semibold)).foregroundColor(Palette.text)
                                 }.opacity(free ? 1 : 0.45)
                             }.buttonStyle(.plain)
                         }

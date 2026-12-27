@@ -19,9 +19,9 @@ struct NutritionTab: View {
                 VStack(spacing: 14) {
                     TabHeader(title: "Ernährung", subtitle: "Kalorien · Nährwerte · Wasser · Gewicht")
                     HStack {
-                        dayButton("chevron.left", "Tag zurück", -1)
+                        dayButton("chevron.left", "Ein Tag zurück", -1)
                         Text(Calendar.current.isDateInToday(day) ? "Heute" : day.formatted(.dateTime.weekday(.wide).day().month())).font(HUDFont.display(16)).foregroundColor(Palette.text).frame(maxWidth: .infinity)
-                        dayButton("chevron.right", "Tag vor", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
+                        dayButton("chevron.right", "Ein Tag weiter", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
                     MealPlanCard()
@@ -34,11 +34,15 @@ struct NutritionTab: View {
                     weightPanel
                     Button("Ziele einstellen") { showGoals = true }.buttonStyle(HUDButtonStyle())
                     if !n.message.isEmpty { Text(n.message).font(HUDFont.body(13)).foregroundColor(Palette.amber) }
-                    Text("Alles geht automatisch in Apple Health (Ernährung, Wasser, Gewicht). Lebensmittel-Daten: Open Food Facts (frei, ohne Konto).")
+                    Text("Mahlzeiten, Wasser und Gewicht gehen auch in Apple Health (wenn erlaubt). Lebensmittel-Daten: Open Food Facts (frei, ohne Konto).")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
+        }
+        // Bleibt die App über Nacht offen, landet das Frühstück sonst beim gestrigen Tag
+        .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
+            if Calendar.current.isDateInYesterday(day) { day = Date() }
         }
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
         .sheet(item: $editing) { EditFoodView(food: $0).environment(\.palette, pal) }
@@ -60,7 +64,7 @@ struct NutritionTab: View {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
                     GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
-                        RingValue(value: Int(abs(left)).formatted(), label: over ? "kcal drüber" : "kcal übrig", size: 32)
+                        RingValue(value: Int(abs(left)).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
                     }
                     .frame(width: 136, height: 136)
                     VStack(spacing: 11) {
@@ -93,7 +97,7 @@ struct NutritionTab: View {
                             IconChip(symbol: mealLook(m).symbol, color: Hue.of(mealLook(m).color, pal), size: 36)
                             Text(m.label).font(.system(size: TextScale.f * 17, weight: .semibold)).foregroundColor(Palette.text)
                             Spacer()
-                            Text("\(Int(items.reduce(0) { $0 + $1.kcal })) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                            Text("\(Int(items.reduce(0) { $0 + $1.kcal }).formatted()) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             Button { adding = m } label: {
                                 Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent)
                                     .frame(width: 44, height: 44).background(Circle().fill(pal.accent)).contentShape(Circle())
@@ -150,6 +154,11 @@ struct NutritionTab: View {
                     .buttonStyle(SoftPress()).accessibilityLabel("\(ml) Milliliter Wasser eintragen")
                 }
             }
+            if water > 0 {
+                Button("Letzten Eintrag entfernen") { withAnimation { n.undoWater(on: day) } }
+                    .font(.system(size: TextScale.f * 15, weight: .medium)).foregroundColor(Palette.text).frame(maxWidth: .infinity, minHeight: 36).contentShape(Rectangle())
+                    .buttonStyle(SoftPress())
+            }
         }
         .padding(16).frame(maxWidth: .infinity, minHeight: 150)
         .background(WaterWaves(fraction: f))
@@ -172,7 +181,7 @@ struct NutritionTab: View {
                 HStack {
                     TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Eintragen") {
-                        if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), v > 20 { n.addWeight(v); weightText = "" }
+                        if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), (20...300).contains(v) { n.addWeight(v); weightText = ""; hideKeyboard() }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                 }
                 Button("Bluetooth-Waage / Pulsgurt verbinden") { showDevices = true }.buttonStyle(HUDButtonStyle())
@@ -204,6 +213,7 @@ struct AddFoodView: View {
     @State private var scanning = false
     @State private var busy = false
     @State private var note = ""
+    @State private var code = ""
     // manuell
     @State private var mName = ""
     @State private var mKcal = ""
@@ -235,7 +245,7 @@ struct AddFoodView: View {
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
                 BarcodeScanner { code in scanning = false; lookup(code) }.ignoresSafeArea()
-                Text("Barcode ins Bild halten").font(HUDFont.mono(12)).padding(8).background(.black.opacity(0.6)).padding(.top, 20)
+                Text("Barcode ins Bild halten").font(HUDFont.body(16)).foregroundColor(.white).padding(.horizontal, 14).padding(.vertical, 8).background(Capsule().fill(.black.opacity(0.6))).padding(.top, 20)
             }
         }
     }
@@ -249,18 +259,21 @@ struct AddFoodView: View {
                 }
             }
             if BarcodeScanner.isAvailable {
-                Button("▦ Barcode scannen") { scanning = true }.buttonStyle(HUDButtonStyle(filled: true))
+                Button { scanning = true } label: { Label("Barcode scannen", systemImage: "barcode.viewfinder") }.buttonStyle(HUDButtonStyle(filled: true))
             }
-            Button("📸 Foto: Kalorien schätzen (KI)") { photo = true }.buttonStyle(HUDButtonStyle(filled: true))
+            HStack {
+                TextField("Barcode-Nummer eintippen", text: $code).keyboardType(.numberPad).textFieldStyle(HUDFieldStyle())
+                Button("OK") { let c = code.filter(\.isNumber); if c.count >= 6 { hideKeyboard(); lookup(c) } }.buttonStyle(HUDButtonStyle()).frame(width: 70)
+            }
+            Button { photo = true } label: { Label("Foto: Kalorien schätzen (KI)", systemImage: "camera.fill") }.buttonStyle(HUDButtonStyle(filled: true))
             HStack {
                 TextField("Lebensmittel suchen …", text: $query).textFieldStyle(HUDFieldStyle()).onSubmit(search)
                 Button("Suchen", action: search).buttonStyle(HUDButtonStyle()).frame(width: 110)
             }
             if busy { ProgressView().tint(pal.accent) }
             if !note.isEmpty { Text(note).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-            ForEach(Array(results.enumerated()), id: \.offset) { _, p in row(p) }
-            Label2(text: "Grundnahrungsmittel")
-            ForEach(Array(NutritionStore.basics.enumerated()), id: \.offset) { _, p in row(p) }
+            if !results.isEmpty { foods("Gefunden", results) }
+            foods("Grundnahrungsmittel", NutritionStore.basics)
             DisclosureGroup {
                 VStack(spacing: 6) {
                     TextField("Name", text: $mName).textFieldStyle(HUDFieldStyle())
@@ -270,10 +283,22 @@ struct AddFoodView: View {
                     }.keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Weiter") {
                         let d = { (s: String) in Double(s.replacingOccurrences(of: ",", with: ".")) ?? 0 }
-                        picked = .init(name: mName.isEmpty ? "Eigenes Lebensmittel" : mName, kcal: d(mKcal), protein: d(mP), carbs: d(mC), fat: d(mF), barcode: nil)
+                        picked = .init(name: mName.isEmpty ? "Eigenes Lebensmittel" : mName, kcal: d(mKcal), protein: d(mP), carbs: d(mC), fat: d(mF), barcode: code.isEmpty ? nil : code)
                     }.buttonStyle(HUDButtonStyle())
                 }
             } label: { Text("Selbst eingeben").font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+        }
+    }
+
+    private func foods(_ title: String, _ list: [NutritionStore.Product]) -> some View {
+        Panel {
+            VStack(alignment: .leading, spacing: 4) {
+                Label2(text: title)
+                ForEach(Array(list.enumerated()), id: \.offset) { i, p in
+                    if i > 0 { Divider().opacity(0.5) }
+                    row(p)
+                }
+            }
         }
     }
 
@@ -283,7 +308,7 @@ struct AddFoodView: View {
                 Text(p.name).font(HUDFont.body(15)).foregroundColor(Palette.text).lineLimit(1)
                 Spacer()
                 Text("\(Int(p.kcal)) kcal/100 g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-            }.padding(.vertical, 6)
+            }.padding(.vertical, 8).contentShape(Rectangle())
         }
     }
 
@@ -295,7 +320,7 @@ struct AddFoodView: View {
                 Text("Pro 100 g: \(Int(p.kcal)) kcal · E \(fmt(p.protein)) g · K \(fmt(p.carbs)) g · F \(fmt(p.fat)) g").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 HStack {
                     TextField("Gramm", text: $grams).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 100)
-                    Text("g  →  \(Int(p.kcal * g / 100)) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
+                    Text("g  →  \(Int(p.kcal * g / 100).formatted()) kcal").font(HUDFont.display(16)).foregroundColor(Palette.text)
                 }
                 HStack(spacing: 6) {
                     ForEach([50, 100, 150, 250], id: \.self) { v in Button("\(v) g") { grams = "\(v)" }.buttonStyle(HUDButtonStyle()) }
@@ -314,18 +339,19 @@ struct AddFoodView: View {
     private func fmt(_ v: Double) -> String { String(format: "%.1f", locale: german, v) }
 
     private func search() {
-        guard query.count >= 2 else { return }
-        busy = true; note = ""
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard q.count >= 2 else { return }
+        hideKeyboard(); busy = true; note = ""
         Task { @MainActor in
-            results = await n.search(query)
+            results = await n.search(q)
             busy = false
             if results.isEmpty { note = "Nichts gefunden (oder keine Internetverbindung)." }
         }
     }
-    private func lookup(_ code: String) {
-        busy = true; note = ""
+    private func lookup(_ c: String) {
+        code = c; busy = true; note = ""
         Task { @MainActor in
-            if let p = await n.lookup(barcode: code) { picked = p } else { note = "Barcode \(code) nicht in Open Food Facts. Bitte selbst eingeben." }
+            if let p = await n.lookup(barcode: c) { picked = p } else { note = "Barcode \(c) nicht in Open Food Facts (oder kein Internet). Bitte selbst eingeben." }
             busy = false
         }
     }
@@ -350,7 +376,7 @@ struct GoalsView: View {
                 HStack {
                     Text("Wunschgewicht").font(HUDFont.body(16))
                     TextField("kg", text: $target).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 90)
-                    Button("OK") { n.goals.targetKg = Double(target.replacingOccurrences(of: ",", with: ".")) }.buttonStyle(HUDButtonStyle()).frame(width: 60)
+                    Button("OK") { n.goals.targetKg = Double(target.replacingOccurrences(of: ",", with: ".")).flatMap { (20...300).contains($0) ? $0 : nil }; hideKeyboard() }.buttonStyle(HUDButtonStyle()).frame(width: 60)
                 }
                 Button("Kalorienziel ausrechnen") { about = true }.buttonStyle(HUDButtonStyle(filled: true))
                 Text("Tipp: Zum Abnehmen etwa 300–500 kcal unter dem Bedarf bleiben, Eiweiß hoch halten (1,6–2 g/kg).").font(HUDFont.body(14)).foregroundColor(Palette.dim)
@@ -374,7 +400,7 @@ struct DevicesView: View {
                     HStack { Text("Geräte").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                     Text("Hier verbindest du Waagen und Pulsgurte mit Bluetooth. Schalte das Gerät ein und tippe auf „Geräte suchen“.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
-                    Button(s.scanning ? "Suche läuft…" : "Geräte suchen") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
+                    Button(s.scanning ? "Suche läuft …" : "Geräte suchen") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
                     if !s.info.isEmpty { Text(s.info).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     ForEach(s.found) { d in
                         Button { s.connect(d) } label: {
@@ -382,13 +408,16 @@ struct DevicesView: View {
                         }.buttonStyle(HUDButtonStyle(active: s.connected[d.id] != nil))
                     }
                     GuideCard("waage", "gurt")
-                    if !s.connected.isEmpty {
-                        Label2(text: "Verbunden")
-                        ForEach(Array(s.connected.keys), id: \.self) { id in
+                    if !s.saved.isEmpty {
+                        Label2(text: "Deine Geräte")
+                        ForEach(s.saved) { d in
                             HStack {
-                                Text(s.connected[id] ?? "").font(HUDFont.body(16))
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(d.name).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                                    Text(s.connected[d.id] != nil ? "Verbunden" : "Verbindet sich, sobald das Gerät an ist").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                                }
                                 Spacer()
-                                Button("Entfernen") { s.forget(id) }.buttonStyle(HUDButtonStyle()).frame(width: 120)
+                                Button("Entfernen") { s.forget(d.id) }.buttonStyle(HUDButtonStyle()).frame(width: 120)
                             }
                         }
                     }

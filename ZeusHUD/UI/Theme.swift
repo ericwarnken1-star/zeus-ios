@@ -113,9 +113,10 @@ enum HUDFont {
         AppDesign.current.techy ? .custom(bold ? "JetBrainsMono-SemiBold" : "JetBrainsMono-Regular", size: size * TextScale.f)
                                 : .system(size: TextScale.f * max(size * 1.12, 12), weight: bold ? .medium : .regular).monospacedDigit()
     }
+    /// Fließtext, nie kleiner als 13 (wie auf Android)
     static func body(_ size: CGFloat, bold: Bool = false) -> Font {
-        AppDesign.current.techy ? .custom(bold ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: size * TextScale.f)
-                                : .system(size: TextScale.f * size * 0.92, weight: bold ? .semibold : .regular, design: .default)
+        AppDesign.current.techy ? .custom(bold ? "Rajdhani-Bold" : "Rajdhani-SemiBold", size: max(size, 13) * TextScale.f)
+                                : .system(size: TextScale.f * max(size * 0.92, 13), weight: bold ? .semibold : .regular, design: .default)
     }
     /// Titel einer Seite, die als Blatt oder Vollbild aufgeht
     static var title: Font { AppDesign.current.techy ? display(18, black: true) : .system(size: TextScale.f * 28, weight: .bold) }

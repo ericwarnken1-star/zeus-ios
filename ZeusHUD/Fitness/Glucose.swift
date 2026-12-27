@@ -96,7 +96,7 @@ final class GlucoseStore: ObservableObject {
     func askHealth() async -> String? {
         let h = HealthExporter.shared
         guard h.isAvailable else { return "Apple Health ist auf diesem Gerät nicht verfügbar." }
-        do { try await h.store.requestAuthorization(toShare: [], read: [Self.type]) } catch { return "Apple Health: \(error.localizedDescription)" }
+        do { try await h.store.requestAuthorization(toShare: [], read: [Self.type]) } catch { return "Apple Health: \(HealthExporter.text(error))" }
         asked = true
         UserDefaults.standard.set(true, forKey: "glucose.asked")
         return nil

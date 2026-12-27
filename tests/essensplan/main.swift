@@ -47,7 +47,7 @@ func check(_ ok: Bool, _ what: String) { print(ok ? "ok    \(what)" : "FEHLT \(w
     // Dieselben Beispiele wie auf Android (RecipeTest.kt)
     for (k, v) in [
         "500 g Hackfleisch": "500.0|g|Hackfleisch|fleisch", "200g Reis": "200.0|g|Reis|vorrat", "1,5 kg Kartoffeln": "1500.0|g|Kartoffeln|obst",
-        "½ Bund Petersilie": "0.5|Bund|Petersilie|obst", "1 1/2 l Milch": "1500.0|ml|Milch|kuehl", "1½ TL Zimt": "1.5|TL|Zimt|gewuerz",
+        "½ Bund Petersilie": "0.5|Bund|Petersilie|obst", "1 1/2 l Milch": "1500.0|ml|Milch|kuehl", "1½ TL Zimt": "1.5|TL|Zimt|gewuerz", "1 ½ TL Salz": "1.5|TL|Salz|gewuerz",
         "- 2 Eier": "2.0|Stück|Eier|kuehl", "Salz": "0.0|Stück|Salz|gewuerz", "2-3 Zwiebeln": "2.0|Stück|Zwiebeln|obst",
         "1 EL Olivenöl": "1.0|EL|Olivenöl|gewuerz", "1 Dose gehackte Tomaten": "1.0|Dose|Gehackte Tomaten|vorrat", "ca. 100 ml Sahne": "100.0|ml|Sahne|kuehl",
         "1 Pck. Backpulver": "1.0|Packung|Backpulver|vorrat", "Preiselbeeren": "0.0|Stück|Preiselbeeren|obst", "1 Glas": "1.0|Stück|Glas|sonst", "12": "nichts", "---": "nichts",

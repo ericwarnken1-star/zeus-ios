@@ -1,0 +1,1143 @@
+39	Dreifachturnhalle			45	1700
+30,31	Massage-Praxis Sauer	Gewerbestraße 44	Herrsching am Ammersee	17	1735
+0,10	Internistische Hausarztpraxis Dr. med. Anja Hohenhaus-Beer	Sankt-Stephan-Straße 2		20	3185	08151 2210	www.soeckinger-hausarzt.de
+28	Dr. med. Thomas J. Henning			13	3409		drtjhenning.de
+1	Zahnarztpraxis Dr. Moser	Hanfelder Straße 3a	Starnberg	12	3411	08151 29412	www.zahnmedizin-drmoser.de	Mo 9:00–13:00, 14:30–19:00; Di 8:00–12:45, 14:15–17:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 12:30–16:00; Feiertag zu; und nach Vereinbarung
+30	Naturheilpraxis Starnberg			9	3424
+1	Dr. Catharina Zantner			1	3434	08151 7444958	www.zahnarztpraxis-fuer-zahnerhaltung.de
+6	Augenklinik Starnberg AKS	Josef-Jägerhuber-Straße 7	Starnberg	7	3442
+1	Zahnarztpraxis Dr. J. Glogger	Leutstettener Straße 9	Starnberg	16	3453		www.dr-glogger.de	Feiertag, Sa zu; Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr nach Vereinbarung
+33	Fitness Pur	Münchner Straße 14	Starnberg	21	3480	08151 21341	www.fitness-pur-starnberg.de	Mo–Fr 6:00–22:00; Sa–So 9:00–21:00
+33,40,34	Ambiance Sports & Spa	Petersbrunner Straße 15	Starnberg	16	3544	081514468800	ambiance-sport.de/locations/starnberg/	Mo–Do 7:00–22:30; Fr 8:00–22:00; Sa, So, Feiertag 9:00–21:00
+54	Spielgolf-Anlage			13	3614		www.spielgolf-starnberg.de	11:00–19:00
+11	Kardiologie am Starnberger See	Enzianstraße 4a		15	3643	08151 559055	kardiologie-starnberger-see.de	Mo 10:00–12:00, 13:30–17:30; Di 8:30–12:00, 14:00–17:30; Mi 8:30–14:00; Do 8:30–12:00, 14:00–17:30; Fr 8:30–12:30
+0,4	Familienpraxis Gsinn	Enzianstraße 6	Starnberg	16	3650	08151 6846	www.familienpraxis.bayern
+56	Gut Minihof			57	320
+34,33	Karmakitchen	Adolf-Sturm-Straße 11b	Herrsching am Ammersee	56	1559
+55	Golfclub Starnberg e.V.			147	2747		www.gcstarnberg.de
+22	Kriegsblindenkursanatorium	Riedeselstraße 6	Starnberg	52	3205		www.kurkliniken.de/kriegsblinden-kursanatorium-soecking-3235.html
+22	Kreiskrankenhaus Starnberg	Oßwaldstraße 1	Starnberg	67	3353	08151 18 0	www.klinikum-starnberg.de
+23	MVZ Starnberg	Oßwaldstraße 1a	Starnberg	81	3355		www.mvz-sta.de
+30	Naturheilverfahren Christine Mühlbauer			122	4207		www.christine-schuster.de
+36				213	137
+56	Riedhof			161	601
+0	Hausarztpraxis Utting	Ölgartenweg 6	Utting am Ammersee	239	880	08806 333 900	hausarzt-utting.de	Mo, Di 8:00–12:00, 13:00–16:00; Mi, Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00
+0,30	Dr. med. Rita Böhm	Bahnhofstraße 18	Utting am Ammersee	238	910			nach Vereinbarung; Feiertag zu
+0,30	Dr. med. Sissi Kaiser, Privatpraxis für Allgemeinmedizin und Naturheilverfahren	Laibnerstraße 41	Utting am Ammersee	222	929	0176 50811569	www.drsissikaiser-ammersee.de	nach Vereinbarung; Feiertag zu
+1	Dr. Zörgiebel & Kollegen Zahnärzte	Im Gries 31	Utting am Ammersee	244	937	08806 2011	www.zahnarzt-utting.de	Mo 8:00–18:00, Di, Mi 8:00–17:00, Do 8:00–19:00, Fr 8:00–13:00; Feiertag zu
+40,68	Strandbad Pilsensee Ost			238	1965
+28	Michaela Wagner			228	4850			by appointment
+23	Gemeinschaftspraxis Dr. Beier			209	4866	089 7933343	www.doktor-beier.de	Mo, Do 8:00–11:00, 16:00–19:00; Di 16:00–19:00; Mi 8:00–11:00; Fr 8:00–12:00; Feiertag zu
+1	Dr. Müller			209	4867	089 7933100	www.implantologie-isar.de	Nach Vereinbarung
+24				233	4867
+10	Dr.med. Adolf Gebhardt	Seefelderhofberg 2	Utting am Ammersee	256	870	08806 9 54 55
+54	Die Veranda - Minigolf			290	959			Mo–So 10:00–20:00+
+22	Klinikum Seefeld	Hauptstraße 23	Seefeld	342	2135	08152 795 0	www.klinikum-seefeld.de
+55	Golfanlage Gut Rieden			251	3510		http://www.gut-rieden.de
+33,34	Diviva Yoga	Forststraße 10		312	4946
+56	Pensions & Ausbildungsstall Achselschwang		Utting am Ammersee	358	511		wp.reitanlage-achselschwang.de
+0	Dr. med. Sebastian Steemann	Günteringer Straße 2	Seefeld	396	1921	08152 70532	www.praxis-steemann.de	Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
+0	Die Hausarztpraxis in Seefeld	Franz-Krämer-Straße 2	Seefeld	352	2134		hausarzt-in-seefeld.de	Mo–Fr 8:00–18:00
+56	Reiterverein Neuried-Gauting	Taubenhüller Weg 8	Gauting	417	3302		www.rvng.de
+16	Dr. med Nicole Wagner			545	884
+23	Dr. med Katja Bechteler			545	884	08192 9967887	www.privatpraxis-ammersee.de
+24	Physiotherapie Kerstin Maurer			542	885	08192 934681	http://www.kerstin-maurer.de/	nach Vereinbarung
+1	Zahnarztpraxis Dr. B. Maier			545	885	08192 234	www.zahnarzt-schondorf-ammersee.de
+1	Praxis Lemkamp			533	912	08192 7999	www.zahnarzt-ammersee.de	Mo–Fr 7:00–20:00
+0	Dr. Struthmann	St-Jakob's-Bergerl 4	Schondorf am Ammersee	533	1001	08192 400	www.praxis-struthmann.de
+33	HARDY's Fitness Gauting	Reismühle 1	Gauting	562	3752	089 89355007	www.hardys-freizeit.de
+10	Internisten Schondorf	Hechenwanger Straße 2a	Windach	665	352		internisten-schondorf.de	Mo, Di, Do, Fr 8:00–12:00, Di, Do 17:00–19:00
+30	Naturheilpraxis Anna Lisa Alic			694	370		www.naturheilpraxis-alic.de
+24	Neuro-Kinesiologie Ursula Philomena Breitenhuber			695	370	0179 8857485	www.oszillographin.de
+22	Psychosomatische Klinik Windach			727	485		www.klinik-windach.de
+33,36				732	488
+23	Dr. Ferlings			703	811
+24	Physio im Hardy's	Schondorfer Straße 6	Greifenberg	715	939		www.physio-gemmeke.de	nach Vereinbarung
+40	Warmbad Greifenberg			722	950
+40	Wörthsee			725	1958
+40,57	Raabe Strandbad & Bootsverleih			707	1992	01522 8779009	strandbadraabe.de	Mo–So 9:00+
+40	Augustiner am Wörthsee			676	2003
+24,25	Physiotherapie Zsófia Baum			740	2013	0172 2645240	www.physiotherapie-zsofiabaum.com
+39	Sporthalle Weßling			695	2415
+30	Naturheilpraxis Renate Wilde	Dellinger Weg 7	Weßling	681	2470	08153 92072	www.Kraft-und-Weisheit.de	nach Vereinbarung
+3	Gemeinschaftspraxis für Frauenheilkunde und Geburtshilfe.	Hauptstraße 49	Weßling	744	2485		www.frauenarzt-wessling.de	Mo 12:00–14:00; Di–Mi 8:00–8:15, 12:30–13:30; Do 13:00–14:30, 17:45–19:00; Fr 8:00–8:15, 11:00–13:30; nach Vereinbarung
+40	Wasserberghäusl			734	2536
+56	Reitstall Kollenda			682	2589
+26	Bunter Hund			743	2633
+22	Fachklinik für Psychiatrie und Psychotherapie	Robert-Koch-Allee 6	Gauting	662	3478	089 893580	http://www.psychiatrie-gauting.de
+22	Asklepios-Klinik	Robert-Koch-Allee 2	Gauting	663	3525	089 85791 0	www.asklepios.com
+4	Kinderärztin Dr. Rothe	Paul-Hey-Straße 1	Gauting	679	3711	089 5521 3977	http://www.dr-rothe.de/
+0	Hausarztpraxis Schwab	Pippinplatz 4	Gauting	722	3743	08989340081	http://www.allgemeinarzt.com/
+7	Dr. med. Peter Breinl - HNO-Praxis	Pippinplatz 4	Gauting	721	3744	089 8507022	www.hno-arzt-gauting.de	Mo–Fr 9:00–12:00; Mo, Di, Do 15:00–17:00
+4	Kinder- und Jugendärzte Gauting	Pippinplatz 4	Gauting	722	3744	089 8932320	http://www.kinderarzt.com/
+11	Kardiologe Dr. Engelmann			711	3770	089 857 1057	www.praxisengelmann.de
+1	Dr. Hereth			712	3770	089 8507033
+10	Internist Dr. Heindl	Bahnhofplatz 3	Gauting	711	3770	089 8501095	www.pneumo-gauting.de	Mo–Fr 8:00–12:00, 15:00–18:00, Do 15:00–20:00
+33	Body Street			702	3771			Mo–Fr 9:00–20:00; Sa 9:00–15:00
+10,0	Internistenzentrum	Bahnhofstraße 30	Gauting	694	3778	089 893 1093	www.internistenzentrum.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–14:00
+33,36	Bewegungspark Gauting Schloßstraße			676	3818			Mo–So, Feiertag 7:00–22:00
+3	Frauenärztin Dr. Gruber			657	3823			Mo–Fr 8:00–13:00, Do 15:00–18:30
+33	Earnie's Gym	Münchener Straße 8	Gauting	659	3823		earnies-gym.de	Immer offen
+6	Augenärzte Gauting	August-Hörmann-Platz 2	Gauting	661	3836	089 89340591	augenarzt-gauting.de	Mo–Fr 8:00–13:00, Mo 14:00–18:00, Di 14:00–17:00, Mi 13:00–17:00, Do 13:00–16:00
+0	Hausarztzentrum Gauting Dr. Radloff & Kollegen	Münchener Straße 21	Gauting	664	3837	089 800 655 80	www.hausarztzentrum-gauting.de	Mo–Do 7:30–12:30, 15:00–19:00
+2	Kieferorthopädie Gauting	Ledererstraße 11	Gauting	676	3841		www.kfo-gauting.de
+23	Praxis Dr. Eisele	Julius-Haerlin-Straße 4	Gauting	659	3868	089 8502380
+75	deva dance school			729	3874		http://www.devadanceschool.de
+23	Gesundheitszentrum Eching	Am Windachfeld 11	Eching am Ammersee	781	1168
+54	Minigolf & Pit Pat			778	1301
+55	Golfclub Wörthsee			807	2183		http://www.golfclub-woerthsee.de
+1	Zahnarztpraxis Edelweiss			755	2489			Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+23	Ambulanter Gesundheitsdienst Fünfseenland	Hauptstraße 22	Weßling	770	2522
+1				770	2523
+23	Dr. med. Felizitas Leitner	Buchenweg 3b	Weßling	773	2558
+56	Reitsportanlage Frohnloh			845	3402
+33	Life Gym	Grubmühl 14	Gauting	827	3970	089 75079750	lifegym.de/stockdorf1/	Mo–Fr 6:30–22:30; Sa–So 9:00–20:00
+1	Zahnärzte am Fehlbach Dres. Frank & Inge Borkowski & Kollegen	Am Fehlbach 1	Gauting	833	3990	089 8599350	www.dr-borkowski.de	Mo, Mi, Do 8:00–18:00; Di 8:00–19:00; Fr 8:00–13:00
+33,36				784	4522
+33,36				796	4526
+33,36				771	4533
+33,36				804	4536
+33,36				814	4542
+33,36				766	4544
+33,36				759	4552
+33,36				754	4562
+33,36				755	4576
+33,36				765	4579
+33,36				775	4588
+33,36				782	4596
+33,36				830	4602
+33,36				838	4605
+33,36				819	4608
+33,36				792	4610
+33,36				803	4621
+30	Naturheilpraxis für Traditionelle Chinesische Medizin	Stockdorfer Straße 49a	München	826	4785	089 776607	heilpraxis-gruseck.de	Nach Vereinbarung
+23	Praxis Dres. med. Witta	Pflaumdorfer Straße 10	Eresing	872	261			Mo–Fr 7:30–13:00, Mo, Do 16:00–19:00, Mi 15:00–17:00
+56	Ponyhof Pflaumdorf			903	616		http://www.ponyhof-pflaumdorf.com
+56	Reitanlage Gut Mischenried			889	2554		www.reitanlage-mischenried.de
+33,36				948	3771
+33,36				940	3791
+33,36				940	3858
+24	Physiotherapie an der Würm	Bahnstraße 34	Gauting	924	4028	089 89949091		Mo–Do 9:00–12:30; Di 15:00–17:00; Do 15:00–17:00
+0,10	Hausarztzentrum Stockdorf	Bahnstraße 3	Gauting	919	4072	089 85661010	www.hausarztzentrum-stockdorf.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:00; Feiertag zu; und nach Vereinbarung
+30	Praxis Aus-Zeit			879	4084
+23	KfH-Nierenzentrum	Gautinger Straße 51	Neuried	858	4519
+24	Therapiezentrum Neuried	Laubenweg 1	Neuried	895	4535
+39	Mehrzweckhalle			944	4644
+10,18	Praxis Dr. Rainer Wöhrle	Forstenrieder Straße 4a	Neuried	928	4662	089 89 74 50 44	www.internist-neuried.de	Mo 8:00–12:00, 16:00–19:00; Di–Fr 8:00–13:00; Mi 16:00–19:00
+0	Bastian Fischer	Forstenrieder Straße 27	Neuried	923	4682	089 750616	www.hausarztneuried.de	Mo–Mi, Fr 9:00–11:00; Mo–Di, Do 17:00–19:00; nach Vereinbarung; Feiertag, Sa–So zu
+33	all inclusive Fitness München-Neuried	Anna-Sigmund-Straße 10	Neuried	895	4702	089 24213660	www.fit-star.de/fitnessstudio/muenchen-neuried	Immer offen
+0	Familienpraxis Bella Landa	Ammerseestraße 2	Neuried	913	4705	089 758090	www.praxis-landa.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00 nur nach Vereinbarung; Feiertag zu
+1,0	Zahnärztin Dr. med. dent. Melanie Brosch	Ammerseestraße 6	Neuried	917	4717		http://www.zahnarzt-brosch.de
+0,10	Dr. Beshir Liben	Appenzeller Straße 95	München	906	4747	089 756719	www.praxis-dr-liben.de	Mo–Fr 8:00–12:30; Mo–Di 15:00–18:00; Do 16:00–20:00; Sa, So, Feiertag zu; nach Vereinbarung
+11,10	Dr. med. Dr. med. univ. Benjamin Neumann	Appenzeller Straße 129	München	938	4753	089 753026	www.facharzt-neumann.de	Mo, Do 7:30–12:00, 14:30–18:00; Di, Mi, Fr 7:30–12:00
+10	Praxis Dr. med. Robert Thomae	Königswieser Straße 89a	München	851	4776	089 7554046	robert-thomae.de	Mo–Fr 8:00–12:00; Mo, Di 15:00–18:00; Do 15:00–19:00; So, Feiertag zu; Nach Vereinbarung
+1	Dr. Med. Dent. Peter Hartl	Steinkirchner Straße 31	München	884	4778	089 74576666	www.zahnarzt-muenchen-hartl.de	Mo 9:00–13:00, 14:00–18:00; Di 9:00–13:00, 14:00–19:00; Mi 8:00–12:00; Do 8:00–16:00; Fr 8:00–12:00
+0	Praxis Dr. med. J. Kokoska	Steinkirchner Straße 31	München	884	4780	089 754 682	hausarzt-praxis-muenchen-kokoska.de	Mo–Do 8:30–12:00, 15:00–18:00; Mi 8:30–12:00; Fr 8:30–13:00; Außerhalb der Öffnungszeit nach telefonischer Vereinbarung
+28	Privatpraxis für Psychotherapie	Tessiner Straße 52	München	911	4781		www.privatpraxis-haufe.de
+24	Praxis für Physiotherapie - Anja Becker	Steinkirchner Straße 30	München	883	4781	089 45470498	physio-becker.de	Mo, Mi 8:30–19:00; Di, Do 8:30–14:00; Fr 8:30–18:00; Außerhalb der Öffnungszeit nach telefonischer Vereinbarung
+33	Bodystreet			885	4782	089 2093 7400	www.bodystreet.com/de/studio/bodystreet-muenchen-fuerstenried-west	Mo–Di, Do 10:00–20:00; Mi 14:00–21:00; Fr 10:00–19:00; Sa 10:00–14:00
+7	HNO Praxis Fürstenried, Neuried, Solln, Planegg	Mühlthaler Straße 91a	München	866	4783	089 751000	www.hno-fuerstenried-solln.de	Mo 8:00–14:00, 14:00–16:00; Di 8:00–12:00; Mi 8:00–13:00; Do 14:00–18:30; Fr 8:00–12:30; Feiertag zu; Nach Vereinbarung
+30,25	Georg Bretzel D.O. (BAO)	Maxhofstraße 13	München	873	4786	015207963363	osteopathie-bretzel.de	nur nach Vereinbarung via Doctolib
+24	Andreas Diesmann	Maxhofstraße 9a	München	877	4789	089 7554412		Termin nach telefonischer Vereinbarung
+4	Kinderarztpraxis Fürstenried-West	Maxhofstraße 24	München	883	4789	089 754646	http://www.ihr-kinderarzt.com/pages/1f1e91f1ea-de/kontakt.php	Mo–Fr 9:00–12:00; Mo–Do 14:00–17:00; Nach Vereinbarung
+30,8,25,19	OSP - Praxis für Orthopädie, Sportorthopädie und Unfallchirurgie	Hanfelder Straße 9a	München	877	4790	089 7558207	www.osp-muenchen.de	Mo 8:30–12:00, 14:00–17:30; Di, Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–13:00
+40	Aqua&Soul	Maxhofstraße 9a	München	876	4790		aqua-soul.de	Termin nach Vereinbarung
+1	Dr. Katja Röhrkasten	Bellinzonastraße 7	München	937	4790	089 75 03 38		Mo, Mi–Do 9:00–13:00, 14:30–19:00, Di, Fr 8:30–13:00
+31	HealthPoint Massage	Maxhofstraße 9a	München	878	4790	0160 3833972		Termin nach telefonischer Vereinbarung
+30	Naturheilpraxis Christine Müller	Maxhofstraße 9a	München	877	4791	089 50007170		Termin nach Vereinbarung
+2	Kieferorthopädin Dr. med. dent. Antje Krause	Steinkirchner Straße 28	München	881	4794	089 70907905		Mo, Di, Do 9:00–12:00, 13:00–17:00; Mi, Fr Termin nach Vereinbarung
+1	Zahnarzt Matthias Kessler	Steinkirchner Straße 28	München	881	4795	089 7555685	zahnarzt-fuerstenried.com	Mo–Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 15:00–19:00; Termin nach Vereinbarung
+3	Dr. med. Konstanze Heinig	Steinkirchner Straße 28	München	881	4795	089 745501 0	www.frauenaerztin-dr-heinig.de	Mo, Do 11:00–18:00; Di, Mi, Fr 8:00–14:00
+0,16	Praxis Dr. med. Oliver Heinemann	Steinkirchner Straße 28	München	882	4796	089 74576350	http://www.ohei.eu	Termine nach Vereinbarung
+0	Dr. med. Kerstin Meyer-Bender	Appenzeller Straße 1	München	897	4796	089 753883	dr-meyer-bender.de	Mo 8:30–12:00, 17:00–19:00; Di 8:30–12:00, 15:00–18:00; Mi–Do 8:30–13:00; Fr 8:30–12:00; Sa, So, Feiertag zu
+1	Zahnmedizin am Schweizer Platz - Praxisgemeinschaft Dres. Hübner und Ortner	Appenzeller Straße 1	München	899	4800	089 753795	www.zahnmedizin-schweizerplatz.de	Mo–Do 9:00–13:00, 14:00–18:00; Fr 9:00–13:00; Sa, So, Feiertag zu; nach Vereinbarung
+1	Zahnarztpraxis Diana Kreuzig & Naile Jusufi	Stockdorfer Straße 10a	München	865	4815	089 7559394	zahnaerzte-kj.de	Mo, Do 8:00–12:30, 14:00–18:00; Di 8:00–12:30, 14:00–19:00; Mi 8:00–13:00; Fr 9:00–14:00; Feiertag zu
+1	Dr. Andreas Singer, Dr. Marcos Pineda			875	4851	089 7557027		Mo–Fr 8:00–13:00; Mo, Di, Do 15:00–18:00; So, Feiertag zu
+23	Ärztezentrum	Neurieder Straße 14	München	874	4852
+17	Dr. Rolf Werner			874	4852	089 7595656		Mo–Fr 9:00–12:00; Mo, Di, Do 15:00–17:00; So, Feiertag zu
+6	Augenärztliche Gemeinschaftpraxis			874	4853	089 756066	www.augenarzt-muenchen.eu	Mo–Do 8:00–18:00; Fr 8:00–13:00; So, Feiertag zu
+3	Dr. Linda Kühne			874	4853	089 7557027		Mo–Fr 8:00–12:00; Mo, Mi 14:00–18:00; So, Feiertag zu
+30	Med Natural - Praxis für ganzheitliche Medizin	Forstenrieder Allee 181	München	852	4951		www.med-natural.de	Mo–Fr 9:00–18:00
+0	Hausärztliche Gemeinschaftspraxis Dr. Westphal und Dr. Sailer	Forstenrieder Allee 156a		875	4953	0897554714	muenchen-praxis.de	Mo–Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+0	Dr. med. Natascha Juchert			886	4961	089 751208	www.dr-juchert.de	Mo–Fr 8:00–12:30; Di 16:00–18:00; Do 17:00–19:00
+24	Nikolina Baus	Forstenrieder Allee 140f	München	896	4963	01512 9107771		Nach Vereinbarung
+30,25	Stenda Clinic			898	4966		www.stendaclinic.de
+30	HP Carmen Stratmann			914	4967
+1	Dr. Peter Bergauer	Forstenrieder Allee 143		892	4969	089 758833
+1	Zahnarzt Dr. Schmid | Dr. Strauch	Forstenrieder Allee 59	München	942	4984	089 759 39 39	zahnarztpraxis-forstenried.de	Mo, Mi 8:00–17:00; Di 8:00–18:00; Do 8:00–19:00
+26	Die Mitte - Praxis für Ergotherapie	Sonnenstraße 57	Gilching	1001	2889	08105 5307	diemitte-ergotherapie.de
+24	Physiopraxis Handel	Marsstraße 1	Gilching	1011	2892		www.physiopraxis-handel.de	Termine nach Vereinbarung
+1	Dr. Johann A. Vogler			1033	2965		www.dr-johann-vogler.de	Mo, Do 8:00–12:30, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:30, 14:00–16:00; Fr 8:00–13:00
+39	James-Krüss-Turnhalle			1032	2984
+33,36				989	3809
+33,36				968	3830
+33,36				950	3857
+33,36				1012	4002
+53	Kegelbahn Restaurant Aristoteles			1037	4102	089 856096666
+1	Dr. Kleopatra Ziata			1005	4146		www.zahnarztpraxis-krailling.de
+33	6weex	Bahnhofstraße 47		1048	4152		6weex.com
+29		Elisenstraße 14		1005	4153	089 68019233
+70	Bavaria Escape	Luitpoldstraße 15	Krailling	1013	4155	089 856 62 822	www.bavaria-escape.de
+31	Massagepraxis M. Bentenrieder	Kraillinger Straße 1	Planegg	1044	4157	089 20345848
+30,25	Kahler			1048	4163
+3	Frauenarztpraxis Dr. med. Naira Grigoryan	Bahnhofstraße 41	Planegg	1046	4164	089 8595559	frauenarztpraxis-planegg.de
+8	Orthopädische Praxis	Bahnhofstraße 41	Planegg	1046	4164
+23	Juri Gewitsch	Poststraße 4	Planegg	1041	4168		www.dr-gewitsch.de	Mo, Mi 8:00–12:00, 15:00–18:00; Di, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+1	Dr. med. dent. Joachim Breyer	Bahnhofstraße 34	Planegg	1048	4171		www.zahnarzt-breyer.de	Mo 8:00–15:00; Di 7:00–14:00; Mi, Do 12:00–20:00; Fr 8:00–13:00
+1	Zahnarztpraxis Brandner	Margaretenstraße 29		988	4178		www.zahnarzt-brandner.de
+23	Dr. med. Friederike Stalf / Dr. med. Michael Knoop			1030	4191
+23	Gemeinschaftspraxis Dres. Westermeier und Siegmund	Bahnhofstraße 19	Planegg	1037	4194	089 8598230	www.praxis-ws.de	Mo 8:00–14:00, 15:00–18:00; Di 7:30–13:00, 14:00–18:00; Mi 8:00–13:00, 14:00–16:00; Do 8:00–13:00, 14:00–18:00; Fr 7:30–13:00; Sa, So, Feiertag zu
+4	Dr. med. Regina Maria Trammer			1033	4205	089 8596440
+7	Dr. med. Julia Hiller und Dr. med. Yumiko Leuchten	Bräuhausstraße 4a	Planegg	1030	4220	089 86379613	www.planegghno.de	Mo 9:00–13:00, 14:00–18:00; Di 8:30–13:00, 14:00–17:30; Mi 8:30–14:30; Do 9:00–13:00, 14:00–17:00; Fr 8:00–13:00; Feiertag zu
+40	Wellenbad Planegg			1033	4228			Mo–So 8:00–22:00
+31	Baan Thai Spa Massage			1036	4232			Mo–Sa 9:00–21:00
+36				1046	4376
+23	Gesundheitszentrum Fürstenried	Züricher Straße 92	München	953	4957
+24	Herzog Praxis für Gesundheit und Schönheit	Züricher Straße 92	München	953	4957
+10	Dr. med. Markus Riemer, Dr. med. Julia Bräunling	Züricher Straße 92	München	953	4958
+7	Dr. med. Franz Brügel, Dr. med. Clemens Peyerl	Züricher Straße 92	München	952	4958
+23	Schmerzwerkstatt München	Züricher Straße 92	München	952	4958
+23	AGIB Anästhesiegemeinschaft in Bayern GbR	Züricher Straße 92	München	953	4958
+24	Janine Daniel	Züricher Straße 92	München	952	4958
+3	Dr. med. Iris Gärtner	Züricher Straße 92	München	953	4958
+1	Dr. med. dent. Johanna Muhr	Züricher Straße 92	München	952	4958
+28	Dipl. Psych. Univ. Barbara Daniel	Züricher Straße 92	München	953	4959
+6	Realeyes	Züricher Straße 92	München	952	4959
+27	Praxis für Logopädie	Züricher Straße 92	München	953	4959	089 74419299	www.logopädiepraxis-münchen.de	Mo–Fr 9:00–18:00; Feiertag zu
+28	Dr. Ulrike Weinreich	Züricher Straße 92	München	953	4959
+4	Dr. med. Jochen Noss	Züricher Straße 92	München	952	4959
+53	Hollywood Super Bowling	Forstenrieder Allee 74	München	957	4977	089753921	www.hsb-muenchen.de	Mi, Do 16:00–23:00; Fr 16:00–24:00; Sa 12:00–24:00; So 10:00–22:00
+31	Chang Thong Thai-Massage	Forstenrieder Allee 78	München	954	4978	089 79086559	http://chang-thong-thai-massage.de/	Mo–Fr 10:00–20:00; Sa 10:00–18:00
+33	Gympod	Forstenrieder Allee 70		958	4979		gympod.de/munchen-forstenried	Immer offen
+56	Islandpferdehof Machelberg			1072	171		www.islandpferdehof-machelberg.de
+30	Knochenwerkstatt	Eichenstraße 7		1103	393	08193 3639313		Do, Fr 9:00–18:00
+56	Reitsportzentrum Gut Wiesmath			1089	2559		www.gut-wiesmath.com
+24	Michael Vogel Krankengymnastik Praxis			1080	2904			Termine nach Vereinbarung
+1	Dr. Sabine Probst			1066	2909	08105 2729255	http://zahnarzt-probst.de	Termine nach Vereinbarung
+24	Physiotherapie Dajana Steeck			1074	2910
+23	Praxis für Chinesische Medizin			1137	2939	08105508562
+1	Zahnarztpraxis Christian Bauer	Karolingerstraße 27a	Gilching	1068	2939	08105 1255	zahnarzt-gilching.de	Sprechzeiten nach Vereinbarung
+31	Temdees Nuadphanthai & Beauty			1108	2971		http://www.temdeesnuadphanthai.de/	Di–Fr 10:00–19:00; Sa 10:00–14:00
+30	Fünf Seen Schamanismus			1120	2973		fuenf-seen-schamanismus.de
+10	Dr. med. Wolfgang Linder	Karolingerstraße 6	Gilching	1092	2977			Mo 7:30–12:00, 15:00–18:00; Di 7:30–14:00; Mi, Fr 7:30–12:00; Do 7:30–12:00, 16:00–19:00
+0	Praxis Kai Gastl	Römerstraße 49	Gilching	1103	2979	08105 22459	www.praxis-gastl.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+1	Dr. C. & B. Schmidtner & Kollegen			1101	2982		zahnarztpraxis-gilching.de	Termine nach Vereinbarung
+24	PolliMed	Pollinger Straße 11	Gilching	1082	2983	08105 7720984	polli-med-gilching.de	termine nach Vereinbarung
+1	Grüner & Kirchhoff	Römerstraße 44	Gilching	1104	2985	08105 8980	www.zahnaerzte-gilching.de
+23	Praxisklinik Gilching			1101	2992		www.praxisklinik-gilching.de	Termine nach Vereinbarung
+7	Dr. med. Konrad Kastl	Pollinger Straße 19	Gilching	1074	2993	08105 276124	www.hno-gilching.de	Mo–Fr 8:00–12:00, 14:00–18:00
+29	A&M Podologie	Pollinger Straße 19	Gilching	1074	2994	08105 7767707	aundmpodologie.de
+6	Augenarzt	Pollinger Straße 21	Gilching	1071	2998	08105 271626		Mo–Fr 8:30–12:00, Mo 15:00–18:30, Di 14:00–16:00
+28,30		Pollinger Straße 21	Gilching	1071	2998	08105 26929
+3		Pollinger Straße 21	Gilching	1071	2998	08105 25505		Mo–Mi 8:00–13:00; Do 13:00–19:00
+4	PREVIMED MVZ GmbH	Römerstraße 32	Gilching	1094	3001	081059331	http://www.kinderarzt-gilching.de	Mo–Do 8:30–12:00, 14:00–18:00; Mi, Fr 8:30–12:00
+30	Praxis Kerngesund	Römerstraße 27	Gilching	1087	3003	08105 77 90 376	www.kerngesund-eingaertner.de
+0	Dr. med. Cerstin Struthmann	Römerstraße 27	Gilching	1088	3004	08105 24055	www.allgemeinarzt-gilching.de	Mo–Fr 8:00–12:00, Mo, Mi 16:00–18:00, Di, Do 14:00–16:00
+23	Ärztehaus Gilching			1070	3039
+56	Finca Fink	Kreuzlinger Straße 4	Gilching	1056	3281	0176 21542047	reitvergnuegen.de
+55	Golfrange München-Germering	Starnberger Weg 56	Germering	1137	3460		muenchen-germering.golfrange.de
+59	Wanderers			1140	3541
+59	Polariom	Bertha-von-Suttner-Straße 5	Germering	1141	3542		www.stadtwerke-germering.de/eissporthalle
+22	Urologische Klinik München-Planegg	Germeringer Straße 32	Planegg	1088	4152	089 85693 0	www.ukmp.de
+23	Dr. med. Axel Trammer, Dr. med. Roland Greber	Bahnhofstraße 42	Planegg	1051	4152	089 85699383	www.kinderchirurgie-wuermtal.de	Mo–Di 9:00–12:00, 15:00–17:00; Fr 9:00–14:00; Feiertag zu
+75	Ballett Sinzinger			1052	4153	089 89530568	www.ballett-sinzinger.de
+1	Dr. med. dent. Maksim Tschernin	Bahnhofstraße 42	Planegg	1051	4153	089 8598560	www.dr-tschernin.de	Mo, Di 8:00–13:00, 14:30–18:00; Do 8:00–13:00, 14:30–19:00; Mi, Fr 8:00–13:00; Feiertag zu
+5	Dr. med. Patricia Blecher	Bahnhofstraße 42	Planegg	1051	4154	089 8598596	http://www.drblecher.de/	Mo–Di 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–13:00; Do 9:00–12:00, 15:00–17:00; Feiertag zu
+55,33	Fore U	Bahnhofstraße 42	Planegg	1051	4154	089 28938939	www.foreu.de	Mo–So 6:00–23:00
+24	Spine Health Center			1051	4158
+23	Nordbeck & Hübschmann			1071	4167		nordbeckhuebschmann.de
+1	Meyer-Marcotty/Büttinghaus	Mathildenstraße 27a	Planegg	1085	4211		www.ihre-zahnaerzte-planegg.de
+54	Minigolfplatz Planegg	Georgenstraße 6a	Planegg	1069	4233	089 8598590	http://www.minigolf-planegg.de/	Mai 1–Okt 31 Fr 14:00–20:00; Sa, So, Feiertag 13:00–20:00; Mo–So 14:00–20:00; Sa, So, Feiertag 13:00–20:00
+33,36				1081	4295
+33	GYM21	Behringstraße 12		1083	4308	089 250077750	www.gym21.de	Mo–Do 9:00–22:00; Fr–So 9:00–21:00
+59	Planegger Eiswunder			1057	4357	0173 3920386
+31	Noi Chang Thong Thai-Massage	Einsteinstraße 1	Planegg	1087	4496
+2	Kieferorthopädische Fachpraxis Dr. Marija und Dr. Zoran Sevkusic			1094	4512			Mo–Do 8:00–12:00, Mo, Di, Do 13:00–18:00, Mi 13:00–17:00
+23	Facharztzentrum München Martinsried	Röntgenstraße 2	Planegg	1091	4515	089 2441002	brand-praxis.de	Mo, Mi 8:00–17:00; Di 8:00–18:00; Do 8:00–15:00; Fr 8:00–13:00; Sa, So; Feiertag zu
+24	Praxis für Physikalische Therapie	Planegger Straße 1		1086	4524			Mo–Fr 8:00–13:00, 13:00–20:00; Feiertag, Sa, So 8:00–13:00
+33,36				1079	4685
+22	Klinikum Großhadern	Marchioninistraße 15	München	1105	4695	089 4400 0	www.lmu-klinikum.de/das-klinikum/standorte/zukunft-grosshadern/c57c2b5efc57b0df
+22	Klinikum der Universität München			1105	4695
+23	European Radiosurgery Center Munich			1080	4738		erc-munich.com
+0	Gemeinschaftspraxis für innere und Allgemeinmedizin	Sauerbruchstraße 10	München	1137	4759	089 7142809	www.hadern-docs.de	Di–Do 8:00–12:00, 15:00–18:00; Mo, Fr 9:00–13:00, Mo 15:00–18:00
+20	3T Radiologie großhadern			1137	4759
+24		Sauerbruchstraße 15		1139	4772	089 7149181
+1	Dr. Melinda Erdey	Heiglhofstraße 28a		1118	4776	089 7192906	zähnelächeln.de
+28	Privatpraxis für Psychotherapie	Marchioninistraße 2		1135	4779	089 27299293	www.daniel-bove.de
+22	kbo-Kinderzentrum München	Heiglhofstraße 69	München	1061	4779	089 71009 0	kbo-kinderzentrum-muenchen.de	Immer offen
+24	Therapie Insel	Heiglhofstraße 4b		1149	4784	089 45207304	www.therapie-insel.com	Mo–Sa 7:00–22:00
+30	Naturheilpraxis Großhadern	Heiglhofstraße 4a	München	1148	4786	089 785 080 60
+5	Dr. med. Rosita Süß	Heiglhofstraße 4a	München	1149	4786	089 718 371
+1	Dr. med. dent. Sabine Kanngießer	Heiglhofstraße 4a	München	1149	4786	089 707 101
+1,2	Dr. Mira Ehrenfeld	Heiglhofstraße 9	München	1137	4789	089 710 309 99	www.kfo-ehrenfeld.de
+30,25	Bettina Graßl			1142	4794
+1	Lillizahn			1142	4794	089 71000266	www.lillizahn-muenchen.de
+1	Fachzahnärzte für Oralchirurgie	Heiglhofstraße 1a	München	1148	4794	089 724 88 88 0	www.dr-solbrig.de
+23	Dr. med. Wünschmann	Heiglhofstraße 1a	München	1147	4795	089 71049070	www.wuenschmann-ortho-hadern.de
+6	Dr. Bettina Sommer	Heiglhofstraße 1a	München	1147	4796		www.augenarzt-sommer.de
+0,30	Arztpraxis	Waldgartenstraße 23		1108	4810	089 711672
+20	Dr. med Regina Auer	Würmtalstraße 100	München	1150	4826	089 547 26 58 0	www.radiologie-grosshadern-muenchen.de
+1	Dr. Hilke Schneider	Würmtalstraße 100	München	1150	4828		zahnarzt-muenchen-grosshadern.com	Mo–Do 8:00–12:30; Mo 13:30–18:00; Di 3:30–18:00; Do 13:30–18:00
+4	Dr. med. Katrin Biebach	Schloß-Prunn-Straße 1	München	1149	4832	089 18931210		Mo–Di, Do 8:00–17:00; Mi, Fr 8:00–12:00
+23	Privatpraxis für integrative Medizin	Würmtalstraße 48		1134	4905	089 89223642	www.ganzmed-muc.de
+24	Praxis Für Physiotherapie	Kornwegerstraße 59		1126	4952	089 71055710		Di–Fr 9:00–19:00; Sa 10:00–14:00
+0	Arztpraxis			1124	4962	089 717744		Mo–Fr 8:00–18:00
+33	Fit+	Bahnhofstraße 22	Geltendorf	1213	283	08193 2339900	www.fitplus-club.de	Mo–So 6:00–23:00
+23	Dr. Sachsse	Bahnhofstraße 73	Geltendorf	1157	333			Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:00, 17:00–19:00; Fr 8:00–13:00; Mi zu
+39	Turnhalle Geltendorf	Schulstraße 14	Geltendorf	1160	350
+56	Reitclub Unteralting e.V.	Krugstraße 5	Grafrath	1169	1653
+33,36				1220	3552
+39	Sportzentrum TSV Unterpfaffenhofen-Germering	Alfons-Baumann-Straße 7	Germering	1232	3560
+1	Schiopu / Risterucci			1231	3679		www.zahnarztgermering.de
+0,24	Arztpraxis Seidl-Villa			1174	4201
+34,33	Yoga Studio Marleen	Maria-Eich-Straße 71	Gräfelfing	1203	4205
+22	Wolfartklinik	Waldstraße 7	Gräfelfing	1180	4219	089 8587 0	wolfartklinik.de
+20	Radiologisches Zentrum München-Pasing - Computertomographie			1183	4225	089 8960000	rzm.de
+20	Radiologisches Zentrum München-Pasing - Kernspintomographie			1185	4231	089 8960000	rzm.de
+20	RZM Radiologisches Zentrum Gräfelfing	Waldstraße 3a	Gräfelfing	1184	4231	089 8960000	rzm.de	Mo–Fr 8:00–12:00, 13:00–17:00
+19	WolfartKlinik Chirurgisches Zentrum			1186	4244	089 8587 400	www.chirurgie-wolfartklinik.de
+1	Zahnarztpraxis Stefanie Ulleweit & Brigitte Exner			1189	4273		ulleweit-exner.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+16,15		Bahnhofstraße 103	Gräfelfing	1197	4274	089 55294277
+1	Dr. Ulrike Uhlemann			1198	4278
+1	Dr. Prechtel	Bahnhofstraße 93		1189	4284	089 851918	www.prechtel-zahnarzt.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00
+0	Prakt. Ärztin Dr. Kerstin Lauer			1185	4289
+10	Internistische Praxis Gräfelfing	Bahnhofstraße 98	Gräfelfing	1189	4292	089 855280	ip-graefelfing.de	Mo–Do 9:00–12:00, 15:00–17:00; Fr 9:00–12:00; Feiertag zu
+33	Musado Dojang & Fightclub Gräfelfing			1183	4303		http://www.musado-muenchen.de
+30	Naturheilpraxis Beatrice Teschner	Bahnhofstraße 92	Gräfelfing	1185	4305		www.beatriceteschner.de
+8	Orthopädische Praxis Gräfelfing - Dr. Pfleghar, Dr. Wurster			1166	4335	089 898202030	www.orthopraxis-graefelfing.de	Mo–Mi 8:30–13:00, 14:00–18:00; Do 8:30–13:00, 14:00–20:00; Fr 8:30–13:00, 14:00–17:00; Feiertag zu
+8	Privatsprechstunde Dr. med. Robert Kipping			1168	4335	089 89558707	www.orthopraxis.de
+8	Orthopraxis Gräfelfing - Dr. Scheuerer, Dr. Bader			1166	4335	089 898202055	www.ortho-graefelfing.de	Mo–Mi 8:30–13:00, 14:00–18:00; Do 8:30–13:00, 14:00–20:00; Fr 8:30–13:00, 14:00–17:00; Feiertag zu
+1	OralChirurgie Meckel			1163	4374		oralchirurgie-graefelfing.de	Mo, Fr 8:00–16:00; Di, Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00; Feiertag zu
+56	Reitverein Würmtal e.V.			1158	4474
+3	Dr. med. Werner Hebenstreit	Terofalstraße 23a	München	1247	4757	089 701515	www.dr-hebenstreit.de	Mo, Di 9:00–12:00, 15:00–18:00; Mi 14:00–19:00; Do 14:00–18:00; Fr 9:00–12:00
+6	Augenärztin			1171	4760	089 70 33 74		Mo, Di 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00; Do 9:00–12:00, 14:00–16:30; Feiertag zu
+1	Zahnarztpraxis	Würmtalstraße 123		1152	4764	089 7149197		Mo–Do 8:30–13:00, Fr 9:00–12:00, Mo–Do 14:00–17:00
+0	Allgemeinärztin			1152	4768	089 70009285	www.praxis-wachsmann.de	Mo 8:30–12:30, 15:00–18:30; Di 8:30–18:30; Mi 8:30–12:30, 14:30–17:30; Fr 8:30–12:30
+30	Naturheilpraxis			1152	4768	0171 4567312
+1	Praxis für Zahnheilkunde Dr. Manuel Menzel	Würmtalstraße 132	München	1158	4769	089 707766	www.zahnarztmenzel.de	Mo–Do 8:00–17:00; Fr 8:00–14:30
+24	Sabine Vera Stolzenbach, Praxis für Physiotherapie	Sauerbruchstraße 2		1152	4769	089 54356454	www.kinderphysiotherapie-muenchen.de
+33	trainingsraum	Sauerbruchstraße 2	München	1153	4769	089 80997772	www.dertrainingsraum.de	by appointment
+4		Würmtalstraße 117	München	1153	4784	089 750 709 95	www.kinderarztpraxis-wilmanns.de
+1	Dr. Med. Dent. Elke Hagemann/ Dr. Julia Wiendl			1170	4793
+30	Heilpraxis	Großhaderner Straße 4		1159	4795	089 71668834
+1	Zahnmedizin in München Hadern	Würmtalstraße 124	München	1155	4797	089 71 43 443	www.zahnmedizin-hadern.de/zahnarzt-muenchen	Mo 8:00–14:00; Di 8:00–16:00; Mi–Do 8:00–14:00, 15:00–20:00; Fr 8:00–13:00
+23	Hämostasikum München			1225	4798			Mo–Fr 8:30–14:00, Mi 14:00–18:00
+30	Naturheilpraxis Michael Neuperth	Großhaderner Straße 18		1176	4799	089 8575475	www.lebenskraft.info
+1	Dr. med.dent. Ludwig Riedl	Berlstraße 3	München	1160	4804	089 7142522	dr.ludwigriedl.de	Mo–Fr 8:00–12:00; Mo–Do 14:00–18:00
+33	all inclusive Fitness München Großhadern	Haderunstraße 4	München	1226	4808		www.ai-fitness.de/studios/muenchen-grosshadern	Immer offen
+24	Lymphzentrum Großhadern	Würmtalstraße 100	München	1150	4826	089 710 007 81	lymphzentrum-grosshadern.de
+24,25	OsteoPlus | Physioplus	Guardinistraße 186		1194	4832	08957957550	physioplus-grosshadern.jimdoweb.com
+10	Internist			1194	4832	089704700	www.praxismb.de
+4,28	Pädiatrie/Akupunktur;Pädiatrie/Psychotherapie	Guardinistraße 186		1194	4832		www.kinder-atmen-auf.de
+3	Frauenarzt			1194	4833	089715191	www.frauenaerzte-im-netz.de/aerzte/munchen/rueger/startseite.html
+15,17	Neurologie			1194	4833	089707878	www.neurologe-leschem.de
+5	Dermatologie			1194	4833	089701023	www.biltz.de
+1	Zahnheilkunde			1194	4833	089704433	http://www.traumhafte-zaehne.de/
+8	Orthopädie			1194	4833	089702033	www.orthopraxis-hadern.de
+23	Ärztehaus am Guardinipark	Guardinistraße 186	München	1194	4834
+22	Klinik Augustinum			1228	4893	089 70970	augustinum.de/klinik/
+6	Dr. med. Gabriele Kuba			1201	4911			Mo, Di 9:00–12:00, 14:00–17:00; Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:00
+1	Selcuk Kirman			1201	4911	089 7149296
+30	Heilpraktikerinnen			1201	4911
+0	Allgemeinmedizin Hadern	Gräfelfinger Straße 59		1167	4921	089 12623253	www.allgemeinmedizin-hadern.de	Mo 8:00–12:30, 13:30–17:30; Di 8:00–12:00, 13:30–17:30; Mi 8:00–13:30; Do 8:00–12:00, 13:30–18:00; Fr 8:00–13:00
+33,36				1212	4929
+56	Reiterhof Keller		Gilching	1309	2618		www.reiterhofkellersteinlach.de
+33	Steffis Dance Center	Am Sonnenlicht 1	Alling	1330	2947	08141 8181228	www.steffis-dance-center.de
+1	Dr. Brigitte Günther			1335	3585			Sprechzeiten nach Vereinbarung
+33	InFit	Landsberger Straße 65	Germering	1284	3590		www.infit-fitness.de/germering/
+33	Feelgood			1340	3598		www.feelgood.eu/at/center/feelgood-germering	Mo–So 7:00–22:00
+6	Augenzentrum Germering			1284	3599
+33	Polestarz			1300	3603		polestarz.de
+7	Gabriele Wierlacher			1323	3614
+1	Brigitta Göttling-D. / Christian Drägert			1323	3615
+16	Psychatrische Praxis Dr. Kemmerich	Nibelungenstraße 7	Germering	1298	3639	089 846558	www.dr-kemmerich.de
+1	Andrea Roth	Untere Bahnhofstraße 17	Germering	1338	3639			Mo–Fr 8:00–12:00, Do 14:00–18:00
+1	Dr. Sandro De Ritis	Untere Bahnhofstraße 36		1317	3641	089843485	www.zahnarztpraxis-germering.de	Di–Do 8:30–12:30, 14:00–18:00; Mo 8:30–12:30, 14:00–19:00; Fr 8:30–12:00, 12:30–15:00
+1	Dr. Black & Koll.			1306	3643		dr-black.de
+7	HNO-Gemeinschaftspraxis Dres. Böhm/Sautier			1311	3644	089 844774	www.hno-germering.de	Mo, Do 9:00–19:00; Di, Mi 9:00–17:00; Fr 9:00–12:00
+0	Hausarztpraxis im GerMedicum	Landsberger Straße 43a	Germering	1306	3644		www.hausarzt-germedicum.de	Mo 7:00–19:00; Di 8:00–13:00, 15:00–18:00; Mi 7:00–13:00, 15:00–18:00; Do 8:00–13:00, 15:00–18:00; Fr 8:00–14:00
+23	GerMedicum			1304	3645		www.germedicum.de
+2	Kieferorthopädie Germering			1307	3646		www.kieferorthopädie-germering.de
+1	Kinder, Mund & Zähne			1306	3646		kindermundzaehne.de
+5	Hautarztpraxis Dr. Jung			1306	3646	089 843077	www.hautarzt-jung.de	Mo, Di 8:00–18:00; Mi 8:00–17:00; Do 8:00–19:00; Fr 8:00–13:00
+18	Dr. Thomas N. Abahji			1305	3646		rheuma-germering.de	Mo–Fr 8:00–12:00, Mo, Do 14:00–17:00, Di 14:00–19:00
+15	Gschwendtner & Neugebauer			1304	3646		neurologie-germering.de	Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–13:00
+3	Frauengesundheitszentrum Germering			1304	3647		www.fgz-germering.de
+23	Die Wirbelsäulenspezialisten			1303	3647		www.diewirbelsaeulenspezialisten.com	Mo–Do 8:00–12:30, 13:00–16:30; Fr 9:00–13:00
+8	Orthopädie 360°			1302	3647		www.med360grad.de/orthopaedie-germering/	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+20	Radiologie 360°			1302	3647		www.med360grad.de/radiologie-in-germering/	Mo–Do 7:30–18:00; Fr 8:00–12:00
+4,12	Kinderarzt Dr. Schwertner & Dr. Woitsch			1266	3649	089 848008	www.kinderaerzte-im-netz.de/aerzte/germering/schwertner-woitsch/startseite.html	Mo–Fr 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; nach Vereinbarung
+33	Bodystreet			1286	3654		www.bodystreet.com/de/studio/bodystreet-germering-untere-bahnhofstrasse	Mo–Mi, Fr 8:30–21:00; Sa 8:30–14:00
+1	Katharina und Martin Ullmann	Otto-Wagner-Straße 8a	Germering	1259	3658			Mo, Di, Do 8:00–13:00, 15:00–19:00; Mi 9:30–14:30
+23	Dr. med. Florian Bauer	Otto-Wagner-Straße 12	Germering	1254	3660			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 9:00–13:00
+31	Siam Thaimassage			1320	3660		www.siam-thaimassage-germering.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+23	Tiedtke & Ruppert			1274	3664
+23	Gemeinschaftspraxis Dr. Bartusch & Dr. Linhuber	Landsberger Straße 27		1315	3704	089 84060622	www.germering-hausaerzte.de	Mo 8:00–12:30, 15:30–18:00; Di 8:00–12:30; Mi 8:00–12:30, 15:30–18:00; Do 8:00–12:30, 15:30–18:00; Fr 8:00–12:30
+33	Kickbox-Institut Germering	Landsberger Straße 23		1315	3706	089 55272688	kickboxen-institut.de
+33	healthformance	Landsberger Straße 23	Germering	1316	3707		www.healthformance.de
+23	Gesundheitszentrum Germering	Streiflacher Straße 5	Germering	1308	3710		www.johannesbad-ambulante-reha.com/standorte/johannesbad-germering/
+1	Oralchirurgie Germering	Industriestraße 1	Germering	1312	3725	089 89427575	www.oralchirurgie-germering.de
+24	Praxis für Physiotherapie			1285	3735
+40	Hallenbad Germering	Max-Reger-Straße 7	Germering	1331	3736	089 8411000	stadtwerke-germering.de/hallenbad.html	Di–Mi 8:00–21:00; Fr 7:00–21:00; Sa–So 9:00–18:00; Schulferien Mo, Do 8:00–21:00; Feiertag Mo, Do 8:00–21:00
+24	Physio - Fis	Hartstraße 36		1280	3738	01773247724
+31	Thaimassage Germering			1347	3760		http://thaimassage-germering.de/	Mo–Fr 10:00–19:00; Sa 10:00–16:00
+10	Internistische Gemeinschaftspraxis Germering			1282	3764		chirurgie-germering.de
+23	MediCenterGermering	Hartstraße 52-54		1282	3764	089 80070790	www.medicenter-germering.de	Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00; Do 8:00–13:00, 15:00–18:00
+75	Let's dance			1349	3765		http://letsdance-magni.de/
+0	Hausärzte Germering	Krokusstraße 20	Germering	1343	3828	089 54042024	www.hausaerztegermering.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+1	Dr. Constanze Spett			1345	3857
+69	WichtelWERK			1347	4189	089 87578931	wichtel-werk.de	Di, Do 9:00–19:00; Mi, Fr 13:00–19:00; Sa, So, Feiertag, Schulferien 10:00–19:00; Mo zu
+22	Würmtalklinik			1271	4189		www.suchtklinik-muenchen.de
+39	Würm-Arena	Adalbert-Stifter-Platz 4	Gräfelfing	1264	4318
+1	Sandra Biebricher, Peter Both, Zahnärzte	Friedenstraße 1a		1296	4325
+40	Hallenbad Lochham			1255	4339		www.graefelfing.de/kultur-und-freizeit/hallenbad.html	Mi–Fr 19:00–21:00; Sa 15:00–21:00; So 8:00–12:00
+75	Tanzschule Studio Ritmo	Richard-Riemerschmid-Allee 20	München	1341	4585	089 45463343	studio-ritmo.de	Mo–Fr 16:00–22:30; Sa–So 16:00–20:00
+28	Praxis für Psychotherapie Herbert Reitmair	Georginenstraße	München	1272	4829		psychotherapiepraxis-hadern-laim.jimdosite.com
+55	SwinGolf Angerhof		Alling	1379	2540		swingolf-angerhof.de	Mo–Fr nach Vereinbarung; Sa, So, Feiertag 11:00–19:00
+23	Thomas Halt			1370	2998			Mo–Fr 8:00–12:00; Mo 18:00–19:00; Di 16:00–18:00; Do 16:00–18:00
+1	Günter Kwiotek	Antonistraße 1	Alling	1392	3004
+36	Multifunktionstrainer			1370	3424
+1	Zahnarztpraxis Ronny Kauley – Zahnarzt Germering	Untere Bahnhofstraße 10a	Germering	1351	3626	089 847593	www.zahnarzt-in-germering.de	Mo 8:30–13:00, 14:00–18:00, Di 8:30–13:00, 14:00–19:00, Mi 8:30–13:00, 14:00–18:00, Do 8:30–13:00, 14:00–19:00
+33	HARDY's Germering	Münchener Straße 1	Germering	1384	3731	089 8944150	www.hardys-freizeit.de/hardys-fitness-germering	Mo–So 6:00–0:00
+20	Die Radiologie Germering	Münchener Straße 1	Germering	1379	3734	08141 5019 0	germering.die-radiologie.de	Mo–Do 8:00–18:00
+33	Mrs. Sporty			1352	3758		www.mrssporty.de/club/germering/	Mo–Sa 6:00–22:00
+24	Volker Thiel			1353	3765
+1	Reka Geiger			1352	3765
+23	Karolin Diergarten			1352	3765
+39	Schwimmhalle			1432	4024
+39	Halle B			1427	4025
+39	Halle A			1420	4027
+33,36				1410	4041
+33,36	Parkour-Anlage			1449	4077
+33	all inclusive Fitness	Amalie-Nacken-Straße 4		1417	4087		www.ai-fitness.de/studios/muenchen-freiham	Immer offen
+4				1445	4097
+23	Dermazentrum München - Standort Freiham	Hans-Stützle-Straße 20		1398	4101	089262098880	http://dermazentrum-muenchen.de/portfolio/standort-freiham	Mo 8:00–14:00, 14:45–18:00; Di 8:00–18:00; Mi 8:00–13:00, 14:45–18:00; Do 9:00–12:00
+24	Physiotherapie Freiham	Albert-Camus-Straße 2	München	1446	4103	089 87760654
+34,48,33	Kolibri Ballettschule	Clarita-Bernhard-Straße 10	München	1387	4107	089 52030730	kolibri-muenchen.com
+33	Clever fit	Bodenseestraße 279-281	München	1414	4187	08989065770	www.clever-fit.com/de/fitnessstudio/muenchen-aubing/	Mo–Fr 6:00–24:00; Sa, So 9:00–22:00
+49,36	Außengelände Boulderwelt München West			1368	4207		www.boulderwelt-muenchen-west.de
+23	Dr. med. Michael Ehrengut			1441	4235			Mo–Fr 8:30–12:30, Mo, Mi, Fr 16:00–18:00, Sa 8:30–9:30
+1	Dr. Johannes Diewald			1425	4247	089 8714514	www.drdiewald.de
+81	Meckerlab e.V.	Brunhamstraße 7	München	1417	4256		meckerlab.de
+33,36				1444	4302
+0	Tina Engert	Peslmüllerstraße 3	München	1406	4470	089 833081	www.praxis-engert.de	Mo 8:30–12:00, 16:00–19:00; Di–Fr 8:30–12:00; Do 8:30–12:00, 16:00–18:00
+4	Dr. Kronwitter	Am Stadtpark 36c	München	1383	4508
+31	Fa Luang	Planegger Straße 90	München	1361	4533		faluang.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+33	Mrs. Sporty	Planegger Straße 76	München	1364	4535	08982005174	www.mrssporty.de/club/muenchen-pasing/
+0	Ärztlicher Bereitschaftsdienst - KVB-Bereitschaftspraxis Helios-Klinikum München West			1442	4536		www.kvb.de/patienten/aerztlicher-bereitschaftsdienst	Mo, Di, Do 18:00–21:00; Mi, Fr 16:00–21:00; Sa, So, Feiertag 9:00–21:00
+23	Strahlentherapie Pasing - Praxis für Strahlentherapie			1448	4541
+22	HELIOS Klinikum München West			1444	4542	089 8892 0	www.helios-gesundheit.de/standorte-angebote/kliniken/muenchen-west/
+33,36				1417	4547
+1	Dr. Mantel			1401	4563	089 831133	www.mantelundzaehne.de/zahnarzt-muenchen-zahnarztpraxis-mantel-zaehne.html	Mo–Mi 8:00–13:00, 14:00–18:00; Do 8:00–13:00
+13,10	Helios Endoskopie- und Endometriosezetnrum München			1427	4564
+3	Dr. med. Victoria Haberl			1426	4564			Nach Vereinbarung
+31	Thai Massage Noi Chang Thong			1420	4566
+28				1398	4567
+31	Mays Traditionelle Thai Massage			1439	4579			Mo–Sa 9:00–20:00
+25,30	TRIUNE Fachpraxis für Osteopathie & Naturheilkunde	Josef-Retzer-Straße 57	München	1447	4599	089 54311452	www.triune-osteopathie.de
+10,0	Dres. Hoyem, Hosenfeld-Tripp			1426	4605	089 88 55 77	hausaerzte-pasing.de	Mo 15:00–18:00, Mo–Fr 8:00–12:00, Di 14:00–17:00, Do 16:00–19:00
+23	Praxis Georg Soldner			1432	4633
+0,10	Hausärzte München-Pasing	Josef-Retzer-Straße 30	München	1428	4640	089 583481	hausaerzte-muenchen-pasing.de	Di, Do 8:00–12:00, 13:00–15:00; Mo 8:00–12:00, 15:00–17:00; Mi 8:00–12:00, 13:00–15:30; Fr 8:00–12:00
+0	Dr. med. Kamil Vyhnalek			1450	4722	089 881037		Mo, Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 7:00–11:00, 18:00–20:00
+40	Solebecken			1404	4748
+1	Sven Hanke	Agnes-Bernauer-Straße 216		1421	4793	089 58999710	www.zahnarztpraxis-hanke.de	Mo–Do 8:00–12:30, 14:00–18:00
+39	Fischer-Von-Erlach Mehrzweckhalle			1403	4800
+1	Markus Buchmaier	Willibaldplatz 2	München	1404	4887	089 5899 9955		nach Vereinbarung
+31	Korni Wellness	Willibaldplatz 1	München	1404	4889			nach Vereinbarung
+30,25	Steven Zhu	Gotthardstraße 101	München	1362	4896	089 589 39 039	www.tcm-zhu.de	Termine nach Vereinbarung
+33	Fitness First	Landsberger Straße 374	München	1449	4903	0895682680	www.fitnessfirst.de/clubs/muenchen-laim	Mo–Fr 6:00–23:00; Sa, So 7:00–22:00
+24	Physiotherapie Sheikh	Von-der-Pfordten-Straße 34	München	1392	4955		physio-sheikh.com	Termine nach Vereinbarung
+33	all inclusive Fitness München-Laim	Landsberger Straße 314	München	1437	4988	089 546 391 04	www.ai-fitness.de/studios/muenchen-laim	Immer offen
+33,36				1514	2588
+56	Kreuthof			1459	3474		www.kreuthof-puchheim.de
+6	Medizentrum Eckert	Wiesentfelser Straße 94	München	1450	4103
+33,36				1455	4120			Immer offen
+3	Rund um Frau	Riesenburgstraße 40	München	1504	4135		rundumfrau.de
+34,33	TA.MI Yogaraum	Weißensteinstraße 2c	München	1530	4159
+1	Anna Schmidhuber			1506	4206
+4	Kinderarztpraxis Aubing			1541	4240	089 8343622
+16	Praxisgemeinschaft Kirsten Wolff & Harry Holzer	Aubinger Straße 79a	München	1510	4338		www.kwmuc.de
+2	Dr. Michael Uecker - Fachzahnarzt für Kieferorthopädie	Mainaustraße 62	München	1493	4346			Mo–Fr 8:00–12:00, Mo–Do 13:00–18:00
+8	Orthopädie im POZ am Westkreuz	Mainaustraße 62	München	1493	4346	089 24203710	muenchen-orthopaedie-schmerztherapie.de	Mo–Do 8:00–18:00; Mi 8:00–19:30; Fr 8:00–14:00
+1	Lays Basmazi	Mainaustraße 62	München	1493	4346	089 8343848	www.praxis-basmazi.de	Mo–Fr 8:30–12:00, Mo–Do 13:00–18:00
+12,10	Dr. med. Claudia Frisch			1484	4418	089 8345001	http://www.lungendoc.de/	Mo 8:00–13:30; Di 8:00–11:30, 16:00–19:00; Mi 8:00–13:00; Do 8:00–11:00, 15:30–18:00; Fr 8:00–13:30; Feiertag zu
+0,10	Dr. med. Hyun Kyung Lee			1485	4418	089 82040555		Mo, Di 8:00–13:00, 15:00–18:00; Mi–Fr 8:00–13:00; Feiertag zu
+3	Dr. med. Dieter Koch			1485	4418	089 8340011	http://www.drdieterkoch.de/	Mo, Di 9:00–12:00, 15:00–18:30; Do 8:00–12:00, 15:00–18:30; Fr 9:00–12:00; Feiertag zu
+6	Augenlaser Team München			1484	4418	089 82909802	www.augenlaserteam.de
+6	Dr. med. Claudia Rehfueß			1484	4418		dr-rehfuess.de
+1	Dr. Hans Schürkämper, Dr. Manuel Schürkämper			1483	4420	089 835777	www.mein-zahnarzt-muenchen.de	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+7	Dr. med. Thomas Sikezsdy			1481	4422	089 8343077		Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 7:30–11:30, 12:00–14:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00; Feiertag zu
+8,19	Orthopädie München am Altheimer Eck & am Westkreuz	Friedrichshafener Straße 11	München	1481	4422	089 2000 596 0	www.orthomuenchen.com	Mo–Do 8:00–12:30, 13:30–17:00; Fr 8:00–13:00; Feiertag zu
+32	Geburtshaus Pasing	Lützowstraße 11	München	1544	4532	08987181621	www.geburtshaus-pasing.de	Mo, Do, Fr 9:00–11:00
+33	Fitness First	Bodenseestraße 29	München	1468	4535	089 889498280	www.skyfit-fitness.de/skyfit-women/	Mo–Fr 7:00–22:00; Sa, So, Feiertag 10:00–20:00
+1	Dr. H. Müller & F. Mamede	Lützowstraße 20	München	1547	4543	089 88919977	www.muellermamede.de
+1	Zahndesign Barbutova	Bodenseestraße 34	München	1472	4544	089 541955770	zahndesign-pasing.de
+3	Kinderwunsch Centrum München (MVZ)	Lortzingstraße 26	München	1496	4556	089 24 41 44 0	ivf-muenchen.de	Mo–Do 7:00–16:00; Fr 7:00–14:00; Feiertag zu
+36	fit box			1470	4556
+0	Dr. Hiller	Lortzingstraße 26	München	1496	4556	089 244 156 90	hausarztpraxis-westkreuz.de/Startseite	Mo–Do 9:00–11:00, 16:00–18:00; Mi zu; Fr 9:00–11:00, 15:00–18:00; Feiertag zu
+0	Hausarztpraxis Dr. Hamann	Marschnerstraße 1	München	1528	4559	089 885255	praxis-im-chalet.de	Mo–Mi 8:00–12:00, 15:00–18:00; Do, Fr 8:00–12:00
+20	RZM	Pippinger Straße 25	München	1525	4560		rzm.de	Mo–Fr 7:00–21:00, Sa 8:00–17:00
+7	HNOmedic Pasing			1465	4566	089 88 62 33	www.hnomedic.de/standort/pasing	Mo–Fr 8:30–12:00, 15:00–17:00
+11	Herzpraxis			1466	4567	089 88 96 96 0	www.herzpraxis-pasing.de	Mo–Do 7:00–20:00; Fr 7:00–15:00
+22	Dr. Lubos Kliniken Pasing	Schmiedwegerl 2-6	München	1465	4577	089 92794 2100	www.lubos-kliniken.de/pasing
+19,3,17	MVZ Dr. Lubos Medizin Pasing	Bodenseestraße 7	München	1468	4578	089 92794 2800	www.lubos-kliniken.de
+1	ZiP Zahnarzt in Pasing			1469	4580		www.zahnarztinpasing.de	Mo–Do 8:00–19:00; Fr 8:00–17:00
+23	Dr. med. Dorothea Engelmayer	Bachbauernstraße 1	München	1472	4583	089 570 72 55		Mo, Di, Fr 9:00–12:00; Do 14:00–18:00
+4	Putzker			1473	4583	089 88 66 08	www.kinderarztpraxis-pasing.de	Mo–Do 8:30–11:00, Mo, Di, Do 14:30–17:00, Fr 8:30–12:00
+33	Young-Well Studio			1474	4583
+31	Wasna	Bachbauernstraße 1c	München	1474	4584	089 23780239		Mo–Sa 10:00–20:00
+28	Verkehrspsychologische Praxis Dipl.-Psych. Georg Klarnetsis			1481	4585
+11,0,5,10,13	Medizinisches Versorgungszentrum im Kloster	Planegger Straße 6	München	1452	4586	089 832008	www.tittus-wenk-ibarra.de	Mo, Di, Do 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+33	Bodystreet	Bodenseestraße 4	München	1470	4590		www.bodystreet.com/de/studio/bodystreet-muenchen-pasing	Mo–Fr 8:00–20:00; Sa 8:00–16:00
+24	Physiotherapie in den Hofgärten	Kaflerstraße 8	München	1497	4591	089 88562489	www.physiotherapie-pasing-bahnhof.de	Mo–Do 7:00–20:00; Fr 7:00–16:00; Nach Vereinbarung
+33	all inclusive Fitness München Pasing	Kaflerstraße 12	München	1498	4591	089 82070343	www.ai-fitness.de/studios/muenchen-pasing	Immer offen
+15	Neurozentrum Pasing I			1496	4591		www.neurozentrum-pasing.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–14:00
+1	Alldent			1499	4592		www.alldent-zahnzentrum.de/zahnarzt-pasing/?location=standort3	Mo–Fr 7:00–21:00; Sa 8:00–20:00; Feiertag zu
+6	Augenärzte Pasinger Hofgärten	Kaflerstraße 8		1499	4592	089 82969101	www.augenärzte-hofgärten.de	Mo, Di, Do, Fr 8:30–13:00, Mi 8:30–14:00, Mo 14:00–18:00, Di, Do 14:00–17:00
+23	Ärztepunkt Pasing	Kaflerstraße 8	München	1496	4593	089 288526 0		Mo–Do 7:00–20:00; Fr 7:00–17:00
+0	Dr. Schuch	Bodenseestraße 2	München	1470	4594			Mo 7:00–11:00, 15:00–18:00; Di 9:00–12:00, 16:00–19:00; Mi 9:00–13:00; Do 7:00–11:00, 16:00–19:00; Fr 9:00–12:00
+12	Lungenärztliche Gemeinschaftspraxis München-Pasing	Gleichmannstraße 5	München	1474	4596			Mo–Do 7:30–12:30, 14:00–17:00; Fr 7:30–14:00
+1	Dr. med. dent Ala Eddin Ali	Ebenböckstraße 22	München	1459	4597	089 842828	www.zahnarzt-dr-ali.de	Mo, Di 9:00–13:00, 14:00–18:00; Mi 9:00–14:00; Do 9:00–13:00, 14:00–19:00; Fr 9:00–13:00
+30	Andreas Wolf			1463	4597		www.hypnosetherapie-muenchen.net
+1	Dr. med. dent. Stefan Michel	Gleichmannstraße 5b	München	1477	4599			Termine nach Vereinbarung
+15	Neurozentrum Pasing II	Gleichmannstraße 16	München	1483	4606		www.neurozentrum-pasing.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–14:00
+3	Dr. med. Sandra Mau	Pasinger Bahnhofsplatz 3	München	1486	4609		www.pasing-frauenaerztin.de
+4	Dr. Brunnhölzl, Dr. Grimberg	Pasinger Bahnhofsplatz 4	München	1483	4611	089 5151 8580	http://www.kinderaerzte-pasing.de/	Mo–Do 8:00–11:30, 15:00–17:30; Mi 8:00–11:30; Fr 8:00–15:00
+1	Dr. Daubner	Pasinger Bahnhofsplatz 4	München	1483	4612	089 8340 309
+5	Dr. Meunier	Pasinger Bahnhofsplatz 4	München	1483	4612	089 7007 6200	www.hautarztpraxis-pasing.de
+17	Urologie am Pasinger Markt	Bäckerstraße 4		1477	4612	089 8299340	www.urologiepraxis-pasing.de	Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+1,2	Dres. Wiesner, Grossmann	Pasinger Bahnhofsplatz 4	München	1484	4612	089 886 600
+19	Rämisch	Pasinger Bahnhofsplatz 4	München	1484	4612	089 834 12 30	chirurgie-pasing.de	Mo–Fr 9:00–13:00, Mo, Do 15:00–17:00, Di 16:00–19:00
+16,28	PD Dr. Hennings	Pasinger Bahnhofsplatz 4	München	1485	4612	089 89404950	www.muenchen-psychiatrie.de
+23	Koepcke	Pasinger Bahnhofsplatz 4	München	1485	4612	089 8207 2827
+24,25	Marksteiner	Pasinger Bahnhofsplatz 4	München	1485	4612	089 5177 0600	susanne-marksteiner.de
+23	Ärztehaus Pasing			1484	4612
+23	Dr. med. J. Schapperer	Wensauerplatz 5	München	1516	4616			Termin nach Vereinbarung
+28	Dr. phil. Sabine Anna Saalfeld			1517	4616			Termin nach Vereinbarung
+23	Dr. med. Alexandra de Polo-Schapperer	Wensauerplatz 5	München	1516	4616			Termin nach Vereinbarung
+6	Augenärzte Pasing	Am Schützeneck 7	München	1478	4616	089 82 07 52 70	www.augenaerzte-pasing.de
+0	Eder, Dr. Glück			1483	4620	089 88 09 87
+7	Dr. Godzik			1483	4620	089 88 14 52	www.hno-praxis-dr-godzik.de
+1	Dr. Szalantzy			1483	4621	089 88 11 39
+1,2	Dres. Nezhat, Bartels			1483	4621	089 896 02 70	http://kfopasing.de/
+75	Salsamás			1478	4623		www.salsamas.de/de/
+1		August-Exter-Straße 7a	München	1511	4624	089 885270	www.zahnarztpraxis-claussen.de
+19	Praxis für Plastische Chirurgie	Gottfried-Keller-Straße 20	München	1507	4626	089 99830	www.plastische-praxis.de
+0,10	Pasinger Hausärzte	Gottfried-Keller-Straße 20	München	1507	4626	089 885396	www.pasinger-hausaerzte.de	Mo–Fr 8:00–12:30; Mo, Di, Do 14:00–17:00
+23	Praxisklinik München-Pasing	Gottfried-Keller-Straße 20	München	1507	4626	089 8208140	praxisklinikmuenchen.de	Termine nur nach Vereinbarung.
+18	Rheumapraxis München-Pasing	Gottfried-Keller-Straße 20	München	1507	4627	089 8292260	rheumapraxis-muenchen.de	Mo–Do 8:00–12:00, 14:30–17:00; Fr 8:00–12:00
+28,24,16	ae4 Psychiatrie	August-Exter-Straße 4	München	1507	4630
+1	Zahnarztpraxis Dr. Hauber			1511	4630	089 282940992	www.zahnarzt-hauber.de	Mo–Mi 8:00–12:00; Mo, Di 13:00–17:00; Mi 13:00–16:00; Do 9:00–13:00, 14:00–19:00; Fr 8:00–13:00; Feiertag zu
+3	Frauenarztpraxis	August-Exter-Straße 4	München	1508	4631
+1	Kids dental care	August-Exter-Straße 4	München	1508	4631
+0	Hausärzte Pasing			1505	4639			Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00, Mi 14:00–17:00
+0	Irena Feldmann			1462	4640
+4	Kinderarztpraxis Der Rabendoktor	Gottfried-Keller-Straße 12	München	1508	4642	089 89217911	der-rabendoktor.de	Terminvereinbarung: der-rabendoktor.de/termine
+33,40,48,34	Ambiance Sports & Spa	Gottfried-Keller-Straße 33	München	1500	4642	089 82079080	ambiance-sport.de	Mo–Do 7:00–22:30; Fr 8:00–22:00; Sa, So, Feiertag 9:00–21:00
+3	Dr. med. Steffen Rabe	Gottfried-Keller-Straße 12	München	1508	4642
+11	Kardiologie München West	Gottfried-Keller-Straße 33	München	1500	4642	089 89623026	www.kardiologie-muenchen-west.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00
+8	Dr. med. Christoph Hundemer	Offenbachstraße 29	München	1537	4665	089 885580	www.drhundemer.de	Mo–Do 8:00–12:00; Di 15:00–19:00
+25	Dr. Leiber	Mendelssohnstraße 7	München	1509	4685	089 887872	www.leibarztpraxis.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+31	Sirani Thai Massage	Landsberger Straße 461	München	1454	4692		sirani.de	Mo–Sa 10:00–20:00; So, Feiertag 11:00–18:00
+27	Logopädische Praxis Dialog			1503	4699
+1	Dr. med. dent. Lothar von Wittken			1511	4713		www.zahnarzt-muenchen-pasing.de	Mo, Do 8:30–12:00, 13:30–18:00; Di, Fr 8:30–12:00; Mi 8:30–12:00, 13:30–19:00
+31	Korni Wellness	Landsberger Straße 447	München	1452	4721	01706774490	korni-wellness.de	Mo–Sa 10:00–20:00
+33	Vitalis	Peter-Anders-Straße 11-13	München	1534	4792	089 883616	www.vitalis-muenchen.de	Mo–Do 7:00–22:00; Fr–So 9:00–22:00; Feiertag 9:00–22:00
+33	Kieser Training	Landsberger Straße 404		1453	4818	089 820 879 30	www.kieser.com/de-de/studios/muenchen-pasing/	Mo–Fr 7:00–21:30; Sa–So 9:00–18:00
+33	Base			1467	4988	089 12711022	esv-muenchen.com	Mo–Fr 6:00–23:00; Sa–So 10:00–16:00
+39	Mehrzweckhalle Moorenweis			1551	747
+6	Augenzentum Dr. Kurz	Industriestraße 10	Fürstenfeldbruck	1607	2214		augenarzt-ffb.de
+33	Sportschule FFB Puch	Am Fuchsbogen 9	Fürstenfeldbruck	1631	2229		sportschule-ffb.de
+2				1610	2244
+0		Geschwister-Scholl-Platz 8	Fürstenfeldbruck	1608	2246
+33	Kieser Training	Geschwister-Scholl-Platz 8	Fürstenfeldbruck	1610	2247			Mo–Fr 7:30–21:30; Feiertag, Sa, So 9:00–18:00
+5	Hautarztpraxis Dr. Scheubeck			1618	2249	08141 4043328	www.hautarztpraxis-ffb.de
+33	healthloft	Kurt-Huber-Ring 13	Fürstenfeldbruck	1608	2250	08141 359606		Mo–Fr 7:00–21:00; Sa 8:00–18:00; So, Feiertag 8:00–14:00
+1	FRITZ²	Kurt-Huber-Ring 13	Fürstenfeldbruck	1608	2251	08141 228910	fritzquadrat.de	Mo–Fr 8:00–20:00; Sa 9:00–16:00
+31	Phathana Thai Massage	Geschwister-Scholl-Platz 2	Fürstenfeldbruck	1618	2251
+24,14	Diabeteszentrum	Kurt-Huber-Ring 13	Fürstenfeldbruck	1609	2253		www.diabetes-ammersee.de
+24	therapiePUNKT	Kurt-Huber-Ring 13	Fürstenfeldbruck	1608	2253	08141 359606		Mo–Do 7:00–20:00, Fr 7:00–15:00; Feiertag zu
+8	Dr. Wittmann	Kurt-Huber-Ring 13	Fürstenfeldbruck	1608	2254		www.ortho-ffb.de
+3	Dr. Kristin Miska			1615	2259
+55	GolfCity München Puchheim			1642	3554		www.golfcity.de/muenchen/
+56	Glück auf 4 Hufen			1626	4055		www.aubinger-linden-hof.de	nach Vereinbarung
+24				1620	4134
+32	Herzensort			1624	4137		www.hebammen-herzensort.de
+0,10	Hausarztzentrum Aubing	Altostraße 56	München	1619	4143	089 8634330	www.haz-aubing.de	Mo, Di 7:30–12:00, 14:00–19:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–20:00; Fr 7:30–15:00
+1	Dr. med. dent. Johannes Stern			1599	4144	089 863 35 33	www.zahnarzt-aubing.de	Mo, Mi 8:00–18:00; Di, Do 8:00–19:00; Fr 8:00–14:00
+75	Ballett Kolibri	Altostraße 25	München	1602	4145		kolibri-muenchen.com
+1	Dr. Vudjan			1580	4151	089 863 40 03	www.vudident.com	Mo 9:00–13:00, 14:00–18:30; Di 9:00–13:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–13:00, 14:00–18:00; Fr 9:00–14:00
+0				1551	4170		www.praxis-hinke.de	Mo–Fr 8:00–12:00; Feiertag zu
+4				1552	4172
+0	Dr. med. Doris Gebauer Allgemeinmedizin	Bergsonstraße 163a		1609	4219	089 8634060		Di, Do–Fr 8:30–12:00; Mi 16:00–18:00; Mo 8:30–12:00, 16:00–18:00
+39	Bergsonhalle			1630	4340
+36	Calisthenicspark	Lucia-Popp-Bogen 23		1604	4418			Immer offen
+1	Zahnarztpraxis Schiller und Baur			1635	4431	089 8635194	www.schiller-baur.de
+1	Dr. med. dent. Wenzl	Julius-Kreis-Straße 42	München	1614	4484	089 8114400	zahnarzt-dr-wenzl.de
+10	Praxis im Chalet	Alte Allee 19	München	1551	4531	089 885255	praxis-im-chalet.de	Mo–Mi 8:00–12:00, 15:00–18:00; Do, Fr 8:00–12:00
+6	Privatpraxis Dr. med univ. Hermann Dorigoni	Verdistraße 94	München	1649	4680		www.praxis-dorigoni.de	Sprechzeiten nur nach Vereinbahrung
+0	Dres. med. univ. Dorigoni	Verdistraße 94	München	1649	4681	089 899480770	www.praxis-dorigoni.de	Sprechzeiten nur nach Vereinbahrung
+7	Dr. med. univ. O. Flora	Verdistraße 94	München	1649	4681	089 8118187		Mo–Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+0	Dr. med. Claudia Brand und Dr. med. Giselher Brand	Verdistraße 78	München	1649	4707	089 8118010	drbrand.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+2,1	heyzahn	Verdistraße 76	München	1649	4710	089 97313969	www.heyzahn.de	Mo 13:00–19:00; Di, Fr 9:00–12:30, 13:30–17:00; Mi, Do 8:00–12:30, 13:30–18:00; Sa 9:00–13:00
+17	Urologie Obermenzing	Verdistraße 74	München	1650	4711	089 89559900	urologie-obermenzing.de	Mo, Di, Do 8:00–12:30, 15:00–17:30; Mi, Fr 8:00–12:30
+1	echt.dental	Verdistraße 83		1645	4718	089 8115090	echt.dental	Mo–Fr 7:00–20:00; Feiertag zu
+23	Dr. med. Monika Aiblinger	Eduard-Fentsch-Weg 19		1592	4733	089 887977		Mo, Mi 8:15–12:00; Di 15:30–19:00; Do 8:15–12:00, 15:30–18:00
+34,33	Anse Yoga	Gebhardweg 3	München	1649	4740		anse-yoga.de
+33	BJJ Europe	Verdistraße 58	München	1647	4742		www.bjjeurope.com
+0	Praxisgemeinschaft Verdistrasse	Bauseweinallee 2	München	1645	4768	089 8112004	www.praxisgemeinschaft-verdistrasse.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+33	Bodystreet	Verdistraße 45	München	1641	4774	089 895 559 56	www.bodystreet.com/de/studio/bodystreet-muenchen-obermenzing	Mo–Do 9:00–21:00; Fr 9:00–20:30; Sa 9:00–14:00
+33,36				1587	4776
+23	Praxis Jesenwang	Kirchstraße 2	Jesenwang	1690	1330
+39	Turnhalle Viscardi-Gymnasium			1668	2236
+0	Hausärzte Rothschwaiger Straße	Rothschwaiger Straße 75	Fürstenfeldbruck	1721	2287		hausaerzte-rothschwaiger-strasse.de	Mo–Fr 8:00–13:00, 15:00–18:00; Mi, Do 8:00–13:00
+3	Dr. Gaby Mani			1662	2292		gabymani.de
+1	Zahngesundheit FFB	Am Sulzbogen 27		1663	2293	08141 21675	zahngesundheit-ffb.de	Mo 7:00–14:00; Di 13:00–19:00; Mi 13:00–19:00; Do 7:00–14:00; Fr 7:00–12:00
+54	Minigolf Fürstenfeldbruck			1677	2381	0172 7691485	www.minigolf-ffb.de	Die Öffungszeiten sind je nach Monat und während Ferien anders.
+59	Eisstadion AmperOase			1747	2444		www.amperoase.de/?id=40
+40	Hallenbad AmperOase	Klosterstraße 7	Fürstenfeldbruck	1749	2450	08141 31280	www.stadtwerke-ffb.de/AmperOase	Mo 13:00–17:00; Di 10:00–17:00; Mi–Fr 10:00–21:00; Sa–So 9:00–21:00; Feiertag 9:00–21:00
+40	AmperOase Fürstenfeldbruck	Klosterstraße 7	Fürstenfeldbruck	1747	2452	08141 31280	www.amperoase.de
+40	Freibad AmperOase	Klosterstraße 7	Fürstenfeldbruck	1741	2454	08141 31280	www.stadtwerke-ffb.de/de/Privatkunden/AmperOase/	Mo 11:00 - 20:00; Do 7:00 - 20:00; Mi 9:00 - 20:00; Do 7:00 - 20:00; Fr 9:00 - 20:00; Sa 9:00 - 20:00; So 9:00 - 20:00
+1	Dr. med. dent. Maximilian Waitzhofer	Fürstenfelder Straße 18	Fürstenfeldbruck	1748	2552			nach Vereinbarung, 08141 44322
+7	HNO-Zentrum FFB	Bahnhofstraße 2	Fürstenfeldbruck	1746	2557	08141 92397	hno-zentrum-ffb.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+33	InFit			1720	2641			Mo–Fr 6:00–23:00; Sa, So 9:00–22:00
+39	Dreifachturnhalle Graf-Rasso-Gymnasium			1729	2677
+33,36				1670	3104
+39	Budriohalle	Budrio-Allee 2	Eichenau	1682	3117
+27	Praxis für Logopädie Bianca Hartig	Roggensteiner Allee 104	Eichenau	1686	3186	08141 3551055	http://www.hartig-logopaedie.de/
+39	Schulturnhalle	Parkstraße 39	Eichenau	1666	3206
+0	Dr. Regina Stützle	Emmeringer Straße 11	Eichenau	1744	3221			Mo, Di, Do, Fr 8:00–11:00, Mo, Do 16:00–18:00, Di 18:00–20:00
+1	Dr. med. dent. Roland Stelzel			1712	3222
+1	Praxis Mirjana Maria Eberl	Hauptstraße 1	Eichenau	1720	3228
+1	Dr. Zahnärzte Steffen Krause & Kollegen	Eichenstraße 34	Eichenau	1687	3229		www.dentalwest.de/standorte/
+1	Dr. Wesselowsky	Hauptstraße 17	Eichenau	1700	3230
+10,0	Dr. med. Konstantin Maletz	Hauptstraße 40	Eichenau	1681	3230			Mo–Fr 8:30–12:00, Mo 15:00–19:00, Di, Do 15:00–18:00
+23	Dr. med. Ursula Bernhofer-Schied			1671	3235
+4	Ute Tielker			1736	3235	08141 37309
+1	Dr. Steffen Krause	Eichenstraße 34		1686	3235
+28	Diversitas			1668	3242			Mo–Do 8:00–18:00; Fr 8:00–14:00
+28	Praxis für Psychotherapie Günter Kaindl	Frühlingstraße 18	Eichenau	1700	3243	01525 1871715	http://www.hppsychotherapie.de
+3	Dr. Barbara Böning			1745	3246
+3	Dr. med. Heinz Jürgen Segeth	Allinger Straße 18a	Puchheim	1710	3484
+0	Allgemeinarztpraxis im Gutshof	Allinger Straße 18	Puchheim	1709	3485		www.arzt-praxis-puchheim.de
+1	Zahnärztin Fabiola Wiedemann	Allinger Straße 16	Puchheim	1712	3489	089 803366	www.fabiola-wiedemann.de	Mo 8:00–16:00; Di, Do 8:00–13:00, 15:00–19:00; Mi, Fr 8:00–13:00
+6		Allinger Straße 1	Puchheim	1718	3520	089 807555	www.dr-mammen.de	Mo–Do 8:30–12:00; Mo, Di 14:30–17:30; Fr–So zu
+7	HNO-Praxis Jund			1725	3538	089 804880	www.hno-puchheim.de
+31	Baiboun Thai Massage			1727	3539
+5	Dr. med. Anna Schalmann	Lochhauser Straße 4	Puchheim	1726	3540	089 8001166	www.dr-anna-schalmann.de/#home
+0,10,11,18	Gemeinschaftspraxis Birkengarten	Lochhauser Straße 4	Puchheim	1725	3541	089 54042620	www.internisten-birkengarten.de	Mo–Fr 8:00–13:00, Mo–Di 15:00–19:00, Mi 15:00–18:00, Do 15:00–19:00
+33	Bodystreet	Lochhauser Straße 8	Puchheim	1728	3542
+75	meet + DANCE	Lochhauser Straße 6	Puchheim	1725	3544		puchheim.meet-and-dance.de
+24	Physiotherapie Kistler und Nentwig			1743	3571
+55	GolfCity München Puchheim			1675	3618		www.golfcity.de/muenchen/
+33	Le Studio	Boschstraße 6	Puchheim	1701	3638	08923541984	lestudio.de/puchheim/	9:00–23:00
+33,34	Fitnesspark Puchheim	Benzstraße 36	Puchheim	1732	3673		www.fitnesspark-puchheim.de
+33,36	4FCIRCLE			1735	4023
+56	Aubinger Linden-Hof			1652	4077
+36				1675	4165
+56	Reitstall am Langwieder Bach	Am Langwieder Bach 60	München	1701	4169		www.reitstall-am-langwieder-bach.de
+1	Dr. Christiane Wagner	Bauseweinallee 4a	München	1651	4768	089 8116425	www.zahnarzt-obermenzing.com
+23	Dr. med. Peter Rester	Schloßbergstraße 2		1789	1868	081 41 152 82		Mo, Mi 8:00–12:00; Di, Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00
+3	Dres. Isabell Haiböck & Seval Öz	Hubertusstraße 10d	Fürstenfeldbruck	1763	2292	08141 92427	www.gyn-ffb.de	Mo 8:30–14:30; Di 8:30–14:30, 17:00–19:00; Mi 8:30–14:30; Do 8:30–14:30, 16:00–19:00; Fr 8:30–13:00; Feiertag, Sa, So zu
+30	Heilpraxis Ingrid Schall	Holzstraße 12	Fürstenfeldbruck	1755	2415
+34,33	Yoga "Lotosblüte"			1758	2428			Termine nach Vbg 08141–16132
+39	Schulturnhalle	Theodor-Heuss-Straße 5	Fürstenfeldbruck	1806	2431
+23	Dr. Kern, Dr. Bartelheimer	Landsberger Straße 20	Fürstenfeldbruck	1766	2436		www.hausarztpraxis-bartelheimer.de	Mo–Fr 8:00–12:00, Mo, Do 15:00–18:00
+23	Dr.med. Klaus Wiescher	Landsberger Straße 9	Fürstenfeldbruck	1763	2438	08141 18989		Mo–Mi 8:00–11:00, 16:00–18:00; Do 8:00–11:00, 16:00–19:00; Fr 9:00–13:00
+37	Saunabereich AmperOase	Klosterstraße 7	Fürstenfeldbruck	1751	2454	08141 31280	www.stadtwerke-ffb.de/de/Privatkunden/AmperOase/	Mo 13:00–22:00, Di–So 9:00–22:00, Feiertag 9:00–22:00
+37	Außensauna			1752	2454
+0	Dr. Waltraud Pfister	Ludwigstraße 34	Fürstenfeldbruck	1772	2483		http://www.drpfisterffb.de/
+30	Treffpunkt Willing	Pucher Straße 44-46	Fürstenfeldbruck	1787	2506
+19,8	Praxisgemeinschaft Funk/Yakubov	Ludwigstraße 7	Fürstenfeldbruck	1774	2508	08141 44281	chirurgie-ffb.de
+8	Orthopädie FFB	Schöngeisinger Straße 36a	Fürstenfeldbruck	1770	2514	08141 31663	orthopraxis-ffb.de	Mo 8:00–12:45, 15:00–18:30; Di–Do 8:00–12:30, 14:00–18:45; Fr 8:00–15:00; Sa–So zu
+28				1764	2516	0172 3576733	www.harmonie-hypnose.de
+24	Physio Team FFB GmbH	Schöngeisinger Straße 36a	Fürstenfeldbruck	1768	2516	08141 44777		Mo–Do 8:00–19:00, Fr 8:00–15:00
+34,33	Chi Loft	Ludwigstraße 4	Fürstenfeldbruck	1782	2517	0176 61378283	www.chi-loft.de
+30	Heilpraktiker Praxis Sandra Marschollek	Schöngeisinger Straße 43	Fürstenfeldbruck	1765	2519	08141 5295372	www.sandra-marschollek.de	Sa 10:00–12:00
+10	Dr. Seibold Martin	Viehmarktstraße 5	Fürstenfeldbruck	1775	2526	08141 25468		Mo 7:30–13:30, Mi, Do 7:30–13:00, Do 8:00–11:00, Fr 8:00–13:00
+16,28	Dr. Munishi	Schöngeisinger Straße 24	Fürstenfeldbruck	1771	2527	08141 8905012	praxis-dr-munishi.de	Di 15:00–18:00
+1	ZA Rehbock	Schöngeisinger Straße 24	Fürstenfeldbruck	1771	2528	08141 20513	http://www.zahnarztgoetz-ffb.de/	Mo–Fr 7:30–12:30; Mo 14:00–18:00; Di, Do 14:00–19:00
+23	Dr. med. Michael Neuber	Schöngeisinger Straße 27	Fürstenfeldbruck	1769	2528	08141 17001		Mo–Do 8:00–11:30; Mo, Di, Do 15:00–18:00
+8,0	Praxis Dr. Singer	Viehmarktstraße 6	Fürstenfeldbruck	1784	2528	0176 98810755	dr-singer.net	Do 14:00–16:00 oder nach Vereinbarung
+33	Jahnhalle			1808	2528			Turnhalle, welche zur Schule gehört. Andere Vereine trainieren hier auch
+0	Praxis Dr. Limmer & Fleischer	Viehmarktstraße 6	Fürstenfeldbruck	1784	2529	08141 349292		Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo, Di 17:00–19:00, Mi 16:00–18:00
+1	Dr. Jakobs	Pucher Straße 7	Fürstenfeldbruck	1789	2532
+30	Naturheilpraxis	Schöngeisinger Straße 19	Fürstenfeldbruck	1770	2533	08141 33006
+31	SIRIN Thaimassage	Augsburger Straße 13	Fürstenfeldbruck	1812	2539	08141 2285599	www.sirin-thaimassage.de	Mo–Fr 9:00–19:00, Sa 9:00–17:30
+2	Kieferorthopädie Sagner	Schöngeisinger Straße 4	Fürstenfeldbruck	1778	2542
+6	Augen-Zentrum Fürstenfeldbruck	Hauptstraße 29	Fürstenfeldbruck	1791	2543	08141 12464	www.augenarzt-ffb.de
+23	Dr. med. Claudia Greppmair	Ledererstraße 7	Fürstenfeldbruck	1768	2543	08141 50924752	www.akupunkturarzt-ffb.de	nach Vereinbarung
+48,33	Ballett Studio Bruck	Augsburger Straße 5	Fürstenfeldbruck	1805	2543	08141 21866	www.ballett-sinzinger.de/anfahrt/ballettschule-fuerstenfeldbruck	nach Vereinbarung
+27	ABCD Sprachtherapie	Drachenweg 1c	Fürstenfeldbruck	1844	2543	08141 58007	abcd-sprachtherapie.de
+28	Gerhard Regler	Augsburger Straße 1	Fürstenfeldbruck	1803	2544	08141 18844		Mo–Do 8:00–16:00; Fr 8:00–14:00; Sa, So zu
+23	Dr. Rahn	Drachenweg 1	Fürstenfeldbruck	1843	2545
+1	Dres. Schemmerer	Schöngeisinger Straße 1-3	Fürstenfeldbruck	1774	2545	08141 349880	http://zahnarzt-schemmerer.de/
+15,17	Neurologische Gemeinschaftspraxis Dr. Weber und Dr. Wasmeier			1777	2545			Mo 8:00–12:30, 15:00–18:00; Di 8:00–12:30; Mi, Do 8:00–12:30, 15:00–18:00; Fr 8:00–12:30
+23	Dr. Susan Hutchinson	Ledererstraße 10a	Fürstenfeldbruck	1768	2546	08141 12201
+1	Rostami & Dr. Pour Saba	Hauptstraße 15	Fürstenfeldbruck	1785	2546	08141 512245		Mo 9:30–12:30, Mo, Di, Do 14:00–20:00; Mi, Fr 8:00–14:00
+31	Massagepraxis Fürstenfelder-Bad	Ledererstraße 10	Fürstenfeldbruck	1769	2546	08141 27302	fürstenfelder-bad.de	Mo–Do 7:00–20:00; Fr 7:00–19:00
+5	Hautarztpraxis im Zentrum Dres. Donhauser/Shamizadeh	Hauptstraße 11	Fürstenfeldbruck	1783	2547	08141 363520	www.hautaerzte-ffb.de	Mo, Di, Do 8:00–12:00, Mi 9:00–12:00, Fr 8:00–13:00, Mo, Do 14:00–19:00, Di, Mi 14:00–18:00, Fr 14:00–17:00
+6	Dr. Mammen	Hauptstraße 11	Fürstenfeldbruck	1783	2547	08141 363530		Mo–Fr 8:00–12:00; Mo, Di 15:00–18:00; Sa, So zu
+33	Bodystreet	Maisacher Straße 6	Fürstenfeldbruck	1812	2548		www.bodystreet.com	Mo–Fr 8:00–22:00; Sa 8:00–18:00
+5	Hautarzt-Praxis Lingelbach			1778	2550	08141 33273	www.hautärztin-ffb.de
+3	Dr. Drazen Lung			1788	2552
+20	Die Radiologie Fürstenfeldbruck	Leonhardsplatz 2	Fürstenfeldbruck	1763	2552	08141 50190	fuerstenfeldbruck.die-radiologie.de	Mo–Fr 8:00–18:00
+13	Facharztzentrum FFB	Leonhardsplatz 2	Fürstenfeldbruck	1763	2553	08141 150430	www.facharztzentrum-ffb.com	Mo, Di 8:00–18:00, Mi 8:00–15:00, Do 8:00–18:00, Fr 8:00–13:00; Feiertag, Sa, So zu; nach Vereinbarung
+28	Dipl.-Psych. Leonhard Schrenker	Hauptstraße 18	Fürstenfeldbruck	1785	2554		www.psychotherapie-schrenker.de
+23	Arztpraxis Dr. Quak	Hauptstraße 18	Fürstenfeldbruck	1785	2554	08141 1505120	www.doktor-quak.de
+0,25	Dr. med. Jacob, Dr. med. Krauter	Hauptstraße 18	Fürstenfeldbruck	1785	2555		www.arzt-ffb.de	Mo–Fr 7:30–12:00, Mo, Di, Do 15:30–18:30
+16,28	Psychotherapie Marion Stelzle	Fürstenfelder Straße 16	Fürstenfeldbruck	1752	2555	08141 613938		Nach Vereinbarung 08141 613938
+8	Dr. Patricia Singer			1751	2555			Di 12:30–16:00; Do 12:30–18:30
+30	Privatpraxis Dussmann	Adolf-Kolping-Straße 12	Fürstenfeldbruck	1808	2555	08141 526890	www.praxis-dussmann.de/willkommen	nach Vereinbarung
+75	Ballettschule Götze	Hauptstraße 24	Fürstenfeldbruck	1790	2556	08141 43939	www.ballettschule-goetze.de
+23	Dr. med Philipp Freytag	Leonhardsplatz 4a	Fürstenfeldbruck	1761	2556	08141 44975	www.dr-freytag-ffb.de	Mo–Fr 8:00–12:00, Mo 12:00–15:00, Do 7:00–15:00
+1	Zahnarztpraxis Dr. Inge Stövesand	Leonhardsplatz 2	Fürstenfeldbruck	1765	2556	08141 517998	www.zahnaerztinnen-amper.de	nach Vereinbarung
+31	Kraftquelle	Fürstenfelder Straße 4	Fürstenfeldbruck	1759	2556	08105 7777205	www.ilkaweiss.de	Mo–Fr 9:00–20:00; Sa 10:00–18:00
+31	Baan Thai	Fürstenfelder Straße 6	Fürstenfeldbruck	1758	2556	08141 358 703	www.baan-thaimassage.de	Mo–Fr 9:00–20:00, Sa 9:00–18:00
+30	Naturheilpraxis	Adolf-Kolping-Straße 7	Fürstenfeldbruck	1811	2557	08141 5273454	naturheilpraxis-ffb.de
+16,28	Psychotherapie Dagmar Inka Schauz	Fürstenfelder Straße 9	Fürstenfeldbruck	1753	2559			Nach Vereinbarung 0170 236 7784
+28,16	Benjamin Rupnik	Fürstenfelder Straße 5	Fürstenfeldbruck	1757	2559	08141 6254067		Nach Vereinbarung 08141 625 4067
+23	Dr. med Andreas Kappelmeyer	Bahnhofstraße 1	Fürstenfeldbruck	1750	2560	08141 43611	http://www.hautarzt-ffb.de/	Mo–Do 9:00–11:30, 16:00–19:00, Di, Mi 15:00–18:00
+8	Dr. med Thorsten Kellermann	Dachauer Straße 8	Fürstenfeldbruck	1796	2561			Mo 8:00–12:00, 14:30–17:30; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00
+10,11		Adolf-Kolping-Straße 9	Fürstenfeldbruck	1811	2561	08141 5272241	www.herz-liche-medizin.de
+3	Dr. med. Peter Greve	Stadelbergerstraße 3	Fürstenfeldbruck	1821	2566
+17	Urologisches Zentrum Fürstenfeldbruck	Feuerhausstraße 11 A	Fürstenfeldbruck	1818	2567	08141 92888	www.team-urologie.de	Mo–Do 7:30–13:00, 14:00–18:00; Fr 7:30–15:00
+31	Siam Thai Massage by KS	Dachauer Straße 12	Fürstenfeldbruck	1798	2569	08141 5364111		Mo–Sa 10:00–20:00, So 11:00–18:00
+15	Karin Höpfner	Münchner Straße 2a	Fürstenfeldbruck	1760	2570	08141 92933		Mo, Fr 9:00–14:00; Di, Do 14:00–20:00
+0	Silz Siegfried	Münchner Straße 11	Fürstenfeldbruck	1763	2579	08141 40990	www.dr-silz.de
+28	Psychotherapie Bitter	Münchner Straße 12		1760	2585	01573 4603740	www.psychotherapie-bitter.de	Mo 15:00–19:00; Di–Mi 8:00–12:00; Do 10:00–12:00, 15:00–19:00; Fr 9:30–12:30, 13:00–16:00
+22	Klinikum Fürstenfeldbruck	Dachauer Straße 33	Fürstenfeldbruck	1809	2593	08141 99 0
+23	KVB-Bereitschaftspraxis Fürstenfeldbruck			1814	2595		www.kvb.de/patienten/aerztlicher-bereitschaftsdienst	Mo–Do 18:00–21:00; Mi, Fr 16:00–21:00; Feiertag, Sa, So 9:00–21:00
+23	Hämato-Onkologie	Adolf-Kolping-Straße 28	Fürstenfeldbruck	1816	2600			Mo–Do 9:00–12:00, 14:00–17:00
+23	Strahlentherapie	Adolf-Kolping-Straße 28	Fürstenfeldbruck	1816	2600
+22	Kbo Isar-Amper-Klinikum Fürstenfeldbruck für Psychiatrie und Psychotherapie	Stadelbergerstraße 16-22	Fürstenfeldbruck	1823	2614	08141 53470
+33,36				1794	2632
+24,25	therapie plus			1839	2738			Mo, Mi, Do 8:00–20:00, Di 8:00–19:00, Do 8:30–20:00, Fr 8:00–16:00; Sa, So, Feiertag zu
+30	Jens Pfeil Heilpraktiker			1841	2748	08141 1483767
+39	Amperhalle	Lauscherwörth 3	Emmering	1844	2793
+33,36				1790	3258
+1	Die Zahnärzte	Lochhauser Straße 47	Puchheim	1751	3597	089 45228370	www.diezahnaerzte.bayern
+1	Zahnarzt Dr. Thomas Gebala			1750	3606			Mo, Di 8:00–12:00, Mo, Mi 14:00–18:00, Di 14:00–19:00, Mi 7:30–12:00, Do 9:00–12:00, 15:00–20:00, Fr 8:00–17:00
+40	Hallenbad Puchheim			1784	3625
+31	Baan Thong Thai Massage			1758	3627
+3	Dr. Christian Höpfner			1768	3629
+29	Fußbar	Gröbenzeller Straße 7		1799	3705
+56	Reitschule Birkenhof	Lochhausener Straße 268	München	1807	3955	0172 666 35 00	www.birkenhofponys.de
+75	Ballettakademie			1770	4064		www.ballett-lochhausen.de
+1	Zahnarztpraxis Lochhausen	Ranertstraße 7	München	1783	4068		www.zahnarztpraxis-lochhausen.de
+1	Zahnarztpraxis Brigitte Hornberger	Eversbuschstraße 3	München	1772	4619	089 149 64 37	www.drbrigittehornberger.de
+31	Rahni Thai Massagen & Wellness	Eversbuschstraße 14	München	1784	4619		www.rahni-massagen.de
+40	Lernschwimmbad			1798	4620
+24	Krankengymnastik Praxis Dragisa Todorovic	Zwiedineckstraße 12	München	1786	4659
+33	Crossfit F2			1839	4674		www.crossfitf2.de
+0,14	Allgemeinmedizin Untermenzing	Angerlohstraße 1	München	1828	4721	089 812 8394	www.allgemeinmedizin-untermenzing.de	Mo–Di 8:00–12:00, 15:00–18:00, Mi 8:00–12:00, 14:00–17:00, Do 8:00–13:00, Fr 8:00–12:00, 14:00–16:00
+1	Zahnarztpraxis Dr. Senst / Dr. Zimmermann	Kunstmannstraße 20a		1753	4813	089 8114118	zahnarzt-untermenzing.com	Mo–Do 8:15–13:00, 14:30–18:30; Fr 8:15–13:00
+24	David Brauns - Physio Therapie Praxis			1752	4832			Nach Vereinbarung
+56	Reitanlage Adelshofen			1880	1165		www.adelshofener-reitanlage.de
+33	Clever fit			1868	2432		www.clever-fit.com/de/fitnessstudio/fuerstenfeldbruck/	Mo–Fr 6:00–23:00; Sa, So 8:00–21:00
+4	Dr. Hartmann, Kinderärztin	Fichtenstraße 27	Fürstenfeldbruck	1851	2535
+33	Happy fit vital			1927	2566		happyfitvital.de	Mo–Fr 9:00–22:00; Sa, So, Feiertag 10:00–16:00
+24	Wexelpunkt	Maisacher Straße 118		1927	2572	081413538433	wexel-punkt.de
+21	KfH Medizinisches Versorgungszentrum Emmering	Lindacher Weg 26	Emmering	1884	2715	08141 228410	www.kfh.de/mvz/emmering-dachau/startseite/
+56	Reitstall Göttler			1887	2884
+1	Dr. med. dent. Werner Zettl	Augsburger Straße 17	Gröbenzell	1933	3691			Sprechzeiten nach Vereinbarung
+1	Zahnärzte Hummel & Kollegen	Augsburger Straße 4	Gröbenzell	1928	3723	08142 9251	www.zahnaerztehummel.de	Mo 8:00–13:00, 14:00–18:00; Di 8:00–18:00; Mi 8:00–13:00, 14:00–18:00; Do 8:00–13:00, 14:00–16:00; Fr 8:00–13:00
+7	HNO-Praxis David Eberle			1932	3723	08142 52088	hno-groebenzell.de	Mo 8:00–12:00, 15:00–18:00; Di 15:00–19:00; Mi 8:00–14:00; Do 8:00–12:00, 15:00–18:00; Fr 7:00–12:00
+5	Hautarztpraxis Dr. von Krosigk			1932	3725	08142 60031	www.hautarzt-groebenzell.de	Mo–Fr 8:15–12:00, Mo, Do 14:15–18:00
+3	Dr. Michael Merkle			1947	3730	081428088	http://www.dr-merkle-gym.de	Mo, Di, Do 9:00–12:00, Mi, Fr 8:00–11:00, Mo 16:00–19:00, Mi, Do 14:00–17:00
+0				1942	3730
+1				1941	3731
+33,36				1931	3805
+33,36				1914	3814
+39	Wildmooshalle 2			1915	3823
+36				1939	3823
+39	Paul-Barth-Halle	Wildmoosstraße 36	Gröbenzell	1919	3827
+33	fitness zone Gröbenzell			1870	3827		www.fitnesszone-gz.de	Mo–Fr 6:00–23:00; Sa, So, Feiertag 9:00–21:00
+54	Neongolf Gröbenzell	Olchinger Straße 84	Gröbenzell	1870	3830	08142 5015541	www.exus.de/sporterlebnis/3d-neongolf-groebenzell/	Mi–Do 16:00–21:00; Fr 16:00–22:00; Sa–So 12:00–21:00
+39	Wildmooshalle			1915	3831
+33,36				1932	3841
+49,69	Maxx Arena	Industriestraße 28	Gröbenzell	1877	3847		www.maxxarena.com/groebenzell	Di–Do 15:00–20:00; Fr 14:00–20:00; Sa, So 9:00–20:00
+33,36				1913	3861
+33,36				1910	3873
+33,36				1919	3884
+1	Dr Stephanie Flaig			1920	4595
+0	Praxis an der Würm	Eversbuschstraße 111		1910	4596	089 8121241	www.praxis-allach.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+23	Gemeinschaftspraxis Dr. Schmidt & Klaus Quiteck"			1887	4614
+33,36	CrossFit MUC			1949	4638
+0	Praxis für Allgemeinmedizin Dr. Catherine Engelhardt	Vesaliusstraße 14	München	1897	4643	089 812 53 53	www.praxisdrengelhardt.de	Mo–Fr 7:45–12:00; Mo 14:00–16:00; Do 15:00–17:00
+24				1897	4655
+1	Zahnarztpraxis Dr. Susanne Lauger	Oertelplatz 3	München	1904	4671	089 8121999	www.zahnaerztin-lauger.de
+40	Freizeitpark Mammendorf	Zum Freibad 3	Mammendorf	2012	1708		www.fzp-mammendorf.de
+39	alte Sporthalle			1984	2667
+33	CrossFit FFB	Schloßstraße 160	Olching	1989	3010	0152 044 92453	http://www.crossfit-ffb.de/
+36	Klimmzüge			2030	3145
+33,36	Rumpfkreisen			2041	3150
+36	Ansteigender Flankensprung			2037	3152
+33,36	Sit-Ups			2048	3160
+33,36	Barren			2047	3175
+53	5005 Bowling	Werner-von-Siemens-Straße 23	Olching	1960	3266		http://www.5005-bowling.de/	Mo–Fr 12:00–24:00, Sa 10:00–2:00, So 10:00–0:00
+56	Reit & Trainingsstall Niedermayr			1950	3471		www.reitundtrainingsstall-niedermayr.de
+4	Dr. Christian Habelt	Kirchenstraße 4	Gröbenzell	1952	3726	081429849		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+0	Hausarztpraxis Dr. med. N. Asefi	Bahnhofstraße 15		1974	3730	08142 5801703	allgemeinarzt-groebenzell.de
+33	Bodyvital			1968	3735
+29	Podologie	Bahnhofstraße 14	Gröbenzell	1975	3735	081426553916		Mo, Do 7:00–16:00; Di 9:00–19:00; Mi 8:00–17:00; Fr–So zu
+8	OrthopädieZentrum	Bahnhofstraße 12	Gröbenzell	1972	3736	08142 88 22	www.orthodoctor.de	Mo–Fr 7:30–12:00, Mo–Do 14:00–18:00, Fr 14:00–16:00
+3	Dr. Birgit Pröhl-Steimer	Bahnhofstraße 12	Gröbenzell	1973	3736
+31	Bai Poo	Beethovenstraße 2	Gröbenzell	1982	3736	081424645079	thaimassage-groebenzell.de	Mo–Fr 9:00–20:00; Sa 9:00–17:00
+0	Hausarztpraxis Nies	Bahnhofstraße 18	Gröbenzell	1980	3736		hausarztpraxis-nies.de	Mo 8:30–12:00, 15:30–18:00; Di 8:30–12:00, 15:30–19:00; Mi 8:30–12:00; Do 7:30–12:00, 15:30–18:00; Fr 8:30–12:00
+54	Minigolf München-West			1994	4117	089 8644158	www.minigolf-muenchen-west.de	Mo–Sa 13:30–20:00; So 10:00–20:00
+68	FKK			2036	4150
+28	KiJuPsy	Augsburger Straße 19		2070	1605
+0,10	Dr. med Emanuel Nies, Dr. med Jakob Nies	Augsburger Straße 7	Mammendorf	2076	1620		praxis-drnies.de
+1	Dr. Pinder	Daimlerstraße 3	Mammendorf	2140	1801	08145 1011		Mo–Fr 8:30–12:00, 14:00–17:00
+56	Islandpferdehof Walleshauser	Pfarrer-Dippel-Straße 1	Maisach	2103	2237	08141 95986	www.walleshauser.com
+33	EasyFitness	Bahnhofstraße 23	Maisach	2145	2581		easyfitness.club/studio/easyfitness-maisach/
+0	Hausärzte Amperland Praxis Maisach	Bahnhofstraße 23	Maisach	2148	2584	08141 22 56 30	www.hausarzt.org	Mo–Do 8:00–18:00; Fr 8:00–13:00
+33,36				2103	2839
+1	Zahnarzt Dr. Stephan Ring			2112	2960	08142 12599
+27	Logopädie Neulinger			2123	2960	08142 6555347	www.logo-gernlinden.de
+1	Zahnarztpraxis Dr. Toker			2123	2971	08142 12561	http://www.drtoker.de/	Mo, Di, Do 8:00–17:00; Mi 8:00–14:00; Fr 8:00–14:00
+0,10	Arztpraxis Gernlinden	Heinestraße 7	Maisach	2126	2977	08142 488094	arzt-gernlinden.de	Mo 8:00–11:00, 15:30–18:00; Di 8:00–11:00, 15:30–19:00; Mi 8:00–11:00; Do 8:00–11:00, 15:30–18:00; Fr 8:00–13:00
+36,33	Hüpfen über Baumstamm			2051	3177
+33,36	Hangeln			2064	3182
+0,10	Hausärzte Amperland Praxis Esting	Senserstraße 8	Olching	2150	3184	08142 6 520 520	www.hausarzt.org	Mo–Di, Do 7:30–19:30; Mi 7:30–18:00; Fr 7:30–12:00, 15:00–18:00
+33,36	Liegestütze			2086	3188
+0	Dr. Winkler - Herr Ganev	Dachauer Straße 12	Olching	2135	3204	08142 3001 1	www.praxis-winkler-ganev.de	Mo–Di, Do 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Fr 8:00–12:00, 16:00–18:00
+36	Wackelbalancieren			2102	3232
+36	Treppe			2095	3233
+1	Florian Makesch	Hauptstraße 39	Olching	2076	3283	08142 6697790	http://www.zahnarzt-makesch.de	Mo–Fr 10:30–12:30, Mo 16:00–19:00, Di, Do 16:00–18:00
+23	Dr. Med. Kreie	Hauptstraße 28	Olching	2082	3289	08142 12920	praxis-dr-kreie.de	Mo–Fr 8:00–12:30, Mi 14:00–17:00, Mo, Do 15:00–18:00
+31	Ton Pai	Hauptstraße 22	Olching	2086	3299		massage-tonpai.de
+7	HNO-Praxis Dr. Martin			2096	3310	08142 40369	www.hno-olching.de
+8	OrthopädieZentrum			2090	3314	08142 88 22	www.orthodoctor.de
+3	Dr. Sandra Baumüller			2098	3317			Mo 9:00–15:00, Di–Fr 9:00–13:00, Di, Do 15:00–19:00
+1	Dr. Monika Kidess			2091	3318
+11	Kardiologie Olching	Hauptstraße 9b	Olching	2095	3322			Mo, Di, Do 8:00–18:00; Mo, Di, Do 12:00–14:00 zu; Mi, Fr 8:00–14:00; Feiertag zu
+0	Hausarztpraxis Olching			2094	3323
+2	Dr. Scheunchen			2094	3324		www.zahnspange-olching.de	Mo–Do 8:30–12:00, 13:00–18:00
+75	Tanzschule Trautz	Ilzweg 5	Olching	2109	3330		www.tanzschule-trautz.de
+3	Dr. Michaela Reinhardt			2111	3338
+0	Hausärzte Amperland - Praxis Olching	Feursstraße 13	Olching	2114	3344	08142 6 520 520	www.hausarzt.org	Mo–Fr 8:00–12:00; Mo–Do 14:00–18:00
+31	Thai Chiewa Massage	Feursstraße 13d	Olching	2113	3344		http://www.thai-chiewa-massage.de/
+39	Turnhalle Gymnasium			2146	3451
+39	Mehrzweckhalle Amperschule			2134	3457
+33,36				2141	3482
+30,25	Praxis für Osteopathie	Mathias-Duschl-Straße 15c	Olching	2127	3521	08142 488863
+54	Minigolf Olching			2098	3536
+56	Eulenhof	Seestraße 129	Olching	2087	3939		www.stiftung-tr.de/index.php?page=eulenhof
+56	Schwankhof	Seestraße 135	Olching	2077	3947		http://www.schwankhof.de/
+56	Reitanlage Fenzl			2133	4326
+31	Tassanee Thaimassage	Mannertstraße 22	München	2110	4619	089 638 899 10	www.tassanee-thaimassage.de
+30,25	Praxis für Osteopathische Therapie			2189	15	0171 2352201	www.i-tuepferl.de/praxis/#gesundheitsangebote
+23	Gesundhaus i-Tüpferl	Schulstraße 18	Steindorf	2189	16		www.i-tuepferl.de
+56	Pensionsstall & Kinder-Reitschule Nannhofen	Dorfstraße 9	Mammendorf	2182	1715		http://www.xn--gestt-nannhofen-2vb.de/
+24	SOMATHERA Physiotherapie, Yoga & Pilates			2157	2576
+1	Zahngesundheitszentrum Maisach Fachzentrum für Implantologie	Schulstraße 3		2176	2577	08141 31585 0	www.implantologie-hieninger.de	Mo–Do 7:30–20:00; Fr 7:30–18:00; Sa, So zu
+33,36				2218	2587
+16,28	Praxis für Kinder- und Jugendlichenpsychotherapie	Hauptstraße 5	Maisach	2174	2598			Termine nach Vereinbarung
+0	Dr. Birgit Bartel			2174	2599	08141 90500
+40	Freibad Maisach			2226	2600		www.maisach.de/leben-in-maisach/kultur-freizeit/freibad
+0	Dr. Susanne Völkel			2171	2609			Sprechzeiten nach Vereinbarung
+24	Physiotherapie Maisach Ralf Kiebele	Hauptstraße 16a	Maisach	2169	2614		www.physiotherapie-maisach.de	Behandlungszeiten nach Vereinbarung
+1	Zahnärzte Körber Davidson	Hauptstraße 20	Maisach	2170	2622		www.zahnaerzte-maisach.de	Mo–Do 8:00–20:00; Fr 8:00–19:00; So zu
+33,36				2157	3382
+55	Golfclub Olching e.V.			2190	3465		www.golfclubolching.de/home.html
+33	Clever fit			2160	3473
+1	Dr. Runge	Feursstraße 56	Olching	2162	3474	08142 4412011	www.zahnarztpraxis-olching.de
+54	Minigolf Olching	Feursstraße 91	Olching	2203	3515	08142 445980	www.minigolf-olching.de
+39	Turnhalle Grundschule Graßlfing	Schulstraße 8a		2242	3524
+55	Münchner Golfplatz Eschenried	Am Kurfürstenweg 10	Bergkirchen	2175	4138	08131 56740	www.muenchner-golf-eschenried.de
+56	Offenstall Moosbauer			2204	4223
+56	Freizeitstall Spiegl-Ranch	Hadinger Weg 10	Karlsfeld	2216	4360	0173 3914291	http://www.reitstall-spieglranch.de
+1	Zahnarztpraxis Spiel Schubert	Allacher Straße 12	Karlsfeld	2224	4689		zahnarztpraxis-spiel-schubert.de
+23	Gesundheitsdienst			2168	4695			Mo–Do 8:00–12:00, 13:00 -15:45; Fr 8:00–12:00, 13:00–15:45
+23	GZK - Gesundheitszentrum Karlsfeld	Münchner Straße 187	Karlsfeld	2238	4711		www.gesundheitszentrum-karlsfeld.de	diverse
+0	Dr. Krämer	Münchner Straße 12	Althegnenberg	2333	642
+56	Reitanlage Waldschwaige			2314	4431		www.reitanlage-waldschwaige.de
+53	Zadar	Gartenstraße 1	Karlsfeld	2263	4670	08131 908117	restaurant-zadar.de	Mo zu; Di–So 11:00–14:30, 17:00–22:00; Sa 11:00–22:00; So 11:00–21:00
+4	Kinder- und Jugendarztpraxis Dr. Nestler	Münchner Straße 159		2260	4675		www.kinderarztpraxis-karlsfeld.de
+39	Turnhalle Grundschule			2254	4775
+1	Zahnarzt Weiss	Oberdorfer Straße 18	Althegnenberg	2359	665
+36				2383	4341
+36				2370	4342
+36				2396	4366
+59	Kunsteisbahn			2449	4366		www.dachau.de/kunsteisbahn/
+33,36	Treppensteigen			2373	4368
+36				2408	4373
+0	Hausärztliche Gemeinschaftspraxis			2411	4414			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+75	meet & DANCE ADTV Tanzschule	Münchner Straße 87 b	Dachau	2442	4478	08131 31 71 51	dachau.meet-and-dance.de	Mo–Fr 10:00–19:00; Sa 12:00–24:00; Feiertag zu
+33	Clever fit	Wettersteinring 12	Dachau	2416	4494	08131 9081031	www.clever-fit.com/de/fitnessstudio/dachau/	Mo–Fr 6:00–22:00; Sa, So, Feiertag 8:00–21:00
+33	anima FINEST SPORTS & SPA	Wettersteinring 16		2429	4504	08131 3133555	www.anima-dachau.de	Mo–Fr 7:30–22:30; Sa–So 8:30–20:30; Feiertag 8:30–20:30
+1	Zahnarztpraxis Dres. Johanning			2448	4505	08131 996689 0	zahnarztpraxis-johanning.de	Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+56	Tashina Haila			2543	1330		tashinahaila.de
+56	Pferdesport Waltershofen	Waltershofen 4	Egenhofen	2531	1972		pferdesportwaltershofen.de
+56	Pferdepension Franz Groß		Egenhofen	2450	1996		www.pferdepension-franz-gross.de
+55	Golfanlage Rottbach		Maisach	2492	2609	08135 93290	golfanlage-rottbach.de
+33,36				2518	3651
+36				2541	3935
+34,33	Yogaraum Dachau	Wilhelm-Maigatter-Weg 1	Dachau	2469	4240	0151 1520 7283	yogaraum-dachau.de
+39	Georg-Scherer-Halle			2456	4362
+5	Dermazentrum München	Gröbenrieder Straße 6a	Dachau	2541	4382			Mo 8:00–13:45; Di, Mi, Fr 8:00–13:00; Do 8:00–12:00, 13:30–18:00
+23	Praxis Becher	Münchner Straße 42	Dachau	2540	4399	08131 79864	www.praxis-becher-dachau.de	Mo–Fr 8:00–12:30, 15:00–18:00
+2	proBite | Praxis für Kieferorthopädie	Münchner Straße 42a	Dachau	2538	4402		www.probite-kfo.de	Mo–Fr 9:00–18:00
+1	Dr.Käufl	Gröbmühlstraße 36	Dachau	2540	4413	08131 73 59 61	www.dr-kaeufl.de
+20	Gemeinschaftspraxis für Radiologie und Nuklearmedizin	Frühlingstraße 33		2547	4426	08131 56870	www.radiologie-dachau.de	Mo–Fr 8:00–18:00
+23	MVZ Dachau	Münchner Straße 64	Dachau	2504	4435	08131 61190	www.dachau-med.de	Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa zu nur telefonische Notfallsprechstunde 9:00–12:00
+1	Dr. med. dent. Christopher Höglmüller			2500	4437	08131 55252	www.drhoeglmueller.de	Mo–Mi 8:00–12:30, 14:30–18:00; Do 8:00–12:30, 14:30–19:30
+15,17	Neurologische Praxis Dres. Kozma und Tiszolci	Münchner Straße 66a	Dachau	2499	4438	08131 55226	www.neurologie-dachau.de	Mo–Di 8:00–14:00; Mi 8:00–13:00, 14:00–17:00; Do 8:00–17:30; Fr–So zu
+23	Sicher&Gesund GbR			2499	4438	08131 6119 0	www.dachau-med.de	Mo–Fr 8:00–18:00
+1	Dr. med. Ursula Eder - Praxis für Funktionelle Medizin			2498	4438	08131 614377	www.dreder.de	Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 14:00–17:00; Mi 9:00–12:00; Do 15:00–18:00
+29	Astrid Barth	Münchner Straße 88		2461	4483	08131 318210
+24	Praxis für Physiotherapie am Sonnenwinkel			2455	4495	08131 667312		Mo–Do 8:30–13:00, 15:00–19:00; Fr 8:30–15:00
+39	Jahnhalle	Jahnstraße 25	Dachau	2537	4499
+39	Turnhalle Mittelstetten			2568	993
+0	Medizinisches Versorgungszentrum Dachau	Bruckbergstraße 1b		2575	3661			Mo–Di, Do 8:00–13:00, 16:00–18:00; Mi, Fr 8:00–15:00
+48,33	Mein Sport	Ludwig-Dill-Straße 69	Dachau	2579	4218	08131 2771798	dachau.mein-sport.fit
+1	Zahnmedizin Wackerl	Brucker Straße 50a	Dachau	2585	4228		www.zahnarzt-dachau.de
+40	Familienbad Dachau (Freibad)	Ludwig-Dill-Straße 58	Dachau	2551	4250	08131 350824	www.stadtwerke-dachau.de/tarife-angebote/baeder/freibad-familienbad
+0	Johann Schuff	Burgfriedenstraße 13	Dachau	2596	4299		http://www.johann-schuff.de/
+24	Elithera			2617	4311
+14	Diabetologische Gemeinschaftspraxis Dachau	Mittermayerstraße 13	Dachau	2631	4333	08131 616380	diabdachau.de	Mo–Fr 8:00–13:00; Mo 15:00–18:00; Di, Do 16:00–19:00
+1	Dr. C. Hesse	Augsburger Straße 4a		2598	4333	08131 668076	www.oralchirurgie-dachau.de
+33	CrossFit			2568	4336
+24,31	Yilli Massage Praxis	Mittermayerstraße 34	Dachau	2635	4351
+32	Hebammenpraxis Dachau	Wieningerstraße 14	Dachau	2607	4356		hebammenpraxis-dachau.de
+0	Norman Laube (Hausarzt)	Am Oberanger 14		2550	4366	08131 71529
+1	Zahnarztpraxis Dres. Cipa			2611	4367	08131 71311	www.dr-cipa.de
+34,33	Studio Ananda	Mittermayerstraße 48	Dachau	2644	4371		www.studio-ananda.de
+3	Dr. med. Edeltraud Kölbl			2558	4381		www.dr-koelbl.de/flycms/Wir+ueber+uns/1518192244.html
+24	Iordanis Michaelidis	Sparkassenplatz 10		2558	4391
+23	Therapiezentrum Walter	Zur Scheierlmühle 7		2571	4402	08131 85252	www.therapiezentrum-walter.de	Mo–Do 8:00–20:00; Fr 8:00–17:00
+1	Dr. Franz Bader, ZÄ Karin Bader	Schleißheimer Straße 12	Dachau	2577	4404
+33	Bodystreet	Grubenstraße 2	Dachau	2582	4416	08131 2784477	www.bodystreet.de/studio/bodystreet-dachau-zentrum	8:00–22:00
+6	Dr. Neuhann			2580	4425		augenarztdachau.de
+1	Zahnarztpraxis Pia Frommknecht	Frühlingstraße 16	Dachau	2563	4425	08131 275715	www.zahnarztpraxis-info.de
+31	Srithong Thai Massage		Dachau	2641	4585	08131 3309355	http://thaimassage-dachau.stephanheidenreich.eu/	Mo–Fr 10:00–19:00; Sa 10:00–18:00; So zu
+33	GYM 26	Newtonstraße 3	Dachau	2616	4714		http://www.gym26.com/	Immer offen
+33	Infit Dachau	Fraunhoferstraße 7		2627	4744		www.infit-fitness.de	Mo–Fr 6:00–23:00; Sa–So 9:00–22:00
+24	Physio Aktiv			2560	4749		www.physio-aktiv-dachau.de
+55	Golfanlage Tegernbach	Kapellenweg 1	Mittelstetten	2686	833	08202 90 57 00	www.gc-tegernbach.de
+0	Gemeinschaftspraxis Dr. Guha	Glonstraße 28a	Ried	2740	951	08202 8262	praxisguha.docsite.de	Mo–Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+21	KfH-Nierenzentrum Dachau	Doktor-Hiller-Straße 33	Dachau	2664	4277	08131 99782 0	www.kfh.de/mvz/dachau/
+23	KVB Bereitschaftspraxis Dachau			2656	4277		www.kvb.de/patienten/aerztlicher-bereitschaftsdienst	Mo, Di, Do 18:00–21:00; Mi, Fr 16:00–21:00; Sa, So, Feiertag 9:00–21:00
+20	Strahlentherapie Dachau	Doktor-Hiller-Straße 35	Dachau	2666	4278	08131 33770 0	www.strahlentherapiefreising.de	Mo–Do 8:00–16:30; Fr 8:00–15:30; Sa, So, Feiertag zu
+22	Helios Amper-Klinikum Dachau	Krankenhausstraße 15	Dachau	2654	4284	08131 76 0	www.helios-gesundheit.de/standorte-angebote/kliniken/dachau/
+19	Amper-MVZ	Hochstraße 27	Dachau	2660	4290	08131 3185540	www.helios-gesundheit.de/standorte-angebote/ambulant/amper-mvz-dachau/
+16,28	kbo-Tagesklinik und Institutsambulanz für Psychiatrie und Psychotherapie Dachau			2661	4292		kbo-iak.de/standorte/kbo-tagesklinik-und-institutsambulanz-fuer-psychiatrie-und-psychotherapie-dachau
+23	Onkologisches Zentrum Dachau	Hochstraße 27	Dachau	2659	4292	08131 188 280	www.onko-medeor-dachau.de	Mo, Di, Do 8:00–17:00; Mi 8:00–15:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+7	Abteilung für HNO Heilkunde	Hochstraße 27	Dachau	2660	4293	08131 76 4900	www.helios-gesundheit.de/standorte-angebote/kliniken/dachau/leistungen/fachbereiche/hno/
+33,36				2668	4486
+34,33	Moving Moments	Heisenbergstraße 2a	Dachau	2674	4761
+56	Magdalenenhof Faber	Am Hörhammermoos 68	Dachau	2668	4847		www.magdalenenhof-faber.de
+40	Badeverein Egenhofen e.V.			2808	1663		www.badeverein-egenhofen.de
+56	Lindenhof		Bergkirchen	2753	2855
+55	Golfclub Dachau e.V.	An der Floßlände 3	Dachau	2761	4578	08131 10879	www.gcdachau.de
+0,10	Hausarztpraxis Ried	Sirchenrieder Straße 2	Ried	2896	434		hausarztpraxis-ried.de
+0,10	Hausarztpraxis Ried	Hauptstraße 3	Ried	2915	444	08233 8489330	hausarztpraxis-ried.de	Mo, Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00; Feiertag zu
+28	Herznatur			2915	445	08233 739347	herz-natur.de
+24	Labusch	Hauptstraße 14	Ried	2911	463		physiotherapie-labusch.de
+55	Golfclub München-West Odelzhausen		Odelzhausen	2929	2020		www.gcmw.de	Mo–So 9:00–18:00
+30	RuheRaum Dachau	Am Längenmoosgraben 2a	Pullhausen	2857	4035	08131 2921612	www.ruheraum-dachau.de
+23	Dr. med. Markus Elsenberger	Münchner Straße 3	Hebertshausen	2891	4708
+1	Dr. Viktoria Rupprecht	Münchner Straße 3	Hebertshausen	2891	4709
+56	Waldfrieden			2929	4834
+1	Zahnzentrum im Glonntal	Gerda-Hasselfeldt-Ring 8	Pfaffenhofen an der Glonn	3029	1773		zahnzentrum-im-glonntal.de	Mo, Do 8:30–12:00, 14:00–20:00; Di, Mi 7:00–12:00, 13:30–18:00; Fr 7:00–12:00, 13:30–17:00
+55	5-Loch Akademieplatz Golf			2962	2086		www.gcmw.de/platz/uebungsanlagen/
+39	Stockschützenhalle TSV Schwabhausen	Jahnstraße 5	Schwabhausen	3050	3486
+1	Dr. Scheunemann & Kollegen	Münchener Straße 8	Schwabhausen	3027	3574		www.entspannte-zahnheilkunde.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+56	Gerblhof			2979	4106		www.gerblhof.de
+56	Reitanlage Holzburg			3075	860
+23	Ärztehaus	Marktstraße 9	Odelzhausen	3108	1951
+33	Le Studio Odelzhausen	Hauptstraße 17	Odelzhausen	3091	1992		lestudio.de
+56	Reitanlage Unterhandenzhofen			3134	3919
+33,36	Knie durchstrecken			3178	249
+33,36	Sitzen auf dem Baumstamm			3190	252
+33,36	Balken			3180	258
+33,36	Treppe			3179	265
+33,36	Rumpfkreisen an den Ringen			3190	267
+33,36	Bockspringen			3162	276
+33,36	Vorwärts überden Stamm			3167	276
+33,36	Flanken			3192	283
+33,36	Klimmzüge			3191	292
+33,36	Beinspreizen, Armschwingen			3162	295
+33,36	Balancieren			3192	298
+33,36	Armkreisen			3194	305
+33,36	Armzug Liegestützen			3164	305
+33,36	Froschhüpfen			3193	317
+33,36	Hürdenlauf			3167	323
+33,36	Knie zum Ellenbogengelenk			3192	327
+33,36	Kniewippen			3189	333
+33,36	Hüftkreisen			3185	337
+33,36	Kniebeugen			3183	339
+33,36	Vorwärts hangeln			3170	340
+33,36	Armkreisen			3181	341
+33,36	Dehnen			3177	344
+33,36	Barren			3175	346
+0				3316	3011
+0	Hausärzte Am Erdweg			3334	3031			Mo, Do 8:00–17:30, Di 8:00–15:00, Mi, Fr 8:00–13:00, Mi 19:30–21:00
+33	Fit & Aktiv - Fitnesscenter Erdweg	Südenstraße 5	Erdweg	3310	3081		www.fitundaktiv.de	Mo–So 6:00–23:00
+56	Reitstall Lindermayr	Paarweg 1	Friedberg	3391	57
+56	Pensions- & Ausbildungsstall Fend-Ottmann	Friedberger Straße 24	Eurasburg	3384	741
+0,10,25	Praxis Dr. med. Jürgen Dreher			3365	796	08208 959900	praxis-dreher.de	Mo, Di 7:30–12:00, 14:00–18:00; Mi 7:30–16:30; Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+11	Kardiologie Friedberg	Thomas-Dölle-Straße 20	Friedberg	3488	8	0821 5895626	kardiologie-friedberg.de	Mo–Do 8:00–12:00, 13:30–18:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+23	TTZ	Thomas-Dölle-Straße 20	Friedberg	3489	10
+23	Therapie- & Trainingszentrum Friedberg	Thomas-Dölle-Straße 20	Friedberg	3490	10	0821 608912 0	therapiezentrum-friedberg.de	Mo–Do 7:30–21:00; Fr 7:30–19:00; Sa 9:00–13:00
+15	Neurozentrum Friedberg	Thomas-Dölle-Straße 20	Friedberg	3488	10	0821 269960
+19	Chirurgie Friedberg	Thomas-Dölle-Straße 20	Friedberg	3489	10	0821 5895626
+1	Sylvia Ciotti	Hauptstraße 19	Adelzhausen	3544	1373
+2	Kieferorthopädie Dr. Marion Teichmann	Gewerbestraße 28	Markt Indersdorf	3480	3789		www.kieferorthopaedie-markt-indersdorf.de
+33	Sana-Gym	Gewerbestraße 11	Markt Indersdorf	3459	3807		sanagym.de
+55	Golfpark Gut Häusern			3478	4187
+55	Gut Häusern			3490	4220	08139 9328	www.muenchner-golf-eschenried.de
+33	Fit Forever Fitness			3633	3764		fitforeverfitness.de/marktindersdorf/	6:00–22:00
+1	Praxis für Zahnheilkunde Dr. Susanne Lenhard & Dr. Andreas Liebau	Dachauer Straße 17	Markt Indersdorf	3606	3786		www.zahnaerzte-indersdorf.de	Mo–Do 8:00–12:00, 13:30–18:00; Fr 8:00–12:00
+22	Klinik Indersdorf			3556	3899	08136 939 0	http://www.unifrauenklinik-kiel.de/Frauen-Kinderklinik-Dachau.html
+39	Vereinsheim Stockschützen	Am Krautgarten 2		3600	4337
+56	Pferdehof Königsdorfer	Vorderheimat 12	Dasing	3685	608		pferdehof-koenigsdorfer.de
+56	Pferdehof Jung			3729	623
+56	Pferdehof Hartl	Sankt-Nikolaus-Straße 16	Altomünster	3711	1926	08254 628	pferdehof-hartl.de
+56	Reitanlage Glonntalhof	Jedenhofener Straße 3		3717	4425	0173 8574312	www.glonntalhof.com
+40,44,41,45,82,46	Naturbad Vierkirchen	Am Bauhof 2	Vierkirchen	3681	4510	08139 935520	www.vierkirchen.de	Mo–Fr 10:00–19:00, Sa–So 9:00–19:00
+56	Reitanlage Sigl	Asbacher Straße 22	Vierkirchen	3706	4605		http://reitstall-kloesterlmoos.de/i
+31	Massagepraxis Kunzmann			3826	457
+24	Vitalis			3831	457	08205 969 10 88
+33	Vitalis Trainingszentrum			3832	458	08205 969 10 88	www.aktivio.de/trainingszentrum/	Mo–Do 8:00–20:00; Fr 8:00–19:00; Sa 9:00–12:00; So, Feiertag zu
+0	Hausärztliche Gemeinschaftspraxis Friedberg	Friedberger Straße 2	Dasing	3836	485	08205 6405	hgp-fdb.de	Mo 8:00–12:00; Di, Do 8:00–12:00, 14:00–17:30; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+56	Gestüt Gut Brunnenmühle	Brunnenmühle 4	Dasing	3751	511		www.brunnenmuehle.com
+29	Fußpflege Sedlmayr			3774	663		http://www.fusspflege-sedlmayr.de
+0	Ortwin Gut			3862	426
+1	Zahnärzte Dres. Holland	Alpenstraße 27	Dasing	3884	450	08205 1418	www.zahnarzt-dasing.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–20:00; Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 14:00–20:00; Fr 8:00–12:00
+30,25	Naturheilpraxis Schneckenaichner			3894	485		www.schneckenaichner.com
+1	Dr. med. dent Albert Fischer	Taitinger Straße 14	Dasing	3854	492	08205 6414
+24	Physiotherapie Dasing	Bahnhofstraße 17	Dasing	3855	505		http://www.physiotherapie-dasing.de/
+27	Logopädie Sprechfreude			3928	538	08205 9629696	www.sprechfreude-dasing.de	Mo–Do 7:30–17:00; Fr 7:30–14:00
+69	Jimmy's Fun Park	Laimeringer Straße 1	Dasing	3908	652	08205 969492	www.jimmys-funpark.de	Mo, Mi, Do, Fr 14:30–19:00; Di zu Ruhetag nur Schultage; Sa, So, Feiertag, Schulferien 10:00–19:00; Jan 01, Dez 23–Dez 26, Dez 31 zu
+40	Freibad Dasing			3927	733	08205 1408
+1	Zahnarztpraxis Alte Molkerei			3869	2530	082548615	www.zahnärzte-in-der-alten-molkerei.de	Mo, Di, Do 8:30–12:00, 14:30–18:00; Mi, Fr 8:30–12:00; Feiertag zu
+1	Dr. Traxl	Bahnhofstraße 10	Altomünster	3870	2549		http://www.zahnarztpraxis-traxl.de/	Mo–Do 8:00–12:30, 15:00–18:00; Fr 8:00–12:30
+24	Physiotherapie Hamann			3871	2550
+0	Dr. Myslik			3871	2550	08254 1211	www.dr-myslik.de	Mo 7:30–12:00, 17:00–19:00; Di 7:30–12:00; Mi 7:30–11:00; Do 7:30–12:00, 16:00–18:00; Fr 7:30–12:00; Feiertag zu
+29	Praxis für Fußpflege Juliane Mühl			3879	2562
+0	Dr. Auer	Herzog-Georg-Straße 4	Altomünster	3881	2562	08254 8484		Mo 8:00–12:00, 16:30–17:00; Di–Fr 8:00–9:30; Mi 16:00–16:30; Feiertag zu
+24	Physiotherapie Altomünster	Marktplatz 4	Altomünster	3874	2563	08254 6409988		Mo–Do 8:00–20:00; Fr 8:00–18:00
+0	Dr. Kudorfer	Marktplatz 8	Altomünster	3874	2566		http://www.dr-kudorfer.de/	Mo–Fr 7:30–12:00, Mo, Di, Do 16:00–19:00, Fr 15:00–17:00
+56	Reitanlage Metzker			4049	521	0172 1474749	www.reitanlage-metzker.de
+56	Bundesausbildungszentrum für Rai-Reiten			4000	734	08205 225	www.rai-reiten-dasing.de
+30	Naturheilpraxis Andrea Göbel			4001	1455
+0	Dr. Andrea Kern			4011	1644	08258 7444790
+40	Freibad Ainhofen			4044	3792
+22	Danuvius Klinik			4036	4756
+56	Reitanlage Metzker			4069	524
+56	Stall Starlight			4080	856		www.stall-starlight.de
+32				4093	4679
+0	Dr. Peter Stein	Bahnhofstraße 5	Petershausen	4097	4695	08137 5011	www.praxis-dr-stein.de
+24	Kattner Physiotherapie	Bahnhofstraße 2	Petershausen	4095	4697	08137 3040804	physio-kattner.de
+23	MUNICH EYE			4090	4700		www.municheye-dachau.de
+32	RUNDUM e.V.	Kirchstraße 7	Petershausen	4083	4701	08137 809484	www.rundum-verein.de
+1	Nelson Cartagena			4097	4701
+24	Physiotherapie Zirnwald	Bahnhofstraße 13b	Petershausen	4104	4704	08137 9958155	physiotherapie-zirnwald.de
+1	Dr. Mona Fischer	Rosenstraße 2	Petershausen	4122	4708	08137 5044	www.zahnarzt-in-petershausen.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi–Do 7:30–13:00, 14:00–16:30; Fr 7:30–12:30
+33	Fit forever Fitness			4115	4710		fitforeverfitness.de
+27	Juliane Hamels			4109	4715	08137 6292020	www.sprachtherapie-petershausen.de
+33	EGYM			4116	4719		fitforeverfitness.de
+0	Dr. med. Sabine Bertram-Roepling	Gartenstraße 53	Petershausen	4144	4768	08137 99318	www.arztpraxis-roepling.de	nach Vereinbarung
+1	Svetllana Zaglauer	Gewerbering 2	Petershausen	4148	4771
+56	Reitanlage Gebhard			4091	4931		www.reitanlage-gebhard.de
+35	Twin Taekwondo			4211	719		www.twintaekwondo.de/obergriesbach/
+1	Dr. Rittler			4212	719	08251 2060	www.zahnarzt-obergriesbach.de	Mo, Do 8:00–12:30, 14:00–18:00; Di 10:00–14:30, 16:00–20:00; Mi 14:00–19:00; Fr 8:00–13:00; Feiertag zu
+0	Marion Böhlen	Industriering 4a	Petershausen	4163	4763	08137 92910	www.praxis-boehlen.de	Mo–Do 8:00–12:00, Mo, Mi, Do 15:00–17:00, Di 16:00–19:00, Fr 7:00–12:00
+30	Praxis	Industriering 8	Petershausen	4171	4769	0152 29 27 15 75	http://hp-goetzelmann.de/
+33	X-Pack Fitness			4167	4774		xpack-fitness.de/petershausen/	Immer offen
+31	Raum für Massage			4330	1005		massage-aichach.de
+30,25	Naturheilpraxis Junger-Speckner			4331	1005		www.well-body-coaching.com
+28	Leopold Baur Praxis für Therapie & Beratung		Aichach	4332	1006		www.praxis-leopoldbaur.de
+32	Hebammenpraxis Aichach	Augsburger Straße 17	Aichach	4333	1007		www.hebammenpraxis-aic.de
+24	Therapie- und Trainingszentrum		Aichach	4329	1007	08251 204440	therapiezentrum-aichach.de	Mo–Do 7:30–20:00; Fr 7:30–17:00; Sa, So, Feiertag zu
+0	Dr. med. Albrecht Ross	Parkstraße 15	Hilgertshausen-Tandern	4316	3505	08250 1319		Mo, Fr 9:00–12:00; Di, Do 9:00–12:00, 17:00–19:00; Feiertag zu
+1	Dr. med. dent. Ulrich Schnauder	Aichacher Straße 3	Hilgertshausen-Tandern	4295	3534	08250 7403		Mo, Do 9:00–13:00, 14:00–19:30; Di 9:00–13:00, 14:00–18:00; Fr 8:00–15:00
+24	Praxis für Physiotherapie Peter Schlaps			4295	3537	08250 997 7792		Mo, Mi, Fr 8:00–13:00; Di, Do 8:00–21:00; Feiertag zu
+34,33	Taruyoga	Im Schloss 5		4336	4187		www.taruyoga.de
+24	Physiotherapie Plank	Lorenzstraße 20	Aichach	4435	545		www.physio-praxis-plank.de
+33	Aktivita	Karl-Schiller-Straße 3a	Aichach	4370	1089	08251 6962	www.fitness-aichach.de
+33	Clever fit	Maxstraße 2-4	Aichach	4413	1126	08251 8969661	www.clever-fit.com/de/fitnessstudio-in-der-naehe/clever-fit-aichach/	Mo–Fr 6:00–24:00; Sa–So 9:00–21:00
+24	Sports.Physio.Lab			4446	1412	08251 8642117	www.sports-physio-lab.de	Mo, Mi, Do 14:00–18:00; Di 9:00–18:00; Fr 14:00–16:00; Sa, So, Feiertag zu
+23	Gemeinschaftspraxis Dres. med. Stefan, Thomas und Walter Skoruppa			4370	4159			Mo, Di 8:00–12:00, 15:30–19:00; Mi 8:00–14:00; Do 8:00–12:30, 15:30–18:00; Fr 7:30–14:00
+54	Adventuregolf Oberbayern			4406	4185
+28,16	KJP Schöpfer	Kohlstattstraße 23	Jetzendorf	4388	4220	08137 808080	kjp-schoepfer.de
+56	Reiterhof Reiser			4469	870		www.stall-frei.de/93870
+1	Zahnärzte am Milchwerk	Augsburger Straße 29	Aichach	4528	1271	08251 8931777	www.zahnarzt-aichach-milchwerk.de	Mo–Do 7:30–19:00; Fr 7:30–12:30; Sa, So, Feiertag zu
+24,26	Zentrum für Ergo- und Physiotherapie	Augsburger Straße 29	Aichach	4528	1273		http://lenergo.de/
+1	Dr. Schindler, Dr. Müller & Kollegen			4549	1290	08251 7070	www.zahnaerzte-aichach.de	Mo 8:00–13:00, 14:00–18:00; Di–Mi 7:30–13:00, 14:00–18:00; Do 8:00–13:00, 14:00–20:00; Fr 8:00–13:00, 14:00–17:00; Sa, So, Feiertag zu
+56	Wood-Road-Ranch			4547	2121		reitanlage-aichach.de
+56	Peters Ponyhof	Gundertshausener Straße 3	Schiltberg	4519	2475		www.peters-ponyhof.de
+30	Körper, Geist und Seele			4559	85		www.lebedeinleben.org
+36				4592	1228			Immer offen
+40	Freibad Aichach			4582	1235
+1	Dürr	Zur Alten Verzinkerei 4	Aichach	4578	1263	08251 886166	www.zahnarzt-aic.de	nach Vereinbarung
+24	Körperkonzept	Zur Alten Verzinkerei 4	Aichach	4577	1263	08251 8650400	www.koerperkonzept-aichach.de	Mo 8:00–18:00; Di 11:00–20:00; Mi 8:00–16:30; Do 11:00–20:00; Fr 8:00–15:00; Sa nach Vereinbarung; So, Feiertag zu
+3	Frauenärzte Dr. Dick, Binder, Thierer	Zur Alten Verzinkerei 4b	Aichach	4577	1269	08251 2121	www.augsburg-frauenarzt.de/praxis-aichach/
+28	Psychotherapie Minich	Bahnhofstraße 4	Aichach	4596	1275
+1	Dirk Bednarik			4574	1277	08251 2855		Mo–Fr 8:00–13:00, 14:00–19:00; Feiertag zu
+28	Psychotherapie Doris Stegmair			4575	1277	08251 826003	www.dorisstegmair.de
+24,25	Physiotherapie und Osteopathie Stadlmaier			4557	1277	08251 50735	praxis-stadlmaier.de	Mo–Do 8:00–20:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+24	Aichacher Physiocenter			4575	1277	08251 892999	aichacher-physiocenter.de	Mo–Do 7:30–21:00; Fr 8:00–15:00; Sa nach Vereinbarung; Feiertag zu
+15	Dr. Plaschke			4575	1278	08251 7039		Mo 9:00–16:15; Di 11:00–17:15; Mi 9:00–15:15; Do 9:00–16:15; Fr, Sa, So, Feiertag zu
+1	Zahnärzte Dres. Wirnharter	Augsburger Straße 6	Aichach	4557	1278	08251 6565	www.dr-wirnharter.de	Mo–Do 7:00–18:00; Fr 7:00–17:00
+24	Physiotherapie Schütze			4576	1278	08251 51282	www.physio-schuetze.com	Mo–Do 8:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+27	Gemeinschaftspraxis für Logopädie			4576	1278	08251 52277	www.logo-augsburg.de
+0	Zentrum für Allgemeinmedizin			4576	1279	08251 20446 0	www.aerzte-aichach.de	Mo, Di, Do 8:00–19:00; Mi, Fr 8:00–16:00; Sa 10:00–12:00; Feiertag zu
+16,0,15	Gesundheitszentrum	Sudetenstraße 1a	Aichach	4575	1279
+4	Kinder- und Jugendärzte Dres. Dietrich, Bihler, Wagner			4575	1282	08251 2831	www.kinderaerzte-im-netz.de/aerzte/aichach/bihler-dietrich/hauptseite.html	Mo 8:30–17:30; Di 8:30–17:30; Mi 8:30–12:00; Do 8:30–17:30; Fr 8:30–16:30; Sa, So, Feiertag zu
+27	Praxis für Logopädie	Jakobiweg 4	Aichach	4601	1286		logopaedie-vogt.de
+1	Dr. Watzinger			4563	1288	08251 7966	zahnarzt-watzinger.de	Mo–Di 9:00–12:30, 14:30–18:30; Mi 8:00–12:00, 14:00–18:00; Do 9:00–12:30, 15:30–20:30; Fr 8:00–12:00, 13:00–17:00; Sa, So, Feiertag zu
+35	Twin Taekwondo			4576	1289		www.twintaekwondo.de/aichach/
+23	JDMT Deutschlang GmbH - Corporate medical services, Travel medicin consulting	Danhauserplatz 2a	Aichach	4592	1290	08251 893 13 77	www.jdmt.ch/jdmt-deutschland-gmbh/
+0,10	Innere und Allgemeinmedizin im Jakobiweg			4609	1290	08251 2045678	pfundmair.wordpress.com	Mo–Fr 8:00–12:00, Mo, Do 16:00–20:00, Fr 12:00–14:00; Sa, So, Feiertag zu
+30	Sara Tamerin Heilpraktikerin	Werlbergerstraße 11	Aichach	4569	1290		www.heilpraxis-tamerin.de	nach Vereinbarung
+27	Logopädische Praxis DiaLog	Donauwörther Straße 27a	Aichach	4622	1295	08251 871238	www.logopaedie-aichach.de
+6	Augenarztpraxis Aichach	Schneidergasse 1	Aichach	4585	1296	08251 1300	suedblick.de/standorte/augenarztpraxis-aichach/	Mo–Do 8:00–11:30, 13:30–17:00; Fr 8:30–11:30, 13:30–16:30; Sa, So, Feiertag zu
+16	Dr. med. Lydia Teufel			4600	1298
+34,33	Yoga für Aichach			4595	1298		www.yogafueraichach.de
+31	Sabay Jai Thai Massage			4586	1299	0176 444 101 79	www.thaimassage-augsburg.com	Mo, Di, Do, Fr 9:00–19:00; Sa 9:00–17:00; Feiertag zu
+2	Kieferorthopädie Dr. Dürr-Collavini			4582	1301	08251 8874112	www.kfo-atelier.com	nach Vereinbarung
+1	Stadtplatzkinder			4581	1302	08251 8880909	www.kinderzahnarzt-praxis-aichach.de	Termine nach Vereinbarung
+33	20one	Hubmannstraße 4	Aichach	4593	1305	08251 8640636	www.20one.de
+7	Marco Ortner	Bauerntanzgasse 6	Aichach	4602	1307	08251827500	hno-aichach.de	Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 7:00–13:00
+27	Logopädische Praxis Hürner			4587	1309		www.logopaedie-huerner.de
+1	Oralchirurgische Zahnarztpraxis Dr. Beyrle	Stadtplatz 20	Aichach	4594	1310		www.oralchirurgie-aichach.de	Mo–Mi 8:00–13:00, Mo, Di 15:00–18:00; Do 15:00–19:00; Fr 8:00–15:00
+1	Dr. Zimmermann	Bauerntanzgasse 2	Aichach	4599	1311		www.aicdent.de	Mo 7:30–12:30, 15:00–18:00; Di 8:00–12:30, 15:00–20:00; Mi 8:30–14:00; Do 7:30–12:30, 14:30–18:00; Fr 8:00–12:30
+31	Kerala Ayurveda Oase			4609	1315		www.kerala-ayurveda.de
+32	Hebammenpraxis Aichach	Stadtplatz 21a	Aichach	4593	1316	08251 1323	gynaekologie-aichach.de
+3	Dr. medic. Sorin Turcu	Stadtplatz 21a	Aichach	4593	1316	08251 1323	gynaekologie-aichach.de
+10	Dr. Württenberger	Stadtplatz 21a	Aichach	4593	1316	08251 7000
+17	Dr. Klammert	Stadtplatz 21c	Aichach	4592	1320	08251 82220	www.urologie-aichach.de	Mo 8:15–12:15; Di 8:15–12:15, 15:00–18:00; Mi 8:15–12:15, 13:00–16:00; Do 8:15–12:15, 14:00–17:00; Sa, So, Feiertag zu
+5	Dr. Suciu	Stadtplatz 21c	Aichach	4592	1321	08251 7084	www.hautarzt-aichach.de	Mo 8:30–12:00, 14:00–17:00; Di 8:30–12:00, 15:00–19:00; Mi 8:30–12:00; Do 8:30–12:00, 15:00–19:00; Fr 8:30–12:00; Sa, So, Feiertag zu
+1	Tsigaras	Gerhauserstraße 3	Aichach	4607	1324	08251 55 33	www.zahnarzt-tsigaras.de
+11,0,10	Ärztehaus Aichach	Martinstraße 6	Aichach	4598	1333	08251 890890	www.aerztehaus-aichach.de	Mo, Di, Do 7:30–20:00; Mi, Fr 7:30–17:00; Feiertag zu
+31	Sasinee	Gerhauserstraße 14	Aichach	4613	1336	0174 8471337	www.sasinee.de	Mo, Di, Do, Fr 9:00–12:30, 13:30–18:30; Mi 12:00–18:00; Sa, So, Feiertag zu
+8	Orthopäden Dr. Wengert, Andersson			4606	1370	08251 3598	orthopraxis-aichach.de	Mo–Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–18:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+31	Relax im Ruhepol			4606	1379		www.relax-im-ruhepol.de
+1,2	Dr. Storr	Schulstraße 14	Aichach	4579	1382	08251 870007	drstorr.de
+10	Internisten Dres. Happach, Werner-Happach			4630	1394
+4	Kinder- und Jugendärzte Dres. Dietrich, Bihler			4629	1394	08251 2831	www.kinderaerzte-im-netz.de/aerzte/aichach/bihler-dietrich/hauptseite.html
+6	Augenarztpraxis Aichach am Krankenhaus			4629	1394	08251 8197495	suedblick.de/standorte/augenarztpraxis-aichach-am-krankenhaus/	Mo, Di, Do 8:30–16:00; Mi 8:30–12:00; Fr, Sa, So, Feiertag zu
+23	KVB Bereitschaftspraxis Aichach			4627	1399		www.kvb.de/patienten/aerztlicher-bereitschaftsdienst	Mi, Fr 16:00–21:00; Sa, So, Feiertag 9:00–21:00
+16	Psychiatrische Ambulanz			4629	1399	08251 8614 735	www.bezirkskliniken-schwaben.de/kliniken/psychiatrische-institutsambulanz-aichach	Mo–Do 9:00–12:00
+7	HNO eins			4627	1402	08251 8949883	www.hnoeins.de/standorte/aichach	Mo–Di, Do 8:00–12:30, 13:30–17:30; Mi 8:00–12:30, Mi 14:30–17:30 nach Vereinbarung; Fr 8:00–12:30; Sa, So, Feiertag zu
+32	Geburtshaus Aichach			4628	1402	08251 8628894	geburtshaus-aichach.de
+22	Krankenhaus Aichach	Krankenhausstraße 11	Aichach	4622	1403	08251 9090	www.klipa.de
+30,25	Praxis für Osteopathie			4633	1407	08251 892527	www.p-osteopathie.com
+55	Kurzplatz			4568	4908
+55	Golfclub Schloss Reichertshausen		Reichertshausen	4600	4967	08137 5084	www.gcr.de
+55	Golfpark Gerolsbach		Gerolsbach	4751	3812
+26	Ergotherapie Laura Jigmond	Hauptstraße 88a	Hollenbach	4864	631	08257 9905440	www.ergotherapie-jigmond.de
+56	Moho-Ranch			4898	915		moho-ranch.de/index.php
+11	Kardiologische Praxis Kühbach	Marktplatz 8	Kühbach	4913	1844	08251 8781891	www.kardiologie-kuehbach.de	Mo–Do 8:00–12:00, 13:00–18:00; Fr Nach Vereinbarung; Sa, So, Feiertag zu
+1	Dr. Großmann	Marktplatz 1	Kühbach	4917	1846	08251 7677	www.zahnarzt-kuehbach.de	Mo–Fr 8:00–12:00, Mo 13:30–18:30, Di 15:00–20:00, Mi, Do 13:30–17:30; Feiertag zu
+0	Dr. Hartl	Marktplatz 1	Kühbach	4917	1850	08251 7006	http://www.drhartl.de/	Mo–Fr 8:00–11:00; Mo, Di, Do 15:00–18:30; Fr 14:00–16:00
+0	Dr. Glück	Postweg 6	Kühbach	4924	1913	08251 2617
+23	Olaf Klink			4947	2673	08259 897350	www.aerztehaus-aichach.de	Mo, Mi, Fr 7:30–10:00; Feiertag zu
+33	Fitness Triebenbacher	Untere Ortsstraße 21c	Gachenbach	4982	2463
+23	Dr. Ursula Anger	Jahnstraße 7	Gerolsbach	4975	3605
+0	Arzt für Allgemeinmedizin Seidl	Hochstraße 2	Scheyern	4994	4528
+32	Hebamme Maria Lang	Ludwig-Thoma-Straße 6	Scheyern	4983	4592	08441 804200	www.hebamme-lang.de

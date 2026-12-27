@@ -445,7 +445,7 @@ struct LabReviewView: View {
                     if !ok, d.busy == 0, !d.rows.isEmpty {
                         Note(unsure > 0 ? "Zum Speichern bitte die markierten Werte bestätigen, ändern oder entfernen." : !doubles.isEmpty ? "Ein Wert steht doppelt da. Bitte einen davon entfernen." : "Bei einem Wert fehlt noch etwas.", 13, Palette.amber)
                     }
-                    Button("Speichern") { save(built.compactMap { $0 }) }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok).opacity(ok ? 1 : 0.5)
+                    Button("Speichern") { save(built.compactMap { $0 }) }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok)
                 }.padding(16)
             }
         }
@@ -499,7 +499,7 @@ private struct LabEditRow: View {
                 HStack {
                     Note("Bitte mit dem Befund vergleichen", 13, Palette.amber)
                     Spacer()
-                    Button("Stimmt") { e.unsure = false }.buttonStyle(HUDButtonStyle()).frame(width: 110).disabled(bad).opacity(bad ? 0.5 : 1)
+                    Button("Stimmt") { e.unsure = false }.buttonStyle(HUDButtonStyle()).frame(width: 110).disabled(bad)
                 }
             }
         }
@@ -757,7 +757,7 @@ private struct SugarTab: View {
         let n = s.below + s.above, p = Double(n) * 100 / Double(s.count)
         if n == 0 { return "alle Werte darin" }
         let share = p < 1 ? "unter 1" : "\(Int(p.rounded()))"
-        return "\(s.below) Werte darunter, \(s.above) darüber (\(share)\u{00A0}%\u{00A0}außerhalb)"
+        return "\(count(s.below)) darunter, \(s.above) darüber (\(share)\u{00A0}%\u{00A0}außerhalb)"
     }
 
     private var connect: some View {
@@ -825,8 +825,8 @@ private struct SugarTab: View {
                 if let r { new += store.addFile(r.values); skipped += r.skipped } else { bad += 1 }
             }
             var t: [String] = []
-            if bad < urls.count { t.append(new == 0 ? "Keine neuen Werte in der Datei." : "\(new) neue Werte übernommen.") }
-            if skipped > 0 { t.append("\(skipped) Zeilen ohne lesbaren Wert ausgelassen.") }
+            if bad < urls.count { t.append(new == 0 ? "Keine neuen Werte in der Datei." : new == 1 ? "1 neuer Wert übernommen." : "\(new.formatted(.number.locale(german))) neue Werte übernommen.") }
+            if skipped > 0 { t.append(skipped == 1 ? "1 Zeile ohne lesbaren Wert ausgelassen." : "\(skipped) Zeilen ohne lesbaren Wert ausgelassen.") }
             if bad > 0 { t.append("In \(bad == 1 ? "einer Datei" : "\(bad) Dateien") habe ich keine Glukosewerte gefunden. Es muss eine CSV-Tabelle sein, z. B. aus LibreView oder Dexcom Clarity.") }
             info = t.joined(separator: " ")
             now = Date()
@@ -851,7 +851,7 @@ private struct SugarEntry: View {
                 }
                 DatePicker("Gemessen", selection: $date, in: ...Date().addingTimeInterval(60)).font(HUDFont.body(16)).foregroundColor(Palette.text)
                 if !text.isEmpty, mg == nil { Note("Bitte prüf den Wert und die Einheit (\(store.unit)).", 14, Palette.amber) }
-                Button("Speichern") { if let mg { store.add(Glucose(t: date, mg: mg)); dismiss() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(mg == nil).opacity(mg == nil ? 0.5 : 1)
+                Button("Speichern") { if let mg { store.add(Glucose(t: date, mg: mg)); dismiss() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(mg == nil)
                 Spacer()
             }.padding(16)
         }.environment(\.locale, german).presentationDetents([.medium, .large])
@@ -876,7 +876,7 @@ private struct SugarRange: View {
                     Text(store.unit).font(HUDFont.mono(13)).foregroundColor(Palette.dim)
                 }
                 if !lo.isEmpty, !hi.isEmpty, !ok { Note("Bitte prüf beide Zahlen und die Einheit.", 14, Palette.amber) }
-                Button("Speichern") { if let a, let b, a < b { store.setRange(a...b); dismiss() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok).opacity(ok ? 1 : 0.5)
+                Button("Speichern") { if let a, let b, a < b { store.setRange(a...b); dismiss() } }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok)
                 if store.range != nil { Button("Bereich entfernen") { store.setRange(nil); dismiss() }.buttonStyle(HUDButtonStyle()) }
                 Spacer()
             }.padding(16)

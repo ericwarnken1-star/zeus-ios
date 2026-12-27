@@ -220,8 +220,8 @@ private struct DraftPanel: View {
             }
         }
         Button(d.market.isEmpty ? "Bitte den Markt wählen" : n == 1 ? "1 Angebot übernehmen" : "\(n) Angebote übernehmen") { offers.take(d); Router.shared.flash("Angebote übernommen") }
-            .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready).opacity(ready ? 1 : 0.5)
-        Button("Verwerfen") { offers.draft = nil }.buttonStyle(HUDButtonStyle())
+            .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
+        Button("Verwerfen") { offers.draft = nil; Router.shared.flash("Prospekt verworfen") { Offers.shared.draft = d } }.buttonStyle(HUDButtonStyle())
     }
 
     private func note(_ o: Offer) -> String {
@@ -261,7 +261,7 @@ private struct MarketPicker: View {
         }
         if !near.isEmpty { list }
         Button(n == 0 ? "Bitte mindestens einen Markt wählen" : n == 1 ? "Mit 1 Markt weiter" : "Mit \(n) Märkten weiter", action: done)
-            .buttonStyle(HUDButtonStyle(filled: true)).disabled(n == 0).opacity(n == 0 ? 0.5 : 1)
+            .buttonStyle(HUDButtonStyle(filled: true)).disabled(n == 0)
         if !near.isEmpty {
             Button { if let u = URL(string: "https://www.openstreetmap.org/copyright") { openURL(u) } } label: { MealNote(text: "Märkte: © OpenStreetMap-Mitwirkende", size: 13).frame(minHeight: 44) }.buttonStyle(.plain)
         }

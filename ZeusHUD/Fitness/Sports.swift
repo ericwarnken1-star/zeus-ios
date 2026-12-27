@@ -138,6 +138,23 @@ enum Sports {
         case .strength: return by("strength"); case .hiit: return by("hiit"); case .other: return by("other") }
     }
 
+    static func from(hk: HKWorkoutActivityType) -> Sport { all.first { $0.hk == hk } ?? by("other") }
+    /// Sportart aus dem Text einer GPX- oder TCX-Datei („Ride“, „Biking“, „Hiking“ …), wie auf Android
+    static func from(text: String) -> Sport {
+        let l = text.lowercased()
+        func has(_ w: String...) -> Bool { w.contains { l.contains($0) } }
+        if has("mountain", "mtb") { return by("mtb") }
+        if has("rid", "cycl", "bik") { return by("cycle") }
+        if has("hik", "wander") { return by("hike") }
+        if has("walk", "geh") { return by("walk") }
+        if has("swim") { return by("swimopen") }
+        if has("ski") { return by("xc") }
+        if has("kayak", "kajak") { return by("kayak") }
+        if has("canoe", "kanu") { return by("canoe") }
+        if has("row", "rudern") { return by("rowboat") }
+        return by("run")
+    }
+
     /// Zuletzt genutzte Sportarten oben anzeigen
     static var recent: [Sport] {
         (UserDefaults.standard.stringArray(forKey: "zeus.sports.recent") ?? ["run", "cycle", "walk"]).map(by)

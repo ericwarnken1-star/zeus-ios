@@ -61,8 +61,13 @@ final class NutritionStore: ObservableObject {
     var latestKg: Double? { weights.max(by: { $0.date < $1.date })?.kg }
     var proteinGoal: Double { (latestKg ?? 75) * goals.proteinPerKg }
 
-    func foods(on day: Date) -> [FoodEntry] { foods.filter { cal.isDate($0.date, inSameDayAs: day) } }
-    func waterMl(on day: Date) -> Double { water.filter { cal.isDate($0.t, inSameDayAs: day) }.reduce(0) { $0 + $1.v } }
+    /// Grenzen einmal ausrechnen: die Startseite fragt bei jedem Pulswert, und das Tagebuch hat irgendwann Tausende Einträge
+    private func span(_ day: Date) -> (from: Date, to: Date) {
+        let from = cal.startOfDay(for: day)
+        return (from, cal.date(byAdding: .day, value: 1, to: from) ?? from.addingTimeInterval(86_400))
+    }
+    func foods(on day: Date) -> [FoodEntry] { let s = span(day); return foods.filter { $0.date >= s.from && $0.date < s.to } }
+    func waterMl(on day: Date) -> Double { let s = span(day); return water.reduce(0) { $1.t >= s.from && $1.t < s.to ? $0 + $1.v : $0 } }
     func totals(on day: Date) -> (kcal: Double, protein: Double, carbs: Double, fat: Double) {
         let f = foods(on: day)
         return (f.reduce(0) { $0 + $1.kcal }, f.reduce(0) { $0 + $1.protein }, f.reduce(0) { $0 + $1.carbs }, f.reduce(0) { $0 + $1.fat })
@@ -139,11 +144,19 @@ final class NutritionStore: ObservableObject {
         let cal = Calendar.current
         let t = cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
         let s = Sample(t: t, v: ml); water.append(s)
-        Task { await save([HKQuantitySample(type: HKQuantityType(.dietaryWater), quantity: HKQuantity(unit: .literUnit(with: .milli), doubleValue: ml), start: s.t, end: s.t)]) }
+        health { await self.save([HKQuantitySample(type: HKQuantityType(.dietaryWater), quantity: HKQuantity(unit: .literUnit(with: .milli), doubleValue: ml), start: s.t, end: s.t)]) }
         if waterMl(on: Date()) >= goals.waterMl { Badges.shared.record(.water) }
         if waterMl(on: Date()) >= goals.waterMl, waterMl(on: Date()) - ml < goals.waterMl {
             Notifier.shared.postOncePerDay("Wasserziel erreicht 💧", "\(Int(goals.waterMl).formatted()) ml heute getrunken.", id: "water")
         }
+    }
+    /// Letzten Wasser-Eintrag des Tages wieder entfernen, auch aus Apple Health
+    func undoWater(on day: Date = Date()) {
+        guard let i = water.indices.filter({ cal.isDate(water[$0].t, inSameDayAs: day) }).max(by: { water[$0].t < water[$1].t }) else { return }
+        let t = water.remove(at: i).t
+        // iOS löscht damit nur, was DigiFit selbst geschrieben hat
+        let pred = HKQuery.predicateForSamples(withStart: t.addingTimeInterval(-0.5), end: t.addingTimeInterval(0.5))
+        health { _ = try? await HealthExporter.shared.store.deleteObjects(of: HKQuantityType(.dietaryWater), predicate: pred) }
     }
     func addWeight(_ kg: Double, fat: Double? = nil, source: String = "Manuell") {
         let w = WeightEntry(date: Date(), kg: kg, fatPercent: fat, source: source)
@@ -167,7 +180,10 @@ final class NutritionStore: ObservableObject {
     @MainActor private func setMessage(_ s: String) { message = s }
     private func save(_ s: [HKSample]) async {
         do { try await HealthExporter.shared.requestAuthorization(); try await HealthExporter.shared.store.save(s) }
-        catch { await setMessage("Apple Health: \(error.localizedDescription)") }
+        catch {
+            // Wer Apple Health nicht erlaubt hat, will das nicht nach jedem Eintrag lesen
+            if !HealthExporter.denied(error) { await setMessage("Apple Health: \(HealthExporter.text(error))") }
+        }
     }
 
     // MARK: Open Food Facts (kostenlose, offene Lebensmittel-Datenbank, kein Konto nötig)

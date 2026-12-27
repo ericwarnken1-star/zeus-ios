@@ -22,12 +22,21 @@ jobs:
       - name: Kalorienziel
         if: '!cancelled()'
         run: swiftc ZeusHUD/Fitness/Body.swift tests/start/main.swift -o /tmp/start && /tmp/start
+      - name: Fluselo
+        if: '!cancelled()'
+        run: swiftc ZeusHUD/Fitness/FluseloBuddy.swift tests/fluselo/main.swift -o /tmp/fluselo && /tmp/fluselo ZeusHUD/Resources/fluselo.json
       - name: Essensplan
         if: '!cancelled()'
         run: tests/essensplan/pruefen.sh
       - name: Angebote und Vorrat
         if: '!cancelled()'
         run: tests/angebote/pruefen.sh
+      - name: Entdecken
+        if: '!cancelled()'
+        run: tests/entdecken/pruefen.sh
+      - name: Trainingsplan
+        if: '!cancelled()'
+        run: tests/trainingsplan/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py
@@ -38,14 +47,14 @@ jobs:
           swiftc FC.swift ZeusHUD/Model/Models.swift ZeusHUD/BLE/AlarmSync.swift tests/wecker/main.swift -o wecker && ./wecker
   iphone:   # App bauen, Bilder machen, echten ersten Start durchspielen
     runs-on: macos-15-intel
-    timeout-minutes: 120
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - name: Texterkennung an den Test-Befunden
         run: |
           swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
           ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
-      - run: BILDER=tests/gemeinsam/bilder.txt scripts/design-bilder.sh
+      - run: BILDER=tests/gemeinsam/bilder-neu.txt scripts/design-bilder.sh   # nur die neuen Seiten, alle stehen in bilder.txt
       - run: tests/start/simulator.sh
       - name: Umzugsdatei
         if: '!cancelled()'

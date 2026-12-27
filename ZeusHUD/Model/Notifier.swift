@@ -13,7 +13,10 @@ final class Notifier: ObservableObject {
     @Published var stepGoal: Bool { didSet { save() } }
     @Published var disconnect: Bool { didSet { save() } }
     @Published var healthDone: Bool { didSet { save() } }
+    /// Ruhepuls außerhalb der Grenzen oder Puls 10 Minuten lang auffällig (ohne Training)
     @Published var restingWarn: Bool { didSet { save() } }
+    @Published var restHigh: Int { didSet { save() } }
+    @Published var restLow: Int { didSet { save() } }
     @Published var weeklyReport: Bool { didSet { save() } }
     @Published var bedtime: Bool { didSet { save(); if !bedtime { cancel("bedtime") } } }
 
@@ -31,6 +34,8 @@ final class Notifier: ObservableObject {
         disconnect = b("disconnect", false)
         healthDone = b("healthDone", false)
         restingWarn = b("restingWarn", true)
+        restHigh = ud.object(forKey: "zeus.n.restHigh") as? Int ?? 100
+        restLow = ud.object(forKey: "zeus.n.restLow") as? Int ?? 40
         weeklyReport = b("weeklyReport", true)
         bedtime = b("bedtime", false)
     }
@@ -40,7 +45,7 @@ final class Notifier: ObservableObject {
         d.set(lowBattery, forKey: "zeus.n.lowBattery"); d.set(sleepReport, forKey: "zeus.n.sleepReport")
         d.set(stepGoal, forKey: "zeus.n.stepGoal"); d.set(disconnect, forKey: "zeus.n.disconnect")
         d.set(healthDone, forKey: "zeus.n.healthDone"); d.set(restingWarn, forKey: "zeus.n.restingWarn"); d.set(weeklyReport, forKey: "zeus.n.weeklyReport")
-        d.set(bedtime, forKey: "zeus.n.bedtime")
+        d.set(bedtime, forKey: "zeus.n.bedtime"); d.set(restHigh, forKey: "zeus.n.restHigh"); d.set(restLow, forKey: "zeus.n.restLow")
     }
 
     func requestPermission() {

@@ -87,7 +87,7 @@ private struct OwnRecipe: View {
                     title = ""; text = ""; steps = ""
                     done(r)
                 }
-                .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready).opacity(ready ? 1 : 0.5)
+                .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
             }
         }
     }
@@ -100,7 +100,7 @@ private struct RecipeCard: View {
     @Environment(\.palette) private var pal
 
     private var info: String {
-        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal)) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
+        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal).formatted()) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
     }
 
     var body: some View {

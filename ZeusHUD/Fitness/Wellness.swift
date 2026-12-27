@@ -44,11 +44,13 @@ final class Wellness: ObservableObject {
 
     // Stimmung
     func addMood(_ m: Int, energy e: Int, note: String) {
+        let first = todayMood == nil
         moods.removeAll { cal.isDateInToday($0.date) }
         moods.append(MoodEntry(date: Date(), mood: m, energy: e, note: String(note.prefix(200))))
         moods.sort { $0.date < $1.date }
         Storage.save(moods, "mood.json")
-        XP.shared.add(5, "Stimmung eingetragen")
+        // Punkte einmal am Tag, nicht für jedes Ändern
+        if first { XP.shared.add(5, "Stimmung eingetragen") }
     }
     var todayMood: MoodEntry? { moods.last { cal.isDateInToday($0.date) } }
 
@@ -56,9 +58,8 @@ final class Wellness: ObservableObject {
     func insights(history h: HistoryData) -> [String] {
         guard moods.count >= 5 else { return ["Trag ein paar Tage deine Stimmung ein, dann zeigt dir DigiFit Zusammenhänge mit Schlaf und Training."] }
         var out: [String] = []
-        func sleepH(_ d: Date) -> Double {
-            h.sleep.filter { $0.stage != .awake && cal.isDate($0.end, inSameDayAs: d) }.reduce(0) { $0 + $1.end.timeIntervalSince($1.start) } / 3600
-        }
+        let nights = h.sleepHours(from: (moods.map(\.date).min() ?? Date()).addingTimeInterval(-2 * 86_400))
+        func sleepH(_ d: Date) -> Double { nights[cal.startOfDay(for: d)] ?? 0 }
         let good = moods.filter { sleepH($0.date) >= 7 }, bad = moods.filter { let s = sleepH($0.date); return s > 0 && s < 6.5 }
         func avg(_ l: [MoodEntry], _ k: KeyPath<MoodEntry, Int>) -> Double { l.isEmpty ? 0 : Double(l.map { $0[keyPath: k] }.reduce(0, +)) / Double(l.count) }
         if good.count >= 2 && bad.count >= 2 {
@@ -106,13 +107,15 @@ final class Wellness: ObservableObject {
     var cycleLength: Int {
         let s = periodStarts
         guard s.count >= 2 else { return 28 }
-        let gaps = zip(s, s.dropFirst()).map { Int($1.timeIntervalSince($0) / 86_400) }.filter { (18...45).contains($0) }
+        let gaps = zip(s, s.dropFirst()).map { daysBetween($0, $1) }.filter { (18...45).contains($0) }
         return gaps.isEmpty ? 28 : Int((Double(gaps.suffix(6).reduce(0, +)) / Double(gaps.suffix(6).count)).rounded())
     }
     var cycleDay: Int? {
         guard let s = periodStarts.last else { return nil }
-        return Int(cal.startOfDay(for: Date()).timeIntervalSince(s) / 86_400) + 1
+        return daysBetween(s, Date()) + 1
     }
+    /// Kalendertage: Bei der Zeitumstellung fehlt oder doppelt sich sonst einer
+    private func daysBetween(_ a: Date, _ b: Date) -> Int { cal.dateComponents([.day], from: cal.startOfDay(for: a), to: cal.startOfDay(for: b)).day ?? 0 }
     var nextPeriod: Date? { periodStarts.last.map { cal.date(byAdding: .day, value: cycleLength, to: $0)! } }
     var phase: (name: String, tip: String)? {
         guard let d = cycleDay else { return nil }
@@ -373,22 +376,29 @@ struct MoodPanel: View {
                     scale("Stimmung", faces, $mood)
                     scale("Energie", bolts, $energy)
                     TextField("Notiz (optional)", text: $note).textFieldStyle(HUDFieldStyle())
-                    Button("Speichern") { well.addMood(mood, energy: energy, note: note); note = "" }.buttonStyle(HUDButtonStyle(filled: true))
+                    Button("Speichern") {
+                        let first = well.todayMood == nil
+                        well.addMood(mood, energy: energy, note: note.trimmingCharacters(in: .whitespacesAndNewlines))
+                        hideKeyboard(); Router.shared.flash(first ? "Gespeichert. +5 XP" : "Gespeichert")
+                    }.buttonStyle(HUDButtonStyle(filled: true))
                 }
             }
             Panel {
                 VStack(alignment: .leading, spacing: 6) {
                     Label2(text: "Letzte 14 Tage")
-                    HStack(alignment: .bottom, spacing: 4) {
+                    if well.moods.isEmpty { Text("Noch keine Einträge. Ein Tipp am Tag reicht.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
+                    else { HStack(alignment: .bottom, spacing: 4) {
                         ForEach(well.moods.suffix(14)) { m in
                             VStack(spacing: 2) {
                                 RoundedRectangle(cornerRadius: 3).fill(pal.accent).frame(height: CGFloat(m.mood) * 12)
                                 RoundedRectangle(cornerRadius: 3).fill(Palette.amber.opacity(0.8)).frame(height: CGFloat(m.energy) * 6)
                                 Text(m.date.formatted(.dateTime.day())).font(HUDFont.mono(8)).foregroundColor(Palette.dim)
                             }.frame(maxWidth: .infinity)
+                                .accessibilityElement(children: .ignore)
+                                .accessibilityLabel("\(m.date.formatted(.dateTime.day().month(.wide))): Stimmung \(m.mood) von 5, Energie \(m.energy) von 5")
                         }
-                    }.frame(height: 110, alignment: .bottom)
-                    Text("Blau: Stimmung · Gelb: Energie").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    }.frame(height: 110, alignment: .bottom) }
+                    Text("Farbe: Stimmung · Gelb: Energie").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
                 }
             }
             Panel {
@@ -399,7 +409,7 @@ struct MoodPanel: View {
                 }
             }
         }
-        .onAppear { if let t = well.todayMood { mood = t.mood; energy = t.energy } }
+        .onAppear { if let t = well.todayMood { mood = t.mood; energy = t.energy; note = t.note } }
     }
 
     private func scale(_ title: String, _ icons: [String], _ v: Binding<Int>) -> some View {
@@ -409,8 +419,9 @@ struct MoodPanel: View {
                 ForEach(1...5, id: \.self) { i in
                     Button { v.wrappedValue = i } label: {
                         Text(icons[i - 1]).font(.system(size: TextScale.f * 24)).frame(maxWidth: .infinity, minHeight: 44)
-                            .background(RoundedRectangle(cornerRadius: 12).fill(v.wrappedValue == i ? pal.accent.opacity(0.35) : Color.white.opacity(0.06)))
+                            .background(RoundedRectangle(cornerRadius: 12).fill(v.wrappedValue == i ? pal.accent.opacity(0.35) : Palette.fill))
                     }
+                    .buttonStyle(SoftPress()).accessibilityLabel("\(title) \(i) von 5").accessibilityAddTraits(v.wrappedValue == i ? .isSelected : [])
                 }
             }
         }
@@ -428,7 +439,7 @@ struct CyclePanel: View {
                 Toggle(isOn: $well.cycleOn) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Zyklus-Tracking nutzen").font(HUDFont.body(16))
-                        Text("Bleibt nur auf deinem iPhone. Wird nicht hochgeladen.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                        Text("Bleibt nur auf deinem iPhone und wird nicht hochgeladen. Auf ein neues Handy kommt es nur mit deiner eigenen Umzugsdatei.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                     }
                 }.tint(pal.accent)
             }
@@ -438,7 +449,10 @@ struct CyclePanel: View {
                         if let d = well.cycleDay, let p = well.phase {
                             Text("Zyklustag \(d) · \(p.name)").font(HUDFont.display(16)).foregroundColor(pal.accent)
                             Text(p.tip).font(HUDFont.body(14))
-                            if let n = well.nextPeriod {
+                            if let n = well.nextPeriod, n < Calendar.current.startOfDay(for: Date()) {
+                                Text("Deine Periode war etwa am \(n.formatted(.dateTime.day().month(.wide))) erwartet (Ø \(well.cycleLength) Tage). Ist sie da, trag unten den ersten Tag ein.")
+                                    .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                            } else if let n = well.nextPeriod {
                                 Text("Nächste Periode etwa am \(n.formatted(.dateTime.weekday(.wide).day().month())) (Ø \(well.cycleLength) Tage)")
                                     .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                             }
@@ -462,10 +476,11 @@ struct CyclePanel: View {
                                 let d = Calendar.current.date(byAdding: .day, value: -i, to: Date())!
                                 let f = well.flow(on: d)
                                 Button { well.setFlow(f == 0 ? 2 : 0, on: d) } label: {
-                                    Text(d.formatted(.dateTime.day())).font(HUDFont.mono(10)).frame(maxWidth: .infinity, minHeight: 30)
-                                        .background(RoundedRectangle(cornerRadius: 8).fill(f > 0 ? Palette.red.opacity(0.25 + Double(f) * 0.2) : Color.white.opacity(0.05)))
+                                    Text(d.formatted(.dateTime.day())).font(HUDFont.mono(10)).frame(maxWidth: .infinity, minHeight: 38)
+                                        .background(RoundedRectangle(cornerRadius: 8).fill(f > 0 ? Palette.red.opacity(0.25 + Double(f) * 0.2) : Palette.fill))
                                         .foregroundColor(Palette.text)
                                 }
+                                .buttonStyle(SoftPress()).accessibilityLabel(d.formatted(.dateTime.day().month(.wide))).accessibilityValue(f > 0 ? "Periodentag" : "")
                             }
                         }
                         Text("Tippe einen Tag an, um ihn als Periodentag zu markieren.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
@@ -496,12 +511,13 @@ struct MedsPanel: View {
                 Panel {
                     VStack(alignment: .leading, spacing: 8) {
                         HStack {
-                            Text("💊 \(m.name)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
+                            IconChip(symbol: "pills.fill", color: Hue.of(Dest.medis.color, pal), size: 30)
+                            Text(m.name).font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text)
                             if !m.dose.isEmpty { Text(m.dose).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                             Spacer()
                             Button("Ändern") { editing = m }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                         }
-                        HStack(spacing: 6) {
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 6)], spacing: 6) {
                             ForEach(m.minutes.sorted(), id: \.self) { t in
                                 Button((well.isTaken(m, t) ? "✓ " : "") + String(format: "%02d:%02d", t / 60, t % 60)) { well.markTaken(m, t) }
                                     .buttonStyle(HUDButtonStyle(active: well.isTaken(m, t)))
@@ -554,8 +570,12 @@ struct MedEditor: View {
                             if !med.minutes.contains(v) { med.minutes.append(v) }
                         }.buttonStyle(HUDButtonStyle())
                     }
-                    Button("Speichern") { well.saveMed(med); dismiss() }
-                        .buttonStyle(HUDButtonStyle(filled: true)).disabled(med.name.isEmpty || med.minutes.isEmpty)
+                    let ready = !med.name.trimmingCharacters(in: .whitespaces).isEmpty && !med.minutes.isEmpty
+                    Button("Speichern") {
+                        med.name = String(med.name.trimmingCharacters(in: .whitespaces).prefix(60)); med.dose = String(med.dose.trimmingCharacters(in: .whitespaces).prefix(60))
+                        well.saveMed(med); dismiss()
+                    }
+                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
                     if let old = well.meds.first(where: { $0.id == med.id }) {
                         Button("Löschen") { well.deleteMed(old); dismiss(); Router.shared.flash("\(old.name) entfernt") { well.saveMed(old) } }.buttonStyle(HUDButtonStyle(active: true))
                     }
@@ -597,7 +617,8 @@ struct LevelView: View {
                                 HStack {
                                     Text(s.label).font(HUDFont.display(13)).foregroundColor(xp.unlocked(s) ? Color(hex: s.c) : Palette.dim)
                                     Spacer()
-                                    Text(xp.unlocked(s) ? "Frei" : "🔒 Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
+                                    if !xp.unlocked(s) { Image(systemName: "lock.fill").font(.system(size: 12)).foregroundColor(Palette.dim).accessibilityLabel("Gesperrt bis") }
+                                    Text(xp.unlocked(s) ? "Frei" : "Level \(XP.unlockLevel(s))").font(HUDFont.mono(10)).foregroundColor(xp.unlocked(s) ? Palette.green : Palette.dim)
                                 }
                             }
                         }
@@ -610,16 +631,19 @@ struct LevelView: View {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text("\(a.icon) \(a.name)").font(HUDFont.body(16, bold: true))
                                     Text("\(Int(a.km)) km · \(a.stops.first!.1) → \(a.stops.last!.1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
-                                    if adv.done.contains(a.id) { Text("✅ geschafft").font(HUDFont.mono(10)).foregroundColor(Palette.green) }
+                                    if adv.done.contains(a.id) { Label("geschafft", systemImage: "checkmark.circle.fill").font(HUDFont.mono(10)).foregroundColor(Palette.green) }
                                 }
                                 Spacer()
-                                Button("Starten") { adv.start(a) }.buttonStyle(HUDButtonStyle()).frame(width: 110)
+                                if let now = adv.active, adv.meters > 0, adv.km < now.km {
+                                    AskButton(title: "Strecke wechseln?", text: "Dein Fortschritt auf „\(now.name)“ geht verloren.", yes: "Wechseln") { adv.start(a) } label: { Text("Starten") }
+                                        .buttonStyle(HUDButtonStyle()).frame(width: 110)
+                                } else { Button("Starten") { adv.start(a) }.buttonStyle(HUDButtonStyle()).frame(width: 110) }
                             }
                         }
                     }
                     if !xp.log.isEmpty {
                         Label2(text: "Zuletzt")
-                        ForEach(xp.log.prefix(10), id: \.self) { Text($0).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
+                        ForEach(Array(xp.log.prefix(10).enumerated()), id: \.offset) { Text($0.element).font(HUDFont.mono(11)).foregroundColor(Palette.dim) }
                     }
                 }.padding(16)
             }
@@ -638,12 +662,15 @@ struct LevelView: View {
                 if let n = next { Text(String(format: "Nächste Etappe: %@ in %.1f km", locale: german, n.1, n.0 - adv.km)).font(HUDFont.body(14)) }
                 HStack(spacing: 4) {
                     ForEach(a.stops, id: \.0) { s in
-                        Circle().fill(s.0 <= adv.km ? pal.accent : Color.white.opacity(0.15)).frame(width: 10, height: 10)
-                        if s.0 != a.stops.last!.0 { Rectangle().fill(s.0 < adv.km ? pal.accent.opacity(0.6) : Color.white.opacity(0.1)).frame(height: 2) }
+                        Circle().fill(s.0 <= adv.km ? pal.accent : Palette.dim.opacity(0.3)).frame(width: 10, height: 10)
+                        if s.0 != a.stops.last!.0 { Rectangle().fill(s.0 < adv.km ? pal.accent.opacity(0.6) : Palette.dim.opacity(0.2)).frame(height: 2) }
                     }
                 }
                 Text("Schritte der Uhr und GPS-Trainings bringen dich voran.").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-                Button("Abbrechen") { adv.activeID = nil }.buttonStyle(HUDButtonStyle())
+                Button(adv.km >= a.km ? "Fertig" : "Abbrechen") {
+                    let id = adv.activeID
+                    adv.activeID = nil; Router.shared.flash("Strecke beendet") { adv.activeID = id }
+                }.buttonStyle(HUDButtonStyle())
             }
         }
     }

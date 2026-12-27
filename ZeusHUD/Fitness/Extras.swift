@@ -8,7 +8,8 @@ final class Records: ObservableObject {
     struct Run: Codable { var meters: Double = 0; var fastestKm: Double?; var longestMeters: Double = 0; var fastest5k: Double? }
     @Published private(set) var run: Run = Storage.load("records.json", as: Run.self) ?? Run()
 
-    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval]) {
+    /// `quiet`: ohne Mitteilung, für importierte Trainings von früher
+    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval], quiet: Bool = false) {
         var r = run
         r.meters += meters
         if let f = splits.min(), f < (r.fastestKm ?? .infinity) {
@@ -16,7 +17,7 @@ final class Records: ObservableObject {
             Notifier.shared.post("🏆 Neuer Rekord: schnellster Kilometer", paceText(f) + " min", id: "pr.km")
         }
         if meters > r.longestMeters {
-            if r.longestMeters > 0 { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
+            if r.longestMeters > 0, !quiet { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
             r.longestMeters = meters
         }
         if splits.count >= 5 {
@@ -35,10 +36,10 @@ final class Records: ObservableObject {
         var out: [Item] = []
         var stepsByDay: [Date: Int] = [:]
         for b in h.steps { stepsByDay[cal.startOfDay(for: b.t), default: 0] += b.steps }
-        if let m = stepsByDay.max(by: { $0.value < $1.value }) { out.append(Item(title: "Meiste Schritte", value: m.value.formatted(), when: m.key)) }
+        if let m = stepsByDay.max(by: { $0.value < $1.value }) { out.append(Item(title: "Meiste Schritte", value: m.value.formatted(.number.locale(german)), when: m.key)) }
         if let r = live.restingHR.min(by: { $0.v < $1.v }) { out.append(Item(title: "Tiefster Ruhepuls", value: "\(Int(r.v)) BPM", when: r.t)) }
         var sleepByNight: [Date: Double] = [:]
-        for s in h.sleep where s.stage != .awake { sleepByNight[cal.startOfDay(for: s.end), default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
+        for s in h.sleep where s.stage != .awake { sleepByNight[s.night, default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
         if let m = sleepByNight.max(by: { $0.value < $1.value }) { out.append(Item(title: "Längster Schlaf", value: String(format: "%.1f h", locale: german, m.value), when: m.key)) }
         if let f = run.fastestKm { out.append(Item(title: "Schnellster km", value: paceText(f) + " min", when: nil)) }
         if let f = run.fastest5k { out.append(Item(title: "Schnellste 5 km", value: String(format: "%d:%02d min", Int(f) / 60, Int(f) % 60), when: nil)) }
@@ -226,7 +227,7 @@ struct BreathView: View {
             }
             .padding(16)
         }
-        .onDisappear { timer?.invalidate() }
+        .onDisappear { timer?.invalidate(); UIApplication.shared.isIdleTimerDisabled = false }
     }
 
     private var remaining: String {
@@ -236,6 +237,7 @@ struct BreathView: View {
 
     private func begin() {
         running = true; start = Date(); startBPM = w.bpm; result = ""; phase = 2
+        UIApplication.shared.isIdleTimerDisabled = true   // sonst geht nach 30 Sekunden der Bildschirm aus
         next()
     }
 
@@ -253,6 +255,7 @@ struct BreathView: View {
         timer?.invalidate()
         guard running else { return }
         running = false
+        UIApplication.shared.isIdleTimerDisabled = false
         let s = start, e = Date()
         guard e.timeIntervalSince(s) > 30 else { return }
         let diff: String = {
@@ -262,8 +265,9 @@ struct BreathView: View {
         Task { @MainActor in
             do {
                 try await HealthExporter.shared.saveMindful(start: s, end: e)
-                result = "\(Int(e.timeIntervalSince(s) / 60)) Achtsamkeitsminuten gespeichert." + diff
-            } catch { result = "Apple Health: \(error.localizedDescription)" + diff }
+                let min = Int((e.timeIntervalSince(s) / 60).rounded())
+                result = (min == 1 ? "1 Achtsamkeitsminute gespeichert." : "\(max(1, min)) Achtsamkeitsminuten gespeichert.") + diff
+            } catch { result = "Apple Health: \(HealthExporter.text(error))" + diff }
         }
     }
 }
@@ -288,13 +292,13 @@ enum WeeklySummary {
             guard let a else { return }
             let ch: String = b.map { String(format: abs(a - $0) >= 100 ? "%+.0f" : "%+.1f", locale: german, a - $0) } ?? "neu"
             let good: Bool? = { guard let b, let hig = higherIsGood, abs(a - b) > 0.01 else { return nil }; return (a > b) == hig }()
-            out.append(Line(title: title, now: String(format: fmt, locale: german, a), change: ch, good: good))
+            out.append(Line(title: title, now: fmt == "%.0f" ? Int(a.rounded()).formatted(.number.locale(german)) : String(format: fmt, locale: german, a), change: ch, good: good))
         }
         add("Schritte / Tag", perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w1, to: today.addingTimeInterval(86_400)),
             perDay(h.steps, date: { $0.t }, value: { Double($0.steps) }, from: w2, to: w1), fmt: "%.0f", higherIsGood: true)
         let asleep = h.sleep.filter { $0.stage != .awake }
-        add("Schlaf h / Nacht", perDay(asleep, date: { $0.end }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
-            perDay(asleep, date: { $0.end }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w2, to: w1), fmt: "%.1f", higherIsGood: true)
+        add("Schlaf h / Nacht", perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w1, to: today.addingTimeInterval(86_400)),
+            perDay(asleep, date: { $0.night }, value: { $0.end.timeIntervalSince($0.start) / 3600 }, from: w2, to: w1), fmt: "%.1f", higherIsGood: true)
         add("Ruhepuls", avg(live.restingHR.filter { $0.t >= w1 }.map(\.v)), avg(live.restingHR.filter { $0.t >= w2 && $0.t < w1 }.map(\.v)), fmt: "%.0f", higherIsGood: false)
         let n = NutritionStore.shared
         let k1 = (0..<7).map { n.totals(on: cal.date(byAdding: .day, value: -$0, to: today)!).kcal }.filter { $0 > 0 }

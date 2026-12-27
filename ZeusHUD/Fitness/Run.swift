@@ -17,6 +17,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     @Published private(set) var hr: [Sample] = []
     @Published var result = ""
     @Published var authDenied = false
+    /// Wie gut das GPS-Signal gerade ist
+    @Published private(set) var gpsInfo = ""
 
     private let lm = CLLocationManager()
     private var timer: Timer?
@@ -30,19 +32,24 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     @Published private(set) var intervalText = ""
     private var lastInterval = -1
     var weightKg: Double = 75
+    /// Nach dem Speichern: hakt die Einheit im Trainingsplan ab
     var onSaved: (() -> Void)?
     var followRoute: SharedRoute?
     var followPoints: [CLLocation] = []
     /// Live-Standort für Freunde: nur wenn ausdrücklich eingeschaltet, endet mit dem Training
     @Published var shareLive = false { didSet { if !shareLive && oldValue { Task { @MainActor in Cloud.shared.stopLive() } } } }
     private var lastLive = Date.distantPast
-    /// Sprach-Coach: sagt Pulszonen-Wechsel an
+    /// Sprach-Coach: sagt Pulszonen-Wechsel, Kilometer und alle 10 Minuten einen Zwischenstand an
     @Published var voiceZones = UserDefaults.standard.object(forKey: "run.voiceZones") as? Bool ?? true {
         didSet { UserDefaults.standard.set(voiceZones, forKey: "run.voiceZones") }
     }
     private var zoneNow = 0
     private var zoneSince = Date()
     private var zoneSaid = Date.distantPast
+    private var lastStatusMin = 0
+    private var lastHR = Date.distantPast
+    private var pauseStart: Date?
+    private var pauses: [DateInterval] = []
 
     override init() {
         super.init()
@@ -87,6 +94,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         if lm.authorizationStatus == .denied || lm.authorizationStatus == .restricted { authDenied = true; return }
         route = []; meters = 0; elapsed = 0; splits = []; hr = []; lastSplitAt = 0; result = ""
+        intervalText = ""; lastInterval = -2; afterPause = false; gpsInfo = "Suche GPS-Signal …"
+        zoneNow = 0; zoneSince = Date(); zoneSaid = .distantPast; lastStatusMin = 0; lastHR = .distantPast; pauseStart = nil; pauses = []
         start = Date(); lastTick = Date(); lastSnap = Date()
         running = true; paused = false
         lm.allowsBackgroundLocationUpdates = true
@@ -101,10 +110,16 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     func togglePause() {
         paused.toggle()
         lastTick = Date()
-        if !paused { afterPause = true }
-        if paused { snapshot() }
+        if !paused { afterPause = true; endPause() }
+        if paused { pauseStart = Date(); snapshot() }
+        say(paused ? "Pause" : "Weiter")
         showLive(now: true)
         if paused { lm.stopUpdatingLocation() } else { lm.startUpdatingLocation() }
+    }
+
+    private func endPause() {
+        guard let p = pauseStart else { return }
+        pauses.append(DateInterval(start: p, end: max(p, Date()))); pauseStart = nil
     }
 
     private func tick() {
@@ -113,10 +128,13 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lastTick = Date()
         if lastTick.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
         showLive()
-        if Int(elapsed) % 5 == 0, let b = bpmSource() { hr.append(Sample(t: Date(), v: Double(b))) }
-        if voiceZones, let b = bpmSource() { coachZone(b) }
-        if Int(elapsed) > 0 && Int(elapsed) % 600 == 0 && intervals.isEmpty {
-            say("\(Int(elapsed) / 60) Minuten. " + String(format: "%.1f Kilometer.", locale: german, meters / 1000) + (bpmSource().map { " Puls \($0)." } ?? "") + " Weiter so!")
+        let bpm = bpmSource()
+        if let b = bpm, lastTick.timeIntervalSince(lastHR) >= 5 { lastHR = lastTick; hr.append(Sample(t: lastTick, v: Double(b))) }
+        if voiceZones, let b = bpm { coachZone(b) }
+        let min = Int(elapsed) / 60
+        if voiceZones && min > 0 && min % 10 == 0 && min != lastStatusMin && intervals.isEmpty {
+            lastStatusMin = min
+            say("\(min) Minuten. " + String(format: "%.1f Kilometer.", locale: german, meters / 1000) + (bpm.map { " Puls \($0)." } ?? "") + " Weiter so!")
         }
         if !intervals.isEmpty {
             var t = 0, idx = -1
@@ -125,7 +143,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
                 lastInterval = idx
                 if idx >= 0 {
                     let iv = intervals[idx]
-                    say("\(iv.0), \(iv.1 >= 60 ? "\(iv.1 / 60) Minuten" : "\(iv.1) Sekunden")")
+                    say("\(iv.0), \(spokenTime(iv.1))")
                 } else { say("Intervalle geschafft. Locker auslaufen.") }
             }
             if idx >= 0 {
@@ -138,6 +156,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locs: [CLLocation]) {
         guard running, !paused else { return }
         // Nur frische, genaue Punkte; nach einer Pause nicht die Luftlinie mitzählen
+        if let l = locs.last, l.horizontalAccuracy >= 0 {
+            let m = "\(Int(l.horizontalAccuracy.rounded())) m"
+            gpsInfo = l.horizontalAccuracy < 30 ? "GPS gut (\(m))" : "GPS ungenau (\(m)), warte …"
+        }
         for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 && Date().timeIntervalSince(l.timestamp) < 10 {
             if let prev = route.last, !afterPause { meters += l.distance(from: prev) }
             afterPause = false
@@ -152,7 +174,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         if km > splits.count {
             let t = elapsed - lastSplitAt
             splits.append(t); lastSplitAt = elapsed
-            say("Kilometer \(km). Zeit für diesen Kilometer: \(Int(t) / 60) Minuten \(Int(t) % 60) Sekunden." + (bpmSource().map { " Puls \($0)." } ?? ""))
+            if voiceZones { say("Kilometer \(km). Zeit für diesen Kilometer: \(Int(t) / 60) Minuten \(Int(t) % 60) Sekunden." + (bpmSource().map { " Puls \($0)." } ?? "")) }
         }
     }
 
@@ -170,8 +192,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     /// Pulszone ansagen, wenn sie sich 20 s lang geändert hat (höchstens alle 60 s)
     private func coachZone(_ bpm: Int) {
         let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
-        let p = Double(bpm) / Double(220 - age)
-        let z = p < 0.6 ? 1 : p < 0.7 ? 2 : p < 0.8 ? 3 : p < 0.9 ? 4 : 5
+        let z = max(1, PulseMath.zone(bpm, age: age))
         if z != zoneNow { zoneNow = z; zoneSince = Date(); return }
         guard Date().timeIntervalSince(zoneSince) > 20, Date().timeIntervalSince(zoneSaid) > 60, zoneSaid < zoneSince else { return }
         zoneSaid = Date()
@@ -183,42 +204,60 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         say(tips[z] ?? "")
     }
 
-    func finish() {
+    /// Abbrechen, ohne das Training zu speichern
+    func discard() {
+        guard running else { return }
+        stopRecording()
+        WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false)
+        route = []; start = nil; result = "Verworfen."
+    }
+
+    private func stopRecording() {
         timer?.invalidate(); timer = nil
         lm.stopUpdatingLocation()
-        running = false
+        endPause()
+        running = false; paused = false; gpsInfo = ""; intervalText = ""
         if shareLive { shareLive = false }
+    }
+
+    func finish() {
+        guard running else { return }
+        tick()
+        stopRecording()
         guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false); result = "Zu kurz, nicht gespeichert."; return }
-        let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport
+        let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport, secs = elapsed, breaks = pauses
+        let off = breaks.reduce(0) { $0 + $1.duration }
+        // Eine Einheit aus dem Plan zählt erst ab 80 % der geplanten Zeit, ohne Intervalle ab 10 Minuten
+        let planned = Double(intervals.reduce(0) { $0 + $1.1 }), done = secs >= (planned > 0 ? planned * 0.8 : 600)
         let mean = samples.isEmpty ? nil : Int(samples.map(\.v).reduce(0, +) / Double(samples.count))
         LiveWorkout.gps.end(saved: true, elapsed: elapsed, meters: dist, speed: speedText, avg: mean, kcal: energy)
-        result = "Speichere…"
+        result = "Speichere …"
         say("Training beendet")
         Task { @MainActor in
             // Zuerst in der App speichern, Apple Health danach getrennt: lehnt Health ab, ist das Training trotzdem da
             let hrs = samples.map(\.v)
             let avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count)
-            WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max())
+            WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max(), paused: off)
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
-            if let done = self.onSaved { done() }
-            var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(self.elapsed / 60), Int(energy))
+            var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(secs / 60), Int(energy))
+            if let save = self.onSaved { if done { save() } else { text += "\nPlan-Einheit noch nicht erledigt (zu kurz)." } }
             if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
                 if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
             } else if self.followRoute != nil {
                 text += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
             }
             Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
-                                       avgHR: avg.map(Int.init), maxHR: hrs.max().map(Int.init), meters: dist)
-            Records.shared.noteRun(meters: dist, seconds: self.elapsed, splits: self.splits)
-            Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(self.elapsed), meters: dist, kcal: energy, avgHR: avg)
-            XP.shared.workout(minutes: self.elapsed / 60, meters: dist)
+                                       avgHR: avg.map(Int.init), maxHR: hrs.max().map(Int.init), meters: dist, seconds: secs)
+            Records.shared.noteRun(meters: dist, seconds: secs, splits: self.splits)
+            Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: avg)
+            XP.shared.workout(minutes: secs / 60, meters: dist)
             self.result = text
             do {
-                try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts, distanceType: k.distanceType)
+                try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts, distanceType: k.distanceType, pauses: breaks)
                 self.result += "\nAuch in Apple Health, mit Karte."
             } catch {
-                self.result += "\nApple Health hat es nicht angenommen (\(error.localizedDescription)). In DigiFit ist es gespeichert."
+                self.result += "\nApple Health hat es nicht angenommen (\(HealthExporter.text(error))). In DigiFit ist es gespeichert."
             }
         }
     }
@@ -232,6 +271,11 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         u.voice = AVSpeechSynthesisVoice(language: "de-DE")
         voice.speak(u)
     }
+}
+
+/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“
+func spokenTime(_ s: Int) -> String {
+    s == 60 ? "eine Minute" : s % 60 == 0 ? "\(s / 60) Minuten" : s > 60 ? "\(s / 60 == 1 ? "eine Minute" : "\(s / 60) Minuten") \(s % 60)" : "\(s) Sekunden"
 }
 
 func paceText(_ secPerKm: Double?) -> String {
@@ -344,6 +388,7 @@ struct RunView: View {
                 if let p = plan { Text(p.title).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
+                if run.running && !run.gpsInfo.isEmpty { Text(run.gpsInfo).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
                 if !run.running && plan == nil && follow == nil { kindPicker }
                 if !run.running { WeatherCard(sport: run.sport) }
                 options
@@ -364,7 +409,7 @@ struct RunView: View {
             let wm = w
             run.bpmSource = { [weak wm] in wm?.bpm }
             run.weightKg = NutritionStore.shared.latestKg ?? 75
-            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by("run"); run.onSaved = { Plans.shared.complete(p) } }
+            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by(p.sport ?? "run"); run.onSaved = { Plans.shared.complete(p) } }
             if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
         }
         .sheet(isPresented: $sharing) {
@@ -427,7 +472,7 @@ struct RunView: View {
             Panel {
                 VStack(alignment: .leading, spacing: 8) {
                     LockscreenToggle()
-                    Toggle(isOn: $run.voiceZones) { Text("Sprach-Coach: Pulszonen ansagen").font(HUDFont.body(15)) }.tint(pal.accent)
+                    Toggle(isOn: $run.voiceZones) { Text("Sprach-Coach: Pulszonen, Kilometer und alle 10 Minuten ein Zwischenstand").font(HUDFont.body(15)) }.tint(pal.accent)
                     if Cloud.shared.loggedIn {
                         Toggle(isOn: $run.shareLive) {
                             VStack(alignment: .leading, spacing: 2) {
@@ -448,12 +493,31 @@ struct RunView: View {
                 Button(run.paused ? "Weiter" : "Pause") { run.togglePause() }.buttonStyle(HUDButtonStyle(filled: true))
                 Button("Beenden") { run.finish() }.buttonStyle(HUDButtonStyle(active: true))
             }
+            AskButton(title: "Training verwerfen?", text: "Strecke und Zeit werden nicht gespeichert.", yes: "Verwerfen") { run.discard() } label: { Text("Verwerfen") }
+                .buttonStyle(HUDButtonStyle())
         } else {
             Button("Start") { run.begin() }.buttonStyle(HUDButtonStyle(filled: true))
         }
     }
 }
 
+
+/// Ansagen für Mini-Workouts: auch bei stummem iPhone, Musik wird nur kurz leiser statt anzuhalten
+final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
+    static let shared = Speaker()
+    private let voice = AVSpeechSynthesizer()
+    override init() { super.init(); voice.delegate = self }
+    func say(_ t: String) {
+        guard !t.isEmpty, !Screenshots.active else { return }
+        let a = AVAudioSession.sharedInstance()
+        try? a.setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .mixWithOthers])
+        try? a.setActive(true)
+        let u = AVSpeechUtterance(string: t); u.voice = AVSpeechSynthesisVoice(language: "de-DE"); voice.speak(u)
+    }
+    func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
+        if !s.isSpeaking { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
+    }
+}
 
 extension RunSession {
     /// Nach der Ansage Musik wieder laut

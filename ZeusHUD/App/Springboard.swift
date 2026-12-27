@@ -141,6 +141,12 @@ final class HomeStore: ObservableObject {
         if pages.isEmpty { pages = [[]] }
     }
 
+    /// Zugriff über die Kennung: der Platz kann sich ändern oder wegfallen, während der Ordner noch zu sehen ist
+    func binding(_ item: HomeItem) -> Binding<HomeItem> {
+        Binding(get: { self.locate(item.id).map { self.pages[$0.0][$0.1] } ?? item },
+                set: { v in if let l = self.locate(item.id) { self.pages[l.0][l.1] = v } })
+    }
+
     func locate(_ id: UUID) -> (Int, Int)? {
         for p in pages.indices { if let i = pages[p].firstIndex(where: { $0.id == id }) { return (p, i) } }
         return nil
@@ -218,7 +224,7 @@ struct HomeTab: View {
                 }
                 .overlay(alignment: .bottom) { dots.padding(.bottom, covered) }
                 if let f = openFolder, let loc = store.locate(f) {
-                    FolderOverlay(item: $store.pages[loc.0][loc.1], editing: editing) { withAnimation(.spring(response: 0.35)) { openFolder = nil } }
+                    FolderOverlay(item: store.binding(store.pages[loc.0][loc.1]), editing: editing) { withAnimation(.spring(response: 0.35)) { openFolder = nil } }
                         .transition(.opacity.combined(with: .scale(scale: 0.9)))
                 }
             }
@@ -236,9 +242,7 @@ struct HomeTab: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
         }
         .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
-        .onAppear {
-            scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
-        }
+        .modifier(LiveScores(scores: $scores))
         .sheet(isPresented: $adding) { AddToHomeView(page: page).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
@@ -251,7 +255,7 @@ struct HomeTab: View {
                 Button { adding = true } label: {
                     Image(systemName: "plus").font(.system(size: TextScale.f * 17, weight: .bold)).frame(width: 44, height: 44)
                         .background(GlassBackground(shape: Circle()))
-                }
+                }.accessibilityLabel("Etwas hinzufügen")
                 Spacer()
                 Menu {
                     Button("Standard wiederherstellen", role: .destructive) { withAnimation { store.undoable("Startseite zurückgesetzt") { store.resetToDefault() }; page = 0 } }
@@ -419,6 +423,7 @@ struct HomeCell: View {
                             .frame(width: 24, height: 24).background(Circle().fill(Color(white: 0.88)))
                             .shadow(radius: 2)
                     }
+                    .accessibilityLabel("Von der Startseite entfernen")
                     .offset(x: item.isIcon ? 6 : 0, y: -4)
                     .transition(.scale)
                 }
@@ -466,7 +471,7 @@ struct EditGestures: ViewModifier {
         } else {
             content
                 .contextMenu {
-                    Button { withAnimation { editing = true } } label: { Label("Home-Bildschirm bearbeiten", systemImage: "apps.iphone") }
+                    Button { withAnimation { editing = true } } label: { Label("Startseite bearbeiten", systemImage: "apps.iphone") }
                     if item.kind == .widget || item.kind == .heart { sizeButtons }
                     Button(role: .destructive) { withAnimation { store.undoable("Von der Startseite entfernt") { store.remove(item.id) } } } label: { Label("Entfernen", systemImage: "minus.circle") }
                 }
@@ -619,7 +624,7 @@ struct FolderOverlay: View {
                                     } label: {
                                         Image(systemName: "minus").font(.system(size: TextScale.f * 11, weight: .heavy)).foregroundColor(.black)
                                             .frame(width: 22, height: 22).background(Circle().fill(Color(white: 0.88)))
-                                    }.offset(x: 8, y: -4)
+                                    }.accessibilityLabel("\(d.title) aus dem Ordner nehmen").offset(x: 8, y: -4)
                                 }
                             }
                     }
@@ -647,30 +652,45 @@ struct HeartWidget: View {
         if run.running { runCard } else if w.workout.running { workoutCard } else { heart }
     }
 
-    private var heart: some View {
-        Button { Router.shared.open(.uhr) } label: {
-            VStack(spacing: 2) {
-                HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
-                HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Text(w.bpm.map(String.init) ?? "--")
-                        .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 54 : 38), weight: .bold))
-                        .foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.6) : .clear, radius: 10)
-                    Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.glassAccent(pal.accent))
-                }
-                if large {
-                    HStack(spacing: 0) {
-                        mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "Pro", "Tagesform", Hue.day)
-                        mini("figure.walk", w.steps.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
-                        mini("moon.fill", scores.sleepHours.map { "\(comma1($0)) h" } ?? "--", "Schlaf", Hue.sleep)
-                    }
-                    .padding(.vertical, 7).padding(.horizontal, 6)
-                    .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 24, style: .continuous)))
-                    .padding(.horizontal, 6).padding(.top, 4)
-                }
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+    /// Fluselo steht unten rechts neben dem Puls. Eigener Knopf über dem Herz-Knopf, damit ein Tipp auf ihn seine Seite öffnet.
+    private func buddy(_ share: CGFloat, _ most: CGFloat, bubble: Bool) -> some View {
+        GeometryReader { g in
+            FluseloAtHeart(scores: scores, height: min(most, g.size.height * share), bubble: bubble)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
         }
-        .buttonStyle(.plain)
+    }
+
+    private var heart: some View {
+        VStack(spacing: 2) {
+            Button { Router.shared.open(.uhr) } label: { pulse }.buttonStyle(.plain)
+                .overlay { buddy(0.48, 120, bubble: large) }
+            if large { Button { Router.shared.open(.uhr) } label: { values }.buttonStyle(.plain) }
+        }
+    }
+
+    private var pulse: some View {
+        VStack(spacing: 2) {
+            HeartView(style: style, bpm: w.bpm).frame(maxHeight: .infinity)
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(w.bpm.map(String.init) ?? "--")
+                    .font(AppDesign.current.techy ? HUDFont.display(large ? 44 : 32, black: true) : .system(size: TextScale.f * (large ? 54 : 38), weight: .bold))
+                    .foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.6) : .clear, radius: 10)
+                Text("BPM").font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.glassAccent(pal.accent))
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .contentShape(Rectangle())
+    }
+
+    private var values: some View {
+        HStack(spacing: 0) {
+            mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "Pro", "Tagesform", Hue.day)
+            mini("figure.walk", w.steps.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
+            mini("moon.fill", scores.sleepHours.map { "\(comma1($0)) h" } ?? "--", "Schlaf", Hue.sleep)
+        }
+        .padding(.vertical, 7).padding(.horizontal, 6)
+        .background(GlassBackground(shape: RoundedRectangle(cornerRadius: 24, style: .continuous)))
+        .padding(.horizontal, 6).padding(.top, 4)
     }
 
     /// Farbiges Symbol, Wert und Name nebeneinander (in der Glas-Kapsel unter dem Herz)
@@ -679,7 +699,7 @@ struct HeartWidget: View {
             IconChip(symbol: sym, color: Hue.of(c, pal), size: 26)
             VStack(alignment: .leading, spacing: 0) {
                 Text(v).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text).monospacedDigit()
-                Text(l).font(.system(size: TextScale.f * 11)).foregroundColor(Palette.onGlass)
+                Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
             }
             .lineLimit(1).minimumScaleFactor(0.7)
         }
@@ -690,7 +710,7 @@ struct HeartWidget: View {
     private func mini(_ sym: String, _ v: String, _ l: String) -> some View {
         VStack(spacing: 1) {
             Label(v, systemImage: sym).font(.system(size: TextScale.f * 14, weight: .bold)).foregroundColor(Palette.text)
-            Text(l).font(.system(size: TextScale.f * 10)).foregroundColor(Palette.onGlass)
+            Text(l).font(.system(size: TextScale.f * 12)).foregroundColor(Palette.onGlass)
         }
     }
 
@@ -727,6 +747,8 @@ struct HeartWidget: View {
             }
         }
         .buttonStyle(.plain)
+        // Über den drei Werten und der Zeile darunter
+        .overlay { buddy(0.46, 116, bubble: false).padding(.bottom, TextScale.f * 62) }
     }
 }
 
@@ -744,6 +766,7 @@ struct CoachBar: View {
                 Image(systemName: "arrow.up").font(.system(size: TextScale.f * 15, weight: .bold)).foregroundColor(pal.onAccent)
                     .frame(width: 38, height: 38).background(Circle().fill(pal.accent))
             }
+            .accessibilityLabel(ask.isEmpty ? "Coach öffnen" : "Frage abschicken")
         }
         .padding(.leading, 14).padding(.trailing, 6).frame(height: 50)
         .background(GlassBackground(shape: Capsule()))
@@ -757,23 +780,23 @@ struct CoachBar: View {
 }
 
 enum WidgetKind: String, CaseIterable, Codable, Identifiable {
-    case herz, puls, schritte, tagesform, schlaf, gegessen, wasser, level, abenteuer, plan, gewicht
+    case herz, puls, schritte, tagesform, schlaf, gegessen, wasser, level, abenteuer, plan, gewicht, fluselo
     var id: String { rawValue }
     var title: String {
         [.herz: "Dein Tag", .puls: "Puls", .schritte: "Schritte", .tagesform: "Tagesform", .schlaf: "Schlaf", .gegessen: "Gegessen", .wasser: "Wasser",
-         .level: "Level", .abenteuer: "Strecke", .plan: "Trainingsplan", .gewicht: "Gewicht"][self]!
+         .level: "Level", .abenteuer: "Strecke", .plan: "Trainingsplan", .gewicht: "Gewicht", .fluselo: "Mein Fluselo"][self]!
     }
     var symbol: String {
         [.herz: "heart.fill", .puls: "waveform.path.ecg", .schritte: "figure.walk", .tagesform: "sun.max.fill", .schlaf: "moon.fill", .gegessen: "fork.knife",
-         .wasser: "drop.fill", .level: "star.fill", .abenteuer: "mountain.2.fill", .plan: "calendar", .gewicht: "scalemass.fill"][self]!
+         .wasser: "drop.fill", .level: "star.fill", .abenteuer: "mountain.2.fill", .plan: "calendar", .gewicht: "scalemass.fill", .fluselo: "pawprint.fill"][self]!
     }
     var dest: Dest {
         [.herz: .tagesform, .puls: .uhr, .schritte: .statistik, .tagesform: .tagesform, .schlaf: .tagesform, .gegessen: .ernaehrung, .wasser: .ernaehrung,
-         .level: .level, .abenteuer: .level, .plan: .plan, .gewicht: .ernaehrung][self]!
+         .level: .level, .abenteuer: .level, .plan: .plan, .gewicht: .ernaehrung, .fluselo: .buddy][self]!
     }
     var color: Color {
         [.herz: Hue.pulse, .puls: Hue.pulse, .schritte: Hue.steps, .tagesform: Hue.day, .schlaf: Hue.sleep, .gegessen: Hue.food, .wasser: Hue.water,
-         .level: Hue.level, .abenteuer: Hue.distance, .plan: Hue.calories, .gewicht: Hue.weight][self]!
+         .level: Hue.level, .abenteuer: Hue.distance, .plan: Hue.calories, .gewicht: Hue.weight, .fluselo: Dest.buddy.color][self]!
     }
 }
 
@@ -879,6 +902,7 @@ struct WidgetTile: View {
             let kg = n.weights.sorted { $0.date < $1.date }.suffix(30).map(\.kg)
             if kg.count > 1 { HRChart(values: Array(kg), color: c, height: nil).padding(.vertical, 6) } else { Spacer(minLength: 0) }
             big(n.latestKg.map(comma1) ?? "--", "kg")
+        case .fluselo: FluseloWidget(scores: scores, size: size)
         }
     }
 
@@ -914,8 +938,8 @@ struct WidgetTile: View {
     }
 
     private var lastNight: [SleepSegment]? {
-        // Dieselbe Nacht wie bei der Stundenzahl (`Recovery.compute`): alles, was heute geendet hat
-        let s = w.history.sleep.filter { Calendar.current.isDateInToday($0.end) }
+        // Dieselbe Nacht wie bei der Stundenzahl (`Recovery.compute`)
+        let s = w.lastNight
         return s.isEmpty ? nil : s
     }
 
@@ -924,7 +948,9 @@ struct WidgetTile: View {
         let cal = Calendar.current, today = cal.startOfDay(for: Date())
         guard let from = cal.date(byAdding: .day, value: -6, to: today) else { return [] }
         var days = [Double](repeating: 0, count: 7)
-        for b in w.history.steps where b.t >= from {
+        // Von hinten, denn der Verlauf ist nach Zeit sortiert und kann Jahre lang sein
+        for b in w.history.steps.reversed() {
+            if b.t < from { break }
             let i = cal.dateComponents([.day], from: from, to: cal.startOfDay(for: b.t)).day ?? 0
             if days.indices.contains(i) { days[i] += Double(b.steps) }
         }

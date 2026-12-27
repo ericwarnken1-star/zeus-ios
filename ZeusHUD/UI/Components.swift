@@ -205,7 +205,7 @@ struct SectionTitle: View {
                 Text(text).font(HUDFont.mono(11)).tracking(3).textCase(.uppercase).foregroundColor(pal.accent)
                 Rectangle().fill(pal.accent.opacity(0.25)).frame(height: 1)
             }
-            .padding(.top, 8)
+            .padding(.top, 8).accessibilityElement(children: .combine).accessibilityAddTraits(.isHeader)
         } else {
             // Abschnitt wie in iOS: normale Schreibweise, fett, ohne Linien
             Text(text).font(.system(size: TextScale.f * 20, weight: .bold)).foregroundColor(Palette.text)
@@ -257,7 +257,7 @@ struct HUDButtonStyle: ButtonStyle {
     var filled = false
     var active = false
     @ViewBuilder func makeBody(configuration: Configuration) -> some View {
-        if AppDesign.current.techy { cyber(configuration) } else { modern(configuration) }
+        if AppDesign.current.techy { cyber(configuration).modifier(DimDisabled()) } else { modern(configuration).modifier(DimDisabled()) }
     }
 
     /// Bei einer Zeile eine Kapsel, bei zwei Zeilen ein abgerundetes Rechteck
@@ -301,6 +301,12 @@ struct HUDButtonStyle: ButtonStyle {
             .shadow(color: pal.accent.opacity(filled || active ? 0.4 : 0), radius: 10)
             .opacity(configuration.isPressed ? 0.6 : 1)
     }
+}
+
+/// Gesperrte Knöpfe blasser zeigen, sonst sieht es aus, als ob sie nichts tun
+struct DimDisabled: ViewModifier {
+    @Environment(\.isEnabled) private var on
+    func body(content: Content) -> some View { content.opacity(on ? 1 : 0.5) }
 }
 
 /// Fläche eines Knopfes im neuen Stil

@@ -83,8 +83,7 @@ final class LiveWorkout {
         let t = Date().addingTimeInterval(-elapsed)
         if abs(t.timeIntervalSince(timerStart)) > 1 { timerStart = t }
         let age = UserDefaults.standard.object(forKey: "zeus.age") as? Int ?? 30
-        let p = Double(bpm ?? 0) / Double(max(1, 220 - age))
-        let z = bpm == nil ? 0 : p < 0.6 ? 1 : p < 0.7 ? 2 : p < 0.8 ? 3 : p < 0.9 ? 4 : 5
+        let z = bpm.map { PulseMath.zone($0, age: age) } ?? 0
         return State(timerStart: timerStart, elapsed: elapsed, paused: paused, bpm: bpm, zone: z,
                      meters: meters.map { ($0 / 10).rounded(.down) * 10 }, speed: speed, kcal: Int(kcal))
     }

@@ -35,7 +35,7 @@ final class HealthReader: ObservableObject {
 
     @MainActor
     func load(days: Int) async {
-        loading = true; info = "Lese Apple Health…"
+        loading = true; info = "Lese Apple Health …"
         defer { loading = false }
         do {
             try await HealthExporter.shared.requestAuthorization()
@@ -54,10 +54,10 @@ final class HealthReader: ObservableObject {
             spo2 = try await ox.map { Day(day: $0.day, value: $0.avg * 100) }
             sleep = try await sl
             info = steps.isEmpty && heart.isEmpty && sleep.isEmpty
-                ? "Keine Daten gefunden. In Health unter Profil → Apps → DigiFit das Lesen erlauben."
+                ? "Keine Daten gefunden. Erlaube das Lesen in der App Health unter Profil › Apps › DigiFit."
                 : "Aus Apple Health: alle Quellen (iPhone, Uhr, andere Apps)."
         } catch {
-            info = "Apple Health: \(error.localizedDescription)"
+            info = "Apple Health: \(HealthExporter.text(error))"
         }
     }
 
@@ -117,7 +117,7 @@ final class HealthReader: ObservableObject {
             default: stage = nil
             }
             guard let stage else { continue }
-            let night = cal.startOfDay(for: s.endDate)
+            let night = SleepSegment.night(s.endDate)
             guard night >= start else { continue }
             let src = s.sourceRevision.source.bundleIdentifier
             nights[night, default: [:]][src, default: [:]][stage, default: 0] += s.endDate.timeIntervalSince(s.startDate) / 3600

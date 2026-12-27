@@ -374,7 +374,7 @@ struct BPReviewView: View {
                             .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                     }
                     Button("Speichern") { save() }.buttonStyle(HUDButtonStyle(filled: true))
-                        .disabled(values == nil || busy || saving).opacity(values == nil || busy || saving ? 0.5 : 1)
+                        .disabled(values == nil || busy || saving)
                 }.padding(16)
             }
         }

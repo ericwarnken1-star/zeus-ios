@@ -132,7 +132,7 @@ final class MealPlans: ObservableObject {
             struct R: Decodable { var note: String?; var meals: [PlanMeal] }
             let people = prefs.people
             let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
-            let titles = Array(Set((week?.meals ?? []).map(\.title))).prefix(40)
+            let titles = (week?.meals ?? []).map(\.title).once().prefix(40)
             let data = try await ask(["mode": "plan", "start": f.string(from: start), "avoid": Array(titles)], note: Self.withPantry(prefs.note, Pantry.shared.state.items))
             let r = try JSONDecoder().decode(R.self, from: data)
             week = MealWeek(start: start, people: people, note: r.note ?? "", meals: r.meals)
@@ -147,7 +147,7 @@ final class MealPlans: ObservableObject {
         run("\(day).\(meal.rawValue)") { [self] in
             struct R: Decodable { var meal: PlanMeal }
             guard let w = week else { return }
-            var body: [String: Any] = ["mode": "swap", "day": day, "meal": meal.rawValue, "have": Array(Set(w.meals.map(\.title))), "pantry": Self.items(w, recipes).map(\.name)]
+            var body: [String: Any] = ["mode": "swap", "day": day, "meal": meal.rawValue, "have": w.meals.map(\.title).once(), "pantry": Self.items(w, recipes).map(\.name)]
             if let kcal { body["target"] = Int(kcal) }
             let data = try await ask(body, people: w.people)
             let new = try JSONDecoder().decode(R.self, from: data).meal
@@ -185,7 +185,7 @@ final class MealPlans: ObservableObject {
         run("recipe") { [self] in
             struct R: Decodable { var meal: PlanMeal }
             let w = wish.trimmingCharacters(in: .whitespacesAndNewlines)
-            let body: [String: Any] = ["mode": "swap", "day": 0, "meal": kind.rawValue, "have": Array(Set(recipes.map(\.title)).prefix(40)), "pantry": Array(items.map(\.name).prefix(80))]
+            let body: [String: Any] = ["mode": "swap", "day": 0, "meal": kind.rawValue, "have": Array(recipes.map(\.title).once().prefix(40)), "pantry": Array(items.map(\.name).prefix(80))]
             let data = try await ask(body, people: people, note: String((w.isEmpty ? prefs.note : w).prefix(300)))
             let m = try JSONDecoder().decode(R.self, from: data).meal
             let new = Recipe(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal)
