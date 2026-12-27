@@ -37,7 +37,7 @@ struct RecentFoods: View {
             Button { pick(f) } label: {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(f.name).font(HUDFont.body(16)).foregroundColor(Palette.text).lineLimit(1)
-                    Text((e != nil ? "Eingetragen · " : "") + "\(fmtGrams(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.body(13)).foregroundColor(e != nil ? Palette.green : Palette.dim)
+                    Text((e != nil ? "Eingetragen · " : "") + "\(fmtGrams(f.grams)) g · \(Int(f.kcal).formatted()) kcal").font(HUDFont.body(13)).foregroundColor(e != nil ? Palette.green : Palette.dim)
                 }
                 .frame(maxWidth: .infinity, minHeight: 54, alignment: .leading).contentShape(Rectangle())
             }
@@ -79,7 +79,7 @@ struct EditFoodView: View {
                     Text("Pro 100 g: \(Int(food.kcal100)) kcal").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     HStack {
                         TextField("Gramm", text: $text).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 110)
-                        Text("g  =  \(Int(food.kcal100 * min(g, 9_999) / 100)) kcal").font(HUDFont.display(17)).foregroundColor(Palette.text)
+                        Text("g  =  \(Int(food.kcal100 * min(g, 9_999) / 100).formatted()) kcal").font(HUDFont.display(17)).foregroundColor(Palette.text)
                     }
                     HStack(spacing: 8) {
                         Button("−10 g") { set(g - 10) }.disabled(g <= 10)

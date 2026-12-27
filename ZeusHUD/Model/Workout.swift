@@ -154,13 +154,13 @@ final class WorkoutSession: ObservableObject {
             Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
             XP.shared.workout(minutes: secs / 60, meters: dist ?? 0)
             let mins = Int(secs / 60)
-            self.result = "Gespeichert: \(mins) min, \(Int(energy)) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
+            self.result = "Gespeichert: \(mins) min, \(Int(energy).formatted()) kcal" + (self.avgHR.map { ", Ø \($0) BPM" } ?? "")
             if notify { Notifier.shared.post("Training gespeichert", self.result, id: "workout") }
             do {
                 try await HealthExporter.shared.saveWorkout(kind: sp.hk, start: s, end: end, kcal: energy, meters: dist, hr: hrSamples, distanceType: sp.distanceType, pauses: breaks)
                 self.result += ". Auch in Apple Health."
             } catch {
-                self.result += ". Apple Health hat es nicht angenommen (\(error.localizedDescription)), in DigiFit ist es gespeichert."
+                self.result += ". Apple Health hat es nicht angenommen (\(HealthExporter.text(error))), in DigiFit ist es gespeichert."
             }
         }
     }

@@ -8,6 +8,7 @@ struct AddWaterIntent: AppIntent {
     @Parameter(title: "Milliliter", default: 250) var ml: Int
 
     @MainActor func perform() async throws -> some IntentResult & ProvidesDialog {
+        let ml = min(3000, max(1, ml))
         NutritionStore.shared.addWater(Double(ml))
         let total = Int(NutritionStore.shared.waterMl(on: Date()))
         return .result(dialog: "\(ml) ml eingetragen. Heute bisher \(total) ml.")

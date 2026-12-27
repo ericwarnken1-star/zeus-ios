@@ -58,7 +58,7 @@ enum Social {
         switch metric {
         case "distance_m": return String(format: "%.1f km", locale: german, v / 1000)
         case "workout_minutes": return "\(Int(v)) min"
-        case "kcal": return "\(Int(v)) kcal"
+        case "kcal": return "\(Int(v).formatted()) kcal"
         default: return Int(v).formatted(.number.locale(german))
         }
     }

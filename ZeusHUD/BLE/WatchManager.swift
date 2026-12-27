@@ -667,7 +667,7 @@ final class WatchManager: NSObject, ObservableObject {
                     Notifier.shared.post("Apple Health aktualisiert", r, id: "health", minGap: 600)
                 }
             } catch {
-                self.healthInfo = "Apple Health: \(error.localizedDescription)"
+                self.healthInfo = "Apple Health: \(HealthExporter.text(error))"
             }
         }
     }

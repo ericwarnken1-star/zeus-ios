@@ -85,7 +85,7 @@ final class Plans: ObservableObject {
             raw.append(300)
             let detail = w.1 > 0 ? "\(w.2)× \(w.0 >= 60 ? "\(w.0 / 60) min" : "\(w.0) s") laufen, \(w.1 >= 60 ? "\(w.1 / 60) min" : "\(w.1) s") gehen" : "\(w.0 / 60) min am Stück laufen"
             for d in 1...3 {
-                s.append(PlanSession(id: "c25k.\(i + 1).\(d)", week: i + 1, title: "Woche \(i + 1) · Lauf \(d)", detail: detail + ". Davor und danach 5 min gehen. Sprachansage sagt dir, wann du wechselst.", kind: .run, intervalsRaw: raw))
+                s.append(PlanSession(id: "c25k.\(i + 1).\(d)", week: i + 1, title: "Woche \(i + 1) · Lauf \(d)", detail: detail + ". Davor und danach 5 min gehen. Die Sprachansage sagt dir, wann du wechselst.", kind: .run, intervalsRaw: raw))
             }
         }
         return TrainingPlan(id: "c25k", name: "Couch zu 5 km", goal: "In 8 Wochen 30 Minuten am Stück laufen", weeks: 8, sessions: s)

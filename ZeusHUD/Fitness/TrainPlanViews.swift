@@ -703,5 +703,5 @@ struct TrainPlayerView: View {
 private struct FinishedInfo: View {
     @ObservedObject var workout: WorkoutSession
     let kcal: Double
-    var body: some View { Text(workout.result.isEmpty ? "\(Int(kcal)) kcal" : workout.result).font(HUDFont.body(17)).foregroundColor(Palette.text).multilineTextAlignment(.center) }
+    var body: some View { Text(workout.result.isEmpty ? "\(Int(kcal).formatted()) kcal" : workout.result).font(HUDFont.body(17)).foregroundColor(Palette.text).multilineTextAlignment(.center) }
 }

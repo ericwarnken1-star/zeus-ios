@@ -104,7 +104,7 @@ struct MealPhotoView: View {
                             }
                         }
                         let total = items.filter { keep.contains($0.id) }.reduce(0.0) { $0 + $1.kcal100 * $1.grams / 100 }
-                        Button("\(keep.count) eintragen · \(Int(total)) kcal") { save() }
+                        Button("\(keep.count) eintragen · \(Int(total).formatted()) kcal") { save() }
                             .buttonStyle(HUDButtonStyle(filled: true)).disabled(keep.isEmpty)
                     }
                     Button("Neues Foto") { camera = true }.buttonStyle(HUDButtonStyle())

@@ -44,6 +44,18 @@ final class HealthExporter {
         try await store.requestAuthorization(toShare: writeTypes, read: HealthReader.readTypes)
     }
 
+    /// Meldungen von HealthKit sind englisch, die häufigen deshalb selbst übersetzt
+    static func text(_ e: Error) -> String {
+        guard let h = e as? HKError else { return e.localizedDescription }
+        switch h.code {
+        case .errorAuthorizationDenied, .errorAuthorizationNotDetermined: return "Erlaubnis fehlt: App Health › dein Profil › Apps › DigiFit"
+        case .errorDatabaseInaccessible: return "das iPhone ist gesperrt"
+        case .errorHealthDataUnavailable, .errorHealthDataRestricted: return "auf diesem Gerät nicht verfügbar"
+        default: return e.localizedDescription
+        }
+    }
+    static func denied(_ e: Error) -> Bool { (e as? HKError)?.code == .errorAuthorizationDenied }
+
     private var lastExportKey = "zeus.health.lastExport"
     var lastExport: Date? {
         get { UserDefaults.standard.object(forKey: lastExportKey) as? Date }

@@ -270,7 +270,7 @@ final class Router: ObservableObject {
         case .gps, .training, .essen, .fotoEssen: cover = d
         case .wasser:
             NutritionStore.shared.addWater(250)
-            flash("💧 250 ml eingetragen")
+            flash("250 ml Wasser eingetragen") { NutritionStore.shared.undoWater() }
         case .coach: select(tab: 3)
         case .ernaehrung: select(tab: 2)
         default:

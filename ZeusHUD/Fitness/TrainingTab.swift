@@ -135,7 +135,6 @@ struct MiniPlayer: View {
     @State private var ask = false
     @State private var timer: Timer?
     @State private var kcal = 0.0
-    private let voice = AVSpeechSynthesizer()
 
     private var step: MiniStep { workout.steps[min(index, workout.steps.count - 1)] }
     private var ex: Exercise { Catalog.exercise(step.exercise) }
@@ -160,7 +159,7 @@ struct MiniPlayer: View {
                 if finished {
                     Spacer()
                     Text("Geschafft!").font(HUDFont.display(36, black: true)).foregroundColor(Palette.green).shadow(color: Palette.green, radius: 12)
-                    Text(w.workout.result.isEmpty ? "\(Int(kcal)) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
+                    Text(w.workout.result.isEmpty ? "\(Int(kcal).formatted()) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
                     Spacer()
                 } else {
                     Text(ex.name).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
@@ -194,9 +193,7 @@ struct MiniPlayer: View {
         .onDisappear { timer?.invalidate() }
     }
 
-    private func say(_ s: String) {
-        let u = AVSpeechUtterance(string: s); u.voice = AVSpeechSynthesisVoice(language: "de-DE"); voice.speak(u)
-    }
+    private func say(_ s: String) { Speaker.shared.say(s) }
 
     private func start() {
         if index == 0 && left == step.seconds && !w.workout.running {
@@ -206,6 +203,7 @@ struct MiniPlayer: View {
         } else if w.workout.paused { w.workout.togglePause() }
         running = true
         UIApplication.shared.isIdleTimerDisabled = true
+        timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in tick() }
     }
     private func pause() { running = false; timer?.invalidate(); if !w.workout.paused { w.workout.togglePause() } }
@@ -271,7 +269,7 @@ struct GymView: View {
                             if busy { ProgressView().tint(pal.accent) }
                             if !matches.isEmpty {
                                 Label2(text: "Erkannt (\(source))")
-                                if !tip.isEmpty { Text("✨ " + tip).font(HUDFont.body(15)).foregroundColor(Palette.text) }
+                                if !tip.isEmpty { Label(tip, systemImage: "sparkles").font(HUDFont.body(15)).foregroundColor(Palette.text) }
                                 if let best = matches.first?.equipment { result(best) }
                             } else if !busy {
                                 Text("Nicht sicher erkannt. Wähl das Gerät unten aus der Liste.").font(HUDFont.body(14)).foregroundColor(Palette.amber)

@@ -345,7 +345,7 @@ struct ImportView: View {
                 let r = try await HealthImporter.importAll(into: w, years: years) { status = "Lese \($0) …" }
                 let since = r.firstDate.map { " seit \($0.formatted(date: .abbreviated, time: .omitted))" } ?? ""
                 status = "Fertig\(since): \(r.hr) Stunden Puls, \(r.steps) Stunden Schritte, \(r.sleep) Schlafabschnitte, \(r.spo2) SpO₂, \(r.resting) Ruhepuls, \(r.weights) Gewichtswerte, \(r.workouts) neue Trainings."
-            } catch { status = "Apple Health: \(error.localizedDescription)" }
+            } catch { status = "Apple Health: \(HealthExporter.text(error))" }
         }
     }
 
@@ -376,7 +376,7 @@ struct ImportView: View {
                     var note = String(format: "%@: %.2f km, %d min gespeichert", locale: german, t.name, meters / 1000, Int(e.timeIntervalSince(s) / 60))
                     do {
                         try await HealthExporter.shared.saveWorkout(kind: t.sport.hk, start: s, end: e, kcal: kcal, meters: meters, hr: t.hr, route: t.points, distanceType: t.sport.distanceType)
-                    } catch { note += ", aber nicht in Apple Health (\(error.localizedDescription))" }
+                    } catch { note += ", aber nicht in Apple Health (\(HealthExporter.text(error)))" }
                     notes.append(note)
                 } else if ext == "fit" {
                     notes.append("\(url.lastPathComponent): FIT-Dateien bitte in Garmin Connect oder Strava als GPX oder TCX exportieren.")

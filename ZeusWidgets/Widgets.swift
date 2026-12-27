@@ -111,7 +111,7 @@ struct StepsView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Label("\(e.s.steps ?? 0) Schritte", systemImage: "figure.walk").font(.system(size: 13, weight: .semibold))
                 Gauge(value: min(1, frac)) { EmptyView() }.gaugeStyle(.accessoryLinearCapacity)
-                Text("\(Int(e.s.kcal ?? 0)) kcal gegessen · \(Int(e.s.water ?? 0)) ml").font(.system(size: 11)).lineLimit(1)
+                Text("\(Int(e.s.kcal ?? 0).formatted()) kcal gegessen · \(Int(e.s.water ?? 0).formatted()) ml").font(.system(size: 11)).lineLimit(1)
             }
         default:
             VStack(alignment: .leading, spacing: 6) {
@@ -119,7 +119,7 @@ struct StepsView: View {
                 Text("\(e.s.steps ?? 0)").font(.system(size: 30, weight: .heavy, design: .rounded)).foregroundColor(.white).minimumScaleFactor(0.6)
                 ProgressView(value: min(1, frac)).tint(.green)
                 Spacer(minLength: 0)
-                Text("\(Int(e.s.kcal ?? 0)) / \(Int(e.s.kcalGoal ?? 0)) kcal").font(.system(size: 12)).foregroundColor(.white.opacity(0.8))
+                Text("\(Int(e.s.kcal ?? 0).formatted()) / \(Int(e.s.kcalGoal ?? 0).formatted()) kcal").font(.system(size: 12)).foregroundColor(.white.opacity(0.8))
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }

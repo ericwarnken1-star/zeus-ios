@@ -57,7 +57,7 @@ final class HealthReader: ObservableObject {
                 ? "Keine Daten gefunden. In Health unter Profil → Apps → DigiFit das Lesen erlauben."
                 : "Aus Apple Health: alle Quellen (iPhone, Uhr, andere Apps)."
         } catch {
-            info = "Apple Health: \(error.localizedDescription)"
+            info = "Apple Health: \(HealthExporter.text(error))"
         }
     }
 

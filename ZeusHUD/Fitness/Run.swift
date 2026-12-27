@@ -257,7 +257,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
                 try await HealthExporter.shared.saveWorkout(kind: k.hk, start: s, end: end, kcal: energy, meters: dist, hr: samples, route: pts, distanceType: k.distanceType, pauses: breaks)
                 self.result += "\nAuch in Apple Health, mit Karte."
             } catch {
-                self.result += "\nApple Health hat es nicht angenommen (\(error.localizedDescription)). In DigiFit ist es gespeichert."
+                self.result += "\nApple Health hat es nicht angenommen (\(HealthExporter.text(error))). In DigiFit ist es gespeichert."
             }
         }
     }
@@ -501,6 +501,23 @@ struct RunView: View {
     }
 }
 
+
+/// Ansagen für Mini-Workouts: auch bei stummem iPhone, Musik wird nur kurz leiser statt anzuhalten
+final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
+    static let shared = Speaker()
+    private let voice = AVSpeechSynthesizer()
+    override init() { super.init(); voice.delegate = self }
+    func say(_ t: String) {
+        guard !t.isEmpty, !Screenshots.active else { return }
+        let a = AVAudioSession.sharedInstance()
+        try? a.setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .mixWithOthers])
+        try? a.setActive(true)
+        let u = AVSpeechUtterance(string: t); u.voice = AVSpeechSynthesisVoice(language: "de-DE"); voice.speak(u)
+    }
+    func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
+        if !s.isSpeaking { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
+    }
+}
 
 extension RunSession {
     /// Nach der Ansage Musik wieder laut

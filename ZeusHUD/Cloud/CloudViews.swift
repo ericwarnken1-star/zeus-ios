@@ -171,7 +171,7 @@ struct AccountView: View {
     private func format(_ v: Double) -> String {
         switch metric {
         case "workout_minutes": return "\(Int(v)) min"
-        case "kcal": return "\(Int(v)) kcal"
+        case "kcal": return "\(Int(v).formatted()) kcal"
         default: return Int(v).formatted(.number.locale(german))
         }
     }

@@ -133,7 +133,7 @@ struct MealPlanView: View {
             HStack(alignment: .firstTextBaseline) {
                 Text(MealPlans.date(w, day).formatted(longDay)).font(HUDFont.display(17)).foregroundColor(Palette.text)
                 Spacer()
-                MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal })) kcal")
+                MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal }).formatted(.number.locale(german))) kcal")
             }
             ForEach(meals) { MealCard(week: w, meal: $0) }
             ForEach(plans.prefs.meals.filter { k in !meals.contains { $0.kind == k } }) { k in
@@ -199,7 +199,7 @@ private struct MealCard: View {
                     HStack(spacing: 12) {
                         IconChip(symbol: l.symbol, color: Hue.of(l.color, pal), size: 38)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("\(meal.kind.label) · \(meal.minutes) min · \(Int(meal.kcal)) kcal").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                            Text("\(meal.kind.label) · \(meal.minutes) min · \(Int(meal.kcal).formatted()) kcal").font(HUDFont.body(14)).foregroundColor(Palette.dim)
                             Text(meal.title).font(HUDFont.body(18, bold: true)).foregroundColor(Palette.text).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
                         }
                         Spacer(minLength: 0)
