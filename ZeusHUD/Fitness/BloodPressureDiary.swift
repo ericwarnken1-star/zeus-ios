@@ -177,9 +177,9 @@ struct BPDiaryView: View {
                         PhotosPicker(selection: $picked, matching: .images) { Text("Aus Fotos") }.buttonStyle(HUDButtonStyle())
                         Button("Von Hand") { draft = BPDraft(photo: nil) }.buttonStyle(HUDButtonStyle())
                     }
-                    Text("Am besten klappt es, wenn die Anzeige das Bild gut ausfüllt und nichts spiegelt. Das Foto wird nur auf deinem iPhone ausgewertet und nicht gespeichert.")
-                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     if diary.entries.isEmpty {
+                        Text("Am besten klappt es, wenn die Anzeige das Bild gut ausfüllt und nichts spiegelt. Das Foto wird nur auf deinem iPhone ausgewertet und nicht gespeichert.")
+                            .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         Panel { Text("Noch keine Messung. Mach ein Foto von der Anzeige, dann übernimmt DigiFit die Werte.").font(HUDFont.body(16)).foregroundColor(Palette.text) }
                     } else { overview }
                     BPReminderPanel()

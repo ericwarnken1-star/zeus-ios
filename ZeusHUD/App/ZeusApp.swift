@@ -197,12 +197,13 @@ enum Screenshots {
         case let a where SettingsArea(rawValue: a) != nil: NavigationStack { SettingsAreaView(area: SettingsArea(rawValue: a) ?? .setApp) }
         case "nachtragen": NavigationStack { AddWorkoutView() }.environment(\.pageTint, Dest.nachtragen.pageTint)
         case "level": NavigationStack { LevelView() }
-        case "wellness": NavigationStack { WellnessView() }
+        case "wellness": NavigationStack { WellnessView(tab: UserDefaults.standard.integer(forKey: "wellness.tab")) }
         case "blutdruck": NavigationStack { BPDiaryView() }
         case "blutdruck-pdf": BPPDFView(list: BPDiary.shared.entries)
         case "blutdruck-erinnerung": ZStack { HUDBackground(); BPReminderPanel().padding(16) }
         case "blutdruck-foto": BPReviewView(draft: BPDraft(photo: UserDefaults.standard.string(forKey: "bp.photo").flatMap { UIImage(contentsOfFile: $0) }))
         case "werte": NavigationStack { ValuesView(tab: UserDefaults.standard.integer(forKey: "werte.tab")) }.environment(\.pageTint, Dest.werte.pageTint)
+        case "arzttermin": DoctorView().environment(\.pageTint, Dest.werte.pageTint)
         case "werte-verlauf": LabDetailView(s: LabStore.shared.series.first { $0.last.v.id == "ldl" }!)
         case "werte-pruefen": LabReviewView(d: LabDraft.sample)
         case "buddy": NavigationStack { FluseloBuddyView() }.environment(\.pageTint, Dest.buddy.pageTint)

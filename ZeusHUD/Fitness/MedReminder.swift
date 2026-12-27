@@ -27,7 +27,10 @@ enum MedReminder {
     private static func content(_ m: Medication, _ mins: Int) -> UNMutableNotificationContent {
         let c = UNMutableNotificationContent()
         c.title = "💊 \(m.name)"
-        c.body = m.dose.isEmpty ? "Zeit für \(m.name)." : "Zeit für \(m.name): \(m.dose)"
+        // Ohne Datum, denn diese Mitteilung wiederholt sich jeden Tag mit demselben Text
+        var left = ""
+        if let s = Wellness.shared.stock(m), s.low { left = m.stock == 0 ? "\nDie Packung ist leer." : "\nNoch \(MedStock.num(m.stock ?? 0)) Stück in der Packung." }
+        c.body = (m.dose.isEmpty ? "Zeit für \(m.name)." : "Zeit für \(m.name): \(m.dose)") + left
         c.sound = .default
         c.categoryIdentifier = category
         c.userInfo = ["med": m.id.uuidString, "mins": mins]

@@ -312,10 +312,9 @@ struct CoachTab: View {
 
     private func bubble(_ m: CoachMessage) -> some View {
         let mine = m.role == "user"
-        let text: Text = (try? AttributedString(markdown: m.text, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))).map { Text($0) } ?? Text(m.text)
         return HStack {
             if mine { Spacer(minLength: 40) }
-            text.font(HUDFont.body(15)).foregroundColor(Palette.text)
+            Group { if mine { Text(m.text).font(HUDFont.body(15)).foregroundColor(Palette.text) } else { CoachText(text: m.text) } }
                 .padding(10)
                 .background(mine ? pal.accent.opacity(0.22) : Palette.panel)
                 .overlay(ChamferShape(cut: 8).stroke(pal.accent.opacity(mine ? 0.6 : 0.3), lineWidth: 1))

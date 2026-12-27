@@ -1,6 +1,9 @@
 import SwiftUI
 import Charts
 
+/// Welche Karte die Statistik zuerst zeigen soll, z. B. nach einem Tipp in „Meine Werte“
+@MainActor enum StatsStart { static var card: String? }
+
 /// Wochen- und Monats-Statistik aus dem Verlauf der Uhr.
 struct StatsView: View {
     @EnvironmentObject var w: WatchManager
@@ -85,7 +88,7 @@ struct StatsView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            ScrollView {
+            ScrollViewReader { proxy in ScrollView {
                 VStack(spacing: 14) {
                     HStack {
                         Text("Statistik").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
@@ -112,6 +115,7 @@ struct StatsView: View {
                             RuleMark(y: .value("Ziel", Double(StepGoal.value))).lineStyle(StrokeStyle(lineWidth: 1.5, dash: [5, 5])).foregroundStyle(Palette.text.opacity(0.55))
                         }
                     }
+                    if !fromHealth { SleepNights().id("Nacht") }
                     card("Schlaf", "moon.fill", Hue.sleep, empty: sleep.isEmpty, average: avgText(sleepHoursPerNight, digits: 1), unit: "Stunden pro Nacht",
                          best: sleepHoursPerNight.max().map { ("Längste Nacht", number($0, 1) + " h") }) {
                         Chart(sleep) { d in
@@ -143,12 +147,19 @@ struct StatsView: View {
                 }
                 .padding(16)
                 .frame(maxWidth: 480).frame(maxWidth: .infinity)
-            }
+            }.onAppear { start(proxy) } }
         }
         .onAppear { compute() }
         .onChange(of: [w.history.hr.last?.t, w.history.steps.last?.t, w.history.sleep.last?.end, w.history.spo2.last?.t]) { _ in if !fromHealth { compute() } }
     }
 
+    private func start(_ proxy: ScrollViewProxy) {
+        guard var card = StatsStart.card else { return }
+        StatsStart.card = nil
+        if card == "Schlaf", !w.history.sleep.isEmpty { card = "Nacht" }
+        // Erst wenn die Seite hereingeschoben und aufgebaut ist
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { withAnimation { proxy.scrollTo(card, anchor: .top) } }
+    }
     private func reload() {
         compute()
         guard fromHealth else { return }
@@ -222,6 +233,6 @@ struct StatsView: View {
                         .frame(height: 170)
                 }
             }
-        }
+        }.id(title)
     }
 }
