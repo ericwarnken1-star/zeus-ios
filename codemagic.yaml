@@ -15,7 +15,8 @@ workflows:
       events:
         - push
       branch_patterns:
-        - pattern: main
+        # testversion: fürs eigene iPhone, solange auf main noch die eingereichte Version liegt
+        - pattern: '{main,testversion}'
     scripts:
       - name: App Store Connect vorbereiten
         script: |
@@ -61,6 +62,8 @@ workflows:
           security find-identity -v -p codesigning "$KC"
           IDENT=$(cat "$SIGN_DIR/identity")
           PROFILES=$(python3 -c "import json,sys;print(''.join('<key>%s</key><string>%s</string>'%kv for kv in json.load(open(sys.argv[1])).items()))" "$SIGN_DIR/profiles.json")
+          # Was von testversion kommt, nimmt Apple nur für interne Tests an, es kann nicht in den App Store
+          if [ "$CM_BRANCH" = testversion ]; then NUR_INTERN="<true/>"; else NUR_INTERN="<false/>"; fi
           cat > ExportOptions.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -73,6 +76,7 @@ workflows:
             <key>provisioningProfiles</key><dict>${PROFILES}</dict>
             <key>manageAppVersionAndBuildNumber</key><false/>
             <key>uploadSymbols</key><true/>
+            <key>testFlightInternalTestingOnly</key>${NUR_INTERN}
           </dict></plist>
           PLIST
           xcodebuild -exportArchive -archivePath build/DigiFit.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath build/export \
@@ -90,6 +94,7 @@ workflows:
               app-store-connect publish --path "$IPA"
           fi
           echo "Hochgeladen. Apple prüft den Build jetzt (meist 5–20 Minuten)."
+          if [ "$CM_BRANCH" = testversion ]; then ASC_KEY_ID="$KID" ASC_ISSUER_ID="$ISS" python3 scripts/asc_tester.py || true; fi
     artifacts:
       - archive.log
       - export.log
