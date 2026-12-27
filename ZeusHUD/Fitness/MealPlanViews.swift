@@ -135,6 +135,7 @@ struct MealPlanView: View {
                 Spacer()
                 MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal }).formatted(.number.locale(german))) kcal")
             }
+            if Calendar.current.isDateInToday(MealPlans.date(w, day)) { AfterTrainingCard() }
             ForEach(meals) { MealCard(week: w, meal: $0) }
             ForEach(plans.prefs.meals.filter { k in !meals.contains { $0.kind == k } }) { k in
                 Button(plans.busy == "\(day).\(k.rawValue)" ? "Sucht …" : "\(k.label): Vorschlag holen") { needLogin { plans.swap(day: day, meal: k) } }

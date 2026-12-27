@@ -186,6 +186,10 @@ struct LoggedWorkout: Codable, Identifiable {
 }
 
 enum WorkoutLog {
+    /// Ein Training ist dazugekommen oder gelöscht
+    static let changed = Notification.Name("workouts.changed")
+    private static func save(_ l: [LoggedWorkout]) { Storage.save(l, "workouts.json"); NotificationCenter.default.post(name: changed, object: nil) }
+
     static func all() -> [LoggedWorkout] { Storage.load("workouts.json", as: [LoggedWorkout].self) ?? [] }
     /// Trainings von heute. Wird bei jedem Pulswert gebraucht, deshalb nur neu gelesen, wenn sich die Datei oder der Tag geändert hat.
     static func today() -> [LoggedWorkout] {
@@ -204,10 +208,10 @@ enum WorkoutLog {
         list.append(w)
         // Nachgetragenes liegt zwischen den anderen
         if manual { list.sort { $0.start < $1.start } }
-        Storage.save(list, "workouts.json")
+        save(list)
     }
 
-    static func remove(_ w: LoggedWorkout) { Storage.save(all().filter { $0.id != w.id }, "workouts.json") }
+    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }) }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.
@@ -220,7 +224,7 @@ enum WorkoutLog {
             starts[m, default: []].append(w.start)
             return true
         }
-        if !fresh.isEmpty { Storage.save((list + fresh).sorted { $0.start < $1.start }, "workouts.json") }
+        if !fresh.isEmpty { save((list + fresh).sorted { $0.start < $1.start }) }
         return Array(fresh)
     }
 }

@@ -56,8 +56,10 @@ struct TrainPlanCard: View {
     @EnvironmentObject private var w: WatchManager
     @ObservedObject private var train = TrainPlans.shared
     @ObservedObject private var plans = Plans.shared
+    @ObservedObject private var tune = TuneStore.shared
     @Environment(\.palette) private var pal
     @State private var day: TrainDay?
+    @State private var hint: Tune.Hint?
     var leave: () -> Void = {}
 
     var body: some View {
@@ -68,7 +70,12 @@ struct TrainPlanCard: View {
                 if train.busy == "plan" { HeroLine(text: "Die KI stellt gerade deinen Plan zusammen …") }
                 else if p == nil { HeroLine(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht: Die KI baut deinen Plan für 58 Ziele, von Bodybuilding bis Halbmarathon.") }
                 else if over { HeroLine(text: "Dein Plan ist vorbei. Zeit für einen neuen.") }
-                else if let n { HeroLine(text: when(n.date ?? Date()), dim: true); HeroLine(text: n.title) }
+                else if let n {
+                    HeroLine(text: when(n.date ?? Date()), dim: true); HeroLine(text: n.title)
+                    if let hint, tune.trainingOn, let p, (n.date ?? Date()) <= Date(), case .guided(let week, let d) = n.kind {
+                        HeroLine(text: Tune.cardHint(hint, easy: TrainRules.session(p, week, d)?.hard == "leicht"), dim: true)
+                    }
+                }
                 else if plans.activeID != "kt" { HeroLine(text: "Dein Plan wartet. Du kannst ihn jederzeit fortsetzen.") }
                 else { HeroLine(text: "Plan geschafft! Such dir den nächsten aus.") }
                 if let n, case .guided(let week, let d) = n.kind, train.busy.isEmpty, !over {
@@ -77,6 +84,7 @@ struct TrainPlanCard: View {
                 Button(p == nil ? "Plan erstellen" : "Plan ansehen") { leave(); Router.shared.open(.kiplan) }.buttonStyle(HeroButtonStyle(quiet: n != nil && !over))
             }
         }
+        .tuneHint($hint)
         .sheet(item: $day) { TrainDayView(ref: $0).environmentObject(w).environment(\.palette, pal) }
     }
     private func when(_ d: Date) -> String {
@@ -188,8 +196,10 @@ struct TrainDayView: View {
     @ObservedObject private var run = TrainRun.shared
     @Environment(\.palette) private var pal
     @Environment(\.dismiss) private var dismiss
-    @State private var light = false
-    @State private var readiness: Int?
+    @ObservedObject private var tune = TuneStore.shared
+    /// Selbst umgestellt. Sonst ist nach einer schlechten Nacht die leichte Fassung voreingestellt.
+    @State private var choice: Bool?
+    @State private var hint: Tune.Hint?
     @State private var player = false
     @State private var taken = false
     @State private var gps: PlanSession?
@@ -206,11 +216,7 @@ struct TrainDayView: View {
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
-        .onAppear {
-            guard readiness == nil, let p = train.plan, Calendar.current.isDateInToday(TrainRules.date(p, ref.week, ref.day)) else { return }
-            readiness = Recovery.today(w).readiness
-            if let r = readiness, r < 34 { light = true }
-        }
+        .tuneHint($hint)
         .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $gps) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
@@ -219,6 +225,14 @@ struct TrainDayView: View {
 
     /// Läuft schon etwas anderes, wird es weder verworfen noch doppelt gezählt
     private func play(_ key: String) { if (run.started && run.key != key) || RunSession.shared.running { taken = true } else { player = true } }
+
+    /// Gilt für die heutige oder eine offene Einheit
+    private var now: Tune.Hint? {
+        guard tune.trainingOn, let p = train.plan, TrainRules.date(p, ref.week, ref.day) <= Date(), !plans.done.contains(TrainPlans.key(p, ref.week, ref.day)) else { return nil }
+        return hint
+    }
+    private var easy: Bool { train.plan.flatMap { TrainRules.session($0, ref.week, ref.day) }?.hard == "leicht" }
+    private var light: Bool { choice ?? (now != nil && !easy) }
 
     private func header(_ t: String) -> some View {
         HStack {
@@ -247,8 +261,8 @@ struct TrainDayView: View {
             }
         }
         if done { MealNote(text: "Erledigt. Stark!", color: Palette.green, size: 15) }
-        if let r = readiness, r < 34 { MealNote(text: "Deine Tagesform ist niedrig (\(r)). Die leichte Fassung ist schon eingestellt, Pause machen ist auch gut.", color: Palette.amber, size: 15) }
-        Toggle(isOn: $light) { Text("Leichte Fassung: kürzer und lockerer").font(HUDFont.body(16)).foregroundColor(Palette.text) }.tint(pal.accent)
+        if let h = now { TuneNote(title: h.title, text: Tune.planHint(h, easy: easy)) }
+        Toggle(isOn: Binding(get: { light }, set: { choice = $0 })) { Text("Leichte Fassung: kürzer und lockerer").font(HUDFont.body(16)).foregroundColor(Palette.text) }.tint(pal.accent)
         if !train.error.isEmpty { MealNote(text: train.error, color: Palette.amber, size: 15) }
         if !iv.isEmpty { cardio(s, iv) }
         ForEach(Array(s.blocks.enumerated()), id: \.offset) { _, b in

@@ -866,12 +866,12 @@ struct WidgetTile: View {
             else { Image(systemName: "moon.zzz.fill").font(.system(size: 34)).foregroundColor(Hue.light(c).opacity(0.55)).frame(maxWidth: .infinity, maxHeight: .infinity) }
             if let h = scores.sleepHours { big(comma1(h), "Std." + (Pro.shared.isPro ? (scores.sleepScore.map { " · Score \($0)" } ?? "") : "")) } else { small("Noch keine Nacht") }
         case .gegessen:
-            let t = n.totals(on: Date())
-            ringRow(t.kcal / max(1, n.goals.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(n.goals.kcal).formatted())") {
+            let t = n.totals(on: Date()), g = TuneStore.shared.goals()
+            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal).formatted())") {
                 VStack(spacing: 9) {
-                    MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, dim: Palette.onGlass)
-                    MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, dim: Palette.onGlass)
-                    MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, dim: Palette.onGlass)
+                    MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, dim: Palette.onGlass)
+                    MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, dim: Palette.onGlass)
+                    MacroBar(label: "Fett", value: t.fat, goal: g.fat, color: Hue.fat, dim: Palette.onGlass)
                 }
             }
         case .wasser:

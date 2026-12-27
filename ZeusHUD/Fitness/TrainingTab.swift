@@ -12,7 +12,6 @@ struct TrainingTab: View {
     @State private var showStrength = false
     @State private var showBreath = false
     @State private var showRoutes = false
-    @State private var readiness: Int?
     @State private var sport = Sports.recent.first ?? Sports.by("run")
     @State private var picking = false
     @State private var late = false
@@ -29,7 +28,8 @@ struct TrainingTab: View {
                     HStack(spacing: 10) {
                         ForEach(quick) { sp in SportIconTile(sport: sp, active: sp.id == sport.id) { withAnimation(.easeOut(duration: 0.25)) { sport = sp } } }
                     }
-                    PlanCard(readiness: readiness)
+                    AfterTrainingLink()
+                    PlanCard()
                     AskCard(symbol: Dest.nachtragen.symbol, color: Hue.steps, text: "Training vergessen? Hier nachtragen") { late = true }
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
@@ -58,8 +58,6 @@ struct TrainingTab: View {
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
-        .onAppear { readiness = Recovery.today(w).readiness }
-        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in readiness = Recovery.today(w).readiness }
         .sheet(isPresented: $picking) { SportPicker(selected: $sport).environment(\.palette, pal) }
     }
 

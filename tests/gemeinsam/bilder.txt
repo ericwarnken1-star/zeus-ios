@@ -130,3 +130,7 @@ essen-ansagen -screen essen-ansagen -zeus.design glas
 essen-ansagen-liste -screen essen-ansagen-liste -zeus.design glas
 essen-ansagen-hell-gross -screen essen-ansagen-liste -zeus.design hell -zeus.bigText YES
 essen-ansagen-cyber -screen essen-ansagen-liste -zeus.design cyber
+schlaf-training -zeus.tab 1 -zeus.design glas -tune.demo YES -scroll.y 260
+schlaf-einheit -screen trainingsplan-tag -zeus.design hell -tune.demo YES
+nach-training -zeus.tab 2 -zeus.design glas -tune.demo YES -scroll.y 260
+nach-training-cyber-gross -zeus.tab 2 -zeus.design cyber -zeus.bigText YES -tune.demo YES -scroll.y 420
