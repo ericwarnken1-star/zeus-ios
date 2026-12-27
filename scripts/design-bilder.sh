@@ -18,6 +18,8 @@ build() {   # Ordner
   grep -q "BUILD SUCCEEDED" "$1/build.log"
   xcrun simctl uninstall "$UDID" de.zeushud.app 2>/dev/null || true
   xcrun simctl install "$UDID" "$(find "$1/build/Build/Products" -name "ZeusHUD.app" -maxdepth 3 | head -1)"
+  # Sonst legt sich die Standort-Frage nach der Routen-Seite über alle weiteren Bilder
+  xcrun simctl privacy "$UDID" grant location de.zeushud.app || true
 }
 shot() {
   xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
