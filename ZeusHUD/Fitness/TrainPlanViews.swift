@@ -30,7 +30,8 @@ private func areaColor(_ area: String) -> Color {
 }
 private func zoneColor(_ z: Int) -> Color { [Hue.water, Hue.distance, Hue.level, Hue.steps, Hue.pulse][min(4, max(0, z - 1))] }
 private func clock(_ s: Int) -> String { String(format: "%d:%02d", s / 60, s % 60) }
-private func length(_ s: Int) -> String { s % 60 == 0 ? "\(s / 60) min" : s < 60 ? "\(s) s" : clock(s) + " min" }
+/// Ab 10 Minuten zählen keine Sekunden mehr
+private func length(_ s: Int) -> String { s % 60 == 0 || s >= 600 ? "\((s + 30) / 60) min" : s < 60 ? "\(s) s" : clock(s) + " min" }
 
 /// Eine Einheit in einer Woche, zum Öffnen
 struct TrainDay: Identifiable, Hashable { let week: Int; let day: Int; var id: String { "\(week).\(day)" } }
@@ -190,6 +191,7 @@ struct TrainDayView: View {
     @State private var light = false
     @State private var readiness: Int?
     @State private var player = false
+    @State private var taken = false
     @State private var gps: PlanSession?
     @State private var exercise: Exercise?
 
@@ -212,7 +214,11 @@ struct TrainDayView: View {
         .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $gps) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
+        .alert("Es läuft schon ein Training", isPresented: $taken) { Button("OK", role: .cancel) {} } message: { Text("Beende es zuerst, dann kannst du diese Einheit starten.") }
     }
+
+    /// Läuft schon etwas anderes, wird es weder verworfen noch doppelt gezählt
+    private func play(_ key: String) { if (run.started && run.key != key) || RunSession.shared.running { taken = true } else { player = true } }
 
     private func header(_ t: String) -> some View {
         HStack {
@@ -234,9 +240,9 @@ struct TrainDayView: View {
                 if !s.why.isEmpty { HeroLine(text: s.why) }
                 if s.gps {
                     Button("GPS-Training starten") { gps = TrainPlans.planSession(p, s, ref.week, light: light) }.buttonStyle(HeroButtonStyle())
-                    if !s.blocks.isEmpty { Button("Danach dehnen") { player = true }.buttonStyle(HeroButtonStyle(quiet: true)) }
+                    if !s.blocks.isEmpty { Button("Danach dehnen") { play(key) }.buttonStyle(HeroButtonStyle(quiet: true)) }
                 } else {
-                    Button(run.key == key && run.started ? "Weitermachen" : "Training starten") { player = true }.buttonStyle(HeroButtonStyle())
+                    Button(run.key == key && run.started ? "Weitermachen" : "Training starten") { play(key) }.buttonStyle(HeroButtonStyle())
                 }
             }
         }
@@ -318,7 +324,8 @@ private struct BlockPanel: View {
                             ExerciseStill(id: i.ex).frame(width: 56)
                             VStack(alignment: .leading, spacing: 1) {
                                 Text(e.name).font(HUDFont.body(16)).foregroundColor(Palette.text).multilineTextAlignment(.leading)
-                                Text(e.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
+                                // Beim Atmen arbeitet kein bestimmter Muskel, dort steht der Zweck
+                                Text(e.muscles.count > 1 ? e.muscles : e.purpose).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
                             }
                             Spacer(minLength: 0)
                             Text(amount(i)).font(HUDFont.body(15)).foregroundColor(Palette.text).multilineTextAlignment(.trailing)
@@ -379,7 +386,7 @@ private struct HowTo: View {
     var body: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: exercise.muscles)
+                if exercise.muscles.count > 1 { Label2(text: exercise.muscles) }
                 MealNote(text: exercise.purpose, color: Palette.green, size: 15)
                 ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in MealNote(text: "\(i + 1). \(s)", color: Palette.text, size: 16) }
                 if !exercise.tip.isEmpty { MealNote(text: exercise.tip, color: Palette.amber, size: 15) }

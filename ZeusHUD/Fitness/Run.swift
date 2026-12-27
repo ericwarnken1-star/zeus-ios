@@ -339,9 +339,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     }
 }
 
-/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“
-func spokenTime(_ s: Int) -> String {
-    s == 60 ? "eine Minute" : s % 60 == 0 ? "\(s / 60) Minuten" : s > 60 ? "\(s / 60 == 1 ? "eine Minute" : "\(s / 60) Minuten") \(s % 60)" : "\(s) Sekunden"
+/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“, ab 10 Minuten ohne Sekunden
+func spokenTime(_ secs: Int) -> String {
+    let s = secs >= 600 ? (secs + 30) / 60 * 60 : secs, m = s / 60, r = s % 60
+    return m == 0 ? "\(r) Sekunden" : (m == 1 ? "eine Minute" : "\(m) Minuten") + (r > 0 ? " \(r)" : "")
 }
 
 func paceText(_ secPerKm: Double?) -> String {
