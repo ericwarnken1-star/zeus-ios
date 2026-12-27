@@ -477,6 +477,7 @@ struct MoodPanel: View {
                     else { MoodChart(moods: well.moods) }
                 }
             }
+            GoodPanel()
             MoodNotes { m in if m.id == well.todayMood?.id { note = "" } }
             Panel {
                 VStack(alignment: .leading, spacing: 6) {

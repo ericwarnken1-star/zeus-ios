@@ -474,6 +474,11 @@ extension SettingsArea {
                 SetSwitch("Nach hartem Training mehr essen", "Erhöht das Kalorienziel für diesen Tag und schlägt dir etwas Passendes vor.", on: Binding(get: { t.foodOn }, set: { t.foodOn = $0 }))
             }
         }
+        let ziel = row("Kalorienziel jede Woche prüfen", "kcal anpassen gewicht abnehmen verbrauch vorschlag") {
+            Following(KcalStore.shared) { k in
+                SetSwitch("Kalorienziel jede Woche prüfen", "Rechnet aus Essen und Gewicht nach und schlägt dir ein neues Ziel vor. Geändert wird nur, was du annimmst.", on: Binding(get: { k.on }, set: { k.on = $0 }))
+            }
+        }
         let plz = link("Postleitzahl und Märkte", "plz supermarkt angebote prospekt rewe edeka lidl aldi", .angebote)
         let familie = row("Gemeinsame Einkaufsliste", "familie teilen einladen code zusammen einkaufen partner wg") {
             Following(FamilyList.shared) { f in
@@ -491,7 +496,7 @@ extension SettingsArea {
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {

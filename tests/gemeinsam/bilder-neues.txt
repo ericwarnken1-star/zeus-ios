@@ -1,0 +1,8 @@
+neues-stimmung -screen wellness -neues.demo YES -zeus.design glas -scroll.y 420
+neues-stimmung-hell -screen wellness -neues.demo YES -zeus.design hell -scroll.y 420
+neues-stimmung-cyber -screen wellness -neues.demo YES -zeus.design cyber -scroll.y 420
+neues-allergie -screen essen-neu -neues.demo YES -zeus.design glas
+neues-allergie-gross -screen essen-neu -neues.demo YES -zeus.design hell -zeus.bigText YES
+neues-kalorien -zeus.tab 2 -neues.demo YES -zeus.design glas
+neues-kalorien-gross -zeus.tab 2 -neues.demo YES -zeus.design hell -zeus.bigText YES
+neues-ziele -screen ziele -neues.demo YES -zeus.design hell
