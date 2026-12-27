@@ -107,8 +107,8 @@ struct RootTabs: View {
 
     @ViewBuilder private var current: some View {
         switch router.tab {
-        case 1: TrainingTab().environment(\.pageTint, Dest.training.pageTint)
-        case 2: NutritionTab().environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case 1: TrainingTab().clockVeil().environment(\.pageTint, Dest.training.pageTint)
+        case 2: NutritionTab().clockVeil().environment(\.pageTint, Dest.ernaehrung.pageTint)
         case 3: CoachTab().environment(\.pageTint, Dest.coach.pageTint)
         case 4: MoreTab(style: $style)
         default: HomeTab(style: $style)
@@ -131,6 +131,7 @@ struct RootTabs: View {
                     default: EmptyView()
                     }
                 }
+                .clockVeil()
                 .environmentObject(w).environment(\.palette, pal).environment(\.pageTint, d.pageTint)
             }
     }

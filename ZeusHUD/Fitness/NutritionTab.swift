@@ -59,12 +59,12 @@ struct NutritionTab: View {
     }
 
     private var summary: some View {
-        let t = n.totals(on: day), left = n.goals.kcal - t.kcal, over = left < 0
+        let t = n.totals(on: day), left = Int(n.goals.kcal) - Int(t.kcal), over = left < 0
         return Panel {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
                     GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
-                        RingValue(value: Int(abs(left)).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
+                        RingValue(value: abs(left).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
                     }
                     .frame(width: 136, height: 136)
                     VStack(spacing: 11) {
