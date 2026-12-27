@@ -22,6 +22,7 @@ build() {   # Ordner
 shot() {
   xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
   xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $2 >/dev/null || true
+  case "$2" in *lab.photo*) sleep 45;; esac   # die Texterkennung braucht im Simulator lange
   # Auf langsamen Macs ist das Bild anfangs noch schwarz (kleine Datei): dann warten und neu aufnehmen
   for i in 1 2 3 4; do
     sleep 9
