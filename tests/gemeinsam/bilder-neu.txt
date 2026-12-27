@@ -35,3 +35,6 @@ training-tag -screen trainingsplan-tag -zeus.design glas
 training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
 training-satz -screen trainingsplan-satz -zeus.design glas
 training-satz-cyber -screen trainingsplan-satz -zeus.design cyber
+werte-glas-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.tsv -zeus.design glas
+werte-glas-pruefen-unten -screen werte-pruefen -lab.photo @/tests/laborwerte/1c.tsv -zeus.design glas -scroll.y 900
+werte-cyber-pruefen -screen werte-pruefen -lab.photo @/tests/laborwerte/1a.jpg -zeus.design cyber -scroll.y 500
