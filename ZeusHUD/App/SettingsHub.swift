@@ -230,7 +230,7 @@ private struct WatchReminderRow: View {
 }
 
 /// Hinweis, wenn iOS die Mitteilungen von DigiFit sperrt
-private struct NotesOff: View {
+struct NotesOff: View {
     @State private var denied = false
     @Environment(\.scenePhase) private var phase
     var body: some View {

@@ -668,6 +668,7 @@ struct MedsPanel: View {
             } else {
                 // Jede Minute neu, damit Überfälliges auffällt
                 TimelineView(.everyMinute) { t in MedsToday(now: t.date) }
+                if well.meds.contains(where: \.on) { NotesOff() }
                 ForEach(well.meds) { m in MedCard(med: m) { editing = m } }
             }
             Button { editing = Medication(name: "", minutes: [8 * 60]) } label: { Label("Medikament oder Supplement", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: well.meds.isEmpty))
