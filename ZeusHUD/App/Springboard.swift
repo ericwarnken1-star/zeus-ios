@@ -241,6 +241,7 @@ struct HomeTab: View {
             guard let d else { return }
             DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
         }
+        .onChange(of: router.editHome) { _ in withAnimation { editing = true } }
         .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
         .modifier(LiveScores(scores: $scores))
         .sheet(isPresented: $adding) { AddToHomeView(page: page).environmentObject(w).environment(\.palette, pal) }

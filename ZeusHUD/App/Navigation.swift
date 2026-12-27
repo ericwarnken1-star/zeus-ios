@@ -6,14 +6,19 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case fAuswertung, fTraining, fWohl, fFreunde, fMehr
     // Seiten
     case tagesform, statistik, bericht, level, uhr
-    case gps, training, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
+    case gps, training, nachtragen, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
     case essen, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
     case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung
+    case einstellungen
+    // Bereiche der Einstellungen (`SettingsArea`, gleiche Namen)
+    case setIch, setAussehen, setHinweise, setUhr, setTraining, setEssen, setGesundheit, setPrivat, setDaten, setApp
 
     var id: String { rawValue }
+    /// Bereich der Einstellungen, falls dieses Ziel einer ist
+    var area: SettingsArea? { SettingsArea(rawValue: rawValue) }
 
     var title: String {
         switch self {
@@ -29,6 +34,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .uhr: return "Uhr"
         case .gps: return "GPS-Training"
         case .training: return "Training"
+        case .nachtragen: return "Nachtragen"
         case .kraft: return "Kraft"
         case .kiplan: return "Trainingsplan"
         case .trainVorlieben: return "Trainings-Vorlieben"
@@ -67,6 +73,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .pro: return "DigiFit Pro"
         case .datenschutz: return "Datenschutz"
         case .anleitung: return "Anleitungen"
+        case .einstellungen: return "Einstellungen"
+        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.head ?? "Einstellungen"
         }
     }
 
@@ -84,6 +92,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .uhr: return "applewatch"
         case .gps: return "map.fill"
         case .training: return "stopwatch.fill"
+        case .nachtragen: return "clock.arrow.circlepath"
         case .kraft: return "dumbbell.fill"
         case .kiplan: return "sparkles"
         case .trainVorlieben: return "heart.fill"
@@ -122,6 +131,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .pro: return "crown.fill"
         case .datenschutz: return "hand.raised.fill"
         case .anleitung: return "questionmark"
+        case .einstellungen: return "gearshape.fill"
+        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.symbol ?? "gearshape.fill"
         }
     }
 
@@ -132,7 +143,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .level: return Color(hex: 0xffc02e)
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
         case .gps, .routen: return Color(hex: 0x22b573)
-        case .training, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
+        case .training, .nachtragen, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .buddy: return Color(hex: 0xf0503f)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
         case .essen, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
@@ -140,10 +151,11 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
-        case .importieren, .aussehen, .alle, .fMehr: return Color(hex: 0x7c7f8a)
+        case .importieren, .aussehen, .alle, .einstellungen, .fMehr: return Color(hex: 0x7c7f8a)
         case .backup, .umzug, .anleitung: return Color(hex: 0x2e8bff)
         case .pro: return Color(hex: 0xffb020)
         case .datenschutz: return Color(hex: 0x5b6b86)
+        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.color ?? Color(hex: 0x7c7f8a)
         }
     }
 
@@ -157,6 +169,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress"
         case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu"
         case .training: return "workout puls zonen sportart starten"
+        case .nachtragen: return "training vergessen eintragen manuell von hand nachträglich gestern workout hinzufügen"
         case .kraft: return "gewichte sätze logbuch gym"
         case .kiplan: return "ki trainingsplan plan erstellen workout kraft ausdauer beweglichkeit dehnen yoga pilates hiit tabata zirkel intervalle supersatz gleichgewicht wochenplan muskelaufbau abnehmen bodybuilding dreikampf calisthenics klimmzug liegestütz halbmarathon marathon triathlon trainingsziel spagat handstand haltung beckenboden"
         case .trainVorlieben: return "ziel tage geräte methoden schonen"
@@ -194,6 +207,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .pro: return "abo kaufen premium preis kündigen free"
         case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren hilfe kontakt support e-mail"
         case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
+        case .einstellungen: return "optionen konfiguration mitteilungen benachrichtigungen erinnerungen schalter alter gewicht startseite sprach-coach"
         default: return ""
         }
     }
@@ -201,16 +215,16 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var children: [Dest] {
         switch self {
         case .fAuswertung: return [.tagesform, .statistik, .bericht, .level]
-        case .fTraining: return [.gps, .training, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
+        case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken, .atmen]
         case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto, .wusel]
-        case .fMehr: return [.anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.einstellungen, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .angebote, .vorrat, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
     var isFolder: Bool { !children.isEmpty }
 
-    static var searchable: [Dest] { allCases.filter { !$0.isFolder && ($0 != .pro || Pro.salesEnabled) } }
+    static var searchable: [Dest] { allCases.filter { !$0.isFolder && $0.area == nil && ($0 != .pro || Pro.salesEnabled) } }
 }
 
 /// Steuert, wohin ein Tipp führt: Reiter wechseln, Seite öffnen, Vollbild (Training) oder Aktion.
@@ -290,6 +304,12 @@ final class Router: ObservableObject {
         tab = 0
         closeFolder.toggle()
     }
+    /// Startseite öffnen und gleich zum Bearbeiten umschalten (aus den Einstellungen)
+    func editHomePage() {
+        home()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { self.editHome.toggle() }
+    }
+    @Published var editHome = false
     /// Startseite beobachtet das, um einen offenen Ordner zu schließen
     @Published var closeFolder = false
 
@@ -326,6 +346,7 @@ struct DestView: View {
         case .bericht: InsightsView()
         case .level: LevelView()
         case .uhr: ContentView(style: $style)
+        case .nachtragen: AddWorkoutView()
         case .kraft: StrengthView()
         case .kiplan: TrainPlanView()
         case .trainVorlieben: TrainPrefsView()
@@ -359,6 +380,8 @@ struct DestView: View {
         case .pro: ProView()
         case .datenschutz: PrivacyView()
         case .anleitung: GuidesView()
+        case .einstellungen: SettingsView()
+        case .setIch, .setAussehen, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: SettingsAreaView(area: dest.area ?? .setApp)
         case .gps, .training, .essen, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
         }
     }
@@ -452,6 +475,9 @@ struct SearchView: View {
         guard !t.isEmpty else { return Dest.searchable }
         return Dest.searchable.filter { $0.title.lowercased().contains(t) || $0.keywords.contains(t) }
     }
+    /// Einzelne Schalter aus den Einstellungen, ab drei Buchstaben
+    private var settings: [(area: SettingsArea, items: [Setting])] { q.trimmingCharacters(in: .whitespaces).count < 3 ? [] : SettingsArea.find(q) }
+    private func go(_ d: Dest) { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } }
     var body: some View {
         NavigationStack {
             ZStack {
@@ -465,7 +491,7 @@ struct SearchView: View {
                     ScrollView {
                         LazyVStack(spacing: 6) {
                             ForEach(results) { d in
-                                Button { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } } label: {
+                                Button { go(d) } label: {
                                     HStack(spacing: 12) {
                                         IconFill(color: d.color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
                                             .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
@@ -475,7 +501,20 @@ struct SearchView: View {
                                     }.padding(.vertical, 6)
                                 }.buttonStyle(.plain)
                             }
-                            if results.isEmpty { Text("Nichts gefunden.").foregroundColor(Palette.dim).padding(.top, 20) }
+                            ForEach(settings, id: \.area) { f in
+                                Button { go(f.area.dest) } label: {
+                                    HStack(spacing: 12) {
+                                        IconChip(symbol: "gearshape.fill", color: f.area.color, size: 36)
+                                        VStack(alignment: .leading, spacing: 2) {
+                                            Text(f.items.prefix(3).map(\.title).joined(separator: ", ")).font(.system(size: TextScale.f * 16, weight: .medium)).foregroundColor(Palette.text)
+                                            Text("Einstellungen › \(f.area.title)").font(.system(size: TextScale.f * 13)).foregroundColor(Palette.dim)
+                                        }.multilineTextAlignment(.leading)
+                                        Spacer()
+                                        Image(systemName: "chevron.right").foregroundColor(Palette.dim)
+                                    }.padding(.vertical, 6)
+                                }.buttonStyle(.plain)
+                            }
+                            if results.isEmpty && settings.isEmpty { Text("Nichts gefunden.").foregroundColor(Palette.dim).padding(.top, 20) }
                         }
                     }
                 }.padding(16)

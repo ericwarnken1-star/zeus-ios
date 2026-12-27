@@ -73,6 +73,12 @@ final class Notifier: ObservableObject {
         post(title, body, id: id)
     }
 
+    /// 30 Minuten vor der Schlafenszeit erinnern (`b` kommt aus `Recovery.today`)
+    func scheduleBedtime(_ b: Date?) {
+        guard bedtime, let b else { return }
+        schedule("Bald Schlafenszeit 🌙", "Für volle Erholung heute um \(b.formatted(date: .omitted, time: .shortened)) ins Bett.", at: b.addingTimeInterval(-30 * 60), id: "bedtime")
+    }
+
     /// Geplante Mitteilung zu einer Uhrzeit (ersetzt eine frühere mit derselben id)
     func schedule(_ title: String, _ body: String, at date: Date, id: String) {
         guard date > Date() else { return }

@@ -93,3 +93,21 @@ training-tag -screen trainingsplan-tag -zeus.design glas
 training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
 training-satz -screen trainingsplan-satz -zeus.design glas
 training-satz-cyber -screen trainingsplan-satz -zeus.design cyber
+einstellungen -screen einstellungen -zeus.design glas
+einstellungen-hell -screen einstellungen -zeus.design hell
+einstellungen-suche -screen einstellungen -einstellungen.suche schrift -zeus.design glas
+einstellungen-koerper -screen setIch -zeus.design glas
+einstellungen-aussehen -screen setAussehen -zeus.design glas
+einstellungen-mitteilungen -screen setHinweise -zeus.design glas
+einstellungen-mitteilungen-unten -screen setHinweise -zeus.design hell -scroll.y 900
+einstellungen-uhr -screen setUhr -zeus.design glas
+einstellungen-training -screen setTraining -zeus.design cyber
+einstellungen-essen -screen setEssen -zeus.design glas
+einstellungen-gesundheit -screen setGesundheit -zeus.design glas
+einstellungen-datenschutz -screen setPrivat -zeus.design glas -zeus.bigText YES
+einstellungen-sichern -screen setDaten -zeus.design glas
+einstellungen-app -screen setApp -zeus.design glas
+nachtragen -screen nachtragen -zeus.design glas
+nachtragen-unten -screen nachtragen -zeus.design glas -scroll.y 700
+nachtragen-gross -screen nachtragen -zeus.design hell -zeus.bigText YES
+nachtragen-cyber -screen nachtragen -zeus.design cyber
