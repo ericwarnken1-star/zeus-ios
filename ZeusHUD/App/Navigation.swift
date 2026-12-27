@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     // Seiten
     case tagesform, woche, statistik, bericht, level, uhr
     case gps, training, nachtragen, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
-    case essen, essenSprache, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, rezepte, angebote, vorrat
+    case essen, essenSprache, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, familie, rezepte, angebote, vorrat
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
@@ -53,6 +53,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensplan: return "Essensplan"
         case .essensVorlieben: return "Essens-Vorlieben"
         case .einkauf: return "Einkaufsliste"
+        case .familie: return "Gemeinsame Liste"
         case .rezepte: return "Rezepte"
         case .angebote: return "Angebote"
         case .vorrat: return "Vorrat"
@@ -113,6 +114,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensplan: return "calendar"
         case .essensVorlieben: return "heart.fill"
         case .einkauf: return "cart.fill"
+        case .familie: return "person.2.fill"
         case .rezepte: return "book.fill"
         case .angebote: return "tag.fill"
         case .vorrat: return "refrigerator.fill"
@@ -151,7 +153,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .training, .nachtragen, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
         case .buddy: return Color(hex: 0xf0503f)
         case .atmen, .stimmung, .zyklus, .medis, .blutdruck, .werte, .fWohl: return Color(hex: 0x8e6bff)
-        case .essen, .essenSprache, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
+        case .essen, .essenSprache, .fotoEssen, .ernaehrung, .ziele, .essensplan, .essensVorlieben, .einkauf, .familie, .rezepte, .angebote, .vorrat: return Color(hex: 0x34b84a)
         case .entdecken: return Color(hex: 0x1db8a0)
         case .wasser: return Color(hex: 0x22a7f2)
         case .coach: return Color(hex: 0x5e7bff)
@@ -193,6 +195,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge vorlieben allergie mag ich nicht"
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
         case .einkauf: return "einkaufen einkaufszettel zutaten supermarkt wochenplan"
+        case .familie: return "einkaufsliste teilen familie gemeinsam einladen code partner wg"
         case .rezepte: return "rezept kochen backen kochbuch gerichte zutaten einkaufsliste ki idee"
         case .angebote: return "supermarkt prospekt sparen einkaufen plz markt rewe edeka lidl aldi netto penny kaufland preis"
         case .vorrat: return "mhd mindesthaltbarkeit haltbar kühlschrank ablaufen verbrauchsdatum lebensmittel aufbrauchen einfrieren"
@@ -367,6 +370,7 @@ struct DestView: View {
         case .essensplan: MealPlanView()
         case .essensVorlieben: MealPrefsView()
         case .einkauf: ShoppingView()
+        case .familie: FamilyView()
         case .rezepte: RecipesView()
         case .angebote: OffersView()
         case .vorrat: PantryView()

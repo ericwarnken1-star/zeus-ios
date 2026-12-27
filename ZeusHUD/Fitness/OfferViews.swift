@@ -29,6 +29,7 @@ struct OffersView: View {
     @State var choose = Offers.shared.prefs.markets.isEmpty
     @ObservedObject private var offers = Offers.shared
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
     @Environment(\.palette) private var pal
     @Environment(\.openURL) private var openURL
     @State private var camera = false
@@ -74,7 +75,7 @@ struct OffersView: View {
     }
 
     @ViewBuilder private var plan: some View {
-        let names = plans.openNames, stops = Offers.plan(names, offers.list)
+        let names = family.openNames, stops = Offers.plan(names, offers.list)
         SectionTitle(text: "Wo was kaufen")
         if stops.isEmpty { MealNote(text: names.isEmpty ? "Deine Einkaufsliste ist leer." : "Von deiner Einkaufsliste ist gerade nichts im Angebot.", size: 15) }
         ForEach(stops) { StopPanel(stop: $0, all: names.count) }

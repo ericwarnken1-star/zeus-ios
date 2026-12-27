@@ -4,6 +4,7 @@ import SwiftUI
 
 struct RecipesView: View {
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
     @State private var own = false
     @State private var fresh: UUID?
 
@@ -11,7 +12,7 @@ struct RecipesView: View {
         MealPage(title: "Rezepte") {
             Segmented(options: [(false, "Von der KI"), (true, "Selbst eintragen")], selection: $own)
             if own { OwnRecipe(done: added) } else { AskRecipe(done: added) }
-            if plans.open > 0 { Button("Einkaufsliste (\(plans.open) offen)") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle()) }
+            if family.open > 0 { Button("Einkaufsliste (\(family.open) offen)") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle()) }
             SectionTitle(text: "Deine Rezepte")
             if plans.recipes.isEmpty {
                 MealNote(text: "Noch keine Rezepte. Gerichte aus dem Essensplan kannst du dort mit „Rezept merken“ behalten.", size: 15)

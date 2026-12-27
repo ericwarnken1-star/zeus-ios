@@ -134,3 +134,8 @@ schlaf-training -zeus.tab 1 -zeus.design glas -tune.demo YES -scroll.y 260
 schlaf-einheit -screen trainingsplan-tag -zeus.design hell -tune.demo YES
 nach-training -zeus.tab 2 -zeus.design glas -tune.demo YES -scroll.y 260
 nach-training-cyber-gross -zeus.tab 2 -zeus.design cyber -zeus.bigText YES -tune.demo YES -scroll.y 420
+familie -screen familie -zeus.design glas
+familie-anlegen-cyber -screen familie-anlegen -zeus.design cyber
+familie-einkauf -screen familie-einkauf -zeus.design hell
+familie-einkauf-gross -screen familie-einkauf -zeus.design glas -zeus.bigText YES
+familie-dabei -screen familie-dabei -zeus.design glas

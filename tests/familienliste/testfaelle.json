@@ -1,0 +1,1171 @@
+{
+ "names": [
+  {
+   "names": [],
+   "out": ""
+  },
+  {
+   "names": [
+    "Anna"
+   ],
+   "out": "Anna"
+  },
+  {
+   "names": [
+    "Anna",
+    "Ben"
+   ],
+   "out": "Anna und Ben"
+  },
+  {
+   "names": [
+    "Anna",
+    "Ben",
+    "Carla"
+   ],
+   "out": "Anna, Ben und Carla"
+  }
+ ],
+ "codes": [
+  {
+   "text": "abcd-efgh",
+   "out": "ABCDEFGH"
+  },
+  {
+   "text": " ab cd ef gh ",
+   "out": "ABCDEFGH"
+  },
+  {
+   "text": "https://ericwarnken1-star.github.io/zeus-ios/app/#liste=ABCDEFGH",
+   "out": "ABCDEFGH"
+  },
+  {
+   "text": "Code: K7QX-M2PA (gilt bis 3. Januar)",
+   "out": "K7QXM2PA"
+  },
+  {
+   "text": "ABC",
+   "out": ""
+  },
+  {
+   "text": "ABCDEFGHJ",
+   "out": ""
+  },
+  {
+   "text": "",
+   "out": ""
+  }
+ ],
+ "apply": [
+  {
+   "name": "neu, abgehakt, gelöscht",
+   "me": "anna",
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    },
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "ops": [
+    {
+     "op": "add",
+     "id": "b",
+     "name": "Brot",
+     "amount": "",
+     "cat": "brot"
+    },
+    {
+     "op": "done",
+     "id": "m",
+     "done": true
+    },
+    {
+     "op": "del",
+     "id": "t"
+    }
+   ],
+   "out": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "anna"
+    },
+    {
+     "id": "b",
+     "name": "Brot",
+     "amount": "",
+     "cat": "brot",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ]
+  },
+  {
+   "name": "doppelt ändert nichts",
+   "me": "anna",
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "ops": [
+    {
+     "op": "add",
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl"
+    },
+    {
+     "op": "done",
+     "id": "m",
+     "done": true
+    },
+    {
+     "op": "del",
+     "id": "x"
+    },
+    {
+     "op": "done",
+     "id": "x",
+     "done": true
+    }
+   ],
+   "out": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ]
+  },
+  {
+   "name": "wieder offen",
+   "me": "anna",
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "ops": [
+    {
+     "op": "done",
+     "id": "m",
+     "done": false
+    }
+   ],
+   "out": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ]
+  },
+  {
+   "name": "gelöscht und zurückgeholt",
+   "me": "anna",
+   "items": [
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "ben",
+     "done_by": null
+    }
+   ],
+   "ops": [
+    {
+     "op": "del",
+     "id": "t"
+    },
+    {
+     "op": "add",
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ]
+  }
+ ],
+ "merge": [
+  {
+   "name": "offene Einträge kommen auf die Liste, erledigte nicht",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    },
+    {
+     "key": "e:t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false
+    },
+    {
+     "key": "e:x",
+     "name": "Brot",
+     "amount": "",
+     "cat": "sonst",
+     "done": true
+    }
+   ],
+   "links": {},
+   "items": [],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "n1",
+      "done": false
+     },
+     "e:t": {
+      "id": "n2",
+      "done": false
+     }
+    },
+    "ops": [
+     {
+      "op": "add",
+      "id": "n1",
+      "name": "Milch",
+      "amount": "1 l",
+      "cat": "kuehl"
+     },
+     {
+      "op": "add",
+      "id": "n2",
+      "name": "Tee",
+      "amount": "",
+      "cat": "vorrat"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "nichts zu tun",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "Ben hat abgehakt: hier auch",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": true
+     }
+    },
+    "ops": [],
+    "done": {
+     "z:1|milch|1 l": true
+    },
+    "drop": []
+   }
+  },
+  {
+   "name": "Ben nimmt den Haken weg: hier auch",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": true
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {
+     "z:1|milch|1 l": false
+    },
+    "drop": []
+   }
+  },
+  {
+   "name": "hier abgehakt: geht hinaus",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": true
+     }
+    },
+    "ops": [
+     {
+      "op": "done",
+      "id": "m",
+      "done": true
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "neue Woche, Haken weg: wieder offen für alle",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": true
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [
+     {
+      "op": "done",
+      "id": "m",
+      "done": false
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "beide haben abgehakt",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": true
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "nicht mehr im Plan: weg von der Liste",
+   "local": [],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {},
+    "ops": [
+     {
+      "op": "del",
+      "id": "m"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "nicht mehr im Plan, aber schon gekauft: bleibt erledigt stehen",
+   "local": [],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": true
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {},
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "andere Menge ersetzt die alte Zeile",
+   "local": [
+    {
+     "key": "z:1|milch|2 l",
+     "name": "Milch",
+     "amount": "2 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|2 l": {
+      "id": "n1",
+      "done": false
+     }
+    },
+    "ops": [
+     {
+      "op": "add",
+      "id": "n1",
+      "name": "Milch",
+      "amount": "2 l",
+      "cat": "kuehl"
+     },
+     {
+      "op": "del",
+      "id": "m"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "neuer Plan mit derselben Menge behält die Zeile",
+   "local": [
+    {
+     "key": "z:2|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:2|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "zweites Gerät desselben Kontos legt nichts doppelt an",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {},
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "dasselbe von Ben bleibt eine eigene Zeile",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {},
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "ben",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "n1",
+      "done": false
+     }
+    },
+    "ops": [
+     {
+      "op": "add",
+      "id": "n1",
+      "name": "Milch",
+      "amount": "1 l",
+      "cat": "kuehl"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "zwei gleiche eigene Einträge bleiben zwei",
+   "local": [
+    {
+     "key": "e:t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false
+    },
+    {
+     "key": "e:u",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false
+    }
+   ],
+   "links": {
+    "e:t": {
+     "id": "t",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "e:t": {
+      "id": "t",
+      "done": false
+     },
+     "e:u": {
+      "id": "n1",
+      "done": false
+     }
+    },
+    "ops": [
+     {
+      "op": "add",
+      "id": "n1",
+      "name": "Tee",
+      "amount": "",
+      "cat": "vorrat"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "Ben löscht eine Zutat: kommt nicht wieder",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "gelöschte Zutat bleibt gelöscht",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "Ben löscht meinen eigenen Eintrag: hier auch weg",
+   "local": [
+    {
+     "key": "e:t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false
+    }
+   ],
+   "links": {
+    "e:t": {
+     "id": "t",
+     "done": false
+    }
+   },
+   "items": [],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {},
+    "ops": [],
+    "done": {},
+    "drop": [
+     "e:t"
+    ]
+   }
+  },
+  {
+   "name": "Erledigtes aufgeräumt: hier bleibt der Haken",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true
+    },
+    {
+     "key": "e:t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": true
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": true
+    },
+    "e:t": {
+     "id": "t",
+     "done": true
+    }
+   },
+   "items": [],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {},
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "nicht mehr dazulegen: Offenes geht, Gekauftes bleibt",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true
+    },
+    {
+     "key": "e:t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": true
+    },
+    "e:t": {
+     "id": "t",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": true,
+     "by": "anna",
+     "done_by": "ben"
+    },
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": false,
+   "out": {
+    "links": {},
+    "ops": [
+     {
+      "op": "del",
+      "id": "t"
+     }
+    ],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "nichts dazulegen",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {},
+   "items": [
+    {
+     "id": "t",
+     "name": "Tee",
+     "amount": "",
+     "cat": "vorrat",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": false,
+   "out": {
+    "links": {},
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  },
+  {
+   "name": "selbst Eingetipptes und Fremdes bleibt unberührt",
+   "local": [
+    {
+     "key": "z:1|milch|1 l",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false
+    }
+   ],
+   "links": {
+    "z:1|milch|1 l": {
+     "id": "m",
+     "done": false
+    }
+   },
+   "items": [
+    {
+     "id": "m",
+     "name": "Milch",
+     "amount": "1 l",
+     "cat": "kuehl",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    },
+    {
+     "id": "x",
+     "name": "Brot",
+     "amount": "",
+     "cat": "sonst",
+     "done": false,
+     "by": "anna",
+     "done_by": null
+    },
+    {
+     "id": "y",
+     "name": "Eis",
+     "amount": "",
+     "cat": "sonst",
+     "done": false,
+     "by": "ben",
+     "done_by": null
+    }
+   ],
+   "me": "anna",
+   "mine": true,
+   "out": {
+    "links": {
+     "z:1|milch|1 l": {
+      "id": "m",
+      "done": false
+     }
+    },
+    "ops": [],
+    "done": {},
+    "drop": []
+   }
+  }
+ ]
+}
