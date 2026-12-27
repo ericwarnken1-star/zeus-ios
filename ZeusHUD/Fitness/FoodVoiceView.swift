@@ -229,8 +229,8 @@ struct FoodVoiceView: View {
     }
 
     @ViewBuilder private var list: some View {
-        let slots = slots, dated = slots.contains { !Calendar.current.isDateInToday($0.day) }
-        ForEach(slots, id: \.self) { s in group(s, dated: dated) }
+        let all = slots, dated = all.contains { !Calendar.current.isDateInToday($0.day) }
+        ForEach(all, id: \.self) { s in group(s, dated: dated) }
         ForEach(unknown) { missing($0) }
         if !items.isEmpty {
             Button(items.count == 1 ? "Eintragen" : "Alle \(items.count) eintragen", action: save).buttonStyle(HUDButtonStyle(filled: true))
