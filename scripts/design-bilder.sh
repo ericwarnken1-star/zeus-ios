@@ -18,11 +18,12 @@ build() {   # Ordner
   grep -q "BUILD SUCCEEDED" "$1/build.log"
   xcrun simctl uninstall "$UDID" de.zeushud.app 2>/dev/null || true
   xcrun simctl install "$UDID" "$(find "$1/build/Build/Products" -name "ZeusHUD.app" -maxdepth 3 | head -1)"
+  xcrun simctl privacy "$UDID" grant location de.zeushud.app || true   # sonst verdeckt die Frage nach dem Standort alle folgenden Bilder
 }
 shot() {
   xcrun simctl terminate "$UDID" de.zeushud.app 2>/dev/null || true
   xcrun simctl launch "$UDID" de.zeushud.app -screenshots YES -AppleLanguages "(de)" -AppleLocale de_DE $2 >/dev/null || true
-  case "$2" in *lab.photo*) sleep 45;; esac   # die Texterkennung braucht im Simulator lange
+  case "$2" in *lab.photo*.jpg*) sleep 150;; esac   # die Texterkennung braucht im Simulator lange
   # Auf langsamen Macs ist das Bild anfangs noch schwarz (kleine Datei): dann warten und neu aufnehmen
   for i in 1 2 3 4; do
     sleep 9

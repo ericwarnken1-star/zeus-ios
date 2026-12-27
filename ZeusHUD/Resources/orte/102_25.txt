@@ -1,0 +1,808 @@
+57	Bootsverleih			38	1079			Sa, So 11:00–18:00
+54	Minigolf			45	1082			Jul, Aug: Mo–So 11:00–18:00; Mai, Jun, Sep: Mo–Fr 13:00–18:00; Mai, Jun, Sep: Sa, So 11:00–18:00; Apr, Okt: Sa, So, Feiertag 11:00–17:00
+66	Lindigtmühle			41	1086	034344 61285		Apr–Okt: Sa, So 11:00–17:00
+57	Einsetzstelle für Kanus und Schlauchboote			23	2697
+53	Kegel- und Bowlingbahn "Gut Holz"	Schulstraße 11A	Wechselburg	17	2752
+67	Aussichtspunkt Einsiedelei			15	4936
+38,60	1. Privilegierte Schützengesellschaft Bocka/ Pöppschen e.V.			89	0
+32	Hebamme Susdorf	Dolsenhainer Straße 10	Windischleuba	83	41		http://www.hebamme-altenburger-land.de	Mo–Fr 9:00–18:00; Sa, So, Feiertag zu
+66	Schwind-Pavillon	Rüdigsdorf 35	Frohburg	109	1006	034344 61547	www.tourismusverein-borna-kohrenerland.de/angebote/museum-schwind-pavillon-ruedigsdorf	Mi–So 13:00–17:00; Fr zu
+67	Putschelbank			146	1060
+24	Physiotherapeutische Praxis Andrä	Kohrener Straße 53	Geithain	83	2083
+66	Heimatmuseum			52	2723
+66	Zum Dorbochn	Markt 9	Wechselburg	51	2724
+1	Dr. Robert Richter			51	2731			Mo, Mi–Fr 8:00–12:00, Mo, Do 13:00–18:00, Di 13:00–19:00
+67	Burgstall			74	2826
+0,10	Dipl.-Med. Carola Vogel-Wagner, Innere Medizin	Rochlitzer Straße 74	Erlau	62	4263	03727 2180		Mo 14:00–17:00, Do 14:00–17:00
+67	Wappenfelsen			86	4801
+57	Bootsservice P. Groß	An der Talsperre 10	Mittweida	61	4837		www.boote-gross.de
+67	Pfaffenstein			109	4850
+39	Zschopautalhalle			61	4861
+31	Thai-Massage	Sattlergasse 4	Frohburg	172	742	034344 62527
+65	Miniaturen & Märchengarten	Gnandsteiner Hauptstraße 10	Frohburg	176	753	034344 61576	http://www.maerchengarten-im-kohrener-land.de
+66	Burg Gnandstein	Burgstraße 3	Frohburg	184	759	034344 61309	http://www.burg-museum-gnandstein.de	Mo zu; Di–Fr 10:00–17:00; Sa–So 10:00–18:00
+38,41	SG Gnandstein 49 e. V.	Gnandsteiner Hauptstraße 16	Frohburg	175	776	034344 61414	http://www.sggnandstein49.de
+67	Gaudenberg			243	865
+24	Praxis für Physiotherapie Friedemann	Töpferstraße 22	Frohburg	180	993	034344 64984	www.die-physio-frohburg.de
+66	Töpfermuseum	Baumgartenstraße 3	Frohburg	182	1024	034344 61547		Di–So 13:00–17:00
+66	Hofmannsche Sammlung	Kohrener Markt 8	Frohburg	178	1045	034344 61547		Mai–Okt: Di, Sa, So 13:00–17:00
+23	Dr. med. Birgit Kussmann			182	1062	034344 61261		Mo, Di 8:00–11:30, 16:00–18:30; Mi, Fr 8:00–11:30; Do 8:00–11:30, 15:00–17:00
+66	Technikmuseum Oldtimerverein Kohren-Sahlis	Terpitz 16	Frohburg	216	1192
+39	Turnhalle Narsdorf			189	2034
+44				208	2928
+44				207	3610
+46				264	2353
+67	Friedrich-August-Turm			268	2709			Mo–So 11:00–16:30
+67	Aussichtsplattform Gleisbergbruch			281	2715
+67	Gleisbergbruch			278	2720
+67	Panoramaausblick			251	2723
+67	Katzenstein			301	2897
+45				317	3189
+56	Reit- und Fahrverein Seelitz e. V.			274	3192		www.waldhotel-am-reiterhof.de
+44				292	3212
+56	Reitstall A			294	3220
+0,10	Dr. med. Katrin Danneberg - FÄ f. Innere Medizin			333	3828	03737 45105		Mo 9:00–13:00, 15:00–18:00; Di 8:00–13:00; Mi 8:00–11:00; Do 14:00–19:00; Fr 9:00–12:00
+1	Dr. med. dent. Gudrun Ahnert			333	3829
+56	Reiterhof Schneider	Obercrossen 52	Erlau	316	4262	0173 9467486
+46				284	4956
+56	Reitschule Jacob	Eschefelder Hauptstraße 37a	Frohburg	391	165
+56	Reitverein Echefeld	Eschefelder Hauptstraße 37a	Frohburg	390	168		www.reitverein-eschefeld.com
+67	Bastei			374	2868
+36	Freizeitanlage "Rochlitzer Muldeninsel"			435	3009
+51	Bike Park Rochlitz			438	3016
+68	FKK-Strand			374	3057
+68	"FKK-Bereich"			521	22
+44				470	32
+24	Physiotherapie Geier	Straße des 3. Oktober 4	Frohburg	550	528	034348 55956	www.physiotherapie-brit-geier.de	Mo–Do 7:00–20:30; Fr 7:30–16:00; Sa, So, Feiertag zu
+66	Schlossmuseum	Florian-Geyer-Straße 1	Frohburg	542	585	034348 51563	museum-schloss-frohburg.de
+72	Stadtbibliothek Frohburg	Brauhausgasse 10	Frohburg	547	588	034348 51037	www.frohburg.de/leben-und-wohnen/stadtbibliothek/	Mo, Do 14:00–17:00; Di 14:00–18:00; Fr 9:00–12:00, 14:00–17:00
+40	Naturfreibad Frohburg			549	626	03434 851674	www.frohburg.de/kultur-tourismus/naturfreibad/	15.–31. Mai, 18. Aug–12. Sep, 13. Sep–31. Dez 10:00–19:00; 1. Jun–17. Aug 10:00–20:00
+87	Vereinshaus Roda	Rodaer Dorfstraße 61	Frohburg	491	1209
+77	VHS Leipziger Land	Ossaer Weg 24	Geithain	526	1860
+72	Stadtbibliothek Geithain	Leipziger Straße 17	Geithain	546	1928	034341 43168	bibogha.euroschau.de	Di, Do 10:00–12:00, 13:00–18:00; Mi, Fr 10:00–12:00, 13:00–16:00; Sa 9:00–12:00; So, Mo, Feiertag zu
+41	FSV Alemannia Geithain 1990 e.V.	Badergasse 3	Geithain	532	1933		www.alemannia-geithain.de
+46				529	1940
+29	Podologische Praxis	Nikolaistraße 1	Geithain	542	1941	034341 40250		Unregelmäßig
+48	Fit und Chic			547	1943	034341 42712		Mo–Mi, Fr 9:15–21:30, Do 16:00–21:30, So 8:45–13:00
+66	Heimatmuseum	Chemnitzer Straße 20/22	Geithain	534	1961			Di, Do 10:00–17:00; Mi 9:00–15:00; Sa 14:00–17:00; Mo, Fr, So, Feiertag zu
+1		Paul-Guenther-Platz 1A	Geithain	507	1962	034341 42307	http://www.dr-lichtenberger.de	Mo, Do 8:00–13:00, 14:00–19:00; Di, Fr 8:00–14:00; Mi, Sa, So, Feiertag zu
+30	Heilpraktikerin Anja Steinbach			524	1980	034341 402187	naturheilpraxisgeithain.jimdofree.com	Termine nach Vereinbarung
+40	Freibad Geithain			498	1996
+46				494	2005
+1	Zahnarztpraxis Antje Gwozdz	Dresdener Straße 44	Geithain	509	2050	034341 42684	http://www.gwozdz.de	Mo, Mi 8:00–12:00, 13:30–18:00; Fr 8:00–12:00; Di 10:00–19:00; Do 8:00–15:30
+24	Physiotherapie Ines Kupfer			517	2059	034341 42863
+44				541	2853
+83	Kleingärtnerverein "Kaninchenhöhe"	Obere Lindenbergstraße 44	Rochlitz	507	2861
+83	Kleingärtnerverein "Döhlergärten"			473	2910
+39	Turnhalle Ziegeleiweg	Ziegeleiweg 3	Rochlitz	503	2910
+66	Schloss Rochlitz			452	2916	03737 492310	www.schloss-rochlitz.de	Mo zu; Di–Fr 10:00–17:00; Sa, So, Feiertag 10:00–18:00; Nov–März zu
+53	Restaurant Rainbow mit Kegel- und Bowlingcenter	Am Regenbogen 23	Rochlitz	476	2925	0173 8625957	www.rainbow-rochlitz.de
+45				474	2927
+1	Gemeinschaftspraxis Dres. Kober Fachzahnärzte	Leipziger Straße 21	Rochlitz	488	2944	03737 43383		Mo, Di, Do 7:30–18:00; Mi, Fr 7:30–13:00
+32	Hebammenpraxis Pluseins			456	2967	03737 781222	http://www.hebammenpraxis-pluseins.de	Mo–Fr 8:00–12:00; nach telefonischer Vereinbarung
+44				472	2968
+1	Dr. med Frank Petrich			505	2972		http://www.oraplantes.de	Mo 8:00–12:00, 15:00–19:00; Di–Mi 9:00–12:00, 15:00–19:00; Do–Fr 8:00–13:00
+1	Dipl.-Stom. Evelyn Radtke			467	2983	03737 47388		Mo 8:00–13:00, 14:00–18:00; Di 8:00–13:00, 14:00–19:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–16:00; Fr 8:00–13:00
+25	Praxis für Manuelle Medizin & Osteopathie			467	2983	03737 42951	www.schumann-osteopathie.de
+17	Praxis für Urologie	Rathausstraße 24	Rochlitz	461	2997	03737 40505		Mo 8:00–12:00, 14:00–18:00; Di zu; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+6	Dipl.-Med. Sabine Schulze	Rathausstraße 24	Rochlitz	461	2997	03737 42970		Mo 7:30–11:30, 13:00–15:30; Di 7:30–11:00, 15:00–18:00; Mi 7:30–12:00; Do 7:30–11:30, 13:30–18:00; Fr 7:30–11:30
+1	Dr. med Constanze Burghardt			482	2997			Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi 9:00–12:00, 14:00–16:00; Do 9:00–12:00, 14:00–19:00; Fr 9:00–13:00; 2. und 4. Sa im Monat 9:00–11:00
+11,10,16,0	Hausarztpraxis Christian Knetsch	Rathausstraße 22	Rochlitz	461	2999	03737 4596160	www.praxisknetsch.de	Mo–Fr 8:00–18:00
+23	Dr. med. Martin Grzelkowski	Rathausstraße 22	Rochlitz	462	2999		www.grzelkowski.de	Mo–Fr 7:30–12:00; Mo 16:00–18:00; Do 15:00–17:00
+10	Dr. Beckmann	Lindenallee 1	Rochlitz	490	3020		www.gemeinschaftspraxis-beckmann.de	Mo–Fr 7:30–11:30, Mo 14:30–16:00, Di, Do 14:30–17:30
+31	Zentrum für Therapie und Freizeit	Kirchgasse 2	Rochlitz	459	3026	03737 47355
+20	Gemeinschaftspraxis für Radiologie (PartG)	Gärtnerstraße 2	Rochlitz	480	3026	03737 49450		Mo 7:30–12:00, 13:00–18:00; Di 7:30–13:00; Mi 7:30–12:00, 13:00–17:00; Do 7:30–12:00, 13:00–16:00; Fr 7:30–14:00; nach Vereinbarung
+23	MVZ Rochlitz	Gärtnerstraße 2	Rochlitz	480	3029	03737 787 5200	http://www.lmkgmbh.de/LMK/mvzs/rochlitz/
+72	Bibliothek Rochlitz	Schulgasse 8-10	Rochlitz	461	3030	03737 42977	http://rochlitz.bbopac.de	Mo, Di 9:00–17:00; Do 9:00–18:00; Fr 9:00–16:00; Mi zu
+1	Dipl.-Med. Monika Nebe	Clemens-Pfau-Platz 26	Rochlitz	467	3055	03737 42149		Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 15:00–18:00, 8:00–12:00
+44				460	3068
+44				460	3095
+40	Stadtbad Rochlitz			466	3095	03737 43488	www.rochlitz.de/kultur-und-freizeit/sportstaetten/freibad-lehrschwimmbecken	Mo–So 10:00–19:00
+86	Jugendclub Alte Schmiede Rochlitz			494	3107
+46				491	3109
+39	Moto-Cross-Frohburg			572	446	0151 57 67 20 64	oacm.info
+45				564	544
+39	Sporthalle Frohburg	Von-Falkenstein-Straße 1		555	545
+3	Frauenarztpraxis Streidl	An der Wyhraaue 5	Frohburg	596	551	034348 51655	www.frauenaerzte.de/sandrastreidl	Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00; Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–16:00; Fr, Sa, So, Feiertag zu
+0	Hausarztpraxis Dr. Schmidt	Straße der Freundschaft 33	Frohburg	552	556	034348 51467		Mo, Di, Do 7:30–11:00, 16:00–18:30; Mi, Fr 7:30–11:00; Sa–So, Feiertag zu
+1	Zahnarztpraxis Arnold	Straße der Freundschaft 33	Frohburg	551	556	034348 51027	http://zahnarzt-dr-arnold.de	Mo, Mi 8:00–13:00, 14:00–18:00; Di, Do 8:00–13:00; Fr 8:00–13:00, 14:00–16:00; Sa, So, Feiertag zu
+33	Fit+	Straße der Freundschaft 33	Frohburg	553	557		frohburg.fitplus-club.de	Mo–So 6:00–23:00
+1	Zahnarztpraxis Rosello	Bahnhofstraße 28	Frohburg	581	582	034348 51545	zahnarztpraxis-frohburg.de	Mo, Do 8:00–12:30, 14:00–19:00; Di, Fr 8:00–12:30; Mi 8:00–12:30, 14:00–16:00; Sa, So, Feiertag zu
+24	Ihre Praxis für Physiotherapie	Markt 1	Frohburg	569	594	034348 568151	http://f-und-f-physio.com	Mo, Mi 12:30–19:00; Di, Do 8:00–12:00, 12:30–14:00; Fr 8:00–12:00, 12:30–15:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Rose	Markt 10	Frohburg	566	607	034348 51390
+44				553	628
+46				561	640
+45				562	642
+60	Geithainer Schützengesellschaft e. V.			617	1908
+45				583	1915
+80	Bürgerhaus Geithain	Louis-Petermann-Straße 10	Geithain	580	1929			Senioren–Club Mo–Do 10:00–16:00; Fr 10:00–12:00
+1		Schillerstraße 6	Geithain	589	1934
+7	Dr.med. Veit Hegenbarth			590	1943	034341 42498		Mo 9:00–13:00, 14:00–17:00; Di 9:00–13:00, 15:00–19:00; Mi 9:00–12:00; Do, Fr 9:00–13:00; Feiertag zu
+23	Praxis für Betriebsmedizin Dr med. Peter Haferkamp			568	1958	034341 33677		Termine nur nach Vereinbarung
+4	Praxis Dr. med. Annemarie E. Hommel	Robert-Koch-Straße 6	Geithain	557	1979	034341 33134		Mo 9:00–12:00, 13:00–17:00; Di, Fr 9:00–12:00; Mi 9:00–12:00, 14:00–18:00; Do, Sa–So, Feiertag zu
+28,16	Facharztpraxis für Psychiatrie und Psychotherapie	Robert-Koch-Straße 8	Geithain	554	1982	034341 41407		Mo nach Vereinbarung; 14:00–18:00; Di 10:00–12:00, 14:00–16:00; Mi, Do 9:00–12:00; nach Vereinbarung; Fr, Sa nach Vereinbarung; So, Feiertag zu
+1	Zahnärztliche Gemeinschaftspraxis	August-Bebel-Straße 2	Geithain	559	1984	034341 41567	zahnarzt-kyber.de	Mo–Do 8:00–18:30; Fr 8:00–12:00; Sa, So, Feiertag zu
+6	Augenarztpraxis	August-Bebel-Straße 2	Geithain	559	1985	034341 43648		Mo 8:00–12:00, 14:00–18:00; Di, Do 8:00–13:00; Mi 8:00–12:00, 14:00–16:00; Fr 8:00–12:00; Sa–So, Feiertag zu
+23	Dipl.-Med. Thomas Goldmann	Robert-Koch-Straße 8	Geithain	554	1985			Mo, Do 8:00–11:00, 16:00–19:00; Di 8:00–11:00, 15:00–17:30; Mi, Fr 8:00–11:00; Feiertag zu
+0	Arztpraxis für Allgemeinmedizin	August-Bebel-Straße 4	Geithain	565	1985	034341 41404	www.arztpraxis-voigt.de/arztpraxis-geithain/facharzt-allgemeinmedizin.html	Mo 8:00–11:30, 14:00–16:00; Di 8:00–11:30, 15:00–18:00; Mi, Fr 8:00–11:30; Do 8:00–10:00, 15:00–17:00; Feiertag zu
+0,3,10,6,16,20	Ärztehaus	Robert-Koch-Straße 8	Geithain	555	1986			Mo–Fr 7:00–18:30
+19	Facharzt für Chirurgie	Robert-Koch-Straße 8	Geithain	554	1987	034341 41408		Mo 8:00–12:00, 14:00–16:00; Di, Do 14:00–17:00; Mi, Fr 8:00–12:00; Feiertag zu
+24	Physiotherapie Hecht	Robert-Koch-Straße 8	Geithain	554	1987	034341 41409	www.physiotherapie-heike-hecht.de	Feiertag, Sa, So zu; Mo, Mi, Fr 8:00–18:00; Di, Do 8:00–19:00
+6	Facharzt für Augenheilkunde	Robert-Koch-Straße 8	Geithain	554	1987	034341 41405		Mo 8:00–12:00, 14:00–17:00; Do 8:30–12:00; Fr 8:00–11:30; Feiertag, Mi, Sa, So zu; Di 8:00–12:00, 14:00–18:00
+1	Zahnarztpraxis Erler	Robert-Koch-Straße 8	Geithain	555	1987	034341 41423		Mo, Mi 8:00–12:00, 13:00–18:00; Di, Fr 8:00–12:00, 13:00–16:00; Do 8:00–12:00; Feiertag zu
+23	Dipl. med. Antje Merkel	Robert-Koch-Straße 8	Geithain	556	1987	034341 41223		Mo, Do 8:00–10:30, 15:30–18:00; Di 8:00–10:30, 16:00–18:00; Mi, Fr 8:00–10:30; Feiertag zu
+23	FÄ Manuela Speer	Robert-Koch-Straße 8	Geithain	554	1988			Termine nach Vereinbarung
+33	FITOMAT	Robert-Koch-Straße 8	Geithain	556	1990			Immer offen
+3	Frauenarzt-Praxis S. Schirrmeister	Robert-Koch-Straße 8	Geithain	555	1991	034341 42462		Mo 8:00–12:00, 12:30–18:00; Di 8:00–12:00, 12:30–16:00; Mi 13:00–15:00; Do 8:00–12:00, 12:30–14:00; Fr–So, Feiertag zu
+27	Logopädische Praxis	Robert-Koch-Straße 19	Geithain	559	1992	034341 40678	www.alles-logo.de
+25	Privatärztliche Praxis - Dr. med. Katja Blumstengel			618	2514	03737 4494060	praxis-blumstengel.com	Mo–Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+38,60	PSG zu Rochlitz 1456 e.V.			624	2808		http://www.psg-rochlitz.de
+46,45				565	2861
+24	Trommer			558	2886	0373746465		Mo–Fr nach Vereinbarung
+66	Bauernmuseum			681	371
+40	Freibad Geringswalde			742	3961
+46				748	3962
+66	Traktormuseum Wyhra	Gartenweg 10		809	98
+24	Physiotherape Richter	Bornaer Weg 7	Borna	799	135
+1	Zahnarztpraxis Faifer	Bornaer Weg 7	Borna	800	135	03433 902400	www.zahnarztpraxis-faifer.de	Mo, Do 8:00–11:00, 14:00–18:00; Di, Fr 8:00–12:00; Mi 8:00–11:00, 14:00–19:00; Sa, So, Feiertag zu
+66	Wohngebäude	Benndorfer Weg 3	Borna	785	164	03433 851071	www.geschichtenhof.de	Mi–Fr 10:00–17:00; Sa, So, Feiertag 12:00–18:00
+66	Neuer Stall			783	165
+66	Alter Stall			784	167
+66	Scheune			786	168
+39	Sportplatz Neukirchen			845	332
+38	Sportlerheim "Fortuna Neukirchen"	Am Sportplatz 7	Borna	842	341
+24	Physiotherapie Steinbach			825	1495	034341 40909
+39	Sportplatz Frankenhain			826	1544
+78	Vereinshaus Frankenhain		Frohburg	814	1553
+78	Jugendclub		Frohburg	815	1555
+67	König-Friedrich-August-Turm			832	3996	0170 8066313		Sa, So, Feiertag 15:00–17:00 bei schönem Wetter
+87	Vereinsheim Bierkeller	Brauhausstraße 7	Geringswalde	783	4028
+45				751	4054
+39	Roselore Sonntag			772	4057
+66	Museum für Volksarchitektur und bäuerliche Kultur			881	2768	03737 449428	www.museum-schwarzbach.de
+39	Stockcar Rennstrecke MSC Hartha			891	4706		http://msc-hartha.de
+1	Zenker	Pestalozzistraße 49		929	4745	034328 38465	http://www.zahnarztpraxis-zenker.de	Mo, Mi 7:00–12:00, 13:30–18:30; Di, Do 7:00–12:00; Fr 7:00–12:00, 13:30–15:30; Sa, So, Feiertag zu
+23	MVZ am Krankenhaus Döbeln			938	4762
+86	Kinder- und Jugendhaus "Sunshine"			923	4790		www.bsw-muldental.de/kinder-und-jugendhaus-sunshine-hartha.html
+87	Carnevalsclub Wyhratal	Wyhraaue 4	Borna	1040	103	03433 852882
+56	Silvios Ranch			993	1592	034345 92406	http://www.silvios-ranch.de
+40	Parkhotel Muldental			1023	3074
+1	Arnold	Geschwister-Scholl-Straße 18	Hartha	1002	4653	034328 39252		Mo, Do 7:30–12:00, 13:30–19:00; Di 7:30–12:00, 13:30–16:00; Mi, Fr 7:30–12:00; Sa, So, Feiertag zu
+23	Dr. Wolfgang Preis	Geschwister-Scholl-Straße 13		992	4664
+36				1010	4692
+38,60	Scheibenschützengesellschaft e.V. Hartha			1004	4701		http://www.scheibenschuetzen-hartha.de
+60	Schützenplatz			1002	4705
+1	Wesiger	Pestalozzistraße 16	Hartha	971	4737	034328 39176	http://www.zahnaerzte-hartha.de
+45				950	4749
+72	Stadtbibliothek und Stadtinformation Hartha	Markt 2a		977	4781	034328 38331	www.hartha.de/portal/seiten/stadtbibliothek-900000024-26170.html	Mo–Fr 9:00–12:00; Di 9:00–12:00, 13:00–18:00; Do 9:00–12:00, 13:00–16:00
+29	Fusspflegestudio "Gut zu Fuss"	Eisberg 3	Colditz	1076	3641
+66	Museum der Stadt Borna	An der Mauer 2–4	Borna	1240	1	03433 27860	www.museum-borna.de
+3	Antje Hansen Fachärztin für Frauenheilkunde und Geburtshilfe			1248	21	03433 205212		Mo 14:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+10	MVZ Zentrum für Innere Medizin Dr. Berndt			1248	27	03433 206873	http://www.dr-berndt-gp.de	Mo 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:30–18:00; Sa, So, Feiertag zu
+24	Physiotherapie Freier	Lausicker Straße 2	Borna	1233	74	03433 219978	www.physiotherapie-freier.de	Mo–Do 8:00–20:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+29	Fußpflege Berger	Lausicker Straße 11	Borna	1234	90	03433 200907
+39	Sportarena Arche	Hauptstraße 34c	Colditz	1167	3319
+24	MAZE - Masterszentrum Borna	Röthaer Straße 8	Borna	1286	4	03433 8873210	http://www.maze-physio.de
+1	Zahnarztpraxis Etzold			1251	27		www.zahnarztpraxis-etzold.de
+1	Zahnarztpraxis DS Jörg Graupner			1251	27	03433 85 36 11	www.zahnarztpraxis-graupner.de	Mo 7:00–12:00, 13:30–19:00; Di 7:00–12:00; Mi 9:30–12:00, 13:30–19:00; Do 7:00–13:00; Fr 7:00–11:15; Sa, So, Feiertag zu
+10	Herr Dr. med. Henry Zimmer			1252	28
+73	Musikschule Borna	Grimmaer Straße 30	Borna	1264	36	03433 204368	http://musikschule-borna.de
+16	Dr. paed. Simone Slansky	Rudolf-Virchow-Straße 4	Borna	1343	39	03433 21 1633		Mo 12:00–14:00; Di 7:30–8:00; Mi 13:00–14:00
+8	Dipl.-Med. Andreas Liebing	Rudolf-Virchow-Straße 4	Borna	1344	39	03433 245981
+27	Caroline Richter	Rudolf-Virchow-Straße 4	Borna	1343	39	03433 205454	logopaedie-richter.de	Mo–Fr 7:00–19:00
+8	Dr. Claudia Döhler	Rudolf-Virchow-Straße 4	Borna	1344	40	03433 2484360	orthopaedie-borna.de	Mo 8:00–12:00; Di 8:00–12:00, 13:00–16:00; Do 8:00–12:00, 16:00–18:00
+28	Dr. med. Wolfgang Laube	Rudolf-Virchow-Straße 4	Borna	1344	40	03433 205891
+1	Zahnarztpraxis Khaled & Kollegen	Rudolf-Virchow-Straße 4	Borna	1346	41	03433 27490	http://zahnarztpraxis-borna.de	Mo, Mi, Do 7:30–18:00; Di 7:30–14:30; Fr 8:00–12:30; Sa, So, Feiertag zu
+17	Dipl.-Med. Andreas Lein	Rudolf-Virchow-Straße 4	Borna	1346	41	03433205360		Mo 8:00–12:00, 14:00–16:30; Di 8:00–12:00, 14:00–18:30; Mi 8:00–14:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+29	Stefanie Kischkel	Rudolf-Virchow-Straße 4	Borna	1346	42	0173 5995390
+33	fit + club	Leipziger Straße 63	Borna	1277	46		borna.fitplus-club.de	Mo–So, Feiertag 6:00–23:00
+22		Rudolf-Virchow-Straße 2	Borna	1347	46	03433 210	www.kliniken-leipziger-land.de
+26	Praxen für Ergotherapie Osteroth	Leipziger Straße 61	Borna	1281	47	03433 243438	http://www.ergotherapie-osteroth.de
+10	Station 10			1341	55
+39	Turnhalle Borna-Ost	Oststraße 2	Borna	1257	56
+78	Heimatverein des Bornaer Landes e. V.	Schulstraße 19	Borna	1253	79	03433 260890	http://heimatverein-bornaer-land.de	Mo–Do 8:00–13:00
+44				1291	1645
+1	Zahnarztpraxis Ehmann	Nicolaistraße 14		1272	3038			Mo 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 13:00–19:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:00–18:30; Sa–So, Feiertag zu
+23	MVZ	Schulstraße 14	Colditz	1270	3058
+1	Zahnarztpraxis Tilgner			1292	3061	034381468240
+66	Oflag IV-C			1309	3070		http://www.schloss-colditz.com
+26	Praxis für Ergotherapie Ute Punar	Kirchberg 4	Colditz	1295	3071
+66	Tischlereimuseum			1299	3073	034381 863148	www.colditz.info/tischlereimuseum/Tischnereimuseum-Schneider.html
+66	Fluchtmuseum	Schloßgasse 1	Colditz	1313	3074	034381 55530
+78	Landesmusikakademie Sachsen		Colditz	1305	3077	034381 469575	www.lma-sachsen.de
+40	Waldbad Colditz			1303	3306
+32	Hebamme Lehmann	Bornaer Straße 29a	Bad Lausick	1439	1340		http://www.hebamme-lehmann.de
+3	Dr. med. Ives Reiche			1448	1382
+72	Stadtbibliothek Bad Lausick	Straße der Einheit 23	Bad Lausick	1446	1415			Mo 15:00–18:00; Di, Do 14:00–18:00; Mi 9:00–12:00; Fr 15:00–18:00; Sa, So, Feiertag zu
+24	Marion Loth			1434	1419
+78	Seniorenbegegnungsstätte			1444	1419
+66	Kur- und Stadtmuseum			1444	1420		museum-bad-lausick.de	Do–Sa 13:00–17:00; So 14:00–17:00
+0	Arztpraxis für Allgemeinmedizin Schmidt	Stadthausstraße 12	Bad Lausick	1449	1424	034345 23000
+0	Dr. med Heike Pfaff			1437	1436			Mo 8:00–18:00; Di, Fr 8:00–11:30; Mi 8:00–12:00; Do 16:00–18:00; Sa–So, Feiertag zu
+0	Hausarztpraxis Schreiner & Kuntze			1432	1439	034345 22121	www.hausarztpraxis-schreiner-kuntze.de/bad-lausick.php	Mo 8:00–12:00, 14:00–16:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+28	Dipl.-Psych. Monika Böhl			1436	1457			Nach Vereinbarung
+24	Physiotherapie Creuzburg & Fuchs			1430	1530	034345 23224	www.creuzburg-fuchs.de
+27	Logopädie und Sprachtherapie			1431	1532	034345 52088
+29,1	Podologie Muldental			1431	1532	034345 909487		Mo–Do 8:00–17:00; Fr 8:00–15:00
+1	Susanne Wetzel			1431	1532	034345 22490	www.wetzel-praxis.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+1	Zahnärztliche Praxisgemeinschaft			1432	1533	034345 22490		Mo–Fr 8:00–12:00; Di, Do 14:00–18:00; Fr 13:00–15:30
+46				1442	1534
+30,25	Praxis für Osteopathie und Naturheilkunde			1438	1556	034345 52434
+26	Ergotherapie Nathalie Gall			1438	1556	034345 55532
+10,0	Mathias Günther			1438	1557	034345 55535		Mo 8:00–12:00, 13:00–20:00; Di, Do 8:00–12:00, 13:00–19:00; Mi 8:00–15:30; Fr 8:00–11:00
+64	Streichelzoo Colditz			1395	2904
+66	Dentalhistorisches Museum	Im Park 6b	Colditz	1380	3195	034381 189506	http://www.dentalmuseum.eu	Mi–So 10:00–17:00; 15. Dez–31. Jan zu
+16,15	Diakonie Kliniken Zschadraß	Im Park 15a	Colditz	1374	3195	03438187 0	http://www.diakoniezschadrass.de/startseite/
+26	Ergotherapiezentrum	Im Park 13b	Colditz	1379	3203
+38	SV Medizin Zschadraß			1357	3257
+44				1400	3362
+78	Alte Schule Commichau	Am Teichdamm 29	Colditz	1409	3386
+46				1470	83
+39	Sportplatz Kesselshain			1472	85
+87	Vereinshaus Eula	Straße der Genossenschaft 13	Borna	1502	165
+44				1532	342
+24	Dr. Carola Nisch	Burgstraße 1	Bad Lausick	1452	1413			Termin nach telefonischer Vereinbarung
+8,11,25	Median Klinik	Parkstraße 4	Bad Lausick	1518	1469	034345 610	www.median-kliniken.de/de/median-klinik-bad-lausick/
+8,15	Sachsenklinik Bad Lausick	Parkstraße 2	Bad Lausick	1480	1482	0343453 0	michelskliniken.de/kliniken/sachsenklinik-bad-lausick/ihre-klinik/
+42,40	TC Blau-Gelb Bad Lausick e.V.			1484	1493		www.tcbadlausick.de
+2	Haus am Kurpark	Steingrundweg 11	Bad Lausick	1528	1512
+0	Robby Schulze			1505	1530			Mo 8:00–11:00, 14:00–16:00; Di, Do 8:00–11:00, 15:00–17:30; Mi, Fr 8:00–11:00; Sa–So, Feiertag zu
+40	Freizeitbad RIFF	Am Riff 3	Bad Lausick	1450	1541	034345 71 50	http://www.freizeitbad-riff.de	Mo–So, Feiertag 9:00–22:00
+45				1454	1571
+44				1454	1579
+66	Korbsammlung Schönbach	Am Drachenberg 1	Colditz	1495	2548			Mai–Okt So 14:00–16:00
+86	Bürgerzentrum "Sächsische Krone"	Untere Dorfstraße 11	Colditz	1509	2586
+78	Jugendclub		Colditz	1510	2587
+53	Kegelbahn			1509	2589
+39	Sportplatz			1498	2644
+56	Horse Prevention & Training			1543	2967
+67	Muldenblick			1533	3360
+66	Schanzenmühle			1496	3921
+36,37	Fitness-Center			1489	4289			Mo–Fr 14:00–20:00; Sa 10:00–16:00
+46				1486	4300
+38	VFB Leisnig Vereinsheim	Chemnitzer Straße 103b	Leisnig	1494	4300
+40,37	Freibad Leisnig	Chemnitzer Straße 107	Leisnig	1483	4300
+65	Abenteuercamp Unger Outdoor Team	Klosterbuch 3	Leisnig	1525	4855	03727 600119	http://www.outdoorteam.de/Uebersicht_Camp_Klosterbuch.html
+66	Heimatmuseum Kitzscher			1637	504	03433 744874	kitzscher.de/leben/freizeit/heimatmuseum	So 14:00–17:00
+72	Stadtbibliothek Kitzscher			1640	504	03433 790940	kitzscher.de/leben/freizeit/bibliothek	Mo 10:00–12:00, 13:00–15:30; Di, Do 13:00–18:00; Fr 9:30–12:00, 13:00–16:00; Sa, So, Mi, Feiertag zu
+39	Martin Rütter Hundeschule Leipzig	Bad Lausicker Straße	Kitzscher	1569	554
+41	SV Eintracht Sermuth	An der Freiberger Muldenbrücke 1	Colditz	1597	3016
+22	HELIOS Klinik Leisnig	Colditzer Straße 48	Leisnig	1558	4208	034321 8 0	www.helios-gesundheit.de/kliniken/leisnig/
+4	KiWi - Kinderarztpraxis Wiederanders	Colditzer Straße 44	Leisnig	1553	4217	034321 554910	gesund-durch-kiwi.de	Mo, Do 8:00–13:00, 14:00–17:00; KW 2–52/2 Mi 8:00–13:00; KW 1–53/2 Mi 13:00–18:00; Fr 8:00–12:00
+39	Altes Kornhaus	Turnerstraße 26	Leisnig	1591	4246
+67	Wiprechtseck			1643	4246
+67	Bergfried		Leisnig	1635	4247
+67	Altan			1639	4248
+72	Bibliothek Burg Mildenstein			1636	4249
+66	Stiefelmuseum	Burglehn 9	Leisnig	1627	4254	034321 637090	www.leisnig.de	Offen nach telefonischer Voranmeldung
+66	Lutherstube	Kirchstraße	Leisnig	1612	4258		www.leisnig.de
+66	KFZ-Museum Andrä			1618	4258
+24	Physiotherapeutin Katja Schulenburg	Kirchstraße 13	Leisnig	1610	4259	034321 788972
+33	Solemed Fitness	Chemnitzer Straße 18	Leisnig	1577	4266
+1	Zahnarztpraxis Miruna Geyer			1583	4289	034321 13605	www.zahnarztleisnig.de	Mo 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 13:00–17:30; Mi, Fr 8:00–12:00; Feiertag zu
+39	Peter Apian Turnhalle			1585	4301
+33	Body Fit GbR	An der Muldenwiese 10	Leisnig	1620	4344
+39	Sportplatz An der Böttgerlinde	Jahnstraße 47	Leisnig	1551	4367
+66	Industrie-Museum Andrä			1591	4395
+67	Teufelskanzel			1618	4500
+38,60	Schützenverein Wyhratal e.V.			1712	58		http://www.svwyhratal.de
+46				1683	335
+56	Pferdesportzentrum Heuter			1733	654		www.rv-kitzscher.de/anlage
+57	Wassersport Sachsen			1742	4149		wassersport-sachsen.de
+67	Saxonia			1660	4214
+86	Jugendhaus Naundorf		Leisnig	1720	4535
+67	Aussichtsturm Halde Trages			1796	159
+67	Erzgebirgsblick			1786	189
+63	Modellflugplatz Lauterbach			1788	1373
+39	Reit-, Fahr- und Voltigierverein Kleinbardau	Kleinbardauer Kirchstraße 9	Grimma	1820	1922	03437 761175	rfvv-kleinbardau.de.tl
+86	Jugendclub "Bunker"			1818	2593
+67	Baggerkanzel (gelb)			1876	33
+66	Wilhelm-Ostwald-Museum	Grimmaer Straße 25	Grimma	1920	2434			Fr–Mi 10:00–17:00
+44				1885	2488
+0	Facharzt für Allgemeinmedizin	Rotsteg 3b	Grimma	1870	2548	034384 71219		Mo, Do 8:00–12:00, 16:00–18:00; Di 16:00–18:00; Mi, Fr 8:00–13:00
+40	Muldentalbad-Kleinbothen	Badstraße 29	Grimma	1924	2614	034384 71900	service.veolia.de/muldentalbad-kleinbothen/	Mai, Sep 10:00–18:00; Jun 10:00–21:00; Jul, Aug 9:00–21:00
+46				1917	2621
+57	Bootsverleih			1903	2994
+40,57	Thümmlitzsee			1911	3021
+45				1866	3682
+41	SV Germania Mölbis 1895 e.V. - Sportlerheim	Mölbiser Hauptstraße 51a	Rötha	1950	17		http://www.moelbiskicker.de
+67	Aussichtspunkt "Spinne"			1957	606
+0	Praxis für Allgemeinmedizin Heerklotz	Bad Lausicker Straße 19	Otterwisch	2009	1095	034345 22500
+67	Steinklippen			1993	2731
+39	Sporthalle	Clennen 8a	Leisnig	1998	4241
+62	Offroad Kids Otterwisch			2054	1125
+38,60	Schützenclub MTL e.V.			2134	2100		http://www.xn--schtzenclub-mtl-1vb.de
+60	Schießhalle Grimma			2135	2100	03437 971597	http://www.schiesshalle.de	Mo, Mi, Do 15:00–21:00; Sa 13:00–21:00; So 13:00–19:00; Feiertag zu
+33	INJOYmed	Am Weinberg 9	Grimma	2130	2108	03437 944439	www.injoy-med-grimma.de	Mo, Mi, Fr 8:00–22:00; Di, Do 7:00–13:00, 15:00–22:00; Sa 14:00–18:00; So, Feiertag 9:00–13:00
+67	Blick zur Schiffsmühle			2121	2454
+66	Schiffmühle			2147	2486		www.schiffsmuehle.de/#aktivitaeten	Apr–Okt Mo–So 8:00–19:00
+66	Museum Wassermühle Höfgen			2096	2527	03437 707572	www.wassermuehle-hoefgen.de	Fr–So 12:00–17:00
+86	Bürgerzentrum	Am Festplatz 4-6	Grimma	2071	3617		www.buergerzentrum-thuemmlitzwalde.de
+83	Kleingärtnerverein "Blütenpracht"			2063	3660
+0	Aljoscha Hartmann			2053	4488		hausarztpraxisdobernitz.de
+86	Kulturscheune	Neue Straße 1D	Leisnig	2133	4783
+46	Beachvolleyball-Sachsen Center Muldental			2202	2161
+62	Lap's Kart Center			2192	2175
+78	Muldentalhalle		Grimma	2212	2191
+39	Freizeithalle Grimma			2215	2193
+75	Tanzschule Wiede-Arnhold			2175	2195
+75	Tanzschule Leschik			2206	2196
+39	Sport-Sun-Fit			2213	2197
+44				2246	2214
+0	Praxis Schaller			2183	2237	03437 943048	arztpraxis-schaller.de
+44				2240	2239
+45				2242	2239
+45				2172	2253
+45				2191	2254
+46				2175	2400
+67	Bismarckturm (Grimma)	Turmweg	Grimma	2167	2534
+78	Denkmalschmiede Höfgen GmbH		Grimma	2189	2644		www.hoefgen.de
+44				2349	471
+38,42	SV 1919 Grimma	Broner Ring 28	Grimma	2297	2004	03437 700618	http://www.tennis-grimma.de
+53	Bowlingtreff Kugellager	Gerichtswiesen 21	Grimma	2345	2060	0172 7566886	www.bowlingtreff-kugellager.de	Di–Fr 17:00–22:00; Sa 14:00–1:00, So 10:00–22:00
+41	Husaren Sportpark	Lausicker Straße 8a	Grimma	2277	2096		www.fc-grimma.de
+40	Schwimmhalle Grimma	Vorwerkstraße 30c	Grimma	2341	2129	03437 762389	http://www.schwimmhalle-grimma.de
+33	Medi Salus			2316	2141
+6	Augenarztpraxis Muldenblick	Leipziger Straße 45	Grimma	2315	2161	03437 92310	muldenblick.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+5	Hautarzt Grimma	Leipziger Straße 45	Grimma	2314	2163	03437 915929	hautarzt-grimma.de	Mo, Mi, Do 8:00–12:00, 13:00–16:00; Di 10:00–13:00, 14:00–18:00
+46	Sporthalle Seume-Gymnasium	Colditzer Straße 30	Grimma	2306	2221		www.grimma.de//info/poi/Seume-Turnhalle-900016133-27290.html?site=info
+78	Soziokulturelles Zentrum	Colditzer Straße 30	Grimma	2306	2229	03437 917025	www.grimma.de/info/poi/soziokulturelles_zentrum_grimma-900015608-27290/info.html
+73	Orchesterschule JBO Grimma	Colditzer Straße 30	Grimma	2306	2231	03437 917025	orchesterschule.jbo-grimma.de
+1	Zahnarztpraxis Dr. med. Andrea Zeuner	Stecknadelallee	Grimma	2263	2231	03437 945780	www.zahnarztpraxis-zeuner.de
+86	AWO Freizeittreff Fritz	Lange Straße 1	Grimma	2330	2266
+38	Triathlonfreunde Muldental e.V.			2332	2266	0341 60076622	muldental-triathlon.de
+46				2273	2268
+38,51	RSG Muldental Grimma e. V.			2310	2272		www.rsg-grimma.de
+38,57	Grimmaer Ruderverein e.V.			2310	2272		www.ruderverein-grimma.de
+23	Praxis Dres. Dünnebier/Radestock			2348	2285
+44				2336	2290
+67	Plattform (Ruine)			2288	2293
+66	Kreismuseum Grimma	Paul-Gerhardt-Straße 43	Grimma	2348	2305	03437 911132	museum-grimma.de	Di–Fr, So 10:00–17:00
+67	Rabenstein			2255	2327
+56	Pferdehof "Black Horse Ranch"			2306	4585		www.black-horse-ranch.de
+39	Motocross Strecke „Glückauf Südfeld“			2253	4799		http://www.weisseerde-kemmlitz.de
+45				2304	4929
+39	Sporthalle Belgershain			2359	466		belgershain.de/bildung-kultur/sporthalle-belgershain/
+24	Stefanie Diestel			2367	1106
+66	Heimatstube	Hauptstraße 32	Parthenstein	2381	1133		heimatverein-pomssen.de/heimatstube
+66	Feuerwehrmuseum Grethen	Steinberger Straße 1	Parthenstein	2370	1588	03437 913647	http://www.feuerwehrmuseum-grethen.de
+28,24	Physiotherapeut Kienbaum			2374	2068
+39	Willi-Schmidt-Sportstätte			2400	2070
+44				2366	2071
+44				2360	2088
+44				2435	2137
+45				2436	2139
+23	Dr. med. Eva Gallus	August-Bebel-Straße 18		2355	2185			Mo 8:00–13:00, 15:00–18:00; Di 8:00–13:00; Mi 8:00–12:00; Fr 11:00–16:00
+22	Sana Klinikum Grimma			2375	2187	03437 93784000	www.sana.de/grimma
+24	Physiotherapeutische Praxis Annett Voigt			2383	2194
+20	Fachärztin für Nuklearmedizin	Beiersdorfer Straße 1	Grimma	2394	2213	03437 919370
+0	Stefan Berger			2380	2214
+8,25,19	Ortho Grimma			2373	2226	03437 912383	ortho-grimma.de	Mo–Do 8:00–11:00, Mo 13:00–16:00, Di–Do 13:00–15:00
+7,12,8,1	Ärztehaus Grimma	Straße des Friedens/Ärztehaus 27	Grimma	2383	2236		mein-aerztehaus-grimma.de
+77	Volkshochschule Landkreis Leipzig			2377	2252	03437 9252 90	www.vhs-lkl.de/beratung-und-kontakt/geschaefts-und-aussenstellen/geschaeftsstelle-grimma.html
+73	Musik- und Kunstschule Muldental	Schulstraße 72	Grimma	2376	2258	03437 94584	www.ms-lkl.de
+44				2381	2262
+80	Lichtspielhaus Grimma			2360	2263	03437 9261102	kino-grimma.de/das-kino
+86	Kinder- und Jugendhaus "Come In"	Nicolaiplatz 9	Grimma	2377	2269
+13	Magen-Darm-Praxis Fritzsch	Nicolaistraße 9a	Grimma	2372	2272	03437 913247	www.magendarmpraxis-grimma.de	Mo, Do 7:30–15:30; Di 7:30–17:00; Mi 7:30–14:00; Fr 7:30–14:00
+16,28	Fachärztin für Psychiatrie und Psychotherapie	Lange Straße	Grimma	2355	2279	03437 9783134		Mo, Do 8:00–12:00, 13:00–14:00; Di 9:00–12:00, 14:00–18:00; Feiertag zu
+66	DDR-Spielzeug Museum	Lange Straße 63	Grimma	2361	2285
+66	Seumehaus	Markt 11	Grimma	2370	2294
+72	Johann-Gottfried-Seume-Bibliothek	Friedrich-Oettler-Straße 12	Grimma	2385	2298		www.grimma.de/bildung_bibliotheken/
+67	Aussichtspunkt auf dem Burgberg			2427	2313
+67	Terrassen am Ufer der Mulde in Grimma			2391	2329
+67	Aussichtspunkt gegenüber St. Augustin			2353	2331
+86	Dorf der Jugend Alte Spitzenfabrik Waterkant			2421	2365
+50	Telekant			2420	2368
+67	Galgenberg			2390	2436
+67	Feueresse			2428	2657
+44				2381	2689
+87	Bildung im Obstland e.V.	Zum Gewerbegebiet	Grimma	2351	3277	034385 50563	www.grimma.de//info/poi/bildung-im-obstland-e-v--900015887-27290.html?site=info
+25,0	Arztpraxis Schulze	Fuchshainer Straße 35	Belgershain	2468	624	034293 44270
+1	Zahnarztpraxis Matthias Hunger	Ahornweg 2	Grimma	2505	2265	03437 945 13 2	www.zahnarzt-matthias-hunger.de	Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–16:00; Feiertag zu
+24	Freitag			2534	2272
+66	Göschenhaus	Schillerstraße 25	Grimma	2525	2316	03437 911118	www.goeschenhaus.de	Di, Do, Sa, So 10:00–17:00
+46				2514	2340
+33	California Fitness Factory	Tempelbergstraße 44	Grimma	2485	2352	03437 762290	http://www.california-fitness-factory.de	Mo–Do 8:00–12:00, 15:00–21:00; Mi, Fr 8:00–12:00, 13:00–21:00; Sa 16:00–19:00; So 10:00–13:00
+56	Pferdesportzentrum Grimma GmbH	Bahrener Straße 3	Grimma	2518	2429		psz-grimma.de
+87	Heimatverein "Zur Prinzengrotte"	Trakehner Straße 7	Grimma	2543	2633	03437 942871	www.bahren.de
+56	Reitervereinigung Gestüt Bahren	Trakehner Straße 18	Grimma	2541	2649	03437 919107
+56	Reitbetrieb Schöner Reiten	Thomas-Müntzer-Straße 7	Wermsdorf	2509	4748		rumpelreiten.de
+44				2580	355
+38,60	Schützenverein 1994 Threna	Grimmaer Straße 44	Belgershain	2559	377	034293 32759	www.schuetzenverein-threna.de
+39	TV Rot-Weiß Naunhof			2644	996
+39	Clade-Sportpark			2648	1013
+87	Heimatverein Beiersdorf	Neue Grimmaer Straße 10	Grimma	2601	1863		heimatverein-beiersdorf.de
+65	ArkaZien - Die verwunschene Erlebniswelt	Neue Grimmaer Straße 26	Grimma	2580	1903	03425 854360	arkazien.de	Di–Do, Sa, So 10:00–18:00; Mo, Fr zu
+86	Jugendclub Beiersdorf			2559	1926
+63	Modellflugplatz SV 01 Beiersdorf			2576	2070
+38,51	Radsport Nerchau		Grimma	2618	2919	034382 41391
+33	Gesundheitszentrum Schmorditz		Grimma	2625	2920	034382 40590	gesundheitszentrum-schmorditz.de
+66	Deutsches Spielschiffmuseum			2609	3873		deutsches-spielschiffmuseum.de
+0	Fachärztin für Allgemeinmedizin	Untere Hauptstraße 9	Grimma	2596	3874
+39	Turnhalle Mutzschen	Untere Hauptstraße 66		2558	3881
+4	Kinderarzt Dr. Sachse			2635	3903
+0	Facharzt für Allgemeinmedizin Hans-Frieder Richter	Obere Hauptstraße	Grimma	2608	3910	034385 51275		Mo–Do 7:30–11:00; Mo, Fr 14:00–19:00
+1	Zahnarzt Fr. Dr. Schmude			2618	3917
+24	Physiotherapie			2619	3917
+83	Kleingartenverein „Waldfrieden“ Mahlis	Gröppendorfer Straße 1	Wermsdorf	2631	4674
+87	Heimat- und Traditionsverein Mahlis	August-Bebel-Straße 5	Wermsdorf	2639	4677	034364 88579	www.meinmahlis.de
+87	Heimatverein Gröppendorfer Landfunken	An der Kiesgrube 8	Wermsdorf	2562	4931
+86	Bürger- und Vereinshaus Rittergut	Hauptstraße 1a		2691	25
+44				2743	864
+46				2710	869
+45,47,48	Parthelandhalle	Wiesenstraße 34	Naunhof	2736	872		www.naunhof.de/verzeichnis/visitenkarte.php?mandat=189920
+40	Waldbad Naunhof	Wiesenstraße 42a	Naunhof	2718	874
+33	Fitnesscenter am Waldbad Naunhof			2714	878
+45				2721	2090
+44				2721	2093
+87	Heimatverein Seelingstädt	Grimmaer Straße	Trebsen/Mulde	2719	2115		www.heimatverein-seelingstaedt-ev.de
+72	Bibliothek Nerchau	Gänsemarkt 11	Grimma	2693	2879	034382 41525	www.grimma.de/leben-in-grimma/kinder-jugend-und-bildung/bibliotheken/	Di 10:00–18:00, Do 12:00–18:00; Mo, Mi, Fr–So, Feiertag zu
+44				2682	2882
+24	DRK-Physiotherapie-Praxis	Gornewitzer Straße 30	Grimma	2729	2908	034382 42825	www.drkmuldental.de/angebote/gesundheit-und-praevention/physiotherapien/physiotherapie-nerchau.html	Mo–Fr 7:00–19:00; Sa, So, Feiertag zu
+0	Gemeinschaftspraxis für Allgemeinmedizin	Gornewitzer Straße 34	Grimma	2733	2911	034382 41360
+1	Praxis für Zahnerhaltung	Gornewitzer Straße 34	Grimma	2733	2911	034382 400770	www.zahnarzt-nerchau.de	Mo, Fr 8:00–13:00; Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00, 14:00–16:00; Sa, So, Feiertag zu
+86	Begegnungszentrum der Jugend und des Sportes	Jahnstraße 12a	Grimma	2709	2924		www.grimma.de/leben-in-grimma/kinder-jugend-und-bildung/kinder-und-jugendhaeuser/
+46				2720	2935
+86	Jugendclub Cannewitz	Alte Dorfstraße 23	Grimma	2740	3311
+53	Seehotel Horstsee Bowlingbahn			2724	4225
+87	Heimat- und Traditionsverein Mahlis	Gartenstraße 6	Wermsdorf	2669	4690	034364 88579	www.meinmahlis.de
+86	Bürger- und Vereinshaus	Hauptstraße 23	Naunhof	2820	346		www.naunhof.de/verzeichnis/visitenkarte.php?mandat=189917
+1	DentalEck Naunhof	Leipziger Straße 6	Naunhof	2780	866	034293 555616	www.dentaleck-naunhof.de	Mo–Do 8:30–12:00; 13:30–18:30; Di–Mi 13:30–19:00; Fr nach Vereinbarung
+23	SIGALMED Naunhof			2779	875
+66	Turmuhrenmuseum	Ungibauerstraße 1	Naunhof	2788	886	034293 32513	web.turmuhrenmuseumnaunhof.de	Mi–So 14:00–18:00
+24	Physiotherapie Eismann	Markt 6	Naunhof	2781	892	034293 34653	www.physio-ergo-eismann.de	Mo–Fr 8:00–20:00; Sa, So, Feiertag zu
+72	Stadtbibliothek Naunhof	Markt 6	Naunhof	2783	895	034293 55153	www.naunhof.de/seite/357102/ihre-stadtbibliothek.html
+23	Dr. med. Jens Uhlig Onkologie	Schulstraße 1	Naunhof	2771	898			Mo 8:00–12:00, 14:00–17:00; Di–Mi 8:00–10:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–10:00
+44				2761	910
+45				2769	916
+79	AKW Altes Kranwerk - Naunhof			2800	938
+44				2804	955
+45				2803	961
+50				2811	966
+1	Praxis für Zahnheilkunde Naunhof			2765	981	034293 29489	zahnaerzte-naunhof.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+67	Blick nach Seelingstädt			2752	2385
+38,53	KSV Rotation Trebsen	Bahnhofstraße	Trebsen/Mulde	2826	2550	034383 41500
+38,60	Schützenverein " Hubertus 90" e.V. Mutzschen			2807	3996		http://www.sv-hubertus90ev-mutzschen.de
+38,41	FSV Blau-Weiss Wermsdorf	Sachsendorfer Straße 2b	Wermsdorf	2841	4374		http://www.blau-weiss-wermsdorf.de
+16	Klinik für Kinder- und Jugendpsychiatrie			2752	4389		www.sanktgeorg.de/lageplan/karte.php?institut=91&standort=4
+23	Fachkrankenhaus Hubertusburg			2762	4390			Mo–Fr 8:00–16:00
+21,15,17	Klinik für Neurologie	Hubertusburg 88	Wermsdorf	2756	4404
+66	Karl Hans Janke	Hubertusburg 21a	Wermsdorf	2769	4421		http://www.karl-hans-janke.de
+23	Fachklinik für Drogenrehabilitation	Hubertusburg 39	Wermsdorf	2771	4431
+66	Lazarettmuseum (Alte Schule)	Pfarrgasse 2	Großpösna	2929	195		http://www.sanitaetsmuseum1813.de
+8	Sachsen-Klinik Naunhof	Eichaer Straße 44	Naunhof	2907	747	03429340 0	http://www.sachsen-klinik.de
+30,8,25	Schmerzpraxis Naunhof	Brandiser Straße 69	Naunhof	2876	866	034293 599650	www.schmerzpraxis-naunhof.de	Nach Vereinbarung
+38,60	Schützenbund Nauenhof und Umgegend 1894			2859	1057		http://snu1894.eu/ueber-uns
+58	Tauchsport- und Naturschutzzentrum Ammelshain	Altenhainer Straße	Naunhof	2939	1532		www.tauchsport-sachsen.de/tana
+39	Sport- und Freizeitstätte Altenhain	Grimmaer Landstraße 12	Trebsen/Mulde	2899	1961		www.trebsen.de//info/poi/sport-und-freizeitstaette-altenhain-900000021-27470.html?site=info
+38,60	Schützengesellschaft Trebsen und Umgebung e.V.			2931	2468
+87	Kultur und Jugend Trebsen e.V.	Seilergasse	Trebsen/Mulde	2868	2526	034383 635974
+87	Förderverein Mittelschule Trebsen e. V.	Wurzener Straße	Trebsen/Mulde	2899	2550	034383 41281	www.oberschule-trebsen.de/schulfoerderverein/
+39	Turnhalle Trebsen	Thomas-Müntzer-Gasse 1B	Trebsen/Mulde	2903	2553		www.trebsen.de//info/poi/turnhalle-trebsen-900000020-27470.html?site=info
+72	Stadtbibliothek Trebsen/Touristinformation	Markt	Trebsen/Mulde	2879	2560	034383 604 19	www.trebsen.de/rathaus-buergerservice/verwaltung/stadtbibliothek/	Di, Do, Fr 10:00–12:00; Di 13:00–18:00; Do 13:00–17:00
+87	Kinder-Sommerfest Neichen e.V.	Richard-Hennig-Straße	Trebsen/Mulde	2900	2712	034383 44306
+86	Jugendclub Fremdiswalde	Fremdiswalde 94		2974	3450
+57	Ruderbootverleih			3114	675
+49	Kletterwald Leipzig			3107	691		www.kletterwald-leipzig.de
+67	Johannas Höh			3113	2939			Immer offen
+56	Reiterhof Ekine	Dorfring 12	Beucha	3223	526	034292 642502	ekine.de/gutshof-leipzig-wolfshain/
+1	Zahnarztpraxis Preuss	An der Parthenaue 3	Brandis	3206	628	034292 86454
+33	Fitness- und Gesundheitssport Schüler	An der Parthenaue 3	Brandis	3206	628		http://www.bewegungsstudio-schueler.de
+24	Praxis für Physiotherapie Dressel	An der Parthenaue 44	Brandis	3203	628	034292 76150	http://www.physio-dressel.de	Mo–Do 8:00–19:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+26	Praxis für Ergotherapie Thüroff	An der Parthenaue 42	Brandis	3203	628	034292 63636
+38	Gesundheitsportverein Brandis	An der Parthenaue 44	Brandis	3202	628	034292 76150	http://www.gsv-brandis.de	Mo–Do 8:00–19:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+27	Praxis für Logopädie	August-Bebel-Straße 6	Brandis	3221	638		www.logopaedie-beucha.de	Nach Vereinbarung
+38,48,61,53,44,46	ESV Lok Beucha	August-Bebel-Straße 10	Brandis	3216	647		www.lok-beucha.de
+81	makerspace partheland	August-Bebel-Straße 12	Brandis	3222	651		makerspace-partheland.de
+67	Kirchberg Beucha			3242	666
+0,14	Hausarztpraxis Arnold & Kollegen	August-Bebel-Straße 32	Brandis	3225	680	034292 73705	hausarztpraxis-arnold.de	Mo, Di, Do 7:30–12:30, 13:30–17:30; Mi, Fr 7:30–12:30; Sa, So, Feiertag zu
+24,25	Praxis für Physiotherapie & Osteopathie	August-Bebel-Straße 32	Brandis	3224	680	034292 479056	www.physiotherapie-trummel.de
+0	Dr. Künzel			3234	708
+1	Zahnarztpraxis Hammerschmidt	Steinbruchsweg 1	Brandis	3244	746	034292 66507
+8,15	Median Klinik	Am Wald	Brandis	3208	1062	034292 840	www.median-kliniken.de/de/median-klinik-brandis/
+23	Fachklinikum Brandis	Am Wald	Brandis	3206	1062	034292 840	www.median-kliniken.de/de/median-standorte/median-klinik-brandis
+60	Schützengesellschaft Brandis e.V.	Siedlungsring 16a	Brandis	3198	1407
+56	Andalusiergestüt Ganaderia El Camino Andaluz	Trebsener Straße 3	Brandis	3181	1489	034292 79256
+44				3349	453
+86	Bürgerhaus Zweenfurth	Dorfstraße 2	Borsdorf	3349	476
+87	Heimatverein Beucha	Dorfstraße 64	Brandis	3287	631		www.heimatverein-beucha.de
+28	Psychologische Beratungspraxis	Beuchaer Straße 16	Brandis	3317	1044	034292 869536	beratung-eckert.de
+66	Bulldoghof Remler	Beuchaer Straße 14	Brandis	3316	1048	034292 74209	http://www.bulldoghof-remler.de	Do 16:00–19:00; Mo–Mi, Fr–So, Feiertag zu
+1	Dr. Mareike Skupin			3345	1081
+86	Brandis-Treff			3346	1086
+53	Kegelbahn Brandis			3305	1095
+72	Stadtbibliothek Brandis	Bahnhofstraße 20a	Brandis	3314	1097	034292 79698	stadtbibliothek-brandis.bibliotheca-open.de
+24	Therapiezentrum Hahn			3339	1099
+45				3312	1108
+1	Zahnärztliche Gemeinschaftspraxis	Erlenring 9	Brandis	3255	1122	034292 73207	www.zahnarzt-in-brandis.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa 8:00–12:00; So, Feiertag zu
+32	Hebammenpraxis Kathleen Schirner			3334	1123
+44				3315	1131
+3	Praxis für Gynäkologie & Geburtshilfe	Hauptstraße 34	Brandis	3334	1135	03437 93781711		Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–15:00; Mi 8:00–13:00; Do 12:00–14:00, 14:30–19:00; Fr 8:00–11:00
+33	fit+			3340	1142
+60	Sportplatz Schützenplatz (Jahnhöhe)	Waldstraße 6f	Brandis	3341	1186
+67	Loreley			3267	2563
+39	TSV 1906 Burkartshain	Nitzschkaer Straße 8	Wurzen	3264	3025	034261 61120	tsv-1906-burkartshain.mein-verein.de
+38	Vereinshaus TSV 1906 Burkartshain	Nitzschkaer Straße 8	Wurzen	3267	3031
+40	Freibad Burkartshain			3331	3031
+45				3264	3032
+86	Jugendclub Burkartshain	Thomas-Müntzer-Straße 19	Wurzen	3323	3035
+0	Fachärzte für Allgemeinmedizin Andreas Groß und Lydia Bräutigam	Straße der Einheit 7	Burkartshain	3290	3061		hausarzt-wurzen.de
+1	Zahnarztpraxis Bukartshain	Zum Tannenhof 12	Wurzen	3267	3073		www.zahnarztpraxis-burkartshain.de
+64	Damwildgehege			3308	3534			Immer offen
+46				3307	3575
+24	Praxis für Physiotherapie Bohry	Leipziger Straße 1	Wermsdorf	3322	4583	034361 63877
+56	Reit- und Kinderbauernhof Krasselt	Eiskellerweg 7	Wermsdorf	3316	4624	034361 55151	www.reiterhof-krasselt.de
+60	Schützenverein Malkwitz	Dahlener Straße 27	Wermsdorf	3325	4915
+87	Heimatverein Traditionspflege Malkwitz	Dahlener Straße 24a	Wermsdorf	3319	4918		www.malkwitz-sachsen.de
+45				3297	4975
+87	Heimatverein Calbitz | "Zum Lämmchen"	Ernst-Thälmann-Straße 28	Wermsdorf	3283	4993		http://www.calbitz.de
+72	Bibliothek Borsdorf	Heinrich-Heine-Straße 33	Borsdorf	3445	389	034291 21313	www.borsdorf-sachsen.de/bibliothek/	Mo, Di, Do 13:00–18:00; Fr 9:00–13:00
+0	Fachärztin für Allgemeinmedizin	Heinrich-Heine-Straße 25a	Borsdorf	3448	408	034291 86744
+1	Zahnärztliche Gemeinschaftspraxis	Heinrich-Heine-Straße 19	Borsdorf	3449	419	034291 86747	www.leff-mitew.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, nach Vereinbarung
+45				3374	723
+39	ESV Lok Beucha			3365	730
+50				3372	760
+39	HST Parthenaue e.V. Hundesportverein			3376	762
+56	Wild East Ranch	Neubauernsiedlung West 5	Brandis	3386	977	01515 0163766	www.wild-east-ranch.de
+39	Sportplatz Freundschaft			3374	1054
+23	Praxis Dr. Fischer			3373	1099
+1	Zahnarztpraxis Dilz	Leipziger Straße 13	Brandis	3363	1106	034292 72155	http://www.praxis-dilz.de	Mo, Do 8:00–12:00, 14:00–18:00; Di 11:00–16:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+38,35	Taekwondo Verein Tangun Brandis e.V.			3377	1172		www.taekwondo-verein-tangun-brandis.de
+44				3361	1703
+66	Dorf- und Bauernmuseum Kühren	Schulstraße 16	Wurzen	3428	3420		www.heimatverein-kuehren.de	Öffnung nach Absprache
+87	Rassegeflügelzuchtverein Luppa	Oberdorf 8	Wermsdorf	3360	4559
+87	Heimatverein Luppa	Oberdorf 8	Wermsdorf	3362	4559	034362 52758	http://www.heimatverein-luppa.de
+38	FSV Luppa 90	Bortewitzer Weg 12	Wermsdorf	3415	4611	034361 759993	www.fsv-luppa.de
+40	Naturbad Luppa			3447	4768	034361 686293	www.wermsdorf.de/tourismus/freizeitangebote.html?detail=11	Mo–So 9:00–20:30
+86	Jugendfreizeitzentrum Borsdorf	Leipziger Straße 6		3454	318
+66	Heimatmuseum	Leipziger Straße 5	Borsdorf	3473	332		www.heimatverein-borsdorf.de/oeffnungszeiten-kontakt
+44				3462	353
+39	Zweifeldsporthalle Borsdorf	Güterladestraße 2	Borsdorf	3459	456
+56	Cathis Reitanlage	Burgunderteich 2	Machern	3539	1464		www.cathis-reitanlage.com
+15,17	NRZ Neurologisches Rehabilitationszentrum Leipzig	Muldentalweg 1	Bennewitz	3490	1466	03425 888 0	http://www.rehakliniken.de/nrz-neurologisches-rehabilitationszentrum/11333
+24	Physiotherapie Bennewitz	Altenbacher Straße 6	Bennewitz	3520	2027	03425 852785	physio-bennewitz.de	Mo–Do 8:00–20:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Thieme	Leulitzer Straße 6f	Bennewitz	3526	2040	03425 854422
+67	Bismarckturm Wurzen	Am Wachtelberg 7	Wurzen	3516	2387			Apr, Mai, Sep, Okt: So, Feiertag 13:30–16:00; Jun, Jul, Aug: So, Feiertag 15:30–18:00
+39	Trabrennbahn Panitzsch			3600	168
+46				3597	185
+55	Discgolf Trabrennbahn Panitzsch			3590	213
+38,41	SV Panitzsch	Sommerfelder Straße 8	Borsdorf	3622	258	034291 21718	www.sv-panitzsch-borsdorf.de
+79	Parkbühne Panitzsch			3619	271
+44				3625	285
+1	Zahnarztpraxis Stenz	Lange Straße 5G	Borsdorf	3635	311	034291 22185		Mo, Do 7:00–13:00, 14:00–18:30; Di, Mi, Fr 7:00–13:00
+78	Kunstverein Panitzsch	Hauptstraße 10	Borsdorf	3629	330	034291 88406
+56	Reit- und Fahrsportgemeinschaft Panitzsch	Kirchgasse 2	Borsdorf	3633	353
+66	Margarete-Blank-Gedenkstätte	Dr.-Margarete-Blank-Straße 15	Borsdorf	3647	445		www.margarete-blank-gedenkstaette.com
+24	Praxis für Physiotherapie Iris Linke	Charlottenweg 7	Machern	3575	898
+46				3616	1144
+33	Fitstone	Gartenallee 8	Machern	3610	1156	034292 632618	www.fitstone.de
+39,41,46,53,34,44	Sportpark Tresenwald	Gartenallee 8	Machern	3611	1157	034292 65130	www.sportpark-tresenwald.de
+3	Frauenärztin	Seitenstraße 30	Machern	3613	1260	034292 75348		Mo 8:30–12:30; Di 8:30–12:30, 13:00–18:00; Mi 8:30–12:30; Do 13:00–18:00; Fr 8:30–12:30
+24	Janek & Kroschky			3605	1286	034292 66999
+72	Bibiliothek			3617	1297
+10	Internist			3601	1306	034292 7090	http://www.arztpraxis-list.de	Mo, Do 8:00–12:00, 15:00–19:00; Di, Mi, Fr 8:00–12:00
+38,42	Tennisverein Machern Grün-Weiß e.V.	Zeititzer Weg 2	Machern	3570	1315		tv-machern.de
+45				3604	1360
+44				3599	1362
+64	Hirschgarten			3643	1382			Immer offen
+0	Hausarztpraxis Bäßler & Thies	Leipziger Straße 66	Bennewitz	3626	1994	03425 814711	www.hausarztpraxis-baessler-thies.de
+1	Zahnarztpraxis Möller	Leipziger Straße 43	Bennewitz	3613	2090	03425 815603
+24	Die Praxis	Leipziger Straße 32	Bennewitz	3611	2105	03425 8359901		Mo–Do 8:30–18:00; Fr 8:30–15:00; Sa, So, Feiertag zu
+26	Praxis für Ergotherapie und Handtherapie	Bahnhofstraße 24	Bennewitz	3577	2106	03425 854027	ergotherapie-zacharias.de/ergotherapie-und-handtherapie/	Mo–Do 7:00–20:00; Fr 7:00–18:00; Sa, So, Feiertag zu
+0	Hausarztpraxis Kretzschmar	Dorfstraße 24a	Bennewitz	3610	2119	03425 810344	www.hausarztpraxis-kretzschmar.de
+44				3572	2123
+45				3571	2124
+86	Kinder- und Jugendtreff "Werner Moser"	Dorfstraße 27		3608	2130
+57	Marineking	Grimmaische Straße 3	Bennewitz	3602	2163		marineking.de	Termine nach Vereinbarung
+38,53	KSV 51 Bennewitz	An der Mulde 11	Bennewitz	3582	2180	03425 8577331	ksv-51-bennewitz.de
+39	SV Blau-Weiss Bennewitz	An der Mulde 2a	Bennewitz	3606	2186
+40	Freibad Dreibrücken	Leipziger Straße 1a	Wurzen	3626	2255
+46				3621	2261
+23	MVZ	Dehnitzer Weg 4	Wurzen	3635	2340
+23	Dr. med. Jörg Lehmann	Dehnitzer Weg 4	Wurzen	3636	2341	03425 816141
+56	Pferdehof Meltewitz			3627	4080		http://www.pferdehof-meltewitz.de
+86	Jugend- und Freizeitzentrum Meltewitz			3640	4120
+45				3629	4919
+0	Dr. Donaubauer	Bahnhofstraße 89	Dahlen	3594	4935
+0	Hausarztpraxis Key Uhlemann	Bahnhofstraße 68	Dahlen	3611	4944
+1	Schuster	Bahnhofstraße 18	Dahlen	3646	4962			Mo zu; Di–Mi 9:00–12:00, 14:00–18:00; Do 7:30–12:30; Fr 7:00–12:00; Feiertag zu
+0	Katja Heineke			3633	4968
+46				3728	502
+55	Golf & Country Club Leipzig	Kirschallee	Machern	3743	1193
+78	D5 Wurzen	Domplatz 5	Wurzen	3692	2320		www.ndk-wurzen.de
+31	Sanus Per Aquam	Färbergasse 25	Wurzen	3676	2323		http://www.massage-kosmetik-wurzen.de
+23	Dipl.-Psych. Jana Hufenbach			3742	2334	03425 815997
+66	Kulturhistorisches Museum Wurzen	Domgasse 2	Wurzen	3694	2341		www.kultur-wurzen.de/museum-wurzen
+1	Brit Janke	Wenceslaigasse 24	Wurzen	3678	2346	03425 928860	www.zahnarztpraxis-janke.de	Mo 13:00–18:30; Di, Mi 7:00–12:00; Do 13:00–18:30; Fr 8:00–13:00
+29	Chic	Bahnhofstraße 6	Wurzen	3667	2346			Mi, Do 11:00–19:00; Fr 8:00–16:00; Feiertag zu
+23	SR Carl-Wilhelm Ebert			3684	2348	03425 920021
+23	Dr. Viola Heidler			3689	2348	03425 920041		Mo 7:30–16:00; Di–Do 6:15–11:00; Fr 6:15–8:30
+1	Dr. med. dent. Silke Kollrich			3711	2350	03425 929993		Mo, Mi 7:30–12:00, 14:00–19:00; Di, Do 7:30–12:00; Fr 7:30–14:00
+23	Dr.-medic Imre Zoltán Nagy			3711	2350	03425 924900
+23	Dr. med. Inken Glawe			3710	2350	03425 924900
+0	Praxis für Allgemeinmedizin Göttsching	Albert-Kuntz-Straße 13	Wurzen	3711	2351	03425 929906	http://www.arztpraxis-goettsching.de	Mo 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–17:00; Sa, So, Feiertag zu
+23	Thomas Pöttgen			3710	2351	03425 924900
+72	Stadtbibliothek Wurzen	Markt 1	Wurzen	3694	2353	03425 920061	www.kultur-wurzen.de/stadtbibliothek-wurzen/	Mo–Di 13:00–18:00; Mi 9:00–12:00, 13:00–18:00; Do 13:00–18:00; Sa 9:00–12:00; So zu
+23	Dipl.-Päd. Brigitte Axtheim			3694	2360	03425 8561982
+1	Zahnarztpraxis Jacoby			3679	2361	03425 925700	zahnarztpraxis-jacoby.com	Mo–Fr 7:30–11:30, Mo, Mi 13:30–18:00, Do 13:30–16:30
+26	Ergotherapie Kramer	Albert-Kuntz-Straße 30b	Wurzen	3725	2363		www.therapiezentrum-wurzen.de
+23	Dr. med. Bärbel Krellig	Badergasse 12	Wurzen	3694	2365	03425 920127
+7	HNO-Praxis Dr. med. Bärbel Krellig	Badergraben 12	Wurzen	3690	2369		www.hno-praxis-krellig.de
+23	Doctor medic Luiza Gainuse	Badergasse 5		3696	2369
+8	Orthopädische Praxis Wurzen			3696	2370	03425 920150
+23	Dr. med. Elisabeth Kaltenborn			3697	2370	03425 920130
+1	Dipl.-Stom. Jens Clausing			3697	2372	03425 922283
+1	Dr.med.dent Uwe Reich			3739	2373	03425 924976	www.kfo-reich.de
+1	Zahnarztpraxis Dr. med. Benita Kunze			3739	2375	03425 924951	dr-benita-kunze.de
+1	Zahnarztpraxis Isabelle Philipp	Dr.-Külz-Straße 3	Wurzen	3739	2376	03425 929902	www.zahnaerztin-philipp.de	Mo 8:00–18:00, Di 8:00–13:00, Mi 8:00–16:00, Do 8:00–18:00, Fr 8:00–12:30
+23	Dr. med. Steffen Ambrosius			3739	2376	03425 925087
+1	Dr. med.(Univ.Szeged) Simone Klass			3678	2380	03425 81 71 00	www.zahnheilkunde-dr-klass.de	Mo 8:00–12:00; Di 9:00–13:00, 14:00–19:00; Mi 7:30–12:00; Do 10:00–14:00, 15:00–19:00
+24	Physiotherapie Birgit Hunger			3673	2381	03425 816907
+0,10,14	Praxis Dr. Woitek & Kollegen	Schweizergartenstraße 2a	Wurzen	3690	2384	03425 923082	www.dr-cornelia-woitek.de	Mo–Do 8:00–12:00, Mo 15:00–18:00, Do 16:00–18:00, Fr 8:00–10:00
+1	Zahnärztliche Gemeinschaftspraxis Alexander Gruner & Kristin Matzner	Schweizergartenstraße 2a	Wurzen	3690	2384	03425 853500	www.zahnarzt-gruner-matzner.de
+23	Gesundheitshaus "Alte Sparkasse"	Schweizergartenstraße 2a	Wurzen	3690	2385
+23	Dr. med. Manuela Albrecht	Schweizergartenstraße 2a	Wurzen	3690	2386	03425 925610	www.hautaerztin-wurzen.de
+0	Praxis für Allgemeinmedizin Grahl	Straße des Friedens 13	Wurzen	3717	2387	03425 923979
+1	Dr. med. Frank-Lutz Lautzschmann	Jacobsplatz 11	Wurzen	3700	2397	03425 920415	www.zahnarztpraxis-lautzschmann.de	Mo, Mi 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 13:00–17:00; Do, Fr 8:00–12:00
+1	Dr. med. Cornelia Finke			3701	2397	03425 920416
+23	Dr. med. Jürgen Klaußner			3662	2399	03425 929903	http://www.frauenarzt-klaussner.de
+23	Arztpraxis Bodendieck	Dresdener Straße 34a	Wurzen	3661	2400
+33	dab Fitness-Center	Friedrich-Ebert-Straße 3	Wurzen	3731	2406		http://www.dab-fitness-wurzen.de	Mo–Mi, Fr 8:30–22:00; Do 15:00–22:00; Sa 10:00–14:00
+23	Dr. med. Christine Reiche			3701	2412	03425 923255
+24	Praxis für Physiotherapie	Martin-Luther-Straße 18	Wurzen	3701	2425	03425 8526438	www.diepraxis-anjaweist.de
+75	Tanzschule Ritter	August-Bebel-Straße 5	Wurzen	3673	2430
+23	Dr. med. Christine Müller			3705	2433	03425 924740
+23	Dr. med. Steffi Bulst			3705	2434	03425 928384
+23	Dipl. med. Amir Miri			3705	2435	03425926523
+73	Musik- und Kunstschule	Clara-Zetkin-Platz 7	Wurzen	3700	2438		www.ms-lkl.de
+77	Volkshochschule Geschäftsstelle Wurzen	Lüptitzer Straße 2	Wurzen	3730	2443	03425 9047 0
+1	Dr. med. dent. Carmen-Maja Hoffmann			3708	2446	03425 923117
+1	Dr. med. Andreas Krause			3707	2447	03425 924017
+23	Dipl.-Med. Beate Junghans	Heinrich-Heine-Straße 3	Wurzen	3730	2455	03425 923020
+23	MR Dr. med. Willmar Schwarze			3681	2464	03425 920188
+1	Mario Arndt			3682	2464	03425 921968		Mo 7:30–12:00, 14:00–16:00; Di, Do 7:30–12:00, 14:00–19:00; Mi, Fr 7:30–13:00
+23	Dipl. Med. Ilka Gröger			3681	2465	03425 923081
+24	Maier	Heinrich-Heine-Straße 11	Wurzen	3730	2465
+23	Praxis Bielecki & Gentsch			3706	2471	03425 922722
+23	Dipl-Med. Steude	Straße des Aufbaus 3a		3697	3656			Mo 7:30–9:00, 14:00–18:00; Di 7:30–11:00; Mi 7:30–9:00, 10:00–12:00; Do 15:00–17:00; Fr 7:30–10:00
+66	Heimatmuseum Dahlen	Wurzener Straße 1	Dahlen	3657	4961	034361 812 0	www.heidestadt-dahlen.de	Nach Vereinbarung
+46				3789	7
+27	Praxis für Logopädie	Eilenburger Straße 4	Taucha	3811	8	034298 14525	www.schluckner.de	Nach Vereinbarung
+40	PartheBad Taucha			3783	14		www.parthebad.de
+72	Stadtbibliothek Taucha	Brauhausstraße 24	Taucha	3814	15	034298 65671	www.stadtbibliothek-taucha.de	Mo, Di, Do, Fr 13:00–18:00, Mo, Do 10:00–12:00; Mi, Sa, So, Feiertag zu
+24	Physiotherapie Am Spittelberg	Eilenburger Straße 42	Taucha	3836	16
+44				3790	25
+87	Stamm Ancalagon	An der Parthe 22	Taucha	3787	25		www.stamm-ancalagon.de
+44				3811	39
+45				3798	42
+10	Dr. med. Holm Fischer,	Geschwister-Scholl-Straße 2a	Taucha	3820	44
+26	Therapiezentrum Susann Gläser	Wurzner Straße 1c	Taucha	3793	52	034298 179714	tz-glaeser.de
+67	Bastei			3760	71
+67	Aussichtsturm			3768	85
+33	Fit In			3831	103
+72	Dewitzer Bücherkiste			3832	255
+56	Reiterhof in Sehlis			3774	345
+72	Sehliser Bücherkiste			3775	399			Feiertag, Mo–So 0:00–24:00
+66	Museum im Stasi-Bunker		Machern	3801	1447		www.runde-ecke-leipzig.de/index.php?id=253	Letzter Sa im Monat 13:00–16:00; letzter So im Monat 13:00–16:00
+87	Heimat- und Dorfverein "Wir für Nepperwitz"	Püchauer Straße 71	Bennewitz	3785	1829	03425 813733	www.nepperwitz.de/verein/
+56	Reiterhof			3786	1848
+28	Dr. Helge Marstaller			3787	2271
+38,42	Wurzener Tennisclub			3774	2312
+67	Rundturm	Kutusowstraße	Wurzen	3753	2315
+23	Medizinisches Versorgungszentrum			3787	2318
+22	Sana Klinikum Wurzen	Kutusowstraße 70	Wurzen	3790	2324	03425 930	www.sana.de/landkreis-leipzig
+40	Schwimmhalle Wurzen	Lüptitzer Straße 24	Wurzen	3758	2487
+72	Schulbibliothek			3756	2525
+56	Reiterhof			3763	4302
+63	Modellflugverein Leipzig-Taucha e.V.			3937	384		http://www.mfv-taucha.de
+39	SV Püchau			3854	1579
+1	Zahnarztpraxis Held	Dorfstraße 37	Thallwitz	3915	2065			Mo–Do 8:30–11:30; Fr 8:30–10:00; Sa, So, Feiertag zu
+41	Sportplatz Nischwitz	Zur Aue	Thallwitz	3899	2114
+39	Sportpark Nischwitz	Eilenburger Straße 22a	Thallwitz	3932	2163	03425 920556	http://sportpark-nischwitz.de	Mo, Mi, Fr 8:30–22:00; Di, Do, Sa 10:00–22:00; So, Feiertag 10:00–20:00
+46				3930	2171
+86	Lüptitzer Jugendclub	Wurzener Straße 3	Lossatal	3932	2738
+44				3941	3739
+39	SG Pehritzsch			3990	850		http://www.sg-pehritzsch.de
+38,41,46	SG Pehritzsch	Mühlweg 6	Jesewitz	4026	866	034241 50359	http://www.sg-pehritzsch.de
+56	Reitschule ad libitum	Hauptstraße 20	Jesewitz	3993	886		reitschule-ad-libitum.jimdofree.com
+44				3962	1504
+87	KulturRäume Püchau	Hauptstraße 16	Machern	3987	1511	03425 854081
+87	Heimatverein zu Püchau	Auenstraße 24	Machern	3983	1569	03425 810337
+63	Modellflugverein Hohburg e.V.			4035	2657		www.mfv-hohburg.de
+67	Blick zur Lüptitzer Höhe			4037	2967
+45				4002	3713
+1	Zahnarztpraxis Haase	Am Sportplatz 20	Lossatal	4020	3735	034262 61283
+41,43,46,48,61,82	SV 1898 Falkenhain e.V.			4025	3743		www.falkenhainer-sv.de
+39	Sportzentrum im Lossatal	Am Nieschweg 7	Lossatal	4020	3748
+66	Museum für Ur- und Frühgeschichte Frauwalde			4017	4192
+68	Bad			4042	4366
+66	Feuerwehrhistorische Ausstellung			3972	4823
+44				3981	4847
+66	Bäuerliches Museum	Dr.-Alfred-Brehm-Straße 2	Dahlen	3983	4860	034361 51683	www.bauernmuseum-schmannewitz.de	Apr–Dez: Sa, So 14:00–16:00
+23	MEDIAN Zentrum für Rehabilitation Schmannewitz	Waldstraße 4	Dahlen	3988	4964	034361 610	www.median-kliniken.de/de/median-zentrum-fuer-rehabilitation-schmannewitz
+5	Praxis Prof. Uwe Paasch Dr. Hartmut Paasch			4133	1111
+66	Park Canitz			4086	1799
+39	Gerhard-Seliger-Sporthalle	An der Schule 3	Lossatal	4125	3039	034262 44813
+1	Zahnarztpraxis Peter Hartung			4116	3044	034263 41291		Mo 15:00–19:00; Mi 8:00–13:00, 15:00–19:00; Do 8:00–12:00
+66	Steinarbeiterhaus	Kirchgasse 5	Lossatal	4127	3050		www.steinarbeiterhaus.de	So–Do 13:00–16:00
+44				4138	3050
+10	Dr. Callmeier	An der Linde 1a	Lossatal	4117	3053
+72	Gemeindebibliothek Hohburg			4108	3066	034263 70897
+56	Reiterhof Schoechert			4112	3117		www.lossatal.eu/info/poi/reiterhof-schoechert-hohburg-901000274-22901.html
+44				4208	597
+46				4335	122
+87	Heimatverein Thallwitz	Kollauer Straße 14	Thallwitz	4336	1800	03425 920917	http://www.heimatverein-thallwitz.de
+84	Deutscher Anglerverband OG Thallwitz	Neue Hauptstraße 44	Thallwitz	4291	1818		www.av-og-thallwitz.de
+41	SSV Thallwitz-Nischwitz 04 e.V.	Am Sportplatz	Thallwitz	4296	1850		http://www.ssv-thallwitz-nischwitz.de
+38,53	Kegelsportverein Thallwitz	Am Sportplatz 16,16a	Thallwitz	4290	1853
+30	Allgemein und Naturheilkunde	An der Furt 1	Lossatal	4252	3569
+44				4383	813
+67	Holzberg			4390	2469
+1	Augustin; Andrä			4411	2492
+40	Freibad Böhlitz			4391	2629			Mai–Sep: Mo–So 10:00–20:00
+66	Red Star Company	Steinbergstraße 20	Thallwitz	4432	2820
+67	Schildbergturm			4404	3900
+1	Dipl. Stom Grit Rosalewski	Wurzener Straße 39c	Belgern-Schildau	4432	4284	03422 150286		Mo 8:00–15:00; Di, Do 8:00–12:00, 14:00–19:00; Mi 8:00–13:30; Fr 8:00–13:00
+44				4437	4692
+1	ZAHNARZTPRAXIS HOFFMANN	Hainbuchenweg 2	Eilenburg	4546	1184	03423 602426
+57,38	Bootshaus Ruderclub Eilenburg e.V.	Stadtpark 2		4534	1302
+64	Tierpark Eilenburg			4530	1319		tierpark.eilenburg.de
+83	Kleingärtnerverein Groitzscher Aue			4477	1343
+83	Kleingärtnerverein Sewastopol			4497	1388
+83	Kleingärtnerverein Reichsbahn			4538	1393
+39	Belian-Sporthalle	Dr.-Belian-Straße 8	Eilenburg	4549	1396
+86	Kultur - Scheune Erdenreich			4538	4309		http://garten-erdenreich.de
+38,60	Privilegierte Schützengilde Schildau e.V.	Bauersweg 1		4476	4478		schuetzengilde-schildau.de
+56	Pferdesport-Arena Schildau	Bauersweg 1		4484	4504		www.pferdesport-arena.de
+46				4458	4713
+39	SG Sitzenroda	August-Bebel-Straße 12	Belgern-Schildau	4507	4719
+31	Massagen Wellness Eilenburg - Corina Wuttig	Bergstraße 37	Eilenburg	4567	1129		www.massagenineilenburg.com	Nach Vereinbarung
+45				4616	1153
+22	Klinik Eilenburg	Wilhelm-Grune-Straße 5-8	Eilenburg	4604	1211	03423 6670	www.kliniken-delitzsch-eilenburg.de/standort-eilenburg
+0,10	Hausarztpraxis Thorsten Koch	Leipziger Straße 53	Eilenburg	4587	1287
+44				4628	1305
+45				4624	1314
+8	Orthopädie Dr. Maria Raeck	Goethestraße 16	Eilenburg	4632	1340
+87	Tourismus- und Gewerbeverein Eilenburg e. V.			4606	1346		www.tgv-eilenburg.de
+66	Stadtmusum Eilenburg			4605	1347	03423 652222	www.kulturunternehmung.de/museum.php
+72	Stadtbibliothek Eilenburg			4607	1348	03423 652220	www.kulturunternehmung.de/bibliothek.php
+4	Kinderäztliche Praxis Eilenburg	Breite Straße 9	Eilenburg	4598	1355	03423 606675		Mo, Di, Do 8:00–11:30, 15:00–16:30; Mi, Fr 8:00–11:30; nach Vereinbarung; Feiertag zu
+27	Praxis für Sprachtherapie und Logopädie Kölsch	Dr.-Külz-Ring 10	Eilenburg	4599	1380	03423 709510	www.angelika-koelsch.de
+77	Volkshochschule Nordsachsen	Dr.-Külz-Ring 9	Eilenburg	4592	1380
+1	Zahnarztpraxis Lena Stoperka	Wilhelm-Raabe-Straße 5	Eilenburg	4592	1394
+44				4587	1400
+0	Praxis für Allgemeinmedizin Uwe Völker	Wilhelm-Raabe-Straße 9	Eilenburg	4592	1403	03423 607300
+44				4570	1414
+86	Bürgerhaus Eilenburg	Franz-Mehring-Straße 23	Eilenburg	4578	1416		www.buergerhaus-eilenburg.de
+39	Sporthalle u. Judo - Trainingszentrum			4564	4236
+24	Praxis für Physiotherapie	Albert-Lange-Straße 21	Belgern-Schildau	4561	4276
+1	Zahnärztin C. Groth	Albert-Lange-Straße 30	Belgern-Schildau	4551	4283	03422 150072		Mo–Mi 8:00–12:00, 15:00–18:00; Do–Fr 9:00–12:00
+66	Schildbürger- und Gneisenaumuseum	Marktstraße 14	Belgern-Schildau	4563	4291
+72	Stadtbibliothek			4558	4293
+0	Arztpraxis Schildau	Querstraße 6	Belgern-Schildau	4596	4311			Mo 8:00–13:00, Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 8:00–12:00
+27	Praxis für Logopädie Isette Richter			4582	4320	034221 568858
+53	Kegelbahn Schildau			4558	4326
+38	Vereinsheim	Kurzwalder Straße 2	Belgern-Schildau	4575	4328
+39	TSV 1862 Schildau			4569	4329		www.tsv-schildau.de
+39	Sportzentrum Ilburg Stadion	Schloßaue 1	Eilenburg	4669	1257
+46				4671	1275
+39	Aktiv-Oase Eilenburg	Am Alten Celluloidwerk 6	Eilenburg	4652	1475
+40	Schwimmhalle	Ziegelstraße 13	Eilenburg	4653	1510	03423 758398
+36				4692	1569
+45				4688	1572
+23	Praxis Maike Klaussner			4698	1615	03423 758690	http://www.praxismaikeklaussner.de	Mo–Fr 8:00–11:00, Mo, Di, Do 15:00–18:00; nach Vereinbarung
+44				4688	1629
+46				4732	1762
+40	Seebad Neumühle			4718	4488
+41	SV Naundorf			4830	427		sv-naundorf.de
+39	Wasserskianlage Eilenburg	Sprottaer Landstraße 64	Eilenburg	4756	1778
+46				4759	1778
+60	Vereinshaus Heimatverein Wilschütz	Dorfstraße 37	Mockrehna	4757	3545
+86	Jugendclub Naundorf	Hauptstraße 1	Zschepplin	4887	385
+56	Schwarzbachhof Stichel	Lindenallee 15	Doberschütz	4876	2052	03423 601706	www.schwarzbachhof.de
+44	SV 1900 Audenhain e.V.			4902	3310		http://www.sv1900audenhain.de.vu
+23	Dipl.-Med. Pia Jahn			4943	3320
+56	Pferdehof Schwarz	Thomas-Müntzer-Straße 11	Doberschütz	4958	1416	0173 436 778 6	xn--pferdehof-schwarz-mrtitz-3oc.de
+86	Jugendclub Mörtitz	Schulgasse 8	Doberschütz	4998	1416
+44	LSV Mörtitz			4983	1456		www.lsv-moertitz.de

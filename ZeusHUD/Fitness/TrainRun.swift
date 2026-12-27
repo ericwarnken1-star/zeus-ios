@@ -69,12 +69,11 @@ final class TrainRun: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
         kcal += met * 3.5 * Double(w?.workout.weight ?? 75) / 200 / 60 * secs
     }
 
-    /// Beim Öffnen: läuft diese Einheit schon, geht es weiter, sonst neu vorbereiten
+    /// Beim Öffnen: läuft schon ein Training, geht dieses weiter, sonst neu vorbereiten
     func prepare(_ week: Int, _ day: Int, light: Bool, _ w: WatchManager) {
         guard let p = TrainPlans.shared.plan else { return }
         let k = TrainPlans.key(p, week, day)
-        if key == k && (started || finished) { return }
-        if started { stop(save: false) }
+        if started || (key == k && finished) { return }
         let s = TrainRules.session(p, week, day)
         self.w = w; plan = p; self.week = week; key = k; session = s; extra = s?.gps ?? false
         steps = (s.map { TrainPlans.steps(p, $0, week, light: light) } ?? []).filter { !extra || $0.kind != .cardio }

@@ -41,7 +41,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return .fWohl
         case .coach: return .coach
         case .freunde: return .fFreunde
-        case .app: return .aussehen
+        case .app: return .einstellungen
         }
     }
     var open: Dest {
@@ -53,14 +53,14 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return .fWohl
         case .coach: return .coach
         case .freunde: return .freunde
-        case .app: return .fMehr
+        case .app: return .einstellungen
         }
     }
     var items: [Dest] {
         switch self {
-        case .tag: return [.statistik, .bericht, .level]
-        case .training: return [.gps, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken]
-        case .essen: return [.essensplan, .einkauf, .angebote, .vorrat, .essen, .fotoEssen, .wasser, .ziele]
+        case .tag: return [.woche, .statistik, .bericht, .level]
+        case .training: return [.gps, .nachtragen, .kiplan, .kraft, .plan, .geraete, .routen, .entdecken]
+        case .essen: return [.essensplan, .einkauf, .angebote, .vorrat, .essen, .essenSprache, .fotoEssen, .wasser]
         case .uhr: return [.waagen, .importieren, .anleitung]
         case .wohl: return Array(Dest.fWohl.children.prefix(8))
         case .coach: return [.kiplan, .fotoEssen, .bericht]
@@ -443,11 +443,11 @@ private struct MenuCard: View {
     private var value: MenuValue {
         switch area {
         case .tag:
-            let steps = w.steps ?? 0, goal = StepGoal.value
+            let today = w.stepsToday, steps = today ?? 0, goal = StepGoal.value
             var sub: [String] = []
             if Pro.shared.isPro, let r = scores.readiness { sub.append("Tagesform \(r)") }
             if let s = scores.sleepHours { sub.append(String(format: "Schlaf %.1f Std.", locale: german, s)) }
-            return MenuValue(value: w.steps == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
+            return MenuValue(value: today == nil ? "--" : steps.formatted(), unit: "von \(goal.formatted()) Schritten", sub: sub.joined(separator: " · "),
                              fraction: Double(steps) / Double(max(1, goal)), week: weekSteps)
         case .training:
             let week = trainings, min = Int(week.reduce(0) { $0 + $1.seconds } / 60)
@@ -457,8 +457,8 @@ private struct MenuCard: View {
                              sub: next.map { "Als Nächstes: \($0)" } ?? (min > 0 ? "\(min / 60) Std. \(min % 60) Min. insgesamt" : "Tippen und loslegen"),
                              week: perDay(week.map { ($0.start, $0.seconds / 60) }))
         case .essen:
-            let k = food.totals(on: Date()).kcal
-            return MenuValue(value: Int(k).formatted(), unit: "von \(Int(food.goals.kcal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, food.goals.kcal))
+            let k = food.totals(on: Date()).kcal, goal = TuneStore.shared.goals().kcal
+            return MenuValue(value: Int(k).formatted(), unit: "von \(Int(goal).formatted()) kcal", sub: "Wasser \(Int(food.waterMl(on: Date())).formatted()) ml", fraction: k / max(1, goal))
         case .uhr:
             guard w.status == .connected || w.demo || w.bpm != nil else { return MenuValue(value: "Uhr getrennt", sub: "Tippen zum Verbinden") }
             var sub: [String] = []

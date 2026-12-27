@@ -179,11 +179,17 @@ struct LoggedWorkout: Codable, Identifiable {
     let maxHR: Double?
     /// Pausen in Sekunden (ältere Einträge: nicht aufgezeichnet)
     var paused: Double?
+    /// Von Hand nachgetragen
+    var manual: Bool?
     /// Trainingszeit ohne Pausen
     var seconds: Double { max(0, end.timeIntervalSince(start) - (paused ?? 0)) }
 }
 
 enum WorkoutLog {
+    /// Ein Training ist dazugekommen oder gelöscht
+    static let changed = Notification.Name("workouts.changed")
+    private static func save(_ l: [LoggedWorkout]) { Storage.save(l, "workouts.json"); NotificationCenter.default.post(name: changed, object: nil) }
+
     static func all() -> [LoggedWorkout] { Storage.load("workouts.json", as: [LoggedWorkout].self) ?? [] }
     /// Trainings von heute. Wird bei jedem Pulswert gebraucht, deshalb nur neu gelesen, wenn sich die Datei oder der Tag geändert hat.
     static func today() -> [LoggedWorkout] {
@@ -195,13 +201,17 @@ enum WorkoutLog {
     }
     private static var cache: (changed: Date?, day: Date, list: [LoggedWorkout])?
 
-    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?, paused: Double = 0) {
+    static func add(kind: String, start: Date, end: Date, kcal: Double, meters: Double?, avgHR: Double?, maxHR: Double?, paused: Double = 0, manual: Bool = false) {
         var list = all()
-        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR, paused: paused > 0 ? paused : nil)
+        let w = LoggedWorkout(kind: kind, start: start, end: end, kcal: kcal, meters: meters, avgHR: avgHR, maxHR: maxHR, paused: paused > 0 ? paused : nil, manual: manual ? true : nil)
         guard !list.contains(where: { $0.id == w.id }) else { return }
         list.append(w)
-        Storage.save(list, "workouts.json")
+        // Nachgetragenes liegt zwischen den anderen
+        if manual { list.sort { $0.start < $1.start } }
+        save(list)
     }
+
+    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }) }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.
@@ -214,7 +224,7 @@ enum WorkoutLog {
             starts[m, default: []].append(w.start)
             return true
         }
-        if !fresh.isEmpty { Storage.save((list + fresh).sorted { $0.start < $1.start }, "workouts.json") }
+        if !fresh.isEmpty { save((list + fresh).sorted { $0.start < $1.start }) }
         return Array(fresh)
     }
 }

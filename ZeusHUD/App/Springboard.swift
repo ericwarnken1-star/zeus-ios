@@ -202,6 +202,7 @@ struct HomeTab: View {
             ZStack {
                 HUDBackground(wallpaper: true)
                 VStack(spacing: 0) {
+                    if !editing { WeekBanner().padding(.horizontal, 12).padding(.top, 4) }
                     topBar.padding(.horizontal, 16)
                     GeometryReader { area in
                         // Leiste und Seitenpunkte liegen über der Seite
@@ -241,6 +242,7 @@ struct HomeTab: View {
             guard let d else { return }
             DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
         }
+        .onChange(of: router.editHome) { _ in withAnimation { editing = true } }
         .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
         .modifier(LiveScores(scores: $scores))
         .sheet(isPresented: $adding) { AddToHomeView(page: page).environmentObject(w).environment(\.palette, pal) }
@@ -685,7 +687,7 @@ struct HeartWidget: View {
     private var values: some View {
         HStack(spacing: 0) {
             mini("sun.max.fill", Pro.shared.isPro ? (scores.readiness.map { "\($0)" } ?? "--") : "Pro", "Tagesform", Hue.day)
-            mini("figure.walk", w.steps.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
+            mini("figure.walk", w.stepsToday.map { $0.formatted() } ?? "--", "Schritte", Hue.steps)
             mini("moon.fill", scores.sleepHours.map { "\(comma1($0)) h" } ?? "--", "Schlaf", Hue.sleep)
         }
         .padding(.vertical, 7).padding(.horizontal, 6)
@@ -856,7 +858,7 @@ struct WidgetTile: View {
             HRChart(values: w.liveHR.suffix(60).map(\.v), color: c, height: size == .large ? 200 : size == .medium ? 56 : 40)
         case .schritte:
             MiniBars(values: weekSteps, color: c, goal: Double(StepGoal.value)).padding(.top, 10).padding(.bottom, 6)
-            big(w.steps.map { $0.formatted() } ?? "--", size == .small ? "" : "von \(StepGoal.value.formatted())")
+            big(w.stepsToday.map { $0.formatted() } ?? "--", size == .small ? "" : "von \(StepGoal.value.formatted())")
         case .tagesform:
             ringRow(Double(scores.readiness ?? 0) / 100, scores.readiness.map(String.init) ?? "--", "von 100") { small(scores.readinessText, size == .large ? 8 : 4) }
         case .schlaf:
@@ -864,12 +866,12 @@ struct WidgetTile: View {
             else { Image(systemName: "moon.zzz.fill").font(.system(size: 34)).foregroundColor(Hue.light(c).opacity(0.55)).frame(maxWidth: .infinity, maxHeight: .infinity) }
             if let h = scores.sleepHours { big(comma1(h), "Std." + (Pro.shared.isPro ? (scores.sleepScore.map { " · Score \($0)" } ?? "") : "")) } else { small("Noch keine Nacht") }
         case .gegessen:
-            let t = n.totals(on: Date())
-            ringRow(t.kcal / max(1, n.goals.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(n.goals.kcal).formatted())") {
+            let t = n.totals(on: Date()), g = TuneStore.shared.goals()
+            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal).formatted())") {
                 VStack(spacing: 9) {
-                    MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, dim: Palette.onGlass)
-                    MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, dim: Palette.onGlass)
-                    MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, dim: Palette.onGlass)
+                    MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, dim: Palette.onGlass)
+                    MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, dim: Palette.onGlass)
+                    MacroBar(label: "Fett", value: t.fat, goal: g.fat, color: Hue.fat, dim: Palette.onGlass)
                 }
             }
         case .wasser:

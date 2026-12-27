@@ -1,0 +1,33 @@
+57	KYC Regattabahn Bravo			55	1364
+45				349	20
+57	Bauwagen 1			303	50
+57	LocalWindHeroes Surfschule	Strandweg 31	Waabs	303	50	0174 6789624	www.localwindheroes.de	In der Saison: 10:00–18:00
+57	KYC Regattabahn Alpha			281	1916
+54	Minigolf-Bahn			628	190
+44	Tischtennis			606	248
+52	Boulebahn			605	250
+56	Reiterhof Tramm	Dorotheenthal 15	Damp	693	121		www.reiterhof-tramm.de
+45				729	162
+44				727	164
+46				691	251
+37	Saunalandschaft			841	251
+46				845	259
+70	Key Zone			816	260		key-zone.de/damp/
+39	Odin-Halle			883	216
+42,41,44,45,50,49	Indoor-Spaßpark "Funhalla"			872	217		www.ostsee-resort-damp.de/sport-spiel-spass/indoor-spasspark/	10:00–18:00
+22	VITREA Ostseeklinik Damp			856	223	04352 806001	www.vitrea-gesundheit.de/kliniken/damp-ostseeklinik/
+40	Entdeckerbad	Seeuferweg 10	Damp	883	233	04352 801900	www.ostsee-resort-dampland.de/erlebniswelt	Mo–So 10:00–19:00
+54	Wikingergolf			867	241			Mo–So 11:00–19:00
+46				971	232
+57	Nordwind Wassersportcenter Schubystrand			955	256
+56	Hof Lückeberg	Lückeberg 1	Brodersby	1189	202	0171 8691316	www.editions-pferde.de	Mo–So 10:00–16:00
+36				1337	312
+46				1364	299
+68	Hunde-Strand			1455	310
+68	Weidefelder Strand			1481	320
+45				1602	136
+37	Waterfront	Schleidamm 32	Kappeln	1626	208	04642 697250	www.ferienhaus-agentur.de/de/OstseeResort.Olpenitz/Schleidamm/Waterfront
+54	Adventure Golf Olpenitz			1570	294	0151 19494949	www.adventuregolf-olpenitz.de	März - Nov: Feiertag, Mo–So 10:00–20:00
+68	FKK-Strand			1553	327
+67	Hegeberg			1907	73
+44				1965	164

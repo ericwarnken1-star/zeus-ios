@@ -17,8 +17,12 @@ final class Notifier: ObservableObject {
     @Published var restingWarn: Bool { didSet { save() } }
     @Published var restHigh: Int { didSet { save() } }
     @Published var restLow: Int { didSet { save() } }
-    @Published var weeklyReport: Bool { didSet { save() } }
+    @Published var weeklyReport: Bool { didSet { save(); Task { @MainActor in WeekUi.shared.plan() } } }
     @Published var bedtime: Bool { didSet { save(); if !bedtime { cancel("bedtime") } } }
+
+    /// Fluselo stupst an, höchstens einmal am Tag um `nudgeMinute` (Fitness/Nudge.swift)
+    @Published var nudge: Bool { didSet { save(); Task { @MainActor in Nudges.shared.refresh(force: true) } } }
+    @Published var nudgeMinute: Int { didSet { save(); Task { @MainActor in Nudges.shared.refresh(force: true) } } }
 
     private let d = UserDefaults.standard
     private var last: [String: Date] = [:]
@@ -38,6 +42,8 @@ final class Notifier: ObservableObject {
         restLow = ud.object(forKey: "zeus.n.restLow") as? Int ?? 40
         weeklyReport = b("weeklyReport", true)
         bedtime = b("bedtime", false)
+        nudge = b("nudge", true)
+        nudgeMinute = ud.object(forKey: "zeus.n.nudgeMinute") as? Int ?? Nudge.time
     }
 
     private func save() {
@@ -46,6 +52,7 @@ final class Notifier: ObservableObject {
         d.set(stepGoal, forKey: "zeus.n.stepGoal"); d.set(disconnect, forKey: "zeus.n.disconnect")
         d.set(healthDone, forKey: "zeus.n.healthDone"); d.set(restingWarn, forKey: "zeus.n.restingWarn"); d.set(weeklyReport, forKey: "zeus.n.weeklyReport")
         d.set(bedtime, forKey: "zeus.n.bedtime"); d.set(restHigh, forKey: "zeus.n.restHigh"); d.set(restLow, forKey: "zeus.n.restLow")
+        d.set(nudge, forKey: "zeus.n.nudge"); d.set(nudgeMinute, forKey: "zeus.n.nudgeMinute")
     }
 
     func requestPermission() {
@@ -73,16 +80,27 @@ final class Notifier: ObservableObject {
         post(title, body, id: id)
     }
 
-    /// Geplante Mitteilung zu einer Uhrzeit (ersetzt eine frühere mit derselben id)
-    func schedule(_ title: String, _ body: String, at date: Date, id: String) {
+    /// 30 Minuten vor der Schlafenszeit erinnern (`b` kommt aus `Recovery.today`)
+    func scheduleBedtime(_ b: Date?) {
+        guard bedtime, let b else { return }
+        schedule("Bald Schlafenszeit 🌙", "Für volle Erholung heute um \(b.formatted(date: .omitted, time: .shortened)) ins Bett.", at: b.addingTimeInterval(-30 * 60), id: "bedtime")
+    }
+
+    /// Geplante Mitteilung zu einer Uhrzeit (ersetzt eine frühere mit derselben id). `image`: kleines Bild daneben, `info`: für das Antippen
+    func schedule(_ title: String, _ body: String, at date: Date, id: String, image: URL? = nil, info: [String: String] = [:]) {
         guard date > Date() else { return }
         let c = UNMutableNotificationContent()
         c.title = title; c.body = body; c.sound = .default
+        c.userInfo = info
+        if let image, let a = try? UNNotificationAttachment(identifier: "bild", url: image) { c.attachments = [a] }
         let comps = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: date)
         UNUserNotificationCenter.current().add(UNNotificationRequest(identifier: "zeus.plan.\(id)", content: c,
                                                                      trigger: UNCalendarNotificationTrigger(dateMatching: comps, repeats: false)))
     }
     func cancel(_ id: String) { UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["zeus.plan.\(id)"]) }
+
+    /// Eine schon gezeigte geplante Mitteilung wieder wegnehmen
+    func clear(_ id: String) { UNUserNotificationCenter.current().removeDeliveredNotifications(withIdentifiers: ["zeus.plan.\(id)"]) }
 
     func test() { post("DigiFit", "Test: So sehen Mitteilungen der App aus. Sie erscheinen auch auf der Uhr.", id: "test") }
 }
@@ -95,7 +113,7 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         done([.banner, .sound, .list])
     }
 
-    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. „Bald aufbrauchen“: den Vorrat. Medikamente: Seite öffnen, abhaken oder später erinnern
+    /// „Blutdruck messen“ angetippt: gleich das Tagebuch öffnen. „Bald aufbrauchen“: den Vorrat. „Deine Woche ist da“: die Story. Fluselo: seine Seite oder die Ernährung. Medikamente: Seite öffnen, abhaken oder später erinnern
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive r: UNNotificationResponse, withCompletionHandler done: @escaping () -> Void) {
         let id = r.notification.request.identifier
         // Erst fertig melden, wenn das Abhaken gespeichert ist: iOS beendet die App sonst womöglich vorher
@@ -105,6 +123,13 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         }
         if id.hasPrefix(Pantry.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
             Task { @MainActor in Router.shared.show(.vorrat) }
+        }
+        if Nudges.handles(id), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            let food = r.notification.request.content.userInfo["seite"] as? String == "ernaehrung"
+            Task { @MainActor in Router.shared.show(food ? .ernaehrung : .buddy) }
+        }
+        if WeekUi.handles(id), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            Task { @MainActor in WeekUi.shared.fromNote() }
         }
         done()
     }

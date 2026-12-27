@@ -130,11 +130,23 @@ struct PlanCard: View {
     @State private var runSession: PlanSession?
     @State private var mini: MiniWorkout?
     @State private var gymLog = false
-    var readiness: Int?
+    @ObservedObject private var tune = TuneStore.shared
+    @State private var hint: Tune.Hint?
 
     var body: some View {
-        // Ohne Plan oder mit dem KI-Trainingsplan steht hier dessen Karte
-        if plans.active == nil || plans.activeID == "kt" { TrainPlanCard() } else { panel }
+        VStack(spacing: 14) {
+            // Ohne Plan oder mit dem KI-Trainingsplan steht hier dessen Karte. Ohne Plan gilt der Hinweis für jedes freie Training.
+            if plans.active == nil, let h = now { TuneNote(title: h.title, text: Tune.fixedHint(h, .free)) }
+            if plans.active == nil || plans.activeID == "kt" { TrainPlanCard() } else { panel }
+        }
+        .tuneHint($hint)
+    }
+    private var now: Tune.Hint? { tune.trainingOn ? hint : nil }
+    /// Laufpläne mit Intervallen lassen sich von selbst kürzen
+    private func easier(_ n: PlanSession) -> PlanSession? {
+        guard now != nil, n.kind == .run else { return nil }
+        var e = n; e.intervalsRaw = Tune.easier(n.intervalsRaw)
+        return e == n ? nil : e
     }
 
     private var panel: some View {
@@ -149,12 +161,11 @@ struct PlanCard: View {
                     if let n = plans.next {
                         Text(n.title).font(HUDFont.display(14)).foregroundColor(Palette.text)
                         Text(n.detail).font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                        if Pro.shared.isPro, let r = readiness, r < 34 {
-                            Text("Deine Tagesform ist niedrig (\(r)). Heute lieber Pause, Spaziergang oder Atmen. Die Einheit wartet auf dich.")
-                                .font(HUDFont.body(14)).foregroundColor(Palette.amber)
-                        }
+                        if let h = now { TuneLine(title: h.title, text: Tune.fixedHint(h, n.kind)) }
+                        let short = easier(n)
+                        if let short { Button("Leichter starten") { open(short) }.buttonStyle(HUDButtonStyle(filled: true)) }
                         HStack(spacing: 8) {
-                            Button("Starten") { open(n) }.buttonStyle(HUDButtonStyle(filled: true))
+                            Button(short == nil ? "Starten" : "Normal starten") { open(n) }.buttonStyle(HUDButtonStyle(filled: short == nil))
                             Button("Erledigt") { plans.complete(n) }.buttonStyle(HUDButtonStyle())
                         }
                     } else {
@@ -165,7 +176,7 @@ struct PlanCard: View {
             }
         }
         .sheet(isPresented: $showPicker) { ProGate("Trainingspläne") { PlanPicker(sheet: true) }.environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(item: $runSession) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $runSession) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $gymLog) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
     }

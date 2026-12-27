@@ -1,0 +1,541 @@
+67	Arberblick			44	201
+67	Blick nach Trausnitz-Tännesberg			19	2585
+41	SV Kemnath am Buchberg			75	531
+60	Schießsportleistungszentrum	Schützenstraße 99	Pfreimd	61	1870
+38	Vereinsheim TSV Trausnitz			141	2580
+67	Messerspitze			303	1750
+56	Reiterhof Reisach			319	2798	09655 1632
+51	DIRT-BIKE-PARK WERNBERG-KÖBLITZ			420	1372			Mo–So 8:00–20:00
+24	Praxis für Physiotherapie	Max-Meier-Straße 6		407	1372	09604 914318		Nach Vereinbarung
+39	TSV Detag Wernberg			438	1418
+23	Dr. med. Franz Josef Putz			366	1445			Mo–Fr 8:00–12:00; Mo–Do 16:00–18:00
+28	Vincera Klinik Burg Wernberg	Schloßberg 10	Wernberg-Köblitz	393	1657	09604 9390	www.vincera-klinik-burg-wernberg.de
+1	Zahnarztpraxis Dr. Grötsch	Hauptstraße 7	Schnaittenbach	478	0	09604 3363	www.zahnarztpraxis-groetsch.de	Mo–Di 8:00–12:00, 13:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+72	Stadt- u. Pfarrbücherei	Hauptstraße 13	Schnaittenbach	479	8			Fr 16:00–18:00, So 9:45–11:45
+24	Physiocenter Gebel	Am Scherhübel 1	Schnaittenbach	501	213	09622 6363	www.physiozentrum-gebel.de	Nur nach Anmeldung
+46				500	610
+38,60	Armbrustschützengilde Wernberg-Köblitz e.V.			471	1206		http://www.armbrustschuetzen-wernberg.de
+67	Losau			515	2296
+46				467	3435
+46				568	39
+40	Naturbad Schnaittenbach	Badstraße 13	Schnaittenbach	567	55	09622 1722	www.schnaittenbach.de/tourismus-freizeit/naturbad/	Mai–Sep 9:00–20:00
+45				578	56
+39	TUS Schnaittenbach			591	61
+67	Arberblick			594	2377
+40	Naturbad Tröber Weiher			582	4420
+38,41	Sportheim TSV Neudorf			733	937
+39	TSV Neudorf			730	948
+67	Aussichtspunkt Roter Bühl			700	2607
+56	Reitstall	Propsteistraße 17	Vohenstrauß	745	3535
+67	Riesensessel			844	3132
+55	Golfplatz Schwanhof	Klaus-Conrad-Allee 1	Luhe-Wildenau	888	1133	09607 92 02 0	www.golfclub-schwanhof.de	9:00–18:00
+39	SC Luhe-Wildenau			925	1271		http://www.scluhewildenau.de
+39	Sport Club Luhe-Wildenau	Sportplatzstraße 40	Luhe-Wildenau	929	1280
+60	Schützenheim Luhe			852	1462
+72	Gemeindebücherei			905	4097
+40	Hallenbad			932	4103
+45				930	4109
+39	Sportplatz			936	4114
+56	Haflingerhof Grünbauer			897	4477	09656 1421
+41	SV Kohlberg-Röthenbach			952	216		http://www.sv-kohlberg.de
+38	Vereinsheim	Ahornweg 1	Kohlberg	956	219
+67	Ehemaliger Steinbruch			1012	2546
+39	DJK Leuchtenberg			1014	2661
+44				1063	3147
+41	SV Etzenricht			1154	845		http://www.sv-e.de
+38	Vereinsheim SV Etzenricht	Siegfried-Merkl-Platz 1	Etzenricht	1163	857			März - Sep Sa ab 17:00; So ab 14:00
+23	Dr.med. Herbert Kroll	Kohlberger Straße 11	Etzenricht	1228	908			Mo 8:00–12:00, 17:00–19:00; Di, Do, Fr 8:00–11:00; Mi 10:30–12:00, 18:00–19:00; Sa, So, Feiertag zu
+50				1158	3381
+24	Physiotherapie Philipp Zeus	Pfarrgasse 21	Vohenstrauß	1218	3383	09651 9245616	www.physiotherapie-zeus.de
+39	Sportzentrum Vohenstrauß			1170	3386
+40	Hallenbad			1193	3390
+39	Dreifachturnhalle			1186	3396
+45				1178	3401
+31	Juthamas Thai-Massage			1249	3405	09651 9188163	juthamas-thai-massage.de	Mo–Fr 9:00–19:00
+72	Stadtbücherei Vohenstrauß			1234	3410	09651 922210		Di–Fr 14:30–17:30
+66	Heimatmuseum	Sophienstraße 9	Vohenstrauß	1222	3412	09651 9222 67	www.vohenstrauss.de/tourismus-amp-freizeit/kultur/museen/	Do, Fr 15:00–17:00; So 10:00–12:00; Mo–Mi, Sa zu
+32	Rita Pröls-Mania			1245	3414
+23	Dr. med. Dr. rer. nat. Franz Kraml			1236	3420	09651 2979		Mo 14:00–16:00; Di–Do 8:00–12:00; Fr 14:00–16:00; Sa 8:00–12:00
+1	Vijtech Sukdolak			1218	3422	09651 2583
+66	Blaufärbermuseum	Pleysteiner Straße 5	Vohenstrauß	1244	3424	0941 40839	www.museen-in-bayern.de/das-museumsportal/museumssuche/museen/museum/faerbermuseum.html	Nach Vereinbarung
+24	Medi Vita	Friedrichstraße 24	Vohenstrauß	1216	3425	09651 916727	gesundheitszentrummedivita.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+45				1241	3442
+50				1240	3447
+3	Dr. Kindl, Dr. Mislik, Frauenärztinnen	Frühlingstraße 2	Vohenstrauß	1202	3456	09651 916545
+0	Praxis Im Wiesendeck Poschenrieder, Korzenietz, Zitzmann	Am Festplatz 2	Vohenstrauß	1182	3466	09651 1777	www.wiesendeck.de
+66	Bleikristall Rösler	Flurstraße 7	Vohenstrauß	1225	3483
+28	Dr. Nickl-Meckfessel		Vohenstrauß	1210	3527
+67	Pfreimdttalblick H.S.			1184	4826
+67	Bachacker-Blick Ost (H.S.)			1218	4834
+67	Bachacker-Blick Nordwest (H.S.)			1213	4840
+67	Dorfacker-Blick nach Osten			1155	4864
+67	Zur schönen Aussicht			1176	4873
+45				1326	520
+23	Ärztehaus			1342	581
+40	Hallenbad			1330	621
+46				1340	961
+45				1341	963
+42	TC Etzenricht	Sperlhammer Straße 25	Etzenricht	1251	1068		tc-etzenricht.de
+45				1331	1633
+46				1331	1636
+38	Vereinsheim	Bgm.-Hans-Ram-Allee 10	Irchenrieth	1279	2162
+39	DJK Irchenrieth			1280	2164		http://www.djk-irchenrieth.de
+63	MSC Vohenstrauß			1273	3137		http://www.msc-vohenstrauss.de
+64	Vogelpark Vohenstrauß			1271	3345
+1	Zahnarztpraxis Dr. Alexandra Reil			1251	3404	09651 9243333
+40	Naturfreibad Vohenstrauß			1264	3465
+46				1263	3473
+46				1379	501
+41	TSG Mantel-Weiherhammer			1369	511		http://www.tsg-weiherhammer.de
+63	Modellbauclub Weiden e.V.			1422	1222		http://mbc-weiden.de
+54	Aventure Minigolfanlage			1445	1411		http://www.minigolf-weiden.de
+1	Lindner			1354	1651
+41	SV Waldau	Roggensteiner Straße 49	Vohenstrauß	1371	2937
+53	Kegelbahn TriffNix	Waldthurner Straße 29	Vohenstrauß	1364	3281	09651918619	www.kegelbahn-triffnix.de
+67	Galgenberg			1360	4005
+66	Stadtmuseum Pleystein	Marktplatz 25	Pleystein	1446	4079	09654 922233	stadtmuseum-pleystein.byseum.de
+23	Werner Duschner			1412	4938
+66	Waggon			1400	4963
+39	TSV Waidhaus			1385	4977		http://www.tsv-waidhaus.de
+44				1530	248
+41	VFB Mantel			1513	339		http://www.vfbmantel.de
+50				1519	354
+1	Dr. Linda Bastier	Marktplatz 3	Mantel	1521	420
+44				1469	1127
+48	Fit 24			1520	1420			Immer offen
+39	SpVgg Schirmitz			1541	1643		http://spvggschirmitz.de
+39	Mehrzweckhalle			1513	1665
+52				1522	1668
+46				1474	2137
+39	TSV Pleystein			1454	3990		http://www.tsv-pleystein.de
+46	Beachvolleyballplatz Stadt Pleystein			1480	4027
+46				1473	4974
+67	Aussichtsterasse			1493	4976
+40	Freizeitanlage Bäckeröd			1472	4977
+56	2BE Ranch	Mallersrichter Straße 45	Weiden in der Oberpfalz	1621	1056
+75	Tanzstudio Natalie Dotzler	Steinweg 4	Weiden i.d.OPf.	1563	1447
+33	EMS fit			1581	1464
+1	Würf	Leimbergerstraße 65	Weiden i.d.OPf.	1636	1476			Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00
+33	INJOY	Dr.-Seeling-Straße 26a	Weiden i.d.OPf.	1628	1519	0961 41140	www.injoy-weiden.de
+24	Galbakiotis Physiotherapie	Dr.-Seeling-Straße 26a	Weiden i.d.OPf.	1630	1520		www.physiotherapie-weiden.de
+23	Ärztehaus Weiden			1601	1537		http://www.aerztehaus-weiden.de
+28	Psychotherapeutische Praxis Isabel Telgkamp			1637	1543	096178487880	www.psychotherapie-telgkamp.de
+56	RFZ-Gemeinschaft Moosbürg e.V.	Moosbürg 1	Weiden i.d.OPf.	1584	1552
+56	Reitsportgemeinschaft Weiden e.V.	Reiterweg 16	Weiden i.d.OPf.	1612	1591
+60	Schießstand der Adlerschützen Mitterhöll			1623	2249
+42	Tennisgemeinschaft Neunkirchen			1716	1091
+45				1654	1423
+0	Ella Reichert	Stockerhutweg 1	Weiden i.d.OPf.	1723	1451	0961 25106	hausarzt-weiden-reichert.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+31	Jasmin Thai-Massage			1724	1481
+1	Dr. Andreas Pausch	Maistraße 24	Weiden i.d.OPf.	1722	1503	0961 6345034	www.pausch-zahn.de	Mo, Mi, Do 7:30–12:00, 14:00–18:00; Di, Fr 7:30–14:00; Sa, So, Feiertag zu
+66	Eisenbahnmuseum	Bahnhofstraße 28a	Weiden i.d.OPf.	1685	1541
+66	Eisenbahnarchiv Weiden			1700	1543	0961 4017651
+1	Zahnärztliche Gemeinschaftspraxis Dres. Kastl, Schwarz und Jahn	Keckstraße 2	Weiden i.d.OPf.	1703	1564	0961 44668	www.zahnaerzte-weiden.de	Nach Vereinbarung
+2	Zahnarzt und Kieferorthopädie Dres. Loos			1730	1568		http://www.praxis-dres-loos.de
+1	Dr. Johann Rauch			1747	1583		www.zahnarzt-in-weiden.de
+1	Kieferchirurgische Gemeinschaftspraxis	Wörthstraße 7	Weiden i.d.OPf.	1748	1602	0961 391 7600	www.mkg-weiden.de
+31	Chiang Mai	Stadtmühlweg 14	Weiden i.d.OPf.	1745	1602
+1,2	Zahnarztpraxis Dr. Raul Komorowsky	Dr.-Pfleger-Straße 32	Weiden i.d.OPf.	1696	1603	0961 5252	http://zahnarzt-komorowsky.de
+1	Johannes Baier			1743	1604
+3	Falkert			1747	1609		www.dr-falkert.de
+30	Naturheilpraxis Weiden			1744	1623		naturheilpraxis-weiden.net	Nach Vereinbarung
+52				1743	1663
+39	DJK Weiden			1710	1681		www.djkweiden.de
+60	Schützenhaus			1701	1730
+28	Psychotherapie Schönberger	Johanna-Frank-Straße 1	Weiden i.d.OPf.	1678	1759	096138866616	verhaltenstherapie-weiden.de	Termine nach Vereinbarung
+72	Hochschulbibliothek OTH Amberg-Weiden, Abteilung Weiden			1699	1778
+42	TC Postkeller			1704	1789
+67	Vierlingsturm			1736	2238			Mi, Sa, So
+39	DJK Letzau			1660	2497		http://djk-letzau.de
+41	FSV Waldthurn			1688	3360		http://www.fsv-waldthurn.de
+67	Motte			1710	3401
+56	Berghaus			1680	4745	09652 224
+44				1841	1420
+45				1788	1426
+24	Physiptherapie Helmel			1758	1444		www.physiotherapie-helmel.de
+36				1771	1518
+45				1771	1521
+44				1773	1523
+50				1770	1526
+86	Jugendzentrum	Frühlingstraße 1	Weiden i.d.OPf.	1773	1527		http://www.juz.de
+44				1763	1532
+1	Hofmann			1805	1537
+1	Zahnarztpraxis Neue Welt			1798	1538		www.zahnarzt-neuewelt.de
+80	Neue Welt Kinocenter	Fichtestraße 6	Weiden i.d.OPf.	1806	1538		neue-welt-kino.de
+20	Radiologisches Nuklearmedizinisches Zentrum Oberpfalz Nord	Mooslohstraße 55	Weiden i.d.OPf.	1849	1548		http://www.rnz-weiden.de
+10	Fachärztliche Gemeinschaftspraxis Dres. Grüner, Hejazi & Niewenhuys			1847	1548		http://www.hejazi-gruener.de
+24	Thomas Spies, Birgit Schwedt-Spies			1812	1551	096128899
+1	Zahnarztpraxis Steiner			1812	1551	096161222	www.zahnaerztin-steiner-weiden.de	Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–13:00
+23	Dr.med.Walter Rößler			1805	1551
+1	Dr.med.dent. Hans Binapfl			1799	1565			Mo–Fr 8:00–12:30, Mo, Do 15:00–17:30, Di 15:00–18:30, Fr 14:30–18:00
+24	Physiotherapie Domke			1783	1573		http://www.physiotherapie-domke.de
+3	Johann L. Nagel			1759	1577
+1	Dr. Jörg Kirchberger			1758	1578	0961 31719		Mo, Di 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 14:00–19:00; Mi 8:00–16:00; Fr 8:00–14:00
+80	Ring-Theater			1767	1579
+3	Dr. med Christian Budu			1751	1585			Mo, Di 8:00–12:00, 15:00–18:00, Do 8:00–12:00, 15:00–19:00, Fr 8:00–12:00
+35	Karate Geiger			1793	1593		www.karate-geiger.de
+1,2	Dr. med. dent. Wolfgang Prölß	Weißenburgstraße 1	Weiden i.d.OPf.	1752	1593	0961 42323		Mo–Do 8:00–18:00, Fr 8:00–16:00
+75	Ballettschule Feldmann	Sedanstraße 13	Weiden i.d.OPf.	1764	1595		ballett-feldmann.com/de/
+3	Elke Piro-Biehler			1753	1595			Mo, Di, Fr 7:45–12:00; Mi 8:00–13:00; Do 7:45–13:00
+33	Fair Fitness			1756	1596
+1	Dr. M. Thaller			1778	1602		www.zahnarzt-dr-thaller-weiden.de
+3	Schultis			1750	1610		http://www.frauengesundheit-weiden.de
+1	Christoph Radeck	Wörthstraße 8	Weiden i.d.OPf.	1751	1611	0961 4019210	www.dr-radeck.de
+5	Dr.med. Christine Pausch			1752	1616
+6	Augenzentrum Dres. Erben			1763	1621	0961 42244	www.augenzentrum-erben.de	Mo, Di, Do 8:00–12:30, 15:00–18:00; Mi, Fr 8:00–12:30; Feiertag, Sa, So zu
+66	Stadtmuseum	Schulgasse 3a	Weiden i.d.OPf.	1756	1623		www.weiden.de/kultur/kultur/museen/stadtmuseum	Mo–Fr 9:00–12:00, 14:00–16:30; 23. Dez–6. Jan, Ostern -47 Tage zu; Feiertag zu
+73	Franz-Grothe-Musikschule	Asylstraße 19	Weiden i.d.OPf.	1786	1626
+31	The Ocean Green	Bürgermeister-Prechtl-Straße 30	Weiden i.d.OPf.	1770	1637			Mo–Fr 11:00–20:00; Sa, So 12:00–20:00
+0	Allgemeinarztpraxis	Bürgermeister-Prechtl-Straße 32	Weiden i.d.OPf.	1770	1639	096131867	www.praxis-kraus-friedrich.de	Mo–Fr 8:00–12:00; Di 15:00–17:00; Do 16:00–19:00
+3	Frauenarztpraxis Dr. Jürgen Peters	Bürgermeister-Prechtl-Straße 32	Weiden i.d.OPf.	1770	1639		www.frauenarztpraxis-peters.de
+72	Regionalbibliothek	Scheibenstraße 7	Weiden i.d.OPf.	1786	1641	0961 39030 13	www.regionalbibliothek-weiden.de	Di, Mi 10:00–18:00; Do 10:00–19:00; Fr 10:00–18:00; Sa 9:00–13:00
+66	Internationales Keramik-Museum Weiden	Luitpoldstraße 25	Weiden i.d.OPf.	1783	1642	0961 814242	www.ikmweiden.de	Di–So, Feiertag 11:00–17:00; Ostern -48 Tage, Ostern -47 Tage, 24. Dez, 25. Dez, 31. Dez zu
+77	Volkshochschule Weiden-Neustadt	Luitpoldstraße 24	Weiden i.d.OPf.	1778	1643	0961 481780	www.vhs-weiden-neustadt.de
+22	Klinik für Kinder- und Jugendpsychiatrie, Psychosomatik & Psychotherapie			1818	1649		www.medbo.de/kinder-jugendpsychiatrie-weiden
+4	Claudia Schindler	Gabelsbergerstraße 5	Weiden i.d.OPf.	1824	1655	0961 63455733		Mo–Fr 8:00–13:00, Mo, Di, Do 14:00–17:00
+23	Augustinus Ärztehaus am Klinikum	Gabelsbergerstraße 5	Weiden i.d.OPf.	1823	1657
+17	Urologisches Zentrum Weiden-Tirschenreuth			1823	1657	096147020840	www.uro-wen.de
+7	Dr. Matthias Kopp, Dr. Martin Tichy	Gabelsbergerstraße 5	Weiden i.d.OPf.	1824	1658			Mo–Fr 8:00–11:30, Mo 13:30–16:00, Do 14:00–17:30
+22	Klinikum Weiden	Söllnerstraße 16	Weiden i.d.OPf.	1810	1665		www.kliniken-nordoberpfalz.ag
+23	Stephan Dietl			1775	1668
+1	Carove			1775	1668	0961 32270	http://www.zahnarztpraxis-dr-carove.de
+23	Medizinisches Versorgungszemtrum Weiden	Söllnerstraße 16	Weiden i.d.OPf.	1814	1672
+39	SpVgg SV Weiden			1845	1692		www.spvgg-weiden.de
+21	KfH-Gesundheitszentrum			1822	1713	0961 398925100	www.kfh.de
+10	Gemeinschaftspraxis Thumann, Schleicher, Hes			1765	1716
+39	Mehrzweckhalle	Am Langen Steg 17	Weiden i.d.OPf.	1837	1717
+49	Boulderverein Glashaus e.V.	Friedrich-Ebert-Straße 14	Weiden i.d.OPf.	1759	1721		www.boulderverein-glashaus.de
+38,57	Bootshaus kanu-Weiden e.V.	Friedrich-Ebert-Straße 7	Weiden i.d.OPf.	1780	1727	0961 4701247	www.kanu-weiden.de
+40	Freizeitanlage Stadtbad			1786	1734
+44				1778	1735
+1	Zahnarztpraxis Dr. Fabian Hammer & Kollegen	Friedrich-Ebert-Straße 37	Weiden i.d.OPf.	1778	1755	0961 35717	www.zahngesundheitsteam.de	Mo 10:00–18:30; Di, Mi 8:00–16:30; Do 10:00–18:30; Fr 8:00–14:00
+24	Physiotherapie Maximilian Pfaffenzeller			1781	1758		www.physio-pfaffenzeller.de	Mo–Do 8:00–20:00; Fr 8:00–17:00
+38	Vereinsheim	Stresemannstraße 7a	Weiden i.d.OPf.	1768	1778
+41	FC Weiden-Ost			1764	1787		www.fcweiden-ost.de
+0,10	Gemeinschaftspraxis Weiden-Ost			1795	1793		www.gemeinschaftspraxis-weidenost.de
+23	ONZ Weiden			1794	1803		onz-weiden.de
+24	Vitalis Trainings- und Physiotherapie GmbH			1794	1805		www.vitalis-weiden.de
+4	Dr. med. Renz			1790	1816
+46				1759	3362
+33	Fitness Abnehm-Akademie	Professor-Zintl-Straße 9	Weiden i.d.OPf.	1924	1362		http://www.die-abnehm-akademie.de
+33	Fitness Sportstudio Beer	Dr.-Johann-Stark-Straße 9	Weiden i.d.OPf.	1926	1373		http://www.sportstudiobeer.de
+24	Praxis für Physiotherapie Ljube Gebert	Hohenstaufenstraße 91	Weiden i.d.OPf.	1868	1447	09616343408		Nach Vereinbarung
+44				1872	1481
+26	Ergotherapie Geffert	Prößlstraße 32	Weiden i.d.OPf.	1855	1507	0961 20677133	http://www.ergotherapie-geffert.de
+44				1902	1529
+15	Dr.med. Franz Rechl			1855	1549
+0	Dr. med. Günther Fleischmann			1856	1550
+40	Außensauna			1866	1613
+40	Weidener Thermenwelt	Raiffeisenstraße 7	Weiden i.d.OPf.	1867	1615		weidener-thermenwelt.de	Di–Fr 13:00–21:00; Sa, So 11:00–21:00
+40	Innentherme			1866	1618
+40,37	Außentherme			1864	1618
+48	AERO Fit nonstop			1933	1645
+42	TB Weiden TC Grün-Rot Tennishalle			1873	1685
+1	Dr.med.dent.Wolfgang J. Kirzinger	Uhlandstraße 1	Weiden i.d.OPf.	1907	1687
+39	Turnerbund			1881	1696		www.tb-weiden.de
+46				1885	1709
+24	Hammerweg Physiotheraphie	Johann-Sebastian-Bach-Straße 1	Weiden i.d.OPf.	1923	1710
+56	Reiterclub Weiden			2033	1441
+83	Obst- und Gartenbauverein Weiden			2034	1466
+48	Aerofit	Conrad-Röntgen-Straße 37	Weiden i.d.OPf.	1957	1554
+33	all inclusive fitness	Neustädter Straße 49	Weiden i.d.OPf.	1957	1595
+24	Hammerweg Physiotherapie			1974	1710
+24	Physiotherapie Schüppenhauer	Schopenhauerstraße 3	Weiden i.d.OPf.	1957	1724		www.xn--physio-schppenhauer-fbc.de
+45				1985	1741
+1	Zahnärzte Hammerweg	Johann-Sebastian-Bach-Straße 42	Weiden i.d.OPf.	1950	1764	096131342	www.zahnarzt-hammerweg.de	Mo, Do 7:30–12:00, 14:00–18:00; Di 7:30–12:00, 14:00–17:30; Mi, Fr 7:30–13:00
+46				2099	1445
+44				2102	1447
+40	Schätzlerbad			2093	1450
+4	Kinderheilkunde - Dr. German Tretter			2108	1585
+17	Urologie - Dr. Renate Konrad und Dr. Herbert Heining			2107	1585
+19	Praxis für Chirurgie - Dr. Stephan Meyer			2108	1585
+15,19	Neurochirurgie - P. Dehling, C. Droste und Dr. H. Tannenbaum			2107	1586
+23	Herzkatheterlabor - Dr. C. Desing, Dr. P. Hartung & PD. Dr. med. F. Muders			2108	1586
+23	Praxisklinik für Anästhesie und ambulantes Operationszentrum - Dr. M. Danzl, Dr. J. …			2108	1586
+23	Ärztehaus Sonnenhaus			2109	1587
+1	Dr. Holger Räth			2138	1605		www.dr-holger-raeth.de
+50				2068	1646
+45				2069	1653
+39	BSG Beyer & Co.			2127	1711		http://www.bsg-beyer.de
+67	Wildgehege Scheidlerhof			2139	1806
+40	Waldfreibad Neukirchen St. Chr			2092	4253
+39	DJK Neukirchen St. Chr.			2096	4265
+46	Beachvolleyball			2239	616
+42,46,51	TG Parkstein	Polier 2	Parkstein	2238	616		tg-parkstein.de	Mo–So 8:00–22:00
+45				2234	623
+60	Schützenheim Schützengesellschaft Altenstadt			2184	1554		http://sg-altenstadt.de
+53	SKC weiß-blau			2175	1558
+1	Dr.Stefan Mürbeth	An den Gärten 1	Altenstadt a.d.Waldnaab	2196	1562
+46				2178	1564
+5	Das Haut-Laser-Zentrum	Haidmühlweg 7	Altenstadt a.d.Waldnaab	2199	1564
+24	Salzhaus	Haidmühlweg 1	Altenstadt a.d.Waldnaab	2200	1576	09602 6189 57	www.salzhaus-altenstadt.de	Mo, Di, Do 7:00–20:00, Mi, Fr 7:00–18:00
+1	Dr. Armin Schuster	Forstweg 2	Altenstadt a.d.Waldnaab	2168	1581		www.dr-armin-schuster.de
+66	Heimatstube			2201	1588
+1	Dr. Martin Krämer und Dr. Klaus Neumann			2225	1598
+72	Pfarr- und Gemeindebücherei	Julius-Meister-Weg 9	Altenstadt a.d.Waldnaab	2200	1615			Do 15:30–17:00; So 9:30–11:00
+46				2245	2691
+24	MediFit, Physiotherapie Praxis			2235	2695
+23	Dr. Hettler			2242	2705
+23	Dr. Schuderer und Dr. Brensing			2238	2756
+23	Dr. Wellnhofer			2228	2770
+1	Kühner Gerhard			2234	2776
+1	Vachkova Katya			2222	2797
+67	Schöne Aussicht			2249	3365
+36				2205	3955
+39	SC-Schwarzenbach			2304	13		http://www.sc-schwarzenbach.de
+66	Vulkanerlebnis Parkstein	Schloßgasse 5	Parkstein	2321	676	09602 6163910	www.vulkanerlebnis-parkstein.de	Apr–Okt: Di–So 10:00–17:00; Nov–März: Do–So 13:00–17:00
+72	Pfarr- und Gemeindebücherei	Marktplatz 18	Parkstein	2320	688	09602 6170261		So 9:15–11:15, Do 16:00–18:00
+67	Parkstein			2315	700
+45				2294	708
+1	Zahnarztpraxis Frank Kiener	Marktplatz 1	Parkstein	2329	711	09602 63 66 43
+23	Ärztehaus	Naabstraße 5	Neustadt an der Waldnaab	2288	1651
+78	Hausfluss			2312	1668		http://www.hausfluss.de
+0,1	Praxis Trottmann-Zahner			2306	1677
+1	Dr. Roth Zahnmedizin	Freyung 5	Neustadt an der Waldnaab	2297	1684	096028800	zahnarztpraxis-drroth.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–14:00
+1	Klemens Mark, M. Sc. & Max-Emanuel Hautmann			2259	1708		www.zahnarzt-neustadt-waldnaab.de	Mo–Do 8:00–12:30, Fr 8:00–13:00, Mo, Do 14:00–18:00, Di 14:00–19:00, Mi 14:00–17:00
+66	Stadtmuseum			2303	1711
+23	Dr. Neumann			2310	1712
+7	Dr.med. Stefan Böhm			2310	1721
+1	Dr. Zintl			2317	1736		www.zahnarzt-in-neustadt.de
+40	Schwimmhalle Neustadt			2271	1742
+72	Stadtbibliothek			2301	1748		http://www.stadtbibliothek-neustadt.de	Mo, Mi 10:00–11:30, 16:00–17:30; Di 16:00–18:00; Do, Fr 15:30–17:30
+73	Musikschule Neustadt a.d.Waldnaab e. V.			2301	1752		http://www.musikschule-neustadt.eu
+33	Powerfit 24h			2328	1752		http://powerfit-neustadt.de
+78	Kulturscheune Störnstein	Bergweg 6	Störnstein	2341	2061
+24	Oliver Joneitis			2319	2152
+39	SV Störnstein			2346	2165		http://www.sv-stoernstein.de
+60	Schützengilde Einigkeit			2309	3262
+67	Burgweiher - Weg des Granits			2349	3440
+66	Burg- und Steinhauermuseum			2336	3495
+46				2373	1717
+52	Boulebahn Neustadt Freizeitanlge			2373	1719
+0,10	Internistische Gemeinschaftspraxis Dr. Pohlt und Dr. Regler	Am Vogelherd 44	Neustadt an der Waldnaab	2398	1805	096028009	internisten-neustadt.de	Mo–Fr 7:30–12:00; Mo, Do 16:00–18:00; Di, Fr 14:00–16:00; Feiertag zu
+39	DJK St. Martin			2413	1808		http://www.djk-neustadt.de
+45	Streetball Feld			2374	1840
+46				2354	2172
+48,41	TSV Flossenbürg			2354	3428	09603 800577	http://www.tsv-flossenbuerg.de
+45				2363	3430
+40	Liegewiese zum Gaisweiher			2442	3436
+44				2445	3452
+46				2444	3457
+66	Ausstellung "Konzentrationslager Flossenbürg 1938-1945"			2355	3572
+66	Ausstellung "Was bleibt - Nachwirkungen des KZ Flossenbürg"			2360	3576		www.gedenkstaette-flossenbuerg.de/de/besuch/ausstellungen/was-bleibt
+67	Wachturm			2351	3591
+67	Wachtturm			2358	3597
+22	Bezirksklinikum Wöllershof	Wöllershof 1		2488	1797
+46				2495	1803
+39	Skilanglaufzentrum Silberhütte			2578	3915
+39	Laser-Biathlonanlage Silberhütte			2573	3915
+56	Lipperthof		Püchersreuth	2723	1810		http://www.lipperthof.de
+39	SV Wurz			2688	1953		http://www.svwurz.de
+54	Minigolf			2687	3890
+40	Waldfreibad Altglashütte			2689	3899
+86	Katholisches Jugendheim	Kirchendemenreuth	Kirchendemenreuth	2750	909
+60	Schützenverein 1861 Wildenau			2790	2643
+84	Angelverein Schönkirch	Kirchenstraße 16	Plößberg	2834	3112	09636 5056009	www.av-schoenkirch.de	Mo–So 5:00–0:00
+45				2784	3160
+39	SV Plößberg			2813	3227		http://svploessberg.de
+40	Waldstrandbad Großer Weiher			2807	3309
+46				2809	3311
+46				2900	1516
+40	Freibad Windischeschenbach			2906	1522			Mo 12:00–20:00, Di–Fr 9:00–20:00, Sa–So 9:00–19:00
+41	SpVgg Windischeschenbach			2917	1540		http://www.spvgg-windischeschenbach.de
+39	SV Schönkirch			2894	2912		www.sv-schoenkirch.de
+72	Gemeindebücherei			2857	3101		ploessberg.de/leben-in-ploessberg/buecherei/	Do 14:00–17:00
+66	Museen im Rathaus			2859	3104		ploessberg.de/freizeit-tourismus/museum-im-rathaus/	Nach telefonischer Vereinbarung
+39	SV Wildenreuth			3020	705
+86	Evang.-Luth. Jugendheim			3004	764
+24	Physiotherapie Faltermeier			3039	1509
+46				2979	1519
+39	Mehrzweckhalle			2987	1528
+39	Einfachturnhalle			2981	1537
+1	Dr. Neumann Zahnärztin	Stadtplatz 2	Windischeschenbach	3029	1542
+0,30	Robert Borst	Eichendorffstraße 2	Windischeschenbach	2961	1559			Mo–Fr 8:00–12:00; Mo 16:00–19:00; Di, Do 16:00–18:00
+72	Stadtbücherei (im Rathaus)	Hauptstraße 34	Windischeschenbach	3007	1565
+39	Fit Inn	Angerpointstraße 10	Windischeschenbach	2971	1571
+1	Zahnarzt Dr. Hoffmann	Am Anger 14	Windischeschenbach	2986	1579
+0	Allgemeinarzt Dr. Schmid	Hauptstraße 64	Windischeschenbach	2991	1580
+0	Allgemeinarzt Dr. Zrenner und Dr. Gröner	Bahnhofstraße 15	Windischeschenbach	2976	1598
+66	Waldnaabtal-Museum			2993	1631		windischeschenbach.de/freizeit-tourismus/waldnaabtal-museum/	Ostern 1 Tag–31. Okt So, Feiertag 14:00–18:00
+79	Freilichtbühne	Burgstraße, "alter Burgweiher"	Windischeschenbach	2996	1637
+39	DJK Neuhaus e.V.			2954	1692
+39	Turnraum im Kinderhaus Hl. Geist			2981	1710
+40,68	Moorweiher			3035	4330
+46				3030	4336
+72	Stadtbücherei			3110	4295
+86	Ackerbürgerhaus Bärnau e.V.	Bischof-Senestrey-Straße 2	Bärnau	3112	4315		www.ackerbuergerhaus-baernau.de
+65	Geschichtspark Bärnau - Tachov	Naaber Straße 5b	Bärnau	3079	4317	09635 9249975	www.geschichtspark.de	Apr–Okt: Di–So, Feiertag 10:00–18:00
+79	Freilichttribühne Bärnau	Pfarrgasse 9	Bärnau	3122	4321	0963592030	freilichtbuehne-baernau.de
+53	Kegelverein Bärnau		Bärnau	3136	4328
+66	Knopfmuseum	Tachauer Straße 2	Bärnau	3109	4335	09635 1830	www.deutsches-knopfmuseum.de	Mo–So zu; 1. Apr–28. Okt Do–So, Feiertag 13:00–17:00
+40	Hallenbad Bärnau		Bärnau	3068	4388		www.baernau.de/rathaus/staedtische-einrichtungen/
+39	Turnhalle Bärnau	Göttlitzweg 5	Bärnau	3071	4389
+39	Sportplatz Bärnau			3075	4394
+38	Vereinsheim	Tachauer Straße 70	Bärnau	3077	4486
+39	TSV Bärnau			3078	4489		http://www.tsv-baernau.de
+38,60	Bogensportclub Bärnau	Tachauer Straße 72	Bärnau	3085	4504		xn--bsc-brnau-z2a.de
+60	Bogenplatz			3079	4505		http://www.bsc-baernau.de
+67	Grenzlandturm			3081	4660
+66	GEO-Zentrum an der Kontinentalen Tiefbohrung (KTB)	Am Bohrturm 2	Windischeschenbach	3163	1204	09681 400430	www.geozentrum-ktb.de
+39	Sportzentrum am Kreinzl TSV Erbendorf			3336	378		www.erbendorf.de/042sportzentr.htm	Immer offen
+42	STC Krummennaab			3293	928		http://www.stc-krummennaab.de
+39	TSV Krummennaab			3285	934		http://www.tsv-krummennaab.de
+38	Sportheim TSV Krummennaab			3281	943		www.tsv-krummennaab.de
+1	Daniela Schraml			3310	1005	09682 604	zahnarzt-schraml.de
+45				3333	1019
+0	Allgemeinmedizin Kottas	Kemnather Straße 18	Erbendorf	3369	387	09682 2255	praxis-kottas.de	Mi 8:00–12:00; Mo–Di, Do 8:00–12:00, 16:30–18:00; Fr 8:00–12:00, 16:00–17:00
+40	Freizeitzentrum Erbendorf	Stadtbadstraße 20	Erbendorf	3351	417	09682 1260	www.erbendorf.de/041freizeitzentr.htm	Mo–So 9:00–19:30
+22	Steinwaldklinik Erbendorf			3369	436	09682 930 0	www.kliniken-nordoberpfalz.ag/ueber-uns/unsere-standorte/geriatrische-rehabilitation-erbendorf
+66	Museum Flucht – Vertreibung – Ankommen	Bräugasse 18	Erbendorf	3379	466		www.flucht-vertreibung-ankommen.de
+66	Heimat- und Bergbaumuseum			3384	473			2. So im Monat 14:00–16:00; Jun - Sep Mi 14:00–16:00
+50	Skateanlage Erbendorf			3413	491
+39	SC Reuth e.V.			3409	1195
+41	TSV Reuth			3449	1389
+60	Schützengesellschaft 1898 Thumsenreuth e.V.			3516	1102
+60	Schützenhaus Thumsenreuth			3518	1106
+56	Bärenhof			3543	2888	09631 4750	schabner.de
+67	Bankerl			3508	4415
+68	Erlenweiher			3575	1035
+46				3562	1037
+44				3564	1040
+39	DJK Falkenberg			3570	2322
+67	Kaolingrube			3577	3262
+67	Aussichtsturm Kostenberg			3628	4785
+60	Schützenverein Edelweiß Siegritz e.V.			3654	697		http://www.edelweiss-siegritz.de
+38	Sportheim TSV Friedenfels			3743	1121
+67	Wolfenstein			3693	3055
+33,34	Powerfit Tirschenreuth	Einsteinstraße 24	Tirschenreuth	3718	3424	09602 6179223	www.powerfit.de.com/powerfit-tirschenreuth/	Immer offen
+80	Cineplanet			3696	3433
+56	ATSV Reiten			3713	3488
+41	SV Griesbach			3681	4840
+39	Steinwaldhalle	Am Hammerweiher 3	Friedenfels	3816	1017		http://www.friedenfels.de/leben-in-friedenfels/einrichtungen/steinwaldhalle
+53	Peacerock Restaurant mit Kegelbahn	Schönfußstraße 11	Friedenfels	3808	1017	09683929 28 18	http://www.peacerock.de
+72	Bücherei Friedenfels	Gemmingen-Straße 2		3808	1034	09683923315	http://www.friedenfels.de/leben-in-friedenfels/einrichtungen/gemeindebuecherei
+39	ATSV 1892 Tirschenreuth			3826	3182		www.atsv-tirschenreuth.de
+72	Stadtbücherei	Bahnhofstraße 15	Tirschenreuth	3783	3325	09631 1215	stadtbuecherei-tirschenreuth.de	Di 9:00–13:00; Mi 15:00–18:00; Fr 15:00–19:00
+6	Braun Joachim Dr.med. Augenarzt	Franz-Böhm-Gasse 8	Tirschenreuth	3789	3338
+28	Psychotherapie	Hospitalstraße 1	Tirschenreuth	3798	3361	09631 6009818
+26	Ergotherapie	Hospitalstraße 1	Tirschenreuth	3798	3361	09631 795533	www.ergotherapie-robl.de
+5	Dr. Mario Strecke			3773	3369
+33	Fitnessstudio Body Style		Tirschenreuth	3772	3369	09631 7980650	www.bodystyle.fitness	Mo–So 6:00–23:00
+10	Jürgen Gleißner	Maximiliansplatz 26		3769	3372	09631 1517		Mo–Do 8:00–12:00; Mo–Di 15:00–18:00; Do 16:30–19:00; Fr 8:00–13:00; Feiertag zu
+1	Zahnmedizin			3791	3373	096314222	drgradl.de	Mo–Do 7:45–12:15; Mo, Di 13:45–18:15; Fr 7:45–12:45, 13:45–17:15
+79	Luitpold3-Theater			3794	3387
+64	Haus am See	Regensburger Straße 13	Tirschenreuth	3789	3390
+49	DAV Kletterzentrum Tirschenreuth	Regensburger Straße 21	Tirschenreuth	3782	3392		kletterzentrum-tirschenreuth.de
+52				3795	3402
+77	Volkshochschule Tirschenreuth	Mähringer Straße 9	Tirschenreuth	3809	3423	09631 88205	www.kreis-tir.de
+67	Fischkasten			3808	3466
+39	FC Tirschenreuth			3829	3473		http://www.fc-tirschenreuth.de
+38,41	FC Vereinsheim	Mähringer Straße 30	Tirschenreuth	3833	3483
+50	Skatepark Tirschenreuth			3825	3502
+54	Minigolf Freibad Tirschenreuth			3837	3505
+40	Freibad Tirschenreuth	Mähringer Straße 34	Tirschenreuth	3831	3510		www.stadtwerke-tir.de/freibad/freibad-tirschenreuth
+46				3829	3515
+67	Hoher Saubadfelsen			3924	369
+46				3873	1028
+40	Freibad Friedenfels	Badstraße 15	Friedenfels	3869	1032		http://www.friedenfels.de/leben-in-friedenfels/einrichtungen/freibad
+68	Kipp			3920	1863
+46				3928	1882
+46				3881	3220
+45				3888	3232
+40	Hallenbad	Stiftlandring 1	Tirschenreuth	3879	3232	09631 5227
+4	Dr. med. Stefan Krell	St.-Peter-Straße 35a		3851	3281	09631 2377
+22	Krankenhaus Tirschenreuth	St.-Peter-Straße 31	Tirschenreuth	3852	3320	09631 870	www.kliniken-nordoberpfalz.de/tirschenreuth/
+39	St. Peter Turnhalle			3868	3322
+79	Freilichtbühne			3896	4248
+67	Reiseneggerfelsen			4002	273
+63	Modellfluggemeinschaft Tirschenreuth			4042	3307
+41	SG Großkonreuth e.V.			3966	4219		http://www.sg-grosskonreuth.de
+63	Modellflugplatz Großkonreuth			4032	4443		http://www.msv-grosskonreuth.de
+67	Oberpfalzturm			4100	530
+67	Schlossfelsen			4135	683
+67	Burgruine Weißenstein			4138	832
+40	Fuchsmühler Waldbadeweiher			4102	1440
+46				4116	1450
+50				4053	1832
+36				4116	1886
+56	Okner Pferdetraining	Otto-Kärner-Straße 22	Wiesau	4131	1995	0170 3630637	http://www.reitanlage-wiesau.de
+66	Glasschleif			4218	176
+67	Hackelstein			4198	1204
+42	Vereinsheim Tennis			4416	2267
+0	Allgemeinarzt Dr. Nemsow	Robert-Koch-Straße 5	Mitterteich	4433	2381	09633 91320	www.dr-nemsow.de
+56	Reitstall Kilian	Hofwiesenweg 1	Mitterteich	4421	2457	09633 91295	www.reitstall-kilian.de
+45				4437	2465
+46	Volleyball			4516	2237
+36				4522	2242
+40	Freibad Mitterteich			4516	2245
+23	DLRG / Wasserwacht			4515	2249
+59	Städtische Eishalle	Am Bad 6	Mitterteich	4512	2257
+38,42	Vereinsheim Tennis	Am Bad 4	Mitterteich	4504	2263
+42	Tennishalle			4509	2264
+39,38	SV Mitterteich			4495	2286		http://svm-fussball.de
+38,60	Schützenheim			4489	2290
+1	Zahnarztpraxis Dr. Zangel	Schlesierstraße 10	Mitterteich	4456	2347	09633 8189
+1	Zahnarztpraxis Dr. Höhn	Sudetenstraße 8	Mitterteich	4475	2353	09633 1360	http://www.zahnarztpraxis-hoehn.de
+1	Dr. Gerald König	Cheddletonring 2	Mitterteich	4523	2358	096332020
+33	Gym 2000	Bräugasse 7	Mitterteich	4513	2374	09633 8280
+23	MVZ Stiftland Dr. Kamjunke			4519	2388
+31	Fußpflege Reber			4499	2404
+1	Zahnarztpraxis Dr. Wameser	Bahnhofstraße 9	Mitterteich	4491	2418
+0	Allgemeinarzt Mahner/Omparkash/Dick-Kollmansberger	Zanklgartenstraße 17	Mitterteich	4521	2420	0963392060
+24	Physiotherapie Rasp			4510	2442
+4	Kinderarztpraxis Dr. Hofmann	Oberer Marktplatz 17	Mitterteich	4519	2449	09633 9239330	http://www.kinderarzt-hofmann.de
+40	Hallenbad Mitterteich	Kohllohstraße 8	Mitterteich	4547	2453	09633 919 192	www.mitterteich.de/hallenbad.html
+80	Anger-Lichtspiele	Johannisplatz 4	Mitterteich	4508	2463		angerlichtspiele.de
+23	Dr. Kunushevci			4491	2465
+66	Museum Mitterteich	Tirschenreuther Straße 8	Mitterteich	4464	2488	09633 918 778	www.mitterteich.de/museum-mitterteich.html	Di–Fr 9:00–17:00; Sa 9:00–12:00; So 14:00–17:00; Mo zu
+45				4498	2488
+51				4498	2490
+50				4499	2490
+36				4496	2494
+44				4496	2497
+24	Stiftlandreha Haas	Leonberger Straße 30	Mitterteich	4478	2575
+39	Mehrzweckhalle	Zanklgartenstraße 24	Mitterteich	4556	2464
+67	Blickpunkt Ottengrün			4591	4282
+67	Blickpunkt Altmugl			4556	4626
+62,86	Jugendkarttrainingsgelände			4739	674
+46				4729	1577
+54	Minigolf + pit-pat			4720	2244			Di–So 10:00–20:00; Mo 13:00–20:00
+67	Blickpunkt Motzersreuth			4711	3858
+67	Blickpunkt Kleine Kappl			4698	4272
+55	Golfclub Stiftland	Ottengrün 50	Neualbenreuth	4710	4272	09638 1271	www.gc-stiftland.de
+46				4800	450
+40	Kösseinebad			4794	474		koesseinebad.waldershof.de
+40	Sibyllenbad	Kurallee 1	Neualbenreuth	4808	4209		www.sibyllenbad.de
+54	Minigolfanlage am Sibyllenbad			4825	4282			Di, Mi, Fr, Sa 14:30–21:00; So, Feiertag 10:00–21:00; Mo, Do zu
+67	Riesentischgruppe			4814	4298
+23	Dr. Raj	Am Kirchberg 5	Neualbenreuth	4796	4395			Mo, Do 8:00–10:00, 16:30–18:00; Di, Mi, Fr 8:00–12:00
+24	Stanek			4791	4426			Di, Mi 8:00–15:00; Mo 8:00–18:30; Do 8:00–18:30
+66	Sengerhof	Turmstraße 9		4802	4432
+44				4794	4450
+67	Grenzlandturm			4815	4618
+67	Blickpunkt Streuobstwiese			4802	4698
+32	Johanna Wiesner (Hebamme)	Flurstraße 43	Marktredwitz	4897	523
+50	Skateland, Streetballfeld			4944	794	09231 501190
+40	Naturfreibad Marktredwitz	Schwimmbadweg 1	Marktredwitz	4917	801	09231 509522	www.marktredwitz.de	Mo–So, Feiertag 10:00–19:30
+46				4933	810
+56	Reitclub Hubertus	Pfaffenbühler Straße 2	Marktredwitz	4933	829	09231 2993
+24	Physiotherapiepraxis Sarah Benker	Kaisersteinstraße 30		4932	890	09231 660170	physio-benkervilla.de
+23	Praxis Konstantin Pankov	Waldershofer Straße 51		4967	730	09231 7023089		Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+26	Ergotherapie			4992	809
+38,41	SG Marktredwitz e.V			4962	812
+38,42	Tennisclub Grün-Weiß Marktredwitz	Von-Cramm-Weg 5	Marktredwitz	4963	819
+1	Gemeinschaftspraxis Dr. Eduard Fraas, Dr. Florian Fraas (Zahnarzt)	Moltkestraße 1	Marktredwitz	4981	829		www.dr-fraas.de	Mo–Fr 8:00–12:00, 14:00–18:00
+6	Dr. Thomas Geißendörfer (Augenarzt)	Reiserbergstraße 15	Marktredwitz	4985	831
+8	Dr. Martin Schmidt (Orthopädie)	Reiserbergstraße 15	Marktredwitz	4984	832
+1	Krystina Stegert (Zahnarzt)	Leopoldstraße 6	Marktredwitz	4998	834
+1	Rainer Schletz	Leopoldstraße 10	Marktredwitz	4997	838
+1	Dr. Lothar Schletz	Leopoldstraße 10	Marktredwitz	4997	838
+1	Zahnarzt Wolfgang Grundler	Leopoldstraße 16	Marktredwitz	4997	842			Mo–Di 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 14:00–19:00; n.V.
+1	Silva Kovacic Harcevic	Leopoldstraße 18	Marktredwitz	4997	844		www.zahnarzt-mak.de
+0	Ranja Steinhauser			4997	844
+7	HNO-Praxis Dr.med.Dr.rer.nat. H. Rühl	Leopoldstraße 18	Marktredwitz	4997	845			Mo–Fr 8:30–12:00; Mo, Di, Do 17:00–19:00 und n.V.
+28	Praxis für Kinder- und Jugendlichenpsychotherapie Julia Hanauer	Leopoldstraße 26	Marktredwitz	4998	855			Nach telefonischer Vereinbarung 09231 5077309
+30	Petra Zampach-Röckl (Heilpraktiker)	Dörflaser Hauptstraße 2	Marktredwitz	4983	876
+66	"Narrenkästchen"	Hohe Gasse 2	Marktredwitz	4979	878
+8	Dr. Martin Schmidt (Orthopäde)	Zipprothplatz 4	Marktredwitz	4986	879
+67	Hoher Berg			4966	1024
+10	Gemeinschaftspraxis Internisten Dres Fortelny			4988	2951	0963284030	internist-fortelny.de
+40	Hallenbad Waldsassen	Schulstraße 11	Waldsassen	4982	3033
+53	Ebert Kegelsportcenter GmbH	Pfaffenreuther Straße 2L	Waldsassen	4984	3110

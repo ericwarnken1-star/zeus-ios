@@ -210,12 +210,11 @@ final class FluseloBuddy: ObservableObject {
     /// Fluselos Tag aus Uhr, Trainings und Schlaf
     func day(_ w: WatchManager, _ scores: DayScores) -> FluseloDay {
         let cal = Calendar.current, now = Date(), run = RunSession.shared, goal = StepGoal.value
-        let stored = w.demo ? 0 : w.history.steps(on: now)
         var minutes = WorkoutLog.today().reduce(0.0) { $0 + $1.seconds / 60 }
         if run.running { minutes += run.elapsed / 60 }
         if w.workout.running { minutes += w.workout.elapsed / 60 }
         let c = cal.dateComponents([.hour, .minute], from: now)
-        return FluseloDay(minute: (c.hour ?? 12) * 60 + (c.minute ?? 0), steps: max(w.steps ?? 0, stored), stepGoal: goal, trainMin: Int(minutes),
+        return FluseloDay(minute: (c.hour ?? 12) * 60 + (c.minute ?? 0), steps: w.stepsToday ?? 0, stepGoal: goal, trainMin: Int(minutes),
                           sleepHours: scores.sleepHours, week: week(w.history, goal, now), training: (run.running && !run.paused) || w.workout.running)
     }
 
@@ -381,8 +380,11 @@ struct FluseloBuddyView: View {
                         ForEach(FluseloOutfit.all) { o in tile(o, new: fresh.contains { $0.id == o.id }) }
                     }
                     Panel {
-                        Toggle("Auf der Startseite neben dem Herz zeigen", isOn: Binding(get: { buddy.saved.home }, set: { buddy.showOnHome($0) }))
-                            .tint(pal.accent).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                        VStack(alignment: .leading, spacing: 12) {
+                            Toggle("Auf der Startseite neben dem Herz zeigen", isOn: Binding(get: { buddy.saved.home }, set: { buddy.showOnHome($0) }))
+                                .tint(pal.accent).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                            NudgeSwitch()
+                        }
                     }
                     Text("Fluselos Laune wird nur auf deinem iPhone berechnet. Er ist zum Spaß da und kein Urteil über deine Gesundheit: Bist du krank oder brauchst eine Pause, ruh dich aus.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim).padding(.horizontal, 4)

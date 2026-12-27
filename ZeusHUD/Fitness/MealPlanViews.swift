@@ -41,6 +41,7 @@ struct WrapLayout: Layout {
 /// Einstieg auf der Essen-Seite: heutige Gerichte oder Einladung zum Planen
 struct MealPlanCard: View {
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
     var body: some View {
         HeroCard(colors: [Color(hex: 0x5fd068), Color(hex: 0x16805a)], symbol: "fork.knife") {
             VStack(alignment: .leading, spacing: 10) {
@@ -59,7 +60,7 @@ struct MealPlanCard: View {
                     else { line("Dein letzter Plan ist vorbei. Zeit für eine neue Woche.") }
                 } else { line("Sag, was du magst und was nicht. Die KI plant deine Woche und schreibt die Einkaufsliste.") }
                 Button(plans.week == nil ? "Woche planen" : "Plan ansehen") { Router.shared.open(.essensplan) }.buttonStyle(HeroButtonStyle())
-                if plans.open > 0 { Button("Einkaufsliste (\(plans.open) offen)") { Router.shared.open(.einkauf) }.buttonStyle(HeroButtonStyle(quiet: true)) }
+                if family.open > 0 { Button("Einkaufsliste (\(family.open) offen)") { Router.shared.open(.einkauf) }.buttonStyle(HeroButtonStyle(quiet: true)) }
                 Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HeroButtonStyle(quiet: true))
             }
         }
@@ -115,6 +116,7 @@ struct IngredientList: View {
 
 struct MealPlanView: View {
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
     @Environment(\.palette) private var pal
     @State private var picked: Int?
 
@@ -135,12 +137,13 @@ struct MealPlanView: View {
                 Spacer()
                 MealNote(text: "etwa \(Int(meals.reduce(0) { $0 + $1.kcal }).formatted(.number.locale(german))) kcal")
             }
+            if Calendar.current.isDateInToday(MealPlans.date(w, day)) { AfterTrainingCard() }
             ForEach(meals) { MealCard(week: w, meal: $0) }
             ForEach(plans.prefs.meals.filter { k in !meals.contains { $0.kind == k } }) { k in
                 Button(plans.busy == "\(day).\(k.rawValue)" ? "Sucht …" : "\(k.label): Vorschlag holen") { needLogin { plans.swap(day: day, meal: k) } }
                     .buttonStyle(HUDButtonStyle()).disabled(!plans.busy.isEmpty)
             }
-            Button(plans.open > 0 ? "Einkaufsliste (\(plans.open) offen)" : "Einkaufsliste") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle(filled: true))
+            Button(family.open > 0 ? "Einkaufsliste (\(family.open) offen)" : "Einkaufsliste") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle(filled: true))
             Button("Vorlieben und neue Woche") { Router.shared.open(.essensVorlieben) }.buttonStyle(HUDButtonStyle())
             if !w.note.isEmpty { MealNote(text: w.note) }
             MealNote(text: "Von der KI erstellt, Nährwerte geschätzt und je Person. Bei Allergien bitte immer selbst auf die Packung schauen.", size: 13)
@@ -411,99 +414,114 @@ private struct ShareToZentrale: View {
 
 struct ShoppingView: View {
     @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
     @ObservedObject private var offers = Offers.shared
     @ObservedObject private var pantry = Pantry.shared
-    @Environment(\.palette) private var pal
-    @State private var text = ""
+    @State private var onlyMine = false
 
     var body: some View {
-        let items = plans.items, all = items.count + plans.shop.own.count, open = plans.open
+        let shared = family.state.on, mine = family.state.mine
         MealPage(title: "Einkaufsliste") {
-            if all > 0 {
-                Panel {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(open == 0 ? "Alles erledigt" : "Noch \(open) von \(all)").font(HUDFont.display(19)).foregroundColor(Palette.text)
-                        ValueBar(fraction: Double(all - open) / Double(all), color: Hue.of(Hue.food, pal), height: 8)
-                        if let w = plans.week {
-                            MealNote(text: "Wochenplan für \(persons(w.people)), \(w.start.formatted(shortDay)) bis \(MealPlans.date(w, 6).formatted(shortDay)). Hake auch ab, was du schon zu Hause hast.")
-                        }
-                    }
-                }
-            } else { MealNote(text: "Noch nichts auf der Liste. Plane eine Woche, hol dir ein Rezept oder schreib selbst etwas dazu.", size: 15) }
-            HStack(spacing: 10) {
-                TextField("Selbst etwas hinzufügen", text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.done).onSubmit(add)
-                Button(action: add) {
-                    Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent).frame(width: 46, height: 46).background(Circle().fill(pal.accent))
-                }
-                .buttonStyle(SoftPress()).accessibilityLabel("Eintrag hinzufügen")
-            }
-            let cooking = plans.recipes.filter(\.onList)
-            if !cooking.isEmpty {
-                Panel {
-                    VStack(alignment: .leading, spacing: 0) {
-                        Label2(text: "Rezepte auf der Liste")
-                        ForEach(cooking) { r in
-                            HStack {
-                                Text(r.title).font(HUDFont.body(17)).foregroundColor(Palette.text)
-                                Spacer(minLength: 8)
-                                Text(persons(r.serves)).font(HUDFont.body(16)).foregroundColor(Palette.dim)
-                                DeleteCross("\(r.title) von der Liste nehmen") {
-                                    var off = r; off.onList = false
-                                    plans.setRecipe(off)
-                                    Router.shared.flash("Von der Liste genommen") { MealPlans.shared.setRecipe(r) }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            if !plans.shop.own.isEmpty {
-                Panel {
-                    VStack(alignment: .leading, spacing: 0) {
-                        Label2(text: "Von dir")
-                        ForEach(plans.shop.own) { o in
-                            HStack {
-                                CheckRow(name: o.name, done: o.done, note: o.done ? "" : hint(RecipeText.ingredient(o.name)?.name ?? o.name)) { plans.check(o) }
-                                DeleteCross("\(o.name) entfernen") {
-                                    let before = plans.shop.own
-                                    plans.shop.own.removeAll { $0.id == o.id }
-                                    Router.shared.flash("\(o.name) entfernt") { MealPlans.shared.shop.own = before }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            ForEach(MealPlans.cats, id: \.0) { c in
-                let l = items.filter { $0.cat == c.0 }
-                if !l.isEmpty {
-                    Panel {
-                        VStack(alignment: .leading, spacing: 0) {
-                            Label2(text: c.1)
-                            ForEach(l) { i in
-                                let done = plans.shop.checked.contains(i.id)
-                                CheckRow(name: i.name, amount: i.amount, done: done, note: done ? "" : hint(i.name)) { plans.check(i) }
-                            }
-                        }
-                    }
-                }
-            }
-            let fresh = Pantry.fresh(items, plans.shop, pantry.state).count
+            // Liegt die eigene Liste dabei, reicht die gemeinsame. Sonst lässt sich umschalten.
+            if shared && !mine { Segmented(options: [(false, "Gemeinsam"), (true, "Nur meine")], selection: $onlyMine) }
+            if shared && (mine || !onlyMine) {
+                FamilyShopping()
+                if mine { RecipesOnList() }
+            } else { OwnShopping() }
+            let fresh = Pantry.fresh(plans.items, plans.shop, pantry.state).count
             if fresh > 0 { Button("Eingekauftes in den Vorrat (\(fresh))") { Router.shared.open(.vorrat) }.buttonStyle(HUDButtonStyle(filled: true)) }
             Button(offers.list.isEmpty ? "Angebote aus deinen Märkten" : "Wo was kaufen") { Router.shared.open(.angebote) }.buttonStyle(HUDButtonStyle())
-            if open > 0 { ShareLink(item: plans.shareText) { Text("Liste teilen") }.buttonStyle(HUDButtonStyle(filled: true)) }
             Button("Rezepte") { Router.shared.open(.rezepte) }.buttonStyle(HUDButtonStyle())
             if plans.week == nil { Button("Woche planen") { Router.shared.open(.essensplan) }.buttonStyle(HUDButtonStyle()) }
             ShareToZentrale()
         }
+        .onAppear { family.probe() }
     }
+}
 
-    private func add() { plans.addOwn(text); text = "" }
+/// Rezepte, deren Zutaten auf der Liste stehen
+private struct RecipesOnList: View {
+    @ObservedObject private var plans = MealPlans.shared
+    var body: some View {
+        let cooking = plans.recipes.filter(\.onList)
+        if !cooking.isEmpty {
+            Panel {
+                VStack(alignment: .leading, spacing: 0) {
+                    Label2(text: "Rezepte auf der Liste")
+                    ForEach(cooking) { r in
+                        HStack {
+                            Text(r.title).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                            Spacer(minLength: 8)
+                            Text(persons(r.serves)).font(HUDFont.body(16)).foregroundColor(Palette.dim)
+                            DeleteCross("\(r.title) von der Liste nehmen") {
+                                var off = r; off.onList = false
+                                plans.setRecipe(off)
+                                Router.shared.flash("Von der Liste genommen") { MealPlans.shared.setRecipe(r) }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
 
-    /// Was davon noch im Vorrat ist und wo es gerade im Angebot ist
-    private func hint(_ name: String) -> String {
-        let have = Pantry.has(name, pantry.state).map { $0.amount.isEmpty ? "Noch im Vorrat" : "Noch im Vorrat: \($0.amount)" }
-        return [have, Offers.best(name, offers.list).map { Offers.line($0) }].compactMap { $0 }.joined(separator: "\n")
+/// Die eigene Einkaufsliste
+private struct OwnShopping: View {
+    @ObservedObject private var plans = MealPlans.shared
+    @ObservedObject private var family = FamilyList.shared
+    @ObservedObject private var offers = Offers.shared
+    @ObservedObject private var pantry = Pantry.shared
+    @Environment(\.palette) private var pal
+
+    var body: some View {
+        let items = plans.items, all = items.count + plans.shop.own.count, open = plans.open
+        if all > 0 {
+            Panel {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(open == 0 ? "Alles erledigt" : "Noch \(open) von \(all)").font(HUDFont.display(19)).foregroundColor(Palette.text)
+                    ValueBar(fraction: Double(all - open) / Double(all), color: Hue.of(Hue.food, pal), height: 8)
+                    if let w = plans.week {
+                        MealNote(text: "Wochenplan für \(persons(w.people)), \(w.start.formatted(shortDay)) bis \(MealPlans.date(w, 6).formatted(shortDay)). Hake auch ab, was du schon zu Hause hast.")
+                    }
+                }
+            }
+        } else { MealNote(text: "Noch nichts auf der Liste. Plane eine Woche, hol dir ein Rezept oder schreib selbst etwas dazu.", size: 15) }
+        AddField(hint: "Selbst etwas hinzufügen") { plans.addOwn($0) }
+        RecipesOnList()
+        if !plans.shop.own.isEmpty {
+            Panel {
+                VStack(alignment: .leading, spacing: 0) {
+                    Label2(text: "Von dir")
+                    ForEach(plans.shop.own) { o in
+                        HStack {
+                            CheckRow(name: o.name, done: o.done, note: o.done ? "" : shopHint(RecipeText.ingredient(o.name)?.name ?? o.name)) { plans.check(o) }
+                            DeleteCross("\(o.name) entfernen") {
+                                let before = plans.shop.own
+                                plans.shop.own.removeAll { $0.id == o.id }
+                                Router.shared.flash("\(o.name) entfernt") { MealPlans.shared.shop.own = before }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        ForEach(MealPlans.cats, id: \.0) { c in
+            let l = items.filter { $0.cat == c.0 }
+            if !l.isEmpty {
+                Panel {
+                    VStack(alignment: .leading, spacing: 0) {
+                        Label2(text: c.1)
+                        ForEach(l) { i in
+                            let done = plans.shop.checked.contains(i.id)
+                            CheckRow(name: i.name, amount: i.amount, done: done, note: done ? "" : shopHint(i.name)) { plans.check(i) }
+                        }
+                    }
+                }
+            }
+        }
+        if !family.state.on && family.ready == true { Button("Mit der Familie teilen") { Router.shared.open(.familie) }.buttonStyle(HUDButtonStyle(filled: true)) }
+        if open > 0 { ShareLink(item: plans.shareText) { Text("Als Text verschicken") }.buttonStyle(HUDButtonStyle()) }
     }
 }
 

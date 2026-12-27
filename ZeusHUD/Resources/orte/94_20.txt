@@ -1,0 +1,104 @@
+67	Wasserfall und Kaskade			2987	2739
+66	Jakobe-Hüs		Oberstdorf	3693	3135
+49	Kletterwald Söllereck			3822	2413		www.ok-bergbahnen.com/erlebnis-spass/erlebniswelten/kletterwald-allgaeu/
+67	Aussicht Kanzel			3802	2524
+40	Naturbad Freibergsee			3825	2702
+50,51	Nordic Park			3833	2818		www.nordic-zentrum-oberstdorf.de/erlebnis/nordicpark.html
+39	Nordic Zentrum Oberstdorf			3837	2824
+39	Nordic Zentrum Oberstdorf / Allgäu	Birgsauer Straße 33	Oberstdorf	3843	2827		www.nordic-zentrum-oberstdorf.de
+55	Golfclub Oberstdorf			3834	2936		www.golfclub-oberstdorf.de
+66	Kleines Alpinmuseum		Oberstdorf	3884	3356		www.oberstdorf.de/natur/umwelt/kleines-alpinmuseum.html	9:00–17:00
+40	Therme Oberstdorf	Promenadestraße 3	Oberstdorf	4045	2766	08322 7003000	www.therme-oberstdorf.de	Mo–So, Feiertag 10:00–22:00; 2026 16.–22. Nov zu; 24. Dez 10:00–15:00; 31. Dez 10:00–17:00
+23	Hohes Licht	Kratzerstraße 20	Oberstdorf	4030	2820		www.klinik-hoheslicht-oberstdorf.de
+54	Adventuregolf Oberstdorf			4036	2849		adventuregolf-oberstdorf.de
+67	Hofmannsruh			4000	2850
+40	Moorbad			3970	2867			Mo–So 10:00–19:00
+38,41	FC Oberstdorf	Roßbichlstraße 2c	Oberstdorf	4039	2877		fc-oberstdorf.de
+41	Oybele-Stadion	Roßbichlstraße 2c	Oberstdorf	4045	2877
+67	Skisprung-Schanzenturm			4045	2953
+22	Stillachhaus	Alte Walserstraße 15	Oberstdorf	4070	2585		www.stillachhaus.de
+22	Adula Klinik	In der Leite 6	Oberstdorf	4150	2609		www.dr-reisach-kliniken.de/adula-klinik.html
+1	Praxis Dr. Liebstein	Bienengasse 1	Oberstdorf	4094	2724	08322 7600	www.oberstdorf-zahnarzt.de	Mo 9:00–12:00, 13:00–18:00; Di, Do, Sa 9:00–17:00; Feiertag zu
+78	Villa Jauss	Fuggerstraße 7	Oberstdorf	4063	2743
+38,42	TC Oberstdorf	Fuggerstraße 4	Oberstdorf	4082	2749		www.tc-oberstdorf.de
+1	Praxis für Zahnheilkunde Dr. Lisa Berktold & Dr. Sabina Fritz	Weststraße 16	Oberstdorf	4089	2753	08322 4723	www.zahnheilkunde-oberstdorf.de	Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–15:00; Feiertag zu
+36	FuggerAktivPark			4069	2754
+24,25	Praxis für ganzheitliche Therapien	Poststraße 10		4128	2763	08322 2079	www.therapie-oberstdorf.de	Mo, Mi 6:30–19:00; Di, Do 6:30–20:00; Fr 6:30–14:00
+0	Gemeinschaftspraxis Allgemein & Betriebsmedizin	Poststraße 10		4128	2764	08322 2404	www.oberstdorf-aerzte.de	Mo, Fr 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00, 17:00–19:00; Mi 8:00–12:00; Sa–So zu
+7	Dr. Jan-Hendrik Wies	Poststraße 10		4129	2764	08322 809480
+0	Allgemeinarztpraxis Barthel & Kinzel	Weststraße 7 / 9	Oberstdorf	4082	2766
+1	Praxis für Zahnheilkunde, Dr. Christoph Klotz	Sonnenstraße 1	Oberstdorf	4076	2772	08322 2644	drklotz.com	Mo–Do 9:00–13:00, 14:00–18:00; Fr 9:00–14:00; Feiertag zu
+4	Praxis FIDO - Deine Kinderärzte	Ludwigstraße 4	Oberstdorf	4058	2774	08322 2928	www.praxis-fido.de	Mo–Do 8:00–12:00, Mo, Di 13:30–17:00, Do 13:30–17:00, Fr 8:00–13:00
+66	Bergschau	Marktplatz 1	Oberstdorf	4078	2779	08322 95 94 84	www.bergschau.com	Mo–So 14:00–18:00; 7. Nov–1. Dez Mo–Do zu
+52				4064	2787
+80	LOFT Oberstdorf			4057	2788		www.loft-oberstdorf.de
+80	Kurfilmtheater	Oststraße 6	Oberstdorf	4064	2793		www.oberstdorfer-kino.de	Do–Mo 10:00–17:00
+66	Heimatmuseum Oberstdorf	Oststraße 13	Oberstdorf	4062	2810	08322 5470	www.heimatmuseum-oberstdorf.de	Di–Sa 11:00–17:00
+22	Klinik Oberstdorf	Trettachstraße 16	Oberstdorf	4105	2821
+1	Zahnarztpraxis Dr. Jürgen Buckenhofer	Trettachstraße 16	Oberstdorf	4106	2823	08322 2304	zahnarzt-oberstdorf.de	Mo 8:00–12:00, 14:30–20:00; Di 8:00–15:00; Mi 8:00–13:00; Do 8:00–12:00, 14:30–18:00; Fr 8:00–14:00; Feiertag zu
+1	Zahnarztpraxis Dr. David Pfister	Nebelhornstraße 37	Oberstdorf	4071	2829	08322 6009994	www.dr-david-pfister.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00; Feiertag zu
+1	Zahnarztpraxis Dagmar Sachse	Nebelhornstraße 38	Oberstdorf	4067	2832	08322 4558	zahnarztpraxis-dagmar-sachse.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu; Mi 14:00–18:00
+1	Zahnarztpraxis Dr. M. Moseschvili	Nebelhornstraße 45	Oberstdorf	4069	2837	08322 5542	www.zahnarzt-moseschvili.de	Mo 8:15–12:00, 14:00–18:00; Di–Mi 8:15–12:00; Do 8:15–12:00, 15:00–19:00; Feiertag zu
+67	Katharinenruhe			4070	2869
+59	Eissportzentrum Oberstdorf	Roßbichlstraße 2-6	Oberstdorf	4055	2874	08322 700530	www.eissportzentrum-oberstdorf.de	Mo–So 9:30–16:30
+60	Kgl. priv. Schützengesellschaft Oberstdorf 1557			4061	2887		schuetzen-oberstdorf.de
+67	Stützel			4080	2996
+67	Alpe Hinterer Geißberg			4153	2176
+44				4194	2385
+22	Fachklinik für Orthopädie	Wasachstraße 41	Oberstdorf	4239	2533	08322 9100	www.fachklinik-oberstdorf.de
+22	Kurklinik Allgäuer Bergbad		Oberstdorf	4165	2605	08322 9130	allgaeuer-bergbad.de
+50	Skateranlage im Karweidach Oberstdorf			4249	2757
+46				4196	2761
+33,42,49	Inform Oberstdorf	Karweidach 1		4244	2766		inform-oberstdorf.de
+67	Scheuen-Wasserfall			4274	1355
+56	Alpenreiterhof Sankt Georg			4268	2368		http://www.alpenhotel-tiefenbach.de/de/alpenreiterhof/reiterhof-im-allgaeu.html
+67	Kapf			4256	2528
+64	Alpenwildpark	Königsweg 4	Obermaiselstein	4384	2305	08326 8163	http://www.alpenwildpark.de	Mo–So ab 11:00
+67	Hochvogelblick			4529	1123
+60	Schützengesellschaft Obermaiselstein	Paßstraße 7	Obermaiselstein	4473	2321		sg-obermaiselstein.de
+0	Dr. med. Leidler			4463	2417
+54	Golf-Älple			4453	2426
+66	Obermühle			4529	2685		www.hoernerdoerfer.de/a-obermuehle-saege-fischen-allgaeu
+40	Erlebnis- und Familienbad Fischen			4474	2710			Sep: Mo–So 10:00–17:00
+39	Sportpark Fischen	Mühlenstraße 55	Fischen im Allgäu	4485	2714
+40	Moorschwimmbad		Oberstdorf	4485	2930
+67	Stitzel			4493	3073
+67	Eisenbreche			4495	4339
+64	Streichel Gehege Ziegen			4606	740
+6	Dr. Vogel - Augenarzt	Stuibenstraße 9	Bolsterlang	4640	2313
+39	Christians Skistadl (School for Skiing)			4572	2320
+45				4628	2371
+54	Minigolf Schickies	Flurstraße 5		4625	2372	08326 9300	schickies.de	Do, So 13:00–20:00; Fr–Sa 13:00–19:00; Mo, Di, Mi zu
+23	Fachklinik Hirtenstein	Hirtenstein 1	Bolsterlang	4590	2424	08326311101	www.hirtenstein.de
+49	Hochseilgarten			4571	2454		www.faszinatour.de
+39	Stinesser			4569	2685
+73	Bläserschule Fischen			4612	2699		www.musikverein-fischen.de
+40	Panorama - Ferienwohnung mit Hallenbad	Grüntenstraße 12-14	Fischen im Allgäu	4628	2708
+1	Kü2 Die Zahnarztpraxis			4592	2709
+0,9	Drs. med. Porzig & Köberle	Am Anger 6	Fischen im Allgäu	4585	2712	08326 36290	www.porzig-koeberle.de	Mo, Do 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Fr 8:00–14:00
+66	Gschwenderhaus	Hauptstraße 3	Fischen im Allgäu	4588	2721		www.hoernerdoerfer.de/a-heimathaus-skimuseum-fischen-allgaeu	Di, Do 15:00–17:00
+24	Therapie-Eck Praxis für Physiotherapie	Weilerstraße 1	Fischen im Allgäu	4607	2726
+72	Gemeindebücherei			4588	2731
+36				4567	2739
+54	Minigolfplatz Fischen			4572	2750		www.hoernerdoerfer.de/a-minigolf-fischen-allgaeu	11:00–18:00; 1.–30. Jan, 23. Okt–31. Dez zu
+39	Weidach-Sportanlage			4622	2775
+45	Kleinfeldplatz Basketball			4628	2777
+46,45				4652	1047
+55	Golfresort Sonnenalp - Golfplatz Oberallgäu	Untermühlegg 23	Bolsterlang	4682	2566	08326 38594 10	http://www.golfresort-sonnenalp.de
+1	Zahnarztpraxis Beger		Sonthofen	4747	2935
+66	Kutschenmuseum Hinterstein			4748	4084			Mo–So 8:00–20:00
+55	Golf Resort Sonnenalp - Golfplatz Sonnenalp		Ofterschwang	4830	2397	08321 272 181	http://www.golfresort-sonnenalp.de
+67	Malerwinkel			4759	2817
+67	Schöne Aussicht			4811	2843
+40	Prinze Gumpe			4807	4086		www.prinzegumpe.de
+67	Aussicht Köpfle			4767	4199
+56	Reitverein Oberallgäu, Muderbolz e. V.		Ofterschwang	4885	2486		http://www.rvo-muderbolz.de
+75	Haus des Gastes			4863	2850
+46				4861	2889
+67	Leybachtobel			4873	2939
+67	Burgschrofen			4897	3557
+49,40	Waldseilgarten Bad Hindelang			4881	3632		www.waldseilgarten-badhindelang.de
+67	Gipfelkreuz bei der Alpe Mittelberg			4967	1822
+67	Wasserfall			4996	1945
+39	Eisstockschießen und Bikepark			4997	3657
+66	Heimat- und Handwerksmuseum Hindelang			4979	3807		www.heimatdienst-hindelang.de	Mi–Mo 10:00–18:00

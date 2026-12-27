@@ -1,0 +1,248 @@
+46				9	1960
+60	Schießstand	Streichwitzer Weg 8	Neuzelle	304	1683
+72	Fahrbibliothek Oder-Spree - Steinsdorf			280	1721	0336105993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 14:15–14:45 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Breslack	Ringstraße	Neißemünde	339	2212	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 15:00–15:30 alle 4 Wochen
+44				554	600
+72	Fahrbibliothek Oder-Spree -Wellmitz	Lindenstraße 62	Neißemünde	642	2033	03361 5593450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 16:30–17:00 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Ratzdorf	Lindenallee 12	Neißemünde	683	2499	03360 5593450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 15:45–16:15 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Treppeln	Treppelner Straße	Neuzelle	799	452	033615993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 13:30–14:00 alle 4 Wochen
+39	Sportplatz			785	501
+67	Aussicht Odertal			794	1741
+66	Bauern-Museum			919	1326		www.agrargenossenschaft-neuzelle.de/bauernmuseum.htm	Mo–Fr 10:00–14:00
+24	Physiotherapie K. Asmus A. Meusel	Lindenpark 3	Neuzelle	921	1339			Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+0	Krause Wolfram Dipl.med. Facharzt für Allgemeinmedizin	Lindenpark 3	Neuzelle	920	1339			Mo Auf Anfrage; Di 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00; Do 14:00–18:00; Sa, Feiertag, So 8:00–12:00
+46				921	1405
+66	Strohhaus Neuzelle	Slawengrund	Neuzelle	873	1430		http://www.neuzelle-strohhaus.de
+44				875	1482
+26	Ergotherapie Neuzelle	Priorsberg 3	Neuzelle	909	1489	033652 176933	www.ergotherapie-neuzelle.de
+73	Musik- und Kunstschule "Clara Schumann"	Stiftsplatz 7	Neuzelle	912	1523	0341 3939 2810
+66	Museum "Himmlisches Theater"	Stiftsplatz 2	Neuzelle	900	1526	033652 81450	www.klosterneuzelle.de
+72	Fahrbibliothek Oder-Spree - Neuzelle Grundschule	Kirchstraße 36	Neuzelle	879	1536	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 11:30–13:00 alle 4 Wochen
+39	Mehrzweckhalle Neuzelle	Kirchstraße 40	Neuzelle	884	1553			Nach Vereinbarung
+46	Beachvolleyballplatz			879	1553
+67	Aussicht Neuzelle			861	1554
+40	Freibad Neuzelle	Kirchstraße 42	Neuzelle	879	1559		www.neuzelle.de/index.php?page=freibad-neuzelle	1. Mai–15. Sep: 10:00–19:00
+72	Fahrbibliothek Oder-Spree - Möbiskruge	Lindenstraße 22	Neuzelle	1022	929	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 17:15–17:45 alle 4 Wochen
+60	Schützenhaus Neuzelle			956	1482
+72	Fahrbibliothek Oder-Spree - Kieselwitz	Hauptstraße	Schlaubetal	1106	13	033615993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 15:45–16:15 alle 4 Wochen
+39	Sportplatz			1107	866
+39	Diehloer Bergring			1195	1047		http://www.eastdirtyoffroad.de
+64	Tiergehege			1323	1412
+38,46,41,42	Beachvolleyball	Kieselwitzer Straße 9b	Schlaubetal	1405	263		vfbfuenfeichen.de
+42,41,46	VfB 98 Fünfeichen	Kieselwitzer Straße 9b	Schlaubetal	1401	263			Voranmeldung
+72	Fahrbibliothek Oder-Spree - Fünfeichen	Kieselwitzer Straße	Schlaubetal	1413	283	033615993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 16:00–16:30 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Fünfeichen Grundschule	Kieselwitzer Straße 9	Schlaubetal	1408	283	03361 55993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Mi 11:15–12:30 alle 4 Wochen
+0	Allgemeinmediziner			1427	326	033654 216
+79	Freilichtbühne			1406	1102
+23	MVZ Gesundheitszentrum	Neuzeller Landweg 1	Eisenhüttenstadt	1413	1222
+23	Isolierstation			1419	1229
+19	Chirurgische Gemeinschaftpraxis			1435	1232
+6	Augenarzt			1440	1235	03364 46043
+22	Städtisches Krankenhaus Eisenhüttenstadt	Friedrich-Engels-Straße 39	Eisenhüttenstadt	1412	1251
+7	HNO-Arztpraxis Held			1438	1296
+66	Museum Utopie und Alltag – Dokumentationszentrum Alltagskultur der DDR	Erich-Weinert-Allee 3	Eisenhüttenstadt	1424	1311	03364 417355	www.alltagskultur-ddr.de	Di–So, Feiertag 11:00–17:00; 24. Dez, 31. Dez, 1. Jan zu
+86	eisenhüttenstädter Freizeitzentrum			1404	1326
+78	Kulturzentrum „KUZ“			1404	1327
+39	FSV Dynamo Eisenhüttenstadt			1391	1348		www.fsv-dynamo.de
+50				1373	1368
+81	Key96 Computerclub e.V.	Oberschleuse 4	Eisenhüttenstadt	1424	1381
+40,37	Inselbad	Insel 4		1377	1386	03364 2932601	www.freizeit-ehst.de/inselbad	Di, Do 7:00–21:00; Mi, Fr 9:00–21:00; Sa–So, Feiertag 9:00–19:00
+54	Minigolfanlage			1353	1391
+46				1373	1394
+57	Kanucentrum 1957 Eisenhüttenstadt e.V.			1448	1411		http://www.kanucentrum-ehs.de
+86	Freizeit-Treff			1403	1490
+33	clever fit Eisenhüttenstadt	Fährstraße 35	Eisenhüttenstadt	1438	1490			Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+39	Turnhalle			1371	1498
+45				1396	1503
+23	Dipl.-Med. Marita Garthoff			1409	1517
+38	1. Radsport-und Laufverein Eisenhüttenstadt 02 e.V.			1393	1524
+86	Jugendclub JUBS	Lilienthalring 1	Eisenhüttenstadt	1395	1525	03364 609136	http://www.diakonie-nl.de/jugendbegegnungsstaette_eisenhuettenstadt_jubs	Mo–Fr 14:00–21:00
+23	Ärztehaus	Fürstenberger Straße 1	Eisenhüttenstadt	1429	1588
+39	Sporthalle	Eisenbahnstraße 29	Eisenhüttenstadt	1435	1590
+39	Sportanlage Eisenbahnstraße			1441	1593
+45				1439	1594
+66	Feuerwehr-und Technikmuseum	Heinrich-Pritzsche-Straße 26	Eisenhüttenstadt	1444	1665	03364 28243	www.museum-eisenhuettenstadt.de	Di–Fr 12:00–16:00, 1. und 3. Sa im Monat 13:00–17:00; Feiertag zu
+24	Physiotherapie Müller	Königstraße 13	Eisenhüttenstadt	1449	1721	03364 750103		Mo–Fr 7:00–18:00; Feiertag zu
+66	Städtisches Museum	Löwenstraße 4	Eisenhüttenstadt	1445	1732	03364 2146	www.museum-eisenhuettenstadt.de	Di–Fr 12:00–16:00, 1. und 3. Sa im Monat 13:00–17:00; Feiertag zu
+39	Sporthalle Schönfließ			1541	1097
+0	Dr. med. Uta Böhme	Beeskower Straße 210	Eisenhüttenstadt	1536	1125	03364 413125		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–17:00
+1	Dr. med. Udo Thierbach	Kieskuppenweg 1e	Eisenhüttenstadt	1528	1132
+3	Gynäkologin			1487	1155	03364 61192		Mo 8:00–12:00, 15:00–18:00; Di, Do 8:00–12:00, 15:00–19:00; Mi, Fr 8:00–12:00
+1	Zahnarzt			1486	1155	03364 44936
+24	Fox Physiotherapie			1490	1194	03364 419902
+0	Arztpraxis für Allgemeinmedizin Fink			1452	1210	03364 44375
+39	Aufbau-Stadion			1497	1215
+46				1501	1221
+1	Zahnarztpraxis	Diehloer Straße 31	Eisenhüttenstadt	1484	1231	03364 452111
+77	Volkshochschule			1538	1285
+33	feminin Bewegungsstudio			1495	1285
+39	Sporthalle Oberstufenzentrum			1546	1293
+33	Bonitas			1532	1299
+72	Stadtbibliothek			1464	1301			Mo, Di 12:30–18:00; Do, Fr 9:30–15:00
+24	Physiotherapie Thieme			1465	1302	03364459353
+1	Zahnarztpraxis Stuck			1486	1306
+79	Friedrich-Wolf-Theater			1491	1306
+79	Kleine Bühne			1493	1309
+24	Praxisgemeinschaft für Physiotherpie Stübler & Wulfert	Karl-Marx-Straße 34	Eisenhüttenstadt	1476	1378	033644 18686
+57	SG Aufbau Kanu-Wasserwandern			1459	1389
+57	Bootsverleih Baser			1471	1391
+46				1456	1393
+53	Family Bowling	Fährstraße 18b	Eisenhüttenstadt	1487	1444	03364 774634	http://www.familybowling.de	Mo–So ab 15:00
+39	Freizeit-Point			1457	1451
+39	MEDICUS			1463	1502
+1	MVZ Zahnärzte	Beeskower Straße 6c	Eisenhüttenstadt	1485	1537
+79	Fürstenberger Gesellschaftshaus Schleicher			1467	1625
+37	Villa Hergesell	Bahnhofstraße 72	Eisenhüttenstadt	1474	1628
+46				1568	1119
+39	Sportplatz			1572	1120
+38,35	Zen-Karate Eisenhüttenstadt 92 e.V.			1597	1229	033657 36241	www.zen-karate-ehst.de
+53	Bowling-Point Krinke	Seeplanstraße 12	Eisenhüttenstadt	1580	1245
+39	Sportanlage Waldstraße			1561	1246
+33	Sport und Fitness-Studio BUDOKAN	Ringstraße 3	Eisenhüttenstadt	1580	1295	03364 415199	http://www.budokan-fitness.de/index2.html	Di–So 10:00–13:00, Mo–Fr 14:30–22:00; Feiertag zu
+33	Family - Fitness - Studio	Ringstraße 1	Eisenhüttenstadt	1571	1296
+53	Kegelbahn der Hüttenwerker			1551	1302
+39	Sportanlage			1574	1657
+74	Steelbruch	Werkstraße 1	Eisenhüttenstadt	1656	1281		http://blog.steeltownrecords.de/club-steelbruch/
+85	Hundesport-Klub			1655	1518	03364 412697	http://www.hundesport-fuerstenberg.de
+39	Hundesport-Klub e.V. Fürstenberg (Oder)			1654	1522
+45	Basketball-Feld			1829	773
+46	Volleyball-Feld			1833	774
+72	Fahrbibliothek Oder-Spree - Pohlitz			1837	781	033615993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 14:30–15:00 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Vogelsang	Hauptstraße 21	Eisenhüttenstadt	1801	1693	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 17:00–17:30 alle 4 Wochen
+72	Fahrbibliothek Oder-Spree - Rießen	Rautenkranzer Weg	Siehdichum	1897	319	033615993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 15:15–15:45 alle 4 Wochen
+66	Heimatstube Rießen	Rautenkranzer Weg 5	Siehdichum	1899	344		heimatverein-riessen.de/20240226/heimatstube/
+39	Sportplatz Rießen			1975	410
+46				2026	1272
+24	Physiotherapie Klischke			2040	1274
+72	Fahrbibliothek Oder-Spree - Ziltendorf Grundschule	Gubener Straße 33	Ziltendorf	2022	1284	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 11:00–12:00 alle 4 Wochen
+86	Bürgerhaus	Bahnhofstraße 2	Ziltendorf	2058	1231
+0	Allgemeinarzt Köhler			2063	1254			Mo 8:00–12:00, 15:00–19:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–17:00
+1	Harald Möller			2313	847
+72	Dorfbibliothek			2306	916
+45				2274	1421
+44				2274	1422
+86	Bürgerhaus			2273	1425
+39	SV Blau-Weiß Groß-Lindow 1909 e.V.			2414	489		http://www.blau-weiss-gross-lindow.de
+0	Marina Heiden			2371	811
+38	SV Turbine Finkenheerd	Bahnhofstraße 16	Brieskow-Finkenheerd	2468	660		www.turbine-finkenheerd-ev.de
+0	Allgemeiner Arzt			2525	677
+1	Zahnarztpraxis			2525	724
+72	Fahrbibliothek Oder-Spree - Brieskow-Finkenheerd	Platz der Freiheit	Brieskow-Finkenheerd	2547	724	03361 5993450	alm.landkreis-oder-spree.de/Fahrbibliothek	Di 13:30–14:00 alle 4 Wochen
+39	Mehrzweckhalle			2546	729
+57	Bootsverleih			2595	820
+68	Hauptstrand			2746	38
+58	Tauchbasis Helenesee - Aqua & Aero			2741	114	0335 525984	http://www.aqua-aero.net/docs/tc-helenesee/helene.htm
+68	Oststrand			2713	137
+64	Streichelzoo			2794	94
+83	Kleingärtnerverein Rehberge e. V.	Küstriner Berg 10	Frankfurt (Oder)	2930	134
+67	Steile Wand			2898	736
+67	alter Regattaturm			2850	781
+67	Lossower Kurven			3053	588
+60	Schießanlage Frankfurt (Oder)			3164	144
+60	Schießsportzentrum Frankfurt(Oder)			3160	205		www.schiessen-ffo.de
+39	Sportpalast	Böttnerstraße 4	Frankfurt (Oder)	3206	377
+86	Haus der Begegnung/ Kontakt- und Beratungsstelle für Selbsthilfegruppen (KOBS) …	Platz der Begegnung 4	Frankfurt (Oder)	3240	443	0335 545759	www.lebenshilfe-ffo.de/begegnung-arbeit/haus-der-begegnung/
+86	Jugendhaus "ragbag"	Martin-Opitz-Straße 3	Frankfurt (Oder)	3244	450	0335 524283		Mo–Fr 12:00–20:00; Sa, So 14:00–20:00
+50				3229	469
+37	Sauna Eldorado			3221	522	0173 3425584	www.sauna-eldorado.de	Di–So 14:00–22:00
+39	Hundesportanlage			3154	553
+86	Omni Jugendhaus	Kopernikusstraße 18	Frankfurt (Oder)	3285	131		www.flexible-jugendarbeit.de/omni-jugendhaus/	Mo–Do 13:30–17:00; Schulferien Mo–Fr 10:00–16:00
+45				3291	171
+78	Kinder- und Jugendzentrum "Haltestelle Süd"			3298	173
+0	Dr. med. Kerstin Matthees	Baumschulenweg 1c		3287	211	0335 504626		Mo, Mi–Do 8:00–12:00; Di 14:00–18:00; Feiertag zu
+4	Dr. med. Gabriele Federlein	Baumschulenweg 1c		3286	211	0335 504626		Mo–Fr 7:30–12:00; Do 14:00–18:00; Feiertag zu
+24	Bensch			3315	273
+23	Ärztehaus			3334	308
+38	Koordinationszentrum Euregio.Viadrina e.V.	Robert-Havemann-Straße 4	Frankfurt (Oder)	3311	310
+38,35	Boxen statt Gewalt	Robert-Havemann-Straße 7	Frankfurt (Oder)	3296	318		ssb-ffo.de/verein/boxring-eintracht-frankfurt-oder-e-v-boxen-statt-gewalt/
+22	Ev. Krankenhaus Lutherstift			3328	360
+23	Geriatrie und Tagesklinik			3334	362
+24	Therapiezentrum am Arboretum	Konrad-Wachsmann-Straße 39	Frankfurt (Oder)	3287	452	0335 528331	www.therapie-schulz.de
+23	Praxis Dr. Huth			3261	487	0335 542288	www.arztpraxis-dr-huth.de	Mo–Fr 8:00–12:00, 15:00–18:00; Mi 8:00–12:00, 14:00–17:00; Sa 8:00–11:00; Feiertag zu
+71	Planetarium Frankfurt Oder	Mühlenweg 48	Frankfurt (Oder)	3258	493	0335 28003937	http://www.planetarium-frankfurt.de
+39	Sportplatz Buschmühlenweg			3255	555
+45				3430	134
+44				3430	137
+38,41	FC Union Frankfurt (Oder)	Damaschkeweg 63	Frankfurt (Oder)	3368	199
+39	Fritz-Lesch-Sportpark			3350	250
+45				3384	355
+44				3448	383
+23	Stephan Behrens			3353	388			Mo, Mi–Fr 8:00–12:00, Mo 14:00–16:00, Di 14:00–18:00
+1	Zahnarztpraxis Norbert Richter	Dresdener Straße 4	Frankfurt (Oder)	3369	396	0335 531102	www.norizahn.de	Mo 7:15–12:00, 15:00–19:00; Di, Do 7:15–12:00, 14:00–18:00, Mi 8:00–12:00; Fr 8:00–12:00
+45				3385	413
+39	Ernst-Kamieth-Halle	Leipziger Straße 195	Frankfurt (Oder)	3397	414	0335 325559
+33	Mrs. Sorty	Cottbuser Straße 6	Frankfurt (Oder)	3379	416	0335 2847275	www.mrssporty.de	Mo, Mi 9:00–13:00, 14:30–19:00; Di, Do 9:00–13:00, 15:30–20:00; Fr 9:00–13:00, 14:30–18:00; Sa 9:00–11:00; Feiertag zu
+23	Ärztehaus am Kleistpark	Am Kleistpark 1	Frankfurt (Oder)	3437	423
+22	Klinikum Frankfurt (Oder) - Zweigstelle			3413	426
+86	Mehrgenerationenhaus Mikado	Franz-Mehring-Straße 20	Frankfurt (Oder)	3444	441	0335 3871890	www.mehrgenerationenhaeuser.de/frankfurt-oder/	Mo–Fr 9:00–18:00
+78	Kleist Forum		Frankfurt (Oder)	3426	442		www.muv-ffo.de/kleistforum-index.htm
+86	Begegnungsstätte “Gute Stube” der Lebenshilfe Frankfurt (Oder)	Pablo-Neruda-Block 2	Frankfurt (Oder)	3445	458		www.lebenshilfe-ffo.de/begegnung-arbeit/gute-stube/
+86	Begegnungsstätte "Hüttentreff"	Franz-Mehring-Straße 4	Frankfurt (Oder)	3440	461		www.lebenshilfe-ffo.de/begegnung-arbeit/begegnungsstaette-huettentreff/
+33	Clever fit			3421	470	0335 50097745	www.clever-fit.com/fitnessstudio-in-der-naehe/clever-fit-frankfurt-oder/	Mo–Fr 7:00–22:00; Sa, So 9:00–19:00
+23	Praxis für Spezielle Schmerztherapie / Palliativmedizin	Halbe Stadt 7	Frankfurt (Oder)	3440	476	0335 5005942		Nach Vereinbarung
+15,16,28,17	Facharztpraxis für Psychiatrie, Psychotherapie und Neurologie	Halbe Stadt 7	Frankfurt (Oder)	3442	476	0335 28 49 29 49		Mo, Di 9:00–12:00, 13:00–16:00; Mi 9:00–17:00; Do 13:00–16:00; Fr 9:00–12:00; Feiertag zu
+20	Radiologische Praxis	Halbe Stadt 8	Frankfurt (Oder)	3445	476	0335 5212628	www.csrichter.de	Mo–Do 7:00–19:00; Fr 7:00–17:00; Feiertag zu
+28	Praxis für Psychotherapie	Halbe Stadt 7	Frankfurt (Oder)	3439	477	0335 5002530		Nach Vereinbarung
+16,15,17	Praxis für Neurologie / Psychiatrie	Halbe Stadt 7	Frankfurt (Oder)	3441	477	0335 28 49 29 49		Mo–Di, Do 9:00–12:00, 14:00–16:00; Fr 9:00–12:00; Feiertag zu
+33	McFit			3425	501	0335 50082448	www.mcfit.com/studio/frankfurt-oder	Immer offen
+1	Zahnarztpraxis Budach	Zehmeplatz 13	Frankfurt (Oder)	3409	502	0335 326177	www.zahnarzt-budach.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00, Fr 8:00–12:00
+86	CVJM Jugendzentrum Frankfurt	Lindenstraße 8	Frankfurt (Oder)	3397	512	0335 5007777	www.cvjm-ffo.de
+79	Seniorentheater "Spätlese" e.V.			3406	516	0335 64620
+7	HNO-Praxisgemeinschaft			3421	522	0335 24703	hno-oderturm.de	Mo–Do 8:00–12:30, 13:30–18:00; Fr 8:00–12:00
+80	CineStar			3435	536			Je nach Vorführungsplan
+79	Die Oderhähne			3441	540	0335 23723	www.oderhaehne.de
+66	Brandenburgisches Landesmuseum für moderne Kunst			3441	540	0335 5524150	http://www.museum-junge-kunst.de	Di–So 11:00–17:00
+77	Volkshochschule	Gartenstraße 1	Frankfurt (Oder)	3402	542	0335 542025	www.vhs-frankfurt-oder.de
+72	Stadt- & Regionalbibliothek			3436	543			Di, Do, Fr 10:00–18:00; Mi 14:00–18:00; Sa 10:00–13:00
+72	Universitätsbibliothek			3423	543
+33	Femaktiv Frauensport-Club (Inh. Lebenshilfe Frankfurt/O)	Gartenstraße 2	Frankfurt (Oder)	3409	551		www.lebenshilfe-ffo.de/femaktiv/
+44				3420	557
+38,57	Frankfurter Ruderclub von 1882 e.V.			3375	570	0335 23506	www.frcvon1882.de
+72	Kleist-Museum (Bibliothek & Archiv)	Faberstraße 6,7	Frankfurt (Oder)	3435	573	0335 3872210		Di–So 10:00–18:00; Mo zu
+66	Kleist-Museum	Faberstraße 7-9	Frankfurt (Oder)	3436	573	0335 3872210	www.kleist-museum.de	Di–So 10:00–18:00; Mo zu
+23	Ärztehaus an der Oder			3435	579
+83	Vereinsheim	Heinrich-Zille-Straße 34	Frankfurt (Oder)	3517	99
+40	Städtisches Hallenbad	Rathenaustraße 5	Frankfurt (Oder)	3486	154
+30	Antonia Handrack			3468	181			Nach Vereinbarung
+3	Dr. med. Thomas Döbler			3460	201			Mo–Fr 8:00–12:00, Mo 14:00–18:00, Di, Do 14:00–17:00
+1	Diplomstomatologe Kirsten Dölves-Jonas			3460	203			Mo 8:30–15:00; Di–Do 8:30–12:00, Di, Do 14:00–18:00, Mi 14:00–17:00; Fr 8:30–13:00
+33	Maximal Fit	August-Bebel-Straße 8	Frankfurt (Oder)	3457	227		www.maximal-fit.de
+1	Dr. med. Andreas Jäntsch			3456	237	0335 5008858		Mo, Mi, Fr 7:45–14:00; Di, Do 7:45–13:00; Di, Do 14:00–18:00
+60	Schießstand KK	Stendaler Straße 25	Frankfurt (Oder)	3549	263
+45				3511	333
+33	FitINN	Karl-Liebknecht-Straße 33	Frankfurt (Oder)	3462	363	0335 3871041	fitinn-fitness.de/studio/frankfurt/	Immer offen
+24	Physiotherapie-Praxis Katrin Sprung	Grüner Weg 16	Frankfurt (Oder)	3489	385	0335 6803173	www.physiotherapie-sprung.de	Mo–Do 7:00–18:00; Fr 7:00–15:30
+46				3490	395
+28	Praxis für Psychotherapie	Halbe Stadt 14	Frankfurt (Oder)	3461	473	0335 500 38 98		Nach Vereinbarung
+1	Zahnarztpraxis Am Park	Halbe Stadt 11	Frankfurt (Oder)	3454	474	0335 5000129		Mo 8:00–13:30; Di 8:00–14:00; Mi 11:00–18:30; Do 8:00–14:00; Fr 8:00–13:00; Feiertag zu
+0	Pistiolis	Halbe Stadt 11	Frankfurt (Oder)	3453	474	0335 24314		Mo, Di, Do 7:00–12:00, 14:00–18:00; Mi, Fr 7:00–12:00; Feiertag zu
+72	Stadtarchiv Frankfurt (Oder)	Rosa-Luxemburg-Straße 43	Frankfurt (Oder)	3469	489	0335 5524300	www.stadtarchiv-ffo.de
+79	Theater des Lachens			3527	502	0335 6801695	www.theaterdeslachens.de
+49	DAV Kletterhalle	Ziegelstraße 32a	Frankfurt (Oder)	3529	506		www.alpenverein-ffo.de	Di 17:00–18:00 children, 18:00–20:00; Do 18:00–20:00; Sa 14:00–17:00 nach Vereinbarung; Mo, Mi, Fr, So, Feiertag zu; Jun–Aug zu
+78	KUMA Kulturmanufaktur Gerstenberg	Ziegelstraße 28a	Frankfurt (Oder)	3524	509		kuma-gb.de	Di–Sa 18:00–24:00
+46				3533	512
+44				3530	512
+45	Streetball			3529	513
+36				3531	514
+79	Kammermusiksaal			3491	525
+79	Konzerthalle			3492	527
+78	Konzerthalle Carl Philipp Emanuel Bach	Lebuser Mauerstraße 4	Frankfurt (Oder)	3494	527	0335 4010 0	www.muv-ffo.de/konzerthalle-index.htm
+73	Musikschule Frankfurt (Oder)	Collegienstraße 10	Frankfurt (Oder)	3489	529	0335 6638680	www.musikschule-ffo.de
+72	Stadt- & Regionalbibliothek	Collegienstraße 10	Frankfurt (Oder)	3488	529		www.srb-ff.de	Di–Fr 11:00–19:00; Sa 10:00–13:00
+66	Opfer politischer Gewaltherrschaft			3487	530		www.museum-viadrina.de/Ausstellungen/15_Gedenkstaette.htm	Di, Do 10:00–17:00
+86	Fforst verbuendungshaus	Forststraße 4	Frankfurt (Oder)	3456	555		http://www.fforst.org
+66	Museum Viadrina			3451	566	0335 401560	www.museum-viadrina.de	Di–So 11:00–17:00
+66	PackHof			3453	567	0335 401560		Di–So 11:00–17:00
+31	Thai-Nakhon Massage	An den Seefichten 1	Frankfurt (Oder)	3550	19	0176 3455 9478	thai-nakhon.de	Mo–Fr 9:00–18:00
+73	Musikschule Fröhlich			3620	237
+75	1. Tanzsport-Club Frankfurt (Oder) e.V.	Spitzkrugring 1a	Frankfurt (Oder)	3625	258		http://www.tsc-frankfurt.de
+60	Schießstand (Luftdruck)			3553	265
+0,24	Physiotherapie, Arztpraxis			3566	278			Mo, Di, Do 7:30–18:30; Mi 7:30–17:00; Fr 7:30–14:00
+39	Sportzentrum Frankfurt (Oder)	Stendaler Straße 26	Frankfurt (Oder)	3560	286	0335 683730	www.sport-in-frankfurt.de
+39	Brandenburghalle			3556	291
+40,48	Halle Nord			3562	328		www.sport-in-frankfurt.de/Sportanlagen/Halle-Nord-mit-Lehrschwimmbecken/
+48	Halle Süd			3558	328		www.sport-in-frankfurt.de/Sportanlagen/Halle-S%C3%BCd-Ger%C3%A4tturnen/
+39	Sport-Gesundheitszentrum	Wismarer Straße 19	Frankfurt (Oder)	3569	350
+39	MSV Eintracht			3647	429
+67	Wuhdener Bank			4680	629
+67	Schöne Aussicht			4943	805

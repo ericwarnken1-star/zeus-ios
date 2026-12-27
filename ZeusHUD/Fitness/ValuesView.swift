@@ -261,10 +261,22 @@ final class LabDraft: ObservableObject, Identifiable {
         title = r?.title ?? ""
     }
 
-    /// Nur für Bildschirmfotos: liest das Bild aus „lab.photo“
+    /// Nur für Bildschirmfotos: liest das Bild aus „lab.photo“. Bei einer .tsv kommen die Wörter fertig aus der Datei
+    /// (Foto mit gleichem Namen daneben), weil die Texterkennung im Simulator über eine Minute braucht.
     static let sample: LabDraft = {
         let d = LabDraft()
-        if let i = UserDefaults.standard.string(forKey: "lab.photo").flatMap({ UIImage(contentsOfFile: $0) }) { d.read(i) }
+        guard Screenshots.active, let path = UserDefaults.standard.string(forKey: "lab.photo") else { return d }
+        if path.hasSuffix(".tsv") {
+            d.photo = UIImage(contentsOfFile: path.replacingOccurrences(of: ".tsv", with: ".jpg"))
+            let text = (try? String(contentsOfFile: path, encoding: .utf8)) ?? ""
+            var words: [OcrWord] = []
+            for line in text.components(separatedBy: "\n").dropFirst() {
+                let c = line.components(separatedBy: "\t")
+                guard c.count == 12, c[0] == "5", let x = Double(c[6]), let y = Double(c[7]), let w = Double(c[8]), let h = Double(c[9]) else { continue }
+                words.append(OcrWord(text: c[11], cx: x + w / 2, cy: y + h / 2, w: w, h: h))
+            }
+            d.add(LabParser.parse(words))
+        } else if let i = UIImage(contentsOfFile: path) { d.read(i) }
         return d
     }()
 

@@ -1,0 +1,306 @@
+39	Sporthalle Grundschule Sande	Am Markt 27	Sande	7	105
+38	Vereinsheim TuS Sande	Am Markt 24	Sande	11	107
+50				5	119
+26	Ergotherapie			27	126
+86	Jugendzentrum Sande			25	126			Mo, Di, Do, Fr 14:00–20:00; Mi 14:00–21:00
+27	Logopädie			28	126
+30	Heilpraktikerin Lisa Susanne Kanssen			27	128
+24	Lenffer & Löningen	Hauptstraße 82	Sande	31	130	04422 999396	www.physio-sande.de	Mo–Do 8:00–17:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+72	Gemeindebibliothek Sande	Hauptstraße 68	Sande	9	136		bibkataloge.de/sande/webopac/	Di–Fr 14:30–18:30, Do 10:00–12:00, Sa 10:00–12:00
+21	PHV-Dialysezentrum Sande			34	140	04422 998497	www.phv-dialyse.de/sande/
+29	Podologiepraxis Monika Probst			6	142
+0,10,17	Jeries Khalil	Hauptstraße 59a	Sande	0	165		www.internist-sande.de	Mo 8:00–12:30, 16:00–18:00; Di 8:00–11:30, 17:00–19:00; Mi, Do 8:00–11:30; Fr 8:00–12:30; Sa, So, Feiertag zu
+0	Dr. med. Rudolph Medizinisches Versorgungszentrum GmbH			12	182	04422 1415	dr-rudolph-mvz.de/praxis-sande	Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–12:30
+38,57	Surf Company			35	842
+46				138	31
+68	Sander See			123	32
+38	Vereinsheim TV Sanderbusch	Am Gut Sanderbusch 5	Sande	87	86
+22	Nordwest-Krankenhaus Sanderbusch	Am Gut Sanderbusch 1	Sande	69	90	04422 800	www.sanderbusch.de
+52				116	107
+57	Paddel- und Pedalstation Sande			112	112		www.suedliches-ostfriesland.de/sehenswuerdigkeiten/paddel-und-pedalstation-sande-sande	Apr–Okt: Di–Fr 10:00–16:00; Sa–So 10:00–18:00
+66	Küsteum	Alt-Marienhausen 2	Sande	130	132		altsande.de/wordpress	Sa–So, Feiertag 14:00–18:00
+39	Kanu und Segelverein Sande			122	197
+38,57	Wilhelmshavener Kanu Klub 1927 e.V.	Kanalweg 30	Wilhelmshaven	126	710	04421 2023360		Immer offen
+57	Wilhelmshavener Ruderclub von 1909 e.V.	Bunsenstraße 3	Wilhelmshaven	117	926
+58	Banter See - UWC Heim	Henschelstraße 15	Wilhelmshaven	86	945		www.uwc-manta.de
+40,68	Strandbad Klein Wangerooge			52	992
+38,57	Wilhelmshavener Kanu-Freunde e.V. 1950			118	1024		wkf-whv.jimdo.com
+52	Pétanque PC Wilhelmshaven			140	1129		www.boule-wilhelmshaven.de
+45				144	1132
+78	Kulturzentrum Pumpwerk	Banter Deich 1	Wilhelmshaven	136	1143	04421 927 90	www.pumpwerk.de
+79	TheOs			149	1243
+67	KW Brücke			134	1357
+66	Wattenmeerhaus, UNESCO-Weltnaturerbe Wattenmeer Besucherzentrum Wilhelmshaven	Südstrand 110b	Wilhelmshaven	128	1393	04421 910733	www.wattenmeer-besucherzentrum.de	Apr–Okt Mo–So 10:00–17:00; Nov–März Di–So 10:00–17:00
+66	Deutsches Marinemuseum	Südstrand 125	Wilhelmshaven	133	1405	04421 400840	www.marinemuseum.de	Apr–Okt Mo–So, Feiertag 10:00–18:00; Nov–März Mo–So, Feiertag 10:00–17:00
+64	Aquarium Wilhelmshaven	Südstrand 123	Wilhelmshaven	131	1440	04421 500170	aquarium-wilhelmshaven.de	Mo–So, Feiertag 10:00–18:00
+67	Namenstafel Wilhelmshaven			149	1561
+39	Sporthalle Stollhamm			133	3589
+0	Medizinischen Versorgungszentrum	Schulstraße 2		139	3615	04735 8110808	medversorgungszentrum.de/stollhamm	Mo–Di, Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–12:00
+23	Dr. med. Markus Kluth	An der Ahne 21	Butjadingen	115	3678
+68	Hundestrand			92	4789
+56	Reithalle			230	181
+56	Irps-Hof Roffhausen	Roffhausener Landstraße 17	Schortens	236	181		irps-hof.de
+83	Vereinsheim - KGV Birkengrund e.V.			208	302
+33	Clever fit			229	727
+33	Fitness			221	784
+33	Crossfit WHV			227	855
+41	ESV Wilhelmshaven			216	861
+60	ESV Wilhelmshaven	Jeversche Straße	Wilhelmshaven	186	917
+81	Do It Yourself Werkstatt Wilhelmshaven e.V.	Kreuzstraße 54	Wilhelmshaven	172	940
+60	Wilhelmshavener Schützenverein von 1861 e.V.	Lindenstraße 10c	Wilhelmshaven	216	947		www.schuetzenverein1861.de
+39	Sporthalle-Banter-Markt	Rheinstraße 199	Wilhelmshaven	177	1008		www.wilhelmshaven.de/Themen/13324-Sporthalle-Banter-Markt.html
+39	Muskelmacht	Marktstraße 101-103	Wilhelmshaven	202	1068	04421 13 77 77
+23	Gesundheitszentrum St.Willehad			177	1077		http://www.gesundheitszentrum-willehad.de
+1	Die Zahnvilla	Peterstraße 57	Wilhelmshaven	223	1090	04421 5003840	die-zahnvilla.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+85	BRH Rettungshundestaffel Wilhelmshaven-Friesland	Marienstraße 24	Wilhelmshaven	171	1090		rettungshunde-whv.de	Immer offen
+86	Haven84	Bremer Straße 84	Wilhelmshaven	236	1095	04421 7793620	jugendteam-wilhelmshaven.de	Mo 12:00–17:00; Di 12:00–15:30; Mi–Do 12:00–17:00; Feiertag zu
+86	Katholisches Jugendteam Wilhelmshaven/Sande	Bremer Straße 84	Wilhelmshaven	236	1096		jugendteam-wilhelmshaven.de
+39	Sporthalle Bremer Straße			237	1108
+0,10	havenmed city			205	1109	04421 7582780	doktor.de/praxis/niedersachsen/havenmed-city/	Mo–Fr 8:00–18:00
+14	Diabetologische Schwerpunktpraxis Dr. Philipp Malinski Dr. Wolfgang Werry	Marktstraße 71	Wilhelmshaven	203	1109	0442123615	www.diabetologie-whv.de	Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+17	D. Abazid			204	1109			Mo, Di, Do 8:00–11:00, 15:00–17:30; Mi 8:00–11:00; Fr 8:00–12:00
+0,10,11	Dr.Koester			205	1110	04421 992303	www.dr-klaus-koester.de	Mo, Do 8:00–12:00, 15:00–18:00; Di 8:00–16:00; Mi 8:00–12:00; Fr 8:00–13:00
+0	Hausarztzentrum im Bartsch-Caree	Mittelstraße 1	Wilhelmshaven	250	1110	04421 9504030	http://www.haz-whv.de
+1	Adamski	Mittelstraße 1	Wilhelmshaven	247	1113	04421 23622	www.zahnarzt-adamski.de
+0,10	havenmed Dr. Handt	Grenzstraße 38	Wilhelmshaven	235	1115	04421 7582780
+33	VIVA Fitness	Grenzstraße 56	Wilhelmshaven	247	1118	04421 9830840	www.vivafitness.de/studios/viva-fitness-wilhelmshaven	Mo–Fr 6:00–0:00; Sa–So 8:00–20:00
+80	UCI Kinowelt	Bahnhofstraße 22	Wilhelmshaven	193	1126	04421 755655	www.uci-kinowelt.de	30 Minuten vor Beginn der 1. Vorstellung
+0,10	Praxisgemeinschaft Börsenstraße	Börsenstraße 19	Wilhelmshaven	206	1162	04421 994373	praxis-boersenstr.de	Mo, Di, Do 7:30–11:00, 15:00–17:30; Mi 7:30–11:00; Fr 7:30–11:00
+28,16	Psychotherapie Ingo Dykstra	Parkstraße 26	Wilhelmshaven	213	1166	04421 982956	http://www.psychotherapie-dykstra.de
+24	M. Fischer	Parkstraße 28	Wilhelmshaven	214	1166	04421 7498273		Termine nach Vereinbarung
+1	Dr. Christian Brennicke	Ebertstraße 104	Wilhelmshaven	180	1171		http://www.dr-brennicke.de
+31	Massagesessel			187	1172
+8	Dr. med. Stefan Gobisch			223	1180	04421 41468	www.ortho-gobisch.de
+0	Dr. med. Frank Gobisch	Parkstraße 19	Wilhelmshaven	224	1180
+31	Livir Head Spa			198	1182	04421 7496229	livirmassagen.com	Fr–Mi 10:00–20:00
+79	Stadttheater	Virchowstraße 44	Wilhelmshaven	219	1182	04421 94010	www.landesbuehne-nord.de
+86	Jugendzentrum POINT	Virchowstraße 44	Wilhelmshaven	220	1188	04421 44678	www.point-whv.de	Mo–Mi, Fr 15:00–20:00
+75	Tanzakademie am Meer	Virchowstraße 35	Wilhelmshaven	228	1194	0442142357	http://www.ballett-wilhelmshaven.de
+72	Stadtbücherei	Virchowstraße 29	Wilhelmshaven	222	1197	04421 161475	http://www.stadtbuecherei-wilhelmshaven.de	Di–Fr 11:00–18:00; Sa 11:00–17:00; Mo zu
+77	Volkshochschule	Virchowstraße 29	Wilhelmshaven	224	1198	04421 164000	www.vhs-whv.de
+78	Gorch-Fock-Haus			236	1205
+78	Kunsthalle Wilhelmshaven	Adalbertstraße 28	Wilhelmshaven	221	1213	04421 41448	www.kunsthalle-wilhelmshaven.de	Di 14:00–20:00; Mi–So 11:00–17:00; Feiertag zu
+23	Dr. Martin Zimmer			214	1224			Keine Sprechstunde
+20	Radiologische Praxis Wihelmshaven	Gökerstraße 2	Wilhelmshaven	174	1227	04421 94110	www.radiologie-wilhelmshaven.de	Info an der Rezeption erfragt.
+23	Löwenstein medical			177	1227			Mo 8:00–16:30; Mi 8:00–14:00
+15,17	Neurologie Alte Post			176	1228	04421 697000	www.neurologie-altepost.de	Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–13:00; Sa, So zu
+1	Reihenweiss	Gökerstraße 4	Wilhelmshaven	176	1229		www.reihenweiss.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–14:00
+3	Fachärztinnen für Frauenheilkunde	Marktstraße 1	Wilhelmshaven	197	1233	04421 33333	www.praxis-schadde-teipel.de/kontakt.htm	Mo–Fr 9:00–12:00, Di, Do 16:00–18:00
+13	Gastropraxis WHV, FRI	Marktstraße 1	Wilhelmshaven	197	1236	04421 94770	gastro-praxis.de/gastropraxis-wilhelmshaven/	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:00
+7	HNO-Zentrum Nordwest			173	1238	04421 300490	hno-nordwest.de	Mo, Di, Do 8:00–17:30; Mi 8:00–13:30; Fr 8:00–14:00
+66	Küstenmuseum	Weserstraße 58	Wilhelmshaven	154	1242	04421 400940	www.kuestenmuseum.de	Di–So, Feiertag 11:00–17:00; Mo zu; 24. Dez zu
+78	Centro Cultural Hispanico Wilhelmshaven	Rheinstraße 94	Wilhelmshaven	166	1251		http://www.spanischer-kulturverein-whv.de
+16	Flausen im Kopf	Rheinstraße 92	Wilhelmshaven	166	1255	04421 7751711	flausenimkopf.net
+39	WingTsun	Rheinstraße 33	Wilhelmshaven	164	1322		www.wingtsun-wilhelmshaven.de
+1	Veit Kaps			250	1324
+24	Physio im Kathrinenfeld			249	1324			Mo–Fr 8:00–12:00, 14:00–19:00
+68	Strand Eckwarderhörne			215	2316
+56	Reithalle	Burgeck 1	Butjadingen	159	3579
+39	Sporthalle	Burgstraße 92b	Nordenham	218	4776
+50				281	297
+86	Bürgerbegegnungstätte Schortens	Göttinger Straße 6	Schortens	284	330
+60	Schützenverein Olympia Roffhausen e.V.	Göttinger Straße 6	Schortens	283	330		http://olympia-roffhausen.de
+30	Gesundheitspraxis Roffhausen			255	352		http://www.magilo.de
+72	Blickpunkt Evangelische öffentliche Bücherei			269	387	04422 1374	ev-kirche-schortens.de/gemeindeleben/kinder-jugendliche-und-familien	Mo–So 9:00–21:00
+33	Sportsfreund	Groß Belt 19	Wilhelmshaven	255	696
+10	Dr. Michael Guirgis			299	863	04421 71061	guirgis.de	Mo–Fr 8:00–12:00; Mo, Do 16:00–18:30; Sa, So zu
+1	Anja Strahlmann & Monika Scheuer			292	864	04421 72797		Mo, Mi, Fr 8:00–11:00; Di, Do 8:00–11:00, 15:00–17:00
+10	Dr. Hartono Eddy	Genossenschaftsstraße 125	Wilhelmshaven	280	869	04421 74455
+0	Hausarztpraxis Abelmann	Bremer Straße 179	Wilhelmshaven	253	927	04421 71700		Mo–Fr 9:00–11:00, Mo 16:00–18:00, Di 15:00–16:00, Do 16:00–18:00
+30,25	Stephanie Wolke			290	936	04421 370 8722		Termine nach Vereinbarung
+24	Physio 3	Bismarckstraße 247	Wilhelmshaven	289	936	04421 983050	www.physio3.de	Mo–Do 8:00–19:00; Fr 8:00–16:00; Sa, So, Feiertag zu
+39	WTB Wilhelmshavener Turnerbund	Friedenstraße 100	Wilhelmshaven	331	936	04421 73828	http://www.wilhelmshavener-tb.de
+10,0	Hausarztpraxis Bismarckstraße			291	937	04421 9874800	www.hausarztpraxis-bismarckstrasse.de	Mo–Do 8:00–11:30, Fr 8:00–12:00, Mo, Di, Do 15:30–18:00
+3	Ruslana Kalyn	Bismarckstraße 247	Wilhelmshaven	291	940	04421 7559691	www.frauenarzt-wilhelmshaven-kalyn.de	Mo, Do 8:00–13:30, 16:00–19:00; Di, Mi, Fr 8:00–14:00
+39	IGS-Sporthalle			347	941
+31	Mega Sun	Bismarckstraße 241	Wilhelmshaven	288	952
+17	Urologikum Wattenmeer	Schillerstraße 77	Wilhelmshaven	275	1058	04421 3 15 11	urologikum-wattenmeer.de	Mo, Di, Do 8:30–12:00, 13:00–16:00; Fr 8:30–12:00
+15	Nabil Yassa	Bismarckstraße 166	Wilhelmshaven	285	1070
+23	Günther N.E. Potinius	Bismarckstraße 164	Wilhelmshaven	284	1078		http://www.potinius.de	Mo, Di, Do 8:00–14:00; Mi, Fr 8:00–12:00
+3	Katharina Wagner	Bismarckstraße 164	Wilhelmshaven	285	1079	04421 24817	http://www.praxis-wagner-whv.de	Mo, Di, Do 8:00–13:00, 15:00–18:00; Mi 8:00–14:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+52	Boule Platz	Störtebekerstraße	Wilhelmshaven	298	1121
+1	Ilona Mund	Grenzstraße 85	Wilhelmshaven	271	1129			Mo, Mi 9:00–14:00; Di, Do 13:00–18:00; Fr 9:00–12:00; Sa, So, Feiertag zu
+0	Substitutionspraxis Abelmann	Bismarckstraße 146	Wilhelmshaven	280	1138	04421 71700		Mo–Fr 6:45–7:45; Sa–So 9:00–10:00
+79	Theater am Meer	Kieler Straße 63	Wilhelmshaven	272	1146		www.theater-am-meer.de
+29	Katharina Chwalek			278	1153
+23	Dr.med.Egor Egorov, Roland Ohm	Mühlenweg 144	Wilhelmshaven	294	1174	04421 993330		Mo–Fr 9:00–12:00
+14,13,10	Dr.med.Uwe Ritzel	Mühlenweg 144	Wilhelmshaven	295	1174	04421 28144	www.praxis-dr-ritzel.de	Mo, Di, Do 8:00–11:00, Mo, Do 15:00–18:00, Di 15:00–19:00, Mi, Fr 8:00–12:00; und nach Vereinbarung; Feiertag zu
+3	H. Wehausen			294	1175
+1	Michael Stoppa			294	1176	04421 365822		Mo, Do 8:00–13:00, 14:00–18:00; Di, Fr 8:00–14:00; Mi 8:00–12:00, 15:00–19:00; Sa, So, Feiertag zu
+1	Dr. Dr. Ralf Kowalewski			299	1177			Mo–Fr 8:30–12:00, Mo, Di, Do 15:00–18:00; und nach Vereinbarung; Feiertag zu
+24	Stefan Brüling & Team			274	1204			Nach Vereinbarung
+75	Tanzschule DUNSE	Gökerstraße 124	Wilhelmshaven	349	1248	04421 32575	www.dunse-die-tanzschule.de
+87	Yezidischer Verein Wilhelmshaven e.V.			274	1253
+23	Dr. Moelle,Dr.Schaar			278	1254	04421995550		Mo–Fr 7:30–11:00, Mo, Di, Do 15:30–18:00
+29	Mirja-Wustrack			266	1257
+29	Fußfit Praxis			277	1259
+33	Quikfit			320	1260	04421 4461 84385	quik-fit.de
+1	Sonja Off	Bismarckstraße 64	Wilhelmshaven	263	1261	04421 23617		Mo, Do 12:00–18:00; Di 8:30–13:00, 15:00–18:00; Mi, Fr 8:30–13:00; Sa, So, Feiertag zu
+29	Tami-Beauty			264	1261			Di–Fr 8:00–18:00
+75	Tanz Haven			314	1261
+24	ElastiXX			264	1263			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+75	Tanzschule von Oehsen	Knorrstraße 9	Wilhelmshaven	253	1266	04421 993245
+29	Ewaxing			267	1276			Mo–Fr 8:00–16:00
+38	Kampfsportgemeinschaft Lo-Han e.V.	Müllerstraße 75	Wilhelmshaven	320	1289	017623794222	lo-han.com
+33	InForm FitnessCLUB			273	1295	04421 400 8000	www.inform-fitnessclub.de
+35	Studio der Selbstverteidigung	Ulmenstraße 41	Wilhelmshaven	274	1295	04421 400 8000	www.sds-wilhelmshaven.de
+24	Kähler	Fröbelweg 2	Wilhelmshaven	347	1297		www.kaehler-whv.de
+66	100 Jahre Vollzugsgeschichte			325	1298
+86	Famillienzentrum Ost			299	1359			Mo 8:15–16:30; Di 8:30–16:00; Mi 8:15–17:30; Do 8:30–16:00; Fr 8:30–12:00
+66	Bunker-Museum Wilhelmshaven	Minsener Oog 1a	Wilhelmshaven	315	1403	0442 1367908	bunker-museum-whv.hpage.com/index1.html	So 15:00–17:00; Führung / Besichtigung nach Terminabsprache
+42	Wilhelmshavener Tennis- und Hockey-Club	Ölhafendamm 150	Wilhelmshaven	341	1411		www.wilhelmshavener-thc.de/web/
+46				267	1623
+46				289	2372
+44				289	2374
+67	Schöpfwerksturm			287	4117		www.komoot.de/highlight/3785693
+30	Heilpraktikerin Byrte Janssen			384	672	04421 878041
+23	Dr. Reinmann	Im Ried 2	Wilhelmshaven	363	784	04421 98980		Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00
+24	Physiotherapie Svenja Haubrich			370	809			Mo–Do 8:00–19:00; Fr 8:00–16:00; Sa–So zu
+85	BRH Rettungshundestaffel Wilhelmshaven-Friesland	Rosenhügel 10	Wilhelmshaven	433	954		rettungshunde-whv.de	Sa 10:00–18:00
+39	Sportforum			360	981
+40	Nautimo	Friedenstraße 99	Wilhelmshaven	360	983	04421 77355 0	www.nautimo.de	Mo–Fr 10:00–21:00; Sa, So, Feiertag 9:00–21:00
+39	WSSV Hauptgebäude	Sportforum 30	Wilhelmshaven	368	991
+39	WSSV			368	1001
+50				361	1003
+87	Deutsche Seemannsmission Wilhelmshaven	Hegelstraße 11	Wilhelmshaven	379	1281	04421 993450	www.seemannsmission-wilhelmshaven.de
+56,87	Reit- und Fahrverein Wilhelmshaven e.V.	Freiligrathstraße 117	Wilhelmshaven	424	1285	04421 60637	www.reitverein-wilhelmshaven.de
+38,60	Schützenverein Voslapp von 1962 e.V.			417	1302		www.schuetzenverein-voslapp.de
+60	Schützenverein Voslapp, SLG Wilhelmshaven Tammhausen e.V.	Beim Pumpwerk 14	Wilhelmshaven	419	1305		www.schuetzenverein-voslapp.de
+46	Beach-Volleyball			401	1310
+87	JTG-Clubheim			385	1326			Di–Fr ab 16:00; Sa, So an Punktspiel–Wochenenden
+38,42	Jade-Tennis-Gesellschaft e.V.			385	1327	04421 304260	www.jade-tennis-gesellschaft.de
+39	Sportpark Freiligrathstraße			406	1329
+77	Volkshochschule Wilhelmshaven	Schellingstraße 19	Wilhelmshaven	352	1333
+87	WSC Frisia Vereinsheim			401	1333		wscfrisia.de	Mo–Fr ab 16:00; Sa–So je nach Sportveranstaltung
+52				398	1334
+56	Reit- und Fahrverein Heppens e.V.			365	1424		reitverein-heppens.de
+56	Nordsee Pferdehof	Eckwarder Strasse 2	Eckwarden	389	2817		www.nordsee-pferdehof.de
+49	Kletterwald Mitteldeich			443	3536		www.klettern-im-garten.de	Mo–Do 13:00–19:00; Fr–So 10:00–19:00
+45	Jugendtreff Accum			455	48			Mo–Sa 8:00–20:00; So, Feiertag zu
+55	Golfclub Wilhelmshaven-Friesland e.V.			494	344
+38,55	Golfclub Wilhelmshaven-Friesland e.V.			515	358		www.golfclub-wilhelmshaven.de
+24	Therapie- und Sportzentrum Keno Mühlhauser			495	806			Mo–Do 8:00–16:00; Fr 8:00–14:00
+16,28	Klinik für Psychiatrie, Psychotherapie und Psychosomatik			456	811
+1	Heiner Brünjes			494	813	04421 982 788		Nur Termine
+22	Klinikum Wilhelmshaven			455	827	04421 890	www.klinikum-whv.de
+21	PHV-Dialysezentrum Wilhelmshaven	Friedrich-Paffrath-Straße 112a	Wilhelmshaven	472	847	04421 9811 0	www.phv-dialyse.de/wilhelmshaven/
+16,28	Klinik für Kinder- und Jugendpsychiatrie und Psychotherapie	Friedrich-Paffrath-Straße 112	Wilhelmshaven	467	849		www.klinikum-whv.de/klinikum/psychiatrische-kliniken/kinder-jugendpsychiatrie-psychotherapie/
+72	Bibliothek der Jade Hochschule			469	890	04421 9 85 2317
+46				478	893
+56	Reitsportverein Altengroden e.V.			505	900		http://www.rsv-altengroden.de
+28,16	Seelendocs Whv	Werdumer Straße 100	Wilhelmshaven	546	948	04421 995105	seelendocs-whv.de
+24	Mirko Grüner			539	953			Mo–Do 8:00–13:00, 15:00–19:00; Fr 8:00–13:00, 15:00–16:00
+23	Gemeinschaftspraxis Werdumhaus	Werdumer Straße 81	Wilhelmshaven	546	954	04421 98098	http://www.praxis-werdumhaus.de	Mo, Do 8:00–16:00; Di 8:00–18:00; Mi 8:00–12:00; Fr 8:00–18:00
+23	Gemeinschaftspraxis Dr.med J. Heydemann, B.Özgür			534	958			Mo–Fr 8:00–12:00, 15:00–18:00
+1	Ulrike Dirks & Team	Erich-Kästner-Ring 4a	Wilhelmshaven	464	1200	04421 8098170	www.zahnarztpraxis-dirks.de	Termine nach individueller Vereinbarung
+67	Rüstringer Berg			477	1627
+39	Turnhalle Waddens	An der Turnhalle 1	Butjadingen	493	4169
+24	Reinhold Brukner	Poststraße 39	Wilhelmshaven	631	433
+60	Schützenverein Rüstringen von 1892 e.V.			581	819	04422 3775	schuetzenverein-ruestringen.de
+39	Angel- und Naturschutzverein Wilhelmshaven			581	826		www.sfv-wilhelmshaven.de
+24	Appel	Goedenser Weg 26	Wilhelmshaven	553	898	04421 879933	www.kgappel.de	Mo–Fr 8:00–18:00; Sa, So, Feiertag zu
+78	Ruscherei	Ubbostraße 1	Wilhelmshaven	570	942	04421 85191	http://ruscherei.com	Nach Absprache
+65	Störtebeker Park			630	1007		stoertebekerpark.de	Okt–März Mo–Do 9:00–15:00; Fr 9:00–13:00; Sa–So, Feiertag zu; Apr–Sep Mo–Do 9:00–15:00; Fr 9:00–18:00; So 14:00–18:00; Sa, Feiertag zu
+38,39	RC-Park Wilhelmshaven	Dodoweg 40	Wilhelmshaven	604	1019		rcparkwilhelmshaven.com
+42	Sport-Oase Rüstersiel	Rüstersieler Straße 39	Wilhelmshaven	564	1071
+24	Achtsamkeit am Meer	Rüstersieler Straße 90	Wilhelmshaven	607	1089		achtsamkeit-am-meer.de
+44				597	1110
+52				600	1120
+45				598	1129
+51				597	1148
+67	Schleusenblick			611	1551
+44				672	423
+45				655	473
+56	Reit- und Fahrverein Knyphausen e.V.			675	611
+0	Dr. med. Kathrin Freitag	Salzastraße 50	Wilhelmshaven	732	857	04421 52031		Mo–Di 7:00–11:00, 15:00–17:00; Mi 7:00–11:00; Do 7:00–15:00; Fr 7:00–11:00; Feiertag zu
+16	MVZ Wilhelmshaven Dr. Awe und Partner	Posener Straße 83	Wilhelmshaven	737	859
+4	Dr. Med. Lohmann			748	919	04421 995115		Mo–Di, Do 9:00–13:00, 16:00–18:00; Mi, Fr 9:00–13:00; Sa–So, Feiertag zu
+10,0	havenmed	Preußenstraße 41B	Wilhelmshaven	741	928	04421 55648		Mo–Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+72	Katholische Öffentliche Bücherei Christus König	Posener Straße 45	Wilhelmshaven	749	930		www.willehad.de/einrichtungen/buechereien/koeb-christus-koenig	So 12:00–13:00, Do 16:00–18:00
+48	VfL Wilhelmshaven			709	1011
+40	Freibad Nord			693	1019
+52				734	2431
+23	Arztpraxis am Wattenmeer	Nordseeallee 4	Butjadingen	724	2623	04736 9408460	www.butjadingen.de/erleben-entdecken/poi/arztpraxis-am-wattenmeer
+38,48,43,45,52,46	TSG Burhave	Ladestraße 2	Butjadingen	723	3607		www.tsg-burhave.de	Mi 18:00–19:00
+50				723	3611
+14	Gesundheitspraxis und Diabetespraxis WHV	Preußenstraße 48d	Wilhelmshaven	767	915	04421 5076677	www.gesundheitspraxis-whv.de	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00; Feiertag zu
+1	Andrew Seegolam	Preußenstraße 51	Wilhelmshaven	775	919			Mo–Di, Do 8:00–12:00, 15:00–17:30; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+10	Y. Alemayehu - Keller	Nogatstraße 29	Wilhelmshaven	770	921			Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+53	Bowling Center Nord			832	981	04421 501670
+39	Spiel- und Turnverein Voslapp von 1949 e.V.	Flutstraße 130	Wilhelmshaven	830	1062	04421 501465	stv-voslapp.de
+38	STV Vereinsheim	Flutstraße 130	Wilhelmshaven	830	1062
+38,60	STV Wilhelmshaven			810	1077		www.stv-wilhelmshaven.de
+54	Nordsee Golf			761	2507			Immer offen
+40	Aqua Mundo			764	2514		www.centerparcs.de/de-de/deutschland/fp_BK_ferienpark-park-nordseekueste	Mo–So 10:00–21:00
+56	reiten & meer	Am Deich 22	Butjadingen	843	3651
+38,60,61	Schützenverein Nordseebad Burhave e.V.	Achtern Diek 106	Butjadingen	813	3658	04733 8358	www.schuetzenverein-nordseebad-burhave.de
+54	Adventure Golf Burhave	Achtern Diek 104	Butjadingen	838	3670		www.adventuregolf-burhave.de	Mo–So, Feiertag 11:00–17:00
+52	Bouleplatz Burhave			822	3700		www.nordseejadeweser.de/entdecken/familie/bouleplaetze-1
+24	Kurmittelhaus	Strandallee 62	Butjadingen	805	3704	04733 920095	www.kurmittelhaus-burhave.net	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+46				840	3720
+68	Hundestrand			819	3756
+67	Meyer-Schlenge			836	3761
+56	Gebr. Theilen Reit- und Fahrgemeinschaft GmbH			906	513
+33	Therapie-Centrum-Nord	Flutstraße 320	Wilhelmshaven	922	972	04421 502222	www.therapie-centrum-nord.de	Mo 9:00–19:00; Di 8:00–18:00; Mi, Do 9:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+24	H.P. Physiotherapie			877	1016
+82	Eisenbahnfreunde-Friesland e.V.			867	1020		www.eisenbahnfreunde-friesland.de
+23	Praxis Jade			865	1026	04421 500570	www.praxis-jade.de	Mo–Do 8:00–11:00, 15:00–18:00; Fr 8:00–12:00; Mittwochnachmittag geschlossen, Zusatztermine nach Vereinbarung
+29	Praxis für Podologie			873	1034
+24	Physioteam Jörg Weichelt			872	1035
+55	Friesengolf			875	3271
+40	Nordsee-Lagune Butjadingen			869	3669		www.butjadingen.de/nordseelagune/	Mai–Sep Mo–So, Feiertag 10:00–18:00, Jun–Aug 18:00–20:00 bei Sonnenschein
+46				859	3681
+67	Wattensteg			873	3717
+64	Lama Ranch Narvanas	Langwarder Straße 130	Butjadingen	986	2870		lama-ranch-narvanas.jimdofree.com	Nach Vereinbarung
+66	Kulturhaus am Wattenmeer	Langwarder Straße 112	Butjadingen	1041	3058			Apr–Okt Do–So 14:00–17:30
+67	Hafenblick			967	3534
+66	Nationalpark-Haus Museum Fedderwardersiel	Am Hafen 4	Butjadingen	967	3557	04733 8517	www.nationalparkhaus-wattenmeer.de/nationalpark-haus-museum-fedderwardersiel	16. Mai - 4. Nov: 10:00–17:00; 27. Dez - 6. Jan: 10:00–17:00
+67	CoastSnap Nr.1			1111	3295		gute-kueste.de/coastsnap/
+67	CoastSnap Nr.2			1111	3310		gute-kueste.de/coastsnap/
+67	CoastSnap Nr.3			1108	3341		gute-kueste.de/coastsnap/
+67	CoastSnap Nr.4			1067	3471		gute-kueste.de/coastsnap/
+60	Jade Wurftaubenclub e.V			1152	595		www.jade-wurftaubenclub.de
+0	Dr. med. Rudolph MVZ	Berghamm 1	Wangerland	1316	156	04425 9694979	dr-rudolph-mvz.de/praxis-hooksiel	Mo, Di, Do 8:00–13:00; Mi 8:00–12:30; Fr zu
+66	Max-Speedshop Automobilmuseum	Bäderstraße 1	Wangerland	1345	161		www.max-speedshop.de/Automuseum.htm	Siehe Website
+66	Gruseleum	Lange Straße 65	Wangerland	1312	217		www.gruseleum.de
+1	Dr. Andrea Gebauer	Nee Straat 1	Wangerland	1308	261	04425 636	zahnarzt-hooksiel.de	Nach Vereinbarung
+0	Dr. Sascha Leffringhausen	Nee Straat 1	Wangerland	1309	262			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+72	Bücherei			1338	274			Mo, Do 14:00–17:00; Fr 10:00–12:00
+24	Physio am Hafen			1279	277			Mo 7:20–16:40, Di–Fr 7:20–14:20, Mi 17:00–20:00
+66	Muschelmuseum	Lange Straße 18	Wangerland	1281	279	04425 1278	www.das-wangerland.de/erleben/muschelmuseum	Apr–Okt: 11:00–17:00
+40	Meerwasser-Hallenwellenbad Hooksiel	Zum Hallenbad 2	Wangerland	1344	361	04425 958030		Sa–Mo 12:00–17:00; Di–Fr 10:00–20:00; Feiertag 10:00–17:00
+50	Skatepark Hooksiel			1342	388
+57	Wassersportverein Hooksiel e. V.	An der Jaderennbahn	Wangerland	1319	391		http://www.wsv-hooksiel.de
+39	FC Nordsee Hooksiel e.V.			1338	400
+46				1343	404
+38,42	FC Nordsee Hooksiel			1337	414
+57	Bootsverleih			1333	418			Nach Terminabsprache möglich
+44				1428	351
+46				1410	366
+39	Trabrennbahn Hooksiel			1367	387		rennverein-hooksiel.de
+38,57	Wilhelmshavener Segelclub e.V.	Am Binnentief 1	Wangerland	1355	504		www.segelnimwsc.de
+38,57	Hooksieler Surf Club e V.	Am Binnentief 2	Wangerland	1373	571		www.hooksieler-surfclub.de
+68	Strandbad Hooksiel	Bäderstraße	Wangerland Hooksiel	1442	717
+46				1408	722
+57	Hooksieler Skiterrassen	An der Werft 1a	Wangerland	1395	736	04425 990180	www.wangerland.de/poi/wasserskilift-hooksieler-skiterrassen
+67	Wasserski			1410	743
+67	Seeschleuse			1417	813
+68	Badestrand Warren			1448	4934
+46				1452	727
+46				1474	4969
+30	Heilpraktiker Thomas Rödel	Heinrich-Tiarks-Straße 23	Wangerland	1844	69	04426 991145
+57	Yachthafen Horumersiel	Zum Hafen	Wangerland Horumersiel	1839	216
+0	Dr. med. Jens Keyßler	Am Sportplatz 16	Wangerland	1873	98	04426 991133	www.praxis-horumersiel.de	Mo–Fr 9:00–10:30, Mo, Di, Do 17:00–18:00
+39	Sporthalle Horumersiel	Kiebitzhörn 11	Wangerland	1876	115
+23	Privatklinik Nordseesanatorium	Deichstraße 13a	Wangerland	1884	169	04426 94880	privatklinik-nordsee.de
+72	Bücherei Horumersiel	Zum Hafen 3	Wangerland	1857	171	04426 987180	www.wangerland.de/poi/buecherei-horumersiel	Mo 10:00–12:00; Di 14:00–17:00; Mi 10:00–13:00; Fr 15:00–18:00; Feiertag zu
+31	Thalasso Meeres Spa	Zum Hafen 3	Wangerland	1854	176	04426 987 260	www.meeresspa.de
+72	Strandbücherei Schillig			1955	226
+57	Nordsee Academy Schillig, Surfschule / Kitesurfschule / Kitespot	Düne 1	Wangerland	2028	285	0163 8460040	www.nordsee-surfschule.de
+68	DLRG am Badestrand Schillig	Uferpromenade	Wangerland Schillig	1983	300
+68	Badestrand Schillig			2036	304
+44				2062	189
+68	Hundestrand Schillig			2083	233
+66	Bernsteinzimmer			4208	4925
+78	Galerie Heike Brinkmann	Mittelweg 17	Hamburg-Insel Neuwerk	4160	4951
+67	Leuchtturm Neuwerk		Hamburg-Insel Neuwerk	4152	4959		leuchtturmneuwerk.de

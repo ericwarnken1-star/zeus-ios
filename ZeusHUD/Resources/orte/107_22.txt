@@ -1,0 +1,584 @@
+66	Wassermühle Dodow	Dorfstraße 50	Wittendörp	3	0		www.muehle-dodow.de
+78	Jugend - und Kommunikationszentrum	Friedensring 76	Wittenburg	54	696		http://www.schule-pta.de/index.php?id=6275
+66	MehlWelten Museum Wittenburg	Amtsberg 2	Wittenburg	143	724		mehlwelten.de	So 11:00–17:00
+23	Arztpraxis			120	726
+45				142	772
+46	Beach Volleyball			71	930
+39	alpincenter HAMBURG-WITTENBURG			83	934
+40	Biobadeteich			160	766
+78	Saal der Gemeinde	Zur Feuerwehr 1	Wittendörp	330	1095
+79	Freilichtbühne			316	1199
+39	Sportlerheim SG Blau-Weiss Parum			458	1897
+66	Historisches Feuerwehrmuseum Plate			498	4998
+23	Schloss Tessin	Dorfstraße 23	Wittendörp	627	254	038853 338 0	www.schloss-tessin.de
+67	Katzenturm			611	268
+68	Badestelle Dümmer See			659	1957
+1		Buchenstraße 1	Pampow	653	3628
+23	Frau Dr.med. Jördis Stehfest	Eschenweg 70	Pampow	669	3639	03865 235
+23	Aurora Pflegedienst	Ahornstraße 13	Pampow	674	3681	03865 4399487
+27	Bessersprecher Pampow	Ahornstraße 18	Pampow	681	3685	03865 291758	http://www.sprachgut.com/sprachtherapie-pampow.html
+33	FITOMAT	Ahornstraße 9	Pampow	678	3704		fitomat.com/de/fitnessstudios/fitomat-pampow
+45				739	4764
+44				740	4766
+23	Dr. med. Karen Rost	Dorfstraße 11a	Stralendorf	750	3009		www.praxis-dr-rost.com
+44				830	4695
+38,47	Mecklenburger Stiere e.V.	Hamburger Allee 240	Schwerin	790	4713	0385 3957777	www.mecklenburger-stiere-schwerin.de
+47	Erich-Kästner-Sporthalle	Hamburger Allee 240	Schwerin	790	4713
+68	Russenbadestelle			940	2072
+39	Sporthalle Krebsförden			923	3942
+45				875	4000
+55	Disc-Golf Parcour			933	4471		dreesch-schwerin.de/treffs-einrichtungen/disc-golf-parcour/
+45				932	4475
+86	Haus der Begegnung	Perleberger Straße 22-24	Schwerin	940	4506		hdb-sn.de
+86	Jugendhaus Deja-Vu	Parchimer Straße 2	Schwerin	942	4526		www.awo-schwerin.de/fachbereiche/jugend-freizeit-hza/deja-vu
+66	Feuerwehr-Museum	Hamburger Allee 68	Schwerin	942	4558	0385 20271539	http://www.ifm-schwerin.com	Apr–Okt Feiertag, Di–So 10:00–18:00
+45				923	4627
+23	MVZ am Fernsehturm	Hamburger Allee 130	Schwerin	930	4637		www.helios-gesundheit.de/ambulant/schwerin-mvz-am-fernsehturm/
+45				853	4673
+87	Bertha-Klingberg-Haus	Keplerplatz 1	Schwerin	929	4678	0385 2011048		Mo 9:00–17:00; Di 9:00–18:00; Mi 9:00–16:30; Do 9:00–19:00; Fr 9:00–14:00
+35	Graffiti Hall of Fame			851	4680
+44				853	4686
+45				878	4734
+50				855	4739
+45				857	4740
+66	Geologisches Museum Raben Steinfeld			926	4992		http://www.naturstein-design-braasch.de/museum.htm
+68	Hundestrand			953	2000
+40,68	Badestelle Perlin			977	2023
+87	DARC e.V. Clubstation	Lange Badlow 5	Schwerin	996	3790		www.darc.de/v14	Mo 16:00–20:00
+31	Physiotherapie Regius	Grabenstraße 10	Schwerin	1007	3856	0385 67 677 633	physio-regius.de	Mo–Do 7:00–19:00; Fr 7:00–14:00
+39	KANTO FIT	Ellerried 74	Schwerin	979	3870		www.kantofit.de	Mo–Fr 8:30–21:00; Sa, So 10:00–18:00
+33	Sportkick EMS-Training			992	3945			Mo–Sa 9:00–20:00
+75	ADTV-Tanzcenter Bandemer	Hagenower Chaussee 1a	Schwerin	963	4153	0385 3979191	www.adtv-tanzcenter-bandemer.de/start.html
+81	Hacklabor	Hagenower Straße 73	Schwerin	1011	4183		hacklabor.de	Mi, Fr 19:00–23:00
+45				1042	4270
+72	Bibliothek Landesamt für Gesundheit und Soziales			1044	4322
+33	Mrs. Sporty	Dreescher Markt 3-5	Schwerin	1030	4323	0385 20 22 59 85	www.mrssporty.de
+86	Quartier Friedrich’s			1024	4323		www.volkssolidaritaet.de/landesverband-mecklenburg-vorpommern-ev/begegnungsstaette-schwerin/
+24	Krankengymnastik/Physiotherapie Birgit Kleinfeld	Dreescher Markt 3-5	Schwerin	1030	4330	0385 396969
+29	Fußpflege Marion Lohrenscheit			1038	4331
+33	Mrs. Sporty			985	4331
+7	Kathrin Wahls	Dreescher Markt 3-5	Schwerin	1030	4339	0385 3 94 20 56		Mo 8:00–12:00, 14:00–18:00, Di 8:00–13:00, Mi 8:00–12:00, 13:00–15:00, Do 8:00–12:00, 15:00–18:00, Fr 8:00–12:00
+26	Praxis für Ergotherapie Katrin Grambow	Dreescher Markt 3-5	Schwerin	1030	4343	0385 2010920	praxis-ergotherapie-schwerin.de/?cpnb_method=cpnbCookiesDeclined
+40	Schwimmhalle Großer Dreesch	Bernhard-Schwentner-Straße 10	Schwerin	1039	4343	0385 61733380	www.schwerin.de/mein-schwerin/leben/sport-freizeit/sportstaetten-Freibaeder/schwimmhallen/	Mo–Do 10:00–21:00; Fr 7:00–21:00; Sa, So 10:00–18:00
+45				1001	4375
+45				998	4387
+33	McFit			980	4397	0385 44008746	www.mcfit.com/studio/schwerin	Immer offen
+49	Schweriner Kletterwald	An der Crivitzer Chaussee 15	Schwerin	1039	4449		schweriner-kletterwald.de
+45				1015	4497
+44				1016	4501
+39	El´Vita			988	4524		www.el-vita.de/de/ueber-uns/studio/
+57	Kayakomat Schwerin Zippendorfer Strand			1030	4529		www.kayakomat.com/de/location/6405ef54e0d4296643050663	Apr–Okt: rund um die Uhr
+40,68	Zippendorfer Strand			1035	4566		www.schwerin.de/kultur-tourismus/erlebnisse-in-schwerin/stadt-am-wasser/badestellen/zippendorfer-strand/	Immer offen
+50				964	4575
+49	Kletterfelsen	Marie-Curie-Straße 5d	Schwerin	984	4681
+86	Jugendtreff Wüstenschiff	Ziolkowskistraße 17a	Schwerin	952	4722	03852182218	www.soda-ej.de	Di, Do, Fr 15:00–20:00; Mi 16:00–18:00
+45				960	4726
+78	Mueßer Dörphus	Lomonossowstraße 15	Schwerin	991	4747
+44				990	4793
+66	Freilichtmuseum für Volkskunde Schwerin-Mueß			1011	4797	0385 20841 0	www.schwerin.de/kultur-tourismus/kunst-kultur/bildende-kunst-museen/freilichtmuseum-schwerin-muess/	Ostern–30. Sep: Di–So 10:00–18:00, Feiertag 10:00–18:00; 1. Okt–31. Okt: Di–So 10:00–17:00, Feiertag 10:00–17:00
+44				966	4806
+40,68	Badestelle Reppiner Burg			1049	4857
+67	Reppiner Burg			1046	4858
+58	Kosie's Dive Basis Schwerin			1036	4979		dive-schwerin.de
+44				1059	3443
+79	Mecklenburgisches Staatstheater Schwerin Probebühne			1065	3771
+62	Motodrom Schwerin			1070	3826		www.motodrom-schwerin.de
+53	Bowling-Center Schwerin KW GmbH	Rogahner Straße 50	Schwerin	1106	3828	0385 611111	www.bowlingcenter-schwerin.de	Mo, Di, Do, Fr 15:00–24:00; Mi 10:00–24:00; Sa 15:00–2:00, So 10:00–22:00
+39	Sportanlage Görries			1056	3857
+40	Freizeitanlage Kaspelwerder			1109	3921	0173 8305016	http://www.freizeitanlage-kaspelwerder.de
+79	M*Halle - Spielstätte des Mecklenburgischen Staatstheaters	Gutenbergstraße 1	Schwerin	1058	4258		www.mecklenburgisches-staatstheater.de/magazin/mhalle.html
+57	Kanurenngemeinschaft Schwerin	Schleifmühlenweg 38	Schwerin	1136	4267		http://www.krg-schwerin.de
+36				1130	4286
+39	Sporthalle IGS Bertolt Brecht	Von-Stauffenberg-Straße 68	Schwerin	1057	4305
+38	Burgseeverein	An der Crivitzer Chaussee 4	Schwerin	1062	4307		burgseevereinschwerinev.com
+56	Alpaka			1067	4382
+64	Zoo Schwerin			1061	4420		www.zoo-schwerin.de
+40,68	Badestelle Waldbad			1068	4635
+67	Oberer Ostorfer See			1223	3876
+35	International Martial Arts Schwerin e.V.			1210	3966		www.imas-ev.de
+40	Badestelle Dwang			1193	3976
+6	K. Müller / Dr. med. G. Winkler			1212	4003	0385 512910	http://www.schwerin-augenarzt.de
+80	Mega Movies	Bleicherufer 7	Schwerin	1216	4014	0385 5588444	megamovies.de
+39	Sporthalle der Niels-Stensen-Grundschule			1237	4065			Je nach Nutzung durch Vereine
+24,25	Physiotherapie Osteopathie Daniel Schmidt	Goethestraße 10	Schwerin	1221	4087	0385 5509474
+1	Gerling Georgi Mischke Praxis für Zahnmedizin	Goethestraße 8	Schwerin	1221	4087	0385 512775	www.zahnarzt-in-schwerin.de	Mo, Do 7:45–12:30, 14:00–18:00; Di, Mi 7:45–12:30, 13:30–18:00; Fr 7:45–12:30
+31	Siamrelax Haus der Schönheit			1223	4088			Termine nach Vereinbarung
+19	Chirurgische Praxisklinik Heike Thierfeld Andreas Oling	Graf-Schack-Allee 20	Schwerin	1213	4097
+1	Kinderzahnarztpraxis Kidsdent	Graf-Schack-Allee 20	Schwerin	1214	4098
+11	Kardiologie Frey/Greiner-Leben			1214	4099			Mo–Do 7:45–12:00, 13:00–17:00; Mi, Fr 7:45–12:00
+17	Dr. Markolf Oelze	Graf-Schack-Allee 20	Schwerin	1214	4100			Mo–Fr 8:00–12:00, Mo, Di 15:00–17:00
+1	Zahnzentrum Schwerin			1213	4100			Mo–Do 7:30–12:30, Fr 7:30–12:00, Mo–Do 13:30–18:00
+24	Physioteam am Schlossgarten			1214	4100			Mo–Do 8:00–20:00; Fr 8:00–16:00
+24	Physiotherapie am Burgsee	Mecklenburgstraße 111	Schwerin	1226	4101	038539381925
+0	Dr. med. Ralf Schmedemann	Graf-Schack-Allee 20	Schwerin	1215	4101
+53	BowlIn			1174	4102		http://www.bowl-in.de
+67	Schlossblick			1179	4133
+72	Landesbibliothek Mecklenburg Vorpommern Günther Uecker	Johannes-Stelling-Straße 29	Schwerin	1159	4143	0385 58879210	www.kulturwerte-mv.de/Landesbibliothek/
+79	Freilichtbühne	Johannes-Stelling-Straße 10	Schwerin	1182	4154	0385 761900	www.stadthalle-schwerin.de/de/freilichtbuehne/
+66	Schlossmuseum	Lennéstraße 1	Schwerin	1242	4183	0385 588 41 572	www.mv-schloesser.de/de/location/schloss-schwerin/	15. Apr–14. Okt: Di–So 10:00–18:00; 15. Okt–14. Apr: Di–So 10:00–17:00 Letzter Einlass: 30 min vor Schließzeit
+72	Bibliothek des Landtages Mecklenburg-Vorpommern			1249	4191		www.landtag-mv.de/landtag/bibliothek
+39	Schweriner Rudergesellschaft v. 1874/75 e.V.			1208	4201
+36				1164	4219
+42	Schweriner Tennis-Club 1908 e.V.	Franzosenweg 20	Schwerin	1213	4227		schweriner-tennisclub.de
+46				1216	4237
+39	Segelclub Schloßbucht			1223	4243		www.segelclub-schlossbucht-schwerin.de
+53	SV Einheit Schwerin			1162	4308		www.sv-einheit-schwerin.de
+67	Adebors Näs			1222	4319
+57	Schweriner Yachtclub			1190	4319		www.snyc.de
+40	Badeanstalt Kalkwerder			1184	4321		www.schwerin.de/mein-schwerin/leben/sport-freizeit/sportstaetten-Freibaeder/freibad-kalkwerder/
+46				1186	4322
+67	Aussichtsturm Kaninchenwerder			1172	4710
+0	Arztpraxis Dr. med. Christian Siebel			1274	3318
+36				1298	3402
+44				1317	3764
+67	Pickel			1341	3795
+44				1330	3811
+57	Kayakomat Schwerin Lankower See			1334	3811		www.kayakomat.com/de/location/6405f8dfe0d4296643050679	Apr–Okt: rund um die Uhr
+44				1257	3889
+38	Mecklenburg Bulls			1252	3899		mecklenburg-bulls.de
+45				1256	3901
+44				1252	3905
+23	Ärztehaus West			1294	3907		renta-med.de/cms-2017/schwerin-weststadt/
+4	Dr. med. Doris Neubert & Dr. med. Christoph Behrens Fachärzte für Kinder- und …	Johannes-Brahms-Straße 59	Schwerin	1293	3908
+46	Palmberg Arena	Von-Flotow-Straße 17	Schwerin	1264	3919		www.schweriner-sc.com/tickets/palmberg-arena/
+44				1314	3920
+86	Nachbarschaftstreff nebenan	Lessingstraße 26a	Schwerin	1346	3922		www.swg-schwerin.de/ueber-uns/nebenan
+39	Lambrechtsgrund			1267	3924
+35	Boxhalle			1262	3926
+39,79	Sport- und Kongresshalle	Wittenburger Straße 118	Schwerin	1274	3928	0385 761900	www.stadthalle-schwerin.de/de/sport-und-kongresshalle/
+48	Laufhalle	Von-Flotow-Straße 13	Schwerin	1262	3940		ssc-leichtathletik.de/neues-zur-laufhalle.html
+38	Schweriner SC	Wittenburger Straße 116b	Schwerin	1284	3943		www.schweriner-sc.com/kontakt/
+38	ARGUS e. V.	Wittenburger Straße 116	Schwerin	1285	3949		www.argus-schwerin.de
+0	Hausarztpraxis Dr. Annweiler			1342	3991
+1	Zahnarztpraxis Dr. Heinze			1347	3995		www.drronaldheinze.de
+44				1272	4001
+15,17	Dipl.-Med. Anja Soltwisch Neurologie	Lübecker Straße 111	Schwerin	1350	4011
+26	Praxis für Ergotherapie Ch. Kühne & J. Teßmann	Rudolf-Breitscheid-Straße 3	Schwerin	1331	4011	0385 7589330	ergo-praxis-schwerin.de	Nach Terminvereinbarung
+0	Dr. med. Benjamin Schwarz | Praxis für Allgemeinmedizin	Müllerstraße 15	Schwerin	1280	4013		www.hausarztpraxis-schwarz.de	Mo, Do 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+4	Kinderärztin Ireen Widmer	Platz der Freiheit 5	Schwerin	1340	4020	0385 797676	www.kinderarztpraxis-schwerin.de
+72	Hinterhaus Doktor K.			1345	4024
+8	Orthopädie Service Oemler			1342	4026			Mo, Di, Do 9:00–15:00
+39	Sporthalle der Friedensschule			1314	4032			Je nach Nutzung durch Sportvereine
+38	Fechtgesellschaft Schwerin e.V.			1313	4033		fechtgesellschaft-schwerin.org
+39	Sporthalle der Fritz Reuter Schule			1277	4034
+38	SV Grün-Weiß Schwerin			1256	4051		gruen-weiss-schwerin.de
+39	Sporthalle Reiferbahn	Reiferbahn 8	Schwerin	1255	4053		www.schwerin.de/mein-schwerin/leben/sport-freizeit/sportstaetten-Freibaeder/sportstaetten/	Je nach Nutzung
+44				1254	4058
+24	Physiotherapie Meinke & Guericke	Lobedanzgang 15	Schwerin	1261	4065	03855958759		Nach Vereinbarung
+48	Verein für Leibesübungen Schwerin 1990 e.V	Lübecker Straße 46	Schwerin	1305	4066		www.vfl-schwerin.de
+35	Traditionelle Aikidoschule Schwerin	Lübecker Straße 51	Schwerin	1314	4068		http://aikidoschwerin.de
+31	Schweriner Thai-Massage			1287	4074			Mo–Fr 10:00–17:00; Sa 10:00–15:00
+19	Chirurgische Praxis Dr. med. Jens Iwe - OP-Zentrum am Schlossparkcenter			1287	4082			Mo, Do 7:30–12:00, Mo 13:00–17:30, Do 13:00–15:30
+69	Falgas Kids Play			1283	4082			Mo–Sa 8:00–20:00
+69	Kiddieland			1282	4083
+33	Familien in Bewegung			1253	4088
+1,2	Dr. Anja Salbach			1263	4092	0385 55597777	www.kieferorthopdie-salbach.de	Mo, Di, Do 7:30–18:00; Mi, Fr 7:30–13:00
+72	Stadtbibliothek	Klöresgang 3	Schwerin	1295	4093	0385 5901921	www.stadtbibliothek-schwerin.de	Mo–Fr 10:00–18:00; Do 14:00–19:00; Sa 9:00–13:00
+49	Baltic Rocks			1293	4096		www.baltic-rocks.com
+31	max maleeporn			1325	4096			Mo–Sa 10:00–19:00
+24,25	Physiotherapie und Osteopathie Burmester, Kruse, Ziegler			1256	4097			Mo–Do 8:00–20:00; Fr 8:00–14:00
+80	filmpalast Capitol Schwerin	Wismarsche Straße 128	Schwerin	1298	4097	0385 5918018	capitol.filmpalast.de
+1	32 Zähne im Glück			1293	4097			Mo–Do 8:00–18:00; Fr 8:00–13:00
+80	filmpalast Schwerin	Wismarsche Straße 128	Schwerin	1298	4098
+29	Kosmetik Und Medizinische Fußpflege hahn1	Heinrich-Mann-Straße 1	Schwerin	1251	4098	0173 5330108		Di, Mi 9:00–15:00; Do, Fr 9:00–18:00
+28	Kinder- und Jugendpsychotherapie Esther Wagner	Heinrich-Mann-Straße 2A	Schwerin	1253	4099	038555595095	psychotherapieamschloss.de	Mo–Fr Nach Vereinbarung
+23	Gusanum			1301	4099		www.gusanum-schwerin.de	Mo–Fr 7:00–19:00
+30	Naturheil- und Hypnosepraxis			1262	4100
+1	Claudia Boldt			1274	4102			Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di, Fr 8:00–13:00
+87	Avila Kräuterschule Anne-Katrin Schmiedehaus			1275	4103
+30,28	Praxis für Hypnosetherapie und Psychotherapie			1275	4103
+27	Mundwerk			1276	4103
+27	die rederei			1269	4105			Nur individuelle Terminvergabe
+1	Dr. med. U. Schumacher	Marienplatz 1-2	Schwerin	1291	4105
+23	Ärztehaus am Marienplatz			1282	4106			Jede arztpraxis hat eigene öffnungszeiten
+75	Schlebusch			1271	4109
+1	Sabelus & Sabelus	Schloßstraße 38	Schwerin	1278	4112	0385 560951
+0	Raúl Böckmann			1256	4114
+33	24 Fit Club			1262	4116
+33	New Circles	Marienplatz 11	Schwerin	1292	4116	038577884696	www.newcircles-schwerin.de	Mo–Fr 7:00–21:00; Sa 9:00–19:00; So 9:00–14:00
+24	Jörg Acker			1280	4119
+27,26	Sinnesreich Ergotherapie und Logopädie Kuhlmann und Schneidewind			1280	4120
+23	Dr. med. Claudia Iwe			1282	4123			Mo–Do 7:30–12:00; Fr 7:00–9:00; Mo 13:00–16:00; Di, Do 14:00–16:00; Fr 21:00–13:00
+87	Heimatverband Mecklenburg-Vorpommern e.V.			1286	4124		www.heimatverband-mv.de
+78,73	Musik- und Kunstschule Ataraxia	Arsenalstraße 8	Schwerin	1306	4126		ataraxia-schwerin.com
+24	fis:jo Therapie & Training	Mecklenburgstraße 10-12		1293	4126		fisjo.de
+33,34	Pilatesstudio			1288	4140			Termine nach Vereinbarung
+30	Kerstin Jenß Klang & Entspannung, Klang & Hypnose	Schloßstraße 23	Schwerin	1277	4142	0174 4330788		Termine nach Vereinbarung
+33	Fitbox			1277	4147			Mo–Fr 9:00–19:00; Sa 10:00–14:00
+66	Welterbe Schwerin			1282	4149			Mo–So 11:00–16:00
+29	Medizinische Fußpflege Marina Köhn			1284	4149
+73	Konservatorium "Johann Wilhelm Hertel"	Puschkinstraße 13	Schwerin	1318	4168	0385 59127 0	www.schwerin.de/kultur-tourismus/kunst-kultur/musik-kunstschulen/konservatorium/	Mo 9:00–12:00, Di 8:00–10:00, Di 13:00–15:00, Do 9:00–12:00, Do 13:00–16:30
+77	Volkshochschule EhmWelk	Puschkinstraße 13	Schwerin	1319	4169		www.vhs-schwerin.de
+20	Radiologische Gemeinschaftspraxis			1336	4171		www.roentgenpraxis-schwerin.de
+78	Kulturforum Schleswig-Holstein-Haus	Puschkinstraße 12	Schwerin	1312	4172	0385 555527	www.schwerin.de/kultur-tourismus/kunst-kultur/bildende-kunst-museen/schleswig-holstein-haus/
+79	Mecklenburgisches Staatstheater Schwerin	Alter Garten 2	Schwerin	1272	4172	0385 53 000	www.mecklenburgisches-staatstheater.de/start.html
+78	Der Speicher	Röntgenstraße 22	Schwerin	1339	4174		www.schwerin.de/kultur-tourismus/kunst-kultur/buehne-musik-film/Der-Speicher/
+30	Praxis für Naturheilkunde Eva Strehl	Schelfmarkt 10	Schwerin	1335	4182	0385 34339593	http://www.praxis-evastrehl.de
+28	Praxis für Psychotherapie, Coaching und Beratung	Großer Moor 36	Schwerin	1281	4183		psychotherapie-heyden.de	Termine nur nach tel. Vereinbarung
+31	Massage und Kosmetik Bergmann			1279	4184		www.massage-kosmetik-schwerin.de	Nach Vereinbarung
+66	Staatliches Museum Schwerin	Alter Garten 3	Schwerin	1265	4185	0385 58847222	www.museum-schwerin.de	Apr–Okt Di–So 11:00–18:00, Nov–März Di–So 11:00–17:00
+57	Bootscharter Schwerin			1260	4189		www.schwerin-bootsverleih.de
+57	Weisse Flotte Schwerin			1260	4192
+57	VINDUA Hausboote			1259	4192
+1	Dr. Liesberg-Walther			1277	4194			Mo, Di, Do, Fr 8:00–12:00, Mi 8:00–13:00, Mo, Di, Do 14:00–18:00, Fr 14:00–16:00
+19	Praxisklinik Prof. Bschorer	Schliemannstraße 18	Schwerin	1302	4196		www.mkg-sn.de	Di, Mi, Sa 9:00–13:00; Fr 9:00–16:00
+50				1293	4219
+24	Physiotherapie & Prävention			1321	4226
+39	SV Mecklenburgisches Staatstheater e.V	Werderstraße 122		1287	4229	0152 37945744	www.svthschwerin.de
+39	Schweriner Segler-Verein von 1894 e.V.			1278	4252
+57	Segelverein Schwanenhalbinsel e.V.	Am Werder 30		1295	4282		www.stadtsportbund-schwerin.de/verein/segelverein-schwanenhalbinsel-ev
+33	Kraftraum			1436	3510		www.kraftraum-schwerin.de
+36				1441	3685
+46				1439	3722
+66	Flippermuseum Schwerin	Friesenstraße 29	Schwerin	1393	3881		www.flippermuseum-schwerin.de	Sa, So 14:00–18:00
+39	BMK-Halle			1378	3891			Öffnungszeiten je nach Nutzung durch Vereine
+23	Gemeinschaftspraxis Michael Haase und Pierre Rollin	Lübecker Straße 232	Schwerin	1402	3916
+30,28	Heilpraktikerin für Psychotherapie	Lübecker Straße 207	Schwerin	1393	3940	0175 1987156
+1	Beate Hochleutner			1389	3949		www.zahnarztpraxis-hochleutner.de	Di–Fr 7:30–13:00, Di, Do 15:00–19:00; Mo 7:30–12:00, 13:00–16:00
+39	LaFit			1372	3959		www.lafit-hagenow.de
+44				1387	3972
+0	Dr. Radtke und Dr. Hebert	Schillerstraße 9	Schwerin	1354	3982	0385 39445501		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–17:30
+26	Ergotherapie			1350	4002			Nach Vereinbarung
+24	Physiotherapie Petra Bendlin-Körner	Lübecker Straße 117	Schwerin	1352	4006	0385 71 57 69		Mo–Do 8:00–19:00; Fr 8:00–14:00
+78	Schule der Künste			1412	4009		www.sdkev.de
+45				1358	4029
+39	Sporthalle BSWV			1360	4033
+66	Mecklenburgisches Eisenbahn- und Technikmuseum	Zum Bahnhof 13	Schwerin	1362	4066		www.mef-schwerin.com	Mai–Nov: letzter Sa im Monat 10:00–17:00
+57	Bootsverleih Schwerin	Knaudtstraße 31	Schwerin	1377	4120		www.bootsverleih-schwerin.de
+79	E-Werk	Spieltordamm 5	Schwerin	1364	4145		www.mecklenburgisches-staatstheater.de/kontakt.html
+45				1363	4181
+57	Hangar 19 Bootsverleih			1372	4338		hangar-19.de/bootsverleih-schwerin/
+38,57	Kanu- und Kleinsegel-Verein e.V. Schwerin			1381	4343		www.kuk-schwerin.de
+38	Drachenbootverein Schwerin e.V.			1399	4351		www.dbv-schwerin.de
+45				1519	1665
+0	Arztpraxis Dipl. Med. Christine Lemcke	Pokrenter Straße 5		1526	1730		www.praxis-luetzow.de
+68	Badestelle			1469	3109
+44				1550	3364
+29	Praxis für Podologie Sinah Marie Melzer	Ratzeburger Straße 2c	Schwerin	1491	3537
+39	Sportpark Lankow			1527	3591		www.ssc-breitensport.de
+45				1494	3591
+46				1523	3596
+86	Caritas Jugendhaus Lankow	Ratzeburger Straße 44a	Schwerin	1520	3598		www.caritas-im-norden.de/schwerin/kinder-jugend-familie/jugendhaus-lankow
+39	SG Dynamo Schwerin e.V.	Ratzeburger Straße 44	Schwerin	1517	3606		www.ssc-breitensport.de
+50	Skatepark Lankow			1520	3621		skatepark-lankow.de
+39	Sporthalle Grundschule Lankow/Regionale Schule Werner von Siemens	Rahlstedter Straße 3b	Schwerin	1496	3630
+44				1500	3647
+45				1503	3651
+23	Ärztehaus Lankow	Rahlstedter Straße 29	Schwerin	1479	3652		www.apotheke-aerztehaus-lankow.de/ueberUns/aerztehaus-rahlstedter-str-29
+45				1504	3680
+23	Medizinisches Versorgungszentrum Schwerin West			1482	3700		www.bbraun.de/de/patienten/services/b-braun-gesundheitszentren/Gesundheitszentren/ein-zentrum-finden.html
+33	bodyfit 24	Grevesmühlener Straße 30	Schwerin	1548	3705			Immer offen
+72	Stadtbibliothek, Zweigstelle			1483	3731		www.stadtbibliothek-schwerin.de/Service/Standorte	Mo, Mi 10:00–12:00, 13:00–18:00; Fr 13:00–18:00
+69	EasyJump Trampolinpark	Ziegeleiweg 8a	Schwerin	1484	3822		www.easyjump-schwerin.de	Mo zu; Di, Mi, Do, Fr 15:00–19:00; Sa 11:00–19:00; So 11:00–18:00; Schulferien Mo–Sa 11:00–19:00, So 11:00–18:00
+38,61	Break In - 1. Billard-Club Schwerin e. V.	Ziegeleiweg 9-11	Schwerin	1496	3823	0385 5811 400	break-in.de
+4	Sozialpädiatrisches Zentrum			1536	4046		www.spz-mecklenburg.de
+23	Kinderzentrum Mecklenburg	Wismarsche Straße 306	Schwerin	1491	4058		www.kinderzentrum-mecklenburg.de
+39	Basic-Fit	Wismarsche Straße 327	Schwerin	1484	4077		www.basic-fit.com	Mo–Fr 6:00–22:30; Sa–So 9:00–19:00
+22	Helios Kliniken Schwerin	Wismarsche Straße 393-397	Schwerin	1515	4085	0385 520 2500	www.helios-gesundheit.de/standorte-angebote/kliniken/schwerin/
+45				1463	4115
+57	Xachthafen Marina Nord			1454	4333	0385 512654	www.marina-nord.de/yachthafen/
+24	Körperconcept	Am Margaretenhof 26	Schwerin	1600	3611		koerperconcept.de
+56	Hof Medewege			1608	3971
+45				1553	4072
+72	Bibliothek HdBA			1570	4096		www.hdba.de/campus/bibliothek/	Immer offen
+40,68	Badestelle Ziegelsee			1630	4162
+67	Seeblick			1561	4165
+22	Klinik Leezen	Wittgensteiner Platz 1	Leezen	1603	4909	03866 60 0	www.helios-gesundheit.de/standorte-angebote/kliniken/leezen/
+1		Seestraße 10a	Leezen	1629	4937	03866 244
+0	Landarztpraxis Leezen	Zum Sperlingsfeld 1	Leezen	1612	4960	03866 80494	www.praxis-leezen.de	Mo–Fr 8:00–11:30, Mo 15:00–17:00, Di 17:00–19:00
+44				1653	3412
+40,68	Badestelle Ziegelsee			1661	4193
+44				1663	4959
+46				1754	1861
+45	Wickendorfer Markt			1832	4296
+78	Atelier "Alte Dorfschule"	Paulsdammer Weg 11	Schwerin	1801	4311
+44				1850	4830
+0	Dr.Rappenberg	Kneeser Straße 17	Roggendorf	1921	155	03887620211
+39	Sporthalle Gymnasium Gadebusch			1949	1065
+24	Physio Aktiv Krüske-Timm	Agnes-Karll-Straße 9	Gadebusch	1947	1081	03886 227 2	www.physio-aktiv-gadebusch.de/home.html	Mo–Fr 8:00–20:00
+46				1916	3931
+1	Dr. Mündel			1931	4316
+68	Badestelle Seehof			1920	4376
+46				1929	4381
+87	Natur & Kultur am See e.V.	Birkenweg 1	Leezen	1874	4832	0386681381	http://www.rampe-am-see.de/Natur-Kultur-am-See-e-V/
+72	Stadtbibliothek Gadebusch	Heinrich-Heine-Straße 2a	Gadebusch	1984	1060		stadtbibliothek-gadebusch.de	Mo, Mi 13:00–17:00; Di, Do 9:00–12:00, 13:00–18:00; Feiertag zu
+1	Bärbel Tönniges	Erich-Weinert-Straße 12a	Gadebusch	1970	1091
+15,17	Neurologiepraxis Dr Antje Scharlau			1964	1092	038862114429		Mo–Do 8:00–12:00
+23	Ärztehaus	Erich-Weinert-Straße 14	Gadebusch	1966	1095
+6	Augenzentrum MV Gadebusch			2002	1096	03886 712184	augenarztpraxis-gadebusch.de/index.php
+19,8	Dr. Dirk Marquardt (Allgemeiner Chirurg)	Erich-Weinert-Straße 14	Gadebusch	1963	1096	03886 2471	www.helios-gesundheit.de/ambulant/gadebusch-mvz/praxis-fuer-chirurgie/praxis-fuer-chirurgie/
+10,12	Dr. Dirk Paukstat (Innere Medizin)	Erich-Weinert-Straße 14	Gadebusch	1964	1096	03886 2398	www.helios-gesundheit.de/ambulant/gadebusch-mvz/praxis-fuer-innere-medizin/
+0	Dr. Hans-Peter Knapp (Allgemeinmedizin)	Erich-Weinert-Straße 14	Gadebusch	1966	1097	03886 711734
+4	Kinderarzt Dr. Manfred Otto	Erich-Weinert-Straße 14	Gadebusch	1968	1098	03886 2245
+50				1983	1115
+0	Dr. Christin Geese-Neumann	Platz der Freiheit 4	Gadebusch	2025	1177	03886 3418		Mo–Fr 8:00–12:00, Mo 16:00–18:00, Do 16:00–19:00
+24	Aktiv Leben Physiotherapie Am Burgsee	Mühlenstraße 39	Gadebusch	1994	1191
+66	Museumsanlage			2010	1199
+1	Dr. Uwe Kase			1964	1204	03886 3058
+60	Gadebuscher Schützenzunft von 1583 e.V.	An der Waldbühne 22	Gadebusch	2035	1270		http://www.schuetzen-gadebusch.de
+79	Freilichtbühne			2045	1274
+66	Agrarmuseum Breesen	Dorfstraße Breesen 4	Roggendorf	2149	37	038876 201 69		Mo–Mi, Fr 9:00–16:30; Sa, So 14:00–18:00
+66	Rauchhaus Möllin			2073	787	03886 711196	www.xn--rauchhaus-mllin-jtb.de	Mo–Do nach Vereinbarung; Fr–So 11:00–19:00
+23	Dr. Wolfgang Thiess	Am Stadtwald 1	Gadebusch	2059	1195
+68	Badestelle			2080	3699
+67	Nedderseeblick			2177	946
+56	Zuchthof Makowei			2151	1229
+60	OG Lanz			2220	2806
+56	SV Dalberg Reiten			2216	2919
+56	Reiterhof Dalberg			2221	2923		http://www.reiterhof-dalberg.de
+1		Feldweg 6b	Lübstorf	2204	4158
+24	Praxis für Krankengymnastik und Physiotherapie Birgit Grunnert	Buchenring 33	Lübstorf	2217	4187
+16	Median Klinik Schweriner See	Am See 4	Lübstorf	2231	4243		www.median-kliniken.de
+38	Vereinshaus SV Dalberg e.V.	Hauptstraße 14e	Dalberg-Wendelstorf	2258	2804
+24	Physiotherapie Lübstorf	Bahnhofstraße 16	Lübstorf	2296	4063	03867 613 845 642	http://www.physiotherapie-luebstorf.de
+0	Praxis Dr. Dagge und Dr. Ganssauge	Bahnhofstraße 16	Lübstorf	2297	4064	03867 247	www.hausaerzte-luebstorf.de	Mo–Fr 8:00–11:00, Mo, Do 13:00–18:00, Di 17:30–19:30; Sa, So, Feiertag zu
+45				2294	4090
+50	Halfpipe			2299	4092
+39	Sporthalle Schule Lübstorf	Bahnhofstraße 18a	Lübstorf	2294	4096
+46				2415	4332
+39	Sporthalle Alt Meteln	Königstraße 10d	Alt Meteln	2484	3448
+39	Sportplatz Alt Meteln			2485	3459		gemeinde-alt-meteln.de/die-sporthalle-in-alt-meteln/
+46				2517	4982
+44				2589	4507
+44				2592	4523
+67	Denkmal der Opfer des 1. Weltkrieges			2695	706
+23	Dipl.med Doreen Hantel-Frey			2742	1082	038872 52508
+0	Dr. Ralf v. Seckendorff	Am Sportplatz 1a	Bad Kleinen	2700	4647
+30,25	Praxis für Osteopathie			2690	4695	038423 733933	www.osteopathie-mellendorf.de
+1	Zahnarztpraxis Philipp Kuhn	Hauptstraße 11	Bad Kleinen	2688	4696	038423 51249	www.kuhn-zahnarzt.de	Mo 8:00–14:00; Di 10:00–16:00; Mi 8:00–15:00; Do 10:00–18:00; Fr 8:00–12:00
+29	Praxis für Podologie			2691	4697	038423 55731		Di–Do 8:00–16:00; Fr 8:00–14:00
+72	Bibliothek Bad Kleinen	Schulstraße 11	Bad Kleinen	2729	4725
+0,4	Dipl. med. Rainer Wöhlke Kinderarzt und Jugendmedizin			2703	4728
+44				2732	4730
+46				2743	4734
+86	Jugendclub			2743	4735		alv-mv.jimdoweb.com/mitgliedsvereine-regionalgruppen/alv-bad-kleinen-e-v/
+1	Dr. med. dent. Sabine Stibbe			2735	4758
+10	Dr. med. Andrea Pawelzig			2693	4787	038423 315	hausarztpraxis-bad-kleinen.de	Mo–Di 8:00–12:00, 13:00–16:00
+10	Karsten Schulze	Uferweg 8a	Bad Kleinen	2693	4788	038423 315	hausarztpraxis-bad-kleinen.de	Mo–Fr 8:00–12:00, Mo 15:00–17:00, Do 15:00–18:00
+86	Haus der Begegnung	Viechelner Chaussee 10	Bad Kleinen	2744	4790		alv-mv.jimdoweb.com/mitgliedsvereine-regionalgruppen/alv-bad-kleinen-e-v/
+0	Allgemeinarzt med. Herbst			2781	505
+6	Augenzentrum MV Rehna	Schweriner Straße 11	Rehna	2764	512	0176 60844553	augenarztpraxis-rehna.de
+0	Allgemeinarzt Dr. Püstow			2762	513
+24,26	Nadine Krug			2751	4652	038423 629568
+24	Gesundheitszentrum Stefan Taube	An der Feldhecke 2	Bad Kleinen	2751	4653	038423 55577	www.taubenschlag.fit
+0	Dr. med Christine Bremer	Wismarsche Straße 34a	Bobitz	3039	3617
+44				3141	4503
+30	Heilzentrum Gut Saunstorf	Alte Dorfstraße 11	Bobitz	3205	3664
+41	SG Groß Stieten 1951 e.V.			3169	4446
+31	Ayurveda Massagen Jens Weinkauf	Zum Mühlenteich 2	Dorf Mecklenburg	3210	4842	01525 7146796	mobile-ayurvedamassage.com
+67	Deutsches Eck			3319	715
+67	Walters Eck			3386	607
+44				3446	1777
+66	Kreisagrarmuseum Dorf Mecklenburg			3409	4563		www.museum.de/museen/kreisagrarmuseum-dorf-mecklenburg
+39	Sportlerheim	Karl-Marx-Straße 12	Dorf Mecklenburg	3446	4618
+44				3437	4623
+64	Wildgehege			3537	1606
+72	Kreismedienzentrum			3513	1823		www.kreismedienzentrum-nwm.de
+45				3522	1828
+56	Reitsportanlage am Tannenberg	Alte Schäferei 1	Grevesmühlen	3503	1849
+60	Schützenzunft Grevesmühlen von 1653 e.V.	Alte Schäferei 3	Grevesmühlen	3495	1860		www.schuetzenzunft-grevesmuehlen.de
+65,79	Piraten Open Air Theater	Schweriner Landstraße 15	Grevesmühlen	3526	2046		www.piratenopenair.de
+46				3455	3195
+40,68	Badestelle Tressow			3456	3209
+67	Tridamsberg			3548	4067
+66	Geologischer Garten Schulenbrook			3469	4314			Immer offen
+39	Neuer Sportplatz			3453	4618
+44				3456	4648
+50				3453	4665
+66	Städtisches Museum Grevesmühlen	Kirchplatz 5	Grevesmühlen	3627	1840		www.grevesmuehlen.de/leben/kultur/museum.html	Mai–Sep: Di–Fr 10:00–12:00, 13:00–16:00; Mai–Sep: Sa 10:00–13:00; Okt–Apr: Di–Do 10:00–12:00, 13:00–16:00; Okt–Apr: Fr 10:00–14:00
+23	Ralf Wienholz			3649	1843	03881 3005		Mo, Mi, Fr 7:30–12:00, 15:00–18:00; Di, Do 7:30–12:00; Sa 9:00–10:30; Feiertag zu
+17	Alexander Friedrich	Fritz-Reuter-Straße 8	Grevesmühlen	3605	1850	03881 7552931		Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–13:00, 14:00–16:00; Feiertag zu
+0,10	Juliane Schramm	Fritz-Reuter-Straße 8	Grevesmühlen	3604	1850	03881 711735		Mo, Do 8:00–11:30, 14:00–18:00; Di 8:00–11:30, 14:00–19:00; Mi, Fr 8:00–11:30; Feiertag zu
+39	Turnhalle "Fritz-Reuter"			3625	1878
+26	Maik Malchow& Detlev Welz			3624	1886		www.ergotherapie-wismar.de/grevesmuehlen.html
+66	Stadtarchiv Grevesmühlen	Rosa-Luxemburg-Straße 1a	Grevesmühlen	3622	1897		www.grevesmuehlen.info/historisches/stadtarchiv/
+24	Physiotherapie Micheel			3627	1899	03881 496202		Immer offen
+0	Hausarztpraxis am Wasserturm	Am Wasserturm 1		3638	1998	03881 3097	www.hausarztpraxis-am-wasserturm.de
+68	Sand			3591	3124
+78	Waldschule Gostorf	An der B 105 2a	Stepenitztal	3709	1344		www.wald-mv.de/Forstaemter/Grevesmuehlen/Waldschule-Gostorf/
+21,10	Ohltmann & Mentzel	Klützer Straße 4	Grevesmühlen	3699	1798	03881 719410
+22	DRK-Krankenhaus Grevesmühlen	Klützer Straße 14	Grevesmühlen	3685	1832	03881 7260	www.drk-kh-gvm.de	Immer offen
+10,0	Ulf Andresen	Klützer Straße 1	Grevesmühlen	3672	1842	03881 756610		Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Do 10:00–12:00, 15:00–18:00; Feiertag zu
+0	Axel Krämer	Klützer Straße 1	Grevesmühlen	3672	1842	03881 756610		Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Feiertag zu
+23	Dr. med. Wolfgang Exner	Klützer Straße 1	Grevesmühlen	3672	1843	03881 756610		Mo, Mi, Fr 8:00–12:00; Di 8:00–12:00, 15:00–17:30; Do 8:00–12:00, 14:00–16:00; Feiertag zu
+10,0	Dr. med. Bert Otte	Klützer Straße 1	Grevesmühlen	3672	1843	03881 756610		Mo 8:00–12:00, 15:00–18:00; Di 10:00–12:00; Do, Fr 8:00–12:00; Feiertag zu
+4	Dr. med. Thuong Ho-Buu	Klützer Straße 1	Grevesmühlen	3672	1843	03881 2638		Mo, Di, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Feiertag zu
+72	Stadtbibliothek Grevesmühlen	Rathausplatz 2	Grevesmühlen	3652	1854		www.grevesmuehlen.de/leben/kultur/bibliothek.html	Di, Do 10:00–12:00, 13:00–18:00; Mi, Fr 10:00–12:00, 13:00–17:00; Feiertag zu
+46				3677	1942
+39	Sport- und Mehrzweckhalle Grevesmühlen	Ploggenseering 63	Grevesmühlen	3658	1947		www.grevesmuehlen-erleben.de/stores/store/sport-und-mehrzweckhalle-grevesm%25C3%25BChlen
+40,68	Freibad am Ploggensee			3675	1948		www.unser-freibad.de
+50				3668	1960
+45				3659	1998
+67	Aussichtsturm Hamberge			3743	2249			Immer offen
+40,68	Badestelle Warnow			3797	2130
+67	Blick über Wismar			3809	3771
+69	Spieltenne			3828	4258
+30	Haus K - Geriatrische Tagesklinik Wismar			3849	4344
+21	KfH-Nierenzentrum	Störtebekerstraße 4	Wismar	3846	4364	03841 71210	www.kfh.de/nierenzentrum/wismar/startseite/	Mo 14:00–18:00; Di, Do 9:00–12:30
+4	Dr. Moeller & Dr. Anderson			3845	4379	03841 37433007		Mo 8:00–16:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+22	Sana HANSE-Klinikum Wismar	Störtebekerstraße 6	Wismar	3845	4386	03841 330	www.sana.de/wismar	Immer offen
+23	Brustdiagnostik 360° - Mammographie in Wismar	Störtebekerstraße 6		3849	4400		www.med360grad.de/brustdiagnostik-wismar/
+46				3808	4422
+39	Brecht-Halle	Käthe-Kollwitz-Promenade 13	Wismar	3832	4454		tsg-wismar-mje.jimdo.com/infos/hallenverzeichnis/
+39	TH-Sporthalle	Käthe-Kollwitz-Promenade 11	Wismar	3836	4458		tsg-wismar-mje.jimdo.com/infos/hallenverzeichnis/
+50				3832	4469
+45				3850	4540
+33	Basic-Fit	Am Dreweswäldchen 21	Wismar	3845	4591		www.basic-fit.com	Mo–Fr 6:00–22:30; Sa, So 9:00–19:00
+44				3913	858
+67	Aussichtsturm Wismar			3858	4233
+46				3873	4245
+64	Tierpark Wismar	Am Tierpark 5	Wismar	3850	4284		www.tierpark-wismar.de	Sa–So 10:00–17:00; Feiertag 10:00–17:00; Mai–Sep 9:00–18:00
+66	phanTECHNIKUM	Zum Festplatz 3	Wismar	3936	4310	03841 257 811	tlm-mv.de	Sep–Jun: Di–So, Feiertag 10:00–17:00; Jul–Aug: Mo–So, Feiertag 10:00–18:00
+22	Haus L - Psychatrie			3854	4377
+86	Kinder- und Jugendfreizeitzentrum	Friedrich-Techen-Straße 20	Wismar	3918	4407		www.drk-nwm.de/angebote/jugend/kinderjugendfreizeitzentrum-wismar.html
+45				3915	4410
+24	Stadtphysiotherapie Wismar	Philipp-Müller-Straße 25	Wismar	3913	4440
+86	Mehrgenerationenhaus	Hans-Grundig-Straße 34	Wismar	3866	4444		www.drk-nwm.de/angebote/mgh.html
+72	Hochschulbibliothek Wismar			3908	4452		www.hs-wismar.de/hochschule/einrichtungen/hsb/
+79	Theater der Hansestadt Wismar	Philipp-Müller-Straße 2	Wismar	3892	4454	03841705501	www.wismar.de/B%C3%BCrger/Kunst-und-Kultur/Theater
+18	Rheumazentrum Nordwest	Bgm-Haupt-Straße 31a	Wismar	3855	4485
+0	Hausärztliche Praxis Sebastian Ochoa	Bgm-Haupt-Straße 31a	Wismar	3855	4486
+40,39	Wonnemar			3871	4489	03841 327623	www.wonnemar.de/wismar/
+61	Hot Shots Dart & Billardcafe			3857	4489
+46				3880	4494
+23	Katrin Schmidt			3945	4544	03841 2278650		Mo 8:00–14:30; Di 10:00–14:00; Mi 8:00–12:00; Do 8:00–11:00, 16:00–17:30; Fr 8:00–11:00
+1	Fust / Schiefer			3944	4545	03841 703282		Mo 7:30–12:00, 14:00–18:00; Di 7:30–12:00, 14:00–18:00; Mi 7:30–12:00; Do 7:30–12:00, 13:00–16:00; Fr 7:30–12:00
+3	Frauenarztpraxis Roloff			3944	4545	03841 703280		Mo 7:00–12:00, 13:00–17:00; Di 7:30–12:00, 13:30–18:00; Mi 7:00–12:00; Do 7:30–12:00, 13:30–16:00; Fr 7:00–12:00
+24	Physiotherapie Trampe			3944	4546	03841 384583		Mo 8:00–20:00; Di–Do 7:00–20:00; Fr 7:00–17:00
+72	Stadtbibliothek	Ulmenstraße 15	Wismar	3932	4578	03841 251 4020	stadtbibliothek.wismar.de	Mo–Fr 10:00–18:00; Sa 10:00–14:00
+77	Volkshochschule	Badstaven 20	Wismar	3906	4579		www.wismar.de/index.phtml?mNavID=1800.173&sNavID=1800.173&La=1
+33	Airnergy Atemluftstudio	Baustraße 64	Wismar	3908	4591			Termine nach Vereinbarung per Telefon
+67	Aussichtsplattform St.-Georgen-Kirche			3907	4600
+24,25	Osteopathie Sebbin	Dahlmannstraße 17	Wismar	3887	4609	03841 303929	http://www.osteopathiepraxis-wismar.de	Mo 18:00–20:00; Di, Do 17:00–20:00; Mi 10:00–12:00, 17:00–20:00; Fr nach Vereinbarung; Feiertag zu
+78	Tourist-Information	Lübsche Straße 23	Wismar	3922	4622	03841 19433	http://www.wismar-tourist.de	Mai–Okt: Mo–So 9:00–17:00; Nov–Apr: Mo–So 10:00–16:00
+66	Welterbehaus	Lübsche Straße 23	Wismar	3922	4623		wismar.de/Tourismus-Welterbe/UNESCO-Welterbe/Welt-Erbe-Haus/	Apr–Sep: Mo–So 9:00–17:00; Okt–März: Mo–So 10:00–16:00
+33	EasyFitness	Lübsche Straße 21	Wismar	3925	4629	038416197566
+80	CineStar			3857	4633		www.cinestar.de/kino-wismar
+28	Dipl. Psych. Ulrike Wolf-Barquet	Dankwartstraße 34	Wismar	3897	4639	038414710054		Mo, Do 8:00–12:00, 14:30–17:30; Di 8:00–12:00, 14:30–16:30; Mi 8:00–15:00; Fr 8:00–14:00
+45				3943	4662
+1	Gemeinschaftspraxis Sondermann Zahnarzt	Turnerweg 2	Wismar	3892	4669	03841215810
+23	Dr. med. Elti Hoxha	Altwismarstraße 27	Wismar	3926	4675	03841 21 34 12
+3	Dr. med Romy Kujat	Turnerweg 4c	Wismar	3890	4677	03841 282876		Mo, Di, Do 8:00–12:00, 13:00–16:00; Mi, Fr 8:00–13:00; Feiertag zu; nach Vereinbarung
+4	Dr. med. Antje Ebert	Turnerweg 4c	Wismar	3890	4677			Mo, Do 8:00–11:00, 15:00–17:30; Di 8:00–11:00, 14:00–16:00; Mi, Fr 8:00–11:00; nach Vereinbarung
+4	Dr. med. Kordula Kraus	Turnerweg 4c	Wismar	3890	4677			Mo, Do 8:00–11:00, 15:00–17:30; Di 8:00–11:00, 14:00–16:00; Mi, Fr 8:00–11:00; nach Vereinbarung
+11,10	Dr. med. Burgi Linnemann	Turnerweg 4c	Wismar	3891	4682	03841 257 99 33		Mo, Do 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 7:00–11:00
+27	Lilalogo	Turnerweg 4c	Wismar	3891	4682	03841 33 48 47	www.praxis-lilalogo.de
+26	Praxis für Ergotherapie	Turnerweg 4c	Wismar	3891	4682	03841 32 86 01
+33	Clever fit	Turnerweg 4	Wismar	3893	4682		www.clever-fit.com/de/fitnessstudio/wismar/	Mo–Fr 6:00–24:00; Sa–So 9:00–21:00
+33	rosafit			3927	4687		www.rosafit.de
+17	Walter			3881	4687
+86	Treff im Lindengarten	Bauhofstraße 17	Wismar	3943	4707		altstadt-wismar.de/til/
+45				3947	4712
+2	Dr. Gabriele & Stefan Kretzschmar			3866	4719	03841 213472	http://www.zahnspange-wismar.de	Mo, Mi 7:00–12:00, 13:00–17:00; Di, Do 7:00–12:00, 13:00–15:00; Fr 7:00–12:00; Feiertag zu
+73	Musikschule			3871	4724	03841 211881	www.wismar.de/index.phtml?mNavID=1800.173&sNavID=1800.474&La=1
+87	DARC Wismar	Turnplatz 5	Wismar	3873	4724		www.darc.de/v13	Mi 16:00–19:00; Feiertag zu
+24	Physiotherapie & Ernährungsberatung Berberich-Ullmann	Schwarzkopfenhof 3	Wismar	3947	4764	03841 2233543		Mo–Do 7:00–19:00; Fr 7:00–15:00; Feiertag zu; nach Vereinbarung
+64	Erlebnis & Tigerpark Dassow	Gewerbestraße 35-53	Dassow	4038	33	038826 88180	tigerpark.de
+66	Steinzeitdorf Kussow	Kussower Weg 9	Damshagen	4006	1408	03881 715055	http://www.steinzeitdorf-kussow.de	Apr–Okt 10:00–17:00, Nov–März 10:00–15:00
+45				3975	4162
+45				3979	4221
+23	Ärztehaus "An der Koggenoor"			3969	4436
+1	Thomas Becker			3965	4562
+66	Maritimes Traditionszentrum			3990	4580			1. Apr - 31. Okt: Mo–So 11:00–16:00
+57	Surfcenter Wismar			3964	4599	03841213229
+24	Physiotherapie Rauch	Stockholmer Straße 6	Wismar	3978	4606			Mo–Do 7:00–18:00; Fr 8:00–13:00; Feiertag zu
+67	Gewölbe-Haus			3952	4607
+8	OrthoCentrum Alter Hafen	Stockholmer Straße 6	Wismar	3978	4608	03841224343	orthocentrum.net	Mo–Di, Do 8:00–18:00; Mi, Fr 8:00–13:00
+0,17,25,30	Hausärztliche Gemeinschaftspraxis am Alten Hafen	Stockholmer Straße 6	Wismar	3979	4608	03841 229912		Mo, Do 8:00–11:30, 14:00–16:00; Di 8:00–11:30, 16:00–18:00; Mi, Fr 8:00–11:30; Feiertag zu
+66	Schabbellhaus	Schweinsbrücke 8	Wismar	3950	4663		www.wismar.de/Tourismus/Museum-Schabbell/	Di–So 11:00–17:00
+86	Kunst- und Kulturnetzwerk Nord e.V.			3968	4688
+50				4027	4737
+52				4020	4743
+45				4028	4744
+38	SV Schiffahrt u. Hafen Wismar 1961 e.v.			4011	4747
+0,30	Dr. med. Marion Nöthig	Gdansker Straße 1a	Wismar	3976	4762	03841 2255999		Mo 8:00–12:00, 14:00–16:30; Di–Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Feiertag zu; nach Vereinbarung
+1	Zahnarzt Thomas Bleicher	Gdansker Straße 1a	Wismar	3976	4762	03841 283049		Mo–Do 8:00–12:00, 13:30–17:00; Fr 8:00–12:00; Feiertag zu; nach Vereinbarung
+27	Logopädie Juliane Bachstein	Gdansker Straße 1a	Wismar	3976	4762	03841 2460150
+39	Tarnow-Halle	Tallinner Straße 1a	Wismar	4030	4765
+48	Physio Domus I	Philosophenweg 3B	Wismar	3963	4772
+53	Bowling-Center-Wismar			3979	4824		www.bowlingcenterwismar.de
+45				3965	4849
+83	Vereinshaus Dorstein e.V.			4019	4920
+40	Badeteich			4128	1899
+44				4071	2185
+46				4093	4225
+23	Median Klinik Wismar	Ernst-Scheel-Straße 28	Wismar	4100	4239		www.median-kliniken.de/median-kliniken/rehabilitationskliniken/median-klinik-wismar
+54	Minigolfanlage Seebad Wendorf			4123	4269
+38,57	Yachtclub Wismar e.V.			4094	4347
+62	Go kart Gramkow	Dorfstraße 2a	Hohenkirchen	4187	3190	038428 60016	www.racingo.de/kartbahnen/de/kartbahn-gramkow/	Mi–Fr 17:00–19:00; Sa, So 14:00–19:00
+53	Bowling-, Beach- und Freizeitcenter			4183	4811		http://www.bbf-wismar.de
+39	Ostsee-Kartbahn Wismar			4189	4836		http://www.ostsee-kartbahn.de
+78	Ohne Watt Festival Ankunft	Feldkamp 6	Roggenstorf	4292	594		winkelleu.de/ohnewatt-2026
+78	Ohne Watt Weiden-Bühne			4297	594		winkelleu.de/ohnewatt-2026/
+78	Ohne Watt Musik-Bühne			4294	614
+78	Ohne Watt Joker-Bühne			4291	615		winkelleu.de/ohnewatt-2026/
+78	Ohne Watt Festival	Feldmark 5	Roggenstorf	4295	617		winkelleu.de/ohnewatt-2026/	2. Aug - 9. Aug rund um die Uhr
+78	Ohne Watt Show-Bühne			4296	621		winkelleu.de/ohnewatt-2026/
+78	Ohne Watt Theater-Bühne			4292	624		winkelleu.de/ohnewatt-2026/
+10,0	Hausärztlich-internistische Praxis H. Zimmermann S. Kunkel	Zur Alten Schmiede 9	Damshagen	4297	1541			Mo–Fr 8:00–12:00, Mo, Do 16:30–18:30
+46				4298	2694
+37	Waldsauna			4266	2700			Mo–So 9:00–21:00
+44				4297	2700
+46				4341	3116
+46				4344	3691
+36				4344	3699
+45				4343	3703
+54	Beach Minigolf			4342	3707			Di–So 12:00–18:00
+44				4332	3782
+68	Hundestrand Wohlenberg			4427	2455
+44				4420	3160
+56	Glantz Equestrian			4429	3266		www.glantz-equestrian.de
+67	Mäuseturm			4503	1501
+55	Golf Club Hohen Wieschendorf e. V.			4523	3363
+78	Kultur-Gut Dönkendorf			4557	380	038827 50850	kultur-gut-doenkendorf.de
+67	5-Länder-Hügel			4647	585
+66	De Lütt Kaffeebrenner	Bahnhofstraße 4	Klütz	4639	1618	038825 37165	stiftung-deutsche-kleinbahnen.de
+39	Volksparkstadion			4602	1622
+39	Sporthalle "Klützer Winkel"	An der Bamburg 34	Klütz	4630	1676		http://www.svkluetz.de
+65	minimare	Friedensstraße 24	Kalkhorst	4697	417	038827 885945	www.minimare.de
+10,0	Dr. Angelika Forbrig	Straße der Jugend 7d	Kalkhorst	4715	440	038827 202		Mo, Do 8:00–11:30, 16:30–18:00; Di, Mi, Fr 8:00–11:30; Sa, So, Feiertag zu
+1	Antje Rath	Straße der Jugend 7c	Kalkhorst	4716	441	038827 206		Mo, Do 8:00–12:00, 13:00–18:00; Di, Mi, Fr 8:00–12:00; Feiertag zu
+30,25	Osteopathiepraxis Otte	Straße der Jugend 10	Kalkhorst	4721	443		www.osteopathie-otte.de	Mo–Fr nach Vereinbarung
+33	Leibwächter Fitness	Lübecker Straße 21		4707	1574	01525 7225223	www.leibwaechter.fitness	Mo–So 5:00–23:00
+29		Lübecker Straße 1a	Klütz	4676	1615	038825 23642		Mo, Do 8:00–12:00, 14:00–18:00; Di nur nach Vereinbarung; Mi 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+38,35	Sijag Dojo			4675	1638		www.jin-hwa.de	Mo, Mi 17:00–17:55 Altersklasse 5–9, 18:05–19:00 Altersklasse 10–12, 19:10–20:05 Altersklasse 13–99; Feiertag zu
+78,66	Uwe Johnson Literaturhaus	Im Thurow 14	Klütz	4674	1652	038825 223 87	literaturhaus-uwe-johnson.de	Apr–Okt: Di–Fr 10:00–17:00; Sa, So 10:00–12:30, 13:00–17:00; Feiertag zu; Nov–März: Mi–Fr 10:00–16:00; Sa 10:00–12:30, 13:00–16:00; Feiertag zu
+72	Stadtbibliothek			4674	1652	038825 22295		Apr–Okt: Di–Fr 10:00–17:00; Sa, So 10:00–12:30, 13:00–17:00; Feiertag zu; Nov–März: Mi–Fr 10:00–16:00; Sa 10:00–12:30, 13:00–16:00; Feiertag zu
+86	Jugendclub "Bax"	Im Thurow 15	Klütz	4684	1668	038825 29883		Mo–Fr 13:00–19:00; Feiertag zu
+34,33	Yoga Susann Schramm			4684	1678	0176 23551236	einfachnuryoga.de
+0,25	Ines & Jörn Wendland	Boltenhagener Straße 10a	Klütz	4668	1702	038825 22555		Mo, Fr 7:00–12:00, 17:00–18:30; Di 7:00–12:00, 16:00–19:00; Mi 7:00–12:00; Do 7:00–12:00
+1		Lindenring 1a	Klütz	4667	1706	038825 29189
+24	Anika Schwatinski	Lindenring 1a	Klütz	4665	1709	038825 267256	http://physiotherapie-schwatinskiweb.de	Mo, Mi 8:00–12:00, 15:00–19:00; Di, Do, Fr 8:00–12:00, 14:00–16:00; nach Vereinbarung
+54	Abenteuer Golfpark	An der Festwiese 4	Klütz	4687	1745	0151 16534395	www.abenteuergolfpark-kluetz.de	Jun–Aug: Mo–So 10:00–19:00; Apr, Mai, Sep, Okt: Di–So 10:00–17:30
+44				4734	2353
+67	Aussichtsplattform Hoher Schönberg			4801	931
+46				4820	1924
+50	Skateranlage			4820	1929
+56	Reit & Fahrhof Gabriel-Vogt	Ostseeallee 40c	Boltenhagen	4819	2090		http://www.boltenhagen-reiterhof.de/index.htm
+46				4809	2153
+36				4826	2183
+49	Kletterpark Boltenhagen	Ostseeallee 101	Boltenhagen	4814	2285		kletterpark-boltenhagen.de
+22	Strandklinik	Ostseeallee 103	Boltenhagen	4808	2308	038825 470	www.strandklinik.de
+46	Beachvolleyball			4822	2314
+36				4757	2539
+40	Aquafun			4759	2543			So–Do 8:00–18:00; Fr, Sa 8:00–21:00
+45				4763	2548
+58	Tauchschule Nord			4775	2551		http://www.tauchschule-nord.de
+24	PhysioMeer			4875	1966	038825 265735
+45				4871	1991
+72	Bäderbibliothek Boltenhagen			4874	2032
+24	Hain			4869	2041
+1	Dr. Thomas Hoehle			4868	2042	038825 29260
+46	Beachvolleyball			4888	2060
+23	Karsten Rydryck			4852	2080	038825 854988	www.hausarztpraxis-rydryck.de	Mo, Mi 8:00–12:00, 14:00–17:30; Di, Do, Fr 8:00–12:00
+54	CAMP DAVID ADVENTURE PARK	Mittelpromenade 30a	Boltenhagen	4861	2096		www.campdavid-boltenhagen.de/adventure-park/adventure-golf/	Mo–So, Feiertag 10:00–19:00
+68	Abschnitt 11/12 FKK			4852	2152
+36				4912	3758			Immer offen
+54	Sonne Poel Minigolf	Lotsenstieg 26	Insel Poel	4941	3774		sonne-poel.de	Mi–So 10:00–18:00
+56	Reitanlage Plath			4892	3931		www.reitanlage-plath.de
+46				4987	845
+46				4955	3765
+56	Zucht- und Reitanlage Andre Plath			4985	3956		www.reitanlage-plath.de
+56	Gestüt Neuhof	Neuhof 20	Insel Poel	4996	4178		gestuet-neuhof.de
+1	Dipl.-Stom. Michael Oll	Birkenweg 20	Insel Poel	4966	4328	038425 20250
+66	Inselmuseum			4985	4428		www.insel-poel.de/inselmuseum.php	Apr–Sep: Di–So 10:00–16:00; Okt–März: Di–So 10:00–14:00

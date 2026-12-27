@@ -4,12 +4,14 @@ import SwiftUI
 struct NutritionTab: View {
     @ObservedObject var n = NutritionStore.shared
     @ObservedObject var sensors = SensorManager.shared
+    @ObservedObject private var tune = TuneStore.shared
     @Environment(\.palette) var pal
     @State private var day = Date()
     @State private var adding: FoodEntry.Meal?
     @State private var editing: FoodEntry?
     @State private var weightText = ""
     @State private var showGoals = false
+    @State private var talking = false
     @State private var showDevices = false
 
     var body: some View {
@@ -24,6 +26,8 @@ struct NutritionTab: View {
                         dayButton("chevron.right", "Ein Tag weiter", 1).disabled(Calendar.current.isDateInToday(day)).opacity(Calendar.current.isDateInToday(day) ? 0.4 : 1)
                     }
                     summary
+                    Button { talking = true } label: { Label("Essen ansagen", systemImage: "mic.fill") }.buttonStyle(HUDButtonStyle(filled: true))
+                    if Calendar.current.isDateInToday(day) { AfterTrainingCard() }
                     MealPlanCard()
                     meals
                     SectionTitle(text: "Wasser")
@@ -44,6 +48,7 @@ struct NutritionTab: View {
         .onReceive(NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)) { _ in
             if Calendar.current.isDateInYesterday(day) { day = Date() }
         }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(day: day).clockVeil().environment(\.palette, pal) }
         .sheet(item: $adding) { AddFoodView(meal: $0, day: day).environment(\.palette, pal) }
         .sheet(item: $editing) { EditFoodView(food: $0).environment(\.palette, pal) }
         .sheet(isPresented: $showGoals) { GoalsView().environment(\.palette, pal) }
@@ -59,21 +64,25 @@ struct NutritionTab: View {
     }
 
     private var summary: some View {
-        let t = n.totals(on: day), left = n.goals.kcal - t.kcal, over = left < 0
+        let t = n.totals(on: day), g = tune.goals(on: day), left = Int(g.kcal) - Int(t.kcal), over = left < 0
         return Panel {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
-                    GradientRing(fraction: t.kcal / max(1, n.goals.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
-                        RingValue(value: Int(abs(left)).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
+                    GradientRing(fraction: t.kcal / max(1, g.kcal), color: over ? Palette.red : Hue.of(Hue.food, pal), width: 13) {
+                        RingValue(value: abs(left).formatted(), label: over ? "kcal zu viel" : "kcal übrig", size: 32)
                     }
                     .frame(width: 136, height: 136)
                     VStack(spacing: 11) {
-                        MacroBar(label: "Eiweiß", value: t.protein, goal: n.proteinGoal, color: Hue.protein, showGoal: true)
-                        MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: n.goals.kcal * 0.45 / 4, color: Hue.carbs, showGoal: true)
-                        MacroBar(label: "Fett", value: t.fat, goal: n.goals.kcal * 0.3 / 9, color: Hue.fat, showGoal: true)
+                        MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, showGoal: true)
+                        MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, showGoal: true)
+                        MacroBar(label: "Fett", value: t.fat, goal: g.fat, color: Hue.fat, showGoal: true)
                     }
                 }
-                Text("\(Int(t.kcal).formatted()) von \(Int(n.goals.kcal).formatted()) kcal gegessen").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                VStack(spacing: 2) {
+                    Text("\(Int(t.kcal).formatted()) von \(Int(g.kcal).formatted()) kcal gegessen")
+                    if let x = g.extra { Text("Ziel: \(Int(g.base).formatted()) + \(x.kcal) fürs Training") }
+                }
+                .font(HUDFont.body(14)).foregroundColor(Palette.dim)
             }
         }
     }
@@ -181,7 +190,11 @@ struct NutritionTab: View {
                 HStack {
                     TextField("z. B. 78,4", text: $weightText).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle())
                     Button("Eintragen") {
-                        if let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), (20...300).contains(v) { n.addWeight(v); weightText = ""; hideKeyboard() }
+                        guard let v = Double(weightText.replacingOccurrences(of: ",", with: ".")), (20...300).contains(v) else {
+                            Router.shared.flash("Bitte ein Gewicht zwischen 20 und 300 kg eintragen"); return
+                        }
+                        let e = n.addWeight(v); weightText = ""; hideKeyboard()
+                        Router.shared.flash("\(comma1(v)) kg eingetragen") { n.removeWeight(e) }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                 }
                 Button("Bluetooth-Waage / Pulsgurt verbinden") { showDevices = true }.buttonStyle(HUDButtonStyle())
@@ -221,6 +234,7 @@ struct AddFoodView: View {
     @State private var mC = ""
     @State private var mF = ""
     @State private var photo = false
+    @State private var talking = false
     // Reihenfolge beim Öffnen festhalten, sonst springen die Zeilen nach jedem Eintragen
     @State private var recents: [FoodEntry] = []
     @State private var added: [UUID: FoodEntry] = [:]
@@ -241,7 +255,8 @@ struct AddFoodView: View {
             }
         }
         .onAppear { if recents.isEmpty { recents = n.recents(for: meal) } }
-        .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $photo) { MealPhotoView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $talking) { FoodVoiceView(meal: meal, day: day) { dismiss() }.clockVeil().environment(\.palette, pal) }
         .sheet(isPresented: $scanning) {
             ZStack(alignment: .top) {
                 BarcodeScanner { code in scanning = false; lookup(code) }.ignoresSafeArea()
@@ -252,6 +267,7 @@ struct AddFoodView: View {
 
     private var chooser: some View {
         VStack(alignment: .leading, spacing: 12) {
+            Button { talking = true } label: { Label("Essen ansagen", systemImage: "mic.fill") }.buttonStyle(HUDButtonStyle())
             if results.isEmpty, !recents.isEmpty {
                 RecentFoods(meal: meal, day: day, added: $added, list: recents) { f in
                     picked = .init(name: f.name, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode)

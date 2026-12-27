@@ -12,9 +12,9 @@ struct TrainingTab: View {
     @State private var showStrength = false
     @State private var showBreath = false
     @State private var showRoutes = false
-    @State private var readiness: Int?
     @State private var sport = Sports.recent.first ?? Sports.by("run")
     @State private var picking = false
+    @State private var late = false
     @ObservedObject private var run = RunSession.shared
     @ObservedObject private var pro = Pro.shared
 
@@ -28,7 +28,9 @@ struct TrainingTab: View {
                     HStack(spacing: 10) {
                         ForEach(quick) { sp in SportIconTile(sport: sp, active: sp.id == sport.id) { withAnimation(.easeOut(duration: 0.25)) { sport = sp } } }
                     }
-                    PlanCard(readiness: readiness)
+                    AfterTrainingLink()
+                    PlanCard()
+                    AskCard(symbol: Dest.nachtragen.symbol, color: Hue.steps, text: "Training vergessen? Hier nachtragen") { late = true }
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
                         ToolTile(symbol: "dumbbell.fill", color: Hue.stress, text: "Kraft-Logbuch", locked: !pro.isPro) { showStrength = true }
@@ -48,15 +50,14 @@ struct TrainingTab: View {
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
-        .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showWorkout) { WorkoutView(session: w.workout).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
+        .sheet(isPresented: $late) { NavigationStack { AddWorkoutView(asSheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
-        .fullScreenCover(isPresented: $showRun) { RunView().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showRun) { RunView().clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
-        .onAppear { readiness = Recovery.today(w).readiness }
-        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in readiness = Recovery.today(w).readiness }
         .sheet(isPresented: $picking) { SportPicker(selected: $sport).environment(\.palette, pal) }
     }
 
@@ -133,6 +134,9 @@ struct MiniPlayer: View {
     @State private var ask = false
     @State private var timer: Timer?
     @State private var kcal = 0.0
+    @State private var started = false
+    /// Läuft schon ein freies Training, zählt dieses weiter und wird hier weder angehalten noch beendet
+    @State private var own = false
 
     private var step: MiniStep { workout.steps[min(index, workout.steps.count - 1)] }
     private var ex: Exercise { Catalog.exercise(step.exercise) }
@@ -145,19 +149,19 @@ struct MiniPlayer: View {
                     Text(workout.name).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
                     Spacer()
                     Button(finished ? "Fertig" : "Abbrechen") {
-                        if w.workout.running && !finished { if running { pause() }; ask = true } else { stop(save: false); dismiss() }
+                        if started && !finished { if running { pause() }; ask = true } else { dismiss() }
                     }
                     .buttonStyle(HUDButtonStyle()).frame(width: 120)
                     .alert("Workout beenden?", isPresented: $ask) {
                         Button("Weitermachen", role: .cancel) { start() }
                         Button("Beenden", role: .destructive) { stop(save: false); dismiss() }
-                    } message: { Text("Was du bis jetzt geschafft hast, wird gespeichert.") }
+                    } message: { Text(own ? "Was du bis jetzt geschafft hast, wird gespeichert." : "Dein laufendes Training zählt weiter.") }
                 }
                 ProgressView(value: Double(index) + (step.seconds > 0 ? 1 - Double(left) / Double(step.seconds) : 0), total: Double(workout.steps.count)).tint(pal.accent)
                 if finished {
                     Spacer()
                     Text("Geschafft!").font(HUDFont.display(36, black: true)).foregroundColor(Palette.green).shadow(color: Palette.green, radius: 12)
-                    Text(w.workout.result.isEmpty ? "\(Int(kcal).formatted()) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
+                    Text(!own || w.workout.result.isEmpty ? "\(Int(kcal).formatted()) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
                     Spacer()
                 } else {
                     Text(ex.name).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
@@ -179,7 +183,7 @@ struct MiniPlayer: View {
                     }
                     Spacer()
                     HStack(spacing: 10) {
-                        Button(running ? "Pause" : (index == 0 && left == step.seconds ? "Start" : "Weiter")) { running ? pause() : start() }
+                        Button(running ? "Pause" : started ? "Weiter" : "Start") { running ? pause() : start() }
                             .buttonStyle(HUDButtonStyle(filled: true))
                         Button("Überspringen") { next() }.buttonStyle(HUDButtonStyle())
                     }
@@ -194,17 +198,17 @@ struct MiniPlayer: View {
     private func say(_ s: String) { Speaker.shared.say(s) }
 
     private func start() {
-        if index == 0 && left == step.seconds && !w.workout.running {
-            w.workout.kind = .hiit
-            w.workout.begin(steps: w.steps, meters: w.meters)
+        if !started {
+            started = true; own = !w.workout.running
+            if own { w.workout.kind = .hiit; w.workout.begin(steps: w.steps, meters: w.meters) }
             say(ex.name)
-        } else if w.workout.paused { w.workout.togglePause() }
+        } else if own && w.workout.paused { w.workout.togglePause() }
         running = true
         UIApplication.shared.isIdleTimerDisabled = true
         timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in tick() }
     }
-    private func pause() { running = false; timer?.invalidate(); if !w.workout.paused { w.workout.togglePause() } }
+    private func pause() { running = false; timer?.invalidate(); if own && w.workout.running && !w.workout.paused { w.workout.togglePause() } }
 
     private func tick() {
         let weight = Double(w.workout.weight)
@@ -224,14 +228,13 @@ struct MiniPlayer: View {
     private func stop(save: Bool) {
         timer?.invalidate(); running = false
         UIApplication.shared.isIdleTimerDisabled = false
-        guard w.workout.running else { return }
+        guard started else { return }
         if save {
             finished = true; say("Geschafft. Stark!")
-            w.workout.fallbackKcal = kcal
-            w.workout.finish(steps: w.steps, meters: nil, notify: false)
+            if own { w.workout.fallbackKcal = kcal; w.workout.finish(steps: w.steps, meters: nil, notify: false) }
             Badges.shared.record(.workout)
             Plans.shared.miniFinished(workout.id)
-        } else {
+        } else if own {
             w.workout.finish(steps: nil, meters: nil, notify: false)  // kurzes Training trotzdem gespeichert
         }
     }

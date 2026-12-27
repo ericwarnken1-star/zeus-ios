@@ -154,7 +154,7 @@ struct AccountView: View {
                         Button(r.1) { range = r.0; Task { await loadRanks() } }.buttonStyle(HUDButtonStyle(active: range == r.0))
                     }
                 }
-                if ranks.isEmpty { Text("Noch keine Werte. Sichere deine Daten und lade Freunde ein.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                if ranks.isEmpty { EmptyNote("Noch keine Werte. Sichere deine Daten und lade Freunde ein.") }
                 ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                     HStack {
                         Text(r.rank == 1 ? "🥇" : r.rank == 2 ? "🥈" : r.rank == 3 ? "🥉" : "\(r.rank).").frame(width: 30, alignment: .leading)
@@ -191,7 +191,7 @@ struct AccountView: View {
                     Button("Hinzufügen") { Task { await cloud.addFriend(username: friendName); friendName = "" } }
                         .buttonStyle(HUDButtonStyle()).frame(width: 130).disabled(friendName.count < 3)
                 }
-                if cloud.friends.isEmpty { Text("Noch keine Freunde.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                if cloud.friends.isEmpty { EmptyNote("Noch keine Freunde.") }
                 ForEach(cloud.friends.filter { !mod.isBlocked($0.id) }) { f in
                     HStack {
                         Text(f.name).font(HUDFont.body(16))
@@ -350,7 +350,7 @@ enum CoachContext {
         if let r = d.restingHR { out.append("Ruhepuls: \(Int(r))" + (d.restingBase.map { " (Schnitt \(Int($0)))" } ?? "")) }
         if d.sick { out.append("Warnzeichen: Ruhepuls deutlich erhöht und HRV/Atmung auffällig") }
         if let b = w.bpm { out.append("Puls gerade: \(b)") }
-        if let s = w.steps { out.append("Schritte heute: \(s)") }
+        if let s = w.stepsToday { out.append("Schritte heute: \(s)") }
         // 7 Tage
         var lines: [String] = []
         let nights = w.history.sleepHours(from: Date().addingTimeInterval(-9 * 86_400))

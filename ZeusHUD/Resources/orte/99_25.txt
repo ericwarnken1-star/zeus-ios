@@ -1,0 +1,28 @@
+52				40	1096
+46				129	448
+24	Physiotherapie Dimitri	Hauptstraße 28	Schönsee	100	462	09674 8429
+24	Physiotherapie Schmid			97	464
+0	Allgemeinarzt, Dres. Feldmeier	Hauptstraße 10	Schönsee	103	481	09674 92200		Mo 7:00–12:00; Di 7:00–12:00, 15:00–18:00; Mi, Do 7:00–12:00; Fr 7:00–12:00, 15:00–18:00
+78	Centrum Bavaria Bohemia	Freyung 1	Schönsee	90	487
+0	Allgemeinarztpraxis Dr. Killer und Kollegen	Eslarner Straße 5	Schönsee	136	492	09674 257		Mo–Fr 7:30–12:00, 15:00–18:00; Mi 7:30–12:00
+1	Dr. Placke			94	496	09674 924060
+44				103	542
+46				102	543
+40	Naturbadeanlage Moorbad			106	546			Immer offen
+38,41	1. FC Schönsee	Böhmerwaldstraße 28	Schönsee	123	573
+38	SpVgg Dietersdorf 1972	Am Steinbühl 11	Schönsee	234	600
+67	Blick auf den Bayerischen Wald			206	1311
+67	Böhmerwaldturm			241	1326			Immer offen
+67	Stückbergturm			407	261			Immer offen
+61	Lindauer Wirt		Schönsee	449	528	09674 524	http://www.lindauerwirt.de
+79	Freilichtbühne Eulenberg			401	889
+64	Wildpark Eslarn			471	417
+39	TSV Sportanlage			772	104
+64	Vogelpark		Eslarn	796	196
+66	Biererlebnis Kommunbrauhaus	Brennerstraße 28	Eslarn	785	203		www.oberpfaelzerwald.de/biererlebnis-kommunbrauhaus-eslarn
+39	Allwetterplatz			842	220
+39	Neue Turnhalle	Friedhofstraße 1	Eslarn	837	223
+66	Gelebtes Museum Mähring			4089	280
+39	SC Mähring			4106	306		http://www.scmaehring.de
+66	Mineralienmuseum	Planer Straße 122	Mähring	4096	317		www.online-mineralien.de
+67	Aussichtsturm Pfaffenbühl			4115	372

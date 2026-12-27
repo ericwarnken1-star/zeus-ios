@@ -224,7 +224,12 @@ enum CSVImporter {
         return out.map { $0.trimmingCharacters(in: .whitespaces) }
     }
 
-    static func number(_ s: String) -> Double? { Double(s.replacingOccurrences(of: ",", with: ".").filter { "0123456789.-".contains($0) }) }
+    /// „1.234,5“ und „1,234.5“: Kommen Punkt und Komma vor, ist das hintere Zeichen das Komma
+    static func number(_ s: String) -> Double? {
+        var t = s.filter { "0123456789.,-".contains($0) }
+        if let dot = t.lastIndex(of: "."), let comma = t.lastIndex(of: ",") { let drop: Character = dot < comma ? "." : ","; t.removeAll { $0 == drop } }
+        return Double(t.replacingOccurrences(of: ",", with: "."))
+    }
 
     static func date(_ s: String) -> Date? {
         let fs = ["yyyy-MM-dd HH:mm:ss", "yyyy-MM-dd'T'HH:mm:ss", "yyyy-MM-dd HH:mm", "yyyy-MM-dd", "dd.MM.yyyy HH:mm", "dd.MM.yyyy", "MM/dd/yyyy HH:mm", "MM/dd/yyyy", "dd/MM/yyyy"]
@@ -369,6 +374,7 @@ struct ImportView: View {
                     guard !WorkoutLog.addMany([LoggedWorkout(kind: t.sport.id, start: s, end: e, kcal: kcal, meters: meters > 0 ? meters : nil, avgHR: avg, maxHR: hrs.max())]).isEmpty else {
                         notes.append("\(t.name): war schon da"); continue
                     }
+                    RaceStore.add(start: s, sport: t.sport.id, route: t.points.map { RacePoint($0) })
                     if meters > 0, ["run", "cycle", "walk"].contains(t.sport.id) { Records.shared.noteRun(meters: meters, seconds: e.timeIntervalSince(s), splits: [], quiet: true) }
                     if e > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: s) }
                     Cloud.shared.uploadWorkout(kind: t.sport.id, start: s, end: e, kcal: kcal, avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: meters)

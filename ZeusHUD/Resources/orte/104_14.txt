@@ -1,0 +1,765 @@
+45				13	1275
+46				92	1328
+45				94	1330
+65	Generationenpark Haus Holtwick			96	1332
+1		Von-Alpen-Straße 7	Rosendahl	174	2046
+86	Jugendhaus Osterwick	Brink 1	Rosendahl	174	2101
+72	Katholische Bücherei	Fabianus-Kirchplatz 6	Rosendahl	173	2123
+23	Dr. Hohmann			178	2123
+40	Lehrschwimmhalle Rosendahl			157	2132
+67	Wasserlehrpfad Osterwick			184	2143
+48	Rosendahler Zweifachhalle	Droste-Hülshoff-Weg 20d	Rosendahl	156	2149
+51,50	Pumptrack Rosendahl			153	2156
+0	Hausarztpraxis Rosendahl Katrin Hammer-Essig	Sökelandweg 6	Rosendahl	231	2717	02545 554	www.hausarzt-rosendahl.de
+52				228	2797
+44				233	2798
+36				229	2799
+45				240	2806
+50				242	2808
+66	Schlepper- und Geräte-Museum Altenberge			174	4432
+39	Doppelturnhalle	Wibbeltstraße 15	Legden	295	1116
+46				266	2655
+39	Sportanlage Turo Darfeld			264	2656
+56	Reitanlage Darfeld			274	2663
+86	Haus der Begegnung	Pfarrer-Wiedenbrück-Straße 3	Rosendahl	264	2736
+66	Oldtimer Voss	Breikamp 2	Rosendahl	272	2835		www.oldtimer-voss.de
+39	SW Beerlage			337	3801
+39	Sportzentrum Legden			384	1021
+42	Tennisplätze			374	1030
+66	Geo-Museum Zurholt	Lindenstraße 8	Altenberge	421	4571		www.museum-zurholt.de
+0	Hausärztliche Gemeinschaftspraxis in Altenberge	Münsterstraße 13	Altenberge	443	4666			Mo 7:00–19:00, Di 7:00–18:00, Mi 7:00–13:00, Do 7:00–19:00, Fr 7:00–13:30 Feiertag zu
+1	Karic			443	4668
+33	Inform-Training	Zur Steinkuhle 1	Altenberge	380	4736	02505 8029152	inform-training.fitness
+39	Sporthalle Asbeck			525	1469
+1	Dr. Gerhardus & Dr. Martina Kreyenborg Praxis für Zahn-, Mund- und Kieferheilkunde			547	3556	02554 1007	www.dr-kreyenborg.de	Mo, Di, Do 8:00–12:00, Mo 14:00–17:30, Di 14:30–19:00, Mi 7:30–13:00, Do 14:30–18:00; Fr 8:00–15:00; Sa, So, Feiertag zu
+23	Ärztezentrum DocGrün Laer MVZ GmbH			545	3572			Mo, Di, Do 8:00–12:30, 15:30–18:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+23	Praxis Dr. med. Jürgen Hinrichs			548	3583	02554 915111		Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+50				522	3593
+39	Turnhalle Am Hofkamp	Am Hofkamp 7	Laer	520	3595	02554 917999
+45				523	3595
+39	Zweifachsporthalle an der Sportallee	Sportallee 3	Laer	524	3603	02554 1408
+1	Dr. Celina Schulte-Altenroxel	In der Kartause 5	Laer	538	3616
+44				511	3642
+66	Holskenmuseum Laer	Terup 25	Laer	537	3656
+45				496	4656
+50				499	4657
+39	Apellhof			500	4657
+39	Sporthalle „Gooiker Platz“	Gooiker Platz 1	Altenberge	494	4666
+66	Eiskeller Altenberge	Gooiker Platz 4		503	4667	0202505208232	http://www.eiskeller-altenberge.de	Mo–Sa 13:00–17:00; So 11:00–17:00
+40	Hallenbad			497	4670
+42	TC Altenberge			547	4713
+38,41	TUS Altenberge 09			550	4734
+56	Zucht-, Reit- und Fahrverein Altenberge	Entrup 204a	Altenberge	492	4920		www.rv-altenberge.de
+39	Clubheim FC Germania	Ahauser Damm 10		555	1338
+38	Sportverein Eggerode	Schützenstraße 5	Schöppingen	582	2395	02545 1620	sv-eggerode.de
+38	Sportheim Eggerode	Schützenstraße 5	Schöppingen	581	2395
+56	Reithalle Laer	Borgweg 1e	Laer	588	3484
+39	TC Blau Weiss Laer			622	3509
+23	Praxis Dr. Biermann	Grüner Weg 1	Laer	558	3526			Mi, Fr 9:00–12:00; Mo–Di, Do 9:00–12:00, 16:00–18:00
+38,42	TC Altenberge 1951 e.V.	Sportzentrum 10	Altenberge	563	4699		www.tcaltenberge.de
+41	Soccerhalle			569	4720
+46				550	4722
+45				555	4739
+80	Cinema Center			747	20	02561 59 64	http://www.cinema-center.de
+1	ZA Dr. Braun			745	65
+60	Zeltplatz der Schützengesellschaft Niedern-Altenburg			679	3197		www.niedern-altenburg.de
+78	Kulturquadrat	Wüllener Straße 18	Ahaus	763	26
+72	Stadtbibliothek Ahaus			764	32			Mi–Fr 10:00–13:00, 14:30–18:00; Di 11:00–13:00, 14:30–18:00; Sa 10:00–13:00
+66	Torhausmuseum			751	89			Apr–Sep: Di–Fr 15:00–17:00; Apr–Sep: Mo zu; Apr–Sep: Sa, So 14:00–17:00; Okt–März: Sa, So 14:00–17:00; Okt–März: Mo–Fr zu
+66	Schulmuseum			750	90			Okt–März: Sa, So, Feiertag 14:00–17:00; Apr–Sep: Di–Fr 15:00–17:00; Apr–Sep: Mo zu; Apr–Sep: Sa, So, Feiertag 14:00–17:00
+6	Augen-Zentrum-Nordwest	Domhof 15-21	Ahaus	767	90
+80	Cinetech			774	96
+66	Industriemuseum			756	98		heimatverein-ahaus.de/im-allgemein	Mo–Fr zu; Sa, So, Feiertag 14:00–17:00
+86	Jugendheim St. Josef			844	103
+1	Dr. Alexandra Macht			829	133
+1	Zahnärzte am Jutequartier			779	155	02561 6874003	xn--zahnrzte-jutequartier-81b.de	Mo, Di 8:00–12:30, 14:00–18:00; Mi 8:00–13:00, 13:30–17:00; Do 8:00–12:30, 14:15–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+38,85	Hundesportplatz Horstmar	Schagern 58	Horstmar	832	2829
+86	Kinder- und Jugendtreff vipz	Südring 2	Horstmar	793	3007		www.horstmar.de/bildung-soziales/kinder-und-jugendliche/jugendtreffs/
+72	Die Bücherei			792	3007			Mi 16:00–18:00; So 10:00–12:00
+0,10	Haus Eichenwald	Königstraße 8	Horstmar	795	3031	02558 537		Mo, Do 8:00–12:30, 15:00–18:00; Di 7:30–12:30, 15:00–18:00; Mi, Fr 8:00–12:30; Feiertag zu
+1	Zahnerhaltung im Münsterhof	Münsterstraße 16a	Horstmar	806	3043	02558 627	www.muensterhof.de	Mo, Mi 8:00–12:30, 13:30–18:00; Di, Do 7:30–19:00; Fr 8:00–12:30, 13:30–16:30; Schulferien Fr 8:00–12:30; Feiertag zu
+1	Zahnarztpraxis Dr. Berns	Bahnhofstraße 13a	Horstmar	789	3073	02558 98832	www.zahnarzt-dr-berns.de	Mo–Do 8:00–12:30, Mo, Do 14:30–18:00, Di 14:30–19:00, Fr 8:00–14:00; Feiertag zu
+50				832	3079
+39	Eimermacher Vital Sport Centrum Nordwalde	Mühlenweg 2	Nordwalde	783	4705
+38	Geschäftsstelle BSG Nordwalde e. V.	Bahnhofstraße 38	Nordwalde	837	4754
+44				798	4776
+1	Dr. med. dent. Stephanus Eckmann	Bahnhofstraße 10	Nordwalde	837	4794
+0	Praxis für Allgemeinmedizin Frank Emschermann und Dr. Jochen Veit	Bahnhofstraße 10-12	Nordwalde	838	4795
+0	Stephanie Brockötter	Altenberger Straße 6	Nordwalde	831	4797
+33	VIVA Fitness	Greßkamp 18	Nordwalde	839	4810	02573 4019755	www.vivafitness.de/viva-fitness-studios/viva-fitness-nordwalde	Mo–Fr 6:00–22:00; Sa–So 9:00–17:00
+0,10	Daniel Gerdemann	Welle 13	Nordwalde	844	4822
+24	Therapiezentrum Nordwalde Laer	Lange Straße 14	Nordwalde	847	4822
+0	Allgemeinarztpraxis von Dr. Jutta Siefert			842	4822			Mo 8:00–12:00, 15:00–17:00, Di 8:00–12:00, 17:00–19:00, Mi 8:00–12:00, Do 8:00–12:00, 15:00–17:00, Fr 8:00–12:00
+56	Reit- und Fahrverein Nordwalde e.V.			801	4936		ruf-nordwalde.de
+41	FC Oldenburg	Ridderstraße 56	Ahaus	866	260
+44				935	2312
+50				933	2322
+1	Gregor Böhle			942	2375
+39	Turnhalle Hueskamp			944	2378
+0,10	Praxis Dr. Ruth Niehaus	Hauptstraße 10	Schöppingen	908	2402	02555 677		Mo, Di 7:30–12:00, 14:00–17:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–18:00; Fr 7:30–12:00
+68	Shopware Beach			881	2465
+66	RadBahn Münsterland Posten 46			869	3245
+23	Füchtemann Dr. med. Hans	Hoppenstiege 10	Nordwalde	855	4793
+72	Katholische öffentliche Bücherei Nordwalde			851	4805
+40	Schwimmbad Nordwalde	Amtmann-Daniel-Straße 26	Nordwalde	875	4806
+1	Dr. med. dent. Heiner Thedieck	Amtmann-Daniel-Straße 18	Nordwalde	867	4807
+1	Dr. med. dent. Marita Feuersträter	Schulgasse 9	Nordwalde	855	4814
+52				867	4831
+1	Herr Gereon Ernst	Emsdettener Straße 10	Nordwalde	852	4841
+39	Wichernhalle			874	4855	02573 957524
+66	Speicher Bispinghof			864	4890		www.bispinghof-nordwalde.de
+42	TC Grün Weiß Schöppingen mit Tennishalle			977	2247
+41	ASC Schöppingen			977	2275
+40	Solebad Schöppingen			971	2289
+46				974	2291
+60	Schützenfestplatz Leer-Ostendorf			1036	2881
+66	Müllerskotten			1039	2915
+66	RadBahn Münsterland Posten 47			1047	3338
+45				1047	3999
+46				959	4802
+39	Sparkassen-Stadion Nordwalde	Denkerstiege	Nordwalde	958	4811
+45				955	4812
+36				1118	2947
+86	JuLe - Jugendtreff Leer	Geschwister-Buller-Straße 1	Horstmar	1120	2951		www.horstmar.de/bildung-soziales/kinder-und-jugendliche/jugendtreffs/
+39	Sporthalle Horstmar-Leer			1117	2951
+44				1123	2953
+0,25	Hausarztpraxis Horstmar-Leer	Dorfstraße 9	Horstmar	1135	2962	02551 2067		Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–14:00
+38	SV Westfalia Leer	Dorfstraße 1a	Horstmar	1112	2981
+60	Piggenplatz			1078	4097
+39	Turnhalle			1191	1036
+1	Zahnarztpraxis Jens Dürre			1228	1040
+49	Boulderwand			1228	1068
+39	Turnhalle			1227	1074
+0	Zum Hausarzt - Dr. med Heide Westrup			1200	1076		zum-hausarzt.spicter.io/praxis/heek/index.php
+38,82	Schachclub Heek			1183	1082		http://www.schachclub-heek.de
+23	Gemeinschaftspraxis Tomm & Schulze			1182	1090
+56	Reiterverein St. Georg Heek-Nienborg	Averbeck 105	Heek	1213	1275		reitverein-heek-nienborg.jimdofree.com
+51	Dirt-Bike-Strecke			1182	2997
+60	Schützenfestplatz Leer-Dorf			1168	3053
+56	FIRST-TEAM Reitsportverein			1164	3058
+66	RadBahn Münsterland Posten 48			1150	3381
+45				1218	3699
+41	soccerworld Steinfurt			1184	3872		http://www.soccerworld-steinfurt.de
+33	FITOMAT			1221	3932
+73	Musikfabrik Steinfurt	Gantenstraße 19	Steinfurt	1177	3935		musikfabrik-steinfurt.de
+31	Solijamassage	Münsterstraße 32	Steinfurt	1235	3939
+28	Praxis für Psychiotherapie an der Kolpingstraße			1219	3942	025524738627	www.psychotherapie-kolpingstrasse.de
+70	LogIN-LogOUT	Lechtestraße 21	Steinfurt	1239	3947		www.login-logout.de	Mo–Fr 17:00–21:00, Sa–So 11:00–21:00
+40,46	Kombibad Borghorst	Gräfin-Bertha-Straße 13	Steinfurt	1208	4041	02552 7070	www.swst.de/baeder
+40	Hallenbad Borghorst			1213	4050
+86	Jugendhaus	Am Dinkelstadion 1	Heek	1261	1022
+50	Skaterbahn			1258	1029
+38,48,41	Sportverein 1920 Heek			1261	1046
+38,42	Heeker Tennisclub			1258	1065
+67	Schöne Aussicht am Buchenberg			1322	3883
+66	Leineweberhaus	Buckshook 4	Steinfurt	1271	3938
+86	Freizeitheim	Emsdettener Straße 36	Steinfurt	1276	3938
+31	Bua Thai Massage	Emsdettener Straße 2	Steinfurt	1257	3947
+72	Das offene Bücherregal			1259	3951
+29	Medizinische Fußpflege			1279	3951
+66	Heimathaus (Altes Rathaus)			1251	3954	02552 63248	http://www.heimatverein-borghorst.de/heimathaus-borghorst/	So 15:00–17:30
+66	HeinrichNeuyBauhausMuseum	Kirchplatz 5		1269	3971	02552 9958309	www.heinrichneuybauhausmuseum.de	So, Mi–Fr 11:00–17:00
+38	Geschäftsstelle TV Borghorst	Winkelstraße 22	Steinfurt	1308	3975		www.tv-borghorst.de	Mo 9:00–12:00; Di 9:00–12:00, 14:30–17:30; Do 14:30–17:30
+23	LWL Tagesklinik	Arnold-Kock-Straße 10	Steinfurt	1272	3993
+22	UKM Marienhospital Steinfurt			1265	4004	02552 79 0	ukm-mhs.de
+23	Ärztehaus			1277	4012
+38,63	MFC Gronau e.V.			1385	434
+38,41,48	SC Rot-Weiß Nienborg 1923			1416	1080
+33	Fit plus Metelen			1443	2135
+39	Sportplatz an der Walkenmühle			1398	2180
+50				1416	2194
+72	Bereichsbibliothek Steinfurt			1430	3244			Mo–Fr 8:00–20:00; Sa 9:45–14:45
+39	Willibrord Sporthalle			1427	3265
+1	Zahnarzt Dreven	Leerer Straße 75		1425	3313	02551 82488	www.zahnarzt-dreven.de
+33	Fitness-Center			1399	3408
+55	Golfclub Münsterland e.V.			1425	3487
+57	Bagno Bootsverleih			1399	3567
+39	Sportzentrum			1504	2127
+66	Mühlenmuseum			1463	2143
+56	RV Metelen			1487	2443
+54	Minigolfanlage in der Metelener Heide	Samberg 61	Metelen	1500	2520
+24	Physio Jüttemann			1494	3273			Mo–Do 8:00–13:00, Fr 8:00–13:00
+33	Clever fit			1494	3274
+75	Tanzschule Michael			1495	3279
+1	Schmedding			1497	3304
+28	Praxen für Psychotherapie	Bahnhofsplatz 13		1468	3311	02551 9867030	psychotherapie-in-steinfurt.de	Mo–Fr 8:00–18:00
+19	Chirurgische Praxisklinik Steinfurt	Bahnhofsplatz 13	Steinfurt	1468	3312	02551 780 0	www.chirurgie-steinfurt.de	Mo, Di, Do 9:00–12:00, 15:00–17:30; Mi 9:00–12:00; Fr 9:00–12:00, 13:00–15:00
+1	Rintelen			1487	3321
+0	Dr. Bauer	Bahnhofstraße 14	Steinfurt	1483	3334		www.arztpraxisbauer.de	Mo, Di 9:30–12:00, Mo 16:00–18:00, Mi 9:30–12:00, Do 9:30–12:00, 17:00–19:00, Fr 9:30–14:00
+28	Alexianer MVZ Münsterland GmbH	Bahnhofstraße 12		1492	3337	02551 996627450	www.alexianer-muenster.de/leistungen/zentren/praxis-steinfurt
+1	Stephan Blome			1492	3338
+23	Bretschneider			1480	3340
+48	Tae Kwon-Do			1514	3350
+1,2	Axel Vornhecke	Ochtruper Straße 24/26	Steinfurt	1510	3353	02551 4060
+23	Dr. Eyni			1488	3357			Mo, Di, Do 8:00–12:30, 16:00–18:00; Mi, Fr 8:00–13:00
+16,28	Trappmann Psychologe			1479	3361			Termine nach Vereinbarung
+80	Kino In Steinfurt	Horstmarer Straße 3	Steinfurt	1466	3362
+1	Zahnarzt Dr. Bökemeier, Dr. Behrens			1491	3368
+78	Ludwigshaus			1462	3372
+77	VHS & Musikschule - KulturForumSteinfurt	An der Hohen Schule 14		1472	3381		http://www.kulturforumsteinfurt.de
+66	Stadtmuseum und -archiv			1469	3382
+0,10	Herr Spelsberg	Wippert 8	Steinfurt	1483	3384			Mo–Fr 9:00–12:00, Mo 15:00–17:00, Di 16:00–18:30, Do 15:00–18:00
+23	Dr. Niemann			1483	3384			Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi, Fr 8:00–13:00
+1	Kieferexperte / Zahnarzt, Dr. Amirtahmaseb			1497	3385
+23	Dr. Hage & Dr. Finke			1485	3385
+6	Augen-Zentrum-Nordwest			1469	3394
+72	Stadtbücherei			1473	3395
+66	Spielzeugmuseum			1466	3395
+1	Epping			1474	3399			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+0	Dr. Barth			1492	3401
+24,25	Physiotherapiezentrum Raus, Osteopathie Lindenbaum	Wasserstraße 24	Steinfurt	1492	3403		www.dastherapiezentrum.de
+24,8	Therapiezentrum Michael Raus	Wasserstraße 24	Steinfurt	1493	3406
+78	Martin-Luther Haus			1507	3420
+39	Sporthalle (dreifach)			1475	3457
+50				1456	3461
+46				1459	3478
+45	Basketballplatz Realschule			1515	3483
+45				1506	3485
+44	Tischtennis Realschule			1515	3491
+39	Volksbank Stadion			1466	3498
+39	Dreifachturnhalle			1498	3499
+46				1502	3502
+40	Freibad Burgsteinfurt			1508	3504
+50	Skatepark Burgsteinfurt			1477	3506
+56	Bei Elke			1526	4487
+66	Eisenbahnmuseum Metelen Land		Metelen	1622	2552		http://www.bahnhofsmuseum.de
+36				1587	3334
+44				1552	3431
+39	Sporthalle Gymnasium Arnoldinum	Pagenstecherweg 1a	Steinfurt	1554	3432
+39	Sporthalle	Kottker Esch 1	Gronau	1749	332
+46				1705	467
+40	Bültenfreibad Epe			1704	476			Mo 6:00–20:00; Di 13:00–20:00; Mi–Fr 6:00–20:00; Sa–So 8:00–19:00
+38,57	Kanu SV Epe e. V.	Alfertring 52a	Gronau	1697	478
+42	TC Blau-Weiß Epe			1701	502
+56	Reithalle RFZV Epe e.V	Nienborger Damm 21	Gronau	1690	555		http://www.reitverein-epe.de
+55	Swin Golf - Waldhotel Lauf			1728	3123
+73	Klavierschule Anna Friesen	Erzweg 30	Emsdetten	1695	4992		www.klavierschule-friesen.de
+23	Dr. med. Anke Grothe	Gronauer Straße 78		1829	341	02565 404440
+50	Skatepark			1796	344
+45				1798	344
+1	Czembor			1780	389			Mo, Di, Do, Fr 8:00–13:00, Mi 8:00–12:00
+72	Bücherei Epe			1813	403			Mo–Do 14:00–18:00; Fr 14:00–16:30
+39	Sporthalle Epe	Gasstraße 22	Gronau	1830	438
+86	Jugendzentrum STOP	Laurenzstraße 65	Gronau	1835	466	02565 400751
+39	Sporthalle	Buschgarten 26	Gronau	1788	519
+67	Aussichtsplattform / Hütte			1811	4447
+56	PremiumHorses Sportpferde Holz			1818	4953
+38,60	Sportschützen "Hubertus" Epe 1956 e.V.			1855	203
+37	Saunapark Epe	Klosterstraße 63	Gronau	1887	262	02565 97229
+38,41	Vorwärts Epe	Riekenhofweg 55	Gronau	1903	350		vorwaertsepe.chayns.site
+63	Milan e.V.			1902	1522
+56	Schulze Elfringhoff			1850	1677
+78	KGW · Künstlergemeinschaft Wettringen	Dorfbauerschaft 31	Wettringen	1944	2958		kgw.st
+67	Aussichtsturm Emsdettener Venn			1894	4626
+46				2035	199
+40	Parkfreibad Gronau			2037	203
+41	Urenco-Sportpark			2040	386
+33	Eragym	Jöbkesweg 1		2044	572
+33	McFit			2027	588		www.mcfit.com/studio/gronau	Immer offen
+56	Reitverein Ochtrup	Kreuzweg 85	Ochtrup	2002	1645
+24	PhysioFit			2024	1694	02553 993177	physiofit-ochtrup.de	Mo, Mi 7:30–19:30; Di, Do 7:30–20:15; Fr 7:30–16:00; Sa–So zu
+33	Fitwerk			2024	1696	02553 7275970	fitwerk-ochtrup.de	Mo–Do 7:00–21:30; Fr 7:00–20:00; Sa–So 9:00–14:30; Feiertag 9:00–13:00
+39	Sportwerk	Witthagen 2b	Ochtrup	2027	1697	02553 7262712	www.sportwerk-ochtrup.de	Mo–Fr 10:00–17:00; Sa–So zu
+42	Tennishalle - Sportwerk			2023	1725
+23	Praxis Heilsam	Bahnhofstraße 51	Ochtrup	2036	1875	02553 93540	www.heilsam-team.de	Mo, Di, Do 7:00–13:00, 14:30–18:00; Mi, Fr 7:00–13:00; Sa–So zu
+1,2	Weber & Kollegen	Bahnhofstraße 47a	Ochtrup	2037	1882	02553 1330	www.zahnaerzte-ochtrup.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa–So zu
+1	Zahnärztin an der Marienkirche			2049	1896	02553 2077	zahnaerztin-marienkirche.de	Mo 8:00–12:00, 12:30–18:00; Di–Mi 7:00–13:30; Do 13:00–19:00; Fr 8:00–13:30; Sa–So zu
+1	Gemeinschaftspraxis Viktor Schulz	Brookstraße 39	Ochtrup	2045	1953	02553 2202	ochtrup-zahnarzt.de	Mo–Fr 7:30–19:00; Sa–So zu
+38,42	Tennisclub 1928 e. V.	Schützenstraße 135a	Ochtrup	2045	2127	02553 3440	tc-ochtrup.de
+50	Skatepark Ochtrup			2039	2157
+33	Sport Oase	Am Langenhorster Bahnhof 1	Ochtrup	2043	2168	02553 6478	www.fitnessstudio-sport-oase-ochtrup.de	Mo–Mi 9:00–12:00, 16:00–21:30; Do 16:00–21:30; Fr 9:00–12:00, 16:00–21:30; Sa 14:00–18:00; So zu
+0	Dr. med. Winfried Kleine-Rüschkamp			1970	2333
+52				1962	2365
+87	Heimatverein	Metelener Damm 12	Ochtrup	1960	2369
+38,41,43,48	SpVgg Langenhorst-Welbergen	Vechtestraße 23	Ochtrup	1997	2420		spvgglangenhorst-welbergen.de
+39	Von Galen Halle	Vechtestraße 27	Ochtrup	1994	2441
+24	Tiergestützte Therapie Jordan	Vechtestraße 44	Ochtrup	2001	2469	0160 94756347	tiergestuetzte-therapie-jordan.de
+72	Bücherei St. Dionysius			2024	2552			Di 16:00–17:30; So 10:00–12:00
+24,25,30	Körperleicht - Heilpraktik & Physiotherapie	Von-Gallitzin-Straße 3	Ochtrup	2044	2559	02553 721448	www.praxis-koerperleicht.de
+86	KLJB Welbergen	Eschstraße 6	Ochtrup	2004	2566		kljbwelbergen.chayns.site
+32	Birgit Tübing	Eschstraße 16	Ochtrup	2001	2610	02553 721445
+56	Sportpferde Beckmann	Aabauerschaft 15	Wettringen	2045	3323	02557 928255	hengste-beckmann.de
+45				2046	4037
+49				2046	4042
+23	Dr. med. Andreas Binder			2142	61
+8	Praxisklinik Orthopädie			2138	208
+80	Cinetech Gronau			2134	208		www.cinetech.de/gronau/
+22	St. Antonius-Hospital			2083	208	02562 915 0	http://www.st-antonius-gronau.de	Immer offen
+64	Tierpark der Stadt Gronau			2064	215	0256270140		Immer offen
+1	Dr. Tegtmeyer & Azarbayedjan	Enscheder Straße 1	Gronau	2117	221		www.enscheder1.de
+73	Musikschule Gronau	Parkstraße 1	Gronau	2109	226		www.musikschule-gronau.de
+44				2097	226
+72	Bücherei	Parkstraße 1	Gronau	2110	228	02562 12442	http://www.stadtbuecherei-gronau.de	Mo–Do 13:00–18:00; Mi 11:00–18:00; Fr 13:00–16:30
+2	Zentrum für Kieferorthopädie			2131	235
+31	Sawaddee Wellness Thai Massage	Bahnhofstraße 30f		2137	236	02562 992 14 48	http://www.thaimassage-gronau.de	Mo–Fr 10:00–20:00; Sa 11:00–18:00
+36				2129	238
+33	48Fitness	Bahnhofstraße 26-32	Gronau	2135	240	02562 9009906	www.48fitness.de	Mo–Fr 9:00–21:00; Sa–So 9:00–17:00
+33	BASIC-FIT Fitnessstudio Gronau	Schulstraße 4		2110	244		www.basic-fit.com/de-de/clubs/basic-fit-gronau-schulstrasse-4-1179fcdf58824a7aaba30964b14358d5.html	Mo–Fr 6:00–22:30; Sa–So 9:00–19:00
+1	Böhm			2116	245			Mo–Fr 8:00–14:30, 14:30–18:00
+23	Tutz			2119	246			Mo 8:00–12:00, 14:00–19:00; Di, Mi 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00, 14:30–17:30
+36				2078	254
+66	Rock'n'Popmuseum	Udo-Lindenberg-Platz 1	Gronau	2139	259		www.rock-popmuseum.com	Di–So, Feiertag 10:00–18:00; 1. Fr im Monat 10:00–22:00
+49	Kletterturm			2142	262		www.gronau.de/index.phtml?La=1&sNavID=1486.201&object=tx%7C1486.1052.1&sub=0
+50				2145	268
+45				2143	272
+6	Augen-Zentrum-Nordwest, Augenpraxis Gronau	Eper Straße 8	Gronau	2098	277
+78	Walter Thieman Haus			2111	279
+7	Dr. Jörling			2110	284
+6	Dr. Krabbe			2111	285
+10	Jochen Jäger	Hörster Straße 4	Gronau	2119	285
+49	Kletternetz			2141	289
+29	Fußpflege			2097	295			Mo–Fr 8:00–12:00; Mo 13:00–16:00; Di 13:00–16:00; Do 13:00–16:00
+79	Freilichtbühne			2139	295
+78	Islamischer Kultur-Verein Gronau und Umgebung	Burgstraße 11,13	Gronau	2110	303
+3	Frauenarztpraxis Simone Husmann	Burgstraße 24	Gronau	2105	308	02562 93670	frauenaerztin-gronau.de	Mo 8:00–12:00; Di 10:00–15:00; Mi 8:00–12:00; Do 8:00–12:00; Fr 8:00–12:00
+25,0	Gemeinschaftspraxis Sattler & Koch	Veilchenstraße 2	Gronau	2097	311	02562 4324	sattler-koch.de	Mo–Di 7:30–18:00; Mi 7:30–14:00; Do 7:30–18:00; Fr 7:30–15:00
+44				2067	354
+45				2057	370
+39	Sporthalle I	Laubstiege 27	Gronau	2056	374
+39	Sporthalle II	Laubstiege 29	Gronau	2056	384
+40	Hallenbad Gronau	Laubstiege 31	Gronau	2052	393			Di 6:00–10:15, 13:00–19:00; Mi–Do 6:00–10:15, 13:00–21:00; Fr 6:00–10:15, 13:00–19:00; Sa–So 8:00–18:00
+23	Praxis J. Shibel	Vereinsstraße 224	Gronau	2130	465
+23	Michael Gelking	Vereinsstraße 226	Gronau	2131	465			Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–13:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–13:00
+23	Drs. H.D. Wilken			2141	469			Mo–Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–14:00
+78	Jugendzentrum St. Josef			2147	496
+46,40	Bergfreibad Ochtrup	Am Freibad 3	Ochtrup	2106	1672	02553 71450	www.stadtwerke-ochtrup.de/de/Freibad/	1. Mai–15. Sep: Mo 12:30–20:00; Di–Fr 6:00–20:00; Sa–So, Feiertag 8:00–18:00
+73	Musikschule Ochtrup	Professor-Katerkamp-Straße 5	Ochtrup	2057	1842		www.musikschule-ochtrup.de
+0	Gemeinschaftspraxis Gesenhues & Partner			2086	1855	02553 93970	www.praxis-gesenhues.de	Mo, Do 8:00–13:00, 14:30–17:00; Di–Mi, Fr 8:00–13:00; Sa, So zu
+0	Dr. med. Jürgen Niesen			2082	1867	02553 4821		Mo, Di, Do 8:00–11:00, 15:00–18:00; Mi, Fr 8:00–11:00; Sa, So zu
+72	Bücherei St. Lamberti Ochtrup	Marktstraße 8	Ochtrup	2080	1869	02553 98270	buecherei-ochtrup.de	Di 10:00–12:00, 15:00–19:00; Mi–Fr 10:00–12:00, 15:00–18:00; Sa 10:00–13:00; Mo, So zu
+1	Zahnzentrum Dvorak			2079	1873	02553 2011	www.zahnzentrum-dvorak.de	Mo, Di, Do 8:00–13:00, 14:00–19:00; Mi, Fr 8:00–13:00; Sa, So zu
+8	Huls Orthopädie und Schuhtechnik			2076	1877	02553 9004650	www.huls-orthopaedie.de	Mo, Di, Do 9:00–13:00, 14:30–18:00; Mi 9:00–13:00; Fr 9:00–15:00; Sa, So zu
+66	Töpfereimuseum	Töpferstraße 12a	Ochtrup	2060	1896	02553 80854	toepfereimuseum.ochtrup.de	Di–Fr 9:00–12:00, 15:00–17:00; So 15:00–17:00; Mo, Sa zu
+8	Gemeinschaftspraxis Dr. Wetter / Dr. Bürger	Fürstenbergstraße 4	Ochtrup	2076	1898	02553 93770	www.wetter-buerger.de	Mo–Di 8:00–11:00, 13:30–17:00; Mi 8:00–11:00; Do 8:00–11:00, 15:00–17:00; Fr 8:00–12:00; Sa–So zu
+69	Kletterburg			2110	1968		www.mcarthurglen.com/de/outlets/de/designer-outlet-ochtrup/news/kletterburg2/	Mo–Fr 14:00–18:00; Sa 11:00–18:00; Schulferien Mo–Sa 11:00–18:00
+39	Doppelturnhalle der Hauptschule	Lortzingstraße 2	Ochtrup	2063	1987
+39	Sporthalle am Schulzentrum	Lortzingstraße 2	Ochtrup	2059	1995
+44				2073	1996
+45				2077	1997
+44				2062	1999
+33	Vital Fit			2069	2063
+52				2117	3126
+77	Volkshochschule (VHS)	Bültstraße 2	Wettringen	2083	3249
+45				2068	3268
+39	Ludgerus Halle			2075	3268
+40	Hallenbad Wettringen			2079	3268
+39	Turnhalle Josefschule	Sepp-Herberger-Straße 17	Neuenkirchen	2140	4010
+52				2096	4051
+41	Sepp Herberger Stadion			2137	4063
+45				2150	4069
+55	Golfsportclub Rheine/Mesum Gut Winterbrock			2087	4649		http://www.platzfreigabe.de
+39	Sporthalle Martin-Luther-Schule			2172	46
+46				2195	231
+45				2194	235
+86	Bürgerhalle	Spinnereistraße 20	Gronau	2155	276
+22	Ev. Lukas-Krankenhaus Gronau			2167	300	02562 79 0	www.lukas-gronau.de
+16	LWL-Tagesklinik für Kinder- und Jugendpsychiatrie	Bentheimer Straße 20	Gronau	2164	301
+16,28	Ev. Lukas-Krhs. Tagesklinik für Psychiatrie und Psychotherapie	Bentheimer Straße 16	Gronau	2161	307
+1	Nagel			2179	375
+39	Jahnturnhalle	Gildehauser Straße 114a	Gronau	2187	377
+0	Dr. med. Johannes Pfürtner	Grabenstraße 18	Gronau	2164	380
+56	Stall Vortkamp/Terbeck	Schöttelkotter Damm		2218	692
+67	Park Haus Rothenberge			2209	2718
+67	Aar			2152	3241
+50				2152	4067
+38,42	Tennis-Club Grün-Weiß Mesum 1964 e. V. Geschäftsstelle	Wörstraße 99	Rheine	2204	4683	05975275	tc-mesum.de	Mo–Fr 17:00–22:00; Sa 13:00–22:00; So 13:00–22:00
+73	Musik-Kolleg	Burgsteinfurter Damm 152	Rheine	2220	4778	05975927283	www.musikschule-rheine.de
+39	Sporthalle Franziskusschule			2245	4779
+68	Strand am Offlumer See			2345	3523
+67	Trichter			2344	3530
+40	Naturfreibad Neuenkirchen			2313	3532
+45				2341	3541
+46				2340	3546
+45				2309	3551
+50				2310	3557
+60	Vereinigte Sportschützen Neuenkirchen e. V.	Haarweg 40b	Neuenkirchen	2291	3615
+42	Tennis Park			2292	3632
+27	Logopädie Harmsen	Ahornstraße 24	Neuenkirchen	2333	3633	0151 27084719	logopaedie-harmsen.de
+33	The Fitness Factory	Erlenstraße 16	Neuenkirchen	2278	3793		fitnessfactorygroup.de	Immer offen
+63	Modellflug-Club Albatros e. V. Rheine-Catenhorn	Brüggerhook 95	Rheine	2347	4247		mfc-albatros.net
+38,42	TC Hauenhorst e.V.	Hessenweg 24	Rheine	2326	4623	0597110569	www.tc-hauenhorst.com
+38	SV Germania Hauenhorst 1930 e.V.	Hessenweg 1	Rheine	2310	4624	0597110930	germania-hauenhorst.de
+46				2272	4823
+39	Don-Bosco-Sporthalle	Hassenbrockweg 42	Rheine	2285	4832
+40	Hallenbad Mesum	Hassenbrockweg 55	Rheine	2270	4839	0597145320	www.stadtwerke-rheine.de/de/Baeder/Hallenbad-Mesum/	Mo–Fr 9:00–18:00; Sa 9:00–12:00
+23	Gemeinschaftspraxis in Mesum	Don-Bosco-Straße 2	Rheine	2268	4873	05975445	www.brekle.info	Mo–Di 8:00–11:00, 16:00–17:30; Mi 8:00–11:00; Do 8:00–11:00, 16:00–17:30; Fr 8:00–11:00
+1	Zahnarzt Dr. Ludwig Hermeler & Kollegen	Rheiner Straße 30	Rheine	2312	4888		www.zahnarzt-mesum.de	Mo–Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 8:00–13:00, 14:00–18:00; Fr 8:00–13:00
+86	Kinder- und Jugendzentrum HOT Alte Dame	Veenstraße 5	Rheine	2287	4894	0597593355	www.hot-alte-dame.de
+26	Ergotherapie und Lerntherapie in Mesum	Alte Bahnhofstraße 12	Rheine	2288	4901	059759176133	ergotherapie-mesum.de
+0	Praxis Möhlenkamp	Alte Bahnhofstrasse 7a		2286	4905	05975 9410	praxis-mesum.de	Mo, Di, Do, Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+86	Josef Kamp Haus -Altenbegegnung			2284	4906
+72	Bücherei Mesum	Im Klosterhook 8	Rheine	2280	4909	05975929030	buecherei-mesum.de	Mo 9:30–10:30; Do 18:30–20:00; So 10:00–12:00
+24	Mahnke - Physio	Rheiner Straße 8	Rheine	2287	4925	0597593333	www.mahnke-physio.de	Mo–Fr 9:00–20:00
+33	Gitte Hoppe - Balance Studio			2270	4962	05975 2391425	balance-mesum.de	Mo, Mi 7:30–12:00, 15:00–20:00; Di 8:00–11:00, 17:00–20:00; Do 7:30–11:00, 15:00–20:00; Fr 7:30–12:00; Sa 8:00–12:00
+24	Physiotherapie Schwert			2254	4975	05975 9559944	physio-schwert.de	Mo–Do 8:00–20:00; Fr 8:00–18:00
+56	Reiterhof Rüenberg	Hagelsweg 3		2365	640
+42	SV Vorwärts 09 Gronau e.V.	Brechter Weg	Gronau	2387	686
+46				2395	702
+67	Rettungsturm			2395	725
+45				2392	738
+54	Minigolf am Dreiländersee	Brechter Weg 9	Gronau	2374	780		www.campingplatz-gronau.com/minigolfanlage-bistro/
+38,57	Vereinsgebäude Wassersport	Brechter Weg 13	Gronau	2386	811
+38,41,48	FC Lau-Brechte e.V.			2357	1448		www.lau-brechte.de
+41,46	Volksbank-Stadion			2361	1451		www.lau-brechte.de/anfahrt/
+46				2353	3423
+36				2354	3521
+45				2446	3652
+38,75	Jabot	Auf der Lauge 10	Neuenkirchen	2434	3663		rote-husaren-neuenkirchen.de
+10,0	Dr. Blumenroth	Alphons-Hecking-Platz	Neuenkirchen	2434	3686			Mo, Di, Do 8:00–12:00, Mo, Di 16:00–18:00, Mi, Fr 8:00–13:00, Do 17:00–19:00
+0	Hausarztzentrum Neuenkirchen	Zur alten Weberei 5	Neuenkirchen	2422	3705	05973 2772	www.hausarztzentrum-neuenkirchen.de	Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 8:00–14:00
+3	Gyn Neuenkirchen	Zur alten Weberei 5	Neuenkirchen	2421	3705	05973 8270090	www.gyn-neuenkirchen.de	Mo–Do 8:00–12:00, 13:30–18:00; Mi, Fr 8:00–12:00
+27	Logopädie Harmsen	Zur Alten Weberei 5	Neuenkirchen	2421	3705	0151 27084719	logopaedie-harmsen.de
+52				2424	3713
+72	Bücherei St. Anna, Neuenkirchen			2427	3715			Di, Mi, Fr 15:00–18:00, Di, Fr, Sa 9:30–12:00, Do 15:00–18:30
+39	Sporthalle Ludgerieschule			2386	3725
+33	Körper Werkstatt	Hauptstraße 49		2449	3729	05973 900101	http://xn--krperwerkstatt-neuenkirchen-pyc.de
+2	Kieferorthopädische Praxis in Neunkirchen			2444	3730	05973 9085525	www.kfo-neuenkirchen.de	Mo–Do 9:00–12:30, 13:30–17:30; Fr 9:00–13:00
+39	Sporthalle Emmy-Noether Schule			2418	3731
+39	Dreifachsporthalle	Friedrich-Bülten-Straße 17	Neuenkirchen	2391	3740
+24	Rother-Physio	Hauptstraße 24	Rheine	2380	4534		www.rother-physio.de
+60	Schützenvereinigung 1877 Mesum-Dorf e.V.	Bohnenkamp 7	Rheine	2399	4831		dorfschuetzen.de
+39	Sportplatz Lindenschule			2459	3680
+1	Zahnarztpraxis Paul Strempel			2452	3731	05973 5472	strempel-zahnarzt.de	Mo–Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:00
+56	Reithalle Ulmker			2479	3787
+60	TUS Gildehaus Bogensport			2638	501
+67	Aussichtsplattform "Gildehauser Venn"			2571	1061
+67	Thieberg			2563	3565
+75	Let's Dance	Habichtshöhe 8	Rheine	2583	4289	0173 8453303	rheine.dance
+33	The Church			2632	4691
+24	Physio Aktiv Praxis			2563	4835
+39	Sporthalle	Georg-Elser-Ring 40	Rheine	2572	4846		http://www.sfgellendorf.de
+66	Münsterländisches Feldbahnmuseum e.V.			2601	4847		www.feldbahn.org
+46				2667	418
+66	Briefmarkenmuseum	Klosterstraße 11	Bad Bentheim	2659	437		www.bardel.de/kloster/
+66	Brasilien Museum	Klosterstraße 11	Bad Bentheim	2661	438		www.bardel.de/kloster/
+63	MSC Bad Bentheim			2737	1438
+55	GolfClub Euregio			2707	1503	05922 777 620	www.golfclub-euregio.de
+1	Dr. Matthias Denker			2714	4116			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+4	Kinderärztin Dr. med. Petra Oertel	Felsenstraße 3	Rheine	2714	4117	05971 55673	http://www.gesundheitszentrum-westpark-rheine.de/petra-oertel/petra-oertel.html	Mo, Di, Do 8:00–12:00, 14:30–18:00; Mi, Fr 8:00–13:00
+1	Zahnarztpraxis Dr. med dent. Alexander Doumat	Breite Straße 76-80	Rheine	2703	4271	05971 82224	dr-doumat.de
+39	Sporthalle Grüterschule			2670	4304
+23	Gesundheitszentrum Dorenkamp			2699	4304
+30,25	Osteopathie & Kinderosteopathie - Birgit Herkenhoff	Lindenstraße 84	Rheine	2733	4343	05971 91 49 900	www.lebenswerkstatt-rheine.de
+23	Ambulantes Schlafzentrum			2735	4348	05971 8031504	www.lungenpraxis-rheine.de/schlaflabor
+29	Fuß in Form			2675	4396	01575 7991419		Mo–Fr 8:00–13:00; Feiertag zu
+22	Jakobi-Krankenhaus (Klinikum Rheine)	Hörstkamp 12	Rheine	2729	4445	05971 46 0	www.mathias-spital.com
+84	Anglerheim SAV Emsland e.V. Rheine			2727	4505
+57	Kanu- Club Anglerheim			2724	4514
+57	Kanu Club Rheine			2726	4516
+57	WSV Rheine Kanu			2700	4534
+38,57	Wassersportverein Rheine 1932 e.V.	Kettelerufer 98	Rheine	2696	4534	05971 3146	www.wsv-rheine.de
+38,51	Clubhaus, Emsstern Radsport			2692	4536
+57	Emsstern Rheine			2692	4538
+68	Badesee Haddorf			2781	3243
+45				2771	3244
+46				2848	4055
+1	Zahnärzte am Königsesch Jasper und Moll			2842	4134
+22	Mathias-Spital (Klinikum Rheine)	Frankenburgstraße 31	Rheine	2760	4257	05971 42 0	www.mathias-spital.com
+4	Kinder- und jugendmedizinischer Notfalldienst	Sprickmannstraße 36	Rheine	2767	4272
+39	Kaufmännische Schulen Rheine Sporthalle			2756	4298
+81,78	ARTandTECH.space	Lindenstraße 11	Rheine	2780	4299		artandtech.space
+77	Volkshochschule Rheine	Neuenkirchener Straße 22	Rheine	2798	4320	05971 939 124	www.vhs-rheine.de
+39	ETuS Rheine 1928 e.V.	Lindenstraße 43	Rheine	2764	4324
+39	ETuS-Halle	Lindenstraße 43	Rheine	2764	4325
+39	Taekwon-Do Rheine e. V.	Lindenstraße 43	Rheine	2762	4325
+73	Musikschule Rheine			2798	4326
+33	McFit	Kardinal-Galen-Ring 40	Rheine	2779	4343		www.mcfit.com/studio/rheine	Immer offen
+80	Zinema City Kino	Kardinal-Galen-Ring 42	Rheine	2776	4347	05971 8695625	www.zinema-city.de
+70	try2escape Escape-Room	Poststraße 17	Rheine	2789	4355	015257557966	www.try2escape.events
+79	Hypothalamus	Auf dem Thie 15	Rheine	2798	4362	05971 9626327	hypothalamus.de
+24	Therapiezentrum Stegemann - Physiotherapie	Poststraße 4	Rheine	2781	4364	05971 8040888	www.tzstegemann.de	Mo–Do 7:40–19:00; Fr 8:00–12:00; Sa–So, Feiertag zu
+1	Praxis für Zahnheilkunde und mikroskopische Endodontie	Poststraße 2	Rheine	2780	4365	05971 9149919	zahnheilkunde-rheine.de	Mo–Di 8:00–13:00, 15:00–19:00; Mi 8:00–14:00; Do 8:00–13:00, 15:00–16:00; Fr 8:00–13:00, 15:30–18:00
+8,19	Praxis für Orthopädie & Unfallchirurgie	Poststraße 2	Rheine	2779	4365	05971 50303	www.praxis-orthopaedie-rheine.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–15:00
+66	Falkenhof-Museum	Tiefe Straße 22	Rheine	2809	4366			Di–Sa 14:00–18:00; So 10:00–18:00
+72	Stadtbücherei			2767	4373	05971 939160	www.rheine-bibliothek.de	Mo 14:00–18:00; Di–Fr 10:00–18:00; Fr 10:00–13:00
+1	Dr. Manfred Stermann			2775	4383
+67	Emswehr			2811	4384
+1	Kurz			2794	4398
+4	Praxis für Kinder- und Jugendmedizin			2777	4406			Mo–Di 9:00–11:00, 15:00–17:00; Mi 9:00–11:00; Do 9:00–11:00, 15:00–17:00; Fr 9:00–13:00
+75	ADTV-Tanzschule in der Emsgalerie			2784	4415	05971 8084202	http://www.tanzschule-emsgalerie.de
+31	Leelawadee Wellness	Emsstraße 55	Rheine	2794	4425	05971 808 6014	www.massage-land.de	Mo–Fr 9:00–19:00; Sa 10:00–16:00
+36	Bewegungsparcours am Kettelerufer			2769	4435
+57	RHTC Rudern			2761	4460
+38,57,75	RHTC Rheine von 1901 e.V.	Timmermanufer 105	Rheine	2762	4464		www.rhtcrheine.de/de/home/news/
+39	H2			2790	4473
+78	Basilika Forum			2818	4484
+39	H1			2806	4491
+52				2798	4531
+79	Musikpavillon			2813	4533
+50				2800	4542
+59	Eissporthalle			2810	4551
+40,67	Sprungturm 5m			2793	4558
+40	Aqua Reni			2799	4565			1. Mai - 15. Sep: Mo 11:00–20:00; Di–Mi, Fr 8:00–20:00; Do 8:00–20:00; Sa–So, Feiertag 8:00–19:00
+46				2787	4572
+38,40,58,48	Schwimmverein Rheine 1998 e.V.	Kopernikusstraße 80	Rheine	2780	4575		sv-rheine.de
+44				2795	4585
+75	Tanzschule Christina Jobmann	Surenburgstraße 77	Rheine	2770	4593	05971 963933	http://www.jobmann.info
+39	Sporthalle Kopernikus-Gymnasium	Kopernikusstraße 61	Rheine	2801	4593
+80	Cinetech			2768	4598	05971 961415	rheine.cinetech.de
+48,39	Jahnstadion			2791	4610
+33	Fitness Studio Top Vital	Germanenallee 4	Rheine	2834	4838	05971 974983	http://www.tvjahnrheine.de
+39	TV Jahn-Rheine SportPARK			2830	4842
+50				2824	4852
+46				2827	4859
+66	Friedrich Hartmann Museum	Mühlenberg 1	Bad Bentheim	2949	942		http://www.friedrich-hartmann-museum.de
+25	Osteopathie Olde Olthof			2941	1043			Termine nach Vereinbarung
+24	Mireille Schramm			2934	1058			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+23	Inge Lemke			2931	1059	05924 4059724	lemke-logopaedie.de	Nur nach Terminvereinbarung
+23	Dr. med. Zwanita Robbert			2933	1060			Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+23	Frank Robbert			2932	1061	0172 9934976	naturheilpraxis-robbert.de	Nur nach Terminvereinbarung
+23	Beate Badenhorst			2933	1061	05924 4059985		Mo–Fr 9:00–12:00; Mo, Di, Do 14:00–17:00
+1	Uwe Moss			2932	1063	05924 783880	www.zahnarztmoss.de	Mo–Fr 8:00–12:00; Mo 13:30–17:00; Di, Do 13:30–18:00
+72	Bücherei			2929	1069			Di 16:30–18:00; Do 17:30–19:00
+24	Praxis Olde Olthof - Slotman	Dorfstraße 29	Bad Bentheim	2927	1089
+52				2859	4059
+39	Emslandstadion	Salzbergener Straße 151	Rheine	2886	4212
+39	OBI Stadion Rheine			2940	4313
+45				2939	4313
+45				2889	4385
+23	Dr. R. Hess			2919	4489
+1	Dr. Besser			2946	4500
+0	Dr.med. Monika Schmitz	Friedrich-Ebert-Ring 172	Rheine	2947	4500	05971 87341
+1	Zahnärzte Jeanette Kabbaj & Roland Brüggemann	Sonnenstraße 18	Rheine	2853	4582	05971 8030148	www.zahnarztpraxis-kabbaj.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 14:00–17:00
+1	Zahnarztpraxis Dr. Schmitz	Windmühlenstraße 3	Rheine	2865	4636	05971 82255	www.schmitz-zahnarzt.de	Mo 8:00–13:00, 14:00–19:00; Di, Do 8:00–13:00, 14:00–18:30; Mi 8:00–13:00, 14:00–18:00; Fr 8:00–14:00
+28	Multifit GmbH & Co. KG	Osnabrücker Straße 227	Rheine	2863	4645	05971 925915	http://www.multifit-rheine.de	Mo–Fr 8:00–13:00, 14:00–18:00
+0,16	Gemeinschaftspraxis Heinrich Merschmann und Fatemeh Namazi Fard	Osnabrücker Straße 231	Rheine	2861	4654	05971 66281		Mo 8:00–12:00, 14:00–16:00, Di 8:00–14:00, Mi 8:00–12:00, Do 8:00–12:00, Fr 8:00–12:00, Do 15:00–17:00
+6	Augentagesklinik Rheine	Osnabrücker Straße 233-235	Rheine	2861	4657			Mo–Do 7:30–18:00; Fr 7:30–13:00
+0,10,21	Hausärztliche Gemeinschaftspraxis Julia und Jochen Stenzel			2859	4669		www.gemeinschaftspraxis-stenzel.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+33	Sportakademie Dr.Lee Rheine	Osnabrücker Straße 266	Rheine	2858	4683	0176 97675863	sport-lee-rheine.jimdo.com	Mo, Mi, Fr 16:00–18:00
+29	Podologie Michler			2858	4697	05971 954 5516	http://www.podologie-michler.de
+44				2881	4756
+45				3004	897
+66	Geologisches Freilichtmuseum			3032	1004			Immer offen
+0	Uwe Beiderwellen	Neuer Weg 3	Bad Bentheim	2958	1019
+66	Otto-Pankok-Museum	Neuer Weg 7	Bad Bentheim	2956	1021		www.pankok.de/otto/	Mi 15:00–17:00; Sa, So 14:00–17:00
+54	Roompot			3021	1331
+40	Badepark Bentheim	Zum Ferienpark 1	Bad Bentheim	2995	1332
+40	Natur-Freibad			2991	1336
+52				2971	1466
+22	Paulinenkrankenhaus	Paulinenweg 1	Bad Bentheim	2990	1508	05922 9770	www.orthopaedie-badbentheim.de
+66	Sandsteinmuseum	Funkenstiege 5	Bad Bentheim	3032	1550		www.sandsteinmuseumbadbentheim.de	Di–So 14:00–18:00
+54	Prinzessin Minigolf			3048	1561			Di–Fr 14:00–18:00; Sa, So 13:00–18:00
+66	Museum am Herrenberg	Am Herrenberg 1	Bad Bentheim	3017	1564
+86	Unabhängiges Jugendhaus Bad Bentheim e.V.	Kirchstraße	Bad Bentheim	3012	1575		www.ujh-bentheim.de
+72	Gemeindebücherei Bad Bentheim	Schüttorfer Straße 5	Bad Bentheim	3029	1612		http://www.martin-luther-kirche-bad-bentheim.de/b%C3%BCchereien/gemeindeb%C3%BCcherei-bad-bentheim/
+6	Augen-Zentrum-Nordwest, Augenpraxis Bad Bentheim	Schüttorfer Straße 14	Bad Bentheim	3033	1641		www.augen-zentrum-nordwest.de
+79	Freillichtbühne	An der Freilichtbühne	Bad Bentheim	3027	1814
+60	Schützenverein Suddendorf	Schützenstraße 3	Schüttorf	3014	2151	05923 3585
+45,44				2991	4216
+67	Aussichtsplattform			2971	4222
+64	Naturzoo Rheine			2954	4240		www.naturzoo.de
+66	Europäische Märchengesellschaft	Bentlager Weg 130		3021	4288	05971 918420	www.maerchen-emg.de	Mo 9:00–12:00; Di–Do 9:00–16:00; Fr 9:00–12:00
+44				2999	4428
+23	Dr. C. Saydam			2956	4466
+0	Dr. F. Habenicht			2955	4499			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+39	Indoor Cart			3028	4560
+42	Tennisclub 77			3023	4561
+38	Altenrheine, Vereinsheim Grün-Weiß Amisia Rheine	Haselweg 8	Rheine	3025	4570
+39	Altenrheine Sportgelände GWA			3018	4572
+87	Reisevereinigung Rheine und Umgebung e. V.			3033	4590		http://regionalverband-410.de
+87	DARC e.V. Rheine (N16)			3034	4591		www.darc.de/n16
+41	SC Altenrheine			2994	4800
+41	TuS Gildehaus Fußball			3061	1036
+0,14,10	Arztpraxis Dr.H. Walles und T. Tegeder	Rheiner Straße 11	Bad Bentheim	3070	1564
+36				3054	1593
+66	Imkereimuseum			3077	4324			Siehe Webseite
+84	Anglersportverein Rheine e.V.			3083	4667
+56	Reithalle Rielmann			3054	4726
+11	Fachklinik Bad Bentheim - Kardiologie			3182	1619
+33	Traningstherapie Zentrum			3163	1629	05922 745800	www.trainingstherapie-zentrum.de	Mo–Do 8:00–19:00; Fr 8:00–16:00; Sa 8:00–12:00; So, Feiertag zu
+31,40	Bentheimer Mineraltherme	Am Bade 1	Bad Bentheim	3169	1632	05922 743800	www.bentheimer-mineraltherme.de/wellness/massagen/	Mo, Di, Mi 13:00–17:00; Do 14:00–17:00; Sa 13:00–19:00
+24,8,11,5	Zentrum für physikalische Therapie	Am Bade 1	Bad Bentheim	3190	1641
+60	Bogenschießen	Am Bade 1	Bad Bentheim	3195	1650
+36				3171	1844
+60	Schützengilde Schüttorf e.V.	Lehmkuhle 17	Schüttorf	3191	2024
+39	Wietkamphalle	Wietkampstraße 10	Schüttorf	3236	2145
+39	Jahnhalle			3197	2157
+79	Theater der Obergrafschaft			3189	2187
+23	Dr. Janzen und Fedosov			3231	2197			Mo, Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:30
+86	Jugend- und Kulturzentrum KOMPLEX	Mauerstraße 56	Schüttorf	3213	2201	05923 96050	www.komplex-schuettorf.de	Mo–Mi, Fr 9:00–12:00, 16:00–20:00; Do 9:00–12:00, 16:00–22:00; Sa 14:30–17:30; So zu
+86	Jugendcafé Mauerstraße	Mauerstraße 48	Schüttorf	3206	2203	05923 9884789	www.reformierte-jugend.de
+33	PHIT IN	Alter Bentheimer Weg 15	Schüttorf	3160	2209	05923 990300	www.phit-in.de	Immer offen
+1	Dr. Hanns und Florian Widmer			3192	2228			Mo 8:00–15:00; Di, Mi 8:00–11:00, 14:00–17:00; Do 8:00–11:00, 15:00–17:00; Fr 8:00–11:00; Sa, So zu
+1	Dr. Lucas			3208	2249			Mo, Di, Do 9:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa, So zu
+33	AktivFabrik	Graf-Egbert-Straße 19	Schüttorf	3191	2268	05923 902900	www.aktivfabrik.de	Mo–Fr 8:00–22:00; Sa, So 9:00–15:00
+40	Freibad Schüttorf			3205	2269			Di–Fr 6:30–19:00; Mo 6:30–9:00, 13:00–19:00; Sa, So 9:00–19:00
+60	Schützenverein Adler Schüttorf			3154	2300
+33	New Point of Fitness	Wacholderstraße 3-5	Schüttorf	3240	2340	05923 8000100	www.newpointschuettorf.de
+39	FC Schüttorf 09 e.V.			3236	2413		www.fcschuettorf09.de
+50				3218	2415
+66	Museum Samern			3159	2445		www.heimatverein-schuettorf.de/hofstelle-schulze-holmer/
+40	Schwimmhalle Salzbergen	Steider Straße 23		3188	3399
+46				3178	3414
+54	Pit-Pat-Anlage			3247	3416
+66	Feuerwehrmuseum			3228	3428			Feb–Nov Mi 19:00–21:00; Feb–Nov So 10:00–17:00
+86	Jugendrotkreuz Salzbergen e.V.	Steider Straße 1	Salzbergen	3208	3434		www.drk-salzbergen.de
+24	Lekker & Rhein			3230	3466
+28	Psychotherapeutische Praxis Katharina Helming	Emsstraße 7	Salzbergen	3239	3467		www.psychotherapie-helming.de
+1	Zahnteam Schmidt	Emsstraße 7a	Salzbergen	3240	3469			Mo 8:00–12:30, 14:00–18:00; Di, Do 8:00–12:30, 14:00–19:00; Mi, Fr 8:00–14:00; Feiertag zu
+24	Physioplus Team Rote Gbr.	Emsstraße 2	Salzbergen	3230	3476		www.physioplus-team-rote.de/index.php
+72	Kath Öffentliche Bibliothek St Cyriacus			3239	3478
+28	Psychotherapeutische Praxis: Diplom-Psychologe Oliver Möhlen	Franz-Schratz-Straße 6	Salzbergen	3220	3482
+28	Psychotherapeutische Praxis: Dipl.-Psychologin Julia Grinstein	Kirchplatz 8	Salzbergen	3241	3484
+0	Dr. Brummert / Dr. Post	Bahnhofstraße 12	Salzbergen	3230	3484
+1	Sandra Meyer | Zahnärztin	Kirchplatz 8	Salzbergen	3240	3484
+23	Ärztehaus	Am Kirchplatz 8a	Salzbergen	3240	3484
+23	Dr. med. Kubitz	Kirchplatz 8	Salzbergen	3239	3484
+86	Kulturkeller	Kirchplatz 8	Salzbergen	3238	3485
+26,27	Gesundheitsteam Haverkamp	Poststraße 2	Salzbergen	3226	3490	05976 697 9706	www.gesundheitsteam-haverkamp.de
+24	Krankengymnastik und Physiotherapie Maria Altevolmer	Poststraße 11	Salzbergen	3219	3504	05976 9102	www.kg-altevolmer.de
+33	FormBAR Salzbergen	Wasserstiege 2	Salzbergen	3211	3578		www.formbar-fit.de	Mo, Mi 8:00–21:30; Di, Do 14:00–21:30; Fr 8:00–20:00; Sa, So, Feiertag 9:00–14:00
+67	Emsblick			3200	3778
+63	Modellflugclub Altenrheine			3201	4668		http://www.mfc-altenrheine.privat.t-online.de/index.html
+38,60	Schützenverein Quendorf-Wengsel-Neerlage	Schützenstraße 1	Quendorf	3304	1876		www.schuetzenverein-qwn.de
+39	Vechtehalle	Quendorfer Straße 25	Schüttorf	3265	2278
+39	Süsterhalle			3259	2288
+40	Vechtebad	Quendorfer Straße 23	Schüttorf	3261	2290	05923 803801	www.swse.de/baeder/vechte-bad/	Mo 6:00–8:00; Di, Do 14:30–20:00; Mi 6:00–8:00, 14:30–17:00; Fr 14:30–18:00; Sa 11:00–18:00; So 9:00–18:00
+42	TC-Schüttorf 85 e.V.	Niedersachsenstraße 20	Schüttorf	3344	2413		www.tc-schuettorf-85-ev.de
+42	TC Rot-Weiß Salzbergen e.V.	Am Sportplatz 3	Salzbergen	3291	3237
+50	Skateranlage			3293	3256
+41,48	Sportplatz „Ahlder Damm“	Ahlder Damm 16	Salzbergen	3277	3268
+78	Kolping Bildungshaus			3251	3410
+39	SVA-Rudern Bootshaus	Emsstraße 13	Salzbergen	3280	3549
+57	Kanuverleih Struckmann	Emsstraße 15	Salzbergen	3277	3555		estruckmann2.wixsite.com/website/
+45				3333	3852
+63	Flugmodellclub Rheine			3261	4131		http://www.fmc-rheine.de
+39	ERC-Racing e.V.	Feldstraße 27	Salzbergen	3314	4294
+67	Aussichtsturm Isterberg			3535	1486		www.isterberg.de/aussichtsturm/
+60	St.Vitus Schützenverein Venhaus 1632 e.V.	Schützenstraße 13	Spelle	3537	4491		http://www.st-vitus-venhaus.de
+86	Landjugend Isterberg e.V.			3590	1789
+44				3613	2664
+50				3647	4598
+24	Physiotherapie Nähring	Zur Kampelbrücke 50	Spelle	3643	4603
+46				3563	4679
+66	Krone Museum	Bernard-Krone-Straße 20	Spelle	3602	4737		krone-museum.de
+39	Matrix			3560	4837
+37	Salzgrotte Mehringer Heide			3724	3343		www.mehringerheide.de/salzgrotte/
+55	Swingolf Mehringer Heide			3722	3359	05903 6560	www.mehringerheide.de/swin-golf/	Mo zu; Di–Fr 14:00–19:00; Sa–So 10:00–19:00
+39	Sportverein Listrup			3712	3617		www.sv-listrup.de
+1	Dr. Jakob			3659	4672
+1	Salland/Trottenberg			3674	4684
+39	Große Sporthalle	Brink 5	Spelle	3696	4691
+1	Heuschen			3668	4692
+40	Speller Welle			3698	4697
+39	Kleine Sporthalle			3699	4700
+24	Physiotherapie H. Seemann-Wolny	Hauptstraße 44	Spelle	3654	4719
+24	Fenbers Physiotherapie			3684	4727
+0	HausarztZentrum	Johannesstraße 18	Spelle	3665	4735
+66	Hölscherhof	Nordring 1	Spelle	3701	4746
+33	Tiegel	Zum Sunderhügel 12	Emsbüren	3754	3022			Mo–So 6:00–23:00
+46				3752	3025
+62	Kartcenter Emsbüren	Schmiedestraße 14	Emsbüren	3753	3092		www.kartcenteremsbueren.com
+42	Mehringer Tennisverein 1978 e.V.	Mehringen 29	Emsbüren	3794	3248		www.mehringer-tv.de
+39	Aktiv-Park	Hanwische Straße 5	Emsbüren	3950	2922
+1	Zahnzentrum Emsbüren			3919	2952		praxen.zukunftzahn.de/emsbueren/maate/
+0,10	Hausärztliche Arztpraxis Ute Albers	Magistratstraße 20	Emsbüren	3943	2971			Mo–Fr 8:00–13:00, Mo–Di 15:00–18:00, Do 15:00–18:00; Feiertag zu
+53,43	Match Point	Charlottenstraße 37	Nordhorn	4014	632	05921 73483	www.matchpoint.de	So 9:00–21:00; Sa 9:00–0:00; Fr 8:00–0:00; Mo–Do 8:00–23:00
+45				3975	1155
+39	Große Sporthalle			3959	2889
+73	Musikschule Bezirksstelle Süd	Dunkernpättken 3	Emsbüren	3950	2896
+46				3958	2898
+38	SV Concordia 1919 e.V.	Hanwische Straße 12	Emsbüren	3972	2904
+50				3967	2905
+39	Kleine Turnhalle	Hanwische Straße 9	Emsbüren	3950	2914
+40	EMS BAD	Hanwische Straße 7	Emsbüren	3952	2919
+38,41,42	FC 47 Leschede	Narzissenstraße 25	Emsbüren	3964	3045		www.fc-leschede.de
+39	FC 47 Leschede e. V.			3962	3051
+33	wellyou	Fennastraße 98	Nordhorn	4066	598		wellyou.eu/studio/nordhorn-2
+29	Fachpraxis für Podologie - V. Lippert	Gildehauser Weg 75-77	Nordhorn	4124	686	05921 7289102	www.podologie-nordhorn.com
+0	Praxis Dr. med. Peter Hercz	Gildehauser Weg 73	Nordhorn	4128	687		www.hercz.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+0	Praxis Dr. med. H. Reher und M. Lopes	Gildehauser Weg 53b	Nordhorn	4147	695	05921 302540	www.reher-lopes.de	Mo, Di 8:00–18:00; Mi 8:00–13:00; Do 8:00–18:30; Fr 8:00–13:00; Sa, So, Feiertag zu
+33	Viva Fitness Nordhorn	Bentheimer Straße 257	Nordhorn	4116	873
+46				4225	404
+23	Ärztehaus am Marienkrankenhaus			4230	579
+0	Praxis Dr. (CS) Adriana Csefalvay	Gildehauser Weg	Nordhorn	4150	697	05921 2301	www.falten-doktor-nordhorn.de	Mo 7:30–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+33	Upperfit			4248	761
+40	Hallenbad	Am Sportpark 21	Nordhorn	4247	846
+41	Heseper Sportverein	Dorfkrugstraße 10	Nordhorn	4180	1110
+39	Heseper SV			4178	1126
+23	B. Gireaued	Lindenallee 15	Nordhorn	4256	510
+42	TV Sparta 87	Schulstraße 37	Nordhorn	4343	523
+79	Konzert- und Theatersaal	Ootmarsumer Weg 14	Nordhorn	4312	575
+39	Euregium			4285	590
+39	Kreissportzentrum	Wilhelm-Raabe-Straße 15	Nordhorn	4281	592
+46				4273	600
+86	Jugendzentrum Nordhorn			4281	608
+72	Stadtbibliothek			4325	678		www.stadtbibliothek-nordhorn.de	Di–Fr 11:00–13:00, Di, Mi, Fr 14:00–18:00, Do 14:00–20:00, Sa 10:00–13:00
+46				4269	681
+1	ZahnArts Massis & Arslan			4287	682
+79	Kornmühle			4344	691
+7	HNO Schraven & Vollling			4333	692
+24	Euregiopraxis Welzel-Hermann-Richterink			4258	693
+80	UCI Kinowelt			4273	704
+66	Stadtmuseum Nordhorn	NINO-Allee 11	Nordhorn	4259	715	05921 721500	stadtmuseum-nordhorn.de
+17	Dr. med. Hanno Fix			4321	719
+24	Praxis Marcel Hagel	Bentheimer Straße 42	Nordhorn	4299	720	05921 18668	www.praxis-marcel-hagel.de	Mo–Do 8:00–20:00; Fr 8:00–18:00; Sa 9:00–12:00
+0,10,3	Muhs & Partner	Bentheimer Straße 44	Nordhorn	4298	721	05921 34866	www.praxis-muhs-partner.de
+23	Impfstation			4350	722
+66,67	Povelturm			4326	726
+66	Alte Weberei			4324	750
+50				4258	784
+57	Bootsclub Nordhorn Tretbootverleih			4348	812
+57	Bootsclub Nordhorn e.V.			4343	818		bootsclub-nordhorn.de
+46				4262	829
+40	Delfinoh Hallen- und Freibad			4251	837
+64	Ferkel-Streichelzoo			4274	895
+64	Tierpark Nordhorn			4280	904	05921 712000	www.tierpark-nordhorn.de
+24	physiomed	Immenweg 23c	Nordhorn	4347	1028	05921 8196699	http://www.physiomed-nordhorn.de
+1	Dat Zahnhuus	Rüschenweg 3	Nordhorn	4348	1035	05921 3049494	http://www.zahnhuus.de
+0	Dr. med. Wolfgang Benen, Birgit Katz	Immenweg 32	Nordhorn	4344	1040	05921 179977	http://www.praxis-benen-katz.de
+60	Schießstand			4303	4263
+13	MVZ für Gastroenterologie	Postdamm 12	Nordhorn	4356	580	05921 77664	www.euregio-klinik.de/medizin-und-pflege/mvz-und-praxen/gastroenterologie	Mo–Fr 8:00–12:00; Mo 14:00–16:00; Di 14:00–17:00; Do 14:00–18:00
+39	Turnhalle 2			4355	593
+39	Turnverein Nordhorn - Sportzentrum			4363	594
+39	Turnhalle 1			4358	598
+6	Augen-Zentrun-Nordwest, Augenpraxis Nordhorn	Färbereistraße 3	Nordhorn	4393	615		www.augen-zentrum-nordwest.de
+10	Dr. Crina Buchholz	Neuenhauser Straße 73	Nordhorn	4421	621		www.arztpraxis-nordhorn.de
+1,19	Szulczewski- Stake Praxis für Mund- Kiefer- und Gesichtschirurgie			4398	632
+33	Hermann			4393	636
+22	EUREGIO-KLINIK			4429	654	05921 84 0	www.euregio-klinik.de
+45				4416	659
+13	Dr. med. Knaus Gastroenterologie	Hohenkörbener Weg 43	Nordhorn	4441	672
+33	wellyou Fitness	Stadtring	Nordhorn	4379	673
+38	HSG Nordhorn-Lingen GmbH	Lingener Straße 5	Nordhorn	4381	712
+16	EUREGIO-KLINIK Psychiatrische Tagesklinik			4417	806
+0	Dr. med. Hans-Jörg Trenkner	Wasserstraße 2	Nordhorn	4405	884	05921 3045599
+66	Schiffahrts-Museum Nordhorn	Lingener Straße 132	Nordhorn	4414	921	05921 307141	http://schiffahrts-museum-nordhorn.de	Di–Do 9:00–12:00
+31	Massagepraxis Bachmann			4415	926	05921 38855
+0	Dr. med. Ulrich Brüggemann	Buchenstraße 13	Nordhorn	4400	940	05921 330663
+30	Naturheilpraxis Sabine Führer			4393	981
+28	Johanna Harland			4407	994
+28	Insa und Klaus Coners			4369	1004
+52				4379	1122
+38,41	SV Vorwärts Nordhorn	Immenweg 93	Nordhorn	4364	1125	05921 320666	http://www.vorwaertsnordhorn.de
+45				4364	1127
+46	Beach-Volleyball			4367	1134
+30	Heilpraktikerin Bärbel Loenhoff			4391	1160
+23	Nieporte/Hustede			4354	4981
+1	Dr. med. dent. Steffen Malcher	Deegfelder Weg 61	Nordhorn	4480	722	05921 5181	http://www.zahnarzt-nordhorn.com
+40	Hallenbad Schulzentrum Deegfeld			4492	728
+46				4543	3062
+41	Sportgelände Gleesen			4476	3397
+41	Fußballplatz Wesel			4497	3714
+52				4553	399
+38	Fritz-Hilkmann-Sportkloatscheeter-Anlage	Lingener Straße 339	Nordhorn	4634	1389
+60	Schützenhaus Klausheide	Heideschulstraße 12	Nordhorn	4605	1562
+45	Bolzplatz Klausheide			4634	1562
+52	Forststadion			4584	1565
+86	Heidewitzkatreff	Heideschulstraße 16	Nordhorn	4599	1566			Mi 15:30–18:00, Fr 16:00–18:00
+72	Bücherei Klausheide	Klausheider Weg 11b	Klausheide	4621	1570			Di 15:30–17:00
+87	Vereinigung Aktiver Piloten e. V.	Flugplatzstraße 58	Nordhorn	4576	1738
+39	Turnhalle			4581	3651
+46				4594	3658
+39	Sportgelände Bramsche			4589	3671		www.sg-bramsche.de/cms/front_content.php
+42	Tennisplatz			4635	3697
+46				4690	4440
+39	Sportverein Messingen			4697	4444
+60	Raumschießanlage der Jägerschaft Grafschaft Bentheim	Alte Nordhorner Straße 1 B	Wietmarschen	4806	2104		www.rsa-jgb.de	Mo–Fr 9:00–18:00
+39	Fußballplatz Estringen			4751	3581
+0	Dr. Christ	Hauptstraße 20	Wietmarschen	4901	2275	05908 9377744		Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00; Feiertag zu
+33	Kraftvoll Lohne	Achterort 2		4874	2278
+38,60	Bogensport Club Lingen e.V.			4875	3024
+49	Fingerfood Boulderhalle	Darmer Esch 60-62		4909	3261	0591 90019932	fingerfood-bouldern.com	Mo–Do 15:00–22:00; Fr 10:00–22:00; Sa–So 10:00–21:00
+23	Maria-Anna Lau	Friedensweg 1	Wietmarschen	4988	2272
+72	Kath. St.-Borromäus-Bücherei	Hauptstraße 45	Wietmarschen	4962	2289
+46				4998	4797

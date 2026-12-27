@@ -78,6 +78,17 @@ enum Social {
     }
 }
 
+/// Text für eine leere Liste. Kam die Abfrage nicht durch, steht da das statt „Noch nichts da“.
+struct EmptyNote: View {
+    let text: String
+    @ObservedObject private var cloud = Cloud.shared
+    init(_ text: String) { self.text = text }
+    var body: some View {
+        Text(cloud.unreachable ? "Der Server ist gerade nicht erreichbar. Prüf deine Internetverbindung und öffne die Seite noch einmal." : text)
+            .font(HUDFont.body(15)).foregroundColor(cloud.unreachable ? Palette.amber : Palette.dim)
+    }
+}
+
 // MARK: Server
 
 extension Cloud {
@@ -223,10 +234,7 @@ struct FeedView: View {
                     }.tint(pal.accent).onChange(of: share) { Social.shareToFeed = $0 }
                 }
                 if loading { ProgressView().tint(pal.accent).frame(maxWidth: .infinity) }
-                if !loading && posts.isEmpty {
-                    Text("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.")
-                        .font(HUDFont.body(15)).foregroundColor(Palette.dim)
-                }
+                if !loading && posts.isEmpty { EmptyNote("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.") }
                 ForEach(posts.filter { !Moderation.shared.isBlocked($0.user_id) }) { p in card(p) }
             }.padding(16)
         }
@@ -235,7 +243,12 @@ struct FeedView: View {
         .sheet(item: $open) { CommentsView(post: $0).environment(\.palette, pal) }
     }
 
-    private func load() async { posts = await cloud.feed(); loading = false }
+    private func load() async {
+        let new = await cloud.feed()
+        // Ohne Verbindung bleibt stehen, was schon da ist
+        if !new.isEmpty || !cloud.unreachable { posts = new }
+        loading = false
+    }
 
     private func card(_ p: FeedPost) -> some View {
         let sp = Sports.by(p.sport)
@@ -299,7 +312,7 @@ struct CommentsView: View {
                 }
                 ScrollView {
                     VStack(alignment: .leading, spacing: 8) {
-                        if items.isEmpty { Text("Noch keine Kommentare.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
+                        if items.isEmpty { EmptyNote("Noch keine Kommentare.") }
                         ForEach(items.filter { !Moderation.shared.isBlocked($0.user_id) }) { c in
                             Panel {
                                 VStack(alignment: .leading, spacing: 2) {
@@ -471,7 +484,7 @@ struct LiveFriendsView: View {
                     }
                 }
                 .frame(height: 300).clipShape(RoundedRectangle(cornerRadius: 18))
-                if live.isEmpty { Text("Gerade ist niemand live unterwegs.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
+                if live.isEmpty { EmptyNote("Gerade ist niemand live unterwegs.") }
                 ForEach(live.filter { !mod.isBlocked($0.user_id) }) { f in
                     Panel {
                         HStack {

@@ -78,10 +78,7 @@ struct ProgressTab: View {
         week = WeeklySummary.build(history: w.history, live: w.live)
         records = Records.shared.all(history: w.history, live: w.live)
         if (scores.sleepHours ?? 0) >= 7 { Badges.shared.record(.sleep) }
-        if notes.bedtime, let b = scores.bedtime {
-            let remind = b.addingTimeInterval(-30 * 60)
-            Notifier.shared.schedule("Bald Schlafenszeit 🌙", "Für volle Erholung heute um \(b.formatted(date: .omitted, time: .shortened)) ins Bett.", at: remind, id: "bedtime")
-        }
+        notes.scheduleBedtime(scores.bedtime)
     }
 
     // MARK: Karten
@@ -124,7 +121,8 @@ struct ProgressTab: View {
                             .frame(width: 56, alignment: .trailing)
                     }
                 }
-                Text("Vergleich mit der Vorwoche. Jeden Sonntag kommt der Bericht auch als Mitteilung.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Text("Vergleich mit der Vorwoche. Jeden Sonntag um 19 Uhr kommt deine Woche als Story.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Button { Router.shared.open(.woche) } label: { Label("Woche als Story", systemImage: "play.fill") }.buttonStyle(HUDButtonStyle())
             }
         }
     }
@@ -148,7 +146,7 @@ struct ProgressTab: View {
     }
 
     @MainActor private func share() {
-        let card = ShareCard(scores: scores, steps: w.steps, streak: Badges.shared.streak(.workout), accent: pal.accent)
+        let card = ShareCard(scores: scores, steps: w.stepsToday, streak: Badges.shared.streak(.workout), accent: pal.accent)
         let r = ImageRenderer(content: card)
         r.scale = 3
         shareImage = r.uiImage

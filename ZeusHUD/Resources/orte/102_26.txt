@@ -1,0 +1,621 @@
+87	Vereinsheim	An der Hohle 1a	Großschirma	7	3058
+46				30	3589
+40	BadePark	Badstraße 9	Reinsberg	39	3596	037324 7985		Jun–Aug 10:00–19:00
+46				35	3601
+44				36	3603
+44				5	4549
+86	Jugendclub "Zauberwald" Mohorn	Schulberg 9	Wilsdruff	3	4623
+87	Ringethaler CarnevalsVerein	Hauptstraße 16	Mittweida	62	4	03727 979666	www.rcv-fasching.de
+79	Bühne			55	1516
+67	Püschmannhöhe			93	1564
+67	Otterberg-Aussicht			111	1578
+38	SG 1899 Striegistal			66	1612
+86	Bürgerhaus			122	1788
+56	Pferdehof Flora	Freiberger Straße 56		134	3012
+66	Heimatstube	Dorfstraße 44	Großschirma	146	3160
+4	Dr. med. Susan Ralle	Kirchgasse 2	Reinsberg	73	3555	037324 159800	www.kinderarzt-ralle.de/index.php?id=willkommen	Mo, Do 14:00–17:00; Di–Mi, Fr 8:00–11:30
+46				63	3702
+55	Golfclub Herzogswalde	Landbergweg 11a	Wilsdruff	55	4918	035204 393082	www.golfclub-herzogswalde.de	Mo–So 9:00–20:00
+40	Rosenbad			115	4935
+23	Dr. med Heide Reuther			122	4971			Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00
+67	Hoher Stein			164	1623
+72	Bücherei Obergruna			152	3172			Mo 17:00–19:00
+56	Reiterhof Sittner	Am Vierhufengut 6	Reinsberg	171	4091	0172 372 258 0	www.reiterhof-sittner.de
+67	Blick auf Staumauer			346	157
+86	Jugendclub Greifendorf			275	1161
+44				327	1555
+23	Dr.med. Neuber			341	1595
+67	Aussichtsturm Striegistal			329	1715		aussichtsturm-striegistal.de	Apr–Sep Sa–So, Feiertag 9:00–18:00
+36				334	1716
+67	Marbachhöhe			345	2112
+44				303	3035
+66	Amalie-Dietrich-Gedenkstätte			299	3073	037328 89930		So 14:00–17:00; nach telefonischer Vereinbarung
+40	Romanusbad			339	3105			Jun: Mo–So, Feiertag 10:00–19:00; Jul–Aug: Mo–So, Feiertag 9:00–20:00
+56	Reit- und Fahrverein "Am Park" Neukirchen e.V.			305	3834		www.rfv-ampark-neukirchen.de
+56	Dietrichmühle	Zur Pfarrwiese 46	Wilsdruff	252	4447	03520 920202	www.dietrichmuehle.com
+49	Kletterwald Kriebstein			376	73
+79	Seebühne Kriebstein			360	80		www.mittelsaechsisches-theater.de/spielorte/seebuehne-kriebstein
+57	Einsetzstelle für Kanus und Schlauchboote			353	108
+66	Burg Kriebstein	Kriebsteiner Straße 7	Kriebstein	424	176		www.burg-kriebstein.eu	Feb–März 10:00–16:00; Apr–Okt 10:00–17:30; Mo zu
+66	Schloss Ehrenberg	Lochmühlenstraße		412	223
+39	Sportplatz Ehrenberg			378	229
+1	Zahnarzt Friedrich			356	1567
+67	Katzenberg			532	220
+78	Kulturnetzwerk UW Etzdorf			470	1522	03713540248	uw-etzdorf.de
+24	Praxis für Physiotherapie Eger	Hauptstraße 119	Striegistal	451	2299	034322 40281
+0	Arztpraxis Heinke	Hauptstraße 119	Striegistal	450	2299		www.adler-kliniken.de	Mo, Do, Fr 8:00–12:00; Di 14:00–18:00; Sa 9:00–12:00; Mi, So, Feiertag zu
+38,41	SV 1892 Marbach	Am Forsthaus 3	Striegistal	532	2402		sv1892-marbach.de
+87	Verein Heimatgeschichte Marbach	Gartenstraße 4	Striegistal	508	2406		http://www.heimatverein-marbach.de
+38,41,46,48	SV 1892 Marbach	Hauptstraße 198	Striegistal	498	2438		sv1892-marbach.de
+83	Maulbeerland			548	2898
+79	Freilichtbühne Steinbusch			539	2957
+50				510	3107			Immer offen
+67	Bastei			535	3128
+45				497	3129
+39	Motorsportclub Reinsdorf e.V.			588	21
+50	Veit-Lindner-Skatepark			648	1737
+44				646	1741
+66	Feuerwehrmusem Roßwein	Stadtbadstraße 36		640	1766
+40	Stadtbad Roßwein	Stadtbadstraße 41		636	1769
+86	Jugendhaus Roßwein e.V.	Goldbornstraße 18	Roßwein	624	1791
+50				621	1793
+0	Praxis Alte Post	Poststraße 2	Roßwein	649	1819
+67	Aussicht Klostermauer			606	2788
+66	Bahnbetriebswerk Nossen			611	2909		www.bwnossen.de
+0	Arztpraxis Frau Dr. Schreiber	Freiberger Straße 36	Nossen	552	2943
+1	Dr. med. Volker Schwanitz	Bahnhofstraße 19	Nossen	598	2946
+1	Zahnarztpraxis Preißer	Waldheimer Straße 36	Nossen	585	2955
+0	Dr. med. Rosemarie Dünnebier	Waldheimer Straße 25	Nossen	580	2961
+66	Heimatmuseum	Freiberger Straße 20	Nossen	563	2965
+24	Physiotherapie Nix	Freiberger Straße 17	Nossen	560	2968
+29	Kosmetik & Podologie Kathrin Krumbiegel			583	2971
+26	Ergotherapie Maria Nowack	Schulstraße 5a	Nossen	571	2974		www.ergotherapie-nowack.de
+27	Logopädische Praxis Sylvia Arnhold			590	2974
+1	Zahnarztpraxis Steffen Lehmann	Waldheimer Straße 20		583	2974	035242 68555		Mo, Di, Do 8:00–12:00, 13:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu; Nach Vereinbarung
+78	Sachsenhof Nossen	Schulstraße 2	Nossen	573	2975	035 242 66 86 56	http://www.ballhaus-sachsenhof.de
+72	Stadtbibliothek Nossen	Waldheimer Straße 15	Nossen	579	2978	035242 68714	nossen.de/stadtbibliothek.html	Mo–Di, Do 10:00–12:00, 13:00–18:00; Mi, Fr–So, Feiertag zu
+24	Praxis für Physiotherapie Donata Porstmann			594	2980
+8	Orthopädische Klinik	Markt 34	Nossen	573	2984
+66	Museum im Saalbau			582	3014
+0,8,19	Medizinisches Versorgungszentrum Nossen	Hackestraße 7	Nossen	598	3021		www.klinikum-doebeln.de/mvz-nossen.html
+33	Fitness-World Nossen	Talstraße 14	Nossen	598	3029
+67	Rodigtturm			552	3035			Immer offen
+40	Volksbad Nossen	Zum Kirschberg 4	Nossen	614	3049	035242 68433	nossen.de/volksbad.html
+44				615	3055
+46				617	3056
+44				577	3106
+52				577	3108
+67	Dürrberg			553	3126
+67	Schillerhöhe			702	160
+67	Carolahöhe			675	179
+33	Vitalis			737	196
+86	Interkulturelles Zentrum Ballhaus Lindenhof	Mittweidaer Straße 5a	Waldheim	663	199	015753569595	gruenesballhaus.jimdofree.com
+16	Jana König			737	215	034327 660339	www.kjp-mittelbach.de	Nach Vereinbarung
+67	AP Goldene Höhe			657	231
+39	Werner Melzer			684	238
+78	Mehrgenerationenhaus Waldheim - Bergmann's Hof		Waldheim	724	242
+72	Waldheimer Stadtbibliothek			710	247
+66	Stadt- und Museumshaus	Niedermarkt 8	Waldheim	739	248	034327 57234		Di–So 10:00–17:00
+67	Wachbergturm			679	267
+45,46				747	288
+67	Lutherhöhe			681	344
+66	Dampfmaschine Roßwein	Stadtbadstraße 40		655	1741		www.dampfmaschine-rosswein.de
+39	Sporthalle am Weinberg			702	1784
+1	Praxis Anja Leuschke | Kristin Menge	Döbelner Straße 44	Roßwein	654	1793
+33	Rehazentrum Rosswein	Döbelner Straße 44	Roßwein	654	1795
+72	Stadtbibliothek Roßwein	Poststraße 1	Roßwein	653	1815			Mo 13:00–17:00; Di 9:00–12:00, 13:00–18:00; Do 9:00–12:00, 13:00–17:00; Fr 15:00–18:00
+39	Industriestadion			713	1878
+38,60	Schützenverein Roßwein e.V.			650	1947		schuetzenverein-rosswein.de
+40	Freibad Wolfstal			746	2120
+66	Kamelienhaus			721	2120		www.rossweiner-heimatverein.de/kamelie/	Jan–März: Sa, So, Feiertag 11:00–16:00
+66	Adam Stolln			660	2193			Nach Vereinbarung Tel: 034322/12548
+44				706	2840
+86	Jugendclub Rhäsa	Bodenbacher Weg 11	Nossen	712	2846
+0				720	4302	035245 70205	http://www.arztpraxis-triebischtal.de	Mo 7:30–11:00; Di 7:30–8:30, 15:00–18:00; Mi 9:00–10:00; Do 13:30–17:00; Fr 7:30–11:00
+67	Baeyerhöhe			743	4663
+45				779	45
+67	Stufenberg			839	142
+67	Eichberg			757	242
+67	Spitzberg			799	259
+67	Kreuzfelsen			794	266
+56	Horse & Western Life e.V.	Wetterwitzer Straße 4	Gleisberg	759	2366	0172 7914 096	www.westernreiten-sachsen.de
+1	Dipl.-Stom. Petra Starke	Dorfstraße 8	Klipphausen	796	4992	035204 5244
+67	Nixkluft			888	279
+46				856	675
+40	Freibad Gebersbach			856	681
+56	Islandpferdehof Zweinig	Zweinig 1		917	1676	034322 41989	http://www.islandpferdehof-zweinig.de
+36				854	2183			Immer offen
+56	Fjordpferdehof Starbach	Rüsseinaer Straße 25	Nossen	929	2712	0152 34296075	www.fjordpferdehof-starbach.de
+38	RCCR Munzig e.V.	Triebischtalstraße 1	Klipphausen	940	4129	03524 4494012	http://www.rccr-munzig.com
+40,54,44	Jahnbad Miltitz	Triebischtalstraße 4	Klipphausen	948	4166
+45				985	1179
+39	Turnhalle Ebersbach	Sandgrubenweg 1	Döbeln	987	1182
+39	Turnhalle Taubenheim	Hauptstraße 10d	Klipphausen	978	4720
+44				1042	4783
+84	Vereinshaus 1. Anglerverein Döbeln e.V. 1926	Mühlgrabenweg 19	Döbeln	1100	451
+87	KreativWerk	Industriestraße 1	Döbeln	1149	1230		www.treibhaus-doebeln.de/willkommen-in-doebeln	Mo–Mi 10:00–15:00
+50	Skate Force Döbeln	Industriestraße 1	Döbeln	1148	1231		treibhaus-doebeln.de/skate-force-doebeln-sfd/
+39	Döbelner Sport und Freizeit GmbH & Co.Kg	Fichtestraße 10	Döbeln	1139	1304
+56	Erfahrungsgut Priesen	Priesen 8	Priesen	1084	2289	0174 1606326	www.erfahrungsgut-priesen.de/home.html
+46				1121	4999
+1	Zahnärztliche Gemeinschaftspraxis Dr. Andreas Eichler & Dr. Anett Eichler			1219	1055	03431 612035	www.zahnarzt-eichler.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+42	Döbelner Tennisclub 05 e.V.			1243	1092
+46				1247	1092
+87	Treibhaus e.V.	Bahnhofstraße 56	Döbeln	1210	1108	03431 605317	www.treibhaus-doebeln.de	Mo–Fr 10:00–16:00
+39	Jörg-Dathe-Sporthalle	Burgstraße 8		1212	1128
+40	Stadtbad Döbeln			1232	1135
+80	CID - Cinema	Burgstraße 6	Döbeln	1211	1136	03431 664121	doebeln.cineprog.net	Mo–Do 14:30–20:30; Fr, Sa 14:30–23:00; So 10:30–20:30
+28	Psychotherapeutische Praxisgemeinschaft Andreas Böse & Dr. Sebastian Luderer			1207	1167		http://www.boelu.de
+1,2	Kieferothopädie Dietrich	Rudolf-Breitscheid-Straße 1	Döbeln	1209	1174
+79	Theater Döbeln	Theaterstraße 7		1207	1177	03431 71520	www.mittelsaechsisches-theater.de	Di, Do–Fr 10:00–13:30, 14:00–18:00; Sa 10:00–12:00
+66	Pferdebahnmuseum	Niederwerder 6	Döbeln	1196	1197		www.doebelner-pferdebahn.de
+23	Ärztehaus	Muldenstraße 1		1184	1222
+33	Fitnessstudio Binder	Industriestraße 1		1151	1228
+1	Luci & Clausner	Straße des Friedens 25	Döbeln	1206	1232	03431 703111	http://www.zahnaerzte-luci-clausner.de	Mo–Di 8:00–12:00, 13:30–19:30; Mi 8:00–13:00, 13:30–18:00; Do 8:00–12:00, 13:30–18:00, Fr 8:00–13:00; Feiertag zu
+24	Physiotherapie Porstmann	Obermarkt 20	Döbeln	1225	1233
+72	Stadtbibliothek			1217	1248			Mo, Di, Do 11:00–18:00; Fr 14:00–18:00; Sa 9:00–12:00
+52				1229	1263
+45				1220	1272
+44				1219	1274
+22	Klinikum Döbeln	Sörmitzer Straße 10	Döbeln	1188	1313	03431 7220	http://www.klinikum-doebeln.de
+1	Zahnarztpraxis Karin Hedrich	Unnaer Straße 1b	Döbeln	1228	1349			Mo, Mi 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00; Feiertag, Sa, So zu
+4		Unnaer Straße 1b	Döbeln	1228	1350
+35	Boxhalle	Unnaer Straße 15	Döbeln	1233	1382
+67	Blumenfeld			1170	3741
+46				1174	4397
+46,45				1317	903
+39	ESV Lok Döbeln			1319	914
+33	Fitness Arena	Weststraße 20	Döbeln	1255	1012
+86	Haus der Sachsenjugend	Am Dreieck 1	Döbeln	1349	1870
+56	Reitanlage Lüttewitz			1282	2243		www.reitverein-luettewitz.de
+60	Schüzengesellschaft Ziegenhain 1870 e.V.			1267	3086		www.schuetzengesellschaftziegenhain.de
+86	Jugendclub Görna			1310	3933
+60	SV 1183 Krögis e.V.			1323	4005		www.kroegiser-schuetzen.de
+67	Pechsteinklippen Garsebach			1306	4372
+23	Fachkrankenhaus Bethanien Hochweitzschen – Zentrum für Psychosoziale Medizin			1424	321	034316 560	www.bethanien-hochweitzschen.de
+66	Schmalspurbahnmuseum Löthain	Bahnhofstraße 15		1395	4071
+67	Götterfelsen			1369	4533
+67	Aussichtspunkt Schöne Aussicht			1410	4566
+24,25	PhysiCals			1353	4570	03521 476686	www.physicals.de
+22				1422	4591	03521 403301
+66	IG Modelleisenbahn Meißen -1999- e.V.	Ossietzkystraße 37a	Meißen	1366	4593		www.ig-modellbahn-meissen-digital.de
+75	Rot-Gold Meißen			1365	4602		www.rotgoldmeissen.de	Auf Nachfrage
+10	Dr. Martin Novysedlák			1418	4607	03521 452192		Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00; Feiertag zu
+24	Beatrix Pietsch			1428	4612	03521 451524	physio-meissen.de	Mo–Do 8:30–12:30, 13:00–18:00; Fr 8:30–12:00
+65	Karls Erlebnis-Dorf Döbeln	Erdbeerstraße 1	Döbeln	1531	1254		karls.de/doebeln/	Mo–So, Feiertag 8:00–19:00
+66	Bergbaumuseum Glückauf-Schacht Mehren			1546	4079	03521 402547
+39	SV Fortschritt Meißen-West 90			1511	4565	03521 452523	fortschritt-meissen.de
+26	Ergotanten	Schützestraße 8	Meißen	1504	4586	03521 837071	www.ergotanten.de
+86	Bürgertreff Triebischtal			1524	4596	03521 409986	meile-projekt.de	Di 9:00–14:00; Mi 13:30–16:30; Do 14:00–18:00; Feiertag zu
+36				1550	4685
+0	Hausarztpraxis Arndt			1531	4756	03521 4762210	arndt-hausarzt.de	Mo 8:00–13:00; Di 8:00–12:00, 14:00–18:00; Mi–Fr 8:00–12:00; Feiertag zu
+44				1545	4758
+38,57	Meißner Ruderclub Neptun 1882 e.V.	Siebeneichener Straße 39	Meißen	1527	4807	03521 453588	www.meissner-ruderclub.de
+45				1550	4998
+66	Endehof			1597	1975
+66	Schleinitz			1636	2737
+44				1603	2924
+84	Anglerverein Jahnatal e.V.			1647	4356		www.gemeinde-kaebschuetztal.de/vereinsseiten/anglerverein-jahnatal-e-v/
+66	Meissener Porzellanmanufaktur			1566	4649			Mo–So, Feiertag 10:00–17:00
+45,46				1599	4675
+72	Bibliothek von Sankt Afra			1640	4679
+4	Fachärzte für Kinder- und Jugendmedizin, Dr. med. Katja Augustin, Dr. med. Thomas Boudriot			1572	4685
+87	Meißener Kulturverein e. V.	Rosengasse 7	Meißen	1617	4691	0172 8959269	meissener-kulturverein.de
+66	Prälatenhaus	Rote Stufen 3	Meißen	1649	4696
+1	Lenzner & Wende	Neugasse 33	Meißen	1596	4696	03521 452521	www.lenzner-wende.de	Mo–Do 7:30–19:30; Fr 7:30–17:30; Sa, So zu
+16	Dr. med. Vladimir Vladimirov			1630	4700
+28	Psychologische Psychotherapeut	Burgstraße 7	Meißen	1641	4700	03521 4216980
+78	Kunstverein Meißen	Burgstraße 2	Meißen	1635	4700	03521 476650	http://kunstverein-meissen.de	So–Di zu; Mi–Sa 12:00–18:00
+87	Meißen kann mehr e.V.	Nicolaisteg 8	Meißen	1589	4701	03521 4889208	www.buerger-meissen.de	Do 16:00–17:30; Feiertag zu
+18,10	Praxis für Rheumatologie Dr. med. Spengler	Neugasse 42	Meißen	1609	4706
+86	Kondanani Deutschland e.V.	Fleischergasse 1	Meißen	1626	4706	03521 457778	http://kondanani.de
+24	PhysioWelt	Neugasse 17	Meißen	1602	4707	03521 409074	http://www.physiowelt-meissen.de	Mo–Do 8:00–18:00; Fr 8:00–12:00; Sa, So zu
+31	Thairapy	Fleischergasse 2	Meißen	1625	4708
+70	One Way	Fleischergasse 12	Meißen	1623	4708
+1	Dietrich Heine	Markt 2	Meißen	1632	4709
+24	Christine Heine	Markt 2	Meißen	1632	4709
+32	Hebammenhaus Meißen	Baderberg 3	Meißen	1648	4711	03521 457622	www.hebammenhaus-meissen.com
+34,33	Drachenzentrum	Marktgasse 15	Meißen	1627	4711	03521 494520	http://www.drachenzentrum.de
+86	Jugendarbeit und Jugendweihe e.V.	Lorenzgasse 4	Meißen	1642	4712	03521 4765813	www.jugendweihe-sachsen.de/ansprechpartner-meissen.html	Di 14:00–18:00
+6		Kleinmarkt 2	Meißen	1628	4718	03521 458577
+79	Theater Meißen	Theaterplatz 15	Meißen	1647	4724	03521 41550	http://www.theater-meissen.de
+72	Stadtbibliothek Meißen	Kleinmarkt 5	Meißen	1629	4725	03521 467302
+66	Stadtmuseum Meißen	Heinrichsplatz 3	Meißen	1632	4726	03521 4671935	www.stadt-meissen.de/stadtmuseum.html	Mi–So 11:00–17:00
+1	Zahnarztpraxis Grunau			1629	4726
+31	Rung & Ruay	Hahnemannsplatz 16	Meißen	1609	4728	03521 727 58 03	http://www.original-thaimassage-meissen.de	Mo–Fr 9:00–19:00; Sa, So zu
+31	Orchid Thaimassage	Gerbergasse 2	Meißen	1633	4739
+67	Benno-Mütze			1643	4741
+30,25	Heilpraktiker Sven Oehme	Martinstraße 7	Meißen	1615	4746		www.praxis-oehme.de
+42	Meißner Tennisclub e.V.			1594	4768		www.tc-meissen.de
+44				1610	4808
+50	Skatepark Meissen Akti			1609	4811
+5	Dipl.-Med. Tobias Werner			1622	4816			Mo 9:00–12:00, 15:00–18:00; Di 14:00–19:00; Mi, Do 8:00–12:00, 15:00–18:00; Fr 13:00–17:00
+45				1601	4820
+87	TWSD Sachsen e.V.	Ludwig-Richter-Straße 5	Meißen	1642	4821		www.traegerwerk-sachsen.de
+29	Andrea Thümer Medizinische Fußpflege	Dresdner Straße 16	Meißen	1612	4824	03521 739644
+2	Kieferorthopädische Praxis Dr. Heiko Brand-Finsterbusch	Großenhainer Straße 11	Meißen	1639	4825	03521 710102	www.zahnspangen-meissen.de
+87	Meißen inklusiv	Großenhainer Straße 25	Meißen	1645	4838		www.meissen-inklusiv.de
+44				1587	4848
+86	JuClu 16	Lutherplatz 7	Meißen	1607	4849		juclu16.de
+26	Ergotanten	Brauhausstraße 12	Meißen	1621	4851		www.ergotanten.de
+11,1	Kardiologie Meissen	Dresdner Straße 37	Meißen	1560	4852	03521 7277700	www.kardiologie-meissen.de
+20	Radiologie Dr.med. Thomas Brauer			1622	4854			Mo–Fr 8:00–12:00; Mo 13:00–17:00
+23	Ärztehaus	Brauhausstraße 12b	Meißen	1623	4854	03521 405995
+5	RECURA MVZ Radeburg-Meißen	Loosestraße 13	Meißen	1603	4871	03521 732427		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 9:00–13:00; Do 10:00–13:00, 14:00–17:00; Fr nach Vereinbarung; Feiertag zu
+30	Heilpraktikerin Marion Bielig	Zaschendorfer Straße 21	Meißen	1611	4876
+5	Dr. med. Heike Hakenbeck	Zaschendorfer Straße 23	Meißen	1612	4879	03521 732053		Mo 9:00–12:00, 14:00–18:00; Di 8:00–14:00; Mi 9:00–12:00; Do 9:00–12:00, 14:00–18:00; Fr 9:00–12:00; Feiertag zu
+23	Dr. med. Claudia Huse	Cöllner Straße 12	Meißen	1614	4881
+17	Gemeinschaftspraxis Dr. Böhme, Dr. Franke			1618	4884
+23	Ärztehaus			1613	4888
+16	Vladimir Vladimirov	Robert-Koch-Platz 3	Meißen	1604	4889
+72	Haus 5	Herbert-Böhme-Straße 11	Meißen	1590	4889	03521473116	www.hsf.sachsen.de/einrichtungen/bibliothek/	Mo–Do 7:30–18:00, Fr 7:30–12:00
+1	Dr. med. dent. Maria Wagner	Zaschendorfer Straße 40	Meißen	1593	4933	03521 732020	www.zahnarzt-drwagner.de	Mo–Fr 8:00–12:00; Mo 13:30–18:00; Di 14:00–18:00; Do 13:30–15:30
+36				1672	1636
+72	Bücherei Lüttewitz			1664	1791			Di 15:30–16:30
+78	Freilichtbühne			1681	2979
+44				1666	4343
+87	Park- und Heimatverein Niederjahna e.V.	Dorfstraße 3	Käbschütztal	1651	4355		www.park-niederjahna.de
+67	Bennokanzel			1746	4679
+66	Dommuseum Meißen			1662	4718		www.dom-zu-meissen.de/start	Nov–März: Mo–So 10:00–18:00
+80	Filmpalast Meißen	Theaterplatz 14	Meißen	1653	4723	03521 400218	http://meissen.filmpalast-kino.de
+73	Musikschule Meißen	Hafenstraße 50	Meißen	1711	4772	03521 734461	www.musikschule-landkreis-meissen.de/meissen
+87	Hafenstraße e. V. - soziokulturelles Zentrum	Hafenstraße 28	Meißen	1686	4780	03521 7800110	hafenstrasse-meissen.de
+50	Speedskate-Club Meißen			1726	4782	03521 737669	www.ssc-meissen.de
+87	Pfadfinderheim CPD Paul Richter Meißen	Weinberggasse 3a	Meißen	1651	4783	035214068119	cpd-meissen.de
+45				1654	4810
+41	Geschäftsstelle Meißner SV 08 e.V.	Goethestraße 33	Meißen	1716	4820	03521 734490	www.msv08.de
+39	Sport- und Freizeitzentrum "Heiliger Grund"			1712	4820
+45				1711	4822
+24	Physiotherapie	Niederfährer Straße 49	Meißen	1666	4835	03521 732063	www.physiotherapie-neumann.net
+39	Sporthalle	Pestalozzistraße 3	Meißen	1671	4847
+16	Dr. med. Martin Fuhrmann	Vorbrücker Straße 31	Meißen	1664	4868	03521 4833117	www.drfuhrmann.de
+86	Die Arche in Meißen-Cölln			1689	4901	03521 7179280	www.kinderprojekt-arche.de/standorte/meissen-colln-freizeiteinrichtung	Mo–Fr 12:00–18:00; Feiertag zu
+44				1733	4909
+0	Dipl.-med. Frank Spitzhüttl	Karlstraße 2	Meißen	1672	4931	03521 739992		Mo, Mi 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 16:00–18:00
+33	Fitness Arena Meißen	Ferdinandstraße 2		1664	4932		fitnessarena.de/meissen	Immer offen
+0	Hausarzt Dr. Gebhardt			1696	4943		hausarzt-gebhardt.de
+58	Tauchschule Abyss			1671	4961
+77	Volkshochschule Landkreis Meißen	Niederauer Straße 26	Meißen	1665	4969
+40	Freizeitbad "Wellenspiel Meißen"	Berghausstraße 2	Meißen	1744	4994	03521 701130	www.wellenspiel.de	Mo–So 10:00–22:00
+72	Bücherei Ottewig	Im Gut 10	Jahnatal	1777	1908		www.gemeinde-zschaitz-ottewig.de/verzeichnis/mandat.php?mandat=56958&kategorie=1	Do 17:00–18:00
+66	Bürgerhaus und Museum für ländliches Brauchtum	Neckanitzer Straße 5	Lommatzsch	1832	2448
+44				1822	2454
+44				1777	4685
+64	Wildgehege			1812	4750		www.lippsche-forstverwaltung.de/wildgehege/
+67	Schönste Weinsicht Sachsen 2016			1764	4754
+46				1812	4936
+38	AMC Meissen			1828	4937		http://www.amc-meissen.de
+53	Zur Kugel	Bohnitzscher Straße 14	Meißen	1767	4985	03521 731414	zurkugel.de	Mo–Fr ab 17:00; Sa ab 16:00; So ab 11:00
+1	Cornelia Otto			1927	3032	035241 52430		Mo 8:00–16:00; Di 12:00–19:00; Mi, Fr 10:00–18:00; Do 7:00–12:00; Feiertag zu
+56	Reitanlage Zehren	Am Sportplatz 10	Diera-Zehren	1930	3956	0172 7157330	http://www.reitanlage-zehren.de/index.html
+56	Gestüt am Krischberg			1865	4222	0172 9736946	gestuet-am-kirschberg.com
+50				2016	1461
+0	Dr. Heike Strobel	Kirchstraße 8a	Jahnatal	2030	1585	034324 22894
+0	Dr. Christine Fries	Jahnastraße 2	Jahnatal	2020	1611	034324 22433
+1	Zahn & Art - Zahnärztliche Gemeinschaftspraxis	Güterbahnhofstraße 9	Jahnatal	2011	1655		www.dresden-zahnarzt.de/zahnarztpraxis-ostrau	Mo 8:30–19:00; Di 12:00–19:00; Mi 8:30–14:00; Do 12:00–19:00; Fr 8:30–14:00
+56	Reiterhof Dennschütz	Dennschütz 2	Lommatzsch	2021	2700	035241 52273
+38	Lommatzscher SV 1923	Oschatzer Straße 15	Lommatzsch	2020	3025		lsv1923.de
+78	Freilichtbühne Lommatzsch			1987	3032
+72	Stadtbibliothek Lommatzsch	Sachsenplatz 3	Lommatzsch	2000	3048	035241 88677		Di 14:00–18:00; Do 11:00–17:00; 1. Sa im Monat 8:30–11:00
+53,48,41,44	Lommatzscher SV 1923			1995	3049		www.lsv1923.de
+53,60	Schützenhaus			1998	3050	035241 54050	www.schuetzenhaus-lommatzsch.de/galerie/13719/bowlingbahn-gew%C3%B6lbekeller.html
+50				2040	3066
+46				2027	3076
+0	Hausärztliche Gemeinschaftspraxis	Am Markt 11	Lommatzsch	1971	3085
+26	Praxis für Ergotherapie Gabriele Belafi			1984	3085	035241 88625
+66	Terence Hill Museum	Am Markt 14	Lommatzsch	1976	3087		www.terencehill-museum.de	Zu siehe website
+74	Lommatzscher Spielleute			1958	3087		lommatzscher-spielleute.de
+4	Kinder- und Jugendmedizin Lommatzsch	Am Markt 12	Lommatzsch	1972	3087	035241 829444	www.kindermedizin-lommatzsch.de	Mo–Fr 8:00–12:00, Mo, Di 14:00–17:00, Mi 14:00–16:00
+27	Logopädische Praxis DiaLog	Am Markt 12	Lommatzsch	1973	3088	035241 179985	xn--dialog-logopdie-clb.com
+1		Frauenstraße 29	Lommatzsch	1989	3089
+66	Stadtmuseum	Am Markt 14	Lommatzsch	1973	3090	035241 51490	www.lommatzsch.de/naherholung/museen-und-tiefkeller.html	Zu siehe Terence–Hill–Museum
+27,26	Logopädie & Ergotherapie	Am Markt 8	Lommatzsch	1968	3091	0176 23863680	www.logo-ergo-praxis.de
+27	Stadtgeflüster	Meißner Straße 15	Lommatzsch	1967	3112
+1	Dr.med.dent. Uwe Görlitz			1997	4054	035247 51342
+67	Aussicht über Sornzig bis zum Collm			2135	232
+38	Sportgemeinschaft Döllnitztal Mügeln	Am Schulberg 7	Mügeln	2234	74	034362 35036	www.sg-doellnitztal.de
+87	Heimatverein Sornzig	Öhninger Straße 45	Mügeln	2151	170	034362 239444
+67	Mahris Blick			2180	917
+72	Peter-Sodann-Bibliothek eG "... wider dem vergehen"	Thomas-Müntzer-Platz 8	Stauchitz	2233	2245		www.psb-staucha.de	Di–Fr 8:00–14:00
+40	Stadtbad Mügeln	Am Stadtbad 5	Mügeln	2323	302		www.stadt-muegeln.de/?s=47&nav=2
+38	SV Mügeln-Ablaß 09	Leisniger Straße 10	Mügeln	2343	310		www.sv-muegeln-ablass.de
+67	Aussichtspunkt über Mügeln			2253	461
+86	Jugendverein Mügeln	Am alten Wasserwerk 32	Mügeln	2344	471
+23	Thomas Kracht	Rosa-Luxemburg-Straße 6b	Mügeln	2346	478	034362 371364
+39	Sport- und Freizeitzentrum Hof	Stauchaer Straße 1		2342	1976
+46				2267	2606
+86	Bürger- und Vereinshaus	Obere Dorfstraße 13	Lommatzsch	2271	3131
+67	Schöne Aussicht			2280	4275
+67	Schönste Weinsicht Sachsen 2020			2349	4289
+45				2257	4380
+44				2276	4874
+67	Mügeln-Blick			2416	348
+1	Dr. med. dent. D. Kühne	Franz-Mehring-Straße 10a	Mügeln	2367	405	034362 31444		Mo, Mi 8:00–13:00; Di 12:00–21:00; Do 8:00–12:00, 13:00–19:00; Feiertag zu
+60	Mügelner Schützengesellschaft e.V.			2432	468		www.muegelner-schuetzengesellschaft.de
+27	Praxis für Logopädie Carina Zimmer & Maika Walbe	Rudolf-Breitscheid-Straße 2		2364	474
+26	Praxis für Ergotherapie Diana Kümmel	Rudolf-Breitscheid-Straße 2		2364	475
+72	Stadtbibliothek Mügeln	Dr.-Friedrichs-Straße 3	Mügeln	2366	482			Di 10:00–13:00, 14:00–18:00; Mi 11:00–13:00; Do 10:00–12:00, 13:00–18:00
+24	Physiotherapie Klotz & Kupfer	Promenadenstraße 2	Mügeln	2376	487	034362 32540		Mo–Do 8:00–18:00; Fr 8:00–12:00
+50				2388	507
+24	Physiotherapie Gabi Thomas			2366	508
+45				2385	510
+1	Dr. med. Ulrich Bürger			2375	517	034362 32307		Mo, Mi 8:00–11:30, 14:00–18:00; Di, Do, Fr 8:00–11:30
+66	Geoportal Bahnhof Mügeln	Bahnhofstraße 2	Mügeln	2366	578			Do, Fr 10:00–17:00; Sa 11:00–15:00
+66	Wilder Robert	Bahnhofstraße 2a	Mügeln	2367	597		www.wilder-robert.de
+56	Reitanlage Salbitz	Oschatzer Straße 24	Naundorf	2390	1670	0174 9885309	http://www.reitanlage-salbitz.de
+23	Ärztehaus	Riesaer Straße 1	Stauchitz	2410	2123
+1	Ziegert			2410	2124
+24	Physiotherapie André Ulbrich			2425	2127
+38,33	Fitness-Fuchs by Sarah Kleppisch	Plantagenweg 2	Stauchitz	2424	2137	01726402113
+64	Naturerlebniszentrum Elbepark Hebelei		Diera-Zehren	2355	4139	03524751220	http://www.tierpark-hebelei.de	Fr–So 10:00–18:00; Nov–März Fr–So 10:00–Sonnenuntergang
+67	Heinrichsburg			2397	4182
+60	Schießplatz SV Loreley Golzern e.V.			2465	22		www.ssv-loreley.de
+53	Bowlingbahn Zur Döllnitzaue	Oschatzer Straße 17	Mügeln	2461	822		www.zur-doellnitzaue-schweta.de/bowlingbahn
+0	Kerstin Neumann	Alte Poststraße 5	Stauchitz	2474	2105	035268 82685		Mo 8:00–10:30; Di 8:00–10:30, 14:00–17:00; Mi 8:00–10:30; Do 8:00–10:30, 15:00–18:00; Fr 8:00–10:30
+1	Zahnarztpraxis Alexander Stump	Alte Poststraße 5	Stauchitz	2475	2105	035268 82585		Mo 8:00–18:00; Di–Mi 8:00–15:00; Do 8:00–18:00; Fr 8:00–13:00
+26,4,15,8,19,16	Ergotherapie Porst	Hauptstraße 3	Stauchitz	2460	2120	01747812870	www.ergotherapie-porst.de
+24	Physiotherapie Preisel	Windmühlenstraße 5	Hirschstein	2460	3197	035266 80213
+0	Allgemeinmedizin Dr. med. Tilo Nimetschek	Merschwitzer Straße 6		2502	4114
+32	Hebamme Dörsel	Am Hang 5	Nünchritz	2498	4177	035267 50512	www.hebamme-doersel.de
+44				2504	4197
+33	Fitness Center Bardo	Zur Siedlung 9	Naundorf	2550	1086		www.fitnesscenter-bardo.de
+0	Gey	Straße der Einheit 24a	Naundorf	2565	1093
+46				2610	2310
+87	Heimatgruppe Seerhausen e.V.	Gartenweg 3	Stauchitz	2618	2563
+38,41	SV Seerhausen 49	Am Hang 28e	Stauchitz	2618	2578	035268 999935	kvf-meissen.de/sv-seerhausen-49-ev.html
+0	Praxis für Allgemeinmedizin Straube	Mittelstraße 1b	Hirschstein	2559	3108	035266 82213		Mo–Fr 8:00–11:00; Mo 15:00–17:00; Di 14:00–16:00; Do 15:00–19:00; Sa, So, Feiertag zu
+1	Zahnarztpraxis Nickol	Mittelstraße 1a	Hirschstein	2560	3115	035266 82409	www.zahnarztpraxis-dr-nickol.de	Mo–Mi, Fr 8:00–12:00; Mo, Di 14:00–18:00; Do 13:00–20:00; Sa, So, Feiertag zu
+32	Hebammenpraxis Storchenmühle	Hauptstraße 20	Hirschstein	2593	3116	035266 80023	http://www.xn--hebammenpraxis-storchenmhle-53c.de
+24	Praxis für Physiotherapie Merschwitz	Seußlitzer Straße 10	Nünchritz	2630	4068	035267 55327	http://www.physiotherapie-merschwitz.de
+38	TSV Merschwitz 1912	Seußlitzer Straße 12	Nünchritz	2634	4070		www.tsv-merschwitz.de
+46				2729	1971
+78	WohnKulturGut Gostewitz	An der Keppritz 1	Riesa	2665	3020		www.wohnkulturgut.de
+10	Arztpraxis Reiche	Goltzschaer Straße 4	Nünchritz	2679	4090	035267 539899
+1	Zahnarztpraxis Reiche	Goltzschaer Straße 4	Nünchritz	2678	4090	035267 50762		Mo, Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+40	Naturbad Goltzscha			2681	4333			Mo–Fr 13:00–18:00; Sa, So 10:00–19:00
+38,60	PSV-Telekom-Oschatz e.V.			2789	193		psv-telekom-oschatz.de
+86	Bürgerhaus Thalheim			2807	879
+56	Sonjas Reiter- und Pferdeparadies	Dorfring 1	Nünchritz	2848	4111	0173 3737528	http://www.sonjas-reiter-und-pferdeparadies.de
+45				2912	1042
+39	SkatePark Bowl			2912	1044
+50				2912	1046
+37	Saunadorf Platsch			2918	1063	03435 976240	www.oschatz-erleben.com/platsch/saunalandschaft/	Mo, Di, Do, So 11:00–20:00; Mi 11:00–18:00, 18:00–20:00; Fr, Sa 11:00–22:00
+40	Saunalandschaft Platsch Oschatz	Berufsschulstraße 20	Oschatz	2923	1065
+0	PraxisMichael Beckert	Rudolf-Breitscheid-Straße 5	Oschatz	2944	1068	03435 920614
+47	Rosental-Sporthalle	Berufsschulstraße 8	Oschatz	2931	1069		www.oschatz.org
+40	Freibad Oschatz	Berufsschulstraße 20	Oschatz	2924	1071
+72	Stadtbibliothek	Rudolf-Breitscheid-Straße 1	Oschatz	2944	1082	03435 931516
+46				2930	1082
+64	Tierpark	Freiherr-vom-Stein-Promenade 1e	Oschatz	2926	1100
+22	Collm Klinik Oschatz	Parkstraße 1	Oschatz	2921	1144	03435 940	http://www.collm-klinik-oschatz.de
+38	PSV Telekom Tischtennis-Halle	Am Zeugamt 7	Oschatz	2874	1280
+39	Sporthalle BSZ	Am Zeugamt 5	Oschatz	2872	1286
+87	Heimatverein Ganzig-Kleinragewitz	Mittelweg 3	Liebschützberg	2878	1817	03435 930570	www.heimatverein-ganzig.de
+38	Sportverein Ganzig	Neue Seite 5	Liebschützberg	2878	1879	03435 666366
+0	Kristin Schanze	Bayern-und-Sachsen-Straße 1	Riesa	2937	2938	03525 632005
+38,61	Dartclub Riesa e.V.	Humboldtring 2	Riesa	2945	3027	03525 5697093	www.dartclub-riesa.de
+53	Bowling zur Postmeile	Am Kleinen Hang 5	Großenhain	2879	4804		bowling-zur-postmeile.de	Mi–Fr 17:00–23:00; Sa 16:00–23:59
+41	Sportplatz Großraschütz	Riesaer Straße 71	Großenhain	2872	4942
+67	Albertturm			3036	104		www.wermsdorf.de/seite/675087/albertturm.html	Apr–Nov: 0:00–24:00
+44				3025	177
+24	Praxis für Physiotherapie Schuster	Lampersdorfer Straße 23a	Wermsdorf	3012	187	03435 9829916
+38,63	Fliegerclub Oschatz	Wermsdorfer Straße 36	Oschatz	2958	850	03435 920653	flugplatz-oschatz.de	Sa, So 9:00–17:00
+39	Sportpark Oschatz	Blomberger Straße 7	Oschatz	3014	933		www.sportpark-oschatz.de	Mo 12:00–22:00; Di 7:30–22:00; Mi 14:00–22:00; Do 7:30–22:00; Fr 14:00–22:00; Sa 12:00–16:00; So 9:00–13:00
+33,53	Balance	Baumschulenweg 20	Oschatz	2984	986	03435 932 21 1	www.fitness-balance.de	Mo 9:30–21:30; Di 9:30–21:30; Mi 14:30–21:30; Do 9:30–21:30; Fr 9:30–21:30; Sa 13:00–23:00; So 10:00–13:00
+39	Sporthalle West	Karl-Liebknecht-Straße 1	Oschatz	3011	996
+45				3001	1007
+41	Fußballsportverein Oschatz e.V.	Merkwitzer Straße 18b	Oschatz	3032	1030		fsv-oschatz.de
+39	Sporthalle Oschatz	Bahnhofstraße 1		3010	1049
+66	Stadt- und Waagenmuseum	Frongasse 1	Oschatz	2972	1058			Di–Do 10:00–12:30, 13:00–17:00; Fr–So 13:30–17:00
+86	Soziokulturelles Zentrum E-Werk Oschatz			3026	1099			Www.ewerk-oschatz.de
+23	Frau Dipl.-Med. Anne-Kathrin Schmidt	Strehlaer Straße 18	Oschatz	2987	1107	03435 987390		Mo–Di 8:00–15:00; Mi 8:00–11:00; Do 12:00–19:00; Fr 8:00–11:00
+39	Döllnitzsporthalle	Am Stadthaus 1a	Oschatz	3014	1138	03435 970241	www.oschatz.org
+63	Modellfluggelände			2990	2264
+51				3037	2558
+45				3028	2564
+86	aufLADEN			3029	2590	03525 877762	www.sprungbrett-riesa.de/kinder-jugend-familie/ufladen/oeffnungszeiten-kontakt/	Mo 9:00–16:00; Di–Fr 9:00–18:00; Feiertag zu
+86	leseLADEN			3030	2599		www.sprungbrett-riesa.de/kinder-jugend-familie/projektarbeit/leseclub-im-aufladen/	Mo 9:00–16:00; Di–Fr 9:00–18:00; Feiertag zu
+23	Fellmann			3040	2627			Mo 8:00–11:30, 14:00–17:30; Di 8:00–13:00; Mi 8:00–12:00; Do 14:00–17:30; Fr 8:00–11:00
+23	Kindermann			3038	2627			Mo, Mi, Fr 7:00–12:00; Di, Do 12:00–18:00
+23	Henkenjohann			3038	2628	03525 5294481		Mo, Mi 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 13:00–15:00, Fr zu
+44				3046	2629
+23	Praxis Dr. Weller & Decker	Zwickauer Straße 1c	Riesa	3027	2630
+45				3002	2646
+73	Musikschule Riesa	Lange Straße 51a	Riesa	3041	2705	03525 733375	www.musikschule-landkreis-meissen.de/riesa	Mo, Mi 10:00–12:00, 13:00–17:00; Feiertag zu
+46				3000	2720
+40	Freibad Weida			3006	2728
+54	Minigolf Riesa			2963	2936		www.sportzentrum-olympia.de/deine-freizeit-blueht-auf-im-olympia-riesa/#minigolf	Mo 15:00–Sonnenuntergang; Di–So 10:00–Sonnenuntergang
+34,33,52	Sport- & Freizeitzentrum „Olympia“	Am Sportzentrum 2		2968	2937	03525 633336	www.sportzentrum-olympia.de	Mo–Fr 8:00–21:30; Sa 14:00–18:00; So 10:00–18:00
+46				2981	2951
+40	Schwimmhalle & Sauna Riesa			2967	2959		www.baederbetrieb-riesa.de	Mo, Mi, Fr 9:00–21:30; Di, Do 5:45–21:30; Feiertag, Sa 9:00–15:00; So 9:00–17:00
+86	Riemix			3028	2962	03525 5130856	www.outlaw-ggmbh.de/einrichtung/riemix-riesa	Mo–Do 14:30–18:00; Fr 14:30–19:00; Feiertag zu
+77	VHS			3032	2967
+1	Steffen Klotz			3024	2969	03525 733982	www.zahnarzt-klotz.com	Mo, Di 8:00–12:00, 13:30–18:00; Mi 7:00–12:00; Do 12:00–20:00; Fr 7:00–13:00; Feiertag zu
+21	Nephrologisches Therapiezentrum			3023	2970
+39	Sportzentrum Pausitzer Straße			2991	2973
+3,4,28	Ärztehaus-Psycholog./Gynäkologe/Pädiatrie	Alexander-Puschkin-Platz 4	Riesa	3049	2987
+3	Jacek F. Borecki	Friedrich-Engels-Straße 70 a	Riesa	3049	2987
+1,19	Gemeinschaftspraxis Mund-Kiefer-Gesichtschirurgie, Oralchirurgie und zahnärztliche …	Alexander-Puschkin-Platz 2c	Riesa	3043	3008	03525 877171	www.mkg-praxis-riesa.de	Mo 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 13:30–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:30–18:00; Fr 8:00–12:00
+1	Zahnarztpraxis Damasty	Goethestraße 73		3042	3029			Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 13:00–14:30; Mi 8:00–12:00, 13:00–17:00; Do 8:00–12:00, 13:00–14:30; Fr 8:00–10:00
+1	Dörte Liesch			2994	3036	03525 733814		Mo, Di, Do 8:00–11:00, 13:00–15:00; Mi 8:00–11:00; Feiertag zu
+10	Carola Kriester			2994	3037			Mo–Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00; Feiertag zu
+24,25	Roland Opel			2963	3044	03525 6599815	www.praxisopel.de	Mo 9:00–16:00; Di, Do 9:00–18:00; Mi 9:00–15:00; Fr 9:00–14:00
+27	SprachHeilZentrum Riesa	Pausitzer Straße 1	Riesa	3038	3063	03525 7487580	www.sprachheilzentrum-riesa.de
+0	Dr. med. Sabine Frank-Behrendt	Friedrich-Engels-Straße 1	Riesa	3000	3111	03525 734309
+31	Massagestübchen Kling	Goethestraße 16	Riesa	3012	3113	03525 5697234	www.massagestuebchen-kling.com	Mo–Do 8:30–18:30; Fr 8:30–17:00; Sa–So zu
+1	Dipl.-Stom. Kristine Verworner	Dr.-Külz-Straße 33	Riesa	2992	3114
+0	Dr. med. Stenzel & Dr. med. Siefer	Stegerstraße 28	Riesa	2976	3117	03525 733858	www.riesa-hausarzt.de	Mo–Do 8:00–12:00; Mo 15:00–18:00; Do 15:00–17:00; Fr 8:00–11:00
+22	Elblandklinikum Riesa			2960	3118
+64	Tierpark & Kloster Riesa	Rathausplatz 1	Riesa	3032	3140	03525 732089	tierpark-riesa.de
+72	Stadtbibliothek Riesa	Poppitzer Platz 3	Riesa	2988	3157	03525 732102	haus-am-poppitzer-platz-riesa.de/stadtbibliothek-riesa	Di 13:00–19:00; Mi 13:00–18:00; Do, Fr 10:00–18:00; Sa 9:00–12:00
+72	Kinder- und Jugendbibliothek Riesa	Poppitzer Platz 3	Riesa	2988	3159	03525 732586	haus-am-poppitzer-platz-riesa.de/kinder-und-jugendbibliothek	Di 14:00–19:00; Mi–Fr 14:00–18:00; Sa 9:00–12:00
+66	Städtisches Zentrum für Geschichte und Kunst	Poppitzer Platz 3	Riesa	2987	3159		haus-am-poppitzer-platz-riesa.de/stadtmuseum-riesa	Di–Fr 10:00–18:00; Sa, So 14:00–18:00; Feiertag zu
+24	Physiotherapie Thiemann	Meißner Straße 35	Riesa	2991	3207
+41	Sportplatz Göhlis			3022	3283
+39	Bootshaus			3023	3751	0160 96572019
+38,57	Sportverein Chemie Nünchritz e.V. - Kanuabteilung	Am Ufer 19	Nünchritz	3023	3751	016096572019	http://www.svchemienuenchritz.de/kanu
+86	Kinder- und Jugendtreff Kombi			3042	3827	035265 56368	volkssolidaritaet-rg.de/index.php/kinder-und-jegendtreff-kombi/	Mo, Di, Do, Fr 10:00–18:00; Mi 14:00–22:00; Feiertag zu
+24	Gesundheitszentrum Nünchritz GmbH	Am Ufer 6		2996	3832	035265 53847	www.gesundheitszentrum-nuenchritz.de	Mo–Fr 8:30–21:30; Sa 8:30–14:00; So 10:00–16:00
+38,41	FSV Wacker Nünchritz			2993	3837	03525 689814	www.fsvwacker-nuenchritz.de	Auf Nachfrage
+66	Museum Nünchritz			3016	3843	035265 50012	http://nuenchritz.de/nuenchritz/content/37/20130514133331.asp	So 15:00–17:00; Feiertag zu
+41	Sportplatz Nünchritz			2995	3845
+23	Ärztehaus Nünchritz			2981	3876
+0	Dipl.-Med. Matthias Zimmermann	Meißner Straße 26a	Nünchritz	2981	3877	03525 54282		Mo, Do 7:00–11:00, 14:00–16:00; Di 7:00–11:00, 14:30–17:30; Mi, Fr 7:00–11:00
+1	Buhrig-Seyffert			2986	3879	035265 56589		Mo 8:00–12:00, 13:00–18:00; Di, Do 8:00–13:00; Mi 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+1	Wolf und Röthig	Querstraße 11	Nünchritz	3013	3886			Mo–Do 8:00–11:00, 14:00–18:00; Fr 8:00–11:00; Nach Vereinbarung
+45				3026	3912
+48	Oschatzer Turnverein	Zur Krone 51	Oschatz	3101	1014
+45				3101	1019
+86	Bürgerhaus Schmorkau	Platz der Jugend 4	Oschatz	3077	1436
+39	Kampfsportzentrum			3050	2563
+23	Ambulantes Reha-Zentrum	Lauchhammerstraße 20	Riesa	3148	2879	03525 741406	www.rehazentrum-riesa.de
+33	Fitness Arena	Lauchhammerstraße 3	Riesa	3121	2899
+22	Tagesklinik für Psychiatrie und Psychotherapie	Elbweg 3	Riesa	3131	2904
+22	Tagesklinik für Kinder- und Jugendpsychiatrie	Elbweg 2	Riesa	3128	2907
+86	Offenes Jugendhaus Riesa			3100	2929	03525 733563	www.outlaw-ggmbh.de/einrichtung/offenes-jugendhaus-riesa	Di, Do 15:00–19:00; Mi, Fr 15:30–20:00; Sa, So nach Vereinbarung; Feiertag zu
+44				3067	2944
+24	JA zur Bewegung			3078	2965	03525 5688812	www.ja-zur-bewegung.de	Mo 8:00–15:00; Di, Mi 8:00–14:00; Do 8:00–17:00; Fr 8:00–11:00
+3	Dr. med. Claudia Kage	Bahnhofstraße 10	Riesa	3082	2977	03525 872086
+23	Dr. med. Nael Alakel			3083	2977
+19	Chirurgische Gemeinschaftspraxis Dipl.-Med. Wolfram Thieme und Dr. Haberland Dr. K. …	Bahnhofstraße 6a	Riesa	3067	2991	03525 72420	www.chirurgische-gemeinschaftspraxis-riesa.de	Mo–Fr 7:30–9:30; Mo, Fr 7:30–10:00, 13:00–15:00; Di, Mi 7:30–9:30, 15:00–17:00
+25,8	Fachpraxis für Orthopädie und Osteopathie Dr. med. Thomas Karsch	Bahnhofstraße 4	Riesa	3065	2997	03525 512890	www.orthopaedie-dr-karsch.de
+29	Podologie-med. Fußpflege Sabine Richter	Bahnhofstraße 4	Riesa	3065	2998	03525 875788		Mo–Do 8:00–17:00; Fr 7:00–13:00; Nach Absprache
+16,15,17	Kästner/Oppermann Psychiatrie u. Neurologie	Alexander-Puschkin-Platz 10	Riesa	3059	3010	03525 5309911
+23	S. Rositzka	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+7	Dr. med. R. Meyer	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+5,7	Ärztehaus	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+29	Gabriele Schmidt	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+10	Abdul Nattouf	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+26	Katrin Haase	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+1,2	Dr. med. S. Leo	Alexander-Puschkin-Platz 10a	Riesa	3058	3013
+86	Jugendcafé Riesa	Alexander-Puschkin-Platz 2	Riesa	3053	3016		www.outlaw-ggmbh.de/einrichtung/101
+86	Elbland Kunsthalle	Breite Straße 1	Riesa	3065	3021
+1	Zahnarztpraxis Andrea Kirsten, Anke Röthig			3055	3022			Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–12:00; Feiertag zu
+80	Filmpalast Capitol	Hauptstraße 72a	Riesa	3054	3039		http://riesa.filmpalast-kino.de
+38,57	Kanuheim SC Riesa	Elbstraße 14b	Riesa	3057	3088		www.sc-riesa.de/sport-im-verein/sportarten/kanu-drachenboot.html	Di, Do 19:00–20:00
+38,57	Riesaer Wassersportverein			3057	3095	03525 7738588	http://www.riesaer-wassersportverein.de
+50				3087	3830
+60	Schießstand Nünchritz			3093	3892		http://www.bsv-nueglau.de
+56	Reiterhof Roda	Grundstraße 1		3072	4156
+44				3085	4805
+56	Reitstall Petra Sachse			3169	48		www.reitstall-petrasachse.com
+53	Post SV Telekom Oschatz e.V.	Wellerswalder Weg 17	Oschatz	3179	1020		www.kugelblitzeoschatz.de
+60	Privilegierte Scheibenschützengesellschaft zu Oschatz 1537/1990 e.V.			3176	1039		www.pssg-oz.de
+66	Nudelmuseum Riesa	Merzdorfer Straße 21	Riesa	3169	2602
+24	Liepelt & Kretschmer			3201	2621	03525 732390		Nach Vereinbarung
+50				3196	2662
+45				3164	2798
+46				3163	2810
+44				3161	2813
+45				3159	2813
+22	Ärztehaus Riesa - Am Kutzschenstein			3154	2879	03525 732375	http://www.aerztehaus-riesa.de	Mo–Fr 7:00–19:00
+39	Bootshaus Kanusportverein Lok Riesa			3223	2899
+67	Hafenwächter			3195	2902
+39	Altes Bootshaus KSV Lok Riesa			3233	2902
+56	Kurze			3203	3050		rfv-bobersen.de
+23	Gemeinschaftspraxis Dr.Rösler/ Dr.Lüdecke			3206	3187		http://www.luedeckeundroesler.de	Mo 8:00–12:30, 14:00–18:00; Di 8:00–12:30; Do 8:00–11:00, 14:00–18:00; Fr 8:00–11:00
+1	Zahnarztpraxis Przybyl	Bahnhofstraße 53d	Glaubitz	3192	3696	035265 56930
+38,84	Sportfischerverein 1991 Nünchritz-Glaubitz	Bahnhofstraße 29	Glaubitz	3216	3727		http://www.sportfischerverein91.de
+23	Gauer			3236	3756			Mo 7:00–11:00; Di 7:00–11:00, 14:00–17:00; Mi 7:00–11:00; Do 7:00–11:00, 14:00–19:00; Fr 7:00–11:00; Feiertag zu
+24	Praxis für Physiotherapie Lippmann	Straße der Jugend 47	Glaubitz	3201	3809	035265 663822	www.physiotherapie-melanie-lippmann.de	Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+38	SV Einheit Glaubitz	Sageritzer Straße 34	Glaubitz	3210	3890
+40	Natur- und Waldbad Glaubitz			3199	3904	035265 61130	waldbad-glaubitz.de
+38,60	BSV Nünchritz/Glaubitz e.V.			3224	3949		http://www.bsv-nueglau.de
+60	Biathlon- und Schützenverein Nünchritz Glaubitz			3224	3953
+29	Podologische Praxis - Barfuss	Alte Schulstraße 11b	Wermsdorf	3267	62	034361 688899	barfuss-calbitz.de
+24	Physiotherapie Berger	Feldstraße 19	Zeithain	3328	3427	03525 761044
+38,41	SV Sachsen Zeithain			3297	3445	035265 760961	sachsen-zeithain.bplaced.net
+53,41	Sportplatz Zeithain			3295	3463
+86	Jugendclub Bauda	Am Kabinett 1	Großenhain	3253	4690	01638681132
+39	Sportzentrum am Wasserturm			3533	2195
+0,10	Kerstin Jeromin			3527	2226	035264 90240	www.arztpraxis-jeromin.de	Mo 8:00–11:30, 15:00–18:00; Di–Fr 8:00–11:30; Do 14:00–18:00
+66	Heimatmuseum			3541	2261		www.strehla.de/verzeichnis/visitenkarte.php?mandat=224469	Auf Nachfrage
+1	Harald Kassebaum			3510	2262	035264 90842	http://www.zahnarzt-kassebaum.de	Mo 8:00–12:00, 13:30–18:30; Mi 8:00–12:00; Do 13:15–19:00; Fr 8:00–12:00; Di 8:00–12:00, 13:15–18:00; Sa, So, Feiertag zu
+1	Dr. Markus Zaulig und Annett Küstermann			3518	2272	035264 90589	www.zahnarzt-zaulig.de	Mo 7:30–12:00, 14:00–19:00; Di 7:30–11:30; Mi 8:00–12:00, 13:00–16:00; Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00; Feiertag zu
+26	Therapie Team			3518	2273	035264123868
+23	Dipl.-Med. Reimar Kalkhof	Elbwinkel 35	Strehla	3460	2478
+66	Sächsisches Feuerwehrmuseum Zeithain	Abendrothstraße 12a	Zeithain	3496	3366	03525 7786287	www.feuerwehrmuseum-zeithain.de	Mi–So 10:00–15:00; nach Vereinbarung
+44				3549	3555
+1	Zahnarztpraxis Ronald Mai			3526	4958	03522 310914	www.mkg-mai.de
+46				3475	4987
+66	Bauernmuseum Zabeltitz	Hauptstraße 54	Großenhain	3543	4990	03522 502555	www.grossenhain.de/bauernmuseum.html	Apr–Okt: Di–Fr 10:00–12:30, 14:00–17:00; So, Feiertag 14:00–17:00
+38,60	Highlanderarmbrustschützen e.V.	Sommerseite 47a	Cavertitz	3587	442		http://www.highlanderschuetzen.de	Fr 18:00–20:00
+60	Strehlaer Schützengilde 1861 e.V.	Torgauer Straße 37		3639	2195		http://www.strehlaer-schuetzengilde.de
+38,60	Strehlaer SG 1861 e.V.	Torgauer Straße 37	Strehla	3641	2202		www.strehlaer-schuetzengilde.de
+44				3623	2234
+46				3628	2240
+40	Nixenbad Strehla			3627	2241			Di–So 12:00–19:00
+79	Freilichtbühne			3565	2243
+44				3625	2246
+64	Kleintierzoo Strehla	Schloßplatz	Strehla	3550	2248	035264 90268	www.strehla.de/seite/540858/kleintierzoo.html	Apr–Sep: Mo–Fr 10:00–17:00, Sa–So 10:00–18:00, Okt: Mo–So 10:00–17:00, Nov–März: Mo–So 10:00–16:00
+86	Jugendclub Görzig			3633	4693
+39	Motorsport und Trainingsgelände MSC Dahlen			3689	137
+60	Schießplatz Lichteberg			3742	776		http://www.schiessplatz-soernewitz.de
+44				3719	2276
+66	Begegnung an der Elbe			3733	2553
+56	Gestüt Sachsen	Gutshof 2	Cavertitz	3836	1261	034363 512 21	http://www.gestuet-sachsen.de
+38,41	Sportgemeinschaft Kreinitz			3766	2588
+46				3769	2590
+53	Kegelbahn Kreinitz			3762	2591
+39	Sporthalle Kreinitz			3763	2592
+38,39	Sportgemeinschaft Kreinitz e.V.			3769	2595		www.sg-kreinitz.de
+38,60	SV Frauenhain 1888 e.V.			3837	4891		www.schuetzenverein-frauenhain.de
+44				3755	4908
+46				3949	54
+56	Pferdehof Rohnstock	Friedensstraße 20	Cavertitz	3914	928	034363 51946	http://www.pferdehof-rohnstock.de
+53	Kegel-Böhme	Friedensstraße 22a	Cavertitz	3909	933	034363 51816
+0	Dr. Yvonne Schumann	Treptitzer Straße 9	Cavertitz	3894	1287		www.arztpraxis-cavertitz.de/startseite.html
+39	Sporthalle Cavertitz			3895	1298
+53	Kegelbahn			3904	4869
+40	Waldbad Schmannewitz		Dahlen	3963	48	034361 689789	www.heidestadt-dahlen.de/freizeit/waldbad-schmannewitz
+60	Schießanlage Gröditz			4047	4474
+53	Kegelbahn			4133	670
+46				4051	893
+67	Aussichtsturm Gohrischheide			4079	3618
+53,41	Sportzentrum "Am Eichenhain"			4124	4350
+38	Vereinshaus	Waldweg 3b	Gröditz	4108	4351
+0	Dr. med. Olaf Hußler	Am Bauhof 8 a	Gröditz	4100	4398	035263 459377
+24	Physio-Eck			4111	4406	035263 43700		Mo–Do 8:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+80	Castello Gröditz	Am Castello 3	Gröditz	4089	4429	035263 46960	www.castello-kino.de
+0	Dr. medic Ute Seeber-Hoppe	Hauptstraße 82	Gröditz	4158	4527
+46				4248	4884
+67	Hafenspitze			4327	2017
+46				4337	2081
+38,57	Ruderverein Mühlberg			4325	2099	035342 71263	www.rudervereinmuehlberg.de	Mo, Do ab 16:00; Mi ab 17:00
+48	Jahnplatz			4338	2145
+0	Dr. med. Roland Born			4318	2163	035342 483		Mo, Di 8:00–12:00, 17:00–19:00; Mi, Do 8:00–12:00; Fr 8:00–12:00, 14:00–16:00; Feiertag zu
+26	Praxis für Ergotherapie Brutz			4321	2237	035342 877787	therapieteam-brutz.de	Mo 8:00–19:00; Di 8:00–18:00; Mi, Fr 8:00–15:00; Do 8:00–16:00; Feiertag zu
+0,10	Hausarztpraxis Bönisch	Am alten Gut 1	Mühlberg/Elbe	4333	2242	035342 481		Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 14:30–17:30; Sa, So, Feiertag zu
+24	Praxis für Physiotherapie Noack	Kuhnerseestraße 6	Mühlberg/Elbe	4330	2258	035342 70128
+0	Dr. med. Barbara Peters	Boragker Straße 22	Mühlberg/Elbe	4334	2265	035342 288		Mo 8:00–11:00, 16:00–18:00; Di 16:00–18:00; Mi–Fr 8:00–11:00; Feiertag zu
+44				4319	2294
+39	Sportzentrum Mühlberg			4386	2140
+24	Christiane Brutz			4351	2155
+60	Königlich privilegierte Schützen-Gilde Mühlberg/Elbe			4396	2157		kpsgm.de
+60	Schiessstand KPSGM			4396	2158		kpsgm.de
+1	Marika Kinne			4351	2175	035342 71969		Mo, Mi 8:00–12:00, 14:00–17:00; Di 8:00–12:00; Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 14:00–16:00; Feiertag zu
+66	Mühlberg 1547	Klosterstraße 9	Mühlberg/Elbe	4359	2175	035342 837000	www.muehlberg-elbe.de/verzeichnis/visitenkarte.php?mandat=40370	Apr–Sep Di–So 11:00–18:00; Jan–März, Okt–Dez Di–So 10:00–17:00; Feiertag zu
+33	Körper Formen			4350	2182			Nach Vereinbarung
+10	Frau Dr. Bönisch	Altstädter Markt 6	Mühlberg/Elbe	4356	2182	035342 481		Mo–Fr 7:30–13:00; Di, Do 7:30–13:00, 14:00–18:00
+38	Sportgemeinschaft Kröbeln	Riesaer Straße 20	Bad Liebenwerda	4428	3658
+67	Feuerschutzturm Puschwitz			4544	725
+67	Elbkai Brottewitz			4595	2028
+39	SG "Röder 20“ Saathain			4624	4680
+52,53	Heidebowling	Dorfallee 11	Belgern-Schildau	4719	70	034221 62345	www.erlebnisdorf-taura.de/bowlingbahn/	Di–Sa ab 17:00; So nach Vereinbarung; Mo zu
+66	Dorfmuseum	Dorfallee 3	Belgern-Schildau	4723	72		www.erlebnisdorf-taura.de/unser-dorf/das-dorfmuseum/
+23	MR Dr. med. Dietel			4684	2945
+86,66	Kulturscheune			4685	2958
+38,60	Privilegierten Schützengilde Belgern 1478 e.V.			4828	871		http://psg-belgern.npage.de
+0	Praxis am Röhrweg | Zweigpraxis Belgern	Torgauer Straße 3A	Belgern-Schildau	4832	1196	034224 390822	www.praxis-torgau.de	Mo 8:00–14:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00; Fr 8:00–12:00
+66	Stadt- u. Heimatmuseum Belgern			4825	1262
+67	Elbblick			4836	1308
+57	Seesportclub Belgern/Torgau e.V.			4769	1340
+39	SV Diana Haida			4770	4727
+44				4947	201
+39	Rolandstadion Belgern			4879	1241
+38	Vereinsheim SV Roland Belgern e.V.	Am Sportplatz 2		4870	1244
+46	Beachvolleyball			4889	3327
+44				4902	3353
+68	Erholungsbad Mehderitzsch			4954	195
+46				4951	207
+0	Dr. med. Gudrun Ruhland Ärztin für Allgemeinmedizin	Markt 3	Mühlberg/Elbe	4979	2279

@@ -160,9 +160,11 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
     @Published var denied = false
     @Published var failed = false
     private let lm = CLLocationManager()
+    /// Erst nach `request`. iOS meldet die Erlaubnis schon beim Öffnen der Seite, dann soll noch niemand geortet werden.
+    private var wanted = false
     override init() { super.init(); lm.delegate = self; lm.desiredAccuracy = kCLLocationAccuracyHundredMeters }
     func request() {
-        failed = false
+        failed = false; wanted = true
         if lm.authorizationStatus == .notDetermined { lm.requestWhenInUseAuthorization() }
         lm.requestLocation()
     }
@@ -173,7 +175,7 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         denied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
         if denied { failed = true }
-        if m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways { m.requestLocation() }
+        if wanted, m.authorizationStatus == .authorizedWhenInUse || m.authorizationStatus == .authorizedAlways { m.requestLocation() }
     }
 }
 
@@ -226,7 +228,8 @@ struct RoutesView: View {
             }
             .refreshable { await load() }
         }
-        .onAppear { loc.request() }
+        .onAppear { if cloud.loggedIn { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
+        .onChange(of: cloud.loggedIn) { on in if on { loc.request() } }
         .onChange(of: loc.coord?.latitude) { _ in Task { await load() } }
         .sheet(item: $selected, onDismiss: { Task { await load() } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
@@ -316,7 +319,7 @@ struct RouteDetail: View {
                         if let r = route.rating { Text(String(format: "Ø %.1f", locale: german, r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
                     }
                     SectionTitle(text: "Bestenliste")
-                    if ranks.isEmpty { Text("Noch keine Zeiten. Hol dir den Rekord!").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
+                    if ranks.isEmpty { EmptyNote("Noch keine Zeiten. Hol dir den Rekord!") }
                     ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
                         HStack {
                             Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)
@@ -343,7 +346,7 @@ struct RouteDetail: View {
             stars = await cloud.myRating(route.id)
         }
         .fullScreenCover(isPresented: $go, onDismiss: { Task { ranks = await cloud.routeLeaderboard(route.id) } }) {
-            RunView(follow: route, followPoints: points).environmentObject(w).environment(\.palette, pal)
+            RunView(follow: route, followPoints: points).clockVeil().environmentObject(w).environment(\.palette, pal)
         }
     }
 }

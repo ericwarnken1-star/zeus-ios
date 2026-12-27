@@ -1,0 +1,374 @@
+56	Stall Wessmann			50	4059
+46				53	1934
+66	Heimathaus	Hauptstraße 77a	Wietmarschen	65	2298
+63	MFC Phoenix Lohne e.V.			130	2422		www.phoenix-lohne.de
+57,60,34	FREY			114	3010		frey-lingen.de
+1	Pulsfort			108	3183
+23	Dr. med. Christian Dickopp Stefan Oschika			63	3204
+46				139	3410
+45				138	3414
+42	PadelCity Lingen	Hohenfeldstraße 33	Lingen (Ems)	93	3415		www.padelcity.de
+23	MediClin Hedon Klinik	Hedonallee 1	Lingen (Ems)	120	3581	0591 918 0	www.mediclin-hedon-klinik.de
+39	Sporthalle der Sünte-Marien-Schule	Kolpingstraße 15	Wietmarschen	219	1305
+1	Zahnwelt Dr. von der Haar	Lingener Straße 26	Wietmarschen	196	1334
+56	Reithalle			188	1599
+67	Vogellehrstand			180	2610
+38,57	Kanu Club Ems Lingen			247	2966
+51	BMX Track / Pumptrack			176	2968
+36				193	2974
+78	Kulturforum Sankt Michael	Langschmidtsweg 66a	Lingen (Ems)	181	3044
+40	Linus Lingen	Waldstraße 31	Lingen	169	3073		www.linus-lingen.de	Mo–Sa 9:00–21:00; So, Feiertag 9:00–19:00
+40,37	Linus			169	3081
+38,57	Lingener Rudergesellschaft			241	3090
+38,57	ESV Vereinsheim	Jahnstraße 14	Lingen (Ems)	219	3094		http://www.esv-lingen.de
+38,57	GTRV Lingen	Jahnstraße 14	Lingen (Ems)	217	3094		www.gtrv1880.de
+1	Implantatzentrum Emsland	Pestalozzistraße 1b	Lingen (Ems)	246	3103		implantatzentrum-emsland.de
+78	Alter Schlachthof	Konrad-Adenauer-Ring 40	Lingen (Ems)	241	3112		www.alterschlachthof.de
+23	Medicus Wesken Gesundheitszentrum	Am Wall Süd 20	Lingen (Ems)	234	3120		www.mwg-lingen.de
+1	Zahnärzte Korves	Neue Straße 7	Lingen (Ems)	207	3150		www.zahnarzt-korves.de
+33	EASYFITNESS	Große Straße 14-16	Lingen (Ems)	230	3153	0591 14204596	easyfitness.club/studio/easyfitness-lingen/	Mo–Fr 7:00–22:00; Sa–So 9:00–19:00
+22	Bonifatius Hospital	Wilhelmstraße 13	Lingen (Ems)	245	3153	0591 910 0	www.bonifatius-hospital-lingen.de	Immer offen
+75	Tanzschule Jobmann	Lindenstraße 11	Lingen (Ems)	167	3156
+72	Stadtbibliothek Lingen	Karolinenstraße 10	Lingen (Ems)	236	3171		www.lingen.de/tourismus-freizeit-kultur/stadtbibliothek/stadtbibliothek.html	Di–Fr 10:00–18:00; Sa 10:00–13:00
+78	TPZ Lingen	Universitätsplatz 5-6	Lingen (Ems)	234	3175	0591 916630	www.tpzlingen.de
+79	Lingener Marionettentheater	Universitätsplatz 5-6	Lingen (Ems)	233	3177		www.marionettentheater-lingen.de
+78	Kunstschule Lingen	Universitätsplatz 3	Lingen (Ems)	233	3181		kunstschulelingen.de
+77	vhs lingen	An der Kokenmühle 7	Lingen (Ems)	177	3187
+80	Central-Kino	Marienstraße 8		213	3191
+1	K. & R. Goldschmidt			229	3191
+66	Kutscherhaus			233	3199			Di–Fr 14:30–17:30
+50				161	3200
+66	Emslandmuseum Lingen			232	3203	059147601	emslandmuseum.de	Di–So 14:30–17:30
+75	Tanzgalerie Lorenz	Bernd-Rosemeyer-Straße 10	Lingen (Ems)	215	3227
+72	Bibliothek Campus Lingen			201	3230		www.bib.hs-osnabrueck.de/de/organisation/bibliothek-campus-lingen/	Mo–Fr 8:00–20:00, Sa 10:00–14:00
+6	Augen-Zentrun-Nordwest, Augenpraxis Lingen	Georgstraße 29	Lingen (Ems)	220	3289		www.augen-zentrum-nordwest.de
+1	Haase & Niemann			164	3380
+33	BeFit	Unter den Eichen 2	Lingen (Ems)	171	3452
+56	Reit- und Pensionsstall Strodt	Schulstraße 5	Lingen (Ems)	182	3560		www.reitstall-strodt.de
+46				264	1238
+39	Sportgelände SV Wietmarschen			264	1255
+38,42	Vereinsheim Tennis			261	1264
+38	SV Wietmarschen Vereinsheim			274	1275
+75	Tanzschule Klaus Exler	Meppener Straße 76	Lingen (Ems)	313	3090
+35	Masao-Grappling	Meppener Straße 57	Lingen (Ems)	305	3112		www.masao-grappling.de
+79	Theater an der Wilhelmshöhe	Willy-Brandt-Ring 44	Lingen (Ems)	287	3171	0591 9144411
+23	Ärztehaus	Klasingstraße 11	Lingen (Ems)	251	3176
+80	Filmpalast CineWorld	Willy-Brandt-Ring 40	Lingen (Ems)	283	3184	0591 9661600	www.kino-lingen.de	Mo–Mi ab 16:30; Do–So ab 14:00
+87	Deutsches Rotes Kreuz OV Lingen e.V.	Clara-Eylert-Straße 6	Lingen (Ems)	285	3357		www.drk-lingen.net
+24,30	Naturheilpraxis Hofschröer Physiotherapie	Spessartstraße 3	Lingen (Ems)	311	3448
+44				310	3692
+46				332	3692
+24	Physio Praxis Gauerbach	Jägerplatz 6		287	3692	0591 62288
+50				329	3699
+45				321	3699
+44				326	3700
+36				325	3702
+55	Golfclub Emstal e.V.	Beversundern 3	Lingen (Ems)	375	2765		www.gc-emstal.de
+24	Physio Wigger Therapie & Training	Meppener Straße 143	Lingen	373	2990		www.physiowigger.de
+42	Tennishalle	Waldstraße 102A	Lingen (Ems)	360	3197
+46				354	3401
+33	INJOY Lingen			406	3468		www.injoy-lingen.de/fitnessstudio-lingen.html
+42	Tennisanlage SV Concordia Langen			401	4623
+41	Sportplatz SV Concordia Langen			400	4629
+73	Haus der Musik	Bawinkeler Straße 2	Langen	412	4686
+63	MFC Lingen e.V.			534	2414		mfc-lingen.de
+67	Aussichtsturm "Große Brögberner Teiche"			516	3975
+46				492	4755
+39	Mehrzweckhalle Füchtenfeld			586	1160
+46	Beach Volleyballfeld FSV Füchtenfeld			593	1205
+60	Schützenverein Eintracht Brögbern			600	3713
+87	Heimathaus Brögbern	Duisenburger Straße 30	Lingen (Ems)	593	3719
+67	Aussichtsturm Wietmarscher Moor			674	1091
+41	SV Holthausen-Biene eV			690	2643
+23	Ärztezentrum Holthausen-Biene	Am Treffpunkt 7	Lingen (Ems)	682	2882	0591 963930	www.praxis-am-treffpunkt.de
+38,41	SV Victoria Gersten 1947 e.V.	Bregenbecker Straße 4	Gersten	736	4868
+39	Turnhalle	Bregenbecker Straße 2	Gersten	714	4914
+87	Heimatverein			706	4963
+67	Blick zum Biener See			787	2957
+40	Schwimmhalle			903	2297
+39	Gummi-Fußballplatz			909	2297
+39	Laufbahn			907	2299
+23	Ärztehaus Geeste	Meppener Straße 3	Geeste	901	2303
+38,58	Tauchclub Hydra Lingen			938	2723		tauchclub-hydra-lingen.de
+50				925	2875
+38	Vereinshaus	Bawinkeler Straße 1	Lingen (Ems)	854	3672
+39	Sportgelände Clusorth Bramhar			858	3678
+46				859	3682
+67	Blick ins Moor			960	64
+67	Aussichtsplattform Geestmoor	Twister Straße		1033	1729
+84	Angelsportverein Geeste			1016	2661		http://www.angelsportverein-geeste.de
+45				956	2753
+52				955	2754
+67	Aussichtspunkt am Biotop			977	2929
+72	Bücherei			1021	3156
+38,56	Vereinsgelände Reit- und Fahrverein Bawinkel und Umgebung e.V.			1012	3989		www.rvbawinkel.de
+50				985	3990
+46				980	4001
+44				1013	4023
+38	Vereinshaus am Sportplatz	Am Sportplatz 25	Bawinkel	997	4027
+52				1080	2717
+46				1084	2729
+52				1112	3140
+39	Fußballplatz			1098	3142
+66	Emsland Moormuseum	Geestmoor 6	Geeste	1222	1840	05937 709990	moormuseum.de	Mo zu; Di–So 10:00–18:00
+39	Eschpark Groß Hesepe			1249	2314
+38	SV Groß Hesepe 1923 e.V.			1248	2316
+60	Schützenverein St. Hubertus	Telgweg	Geeste	1229	2341
+38,41	SV Grenzland Twist 1948 e.V.			1329	539		sv-grenzland-twist.de
+23	Gemeinschaftspraxis Gregor Kuba und Dr. med. Jan Kahrs	Georgstraße 8	Twist	1332	592
+1	Dr. Große-Brauckmann und Dr. Ebling	Rooskens Kamp 4	Twist	1331	597
+1	H+H Dentalstudio	Meppener Straße 125	Geeste	1271	2352
+24	Physiotherapie Groß Hesepe	Meppener Straße 121a	Geeste	1260	2356
+44				1289	4139
+48	Turnhalle Twist-Bült			1372	604
+60	Schützenverein I. Kompanie			1408	681
+72	St. Ansgar	Ansgarstraße 18	Twist	1358	1023
+40	Hallenbad Twist	Am Hallenbad 1	Twist	1470	885
+66	Erdöl-Erdgas-Museum Twist	Flensbergstraße 13	Twist	1480	935	05936 9330 0	erdoel-erdgas-museum-twist.de	Di–So 14:00–18:00
+23	Dr. med. Jun-Young Jung	An der Apotheke 5	Twist	1456	997
+39	Vereinsgelände SF Schwefingen			1465	2727
+46				1513	4640
+46				1645	1663
+56	Reithalle			1634	2843
+39	Sportparc Emsland			1615	2845
+39	Vereinsgelände SV Teglingen			1574	3200
+77	VHS Kreativ-Schule Teglingen	Teglinger Hauptstraße 18	Meppen	1581	3443	05931 9989790	www.vhs-meppen.de/chancen-foerdern/
+87	St. Antonius Verein Bückelte e. V.			1581	4215		bueckelte.de
+57	Kajak Verleih Hasetour	Tönjesstraße 2	Haselünne	1588	4350		www.hasetour.de
+67	XXL Bank			1691	955
+44				1656	1670
+30	Heilpraktikerin			1695	1682
+60	Schützenverein Rühle 1930 e.V.	Am Schützenplatz 2,4	Meppen	1671	2430		www.schuetzenverein-ruehle.de
+87	DRK Ortsverein Meppen e.V.	Junkersstraße 8	Meppen	1679	2969
+23	Dr. Pohlmann	Schwefinger Straße 36	Meppen	1714	2977
+57	Ferienhof Seitz	Schulstraße 3	Haselünne	1739	3971		www.emsland-ferien.com
+38,41,34	SV Grün Weiß Lehrte 1946 e.V.	Schulstraße 13	Haselünne	1738	4010
+44				1721	4346
+44				1723	4747
+40	Hallenbad Haselünne			1706	4784
+40	Freibad Haselünne	Am Sportzentrum 3	Haselünne	1669	4802		www.baeder-haseluenne.de
+45				1689	4823
+22	St.-Vinzenz-Hospital Haselünne			1709	4823	05961 503 0	www.niels-stensen-kliniken.de/st-vinzenz-hospital.html	Immer offen
+50				1687	4825
+46				1688	4827
+66	Heimatmuseum Haselünne	Lingener Straße 30	Haselünne	1682	4834		www.heimatverein-haseluenne.de
+87	Heimatverein Haselünne e.V.	Lingener Straße 30	Haselünne	1681	4837		www.heimatverein-haseluenne.de
+60	Schützenhaus an der Lingenerstraße	Friedrich-Berentzen-Weg 4	Haselünne	1691	4839
+38,60	SBS Haselünne	Friedrich-Berentzen-Weg 4	Haselünne	1691	4842		sbs-haseluenne.de
+6	Christine Münster - Fachärztin für Augenheilkunde	Hasestraße 27	Haselünne	1734	4865	05961 94320	http://www.hasemed.de/html/augenarzt-munster.html	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 10:00–12:00
+80	hASETOR	Hasestraße 22	Haselünne	1728	4868		www.hasetor.de
+77	VHS Meppen, Standort Haselünne	Am Wasserturm 5	Haselünne	1743	4872	05961 9161373	www.vhs-meppen.de
+72	Katholische Öffentliche Bücherei	Krummer Dreh 21	Haselünne	1726	4878
+78	Alte Klosterkirche			1748	4890		haseluenne.de/index.php/sehenswertes-stadt/106-alte-klosterkirche
+44				1674	4913
+44				1702	4915
+3	Annika Grabbe / Nora Koßnik			1749	4958			Mo–Di 9:00–12:00, 15:00–18:00; Mi, Sa–So, Feiertag zu; Do 9:00–12:00, 15:00–19:00; Fr 9:00–15:00
+32	Doris Aufgebauer			1749	4958	05961 957737		Mo, Do 15:00–18:00; Di 9:00–12:00, 16:00–18:00; Mi, Sa–So, Feiertag zu; Fr 9:00–12:00
+38,57	Bootsclub Haselünne e.V.	Am See 1a	Haselünne	1705	4983		bch-ev.de
+39	Sportplätze VfL Emslage			1799	2356
+87	Deutsches Rotes Kreuz Kreisverband Emsland e.V. Geschäftsstelle Meppen	Dalumer Straße 17	Meppen	1794	2826		www.drk-emsland.de
+38,41	Sportverein Concordia Schleper	Neuer Kamp	Haselünne	1837	4350	05961 4635	http://www.concordia-schleper.de
+44				1833	4500
+44				1805	4558
+60	Schützenverein Haselünne-West e.V.	Hudener Weg 10	Haselünne	1791	4576		www.sv-haseluennewest.de
+0	Praxis am Gutshof Adelheid Witschen	Am Schullenriedengraben 17	Haselünne	1832	4652	05961 9577420	praxis-am-gutshof.de	Mo, Di, Do 8:30–12:30, 15:00–17:00; Mi, Fr 8:30–12:30; nach Vereinbarung
+44				1753	4737
+38,60	Schützenverein Haselünne Stadtmark e.V.	Stadtmark 1	Haselünne	1844	4738		schuetzenverein-haseluenne-stadtmark.de
+44				1807	4770
+23	Dr.med. Maria Siemer	Holzbaumweg 6a	Haselünne	1750	4797	05961 6333	http://www.dr-med-mariasiemer.de
+66	Brennereimuseum Haselünne	Bahnhofstraße 60	Haselünne	1756	4848		www.berentzen-hof.de/fuehrungen-und-touren/
+33	Fitness & Gesundheit	Meerstraße 16	Haselünne	1775	4912		hiermachtgesundheitspass.de/content/studios/studio-haseluenne-meerstrasse/	Mo, Mi, Fr 9:00–21:30; Di, Do 9:00–12:00, 15:00–21:30; Sa 9:00–12:00; So 16:00–19:00
+1	Zahnarzt	Schullendamm 65	Meppen	1914	2720
+6	Augen-Zentrun-Nordwest, Augenpraxis Meppen	Marienstraße 1-3	Meppen	1920	2737		www.augen-zentrum-nordwest.de
+39	BBS-Sporthalle	Nagelshof 70	Meppen	1894	2843
+46				1916	2847
+39	Stadtsporthalle	Nagelshof 63	Meppen	1898	2852
+40	Emsbad Meppen			1915	2856			Mo–Fr 6:00–8:00, Mo, Di 15:00–20:00, Mi, Do 15:00–21:00, Fr 14:00–21:00, Sa 10:00–17:00, So 10:00–18:00
+40	Emsbad	Nagelshof 60	Meppen	1908	2857		www.emsbad-meppen.de
+50	Skatepark Meppen			1894	2863		www.meppen.de/portal/seiten/skatepark-900000067-24701.html
+78	JAM - Jugend und Kulturzentrum	An der Bleiche 3		1920	2866	05931 153 430	jam-meppen.de	Mo–Do 14:00–19:00; Fr 14:00–21:00; Mo–Fr 8:00–12:30 offen nur Büro
+72	Stadtbücherei KÖB	Domhof 12	Meppen	1896	2915			Mo, Mi–Fr 13:00–18:00; Di 8:00–13:00; So 10:00–12:00
+66	Stadtmuseum Arenberg'sche Rentei	Obergerichtsstraße 14	Meppen	1926	2926
+22	Krankenhaus Ludmillenstift	Ludmillenstraße 4-6	Meppen	1887	2929		www.ludmillenstift.de
+39	Sporthalle Windthorst-Gymnasium			1917	2935
+79	Theater Meppen	Theaterplatz 1	Meppen	1901	2936
+77	Volkshochschule	Freiherr-vom-Stein-Straße 1	Meppen	1921	2987
+39	Turnhalle am Hasebrink			1926	2988
+38,57	Argonauten Ruderclub e. V.	Am Nachtigallenwäldchen 20	Meppen	1873	2994	05931 4988539
+1	Zahnärzte am alten güterbahnhof			1946	3002		http://www.zahnaerzte-meppen.de	Mo–Di 7:00–20:00; Mi 7:00–15:00; Do 7:00–19:00; Fr 7:00–13:00
+46				1864	3041
+66	Stadtmuseum Meppen	An der Koppelschleuse 19A	Meppen	1870	3059	05931 153410	www.emsland.com/poi/stadtmuseum-meppen	Di–Sa 14:00–18:00; So 11:00–18:00
+66	Museen an der Koppelschleuse	An der Koppelschleuse 19A	Meppen	1869	3060			Di–Sa 14:00–18:00; So 11:00–18:00; Mo zu
+66	Emsland Archäologie Museum	An der Koppelschleuse 19a	Meppen	1870	3061		www.archaeologie-emsland.de	Di–Sa 14:00–18:00; So 11:00–18:00; Mo zu
+68	Hasestrand			1895	3291
+67	Biberturm			1865	4024
+44				1904	4309
+39	Vereinsgelände VfL Emslage			1957	2251
+39	Waldstadion	Versener Straße 69	Meppen	2035	2573
+38	Sportverein Union Meppen 1947 e.V.	Versener Straße 69	Meppen	2039	2577		www.sv-union-meppen.de
+45				2035	2585
+46				2033	2587
+24	PhysioAktiv	Sanddornstraße 5a	Meppen	1987	2650
+0,10,11,25	Praxis an der Ems	Am Stadtforst 22	Meppen	1984	2705			Mo–Fr 8:00–12:00, Mo–Di 16:00–18:00, Do 16:00–18:00
+42	Tennisanlage Union Meppen	Am Stadtforst 35	Meppen	2000	2717	05931 8270	www.sv-union-meppen.de/index.php/tennis.html
+79	Emsländische Freilichtbühne Meppen	Berghamsweg 20	Meppen	2047	2770	05931 12825	www.freilichtbuehne-meppen.de
+1	Dr. Alexander Hoffmeister	Esterfelder Stiege 75	Meppen	1996	2805	05931 16588
+1	Dr. med. dent. Marco Rodekirchen	Schützenstraße 56	Meppen	2004	2911		rodekirchen.com
+1	Hans-Carl Bode			1965	2921	05931 6473		Mo–Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 9:00–12:00
+86	Evangelischer Jugenddienst	Schützenstraße 16	Meppen	1963	2926	05931 8816518	www.ejeb.de
+80	Kino Germania Lichtspiele	Bahnhofstraße 9-11	Meppen	1952	2945		kino-meppen.de
+39	Sporthalle 2			2038	2947
+39	Sporthalle 1			2037	2962
+1	Kindler			1958	2964
+73	Sommer Musikschule			1951	2983		www.musikschule-sommer.de	Mo–Fr 6:30–13:00, 14:30–17:00; Sa 6:30–12:00
+73	Musikschule Hugenberg			1991	3017	05931 4999473	http://hugenberg-musik.de	Mo–Fr 9:30–12:00, 14:30–19:00
+39	Vereinsgelände SV Bokeloh			1962	3402
+60	Schützenverein St. Vitus Bokeloh e.V.			1986	3442		http://xn--schtzenverein-bokeloh-bic.de
+66	Alte Schule Bokeloh	Am Kirchberg 4	Meppen	1957	3469		www.meppen-tourismus.de/reiseangebote/basispaket-bausteine/historische-schulstunde/
+63	Modellflugplatz Haselünne			1981	4470
+41	TSV 1924 Schöninghsdorf			2068	970
+46				2137	2272
+60	Schützengilde Vormeppen 1956 e.V.			2052	3076
+56	Albers Ulmenhof - Freizeitreiter	Ulmenhof 1	Meppen	2093	3420	05931 87727272	http://www.albers-ulmenhof.de
+44				2097	4251
+44				2115	4761
+38	Sportverein Hülsen-Westerloh	Am Sportplatz 2	Haselünne	2100	4773
+38	SpVgg Hülsen-Westerloh 1970 e.V.	Am Sportplatz 2	Haselünne	2101	4775
+23	Dr. med. Haagsma	Franziskusstraße 31		2155	995	05935 248	www.praxishaagsma.de
+38,60	Bürgerschützenverein Versen			2171	2314
+45				2243	2896
+86	Jugendheim Westerloh	Am Jugendheim 5	Haselünne	2339	4889		www.pghl.de/einrichtungen.html
+39	SV Hemsen			2372	2800
+41	Vereinsgelände SV Hemsen			2362	2826
+41	Vereinsgelände SC Apeldorn			2427	3949
+60	Schützenhalle Wesuwemoor			2510	1044
+66	Imkermuseum			2525	1316
+60	Schützenverein St. Georg Wesuwe-Siedlung			2543	1557
+24	Nieters-Büscher Ulrike Krankengymnastik Physiotherapie			2462	4008
+78	Förderverein Kunstkreis Haren e. V.			2558	1453
+38,41	Vereinsheim FC Wesuwe			2597	2072
+45				2574	2074
+38,42	Tennisabt. FC Wesuwe			2568	2085
+60	Schützenverein St. Hubertus Wesuwe			2627	2107
+24	Johannes Wilken			2567	2117
+23	Drs. Tuinhof u. Meinte Dr. Saskia Tuinhof-Schwering	Wesuweer Hauptstraße 26	Haren (Ems)	2605	2128
+39	Circuit Meppen			2574	2813		circuitmeppen.driving-fun.com
+87	Heinmathaus Berßen	Schulstraße 4	Klein Berßen	2680	4631
+38	Berßener Sport und Schießhaus	Zum Sportzentrum 6	Klein Berßen	2684	4738
+60	Sport- und Schützenhaus	Zum Sportzentrum 6	Groß Berßen	2686	4738
+46				2772	1168
+31	Knethus			2785	1178			Mo–Do 9:00–12:00; Feiertag, Mi zu; Fr 15:00–18:00; Sa 9:30–12:00
+55	Golfclub Gut-Düneburg			2803	2040
+41	TUS Haren			2848	2331
+41	Vereinsgelände SV Eintracht Emmeln			2837	2858
+0	Allgemeinmedizin Vähning	Wacholderweg 15	Haren (Ems)	2813	3008
+44				2888	1902
+80	Dankernkino	Schloßallee 12		2945	1986			Feiertag, Mo–So 15:00–22:00
+54	Dankern Minigolf			2943	2009			Mo–Sa 9:00–17:00; Feiertag, So 10:00–17:00
+40	Spaßbad Topas	Am Tiergarten 1	Haren (Ems)	2932	2025	05932 72230	schloss-dankern.de/spassbad-topas/	März–Okt Mo–So 10:00–20:00
+72	KÖB Herz-Jesu Altharen	Adenauerstraße 41	Haren (Ems)	2891	2193		www.etwah.de/altharen/bucherei	Mi 16:00–17:00; So 11:00–12:30
+45				2882	2234
+40	Harkske Badehuus	Am Sportzentrum 1	Haren (Ems)	2878	2348
+41,48	Emsparkstadion			2875	2368
+45				2889	2392
+44				2901	2398
+66	Schifffahrtmuseum			2884	2435		www.heimatverein-haren.de/schifffahrtsmuseum/	Di–Sa 14:00–17:00; So 15:00–18:00
+57	Wassersport Haren e. V.			2853	2463
+66	Inselmühle	Inselmühle 19	Haren (Ems)	2948	2473			Mi–Do 10:00–13:00; So 14:00–17:00
+66	Amisia Anleger			2886	2475
+87	Klangkultur Emsland e.V.	Oststraße 19		2889	2526
+87	AREA 65	Gerhard-Book-Straße 3		2862	3016
+50				2910	4305
+60	Haus der Vereine	Schützenstraße		2910	4309
+38,60	Schützenverein Stavern e.V			2909	4311
+60	Tonstaubenstand			3039	1605
+62	Emslandring Dankern	Am Flugplatz 1	Haren (Ems)	3027	1645	05932 69518	emslandring.de
+39	Emslandring Dankern Crossbahn	Am Flugplatz 1	Haren (Ems)	3036	1647	05932 69518	emslandring.de
+68	Sanddüne			2955	1915
+57	Tretbootverleih			2963	1924
+40	Freibad			2958	2014			Feiertag, Mo–So 10:00–18:00
+65	Schloss Dankern	Dankern 1	Haren (Ems)	2957	2029	05932 72230	schloss-dankern.de	März–Okt Mo–So, Feiertag 10:00–18:00
+53	Sportsbar			2952	2051
+54	Minigolf			2955	2058
+39	SuperBowl Haren (Ems)	Boschstraße 13	Haren (Ems)	2956	2168	05932 5004440
+66	Mühlenmuseum Haren			3025	2281
+38	DLRG Ortsgruppe Haren e.V.			3001	2398
+56	Reiterhof Lüssing			3009	2686
+38	SV DJK Tinnen	Lohkamp 10	Haren (Ems)	2977	3263		www.djk-tinnen.de
+56	Reithalle Rütenbrock			3190	1216
+56	Reit - und Fahrverein Rütenbrock u.U. eV	Peterdose-Ost 6	Haren (Ems)	3191	1216		www.ruf-ruetenbrock.de
+39	Freizeitgelände Casper Gerd			3191	1233
+72	Bonifatiushaus	Dorfstraße 85	Haren (Ems)	3177	1367
+42	Tennishalle Erika			3245	1383
+60	Schützenhalle Altenberge/Erika			3240	1429
+66	Heimathof Altenberge			3182	1441
+0	Arztpraxis Kartzinski			3289	1419		www.hausarztpraxis-haren-west.de
+56	Reiterhof Klein Rohe			3311	2990		www.klein-rohe.de
+0	Arztpraxis Olschewski			3372	1010
+1	Zahnarztpraxis Stephan Rusch und Partner			3369	1015
+66	Heimathaus Rütenbrock	Rütenbrocker Hauptstraße 61	Haren (Ems)	3355	1019
+39	Sporthalle Rütenbrock			3358	1039
+64	Oberlangener Schafstall			3424	2227
+56	Pony und Ferienhof Gerdes			3527	2692		www.ponyhof-gerdes.de
+46				3536	2830
+38,41	Fußballverein RASPO Lathen	Meppener Straße 25	Lathen	3544	3181
+56	Reithalle			3520	4844
+72	Katholische öffentliche Bücherei	Burgstraße 18		3622	3119	05933 9247753		Mo 18:30–20:00; Mi 9:30–11:30; Do 15:00–17:30; So 10:00–12:00
+1	Ernst Joachim Gödicke	Hauptstraße 10		3628	3141	05933 4747
+23	Drs. Elisabeth Rolfes	Hauptstraße 11	Lathen	3628	3151			Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 16:00–18:00
+1	Sandra Althüser	Emsstraße 4		3638	3151	05933 649659		Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00
+10	Dr. Karl Gustav Frerker	Große Straße 3	Lathen	3618	3153
+1	Paul Otten	Marktstraße 4		3610	3165	05933 1256
+19	Dr. Iris Belke			3613	3165
+24	Wolter Maat			3604	3169	05933 4911	medifitpunktlathen.de
+10	Dr. Klaus Schneckenberger	Eschring 10	Lathen	3587	3187
+24	Christian Tiaden	Große Straße 38	Lathen	3612	3195
+1	Dr. Gabriele Raess-Blaser	Bahnhofstraße 37		3603	3212	05933 263
+60	Schützenplatz			3580	3430
+38,60	Schützenverein Lathen-Dünefehn e.V.	Kanalstraße 63	Lathen	3579	3432		www.schuetzenverein-duenefehn.de
+52				3603	3689
+46				3701	1786
+66	Miniwelten Lathen	Feldkoppel 17	Niederlangen	3709	2341		www.miniwelten-lathen.de	So 14:30–17:30
+44				3673	3175
+44				3665	3175
+45				3659	3180
+40	Freibad Lathen			3678	3188
+50				3712	3274
+69	Sprungfrei	Gerhard-Hugenberg-Straße 9	Lathen	3742	3408	05933 9244870	sprungfrei.de
+66	Transrapid 07			3709	3491		fv-transrapid.de
+52				3931	2991
+52				4006	1673
+56	Reitplatz			4034	1679
+56	Reit – und Fahrverein Walchum/Sustrum-Moor			4052	1704	05939 8944	http://www.rufwsm.de
+39	Neuer Sportplatz			4207	4014
+46				4289	1945
+67	Transrapid Besucherhügel			4309	3683
+67	Transrapid			4309	3694
+72	Bücherei	Zum Turm 5	Wippingen	4270	4071
+60	Schützenverein Ahlen e.V.	Pollertstraße 3		4376	3329
+44				4364	3380
+45				4364	3381
+50				4588	3157
+56	Reitverein Dörpen u. Umgebung	Am Sportpark 12	Dörpen	4606	3160
+52	Bouleplatz Dörpen			4617	3229
+24,26	Ergotherapie und Handrehabilitation Tanja Jünemann	Bachstraße 77	Dörpen	4580	3323	04963 917090	www.juenemann-ergotherapie.de
+44				4611	3325
+45				4612	3326
+50				4578	3347
+60	Schützenhaus Schützenverein St. Michael Neudersum	Neudersumer Straße 21	Dersum	4676	2357
+23	Ärztehaus			4660	3235
+46				4675	3291
+78	Jugendtreff	Schulstraße 2	Dörpen	4674	3297
+40	Dünenbad	Schulstraße 12		4683	3315
+39	Sporthalle	Schulstraße 8	Dörpen	4676	3316
+60	Bürgerschützenverein Dörpen e.V.	Veeneweg 3	Dörpen	4711	3328		http://bsv-doerpen.de
+60	Bogensport Dörpen			4716	3328		bogensport-doerpen.de
+1	Dr. Schmidt	Hauptstraße 52	Dörpen	4663	3332
+23	MVZ Birkenallee Papenburg	Hauptstraße 84	Dörpen	4670	3387
+24	Reha-Praxis Rüve	Dersumer Straße 8b	Heede	4838	2903		www.reha-rueve.de
+66	Papiermuseum			4797	3584
+40	Wakepark Heede		Heede	4869	2713		www.wakeparkheede.de
+84	Angelsportverein Heede (Ems) e. V.			4936	2944		sfv-heede.de
+38,60	Bürgerschützenverein Heede von 1653 e.V.			4940	2954		www.bsv-heede.de
+1	Zahnarztpraxis Hinz	Hauptstraße 33	Heede	4929	2978			Termine nach Vereinbarung
+39	Ems-Stadion			4914	3135

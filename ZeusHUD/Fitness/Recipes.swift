@@ -39,9 +39,9 @@ enum RecipeText {
     static let whole: Set<String> = ["Stück", "Dose", "Bund", "Packung", "Zehe", "Scheibe", "Becher", "Glas"]
     static func unit(_ u: String, _ v: Double) -> String { v > 1 ? plural[u] ?? u : u }
 
-    private static let halves: [Character: Double] = ["½": 0.5, "¼": 0.25, "¾": 0.75]
+    private static let halves: [Character: Double] = ["½": 0.5, "¼": 0.25, "¾": 0.75, "⅓": 1.0 / 3, "⅔": 2.0 / 3, "⅛": 0.125]
     private static let line = try! NSRegularExpression(
-        pattern: #"^(?:ca\.?\s*)?(\d+\s*[½¼¾]|\d+\s+\d/\d|\d+/\d+|\d+(?:[.,]\d+)?[½¼¾]?|[½¼¾])(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(.*)$"#, options: .caseInsensitive)
+        pattern: #"^(?:ca\.?\s*)?(\d+\s+\d/\d|\d+/\d+|\d*\s*[½¼¾⅓⅔⅛]|\d+(?:[.,]\d+)?)(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(.*)$"#, options: .caseInsensitive)
 
     private static func number(_ s: String) -> Double {
         let t = s.trimmingCharacters(in: .whitespaces)

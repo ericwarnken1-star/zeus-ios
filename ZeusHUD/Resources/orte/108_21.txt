@@ -1,0 +1,579 @@
+38,42	Vereinsheim Ahrensböker Tennisclub			28	669
+39	Ahrensböker Gill vun 1490 e.V.			10	762
+60	Schützenhalle	Langendamm 2	Ahrensbök	10	763
+27	Logopäde Wisbar	Lübecker Straße 105	Ahrensbök	24	776
+55	Golfresort Strandgrün Timmendorfer Strand			22	2487
+67	Ornithologischer Beoabachtungsstand			70	409
+42	Tennishalle			55	668
+39	Arnesbokenhalle	Grüner Redder 6	Ahrensbök	50	669
+50	Skatebahn Haus der Familie			109	683
+39	Falsterhalle	Danziger Straße 2	Ahrensbök	104	690
+0	Dr. med. Gabriele Haase-Katic	Poststraße 14a	Ahrensbök	128	708	04525 5018022		Mo, Di, Do, Fr 8:00–12:00; Mi 9:00–12:00; Mo, Do 14:30–15:30; Di 16:30–18:00; Feiertag zu
+0	Gemeinschaftspraxis Ahrensbök	Lindenstraße 2	Ahrensbök	110	724	04525 1238		Mo–Fr 8:00–11:30; Mo, Di, Do 15:00–18:00; Feiertag zu
+23	Dr.med Josta Meidl	Amselweg 4	Ahrensbök	67	725			Mo–Fr 8:00–12:00; Di, Do 17:00–18:00; Feiertag zu
+1	Dr. med. dent. Florian Prädikow	Plöner Straße 7	Ahrensbök	130	731	04525 1733
+29	Praxis für Podologie	Plöner Straße 26	Ahrensbök	119	732
+33	Lady In	Plöner Straße 12	Ahrensbök	109	733		www.lady-in.de	Mo, Mi 9:00–19:00 nur Frauen; Di, Do 9:00–13:00, 16:00–19:30 nur Frauen; Fr 9:00–18:00 nur Frauen; Sa 9:00–13:00 nur Frauen
+33	BFit24 Ostholstein GmbH	Plöner Straße 16	Ahrensbök	113	735		www.bfit24.de/ahrensboek	Mo–So 6:00–22:30
+24	Birgit Stephan	Plöner Straße 4	Ahrensbök	103	738
+24	KM Physio	Lübecker Straße 15	Ahrensbök	88	739	04525 494847
+1	Dr. Felix le Coutre	Am Hayckenstift 1	Ahrensbök	63	743	04525 3212	zahnarzt-ostholstein.de	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00; Feiertag zu
+49	Waldhochseilgarten Scharbeutz			109	2648		http://www.waldhochseilgarten-scharbeutz.de
+68	Hundestrand			138	2683
+39	Vita Spa			107	2694
+45				83	2695
+40,37	Ostseetherme	Strandallee 143	Scharbeutz	109	2696	04503 352616	www.ostsee-therme.de	Feiertag, So–Do 10:00–22:00; Fr, Sa 10:00–23:00
+68	FKK-Strand			120	2700
+45				52	2702
+46				52	2720
+68	FKK-Strand			90	2727
+57,40	Surfschule Timmendorfer Strand			82	2731		http://www.surfen-timmendorf.de/tim.htm
+68	Surfstrand			85	2733
+68	Hundestrand			81	2737
+67	Kattenberg			245	13
+67	Ornithologischer Beobachtungsstand Totholzbiotop			163	289
+56	Hof Schmidt			167	814	0173 9444711	http://www.ausbildungsstall-schmidt.de
+67	Spechserholz			200	953
+67	Wallanlage			184	1196
+72	Gemeindebücherei Scharbeutz			212	2489			Mo 14:00–18:00; Di–Mi 9:00–13:00; Do 15:00–20:00; Fr 12:00–16:00
+36				229	2603
+33	Lionspark			220	2610			Mo–So, Feiertag 0:00–0:00
+56	Reitstall am Heidmoor			316	218
+66	Gedenkstätte Ahrensbök	Flachsröste 16	Ahrensbök	262	936	04525 493060	gedenkstaetteahrensboek.de	Di–Fr 9:00–13:00; So 14:00–18:00; nach Vereinbarung
+52				258	1908
+36				280	2015
+78	Kleine Waldschänke			267	2020
+56	Reiterpension Marlie			250	2030	04524 8220	www.reiterpension-marlie.de
+40	Badeanstalt Großer Pönitzer See			297	2030			15. Mai–15. Sep 10:00–18:00
+60	Scharbeutzer Schützenverein von 1954 e.V.			297	2386
+54	Dünengolf			347	2520			Apr–Sep Mo–So 10:00–19:00
+44				341	2522
+0,21	Gemenschaftspraxis Scharbeutz	Hamburger Ring 1	Scharbeutz	311	2532	04503 77300
+38,42	TSG Scharbeutz	Am Kurpark 4	Scharbeutz	265	2535		www.tsg-scharbeutz.de
+68	Scharbeutzer Strand			336	2544
+44				253	2555
+54	Parkgolf			256	2556	0172 4298184		Apr–Sep: Mo–So, Feiertag 10:00–19:00; Okt–März: Mo–So, Feiertag 10:00–18:00
+78	Kurparkhaus Scharbeutz	Strandallee 134	Scharbeutz	270	2559
+36				258	2560
+52				258	2566
+0	Hausarztpraxis Pönitz	Ahrensböker Straße 7	Scharbeutz	438	1692
+66	Museum für Regionalgeschichte der Gemeinde Scharbeutz und Umgebung	Lindenstraße 23	Scharbeutz	449	1744	04503 73273	http://www.museum-poenitz.de	Di 15:00–18:00; So 14:00–17:00
+38,57	Yacht Club Scharbeutz Ostsee (YCSO)			354	2490
+68	Hundestrand			403	2506
+36				369	2509
+50	Skatepark Scharbeutz	Strandallee / Pönitzer Chaussee	Scharbeutz	360	2513		www.gemeinde-scharbeutz.de/Freizeit-und-Kultur/Skatepark.htm?
+39	Alex Köhn Halle			544	246
+39	Sportpark Pönitz			459	1730
+39	Sporthalle Pönitz			467	1751
+45				475	2425
+23	Jöns			522	2453
+60	Schützenbund Glasau/Sarau	Dorfstraße 2		576	322
+38,57	Bootsliege- und Takelplatz des WSV e.v			614	2632
+78	Haus des Gastes			672	2701
+40	Panoramic Schwimmhalle			717	2747
+67	Buddenbrook-Turm			740	2790
+67	Turm vom Peterhof			741	2799
+65	Hansa-Park	Am Fahrenkrog 1	Sierksdorf	748	2809		www.hansapark.de	2026 26. März–2026 9. Okt 10:00–18:00; 2026 10. Okt–2026 25. Okt 11:00–21:00
+53	MEET'n move	Am Fahrenkrog 12	Sierksdorf	724	2817	04563 44788217	www.meet-n-move.de	Mi–Sa 16:00–22:00; So 15:00–20:30
+54	Adventure Golf Sierksdorf			728	2853		adventuregolf.de/sierksdorf-2022.htm
+23	Dr. Kibbel	Dorfstraße 14		769	10			Mo 8:30–12:30, 16:00–18:00; Di 16:00–19:00; Mi–Fr 8:30–12:30
+38	DGV Ottendorf	Holmkamp 4	Süsel	751	1664		www.dgv-ottendorf.de
+22	AMEOS Klinikum Middelburg	Middelburger Straße 1	Süsel	824	1838	04524 9090	www.ameos.eu/standorte/ameos-nord/middelburg/
+45				763	1885
+46				764	1887
+57	Seeparx Wakeboard Park Süsel	Süseler Moor 2	Süsel	777	1902	04524 1777	suesel-seeparx.de/wakeboard-park
+79	Theaterscheune			755	2164
+69	Piraten Camp			755	2781
+69	Fondaco dei Tedeschi			761	2783
+79	Freilichtbühne "Alter Jahrmarkt"			751	2805
+79	Varieté-Theater			756	2830
+68	Hundestrand / Naturstrand			801	2933
+56	Reitstall Rotdornhof	Rotdornstraße 16	Bosau	894	755	04521 8304531	http://www.rotdornhof.de
+63	MFG Süsel			921	1959
+56	Reiterpark Max Habel			865	2019		www.reiterpark-maxhabel.de
+1	Krafczyk Dietmar u. Bianca Zahnärzte	Wagrienring 48	Sierksdorf	929	2821
+33	Logo Fit	Wagrienring 35	Sierksdorf	937	2825	04561 52 81 702		Mo–Fr 7:30–21:30; Sa–So 9:00–15:00; Feiertag 10:00–14:00
+58	Tauchschule			931	3151
+42	Tennisclub Grün-Weiß e.V.			936	3166		www.tennisverein-neustadt.de
+45				945	3175
+68,40	Strandbad			920	3220
+22	Notaufnahme	Am Kiebitzberg 10		911	3287
+22	Schön Klinik Neustadt	Am Kiebitzberg 10	Neustadt in Holstein	903	3292	04561 542000	www.schoen-klinik.de/neustadt
+55	SwinGolf Südstrand			919	3366		www.swingolf-ostsee.de
+44				910	3369
+68	Strandkorbvermietung			885	3584
+52				886	3599
+44				881	3601
+54	Parkgolf Pelzerhaken			884	3607			Mi–So 11:00–17:00
+34,33	loving soul			881	3611			Mi–So 12:00–17:00
+45				896	3613
+40	Hallenbad			889	3616
+36				865	3629
+4	Kinderzentrum Pelzerhaken	Zum Leuchtturm 4	Neustadt in Holstein	886	3631	04561 71090	kinderzentrum-pelzerhaken.de
+68	Hundestrand			853	3632
+68	Surf- und Kitestrand			851	3657
+33	Vitalcenter am Leuchtturm			873	3666
+68	Wassersportfreier Strandbetrieb			856	3688
+68	Surf- und Kitestrand			863	3713
+57	NAISH			879	3734
+36				882	3748
+57	Windsurfingclub Neustadt/Ostholstein e.V.			885	3754		http://www.windsurfingclub-neustadt-pelzerhaken.de
+68	Hundestrand			912	3844
+36				922	3858
+22	AMEOS Klinikum Neustadt	Wiesenhof	Neustadt in Holstein	1050	2948	04561 6110	www.ameos.eu/standorte/ameos-nord/neustadt-in-holstein/
+1	Dr. Verena Vlockens	Eutiner Straße 19	Neustadt in Holstein	1044	3037	04561 9046
+8	Praxis für Orthopädie Dr. Ilja Bittroff	Eutiner Straße 4	Neustadt in Holstein	1049	3042
+39	Sporthallen			997	3063
+78	Kulturwerkstatt Forum e.V. – Alter Güterbahnhof	Wieksbergstraße	Neustadt in Holstein	1034	3074		www.kulturwerkstattforum.de
+33	EasyFitness	Werftstraße 9	Neustadt in Holstein	1027	3114	04561 7149100	easyfitness.club/studio/easyfitness-neustadt-in-holstein/	Mo–Fr 8:00–22:00; Sa 10:00–17:00; So 10:00–16:00
+3	Susanne Gärtner & Dr. med. Anne Barrot	Grüner Gang 15	Neustadt in Holstein	1050	3121
+16,28	Vibeke Herz Fachärztin für Psychiatrie und Psychotherapie	Grüner Gang 15	Neustadt in Holstein	1049	3121
+1	Zahnarztpraxis Dr. Christoph Korden	Waschgrabenallee 38	Neustadt in Holstein	1049	3123			Mo, Do, Fr 8:00–12:00, 14:30–18:00; Di 8:00–12:00, 14:30–19:00; Mi 8:00–12:00
+66	Fischereimuseum			1045	3126
+75	Tanzakademie Nord	Krabbenstraße 28	Neustadt in Holstein	1039	3140
+57	NSV			958	3145
+1	Zahnarzt Andreas Lehmann	Rackersberg 18	Neustadt in Holstein	1017	3173
+24	Praxis Buthmann Bock Physiotherapie	Teufelsberg 15a	Neustadt in Holstein	1044	3178
+29	Fußpflege bei Alicja	Rackersberg 22	Neustadt in Holstein	1012	3179	0177 143 5460
+24	Physio-Danka	Rackersberg 22	Neustadt in Holstein	1012	3180	0160 976 22401	www.physio-danka.de
+30,25	Sörensen Helge Chiropraktiker	Sandberger Weg 82	Neustadt in Holstein	982	3216
+86	AWO Begegnungsstätte	Berliner Platz 1	Neustadt in Holstein	1015	3230
+29	Praxis für Podologie Helga Scheele	Berliner Platz 2b	Neustadt in Holstein	1009	3232
+24	Physio Huhn-Kah Krankengymnastikpraxis	Berliner Platz 3	Neustadt in Holstein	1015	3233
+28	Bodenstein Luise Dipl.-Psych. Kinder- und Jugendpsychotherapie	Berliner Platz 3	Neustadt in Holstein	1015	3235
+56	Reiterhof Weiss "Gestüt Fjölbreytni"	Rettiner Weg 110	Neustadt in Holstein	1011	3477		weiss-neustadt.de
+54	Coastman's Fun + Adventure Golf	Strandweg 28	Neustadt in Holstein	975	3893	04561 7074	http://www.eiscafe-adventuregolf.de/high/content.htm
+52				959	3904
+36				972	3923
+44	Tischtennis			1009	3936
+45				1010	3940
+55	Golfplatz Plöner See	Bergstraße 3	Thürk	1093	94
+67	Gömnitzer Turm			1106	2430
+67	Gömnitzer Berg			1106	2430
+39	Gogenkroghalle			1076	3027
+86	Jugendtreff am Gogenkrog			1072	3028		http://www.stadt-neustadt.de
+39	Sportanlage Gogenkrog			1069	3045
+50				1085	3049
+35	WingTsun-Akademie	Lienaustraße 14	Neustadt in Holstein	1063	3068
+3	Frauenarztpraxis Gabi Reis	Vor dem Brücktor 7	Neustadt in Holstein	1060	3087
+1	Zahnarztpraxis Dr. Wolf Vorkauf	Lienaustraße 2	Neustadt in Holstein	1066	3088
+15	Praxis Dr. med. Nikolas Wegener	Lienaustraße 2	Neustadt in Holstein	1065	3088			Mo, Di, Do 8:30–12:00, 15:00–17:00; Mi, Fr 8:30–12:00
+7	HNO-Praxis Dr. Stefan Hargus	Lienaustraße 2	Neustadt in Holstein	1066	3088
+6	Augenärztliche Gemeinschaftspraxis Ostholstein	Lienaustraße 2	Neustadt in Holstein	1065	3089			Mo, Mi, Fr 9:00–11:00; Di, Do 9:00–11:00, 15:00–17:00
+23	Ärztehaus	Lienaustraße 2	Neustadt in Holstein	1065	3090
+66	Hospital zum heiligen Geist			1061	3090
+26	Ergotherapie Nordlicht	Untere Querstraße 3	Neustadt in Holstein	1072	3105	04529 998043		Hausbesuche
+27	Logopädische Praxis	Untere Querstraße 3	Neustadt in Holstein	1072	3106
+1	Praxis im Speicher	Untere Querstraße 2A	Neustadt in Holstein	1073	3108
+23	Praxis am Binnenwasser	Burgstraße 34	Neustadt in Holstein	1078	3109
+73	Musikschule - Rainer Lange	Brückstraße 26	Neustadt in Holstein	1073	3114
+1	Zahnärzte an der Schiffbrücke	Schiffbrücke 1	Neustadt in Holstein	1065	3116			Mo 8:00–12:00, 15:00–19:00; Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00, 14:00–18:00
+30,25,8	Privatpraxis für Osteopathie, Orthopädie und Präventionsmedizin von Dr. Matthias Georgi	Brückstraße 26	Neustadt in Holstein	1071	3116
+86	Kinder und Jugend Netzwerk Neustadt in Holstein e. V.	Brückstraße 20	Neustadt in Holstein	1072	3123
+28	Dipl.-Psych. Klaus-Peter Böttcher	Königstraße 2-4	Neustadt in Holstein	1070	3133
+23	Praxis Dr. med. Ulf Gärtner, Dr. Karin Baumann	Königstraße 4	Neustadt in Holstein	1069	3133			Mo 8:00–11:30, 15:00–18:00; Di, Do 8:00–11:30, 15:00–17:00; Mi 8:00–11:30; Fr 8:00–13:30
+23	Wolf, Philipp Facharzt für Physikalische und Rehabilitative Medizin	Königstraße 2-4	Neustadt in Holstein	1069	3133			Mo, Do 8:00–11:30, 14:30–17:00; Di 8:00–11:30, 16:00–19:00; Mi 8:00–11:30; Fr 7:00–11:00
+4	Prof. Dr. Sinnecker	Königstraße 2-4	Neustadt in Holstein	1068	3133	04561 9999		Mo–Do 8:30–11:00, 15:00–17:00; Fr 8:30–11:00
+24	Katja Grieb Physiotherapie	Königstraße 4	Neustadt in Holstein	1069	3133	04561 55 80 20		Mo–Do 7:30–13:00, 14:00–19:00; Fr 7:30–16:00
+27	Logopädische Praxis M. Klav	Königstraße 14	Neustadt in Holstein	1058	3136	04561 5360933
+1	Zahnarzt Tilman Schröder	Königstraße 26	Neustadt in Holstein	1053	3136			Mo, Di, Do 8:00–12:30, 14:00–18:00; Mi 8:00–12:30; Fr 8:00–14:00
+23	Praxis am Klosterhof	Klosterstraße 12	Neustadt in Holstein	1089	3137
+31	Sunshine Massage	Am Markt 16	Neustadt in Holstein	1082	3140
+24	Praxis für Physiotherapie Elena Schwarck	Am Markt 15	Neustadt in Holstein	1079	3141
+24	Behrens Christine Praxis für Physiotherapie	Waschgrabenallee 18	Neustadt in Holstein	1055	3143
+26	Ergotherapiepraxis Margarete Gemmeke	Rosenstraße 7	Neustadt in Holstein	1085	3143
+0,10	Dr. med. Stefan Tietz	Waschgrabenallee 18	Neustadt in Holstein	1055	3144	04561 17492		Mo–Fr 8:00–11:30; Mo, Di, Do 16:00–18:00
+38	TSV Neustadt in Holstein	Waschgrabenallee 18	Neustadt in Holstein	1055	3145
+0,10	Dorothee Baaß (Ärztin, Internistin)	Waschgrabenstraße 8-10	Neustadt in Holstein	1060	3148
+5	Praxis für Dermatologie Bodendorf	Waschgrabenstraße 17	Neustadt in Holstein	1061	3151
+0	Praxis Schütte	Am Markt 7	Neustadt in Holstein	1073	3151
+17	Urologische Praxis Neustadt	Am Markt 5	Neustadt in Holstein	1075	3152
+19	Praxis Dr. med. Thomas Scherenberg - Facharzt für Chirurgie	Waschgrabenallee 9	Neustadt in Holstein	1052	3154			Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–17:30; Feiertag zu
+8	Praxis Dr. med. Thomas Scherenberg	Waschgrabenallee 9	Neustadt in Holstein	1052	3155
+72	Stadtbücherei	Waschgrabenallee 7	Neustadt in Holstein	1053	3159	04561 619 610	www.stadt-neustadt.de/Einrichtungen-H%C3%B6hepunkte/Stadtb%C3%BCcherei/Allgemeines/	Mo, Do, Fr 8:00–12:30, 14:00–18:00; Di 9:30–18:00; Mi, Feiertag zu; 1. und 3. Sa im Monat 9:30–12:30
+23	Dr. Volker Gosch	Kremper Straße 25	Neustadt in Holstein	1093	3160			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 15:00–17:00
+30	Heilpraktiker Lars Petersen	Kremper Straße 22	Neustadt in Holstein	1090	3161	04561 513 606	www.homoeopathie-osteopathie-neustadt-ostholstein.com
+1	Dr. Ann Breckwoldt	Kremper Straße 22	Neustadt in Holstein	1090	3161			Mo, Di, Do 8:30–12:00, 14:30–18:00; Mi 7:00–13:30; Fr 7:00–12:30
+24	Praxis für Physiotherapie - Gesa Friedrich und Undine Deus	Hören 2	Neustadt in Holstein	1069	3161			Nach Vereinbarung
+4	Kinderarztpraxis Dr. med. Daniel Maaser	Hochtorstraße 16	Neustadt in Holstein	1071	3162
+33	sportsisters	Kremper Straße 14	Neustadt in Holstein	1086	3162		www.sportsisters.de	Mo–Fr 6:00–22:00, Sa 6:00–18:00, So 6:00–16:00
+66	zeiTTor - Museum	Haakengraben 2	Neustadt in Holstein	1096	3162	04561 619305	www.zeittor-neustadt.de
+57	Kalles Angelshop / Bootsverleih	Vor dem Kremper Tor 1	Neustadt in Holstein	1098	3163
+77	Volkshochschule Neustadt in Holstein	Kremper Straße 32	Neustadt in Holstein	1095	3164
+66	Cap-Arcona-Museum			1095	3165	04561 619341	www.stadt-neustadt.de/museum_cap_arcona	Ostern–31. Okt: Di–Sa 10:30–17:00, So 14:00–17:00; 1. Nov–Ostern: Fr 15:00–17:00, Sa 10:00–12:00, So 14:00–16:00
+24	Praxis für Physiotherapie Antje Voigt-Ostrwosky / Elke Stoehr	Waschgrabenallee 4	Neustadt in Holstein	1061	3166
+80	Kino Center Neustadt	Vor dem Kremper Tor 5	Neustadt in Holstein	1102	3167
+24	Physiotherapie vor dem Kremper Tor	Vor dem Kremper Tor 6a	Neustadt in Holstein	1098	3168	04561 5273330	physio-krempertor.de
+26	Schmidt Silke Praxis für Ergotherapie	Grabenstraße 5	Neustadt in Holstein	1083	3171
+33	NewFit24	Vor dem Kremper Tor 8	Neustadt in Holstein	1098	3171
+0	Gemeinschaftspraxis Jan Borosch und Antje Michel	Sandberger Weg 2	Neustadt in Holstein	1052	3208
+23	Tagesklinik Ostholstein	Rettiner Weg 30	Neustadt in Holstein	1052	3232
+1	Zahnarzt Carsten Ehlert	Rettiner Weg 46	Neustadt in Holstein	1050	3254			Mo–Do 7:30–19:00; Fr 7:30–14:30
+86	Familientreff am Westpreußenring	Westpreußenring 52	Neustadt in Holstein	1107	3265		neustadt-jugend.de
+45				1131	3343
+36				1086	3355
+45				1085	4060
+24	AK-tiv Therapiezentrum GmbH	Ohmstraße 6	Eutin	1233	1399
+42	Martin-Butenhoff-Tennisanlage			1211	2089
+44				1172	2323
+56	Hof Behrens			1165	3448		reiterhof-behrens.com
+55	Golfclub Brodauer Mühle			1239	3653
+55	Golfclub Brodauer Mühle			1246	3745
+45				1175	4187
+52				1174	4192
+45				1211	4275
+46				1212	4277
+68	Hundestrand			1217	4291
+1	Bunn			1292	844
+20	Radiologische Gemeinschaftspraxis Eutin	Hospitalstraße 22	Eutin	1326	995
+22	AMEOS Klinikum Eutin	Hospitalstraße 22	Eutin	1328	1015	04521 787 0	www.ameos.eu/standorte/ameos-nord/eutin/
+23	Onkologische Tagesklinik			1331	1047
+40	Öffentliche Badestelle Kleiner Eutiner See			1300	1088			Immer offen
+23	curavid Eutin	Elisabethstraße 1a	Eutin	1346	1108		www.curavid.de	Mo, Di, Do, Fr 8:00–15:00; Mi 8:00–12:00; Feiertag zu
+86	Lichtblick - Raum für Begegnung			1328	1127
+75	Tanzfabrik	Friedrichstraße 8	Eutin	1314	1128	015140770753	www.tanzfabrikeutin.de
+28,16	Dipl. -Psych. Lisa Lüken	Klaus-Groth-Straße 10	Eutin	1294	1130	045218594890		Gespräche nach Vereinbarung
+28,16	Dr. Steffi Bergmann und Ludger Burghaus Praxis für Psychotherapie	Albert-Mahlstedt-Straße 30	Eutin	1348	1137		http://www.revt-praxis.de/revt/
+38,40,41	Ballspielgemeinschaft von 1971 Eutin e.V.	Weidestraße 65	Eutin	1293	1152	045216066	bsgeutin.de
+26	Ergotherapie Melanie Dettman	Weidestraße 32	Eutin	1308	1161
+29		Freischützstraße 3	Eutin	1334	1162
+7	HNO-Praxis Dr. Hilke Sommer	Freischützstraße 2	Eutin	1339	1166	045212686	www.hno-eutin.de
+24	Physiotheraphie Melanie Dettmann	Weidestraße 33	Eutin	1309	1166
+27	Praxis für Logopädie Michael Alm	Lübecker Straße 16	Eutin	1349	1168
+30	Erste Hilfe Kurs Eutin, Sanitätsschule Nord			1348	1170	04527 1777	www.sanitaetsschulenord.de	Sa 10:00–17:30
+24	Krankengymnastik-Praxis Frauke Lüttjohann	Lübecker Straße 27	Eutin	1342	1174	04521 94128
+6	Praxisklinik Eutin - Augenärztliche Gemeinschaftspraxis Ostholstein	Johann-Specht-Straße 5a	Eutin	1280	1221			Mo–Fr 9:00–11:00; Di, Do 15:00–17:00; Und nach Vereinbarung
+23	Ärztehaus	Johann-Specht-Straße 5a	Eutin	1279	1222
+10	Dr. Brunn	Johann-Specht-Straße 5a	Eutin	1278	1222	04521 8310002	www.arztpraxis-eutin.de
+1	Zahnarzt Richter	Johann-Specht-Straße 5a	Eutin	1279	1223	04521 795780	www.zahnaerzte-eutin.de	Mo 8:00–12:00, 13:00–18:00; Di, Mi 8:00–18:00; Do 8:00–19:00; Fr 8:00–14:30
+56	Reithalle Bauer Martin			1286	4126
+38,60	Eutiner Sportschützen von 1954 e.V.			1426	924
+38,60	Eutiner Schützengilde von 1668 e.V.			1429	932
+45				1382	971
+42	Gustav-Tesnau-Halle	Sonnenredder 1	Eutin	1388	971
+73	Kreismusikschule Eutin	Waldstraße 15	Eutin	1390	1039
+39	Hochkamp			1417	1062
+46				1420	1070
+16	AMEOS Tagesklinik Eutin	Elisabethstraße 16-18	Eutin	1357	1070
+45				1419	1072
+24	Rose-Zeuner	Elisabethstraße 16-18	Eutin	1360	1075
+0	Kittel	Elisabethstraße 16-18	Eutin	1358	1078
+1,2	Dr. med. dent. Dietrich von Klinggräff			1358	1099	04521 78178		Mo, Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–20:00
+24	Institut für Bewegungstherapie			1421	1103
+22	Sankt Elisabeth Krankenhaus	Plöner Straße 42	Eutin	1384	1104	04521 8020	www.sekeutin.de
+39	Hans-Heinrich-Sievert-Halle			1417	1105
+77	Stadt Eutin - Volkshochschule	Plöner Straße 19	Eutin	1376	1120
+80	Binchen	Albert-Mahlstedt-Straße 2a	Eutin	1372	1122	04521 779538	http://www.koki-eutin.de
+24	PhysioTHERAPIE Stefanie Carl	Albert-Mahlstedt-Straße 18	Eutin	1361	1131
+10	Thomas Montag Facharzt für Innere Medizin	Plöner Straße 14b	Eutin	1388	1138	04521766433	www.internistenplus.de	Mo–Fr 8:00–12:00, Mo 16:00–18:00, Di, Do 17:00–19:00
+13	Thomas Ewers	Albert-Mahlstedt-Straße 27	Eutin	1357	1140
+6	ARTEMIS Augenarzt-Praxis Eutin	Peterstraße 19a	Eutin	1357	1140
+10,0	Hausarztpraxis Birke Mühlhausen	Peterstraße 19a	Eutin	1358	1140
+7	HNO Praxis Jörg Taubert	Peterstraße 19a	Eutin	1358	1140
+17	Urologisches Zentrum Eutin	Peterstraße 17a	Eutin	1357	1143
+40	Kirsten-Bruhn-Bad			1422	1144			Mo zu; Di 10:00–13:00, 15:00–21:00; Mi 10:00–13:00, 15:00–18:00; Do, Fr 10:00–13:00, 15:00–20:00; Sa 11:00–17:00; So 8:00–13:00
+31	Chokdee Thai Massage	Plöner Straße 5	Eutin	1387	1146	04521 8311048	www.chokdee-thai-massage.de	Mo–Fr 10:00–19:00; Sa 10:00–16:00
+35,34,33	WHKD			1364	1154
+33	Clever fit			1365	1154	045218306677	www.clever-fit.com/de-de/
+86	Train-Kids Eutin	Professor-Hofmeier-Gang	Eutin	1363	1155		trainkidseutin.de
+19	Puristhetics	Peterstraße 7	Eutin	1359	1158
+31	BKK Thaimassage	Am Rosengarten 4	Eutin	1379	1161
+38,57	Germania Ruderverein Eutin e.V.	Heinrich-Lüth-Weg 12	Eutin	1421	1162
+1	Praxis für ganzheitliche Zahnmedizin	Lübecker Straße 9	Eutin	1355	1174
+86	Haus der Jugend			1353	1174	04521 793105	http://jugendzentrum-eutin.de
+72	Kreisbibliothek Eutin	Schlossplatz 2	Eutin	1370	1181
+72	Eutiner Landesbibliothek			1373	1182		lb-eutin.kreis-oh.de/index.php?id=291	Di, Fr 9:30–18:00; Mi 9:30–13:00; Do 9:30–19:00; Sa 9:15–13:00
+66	Ostholstein-Museum	Schlossplatz 1	Eutin	1376	1185		museum.kreis-oh.de
+66	Schlossmuseum			1377	1206		www.schloss-eutin.de
+67	Bebensundbrücke			1428	1209
+40	Freibadeanstalt			1439	1212			Immer offen
+67	Liebestempel			1385	1218
+79	Seebühne Eutin			1366	1239		www.eutiner-festspiele.de
+54	Kleingolfplatz am Seeschaarwald	Bebensundweg 2	Eutin	1445	1239
+57	Blauer Peter			1372	4472		www.yachtservice-gutowsky.de/segelschule/
+38,57	Grömitzer Segel-Club e.V.	Jachthafen 4	Grömitz	1375	4474		www.gsc-ev.de
+57	Wassersport Grömitz	Kurpromenade 100	Grömitz	1381	4492	04562 2665015	www.wassersport-groemitz.de
+46				1384	4499
+67	DLRG Turm 1			1393	4518
+44				1410	4528
+46				1416	4553
+67	DLRG Turm 2			1416	4558
+57	Tretbootvermietung			1424	4569
+69	MB Freizeitsportgeräte			1427	4570
+40	Grömitzer Welle	Kurpromenade 58	Grömitz	1439	4602	04562 256247	www.groemitzer-welle.de	8:00–21:00
+67	DLRG Turm 3			1437	4611
+46				1440	4620
+67	DLRG Turm 4			1448	4641
+67	DLRG Turm 3a			1422	4646
+39	Fritz-Latendorf-Stadion			1484	1279
+45				1473	4502
+46				1470	4505
+42	Tennisclub Blau-Weiß Grömitz	Grömitzer Höhe 5	Grömitz	1479	4506	0171 7438393	tcblauweiss-groemitz.de
+86	Red Corner (Jugendzentrum Grömitz)	Gildestraße 10a	Grömitz	1471	4507	04562 255900	http://www.juz-groemitz.de	Mo–Do 13:00–19:00
+69	EasyJump Trampolinpark	Grömitzer Höhe 3	Grömitz	1486	4510	04562 2556250	www.easyjump-ostsee.de	Mo–Di zu; Mi–Fr 14:30–19:00; Sa–So 10:30–19:00
+33	EasyFitness	Grömitzer Höhe 3	Grömitz	1486	4514	04562 2019862	easyfitness.club/studio/easyfitness-groemitz/	Mo–Fr 6:00–22:00; Sa, So 8:00–18:00
+24	Ostsee Praxis Grömitz	Nienhagener Weg 1a	Grömitz	1528	4536	04562 224991	www.groemitz-praxis.de
+31	Ruean Mai Thai	Neustädter Straße 1	Grömitz	1518	4554	04562 2556397	www.ruean-mai-thai.de	10:00–19:00; Mi zu
+0	Dr. med. Lucia Kühner	Am Markt 4	Grömitz	1511	4554	04562 2279 0	www.drkuehner.com	Mo 8:00–14:00, 16:00–18:00; Di 8:00–14:00; Mi, Fr 8:00–12:00; Do 16:00–18:00
+36	Bewegungspark			1487	4576
+52				1489	4577
+72	Gemeindebücherei			1496	4580
+30,25	Osteopathiepraxis Lara Netek	Mühlenstraße 15	Grömitz	1531	4583	0151 41375963	www.osteopathie-laranetek.de	Mo–Fr 8:00–18:00 Nach Vereinbarung; Feiertag zu
+24	Praxis für Physiotherapie - Wouter Oosterwoud	Kirchenstraße 20	Grömitz	1493	4593	045626055	www.oosterwoud.de	Mo–Fr 9:00–17:00; Sa, So, Feiertag zu
+80	Filmbühne Grömitz	Kirchenstraße 27-29	Grömitz	1498	4598	04562 2019822	www.kino-groemitz.de
+0	Gemeinschaftspraxis für Allgemeinmedizin	Wicheldorfstraße 15	Grömitz	1483	4613	04562 25720	arzt-groemitz.de	Mo, Di, Do 8:30–12:00, 16:00–18:00; Mi, Fr 8:30–12:00
+64	Zoo Arche Noah	Mühlenstraße 32	Grömitz	1542	4631	04562 5660	zoo-arche-noah.de	1. Feb–31. Okt: 9:00–18:00; 1. Nov–31. Jan: 10:00–16:00; 24. Dez, 31. Dez 10:00–12:00; Feiertag zu
+24	Physio-Handwerk Jacqueline Haupt			1494	4633
+42	Grömitzer Tennis-Treff	Pappelallee 3	Grömitz	1461	4656	04562 4424		Ab 10:00
+24	Gesundheitsforum am Deich	Schützenstraße 31	Grömitz	1491	4671	04562 225556	www.gesundheitsforum-groemitz.de
+54	Minigolf "Eldorado"	Pappelallee 9	Grömitz	1468	4675	04562 266933
+69	Bungee- & Trampolin-Anlage	Pappelallee 11	Grömitz	1470	4681
+44				1471	4684
+86	Strandhaus	Kurpromenade 20	Grömitz	1468	4688		www.groemitz.de/strandhaus
+67	DLRG Turm 5			1464	4690
+46				1466	4692
+3	Praxis für Frauenheilkunde & Geburtshilfe Dr. med. Natalie Fahrenkrog	Blankwasserweg 20	Grömitz	1498	4708	04562 25 273	http://www.frauenarztpraxis-groemitz.de
+36				1478	4710
+67	DLRG Turm 6			1479	4733
+53	Dünenbowling	Kurpromenade 6a	Grömitz	1485	4743		www.duenenwelten.de/duenenbowling	Mo–So, Feiertag 14:00–22:00; 1. Nov–18. März Mo–Do 14:00–20:00, Fr–So 14:00–22:00; 24. Dez zu; 25. Dez–3. Jan 14:00–22:00
+22	Ostseeklinik Grömitz	Blankwasserweg 65	Grömitz	1525	4755	04562 254 130	www.ostseeklinik-groemitz.de
+45				1542	4757
+45				1528	4760
+44				1528	4768
+22	Klinik Ostseedeich	Deichweg 1	Grömitz	1531	4769	04562 253 0	www.klinik-ostseedeich.de
+67	DLRG Turm 7			1493	4773
+46				1495	4780
+36				1520	4781
+67	DLRG Turm 8			1506	4809
+50	Skaterpark			1538	4833
+67	DLRG Turm 9			1517	4838
+67	DLRG Turm 10			1543	4900
+22	August-Bier-Klinik	Diekseepromenade 7-11	Malente	1644	477	04523 405 0	www.august-bier-klinik.de
+39	Uwe Seeler Fußball Park			1608	619
+39	Sport- und Bildungszentrum Malente	Eutiner Straße 45	Malente	1637	628		www.lsv-sh.de
+66	Immenhof Museum			1632	772	01511 0212951	www.immenhofmuseum.de	Sa–So, Feiertag 14:00–17:00
+56	Reitanlage	Rothensande 1	Malente	1634	804
+67	Kaiser-Wilhelm-Turm			1561	1023
+40,68	Badestelle Naturpark-Camping Prinzenholz			1607	1032		www.schleswig-holstein.de/DE/fachinhalte/B/badegewaesser/DarstellungBadestelle.html#bgst=DESH_PR_0103
+28	Dipl.-Psych. Janna Schulz	Sielbecker Landstraße 57	Eutin	1570	1097	01753323752	psychotherapie-praxis-schulz.de
+60	Schießsportzentrum Kasseedorf e.V.	Ochsenhals 1	Kasseedorf	1580	1675
+44				1567	4547
+55	Übungsplatz			1569	4665
+64	Zoo Arche Noah	Mühlenstraße 32	Grömitz	1586	4674
+55	Golf Club Ostseebad Grömitz e.V.	Am Schoor 46	Grömitz	1626	4708		www.golfclub-groemitz.de
+67	DLRG Turm 11			1564	4950
+49	Kletterpark Kraxelmaxel	Blankwasserweg 120	Grömitz	1585	4966	04562 2662940	www.kraxelmaxel.de/kletterpark-groemitz/
+44				1590	4984
+39	Outdoor Survial Schule Malente			1736	137		www.survival-malente.de
+68	Freibad Dieksee, Malente			1679	405
+64	Wildpark Malente			1701	461		www.wildpark-malente.de	15. Apr–15. Okt 8:00–22:00; 16. Okt–14. Apr 8:00–18:00
+10	Facharztpraxis für innere Medizin	Frahmsallee 1-7	Malente	1651	502
+66	Tews-Kate			1705	508			So, Feiertag 14:00–17:00
+24		Bahnhofstraße 11	Malente	1691	516
+1	Swienty-Reidenbach			1686	543
+0	Hausarztzentrum Malente	Bahnhofstraße 37-39	Malente	1718	553	04523 3016	www.hausarztzentrum-malente.de	Mo–Do 8:00–11:30, 16:00–19:00; Fr 8:00–11:30; Sa, So, Feiertag zu
+23	Becker	Lindenallee 3	Malente	1696	564
+29	Fussgerecht	Marktstraße 1a	Malente	1737	571
+1	Dr. med Philipp Stützer			1744	572
+29	Borchardt	Rosenstraße 33	Malente	1700	586
+22	Curtius-Klinik	Neue Kampstraße 2	Malente	1718	661		www.curtius-klinik.de
+40,68	Wöbbensredder Badeanstalt			1690	738		www.schleswig-holstein.de/DE/fachinhalte/B/badegewaesser/DarstellungBadestelle.html#bgst=DESH_PR_0107
+40,68	Luisenstrand			1696	906
+40,68	Hamburger Strand			1745	1155		www.schleswig-holstein.de/DE/fachinhalte/B/badegewaesser/DarstellungBadestelle.html#bgst=DESH_PR_0113
+56	Freizeitreiten Hopp	Langenredder 48	Grömitz	1668	4808	0172 2115430
+49	Hochseilgarten Malente			1832	173	04523 984705	http://hochseilgarten-malente.de
+67	Holzbergturm			1787	420
+39	Ernst-Rüdiger-Sportzentrum			1780	519
+38,60	Schützenverein Malente von 1925 E.V.	Neversfelder Straße	Malente	1789	530		www.schuetzenverein-malente.de
+40,68	Finanzschule Strand			1847	917
+40,68	Krummsee Strand			1827	1097
+67	Kellersee			1832	1196
+67	Ukleisee			1830	1292
+23	Privatpraxis für Ganzheitliche Medizin und Palliativmedizin Dr. med. Martina Lanzendörfer			1826	2489		www.palliativmedizin-ostholstein.de
+45				1846	2568
+56	Reitplatz			1794	3168
+24	Physiotherapeutische Praxis Dittmann			1874	634
+0	Andreas Hilbert und Kristina Menzel	Eutiner Straße	Schönwalde am Bungsberg	1857	2507		www.hausaerzte-schoenwalde.de
+1	DR. PETER CARSTENS			1874	2512		http://drcarstens.de
+66	Dorfmuseum Schönwalde a.B.			1882	2535
+52				1878	2541
+86	Alte Jugendherberge	Am Ruhsal		1879	2544
+31	Herr Volker Bauer			1882	2553		http://www.massagepraxis-bungsberg.de
+0	Praxis Petau	Oldenburger Straße 19	Schönwalde am Bungsberg	1860	2631		www.praxis-petau.de
+67	Petershöhe			1883	2943
+0	Praxis Dr. Oelerich	Bäderstraße 20		1876	4823	04366 1266	arztpraxis-cismar.de	Mo–Fr 9:00–12:00; Mo, Di, Do, Fr 9:00–12:00, 16:30–18:30
+66	Haus der Natur		Grömitz	1882	4828	04366 1288	http://www.hausdernatur.de	10:00–19:00
+24	Praxis am Kloster Physiotherapie	Bäderstraße 36		1894	4837
+40,68	Badestelle Krummsee			1956	1009
+56	Hof Fraider - Westernreiten			2108	1350		www.hof-fraider.de
+67	Bungsberg			2110	2238
+67	Elisabethturm		Schönwalde am Bungsberg	2095	2251
+28	Psychotherapeutische Praxis	Hofweg 15b	Lensahn	2087	3565	04363 901913		Nach Vereinbarung
+44				2139	3682
+40	Waldschwimmbad Lensahn	Dr.-Julius-Stinde-Straße 13	Lensahn	2137	3765	04363 851	www.lensahn.de/sport-kultur-und-soziales/waldschwimmbad	18. Mai–30. Sep: Mo–So 10:00–19:00; Feiertag zu
+36				2126	3770
+24	Ingrid Scheffler Krankengymnastik	Redder 4	Lensahn	2060	3790	04363 4815
+33	ThorTraining	Lübecker Straße 105	Lensahn	2076	3794	01731028173	www.thor-training.de	Mo, Mi 7:00–12:00, 15:00–20:00; Di, Do, Fr 8:00–12:00, 15:00–21:00, Sa 9:00–14:00, So 9:00–13:00; Feiertag zu
+86	Haus der Begegnung	Dr.-Julius-Stinde-Straße 2	Lensahn	2142	3807
+44				2169	608
+46				2171	612
+39	Sportplatz Langenhagen	Hauptstraße	Schönwalde am Bungsberg	2177	2736
+39	TSV-Großsporthalle	Jahnstraße	Lensahn	2156	3777	04363 1726	http://tsv-lensahn.de/sporthallen.html
+1	Martina Heine	Eutiner Straße 18	Lensahn	2195	3822	04363 1654		Mo, Di, Fr 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–19:00
+0	Hausarztpraxis Lensahn	Eutiner Straße 10	Lensahn	2199	3835	04363 90740	www.hausarzt-lensahn.de	Mo–Do 8:00–12:00, 17:00–19:00; Fr 8:00–12:00; Sa, So zu
+30,25	Nicole Kropp Osteopathie	Lübecker Straße 1	Lensahn	2195	3839	01624416908	www.osteopathienicolekroppostholstein.com
+3	Dr. med. Natalie Fahrenkrog	Eutiner Straße 8	Lensahn	2200	3840	04363 862300	www.frauenarztpraxis-lensahn.de
+72	Gemeindebücherei Lensahn	Eutiner Straße 13	Lensahn	2196	3844	0436350825	www.lensahn.de/sport-kultur-und-soziales/buecherei	Mo 11:00–13:00, 15:00–18:00; Mi–Do 11:00–13:00, 14:30–17:30; Feiertag zu
+24	Yvonne und Roland von Weydenberg	Pastor-Petersen-Straße 12a	Lensahn	2167	3853
+72	Bücherei und Lesehalle Lensahn	Sundstraße 1	Lensahn	2210	3860	04363 508 25	lensahn.iopac.de/iopac/index.htm	Mo 11:00–13:00, 15:00–18:00; Mi, Do 11:00–13:00, 14:30–17:30; Feiertag zu
+1	Die Landzahnärzte	Hohenkrogstraße 1	Lensahn	2210	3867	04363 3761	zahnarztpraxis-ostholstein.de	Mo–Do 8:00–18:00; Fr 8:00–13:00; Feiertag zu
+33	Frau aktiv	Bäderstraße 9	Lensahn	2200	3879	04363 6830443	www.frau-aktiv.com	Mo–Fr 8:30–12:00, 14:00–20:00; Sa 8:30–13:00; Feiertag, So zu
+77	Volkshochschule Lensahn	Bäderstraße 14	Lensahn	2192	3881	04363 904521	http://www.volkshochschule-lensahn.de	Di 9:00–11:00; Do 16:00–18:00; Kurszeiten nach Kursplan
+23	Dr. med. Helmut Trapp, Dr. med Elisabeth Konrad	Friedrich-August-Straße 1	Lensahn	2187	3884
+72,66	Museumshof Lensahn	Bäderstraße 18	Lensahn	2162	3885	04363 911 22	www.museumshof-lensahn.de	Di–So 10:00–17:00; Feiertag zu
+24	Bewegungshaus Lensahn Andreas Winands	Bäderstraße 18	Lensahn	2185	3893
+27	Wiebke Wolters	Am Bahnhof 1	Lensahn	2191	3897	04363 825849		Termine nach Vereinbarung
+1	Hanno Höper	Am Bahnhof 1	Lensahn	2190	3897	04363 1594		Mo, Di, Mi, Fr 8:30–12:00, 15:00–18:00; Do 8:30–12:00
+39	BvZ Offroadpark			2257	2754		bvz.de/bvz-offroadpark/
+41	Harmsdorfer Sportverein			2380	3345
+86	Bürgerbegegnungsstätte Damlos			2448	4030
+64	Esel- & Landspielhof Nessendorf	Wiesengrund 3	Blekendorf	2624	2070	04382 748	www.eselundlandspielhof.de	15. März–31. Okt: Mo–So 10:00–18:00
+0	Gemeinschaftspraxis Hansühn			2559	2524
+73	Ralf Popken			2681	780
+67	Ostseeblick			2709	2567
+45				2690	2615
+30	Sandra Stern	Birkenweg 2	Wangels	2699	2617		sandra-stern.de
+37	Natur SPA			2725	2621
+38,41	TSV Wentorf			2839	516		tsv-wentorf.jimdofree.com
+56	Happy-Horse-Farm	Blekendorfer Berg 10d	Blekendorf	2792	1515	04381 9560	www.happy-horse-farm.de
+45				2798	1803
+40,68	Seekrug			2943	148		www.schleswig-holstein.de/DE/fachinhalte/B/badegewaesser/DarstellungBadestelle.html#bgst=DESH_PR_0163
+50				2936	731
+46				2935	757
+29	Podologie Bergt	Ulrich-Günther-Straße 2	Lütjenburg	2866	838
+32	Hebammenpraxis Lütjenburg			2894	847
+23	Hansen	Oberstraße 5	Lütjenburg	2926	886			Mo–Do 8:00–12:00, 16:00–18:00; Fr 8:00–15:00
+72	Stadtbücherei	Plöner Straße 2	Lütjenburg	2920	905
+23	Blauert	Neverstorfer Straße 10	Lütjenburg	2947	916
+23	Ärztezentrum Holstein Ost	Niederstraße 15	Lütjenburg	2920	922
+38,75	Tanzfreunde Phoenix Lütjenburg			2917	971
+65	Filipos Erlebnisgarten	Blekendorfer Berg 1a	Blekendorf	2886	1361		www.filippos-erlebnisgarten.de
+44	Sporthalle 3			2921	3781
+45				2918	3786
+39	Sporthalle 2			2921	3787
+86	Jugendtreff (Stadtjugendpflege)	Hoheluftstraße 13	Oldenburg in Holstein	2924	3792
+45				2915	3800
+22	AMEOS Klinikum Oldenburg	Mühlenkamp 5	Oldenburg in Holstein	2901	3801	04361 50804 0	www.ameos.eu/standorte/ameos-nord/oldenburg-in-holstein
+0,10	Internistische Praxisgemeinschaft Oldenburg			2904	3806	04361 51760	http://www.internisten-oldenburg-holstein.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+44				2913	3809
+80	Lichtblick	Schuhstraße 97	Oldenburg in Holstein	2871	3813	04361 507748	www.lichtblick-filmtheater.de	45 Minuten vor Beginn der ersten Vorstellung bis Ende des letzten Films
+45				2919	3825
+1	Richard Schneider	Große Schmützstraße 1	Oldenburg in Holstein	2903	3840			Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–17:00
+28,16	Yvonne Hartmann-Borowski			2907	3841			Mi 8:00–12:00; 13:00–15:00; Do 13:00–16:00
+15	Dr. med. Gunnar Neumann			2907	3842			Mo 10:00–12:00, 13:00–15:00; Di 8:00–12:00, 14:00–17:00; Do, Fr 8:00–12:00
+31	Saibadee Massage Oldenburg	Große Schmützstraße 2a	Oldenburg in Holstein	2902	3847	04361 1825634		Mo–Fr 10:00–19:00; Sa, So nach Vereinbarung
+30	Reiki-Ostholstein			2901	3847	0172 9650562	www.reiki-ostholstein.de	Nur nach Voranmeldung
+29	Das Fuß-Paradies			2904	3855			Termine nach Vereinbarung
+33	Gympod	Schuhstraße 6-8	Oldenburg in Holstein	2906	3856
+23	E. Kunz	Schuhstraße 19	Oldenburg in Holstein	2904	3858	04361 3800		Mo 8:00–11:00, 15:00–17:00; Di, Do 8:00–11:00, 13:00–16:00; Fr 8:00–11:00; Nach Vereinbarung
+32	Hebammengemeinschaft Oldenburg i.H.	Schuhstraße 19	Oldenburg in Holstein	2904	3858		http://www.hebammengemeinschaft-oldenburg.de	Nach Vereinbarung
+14	Diabeteszentrum Oldenburg	Markt 15	Oldenburg in Holstein	2926	3862
+2	Dr. Alessa Lüneburg / Dr. Katja Ledig	Markt 13	Oldenburg in Holstein	2924	3862
+17	Praxis für Urologie	Markt 14	Oldenburg in Holstein	2925	3864			Mo 8:30–14:30; Di, Fr 8:30–12:30; Do 9:00–15:00
+5	Dr. med. Martin Mohr, Msc, Dr. med. Sophie-Charlotte Mohr	Markt 2	Oldenburg in Holstein	2914	3867	04361 2828	www.dermatologie-ostholstein.de	Mo–Di, Do 7:30–12:00, 14:30–18:00; Fr 7:30–12:00; Mi nach Vereinbarung
+3,20	Frauenarztpraxis - Teilradiologie / Mammographie - Dr. med. Lee Ann Augustin			2927	3872
+7	HNO-Praxis Ebner	Markt 22	Oldenburg in Holstein	2923	3873	04361 7070	www.hno-praxis-ebner.de	Mo, Di, Do 8:00–11:30, 14:00–17:00, Mi, Fr 9:00–12:30, Mi 15:00–18:30; Sa nach Vereinbarung; Feiertag zu; 1. Mai zu; 9.–20. Mai zu
+8,19	Orthopädisch-chirurgische Gemeinschaftspraxis Dr. Hoffmann und Dr. Volkmann	Kuhtorstraße 1b	Oldenburg in Holstein	2919	3879	04361 4081	www.orthopaedie-chirurgie-oh.de	Di, Do 7:30–9:00
+23	Sandra Scheffler	Kuhtorstraße 20	Oldenburg in Holstein	2913	3892			Nach Vereinbarung
+0	Dr. med. Lutz Stöve, Peter Falk, Jürgen Jacobs	Schauenburger Straße 13-15	Oldenburg in Holstein	2915	3897	04361 4005	www.praxis-stoeve-falk-jacobs.de	Mo–Fr 8:00–11:00; Mo, Di, Do 16:00–17:15
+72	Stadtbücherei	Schauenburger Platz 2	Oldenburg in Holstein	2918	3909	04361 509239	stadtbuechereioldenburgih.wordpress.com	Mo 10:00–17:00, Do, Di 10:00–12:00, 15:00–18:30, Fr 10:00–17:00, Sa 10:00–13:00
+50				2914	3911
+45				2913	3911
+39	Blain-Halle			2919	3913
+55	Discgolfanlage Oldenburg in Holstein			2936	3929			Mo–Sa 8:00–22:00
+79	Aula			2920	3943
+52	Boulebahnen			2932	3952
+36				2931	3966
+0	Gemeinschaftspraxis R. Böttcher, Dr. med. C. Kirschall			2887	3984	04361 2351	http://praxis-boettcher-kirschall.de	Mo–Fr 7:30–11:30, Mo, Di, Do 16:30–18:00; Nach Vereinbarung
+77	Volkshochschule Ostholstein-Nord	Göhler Straße 56	Oldenburg in Holstein	2909	4000
+78	KulTour Oldenburg in Holstein	Göhler Straße 56	Oldenburg in Holstein	2908	4000		kultour-oldenburg.de
+60,53	Kegel- und Bowlingcenter	Göhler Straße 54	Oldenburg in Holstein	2906	4006
+60	Schießsporthalle			2905	4006
+0	Gemeinschaftspraxis Dr. med. Wilfried Bönke, Stephan Humke, Dr. med. Arne Matthiensen	Ostlandstraße 3	Oldenburg in Holstein	2921	4024	04361 7291
+21	Dialyse Trainings-Zentrum Oldenburg	Am Rathsland 15-17	Oldenburg in Holstein	2947	4110
+39	Logo-Fit	Ringstraße 1	Oldenburg in Holstein	2945	4167		logo-fit.de	Mo–Do 7:00–21:30; Fr 7:00–21:00; Sa, So 9:00–15:00; Feiertag 10:00–14:00
+66	Eiszeitmuseum	Nienthal 7	Lütjenburg	3031	626		eiszeitmuseum.de	Okt–Apr Feiertag, Di–So 11:00–17:00; Mai–Sep Feiertag, Mo–So 10:00–18:00
+66	Turmhügelburg Lütjenburg	Nienthal 10	Lütjenburg	3014	710		www.turmhuegelburg.de	Apr–Okt: Di–So 11:00–17:00; Feiertag 11:00–17:00
+46				2977	805
+67	Bismarckturm Lütjenburg			2957	901
+66	Gildemuseum	Professor-Struve-Weg	Oldenburg in Holstein	2962	3825
+66	Oldenburger Wallmuseum	Professor-Struve-Weg 1	Oldenburg in Holstein	2976	3828		www.oldenburger-wallmuseum.de	Mo zu; Di–So 10:00–17:00
+44				2991	4049
+45				3007	4093
+46				3008	4094
+26	Praxis für Ergotherapie	Ringstraße 13	Oldenburg in Holstein	2950	4137	04361 494733	www.ergotherapie-max-westerhaus.de
+67	Froschkonzertlaube			3069	590
+55	Golf & Country Club Hohwachter Bucht			3056	1341
+68	Sehlendorfer Strand			3075	1986
+67	Oldenburger Graben,Seestr			3079	2849
+40	Water Park			3067	2896
+45				3088	2903
+46				3085	2904
+64	Streichelzoo			3066	2923			Mo–So, Feiertag 10:00–15:45
+40,33	Dünenbad			3094	2926		www.weissenhaeuserstrand.de/attraktionen/duenenbad-und-fitness/
+57	Svens Surfstation	Dünenpromenade		3138	2954
+79	Dorfplatz-Bühne			3107	2959
+40	Subtropisches Badeparadies			3106	2980		www.weissenhaeuserstrand.de/attraktionen/subtropisches-badeparadies/	9:00–20:30
+54	Adventure Golf			3106	3002		www.weissenhaeuserstrand.de/attraktionen/freizeitangebote/adventure-golf/	Mo–So, Feiertag 9:00–21:00
+65	Abenteuer Dschungelland	Seestraße 1		3107	3010	04361 5540	www.weissenhaeuserstrand.de/attraktionen/abenteuer-dschungelland/	Mo–So 10:00–22:00
+39	Sporthalle Grundschule Darry	Schulweg	Panker	3160	696
+67	Kranichturm			3153	1632
+45				3191	1635
+52				3228	1664
+67	Hohwachter Flunder		Hohwacht	3249	1669
+46				3232	1691
+54	Kessal's Gartengolf			3172	1775			Di–So 12:15–18:00
+67	Aussichtsturm Hessenstein			3280	458
+23	Klinge			3310	723
+46				3483	1370
+44				3586	1008
+45				3584	1055
+44				3557	1093
+68	Behrensdorf Strand			3584	1116
+67	Ostsee			3624	4791
+50				3741	18
+22	AMEOS Klinikum Heiligenhafen	Friedrich-Ebert-Straße 100	Heiligenhafen	3742	4566		www.ameos.eu/standorte/ameos-nord/heiligenhafen/ameos-klinikum-heiligenhafen/
+27	Susanne Kley			3731	4573
+24	Physios	Rubinstraße 53		3672	4644			Mo–Do 8:00–13:00, 15:00–20:00; Mi 8:00–14:00; Fr 8:00–13:00, 15:00–19:00
+86	Jugendzentrum Heiligenhafen			3725	4668	04362 3911	www.jugendzentrumheiligenhafen.de	Mo–Fr 10:00–12:00, 14:00–19:00
+57	Wassersportcenter Heiligenhafen	Eichholzweg 110	Heiligenhafen	3748	4705	04362 1441	www.wassersportcenter-heiligenhafen.de
+72	Stadtbücherei			3728	4740			Sep–Jun Di 9:00–11:00, Sep–Jun Mo–Fr 14:00–18:00
+0	Hausärztinnen Gille&Noetzel			3731	4745	04362 1246	www.gille-hhf.de
+23	Dr. med. Jürgen Rodenhausen			3740	4747	04362 8899
+0	Praxis Brücker & Wallrabenstein			3728	4765	04362 7280	aerzte-heiligenhafen.jimdofree.com	Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00
+26	ErgoVital	Fischerstraße 2d	Heiligenhafen	3728	4768
+6	Augenarztpraxis Dr. Nadin Neumann	Markt 16	Heiligenhafen	3724	4788	04362 900440	www.augenarzt-heiligenhafen.de	Mo 8:00–12:00; Di 8:30–12:00, 13:30–17:30; Mi 8:30–12:00; Do 8:30–12:00, 13:30–17:00; Fr 8:30–9:30
+4	Kinderarzt Markus Giersch			3724	4789	04362 8244	http://kinderarzt-heiligenhafen.de	Mo–Fr 8:00–12:00; Di, Do 15:00–18:00
+7	HNO Dr. med. Christopher Harnisch			3724	4790	04362 3855	praxis-harnisch.de	Mo 8:00–10:00, 15:00–18:00, Di 15:00–18:00, Mi, Do 8:00–12:00, Fr 9:00–14:00, Mo 10:00–12:00, Do 16:00–19:00
+66	Heimatmuseum	Thulboden 11a	Heiligenhafen	3725	4810	04362 3876	www.heimatmuseumheiligenhafen.de	Apr–Okt: Di–So 15:00–17:00; Apr–Okt: Sa zu; Apr–Okt: Feiertag 15:00–17:00
+24	Physio-Plus	Thulboden 34	Heiligenhafen	3722	4814	04362 9018961	physio-plus-praxen.de/praxen/	Mo–Fr 8:00–20:00; Sa 8:00–12:00
+3	Frauenärztin Martina Westhues			3722	4824	04362 6755	www.frauenaerzte-im-netz.de/aerzte/heiligenhafen/westhues/startseite.html	Mo–Do 9:00–12:00, 16:00–18:00; Mi, Fr 9:00–12:00
+8	Dr. med. Marcus Feldhoff			3722	4827	04362 900333	www.orthopaedie-heiligenhafen.de	Mo, Do 8:00–12:00, 14:30–17:00; Di, Fr 8:00–12:00; Mi 8:00–12:00, 13:30–16:00
+1	Dorothee Werner			3711	4828	04362 9000909		Mo–Do 8:30–12:00; Mo, Di 15:00–18:00
+24	Peter Langstück			3709	4838			Mo–Do 7:30–19:00; Fr 7:30–16:30
+31	Ree Thai Spa Massage	Hafenstraße 16	Heiligenhafen	3725	4839			Mo–Sa 10:00–19:00
+44				3672	4926
+56	Islandpferdehof Kjölavík			3755	179		www.islandpferde-ostsee.de
+54	Adventure Golf			3816	4518
+37	Aktiv Hus spa			3794	4527
+45				3818	4532
+44				3819	4533
+24	Rehasportzentrum Heiligenhafen			3784	4547			Mo–Fr 8:00–21:00; Sa 10:00–16:00; So 10:00–15:00
+33	Baltic fit	Eichholzweg 99	Heiligenhafen	3787	4550	0436290690	http://www.baltic-fit.de
+46				3814	4671
+50				3810	4674
+52				3810	4679
+36				3792	4707
+68	Hundestrand			3816	4728
+68	Strand am Binnensee			3777	4744
+46				3772	4788

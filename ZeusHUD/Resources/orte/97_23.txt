@@ -1,204 +1,524 @@
+60	Königlich Privilegierte Feuerschützengesellschaft (FSG)			24	322	08441 81353
+60	Königlich Privilegierte Feuerschützengesellschaft Pfaffenhofen an der Ilm von 1435	Prambach 31	Prambach	24	322		fsg-pfaffenhofen.de
+86	Jugendtreff			45	2569
 1	Dr. Wiesheu		Attenkirchen	45	2579
+45				16	4526
+44				17	4527
+38,41	Vereinsheim FC Hettenshausen			66	7		www.fchettenshausen.de
+42	Tennisanlage des FC Hettenshausen	Maiszell 5	Hettenshausen	57	9		www.fchettenshausen.de/start/tennis/
+67	Alpenblick			63	545
+60	Schiesskino	Liebigstraße 10	Schweitenkirchen	105	776	08444 919250	www.schiesskino.de
+39	Sportzentrum Schweitenkirchen		Schweitenkirchen	57	991
+72	Bücherei Schweienkirchen	Kirchenweg 4	Schweitenkirchen	56	1062
 56	Reitanlage Kreitenweis			96	1147		www.reitanlage-kreitenweis.de
-39	Stockschützenverein Schweinersdorf e.V.			88	3705
+60	Stockschützenverein Schweinersdorf e.V.			88	3705
+46	Beachvolleyball Skiclub Mauern			92	4037
 1	Werner Lingner, Zahnarzt	Alpersdorfer Straße 8	Mauern	113	4040	08764 1444	zahnarztpraxis.chayns.site	Mo, Di, Do 8:00–12:00, 14:00–18:30; Mi, Fr 8:00–14:00
+38,41	Sportheim SpVgg Mauern	Alpersdorf 20	Mauern	87	4045		http://www.spvgg-mauern.de
+38,42	TC Mauern	Alpersdorf 20	Mauern	86	4047		tc-mauern.de
+39	Mehrzweckhalle Mauern	Schulstraße 47	Mauern	132	4078
+51	Bikepark Mauern			131	4082			Immer offen
+33	Fitness Point	Sperl-Ring 2	Hettenshausen	181	97	08441 72673
+67	Pfaffelleiten			208	212
+51	Dirtpark Pfaffenhofen	Ledererstraße	Pfaffenhofen a.d. Ilm	227	318
+39	for play			227	332	08441 277770	www.for-play.de	6:00–3:00
+80	Cineplex			234	334		www.cineplex.de/filmreihe/cineradoplex-wird-cineplex/4630/pfaffenhofen/
 33	Clever fit			245	338			Mo–Fr 6:00–23:00; Sa, So, Feiertag 9:00–21:00
-24	Physiotherapie Am Kuglhof Fabian Fiebig			241	362			nach Vereinbarung
+24	Physiotherapie Am Kuglhof Fabian Fiebig			241	362			Nach Vereinbarung
 24	Physio-Wellness	Nandlstädter Straße 3	Mauern	171	3957	08764 948033	www.physio-praxis-mauern.de	Mo–Fr 8:30–20:00
+60	Altschützen Mauern	Hauptstraße 1	Mauern	173	3974		www.altschuetzen-mauern.de
+86	Bürgerhaus Mauern	Bergstraße 1	Mauern	175	3977
 23	Doctor-medic Adina Maria Bangert	Bergstraße 5	Mauern	179	3981	08764 212	www.arztpraxis-adinabangert.de	Mo–Fr 8:00–12:00, Mo 15:00–18:00, Do 16:00–18:00
 56	Lösing Ranch			228	4051
+84	Fischerverein Bruckberg			159	4804
 0	Dr. med. Georg Paintner	Von-Schacky-Straße 14	Bruckberg	201	4919	08765 258		Mi, Fr 8:00–14:00; Mo, Di 8:00–12:00, 15:00–18:00; Do 7:00–12:00, 16:30–19:30
 1	Dr. Thomas Scheibenbogen	Dorfstraße 4A	Bruckberg	233	4946	08765 938545		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–13:00
-33,36				235	4951
+66	Museum Vinum Celticum	Dorfstraße 10	Bruckberg	237	4950		www.heimatpflegeverein-bruckberg.de/museum
+66	Keltenhaus			238	4951
+36				235	4951
+48	Turnhalle			234	4953
 0,10	Dr. med. Harald Fauser	Bergstraße 14A	Bruckberg	233	4964	08765 920007		Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+40	Gerolsbad	Niederscheyerer Straße 21	Pfaffenhofen a.d. Ilm	257	14
 23	Dr. med. Gerhard Ritscher	Scheyerer Straße 28	Pfaffenhofen a.d. Ilm	283	27	08441 2114		Mo, Fr 10:00–12:00, 15:30–17:30
 24	Physio Praxis Wanke			300	33	08441 497777		Termine nach Vereinbarung
 30	Naturheilpraxis Caroline Schneider	Portenschlagerweg 23a	Pfaffenhofen a.d. Ilm	348	34	08441 805044	naturheilpraxis-drschneider.de
 3	Gynäkologische Gemeinschaftspraxis			290	36	08441 494111		Mo–Do 8:00–19:00, Fr 8:00–16:00
 23	Dr. med. Andreas Frisch			291	39	08441 8796440		Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 16:00–18:00
+72	Stadtbücherei			303	44		www.pfaffenhofen.de/stadtbuecherei	Di 18:00–20:00; Mi 9:00–11:00, 15:00–17:00; Do 15:00–17:00; Fr 17:00–19:00; So 9:30–11:30
+86	Haus der Begegnung	Hauptplatz 47	Pfaffenhofen a.d. Ilm	303	45		pfaffenhofen.de/hausderbegegnung/
 33	Anastasia Fitness Club			311	45	08441 9086302	www.anastasia-fitness-club.de
+66	Städtische Galerie			301	45
+73	Städtische Musikschule Pfaffenhofen	Hauptplatz 47	Pfaffenhofen a.d. Ilm	303	46	08441 782260	pfaffenhofen.de/musikschule	Mo–Do 8:30–12:00, 14:00–18:00
+66	Heimatmuseum			294	50		www.hkk-paf.de
 24	Krankengymnastik an der Oberen Stadtmauer			285	54
 1	Dr. Christoph Federl			290	57	08441 81303
 1	Dr. med. dent. Reinhard Vormittag			302	58	08441 860920		Mo–Fr 8:30–13:00, Mo, Di, Do 14:30–19:00
+50	Skatehalle			326	63		www.skatehalle-pfaffenhofen.de
 23	Dr. med. Thomas Niesel			295	64	08441 495322	urologe-niesel.de	Mo–Mi, Fr 8:30–12:00, Do 8:30–11:00, Mi 14:30–17:00, Di 14:00–17:00
 1	Dres. Thomas Thalhammer und Alexander Zill			295	69	08441 6333		Termine nach Vereinbarung
 23	Dr. med. Roland Wastl			296	71	08441 82700		Mo–Fr 9:00–11:00, Mo, Do 16:00–18:30
 23	Dr. med. Michael Riedel			295	71	08441 3911		Fr 8:00–14:00, Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00
-1	Dr. Dr. Sigrid Lechner			294	71	08441 5777	http://www.praxis-lechner.de/	Nach Vereinbarung
+1	Dr. Dr. Sigrid Lechner			294	71	08441 5777	http://www.praxis-lechner.de	Nach Vereinbarung
 23	Dr. med. Thomas Hausberg			295	72	08441 3911		Mo–Do 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 8:00–14:00
 23	Dr. med. Barbara Simmet			295	72	08441 2022
+61	Sport Cafe			311	72	08441 859170	www.sport-cafe-pfaffenhofen.de
+79	Kolpinghaus-Theater			290	72
 75	ADTV-Tanzschule Swing & Fun			281	73	08441 879 870	swing-fun.de
 24,8	Carolin Russ			302	74
+75	Dance on stage			310	74		www.danceonstage.de
 8	Dr. med. Yasser El-Laymony			303	74	08441 3366	www.orthopaedie-el-laymony.de
-1	Dr. med. dent. Jürgen Schneider			306	74	08441 81313	http://www.drjuergenschneider.de/	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–12:00
+1	Dr. med. dent. Jürgen Schneider			306	74	08441 81313	http://www.drjuergenschneider.de	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–12:00
+66	Dichtermuseum Joseph Maria Lutz	Untere Stadtmauer 2	Pfaffenhofen a.d. Ilm	287	74
 8	Dres. Barbara und Walter Hauf			301	76	08441 3366	dr-hauf.de
 21	KfH-Nierenzentrum			337	79	08441 5000	www.kfh.de/nierenzentrum/pfaffenhofen/	Mo–Do 8:00–12:30, 14:30–17:30, Fr 8:00–12:30
 23	Dres. Stefan Kerscher und Harald Spiess			339	80	08441 83023		Nach Vereinbarung
 23	Dr. med. Michael Krapfl			346	81	08441 80070		Mo–Fr 8:00–11:00, Mo, Mi 15:00–18:00, Fr 15:00–17:00
 23	Dres. Christine Kestler und Maria Blumenstingl-Diener			345	81	08441 800720		Mo–Fr 8:00–12:00, Di, Do 15:00–18:00, Fr 13:00–14:00
+66	Lebzelterei- und Wachsziehermuseum			301	83		pfaffenhofen.de/artikel/lebzelterei-und-wachszieherei-hipp/
 1	Zahnarztpraxis Hörauf	Hauptplatz 9	Pfaffenhofen a.d. Ilm	292	83	08441 490180	www.zahnarzt-pfaffenhofen-an-der-ilm.de
 23	Dr. med. Josef Schleibinger			293	83	08441 490444
-23	Dres. med. Liebhardt			293	85	08441 9161	http://www.orthopaedie-pfaffenhofen.de/	Mo–Do 8:00–12:00, Mo 14:00–17:00, Di 14:00–18:00, Do 15:00–18:00, Fr 8:00–13:00
+23	Dres. med. Liebhardt			293	85	08441 9161	http://www.orthopaedie-pfaffenhofen.de	Mo–Do 8:00–12:00, Mo 14:00–17:00, Di 14:00–18:00, Do 15:00–18:00, Fr 8:00–13:00
 1	Dr. med. dent. Teresa Galosi-Klein	Hauptplatz 2	Pfaffenhofen an der Ilm	300	88	08441 72700	www.zahnarztpfaffenhofen.de	Mo, Mi, Do, Fr 8:00–13:00, Di 8:00–12:00, Mo 14:00–17:00, Di 14:30–19:00, Do 14:00–19:00
 6	Augenzentrum auf der Insel	Münchener Straße 12	Pfaffenhofen a.d. Ilm	283	90	08441 6466	www.augeninsel.de	Mo–Fr 8:00–12:30, 13:30–18:00
 6	Dr. med. Annelie Grasbon			314	90	08441 6466		Mo–Fr 9:00–13:00, 14:00–18:30; Sa 9:00–13:00
 1	Dr. med. dent. Max. Weiland			311	95	08441 405560
+73	Musikschule Gilman			331	100	08441 760837	http://www.gilman-musik.de
+81	Bürgernetz Landkreis Pfaffenhofen e.V.	Sparkassenplatz 11	Pfaffenhofen a.d. Ilm	291	100	08441 4980299	bn-paf.de
 23	Wastl			283	102
 75	Watch Us Move	Stadtgraben 5		302	103		watch-us-move.de
 1	Dr. med. Christian Lohrer			314	104	08441 2887	www.zahnarzt-lohrer.de
-1	Dr. med. dent. Matthias Streussnig			301	107			nach Vereinbarung
+1	Dr. med. dent. Matthias Streussnig			301	107			Nach Vereinbarung
 4	Dr. med. Michaela Maier			300	109	08441 490230	http://www.kinderarzt-maier.de	Mo 9:00–11:30, 15:00–17:30; Di–Mi 9:00–11:30; Do 9:00–11:30, 15:00–17:30; Fr 9:00–11:30, 14:00–15:30
 23	Dr. med. Angela Reber			271	110	08441 5555		Mo–Do 8:30–11:30, Fr 8:30–13:00, Mo, Do 15:30–19:00
 1	Dr. med. dent. Axel Krauß			279	112	08441 277097
 23	Eva Maute			272	118
+38,63	Vereinsheim Luftsportverein Pfaffenhofen			346	121		lsv-paf.de
+67	Belvedere			320	125
+67	Hopfenturm			328	126
 6	Augenarzt Dr. med. Jürgen Garus			274	128		www.garus.com
-41,36				277	205
+36				277	205
 23	Dr. med Günther Gruber	Flachsbogen 6		306	259	08441 8595551	www.herzpraxis-gruber.de
 25	Ergott	Unterfeldweg 16	Pfaffenhofen a.d. Ilm	301	339	08441 7865765
+87	Vereinsheim Burschenverein Dürnzhausen	Teorunistraße 2	Schweitenkirchen	339	1342
+67	Hopfenturm Stanglmair			349	2518
+40	Hallenbad			332	3056
+39	Raiffeisen Sporthalle			327	3066
 56	Islandpferdehof Buchenthal		Gammelsdorf	346	4481		www.islandpferdehof-buchenthal.de
-28,24	Praxis Jasmin Simons			440	28	0160 91315669
+28	Praxis Jasmin Simons			440	28	0160 91315669
+75	Tanzstudio Christine Scherg	Senefelderstraße 4	Pfaffenhofen a.d. Ilm	449	38
+73	Klanginsel Marion Lustig			352	40	0170 4336049	www.klanginsel.com
 81	Hopfenspace			378	62		hopfenspace.org
-40	Sprungbecken			381	92
-40	Sportbecken			381	96
-33,36	Nackenduschen			383	103
-33,36	Wellenbecken			383	103
-40	Erlebnisbecken			383	104
-40	Wasserpilz			382	104
-33,36	Strömungskanal			383	104
+36				383	104
 40	Luftperlliegen			382	106
-33,36				366	112
-40	Kinderplanschbecken			390	117
+46	Michael-Fleischmann-Platz			370	112
+49	PAFRock DAV-Kletterzentrum			374	113	08441 4007484	http://pafrock.de
+42	Tennis-Club Pfaffenhofen			352	117
+44				381	120
+48	Taekwon-Do-Zentrum			376	145	08441 8796158	taekwondo-paf.de	17:00–20:30
+39	fitnexx			375	145	08441 8717700	www.fitnexx.eu/studios/studio-pfaffenhofen/
+34	Zentrum für Yoga und Ayurveda	Raiffeisenstraße 31a	Pfaffenhofen a.d. Ilm	398	154
 27	LogoTeam Logopädie Diener K. & Zingsheim M.			358	156
+38,61	Dart Club Rebels e.V.			364	164		www.dart-rebels.de
+38,61	Billiard-Sport-Verein Pfaffenhofen			364	165		www.billard-pfaffenhofen.de
+39	inFORM-Sportstudio			395	165	08441 86588
 24	Physiotherapie J. Sander Krankengymnastik			395	169
+86	Jugendtreff			372	3058
 23	Große-Hering	Marktstraße 15	Nandlstadt	362	3059	08756 1207	arzt-nandlstadt.de
-0	Allgemeinarztpraxis Seidenschwang	Pfarrer-Leibig-Straße 9	Nandlstadt	370	3069	08756 716	http://www.allgemeinaerzte-nandlstadt.de/
+0	Allgemeinarztpraxis Seidenschwang	Pfarrer-Leibig-Straße 9	Nandlstadt	370	3069	08756 716	http://www.allgemeinaerzte-nandlstadt.de
+60	Kgl. Priv. Schützengesellschaft Nandlstadt			388	3136
 40	Waldbad			382	3144		www.markt-nandlstadt.de/waldbad/	Immer offen
+38	TSV Nandlstadt	Jahnstraße 2		373	3177		tsv-nandlstadt.de
+66	Lanz-Bulldog-Museum			393	4603
+38,63	Pfaffenhofener Modellbauclub PMC			549	210		pmc-pfaffenhofen.de
+63	Modellflugplatz Pfaffenhofen			548	214
 56	Reiterhof Hopfenland Cowboy	Ortsstraße 9	Wolnzach	527	1676		www.wanderreiten-hopfenlandcowboy.de
+39	Sportpark Au			489	2185
 39	Hopfenlandhalle Au	Josef-Eberwein-Straße 2	Au i.d. Hallertau	536	2413		markt-au.de/hopfenlandhalle-au/
-39	Stockschützenhalle			522	2437
+38,41	TSV Au Vereinsheim			524	2428		www.tsv-au.de
+45				534	2429
+38,42	Tennisheim TC Au			496	2436		www.tcau.de
+60	Stockschützenhalle			522	2437
+38	Stock-Club Au	Hochfeldstraße 36	Au i.d. Hallertau	525	2437		www.scau-hallertau.de
+42	TC Au			493	2440		www.tcau.de
+50				526	2450
+60	Schützenheim			499	2453
+60	Feuerschützen Au	Schützenstraße 8	Au i.d. Hallertau	499	2455		www.feuerschuetzen-au.de
 23	Dr. med. Marina Kufner			546	2471
 1	Dreher	Freisinger Straße 5	Au i.d. Hallertau	540	2475	08752 230	www.zahnarzt-dreher.de	Mo–Mi, Fr 8:00–12:00, Mo, Mi, Fr 14:00–18:00, Di 15:00–20:00, Do 8:00–13:00; Sa, So, Feiertag zu
+39	SV Hörgertshausen			530	3593		www.sv-hoergertshausen.de
+66	Heimatmuseum Hörgertshausen	St. Albaner Straße 2	Hörgertshausen	498	3642		www.tourismus-kreis-freising.de/attraktionen/heimatmuseum-hoergertshausen-db6cea82d3
+41	BC Uttenhofen			619	371
 23	Ostheopatie Sophie Sellmair			633	1210
 56	Reitanlage			551	2318
+41	FC Bayern Fan Club Au/Hallertau	Untere Hauptstraße 20	Au i.d. Hallertau	586	2396	08752 869749	http://fcb-fanclub.de
+72	Gemeindebücherei	Obere Hauptstraße 42a	Au i.d. Hallertau	553	2472
+38,41	Fußballverein Gammelsdorf			568	4499
 56	Reitanlage Haslach	Haslach 1		599	4676		http://reitanlage-haslach.de
+38	Vereinsheim SV Geroldshausen			695	1237		svgeroldshausen.de
+41	SV Geroldshausen	Am Sportpark 1	Wolnzach	704	1245		svgeroldshausen.de
+52				701	1255
 56	Gut Rohregg			690	2154		www.rohregg.de
 55	Golfanlage Holledau			741	3152
+44				817	3063
 40	Freibad Tegernbach			818	3067		gemeinde-rudelzhausen.de/Freibad.n54.html	Mo–So 10:00–20:00
+45				929	1329
+45				920	1338
+66	Eisenbahnfahrzeugsammlung Adolf Hagl			858	2486
+44				881	2645
+45				881	2646
 32	Hebammenpraxis Auer Nest	Moosburger Straße 17	Rudelzhausen	867	3220
+56	Auenhof			946	3260
+24	Jessica Halbe Physiotherapie für Kinder	Josef-Aichbichler-Straße 41	Wolnzach	1034	1156	01577 3710053	kinderphysio-halbe.de
 28	Praxis für Psychotherapie Renate Wätzel	Paulinus-Fröhlich-Straße 2	Wolnzach	987	1192
 26	Praxis für Ergotherapie Elisabeth Sohl	Max-Eder-Ring 1	Wolnzach	996	1197
 1	Dr. Siegfried Seuffer			1026	1224
 1	Dr. Günter Knauer			1018	1230
+38	Motorradfreunde Wolnzach - im ADAC e.V.			1008	1243
 23	Dr. med. Thomas Lechleuthner			1032	1261
-40	Wasserpilz			965	1280
+66	Deutsches Hopfenmuseum	Elsenheimerstraße 2	Wolnzach	1043	1279		www.hopfenmuseum.de	Di–So 10:00–17:00
+72	Marktbücherei	Preysingstraße 13	Wolnzach	1021	1283			Mo 8:30–13:30; Di 9:30–12:30, 14:30–18:00; Do 14:30–19:00; Fr 9:30–12:30, 14:30–18:00
 54	Minigolf			970	1287
+40	Schwimm- und Erlebnisbad Wolnzach	Hanslmühlweg 6	Wolnzach	962	1288		www.wolnzach.de/schwimm-erlebnisbad	Mai–Okt: Mo–So, Feiertag 9:00–20:00 je nach Wetter; Sep:Mo–So, Feiertag 9:00–19:00 je nach Wetter
+46				967	1292
 30,25	Praxis für Naturheilkunde/Osteopathie			1035	1295	08442 67755155
 23	Gemeinschaftspraxis			1035	1297			Mo–Fr 8:30–12:00; Mo, Di, Fr 17:00–19:00
-1	Zahnärzte Wolnzach			1034	1297	08442 91090	www.zahnaerzte-wolnzach.de	Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Fr 9:00+
+1	Zahnärzte Wolnzach			1034	1297	08442 91090	www.zahnaerzte-wolnzach.de	Mo, Mi, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Fr ab 9:00
 24	PhysioTeam Wolnzach			1034	1297	08442 677550		Mo–Do 8:00–13:00, 14:00–20:00; Fr 8:00–12:00
-33,36				1044	2745
+36				1044	2745
+38	SV Puttenhausen			1046	2750
 24	Physio-Mayer	Landshuter Straße 4	Volkenschwand	997	3730		www.mayer-physio.de
+39	Schmellerhalle			1106	613		www.rohrbach-ilm.de/project/schmellerhalle/
+72	Gemeindebücherei			1104	614	08442 95695127	www.rohrbach-ilm.de/project/gemeindebuecherei/	Di 16:00–19:00; Mi 15:00–18:00; Schulferien, Feiertag zu
+39	Turmberghalle	Im Frauental 5	Rohrbach an der Ilm	1100	626		www.rohrbach-ilm.de/project/sporthallen/
 1	Klöpfer			1085	649
+73	realtime			1093	650
+24	Ernstorfer Gesundheitszentrum	Mautanger 1	Rohrbach an der Ilm	1088	652		gesundheitszentrum-ernstorfer.de
 23	Praxis Dr. Waller			1071	678
-33,36				1056	723
-29	Podologiepraxis Bogenrieder	Im Mühlgrund 4	Wolnzach	1149	1060	08442 2027	http://www.podologie-bogenrieder.de/
+50				1110	700
+39	DJK Rohrbach	Sportweg 16	Rohrbach an der Ilm	1112	701		www.djkrohrbach.de
+39	TSV Rohrbach	Sportweg 18	Rohrbach an der Ilm	1105	717		www.tsv-rohrbach.de
+36				1056	723
+38	Sportheim TSV Rohrbach	Sportweg 20	Rohrbach an der Ilm	1116	723
+38,42	Tennisheim			1099	726
+38,60	Schloßschützen Rohrbach			1117	726		www.schlossschuetzen.de
+46				1090	727
+29	Podologiepraxis Bogenrieder	Im Mühlgrund 4	Wolnzach	1149	1060	08442 2027	http://www.podologie-bogenrieder.de
+66	Kulturgeschichte der Hand	Am Brunnen 1B	Wolnzach	1084	1176
+80	Amper Lichtspiele	Elsenheimerstraße 18	Wolnzach	1055	1268	08442 3953	amperlichtspiele.de	Je nach Kinoprogramm
+86	Bürgerhaus	Kirchfeldstraße 1	Volkenschwand	1109	3273
+39	Mehrzweckhalle			1136	4480
 40	Freibad Obersüßbach			1089	4522			Mo–So 10:00–20:00
+38	Sportheim Gambach			1212	136
+72	Bücherei	Süßbacher Straße 2	Weihmichl	1176	4913	08708 326	http://www.buecherei-weihmichl.de	Di 16:00–19:00; Fr 15:00–17:00
+39	SV Neuhausen	Bräu-Taferl-Weg 3	Weihmichl	1211	4944		www.svneuhausen1947.de
+60	Freischütz Langenbruck			1305	56
+67	Alpenschönblick			1277	590
+44				1331	774
+39	TSV Sandelzhausen			1270	3072
 40	Freibad Leibersdorf			1257	3656
 56	Reitanlage Ried			1406	2601
-22	Ilmtalklinik Mainburg	Laurentiusweg 1	Mainburg	1430	2792	08751 780	http://www.krankenhaus-mainburg.de/
+77	VHS Mainburg			1417	2769
+22	Ilmtalklinik Mainburg	Laurentiusweg 1	Mainburg	1430	2792	08751 780	http://www.krankenhaus-mainburg.de
+50				1393	2806
+45				1442	2819
+39	TSV Halle			1441	2825
 23	Dr. med. M. Kistler			1434	2842
+66	Stadtmuseum Mainburg	Abensberger Straße 15	Mainburg	1429	2866	08751 704611	stadtmuseum-mainburg.de
+72	Stadtbibliothek Mainburg	Abensberger Straße 15	Mainburg	1428	2866	08751 2662		Di 14:00–19:00; Mi 9:00–13:00; Do 14:00–18:00; Fr 9:00–12:00, 14:00–18:00
 23	Ärztehaus	Abensberger Straße 23	Mainburg	1433	2870
+44				1515	71
+38	SC Mainburg	Ebrantshauser Straße 73	Mainburg	1485	2660
+44				1503	2690
+45				1503	2695
+39	Mehrzweckhalle			1500	2696
+40	Hallenbad Mainburg			1496	2697
 55	WOD DiscGolf Parcours Mainburg			1487	2707
-40	Freibad Mainburg			1472	2811		http://www.freibad.mainburg.de/
+40	Freibad Mainburg			1472	2811		http://www.freibad.mainburg.de
+45				1464	2824
+33	New Mountains Mainburg	Regensburger Straße 26	Mainburg	1458	2830	08751 844 448	www.new-mountains.de	Mo 7:00–22:00; Di 9:00–13:00, 16:00–22:00; Mi 8:00–22:00; Do 9:00–13:00, 16:00–22:00; Fr 8:00–22:00; Sa 14:00–20:00; So 10:00–17:00
+52				1479	2871
+39	SSV Pfeffenhausen			1567	4612		www.ssv-pfeffenhausen.de
 0	Dr. med. Manuela Rösch, Allgemeinmedizin	Moosburger Straße 38	Pfeffenhausen	1616	4640	08782 307		Mo 8:00–12:00, 16:00–17:30; Di 8:00–11:30, 16:00–17:30; Mi 8:00–11:30; Do 8:00–11:30, 16:00–19:00; Fr 8:00–12:30
+39	Anton-Wolf-Halle	Im Aufeld 15	Geisenfeld	1799	1062
+45				1795	1064
+72	Stadtbücherei Geisenfeld			1812	1078
+45				1802	1086
+24	Jaro's Hallertauer Physiotherapie	Augsburger Straße 11	Geisenfeld	1836	1089	08452 3099777
 40	Hallenbad Geisenfeld	Am Bad 6		1790	1097
+39	Bewegungspark			1786	1103
+42	TV Geisenfeld, Abt. Tennis	Ilmgrund 17	Geisenfeld	1812	1116
 1	Zahnarztpraxis Wolfgang Gärber	Stadtplatz 1	Geisenfeld	1839	1118	08452 730606		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00, Fr 8:00–13:00
+48	Turnverein Geisenfeld 1893 e.V.	Jahnstraße 14	Geisenfeld	1804	1126
+41	FC Geisenfeld e.V. 1923	Jahnstraße 11	Geisenfeld	1800	1127
+66	Hallertauer Heimat-und Hopfenmuseum		Geisenfeld	1831	1135		http://www.heimatmuseum-geisenfeld.de
 0	Praxis Dr. Fleige	Kirchplatz 2	Geisenfeld	1837	1141	08452 2555	www.praxis-dr-fleige.de	Mo–Fr 8:00–12:00; Mo, Do 15:00–19:00; Di nach Vereinbarung
 4	Kinder- und Jugendarztpraxis Halwas	Bahnhofstraße 15		1790	1178	08452 70929		Mo–Di, Do 8:30–12:00, 15:00–18:00; Mi 8:30–12:00; Fr 8:30–13:30
 33	OXYGEN Fitness & Wellness	Im Gewerbegebiet 11	Geisenfeld	1810	1180	08452 7353009	fitness-oxygen.de	Mo–Fr 8:00–22:00; Sa 8:00–18:00; So 9:00–16:00; Feiertag 9:00–14:00
+38,35	Taekwon-Do Zentrum Geisenfeld	Im Gewerbegebiet 11	Geisenfeld	1808	1181	0176 56763389	taekwondo-geisenfeld.de
+50	Skatepark			1757	1264
+56	Reitanlage			1766	4796
 23	DOLLESCHEL+TEAM			1942	1135
 1	Humulus Lupus Dent			1942	1138
 0	Hausarztpraxis Dr. med. Lorenz Eberle	Kleine Rosenstraße 1	Geisenfeld	1853	1140	08452 7177	www.doktoreberle.de
+60	Schützenheim			1909	1220
+38,41	SpvGG Engelbrechtsmünster e.V.	Hofmarkstraße 36		1917	1404		www.spvggengelbrechtsmuenster.de
+46	Beachvolleyball-Platz			2032	549
+46				2001	570
 23	Betriebsarzt			2065	119
-0				2147	371
 1	Praxis für Zahnerhaltung	Mainburger Straße 2	Elsendorf	2092	3097	08753 213	www.dr-anette-wehnert.de	Mo–Fr 8:00–12:00, Mo, Do 14:30–19:00; Di, Mi, Fr 12:30–17:00
+38,41	TSV Elsendorf			2118	3103
+39	Sporthalle Elsendorf			2090	3124
+45	Sportplatz Grundschule			2088	3138
+30			Siegenburg	2217	3653		www.zellner-sandra.de
 56	Reitanlage Schreiner			2317	857
+79	Theaterfreunde Train/St. Johann	Sankt-Johanner-Straße 34	Train	2316	3190
+39	Mehrzweckhalle	Schulweg 3	Train	2298	3315
+72	Bücherei			2298	3316
 1	g			2352	736
+42	Tennisabteilung TSV Großmehring	Dammweg 1	Großmehring	2615	272	08407 8860	www.tsv-grossmehring.de/Tennis
+60	Schützenverein Lohengrin Großmehring e.V.	Dammweg	Großmehring	2621	274	08407 8860
 54	Minigolf			2623	286
+87	Heimat- und Trachtenverein Donautaler	Dammweg 5	Großmehring	2618	287		donautaler-grossmehring.de
+45				2611	288
+50				2609	289
+46				2635	451
 40	Warmbad Irsching			2638	750
+50,51				2630	753
+39	SV Irsching-Knodorf			2641	768		svirschingknodorf.de
+46				2633	1054
 0	Dolleschel+Team	Hartackerstraße 35	Vohburg an der Donau	2649	1256	08457 9366790		Mo–Fr 8:00–12:00; Mo 15:00–17:00
-1				2638	1899
+39	Turnhalle Münchsmünster			2642	1873
 33	Prä-Vita Gesundheits- und Fitnessstudio	Tassilostraße 58		2608	1916
+40	Freibad Geibenstetten			2617	2546
+46				2616	2551
+45				2615	3427
+38,40	DLRG OV Siegenburg e.V	Perkaer Weg 19	Siegenburg	2601	3481		siegenburg.dlrg.de
 40	Freibad Siegenburg			2605	3488
+72	Stadtbibliothek Vohburg an der Donau	Agnes-Bernauer-Straße 1	Vohburg an der Donau	2712	1173	08457 9 36 97 00		Di 10:00–13:00, 15:00–18:00; Do 10:00–13:00, 15:00–18:00; Fr 10:00–13:00, 15:00–18:00; Sa 10:00–13:00; Mi 8:00–14:00; Feiertag zu
 1	Dr.med.dent Milan Adam	Donaustraße 17	Vohburg an der Donau	2706	1179	08457 930025	www.zahnarztpraxis-dr-adam.de	Mo–Do 8:00–12:00, Mo, Di 14:00–18:00, Do 14:00–19:00, Fr 8:00–14:00
+73	Haus der Musik			2704	1196
 23	Dr. Haller			2697	1201			Mo–Fr 8:00–12:00, Mo, Di, Do, Fr 14:30–17:00
-39	Agnes-Bernauer-Halle			2666	1240
+60	Schützenverein Alt-Vohburg 1947 e.V.	Schützenstraße 25	Vohburg an der Donau	2746	1247
+45				2666	1252
+45				2684	1280
+46				2685	1294
+50				2686	1311
+45				2688	1311
+44				2666	1340
 0	Dr. med. Peter Zeller	Lindenstraße 40	Münchsmünster	2689	1820
+50				2679	1876
+86	Bürgersaal			2661	1899			Anlassbezogen
+79	Schoagara Dorfbühne	Mühlweg 5	Neustadt an der Donau	2693	2038		http://www.dorfbuehne-schwaig.de
+63	Modellflugclub Neustadt/Do. e.V.			2746	2265		http://mfc-neustadt.de
+38	SC Kirchdorf e.V. Sportheim			2704	4100
+72	Benedictus-Bücherei			2679	4668			Di 9:00–12:00; Mi 16:30–18:30; Do, Fr 9:00–12:00; Sa 14:00–15:00; Schulferien Di, Do, Fr zu; Feiertag zu
+45				2685	4682
+38,42	TSV Rohr Abteilung Tennis			2739	4692		tsvrohr.ebusy.de
 40	Freibad			2725	4694
+38	SV Rohr u. Sportgaststätte			2734	4701
+38	Hallertauer Reit- und Fahrverein	Badstraße 12		2724	4708
+42	TC Menning			2821	986		www.tc-menning.de
+41	Sportverein Menning 1954 e.V.			2816	989		svmenning.de
+86	Jugendhäusl Menning	Kirchstraße 11	Vohburg an der Donau	2826	998
+40	Großer Stadtweiher		Neustadt an der Donau	2776	2216
 33	Clever fit	Gewerbepark 17b	Neustadt an der Donau	2927	2640	09445 9918659	www.clever-fit.com/de/fitnessstudio/neustadt-a-d-donau/	Mo–Fr 7:00–22:00; Sa–So 9:00–21:00
+50	Skateboardbahn			2952	491
+42	Tennishalle			3043	1122
+50				3002	1902
+45				2960	2668
+83	Obst- und Gartenbauverein	Gewerbepark 3a	Neustadt an der Donau	2951	2672
 1	Zahnarztpraxis Dr. Claudia Groda	Sudetenstraße 5	Neustadt an der Donau	3038	2677	09445 7064	www.groda-zahnarztpraxis.de
+64	Vogel- und Tierpark Abensberg	Welschenbach 4	Abensberg	3046	3248	09443 7110	www.vogelpark-abensberg.de	Di–So 9:00–18:00
+53,48,41,42	TSV Offenstetten	Am Birket 12	Abensberg	3041	3972
 0	Thomas Lips	Obere Marktstraße 4	Kösching	3112	2	08456 8811		Mo–Do 8:00–12:00; Fr 8:00–13:00; Mo, Di 16:00–18:00; Do 17:00–20:00
+72	Gemeindebücherei			3103	3			Di, Do 14:30–18:30; Mi 9:00–11:00; So 10:00–12:00
 0	Dr. med. Bräunlein	Untere Marktstraße 2	Kösching	3109	14	08456 7070		Mo–Do 7:30–11:30; Fr 7:30–13:00; Do 15:00–18:00; Mo 14:30–17:00
+33	Positiv Fitness Kösching	Untere Marktstraße 3	Kösching	3113	15	08456 964000	www.positiv-gruppe.de	Mo–Fr 8:00–22:00; Sa, So 9:00–18:00
 1	Dres Plank - Praxisteam für Zahnheilkunde	Untere Marktstraße 3	Kösching	3112	16		http://www.zahnarzt-koesching.de	Mo–Mi, Fr 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 16:00–19:00
 3	Frauenarztpraxis Schütz/Wilde/Borris	Krankenhausstraße 21	Kösching	3144	73	08456916111	http://www.frauenarztpraxis-schuetz-wilde-borris.de	Mo–Do 8:00–20:00; Fr 8:00–15:00
 54	Minigolf			3102	138
 40	Bad am Berg			3090	148		bad-am-berg.de
+66	Kleinhäuslermuseum	Römergasse 28		3099	1859
 0,10	Dr. med. Gunther Krause	Marktplatz 7	Pförring	3079	1888	08403 555		Mo–Do 8:30–11:30; Fr 8:30–12:00; Mo–Di 15:00–17:30; Do 15:00–18:00
+86	Jugendheim	Marktplatz 15	Pförring	3082	1901
+56	Bianca Ranch			3119	2479
+50	Skatepark Herrnstraße			3076	2583
+86	Jugendzentrum Neustadt/Donau		Neustadt a.d.Donau	3080	2586			Mo, Di, Do 16:00–21:00; Mi 14:00–18:00; Fr 17:00–22:00
 1	Zahnarztpaxis Dr. Emanuela Wagner	Bahnhofstraße 8	Neustadt an der Donau	3070	2633	09445 644	zahnarztpraxis-emanuela-wagner.de	Mo–Do 8:30–18:00; Mi, Fr 8:30–13:00
 0,14	Gemeinschaftspraxis Graf	Bahnhofstraße 8	Neustadt an der Donau	3069	2633	09445 2851	gemeinschaftspraxis-graf.de	Mo–Do 7:30–12:00, Mo–Di 15:00–18:00, Do 17:00–19:00, Fr 7:30–14:00
 1	Gemeinschaftspraxis HRS	Herzog-Ludwig-Straße 14	Neustadt an der Donau	3085	2638	09445 991 878	www.zahnaerzte-hrs.de
+72	Stadtbücherei Neustadt/Donau	Stadtplatz 3	Neustadt an der Donau	3094	2644	09445 971763	opac.winbiap.net/neustadt_donau/index.aspx	Di 14:00–19:00, Mi 10:00–13:00, Do 14:00–18:00, Fr 14:00–18:00
+86	Bürgersaal Neustadt/Donau		Neustadt a.d.Donau	3096	2644			Nach Vereinbarung
+72	Stadtbücherei Neustadt a.d. Donau		Neustadt a.d.Donau	3096	2645			Di 14:00–19:00; Mi 8:00–13:00; Do, Fr 14:00–18:00
+86	Kulturhaus Storchenwirt	Stadtplatz 13	Neustadt an der Donau	3090	2648		www.neustadt-donau.de/freizeit/kulturhaus-storchenwirt	Mo, Do 9:00–11:30, 16:00–18:00; Di, Mi, Fr 9:00–11:30
 23	Dr. Rudolf Hild	Regensburger Straße 1	Neustadt an der Donau	3092	2662			Mo 11:00–12:00
+40	Hallenbad Neustadt	Schillerstraße 6	Neustadt an der Donau	3068	2676
+87	Vereinsheim	Bad Gögginger Straße 48	Neustadt an der Donau	3125	2682
+49	Hochseilgarten			3146	2815
+45	Freizeitzentrum Abensberg			3065	3409
+24	Praxis Keil & Turic	Josef-Stanglmeier-Straße 2	Abensberg	3104	3416	09443 7337	www.keil-turic.de
+42	Josef-Stanglmeier-Halle	Aumühlstraße 1	Abensberg	3063	3431	09443 6777	www.josef-stanglmeier-stiftung.de
 24	Gabriele Specka			3146	3448	09443 5859
 9	Spielvogel Stephan Sportmedizin			3147	3448	09443 1225	www.orthopaedie-sportmedizin.de
+66	Stadtmuseum	Dollingerstraße 18	Abensberg	3146	3456	09443 9103 59	www.stadtmuseum-abensberg.de	Di–So 10:00–17:00
+67	Abensblicke Abensberg			3118	3470
 0	Gemeinschaftspraxis für Allgemeinmedizin	Frühlingstraße 1c	Abensberg	3149	3505		www.praxis-abensberg.de
+24	die Stadtphysios	Frühlingstraße 1c	Abensberg	3148	3506	09443 9289744	www.physiotherapie-david-haller.de
+46				3109	3624
 40	Freibad Abensberg			3118	3632
+42	TC Abensberg			3118	3648
+45				3065	3692
+56	Reitschule Resch Günter	Gaden 17	Abensberg	3078	3694	09443 2608	http://www.reitschule-resch.de
 33	Positiv Fitness	Rudolf-Diesel-Straße 11	Abensberg	3064	3780	09443 9281111	www.positiv-fitness.de/club-standorte/abensberg	Mo–Fr 8:00–22:00; Sa, So 8:00–18:00
 2,15,8	Ärztehaus Abensberg	Werner-von-Siemens-Straße 1	Abensberg	3075	3808		aerztehaus-abensberg.de
 33	Gesundheitsforum Offenstetten	Öxlau 5	Abensberg	3084	3930		gesundheitsforum.bayern
 22	Klinik Kösching	Krankenhausstraße 19	Kösching	3150	69	08456 710	http://www.klinik-koesching.de
+38,63	Modellflug-Club Kösching e.V.			3183	326		mfc-koesching.de
+63	Modell-Flugplatz Kösching	Dollinger Weg	Kösching	3184	327
+87	DLRG Ortsverband Neustadt/Donau	Alte Donaustraße 54	Neustadt an der Donau	3181	2467	09445 7144	neustadt-donau.dlrg.de
+67	Abensblicke Bad Gögging			3227	2784
 54	Spiel Golf			3237	2800
+38,40	TSV Bad Gögging			3167	2809
 23	Ärztehaus			3202	2837
 22	Hotelklinik Passauer Wolf			3202	2879
-40	Whirlpool 33°C			3187	2890		www.limes-therme.de
-40	Whirlpool 34°C			3190	2892		www.limes-therme.de
-40	Schwimmbecken 28°C			3187	2892		www.limes-therme.de
-40	Becken 34°C			3189	2893		www.limes-therme.de
+39	Marc Aurel	Heiligenstädter Straße 34-36	Neustadt an der Donau	3170	2881	09445 9580	www.marcaurel.de
+40	Limestherme	Am Brunnenforum 1	Neustadt an der Donau	3188	2890		www.limes-therme.de	Mi–Di, Feiertag 8:00–20:00; Do 8:00–22:00; 24. Dez: zu; 25. Dez: zu; 31. Dez zu; 1. Jan: 14:00–20:00
 23	Passauer Wolf Fachklinik			3194	2917
+50				3192	3325
+86	Jugendzentrum Gleis 1	Bad Gögginger Weg 12	Abensberg	3189	3332
+46				3192	3336
+45				3189	3336
+66	Kuchlbauers Bierwelt			3170	3426
+79	Theatergruppe Lampenfieber	Bahnhofstraße 29	Abensberg	3193	3482		www.theater-am-bahnhof-abensberg.de
+80	Roxy Kino Abensberg	Regensburger Straße 9	Abensberg	3166	3494
 23	Dr. med. Rothenwallner / Dr. med. Schütz	Stadionstraße 24	Abensberg	3167	3539			Mo–Di 8:00–11:30, 16:00–18:00; Mi 8:00–11:30; Do–Fr 8:00–11:30, 16:00–18:00
-39	TSV Mehrzweckhalle			3174	3547
+40	Lehrschwimmhalle Abensberg	Stadionstraße 46	Abensberg	3159	3589	09443 914 361	www.landkreis-kelheim.de/leben-arbeiten/schwimmhallen/#SchwimmhalleAbensberg	Mo 16:00–18:00; Di, Do, Fr 16:00–21:00; Mi 14:00–18:00; Sa 13:00–16:00; So 10:00–15:00
 23	Dr. Ramsauer	Kagrastraße 28a	Abensberg	3188	3619
+39	TSV Abensberg			3171	3654
+44				3273	884
+46				3259	895
 39	Ballspielhalle			3268	896		www.foerderverein-dolling.de
 23,22	Römerbad Klinik	Römerstraße	Neustadt an der Donau	3262	2782
+66	Römisches Museum für Kur- und Badewesen	Trajanstraße 8	Neustadt an der Donau	3259	2812		www.bad-goegging.de/Media/POI-Sehenswuerdigkeit-Ausflugsziel/Roemisches-Museum-fuer-Kur-und-Badewesen	So 10:30–11:30; Di–Sa 16:00–17:00
+67	Auf dem Galgenberg			3265	3514
+39	Turnhalle			3273	3662
+45	Basketballplatz (Sammelstelle bei Feueralarm)			3276	3670
+38,41	SV Großmuß	Abensberger Straße 26	Hausen	3340	4525	09448 307	http://www.sv-grossmuss.de
+39	FSV Sandharlanden			3376	3090		fsv-sandharlanden.de
+40	Badesee "Tegelgrube"			3374	4662
+38	TV Herrnwahlthann 1932 eV	Dorfstraße 60		3404	4849
+66	Geburtshaus Anna Schäffer			3507	1448
+38	SC Mitterfecking Sportheim	Schulstraße 2a		3735	4463
 33	SC Mitterfecking Abteilung Kraftsport	Oberfeckinger Straße 6		3735	4472		www.sc-mitterfecking.de/index.php/sc-mitterfecking-kraftsport
+38	SC Thaldorf	Schulstraße 13		3775	4006
+41	SgVgg Weltenburg			3905	3223
+46				3948	4308
 40	Freibad Saal			3942	4309
-40	Kinderbecken			3983	1444
-40	Freibad Altmannstein			3983	1448
+46				3987	1442
+40	Freibad Altmannstein			3980	1446
+60	Schützengesellschaft 1560 Altmannstein e.V.	Ingolstädter Straße 41	Altmannstein	3964	1464		http://www.sg1560altmannstein.de
 0	Dr. Michael Wördehoff Allgemeinarzt			3976	1501
 0	Markus Ott Facharzt für Allgemeinmedizin			3976	1501
+66	Ignaz-Günther-Museum			3970	1509
+66	Marktmuseum			3970	1519		www.altmannstein.de/sehenswertes/marktmuseum-1591/	KW 21–37 So 10:30–12:00
+39	Turnhalle			3974	1574
+66	Museum im Felsenkeller			3986	3199		www.kloster-weltenburg.de/kloster-kirche/besucherzentrum/
+40	VFL Sportplatz und Schwimmbad			4030	4077
+40	Hallenbad Saal	Lindenstraße 28	Saal a.d.Donau	4008	4204
 0	Dr. Schindlbeck Arztpraxis			3964	4249
 0	Dr. Bräutigam Arztpraxis			4002	4257
+61	Saaler Pfandl	Mitterer Weg 2	Saal a.d. Donau	4020	4287
+38,57	Kanu-Club Kelheim		Kelheim	4094	3513		kanu-club-kelheim.org
+67	Wieserkreuz			4096	3546
 7		Donaupark 20a		4133	3653
 1		Donaupark 20a		4133	3654
 1	Zahnwolke Kelheim	Donaupark 32	Kelheim	4116	3703	09441 6853780	www.zahnwolke.de	Mo–Do 9:00–12:00, 13:00–17:00; Fr 9:00–12:00, 13:00–16:30
 1,2,19	Mund- Kiefer- Gesichtschirurgie	Donaupark 3	Kelheim	4118	3707	094 41703595	www.mkg-kelheim.de	Mo–Fr 8:00–13:00, 14:00–17:00
 23	Haus der Gesundheit	Donaupark 6	Kelheim	4128	3717		www.hdg-kelheim.de
+45				4144	3770
+39	Sportinsel	Am Pflegerspitz 1	Kelheim	4141	3776	09441 7990	www.sportinsel-kelheim.de
+45				4072	3799
+53	Gaststätte Kegelstüberl	Am Altmühlfeld 6	Kelheim	4131	3853	09441 10310
 54	Minigolfanlage	Am Altmühlfeld 3	Kelheim	4124	3862	09441 4269	minigolf-kelheim.de	Mo–Do 15:00–19:00; Fr, Sa 13:00–21:00; So, Feiertag 13:00–21:00
-40	Keldorado	Rennweg 60	Kelheim	4132	3868			Mai–Sep 9:00–21:00; Okt–Apr Mo–Fr 9:00–20:30, Sa–So 9:00–20:00; Dez 24–25 zu; Dez 31–Jan 01 zu
-39	Mehrzwecksporthalle			4126	3877
+40	Keldorado	Rennweg 60	Kelheim	4132	3868			Mai–Sep 9:00–21:00; Okt–Apr Mo–Fr 9:00–20:30, Sa–So 9:00–20:00; 24.–25. Dez zu; 31. Dez–1. Jan zu
+39	Sportzentrum Kelheim			4125	3898
 23	Ärztehaus Kelheim	Finkenstraße 4	Kelheim	4147	3925
+38	Sportheim SV Kelheimwinzer	Zum Sportplatz 10	Kelheim	4126	4142
+41	SV Kelheimwinzer	Zum Sportplatz	Kelheim	4123	4146		www.sv-kelheimwinzer.de
+79	Theaterspielkreis Saal	Hafenstraße 43	Saal a.d.Donau	4093	4301
+67	Teufelsfelsen			4133	4721
 55	Golfanlage Bad Abbach - Deutenhof	Gut Deutenhof	Bad Abbach	4066	4965	094 0595320	www.golf-badabbach.de
+39	Kanu-Club Kelheim	Kalkwerkstraße 1	Kelheim	4151	3627	09441 1378	kanu-club-kelheim.org
+38	Neues Bootshaus	Kalkwerkstraße 1	Kelheim	4150	3627	09441 1378	kanu-club-kelheim.org
+66	Orgelmuseum	Am Kirchensteig 4	Kelheim	4176	3659		orgelmuseum-kelheim.de
+38,49	DAV Kelheim			4193	3677		www.alpenverein-kelheim.de/startseite.html
+67	Maria Fels			4246	3689
+72	Stadtbücherei	Alleestraße 21	Kelheim	4189	3694	09441 10441	www.stadtbuecherei-kelheim.de	Mo, Di, Do 15:00–18:00; Mi 10:00–13:00; Fr 10:00–14:30
+66	Archäologisches Museum			4177	3703		www.archaeologisches-museum-kelheim.de
 1	Zahnarztpraxis Anja Ljunggren	Stadtknechtstraße 2		4167	3708		www.zahnarzt-donautor.de
 5	Hautarztpraxis Dr. Muth	Donaustraße 14	Kelheim	4179	3713	094 413325		Mo 9:00–12:00, 15:00–18:00; Di 9:00–12:00, 16:00–18:00; Do 9:00–11:45, 15:00–18:00; Fr 8:30–13:30
+86	Kultur Kantine	Donaustraße 12	Kelheim	4179	3717		kulturkantine.kaffeekreativ.bayern	Nach Vereinbarung
 2	Kieferorthopädie Dr. Julia Sänger	Alter Markt 20	Kelheim	4167	3724	094 412089430	www.kfo-saenger.de	Mo, Di, Do 8:30–18:00
+27	Logopädische Praxis Barbara Seidl	Alter Markt 9	Kelheim	4168	3726	094 41175995	www.logopaedie-kelheim.de
+33,35,34	Budo Akademie Health & Fitness Center	Am Oberen Zweck 8	Kelheim	4214	3731	09441 12439	www.budo-akademie-kelheim.de
+80	Kinocenter Kelheim			4189	3733	09441 4747	www.kinocenter-kelheim.com
 0	HDZ	Riedenburger Straße 2	Kelheim	4211	3740
 1	Dr. Dr. Miroslav Mrzilek	Friedhofstraße 9	Kelheim	4206	3755
+50				4156	3769
+45				4216	3806
 15	Dr. Florian Grum	Schäfflerstraße 4	Kelheim	4204	3825	094413052		Mo, Di, Do 8:30–12:30, 14:00–17:30; Mi, Fr 8:30–12:30
 30	Emeier	Schäfflerstraße 4	Kelheim	4204	3825	094416858820	http://www.heilpraktiker-emeier.de
 33	Positiv Fitness	Schäfflerstraße 1	Kelheim	4216	3832	094 416858411	www.positiv-fitness.de/club-standorte/kelheim	Mo–Fr 8:00–22:00; Sa, So, Feiertag 8:00–18:00
+0	KVB Bereitschaftspraxis Kelheim	Traubenweg 3	Kelheim	4242	3853
 22	Caritas-Krankenhaus St. Lukas	Traubenweg 3	Kelheim	4239	3858	09441 7020	csl-kelheim.de
+24	Physiozentrum Tobias Rott	Kelheimwinzerstraße 158		4170	3962	094415632	www.physiozentrum-rott.de	Mo, Do 8:00–20:00; Di 8:00–18:00; Mi 8:00–17:00; Fr 8:00–15:30
+66	Bauernhofmuseum Josef Böhm			4325	2071
+46				4275	2956
+39	Sportplatz			4274	2965
+38	Sportheim Kapfelberg	Römerbruchstraße 28	Kelheim	4276	4800
+41	SpVgg Kapfelberg	Römerbruchstraße 28	Kelheim	4277	4806		http://www.spvgg-kapfelberg.de
+38	SV 66 Pondorf e.V.			4414	502		www.sv-pondorf.de
+46				4408	2534
+67	Maifelsen			4358	2801
+67	Essing-Blick			4410	2847
+66	Feuerwehrmuseum Essing			4383	2911
 1	Zahnarzt Albin Melzl	Hauptstraße 1	Ihrlerstein	4406	3618			Mo, Di 8:30–12:30, 14:00–18:30; Mi, Fr 8:30–12:30; Do 8:30–12:30, 14:00–18:00
+86	Jugendtreff Ihrlerstein	Hauptstraße 1	Ihrlerstein	4406	3620		www.kai-ev.de/standorte/ihrlerstein/	Di, Do 17:30–21:00
+46				4407	3638
+67	Klamm-Aussicht			4480	2326
+49	Hochseilgarten Kelheim			4514	3157
+38,42	TC Ihrlerstein			4471	3635		www.tennis-ihrlerstein.de
+38,41	SV Ihrlerstein			4470	3640	094 414350	www.sv-ihrlerstein.de
 56	Reitstall Dürnstetten			4520	4377		www.reitstall-duernstetten.de
+46	Beachvolleyball-Platz			4475	4966
+67	Ruine Tachenstein			4634	1804
+64	Falkenhof Schloss Rosenburg	Schlossweg 7	Riedenburg	4605	1809	09442 2752	www.falkenhof-rosenburg.de	Di–So 10:00–17:00; Ostern 1 Tag, Ostern 50 Tage 10:00–17:00
+67	Ruine Rabenstein			4606	1826
 1	Dr. Christina Neubauer			4629	1844			Mo, Di 8:00–13:00, 14:00–17:30; Mi 8:00–12:00, 13:00–16:30; Do 8:00–12:00; Fr 8:00–13:00, 14:00–17:00
-39	Mehrzweckhalle Viehhausen	Am Klosterfeld 12		4817	4635
+66	Kristallmuseum Riedenburg	Bergkristallstraße 1	Riedenburg	4593	1896	09442 90030	www.kristallmuseum-riedenburg.de	Di–Fr 10:00–17:00; Sa, So, Feiertag 9:00–18:00
+67	Dichterfelsen			4560	1929
+67	Kreuzfelsen			4555	1955
+41	SpVgg Wolfsbuch-Zell			4720	722		www.spvgg-wolfsbuch-zell.de
+66	Hofmarkmuseum		Riedenburg	4720	1486		www.schloss-eggersberg.de
+67	Jägerfelsen			4707	1774
+39	Johann-Simon-Mayr-Sporthalle			4664	1843
+86	Christoph-Simon-Haus			4662	1857
+67	Schwammerl			4655	1945
+46				4665	1984
+46				4788	987
+39	Beachvolleyball und Fußballplatz			4785	993
+39	Stockbahn SC Zell			4808	1046
+39	FC Viehhausen			4830	4469
+39	Stockbahn			4833	4471
+67	Rosskopf			4870	1245
+65	Altmühlbob	Sankt Agatha 6	Riedenburg	4859	1838	09442 906006	www.altmuehlbob.com	März: Sa–So 10:00–17:30; Apr–Okt: Mo–So, Feiertag 10:00–17:30
+49	Kletterparadies			4858	1844
+39	Drei-Burgen-Ring			4869	1860
+67	Falkenhorst			4938	1887
 40,68	Badesee St. Agatha			4884	1895		riedenburg.de/tourismus-kultur/aktivurlaub/baden/
-33,36				4961	3177
+63	Abflugrampe			4872	1992
+46				4898	2033
+67	Hohe Wand			4882	4809
+67	Flügelfelsen			4972	1349
+36				4961	3177
+67	Stifterfelsen			4989	4698

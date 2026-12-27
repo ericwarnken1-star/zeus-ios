@@ -1,0 +1,441 @@
+86	Bürgerhaus Erdorf	Schulstraße 8	Bitburg	15	710
+45,44				10	715
+60	TARGET WORLD Landscheid	Auf Klingelborner Heid	Landscheid	12	2689
+22	St. Elisabeth Krankenhaus		Wittlich	2	3921	06571 15 0	http://www.verbund-krankenhaus.de	Immer offen
+42	Tennis&Sportplatz Lüxem			27	3961
+86	Bürgerhaus Neuerburg	Tannenstraße 1	Wittlich	12	4485
+66	Römische Villa Otrang			141	462		http://www.villa-otrang.de
+86	Bürgerhaus Badem	Auf Urbett 4	Badem	52	1078
+39	Sportplatz Neuerburg			67	4565
+38,41	Clubhaus FC Bausendorf			131	4930
+39	Gemeinde- und Sportzentrum Bausendorf			135	4939
+56	Islandpferdehof Kleer		Minderlittgen	184	3217		www.islandpferdehof-kleer.de
+56	Reitanlage Eichhorn-Nels		Minderlittgen	172	3232
+86	Bürgerhaus			172	4262
+86	Jugendhaus Nattenheim			335	242
+40	Freibad			341	900
+39	Sportanlage Kyllburg			348	1013
+66	Alte Mühle			284	2555
+38	Sportverein Grün-Weiß Großlittgen			303	2923
+39	Sportplatz Plein			305	3702
+67	Schieferlay			266	4723
+86	Haus der Begegnung	Marktplatz 11	Kyllburg	385	862
+1	Dr. Carola Franzen	Hochstraße 10	Kyllburg	406	892	06563 9667 0	www.zahnarztpraxis-dr-franzen.de
+14,10	Dr. med. Matthias Ihßen			415	903
+37	Pfahlbautensauna			372	2364
+67	Strenger Hals			481	1034
+67	Burgblick			479	3136
+39	Turnhalle Hasborn	Am Bahnhof 3	Hasborn	549	4109
+86	Bürgerhaus			547	4111
+86	Bürgerhaus Wispelt			504	4831
+56	River Ranch			593	28		www.riverranch.de
+86	Bürgerhaus	Hauptstraße 39	Niederscheidweiler	632	4457
+67	Weisserlay			589	4720
+86	Jugendraum Oberöfflingen			656	3663
+56	Mauritiushof			664	4315	06574 8888	http://www.mauritiushof.de
+86	Bürgerhaus Oberscheidweiler	Brunnenstraße 3	Oberscheidweiler	744	4338
+63	Modellflugclub "Die Falken" e.V. Hontheim			664	4780
+78	Hunting Art	Schulstraße 20	Hontheim	689	4893		http://www.huntingart.de/index.html
+30,25	Naturheilpraxis Golumbeck	Sonnenstraße 4	Hontheim	702	4934	02674 9131999	naturheilpraxis-golumbeck.de	Mo–Fr 9:00–12:00, 16:00–18:00
+86	Bürgerhalle	Bertricher Straße 2	Hontheim	687	4948
+44				755	2529
+67	Aussichtsturm Mosenberg			812	2805
+87	DRK Ortsverein Vulkaneifel um Manderscheid			844	3090
+67	Philosopheneck			760	3218
+23	Eifelklinik	Mosenbergstraße 19		893	2994
+66	Maarmuseum	Wittlicher Straße 11	Manderscheid	916	3076	06572 920312	maarmuseummander-dgwo2cc74h.live-website.com	Di–So 14:00–17:00
+40	Freibad Manderscheid			884	3119
+86	Kurhaus	Grafenstraße 21	Manderscheid	913	3124
+66	Heimatmuseum			927	3124		www.heimatmuseum-manderscheid.de
+67	Biermanns-Ruh			880	3173
+67	Bergfried			942	3175			Immer offen
+67	Bergfried			919	3178
+86	Bürgerhaus Wallscheid			948	3767
+40	Naturfreibad Meerfelder Maar			1015	2624
+67	Meerfelder Maar			974	2644
+44				960	2991
+67	Belvedere			970	3184
+55	Golfanlage Lietzenhof			1083	122
+56	Windrosen-Ranch	Binsenmühle 1	Deudesfeld	1109	2128	06599 927772	www.windrosen-ranch.de
+67	Landesblick			1064	2576
+67	Fuchskopf			1139	2771
+67	Schöne Aussicht			1060	3183
+46	Beachvolleyballplatz			1133	3444		eckfeld.lima-city.de
+45	Streetballplatz			1137	3445		eckfeld.lima-city.de
+86	Jugendraum			1100	3451		eckfeld.lima-city.de
+72	Gemeindebücherei Eckfeld			1103	3466		eckfeld.lima-city.de	Sa 14:00–16:00
+66	Vulkanhaus Strohn			1101	4211	06573 953721	www.vulkanhaus-strohn.de	Di–So 10:00–17:00
+86	Bürgerhaus	Zur Schweiz 2	Strohn	1101	4223
+86	Bürgerhaus			1105	4661
+78	Rudis Zementstein Atelier	Hontheimer Straße 13	Strotzbüsch	1096	4674	06573 1096
+67	Siebenbachtal			1072	4748
+67	Aussichtsplattform Achterhöhe			1074	4868
+67	Aussichtspunkt Schutz Schutzhütte Burberg			1320	2540
+44				1289	2615
+86	Bürgerhaus / Gemeindehaus	Hauptstraße 13b	Schutz	1287	2616		www.schutz-vulkaneifel.de
+44				1258	2778
+67	Lieserblick			1279	3141
+54	Minigolf Gillenfeld			1272	4019			Do–Mo 13:00–21:00
+0	Dr. Erich Filinski & Dr. Sandra Pitzen & Dr. med. Alois Pitzen			1270	4057	06592 9588 0
+57	Bootsverleih Freibad Pulvermaar			1323	4296
+68	Naturfreibad			1316	4297
+40	Freibad Pulvermaar			1311	4302
+44				1325	4350
+45				1324	4352
+66	Schulmuseum	Hauptstraße 65	Immerath	1286	4646	06573 9526182	www.vgv-daun.de/vg_daun/B%C3%BCrgerservice/Kulturelles/Museen/Schulmuseum%20Immerath/
+86	Bürgerhaus	Im Brühl 15	Udler	1360	3772
+86	Bürgerhaus			1405	3966
+60	Schützenhaus			1528	2148
+67	Tellerley			1485	3118
+67	Mürmesblick			1546	3990
+67	Mürmesblick			1494	4042
+86	Bürgerhaus	Büchelweg 20	Ellscheid	1490	4143
+67	Dorfblick			1505	4220
+67	Ellscheider Maarblick			1471	4270
+67	Salm			1575	1907
+45				1628	2669
+67	Aussichtsplattform Aarley			1585	2939
+67	Aarlay-Kreuz			1581	2990
+67	Loehley			1605	3090
+44				1637	3110
+86	Bürgerhaus			1636	3137
+53	KSC Daun-Weiersbach e.V.	Üdersdorfer Straße 3	Daun	1634	3138		http://www.ksc-daun-weiersbach.de
+22	MEDIAN Kliniken Daun Altburg			1596	3442	06592 201800	www.median-kliniken.de/de/median-klinik-daun-altburg/
+67	Riesenbank Birresborn			1709	996
+67	Eifel Blick			1721	3325
+67	Schalkenmehrener Maar			1714	3524
+54	Minigolf			1676	3551
+40,68	Naturfreibad Schalkenmehrener Maar			1681	3554	06592 9849892	www.schalkenmehren-eifel.de/maarbad	Mo–So 10:00–19:00
+67	Maarkreuz			1747	3586
+66	Heimwebereimuseum			1663	3607
+41	FC Demerath 1976 e.V.			1709	4428
+86	Bürgerhaus			1731	4428
+1	Dr. Dalewska	Fischbachstraße 1	Birresborn	1755	1244
+23	Dr. Peters	Mürlenbacher Straße 6	Birresborn	1753	1249
+46				1770	1278
+64	Wild- & Erlebnispark Daun	Wildparkstraße 1	Daun	1791	3002	06592 3154	www.wildpark-daun.de	15. März–29. Okt Mo–So, Feiertag 10:00–18:00; 30. Okt–15. Nov Mo–So, Feiertag 10:00–17:00; 16. Nov–14. März Mo–So, Feiertag 10:00–16:00; bei Eis und Schnee geschlossen
+64	Wild- und Erlebnispark Daun			1818	3050			Apr–Okt: Mo–So 10:00–18:00; Nov–März: Mo–So 10:00–16:00; Nov–März: Feiertag zu
+56	Reitsportanlage im Grafenwald			1793	3181
+36				1826	3326
+57	Gemündener Maar Bootsverleih			1788	3372
+40	Schwimmbad am Gemündener Maar			1782	3383	06592 2520	www.xn--dauner-bder-s8a.de/gemuendener-maar/
+67	Dronketurm			1755	3422
+67	Priorfels			1767	3469
+86	Jugendzentrum Steineberg	Hauptstraße 16-20	Steineberg	1789	4140	06573 99140	jugendzentrum-steineberg.de
+67	Vulcano Infoplattform			1782	4185		kulturdb.de/einobjekt.php?id=8441
+28,16	Christian Liermann			1909	3123	06592 5739890	liermann-praxis.de	Termine nach Vereinbarung
+16	MEDIAN Klinik Daun Rosenberg			1930	3230	06592 2010
+67	Blick auf Kurpark Daun			1871	3290
+22	Krankenhaus Maria Hilf			1932	3322	06592 715 0	www.krankenhaus-maria-hilf.de
+52	Boulodrom			1893	3341
+45				1863	3346
+44				1863	3347
+86	Bürgerhaus			1870	4148
+67	Eifelblick "Am Apert"			2012	540
+67	Aussichtsturm Dietzenley			2026	1782			Immer offen
+31	Sattwa Ayurveda Daun			1960	2461	06592 9580069
+66	Mausefallen-Museum			1964	2471		http://www.mausefallendorf.de/museum/	Apr–Okt: Mi 14:00–16:00, Fr 15:00–17:00; Nov–März: zu
+60	SSC Daun Schießstand			2050	2877
+86	Bürgerhaus	Am Kirchberg 20	Daun	2037	2926
+11	Hölpes und Kohl Kardiologie	Alter Neunkirchener Weg 1b	Daun	1979	3182	06592 9828777	dres-rolf-hoelpes-und-georg-kardiologische-praxis.weblocator.de
+72	Kreisbibliothek	Freiherr-vom-Stein-Straße 15A	Daun	1981	3212	06592 933423	www.vulkaneifel.de/vulkaneifel-entdecken/kultur-freizeit/kreisbibliothek.html	Mo 9:00–14:00; Di 10:30–12:30, 14:00–18:30; Do 10:30–14:00; Fr 10:30–12:30, 14:00–18:30
+45				1988	3224
+0,14,21	Nephrocare Daun	Freiherr-vom-Stein-Straße 5	Daun	1980	3236	06592 95050	http://www.nephrocare-daun.de	Mo–Fr 8:00–12:00; sowie nach Vereinbarung
+1,8	Zahnzentrum Daun	Trierer Straße 20	Daun	1996	3249	06592 982320	http://dr-steffens.de	Mo–Fr 7:00–12:30, 13:30–18:00
+0	Dr. med.Alois Pitzen	Freiherr-vom-Stein-Straße 1A	Daun	1974	3260	06592 95880		Mo–Fr 7:30–12:00; Di 16:00–18:00; Fr 16:00–18:00
+0,4,14,29	Podologische Praxis Alexandra Marthen	Trierer Straße 12	Daun	1986	3260
+1	Praxis Dr. Rainer Lehnen	Freiherr-vom-Stein-Straße 1A	Daun	1973	3261	06592 1331	www.drlehnen.de	Mo, Di, Do 8:30–12:00, 14:00–16:00; Mi 8:30–12:30; Fr 8:30–13:30
+4	Praxis für Kinder und Jugendheilkunde Martina Holz	Trierer Straße 13	Daun	1990	3261	06592 985250
+1	Dr. med. dent. Martina Falk	Trierer Straße 9	Daun	1986	3266	06592 3837
+0	Dr. Johannes Reineke			1978	3267			Mo–Fr 8:00–12:00; Mo, Do 17:00–18:00; Sa 10:00–11:00
+80	Kinopalast Vulkaneifel	Leopoldstraße 31	Daun	2002	3271
+19	Chirurgische Gemeinschaftspraxis Dres. Dartsch, Grober			1993	3271
+77	Volkshochschule Daun	Leopoldstraße 29	Daun	2000	3272		www.vhs-daun.de
+40	Laurentiusbad			1984	3283		www.xn--dauner-bder-s8a.de/laurentiusbad-daun/
+66	Eifeler Vulkanmuseum	Leopoldstraße 9	Daun	1982	3297		www.vulkaneifel.de/eifel-vulkanmuseum/	Di–So, Feiertag 11:00–16:30
+5	Dr. Maria Reinike			1962	3313			Mo–Di, Do–Fr 8:00–12:00; Mo, Do 14:30–17:00; Feiertag zu
+50	Skatepark Daun			1986	3350
+86	Bürgerhaus	Ulmener Straße 20	Ulmen	2004	4599
+38	Vereinsheim SV Neunkirchen-Steinborn e.V.			2065	2965
+72	KÖB Heilig Kreuz Darscheid	Bahnhofstraße 1	Darscheid	2138	3868		www.darscheid.de/das-dorf/buecherei/
+24	Gesundheitszentrum Vulkaneifel	Eifel-Maar-Park 10	Ulmen	2112	4655
+24	Physiodom	Eifel-Maar-Park 10	Ulmen	2114	4658	02676 952826	www.physiodom.com	Mo–Do 8:00–21:00; Fr 8:00–19:00; Sa, So 10:00–16:00
+3	Dres.med. Klötsch/Wolfermann/Lehrmann	Eifel-Maar-Park 6	Ulmen	2110	4669	02676 9512700	www.frauenarztpraxis-ulmen.de
+42	Tennisclub Rot-Weiß Ulmen e.V.			2098	4688	02676 8345	www.tennisclub-ulmen.de
+33	Fitnessstudio Rondell	Eifel-Maar-Park 1	Ulmen	2112	4690	02676 910697	www.fitness-rondell.de	Mo, Mi, Fr 8:30–22:00; Di, Do 9:00–22:00; Sa 12:00–18:00, So 10:00–14:00
+44				2117	4707
+50				2115	4708
+1	Praxis Dr. Feige			2138	4740	02676 8283	www.zahnarzt-dr-feige.de
+23	Praxis Dr. Feindel	Alter Weg 7	Ulmen	2116	4762	02676 382
+23	Gemeinschaftspraxis Dr. med. Nicole Hetterich & Albert Leonhard	Bahnhofstraße 39	Ulmen	2130	4770	02676 93630	www.hetterich.eu	Mo–Sa 8:00–11:00, Mo–Di 16:00–20:00, Do 16:00–20:00
+26	Power & Fit GbR			2129	4770	02676 8496	www.powerundfit.org
+73	Gitarrenschule Junk	Bahnhofstraße 42	Ulmen	2129	4776	02676 1812
+33	Fitness4You	Winkelstraße 6	Ulmen	2094	4784	02676 9524477	www.fitness4you.training	Mo–Fr 9:00–12:00, 14:30–21:30; Sa 10:00–18:00; So 10:00–16:00
+30	Naturheilpraxis Laux			2098	4787		http://www.natura-laux.de
+30	Naturheilpraxis Huntscha	Winkelstraße 13A	Ulmen	2086	4791	02676 951 4661	www.praxis-huntscha.de	Mo 9:00–13:00, 15:00–18:00; Di 9:00–13:00, 16:00–19:00; Mi 9:00–13:00; Do 9:00–13:00, 16:00–20:00; Fr 9:00–14:00
+31	View Thai Massage	Alter Postplatz 4	Ulmen	2098	4794	0160 9346 9898	www.viewthaimassage.de	Mo–So 8:00–20:00
+1	Gemeinschaftspraxis Dr. Feuser, Dr. Becker	Marktstraße 8	Ulmen	2092	4796	02676 610
+86	Bürgersaal Ulmen	Weidenstraße 4	Ulmen	2068	4805
+67	Info und Aussichtsplattform "altes Pumpwerk"			2114	4836
+60	St. Matthias Schützenbruderschaft e.V.			2100	4915
+33	fit+	Sarresdorfer Straße 43	Gerolstein	2230	1511
+46				2207	1540
+66	Musée "Villa Sarabodis"	Sarresdorfer Straße 19a	Gerolstein	2231	1543
+40	Hallen- und Freibad			2208	1548			Mo–Sa 9:00–15:00; So, Feiertag 9:00–12:00
+86	Haus der Jugend			2245	1609		www.gerolstein-hdj.de
+7	Monika Staudt			2219	1613	06591 9580 0	praxis-staudt.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–17:00; Feiertag zu
+66	Naturkundemuseum			2219	1670
+66	Telefon- und Rundfunkmuseum			2219	1671
+86	Bürgerhaus Gees	Geeser Straße 51	Gerolstein	2202	2015
+16	Median Kliniken Daun - Thommener Höhe		Utzerath	2174	4156	06592 201699	www.median-kliniken.de/de/median-klinik-daun-thommener-hoehe/
+22	MEDIAN Rehazentrum Daun - Thommener Höhe		Darscheid	2173	4156
+15,16,17	Haaf Ranold Dr.med. Facharzt für Neurologie und Psychiatrie	Am Jungferweiher 7	Ulmen	2157	4760	02676 952950
+67	Munterley			2265	1553
+22	St. Elisabeth Krankenhaus Gerolstein			2264	1653		http://www.krankenhaus-gerolstein.de
+67	Hustley			2272	1692
+66	Bahnbetriebswerk Gerolstein	Kasselburger Weg 16	Gerolstein	2263	1759	06591 94998740	www.lokschuppen-gerolstein.de	Mai–Okt Mi, Sa, So, Feiertag ab 11:00; Jul–Aug 11:00–15:00
+86	Bürgerhaus Kirchweiler	Schulstraße 4	Kirchweiler	2310	2460
+86	Bürgerhaus	Kiefernweg 2	Daun	2300	2979
+67	Panoramarahmen RENGEN			2278	3436
+67	Müllenborner Felsensturz			2439	1005
+45				2434	1617
+64	Adler- und Wolfspark Kasselburg			2399	1852	06591 4213	adler-wolfspark.de	1. März–31. Okt: Mo–So 10:00–18:00; 1. Nov–23. Dez, 15. Jan–28. Feb: Sa, So 11:00–16:00; 26. Dez–7. Jan: Mo–So 11:00–16:00
+54	EifelAdventures Adventure-Minigolf			2394	2144		www.eifeladventures.de/minigolf/	Siehe Website
+52				2395	2158
+39	UL-Flugplatz Hinterweiler			2450	2554		http://dfc-vulkaneifel.de
+33	Fitness Stüffje	Strümpelsweg 2	Sarmersbach	2402	3791			Mo–So 6:00–23:00
+86	Bürgerhaus			2402	4845
+67	Rundblick „Rother Kopf“ am Eifelsteig			2453	1214
+86	Bürgerhaus Hohenfels-Essingen			2540	2270
+67	Eifelblick "Auf Heilert"			2608	357
+67	Dorfblick			2610	2231
+64	Streichelzoo			2579	4749			Mo–So 10:00–12:00, 13:00–16:00
+54	Adventure Golf			2573	4760			Mo–So 8:00–22:00
+53	Bowling Center			2576	4763			Mo–So, Feiertag 8:00–22:00
+40	Erlebnisbad Aqua Mundo			2581	4766		www.centerparcs.de/DE/DE/ferienpark/park-eifel/aqua-mundo
+52				2571	4774
+44				2572	4775
+44				2576	4801
+67	Eifelblick "Duppacher Höhe"			2702	519
+67	Hohe Eifel Blick			2745	3253
+25	Pferde-Osteopathie Heike Lechler		Boxberg	2704	3668	0163 3190661	tannenhof-boxberg.de
+41	SpVgg Struth			2673	3731
+78	Kulturzentrum Boxberg			2735	3778
+86	Bürgerhaus	Hauptstraße 19	Beinhausen	2666	3840
+67	Baumelbank Köttelbach			2747	4320
+67	Aussichtsturm Eifelguck			2672	4704			Immer offen
+86	Bürgerhaus Walsdorf	Koblenzer Straße 9	Walsdorf	2785	2113
+44				2874	695
+30	Praxis Lebensart			2936	1614
+45				2875	1643
+80	Eifelfilmbühne			2919	1655		www.eifelfilmbuehne.de
+65	Bolsdorfer Tälchen			2873	1662
+52				2875	1668
+42	Tennishalle			2877	1674
+39	Sporthalle Augustiner-Realschule plus Hillesheim			2893	1678
+23	Pip & Holbach			2929	1683
+45				2880	1683
+66	Geologische Sammlung und Heimatmuseum	Burgstraße 20	Hillesheim	2906	1698
+86	Haus der Jugend			2884	1702
+72	Katholische Öffentliche Bücherei	Graf-Mirbach-Platz 16	Hillesheim	2909	1707
+66	Kriminalhaus	Am Markt 5-7	Hillesheim	2916	1712		http://www.kriminalhaus.de
+86	Bürgerhaus Bongard	Im Wolfswieschen 12	Bongard	2936	3278
+23	Dr. med.	Regina-Protmann-Straße 3	Kelberg	2905	4129
+24	Therapiehaus Vulkaneifel	Dauner Straße 17	Kelberg	2856	4161	02692 933 010	www.therapiehaus-vulkaneifel.de
+24		Bonner Straße 9	Kelberg	2871	4184	02692 1435	www.ifah-kelberg.de
+23	Dr. med.	Browelt 15	Kelberg	2871	4205
+86	Bürgerhaus	Im Dorf 12	Kelberg	2916	4446
+33	WHY.BE.FIT			2981	1716
+66	Gespielte Wirklichkeit	Im Garten 1	Kelberg	2993	4181		gespielte-wirklichkeit.com	Mo–Sa 9:30–17:00
+60	Schützenhalle	Schützenstraße 4	Kelberg	2962	4189
+60	Geroquad			3147	1047
+55	Golfclub Eifel			3130	1717	06593 1241	golfclub-eifel.de
+67	Auf Döckel			3106	2166
+67	Blick nach Niederehe			3141	2381
+56	Reitstall Linden			3131	2541
+45				3127	2558
+23	Dr. med Ali El Daibani			3158	1063
+39	Sporthalle Lissendorf			3182	1121
+66	Museumsstellwerk - Lissendorf	Bahnhofstraße 14	Lissendorf	3178	1156		www.eifel.info/a-stellwerk-lissendorf	Apr–Sep: Sa 14:00–16:00
+39	Off-Road-Gelände Nürburgring			3236	4383
+67	Steinbüchel			3286	604
+39	Nürburgring	Otto-Flimm-Straße		3309	4424	02691 302 630	www.nuerburgring.de
+80	ring°Kino			3344	4475
+66	ring°werk	Ring Boulevard 1	Nürburg	3349	4482		nuerburgring.de/experience/at-the-ring/ringwerk	Mo–So zu
+42	Tennishalle			3392	360
+40	Hallenbad Freizeitpark Wirfttal			3390	377
+54	Minigolf Landal			3394	378
+49				3410	466
+24	Physio Vital	Kölner Straße 57	Jünkerath	3432	804		www.physio-vital-rookus.de
+24	Physio Vital Rookus	Bahnhofstraße 22	Jünkerath	3441	810		www.physio-vital-rookus.de
+1	Dr. med. dent. Rita Knauf-Brang	Kölner Straße 77	Jünkerath	3416	828		http://www.knauf-brang.de
+86	Haus der Jugend	Bahnhofstraße 56	Jünkerath	3412	857
+72	Pfarrbücherei			3397	1704
+67	11-Dörfer-Blick			3392	2365		www.eifel-blicke.de
+86	Bürgerhaus			3422	2433
+39	Sporthalle	Schulstraße 3	Üxheim	3400	2599
+66	Museumsbahnhof Ahütte	Bahnhofstraße 9	Üxheim	3392	2715		www.bahnhofsleben.de
+86	Bürgerhaus	Schulstraße 11	Wiesemscheid	3372	3871
+45				3480	6
+44				3479	7
+67	Eifelblick Hasenberg			3463	239
+0	Praxis Dres Tsallas	Kurallee 8	Stadtkyll	3521	285			Mo–Fr 8:00–12:00; Mo, Di, Do, Fr 15:30–18:00
+24	Physiotherapie Baum	Kurallee 6	Stadtkyll	3519	285
+31	Wellnes by Goge	Raiffeisenplatz 7	Stadtkyll	3505	291
+1	Praxis Dr. med. dent. Robert Bungartz	Prümer Straße 6	Stadtkyll	3492	292	06597 3530
+72	Kath. öffentliche Bücherei	Kirchplatz 1	Stadtkyll	3505	303
+23	Praxis Drs. Steigerwald	Schwammertstraße 3	Stadtkyll	3495	305
+44				3455	636
+46				3458	640
+45				3456	641
+50				3451	643
+0	Praxis Dr. Michael Jüngt			3500	661
+66	Eisenbahnmuseum Jünkerath	Mühlengasse 3a	Jünkerath	3500	707
+29	Pro Pedes Plus	Kölner Straße 18	Jünkerath	3455	754	06597 9027072
+52				3469	756
+44				3468	759
+36				3466	760
+33	Body Fit Jünkerath	Gewerkschaftsstraße 9	Jünkerath	3476	769		www.bodyfit-juenkerath.de
+45				3459	772
+39	Fair Play Arena	Sportplatzweg	Jünkerath	3479	830		www.foerderverein-fairplay-arena.de/startseite.html
+46				3475	841
+39	Sportverein Fortuna Feusdorf 1926	Flurweg 8	Feusdorf	3460	1094
+86	Bürgerhaus	Hauptstraße 9	Feusdorf	3496	1129		feusdorf-vulkaneifel.de
+67	Panoramablick Dollendorf			3534	1945
+67	Panoramer Dörferblick			3537	3369
+67	Panorama Dörferblick			3538	3371
+84	Angelsportverein ASV Jünkerath			3578	758
+67	Gewässersystem der Oberen Ahr			3705	1354	02449 872 22	http://www.eifel-barrierefrei.de/naturerlebnisangebote/detail/Gewaessersystem-der-Oberen-Ahr-2356d/
+67	Eifelblick Kalvarienberg			3673	1414
+67	Aussichtspunkt Hömmerich			3650	3705
+60	Biathlon - Sport - Club Adenau e.V			3710	4196
+87	DRK Ortsverein Adenau	Herschbroicher Straße 14	Adenau	3705	4565
+67	Karussell			3719	4854
+67	Eifelblick			3779	333
+0	Praxisgemeinschaft Eifel in Dahlem	Teichweg 23	Dahlem	3834	467	02447 1818	www.praxisgemeinschaft-eifel.de	Mo–Fr 8:00–12:00; Mo, Do 15:00–18:00
+32	Hebamme Christine Zimmermann-Holz	Untermühle 12	Dahlem	3762	475	0177 4322663	http://www.hebamme-cristina.de
+56	Obermühle			3788	482
+67	Eifelblick			3814	570
+86	Bürgerhaus	Waldorfstraße 23	Blankenheim	3827	1184
+67	Eifelblick zur Hohen Acht			3819	1744
+56	Hof Honerath	Burgstraße 44	Honerath	3809	4014	026 9193 2520	hofhonerath.de
+56	Reiterhof Adenau			3769	4222		www.reiterhof-adenau.de
+46				3756	4260
+1	Zahnarztpraxis Adenau	Hauptstraße 26	Adenau	3831	4267	026912597	http://www.zahnarztpraxis-adenau.de
+23	Dr. med. Elke Valerius	Dr.-Creutz-Platz 3	Adenau	3831	4312
+33	fit+ Adenau	Im Broel 22	Adenau	3779	4470		adenau.fitplus-club.de
+33	Sport am Ring	In der Ex 1	Adenau	3793	4486	02691 938147	sportamring.de
+56	Waldrandranch			3880	33
+38,56	Steppenreiter e.V.			3873	39
+42	Tennisplatz Dahlem			3873	375
+50				3876	401
+45				3877	403
+29	Medizinische Fußpflege - Sabrina Schmitz	Steinweg 1		3898	427	02447 913872
+29	Medizinsische Fußpflege - Silvia Streich	Bahnstraße 4	Dahlem	3861	470	02447 560
+1	Dr. med. dent. Esther Wurst	Bahnstraße 6	Dahlem	3860	472	02447 911324
+60	Kreisjägerschaft			3889	505
+64	Schmetterlingsgarten "Eifalia"	Am Hammerwerk 2		3895	2352	0151 18730355	http://www.eifalia-schmetterlingsgarten.de	Apr: Mo–So 10:00–17:00; Mai–Sep: Mo–So 10:00–17:00; Okt: Mo–So 11:00–17:00
+62	Kart-Bahn Dahlemer Binz	Dahlemer Binz 80	Dahlem	4009	312		http://www.kartbahn-dahlem.de	Di–So 11:00–19:00
+1	Zahnarztpraxis Wolfgang Bußmann		Antweiler	4048	3316
+44				4050	3325
+39	Hundesporthalle Dahlem	Industriestraße 33	Dahlem	4091	539		http://www.hundesport-eifel.de
+86	Bürgerhaus Schmidtheim	Bahnhofstraße 58	Dahlem	4135	539
+86	Jugendhaus	Martinusstraße 2	Blankenheim	4109	2316
+86	Bürgerhalle Lommersdorf	Ringstraße 18	Blankenheim	4129	2483
+44				4119	2995
+45				4190	528
+44				4189	533
+52				4188	537
+1	Dr. med. dent. Ferdinand Maria Leuschen	Hubertusstraße 3		4169	578
+72	Kath. öffentliche Bücherei Schmidtheim	Kirchweg 1	Dahlem	4175	578			Do 15:00–18:00
+53	Kegelbahn			4172	580
+31	Mobile Massage	Brunnenstraße 2	Dahlem	4179	588
+29	Manuela Mörsch	Brunnenstraße 2	Dahlem	4179	588
+78	Malstudio Paloma	Mühlenberg 16	Dahlem	4170	607		malstudio-eifel.de
+36				4172	2172
+57	Tretbootverleih Freilinger See			4179	2180
+56	Nußhecker Hof			4302	1394
+56	Heinrichshof			4302	1487		www.heinrichshof-blankenheim.de
+86	Bürgerhaus Reetz	Oberdorf 3	Blankenheim	4252	1953
+56	Hof Grefenstein			4302	2022
+45				4292	3543
+36				4282	4297
+52				4283	4302
+56	Hof Recherbusch	Bahnhof 7	Blankenheim	4438	942		www.islandpferde-recherbusch.de
+60	Schützenheim			4438	1164
+38	Sportgemeinschaft Arminia Blankenheimerdorf 1929			4436	1167
+86	Bürgerhaus	Neulandstraße 35	Blankenheim	4420	1218		www.blankenheimerdorf.de/html/burgerverein.html
+44				4400	1395
+24	Physiotherapie Blankenheim Daniel Callewaert und David Görgen			4393	1451	024497808
+29	Podologische Praxis Phan			4386	1451	02449917234
+1	Martin Leskovec			4394	1464
+0	Praxis Drs. Schneider	Ahrstraße 13	Blankenheim	4394	1469
+1	Dr. med. dent. Alexa Becker			4382	1477
+44				4379	1478
+32	Ruth Hoffmann- Beul	Ahrstraße 36	Blankenheim	4383	1488
+66	Eifelmuseum Blankenheim			4373	1496		http://www.eifelmuseum-blankenheim.de	Apr–Okt Mo–Do 10:00–16:00, Fr 10:00–17:00, Sa–So 11:00–15:00; Nov–März Mo–So 10:00–14:00
+72	Gemeindebücherei Blankenheim	Ahrstraße 67	Blankenheim	4366	1502		www.blankenheim.de/de/leben/bildung/buecherei/	Di 14:00–17:00; Do 15:00–18:00; Sa 10:00–12:00
+66	Eifelmuseum			4376	1502		www.blankenheim.de/de/freizeit/kultur/museen/das-gildehaus
+0	Praxisgemeinschaft Eifel - Blankenheim			4369	1511	02449 95020	www.praxisgemeinschaft-eifel.de
+66	Tiergartentunnel			4396	1512			Feiertag, Mo–So 0:00–24:00
+44				4389	1522
+36				4386	1555
+67	Ahr-Eifelblick			4409	3787
+79	Freilichtbühne Schuld			4435	3964		www.freilichtbuehneschuld.de
+45				4440	4189
+50	Skatepark Insul			4436	4190
+52				4449	4285
+56	Gestüt Forstwald			4490	1133
+33	tribea Gesundheitszentrum Blankenheim	Am Johannesbusch 2	Blankenheim	4495	1674	02449 917378	www.blankenheim.tribea.de
+33	WHY.BE.FIT	Mülheimer Heide 3	Blankenheim	4495	1694		www.whybefit.de	Mo–Fr 10:00–13:00, 17:00–21:00; Sa–So 10:00–14:00
+60	Schützenverein Rohr - Lindweiler e.V.			4483	2338
+38,60	St. Sebastianus Schützenbruderschaft	Am Zahnkreuz	Wershofen	4477	3169	02694 572	www.xn--sportschtzenverein-wershofen-86c.de
+67	Kottenborn			4471	3423
+67	Aussichtsbank Spicherley			4523	3938
+67	Dümpelhardt			4531	4251
+86	Bürgerhaus Krekel			4709	391		www.kall.de/einrichtungen/buergerhallen/index.php
+24	Physiotherapeutin Heinrichs	Triftstraße 3	Nettersheim	4731	2100		www.physiotherapie-heinrichs.de
+23	Familienmedizin Eifel	Euskirchener Straße 38	Nettersheim	4727	2118		familienmedizin-eifel.de/die-aerzte/
+30,25	Osteopathie Daniela Schick	Rohrer Straße 22	Nettersheim	4733	2175		osteopathie-schick.de
+86	Jugendheim Hilterscheid			4719	3373
+66	Das Handwebmuseum Rupperath	Schulweg 1		4721	3777	02257 831	www.handweb-museum.de
+52				4738	4497
+38	SV Hönningen			4745	4499
+38,60	St. Rochus Schützenbruderschaft Wahlen			4830	586		www.schuetzenverein-wahlen.de
+67	Aussichtsturm			4840	736
+0,14	Dr Robert Mund	Römerstraße 2a	Nettersheim	4764	793
+1	Zahngesundheit Eifel - Dr. Wolter & Kollegen	Kölner Straße 33	Nettersheim	4767	795	02486 95020	zahngesundheit-eifel.de
+24	Gemeinschaftspraxis für Physiotherapie Ingo Prinzen, Ludger Brocks-Grünter, Helmut …	Steinfelder Weg 5	Nettersheim	4798	813		physiotherapie-nettersheim.de
+38	SG Sportfreunde 69 e.V.	Im Wiesengrund	Nettersheim	4805	826		sgsportfreunde69.de/start
+67	SternenBlick Zeitreise			4815	1185		www.eifel.info/a-sternenblick-nettersheim-zeitreise
+67	Via Agrippa			4821	1191
+84	Angelsportverein e.V. Nettersheim			4794	1401
+84	Angelverein Engelgau e.V.			4782	1751
+63	Modelflugplatz			4835	1984
+44				4796	3436
+45				4795	3437
+67	Denner Hütte			4800	4965
+56	Bia's Hof Eifel zu Pferd	Neustraße 11	Kall	4931	148	0179 5600566	http://bianca-gemmerich.de
+87	RV Eifelhöhen - Brieftauben			4858	520	02486 7793	www.xn--rv-eifelhhen-djb.de
+86	Bürgerhaus wahlen	Rochusstraße 41	Kall	4859	529
+86	Familienzentrum Nettersheim	Schulstraße 6	Nettersheim	4907	1251	02486 8573	www.nettersheim.de/bildung-kultur/familienzentrum.html
+39	Sporthalle	Schulstraße 20	Nettersheim	4916	1263
+66	Haus der Fossilien -"Alte Schmiede"	Bahnhofstraße 50	Nettersheim	4903	1271		www.naturzentrum-eifel.de/aktiv-drinnen/haus-der-fossilien.html
+27	Logopädische Praxis Petra Klein			4927	1282
+72	Literaturhaus Nettersheim mit Gemeindebücherei			4932	1286
+67	Blick über Nettersheim			4895	1304
+78	kuba - Kulturbahnhof Nettersheim			4923	1306		http://www.kuba-nettersheim.info
+66	Landwirtschaftlicher Museumshof	Bahnhofstraße 7	Nettersheim	4932	1320
+60	St. Martinus Schützenbruderschaft e.V. Nettersheim	Martinusstraße 30	Nettersheim	4892	1340
+24,26	PRO SANUM | Gesundheitszentrum Eifel	Klosterstraße 12	Nettersheim	4950	1341		www.prosanum-eifel.de
+49	Naturhochseilgarten Nettersheim	Engelgauer Weg	Nettersheim	4923	1457		hochseilgarten-nettersheim.de
+41	Sportplatz Hardtbrücke			4871	3531		www.svmutscheid.de/anfahrt-sportplatz/
+60	Bogensportgelände Saurier BC e.V.			4857	4379		www.bogensport-rheinland.de/SaurierBC	So 11:00–13:00
+67	Sechseckhütte			4874	4683
+86	Bürgerhaus Ahrbrück	Hauptstraße 4	Ahrbrück	4897	4728
+1,2	Ahrdent	Hauptstraße 2	Ahrbrück	4901	4731	02643 9037303	ahrdent.de
+0	Hausarztpraxis Dr. med. Klaus Korte	Hauptstraße 2a	Ahrbrück	4905	4735	02643 6055	dr-korte-praxis.de	Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 16:00–18:00
+86	Bürgerhaus	Holderweg 17	Kall	4965	442
+4	Praxis für Kinder- und Jugendmedizin	Klosterstraße 12	Nettersheim	4952	1346		www.kinderarzt-nettersheim.de
+86	Bürgerhaus			4999	4097
+52				4999	4097

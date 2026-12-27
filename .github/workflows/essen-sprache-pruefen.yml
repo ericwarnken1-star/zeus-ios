@@ -1,0 +1,19 @@
+name: Essen ansagen prüfen
+on:
+  push:
+    branches: [essen-sprache]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: essen-sprache
+  cancel-in-progress: true
+jobs:
+  logik:   # ohne Mac: Schreibweise und Sätze
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: tests/essen-sprache/pruefen.sh
+      - if: '!cancelled()'
+        run: python3 tests/umzug/schluessel.py

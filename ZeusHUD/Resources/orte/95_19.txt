@@ -1,0 +1,1272 @@
+67	Dreiländer-Blick			168	4900
+44				435	1796
+31	bonbori			446	1820
+36				447	1861
+38,57	Segelclub Lindau			437	1866
+57	Verleih			371	2281
+39	TSG Lindau-Zech			423	2305
+31	Rehsler Kühlsysteme GmbH	Bregenzer Straße 132	Lindau (Bodensee)	395	2307
+31	Sala Thai Spa	Bregenzer Straße 132	Lindau (Bodensee)	395	2308	08382 944768	salathai-lindau.de
+39	SV Scheffau			418	3610
+46				417	3613
+78	Turn- und Festhalle			412	3651
+67	Pulverschanze			463	1760
+44				463	1764
+45				463	1765
+77	Volkshochschule Lindau			460	1768
+30	Privatpraxis Dr. Josephine Kremmel	Graf-Lennart-Bernadotte-Straße 3	Lindau (Bodensee)	453	1777		www.jkmed.de
+22	Bodenseeklinik			453	1779	08382 260 18	www.bodenseeklinik.de
+67	Blick über den Bodensee			479	1784
+46				475	1788
+36	Calisthenics Park Lindau Insel			476	1791
+50	Skaterpark Hintere Insel			475	1792
+72	Stadtbücherei Lindau/Bodensee			458	1809	08382 2747470	www.kultur-lindau.de/buecherei/	Di–Mi 14:00–18:00; Do 16:00–19:00; Fr 10:00–12:00, 14:00–16:00; Sa 10:00–13:00
+72	Stadtarchiv und Ehemals Reichsstädtische Bibliothek Lindau am Bodensee			458	1810			Reservation required
+66	Kunstforum Hundertwasser	Maximilianstraße 52	Lindau (Bodensee)	457	1812	08382 274747850	kultur.lindau.de/kunstforum/	Mo–So 10:00–18:00
+1	Zahnarztpraxis Dr. Göllner			453	1814			Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–18:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+1,2	Dr. Roman Schilling			453	1815			Nach Vereinbarung
+45				480	1817
+84	Bodenseesportfischereiverein Lindau (B) e.V.			498	1819
+86	Xtra			474	1821		jugend-lindau.de/einrichtungen/jugendzentrum-xtra/	Mi, Fr 16:00–20:00
+79	Zeughaus	Unterer Schrannenplatz 10	Lindau (Bodensee)	473	1821	01515 0700530	www.zeughaus-lindau.de
+34,33	Freiraum Yogali			453	1823		www.yogali.de
+57	Bootsverleih Hodrius			488	1830	08382 297771	bootsverleih-lindau.de
+0	Dr. med. Thomas Freytag	Ludwigstraße 21	Lindau (Bodensee)	452	1832	08382 3355	www.inseldoc.de	Mo–Fr 8:00–12:00, Mo 15:00–17:00; Mi 16:00–19:00; Fr 8:00–13:00
+38,57	Lindauer Kanuclub e.V.	Aeschacher Ufer 35	Lindau (Bodensee)	523	1834		www.lindauer-kanuclub.de
+1	Dr. Manternach & Manternach		Lindau (Bodensee)	451	1862	08382 5709	dr-manternach.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+66	Cavazzen Museum	Marktplatz 6	Lindau (Bodensee)	472	1866	08382 918810	kultur.lindau.de/cavazzen-museum/	Di–So 11:00–17:00; Mo zu
+79	Lindauer Marionettenoper	Fischergasse 37	Lindau (Bodensee)	459	1871	08382 942446	www.marionettenoper.de
+44				452	1872
+79	Stadttheater Lindau			460	1873	08382 9113911	www.kultur-lindau.de/theater/
+52				490	1878
+80	Parktheater			485	1879		kino-lindau.de
+16	Psychiatrische Tagesklinik Lindau	Fischergasse 14	Lindau (Bodensee)	466	1883			Mo–Do 8:00–16:30; Fr 8:00–15:00
+1	Kathrin Netzband			480	1887	08382 9767 555	www.xn--insel-zahnrztin-9kb.de/kontakt-anfahrt/
+1	Praxisgemeinschaft Dres. Heinrich und Michael Halbing	Brougierstraße 2	Lindau (Bodensee)	532	1889	08382 6859	www.halbing.de	Mo 9:00–12:00, Di–Do 8:00–12:00; Mo–Do 14:00–17:00
+67	Gerberschanze			458	1890
+57	Bootsvermietung Lindau	An der Seebrücke (Chelles-Allee)	Lindau (Bodensee)	494	1895	08382 9890882	http://www.bootsvermietung-lindau.de	Geöffnet bei schönem Wetter
+54	Minigolf Lindau			511	1897	08382 25875	www.makslindau.de
+40,68	Freie Uferstelle Maxkaserne			469	1901
+23	Praxis Dr. Kneller			541	1919	08382 933110	www.praxis-dr-kneller.de	Mo 8:00–12:00, 16:00–18:00; Di 7:30–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00
+11	Dr. med. Ralf Eisenhut und Dr. med. Ergün Duman Fachärzte für Kardiologie	Anheggerstraße 4b	Lindau (Bodensee)	544	1925	08382 945394	kardiologie-lindau.de
+0,25	Arztpraxis Dr. Hohloch			525	1931		http://www.dr-hohloch.de
+1	Dr. med. dent. Claudia Rieder			531	1982	08382 5895	www.zahnarzt-dr-rieder.de	Mo 8:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–14:00
+44				540	1999
+40	Banja- & Finnische Sauna			492	2151
+40	Theatersauna			492	2156
+40	Feuersauna			491	2157
+40	Therme Lindau	Eichwaldstraße 16	Lindau (Bodensee)	489	2164	08382 911150	therme-lindau.com
+40	Strandbad Eichwald			487	2175
+57	VDWS Surfschule			475	2185		www.surfschulelindau.de
+33	Fitness World 24			508	2206
+61	Billard-Cafe Grisu	Bregenzer Straße 103a	Lindau (Bodensee)	499	2220		http://www.grisu-lindau.de	Mo–Do 17:00–1:00, Fr–Sa 17:00–2:00, So 6:00–0:00
+31	Lichthafen - Björn Schelle	Von-Behring-Straße 6a	Lindau (Bodensee)	512	2224	0175 4364901	lichthafen.life	Nach Vereinbarung
+61	Pool Factory	Von-Behring-Straße 6-8	Lindau (Bodensee)	514	2228	08382 73491	http://poolfactory.de	Mo–Do 19:00–1:00, Fr 19:00–3:30, Sa 18:00–3:00, So 18:00–1:00, Feiertag ab 1:00 zu
+33	Home of Fitness	Anton-Gies-Straße 11	Lindau (Bodensee)	506	2287	08382 79798	http://www.home-of-fitness.biz	Mo–Fr 8:00–22:00; Sa–So 9:00–16:30; Feiertag 10:00–14:00
+67	Martinshöhe			540	4481
+66	kleines Feuerwehr-Museum	Reutener Straße 65	Wasserburg (Bodensee)	614	1517
+40	Lindenhofbad	Lindenhofweg 41	Lindau (Bodensee)	567	1582			Immer offen
+78,66	Friedensräume			580	1612		www.friedens-raeume.de	Di–Sa 10:00–17:00; So 14:00–17:00; Feiertag 14:00–17:00; Mo zu; Sep–März zu
+54	Minigolfanlage			587	1629
+40	Strandbad Bad Schachen			576	1636
+39	BC Bodolz			635	1644
+36	Fit In	Untere Steig 2	Bodolz	647	1661	08382 23529	www.fitin-lindau.de	Mo–Fr 9:30–13:00, 15:00–22:00; Sa, So, Feiertag 10:00–18:00
+87	Stamm Seewölfe Lindau			602	1726	08382 9976555	http://www.pfadfinder-lindau.de
+67	Bismarck-Denkmal			645	1756
+42	Tennishalle Lindau	Wackerstraße 55a	Lindau (Bodensee)	569	1812
+42	Tennisclub Lindau 1930 e.V.			572	1815
+22	Asklepios Klinik Lindau	Friedrichshafener Straße 82	Lindau (Bodensee)	637	1839	08382 276 0		Mo–So 6:00–22:00
+73	Musikschule Lindau			554	1851
+1	Dr. med. dent. Moritz Lang	Ludwig-Kick-Straße 2	Lindau (Bodensee)	564	1901	08382 2776730
+23	Dr. med. Carl-Joachim Mellinghoff	Ludwig-Kick-Straße 2	Lindau (Bodensee)	564	1901	08382 6280	www.praxis-mellinghoff.de	Mo–Fr 9:00–11:00; Di 17:00–19:00; Do 16:00–18:00
+39	Sporthalle Aeschach			582	1951
+39	Sporthalle Bodenseegymnasium			587	1960
+39	Stadion Lindau			602	1971
+39	Schulturnhalle Reutin			582	2079
+39	Aktivsportpark			625	2092
+42	Tennisfreunde Reutin e.V.			567	2157
+23	Corona-Testzentrum	Bösenreutiner Steig 33	Lindau (Bodensee)	602	2304
+36				636	3254
+65	Waldwelt Skywalk Allgäu	Oberschwenden 25	Scheidegg	638	3262		www.waldwelt-allgaeu.de
+67	Aussichtspunkt Skywalk			643	3266
+44				630	3303
+39	Sportanlage der Fachklinik Prinzregent-Luitpold			626	3303
+45				628	3304
+46				630	3305
+66	Heimatstube			626	4428		www.heimatdienst-oberreute.de
+46				596	4429
+40	Freibad Oberreute			592	4435
+42	TC Oberreute			605	4453
+55,54	Mini-Golf Anlage	Seestraße	Nonnenhorn	744	1083
+39	Stedi			748	1088
+66	Dorfmuseum	Seehalde 4	Nonnenhorn	749	1091		http://www.museum-nonnenhorn.de
+42	Tennis Platz Nonnenhorn (TCN)			731	1149
+67	Paradies			702	1197
+67	Malerwinkel			712	1274
+66	Im Malhaus			668	1299		http://www.museum-im-malhaus.de	Mi–Fr 10:30–12:30; Sa 14:30–17:00; So 10:30–12:30, 14:30–17:00
+72	Bücherei auf der Halbinsel	Halbinselstraße 73	Wasserburg (Bodensee)	674	1302
+54	Minigolf Hege Wasserburg			698	1312
+44				674	1378
+1	Dr. Stefan Schmid			712	1388
+23	Dr. Joachim Jakob Senger			713	1388
+52				671	1389
+42	TC Wasserburg			677	1400
+40	Aquamarin			663	1410	08382 25187	www.wasserburg-bodensee.de/wassererlebnisse/freibad-aquamarin/
+44				666	1410
+46				661	1423
+44				690	1666
+39	Turnhalle Hoyren			654	1783
+39	Fußballplatz Hoyren			657	1787
+67	Entenberg			720	1794
+55	Golf-Club Lindau-Bad Schachen e. V.			743	2056		http://www.golflindau.de
+85	Verein für Deutsche Schäferhunde SV e.V. / Ortsgruppe Lindau			743	2095
+64	Ponyhof		Scheidegg	652	3474	08381 83680	www.erlebnisponyhof.de	Mo–So, Feiertag 13:00–18:00
+44				741	3501
+40	Alpenfreibad	Forst 113	Scheidegg	714	3503	08381 1440	www.scheidegg.de/alpenfreibad/	Mo–So 9:00–19:00
+46				715	3515
+45				747	3517
+28,16	Panorama Fachkliniken, Akutkrankenhaus	Kurstraße 22	Scheidegg	737	3583
+22	Panorama Fachklinik			742	3587		www.panorama-fachklinik.de
+41	SV Oberreute			667	4384
+46				668	4395
+68	FKK-Strand			844	730
+68	Sonnenhofgaststrand			840	1025
+40	Uferanlage Nonnenstein			798	1046
+34,33	YOPI AM SEE	Uferstraße 18	Nonnenhorn	780	1074	0160 93056128	www.yopi-bodensee.com
+40	Strandbad Nonnenhorn			759	1078	08382 8456	www.nonnenhorn.eu
+0	Huber Hausarzt			753	1095	08382 8366	http://www.huber-hausarzt.de	Mo–Fr 9:00–12:00; Di, Mi 9:00–12:00, 15:00–17:00
+1	Dr. Gleixner / Gierer			787	1117	083828211	www.zahnarzt-nonnenhorn.de	Mo 8:00–12:00, 14:00–17:00; Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–14:00; Fr 8:00–12:00
+33	Seekraftwerk	Bildstraße 9		796	1153
+67	Reutele			770	1190
+39	TSV Hege-Wasserburg			818	1416
+39	TSV Hege-Wasserburg			801	1449
+67	Herrmannsberg			770	1587
+67	Ringoldsberg			783	1725
+36				834	2050
+31	GITZ Massagepoint			850	2054
+72	Bibliothek am Gitz			849	2055			Mo–So 9:00–20:00
+79	GITZ Showbühne		Lindau (Bodensee)	847	2059
+56	Marissas Ponyhof am Gitz			831	2077		www.gitzenweiler-hof.de/de/component/icagenda/marissas-ponyschule
+44				840	2078
+46	GITZ Beachvolleyballfeld			839	2079
+74	Trommlerzug Lindau-Aeschach e.V.			766	2088
+67	Marienkapelle			775	2261
+67	Weißensberger Halde			775	2263
+39	Trainingsplatz Weißenberg			821	2281
+42	TC Sigmarszell			843	2411
+23	Dr. Kadzidroga			753	3431	083813233	www.kadzidroga.de
+66	Handwerkermuseum			829	3486
+67	Kreuzberg			766	3498
+39	FC Scheidegg			850	3510
+49	Kletterhalle Scheidegg	Kurstraße 14	Scheidegg	768	3580	08381 92642 0	http://www.sportalm-scheidegg.de	Sa 14:00–19:00, 13:00–19:00; Mai–Sep Mo–Fr 16:00–23:00; So, Feiertag 10:00–19:00; Okt–Apr Mo–Fr 14:00–23:00
+39	Sportalm Scheidegg	Kurstraße 14	Scheidegg	769	3580	08381 92642 0
+49	Hochseilgarten			773	3582
+23	Panorama Fachkliniken, Privatklinik Hubertus	Kurstraße 16	Scheidegg	754	3584
+22	Oberberg Fachklinik			752	3587		www.oberbergkliniken.de/scheidegg-im-allgaeu
+54	Minigolf			774	3589
+22	Klinik Maximilian			774	3611		www.klinik-maximilian.de
+67	Roderbühl			834	3656
+55	Golfplatz Scheidegg			833	3669
+42	TC Weiler			846	4096
+39	Clubhaus TC Weiler	Lindenberger Straße 21		842	4100		www.tennisclub-weiler.de
+39	FV Rot-Weiss Weiler			836	4133
+54	Mingolf			830	4139
+72	Gemeindebücherei			823	4156			Di 15:00–17:00; Fr 15:30–18:00; Do 9:00–11:00; Mo, Mi zu
+66	Kornhaus	Hauptstraße 13	Weiler-Simmerberg	819	4158	08387 1654	www.westallgaeuer-heimatmuseum.de
+0	Hausarztgemeinschaft Westallgäu			840	4170	08387 9999020	www.hgwweb.de	Mo–Mi 8:00–12:00, 15:00–18:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
+0,9	Dr. med. Häussler	Alois-von-Brinz-Straße 1	Weiler-Simmerberg	826	4173	08387 99100		Mo 8:00–12:00, 15:00–17:00, Di 8:00–12:00, Mi 14:00–18:00, Fr 8:00–14:00
+66	Westallgäuer Heimatmuseum e.V.	Hauptstraße 2	Weiler-Simmerberg	824	4174	08387 650	www.westallgaeuer-heimatmuseum.de	Mi 10:00–12:00, 14:30–21:00
+67	Alemannenschanze Turm			814	4255
+67	Bänkle			829	4685
+1	Zahnärzte ³ - Zahnärztliche Gemeinschaftspraxis			947	487	07543 960000	www.draltmann.de
+1	Zahnarztpraxis Ralf Strobl	Mühlstraße 38	Langenargen	949	499	07543 1555	www.zahnarzt-strobl.de	Mai–Sep: Mo–Di 8:00–12:00, 14:00–18:00; Mai–Sep: Mi 7:00–12:00; Mai–Sep: Do 8:00–12:00, 15:00–19:00; Mai–Sep: Fr 8:00–12:00
+68	Malereck			886	508
+84	Angelsportverein Langenargen	Argenweg 72	Langenargen	903	565	07543 3025503	www.asv-langenargen.de
+57	Wassersport Schattmaier			862	605	07543 60540	schattmaier.com
+57	Graf Yachtservice & Charter			884	621	07543 3004240	graf-yacht.de	Mo–Fr 9:00–16:00; So 15:00–19:00
+57	die Paddler - SUP Bodensee			852	625		www.diepaddler.de
+58	Tauchbasis T3		Kressbronn am Bodensee	871	665	0175 9047351	www.oliverreimer.eu/#section-668a6b8602434
+46				886	666
+60	Schützengilde Kressbronn	Im Eichert 4	Kressbronn am Bodensee	942	826		http://www.sgi-kressbronn.de
+68	FKK-Strand			864	827
+49,65	AbenteuerPark Kressbronn	Im Eichert 6	Kressbronn am Bodensee	906	858	07543 9669573	abenteuerpark.com
+57	Micha's Paddeloase			873	876	0171 1245596	http://paddeloase.de	Mai–Okt
+46				881	882
+36				883	884
+40,68	Naturstrandbad Kressbronn			862	886
+1	wellanddent Dr. Esber & Kollegen	Bodan-Werft 15	Kressbronn am Bodensee	880	918	075439631919	http://www.zahnarzt-bodanwerft.de
+50	Skate- und Bikebahn			914	946
+39	Seesporthalle	Maicher Straße 33	Kressbronn am Bodensee	917	951
+49	Kressbronner Kletterhalle			919	952		www.tv-kressbronn.de/abteilungen/klettern/
+36				914	956
+39	Parkturnhalle			923	972		www.kressbronn.de/unsere-gemeinde/oeffentliche-einrichtungen/turn-und-festhallen/parkturnhalle
+23	Dr. Beck, Thomas			949	988
+78	Kunstmuseum Lände	Seestraße 24	Kressbronn am Bodensee	908	994	07543 966523	kunstmuseum-laende.de	Fr–Sa 15:00–17:00; So 14:00–17:00
+24	Lauterbach & Team – Physiotherapie			901	996	07543 7272	www.physiotherapie-kressbronn.de
+23	Miriam Esther Körbl			916	1002		praxis-am-schloesslepark.de
+23	Arztpraxis Kai-Uwe Galle			941	1010	07543 50620	arztpraxis-galle.de	Mo, Do 8:00–12:00, 15:00–19:00; Di, Mi, Fr 8:00–12:00
+1	Dr. med. dent. Angelika Jung	Hauptstraße 48	Kressbronn am Bodensee	939	1011	07543 9525430	www.zahnarztpraxis-kressbronn.de	Mo 7:30–15:30; Di, Do 11:00–19:00; Mi 7:30–13:00; Fr 7:30–14:00
+31	Sinnesgarten Hofmeister			898	1021	07543 500426	www.sinnesgarten.info
+24	Cornelia Lay			934	1051	07543 7476	www.cornelia-lay.com
+33	Fitnessclub Sonnenhof			867	1121	07543 9346370	www.fitnessclub-sonnenhof.de	Mo–Fr 7:00–22:00; Sa 8:00–20:00; Feiertag 8:00–20:00
+67	Antoniusberg			889	1246
+40	Freibad Oberreitnau			936	1814
+0	Dr. Med. Ruoff	Bodenseestraße 24	Lindau (Bodensee)	949	1838
+42	Tennisclub Oberreitnau			930	1907
+44				851	2059
+33	Fitnessworld24 Ltd.	Gewerbepark Edelweiß 4	Weißensberg	875	2391
+42	TSV Schlachters			851	2417
+1	Gürlich			883	2429
+23	Ferger / Horn			883	2430
+61	Jordo's Bistro			888	2463	08389 9293050	www.jordos.de	Mo–Sa 18:00–1:00
+67	2. Wasserfall			912	3384
+67	1. Wasserfall			916	3391
+64	Reptilienzoo Scheidegg			918	3459	08381 8917538	www.reptilienzoo-scheidegg.com	Apr–Sep Mo–Do, Sa–So 10:00–18:00; Okt–Nov, Feb–März Mo–Do, Sa–So 10:00–17:00; Fr zu; Dez–Jan zu
+45				858	3520
+52				882	3824
+22	Fachklinik Lindenberg-Ried			891	3846
+46				902	4197
+40	Bade-Erlebniswelt Weiler			904	4204
+39	SV Weiler			913	4217
+31	Gesundheitspraxis Simmerberg			865	4422	08387 390121
+39	Turnhalle Simmerberg			864	4429
+67	Burgberg-Hexenkessel			900	4442
+39	SG Simmerberg / TSV Ellhofen			933	4511
+50	Skaterplatz Simmerberg/Ellhofen			936	4518
+44,42	Tischtennishalle			1041	319
+67	Schloss Montfort	Untere Seestraße 3	Langenargen	971	362	07543 3029272	www.schloss-montfort.de	Mo–Do 9:30–21:00; Fr–So 9:30–22:00
+52				982	369
+54	Minigolf Langenargen	Untere Seestraße 2/"	Langenargen	981	373	07543 9534717
+44				981	374
+44				1032	385
+46				1030	387
+66	Museum Langenargen	Marktplatz 20	Langenargen	978	388	07543 2200	http://museum-langenargen.de	Apr–Okt: Di–So 10:00–12:00, 14:00–17:00
+45				1034	388
+23	Ärzte am Münzhof	Marktplatz 22	Langenargen	979	389
+32	Anne Buckenhofer Hebamme			979	389	07543 49182	www.hebamme-buckenhofer.de
+72	Bücherei im Münzhof			983	390
+50				1034	392
+4	Kinderarztpraxis Dr. Claudia Reber			978	399	07543 912757	kinderarzt-am-bodensee.de	Mo–Di 8:00–12:00, 13:30–17:00; Mi 8:00–13:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00, 13:00–15:00
+57	Bootsvermietung Christiane			956	409	0176 80120626	http://www.bootsvermietung-christiane.de/bootsverleih-langenargen.html
+24	Körperlogik			971	416	07543 9600238
+30	Naturheilpraxis Adriane Jacoby			971	416	07543 9536756	www.naturheilpraxis-jacoby.com	Mo–Fr 7:00–18:00
+66	Fischereimuseum	Obere Seestraße 17	Langenargen	962	418	07543 1016	fischerei-museum.de	Apr–Nov Mi–Sa 14:00–17:00; So 11:00–17:00; Feiertag zu
+1	Zahnarztpraxis Dr. Patrik Pawlowski			961	419	07543 3566	www.dr-patrik-pawlowski.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:30; Fr 8:00–12:00
+39	Kleine Turnhalle			973	420
+31	Leelawadee • Thai-Massage and Spa			966	421	0152 56439098	www.thaimassage-langenargen.de	Mo–Sa 9:00–20:00
+31	Panta rhei - alles fließt			959	426	07543 9344915	www.christallin-maria.de
+0	Haus und Familienarztpraxis	Bahnhofstraße 34	Langenargen	984	440			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+24	Springer Bärbel Physiotherapie			988	443	075439398347	www.physio-springer.de	Mo–Do 7:30–18:00; Fr 7:30–13:00
+33	frau+figur Fitnessclub Langenargen			988	444	075245092585	www.fraufigur.com	Mo–Sa 6:00–22:00; So 9:00–20:00
+73	Musikschule Langenargen	Kirchstraße 15	Langenargen	960	452	07543 931812	www.langenargen.de/leben-in-langenargen/musikschule/informationen
+40	Schwimmhalle Langenargen	Amthausstraße 11	Langenargen	958	455
+30	Heilpraxis Karin Maria Schürger			1005	458	07543 9642989	www.heilpraktiker-schuerger.de
+30,25	Praxis für Osteopathie und Craniosacraltherapie			981	487	07543 9536300	osteopathie-risel.de
+24		Bildstock 15	Langenargen	1009	500
+61	Grisu			999	517			Mo–Do 17:00–1:00, Fr 17:00–2:00, Sa, So 15:00–2:00
+30	Naturheilkundezentrum Langenargen GmbH	Bildstock 25	Langenargen	1018	521	07543 547500	http://www.naturheilkundezentrum-langenargen.de
+33	Peaks Fitness & Wellness			1012	550
+31	Massage- und TRAGER® Praxis Gudrun Wernicke			987	853	07543 5400026	www.wohltuendundwirksam.de
+73	Klavier-aber forte!	Tettnanger Straße 1	Kressbronn am Bodensee	989	970			Mo–Fr 12:00–19:00
+1	Dr. Fiegle, Reinhold u. Dr. Fiegle, Ute			974	978		http://www.fiegleundfiegle.de
+1	Zahnärzte Dr. Küffner	Argenstraße 1	Kressbronn am Bodensee	967	981	07543 9534600	www.zahnaerzte-kueffner.de
+24	PhysioZentrum Kressbronn			967	982	07543 9334477	www.physiozentrum-kressbronn.de	Mo–Do 7:00–20:00; Fr 7:00–13:00
+24	Physiotherapie Sven Fritz			974	985	07543 5686	www.physiotherapie-fritz.de	Mo 7:30–19:00; Di, Do 7:30–16:30; Mi 7:30–18:00; Fr 7:30–13:00
+23	Dr. Fahrner, Ludwig			972	990
+1	Dr. Richter, Wolfgang			956	994		www.zahnarzt-fischer-kressbronn.de
+1	Dr. Fischer, Wolfgang			957	1008	07543 54848	www.zahnarzt-fischer-kressbronn.de	Mo 8:00–12:00, 14:00–18:30; Di, Do 8:00–12:00, 14:00–18:00; Mi 7:00–12:00; Fr 8:00–12:00
+23	Dr. med. Joachim Kiefer			960	1014		http://rheumapraxis-kressbronn.de
+56	Jiggy-Ranch			1014	1014		www.jiggy-ranch.de
+23	Dr. med. Schmidt, Dirk			970	1017
+23	Dr. med. Schmidt-Menard, Angela			970	1017
+23	Dr. med. Lang, Perry-Ray			969	1018
+74	Musikverein Kressbronn	Kirchstraße 23	Kressbronn am Bodensee	984	1021		www.mv-kressbronn.de
+23	Dr. Wefing, Immanuel			980	1042	07543 6744	www.dr-wefing.de/home	Mo 8:00–13:00, 14:00–18:30; Di 14:00–18:30; Mi, Sa–So zu; Do–Fr 8:00–13:00
+73	Haus der Musik			995	1178
+73	Jugendmusikschule	Pfarrweg 3	Kressbronn am Bodensee	994	1179
+39	Turn- und Sportverein 1921 Oberreitnau			976	1874
+55	Golfclub Bodensee-Weissensberg			958	2241
+41	TSV Niederstaufen			999	3026
+67	Wandertrilogie Blick			981	3415
+40	Waldsee Freibad			1036	3700
+36	Fitnessplatz			1007	3745
+38	FCL07 Vereinsheim	Sedanstraße 20	Lindenberg im Allgäu	1048	3813
+40	Hallenbad Lindenberg			979	3816	08381 948 9411	www.lindenberg.de/leben-in-lindenberg/freizeitangebote/hallenbad	Mo–Fr 13:30–21:00; Sa 7:00–20:00; So 10:00–19:00
+52	Bouleplatz BC Lindenberg e.V.	Am Mühlbach	Lindenberg im Allgäu	967	3817		www.bclindenberg.de
+50	Skaterplatz			972	3818
+39	Turnhalle Gymnasium			1007	3835
+10,0	internistische und hausärztliche Gemeinschaftspraxis von Dr. med. Franz-Joseph Sauer …			1001	3842
+52				1029	3856
+72	Stadtbücherei			996	3861
+0	Hausarztpraxis Lindenberg	Bahnhofstraße 7	Lindenberg im Allgäu	1028	3862
+17	Urologie Lindenberg			1027	3865		urologie-lindenberg.de
+80	Krone Lichtspielhaus		Lindenberg im Allgäu	1020	3873		www.kino-lindenberg.de
+39	Turnhalle Antonio Huber Schule			997	3876
+39	Turnhalle Grundschule			1000	3877
+33	Clever fit			1033	3879
+23	Therapiezentrum Optenberg			1012	3885
+1	Dr. Schwarzkopf			1018	3892
+66	Deutsches Hutmuseum	Museumsplatz 1	Lindenberg im Allgäu	1048	3913	08381 9284320	www.deutsches-hutmuseum.de	Di–So 9:30–17:00
+23	Dr. Med. Bischof & Eska			1044	3925
+67	Schussenmündung			1130	269
+40	Strandbad Langenargen	Untere Seestraße 107	Langenargen	1052	293	07543 2207	http://www.langenargen.com/,Lde/Home/Gemeinde+Langenargen/Strandbad.html	Mai–Aug: 9:00–20:00, Jun–Aug: Di, Do 7:30–9:00, 1. Jul–15. Aug: Fr, Sa 9:00–21:00; Sep: 10:00–19:00; Okt–Apr zu
+23	Venenpraxis Dr. med. Christian Krzemien			1091	302	07543 933566	http://venenpraxis-langenargen.de	Mo–Di, Do 7:00–16:00; Mi, Fr 7:00–13:00
+46				1106	422
+38,48,46,47,44	TV 02 Langenargen e.V.	Sportanlagen 3/2	Langenargen	1095	432	07543 3028477	www.tv02.de
+38,42	Tennisclub Langenargen e.V.	Sportanlagen 3	Langenargen	1099	433	07543 2070	www.tc-langenargen.de
+0	Praxis Holz			1106	454	07543 9538428	http://www.praxis-holz.de/Die-Praxis/
+28	Irina Heilmann			1122	946	07543 547379	www.irina-heilmann.de
+30	Energietherapie Wolfgang Rother			1097	1053	07543 500577	www.energietherapie-rother.de
+67	Schleinsee Halde			1147	1351
+46				1132	1555
+46				1144	2144
+49	Achberger Nordwand	Schulstraße 11	Achberg	1137	2149	08382 74921	adfunture.de/kletterhalle	Di–Fr 17:00–22:00
+52				1129	2150			Immer offen
+39	TSV Hergensweiler 1911			1107	2730		tsv-hergensweiler.de
+66	Heimatmuseum Hergensweiler	Dorfstraße 20	Hergensweiler	1105	2777	08388 235	http://www.hergensweiler.info/heimatmuseum/	Mai 1. So im Monat-Nov 1. So im Monat: 1. und 3. So im Monat 10:30–16:00
+67	Drei Eichen			1116	3760
+60	Schützengesellschaft 1861 Lindenberg im Allgäu			1069	3807
+24	Therapiezentrum Optenberg & Heckmann	Hauptstraße 17	Lindenberg im Allgäu	1053	3909	083816141	www.therapiezentrum-lindenberg.de
+33	Wellnessforum Fitnessstudio			1074	3947
+45				1139	3956
+68	Eriskirch Strand			1218	183
+44				1226	187
+40,68	Strandbad Eriskirch			1219	190	07541 82642	www.eriskirch.de/index.php?id=40	15. Mai–15. Sep: 9:00–20:00
+46				1217	197
+44				1163	769
+36				1164	769
+23	Betriebsmedizin Bodensee			1152	945	0176 83506541	www.betriebsmedizin-bodensee.de	Mo 7:00–18:00, Di 7:00–18:00, Mi 7:00–18:00, Do 7:00–18:00, Fr 7:00–18:00, Sa, So
+46				1238	1553
+74	Musikverein Hiltensweiler	Ritter-Arnold-Straße 15	Tettnang	1230	1555		www.musikkapelle.de
+80	Dorfkino Hiltensweiler	Dorfstraße 19	Tettnang	1233	1601		www.dorfladen-hiltensweiler.de
+74	Musikkapelle Roggenzell			1248	2497
+39	TSV Opfenbach			1248	3302
+67	Aussichtsplatform Eriskircher Ried			1331	165
+33	Exclusive	Tannöschstraße 11/2	Eriskirch	1324	279	07541 35 73 721	exclusive-clubs.de/home-eriskirch	Mo–Fr 8:00–12:30, 14:00–20:00; So, Sa 8:00–13:00; Feiertag zu
+84	Angelsportverein Eriskirch		Eriskirch	1324	344
+24	Physiotherapie Nicolas Woitas			1332	395	07541 82848	www.physio-woitas.de
+29	Podologie Petra Irro			1272	404	07541 9332032	podologie-eriskirch.de
+30,25,24	Osteopathie & Physiotherapie Daniela Brugger			1272	405	07541 809644	osteopathie-eriskirch.de	Mo–Do 8:00–19:00; Fr 8:00–12:00
+39	Irishalle	Mariabrunnstraße 16	Eriskirch	1289	407		www.eriskirch.de/leben-und-freizeit/oeffentliche-gebaeude/#irishalle
+87	Narrenzunft Streibemahder Eriskirch	Montfortstraße 3	Eriskirch	1330	409	07541 3562458	streibemahder.de
+39	Sporthalle Eriskirch	Greuther Straße 1/1	Eriskirch	1277	412
+0	Helmut Breiter	Mariabrunnstraße 50	Eriskirch	1311	412	07541 981785
+41,48,50,46	Sportgelände Eriskirch	Mariabrunnstraße 32	Eriskirch	1284	426		www.tsv-eriskirch.de
+46				1275	426
+39	Sportplatz SG Argental Oberlangnau			1309	1552	07543 50136	www.sg-argental.de
+66	Schlossmuseum	Achberg 2	Achberg	1315	2132	0751 859510	www.schloss-achberg.de	11. Apr–18. Okt: Fr 14:00–18:00; Sa, So, Feiertag 11:00–18:00; Schlossführungen Gruppenführungen nach Vereinbarung auch außerhalb der Öffnungszeiten
+67	Hochberg			1289	2496
+40,68	Badestelle Neuravensburger Weiher			1324	2561
+1	Torsten Stammer			1262	3312
+73	Musikantine			1265	3316
+46				1319	3962
+40	Freibad Heimenkirch			1321	3968
+39	TSV Heimenkirch 1969			1266	4194
+39	TC Heimenkirch			1271	4211
+30	Praxis für Naturheilkunde Gaier-Kling			1445	68	07541 356 30 83	www.praxis-gaier-kling.com	Mo–Fr 9:00–16:00, 17:00–20:30
+67	Grafenholz			1391	1222
+87	Narrenzunft Laimnau e.V.	Argentalstraße 39	Tettnang	1382	1322	0179 5435941	narrenzunft-laimnau.de
+0	Praxis Dr. Schäfer	Ritterstraße 2	Tettnang	1376	1337	07543 7408	praxis-laimnau.de	Mo, Fr 8:00–11:30; Di, Do 8:00–11:30, 15:00–18:00; Mi 8:00–15:00; Sa, So zu
+39	Argentalhalle	Römerstraße 12	Tettnang	1363	1352		www.tettnang.de/de/geniessen/sport/hallen/
+39	Sportplatz SG Argental Laimnau			1358	1354	07543 50136	www.sg-argental.de
+60	Schützenverein Laimnau e.V.	Sägestraße 10	Tettnang	1386	1366		sv-laimnau.de
+67	Burgruine Neuravensburg			1376	2562
+41	Sportplatz Neuravensburg			1395	2584
+23	Dr. Uta Christberger			1370	2586			Mo–Fr 8:00–12:00, Di 15:00–17:00, Do 15:00–18:00
+67	Zugplanbeobachtungen			1458	17
+67	Seedole			1458	17
+86	Kulturzentrum Mesopotamien	Anton-Sommer-Straße 17	Friedrichshafen	1529	20			Fr, So 16:00–19:00; Sa 9:00–16:00
+33	CrossFit am See			1515	31	0160 92216098	www.crossfitamsee.de
+49	Greifbar			1521	32	07541 9505828	greifbar-bouldern.de	Mo–Fr 12:00–22:00; Sa, So, Feiertag 10:00–20:30
+33	Claudines Fitness & Squash Treff	Lindauer Straße 59	Friedrichshafen	1511	33	07541 33000	claudines-fitnesstreff.de	Mo–Fr 9:00–22:00; Sa, So 9:00–18:00; Jul–Sep: Sa, So 9:00–15:00; Feiertag 9:00–13:00
+75	Balletschule Tanz!Tanz!Tanz!			1513	35	075179166660
+36				1547	173
+56	Reitschule Kleiner		Eriskirch	1477	282		reitschule-kleiner.de
+41,42	Sportgelände Bürgermoos	Semliner Straße 40	Tettnang	1540	645		www.scbuergermoos.de
+36				1515	848
+36				1547	859
+36				1492	873
+34,33	Naam Yoga	Waldesch 23/2	Tettnang	1548	894	07542 4019390	www.naamyoga-tettnang.org
+36				1500	927
+73	Musikschule Gapp	Holzhäusern 34	Tettnang	1544	1255
+56	Argental-Ranch	Wiesertsweiler 1	Tettnang	1463	1433	07542 980599	http://argental-ranch.de
+64	Wildpark Sonnenhalde	Kreuzweiherstraße	Neukirch	1495	1822	07528 1744	www.wildpark-sonnenhalde.de	März–Okt Mo–So 10:00–18:00; Nov–Feb Mo–So 10:00–17:00
+38,41	TSV Wohmbrechts Vereinsheim	Am Sportgelände 1		1538	3523
+39	TSV Wohmbrechts			1537	3527
+56	Pferdehof Andrea			1516	3533
+39	Turn- und Festhalle Maria-Thann	Maria-Thann 34	Hergatz	1538	3717
+53	Holzkegelbahn Malleichen			1544	4716
+66	Heimathaus Gestratz	Zwirkenberg 32	Gestratz	1475	4733
+31	Massagewelten by Traum & Zeit			1613	12		www.massagewelten.de/stadt/41	Mo–So 10:00–22:00
+1	Dirk Späth			1578	15	0754133600	www.dr-spaeth-zahnarzt.de	Mo–Fr 7:30–12:00, Mo, Di, Do 14:30–18:00; Sa, So, Feiertag zu
+0	Hausarztpraxis Dr. med. Ralf Döschl			1578	16	07541 402890	www.hausarzt-doeschl-fn.de	Mo 7:00–12:00, 14:30–18:00; Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:30–18:00; Sa 8:00–10:30
+6	Prof. Dr. med. Werner Förster			1577	16	07541 21531
+24	Therapiepraxis Raible			1577	16	07541 74200	www.therapiepraxis-raible.de
+23	Praxis Dr. med. Ralf Richter und Dr. med. Andreas Röhm			1577	17	07541 402840	http://www.handchirurgie-bodensee.de	Di, Do 8:00–9:00
+30	TCM Praxis Kopp	Gutastraße 5	Friedrichshafen	1619	21	07541 9593020	www.tcm-kopp.de
+23	praxis schmerzmedizin bodensee	Gutastraße 5	Friedrichshafen	1618	22	07541 953 680	www.schmerzmedizin-bodensee.de	Mo 13:45–17:45; Di 8:00–12:45, 13:30–17:30; Mi 8:00–12:45, 13:30–16:30; Do 13:30–17:30; Fr 8:00–12:30; Sa, So, Feiertag zu
+24	Körperwerk	Gutastraße 3	Friedrichshafen	1618	23	07541 959 33 33	www.koerperwerk.com/standorte/friedrichshafen/	Mo–Do 7:30–20:30; Fr 7:30–20:00; Sa 8:00–14:00; So, Feiertag zu
+0	Praxis Dr. med. Viktoria Steinhauser			1638	33	07541 21588	www.praxis-fn.de	Mo, Do 8:30–11:30, 16:30–18:30; Di–Mi, Fr 8:30–11:30
+31	Massagepraxis Hermann Mayer			1582	72	07541 72222	www.massagepraxis-mayer.de
+36				1609	115
+36				1555	124
+36				1576	154
+33	Tobis Gym	Langenargener Straße 67	Tettnang	1616	823	07542 9865963	www.tobisgym.de	Mo–Fr 8:00–23:00; Sa–So 8:00–20:00
+50				1557	824
+39	Sportarena	Langenargener Straße 67	Tettnang	1615	826	07542 54456	www.sportarena-tettnang.de
+31	Privatpraxis Rosemarie Strauss	Vogelherdbogen 65	Tettnang	1595	841	0152 09805057	lomi-massage-tettnang.de
+44				1628	863
+44				1649	877
+45				1648	880
+44				1630	882
+24	Praxis für Physiotherapie Holger Herrmann	Waldesch 30	Tettnang	1561	892	07542 52022	www.physio-herrmann-tettnang.de
+67	Lindenbuckel			1588	919
+28	Regina Aßfalg Beziehungskunst			1610	949	0159 03897465	beziehungs-kunst-tettnang.de
+34,33	Joanna.Yoga.Barre			1609	950		www.joannabolz.de
+67	Marienberg			1585	2005
+30,25	Osteopathie Ebert			1593	2014	07528 9759449	osteopathie-ebert.net	Mo–Do 8:30–12:00, 14:00–18:30; Fr 9:00–13:00
+72	Bücherei Neukirch	Schulstraße 6	Neukirch	1577	2017	07528 9757681	www.neukirch-gemeinde.de/verzeichnis/visitenkarte.php?mandat=239133	Mo 9:00–11:00; Di 15:00–17:00; Do 17:00–19:00; Fr 9:00–11:00; Feiertag zu
+0	Praxis Dr. Sabine Pommer	Kirchstraße 7	Neukirch	1572	2032	07528 9158068	www.praxispommer.de	Mo 8:00–12:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–11:00; Do 8:00–12:00, 15:00–17:00; Fr 8:00–11:00; Feiertag zu
+74	Musikverein Neukirch			1598	2062		http://www.musikverein-neukirch.eu
+38	TSV 1925 Neukirch	Hüttenseestraße 37	Neukirch	1561	2068		tsv-neukirch.de
+24	Praxis für Physiotherapie Jenny Braun			1588	2069	07528 9159063	http://www.physio-braun-neukirch.de	Mo, Do 8:00–12:00, 14:30–18:30; Di 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–13:00
+45				1559	2075
+39	Sportzentrum Hüttensteige			1559	2076		tsv-neukirch.de/verein/sportgelaende/
+46				1556	2077
+39	Sporthalle Primisweiler			1624	2606
+40,68	Badestelle Blausee			1562	2630
+67	Schwarzenseeblick			1640	3289
+72	Gemeindebücherei			1575	3544			Mo 8:30–11:30; Do 16:00–18:30; Feiertag zu
+33	FITES Fitness	Südhang 1	Hergatz	1571	3561		www.fites-allgaeu.com
+44				1557	3763
+66	Musikmuseum Eglofs	Dorfplatz 3	Argenbühl	1620	4306		http://museen.de/allgaeu-schwaebisches-musikmuseum-eglofs-argenbuehl.html	Mai–Okt: So 10:00–12:00, 13:30–16:00
+45				1611	4365
+38,42	Eisenbahner Sportverein Friedrichshafen - Tennis e. V.			1666	115	07541 72917	esv.tennis
+46	SPACETECH ARENA	Flughafen 28/2	Friedrichshafen	1682	128
+23	Fliegerarzt Bodensee			1695	148	0752095140	www.fliegerarzt-bodensee.de
+66	Dornier-Museum	Claude-Dornier-Platz 1	Friedrichshafen	1705	173	07541 487 36 00	www.dorniermuseum.de	Di–So 10:00–17:00
+66	Dornier Museum Friedrichshafen	Claude-Dornier-Platz 1	Friedrichshafen	1707	176	07541 48736 00	www.dorniermuseum.de	Di–So 10:00–17:00; Mai–Okt: 9:00–17:00
+33	Ai Fitness	Am Flugplatz 76/3	Friedrichshafen	1712	197	01579 2635401	www.ai-fitness.de/studios/friedrichshafen	Mo–Fr 6:00–24:00; Sa, So, Feiertag 7:00–22:00
+70	Call of Quest	Am Flugplatz 76/3	Friedrichshafen	1711	199	075413762348	www.callofquest.de	Di–Do 16:00–20:00; Fr 16:00–22:00; Sa 10:00–22:00; So 10:00–20:00
+62	Call of Fun	Am Flugplatz 76/3	Friedrichshafen	1711	201	07541 3988680	www.calloffun.de	Di–Do 16:00–22:00; Fr 16:00–24:00; Sa 10:00–24:00; So 10:00–22:00
+67	Besucherterrasse Bodensee-Airport			1731	234		www.bodensee-airport.eu/passagiere-besucher/airlebnis-flughafen/besucherterrasse/	Mo–So 8:00–22:00
+23	Wirbelsäulenzentrum Bodensee - Dr. med. Thomas Benz			1726	298	07542 557990	wsz-bodensee.com	Mo–Do 8:00–12:00, 14:00–16:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+30	Hof8 Body & Soul			1696	395	07542 9469785	www.hof8-body-soul.de
+45				1700	496
+30	Reiki Tettnang			1727	833	07542 54883	www.reiki-tettnang.de
+66	Schlossmuseum	Montfortplatz 1	Tettnang	1697	846	07542 952555	www.schloss-tettnang.de/besuchsinformation	Apr–Okt: Di–So, Feiertag 11:00–17:00
+61	Zur Mittelmühle	Montfortstraße 1	Tettnang	1709	863	07542 6455		Mi 10:00–1:00; Do 10:00–18:00; Fr–Sa 10:00–1:00; So 10:00–16:00
+24	Physiotherapie Martina Schaefer	Montfortstraße 3	Tettnang	1710	865	07542 939000
+33	frau+figur Fitnessclub Tettnang	Karlstraße 17	Tettnang	1747	866	07524 5092585	fraufigur.com/frauen-fitnessstudio-tettnang	Mo–So 6:00–22:00
+52				1694	866
+80	KITT	Schloßstraße 9	Tettnang	1695	870	07542 953056	www.kitt-tettnang.de
+86	Jugendhaus	Montfortplatz 7	Tettnang	1707	870	07542 55665	www.jugendhaus-tettnang.de	Mo 12:00–13:30, 16:00–19:30; Di 12:00–13:30, 15:30–19:30; Mi 15:30–19:30, Do 12:00–13:30, 15:30–19:30; Fr 16:00–21:00
+72	Stadtbücherei Tettnang	Schloßstraße 9-11	Tettnang	1695	870	07542 510280	www.stadtbuecherei-tettnang.de	Di–Fr 10:00–18:00; Sa 10:00–13:00
+50	Pumptrack Tettnang			1732	870
+31	Chada Thai Massage	Montfortstraße 10	Tettnang	1712	871	07542 2919010	thai-massage-tettnang.de	Mo–Sa 10:00–20:00
+1	Dr. Arnd Ungermann	Karlstraße 5	Tettnang	1697	877	07542 7722	implantate-bodensee.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+30	achtsam DAsein	Montfortstraße 28	Tettnang	1718	879	0157 54009867	achtsam-dasein.nicepage.io
+28,16	Denise Baumgart	Montfortstraße 28	Tettnang	1718	879	07542 9806081		Termine nach Vereinbarung
+30	Can Kabaoglu	Montfortstraße 28	Tettnang	1718	880	0173 6106795	www.praxis-kabaoglu.de	Mo–Fr 9:00–17:00
+23	Ärztehaus K14	Karlstraße 14	Tettnang	1699	882
+1,2	Praxis Dr. Mareike von der Heide			1698	883	07542 52114	www.zahnspange-tettnang.de
+33	Fitness Tettnang	Karlstraße 16	Tettnang	1701	883	07542 5598131	www.fitness-tettnang.de	Mo–So 6:00–23:00
+87	Zunftstube Narrenzunft Tettnang	Montfortstraße 39	Tettnang	1721	884	07542 951874	www.narrenzunft-tettnang.de
+66	Elektronikmuseum Tettnang	Montfortstraße 41	Tettnang	1720	885	0175 736 837 0	www.emuseum-tettnang.de	Apr–Okt: Di–So 14:00–18:00
+66	Stadtmuseum Tettnang	Montfortstraße 43	Tettnang	1719	886	07542 510150	www.tettnang.de/de/besuchen/sehenswuerdigkeiten/stadtmuseum/
+1	Zahnarztpraxis Resch	Karlstraße 20	Tettnang	1705	888	07542 55628	www.bio-dentist.de	Mo, Mi, Do, Fr 8:00–13:00; Di 9:00–13:00, 14:00–18:00; Mo, Di, Do 14:00–18:00
+73	Musikwerkstatt Tettnang	Kirchstraße 12	Tettnang	1724	894		www.musikwerkstatt-tettnang.de
+30	Heilpraxis Metzler	Kirchstraße 2	Tettnang	1718	894	07542 9899411	heilpraxis-metzler.de
+86	Familienzentrum Spatzennest e.V.	Wilhelmstraße 6	Tettnang	1743	895	07542 98063020	www.spatzennest-tettnang.de	Mo–Fr 8:30–12:00
+86	Familientreff Tettnang	Wilhelmstraße 6	Tettnang	1743	896	07542 98063020	www.familientreff-tettnang.de	Mo–Fr 9:00–11:00
+25	Praxis für Osteopathie Sohler			1737	899	07542 9481012	www.osteopathie-tt.de
+1	Dr. Herz & Böhringer	Graf-Eberhard-Straße 2	Tettnang	1699	900	07542 7710	www.zahnarztpraxis-tettnang.de	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:00
+1	Dr. med. dent. Stefan Schupp	Bahnhofstraße 13	Tettnang	1739	902	07542 9522200	www.zahnarztpraxis-dr-schupp.de	Mo 8:00–13:00, 14:00–19:00, Di 8:00–18:00; Mi 7:00–13:00; Do 8:00–12:00, 14:30–19:00, Fr 7:00–12:00
+31	Baan Tawan Thaimassage & Spa	Lindauer Straße 14	Tettnang	1696	903	07542 2919439		Mo–Sa 10:00–20:00; Feiertag zu
+0	Dr. Schön & Kollegen			1706	904	07542 7565	www.praxis-tettnang.de
+8	Prof. Dr. Hermann Locher	Lindauer Straße 16/1	Tettnang	1692	904	07542 93390	www.orthopaede-tettnang.de	Mo–Do 8:00–10:00, 15:00–17:00; Fr 8:00–10:00
+23	Ärztehaus am Stadtbach	Am Stadtbach 2	Tettnang	1713	905
+1	Dr. Mainka & Partner			1707	906	07542 509010	dr-mainka.com
+30	Praxis der Naturheilkunde			1731	907	07542 951600	http://www.naturheilpraxis-tettnang.de
+5	Dermatologische Praxis Dr. med. Armin Laukeningkat			1735	909	07542 93670	hautarzt-bodensee.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–11:00
+28	Psychotherapeutische Praxis Helen Wagner			1735	909	07542 9536536	www.kjpt-wagner.de
+26	Ergotherapie Biswal Therapiezentrum Tettnang			1693	911	07542 9512005	www.ergotherapie-biswal.de
+27	Praxis für Logopädie Katja-Kristin Ulrich			1733	911	07542 9336288	ulrich-logopaedie.de	Mo, Di, Mi, Do 7:30–18:00, Fr 7:30–16:00
+23	Gesundheitszentrum	Bahnhofstraße 14-18	Tettnang	1735	913
+1	Zahnarztpraxis Dr. Vollmer	Bahnhofstraße 14	Tettnang	1734	914	07542 952320	www.zahngesundheit-bodensee.de	Mo–Do 8:00–19:00; Fr 8:00–17:00
+4	Kinderarztpraxis Dr. Müller-Frei	Bahnhofstraße 14	Tettnang	1735	916	07542 9477870	www.kinderarztpraxis-muellerfrei.de	Mo, Do 8:30–12:00, 15:00–18:00; Di 8:30–12:00, 15:00–17:00; Mi, Fr 8:30–12:00
+73	Musikschule Tettnang	Lindauer Straße 48	Tettnang	1664	925	07542 93160	musikschule-tettnang.de	Mo, Di, Fr 8:00–12:00; Di, Do 13:00–17:00
+1	Dr. med. dent. Gerhard Neufischer			1695	928	07542 6505	www.dr-neufischer.de	Mo, Mi–Do 9:00–13:15, 14:00–18:00; Di 7:30–13:15; Fr 8:00–12:00
+31	Nontalee Thai-Massage	Schöneckstraße 35	Tettnang	1665	953	0170 4939464	www.nontalee.de
+40	Freibad Ried	Riedstraße 22	Tettnang	1690	963	07542 8324	www.tettnang.de/de/geniessen/freizeit/baden/freibad-ried/	Mai–Sep Mo–Fr 10:00–19:00; Sa–So, Feiertag 9:00–19:00
+46				1695	965
+44				1693	969
+42	Tennisclub Tettnang	Frohe Aussicht	Tettnang	1712	1018		tc-tettnang.de
+38,42	Vereinsheim Tennisclub Tettnang	Frohe Aussicht 1/1	Tettnang	1704	1022		tc-tettnang.de
+30,25	Bärbel Eichhorn Osteopathie	Baumgarten 5a	Tettnang	1676	1100	07542 929370	www.osteopathie-eichhorn.de	Mo–Do 8:00–19:00
+56	Reiterhof Neukirch			1658	1832
+56	Reitanlage Peggy Buhmann			1692	2328		www.gratis-webserver.de/Nala1/
+39	Turnhalle Niederwangen	Schulstraße 6	Wangen im Allgäu	1714	3014
+46				1704	3019
+33	CrossFit	Mühlweg 3	Wangen im Allgäu	1694	3054	07522 2655162	crossfitwangen.de
+0	Praxis Gußmann			1652	4316		praxis-gussmann.de
+40	PanoramaBad Eglofs	Eisenharzer Weg 9	Argenbühl	1651	4369		www.panoramabad-eglofs.de
+67	Schwinderberg			1744	4394
+67	Blick auf den Osterwald			1689	4466
+40,68	Moorbad			1700	4496		www.argenbuehl.de/baden
+44				1708	4503
+8	Orthopädisches MVZ Friedrichshafen			1758	12		www.sportklinik-ravensburg.de/klinik/friedrichshafen/	8:00–12:00, Mo–Mi 14:00–17:00, Do 14:00–18:00; Sa, So, Feiertag zu
+18,10	Internistische-rheumatologische Praxis Dr. M. Capraru			1758	14	075419362090	rheumatologie-bodensee.de	Mo, Di, Do 9:00–13:00, 14:00–17:00; Mi 9:00–14:00; Fr 9:00–14:00; Sa, So, Feiertag zu
+16	Privatpraxis Eder			1754	17		www.ppeder.com
+85	Verein der Hundefreunde Friedrichshafen e. V.			1778	182	075 41 7 37 59	www.vdh-friedrichshafen.de
+85	Rottweiler Bezirksgruppe Allgäu-Bodensee			1778	183		bg-allgaeu-bodensee.de	Fr 19:00–21:00
+44				1770	367
+44				1834	482
+39	Karl-Brugger-Halle	Pestalozzistraße 8	Meckenbeuren	1813	486
+50				1834	495
+44				1840	502
+38,42	Tennisclub Meckenbeuren			1840	504
+56	Schulstall			1769	774
+56	Gut Moos		Tettnang	1770	785		www.rfv-tettnang.de
+34,33	Kundalini Yoga Tettnang	Max-Planck-Weg 8	Tettnang	1782	901		yogaintettnang.de
+24	Praxis für Beckenboden- und Physiotherapie			1775	945	0163 3716844	www.praxis-meier-schmidt.de
+67	Brünnensweiler Höhe			1831	1098
+39	Mehrzweckhalle Obereisenbach	An der Schule 7	Tettnang	1828	1398		www.tettnang.de/de/geniessen/sport/hallen/
+39	Sportplatz Obereisenbach			1831	1401
+40	Freibad Obereisenbach	An der Schule 9	Tettnang	1832	1412	07542 8130	www.freibad-obereisenbach.de	Mai–Sep Mo–Fr 10:00–19:00; Sa–So, Feiertag 9:00–19:00
+60	Schützenhaus		Tettnang	1832	1482
+60	Schützenverein Tannau e.V.		Tettnang	1835	1483		tannauer-schuetzen.de
+38	SV Tannau 1968		Tettnang	1840	1587		www.sv-tannau.de/vereinsheim.html
+41	Sportplatz SV Tannau Krumbach			1838	1594		www.sv-tannau.de
+56	Reit- und Fahrverein Krumbach		Tettnang	1824	1651		www.rfv-krumbach-tettnang.de
+39	Sporthalle Waldorfschule			1797	3210
+30	Karin Niessen			1793	3219	07522 60 50 494		Nach Vereinbarung
+66	Museum ERBA			1778	3226
+52				1773	3227
+67	Aussichtsturm			1760	3261		lgswangen2024.de/aktuelles/neuigkeiten/der-aussichtsturm-kommt/
+35	Kampfkunstschule Allgäu	Im Urtel 1	Wangen im Allgäu	1844	3273	07522 9127266	www.xn--kampfkunst-allgu-9nb.de
+36				1807	3305
+49	DAV-Kletterturm			1788	3308
+73	Jugendmusikschule Württembergisches Allgäu	Wolfgangstraße 5	Wangen im Allgäu	1848	3312	07522 97040	www.jms-allgaeu.de
+38	MTG Wangen 1849 e. V.			1820	3317	07522 2412
+39	Lothar-Weiß-Halle	Argeninsel 2	Wangen im Allgäu	1820	3318
+44				1812	3318
+39	Argensporthalle	Argeninsel 1	Wangen im Allgäu	1824	3324
+50				1821	3325		skateverein-wangen.de
+46				1814	3338
+24	Praxis für Physiotherapie Michael Kreutzer			1822	3375	07522 9155700	www.physiotherapie-kreutzer.de
+56	Steffi's Ponyhof			1773	4510	07566 9458770	http://www.steffis-pferdehandlung.de
+23	Celenus Fachklinik Bromerhof	Oberisnyberg 2	Argenbühl	1751	4862	075669450	fachklinik-bromerhof.de	Mo–Fr 8:00–18:00; Sa, So, Feiertag 9:00–16:00
+72	Gemeindebücherei Meckenbeuren			1900	575			Di 9:00–18:30; Mi, Do 9:00–11:30, 14:30–18:00; Fr 14:30–18:30
+73	Musikschule Vogel & Mirl	Schachenstraße 26	Meckenbeuren	1894	577	07542 22163	http://www.musikschule-meckenbeuren.de
+6	Macuria Augenarztpraxis	Max-Eyth-Straße 60	Meckenbeuren	1895	579	07542 9476040	www.macuria.de	Mo–Do 7:30–16:30; Fr 7:30–13:30
+24	KineticMotion	Hauptstraße 120/ 1	Meckenbeuren	1899	584	07542 9449999	kineticmotion.de
+0	Allgemeinmedizin Meckenbeuren			1920	618	07542 9421886	www.allgemeinmedizin-meckenbeuren.de	Mo, Do–Fr 8:00–12:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00, 15:00–17:00
+85	Schäferhundeverein Tettnang - Meckenbeuren (SV OG Tettnang)		Meckenbeuren	1897	783
+67	Aussichtspanorama am Hopfenpfad			1866	1068
+66	Hopfenmuseum	Hopfengut 22	Tettnang	1900	1160	07542 952206	www.hopfengut.de	Di–So 10:30–17:00
+85	Hundesportverein Tettnang			1904	1501	07542 5879	http://www.hsv-tettnang.de
+31	Sportmassage by Frank Schmid-Dierckx		Bodnegg	1855	1647		auaweg-sportmassage.com
+56	Heine Christa		Bodnegg	1939	2129	07520 91230	www.wanderreitstation-duller.de
+67	Säntisblick			1850	2985
+67	Berger Höhe			1859	3151
+33	Haschko Fitness			1942	3244
+23	Dr. med. H. Baldenhofer			1894	3258
+39	Berger-Höhe-Schule			1878	3267
+45				1876	3269
+23	Ergo Therapie			1910	3275
+31	Kanthima Thaimassagen	Anton-Waldner-Straße 9/1	Wangen im Allgäu	1911	3294	01520 1728420
+27	Logopädie Fluck	Kneippweg 1	Wangen im Allgäu	1884	3303	0176 35858769	www.logopaedie-fluck.de
+24	LB PHYSIO	Spatzenhalde 5		1879	3303	07522 7724724	www.lb-physio.de	Nach Vereinbarung
+79	Wangener Puppentheater	Bahnhofstraße 39	Wangen im Allgäu	1891	3307	07522 914353	www.wangener-puppentheater.de
+80	Lichtspielhaus Sohler	Lindauer Straße 7	Wangen im Allgäu	1853	3316	07522 9786541	http://www.kino-wangen.de
+1	Dr. med. dent. Rudolf Biselli M.Sc.	Poststraße 11	Wangen im Allgäu	1869	3319	07522 4688	www.zahnarzt-biselli.de	Mo 8:00–12:30, 14:30–17:00; Di, Do 8:00–12:30, 14:30–18:00; Mi, Fr 8:00–14:00
+86	Jugendzentrum "Tonne"	Lindauer Straße 2	Wangen im Allgäu	1858	3321
+74	Stadtkapelle Wangen im Allgäu e.V.			1890	3321
+1,0	Zahnarzt am Martinstor	Martinstorplatz 2		1853	3324
+3	Frauenärzte am Lindauer Tor	Martinstorplatz 4		1859	3328	07522 21200		Mo 8:00–12:30, 14:00–19:30; Di 8:00–12:30, 14:00–17:30; Mi–Do 8:00–12:30, 14:00–16:30; Fr 8:00–12:30; Sa–So, Feiertag zu
+1	Zahnarztpraxis Dr. Angermair	Herrenstraße 35	Wangen im Allgäu	1875	3335	07522 1266		Mo–Mi 8:00–12:30, 14:00–18:00; Do 8:00–18:00; Fr 8:00–14:00
+6	Augenarztpraxis Wangen	Herrenstraße 26	Wangen im Allgäu	1873	3338	07522 912120	www.augenklinik-kempten.de/augenklinik/standort-wangen/	Mo, Di, Do 8:30–11:30, 13:30–16:00; Mi, Fr 8:30–11:30
+0,14,30,10	Praxis Sauter & Sauter & Dr. Vorbach	Herrenstraße 22-24	Wangen im Allgäu	1871	3339	07522 70796060	dr-sauter-wangen.de
+7	HNO Eberhard Hübner	Herrenstraße 22		1871	3339	07522 2563
+1	Jan-Rüdiger Schmidt & Partner	Zunfthausgasse 3	Wangen im Allgäu	1876	3340
+77	VHS	Zunfthausgasse 4	Wangen im Allgäu	1875	3341	07522 74242	www.vhs-wangen.de
+72	Stadtbücherei im Kornhaus	Postplatz 1	Wangen im Allgäu	1862	3350	07522 74120	http://www.buecherei-wangen.de	Di, Do 11:00–18:30; Mi, Fr 9:00–18:30; Sa 9:00–13:00
+30	Essgefühl			1851	3355
+66	Städtische Museen Wangen im Allgäu	Eselberg 1	Wangen im Allgäu	1876	3356	07522 74115	www.wangen.de	1. Apr–31. Okt: Di–Fr, So 14:00–17:00; Sa 11:00–17:00
+45				1888	3359
+86	Jugend- und Vereinshaus	Leutkircher Straße 5	Wangen im Allgäu	1886	3360		http://www.jugendhaus-wangen.de
+66	Badstube	Lange Gasse 9	Wangen im Allgäu	1871	3363		amv-wangen.de/museum-in-der-badstube-2/
+54	Minigolf Wangen			1882	3381
+39	Ebnetsporthalle	Danneckerweg 48	Wangen im Allgäu	1872	3438
+20	Dr. med. Daniel Skerhut	Am Engelberg 29	Wangen im Allgäu	1931	3441	07522 962100	www.radiologie-skerhut.de	Mo–Fr 8:00–13:00, 14:00–16:00
+22	Oberschwabenklinik Wangen	Am Engelberg 29	Wangen im Allgäu	1941	3444
+46				1876	3458
+39	Turnhalle Deuchelried			1939	3497
+27	Logopädiepraxis A. Kolb	Bühlweg 14	Argenbühl	1887	4550	07566 9400997
+24	Praxis für Physiotherapie Ruchti	Stephanusstraße 17	Argenbühl	1892	4550	07566 9074858
+72	St. Benedikt Eisenharz			1881	4578			Mo, Mi 16:00–18:30
+46	Beachvolleyball			1854	4590
+39	Sportplatz Eisenharz			1859	4599
+23	Dr. med Rosenthal			1890	4640	07566 91181
+44				2049	96
+30,25	Praxis für Osteopathie Patricia Eva Müller			2050	108	07546 9293104	http://www.patricia-eva-mueller.de
+66	Feuerwehrmuseum Friedrichshafen	Waltenweilerstraße 20	Friedrichshafen	2049	114	07541 2032200		Nach Vereinbarung
+24	Physiotherapie Herzog			2029	482	07542 21274
+66	Museum im Schloss			2034	491		sthumpisrhwesteurope001.z6.web.core.windows.net
+39	Humpishalle	Eugen-Bolz-Straße 1	Meckenbeuren	2049	508
+0,30	Hausarztpraxis Brochenzell	Faberstraße 13/1	Meckenbeuren	2035	521	07542 2313		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+30	Naturheilpraxis Baumgärtner			2010	557
+78	Kultur am Gleis 1	Bahnhofplatz 2	Meckenbeuren	2002	589		www.kag1.de
+24	Praxis für Physiotherapie Ganser & Späth			1995	590	07542 912088	http://www.praxis-ganser-spaeth.de	Mo–Do 8:00–20:00; Fr 8:00–17:00
+86	Jugendcafé	Graf-Zeppelin-Straße 22	Meckenbeuren	1998	591		www.meckenbeuren.de/de/wohnen-soziales/jugendreferat/offene-jugendarbeit/	Mo, Mi 16:00–19:30; Fr 15:00–21:00
+1	Zahnarztpraxis Dr. Hübner	Bahnhofplatz 1	Meckenbeuren	2004	594	07542 20909	www.zahnaerzte-huebner.de	Termine nach Vereinbarung
+26	Ergopraxis Oberschwaben	Lindberghstraße 5	Meckenbeuren	1975	623	07542 9477333	www.ergopraxis-oberschwaben.de	Mo–Di, Do 8:00–12:00, 13:30–18:00; Mi 8:00–13:30; Fr 8:00–12:00, 13:30–16:30
+24	Krankengymnastik Ulrike Beu	Lindberghstraße 5	Meckenbeuren	1975	623	07542 912410
+10,0	Dr. med. Ralf Andler Arzt für Innere Medizin	Lindberghstraße 3	Meckenbeuren	1976	625	075423030	http://www.arzt-meckenbeuren.de	Mo–Fr 8:30–12:30; Mo, Di, Do 15:30–18:00; nach Vereinbarung
+0,3,10	Dr. Viola Saible - Frauenheilkunde und Geburtshilfe; Ralf Andler - Arzt, Internist	Lindberghstraße 3	Meckenbeuren	1976	625	07542 3031		Mo–Fr 8:30–12:00, Mo, Di, Do 16:00–18:00
+73	Musikschule Meckenbeuren	Schulstraße 5/1	Meckenbeuren	1995	640
+24	Physiowerk Bodensee	Tettnanger Straße 14	Meckenbeuren	1962	641	07542 2 919 731	www.physiowerk-bodensee.de	Mo–Do 7:00–12:00, 13:00–19:00; Fr 7:00–13:00
+0,10	Dres. Roland Broll und Steffen Kirstein	Marienstraße 30	Meckenbeuren	1972	642	075423391		Mo–Do 8:00–18:00; Fr 8:00–12:00
+1	Dr. Josef Diemer			1990	651	07542 912080	www.josefdiemer.com
+38	TSV Meckenbeuren	Lenbachstraße 4	Meckenbeuren	1958	666
+45				1953	684
+74	Musikverein Obereisenbach			2023	1127		musik-obereisenbach.de
+67	Aussichtspunkt Liebenau			2000	1129
+74	Musikverein Krumbach e.V.			1985	1476		http://www.musikverein-krumbach.de
+3	Frauenärztliche Gemeinschaftspraxis	Siemensstraße 12		1967	3217	07522 1661		Mo 8:30–12:00, 14:30–16:30; Di 8:30–12:00, 14:00–16:30; Mi, Fr 8:30–12:00; Do 8:30–12:00, 16:00–18:00; Sa–So, Feiertag zu
+5	Haut & Laser	Siemensstraße 12	Wangen im Allgäu	1966	3217		www.hautarzt-wangen.de	Mo–Do 8:00–12:30, Mo, Mi, Do 13:30–18:00, Di 13:30–17:30, Fr 8:00–13:30
+0	Dr. med. Tina Freudenberger	Siemensstraße 12		1966	3218	07522 4590		Mo–Di, Do–Fr 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Sa–So, Feiertag zu
+0	Hausärztliche Praxisgemeinschaft	Siemensstraße 12		1968	3218	07522 912060	www.praxisgemeinschaft-wangen.de	Mo–Di 8:00–12:30, 13:30–18:30; Mi 8:00–12:30, 14:30–16:00; Do 8:00–12:30, 15:00–17:00; Fr 8:00–14:00; Sa–So, Feiertag zu
+23	Gesundheitszentrum	Siemensstraße 12	Wangen im Allgäu	1968	3220
+33	Fitnesstudio Lifestyle			1969	3227
+23	Fuesio			1990	3259
+24	Physio-Team Lenzen			1978	3267	07522 80016
+35	Kampfkunstschule Allgäu			1997	3271
+36				2018	3330
+46				1996	3348
+45				2005	3355
+22	Fachkliniken Wangen	Am Vogelherd 14	Wangen im Allgäu	1988	3362
+40	Freibad Wangen	Burgelitz 15	Wangen im Allgäu	2031	3402
+46				2038	3418
+60	Schützenhaus		Wangen im Allgäu	1973	3598
+32	Hebammenpraxis Wieland & Meißner			2057	138	07546 452	hebammenpraxis-fn.jimdofree.com/hebammen/
+86	Bürgersaal Ettenkirch	Ettenkircher Straße 17	Friedrichshafen	2064	176	07546 92450
+33	SVE Center	Ettenkircher Straße 17	Friedrichshafen	2061	177	07546 917667	www.sve-center.de
+74	Musikverein Ettenkirch	Ettenkircher Straße 19	Friedrichshafen	2071	181
+52				2051	182
+46				2050	187
+72	Ortsbücherei Ettenkirch	Landvogteistraße 5	Friedrichshafen	2090	191			Mi 16:00–19:00
+31	Ganzheitliche Massage Cordula Klein			2062	429	07542 978652	ganzheitliche-massage-praxis.de	Mo, Mi–Fr 10:00–12:00, 14:00–16:00
+28,30	Angela Block – Praxis Heilpraktikerin für Psychotherapie			2057	507	0176 45841021	www.therapie-am-bodensee.de
+80	Maus Kino			2118	924
+52				2120	926
+45	Basketball mit Lotti Karotti			2115	929
+80	4D-Action-Kino			2123	953
+67	Aussichtsturm			2124	957
+65	Ravensburger Spieleland	Am Hangenwald 1	Meckenbeuren	2121	958	07542 4000	www.spieleland.de
+1	Zahnarzt Danijel Bago			2092	1039	07542 105330	zahnarzt-bago.de	Mo–Do 8:00–12:00, 12:30–16:30; Fr 8:00–13:00
+26	Praxis für Ergotherapie Katharina Rau			2093	1039	07542 105332	ergotherapie-rau.de
+56	Reitverein Meckenbeuren Madenreute			2071	1166		http://www.rv-meckenbeuren-madenreute.de
+82	Modellbaugruppe Grünkraut-Eschach e.V.			2106	1547
+56	Reit- und Fahrverein Allisreute e.V.		Bodnegg	2069	1605	07520 1343
+86	Jugendhaus/La Vie			2126	1912
+44				2107	1922
+72	Bücherei Bodnegg	Dorfstraße 34	Bodnegg	2104	1925		www.buecherei-bodnegg.de	Sa, So 10:00–12:00; Di 17:00–19:00; Do 16:00–19:00
+40	Schwimmhalle	Dorfstraße 36	Bodnegg	2099	1933
+0	Dr. med. Rösch			2119	1936			Mo–Fr 8:30–17:00
+39	Sporthalle	Dorfstraße 19		2109	1941
+45				2114	1963
+49	Kletterhalle Amtzell	Waldburger Straße 21a	Amtzell	2083	2470	07520 5282	http://www.kletterhalle-amtzell.de	Di–Do 17:30–22:00; Fr 17:30–22:00
+74	Jazz Point Wangen e.V.			2068	3347		www.jazzpoint-wangen.de
+67	Kögeleck			2058	3900
+67	Siggener Höhe			2069	4268
+22	Klinik Wollmarshöhe			2197	1751		www.wollmarshoehe.de
+50	Skateplatz			2156	1908
+45				2154	1908
+46	Beachvolleyballfeld			2152	1910
+23	Praxis Dr. Ulrike Thiede	Bahnhof Ratzenried 3	Wangen im Allgäu	2186	3619
+87	Heimatverein Deuchelried	Bahnhof Ratzenried 3	Wangen im Allgäu	2187	3619
+45				2220	4054
+39	Sportplatz			2213	4059
+46				2222	4060
+40,68	Badestelle Buchweiher			2170	4478
+46				2233	4674
+56	Pensionsstall Weiler			2278	608	075423995	www.pensionsstall-weiler.de
+52				2260	983
+39	Eschachhalle	Kirchweg 36	Ravensburg	2304	1024
+56	Ferien- und Reiterhof Bareth			2336	4769		www.reiterhof-bareth.de
+24,25,8	manumed▪ physiotherapie Oberhofen	Tettnanger Straße 355	Ravensburg	2383	1030	0751 769 3271	www.praxis-manumed.de	Mo–Fr 8:00–18:00
+1	Zahnarzt Oberhofen - Dr. Florian Enger	Tettnanger Straße 355		2384	1031	0751 61616	www.zahnarzt-oberhofen.de
+45				2382	1529
+52				2376	1531
+72	Kath. Öffentliche Bücherei St. Gallus	Scherzachstraße 2	Grünkraut	2431	1534			Mo 16:00–18:00; Mi 17:00–19:00; Do 18:00–20:00; Fr 16:00–18:00
+86	Kulturzentrum Pfarrstadel	Scherzachstraße 2/1	Grünkraut	2431	1545
+50				2418	1562
+46				2421	1564
+41	Sporthalle	Moosstraße 15	Grünkraut	2418	1569
+67	Fenster zum Allgäu			2430	2321
+67	Christkönigsberg			2428	2961
+56	Islandpferde-Reitschule Bachäckerhof	Alberskircher Straße 10	Ravensburg	2496	81	0170 4383576	www.bachaeckerhof.de
+45				2472	86
+46				2475	87
+44				2506	690
+46				2509	698
+30,25	ChiroLife Bodensee - Chiropraktik Ravensburg			2545	772	075195128787	chirolife-bodensee.de	Mo, Do 9:00–13:00, 16:00–19:00; Di 8:00–11:00, 15:00–19:00; Fr 10:00–13:00
+1	Dr. med. dent. Annette Gresser Zahnärztin	Josef-Strobel-Straße 26	Ravensburg	2549	775
+40,68	Strandbad Flappach			2506	1302
+46	Volleyballfeld Flappachbad			2513	1312
+1	Dr. Plewe	Hoher-Ifen-Weg 1	Waldburg	2549	2140	07529 973588		Mo–Fr 8:00–12:00, Mo, Mi, Do 15:00–18:00
+0	Drs. Marschall-Krämer-Feigl	Alpenweg 12	Waldburg	2524	2174	07529 91077		Nach Vereinbarung
+1	Dr. Seydel	Adlerstraße 44	Waldburg	2528	2188	07529 97140		Mo–Do 8:00–13:00, Mo–Mi 14:00–18:00, Fr 8:00–12:00
+40,68	Baggersee Grenis			2473	2628
+46				2479	3041
+66	Dorfmuseum Leupolz	Kißlegger Straße 19	Wangen im Allgäu	2491	3238
+46				2527	3937
+46				2629	449
+39	Jugendsportanlage Bavendorf			2629	452
+44				2629	453
+52				2627	453
+45				2630	455
+50				2628	456
+50				2581	767
+0,10	Hausarztpraxis Dr. Fischer + Dr. Keßler	Josef-Strobel-Straße 20	Ravensburg	2552	771			Mo 8:30–12:00, 16:00–19:00; Di 8:30–12:30; Mi 8:30–12:00; Do 16:00–19:00; Fr 8:30–13:00
+22	Clean.Kick	Mariatal 17/2	Ravensburg	2572	928	0751 7601 2844	www.zfp-web.de/fachgebiete/kinder-und-jugendpsychiatrie/weissenau/cleankick/station/
+22	Clean.Kids	Mariatal 17/2	Ravensburg	2575	929	0751 7601 2070	www.zfp-web.de/fachgebiete/kinder-und-jugendpsychiatrie/weissenau/cleankids/station/
+22	Pforte			2640	978	0751 7601 2460	http://www.sfk-weissenau.de
+16	Die Weißenau - Zentrum für Psychiatrie	Weingartshofer Straße 2	Ravensburg	2640	978	0751 7601 0
+22	Zentrum für Psychatrie Weißenau	Weingartshofer Straße 2	Ravensburg	2616	994
+45				2603	1008
+36				2632	1013
+33	Fitness First			2644	1040	0751 65297070	www.fitnessfirst.de/clubs/ravensburg	Mo–Fr 6:00–23:00; Sa, So 9:00–20:00; Feiertag 9:00–20:00
+32	Hebammen Rundum			2556	1594		http://www.hebammen-rundum.de
+60	Bogenparcours von Bogensport Stetter			2617	1629		http://bogensportstetter.de
+66	Museum auf der Burg			2590	2120		www.schlosswaldburg.de
+72	Gemeindebibliothek	Hauptstraße 20	Waldburg	2573	2121	07529 9717 0		Mo, Mi 9:00–12:00; Di 15:00–18:00; Fr 14:00–17:00
+1	kunst und zahn GmbH			2573	2147
+67	Kohlenberg			2569	2164
+46				2581	2173
+36				2565	2179
+50				2563	4197
+39	Oskar-Farny-Halle	Merazhofer Straße 10	Kißlegg	2566	4201
+44				2572	4211
+46				2558	4223
+44				2604	4705
+39	Turn- und Festhalle Weißenau	Bahnhofstraße 5/2	Ravensburg	2653	947
+44				2704	1057
+33	Körperformen - EMS Training	Ziegelstraße 54	Ravensburg	2749	1084
+42	Tennisclub Ravensburg e. V.			2726	1150
+45	Altes Eisstadion	Saarlandstraße 2	Ravensburg	2748	1174		www.ravensburg.de/rv/kultur-freizeit-einkaufen/freizeit/freizeit/altes-eisstadion.php
+4	Kinderarzt			2823	706
+1	Praxis Dr. Mattner & Dr. Starnecker			2823	707		http://www.zahnarzt-dr-mattner.de
+24	J&H Physiotherapie			2801	717	0751 92466
+86	Familientreff			2790	718
+0	Dr. Baensch			2837	778			Mo–Fr 8:00–18:00
+39	Weststadt Turnhalle	Höllwaldstraße 14/2		2845	843
+21	Dialysepraxis	Angerstraße	Ravensburg	2810	871			Mo–Fr 7:00–24:00; Di–Sa 7:00–13:00
+86	Rahlentreff			2800	890		www.stiftung-liebenau.de/quartiersarbeit/angebot/ravensburg/quartiersarbeit-galgenhalde-1958/
+87	Pfadfinderheim Stamm Edelweisspiraten	Steinbeisstraße 1/2	Ravensburg	2751	943		http://pfadi-edelweisspiraten.de
+1	Zahnärzte Ivanovas	Wilhelm-Hauff-Straße 41		2766	1027	0751 3596680 0	www.xn--zahnrzte-ivanovas-tqb.de	Mo–Do 8:00–12:30, 14:00–18:00; Fr 8:00–13:00
+23	Dreiländerklinik	Wilhelm-Hauff-Straße 41	Ravensburg	2768	1030	0751 366500	http://www.dreilaenderklinik.de	Mo–Do 8:00–18:00; Fr 8:00–12:00
+48	Vovinam Schule Ravensburg - Kampfkunstschule	Escher-Wyss-Straße 8	Ravensburg	2834	1048
+75	Tanzcenter Geiger			2811	1055
+33	Easy Sports			2814	1056
+33	8 Black Fitness			2806	1060			Immer offen
+1	Zahnarztpraxis Dr. Serry	Ziegelstraße 11	Ravensburg	2804	1068	0751 32455	www.dr-serry.de	Nach Vereinbarung
+10,0	Hausärztlich Internistische Gemeinschaftspraxis Schmidt & von Hänisch			2837	1069	075126161		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–17:30; Mi 8:00–12:00, 12:30–14:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–13:00
+33	Sporteve Pure Lady Fitness			2812	1070			Mo–Fr 8:00–12:00, Di, Do 16:00–19:00, Sa 9:00–12:00
+52				2800	1075
+70	Exit Games Ravensburg	Meersburger Straße 8	Ravensburg	2819	1075	0751 76773625	http://www.exitgames-ravensburg.de
+40	Hallenbad Ravensburg	Ziegelstraße 33		2769	1078
+48	Turnhalle der Neuwiesenschule	Riempp-Weg 4/3	Ravensburg	2762	1083
+45				2788	1087
+23	Sportklinik Ravensburg			2809	1093	0751 3661762 0	www.sportklinik-ravensburg.de
+23	ÄrzteTeam im Spital	Bachstraße 57	Ravensburg	2811	1094		www.spital-ravensburg.de
+72	Stadtbücherei	Bachstraße 57		2812	1094	0751 82 340	http://www.opac.ravensburg.de	Mo, So zu; Di–Fr 10:00–18:00; Sa 10:00–14:00
+5	Dr. Koffner Alexander & Dr. Angelika Lang - Dermatologische Praxis			2801	1096
+31	MANORA Wellness Thai Massage	Mauerstraße 11	Ravensburg	2827	1096	0151 4497 4297		Mo–Sa 9:00–20:00
+17	Urologie, Ärzteteam im Spital			2808	1098	0751 31213	www.urologie-im-spital.de
+0	Gemeinschaftspraxis Mahdi_Schäfer	Hirschgraben 15	Ravensburg	2800	1099	0751 36235790	mahdi-schaefer.de	Mo–Fr 8:00–11:00; Mo, Di, Do 16:00–18:00
+1	Dr. Ulrich Struben			2825	1105
+1	Mundwohl			2793	1108	075123341	mundwohl.de	Mo–Do 8:00–12:00, Fr 8:00–12:30, Mo 13:30–17:30, Di 14:00–18:00, Do 13:30–17:00
+79	Ottokar's Puppentheater	Charlottenstraße 36	Ravensburg	2841	1110	075128509269	www.ottokars-puppentheater.de
+28	Praxis Sofie Strüver-Schaaf			2819	1111	075133890		Nach Vereinbarung
+52				2801	1112
+1	Zahnarztpraxis Dr. Freia Gröner	Seestraße 43		2766	1112	0751 9589 4322	praxis-groener.de	Mo–Do 8:00–13:00, Di 14:00–18:00, Do 14:00–16:00; Feiertag zu
+34,33	Café & Yoga Maima Lounge	Eisenbahnstraße 17	Ravensburg	2829	1114			Mo–Di zu; Mi–So 9:00–17:00
+1	Praxis Dr. Mohr			2824	1115	075115744
+34,33	Maima Yoga	Gerberstraße 3	Ravensburg	2823	1116	015121692268	www.maima-lounge.de
+3	Frauenarztpraxis Struben & Stauber			2812	1117
+24	Physio-Aktiv Ravensburg	Seestraße 12	Ravensburg	2789	1120	0751 65273346	www.physioaktiv-ravensburg.de	Nach Vereinbarung
+28	Praxis für Psychotherapie Nicole Bröse	Seestraße 12	Ravensburg	2789	1121	0751 35588685	www.psychotherapie-broese.de	Di 8:00–15:00; Mi 8:00–14:00, 15:00–19:00; Do–Fr 8:00–14:00
+0	Praxis Dr. med. Preisshofen	Seestraße 20	Ravensburg	2785	1121		http://praxis.preishofen.de	Mo–Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–16:00
+30,28	Volker Straßburg Heilpraktiker Psychotherapie			2839	1122			Nach Vereinbarung
+30	skin+	Seestraße 12	Ravensburg	2788	1122	0751 76770636	www.skinplusrv.de
+79	Zehntscheuer	Grüner-Turm-Straße 30		2845	1122	0751 21915
+23	Praxis Dr. med. Wolfgang Vogell	Seestraße 12	Ravensburg	2789	1123	0751 31225	www.psychosomatik-vogell.info	Mo–Do 8:00–12:00, 15:00–20:00
+30,25	206 Osteopathie			2840	1123	075135505789		Nach Vereinbarung
+34	Yoga Vidya Ravensburg			2827	1123		www.yv-rv.de
+1	Zahnarztpraxis Dr. Plomin			2790	1124		www.dr-plomin.de	Nach Vereinbarung
+30	Praxis Roland Hey			2828	1126	075126445	www.praxis-rolandhey.de	Nach Vereinbarung
+28	Psychotherapeutische Praxis Brigitte Janson-Fischer	Seestraße 2	Ravensburg	2795	1126	0751 95125704	www.praxis-janson-fischer.de	Nach Vereinbarung
+28	Praxis für Psychotherapie Dr. Heike Mendelin	Seestraße 2	Ravensburg	2797	1127	0751 95127427	www.psychotherapie-ravensburg-mendelin.de	Nach Vereinbarung
+23	Dr. med. Irene Scharpf			2811	1128
+1	Zahnarztpraxis Dr. Stella Brückner	Schussenstraße 8		2849	1134	0751 35 27 834	www.zahnarzt-ravensburg.com
+80	Die Burg	Marienplatz 4		2800	1135			Je nach Filmangebot
+67	Blaserturm	Marienplatz 30	Ravensburg	2821	1137			1. Apr–3. Okt Mo–Sa 11:00–16:00
+24	Physiotherapie Martina Fischinger			2838	1140
+6	Augenzentrum Friedrichshafen Filiale Ravensburg			2828	1140	0751 17310		Mo–Do 8:30–12:00, Mo–Mi 14:30–17:30, Do 14:30–16:30
+1,2	Praxis Dr Dürr			2811	1142	075121315		Nach Vereinbarung
+27	Praxis für Atem-, Sprech- und Stimmtherapie Carina Oberhofer	Kornhausgasse 3	Ravensburg	2808	1142	0176 80755772	www.atemsprechenstimme.de	Nach Vereinbarung
+28	Praxis für Psychotherapie Sarah und Florian Such	Kornhausgasse 3	Ravensburg	2809	1142	0751 97770715	psychotherapieravensburg.de	Nach Vereinbarung
+30,28	Lara Schick Motologin M.A. Heilpraktikerin für Psychotherapie			2829	1142	01604958898		Nach Vereinbarung
+30	Isabella Stotter			2830	1143
+1	Zahnärzte am Mehlsack	Federburgstraße 5	Ravensburg	2796	1144	0751 25784	zahnaerzte-am-mehlsack.de	Mo 7:30–12:00, 14:00–18:00; Di 7:30–11:00, 12:00–16:00; Mi 7:30–13:00, 14:00–18:00; Do 7:30–12:00, 13:00–20:00; Fr 7:30–13:00
+0	Praxis Groh Rick	Schussenstraße 3	Ravensburg	2846	1145	0751 17117	www.praxis-groh-rick.de	Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–14:30; Sa, So zu
+75	Tanzschule Desweemèr	Burgstraße 7	Ravensburg	2802	1146	0751 33280	www.tanz-schule.info
+66	Kunstmuseum Ravensburg	Burgstraße 9	Ravensburg	2802	1150	0751 822685	www.kunstmuseum-ravensburg.de	Mi, Fr–So 11:00–18:00; Di 14:00–18:00; Do 11:00–19:00
+78	KreativEvents Studio			2825	1151		www.kreativ-events.com
+79	Figurentheater Ravensburg			2816	1151
+52				2847	1152
+66	Wirtschaftsmuseum Ravensburg			2804	1153	0751 35505777	www.wirtschaftsmuseum-ravensburg.de	Di–So 11:00–18:00
+66	Museum Ravensburger	Marktstraße 26	Ravensburg	2803	1154	0751 861377	www.museum-ravensburger.de	Di–So 10:00–17:00; Mo zu
+67	Mehlsack	Mehlsackweg 10		2794	1156			So 11:00–16:00
+66	Museum Humpis-Quartier	Marktstraße 45	Ravensburg	2805	1157	0751 82664	www.museum-humpis-quartier.de	Di–So 11:00–18:00; Do 11:00–20:00; Öffentliche Führungen: Do 18:00, Familienführungen: Sa 15:00
+15,17	Neurologische Praxis Ravensburg	Gartenstraße 6		2839	1158	0751 362420	www.neurologie-rv.de	Mo, Mi, Fr 9:00–12:00; Di, Do 9:00–12:00, 14:30–16:30; Sa–So, Feiertag zu
+73	Musikschule Ravensburg e.V.	Friedhofstraße 2	Ravensburg	2833	1160		www.musikschule-ravensburg-e-v.de
+27	Praxis für Logopädie und Akad. Sprachtherapie			2820	1161	0751 95866609
+80	Kinozentrum am Frauentor	Gartenstraße 8	Ravensburg	2840	1161	0751 3614436
+0	Hausarztpraxis am Frauentor	Gartenstraße 7	Ravensburg	2850	1161		www.praxis-am-frauentor.de	Mo 7:30–13:30; Di 7:30–12:00, 16:00–19:00; Mi 7:30–12:00; Do 7:30–12:00, 15:00–18:00; Fr 8:00–12:00
+1	Zahnärzte im Zentrum			2809	1163	0751 3527474		Nach Vereinbarung
+67	Aussichtspunkt Veitsburg			2783	1164
+33	Iconic Fitness & Health	Herrenstraße 38		2816	1164			Mo–Fr 7:00–22:00; Sa, So 9:00–20:00
+28	lebenswert Ingrid Kofler			2818	1165	0751 3525070		Nach Vereinbarung
+79	Konzerthaus	Wilhelmstraße 3	Ravensburg	2829	1166
+77	Volkshochschule Ravensburg	Wilhelmstraße 7	Ravensburg	2822	1179		vhs-rv.de/Homepage
+87	BUND Ortsgruppe Ravensburg-Weingarten	Leonhardstraße 1	Ravensburg	2805	1184	0751 21451		Mo–Do 10:00–12:00, 14:00–17:00; Fr 10:00–12:00; Feiertag zu
+39	SportFabrik			2774	1189
+49,67	Kletterturm			2787	1211		www.dav-ravensburg.info/einrichtungen/kletterturm.html
+44				2795	1398
+46				2843	1998
+50				2843	2002
+39	Allgäutorhalle	Mozartstraße 31	Vogt	2779	2647	07529 911235
+46				2790	2668
+45				2791	2672
+1	Dr. Schuster und Kollegen	Sirgensteinstraße 4	Vogt	2766	2692	07529 971979	www.dr-schuster.net	Mo, Di, Do 8:00–13:00, 14:00–18:00; Mi 8:00–13:00, 15:00–19:00; Fr 8:00–12:00
+0	Hausarztpraxis Vogt	Sirgensteinstraße 2	Vogt	2765	2693	07529 1518	hausarzt-vogt.de	Mo, Mi 8:00–12:00, 14:00–18:00; Di, Do 8:00–12:00; Fr 8:00–14:00
+38,60	Vereinsheim Schützenverein	Lorettokapelle 3		2792	3823
+1	Zahnarzt Dres. Rack	Buchenweg 2	Kißlegg	2842	3909
+56	Reithalle	Löhle 5	Kißlegg	2792	3914
+39	Sportplatz Gebrazhofen			2843	4491
+45				2858	800
+44				2850	805
+87	Vereinsheim Mehlsäcke e.V. und Schalmeien e.V.	Höll 40	Ravensburg	2870	833
+60	Schützengilde Ravensburg	Höll 38	Ravensburg	2868	851		http://www.schuetzengilde-ravensburg.de
+46				2911	1040
+61,53	Palace Freizeitcenter Ravensburg	Brühlstraße 41	Ravensburg	2925	1047	0751 36149800	http://www.palace-rv.de	Mo, Do 15:00–22:00, Fr 15:00–24:00, Sa 15:00–1:00, So 14:00–20:00
+45				2914	1049
+49	Kletterbox	Brühlstraße 31	Ravensburg	2897	1050	0751 3544580	www.kletterbox.com	Mo–Fr 17:30–22:30; Sa 12:00–21:00; So 10:00–21:00; Feiertag 12:00–19:00 Kann variieren an Feiertagen
+38	TSB Ravensburg Geschäftsstelle			2901	1052
+38	TSB Ravensburg Gaststätte Halbzeit	Brühlstraße 31	Ravensburg	2900	1052
+36	Street Workout Park			2906	1054			Immer offen
+50				2912	1055		www.ravensburg.de/rv/kultur-freizeit-einkaufen/sport/skatepark.php
+36				2852	1060
+44,45				2853	1061
+38,51	KJC Cycling Club Ravensburg			2923	1064		www.kjc-cycling-club-rv.de
+24,25	Alexander Wiest			2922	1064	0751 33340	www.alexanderwiest.de	Mo–Do 8:00–19:30; Fr 8:00–13:00
+46				2914	1065
+39	KJC	Brühlstraße 36	Ravensburg	2921	1065
+49	Blöckle Boulderzentrum Ravensburg	Deisenfangstraße 7	Ravensburg	2917	1079	0751 88833160	www.boulderhalle-ravensburg.de	Mo 15:00–22:00; Di, Do 10:00–22:00; Mi, Fr 8:00–22:00; Sa, So, Feiertag 10:00–20:30; Feiertag 10:00–20:30 Variiert an Feiertagen
+39	Radius	Georgstraße 24	Ravensburg	2853	1086	0751 366 399 10	www.radius-ravensburg.de
+23	Doktorhaus	Schussenstraße 20	Ravensburg	2856	1100		www.doktorhaus-ravensburg.de
+86	Jugendhaus	Möttelinstraße 34	Ravensburg	2872	1120
+54	Ritter Golf	Bleicherstraße 22		2903	1135	0751 97713970	www.rittergolf.de
+78	Neuer Ravensburger Kunstverein (NRVK)	Möttelinstraße 17	Ravensburg	2863	1145		www.nrvk.de
+1	Emmerich² und Kollegen	Parkstraße 25		2883	1145	0751 359097 0	www.zahnarzt-praxis-ravensburg.de	Mo–Fr 8:00–18:00
+45	Blauer Platz			2876	1151
+39	Kuppelnau-Sporthalle	Kuppelnaustraße 15	Ravensburg	2872	1151
+28	Praxis für Psychotherapie Judith Assheuer			2867	1157			Nach Vereinbarung
+59	Eissporthalle Ravensburg	Eywiesenstraße 8	Ravensburg	2931	1163
+79	Theater Ravensburg	Zeppelinstraße 7	Ravensburg	2856	1179		www.theater-ravensburg.de
+4	Kinder- und Jugendarztpraxis Welte	Gartenstraße 49	Ravensburg	2879	1189	075113553	praxis-welte.de
+7	HNO Praxis Ravensburg	Elisabethenstraße 9	Ravensburg	2868	1189	0751 398 9	http://www.hno-ravensburg.de	Mo, Mi 8:00–11:30, 13:00–16:15; Di, Do 8:00–11:30, 14:00–17:15; Fr 8:00–11:30, 13:00–15:00
+24,8,25	manumed▪ physiotherapie Ravensburg	Freiherr-vom-Stein-Straße 7	Ravensburg	2894	1189	0751 18087138	www.praxis-manumed.de	Mo–Do 7:00–19:00; Fr 7:00–15:00
+5	Hautarztpraxis Ravensburg Dr. med. Cüneyt Özdemir	Gartenstraße 46	Ravensburg	2877	1194	0751 354 45 30	hautarzt-rv.de
+39	Sporthalle bei den Gymnasien	Nikolausstraße 4	Ravensburg	2865	1211
+23	MVZ Oberschwabenklinik Ravensburg			2890	1216	0751873990	www.osk-arztpraxen.de
+23	Ärztehaus Ravensburg	Elisabethenstraße 19	Ravensburg	2874	1223
+22	St. Elisabethen-Klinikum			2880	1226
+22	Sinova Klinik	Nikolausstraße 14	Ravensburg	2864	1232	0751 35530
+22	Tagesklinik	Nikolausstraße 14	Ravensburg	2866	1232
+44				2916	1332
+56	Reit- und Fahrverein Oberschwaben			2949	1374		reitverein-oberschwaben.de
+42	TC-Schlier-Unterankenreute			2851	2001		www.tc-schlier.de
+56	Kapellenhof (Pferdepension)	Reute 4	Kißlegg	2944	3496	07563 913885
+42	TC Kißlegg			2927	3740
+0	Praxis Barbara Berg	Dr.-Franz-Reich-Straße 7	Kißlegg	2881	3811
+72	Katholisches Pfarrhaus			2880	3815
+66	Heimatmuseum	Neues Schloss		2886	3817
+37	Karuun Spa			2881	3820	07563 91090	www.ochsen-kisslegg.de
+87	Zunftstube der Narrenzunft Kißlegger Hudelmale e.V.	Schloßstraße 8	Kißlegg	2887	3821		www.hudelweb.de
+36				2877	3851
+0	Gemeinschaftspraxis Kißlegg	Emmelhofer Straße 7	Kißlegg	2890	3858		http://www.praxisgemeinschaft-kisslegg.de	Mo–Fr 8:00–13:00, Mo–Do 14:00–18:00
+39	Schulsportplatz			2866	3905
+46				2863	3914
+50				2859	3917
+39	Sporthalle Kißlegg	Gebrazhofer Straße 27	Kißlegg	2871	3922
+46				3044	342
+45				3047	344
+39	Ringgenburghalle			3037	423
+38,55	Golfclub Ravensburg e.V.	Okatreute 1	Ravensburg	2974	497	07519988	golfclub-ravensburg.de
+55	Golfclub Ravensburg			2978	549		golfclub-ravensburg.de
+87	DRK-Ortsverein Ravensburg e.V.	Ulmer Straße 97	Ravensburg	2973	1215		drk-ravensburg.de
+33	RehaZentrum Weingarten	Sauterleutestraße 36	Weingarten	2997	1248
+6,2	Augenlasern-OP-Zentrum Ravensburg/Weingarten | Augenzentrum Eckert	Ravensburger Straße 56	Weingarten	2975	1273	0751 24460	augenzentrum-eckert.de/standorte/augenlasern-ravensburg/	Mo–Fr 8:00–18:00
+6	Augenzentrum Eckert: Ravensburg/ Weingarten Augenarzt	Ravensburger Straße 56	Weingarten	2974	1273	0751 24460	augenzentrum-eckert.de/standorte/ravensburg/	Mo–Fr 8:00–18:00
+33	Körperwerk	Ravensburger Straße 56	Weingarten	2974	1276	0751 56031370	www.koerperwerk.com/weingarten-ravensburg.html	Mo 7:00–21:00; Mi 7:00–21:00; Fr 7:00–21:00; Di 8:00–22:00; Do 8:00–22:00; Sa 9:00–18:00; So 9:00–14:00
+72	Kreismedienzentrum	St.-Martinus-Straße 77	Ravensburg	2966	1308	0751 368 400	kreismedienzentrum.de
+23	Matthias Luig	St.-Konrad-Straße 43	Weingarten	3019	1319	0751 48188		Nach Vereinbarung
+39	Burachhalle	St.-Martinus-Straße 79	Ravensburg	2975	1322
+45				2965	1325
+8	Dr. med. Heiko Floruß			3009	1326	075146798	praxis-dr-floruss.de	Mo–Fr 8:00–11:00, Mo, Di, Do 14:30–16:00
+1	Zahnarztpraxis für Kinder und Jugendliche Dr. Silke Riedel			3008	1326	07513541241	silke-riedel.de
+23	Dr. Holl Venenklinik	Ravensburger Straße 35	Weingarten	3009	1327	0751 18 95 100 0	venenpraxis-bodensee.de	Mo–Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+4	Gemeinschaftspraxis Dres. Wiebke Decker und Bettina Münsch			3008	1327	075145055	www.decker-muensch.de	Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Fr 8:00–14:00
+11	Kardiologie Oberschwaben – Bodensee			3008	1328	07513618060	www.cardio-rv.de	Mo, Di 7:30–20:00; Mi, Do 7:30–17:00; Fr 7:30–12:00
+17	Urologie Weingarten, Dr. Pöttich & Dr. Wösle			3008	1328	075144059	www.urologie-weingarten.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 13:30–17:00; Mi 8:00–12:00, 14:00–17:00; Do 8:00–12:00, 13:30–17:30; Fr 7:30–12:00
+24	Gesundheitszentrum Abbing	Ravensburger Straße 35	Weingarten	3007	1329	0751 56150413	www.gesundheitszentrum-abbing.de	Mo–Fr 8:00–21:00; Sa 14:00–17:00; So, Feiertag zu
+38,52	Boule Club Weingarten e.V.	Haslachstraße 4	Weingarten	2961	1349
+26	Ergotherapie Simon			3035	1353
+1	Praxis für Zahnmedizin Dr. Kohler	Burachstraße 9		3024	1366	0751 46327	www.drkohler.eu	Mo–Di, Do 8:00–13:00, 15:00–19:00; Mi, Fr 8:00–13:00
+38,42	TC Weingarten e.V.	Haslachstraße 10	Weingarten	2959	1367
+80	Kulturzentrum Linse	Liebfrauenstraße 58	Weingarten	3045	1370	0751 51199	kulturzentrum-linse.de	Mo zu; Di–So 17:00–24:30
+0	Dr. med. Mihaela Apostol	Liebfrauenstraße 54	Weingarten	3045	1374	0751 553006		Mo, Di, Do 8:00–11:00; Mi 8:00–11:00; Fr 8:00–11:00, 15:00–17:00; Sa 10:00–12:00
+66	Fasnetsmuseum der Plätzlerzunft	Am Vorderochsen 3	Weingarten	2960	1393		www.plaetzlerzunft.de	Feiertag, So 14:00–17:00
+67	Sechserbrunnen			3043	1491
+36				3037	1518
+36				2993	1554
+36				3024	1557
+40	Freibad Weingarten			3041	1599		www.weingarten-online.de/Startseite/Leben+_+Freizeit/baederservice.html
+36				2999	1604
+67	Zundelbacher Linde			2965	1673
+68	Badestelle			2982	1810
+86	Heimle Jugend	Friedhofstraße 14	Schlier	3003	1993
+44				2960	3779
+46				2955	3783
+40	Strandbad Obersee			2962	3784
+51				3052	356
+67	Schlossbüchl			3088	503
+60	Kyffhäuser & Sportschützenkameradschaft Weingarten			3070	1239
+45				3114	1282
+50	Skatepark Weingarten			3111	1283
+39	Großsporthalle	Brechenmacherstraße 15	Weingarten	3118	1290
+44				3123	1295
+40	Kinderpool			3112	1307
+40	Hallenbad Weingarten	Brechenmacherstraße 11	Weingarten	3114	1310
+24	Achtal Physio Weingarten	Immergrünweg 46	Weingarten	3081	1313
+44				3107	1329
+39	Talschulhalle	Jakob-Reiner-Straße 30	Weingarten	3114	1339
+33	Fitness Point Lady	Talstraße 4	Weingarten	3067	1365	0751 556955
+33	FT-Club	Argonnenstraße 0	Weingarten	3145	1371	07519770 6226	www.ft-club-weingarten.de
+3	Frauenärzte Gemeinschaftspraxis	Promenade 1		3064	1377	0751 53031	www.frauenarzt-weingarten.de	Mo–Di, Do 8:00–17:00; Mi 7:30–17:00; Fr 7:30–12:00; Sa–So, Feiertag zu
+1	Zahnärzte am Stadtgarten	Promenade 1		3063	1378	0751 5576040	www.praxismuendel.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 14:00–16:00; Sa–So, Feiertag zu
+2	Kieferorthopäde mit Biss	Promenade 5	Weingarten	3085	1379	0751 18055066	http://www.kfo-mit-biss.de
+86	Haus der Familie Weingarten	Liebfrauenstraße 24	Weingarten	3061	1382
+73	Instrumentalunterricht Irene Baiker	Schulstraße 3		3090	1383	0751 45412
+10	Herr Dr. med. Dietmar Straub	Abt-Hyller-Straße 21	Weingarten	3091	1383	0751 4 14 60	www.hausarzt-weingarten.de/home.html
+77	Stadtbücherei und Volkshochschule	Abt-Hyller-Straße 19	Weingarten	3090	1386			Mo, Di, Fr 15:30–18:30; Mi 17:00–20:00; Sa 10:00–13:00; Feiertag zu
+30	Boegertherapie	Abt-Hyller-Straße 18	Weingarten	3093	1386	0751 35294748	www.petra-lamprecht.de
+30,28	Mensch im Mittelpunkt	Abt-Hyller-Straße 18	Weingarten	3094	1386		www.mim-kapellen.de
+30,25	H.a.n.d.w.e.r.k.	Abt-Hyller-Straße 18	Weingarten	3094	1387	0751 3 66 20 99
+1	Frau Dr. Annegret Dieker	Gablerstraße 3		3080	1388
+66	Stadtmuseum im Schlössle	Scherzachstraße 1	Weingarten	3054	1393	0751 405255	www.stadt-weingarten.de/museen-galerien/stadtmuseum-schloessle	Mi–So 14:00–17:00; Mo, Di zu
+3	Facharzt für Frauenheilkunde und Geburtshilfe in Weingarten	Liebfrauenstraße 8	Weingarten	3068	1394	0751 41939	www.frauenarztpraxis-dengg.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 16:00–19:00; Mi, Fr 7:00–13:00; Do 16:00–20:00; Sa–So, Feiertag zu
+27	Logopädie Cornelia Beller	Gartenstraße 7		3083	1395	01515 2887203
+30,25	Osteopathie Christine Weiß	Gartenstraße 7		3083	1396	07524 9771995
+24	Physiotherapie für Kinder	Gartenstraße 7	Weingarten	3083	1396	01520 2328903
+3	Frauenheilkunde & Prävention	Abt-Hyller-Straße 12	Weingarten	3093	1396	0751 48329	frauenaerztinnen-wgt.de	Mo–Sa 9:00–11:00; So, Feiertag zu
+10	Herr Dr. med. Carsten Tschechne	Gartenstraße 10	Weingarten	3078	1400	0751 42115		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 12:00–14:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
+1	Herr Dr. Martin Walz			3100	1400	0751 5 30 39	www.zahnarzt-dr-walz.de	Nach Vereinbarung; phone: 49 751 / 53039
+28,16	Frau Dr. Burga Nold	Gartenstraße 14	Weingarten	3082	1400	0751 5579379	http://www.dr-nold.de	Nach Vereinbarung
+1	Herr Dr. Marcus Betz			3124	1400	0751 4 82 50	www.zahnarztdrbetz.de
+2	ganz schön keck	Löwenplatz 9		3069	1401	0751 99559170	www.ganzschoenkeck.de	Nach Vereinbarung
+6	Augenärztin Dr. med. Ulrike Waizenegger	Gartenstraße 20	Weingarten	3096	1401	0751 55 30 10		Mo 9:00–12:00; Di 8:00–11:00; Mi, Fr–So, Feiertag zu; Do 15:00–18:00
+30	Body Stress Release Weingarten	Zeppelinstraße 7		3081	1403	0179 3465044	www.morelax-bsr.de	Nach Vereinbarung
+28,16	Praxis für Psychotherapie	Zeppelinstraße 7	Weingarten	3081	1404	0751 76938433	www.kjp-seeger.de	Nach Vereinbarung
+10	Dr. med. Tschechne	Karlstraße 12		3076	1406	0751 42115		Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 12:30–14:00; Mi 8:00–12:00; Fr 8:00–13:00; Sa–So, Feiertag zu
+66	Alamannenmuseum	Karlstraße 28	Weingarten	3069	1407	0751 49343	www.weingarten-online.de/,Lde/Startseite/Kultur+_+Museen/Alamannenmuseum.html	Mi–So 14:00–17:00; Mo–Di zu; Feiertag 14:00–17:00; 25. Dez–1. Jan zu; 6. Jan zu; 1. Nov zu
+1	Detzel Zahnärzte	Zeppelinstraße 6	Weingarten	3083	1410
+1	Domus Dentum	Abt-Hyller-Straße 4		3093	1410	0751 97714988	www.domus-dentum.de
+1	Herr Dr. Axel Dortenmann	Karlstraße 2	Weingarten	3078	1412
+86	Bürger in Kontakt			3067	1412
+24	PHYSIOteam Weingarten	Abt-Hyller-Straße 5		3091	1414	0751 45080	www.physioteam-weingarten.de	Mo–Fr 8:00–13:30; Sa–So, Feiertag zu
+28,16	Roth-Geiger & Jersombeck	Abt-Hyller-Straße 5	Weingarten	3091	1415	0751 76697165	www.kjpp-oberschwaben.de/Index01.html	Mo, Di, Do, Fr 9:00–12:00, Mo–Fr 13:30–17:00; Feiertag, Sa, So zu
+15,16	Frau Dr. med. Mary Baatzsch	Schützenstraße 9	Weingarten	3091	1417	0751 25111	neurologie-weingarten.de	Mo–Fr 8:30–12:30, Di 15:00–18:00, Do 13:30–16:00
+3	Frau Dr. med. Cornelia Boll	Schützenstraße 9	Weingarten	3091	1417	0751 58440	www.praxis-boll.de	Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00; nach Vereinbarung
+28	Psychotherapeutische Praxis Dr. med. Anja Stempfle	Vogteistraße 14	Weingarten	3065	1419	0751 99439084
+31	Sawasdee Thai Massage	Abt-Hyller-Straße 1	Weingarten	3091	1420			Mo–Sa 9:00–20:00
+73	Musikschule Vogteistraße	Vogteistraße 11		3063	1421	0751 2850562	petitereprise.de/musikschule/
+1	Dr. Greunke	Vogteistraße 1	Weingarten	3067	1423	0751 58576	www.drgreunke.de	Nach Vereinbarung
+10,11,0	Dres. med. Sprißler	Kirchstraße 15	Weingarten	3087	1424	0751 5605040	www.praxis-sprissler.de	Mo–Fr 8:00–11:30
+24	Therapiezentrum TPZ	Broner Platz 4		3076	1428
+32	Lebensraum-SL			3084	1428
+16,28	J. Hanser-Rist Kinder- und Jugendpsychotherapeutin			3084	1428
+28	Frank & Regehr Praxisgemeinschaft	Broner Platz 4		3076	1429	0751 5576128
+4	Kinderarztpraxis Bernd Krämer	Münsterplatz 1	Weingarten	3090	1429	0751 41122	www.kinderarztpraxis-kraemer.de	Mo–Fr 8:00–12:00; Mo, Do 13:00–17:00; Di 14:00–18:00; Fr 13:00–15:00
+29	Fachfusspflege Sabine	Sterngasse 3/1		3082	1430
+34,33	HERZRAUM	Sterngasse 3		3081	1430	01511 2377098	www.herzraum-therapiezentrum.de
+66	Museum für Klosterkultur	Heinrich-Schatz-Straße 20	Weingarten	3112	1435	0751 405 255	www.stadt-weingarten.de/museen-galerien/museum+fuer+klosterkultur	Fr–So 14:00–17:00; Mo–Do, Feiertag zu
+77	VHS Weingarten			3109	1437	0751 560353 10	vhs-weingarten.de	Mo 9:00–11:45; Di–Fr 8:30–11:45; Do 14:00–16:30
+7	Schlaflabor & HNO Praxis Dr. med. Annette Panis			3115	1442
+72	Hochschulbibliothek "Fruchtkasten"	Kirchplatz 10	Weingarten	3077	1452			Mo–Fr 7:00–20:30; Sa 8:00–16:00
+72	Hochschulbiliothek Weingarten	Kirchplatz 2	Weingarten	3078	1453		bibliothek.ph-weingarten.de	Mo, Di, Do, Fr 10:00–15:00; Mi 13:00–18:00
+46				3124	1545
+44				3122	1554
+46				3052	1604
+60	Schützenhaus SV Berg	Stockäcker 1	Berg	3234	856
+39	RAFI-Stadion			3246	1030
+44				3189	1254
+45				3192	1267
+33	Card Studio Weingarten	Heinrich-Hertz-Straße 8	Weingarten	3200	1293	0751 56815828	http://www.fit-fun-factory.de	Immer offen
+23	Praxis Dr. Welsch	Boschstraße 14	Weingarten	3156	1296	0751 48088	praxisdrwelsch.de	Mo–Di 8:00–17:00, Mi 8:00–15:00, Do 8:00–19:00, Fr 8:00–15:00
+27	Praxis für Logopädie Weingarten	Maybachstraße 9	Weingarten	3161	1297			Mo–Fr 8:00–18:00; Sa 8:00–12:00
+24	Therapiezentrum Untere Breite Weingarten			3158	1300			Mo–Do 8:30–18:00; Fr 8:00–16:00
+26	Ergo Vitalis Praxis für Ergatherapie			3157	1300			Mo–Do 8:00–18:00; Fr 8:00–12:00
+44				3154	1303
+23	Impfstation Landkreis Ravensburg	Josef-Eggler-Straße 11	Weingarten	3186	1354		online.arzttermin-widget.de/widget/index.html#/495ccc3d-70f2-4031-b641-3205bc4e0505
+79	Hoftheater		Baienfurt	3249	1381	0751 56150631	www.hoftheater.org
+38	MG-SPORTS Weingarten Kampfsportzentrum	Gaußstraße 3	Weingarten	3193	1416
+33	BodyFit Weingarten	Gaußstraße 3	Weingarten	3195	1416	0160 2214970	http://www.bodyfit-gym.com	Mo–So 0:00–24:00
+33	Muskelkater Fitnessstudio	Gaußstraße 6	Weingarten	3193	1424	0751 56997670		Mo–Fr 5:00–23:00; Sa, So 6:00–20:00
+75	Art of Ballet			3188	1437
+75	Freaky			3188	1437		freaky-polestudio.de
+33	Clever fit	Danziger Straße 5	Weingarten	3197	1441	0751 41000	www.clever-fit.com
+46				3163	1559
+66	Bauernhausmuseum Wolfegg	Vogter Straße 4	Wolfegg	3185	2893	07527 95500	www.bauernhausmuseum-wolfegg.de	Apr–Okt: Di–So 10:00–17:00; Mai–Sep: Mo–So 10:00–18:00; Oster–Mo. geöffnet
+1	Matthias Forsteneichner			3192	2922
+66	Automuseum 2			3218	2924
+1	Baron	Maximilianplatz 8		3214	2933
+66	Automuseum	Fritz-B.-Busch-Weg 1	Wolfegg	3218	2937	07527 9210390	www.automuseum-wolfegg.de	29. März–10. Nov Mo–So, Feiertag 11:00–18:00; 18. Nov–15. März Sa–So, Feiertag 11:00–17:00
+23	Die Praxis Wolfegg	Rötenbacher Straße 11		3193	2943	07527 6266	www.diepraxis-wolfegg.de	Mo–Fr 8:00–13:00, Mo, Di, Do 14:00–18:00
+27	Wolfegg Logo	Rötenbacher Straße 13		3192	2946		wolfegg-logo.de
+67	Alpenpanorama Loreto - Kapelle Wolfegg			3150	3000
+39	SV Wolfegg 1952 e.V.			3218	3073
+42	Tennis Club Wolfegg e.V.			3213	3086
+67	Buschel			3187	3704
+39	Ultraleichtfluggelände Berg			3312	404		http://www.flugplatz-berg.de
+67	Leuchtkreuz			3315	561
+48	Card Studio Foehrenhof	Föhrenhof 1		3285	1144
+45				3285	1258
+46				3270	1421
+45				3268	1422
+39	Sporthalle	Niederbieger Straße 9	Baienfurt	3266	1481
+36				3263	1482			Immer offen
+29	Med. Fußpflege und Zehenanalyse Heike Hessler			3321	1482
+44				3259	1489
+45				3257	1490
+33	Achtal Sport & Physio			3257	1500	0751 76470290	www.achtal.de	Mo, Mi, Fr 8:00–21:30; Di, Do 7:30–21:30; Sa 12:00–18:00; So, Feiertag 9:00–15:00
+72	Gemeindebücherei			3282	1503			Mo, Fr 15:00–18:00
+45				3333	1505
+66	Kardel und Zunftmuseum	Weingarter Straße 2	Baienfurt	3254	1506		www.baienfurt.de/Leben-Lernen/Freizeit-Kultur/Neunerbeck	2. So im Monat 15:00–17:00
+1	Rainer Lutz			3266	1510			Mo–Fr 8:00–12:00, Mo 14:00–18:00, Di, Do 15:00–19:00
+40	Hallenbad Baienfurt	Marktplatz 5	Baienfurt	3273	1513		www.hallenbad-baienfurt.de	Di 17:00–21:00; Do 7:30–21:00; Fr 6:30–8:30, 10:15–21:00; Sa 13:00–18:00; So 7:30–18:00; Feiertag zu
+44				3316	1516
+1	Zahnärzte am Kirchplatz			3262	1520	0751 56012929
+24,25	Koppmann Dies Praxis für Physiotherapie und Osteopathie			3272	1524	07515579306		Nach Vereinbarung Mo–Fr
+50	Skatepark			3286	1555
+30	Praxis Dr. Schweizer-Bucher			3269	1572	07515578350		Nach Vereinbarung
+67	Süh Wolfegg			3256	2736
+79	Schulhof der Grundschule Immenried	St.-Ursula-Straße 3	Kißlegg	3346	3749		www.theater-immenried.de
+63	Modellflugplatz LSG Ravensburg			3376	1149		www.modellflieger.info
+45				3447	1575
+50				3429	1586
+44				3383	1587
+31	Massage und Med. Fußpflege Antoinette Reck			3404	1599	05023839		Nach Vereinbarung
+29	Fussgesund Sibylle Buck			3395	1605	075195882299		Mo–Do 8:30–13:00, Mo, Di, Do 14:00–17:30, Fr 8:30–14:00; Sa, So, Feiertag zu
+0	Hausarzt Hartmann			3416	1620	07502 4944	www.hausarzt-baindt.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+24	Physiotherapie re•flex			3417	1620			Mo–Do 8:30–19:00; Fr 8:30–12:00
+24	Physio One Philipp Boenke	Storchenstraße 2	Baindt	3410	1637	07502 6210070	physioone-baindt.de	Nach Vereinbarung
+79	Haus für Bürger und Gäste			3403	2891
+67	Lindele			3387	2962
+28	Nadja Kristen			3449	4628
+56	Pferdesportverein Leutkirch Haid e.V.	An den Kiesgruben 3	Leutkirch im Allgäu	3359	4887
+46				3542	325
+39	Turn- und Festhalle Eintürnenberg	Klarenstraße 2	Bad Wurzach	3475	3376
+39	Xare Miller Stadion	Beethovenweg 18	Bad Wurzach	3526	3960
+72	Bücherei			3546	3967			Mo, Fr 8:00–12:00; Mi 8:00–13:00; Di, Do 15:00–18:00
+56	Reitanlage Widdumhof	Hauptstraße 4	Leutkirch im Allgäu	3459	4711
+56	Reit- und Fahrverein Fronhofen e.V.			3639	133
+86	Landjugendheim Fronhofen			3616	182
+39	SV Fronhofen			3606	279		www.sv-fronhofen.de
+38	Sportheim SV Fronhofen	Meretsreute 40	Fronreute	3606	281		www.sv-fronhofen.de
+60	Schützenverein Blitzenreute	Blitzenreuter Straße 50		3602	759
+39	Biegenburghalle Blitzenreute	Bauhofstraße 39	Fronreute	3591	959
+39	Grundschule Blitzenreute	Bauhofstraße 41	Fronreute	3581	962
+56	Reitanlage Herbrazhofen			3596	4931
+67	Ziegelberg 721 m NN			3713	3636
+56	Reitstall Gronmayer	Im Eichen 3		3669	4352		reitstall-gronmayer.de
+67	Wachbühl			3730	4706
+56	Horsemanship- und Therapiehof Lampertsried			3715	4769		www.trh-horsemanship.de
+56	Islandpferdehof Möllenbronn			3781	301		http://moellenbronn.de
+67	Stuhl			3769	710
+67	Schreckensee			3885	617
+24	Physio-Vorsee		Wolpertswende	3895	822		physio-vorsee.de	Termine nach Vereinbarung
+42	Holzrebell-Arena			3913	4665
+45				3902	4684
+27	Bewegte Logopädie	Sigebrandstraße 29	Bad Wurzach	3916	4716	01 77 4 63 69 57	www.bewegte-logopaedie.de
+72	Bücherei			3911	4724		www.seelsorgeeinheit-badwurzach.de/kirchengemeinden/seibranz/buecherei.php	Di, Fr 16:00–17:00
+39	Sportgelände Ebenweiler			3982	97
+60	Schützenverein	Kornstraße 17	Ebenweiler	3992	127
+67	Hatzenturm			4036	1161			So 10:00–17:00; Feiertag 10:00–17:00
+46				3953	1186
+39	Durlesbachhalle			3996	2048
+42	Tennisclub Gaisbeuren e.V.			3961	2236
+60	Schützenhaus Bad Wurzach		Bad Wurzach	4025	4212
+56	Karolinenhof			4098	2580		http://www.karolinenhof-badwaldsee.de
+56	Sonnenhof			4056	2583		www.pferde-sonnenhof.de
+23	Vincera	Badstraße 31	Bad Waldsee	4127	2623
+22	Kurklinik Elisabethenbad			4150	2625
+75	Tanz-Cafe Hirsch			4066	2640	07524 14 26	www.tanzparadies-hirsch.de	Mi, Fr 19:30–24:00; Do 0:00–1:00; Sa 0:00–2:00, 19:30–24:00; So 0:00–2:00, 14:30–23:00
+49	Kletterpark Tannenbühl			4132	2771		abenteuer-kletterpark-tannenbuehl.de
+66	Haidgauer Torfwerk			4112	3706		torfbahn.de	Siehe Aushang Torfmuseum
+66	Oberschwäbisches Torfmuseum	Dr.-Harry-Wiegand-Straße 4/1	Bad Wurzach	4099	3792		www.torfbahn.de	Siehe Aushang
+33	Fitnessstudio Schad	Sonnenbergweg 3	Bad Wurzach	4062	3814	07564 9190000	fitness-schad.de	Immer offen
+87	Kleintierzuchtverein	Oberriedstraße 41	Bad Wurzach	4094	3833	07564 4664	www.kleintierzuchtverein-badwurzach.de
+66	Sepp-Mahler-Museum			4063	3837			So 14:00–17:00; Feiertag 14:00–17:00
+53	TSG Bad Wurzach Sportkegeln	Oberriedstraße 39	Bad Wurzach	4092	3837		tsgbadwurzach-sportkegeln.app
+36				4135	3855
+50				4066	3880
+46				4063	3887
+39	Sportgelände Schulzentrum			4064	3890
+39	Riedsporthalle	Schulzentrum 2-8	Bad Wurzach	4071	3896
+39	Turnhalle			4069	3901
+40	DLRG Bad Wurzach	Oberriedstraße 10	Bad Wurzach	4123	3915		bad-wurzach.dlrg.de	Immer offen
+1	Dr. med. dent. Sibylle Schöllhorn-Völkel	Ravensburger Straße 15	Bad Wurzach	4084	3919			Nach Vereinbarung
+24	Inform Physiotherapie	Uhlandstraße 23	Bad Wurzach	4085	3930
+0	Ingrid Sonntag Allgemeinarzt	Breiteweg 17	Bad Wurzach	4071	3932			Nach Vereinbarung
+31	Frisch & Frisch Massagepraxis	Franz-Graf-Straße 5	Bad Wurzach	4069	3937			Nach Vereinbarung
+33	Wurzacher Sporttreff	Ravensburger Straße 1	Bad Wurzach	4090	3938	07564 9190098		Mo–So, Feiertag 0:00–0:00
+24	Physiotherapie Butscher und Wetzel	Breiteweg 13	Bad Wurzach	4072	3938		www.physio-badwurzach.de
+0	Dr. med. Boris Pfanzagl-Vulic	Breiteweg 9	Bad Wurzach	4074	3940	07564 93220		Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+33	Letti's Ladyfit	Weberweg 14	Bad Wurzach	4064	3945	01573 2700588		Mo–Fr 8:00–22:00; Sa–So 10:00–18:00; Feiertag zu
+26,4,15	Ergotherapiepraxis Greshake, Kees, Eisleb	Herrenstraße 11	Bad Wurzach	4087	3945	07564 5774	www.ergotherapie-badwurzach.de
+3	Birgit Eberhardt Frauenärztin	Herrenstraße 11	Bad Wurzach	4086	3945			Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 15:00–19:00; Mi 8:00–12:00, 14:00–15:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–13:00; Feiertag zu
+24	Berthold Burger	Weberweg 15/1	Bad Wurzach	4065	3952	07564 4930	www.krankengymnastik-burger.de
+54	Minigolf			4122	3953			Apr–Okt: Mo, Mi–Fr 13:00–20:00 Bei guter Witterung; Apr–Okt: Sa–So 12:00–20:00 Bei guter Witterung; Feiertag zu
+1	Dr. H. Stützle u. Michael Stützle	Spitalweg 1	Bad Wurzach	4080	3953	07564 1021	www.zahnarzt-stuetzle.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 7:30–12:30; Feiertag zu
+23	Dr. Ulrich Kuhn			4082	3958		hausarzt-dr-kuhn.de	Mo 8:00–11:30, 14:30–17:00; Di 8:00–11:30, 14:30–17:00; Mi 8:00–11:30; Do 8:00–11:30, 16:00–18:30; Fr 8:00–12:30; Feiertag zu
+28	Johannes Thelen	Marktstraße 7	Bad Wurzach	4086	3960	0564 4022	www.psychotherapie-thelen.com	Nach Vereinbarung
+1	Dr. Thaddäus Rauneker	Marktstraße 7	Bad Wurzach	4086	3960	07564 5400		Nach Vereinbarung
+1	Dr. Josef Kiebler	Marktstraße 7	Bad Wurzach	4086	3960		http://www.zahnarzt-kiebler.de	Nach Vereinbarung
+23	Dr. med. Hans-Jürgen Stroh	Marktstraße 18	Bad Wurzach	4086	3970	07564 3481		Mo 8:00–12:30, 15:00–18:00; Di 8:00–12:30, 14:00–17:00; Mi 8:00–12:30; Do 8:00–12:30, 14:00–17:30; Fr 8:00–14:00; Feiertag zu
+23	Dr. med. Rafal Lemanczyk	Marktstraße 18	Bad Wurzach	4085	3970	07564 3481		Mo 8:00–12:00, 15:00–18:30; Di 8:00–12:00, 14:00–16:30; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–14:00; Feiertag zu
+30,19	Timeless Aesthetics	Bürgerstraße 16	Bad Wurzach	4079	3972	0162 9487455	timlessaesthetics-heilpraktiker.de
+23	Dr. Martin Heyse	Bürgerstraße 11	Bad Wurzach	4079	3976	07564 1577	http://www.dr-heyse.de	Mo 8:30–12:00, 15:00–17:30; Di 8:30–15:00; Mi 8:30–12:00, 15:30–19:00; Do 8:30–14:00; Fr 8:30–12:00, 15:00–17:00; Feiertag zu
+75	Bliems Bunte Bühne	Marktstraße 33	Bad Wurzach	4092	3981
+39	Budo – Sport Club Bliem	Marktstraße 33	Bad Wurzach	4092	3981
+1	Dr. Gerhard Bredel	Schulstraße 1	Bad Wurzach	4091	3992			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Feiertag zu
+66	Naturschutzzentrum Wurzacher Ried	Rosengarten 1	Bad Wurzach	4100	3994	07564 30 21 90	www.wurzacher-ried.de	1. Nov - 31. März Mo–So 10:00–17:00; 1. Apr - 31. Okt Mo–So 10:00–18:00
+24	Physiotherapie Fimpel	Schulstraße 10	Bad Wurzach	4087	3995	07564 5317	physiopraxis-fimpel.de	Mo, Di, Do 8:00–12:00, 14:00–19:00; Mi, Fr 8:00–12:00; Feiertag zu
+72	Stadtbücherei Bad Wurzach			4098	3997		www.bad-wurzach.de/stadt/de/bildung-betreuung/stadtbuecherei	Di 10:00–12:00, 14:00–18:00, Mi 14:00–18:00, Do 10:00–18:00, Fr 14:00–18:00, Sa 10:00–12:00
+18	Rheumatologe Prof. Dr. Jacobi	Vorstadtstraße 2	Bad Wurzach	4087	4008	07564 937933	http://www.fachaerzte-am-reischberg.de	Mo–Do 8:00–12:00, 13:00–16:00; Feiertag zu
+40	Neues Hallenbad	Kirchbühlstraße 3	Bad Wurzach	4122	4017
+40	Gesundheitszentrum, Thermalbad Vitalium	Karl-Wilhelm-Heck-Straße 8	Bad Wurzach	4114	4050	07564 30 42 50	www.vitalium-therme.de	Mo–So 10:00–22:00; Feiertag 10:00–20:00
+75	Tanzcafé Panorama			4185	2362	07524 5850	www.tanzcafe-panorama.com
+38,60	KK-Schützenclub Steinach e.V.	Eiskopfweg 9	Bad Waldsee	4186	2363
+39	Sporthalle Eugen-Bolz-Schule			4193	2447
+30,25	Martin Rist	Steinacher Straße 70	Bad Waldsee	4201	2448
+30	Natascha Ardic-Nolte	Steinacher Straße 70	Bad Waldsee	4201	2448
+26	Christine Weber	Steinacher Straße 70	Bad Waldsee	4202	2448
+4	Dr.med. Uwe Siegel	Steinacher Straße 70	Bad Waldsee	4200	2448
+22	Klinik im Hofgarten	Am Hofgarten 1	Bad Waldsee	4213	2500
+1	Dr. Keck			4209	2511
+66	Fasnet- und Ölmühlenmuseum	Bleichestraße 8	Bad Waldsee	4206	2518	07524 94 13 42		Mi 14:30–18:00
+80	Seenema			4242	2520		www.seenema-bw.de
+67	Kaiser-Friedrich-Gedächtnisturm			4172	2537
+79	Stadthalle	Steinacher Straße 8	Bad Waldsee	4188	2537
+66	Museum im Kornhaus	Hauptstraße 40	Bad Waldsee	4210	2541	07524 94 1311	http://www.museum-bad-waldsee.de	Fr–So 13:30–17:30
+72	Schülerbibliothek			4154	2548
+1	Christoph Mayer Zahnarzt			4199	2553			Mo–Do 8:30–12:00, 14:00–18:00; Fr 8:30–12:00
+50				4249	2558
+72	Bücherei	Spitalhof 2	Bad Waldsee	4209	2558	07524 49857	stadtbuecherei.bad-waldsee.de	Di 9:00–18:00; Mi, Do 10:00–12:00, 14:00–18:00; Fr 10:00–12:00, 14:00–19:00; Sa 10:00–13:30
+1	Dr. Ulrich Jung	Hauptstraße 14	Bad Waldsee	4205	2558	07524 2088	www.zahnarzt-am-stadtsee.de	Mo–Do 7:30–12:00, Fr 7:30–12:00, Mo–Do 14:30–18:00
+39	Schulstadion			4151	2560
+36				4240	2571
+40	Maxi Bad			4190	2598
+57,40	Ruderverein Bad Waldsee	Seeweg 15	Bad Waldsee	4221	2601
+19,8	MVZ Bad Waldsee	Robert-Koch-Straße 38	Bad Waldsee	4240	2608	07524997100		Mo–Do 8:00–16:00, Fr 8:00–13:00
+40	Freibad Bad Waldsee	Robert-Koch-Straße 1	Bad Waldsee	4217	2616
+40	Waldsee-Therme	Badstraße 16	Bad Waldsee	4157	2619	07524 94 1221	www.waldsee-therme.de	Mo–So 9:00–22:00
+22	Kurklinik Mayenbad			4162	2622
+46				4220	2625
+42,40	TC Bad Waldsee	Robert-Koch-Straße 11	Bad Waldsee	4234	2625	07524 6468	www.tc-bad-waldsee.de
+40,60	Vereinigte Schützengesellschaft Bad Waldsee eV	Möserweg 43	Bad Waldsee	4187	2720
+64	Tierpark Tannenbühl			4153	2769			Immer offen
+36				4172	3882
+46				4347	288
+40	Freibad Altshausen			4344	296
+0,9	Dr. med. Götz Lohrmann	Bismarckstraße 1	Altshausen	4335	393	07584 2033
+1	Christian Limberg	Herzog-Albrecht-Allee 14	Altshausen	4344	398	07584 2345
+0	Allgemeinärztin Steinhauser	Senderstraße 1	Altshausen	4307	404	07584 2703		Mo 8:00–12:00, 15:00–18:00; Di 10:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 10:00–12:00, 16:00–19:00; Fr 8:00–12:00
+66	Geschichts- und Heimatmuseum Altshausen			4342	406
+23	Steinhauser	Bismarckstraße 17	Altshausen	4346	414
+0	Dr. Metzler	Karl-Rehm-Straße 10	Aulendorf	4302	1060	07525 60505
+33,40	Sportstudio Bad Waldsee	Steinenberger Straße 6	Bad Waldsee	4255	2496	07524 3294	muscle-palast.jimdosite.com	Immer offen
+33,40	FITOMAT Bad Waldsee	Eschlestraße 4/2	Bad Waldsee	4262	2610		fitomat.club	Mo–So 6:00–22:00
+55	Golfplatz Bad Waldsee			4333	2763	07524 4017200	www.waldsee-golf.de	Mo–So 8:00–22:00
+67	Grabener Höhe			4282	3413
+67	Virtueller Aussichtsturm			4363	538
+30	Praxis für Naturheilkunde			4444	1299	07525 913605	www.naturheilkunde-bruehl.de
+23	Ärztehaus Aulendorf	Auf der Steige 34	Aulendorf	4446	1332
+33	Sportcenter Aulendorf	Auf der Steige 50/1	Aulendorf	4427	1369		www.fitnessstudio-aulendorf.de
+56	Reit- und Fahrverein Zollenreute	Spitalweg 38	Aulendorf	4414	1441		rfv-zollenreute.jimdo.com
+24	physiOlogisch Merk			4415	1451		http://www.physiologisch-merk.de
+33	Frau+Figur fitnessclub	Alte Kiesgrube 20	Aulendorf	4416	1464
+66	Erwin Hymer Museum	Robert-Bosch-Straße 7	Bad Waldsee	4359	2600	07524 97 66 76 00	www.erwin-hymer-museum.de	Mo–So 10:00–18:00; Do 10:00–21:00
+38	Vereinsheim Sportverein Dietmanns	Östringerweg 4	Bad Wurzach	4392	4359		www.sv-dietmanns.de/de/vereinsheim-sv-dietmanns.php
+40	Freibad Hauerz	Badweg 10	Bad Wurzach	4449	4804		www.bad-wurzach.de/stadt/de/freizeit-kultur/baeder-badeseen
+39	SpVgg Ebersbach			4543	758
+36				4539	1337
+24	Physiotherapeut Bucher			4509	1338		http://physiopraxis-bucher.com
+22	Psychosomatisches Zentrum Aulendorf	Safranmoosstraße 5	Aulendorf	4534	1346	07525 9320	http://www.schussental-klinik.de
+24	Praxis Kijewski	Hauptstraße 107	Aulendorf	4500	1348
+1	Dr. med. dent. Wilhelm Stadtherr	Hauptstraße 93/2	Aulendorf	4509	1356	07525 8704
+52				4548	1373
+66	Bürgermuseum im alten Kino	Schulgäßle 8	Aulendorf	4528	1373
+23	Ärztehaus am Schloss	Hauptstraße 51	Aulendorf	4530	1374	07525 920920	www.aerztehaus-am-schloss.com	Mo–Fr 7:00–13:00, 14:00–19:00
+77	vhs Volkshochschule Aulendorf	Hauptstraße 35	Aulendorf	4540	1387
+39	Grundschulsporthalle	Graf-Erwin-Straße 9	Aulendorf	4495	1392
+1		Hauptstraße 25	Aulendorf	4544	1397	07525 8159	www.zahnarzt-aulendorf.de
+24	TheraFit Zentrum	Bachstraße 7	Aulendorf	4534	1397	07525 911100	www.therafit-aulendorf.de	Mo–Do 8:00–12:00, 13:00–20:30; Fr 8:00–12:00, 13:00–19:00; Feiertag zu
+72	Kath. öffentliche Bücherei Aulendorf			4542	1397			Mi 14:00–17:00; Do 17:00–18:00; So 10:30–11:30; Feiertag zu
+1	Dres. Sauter	Bachstraße 9	Aulendorf	4534	1401	07525 7703	www.dres-sauter.com
+6	Augenarzt Dr. med. Ralf Burkart			4525	1407
+70	House of Mysteries	Zollenreuter Straße 7	Aulendorf	4520	1425	07525 5079940	www.house-of-mysteries.de	Mo, Di Reservierung von mindestens zwei Räumen (Vollbelegung) und Voranmeldung von mindestens einem Monat; Mi–Sa 10:00–21:30; So 14:00–21:30
+36				4546	1505
+44				4550	1510
+52				4520	1644
+45				4490	1727
+44				4491	1728
+63	Steinenberg			4471	2405
+39	Turn- und Festhalle Unterschwarzach	Fichtenstraße 21		4497	3673
+46				4461	4784
+56	Reit-und Fahrverein Hauerz e.V.			4548	4873
+42	Tennisverein Ebersbach			4558	735
+30,25	Heilpraktikerin Nicole Gropper	Laurenbühlstraße 16	Aulendorf	4557	1334	07525 529698
+54	Im Hofgarten			4555	1370			Feiertag zu; 29. März–17. Mai, 9. Sep–20. Okt Sa, So 13:30–18:30; 18. Mai–8. Sep Fr 14:00–18:30; 18. Mai–8. Sep Sa, So 10:00–18:30; Schulferien Mi, Do 14:00–18:30
+40	Schwaben Therme	Ebisweilerstraße 5	Aulendorf	4566	1374	07525 93 50	www.schwaben-therme.de
+23	Parksanatorium Aulendorf	Schussenrieder Straße 5	Aulendorf	4562	1388	07525 9310	www.parksanatorium-aulendorf.de
+39	Sporthalle	Schussenrieder Straße 21	Aulendorf	4572	1397
+42	SG Aulendorf Tennis 1974 e.V.			4624	1452		www.tennis-aulendorf.de
+46				4552	1500
+52				4553	1506
+40	Strandbad Steegersee			4553	1514	07525 912185	steegersee.aulendorf.de	Mai–Sep 9:00–20:00; Fr 9:00–Sonnenuntergang
+68	Steeger See			4565	1515
+54	Adventure Golf		Aulendorf	4595	1535		www.adventuregolf-aulendorf.de
+67	Bomser Höhe			4724	3
+67	Hohkreuz			4662	1298
+52				4681	3199
+45				4782	1425
+67	Naturstation Atzenberg			4948	813
+66	Oberschwäbisches Museumsdorf Kürnbach			4922	1765	07351 526790	www.museumsdorf-kuernbach.de	März–Apr, Okt–Nov: 10:00–17:00; Mai–Sep: 10:00–18:00 Führungen nach Voranmeldung
+39	Turn- und Festhalle Füramoos	Biberacher Straße 16	Eberhardzell	4993	3928

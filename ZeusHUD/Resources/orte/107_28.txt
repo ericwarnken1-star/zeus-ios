@@ -1,0 +1,147 @@
+45				20	7
+66	Feuerwehrmuseum Pasewalk	Torgelower Straße 33	Pasewalk	106	57			So 14:00–18:00
+39	Arnold-Zweig-Sporthalle	Pestalozzistraße 25a	Pasewalk	68	94
+45				72	95
+46				75	96
+40	Haussee			136	1859
+45				115	3051
+55	Golf- und Country Club Schloss Krugsdorf e.V.	Zerrenthiner Str. 2-3	Krugsdorf	175	771		www.golfkrugsdorf.de
+78	Markt- und Kulturscheune			172	2010
+78	Festplatz			179	2451
+36				763	592
+0	Truppenarzt			765	611
+67	Martensches Bruch			1068	2810
+45				1182	369
+39	Waldstadion Am Keilergrund			1169	426
+78	Ueckersaal			1305	119
+66	Castrum Turglowe			1291	128
+72	Stadtbibliothek Torgelow	Karlsfelder Straße 51	Torgelow	1347	133			Mo, Fr 10:00–16:00; Di, Do 13:00–18:00
+32	Hebamme Nadine	Friedrichstraße 39	Torgelow	1299	152
+42	Tennis-Sportpark Torgelow	Alte Panzerstraße 1	Torgelow	1426	44
+39	Volkssporthalle			1380	160
+50				1373	162
+46				1398	164
+40	Heidebad			1403	166
+46				1386	350
+33	Fitness-Studio Everfit 24/7	Mozartstraße 10	Torgelow	1405	359	0173 4607670		Immer offen
+45				1383	369
+40	Schwimmhalle	Stettiner Landstraße	Eggesin	1635	1077
+67	Aussicht Ludwigsdorfer See			1626	2236
+56	Fennhof - Wanderreit- und Radstation	Ludwigshof 12	Ahlbeck	1615	2342	03977520560	http://www.fennhof.de
+66	Technischer Bereich	Karl-Marx-Straße	Eggesin	1727	773			Di–So 10:00–17:00
+66	Militärhistorisches und technisches Museum Eggesin			1722	774	039779 298610	militaermuseum-eggesin.de
+66	Militärgeschichtlicher Teil	Heidestraße 11A	Eggesin	1731	801			Di–So 10:00–17:00
+39	Waldsportplatz Karpin	Lützowstraße 1		1732	1027
+23	Dipl.-Med. Anna Olszewska			1817	762	039779 20385		Mo 8:00–12:00, 14:00–16:00; Di 15:00–18:00; Mi–Fr 8:00–12:00
+23	Dipl.-Med. Bärbel Seeger			1817	762	039779 21202		Mo–Fr 8:00–12:00; Mo 14:00–16:00; Di 15:00–18:00; Do 15:00–18:00; Fr 14:00–16:00
+23	Ärztehaus			1816	763
+1	Fleischer	Lindenstraße 5	Eggesin	1791	768			Mo–Fr 8:00–12:00; Di 14:00–18:00
+66	Heimatstube			1829	780		www.eggesin.de/start/tourismus/heimatstube/
+29	Podologische Praxis - medizinische Fußpflege			1817	793	039779 600444		Mo 8:00–19:00; Di 8:00–13:00; Do 13:00–19:00; Fr 8:00–13:00
+23	Dr. Agnieska Jaroszewicz-Dubinska			1768	825	039779 20386
+39	Move Sport- & Erholungscenter			1767	958
+66	Heimatstube Rieth			1893	2551
+66	Heimatstube (Alte Schule) Liepgarten	Ueckermünder Straße 44	Liepgarten	2143	281
+67	Apothekerberg			2181	197
+39	Motocross Ueckermünde			2202	704		http://www.xn--mc-ueckermnde-5ob.de
+64	Tierpark Ueckermünde			2289	279		tierpark-ueckermuende.de
+50	Skaterbahn			2344	447
+57	Uwe's Bootsverleih			2330	482		bootsverleih-flossfahrten.de/floss/
+49				2298	1791
+22	AMEOS Diakonie-Klinikum Ueckermünde	Ravensteinstraße 23	Ueckermünde	2407	221	039771 41 0	www.ameos.de/klinikum-ueckermuende
+80	Volksbühne	An der Volksbühne 4	Ueckermünde	2385	446	039771 547640	www.kino-ueckermuende.de
+66	Haffmuseum			2359	483	039771 2844 2	www.ueckermuende.de/haffmuseum.html	Jun–Aug Feiertag, Di–So 10:00–17:00
+87	Clubhaus	Kamigstraße 24a	Ueckermünde	2410	483	039771 22067	www.yachtclub-ueckermuende.de
+39	Sporthalle an der Haff-Grundschule			2388	750
+0	Hausarztzentrum			2408	786
+30	Heilpraktikerin Simone Lehmann			2357	1063
+36				2381	1384
+44				2384	1393
+67	Bakenberg			2444	2591
+60	Ueckermünder Sportschützen e.V.	Grüner Weg 14A	Ueckermünde	2470	404		xn--schtzenvereinueckermnde-epcr.de
+68	bewachter Strand			2495	713
+68	Strandbad Ueckermünde			2483	747
+68	FKK-Strand			2470	759
+68	Hunde-Strand			2464	777
+67	Ruhezone			3718	1423
+68	Garzer Strand			3719	1952
+68	Kamminker Strand			3686	2031
+67	Haffblick			3661	2068
+67	Rastplatz			3672	2110
+66	Hangar 10	An der Haffküste 1	Zirchow	3770	1471	038376 29510	hangar10.de	31. Jan - 15. Feb: 10:00–16:30; Mai–Okt: Do–Mo 10:00–18:00
+64	Wisentgehege Insel Usedom	Heideweg 1	Prätenow	3888	451	0174 4653313	wisentgehege-usedom.de	Ostern–31. Okt: 10:00–17:00; 1. Nov–Ostern: 10:30–15:30; 24. Dez zu
+66	Technik Zweirad-Museum	Bahnhofstraße 7	Dargen	3877	603		www.museumdargen.de
+44				3922	1406
+55	Baltic Hills			4123	1594		www.baltic-hills-golf.de
+39	Sonderlandeplatz Mellenthin	Flugplatz		4175	324	038379 20239	usedomerfliegerclub.de
+44				4178	1652
+57	Bootsverleih am Wolgastsee			4183	1657			Feiertag, Mo–So 10:00–17:00
+67	Kückelsberg			4332	831
+67	Aussichtsturm Zirowberg			4282	1940
+0	Nils Krohn	Saarstraße 5	Heringsdorf	4446	1819	038378 301 56		Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00; Feiertag zu
+1	Dr. Jörg Krohn	Saarstraße 5	Heringsdorf	4446	1819	038378 2630	www.zahnarzt-krohn.de	Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+31	Thai Massagen	Seestraße 1	Heringsdorf	4398	1863
+31	Ayu Vede			4428	1883			Auf Anfrage
+31	Usedom Massage	Dünenstraße 46	Heringsdorf	4423	1891		http://usedom-massage.de
+79	Musikpavillon			4428	1896
+39	Pommernhalle	Siedlung Ostend 28	Heringsdorf	4371	1906
+23	Ärztehaus	Kirchenstraße 10a	Heringsdorf	4406	1914
+67	Fernglas			4432	1919
+6	Augenarztpraxis Dr. Constanze Theophil	Schulzenstraße 7	Heringsdorf	4389	1926	038 378 33 80 46	http://www.augenarzt-ahlbeck.de
+50				4409	1927
+26	Praxis für Ergotherapie	Schulzenstraße 7	Heringsdorf	4388	1928	038 378 33 36 38
+46				4418	1937
+36				4396	1951
+1	Praxis Zschüttig			4350	1954
+54	Miniatur Golf	Promenade 1a	Heringsdorf	4382	1984	01723145191	club100-usedom.de/mitglieder/minigolf-ahlbeck/
+8,12	Rehabilitationsklinik Seebad Ahlbeck	Kieferngrund 1 - 10	Heringsdorf	4362	1990	038378 7810	www.rehaklinik-seebadahlbeck.de
+46				4357	2060
+55	Golfclub Balmer See-Insel	Drewinscher Weg 1	Benz	4476	20
+66	Gullivers Welt	Gewerbegebiet am Sandfeld 1	Pudagla	4550	477		papageienhaus-gulliverswelt.de
+56	Reiterhof Sallenthin	Alt-Sallenthin 1	Heringsdorf	4509	1183		www.reitenaufusedom.com
+45				4543	1575
+23	MEDIGREIF Inselklinik Heringsdorf Haus Gothensee	Setheweg 11	Heringsdorf	4539	1576		www.haus-gothensee.de
+6	Dr Günther			4509	1663
+1	Zahnarztpraxis Susanne Radke			4522	1681
+1	Zahnarztpraxis Anne Rahn			4523	1683			Mo 8:00–12:00, 14:00–18:00; Di, Fr 8:00–13:00; Mi, Do 8:00–12:00, 13:00–16:00
+23	Dr. med. J.Stein			4504	1695			Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 15:00–18:00, Mi, Do 8:00–12:00; Fr 9:00–12:00, 14:00–16:00 und nach Verinbarung
+59	Eisarena Insel Usedom			4539	1719		http://www.eisarena-insel-usedom.de
+37	Panoramasauna	Liehrstraße 10	Heringsdorf	4507	1748			Mo–Sa 8:00–22:00
+67	Aussichtsturm			4454	1778
+40	Ostseetherme	Lindenstraße 60	Heringsdorf	4456	1784	038378 2730	www.ostseetherme-usedom.de	Mo–Sa 10:00–21:00; So 10:00–20:00
+46				4474	1794
+46				4494	1797
+44				4462	1832
+36				4459	1836
+46				4468	1837
+67	Fernglas			4454	1942
+44				4589	22
+54	Indoor Minigolf Pudagla	Gewerbegebiet am Sandfeld 2	Pudagla	4554	469	038379 288 34 8	www.minigolfanlagen-usedom.de/indoorminigolf-pudagla/
+67	Sieben Seen Blick			4564	1222
+36				4572	1491
+66	Museum Villa "Irmgard"	Maxim-Gorki-Straße 13	Heringsdorf	4632	1562	038378 22361	www.kaiserbaeder-auf-usedom.de/heringsdorf/villa-irmgard/	Di, Do–Sa 12:00–18:00
+31	Dao Siam Thaimassage & Spa	Labahnstraße 4		4605	1571	01626092147
+46				4641	1583
+24	Am Kulm	Kulmstraße 17	Heringsdorf	4598	1609	038378 32315	www.physiotherapie-usedom.de	Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+23	Inselklinik Heringsdorf HAUS KULM	Kulmstraße 9	Heringsdorf	4583	1638	038378 590	www.haus-kulm.de	Mo, Di, Do 19:00–21:00; Mi, Fr 16:00–20:00; Sa, So, Feiertag 10:00–12:00, 18:00–20:00
+46				4606	1644
+52				4586	1662
+79	Konzertmuschel			4570	1690
+67	Klausblick			4698	536
+67	Glaubensberg			4657	691
+66	Usedomer Technikausstellung	Ahlbecker Chaussee 10	Heringsdorf	4652	1304		http://www.usedomer-technikausstellung.de	10:00–17:00
+38,41	FC Insel Usedom e.V.	Fischerweg 10	Heringsdorf	4695	1358		www.fc-inselusedom.de
+39	Sportplatz am Fischerweg			4690	1359
+66	Museum Rolf Werner	Seestraße 60b	Heringsdorf	4684	1372
+64	Tropenzoo Bansin	Goethestraße 10	Heringsdorf	4697	1386		tropenhaus-bansin.de	Mai–Sep: Feiertag, Mo–So 10:00–18:00; Okt–Apr: Feiertag, Mo–So 10:00–16:00
+24	MediTheraFit	Seepark 13		4680	1387	038378 477060	www.meditherafit.de	Mo–Fr 7:30–19:00; Sa–So, Feiertag zu
+24	Physiotherapie im Seepark			4680	1393	038378 499210
+24	Sarodnik			4695	1396
+45				4748	1401
+42	Tennisanlage „Buchenpark“			4733	1407
+42	SV Blau- Weiß Bansin	Am Buchenpark 1	Heringsdorf	4732	1407
+1	Sebastian Proll	Seestraße 12		4701	1415			Mo–Di, Do 8:30–12:00, 14:00–17:30; Mi 8:30–12:00; Fr nach Vereinbarung; Sa–So, Feiertag zu
+66	Hans-Werner-Richter-Haus	Waldstraße 1a	Heringsdorf	4714	1447	038378 478 01	www.kaiserbaeder-auf-usedom.de	Jul–Aug: Di–Fr 10:00–18:00, Sa, So, Feiertag 12:00–18:00; Sep–Jun: Di–Fr 10:00–16:00, Sa, So, Feiertag 12:00–16:00
+1	Zahnarztpraxis Karsten Lüder	Bergstraße 6	Heringsdorf	4717	1449	038378 294 85		Mo 8:00–12:00, 13:00–17:00; Di 8:00–12:00, 13:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00; Feiertag zu
+79	Konzertmuschel			4731	1451
+46				4753	1434

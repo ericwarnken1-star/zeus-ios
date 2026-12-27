@@ -3,10 +3,16 @@ import SwiftUI
 /// Hintergrund je nach Design. `wallpaper` = Startseite mit vollem Hintergrundbild; sonst im Glas-Design ruhig und dunkel
 /// mit einem Farbschein oben (wie in Apples Health-App), damit Inhalte gut lesbar sind. Die Farbe kommt vom Bereich (`pageTint`).
 struct HUDBackground: View {
+    var wallpaper = false
+    init(wallpaper: Bool = false) { self.wallpaper = wallpaper }
+    var body: some View { BackgroundLayers(wallpaper: wallpaper).ignoresSafeArea().allowsHitTesting(false) }
+}
+
+/// Die Flächen des Hintergrunds. Füllen genau den Platz, den sie bekommen.
+private struct BackgroundLayers: View {
     @Environment(\.palette) var pal
     @Environment(\.pageTint) private var pageTint
     var wallpaper = false
-    init(wallpaper: Bool = false) { self.wallpaper = wallpaper }
     var body: some View {
         let d = AppDesign.current, top = pageTint ?? pal.accent
         ZStack {
@@ -61,9 +67,33 @@ struct HUDBackground: View {
                 EmptyView()
             }
         }
-        .ignoresSafeArea()
-        .allowsHitTesting(false)
     }
+}
+
+/// Seiten ohne Kopfleiste: Beim Scrollen läuft der Inhalt sonst quer durch Uhrzeit und Akku-Anzeige. Hier liegt oben noch einmal
+/// derselbe Hintergrund darüber, an derselben Stelle, darum sieht man ihn nicht, solange nichts darunter liegt.
+struct ClockVeil: ViewModifier {
+    func body(content: Content) -> some View {
+        content.overlay {
+            GeometryReader { g in
+                let top = g.safeAreaInsets.top
+                if top > 0 {
+                    BackgroundLayers()
+                        .frame(width: g.size.width, height: g.size.height + top + g.safeAreaInsets.bottom)
+                        .mask(alignment: .top) {
+                            LinearGradient(stops: [.init(color: .black, location: 0), .init(color: .black, location: 0.78), .init(color: .clear, location: 1)],
+                                           startPoint: .top, endPoint: .bottom).frame(height: top)
+                        }
+                        .offset(y: -top)
+                }
+            }
+            .allowsHitTesting(false).accessibilityHidden(true)
+        }
+    }
+}
+
+extension View {
+    func clockVeil() -> some View { modifier(ClockVeil()) }
 }
 
 /// Weiche Hügelkette für das warme Design
@@ -281,10 +311,10 @@ struct HUDButtonStyle: ButtonStyle {
         configuration.label
             .font(HUDFont.display(filled ? 15 : 11))
             .tracking(filled ? 2 : 1).textCase(.uppercase)
-            .multilineTextAlignment(.center)
+            .multilineTextAlignment(.center).minimumScaleFactor(0.8)
             .foregroundColor(filled ? pal.onAccent : (active ? pal.accent : pal.accent.opacity(0.9)))
+            .padding(.horizontal, filled ? 14 : 4).padding(.vertical, 4)
             .frame(maxWidth: .infinity, minHeight: filled ? 52 : 46)
-            .padding(.horizontal, 4)
             .background {
                 if filled {
                     LinearGradient(colors: [pal.accent, pal.accent.opacity(0.75)], startPoint: .top, endPoint: .bottom)

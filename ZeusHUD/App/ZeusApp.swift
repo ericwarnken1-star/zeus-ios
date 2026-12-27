@@ -35,13 +35,16 @@ struct ZeusApp: App {
                     IntroView(style: style).environment(\.palette, pal)
                 }
                 .onChange(of: phase) { p in
-                    if p == .background { WidgetBridge.push(watch, force: true) }
+                    if p == .background { WidgetBridge.push(watch, force: true); Nudges.shared.refresh(watch, force: true) }
                     if p == .active {
                         WidgetBridge.push(watch)
                         Task { await RecoveryHealth.shared.load(); WidgetBridge.push(watch, force: true) }
                         Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
+                        Nudges.shared.refresh(watch, force: true)
+                        Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
+                        FamilyList.shared.syncIfOn()
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -56,6 +59,7 @@ struct ZeusApp: App {
                     if Transfer.start() { welcome = true }
                     let rescued = WorkoutRescue.recover()
                     MealShare.shared.start()
+                    FamilyList.shared.start()
                     LiveWorkout.clearOld()
                     #if targetEnvironment(simulator)
                     // Prüf-Ablauf „training-pruefen“: beide Trainingsarten starten, danach wird die App hart beendet
@@ -100,6 +104,7 @@ struct RootTabs: View {
     @Environment(\.palette) var pal
     @Binding var style: HeartStyle
     @ObservedObject private var router = Router.shared
+    @ObservedObject private var week = WeekUi.shared
 
     var body: some View {
         if let screen = Screenshots.screen { Screenshots.view(screen, style: $style) } else { tabs }
@@ -107,8 +112,8 @@ struct RootTabs: View {
 
     @ViewBuilder private var current: some View {
         switch router.tab {
-        case 1: TrainingTab().environment(\.pageTint, Dest.training.pageTint)
-        case 2: NutritionTab().environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case 1: TrainingTab().clockVeil().environment(\.pageTint, Dest.training.pageTint)
+        case 2: NutritionTab().clockVeil().environment(\.pageTint, Dest.ernaehrung.pageTint)
         case 3: CoachTab().environment(\.pageTint, Dest.coach.pageTint)
         case 4: MoreTab(style: $style)
         default: HomeTab(style: $style)
@@ -127,12 +132,15 @@ struct RootTabs: View {
                     case .gps: RunView()
                     case .training: WorkoutView(session: w.workout)
                     case .essen: AddFoodView(meal: .now(), day: Date())
+                    case .essenSprache: FoodVoiceView(day: Date())
                     case .fotoEssen: MealPhotoView(meal: .now(), day: Date()) {}
                     default: EmptyView()
                     }
                 }
+                .clockVeil()
                 .environmentObject(w).environment(\.palette, pal).environment(\.pageTint, d.pageTint)
             }
+            .fullScreenCover(item: $week.open) { WeekStoryView($0) }
     }
 }
 
@@ -176,10 +184,15 @@ enum Screenshots {
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case "essen-ansagen": FoodVoiceView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
+        case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), demo: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-menge": EditFoodView(food: NutritionStore.shared.foods[0]).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "stats": StatsView().environment(\.pageTint, Dest.statistik.pageTint)
         case "design": NavigationStack { DesignView(style: style) }
         case "suche": SearchView()
+        case "einstellungen": NavigationStack { SettingsView() }
+        case let a where SettingsArea(rawValue: a) != nil: NavigationStack { SettingsAreaView(area: SettingsArea(rawValue: a) ?? .setApp) }
+        case "nachtragen": NavigationStack { AddWorkoutView() }.environment(\.pageTint, Dest.nachtragen.pageTint)
         case "level": NavigationStack { LevelView() }
         case "wellness": NavigationStack { WellnessView() }
         case "blutdruck": NavigationStack { BPDiaryView() }
@@ -193,6 +206,10 @@ enum Screenshots {
         case "social": NavigationStack { SocialView() }
         case "pro": ProView()
         #if targetEnvironment(simulator)
+        case "woche": NavigationStack { WeekView() }.environment(\.pageTint, Dest.woche.pageTint).onAppear { WeekUi.shared.demo() }
+        case "woche-hinweis": HomeTab(style: style).onAppear { WeekUi.shared.demo() }
+        case "woche-bild": if let s = Story(.sample) { WeekStoryView(.init(story: s, at: UserDefaults.standard.integer(forKey: "woche.bild"))) }
+        case "rennen": RunView().onAppear { RunSession.shared.demoRace() }
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
@@ -201,6 +218,10 @@ enum Screenshots {
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
+        case "familie": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demo() }
+        case "familie-anlegen": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demoOut() }
+        case "familie-einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
+        case "familie-dabei": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.einkauf.pageTint).onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "angebote": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
         case "angebote-pruefen": NavigationStack { OffersView(choose: false) }.environment(\.pageTint, Dest.angebote.pageTint).onAppear { Offers.shared.demo(draft: true) }

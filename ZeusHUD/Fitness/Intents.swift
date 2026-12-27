@@ -46,9 +46,22 @@ struct StartFastIntent: AppIntent {
     }
 }
 
+/// Öffnet die Seite und hört gleich zu; eingetragen wird erst nach dem Prüfen
+struct FoodVoiceIntent: AppIntent {
+    static var title: LocalizedStringResource = "Essen ansagen"
+    static var description = IntentDescription("Öffnet DigiFit und hört zu, was du gegessen hast.")
+    static var openAppWhenRun = true
+
+    @MainActor func perform() async throws -> some IntentResult {
+        Router.shared.show(.essenSprache)
+        return .result()
+    }
+}
+
 struct ZeusShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: AddWaterIntent(), phrases: ["Wasser in \(.applicationName)", "Trinken in \(.applicationName) eintragen"])
+        AppShortcut(intent: FoodVoiceIntent(), phrases: ["Essen ansagen in \(.applicationName)", "Essen in \(.applicationName) eintragen"])
         AppShortcut(intent: ReadinessIntent(), phrases: ["Tagesform in \(.applicationName)", "Wie fit bin ich in \(.applicationName)"])
         AppShortcut(intent: StartFastIntent(), phrases: ["Fasten starten in \(.applicationName)"])
     }

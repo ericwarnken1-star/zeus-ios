@@ -34,6 +34,14 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var resp: Int?
     @Published var stress: Int?
     @Published var steps: Int?
+    /// Wann der Schrittstand zuletzt von der Uhr kam
+    private(set) var stepsAt: Date?
+    /// Schritte von heute: live von der Uhr. Ist sie nicht verbunden, zählt der Verlauf (nil = noch keine)
+    var stepsToday: Int? {
+        if demo { return steps }
+        let n = max(steps ?? 0, history.steps(on: Date()))
+        return n > 0 || steps != nil ? n : nil
+    }
     @Published var meters: Double?
     @Published var kcal: Int?
     @Published var battery: Int?
@@ -319,7 +327,7 @@ final class WatchManager: NSObject, ObservableObject {
         case (syn, FC.Key.syncFin):
             syncFinish(d)
         case (syn, FC.Key.todayR) where d.count >= 24:
-            steps = Int(FC.u32(d, 0))
+            steps = Int(FC.u32(d, 0)); stepsCame()
             if (steps ?? 0) >= StepGoal.value { Badges.shared.record(.steps) }
             if Notifier.shared.stepGoal, (steps ?? 0) >= StepGoal.value {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
@@ -431,6 +439,12 @@ final class WatchManager: NSObject, ObservableObject {
         if let l = lowSince, now.timeIntervalSince(l) > 600 {
             n.post("Puls dauerhaft niedrig", "Seit über 10 Minuten unter \(n.restLow) BPM.", id: "sustLow", minGap: 3 * 3600)
         }
+    }
+
+    /// Neuer Schrittstand: Fluselos Anstupser für heute Abend neu rechnen
+    private func stepsCame() {
+        stepsAt = Date()
+        Task { @MainActor in Nudges.shared.refresh(self) }
     }
 
     /// Neuer Tag: die Uhr zählt wieder ab null. Ohne Verbindung blieben sonst die Werte von gestern stehen.
@@ -622,6 +636,7 @@ final class WatchManager: NSObject, ObservableObject {
 
     private func finishHistory() {
         Storage.save(history, "history.json")
+        stepsCame()
         syncInfo = "Fertig: \(history.hr.count) Pulswerte, \(history.steps.count) Schritt-Blöcke, \(history.sleep.count) Schlafabschnitte, \(history.spo2.count) SpO₂, \(history.stress.count) Stress."
         if autoHealth { exportToHealth() }
         sleepReport()
@@ -630,15 +645,17 @@ final class WatchManager: NSObject, ObservableObject {
         Task { @MainActor in await Cloud.shared.sync(history: h, live: l) }
     }
 
-    /// Sonntags eine Kurzfassung des Berichts als Mitteilung
+    /// Neue Werte für die Wochen-Story. Hat die Woche dafür zu wenig, kommt sonntags wie bisher die Kurzfassung des Berichts.
     private func weeklyReport() {
-        // Sonntag
-        guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1 else { return }
-        let lines = WeeklySummary.build(history: history, live: live)
-        let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
-        guard !lines.isEmpty || !items.isEmpty else { return }
-        let text = [WeeklySummary.notificationText(lines), items.isEmpty ? "" : InsightEngine.headline(items)].filter { !$0.isEmpty }.joined(separator: "\n")
-        Notifier.shared.postOncePerDay("Dein Wochenbericht", text, id: "weekly")
+        Task { @MainActor in
+            await WeekUi.shared.refresh(self)
+            guard Notifier.shared.weeklyReport, Calendar.current.component(.weekday, from: Date()) == 1, WeekUi.shared.ready, !WeekUi.shared.hasStory else { return }
+            let lines = WeeklySummary.build(history: history, live: live)
+            let items = InsightEngine.build(InsightEngine.input(history: history, live: live, health: nil))
+            guard !lines.isEmpty || !items.isEmpty else { return }
+            let text = [WeeklySummary.notificationText(lines), items.isEmpty ? "" : InsightEngine.headline(items)].filter { !$0.isEmpty }.joined(separator: "\n")
+            Notifier.shared.postOncePerDay("Dein Wochenbericht", text, id: "weekly")
+        }
     }
 
     private func sleepReport() {
@@ -683,7 +700,7 @@ final class WatchManager: NSObject, ObservableObject {
         history.sleep.forEach { rows.append("schlaf_\($0.stage.rawValue);\(iso.string(from: $0.start));;\(iso.string(from: $0.end))") }
         live.bp.forEach { rows.append("blutdruck;\(iso.string(from: $0.t));\($0.sys)/\($0.dia);") }
         live.resp.forEach { rows.append("atmung;\(iso.string(from: $0.t));\(Int($0.v));") }
-        let url = FileManager.default.temporaryDirectory.appendingPathComponent("zeus-verlauf.csv")
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("DigiFit-Verlauf.csv")
         try? rows.joined(separator: "\n").write(to: url, atomically: true, encoding: .utf8)
         return url
     }
@@ -878,7 +895,7 @@ extension WatchManager: CBPeripheralDelegate {
             // WeChat-Format: Flags, dann je 3 Byte Little Endian (Schritte, Meter, Kalorien in cal)
             func u24(_ i: Int) -> Int { i + 2 < b.count ? Int(b[i]) | Int(b[i + 1]) << 8 | Int(b[i + 2]) << 16 : 0 }
             if b[0] & 1 != 0 {
-                steps = u24(1)
+                steps = u24(1); stepsCame()
                 if u24(1) >= StepGoal.value { Badges.shared.record(.steps) }
                 if Notifier.shared.stepGoal, u24(1) >= StepGoal.value {
                     Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(u24(1).formatted()) Schritte heute. Stark!", id: "steps")

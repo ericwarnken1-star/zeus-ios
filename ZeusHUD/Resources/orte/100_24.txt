@@ -1,0 +1,729 @@
+66	Dorfmuseum Kleinwendern		Bad Alexandersbad	6	207	09232 99250		Nach Vereinbarung
+19	Dr. Bernd Lowies (Chirurgie)	Nansenstraße 9	Marktredwitz	25	652
+10,18	Dr. Werner Harmuth - Rheumatologischer Internist	Nansenstraße 9	Marktredwitz	24	653
+17	Dr. Helmut Muck (Urologie)	Nansenstraße 9	Marktredwitz	26	655
+23	Ärztehaus	Nansenstraße 9	Marktredwitz	25	655
+8	Dr. Bernd Götz (Orthopäde)	Nansenstraße 9	Marktredwitz	24	656
+10	Gemeinschaftspraxis Dr. Peter Kaltenthaler, Dr. Gerald Bertsch (Internist)	Leopoldstraße 18	Marktredwitz	25	656
+1	Dr. Alexander Teubner	Nansenstraße 9	Marktredwitz	25	657
+3	Johanna Dembowski (Gynäkologie)	Nansenstraße 9	Marktredwitz	26	658
+15,28	Praxis für Psychotherapie Dr. Kurt Wedlich	Nansenstraße 9	Marktredwitz	25	658
+22	Klinikum Fichtelgebirge (Haus Marktredwitz)	Schillerhain 1-8	Marktredwitz	18	662	09231 8090	klinikum-fichtelgebirge.de
+20	Martin Kollerer, Dr. Margit Purucker (Radiologie)	Schillerhain 2	Marktredwitz	22	669
+1	Dr. Marc-André Grundl (Oralchirurgie)	Schillerhain 1	Marktredwitz	18	669
+10	Dr. Jadran Bosnic (Internist)	Schillerstraße 11	Marktredwitz	9	689
+1	Dr. Jürgen Wolf, Dr. Rainer Brandt (Zahnarzt)	Jean-Paul-Straße 33	Marktredwitz	17	703
+8	Dr. Wolfgang Leißing (Orthopädie)	Jean-Paul-Straße 12	Marktredwitz	22	711
+42	Tennishalle Sebald	Jean-Paul-Straße 5	Marktredwitz	25	755	09231 99880
+46	VGF Marktredwitz			25	761
+37	Sonnenstudio sole mio	Bayreuther Straße 3	Marktredwitz	35	767		http://www.sonnenstudio-solemio.de
+37	Sauna im Squash- und Fitness-Center	Schulze-Delitzsch-Straße 1	Marktredwitz	43	784	09231 8528
+15,16,17	Gemeinschaftspraxis für Neurologie u. Psychiatrie Dr. Gabriele Kilian, Dr. …	Bahnhofsplatz 2	Marktredwitz	31	818
+0	Andreas Ebenburger	Markt 52	Marktredwitz	32	819			Mo, Do 9:00–12:30, Mo 15:00–17:00, Di 8:00–11:00, 17:00–20:00, Mi 9:00–13:00, Do 17:00–19:00, Fr 10:00–13:00
+0	Gemeinschaftspraxis Dr. Helmut Seifert, Dr. Margit Köhnlein-Rühl (Allgemeinmedizin)	Bahnhofsplatz 2	Marktredwitz	33	820
+1	Michael Schneider (Zahnarzt)	Bahnhofstraße 1	Marktredwitz	19	833
+37	Oase Badewelt			42	836	09231 9560	www.badewelt-oase.de
+17	Wolfgang Goeck (Urologe)	Poststraße 2	Marktredwitz	32	841
+10	Dr. Zeynep Sahin-Suckert und Dr. Udo Suckert (Internist)	Martin-Luther-Straße 7	Marktredwitz	18	847
+32	Karin Aulinger-Derda (Hebamme)	Kraußoldstraße 12	Marktredwitz	34	848
+10	Dr. Helga Reddig-Titze	Martin-Luther-Straße 7	Marktredwitz	19	848
+1	Mehmet Ay (Zahnarzt)	Martin-Luther-Straße 7	Marktredwitz	18	849
+32	Ina Schumann (Hebamme)	Kraußoldstraße 12	Marktredwitz	35	849
+0	Gemeinschaftspraxis Dr. Christa Wirtz, Dr. Astrid Cronacher-Muck	Martin-Luther-Straße 7	Marktredwitz	19	850
+3	Dr. Friedrich Wilhelm Dupré (Gynäkologie)	Markt 30a	Marktredwitz	7	857
+30	Gerlinde Eiselt (Heilpraktiker)	Markt 33	Marktredwitz	13	867
+0	Dr. Peter Gelius	Markt 35	Marktredwitz	13	869
+79	Theater- und Konzertveranstaltungen in der Stadthalle Marktredwitz	Bauerstraße 10	Marktredwitz	28	870
+73	Städtische Marktredwitz Sing- und Musikschule	Bauerstraße 10	Marktredwitz	29	872	09231660728	www.musikschule-marktredwitz.de	Di 9:00–11:30; Do 14:00–18:00
+3	Dr. Bianca Weisheit (Gynäkologie)	Kolpingstraße 2	Marktredwitz	33	876
+3	Dr. Willibald Übelmesser (Gynäkologie)	Kolpingstraße 2	Marktredwitz	33	878
+0	Henning Buchner	Walterstraße 4	Marktredwitz	46	882
+66	Goethe-Zimmer	Egerstraße 2	Marktredwitz	14	883
+80	Cineplanet Marktredwitz	Leopoldstraße 34	Marktredwitz	5	889	09231 9732815	www.cineplanet.de
+1	Dr. Hermann Häring (Zahnarzt)	Oskar-Loew-Straße 1	Marktredwitz	37	892			Mo, Di, Do, Fr 8:00–12:00, 14:00–18:00; Mi zu
+0,10	Dr. Christine Prieschenk	Karlstraße 10	Marktredwitz	30	893	09231 2185	praxis-prieschenk.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:30–15:30; Fr 10:00–12:30; nach Vereinbarung
+10	Praxis Lydia Root	Egerstraße 14	Marktredwitz	19	894	09231 3399		Mo–Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+1	Ratnadeep Sircar (Zahnarzt)	Egerstraße 25	Marktredwitz	21	896
+2	Dr. Ingrid Glatzel, (Kieferorthopädin)	Egerstraße 36	Marktredwitz	22	908
+4	Dr. Herbert Kollaschinski (Kinderarzt)	Egerstraße 66	Marktredwitz	38	937
+77	Volkshochschule Stadt Marktredwitz	Fikentscherstraße 19	Marktredwitz	42	947
+72	Stadtbücherei Marktredwitz	Fikentscherstraße 24	Marktredwitz	41	954	09231 501272	www.stadtbuecherei.marktredwitz.de	Mo, Mi, Fr 9:30–11:00, 13:30–18:00; Di 9:30–11:00, 13:30–19:00; Do zu
+66	Egerland Museum	Fikentscherstraße 24	Marktredwitz	42	958		www.egerlandmuseum.de	Di–So 14:00–17:00; Mo zu
+33	Clever fit			42	980		www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-marktredwitz/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+50				4	2959
+33	tom's sport lounge	Otto-Freundl-Straße 2	Waldsassen	39	3025		www.toms-sportlounge.de
+27	Logopädie Pro	Prinz-Ludwig-Straße 20		35	3034		logopaedie-pro.de/standort-waldsassen/
+66	Stiftlandmuseum	Museumsstraße 1	Waldsassen	25	3080	09632 88160	www.waldsassen.de/rathaus/staedtische-einrichtungen/stiftlandmuseum/	Do–So 13:00–16:00
+40	Egrensis Bad			6	3080
+46				9	3087
+30	Johanna Stangl (Heilpraktiker)	Hainleite 15	Bad Alexandersbad	137	189
+36				72	532		www.marktredwitz.de/aktivitaeten-und-erlebnisse/sport-und-bewegung/makfit-pfad
+41	SC Wacker Marktredwitz			88	602
+37	Müllers RELAX	Coubertinstraße 4	Marktredwitz	69	617	09231 63260
+0	Dr. Eike Büttner	Wunsiedler Straße 18	Marktredwitz	77	726
+30,25	Dr. Helmut Horn (Chiropraktiker)	Veit-Stoß-Straße 4	Marktredwitz	79	737
+32	Fiene Latikan (Hebamme)	Grünewaldweg 3	Marktredwitz	73	745
+53	Bowlingwelt Marktredwitz	Bayreuther Straße 10	Marktredwitz	62	779	09231507765
+87	MSC Marktredwitz eV	Thölauer Straße 12	Marktredwitz	77	816		msc-marktredwitz.de
+4	Kinderarztpraxis - Dr. med. Elisabeth Beer, Dr. med. Hubert Schirmer	Thölauer Straße 15	Marktredwitz	95	839
+86	Jugendzentrum	Fritz-Thomas-Straße 10	Marktredwitz	65	880
+15,28	Psychotherapeutische Praxis Dr. Karin Winter	Goethestraße 4	Marktredwitz	53	881
+7	Christine Rylko-Kampka (HNO)	Goethestraße 4	Marktredwitz	54	883
+39	Städtische Dreifachturnhalle	Zweigstraße 5	Marktredwitz	68	888
+66	Feuerwehrmuseum der Freiwilligen Feuerwehr Marktredwitz	Karlsbader Straße 4	Marktredwitz	91	911			Besichtigung nach vorheriger Vereinbarung
+40	MAKBad Hallenbad	Schulstraße 2	Marktredwitz	60	911	0923161606	www.makbad.de/hallenbad/de/	Di, Do–Fr 14:00–20:00; Mi 14:00–21:00; Sa–So 8:00–18:00
+60	Schützengesellschaft Marktredwitz 1551 e.V.	Marienstraße 2	Marktredwitz	51	958
+30	Gerhard Höfer (Heilpraktiker)	Nelkenstraße 12	Marktredwitz	62	1010
+86	Kath. Jugendheim			147	1403
+60	Schützenverein Brand 1954	Bergsiedlung 9		147	1572
+46				83	2192
+72	Pfarrbücherei			114	2232			Mi 16:00–18:00; So 10:00–12:00
+86	JUK			113	2233
+66	Theres-Neumann-Museum	Hauptstraße 20	Konnersreuth	119	2242		www.theres-neumann-museum.de	Mo–So 10:00–16:00
+41	ASV Waldsassen			122	2933		http://cms.asv-waldsassen.de
+36				56	3085
+56	Reithalle			102	3094
+23	Medizinisches Versorgungszentrum Stiftland	Stegwiesenstraße 5	Waldsassen	68	3100
+10	Dr. Andreas Stoof (Internist)	Markgrafenstraße 28	Bad Alexandersbad	157	151
+37,40	Alexbad	Markgrafenstraße 26	Bad Alexandersbad	165	152		badalexandersbad.de/alexbad/	Mo 14:00–20:00; Mi 14:00–20:00; Fr–So 10:00–21:00
+72	Gästebibliothek Bad Alexandersbad	Markgrafenstraße 28	Bad Alexandersbad	160	152	09232 992 50		Mo–Do 8:00–12:00, 15:00–17:00; Fr 8:00–12:00
+30,25,24	Kurmittelhaus mit Physiotherapie - Bäderhaus	Markgrafenstraße 28	Bad Alexandersbad	159	153
+10	Dr. Andreas Jungmann (Internist)	Markgrafenstraße 28	Bad Alexandersbad	159	153
+30	Georg Schöner (Heilpraktiker)	Markgrafenstraße 28	Bad Alexandersbad	158	153
+10	Dr. Reinhard Voß (Internist)	Markgrafenstraße 28	Bad Alexandersbad	158	153
+30	Benno Vates (Heilpraktiker)	Am Kirchsteig 13	Bad Alexandersbad	181	161
+30,0	Charlotte Pfitzner (Kurarzt und Homöopathie)	Markgrafenstraße 24	Bad Alexandersbad	175	165
+0	Dipl. med. Elena Rempel	Markgrafenstraße 14	Bad Alexandersbad	187	175
+30	Monika Jahreiß (Heilpraktiker)	Heidestraße 1	Marktredwitz	244	1050
+32	Anja Sommerer (Hebamme)	Schlehenstraße 9	Marktredwitz	221	1094
+67	Kapplblick			178	2776
+57	Bootsverleih Eisweiher Wunsiedel			341	33	09232 7868
+86	Lernort-Natur-Kultur	Am Katharinenberg 1	Wunsiedel	320	61	09232 881 0610	www.lernort-buergerpark.de
+64	Greifvogelpark Katharinenberg	Am Katharinenberg 1	Wunsiedel	323	99	09232 881 9999	www.falknerei-katharinenberg.de	Mo–So, Feiertag 13:00–17:00
+55	WOD DiscGolf Parcours Wunsiedel			331	103
+23	Dr. Peter Schöllhammer (Anästhesist)	Korbersdorfer Straße 9	Marktredwitz	257	1100
+3	Dr. Michael Elsberger			375	8
+10	Roman Lebek			386	13
+8	Dr. Axel Glombitza			411	14
+0	Gaitzsch Ulrich Arzt für Allgemeinmedizin	Ludwigstraße 48	Wunsiedel	370	15
+31	Ingrid Bloching Massagepraxis	Sonnenstraße 8	Wunsiedel	389	16
+1	Zahnarztpraxis Dr. Frederik Welzel	Pachelbelgasse 4	Wunsiedel	374	17
+78	Haus des Fichtelgebirgsvereins			368	27
+1	Ihre Zahnärzte im Fichtelgebirge Dr. Martin Widenmayer und Dr. Michael Hösl	Theresienstraße 1	Wunsiedel	368	30
+72	Stadtbücherei Wunsiedel	Marktplatz 1	Wunsiedel	377	30	09232 602167		Di 10:00–15:00; Mi 13:00–17:00; Do, Fr 13:00–19:00
+1	Praxisgemeinschaft Dr.Gerhard Zimmerer und Martin Zapf			375	35
+1	Dr.Zimmerer und Zapf	Alter Markt 2	Wunsiedel	375	35
+1	Dr.med.dent.Axel Pfitzner und Roland Buhr			430	36
+66	Fichtelgebirgsmuseum			388	38	09232 80180	www.fichtelgebirgsmuseum.de	Di–So 10:00–17:00, Mo zu
+23	Praxis Merkel / Beer / Koch			407	39
+86	Mehrgenerationenhaus Wunsiedel			365	40	09232 881 9747
+3	Dr. Liudmila Bragina			368	41
+0,10	Michael Steiner Hausärztlich tätige internistische Praxis	Ludwigstraße 30	Wunsiedel	371	42	09232 1700	www.hausarzt-steiner.de	Mo 9:00–13:00, 16:00–18:00, Di 9:00–12:30, 16:30–19:00, Mi 8:00–13:00; Do 9:00–12:30, 16:00–18:00, Fr 9:00–13:00
+6	Vusal Hamidov			407	49		augenarzt-wunsiedel.de
+37	Meister BÄR HOTEL Fichtelgebirge			388	54
+33	Vitalscheune GmbH (Sauna)	Marktredwitzer Straße 5a	Wunsiedel	360	54	09232 915 460
+49	Vitalscheune GmbH Medizinische Trainingstherapie	Marktredwitzer Straße 5a	Wunsiedel	360	55	09232 915 460	www.kletterhalle-zuckerhut.de
+79	Fichtelgebirgshalle Wunsiedel	Jean-Paul-Straße 5	Wunsiedel	385	56	09232 602 168	www.wunsiedel.de
+1	Reiner Parsurka Zahnarzt	Egerstraße 8	Wunsiedel	390	58
+86	Kreisjugendring Wunsiedel	Jean-Paul-Straße 9	Wunsiedel	379	61	09232 802 62	www.kjr-wunsiedel.de
+23	Wolf-Dieter Fuchs			381	73
+39	Sporthalle Realschule	Nordendstraße 8	Wunsiedel	430	99
+40	Schwimmhalle			399	115	09232 887 401
+73	Städtische Sing- und Musikschule Wunsiedel	Maximilianstraße 41	Wunsiedel	403	121	09232 8819887	www.musikschule-wunsiedel.de
+66	Wissenschaftliche Sammlung von Käfern und Schmetterlingen	Ritterstraße 20	Wunsiedel	436	158			Nach vorheriger Anmeldung
+86	Jugendzentrum Wunsiedel	Hornschuchstraße 98	Wunsiedel	403	181	01705 692010	www.juz-wunsiedel.de	Di–Do 17:00–21:30; Fr, Sa 19:00–24:00
+57	Feisnitz-Stausee Arzberg			371	1753	09233 4040
+67	Waldenfels-Warte			420	1872
+60	Schützenhaus Arzberg	Am Anger 14	Arzberg	539	1884
+56	Reitsportzentrum Hohe Warte			599	1088
+67	Aussichtsturm Wartberg			612	1185
+30	Kerstin Pittroff-Wunderlich	Am Röthenbächlein 6	Arzberg	583	1661
+50	Skateboard-Parkour			557	1712
+0	Dr. Schaffhauser			556	1851	09233 1688
+1	Zahnarztpraxis & Implantologie Dr. Holler	Marktplatz 5	Arzberg	577	1859	09233 1644		Mo, Di, Do 8:00–12:00, 14:00–18:00; Mi–Fr 8:00–12:00, 13:00–16:00
+30,25	Lukas Graf (Heilpraktiker)	Marktplatz 5	Arzberg	577	1860
+86	Kath. Jugendheim	Kolpingstraße 8	Arzberg	595	1860
+0	Dr. Frank Scheuplein	Rathausstraße 21	Arzberg	562	1867
+39	Dreifachturnhalle			600	1870
+87	kath. Vereinshaus	Kolpingstraße 7	Arzberg	586	1873
+72	Stadtbücherei Arzberg	Friedhofstraße 15	Arzberg	602	1876			Mo, Mi 15:00–18:30
+66	Sandauer Heimatstube	Friedhofstraße 2	Arzberg	584	1878			Nach Vereinbarung
+79	Bergbräu			575	1882
+72	Stadtbücherei Arzberg	Humboldtstraße 4	Arzberg	574	1882	09233 714036		Öffnungszeiten: Montag, Mittwoch, Donnerstag zwischen 14:00–18:00 Uhr in der Bergbräu
+73	Städtische Sing- und Musikschule Arzberg	Humboldtstraße 4	Arzberg	575	1884	09233 714036		Öffnungszeiten: Montag, Mittwoch, Donnerstag zwischen 14:00–18:00 Uhr in der Bergbräu
+45				584	1896
+0	Dr. Heinz Eschlwöch	Egerstraße 23b	Arzberg	600	1905	09233 7849711	www.med-center-arzberg.de
+40	Städtisches Freibad Arzberg	Benedikt-Beutner-Straße 9	Arzberg	578	1909	09233 8181	www.freibad-arzberg.de
+46				577	1918
+66	Bergwerk »Kleiner Johannes«	Am Bergwerk 1	Arzberg	593	1923			Mo–So 9:00–17:00
+66	Volkskundliches Gerätemuseum			687	1513
+66	Volkskundliches Gerätemuseum Arzberg-Bergnersreuth	Wunsiedler Straße 12	Arzberg	681	1515			Do–So 10:00–17:00; Mo zu
+46				660	1684
+56	ECORA GmbH			748	1723
+0	Doktor Schaffhauser	Bahnhofstraße 25	Thiersheim	774	1216
+1	Krüger Zahnarztpraxis			795	1265
+72	Gemeindebücherei Thiersheim			763	1273	09233 774220		Do 16:00–18:30
+66	Bayerisches Grenzmuseum Schirnding	Hauptstraße 15	Schirnding	806	2271		www.grenzmuseum-schirnding.de	So 14:00–16:00
+72	Gemeindebücherei Schirnding	Hauptstraße 5	Schirnding	809	2282	09233 77110		Fr 14:30–16:00
+66	Künstlerhaus	Egerstraße 3	Schirnding	811	2298
+1	Dr. Pavel Cincibus			781	2314
+0	Dr. med. Andreas Ebenburger			780	2315
+67	Fenatsberg			867	70
+66	Heimat- und Schloßmuseum	Schloßplatz 19	Höchstädt im Fichtelgebirge	947	845			Nach telefonischer Vereinbarung
+38,42	1. FC Hohenberg a.d. Eger 1928 e.V.	Am Haidhölzl 2	Hohenberg a.d.Eger	878	2149
+66	Deutsches Porzellanmuseum mit Zentralem Archiv der Deutschen Porzellanindustrie	Freundschaft	Hohenberg a.d.Eger	921	2182			Di–So 10:00–17:00
+66	Porzellanikon - Staatliches Museum für Porzellan	Schirndinger Straße 48	Hohenberg a.d.Eger	926	2186	09233 7722 11	www.porzellanikon.org
+39	Turnhalle			948	2211
+73	Musikschule Schirnding-Hohenberg a.d. Eger	Fischern 13	Schirnding	941	2411
+0	Dr. Albrecht Kastl (Allgemeinmedizin)	Sonnenstraße 1	Höchstädt im Fichtelgebirge	1001	867
+39	Georg-Thoma Sportzentrum			1036	988
+67	Aussichtspunkt Kühlbühl			1038	999
+0	Dr. Klaus-Jürgen Buchmann			1035	1021
+23	MU Dr. Martin Vondracek	Schulstraße 2	Hohenberg a.d.Eger	957	2209
+1	Zahnarztpraxis Anna Röder	Schulstraße 2	Hohenberg a.d.Eger	955	2210		zahnarzt-hohenberg.de
+72	Stadtbücherei	Selber Straße 14	Hohenberg a.d.Eger	977	2214			Di 16:30–18:30, Do 8:00–10:00
+44				974	2239
+60	Schützenverein Tell e.V. Habnith			1138	95		http://www.tell-habnith.de/index.shtml
+56	CD Classic Dressage			1064	966
+66	aaf de Gmoi			1069	1029
+62	MSC Marktleuthen Verkehrsübungsplatz			1231	49
+39	Stadtsporthalle	Hermenteil 3	Marktleuthen	1259	1
+39	Freisportanlage Marktleuthen			1254	9
+0	Dr. Hans Michael Stockhammer (Allgemeinmedizin)	Eichendorffstraße 3	Marktleuthen	1272	14
+1	Dr. Danny Fritzsch	Martin-Luther-Straße 29	Marktleuthen	1267	31
+60	Schützengesellschaft 1832 Marktleuthen			1280	49
+39	TB Marktleuthen 1863 e. V.			1277	55
+39	1. FC Marktleuthen 1920 e.V.			1273	69
+66	historisches Waschhaus			1343	773
+79	Kulturhammer			1284	793		www.kulturhammer.de
+79	Tanzsaal Kaiserhammer			1285	795
+34,33	Good Vibes Yoga	Schlossstraße 7	Thierstein	1284	799		www.good-vibes-yoga.de
+24	Physiotherapie Bessermann	Schlossstraße 7	Thierstein	1284	801	09235 9689222
+67	Kimme			1286	1727
+39	ESV Marktleuthen			1351	121
+40	Naturfreibad Marktleuthen			1436	123	09285 9690		15. Mai -15. Sep: 8:00–20:00
+38,60	Schützenhaus SG Schwarzenhammer	Egerstraße 34	Thierstein	1350	790			Di 18:00–21:00; Fr 18:00–21:00
+60	Schützenverein Heidelheim			1506	512		http://www.heidelheim.de
+39	Schulsportplatz			1638	1343
+39	Turnhalle			1642	1348
+39	Sportplatz			1609	1354
+39	Turnhalle Realschule			1620	1357
+39	Turnhalle Gymnasium			1631	1365
+1	Dr. Adina Sokol			1626	1410
+86	Jugendtreff Vorwerk Selb	Röntgenstraße 1a	Selb	1580	1414	09287 965896		Mo 14:00–19:00; Di, Do 17:30–21:00; Fr 14:00–19:00
+45,46				1599	1427
+30	Dietrich Brunner			1589	1470
+23	Dr. Rudolf Sies			1601	1486
+30	Hanna Krug			1577	1515
+56	Reitverein Selb e.V			1611	1581	09287 67160
+60	1. Kleinkaliber- Schützenverein e.V. Selb 1926 e.V.	Stopfersfurth		1624	1588
+40	Langer Teich			1625	1699			Mo–So 9:00–20:00
+39	MYGYM Selb	Ernst-Reuter-Straße 38		1737	1135
+60	Bavaria Selb e.V. v. 1893		Selb	1741	1139
+22,23	Klinikum Fichtelgebirge (Haus Selb)	Weißenbacher Straße 62	Selb	1690	1183	09287 9710	klinikum-fichtelgebirge.de
+30	Inge Geyer			1701	1205
+1	Dr. Kvetoslava Nowak			1701	1281
+1	Eckhard Vogt			1720	1283
+66	Archiv des Kreises Asch	Friedrich-Ebert-Straße 34	Selb	1718	1284			Nach Vereinbarung
+72	Stadtbücherei Selb [7]	Friedrich-Ebert-Straße 7	Selb	1702	1297	09287 760157	www.selb.de/stadtbuecherei	Di, Do 10:00–18:00; Mi, Fr 14:00–18:00; Sa 10:00–12:00
+3	Dr. Gloria León Mendaro			1704	1298
+77	Volkshochschule	Lessingstraße 8		1719	1300
+0	Karl-Ludwig Reinhardt			1676	1303
+80	Spektrum Selb	Poststraße 5	Selb	1705	1303	09287 5002871	www.spektrum-selb.de	Mi–Fr 14:30–22:00; Sa, So 13:30–22:00; Mo, Di zu
+23	Josip Tucman	Ludwigstraße 15	Selb	1699	1304	09287 91211
+6	Dr. Christoph Reichel			1700	1305		www.reichel-selb.de
+1	Dr. Werner Zollfrank			1695	1305
+0	Julia Tokhi	Ludwigstraße 12	Selb	1696	1306	09287 2022		Mo–Do 9:00–11:00, 16:00–18:00; Mi, Fr 9:00–11:00
+3	Richard Suchowierski	Ludwigstraße 12	Selb	1696	1306			Mo–Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+3	Prof. Dr. Dieter Gerl			1706	1317
+1	Dr. med. dent. Claus-Bertram Triebel			1712	1317			Mo–Mi 8:00–12:00, 13:15–18:00; Do, Fr 8:00–12:00, 13:15–16:00
+0	Dr. Eva Körner			1708	1318
+1	Lydia Sieber und Rico Pretzschel Zahnärzte			1709	1319
+10	Dr. Gerhard Votteler			1708	1319
+78	SelbKultur	Ludwigstraße 35a		1708	1323		www.selbkultur.de
+73	Musikschule der Stadt Selb	Hohenberger Straße 9	Selb	1687	1324	09287 760125
+38	Turnerschaft Selb von 1887 e.V. [35]	Jahnstraße 35	Selb	1659	1326
+79	Rosenthal-Theater	Hohenberger Straße 9	Selb	1689	1329	09287 79379	www.selb.de/theater
+1	Dr. Ingeborg Rippel			1742	1331
+1	Dr. Dieter Braun Dr. Gerhard Wilhelm Zahnarztpraxis			1719	1334
+4	Geißendörfer Christian Dr. Kinderarzt			1720	1335
+31	Lotos			1714	1336			Di–Sa 12:00–18:00; Sa–Mo, Feiertag zu
+8	Dr. Detlef Pöhlmann			1740	1345			Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00
+10	Dr. Rita Wellhöfer			1736	1346			Mo 8:00–12:00, 16:00–18:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 16:00–19:00
+0	Dr. Oswald Reichert			1702	1348
+60	Schützengesellschaft Selb e. V.	Hohenberger Straße 33a	Selb	1676	1365		www.sgselb.de
+42	Tennisplatz			1667	1374
+24	Physiotherapie Schönberner und Brunzel	Längenauer Straße 109	Selb	1724	1547	09287 76001
+45				1694	1549
+67	Hirschstein			1781	19
+67	Schönburgwarte			1824	204
+17	Dr. med. Oliver Schott (Urologie)	Plößberger Weg 15	Selb	1782	1274	09287 3200
+36				1760	1309
+44				1771	1313
+45				1771	1316
+46				1776	1321
+40	Hallenbad Selb	Hofer Straße 10	Selb	1779	1324	09287 3601		Mo 9:30–20:00; Di 15:30–20:00; Mi, Do 8:00–20:00; Fr 10:00–20:00; Sa, So 9:00–18:00
+50	Skatepark			1790	1340	09287883 178	www.selb.de
+39	Roland-Dorschner-Halle	Sedanstraße 69	Selb	1770	1406
+37	Roland-Dorschner-Halle (Sauna)	Sedanstraße 69	Selb	1771	1407
+42	Hutschenreuther Sportgemeinschaft e.V.	Sedanstraße 69	Selb	1783	1408
+30	Klaudia Zettl-Kaufenstein			1795	1472
+60	Schützenverein Waldfreund Reuth e.V.			1813	1536		http://www.schuetzenverein-waldfreund-reuth.de
+67	Blick ins Egerland			1815	3000
+39	1. FC Schönwald 1916 e.V.			1914	909
+66	Porzellanikon - Staatliches Museum für Porzellan	Werner-Schürer-Platz 1	Selb	1891	1165	09287 918000	www.porzellanikon.org	Di–So 10:00–17:00
+33	Fitnesstreff Selb	Christoph-Krautheim-Straße 114		1871	1296	09287 2740
+37	Firtnesstreff Selb (Sauna)			1872	1297	09287 2740
+39	EC Erkersreuth e.V.	Hauptstraße 1	Selb	1893	1417		www.ec-erkersreuth.de
+67	Blick vom Richtersberg			1924	2837
+67	Anna Seidel			1908	2909
+67	Kapellenbergturm	Am Kapellenberg 3	Bad Brambach	1881	3005		www.kapellenberg.de
+30	Sieglinde Riedel			2028	781
+39	Turnverein Schönwald			1989	861
+23	Dipl. med. Bernd Raßmann			2011	862
+30	Susanne Staudacher			1995	876
+23	Praxix Dr. Staudacher			1973	886
+72	Stadtbücherei Schönwald	Doetsch-Werner-Platz 4	Schönwald	1962	890	09287 58022		Di, Do 15:00–18:00
+39	Sporthalle	Schützenstraße 1	Schönwald	1955	892
+1	MVZ Zahnarztpraxis Dr. Poersch & Team			1972	902
+10	Dipl.-Med. Annette Staudacher			1975	903
+0	Guido Grzeskiewicz			1974	904
+37	Sauna Sportzentrum in der Au	Peuntstraße 55	Schönwald	1981	981	09287 5555
+39	Sportzentrum in der Au			1981	981	09287 5555
+42,37	Sportzentrum in der Au (Tennis)			1981	981	09287 5555
+38,60	Sportschützen Grünhaid	Rehauer Straße 63	Schönwald	2053	938
+37	Sauna Hotel-Gasthof Ploß	Grünhaid 1	Schönwald	2097	952	09287 800630
+37	Sauna Hotel-Gasthof Turm	Grünhaid 4	Schönwald	2096	962	09287 50364
+46				2161	1078
+40	Badelandschaft und Saunadorf Bad Brambach	Badstraße 47	Bad Brambach	2213	2974		www.saechsische-staatsbaeder.de
+40	Bade- und Saunalandschaft	Badstraße 47	Bad Brambach	2213	2975
+8,11	Klinik Bad Brambach	Christian-Schüller-Straße 14	Bad Brambach	2241	2987	037438 960	http://www.klinik-bad-brambach.de
+33	Trainingszentrum Kolonnaden	Badstraße 38	Bad Brambach	2215	3015		www.saechsische-staatsbaeder.de/bad-brambach/trainingszentrum-kolonnaden/
+78	Festhalle	Badstraße 43	Bad Brambach	2220	3019
+1	Zahnarzt	Badstraße 39	Bad Brambach	2224	3033
+24	Ralf Schneider			2219	3114	037438 219999
+66	Heimatmuseum			2230	3115	037438 22586	http://www.heimatmuseum-bad-brambach.de	Mi, Sa 14:00–17:00
+40	Freibad Bad Brambach			2202	3126
+46				2196	3131
+50				2397	228
+40	Freibad Rehau			2406	264
+46				2400	267
+39	Sportzentrum Rehau			2417	296
+0	MVZ Rehau	Pilgramsreuther Straße 22	Rehau	2443	318		www.mvz-hochfranken.de/standorte/rehau	Mo–Fr 7:30–11:00; Mo, Di, Do 15:30–17:30
+28	Dr. Lothar Franz			2391	372
+23	Bezirksklinik Rehau			2383	381		www.gebo-med.de/standorte/bezirksklinik-rehau
+44				2468	279
+7	HNO Zentrum			2477	333
+23	Dr. Nadja Ott			2477	333
+23	Dr. Gerd Ott			2477	333
+1	Annett Wittek			2499	336
+10,28	Dr. Georg Althammer			2478	340
+0	Dr. Manfred Kauth			2476	342
+1	Zahnarzt Dr. Ronneburg			2504	344
+0	Dr. Norbert Mai			2484	345		www.praxis-mai.de
+66	Museum am Maxplatz	Maxplatz 5-9	Rehau	2485	350			So 14:00–17:00
+23,8	Dr. Jutta Weber			2494	352
+0	überörtl. Gem. Praxis, Dres. Andreas Pötzl und Michael Pötzl			2493	352
+6	Ambulante Augenklinik Dr. Paschke / Dres. Gamringer und Kollegen			2494	353
+1	Bonnekamp Helmut Dr. Zahnarzt	Maxplatz 11	Rehau	2486	354
+4	Dipl.-Med Monika Drexel			2485	357
+10,0	MUDr. Miloslava Klustova			2485	358
+5	Gemeinschaftspraxis Dr. Katrin Kluge und Dr. Andreas Ott			2489	369
+39	Jahnturnhalle TV Rehau	Jahnstraße 7	Rehau	2481	409
+39	Sportzentrum Rehau			2484	420
+86	Jugendzentrum	Martin-Luther-Straße 1	Rehau	2503	439
+46,44				2736	2447
+40	Naturbad Bad Elster			2740	2453		naturbad-badelster.de	Immer offen
+40	Historisches Licht-, Luft- und Schwimmbad	Heißenstein 8	Bad Elster	2733	2459			Immer offen
+38,40	Vereinsheim Bad Elster e.V.	Heißenstein 19B	Bad Elster	2724	2468
+66	Rauner Hammer			2731	2945
+66	Vogtländisches Freilichtmuseum Landwüst			2700	3302
+39	Elster-Schanzen			2798	2129
+67	Kuhberg			2835	2216
+27	Logopädische Praxis E. Kreutzmann			2830	2327		http://xn--logopdie-kreutzmann-kwb.de
+1	Zahnarztpraxis Enderlein			2823	2341
+23	Ärztehaus			2822	2348			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+23	Dekimed	Prof.-Paul-Köhler-Straße 3	Bad Elster	2838	2350		http://www.dekimed.de/klinik/	Nicht für die Öffentlichkeit, nur mit Termin
+23	Dr. Scheffel			2820	2365			Mo 16:00–18:00; Di 18:00–19:00; Do 14:00–16:00
+1	Zahnarztpraxis Hofmann/Enders			2825	2365			Mo, Di, Do 7:45–12:30, Mo, Di, Do 13:30–18:00, Mi, Fr 7:45–13:00
+79	König Albert Theater	Theaterplatz 1	Bad Elster	2824	2383	037437 539011	koenig-albert-theater.de
+40	Soletherme & Saunawelt	Badstraße	Bad Elster	2844	2390
+40	Badelandschaft und Sauna im Historischen Albert Bad	Badstraße 6	Bad Elster	2837	2395	037437 71111	http://www.saechsische-staatsbaeder.de/bad-elster.html	So–Do 9:00–21:00; Fr, Sa 9:00–22:00
+66	Sächsisches Bademuseum Bad Elster	Badstraße 6	Bad Elster	2810	2398		saechsisches-bademuseum.de	Mi–So 14:00–17:30; Feiertag zu
+24	Medizinisches Trainings- und Bewegungszentrum	Badstraße	Bad Elster	2839	2398			So–Do 7:00–21:00; Fr, Sa 7:00–22:00
+23	Dr. med. Dieter Enders	Badstraße 6	Bad Elster	2829	2399			Mo, Do 13:30–16:00, Mo–Fr 7:30–12:00, Di 13:30–17:00
+24	Physiotherapie			2832	2405
+8	VITREA Klinik am Schillergarten Bad Elster	Martin-Andersen-Nexö-Straße 10	Bad Elster	2788	2406	037437700	www.vitrea-gesundheit.de/reha/vitrea-klinik-am-schillergarten-bad-elster
+67	Holländerei			2838	2413
+67	Cottaterasse			2836	2423
+23	MediClin Klinik "Am Brunnenberg"	Endersstraße 5	Bad Elster	2783	2453		klinik-am-brunnenberg.de
+40	Naturbad Sohl			2776	2861
+23	Fachklinik Sonnenhöhe	Georg-Leißner-Straße 1	Bad Elster	2851	2353		http://www.diakonie-badelster.de/leistungsspektrum/ev-fachklinik-sonnenhoehe/klinikportrait/
+17,3,21,8	Vogtland-Klinik	Forststraße 3	Bad Elster	2855	2370		http://www.dr-nebel.de/index.php?menid=5
+36	Fitness- und Motorikpark			2862	2408		www.saechsische-staatsbaeder.de/bad-elster/unser-angebot/fitness-und-motorikpark-bad-elster.html
+79	NaturTheater Bad Elster	Carl-August-Klingner-Straße 7	Bad Elster	2863	2437		http://naturtheater-badelster.de
+67	Rundschau			2929	2526
+23	MVZ Regnitzlosau			2984	452
+0	Hausarztpraxis			3027	466		www.mvz-hausaerzte.de/standorte/regnitzlosau
+1	Gemeinschaftspraxis Cornelia Döhn und Torsten Hänsel			2997	467
+39	ESV Lok Adorf	Arnsgrüner Straße 2		3034	2488
+46				3034	2490
+67	Bismarcksäule			3016	3274
+63	Aero-Club Hof e.V.			3068	629
+67	Galgenberg			3131	637
+67	Arnsgrüner Höhe			3110	2271
+38,60	1. Adorfer Schützenverein e.V.			3132	2350		http://www.adorferschuetzenverein.de
+67	Goldene Höhe			3145	2364
+65	Klein-Vogtland			3063	2472
+40	Waldbad Adorf			3074	2482		www.adorf-vogtland.de/inhalte/adorf/_inhalt/fr_tour/waldbad/waldbad
+67	Aussichtsturm Remtengrün			3054	2754
+44				3119	3128
+66	Framus-Werksmuseum	Adorfer Straße 25	Markneukirchen	3104	3220
+73	Musikschule Markneukirchen	Johann-Sebastian-Bach-Straße 13	Markneukirchen	3132	3243		musikschule-vogtland.de/de/standorte/294-markneukirchen
+3	Dr. med. Klaus Schöbel	Poststraße 3	Markneukirchen	3105	3254
+66	Historisches Sägewerk	Trobitzschen 16	Markneukirchen	3099	3278		museum-markneukirchen.de/das-museum/gebaeude-und-aussenbereich/historisches-saegewerk
+66	Gerber Hans Haus			3096	3279		museum-markneukirchen.de/besucher/tourist-info-markneukirchen
+1	Dr. med. dent. Matthias Schüller	Trobitzschen 2	Markneukirchen	3110	3280
+8	Orthopädie-, Schuhtechnik und Maßschuhmanufaktur Matthias Jacob	Breite Straße 18	Markneukirchen	3108	3284	0374223406
+66	Musikinstrumenten-Museum Markneukirchen	Bienengarten 2	Markneukirchen	3094	3288		www.museum-markneukirchen.de
+0,10	Arztpraxis DM G. Meyer - Internistischer Hausarzt	Breite Straße 35	Markneukirchen	3114	3289	037422 2403	http://www.arztpraxis-dm-meyer.de
+44				3117	3325
+0	Praxis für Allgemeinmedizin Tobias Polster	Schulstraße 11	Markneukirchen	3140	3336		www.allgemeinmedizin-polster.de
+80	Harmonie Lichtspiele Markneukirchen	Erlbacher Straße 4	Markneukirchen	3111	3349		http://www.harmonie-lichtspiele.de
+39	Sporthalle Gymnasium Markneukirchen	Alte Wohlhausener Straße 10	Markneukirchen	3128	3361
+39	Ringerhalle - AV Germania Markneukirchen e.V.	Schützenstraße 49	Markneukirchen	3084	3374		www.av-germania.com
+78	Musikhalle Markneukirchen	An der Musikhalle 16	Markneukirchen	3093	3399		www.musikhalle-markneukirchen.de
+38,61	Dartkeller Erlbach e.V.			3067	3421
+41,40	Sportplatz am Schwimmbad			3096	3471
+38	SC Markneukirchen e.V.			3096	3482
+40	Rudolf-Thiele-Freibad			3097	3490
+44				3099	3500
+46				3101	3502
+66	Obervogtländisches Dorfmuseum			3131	3686
+44				3130	3707
+45				3131	3716
+44				3132	3720
+78	Altes Schloß	Kirchstraße 20	Markneukirchen	3133	3722
+56	Reiterhof Sandner			3145	3779	0374226211	www.reiterhof-sandner.de
+66	Freilichtmuseum Eubabrunn (Kasse)			3069	3788		freilichtmuseum-vogtland.de	Di–So 10:00–17:00
+66	Freilichtmuseum Eubabrunn			3052	3803		freilichtmuseum-vogtland.de/de/museum/eubabrunn
+67	Aussichtspunkt Klingenberg			3248	131
+67	Blick nach Schöneck			3201	2408
+23	Dr. Taubner			3207	2527
+66	Perlmutter- und Heimatmuseum	Graben 2	Adorf/Vogtland	3215	2534	03 74 23 22 47	http://www.perlmuttermuseum.de
+23	Dr. J. Gonschoreck/Dipl.-med. W. Pletz			3205	2535
+23	Dipl. med H.-J. Brand			3205	2538
+24	Gemeinschaftspraxis für Physiotherapie B. Hermann - U. Fuhrmann			3183	2546	037423 2423
+72	Stadtbibliothek			3207	2551			Mo 10:00–17:00; Mi 13:00–17:00; Fr 8:00–12:00
+24,26	Physiotherapie Johann			3190	2564	037423 49020	www.therapie-johann.de
+79	Freilichtbühne			3220	3253
+66	Musikwerkausstellung	Hauptstraße 10		3178	3443		http://huettel-musikwerke.de
+67	Spornreuth			3190	3697
+66	Eisenbahnmuseum "Bw Adorf"	Am Kaltenbach 17	Adorf/Vogtland	3343	2573		bw-adorf.de/museums-bw.html
+22	Klinik Adorf	Sorger Straße 51	Adorf/Vogtland	3292	2900	037423 790	www.paracelsus-kliniken.de/adorf.html
+86	Jugendclub Gunzen	Mühlweg 2	Schöneck/Vogtl.	3548	3342		www.stadt-schoeneck.de/2022/12/06/jugendclub-gunzen/
+10,0	Internistische Hausarztpraxis Hendel	Markneukirchner Straße 32	Klingenthal	3523	4256	037467 22739	www.zwota.de/Firmenverzeichnis/Medizin/hendel-dirk.html
+1	Monika Grützmann	Am Mühlgraben 4	Klingenthal	3530	4262	037467 22178		Mo 7:30–12:00, 13:00–18:00; Di, Mi 7:30–12:00; Mo 7:30–12:00, 13:00–15:00; Fr nach Vereinbarung
+66	Harmonikamuseum	Kirchstraße 2	Klingenthal	3547	4317	037467 22262	www.harmonikamuseum-zwota.de
+0	Hausarztpraxis Prof. Dr. med Thomas Frese, Janine Richter	Graslitzer Straße 4	Klingenthal	3550	4684	037467 22319		Mo–Di 8:00–10:00, 14:00–19:00; Mi–Fr 8:00–12:00
+66	DDR Traktorenmuseum			3640	1553		www.ddr-museum-vogtland.de
+79	Waldbühne Zwota	Thomas-Müntzer-Berg	Zwota	3594	4350		http://www.waldbuehnezwota.de
+67	Längste Bank des Vogtlands			3581	4358
+67	Max Schmerler Bank			3585	4408
+10	Arztpraxis E. Illner	Waleri-Bykowski-Straße 5A	Klingenthal	3616	4562
+1	Zahnarztpraxis Christina Piesendel	Zwotaer Straße 17		3580	4573	037467 22131		Mo, Mi, Fr 8:00–13:00; Di, Do 13:00–18:00
+40	Freibad Klingenthal			3633	4613
+46				3624	4615
+64	Tierpark Klingenthal	Amtsberg 22	Klingenthal	3614	4653	03746722397		Mo–So 9:00–18:00
+73	Musikschule Klingenthal			3586	4656
+24	Physiotherapie	Poststraße 2	Klingenthal	3561	4665	037467 25176		Mo, Do 8:00–18:00; Di 8:00–17:00; Mi 8:00–14:00; Fr 8:00–13:00
+72	Kinderbücherei			3572	4674
+6	Augenarztpraxis Beate Haller	Kirchstraße 6	Klingenthal	3573	4674			Mo 7:00–12:30; Di 7:00–13:00; Mi 13:00–17:00; Do 7:00–13:00; KW 1–53/2 Fr 7:00–13:00; Feiertag zu
+72	Stadtbibliothek			3560	4678	037467 22888		Di 9:00–17:00; Mi–Fr 9:00–16:00; Sa 13:00–16:00; Mo, Feiertag zu
+66	Museum	Schloßstraße 3	Klingenthal	3559	4679
+23	Dr. Pieshendel	Auerbacher Straße 6	Klingenthal	3561	4690	037467 22276		Mo 8:00–11:00, 13:00–16:00; Di 13:00–17:00; Mi 8:00–11:00; Do 8:00–11:00, 13:00–17:00; Fr 8:00–11:00, 13:00–16:00
+1	Zahnarztpraxis Sebastian Schüller	Auerbacher Straße 10		3564	4692	037467 22853		Mo 8:00–15:00; Di, Fr 8:00–12:00; Mi 14:00–18:00; Do 8:00–16:00
+2	Kieferorthopadie H. Miersch			3575	4695	037467 22463	www.praxis-miersch.de	Nach Vereinbarung
+1	Zahnarztpraxis Dr. med. dent. O. Brunner	Auerbacher Straße 25	Klingenthal	3588	4697	037467 22511		Mo, Di 7:30–11:00, 13:00–17:30; Mi, Fr 7:00–12:00; Do 7:30–11:00, 13:00–15:30
+33	Ü Fit	Auerbacher Straße 36	Klingenthal	3591	4700		uefit.de	Mo, Mi, Fr 10:00–20:00; Di, Do 15:00–20:00; Sa, So, Feiertag zu
+40	Waldbad Triebel			3743	1334
+46				3744	1339
+45				3729	2604
+29		Kirchstraße 91	Klingenthal	3683	4681
+44				3803	2319
+66	Brauereimuseum Zur Brauschänke	Klingerstraße 17	Schöneck/Vogtl.	3904	3278	037464 88232	http://www.schoeneck-pension.de/gaststaette.html	Fr–Mi 11:00–14:00, ab 17:00; Do zu
+67	Alter Söll			3915	3292
+72	Öffentliche Stadtbibliothek im Rathaus	Sonnenwirbel 3	Schöneck/Vogtl.	3923	3296	037464 870131	www.stadt-schoeneck.de/bibliothek/	Di 14:00–18:00; Do 14:00–16:00; Mo, Mi, Fr–So, Feiertag zu
+66	Zigarren- & Heimatmuseum Schöneck/Vogtland	Bauhofstraße 1	Schöneck/Vogtl.	3942	3314		www.stadt-schoeneck.de/museum/index.htm
+24	Physiotherapie Bannert-Buchheim			3942	3327
+1	Zahnarzt Warthmann	Mangelsdorfstraße 22	Schöneck/Vogtl.	3919	3336	037464 88475		Mo–Fr 8:00–12:00, Mo, Di, Do 14:30–18:00
+78	Freilichtbühne			3926	3393
+51	Bikewelt Schöneck			3858	3418		www.bikewelt-schoeneck.de
+51	Übungsparcour Bikewelt Schöneck			3866	3430
+44				3922	3436
+67	Schöneck Murmelbuchstaben			3878	3436
+40	Aqua World	Hohe Reuth 5		3882	3438		www.ifa-schoeneck-hotel.com/erlebnisbad.html
+67	Balkon des Vogtland			3878	3442
+38,41,46	VfB Schöneck 1912	Am Stadtpark 54	Schöneck/Vogtl.	3919	3448	037464 82002	www.vfbschoeneck1912.de
+46				3886	3455
+44				3887	3456
+49	Kletterwald	Hohe Reuth 5		3886	3457		kletterwald-schoeneck.de
+39	Sportplatz Am IFA Ferienpark			3910	3460
+67	Floßgrabenweg			3924	4790
+24	Physio- & Wellnesslounge ementa	Schönecker Straße 33	Willitzgrün	4034	2439	03742128309	ementa.de
+0	Praxis für Allgemeinmedizin Döring	Hauptstraße 65	Schöneck/Vogtl.	3951	3347	037464 88412		Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi 8:00–11:00; Fr 8:00–11:00, 16:00–17:00; Sa, So, Feiertag zu
+22	Klinik Schöneck			3972	3360	037464 850	www.paracelsus-kliniken.de/schoeneck.html
+0	Praxis für Allgemeinmedizin	Albertplatz 1	Schöneck/Vogtl.	3969	3368	037464 342003
+39	Sommerrodelbahn			4031	4873
+33	INJOY	Alte Bahnhofstraße 7	Oelsnitz/Vogtl.	4145	1667	037421 20953	www.injoy-oelsnitz.de	Mo–Fr 6:00–22:00; Sa, So, Feiertag 6:00–20:00
+72	Zoephelsches Haus	Grabenstraße 31	Oelsnitz/Vogtl.	4149	1688
+66	Löwen-Drogerie & Museum	Untere Kirchstraße 5	Oelsnitz/Vogtl.	4146	1692		http://www.drogeriemuseum.de
+40	Freibad Elstergarten	Elsterstraße 15	Oelsnitz/Vogtl.	4102	1711		www.elstergarten.de
+33	ElsterFIT Fitness- und Gesundheitscenter	Egerstraße 19	Oelsnitz/Vogtl.	4101	1792	037421 25884
+38,60	Schützengesellschaft Oelsnitz 1909 e.V.			4140	1953		http://schuetzengesellschaft-oelsnitz-1909.de
+46	Beach-Volleyball			4077	2773
+86	Jugendclub Arnoldsgrün			4053	2788
+67	Panoramablick			4060	4459
+67	Blick auf Oelsnitz			4207	1132
+33	All Time	Schillerstraße 8	Oelsnitz/Vogtl.	4155	1651	0174 9186718	all-time-fitness.de/studios/oelsnitz-vogtl	Immer offen
+73	Musikschule Oelsnitz			4168	1684
+1	Annett Gruber	Heppeplatz 2	Oelsnitz/Vogtl.	4151	1685	037421 28560
+39	Sporthalle Oelsnitz			4209	1687
+39	Vogtlandsporthalle	Adolf-Damaschke-Straße 55A	Oelsnitz/Vogtl.	4204	1689
+1	Evelyn Jarck	August-Bebel-Straße 1	Oelsnitz/Vogtl.	4157	1694
+45				4239	1706
+27	Logopädie Michaela Zimmermann	Grabenstraße 24	Oelsnitz/Vogtl.	4161	1708
+7	HNO Zimmer	Grabenstraße 24	Oelsnitz/Vogtl.	4161	1708			Mo 8:00–11:30, 14:00–16:00; Di, Do 9:00–11:30, 14:00–18:00; Mi, Fr 8:00–12:30
+5	Dermatologie Claus Meisel	Grabenstraße 24	Oelsnitz/Vogtl.	4161	1709	0374216012		Mo 9:00–12:00, 14:00–18:00; Di–Do 8:00–12:00; Do 14:00–17:00
+0	Allgemeinmedizin Claudia Stein	Grabenstraße 24	Oelsnitz/Vogtl.	4161	1709			Mo–Fr 7:00–11:30; Mo, Do 13:00–17:00
+0,10	Dr. med. Antje Frank	An der Stadtmauer 1	Oelsnitz/Vogtl.	4156	1709
+6	Augenheilkunde Peter Zill	Grabenstraße 24	Oelsnitz/Vogtl.	4161	1710	03742123755		Mo, Mi, Do 8:00–12:00; Mo, Di, Do 14:00–18:00
+19,8	Chirurgie Backhaus	Pfortenstraße 1	Oelsnitz/Vogtl.	4157	1712	03742172144		Mo 7:30–12:00, 14:00–17:00; Di, Mi 7:30–12:00, 13:00–17:30; Do 7:30–12:00, 13:00–16:00; Fr 7:30–12:00
+23	Gesundheitszentrum Markt 7	Markt 7	Oelsnitz/Vogtl.	4158	1717
+24	Physiotherapie König	Markt 7	Oelsnitz/Vogtl.	4157	1717
+0	Dipl-Med. Holger Otto, Dr. med. Lisa Leucht	Markt 7	Oelsnitz/Vogtl.	4157	1717			Mo–Fr 7:30–11:00; Di, Do 14:00–17:00, 7:30–11:00
+10,0	Anne-Dorit Wimmer	Markt 7	Oelsnitz/Vogtl.	4158	1718	037421 22714		Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 14:30–17:00
+10,0	Torsten Pflug	Markt 7	Oelsnitz/Vogtl.	4158	1718	037421 22724		Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 15:30–18:00
+24	Physiotherapie Müller			4176	1719
+17	Dipl.-Med. Ulf Unger			4176	1720
+3	Dr. Henze-Kupfer			4177	1720
+1	Dr. Nadine Egerland			4169	1723
+0,8	MVZ Paracelsus			4163	1733
+15,17	Neurologische Praxis Eckelmann	Karl-Liebknecht-Straße 13	Oelsnitz/Vogtl.	4185	1745			Mo 8:00–12:30; Di 13:00–18:00; Do 8:00–14:00; Fr 8:00–12:30
+0	Dipl.-Med. Monika Egerland			4171	1780
+66	Museen Schloß Voigtsberg	Schloßstraße 32	Oelsnitz/Vogtl.	4223	1834		www.schloss-voigtsberg.de	Di–So 11:00–17:00
+66	Teppichmuseum Oelsnitz	Schloßstraße 32	Oelsnitz/Vogtl.	4231	1838		www.schloss-voigtsberg.de	Di–So 11:00–17:00
+66	Jahnsmühle	Jahnsmühle 1	Werda	4185	3045
+66	Vogtländisch-Böhmisches Mineralienzentrum			4165	4528	037465 40800
+66	Grube Tannenberg			4158	4598		http://www.schneckenstein.de
+67	Blick auf Plauen			4300	375
+67	Stilles Plätzel			4326	626
+44				4316	1051
+44				4314	1100
+46				4314	1105
+44				4298	1124
+44				4258	1208
+40	Freibad			4332	2544
+63	Vogtland Heli			4359	381		http://vogtland-heli.de/Flugplatz/index.html
+38	Vereinsheim.	Am Sportplatz 1	Weischlitz	4444	585
+38,41	FSV Bau Weischlitz	Am Sportplatz 1	Weischlitz	4445	590	037436 84527	www.fsv-bau-weischlitz.de
+24,26,27	Therapiezentrum Weischlitz			4442	661	037436 12896	www.therapiezentrum-weischlitz.de	Mo–Fr 7:30–19:30
+31	Grottenparadies Bromnitz			4443	683	037436 937008
+24	Physiotherapie Seidel und Rahm			4439	691	037436 2222		Mo–Do 7:00–19:00; Fr 7:00–16:00
+40	Freibad Kottengrün			4376	2801
+45				4388	3030
+39	TSV Weischlitz			4484	562	037436 83903	tsv-weischlitz.de
+1	Zahnarztpraxis Vogel	Thossener Straße 1	Weischlitz	4466	598	037436 2637	vogel-weischlitz.com	Mo 8:00–12:00, 13:00–18:00; Di 8:00–18:00; Mi 8:00–20:00; Do 8:00–15:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+39	El-Ismaro Ranch - Reitanlage Famile Roth GbR	Hauptstraße 16/17	Tirpersdorf	4480	2388	037463 22946	www.el-ismaro.com
+56	El-IsMaRo Ranch	Hauptstraße 16/17	Tirpersdorf	4476	2390	037463 22946	www.el-ismaro.com
+65	Kinderspielvogtland Grünbach e.V.	Siehdichfürer Straße 2a	Grünbach	4495	3605	03745 751650	www.kinderspielvogtland.de
+39	Turnhalle	Rathausstraße 12	Grünbach	4453	3632
+24	Physiotherapie Bagehorn	Bahnhofstraße 15	Grünbach	4460	3654	03745753284
+67	Aussichtspunkt Bastei			4522	3722
+39	SG Kürbitz e.V.			4633	771	037436 84912
+44				4648	1601
+56	Reiterhof Schricker			4578	1611
+44				4584	1636
+84	Evangelische Bibelgemeinschaft	Bergstraße 2	Neustadt/Vogtl.	4647	3339	03745 5532	ebg-neustadt.jimdofree.com
+38,41,44,48	SG Neustadt	Sportplatzweg 11a	Neustadt/Vogtl.	4619	3343	03745 73789	sgneustadt-vogtland.de
+66	Heimatstube Morgenröthe-Rautenkranz			4582	4889
+66	Deutsche Raumfahrtausstellung	Dr.-Sigmund-Jähn-Straße 4	Muldenhammer	4617	4925	037465 2538	www.deutsche-raumfahrtausstellung.de	Di–So, Feiertag 10:00–17:00; Mo zu
+86	Feldscheune			4720	205
+39	Sportlerheim der SG Thiergarten e.V.	Zum Burgteich 50		4710	1072
+67	Kemmler			4734	1571
+86	Sportlerheim Theuma	Am Sportplatz 6	Theuma	4719	2159			Mo, Di zu
+24	Physiotherapie "Knetmännlein"	Theumaer Weg 1	Theuma	4750	2171
+1	Dr. med. dent. Ekkehard Schaller	Schulstraße 11	Theuma	4720	2187	037463 88484
+0	Praxis Dr. Udo Junker	Hauptstraße 29	Theuma	4723	2208	037463 773930		Mo, Mi
+24	Physiotherapie Silvia Oelßner	Plauensche Straße 41	Bergen	4723	2676
+0	Dr. med. Sonja Lüdecke Ärztin für Allgemeinmedizin	Falkensteiner Straße 10a	Bergen	4732	2766
+1	Zahnarztpraxis Dipl.Stom. Jana Kugler	Falkensteiner Straße 10a	Bergen	4734	2766
+50				4721	3595
+40	Naturbad Falkenstein			4713	3600
+86	"Vitamin B" Begegnungszentrum Falkenstein	Friedrich-Engels-Straße 20	Falkenstein/Vogtl.	4743	3654
+57	Bootsverleih			4661	3793
+67	Röthelstein			4682	4169
+36				4742	4560
+68	FKK geduldet			4665	4561
+46				4742	4584
+38,41,44,46,53	Sportgemeinschaft Straßberg	Turnhallenweg 2	Plauen	4790	835		www.sg-strassberg.de
+41	Sportanlage „Karl-Adler-Höhe“			4788	843		http://www.sg-strassberg.de
+83	Vereinsheim - KGV Am Thiergartner Weg	Thiergartner Weg 31a	Plauen	4813	1250
+38,41	Sportplatz Hegelstraße	Hegelstraße 56	Plauen	4783	1356
+38,41	SV Concordia Plauen			4790	1362	03741 3248960	http://www.sv-concordia-plauen.de
+86	NoName			4792	1386		www.kinderland-plauen.de/kinderklub-no-name/	Do 14:00–18:00
+27	Logopädie	Theumaer Weg 1	Theuma	4750	2171
+46				4837	2390
+38,41	Sportlerheim TSV Trieb	Sportplatzweg 40	Falkenstein/Vogtl.	4833	2840	037463 89340	tsvtrieb.de
+3	Dr. Michalik	Schloßstraße 12	Falkenstein/Vogtland	4756	3682	03745 7538270		Mo 8:00–12:00, 13:00–15:00; Di 8:00–13:00; Mi 12:00–18:00; Do 8:00–12:00, 13:00–18:00; Fr 8:00–13:00
+80	Passage Clubkino, Falkenstein	Schloßstraße 8	Falkenstein/Vogtl.	4758	3682	037455408
+66	Heimatmuseum			4768	3694
+67	Schlossfelsen			4764	3698
+1	Dr. Hoy	Am Markt 11	Falkenstein/Vogtl.	4762	3704	03745 70497	www.zahnarztfalkenstein.de	Mo, Di, Do 8:00–12:00, 14:00–18:00, Mi, Fr 8:00–12:00, Sa, So zu; Feiertag zu
+64	Tiergarten Falkenstein	Allee 9	Falkenstein/Vogtl.	4799	3711	03745 5421	stadt-falkenstein.de/freizeit-tourismus/tiergarten	Apr–Sep 10:00–18:00; März, Okt 10:00–17:00; Nov–Feb 10:00–16:00; 24. Dez, 31. Dez zu
+39	Turnhalle am Rathaus	Amtsstraße 13	Falkenstein/Vogtl.	4753	3714		tv1840-falkenstein.de
+33	INJOY	Hangweg 13	Falkenstein/Vogtl.	4819	3783	03745 70396	www.injoy-falkenstein.de	Mo, Mi, Do 9:00–22:00; Di, Fr 8:00–22:00; Sa 13:00–17:00; So, Feiertag 9:00–12:00
+1	Zahnärztliche Gemeinschaftspraxis	Straße des Friedens 19	Ellefeld	4819	3809	03745 5216
+24	Physiotherapie Schrader	Goethestraße 5	Ellefeld	4830	3820	03745 5555
+39	Turnhalle Ellefeld	Turnstraße 5		4818	3835
+24	Physiotherapie Möckel	Schulstraße 26	Ellefeld	4830	3843	03745 71013
+86	Kulturhaus Beerheide	Rempesgrüner Straße 36	Auerbach/Vogtl.	4764	4277
+45				4948	850
+33	Bodyfit Sportequipment	Schulstraße 16	Plauen	4947	903	03741 2562119	http://bodyfit-sportequipment.de
+22	Tagesklinik für Kinder- und Jugendpsychiatrie und -psychotherapie	Europaratstraße 21	Plauen	4933	1002		www.skh-rodewisch.sachsen.de
+1	Mundfit	Neundorfer Straße 171	Plauen	4942	1042	03741 135089	http://www.mundfit.de	Mo, Do 8:00–12:00, 14:00–17:00; Di–Fr 8:00–12:00
+33,34	Westend-Sport	Louis-Ferdinand-Schönherr-Straße 32	Plauen	4918	1052		westendsport.de
+24	Physiotherapiepraxis Dirk Schubert	Liebknechtstraße 100	Plauen	4944	1052	03741 708127	www.physiotherapie-schubert-plauen.de	Mo–Do 8:00–18:00; Fr 8:00–15:00
+78	Töpferverein			4905	1056
+83	Vereinsheim Sommerfreunde	Straßberger Straße 180	Plauen	4878	1143
+45				4900	1152
+1	Dr. Dirk Seidel	Comeniusstraße 27	Plauen	4906	1188	03741 5937760	zahnarzt-dr-seidel.de	Mo, Do 8:00–12:00, 13:00–16:00; Di 10:00–12:00, 13:00–18:00; Mi 8:00–15:00; Feiertag zu
+39	Kurt-Helbig-Sporthalle	Comeniusstraße 15	Plauen	4901	1200
+73	Private Musikschule Plauen	Moritzstraße 74	Plauen	4923	1201	03741 406623	musikschule-plauen.de	Nach Vereinbarung
+86	Wohngebiets-Treff Dittesstraße 60			4939	1204
+58	AquaCity	Seestraße 39	Plauen	4923	1262	03741 405507	www.tauchturm-vogtland.de
+49	Boulderhalle Plauen	Am Mühlgraben 12	Plauen	4896	1271	0176 98458024	http://www.boulderhalle-plauen.de	Mo 17:00–21:00; Di 16:00–22:00; Mi 18:00–22:00; Do 16:00–22:00; Fr 18:00–22:00; So 14:00–19:00
+45				4940	1289
+86	eSeF			4944	1291	03741 2912493	www.plauen.de/esef	Mo–Fr 13:00–19:00; Sa, So, Feiertag zu
+7	Ina Ziegert	Neundorfer Straße 34	Plauen	4949	1293	03741 133102		Mo 8:30–12:30, 15:30–18:00; Di 8:30–12:30, 13:30–15:30; Mi, Fr 8:30–12:30; Do 14:30–18:00
+10	Dr. med. Christine Baumann	Gartenstraße 1	Plauen	4926	1296	03741 222419	www.urologie-kellner.de	Mo–Do 8:00–12:00; Mo, Di, Do 14:00–17:00
+17	Dr. med. Toralf Kellner	Gartenstraße 1	Plauen	4925	1296	03741 287410	www.urologie-kellner.de	Mo–Do 7:00–12:00, 14:00–17:00; Feiertag zu
+0	Dipl.-Med. Heike Kaminke	Gartenstraße 1	Plauen	4925	1297	03741 522634	hausarztpraxiskaminke.de	Mo, Do 7:30–12:00, 15:00–17:10; Di, Mi, Fr 7:30–12:00; Feiertag zu
+4	Dr. med. Rainer Gebhardt	Gartenstraße 1	Plauen	4924	1297	03741 301201		Mo, Do 7:00–12:00, 14:00–16:00; Di, Fr 7:00–12:00, 15:00–18:00; Mi 7:00–12:00
+0,17,4,15,18,23	Ärztehaus - Gartenstraße	Gartenstraße 1	Plauen	4924	1299
+10	Volkmar	Seminarstraße 11	Plauen	4943	1303	03741 3946048	www.dr-volkmar.de	Mo 7:30–11:00, 15:00–17:30; Di–Fr 7:30–11:00
+6	Andreas Kohl	Seminarstraße 11	Plauen	4943	1304	03741 15260	http://www.augenarzt-dr-kohl.de
+23	Olaf Hölig	Seminarstraße 9	Plauen	4944	1305	03741 15020		Mo, Do 10:00–14:00, 15:00–19:00; Di 7:00–13:00, 14:00–19:00; Mi, Fr 7:00–11:00
+23	Ärztehaus Seminarstraße			4943	1306
+1	Raabe	Seminarstraße 7	Plauen	4945	1307	03741 521047	http://radfreak90.bplaced.net/wordpress/	Mo, Di 8:00–12:30, 14:00–18:00; Mi, Fr 8:00–12:30; Do 8:00–16:00
+4	Peter Quick	Seminarstraße 7	Plauen	4945	1308	03741 132175	www.kinderkardiologie-plauen.de	Mo 8:00–12:00, 14:00–17:30; Di–Fr 8:00–12:00; Do 14:00–17:30
+0	Michael Zielke	Neustraße 7	Plauen	4943	1310	03741 709016		Mo–Fr 7:30–11:30; Di 7:30–11:30, 15:00–17:00; Do 7:30–11:30, 15:00–18:00
+33	Prima Klima			4906	1317
+66	Fabrik der Fäden	Bleichstraße 1	Plauen	4918	1338	03741 2912600	www.fabrik-der-faeden.de	Mo–Sa 10:00–18:00
+78	Weisbachsches Haus			4918	1341
+66	Vogtlandmuseum	Nobelstraße 7-13	Plauen	4937	1342	03741 2912410	www.plauen.de/de/tourismus/plauen-entdecken/kunst-kultur/rv/vogtlandmuseum.php	Di–So 11:00–17:00
+66	Galerie e. o. plauen	Nobelstraße 7-13		4935	1343	03741 291 2410
+78	Malzhaus	Alter Teich 9	Plauen	4925	1347	03741 15320	www.malzhaus.de
+8,19	Chirurgisch-Orthopädische Gemeinschaftspraxis	Straßberger Straße 10	Plauen	4933	1351	03741 280400
+28	Dipl.-Psych. Andreas Bernhagen	Klostermarkt 1	Plauen	4945	1367	03741384064	http://praxis-bernhagen.com
+54	Schwarzlichtminigolf N1 Plauen	Oberer Steinweg 10	Plauen	4944	1372		minigolf.n1-plauen.de	Mo zu; Di–Do 16:00–22:00; Fr–Sa 14:00–1:00; So 14:00–22:00; Feiertag geöffnet siehe Webseite
+53,61	Bowling N1 Plauen	Oberer Steinweg 10	Plauen	4944	1372		bowling.n1-plauen.de	Mo zu; Di–Do 16:00–22:00; Fr–Sa 14:00–1:00; So 14:00–22:00; Feiertag geöffnet siehe Webseite
+30	Heilpraktiker Günter Schröder	Pfortenstraße 21	Plauen	4928	1377
+66	Komturhof	Schulberg 2	Plauen	4932	1382	0176 62036244	www.komturhof.de	Mai–Sep letzter Sa im Monat 14:00–17:00
+66	Luftschutzmuseum Meyerhof			4946	1390	03741529426	http://www.alaunbergwerk-plauen.de
+40	Stadtbad Plauen	Hofer Straße 2	Plauen	4915	1401	03741 2815870	www.baeder-plauen.de/stadtbad	Mo, Di, Do, Fr 6:30–22:00; Mi, Sa 7:30–22:00; So 8:00–20:00
+37	Sauna im Stadtbad Plauen	Hofer Straße 2	Plauen	4917	1406	03741 2815870	www.baeder-plauen.de/saunalandschaft	Mo–So 9:00–22:00
+33	Clever fit	Trögerstraße 1		4920	1423
+66	Dampfmaschine der Hempelschen Fabrik			4851	1429
+50,51	Skatepark AREA 241			4933	1432	0178 5547158		Mo–So 14:00–19:00
+23	Ärztehaus Südvorstadt			4856	1449
+28	Dr. med. Sandra Weidhaas	Gebrüder-Lay-Straße 26	Plauen	4855	1450	03741 470965		Mo 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00
+24,31	Krankengymnastik- und Massagepraxis Klemet UG			4855	1450	03741 470966		Mo–Do 7:30–18:30; Fr 7:30–13:30
+0	Dr. medic L. Naftan	Gebrüder-Lay-Straße 26	Plauen	4855	1451	03741 470964		Mo, Do 8:00–12:00, 15:00–18:00; Di–Fr 8:00–12:00
+0	Dr. med Rainer Haubner	Gebrüder-Lay-Straße 26	Plauen	4855	1451	03741 470961		Mo–Fr 8:00–12:00; Di, Do 8:00–12:00, 15:00–18:00
+24	Physiotherapie Jörg Voigtmann	Gebrüder-Lay-Straße 28	Plauen	4864	1452	03741 3933358		Mo–Do 7:30–19:00; Fr 7:30–16:00; Feiertag zu
+77	Volkshochschule Plauen			4937	1458	03741 224425	www.vhs-vogtland.de
+39	Sporthalle Stresemannstraße			4942	1461
+1	Dr Frank Vogel			4878	1473
+38,41	Vereinsheim 1. FC Wacker Plauen	Alte Oelsnitzer Straße 3	Plauen	4851	1482
+39	1. FC Wacker Plauen			4852	1494
+45				4855	1500
+46				4851	1503
+22	Helios Vogtland-Klinikum Plauen	Röntgenstraße 2	Plauen	4911	1542	03741 490	www.helios-gesundheit.de/kliniken/plauen-vogtland-klinikum/
+60	Schützenverein Treffer	Schießstand		4942	1550	03741 445912	svtrefferplauen.de
+6	Augenarztpraxis Reusaer Waldhaus	Reusaer Waldhaus 1	Plauen	4868	1577
+34	Yoga für alle			4921	1581	03741 585908	www.yoga-fuer-alle-plauen.de
+66	Schaustickerei Plauener Spitze	Obstgartenweg 1	Plauen	4925	1582	03741443187	www.schaustickerei-plauen.de	Mo–Sa 10:00–17:00
+0	Dr. Medic Daniel Savin	Reusaer Straße 39	Plauen	4920	1596
+38,41	Sportplatz Lindentempel	Alte Reichenbacher Straße 40	Plauen	4942	1620	03741 443051	http://www.sg-stahlbau-plauen.com
+30	Naturheilkunde Wander			4913	1620	03741 4828150	www.naturheilpraxis-wander.de
+22	Klinik für Hautkrankheiten und Allergologie in Plauen			4890	1662
+39	Bike-Park-Trieb			4869	2818		http://bike-park-trieb.de
+23	Green Gesundheitszentrum	Lauterbacher Straße 16	Falkenstein/Vogtl.	4915	3426		green-vogtland.de
+13	Ambulantes Gastroenterologie-Zentrum	Winkelgasse 1	Ellefeld	4874	3916	03745 789770	http://www.mvz-vogtland.de
+0	Praxis für Allgemeinmedizin	Winkelgasse 1	Ellefeld	4875	3916	03745 789770
+67	Carlsturm			4863	4492
+67	Kommandohügel			4967	608
+39	1. FC Ranch	Querstraße 2	Plauen	4952	855
+50				4995	886
+67	Wasserturm Neundorf			4988	896
+24	Physioteam Jung	Schulstraße 23c	Plauen	4953	896	03741 391355	http://www.physioteam-jung.de	Mo–Fr 8:00–19:00; Sa, So, Feiertag zu
+67	Diabaskuppe am Eichhäuschen			4968	1033
+83	Vereinsheim Poppenmühle			4996	1183
+1	Dr. med. dent. Leif John	Neundorfer Straße 102	Plauen	4961	1192	03741 13 71 71
+64	Streichelzoo			4998	1204
+54	18-Loch-Minigolfanlage			4992	1239			Di–Fr 13:00–18:00; Sa–So 10:00–18:00
+65	Jumicar			4993	1243		http://www.freizeitanlageplauen.de	Di–Fr 13:00–18:00; Sa–So 10:00–18:00
+0	Dieter Bachmann	Neundorfer Straße 14	Plauen	4951	1308	03741 147628		Mo 7:30–11:30, 13:00–18:00; Di 7:30–11:30, 14:00–17:30; Mi 7:30–13:00; Do 7:30–11:30, 13:00–17:30; Fr 7:30–11:30
+0	Gemeinschaftspraxis Bachmann	Neundorfer Straße 14	Plauen	4952	1308	03741 147628		Mo–Do 7:30–12:00, 15:00–18:00; Fr 7:30–12:00
+23	Hermina Zbras	Neundorfer Straße 14	Plauen	4952	1308	03741 224482		Di, Do 13:00–18:00
+3	Kerstin Keller	Neundorfer Straße 14	Plauen	4952	1308	03741 226737		Mo, Mi, Do 8:00–13:00; Di 8:00–12:00, 14:00–18:00; Fr 8:00–12:00; Feiertag zu
+10	Tatjana Berger	Neundorfer Straße 14	Plauen	4951	1309	03741 300917		Mo 7:30–12:00, 14:00–17:00; Di 8:00–13:00, 15:00–19:00; Mi, Fr 7:30–12:00; Do 8:00–12:00, 13:00–16:00
+10	Frank Richter	Neundorfer Straße 14	Plauen	4952	1309	03741 276919		Mo 9:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00
+23	Brigitte Künzel-Mrotzek	Neundorfer Straße 14	Plauen	4952	1309	03741 223235		Mo 8:00–12:00, 14:00–18:00; Di 8:00–10:00, 14:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 13:30–15:00
+23	Constanze Rannacher	Neundorfer Straße 14	Plauen	4952	1309	03741 132106		Mo, Fr 8:00–12:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–12:00, 15:00–18:00; Feiertag zu
+1	Sarah Wild	Seminarstraße 7	Plauen	4951	1311	03741 220361	http://www.zahnarztpraxis-wild.de	Mo–Fr 8:00–12:30; Di, Do 8:00–12:30, 14:00–18:00; Feiertag zu
+12	Susanne Ziebuhr	Neundorfer Straße 14	Plauen	4951	1311	03741 276919		Mo 9:00–12:00, 14:00–19:00; Di 8:00–12:00, 14:00–16:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–17:00
+13	Ulrike Burkhardt	Neundorfer Straße 14	Plauen	4951	1311	03741 149654		Mo, Mi 7:00–13:00; Di, Do 7:00–13:00, 14:00–16:00; Fr 7:00–11:00
+17	Fernando Al Kassam	Neundorfer Straße 14	Plauen	4950	1312	03741 224482		Mo, Do 8:00–12:00, 13:00–15:00; Di, Mi 10:00–12:00, 13:00–16:00; Fr 8:00–12:00; Feiertag zu
+17	Hans-Jürgen Schuster	Neundorfer Straße 14	Plauen	4950	1312	03741 224482
+23	Alexander Podlubniy	Neundorfer Straße 14	Plauen	4951	1312	03741 224482
+6	Jakub Chmielowski	Neundorfer Straße 14	Plauen	4951	1312	03741 525430		Mo 7:00–12:00, 13:00–16:00; Di 7:00–12:00, 14:00–18:00; Mi 7:00–12:00; Do 7:00–11:00; Fr 7:00–13:00
+72	Vogtlandbibliothek			4951	1325	03741 2912422	www.vogtlandbibliothek.de	Mo–Fr 11:00–18:00; Di 11:00–19:00; Mi zu; Sa 9:00–12:00
+28	Susann Meischeider			4983	1344	03741 385696
+28	Annette Schneider			4983	1344	03741 499280
+79	Vogtlandtheater Plauen			4967	1349	03741 28134830	www.theater-plauen-zwickau.de
+78	Vogtlandkonservatorium "Clara Wieck"	Theaterplatz 4	Plauen	4973	1349
+1	Zahnarztpraxis Sarah Kubb	Reichsstraße 11	Plauen	4987	1350	03741 220361	http://www.zahnarztpraxis-kubb.de
+20		Herrenstraße 20	Plauen	4953	1352
+0	Dr. Guhl			4953	1352	03741 3841244		Mo–Mi 8:00–13:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–11:00
+66	Ewiges Leben			4986	1353		http://www.alaunbergwerk-plauen.de	Nach Vereinbarung
+0	Medizinisches Versorgungszentrum Allgemeinmedizin 2			4954	1353	03741 3841244		Mo–Mi 8:00–13:00; Do 8:00–12:00, 14:00–17:00; Fr 8:00–11:00
+8	Orthopädisches Gelenkzentrum Plauen	Bahnhofstraße 3	Plauen	4974	1358	03741 7194141	http://www.gelenkzentrum-plauen.de
+80	Capitol	Bahnhofstraße 33	Plauen	4998	1365	03741 1469050	www.capitol-plauen.de
+27,24	SPRECHFIT			4986	1367	03741 7104831	www.sprechfit-plauen.com	Mo–Do 8:00–18:00; Fr 8:00–14:00
+24,26	jojovita – Fachzentrum für Kindertherapie und Förderung	Klostermarkt 8	Plauen	4950	1368	03741 2896909	www.jojovita.de	Mo–Do 8:00–18:00; Fr 8:00–16:00; Feiertag zu
+33	Körperformen	Stresemannstraße 1	Plauen	4993	1372			Mo–Fr 9:00–19:00
+24	Thomas Fischer	Hradschin 1	Plauen	4969	1372	03741 280211	http://www.physiotherapie-plauen.info	Mo–Do 7:00–18:00; Fr 7:00–13:00; Sa, So, Feiertag zu
+5	Dr. med. Dana Ehrich & Wolfram Thiel	Hradschin 1	Plauen	4968	1373	03741 222940	hautarzt-plauen.de	Mo 9:00–13:00, 14:00–17:00; Di 8:00–12:00; Do 8:00–12:00, 13:00–17:00
+1	Ina Warthmann	Hradschin 1	Plauen	4968	1373	03741 719804	www.warthmann-plauen.de	Mo, Mi 8:00–12:00; Di, Do 8:00–12:00, 14:00–18:00; Fr 8:00–11:00 nach Vereinbarung; Sa, So, Feiertag zu
+1,2	Dr. Frank Orlob	Hradschin 1	Plauen	4969	1373	03741 2808040	www.kieferorthopaedie-orlob.de	Mo–Mi 7:00–12:00, 13:00–18:00; Do 7:00–12:00; Fr, Sa, So, Feiertag zu
+61	Sportsbar Polster			4986	1385			Mo–Do ab 13:00; Fr–So ab 10:00
+30,16	Anika Mehlis Beratung	Annenstraße 27	Plauen	4998	1401	0155 63583196	www.anika-mehlis-beratung.com
+1	Dr. med. dent. Alexandra Uhlemann	Julius-Fucik-Straße 10	Plauen	4966	1403	03741 222953	www.zahnarzt-uhlemann.com	Mo, Di 8:00–12:00, 13:30–18:00; Mi, Fr 8:00–13:00; Do 8:00–14:00
+33	Fit & Wellness Oase	Hammerstraße 54		4976	1454	03741 131437	http://www.fit-wellness-oase.de
+83	Vereinsheim	Liebigstraße 57	Plauen	4970	1510
+78	Festhalle Plauen	Äußere Reichenbacher Straße	Plauen	4960	1548		www.festhalle-plauen.de
+86	Festgelände Plauen			4952	1551			Veranstaltungsabhängig
+45				4998	1594
+86	Kinderklub "Fünfte"	Anton-Kraus-Straße 31	Plauen	4992	1616	03741 422778	www.kinderland-plauen.de/kinderklub-f%C3%BCnfte/
+86	Kinderklub "NO NAME"	Anton-Kraus-Straße 31	Plauen	4992	1618	03741 422778	www.kinderland-plauen.de/kinderklub-no-name/
+86	Kaleb	Anton-Kraus-Straße 31	Plauen	4992	1624	03741 224923	kaleb.de	Mo–Do 9:00–12:30, 13:00–17:00; Fr 9:00–12:30
+0	Dr. med. Laszlo Almasi	Anton-Kraus-Straße 10	Plauen	4993	1635	03741 4151561		Mo 7:00–12:00, 12:30–16:00; Di, Do 7:00–12:00, 12:30–17:30; Mi, Fr 7:00–12:00
+1	Dr. med. dent. Frank Oefler	Anton-Kraus-Straße 10	Plauen	4992	1635	03741 441069	www.zahnarzt-dr-oefler.de	Mo, Mi 8:00–12:00, 15:00–18:00; Di–Fr 8:00–12:00
+23	Ärztehaus	Anton-Kraus-Straße 10	Plauen	4992	1637
+86	Jugendclub Oase	Dr.-Karl-Gelbke-Straße 1	Plauen	4992	1649	03741 441096	www.jzoase.de
+86	Boxenstop			4989	1706		cvjm-joel.de	Mo–Fr ab 14:00
+46				4979	4332
+40	Waldbad Brunn			4984	4342
+67	Vogtlandblick			4989	4576

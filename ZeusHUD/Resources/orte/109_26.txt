@@ -1,0 +1,79 @@
+78	Groot Partie	Königsbarg 10	Insel Hiddensee	248	863
+68	Strand Schaprode			163	1632
+56	Reiterhof			216	2434
+38,41	SV Trent 1948 e.V.			214	2516
+1	Iwona Kuczynska	Dorfstraße 58a	Trent	200	2537
+23	Thomas Harnisch			213	2548	038309 1317		Mo–Fr 9:00–13:00; Di, Do 16:30–19:00
+64	Streichelzoo			171	4106
+66	Fischereimuseum "Lütt Partie"	Pluderbarg 7	Insel Hiddensee	274	867
+24	Physiotherapie Insel Aktiv	Schaulbarg 11	Insel Hiddensee	267	872
+44				473	1048
+67	Johann-Jacob-Grümbke Aussichtsturm			538	3361
+57	Surf und Segel Hiddensee	Norderende 163	Insel Hiddensee	700	1036	038300 60525	surfundsegelhiddensee.de	Mo–So 11:00–17:00
+0	Arztpraxis	Süderende 57	Insel Hiddensee	652	1036	038300 287	www.seebad-hiddensee.de/dienstleister/arztpraxis-dr-ulf-mueller/
+31	Ilka Kohn			697	1046	016091536336		Nach Vereinbarung
+66	Homunkulus Figurensammlung	Norderende 181	Insel Hiddensee	685	1050	038300 605 93	hiddenseebuehne.de/museum/
+72	Henni-Lehmann-Haus	Wiesenweg 2	Insel Hiddensee	690	1052			Mo, Mi, Fr 10:00–12:00
+79	Seebühne Hiddensee	Wallweg 2	Insel Hiddensee	675	1057	038300 60593	hiddenseebuehne.de
+36				702	1064
+80	Zeltkino	Achtern Diek 21	Insel Hiddensee	692	1068			Je nach Programm
+67	Alter Bessin			743	1446
+68	Hundebadestrand			705	4530
+46				688	4531
+52				684	4533
+39	Segel- und Surfschule Glowe	Am Kurplatz 1	Glowe	692	4584		www.segelschule-ruegen.com
+39	Sportplatz Glowe			674	4618
+68	Hauptstrand Glowe			715	4624
+46				679	4631
+45				680	4633
+46				720	4692
+44				723	4699
+56	Islandpferdehof Wittower Heide	An den Boddenwiesen 45		682	4701		http://islandpferdehof-wittower-heide.de	Mo–So 9:30–18:00
+23	Ostseeklinik Königshörn	Am Königshörn 14	Glowe	725	4719	038302 730	www.ostseeklinik.de
+36				732	4753
+45				677	4783
+54	Minigolf Glowe			698	4818			9:00–16:30
+46,44,41,45,48,34	Ostseehalle Glowe	Am Kliff 29	Glowe	704	4836
+66	Heimatmuseum	Kirchweg 1	Insel Hiddensee	848	1021		heimatmuseum-hiddensee.de	Jan–Apr: Mo–Sa 10:00–15:00; Mai–Dez: Mo–Sa 10:00–15:00
+66	Nationalparkhaus	Norderende 2	Insel Hiddensee	764	1035			Mo–Sa 10:00–16:00; Jan–März Mo–Sa 13:00–16:00; Nov–Dez Mo–Sa 10:00–15:00
+68	FKK-Strand			789	4197
+66	Gerhart-Hauptmann-Haus Hiddensee	Kirchweg 13	Insel Hiddensee	852	1039	038300 397	www.hauptmannhaus.de
+66	Eingangs- und Ausstellungspavillon			852	1047
+31	Inselmassage Hiddensee			854	1050
+78	Galerie am Hügel	Hügelweg 8	Insel Hiddensee	866	1058
+66	Eggert Gustavs Museum in der alten Schmiede			887	1099			Sep–Nov
+56	Pferdehof Neubauer	Leuchtturmweg 9	Insel Hiddensee	889	1114	01516 2515902	www.hiddensee-kutschfahrten.de	Mo–Sa 10:00–17:00
+67	Inselblick			946	1155
+44				926	1284
+67	Fliederberg			1004	1199
+39	Kitesurf-Factory	Wittower Straße 1-2	Breege	1102	3789		http://www.kitesurf-factory.de
+0	Dr. med. Holger Simon, FA für Allgemeinmedizin			1240	2920			Mo, Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00
+66	Heimatmuseum			1219	2950		heimatmuseum-wiek-ruegen.de	Bis auf weiteres geschlossen.
+79	Bühne am Park Juliusruh		Breege OT Juliusruh	1208	3738		breege.de
+45,46				1207	3746
+40	Schwimmbad			1159	3787			Mo–So 7:00–22:00
+52	Bouleplatz			1160	3801
+66	Marinehistorisches und Heimatmuseum			1312	2291		www.gemeinde-dranske.de/dranske/museum/
+57	Uni Surf Team Rügen	Am Ufer 14	Dranske	1272	2310
+57	Rügen Piraten			1274	2316	038391 89898	www.ruegen-piraten.de
+23	Sabine Kaffka			1305	2340	038391 8210
+74	Posaunenchor Altenkirchen			1350	3412
+0	Praktischer Arzt dipl. med Greschniok	Max-Reimann-Straße 2a	Altenkirchen	1364	3426			Mo–Fr 7:30–11:30, Mo, Do 16:00–18:00
+1	ZA Praxis Dr. Sabine Nave	Max-Reimann-Straße 4a	Altenkirchen	1367	3437
+39	FSV Altenkirchen e.V.			1359	3499
+56	Pferdezentrum Balance			1506	2856
+80	Ostseekino			1492	2870	038391439580	www.ostseekino.de/programm
+44				1624	2707
+44				1629	2724
+67	Bakenberg			1704	2817
+44				1702	2848
+44				1721	3054
+67	Nordblick Nonnevitz			1737	3135
+67	Aussicht m. Bank			1741	3241
+67	Rastplatz MS			1744	3276
+67	Fallada-Sicht			1817	4018
+67	Fotopoint			1774	4308
+66	Nebelsignalstation			1811	4324			Zu wegen Absturzgefahr der Steilküste
+67	Schinkelturm			1796	4325		kap-arkona.de/sehenswuerdigkeiten/tuerme/schinkelturm
+66	Seenotrettung			1805	4325			Mo–So, Feiertag 11:00–16:00
+67	Peilturm Kap Arkona			1774	4357		www.sallqa-pacha.de	Mo–So, Feiertag 10:02–17:58

@@ -51,6 +51,17 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private var pauseStart: Date?
     private var pauses: [DateInterval] = []
 
+    /// Rennen gegen sich selbst: gegen niemanden, den letzten Lauf oder die Bestzeit auf derselben Strecke
+    @Published var raceMode = RaceMode(rawValue: UserDefaults.standard.string(forKey: "run.race") ?? "") ?? .last {
+        didSet { UserDefaults.standard.set(raceMode.rawValue, forKey: "run.race") }
+    }
+    @Published private(set) var race: RaceStatus?
+    /// Die Strecke von damals, für die Karte
+    private(set) var raceLine: [CLLocation] = []
+    private var engine: RaceEngine?
+    private var past: [RacePast]?   // frühere Strecken, geladen beim Start und gebraucht beim ersten GPS-Punkt
+    private var moved: [Double] = []   // zu jedem Punkt von `route`: Sekunden in Bewegung seit dem Start
+
     override init() {
         super.init()
         lm.delegate = self
@@ -67,10 +78,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private func snapshot() {
         guard running, let s = start else { return }
         lastSnap = Date()
-        let id = sport.id, e = elapsed, k = kcal, m = meters, h = hr, r = route, sp = splits, l = shareLive, now = lastSnap
+        let id = sport.id, e = elapsed, k = kcal, m = meters, h = hr, r = route, mv = moved, sp = splits, l = shareLive, now = lastSnap
         WorkoutRescue.save(WorkoutRescue.gps) {
             ActiveWorkout(sport: id, start: s, savedAt: now, elapsed: e, kcal: k, meters: m, hr: h,
-                          route: r.map { ActiveWorkout.Point($0) }, splits: sp, live: l)
+                          route: zip(r, mv).map { ActiveWorkout.Point($0, s: $1) }, splits: sp, live: l)
         }
     }
 
@@ -97,6 +108,9 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         intervalText = ""; lastInterval = -2; afterPause = false; gpsInfo = "Suche GPS-Signal …"
         zoneNow = 0; zoneSince = Date(); zoneSaid = .distantPast; lastStatusMin = 0; lastHR = .distantPast; pauseStart = nil; pauses = []
         start = Date(); lastTick = Date(); lastSnap = Date()
+        endRace(); moved = []
+        // Bei Intervallen gibt der Plan das Tempo vor, dann kein Rennen
+        if raceMode != .off && intervals.isEmpty { RaceStore.load { [weak self] in self?.past = $0 } }
         running = true; paused = false
         lm.allowsBackgroundLocationUpdates = true
         lm.showsBackgroundLocationIndicator = true
@@ -128,6 +142,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         lastTick = Date()
         if lastTick.timeIntervalSince(lastSnap) >= WorkoutRescue.interval { snapshot() }
         showLive()
+        if let e = engine { show(e.view(elapsed)) }
         let bpm = bpmSource()
         if let b = bpm, lastTick.timeIntervalSince(lastHR) >= 5 { lastHR = lastTick; hr.append(Sample(t: lastTick, v: Double(b))) }
         if voiceZones, let b = bpm { coachZone(b) }
@@ -160,10 +175,12 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             let m = "\(Int(l.horizontalAccuracy.rounded())) m"
             gpsInfo = l.horizontalAccuracy < 30 ? "GPS gut (\(m))" : "GPS ungenau (\(m)), warte …"
         }
+        var raceSays: [String] = []
         for l in locs where l.horizontalAccuracy >= 0 && l.horizontalAccuracy < 30 && Date().timeIntervalSince(l.timestamp) < 10 {
             if let prev = route.last, !afterPause { meters += l.distance(from: prev) }
             afterPause = false
             route.append(l)
+            if let t = raceStep(l) { raceSays.append(t) }
         }
         if shareLive, let l = route.last, Date().timeIntervalSince(lastLive) > 15, let s = start {
             lastLive = Date()
@@ -174,9 +191,52 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         if km > splits.count {
             let t = elapsed - lastSplitAt
             splits.append(t); lastSplitAt = elapsed
-            if voiceZones { say("Kilometer \(km). Zeit für diesen Kilometer: \(Int(t) / 60) Minuten \(Int(t) % 60) Sekunden." + (bpmSource().map { " Puls \($0)." } ?? "")) }
+            if voiceZones { say("Kilometer \(km). Zeit für diesen Kilometer: \(Int(t) / 60) Minuten \(Int(t) % 60) Sekunden." + (bpmSource().map { " Puls \($0)." } ?? "")
+                                + (raceSays.isEmpty ? engine?.extra(moved.last ?? elapsed) ?? "" : "")) }
         }
+        if voiceZones { raceSays.forEach(say) }
     }
+
+    /// Neuer GPS-Punkt fürs Rennen, gibt die Ansage dazu zurück. Im Hintergrund liefert iOS auch mehrere Punkte auf einmal, deshalb zählt die Uhrzeit des Punkts.
+    private func raceStep(_ l: CLLocation) -> String? {
+        let now = Date(), sec = max(moved.last ?? 0, elapsed + now.timeIntervalSince(lastTick) - max(0, now.timeIntervalSince(l.timestamp)))
+        moved.append(sec)
+        let p = RacePoint(l)
+        if engine == nil, let list = past { engine = RaceEngine(RacePast.near(list, sport: sport.id, p), raceMode); past = nil }
+        guard let e = engine else { return nil }
+        let text = e.point(p, sec: sec, meters: meters)
+        show(e.view(sec))
+        return text
+    }
+    private func show(_ v: RaceStatus) {
+        if v.track !== race?.track { raceLine = v.track?.line.map { CLLocation(latitude: $0.lat, longitude: $0.lon) } ?? [] }
+        race = v
+    }
+    private func endRace() { engine = nil; past = nil; race = nil; raceLine = [] }
+
+    #if targetEnvironment(simulator)
+    /// Beispiel für die Bildschirmfotos: gut die Hälfte einer Runde, etwas schneller als beim letzten Mal
+    func demoRace() {
+        func at(_ m: Double) -> CLLocation {
+            let a: Double = m / 380
+            let lat: Double = 52.5145 + 0.0034 * sin(a)
+            let wave: Double = 0.0008 * sin(3 * a)
+            let lon: Double = 13.3501 + 0.0056 * cos(a) + wave
+            return CLLocation(coordinate: CLLocationCoordinate2D(latitude: lat, longitude: lon), altitude: 38, horizontalAccuracy: 5, verticalAccuracy: 5,
+                              timestamp: Date(timeIntervalSince1970: 1_797_764_400 + m / 3))
+        }
+        let old = stride(from: 0.0, through: 2350, by: 9).map { m in RacePoint(at(m), s: m / 2.8) }
+        let e = RaceEngine([RaceTrack(id: 1_797_764_400_000, route: old)].compactMap { $0 }, .last)
+        running = true; route = []; moved = []; engine = e; gpsInfo = "GPS gut (5 m)"
+        for m in stride(from: 0.0, through: 1420, by: 9) {
+            let l = at(m); route.append(l); moved.append(m / 2.9)
+            _ = e.point(RacePoint(l), sec: m / 2.9, meters: m)
+            meters = m; elapsed = m / 2.9
+        }
+        splits = [345]
+        show(e.view(elapsed))
+    }
+    #endif
 
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
         authDenied = m.authorizationStatus == .denied || m.authorizationStatus == .restricted
@@ -209,7 +269,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         guard running else { return }
         stopRecording()
         WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false)
-        route = []; start = nil; result = "Verworfen."
+        route = []; moved = []; start = nil; result = "Verworfen."
+        endRace()
     }
 
     private func stopRecording() {
@@ -226,6 +287,8 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
         stopRecording()
         guard let s = start, elapsed > 30 else { WorkoutRescue.clear(WorkoutRescue.gps); LiveWorkout.gps.end(saved: false); result = "Zu kurz, nicht gespeichert."; return }
         let end = Date(), dist = meters, energy = kcal, pts = route, samples = hr, k = sport, secs = elapsed, breaks = pauses
+        let track = zip(route, moved).map { RacePoint($0, s: $1) }, won = engine?.summary
+        endRace()
         let off = breaks.reduce(0) { $0 + $1.duration }
         // Eine Einheit aus dem Plan zählt erst ab 80 % der geplanten Zeit, ohne Intervalle ab 10 Minuten
         let planned = Double(intervals.reduce(0) { $0 + $1.1 }), done = secs >= (planned > 0 ? planned * 0.8 : 600)
@@ -238,9 +301,12 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             let hrs = samples.map(\.v)
             let avg = hrs.isEmpty ? nil : hrs.reduce(0, +) / Double(hrs.count)
             WorkoutLog.add(kind: k.id, start: s, end: end, kcal: energy, meters: dist, avgHR: avg, maxHR: hrs.max(), paused: off)
+            WeekStories.keep(pts.map { ($0.coordinate.latitude, $0.coordinate.longitude) }, of: s)
+            RaceStore.add(start: s, sport: k.id, route: track)
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)
             var text = String(format: "Gespeichert: %.2f km, %d min, %d kcal", locale: german, dist / 1000, Int(secs / 60), Int(energy))
+            if let won { text += "\n" + won }
             if let save = self.onSaved { if done { save() } else { text += "\nPlan-Einheit noch nicht erledigt (zu kurz)." } }
             if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
                 if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
@@ -273,9 +339,10 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     }
 }
 
-/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“
-func spokenTime(_ s: Int) -> String {
-    s == 60 ? "eine Minute" : s % 60 == 0 ? "\(s / 60) Minuten" : s > 60 ? "\(s / 60 == 1 ? "eine Minute" : "\(s / 60) Minuten") \(s % 60)" : "\(s) Sekunden"
+/// Zeit zum Vorlesen: „45 Sekunden“, „eine Minute“, „2 Minuten 30“, ab 10 Minuten ohne Sekunden
+func spokenTime(_ secs: Int) -> String {
+    let s = secs >= 600 ? (secs + 30) / 60 * 60 : secs, m = s / 60, r = s % 60
+    return m == 0 ? "\(r) Sekunden" : (m == 1 ? "eine Minute" : "\(m) Minuten") + (r > 0 ? " \(r)" : "")
 }
 
 func paceText(_ secPerKm: Double?) -> String {
@@ -290,6 +357,8 @@ struct RouteMap: UIViewRepresentable {
     var guide: [CLLocation] = []     // Route zum Nachlaufen (grau) oder Vorschau
     var follow = true
     var radar = false
+    /// Rennen gegen sich selbst: hier war man damals gerade
+    var ghost: RacePoint?
     func makeUIView(context: Context) -> MKMapView {
         let m = MKMapView()
         m.delegate = context.coordinator
@@ -302,6 +371,7 @@ struct RouteMap: UIViewRepresentable {
     func updateUIView(_ m: MKMapView, context: Context) {
         context.coordinator.color = color
         context.coordinator.setRadar(radar)
+        context.coordinator.setGhost(ghost)
         m.removeOverlays(m.overlays.filter { $0 is MKPolyline })
         let g = guide.map(\.coordinate)
         if g.count > 1 {
@@ -322,6 +392,29 @@ struct RouteMap: UIViewRepresentable {
         weak var map: MKMapView?
         private var radarOverlay: RadarOverlay?
         private var timer: Timer?
+        private var ghost: MKPointAnnotation?
+
+        func setGhost(_ p: RacePoint?) {
+            guard let p else {
+                if let g = ghost { map?.removeAnnotation(g); ghost = nil }
+                return
+            }
+            let at = CLLocationCoordinate2D(latitude: p.lat, longitude: p.lon)
+            if let g = ghost { g.coordinate = at; return }
+            let g = MKPointAnnotation()
+            g.coordinate = at; g.title = "Dein früheres Ich"
+            map?.addAnnotation(g); ghost = g
+        }
+        func mapView(_ m: MKMapView, viewFor a: MKAnnotation) -> MKAnnotationView? {
+            guard a is MKPointAnnotation else { return nil }
+            let v = m.dequeueReusableAnnotationView(withIdentifier: "ghost") ?? MKAnnotationView(annotation: a, reuseIdentifier: "ghost")
+            v.annotation = a
+            v.frame = CGRect(x: 0, y: 0, width: 18, height: 18)
+            v.backgroundColor = .white
+            v.layer.cornerRadius = 9; v.layer.borderWidth = 4
+            v.layer.borderColor = UIColor(red: 1, green: 0.70, blue: 0.24, alpha: 1).cgColor
+            return v
+        }
 
         /// Regenradar an/aus; solange es an ist, alle 5 Minuten neu laden
         func setRadar(_ on: Bool) {
@@ -380,17 +473,19 @@ struct RunView: View {
                     Button(run.running ? "Minimieren" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
                 }
                 if let f = follow { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
-                RouteMap(route: run.route, color: UIColor(pal.accent), guide: followPoints, radar: radar)
+                RouteMap(route: run.route, color: UIColor(pal.accent), guide: guide, radar: radar, ghost: ghost)
                     .frame(height: 260)
                     .clipShape(ChamferShape())
                     .overlay(ChamferShape().stroke(pal.accent.opacity(0.4), lineWidth: 1))
                 RadarBar()
+                if run.running && run.raceMode != .off && run.intervals.isEmpty { RaceCard() }
                 if let p = plan { Text(p.title).font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                 if !run.intervalText.isEmpty { Text(run.intervalText).font(HUDFont.display(16)).foregroundColor(Palette.green) }
                 stats
                 if run.running && !run.gpsInfo.isEmpty { Text(run.gpsInfo).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
                 if !run.running && plan == nil && follow == nil { kindPicker }
                 if !run.running { WeatherCard(sport: run.sport) }
+                if !run.running && plan?.intervals.isEmpty ?? true { RaceCard() }
                 options
                 controls
                 if !run.result.isEmpty { Text(run.result).font(HUDFont.body(15)).foregroundColor(Palette.green).multilineTextAlignment(.center) }
@@ -415,6 +510,13 @@ struct RunView: View {
         .sheet(isPresented: $sharing) {
             ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }
+    }
+
+    /// Beim Rennen gegen sich selbst liegt die Strecke von damals auf der Karte
+    private var guide: [CLLocation] { followPoints.isEmpty && run.running ? run.raceLine : followPoints }
+    private var ghost: RacePoint? {
+        guard run.running, let v = run.race, v.state == .race else { return nil }
+        return v.ghost
     }
 
     private var stats: some View {

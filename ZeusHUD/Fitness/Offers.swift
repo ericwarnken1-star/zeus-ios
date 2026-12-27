@@ -181,6 +181,7 @@ final class Offers: ObservableObject {
     /// Offizielle Seiten der Märkte mit ihrem Prospekt
     static let pages = [
         "Aldi Nord": "https://www.aldi-nord.de/angebote.html", "Aldi Süd": "https://www.aldi-sued.de/angebote", "Edeka": "https://www.edeka.de/",
+        "Kaufland": "https://filiale.kaufland.de/prospekte.html", "Lidl": "https://www.lidl.de/c/online-prospekte/s10005610",
         "Netto Marken-Discount": "https://www.netto-online.de/ueber-netto/Online-Prospekte.chtm", "Norma": "https://www.norma-online.de/de/angebote/onlineprospekt/",
         "Penny": "https://www.penny.de/angebote", "Rewe": "https://www.rewe.de/angebote/nationale-angebote/",
     ]

@@ -26,6 +26,9 @@ final class Cloud: ObservableObject {
     @Published var lastSync: Date? = Keychain.load().flatMap { UserDefaults.standard.object(forKey: "cloud.lastSync.\($0.userID)") as? Date }
 
     var loggedIn: Bool { session != nil }
+    /// Die letzte Abfrage kam nicht durch. Leere Listen sagen dann das statt „Noch nichts da“.
+    @Published private(set) var unreachable = false
+    private func reached(_ ok: Bool, _ path: String) { if path.hasPrefix("/rest"), unreachable == ok { unreachable = !ok } }
 
     /// Vorher war ein anderes Konto angemeldet: erst fragen, ob ältere Daten von diesem iPhone in das neue Konto sollen
     @Published var accountSwitch = false
@@ -69,9 +72,11 @@ final class Cloud: ObservableObject {
         r.httpBody = body
         let data: Data, resp: URLResponse
         do { (data, resp) = try await URLSession.shared.data(for: r) } catch let e as URLError where e.code != .cancelled {
+            reached(false, path)
             throw CloudError(message: e.code == .timedOut ? "Der Server antwortet gerade nicht. Bitte später noch einmal versuchen." : "Keine Verbindung zum Server. Ist Internet an?")
         }
         let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        reached(code < 500, path)
         guard (200..<300).contains(code) else {
             let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
             let msg = (obj?["error"] as? String) ?? (obj?["msg"] as? String) ?? (obj?["error_description"] as? String)
@@ -293,7 +298,8 @@ final class Cloud: ObservableObject {
             let steps: [[String: Any]] = h.steps.filter { $0.t > since }.map { ["t": self.ts($0.t), "seconds": $0.seconds, "steps": $0.steps, "meters": $0.meters, "kcal": $0.kcal] }
             let sleep: [[String: Any]] = h.sleep.filter { $0.end > since }.map { ["start_at": self.ts($0.start), "end_at": self.ts($0.end), "stage": $0.stage.rawValue] }
             // Trainings, deren Hochladen beim Beenden nicht geklappt hat (z. B. ohne Netz)
-            let trainings = WorkoutLog.all().filter { $0.end > since }.map {
+            // Nachgetragene liegen oft weiter zurück und sind nur wenige: immer mitschicken
+            let trainings = WorkoutLog.all().filter { $0.end > since || ($0.manual == true && $0.end > floor) }.map {
                 self.row(kind: $0.kind, start: $0.start, end: $0.end, seconds: $0.seconds, kcal: $0.kcal, avgHR: $0.avgHR.map { Int($0) }, maxHR: $0.maxHR.map { Int($0) }, meters: $0.meters)
             }
             try await self.upsert("health_samples", conflict: "user_id,kind,t", rows: samples)
@@ -311,6 +317,13 @@ final class Cloud: ObservableObject {
         guard loggedIn, uploadPaid, Consent.shared.allowsUpload() else { return }
         let r = row(kind: kind, start: start, end: end, seconds: seconds ?? end.timeIntervalSince(start), kcal: kcal, avgHR: avgHR, maxHR: maxHR, meters: meters)
         Task { try? await upsert("workouts", conflict: "user_id,client_id", rows: [r]) }
+    }
+
+    /// Von Hand eingetragenes Training auch auf dem Server und im Feed löschen
+    func deleteWorkout(kind: String, start: Date) {
+        guard let me = session?.userID else { return }
+        let id = "\(kind)-\(Int(start.timeIntervalSince1970))"
+        Task { for t in ["workouts", "feed_posts"] { _ = try? await raw("/rest/v1/\(t)?user_id=eq.\(me)&client_id=eq.\(id)", method: "DELETE") } }
     }
 
     /// `seconds`: Trainingszeit ohne Pausen

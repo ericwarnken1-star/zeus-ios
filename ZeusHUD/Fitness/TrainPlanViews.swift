@@ -30,7 +30,8 @@ private func areaColor(_ area: String) -> Color {
 }
 private func zoneColor(_ z: Int) -> Color { [Hue.water, Hue.distance, Hue.level, Hue.steps, Hue.pulse][min(4, max(0, z - 1))] }
 private func clock(_ s: Int) -> String { String(format: "%d:%02d", s / 60, s % 60) }
-private func length(_ s: Int) -> String { s % 60 == 0 ? "\(s / 60) min" : s < 60 ? "\(s) s" : clock(s) + " min" }
+/// Ab 10 Minuten zählen keine Sekunden mehr
+private func length(_ s: Int) -> String { s % 60 == 0 || s >= 600 ? "\((s + 30) / 60) min" : s < 60 ? "\(s) s" : clock(s) + " min" }
 
 /// Eine Einheit in einer Woche, zum Öffnen
 struct TrainDay: Identifiable, Hashable { let week: Int; let day: Int; var id: String { "\(week).\(day)" } }
@@ -55,8 +56,10 @@ struct TrainPlanCard: View {
     @EnvironmentObject private var w: WatchManager
     @ObservedObject private var train = TrainPlans.shared
     @ObservedObject private var plans = Plans.shared
+    @ObservedObject private var tune = TuneStore.shared
     @Environment(\.palette) private var pal
     @State private var day: TrainDay?
+    @State private var hint: Tune.Hint?
     var leave: () -> Void = {}
 
     var body: some View {
@@ -67,7 +70,12 @@ struct TrainPlanCard: View {
                 if train.busy == "plan" { HeroLine(text: "Die KI stellt gerade deinen Plan zusammen …") }
                 else if p == nil { HeroLine(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht: Die KI baut deinen Plan für 58 Ziele, von Bodybuilding bis Halbmarathon.") }
                 else if over { HeroLine(text: "Dein Plan ist vorbei. Zeit für einen neuen.") }
-                else if let n { HeroLine(text: when(n.date ?? Date()), dim: true); HeroLine(text: n.title) }
+                else if let n {
+                    HeroLine(text: when(n.date ?? Date()), dim: true); HeroLine(text: n.title)
+                    if let hint, tune.trainingOn, let p, (n.date ?? Date()) <= Date(), case .guided(let week, let d) = n.kind {
+                        HeroLine(text: Tune.cardHint(hint, easy: TrainRules.session(p, week, d)?.hard == "leicht"), dim: true)
+                    }
+                }
                 else if plans.activeID != "kt" { HeroLine(text: "Dein Plan wartet. Du kannst ihn jederzeit fortsetzen.") }
                 else { HeroLine(text: "Plan geschafft! Such dir den nächsten aus.") }
                 if let n, case .guided(let week, let d) = n.kind, train.busy.isEmpty, !over {
@@ -76,6 +84,7 @@ struct TrainPlanCard: View {
                 Button(p == nil ? "Plan erstellen" : "Plan ansehen") { leave(); Router.shared.open(.kiplan) }.buttonStyle(HeroButtonStyle(quiet: n != nil && !over))
             }
         }
+        .tuneHint($hint)
         .sheet(item: $day) { TrainDayView(ref: $0).environmentObject(w).environment(\.palette, pal) }
     }
     private func when(_ d: Date) -> String {
@@ -187,9 +196,12 @@ struct TrainDayView: View {
     @ObservedObject private var run = TrainRun.shared
     @Environment(\.palette) private var pal
     @Environment(\.dismiss) private var dismiss
-    @State private var light = false
-    @State private var readiness: Int?
+    @ObservedObject private var tune = TuneStore.shared
+    /// Selbst umgestellt. Sonst ist nach einer schlechten Nacht die leichte Fassung voreingestellt.
+    @State private var choice: Bool?
+    @State private var hint: Tune.Hint?
     @State private var player = false
+    @State private var taken = false
     @State private var gps: PlanSession?
     @State private var exercise: Exercise?
 
@@ -204,15 +216,23 @@ struct TrainDayView: View {
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
         }
-        .onAppear {
-            guard readiness == nil, let p = train.plan, Calendar.current.isDateInToday(TrainRules.date(p, ref.week, ref.day)) else { return }
-            readiness = Recovery.today(w).readiness
-            if let r = readiness, r < 34 { light = true }
-        }
-        .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(item: $gps) { RunView(plan: $0).environmentObject(w).environment(\.palette, pal) }
+        .tuneHint($hint)
+        .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $gps) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
+        .alert("Es läuft schon ein Training", isPresented: $taken) { Button("OK", role: .cancel) {} } message: { Text("Beende es zuerst, dann kannst du diese Einheit starten.") }
     }
+
+    /// Läuft schon etwas anderes, wird es weder verworfen noch doppelt gezählt
+    private func play(_ key: String) { if (run.started && run.key != key) || RunSession.shared.running { taken = true } else { player = true } }
+
+    /// Gilt für die heutige oder eine offene Einheit
+    private var now: Tune.Hint? {
+        guard tune.trainingOn, let p = train.plan, TrainRules.date(p, ref.week, ref.day) <= Date(), !plans.done.contains(TrainPlans.key(p, ref.week, ref.day)) else { return nil }
+        return hint
+    }
+    private var easy: Bool { train.plan.flatMap { TrainRules.session($0, ref.week, ref.day) }?.hard == "leicht" }
+    private var light: Bool { choice ?? (now != nil && !easy) }
 
     private func header(_ t: String) -> some View {
         HStack {
@@ -234,15 +254,15 @@ struct TrainDayView: View {
                 if !s.why.isEmpty { HeroLine(text: s.why) }
                 if s.gps {
                     Button("GPS-Training starten") { gps = TrainPlans.planSession(p, s, ref.week, light: light) }.buttonStyle(HeroButtonStyle())
-                    if !s.blocks.isEmpty { Button("Danach dehnen") { player = true }.buttonStyle(HeroButtonStyle(quiet: true)) }
+                    if !s.blocks.isEmpty { Button("Danach dehnen") { play(key) }.buttonStyle(HeroButtonStyle(quiet: true)) }
                 } else {
-                    Button(run.key == key && run.started ? "Weitermachen" : "Training starten") { player = true }.buttonStyle(HeroButtonStyle())
+                    Button(run.key == key && run.started ? "Weitermachen" : "Training starten") { play(key) }.buttonStyle(HeroButtonStyle())
                 }
             }
         }
         if done { MealNote(text: "Erledigt. Stark!", color: Palette.green, size: 15) }
-        if let r = readiness, r < 34 { MealNote(text: "Deine Tagesform ist niedrig (\(r)). Die leichte Fassung ist schon eingestellt, Pause machen ist auch gut.", color: Palette.amber, size: 15) }
-        Toggle(isOn: $light) { Text("Leichte Fassung: kürzer und lockerer").font(HUDFont.body(16)).foregroundColor(Palette.text) }.tint(pal.accent)
+        if let h = now { TuneNote(title: h.title, text: Tune.planHint(h, easy: easy)) }
+        Toggle(isOn: Binding(get: { light }, set: { choice = $0 })) { Text("Leichte Fassung: kürzer und lockerer").font(HUDFont.body(16)).foregroundColor(Palette.text) }.tint(pal.accent)
         if !train.error.isEmpty { MealNote(text: train.error, color: Palette.amber, size: 15) }
         if !iv.isEmpty { cardio(s, iv) }
         ForEach(Array(s.blocks.enumerated()), id: \.offset) { _, b in
@@ -318,7 +338,8 @@ private struct BlockPanel: View {
                             ExerciseStill(id: i.ex).frame(width: 56)
                             VStack(alignment: .leading, spacing: 1) {
                                 Text(e.name).font(HUDFont.body(16)).foregroundColor(Palette.text).multilineTextAlignment(.leading)
-                                Text(e.muscles).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
+                                // Beim Atmen arbeitet kein bestimmter Muskel, dort steht der Zweck
+                                Text(e.muscles.count > 1 ? e.muscles : e.purpose).font(HUDFont.body(13)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
                             }
                             Spacer(minLength: 0)
                             Text(amount(i)).font(HUDFont.body(15)).foregroundColor(Palette.text).multilineTextAlignment(.trailing)
@@ -379,7 +400,7 @@ private struct HowTo: View {
     var body: some View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
-                Label2(text: exercise.muscles)
+                if exercise.muscles.count > 1 { Label2(text: exercise.muscles) }
                 MealNote(text: exercise.purpose, color: Palette.green, size: 15)
                 ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in MealNote(text: "\(i + 1). \(s)", color: Palette.text, size: 16) }
                 if !exercise.tip.isEmpty { MealNote(text: exercise.tip, color: Palette.amber, size: 15) }

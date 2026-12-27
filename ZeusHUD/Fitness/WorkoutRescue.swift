@@ -6,7 +6,10 @@ struct ActiveWorkout: Codable {
     struct Point: Codable {
         var lat, lon, alt, hAcc, vAcc, course, speed: Double
         var t: Date
-        init(_ l: CLLocation) {
+        /// Sekunden in Bewegung seit dem Start (fehlt bei älteren Zwischenständen)
+        var s: Double?
+        init(_ l: CLLocation, s: Double? = nil) {
+            self.s = s
             lat = l.coordinate.latitude; lon = l.coordinate.longitude; alt = l.altitude
             hAcc = l.horizontalAccuracy; vAcc = l.verticalAccuracy; course = l.course; speed = l.speed; t = l.timestamp
         }
@@ -63,7 +66,11 @@ enum WorkoutRescue {
         WorkoutLog.add(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters, avgHR: average(hrs), maxHR: hrs.max(), paused: a.paused ?? 0)
         Badges.shared.record(.workout)
         XP.shared.workout(minutes: a.elapsed / 60, meters: a.meters ?? 0)
-        if name == gps { Records.shared.noteRun(meters: a.meters ?? 0, seconds: a.elapsed, splits: a.splits) }
+        if name == gps {
+            WeekStories.keep(a.route.map { ($0.lat, $0.lon) }, of: a.start)
+            Records.shared.noteRun(meters: a.meters ?? 0, seconds: a.elapsed, splits: a.splits)
+            RaceStore.add(start: a.start, sport: a.sport, route: a.route.map { RacePoint($0.location, s: $0.s) })
+        }
         let dist = a.meters.map { String(format: "%.2f km, ", locale: german, $0 / 1000) } ?? ""
         let text = "\(sp.name): \(dist)\(Int(a.elapsed / 60)) min. DigiFit wurde währenddessen beendet, gespeichert ist der letzte Zwischenstand."
         Notifier.shared.post("Training gerettet", text, id: "rescue")

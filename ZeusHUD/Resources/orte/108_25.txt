@@ -1,0 +1,193 @@
+44				155	997
+66	Troposphärenfunkstation "Bunker Eichenthal"	Eichenthaler Weg 7	Lindholz	619	2239	038320649866	www.bunker-302.de
+67	Beobachtungsturm			589	2322
+38,41	SV 1950 Gransebieth			653	3799
+46				832	1713
+68	Rasthof am See			782	2253
+66	Schulmuseum im Trebeltal	Kirch Baggendorf 24a	Gransebieth	836	4095	038334 81273	http://schulmuseum.net/im-Trebeltal	Nach Vereinbarung
+24	Dajana Werner	Kirch Baggendorf 43	Gransebieth	783	4095	038334 669 810		Mo–Do 8:00–12:00, 14:00–16:00; Fr 8:00–14:00
+29	Fußvollendet	Kirch Baggendorf 31	Gransebieth	816	4186	038334 139902	http://fussvollendet.com	Nach Vereinbarung
+67	Kronsberg			903	2439
+23	Arztpraxis Töllner Heike Dipl.-Med.	Neubaustraße 29	Tribsees	944	2558
+0,10	Hausarztpraxis Tribsees	Paßtrift 19	Tribsees	894	2571	038320 448	hausarztpraxis-tribsees.de
+1	Zahnarztpraxis Nicole Cyliax-Laubinger	Verbindungsweg 37	Tribsees	899	2582	038320 262	www.zahnarztpraxis-cyliax.de	Mo–Fr 8:00–12:00, Di 13:00–18:00, Do 13:00–18:00
+23	Dr. Ala Michaelis			948	2586		www.dr-ala-michaelis.de
+45				909	2612
+79	Freilichtbühne Tribsees			949	2723
+40	Freibad Kirch-Baggendorf	Kirch Baggendorf 13a	Gransebieth	876	4079	038229 710		Jun–Aug: Mo–So 12:00–19:00; Schulferien 11:00–19:00
+66	Mühlentor			953	2541
+39	Sportgemeinschaft Wöpkendorf			1103	207
+22	MEDIAN Klinik Bad Sülze	Kastanienallee 1	Bad Sülze	1127	1530		www.median-kliniken.de/de/median-klinik-bad-suelze/
+66	Salzmuseum	Saline 9	Bad Sülze	1126	1618		www.salzmuseum-badsuelze.de	Di–Fr 14:00–16:00; So 14:00–16:00
+64	Vogelpark Marlow			1431	699	038221265	vogelpark-marlow.de	Mo–So 10:00–17:00
+46				1465	698
+1	Thürkow			1524	706
+23	Dr. Eska			1542	732		www.arztpraxis-dr-eska.de/allgemeinmedizin-bad-suelze.html
+74	Posaunenchor Semlow-Eixen			1612	2219
+53	Kegelbahn Landgasthof Schmugglerkrug	Barther Straße 1		1622	2235
+57	Wasserwanderrastplatz Marlow			1658	908		www.kanuverleih-marlow.info
+66	Schwalbenhaus	Wurthstraße 3	Franzburg	1875	3763
+46				1900	3807
+40	Freibad Franzburg			1897	3813
+79	Theaterscheune	Am Markt 11	Richtenberg	2015	3862
+79	Freilichtbühne			2440	4017
+56	Ländlicher Reitverein Langenhanshagen Sitz Trinwillershagen			2501	1231
+45				2697	3066
+50				2696	3071
+38	Vereinsheim	Straße der Jugend 32	Velgast	2704	3082
+23	Dipl.Med. Pfennig	Ernst-Thälmann-Straße 17a	Velgast	2731	3092
+40,68	Badestelle Pütte			2915	4880			Immer offen
+66	Kranichmuseum			3006	469
+50				3042	4676
+0	Dr. med. Per-Hendrik Lange	Schwarzer Weg 7	Pantelitz	3015	4710		www.adipositas-stralsund.de
+1	Zahnarzt Teichmann			3120	1	038223 300 73
+23	Dipl.-Med. Möller	Schwarzer Weg 4	Niepars	3135	4255	038321 60066		Mo, Mi, Fr 8:00–12:00; Di, Do 14:00–18:00
+72	Bücherturm	Friedensstraße 19	Niepars	3143	4264
+56	Pferdehof Kranichweide			3208	518
+67	Kranichbeobachtungsstation			3378	2932
+46				3381	4419
+39	Sporthalle Barth-Süd			3515	2194
+26	Praxis für Ergotherapie Busch-Göckelmann	Erich-Weinert-Straße 4a	Barth	3543	2212	038231 772086
+45				3516	2213
+0	Fachärztin für Allgemeinmedizin	Bertolt-Brecht-Straße 6	Barth	3528	2222	038231 2531
+24	Praxis für Physiotherapie Borowski	Douzettestraße 61	Barth	3627	2150	038231 83735
+5	Dr. med. Klaus-Dieter Ziems			3617	2151	038231 3348		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+7	Dr. Ilona Ziems	Mastweg 52	Barth	3617	2151	038231 3347		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+1	Dr. Lange	Mastweg 48	Barth	3618	2152	038231 3214		Mo–Fr 8:00–12:00, Mo 14:00–18:00, Di, Do 14:00–17:00
+24	Physiotherapie Tanneberger & Wendt			3569	2195			Mo–Do 6:30–12:00, 12:30–18:00; Fr 6:30–12:00
+1	Zahnarztpraxis Bremer	Blaue Wiese 4	Barth	3567	2202	038231 3130	zahnarzt-bremer.de	Mo, Do 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 13:30–16:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+15,16,17	Praxis für Neurologie und Psychiatrie Neumann	Blaue Wiese 4	Barth	3567	2203	038231 82727		Mo, Do 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–16:00; Mi, Fr 8:00–12:00
+3	Frauenarztpraxis Wieneke	Blaue Wiese 4	Barth	3567	2203	038231 3110	www.frauenarztpraxis-barth.de	Mo 8:00–12:00; Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–17:00; Fr 8:00–12:00
+10	Praxis für Innere Medizin Neumann	Blaue Wiese 4	Barth	3567	2204	038231 3364		Mo, Do 8:00–12:00, 15:00–18:00; Di–Fr 8:00–12:00
+24	Physiotherapie Ulrike Brauer			3567	2204	038231 77951		Nach Vereinbarung
+33	Balanx Fitness	Chausseestraße 51	Barth	3568	2242	0381 7683510	www.balanxfitness.de/barth	Immer offen
+1	Zahnarzt Ingo Holst			3643	2249	038231 2316
+1	Anne Heyden			3636	2262	038231 80835		Mo–Fr 8:00–12:00; Mo, Mi, Do 14:30–18:00
+78	Freilichtbühne			3589	2268
+24	Praxis für Physiotherapie Knop	Sundische Straße 16	Barth	3640	2268	038231 83399	http://www.physiotherapie-barth.net
+1	Zahnarztpraxis Gonsiorek	Bahnhofstraße 1	Barth	3636	2271	038231 2232		Mo–Do 7:30–12:00, 14:00–18:00; Fr 7:30–12:00
+66	Bibelzentrum Barth	Sundische Straße 52	Barth	3621	2304	038231 776 62	www.bibelzentrum-barth.de	Di–Sa 10:00–18:00; So 12:00–18:00
+45				3645	2367
+44				3711	696
+44				3702	1948
+45	Basketballfeld			3711	1953
+23	Gesundheitspraxis Anders	Schwalbenweg 11	Barth	3696	1971	03823 1663161	gesundheitspraxis-craemer.de
+50				3714	2032
+39	Vineta Sportarena	Gewerbegebiet am Betonwerk 2	Barth	3712	2036
+57	Barther Drachenboot Verein Pommernexpress 1996 e.V.			3727	2178		http://www.pommernexpress.de
+27	Sprachraum Logopädie Glaser	Barthestraße 34 - 38	Barth	3686	2186	038231 499550	http://www.sprachraum-mv.com
+26	Praxis für Ergotherapie Schneider	Barthestraße 34 - 36	Barth	3685	2186	038231 66922
+66	Papenhof Barth			3693	2231	038231 37460	www.stadt-barth.de/museum_papenhof.html	Di–Fr 10:00–17:00; Sa, So 11:00–17:00
+66	DOK Barth			3696	2234	038231 37450	dok-barth.de	Mi, Do 10:00–14:00
+72	Stadtbibliothek	Papenstraße 8	Barth	3697	2235	038231 2001	www.stadt-barth.de/details/stamm/show/stadtbibliothek/	Mo, Di, Do 10:00–13:00, 14:00–18:00; Fr 10:00–13:00
+66	Windjammer-Museum	Hafenstraße 22	Barth	3705	2241	038232 400140	www.windjammer-museum.de	Apr16–Oct31: Di–So 10:00–18:00; Dec01–Apr15: Sa, So 11:00–17:00
+74	Posaunenchor Barth			3691	2245
+27	Ostsee Logopädie	Dammstraße 1	Barth	3687	2248		www.ostseelogopaedie.de
+4,0	Praxis für Allgemeinmedizin Titze	Dammstraße 1	Barth	3686	2249	038231 455775		Mo–Fr 8:15–12:00; Mo, Mi 14:30–17:00
+27	Logopädische Praxis SprechMuschel	Lange Straße 4	Barth	3686	2249	038231 77280
+4	Kinderarztpraxis Nicolaus	Lange Straße 4	Barth	3685	2249	038231 459940	www.kinderarztpraxis-barth.de	Mo 8:00–12:00, 14:00–18:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:00–17:00; Sa, So, Feiertag zu
+33	Meerkraft	Lange Straße 58	Barth	3663	2250	038231669197	fitnessstudio-barth.de	Mo–Fr 9:00–19:00; Sa 9:00–13:00
+24	Praxis für Physiotherapie Wernicke	Am Westhafen 1c	Barth	3710	2251	038231 499011	www.physiotherapiewernicke.de	Mo–Do 8:00–12:00, 13:00–17:00
+66	Vineta-Museum	Lange Straße 16	Barth	3682	2252	038231 81771	www.vineta-museum.de	Di–Fr 10:00–17:00; Sa–So 11:00–17:00
+24	Praxis für Physiotherapie Geschwantner	Lange Straße 64	Barth	3659	2253	038231 772023	http://www.barth-physiotherapie.de	Mo–Do 8:00–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+0	Hafenpraxis Barth			3709	2253	038231 2361	www.hafenpraxis-barth.de	Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–12:00
+77	Volkshochschule Barth	Lange Straße 27	Barth	3675	2255	038231 89936	www.vhs.info/mecklenburg-vorpommern
+26	Praxis für Ergotherapie Borchardt	Markt 11	Barth	3693	2256	038231 459930	http://www.ergo-barth.de
+1	Zahnärztliche Praxis Bork	Lange Straße 37	Barth	3670	2257	038231 3152		Mo, Do 8:00–12:00, 14:00–18:00; Di 12:00–16:00; Mi, Fr 8:00–12:00
+24	Physiotherapie Redeker	Markt 3	Barth	3688	2258	038231 400192	http://physiotherapie-barth.info	Mo–Do 8:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+33	Fitomat	Großträgerstraße 5	Barth	3675	2259		fitomat.com/de/fitnessstudios/fitomat-barth	Immer offen
+24	Physiotherapie am Markt	Markt 2	Barth	3687	2262	038231 36352
+3	Dr. Katharina Bente	Fischerstraße 1	Barth	3695	2264	038231 3254	frauenaerztin-barth.de	Mo, Mi 7:00–13:30, 14:00–17:00; Di, Do, Fr 7:00–13:30
+24	Praxis für Physiotherapie Martina Schneider	Reifergang 5	Barth	3652	2266	038231 3824	www.physio-barth.de	Mo 8:00–20:00; Di–Do 8:00–19:00; Fr 8:00–13:00; Sa, So, Feiertag zu
+10	Praxis Dr. med. Michael Wejda	Reifergang 5	Barth	3652	2266	038231 3842
+31	Mumsabai Thaimassage	Badstüberstraße 30	Barth	3668	2266	038321 661551	mumsabai-thaimassage.de	Mo–Fr 10:00–19:00; Sa 10:00–18:00
+24	Physiotherapie Heimathafen	Fischerstraße 15	Barth	3703	2267	038231 402271
+29	Podologische Praxis Hoppe			3657	2274	038231 77748
+8	Orthopädische Praxis Barth	Reifergang 7a	Barth	3657	2276	038231 89555	orthopaedie-barth.de	Mo 8:00–12:00; Di, Mi 8:00–12:00, 14:00–17:00; Do, Fr 8:00–12:00; Sa, So, Feiertag zu
+33	Balanx Fitness	Reifergang 7A	Barth	3658	2277	038231 409227	www.balanxfitness.de/barth	Immer offen
+79	Barther Boddenbühne	Trebin 35a	Barth	3689	2360	038231 663 80	vorpommersche-landesbuehne.de/bartherboddenbuehne/
+39	Rennstrecke "Kaninchenberg"			3657	2530	038231 809 63
+44				3696	2602
+57	Wassersportzentrum Barth			3711	2617		http://www.wassersportzentrum-barth.de
+56	Bernsteinreiter Barth	Glöwitz 1	Barth	3702	2629	0160 93066325	www.bernsteinreiter-barth.de	Mo–So 9:00–20:00
+46				3706	2645
+67	Kranorama			3656	4038		www.kraniche.de/de/kranorama.html
+39	Surfschuppen			3820	22
+57	KITESURF & KANU BORN			3820	24		www.kiten-lernen.de	Mo–So, Feiertag 10:00–18:00
+50				3831	64
+49	Kletterwald Darß	Am Wald 26	Born a. Darß	3849	212	017611837521	www.gut-darss.de/kletterwald
+72	Borner Hof	Schulstraße 9	Born a. Darß	3819	255			Di, Do 15:00–17:00; Feiertag zu
+1	Frank Stolzenberger			3829	272			Mo, Mi 9:00–13:00, 14:00–17:00; Di 9:00–13:00, 14:00–19:00; Do 9:00–15:00; Fr 9:00–13:00
+23	Marc Baron	Chausseestraße 90	Born a. Darß	3836	296	038234559577	hausarztpraxis-born.de	Mo–Fr 8:00–11:30; Di, Do 8:00–11:30, 16:00–18:00
+57	Bootsverleih Zum Hafen	Zum Hafen 4-18		3812	1825		www.instagram.com/bootsverleih_pruchten
+44				3836	3915
+54	Natur Minigolf Gut Darß			3854	192			Mo–So, Feiertag 11:00–19:00
+64	Ziegen Streichelzoo			3863	198			Immer offen
+66	Informationszentrum Nationalpark Vorpommersche Boddenlandschaft			3866	321
+66	Forst- und Jagdmuseum “Ferdinand von Raesfeld”	Chausseestraße 64	Born a. Darß	3861	322			Mai–Okt: Di–So 10:00–16:00
+79	Freilichtbühne Born	Chausseestraße 64	Born a. Darß	3857	325		www.darss-festspiele.de
+66	Darßer Arche	Bliesenrader Weg 2	Wieck a. Darß	4091	810	038233 201	www.darsser-arche.de
+68	Kinderstrand			4087	940
+75	Tanzschule Alte Försterei Wieck	Am Eichberg 1	Wieck a. Darß	4175	791		tanzschule-wieck-darss.de
+67	Seezeichenschneise			4154	2521
+67	Westhof			4168	2932
+66	Heimatmuseum	Strandstraße 1	Zingst	4325	1824	038232 155 61	www.fischland-darss-zingst.net/fdz/zingst/museen/heimatmuseum-zingst.php	Mo–So 10:00–18:00
+78	Villa Ruh	Strandstraße 11	Zingst	4336	1826
+72	Max Hünten Haus	Schulstraße 3	Zingst	4341	1857	038232 165 110
+31	Auszeit- Wellness & Massage	Jordanstraße 33	Zingst	4337	1904	0176 59932342	www.auszeit-wellness-massage.de
+1	Zahnarztpraxis v. Wedelstädt			4346	1922
+54	Advanture Golf			4317	2033
+53	Bomigo	Boddenweg 13	Zingst	4323	2035		bomigo.de
+80	DasAschers			4335	2047
+56	Reit- & Ferienhof Illner	Landstraße 16	Zingst	4277	2422	03 82 32 15 628	www.auf-nach-mv.de/reiseziele/a-reit-und-ferienhof-illner
+67	Pramort			4308	4227
+56	Reiterhof Bergmann			4423	673
+3	Dr. Sonja Schmidt			4430	733			Mo, Mi–Fr 8:00–12:00, Di 8:00–14:00, Mo, Do 14:00–18:00
+0	Dr Elke Schrader			4442	776			Mo 11:00–13:00; Di–Fr 8:00–11:00
+24	Silke			4430	784
+0,25	Dr Roland Berlin, Badearzt			4421	790
+68	FKK-Strand			4432	1548
+68	Hundestrand			4423	1634
+66	Experimentarium	Seestraße 76	Zingst	4406	1728	038232 84678	www.zingst.de/experimentarium	Sep–März: Di–So 10:00–16:00; Mai: Mo–So, Feiertag 10:00–16:00; Jun–Aug: Mo–So, Feiertag 9:30–16:00
+36				4406	1729			Immer offen
+44				4409	1806
+66	Rettungsschuppen	Strandstraße 64	Zingst	4397	1822
+78	Schule des Sehens			4404	1822
+79	Freilichtbühne			4410	1828
+0	Allg. Medizin Dr. Wintel	Strandstraße 39	Zingst a.Darß	4361	1829	038232 15507
+0	C. Wendt, Dr. med. K. Wendt			4373	1834			Mo, Mi, Fr 8:00–12:00; Di, Do 8:00–12:00, 16:30–18:00
+36				4394	1839
+50				4368	1979
+44				4368	1981
+45				4363	1982
+68	Sportstrand			4423	2067
+40,33	Schwimmbad-Sauna-Fitness	Inselweg 9	Zingst	4375	2071		www.wellness-camp.de
+37	Wellness-Camp Düne 6	Inselweg 9	Zingst	4378	2079		www.wellness-camp.de
+68	FKK-Strand			4424	2126
+23	Ostseeklinik Zingst	Neue Straminke 1	Zingst	4400	2178	038232 870	www.ostseeklinik-zingst.de
+68	Hundestrand			4419	2265
+68	FKK-Strand			4419	2304
+68	FKK-Strand			4419	2357
+68	FKK-Strand			4420	2400
+68	FKK-Strand			4420	2458
+67	Hohe Düne			4436	4024
+1	Privatpraxis	Hülsenstraße 32	Prerow	4461	553	0382 33 260		Terminabsprache
+40	Wald Spa			4498	563
+66	Heimatgalerie u Bernsteinmuseum	Waldstraße 54	Prerow	4472	574	038233462	www.heimatgalerie-prerow.de	Mo–Fr 11:00–17:00; Sa 10:30–16:00
+66	Darß-Museum	Waldstraße 48	Prerow	4469	584	03823369750	www.ostseebad-prerow.de/museum
+72	Kurkaten Kiek In	Waldstraße 42	Prerow	4474	618			Di 14:00–16:00; Fr 10:00–12:00
+79	Freilichtbühne			4496	660
+36				4495	671
+80	Cinema Prerow	Waldstraße 5	Prerow	4471	704	038233 60141	cinema-prerow.de	Je nach Filmvorführung öffnet die Kasse 30 Minuten vorher.
+24	Finke Physiotherapie			4450	759
+57	Bootsverleih Prerow Strom	Krabbenort	Prerow	4450	863	038233 70241	bootsverleih-prerow.de/de
+67	Hohe Düne			4503	918		www.meck-pomm-lese.de/sehenswuerdigkeiten/regionen-und-landschaften/die-hohe-duene-bei-prerow/
+68	Prerow Nordstrand			4507	1006
+68	FKK-Strand			4497	1133
+68	FKK-Strand			4490	1197
+68	FKK-Strand			4481	1253
+68	FKK-Strand			4468	1329
+44				4622	338
+57	Wassersportzentrum			4578	472
+67	Darßer Ort			4728	23
+66	Natureum			4727	27	038233 304	www.natureum-darss.de	Mai, Sep, Okt: Mo–So 10:00–17:00; Jun–Aug: 10:00–18:00; Nov–Apr: Mi–So 11:00–16:00

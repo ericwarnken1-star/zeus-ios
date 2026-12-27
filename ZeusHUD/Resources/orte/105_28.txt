@@ -1,0 +1,171 @@
+23	Weber	Ernst-Thälmann-Straße 64	Müncheberg	25	1416	033432 754252	http://www.arztpraxis-weber.de
+72	Stadtbibliothek			25	1429
+39	Olaf Schulz Sportlerheim	Eberswalder Straße 6		70	1339
+44				51	1365
+39	Müncheberghalle	Bergmannstraße 20	Müncheberg	64	1521	033432 70567
+56	Galgenberghof - Nebenstelle			221	904	0174 3928029	http://www.galgenberghof.de
+56	Galgenberghof Müncheberg			257	951		http://www.galgenberghof.de
+66	Gustav Seitz Museum	Platz der Jugend 3a	Müncheberg	320	2183		www.gustav-seitz-museum.de	Mi–So 10:00–17:00
+44				317	3061
+22	Naturheilpraxis Kierstein	Puschkinplatz 7	Seelow	327	3812
+86	Jugendfreizeitzentrum	Erich-Weinert-Straße 15	Seelow	321	3846
+86	Kreiskulturhaus "Erich Weinert"	Erich-Weinert-Straße 13	Seelow	328	3851
+46				297	3899
+39	Turnhalle			333	3902
+39	Autocross-Strecke "Auf den Seelower Höhen"			327	3938		http://www.mc-seelow.de
+39	Waldsportplatz			427	623
+67	Wasserturm			422	738		http://www.waldsieversdorf.info
+39	Turnhalle	Geschwister-Scholl-Straße 14	Waldsieversdorf	441	802
+40	Volksbad Waldsieversdorf			439	829
+57	Bootsverleih im Volksbad			438	832
+45				447	833
+66	John Heartfield - Sommerhaus	Schwarzer Weg 12	Waldsieversdorf	412	835
+22	Krankenhaus Seelow			373	3760
+66	Gedenkstätte Seelower Höhen	Küstriner Straße 28a	Seelow	354	3956			Mi–So 11:00–16:00; Feiertag 11:00–16:00
+39	Motocross Anlage			515	1565
+67	Ferdinandshöhe			641	693
+54	Minigolf+Bistro	Berliner Straße 9b	Buckow (Märkische Schweiz)	617	713		http://minigolf-bistro.de
+66	Heimatstube			646	743
+24		Neue Promenade 44	Buckow (Märkische Schweiz)	628	754
+66	Fahrbetrieb und Eisenbahnmuseum "Buckower Kleinbahn"			611	755		http://www.bkb-info.de	Sa, So 10:00–18:00
+46				560	1327
+44				554	1337
+67	Lieblingsblick Krugberg			573	3855
+66	Theaterschuppen			677	625
+66	Besucherzentrum Brecht-Weigel-Haus			671	632
+67	Bismarckhöhe			696	649
+1	Wiencke	Ringstraße 22	Buckow (Märkische Schweiz)	716	700	033433 57058		Mo–Mi, Fr 7:00–12:00, Mo, Do 14:00–19:00, Mi 7:00–14:00
+79	Theater Untendrunter	Wriezener Straße 56	Buckow (Märkische Schweiz)	689	718		http://www.theateruntendrunter.de
+80	Parklichtspiele Buckow	Wriezener Straße 1	Buckow (Märkische Schweiz)	686	731		http://www.parklichtspiele.de	Mo–Fr 16:30–22:00; Sa, So 14:00–22:00
+0,3	Gesundheitszentrum Buckow	Am Markt 7	Buckow (Märkische Schweiz)	684	731		www.gesundheitszentrum-buckow.de
+0	Hausarztpraxis-Pogoreutz	Hauptstraße 3	Buckow (Märkische Schweiz)	676	733		www.hausarztpraxis-pogoreutz.de
+72	Stadtbibliothek			678	737
+24	Therapiezentrum Buckow	Lindenstraße 9	Buckow (Märkische Schweiz)	688	811		physiotherapie-knofe.de/therapiezentrum-buckow/
+37	Schwitzhütte			678	1128
+40,68	Strandbad Oderbruch am Baggersee Gusow			706	3353
+66	Schul- und Bethaus			746	4184
+66	Museum "Die Kinder von Golzow"			732	4930
+50				773	749
+67	Ausblick vom Silberberg			811	959
+46				790	1017
+67	Krugberg			873	830
+66	Fledermausmuseum			875	1185		http://www.fledermausmuseum-julianenhof.de
+66	Heimathaus Neuhardenberg	Karl-Marx-Allee 97	Neuhardenberg	937	2505
+66	Alten Schule Neuhardenberg	Karl-Marx-Allee 23	Neuhardenberg	964	2420
+66	Korbmachermuseum Buschdorf	Buschdorfer Straße 15		969	4244			Nach Anmeldung
+46				1050	4548
+40	Freibad Zechin			1047	4555		www.oderbruchcamp-zechin.de
+68	Badestelle			1079	1697
+66	Flugplatzmuseum Airport Neuhardenberg			1070	2253	033476 50430	www.neuhardenberg.org
+66	Schinkels Molkenhaus			1101	2632		http://www.foerderverein-baerwinkel.de
+53	Kegelbahn Zechin	Hauptstraße 1 A	Zechin	1057	4551		www.sgzechin.de
+57	Kanuverleih			1212	2708		www.kanuverleih-brandenburg.de
+67	Vogelbeobachtungsturm			1325	2145
+66	Eisenbahnverein Letschin e.V.	Bahnhofstraße 18 B	Letschin	1299	3552			Sa 9:00–11:00
+72	Bibliothek Letschin			1446	3594
+66	Letschiner Heimatstuben	Letschiner Birkenweg 1	Letschin	1441	3617	033475 50797		Mi–Fr 11:00–17:00; Sa, So, Feiertag 14:00–17:00
+46				1447	3669
+39	Letschiner Schule			1445	3673
+68	Badestelle Alte Oder			1496	4790
+66	Thaer-Ausstellung			1641	1079		http://www.albrecht-daniel-thaer.org
+44	Öffentliche Tischtennisplatte			1589	1705
+1	Zahnarztpraxis Dr. Wesolek	Hauptstraße 79	Neutrebbin	1636	2260
+66	Chamisso-Museum	Dorfstraße 1	Bliesdorf	1765	1586		www.kunersdorfer-musenhof.de	Sa–So 11:00–17:00
+23	Dr. med. Peter Schindelhauer	Ortwiger Kruschke 3	Letschin	2020	3184	033478 4823	www.letschin.de/neu/de/freizeit-tourismus/gesundheit-soziales
+23	Dr. Hanna Scholz	Straße der Freundschaft 7	Letschin	1988	4060
+72	Bibliothek Groß Neuendorf	Straße der Freundschaft 12	Letschin	2008	4088			Mo–Fr 13:00–17:00
+66	Landwirtschaftsmuseum Groß Neuendorf	Hafenstraße 3	Letschin	2007	4098		www.bulldogfreund.de
+50	Groß Neuendorf Skate "forty5skate"	Hafenstraße 1	Letschin	2000	4117		http://www.forty5skate.de
+39	Silberberge			2144	1213
+45				2121	1281
+38	FSV Blau-Weiß Wriezen e.V.			2114	1288
+22	Krankenhaus Märkisch-Oderland Wriezen	Sonnenburger Weg 3	Wriezen	2214	1277		www.krankenhaus-mol.de
+79	Freilichtbühne Wriezen			2180	1303
+50				2186	1310
+44				2171	1325
+45				2165	1330
+44				2220	1336
+1	Fachzahnärzte Ehritt & Schultze			2213	1340			Mo, Do 8:30–11:30, 14:00–17:30; Di, Mi, Fr 8:30–11:30
+46				2226	1345
+1	Zahnmedizin im Oderland			2204	1369
+0	Dr. Rainer Fricke Allgemeinarzt			2197	2701
+46				2227	2805
+66	Heimatstube Neulewin	Neulewin 53	Neulewin	2227	2828	033452 3215		Mo–Fr zu; Sa–So 14:00–16:00; Nov–Apr zu
+40	Waldbad Wriezen			2262	1060
+64	Wildgehege Wriezen			2332	1248		http://wildgehege-wriezen.de
+72	Bücherei Neulewin			2305	2768
+68	Ruschebuhne			2308	3766
+67	Japanische Magnolie			2412	272
+66	Storchenmuseum			2450	1054
+44				2503	1651
+78	Kolonistenkaffee			2623	2385
+67	Schanzenturm	Berliner Straße 97	Bad Freienwalde (Oder)	2748	129			Apr–Okt: Di–So, Feiertag 10:00–17:00
+22	AHG Klinik und Moorbad	Gesundbrunnenstraße 33	Bad Freienwalde (Oder)	2746	207
+67	Kapelle			2729	214
+56	Oderland- Hof Groth	Am Sportplatz 3	Bad Freienwalde (Oder)	2707	797	03344 32196
+66	Oderbruch Museum	Am Anger 27	Bad Freienwalde OT Altranft	2695	853		oderbruchmuseum.de	7. März–13. Dez Do–So 11:00–17:00; 3. März–13. Dez Feiertag 11:00–17:00
+67	Thüringer Blick			2845	131
+67	Eulenturm			2808	196
+30,24	Villa Austria			2769	203		villa-austria.de
+66	Naturschutzmuseum			2809	210
+39	Städtische Turnhalle	Georgenkirchstraße 7	Bad Freienwalde (Oder)	2848	303
+73	Kreismusikschule	Berliner Straße 5	Bad Freienwalde (Oder)	2826	305
+79	Freilichtbühne			2845	306
+79	Kulturhaus Kurtheater			2808	316
+23	Schloßparkambulanz	Berliner Straße 1	Bad Freienwalde (Oder)	2830	329		http://www.schlossparkambulanz.de/index.html
+1	Kurstadt Zahnarzt			2836	340		kurstadt-zahnarzt.de
+72	Stadt- und Kreisbibliothek "Hans Keilson"	Gartenstraße 4	Bad Freienwalde (Oder)	2822	354	03344 331937	http://bibliothek.bad-freienwalde.de	Di 9:00–18:00; Do 9:00–18:00; Fr 9:00–18:00; 1. Sa im Monat 9:00–12:00
+67	Aussichtsturm auf dem Galgenberg			2789	363			Apr–Okt Mi–So, Feiertag 10:00–17:00
+1	Zahnarztpraxis K. Großkopf	Alte Scheunenstraße 1	Bad Freienwalde (Oder)	2828	374
+47	Kurstadthalle	Beethovenstraße 31	Bad Freienwalde (Oder)	2779	432
+39	Judohalle	Wriezener Straße 35	Bad Freienwalde (Oder)	2801	445
+1	MVZ Zahnmedizin			2879	287	03344 33477312
+66	Oderlandmuseum	Uchtenhagenstraße 2	Bad Freienwalde (Oder)	2872	299	03344 205	www.oderlandmuseum.de	Mi–Sa 11:00–17:00
+79	Konzerthalle in St. Georg	Georgenkirchstraße 1	Bad Freienwalde (Oder)	2856	317	03344 332370	http://www.konzerthalle-bad-freienwalde.de
+79	Hof-Theater Bad Freienwalde	Königstraße 11	Bad Freienwalde (Oder)	2862	320		bad-freienwalde.de/hof-theater/
+1	Sabine Kettel	Grünstraße 19	Bad Freienwalde (Oder)	2868	322		www.zahnarztpraxis-kettel.de
+4	Ina Preller	Grünstraße 17	Bad Freienwalde (Oder)	2869	325	03344 3614		Mo 8:00–12:00; Di 10:00–12:00; Do 10:00–12:00; Fr 10:00–12:00
+33	TheosGym	Wasserstraße 7	Bad Freienwalde (Oder)	2884	355		www.theosgym.de/bad-freienwalde	Mo–Fr 6:00–24:00; Sa–So 8:00–20:00
+79	Theater am Rand	Zollbrücke 16	Oderaue	2873	2476	033457 66521	http://www.theateramrand.de
+60	Schießplatz			3044	330
+66	Fontanehaus	Schiffmühle 3	Bad Freienwalde (Oder)	3074	464	03344 3349778		Mo–Fr 10:00–16:00; sowie außerhalb der Öffnungszeiten auf Anfrage
+66	Ziegelei Altglietzen - historischer Ringofen			3331	800
+57	Odertours	Oderberger Straße 10 a	Bad Freienwalde (Oder)	3410	80		www.odertours.com
+68	Badestelle am Dornbuschsee			3369	118
+44				3376	123
+67	Pimpinellenberg			3642	187
+79	Freilichtbühne			3632	365
+39	Odertal-Stadion			3631	379
+44				3636	457
+66	Freigelände Binnenschifffahrtsmuseum Oderberg			3640	460
+66	Binnenschifffahrtsmuseum Oderberg	Hermann-Seidel-Straße 44	Oderberg	3633	463	033369 539321	www.bs-museum-oderberg.de	Apr–Okt 10:00–17:00; Nov–März 10:00–15:00
+57	Kanuverleih Oderberg	Hermann-Seidel-Straße 62	Oderberg	3639	466		www.kanu-oderberg.de	Mo–So 9:00–19:00
+67	Pimpinellenberg			3671	153
+0	Christian Voß	Angermünder Straße 22	Oderberg	3689	427	033369 9741		Mo 8:00–11:30, 15:00–17:30; Di 8:00–10:00; Mi 8:00–11:30; Do 15:00–17:30; Fr 8:00–11:30
+24	Physiotherapie Oderberg	Angermünder Straße 22	Oderberg	3689	427	033369 748866	physiotherapie-oderberg.de	Mo 13:00–18:00; Di 8:00–12:00, 13:00–15:30; Mi 8:00–12:00; Do 12:30–16:30; Fr–So zu; Feiertag zu
+44				3662	432
+86	Kinder- und Jugendtreff Oderberg	Platz der Einheit 14	Oderberg	3746	568
+78	KuNaKu	Fliederweg 1	Oderberg	3696	577	0178 1879427	www.kunaku.org
+46				3774	516
+36				3769	522
+44				3768	523
+44				3895	596
+46				4137	17
+44				4138	21
+40,68	Badestelle 1			4142	44
+67	Vogelbeobachtungsturm			4122	63
+40,68	Badestelle 2			4135	63
+44				4223	280
+46				4220	281
+0	BAG-Hausärtzliche Praxis Lunow	Fischerstraße 1a	Lunow-Stolzenhagen	4224	1200	033365 655		Mo, Do 8:00–11:00, 15:00–18:00; Di, Fr 8:00–11:00; Mi 8:00–9:00
+66	Heimatmuseum			4228	1204		lunow-heimatverein.de/museum/	1. Mai–3. Okt Sa–So 14:00–18:00; 1. Mai–3. Okt Feiertag 14:00–18:00
+66	Geologischer Garten Stolzenhagen	Elsengrund 7	Lunow-Stolzenhagen	4477	980	033365 359	lu-st.info/geologischer-garten-stolzenhagen/	Apr–Sep 9:00–20:00; Okt–März 9:00–18:00
+66	Gletscherhaus			4478	980
+75	Light Castle Studio			4465	1046
+75	Kuhstall Studio			4465	1046
+44				4509	1075
+40,68	Stolper Loch			4633	1402
+67	Stolper Turm			4804	1159
+67	Beobachtungsturm Süd Fliegender Kranich			4835	1916		http://www.nlpuo1.alfahosting.org/index.php/neuer-beobachtungsturm-im-nationalpark/
+67	Aussichtspunkt am Richterberg			4938	1770
+67	Odertalblick			4970	1877

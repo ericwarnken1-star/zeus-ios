@@ -1,0 +1,1136 @@
+1	Zahnarztpraxis Dr. Cron	An der Kirche 6	Ehrenberg (Rhön)	3	37	066831289
+86	Bürgerhaus			10	40
+72	Bücherei	Georg-Meilinger-Straße 3	Ehrenberg (Rhön)	14	40		http://ehrenberg-rhoen.de/buecherei-wuestensachsen	Do 16:00–18:30
+74	Musikverein Heufurt	Bahnhofweg 8	Fladungen	63	1662		www.fladungen-rhoen.de/musikverein-heufurt/
+38,39	TSV Heufurt	Wendelinusweg 10	Fladungen	95	1673
+44				90	4369
+67	Aussichtsturm Schwarzes Moor			187	660
+50				195	1363
+38,41,46	FC Bayern Fladungen	Erlesweg 1	Fladungen	201	1373	09778 748520	fc-bayern-fladungen.de
+46				209	1394
+40	Freibad Fladungen	Flurstraße 18	Fladungen	207	1398		www.fladungen-rhoen.de/freibad/	Mo–Fr 13:00–20:00; Sa, So 13:00–19:00; Feiertag 13:00–20:00
+1	Rüdiger Sebold	Weihersweg 1	Fladungen	226	1420	09778 7107		Mo–Fr 9:00–12:00; Mo, Do 14:00–17:00; Di 16:00–19:00; nach Vereinbarung
+39	Physiofit Fladungen	Ludwigstraße 15	Fladungen	211	1448	09778 6459929	physiofit-fladungen.de
+0	Die Hausärzte Dr. Michael Günther	Bischof-Wagenhauber-Straße 2	Fladungen	178	1451	09778 7489262
+66	Rhönmuseum			201	1459	09778748070	www.rhoenmuseum.de	Di–Fr 9:00–17:30, Sa–So 10:00–18:00, Mo zu
+24	Physiotherapie Kirsch	Sankt-Gangolfs-Weg 3	Fladungen	189	1462	09778 7489977	physiotherapie-kirsch.de
+66	Fränkisches Freilandmuseum Fladungen			220	1519		freilandmuseum-fladungen.de/de/home	Apr–Okt Mo–So 9:00–18:00
+49	St. Veit Climbing Tower			235	3590		dav-meiningen.de/kletterturm/
+72	Gemeindebibliothek Sülzfeld			234	3591	036945 57321
+38	SG Seiferts			308	114
+0	Dipl. - Med. Brigitte Plath	Friedrich-Engels-Straße 3	Untermaßfeld	307	4156	0369492302
+44				316	4179
+72	Gemeindebibliothek Obermaßfeld-Grimmethal			267	4391	036949 21505	www.vg-dolmar-salzbruecke.de/verzeichnis/visitenkarte.php?mandat=167462	Mo, Mi 17:00–18:30
+1	Zahnmedizin	Frankeninsel 1	Obermaßfeld-Grimmenthal	267	4392	036949 20185	http://www.zahnarzt-obermassfeld.de	Mo 8:00–12:00, Di 8:00–12:00, Mi 8:00–13:00, Do 13:00–18:00, Fr 8:00–12:00
+38,41	SC 1921 Obermaßfeld	Rudolf-Harbig-Straße 11	Obermaßfeld-Grimmenthal	297	4437	0151 50466052	www.sc1921ofeld.de
+46				303	4572
+45				311	4931
+38	SV Thaiden			379	138
+66	DDR Grenzmuseum			445	153
+1	A. Stahl	Am Friedhof 5	Frankenheim/Rhön	450	685
+0	Stefan Wagner	Am Friedhof 5	Frankenheim/Rhön	447	688
+86	Jugendraum Brüchs			373	1611
+56	Gut Reinhardshof	Reinhardshof 1	Fladungen	396	1949		http://gut-reinhardshof.de
+33	Alte Weberei	Ensbachstraße 1		543	115	06681 9670578		Mo–Fr 8:00–22:00; Sa, So 9:00–18:00
+67	Ausblick Drei Buchen			467	338
+67	Heimatblick			505	1033
+57	Meininger Kanu Verein			525	4104
+39	Stadion Maßfelder Weg			540	4127
+42	Tennis-Club Grün-Gold			526	4132
+1	Hartmut Stahl	Am Sportplatz 2		607	2339	036943 67448		Mo, Mi, Do 7:15–11:30, Mo, Do 15:00–17:30, Di 16:00–18:30, Fr 8:00–12:00, 14:00–16:00
+38	TSV Blau-Weiss Helmershausen			604	2346
+72	Gemeindebibliothek Helmershausen			623	2370	036943 23024	www.gemeinde-rhoenblick.de/verzeichnis/mandat.php?mandat=152106&kategorie=1	Di 16:00–17:00
+50				625	2408
+52	Boule-Platz "Alte Gärtnerei" Bettenhausen			555	2804
+56	Reiterhof Karel			622	3728
+56	Reitanlage Karel			620	3739		reitanlage-karel.jimdofree.com
+39	Sportplatz Dreißigacker			567	3866
+38,41	SV 01 Empor Dreißigacker			575	3873
+72	Ortsbücherei Dreißigacker			590	3877	03693 502959	meiningen.de/leben-wohnen/kultureinrichtungen/bibliothek/ortsteil-bibliotheken	Fr 15:00–17:00
+23	Ärztehaus 2			569	3927
+1	Krampe			561	3930
+23	Ärztehaus 3			563	3931
+1	Kieferchirurgie Kindler			562	3934
+23	Ärztehaus 1			570	3935
+21	Dialysezentrum			571	3942
+15	Ineta Cibere	Am Hölzlein 3		566	3947	03693 880415
+22	Helios Klinikum Meiningen	Bergstraße 3	Meiningen	576	3970	03693 900	www.helios-gesundheit.de/standorte-angebote/kliniken/meiningen/
+23	Medizinisches Versorgungszentrum Meiningen	Bergstraße 3	Meiningen	571	3975	03693 901680
+23	Notfallzentrum Meiningen			574	3975
+20	dieStrahlentherapeuten			573	3981
+67	Kreuzberghäuschen			584	4041
+67	Altstadtblick			593	4043
+50	Skaterpark			640	4132
+46	Beachvolleyball			555	4135
+45				558	4136
+1	Radam			643	4171
+72	Gemeinde- und Pfarrbücherei Hilders			729	28
+0	Dr. Klaus-Dieter Kümpel	Heidelsteinstraße 26		688	40	06681 7190
+67	Sternenpark			740	298
+64	Thüringer Rhönhaus			679	722
+67	Noahs Segel	Der Hochrhöner		728	817	036946 21616	www.noahs-segel.de	Rund um die Uhr; bei widrigen Wetterbedingungen geschlossen
+72	Gemeindebibliothek Wohlmuthausen			737	2105	036943 2300	www.gemeinde-rhoenblick.de/verzeichnis/mandat.php?mandat=152109&kategorie=1	Di 17:00–18:00
+66	Feuerwehr Museum			680	2365
+86	Kulturhaus	Herpfer Straße	Rhönblick	709	3017		www.gemeinde-rhoenblick.de/verzeichnis/visitenkarte.php?mandat=90185
+46				658	3018
+67	Viehtrift			728	3405
+67	Zillersruh			744	3902
+67	Henriettenplatz			715	3950
+67	Sternplatz (Adolfstein)			722	3995
+67	Bulanblick			655	4043
+79	Freilichtbühne			696	4074
+67	Diezhäuschen			719	4083
+45				661	4107
+48	Stadtbad			664	4107
+45				651	4112
+3	Frauenärztin Bachmann			681	4114
+23	Frau Dr. Wycisk			684	4114
+31	Thaninees Thaimassage			682	4115
+66	Meininger Museen			705	4120		www.meiningermuseen.de
+66	Literaturmuseum Baumbachhaus			689	4121
+79	Junges Staatstheater Meiningen			678	4127
+72	Stadtarchiv Meiningen			709	4128
+72	Stadt- und Kreisbibliothek "Anna Seghers" Meiningen			678	4133	03693 502959	meiningen.de/leben-wohnen/kultureinrichtungen/bibliothek	Mo, Do, Fr 13:00–18:00; Di 10:00–14:00; Mi 10:00–18:00
+24	shape 20			683	4134			Mo–Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00, 14:00–18:00; Sa 10:00–14:00
+79	Volkshaus			749	4134
+4	Kinderärztin Schubert			698	4135
+36				683	4135
+33	Fitness-Strecke			734	4137
+24	Lebensraum			683	4139
+66	Theatermuseum	Schloßplatz 2	Meiningen	705	4142
+2	Kieferorthopädie Wenzel			672	4144
+73	Musikschule Kling Klang			651	4144
+1	Rosenbusch			697	4147
+79	Jugendtheater TOHUWABOHU			702	4151
+77	Volkshochschule	Klostergasse 1	Meiningen	703	4153	03693 5018 0	www.vhs-sm.de
+82	Schach			675	4153
+1	Rudolph			731	4153
+23	MVZ Meiningen			744	4153
+24	Physiotherapie Rammig			724	4154
+1	Obermüller			682	4155
+59	Meiningen on Ice			676	4155			Nov–Jan
+75	ADTV Tanzschule CTD - Chance To Dance			670	4157
+81	Reparaturcafé			668	4157
+33	Eagles Fightclub			691	4158
+1	Klemm			696	4159
+24	Physiotherapie Meridian			672	4159
+66	Galerie ada			725	4160
+79	Kammerspiele	Bernhardstraße 3	Meiningen	727	4160		www.staatstheater-meiningen.de/start/index.html
+27	Sprechladen			660	4161	036938858547	http://sprechladen.de	Mo–Fr 7:45–17:00
+31	Thai Siam			667	4161
+78	Galerie niza			710	4162
+78	zwinger4 nekstgalerie			701	4162
+79	Staatstheater Meiningen	Bernhardstraße 5	Meiningen	733	4163	03693 451222	www.staatstheater-meiningen.de/start/index.html
+24	Physiotherapie Gesundsein			666	4164		www.gesundsein-meiningen.de
+26	Ergotherapie			682	4164
+6	Augenärzte			681	4164
+1	Gilbert-Bresler			697	4170			Mo, Mi 8:00–17:30; Di 8:00–13:30; Do 8:00–13:00; Fr 8:00–12:00; Sa–So zu
+7	HNO Davidova			692	4171
+4	Kinderarzt Rauch			677	4174
+0	Arztpraxis Wedekind			687	4175			Mo, Mi–Fr 8:00–12:00; Di 13:00–18:00
+33	Fitness Lounge			657	4179
+80	Casino Lichtspiele	Wettiner Straße 1b	Meiningen	700	4180	03693 506880	www.kino-meiningen.de	20 Minuten vor der Vorstellung
+24	Physiotherapie Benker			688	4187
+45				671	4192
+2	Dres. Krell - Praxisgemeinschaft für Kieferorthopädie & Zahnmedizin			674	4193	03693 503107	praxis-dr-krell.de
+33	SAM Sportarena Meiningen	Berliner Straße 1a		707	4227	03693 549113		Immer offen
+1	Klett			734	4258
+39	Dreifelder-Sporthalle Anne Frank Schule	Röntgenstraße 10	Meiningen	730	4295
+45,46				730	4316
+39	Sportplatz BBZ			730	4320
+40,37	Freizeitzentrum Rohrer Stirn			710	4362
+60	Sportschießen			738	4379
+46				694	4381
+60	Schützenverein Meiningen			740	4381
+67	Rohrer Stirn			686	4400
+36				846	3289
+39	Waldstadion			850	3289
+46				849	3294
+72	Gemeindebibliothek Herpf			774	3315	036943 63721	meiningen.de/leben-wohnen/kultureinrichtungen/bibliothek/ortsteil-bibliotheken	2. Mi im Monat, 4. Mi im Monat 15:00–17:00
+24	Physiotherapie Herpf	Kirchgasse 8	Meiningen	776	3317		http://physiotherapie-herpf.de	Mo, Mi 8:00–16:00; Di, Do 8:00–19:00; Fr 8:00–13:00; Feiertag zu
+67	Prinz-Ernst-Platz			754	3918
+67	Schaubachhütte			809	4044
+1	Dr. Glückermann	Landsberger Straße 2		752	4143	03693 416 47	www.dr-glueckermann.de
+75	Tanzschule Schmädicke			787	4154
+33	Iron Grizzly Gym			845	4156
+1	Machalett			792	4161
+4	MED:ON MVZ Kinder- und Jugendmedizin Epler			774	4163
+20	Radiologe Dahinten			774	4166
+10	Dr. med. Martina Schellenberg	Charlottenstraße 1		755	4167
+3	Frauenärztin Rosenbusch			774	4168
+0	Dr. med. Ulrike Holzmann			775	4168	03693 881782
+1	Eckstein & Hellrung			755	4175			Mo 7:30–12:00, 14:00–18:00; Mi, Fr 7:30–12:00; Di 7:30–12:00, 13:00–15:00; Do 7:30–12:00, 14:00–18:00
+6	Dr. med. Cornelia Karras & Dr. med. Juliane Stier	Charlottenstraße 4a		758	4179	03693502698		Mo–Fr 8:00–12:00, Mo 14:00–16:00, Di 14:00–16:30, Do 14:30–17:30
+5	Hautärztin Haase			758	4182
+73	Musik College			806	4183
+72	Staatsarchiv Meiningen	Lindenallee 2a	Meiningen	772	4191	03693 44670	landesarchiv.thueringen.de
+23	Hölzer			756	4192
+72	Bibliothek			784	4198
+66	Dampflok Erlebniswelt Meiningen	Am Flutgraben 2a	Meiningen	819	4208	03693 8800780	dew-meiningen.de	Di–So, Feiertag 10:00–17:00; Mo zu
+22	Geriatrische Fachklinik "Georgenhaus"	Ernststraße 7	Meiningen	800	4225
+23	MVZ			804	4231
+23	Geriatrische Rehabilitationsklinik			797	4232
+1	Dr. med. Benita Rauch	Gutsstraße	Meiningen	796	4241
+23	Ärztehaus	Goethestraße 8	Meiningen	797	4242
+67	Landsbergblick			813	4293
+67	Rastplatz Friedenseichen			777	4302
+67	Kahle Emma			763	4408
+67	Völlers Ruh			823	4666
+66	Gefrierwäärk			929	339
+66	Drushba			895	2716		http://www.hohe-geba.de
+1	Wessely			911	4130
+31	La Marisage Massage Studio			870	4133
+79	Amphitheater			946	4142
+27	Logopädie Uwe Grundmann			880	4146
+79	KulturBühne			924	4153
+53	Kegel- und Bownlingbahn Meiningen			922	4154
+45				936	4156
+23	Herrmann			943	4161
+1	Koch			860	4163
+46,47	Reinhard-Kupietz-Halle	Moritz-Seebeck-Allee 6	Meiningen	919	4169
+45				917	4175
+39	Sportplatz Gymnasium			915	4177
+39	SG Helba			887	4204
+39	Sportplatz In der Helba			886	4208
+38,60	Schützenverein Oberweid			954	627
+41,60,48,44,46	Sportanlage am Staufelsberg	Hauptstraße 43	Oberweid	961	627			Immer offen
+38	SV Germania Oberweid			955	630
+65	Erlebniswelt Rhönwald	Auf dem Rosengarten 3	Kaltennordheim	1036	840			Immer offen
+63	Modellflugplatz			998	1767
+56	RhönRanch	Dörrensolz 9	Wasungen	1040	2556		www.rhoenranch.de
+72	Gemeindebibliothek Stepfershausen			951	3014		meiningen.de/leben-wohnen/kultureinrichtungen/bibliothek/ortsteil-bibliotheken	1. Mi im Monat 14:00–18:00
+67	Melkerser Felsenhäuschen			961	3773
+66	Meininger Zweiradmuseum	Landsberger Straße 144	Meiningen	970	3971		http://www.mzm-ev.de	Mi, So 13:00–16:00; Sa 10:00–16:00
+38,53	Kegelclub Gut Holz			1054	1537
+45				1058	1540
+72	Gemeindebibliothek Kaltensundheim			1061	1548	036946 3370	kaltennordheim.de/ortsteile/kaltensundheim/
+24	Praxis für Physiotherapie Karolin Dänner	Hauptstraße 10		1050	1576
+87	Taubenzuchtverein Kaltensundheim			1073	1607
+0		Gerthäuser Straße 8	Kaltennordheim	1060	1612	036946 29878
+40	Freibad Rippershausen			1063	3515
+65	Minifreizeitpark			1122	3844
+49	Kletterwand Kirchenburg			1126	3884
+31	Rin's Thaimassage			1118	3889
+0	Allgemeinmedizin	Tanzberg 1	Meiningen	1121	3891		www.praxis-ulrich-krampe.de
+46				1111	4706
+39	Flugplatz Dolmar			1125	4728		flugschule-dolmar.de
+66	Friedhofskapelle			1092	4876
+66	Kühndorfer Heimatstuben			1097	4911
+66	Brauerei Museum	Fuldaer Straße 6	Kaltennordheim	1239	1565
+67	Hardt			1218	1726
+39	MSC Walldorf			1189	3668
+39	SV 1921 Walldorf			1151	3887
+38,41	FV Germania Wendershausen			1315	142		www.germania-wendershausen.de/www.germania-wendershausen.de/Willkommen.html
+65	Rhönräuberpark	Hauptstraße 6	Tann	1277	159	06682 970944	www.rhoenraeuberpark.de	Do, Fr 14:00–19:00; Sa, So, Feiertag 11:00–19:00; Mo–Mi zu
+1	Zahnärztin Diana Milde	Rathenaustraße 15	Kaltennordheim	1310	1540
+28,0	Psychotherapie Fuß	Eisenacher Straße 9	Kaltennordheim	1315	1548	0176 81629127	psychotherapie-fuss.de
+1	Zahnarztpraxis Dr. Moritz Guth	Eisenacher Straße 10	Kaltennordheim	1312	1556
+33	Fitness-REHA-Studio Kaltennordheim	Lindenstraße 2a	Kaltennordheim	1269	1558
+24,25	Praxisgemeinschaft für Osteopathie Carmen Koch & Antje Heym	Feldastraße 9	Kaltennordheim	1288	1559
+4	Kinderarzt Dr. Ullrich Zimmermann	Altenbrunnenstraße 10	Kaltennordheim	1255	1574			Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 8:00–12:00; Fr 8:00–12:00; Do 14:00–17:00 nach Vereinbarung
+27	Logopädische Praxis Kirsten Lamm			1264	1587
+24	Carmen Strauß Physiotherapie	Goldbachsweg 1	Kaltennordheim	1279	1592
+75	Bürgerhaus			1266	1594
+0	Burkhard Strauß	Wilhelm-Külz-Platz 2	Kaltennordheim	1267	1595			Mo, Do 8:00–18:00; Di 8:00–16:00; Mi, Fr 8:00–13:30
+66	Museumsscheune			1262	1597
+38	RSV Fortuna Kaltennordheim	Mühlwehr 7	Kaltennordheim	1252	1599
+24,0	Physiotherapie Greifzu	Gartenstraße 4	Kaltennordheim	1281	1601
+45				1257	1601
+66	Heimatmuseum			1258	1602
+72	Stadtbibliothek			1258	1606
+82	Modellbahn Kaltennordheim	Flurweg 6	Kaltennordheim	1259	1609
+80	Merlinskeller			1259	1610
+80	Filmbar Kaltennordheim			1259	1610
+0	Hausarztpraxis Manuela König	Steinweg 18	Kaltennordheim	1288	1615			Mo 8:00–12:00, 15:00–17:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 15:00–18:00
+23	Medizinisches Versorgungszentrum	Schulstraße 2	Kaltennordheim	1277	1616
+73	Music's'cool	Stätteweg 2	Kaltennordheim	1282	1626
+36				1272	1645		www.sportbox.de/sportler/
+40	Freibad Kaltennordheim			1276	1651
+46				1274	1656
+67	Kalten-Blick			1349	1827
+72	Gemeindebibliothek Mehmels			1341	3336	036941 760034
+38,56	ISI			1391	175		www.isi-tann.de
+66	Rhöner Museumsdorf			1414	216	06682 9611 27	tann-rhoen.de/tourismus-und-kultur/tanner-museen	26. Dez–10. Jan 11:00–16:00
+66	SteinReich Fossilien Museum			1422	219
+66	Naturmuseum	Marktplatz 6	Tann	1418	224	06682 9611 27	tann-rhoen.de/tourismus-und-kultur/tanner-museen	28. März–1. Nov Di–So, Feiertag 11:00–17:00; 26. Dez–10. Jan 11:00–16:00
+66	Grenzinformationsstelle			1404	241			Fr 10:30–12:00
+0	Gemeinschaftspraxis Dr. Mihm und Scheer	Annastraße	Tann (Rhön)	1420	268	06682 919909	hausarzt-annastrasse.de	Mo, Di 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 17:00–19:00
+67	Blick zur Hochrhön			1396	907
+56	Wanderreitstation Katrin Dänner	Wiesenmühle 1	Kaltennordheim	1389	1453	036966 84232
+67	Dachstein			1353	1764
+39	SV Wacker Kaltenlengsfeld			1433	1993
+60	Schützenhaus am Dürrberg			1427	4346
+24	Annabell Abe Praxis für Physiotherapie	Weberstraße 3		1452	215	06682 9702211
+40	Geriethbad			1451	295		geriethbad.de	Mai–Sep 12:00–19:30; 27. Jun–16. Aug 12:00–20:00
+38	Klingser Sportverein			1455	1038
+67	Aussichtsplattform			1466	1310
+39	Fischbacher Sportverein e.V.			1548	1482
+56	Pferdehof Kindermann			1464	4427
+66	Alte Schnitzschule	Hauptstraße 31	Empfertshausen	1642	995		www.thueringen.info/kultur/rhoener-holzbildhauer/
+1	Zahnarztpraxis ME	Reinhold-Giese-Straße 3	Empfertshausen	1645	1007		zahnarztpraxisme.de
+33	nexxtfitness Club	Im Tiefen Lande 1	Dermbach	1577	1315	036966 839791	checkout.moresports.io/4003831/checkout/nexxtfitness
+39	FSV Diedorf/Rhön e.V.			1592	1321
+67	Rhön-Panorama			1594	1462
+86	Bürgerhaus	Schulgasse 2	Schwallungen	1643	2821
+87	Modelleisenbahnclub Mittelschmalkalden	Grumbach 2	Wasungen	1623	3611		http://www.mec-mittelschmalkalden-online.de
+38,56	Reitverein Dolmar-Metzels	Katzwiesen 8b	Wasungen	1579	3647		www.reitverein-dolmar-metzels.de
+46				1579	3688
+72	Stadtbibliothek	Fischergasse 1	Wasungen	1618	3692
+27	Praxis für Logopädie Weisheit	Meininger Straße 11	Wasungen	1619	3708	036941 72525	logopaedie-weisheit.de
+24	Praxis für Physiotherapie Wölfing	Meininger Straße 11	Wasungen	1618	3709	036941 803980	www.physiotherapie-woelfing.de
+23	Ärztehaus			1597	3718
+1	Zahnarztpraxis Wieczorrek	Meininger Straße 26	Wasungen	1598	3718	036941 70210	maik-wieczorrek.de	Mo, Di 7:30–12:00, 14:00–17:00; Mi, Fr 7:30–12:00; Do 7:30–12:00, 14:00–18:00; Sa, So, Feiertag zu
+24	Praxis für Physiotherapie Löffler	Meininger Straße 26	Wasungen	1598	3719	036941 70633	franziska-loeffler-physiotherapie.weblocator.de	Mo–Do 7:30–19:00; Fr 7:30–13:00; Sa, So, Feiertag zu
+27	Logopädische Praxis Heinzmann	Meininger Straße 26	Wasungen	1598	3719	036941 12902
+0	Arztpraxis Weisheit	Meininger Straße 23	Wasungen	1604	3720	036941 7890
+40	Freibad Christes			1593	4738
+45				1596	4827
+44				1598	4829
+46				1675	941
+0	Hausarztpraxis D.Grundmann	Bahnhofstraße 6	Empfertshausen	1650	1006
+73	Musikhaus Kram	Neue Straße 32	Dermbach	1707	1055	036964 93039	musikhaus-kram.de	Mo 9:30–12:00, 15:00–18:00; Di 9:30–17:30; Fr 9:30–15:00; Mi, Do, Sa, So, Feiertag zu
+38,41,46	SV Germania Zella/Rhön e.V.			1749	1099
+73	Musikstudio Bittorf	Neue Straße 84	Dermbach	1727	1107	036964 93361	www.bittorf-musikstudio.de
+44				1682	2781
+53	Kegelbahn	Am Sportplatz 2	Wasungen	1651	3583
+79	Narrenburg Wasungen	Schöppenwerthgasse 12	Wasungen	1655	3655
+66	Stadtmuseum & Karnevalsmuseum	Untertor 1	Wasungen	1652	3665	036941 71505	wasungen.de/kultur-und-tourismus/kultur-entdecken/stadtmuseum-wasungen
+60	Bogenland.de			1681	4636	036844 307080	www.bogenland.de
+39	SV Feldatal Neidhartshausen e.V.			1763	1286
+67	Roßberghütte			1838	1781
+67	Kanzel			1872	198
+41	Sportplatz Wiesenthal/Rhön			1938	1657
+45				1917	3535
+44				1917	3537
+66	Dorf-Aktiv-Museum	Roßdorfer Straße 2	Wiesenthal	2023	1685		http://www.dorf-aktiv-museum.de
+40	Freibad Wiesenthal			2000	1706
+45				2048	2144
+46				2049	2145
+72	Gemeindebibliothek			2047	2156			Fr 14:00–16:00
+66	Roßdorf 1866 - Gefecht am Nebel;Wagner-Stube;Kleine Galerie			2047	2156	036968 503 2		Sa–So 14:00–17:00
+24	Tina's Physiotherapie	Salzunger Straße 9	Roßdorf	2043	2170	036968 626066
+56	Reit-Wanderhof "Wiesenköhler"			2028	2178
+38,60	Silent Valley Archers			2027	4854		www.silent-valley-archers.de
+46				2126	1090
+40	Freibad Dermbach	Schwimmbadweg 14	Dermbach	2125	1096
+44				2143	1189
+77	Volkshochschule Wartburgkreis - Außenstelle Dermbach	Schulstraße 2	Dermbach	2144	1190		www.vhs-wartburgkreis.de
+1,2	Zahnarztpraxis Mäurer	Rödestraße 38	Dermbach	2105	1195	036964 866246		Mo, Mi 7:30–13:00; Di, Do 7:30–16:00; Fr 7:30–12:00; Sa, So, Feiertag zu
+38	Brieftaubenverein "Rhönflieger"	Siedlung 3	Dermbach	2099	1203
+28	Dr. med. B. Angrick	Waldstraße 2	Dermbach	2125	1218
+39	Turnhalle			2074	2119
+39	Sportpark Rossdorf Rhön			2062	2143
+30	Qi Gong Haus	Salzunger Straße 32b	Roßdorf	2061	2167		http://qi-gong-haus.de
+44				2103	2477
+67	Schöne Aussicht			2071	3799
+34,33	Auszeit		Schmalkalden	2088	4207		www.nicole-jungk-auszeit.de
+40	Freibad Näherstille	Am Schwimmbad 8	Schmalkalden	2145	4698		www.schmalkalden.com/natur-aktiv/schwimmen/freibad-naeherstille/
+46				2141	4706
+38	SG Bremen/Rhön	Bremer Aue 1	Geisa	2247	0
+39	SV Blau-Weiß Dermbach 1872 e.V.			2220	1155
+0,10	Medizinisches Versorgungszentrum	Geisaer Straße 20	Dermbach	2185	1163
+87	Rassegeflügel & Kaninchenzuchtverein 1906 e.V.	Geisaer Straße 16b	Dermbach	2179	1168
+87	Kultur- und Freizeitverein	Geisaer Straße 16b	Dermbach	2179	1169
+78,75	Schlosshalle	Geisaer Straße 16 C	Dermbach	2182	1170
+87	Backfrauenverein Dermbach			2180	1171
+78	Kleinkunstbühne Dermbach	Geisaer Straße 16a	Dermbach	2175	1172
+66	Museum der Thüringischen Rhön	Kirchberg 5	Dermbach	2164	1172		www.dermbach.de/tourismus-kultur/museen/museum-dermbach	Mo–So nach Vereinbarung
+87	Dermbacher Carnevalsverein e.V.	Geisaer Straße 16a	Dermbach	2176	1174
+72	Dermbacher Bibliothek	Geisaer Straße 16	Dermbach	2178	1175
+0	Allgemeinmedizin	Steinstraße 2c	Dermbach	2153	1195
+6	Dipl. med. E. Heller	Lengsfelder Straße 2	Dermbach	2169	1202
+0	Praxis M. Tschaeche	Lengsfelder Straße 5	Dermbach	2177	1209
+67	Horn			2225	1769
+45				2229	2983
+1,0	Zahnarztpraxis Dr. Heiko Roth	Alexander-Puschkin-Straße 16	Schmalkalden	2223	3512	036848 21867		Mo, Do 8:00–11:00, 15:00–18:00; Di 8:00–11:00, 14:00–15:00; Mi 7:00–11:00; Fr 8:00–11:00
+24	Katrin Werner	Rudolf-Breitscheid-Straße 6a	Schmalkalden	2246	3519	036848 27772
+0	Allgemeinmedizin	Bahnhofsallee 11	Wernshausen	2230	3523	036848 21820		Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 14:00–19:00; Fr 8:00–12:00; Sa nach Vereinbarung
+44				2203	3524
+0	Praxis-Kinderland	Bahnhofsallee 3	Schmalkalden	2224	3531	036848 20502		Mo, Mi–Fr 8:00–14:00; Di 12:00–18:00
+39	SG Wernshausen / Fambach			2226	3601
+87	DRK-Ortsverband Niederschmalkalden			2184	3681		http://www.drk-niederschmalkalden.de
+0,5	Arztpraxis Simon	Hauptstraße 29	Schmalkalden	2171	4083		http://www.annette-simon.de
+24	Physiotherapie Evelin Storch	Hauptstraße 29 a	Schmalkalden	2171	4087
+66	Viba Nougat-Welt	Nougat-Allee 1	Schmalkalden	2183	4362		viba-schmalkalden.de	Mo–So 10:00–18:00
+22	Elisabeth Klinikum Schmalkalden	Eichelbach 9	Schmalkalden	2220	4405	03683 645 0	www.elisabeth-klinikum.de
+39	Hans Dieter Clemen Sporthalle			2188	4424
+3	Gynäkologie	Eichelbach 1	Schmalkalden	2216	4424	03683 604602	gynpraxis-fleischmann.de
+7	Hals-Nasen-Ohren-Heilkunde	Eichelbach 1	Schmalkalden	2215	4427			Mo–Fr 8:00–12:00, 14:00–18:00
+44				2183	4428
+0,3,7,4	Ärztehaus am Solbad	Eichelbach 1	Schmalkalden	2213	4429	03683 604 602	gynpraxis-fleischmann.de/home/
+0	Allgemeinmedizin	Eichelbach 2a	Schmalkalden	2218	4432	03683 408 686		Mo–Fr 7:30–11:30, Mo 15:30–18:30, Mi 15:30–18:30
+45				2190	4433
+23	Ärztehaus	Eichelbach 2a	Schmalkalden	2217	4433
+44				2191	4436
+30,6	Naturheilpraxis für Augenheilkunde/Augenoptik Schulze	Bahnhofstraße 72	Schmalkalden	2211	4441	03683 403 388	www.optik-schulze.de
+77	Volkshochschule Schmalkalden	Sandgasse 2	Schmalkalden	2203	4454	03683 402 825	www.vhs-sm.de
+87	Villa K	Pfaffenwiese 2	Schmalkalden	2220	4479
+50				2247	4480
+1	Zahnmedizin	Steinerne Wiese 10	Schmalkalden	2237	4488	03683 403066		Mo–Di 8:00–12:00; Mi 9:00–13:00; Do 15:00–19:00, Fr 8:00–13:00
+19,1,2	Praxis-Klinik Hardy	Katzensprung 1	Schmalkalden	2237	4495	03683 409 424	www.praxis-hardy.de	Mo–Fr 8:30–13:00, Mo, Di, Do 14:00–16:00
+33	EasyFitness Schmalkalden			2222	4496	03683 6595289	easyfitness.club/studio/easyfitness-schmalkalden/	Mo–Fr 8:00–22:00; Sa, So 10:00–18:00
+74	Vereinslokal - Zum Bergfreund	Haindorfsgasse 18	Schmalkalden	2219	4497		sportlerchor-bergfreunde.de
+72	Heinrich-Heine-Bibliothek	Kirchhof 4	Schmalkalden	2219	4501	03683 606216	www.stadtbibliothek-schmalkalden.de
+66	Historicum Zinnfigurenmuseum	Gillersgasse 1	Schmalkalden	2221	4507		www.zinnfigurenmuseum.com	Mo, Di, Do, Fr 10:00–13:00, 15:00–18:00; Mi 10:00–18:00; Sa 10:00–12:00
+14	Diabetologie	Neumarkt 6	Schmalkalden	2237	4516	03683 603962	www.dr-fahr.de	Mo 8:00–16:00; Di, Do 8:00–18:00, Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+17	Urologie	Neumarkt 8	Schmalkalden	2239	4520			Mo, Do 8:00–15:00; Di 8:00–17:00; Mi 8:00–12:00; Fr 8:00–10:00; Sa, So, Feiertag zu
+66	FachwerkErlebnisHaus	Weidebrunner Gasse 13	Schmalkalden	2245	4524			Di–Sa 11:00–17:00
+32	Hebammenpraxis Katharina Spieß			2219	4530
+30	Naturheilpraxis Barbara Ruske			2219	4530	03683 603 666
+1	Zahnmedizin	Herrengasse 4	Schmalkalden	2230	4531	03683 601704		Termine nach Vereinbarung, 03683–601704
+0	Allgemeinmedizin	Lutherplatz 13	Schmalkalden	2223	4532	03683 604 617		Mo–Fr 7:30–11:30, Mo 15:00–17:00, Di 15:00–18:00
+2	Kieferorthopädie	Stiller Gasse 18	Schmalkalden	2210	4539	03683 403933		Mo, Mi 7:30–15:30; Di, Do 7:30–18:00; Fr, Sa, So, Feiertag zu
+1	Beez Birgit und Christian Zahnärzte	Hoffnung 36	Schmalkalden	2223	4541	03683 603897	www.zahnarztpraxis-beez.de	Mo–Do 7:30–18:00; Fr 7:30–12:30; Sa–So zu
+44				2240	4552
+66	Museum Schloss Wilhelmsburg	Schloßberg 9	Schmalkalden	2232	4554		www.museumwilhelmsburg.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00
+44				2210	4623
+44				2171	4643
+72	Cellarius Bibliothek	Blechhammer 1		2174	4651		www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/cellarius-hochschulbibliothek	Mo–Do 9:00–18:00; Fr 9:00–17:00; Sa–So zu
+36				2160	4658
+45				2158	4661
+46				2156	4664
+33	JOY-Fitness- und Gesundheitszentrum	Allendestraße 13a	Schmalkalden	2234	4693			Mo–Fr 8:00–22:00, Sa 10:00–18:00, So 10:00–13:00
+44	Tischtennisplatze			2212	4697
+39	JOYmed - Schmalkalden	Asbacher Straße 17c	Schmalkalden	2196	4738		www.joymed.de
+86	Jugendhaus Walperloh	Allendestraße 64	Schmalkalden	2239	4739	03683 4099694	http://jugendscheune.de
+38,41	SG Bremen			2253	138		stadt-geisa.org/sg-bremen-rhoen-e-v/
+67	Am Wartburgblick			2254	563
+39	Motocross-Trainingsstrecke Unteralba			2324	1344
+56	Stockborn Ranch			2311	1975		www.stockborn-ranch.de
+44				2271	4492
+24		Kanonenweg 3	Schmalkalden	2258	4496	03683 407 9565	www.physiotherapie-bauer.com
+0	Allgemeinmedizin	Rötweg 11	Schmalkalden	2261	4498		www.praxis-syre.de
+24	Medizentren - Gesundheitszentrum Schmalkalden	Am Alten Graben 2	Schmalkalden	2260	4521		www.medizentren.de
+44				2274	4522
+45				2276	4526
+0	Allgemeinmedizin	Waldhausstraße 2	Schmalkalden	2283	4556	03683 408600
+73	Musikschule Schmalkalden	Krumme Hohle 15	Schmalkalden	2320	4562	03683 402896	www.musikschule-schmalkalden.de
+44				2423	2041
+58	Rhön Tauchclub e.V,			2420	2046
+67	Pleßturm			2438	2418
+1	Zahnarztpraxis Grit Häfner	Mühlweg 14b	Fambach	2419	3674	036848 21515		Mo 8:00–18:00; Di, Do–Fr 8:00–15:00; Mi 13:00–18:00
+0	Allgemeinmedizin	Schulweg 8	Fambach	2372	3708	036848 22496		Mo, Di, Mi, Fr 8:00–12:00; Do 14:00–18:00; Feiertag zu
+86	Kellerasseln			2374	3721
+39	Sporthalle Fambach			2375	3731
+46				2363	3732
+67	Werrablick			2393	3870
+67	Aussichtspunkt Röthkuppe			2403	4213
+44				2353	4544
+0	Praxis Carmen Nensel	Straße der Einheit 30	Oechsen	2465	625
+72	Bibliothek			2460	661			Do 16:00–17:00
+36	Fitness-Treff am Teich			2458	677
+46				2469	685
+38	FSV Rot-Weiss Breitungen e.V.	Stockbornstraße	Breitungen/Werra	2527	3384
+66	Hochofenmuseum Neue Hütte	Neue Hütte 1	Schmalkalden	2492	4701	03683 403018	www.hochofenmuseum.de	Apr–Okt: Mi–So 10:00–17:00; Nov–März: Do–So 11:00–16:00; für Gruppen auch andere Öffnungszeit möglich
+24	Physiotherapie Werner	Schmalkalder Straße 2	Floh-Seligenthal	2544	4804	03683 465557
+60	Bürgerschützenverein Höhnberg 1913	Tambacher Straße 78a	Floh-Seligenthal	2543	4882	03683 605970
+67	Mieswarzer Stein			2609	200
+45				2633	1542
+46				2620	3148
+52				2613	3175
+86	Kulturhaus Kraftwerk			2597	3205
+45				2604	3206
+38	FSV Rot-Weiss Breitungen e.V.	Salzunger Straße 20b	Breitungen/Werra	2605	3210
+39	Sportzentrum Breitungen	Riegelsweg 1	Breitungen/Werra	2552	3254
+7	Praxis Dr. Andrea Reinhard			2596	3275
+27	Heidi Abig Logopädische Praxis			2585	3297
+44				2570	3304
+45				2592	3329
+66	Museum für Brauchtum			2594	3387
+24	Therapie – und Wellnesszentrum Viva Aktiva	Körler Straße 10	Floh-Seligenthal	2557	4758	03683 7579538	viva-aktiva.de	Mo, Mi 9:00–15:00; Di, Do 13:00–19:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+26	Praxis für Hand- & Ergotherapie Hess	Aueweg 11	Floh-Seligenthal	2608	4761	03683 4633927	www.ergotherapie-hess.de
+73	Musikpädagoge Ritzmann	Bahnhofstraße 14	Floh-Seligenthal	2566	4805	03683 488247
+0	Allgemeinmedizin	An der Spitze 3	Floh-Seligenthal	2571	4819	03683 40530
+24,26	Praxis für KEP – Kinesiologie Ergotherapie Physiotherapie	Gartenstraße 16	Floh-Seligenthal	2551	4853	03683 405334
+38	name=SV Wolf Wölferbütt			2681	474
+44				2683	533
+67	Rhönblick			2689	4439
+0	Allgemeinmedizin	Am Drahthammer 1	Floh-Seligenthal	2686	4722	03683 604650
+24,25	Physiotherapie Oschmann	Neue Straße 5	Floh-Seligenthal	2662	4745	03683 608073
+45				2712	4786
+38,60	Bürgerschützenverein „Höhnberg 1913“ e.V. Floh			2673	4850
+67	Maßkopf			2682	4911
+22	Dr. Becker Burg-Klinik	Am Burgplatz 19	Dermbach	2824	1276
+0	Allgemeinmedizin	Obertor 11	Dermbach	2833	1282	036965 61240		Mo 8:00–12:00, 16:00–18:00; Di, Do 8:00–12:00; Mi 10:00–12:00; Fr–So, Feiertag zu
+1	Praxis Chr. Eickhorst	Amtsstraße 8	Dermbach	2823	1293
+0	Gem.Praxis Hoßfeld	Steinweg 4	Dermbach	2806	1295
+39	Langenfelder Sportverein 1919 e.V.			2849	2042
+31	Sanjan Thai Wellness	Karl-Marx-Straße 43	Brotterode-Trusetal	2781	3955	036840 233833	www.sanjan-thai-wellness.de
+35	Bushido Karate Trusetal e.V.	Karl-Marx-Straße 35	Brotterode-Trusetal	2789	3973	0176 97736516
+0	Arztpraxis Thomas Kieschnick	Alt Herges 5	Brotterode-Trusetal	2807	3977	036840 81435	www.arztpraxis-kieschnick.de	Mo–Do 8:00–13:00; Di 8:00–13:00, 15:00–17:00; Fr 8:00–12:00
+24	Antje Dietz Krankengymnastik-Praxis	Nentershäuser Straße 14	Brotterode-Trusetal	2837	4077	036840 81524
+66	Besucherbergwerk Hühn	Eisensteinstraße 91	Brotterode-Trusetal	2841	4219		www.besucherbergwerk-trusetal.de
+67	Wallenburger Turm			2817	4301
+67	Blich nach Trusetal			2760	4457
+1	Zahnmedizin	Heubergstraße 30	Floh-Seligenthal	2758	4669	036849 21373	www.zahnarztpraxis-ender-gebhardt.de	Mo, Di 8:00–12:00, 13:00–17:00; Mi, Fr 7:00–12:00; Do 10:00–14:00, 15:00–19:00; Sa, So, Feiertag zu
+67	Kleine Wiese am Hundsrück			2823	4717
+67	Am Hundsrück			2787	4732
+66	Keltendorf Sünna			2933	239		http://www.keltendorf-suenna.de
+38	FSV Blau-Weiß Völkershausen			2944	475		www.fsv-voelkershausen.de
+44				2940	479
+46				2908	1146
+40	Freibad Stadtlengsfeld			2905	1152
+24	Physiotherapie Möller & Zimmermann	Hauptstraße 57	Bad Salzungen	2915	2128	03695 604324	moeller-zimmermann-physiotherapie.weblocator.de	Mo–Fr 8:30–19:00; Sa, So, Feiertag zu
+1	Praxis Reinhard	Karl-Marx-Straße 32	Barchfeld-Immelborn	2946	2766
+0	Praxis S. Scherf	Hasental 8	Barchfeld-Immelborn	2929	2768
+66	Heimatstube	Bergstraße 21	Barchfeld-Immelborn	2908	2776
+39	SV Grün-Weiß Immelborn e.V.			2874	2873
+41	TuS Meimers 04 e.V.			2931	3565
+38,41	SV Stahl Brotterode-Trusetal e.V.	Am Sportplatz 1 A	Brotterode-Trusetal	2917	3908	036840 81084	www.stahlelf.com
+45				2863	4029
+44				2864	4058
+62	Biathlonanlage im Grumbach			2893	4285
+38,56	Reitsportgemeinschaft Sünna			2969	75
+67	Kleines Steinmeer			3040	320
+79	Freilichtbühne Völkershausen			2962	438
+1	Dipl.Stom. U. Krech	Friedensplatz 3	Vacha	2977	473
+38	SV 59 Martinroda			3032	771
+45				3040	776
+22	Klinikum Bad Salzungen	Lindigallee 3	Bad Salzungen	3033	2186
+10	Innere Medizin	Kirchplatz 12	Bad Salzungen	3041	2190
+44				3033	2192
+56,40	Reitverein Barchfeld/Werra, Bad Salzungen e.V.	Honigbach 16	Bad Salzungen	3042	2300
+46				3027	2322
+44				3026	2324
+40	Freibad Drei Eichen			3026	2334
+46				3028	2343
+44				3030	2344
+33	Joy Fitness-Gesundheitszentrum	Kaltenborner Straße 75	Bad Salzungen	3017	2346
+45	Basketball Platz			2986	2399
+1	Praxis U. Willing	Wörthsgasse 2	Barchfeld-Immelborn	3017	2966
+10	Dipl. med. M. Emmerich	Nürnberger Straße 24	Barchfeld-Immelborn	2977	3000
+45	Schul-Basketballplatz			2990	3030
+1	Elke Nelles			2995	3062	036961 40141
+24,31	Krankengymnastik+Massage	Scheerstädter Weg 11	Barchfeld-Immelborn	3002	3062	036961 40135		Mo–Do 8:00–12:00, 13:00–18:00; Fr 8:00–12:00, 13:00–14:00
+53	Kegelbahn			2995	3074
+60	Barchfelder Schützenhaus	Am Sportplatz 2	Barchfeld-Immelborn	2988	3085
+19	Dipl. med. Ziegler	Goethestraße 14	Barchfeld-Immelborn	3039	3088
+50				2983	3102
+39	FC 02 Barchfeld e.V.			2989	3103
+56	Reit- und Fahrverein Liebenstein-Sorga e.V.	Sorga 9	Bad Liebenstein	2951	3449
+65	Zwergen-Park Trusetal	Brotteroder Straße 55	Brotterode-Trusetal	2965	4225		www.zwergen-park.de
+65	Klangpfad Trusepark			2979	4239		klangpfad-trusepark.de
+67	Mommelstein			3030	4449
+1	Zahnmedizin	Am Röder 5	Floh-Seligenthal	2960	4725	036849 21249
+0	Allgemeinmedizin	Friedrichrodaer Straße 37	Floh-Seligenthal	2955	4744	036849 21444
+66	Heimatmuseum			2967	4753
+72	Bibliothek Kleinschmalkalden	Marktplatz 1	Floh-Seligenthal	2967	4755			Mo 9:00–11:00; Mi 14:30–17:30; Di, Do–So, Feiertag zu
+24	Praxis für Physiotherapie Woyna-Pantschenko	Ebersbach 7	Floh-Seligenthal	2990	4776	036849 20284
+86	Jugendhaus Kleinschmalkalden	Ortsstraße 7	Floh-Seligenthal	3022	4950
+40	Waldschwimmbad Kleinschmalkalden	Schneidmühlengrund	Floh-Seligenthal	3032	4996	036849 229679	floh-seligenthal.de/tourismus-freizeit/familienvergnuegen/schwimmbaeder/
+56	Big-Hill-Ranch			3076	696		www.big-hill-ranch.de
+53	Kegelbahn Leimbach			3148	1822			Di 15:30–20:00; Do 16:45–20:00
+24	Physiotherapie Jungmann	Hermannsrodaer Straße 3	Leimbach	3146	1855	03695 621235
+38	Sportlerheim FSV Leimbach	Feldstraße 5	Leimbach	3135	1902
+39	Leimbachhalle	Teichstraße 25	Leimbach	3073	1974
+0	Praxis für Allgemeinmedizin	Salzunger Straße 62	Leimbach	3148	1992	03695 622234	hausarzt-leimbach.de	Mo, Mi, Fr 8:00–12:00; Di 15:00–18:00; Do 8:00–11:00; Sa, So, Feiertag zu
+23	Dipl. med. H. Baer	Keplerstraße 5	Bad Salzungen	3087	2128
+39	Schulsportzentrum			3089	2186
+50	Skateplatz			3088	2197
+80	PAB Kinocenter			3093	2204		www.pab-kino.de
+10	Polikseniya Milenska-Ilieva	Untere Beete 1	Bad Salzungen	3112	2209	03695622329
+1	Praxis Dr. med. dent. R. Tischer	Langenfelder Straße 27	Bad Salzungen	3074	2267
+33	Joy Fitness-Gesundheitscenter			3119	2272
+4	Dipl. med. J. Hammerath	Rosa-Luxemburg-Straße 13	Bad Salzungen	3136	2282
+22	Charlottenhall	Mathilde-Wurm-Straße 7	Bad Salzungen	3135	2300	03695 6923 0	charlottenhall.com	Mo–Fr 7:00–18:00; Sa–So zu
+20	Radiologie	Langenfelder Straße 8	Bad Salzungen	3104	2303
+1	Zahnmedizin	Langenfelder Straße 7-9	Bad Salzungen	3099	2306
+10	Innere Medizin	Langenfelder Straße 7-9	Bad Salzungen	3097	2307
+17	Urologie	Langenfelder Straße 7-9	Bad Salzungen	3098	2310
+16	Psychiatrie	Johann-Theodor-Roemhildt-Straße 6	Bad Salzungen	3134	2315
+1	Zahnmedizin	Leimbacher Straße 6	Bad Salzungen	3120	2319
+1	Zahnmedizin	Rudolf-Breitscheid-Straße 15	Bad Salzungen	3142	2323	036921 964 69
+77	Volkshochschule Wartburgkreis	Andreasstraße 11	Bad Salzungen	3105	2325		www.vhs-wartburgkreis.de
+72	Stadt- und Kreisbibliothek Bad Salzungen			3113	2335			Mo 13:00–18:00; Di–Fr 10:00–13:00, Di 14:00–17:00, Do 14:00–18:00; Sa 10:00–12:00
+73	Musikschule Wartburgkreis	Kurhausstraße 14	Bad Salzungen	3111	2339
+28	Simone Hössel / Ute Kaiser			3141	2345
+10	Dr. med. U. Kopplin	Kirchplatz 12	Bad Salzungen	3127	2345
+57	Bootsverleih			3088	2362
+3	Dipl. med. S. Färber	Nappenplatz 31	Bad Salzungen	3146	2364
+0	Praxis Dr.med. Serban	Nappenplatz 31	Bad Salzungen	3145	2365
+16	Kinder- und Jugendpsychiatrie	Sulzberger Straße 6	Bad Salzungen	3126	2368
+22	Caritas-Heim Maria am See	Am Stadion 14	Bad Salzungen	3069	2378
+71	Planetarium	Burgseestraße 7	Bad Salzungen	3081	2380
+22	Asklepios Burgseekliniken (Parkklinik)	Burgseestraße 5	Bad Salzungen	3080	2393
+46				3061	2396
+45				3055	2400
+1	Zahnmedizin	Hübscher Graben 18	Bad Salzungen	3121	2403	036921 964 69
+41	Werraenergiestadion	Am Stadion 19	Bad Salzungen	3058	2410	03695 671177
+3	Dipl. med. L. Krumbein	Albert-Schweitzer-Straße 20a	Bad Salzungen	3074	2425
+1	Dentalpraxis Gaßdorf	August-Bebel-Straße 8	Bad Salzungen	3132	2431	036921 964 69		Mo–Fr 8:00–12:00, Mo, Di 13:30–18:00, Do 13:30–16:00
+1	Dentalpraxis E. Proske	Albert-Schweitzer-Straße 30	Bad Salzungen	3074	2434	036921 964 69
+50	Skateanlage			3091	2473
+86	Jugendfreizeitzentrum Allendorf	Straße der Einheit 137	Bad Salzungen	3095	2477		http://www.badsalzungen.de/de/jugendeinrichtungen/article-1127.html
+1	Dentalpraxis Bauer & Roth	Heinrich-Heine-Straße 38	Bad Salzungen	3122	2478	036921 964 69
+45				3093	2479
+46				3077	2480
+49	Piratenkopf			3095	2482
+44				3076	2483
+66	Stadtmuseum Türmchen	August-Bebel-Straße 69	Bad Salzungen	3125	2521
+46				3056	2537
+45				3102	2542
+39	Im Tuppengrund			3097	3262
+38	MSC "Tuppengrund" e.V. Barchfeld	Liebensteiner Straße 22	Barchfeld-Immelborn	3093	3272
+40	Deutscher Schäferhundeverein e.V. Bad Liebenstein/Schweina			3121	3391
+24	Physiotherapie Engel			3121	3425
+56	Reiterhof Bad Liebenstein			3108	3430	036961 69741	http://www.reiterhof-badliebenstein.de
+56	Reiterhof Jutta Wagner	Barchfelder Straße 43	Bad Liebenstein	3113	3433
+22	Kurparkklinik Dr. Lauterbach	Heinrich-Mann-Straße 5	Bad Liebenstein	3143	3520	036961 790	www.dr-lauterbach-klinik.de
+22	MEDIAN Heinrich-Mann-Klinik	Heinrich-Mann-Straße 34	Bad Liebenstein	3104	3524	036961 370	www.median-kliniken.de/de/heinrich-mann-klinik-bad-liebenstein/
+1	Praxis Holger Rößler	Puschkinstraße 24	Bad Liebenstein	3127	3531	036961 72321
+27	J. Maibaum			3149	3532
+22	m&i-Fachklinik Bad Liebenstein	Kurpromenade 2	Bad Liebenstein	3138	3532	036961 660	www.fachklinik-bad-liebenstein.de
+29	S. Ulrich			3149	3533
+1	Dr. Katrin Bauer	Herzog-Georg-Straße 38	Bad Liebenstein	3150	3542			Mo 8:00–15:00; Di 7:30–13:00, 14:00–19:00; Do 7:30–13:00, 14:00–19:00; Fr 7:30–12:00; Mi nach Vereinbarung; Sa, So, Feiertag zu
+67	Gerhart-Hauptmann-Blick			3106	3566
+72	Stadt- und Kurbibliothek			3141	3567			Mo 10:00–12:00; Di 10:00–12:00, 14:00–17:00; Do 14:00–17:00; Fr 10:00–12:00, 15:00–18:00
+79	Comödienhaus	Herzog-Georg-Straße 66	Bad Liebenstein	3138	3573
+66	Brunnentempel			3137	3577			Immer offen
+79	Freilichtbühne			3139	3588
+67	Heller Blick			3142	3604
+66	Schaubergwerk Am Aschenberg	Inselbergstraße 26	Bad Liebenstein	3119	3622		arschleder.de.tl
+67	Südthüringens schönste Aussichten			3111	4028
+67	Eckis Aussicht			3143	4779
+46				3207	131
+40	Freibad Vacha			3177	140
+1	Praxis mit Weitblick	Thomas-Müntzer-Straße 40	Vacha	3213	289
+38	SV Dietlas			3182	801
+39	Waldstadion Merkers	Waldstadion 1	Krayenberggemeinde	3158	1096
+66	Erlebnisbergwerk Merkers	Zufahrtstraße 1	Krayenberggemeinde	3209	1228	03695 614101	www.erlebnisbergwerk.de	Di–Sa 8:30–16:00
+24,25	Physiotherapie Dehmelt	Rosenweg 3	Leimbach	3217	1766
+40	SOLE Aktivbad	Am Flößrasen 1	Bad Salzungen	3165	2336	03695 69340	http://www.keltenbad.de
+66	Salzmuseum	An den Gradierhäusern 4	Bad Salzungen	3156	2341			Mo–So 10:00–17:00
+4	Praxis Dr. med. Rappsilber	Silge 17	Bad Salzungen	3151	2364
+67	Stadtblick			3208	2402
+41	Frankensteinarena			3160	2542
+39	Werratal Salt Kings Kloster			3160	2547
+67	Stadtblick			3157	2601
+23	Praxis S. Finger	Rudolf-Breitscheid-Straße 12	Bad Liebenstein	3239	3356
+10	Innere Medizin	Rudolf-Breitscheid-Straße 12	Bad Liebenstein	3240	3356
+22	Immanuel Therapiezentrum Bad Liebenstein	Altensteiner Straße 131	Bad Liebenstein	3163	3356
+2	Kieferorthopädie	Rudolf-Breitscheid-Straße 8	Bad Liebenstein	3239	3361
+1	Zahnmedizin	Rudolf-Breitscheid-Straße 15	Bad Liebenstein	3236	3366
+23	Robert Riede	Bahnhofstraße 61	Bad Liebenstein	3235	3390		praxis-riede.de
+1	Praxis Ruhmann	Bahnhofstraße 74	Bad Liebenstein	3238	3393
+1,2	Dr. Wangemann			3216	3403		www.kfopraxis-wangemann.de
+5	Dermatologie			3204	3415
+10	Innere Medizin	Am Mühlweg 29	Bad Liebenstein	3155	3439
+24	Physiotherapie Hahn			3166	3450
+3	Dr. med. N.G. Wangemann	Bahnhofstraße 7	Bad Liebenstein	3170	3463			Nach Vereinbarung
+44				3176	3478
+33	JOY-Express	Herzog-Georg-Straße 5	Bad Liebenstein	3158	3496		www.joy-express.de	Mo–So 6:00–23:00
+44				3189	3505
+0	Gemeinschaftspraxis Töpfer, Lorenz, Wuschke	Neuer Kurpark 1	Bad Liebenstein	3153	3511
+40	SV Medizin Bad Liebenstein 1950 e.V.			3201	3512
+86	Jugendclub	Auenweg 7B	Bad Liebenstein	3211	3520
+31	Ergotherapie Lara Aubel			3155	3525
+23	Praxis Heidt			3154	3538		www.praxis-heidt.de
+64	Tierpark Bad Liebenstein	Elisabethpark 14	Bad Liebenstein	3209	3549		www.tierpark-bad-liebenstein.de
+23	MVZ			3153	3551
+66	Heimatstube	Obere Straße 41	Brotterode-Trusetal	3248	4387		http://www.heimatstube-brotterode.de	Sa 10:00–11:00
+50				3248	4503
+40	Inselbergbad			3238	4538	036840 3730	www.inselbergbad.de	Feiertag, Mo–So 10:00–21:00
+7	MUDr. D. Merjava	Steinweg 6	Vacha	3253	193
+24	Alban & Heßler			3253	193
+3	Alexandra Franz	Steinweg 6	Vacha	3254	194
+19	Dipl.-Med. Matthias Nennstiel	Markt 2	Vacha	3267	206	036962 2710
+23	Ärztehaus am Markt	Markt 2	Vacha	3267	207			Mo, Do 8:00–12:00, 13:00–16:00; Di 8:00–14:00; Mi, Fr 8:00–13:00
+53	Eddys Bowlingbar	Markt 30	Vacha	3281	213		www.eddys-bowlingbar.de	Mi–Sa 18:00–1:00, So 18:00–23:00
+87	Carneval Club Vacha			3296	214
+1	Gem. Praxis R. u. K. Köberich	Widemarkter Straße 9	Vacha	3265	219
+72	Stadtbibliothek Vacha	Kirchplatz 8	Vacha	3287	221			Di, Fr 15:00–18:00, Do 14:30–18:30
+24	Sawadee - Katja Güth	Widemarkter Straße	Vacha	3266	230	036962 533663
+66	Burg Wendelstein	Untertor 8 A	Vacha	3290	235		www.vacha.de/museum.html	Di, Do–Fr 10:00–17:00, Mi 10:00–12:00, Sa–So 14:00–17:00
+53	Kegelbahn Dorndorf			3339	883
+40	Schwimmhalle und Sauna Dorndorf	Über der Sporthalle 2	Krayenberggemeinde OT Dorndorf	3339	887		www.krayenberggemeinde.de/verzeichnis/visitenkarte.php?mandat=108050
+86	Jugendclub Merkers `69			3251	1146
+56,40	Reit- und Fahrverein Bad Salzungen e.V.			3271	2261
+41	SV Gumpoldia Gumpelstadt e. V.			3327	2911		www.sv-gumpoldia.de
+44	TTV Altenstein e.V.	Salzunger Straße 1d	Bad Liebenstein	3280	3387
+1	Zahnmedizin	Glücksbrunner Straße 10	Bad Liebenstein	3279	3400
+52,40	KC Union Schweina-Bad Liebenstein e.V.	Altensteiner Straße 19 a	Bad Liebenstein	3269	3404
+1	Praxis H. Roth	Glücksbrunn 10	Bad Liebenstein	3298	3439
+66	Altensteiner Höhle			3289	3459		www.bad-liebenstein.de/altensteiner-hoehle	Do, So 14:00–15:00; Apr–Okt Do, So 10:00–11:00
+67	Morgentor-Plateau			3290	3490
+67	Bonifatiusfelsen			3344	3506
+67	Blumenkorbfelsen			3328	3516
+67	Steinbacher Blick			3349	3597
+24	B. Brümmel Praxis für Physiotherapie	Steiger 16 a	Bad Liebenstein	3349	3637
+66	Heimatstube Steinbach	Kirchweg 6	Bad Liebenstein	3347	3646		www.bad-liebenstein.de/sehenswuerdigkeiten/heimatmuseum-steinbach
+67	Mittlere Laus			3270	3715
+38,60	Schützenverein Brotterode			3292	4289
+33	Ray's Fitness Club	Am Zollhaus 41	Philippsthal (Werra)	3390	2	06620 1790	http://www.raysfitness.de	Immer offen
+1	Praxis Akkoyun	Rathausstraße 7	Philippsthal	3422	16	06620 8585	www.praxisklinik-implantologie.de	Mo–Di 8:30–12:00, 14:00–18:00; Mi 8:30–18:00; Do 8:30–14:00; Fr 8:30–12:00
+66	Grenzmuseum			3413	65			Nach telefonischer Anmeldung
+38	Sportlerheim Verein für Leibesübungen 1930 e.V. Philippsthal	Am Sportplatz 1	Philippsthal	3389	67
+41	Verein für Leibesübungen 1930 e.V. Philippsthal			3388	68
+38	Dorndorfer SV03			3374	819
+66	Heimatstube Dorndorf	Bahnhofstraße 29	Krayenberggemeinde	3369	896
+39	SV Blau-Weiß 09 Kieselbach			3390	1174
+50				3381	1177
+66	Brauchtumsmuseum			3437	1217
+24	Heß			3414	1243
+40	Freibad Tiefenort			3351	1625			Mai–Sep: Mo–Fr 12:00–19:00; Mai–Sep: Sa, So, Feiertag 10:00–20:00
+46				3351	1635
+1	Dentalpraxis Dr. wolfram	Werrator 45	Bad Salzungen	3366	1652	036921 964 69		Mo–Di, Do–Fr 8:00–12:00; Mi 8:00–12:00, 14:00–18:00; Sa–So zu
+0	Allgemeinmedizin	Werrator 45	Bad Salzungen	3366	1654			Mo, Do 8:00–13:00, 15:00–18:00; Di–Mi, Fr 8:00–12:00; Sa–So zu
+0	Allgemeinmedizin	Heiligkreuz 6	Bad Salzungen	3404	1657
+66	Heimatmuseum am Amtshaus			3406	1671			Nach Vereinbarung
+73	Musikschule Fröhlich	Im Addig 4	Bad Salzungen	3356	1733
+39	Waldstadion Kaffeetälchen			3417	1778
+67	Schau ins Land			3433	1854
+86	Jugendclub	Hecke 30	Bad Salzungen	3440	2443
+32	Hebamme Sandra Arnold	Georg-Heim-Straße 1	Bad Salzungen	3430	2900
+6	Dipl. med. B. Engler	Moorgrundstraße 25	Bad Salzungen	3359	2901
+0,3	Dr. med. Kaiser-Nehrdich	Hintergasse 28	Bad Salzungen	3403	2931
+46				3375	2963
+40	Freibad Gumpelstadt			3374	2967		www.badsalzungen.de/de/freibad-gumpelstadt.html	Mo–Fr 12:00–19:00; Sa, So 10:00–20:00 Je nach Witterung und Ferienzeit
+40	BioBad Glücksbrunn	Kisseler Straße 68	Bad Liebenstein	3374	3391	036961 699263
+46				3376	3395
+67	Teufelsbrücke			3385	3472
+38,60,40	Schützengemeinschaft Wayndkoppe Bad Liebenstein/Steinbach			3437	3632
+39	Schanzenanlage im Schleifkotengrund			3386	3791
+65	Funpark Inselsberg	Kleiner Inselsberg 3		3433	4794		www.inselsberg-funpark.de
+67	Frankfurter Berg			3469	965
+65	Westernclub			3471	1225
+38	Sportlerheim	Röhrigshofstraße 20	Bad Salzungen	3498	2180
+39	1. FC Oberrohn			3504	2181		fcoberrohn.de
+44				3467	2425
+39	1. Hecker Sportverein e.V.			3463	2425
+46				3465	2428
+84	Anglerheim			3469	2987
+39	Motocross-Gelände Heiligenberg			3514	3001
+67	Jägerstein			3500	3476
+67	Beerbergstein			3452	4417
+67	Venetianerstein			3460	4550
+67	Wartburgblick			3502	4580
+1	Praxis R. Olschack	Moorblick 8	Bad Salzungen	3622	2481
+39	SV Fortuna Möhra	Martinstraße 14	Bad Salzungen	3589	2529	03695 84494	www.fortuna-moehra.de
+87	Vereinsheim FortunaPark	Martinstraße 14	Bad Salzungen	3590	2536
+19	Dr. med. Rene Trautvetter	Türkstraße 5	Bad Salzungen	3609	2547
+56	Reit- und Fahrverein Möhra e.V.	Wethplatz 1	Bad Salzungen	3607	2561
+67	Husarenkopf			3564	2764
+44				3576	2871
+73	Musikschule Fröhlich	Spitzbergstraße 39a	Bad Salzungen	3594	2872	03695 840337	www.musikschule-froehlich.com/schnittler	Mo–Do 10:00–12:00; Fr–So, Feiertag zu
+38,41	FSV Blau-Weiß 86 Waldfisch			3580	2879
+24	Gesundheit macht Sinn	Kisselstraße 7	Bad Salzungen	3574	2888	03695 84196	www.gesundheit-macht-sinn.de
+67	Gerberstein			3594	3921
+39	SV 1930 Frauensee e.V.			3723	1467
+39	Schanzenanlage Alte Ruhl			3728	3745
+64	Greifenwarte "Falknerei am Rennsteig"	Liebensteiner Straße 108	Waltershausen	3683	4090	036929 80264	www.rennsteigfalknerei.de	Di–So 10:30–12:00, 13:00–17:00
+67	Wolfenstein			3734	4378
+1	Zahnarztpraxis Dr. Kay Fröbel	Am Guten Born 10	Heringen (Werra)	3820	47
+48	Großsporthalle	Am Vachaer Berg 4	Heringen (Werra)	3839	91
+56	Reit- und Fahrverein Heringen		Heringen (Werra)	3814	192		www.reit-und-fahrverein-heringen.de
+85	SV OG Heringen			3831	204
+87	Kaninchenzuchtverein K8	Am Steinberg 17	Heringen (Werra)	3827	211
+40	Fritz Kunze Bad			3835	233
+38,42	Tennisclub Weiss-Blau Heringen	Am Steinberg 1	Heringen (Werra)	3837	253		www.tennisclub-heringen.de
+38	MCW Heringen	Am Steinberg 2	Heringen (Werra)	3838	266		http://www.mcw-heringen.eu
+38,63	MFSC Heringen			3803	365
+38	TSV Vitzeroda			3834	740
+67	Dolinenblick			3788	1330
+66	Schloss Frauensee	Platz der Freundschaft 3	Bad Salzungen	3789	1434
+44				3791	1485
+46				3791	1488
+67	Mathildenblick an der Himmelsleiter			3801	1497
+67	Rhönblick			3797	1596
+44				3798	2298
+66	Heimatstube	An der Alten Schule 6	Bad Salzungen	3801	2302
+86	Bürgerhaus Ettenhausen/Suhl	Roter Graben 4	Bad Salzungen	3812	2321
+67	Rhönblick			3797	2896
+46				3771	3728
+67	Mühlrainstein			3828	3766
+1	Praxis P. Al-Burghol	Käthe-Kollwitz-Straße 17	Ruhla	3827	3802
+86	Offener Kinder- und Jugendclub "FREETIME" Ruhla			3816	3868
+67	Sommerstieg			3770	4522
+0	Allgemeinmedizin	Am Wallgraben 3	Waltershausen	3833	4549
+67	Treppenstein			3760	4576
+79	Bergbühne Fischbach			3820	4793
+66	Heimatstube Fischbach	Tabarzer Straße 3	Waltershausen	3846	4808
+67	Cabarz / Tabarz			3764	4908
+36	Fitnessparcour - Wachkopf			3813	4950
+67	Cabarz & Inselsberg			3831	4966
+22	Inselsberg Klinik	Fischbacher Straße 36	Bad Tabarz	3825	4998	036259 530	inselsberg-klinik.de/index.html
+0	Hausarztzentrum Heringen			3890	44
+3	Mihail Roznovanu	Friedrich-Ebert-Platz	Heringen	3890	46			Mo 8:00–12:30; Di–Fr 8:00–12:00
+1	Mohr & Schüler			3884	46
+66	Kalibergbau-Museum	Dickesstraße 1	Heringen	3869	65			Di–So 14:00–17:00
+33	FITOMAT Heringen	Hauptstraße 18	Heringen (Werra)	3877	73		fitomat.club/de/studios/heringen	Immer offen
+1	Seidel			3872	84
+21	KfH Dialyse			3875	89
+23	Dr. Wilbrandt	August-Vilmar-Straße 9	Heringen (Werra)	3876	90	06624 918811
+0	Dres. med. Thomas und Stefan Rühlmann / Ekaterina Turowa	Lindigstraße 10	Heringen (Werra)	3885	107	06624 6200	www.xn--hausarzt-rhlmann-szb.de
+86	Bürgerhaus	Obere Goethestraße 17a	Heringen (Werra)	3861	119
+39	Cross Strecke MC Ruhla			3920	3524
+39	Bermbachtalhalle	Bermbachtal 36a	Ruhla	3908	3606
+45				3910	3619
+23	Praxis J. Stanik	Wiesenstraße 6	Ruhla	3949	3642
+44				3917	3642
+33	Studio 4 - Fitness			3945	3645
+72	Stadt- und Gymnasialbibliothek			3917	3650	036929 89007	www.ruhla.de/freizeit/kultureinrichtungen/bibliothek.html	Mo, Do 9:30–12:00, 12:30–16:00; Di 9:30–12:00, 12:30–18:00
+32	B.S. Enge	Untere Lindenstraße	Ruhla	3931	3660	036929 88 473
+3	Silke Preßler			3926	3665
+1	Zahnärztin Susanne Linß			3926	3666
+0	MVZ (im 1. OG)			3918	3667
+45	Sportanlage der Breitenbergschule			3900	3682
+29	Fußpflege Friedrich			3901	3693
+66	Orts- und Tabakpfeifenmuseum	Obere Lindenstraße 31	Ruhla	3894	3696	036929 89014		Mi, Fr 8:30–20:00; Di, Do 10:00–13:00; Sa, So 13:00–17:00
+1	Praxis Köllner	Am Breitenberg 5	Ruhla	3912	3706
+1	Praxis Dr. med.dent. Hoppert	Am Reuter 8	Ruhla	3880	3808
+67	Meisenstein			3929	4319
+46				3890	4551
+40	Waldschwimmbad Winterstein	Schwarzhäuser Straße 13	Waltershausen	3892	4558
+1	Zahnmedizin	Schwarzhäuser Straße 5	Waltershausen	3877	4560	036259 58255
+40	Freibad Winterstein			3892	4561
+41	SV Etterwinden e.V.			3984	2953
+86	Bürgerhaus			3958	2969
+1	Dentalpraxis Dr. med. dent. Linß	Hutweide 8a	Bad Salzungen	3971	2986	036929 797972
+24	Physiotherapie	Ruhlaer Straße 3	Bad Salzungen	3960	3028
+65	mini-a-thür	Geschwister-Scholl-Straße	Ruhla	4001	3540	036929 80008	www.mini-a-thuer.de	Apr–Sep: Mo–So, Feiertag 10:00–18:00; Okt: Mo–So, Feiertag 10:00–17:00
+67	Carl-Alexander-Turm			4049	3569			Immer offen
+0	Praxis N. Peter			3962	3638
+86	Kulturhaus Ruhla			3991	3646
+66	Uhrenmuseum Ruhla	Bahnhofstraße 27	Ruhla	4028	3673		www.uhrenwerke-ruhla.de/museum/ueber-das-museum/	Mo, Di 10:00–16:00; Mi–Fr 10:00–18:00; Sa 10:00–15:00
+86	Bürgerhaus			4008	4488
+67	Inselsbergblick			4033	4508
+46	Turnhalle			4015	4659
+50				4147	153
+87	Altes Spritzenhaus e.V.			4119	161
+66	HIFI und Rock-Museum	Leipziger Straße 7	Gerstungen	4145	2027
+75	MAJUDO Club			4137	2032
+38	Volleyball-Club Marksuhl 02			4150	2049
+0	Allgemeinmedizin	Bahnhofstraße 32	Gerstungen	4123	2079	036921 259890
+1	Zahnmedizin	Bahnhofstraße 32	Gerstungen	4122	2081	036925 60292
+67	Am Böttchers Häuschen			4091	2283
+67	Rennsteiggrotte			4128	3322
+67	Emmytempel			4052	3666
+28	Dipl. med. H. Adam	Neue Straße 13	Ruhla	4146	3899
+67	Hohler Stein			4096	3926
+66	Heimatstube Thal	Dorfstraße 1	Ruhla	4143	3933
+0	Hausarztpraxis Lipfert & Dr. Tost	Am Park 19a	Ruhla	4146	3941	036929 62080	arztpraxis-erbstromtal.de	Mo 13:00–18:00; Di 7:00–13:00; Mi 7:00–10:00; Do 7:00–13:00, 14:00–18:00; Fr–So, Feiertag zu
+67	Scharfenburg			4147	3969		http://www.heimatverein-thal.de/bilder.html#burg
+67	Tempelchen			4120	3985
+67	Dicelstein			4052	4186
+27	Logopädische Praxis Lautstark	Hauptstraße 28b	Seebach	4150	4196	036929 169945	www.logo-lautstark.de	Mo, Do 8:00–15:00; Di, Mi 8:00–18:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+24	Praxis für Physioterapie Schäfer	Hauptstraße 28b	Seebach	4149	4197		www.physio-stefanie-schaefer.de
+66	Heimatstuben			4145	4225			Di 14:00–17:00
+87	Heimatverein Seebach	Hauptstraße 60	Seebach	4137	4259		heimatverein-seebach.de
+86	Kulturell- soziale Begegnungsstätte	Dicelstraße 1	Seebach	4134	4261
+29	Gehwol Fusspflege			4124	4265
+36	Fitnessgeräte			4143	4296
+45				4096	4316
+86	Kinder u. Jugendhaus Red Cube	Am Sportplatz	Seebach	4100	4316			Di, Do, Fr 15:00–19:00
+50				4090	4319
+46				4093	4319
+36				4094	4322
+24	Physioterapie O. Warko	Buchenweg 19	Seebach	4107	4357			Mo–Do 8:00–12:00, 14:00–19:00; Fr 8:00–12:00
+23	ÜBAG Dres Rühlmann	Weinbergstraße 5	Werra-Suhl-Tal	4246	139	036922 428700
+38	SFV 1959 Widdershausen	Werrastraße 45	Heringen (Werra)	4154	140
+66	Heimatstube Dankmarshausen	Schulhof 2	Werra-Suhl-Tal	4238	164
+29	Mobile Fußpflege Lusky	Unter dem Bornberg	Werra-Suhl-Tal	4165	383
+29	Fußpflege-Kosmetik Ernst	Lindenstraße 15	Werra-Suhl-Tal	4177	422	036922 29 182
+38	SV Dippach 1926			4242	465
+86	Bürgerhaus	Karl-Marx-Straße 1b	Werra-Suhl-Tal	4242	931
+39	Sportplatz Weihersgrund			4178	2000
+87	Marksuhler Kleintierzuchtverein e.V.			4171	2003
+67	Kisselblick			4181	3225
+4	Dr. med. E. Dein	Bergstraße 3	Ruhla	4216	3897
+1	Dentalpraxis Hilpert	Thalmühlenweg 2	Ruhla	4160	3901	036929 657975
+1	Dentalpraxis Bilzer	Thalmühlenweg 1	Ruhla	4163	3903	036921 964 69
+2	Praxis für Zahnheilkunde und Kieferorthopädie Fenkl	Aue 3a	Ruhla	4181	3913	036929 86655	http://www.praxis-fenkl.de	Mo–Fr 7:30–18:00; Sa, So, Feiertag zu
+66	Kittelsthaler Tropfsteinhöhle	Bergstraße	Ruhla	4240	3920		http://www.ruhla.de/tourismus/tropfsteinhoehle.htm	Do–So, Feiertag 10:30–17:00
+24	Physiotherapie Solaß	Am Park 34a	Ruhla	4187	3947	036929 80002	http://www.solass.de
+39	Sport & Freizeitzentrum Thal			4195	3965
+42	Tenniscenter Erbstromtal	Am Ebertsberg 2	Ruhla	4192	3972
+40	Freibad Thal			4182	3973
+46				4184	3981
+72	Bibliothek			4150	4181
+0	Ludmila Jadranski, Fachärztin für Allgemeinmedizin	Hauptstraße 28 b	Seebach	4150	4197	036929 87920		Mo, Do 8:00–14:00; Mi, Fr 8:00–12:00; Di 8:00–12:00, 14:00–18:00
+38,41	FC Dankmarshausen			4272	134
+38,60	Schützenverein Dankmarshausen 1995			4282	148
+26	Evelyn Mayr (Ergotherapie)	Kirchstraße	Werra-Suhl-Tal	4345	621	036922 412010	ergotherapiepraxis-mayr.de
+0	Dr. med. Armin Barth (Praxisfiliale)	Salzunger Straße 31	Werra-Suhl-Tal	4320	1537			Mo 8:00–12:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 16:00–19:00; Fr 8:00–12:00
+44				4291	2647
+0	Gemeinschaftspraxis Dr. med Katzmann	Lindenstraße 24	Gerstungen	4344	2672	036921 259890
+67	Hirschstein			4273	3200
+38	Mosbacher Sportverein 1911 e.V.	Theo-Neubauer-Straße 116	Wutha-Farnroda	4338	3562
+24	Physiotherap. Böttger	Emsetalstraße 32	Hörselberg-Hainich	4338	4829	036922 208 879
+67	Fernrohr im Beobachtungshaus			4417	90
+57	Freizeitcamp Werrs			4384	641		www.freizeitcamp-werra.de
+1	Heidi Kaiser	Schwanengasse 1	Werra-Suhl-Tal	4398	689			Mo–Fr 8:00–12:00, Mo, Do 15:00–17:00, Di 15:00–18:00
+4	Kinderarztpraxis Landefeld	Schwanengasse 1	Werra-Suhl-Tal	4397	690			Mo–Fr 8:00–12:00; Mo 15:00–17:00; Di 15:00–18:00; Do 15:00–17:00
+66	Waldenberger Hof	Lappengasse 3	Werra-Suhl-Tal	4392	702	036922 28 098
+72	Bibliothek Waldenberger Hof			4391	703
+50	Half-pipe			4431	717
+24	Physiotherapie Leimbach			4428	746
+0	Dr. med. Ritsche	Jacob-Töpfer-Straße 7	Werra-Suhl-Tal	4407	760	036922 20 215	www.dr-ritsche.de	Mo, Mi, Fr 8:30–12:00; Di 8:30–12:00, 15:00–18:00; Do 8:30–9:30, 15:30–18:00; Sa–So zu
+45,46				4412	775
+40	Freibad Berka/Werra	Am Schwimmbad	Werra-Suhl-Tal	4402	798		www.stadt-wst.de/m/verzeichnis/visitenkarte.php?mandat=131865
+1	Zahnarztpraxis Michael Höch	Zum Gericht 5	Werra-Suhl-Tal	4441	959	036922 20885		Mo–Do 8:00–13:00, 14:30–19:00; Fr 8:00–13:00
+0,25	Dr. Armin Barth	Zum Gericht 3	Werra-Suhl-Tal	4442	963			Mo 8:00–12:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 16:00–19:00; Fr 8:00–12:00
+0	Dr. med Diana Daliri	Berkaer Straße 3	Werra-Suhl-Tal	4442	964
+1	Zahnarztpraxis D. Bode	Frankfurter Straße 2	Gerstungen	4397	2379	036921 964 69
+45				4383	2520
+67	Wolfsburg			4438	2908
+67	Kisselblick			4400	2919
+67	Wartburgblick			4359	3142
+67	Marienblick			4420	3256
+40	Waldbad Mosbach			4404	3413	036921 91103		Mo–Fr 11:00–19:00; Sa–So 10:00–20:00; Schulferien offen (10:00–20:00)
+46				4409	3419
+23	Praxis Lipfert-Tost	Kirchstraße 39	Wutha-Farnroda	4384	3633
+66	Heimatstube Farnroda	Hauptstraße 7	Wutha-Farnroda	4409	3908
+72	Bibliothek			4409	3908			Di, Do 13:00–18:00
+23	Praxis Rübsam	Hauptstraße 8	Wutha-Farnroda	4406	3912	036921 965 96
+24	Physiotherapie Friman	Ruhlaer Straße 123	Wutha-Farnroda	4420	3916	036921 27026	physiotherapie-friman.weblocator.de
+1	Dentalpraxis Linß	Schönauer Straße 8	Wutha-Farnroda	4410	3922	036921 964 69
+45	Bolzplatz			4401	4270
+66	Hörselbergmuseum	Hörseltalstraße 39	Wutha-Farnroda	4445	4295	036921 27852	www.wutha-farnroda.de/hoerselbergmuseum	Do, So 14:00–18:00; Mo, Di, Mi, Fr, Sa, Feiertag zu
+0	Praxis T. Rössler	Hörseltalstraße 36 a	Wutha-Farnroda	4443	4313	036921 259890
+60	Schützenverein 1927 Kälberfeld e. V.			4449	4518
+44				4371	4840
+38,60	Schützenverein Diana	Rhädenweg 21	Wildeck	4461	220		sv-diana55.chayns.site
+33	Gymvibes Wildeck	Rhädenweg 19	Wildeck	4464	230		www.gymvibes-wildeck.de	Immer offen
+44				4485	234
+38,41	SV Eintracht 1920 Obersuhl			4479	243
+40	Freibad Wildeck			4464	244
+46				4460	248
+24	Therapiehaus Stark			4500	299	06626 1695
+29	Simone Baum			4500	306
+23	Miklosi	Eisenacher Straße 83	Wildeck	4499	331
+1	Pfeiffer	Eisenacher Straße 81	Wildeck	4500	333
+86	Bürgerhaus	Eisenacher Straße 81a	Wildeck	4500	337
+66	Grenzmuseum	Auf der Wache 7	Wildeck	4533	338	0176 47148059	www.wildeck.de/tourismus-freizeit/sehenswuerdigkeiten/grenzlehrpfad-grenzmuseum/#accordion-1-0	Nur nach vorheriger Terminvereinbarung
+87	OSC	Auf der Wache 5	Wildeck	4532	339		ocv-obersuhl.de
+38,61	Dartclub Destille	Auf der Wache	Wildeck	4544	345		www.dartclub-destille.de
+0	Stefan Hagemann	Kirchweg 1	Wildeck	4490	378
+87	Geflügelzuchtverein Blumenstein 1955 e.V.	Schwarzer Weg		4549	415
+1	Dr. Uwe Sander / Jennifer Hess			4520	417	06626 77022
+24	Schäfer	Eisenacher Straße 13	Wildeck	4520	434
+1	Zahnarztpraxis B. Baldofski	Großgasse 25	Gerstungen	4529	1837	036925 61316
+67	Wartburgblick			4529	2612
+67	Hainichblick			4514	2689
+67	Carolinenblick			4523	3285
+24		Am Rotberg 54	Wutha-Farnroda	4510	3963
+0	Praxis P. Schlote	Am Rotberg 52	Wutha-Farnroda	4513	3965
+44	Tischtennis			4500	3965
+45				4496	3969
+33	KJV KEMPO 1994 e.V.	Ringstraße 20	Wutha-Farnroda	4519	3991
+7,15	MVZ Bad Salzungen Standort Wutha-Farnroda	Ringstraße 20	Wutha-Farnroda	4523	3998
+86	Treff Hallo Nachbar	Ringstraße 20	Wutha-Farnroda	4520	3998
+86	AWO-Jugendhaus CROCODILE	Fliederweg 6	Wutha-Farnroda	4493	4023
+75	EVERLAND Festival Veranstaltungsplatz	Ortsstraße 1a	Wutha-Farnroda	4532	4105		tickets.hoemepage.com/event/everland-festival-2022-9prhxl
+52	Förderverein Boule in Schönau e.V.			4451	4290
+67	Panoramablick			4536	4611
+67	Panoramablick			4490	4756
+44				4457	4796
+64	Geflügelpark GZV Obersuhl			4551	412
+33	TKSZ	Landstraße 1	Gerstungen	4607	620		gesundheitszentrumfsuchsland.page4.com	Mo–Fr 9:00–12:00, 15:00–22:00; Sa 10:00–15:00; So 10:00–13:00
+7	Hals-Nasen-Ohren-Heilkunde	Wilhelmstraße 69	Gerstungen	4639	663		www.klinikum-badsalzungen.de/mvz/gerstungen/praxis-fuer-hals-nasen-ohren-heilkunde	Mo 7:30–12:00, Mo 13:00–16:00, Di, Mi 7:30–13:00, Do 7:30–12:00, Do 13:00–16:00, Fr 7:30–12:00
+1	Dr. med. dent. Wolfgang Baldofski	Wilhelmstraße 78	Gerstungen	4636	664	036922 20217
+7	MVZ Bad Salzungen GmbH - Betriebsstätte Gerstungen	Wilhelmstraße 76	Gerstungen	4639	664
+0	Allgemeinmedizin	Wilhelmstraße 69	Gerstungen	4639	665
+36				4638	700
+39	Werra-Stadion			4608	701
+87	Geflügelzuchtverein mittleres Werratal			4621	711
+67	Werrablick			4632	1028
+56	Reitstall Hütschhof			4562	2333		gut-huetschhof.de
+40	Löschwasserteich			4568	2339
+67	Teufelskanzel			4600	2945
+67	Nebeblick			4588	2963
+67	Herzogsbank			4589	2973
+67	Katzensprung			4571	3001
+67	Carl-Alexander-Blick			4626	3034
+67	Wartburgblick v.d. Blidenstatt			4624	3070
+67	Weidmannsruh			4589	3079
+67	Wartburg-Blick			4638	3098
+67	Das goldene M			4609	3150
+46				4608	3334
+56	Gefildehof			4639	3426	03691 217 657	http://www.gefildehof-eisenach.de/home.html
+0	Allgemeinmedizin	Eisenacher Straße 42a	Wutha-Farnroda	4574	3901	036921 964 93
+3	Frauenheilkunde	Röberstraße 2f	Wutha-Farnroda	4568	3902	036921 964 93
+26	Ergotheraphie - Lebensweise	Röberstraße 1	Wutha-Farnroda	4572	3915		www.ergotherapie-lebensweise.de
+67	Panoramablick			4611	3924
+29	Podologie K. Stöckel	Ruhlaer Straße	Wutha-Farnroda	4562	3955
+24	Physio Plus	Gothaer Straße 61	Wutha-Farnroda	4565	3959			Mo–Do 8:00–12:00, 12:30–18:00; Fr 8:00–13:30
+67	Erbstromtal-Blick			4631	3972
+67	Kleiner Hörselberg			4637	4060
+67	Panoramablick			4585	4105
+67	Wartburgblick			4571	4276
+67	Nessetalblick			4628	4442
+67	Wartburgblick			4598	4454
+10	Praxis K. Lohse	Markt	Gerstungen	4685	764	036922 133 939
+24	Physiotherapie Trümper	Markt 10	Gerstungen	4683	772
+72	Bibliothek Gerstungen	Sophienstraße 4	Gerstungen	4679	781
+66	Werratalmuseum			4681	785
+67	Wartburgblick Hörseltal			4748	2412
+67	Aussichtsterasse			4676	3012
+66	Erlebnisportal Thüringen - Wartburg			4678	3014		www.thueringen-entdecken.de	Mo–So 10:00–17:00
+66	Wartburg-Museum	Auf der Wartburg 1	Eisenach	4661	3065			Mo–So, Feiertag 9:30–15:30
+79	(Ruine) Wartburg-Waldbühne			4696	3137
+67	Terassencafe Wartburgblick			4687	3160
+66	Thüringer Museum Predigerkirche - Schnitzplastik			4748	3163	03691 784 678	www.eisenach.de/kultur/museen/thueringer-museum-eisenach/predigerkirche/	Mo, Di zu; Mi–So, Feiertag 10:00–13:00, 14:00–17:00
+31	Jana Barth Tao-Way			4741	3171
+66	Reuter-Wagner-Museum	Reuterweg 2	Eisenach	4682	3199	03691 743 294	www.eisenach.de/kultur/museen/thueringer-museum-eisenach/reuter-wagner-museum/	Mi–So 14:00–17:00; Feiertag 14:00–17:00 in Thüringen
+66	Lutherhaus			4733	3202		http://lutherhaus-eisenach.de	Di–So 10:00–17:00
+79	Theater am Markt			4742	3211
+73	Musikschule Johann Sebastian Bach	Kurstraße 1	Eisenach	4678	3218
+0	Allgemeinmedizin	Kurstraße 2	Eisenach	4675	3221
+10	Innere Medizin			4677	3221
+24	Christian Becker			4677	3222
+1	Zahnmedizin	Barfüßerstraße 5	Eisenach	4699	3223			Mo–Do nach Vereinbarung
+66	Bachhaus Eisenach	Frauenplan 21	Eisenach	4714	3224	03691 79340	bachhaus-eisenach.de	Mo–So 10:00–18:00
+77	Volkshochschule Wartburgkreis	Schmelzerstraße 19	Eisenach	4738	3224
+29	Podologie Anastasia			4743	3225
+66	Gedenkstätte Goldener Löwe	Marienstraße 57	Eisenach	4688	3226
+33	LIVING Fitness-Studio	Frauenplan 8	Eisenach	4722	3228
+1	Praxisgem. Glänzer	Frauenberg 9	Eisenach	4726	3236			Mo 8:00–12:00, 13:00–18:00; Di 8:00–12:00, 13:00–20:00; Mi 7:00–12:00; Do, Fr 8:00–12:00, 13:00–18:00
+30	Daniela Solaß			4722	3236
+7	Praxis M. Fiedeldey	Frauenberg 13	Eisenach	4725	3236	03691 8857228	www.klinikum-badsalzungen.de/mvz/eisenach	Mo, Do 8:30–12:00, 13:30–17:00; Di, Mi, Fr 8:00–12:00
+0	Praxis M. Maisa	Frauenberg 9	Eisenach	4727	3237			Mo, Mi, Fr 9:00–13:00; Di 10:00–12:00, 14:00–19:00
+3	Praxis M. Stoll	Frauenberg 9	Eisenach	4727	3238			Mo 8:00–13:00, 14:00–18:00; Di–Do 8:00–14:00; Fr 8:00–12:00
+0	Annika Schmidt Allgemeinmedizin	Wartburgallee 78	Eisenach	4699	3239	03691 77672	www.arztpraxis-annika-schmidt.de	Mo 7:30–12:00, 14:00–17:30; Di 7:30–12:00; Mi 7:30–12:00; Do 7:30–12:00, 14:00–17:30; Fr 7:30–12:00
+1	Praxis M. Heinemann	Marienstraße 27	Eisenach	4705	3239
+1	Zahnmedizin	Johannisstraße 1	Eisenach	4749	3251		www.zahnarztengel.de
+0	Allgemeinmedizin	Karlsplatz 2	Eisenach	4749	3253		www.praxis-herrnberger.de
+1,19	Mund-, Kiefer und Gesichtschirurgie	Karlsplatz 2	Eisenach	4748	3254
+49	Indoor-Kletterpark „Alte Brauerei“	Wartburgallee 25a		4728	3260	03691 238 040	www.kletterpark-eisenach.de	Fr–Sa 10:00–18:00
+51				4716	3342
+86	Oststadt-Treff	Altstadtstraße 59	Eisenach	4745	3420
+0	Praxis Anna Tubietskaja	Schützenstraße 1	Eisenach	4713	3476
+38,60	Schützenverein Falke Richelsdorf 1959			4799	12
+38	TSV Richesldorf 1884			4799	13
+22	MEDIAN Klinik Richelsdorf	Kirchrain 2a		4760	72		www.median-kliniken.de/de/klinik-richelsdorf/
+40	Freibad Gerstungen			4773	925
+67	Michelskuppe			4846	3049
+53	Bowlingcenter Eisenach	Rennbahn 72	Eisenach	4795	3053		http://www.bowlingcenter-eisenach.de
+46				4822	3060
+50	Rollgemeinde Eisenach e.V.			4841	3065
+39	RC Racing Club Eisenach e.V.	Sportpark 4	Eisenach	4845	3070		http://www.rc-eisenach.de
+40	aquaplex			4827	3071
+24,29	Fußpflegepraxis Aubel	Katharinenstraße 126	Eisenach	4771	3074	03691 8891711
+79	Kleinkunstbühne Katharinenschule	Katharinenstraße 149	Eisenach	4767	3074		http://www.katharinenschule.com/v1/Willkommen.html
+53	Kegelbahn	Sportpark 2	Eisenach	4841	3104
+24,29	Podologie Schritt für Schritt	Katharinenstraße 87	Eisenach	4764	3111	03691 2499200		Mo, Di 8:00–17:00; Mi, Do 8:00–14:00
+8	Dr. med. Lorenz	Bleichrasen 3	Eisenach	4778	3114	03691 74 34 95
+31	THAI-Massage	Katharinenstraße 28	Eisenach	4767	3118			Mo–Fr 10:00–18:00; Sa 10:00–16:00
+0	MED:ON MVZ	Katharinenstraße	Eisenach	4766	3122		med-on-mvz.de/standorte/hausarzt-eisenach/
+0	Dr. med. R. Reichardt	Katharinenstraße 20-22	Eisenach	4767	3122	03691 732 881		Mo–Do 8:00–13:00, Mo 14:00–18:00, Do 14:00–16:00; Fr zu
+1	Dentalpraxis J. Reichert	Planstraße 18	Eisenach	4814	3124			Mo, Di, Do 7:30–12:00, 13:30–18:00; Mi 7:00–12:00; Fr 7:30–12:00, 13:30–16:00
+24	Michael Noll			4766	3125
+10	Dr. med. S. Winges	August-Bebel-Straße 1	Eisenach	4767	3125	03691 784 849		Mo–Mi, Fr 8:00–12:00; Do 10:00–12:00, 15:00–18:00
+32	Wissen und Stillen	Katharinenstraße 27	Eisenach	4760	3128
+24,29	Physioharmonie			4776	3141
+72	Stadtbibliothek Eisenach			4761	3146		eisenach.bibliotheca-open.de	Mo, Do 10:00–15:00; Di, Fr 13:00–18:00; Sa 10:00–12:00 offen 1. Samstag im Monat
+5	Praxis E. Vojczek	Karl-Marx-Straße 4	Eisenach	4785	3150
+1	Praxis C. Rinke	Tiefenbacher Allee 54	Eisenach	4837	3153			Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00; Mi 8:00–12:00, 14:00–18:00; Do 8:00–12:00, 13:00–15:00; Fr 8:00–13:00
+73	Musikschule A. Blume	Werneburgstraße 11	Eisenach	4792	3160	03691 213 416	www.musikschule-blume.de	Mo, Do 13:00–20:00; Di, Mi 12:00–19:00; Fr 11:00–18:00
+28	Praxis C. Büching	Werneburgstraße 11	Eisenach	4792	3163			Nach Vereinbahrung
+31	SARINYA Thaimassage	Georgenstraße 36	Eisenach	4759	3163	03691 885 67 56	http://sarinya-thai-massage.com	Di–Fr 10:00–18:00; Sa 10:00–16:00
+30	Naturheilk. Praxis D. Schubert	Karl-Marx-Straße 16	Eisenach	4787	3172	0177 7968823		Nach telefonischer Vereinbarung
+81	WAK-Lab	Georgenstraße 19a	Eisenach	4753	3172	03691 8548795	www.wak-lab.org	Mi 18:00–22:00
+44				4827	3176
+23	Äztehaus	Georgenstraße 18-22	Eisenach	4755	3178
+24,26	Praxis für Ergotherapie Braun-Berkel	Georgenstraße 11	Eisenach	4750	3179
+1	Praxis K. Gärtner	Karl-Marx-Straße 20	Eisenach	4787	3179			Mo, Do 8:00–12:00, 13:30–18:00; Di 8:00–12:00, 13:30–15:00; Mi 8:00–13:00; Fr 8:00–13:00
+28	Dr. med. B. Burkert	Jakobsplan 7	Eisenach	4766	3180			Mo 9:30–12:00; Mi, Fr 9:30–12:00
+75	Ballettschule Schötschel	Alexanderstraße 4-10		4757	3181
+61	Black Pool	Jakobsplan 10	Eisenach	4769	3185			Mo–So zu
+38	SV Wartburgstadt Eisenach e.V.	Alexanderstraße 6	Eisenach	4755	3187		www.sv-wartburgstadt.de
+66	Thüringer Museum Stadtschloss	Markt 24	Eisenach	4751	3199	03691 670 450	www.eisenach.de/kultur/museen/thueringer-museum-eisenach/stadtschloss/	Mi–So 10:00–17:00; Feiertag 10:00–17:00 in Thüringen
+23	Dr. Sänger			4750	3205	03691819440		Mo 8:00–12:00, 13:00–17:00; Di–Fr 8:00–12:00
+7	Dr. med. Petra Neupert	Alexanderstraße 10a	Eisenach	4757	3207			Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi 10:00–14:00; Fr 8:00–12:00; nach Vereinbarung
+24	Elke Schmidt / Franziska Schöll / Carola Herzog			4757	3207
+27	Katrin Thiem			4756	3207
+44				4832	3208
+1	Zahnmedizin	Alexanderstraße 10a	Eisenach	4757	3208
+80	Capitol			4758	3211		www.cineplex.de/eisenach/	Mo–So, Feiertag 14:00–18:00
+31	FAA Thaimassage	Alexanderstraße 12a	Eisenach	4758	3214	03691 7878644	faa-thaimassage.de	Mo–Fr 10:00–18:00
+27	Seelenklang	Ebertstraße 11	Eisenach	4837	3220	03691 8898990	www.seelenklang-eisenach.de	Mo 14:00–18:00; Di–Fr 10:00–18:00; Sa–So zu
+30		Ebertstraße 11	Eisenach	4837	3221
+79	Landestheater Eisenach	Theaterplatz 7	Eisenach	4778	3222
+6	Augenheilkunde	Querstraße 21	Eisenach	4762	3227			Mo–Do 8:00–12:30, 13:00–17:00; Mi–Do 8:00–13:00; Fr nach Vereinbarung
+1,19	Facelook Concept	Querstraße 12	Eisenach	4762	3228	03691 21 10 88	www.facelookconcept.de	Mo, Do 8:00–16:00, Di, Do 8:00–18:00; Fr 8:00–14:00, und nach Vereinbarung
+1	Praxisgem. Dr. med. Falk Ifert & Dr. med. Aranka Ifert-Gayle	Theaterplatz 8	Eisenach	4777	3228	03691 75047	www.zahnarzt-dr-ifert.de	Mo, Di 9:00–16:00; Do 9:00–13:00; Mi, Fr zu
+66	Automobile Welt Eisenach	Friedrich-Naumann-Straße 10	Eisenach	4812	3253		awe-museum.de	Apr–Okt Mo zu; Di–So, Feiertag 10:00–18:00; Nov–März Mo zu; Di–So, Feiertag 11:00–17:00
+27	Logopädische Praxis Sprechlaune	Goethestraße 41	Eisenach	4779	3253		http://www.logopadie-eisenach.de	Termine nach Absprache
+22	KfH-Nierenzentrum	Rennbahn 4	Eisenach	4796	3256		www.kfh.de
+8	Dr. med. Th. Claaßen	Schillerstraße 1	Eisenach	4769	3257	03691 887 889		Di 7:30–17:00; Do 8:00–15:00; Fr 7:00–13:00
+4	Kinder- und Jugendmedizin	Karlsplatz 20	Eisenach	4755	3260			Mo–Fr 8:00–12:00, Mo, Di 13:30–18:00
+23	Dr. med H. Friebertshäuser	Schillerstraße 1	Eisenach	4770	3260	03691 701 9610		Mo 13:00–16:30; Di 8:00–11:00, 13:30–15:00; Mi 7:45–14:00; Do 10:00–13:00, 13:30–16:30; Fr 7:45–13:00
+1	Zahnmedizin	Rennbahn 3	Eisenach	4795	3262	03691 743 730		Mo, Di 8:00–12:00, 13:30–18:00; Mi 7:00–12:00; Do 8:00–12:00, 13:30–18:00; Fr 7:00–14:00
+24	B. Engelhardt Physiotherapie	Schillerstraße 6	Eisenach	4768	3264			Termine nach Vereinbarung
+87	Verein Automobilbau-Museum Eisenach e.V.	Willi-Enders-Straße 2	Eisenach	4804	3265		ame-eisenach.de
+26	Heike Böttger	Bahnhofstraße 1		4760	3266	03691 744055	ergotherapie-boettger.de
+16,28	Tageskliniken für Psychatrie/ Psychotherapie und Psychosomatik	Goethestraße 49	Eisenach	4776	3267		www.stgeorgklinikum.de/de/site__88/	Mo–Do 8:00–16:30; Fr 8:00–15:30
+20	Mammographie-Screening Thüringen	Schillerstraße 8	Eisenach	4770	3271		mammo-thr.de
+6	Augenheilkunde	Schillerstraße 8	Eisenach	4770	3272			Mo 8:00–12:00, 13:00–16:00; Di 8:00–12:00, 14:00–18:00; Mi 7:30–13:00; Do 8:00–14:30; Fr 7:30–13:00
+16,28	Psychiatrie und Psychotherapie	Schillerstraße 8	Eisenach	4770	3273			Mo 8:00–12:00, 13:00–16:00; Di 13:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+23	Medizinisches Versorgungszentrum Eisenach - Standort Schillerstraße	Schillerstraße 8	Eisenach	4770	3274		www.poliklinik-eisenach.com
+3	Gynäkologie	Schillerstraße 8	Eisenach	4771	3275			Mo 8:00–13:00; Di 8:00–12:00, 13:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+1	Zahnmedizin	Bahnhofstraße 7	Eisenach	4761	3276
+8	André Moschik	Bahnhofstraße 6	Eisenach	4759	3279	03691 210314	www.poliklinik-eisenach.com/aerzteteam/moschik-andre
+33	Fitness-Studio-Impuls	Clemensstraße 1	Eisenach	4793	3282	03691 214504	impuls-eisenach.de	Mo–Fr 8:00–21:00; Sa–So 15:00–19:00
+28	Cornelia Vehring			4761	3283
+28	Cathrin Bieber			4761	3284
+24	Vera Knoch			4762	3286
+24,3,20		Bahnhofstraße 19a	Eisenach	4762	3286
+27	Enrico Günther			4763	3286
+26	Juliane Kusche			4763	3287
+3	Ilka Hopf			4762	3287
+0	Allgemeinmedizin	Bahnhofstraße 21	Eisenach	4764	3287	03691 203 005		Mo, Di 7:30–11:00, 15:00–17:00; Mi–Fr 7:30–11:00
+17	Urologie	Bahnhofstraße 21	Eisenach	4764	3287			Mo 8:00–15:00; Di 8:00–16:00; Mi 8:00–13:00; Do 11:00–15:00, 15:30–18:00; Fr 8:00–12:00
+8,19	Orthopädie und Unfallchirurgie	Bahnhofstraße 21	Eisenach	4762	3288	03691 8863222	http://www.unfallchirurgie-eisenach.de	Di 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+16	Dr. med. K. Kubena	Bahnhofstraße 29	Eisenach	4764	3299			Mo–Mi, Fr 8:00–12:00; Do 13:00–18:00
+28	Dipl.-Psych. Gerda Ruhland			4764	3300
+15	Dr. med. G. Wagner	Bahnhofstraße 29	Eisenach	4764	3300
+1	Zahnärztliche Gemeinschaftspraxis	Clemensstraße 13	Eisenach	4783	3304	03691 203 452		Mo 7:45–12:00, 13:00–18:00; Di 7:45–12:00, 12:30–18:30; Mi 7:45–12:00, 12:30–17:30; Do 7:45–12:00, 12:30–18:00; Fr 7:45–13:30
+3	Frauenarztpraxis	Clemensstraße 13	Eisenach	4784	3305	03691 883 368		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Do 13:00–16:00; Fr 8:00–12:00
+78	Jazzkeller "Posaune"	Palmental 1	Eisenach	4819	3340
+79	Eisenacher Jazzclub	Palmental 1	Eisenach	4819	3345		de.wikipedia.org/wiki/Jazzklub_Eisenach
+10	Dr. med. I. Härtel	Hermannstraße 24	Eisenach	4798	3375			Mo 8:00–11:00; Di 8:00–12:00; Mi 8:00–12:00, 14:00–18:00; Do, Fr 8:00–12:00
+32	PINARD	Hermannstraße 22	Eisenach	4795	3376	0162 8451989	hebammen-pinard.de
+1	Zahnarztpraxis P. Schwedler	Langensalzaer Straße 31	Eisenach	4780	3406			Mo–Fr 8:00–12:00
+0	Gem.Praxis C. Jäger & K. Bachmann	Langensalzaer Straße 31	Eisenach	4781	3406			Mo 8:00–12:00, 16:00–18:00; Di–Fr 8:00–12:00
+56	Reiterhof Gut Trenkelhof	Trenkelhof 11	Eisenach	4758	3728		www.gut-trenkelhof.de
+0	Dipl. med. Kirsch	Neue Straße 92a	Hörselberg-Hainich	4821	4279	036922 80308
+24	Physiotherapie Scholz	Am Wasser	Hörselberg-Hainich	4801	4282	036922 800 15
+66,67	Burgmuseum mit Aussichtsplattform			4940	1734	036927 90628	die-brandenburg.de/burg/museum	Apr–Sep: So, Feiertag 11:00–17:00
+67	Franzosenfelsen			4878	2261
+45				4901	2557
+44				4897	2564
+87	Rennsteigverein			4918	2589
+1	Dentalpraxis Dr. med. Schenk	Lindenrain 12	Eisenach	4916	2596	036921 964 69
+33	My Life - Gesundheits- und Bewegungszentrum	Wartburgstraße 5	Eisenach	4883	2676
+44				4943	2893
+1	Dr. med. dent A. Schliephorst	An der Karlskuppe 22	Eisenach	4920	2922	03691 880 880		Mo 8:00–15:00; Di 9:00–18:00; Mi 8:00–12:00; Do 9:00–18:00; Fr 8:00–12:00
+33	Fitness Arena	An der Karlskuppe 13	Eisenach	4921	2929
+75	ADTV Tanzschule "Drehpunkt"			4920	2989
+0	Praxis J. Muthen	An der Katzenaue 1	Eisenach	4856	3046
+33	Nord-Life			4950	3077
+6	Lichtblick MVZ Nordhessen GmbH	Ernst-Thälmann-Straße 53-57	Eisenach	4890	3081	03691 746131	www.lichtblick-nordhessen.de	Mo 8:00–13:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–13:00; Do 9:30–16:00; Fr–So zu
+23	Pathologie Eisenach	Stregdaer Allee 6a	Eisenach	4912	3109	03691 818 070
+39	Bolzplatz Stregdaer Allee			4923	3110
+16,28	ÖHK Tagesklinik und Ambulanz der Klinik für Kinder- und Jugendpsychiatrie/ -psychotherapie	Mühlhäuser Straße 89	Eisenach	4887	3133			Mo–Do 8:00–16:00; Fr 8:00–15:00
+22	Haus D			4882	3150
+22	Haus N			4895	3151
+11	Poliklinik Eisenach Kardiologie Dr. md habil Gabrielsen Dr. med. Härtwig			4896	3152		www.stgeorgklinikum.de/de/kardiologie__356/	Mo–Do 8:00–13:00, 14:00–18:00; Fr 8:00–12:30
+22	Haus A			4887	3152
+22	Haus B			4886	3156
+22	Haus F			4877	3156
+23	Poliklinik Eisenach			4878	3157
+22	St. Georg Klinikum Eisenach	Mühlhäuser Straße 94-95	Eisenach	4886	3161	03691 6980	http://www.stgeorgklinikum.de
+10	Gem.Prax. Reinhold & Herz	Hermannstraße 22	Eisenach	4895	3162		www.dialyse-eisenach.de	Mo 13:00–18:00; Di–Fr 8:00–13:00
+22	Haus C			4884	3167
+22	Haus T			4893	3169
+55	Golfclub Eisenach im Wartburgkreis e.V.		Hörselberg-Hainich	4883	4330		golf-eisenach.de
+57	Kringeltours	Warthaer Straße 3	Eisenach	4963	2128	036928 96071	kringeltours.de
+27	Logopädische Praxis C. Weghenkel	Ackerdelle 7	Eisenach	4970	2181
+44				4979	3072
+45	Spielfeld			4957	3077
+50				4981	3079
+0	Gem-Praxis Dres. med. Schrön	Am Gebräun 4	Eisenach	4950	3079	03691 886 433
+0	Dr. med. J. Budeus	Am Gebräun 4	Eisenach	4950	3080	03691 770 30
+1	Zahnarztpraxis M. Baumbach	Nordplatz 1c	Eisenach	4957	3091	03691 770 32
+1	Praxis S. Antalek	Nordplatz 22	Eisenach	4951	3104
+33	Mc Shape Fitness-Studio	Neue Wiese 1	Eisenach	4989	3541

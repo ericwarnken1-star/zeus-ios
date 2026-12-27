@@ -95,6 +95,12 @@ final class BodyStore: ObservableObject {
         return i
     }
 
+    /// Aus den Einstellungen: nur das Geschlecht ändern
+    func setMale(_ m: Bool?) {
+        info.male = m
+        Storage.save(info, "body.json")
+    }
+
     /// Leere Felder ändern nichts. `take` = das ausgerechnete Kalorienziel übernehmen
     func save(_ i: BodyInput, take: Bool) {
         guard i.problem == nil else { return }
@@ -208,7 +214,7 @@ private struct BodyAim: View {
     }
 }
 
-private let privateNote = "Größe, Geschlecht, Bewegung und Ziel bleiben auf deinem iPhone. Alter und Gewicht verlassen es nur, wenn du die Sicherung oder die KI (Coach und Pläne) erlaubst."
+private let privateNote = "Größe, Geschlecht, Bewegung und Ziel bleiben auf deinem iPhone. Alter und Gewicht verlassen es nur, wenn du die Sicherung oder die KI-Funktionen erlaubst."
 
 /// Körperdaten später eintragen oder ändern (aus „Ziele“ und „Training“)
 struct BodyView: View {

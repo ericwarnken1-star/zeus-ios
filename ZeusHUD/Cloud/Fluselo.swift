@@ -78,7 +78,7 @@ struct FluseloLinkView: View {
                 if !checked { ProgressView().tint(pal.accent) }
                 else if let l = link, let c = l.created {
                     Label("Verbunden seit \(c.formatted(.dateTime.day().month().year()))", systemImage: "checkmark.circle.fill").font(HUDFont.body(16, bold: true)).foregroundColor(Palette.green)
-                    Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Fluselo hat noch nicht abgerufen.")
+                    Text(l.used.map { "Zuletzt abgerufen: \($0.formatted(.dateTime.day().month().hour().minute()))" } ?? "Fluselo hat noch nichts abgerufen.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 } else {
                     Text("Nicht verbunden").font(HUDFont.body(16, bold: true))

@@ -1,0 +1,642 @@
+63	Modellflugplatz MSC-LITTFETAL e.V.			45	35
+67	Altenberg-Turm			7	185
+46				13	804
+60	Schießstand Röspe			203	2289
+66	Schiefer Schaubergwerke Raumland			234	3864
+46				174	4181
+67	Köpperich			154	4355
+56	Reit- und Fahranlage Edertal	Edertalstraße 10	Bad Berleburg	226	4749		rufv-edertal.de
+66	Kulturgut Schrabbenhof	Silberger Straße 32	Kirchhundem	318	374		www.kulturgut-schrabbenhof.de	Mi 14:30–17:00
+41	SV Brachthausen Wirme			318	783
+1		Johannesweg 7	Kirchhundem	431	3
+0,10	Hausärztliche Praxis	Am Bahnhof 1	Kirchhundem	420	33			Mo–Fr 8:00–11:30, Mo, Di, Fr 16:00–18:00
+67	Brachthauser Klippen			404	954
+86	Fest- und Kulturhalle	Zur Ecke 17	Bad Berleburg	365	3508
+60	Schützenhaus Krimmelsdell	In der Krimmelsdell 1	Bad Berleburg	421	3558
+44				354	3678
+44				400	3765
+44				404	3796
+46	Beach-Volleyballfeld			411	3805
+38,40	VfL Bad Berleburg	Am Sportfeld 5	Bad Berleburg	422	3809
+40	Rothaar-Wellenfreibad			416	3816	02751 7630	http://www.rothaarbad.de
+39	Dreifachhalle am Stöppel			423	3823
+40	Rothaarbad	Am Sportfeld 3	Bad Berleburg	421	3825
+44				421	3829
+66	Museum am Rothaarsteig	Am Sengelsberg 60	Bad Berleburg	485	3782		www.museen-in-wittgenstein.de/museum-am-rothaarsteig/	Nicht aufgeführt
+15	VITREA Rehaklinik Bad Berleburg	Am Schloßpark 11	Bad Berleburg	505	3835	02751 88 10000	www.vitrea-gesundheit.de/kliniken/bad-berleburg/
+66	Schloss Berleburg	Goetheplatz 8	Bad Berleburg	515	3887	02751936010		Mai–Okt: 10:30–16:30
+66	Museum der Stadt Bad Berleburg	Goetheplatz 3	Bad Berleburg	505	3896			Di, Fr–So 15:00–18:00
+8	Dr. med. A. Belz	Schloßstraße 14	Bad Berleburg	486	3898
+4	Sozial Pädiatrisches Zentrum SPZ	Mühlwiese 25	Bad Berleburg	537	3904
+1	ZA S. Lofink	Mühlwiese 17	Bad Berleburg	545	3912
+86	Bürgerhaus	Marktplatz 1	Bad Berleburg	478	3915
+80	Capitol Kino	Im Herrengarten 8	Bad Berleburg	506	3919
+1	ZA Peter Relecker	Schulstraße 21	Bad Berleburg	474	3919
+1	Drs. J. u. T. Schüssler	Odebornsweg 6	Bad Berleburg	527	3919
+33	Fitnessstudio Pulsschlag Training	Poststraße 10	Bad Berleburg	492	3920
+23	Dr. med. Holger Finkernagel			488	3921
+23	Praxis Pieringer	Poststraße 15	Bad Berleburg	489	3923
+23	Dipl. Med. J. Rein u. D.Osjutin	Poststraße 25	Bad Berleburg	507	3927
+72	Stadtbücherei			542	3931			Di 10:30–12:30, 14:00–16:00; Mi 14:00–16:00; Do 10:30–19:00; Fr 14:00–17:00
+4		Bahnhofstraße 27	Bad Berleburg	508	3932
+2	Kieferorthopädie Drs. Gersdorff	Bismarckstraße 9	Bad Berleburg	495	3941
+67	Albaumer Klippen			597	1306
+56	Ländlicher Reit- und Fahrverein Aue-Wingeshausen e.V.			633	2802		rv-aue-wingeshausen.de
+0	Praxis Sven Janson	Mühlwiese 11	Bad Berleburg	553	3916
+52				554	3927
+22	Vitrea Klinik Bad Berleburg	An der Gontardslust 7	Bad Berleburg	604	4027	02751 802 0	www.vitrea-gesundheit.de/kliniken/bad-berleburg/	Immer offen
+16	Klinik Wittgenstein			594	4073	02751 81 0	http://www.johanneswerk.de
+65	Panorama-Park Sauerland Wildpark			650	1763		www.panopark.de	Apr–Okt Mo–Do, Sa–So 10:00–17:00; Jun–Aug Schulferien 10:00–18:00
+67	Rhein-Weser-Turm	Rhein-Weser-Turm 2	Kirchhundem	712	1976	02723 72242	http://www.rhein-weser-turm.de	11:30–20:00
+67	Aussichtsturm Hohe Bracht			847	446
+67	Vier Linden			779	1004
+46				937	73
+51	Bikepark Lennestadt			940	75
+23	Dr. med. Andreas Umlauf	Freiheit 50	Lennestadt	948	182
+42	TC Rot-Weiss Kirchhundem			885	828
+40	Bad am Rothaarsteig	Hauptstraße 3	Kirchhundem	856	1708
+66	Stickereimuseum			861	1747
+64	Wisent-Wildnis am Rothaarsteig	Weidiger Weg 100	Bad Berleburg	877	2642	02751 92055 35	www.wisent-welt.de	Fr–So 11:00–16:00
+44				959	190
+40	Naturbad Veischedetal "Aqua Fun"			988	272
+40	Aqua Fun			990	278
+80	Lichtspielhaus Lennestadt			1024	717
+0,10	Gemeinschaftspraxis … Hausärztliche Versorung –	Hundemstraße 49	Lennestadt	1028	719			Mo–Fr 7:30–12:00, Mo, Di, Do 16:00–18:00
+5	Dr. med. Tobias Matt	Hundemstraße 21	Lennestadt	1043	728
+1	Palandöken	Hundemstraße 13	Lennestadt	1049	730
+34,35	Yoga-Schule	Sandstraße 28	Lennestadt	1018	742
+67	Töte 544 m			960	854
+41	FC Lennestadt			1117	631
+79	Theater der Stadt Lennestadt / PZ Meggen	Anne-Frank-Platz 2	Lennestadt	1145	634
+50				1134	642
+39	Turnhalle der Realschule Meggen			1139	651
+40	Lenne Therme	Auf'm Ohl 12c	Lennestadt	1132	654
+39	Sporthalle GymSL			1068	690
+22	St. Josefs-Hospital	Uferstraße 7	Lennestadt	1083	699	02723 606 0	www.hospitalgesellschaft.com
+44				1070	703
+1	Dr. T. Feyen	Hundemstraße 8	Lennestadt	1052	726	02723 67518
+67	Schöne Aussicht			1066	1984
+36				1093	2798
+66	Waldarbeitermuseum			1117	3259
+65	Pepa-Funpark	Dr.-Paul-Müller-Straße 12	Lennestadt	1237	127		www.pepa-funpark.de
+41	SV Maumke			1193	444
+42	TC Maumke			1189	463
+39	Turnhalle Maumke	Agathastraße 14	Lennestadt	1209	498
+39	Sportzentrum	Auf'm Ohl 12b	Lennestadt	1152	637
+44				1189	873
+23	Praxis Dr. Stephan Ebersold			1173	1616	02723 80017
+78	Kurpark Saalhausen			1167	1625
+23	Praxis Dr. Roger Dietz			1169	1674	02723 8555
+86	Kur-&Bürgerhaus	Fasanenweg 3	Lennestadt	1182	1717
+67	Törtchens Plätzchen			1180	1859
+66	Drehkoite	In der Odeborn 4	Bad Berleburg	1170	4550		girkhausen.de/die-drehkoite/
+1	Dr. med. dent. Thomas Wingendorf	Kölner Straße 43	Lennestadt	1342	142	02721 82002	www.dr-wingendorf.de
+0	Dr. med. Eberhard Hertin	Kölner Straße 46	Lennestadt	1350	145	02721 1484		Mo–Fr 8:00–11:30, Mo, Di, Do 15:30–18:00
+67	Schweineglocke			1311	150
+29	Gut zu Fuß	Kölner Straße 15	Lennestadt	1311	153
+66	Galileo-Park	Sauerland-Pyramiden 4-7	Lennestadt	1289	620		galileo-park.de	Di–So 10:00–17:00; Schulferien 10:00–17:00
+66	Bergbaumuseum Siciliaschacht	Siciliastraße 30	Lennestadt	1285	626		www.bergbaumuseum-siciliaschacht.de	So 15:00–18:00
+33	Fitnessgrube	Meggener Straße 7b	Lennestadt	1255	628	02721 1389362	www.fitnessgrube.de	Mo–Fr 9:00–21:00, Sa 9:00–15:00, So 10:00–13:00; Feiertag zu
+44				1284	715
+36				1311	2302
+44				1310	2303
+60	Aurora			1257	2643
+52				1391	117	0170 5637451
+36				1386	120
+45				1387	122
+66	Museum der Stadt Lennestadt	Kölner Straße 57	Lennestadt	1357	150
+24	Therapie Kreisel	Kölner Straße 119	Lennestadt	1431	188
+33	Maxsport Fitness	Elsper Straße 4	Lennestadt	1448	234
+67	Panoramabank			1438	451
+67	Wallburgturm			1431	477		www.sauerland.com/Media/Attraktionen/Wallburgturm
+67	Wohlfühlbank			1434	510
+56	Reitanlage Gabriel			1410	595		www.reitanlage-gabriel.de
+38,41	TUS Halberbracht	Ziegenweide 29	Lennestadt	1392	921		tus-halberbracht.de
+66	alte Besteckfabrik	Wiesenstraße 12	Schmallenberg	1379	2612
+56	Rai Ausbildungszentrum Sauerland			1373	3004	02972 1600	www.rai-reiten.net
+22	Fachkrankenhaus Kloster Grafschaft			1442	3244	02972 791 00	www.krankenhaus-klostergrafschaft.de
+65	Elspe Festival	Zur Naturbühne 1	Lennestadt	1548	390
+79	Naturbühne Elspe			1548	391
+54	Elspe			1540	522
+45				1537	625
+67	MS Beerenberg			1526	2732
+46				1503	2796
+40	Wellen-Freibad Schmallenberg	Paul-Falke-Platz 13	Schmallenberg	1508	2797	02974 9680 0	sauerland-bad.de/de/schwimmen/wellenfreibad-schmallenberg/
+1	Zahnarztpraxis Dr. med. Lilia Gries	An der Stadthalle 2	Schmallenberg	1509	2817	02972 962252	www.zahnarzt-schmallenberg.de
+1	Dr. med. Erich Richter			1510	2834
+1,2	Dr. Gilsbach	Weststraße 48	Schmallenberg	1484	2838
+28	Diakonie Ruhr- Hellweg	Weststraße 50	Schmallenberg	1482	2839
+30	Schüssler	Weststraße 56	Schmallenberg	1477	2841
+1	Marc Toma und Kollegen			1468	2844
+23	Dipl.-Med. Andreas Kowarz			1502	2850
+33	Körperformen	Oststraße 31	Schmallenberg	1498	2851
+1	Dr. Neise	Oststraße 59	Schmallenberg	1475	2861
+23	Dr. Ellen Menn	Oststraße 59	Schmallenberg	1475	2861
+66	Kunsthaus alte Mühle	Unter der Stadtmauer 4	Schmallenberg	1458	2871
+67	Wilzenbergturm			1536	3307
+63	Modellflugplatz			1597	802
+39	Activ Sports			1555	2871		activ-sports.de
+42	TC Schmallenberg	Auf dem Loh 10	Schmallenberg	1627	2874		www.tc-schmallenberg.com
+39	Freizeitwelt Sauerland	Auf dem Loh 12	Schmallenberg	1631	2888		www.freizeitwelt-sauerland.de
+49	Kletterhalle Sauerland			1633	2890		www.freizeitwelt-sauerland.de/kletterhalle-sauerland/
+49	Hochseilgarten			1632	2896		www.freizeitwelt-sauerland.de/kletterhalle-sauerland/
+23	Dr. Beste			1604	2940	02972 390240	www.praxis-beste.de
+50	Skater Anlage			1596	2974
+52				1620	3426
+54	Deimann Golfpark			1624	3426
+44				1620	3427
+67	Dorfbalkon			1569	3657
+52				1594	3776
+60	Schützenhalle	Schützenstraße 26	Schmallenberg	1592	3777
+39	Skilanglaufzentrum Hochsauerland			1564	4300		www.skilanglaufzentrum.de
+39	Am Köpfchen			1586	4737		http://www.sc-neuastenberg-langewiese.de
+38	SC Neuastenberg-Langewiese			1585	4739
+66	Wintersport-Museum	Neuastenberger Straße 17	Winterberg	1607	4834
+44				1615	4842
+39	Skischule Hochsauerland			1646	4866
+39	Turnhalle Grundschule Oedingen			1721	1229
+52				1672	2128
+1	Sabine Broy	Alt Wormbach 4	Schmallenberg	1668	2565	02972 962636		Mo–Fr 8:00–12:00; Di 14:00–18:00; Do 14:00–18:00
+79	Theaterschmiede	Alt Wormbach 6	Schmallenberg	1665	2566		http://hawerland-theater.de/#theaterschmiede
+46				1663	2630
+55	Golfclub Schmallenberg			1711	3337		www.golfclub-schmallenberg.de/start.html
+66	Kunstschmiede Schütte	Lennestraße 8	Schmallenberg	1679	3803		kunstschmiede-schuette.de
+67	Landschaftskino Gerkenstein			1662	4807
+62	Kartfun Astenberg	Winterberger Straße 2	Winterberg	1690	4872	02981 908702	http://www.kartfun-astenberg.de
+42	Event Center | Tennis | Indoor Soccer	Dorfstraße 3	Winterberg	1691	4888
+63	Modellflugplatz MFC Rennefeld			1759	2542
+56	Reithalle (mit Powerscheune)			1794	2826
+35	Kickbox Center Lembcke			1845	3147	0297 49696474	www.kbc-lembcke.de
+66	Schieferbergbau- und Heimatmuseum	Kirchstraße 7	Schmallenberg	1830	3382		www.museum-holthausen.de
+36				1784	3456
+38,41	S.V. Holthausen-Huxel			1804	3524
+67	Esenbeck			1840	4004
+66	Heimatmuseum			1769	4236		http://www.nordenau.de/erleben/ausflugsziele/museen-besichtigungen/
+67	Burgruine Rappelstein			1754	4252
+67	Astenturm			1794	4890		www.lwl-naturkundemuseum-muenster.de/de/ausstellungen/besucherzentrum-kahler-asten/
+66	LWL-Museum für Naturkunde Außenstelle Kahler Asten Winterberg	Astenturm 1	Winterberg	1793	4892	02981 2636	www.lwl-naturkundemuseum-muenster.de/de/ausstellungen/besucherzentrum-kahler-asten/	Feiertag, Mo–So 10:30–19:00
+66	Heimatstube			1914	49		http://www.xn--museum-schnholthausen-qec.de
+60	Schützenhalle	Zum Greffling 32	Finnentrop	1905	110
+60	Schützenhalle Fretter	Am Weingarten 17	Finnentrop	1925	434
+56	Islandpferdehof Frettertal	Kalkwerkstraße 4	Finnentrop	1927	486		www.islandpferdehof-frettertal.de
+40	Sauerland Bad	Sportzentrum 1	Schmallenberg	1911	3017	02974 9680 0	sauerland-bad.de
+44				1899	3036
+45				1901	3040
+27	Praxis für Logopädie Helena Hennecke	Im Ohle 31	Schmallenberg	1874	3090	02974 968462	www.logo-badfredeburg.de
+33,34	Pulsschalg Training	Mothmecke 8	Schmallenberg	1916	3095	02974 8337803	pulsschlag-training.de	Mo–So 6:00–22:00
+3,19,16	MVZ Bad Fredeburg	Im Ohle 31	Schmallenberg	1875	3097		www.mvz-bad-fredeburg.de
+1	Zahnarztpraxis Lukas Berghoff	Mothmecke 1	Schmallenberg	1917	3100
+10,0	Praxis Dr. Matthias Schmidt	Im Ohle 31	Schmallenberg	1877	3102	0297496160		Mo–Fr 8:00–12:00; Di 16:00–18:00; Do 16:00–18:00
+1	Zahnarztpraxis Dr. Martin Steppeler	Kirchplatz 6	Schmallenberg	1914	3103	02974 1311
+24	Physiopraxis Melanie Fischer	Im Ohle 29	Schmallenberg	1876	3109	02974 833326	www.physiopraxis-melanie-fischer.de
+24	Physio-Praxis Rauschen	Kirchplatz 3	Schmallenberg	1912	3110	02974 83246	www.www.praxis-rauschen.de
+1	Zahnarzpraxis Dr. Hartmut Gilsbach	Im Ohle 8	Schmallenberg	1902	3113	02974 6996
+66	Gerichtsmuseum Bad Fredeburg	Im Ohle 6	Schmallenberg	1905	3114
+72	Treffpunkt Bücherei	Kirchplatz 2	Schmallenberg	1916	3117
+29	Schönheits-Atelier	Alte Hochstraße 21	Schmallenberg	1934	3119
+52				1913	3124
+38	SV Fretter	Giebelscheidstraße 51	Finnentrop	1964	423
+66	Stertschultenhof	Olper Straße 3	Eslohe (Sauerland)	2039	1579
+46				1977	3133
+36				1997	3158
+60	St. Johannes Schützenbruderschaft	Hallenstraße 5	Finnentrop	2121	760
+55	Golfclub Sellinghausen			2112	2701		gc-sellinghausen.de
+50				2230	2265
+67	U2-Absturzstelle			2186	4798
+67	Hollenhaus			2293	3911
+67	Schombergturm			2382	42
+44				2365	1331
+51	Green Hill Bikepark	Gellinghausen 42	Schmallenberg	2353	3569	02977 7098595	greenhill-bikepark.de
+64	Wildgehege			2357	3939
+67	Bergsee			2415	4771
+39	Auf der Kamer			2359	4818
+44				2541	637
+60	Schützenhalle Salwey	Fabianstraße 6	Eslohe (Sauerland)	2526	1228		salweyer.de
+45				2471	1641
+46				2462	1642
+51	Bikepark Eslohe			2482	1653
+45				2528	1653
+44				2527	1655
+46				2507	3913
+60	Schützenhalle			2496	3943		www.stvitus-boedefeld.de
+40	Hallenbad			2515	4697
+40	Freibad Siedlinghausen			2506	4701	02983 974069		Mo–So 10:00–19:00
+1	Zahnarztpraxis Michaela Fieseler-Koch	Hochsauerlandstraße 10	Winterberg	2527	4719
+23	Dr. med. Rikardo Mihalić	Kolpingstraße 2	Winterberg	2519	4726	02983 8229	www.praxis-dr-mihalic.de	Mo–Fr 8:00–12:00; Mo, Do 16:30–18:30
+24	Physio-Fit	Sorpestraße 1	Winterberg	2523	4729	02983 972265	www.physio-fit-eichler.de	Mo, Mi 8:00–21:00; Di, Do 8:00–20:00; Fr 8:00–19:00; Sa, So 9:00–12:00
+33	Physio-Fitness	Sorpestraße 1	Winterberg	2523	4729		www.physio-fit-eichler.de
+66	DampfLandLeute – Museum Eslohe	Homertstraße 35	Eslohe (Sauerland)	2617	1655	029732455	museum-eslohe.de	Mi–Sa 14:00–17:00; So 10:00–13:00, 10:00–16:00
+39	Westenfeldhalle	Schulstraße 9	Eslohe (Sauerland)	2559	1655
+45				2572	1662
+44				2571	1664
+39	Steltenberghalle	Zum Steltenberg 7	Eslohe (Sauerland)	2573	1667
+44				2574	1680
+45				2573	1681
+46				2572	1709
+34,33	Studio Höhenflug Pia Kremer	Hauptstraße 41	Eslohe (Sauerland)	2551	1713	0160 91151253	studiohoehenflug.de
+40	Esselbad Eslohe	Kupferstraße 40	Eslohe (Sauerland)	2577	1718	02973 800300	eslohe.de/freizeit-kultur/freizeitangebote/esselbad	Mo 13:00–14:30; Di 14:30–20:00; Mi 6:30–8:00, 14:30–21:00; Do 14:30–19:00; Fr 14:00–20:00; Sa 7:00–19:00; So 10:00–18:00
+56	Ponyhof Meier			2599	1721
+1	Dr. Siepe	Hauptstraße 24a	Eslohe (Sauerland)	2562	1723	02973 6772	drsiepe.de	Mo, Di, Do 7:00–12:00, 13:30–16:30; Mi 7:00–13:00; Fr 7:00–12:00
+52				2570	1724
+54	Minigolfplatz Eslohe am Kurpark	Eberhard-Koenig-Straße 2	Eslohe (Sauerland)	2578	1732			Apr–Okt: Di–So 11:00–18:00
+45				2551	1744
+23	Praxis Eslohe	Zum Fischacker 4a	Eslohe (Sauerland)	2585	1750	02973 6221	praxis-eslohe.de	Mo–Do 7:30–11:00, 15:30–17:30; Mi 7:30–11:00; Fr 7:30–13:00
+24,33	Therapiezentrum Eslohe	Braukweg 5	Eslohe (Sauerland)	2580	1762	029734979484	www.bodytalk-eslohe.de/physiotherapie	Mo–Do 9:00–19:00; Fr 9:00–13:00
+46				2647	2355
+36				2636	2369
+52				2634	2370
+56	Riekeshof	Bestwiger Straße 8	Schmallenberg	2571	3729		riekeshof.de
+49				2732	1889		http://www.kletterarena.info/klettergebiet_wennefelsen.php
+67	Sauerland Höhenflug Gesenberg			2776	2018
+36				2757	4771
+44				2758	4772
+60	Schützenhalle Endorf	Zum Bilsenberg 12	Sundern (Sauerland)	2906	338			Nach Vereinbarung
+66	Heimat- und Jagdmuseum 'Alte Schmitte'			2911	387
+52				2867	1755
+54	Pit-Pat Anlage			2869	1760
+0	Sauerlandpraxis			2890	1777
+45				2854	2057
+44				2899	4072
+46				2986	859
+46				3010	1254
+40	Freibad Grevenstein	Zum Freibad 19	Meschede	3013	1255	02934 511	www.freibad-grevenstein.de
+36				3005	1280
+60	Schützenhalle	Ostfeld 5	Meschede	3009	1322		www.schuetzenbruderschaft-grevenstein.de
+44				3036	2615
+40	Hallenbad	Mielinghausen 4	Meschede	2994	2646
+44				2989	2648
+66	Alte Sägemühle Remblinghausen	Sägemühle 13	Meschede	3022	3144
+24	Physio Valmetal	Heinrich-Lübke-Straße 58a	Bestwig	3046	4037
+23	Drs. Scheeren, Schmitten, Schmidt	Heinrich-Lübke-Straße 56	Bestwig	3049	4039	02905 851330	www.arztpraxis-bestwig-ramsbeck.de/html/kontakt.php
+1	Dr. Hansmeier			3049	4040
+56	Reithalle			3131	994
+38,60	Schützenhalle			3107	4019		www.schuetzenbruderschaft-ramsbeck.de/grosse-halle/
+67	Stüppelturm			3146	4308
+49	Gipfelstürmer			3147	4310
+65	FORT FUN Abenteuerland			3122	4352		www.fortfun.de
+23	Erste Hilfe Station			3124	4380
+67	Birkegge			3103	4624
+45				3056	4850
+66	Heimatmuseum			3135	4887
+39	Dreifachturnhalle	Berliner Straße 45	Sundern (Sauerland)	3199	13
+40	Hallenbad Sundern	Berliner Straße 62	Sundern (Sauerland)	3206	27		sorpesee.com/schwimmen-und-entspannen/hallenbad-sundern/
+23	Notfallpraxis Sundern			3178	80
+38,60	Schützenbruderschaft St. Agatha 1835 e.V. Westenfeld			3249	466
+44				3153	3819
+23	Gesundheitszentrum Hochsauerland St. Altfrid			3196	3861	02905 9414 0	www.st-altfrid.de
+66	Besucherbergwerk Ramsbeck	Glück-Auf Straße 3	Bestwig	3158	4033	02905 250	http://www.besucherbergwerk-ramsbeck.de	Di–So 9:00–17:00
+44				3168	4398
+72	Stadtbibliothek			3258	27
+77	VHS			3267	51
+66	Museum in der Kornbrennerei			3296	52			Do, So 10:00–12:00
+1	Dr. Patricia Friegel-Oeder	Hauptstraße 126a	Sundern (Sauerland)	3290	52
+56	Reitanlage Hellefeld			3308	758
+56	Reithalle Hellefeld	Hellefelder Straße 1a	Sundern (Sauerland)	3311	771		http://www.rv-hellefeld.de
+39	Sporthalle Hellefeld			3327	861
+44				3326	865
+56	Reitanlage Hellefeld			3308	904
+38,41	Sportheim Hellefeld	Liboriusweg 10	Sundern (Sauerland)	3337	904
+44				3288	1629
+67	Wolo's Riesenbank			3336	1699
+67	Aussichtspunkt Hunstein			3303	2201
+67	Hardt			3277	2235
+46				3322	2556
+40,68	Badebucht			3330	2575
+67	Himmelstreppe			3348	2743		www.hennesee-sauerland.de/wasser/henneboulevard
+56	Waldhaus Ulmecke			3295	2839	0291 1482	http://www.bauernhofpension.com
+67	Felsenblick			3321	3154
+46				3284	4302
+60	Schützenhalle St. Hubertus	Dorfstraße 45	Bestwig	3259	4316
+38,60	Schützenbruderschaft St. Hubertus 1884 Andreasberg-Dörnberg e.V.			3259	4316		schuetzenverein-andreasberg.de
+52				3266	4317
+38,57	Segel-Club Hennesee e.V. Meschede			3353	2595		schm.info/dwl/webcam.php
+38,57	Ruderclub Meschede e.V.	Berghauser Bucht 1	Meschede	3360	2600		http://www.ruderclub-meschede.de
+46				3365	2605
+36				3369	2808
+24,25	Therapiezentrum am Hennepark			3415	2810		therapiezentrum-am-hennepark.de
+44				3389	2841
+52				3416	2844
+24	Physiotherapie Isenberg			3445	2858		http://www.physiotherapie-isenberg.de
+23	Dr. Müller	Oesterweg 4	Meschede	3450	2872
+20	radprax Praxis Schederweg			3425	2884	0291 9806700	www.radprax.de/mvz/standorte/meschede/
+22	St. Walburga Krankenhaus	Schederweg 12	Meschede	3417	2900	02921 202 0	klinikum-hochsauerland.de/das-klinikum/standorte/st-walburga-krankenhaus	Immer offen
+39	Turnhalle			3408	2982
+39	Doppelturnhalle			3411	2985
+56	Appaloosa Horse Farm			3405	3521
+46				3408	4694
+52				3423	4724
+52				3519	1920
+39	Sportpark Pro-Vital	Im Schlahbruch 8	Meschede	3538	2524		www.provital-meschede.de
+46				3505	2710
+51	Bikepark Meschede			3493	2712
+40	Hallen- und Freibad Meschede	Le-Puy-Straße 43	Meschede	3500	2720	0291 205420	www.meschede.de/hallenundfreibad
+40	Hallen- & Freibad Meschede			3498	2731
+44				3518	2750
+45				3517	2754
+44				3538	2773
+38	Shudoin Doji			3537	2792
+7	HNO-Meschede	Arnsberger Straße 22	Meschede	3468	2802	0291 6642	hno-meschede.de
+8	Dr. Scholand	Arnsberger Straße 22	Meschede	3468	2802
+0	Dr. Kramer	Le-Puy-Straße 13	Meschede	3487	2806	0291 1437
+30,25	H. Bornemann			3473	2806		http://www.osteo-fit.de
+1	Gemeinschaftspraxis Dres. Berster			3518	2806	0291 2113	www.zahnarzt-berster.de	Mo–Do 8:00–12:00; Fr 8:00–13:00; Mo, Di 14:30–18:00; Do 14:30–19:00
+72	Stadtbibliothek Meschede			3477	2807
+33	Forever Fitness			3460	2810
+31	Sportphysi-O+			3469	2811	0291 14498703	www.sportphysioplus.net
+1	Dr.med.dent. Haude			3486	2816	0291 8860
+3	Dr. Nölke, Frauenärztin			3479	2817
+23	Ärztehaus			3487	2821
+1	Dr. Schäfer			3460	2821	0291 2892	http://www.zahnarzt-dr-kurt-schaefer.de
+31	Hamich			3475	2824		www.hamich-gesundfit.de
+1	Hogrebe			3474	2829	0291 6612
+1	Dr. Beste			3474	2829	0291 8700
+72	Gemeindebücherei St. Walburga	Emhildisplatz 2	Meschede	3457	2833
+29	G. Kösters	Kaiser-Otto-Platz 4	Meschede	3463	2837	0291 52959
+0	Peters u. Gutsche	Kaiser-Otto-Platz 4	Meschede	3463	2837	0291 2025863
+0	Praxis am Henneufer			3476	2837		www.praxis-am-henneufer.de
+19	Dr. Elbers	Kaiser-Otto-Platz 4	Meschede	3463	2838	0291 2124
+80	Linden-Theater	Kaiser-Otto-Platz 6a	Meschede	3456	2839	0291 6214	http://www.kino-meschede.de
+1	Schaltenberg	Von-Stephan-Straße 8	Meschede	3468	2840	0291 7279
+26	Ergotherapie Gerke			3480	2841		www.praxis-fuer-ergo-und-handtherapie-meschede.de
+29	Wetzlich Podologie			3479	2843
+86	Mescheder Bürgertreff	Kolpingstraße 16	Meschede	3489	2846
+45				3487	2848
+86	Portug. Freizeit+Kulturzentrum			3451	2849
+33	Fitnesscenter heruM Galerie			3481	2850
+79	Stadthalle Meschede			3479	2852
+86	Bürgertreff Campus	Kolpingstraße 20	Meschede	3489	2852
+30	Heilpraktikerin P. Antunes			3461	2855
+1	Dr. Brücher			3467	2856	0291 6160
+2	Kieferorthopädische Praxis Dr. Marion Langenkamp	Hanseshof 6	Meschede	3474	2861
+1	Dr. Noeke			3452	2861		www.drwernernoeke.de
+78	Bürgerzentrum "Alte Synagoge"	Kampstraße 8	Meschede	3471	2861	0291 7456	www.meschede.de/tourismus-freizeit-kultur/kultur-vor-ort/buergerzentrum-alte-synagoge/
+33,24	Körperformen			3453	2865	0291 122 700 20	www.xn--krperformen-rfb.com/standorte/ems-training-meschede/
+0	Gesundheitspraxis Meschede	Schützenstraße 3a	Meschede	3464	2869		http://www.gesundheitspraxis-meschede.de
+23	Dres. Ewert, Haarmann, Wahle	Schützenstraße 3	Meschede	3463	2870
+0	Gemeinschaftspraxis Ewert, Haarmann & Wahle	Schützenstraße 3a	Meschede	3463	2871
+1	Dr. Anna Wellbrock	Schützenstraße 9	Meschede	3464	2879	0291 7161
+73	Musikschule Hochsauerlandkreis	Schützenstraße 8		3461	2881	0291 941580	www.musikschule-hochsauerlandkreis.de/angebote/vor-ort/meschede	Mo–Di 9:00–12:00; Do 9:00–12:00, 14:00–16:00
+39	enjoy	Im Westhof 5	Meschede	3521	3267	0291 57756	www.myenjoy.de	Mo, Fr 9:00–22:00; Di, Do 9:00–13:00, 15:00–22:00; Mi 7:00–22:00; Sa 14:00–18:00; So 10:00–16:00
+39	Turnhalle			3507	3364
+44				3508	3372
+66	Heimatmuseum „Alte Mühle“			3503	4327
+38,60	Schützenhalle	Kreisstraße 38	Olsberg	3515	4445	02904 6142		Mo–So 9:00–17:00
+51	Bikepark Olsberg			3500	4843			Mo–So 8:00–22:00
+39	Dein Studio Olsberg	In der Ramecke 6a	Olsberg	3518	4844	02962977878	www.dein-studio-olsberg.de/fitnessstudio-olsberg.html	Mo, Mi, Fr 7:00–21:00; Di, Do 8:30–21:00; Sa, So 9:00–14:00
+24	Physiotherapie Meise			3516	4847	02962 7115281	www.physiotherapie-meise.de
+4	Kinder- und Jugendarztpraxis Olsberg	Ruhrstraße 25	Olsberg	3533	4855	029 62 54 44	kinderaerzte-olsberg.de
+8	Orthopäde Kamitter	Ruhrstraße 25	Olsberg	3533	4857
+52				3549	4873
+23	medicus olsberg			3547	4893		http://www.medicus-olsberg.de
+67	Westenfelder Stoß			3566	566
+0	Katharina Fresen Fachärztin f. Allgemeinmedizin	Bundesstraße 7	Meschede	3571	1936		www.praxis-fresen.de
+56	ZRFV Calle-Meschede	An der Reithalle 1	Meschede	3625	2488
+1	Dr. med. dent. Alm			3566	2655	0291 9085999	www.zahnarzt-meschede.de
+32	Lichtblicke			3610	2803		http://hebamme-meschede.de
+45				3583	2832
+87	Stamm Meschede	Lindenstraße 6	Meschede	3582	2869	01514 4512085	pfadfinder-meschede.de
+0	Praxis Dr. Schäfer, Dr. Tigges, Dr. Ungemach			3600	2909
+46				3636	2923
+45				3637	2924
+86	aki Jugendzentrum	Lanfertsweg 21	Meschede	3633	2927
+72	Fachbibliothek Meschede	Lindenstraße 53	Meschede	3617	2948	0291 9910 120	www.fh-swf.de/de/studierende/rund_ums_studium/bibliothek_1/fachbibliothek_meschede/_meschede_2.php	Mo–Fr 10:00–16:00; Sa 10:00–14:00; So, Feiertag zu
+66	Heimatmuseum	Mittelstraße 12	Meschede	3641	3360	0291 50674	museum-eversberg.de	März–Nov: Di, Do, Sa, So 15:00–17:00; Dez–Feb: Di, Do, Sa, So 15:00–16:00
+44				3585	3816
+40,33,35	Turnhalle und Schwimmbad Velmede	Gartenstraße 11	Bestwig	3565	3916	02904 711751	www.wasserfreunde.info
+33	FitXtra			3619	4013	02904 7128826		Mo–Fr 9:00–22:00; Sa–So 10:00–16:00; Feiertag zu
+1	Hillebrand Schmidt	Bundesstraße 159	Bestwig	3623	4028	02904 97970	www.bestwig-zahnarzt.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00, 13:00–17:00; Sa, So, Feiertag zu
+23	Jänisch			3626	4033	02904 97270
+52				3571	4036
+50,45				3558	4053
+24	Praxis für Physiotherapie Dennis Wiesehöfer			3612	4170	02904 2090	praxis.wiesehoefer.info
+44				3645	4205
+36				3647	4213
+44				3572	4587
+22	Elisabeth-Klinik	Heinrich-Sommer-Straße 4	Olsberg	3568	4731	02962 803 0	elisabeth-klinik.de	Immer offen
+23	Janßen	Hauptstraße 64	Olsberg	3580	4741			Mo–Fr 8:00–11:00, Mo, Do 16:00–18:00
+72	Stadtbücherei	Hauptstraße 73a	Olsberg	3578	4757		www.olsberg.de/_rathaus/bildung/stadtbuecherei/bi_buecherei_info.php	Di–Mi 10:00–12:00, 15:00–18:00; Do 10:00–18:00; Fr 8:00–12:00, 15:00–18:00; Sa 10:00–12:00
+24	Physiotherapie Quellmalz	Hauptstraße 75	Olsberg	3577	4760
+6		Hauptstraße 75	Olsberg	3574	4768
+23	Flammersfeld	Bigger Platz 1	Olsberg	3561	4811
+46				3581	4821
+40	Aqua Olsberg	Zur Sauerlandtherme 1	Olsberg	3576	4830	02962 845050	http://www.aqua-olsberg.de	12:00–19:00
+36				3560	4843
+23	Fachklinik Olsberg für Suchtkranke	Niethaken 10	Olsberg	3640	4911		http://www.fachklinik-olsberg.com/index.php?option=com_content&view=article&id=83&Itemid=28
+23	Dr. med. Eduard Piekorz			3745	1706
+23	Dr. med. Gisbert Breuckmann			3746	1728
+1	D. Kerstholt			3740	1738
+42	Tennispark Wacholderheide	Alte Landstraße 27	Meschede	3739	3332
+54	Minigolf Eversberg	Am Friedhof 14	Meschede	3670	3382	0176 32399745
+63	Modellflugplatz Eversberg			3716	3607
+67	Ruhrtalblick			3678	3744
+38	Sauerländischer Gebirgsverein Abteilung Nuttlar e. V.			3695	4186
+86	Dorftreff			3707	4205
+44				3704	4208
+0	Hennecke	Kirchstraße 22	Bestwig	3700	4224	02904 2722		Mo–Fr 8:00–12:30; Mo, Di, Do 16:00–18:00; nach Terminvereinbarung
+39	Turnhalle			3694	4232		tusnuttlar.de/index.php?id=140
+66	Schieferbau Nuttlar	Briloner Straße 48a	Bestwig	3670	4310		www.schieferbau-nuttlar.de
+60	Schießstand Stukenland			3671	4336
+44				3720	4659
+44				3837	231
+40	Freibad Storchennest	Storchennest 1	Arnsberg	3804	683		storchennest-arnsberg.de
+42	TC Blau-Gold Arnsberg e.V.			3753	910
+67	Berens Köppken			3830	1421
+1	Zahnärztin Dr. Astrid Bösselmann			3759	1680
+4	Kinderärztin Dr. Herschbach-Düring			3759	1681
+30	Naturheilpraxis Sommer			3759	1701
+40	PCE Instruments Bad	Im Ohl 13	Meschede	3759	1774
+39	Sporthalle	Im Ohl 13	Meschede	3755	1778
+67	Küppelturm			3785	1825
+44				3800	3454
+67	Valmetalblick			3753	4019
+67	BLICK AUF'S BERGDORF WENNIGLOH			3858	246
+56	Hörster's Farmers			3891	462		www.hoersters-farmer.de
+81	freiRAUM Stadtlabor Arnsberg	Königstraße 24	Arnsberg	3942	628			Mo–Fr 17:30–19:00; So 11:00–15:00
+78	Kunstverein Arnsberg	Königstraße 24	Arnsberg	3941	628		www.kunstverein-arnsberg.de
+29	Fußpflegepraxis			3949	638	0171 4550833
+72	Stadtbibliothek Alt-Arnsberg	Klosterstraße 26	Arnsberg	3921	646	02931 1781	www.arnsberg.de/bibliothek/	Di–Fr 10:00–18:00; Sa 10:00–12:00
+86	Festhalle der Arnsberger Bürgerschützengesellschaft	Promenade 18	Arnsberg	3937	652
+44				3929	661
+79	Sauerland-Theater	Féauxweg 9	Arnsberg	3945	676
+48	Rundturnhalle	Promenade 13	Arnsberg	3900	691
+46				3900	698
+41,48	Sportzentrum Eichholz	Promenade 15	Arnsberg	3886	702
+50,51				3868	709
+77	Volkshochschule Arnsberg/Sundern			3933	752			Mo–Fr 8:00–12:00; Mo–Do 14:00–16:00
+38,60	Schützengesellschaft Rumbeck- Stadtbruch e.V.			3886	981		http://www.schuetzen-rumbeck.de
+38	TuS Rumbeck	Im Windfirkel 3	Arnsberg	3911	1064		http://tus-rumbeck.de
+39	Sportschule Schültke			3922	1349
+44				3892	3009
+56	Reit- und Fahrverein Arnsberg			4012	225		www.rv-arnsberg.de
+73	Musikschule Hochsauerlandkreis			3965	632	02931 94 4900	www.musikschule-hochsauerlandkreis.de/angebot/vor-ort/arnsberg/	Di 9:00–12:00, 14:00–16:00, Mi–Do 9:00–12:00
+79	KulturSchmiede	Apostelstraße 5	Arnsberg	3962	635		teatron-theater.de
+31	Thai Massage Arnsberg			3964	644
+66	Sauerland-Museum			3969	650		www.sauerland-museum.de	Mo zu; Di 9:00–18:00; Mi–Fr 9:00–17:00; Sa 14:00–18:00; Feiertag, So 10:00–18:00
+39	Sportbahnhof	Clemens-August-Straße 110	Arnsberg	4046	677	02931 5311054	www.tvarnsberg.de	Mo–Mi 9:00–13:00, 14:30–20:00; Do–Fr 9:00–13:00, 14:30–19:00; Sa 9:00–15:00; Feiertag zu
+6	Augenarztpraxis Dr. Bader und Dr. Fehling			3952	691	02931 21955	augenarzt-bader-fehling.de
+62	Planet Lasertag			3962	695	02931 9382710	planet-lasertag.de	Di–Do 15:00–20:30; Fr 15:00–21:00; Sa 11:00–21:00; So 11:00–19:00
+1,2	Dentia			3954	702	02931 1771	www.dentia.de	Mo–Di, Do 8:30–13:00, 14:30–18:00; Mi 8:30–13:00; Fr 8:00–16:00
+80	Residenz Kinocenter	Rumbecker Straße 6a	Arnsberg	3969	711		www.cineplex.de/arnsberg/
+22	Marienhospital			4014	728		klinikum-hochsauerland.de/das-klinikum/standorte/marienhospital
+11	Kardiologen Weiss und Heesing			4009	740
+33	Family-Fitness			3977	744		http://family-fitness.net
+56	Reit- und Fahrverein Oeventrop e.V.			3954	1315		http://www.reitverein-oeventrop.de
+39	Oase	In den Oeren 6	Arnsberg	3975	1317
+24	Anja Opalka			4022	1322		praxis-opalka.de
+60	Schützenbruderschaft St. Sebastianus Oeventrop 1766 e.V.			3971	1356		www.schuetzen-oeventrop.de
+24	Jürgen Kramer Therapiezentrum			3992	1359	02937 6826	www.arnsberg-physiotherapie.de
+23	Gemeinschaftspraxis Altenwerth-Kintrup			3966	1364
+67	Lörmecke-Turm			3958	3464		www.stadtmarketing-warstein.de/de/Toubiz-POI/Loermecketurm
+66	Brennpunkt - Feuerwehrmuseum der Generationen	Branddirektor-Kraemer-Straße 1	Arnsberg	4056	688	02931 9390998	http://www.brennpunkt-arnsberg.de	Geöffnet Sa. u. So. 14:00–17:00 in UNGERADEN Kalenderwochen
+39	Sportplatz Bruchhausen			4213	249
+1	Chamolly			4245	263
+23	Dr. Paulus Decker	Bruchhausener Straße 21a	Arnsberg	4248	266			Mo, Di 8:00–12:00, 15:00–17:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–19:00; Fr 8:00–13:00
+31	Markus Heumann	Niedereimerfeld 25c	Arnsberg	4217	378
+42	Tennisplätze Hirschberg			4235	2905
+67	Hirschbrücke			4247	3264
+39	Sporthalle Große Wiese	Am Solepark 7	Arnsberg	4311	48
+36	Freiluft-Fitness-Station			4318	59
+40	NASS - Neues Freizeitbad Arnsberg GmbH	Vogelbruch 30	Arnsberg	4325	60	02932 475730	http://www.nass-arnsberg.de	Mo–So 9:00–22:00 Erlebnisbad; Mo–So 10:00–22:00 Sauna; Mo–Fr 6:00–9:00; Feiertag 6:00–9:00 zu Frühschwimmer
+33	FitXtra e.K. Arnsberg-Bruchhausen	Eickelstraße 11	Arnsberg	4271	118			Mo–Fr 8:00–23:00; Sa, So, Feiertag 10:00–18:00
+71	privates Planetarium			4259	178
+33	Gerry´s Fitness GmbH	Lucienstraße 50	Arnsberg	4300	203
+35	Martial Arts Center Yom Chi e.V.			4251	241
+60	Vogelstange			4265	313
+60	3D-Bogenparcours Bilsteintal			4283	3166		bogenparcours-bilsteintal.de
+66	BilstEinblicke			4264	3220		http://www.bilsteinhoehle.de/Informationen/BilstEinblicke.html	Apr–Okt 9:00–17:00; Nov–März 10:00–16:00; 25. Dez zu
+64	Wildpark Bilsteintal			4256	3239			Immer offen
+56	Warsteiner Reitverein e. V.			4295	3502		www.warsteiner-reitverein.de
+38	Vereinsheim SGV Hüsten	Breloh 3	Arnsberg	4357	24		sgv-huesten.de
+39	Sportplatz am Herrenberg			4396	3461
+48	Pankratiushalle	Schulstraße 9a	Warstein	4447	3508
+0	Domringpraxis			4420	3521		domringpraxis.de
+72	Stadtbücherei St. Pankratius Warstein	Pfarrer-Menge-Weg 10	Warstein	4436	3527	02902 59054	www.stadtbuecherei-warstein.de	Di 16:00–19:00; Fr 16:00–19:00; Mi 9:30–11:00
+1	Zahnarztpraxis Dr. Dietrich	Dieplohstraße 6	Warstein	4423	3528			Mo–Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+73	Das Klingende Haus	Hauptstraße 91	Warstein	4432	3535	02902 3193	www.klingendes-haus.de
+0	Hausarztpraxis am Markt	Hauptstraße 91	Warstein	4431	3536	02902 9128410	hausarztpraxis-am-markt.de
+26	Ergotherapie Warstein			4446	3538	02902 910 345	http://ergotherapie-warstein.net
+22	Krankenhaus Maria-Hilf			4418	3557	02902 891 0	www.krankenhaus-warstein.de	Immer offen
+33	California	Rangestraße 34	Warstein	4441	3583	02902 1089	http://www.california-warstein.de
+67	Bachschwinde			4394	3945
+39	Dreifachturnhalle			4494	3425
+40,37	Allwetterbad Warstein	Lortzingstraße 1	Warstein	4501	3432	02902 3511	warstein.de/rathaus-politik/stadtwerke/allwetterbad-und-sauna	Di–Fr 6:00–8:00, 9:00–20:00; Sa, So 9:00–19:00
+46				4498	3445
+36	Calisthenics-Park Warstein			4504	3451
+45				4501	3453
+39	Schorensportplatz			4509	3459
+48	Bergenthal Turnhalle			4526	3515
+31	Aromona Massage	Hauptstraße 57	Warstein	4455	3542
+0	Hausärztliche Gemeinschaftspraxis Dr. Becher, Dr. Becker, Dr. Heidrich	Hauptstraße 50	Warstein	4457	3549		www.waesterpraxis.de	Mo–Fr 7:30–12:00, Mo, Di, Do 15:30–18:00
+66	Städt. Museum Haus Kupferhammer	Belecker Landstraße 9	Warstein	4513	3549
+45				4525	3671
+1	Zahnärzte Warstein	Kreisstraße 66	Warstein	4536	3725	02902 2131	www.praxis-warstein.de
+42	Tennispark e.V.			4636	3439
+66	Psychiatrie-Museum			4572	3583			Di 15:00–17:00; Mi 10:00–12:00
+16,28	LWL-Klinik Warstein für Psychiatrie, Psychotherapie und Psychosomatik			4580	3592	02902 820	www.lwl-klinik-warstein.de
+56	Pferdewirtschaft Gutshof Warstein			4555	3597		www.ini.de/unternehmen/warstein/Pferdewirtschaft.html
+54	Minigolfplatz am WKW			4571	3616
+67	Blick auf Suttrop			4634	3660
+39	Sportzentrum Hardtstadion			4618	3749
+64	Wildpark Möhnesee-Völlinghausen			4707	1914			Immer offen
+39	Energy-Zone des ENERGY Warstein	Zum Puddelhammer 16	Warstein	4669	3409
+33	ENERGY Warstein	Zum Puddelhammer 16	Warstein	4666	3410	02902 701717	http://www.energy-warstein.de
+79	Amphitheater			4712	4379
+46				4708	4383
+44				4710	4384
+45				4719	4393
+49	Seilgarten am "Eulenspiegel"			4714	4396	02932 89 208 50	www.seilschaft.de
+44				4772	1031
+67	Möhnesee-Turm			4769	1218
+36				4843	1223
+36				4771	1224
+44				4822	1254
+57	Wild Boards	Südufer 19	Möhnesee	4836	1281		wild-boards.de
+57	Bootsvermietung Höcker			4842	1352
+40	Strandbad Uferlos			4828	1765	0151 5059 2158	uferlos-moehnesee.club	Mo–So 11:00–22:00
+46				4830	1767
+41	Sportplatz Völlinghausen			4773	1876
+72	Katholische öffentliche Bücherei	Kirchweg 3	Warstein	4820	2452		katholisch-in-warstein.de/pastoraler-raum/allagen-niederbergheim/	Mo, Mi 17:30–19:00
+27,26	Praxis für Ergotherapie und Logopädie Verena Radin	Dorfstraße 32	Warstein	4811	2469	02925 9829970	http://www.ergo-logo-radin.de
+72	Scriptorium			4790	2533			Sa 10:00–18:00
+66	Heimatmuseum Haus Dassel	Viktor-Röper-Straße 2	Warstein	4815	2574		http://www.haus-dassel.de
+39	Strength First			4817	3292	02902 621 00 57	http://www.strengthfirst.de
+1	Zahnarztpraxis Ronald Ch. Davila			4821	3317	02902 71 600	www.zahnarzt-belecke.de	Mo–Fr 8:00–12:00; Mo, Di, Do 14:00–18:00
+30	Heilpraktiker Reinhard Heuken	Gartenstraße 1	Warstein	4795	3322	02902 71001	http://www.reinhard-heuken.de
+24	Zeljko Dragisic - Krankengymnastik und Physiotherapie			4823	3324
+39	GYMWELT Belecke	Zum Horkamp 16	Warstein	4845	3329		http://www.tus-belecke.de
+1	Dr. med. dent. Manfred Rummel & Jutta Cramer-Rummel	Sellerweg 4a	Warstein	4826	3334	02902 71023
+86	Jugendtreff	Zum Horkamp 6	Warstein	4835	3336	02902 977798
+72	Stadtbibliothek Warstein	Wilkestraße 1c	Warstein	4846	3352
+66	Stadtmuseum "Schatzkammer Propstei"	Am Propsteiberg 1	Warstein	4837	3375
+38	TSV Rüthen	Schneringer Straße 81	Rüthen	4837	4215
+36				4849	4487
+44				4849	4489
+46				4791	4506
+44				4788	4508
+40	Biberbad			4792	4512
+68	Biber Beach			4796	4515
+0	Hausarztpraxis Dr. med. Hartmut Neumann	Poststraße 40a	Ense	4903	18	0293849869	www.hausarzt-neumann.de	Mo 8:00–12:00, 15:00–18:00; Di 8:00–12:00, 17:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 7:00–12:00
+66	Landschaftsinformationszentrum	Brüningser Straße 2	Möhnesee	4948	483		www.liz.de	Di–Fr 10:00–17:00; Sa, So, Feiertag 14:00–18:00
+51				4936	567
+57	MahlAnderZ			4910	642			Je nach Wetterlage
+39	Kettler Sport Center			4890	714
+22	Dr. Becker Klinik Möhnesee	Schnappweg 2	Möhnesee	4922	1174	02924 800 0	www.dbkg.de/kliniken/klinik_moehnesee
+36				4900	1211
+57	ADAC Yacht Schule	Brückenstraße 29	Möhnesee	4904	1220
+23	Ärztehaus	Brückenstraße 16	Möhnesee	4930	1248
+45				4919	1260
+52				4933	1264
+57	Bootsverleih Becker			4903	1268			Mo–So 14:00–20:00
+54	Adventure Golf			4924	1273			Mo–Fr 14:00–19:00; Sa 11:00–19:00; So, Feiertag 10:00–19:00
+50				4930	1279
+36				4921	1300
+55	Golfclub Möhnesee			4890	1952
+42	Tennishalle Sichtigvor	Fritz-Josephs-Straße 10	Warstein	4874	2697
+1		Westring 14	Warstein	4894	2729	02925 2596	www.warstein-zahnarzt.de
+39	Haus Teiplaß	Jahnstraße 11	Warstein	4889	2747
+78	Musikmuschel			4891	2777
+39	Sporthalle St. Margaretha Grundschule			4926	2782
+66	Kettenschmiedemuseum Sichtigvor	Möhnestraße 96	Warstein	4893	2785		http://www.kettenschmiede.de
+66	Eisenbahnwaggon			4863	2793		heimatverein-muesiwa.de/eisenbahnwaggon/
+23	Praxis Dr. Nina Boss			4895	2798		www.praxisdrboss.de
+23	Betriebsarzt			4878	3276
+42	TUS Belecke/Möhne			4911	3289
+45				4919	3303
+24	Rückenfitness-Zentrum	Mülheimer Straße 5	Warstein	4912	3305	02902 860 384	http://www.kaiser-heinrich-bad.de	Mo, Mi 9:00–21:00; Di, Do 17:00–21:00; Fr 8:45–21:00; Sa 10:00–14:00
+15	Dr. med. Michael Grundmann	Bahnhofstraße 10	Warstein	4858	3358			Mo, Do 8:00–14:00; Di, Mi, Fr 8:00–12:00; Sa, So zu
+2	Dr. Olaf Süggeler - Kieferorthopäde	Bahnhofstraße 10	Warstein	4860	3359			Mo–Fr 9:00–12:00, 14:00–17:00; Mi, Fr 9:00–12:00
+0,10	Dr. med. Tom Seidel	Bahnhofstraße 14	Warstein	4864	3363	02902 979 60		Mo 8:00–12:00, 16:00–18:00; Di, Mi, Fr 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Sa, So zu
+17	Dr. Hasan Akdeniz			4864	3364	02902 7255
+29	Schöner Gehen - Praxis für Fußpflege und Kosmetik			4865	3364	02902 977 2650
+61	Warsteiner Darts-Arena (DSG Beleke e.V)	Bahnhofstraße 22		4871	3366		dsgbelecke.de	Do 18:15–22:00; Di, Fr 18:30–22:00
+24,33	LEBENSGEFÜHL by Rempel	Bahnhofstraße 13	Warstein	4861	3367	02902 9480981	www.lebensgefuehl-physio.de
+32	Hebammenpraxis herznah	Wilkeplatz 1	Warstein	4856	3368		herznah-warstein.de
+33,34	Resilienz & Prana Yogastudio			4861	3369
+27	Logopädische Praxisgemeinschaft Wolfgang Tisch und Kathrin Musga	Wilkestraße 12	Warstein	4852	3371		www.logopaedie-tisch.de
+0	Dr. med. Hildegard Krämer	Wilkeplatz 9	Warstein	4861	3372
+23	Praxis Wilkeplatz			4861	3373		www.praxis-wilkeplatz.de
+4	Kinderarzt Dr. Sander	Wilkeplatz 9	Warstein	4861	3376	02902 71013
+3	Frauenarztpraxis Warstein	Wilkeplatz 9	Warstein	4861	3376	02902 80990	frauenarztpraxis-warstein.de
+79	Theateraula			4869	3380
+40	Lehrschwimmbecken			4869	3391
+50	Skatepark Belecke			4855	3432
+48	getFit Belecke	Wiebusch 35	Warstein	4868	3500	02902 69 86 950	http://getfit-warstein.de	Immer offen
+46				4950	3990
+60	Sportschützenverein Rüthen	Schneringer Straße 50	Rüthen	4863	4235
+86	Treff - Kinder- und Jugendzentrum Rüthen	Hachtorstraße 22	Rüthen	4923	4309			Mo, Mi 14:00–19:00; Di 13:00–19:00; Do, Fr 14:00–20:00
+66	Eberhard Henneböle Museum			4931	4312		heimatverein-ruethen.de	So 15:00–17:00; Nach Vereinbarung
+24	Physiotherapie Franz Nagel	Hachtorstraße 37	Rüthen	4907	4318
+0	Hausarzt Zentrum Rüthen	Hochstraße 6	Rüthen	4918	4324	02952 1310	www.hausarztzentrum-ruethen.de	Mo–Fr 8:00–13:00, Mo, Di, Do 15:00–18:00
+33	Die Fitnessbox	Hochstraße 18	Rüthen	4910	4327		die-fitnessbox.de
+1	Dr. med. dent. Gregor Kösters	Mittlere Straße 17	Rüthen	4924	4332
+1	Frank Rehbock			4910	4334	02952 902048
+28	Psychotherapie Tüllmann	Am Markt 3	Rüthen	4912	4337	0152 27218270	www.psychotherapie-tuellmann.de	Nach Vereinbarung
+0	Praxis Djeukam	Mittlere Straße 23	Rüthen	4922	4337	02952 453	www.praxis-djeukam.de	Mo–Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00; Feiertag zu
+32	Mein Familienanker			4911	4337	02952 9012366	mein-familienanker.de
+72	Katholische Bücherei	Windpothstraße 31	Rüthen	4913	4340
+50				4951	582
+33	DK Fitness und Wellness Loft			4976	1292		dkfitnessstudios.de	Mo–Fr 8:00–22:00; Sa, So 10:00–20:00
+72	Gemeindebücherei Möhnesee		Möhnesee-Körbecke	4987	1297	02924 851190	webopac.kommunale.it/moehnesee/
+36				4984	4372
+39	Sportplatz Schlangenpfad			4975	4379
+45				4978	4391

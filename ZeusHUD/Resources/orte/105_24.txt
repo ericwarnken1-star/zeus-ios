@@ -1,0 +1,274 @@
+66	Kloster Jerichow	Am Kloster 1	Jerichow	18	162	039343 285	kloster-jerichow.de	Apr–Okt: Mo–So, Feiertag 10:00–18:00; Nov–März: Di–So, Feiertag 10:00–16:00; Nov–März: Mo zu, 24. Dez–25. Dez, 1. Jan zu
+24	Praxis für Physiotherapie Drüsedau	Friedrich-Naumann-Straße 8	Jerichow	12	244	039343 52032
+66	Bahnhof Jerichow	Bahnhofstraße 12	Jerichow	2	291
+86	Jugendklub Jerichow	Bahnhofstraße 11	Jerichow	7	293	039343 92643	www.stadt-jerichow.de/verzeichnis/visitenkarte.php?mandat=41801	Mo–Fr 13:00–19:00; Mi zu
+72	Patientenbibliothek AWO Fachkrankenhaus Jerichow	Johannes-Lange-Straße 20	Jerichow	4	351		www.awo-sachsenanhalt.de/awo-fachkrankenhaus-jerichow	Di 14:00–17:00; Mi, Do 9:00–11:00
+13,0,10	Praxisgemeinschaft Jerichow	Johannes-Lange-Straße 20	Jerichow	2	370	039343 92867	http://www.arzt-jerichow.de	Mo, Do 8:30–12:00, 13:00–16:00; Di, Mi 8:30–12:00
+24	Physiotherapie des AWO Fachkrankenhauses	Johannes-Lange-Straße 20	Jerichow	9	373	039343 922870
+22	AWO Fachkrankenhaus Jerichow	Johannes-Lange-Straße 20	Jerichow	11	388	039343 921170	www.awo-sachsenanhalt.de/awo-fachkrankenhaus-jerichow
+67	Blick zur Kahnschleuse			13	4228
+36				228	3108
+46				189	3640
+50				202	3790
+60	Schießplatz			282	363
+68	Naturbadestelle Milow			260	3127		www.havelland-tourismus.de/en/havel/baden/baden/anbieter/naturbadestelle-milow/
+46				258	3129
+1	Zahnarztpraxis Dr. med. dent. A. Büchner	Clara-Zetkin-Straße 23	Premnitz	345	3349
+72	Stadtbibliothek			330	3352
+67	Aussichtsplattform - Buga 2015			271	3374
+23	Gesundheitszentrum Premnitz GmbH	Gerhart-Hauptmann-Straße 1	Premnitz	286	3404
+52				257	3405
+45				263	3449
+10	Astrid Bursian - Fachärztin für Innere Medizin	Mozartstraße 2 A	Premnitz	402	3399
+1	Dipl.-Stom. Angelika Waleschkowski	Bergstraße 50	Premnitz	365	3400
+1	Dr. med. Dent. Alexandra Büchner	Mozartstraße 3	Premnitz	388	3400
+53	Superbowl Premnitz	Karl-Marx-Straße 24	Premnitz	411	3465		www.superbowl-premnitz.de	Mo 14:00–0:00; Di–Do 14:00–23:00; Fr–Sa 14:00–1:00; So 10:00–23:00
+46				388	3525
+40	Freibad fitpoint	Bergstraße 81c	Premnitz	396	3535
+40	Naturbad Premnitz	Bergstraße 81 C	Premnitz	389	3538	03386 281042	www.naturbad-premnitz.de
+68	Badestelle Böhne			580	3097
+39	Günther-Heitepriem-Sportplatz			619	3290
+67	Hochstand der Waldschule			700	3626
+67	Quellteich-Blick			701	4653
+66	Bismarckmuseum	Kirchberg 5	Schönhausen (Elbe)	832	358			Di–So 10:00–16:00
+39	Turnhalle			766	390
+24	Physiothrapie Mund	Bismarckstraße 14	Schönhausen (Elbe)	837	395
+50				801	493
+36				805	533
+63	Modellflugplatz			785	4474
+67	Feuerwachturm			868	2541
+33	Family Fitness	Milower Landstraße 7-8		875	3368	03385 511999	www.family-fitness-rathenow.de
+46				935	3752
+46				955	2250
+0,10	Susanne Machan-Schinkel	Clara-Zetkin-Straße 68	Rathenow	1033	3069
+51				1037	3227
+67	Bismarckturm			982	3324		www.bismarcktuerme.net/rathenow
+45				1037	3347
+24	Am Weinberg			1030	3354			Mo–Do 8:00–17:00; Fr 8:00–12:00
+10	Dr. med Sabine Schorr	Friedhofsweg 10	Rathenow	1031	3356			Mo, Mi–Fr 8:00–12:00; Di 8:00–12:00, 15:00–18:00
+29	Medizinische Fußpflege			982	3382
+24	Physiotherapie Rathenow	Wilhelm-Külz-Straße 9	Rathenow	1041	3393	03385 4989147	physio-rathenow.de	Mo 7:30–18:00; Di 7:30–15:30; Fr 7:30–12:00; Mi 7:30–15:00; Do 7:30–16:30
+23	Aileen Köhler			994	3397			Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do–Fr 9:00–12:00
+1	Dr. Dirk Drews	Wilhelm-Külz-Straße 13	Rathenow	1050	3398			Mo 9:00–12:00, 14:30–19:00; Di 9:00–12:00, 13:30–16:00; Mi 9:00–14:00; Do 9:00–12:00, 14:30–19:00; Fr 9:00–13:00
+36				1016	3402
+46				1018	3404
+45				1020	3404
+50	Skate-Anlage			1016	3408
+45				1041	3410
+53	JaRo's Bowling	Puschkinstraße 88	Rathenow	992	3439		http://www.bowl-point.de
+29	Dagmar Bierschenk			1015	3511
+36	Outdoor Bewegungspark			1024	3523			Mo–So 8:00–18:00
+0,10	Dipl. Med. Andreas Pankrath	Friedrich-Ebert-Ring 80	Rathenow	1024	3530
+52	Waldschloss			1029	3532
+23	AP Pohle, Sybille	Friedrich-Ebert-Ring 85	Rathenow	1047	3538			Mo–Fr 8:00–12:00
+24	Physiopraxis Ost			1044	3542			Mo 8:00–17:00; Di, Do 8:00–19:00; Mi 8:00–18:00; Fr 8:00–13:00
+0	Gemeinschaftspraxis Grieger			1047	3543			Mo 7:00–17:00; Di 7:00–16:00; Mi, Fr 7:00–12:00; Do 7:00–13:00
+6	OSG Augenpraxis Rathenow			1047	3543	03385 494750	www.osg.de/wittenberge	Mo 9:30–18:00; Di, Mi 7:30–18:00; Do 7:30–16:30
+10,12	Prof. Dr.med. Quoc Thai Dinh			1047	3544	03385 512622		Mo, Di 8:00–12:30, 13:00–16:30; Mi, Do 8:30–13:30; Fr nach Vereinbarung
+8	Dr. Olaf Pitzinger	Friedrich-Ebert-Ring 57	Rathenow	1047	3544
+0,10	Dipl. Med. Andrea Sandmann	Philosophenweg 5	Rathenow	1046	3560
+44				1039	3560
+60	Schießstand			1006	3732
+62	Motor Sportclub Rathenow e.V. im ADAC	Zum Wolzensee 1	Rathenow	1006	3770		mcrathenow.de
+39	FC Rot-Weiß Nennhausen 1990 e.V.			1028	4941
+46				1030	4956
+40,68	Badestelle			1131	281
+44				1060	2751
+44				1079	2751
+68	Badestelle Steckelsdorf			1085	2769
+45				1078	2785
+56	Big DD Ranch	Waldweg	Rathenow	1052	2787	03385539626
+57	Rathenower Ruder-Club Wiking e.V.	Mühlendamm 20	Rathenow	1060	3284		www.rrcwiking.de
+80	Haveltor-Kino Rathenow	Vor dem Haveltor 1	Rathenow	1087	3291	03385 515758	haveltorkino.de	30 Minuten vor Filmbeginn
+4	Dr. med. Karoly Bako	Marienstraße 5	Rathenow	1073	3316			Mo 7:30–11:00, 14:00–16:00; Di 7:30–12:00; Mi 7:30–11:00, 14:00–17:00; Do 7:30–11:00, 14:00–17:00; Fr 7:30–11:00; Sa, So zu; Feiertag zu
+27	Mundwerk			1076	3321
+1	Holger und Marion Arndt GmbH	Steinstraße 29	Rathenow	1075	3323	03385503208	http://www.arndt-zahnarztpraxis.de	Mo, Di 8:30–12:00, 13:00–17:00; Mi, Fr 8:30–12:00; Do 8:30–12:00, 13:00–14:00
+23	Dr. med. Hauke Czyborra			1119	3339
+26	Jenny Klemmer	Steinstraße 1	Rathenow	1072	3352			Mo 8:00–17:00; Di 7:00–17:00; Mi 8:00–18:00; Do 8:00–15:00; Fr 8:00–13:00
+0	Dr. med. M. Dorst	Steinstraße 1	Rathenow	1073	3353			Mo–Fr 7:30–12:00, Di 15:00–17:30
+3	Susanne Döhmann	Steinstraße 1	Rathenow	1073	3354			Mo 8:00–14:00; Di 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00; Do 8:00–12:00, 14:30–16:30
+17	Dr. med. Roland Gesch und Dr. med. Wolfgang Müller	Steinstraße 1	Rathenow	1072	3354
+20	Radiologische Praxis	Steinstraße 1	Rathenow	1073	3354			Mo, Di, Do 7:30–17:30; Mi, Fr 7:30–15:00
+72	Stadtbibliothek	Schleusenplatz 4	Rathenow	1060	3359	03385 512683	http://www.stadtbibliothek-rathenow.de	Mo, Di, Do 10:00–18:00; Fr 10:00–14:00; Mi, Sa, So zu
+45				1052	3366
+44				1058	3366
+8	Dipl. Med. Dieter Krämer	Curlandstraße 70	Rathenow	1130	3372			Mo, Do 8:00–12:00, 15:00–18:00
+11	Kardiopraxis Rathenow			1130	3372			Mo, Di, Do, Fr 7:30–12:00, Mo, Di, Do 13:00–15:30
+3	Dipl. med. Luise Krämer	Curlandstraße 70	Rathenow	1130	3372			Mo 8:00–12:00, 13:00–15:00; Di 10:00–13:00, 13:30–17:00; Mi 9:00–12:00; Do 8:00–12:00, 15:00–17:00
+1	Dipl. Stomat. Horst Fritze	Curlandstraße 70	Rathenow	1131	3373			Mo–Do 8:00–11:00, 14:00–16:00; Mi 15:00–18:00; Fr 7:30–10:00
+27	sprechfreudig.de	Curlandstraße 70	Rathenow	1132	3374			Nach Vereinbarung
+66	Heimatmuseum	Berliner Straße 80	Rathenow	1067	3374		www.heimatmuseum-rathenow.de	Di–Fr 10:00–16:00; Sa 13:00–17:00; So, Mo zu
+6	Lisa Kunzmann			1064	3375
+28	Dipl. Soz. Päd. Kornelia Bunzel	Kleine Waldemarstraße 7	Rathenow	1091	3385	01772687034		Nach Vereinbarung
+28	Dipl. Soz. Päd. Katja Paternoga	Kleine Waldemarstraße 8	Rathenow	1090	3387	03099548592		Nach Vereinbarung
+0	Dr. med. M. Schmidt			1085	3394	03385 512685		Mo 8:00–12:00, 15:00–18:00; Di, Mi 8:00–12:00; Do 9:00–12:00, 15:00–18:00; Fr 8:00–13:00
+0	Dr. med. H. Pohle			1086	3394	03385 512685		Mo 8:00–12:00, 14:00–17:00; Di 9:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Fr 8:00–13:00
+24	Bewegtes Leben			1085	3404			Mo–Do 7:00–18:00; Fr 7:00–13:00
+1	Carstin Pluskat	Waldemarstraße 11	Rathenow	1084	3408			Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–13:00; Fr, Sa, So, Feiertag zu
+33	Clever fit			1061	3410			Mo–Fr 6:00–23:00; Sa–So 9:00–20:00
+1	Dipl. Stomatologin Dietlind Kegel	Curlandstraße 55	Rathenow	1134	3419			Mo 8:00–12:00, 14:00–19:00; Di 8:00–13:00; Mi 13:00–19:00; Do 8:00–12:00, 13:00–16:00; Fr 8:00–12:00
+33	Sport & Relax Center			1086	3420			Mo–Fr 9:00–22:00; Sa, Feiertag 10:00–16:00; So zu
+4	Dr. med. Lutz Schlegel	Mittelstraße 14	Rathenow	1087	3421			Mo–Fr 7:30–11:00, 15:00–18:00
+79	Kulturzentrum Rathenow	Märkischer Platz 1	Rathenow	1063	3424	03385 5190 30	www.kulturzentrum-rathenow.de
+66	Optik Industrie Museum Rathenow			1061	3424	03385 519040	www.oimr.de	Di–Fr 11:00–17:00; Sa, So 11:00–16:00; Mo zu
+24	Nora Pasche			1069	3433			Mo, Mi 7:30–12:00, 12:30–16:00; Di, Do 7:30–10:00, 12:30–19:00; Fr 7:30–13:30
+24	Physiotherapie	Max-Planck-Straße 6 d	Rathenow	1140	3453	03385 495592		Mo, Mi 8:00–15:00; Di 9:00–19:00; Do 9:00–16:30; Fr 9:00–13:00
+29	Giese Podologie	Forststraße 51a	Rathenow	1060	3459			Nach Vereinbarung
+3	Dr. med. Udo Zink	Potsdamer Straße 32	Rathenow	1113	3467	03385 516510		Mo, Do 8:00–12:00, 13:00–15:00; Di 8:00–12:00, 15:00–17:00; Mi, Fr 8:00–12:00
+6	dr. med. Beatrix Turi	Forststraße 49	Rathenow	1061	3469			Di–Do 8:00–12:00, Fr 8:00–11:00, Di 13:00–17:00, Do 13:00–15:00
+24	Praxis für Physiotherapie			1109	3471			Mo–Do 7:30–17:30; Fr 7:30–15:00
+44				1067	3474
+8	Praxis f. Orthopädie Christoph Trägenapp			1101	3483	03385 5205836		Mo–Fr 8:00–12:00; Mo 14:00–16:00; Mi 14:00–17:00
+0	Hausarztpraxis Bettina Trägenapp			1102	3483	03385 5205840		Mo–Fr 8:00–12:00; Mo 14:00–16:00; Mi 14:00–17:00
+22	Klinik Rathenow	Forststraße 45	Rathenow	1074	3485	03385 5550	havelland-kliniken.de/Klinik-Rathenow/
+45				1104	3516
+24	Nadine Mai-Reinhardt			1080	3534			Nach Vereinbarung
+1	Christoph Blank	Friedrich-Ebert-Ring 90	Rathenow	1058	3535	03385514687		Mo–Fr 8:00–12:00, Mo 13:00–16:00, Do 13:00–17:00
+44				1136	3562
+40	Schwimmhalle	Karl-Gehrmann-Straße 42	Rathenow	1056	3581	03385 509933		Mo–Fr 7:00–21:30; Sa–So 9:30–19:00
+39	Turnhalle Bruno-H.-Bürgel-Gesamtschule			1063	3603
+46				1061	3663
+68	Naturbadestelle			1202	3175
+1	Dr. Lutz Drews	Gaußstraße 5	Rathenow	1167	3419	03385512777
+56	Pferdesportanlage Billberge			1282	35		reiten-in-billberge.com
+67	Blick zum Flugplatz			1290	4949
+67	Naturbeobachtungsturm			1443	750
+68	Naturbadestelle			1383	3174
+55	Golf Resort Semlin am See	Ferchesarer Straße 8b	Rathenow	1417	3985	03385 5540	http://www.golfresort-semlin.de	Mo–So, Feiertag 7:00–10:30 Frühstück, Mo–So, Feiertag 18:00–23:00
+68	1. Badestelle			1520	735
+45				1540	4282
+46				1538	4283
+44				1538	4286
+52				1538	4287
+68	Hundebadestelle			1515	4309
+40	Badestelle Klietz			1645	642
+68	Badestelle			1645	646
+67	Feuerwachturm			1649	2195
+67	Beobachtungsturm			1598	2292
+68	FKK-Strand			1635	3654
+38,57	Segelverein RSV 1952 e.V.			1631	3726
+57	Rathenower Wassersportverein Segeln 1922 e.V.			1636	3861
+57	RWS 1922	Mühlenweg 16	Rathenow	1633	3862	0177 3415768	http://www.rws1922.de
+57	Rathenower Segler-Club e.V.			1629	3868
+68	Badestelle			1627	3880
+68	Badestelle			1636	3971
+46				1743	13
+53	Kegelbahn			1742	15
+66	Hofmuseum Läufer			1684	634		www.klietz.com/seiten_klietz.com/hofmuseum.htm
+23	Dr. med. Karsten Gilbrich	Rathenower Straße 1	Klietz	1673	642	03 93 27 2 27
+1	Veit Kunzmann	Rathenower Straße 1	Klietz	1671	642	039327 226
+24	Sabine Bärmann	Rathenower Straße 1	Klietz	1669	646
+67	Seeblick			1697	2048
+67	Havelblick			1673	2203
+1	Zahnarztpraxis Dr. Norbert Lewerenz	Rathenower Straße 5A	Schollene	1744	2208
+68	Naturbadestrand			1740	2381
+67	Vogelbeobachtungshütte			1735	2816
+40	Naturbadestelle			1714	2988
+46				1656	3414
+46				1685	3764
+68	Badestelle			1682	3770
+23	Praxis Müller Arneburg	Bahnhofstraße 13	Arneburg	1766	34	039321 538811	http://www.praxis-mueller-arneburg.de
+78	Stadthalle	Bahnhofstraße 15	Arneburg	1768	44	039321 547810	www.stadt-arneburg.de/leben-in-arneburg/stadthalle
+86	Kunst- und Kulturscheune Arneburg	Breite Straße 15	Arneburg	1757	51
+27	Logopädische Praxis C.-A. Rebinski	Am Mühlenberg 2	Schollene	1758	2144
+66	Heimatmuseum Schollene	Albrechtstraße 2 A	Schollene	1765	2190			So 13:30–15:30
+23	Dipl. Med. Ben Güldenpfennig	Schulstraße 2	Schollene	1755	2194	039389 969966
+68	Badestelle mit Strand			1809	2316
+67	Sternenblick			1937	2308
+67	Vogelbeobachtungshütte			1940	2400
+67	Sternenpark Beobachtungsplatz			2138	4852
+66	Blaudruckwerkstatt			2155	2657
+78	Art Land Niklaus	Hauptstraße 23	Havelaue	2163	2668		www.artlandniklaus.de
+57	Unterm Sternenhimmel			2152	2694		www.unterm-sternenhimmel.de
+67	Vogelbeobachtungshütte			2333	2488
+67	Vogelbeobachtungshütte			2316	2579
+67	Sternenpark - Beobachtungsplatz 7			2342	4806
+46				2338	4810
+46				2450	949
+46				2394	1933
+44				2394	1943
+66	Spielzeugmuseum	Schulweg 1	Kleßen-Görne	2404	4948	033235 29311	http://www.spielzeugmuseum-havelland.de	Sa–So 11:00–17:00
+40,68	Badestelle Kamernscher See			2501	1018
+44				2496	1026
+46				2500	1030
+86	Jugendclub	Am Deich 8	Kamern	2498	1031
+45				2505	1036
+24	Praxis für Physiotherapie			2522	2006	039382 41775
+57	Fischerei Schröder			2452	2218	033875 30737	www.fischerei-schroeder.eu
+66	Lilienthal-Centrum Stölln	Otto-Lilienthal-Straße 50	Gollenberg	2549	3759	033875 90690	www.otto-lilienthal.de
+78	landmade	Grossdorf 2	Havelaue	2618	2249		http://www.kulturversorgung.de
+40,68	Badestelle			2653	2213
+46				2812	1977
+53	Freiluftkegelbahn			2808	1977
+46				2942	550
+67	Sternenpark Himmelskompass - Beobachtungsplatz 6			2860	3167
+66	Kolonistenhof Großderschau			2917	3686		http://www.grossderschau.de
+46				3028	1307
+39	Sporthalle Dreetz			2992	4710
+23	Arztpraxis	Schulstraße 17	Dreetz	2984	4713
+1		Schulstraße 8	Dreetz	2989	4715
+67	Vogelbeobachtungsturm			3138	1093
+67	Sternenpark - Beobachtungsplatz 5			3134	2629
+39	Motocrossbahn Dreetz			3150	4436
+66	Haus der Flüsse	Elbstraße 2	Hansestadt Havelberg	3226	697	039387 609976	www.haus-der-fluesse.de/haus_der_fluesse/startseite/	Apr–Okt Feiertag, Mo–So 9:00–17:00
+0	Dipl. med. Heidemarie Thiele			3197	706	039387 88250		Mo 7:30–11:00, 16:00–18:00; Di, Mi, Fr 7:30–11:00; Do 7:30–11:00, 16:00–18:00
+39	Modellsportzentrum Havelberg			3199	843
+64	Filmtierschule Harsch			3236	4039		filmtierschule-harsch.de	Öffentliche Vorführungen derzeit nicht geplant
+66	Patent-Papier-Fabrik			3239	4199		www.papierfabrik-hohenofen.de	Unregelmäßig
+57	Yachthafen Havelberg			3295	681
+45				3276	684
+46				3280	686
+1	Dipl.-Stom. Eyke Heyne			3255	747			Mo, Di, Do 7:30–12:00, 14:00–18:00, Mi, Fr 7:30–12:00
+3	Dr. med. Denise Möwing			3289	771
+66	Prignitz-Museum			3265	784		www.prignitz-museum.de	Di–So 10:00–17:00; 1. Jan, 24.–25. Dez, 31. Dez zu
+19	MVZ			3275	787
+53	Bundeskegelbahn	Amtstorstraße 2a	Hansestadt Havelberg	3286	794
+24	Physiotherapie Anke Hein - Madlen Günther	Semmelweisstraße 7	Hansestadt Havelberg	3316	802	039387609899		Mo–Fr 8:00–18:00
+15,16	Dr. med. Anke Matyschik	Semmelweisstraße 7	Hansestadt Havelberg	3317	803
+0	Alexandra Schäfer	Löhestraße 12	Hansestadt Havelberg	3307	828
+45				3301	831
+39	Sporthalle am Eichenwald	Lindenweg 1	Hansestadt Havelberg	3288	871
+39	Sportforum Am Eichenwald			3282	873
+40	Erlebnisbad am Eichenwald			3287	896
+46				3279	903
+46				3364	726
+56	Reithalle			3480	4170
+56	Brandenburgisches Haupt- und Landgestüt			3496	4187
+56	Brandenburgisches Haupt- und Landgestüt Neustadt/Dosse			3609	4196
+66	Kutschenmuseum			3615	4213
+40	Freibad			3597	4290
+86	Jugendclub	Dorfstraße 12b	Hansestadt Havelberg	3711	514
+46				3711	517
+66	Wegemuseum Wusterhausen	Am Markt 3	Wusterhausen/Dosse	3907	4611
+80	Lindenkino			3899	4614		lindenkino-wusterhausen.de/kino/home/city151
+39	Dossehalle	Zur Dossehalle 6	Wusterhausen/Dosse	3937	4650		www.wusterhausen.de/verzeichnis/objekt.php?mandat=45278
+86	Jugendclub Glöwen	Havelberger Straße 7c		4000	853	038787 70354	http://jugendclubgloewen.de	Mo–Fr 14:00–18:00
+30	Projekthof Mannaz	Dorfstraße 39	Stüdenitz-Schönermark	4024	3208		www.projekthof-mannaz.de
+40	Strandbad Wusterhausen			4034	4582
+0	Arztpraxis Stahl			4102	834
+33	Fit Club Wusterhausen	Seestraße 42	Wusterhausen/Dosse	4077	4610	033979 13836	www.fitclub-wusterhausen.de	Mo–Do 9:00–21:00; Fr 9:00–20:00; Sa 10:00–16:00
+38,63	Modell-Flugsport-Club „Die Bruchpiloten“ e.V.	Kuckucksweg 38	Hansestadt Kyritz	4333	4293
+68	FKK-Strand			4307	4469
+68	Familienstrand			4300	4473
+68	Hundestrand			4295	4476
+46				4345	4518
+67	Aussichtsturm Klein Leppin			4352	1017
+1	Gemeinschaftspraxis Ulrich & Thomas Berg	Schulze-Kersten-Straße 12	Hansestadt Kyritz	4432	3939	033971 52101	www.zahnarzt-kyritz.de	Mo–Fr 8:00–12:00; Mo–Di 14:00–18:00; Do 14:00–17:00
+1	Dr. Andreas Knieknecht	Weberstraße 76	Hansestadt Kyritz	4442	3948	033971 52281	http://www.knieknecht.de	Mo, Di 13:00–18:00; Mi, Do 8:00–13:00; Fr, Sa nach Vereinbarung
+66	Junges Museum			4446	3969
+46				4393	3987
+39	Sportplatz			4390	3989
+44				4393	3990
+31	Pornphan Thaimasage			4418	4035
+39	Friedrich-Ludwig-Jahn-Sportplatz			4404	4245
+39	Strandbad Kyritz	Seestraße 120	Hansestadt Kyritz	4393	4447	03397172262	strandbad-kyritz.de	Mo–Fr 13:30–18:30; Sa–So 12:30–18:30
+46	Beachvolleyball			4505	3798
+44				4482	3814
+8	Katrin Klostermann			4494	3863
+22	KMG Klinikum AG Kyritz			4485	3884
+78	Kulturhaus	Perleberger Straße 8	Hansestadt Kyritz	4499	3917
+72	Stadtbibliothek Kyritz	Johann-Sebastian-Bach-Straße 2	Hansestadt Kyritz	4452	3960	033971 85278	bibliothek.kyritz.de	Mo 13:00–17:00, Di, Fr 10:00–12:30, 14:00–17:00, Do 13:00–18:00
+56	Banti Cow Ranch			4466	4518	0151 127 47981	www.banti-cow-ranch.com
+46				4623	4374
+39	Sportplatz SG Gumtow 1921 e.V.			4815	2551
+53	Kegelbahn			4819	2563

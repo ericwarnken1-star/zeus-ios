@@ -1,0 +1,688 @@
+67	Halsköpfl			107	4744
+67	Weg zum Obersee			192	4811
+67	Feuerpalfen			408	4925
+67	Gratabsatz			485	4177
+67	Archenkanzel			621	4657
+67	Hirschbichlstraße			738	3016
+67	Hängebrücken			804	3125
+49	Hubert's Klettergarten			819	3647
+67	Malerwinkel			828	4928
+67	Steinadler-Beobachtungspunkt			873	3274
+67	Wildfütterung			876	3276
+39	Eisarena Königssee			887	4805		www.xn--eisarena-knigssee-8zb.de
+66	Romy-Schneider-Ausstellung			901	4891	08652 9756584	http://www.romy-schneider-ausstellung.de	Feiertag, Mo–So 11:00–17:00
+57	Ruderbootverleih			878	4901
+62	Seealm-Ring			905	4915		http://www.seealm-ring.de
+66	Nationalpark-Informationsstelle Hintersee "Klausbachhaus"	Hirschbichlstraße 26	Ramsau b. Berchtesgaden	985	3423	08657 1431		9:00–17:00
+67	Hintersee-Blick			1007	3706
+38,41	FC Ramsau			1049	4121		http://fc-ramsau.de
+22	Schön Klinik Berchtesgadener Land	Malterhöh 1	Schönau am Königssee	1023	4795	08652 930	www.schoen-klinik.de/berchtesgadener-land
+0,10	Gemeinschaftspraxis Dr. med. Peter Wienert & Dr. med. Martin Eder	Artenreitring 1 E	Schönau am Königssee	1010	4810	08652 63160	www.praxis-schoenau.de	Mo–Do 8:00–12:00; Fr 8:00–14:00; Mo 17:00–19:00; Di 15:00–17:00; Do 16:00–18:00; Feiertag zu
+44				993	4812
+30	Gertraud Graßl Heilpraktikerin und Coach	Schornstraße 32	Schönau am Königssee	953	4836		www.gertraudgrassl.de
+24	physioaktiv			1029	4839	0151 16551155		Nach Vereinbarung
+46				1023	4848
+40	Schornbad			1016	4850
+44				1067	3512
+57	Schifffahr - Hintersee			1085	3532
+67	Marxenklamm			1092	3760
+67	Kirchblick mit Reiteralm			1074	3970
+39	Sportplatz Ramsau			1050	4112
+45				1050	4119
+45				1116	4502
+0,25,16	Gemeinschaftspraxis Dres. Ursula und Reinhard Reichelt	Oberschönauer Straße 29	Schönau am Königssee	1118	4789	08652 5477	http://www.r-reichelt.de	Mo–Do 8:00–11:30; Mo, Do 16:00–18:00; Di 17:00–19:00; Fr 8:00–15:00; Sa 10:00–12:00 offen Notfallsprechstunde; Feiertag zu
+24	Physio Thomas Aschauer			1137	4808	08652 9776831
+24,25	Kühnhauser & Hasenknopf			1139	4809	08652 6553686
+44				1062	4848
+79	Musikpavillon			1057	4859
+0,30	Dr. Lagler	Untersteiner Straße 35	Schönau am Königssee	1056	4861	08652 656 840	www.dr-lagler.de	Mo–Mi 8:00–13:30; Nach Vereinbarung
+24	Stark	Untersteiner Straße 35	Schönau am Königssee	1055	4861			Nach Vereinbarung
+24	Marcus Hirschbiel			1051	4862			Mo 7:00–19:00; Mi, Fr 7:00–13:00; Di, Do 7:00–21:00
+45				1066	4905
+67	Ausblick Bachmannkapelle			1177	4494
+45				1222	4706
+46				1218	4708
+49	Kletterzentrum Bergsteigerhaus GANZ	Watzmannstraße 4	Bischofswiesen	1218	4755		www.kletterzentrum-berchtesgaden.de	Mo–Fr 10:00–22:00; Sa–So, Feiertag 10:00–20:00
+33	Claudias-Fitness-Tempel			1193	4996		www.claudias-fitness-tempel.de
+67	Baderlehenkopf			1342	4854
+28	Praxis für Psychotherapie			1253	4913			Termine nach Vereinbarung
+73	Musikschule Berchtesgadener Land e.V.			1253	4914			Mo–Do 8:30–11:30
+66	Haus der Berge - Nationalparkzentrum Berchtesgaden	Hanielstraße 7	Berchtesgaden	1262	4924	086529790600	www.haus-der-berge.bayern.de	Mo–So, Feiertag 9:00–17:00
+54	Miniaturgolf im Luitpoldpark			1285	4976		http://www.minigolf-berchtesgaden.de	Mo–So, Feiertag 13:00–18:00
+23	Praxiszentrum Triftplatz	Achenweg 1	Berchtesgaden	1251	4996			Mo 8:00–11:00, 15:00–17:00; Di, Do 8:00–11:00, 14:00–16:00; Mi 8:00–11:00; Fr 8:00–14:00; Sa, So, Feiertag zu
+24,25	Michael Wiesenegger			1304	4996	08652 62570
+52,53	Alpen Bowling			1262	4998
+51,50	Pumptrack & Skaterpark Berchtesgaden			1272	4999		www.berchtesgaden.de/pumptrack	Mo–So 6:00–22:00
+67	Bankei			1417	3630
+40	Naturbad Aschauerweiher	Aschauerweiherstraße 85	Bischofswiesen	1446	4857		www.bischofswiesen.de/pois/das-aschi-naturbad-aschauerweiher	Jun–Aug: Mo–So, Feiertag 8:30–19:30; Mai, Sep: Mo–So, Feiertag 8:30–19:00
+44				1450	4864
+39	Kälbersteinschanze			1360	4907
+36				1422	4927
+67	Aschauer Klamm-Blick			1541	2768
+72	Gemeindebücherei			1516	4618			Di 8:45–11:15; Do 16:30–19:00
+87	Siedlung Steinadler am Talkessel	Rathausplatz 1a	83483	1512	4621		www.pfadfinder-bgd.de	Di 17:00–18:30
+67	Kastensteinerwand			1547	4654
+23	Boandlsetzerei	Aschauerweiherstraße 4	Bischofswiesen	1471	4696	08652 3428	www.boandlsetzerei.de	Mo, Mi, Fr 7:45–12:00, 15:30–18:30; Di, Do 7:45–12:00, Sa, So, Feiertag zu
+36				1454	4857
+46				1451	4865
+22	Medical Park Loipl	Thanngasse 15	Bischofswiesen	1608	4360
+39	Sportanlage Riedherrn			1581	4579
+67	Weitseeblick			1798	569
+68,40	Badestelle			1819	659
+49	Katastrophenfels Klettergarten			1918	3041
+67	Goldlochblick			2009	704
+39	Chiemgau Arena			2137	1451		www.chiemgau-arena.de
+67	Türmereck			2085	3785
+67	Aussichtskanzel			2127	3982
+66	Holzknechtmuseum	Laubau 12	Ruhpolding	2238	1582		www.holzknechtmuseum.com
+67	Bichler Alm			2205	2262
+39	SC Weißbach e.V.			2213	2664		www.sc-weissbach.de
+67	Weißbachruh			2151	2673
+87	Vereinshütte des Trachtenvereins GTEV D Weikerstoana Weißbach	Berchtesgadener Straße 14	Weißbach an der Alpenstraße	2198	2703		http://www.weikertstoana.de
+40	Thumseebad			2201	3249	01577 1486467	www.thumseebad.com	Feiertag, Mo–So 9:00–20:00
+39	Mehrzweckhalle Karlstein	Schmalschlägerstraße 5	Bad Reichenhall	2213	3492
+49	Klettergebiet Karlstein			2160	3507
+23	1b - San-Kompane			2243	3636
+67	Saalacherlebniswelt			2241	3665
+72	Bücherei St. Nikolaus	Domprobst-von-Lechner-Platz 2	Bad Reichenhall	2204	3750			Di 15:00–17:00, Mi–Fr 16:00–18:00, 2. So im Monat 10:00–12:00, 4. So im Monat 10:00–12:00
+29	Helen Kleß			2192	3750			Mo–Do 7:30–13:30, 14:00–17:00; Fr–So, Feiertag zu
+28	Praxis für Psychotherapie	Tiroler Straße 9		2193	3751
+34,33	Mountain-Flow Yoga			2235	3755		mountainflow-yoga.com
+44				2199	3756
+36				2199	3758
+66	ReichenhallMuseum	Getreidegasse 4	Bad Reichenhall	2237	3759	08651 7149939	www.reichenhallmuseum.de	15. Apr–15. Okt: Mi–So 10:30–16:00; 16. Okt–14. Apr: Fr–So 10:30–16:00; Feiertag zu
+78	Magazin4			2202	3763	08651 965360	http://www.magazin4.de/index.php
+24	Jorip physiotherapie	Poststraße 27	Bad Reichenhall	2243	3768	08651 9655000	www.jorip.de	Mo–Do 8:00–20:00; Fr 8:00–14:00; Feiertag zu
+33	fitness clever			2175	3769
+24	Dr. Med. Robert Reith			2221	3771
+8	Dr. Med. Till Schrag			2222	3771
+66	Alte Saline	Alte Saline 9	Bad Reichenhall	2210	3773			Apr–Okt: Mo–So 10:00–16:00; Nov–März: Mo–So 11:00–15:00
+23	Gemeinschaftspraxis Dr. Hunklinger, Dr. Huß, Scholze, Bergmaier	Alte Saline 5	Bad Reichenhall	2219	3780	08651 7685180	www.salinen-aerzte.de	Sa, So, Feiertag zu, Mo–Fr 7:30–12:00, Mo–Do 13:30–18:00, Fr 13:30–15:00
+3	MVZ Alte Saline, Dr. Schmidt, Dr. Schönleitner	Alte Saline 5	Bad Reichenhall	2220	3781	08651 63066	www.mvz-altesaline.de	Mo, Di, Do 8:00–18:30; Mi 8:00–17:00; Fr 8:00–14:00; Feiertag zu
+1	Dr. Fritsch			2199	3942
+22	Rehazentrum Bayerisch Gmain - Klinik Hochstaufen	Herkommerstraße 2	Bayerisch Gmain	2184	3974
+23	Klinik Hochstaufen	Herkommerstraße 2	Bayerisch Gmain	2190	3982	08651 771361
+72	Bücherei	Großgmainer Straße 12	Bayerisch Gmain	2215	3986
+23	Dres. Pichler und Leipfinger	Dorfbauernstraße 5	Bayerisch Gmain	2207	4008	08651 4733		Mo–Di 7:30–12:00, 15:30–18:00; Mi 7:30–12:00; Do–Fr 7:30–12:00, 15:30–18:00; Feiertag zu
+39	Gmoa Arena	Berchtesgadener Straße 77		2160	4158
+46				2157	4163
+63	Nordstartplatz Unternberg			2286	1384
+67	Unternberg			2293	1401
+63	Nord-Rampe			2331	1857
+63	Südost-Rampe			2330	1871
+39	Bundeswehr Sportplatz			2298	3597
+39	Bundeswehr			2292	3598
+42	Reichenhaller Tennisclub			2349	3684
+22	Kreisklinik Bad Reichenhall			2279	3721	08651 7720		Immer offen
+45,46,41,50	Freizeitgelände an der Saalach			2336	3742
+2	Fachzahnarzt für Kieferorthopädie	Innsbrucker Straße 2	Bad Reichenhall	2263	3756	08651 9650097	www.pasin.de	Mo 11:00–15:00, Mo 15:30–19:00, Di 10:00–14:00, Di 14:30–18:00, Mi 10:00–14:30, Mi 15:00–19:00, Do 9:00–17:00, Fr 10:00–14:00
+40	Spa & Familien Resort RupertusTherme	Friedrich-Ebert-Allee 21	Bad Reichenhall	2322	3756		www.rupertustherme.de	10:00–22:00
+72	Evangelische Bücherei			2253	3761			Di–Fr 15:30–18:00; So 10:00–12:00
+33	Feelgood	Wittelsbacherstraße 1	Bad Reichenhall	2266	3761	08651 7609993		Mo–So 6:00–22:00
+36	Fitness Parcour			2303	3764
+0	Gemeinschaftspraxis Dr. Gradinger	Liebigstraße 3	Bad Reichenhall	2258	3767	08651 2290	www.praxis-dr-gradinger.de	Mo, Di, Do 7:30–12:30, 14:00–18:00; Mi 7:30–13:00, Fr 9:00–13:00; Sa, So, Feiertag zu
+4	Dr. med. Silvia Schrödl			2259	3774			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+23	Dr. Hauck	Bahnhofstraße 1	Bad Reichenhall	2259	3774	08651 3891	praxis-reichenhall.de	Mo, Mi 8:00–12:00, Mo, Mi 13:00–16:00, Do 13:00–19:00, Fr 8:00–13:00; Sa, So, Feiertag zu
+24	Physio-C Weber & Ubben Praxis			2251	3775	08651 7684364	www.physio-c.de	Mo–Do 8:00–19:30; Fr 8:00–16:00
+23	Rehaklinik Prinzregent Luitpold Bad Reichenhall	Traunfeldstraße 13	Bad Reichenhall	2322	3775	08651 774442		Mo–Sa 12:00–18:00; So 9:00–18:00
+31	Sabai-Sabai Thai Massage	Bahnhofstraße 4	Bad Reichenhall	2254	3781	0176 70688087	www.sabaisabai-massage.com	Terminvereinbarung per WhatsApp.
+30	Naturheilpraxis für ganzheitliche Frauengesundheit			2255	3787
+31	Tocco di Luna	Salzburger Straße 2		2262	3812
+80	Park-Kino	Salzburger Straße 1a	Bad Reichenhall	2255	3813	08651 2715	www.park-kino.de
+12,8	Klink Bad Reichenhall	Salzburger Straße	Bad Reichenhall	2273	3829	08651 7090	www.klinik-bad-reichenhall.de
+23	Salus Gesundheitszentrum GmbH & Co. KG	Rinckstraße 7-9	Bad Reichenhall	2288	3835	08651 7080		Mo–Fr 8:00–12:00, Mo, Mi, Do 13:30–17:00, Di 13:30–18:00
+12,5	BG Klinik für Berufskrankheiten	Münchner Allee 10	Bad Reichenhall	2312	3838	08651 6010	www.bg-kliniken.de/bad-reichenhall/
+23	Klinik Alpenland	Zenostraße 9	Bad Reichenhall	2324	3849	08651 603503
+44				2289	3854
+39	Sporthalle Münchner Allee	Münchner Allee 16	Bad Reichenhall	2337	3863
+36				2293	3864
+72	Bücherei St. Zeno			2313	3869			Mo 10:00–12:00; Mi 15:00–17:30; Fr 15:00–17:00
+45				2332	3875
+39	Sporthalle Karlsgymnasium			2289	3878
+67	Nesslauer Wasserfall			2409	957
+65	Freizeitpark Ruhpolding			2407	1167		www.freizeitpark.by	Mo–So, Feiertag 9:00–18:00
+55	Tournier-Parcours Ruhpolding			2404	1304		http://www.discgolf-ruhpolding.de
+55	Familien-Parcours Ruhpolding			2386	1316		http://www.discgolf-ruhpolding.de
+40	Verein für Deutsche Schäferhunde Ortsgruppe Bad Reichenhall			2367	3766
+33,62	ShapeUp -fit for life-	Frühlingstraße 66	Bad Reichenhall	2366	3874	0865164044	www.shapeup-fitness.de	Mo–Fr 5:00–22:00; Sa–So 8:00–22:00
+67	Teufelskapelle			2515	140
+49	Klettergarten Ruhpolding			2503	1289
+63	Delta Club Bavaria Ruhpolding e.V. Clubhütte mit Abbauplatz			2482	1411		dcb-ruhpolding.org
+50				2470	1560
+39	Skatepark Ruhpolding			2470	1561
+38	Sportheim Waldstadion	Seehauser Straße 69	Ruhpolding	2473	1565		www.sv-ruhpolding.de
+39	SV Ruhpolding 1925 e.V.			2469	1568		www.sv-ruhpolding.de
+55	Golfclub Ruhpolding e.V.			2498	1701
+39	Bundesleistungszentrum für Eisschnelllauf			2530	2509
+39	Sportclub Inzell e.V.			2541	2530		www.sc-inzell.de
+42	Tennisclub Inzell			2533	2541		www.tennis-inzell.de
+79	Freilichtbühne			2522	2544
+67	Hier piept’s - NaturErleben Marzoller Au			2524	4095
+87	Vereinshütte des Trachtenverein GTEV D Grenzler Marzoll	Römerstraße 1	Bad Reichenhall	2499	4283
+38,40	RFC Bad Reichenhall	Schloßberg 16	Bad Reichenhall	2479	4326		rfcbadreichenhall.de	Di, Do 19:30–21:00
+45				2476	4328
+55	Golfclub Bad Reichenhall - Schlossberghof	Schloßberg 5	Bad Reichenhall	2491	4344	08651 70050	www.schlossberghof.de/haus/golfclub.html
+66	Oldtimer Museum Schnauferlstall			2591	1226		www.ferienwohnung-grabenhaeusl.de/schnauferlstall
+1	Zahnarztpraxis Frey	Kirchberggasse 3	Ruhpolding	2625	1444		zahnarzt-ruhpolding.de
+3	Haus der Gesundheit 1	Rathausplatz 5	Ruhpolding	2622	1450		praxiskonzepte-mit-weitblick.de/hdg1/
+0,8,5	Haus der Gesundheit 2	Rathausplatz 5	Ruhpolding	2622	1451		praxiskonzepte-mit-weitblick.de/standorte/hdg2/
+66	Heimatmuseum			2646	1454			Di–Fr 10:00–12:00
+52				2647	1459
+24	Physiotherapie Kintscher			2632	1462
+0	Hausärztliche Gemeinschaftspraxis Kittel & Moultrie			2625	1467			Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–18:00, Fr 15:00–17:30
+54	Minigolf am Kurhaus	Kurhausstraße 7a	Ruhpolding	2594	1480		www.minigolfamkurhaus.de	Mo–So, Feiertag 10:00–22:00
+40	Vita Alpina	Brander Straße 1		2578	1493		www.vita-alpina.de	Mo–So, Feiertag 10:00–20:00
+60	FSG Ruhpolding	Brander Straße	Ruhpolding	2563	1495
+59	Eishalle Ruhpolding	Brander Straße 3	Ruhpolding	2561	1507
+42	Tennispark Ruhpolding			2623	1550
+56	Gestütshof Brendlberg	Brendlberg 2	Ruhpolding	2643	1570		www.brendlberg.de
+54	Adventure Golf Park Ruhpolding			2559	1637		www.adventure-golf-ruhpolding.de	10:00–21:00
+67	Wittelsbacher Höhe			2616	1654
+45				2632	2425
+10	Mathias Schettle			2625	2460	08665 98620		Mo–Fr 8:00–11:30, 16:00–17:30
+1	Zahnärzte Inzell	Schmelzer Straße 4	Inzell	2629	2462		www.zahnaerzte-inzell.de	Mo, Do 7:30–12:00, 13:30–17:00; Di 7:30–12:00, 13:30–18:00; Mi 7:30–12:30; Fr 7:30–12:00; Feiertag zu
+23	Sichtermann			2626	2470
+78	Paint your Style	Traunsteiner Straße 6	Inzell	2633	2472
+0	MVZ Inzell	Traunsteiner Straße 18	Inzell	2645	2472	08665 259	praxiskonzepte-mit-weitblick.de/team/	Mo–Do 8:00–13:00, 15:00–18:00; Fr 7:00–13:00
+50,51				2648	2483			Immer offen
+23	Gemeinschaftspraxis Patz & Weise	Fritz-Gastager-Straße 8	Inzell	2617	2487	08665 928850	www.praxis-patz.de	Mo, Di, Do 7:30–11:30, 16:00–19:00; Fr 7:30–15:00
+46				2645	2519
+67	Pidinger Klettersteig Ende			2558	3494
+26,4	Heilpädagogisches Zentrum Piding	Mauthauser Straße 1-5	Piding	2580	4020		www.kiz-chiemgau.de/standorte/piding
+45				2580	4028
+23	Dr. med. Michael Jochum			2596	4060
+50	ASV Piding - Skate-Park			2648	4092
+67	Totholz lebt - NaturErleben Marzoller Au			2569	4155
+40	Mein Bachei - Alpinbad Schwarzbach	Rainthalstraße 25	Bad Reichenhall	2612	4284		www.stadtwerke-bad-reichenhall.de/Freibad
+46				2614	4286
+36				2659	1387
+30	Heilpraktiker			2719	1509
+40	Badepark Inzell	Schwimmbadstraße 12	Inzell	2651	2511	08665 1633	www.badepark-inzell.de
+38,60	Vereinigte Schützengesellschaft Inzell-Adlgaß e.V.	Schwimmbadstraße 14	Inzell	2657	2517		schuetzen-inzell.de
+39	ASV Piding e.V.			2673	4068
+38	Vereinsheim ASV Piding	Jahnstraße 6	Piding	2681	4074		www.asv-piding.de
+72	Pfarrbücherei Piding			2709	4131
+46	Beachvolleyball Piding			2676	4145
+45				2783	2303
+55	Soccerpark Inzell	Mitterweg 33	Inzell	2797	2317	08665 9288 610	www.soccerpark-inzell.de
+46				2822	2440
+44				2825	2445
+67	Chiemseeblick			2924	1060
+67	Lange Bank			2855	1702
+40	Staufenbad Aufham Freibad			2875	3678
+39	Stocksporthalle Aufham	Angerstraße 30	Anger	2884	3682		www.ece-aufham.de
+66,65	Hans-Peter Porsche TraumWerk	Zum Traumwerk 1	Anger	2918	3702	08656 989500	www.traumwerk.de	Di–So 9:00–17:30
+67	Salzburgblick			2860	4366
+66	Museum Maxhütte	Maxhüttenstraße 10	Bergen	2952	879	08662 8321	www.maxhuette-bergen.de	1. Mai–3. Okt: Di–So 10:00–16:00
+63	Gleitschirm- und Drachenlandeplatz Hochfellnflieger Bergen			3006	930		www.fellnflieger.de
+39	Eisstockclub Bergen			2978	933
+39	TSV Bergen e. V.			3004	956
+36				3020	1444
+50				3009	2066
+66	Heimatmuseum	Dorfplatz 35	Anger	3028	3565
+38,41	FC Hammerau	Gaisbergstraße 1 1/3	Ainring	2976	4506	0171 7311686	www.fc-hammerau.de
+39	Sportplatz Hammerau			2981	4507
+39	Sportplatz Hagenau			2988	4571
+60	Königlich priv. Feuerschützengesellschaft Bergen	Grabenstätter Straße 29	Bergen	3094	712
+40	Freibad Bergen			3149	866
+42	Tennisplätze TSV Bergen			3139	878		tsv-bergen.de
+45				3084	884
+39	Turn- und Sporthalle	Tannhäuserweg 8	Bergen	3083	889
+30,24,25	Maximilian Schätz			3092	906	08662 6685520	www.praxis-schaetz.com	Nach telefonischer Vereinbarung
+54	Minigolf Bergen	Hochfellnstraße 7	Bergen	3062	918	08662 6650051	www.minigolf-bergen.de	Mo–Fr 14:00–22:00; Sa, So, Feiertag ab 11:00; Schulferien Mo–Fr, So 11:00–22:00; Schulferien Sa 13:00–22:00; nach Vereinbarung für Gruppen
+66	„Wasserwelt“ in Bad Adelholzen	Sankt-Primus-Straße 1-5	Siegsdorf	3123	1152			Mo–Do 8:00–16:00, Fr 8:00–13:00
+42	TSV Siegsdorf Tennisanlage Rudhart			3134	1545		tennis.tsv-siegsdorf.de
+42	Tennis Clubheim		Siegsdorf	3135	1549		tennis.tsv-siegsdorf.de
+39	Skiclub-Siegsdorf			3121	1553
+42	SC Hammer e.V. Tennisplätze			3050	2041		www.sc-hammer.com/tennis
+38,60	Schützengesellschaft Ulrichshögl e.V.		Ainring	3086	4367		www.sg-ulrichshoegl.de
+78	Haus der Kultur (Altes Schulhaus)			3124	4384
+87	EC Ainring			3143	4386
+79	Freilichtbühne Ainring			3109	4394
+31	Yoga und Massage Brenda Gerner	Breitwiese 14	Ainring	3106	4409	08654 777532	www.brendagerner.de
+87	Pfadfinder DPSG Christopherus Mitterfelden			3119	4493		www.pfadfinder-mitterfelden.de	Mi 17:30–21:00
+72	Gemeindebücherei Ainring			3142	4517			Mo–Fr 15:00–18:30, Mi 10:00–12:00
+23	Praxisgemeinschaft Mitterfelden	Salzburger Straße 44		3143	4526	08654 8899	www.praxisgemeinschaft-mitterfelden.de
+1	Zahnarzt Günther Seim	Schneebergstraße 7	Ainring	3115	4578
+87	Pfadfinder DPSG Christopherus Mitterfelden	Zwieselstraße 3	Ainring	3125	4588	08654 58206	www.pfadfinder-mitterfelden.de	Mi 17:30–21:00
+39	Sporthalle des BPFI Ainring			3139	4589
+44				3123	4589
+46				3159	854
+1	Zahnärztliche Gemeinschaftspraxis	Traunsteiner Straße 4	Siegsdorf	3226	1411		zahnaerzte-parzinger.de	Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:45–19:00; Mi, Fr 8:00–13:00; Do 8:00–12:00, 16:00–20:00
+66	Naturkunde- und Mammut-Museum	Auenstraße 2	Siegsdorf	3221	1431		www.museum-siegsdorf.de	Mo–So 10:00–18:00
+1	Dr. Christine Kreitmair & Dr. Martina Estner	Höpflinger Weg 2	Siegsdorf	3211	1431			Mo 7:30–18:00; Di 8:00–19:00; Mi 8:00–13:00; Do 8:00–18:00; Fr 8:00–13:00
+66	Christkindlmuseum	Auenstraße 2	Siegsdorf	3220	1433			Feiertag, Mo–So 10:00–18:00
+0	Facharzt für Allgemeinmedizin	Theresienstraße 5	Siegsdorf	3229	1437	08662 66 43 30		Mo–Do 8:45–12:00, 17:00–19:00; Mi, Fr 8:45–12:00
+19,0	Facharzt für Allgemeinchirurgie/Allgemeinmedizin	Theresienstraße 5	Siegsdorf	3229	1437	08662 66 43 30		Mo–Fr 8:45–12:00
+8,19	Ärztin, Orthopädin & Unfallchirurgin	Theresienstraße 5	Siegsdorf	3230	1437	08662 66 43 30
+0	Ärztin, Allgemeinmedizinerin	Theresienstraße 5	Siegsdorf	3230	1437	08662 66 43 30
+33	Fitness Club Siegsdorf	Höpflinger Weg 1b	Siegsdorf	3208	1438			Mo 8:00–12:00, 16:00–22:00; Di 16:00–22:00; Mi, Do 8:00–12:00, 16:00–22:00; Fr 16:00–22:00; Sa, So 16:00–20:00
+36				3249	1442
+72	Pfarr- & Gemeindebücherei	Rathausplatz 3	Siegsdorf	3233	1459			Mo 16:00–18:00; Mi 13:00–15:00; Fr 15:00–17:15
+1	Thim, Siemssen, Laubach, Zinnitsch	Sonnenstraße 2a	Siegsdorf	3224	1470			Mo–Fr 7:30–18:00
+53	Kegelbahn mit Bewirtung			3235	1483
+23	Praxisgemeinschaft	Von-Kohlbrenner-Straße 6	Siegsdorf	3246	1483
+78	Jugendtreff im Rhodeländer Hof	Von-Kohlbrenner-Straße 10	Siegsdorf	3244	1490	0176 70267393
+39	Markus Eisenbichler Sporthalle	An der Schule 2	Siegsdorf	3229	1500
+46				3229	1507
+45				3227	1513
+54	Servus Z'Vorauf Kiosk und Sportpark			3184	1928
+40	Seebad Höglwörth			3172	3432
+67	Beobachtungsturm Vogelthenn			3236	4364
+40	Erlebnisbad Ainring			3212	4492
+46				3218	4497
+38,42	Vereinsheims TuS Mitterfelden	Erich-Klöckner-Weg 1	Ainring	3199	4504
+39	Turn- und Sportverein Mitterfelden e.V.			3196	4505		http://www.tus-mitterfelden.de
+54	Minigolf Ainring			3211	4511
+46				3281	257
+41	TSV Siegsdorf			3298	1413
+50				3291	1420
+46				3290	1451
+44				3288	1452
+40	Schwimmbad Siegsdorf			3285	1458
+60	Bogensportpark Hallaich		Siegsdorf	3331	2131	08662 9836	http://bogensportpark-hallaich.de	Di–So 10:00–19:00, Feiertag 10:00–19:00
+41	SV Neukirchen			3321	2340
+66	EISENREICH Bergbaumuseum Achthal	Teisendorfer Straße 63	Teisendorf	3350	2766		bergbaumuseum-achthal.byseum.de	10:00–16:00; Di zu
+67	Moos-Observatorium			3292	4282
+45				3342	4710
+29	Med. Fußpflege Hildegard Stegner	Zwieselstraße 30	Freilassing	3332	4725
+33	Fitnessstudio LifeStyle Ladies	Reichenhaller Straße 82 a	Freilassing	3281	4752
+39	ESV Freilassing Sportheim	Göllstraße 2	Freilassing	3276	4755
+86	Jugendzentrum "Werk 71"	Reichenhaller Straße 71	Freilassing	3292	4763
+19	Facharztzentrum	Reichenhaller Straße 21	Freilassing	3350	4778		http://www.chirurgie-garzel.de/impressum.htm
+38	TCF			3309	4782
+39	TC Freilassing			3303	4783
+42	Sportpark Aicher			3350	4863
+38,39	TSV Grabenstätt	Am Eichbergfeld 15	Grabenstätt	3389	389
+66	Impakt-Museum	Schloßstraße 17	Grabenstätt	3432	440		www.grabenstaett.de/freizeit-tourismus/kultur-erleben/museum-zum-chiemgau-impakt
+66	Römermuseum	Schloßstraße 17	Grabenstätt	3431	441		www.grabenstaett.de/freizeit-tourismus/kultur-erleben/roemermuseum
+39	SC Vachendorf			3432	1026		http://www.scvachendorf.de
+42	SC Vachendorf Abteilung Tennis			3396	1049		scvachendorf.de
+40	Schwimmbad Vachendorf	Am Schwimmbad 1	Vachendorf	3390	1054
+0	Hausärztliche Praxis Dr. Reschberger	Kapellenweg 21	Vachendorf	3438	1110	0861 2109	www.praxis-vachendorf.de	Mo–Do 8:00–11:30, Mo, Do 16:00–18:00; nach Vereinbarung
+56	Longierhalle			3390	1610
+40	Schwimmbad Teisendorf			3425	3284
+44				3446	3363
+46				3445	3365
+55	Golfanlage Berchtesgadener Land		Ainring	3448	4082	08654 69 02 0	www.gcbgl.de
+87	DPSG Stamm Freilassing St. Rupert	Weibhauserstraße 15		3402	4617		www.pfadfinder-freilassing.de	Mo 17:00–18:30; Di–Mi 18:30–20:00; Fr 19:00–23:00
+66	Lokwelt			3381	4664	08654 771224	www.lokwelt.freilassing.de	Fr–So 10:00–17:00
+49,33	BoulderLabor	Industriestraße 3	Freilassing	3441	4668	01703606565	www.boulderlabor.com	Mo, Mi, Fr 12:00–22:00; Di, Do 8:00–22:00; Sa 9:00–22:00; So 9:00–21:00; Feiertag zu
+34	Yogastudio Annette Schwarz	Fürstenweg 40	Freilassing	3403	4715	08654 469895	http://www.yogastudio-annette-schwarz.de
+0	Dr. med. Lucia Olesch	Münchener Straße 25b	Freilassing	3421	4753	08654 650950
+33	Clever fit			3379	4793		www.clever-fit.com/de/fitnessstudio/freilassing/
+24	Physio Haus	Goldschmiedgasse 7 - 8	Freilassing	3377	4801
+23	Dr. Strebl und Wiebke Marx	Kreuzederstraße 10	Freilassing	3430	4801
+1	Zahnarzt Dr. Ponn	Heideweg 4	Freilassing	3350	4802
+23	Dr. Holger Beger			3406	4804			Mo–Fr 7:30–12:00; Mo–Di 15:00–17:00; Do 14:00–17:00
+23	Dr. Christian Behrendt			3407	4804
+66	Stadtmuseum	Lindenstraße 5A	Freilassing	3402	4808
+1	Dr. Paul, Dr. Bahr, Dr. Redinger	Schulstraße 5	Freilassing	3432	4812		zahnarzt-freilassing.com
+23	Dr. Margret Märzendorfer	Sebastianigasse 4a	Freilassing	3408	4813	08654 650950	maerzendorfer.de/maerzendorfer-praxis.htm	Mo–Fr 7:30–12:00, Mo, Do 16:00–18:00
+0	Carmencita Müller	Josef-Brendle-Straße 8	Freilassing	3374	4824
+4	Dr med. Virgil Berleth			3364	4835
+72	Stadtbücherei Freilassing	Martin-Luther-Straße 4a	Freilassing	3442	4839			Mo–Fr 14:00–18:00, Sa 9:00–14:00
+27	Sprachtherapie und Stimmtherapie			3358	4842	08654 7775044	www.sprachundstimmtherapie-steiner.de	Nach telefonischer Vereinbarung
+40	Badylon Freilassing - Hallenbad	Aumühlweg 9	Freilassing	3430	4854			Mo–Fr 14:00–20:00; Sa–So, Feiertag 12:00–20:00
+86	Vereinsjugendhaus	Laufener Straße 24	Freilassing	3434	4857
+48	Sportpark Freilassing			3350	4863		www.sportpark.com
+39	Badylon Freilassing - Sporthalle			3428	4864
+49	DAV Kletterwand			3427	4868		http://www.alpenverein-freilassing.de
+45				3417	4872
+46				3420	4873
+50	Mehrgenerationenanlage			3428	4884
+0,30,25	Ärztehaus Grabenstätt	Am Karwinkel 24	Grabenstätt	3499	464		aerztehaus-grabenstaett.jimdofree.com	Mo–Fr 8:00–12:00; Mo–Mi 17:00–19:00
+46				3454	658
+33	Sport- und Therapiezentrum Traunstein-Haslach	Sonntagshornstraße 8	Traunstein	3549	1253	0861 9094950	www.sportzentrum-traunstein.de
+53	Casablanca Bowling			3547	1288
+80	Cine Chiemgau Traunstein	Haslacher Feld 3	Traunstein	3548	1288	0861 90949046	cine-chiemgau-traunstein.de	Bei Veranstaltungen
+77	Volkshochschule Traunstein	Seiboldsdorfer Mühle 7	Traunstein	3524	1351		www.vhstraunstein.de/index.php
+35	Fu Pau Kung Fu	Seiboldsdorfer Mühle 6	Traunstein	3524	1355		www.fupau-kungfu.de/index.php?traunstein
+35	Dojo Wonneberg	Seiboldsdorfer Mühle 4	Traunstein	3524	1358	0172 8599241	www.dojo-wonneberg.de/index.htm
+56	Longierhalle			3462	1666
+56	Reithalle			3460	1671
+67	Bichl Paß 740m über NN			3491	2379
+67	Hochhorn			3473	2486
+72	Pfarrbücherei Oberteisendorf			3509	2847
+41	SV Oberteisendorf			3548	2848
+67	Blick auf Oberteisendorf			3469	2850
+39	TSV Teisendorf 1895			3477	3265
+53	Kegelbahn			3453	3365
+49	Boulderhalle			3458	3366
+36				3451	3376
+40	Freibad Freilassing			3474	4466		www.freilassing.de/modules/sites.php?site_nr=031000
+45				3483	4467
+36				3482	4469
+46				3462	4472
+33	Flexx Fitnesscenter			3526	4615
+45				3512	4624
+39	TopFit Damenstudio	Industriestraße 20	Freilassing	3480	4660
+22	Kreisklinik Freilassing			3480	4803			Immer offen
+33	Kraftwerk	Laufener Straße 52	Freilassing	3470	4863	08654 40 69 863	www.kraftwerk-ems.com	Mo–Fr 7:00–21:00
+67	Beobachtungsturm Hirschauer Bucht			3590	186
+67	Wildvogel-Beobachtungsturm Hagenau			3647	243
+16	Dr. med. Birgit Hofbauer	Rupertistraße 6	Traunstein	3612	1289	0151 56027489	www.psychosomatik-chiemgau.de
+23	Dr. med. Andrea Mozer	Rupertistraße 6	Traunstein	3612	1290	0861 90 99 24 77
+1	Dr. Thomas Lederer	Rupertistraße 6	Traunstein	3612	1290	0861 9 09 61 23
+33	BeFit Bodybuilding & Fitness in Traunstein	Mühlgasse 15	Traunstein	3570	1337	0861 9095259	http://www.befit-ts.de	Mo–Fr 9:00–22:00; Sa, So, Feiertag 9:00–18:00
+36	Fitnessgeräte			3627	1400
+52				3627	1402
+46				3604	1405
+49	Kletterturm Traunstein			3608	1410		www.alpenverein-traunstein.de/stuetzpunkte/kletterturm	Immer offen
+44				3606	1413
+40	Schwimmbad Traunstein			3603	1415			Feiertag, Mo–So 9:00–20:00
+6	Augencentrum Rosenheim Nebenstelle Traunstein	Sankt-Oswald-Straße 29	Traunstein	3639	1429	08612057	www.augencentrum.de/ueber-uns/standort-traunstein/	Mo–Do 8:00–17:00, Fr 8:00–14:00
+36				3645	1626
+36				3617	1645
+36				3613	1717
+62	Kartplatz Hof			3642	2633
+67	Wegkreuz mit Marienstatue			3561	3130
+45				3642	3655
+39	DJK Weildorf 1962 e. V.			3645	3657		djk-weildorf.de
+66	Schnitzer Motorsport GmbH			3558	4646
+39	Sportverein Erlstätt e.V.			3721	841
+8	Rücken-Centrum	Chiemseestraße 29	Traunstein	3672	1252	0861 20990010	www.kompetenz-rueckencentrum.de
+23	Dr. Holzer	Chiemseestraße 29	Traunstein	3671	1253
+33	Lady Fitness			3668	1311
+75	Tanzschule Giebel	Permanederstraße 23	Traunstein	3683	1318
+1	MundWerk TS	Jahnstraße 38	Traunstein	3682	1320		www.mundwerk-ts.de
+22	Klinikum Traunstein			3740	1322		www.kliniken-suedostbayern.de/de/main/klinikum_traunstein.htm
+28	Psychotherapeutische Gemeinschaftspraxis			3684	1323
+30	Wilfried Gröbner			3684	1324
+1	CHIEMGAU LACHT Zahnärzte | Standort Traunstein	Herzog-Wilhelm-Straße 17	Traunstein	3731	1346		chiemgau-lacht-zahnaerzte.de/standort-traunstein/	Mo–Do 8:00–18:00
+39	Sporthalle staatliche Berufsschule II			3655	1349
+45				3654	1355
+39	Sporthalle Annette-Kolb-Gymnasium	Gabelsbergerstraße	Traunstein	3699	1364
+6	Augenarzt Dillinger	Herzog-Wilhelm-Straße 5	Traunstein	3727	1364	0861 2073	www.augendillinger.de
+23	Dr. A. Rausch & C. Mayer			3681	1380
+10,12	Dr.med. Michael Gaul	Wasserburger Straße 1	Traunstein	3720	1394	08614136
+80	Traunsteiner Kinos am Bahnhof			3691	1394	0861 4777	www.traunsteinerkinos.de
+0	Gemeinschaftspraxis Dres. Dannhorn & Herbrand	Wasserburger Straße 1	Traunstein	3720	1395	0861 5301	gemeinschaftspraxis-traunstein.de
+79	NUTS - Die Kulturfabrik	Crailsheimstraße 12	Traunstein	3685	1396		www.nuts-diekulturfabrik.de
+14	Ambulantes Diabeteszentrum	Wasserburger Straße 2	Traunstein	3722	1397
+5	MVZ Traunstein	Bahnhofstraße 27	Traunstein	3692	1400		salus-klinik.de/mvz-ambulanz/traunstein/	Mo, Di, Do 8:00–12:00, 13:00–17:00; Mi, Fr 8:00–13:00; Sa, So, Feiertag zu
+16	Haus der Gesundheit Traunstein	Bahnhofstraße 31	Traunstein	3689	1400		http://www.hausdergesundheit-ts.de
+73	Musikschule der Stadt Traunstein	Rosenheimer Straße 5	Traunstein	3671	1410		www.traunstein.de/kultur-brauchtum/staedtische-kultureinrichtungen/staedtische-musikschule/
+45				3666	1412
+4	Kinderarztpraxis Viethen	Bahnhofstraße 17	Traunstein	3691	1416	0861 69411	www.kinderarztviethen.de	Mo, Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–13:00
+31	Thaimassagen			3673	1418
+0,10	Praxis Dr. med Harry Mattes	Crailsheimstraße 6a	Traunstein	3684	1418		http://praxis-dr-mattes.de	Mo–Fr 8:00–11:00, Mo, Di, Do 16:00–18:00
+87	HUK-Coburg	Ludwigstraße 32	Traunstein	3706	1420			Mo, Di, Do 8:30–12:00, Mo, Di, Do, Fr 13:00–17:00, Mi, Fr 8:30–12:00
+39	Hans-Dierl-Sporthalle			3667	1425
+23	Kommedico			3693	1428		www.kommedico.de	Mo, Di, Do 7:30–12:00, 14:00–17:00; Mi 7:30–14:30; Fr 7:30–13:00
+79	Kleines Puppentheater	Katharinenstraße 4	Traunstein	3676	1428	0861 1661141	puppet-magic.com	Bei Veranstaltungen
+1	Zahnärzte am Nindl-Eck	Maximilianstraße 28	Traunstein	3671	1439
+3	Frauenarztpraxis Dr. Christoph Greve	Maximilianstraße 28	Traunstein	3671	1439
+66	Stromerzeugung	Untere Hammerstraße 8	Traunstein	3730	1442
+66	Druckereimuseum		Traunstein	3686	1442	0861 9877 0	www.traunsteiner-tagblatt.de/das-traunsteiner-tagblatt/druckereimuseum.html	Nach Vereinbarung
+72	Stadtbücherei Traunstein	Haywards-Heath-Weg 1	Traunstein	3698	1443	0861 164480	http://www.stadtbuecherei-traunstein.de	Mo zu
+45				3729	1448
+4	Dr. med. David Antos			3673	1448	0861 14740	kinderarzt-traunstein.de/index.html	Mo–Do 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Fr 8:00–12:00, 14:00–16:00
+1	Dr. Rudolf Pernegger			3685	1448
+39	Sporthalle Grundschule	Ludwigstraße 10a	Traunstein	3711	1450
+1	Dr. H. Hermann u. Kollegen			3692	1450	0861 2363
+46				3730	1450
+78	Kulturforum Klosterkirche			3703	1453
+86	JungHacker Lounge	Bahnhofstraße 2-4	Traunstein	3694	1456		jhl.qdrei.info
+39	Sporthalle Chiemgau-Gymnasium			3727	1456		http://www.chiemgaugymnasium.de
+0,25	Dr. med. Klaus Weigl	Maximilianstraße 15	Traunstein	3683	1458	0861 9095196		Nach Vereinbarung
+24	Dr. med. Karin von Külmer			3686	1461	0861 70696682		Nach Vereinbarung
+10,11,0	Internistische Gemeinschaftspraxis Drs. med. Ruß, Langer	Maxplatz 12	Traunstein	3698	1467	08619099510	www.internisten-am-maxplatz.de	Mo–Fr 8:00–12:00, 16:00–18:00
+30	Doug Chick	Maxplatz 2	Traunstein	3691	1468		www.tcmpraxis-chick.de
+66	Stadtmuseum Heimathaus	Stadtplatz 2-3	Traunstein	3694	1470	0861 164786	www.heimathaus-traunstein.de	An den Adventswochenenden Fr.-So. 11–17 Uhr
+39	Fit World TS	Bürgerwaldstraße 4	Traunstein	3655	1473
+66	Ausstellung Soleleitung	Kohlbrennerstraße 3	Traunstein	3670	1475		www.traunstein.de/tourismus-freizeit/das-salz-in-traunstein/ausstellung-die-1-pipeline-der-welt/	Di–Do 13:00–16:00; Sa 10:00–12:00
+39	Sporthalle Sonderpädagogisches Förderzentrum Traunstein			3725	1476		http://www.sfz-traunstein.de
+77	Volkshochschule Traunstein e.V.	Stadtplatz 38a	Traunstein	3691	1477
+77	vhs			3671	1481		vhstraunstein.de
+30	Ralf Koch	Stadtplatz 21	Traunstein	3700	1493
+30	Johann Fernsebner	Stadtplatz 21	Traunstein	3699	1493
+30	Johanna Stoll	Stadtplatz 21	Traunstein	3700	1494
+23	Praxiskooperation			3700	1494
+30	Regina Jedl	Stadtplatz 21	Traunstein	3699	1494
+30,25	Osteopathie am Stadtplatz		Traunstein	3701	1494	0861 9095450	www.osteopathie-in-traunstein.de
+30	Petra Kofler	Stadtplatz 21	Traunstein	3699	1494
+20	AlpRad	Stadtplatz 31	Traunstein	3695	1495		www.alprad-radiologie.de
+8,19	Orthopädie und Unfallchirurgie Chiemgau	Stadtplatz 31	Traunstein	3693	1496	08613534	www.oucc.de	Mo–Fr 8:00–17:00
+66	Brauereimuseum	Hofgasse 6	Traunstein	3691	1506	0861 988660	www.hb-ts.de	Nach Vereinbarung
+87	Gehörlosenzentrum Traunstein	Scheibenstraße 6	Traunstein	3696	1516		www.glv-traunstein.de
+44				3720	1539
+39	SV Surberg e.V.			3680	2026		www.svsurberg.org
+38	SV Surberg Sportheim	Sportplatzstraße 11	Surberg	3687	2027		www.svsurberg.org
+42	Tennis SV Surberg			3685	2050		www.svsurberg.org/abteilungen/tennis/
+42	DJK Weildorf Tennis			3652	3650		http://tennis.djk-weildorf.de
+81	PLM Benutzergruppe e.V.	Sägewerkstraße 5	Saaldorf-Surheim	3714	4553	08654 1299689	www.plm-benutzergruppe.de
+1	Dr. Schuster			3737	4577
+28	THERAPIEHAUS Oberdorfer			3735	4578
+45				3735	4585
+38	Vereinsheim BSC Surheim			3734	4593
+86	Kulturkeller	Schulstraße 12	Saaldorf-Surheim	3736	4593		www.kulturkreis-saaldorf-surheim.de
+79	Amphitheater an der Grundschule			3732	4599
+50				3694	4654
+65	Babalu Indoor Spielplatz	Schmidhamer Straße	Traunstein	3828	1003			Di–Fr 14:00–19:00; Sa, So 10:00–19:00; Mo zu
+50				3795	1334
+75	Tanzzeit - Tanzschule			3766	1370	0170 182 31 98	www.tanzzeit.eu
+39	Landkreis-Sporthalle Traunstein	Wasserburger Straße 38	Traunstein	3765	1385
+38,41,47,35,48	SB Chiemgau Traunstein			3782	1410		www.sbchiemgautraunstein.de
+41,48,45,46	Sportanlage Brunner Anlage			3754	1418
+41	Jakob Schaumaier Sportpark			3787	1424
+42	Tennis Club Traunstein e.V.	Brunner Anlage 2	Traunstein	3753	1426
+39	TC Traunstein			3751	1427
+39	DJK Traunstein			3762	1435
+52				3761	1437
+39	SC Jahn			3758	1728
+60	Schützengesellschaft Schönram e.V.	Englhamer Straße 4	Petting	3841	3486		sg-schoenram.de
+86	Haus der Vereine	Englhamer Straße 4	Petting	3840	3489
+87	GTEV „D’Untersurtaler“ Schönram e.V.	Englhamer Straße 4	Petting	3839	3492		http://trachtenverein-schoenram.de
+38	Vereinsheim TC Surheim	Laufener Straße 8b	Saaldorf-Surheim	3771	4585
+10	Dr. Neumann	Schulstraße 1a	Saaldorf-Surheim	3754	4586	08654 2091	www.internist-dr-neumann.de/kontakt.html
+10	Dr. Wagner	Schulstraße 1	Saaldorf-Surheim	3751	4589
+39	Sur Arena	An der Sur 10	Saaldorf-Surheim	3791	4607		http://www.surarena.de
+56	Privates Freizeitgelände Pferde und Ponys			3768	4691
+22	Klinik Alpenhof			3944	301
+46				3937	302
+36				3911	318
+1	Zahnarztpraxis am Chiemsee	Markstatt 2a	Chieming	3905	336	08664 1016	zahnarzt-chieming.de
+46				3863	341
+54	Minigolf Kaufmann Chieming	Grabenstätter Straße 10	Chieming	3867	345		www.chiemsee-kaufmann.de/de/chiemsee-kaufmann.htm
+0	Dr. Schladitz	Stötthamer Straße 11 a	Chieming	3920	358		praxis-schladitz.de	Mo 8:00–11:00, 16:00–19:00; Di 8:00–13:00; Mi 14:00–18:00; Do 8:00–13:00; Fr 8:00–11:00
+0,11,10	Internistisch-kardiologische Praxis Dr. med. Richard Maxeiner	Laimgruber Straße 12	Chieming	3934	424	08664 217	www.dr-pritzl.de
+67	Panorama Blick			4014	228
+67	Aussichtsplattform Chieming			3961	273
+0	Dr. med. Markus Thum	Erlenweg 8	Chieming	3992	355	08664 927 844	www.dr-thum-chieming.de	Mo 8:00–12:00, 16:00–19:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–18:00; Fr 8:00–12:00, 16:00–18:00
+46				3997	381
+38	Vereinsheim DJK Nußdorf	Baumgarten 8	Nußdorf	4029	1024		djk-nussdorf.de
+39	DJK-TSV Nußdorf e.V.			4029	1035		djk-nussdorf.de
+42	DJK Nußdorf Tennis			4026	1046
+67	Haarmoos Vogelbeobachtungsstadel			3994	4023
+38,57	Chiemsee Outrigger Canoes e.V.	Schützing	Chieming	4062	85		www.coc-org.de
+66	Brechelbad-Museum			4058	196	08661 242
+86	Bürger- und Vereinsheim Nußdorf			4060	970			Bei Veranstaltungen
+44				4081	1179
+86	Jugendhaus St. Leonhard	Pater-Bernhard-Straße 8	Wonneberg	4142	2188
+86	Bürgerhaus Wonneberg	Rupertistraße 1	Wonneberg	4149	2196
+30	Heilpraktiker Michael E. Eichinger			4132	3147
+23	Dr. Flemmer			4114	3171
+1	Almpraxis Dr. Michael Seizew	Hauptstraße 8	Petting	4109	3188	08686 1255	www.almpraxis.de
+38	Sportheim TSV Petting	Hauptstraße 2	Petting	4088	3201		www.tsv-petting.de
+39	TSV Petting e.V.			4088	3210		www.tsv-petting.de
+67	Aussichtspunkt Haarmoos			4067	4017
+22	Schlossklinik Abtsee	Abtsee 31	Laufen	4146	4074
+44				4127	4107
+40	Freizeitgelände mit Seezugängen			4125	4112
+46				4123	4134
+56	Pferdepension Lorenz			4217	1521
+39	DJK Kammer e.V.	Sportplatzstraße 1	Traunstein	4180	1533		djk-kammer.de
+38	Sportheim DJK Kammer			4176	1539		djk-kammer.de
+67	Stupperkapelle			4164	2350			Immer offen
+55	Golf Club Gut Ising e.V.	Kirchberg 3	Chieming/Ising	4253	117		www.gut-ising.de/de/sport-freizeit/golfsport/golfclub-gut-ising
+56	Gut Fasanenhöhe Reitanlage	Tabinger Straße 46	Chieming	4311	431	08669 78089	www.gut-fasanenhoehe.de
+55	SuperSeven			4344	582		www.golfsuperseven.de
+63	Modellfugplatz TMFC Matzing			4294	953
+74	Blaskapelle Waging			4303	2268
+87	Die Mühlberger			4305	2270		www.gtev-muehlberger-waging.de/5/startseite
+23	Beck	Bahnhofstraße 17	Waging am See	4324	2328
+33	Lounge4 Fitness	Marktplatz 13	Waging am See	4330	2339			Mo 16:00–20:00; Di 9:00–12:00; Mi 16:00–20:00; Do 16:00–20:00; Fr 16:00–19:00
+33	Fitness-Studio			4337	2341
+33	Fitnessstudio FirstLady	Wilhelm-Scharnow-Straße 6	Waging am See	4327	2346
+1	Zahnarzt Dr. Geyer	Salzburger Straße 8	Waging am See	4335	2351
+66	Bajuwarenmuseum	Salzburger Straße 32	Waging am See	4339	2369		http://www.waginger-see.de/de/bajuwarenmuseum-1/
+46	Beachvolleyballplatz			4310	2386
+39	Bergader Sportarena	Mühlberger Weg 5	Waging am See	4336	2387
+38	Vereinsheim TSV Waging	Wilhelm-Scharnow-Straße 37	Waging am See	4324	2391
+39	TSV Waging			4329	2392		www.tsv-waging.de
+50	Skatepark Waging			4315	2394
+30	Gemeinschaftspraxis für Klassische Homöopathie	Zwieselstraße 3	Laufen an der Salzach	4327	4303	08682 9463	www.c1000.de
+45				4319	4369
+39	Sportplatz Laufen			4305	4369
+55	Golfclub Chieming			4353	545	08669 87330	www.golfchieming.de
+78	Marstall	Schloßstraße 4	Traunreut	4398	943
+39	TSV Traunwalchen-Matzing e. V.			4440	965		www.tsv-traunwalchen.de
+45				4436	969
+38	TSV Sportheim	Sportplatzstraße 1	Traunwalchen	4443	974
+46				4439	984
+23	Dr. med. Klaus-Dieter Beyer	Mühlenstraße 6	Traunreut	4368	1055	08669 6632	www.hausarztpraxis-traunwalchen.de	Mo, Di, Do 8:00–12:00, 17:00–19:00; Mi 8:00–12:00; Fr 8:00–12:00, 17:00–18:00
+42	DJK Otting Tennis			4406	1974
+39	DJK 1966 Otting e.V.			4400	1983
+41	Vereinsheim DJK Otting	Holzhauser Straße 20	Waging am See	4403	1985		djk-otting.de
+45				4373	1985
+46				4420	2501
+54	Minigolf pit pat			4429	2504			Mo–So, Feiertag 10:00–18:00
+52				4430	2512
+55	Soccerpark Waging			4423	2516		www.soccerpark-waging.de
+40	Strandbad am Strandkurhaus			4425	2527
+57	Kneidl			4422	2536
+60	Lodronhalle Lampoding			4422	3066
+56	Gut Biburg			4359	4128
+0	Dres. Vizkeleti + Werner			4367	4289			Mo–Fr 8:00–12:00, Mo, Di, Do 17:00–19:00
+0	Dr. Gotthardt			4353	4292
+37	Ruperti Sauna			4353	4293
+0	Dres. Eglseder	Teisendorfer Straße 13	Laufen	4355	4314	08682 482
+24,31	Massagepraxis			4370	4328
+1	Zahnärzte Fischer			4383	4337	08682 7915	www.zahnaerzte-fischer.com
+67	Blick auf die Salzach			4397	4339
+0	Dr. Sterzer			4381	4343			Mo–Fr 8:00–12:00, Mo 17:00–19:00, Do 15:00–17:00
+24	Praxis Abend			4382	4345			Termin nach Vereinbarung
+30	Feldenkrais-Praxis A. Zimmermann	Am Königsfeld 6	Laufen	4351	4352	01522 8736019	http://freedom-of-movement.de
+24	Werremeyer			4386	4365	08682 954778
+27	Behrend			4387	4366	08682 954940
+68	Salzachschleife Laufen			4433	4367
+1	Dres. Leistner			4385	4367	08682 1888	www.zahnaerzte-dres-leistner.de
+79	Salzachhalle Laufen	Briouder Platz 1	Laufen	4379	4369		salzachhalle.de
+77	vhs Rupertiwinkel vor Ort in Laufen	Rottmayrstraße 16	Laufen	4408	4370	08682 1492	www.vhs-rupertiwinkel.de
+30,25	Osteopathie Praxis Florence Salvert	Rottmayrstraße 18		4409	4370			Nach Vereinbarung
+0	Winter			4385	4370	08682 1500
+25,32	Hebammenpraxis, Homöopathie, Osteopathie	Rottmayrstraße 20		4410	4370			Nach Vereinbarung
+30	Elisabeth Jakob	Spannbruckerplatz 4	Laufen an der Salzach	4424	4374	08682 9569 947	www.c1000.de
+42	Tennis TSV Traunwalchen-Matzing			4453	953		www.tsv-traunwalchen.de/Tennis
+67	Schloßberg			4478	1792
+40	Seeteufel			4469	2371
+40	Strandbad Seeteufel			4470	2379
+57	Bootsverleih Tettenhausen			4539	2492
+68	Strandbad Tettenhausen			4528	2511
+46				4542	2513
+68	Strand "Campingplatz Gut Horn"			4466	2546
+68	Strandbad Gut Horn			4458	2571
+54	Minigolfanlage			4460	2574
+86	KuBa			4536	3316		www.kirchanschoering.de/leben-wohnen/fuer-jung-und-alt-kuba/was-ist-kuba-kultur-im-bahnhof
+66	Bauernhofmuseum			4513	3630
+38	Sportheim SV Truchtlaching	Samermoosweg 12	Truchtlaching	4554	4		sv-truchtlaching.de
+39	SV Truchtlaching e.V.			4553	11
+86	Bürgersaal			4576	14
+80	Cine Chiemgau	Traunring 4	Traunreut	4647	859		cine-chiemgau-traunreut.de
+23	Dr. Safet Sokullu & Dr. Gerhard Haindl	Traunring 24a	Traunreut	4604	865
+77	Volkshochschule	Marienstraße 20	Traunreut	4614	883
+66	Stadtarchiv			4576	884
+66	Heimathaus Traunreut	Johann-Hinrich-Wichern-Straße 5	Traunreut	4618	891
+78	k1 - Kultur/Kongress/Kulinarium	Munastraße 1	Traunreut	4640	893
+24	Kießling & Hofstetter			4622	908
+29	Podologie Praxis Mangold			4622	910
+0	Dr. med. Anja Teebken			4622	911
+3	Dr. med. Reinhard Wolf			4636	916
+0	Dr. med. Martina Rössert			4611	921
+29	Podologische Praxis			4585	923
+72	Stadtbücherei Traunreut			4618	925			Di, Mi 12:00–18:00; Do, Fr 10:00–18:00; Sa 10:00–13:00
+23	Dr. Laszlo Tito Blazic			4613	925
+26	Interdisziplinäre Frühförderung Traunreut			4614	926
+36	Active Fit			4583	927		http://activefit-traunreut.de	Mo–Fr 9:00–12:00, 15:00–21:00; Sa, So 10:00–14:00
+0	Dr. med. Marius-Liviu Dicu & Dr. Jana Konecna			4614	927			Mo 8:00–13:00, 14:00–19:00; Di–Fr 8:00–13:00
+0	Dr. med. Ludwig Hillebrand			4613	938			Mo–Do 8:30–12:00, Fr 8:30–13:00, Mo 16:00–18:00, Do 17:00–19:00
+29	Medizinische Fußpflege Klemm Andrea	Fridtjof-Nansen-Straße 3a	Traunreut	4619	939
+0	MVZ am Traunring			4564	951
+1	Michael Söhngen	Traunring 94	Traunreut	4569	956
+40	Turn- und Schwimmhalle	Adalbert-Stifter-Straße 17a	Traunreut	4602	961
+40	Städtisches Hallenbad			4601	961
+39	Landkreisturnhalle	Adalbert-Stifter-Straße 36	Traunreut	4585	963
+46				4607	963
+45				4587	969
+66	Spatz			4639	970
+1	Praxis für Zahnheilkunde	Traunring 96	Traunreut	4575	981	08669 38382	www.zahnheilkunde-bayern.de	Mo–Do 7:30–20:30; Fr 7:30–14:30
+66	Das Maximum	Fridtjof-Nansen-Straße 16	Traunreut	4641	993		www.dasmaximum.com	Apr–Okt: Sa, So 11:00–16:00; Nov–März: Sa, So 12:00–18:00; nach Vereinbarung
+24,25	Osteopathie - Physiotherapie Barth			4584	998
+46				4611	1024
+42	Tennishalle			4622	1028		tennishalle-traunreut.de
+46				4570	1029
+42	Tennispark TuS Traunreut			4619	1034		tennis-traunreut.de
+39	TuS Traunreut e.V.			4601	1038		www.tustraunreut.de
+40	Franz-Haberlander-Bad			4577	1041
+44				4585	1055
+39	FC Traunreut e.V.			4556	1056		www.fctraunreut.de
+86	Jugendzentrum der Stadt Traunreut, JUZ	Werner-von-Siemens-Straße 52	Traunreut	4599	1058
+50				4595	1060
+51				4581	1065
+39	Sportinsel	Trostberger Straße 9	Traunreut	4617	1088
+79	Theaterfabrik			4615	1117
+67	Huckinger Kino			4626	2116
+46				4612	2320
+44				4617	2321
+46				4740	557
+1,2	Dr. med. dent. Isabell Wend			4656	851
+1	Dr. med. Dr. med. dent. Klaus Ständer			4656	851
+7	HNO-Zentrum			4654	856		www.hno-traunstein.de
+1	Dr. Edith Jäger			4654	857
+23	Traunmed Ärztehaus II	Martin-Niemöller-Straße 2a	Traunreut	4654	858
+6	Dr. med. Bernd Urban			4653	858
+0	Dr. (IMF Neumarkt) Juliana Farkas			4654	859
+0	Erwin Köck			4652	861
+24	Traunmed Sport- & Rehazentrum			4653	861		www.traunmed.de
+12	Dr. Koch			4653	862
+8	Dr. Jürgen Winter			4653	862
+4	Dres. Niclas Landvogt/Claudia Söhngen			4652	862
+8,19	MVZ für Chirurgie und Orthopädie Traunreut Ärztering Chiemgau			4652	863
+8	Dr. Eberhard Mayer			4653	863		www.xn--rcken-centrum-wob.de	Mo 8:00–12:00; Di 13:00–19:00; Mi 7:00–13:00; Do 14:00–18:00; Fr 7:00–12:00
+23	Ärztehaus I	Martin-Niemöller-Straße 2	Traunreut	4652	864
+15,17	Dr. Adler - Neurologe	Martin-Niemöller-Straße 2a	Traunreut	4651	865	08669 4442	neuro-adler.de	Mo 8:00–12:00, 13:00–17:00; Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+10,11	Dr. Platz & Dr. Baisl & Dr. Wohlfarth			4652	865
+8	Dr. med. Andreas Stücher			4652	865
+23	Dr. Jörg List			4652	865		www.xn--rcken-centrum-wob.de
+17	Dr. Robert Götschl & Dr. Ulrich Witt			4664	872			Mo–Fr 8:00–13:00, Mo, Di 14:00–17:00
+23	Mund Art med	Werner-von-Siemens-Straße 6	Traunreut	4662	884	08669 789 4480	www.mundartmed.de
+23	Athanasios Sidiropoulos & Kollegen			4664	897
+3	Dr. med. Claus Jung			4672	897		www.frauenaerzte.de/klausjung
+16	Annette & Claus Waldherr			4664	898
+7	Tobias Braun			4664	898
+11,10	Dr. med. Thomas Vogginger			4663	898
+35	Taekwon-Do Center Chiemgau			4655	899
+36	Fitnessgeräte			4671	978
+35	1. CKKS Traunreut e.V. (Karateschule)			4678	1003
+73	Musikschule Kechter	Münchener Straße 20	Traunreut	4676	1004
+30	Sabine Darocca			4676	1006
+38,57	Marathon Segelclub Burghausen e.V.			4702	2397
+84	Angels Place Chiemsee	Traunsteiner Straße 78	Altenmarkt an der Alz	4896	422
+67	Burg Stein			4875	481
+39	TSV Tengling 1921 e.V.			4932	2371		tsv-tengling.de
+56	Reitsport Zentrum Tengling			4924	2470
+55	Golfclub Anthal - Waginger See		Fridolfing	4903	3003	08684 888	http://www.gcanthal.de
+38,60	SLG Traunstein			4947	3213
+63	Modellflugplatz Fridolfing			4871	3259		www.ma-db.com/airfield/10725-fridolfing-mff-salzachtal
+46				4999	252
+45				4984	1465
+23	Salzachklinik	Krankenhausstraße 1	Fridolfing	4992	3210
+22	Salzachklinik Fridolfing	Krankenhausstraße 1	Fridolfing	4992	3212
+0	Gemeinschaftspraxis Fridolfing	Simon-Spannbrucker-Straße 1	Fridolfing	4990	3243
+23	Praxisgemeinschaft Fridolfing	Hadrianstraße 30	Fridolfing	4977	3254		www.praxisgemeinschaft-fridolfing.de/de/	Mo–Fr 7:30–17:00; Do 7:30–19:00
+78	Rupertihalle			4986	3288
+30	Rehrl Christine	Semperlohstraße 3	Fridolfing	4960	3303
+50				4960	3348
+40	Strandbad			4965	3397
+46				4972	3411

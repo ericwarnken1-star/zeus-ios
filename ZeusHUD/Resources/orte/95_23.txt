@@ -1,94 +1,184 @@
+67	Walchenklamm			814	953
+67	Einblick			1409	1988
+67	Ausblick Leonhardstein			1403	2009
+49	Hey Leonie (6)			1359	2147		www.bergsteigen.com/touren/klettern/hey-leoni-leonhardstein/
+49	Drei-Platten-Weg (6+)			1360	2158
 40	Warmfreibad Kreuth			1443	2441	08029 1854
-33,36				1409	2464
+44				1409	2462
+36				1409	2464
 54	Toni's			1414	2464			Do–Di 10:30–19:00; Mi zu
+67	Gams-Fernrohr			1408	2855
+49				1478	3907
 30	Lebensgefühl			1619	781
+67	Wallberg Fernrohr			1611	2926
+44				1579	3318
+44				1585	3358
+67	Suttenstein			1633	3474
+67	Roßkopf			1557	3619
+57	Ringmaier Boote			1612	3849
+49	Hohenburg linke Wand			1738	879
+49	Hohenburg Hauptwand			1737	881
+39	FC Real Kreuth			1739	2549
+67	Wallberg Fernrohr			1659	2967
+38	Vereinshütte SC Hochvogel			1703	3316		sc-hochvogel.de/verein/huette/
+49	Klettergarten Bodenschneid			1729	3361
+46	Fuchsarena			1846	565		www.volley-fuechse.de
 24	Michael Bittner			1817	770
+66	Heimatmuseum			1810	773		www.lenggries.de/staemme/heimatmuseum-lenggries-2	Mo–Fr 9:00–12:00, 14:00–18:00; Sa, So 10:00–12:00
 40	Freibad Lenggries	Großherzogin-Maria-Anna-Weg 17	Lenggries	1781	815		www.lenggries.de/staemme/naturfreibad-lenggries-2
 40	Isarwelle	Goethestraße 22b	Lenggries	1829	818		www.lenggries.de/staemme/familienbad-isarwelle
+66	Kutschen- und Schlittenmuseum	Feldstraße 16	Rottach-Egern	1840	2826
+44				1850	3041
+63	Fluggelände Jägerkamp/Nagelspitz			1791	4051		www.dhv.de
+48,46	Kasernensportplatz	Gebirgsjägerstraße	Lenggries	1851	560		tv-lenggries.com
+66	Tiermuseum			1872	768		http://www.tiermuseum-lenggries.de
 23	Geriatrische Rehabilitation Oberbayern	Bergweg 21	Lenggries	1881	779	08042 50 40	www.gro-med.de
+44				1949	2425
+39	Tegernsee Phantastisch	Ringbergweg 21	Kreuth	1864	2548	08022 278191	tegernsee-phantastisch.com
+80	Kinos am Tegernsee Rottach-Egern	Tegernseer Straße 100	Kreuth	1855	2589
 23	Medizinisches Versorgungszentrum	Tegernseer Straße 100	Kreuth	1854	2589	08022 70660
 24	ReAKTIV Tegernsee	Tegernseer Straße 104	Rottach-Egern	1862	2589	08022 1883465	reaktiv-tegernsee.de
 6	Augen Tegernsee			1939	2681
 23	Arztpraxis am See			1939	2686
 40	Freibad Rottach-Egern			1946	2694
 23	Dr. med. Birgit Kleber			1913	2703
-55	Birdie Golf Tegernsee	Ledererweg 9	Tegernsee	1924	2766	08022 95379	http://www.birdie-golf-tegernsee.de/
-33,36				1898	2866
+55	Birdie Golf Tegernsee	Ledererweg 9	Tegernsee	1924	2766	08022 95379	http://www.birdie-golf-tegernsee.de
+36				1898	2866
+39	Das Stadion am Birkenmoos			1897	2873		www.fcrottach.de
 56	Reitanlage Roßwiesenhof	Osterhofen 80	Bayrischzell	1873	4841		sportpferdeweiss.de	Mo–Fr 8:00–12:00, 14:30–19:00; Sa 8:00–12:00, 14:30–18:00
 0	Dr. med. G. Miecke			2000	2247
 6	Augen Tegernsee	Sanktjohanserstraße 95	Bad Wiessee	2025	2273
 23	Dr. med. Günter Ernst	Ringbergstraße 2	Bad Wiessee	2018	2280	08022 83105	www.urologie-tegernsee.com	Mo–Fr 9:00–12:00; Mo, Do 15:00–18:00; Di 16:00–19:00
 23	Dr. med.Nina Kämpfe	Ringbergstraße	Bad Wiessee	2019	2281	08022 82628
 23	Klinik im Alpenpark	Defreggerweg 6	Kreuth	1991	2323	08022 8460	www.kirinus.de/alpenpark-klinik
+46				1952	2420
+57	Bootsverleih Tegernsee			2042	2595		www.bootsvermietung-tegernsee.de
+46				2003	2599
+57	Bootsvermietung			1955	2604	08022 9273540
 8	Orthopädische Klinik Tegernsee	Seestraße 80	Tegernsee	2014	2610	080221850	www.ok-tegernsee.de
+72	Bücherei Rottach-Egern			1958	2624
+34	Yoga Haus Samvit	Dürnbachstraße 9	Schliersee	2010	3675		yogahaus.org
+39	Zweifach-Sporthalle Schliersee			1998	3754		rathaus.schliersee.de/einrichtungen/sporthallen/
+46,45				2007	3772
 1	Dr. med. dent. Alexander Klopka			2013	3797			Mo 8:00–12:00, 16:00–20:00; Di, Do, Fr 8:00–14:00
 24	Tobor Oswald, Physiotherapeut	Jägerkampstraße 2	Schliersee	2026	3830			Di, Do 8:00–12:00; Mo, Mi 8:00–12:00, 16:00–19:00
 23	Centrum für Blutegeltherapie	Benzingstraße 4	Schliersee	2019	3843
+46				2080	515
 40	Alpenbad Arzbach	Alpenbadstraße 1	Lenggries	2087	528	08042 8888
+67	Prinzenruh			2084	2165
 59	Eisplatz Bad Wiessee	Freihausstraße	Bad Wiessee	2120	2213
 40	Hotel Die Alpensonne	Freihausstraße 12	Bad Wiessee	2126	2234	08022 1878770	www.hotel-alpensonne-tegernsee.de
 30	René Hoyer			2112	2244
 23	Dr. med. Bernhard Richter			2146	2250			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00, Mi, Fr 14:00–16:00
-24	Martin Buchner Physio am Tegernsee			2143	2250			nach Vereinbarung
+24	Martin Buchner Physio am Tegernsee			2143	2250			Nach Vereinbarung
 24,25	Physiotherapie Zange			2129	2253		www.lindenplatz.physio
 0,10	Dr. Annett Kröttinger			2129	2254		www.kirinus.de/praxis-am-lindenplatz	Mo–Fr 8:00–12:00, Mo, Do 16:00–18:00
 55	Wiesseegolf			2066	2262		www.wiesseegolf.com
 36				2124	2287
+46				2064	2358
 23	Klinik St. Hubertus	Sonnenfeldweg 29	Bad Wiessee	2058	2374	08022 8430	sthubertus.medicalpark.de
 34,33	Josef P			2115	2528			Mo–So, Feiertag 8:45–16:00
 7,1	Ärztehaus Zahngesundheit am Tegernsee	Adelhofstraße 1	Tegernsee	2104	2532	08022 4485
 30	#wunderwerknatur			2108	2532
 1	Dr. Göltl			2094	2532	08022 82330	www.zahnarzt-dr-goeltl-hausham.de
 31	Sureethorn			2107	2537
+57	Bootsverleih Rixner			2081	2539	080224806	www.bootsverleih-rixner.de
+66	Olaf-Gulbransson-Museum		Tegernsee	2095	2544		www.olaf-gulbransson-museum.de	Di–So 10:00–17:00
 33	medius			2104	2547		www.medius-fitness.de
 36				2102	2549
+66	Museum Tegernseer Tal			2087	2568		www.museumtegernseertal.de
 31	Hatha Tara Thai Massage			2140	2579
+44				2067	2579
+58	Tegernsee - Tegernsee Yachtclub (Fischerei)			2061	2582
+39	Turnhalle Gymnasium	Seestraße 37	Tegernsee	2068	2588
 30	Homöopathie am See	Neuhauser Straße 18	Schliersee	2118	3694	08026 9209395	praxis-wild-sommer-schliersee.de	Nach telefonischer Vereinbarung
+57	Bootsverleih Stöger			2132	3695		www.stoeger-schliersee.de	Bei Bedarf/ nach Vereinbarung
+66	Markus Wasmeier Freilichtmuseum	Brunnbichl 5	Schliersee	2075	3777		www.wasmeier.de	Di–So, Feiertag 10:00–17:00
+73	Klaviris	Enzianweg 12	Fischbachau	2086	4291
 23	Kurklinik Der Jägerwinkel	Jägerstraße 29	Bad Wiessee	2201	2116	08022 85649439	www.jaegerwinkel.de
 17	Dr. Eisenreich			2200	2175	08022 8835	www.uro-eisenreich.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 14:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 14:00–18:00; Fr 8:00–13:00
 28	Dr. med. Karin Lesch			2171	2185
 23	Dr. med. Dagmar Koppany			2169	2185			Termine nach Vereinbarung
 23	Dr. med. Sven Erler			2170	2185			Termine nach Vereinbarung
 8	Fachklinik für Orthopädie am Kirschbaumhügel	Wallbergstraße 7	Bad Wiessee	2166	2213	08022 848 1000	kirschbaumfach.medicalpark.de
-37	Saunaschiff Irmingard			2153	2527
+40	Gesundheitszentrum Jod-Schwefelbad	Wilhelminastraße 4	Bad Wiessee	2203	2228		www.jodschwefelbad.de	Mo, Fr 13:00–20:00; Di–Do 9:00–16:00
+58	Tegernsee - Bad Wiessee Yachtclub			2228	2239
 37	Monte Mare Seesauna	Hauptstraße 63	Tegernsee	2153	2533
 31	Laddy's Thai Spa			2162	2538
 31	Rapid Sportsbar			2157	2538
-33,36				2175	3577
+36				2175	3577
+67	Leitnernase			2170	3819
 40	Warmfreibad Fischbachau			2234	4469		www.fischbachau.de/wasserspass
 1		Hauptstraße 11	Fischbachau	2189	4488		www.zahnarzt-fischbachau.de	Mo–Do 9:00–18:00
+72	Pfarrbücherei			2199	4505			Do 17:00–18:00; Sa 10:00–11:00; So 11:00–11:30
 55	Tegernseer Golfclub Bad Wiessee			2260	2108
+38	EC Schliersee			2319	3529		http://www.stocksport-schliersee.de
+39	Eisclub Schliersee			2319	3533
+38	Vereinsheim Eisclub Schliersee			2318	3539
+50				2337	3549
+57	Bootsverleih am Milchhäusl			2337	3577	08026 4676	www.milchhaeusl-schliersee.de/#4
+42	TC Schliersee			2343	3593
 33	medius			2340	3601
 23	OsteoZentrum	Perfallstraße 4	Schliersee	2341	3605	08026 9229888	www.osteo-zentrum.de
-37	monte mare			2340	3607
-40	Vitalwelt Schliersee			2338	3608		www.monte-mare.de/schliersee/	Mo–So 10:00–20:00
+40,37	Vitalwelt Schliersee			2338	3608		www.monte-mare.de/schliersee/	Mo–So 10:00–20:00
+57	Bootsverleih Lauber			2328	3613		www.schlierseeschifffahrt.de/bootsverleih/
 0	Ärztinnen am Schliersee			2346	3624	08026 4779	www.praxispb.de	Mo–Do 8:30–12:00, Fr 8:30–14:00, Mo, Di 16:00–18:00, Do 16:00–19:00; Feiertag zu
+39	Einfach-Sporthalle Schliersee			2349	3633		rathaus.schliersee.de/einrichtungen/sporthallen/
+66	Heimatmuseum Schliersee			2345	3634		servus-schliersee.de/sehenswuerdigkeiten/heimatmuseum-schliersee/	Jun–Nov: Mi–Sa 14:00–16:00
+79	Schlierseer Bauerntheater	Xaver-Terofal-Platz 1	Schliersee	2334	3658	08026 2110	www.schlierseer-bauerntheater.de
+38	TSV Schliersee			2260	3692
+44				2267	3699
+67	Waldfernseher			2366	114
+60	Schießstätte	Scharwinkelweg 10	Gaißach	2399	773
 0	Hausarztpraxis Gaißach	Bahnhofstraße 7	Gaißach	2377	776
+49	Kletterwald Tegernsee			2441	2750		www.kletterwald-tegernsee.de
+38	Vereinsheim EC Hausham	Huberspitzweg 3	Hausham	2439	3318
+39	Eisclub Hausham			2438	3320
 30,25	Christian Schöpfer			2449	3402
+38	Sportheim TSV Schliersee	Perfallstraße 41		2352	3523		tsv-schliersee.de/sportstaetten
 3	Dr. Beatrix Seidenfus			2374	3584			Mo, Do 8:00–12:00, 16:00–19:00; Di 8:00–12:00, 14:00–17:30; Mi 8:00–12:00; Fr 8:00–13:00
 1	Clara Berbig Zahnärztin am Schliersee	Miesbacher Straße 2	Schliersee	2361	3608
 1	Ganzheitliche Zahnarztpraxis Schliersee			2353	3627		www.za-je-wo.de
 23	Kirchner und Dörfler	Koglerweg 2	Schliersee	2356	3636	08026 6516	www.schlierseepraxis.de	Mo–Fr 8:30–12:00; Mo, Di, Do, Fr 16:30–18:00
+60	Schützenhaus	Schießstättstraße 9	Schliersee	2367	3667
+67	Hochburg			2356	3684
 23	Gabriele A. Koenig	Ötzstraße 2	Fischbachau	2425	4515
+40	SC Rot-Weiß Bad Tölz			2547	580
 1	Zahnarztpraxis Dr. Reichhart Dr. Oswald	Moraltpark 1e	Bad Tölz	2516	607		www.zahnarztpraxis-bad-toelz.de
+80	Isar Kinocenter	Moraltpark 1H	Bad Tölz	2520	610	08041 760134
+39	Phoenix Wellness	Moraltpark 1h	Bad Tölz	2516	611	08041 71971
 22	Fachklinik Gaißach			2452	799	08041 798 0	www.fachklinik-gaissach.de
 55	Golfclub Isarwinkel e.V.	Am Golfplatz 65	Greiling	2548	856	08041 77877	www.gc-isarwinkel.de
 55	Golf-Club Margarethenhof			2473	1933		www.margarethenhof.com
 23	Lanserhof Tegernsee			2511	1939		lanserhof.com/de/lanserhof-tegernsee/
+33	Fitness & Gesundheit Rehmer			2532	2194
+38	Sportfreunde Gmund-Dürnbach 1899	Tölzer Straße 102	Gmund	2535	2267
 40	Strandbad Kaltenbrunn			2461	2298			Immer offen
 4	Kinderarztpraxis Tegernseer Tal			2501	2346	08022 97077	www.kinderaerzte-im-netz.de/aerzte/gmund/tegernsee/startseite.html
+68	Hundestrand			2475	2358
 10	Dr. Markus Neser	Wiesseer Straße 2	Gmund	2506	2366			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
 23	Dr. Straßmüller	Bichlmairstraße 3	Gmund	2527	2373	08022 96340	www.dr-strassmueller.de
 81	Oberlab	Tölzer Straße 3a	Gmund	2505	2377		oberlab.de
+66	Jagerhaus	Seestraße 2	Gmund	2497	2386		jagerhaus-gmund.byseum.de	Fr, So, Mo 14:00–17:00
+72	Gemeindebücherei			2499	2409
+78	Kunst&Kultur			2522	3296
+79	Festsaal "Glückauf"	Am Sportplatz 1	Hausham	2454	3346
+52	Bouleplatz			2458	3357
 24	Kinderbobaththerapie Hausham			2507	3367
 30	Heilpraktikerin Theresia-Maria Rieder			2530	3371
 0	Hausarzt Zentrum			2512	3394	08026 9595 0	www.haz-hausham.de	Mo 8:00–12:00, 15:00–18:00; Di–Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00
 10	Haushamer Internisten			2511	3395
 23	Dr. Zattler, Dr. Müller	Bahnhofstraße 2	Hausham	2508	3397	08026 9595 0	hausarztzentrum-hausham.de	Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 7:30–11:30, 14:00–17:00; Fr 8:00–12:00
 23	Monika Högl			2465	3406
+80	Kinocenter Oberland	Bergwerkstraße 1	Hausham	2513	3408		www.oberland-kinocenter.de
 1	Praxis für Zahnheilkunde Dr. Bernhard Fischer			2479	3409
+77	Volkshochschule (VHS)	Schlierseer Straße 16	Hausham	2489	3410	0802693126	vhs-oberland.de
+86	Bürgersaal	Geißstraße 1	Hausham	2473	3415
+72	Gemeindebücherei			2472	3416
 33	Fitplus Hausham	Industriestraße 1c	Hausham	2484	3424		fitplus-club.de	Mo–So, Feiertag 6:00–23:00
-55	Golfclub Bad Tölz e.V.		Bad Tölz	2601	242	08041 9994	http://www.golfclub-badtoelz.de/
+38,60	Tonkawa - Wackersberger Bogenschützen			2611	134
+67	Hahnbauern-Kreuz			2567	140
+55	Golfclub Bad Tölz e.V.		Bad Tölz	2601	242	08041 9994	http://www.golfclub-badtoelz.de
 22	Buchberg-Klinik Bad Tölz	Wengleinstraße 20	Bad Tölz	2596	396	08041 803 0	http://www.buchberg-klinik.de
 23	Deutsches Zentrum für Zelltherapie			2583	424
 15	Dr. med. Bernd Straub			2584	433
@@ -96,45 +186,80 @@
 16	Oberberg Fachklinik Bad Tölz	Buchener Straße 17	Bad Tölz	2611	442		www.kurhotel-eberl.de
 21	Dialyse Bad Tölz	Kogelweg 3	Bad Tölz	2565	446
 15	KIRINUS Praxis Am Kurpark	Ludwigstraße 22	Bad Tölz	2593	446		www.kirinus.de/praxis-am-kurpark
+72	Kurbücherei			2593	459			Mo–Mi, Fr 10:00–19:00; Do 10:00–18:00
+38,40	ESC Bad Tölz Eisstockclub Vereinsheim		Bad Tölz	2631	491
 22	Asklepios Stadtklinik			2566	509	08041 507 01	www.asklepios.com/badtoelz
-1	Praxis - Hannes Schönhaber & Dr. Constanze Elger - Bad Tölz	Badstraße 20–22	Bad Tölz	2604	530	08041 9659	http://www.schoenhaber-elger.de/	Mo–Do 8:00–12:00, 14:00–18:00; Fr 12:00–14:00
+1	Praxis - Hannes Schönhaber & Dr. Constanze Elger - Bad Tölz	Badstraße 20–22	Bad Tölz	2604	530	08041 9659	http://www.schoenhaber-elger.de	Mo–Do 8:00–12:00, 14:00–18:00; Fr 12:00–14:00
+66	Tölzer Jahreskrippe			2598	548
+80	Capitoltheater Bad Tölz	Amortplatz 1	Bad Tölz	2598	559		kinowolf.de/kino/home/city6	Feiertag, Mo–So 17:30–22:30
+39	Sportstudio Hirsch	Bockschützstraße 14	Bad Tölz	2572	560	08041 77400	http://www.sportstudiohirsch.de
 7	HNO-Praxis Dr. Sascha Tengg	Säggasse 10 1/3	Bad Tölz	2615	582		www.hno-arzt-toelz.de
 28	Praxis für Beziehung und Sexualität			2579	587		www.lieber-lieben.de
 31	Narirat Thaimassssage	Lenggrieser Straße 28c		2577	594			Mo 13:00–20:00; Di–Fr 10:00–20:00; Sa 10:00–18:00
 1	Michael Cramer	Schießstattstraße 16	Bad Tölz	2629	601			Sprechzeiten nach Vereinbarung
 24	Büttner			2646	605	01797350133	www.abphysio.de	Termine nach tel. Vereinbarung
+34,40	TriYoga Center Bad Tölz	Bairawieser Straße 7	Bad Tölz	2646	605		www.yoga-bad-toelz.de
 23	Dr. Barbara Kolb			2645	606	017657748668	http://akupunktur-badtoelz.de	Termine nach Vereinbarung
 0	Dr. med. Oskar Schwarzmayr	Marktstraße 57	Bad Tölz	2614	610	08041 41050		Mo–Fr 8:30–13:00; Di 16:00–18:30
+66	Stadtmuseum	Marktstraße 48	Bad Tölz	2609	610	08041 793 80 11	museum.wolfratshausen.de	Di–So 10:00–17:00; 1. Nov zu
 7	Dres. Matthias Winter und Uwe Müller-Vogt			2613	615			Mo–Do 8:00–12:00, 15:00–18:00; Fr 8:00–14:00
 22	Rehazentrum Isarwinkel			2571	622
+79	Marionettentheater der Stadt Bad Tölz	Am Schloßplatz 1	Bad Tölz	2598	623	08382 94 24 46	www.marionetten-toelz.de
+39	Tölzer Sporthalle	Jahnstraße 3	Bad Tölz	2649	630
+46				2567	633
+72	Stadtbücherei	Jahnstraße 21	Bad Tölz	2641	636		webopac.winbiap.de/badtoelz/index.aspx	Di 11:00–18:00, Mi 10:00–15:00, Do 11:00–19:00, Fr 11:00–18:00, Sa 9:00–12:00
+40	Turnhalle Gabriel-von-Seidl-Gymnasium Bad Tölz	Hindenburgstraße 26	Bad Tölz	2635	654
+67	Kollmayerhöhe			2561	673
+50	Skaterpark Sportpark			2587	781
+51	Dirtpark Sportpark			2592	782
+49	DAV Kletterzentrum Oberbayern Süd	Am Sportpark 5	Bad Tölz	2593	789	08041 79520 30	www.kletterzentrum-badtoelz.de	Mo, Fr 14:30–23:00; Di–Do 9:00–23:00; Feiertag, Sa, So 9:00–21:00
+49	Außenbereich Kletterzentrum			2591	790
+39	Sporthalle am Sportpark	Am Sportpark 3	Bad Tölz	2593	794		http://www.bowling-badtoelz.de
+40	S. V. Bad Tölz 1925 e. V.			2581	795
 40	Tölzer Hallenbad	Am Sportpark 1	Bad Tölz	2593	801	08041 797 206	stw-toelz.de/schwimmbaeder	Mo 14:00–18:00; Di 6:00–8:00, 14:00–21:00; Mi 14:00–18:00; Do 6:00–8:00, 14:00–21:00; Fr 14:00–21:00; Sa, So, Feiertag 10:00–20:00
 29	Christine Goedereis, Praxis für med. Fußpflege			2595	814
 10,13	Internistenpraxis Dr. Klaus Acksteiner, Dr. Frank Dorfmeister	Professor-Max-Lange-Platz 16	Bad Tölz	2587	833	08041 2066		Mo 8:00–12:00, 14:00–17:15; Di, Do 8:00–12:00, 14:00–16:30; Mi, Fr 8:00–13:00
 33	Clever fit			2573	854
 1	Berger Praxis für Zahnmedizin	Albert-Schäffenacker-Straße 7	Bad Tölz	2575	856		berger-zahnarzt-toelz.de
 22	OPAL Palliativteam	Albert-Schäffenacker-Straße 1b	Bad Tölz	2595	860	08041 79 621 0	www.sapv-im-oberland.de
+77	Volkshochschule	Münchner Straße 139	Gmund	2606	2336	08022 7254	www.gemeinde.gmund.de/Leben-in-Gmund/Kultur/Volkshochschule/
 8	Schön Klinik MVZ Hausham	Marktstraße 6	Hausham	2627	3270	08026 389238		Mo 8:00–12:00, 14:00–18:00; Di, Mi 8:00–18:00; Do, Fr 8:00–12:00; Sa, So, Feiertag zu
 6	Dr. med Tomas und Claudia Kau			2627	3270	08026 6975		Mo 7:15–11:30, 15:00–17:00; Di 7:15–11:30, 13:00–15:30; Mi 7:15–11:30, 13:00–14:30; Do 7:15–11:30, 16:00–18:15; Fr 7:15–11:30
 56	Hof Gottenau			2560	4294	0173 8535616
+73	Gitarrenunterricht Toni Glasl	Valtl 10		2716	385	01578 6566386	http://gitarrenunterricht-bad-toelz.de
+44				2650	407
 5	Dr. med. Hans Behrendt			2660	619	08041 79 92 865		Termine nach tel. Vereinbarung
 23	Dr. med. Manfred Dorfmeister			2660	620	08041 70 77 6		Termine nach tel. Vereinbarung
+86	Jugendcafé	Hindenburgstraße 32	Bad Tölz	2660	663
 40	Freibad Eichmühle		Kirchbichl	2660	777
+63	Segelfluggelände Greiling			2661	961		www.lsv-greiling.de
 56	Reitanlage zum Bei			2686	1068		http://reitanlage-zum-bei.de/Startseite/
+39	Turnhalle	Schulgasse 11	Reichersbeuern	2681	1301
 56	Biohof Sixt			2701	1306
 23	Dr. Eras			2669	1311
 23	Dr. Kandler			2684	1816
+87	Trachtenverein Waakirchen-Hauserdörfl e.V.			2672	1834
+45				2712	1843
 22	Krankenhaus Agatharied			2678	3272	08026 3930	www.khagatharied.de
 56	Reitsportverein Miesbach e.V.			2739	3344
 40	Naturfreibad Wörnsmühl			2653	4102		www.fischbachau.de/a-freibad-woernsmuehl-1
+44				2653	4105
+65	Spielstadl			2749	4471		www.spielstadl.de	Fr–So 14:00–18:00
+41	TSV Schaftlach			2844	1762
 24	Prävention u. Rehabilation			2817	3227
-40	Babybecken			2837	3281
+40	Warmbad Miesbach	Badstraße 37		2846	3276		www.warmbad-miesbach.de	Mai 9:00–19:00; Jun–Aug 9:00–20:00; Sep 9:00–19:00; Mai–Sep Mi 9:00–21:00
+45				2843	3289
+44				2848	3301
 1,2	Kids-first • Kinderzahnheilkunde Miesbach	Haidmühlstraße 30	Miesbach	2850	3304
 1	Zahnarztpraxis Dr. Pioch			2845	3347
+38,41,44,46,48,51	SV Parsberg	Wiesenweg 3	Miesbach	2835	3635		www.sv-parsberg.de
 1	Dr. Ingo Eckert	Alex-Gugler-Straße 22	Waakirchen	2915	1835	08021 8385
 0	Allgemeinarztpraxis Dr. med. Alexandra Wermke	Alex-Gugler-Straße 22	Waakirchen	2914	1835		www.aerzte-schaftlach.de	Mo 8:00–12:00, 14:00–16:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–12:00
 24,25	Osteopathische Heilpraxis Gabi Rupp			2932	1845	08021 5064704	www.rupp-osteopathie.de
-39	Turnhalle des Gymnasium Miesbach	Simon-Schmid-Straße 22	Miesbach	2854	3293
-39	Turnhalle der Realschule Miesbach			2852	3299
+60	Schützenhaus Wall	Hummelsberger Straße 16	Warngau	2903	2636
+45				2906	2647
+39,38,41,48	SC Wall			2903	2656
+72	Stadtbücherei	Rathausstraße 2a	Miesbach	2889	3305
 24	Activ vital Physiotherapie			2876	3306
 5	Hautarzt Oberland			2900	3306
 7	HNO			2900	3306	+39 080 258588
@@ -145,91 +270,176 @@
 30	Die zwei Heilpraktiker			2913	3315
 30	Uwe Sieber			2894	3315
 24	Stanuch´s Physiotherapie	Marktplatz 6	Miesbach	2886	3316	080259923602	www.physiotherapie-stanuch.de
-23	Dr.med Hannelore Janssen			2896	3326	08025 995931		nach Vereinbarung
-16	Veronika R. Körner			2896	3327	08025 9922740		nach Vereinbarung
+77	VHS Schulungsraum			2916	3323
+23	Dr.med Hannelore Janssen			2896	3326	08025 995931		Nach Vereinbarung
+16	Veronika R. Körner			2896	3327	08025 9922740		Nach Vereinbarung
 6	Dr. Wehrmann			2907	3333			Mo–Do 7:30–11:30; Mo–Di, Do, Sa 14:00–18:30; Feiertag zu
 30,25	Sebastian Semmann			2887	3336
 1	Zahnartzpraxis am Stadplatz - Dres Krause & Kollegen			2888	3340	08025 3020
+73	Klangraum			2888	3340	08025 9955590	klangraum-musikzentrum.de
 1	Dr. Zeitler	Schlierseer Straße 2	Miesbach	2885	3342
+78	Waitzinger Keller	Schlierseer Straße 16	Miesbach	2866	3342
 8	Orthopädie Zentrum Miesbach			2885	3345	08025 995180	www.orthozentrum-miesbach.de
 4	Dr. med Christiane & Stefan Razeghi			2885	3345
 16	Andrea Steinmayr			2884	3345	08025 998142
 1	Dr Emilie Grau			2891	3346	08025 91936		Mo, Di 8:00–12:00; Mi, Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
 0	Dr. med. Judith & Dirk Leutheuser			2883	3347	08025 2753	www.praxis-leutheuser.de
+86	Kulturhaus zur goldenen Parkbank	Rosenheimer Straße 2a	Miesbach	2893	3349		www.goldene-parkbank.de	Immer offen
 31	Massagepraxis Friedl			2884	3354
 23	Dr. med. Andrea Kühnen			2896	3372
 33	XPack fitness			2897	3406		www.xpack-fitness.de	Immer offen
 0	Dr. med Florian Meier	Rotwandstraße 12	Miesbach	2910	3415			Mo 7:30–12:00, 16:00–18:00; Di 8:00–12:30; Mi 8:00–12:30, 16:00–18:00; Do 7:30–12:30, 16:00–19:00; Fr 8:00–16:00
 23	Dr. med. Elke Krajewski			2882	3415
+35	OH DO KWAN Miesbach	Breitensteinstraße 3	Miesbach	2905	3423		ohdokwan-miesbach.de
 40	Schwimmbad Au	Kreuthweg 31	Bad Feilnbach	2935	4833
+45				2931	4839
+46				2930	4843
+38,40	Allgemeiner Sportverein Au bei Bad Aibling e.V.	Kreuthweg 25	Bad Feilnbach	2946	4844
+56	Pferdefreunde am Wendelstein e.V.			2873	4997		www.rosserer.com
+38	Vereinsheim ESV D'Eisratz'n Schaftlach			3017	1773
 56	Hofgut Allerer			3026	2085		www.hofgut-allerer.de
+75	Tanzen im Oberland			2969	3349	08025 9242478	tanzschule-as.de
+33	Fitnessclub Xundheit			2966	3353	08025 3545	www.fcxundheit.de/index.html	Mo–Fr 9:00–24:00; Sa 15:00–20:00; So 10:00–18:00
+38,42	Miesbacher Tennisclub e.V.	Oskar-von-Miller-Straße 16	Miesbach	2975	3365
+35	Oh Do Kwan			2961	3370		www.oh-do-kwan-miesbach.de
 33	Clever fit Sportpark			2969	3379		www.clever-fit.com/de/fitnessstudio/miesbach/	Mo–Fr 6:00–22:30; Sa–So 7:00–22:00
 30	Semmann			2961	3383	08025 9922684
+39	SV Sachsenkam			3075	1381		http://sportverein-sachsenkam.de
 32	Hebammenpraxis Nadine Schürrle			3067	1411		nadine-schuerrle.de/kontakt/
 55	Golfplatz Waakirchen Tegernsee			3084	1661
+46				3249	190
+39	SV Warngau e.V.			3247	2025
+63	Modellflugplatz			3254	90
+60	Schießstätte Pelletsmühle			3337	1312		www.sg-bussard.de
+63	Motorfliegerclub Warngau e.V.	Am Flugplatz	Warngau	3251	2035		www.fliegerclub-warngau.de	Sa, So
+67	Taubenbergturm			3274	2541
+87	Trachtenheim Irschenberg	Am Sportplatz 3		3325	4139	08062 6677	www.trachtenheim-irschenberg.de
+67	Malerwinkel			3383	92
+44				3416	415
 56	Oberland-Gestüt			3445	1498
 40	Naturschwimmbad			3423	2395
-24	PhysioWild	Münchner Straße 19	Dietramszell	3544	896			nach Vereinbarung
+46				3438	4716
+63	MFC Kreuzstraße			3376	4920
+57	Kanustation			3469	207
+24	PhysioWild	Münchner Straße 19	Dietramszell	3544	896			Nach Vereinbarung
+45				3471	911
+84	Vereinsheim Fischereiverein Holzkirchen			3474	1068
+39	UL-Flugplatz Kleinhartpenning			3517	1667		www.traum-vom-fliegen.net
+38,42	Vereinsheim TC Weyarn			3534	3017
+41	TSV Weyarn			3549	3026
+46				3535	3026
+39	Mehrzweckhalle Weyarn			3538	3026
+44				3535	3028
+51	Pumptrack Weyarn			3533	3034		rideandroll.de
+50				3535	3036
+67	Peretshofer Höhe			3566	256
+63	Modellfluggemeinschaft Holzkirchen e.V.			3600	1844		http://www.mfg-holzkirchen.de
+50				3635	1972
+52				3610	2964
+86	Bürgergewölbe			3580	2970			Für Veranstaltungen
+72	Bücherei Weyarn	Miesbacher Straße 2	Weyarn	3580	2998			Di 16:00–18:00; Mi, Sa 10:00–12:00; Do 16:00–20:00
 23	Dr. Heberger			3562	3022	08020 227	www.arzt-weyarn.de	Mo, Mi 8:00–12:00, 17:00–20:00; Di, Fr 8:00–12:00
+39	SC Seeham e.V.			3558	3509
+41	SV DJK Götting			3627	4498
+40	Turn- und Sportverein Bad Aibling 1861			3611	4818
+72	Pfarrbücherei St. Jakobus	Eugen-Belz-Straße 25a	Bad Aibling	3557	4824
+86	Jugendzentrum	Westendstraße 8	Bad Aibling	3643	4982	08061 280 38 06	www.brk-rosenheim.de/angebote/kinder-jugend-und-familie/jugendzentrum-bad-aibling.html	Mi, Do 15:00–19:30, Fr 15:00–20:30, 1. Sa im Monat 16:00–19:30; Feiertag zu
+45				3643	4983
+44				3608	4985
+44				3649	4989
+79	LuLi-Theater	Wendelsteinstraße 1	Bad Aibling	3589	4992		www.theater-aibling.de
 0	Arztpraxis Dr. med. Judith Wagner	Am Feilnbacher Bahnhof 12	Bad Aibling	3636	4999	08061 3 63 98	arztpraxis-wagner-aibling.de	Mo–Do 8:00–11:30, Mo 14:00–17:00, Di 12:30–15:30, Do 16:00–19:00; Fr 8:00–13:00; Feiertag, Sa, So zu
 23	Dr. med. Marie-Theres Schildhauer	Tölzer Straße 28	Holzkirchen	3746	1978
-33,36				3736	1985
-33,36				3725	2009
-33,36				3742	2013
-33,36				3715	2014
+36				3742	2013
+36				3715	2014
 55	Golf Valley Golfplatz München	Am Golfplatz 1	Valley	3688	2297	08024 902790	www.golfvalley.de
+49	KletterZ'	Am Weiglfeld 30	Weyarn	3657	2897	08020 9087233	www.kletterz.de	Sa, So 9:30–21:00; Mo, Di, Do, Fr 9:30–23:00; Mi 14:00–23:00
+49	BolderZ'			3657	2900
+67	Lindl			3742	2936
 56	Hofgut goldenes Tal			3748	3307		www.hofgut-goldenes-tal.com
+44				3726	3882
+45				3724	3888
+41	SV Vagen			3726	3897
 56	Pferdepension Folger			3720	4086
 29	Hand & Fuß Brasil	Lisztstraße 16	Bruckmühl	3745	4126	08062 79647	www.hand-und-fuss-brasil.de
+52				3725	4179
+39	SV Bruckmühl	Zum Sportplatz 10	Bruckmühl	3735	4186		svbruckmuehl.de
 56	Pferdepension Goldbachhof			3718	4225		www.stall-frei.de/stall/bayern/bruckmuehl/22564
+44				3695	4427
+39	SV DJK Götting	Schulstraße 10	Bruckmühl	3654	4497
 25,0	die Heufeldpraxis	Weihenlindener Straße 11	Bruckmühl	3732	4516	08061 40 04	heufeldpraxis.de	Mo–Do 7:30–12:00, Mo, Mi 16:00–18:00, Di, Do 17:00–19:00, Fr 7:30–13:00; Sa, So, Feiertag zu
+44				3742	4689
+44	TopSpin Sport	Gewerbepark Markfeld 10	Bad Aibling	3692	4851
 3	Dr Wolfgang Vorhoff und Kolleginnen	Friedrich-Wilhelm-Raiffeisen-Straße 1	Bad Aibling	3674	4970	08061 40 43	www.frauenarzt-vorhoff.de	Mo nach Vereinbarung, Di 7:30–13:00, Mi–Fr 8:30–13:00, Di, Do 15:00–18:00; Feiertag, Sa, So zu
 1	Dres. Bastian und Tobias Mühlfriedel, Rosalie Fabritius	Friedrich-Wilhelm-Raiffeisen-Straße 1	Bad Aibling	3674	4970	08061 3 70 42 0	www.zahnaerzte-bad-aibling.de	Mo–Fr 8:00–13:00, Mo–Do 14:00–18:00; Feiertag, Sa, So zu
+44				3662	4985
+46				3672	4990
+46				3661	4990
+87	Feuerwehrhaus			3816	1670
 56	Reitanlage Weberhof	Roggersdorfer Straße 105	Holzkirchen	3775	1716		www.reitanlage-weberhof.de
 56	Pferdehof Fühlhuber	Flinspachstraße 21	Holzkirchen	3773	1836
-33,36				3847	1840
-33,36				3838	1846
-33,36				3837	1865
-33,36				3806	1895
-33,36				3832	1908
-33,36				3782	1921
-33,36				3822	1922
-33,36				3799	1930
-33,36				3821	1936
-33,36				3772	1944
-33,36				3760	1962
+36				3838	1846
+36				3802	1903
+36				3832	1908
+45				3838	1919
+39	Sporthalle Realschule			3834	1927
+36				3772	1944
+77	Volkshochschule Holzkirchen-Otterfing	Max-Heimbucher-Straße 1	Holzkirchen	3842	1948	08024 467890	www.vhs-oberland.de
+39	BATUSA-Halle			3765	1958
 40	BATUSA			3766	1962		www.gw-holzkirchen.de/hallenbad/
-33,36				3752	1969
-33,36				3776	1977
 7	hno Dr. Huber Dr. Szyper			3795	1993			Mo 7:00–13:00, 14:00–17:00; Di 8:00–15:00; Mi 8:00–14:00, 15:00–17:00; Do 8:00–13:00, 15:00–19:00; Fr 8:00–13:00
 75	Ballettschule Holzkirchen			3802	1995		www.ballett-holzkirchen.de
 0	Dr. Schmid	Münchner Straße 20	Holzkirchen	3799	1998
-33,36				3772	1998
+36				3772	1998
 1	Praxis für Zahnheilkunde Florian Hauber			3760	2000	080247345	zahnarzt-in-holzkirchen.de	Mo, Di 8:00–12:00, 14:00–17:00; Mi 8:00–13:00; Do 8:00–18:00; Fr 8:00–13:00
+80	FoolsKINO			3773	2002		http://www.foolskino.de
+78	KULTUR im Oberbräu	Marktplatz 18a	Holzkirchen	3772	2006		kio-events.de
 23	Dr. med. Grötsch & Dr. med. Heimer	Marktplatz 13	Holzkirchen	3766	2006	08024 93232	www.ghm-holzkirchen.de
 59	Hubertus-Stadion			3753	2008		www.gw-holzkirchen.de/eisstadion/
 6	Augenzentrum Mayer	Marktplatz 19	Holzkirchen	3776	2010	08024 998877	www.augenzentrum-mayer.de	Mo–Do 8:00–12:00, 14:00–17:00; Fr 8:00–11:00, 13:00–17:00
-33,36				3752	2014
+72	Gemeindebücherei Holzkirchen			3776	2016			Di, Fr 14:30–17:30; Mi 9:00–12:00; Do 16:30–19:30; Sa 9:00–12:00, 14:30–17:30
+86	Jugendfreizeitstätte Holzkirchen	Marienstraße 4	Holzkirchen	3784	2021		www.juz-holzkirchen.de	Mi; Do; Fr 15:00–21:00
 0	Hausarzt Zentrum	Wagnerbreite 5	Holzkirchen	3752	2059	08024 6242	hausarzt-holzkirchen.de	Mo–Do 7:30–12:00; Fr 7:30–14:00
 33	Bodyspirit			3830	2098		www.bodyspirit.fit
+38,42	Tennisclub Holzkirchen			3777	2150
+39	Turnhalle	Am Sportzentrum 2	Valley	3817	2613
+46				3811	2616
+39	DJK-Sportzentrum			3807	2617
 56	Moserhof	Fichtweg 10		3782	2719
 56	Pferdehof Nagota	Im Goldenen Tal 9	Weyarn	3799	3265		nagota.portfoliobox.net
 40,68	Badeplatz			3800	3353
+67	Verlobungsbankal			3795	3381
+66	Tierkundemuseum	Bahnhofstraße 30	Bruckmühl	3808	4109	08062 4323	www.naturerlebnis-bruckmuehl.de	März letzter So im Monat-Okt letzter So im Monat Mi, Sa, So 14:00–17:00, Mi, Sa, So 14:00–16:00
 4	Gemeinschaftspraxis Kinder- und Jugendarzt	Bahnhofstraße 16	Bruckmühl	3815	4142	08062 728770	www.kinderaerzte-im-netz.de/aerzte/bruckm%C3%BChl/schmid-strobelt/	Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi 9:00–12:00; Fr 9:00–16:00; Sa, So, Feiertag zu
 23	Gemeinschaftspraxis Bruckmühl	Bahnhofstraße 16	Bruckmühl	3815	4142	08062 726910	www.xn--gemeinschaftspraxis-bruckmhl-r7c.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00, Fr 14:00–16:00 und nach Vereinbarung
 1	Zahnarztpraxis Koller	Bahnhofstraße 16	Bruckmühl	3816	4142	08062 2011
 1	Zahnarztpraxis Samer	Adalbert-Stifter-Straße 13	Bruckmühl	3806	4142	08062 1339	www.zahnarzt-bruckmuehl.info	Mo, Do 8:00–15:00; Di 12:00–19:00; Fr 10:00–17:00; Mi, Sa, So, Feiertag zu
-2	Kieferorthopädie Mangfalltal			3836	4143			Mo–Di, Do 8:30–12:00, 13:00–18:00; Mi, Fr offen nach Vereinbarung; Feiertag zu
+2	Kieferorthopädie Mangfalltal			3836	4143			Mo–Di, Do 8:30–12:00, 13:00–18:00; Mi, Fr nach Vereinbarung; Feiertag zu
 33	Speedfitness	Kirchdorfer Straße 15g	Bruckmühl	3845	4144	08062 8086627	speedfitness-bruckmuehl.de	Mo–Fr 6:00–23:00; Feiertag, Sa, So 8:00–22:00
+73	PRO MUSICA			3831	4147
+86	Bürgersaal			3838	4150
+72	Markt Bruckmühl Bücherei	Bahnhofstraße 10		3815	4150	08062 4664	buecherei-bruckmuehl.de	Mo, Fr 13:00–18:00; Di, Sa–So zu; Mi 10:00–15:00; Do 13:00–19:00
 23	Praxis Dr. med. Monika Weyh	Bahnhofstraße 2	Bruckmühl	3821	4154			Mo 8:00–13:00; Di 8:00–11:00, 16:00–18:00; Mi 8:00–14:00; Do 8:00–11:00, 16:00–18:00; Fr 8:00–12:00
-0	Allgemeinarztpraxis Schauberger			3818	4192	08062 1300	http://www.praxis-schauberger.de/	Mo 7:30–13:00, 16:00–18:00; Di 8:00–12:30, 17:00–20:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Fr 7:30–13:00
+44				3840	4178
+39	Sporthalle Realschule			3838	4181
+77	Volkshochschule	Rathausplatz 1	Bruckmühl	3825	4184		www.vhs-bruckmuehl.de
+0	Allgemeinarztpraxis Schauberger			3818	4192	08062 1300	http://www.praxis-schauberger.de	Mo 7:30–13:00, 16:00–18:00; Di 8:00–12:30, 17:00–20:00; Mi 8:00–12:00; Do 8:00–12:00, 17:00–19:00; Fr 7:30–13:00
 24	physiofactum	Rösnerstraße 24	Bruckmühl	3782	4279	08062 7283596	www.physiofactum.de
 0	Praxis Binder	Rösnerstraße 24a	Bruckmühl	3783	4286	08062 1331	drbinder.net
 34,33	Rückgrat	Gewerbepark BWB 13	Bruckmühl	3764	4343	08062 6983	rueckgrat-bruckmuehl.de	Mo–So 7:00–21:00
-45	TuS Bad Aibling Fireballs	Otto-Wels-Straße 10	Bad Aibling	3800	4906		http://www.fireballs.tv/index.php/home.html
-39	Veranstaltungshalle Sportpark Gebäude 305	Otto-Wels-Straße 6	Bad Aibling	3792	4914
+44				3769	4543
+39	Sporthalle Heufeld	Hans-Scheibmaier-Straße 10	Bruckmühl	3752	4610
+42	SV DJK Heufeld Tennis			3770	4611
+39	SV-DJK Heufeld			3754	4703		www.sv-djk-heufeld.de
+53	Johnny's Bowling	Carl-von-Ossietzky-Straße 1	Bad Aibling	3808	4879	08061 93 96 878	www.johnnysbowling.de	Mi 17:00–18:30; Do, Fr 17:00–1:00, Sa, So 14:00–23:00
+40	Sportpark Bad Aibling			3789	4892
+44				3803	4897
+62,40	AMC Bad Aibling Jugendcart			3778	4901
+45,40	TuS Bad Aibling Fireballs	Otto-Wels-Straße 10	Bad Aibling	3800	4906		http://www.fireballs.tv/index.php/home.html
+49	Kletterhalle Basislager	Otto-Wels-Straße 8	Bad Aibling	3796	4910	08061 939 79 55	kletterhalle-basislager.de	Mo–Fr 9:00–22:30; Sa, So, Feiertag 9:00–21:00
 24,25	Osteopathie Bergbauer	Am Oberfeld 10a	Bad Aibling	3817	4941	08061 93 95 721	osteopathie-bergbauer.de
-33,36				3867	1841
+67	Jasberg			3918	1370
+36				3867	1841
 24	MediFit	Münchner Straße 56a	Holzkirchen	3851	1947	08024 47687 20	www.medifit-holzkirchen.de	Mo–Do 7:00–21:30; Fr 7:00–18:00; Sa 7:00–16:00; Feiertag zu
 10	Internisten Holzkirchen	Münchner Straße 56a	Holzkirchen	3852	1947	08024 7589	internisten-holzkirchen.de	Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00, Fr 14:00–15:00
 19,8,15	MVZ	Münchner Straße 56a	Holzkirchen	3853	1948	08024 475 42 0	www.mvz-atrium.de	Mo–Do 8:00–18:00; Fr 8:00–16:00
@@ -237,75 +447,151 @@
 23	Atrium Gesundheitszentrum	Münchner Straße 56a	Holzkirchen	3852	1948	08024 300 40	www.radiologie-oberland.de/standorte-und-kontakt.html
 28	Dr. med. Ute Jahnke-Wunderlich	Münchner Straße 56a	Holzkirchen	3851	1949	08024 608090 0	www.doktor-wunderlich.de	Di, Do 8:30–13:00
 20	Radiologie Oberland	Münchner Straße 56a	Holzkirchen	3852	1949		www.radiologie-oberland.de	Mo, Di, Do 8:00–17:00; Mi 9:00–17:00; Fr 8:00–13:00
-1	Dr. med. dent. Angela Albrecht	Münchner Straße 56a	Holzkirchen	3850	1949	08024 4787474	http://www.zahnaerzte-holzkirchen.de/	Mo 8:00–20:00; Di–Do 8:00–18:00; Fr 8:00–17:00; Feiertag zu
+1	Dr. med. dent. Angela Albrecht	Münchner Straße 56a	Holzkirchen	3850	1949	08024 4787474	http://www.zahnaerzte-holzkirchen.de	Mo 8:00–20:00; Di–Do 8:00–18:00; Fr 8:00–17:00; Feiertag zu
 26	Ergotherapie Felzmann	Münchner Straße 56a	Holzkirchen	3850	1950	08024 49617	www.ergo-herz-hand.de	Behandlungen nach Vereinbarung - alle Kassen
+50	Sk8park Holzkirchen			3867	1953		www.holzkirchen.de/Erleben/Aktiv-in-Holzkirchen/Skatepark	Nov–Feb: 9:00–18:00; März–Okt: 9:00–21:30
 0	Gemeinschaftspraxis Dr. Gamisch & Dr. Maier	Bahnhofplatz 9	Holzkirchen	3851	1960	08024 9788488	www.aerzte-holzkirchen.de	Mo, Do 7:30–13:00, 14:30–17:30; Di 7:30–13:00, 16:30–19:00; Mi, Fr 7:30–13:00; Feiertag zu
+39	Sporthalle Gymnasium Holzkirchen/FOS	Erich-Kästner-Straße	Holzkirchen	3879	2045
+46				3880	2060
+38,44,41,46,47	Sportfreunde Föching	Fichtholz 12	Holzkirchen	3946	2227	08024 4741457	sffoeching.de
+87	Burschenverein Unterdarching-Laindern			3916	2791		www.bv-unterdarching.de
+66	Orgelzentrum			3932	2799	08024 4144	www.lampl-orgelzentrum.com
+87	Trachtenverein "Schloßbergler Valley"			3935	2802
+44				3943	3527
+45				3852	4125
+39	Sporthalle Gymnasium	Kirchdorfer Straße	Bruckmühl	3856	4126
 22	Fachklinik Bruckmühl			3891	4157
+38	Vereinsheim Skiclub Moosham			3975	392
 0	Dr. med. Wolfgang Drost	Aiblinger Straße 7	Feldkirchen-Westerham	3994	3346			Mo 8:30–12:00, 16:00–19:00; Di, Do 8:30–12:00, 16:00–18:00; Mi, Fr 8:30–13:00
 33	Mangfall Fitness	Ludwig-Erhard-Straße 1	Feldkirchen-Westerham	3960	3408		www.mangfall-fitness.de	Mo–Fr 5:30–22:00; Sa, So, Feiertag 5:30–20:00
+63	Modellflugplatz IG Himmelsstürmer			3981	4345
 55	Golfclub Schloss Maxlrain			3991	4964
 30	Annelies Wiedenbauer-Schmidt			4092	375
 24,3,17	Praxis Barbara Lehmacher	Eglinger Straße 8b	Egling	4056	388	08176 997449	www.praxis-lehmacher.com/kontakt/
+46				4147	1706
 23	Dr. Ulbrich	Dietramszeller Straße 23a	Otterfing	4069	1711	08024 5353	drulbrich.de
+73	Musikschule Müller	Bäckerleiten 15	Otterfing	4135	1729
+44				4102	1741
 1	Dr. Jörger			4081	1762
+87	Clubstation DARC Ortsverband Oberland			4058	1773
 24	Body Manual	Anderlmühle 1		4083	2812	0178 6315761	bodymanual.net
 30	Dr. med. Helga Pfalzgraf-Meyding			4082	2812
 30,28	Manuela Jerik-Geyer	Anderlmühle 15b		4070	2850		www.praxis-im-mangfalltal.de
 36				4087	3279
+39	Mangfallhalle			4055	3376
+39	KuS- Kultur und Sportzentrum	Karl-Weigl-Platz 3	Feldkirchen-Westerham	4060	3388
+45				4058	3395
 30	Institut Zandanel	Westermeyerstraße 10	Feldkirchen-Westerham	4078	3414	08063 4989010
 1	Lechl			4078	3446
+76	bake and cook academy			4085	3451	08063 9725896	www.bakeandcook.net
 23	Praxis Ulrike Sill			4099	3455
+72	Gemeindebücherei Feldkirchen	Münchener Straße 4	Feldkirchen-Westerham	4092	3464
 56	Gut Wettlkam		Wettlkam	4155	1442		www.gut-wettlkam.com
+56	Reitsportanlage Tschiesche	Münchner Straße 51	Otterfing	4160	1688		reiteninotterfing.de
+38,42	Tennisheim	Lehrer-Holl-Straße 1	Otterfing	4154	1788
+45				4157	1797
+50				4160	1797
 30,25	Heilpraxis-Altenburg, Klaus Seizl-Götzen (Heilpraktiker)	Altenburg 1f	Feldkirchen-Westerham	4171	3134	08063 9739653	www.heilpraxis-altenburg.de	Mo–Fr 8:00–19:00
-56	Reiterhof Aschbach			4189	3153	08063 9727232	http://www.wir-reiten.com/
+56	Reiterhof Aschbach			4189	3153	08063 9727232	http://www.wir-reiten.com
 55	Golfclub Mangfalltal			4186	3416		www.gc-mangfalltal.de
+64	BergTierPark Blindham		Aying	4276	3159		www.bergtierpark.de	März letzter So im Monat-Okt letzter So im Monat -1 Tag Mo–So 9:00–19:00, Okt letzter So im Monat-März letzter So im Monat -1 Tag Mo–So 10:00–18:00
 56	Lukashof			4287	4736	0162 2742717	www.reitanlage-hitaktivstall-lukashof.de
-30	Mittermaier Coaching			4259	4887	08065 9097112	http://www.liebeleben.me/
+38	MF Wolverines 05			4277	4878	0179 1507464	http://www.mf-wolverines-05.de	Mi ab 20:00
+30	Mittermaier Coaching			4259	4887	08065 9097112	http://www.liebeleben.me
 24,30	Steffen Ebert Heilpraktiker			4265	4918	08065 909377
 24	Praxis für Physiotherapie Steffen Ebert			4265	4918	08065 909377
-31	YinDi Thai Massage			4448	2846			nach Vereinbarung
+87	Heimat- und Volkstrachtenverein Mesnerbergler Arget			4423	1392
+66	Heimatmuseum Sauerlach			4370	1478		heimatmuseum-sauerlach.byseum.de	Apr–Okt: 2. So im Monat 13:00–17:00
+31	YinDi Thai Massage			4448	2846			Nach Vereinbarung
 56	Reitanlage Englhart			4390	4818	08065 9187	reitanlage-englhart.de
 56	Grand River Ranch		Tuntenhausen	4428	4917		www.grand-river-ranch.com
-39	Sporthalle Großhelfendorf	Glonner Straße 9	Aying	4456	2945
+38,41,44,59,42,48	SV Arget			4494	1679		svarget.de	Di 20:00–24:00; Do 20:00–24:00; So ab 12:30 bei Fußball–Heimspielen
+74	Männerchor Arget-Sauerlach			4494	1679
+87	Vereinsheim	Otterfinger Weg 11	Sauerlach	4494	1679
+38,60	Micheli-Schützen Lochhofen			4494	1680	08104 7708
+38,42	Vereinsheim Tennisclub SV Helfendorf	Graßer Straße 10	Aying	4463	2940
+38,60	Vereinsheim Stockschützen SV Helfendorf	Graßer Straße 10a	Aying	4461	2941
+44				4456	2949
+72	Gemeindebücherei Aying			4454	2956	08095 873475	www.buecherei-aying.de	Mo 18:00–20:00; Di 9:30–11:30, 15:00–18:00; Do 15:00–18:00; Schulferien Di 10:00–12:00, 15:00–19:00
+72	Gemeindebücherei			4529	4140			Di 18:00–18:30; So nach dem Gottesdienst
+44				4529	4141
+38,46,48,41	Sportheim	Schulweg 2	Baiern	4505	4141
+39	TSV Hohenthann-Beyharting	Angerstraße 10	Tuntenhausen	4480	4664
 33	Sportalm Schönau	Ahornweg 14	Tuntenhausen	4518	4700		www.sportalm-schoenau.de
 0	Ingrid Lorenz	Ahornweg 11a	Tuntenhausen	4508	4702
+38,60	Schützengesellschaft Gemütlichkeit Altkirchen			4613	880	08104 647540	http://www.sgg-altkirchen.de
+87	Burschenverein Altkirchen			4613	880
+56	Outlaw-Ranch			4585	2587		http://www.outlaw-ranch.de
 56	Schneiderhof		Aying	4587	3385		reitanlage-schneiderhof.de
+44				4579	3934
 23	Amanu	Raphaelweg 13	Baiern	4586	3959
+67	Ludwigshöhe			4677	146
 56	Streicher Hof	Streicherweg 1	Oberhaching	4715	647		streicher-hof.de
+56	RC Sauerlach e.V. / Reitstall Fürther			4724	1430		rc-sauerlach.de
 29	Feine Füße Ulrike Gruber	Wolfratshausener Straße 36	Sauerlach	4716	1460		feine-fuesse-podologie.de
+87	Burschenverein Sauerlach	Stauchartinger Weg 3	Sauerlach	4749	1478		www.burschenverein-sauerlach.de
+77	Volkshochschule Sauerlach	Bahnhofstraße 5	Sauerlach	4730	1528	08104 668095	www.vhs-sauerlach.de	Mo–Do 10:00–12:00, Mo 16:00–18:00
+73	Musikschule Sauerlach-Brunnthal			4697	1531	08104 1045	musikschule-sauerlach-brunnthal.de	Mo–Do 10:00–12:00
 23	Anneke Vad			4734	1533	08104 629923	www.hausarzt-sauerlach.de
 31	Maipai Thaimassage	Tegernseer Landstraße 12	Sauerlach	4703	1533	08104 646452	www.maipai-thai-massage.de	Mo–Fr 10:00–18:00; Sa 10:00–16:00; So, Feiertag zu
+72	Gemeindebücherei	Wolfratshausener Straße 2	Sauerlach	4719	1534	08104 1828	sauerlach.bibliotheca-open.de	Di 9:30–12:00; Mi, Fr 14:30–18:00; Do 14:30–19:00
 1	Dr. Annette Sauer	Münchener Straße 13	Sauerlach	4736	1535
 10	Fachinternisten Sauerlach	Tegernseer Landstraße 11	Sauerlach	4702	1540	08104 9700	www.arzt-sauerlach.de	Mo–Mi 7:30–17:00; Do, Fr 7:30–12:30
 33	speedfitness Sauerlach	Mühlweg 1	Sauerlach	4679	1615	08104 1039	www.speedfitness.de/studios/sauerlach	Mo–Fr 6:00–22:00; Sa, So, Feiertag 8:00–20:00
+52	Pétanque Cooperative Sauerlach	Hofoldinger Straße 48	Sauerlach	4708	1711		www.boule-sauerlach.de
+44				4709	2728
 1	Dr. Beiße	Münchener Straße 6	Aying	4708	2783		zahnarzt-aying.de
 33	fit+	Untere Dorfstraße 6	Aying	4731	2789		aying.fitplus-club.de	6:00–23:00
+66	Sixthof	Münchener Straße 4	Aying	4708	2795	08095 90650		So, Feiertag 13:00–17:00
 0	Dr. Kurz			4703	2814	080951245		Mo–Fr 8:00–12:00, Mo, Di 15:00–18:00, Do 15:00–19:00
+51	Mountainbikes und BMX Park			4732	4618
 1	Zahnarzt Straßlach-Dingharting	Deigstettner Straße 1a	Straßlach-Dingharting	4817	191	08170 8180	www.zahnaerzte-strasslach.de
+39	Mehrzweckhalle	Am-Otterloher-Feld 2	Sauerlach	4782	1535
+86	JuZe Sauerlach	Am-Otterloher-Feld 55	Sauerlach	4792	1572	08104 639926	www.juze-sauerlach.de	Di–Do 16:30–19:30; Fr 16:00–21:00
+50				4794	1572
+45				4792	1574
+38,60	Vereinsheim Stockalmschützen Faistenhaar			4844	2088
+38,41,35,48	Sportfreunde Aying 1948	Am Sportplatz 2	Aying	4754	2691	08095 875177
+45				4802	3654
 33	TOP-FIT			4820	3755		wsv-glonn.de/top-fit/	Mo, Do 7:00–22:00; Di–Mi 9:00–12:00, 17:00–22:00; Fr 9:00–12:00, 16:00–21:00; Sa 13:00–17:00; So 10:00–16:00
-40	Löschbecken			4756	4586		www.dv-hohenthann.de
+73	Ziach-Schui	Dorfstraße 17a	Aßling	4755	4875	08634 329976 60	www.ziach-schui.de
 55	Münchner Golf Club e.V. - Straßlach	Tölzer Straße 95	Straßlach-Dingharting	4854	3	08170 9291811	mgc-golf.de
+44				4938	1564
+38,60	Hofoldinger Stockschützen 1981	Tannenstraße 81	Brunnthal	4854	2092
+39	TSV Hofolding			4850	2103
 31	Rendevous	Weidenstraße 14	Brunnthal	4879	2125
+44				4940	2364
 40	Freibad Kastenseeon			4922	3309
 31	Krankengymnastik und Massagepraxis - Jürgen Brückner	Wiesmühlstraße 6	Glonn	4862	3623			Termin nach Vereinbarung
+38	ASV Glonn	Wiesmühlstraße 1	Glonn	4870	3627		www.asv-glonn.de
 1	Zahnwerk			4886	3638		www.zahnwerk-glonn.de
 40	Hallenbad Glonn			4860	3646			Di 17:00–21:00; Mi 16:00–21:00; Sa 15:00–19:00
+73	Musikschule Glonn			4864	3648
 24,30	Curt Regner Naturheilkunde und Physiotherapie	Steinbruchweg 3	Glonn	4888	3656			Termine nach Vereinbarung
 23	Dr. Kreutzer	Marktplatz 7	Glonn	4881	3657
-1	Dr. med. dent. Annette Seibel	Niedermairstraße 6	Glonn	4867	3663	08093 1547	www.zahnarztpraxis-dr-seibel.de	Mo–Fr offen nur nach telefonischer Terminvereinbarung; Feiertag zu
+66	Heimatmuseum			4866	3658
+1	Dr. med. dent. Annette Seibel	Niedermairstraße 6	Glonn	4867	3663	08093 1547	www.zahnarztpraxis-dr-seibel.de	Mo–Fr nur nach telefonischer Terminvereinbarung; Feiertag zu
 24	Physiotherapie Coventina	Niedermairstraße 2	Glonn	4871	3666	08093 905700		Mo–Do 8:30–19:00; Fr 8:30–13:00; Feiertag zu
-37	Well Dreams			4862	3674		http://www.well-dreams.de/
-0	Dr. med. Herbert Rauch	Lena-Christ-Straße 2a	Glonn	4884	3675			Mo–Di 8:00–11:30, 17:00–19:00; Mi, Fr 8:00–11:30, 15:00–17:00; Do offen nach Vereinbarung; Feiertag zu
-27	Praxis für Logopädie Monika Schuhmann	Lena-Christ-Straße 2b	Glonn	4885	3676			offen Termine nach Vereinbarung; Feiertag zu
+44				4904	3673
+37	Well Dreams			4862	3674		http://www.well-dreams.de
+0	Dr. med. Herbert Rauch	Lena-Christ-Straße 2a	Glonn	4884	3675			Mo–Di 8:00–11:30, 17:00–19:00; Mi, Fr 8:00–11:30, 15:00–17:00; Do nach Vereinbarung; Feiertag zu
+27	Praxis für Logopädie Monika Schuhmann	Lena-Christ-Straße 2b	Glonn	4885	3676			Termine nach Vereinbarung; Feiertag zu
 1	Dr. med. dent. Axel Wittkowski	Lena-Christ-Straße 2b	Glonn	4885	3676			Mo–Fr 8:30–12:00; Mo, Do 14:30–18:00; Di 16:30–19:30; Fr 14:30–17:00; offen Behandlungstermine nach Vereinbarung; Feiertag zu
-26	Praxis für Ergotherapie Martina Mittrup	Lena-Christ-Straße 2b	Glonn	4885	3677			offen Termine nach Vereinbarung; Feiertag zu
-75	Tanzen in Glonn	Lena-Christ-Straße 13	Glonn	4891	3680	08093 905444	http://www.tanzen-in-glonn.de/
+26	Praxis für Ergotherapie Martina Mittrup	Lena-Christ-Straße 2b	Glonn	4885	3677			Termine nach Vereinbarung; Feiertag zu
+72	Gemeindebücherei Glonn			4875	3677		marktgemeinde-glonn.de/2016/01/22/gemeindebuecherei/	So 9:30–11:30; Mi 9:30–11:30, 16:00–18:00; Fr 14:30–16:30; Feiertag zu
+75	Tanzen in Glonn	Lena-Christ-Straße 13	Glonn	4891	3680	08093 905444	http://www.tanzen-in-glonn.de
+86	Bürgersaal	Lena-Christ-Straße 13	Glonn	4891	3680
 1	Dr. Angelika Schrank	Prof.-Lebsche-Straße 16	Glonn	4867	3683		www.dr-schrank.eu	Termine nach Vereinbarung
-0	Dr. Gülberg und Dr. Dichtl	Prof.-Lebsche-Straße 23	Glonn	4869	3693			Mo–Fr 8:00–12:00; Mo, Fr 17:00–19:00; offen nach Vereinbarung; Feiertag zu
+0	Dr. Gülberg und Dr. Dichtl	Prof.-Lebsche-Straße 23	Glonn	4869	3693			Mo–Fr 8:00–12:00; Mo, Fr 17:00–19:00; nach Vereinbarung; Feiertag zu
 23	Dr. med. Bernd Mallmann			4865	3876	08093 5449
+76	Handwerkstatt		Glonn	4932	3988		www.herrmannsdorfer.de/handwerkakademie/
+67	Labyrinthberg			4946	3992
+63	MSC-Modellsportclub München Süd-Ost			4939	4350		msc-muenchen-sued-ost.de/index.php
 20	Radiologie 360°	Gewerbestraße 17	Straßlach-Dingharting	4972	94	08170 9959770	www.med360grad.de/radiologie-muenchen	Mo–Fr 8:00–19:00
 23	Dr. Schwarzl - Zentrum für ganzheitliche Medizin	Gewerbestraße 17	Straßlach-Dingharting	4972	97	08170 6603330	dr-schwarzl.de	Mo–Do 8:00–17:00; Fr 8:00–13:00
 23	Medicenter Süd	Gewerbestraße 17	Straßlach-Dingharting	4972	97	08151 1875818	medicentersued.com
 7	HNO Durga Laubinger	Gewerbestraße 17	Straßlach-Dingharting	4972	100	08170 9981231	www.hno-laubinger.de
-33	Clever fit	Gewerbestraße 5	Straßlach-Dingharting	4967	111	0162 6981615	www.clever-fit-next.com	Mo–Fr 6:00–23:00; Sa–So 9:00 - 21:00
-24,30	Praxis für physikalische Therapie und Naturheilverfahren, Lothar Pfahl	Hafnerweg 2a	Egmating	4964	2950	08095 874 60 90		nach Vereinbarung
+33	Clever fit	Gewerbestraße 5	Straßlach-Dingharting	4967	111	0162 6981615	www.clever-fit-next.com	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+24,30	Praxis für physikalische Therapie und Naturheilverfahren, Lothar Pfahl	Hafnerweg 2a	Egmating	4964	2950	08095 874 60 90		Nach Vereinbarung
+56	Reiterhof Gut Kastensee			4954	3337		www.gut-kastensee.de
+39	Vereinsgelände des ASV Glonn			4974	3599

@@ -1,0 +1,798 @@
+56	Reit- und Fahrverein Nienberge	Beerwiede 150	Münster	50	319		reitverein-nienberge.de
+39	SC-Nienberge			2	476
+39	Sportzentrum Kinderhaus	Große Wiese 30	Münster	9	1072
+45				11	1973
+46				14	1976
+40	Freibad Sportbad Sudmühle			7	1981
+39	Windhunderennbahn Münster			77	127		www.wrv-muenster.de
+66	Infozentrum	Coermühle 100	Münster	142	1391
+5	Fachklinik Hornheide			130	2093	0251 3287 0	fachklinik-hornheide.de	Immer offen
+52				227	663
+45				228	667
+56	Reit- und Fahrverein Münster-Sprakel e.V.			188	977	0251 212169	www.rv-muenster-sprakel.de
+56	Reitanlage Bölting			208	1396
+0	Hausarztpraxis An der Bever	Grevener Straße 28d	Telgte	229	2809	02504 8234	www.hausarztpraxis-am-hofkamp.de/westbevern/	Mo 7:30–12:30, 15:00–18:00; Di 8:00–12:30, 15:00–17:00; Mi 7:30–12:30; Do 8:00–12:30, 16:00–18:00; Fr 8:00–13:00
+38	Sportheim DJK Gelmer e.V.	Hakenesheide 39	Münster	256	1748
+0	Arztpraxis Terstiege	Westerheide 22	Münster	284	1755	0251 144 2874	http://www.dr-terstiege-gelmer.de	Mo 8:00–12:00, 16:00–18:00; Di 8:00–12:00, 16:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, Fr 7:30–12:00
+39	Mehrzweckhalle	Westerheide 3a	Münster	289	1758
+60	Bogenschützen Münster e.V. von 1979			283	1841
+39	SV Ems Westbevern 1923 e.V.	Sickerhook 28	Telgte	266	2405		www.sv-ems.de
+46				257	2424
+42	Tennisclub Ostbevern			333	3320
+0	Hausarztpraxis am Hofkamp	Hofkamp 1		346	3388	02532 312	hausarztpraxis-am-hofkamp.de	Mo 7:30–12:30, 15:00–18:00; Di, Do 7:45–12:30, 15:00–18:00; Mi 7:30–12:30; Fr 7:30–13:00; Sa–So zu
+66	Kutschenmuseum			338	3399
+50				315	3424
+41	Beverstadion	Überwasser		310	3428
+46				319	3433
+39	Beverhalle	Schulstraße 17		338	3453
+36				347	3483
+56	Reitanlage Bußmann			356	552		www.reitanlage-bussmann.de
+39	Sportanlage Sprakel	Im Draum 41	Münster	389	1105	0251 53557240	http://www.sc-sprakel.de
+0	Praxis Dr. Hung Vinh	Sprakeler Straße 28	Münster	389	1193			Mo, Di, Do 8:00–11:00, 16:00–18:00; Mi, Fr 8:00–11:00
+23	Dr. med. Ingeborg Göllner-Horstmann, Johannes Eiling			358	3381			Mo, Di 7:30–12:00, Mo, Di, Do 16:00–18:00, Mi 7:30–12:30, Fr 7:30–16:00, Do 7:30–19:00
+52				352	3385
+1	Dr. Lohmann	Bahnhofstraße 10		372	3391	02532 7097	zahnarzt-lohmann.de	Mo, Mi–Fr 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Sa–So zu
+23	Dr. Poßmeier, Dr. Stange und Dr. Isensee	Großer Kamp 4	Ostbevern	372	3411	02532 1011		Mo–Di, Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–12:00; Sa–So zu
+39	Ambrosius Sporthalle			355	3425
+75	Tanz-Fit	Hauptstraße 72	Ostbevern	373	3437	02532 7470	www.tanz-fit-ludwig.de
+40	BeverBad	Hanfgarten 22		360	3449	02532 1833		Mo zu; Di 6:30–8:00, 9:15–10:15, 15:00–21:00; Mi 15:00–21:00; Do 6:30–8:00, 9:15–10:15, 15:00–19:00; Fr 15:00–20:00; Sa–So 8:00–17:00
+33	medical fitness	Hanfgarten 22a		365	3450	02532 957591	medical-fitness-gruppe.de	Mo–Fr 8:00–20:00; Sa–So 9:00–13:00
+33	Bever Fit	Hauptstraße 86	Ostbevern	372	3458	02532 9647733	bever-fit.de	Mo, Mi 8:00–13:00, 15:00–22:00; Di, Do 8:00–22:00; Fr 8:00–13:00, 15:00–21:00; Feiertag, Sa, So 8:00–13:00
+53	Eastside Kegel- & Bowlingcenter	Raiffeisenstraße 27	Ostbevern	378	3591	02532 964 996	www.eastside-bowling.de	Mi–Fr 17:00–0:00; Sa 14:00–0:00; So 14:00–23:00
+46				468	3586
+44				458	3603
+54	Minigolfanlage Schloss Loburg			455	3613
+56	Schwalbenhof - Islandpferdegestüt / Reitschule			618	1307
+66	Hofmuseum Averkamp	Grevener Straße 32	Greven	628	1378	02571 53155	www.hofmuseum.de/willkommen.html
+78	Kunststall	Grevener Straße 1		615	1421
+67	Aussichtsplattform Solarpark Schwege			622	4356
+86	Kulturraum Aartal			688	1096		www.kulturraum-aartal.de
+63	Modellflugplatz MFV-Ostbevern			738	3838
+38	Vereinsheim SV Blau Weiß Schwege 1986 e.V.			743	4354		www.bw-schwege.de
+60	Schützenverein Schwege e.V.			745	4354		http://www.schuetzenverein-schwege.de
+39	Schwege			741	4370
+33	LAUFART	Wacholderweg 2	Glandorf	748	4747	05426 807097
+46				821	1181
+41	Sportplatz Schöneflieth			837	1182
+38,41	SC Greven 09	Am Sportplatz 4	Greven	838	1193	02571 952492	www.scgreven09.de
+40	Freibad Greven			821	1201
+39	MxPark			784	1972		http://www.mxpark-muenster.de
+56	Ansiba Arabians	An der Aa 3a		815	2740
+66	Museum der historischen Waschtechnik			771	2779			Mo–Sa zu; So, Feiertag 14:00–17:00
+36				796	4259
+46	Beachvolleyballplatz			825	4918
+40	Hallen- und Gartenbad	Schulstraße 11	Glandorf	817	4944
+38	Geschäftsstelle SC Glandorf von 1936 E.V.	Kölner Weg 2	Glandorf	809	4978	05426 945353	www.sc-glandorf.de	Mi 17:30–19:00
+1	Wortmann	Johannisstraße 13	Glandorf	828	4995
+10	Internistische Praxisgemeinschaft Greven	Von-Kleist-Straße 2	Greven	941	905			Mo–Fr 8:00–12:30, Mo, Di, Do 15:30–18:00
+30	Heilpraktikerin Stefanie Dahlmann			904	928		www.heilpraktikerin-dahlmann.de
+2	Gemeinschaftspraxis für Zahnmedizin und Kieferorthopädie Dres. Hillgärtner, Dr. C. Kramer	Hanseller Straße 1	Greven	925	941		www.zahnarzt-greven.de	Sprechstunde nach Vereinbarung
+29	Podologie Stübing	Nordwalder Straße 9	Greven	926	949	02571 9576127	www.podologie-stuebing.de	Mo 8:00–13:00; Di–Fr 8:00–13:00, 14:30–18:00; Mi 8:00–13:00, 14:30–20:00; Sa 9:00–13:00; Feiertag zu
+46				914	1038
+51	Dirtbahn & Pumptrack Greven			922	1054
+40,33	Hallenbad Greven	Am Hallenbad 3	Greven	906	1054	02571 2233	www.stadtwerke-greven.de/baeder
+78	Ballenlager			948	1063
+50				905	1065
+38	SV Greven 2021 e.V.	Brüggenmersch 6	Greven	879	1065		www.sv-greven.de
+24	Physiotherapie Blanke & Kaiser			947	1068
+45				897	1069
+39	Sportzentrum Emsaue			890	1072
+1	Zahnärzte Greven	Martinistraße	Greven	939	1074
+16	Praxis für Kinder- & Jugendpsychatrie Köchling	Martinistraße	Greven	939	1074		www.praxis-koechling.de
+28	Praxis für Psychotherapie Greven	Martinistraße	Greven	941	1075		www.psychotherapie-greven.de
+2	Kieferorthopädie Dr. Tina Siemon	Martinistraße	Greven	934	1099		www.sanfte-zahnspangen.de
+29	Podologie-Praxis			933	1101
+6	Augentagesklinik Greven	Winninghoff Pättken 8	Greven	925	1102	0800 3100900	www.precisevision.de/standorte/greven	Mo–Fr 7:00–13:00, 14:00–18:00; Fr 7:00–13:00
+0	Hausärztezentrum Greven			931	1103
+30	Naturheilpraxis Karin Berger			935	1103	02571 9929362	www.praxis-karinberger.de
+22	Maria-Josef-Hospital Greven	Lindenstraße 29	Greven	880	1106	02571 5020	www.maria-josef-hospital.de
+29	Podologie-Praxis Thomas Brendel			890	1107
+66	Kunstturm	Kirchstraße 1a	Greven	930	1108		www.kunstverein-greven.de	Sa–So 11:00–17:00
+3	Gemeinschaftspraxis Dres. Günther			891	1108	02571 93210	www.drguenther-greven.de	Mo–Do 8:00–18:00; Mi, Fr 8:00–14:00
+34	Yogaliebe Greven			937	1111	0151 22697270	yogaliebe-greven.de
+72	Stadtbibliothek Greven			930	1112		www.greven.net/stadtbibliothek	Di 10:00–12:00, 15:00–19:00; Mi, Fr 10:00–12:00, 15:00–18:00; Do 15:00–19:00; Sa 10:00–13:00
+31	Solija Thaimassage			935	1116	02571 5689260	www.solija-thaimassage.de	Mo–Fr 10:00–19:00; Sa 10:00–16:00
+86	Bergtreff Lebenshilfe			936	1117
+44				872	1121
+81	Repair Café Greven	Alte Münsterstraße 8	Greven	915	1126		repaircafe-greven.de	3. Mi im Monat 15:30–18:00
+6	Dr. med. Isabel Mewe			930	1127			Mo–Do 8:00–11:30, 14:30–17:00; Mi, Fr 8:00–12:00; Feiertag zu; und nach Vereinbarung
+1	Dr. H. Blümke	Marktstraße 16		929	1128
+28	Psychotherapeutische Praxis Sebastian Hanke und Oksana Birkholz	Marktstraße 16		929	1128
+1	Zahnarzt Dr. Dirk Becker			911	1130
+38,47	Handballfreunde Reckenfeld/Greven 05 e.V.	Münsterstraße 48	Greven	891	1132
+0,25	Hausarztpraxis - Dr. Hoffmann & Guth	Königstraße 4	Greven	923	1132
+0,10,25	Praxis Münsterstraße			886	1139	02571 2225	www.hausarztgreven.de	Mo 8:00–19:00; Di, Do 8:00–18:00; Mi, Fr 8:00–15:00
+39	Martini Sporthalle	Barkenstraße 12	Greven	944	1142
+5	Hautarztpraxis Greven	Königstraße 12	Greven	928	1150	02571 1388	hautaerzte-in-greven.de	Mo 8:00–12:00, 14:15–17:30; Di, Do 8:00–12:00, 14:15–18:30; Mi, Fr 8:00–12:00
+23	Dr. med. Hermann Tücking	Albachtstraße 2	Greven	928	1168
+44				895	1219
+45				894	1219
+39	Rönnehalle	Teichstraße 51	Greven	890	1234
+45				893	1271
+36				897	1280
+63	Modellfluggelände Westerode			1037	435
+44				967	1068
+31	Wen Wen Chinesische Massage			952	1069
+44				977	1086
+26	Praxis für Ergotherapie Christiane Kestermann			952	1115	025719180945	www.ergotherapie-kestermann.de
+1	Zahnmedizin Greven Dr. Sprakel & Kollegen	Saerbecker Straße 2		963	1116		www.zahnmedizin-greven.de
+37	V3 – Vennekamp	Riekestraße 10	Greven	957	1137	02571 1222	www.vennekamp-v3.de
+45				1034	1143
+50				1011	1228
+45				963	1270
+44				961	1271
+42	Sportzentrum Kroner Heide	Kroner Heide 13		958	1315
+39	Sportverein Greven 2021 e.V.	Kroner Heide	Greven	957	1316		www.sv-greven.de
+38,42	Tennisclub Rot-Weiß Greven 1903 e.V.	Kroner Heide	Greven	956	1324	02571 52191	http://tc-rotweiss.com
+44				1009	2030
+24	physiovital	Saerbecker Straße 141		1085	1115	02571 5034612	physiovital-greven.de
+33	Power Sports Greven	Am Eggenkamp 51	Greven	1080	1175	02571 7017	power-sports-muenster.de/fitnessstudio-greven/	Mo, Mi, Fr 8:30–22:00, Di, Do 8:30–12:00, 15:00–22:00, Sa–So 10:00–18:00; Feiertag Aushänge beachten
+34,33	Yoga-Shunia			1053	1196		www.yoga-shunia.de
+56	Reithalle			1115	2355
+44				1142	3523
+1	Dr. Judith Brockmann			1124	3638		www.zahnmedizin-kattenvenne.de	Mo 8:30–12:30, 14:00–17:30, Di 8:30–14:30, Mi 8:30–13:00, Do 8:30–12:30, 15:00–19:00, Fr 8:30–14:00; Feiertag, Sa, So zu
+50				1109	3669
+46				1083	3774
+66	Haus der Geschichte Reckenfeld	Lennestraße 17	Greven	1212	527		www.geschichte-reckenfeld.de
+39	Walgenbachsporthalle	Wittlerdamm 45	Greven	1208	595
+46				1223	609
+41	Sportanlage Wittlerdamm			1229	611
+24,26	Praxisgemeinschaft für Ergotherapie	Steinfurter Straße 2b		1291	497	02575 4029560	ergo-reckenfeld.de
+24	Physiotherapie Klück	Kirchplatz 1c	Greven	1294	504	02575 4023132	physiotherapie-klueck.de
+86	Bürgerhaus	Emsdettener Landstraße 2	Greven	1298	505	02571 920 937	www.greven.net/microsite/Buergerhaus/index.php
+24	Krankengymnastik Matthias Lukasiewicz	Kirchplatz 9		1300	515	02575 4023170	www.pzml.de	Mo–Do 9:00–18:00; Fr 9:00–17:00
+29	Praxis für Podologie Natalia Walter	Kirchplatz 11		1301	516	02575 9713030	podologie-walter-greven.de
+1	Zahnarztpraxis Andre Wollgien	Kirchplatz 2	Greven	1299	524	02575 970973
+66	Sachsenhof	Pentruper Mersch 5	Greven	1269	1161
+56	Reit- und Fahrverein Greven	Saerbecker Straße 188	Greven	1282	1207		www.ruf-greven.de
+67	Airport-Terrasse			1306	1916
+24	Julia Schulze Farwick			1279	2114
+38	VfL Ladbergen			1309	2251
+29	Löwe			1336	2368
+0	Dres. zu Bentheim			1330	2372
+52				1331	2376
+39	Sporthalle Auf dem Rott	Auf dem Rott 10	Ladbergen	1350	2409
+39	tranSport	Auf dem Rott 18	Ladbergen	1340	2414
+55	GC Ladbergen	Hölterweg 8	Ladbergen	1316	2741			Feiertag, Di–So 10:00–19:00
+56	Balschun Ranch	Hollingen 19	Emsdetten	1401	119		www.balschun-ranch.de
+79	Freilichtbühne Reckenfeld	Zur Freilichtbühne 36		1391	459	02575 1566	www.freilichtbuehne-reckenfeld.de
+62	Knatterdrom			1401	557	02575 2062	www.knatterdrom.de
+67	Besucherausblick			1371	1801
+24	Physioteam			1382	2355
+46				1371	2418
+44				1370	2423
+50				1369	2423
+42	Lönshalle	Lönsweg 31	Ladbergen	1445	2453	05485 9669529	www.loenshalle.de	Mo–So 7:00–22:00
+39	Sportplatz SW Lienen			1411	4858
+66	Heimatmuseum	Am Aabach 9	Ladbergen	1467	2460		http://www.jasper-hildebrand.de/besichtigungen.html	Nach Vereinbarung
+56	Reiterhof Hunsche			1517	4324		www.reiterhof-hunsche.de
+44				1550	4675
+40	Hallenfreibad Lienen	Holperdorper Straße 39	Lienen	1548	4683	05483 742 98	bwg-baeder.de/lienen/
+46				1547	4689
+0	Gemeinschaftspraxis Lienen Dr. Lahr und Dr. Wacker	Kattenvenner Straße 5	Lienen	1455	4704	05483 73830	arztpraxis-lienen.de
+52				1474	4721
+24	Sass	Hauptstraße 18	Lienen	1459	4741
+86	Jugendtreff	Friedhofstraße 4	Lienen	1457	4741
+56	Ibershoff Reitanlage	Holperdorper Straße 25	Lienen	1494	4747		www.ibershoff.eu
+45				1571	242
+46				1593	388
+40	Waldbad	Blumenstraße 131	Emsdetten	1584	397	02572 2480	www.waldbad-emsdetten.de
+52				1581	414
+54	Heinrich im Park			1578	418
+86	Kinder- und Jugendzentrum Treffpunkt 13drei	Grevener Damm 133	Emsdetten	1630	463	02572 84648	www.13drei.de
+33	Clever fit	Grevener Damm 210		1569	529	025729515697		Mo–Fr 5:00–23:00; Sa–So 7:00–21:00
+56	Reithof Elfrich	Austum 35	Emsdetten	1645	705
+67	Heinz-Rinsche-Turm			1610	1204
+64	Wildfreigehege Nöttler Berg	Westladbergen 30 a	Saerbeck	1613	1695	02574 474	www.wildfreigehege-saerbeck.de	Di–Sa 9:00–18:00; So, Feiertag 9:00–19:00; Mo zu; Dez: zu
+33	VIVA Fitness	Spatzenweg 36	Emsdetten	1651	62	02572 83202	www.vivafitness.de/viva-fitness-studios/viva-fitness-emsdetten	Sa–So 9:00–17:00; Mo–Fr 7:00–22:00
+83	Vereinsheim Telgengrund			1734	161
+26	Ergotherapie Katinka Wernsmann			1725	174		ergotherapie-wernsmann.de
+24	Benson.			1725	184		www.benson-physiotherapie.de
+1	Dr. Bolwin			1725	191
+1	Bolwin			1721	195
+38	TVE Kraftwerk	Borghorster Straße 22	Emsdetten	1725	223	02572 8773660	www.tvemsdetten.de
+38	TVE Werk II	Kolpingstraße 2	Emsdetten	1731	232
+38	TVE TurnVilla	Kolpingstraße 2	Emsdetten	1733	235	02572 8773660	www.tvemsdetten.de
+72	Stadtbibliothek			1730	249
+1	Zahnarztpraxis Julia Julius			1736	256	02572 85570	dr-julius.com
+23	Gemeinschaftspraxis Kirchstraße Dr. med. Joachim Kamp - Dr. med. Cüneyt Bilecen - Dr. …	Kirchstraße 23		1741	272	02572 2406	www.kamp-bilecen.de	Mo–Di, Do 7:30–12:30, 14:00–18:00; Mi, Fr 7:30–12:30
+23	Praxis Kamp Bilecen			1741	272	025722406	www.kamp-bilecen.de
+1	Dr. Joachim Budde			1735	274
+33	Proaktiv Ems-Sports			1735	282		proactive-ems.de/studios/emsdetten/
+86	Stroetmanns Fabrik / Bürgersaal			1718	282		www.stroetmannsfabrik.de	Mo–Fr 9:00–16:00; Feiertag zu
+1	Dr. Engelen			1737	283
+34,33	Studio Lou			1746	285		www.studio-lou.life
+7	Dr. Berning / Dr. Schmid			1720	292			Mo–Do 9:00–12:00, 14:00–17:00; Fr 9:00–12:00
+39	Ems-Halle	Friedrichstraße 4	Emsdetten	1706	296		www.stroetmannsfabrik.de/raeume/EMS-HALLE
+1	Zahnarztpraxis Emsdetten			1742	297	02572 4001	www.zahnarzt-emsdetten.de
+77	vhs Emsdetten-Greven-Saerbeck	Am Markt 9-10	Emsdetten	1739	301	02572 96037 0	www.vhs-egs.de
+1	Patrick Lohaus & Dr. Kurt Ermlich	Katthagen 6-8	Emsdetten	1738	305		www.zahnaerzte-in-emsdetten.de	Mo 9:00–13:00, 14:00–18:00; Di 8:00–13:00, 14:00–17:00; Mi 9:00–12:00, 15:00–20:00; Do 8:00–13:00, 14:00–17:00; Fr 8:00–14:00
+66	Wannenmacher Museum	Mühlenstraße 30	Emsdetten	1726	305
+66	Speicher-Museum			1723	308
+45,46				1706	309
+66	August Holländer Museum	Mühlenstraße 28	Emsdetten	1726	310
+52				1716	316
+33	Körperkern Athletik	In der Lauge 4	Emsdetten	1749	319	0160 4446993	koerperkern-athletik.de
+1	Dr. Ehrlich			1709	335	02572 1792		Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+86	JuZe	Industriestraße 1	Saerbeck	1750	1288		www.saerbeck.de/Leben-und-Wohnen/Jugendzentrum/JuZe.htm	Mo–Do 16:00–20:00; 1. und 3. So im Monat 15:00–18:00
+46				1714	1289
+40	Saerbecker Naturbadesee			1705	1294
+52				1738	1318
+0	Dr. Winter u. Dr. Möhlenkamp			1749	1324			Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00
+24	Physioteam Ute Dütsch	Marktstraße 25		1749	1325	02574 928970	ptud.de	Mo–Mi 8:00–20:00; Do 8:00–18:00; Fr 8:00–16:30; Feiertag zu
+24	P3 - Physio Praxis Probst			1735	1333	02574 4039871	p3-physiopraxis.de
+10,14,0	Dr. Feldmann	Marktstraße 14		1731	1338	02574 766	www.dr-feldmann-saerbeck.de	Mo–Do 8:00–12:00, 16:00–18:00; Mi, Fr 8:00–13:00
+72	Katholische öffentliche Bücherei	Am Kirchplatz 12	Saerbeck	1737	1351		www.st-georg-saerbeck.de/katholische-oeffentliche-buecherei/	Mo 18:30–20:00; Mi 15:00–17:00
+0	Lehmann	Am Kirchplatz 11	Saerbeck	1741	1351
+87	Heimatverein Saerbeck e.V.			1724	1355		www.heimatverein-saerbeck.de
+29	Offermann	Grevener Straße 2	Saerbeck	1730	1355	02574 8829780
+66	Kornbrennerei-Museum			1725	1355		www.heimatverein-saerbeck.de/index.php/museen/kornbrennerei-museum	So 10:30–12:30; Termin nach Vereinbarung
+1	Dr. Block			1737	1367
+45				1748	1389
+23	Dr. Struwe			1736	1395
+44				1697	1398
+48	Hermann-Berg-Sporthalle	Lindenstraße 38	Saerbeck	1748	1407
+87	Eisenbahn-Tradition e.V.	Lienener Straße 100	Lengerich	1702	3875		eisenbahn-tradition.de
+67	Steinbruch			1672	4555
+38,41	Fortuna Emsdetten e.V.	Lange Water 57	Emsdetten	1807	14	02572 89148	fortunaemsdetten.de
+60	Westumer Schützen-Gesellschaft e.V. gegründet 1713	Schüttenrode 58	Emsdetten	1813	47		www.westumer.com	Fr 18:00–22:00; So 10:30–13:00
+44				1763	120
+75	Young&Old - Tanz- und FitnessSchule	Rheiner Straße 142	Emsdetten	1836	185		www.tsc-youngandold.de
+39	Euregio-Sporthalle	Albertstraße 23	Emsdetten	1803	187
+39	Spiel- und Sporthalle Emsdetten	Stauffenbergstraße 2	Emsdetten	1817	234
+4	Kinderarzt Dr. Olaf Büchter			1773	245
+46				1800	246
+4	Kinderarzt Dr. Julius Rosenfeld	Wannenmacherstraße 24-26	Emsdetten	1781	249	025727388
+33	Power Sports Emsdetten	Diekstraße 19	Emsdetten	1826	258	02572 98543	power-sports-muenster.de/der-beste-fitnessclub-in-emsdetten/	Mo, Mi, Fr 8:30–22:00; Di, Do 8:30–12:00, 15:00–22:00; Sa–So 9:30–17:00
+0,10	Dr. Kersten Brockötter	Wannenmacherstraße 5	Emsdetten	1771	271		www.praxis-brockoetter.de	Mo–Do 8:00–12:00, Fr 8:00–13:00, Mo, Di, Do 15:00–18:00; Feiertag zu
+1	Möllers			1757	273	02572151515
+1	Markus Beike	Wannenmacherstraße 3	Emsdetten	1770	273		www.zahnarzt-beike.de
+24	Physiotherapie Dörfler			1765	275
+80	Cinetech	Bahnhofstraße 2-8		1755	302		emsdetten.cinetech.de/de
+6	Augenärzte Dr. Löwen & Dr. Hackethal	Emsstraße 25	Emsdetten	1764	303	02572 5958	www.loewen-hackethal.de
+23	Dr. Tönsmeyer			1758	305
+23	Franzmann	Bahnhofstraße 5	Emsdetten	1754	307
+1	Dr. Tentrop & Dr. Werra	In der Lauge 20	Emsdetten	1763	307	025725013
+24	hoevels physio			1762	307
+50	Skaterpark			1803	379
+34	Yogaschule Emsdetten	Im Hagenkamp 24a	Emsdetten	1765	405		http://yogaschule-emsdetten.de
+75	HK Dance Studio	Industriestraße 14	Saerbeck	1752	1237		www.hk-dancestudio.de
+44				1794	1359
+40	Freibad Saerbeck	Flothmersch 17	Saerbeck	1767	1424			Sonnenaufgang–Sonnenuntergang
+39	SC Falke Saerbeck			1755	1425
+87	Pfadfinderheim DPSG St. Georg Saerbeck e.V.			1832	1486		www.dpsg-saerbeck.de
+87	DRK Ortsverein Saerbeck	Hahnstraße 12	Saerbeck	1799	1511		www.drk-saerbeck.de
+40	Hallenbad Lengerich	In den Rietbroken 8	Lengerich	1770	3522
+46	Beachvolleyball			1774	3525
+40	Freibad Lengerich			1774	3533
+0	Wilfried Meier, allgemein Mediziner			1849	3622	05481 1023
+77	VHS			1836	3645
+39	Dreifachsporthalle	Eduard-Lagemann-Straße 1	Lengerich	1813	3650
+39	Kreissporthalle	Bahnhofstraße 109	Lengerich	1837	3671
+66	Westfälisches Feldbahnmuseum	Lienener Straße	Lengerich	1784	3749		www.eisenbahnfreunde-lengerich.de	Jun–Okt 2. So im Monat 11:00–17:00
+56	Sportpferde M&M Haunhorst	Zum Erikasee 6		1829	4837		www.haunhorst.com
+56	Balschun-Ranch			1919	23
+41	Walter-Steinkühler-Stadion			1949	105
+39	Canu-Club-Emsdetten			1879	486
+39	Mehrzweckhalle Emanuel-von-Ketteler-Grundschule			1903	523	02572 84808	www.emanuel-von-ketteler-schule.de
+56	Reitverein St. Georg			1904	1356
+67	Vogelbeobachtungshütte NSG Feuchtgebiet Saerbeck			1889	1708
+39	Kirchpattsporthalle	Kirchpatt 39	Lengerich	1938	3438
+0,6,7,1,3	GesundheitsCentrum	Tecklenburger Straße 16	Lengerich	1923	3455
+87	DRK Ortsverein Lengerich e.V.	Henry-Dunant-Weg 1	Lengerich	1921	3477	0548198801	drk-lengerich.de	Immer offen
+0,10	Anja Krömer	Kirchpatt 3	Lengerich	1921	3486	054813054720		Mo–Fr 8:00–12:00, Mo, Di, Do 15:30–17:00
+19,8	MVZ Lengerich	Kirchplatz 9	Lengerich	1898	3516	05481 98886	www.helios-gesundheit.de/ambulant/lengerich-medizinisches-versorgungszentrum-orthopaedie-und-chirurgie/
+72	Stadtbücherei Lengerich			1887	3517
+36	Generationenpark			1864	3524
+0	Dr. Lange + Freie			1885	3528		www.dr-lange-freie.de	Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–18:00
+44				1901	3533
+36				1902	3533
+86	Jugendzentrum	Bergstraße 16	Lengerich	1903	3535
+29	Podologische Fachpraxis Hoffmann	Bahnhofstraße 13	Lengerich	1883	3537
+4	Kinderarztpraxis Knippenberg & Tast			1884	3537	05481 8453945	www.kinderarzt-lengerich.de
+75	Dance ART			1881	3542		www.eversports.de/s/danceart-schule-fuer-tanz-and-tanztheater
+1		Bahnhofstraße 30	Lengerich	1877	3550
+23	Eugenie Masej			1875	3558
+51	Pumptrack Lengerich			1854	3662
+45				1855	3663
+44				1859	3669
+85	Verein für Deutsche Schäferhunde OG. Lengerich	Osnabrücker Straße 81	Lengerich	1910	3727		http://www.sv-og-lengerich.de/sites/start.htm
+56	Reitsportanlage Kasselmann			1906	4599
+38,52	PCB - Petanque-Club Blüsen			1906	4658		tc-hagenatw.de/boule/
+42	TC Hagen a.T.W.			1910	4667
+38	Vereinsheim TC Hagen a.T.W.	Am Borgberg 13	Hagen am Teutoburger Wald	1910	4669
+40	Freibad Hagen a. T.W.			1943	4699
+56	Reit- und Fahrverein Emsdetten	Am Teekotten 1	Emsdetten	1954	156		www.rufv.de
+84	Angelsportverein Emsdetten e.V.			1953	476
+67	Canyon Blick			2021	3424
+67	Ziegenhütte			2038	3426
+23	Kassenärztliche Notfallpraxis			1990	3432			Sa, So 8:00–18:00
+22	Helios Klinik Lengerich	Martin-Luther-Straße 49	Lengerich	1988	3435	05481 801 0	www.helios-gesundheit.de/kliniken/lengerich/
+33	Pardz Fitness Company	Am Kleeberg 3		1966	3463	05481 3289764	pardz.de	Mo–Fr 6:00–24:00; Sa–So 8:00–22:00
+79	Der Grüne Raum			1990	3477
+60	Bürgerschützen Lengerich 1810 e. V.	Am Kleeberg 32	Lengerich	1993	3506		bsl1810.de
+23	LWL-Klinik Lengerich			1955	3530
+67	Blick ins Münsterland			1958	3638
+46				1954	4129
+50				1980	4397
+72	Bücherei St. Mariä Himmelfahrt	Kirchstraße 3	Hagen am Teutoburger Wald	1990	4407
+0	Dr. med. Andreas Große Kracht	Görsmannstraße 2	Hagen am Teutoburger Wald	2001	4418	05405 890283
+46				1988	4726
+52	Boule-Fläche			1991	4727
+50				1986	4728
+40	Hallenbad Hagen	Im Sportzentrum 3	Hagen am Teutoburger Wald	1993	4748
+39	Sportzentrum Hagen			1993	4754
+72	Hauptbücherei Hagen-Gellenbeck	Martinistraße 9		1961	4780	0540199653	www.bibkat.de/hagen	Do, Sa 16:00–18:00; Di 9:30–11:30, 16:00–18:00
+75	Gaststätte Stock	Zum Jägerberg 2	Hagen am Teutoburger Wald	1976	4786	05401 9332		Di–Sa ab 16:00
+24,25	medbalance	Iburger Straße 4A	Hagen am Teutoburger Wald	1958	4788	05401 3391690	www.medbalance.de	Mo–Do 7:30–21:00; Fr 7:30–20:00; Sa 9:00–13:00
+78	"Ehemalige Kirche"	Martinistraße 4	Hagen am Teutoburger Wald	1969	4796
+0		Schulstraße 1	Hagen am Teutoburger Wald	1975	4805		www.cromme-partner.de
+0,4	Gemeinschaftspraxis Warnecke, Schmidt (Kinder- & Hausarzt)	Alte Straße 2	Hagen am Teutoburger Wald	1968	4820	05401 8808010	www.dr-warnecke-schmidt.de/startseite.html	Mo, Di, Do 8:00–11:30, 15:00–18:00; Mi, Fr 8:00–12:00
+56	Liebrecht			2131	2086
+67	Blick ins Münsterland 170°			2077	3174
+52				2137	3199
+67	Kleeberg			2050	3381
+36				2132	3854
+24	Physiotherapie Leeden	Rosenstraße 3	Tecklenburg	2136	3871
+33	Aktiv&Fit	Auf dem Lohesch 47	Tecklenburg	2141	3958
+86	Bürgerhaus	Theodor-Heuss-Straße 19		2086	4249
+56	Sportpferde im Brook			2203	1679		www.sportpferdeimbrook.de
+78	Kulturspeicher	Hafenstraße 14	Ibbenbüren	2226	1782	05455 960094	www.kulturspeicher-doerenthe.de
+23	Landarztpraxis Dr. Klein			2222	1808	05455 9608060	www.landarzt-dr-klein.de	Mo–Fr 8:00–12:00; Di 7:00–16:00; Do 7:00–12:00; Feiertag zu
+23	Praxis Dr. Klein	Kleeweg 2	Tecklenburg	2246	2433
+52				2243	2456
+45				2246	2459
+36				2243	2463
+40	Wassertretanlage			2242	2464
+39,38	BSV Brochterbeck	Am Sportplatz 5	Tecklenburg	2220	2494		www.bsv-brochterbeck.de
+46				2214	2500
+51	Activity Park			2213	2511
+67	Münsterlandblick			2231	2536
+63	Modellflugplatz			2214	2643
+55	Golfclub Tecklenburgerland e.V.	Wallenweg 24	Tecklenburg	2179	2810	05455 2080010	www.golfclub-tecklenburg.de
+67	Bismarckturm Tecklenburg	Am Weingarten 43d		2202	3007
+40	Klinik Bad	Bahnhofstraße 34	Tecklenburg	2169	3053
+16	Klinik Tecklenburger Land	Bahnhofstraße 32	Tecklenburg	2172	3057
+4	Susanne Möllmann	Ekenhoff 25	Tecklenburg	2234	3075
+79	Krokodiltheater	Brochterbecker Straße 7	Tecklenburg	2208	3078
+45				2191	3081
+86	Treffpunkt St. Michael			2208	3084
+44				2188	3084
+79	Freilichtbühne Tecklenburg			2194	3093	05482 220	www.freilichtspiele-tecklenburg.de
+67	Wierturm			2189	3098
+86	Kulturhaus Tecklenburg	Meesenhof 5	Tecklenburg	2189	3116		www.tecklenburger-land-tourismus.de/poi/kulturhaus-tecklenburg-1/	Je nach Veranstaltung
+31	heliotrop Steine und Wellness	Ibbenbürener Straße 11	Tecklenburg	2201	3117
+72	Stadtbücherei	Meesenhof 1	Tecklenburg	2193	3118			Di 10:00–12:00, 15:00–18:00; Mi 15:00–18:00; Do 15:00–18:00
+30	Heilpraktikerin Annegret Zaun	Ibbenbürener Straße 9	Tecklenburg	2200	3118
+52				2210	3122
+0	Arzt für Allgemeinmedizin Tobias Brinkmann	Ibbenbürener Straße 8	Tecklenburg	2202	3124
+87	Geschichts- und Heimatverein Tecklenburg von 1922	Im Grund 1	Tecklenburg	2195	3125		www.heimatverein-tecklenburg.de
+66	Puppenmuseum	Wellenberg 1	Tecklenburg	2193	3134			Sa–So 14:00–17:00
+33	Vithera Therapie und Training	Altstadtparkplatz 5	Tecklenburg	2198	3145
+39	Sportplatz Tecklenburg			2234	3149
+44				2209	3150
+30	Schirlo Heilpraktiker	Howesträßchen 2	Tecklenburg	2205	3152
+0	Arzt für Allgemeinmedizin Jens van Nahl	Pagenstraße 6	Tecklenburg	2193	3155
+1	Zahnärztin Ruth Leiße-Folsche			2173	3161
+44				2178	3163
+28	Therapiezentrum Schwartz	Pagenstraße 19c	Tecklenburg	2208	3175
+1	Zahnarzt Rüdeger Göx	Hofbauers Kamp 25	Tecklenburg	2201	3178	05482 368
+60	Bürgerschützenverein Tecklenburg			2166	3183
+54	Abenteuergolf Tecklenburg	Königstraße 4	Tecklenburg	2153	3249
+67	Leedener Berg			2155	3722
+39	Sporthalle Leeden			2150	3826
+0	Praxisgemeinschaft Leeden	Ostlandweg 4	Tecklenburg	2152	3987		www.praxis-leeden.de	Mo, Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–13:00
+1	Dr. med. dent. Markus Gierse	Ostlandweg 6	Tecklenburg	2158	3990	05481 387 44
+66	Augustaschacht	Zur Hüggelschlucht 4		2228	4886		http://www.gedenkstaetten-augustaschacht-osnabrueck.de
+67	Blick ins Münsterland			2281	2320
+67	Drachenwiese			2275	2344
+36				2345	2411
+36				2328	2452
+1	Maren Lohöfer-Sieck			2264	2496		http://www.xn--zahnarzt-lohfer-sieck-sec.de
+40	Waldfreibad Tecklenburg			2263	3078			Mai–Sep Feiertag, Mo–So 7:00–20:00
+46				2267	3086
+38,42	Tennisclub Blau Weiß Tecklenburg e.V. v. 1948	Handal 55	Tecklenburg	2262	3097
+45				2259	3102
+39	Habichtswaldstadion	Am Habichtswald 1a	Tecklenburg	2323	3936
+39	Alte Turnhalle	Schulstraße 24	Hasbergen	2348	4497
+56	Reithalle Hasbergen			2321	4508
+67	Schöne Aussicht			2270	4577
+42	Tennisplatz			2420	170
+52	Boulebahn			2424	172
+46	Beachvolleyball			2423	174
+44				2426	189
+72	Katholische Öffentliche Bücherei St. Ludgerus Elte			2414	223
+67	Vogelbeobachtungsstand			2398	1766
+58	Naturagart - Unterwasser-Park			2397	1774		www.naturagart-tauchpark.de
+58	Tauchsportanlage			2399	1777
+67	Hockendes Weib			2437	2052
+36				2372	2384
+24,16	Kinder- und Jugendpsychiatrische Praxis Dr. med. Schirmer	Wichernstraße 21	Tecklenburg	2388	3108
+52	Boule-Bahn Ledde	Schulstraße 5	Tecklenburg	2364	3216
+46	Beachvolleyballfeld Ledde	Schulstraße 5	Tecklenburg	2362	3217
+39	Sporthalle Ledde	Schulstraße 5	Tecklenburg	2357	3218
+46				2441	4448
+45	Basketballplatz am Freibad			2430	4455
+44	Tischtennisplatte am Freibad			2430	4462
+39	Neue Turnhalle	Schulstraße 18	Hasbergen	2356	4498
+46				2364	4515
+86	Bürgersaal	Tecklenburger Straße 44	Hasbergen	2431	4580			Nach Vereinbarung
+3	Frauenarztpraxis Niemeyer	Tecklenburger Straße 45	Hasbergen	2428	4585		frauenarztpraxis-niemeyer.de	Mo–Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 15:00–18:00; Feiertag zu
+42,40,53,43	Freizeitland Hasbergen	Osnabrücker Straße 49	Hasbergen	2391	4638		www.freizeitland-hasbergen.de
+1	Dr. Wehner			2369	4640
+0	Überörtliche Gemeinschaftspraxis Hasbergen-Rieste			2368	4641		www.gesundheitszentrum-hasbergen.de/hausaerztliche-gemeinschaftspraxis-hasbergen/
+33	4 fun Fitness & Beauty	Osnabrücker Straße 44	Hasbergen	2372	4649		www.fitness4fun.de	Mo–Fr 8:30–12:30, 16:00–21:00; Sa–So 10:30–14:00; Feiertag zu
+44				2376	4658
+27	WortWechsel	Osnabrücker Straße 48	Hasbergen	2382	4659	05405 8009390	wortwechsel-logopaedie.de	Nach Vereinbarung
+0	Hausärztliche Gemeinschaftspraxis Hasbergen	Osnabrücker Straße 48	Hasbergen	2382	4660		www.hausaerzte-hasbergen.de	Mo–Di 7:30–19:00, Mi 7:30–13:00, Do 7:30–19:00, Fr 7:30–17:00, Sa 9:00–11:30; Feiertag zu
+72	Kath. öffentliche Bücherei St. Josef	Kolpingstraße 3	Hasbergen	2373	4673		st-elisabeth-osnabrueck.de/gemeindeleben/buecherei-st-josef/	Mi 15:00–17:00; So 10:30–12:00; Feiertag zu
+1	Katja Wagemann	Heimatweg 9	Hasbergen	2371	4751			Mo 8:30–12:00, Mo 14:00–18:00, Di 8:30–12:00, Di 15:00–19:00, Mi 8:30–13:00, Do 8:30–12:00, Do 14:00–18:00, Fr 8:30–13:00; Feiertag zu
+44				2365	4798
+56	Riesenbeck International GmbH	Surenburg 20	Hörstel	2516	969
+56	Ludger Beerbaum Stables	Prozessionsweg 51b	Hörstel	2508	1376	05454 99656	www.ludger-beerbaum.de
+65	Freizeitpark Sommerrodelbahn			2503	2066		www.sommerrodelbahn.de
+60	Schützenverein Ledde	Widum 4		2455	3215
+67	Aussichtspunkt Widumquelle			2460	3241
+66	Amazone-Museum	Hauptstraße 15	Hasbergen	2467	4395		amazone.de/de-de/service-support/fuer-medien/pressemeldungen/aktuell/amazone-damals-und-heute-1085758
+1	H.J. Nitsche, Zahnarzt	Nordstraße 4	Hörstel	2621	1239
+0	Dr. Kramer - Arzt für Allgemeinmedizin			2602	1272
+1	Zahnarztpraxis Dr. Diekmeier	Heinrich-Niemeyer-Straße 27	Hörstel	2592	1286			Mo–Do 8:00–12:30, Mo 14:00–18:00, Di 14:00–19:00, Do 14:00–19:00; Fr 8:00–14:00, 14:30–17:00
+46				2617	1294
+29	Hembrock			2592	1294
+66	Landmaschinenmuseum			2636	1374
+56	Reitverein Ibbenbüren			2578	1983		http://www.reitverein-ibbenbueren.de
+28,16,15	LWL-Klinik Lengerich Tagesklinik Ibbenbüren	Rudolf-Diesel-Straße 16	Ibbenbüren	2612	2111	05451 93841 0	www.lwl-klinik-lengerich.de
+33	Clever fit	Gutenbergstraße 6	Ibbenbüren	2583	2166			Mo–Fr 6:00–24:00; Sa, So 8:00–21:00
+66	Motorradmuseum	Markweg 26	Ibbenbüren	2564	2281
+52				2649	2288
+39	TC Blau-Gold Ibbenbüren	An der Umfluth 75	Ibbenbüren	2641	2288
+46				2636	2297
+40	Aaseebad Ibbenbüren			2633	2306
+44				2635	2468
+33	LA Performance	Ibbenbürener Straße 76	Ibbenbüren	2613	2760
+2	Kieferorthopädische Gemeinschaftspraxis Dr. Sabine Mirsberger & Partner	Permer Straße 26	Ibbenbüren	2644	2864			Mo–Fr 8:00–12:30, 13:30–18:00
+44				2602	2887
+39	Halle am Burgweg	Burgweg 10	Ibbenbüren	2594	2891
+52				2605	2918
+46				2608	2923
+46				2607	2948
+41	Cheruskia Laggenbeck			2598	2955
+55	Golfclub Habichtswald e.V.	Industriestraße 16	Westerkappeln	2571	3720		www.golfclub-habichtswald.de
+55	Kurzplatz			2591	3765
+24		Hauptstraße 57a	Hasbergen	2572	4508	015259133780
+24	Physiotherapie Wirbelwind	Eichenkamp 2	Hasbergen	2576	4547	05405609197
+79	Gaste Garage	Dütestraße 5	Hasbergen	2642	4647		gaste-garage.de
+46	JUMP House Beach			2637	4731
+69	Trampolinpark JUMP House	Am Schürholz 6	Osnabrück	2639	4736		www.jumphouse.de/osnabrueck
+39	Ballsporthalle Hellern	Eselspatt 4	Osnabrück	2634	4836
+28	Dr. Thomas Tenk	Hofbreede 36	Osnabrück	2587	4848			Mo–Fr 9:00–12:00
+39	Racket Sport Park	Große Schulstraße 75	Osnabrück	2614	4851		www.racketsportpark.de	Mo, Fr 15:00–22:00; Di–Do 10:00–12:00, 15:00–22:00; Sa 13:00–19:00; So 10:00–20:00
+4,14,12	Praxis für Kinderheilkunde und Jugendmedizin	Große Schulstraße 75	Osnabrück	2616	4856	0541 44 11 99	kinderaerzte-hellern.de	Mo–Di, Do 8:00–17:30, Mi, Fr 8:00–13:00; Feiertag zu
+23	Dr. Möller			2612	4862
+1	Dr. Höfer			2582	4887			Mo, Di 14:45–18:30, Mo–Fr 8:15–12:00, Do 14:45–18:30, Fr 13:45–16:00
+86	Stadtteiltreff "Alte Kasse"	Kleine Schulstraße 38	Osnabrück	2590	4888		www.internationaler-bund.de/standort/211237/
+58	Octopus Dive Academy GmbH	Lengericher Landstraße 30	Osnabrück	2562	4929	017630646806	www.octopusdiveacademy.de	Mo 16:00–18:00; Di–Fr 9:00–18:00; Sa 9:00–15:00
+0	Gemeinschaftspraxis Dr. med. Wolfgang Bremer, Dr. med. Stephan Burgard			2577	4943		www.hausaerzte-hellern.de/team/dr-burgard.html	Mo–Do 7:30–11:30, Fr 7:30–13:00, Mo, Di 15:00–18:00, Do 15:00–19:00
+24	Therapie Zentrum Demuth	Lengericher Landstraße 17a-e		2576	4958	0541 442666
+1	Dr. Stölting			2571	4963
+66	Heimatmuseum Anton Hilckmann			2728	792
+0	Praxis Dr. Engelbert	Burgstraße 1	Hörstel	2725	817			Mo–Di 8:00–18:00, Mi 8:00–12:00, Do 8:00–18:00, Fr 8:00–12:00
+36				2731	824
+45				2692	874
+67	Schöne Aussicht			2695	1310
+56	E & K Sportpferde			2730	1663
+0	Gemeinschaftspraxis Dr. Gerighausen	Gravenhorster Straße 43	Ibbenbüren	2749	1998			Mo, Di, Do 7:45–19:30; Mi, Fr 7:45–14:00
+81	ibb.zone			2685	2083		freifunk-ibbenbueren.net
+39	Sporthalle Ludwig-Grundschule			2687	2100
+33	EMS-Lounge	Groner Allee 43a	Ibbenbüren	2697	2107	05451 1899686	www.ems-lounge.de/de/standorte/ibbenbueren-groner-allee	Mo–Fr 10:00–13:00, 16:00–20:00
+38,51,48	Marathon Ibbenbüren e.V.	Poststraße 15	Ibbenbüren	2745	2113		marathon-ibbenbueren.de
+0	Hausärztliche Gemeinschaftspraxis			2733	2116			Mo–Fr 8:00–12:00, Mo, Di, Fr 15:30–18:00, Do 16:30–19:00
+5	Dr.med.Annika Köster-Tentrup	Weberstraße 40-42	Ibbenbüren	2734	2116			Mo, Di 8:00–13:00, 15:00–17:30; Mi 8:00–12:30; Do 8:00–13:00, 15:00–18:00; Fr 8:00–14:00
+1	Form.Vollendet	Weberstraße 38	Ibbenbüren	2733	2116
+1	Zahnärztin Dr. med. dent. Kirstin Kampmann	Weberstraße 48	Ibbenbüren	2735	2118			Mo–Fr 8:00–12:30; Mo 14:30–18:00; Do 14:30–19:00; Fr 14:00–17:00
+19	Chirurgische Praxis Ibbenbüren	Weberstraße 32	Ibbenbüren	2732	2119	05451 9453 0	www.chirurgie-ibbenbueren.de	Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+16	Reha für Sozialpsychiatrie	Am Alten Posthof 26	Ibbenbüren	2742	2124	05481 3053378
+72	Bücherstele (Büchertausch)			2741	2127			Immer offen
+24,0,30	Heilpraktiker Physio Therapie			2745	2131	05451 13330		Mo–Fr 7:30–19:00
+80	Apollo Kino			2725	2134
+33	MedicoFirst Gesundheitszentrum	Unterer Markt 3	Ibbenbüren	2744	2137	05451 9367666	www.medicofirst.de	Mo 7:00–20:00; Di 7:00–12:00, 14:00–20:00; Mi 7:00–20:00; Do 7:00–12:00, 14:00–20:00; Fr 7:00–18:00; Sa 9:00–13:00; So zu
+31	Karma Energie Oase	Kanalstraße 17	Ibbenbüren	2748	2140	0175 5587131	www.karma-energie-oase.de
+31	Srinuan Thaimassage	Bachstraße 3	Ibbenbüren	2736	2142	05451 5429644
+33	no Limits	Krummacherstraße 21	Ibbenbüren	2743	2155	05451 5627860		Mo–Do 8:30–12:00, 15:00–20:00; Fr 8:30–18:00; Sa–So 11:00–14:00
+1	Teutodent	Weberstraße 13a		2715	2158		http://www.teutodent.de
+62	Ibb In Space	Münsterstraße 64	Ibbenbüren	2686	2165
+72	Stadtbücherei Ibbenbüren			2741	2175
+73	Städtische Musikschule			2741	2177
+77	Volkshochschule Ibbenbüren			2740	2178
+1	Ungruhe			2720	2179
+1	Zahnarztpraxis Dr. Wübbels			2747	2183
+23	PKD Nordmünsterland	Seeweg 4	Ibbenbüren	2680	2195		pkd-nordmuensterland.de
+23	Sozialmedizinischer Dienst Knappschaft-Bahn-See			2737	2207	05451 50060
+79	Bürgerhaus Ibbenbüren	Goethestraße 5a	Ibbenbüren	2749	2212
+39	Dreifachsporthalle			2747	2227
+36				2654	2332
+50	Skateranlage Aasee			2653	2337
+39	Elan Sport und Vitalzentrum	Gildestraße 5	Ibbenbüren	2732	2337
+44				2693	2349
+44				2685	2352
+39	Sporthalle Ost	Am Sportzentrum 20		2683	2359
+39	Neue Kepler Sporthalle			2696	2363
+78	Jugend Kunstschule			2677	2367
+78	Pinkpop Scheune			2676	2370
+38	Ibbenbüren Spielvereinigung 1908 e.V.	Am Sportzentrum 36	Ibbenbüren	2666	2382
+39	Stadion Ost			2675	2383
+49	Kletterwald			2660	2387
+75	Reinebolt	Wilhelmstraße 231	Ibbenbüren	2702	2402
+38	TV Ibbenbüren	Wilhelmstraße 263	Ibbenbüren	2697	2467		www.tv-ibbenbueren.de/index.html
+44				2657	2498
+0	Gemeinschaftspraxis Brömmelkamp, Dr. Zündorf, Dr. Lisk	Oranienweg 2	Ibbenbüren	2663	2842		www.gmp-laggenbeck.de	Mo, Do 8:00–12:00, 15:00–18:00; Di, Mi, Fr 8:00–12:00
+1	Zahnärztliche Gemeinschaftspraxis Dr. Tegeler + Bergmann	Freiherr-vom-Stein-Straße 22	Ibbenbüren	2669	2844			Mo 8:00–12:30, 14:30–18:30; Di 8:00–19:00; Mi 8:00–12:30; Do 8:00–12:30, 14:30–18:30; Fr 8:00–16:00
+60	Schützenverein Goldhügel e.V.			2732	2852
+1		Oranienweg 15	Ibbenbüren	2665	2869
+23	Dr.Leon	Mettinger Straße 43	Ibbenbüren	2677	2880			Mo, Do 8:00–13:00, 15:00–18:00; Di 7:00–13:00, 15:00–18:00; Mi 8:00–13:00; Fr 8:00–14:00
+44				2676	2888
+45				2675	2888
+39	Sporthalle an der Mettinger Straße			2682	2894
+46				2683	2901
+56	Reitanlage Buchenhof			2654	3262		www.buchenhof.com
+41	SC Velpe Süd von 1952 e.V.			2666	3651
+60	Schützenverein Velpe			2706	3711
+23	Praxis Dr. Behrmann & Dr. Timmerbrink	Bahnhofstraße 7a	Lotte	2747	4155
+39	Sporthalle Alt-Lotte	Jahnstraße 1	Lotte	2725	4169
+38	TUS Lotte	Jahnstraße 7		2717	4203
+33	Clever fit	Am Schürholz 5	Osnabrück	2654	4747	0541 96389263	http://clever-fit.com	Mo–Fr 4:30–23:30; Sa–So 6:00–21:00
+60	Sportschützen Rheine e.V.	Zum Hellschlag 50	Rheine	2762	140	0597170840	http://www.sportschuetzen-rheine.de
+44				2805	276
+39	Sporthalle Rodde			2811	284
+84	ASV Bevergern			2842	690
+67	Aussichtspunkt Schleuse Bevergern			2777	887
+4	Kinderarztpraxis Dr. Ch. Wiemann	Gravenhorster Straße 66b	Ibbenbüren	2756	1970
+0,25	Praxis Dr. Langenhof Dr Heinrich	Merschweg 103	Ibbenbüren	2751	1986	0545112460	www.hausarzt-ibb.de	Mo–Fr 8:30–12:30, Mo, Di, Do 15:00–17:30
+45				2770	2110
+39	Sporthalle West			2773	2110
+22	MVZ am Klinikum Ibbenbüren	Weststraße 9	Ibbenbüren	2785	2126
+22	Klinikum Ibbenbüren	Große Straße 41	Ibbenbüren	2786	2138	05451 520	www.mathias-medizin.de/leistungen-einrichtungen/einrichtungen/klinikum-ibbenbueren
+24,9	Die Sattel Kompetenz	Marktstraße 2	Ibbenbüren	2759	2149	01785058797	www.die-sattelkompetenz.de
+1		Marktstraße 2		2759	2151
+4	Matthias Freimuth			2760	2154	05451 2934		Mo–Do 8:30–12:30, 14:00–17:00; Mi, Fr 8:30–12:30
+32	Hebamme Claudia Nebendahl			2760	2155	0176 48847557	www.nebendahl-hebamme.de
+28,0	Hausarztpraxis am oberen Markt	Oberer Markt 1	Ibbenbüren	2760	2155		www.hausarzt-beckering.de	Mo–Do 8:00–13:00, 15:00–18:00; Mi, Fr 8:00–13:00
+3	Ulrike Böltner			2760	2155	05451 18008		Mo 8:00–12:00, 14:00–17:00; Di 8:00–12:00, 15:00–18:00; Mi 8:00–12:00; Do 8:00–12:00, 16:00–19:00; Fr 8:00–14:00
+28		Große Straße 34	Ibbenbüren	2785	2157
+28				2768	2163	05451 17110
+79	Quasi So Theater	Brunnenstraße 6	Ibbenbüren	2757	2165	05451 543856	www.quasiso.de
+66	Stadtmuseum Ibbenbüren			2778	2171		stadtmuseum-ibbenbueren.de	So 15:00–18:00
+40	Holsterkampbad			2795	2184
+29	Podologie Kleist			2796	2210
+39	Kreissporthalle Ibbenbüren	Nikestraße 4	Ibbenbüren	2781	2216
+44				2756	2217
+20	Radiologie Ibbenbüren	Bergstraße 1a	Ibbenbüren	2793	2222	05451 94980	radiologie-ibbenbueren.de/index.php/de/	Mo–Fr 7:00–18:00; nach Vereinbarung
+52	Kein Hundeklo			2779	2776
+39	Sporthalle Handarpe			2824	3431
+86	Jugendtreff Bansen	Honeburger Weg 2a	Lotte	2760	4129
+72	Bücherei Alt-Lotte	Bahnhofstraße 12	Lotte	2750	4154			Mo, Do 15:00–18:00
+33	Paragon Lotte	Torfkuhlenweg 1d	Lotte	2754	4155
+1	Dr. Stobias	Bahnhofstraße 17c	Lotte	2762	4169
+56	Reiterverein Osnabrück e.V.	Am Heger Holz 280	Osnabrück	2830	4962	0541 433879	www.reiterverein-osnabrueck.de
+35	Taekwon-Do Schule Hörstel	Birkenweg 15	Hörstel	2931	826		www.taekwondo-hoerstel.de
+44				2921	843
+78,66	DA Kunsthaus Kloster Gravenhorst	Klosterstraße 10	Hörstel	2870	1240		www.da-kunsthaus.de
+46				2903	1558
+23	Brakel			2948	1586
+30	Naturheilpraxis Gudrun Boße	Wersborgweg 4	Ibbenbüren	2922	2136	05451 15813	www.naturheilpraxis-bosse.de	Termine nach Vereinbarung
+0	Hausarztpraxis Ahmad Hamdan	Bockradener Straße 70	Ibbenbüren	2900	2187	05451 745888		Mo–Fr 8:00–12:30, Mo–Di, Do 14:30–17:30
+1	Zahnkompetenz Team	Bockradener Straße 68		2897	2188	0541 590930	www.zkt-ibbenbueren.de
+1	Lapinsky			2908	2215
+24	TPZ Therapie- und Präventionszentrum Ibbenbüren	Rheiner Straße 8	Ibbenbüren	2895	2250	054515021120	www.tpz-ibb.de	Mo–Do 9:00–12:00, 15:00–18:00; Feiertag zu
+44				2923	2251
+39	Sporthalle Bockraden	Eisenstraße 9	Ibbenbüren	2930	2251
+66	Knappenverein			2874	2347
+66	Traktorenmuseum	Lotter Straße 20	Westerkappeln	2876	4045		http://www.westerkappeln.de/Traktor/	Apr–Okt: Fr 14:00–18:00; Sa, So 10:00–18:00; Feiertag 10:00–18:00; nach Vereinbarung
+39	Sportanlage Atter			2910	4554
+42	SV Atter Tennis			2908	4563
+28	Gemeinschaftspraxis für Psychotherapie Löwen & Molitor	An der Landwehr 8	Osnabrück	2929	4820	0541 40770707	http://www.psychotherapie-loewen-molitor.de
+57	Tretbootverleih am Rubbenbruchsee			2893	4888
+54	Minigolfanlage Rubbenbruchsee			2917	4894	0541 9116633	minigolf-osnabrueck.de	Mo–Fr 13:30–18:30; Sa 12:30–19:00; So 10:00–19:00; Feiertag 10:00–19:00
+39	Ballsportverein Eversburg			2912	4944
+50				2950	885
+52				2952	918
+45				2958	1480
+60	St.Mauritius Schützenbruderschaft			2972	1497
+38	Schwarz-Weiß Esch	Zum Esch 30	Ibbenbüren	3000	1576
+1	Zahnarztpraxis Hügelmeyer	Zum Esch 13	Ibbenbüren	2977	1578
+30		Mettener Straße 35	Westerkappeln	2999	3398
+55	Golfclub Osnabrück-Dütetal e.V.			3018	4230		golf-duetetal.de
+44				3009	4393
+68	Badestrand Attersee			3009	4399
+44				3005	4818
+66	Baracke 35	Quebecallee 10	Osnabrück	2992	4869		http://baracke35.org	Nach Vereinbarung
+45				3000	4925
+46				3147	1601
+4	Kinderarzt			3142	2805
+0	Hausarztpraxis Sauer	Westerkappelner Straße 18	Mettingen	3148	2830	05452 93220	hausarztpraxis-sauer-mettingen.de	Mo, Do 8:00–11:30, 15:00–18:00; Di 8:00–16:00; Mi 7:00–13:00; Fr 8:00–13:00
+50				3120	2876
+33	SDA-Gym			3120	2910	0163 3860759	www.sda-gym.de
+33	b.gym	Westerkappelner Straße 62c	Mettingen	3119	2924	05452 5049401	b-gym.com
+1	Zahnarzt Henning Riße			3148	3701
+33	myDANCE Studio			3147	3701
+44				3080	3715
+40	Freibad Bullerteich			3150	3826
+46				3145	3833
+33	Viva Fitness	Vidumstraße 2	Westerkappeln	3131	3854
+39	Dreifachsporthalle Westerkappeln	Osnabrücker Straße 27	Westerkappeln	3145	3866
+86	Jugendtreff Sit-In	Westerkappelner Straße 56	Lotte	3120	4319
+0	Privatpraxis Silke-Marie Jung	Rathausplatz 1		3130	4402	05404 98300
+72	Gemeindebücherei Wersen	An der Bringenburg 5	Lotte	3084	4403	05404 9944233		Mi 15:00–18:00
+1	Düte Zahn	Westerkappelner Straße 17		3136	4403	05404 6030	duete-zahn.de	KW 1–53/2 Mo–Fr 13:30–20:30; KW 2–52/2 Mo–Fr 7:30–14:30
+33	Die Fitnessbox	Rathausplatz 2		3131	4403		die-fitnessbox.de	6:00–22:00
+23	Gemeinschaftspraxis Frank Wilmering und Ulrike Wilmering	Rathausplatz 6		3132	4415	05404 2601		Mo, Do 8:00–12:00, 15:00–17:00; Di 8:00–12:00, 16:00–17:00; Mi, Fr 8:00–12:00
+52				3129	4419
+86	Elly-Heuss-Begegnungsstätte	Amselweg 5	Lotte	3072	4779
+23	Praxis Kreitling-Thomas	Berliner Platz 2	Lotte	3051	4794
+1	die zahnärztinnen	Bergstraße 2a	Lotte	3081	4862	0541 75065 0	natalie-kuehne.de	Mo–Do 7:00–12:00, 14:00–19:00; Fr 7:00–12:00, 13:00–17:00
+46				3105	4983
+57	Sporthafen Osnabrück			3100	4995
+63	Modellflugclub Hörstel			3223	660		www.mfc-hoerstel.de
+48	Berentelg-Halle			3249	2749
+44				3240	2784
+66	Schulmuseum			3174	2797
+66	Tüöttenmuseum			3156	2802
+66	Mineralienmuseum Mettingen			3153	2805			1. Sa im Monat 15:00–18:00
+40	Hallenbad			3172	2835
+36				3176	2837
+50				3176	2837
+33	Charisma			3247	2864
+39	KvG-Sporthalle			3216	2876
+39	Tüöttensporthalle			3238	2877
+38,42	TSC-RW Mettingen			3243	2883
+39	Burgwegplatz			3212	3678
+28	Praxis für Psychotherapie und sportpsychologisches Training	Bramscher Straße 2	Westerkappeln	3165	3775	05404 9567233	http://www.psychotherapie-westerkappeln.de
+44				3197	3805
+44				3154	3820
+23	Ärztehaus	Wilkenkampstraße 1	Westerkappeln	3163	3842
+39	Königsteichplatz			3155	3865
+37	Saunapark Fasanenhof			3224	4543
+1	Frau Wolff			3232	4919
+39	Sportanlage Osnabrück-Pye			3196	4956
+39	Sporthalle Pye			3200	4957
+23	Scheufen			3328	35
+1	Dr. med. dent. Hannes-Werner Schlagkamp	Hauptstraße 15	Hörstel	3334	72	05978250	www.schlagkamp.com
+22	LWL-Therapiezentrum für Forensische Psychiatrie Münsterland	An der Startbahn 1	Hörstel	3262	393	05459 9065
+45				3273	1041
+69	Spielparadies am Herthasee	Herthaseestraße 70	Hörstel	3268	1052		spielparadies-am-hertha-see.de
+60	BSV Schlickelde	Wöstenstraße 1	Mettingen	3305	2504		www.bsv-schlickelde.de
+78	Hobo Station	Recker Straße 141	Mettingen	3296	2522	05452 509 150		Do, Fr 9:00–18:00; nach Absprache
+40	Freibad			3252	2744
+44				3283	2754
+44				3296	2814
+41	VfL Eintracht Mettingen 1921 e.V.			3252	2868
+39	Tüötten-Sportpark			3252	2873
+45				3261	2877
+63	MFC-Mettingen			3289	3154		www.mfc-mettingen.de
+38,60	BSV Zumwalde			3413	1439
+67	Förderturm Buchholz			3376	2042
+36	Trimmpark Steinbeck			3365	2115
+56	Rumlerhof	Wallenbrock 1	Westerkappeln	3407	3652	05404 6104	rumlerhof.de
+39	Sportplatz Halen			3432	4314
+38,60	Schießstand Schützenverein Halen			3442	4458
+39	Haselandhalle	Uhlandstraße 21	Wallenhorst	3430	4764
+46				3436	4766
+66	Hollager Hof	Uhlandstraße 20	Wallenhorst	3422	4769			Je nach Veranstaltung
+33	Vitalis Recke-Obersteinbeck	Kettelerstraße 2	Recke	3455	1483		www.vitalis-recke.de	Mo–Fr 8:30–22:00; Sa 12:00–16:00; So 8:30–15:00
+86	Jugendtreff "JOBI" Obersteinbeck			3464	1569
+39	Sporthalle Steinbeck			3484	1929
+72	Pfarrbürerei St. Philippus und Jacobus			3487	1949
+0	Überörtliche Gemeinschaftspraxis Scheufen, Cramer und Schröer (prakt. Ärzte)	Püttenbeckstraße 2	Recke	3499	1951
+1	Elke Braitmayer-Giers	Püttenbeckstraße 2	Recke	3498	1953
+40	Waldfreibad Steinbeck			3534	2101
+1	Zahnärzte, Dr. Sandmann + Kollegen	Hollager Straße 129	Wallenhorst	3454	4717
+0	Dr. Elisabeth Spellmann de Gomez	Hollager Straße 123	Wallenhorst	3456	4735
+40	Schwefelbad Steinbeck	Bad 40	Recke	3559	1755	05453 8155	www.schwefelbad-steinbeck.de
+66	Alte Ruthemühle	Steinbecker Straße 40	Recke	3566	2102
+63	Modellflugplatz Wallenhorst			3639	4398
+33	Fit Plus Sport- & Wellnessclub	Schwarzer See 2	Wallenhorst	3577	4805	05407 8575517	fitplusfitness.de/clubs/wallenhorst/	Mo–Fr 8:00–22:00; Sa–So 10:00–18:00
+56	Reit- und Fahrverein Hollage e.V.	Pollerweg 12	Wallenhorst	3593	4839
+45				3682	2144
+39	Sporthalle Recke			3686	2145
+39	Overberg Turnhalle			3711	2148
+40	Schwimmbad Recke			3683	2151
+86	Dio Jugendheim	Hopstener Str. 3	Recke	3697	2173
+1	Markus Leipolt	Im Winkel 2		3683	2174	05453 3254		Mo 8:00–12:00, 14:00–18:00; Di 8:00–12:00, 14:00–19:00; Mi 8:00–12:00; Do 7:00–12:00, 14:00–18:00; Fr 8:00–14:00; Sa–So, Feiertag zu
+1	Daniel Schulze	Markt 2		3691	2180			Mo–Di, Do 8:00–12:00, 14:00–18:00; Mi, Fr 8:00–12:00; Sa–So, Feiertag zu
+3	Dr. med. Bettina de Hesselle	Hauptstraße 29	Recke	3675	2192	05453 96166	praxis-de-hesselle.de	Mo 9:00–16:00; Di, Do 9:00–12:00, 17:00–19:00; Mi, Fr 9:00–12:00; Sa, So, Feiertag zu
+0,10	Dr. med. Kerstin Hackmann	Hauptstraße 31	Recke	3675	2194	05453 93080	hausarztpraxis-hackmann.info	Mo 8:00–12:00, 16:30–19:00; Di, Mi 8:00–12:00; Do 8:00–12:00, 15:30–19:00; Fr 8:00–12:00; Sa, So, Feiertag zu
+28	Marion Ifland	Hauptstraße 31	Recke	3674	2195	05453 9199300	marion-ifland.de	Termine nach Vereinbarung
+14,10	Lilia Mosnin	Hauptstraße 20	Recke	3686	2195	05453 3431		Mo, Di 9:00–16:00; Do 8:00–12:00, 15:30–17:30; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+26	Reinhard Möller	Hauptstraße 31	Recke	3675	2196	05453 932 888	ergotherapie-moeller.de	Termine nach Vereinbarung
+50				3670	2212
+86	Ev. Jugendheim: Adolf-Schlatter-Heim	Bodelschwinghstraße 3	Recke	3681	2230
+33	Era Gym	Rothertshausener Straße 18	Recke	3706	2233
+63	Modellflugplatz Achmer	Westerkappelner Straße	Bramsche	3736	4069		www.mfc-os.info
+23	Überörtliche Gemeinschaftspraxis Cramer-Reeker-Schröer			3825	959	05458 93150		Mo, Di, Do 7:00–18:00; Mi, Fr 7:00–13:00
+33	GetFit	Börnkamp 6a		3827	969	05458 792175	http://getfit-hopsten.de	Mo, Mi, Fr 14:00–0:00; Di, Do 9:00–12:00, 14:00–0:00; Sa–So 8:00–0:00
+66	Haus Nieland			3782	1028
+38,63	Osnabrücker Verein für Luftfahrt e.V.	Westerkappelner Straße 50	Bramsche	3814	4166		www.ovfl.de
+60	Schützenverein Pente von 1845 e.V.	Hollager Straße 6	Bramsche	3773	4689
+23	Scheufen,Cramer			3851	989
+39	SV Westfalia Hopsten			3890	999
+39	SC Achmer 1957 e.V.	Richteweg 34	Bramsche	3949	4285		www.sc-achmer.de
+39	Dorfgemeinschaftsanlage	Schulstraße 1	Bramsche	3940	4296
+24	Praxis für Physiotherapie Ute Menger	Kolpingstraße 23		3997	571
+46				3957	4279
+24	Gesund und Munter	Chopinstraße 26	Bramsche	4033	4618
+38,57	Kanu-Club Bramsche			4009	4812
+24	Stefan Heidbüchel	Osnabrücker Straße 12a	Bramsche	4030	4882
+57	Kanuclub Bramsche	Hafenstraße 35	Bramsche	3992	4969
+1		Bramscher Straße 10	Neuenkirchen	4145	3422
+0	Arztpraxis Attila Polat und Pinar Polat	Grünegräser Weg 13	Bramsche	4070	4730	05461 3819		Di, Mi, Fr 8:00–12:00; Mo, Do 8:00–12:00, 16:00–18:00
+48	LifeLine	Otterbreite 1	Bramsche	4051	4749
+24	Team Vital	Moltkestraße 1a	Bramsche	4119	4753			Nach telef. Vereinbarung
+61	Billard Verein BC Bramsche 88 e. V.	Lindenstraße 12	Bramsche	4129	4781
+66	Tuchmacher Museum Bramsche	Mühlenort 6	Bramsche	4051	4781	05461 94510	www.tuchmachermuseum.de/de/start	Di–So 10:00–17:00; Mo zu
+72	Stadtbücherei Bramsche	Mühlenstraße 7	Bramsche	4060	4782		www.stadtbuecherei-bramsche.de	Mo, Di, Do, Fr 14:30–18:00, Fr, Sa 10:00–12:00
+12	Pneumologische Gemeinschaftspraxis, Schlaflabor		Bramsche	4087	4790		www.lungenaerzte-os.de	Mo, Mi, Fr 8:30–12:30; Di, Do 14:00–17:00; Di 8:30–11:30
+10,0	Dr. Rößler	Münsterstraße 28	Bramsche	4093	4791	05461 4425		Mo 8:00–12:00, 17:00–19:00; Di 8:00–12:00, 16:00–19:00; Mi 8:00–13:00; Do 8:00–12:00; Fr 9:00–12:00; Sa–So, Feiertag zu
+10,14	Die Zuckerpraxis		Bramsche	4087	4791			Mo–Fr 7:30–12:00; Mo, Di, Do 14:30–18:00
+29	Medizinische Fußpflege		Bramsche	4087	4791	05461 9880684	www.podologie-ehlert.de
+31	Thaimassagestudio Bramsche			4107	4792		thaimassage-bramsche.de	Mo–Fr 10:00–19:00; Sa 10:00–16:00
+28	Tillner Wolfgang Dipl.-Psych. Praxis Für Psychotherapie	Große Straße 28	Bramsche	4101	4797	0546164868
+80	Universum Filmtheater	Große Straße 38a	Bramsche	4106	4801		www.universum-ev.de/kino
+1	Praxis Dr. Stefanie Martin	Große Straße 14	Bramsche	4089	4803	054618826890	www.dr-stefanie-martin.de	Mo, Mi 13:00–19:00; Di, Do, Fr 9:00–14:00
+1	Dr. Simon und Partner	Harfleur-Passage 3	Bramsche	4088	4811			Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–12:00
+24	Aktiv & Gesund - Gesundheitszentrum Karl-Georg Beckmann	Brückenort 9	Bramsche	4071	4814	05461 3303	www.gesundheitszentrum-beckmann.de	Mo–Fr 8:00–13:00, Mo–Do 15:00–19:00
+33	EraGym			4087	4816
+0	Arztpraxis Am Markt	Am Markt 25	Bramsche	4087	4816			Mo–Fr 8:00–13:00; Mo, Di, Do 14:00–18:00
+1	Zahnmedizin am Brückenort	Brückenort 16	Bramsche	4063	4819	05461 2221		Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–18:00
+45				4108	4821
+16,28	Praxis für Kinder- u. Jugendpsychotherapie Manuela Brückner			4068	4822	05461 9963340		Termine nach Vereinbarung
+22	Niels-Stensen-Kliniken Bramsche			4090	4861		www.niels-stensen-kliniken.de/niels-stensen-kliniken-bramsche.html
+54	Minigolf am Hasesee			4143	4920
+40	HaseBad			4145	4930
+37	Varus Therme	Malgartener Straße 49	Bramsche	4143	4932
+38	1. FCR 09 Bramsche e.V.	Jahnstraße 17	Bramsche	4089	4974
+77	vhs -Volkshochschule Osnabrücker Land	Jägerstraße 23	Bramsche	4065	4997		vhs-osland.de/ueber-uns/standorte/bramsche/
+66	Bienenmuseum			4196	1682
+1	Zahnarzt Herbert Hellweger	Lindenstraße 22	Neuenkirchen	4185	3385	054651234		Mo–Fr 8:00–12:00; Mo–Di 14:00–16:30; Do 14:00–16:30
+46				4213	3387
+36				4171	3411
+33	new life - Fitness für Frauen			4170	4755	05461 706567	www.newlife-bramsche.de
+51	Dirtpark Bramsche			4162	4952
+45				4154	4957
+38	Schießsport-Club-Schale von 1972 e.V.	Zum Wurftaubenstand 6	Hopsten	4255	979		ssc-schale.de
+39	Schießsportanlage SSC Schale			4259	986
+60	Schützenverien Voltlage-Weese			4309	2533
+67	Vogel-Beobachtungsstation Finkenfeld			4526	1726
+66	Heimatmuseum Höckel	Fürstenauer Straße 6	Voltlage	4484	2481		www.osnabruecker-land.de/erleben/heimatmuseum-hoeckel/
+40	Freibad Ueffeln	Zum Freibad 8	Bramsche	4481	3717		www.baeder-bramsche.de/de/Freibad-Ueffeln
+38,60	Schützenverein Ueffeln-Balkum e.V.			4486	3733
+38	TSV Ueffeln e.V.	Am Sportplatz 9	Bramsche	4489	3736
+66	Heimatstübchen mit Dorfmuseum			4468	3737
+50				4478	3898
+24	Ergo37	Alfhausener Straße 37	Bramsche	4467	4636	05461 882137	http://www.ergo37.de
+1	Dr. Simon und Partner	Alfhausener Straße 37	Bramsche	4465	4637	05461 7038923	www.zahnarzt-simon.de	Mo–Fr 8:00–12:00, Mo, Di, Do 15:00–18:00; und nach Vereinbarung; Sa, So, Feiertag zu
+33	Clever fit	Industriestraße 56	Bramsche	4536	4665	05461 9966890	www.clever-fit.com/de/fitnessstudio/bramsche/	Mo–Fr 6:00–23:00; Sa–So 9:00–21:00
+87	Tierschutzverein Hortus Animalis e.V.	Emskamp 21	Fürstenau	4667	1458		www.hortusanimalis.de
+38,56	Reit- und Fahrverein Merzen e.V.	Mühlenweg 13	Merzen	4846	3299		www.ruf-merzen.de
+1	Zahnärztliche Gemeinschaftspraxis	Westerholter Straße 29	Merzen	4781	3378			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–19:00
+55	Artland Golfclub	Zum Golfplatz 23	Ankum	4809	3802		artland-golf.de
+66	Naturschutz- und Bildungszentrum Alfsee	Am Bootshafen 2	Rieste	4848	4781			Di–Sa 10:00–17:00; So 10:00–18:00
+54	Minigolf			4847	4785
+65	Irrgarten			4770	4900		www.irrgarten-alfsee.de	Abhängig vom Wetter
+64	Archehof Alfsee			4786	4916
+69	Bullermeck Alfsee	Barlager Straße 11		4832	4951		www.bullermeck-alfsee.de	15:00–19:00; Schulferien, Sa–So 10:00–14:00 Weihnachten und Sylvester geschlossen
+56	Ponyreiten Bernhard Lindemann			4824	4984
+0	Gemeinschaftspraxis Dr. med. Stefan Arztpraxis	Kirchwallstraße 2	Freren	4856	457	05902 13 33
+46				4875	488
+40	Hallenbad Freren	Lünsfelder Straße 21b	Freren	4872	495		www.freren.app/hallenbad
+50				4867	498
+68,39	Alfsee StrandArena			4888	4889	05464 91013	http://www.strandarena.de	Mai–Jun 13:00–18:00; Jul–Aug 10:00–18:00; Ostern -1 KW–Ostern 1 KW 13:00–18:00; 1.–15. Sep 13:00–18:00
+70	Alfsee Escape Room			4863	4890		alfsee-escape.de	Termine online vereinbahren
+69	Kuddel-Muddel-Land			4860	4893			1. März–31. Okt Feiertag, Di–Sa 10:00–12:00; Schulferien, Di–Sa 9:30–12:00, ab 14:00 offen Animationsprogramm
+62	Kart am Alfsee	Westerfeldstraße 73	Rieste	4912	4895		www.kart-am-alfsee.de
+54	Minigolf Strandarena.de			4871	4908
+69	Minigolf			4867	4909
+46	Beach Volleyball			4864	4913
+37	Alfen Saunaland	Am Campingplatz 10	Rieste	4858	4919	05464 9212 24	www.alfen-saunaland.de	Mo–Fr 14:00–22:00; Sa 14:00–24:00; So 14:00–22:00; Feiertag 12:00–22:00
+45				4899	4921
+60	Schützenhalle - Schützenverein Plaggenschale - Döllinghausen	Alte Schulstraße 4	Merzen	4955	2829
+87	Biologische Station Haseniederung e. V.	Alfseestraße 291	Alfhausen	4970	4716		haseniederung.de

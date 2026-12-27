@@ -1,0 +1,822 @@
+44				37	2250
+56	Josef-Diebels-Reithalle	Koetherdyck 26	Issum	20	4350
+46				14	4356
+39	Platzanlage Kötherdyck (SV 1919 Sevelen)			6	4368
+56	Reithalle			135	2211
+36				107	3159
+36				136	3159
+4	Kinderarzt am Nierspark	Am Nierspark 6c	Geldern	146	3161		www.kinderarztgeldern.de
+75	8COUNTS - Studio für Ballett, Tanz & Sport	Bahnhofstraße 26	Geldern	149	3197
+19	Martin Linzmaier	Am Bückelewall 100	Geldern	150	3204
+8	Dr. med. Daniel Schwarze	Am Bückelewall 100	Geldern	150	3204
+0,30	Dr. med. Ruth Spickmann	Am Bückelewall 92	Geldern	149	3213
+39	GSV-Geldern 09/34 e.V.			124	3214
+1	kinderZAHNwelt	Am Nierspark 55b	Geldern	85	3228	02831 1323721	www.kinder-zahn-welt.de	Mo–Do 8:00–18:00; Fr 8:00–17:00
+39	Gelderlandstadion			99	3278
+42	Tennishalle Geldern Veert	Gerhart-Hauptmann-Straße 17	Geldern	228	3013	02831 132547
+3	Dr.(TR) Serhat Aker	Beurskensweg 3	Geldern	195	3102
+28	Herr Dipl.-Psych. Hendrik Heetfeld	Am Rodenbusch 21	Geldern	224	3134
+23	Institut für Pathologie und Zytologie Niederhhein	Mühlenweg 12	Geldern	185	3170
+0	Herr Dr. med. Dietmar Schoppmann	Mühlenweg 13a	Geldern	182	3177
+10	Herr Heinz-Leo Hellmann	Mühlenweg 13a	Geldern	182	3178
+1	Zahnarztpraxis Ralph Kohl	An der Bleiche 1	Geldern	200	3186		www.zahnarztpraxis-geldern.de
+38,42	Tennisclub Grün-Weiss Geldern 1950 im Verein EINTRACHT e.V. 1848			212	3195
+38,42	Tennisclub Grün-Weiss Geldern im Verein Eintracht e.V.	An der Bleiche 10	Geldern	214	3196	02831 6179	www.tennisclub-geldern.de
+3	Frau Barbara van der Meer	Westwall 4d	Geldern	167	3203
+28	Frau Dipl. Psych. Ina Geusen	Harttor 2	Geldern	198	3203
+6	Praxis Klinik Augenarzt Xanten	Westwall 4d	Geldern	168	3203
+28	Herr Dipl.-Psych. Christoph Kühne	Harttor 2	Geldern	198	3203
+73	Musikschule Daniela Weber	Am Treppchen 20	Geldern	187	3205	0173 2623164		Mo–Fr 9:00–20:00
+72	Katholische Öffentliche Bibliothek Sankt Maria Magdalena	Kirchplatz 2	Geldern	175	3207		www.buecherei-geldern.de	Mo 14:00–18:00; Di 9:00–18:00; Do 14:00–19:00; Fr 9:00–13:00; Sa 9:30–12:30; Mi zu
+23	Dr. med. Volker-Rüdiger Pauly	Bahnhofstraße 19	Geldern	156	3210
+39	Franziskus Sporthalle	Haagscher Weg 28	Geldern	218	3212
+17,30	Herr Dr. med. Wolfram Klappoth	Markt 36	Geldern	171	3215			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–16:00
+31	Thaimassage Meeklin	Bahnhofstraße 3	Geldern	166	3215		www.thaimassage-meeklin.de	Mo–Fr 10:00–19:00; Sa 10:00–17:00; So, Feiertag zu
+4	Kinderarzt Dr. med. Kai Mertins, Rüdiger Liehr	An der Insel 13	Geldern	209	3225
+73	Musikschule Plug&Play	Südwall 25	Geldern	155	3227		http://www.plugandplay-geldern.de
+86	Jugendzentrum Checkpiont Geldern	Kapuzinerstraße 34	Geldern	172	3250
+77	Volkshochschule Gelderland	Kapuzinerstraße 34	Geldern	173	3250		www.vhs-gelderland.de
+0	Frau Dr. med. Anne Franken-Ruhs	Südwall 6	Geldern	151	3256
+0	Frau Marina Müller	Südwall 6	Geldern	151	3256
+10	Frau Olga Barduk	Südwall 6	Geldern	151	3256
+10,13	Herr Dr. med. Markus Michaelis	Südwall 6	Geldern	151	3256
+0	Herr Dr. med. Arne Kleinstäuber	Südwall 6	Geldern	151	3257
+10	Herr Dr. med. Reinhard Raddant	Südwall 6	Geldern	151	3257
+80	Herzog Theater	Gelderstraße 25	Geldern	158	3258	02831 5700	www.herzogtheater.de	Mo–Fr ab 16:00; Sa ab 13:30; So ab 11:30
+0	MVZ Dr. Herdemann	Nordwall 59	Geldern	195	3266
+0	Frau Gabriele Schlüter	Nordwall 59	Geldern	195	3266
+28	Frau Dipl.-Psych. Vera Schumann	Nordwall 59	Geldern	195	3266
+28	Frau Anna Weiss	Nordwall 59	Geldern	195	3266
+23	Herr Dr. med. Dr. med. dent. Julian Bergmann und Herr Dr. med. Dr. med. dent. Christian …	Ostwall 30	Geldern	166	3270
+3	Herr Dirk List	Issumer Tor 25	Geldern	193	3286
+40	Parkbad Gelderland			170	3294
+10	Frau Kathrin zur Heiden	Issumer Tor 45a	Geldern	196	3295
+6	Frau Swetlana Reich	Issumer Tor 45a	Geldern	195	3295
+28	Herr Dipl.-Psych. Klaus Lehnen	Issumer Tor 45a	Geldern	195	3295
+45				163	3315
+50	Skatepark			151	3316
+7	Herr Dr. med. Stefan Pingsten	Stauffenbergstraße 1	Geldern	196	3327			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–16:00
+73	Musikschulen des Kreises Kleve e.V.-	Weseler Straße 7	Geldern	203	3331		www.kms-kleve.de
+39	Schulsporthalle	Friedrich-Nettesheim-Weg 8	Geldern	178	3331
+46	Dreifachturnhalle An der Pariser Bahn	Pariser Bahn 5	Geldern	164	3336
+75	Linden Stuben	Stauffenbergstraße 37	Geldern	180	3355
+39	Schulsporthalle			182	3361
+40	Schulschwimmhalle	Köln-Mindener-Bahn 3	Geldern	180	3362
+34,33	Yoga Oase Geldern	Am Geesthof 4	Geldern	217	3373	02831 88222	www.yoga-oase-geldern.de
+10	Herr Philipp Hachmann	Vernumer Straße 27	Geldern	167	3409
+10,11	Herr Doctor medic Aliasghar Eskandari	Vernumer Straße 27	Geldern	168	3409
+0	Herr Dr. (H) Dr. med. (NL) Martin Kissi	Rosenweg 36	Geldern	167	3418
+73	Musikschule Weber	Am Pannofen	Geldern	186	3484	0173 2623164
+33	Clever fit	Weseler Straße 162	Geldern	228	3502
+28	Herr Dipl.-Psych. Peter Kreutz	Veerter Dorfstraße 78	Geldern	273	2863
+28	Frau Dipl.-Psych. Anika Weymanns	Veerter Dorfstraße 78	Geldern	273	2863
+1	Dr. Biermann und Dr. Hilgers			262	2985
+0,30,28	Dr. Heinz Beckers	Brigittenstraße 14	Geldern	257	2990
+0	Hausärztliche Gemeinschaftspraxis	Grunewaldstraße 14	Geldern	266	3000
+55	Golfclub Schloss Haag e.V.			337	3240
+19	Herr Prof. Dr. med. Dieter Rixen	Clemensstraße 4	Geldern	287	3259
+16,15	Herr Dr. med. Peter Asmus	Clemensstraße 4	Geldern	287	3259
+15	Herr Norbert Haardt	Clemensstraße 4	Geldern	287	3259
+4	Frau Dr. med. Anja Lawrenz	Clemensstraße 4	Geldern	287	3259
+23	Frau Melanie Schulz-Vanheyden	Clemensstraße 4	Geldern	287	3259
+4	Herr Dr. med. Stephan Dreher	Clemensstraße 4	Geldern	287	3259
+20	Frau Dr. med. Anja Schlieck	Clemensstraße 6	Geldern	287	3268
+23	Herr Reinhard Wilden	Clemensstraße 6	Geldern	287	3268
+10,11	Herr Dr. med. Franz Kalscheur	Clemensstraße 6	Geldern	287	3268
+4	Herr Dr. med. Karsten Thiel	Clemensstraße 6	Geldern	287	3268
+4	Frau Susanne Schade	Clemensstraße 6	Geldern	287	3268
+10	Herr Dr. med. Kerem Bulut	Clemensstraße 6	Geldern	287	3268
+3	Herr Dr. med. Volker Hoffmann	Clemensstraße 12	Geldern	296	3270
+22	St.-Clemens-Hospital	Clemensstraße 6	Geldern	282	3273		www.clemens-hospital.de
+45				306	3274
+23	Gelderland-Klinik	Clemensstraße 10	Geldern	297	3278		www.gelderlandklinik.de
+44				302	3285
+1	Marc Besser Zahnarztpraxis	Gelderner Straße 101	Issum	321	4175
+16	Frau Lucia Pieper	Gelderner Straße 45	Issum	335	4223
+72	Bücherei Issum			348	4241		evangelischekircheissum.de/buecherei/	Mo 16:30–18:30; Di 17:00–18:30; Do 10:00–11:00, 17:00–18:30; 1. So im Monat 10:30–11:30
+1	Zahnarztpraxis Susanne Schmitz-Eckold	Gelderner Straße 21	Issum	341	4244	02835 440115	www.schmitz-susanne.de
+7	Herr Dr. med. Nils Hasley	Rosenstraße 7	Issum	336	4246
+1	Privatpraxis Dr. Wolfgang Fischöder	Kapellener Straße 4	Issum	350	4257
+66	Histörchen			346	4264
+39	Sandgrube			338	4278
+42	Tennishalle			346	4308
+50	Skateranlage			349	4309
+55	Golfclub Issum-Niederrhein e.V.			321	4569
+44				358	2424
+86	Jugendheim Lüllingen	Rochusweg 1a	Geldern	360	2424
+66	Herrlichkeitsmühle	Mühlenstraße	Issum	380	4200			April - September Sonntags 14–17 Uhr
+1	Dr. E. Angenlahr Zahnarztpraxis	Wiesenweg 10	Issum	390	4211
+36				386	4240			Immer offen
+52	Boule Platz			384	4244
+66	Ehemalige Synagoge	Kapellener Straße 30a	Issum	362	4248		www.issum.de/de/inhalt/synagoge/
+86	Jugendbegegnungsstätte der Gemeinde Issum	Herrlichkeit 5	Issum	350	4273
+28	Frau Dipl.-Psych. Silke Kaba	Weseler Straße 16	Issum	356	4283
+10	Herr Heinz-Leo Hellmann	Weseler Straße 16	Issum	357	4284
+0	Herr Matthias Halaczinsky	Weseler Straße 16	Issum	357	4284
+28	Frau Dr. rer. nat. Bianca Topic	Weseler Straße 16	Issum	357	4284
+23	Wohlfühlhaus 1.0	Weseler Straße 16	Issum	356	4284
+33	Fitness & Wohlfühlen	Vogt-von-Belle-Platz 6	Issum	355	4286
+10	Herr Dirk Willwohl	Weseler Straße 25	Issum	365	4287			Mo–Fr 8:00–12:00, Mo, Do 17:00–19:00, Di 15:00–17:00
+23	Wohlfühlhaus 2.0	Vogt-von-Belle-Platz 6	Issum	353	4288
+19	MVZ MediaVita - Praxis für Chirurgie Issum	Vogt-von-Belle-Platz 6	Issum	354	4288
+42	Tennis Platz			351	4294
+39	Sporthalle Vogt-von-Belle Platz	Vogt-von-Belle-Platz 12	Issum	350	4304
+45				356	4311
+86	Jugendheim Issum	Vogt-von-Belle-Platz 11	Issum	354	4311
+39	Sporthalle am Tapp	Am Tapp 16	Issum	380	4342
+41	DJK Sportpark Twisteden			515	2069
+41	Sonnenhügel Hoensberg			527	2071
+54	Minigolfplatz Twisteden			521	2093		www.heimatverein-twisteden.de
+23	Herr Dr. med. Detlef Brunkhorst	Hoensbergweg 12	Kevelaer	539	2098
+0	Facharzt für Allgemeinmedizin Starke	Dorfplatz 2	Kevelaer	540	2116
+44				539	2116
+72	Die Bücherei Twisteden	Quirinusstraße 20	Kevelaer	530	2117
+66	Twester Höckskes Hüss	Kuhstraße 14	Kevelaer	549	2126
+44				512	2166
+67	Airport Power-Tower			573	1999
+64	Affeninsel			570	2025
+46				576	2044
+65	Irrland	Am Scheidweg 1-5	Kevelaer	565	2053		www.irrland.de
+62	Geschicklichkeits-Kartbahn			568	2089
+41	KSV Kevelaer			694	2345
+44				684	2439
+44				700	2489
+44				710	2517
+36				746	2525
+0,28	Herr Dr. med. Lic. Johannes Horlemann	Grünstraße 25	Kevelaer	708	2893	02832 976070		Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+0	Frau Dr. med. Christa Austermann	Grünstraße 25	Kevelaer	708	2893			Mo–Fr 8:00–18:00
+10	Herr Dr. med. Wolfgang Ruhs	Grünstraße 25	Kevelaer	707	2893			Mo, Di, Do 8:00–18:00; Mi, Fr 8:00–12:00
+72	Katholische öffentliche Bücherei St. Petrus Wetten	Pastoratsweg 17	Kevelaer	680	2937			Mi 16:00–17:30; So 10:29–12:00
+39	Union Wetten			689	2980
+50	Skatepark			678	3607
+38	Vereinshaus Arminia & MV Concordia			685	3608
+42	Tennisplatz			671	3608
+39	Arminia Kapellen-Hamb			681	3617
+86	Jugendheim Pfadikeller Kapellen	Kapellener Markt 3	Geldern	712	3639
+39	Sporthalle	Am Steeg 40	Geldern	700	3676
+44				847	2306
+39	Hülspark-Stadion			797	2338
+39	Dreifach Turnhalle	Hüls 9	Kevelaer	792	2346
+36	Mehrgenerationen-Fitnessparcour			780	2348			Immer offen
+40	Hallenbad Kevelaer			786	2348
+46				781	2353
+44				815	2356
+45				804	2361
+52				776	2362
+50	Skatepark Kevelaer			804	2368
+15,17	MVZ Karl Leisner - Praxis für Neurologie	Hüls 21	Kevelaer	774	2374
+1,2	Paeßens Zahnwelten	Hüls 21	Kevelaer	775	2376	02832 896810	www.dr-paessens.de	Mo–Do 8:00–18:30, Fr 8:00–17:00, Sa 8:00–13:00
+44				819	2391
+10	Herr Wolfgang Reul	Venloer Straße 71	Kevelaer	813	2421
+0	Frau Dr. med. Julia Mann	Venloer Straße 111	Kevelaer	805	2437
+72	Petrus-Canisius-Bücherei		Kevelaer	832	2439			Mo–Mi, Sa 15:00–17:00; Do 15:00–19:00; Fr, So zu
+28,16	Frau Dipl.-Psych. Karin Hirneis	Römerstraße 2a	Kevelaer	800	2447
+6	Augenarztpraxis Fackeldey und Simon	Busmannstraße 64	Kevelaer	812	2448			Mo, Mi–Fr 8:00–13:00
+30,0	Frau Angelika Klein	Busmannstraße 68	Kevelaer	810	2449
+7	Dr. med. Marie-Christine Stapper	Busmannstraße 68	Kevelaer	810	2450			Mo–Fr 8:00–13:00, Mo, Do 14:00–17:00
+66	Niederrheinisches Museum für Volkskunde und Kulturgeschichte			834	2454	02832 95410	www.niederrheinisches-museum-kevelaer.de	Di–So 11:00–17:00; Mo zu
+1	Zahnarztpraxis Dr. Med. Dent. Michael Möser	Marktstraße 31	Kevelaer	811	2460	02832 2506		Termin nach Vereinbarung
+79	Konzert- und Bühnenhaus der Wallfahrtsstadt Kevelaer	Bury St. Edmunds-Straße 5	Kevelaer	806	2477		kevelaer-tourismus.de/konzert-und-bu%cc%88hnenhaus/
+4	Zengin Perihan Fachärztin für Kinder- und Jugendmedizin	Marienstraße 4	Kevelaer	839	2481
+1	Maria Köhler			832	2482		www.praxis-koehler.net	Mo–Do 9:00–12:00, Mo, Di, Do 15:00–18:30; Fr 9:00–13:00; Feiertag, Sa, So zu
+22	Marienhospital			845	2497	02832100
+3	Frau Dr. med. Ulrike Schürmann	Feldstraße 30	Kevelaer	828	2536
+8	Orthopädie Jantze	Feldstraße 30	Kevelaer	828	2537			Mo, Di, Mi, Fr 8:30–12:00; Do 15:00–18:30; Feiertag zu
+1	Klaus-Dieter Kommol			774	2544
+3	Herr Dr. med. Klaus Burggraf und Frau Anke Plümpe-Burggraf	Alte Heerstraße 28	Kevelaer	754	2547
+39	Selbstverteidigung Niederrhein	Hoogeweg 132	Kevelaer	831	2607
+28	Frau Dipl.-Psych. Gertrud Stelkens	Gewerbering 37	Kevelaer	793	2645
+52				759	4703
+66	Royal Air Force Museum Laarbruch-Weeze	Flughafen-Ring 6	Weeze	946	1627		www.laarbruch-museum.net	Mi, Sa, So 14:00–17:00; Gruppen nach Vereinbarung
+39	SV RW Germania Wemb 1964 e.V.			870	1677
+36				879	1769
+86	Jugendheim Heilig Kreuz Weeze-Wemb der KKG Cyriakus Weeze	Auf der Schanz 57	Weeze	862	1772
+86	Bürgerhaus Wemb	Auf der Schanz 47	Weeze	874	1773
+29	Studio25	Weezer Straße 112	Kevelaer	902	2391
+0	Herr Roland Lautner	Alte Weezer Straße 17	Kevelaer	871	2406
+5	Hautarztpraxis Thiede	Egmontstraße 2b	Kevelaer	851	2407			Mo–Fr 8:00–12:00, Mo, Do 14:00–18:00, Di 16:00–20:00; Sa, So, Feiertag zu
+1	Zahnzentrum Dr. Schmitt			856	2408	02832 7717	http://www.zahnzentrum-kevelaer.de	Mo–Fr 8:00–12:00, Mo, Di 14:00–17:00, Mi, Do 14:00–19:00, Fr 13:00–17:00; Sa, So, Feiertag zu
+5	Dr. med. Rainer Thiede			852	2408			Mo–Fr 8:00–12:00, Mo, Do 14:00–18:00, Di 16:00–20:00; Sa, So, Feiertag zu
+40	Freibad Kevelaer			873	2475			Mo–Sa 10:00–20:00
+10,12	Herr Dr. med. Gerhard Werner	Schravelen 14	Kevelaer	900	2536
+54	Minigolfanlage - Grüner Weg - Ons Derp	Grüner Weg 25	Kevelaer	948	2850		onsderp.de
+56	Reiterverein Graf Haeseler Sonsbeck Labbeck 1913 e.V.			901	3893
+63	Rasenracer e.V.			941	4384
+0	Herr Dipl.-Sportl. Detlef Blume	Kevelaerer Straße 28	Kevelaer	989	2840
+0	Praxis Neuer Markt	Neuer Markt 10a	Kevelaer	970	2857
+28	Praxis für Psychotherapie	Marktstraße 10	Kevelaer	973	2872			Nur nach Vereinbarung
+72	Die Bücherei Winnekendonk	Marktstraße 32	Kevelaer	969	2886
+39	Turnhalle			987	2899
+41	Viktoria Sportpark			1005	2948
+56	Pferdebetrieb Daelshof	Schravelner Straße 8	Kevelaer	1081	2478
+72	Gemeindebücherei			1077	3763
+1	Dr. Lutz Noack			1116	3763
+39	SV Borussia Veen 1920 e.V.			1116	4596
+86	Bürgerhaus Weeze	Vittinghoff-Schell-Park 1	Weeze	1250	1977	02837 6637200	www.buergerhaus-weeze.de
+45	Basketballplatz Alte Heerstraße			1193	2062
+41,33	Relax Fitness & Sports	Katharinenstraße 1	Weeze	1240	2075	02837 963505	http://www.fitness-relax-weeze.de
+62	GPN Grand-Prix-Niederrhein	Industriestraße 23-25	Weeze	1236	2100	02837 95105	www.grand-prix-niederrhein.com
+66	Traktorenmuseum Pauenhof			1177	3533	02838 2271	http://www.traktorenmuseum-pauenhof.de	Di–So, Feiertag 10:00–18:00
+67	Aussichtsturm Sonsbeck			1246	3845
+66	Heimatmuseum Veen			1151	4561	02802 947122	http://www.hausderveenergeschichte.de
+86	Jugendtreff Weezer Wellenbrecher	Vittinghoff-Schell-Park 2	Weeze	1254	1970
+57	GeccoTours Bootsverleih	Wasserstraße 50	Weeze	1292	1993	02821 896120
+72	Öffentliche Bücherei St. Cyriakus	Kirchplatz 8	Weeze	1278	2006	02837 7159		Mo 9:00–11:00; Di 15:00–18:00; Mi 15:00–19:00; Fr, 2., 4. und 5. So im Monat 10:00–12:30
+86	Katholische Kirchengemeinde St. Cyriakus			1280	2009		http://st-cyriakus-weeze.de
+39	August-Janssen-Sportzentrum			1330	2024
+64	Tierpark Weeze	Hertefeld 4	Weeze	1290	2040	0172 2883923	tierparkweeze.de	Mo–So 9:00–16:30
+56	RV Graf von Schmettow Weeze	Vorselaer 2	Weeze	1321	2049
+39	Sportplatz Kervenheim	Et Everdonk 1	Kevelaer	1298	2738
+50				1300	2752
+44				1295	2761
+72	Die Bücherei Kervenheim	Wallstraße 11	Kevelaer	1321	2764	02825 100915	www.antonius-kevelaer.de/einrichtungen-der-pfarrgemeinde/buechereien/	So 8:00–11:30, 3. Di im Monat 8:00–11:30
+72	Kath. öffentl. Bücherei			1329	2777			So 10:00–12:00
+39	SV Viktoria Birten 1925 e.V.			1254	4908		www.viktoria-birten.de
+22	Sankt Josef-Hospital			1431	4520		www.sankt-josef-hospital.de
+46				1528	1167
+56	Maashof			1512	2994		http://reitanlage-maashof.de
+86	TOT Heim Hl. Familie Uedemerbruch der KKG St. Franziskus	Dorf 12	Uedem	1525	3255
+72	Kath. Bücherei Uedemerbruch	Dorf 12	Uedem	1525	3256
+41	DJK Labbeck-Uedemerbruch			1479	3786
+60	Jagdschieß-Center	Küvenkamp 24	Xanten	1549	4319
+33	Fitness Arena Xanten	Sonsbecker Straße 55	Xanten	1516	4323	02801 9839663	http://fitness-arena-xanten.de	Mo 7:00–22:00; Di 9:00–22:00; Mi 7:00–22:00; Do–Fr 9:00–22:00; Sa–So 9:00–16:00
+75	Tanzwerkstatt Dom-Musikschule	Sonsbecker Straße 42	Xanten	1530	4348
+1	Dr. Susanne Goebel-Langen			1530	4452
+1	Dr. med. Dr. med. dent. Michael Langen			1530	4452
+37	WellnessOase Xanten			1546	4643	028 01 73 80 488	www.wellnessoase-xanten.de	Mo–So 9:00–12:00, 15:00–19:00
+60	KKS Xanten e.V.	Fürstenberg 9a	Xanten	1535	4675		kks-xanten.de
+50				1550	1196
+39	Viktoria Goch Sportplatz			1649	1680
+66	Villa Lichtbogen	Dorf 52		1558	3249
+56	Zucht- und Pensionsstall Stefan Miß			1624	4108	02801 705050	www.stefanmiss.de
+40	Schul- und Sportbad Xanten	Heinrich-Lensing-Straße 5	Xanten	1569	4479
+39	Bahnhofshalle		Xanten	1593	4500		www.xanten.de
+66	SiegfriedMuseum Xanten	Kurfürstenstraße 9	Xanten	1615	4526	02801 772200	www.siegfriedmuseum-xanten.de	Mo–So 10:00–17:00
+66	StiftsMuseum Xanten	Kapitel 21	Xanten	1626	4527	02801 9877820	www.stiftsmuseum-xanten.de	Di–Sa 10:00–17:00, So, Feiertag 11:00–18:00
+86	Jugendheim Evan	Kurfürstenstraße 3	Xanten	1614	4530
+7	Dr. Mathias Andrae			1615	4535			Mo–Fr 8:00–11:00, Mo, Di, Do, Fr 15:00–17:00
+73	Dom-Musikschule	Markt 17	Xanten	1621	4545
+1	Dr. Dirk Meintrup			1618	4550	02801 1499		Mo–Do 8:30–12:30, 14:00–18:00; Mi, Fr 8:30–13:00
+1	Dr. W. Verheyen			1606	4551	02801 70737
+6	Gemeinschaftspraxis Augenärzte Xanten			1600	4561	02801 77670		Mo–Do 8:00–12:00, 14:30–16:30; Mi, Fr 8:00–12:30
+3	Dr. Maria Roosen			1601	4561	02801 4089		Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+3	Dr. Inken Sieben			1600	4562	02801 4089		Mo–Do 9:00–12:00, 15:00–17:00; Mi, Fr 9:00–12:00
+50				1633	4567
+34,33	Yoga Entspannung & Gelassenheit			1593	4570
+24	Praxis Wolfgang Werner			1596	4570
+14	Dr. Thomas Hermens			1594	4571	01747 416009	http://www.diabetologie-info.de	Do 9:00–13:00, 15:00–18:00
+78	TONAS Kreativraum	Marsstraße 89	Xanten	1590	4576		tonas-kreativraum.de	Nach Vereinbarung
+10,0	Internistische Praxis Xanten	Lüttinger Straße 25	Xanten	1611	4612
+38	Vereinsheim	Fürstenberg 3	Xanten	1557	4649
+8,25	Dr. med. Karsten Schmidt	Auf dem Wall 6	Goch	1739	1593
+33	Fitnesswerkstatt			1738	1593
+0	Praxis Dr. med. Roland Schmidt	Voßstraße 57	Goch	1748	1594
+28,16	Hannah Goertz	Voßstraße 57	Goch	1748	1594
+17	Dr. med. Tedros Gebreamlack	Voßstraße 57	Goch	1748	1595
+0	Nikola Blind	Voßstraße 57	Goch	1748	1595
+28	Dipl.-Psych. Nina Bezecny	Auf dem Wall 6	Goch	1739	1597
+29	Podologische Praxis			1746	1599
+33	Fun Sports Goch	Am Sandthof 4	Goch	1684	1787		www.funsports-fitness.de	Mo–Fr 8:30–23:00, Sa–So 9:00–20:00
+24	Heiner Janßen	Bahnhofstraße 25		1654	2695	02825 9390080
+86	Jugendzentrum Focus der Gemeinde Uedem	Keppelner Straße 26	Uedem	1715	2709
+10	Stefan Malorny	Viehstraße 17	Uedem	1689	2711
+10	Dr. med. Theo Wenz	Lohstraße 4	Uedem	1678	2725
+33	Fitness Club	Agathawall 1	Uedem	1668	2725
+0	Dr. med. Robert Schemuth	Lohstraße 4	Uedem	1678	2726
+86	TOT Heim St. Laurentius Uedem der KKG St. Franziskus	Agathawall 12	Uedem	1670	2731
+86	Jugendtreff der evgl. Kirchengemeinde Uedem	Turmwall 21	Uedem	1697	2735
+40	Lehrschwimmbecken Uedem			1655	2735
+26	Ergotherapie Derks	Mühlenstraße 21	Uedem	1691	2744	02825 5134919	ergotherapie-derks.de	Termine nach Vereinbarung
+10	Achim Densow	Gerberweg 2	Uedem	1702	2756
+0	Irmgard Bebber-Hansen	Gerberweg 2	Uedem	1701	2756
+72	Kath. öffentliche Bücherei Uedem	Mühlenstraße 44	Uedem	1697	2777
+4	Anette Fischer	Tönisstraße 36	Uedem	1670	2815
+0	Dr. med. univ. Markus Witkiewicz	Tönisstraße 36	Uedem	1671	2815
+30,0	Dr. med. Tatiana Witkiewicz	Tönisstraße 36	Uedem	1672	2816
+41	UEDEMER SPIELVEREIN 1919 e.V.			1676	2823
+86	Jugendzentrum der freien evgl. Gemeinde	Am Roten Berg 1	Uedem	1651	2846
+39	Jugendfreizeitstätte „Hohe Mühle“			1706	2874
+51,50				1705	2878
+44				1710	2882
+66	Hohe Mühle - Schustermuseum			1711	2899
+56	Reitanlagen Reit- & Fahrverein Xanten			1701	4033
+66	LVR-RömerMuseum	Siegfriedstraße 39	Xanten	1663	4401	02801 9889213	apx.lvr.de	März–Okt: Mo–So 9:00–18:00; Nov: Mo–So 9:00–17:00; Dez–Feb: Mo–So 10:00–16:00
+60	Xantener Querschießer			1718	4404
+65	LVR-Archäologischer Park Xanten			1667	4437		apx.lvr.de	März–Okt: Mo–So 9:00–18:00; Nov–Feb: Mo–So 10:00–16:00
+52				1693	4549
+54	Adventuregolf			1704	4562
+72	kath. Öffentl. Bücherei St. Willibrord Hassum	Willibrordstraße 27	Goch	1789	724
+39	FC Concordia Goch 1919 e.V.			1801	1422
+66	Arnold-Janssen-Haus	Frauenstraße 8	Goch	1754	1554
+45				1782	1555
+28,16	Dipl. -Päd. Ruth Derksen	Roggenstraße 42	Goch	1751	1556
+28,16	Dipl.-Psych. Christiane Thomas	Wiesenstraße 31	Goch	1792	1564
+0	Thomas Menke	Wiesenstraße 42	Goch	1795	1566
+7	Dr./Med. Univ. Szeged Steffi Jakobs	Wiesenstraße 27	Goch	1789	1570
+28	Dipl.-Psych. Helen Leupers	Wiesenstraße 36	Goch	1792	1571
+28	Drs. Gerhardus Bekmann	Wiesenstraße 36	Goch	1792	1571
+28	Dipl.-Psych. Barbara Scheuren	Wiesenstraße 36	Goch	1792	1572
+23	Andreas Derksen	Wiesenstraße 28	Goch	1790	1576
+23	Ulrike Blohm	Wiesenstraße 28	Goch	1790	1576
+3	MVZ Karl-Leisner Praxis für Geburtshilfe und Frauenheilkunde	Wiesenstraße 28	Goch	1789	1576
+79	Goli Theater	Brückenstraße 39	Goch	1789	1580
+66	Karnevalsmuseum im Steintor			1761	1585			So 15:00–17:00
+6	MVZ Augenzentrum Tausendfensterhaus - Augenarztpraxis Goch	Klever Straße 23	Goch	1837	1594
+0	Matthias Müller	Tönnessenstraße 5	Goch	1751	1594
+0	Dr. med. Thorsten Krause	Gartenstraße 4	Goch	1774	1604
+66	Museum Goch	Kastellstraße 9	Goch	1753	1617		museum-goch.de
+79	Kastell	Kastellstraße 11	Goch	1754	1622
+72	Stadtbücherei Goch	Pfalzdorfer Straße 47	Goch	1832	1637
+23	Emanuel van Lin, Dr. med. Anja Ilgemann und Dr. med. Heike Stattaus	Voßheider Straße 212	Goch	1771	1805
+10	Prof. Dr. med. Volker Runde	Voßheider Straße 214	Goch	1771	1812
+23	Stefanie Untiedt	Voßheider Straße 214	Goch	1771	1812
+19	Priv. Doz. Dr. med. Christof Braun	Voßheider Straße 214	Goch	1771	1812
+23	Jacek Witala	Voßheider Straße 214	Goch	1772	1814
+20	Dr. med. Catherina Stauch	Voßheider Straße 214	Goch	1771	1814
+10	Kerstin Grommisch	Voßheider Straße 214	Goch	1771	1814
+22	Katholisches Karl-Leisner-Klinikum Wilhelm-Anton-Hospital Goch			1766	1816	02823 8910
+56	Club der Pferdefreunde Goch	Kalbecker Straße 257	Goch	1784	1914		www.pferdefreunde-goch.de
+28	Dipl.-Psych. Andreas Valentin	Fortstraße 1	Goch	1783	1965			Nur nach Vereinbarung
+28,16	Karin Koch	Fortstraße 1	Goch	1783	1965			Termine nur nach tel. Vereinbarung
+56	Gestüt Lindenhof			1789	2229
+41	Sportplatz Keppeln			1819	2484		http://www.fortunakeppeln.de
+46				1801	4421
+39	SSV Lüttingen			1777	4577	02801 9644	www.ssv-luettingen.de
+0	Dr. Herbert Huth	Dorfstraße 8	Wesel	1771	4874
+38,42	TC Bislich 1980 e.V.			1819	4888		http://www.tc-bislich.de
+66	Heimatmuseum Bislich			1777	4900
+41	DJK SG Hommersum-Hassum			1893	668		www.djk-hoha.de
+39	SV Asperden Sportanlage Puttenbruch			1943	1104
+0	Christof Markowka	Am Segelflugplatz 2	Goch	1924	1112
+0	Dr. med. Rainer Gsell	Am Segelflugplatz 2	Goch	1923	1112
+39	SV Asperden			1945	1117
+45				1939	1152
+86	JugendZentrum Astra			1858	1662
+44				1900	2698
+45	Baskettballfeld Rosenstraße			1900	2700
+41	Sportplatz Wardt			1879	4312
+66	Museum rund ums Geld			1874	4337	02801 9856888	www.geldmuseum-xanten-wardt.de
+36				1867	4377
+40	Strandbad			1853	4384
+46				1867	4392
+49	Adventurepark Xanten			1876	4397		www.adventurepark-xanten.de
+66	Viller Mühle			2026	511
+40	GochNess	Kranenburger Straße 20	Goch	2024	905
+1		Im Lehmpütt 2	Goch	1959	1173
+56	Reit- und Fahrverein "von Driesen" Asperden-Kessel	Maasstraße 30	Goch	2028	1181		www.rv-asperden-kessel.de
+39	Heribert-Ramrath-Stadion			1986	1612
+56	Reitcamp Hoetzenhof	Hardtscher Weg 14	Uedem	1981	2917	02825 7978
+1	Gemeinschaftspraxis Dr. Poschmann & Dr. Brenner	Kalkarer Straße 91		1994	3742	02804 1410		Mo–Di, Do–Fr 8:00–12:00, 14:00–17:00; Mi 8:00–12:00; Sa–So, Feiertag zu
+0	Dr. med. Wilhelm Maaßen	Kalkarer Straße 89	Xanten	1993	3743	02804 8383		Mo–Di, Do 8:00–11:00, 15:00–17:00; Mi 8:00–11:00; Fr–So, Feiertag zu
+72	Katholische öffentliche Bücherei			1998	3753	02804 181191		So 10:00–12:00; Do 15:00–17:00
+41	SV Vynen Marienbaum 1997			2017	3790
+39	Sporthalle Vynen			2035	4087
+38	Vereinsheim SV VyMa 1997 e.V.	Hauptstraße 18i	Xanten	2034	4088
+0	Praxis am Niederrhein	Kirchstraße 5	Xanten	2046	4110	02804 1555	praxis-am-niederrhein.de	Mo–Di, Do 8:00–12:00, 15:00–18:00; Mi, Fr 8:00–11:00; Sa–So, Feiertag zu
+38,57	Schiffer und Wassersport Club Vynen			2037	4160
+57	Pier 5			2034	4165
+50				2002	4179
+72	Pfarrbücherei Kessel	Kaiser-Otto-Platz 12	Goch	2090	735
+41,42	SpVgg Kessel			2056	745
+58	Sams Diving			2073	919
+56	Reithalle	Asperberg	Goch	2091	1306
+0	Dr. Erwin Blumberg	Waterkuhlstraße 46	Goch	2055	1612
+72	Ökumenische Bücherei Pfalzdorf	Hevelingstraße 110	Goch	2063	1637
+33	Physio-Sport	Hevelingstraße 126	Goch	2075	1643	02823 410732	www.physio-sport.de
+56	Hetzel Horses	Buschstraße 21	Goch	2090	1749		www.holger-hetzel.de
+86	Jugendtreff Evangelische Kirche Neulouisendorf			2107	2900
+38,39	Keiko-Dojo Niederrhein e.V.	Wöhrmannstraße 11	Kalkar	2050	3399	02824 999025	www.keiko-dojo.de
+48	Nierswalde Heimatstube	Dorfstraße 1a	Goch	2244	1384
+52				2250	1388
+0	Dr. med. Jens Krupp	Motzfeldstraße 55	Goch	2186	1682
+44				2193	1882
+63	Modell Flug Gemeinschaft Niederrhein			2217	2733		www.mfg-niederrhein.de
+60	St. Lambertus - Schützenbruderschaft e.V. Appeldorn 1455			2155	3495
+72	Katholische öffentliche Bücherei (KÖB) St. Lambertus Appeldorn	St.-Lambertus-Straße 13	Kalkar	2240	3514
+38,60	Schützenverein Nierswalde	Schützenweg 5	Goch	2275	1387
+60	Sportplatz Schützenweg			2270	1387
+67	Paulinenhöhe			2342	2152
+39	Sportplätze Louisendorf	Hauptstraße 49a	Bedburg-Hau	2291	2277
+66	Imig-Archiv	Hauptstraße 47	Bedburg-Hau	2288	2297
+60	Bürgerschützenverein Altkalkar e.V.			2313	2786
+86	KOT-Heim der Stadt Kalkar	Birkenallee 1	Kalkar	2350	2849
+86	Ev. Jugendhaus Altkalkar der Evangelischen Kirchengemeinde Kalkar	Birkenallee 1a	Kalkar	2349	2850
+23	Gemeinschaftspraxis am Monreberg	Talstraße 37	Kalkar	2302	2923	02824 93060	www.praxis-am-monreberg.de	Mo–Fr 8:00–12:00; Mo, Di, Do 15:00–18:00
+41	DJK Appeldorn			2262	3474
+41	Paradiesstadion	Galaystraße	Rees	2292	4679		tushaffenmehr.de
+0	Medic Cosmin-Constantin Trifa	Klückenhofstraße 3,5	Rees	2294	4760
+86	Jugend Treff Relaxx der Katholischen Kirchengemeinde St. Irmgardis Rees	Bonekampstraße 3	Rees	2308	4761
+1	Zahnarzt Dr. Leo Rehm	Klückenhofstraße 1	Rees	2295	4763
+24	Böttcher Praxis für Physiotherapie			2297	4773
+38,60	BSV Kalkar 1953 e.V.			2372	2914
+72	Katholische Öffentliche Bücherei (KÖB) St. Nicolai Kalkar	Jan-Joest-Straße 10, 12	Kalkar	2374	2915
+66	Städtisches Museum	Grabenstraße 66	Kalkar	2388	2935	02824 13118	www.niederrhein-tourismus.de/507/KalkarStaedtisches_Museum_Kalkar00507.html	Di–So 10:00–13:00, 14:00–17:00; Mo zu
+22	St. Nikolaus-Hospital	Grabenstraße 86-88	Kalkar	2401	2936	02824 170	http://www.kkikk.de/snh/index.html
+39	Sportplatz Kalkar	Hanselaerstraße	Kalkar	2406	2987
+55	Mühlenhof Golf & Country Club e.V.	Greilack 29	Kalkar	2439	3659		muehlenhof.net
+86	Offener Jugendtreff im Keller der St. Lambertus Schützenbruderschaft Haffen e.V.	Velthuysenstraße 7	Rees	2378	4540
+55	Land-Golf-Club Schloss Moyland e.V.			2522	2115
+55	Land-Golf-Club Schloss Moyland e.V.			2502	2251
+72	Bücherei Hönnepel	Kirchfeld 32 - 34	Kalkar	2512	3365
+41	SV Hö-Nie e.V			2466	3577
+67	Bäume des Jahres			2596	856
+39	Turnhalle			2612	969
+41	Sportplatz Reichswalde			2604	1034
+64	Wildgehege Reichswalde			2634	1074
+39	Dietmar-Müller-Sporthalle	Antoniterstraße 59	Bedburg-Hau	2622	1629
+0	Helmut Pfluger	Peter-Eich-Straße 1	Bedburg-Hau	2605	1736
+16,28	Dr. med. univ. Brigitte Bohnsack	Bahnstraße 6	Bedburg-Hau	2620	1768
+15	Dr. med. Christoph Baumsteiger	Bahnstraße 6	Bedburg-Hau	2620	1768
+23	Föhrenbachklinik/Haus 42	Grüner Winkel 2	Bedburg-Hau	2569	1769
+45				2577	1769
+22	LVR-Klinik Bedburg-Hau			2596	1817	02821 81 0	klinik-bedburg-hau.lvr.de
+79	Theater mini-art	Brückenweg 5	Bedburg-Hau	2611	1817	02821 811570	http://www.mini-art.de
+23	Wadtbergklinik	Zum Weintal 3	Bedburg-Hau	2557	1831
+30,25	Reinhold Kohls	Klosterplatz 2	Bedburg-Hau	2624	1858
+66	Heimatmuseum Schneppenbaum	Norbertstraße 30	Bedburg-Hau	2630	1866
+86	Jugendfreizeiteinrichtung "Die Lupe"	Rosendaler Weg 2	Bedburg-Hau	2615	1871
+24,29	Praxis für Physiotherapie und Podologie Ernst Bless	Rosendaler Weg 10a	Bedburg-Hau	2617	1895
+10,0	Hausarztpraxis Bedburg-Hau	Rosendaler Weg 10a	Bedburg-Hau	2617	1895
+40	Hallenbad "Bedburger Nass"			2618	1900
+66	Museum Schloss Moyland			2553	2368			1. Apr–30. Sep Di–Fr 11:00–18:00; 1. Apr–30. Sep Sa–So 10:00–18:00; 1. Okt–31. März Di–So 11:00–17:00
+72	Museumsbibliothek der Stiftung Museum Schloss Moyland			2551	2377	02824 9510 29	www.moyland.de/museum/museumsbibliothek.html
+55	Golf International Moyland			2553	2521		http://golfinternationalmoyland.de
+78	Pfarrheim			2625	2565
+46				2628	2906
+40	Freibad Wisseler See			2634	2915
+68	Wisseler See			2630	2921
+38,57	Seglergemeinschaft Wisseler See	Mühlenstraße 30	Kalkar	2645	2930		http://www.sgws-wisseler-see.de
+86	Jugendfreizeitstätte Fingerhutshof	Fingerhutshof 20	Kalkar	2566	2945	02824 97192 10		Anmietung Haupthaus ganzjährig möglich, Scheunen 01.05.-30.09. nutzbar
+56	Reitzentrum Kalkar Wissel			2566	3032
+65	Wunderland Kalkar	Griether Straße 110-120	Kalkar	2636	3260	02824 9100	www.wunderlandkalkar.eu
+40	Hallenbad Stadt Rees	Grüttweg 26	Rees	2647	3858
+39	Dreifachsporthalle am Schulzentrum Rees	Westring 6a	Rees	2599	3892
+50				2592	3895
+57	Reeser Kanu-Club e.V.	Vor dem Rheintor 19	Rees	2580	3903
+45				2591	3906
+86	Städt. Jugendhaus Remix	Westring 2	Rees	2593	3909
+36				2596	3924
+4	Dr. med Marianne Windmüller Kinderärztin			2579	3941
+4	Dr. med. Arndt Verfürth	Vor dem Rheintor 4	Rees	2577	3942
+72	Stadtbücherei Rees	Markt 18	Rees	2576	3959			Di–Sa 10:00–12:30, Di, Do, Fr 14:30–18:00
+44	TTV Rees-Groin			2637	3961
+3	Sibylle Kuhlen			2573	3964			Mo–Do 7:30–12:00, 13:00–17:00; Mi 7:30–13:00; Fr 7:30–12:00
+10	Dr. med. Christine Monser und Dr. med. Winfried Vierke	Markt 12	Rees	2573	3964
+87	TouristenInformation der Stadt Rees	Markt 41	Rees	2578	3966	02851 51555	www.stadt-rees.de
+86	Bürgerhaus			2576	3967
+3	Dr. med. Christian Rapp	Gouverneurstraße 1a	Rees	2598	3967
+3	Dr. med. Martin Langer	Gouverneurstraße 1a	Rees	2598	3968
+79	Bürgerhaus Rees	Markt 1	Rees	2575	3970
+0,10	DoctoRees Facharztpraxis für Innere und Allgemeinmedizin	Florastraße 5	Rees	2623	3974	02851 91550		Mo–Fr 8:00–12:00, Di, Do 14:00–18:00, Mo 15:00–18:00
+8	Dres. Abels und Korten Orthopädie			2584	3977
+28,16	Dipl.-Psych. Andrea Volkenandt	Kirchplatz 10	Rees	2584	3981
+30	Heilpraktikerin Winkler			2583	3982
+1	Dr. med dent Puttenstein			2589	3986
+24,31	Krankengymnastik und Massage			2590	3987			Mo, Mi 9:00–19:00; Do 8:15–16:15; Fr 8:15–15:00; Di zu
+78	Freizeittreff der Lebenshilfe			2591	3988
+1	Dr.med. Grünebom			2619	3989			Mo–Do 7:30–12:30, Fr 7:30–14:00, Mo, Di, Do 14:30–18:00
+27	Wortreich Kullmann			2584	3991
+23	Dr.med Oschilewski und Schlaghecken			2614	3992
+78	Kunst, Wechselausstellungen	Am Bär 1	Rees	2595	3993
+66	Koenraad-Bosman-Museum	Am Bär 1	Rees	2596	3994
+38,57	Bootshaus Reeser Ruderverein 1905 e.V.			2577	4003
+28	Anke Harzbecker-Sievert			2628	4005			Termine nach Vereinbarung
+6	Augenarzt-Praxis Dr. med. Marc Hubert Lückefahr	Weseler Straße 7	Rees	2627	4006	02851 7520		Mo–Fr 8:00–12:00, Mo, Di 14:00–16:00, Do 14:30–18:00
+52				2588	4013
+46	TV Rees - Leichtathletik, Beachvolleyball			2623	4107
+38,57	Musterhaus Reeser Ruderverein 1905 e.V.			2596	4473
+38,57	Reeser Ruderverein 1905 eV			2600	4481		www.rrv05.de
+67	Seeblick			2647	4510
+67	Seeblick			2617	4626
+67	Brandenberg			2680	81
+87	BSV Schottheide	Steege 2	Kranenburg-Schottheide	2704	405		www.schottheide.de
+56	Reitsport Grimm			2750	547
+86	Jugendcentrum Materborn "Das Theo"	Dorfstraße 20	Kleve	2731	1134
+39	Sportzentrum Kleve-Oberstadt			2688	1156
+3	Frauenärzte am Niederrhein	Querallee 2	Kleve	2711	1162
+0	Herr Dr. med. Wolfgang Bong	Materborner Allee 65	Kleve	2719	1166
+33	Allround Sports Kleve	Gertrud-Boss-Straße 4	Kleve	2695	1183
+20	MVZ Radiologie Unterer Niederrhein	Karl-Leisner-Straße 2	Kleve	2745	1237	02821 7780	radiologie-kleve.de	Mo, Di, Do 8:00–12:00, 14:00–17:00; Mi, Fr 8:00–12:00; Sa, So, Feiertag zu
+0	Frau Iris Stroh	Karl-Leisner-Straße 2	Kleve	2746	1238
+12,10	Frau Anna Czarnecka	Karl-Leisner-Straße 2	Kleve	2746	1238
+86	Jugendhaus MOMS	Ehlersweg 1	Kleve	2705	1309
+23	Frau Dr. med. Luzia Rochlitzer und Dr. med. dent. Peter Matthiesen	Triftstraße 95	Kleve	2743	1325
+22	Sankt Antonius Hospital			2726	1355	02821 4900	www.kkle.de
+28,16	Frau Dipl.-Päd. Rebecca Vehreschild	Stresemannstraße 15	Kleve	2681	1358
+8	Herr Dr. med. Martin Theis	Albersallee 5	Kleve	2734	1360
+1,2	Zahn plus Spange	Gocher Landstraße 2	Bedburg-Hau	2670	1405
+36				2680	1477
+45				2679	1481
+40	Sternbuschbad	Am Freudenberg 30	Kleve	2696	1509
+67	Papenberg			2731	1675
+56	Reitsportzentrum Bedburg-Hau			2697	1678
+41	BV "Sturm" Wissel e.V.	Anton-Heuken-Straße 10	Kalkar	2695	2833	02824 9615741	www.bvsturm-wissel.de
+66	Stiftsmuseum	Köstersdick 22	Kalkar	2712	2878		http://www.stiftsmuseum-wissel.de	Sa, So 14:00–17:00
+86	Jugendfreizeittreff Wissel Dorf	Dorfstraße 19	Kalkar	2731	2881
+72	Bücherei St. Clemens	Emmericher Straße 4	Kalkar	2731	2882			So 10:30–12:00
+23	Dr. Neuwirth			2686	2925
+67	Wisseler Dünen			2720	3045			Immer offen
+41	Redi-Sportpark			2662	3891
+3	Margitta Oschilewski	Emmericher Straße 35f	Rees	2656	3924	02851 91540		Mo 9:30–12:00, 14:00–17:00; Di 9:30–13:00; Mi 7:00–10:00; Do 9:30–12:00, 15:00–18:00
+28	Anke Sievert-Minor	Empeler Straße 104	Rees	2732	4018
+28	Dipl.-Psych Saskia Riegler	Empeler Straße 104	Rees	2732	4018
+38,60	Schützenhaus der Vereine "BSV Rees-Feldmark, Groin & Bergswick" und "BSV Rees"	Groiner Kirchweg 62	Rees	2731	4041
+0	Isabelle Jansen	Melatenweg 70	Rees	2674	4041
+17	Dr. med. Elke Floehr	Melatenweg 70	Rees	2674	4041
+0,30	Arztpraxis Faisal Balaom	Melatenweg 70	Rees	2674	4041
+42	Tennishalle			2708	4117
+41	Soccerhalle			2712	4118
+53	Kegelbahn			2711	4118
+46				2716	4504
+39	SV Haldern 1920 e.V.			2710	4522
+86	ev. Jugendhaus Haldern der Ev. Kirchengemeinde Haldern	Irmgardisweg 15	Rees	2733	4562
+73	Musikschule Haldern	Bahnhofstraße 18	Rees	2728	4577
+1	Dr. Theo Hasenau			2740	4588			Mo, Di, Do 9:00–12:00, 15:00–18:00; Mi, Fr 9:00–12:00
+86	K.O.T. St. Georg der KKG St. Georg Haldern	Bahnhofstraße 32	Rees	2734	4589
+28	Dipl.-Psych. Dita Riesen	Alte Bahn 5	Kranenburg	2840	209
+33,39	Maxmove	Im Hammereisen 29	Kranenburg	2845	491	02826 303	maxmove-fitness.de	Mo–Fr 9:00–21:30; Sa, So 10:00–16:00
+44				2760	607
+45				2760	610
+41	Soccerhalle			2753	614
+28	Frau Dr. med. Heidrun Pfizenmaier	Schweizer Straße 38	Kleve	2834	1049
+49	Hochseilgarten Kleve			2836	1066
+31	Lotus China Massage			2753	1190			Mo–Sa 9:00–21:00
+0	Doktor medic. K. Basant Rai	Albersallee 126	Kleve	2753	1220			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+19	Herr Christian Rokker	Albersallee 124	Kleve	2753	1221			Mo, Di, Do 8:00–17:30; Mi, Fr 8:00–12:30
+0	Praxis für Allgemeinmedizin Dr. med. Stefan Bleser	Hoffmannallee 105	Kleve	2767	1222	02821 76330		Mo, Di, Do 15:00–18:00, Mo, Di, Do 7:30–13:00; Mi, Fr 7:30–13:00
+8	Frau Dr. med. Anja Krüger	Hoffmannallee 103	Kleve	2767	1222			Mo, Mi–Fr 8:00–12:00, Di, Do 14:00–16:00
+10	Herr Dr. med. Wolfgang Holtzhausen	Albersallee 120	Kleve	2751	1224			Mo–Fr 8:00–12:00, Mo, Di 16:00–18:00
+0	Herr Reinhold Tobisch	Albersallee 120	Kleve	2751	1224			Mo–Fr 8:00–12:00, Mo, Di 16:00–18:00
+3	Herr Martin Watterott	Karl-Leisner-Straße 15	Kleve	2757	1231
+23	Frau Dr. med. Grazyna Herminghaus	Karl-Leisner-Straße 15	Kleve	2757	1231
+29	von Hoch			2783	1240
+50,41,75	Move Factory			2813	1256
+0	Dr. Martens/ Dr. Holtzhausen			2798	1258
+23	Dr. Christian Martens			2796	1262
+79	Theater im Fluss	Ackerstraße 50-56	Kleve	2810	1263
+28	Maria Brinkmann	Hoffmannallee 46	Kleve	2797	1263			Termine nach Vereinbarung
+28	Annina Klossek	Hoffmannallee 46	Kleve	2797	1263			Termine nach Vereinbarung
+4	Dr. med. Wolfgang Aschenbrenner	Hoffmannallee 55	Kleve	2794	1267
+3	Roman Kciuk	Brahmsstraße 1	Kleve	2806	1272
+4	Kinderarzt Dr. Aschenbrenner			2792	1272
+66	Schuhmuseum	Siegertstraße 3	Kleve	2793	1275		www.klever-schuhmuseum.de	So 14:00–17:00
+1	Paeßens			2800	1277			Mo–Do 8:00–18:30; Fr 8:00–17:00; Sa 8:00–13:00
+10,21	MVZ Diaverum Kleve	Hoffmannallee 41	Kleve	2800	1277
+10,21	Frau Nataliia Nolte	Hoffmannallee 41	Kleve	2800	1277
+8	Orthopädicum Kleve	Thaerstraße 7	Kleve	2818	1281
+1	Zahn & more			2812	1287			Mo–Fr 8:00–20:00; Sa 8:00–16:00
+33	Kieser Training	Siegertstraße 9-11	Kleve	2786	1289	02821 66 90 530	www.kieser-training.de/studios/kleve/	Mo–Fr 8:00–14:00, 16:00–22:00; Sa, So, Feiertag 9:00–13:00
+28	Dipl.-Psych. Sarah Rossa	Lindenallee 45	Kleve	2827	1304
+17	Dr. med. Olaf Schirmer und Janis Kristins	Hoffmannallee 2	Kleve	2825	1306
+15	Dr. Britta Ziemus	Borselstege 3	Kleve	2836	1310	02821 21051		Mo–Fr 8:00–12:00, Di, Do 14:00–17:30; nach Vereinbarung
+28,16	Dipl.-Heilpäd. Marion Zimmermann	Lindenallee 41	Kleve	2823	1314
+4	Kinderarztpraxis Ingrid Großhans und Laura Beer	Hagsche Straße 100	Kleve	2831	1319
+28	Frau M.Sc. Stefanie Kampmann	Triftstraße 92	Kleve	2763	1320
+86	Evangelisches Jugendzentrum EFFA	Feldmannstege 2	Kleve	2826	1325
+10	Dr. med. Marc Lohmann	Hagsche Straße 77	Kleve	2834	1332
+0	Lohengrin Praxis	Hagsche Straße 77	Kleve	2834	1332			Mo, Di, Do 7:30–13:30, 15:00–18:00; Mi, Fr 7:30–13:00
+1	Dr. Fried	Lindenallee 30	Kleve	2811	1334
+3	Frau Dr. med. Marlis Kohla	Lindenallee 32	Kleve	2818	1338
+23	Herr Peter Neuhausen	Lindenallee 30	Kleve	2815	1340
+0,28	Susanne Hilbertz	Hagsche Straße 63	Kleve	2840	1342			Mo 8:00–12:00, 15:30–19:00; Di, Do 8:00–12:00, 15:30–18:00; Mi, Fr 8:00–12:00
+10	Dr. med. Ulrich Hilbertz	Hagsche Straße 63	Kleve	2840	1343
+7	Dr. med. Daniel Labbé	Hagsche Straße 43	Kleve	2846	1354			Mo–Fr 8:00–12:00, Mo, Di, Do 14:00–17:00
+0	Herr Boris Naroska	Lindenallee 18	Kleve	2809	1355
+16	Frau Montserrat Escolá Jordá	Nassauerstraße 9a	Kleve	2841	1377
+1	Dental Ästhetik	Nassauerallee 88	Kleve	2753	1385
+67	Moritzpark am Kreishaus			2823	1386
+5,17	Dr. Constantin-Catalin Radu und Dr. medic (RO) Flaviu-Liviu Morar			2778	1390	02821 13033	hautarzt-kleve.de
+23	Sternbusch-Klinik	Nassauerallee 93	Kleve	2751	1395
+38,60	St. Martinus Schützen			2774	1787
+41	Sportplätze Erfgen	Sommerlandstraße 95	Bedburg-Hau	2845	2060
+87	Lebenshilfe Unterer Niederrhein	Groiner Allee 10	Rees	2773	4203	02854 9200	www.lhun.de
+1	Vanessa Hasenau und Julia Mast-Der			2763	4594	0850 355		Mo–Do 8:00–12:00, 14:00–18:00; Fr 8:00–12:00
+52				2756	4615
+39	Reitplatz "Open Air Gelände"			2767	4808
+0	Anne Tang Bayock	Tiggelstraße 2a	Kranenburg	2911	49			Mo, Di 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Do 8:30–12:30, 15:30–18:00; Fr 8:30–13:00
+0	Dr. med. Bettina Wolters	Tiggelstraße 2a	Kranenburg	2911	49			Mo, Di 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Do 8:30–12:30, 15:30–18:00; Fr 8:30–13:00
+50				2865	49
+4	Jutta Brüggemann	Tiggelstraße 2A	Kranenburg	2910	50	02826 5555		Mo, Di, Do 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Fr 8:30–13:00
+10	Dr. med. Markus Souvignier	Tiggelstraße 2a	Kranenburg	2911	50			Mo, Di 8:30–12:30, 15:00–18:00; Mi 8:30–12:30; Do 8:30–12:30, 15:30–18:00; Fr 8:30–13:00
+86	Trainstop der Gemeinde Kranenburg	Bahnhofstraße 19	Kranenburg	2865	56
+28	Katrin Kesting			2892	71
+67	Mühlenturm	Bahnhofstraße 5	Kranenburg	2882	74
+66	Katharinenhof	Mühlenstraße 9	Kranenburg	2888	77
+86	Bürgerhaus Katharinenhof	Mühlenstraße 7	Kranenburg	2891	81
+23	Therapiezentrum Kranenburg	Paulistraße 2	Kranenburg	2881	119
+1	de Gier	Klever Straße 9	Kranenburg	2884	123
+1	Smolders	Im Mühlenfeld 2	Kranenburg	2859	167
+86	Jugendheim "Päpp"	Hoher Weg 1	Kranenburg	2897	648
+24	Physiotherapie Sandra Bodden			2890	653
+39	Turnhalle			2873	656
+38,41,39	SV 1927 Nütterden	Haferkamp 7	Kranenburg	2929	666		www.sv-nuetterden.de
+60	Allgemeine Schützengesellschaft Nütterden 1921 e.V.	Haferkamp	Kranenburg	2931	667		www.asg-nuetterden.de
+28	Frau Dr. med. Heike Bollig	Wasserweg 25	Kleve	2879	1092
+67	Aussichtsturm			2887	1154
+39	1. FC Kleve 63/03			2854	1157
+86	Robinson Abenteuerspielplatz	Nimweger Straße 61	Kleve	2891	1193
+42	Tennis 1. FC Kleve			2861	1196
+36				2902	1233
+86	Karl Leisner Jugendzentrum	Lindenallee 99	Kleve	2850	1251
+28	Frau Christiane DeRock	Lindenallee 60	Kleve	2855	1254
+28	Frau drs A'isha Thompson	Lindenallee 60	Kleve	2855	1254
+28	Frau drs. Natascha Dollbaum	Ringstraße 20	Kleve	2859	1299
+50	Skaterplatz Rahmstraße			2872	1334
+33	Outdoor Fitness Geräte			2873	1336
+77	Volkshochschule Kleve			2855	1337
+10	Dr. med. Martin Beeker	Tiergartenstraße 9	Kleve	2913	1350
+0	Dieter Meßing	Tiergartenstraße 5	Kleve	2912	1352
+6	Gemeinschaftspraxis Medicus Kleve Fakher Alabdallah und Dr. Ashkan Ghoreishi	Stechbahn 22	Kleve	2866	1353			Termine nach Vereinbarung
+34,33	Przyjaciolkajoga			2863	1358
+10,11	Dr. med. Harald Meißen	Hagsche Straße 30	Kleve	2856	1358			Mo–Fr 8:00–12:00, Mo 14:00–17:00, Di 14:00–16:00, Do 14:00–18:00
+7	Dr. med. Lothar Bleckmann	Tiergartenstraße 1	Kleve	2911	1359
+8	Herr Dr. med. (SYR) Ziad Milly	Großer Markt 26	Kleve	2881	1369
+3	Dr. med. Andreas Kopp	Kavarinerstraße 51	Kleve	2905	1369			Mo 8:00–15:00; Di 8:00–13:00, 14:00–18:00; Mi 8:00–16:00; Do 8:00–14:00; Fr–So zu
+28,16	Dipl.-Soz.Päd. (FH) Ina Vettorel	Kleiner Markt 7	Kleve	2854	1373
+33	EMS Training fitbox			2906	1375			Mo–Fr 9:00–20:00; Sa 9:00–16:00
+66	Haus Koekkoek	Koekkoekplatz 1	Kleve	2899	1378		www.koekkoek-haus.de	Di–Sa 14:00–17:00; So, Feiertag 11:00–17:00; Mo zu
+86	Café Hope	Regenbogen 14	Kleve	2892	1378
+66	Schwanenturm	Schloßberg 1	Kleve	2869	1390			Apr–Okt: Mo–So 11:00–17:00; Nov–März: Sa, So 11:00–17:00
+16	Mohammad Al Refai			2910	1393			Termine nach Vereinbarung
+16	Christos Tsironis			2910	1394			Termine nach Vereinbarung
+28	Gabi Maria Tsironis			2910	1394			Termine nach Vereinbarung
+67	Blauer Himmel			2873	1395
+1	Christoph P. Witkiewicz			2877	1398			Mo–Do 8:30–12:00, Mo, Di, Do 14:30–18:00, Fr 8:30–14:00
+10,13	Dr. medic. C. Bîgea	Große Straße 13	Kleve	2888	1399			Mo–Di, Do 7:30–12:00, 15:00–17:00; Mi, Fr 7:30–12:00
+33,34	Swan pilates			2883	1400
+72	Stadtbücherei Kleve	Wasserstraße 30, 32	Kleve	2866	1400			Di 10:00–13:00, 14:00–17:00; Mi–Fr 14:00–17:00; Sa 10:00–13:00; Mo zu
+79	Stadthalle Kleve	Lohstätte 7	Kleve	2876	1407
+7	Drs. Stephanie Josephine Gesink	Lohstätte 4	Kleve	2882	1408			Mi–Fr 12:30–17:30
+6	Drs. Eduard-Vincent Thio	Lohstätte 4	Kleve	2881	1408			Mo–Fr 8:30–11:00, Mo, Di 14:00–16:30
+0	Daniela Kiesel-Homfeld	Lohstätte 4	Kleve	2882	1408			Mo–Fr 8:00–12:00
+16	MVZ KleMed	Opschlag 8	Kleve	2894	1426
+6	Dr. (YU) Naser Brovina	Brücktor 3	Kleve	2883	1428
+86	Kinder- und Jugendcafé Hope	Kalkarer Straße 2	Kleve	2878	1436			Mo–Do 15:00–20:00; Fr 13:00–18:00
+79	XOX-Theater	Briener Straße 6-14	Kleve	2945	1465
+73	Musikschule Kleve-Kellen			2933	1476		www.mukl.info
+52				2915	1521
+46,41,48,42	Sportzentrum Kleve-Unterstadt			2913	1522
+50	Skateplatz Van-Den-Bergh-Straße			2892	1536
+39	Rheinwacht Erfgen			2852	2064
+86	Jugendtreff Huisberden der KKG Hl. Johannes der Täufer	Friedenstraße 32	Bedburg-Hau	2918	2323
+41	SV 1949 GRIETH			2883	3089
+66	Heimatmuseum Grieth	Griether Markt 26	Kalkar	2871	3169
+86	Jugendhaus Donsbrüggen	Mehrer Straße 1c	Kleve	3016	929
+39	DJK Kleve			2987	1193
+67	Butterberg			2968	1202
+64	Tiergarten Kleve	Tiergartenstraße 74	Kleve	2984	1238	02821 26785	www.tiergarten-kleve.de	März–Okt: Mo–So 9:00–18:00; Nov–Feb: Mo–So 9:00–17:00
+66	Museum Kurhaus	Tiergartenstraße 41, 41a	Kleve	2956	1253		www.museumkurhaus.de
+44				3041	1265
+39	Sportplatz Rindern			3034	1281
+77	VHS Kleve			3010	1335	02821 84777	vhs-kleve.de
+39	Allround Sports	Tichelstraße 9	Kleve	3002	1351
+8	Herr Dr. med. Klaus Derksen	Tichelstraße 9	Kleve	3001	1354
+80	Tichelpark Cinemas	Tichelstraße 12a	Kleve	2997	1361	02821 778733	http://kleverkinos.de
+49	kliff			3012	1375	02821 9755582	kliff-boulderhalle.de	Mo, Mi 10:00–22:00; Di, Do–Fr 16:00–22:00; Sa–So 10:00–19:00
+33	McFit			3010	1375	02821 8970313	www.mcfit.com/studio/kleve	Mo–So 6:00–24:00
+72	Wissensspeicher			2951	1432
+86	Jugend- & Kulturzentrum Radhaus	Sommerdeich 37	Kleve	2979	1435	02821 18392	www.radhaus-kleve.de
+5	Dr. med. Matthias Giesen			2953	1508			Mo, Di, Do 8:00–11:30, 15:00–17:00; Fr 8:00–12:00
+34,33	Yoga Zeit Kleve	Schulstraße 18	Kleve	2952	1549		www.yogazeitkleve.de
+50				2957	1588
+35	Boxfabrik Kleve	Jahnstraße 27	Kleve	2971	1636
+38,60	Kellener Schuetzenverein e.V.			2990	1653		www.kellenerschuetzenverein.de
+86	Bürgerhaus Bienen	Grietherbuscher Straße 2	Rees	2973	3677
+40	Strandbad Millinger Meer	Luisendorf 16	Rees	3028	3903
+41	Fußballplätze Mehr			3144	548
+66	Museum Forum Arenacum	Serntstraße 11	Kleve	3127	1243
+0	Praxisklinik Kleve	Hermannstraße 10	Kleve	3079	1260
+86	Jugendheim Rindern	Hohe Straße 111	Kleve	3126	1266
+66	FORUM ARENACUM			3132	1270		www.forum-arenacum.de
+0	Hausärztliche Praxis Hötger	Hohe Straße 34	Kleve	3071	1272
+41	Sportplatz VfR Warbeyen			3120	1956
+45				3096	3957
+1	Zahnarztpraxis Benjamin Scharnweber	Hospitalstraße 7	Rees	3081	3959		www.zahnarzt-scharnweber.de	Mo–Fr 8:00–13:00, Mo, Di, Do 14:00–18:00
+86	JIM	Hauptstraße 15a	Rees	3097	3960
+60	Schützenverein St. Quirinus Millingen	Hauptstraße	Rees	3099	3984
+41	1 FC Heelden			3105	4512
+56	Ponyhof Leiting			3134	4912
+64	Streichelzoo - Ponyhof Leiting			3123	4919
+86	Jugendheim Griethausen	Martinusplatz 3	Kleve	3234	1682
+39	Sporthalle Vrasselt	Dreikönige 42	Emmerich am Rhein	3231	3100
+38,57	Clever Ruder Club	Briener Straße 395	Kleve	3254	1407		clever-rc.de
+27	Sprach Impuls (Mathey & van de Sandt)			3335	2354
+26	Schäfer Ergotherapie			3335	2354
+67	Alter Fähranleger			3268	2360
+66	Rheinmuseum	Martinikirchgang 2	Emmerich am Rhein	3313	2374			Di–Do, So 10:00–12:30, 14:00–16:30
+33	Selfdefence - You can fight & Sports	Geistmarkt 19	Emmerich am Rhein	3325	2380		www.machdichstark-emmerich.de	Nach Kursplan
+38	JC Asahi Emmerich e.V.			3325	2381
+72	Stadtbücherei Emmerich am Rhein	Hinter dem Hirsch 1	Emmerich am Rhein	3309	2384	02822 752200	www.stadtbuecherei-emmerich.de	Di 12:00–14:00, Mi, Do, Sa 9:30–12:30, Di, Do, Fr 15:00–18:00
+22	Willibrord-Spital	Lilienstraße 4	Emmerich am Rhein	3329	2386
+23	Gemeinschaftspraxis am Geistmarkt	Geistmarkt 26a	Emmerich am Rhein	3318	2390	02822 92380	praxis-geistmarkt.de	Sprechstunden nach Vereinbarung
+7	Dr. med. Joachim Büns	Geistmarkt 26a	Emmerich am Rhein	3318	2390			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–18:00
+3	Berufsausübungsgemeinschaft Frauenärzte Akse-Önal/Doroftei	Kurze Straße 13	Emmerich am Rhein	3321	2391			Mo–Fr 8:15–12:00, Di, Do 14:00–17:30, Mo 14:00–17:00
+28,16	Eva Schoofs	Kurze Straße 8	Emmerich am Rhein	3319	2392			Terminabsprachen telefonisch
+1	René Savelkoul			3322	2392	02822 1277		Sprechzeiten nach Vereinbarung
+29,8	Orthopädie-Schuhtechnik Beer			3309	2396			Mo–Fr 8:30–12:30, 14:30–18:00; Sa 9:00–12:00
+22	St. Willibrord Spital Emmerich-Rees	Willibrordstraße 9	Emmerich am Rhein	3328	2396	02822 730	www.willibrord.de
+10	A. Haas			3305	2402			Sprechzeiten nach Vereinbarung
+0	Dr. med. Ralf Nieder	Steinstraße 23	Emmerich am Rhein	3305	2402			Sprechstunde nach Vereinbarung
+23	Neuropraxis Emmerich			3329	2402			Mo–Do 8:00–13:00, 14:00–17:50; Fr–So zu
+28	Dr. Sonja Wichert			3304	2405
+66	Manni's kleines Museum	Steinstraße 9	Emmerich am Rhein	3303	2410		http://herbi4000.de/niederrhein/manni/	Mo–Mi, Fr, Sa 10:00–12:00; Do 15:00–17:00; So, Feiertag zu
+1	Rage-Holm MVZ Zahnmedizin			3332	2411			Sprechzeiten nach telefonischer Vereinbarung
+66	Plakatmuseum am Niederrhein PAN	Agnetenstraße 2	Emmerich am Rhein	3339	2419			Do–So 11:00–16:00; Mo–Mi zu
+78	PAN kunstforum niederrhein	Agnetenstraße 2	Emmerich am Rhein	3338	2420		pan-forum.de
+24	Physio Reese			3327	2421			Mo–Fr 8:30–12:30, Mo–Do 14:30–17:30
+28,16	Dipl. Päd. Dörthe Loskamp	Alter Markt 8	Emmerich am Rhein	3301	2421			Termine nach Vereinbarung
+0	Ludger Calaminus	Oelstraße 20	Emmerich am Rhein	3322	2424			Mo, Mi, Fr 9:00–11:00; Di, Do 16:00–18:00
+86	Städtisches Jugendcafé am Brink	Brink 1	Emmerich am Rhein	3327	2426			Mo–Fr 12:00–18:00; Sa, So, Feiertag zu
+0	Gemeinschaftspraxis Falkson-Jaeger	Alter Markt 11	Emmerich am Rhein	3304	2427			Mo–Fr 9:00–12:00, Mo, Di, Do 16:00–17:00
+24	van Kuppenveld			3304	2427			Mo–Fr 8:00–18:00
+35	Wing Tsun Selbstverteidigung Niederrhein			3303	2428
+1	Drs. (NL) Arnold Wentholt			3316	2432			Mo, Di, Do 8:00–12:30, 14:00–18:30; Mi 8:00–13:00; Fr 8:00–15:00
+29	Podologie Borth			3304	2432			Nach vorheriger Terminvereinbarung
+32	Hebammen am Rhein			3316	2433
+33	Fitbox			3313	2458			Mo–Fr 9:00–20:00; Sa 9:00–14:00
+8	Dr. (Univ. Grodno) Ibrahim Hammoud	Neuer Steinweg 6	Emmerich am Rhein	3327	2459			Mo–Fr 8:30–13:00, Mo, Di 14:00–17:30, Do 14:00–18:00
+0,30	Dr. med. Beate Lycko	Neuer Steinweg 6	Emmerich am Rhein	3327	2460			Mo–Fr 9:00–12:00, Mo, Di, Do 15:00–17:00
+1	Justyna Markowska			3332	2460			Mo–Fr 8:00–14:00, Di, Do 16:00–18:00
+33	Lady V12 Gym			3313	2460			Immer offen
+0	Dariusz Markowski	Wollenweberstraße 18	Emmerich am Rhein	3332	2460			Mo–Fr 8:00–12:00, Mo, Di, Do 16:00–18:00
+32	Hebammenpraxis Emmerich-Rees			3311	2462
+1	Drs. (NL) Marja Hofman			3325	2466			Mo, Di, Do, Fr 8:00–12:00, Mo, Di, Do 14:00–17:00; Mi zu
+24	Adriaan Kroes			3302	2469			Mo–Fr 8:30–12:00, Mo, Di, Do, Fr 14:30–17:00
+24	Creator Health & Beauty	Kaßstraße	Emmerich am Rhein	3328	2471			Mo–Fr 9:00–13:00, 15:00–19:00; Sa 9:00–13:00
+30	Clivia Pflegezentrum			3319	2472
+1	Sjoerd Brattinga			3320	2473			Mo 8:00–16:00, Di–Fr 8:00–12:00, Di, Do 15:00–18:00
+30	Aktiv Homeservice			3339	2477			Mo–Fr 8:00–13:00
+29	Marianna Leeman			3337	2478			Mo, Di, Do, Fr 9:00–13:00; Mi zu
+24	Mathias Luhse			3340	2478			Mo, Di, Do 8:00–17:00; Mi, Fr 8:00–14:00
+1	Denta Park's			3337	2480
+45				3307	2481
+10,18	Dr. med. Raoof Khaffaf	Mennonitenstraße 6	Emmerich am Rhein	3336	2494			Mo–Do 9:00–12:00
+38,57	Emmericher Kanu Verein 1925 e.V.			3286	2606
+33	Fitomat			3325	2634			Immer offen
+66	Museum für Kaffeetechnik	Reeser Straße 94	Emmerich am Rhein	3307	2696			Nur nach vorheriger Terminabsprache montags bis freitags zwischen 14–17 h
+86	Bürgerhaus Vehlingen	Anholter Straße 2	Isselburg	3310	4227
+38,51	Fahrradfreunde Isselburg			3341	4600
+78	Ev. Gemeindehaus Isselburg	Parkstraße 10	Isselburg	3344	4606
+1	Dr. med. dent. Dirk Wesendonk			3341	4620	02874 882
+72	Kath. Bücherei St. Bartholomäus			3341	4636			Di 16:00–18:00; So 10:00–12:00
+0	Dr. med. Richard Lueb			3317	4660	02874 2080
+39	Turnhalle Grundschule Isselburg			3333	4663
+52				3399	2282
+39	Eintracht Emmerich 09/20 e.V.			3407	2284
+46				3413	2290
+40,37	Embricana Freizeit- und Sportbad	Nollenburger Weg 34	Emmerich am Rhein	3439	2379	02822 91 421 0	www.sauna-embricana.de	Sa–Mo, Mi 10:00–18:00; Di, Do, Fr 6:00–21:00
+79	Stadttheater Emmerich	Grollscher Weg 6	Emmerich am Rhein	3356	2381
+40,37	Embricana			3447	2384
+29	A. Wehren			3415	2407
+6	Andromed Augenzentrum Ruben Tshagharyan	's-Heerenberger Straße 104,106	Emmerich am Rhein	3411	2414			Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–17:00
+42	Tennisclub Rotweiss Emmerich e.V.			3438	2414		www.rotweiss.info
+39	Hansahalle			3416	2428
+45				3422	2430
+44				3421	2435
+87	DARC Ortsverband Emmerich (L04)	Hansastraße 3A	Emmerich am Rhein	3413	2454		www.l04.org/wp/	1. und 3. Fr im Monat 20:00–21:00
+0	Dijana Angjelkovski	Speelberger Straße 2	Emmerich am Rhein	3380	2476			Mo–Fr 8:00–12:00, Mo, Di, Do 13:00–16:00
+86	Alevitisches Kulturzentrum	Am Löwentor 7	Emmerich am Rhein	3354	2479
+50	Skaterbahn Hinter dem Kapaunenberg			3448	2513
+60	Schießstand Kapaunenberg			3446	2518
+41	Emmericher Turnverein 1883 e.V.			3360	2529	02822 6226	www.emmericher-turnverein.de
+44				3398	2549
+33	Fun Sports	Duisburger Straße 5	Emmerich am Rhein	3351	2690
+66	Wasserburg Anholt			3446	4273
+64	Biotopwildpark Anholter Schweiz			3354	4297		www.anholter-schweiz.de
+55	Golf Club Wasserburg Anholt	Schloß 3	Isselburg	3390	4327		www.golfclub-anholt.de
+38,41	SUS Isselburg e.V.	Am Fenn 3	Isselburg	3385	4519
+50	Skateplatz			3380	4542
+39	Mehrzweckhalle Isselburg			3382	4546
+39	Sportpark Isselburg	Klompenweg 41	Isselburg	3376	4686
+5	Dr. med. Anne Bong	Moritz-von-Nassau-Straße 19	Emmerich am Rhein	3482	2333			Mo, Di, Do 8:00–13:00, Mo 13:30–15:00, Di, Do 14:00–18:00, Fr 7:30–12:30
+8	Dr. med. Dieter Abels	Moritz-von-Nassau-Straße 19	Emmerich am Rhein	3482	2336
+8	Dr. med. Markus Korten	Moritz-von-Nassau-Straße 19	Emmerich am Rhein	3482	2337
+0,8,4	Emmerich Vital	Moritz-von-Nassau-Straße 19	Emmerich am Rhein	3482	2338		emmerich-vital.de
+17	Dr. med. Stefan Dahms			3483	2338			Mo–Fr 7:30–12:00, Mo, Do 13:00–14:30
+0	Dr. med. Arun Subburayalu und Reiner Wilbertz	Moritz-von-Nassau-Straße 19	Emmerich am Rhein	3482	2338
+0	GD Dres. Calaminus/Kalmbach	Frankenstraße 20b	Emmerich am Rhein	3484	2508
+27	Praxis für Logopädie und Lerntherapie	Frankenstraße 21-23	Emmerich am Rhein	3480	2539
+87	Ortsverband Emmerich (L04)	Speelberger Straße 215	Emmerich am Rhein	3486	2562			2. und 4. Fr im Monat 20:00–21:00; So 11:00–13:00
+38	Clubheim SC Westfalia Anholt	Gendringer Straße 72	Isselburg	3530	4162
+41	SC Westfalia Anholt			3539	4169
+24	Herco Schreurs			3463	4247	02874 2775
+1	Dr. Christof Föcking			3466	4248	02874 9059079	www.dr-foecking-und-kollegen.de
+1	Frau Ulrike Schulta			3503	4264	02874 94010
+31	Heimathafen Anholt			3464	4271	02874 7859818	www.heimathafen-wellness.de
+39	Mehrzweckhalle Anholt	Schneidkuhle 14	Isselburg	3493	4276
+72	Stadtbücherei			3465	4280			Mo, Mi, Fr 15:00–18:00
+52	Bouleanlage Anholt			3473	4286
+36	Bewegungspark			3499	4288
+0	Dr. med. Jan Derbot			3459	4314	02874 869
+15	Augustahospital Anholt			3486	4335	02874 46 0	www.augustahospital.de
+23	Gesundheitszentrum Augustahospital	Edmund-Janssen-Straße 48-50	Isselburg	3492	4346
+23	Gemeinschaftspraxis Katzer Schweckhorst	Edmund-Janssen-Straße 48-50	Isselburg	3492	4346	02874 95666	praxis-schweckhorst.de	Mo–Fr 9:00–12:00; Mo, Di, Do 15:30–17:30; Feiertag zu
+67	Blick in das Rheintal			3635	1720
+55	Golfclub Borghees			3597	2050
+52				3562	2188
+86	Kulturscheune			3566	2191
+60	BLB DU/Emmerich/Standortschießanlage			3578	2882
+72	Suderwick	Hellweg 48	Bocholt	3602	4932
+87,41	GSV Viktoria Suderwick 09 e.V.			3581	4941
+40	't Eltense Bürgerbad	Seminarstraße 21	Emmerich am Rhein	3689	1619
+54	Minigolf Hoch-Elten			3654	1716
