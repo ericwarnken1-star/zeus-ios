@@ -29,8 +29,8 @@ intro-gross2 -screen start -intro.page 2 -zeus.design hell -zeus.bigText YES
 intro-weg -zeus.tab 2 -zeus.design glas -scroll.y 330 -start.test loeschen
 intro-koerper -screen koerper -zeus.design glas
 intro-ziele -screen ziele -zeus.design hell
-uhr-wecker -screen hud -zeus.design glas -scroll.y 1000
-uhr-wecker-hell -screen hud -zeus.design hell -scroll.y 1000
+uhr-wecker -screen hud -zeus.design glas -scroll.y 2350
+uhr-wecker-hell -screen hud -zeus.design hell -scroll.y 2350
 anl-liste -screen anleitungen -zeus.design glas
 anl-uhr -screen hud -anleitung uhr -zeus.design glas
 anl-uhr-oben -screen hud -zeus.design glas
