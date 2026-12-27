@@ -6,8 +6,6 @@ struct ProgressTab: View {
     @Environment(\.palette) var pal
     @ObservedObject private var notes = Notifier.shared
     @State private var scores = DayScores()
-    @State private var hrv: (Double?, Double?) = (nil, nil)
-    @State private var healthResting: [Date: Double] = [:]
     @State private var showStats = false
     @State private var showReport = false
     @State private var loaded = false
@@ -69,15 +67,13 @@ struct ProgressTab: View {
     // MARK: Laden
 
     @MainActor private func load() async {
-        hrv = await Recovery.hrv()
-        healthResting = await Recovery.healthResting()
+        await RecoveryHealth.shared.load(ask: true)
         recompute()
         vo2 = await Fitness.vo2max(age: w.workout.age, resting: scores.restingBase ?? scores.restingHR)
     }
 
     private func recompute() {
-        scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,
-                                  hrv: (today: hrv.0, base: hrv.1), healthResting: healthResting)
+        scores = Recovery.today(w)
         // Einmal je Minute reicht, beide gehen durch den ganzen Verlauf
         week = WeeklySummary.build(history: w.history, live: w.live)
         records = Records.shared.all(history: w.history, live: w.live)

@@ -88,7 +88,7 @@ struct EditFoodView: View {
                         Button("Doppelt") { set(g * 2) }.disabled(!ok)
                     }
                     .buttonStyle(HUDButtonStyle())
-                    Button("Speichern") { NutritionStore.shared.setGrams(food, g); dismiss() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok).opacity(ok ? 1 : 0.4)
+                    Button("Speichern") { NutritionStore.shared.setGrams(food, g); dismiss() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok)
                 }
                 .padding(16)
             }

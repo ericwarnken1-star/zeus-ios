@@ -206,7 +206,7 @@ struct TrainDayView: View {
         }
         .onAppear {
             guard readiness == nil, let p = train.plan, Calendar.current.isDateInToday(TrainRules.date(p, ref.week, ref.day)) else { return }
-            readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:]).readiness
+            readiness = Recovery.today(w).readiness
             if let r = readiness, r < 34 { light = true }
         }
         .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).environmentObject(w).environment(\.palette, pal) }

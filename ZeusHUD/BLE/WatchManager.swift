@@ -12,8 +12,8 @@ final class WatchManager: NSObject, ObservableObject {
             switch self {
             case .off: return "BT aus"
             case .idle: return "Getrennt"
-            case .scanning: return "Suche…"
-            case .connecting: return "Verbinde…"
+            case .scanning: return "Suche …"
+            case .connecting: return "Verbinde …"
             case .needsBind: return "Nur live"
             case .confirmOnWatch: return "Auf Uhr bestätigen"
             case .connected: return "Verbunden"
@@ -502,7 +502,7 @@ final class WatchManager: NSObject, ObservableObject {
     private func startRealtime() { if liveOn { send(.sync, FC.Key.realtime, [0, 0x43, 5, 3]  /* Puls(1) + SpO₂(2) + Stress(64) */) } }
     func toggleLive() { liveOn.toggle(); liveOn ? startRealtime() : send(.sync, FC.Key.realtime, [0, 0, 5, 3]) }
     func syncTime() { send(.settings, FC.Key.time, FC.packTime(Date())); flash("Uhrzeit an die Uhr gesendet") }
-    func refreshValues() { send(.settings, FC.Key.batt); send(.sync, FC.Key.today); send(.settings, FC.Key.rhr); flash("Werte werden geholt…") }
+    func refreshValues() { send(.settings, FC.Key.batt); send(.sync, FC.Key.today); send(.settings, FC.Key.rhr); flash("Werte werden geholt …") }
     func toggleFindWatch() {
         findingWatch.toggle()
         send(.settings, findingWatch ? FC.Key.findWatch : FC.Key.findWatchStop)
@@ -570,7 +570,7 @@ final class WatchManager: NSObject, ObservableObject {
         if feat(13) { q.append(18) }
         if feat(22) && feat(13) { q.append(146) }
         sync.queue = q; sync.total = q.count
-        syncInfo = "Synchronisiere Verlauf…"
+        syncInfo = "Synchronisiere Verlauf …"
         nextSync()
     }
 
@@ -657,7 +657,7 @@ final class WatchManager: NSObject, ObservableObject {
     }
 
     func exportToHealth(full: Bool = false) {
-        healthInfo = "Speichere in Apple Health…"
+        healthInfo = "Speichere in Apple Health …"
         let h = history, l = live
         Task { @MainActor in
             do {
@@ -814,7 +814,7 @@ extension WatchManager: CBCentralManagerDelegate {
     }
 
     func centralManager(_ central: CBCentralManager, didConnect p: CBPeripheral) {
-        addLog("Verbunden, suche Dienste…")
+        addLog("Verbunden, suche Dienste …")
         seq = 0; rx = nil; writeQueue = []; waitingForWrite = false; loggedIn = false
         p.discoverServices([FC.service, FC.wechatService])
     }
@@ -865,7 +865,7 @@ extension WatchManager: CBPeripheralDelegate {
 
     func peripheral(_ p: CBPeripheral, didUpdateNotificationStateFor c: CBCharacteristic, error: Error?) {
         if c.uuid == FC.notify, error == nil, writeChar != nil {
-            addLog("FitCloud-Dienst bereit, melde an…")
+            addLog("FitCloud-Dienst bereit, melde an …")
             send(.auth, FC.Key.login, token())
         }
     }

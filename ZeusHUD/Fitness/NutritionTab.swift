@@ -400,7 +400,7 @@ struct DevicesView: View {
                     HStack { Text("Geräte").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                     Text("Hier verbindest du Waagen und Pulsgurte mit Bluetooth. Schalte das Gerät ein und tippe auf „Geräte suchen“.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
-                    Button(s.scanning ? "Suche läuft…" : "Geräte suchen") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
+                    Button(s.scanning ? "Suche läuft …" : "Geräte suchen") { s.scan() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(s.scanning)
                     if !s.info.isEmpty { Text(s.info).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     ForEach(s.found) { d in
                         Button { s.connect(d) } label: {

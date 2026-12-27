@@ -134,6 +134,12 @@ enum Recovery {
         return d
     }
 
+    /// Tagesform von heute mit HRV und Ruhepuls aus Apple Health, auf jeder Seite gleich gerechnet
+    @MainActor static func today(_ w: WatchManager) -> DayScores {
+        let h = RecoveryHealth.shared
+        return compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: h.hrv, healthResting: h.resting)
+    }
+
     // MARK: HRV aus Apple Health (falls vorhanden, z. B. von anderen Geräten)
     static func hrv() async -> (Double?, Double?) {
         let store = HealthExporter.shared.store
@@ -156,6 +162,32 @@ enum Recovery {
         var out: [Date: Double] = [:]
         for x in r.resting { out[x.day] = x.value }
         return out
+    }
+}
+
+/// HRV und Ruhepuls aus Apple Health, einmal geladen für alle Seiten.
+/// Sonst zeigt „Fortschritt“ eine andere Tagesform als die Startseite und das Widget.
+@MainActor
+final class RecoveryHealth: ObservableObject {
+    static let shared = RecoveryHealth()
+    @Published private(set) var loaded: Date?
+    private(set) var hrv: (today: Double?, base: Double?) = (today: nil, base: nil)
+    private(set) var resting: [Date: Double] = [:]
+    private var busy = false
+
+    /// `ask`: darf das Fenster für die Erlaubnis öffnen. Ohne wird nur geladen, wenn die Frage schon beantwortet ist.
+    func load(ask: Bool = false) async {
+        if let l = loaded, Date().timeIntervalSince(l) < 1800, Calendar.current.isDateInToday(l) { return }
+        guard !busy, HealthExporter.shared.isAvailable else { return }
+        busy = true; defer { busy = false }
+        if !ask {
+            let h = HealthExporter.shared
+            guard (try? await h.store.statusForAuthorizationRequest(toShare: h.writeTypes, read: HealthReader.readTypes)) == .unnecessary else { return }
+        }
+        // Zuerst der Ruhepuls: dabei fragt iOS nach der Erlaubnis
+        let r = await Recovery.healthResting(), v = await Recovery.hrv()
+        resting = r; hrv = (today: v.0, base: v.1)
+        loaded = Date()
     }
 }
 

@@ -224,7 +224,7 @@ private struct TransferSave: View {
                 if let hint { Text(hint).font(HUDFont.body(16)).foregroundColor(Palette.amber) }
                 Text("Merk dir das Passwort gut. Ohne das Passwort kommt niemand an die Daten, auch wir nicht.").font(HUDFont.body(16)).foregroundColor(Palette.text)
                 Button(busy ? "Einen Moment …" : "Datei sichern oder senden") { make() }
-                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready).opacity(ready ? 1 : 0.5)
+                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
                 if !info.isEmpty { Text(info).font(HUDFont.body(16)).foregroundColor(good ? Palette.green : Palette.amber) }
                 if let last { Text("Zuletzt gesichert: \(last.formatted(date: .long, time: .shortened)) Uhr").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
             }
@@ -291,7 +291,7 @@ struct TransferLoad: View {
             Text("Datei gefunden. Gib jetzt das Passwort ein, das du dir auf dem alten iPhone ausgedacht hast.").font(HUDFont.body(16)).foregroundColor(Palette.text)
             PasswordField(hint: "Passwort", text: $pw, show: show)
             Toggle("Passwort zeigen", isOn: $show).tint(Palette.green).font(HUDFont.body(17)).foregroundColor(Palette.text)
-            Button(busy ? "Einen Moment …" : "Öffnen") { open() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || pw.isEmpty).opacity(pw.isEmpty ? 0.5 : 1)
+            Button(busy ? "Einen Moment …" : "Öffnen") { open() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(busy || pw.isEmpty)
         }
         Button(file == nil ? "Datei auswählen" : "Andere Datei auswählen") { hideKeyboard(); error = ""; picking = true }.buttonStyle(HUDButtonStyle(filled: file == nil)).disabled(busy)
     }

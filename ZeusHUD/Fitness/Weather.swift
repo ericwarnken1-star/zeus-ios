@@ -67,6 +67,7 @@ final class WeatherStore: NSObject, ObservableObject, CLLocationManagerDelegate 
 
     private let lm = CLLocationManager()
     private var coord: CLLocationCoordinate2D?
+    private var coordAt = Date.distantPast
     private var fetchedAt: Date?
     private var profile = "laufen"
 
@@ -86,7 +87,10 @@ final class WeatherStore: NSObject, ObservableObject, CLLocationManagerDelegate 
         default: break
         }
         denied = false
-        if let c = coord ?? lm.location?.coordinate { fetch(c) } else { loading = true; lm.requestLocation() }
+        // Wer unterwegs ist, bekommt das Wetter von hier und nicht das vom Morgen
+        if let c = coord, Date().timeIntervalSince(coordAt) < 15 * 60 { fetch(c) }
+        else if let l = lm.location, Date().timeIntervalSince(l.timestamp) < 15 * 60 { fetch(l.coordinate) }
+        else { loading = true; lm.requestLocation() }
     }
 
     private func fetch(_ c: CLLocationCoordinate2D) {
@@ -108,7 +112,7 @@ final class WeatherStore: NSObject, ObservableObject, CLLocationManagerDelegate 
 
     nonisolated func locationManager(_ manager: CLLocationManager, didUpdateLocations locs: [CLLocation]) {
         guard let c = locs.last?.coordinate else { return }
-        Task { @MainActor in coord = c; fetch(c) }
+        Task { @MainActor in coord = c; coordAt = Date(); fetch(c) }
     }
     nonisolated func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
         Task { @MainActor in loading = false; self.error = "Standort für das Wetter nicht gefunden." }
@@ -171,7 +175,7 @@ struct WeatherCard: View {
                     Text("\(Int(now.wind)) km/h" + (now.gust.map { " · Böen \(Int($0))" } ?? ""))
                 }
                 .font(HUDFont.body(13)).foregroundColor(Palette.text)
-                Text(now.precip > 0 ? String(format: "%.1f mm Regen", locale: german, now.precip) : "kein Regen").font(HUDFont.body(12)).foregroundColor(Palette.dim)
+                Text([now.prob.map { "\(Int($0)) %" }, now.precip > 0 ? String(format: "%.1f mm", locale: german, now.precip) : "kein Regen"].compactMap { $0 }.joined(separator: " · ")).font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 if let uv = now.uv, uv >= 3 { Text("UV \(Int(uv.rounded()))").font(HUDFont.body(12)).foregroundColor(Palette.dim) }
             }
         }
@@ -187,7 +191,7 @@ struct WeatherCard: View {
                 Text(h.text).font(HUDFont.body(13)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
             }
         }
-        if let b = r.best_hour, let d = ISO8601DateFormatter().date(from: b) {
+        if let b = r.best_hour, let d = ISO8601DateFormatter().date(from: b), d > Date().addingTimeInterval(-1800) {
             Text("Besser um \(d.formatted(date: .omitted, time: .shortened)) Uhr").font(HUDFont.body(13, bold: true)).foregroundColor(pal.accent)
         }
         ScrollView(.horizontal, showsIndicators: false) {
@@ -205,6 +209,7 @@ struct WeatherCard: View {
                 }
             }
         }
+        if !store.error.isEmpty { Text(store.error).font(HUDFont.body(13)).foregroundColor(Palette.amber) }
         Text("\(r.attribution). Dein Standort geht auf etwa 1 km gerundet und ohne Konto-Bezug über den DigiFit-Server an MET Norway. DigiFit speichert ihn nicht, der Server-Anbieter protokolliert Anfragen kurzzeitig. Hinweise ohne Gewähr.")
             .font(HUDFont.body(10)).foregroundColor(Palette.dim)
     }

@@ -64,8 +64,8 @@ targets:
         NSCameraUsageDescription: Für Barcodes von Lebensmitteln, Fotos vom Essen zum Schätzen der Kalorien, Fotos von Fitnessgeräten sowie Fotos vom Blutdruckmessgerät und von Laborbefunden, um die Werte zu übernehmen, und Fotos von Supermarkt-Prospekten und Haltbarkeitsdaten.
         NSLocationWhenInUseUsageDescription: Für GPS-Läufe und Radfahrten mit Karte, Tempo und Strecke in Apple Health, für das Wetter und den Regenradar vor dem Training sowie um Routen und unter „Entdecken“ Orte in deiner Nähe zu zeigen.
         NSLocationAlwaysAndWhenInUseUsageDescription: Damit ein GPS-Lauf auch bei gesperrtem Bildschirm weiter aufgezeichnet wird.
-        NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Puls, Herzfrequenzvariabilität, Schlaf, SpO₂) in der Statistik und in „Mein Tag“, übernimmt auf Wunsch Gewicht, Trainings und die Periode und zeigt deinen Blutzucker unter „Meine Werte“.
-        NSHealthUpdateUsageDescription: DigiFit speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr sowie Blutdruckwerte aus deinem Tagebuch in Apple Health.
+        NSHealthShareUsageDescription: DigiFit zeigt deine Apple-Health-Daten (Schritte, Distanz, Kalorien, Puls, Herzfrequenzvariabilität, VO₂max, Schlaf, SpO₂, Atemfrequenz, Blutdruck) in der Statistik und in „Mein Tag“, übernimmt auf Wunsch Gewicht, Trainings und die Periode und zeigt deinen Blutzucker unter „Meine Werte“.
+        NSHealthUpdateUsageDescription: DigiFit speichert Puls, Ruhepuls, Schritte, Distanz, Kalorien, SpO₂, Blutdruck, Atemfrequenz und Schlafphasen deiner Uhr sowie Trainings mit Strecke, Essen, Wasser, Gewicht, Körperfett, Achtsamkeitsminuten und Blutdruckwerte aus deinem Tagebuch in Apple Health.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: de.zeushud.app

@@ -109,8 +109,9 @@ struct MenuView: View {
         }
         .onAppear {
             trainings = WorkoutLog.all().filter { $0.start > Date().addingTimeInterval(-7 * 86_400) }
-            scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
+            scores = Recovery.today(w)
         }
+        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in scores = Recovery.today(w) }
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
 

@@ -55,10 +55,8 @@ struct TrainingTab: View {
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
-        .onAppear {
-            readiness = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age,
-                                         hrv: (today: nil, base: nil), healthResting: [:]).readiness
-        }
+        .onAppear { readiness = Recovery.today(w).readiness }
+        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in readiness = Recovery.today(w).readiness }
         .sheet(isPresented: $picking) { SportPicker(selected: $sport).environment(\.palette, pal) }
     }
 

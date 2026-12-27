@@ -35,8 +35,10 @@ struct ZeusApp: App {
                     IntroView(style: style).environment(\.palette, pal)
                 }
                 .onChange(of: phase) { p in
+                    if p == .background { WidgetBridge.push(watch, force: true) }
                     if p == .active {
                         WidgetBridge.push(watch)
+                        Task { await RecoveryHealth.shared.load(); WidgetBridge.push(watch, force: true) }
                         Task { await BPReminder.shared.check(); await MedReminder.check(); await Pantry.shared.check() }
                         Offers.shared.prune()
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
@@ -83,6 +85,8 @@ struct ZeusApp: App {
 /// Antippen der Anzeige auf dem Sperrbildschirm öffnet das laufende Training
 @MainActor private func openWorkout(_ url: URL) {
     guard url.scheme == "digifit" else { return }
+    // Knopf „+250 ml“ im Widget „Heute“
+    if url.host == "wasser" { Router.shared.open(.wasser); return }
     // Ist schon ein Fenster offen (meist das Training selbst), nichts darüberlegen
     let root = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first { $0.isKeyWindow } }.first?.rootViewController
     guard root?.presentedViewController == nil else { return }

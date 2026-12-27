@@ -342,7 +342,7 @@ enum CoachContext {
         let n = NutritionStore.shared
         if let kg = n.latestKg { out.append(String(format: "Gewicht: %.1f kg", kg) + (n.goals.targetKg.map { String(format: ", Zielgewicht %.1f kg", $0) } ?? "")) }
         out.append("Kalorienziel: \(Int(n.goals.kcal)) kcal")
-        let d = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: age, hrv: (today: nil, base: nil), healthResting: [:])
+        let d = Recovery.today(w)
         if let r = d.readiness { out.append("Tagesform heute: \(r)/100") }
         out.append(String(format: "Belastung heute: %.1f/21, Ziel %d–%d", d.strain, Int(d.strainTarget.lowerBound), Int(d.strainTarget.upperBound)))
         if let s = d.sleepScore { out.append("Schlaf-Score letzte Nacht: \(s)" + (d.sleepHours.map { String(format: " (%.1f h)", $0) } ?? "")) }

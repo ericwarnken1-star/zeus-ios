@@ -220,7 +220,7 @@ struct ConsentSheet: View {
                         // Zustimmung zuerst melden, dann geht der erste Upload bzw. die erste KI-Anfrage los
                         Task { await consent.sendPending(kind.rawValue); dismiss(); consent.answered(kind, true) }
                     }
-                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked).opacity(checked ? 1 : 0.5)
+                    .buttonStyle(HUDButtonStyle(filled: true)).disabled(!checked)
                     Button("Nicht jetzt") {
                         if kind == .health { consent.health = false } else { consent.ai = false }
                         dismiss(); consent.answered(kind, false)

@@ -87,7 +87,7 @@ private struct OwnRecipe: View {
                     title = ""; text = ""; steps = ""
                     done(r)
                 }
-                .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready).opacity(ready ? 1 : 0.5)
+                .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
             }
         }
     }

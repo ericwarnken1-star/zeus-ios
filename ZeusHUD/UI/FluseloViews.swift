@@ -393,7 +393,7 @@ struct FluseloBuddyView: View {
         .navigationTitle("Mein Fluselo")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
-            scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
+            scores = Recovery.today(w)
             #if targetEnvironment(simulator)
             if UserDefaults.standard.bool(forKey: "screenshots") { buddy.demo() }
             #endif

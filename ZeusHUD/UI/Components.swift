@@ -257,7 +257,7 @@ struct HUDButtonStyle: ButtonStyle {
     var filled = false
     var active = false
     @ViewBuilder func makeBody(configuration: Configuration) -> some View {
-        if AppDesign.current.techy { cyber(configuration) } else { modern(configuration) }
+        if AppDesign.current.techy { cyber(configuration).modifier(DimDisabled()) } else { modern(configuration).modifier(DimDisabled()) }
     }
 
     /// Bei einer Zeile eine Kapsel, bei zwei Zeilen ein abgerundetes Rechteck
@@ -301,6 +301,12 @@ struct HUDButtonStyle: ButtonStyle {
             .shadow(color: pal.accent.opacity(filled || active ? 0.4 : 0), radius: 10)
             .opacity(configuration.isPressed ? 0.6 : 1)
     }
+}
+
+/// Gesperrte Knöpfe blasser zeigen, sonst sieht es aus, als ob sie nichts tun
+struct DimDisabled: ViewModifier {
+    @Environment(\.isEnabled) private var on
+    func body(content: Content) -> some View { content.opacity(on ? 1 : 0.5) }
 }
 
 /// Fläche eines Knopfes im neuen Stil

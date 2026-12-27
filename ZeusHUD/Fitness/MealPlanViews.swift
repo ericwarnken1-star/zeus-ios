@@ -268,7 +268,7 @@ struct MealPrefsView: View {
                 Button("Mag ich") { plans.addFood(own, 1); own = "" }.buttonStyle(HUDButtonStyle())
                 Button("Mag ich nicht") { plans.addFood(own, -1); own = "" }.buttonStyle(HUDButtonStyle())
             }
-            .disabled(own.trimmingCharacters(in: .whitespaces).count < 2).opacity(own.trimmingCharacters(in: .whitespaces).count < 2 ? 0.5 : 1)
+            .disabled(own.trimmingCharacters(in: .whitespaces).count < 2)
             diet
             weekPanel
             planning

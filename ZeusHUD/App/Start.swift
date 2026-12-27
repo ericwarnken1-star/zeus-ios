@@ -228,7 +228,7 @@ struct BodyView: View {
                     BodyAbout(d: d)
                     BodyAim(d: d)
                     Button("Speichern") { hideKeyboard(); d.save(); dismiss(); Router.shared.flash("Gespeichert") }
-                        .buttonStyle(HUDButtonStyle(filled: true)).disabled(d.input.problem != nil).opacity(d.input.problem == nil ? 1 : 0.5)
+                        .buttonStyle(HUDButtonStyle(filled: true)).disabled(d.input.problem != nil)
                     Text(privateNote).font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
@@ -318,7 +318,7 @@ private struct IntroContent: View {
                             Button("Später, zur Startseite") { intro.close(); Router.shared.home() }.buttonStyle(HUDButtonStyle())
                         }
                     } else {
-                        Button("Weiter") { hideKeyboard(); intro.go(intro.page + 1) }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok).opacity(ok ? 1 : 0.5)
+                        Button("Weiter") { hideKeyboard(); intro.go(intro.page + 1) }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!ok)
                     }
                 }
                 .frame(maxWidth: 480)

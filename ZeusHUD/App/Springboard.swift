@@ -242,9 +242,8 @@ struct HomeTab: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 6) { if dragging == d { dragging = nil } }
         }
         .onChange(of: router.closeFolder) { _ in withAnimation { openFolder = nil; editing = false; page = 0 } }
-        .onAppear {
-            scores = Recovery.compute(history: w.history, live: w.live, liveHR: w.liveHR, age: w.workout.age, hrv: (today: nil, base: nil), healthResting: [:])
-        }
+        .onAppear { scores = Recovery.today(w) }
+        .onReceive(RecoveryHealth.shared.$loaded.dropFirst()) { _ in scores = Recovery.today(w) }
         .sheet(isPresented: $adding) { AddToHomeView(page: page).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
