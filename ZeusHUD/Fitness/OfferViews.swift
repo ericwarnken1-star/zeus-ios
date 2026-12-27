@@ -79,7 +79,6 @@ struct OffersView: View {
         SectionTitle(text: "Wo was kaufen")
         if stops.isEmpty { MealNote(text: names.isEmpty ? "Deine Einkaufsliste ist leer." : "Von deiner Einkaufsliste ist gerade nichts im Angebot.", size: 15) }
         ForEach(stops) { StopPanel(stop: $0, all: names.count) }
-        Button("Einkaufsliste") { Router.shared.open(.einkauf) }.buttonStyle(HUDButtonStyle())
     }
 
     private var scan: some View {
