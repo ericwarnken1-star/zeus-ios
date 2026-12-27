@@ -189,6 +189,10 @@ enum Screenshots {
         case "pro": ProView()
         #if targetEnvironment(simulator)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
+        case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
+        case "trainingsplan": NavigationStack { TrainPlanView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.demo() }
+        case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
+        case "trainingsplan-satz": TrainPlayerView(ref: TrainPlans.shared.demoDay, light: false).onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { TrainRun.shared.demo() } }
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "einkauf": NavigationStack { ShoppingView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }

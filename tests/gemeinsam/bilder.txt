@@ -72,3 +72,11 @@ umzug-glas -screen umzug -zeus.design glas
 umzug-unten -screen umzug -zeus.design glas -scroll.y 900
 umzug-hell -screen umzug -zeus.design hell
 umzug-cyber-gross -screen umzug -zeus.design cyber -zeus.bigText YES
+training-neu -screen trainingsplan-neu -zeus.design glas
+training-neu-unten -screen trainingsplan-neu -zeus.design glas -scroll.y 900
+training-plan -screen trainingsplan -zeus.design glas
+training-plan-hell -screen trainingsplan -zeus.design hell
+training-tag -screen trainingsplan-tag -zeus.design glas
+training-tag-gross -screen trainingsplan-tag -zeus.design glas -zeus.bigText YES
+training-satz -screen trainingsplan-satz -zeus.design glas
+training-satz-cyber -screen trainingsplan-satz -zeus.design cyber

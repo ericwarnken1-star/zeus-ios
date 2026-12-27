@@ -275,9 +275,7 @@ struct CoachTab: View {
             ForEach(quick, id: \.text) { q in
                 AskCard(symbol: q.symbol, color: q.color, text: q.text) { send(q.text) }.disabled(!cloud.loggedIn || sending)
             }
-            if cloud.loggedIn {
-                AIPlanButton { Router.shared.flash("Dein KI-Wochenplan steht im Training-Reiter") }
-            }
+            AskCard(symbol: "dumbbell.fill", color: Hue.training, text: "KI-Trainingsplan für dein Ziel erstellen") { Router.shared.open(.kiplan) }
             Text("Hinweise des Coaches ersetzen keine ärztliche Beratung. Für die Antwort werden deine zusammengefassten Werte an Claude (Anthropic, USA) geschickt. Anthropic nutzt sie nicht zum Training; sie können dort bis zu 30 Tage gespeichert werden.")
                 .font(HUDFont.body(12)).foregroundColor(Palette.dim)
         }
