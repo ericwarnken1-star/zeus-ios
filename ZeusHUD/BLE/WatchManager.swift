@@ -129,9 +129,9 @@ final class WatchManager: NSObject, ObservableObject {
     @Published private(set) var liveHR: [Sample] = []
 
     var isConnected: Bool { status == .connected }
-    /// Verbunden, auch ohne Anmeldung (Live-Werte)
     /// Ist eine Uhr gemerkt? Sonst heißt es „Uhr verbinden“ statt „Uhr getrennt“.
     var paired: Bool { UserDefaults.standard.string(forKey: savedIDKey) != nil }
+    /// Verbunden, auch ohne Anmeldung (Live-Werte)
     var hasLink: Bool { writeChar != nil && peripheral?.state == .connected }
 
     // MARK: Protokoll-Log
