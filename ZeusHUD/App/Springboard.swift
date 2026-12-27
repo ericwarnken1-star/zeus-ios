@@ -278,8 +278,8 @@ struct HomeTab: View {
             HStack(spacing: 16) {
                 Button { router.open(.uhr) } label: {
                     HStack(spacing: 6) {
-                        Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 8, height: 8)
-                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(HUDFont.ui(15, .semibold))
+                        Circle().fill(connected ? Palette.green : w.paired ? Palette.amber : Palette.dim).frame(width: 8, height: 8)
+                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : w.paired ? "Uhr getrennt" : "Uhr verbinden").font(HUDFont.ui(15, .semibold))
                     }
                     .padding(.horizontal, 16).frame(height: 44).background(GlassBackground(shape: Capsule()))
                 }.buttonStyle(.plain)
@@ -522,6 +522,7 @@ struct AppIcon: View {
                 }
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
+                .overlay(alignment: .topTrailing) { if dest == .tagesform { DueBadge() } }
                 if showLabel {
                     Text(dest.title).font(HUDFont.ui(12, .medium)).foregroundColor(Palette.text)
                         .lineLimit(1).minimumScaleFactor(0.75)
@@ -990,8 +991,8 @@ struct AddToHomeView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
                         SearchField("Widgets und Symbole suchen", text: $q)
-                        let widgets = WidgetKind.allCases.filter { match($0.title) }, icons = Dest.searchable.filter { match($0.title + " " + $0.keywords) }
-                        let heart = match("herz puls"), coach = match("coach frag"), hits = heart || coach || !widgets.isEmpty
+                        let found = self.found, widgets = found.widgets, icons = found.icons
+                        let heart = found.heart, coach = found.coach, hits = heart || coach || !widgets.isEmpty
                         if !hits && icons.isEmpty {
                             Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Wasser“.").font(HUDFont.body(16)).foregroundColor(Palette.dim).padding(4)
                         }
@@ -1027,9 +1028,15 @@ struct AddToHomeView: View {
         }
     }
 
-    private func match(_ s: String) -> Bool {
-        let t = q.lowercased().trimmingCharacters(in: .whitespaces)
-        return t.isEmpty || s.lowercased().contains(t)
+    /// Widgets und Symbole zusammen suchen, damit Tippfehler nur zählen, wenn sonst nichts passt
+    private var found: (heart: Bool, coach: Bool, widgets: [WidgetKind], icons: [Dest]) {
+        let kinds = WidgetKind.allCases, pages = Dest.searchable, first = 2 + kinds.count
+        guard !q.trimmingCharacters(in: .whitespaces).isEmpty else { return (true, true, Array(kinds), pages) }
+        var list: [(title: String, words: String)] = [(title: "Herz", words: "puls"), (title: "Coach-Leiste", words: "frag ki")]
+        list += kinds.map { (title: $0.title, words: "") }
+        list += pages.map { (title: $0.title, words: $0.keywords) }
+        let hits = Finder.find(q, in: list)
+        return (hits.contains(0), hits.contains(1), hits.filter { $0 >= 2 && $0 < first }.map { kinds[$0 - 2] }, hits.filter { $0 >= first }.map { pages[$0 - first] })
     }
 
     private func gallery(_ t: String, _ sym: String, _ color: Color, add: @escaping () -> Void) -> some View {

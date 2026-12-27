@@ -130,6 +130,8 @@ final class WatchManager: NSObject, ObservableObject {
 
     var isConnected: Bool { status == .connected }
     /// Verbunden, auch ohne Anmeldung (Live-Werte)
+    /// Ist eine Uhr gemerkt? Sonst heißt es „Uhr verbinden“ statt „Uhr getrennt“.
+    var paired: Bool { UserDefaults.standard.string(forKey: savedIDKey) != nil }
     var hasLink: Bool { writeChar != nil && peripheral?.state == .connected }
 
     // MARK: Protokoll-Log

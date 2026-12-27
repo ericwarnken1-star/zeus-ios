@@ -169,16 +169,16 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     /// Suchbegriffe
     var keywords: String {
         switch self {
-        case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen tagesform"
+        case .tagesform: return "fortschritt erholung readiness belastung schlaf serien rekorde vo2max abzeichen tagesform heute schritte übersicht"
         case .woche: return "wochenrückblick rückblick story wochenbericht beste momente rekorde teilen bilder sonntag wrapped"
         case .statistik: return "verlauf woche monat schritte schlaf puls diagramm"
         case .bericht: return "gesundheit hinweise auffällig zusammenfassung auswertung schlaf ruhepuls stress spo2 trend"
         case .level: return "xp punkte abenteuer virtuelle strecken alpen jakobsweg herz stile freischalten"
-        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress"
-        case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu"
-        case .training: return "workout puls zonen sportart starten"
+        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress armband smartwatch"
+        case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu wandern spazieren gehen walken fahrrad"
+        case .training: return "workout puls zonen sportart starten sport herzfrequenz"
         case .nachtragen: return "training vergessen eintragen manuell von hand nachträglich gestern workout hinzufügen"
-        case .kraft: return "gewichte sätze logbuch gym"
+        case .kraft: return "gewichte sätze logbuch gym krafttraining hanteln muskeln"
         case .kiplan: return "ki trainingsplan plan erstellen workout kraft ausdauer beweglichkeit dehnen yoga pilates hiit tabata zirkel intervalle supersatz gleichgewicht wochenplan muskelaufbau abnehmen bodybuilding dreikampf calisthenics klimmzug liegestütz halbmarathon marathon triathlon trainingsziel spagat handstand haltung beckenboden"
         case .trainVorlieben: return "ziel tage geräte methoden schonen"
         case .plan: return "trainingsplan couch 5k gym einsteiger wochenplan fertige pläne"
@@ -186,11 +186,11 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .atmen: return "entspannen meditation stress ruhe"
         case .routen: return "verzeichnis teilen bewerten rekord bestenliste strecke nachlaufen"
         case .entdecken: return "suche arzt ärzte zahnarzt physio physiotherapie fitnessstudio sport verein hobby hobbys aktivitäten ausflug freizeit in der nähe umkreis merkliste wunschliste möchte ich machen ideen kurs yoga klettern schwimmbad"
-        case .essen: return "kalorien lebensmittel barcode mahlzeit eintragen"
+        case .essen: return "kalorien lebensmittel barcode mahlzeit eintragen kcal scannen"
         case .essenSprache: return "sprache sprechen sagen diktieren mikrofon stimme kalorien lebensmittel mahlzeit eintragen satz"
         case .fotoEssen: return "kalorien schätzen ki foto mahlzeit"
-        case .wasser: return "trinken wasser"
-        case .ernaehrung: return "kalorien nährwerte fasten gewicht"
+        case .wasser: return "trinken wasser glas getränk"
+        case .ernaehrung: return "kalorien nährwerte fasten gewicht kcal eiweiß essen trinken wiegen eintragen abnehmen"
         case .ziele: return "kalorienziel wasserziel zielgewicht schrittziel"
         case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge vorlieben allergie mag ich nicht"
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"
@@ -199,25 +199,25 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .rezepte: return "rezept kochen backen kochbuch gerichte zutaten einkaufsliste ki idee"
         case .angebote: return "supermarkt prospekt sparen einkaufen plz markt rewe edeka lidl aldi netto penny kaufland preis"
         case .vorrat: return "mhd mindesthaltbarkeit haltbar kühlschrank ablaufen verbrauchsdatum lebensmittel aufbrauchen einfrieren"
-        case .waagen: return "waage brustgurt sensoren bluetooth"
+        case .waagen: return "waage brustgurt sensoren bluetooth wiegen gewicht pulsgurt"
         case .coach: return "ki fragen tipps claude chat"
         case .buddy: return "fluselo maskottchen figur begleiter outfit kleiderschrank belohnung laune motivation fit müde"
         case .stimmung: return "laune gefühl energie tagebuch wohlbefinden mood"
         case .zyklus: return "periode menstruation regel eisprung frauen"
-        case .medis: return "tabletten pillen supplements supplemente vitamine erinnerung einnahme"
+        case .medis: return "tabletten pillen supplements supplemente vitamine erinnerung einnahme medizin"
         case .blutdruck: return "messgerät foto systolisch diastolisch mmhg rr puls tagebuch übersicht"
         case .werte: return "labor laborwerte befund blutbild blutwerte blutzucker glukose sensor cgm libre dexcom cholesterin hba1c verlauf übersicht foto pdf"
-        case .freunde: return "feed kudos kommentare challenges live standort freunde"
-        case .konto: return "anmelden registrieren sync sicherung freunde rangliste löschen einwilligung"
+        case .freunde: return "feed kudos kommentare challenges live standort freunde challenge duell hinzufügen einladen"
+        case .konto: return "anmelden registrieren sync sicherung freunde rangliste löschen einwilligung abmelden passwort ändern email hinzufügen einladen"
         case .wusel: return "verbinden app"
         case .importieren: return "importieren apple health strava garmin komoot myfitnesspal gpx tcx csv vergangenheit"
-        case .aussehen: return "design farben herz stil hell dunkel glas warm cyber schrift größe groß kontrast lesbarkeit"
+        case .aussehen: return "design farben herz stil hell dunkel glas warm cyber schrift größe groß kontrast lesbarkeit dunkelmodus"
         case .backup: return "datensicherung backup sichern wiederherstellen"
         case .umzug: return "handywechsel neues iphone altes handy übertragen mitnehmen sichern zurückholen datei passwort export"
-        case .pro: return "abo kaufen premium preis kündigen free"
+        case .pro: return "abo kaufen premium preis kündigen free abonnement bezahlen"
         case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren hilfe kontakt support e-mail"
         case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
-        case .einstellungen: return "optionen konfiguration mitteilungen benachrichtigungen erinnerungen schalter alter gewicht startseite sprach-coach"
+        case .einstellungen: return "optionen konfiguration mitteilungen benachrichtigungen erinnerungen schalter alter gewicht startseite sprach-coach schrittziel schrift"
         default: return ""
         }
     }
@@ -266,7 +266,18 @@ final class Router: ObservableObject {
         if recents.count > 10 { recents.removeFirst(recents.count - 10) }
     }
 
-    func select(tab t: Int) { tab = t; note("t\(t)") }
+    /// Noch ein Tipp auf den offenen Reiter: nach oben, wie auf dem iPhone üblich
+    func select(tab t: Int) {
+        if t == tab, t == 1 || t == 2 { ScrollTop.go() }
+        tab = t; note("t\(t)")
+    }
+
+    /// Herz in der Leiste: sofort zur Startseite. Ein zweiter Tipp gleich danach zeigt, was zuletzt offen war.
+    private var heartAt = Date.distantPast
+    func heart() {
+        let now = Date()
+        if now.timeIntervalSince(heartAt) < 0.38 { heartAt = .distantPast; switcher = true } else { heartAt = now; home() }
+    }
 
     func openRecent(_ key: String) {
         if key.hasPrefix("t"), let t = Int(key.dropFirst()) { select(tab: t) }
@@ -295,8 +306,9 @@ final class Router: ObservableObject {
         switch d {
         case .gps, .training, .essen, .essenSprache, .fotoEssen: cover = d
         case .wasser:
-            NutritionStore.shared.addWater(250)
-            flash("250 ml Wasser eingetragen") { NutritionStore.shared.undoWater() }
+            let n = NutritionStore.shared
+            n.addWater(250)
+            flash("250 ml eingetragen. Heute \(liters(n.waterMl(on: Date()))) von \(liters(n.goals.waterMl)) l.") { n.undoWater() }
         case .coach: select(tab: 3)
         case .ernaehrung: select(tab: 2)
         default:
@@ -340,6 +352,22 @@ final class Router: ObservableObject {
         let u = undo
         flashNo += 1; toast = ""; undo = nil
         u?()
+    }
+}
+
+/// Rollt die sichtbare Seite an den Anfang
+@MainActor
+enum ScrollTop {
+    static func go() {
+        guard let window = UIApplication.shared.connectedScenes.compactMap({ ($0 as? UIWindowScene)?.windows.first { $0.isKeyWindow } }).first else { return }
+        let middle = CGPoint(x: window.bounds.midX, y: window.bounds.midY)
+        func find(_ v: UIView) -> UIScrollView? {
+            if let s = v as? UIScrollView, s.contentSize.height > s.bounds.height, s.convert(s.bounds, to: nil).contains(middle) { return s }
+            for c in v.subviews { if let s = find(c) { return s } }
+            return nil
+        }
+        guard let s = find(window) else { return }
+        s.setContentOffset(CGPoint(x: s.contentOffset.x, y: -s.adjustedContentInset.top), animated: true)
     }
 }
 
@@ -485,17 +513,38 @@ struct AllFunctionsView: View {
 /// Suche über alle Funktionen
 struct SearchView: View {
     @Environment(\.dismiss) var dismiss
-    @State private var q = ""
+    /// Der Suchtext kommt nur für Bildschirmfotos aus den Startwerten
+    @State private var q = Screenshots.active ? UserDefaults.standard.string(forKey: "suche.text") ?? "" : ""
     @FocusState private var focus: Bool
-    var results: [Dest] {
-        let t = q.lowercased().trimmingCharacters(in: .whitespaces)
-        guard !t.isEmpty else { return Dest.searchable }
-        return Dest.searchable.filter { $0.title.lowercased().contains(t) || $0.keywords.contains(t) }
+    private var empty: Bool { q.trimmingCharacters(in: .whitespaces).isEmpty }
+    /// Funktionen und Einstellungen zusammen. Gibt es bei einem davon genaue Treffer, zählen Tippfehler nirgends.
+    private var results: (pages: [Dest], settings: [(area: SettingsArea, item: Setting, words: String)]) {
+        let pages = Dest.searchable
+        if empty { return (pages, []) }
+        let all = q.trimmingCharacters(in: .whitespaces).count < 2 ? [] : SettingsArea.searchable
+        var list: [(title: String, words: String)] = pages.map { (title: $0.title, words: $0.keywords) }
+        list += all.map { (title: $0.item.title, words: $0.words) }
+        let hits = Finder.find(q, in: list)
+        return (hits.filter { $0 < pages.count }.map { pages[$0] }, Array(hits.filter { $0 >= pages.count }.map { all[$0 - pages.count] }.prefix(8)))
     }
-    /// Einzelne Schalter aus den Einstellungen, ab drei Buchstaben
-    private var settings: [(area: SettingsArea, items: [Setting])] { q.trimmingCharacters(in: .whitespaces).count < 3 ? [] : SettingsArea.find(q) }
-    private func go(_ d: Dest) { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { Router.shared.open(d) } }
+    private func leave(_ then: @escaping () -> Void) { dismiss(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { then() } }
+    private func go(_ d: Dest) { leave { Router.shared.open(d) } }
+    private func line(_ title: String, _ symbol: String, _ color: Color, hint: String = "", action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                IconFill(color: color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
+                    .overlay(Image(systemName: symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
+                    if !hint.isEmpty { Text(hint).font(HUDFont.ui(13)).foregroundColor(Palette.dim) }
+                }.multilineTextAlignment(.leading)
+                Spacer()
+                Image(systemName: "chevron.right").foregroundColor(Palette.dim)
+            }.padding(.vertical, 6).contentShape(Rectangle())
+        }.buttonStyle(.plain)
+    }
     var body: some View {
+        let found = results
         NavigationStack {
             ZStack {
                 HUDBackground()
@@ -503,31 +552,19 @@ struct SearchView: View {
                     SearchField("Suchen, z. B. Schlaf, Kajak, Wasser …", text: $q, focus: $focus)
                     ScrollView {
                         LazyVStack(spacing: 6) {
-                            ForEach(results) { d in
-                                Button { go(d) } label: {
-                                    HStack(spacing: 12) {
-                                        IconFill(color: d.color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
-                                            .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
-                                        Text(d.title).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
-                                        Spacer()
-                                        Image(systemName: "chevron.right").foregroundColor(Palette.dim)
-                                    }.padding(.vertical, 6)
-                                }.buttonStyle(.plain)
+                            if empty {
+                                // Ohne Suchwort zuerst, was zuletzt offen war
+                                let recents = Array(Router.shared.recents.reversed().prefix(4))
+                                if !recents.isEmpty { SectionTitle(text: "Zuletzt benutzt") }
+                                ForEach(recents, id: \.self) { k in
+                                    let r = Router.recentInfo(k)
+                                    line(r.title, r.symbol, r.color) { leave { Router.shared.openRecent(k) } }
+                                }
+                                SectionTitle(text: "Alle Funktionen")
                             }
-                            ForEach(settings, id: \.area) { f in
-                                Button { go(f.area.dest) } label: {
-                                    HStack(spacing: 12) {
-                                        IconChip(symbol: "gearshape.fill", color: f.area.color, size: 36)
-                                        VStack(alignment: .leading, spacing: 2) {
-                                            Text(f.items.prefix(3).map(\.title).joined(separator: ", ")).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
-                                            Text("Einstellungen › \(f.area.title)").font(HUDFont.ui(13)).foregroundColor(Palette.dim)
-                                        }.multilineTextAlignment(.leading)
-                                        Spacer()
-                                        Image(systemName: "chevron.right").foregroundColor(Palette.dim)
-                                    }.padding(.vertical, 6)
-                                }.buttonStyle(.plain)
-                            }
-                            if results.isEmpty && settings.isEmpty {
+                            ForEach(found.pages) { d in line(d.title, d.symbol, d.color) { go(d) } }
+                            ForEach(found.settings, id: \.item.title) { f in line(f.item.title, f.area.symbol, f.area.color, hint: "Einstellungen › \(f.area.title)") { go(f.area.dest) } }
+                            if found.pages.isEmpty && found.settings.isEmpty {
                                 Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Rezepte“.").font(HUDFont.body(16)).foregroundColor(Palette.dim)
                                     .multilineTextAlignment(.center).padding(.top, 20)
                             }
@@ -640,8 +677,7 @@ struct BottomBar: View {
                 .overlay(Circle().stroke(IconFill.edge, lineWidth: 1))
                 .frame(maxWidth: .infinity)
                 .contentShape(Rectangle())
-                .onTapGesture(count: 2) { withAnimation(.spring(response: 0.35)) { router.switcher = true } }
-                .onTapGesture { withAnimation(.spring(response: 0.35)) { router.home() } }
+                .onTapGesture { withAnimation(.spring(response: 0.35)) { router.heart() } }
                 .accessibilityLabel("Startseite").accessibilityAddTraits(router.tab == 0 ? [.isButton, .isSelected] : .isButton)
             item(3, "sparkles", "Coach")
             item(4, "square.grid.2x2.fill", "Mehr")
