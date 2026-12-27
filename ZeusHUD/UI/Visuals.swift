@@ -376,7 +376,7 @@ struct Segmented<T: Hashable>: View {
     var body: some View {
         if AppDesign.current.techy {
             HStack(spacing: 8) {
-                ForEach(options, id: \.0) { o in Button(o.1) { selection = o.0 }.buttonStyle(HUDButtonStyle(active: selection == o.0)) }
+                ForEach(options, id: \.0) { o in Button { selection = o.0 } label: { Text(o.1).lineLimit(1).minimumScaleFactor(0.6) }.buttonStyle(HUDButtonStyle(active: selection == o.0)) }
             }
         } else {
             Picker("Auswahl", selection: $selection) { ForEach(options, id: \.0) { Text($0.1).tag($0.0) } }
