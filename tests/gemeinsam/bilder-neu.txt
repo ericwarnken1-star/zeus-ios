@@ -42,6 +42,8 @@ einstellungen -screen einstellungen -zeus.design glas
 einstellungen-suche -screen einstellungen -einstellungen.suche schrift -zeus.design glas
 einstellungen-koerper -screen setIch -zeus.design glas
 einstellungen-mitteilungen -screen setHinweise -zeus.design glas
+anstupser-einstellungen -screen setHinweise -zeus.design glas -scroll.y 600
+anstupser-fluselo -screen buddy -zeus.design hell -scroll.y 1500
 einstellungen-uhr -screen setUhr -zeus.design glas
 einstellungen-training -screen setTraining -zeus.design cyber
 einstellungen-datenschutz -screen setPrivat -zeus.design glas -zeus.bigText YES

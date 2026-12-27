@@ -352,6 +352,7 @@ extension SettingsArea {
             }
         }
         let woche = note("Wochenrückblick am Sonntag", "woche rückblick wochenbericht story bilder", \.weeklyReport)
+        let stups = row("Fluselo stupst dich an", "anstupser schritte trinken bewegen motivation maskottchen uhrzeit") { NudgeSwitch() }
         let druck = row("Blutdruck messen", "messgerät erinnerung uhrzeit") {
             Following(BPReminder.shared) { r in
                 VStack(alignment: .leading, spacing: 8) {
@@ -374,7 +375,7 @@ extension SettingsArea {
         let test = row("Test-Mitteilung", "ausprobieren probe") { Button("Test-Mitteilung") { Notifier.shared.test() }.buttonStyle(HUDButtonStyle()) }
         return [SettingsBlock(title: "Puls", items: [hoch, ruhe]),
                 SettingsBlock(title: "Tag und Schlaf", items: [ziel, schlaf, bett, woche]),
-                SettingsBlock(title: "Erinnerungen", items: [druck, medis, vorrat, trinken]),
+                SettingsBlock(title: "Erinnerungen", items: [stups, druck, medis, vorrat, trinken]),
                 SettingsBlock(title: "Uhr und App", note: "Die Mitteilungen erscheinen auf dem iPhone und, wenn die Uhr iPhone-Mitteilungen anzeigen darf, auch auf der Uhr. WhatsApp, Anrufe und andere Apps zeigt die Uhr direkt über iOS an, dafür braucht es DigiFit nicht.",
                               items: [akku, weg, health, test])]
     }

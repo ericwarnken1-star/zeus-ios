@@ -380,8 +380,11 @@ struct FluseloBuddyView: View {
                         ForEach(FluseloOutfit.all) { o in tile(o, new: fresh.contains { $0.id == o.id }) }
                     }
                     Panel {
-                        Toggle("Auf der Startseite neben dem Herz zeigen", isOn: Binding(get: { buddy.saved.home }, set: { buddy.showOnHome($0) }))
-                            .tint(pal.accent).font(HUDFont.body(16)).foregroundColor(Palette.text)
+                        VStack(alignment: .leading, spacing: 12) {
+                            Toggle("Auf der Startseite neben dem Herz zeigen", isOn: Binding(get: { buddy.saved.home }, set: { buddy.showOnHome($0) }))
+                                .tint(pal.accent).font(HUDFont.body(17)).foregroundColor(Palette.text)
+                            NudgeSwitch()
+                        }
                     }
                     Text("Fluselos Laune wird nur auf deinem iPhone berechnet. Er ist zum Spaß da und kein Urteil über deine Gesundheit: Bist du krank oder brauchst eine Pause, ruh dich aus.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim).padding(.horizontal, 4)

@@ -25,6 +25,9 @@ jobs:
       - name: Fluselo
         if: '!cancelled()'
         run: swiftc ZeusHUD/Fitness/FluseloBuddy.swift tests/fluselo/main.swift -o /tmp/fluselo && /tmp/fluselo ZeusHUD/Resources/fluselo.json
+      - name: Fluselos Anstupser
+        if: '!cancelled()'
+        run: tests/anstupser/pruefen.sh
       - name: Essensplan
         if: '!cancelled()'
         run: tests/essensplan/pruefen.sh

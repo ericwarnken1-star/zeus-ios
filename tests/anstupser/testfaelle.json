@@ -1,0 +1,1557 @@
+[
+ {
+  "name": "1.000 Schritte fehlen abends",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 2,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "zweite Fassung",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 2,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 362,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Fast geschafft! Das sind etwa 10 Minuten. Drehen wir noch eine kleine Runde?"
+  }
+ },
+ {
+  "name": "dritte Fassung",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 2,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 363,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Das sind etwa 10 Minuten zu Fuß, dann haben wir unser Ziel. Kommst du mit?"
+  }
+ },
+ {
+  "name": "auf 100 aufgerundet",
+  "in": {
+   "minute": 1110,
+   "steps": 8920,
+   "age": 10,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.100 Schritte",
+   "body": "Eine Runde raus, etwa 11 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "fast nichts mehr",
+  "in": {
+   "minute": 1110,
+   "steps": 9999,
+   "age": 0,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 100 Schritte",
+   "body": "Eine Runde raus, keine 5 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "genau 400, keine 5 Minuten",
+  "in": {
+   "minute": 1110,
+   "steps": 9600,
+   "age": 0,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 400 Schritte",
+   "body": "Eine Runde raus, keine 5 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "genau 500",
+  "in": {
+   "minute": 1110,
+   "steps": 9500,
+   "age": 0,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 500 Schritte",
+   "body": "Eine Runde raus, etwa 5 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "Stand 11 Minuten alt: vorsichtiger Text",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 11,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Fast am Ziel",
+   "body": "Vorhin fehlten noch rund 1.000 Schritte. Vielleicht hast du sie schon? Sonst drehen wir noch eine kleine Runde."
+  }
+ },
+ {
+  "name": "Stand 3 Stunden alt",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 180,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Fast am Ziel",
+   "body": "Vorhin fehlten noch rund 1.000 Schritte. Vielleicht hast du sie schon? Sonst drehen wir noch eine kleine Runde."
+  }
+ },
+ {
+  "name": "Stand älter: still",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 181,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Alter unbekannt: still",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "genau 30 % fehlen",
+  "in": {
+   "minute": 1110,
+   "steps": 7000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 3.000 Schritte",
+   "body": "Eine Runde raus, etwa 30 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "mehr als 30 % fehlen",
+  "in": {
+   "minute": 1110,
+   "steps": 6999,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "höchstens 3.000",
+  "in": {
+   "minute": 1110,
+   "steps": 11999,
+   "age": 1,
+   "goal": 15000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "kleines Ziel",
+  "in": {
+   "minute": 1110,
+   "steps": 3500,
+   "age": 1,
+   "goal": 5000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.500 Schritte",
+   "body": "Eine Runde raus, etwa 15 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "Ziel geschafft",
+  "in": {
+   "minute": 1110,
+   "steps": 10000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "ohne Schrittwerte",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "0 Schritte: Uhr nicht getragen",
+  "in": {
+   "minute": 1110,
+   "steps": 0,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "schon trainiert",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 30,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "nur kurz trainiert",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 29,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "Training läuft",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": true,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "heute schon gemeldet",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "WASSER": 0
+   }
+  },
+  "out": null
+ },
+ {
+  "name": "gestern gemeldet",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "SCHRITTE": 1
+   }
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "vor 15 Uhr still",
+  "in": {
+   "minute": 899,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "ab 15 Uhr",
+  "in": {
+   "minute": 900,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "20:59 Uhr",
+  "in": {
+   "minute": 1259,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "ab 21 Uhr keine Schritte mehr",
+  "in": {
+   "minute": 1260,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "nachts",
+  "in": {
+   "minute": 120,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 4,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Serie",
+  "in": {
+   "minute": 1110,
+   "steps": 6800,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 6,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 3.200 Schritte",
+   "body": "Dein Schrittziel hast du 6 Tage in Folge geschafft. Etwa 32 Minuten gehen, und es sind 7."
+  }
+ },
+ {
+  "name": "Serie ab 3 Tagen",
+  "in": {
+   "minute": 1110,
+   "steps": 6800,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 2,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Serie, kurze Strecke",
+  "in": {
+   "minute": 1110,
+   "steps": 9700,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 3,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 300 Schritte",
+   "body": "Dein Schrittziel hast du 3 Tage in Folge geschafft. Keine 5 Minuten gehen, und es sind 4."
+  }
+ },
+ {
+  "name": "Serie, zu viel fehlt",
+  "in": {
+   "minute": 1110,
+   "steps": 4999,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 9,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Serie nach dem Training",
+  "in": {
+   "minute": 1110,
+   "steps": 8000,
+   "age": 1,
+   "goal": 10000,
+   "train": 45,
+   "streak": 6,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 2.000 Schritte",
+   "body": "Dein Schrittziel hast du 6 Tage in Folge geschafft. Etwa 20 Minuten gehen, und es sind 7. Brauchst du eine Pause, ist das auch in Ordnung."
+  }
+ },
+ {
+  "name": "Serie nach kurzer Nacht",
+  "in": {
+   "minute": 1110,
+   "steps": 8000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 6,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5.5,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 2.000 Schritte",
+   "body": "Dein Schrittziel hast du 6 Tage in Folge geschafft. Etwa 20 Minuten gehen, und es sind 7. Brauchst du eine Pause, ist das auch in Ordnung."
+  }
+ },
+ {
+  "name": "Serie mit altem Stand",
+  "in": {
+   "minute": 1110,
+   "steps": 8000,
+   "age": 60,
+   "goal": 10000,
+   "train": 0,
+   "streak": 12,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: 12 Tage in Folge",
+   "body": "Vorhin fehlten noch rund 2.000 Schritte bis zum Ziel. Vielleicht hast du sie schon? Sonst machen wir die 13 zusammen voll."
+  }
+ },
+ {
+  "name": "Serie mit altem Stand nach dem Training",
+  "in": {
+   "minute": 1110,
+   "steps": 8000,
+   "age": 60,
+   "goal": 10000,
+   "train": 30,
+   "streak": 12,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SERIE",
+   "page": "BUDDY",
+   "title": "Fluselo: 12 Tage in Folge",
+   "body": "Vorhin fehlten noch rund 2.000 Schritte bis zum Ziel. Vielleicht hast du sie schon? Sonst machen wir die 13 zusammen voll. Brauchst du eine Pause, ist das auch in Ordnung."
+  }
+ },
+ {
+  "name": "Serie, höchstens 5.000",
+  "in": {
+   "minute": 1110,
+   "steps": 6900,
+   "age": 1,
+   "goal": 12000,
+   "train": 0,
+   "streak": 4,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "ein Glas fehlt",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2250,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "WASSER",
+   "page": "ERNAEHRUNG",
+   "title": "Fluselo: Noch ein Glas Wasser",
+   "body": "Dann hast du dein Trinkziel für heute. Prost!"
+  }
+ },
+ {
+  "name": "zwei Gläser fehlen",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2000,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "WASSER",
+   "page": "ERNAEHRUNG",
+   "title": "Fluselo: Noch zwei Gläser Wasser",
+   "body": "Dann hast du dein Trinkziel für heute. Prost!"
+  }
+ },
+ {
+  "name": "251 ml sind zwei Gläser",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2249,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "WASSER",
+   "page": "ERNAEHRUNG",
+   "title": "Fluselo: Noch zwei Gläser Wasser",
+   "body": "Dann hast du dein Trinkziel für heute. Prost!"
+  }
+ },
+ {
+  "name": "zu viel fehlt",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 1999,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "nichts eingetragen",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Trinkziel geschafft",
+  "in": {
+   "minute": 1110,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2500,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Schritte vor Wasser",
+  "in": {
+   "minute": 1110,
+   "steps": 9000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2250,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHRITTE",
+   "page": "BUDDY",
+   "title": "Fluselo: Noch 1.000 Schritte",
+   "body": "Eine Runde raus, etwa 10 Minuten. Ich bin dabei!"
+  }
+ },
+ {
+  "name": "Wasser, wenn die Schritte geschafft sind",
+  "in": {
+   "minute": 1110,
+   "steps": 12000,
+   "age": 1,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 2250,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "WASSER",
+   "page": "ERNAEHRUNG",
+   "title": "Fluselo: Noch ein Glas Wasser",
+   "body": "Dann hast du dein Trinkziel für heute. Prost!"
+  }
+ },
+ {
+  "name": "gemütliche Tage",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "RUHIG",
+   "page": "BUDDY",
+   "title": "Fluselo: Nur 5 Minuten?",
+   "body": "Die letzten Tage waren gemütlich. Eine kleine Runde tut uns beiden gut."
+  }
+ },
+ {
+  "name": "gemütliche Tage, zweite Fassung",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 362,
+   "ago": {}
+  },
+  "out": {
+   "kind": "RUHIG",
+   "page": "BUDDY",
+   "title": "Fluselo: Nur 5 Minuten?",
+   "body": "Einmal frische Luft schnappen? Danach machen wir es uns wieder gemütlich."
+  }
+ },
+ {
+  "name": "gemütliche Tage, dritte Fassung",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 363,
+   "ago": {}
+  },
+  "out": {
+   "kind": "RUHIG",
+   "page": "BUDDY",
+   "title": "Fluselo: Nur 5 Minuten?",
+   "body": "Ich würde mir gern kurz die Beine vertreten. Kommst du mit?"
+  }
+ },
+ {
+  "name": "gefragt vor 2 Tagen",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "RUHIG": 2
+   }
+  },
+  "out": null
+ },
+ {
+  "name": "gefragt vor 3 Tagen",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "RUHIG": 3
+   }
+  },
+  "out": {
+   "kind": "RUHIG",
+   "page": "BUDDY",
+   "title": "Fluselo: Nur 5 Minuten?",
+   "body": "Die letzten Tage waren gemütlich. Eine kleine Runde tut uns beiden gut."
+  }
+ },
+ {
+  "name": "nicht nach kurzer Nacht",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5.9,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "heute schon bewegt",
+  "in": {
+   "minute": 1110,
+   "steps": 3000,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "heute 9 Minuten trainiert",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 9,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Stand über 2 Stunden alt",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 121,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.1,
+    0.2,
+    0,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "drei Tage ohne Werte sind nicht gemütlich",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0,
+    0,
+    0,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Woche war gut",
+  "in": {
+   "minute": 1110,
+   "steps": 1500,
+   "age": 5,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": null,
+   "week": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "kurze Nacht",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5.27,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHLAF",
+   "page": "BUDDY",
+   "title": "Fluselo: Heute früher ins Bett?",
+   "body": "Letzte Nacht waren es nur 5,2 Stunden. Ich mache auch bald die Augen zu."
+  }
+ },
+ {
+  "name": "5,97 Stunden sind nicht 6,0",
+  "in": {
+   "minute": 1300,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5.97,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": {
+   "kind": "SCHLAF",
+   "page": "BUDDY",
+   "title": "Fluselo: Heute früher ins Bett?",
+   "body": "Letzte Nacht waren es nur 5,9 Stunden. Ich mache auch bald die Augen zu."
+  }
+ },
+ {
+  "name": "6 Stunden reichen",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 6,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "ab 22:30 Uhr still",
+  "in": {
+   "minute": 1350,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "Schlafenszeit-Erinnerung ist an",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5,
+   "week": null,
+   "training": false,
+   "bedtime": true,
+   "day": 361,
+   "ago": {}
+  },
+  "out": null
+ },
+ {
+  "name": "gestern schon",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "SCHLAF": 1
+   }
+  },
+  "out": null
+ },
+ {
+  "name": "vorgestern",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "SCHLAF": 2
+   }
+  },
+  "out": {
+   "kind": "SCHLAF",
+   "page": "BUDDY",
+   "title": "Fluselo: Heute früher ins Bett?",
+   "body": "Letzte Nacht waren es nur 5,0 Stunden. Ich mache auch bald die Augen zu."
+  }
+ },
+ {
+  "name": "heute schon angestupst",
+  "in": {
+   "minute": 1260,
+   "steps": null,
+   "age": null,
+   "goal": 10000,
+   "train": 0,
+   "streak": 0,
+   "water": 0,
+   "waterGoal": 2500,
+   "sleep": 5,
+   "week": null,
+   "training": false,
+   "bedtime": false,
+   "day": 361,
+   "ago": {
+    "SCHRITTE": 0
+   }
+  },
+  "out": null
+ }
+]

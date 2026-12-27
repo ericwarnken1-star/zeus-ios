@@ -44,9 +44,9 @@ final class NutritionStore: ObservableObject {
     static let shared = NutritionStore()
 
     @Published var foods: [FoodEntry] = Storage.load("foods.json", as: [FoodEntry].self) ?? [] { didSet { Storage.save(foods, "foods.json") } }
-    @Published var water: [Sample] = Storage.load("water.json", as: [Sample].self) ?? [] { didSet { Storage.save(water, "water.json") } }
+    @Published var water: [Sample] = Storage.load("water.json", as: [Sample].self) ?? [] { didSet { Storage.save(water, "water.json"); Task { @MainActor in Nudges.shared.refresh(force: true) } } }
     @Published var weights: [WeightEntry] = Storage.load("weights.json", as: [WeightEntry].self) ?? [] { didSet { Storage.save(weights, "weights.json") } }
-    @Published var goals: Goals = Storage.load("goals.json", as: Goals.self) ?? Goals() { didSet { Storage.save(goals, "goals.json"); UserDefaults.standard.set(Int(goals.steps), forKey: "goal.steps") } }
+    @Published var goals: Goals = Storage.load("goals.json", as: Goals.self) ?? Goals() { didSet { Storage.save(goals, "goals.json"); UserDefaults.standard.set(Int(goals.steps), forKey: "goal.steps"); Task { @MainActor in Nudges.shared.refresh(force: true) } } }
     @Published var message = ""
 
     struct Goals: Codable {
