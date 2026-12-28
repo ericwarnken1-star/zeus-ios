@@ -220,6 +220,9 @@ enum Screenshots {
         case "training-liste": WorkoutsView()
         case "training-seite": if let r = WorkoutDemo.run { WorkoutDetailView(workout: r) }
         case "schuhe": ShoesView()
+        case "routen-zeichnen": OwnRoutesView(page: .draw).onAppear { OwnRoutes.shared.demo(drawing: true) }
+        case "routen-eigene": OwnRoutesView(page: .list).onAppear { OwnRoutes.shared.demo() }
+        case "routen-eigene-seite": OwnRoutesView(page: .route("demo-a")).onAppear { OwnRoutes.shared.demo() }
         case "schuhe-neu": ShoeEditor(old: ShoeRack.shared.state.shoes.first)
         case "kraft": StrengthView()
         case "kraft-ablauf": StrengthView().onAppear { if let w = WatchManager.current { LiftFlow.shared.demo(w, running: false) } }

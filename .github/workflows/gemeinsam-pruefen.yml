@@ -91,6 +91,9 @@ jobs:
       - name: Kürzere Abläufe
         if: '!cancelled()'
         run: tests/ablaeufe/pruefen.sh
+      - name: Eigene Routen zeichnen und werten
+        if: '!cancelled()'
+        run: tests/routen/pruefen.sh
       - name: Meine Bereiche und zusammengelegte Seiten
         if: '!cancelled()'
         run: tests/bereiche/pruefen.sh

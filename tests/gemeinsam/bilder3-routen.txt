@@ -1,0 +1,5 @@
+routen-zeichnen -screen routen-zeichnen -zeus.design glas
+routen-zeichnen-gross -screen routen-zeichnen -zeus.design cyber -zeus.bigText YES -scroll.y 500
+routen-eigene -screen routen-eigene -zeus.design hell
+routen-eigene-seite -screen routen-eigene-seite -zeus.design hell -zeus.bigText YES
+routen-gps -screen run -zeus.design glas -scroll.y 400
