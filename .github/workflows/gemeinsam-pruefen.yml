@@ -79,6 +79,9 @@ jobs:
       - name: Öffnungszeiten, Packungsvorrat und Coach-Antwort
         if: '!cancelled()'
         run: tests/gesundheit/pruefen.sh
+      - name: Rezepte per Link, Ballaststoffe, Zucker und Salz
+        if: '!cancelled()'
+        run: tests/rezeptlink/pruefen.sh
       - name: Meine Bereiche und zusammengelegte Seiten
         if: '!cancelled()'
         run: tests/bereiche/pruefen.sh
