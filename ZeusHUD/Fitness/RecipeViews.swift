@@ -69,6 +69,7 @@ private struct OwnRecipe: View {
     @State private var title = ""
     @State private var text = ""
     @State private var steps = ""
+    @State private var kcal = ""
     @State private var people = MealPlans.shared.prefs.people
 
     var body: some View {
@@ -82,10 +83,11 @@ private struct OwnRecipe: View {
                     .accessibilityLabel("Zutaten, eine je Zeile")
                 PeopleStepper(label: "Personen", value: $people, most: 12)
                 TextField("Zubereitung (freiwillig)", text: $steps, axis: .vertical).lineLimit(2...10).textFieldStyle(HUDFieldStyle())
+                TextField("kcal je Person (freiwillig)", text: $kcal).keyboardType(.numberPad).textFieldStyle(HUDFieldStyle())
                 Button("Speichern und auf die Einkaufsliste") {
-                    let r = Recipe(title: String(name.prefix(80)), people: people, ingredients: list, steps: String(steps.trimmingCharacters(in: .whitespacesAndNewlines).prefix(3000)))
+                    let r = Recipe(title: String(name.prefix(80)), people: people, ingredients: list, steps: String(steps.trimmingCharacters(in: .whitespacesAndNewlines).prefix(3000)), kcal: min(5000, max(0, parseGrams(kcal).rounded())))
                     MealPlans.shared.addRecipe(r)
-                    title = ""; text = ""; steps = ""
+                    title = ""; text = ""; steps = ""; kcal = ""
                     done(r)
                 }
                 .buttonStyle(HUDButtonStyle(filled: true)).disabled(!ready)
@@ -97,11 +99,13 @@ private struct OwnRecipe: View {
 private struct RecipeCard: View {
     let recipe: Recipe
     @State var more: Bool
+    @State private var asking = false
+    @State private var kcal = ""
     @ObservedObject private var plans = MealPlans.shared
     @Environment(\.palette) private var pal
 
     private var info: String {
-        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal).formatted()) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
+        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal.rounded()).formatted()) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
     }
 
     var body: some View {
@@ -121,15 +125,34 @@ private struct RecipeCard: View {
                 }
                 .buttonStyle(.plain).accessibilityHint(more ? "Rezept schließen" : "Rezept öffnen")
                 if more { details }
-                Button { Haptic.tap(); change { $0.onList.toggle() } } label: { CheckLabel(recipe.onList ? "Auf der Einkaufsliste" : "Auf die Einkaufsliste", recipe.onList) }.buttonStyle(HUDButtonStyle(active: recipe.onList))
+                HStack(spacing: 10) {
+                    Button("Gegessen") { if recipe.kcal > 0 { eat(recipe) } else { kcal = ""; asking = true } }.buttonStyle(HUDButtonStyle())
+                    Button { Haptic.tap(); change { $0.onList.toggle() } } label: { CheckLabel(recipe.onList ? "Auf der Liste" : "Auf die Einkaufsliste", recipe.onList) }.buttonStyle(HUDButtonStyle(active: recipe.onList))
+                }
             }
         }
+        .alert(recipe.title, isPresented: $asking) {
+            TextField("z. B. 600", text: $kcal).keyboardType(.numberPad)
+            Button("Abbrechen", role: .cancel) {}
+            Button("Eintragen") {
+                let v = parseGrams(kcal).rounded()
+                guard (10...5000).contains(v) else { Router.shared.flash("Bitte eine Zahl zwischen 10 und 5.000 kcal eintragen"); return }
+                var r = recipe; r.kcal = v
+                plans.setRecipe(r); eat(r)
+            }
+        } message: { Text("Wie viele Kalorien hat eine Portion ungefähr? DigiFit merkt sich die Zahl für dieses Rezept.") }
+    }
+
+    /// Eine Portion ins Tagebuch
+    private func eat(_ r: Recipe) {
+        let n = NutritionStore.shared, meal = FoodEntry.Meal.now(), e = n.enter(Everyday.portion(r), meal: meal, day: Date())
+        Router.shared.flash("\(r.title) eingetragen: \(meal.label), \(Int(r.kcal.rounded()).formatted()) kcal") { n.remove(e) }
     }
 
     @ViewBuilder private var details: some View {
         PeopleStepper(label: "Personen", value: Binding(get: { recipe.serves }, set: { n in change { $0.serves = n } }), most: 12)
         Label2(text: "Zutaten")
-        IngredientList(list: recipe.scaled)
+        IngredientList(list: recipe.scaled).cookingLight()
         if !recipe.steps.isEmpty {
             Label2(text: "So geht’s")
             MealNote(text: recipe.steps, color: Palette.text, size: 16)

@@ -1,0 +1,7 @@
+konto-anmelden -screen account -zeus.design glas
+konto-anmelden-hell -screen account -zeus.design hell
+konto-anmelden-gross -screen account -zeus.design glas -zeus.bigText YES
+konto-anmelden-cyber -screen account -zeus.design cyber
+konto-level -screen level -zeus.design glas
+konto-tageskarte -screen tageskarte -zeus.design glas
+konto-postfach -screen account-post -zeus.design glas

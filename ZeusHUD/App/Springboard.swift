@@ -41,8 +41,17 @@ final class HomeStore: ObservableObject {
     init() {
         pages = Storage.load("home.json", as: [[HomeItem]].self) ?? HomeStore.defaults
         if pages.isEmpty { pages = HomeStore.defaults }
+        tidyOnce()
         addBloodPressureOnce()
         addValuesOnce()
+    }
+
+    /// In Ordnern einmalig aufräumen: statt der einzelnen Reiter („Statistik“, „Vorrat“ …) nur noch ihre gemeinsame Seite
+    private func tidyOnce() {
+        guard !UserDefaults.standard.bool(forKey: "home.tidy") else { return }
+        UserDefaults.standard.set(true, forKey: "home.tidy")
+        let new = AreaRules.tidy(pages)
+        if new != pages { pages = new }
     }
 
     /// Wer schon eine eigene Startseite hat, bekommt „Meine Werte“ einmalig in den Ordner mit Blutdruck oder Medikamenten
@@ -73,8 +82,8 @@ final class HomeStore: ObservableObject {
         [
             [HomeItem(kind: .coach), HomeItem(kind: .heart, size: .large),
              .app(.tagesform), .app(.gps), .app(.wasser), .app(.uhr),
-             .folder("Auswertung", Dest.fAuswertung.children), .folder("Fitness", Dest.fTraining.children.filter { $0 != .training }),
-             .folder("Wohlbefinden", Dest.fWohl.children), .folder("Freunde", Dest.fFreunde.children)],
+             .folder("Fitness", Dest.fTraining.children.filter { $0 != .training }),
+             .folder("Wohlbefinden", Dest.fWohl.children), .folder("Freunde", Dest.fFreunde.children), .app(.level)],
             [.w(.herz, .medium), .w(.schritte, .small), .w(.schlaf, .small), .w(.gegessen, .medium), .w(.tagesform, .small), .w(.wasser, .small),
              .w(.level, .small), .w(.abenteuer, .small), .w(.plan, .medium)],
         ]
@@ -182,6 +191,7 @@ struct HomeTab: View {
     @Binding var style: HeartStyle
     @ObservedObject private var router = Router.shared
     @ObservedObject private var store = HomeStore.shared
+    @ObservedObject private var areas = Areas.shared
     @State private var scores = DayScores()
     @State private var page = UserDefaults.standard.bool(forKey: "screenshots") ? UserDefaults.standard.integer(forKey: "home.page") : 0
     @State private var editing = UserDefaults.standard.bool(forKey: "screenshots") && UserDefaults.standard.bool(forKey: "home.edit")
@@ -198,6 +208,7 @@ struct HomeTab: View {
     private var covered: CGFloat { max(0, bottom - router.barTop) }
 
     var body: some View {
+        let screens = areas.home(store.pages)
         NavigationStack(path: $router.homePath) {
             ZStack {
                 HUDBackground(wallpaper: true)
@@ -208,9 +219,9 @@ struct HomeTab: View {
                         // Leiste und Seitenpunkte liegen über der Seite
                         let reserve = covered / 2 + 27
                         TabView(selection: $page) {
-                            ForEach(Array(store.pages.indices), id: \.self) { p in
+                            ForEach(Array(screens.indices), id: \.self) { p in
                                 ScrollView(showsIndicators: false) {
-                                    PageGrid(items: store.pages[p], room: area.size.height - 8 - reserve, page: p, scores: scores, style: style,
+                                    PageGrid(items: screens[p], room: area.size.height - 8 - reserve, page: p, scores: scores, style: style,
                                              editing: $editing, dragging: $dragging, openFolder: $openFolder)
                                         .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, reserve)
                                 }
@@ -249,7 +260,7 @@ struct HomeTab: View {
         .sheet(isPresented: $search) { SearchView().environment(\.palette, pal) }
     }
 
-    private var connected: Bool { w.status == .connected || w.demo || w.bpm != nil }
+    private var connected: Bool { w.linked }
 
     @ViewBuilder private var topBar: some View {
         if editing {
@@ -278,8 +289,8 @@ struct HomeTab: View {
             HStack(spacing: 16) {
                 Button { router.open(.uhr) } label: {
                     HStack(spacing: 6) {
-                        Circle().fill(connected ? Palette.green : Palette.amber).frame(width: 8, height: 8)
-                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : "Uhr getrennt").font(HUDFont.ui(15, .semibold))
+                        Circle().fill(connected ? Palette.green : w.paired ? Palette.amber : Palette.dim).frame(width: 8, height: 8)
+                        Text(connected ? "Uhr" + (w.battery.map { " · \($0) %" } ?? "") : w.paired ? "Uhr getrennt" : "Uhr verbinden").font(HUDFont.ui(15, .semibold))
                     }
                     .padding(.horizontal, 16).frame(height: 44).background(GlassBackground(shape: Capsule()))
                 }.buttonStyle(.plain)
@@ -522,6 +533,7 @@ struct AppIcon: View {
                 }
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
+                .overlay(alignment: .topTrailing) { if dest == .tagesform { DueBadge() } }
                 if showLabel {
                     Text(dest.title).font(HUDFont.ui(12, .medium)).foregroundColor(Palette.text)
                         .lineLimit(1).minimumScaleFactor(0.75)
@@ -603,6 +615,8 @@ struct FolderOverlay: View {
     let editing: Bool
     var close: () -> Void
     @ObservedObject private var store = HomeStore.shared
+    @ObservedObject private var areas = Areas.shared
+    init(item: Binding<HomeItem>, editing: Bool, close: @escaping () -> Void) { _item = item; self.editing = editing; self.close = close }
 
     var body: some View {
         ZStack {
@@ -615,7 +629,7 @@ struct FolderOverlay: View {
                     Text(item.name).font(HUDFont.ui(28, .bold)).foregroundColor(Palette.text)
                 }
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 18) {
-                    ForEach(item.apps, id: \.self) { d in
+                    ForEach(item.apps.filter { !areas.hidden($0) }, id: \.self) { d in
                         AppIcon(dest: d) { close(); DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) { Router.shared.open(d) } }
                             .overlay(alignment: .topLeading) {
                                 if editing {
@@ -868,7 +882,7 @@ struct WidgetTile: View {
             if let h = scores.sleepHours { big(comma1(h), "Std." + (Pro.shared.isPro ? (scores.sleepScore.map { " · Score \($0)" } ?? "") : "")) } else { small("Noch keine Nacht") }
         case .gegessen:
             let t = n.totals(on: Date()), g = TuneStore.shared.goals()
-            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal).formatted())") {
+            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal.rounded()).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal.rounded()).formatted())") {
                 VStack(spacing: 9) {
                     MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, dim: Palette.onGlass)
                     MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, dim: Palette.onGlass)
@@ -990,8 +1004,8 @@ struct AddToHomeView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
                         SearchField("Widgets und Symbole suchen", text: $q)
-                        let widgets = WidgetKind.allCases.filter { match($0.title) }, icons = Dest.searchable.filter { match($0.title + " " + $0.keywords) }
-                        let heart = match("herz puls"), coach = match("coach frag"), hits = heart || coach || !widgets.isEmpty
+                        let found = self.found, widgets = found.widgets, icons = found.icons
+                        let heart = found.heart, coach = found.coach, hits = heart || coach || !widgets.isEmpty
                         if !hits && icons.isEmpty {
                             Text("Nichts gefunden. Versuch ein anderes Wort, z. B. „Schlaf“ oder „Wasser“.").font(HUDFont.body(16)).foregroundColor(Palette.dim).padding(4)
                         }
@@ -1027,9 +1041,17 @@ struct AddToHomeView: View {
         }
     }
 
-    private func match(_ s: String) -> Bool {
-        let t = q.lowercased().trimmingCharacters(in: .whitespaces)
-        return t.isEmpty || s.lowercased().contains(t)
+    /// Widgets und Symbole zusammen suchen, damit Tippfehler nur zählen, wenn sonst nichts passt
+    private var found: (heart: Bool, coach: Bool, widgets: [WidgetKind], icons: [Dest]) {
+        // Was ausgeblendet ist, wäre auf der Startseite nicht zu sehen. Einzelne Reiter wie „Vorrat“ stehen erst beim Suchen da.
+        let areas = Areas.shared, kinds = WidgetKind.allCases.filter { !areas.hidden($0.dest) }, first = 2 + kinds.count, coach = !areas.hidden(.coach)
+        guard !q.trimmingCharacters(in: .whitespaces).isEmpty else { return (true, coach, kinds, areas.menu(Dest.searchable)) }
+        let pages = Dest.searchable.filter { !areas.hidden($0) }
+        var list: [(title: String, words: String)] = [(title: "Herz", words: "puls"), (title: "Coach-Leiste", words: "frag ki")]
+        list += kinds.map { (title: $0.title, words: "") }
+        list += pages.map { (title: $0.title, words: $0.keywords) }
+        let hits = Finder.find(q, in: list)
+        return (hits.contains(0), coach && hits.contains(1), hits.filter { $0 >= 2 && $0 < first }.map { kinds[$0 - 2] }, hits.filter { $0 >= first }.map { pages[$0 - first] })
     }
 
     private func gallery(_ t: String, _ sym: String, _ color: Color, add: @escaping () -> Void) -> some View {

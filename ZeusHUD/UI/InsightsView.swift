@@ -13,15 +13,18 @@ struct InsightsView: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    HStack {
-                        Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
-                        Spacer()
-                        Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                    PageHead {
+                        HStack {
+                            Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
+                            Spacer()
+                            Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
+                        }
                     }
+                    if reader.loading { ProgressView().tint(pal.accent) }
+                    // Was mehr Aufmerksamkeit braucht, steht oben. Die Einstufung selbst kommt aus `InsightEngine`.
+                    ForEach(items.sorted { rank($0.level) < rank($1.level) }) { i in card(i) }
                     Toggle(isOn: $useHealth) { Text("Apple-Health-Daten mit einbeziehen").font(HUDFont.body(15)) }
                         .onChange(of: useHealth) { _ in refresh() }
-                    if reader.loading { ProgressView().tint(pal.accent) }
-                    ForEach(items) { i in card(i) }
                     Text("Diese Hinweise werden auf deinem iPhone aus deinen Daten berechnet und ersetzen keine ärztliche Untersuchung. Uhren messen ungenauer als medizinische Geräte. Bei Beschwerden oder anhaltend auffälligen Werten bitte zum Arzt.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 }
@@ -39,6 +42,9 @@ struct InsightsView: View {
         }
     }
 
+    private func rank(_ l: Insight.Level) -> Int {
+        switch l { case .alert: return 0; case .warn: return 1; case .info: return 2; case .good: return 3 }
+    }
     private func color(_ l: Insight.Level) -> Color {
         switch l { case .good: return Palette.green; case .info: return pal.accent; case .warn: return Palette.amber; case .alert: return Palette.red }
     }

@@ -83,9 +83,10 @@ final class WatchManager: NSObject, ObservableObject {
     private var peripheral: CBPeripheral?
     private var writeChar: CBCharacteristic?
     private var seq: UInt16 = 0
-    private var rx: (len: Int, crc: UInt16, seq: UInt16, buf: [UInt8])?
+    private var reader = FrameReader()
     private var writeQueue: [Data] = []
     private var waitingForWrite = false
+    private var writeAt = Date.distantPast
     private var timers: [Timer] = []
     private var devInfo: [UInt8]?
     private var loggedIn = false
@@ -97,6 +98,23 @@ final class WatchManager: NSObject, ObservableObject {
     private var demoTimer: Timer?
 
     private let savedIDKey = "zeus.peripheral"
+
+    // MARK: Verbindung überwachen
+    /// Wann und warum die Verbindung weg war (bleibt nach einem Neustart erhalten)
+    @Published private(set) var journal = LinkJournal()
+    /// Die Uhr misst, findet aber keinen Puls (sitzt locker oder liegt auf dem Tisch)
+    @Published private(set) var noPulse = false
+    private var guarding = LinkWatch()
+    private var guardTimer: Timer?
+    private var loginSent = false
+    private var loginOpen = false
+    private var otherAppNoted = false
+    private var zeroSince: Date?
+    private var connectingSince: Date?
+    private var failures = 0
+    /// Grund, wenn DigiFit die Verbindung selbst neu aufbaut
+    private var relinkCause: DropCause?
+    private var lastDropNote = Date.distantPast
 
     /// Für Fenster, die über allem erscheinen (Zustimmung, Pro)
     static weak var current: WatchManager?
@@ -110,10 +128,16 @@ final class WatchManager: NSObject, ObservableObject {
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
         startAlarmSync()
         if Screenshots.active {
+            journal = LinkJournal.sample()
             seedDemo()
         } else {
             Notifier.shared.requestPermission()
+            journal = Storage.load("link-log.json", as: LinkJournal.self) ?? LinkJournal()
+            // Erst im nächsten Durchlauf ist bekannt, ob iOS die App im Hintergrund gestartet hat
+            let launch = Date()
+            DispatchQueue.main.async { [weak self] in self?.note { $0.started(Date(), active: UIApplication.shared.applicationState != .background, launch: launch) } }
         }
+        NotificationCenter.default.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in self?.checkLink() }
         // Pulsgurte und andere Standard-Pulsmesser (Bluetooth 0x180D) speisen dieselbe Anzeige
         SensorManager.shared.onHeartRate = { [weak self] v in DispatchQueue.main.async { self?.externalBPM(v) } }
         NotificationCenter.default.addObserver(forName: .NSCalendarDayChanged, object: nil, queue: .main) { [weak self] _ in
@@ -129,6 +153,10 @@ final class WatchManager: NSObject, ObservableObject {
     @Published private(set) var liveHR: [Sample] = []
 
     var isConnected: Bool { status == .connected }
+    /// Ist eine Uhr gemerkt? Sonst heißt es „Uhr verbinden“ statt „Uhr getrennt“.
+    var paired: Bool { UserDefaults.standard.string(forKey: savedIDKey) != nil }
+    /// Für die Anzeige: Besteht die Bluetooth-Verbindung? Gilt auch ohne Kopplung („Nur live“) und wenn gerade kein Puls kommt.
+    var linked: Bool { demo || peripheral?.state == .connected }
     /// Verbunden, auch ohne Anmeldung (Live-Werte)
     var hasLink: Bool { writeChar != nil && peripheral?.state == .connected }
 
@@ -176,11 +204,15 @@ final class WatchManager: NSObject, ObservableObject {
         p.delegate = self
         UserDefaults.standard.set(p.identifier.uuidString, forKey: savedIDKey)
         status = .connecting
+        connectingSince = Date()
         addLog("Verbinde mit \(p.name ?? "Gerät")")
         central.connect(p, options: nil)
     }
 
     func disconnect() {
+        note { $0.dropped(Date(), cause: .user, active: self.appActive, battery: self.battery) }
+        Notifier.shared.cancel("disc")
+        connectingSince = nil
         UserDefaults.standard.removeObject(forKey: savedIDKey)
         cleanup()
         if let p = peripheral { central.cancelPeripheralConnection(p) }
@@ -192,7 +224,10 @@ final class WatchManager: NSObject, ObservableObject {
     /// Alles, was nur mit bestehender Verbindung gilt
     private func cleanup() {
         timers.forEach { $0.invalidate() }; timers = []
-        writeChar = nil; loggedIn = false; rx = nil; writeQueue = []; waitingForWrite = false
+        guardTimer?.invalidate(); guarding.stop()
+        writeChar = nil; loggedIn = false; reader.reset(); writeQueue = []; waitingForWrite = false
+        loginSent = false; loginOpen = false; zeroSince = nil
+        if noPulse { noPulse = false }
         alarmSync.offline()
         sync.type = -1; syncTimer?.invalidate()
         findingWatch = false
@@ -200,10 +235,110 @@ final class WatchManager: NSObject, ObservableObject {
     }
 
     private func reconnectSaved() {
-        guard let s = UserDefaults.standard.string(forKey: savedIDKey), let id = UUID(uuidString: s),
-              let p = central.retrievePeripherals(withIdentifiers: [id]).first else { return }
-        // Bleibt offen, bis die Uhr in Reichweite ist – auch im Hintergrund.
-        connect(p)
+        guard let s = UserDefaults.standard.string(forKey: savedIDKey), let id = UUID(uuidString: s) else { return }
+        if let p = central.retrievePeripherals(withIdentifiers: [id]).first {
+            // Bleibt offen, bis die Uhr in Reichweite ist – auch im Hintergrund.
+            connect(p)
+            return
+        }
+        // iOS hat die Kennung vergessen: Ist genau eine passende Uhr mit dem iPhone verbunden, ist es diese
+        let near = central.retrieveConnectedPeripherals(withServices: [FC.service])
+        if near.count == 1 { connect(near[0]); return }
+        note { $0.note(Date(), "Das iPhone kennt die gemerkte Uhr nicht mehr", active: self.appActive) }
+        status = .idle
+        message = "Das iPhone findet deine Uhr nicht mehr. Bitte tippe auf „Verbinden“ und wähle sie neu aus."
+    }
+
+    // MARK: Verbindung überwachen
+    private var appActive: Bool { UIApplication.shared.applicationState == .active }
+
+    private func note(_ change: (inout LinkJournal) -> Void) {
+        guard !Screenshots.active else { return }
+        var j = journal
+        change(&j)
+        guard j != journal else { return }
+        journal = j
+        Storage.save(j, "link-log.json")
+    }
+
+    /// Frisch verbunden (oder von iOS wiederhergestellt): alles neu aufsetzen
+    private func setUp(_ p: CBPeripheral) {
+        cleanup()
+        seq = 0; otherAppNoted = false; failures = 0; connectingSince = nil; relinkCause = nil
+        Notifier.shared.cancel("disc"); Notifier.shared.clear("disc")
+        status = .connecting
+        guarding.begin(Date())
+        guardTimer = Timer.scheduledTimer(withTimeInterval: LinkWatch.every, repeats: true) { [weak self] _ in self?.guardTick() }
+        p.discoverServices([FC.service, FC.wechatService])
+    }
+
+    private func guardTick() {
+        guard let p = peripheral, p.state == .connected else { return }
+        if waitingForWrite, Date().timeIntervalSince(writeAt) > 10 {
+            addLog("Uhr bestätigt das Senden nicht, mache weiter")
+            waitingForWrite = false; pump()
+        }
+        switch guarding.tick(Date(), writable: writeChar != nil, wantsLive: liveOn && sync.type == -1) {
+        case .none: break
+        case .limited:
+            addLog("Uhr antwortet nicht auf die Anmeldung")
+            note { $0.note(Date(), "Uhr antwortet nicht auf die Anmeldung", active: self.appActive, battery: self.battery) }
+            status = .needsBind
+            message = "Die Uhr antwortet nicht auf die Anmeldung. Live-Werte laufen weiter. Starte die Uhr neu, wenn das so bleibt."
+            startLimited()
+        case .probe:
+            addLog("Lange nichts gehört, frage die Uhr")
+            send(.settings, FC.Key.batt)
+        case .relink:
+            relink(.stalled)
+        case .restartLive(let hard):
+            addLog("Live-Messung kommt nicht mehr, starte sie neu")
+            if hard { note { $0.note(Date(), "Live-Messung stand, neu gestartet", active: self.appActive, battery: self.battery) } }
+            if hard { send(.sync, FC.Key.realtime, [0, 0, 5, 3]) }
+            startRealtime()
+        }
+    }
+
+    /// Verbindung selbst trennen und gleich neu aufbauen. Das Neuverbinden macht `didDisconnectPeripheral`.
+    private func relink(_ cause: DropCause) {
+        guard let p = peripheral else { return }
+        addLog("Verbinde neu: \(cause.text)")
+        relinkCause = cause
+        central.cancelPeripheralConnection(p)
+    }
+
+    /// App wieder offen: Steht die Verbindung noch, und wird sonst wirklich darauf gewartet?
+    private func checkLink() {
+        guard !demo, central.state == .poweredOn, paired, status != .scanning else { return }
+        guard let p = peripheral else { reconnectSaved(); return }
+        switch p.state {
+        case .connected:
+            if writeChar == nil, guardTimer?.isValid != true { setUp(p) }
+        case .connecting:
+            // iOS hängt gelegentlich in einem alten Versuch fest
+            guard let t = connectingSince, Date().timeIntervalSince(t) > 30 else { return }
+            central.cancelPeripheralConnection(p)
+            connect(p)
+        default: connect(p)
+        }
+    }
+
+    private func beginLogin() {
+        guard !loginSent, writeChar != nil else { return }
+        loginSent = true; loginOpen = true
+        addLog("FitCloud-Dienst bereit, melde an …")
+        send(.auth, FC.Key.login, token())
+    }
+
+    /// Verbindungs-Protokoll als Textdatei, ohne Messwerte
+    func linkReport() -> URL {
+        let i = Bundle.main.infoDictionary
+        let head = ["DigiFit \(i?["CFBundleShortVersionString"] as? String ?? "") (Build \(i?["CFBundleVersion"] as? String ?? "")), iOS \(UIDevice.current.systemVersion)",
+                    "Anzeige: \(status.text), Bluetooth-Verbindung: \(linked ? "ja" : "nein"), gekoppelt: \(loggedIn ? "ja" : "nein")",
+                    "Live-Messung: \(liveOn ? "an" : "aus"), Puls: \(bpm != nil ? "kommt" : noPulse ? "Uhr misst, findet keinen" : "kommt nicht")"]
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("DigiFit-Verbindung.txt")
+        try? journal.report(Date(), head: head, log: log).write(to: url, atomically: true, encoding: .utf8)
+        return url
     }
 
     // MARK: Senden
@@ -211,7 +346,8 @@ final class WatchManager: NSObject, ObservableObject {
         guard writeChar != nil else { return }
         let f = FC.encode(cmd: cmd, key: key, data: data, seq: seq)
         seq &+= 1
-        addLog("→ \(cmd.rawValue)/\(key) \(hex(f))")
+        // Der Schlüssel der Anmeldung gehört nicht ins Log, das man verschickt
+        addLog(cmd == .auth ? "→ \(cmd.rawValue)/\(key) (Inhalt ausgeblendet)" : "→ \(cmd.rawValue)/\(key) \(hex(f))")
         rawWrite(f)
     }
 
@@ -228,7 +364,7 @@ final class WatchManager: NSObject, ObservableObject {
         guard !waitingForWrite, let p = peripheral, let c = writeChar, !writeQueue.isEmpty else { return }
         let chunk = writeQueue.removeFirst()
         if c.properties.contains(.write) {
-            waitingForWrite = true
+            waitingForWrite = true; writeAt = Date()
             p.writeValue(chunk, for: c, type: .withResponse)
         } else {
             p.writeValue(chunk, for: c, type: .withoutResponse)
@@ -246,20 +382,24 @@ final class WatchManager: NSObject, ObservableObject {
 
     // MARK: Empfangen
     private func onNotify(_ v: [UInt8]) {
-        if rx == nil {
-            guard v.count >= 8, v[0] == 0xAB else { addLog("← ? \(hex(v))"); return }
-            if v[1] & 0x10 != 0 { return }                    // Bestätigung unserer Nachricht
-            if v[1] & 0x40 != 0 { addLog("← verschlüsselt (nicht unterstützt) \(hex(v))"); return }
-            rx = (len: Int(v[2]) << 8 | Int(v[3]), crc: UInt16(v[4]) << 8 | UInt16(v[5]), seq: UInt16(v[6]) << 8 | UInt16(v[7]), buf: Array(v[8...]))
-        } else {
-            rx!.buf += v
+        guarding.received(Date())
+        for o in reader.feed(v, at: Date()) {
+            switch o {
+            case .ack: break                                  // Bestätigung unserer Nachricht
+            case .junk: addLog("← ? \(hex(v))")
+            case .encrypted: addLog("← verschlüsselt (nicht unterstützt) \(hex(v))")
+            case .dropped(let n): addLog("Abgerissene Nachricht verworfen (\(n) Byte)")
+            case .crcError(let seq, let p):
+                addLog("← CRC-Fehler \(hex(p))"); rawWrite(FC.ack(seq: seq, error: true))
+            case .frame(let seq, let p):
+                rawWrite(FC.ack(seq: seq, error: false))
+                addLog(p.first == FC.Cmd.auth.rawValue ? "← \(FC.Cmd.auth.rawValue) (Inhalt ausgeblendet)" : "← \(hex(p))")
+                parse(p)
+            }
         }
-        guard let r = rx, r.buf.count >= r.len else { return }
-        rx = nil
-        let p = Array(r.buf.prefix(r.len))
-        if FC.crc16(p) != r.crc { addLog("← CRC-Fehler \(hex(p))"); rawWrite(FC.ack(seq: r.seq, error: true)); return }
-        rawWrite(FC.ack(seq: r.seq, error: false))
-        addLog("← \(hex(p))")
+    }
+
+    private func parse(_ p: [UInt8]) {
         guard p.count >= 2 else { return }
         let cmd = p[0]
         var o = 2
@@ -275,7 +415,15 @@ final class WatchManager: NSObject, ObservableObject {
     private func handle(_ cmd: UInt8, _ key: UInt8, _ d: [UInt8]) {
         let auth = FC.Cmd.auth.rawValue, set = FC.Cmd.settings.rawValue, syn = FC.Cmd.sync.rawValue
         switch (cmd, key) {
+        case (auth, FC.Key.loginR) where !loginOpen:
+            // Antwort auf eine Anmeldung, die nicht von DigiFit kam: Eine andere App auf dem iPhone spricht auch mit der Uhr
+            addLog("Andere App hat sich an der Uhr angemeldet")
+            if !otherAppNoted {
+                otherAppNoted = true
+                note { $0.note(Date(), "Eine andere App (z. B. FitCloudPro) nutzt die Uhr gleichzeitig", active: self.appActive, battery: self.battery) }
+            }
         case (auth, FC.Key.loginR):
+            loginOpen = false
             if d.first == 0 { addLog("Login OK"); onReady() }
             else if d.first == 1 {
                 // Uhr kennt diese App noch nicht. Koppeln NICHT automatisch: das kann die Verbindung
@@ -288,7 +436,8 @@ final class WatchManager: NSObject, ObservableObject {
             if d.first == 0 { addLog("Kopplung OK"); onReady() }
             else {
                 let m = [2: "auf der Uhr abgebrochen", 3: "Zeit abgelaufen", 5: "Uhr muss zurückgesetzt werden"][Int(d.first ?? 0)] ?? "Code \(d.first ?? 0)"
-                message = "Kopplung fehlgeschlagen: \(m)"; status = .failed("Kopplung")
+                // Die Verbindung steht weiter, Live-Werte laufen
+                message = "Kopplung fehlgeschlagen: \(m)"; status = .needsBind
             }
         case (set, FC.Key.battR) where d.count >= 3:
             battery = Int(d[2]); charging = d[0] == 1
@@ -340,6 +489,11 @@ final class WatchManager: NSObject, ObservableObject {
             let deep = Int(FC.u32(d, 12)), light = Int(FC.u32(d, 16))
             if deep > 0 || light > 0 { todaySleep = (deep, light) }
         case (syn, FC.Key.realtimeR) where d.count >= 8:
+            guarding.liveCame(Date())
+            if d[6] > 0 { zeroSince = nil; if noPulse { noPulse = false } } else {
+                let z = zeroSince ?? Date(); zeroSince = z
+                if !noPulse, Date().timeIntervalSince(z) > 45 { noPulse = true }
+            }
             if d[6] > 0, !SensorManager.shared.hasPulse { setBPM(Int(d[6])) }
             if d[7] > 0 { spo2 = Int(d[7]) }
             let hasBP = d.count > 9 && d[8] > 0 && d[9] > 0, hasResp = d.count > 10 && d[10] > 0
@@ -458,6 +612,7 @@ final class WatchManager: NSObject, ObservableObject {
 
     /// Ohne Anmeldung liefert die Uhr Live-Messung, Akku und Tageswerte.
     private func startLimited() {
+        guarding.run(Date())
         startRealtime()
         send(.settings, FC.Key.batt)
         send(.sync, FC.Key.today)
@@ -475,6 +630,12 @@ final class WatchManager: NSObject, ObservableObject {
         status = .confirmOnWatch
         message = "Bitte die Kopplung auf der Uhr bestätigen"
         send(.auth, FC.Key.bind, token())
+        // Ohne Antwort der Uhr nicht ewig auf die Bestätigung warten
+        DispatchQueue.main.asyncAfter(deadline: .now() + 60) { [weak self] in
+            guard let self, self.status == .confirmOnWatch else { return }
+            self.status = .needsBind
+            self.message = "Die Uhr hat die Kopplung nicht bestätigt. Du kannst es noch einmal versuchen."
+        }
     }
 
     /// Warnt, wenn der Ruhepuls deutlich über dem eigenen 14-Tage-Schnitt oder außerhalb der eingestellten Grenzen liegt.
@@ -492,6 +653,7 @@ final class WatchManager: NSObject, ObservableObject {
     }
 
     private func onReady() {
+        guarding.run(Date())
         loggedIn = true
         message = ""
         status = .connected
@@ -516,7 +678,7 @@ final class WatchManager: NSObject, ObservableObject {
 
     // MARK: Uhr-Funktionen
     private func startRealtime() { if liveOn { send(.sync, FC.Key.realtime, [0, 0x43, 5, 3]  /* Puls(1) + SpO₂(2) + Stress(64) */) } }
-    func toggleLive() { liveOn.toggle(); liveOn ? startRealtime() : send(.sync, FC.Key.realtime, [0, 0, 5, 3]) }
+    func toggleLive() { liveOn.toggle(); zeroSince = nil; noPulse = false; liveOn ? startRealtime() : send(.sync, FC.Key.realtime, [0, 0, 5, 3]) }
     func syncTime() { send(.settings, FC.Key.time, FC.packTime(Date())); flash("Uhrzeit an die Uhr gesendet") }
     func refreshValues() { send(.settings, FC.Key.batt); send(.sync, FC.Key.today); send(.settings, FC.Key.rhr); flash("Werte werden geholt …") }
     func toggleFindWatch() {
@@ -766,13 +928,18 @@ final class WatchManager: NSObject, ObservableObject {
         }
         if Plans.shared.activeID == nil { Plans.shared.activeID = "c25k" }
         if WorkoutLog.all().isEmpty {
+            #if targetEnvironment(simulator)
+            WorkoutDemo.seed()
+            #endif
             let start = Date().addingTimeInterval(-40 * 60)
             WorkoutLog.add(kind: "run", start: start, end: start.addingTimeInterval(24 * 60), kcal: 262, meters: 4100, avgHR: 142, maxHR: 168)
         }
         Task { @MainActor in
             if XP.shared.points == 0 { XP.shared.add(740, "Demo") }
             if Adventures.shared.activeID == nil { Adventures.shared.start(Adventures.all[0]); Adventures.shared.addMeters(87_400) }
-            if Wellness.shared.moods.isEmpty { Wellness.shared.addMood(4, energy: 3, note: "") }
+            #if targetEnvironment(simulator)
+            Wellness.shared.demo()
+            #endif
         }
     }
 
@@ -803,7 +970,9 @@ final class WatchManager: NSObject, ObservableObject {
 // MARK: - CBCentralManagerDelegate
 extension WatchManager: CBCentralManagerDelegate {
     func centralManager(_ central: CBCentralManager, willRestoreState dict: [String: Any]) {
-        if let p = (dict[CBCentralManagerRestoredStatePeripheralsKey] as? [CBPeripheral])?.first {
+        // Nur die gemerkte Uhr übernehmen, nicht irgendeine
+        let id = UserDefaults.standard.string(forKey: savedIDKey)
+        if let p = (dict[CBCentralManagerRestoredStatePeripheralsKey] as? [CBPeripheral])?.first(where: { $0.identifier.uuidString == id }) {
             peripheral = p; p.delegate = self
         }
     }
@@ -812,13 +981,18 @@ extension WatchManager: CBCentralManagerDelegate {
         switch central.state {
         case .poweredOn:
             if status == .off { status = .idle }
-            if let p = peripheral, p.state == .connected { p.discoverServices(nil) }
+            if let p = peripheral, p.state == .connected {
+                addLog("Verbindung von iOS übernommen")
+                note { $0.connected(Date(), active: self.appActive, battery: self.battery) }
+                setUp(p)
+            }
             else if wantScan { startScan() }
             else { reconnectSaved() }
         case .unauthorized:
             status = .off; message = "Bitte Bluetooth erlauben: Einstellungen › DigiFit › Bluetooth"
         default:
             // Ohne Bluetooth meldet iOS die Trennung nicht einzeln
+            note { $0.dropped(Date(), cause: .bluetooth, active: self.appActive, battery: self.battery) }
             cleanup()
             status = .off
         }
@@ -833,35 +1007,61 @@ extension WatchManager: CBCentralManagerDelegate {
     }
 
     func centralManager(_ central: CBCentralManager, didConnect p: CBPeripheral) {
+        guard p.identifier == peripheral?.identifier else { return }
         addLog("Verbunden, suche Dienste …")
-        seq = 0; rx = nil; writeQueue = []; waitingForWrite = false; loggedIn = false
-        p.discoverServices([FC.service, FC.wechatService])
+        note { $0.connected(Date(), active: self.appActive, battery: self.battery) }
+        setUp(p)
     }
 
     func centralManager(_ central: CBCentralManager, didFailToConnect p: CBPeripheral, error: Error?) {
         guard p.identifier == peripheral?.identifier else { return }
-        status = .failed("Verbindung")
-        message = "Verbindung fehlgeschlagen: \(error?.localizedDescription ?? "unbekannt")"
+        let e = error as NSError?, cause = DropCause.from(domain: e?.domain, code: e?.code)
+        failures += 1
+        addLog("Verbinden fehlgeschlagen: \(Self.detail(e))")
+        note { $0.note(Date(), "Verbinden fehlgeschlagen: \(cause.text) (\(Self.detail(e)))", active: self.appActive) }
+        status = .connecting
+        message = cause.tip.isEmpty ? DropCause.failed.tip : cause.tip
+        // Nicht aufgeben: gleich noch einmal, danach in wachsenden Abständen (höchstens 1 Minute)
+        if failures == 1 { connectingSince = Date(); central.connect(p, options: nil); return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + min(60, pow(2, Double(min(failures, 6))))) { [weak self] in
+            guard let self, self.peripheral === p, p.state == .disconnected, self.central.state == .poweredOn else { return }
+            self.connectingSince = Date()
+            self.central.connect(p, options: nil)
+        }
     }
 
     func centralManager(_ central: CBCentralManager, didDisconnectPeripheral p: CBPeripheral, error: Error?) {
-        addLog("Getrennt")
         // Selbst getrennt oder inzwischen eine andere Uhr gewählt: da ist schon aufgeräumt
-        guard p.identifier == peripheral?.identifier else { return }
+        guard p.identifier == peripheral?.identifier else { addLog("Getrennt"); return }
+        let e = error as NSError?, cause = relinkCause ?? DropCause.from(domain: e?.domain, code: e?.code)
+        relinkCause = nil
+        addLog("Getrennt: \(cause.text) (\(Self.detail(e)))")
+        let detail = e == nil ? "" : Self.detail(e)
+        let was = journal.since != nil
+        note { $0.dropped(Date(), cause: cause, detail: detail, active: self.appActive, battery: self.battery) }
         cleanup()
         // Automatisch wieder verbinden, sobald die Uhr zurück ist
         status = .connecting
-        message = "Verbindung verloren. DigiFit verbindet sich von selbst neu."
-        if Notifier.shared.disconnect {
-            Notifier.shared.post("Uhr getrennt", "Die Uhr ist nicht mehr verbunden. Die App verbindet sich neu, sobald sie in der Nähe ist.", id: "disc", minGap: 1800)
+        if was {
+            message = cause == .pairing || cause == .encryption ? cause.tip : "Verbindung verloren: \(cause.text). DigiFit verbindet sich von selbst neu."
+            // Erst melden, wenn sie nicht gleich wiederkommt. `setUp` nimmt die Mitteilung zurück.
+            if Notifier.shared.disconnect, Date().timeIntervalSince(lastDropNote) > 1800 {
+                lastDropNote = Date()
+                Notifier.shared.schedule("Uhr getrennt", "\(cause.text). DigiFit verbindet sich neu, sobald die Uhr in der Nähe ist.", at: Date().addingTimeInterval(120), id: "disc")
+            }
         }
-        central.connect(p, options: nil)
+        connectingSince = Date()
+        // Nach dem Aufräumen eines alten Versuchs läuft der neue womöglich schon
+        if p.state != .connected { central.connect(p, options: nil) }
     }
+
+    private static func detail(_ e: NSError?) -> String { e.map { "\($0.domain) \($0.code), \($0.localizedDescription)" } ?? "ohne Fehler" }
 }
 
 // MARK: - CBPeripheralDelegate
 extension WatchManager: CBPeripheralDelegate {
     func peripheral(_ p: CBPeripheral, didDiscoverServices error: Error?) {
+        guard p === peripheral else { return }
         for s in p.services ?? [] {
             if s.uuid == FC.service { p.discoverCharacteristics([FC.write, FC.notify], for: s) }
             if s.uuid == FC.wechatService { p.discoverCharacteristics([FC.wechatSteps], for: s) }
@@ -879,14 +1079,25 @@ extension WatchManager: CBPeripheralDelegate {
             default: break
             }
         }
+        // Nach dem Wiederherstellen sind die Benachrichtigungen schon an, dann meldet iOS das nicht noch einmal
+        if s.characteristics?.contains(where: { $0.uuid == FC.notify && $0.isNotifying }) == true { beginLogin() }
         if s.uuid == FC.wechatService, let c = s.characteristics?.first(where: { $0.uuid == FC.wechatSteps }) { p.readValue(for: c) }
     }
 
     func peripheral(_ p: CBPeripheral, didUpdateNotificationStateFor c: CBCharacteristic, error: Error?) {
-        if c.uuid == FC.notify, error == nil, writeChar != nil {
-            addLog("FitCloud-Dienst bereit, melde an …")
-            send(.auth, FC.Key.login, token())
-        }
+        guard c.uuid == FC.notify else { return }
+        if let e = error as NSError? {
+            addLog("Datenkanal nicht offen: \(Self.detail(e))")
+            note { $0.note(Date(), "Datenkanal der Uhr ließ sich nicht öffnen (\(Self.detail(e)))", active: self.appActive, battery: self.battery) }
+        } else if c.isNotifying { beginLogin() }
+    }
+
+    /// Die Uhr hat ihre Dienste neu aufgebaut (z. B. nach einem Neustart): Die alten Kanäle gelten nicht mehr
+    func peripheral(_ p: CBPeripheral, didModifyServices invalidated: [CBService]) {
+        guard p === peripheral, p.state == .connected, invalidated.contains(where: { $0.uuid == FC.service || $0.uuid == FC.wechatService }) else { return }
+        addLog("Dienste der Uhr haben sich geändert, suche neu …")
+        note { $0.note(Date(), "Uhr hat ihre Dienste neu aufgebaut", active: self.appActive, battery: self.battery) }
+        setUp(p)
     }
 
     func peripheral(_ p: CBPeripheral, didUpdateValueFor c: CBCharacteristic, error: Error?) {

@@ -1,0 +1,57 @@
+uhr-protokoll -screen uhr-protokoll -zeus.design glas
+uhr-protokoll-gross -screen uhr-protokoll -zeus.design hell -zeus.bigText YES
+uhr-seite -screen hud -zeus.design glas
+start-home -zeus.tab 0 -zeus.design glas
+start-home-gross -zeus.tab 0 -zeus.design hell -zeus.bigText YES
+start-tag -screen progress -zeus.design glas
+start-tag-hell -screen progress -zeus.design hell -zeus.bigText YES
+start-suche -screen suche -zeus.design glas
+start-suche-wort -screen suche -suche.text schrift -zeus.design hell
+start-einstellungen -zeus.tab 4 -zeus.design glas
+bereiche-menue -zeus.tab 4 -zeus.design glas
+bereiche-menue-weniger -zeus.tab 4 -areas.off (training,friends,cycle,buddy) -zeus.design hell
+bereiche-wahl -screen setBereiche -zeus.design glas
+bereiche-wahl-gross -screen setBereiche -zeus.design hell -zeus.bigText YES
+bereiche-verlauf -screen stats -zeus.design glas
+bereiche-einkauf -screen einkauf -zeus.design hell -zeus.bigText YES
+bereiche-plan-cyber -screen trainingsplan -zeus.design cyber
+bereiche-start-weniger -zeus.tab 0 -areas.off (training,food,coach,cycle) -zeus.design glas
+konto-anmelden -screen account -zeus.design glas
+konto-anmelden-hell -screen account -zeus.design hell
+konto-anmelden-gross -screen account -zeus.design glas -zeus.bigText YES
+konto-anmelden-cyber -screen account -zeus.design cyber
+konto-level -screen level -zeus.design glas
+konto-tageskarte -screen tageskarte -zeus.design glas
+konto-postfach -screen account-post -zeus.design glas
+neues-stimmung -screen wellness -neues.demo YES -zeus.design glas -scroll.y 420
+neues-stimmung-hell -screen wellness -neues.demo YES -zeus.design hell -scroll.y 420
+neues-stimmung-cyber -screen wellness -neues.demo YES -zeus.design cyber -scroll.y 420
+neues-allergie -screen essen-neu -neues.demo YES -zeus.design glas
+neues-allergie-gross -screen essen-neu -neues.demo YES -zeus.design hell -zeus.bigText YES
+neues-kalorien -zeus.tab 2 -neues.demo YES -zeus.design glas
+neues-kalorien-gross -zeus.tab 2 -neues.demo YES -zeus.design hell -zeus.bigText YES
+neues-ziele -screen ziele -neues.demo YES -zeus.design hell
+training-liste-tab -zeus.tab 1 -zeus.design glas -scroll.y 420
+training-seite -screen training-seite -zeus.design glas
+training-seite-unten -screen training-seite -zeus.design hell -zeus.bigText YES -scroll.y 620
+training-gps -screen rennen -zeus.design glas
+training-kraft -screen kraft-satz -zeus.design cyber
+training-statistik -screen stats -zeus.design hell -scroll.y 300
+training-wecker -screen hud -anleitung wecker -zeus.design glas
+training-wecker-neu -screen wecker -zeus.design glas -zeus.bigText YES
+gesund-werte -screen werte -zeus.design glas
+gesund-medis -screen wellness -wellness.tab 2 -zeus.design glas
+gesund-medis-gross -screen wellness -wellness.tab 2 -zeus.design cyber -zeus.bigText YES
+gesund-stimmung -screen wellness -zeus.design hell
+gesund-nacht -screen stats -zeus.design glas -scroll.y 760
+gesund-arzttermin -screen arzttermin -zeus.design hell
+gesund-aerzte -screen entdecken -entdecken.plz 80331 -entdecken.gruppe arzt -zeus.design glas
+gesund-ort -screen entdecken-ort -zeus.design hell
+essen-seite -zeus.tab 2 -zeus.design glas -scroll.y 600
+essen-hinzufuegen -screen essen-neu -zeus.design glas
+essen-hinzufuegen-gross -screen essen-neu -zeus.design hell -zeus.bigText YES
+essen-satz -screen essen-ansagen-liste -zeus.design glas
+essen-liste -screen einkauf -zeus.design glas
+essen-familie -screen familie-einkauf -zeus.design cyber
+essen-plan -screen essensplan -zeus.design hell
+essen-vorrat -screen vorrat -zeus.design hell -zeus.bigText YES

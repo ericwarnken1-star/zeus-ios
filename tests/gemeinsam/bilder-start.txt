@@ -1,0 +1,7 @@
+start-home -zeus.tab 0 -zeus.design glas
+start-home-gross -zeus.tab 0 -zeus.design hell -zeus.bigText YES
+start-tag -screen progress -zeus.design glas
+start-tag-hell -screen progress -zeus.design hell -zeus.bigText YES
+start-suche -screen suche -zeus.design glas
+start-suche-wort -screen suche -suche.text schrift -zeus.design hell
+start-einstellungen -zeus.tab 4 -zeus.design glas

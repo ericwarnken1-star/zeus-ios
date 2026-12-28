@@ -189,9 +189,7 @@ struct SocialView: View {
         ZStack {
             HUDBackground()
             VStack(spacing: 10) {
-                Picker("", selection: $tab) {
-                    Text("Feed").tag(0); Text("Challenges").tag(1); Text("Live").tag(2)
-                }.pickerStyle(.segmented).padding(.horizontal, 16).padding(.top, 8)
+                Segmented(options: [(0, "Feed"), (1, "Challenges"), (2, "Live")], selection: $tab).padding(.horizontal, 16).padding(.top, 8)
                 if !cloud.loggedIn {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
@@ -212,6 +210,13 @@ struct SocialView: View {
         .navigationTitle("Freunde & Feed")
         .navigationBarTitleDisplayMode(.inline)
         .task { await cloud.loadFriends() }
+    }
+}
+
+/// Weg zu „Freund hinzufügen“ und „Freund einladen“ aus leeren Listen
+private struct AddFriendsLink: View {
+    var body: some View {
+        NavigationLink { AccountView() } label: { Label("Freunde hinzufügen", systemImage: "person.badge.plus") }.buttonStyle(HUDButtonStyle())
     }
 }
 
@@ -236,7 +241,10 @@ struct FeedView: View {
                     }.tint(pal.accent).onChange(of: share) { Social.shareToFeed = $0 }
                 }
                 if loading { ProgressView().tint(pal.accent).frame(maxWidth: .infinity) }
-                if !loading && posts.isEmpty { EmptyNote("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.") }
+                if !loading && posts.isEmpty {
+                    EmptyNote("Noch nichts im Feed. Sobald du oder deine Freunde ein Training teilen, steht es hier.")
+                    AddFriendsLink()
+                }
                 ForEach(posts.filter { !Moderation.shared.isBlocked($0.user_id) }) { p in card(p) }
             }.padding(16)
         }
@@ -376,6 +384,7 @@ struct ChallengesView: View {
                 Button { creating = true } label: { Label("Neue Challenge", systemImage: "plus") }.buttonStyle(HUDButtonStyle(filled: true))
                 if list.isEmpty {
                     EmptyNote("Fordere deine Freunde heraus: Wer schafft in 7 Tagen die meisten Schritte, Kilometer oder Trainingsminuten?")
+                    AddFriendsLink()
                 }
                 ForEach(list) { c in card(c) }
             }.padding(16)

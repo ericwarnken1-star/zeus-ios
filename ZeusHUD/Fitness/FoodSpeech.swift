@@ -37,7 +37,11 @@ final class SpokenFood: Decodable {
 }
 
 /// Schon einmal gegessen: So ein Eintrag geht vor, mit seinen Nährwerten und der letzten Menge.
-struct OwnFood { var name: String; var grams: Double; var kcal: Double; var protein: Double; var carbs: Double; var fat: Double; var barcode: String? }
+/// `step` und `unit` wie bei SpokenItem, wenn bekannt.
+struct OwnFood {
+    var name: String; var grams: Double; var kcal: Double; var protein: Double; var carbs: Double; var fat: Double; var barcode: String?
+    var step: Double = 0; var unit = ""
+}
 
 /// Ein verstandener Eintrag, noch nicht gespeichert
 struct SpokenItem: Identifiable, Equatable {
@@ -60,6 +64,8 @@ struct SpokenItem: Identifiable, Equatable {
     var likeName = ""
     /// So wurde es gesagt, wenn ein Teil davon nicht berücksichtigt ist
     var heard = ""
+    /// Portion und Packung von Open Food Facts; 0 = unbekannt
+    var serving: Double = 0, pack: Double = 0
     /// Nur wenn im Satz genannt
     var meal: FoodEntry.Meal?
     /// Tage zurück: gestern = 1; nil = nicht genannt
@@ -102,6 +108,9 @@ final class FoodSpeech {
             }
         }
     }
+
+    /// Das Lebensmittel, das genau so heißt, auch in der Mehrzahl
+    func exact(_ text: String) -> SpokenFood? { index[Self.key(text)] }
 
     /// Suche in der Liste, für „anderes Lebensmittel“
     func find(_ text: String, max: Int = 12) -> [SpokenFood] {
