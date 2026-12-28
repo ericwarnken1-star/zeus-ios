@@ -1,0 +1,10 @@
+ablauf-karte -screen kraft-ablauf -zeus.design glas
+ablauf-lauf -screen kraft-lauf -zeus.design glas
+ablauf-lauf-gross -screen kraft-lauf -zeus.design cyber -zeus.bigText YES
+ablauf-lauf-hell -screen kraft-lauf -zeus.design hell -scroll.y 500
+ablauf-gps -screen gps-start -zeus.design hell
+ablauf-import -screen import -zeus.design hell -zeus.bigText YES
+chef-level -screen level -zeus.design glas -pro.boss YES
+chef-herzen -screen design -zeus.design cyber -pro.boss YES
+lauf-prognose -screen stats -zeus.design hell -scroll.y 9000
+lauf-prognose-gross -screen stats -zeus.design cyber -zeus.bigText YES -scroll.y 9000
