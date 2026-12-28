@@ -46,6 +46,7 @@ struct ZeusApp: App {
                         Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         FamilyList.shared.syncIfOn()
+                        Task { await AutoImport.shared.run() }
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -221,6 +222,9 @@ enum Screenshots {
         case "schuhe": ShoesView()
         case "schuhe-neu": ShoeEditor(old: ShoeRack.shared.state.shoes.first)
         case "kraft": StrengthView()
+        case "kraft-ablauf": StrengthView().onAppear { if let w = WatchManager.current { LiftFlow.shared.demo(w, running: false) } }
+        case "kraft-lauf": LiftFlowView().clockVeil().onAppear { if let w = WatchManager.current { LiftFlow.shared.demo(w, running: true) } }
+        case "gps-start": RunView(go: true).clockVeil()
         case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
         case "wecker": AlarmEditor(old: nil)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)

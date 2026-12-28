@@ -1,0 +1,799 @@
+{
+ "countdown": 3,
+ "plan": [
+  {
+   "name": "Leer",
+   "saetze": [],
+   "heute": 20,
+   "plan": [],
+   "text": "0 Übungen, 0 Sätze"
+  },
+  {
+   "name": "Nur heute",
+   "saetze": [
+    {
+     "exercise": "pushup",
+     "day": 20,
+     "kg": 0,
+     "reps": 12
+    }
+   ],
+   "heute": 20,
+   "plan": [],
+   "text": "0 Übungen, 0 Sätze"
+  },
+  {
+   "name": "Letzter Tag vor heute, heute zählt nicht",
+   "saetze": [
+    {
+     "exercise": "bb_squat",
+     "day": 10,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_bench",
+     "day": 10,
+     "kg": 40,
+     "reps": 10
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 7
+    },
+    {
+     "exercise": "pushup",
+     "day": 17,
+     "kg": 0,
+     "reps": 15
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "plank",
+     "day": 17,
+     "kg": 0,
+     "reps": 45
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 20,
+     "kg": 70,
+     "reps": 5
+    }
+   ],
+   "heute": 20,
+   "plan": [
+    {
+     "exercise": "bb_squat",
+     "sets": [
+      {
+       "kg": 62.5,
+       "reps": 8
+      },
+      {
+       "kg": 62.5,
+       "reps": 7
+      },
+      {
+       "kg": 60,
+       "reps": 8
+      }
+     ]
+    },
+    {
+     "exercise": "pushup",
+     "sets": [
+      {
+       "kg": 0,
+       "reps": 15
+      }
+     ]
+    },
+    {
+     "exercise": "plank",
+     "sets": [
+      {
+       "kg": 0,
+       "reps": 45
+      }
+     ]
+    }
+   ],
+   "text": "3 Übungen, 5 Sätze"
+  },
+  {
+   "name": "Am Tag danach ist heute das letzte Mal",
+   "saetze": [
+    {
+     "exercise": "bb_squat",
+     "day": 10,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_bench",
+     "day": 10,
+     "kg": 40,
+     "reps": 10
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 7
+    },
+    {
+     "exercise": "pushup",
+     "day": 17,
+     "kg": 0,
+     "reps": 15
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "plank",
+     "day": 17,
+     "kg": 0,
+     "reps": 45
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 20,
+     "kg": 70,
+     "reps": 5
+    }
+   ],
+   "heute": 21,
+   "plan": [
+    {
+     "exercise": "bb_squat",
+     "sets": [
+      {
+       "kg": 70,
+       "reps": 5
+      }
+     ]
+    }
+   ],
+   "text": "1 Übung, 1 Satz"
+  },
+  {
+   "name": "Reihenfolge von damals",
+   "saetze": [
+    {
+     "exercise": "bb_squat",
+     "day": 10,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_bench",
+     "day": 10,
+     "kg": 40,
+     "reps": 10
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 8
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 62.5,
+     "reps": 7
+    },
+    {
+     "exercise": "pushup",
+     "day": 17,
+     "kg": 0,
+     "reps": 15
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 17,
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "exercise": "plank",
+     "day": 17,
+     "kg": 0,
+     "reps": 45
+    },
+    {
+     "exercise": "bb_squat",
+     "day": 20,
+     "kg": 70,
+     "reps": 5
+    }
+   ],
+   "heute": 17,
+   "plan": [
+    {
+     "exercise": "bb_squat",
+     "sets": [
+      {
+       "kg": 60,
+       "reps": 8
+      }
+     ]
+    },
+    {
+     "exercise": "bb_bench",
+     "sets": [
+      {
+       "kg": 40,
+       "reps": 10
+      }
+     ]
+    }
+   ],
+   "text": "2 Übungen, 2 Sätze"
+  }
+ ],
+ "schritt": [
+  {
+   "name": "Am Anfang",
+   "gemacht": {},
+   "weg": [],
+   "schritt": {
+    "at": 0,
+    "set": 0
+   }
+  },
+  {
+   "name": "Mitten in der ersten Übung",
+   "gemacht": {
+    "bb_squat": 2
+   },
+   "weg": [],
+   "schritt": {
+    "at": 0,
+    "set": 2
+   }
+  },
+  {
+   "name": "Zweite Übung",
+   "gemacht": {
+    "bb_squat": 3
+   },
+   "weg": [],
+   "schritt": {
+    "at": 1,
+    "set": 0
+   }
+  },
+  {
+   "name": "Mehr Sätze als letztes Mal",
+   "gemacht": {
+    "bb_squat": 5
+   },
+   "weg": [],
+   "schritt": {
+    "at": 1,
+    "set": 0
+   }
+  },
+  {
+   "name": "Übersprungen",
+   "gemacht": {
+    "bb_squat": 1
+   },
+   "weg": [
+    "bb_squat"
+   ],
+   "schritt": {
+    "at": 1,
+    "set": 0
+   }
+  },
+  {
+   "name": "Spätere schon gemacht",
+   "gemacht": {
+    "pushup": 1,
+    "plank": 1
+   },
+   "weg": [],
+   "schritt": {
+    "at": 0,
+    "set": 0
+   }
+  },
+  {
+   "name": "Alles geschafft",
+   "gemacht": {
+    "bb_squat": 3,
+    "pushup": 1,
+    "plank": 1
+   },
+   "weg": [],
+   "schritt": null
+  },
+  {
+   "name": "Rest übersprungen",
+   "gemacht": {
+    "bb_squat": 3
+   },
+   "weg": [
+    "pushup",
+    "plank"
+   ],
+   "schritt": null
+  },
+  {
+   "name": "Andere Übung zählt nicht",
+   "gemacht": {
+    "lunge": 4
+   },
+   "weg": [],
+   "schritt": {
+    "at": 0,
+    "set": 0
+   }
+  }
+ ],
+ "vorgabe": [
+  {
+   "name": "Erster Satz",
+   "saetze": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 6
+    }
+   ],
+   "gemacht": [],
+   "vorgabe": {
+    "kg": 60,
+    "reps": 8
+   }
+  },
+  {
+   "name": "Wie letztes Mal",
+   "saetze": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 6
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 60,
+     "reps": 9
+    }
+   ],
+   "vorgabe": {
+    "kg": 60,
+    "reps": 8
+   }
+  },
+  {
+   "name": "Mehr aufgelegt",
+   "saetze": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 6
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 62.5,
+     "reps": 8
+    }
+   ],
+   "vorgabe": {
+    "kg": 62.5,
+    "reps": 8
+   }
+  },
+  {
+   "name": "Mehr aufgelegt, dritter Satz",
+   "saetze": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 6
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 8
+    }
+   ],
+   "vorgabe": {
+    "kg": 70,
+    "reps": 6
+   }
+  },
+  {
+   "name": "Weniger, nie unter null",
+   "saetze": [
+    {
+     "kg": 5,
+     "reps": 10
+    },
+    {
+     "kg": 0,
+     "reps": 10
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 0,
+     "reps": 10
+    }
+   ],
+   "vorgabe": {
+    "kg": 0,
+    "reps": 10
+   }
+  },
+  {
+   "name": "Ein Satz zu viel",
+   "saetze": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 65,
+     "reps": 6
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 60,
+     "reps": 8
+    },
+    {
+     "kg": 70,
+     "reps": 6
+    }
+   ],
+   "vorgabe": {
+    "kg": 70,
+    "reps": 6
+   }
+  },
+  {
+   "name": "Halten",
+   "saetze": [
+    {
+     "kg": 0,
+     "reps": 45
+    },
+    {
+     "kg": 0,
+     "reps": 40
+    }
+   ],
+   "gemacht": [
+    {
+     "kg": 0,
+     "reps": 60
+    }
+   ],
+   "vorgabe": {
+    "kg": 0,
+    "reps": 40
+   }
+  }
+ ],
+ "fertig": [
+  {
+   "uebungen": 0,
+   "saetze": 0,
+   "text": "Beendet, ohne einen Satz."
+  },
+  {
+   "uebungen": 1,
+   "saetze": 1,
+   "text": "Geschafft: 1 Übung, 1 Satz"
+  },
+  {
+   "uebungen": 1,
+   "saetze": 3,
+   "text": "Geschafft: 1 Übung, 3 Sätze"
+  },
+  {
+   "uebungen": 5,
+   "saetze": 15,
+   "text": "Geschafft: 5 Übungen, 15 Sätze"
+  }
+ ],
+ "vorrat": [
+  {
+   "regal": "kuehl",
+   "art": "kuehl",
+   "rest": null,
+   "rein": true
+  },
+  {
+   "regal": "kuehl",
+   "art": "kuehl",
+   "rest": 3,
+   "rein": true
+  },
+  {
+   "regal": "kuehl",
+   "art": "kuehl",
+   "rest": 4,
+   "rein": false
+  },
+  {
+   "regal": "kuehl",
+   "art": "kuehl",
+   "rest": -2,
+   "rein": true
+  },
+  {
+   "regal": "haus",
+   "art": "vorrat",
+   "rest": null,
+   "rein": false
+  },
+  {
+   "regal": "vorrat",
+   "art": "gewuerz",
+   "rest": null,
+   "rein": false
+  },
+  {
+   "regal": "obst",
+   "art": "obst",
+   "rest": 0,
+   "rein": true
+  }
+ ],
+ "gesagt": [
+  {
+   "namen": [
+    "Milch"
+   ],
+   "text": "In den Vorrat gelegt: Milch"
+  },
+  {
+   "namen": [
+    "Milch",
+    "Brot"
+   ],
+   "text": "In den Vorrat gelegt: Milch und Brot"
+  },
+  {
+   "namen": [
+    "Milch",
+    "Brot",
+    "Eier"
+   ],
+   "text": "In den Vorrat gelegt: Milch, Brot und Eier"
+  },
+  {
+   "namen": [
+    "Milch",
+    "Brot",
+    "Eier",
+    "Käse"
+   ],
+   "text": "In den Vorrat gelegt: Milch, Brot und 2 mehr"
+  },
+  {
+   "namen": [
+    "Milch",
+    "Brot",
+    "Eier",
+    "Käse",
+    "Äpfel"
+   ],
+   "text": "In den Vorrat gelegt: Milch, Brot und 3 mehr"
+  }
+ ],
+ "abruf": [
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 0,
+   "faellig": true,
+   "ab": 1794408000000
+  },
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 1796999160000,
+   "faellig": false,
+   "ab": 1796739960000
+  },
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 1796999100000,
+   "faellig": true,
+   "ab": 1796739900000
+  },
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 1796827200000,
+   "faellig": true,
+   "ab": 1796568000000
+  },
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 1791816000000,
+   "faellig": true,
+   "ab": 1794408000000
+  },
+  {
+   "jetzt": 1797000000000,
+   "zuletzt": 1797086400000,
+   "faellig": true,
+   "ab": 1796740800000
+  }
+ ],
+ "doppelt": [
+  {
+   "name": "Uhr und DigiFit fast gleich",
+   "von": 2,
+   "bis": 61,
+   "da": [
+    [
+     0,
+     60
+    ]
+   ],
+   "doppelt": true
+  },
+  {
+   "name": "Danach",
+   "von": 60,
+   "bis": 90,
+   "da": [
+    [
+     0,
+     60
+    ]
+   ],
+   "doppelt": false
+  },
+  {
+   "name": "Genau zur Hälfte",
+   "von": 30,
+   "bis": 90,
+   "da": [
+    [
+     0,
+     60
+    ]
+   ],
+   "doppelt": true
+  },
+  {
+   "name": "Weniger als die Hälfte",
+   "von": 31,
+   "bis": 91,
+   "da": [
+    [
+     0,
+     60
+    ]
+   ],
+   "doppelt": false
+  },
+  {
+   "name": "Kurzer Gang in langer Wanderung",
+   "von": 60,
+   "bis": 70,
+   "da": [
+    [
+     0,
+     180
+    ]
+   ],
+   "doppelt": true
+  },
+  {
+   "name": "Lange Wanderung um einen kurzen Gang",
+   "von": 0,
+   "bis": 180,
+   "da": [
+    [
+     60,
+     70
+    ]
+   ],
+   "doppelt": false
+  },
+  {
+   "name": "Nichts da",
+   "von": 0,
+   "bis": 60,
+   "da": [],
+   "doppelt": false
+  }
+ ],
+ "neu": [
+  {
+   "trainings": 0,
+   "gewichte": 0,
+   "text": ""
+  },
+  {
+   "trainings": 1,
+   "gewichte": 0,
+   "text": "Neu aus anderen Apps: 1 Training"
+  },
+  {
+   "trainings": 2,
+   "gewichte": 1,
+   "text": "Neu aus anderen Apps: 2 Trainings und 1 Gewichtswert"
+  },
+  {
+   "trainings": 0,
+   "gewichte": 3,
+   "text": "Neu aus anderen Apps: 3 Gewichtswerte"
+  }
+ ]
+}

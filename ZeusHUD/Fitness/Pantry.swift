@@ -41,6 +41,10 @@ final class Pantry: ObservableObject {
     /// Minuten seit Mitternacht
     @Published private(set) var remindMinute = min(1439, max(0, UserDefaults.standard.object(forKey: "pantry.remind.minute") as? Int ?? 17 * 60))
     @Published private(set) var denied = false
+    /// Eingekauftes kommt von selbst in den Vorrat
+    @Published private(set) var auto = UserDefaults.standard.object(forKey: "pantry.auto") as? Bool ?? true
+    nonisolated static let autoTitle = "Eingekauftes kommt von selbst in den Vorrat"
+    nonisolated static let autoHint = "Sobald du es auf der Einkaufsliste abhakst. Gewürze und Haushaltssachen bleiben draußen."
 
     func put(_ i: PantryItem) { if let n = state.items.firstIndex(where: { $0.id == i.id }) { state.items[n] = i } else { state.items.append(i) } }
     func remove(_ i: PantryItem) { state.items.removeAll { $0.id == i.id } }
@@ -68,6 +72,9 @@ final class Pantry: ObservableObject {
 
     /// `take` kommt in den Vorrat, `all` wird nicht noch einmal angeboten
     func stock(_ take: [PantryItem], all: [String]) { var s = state; s.items += take; s.stocked.formUnion(all); state = s }
+    /// Doch nicht: nimmt `ids` wieder heraus und bietet `keys` wieder an
+    func unstock(_ ids: Set<UUID>, keys: [String]) { var s = state; s.items.removeAll { ids.contains($0.id) }; s.stocked.subtract(keys); state = s }
+    func setAuto(_ on: Bool) { auto = on; UserDefaults.standard.set(on, forKey: "pantry.auto") }
     /// Wer etwas wieder von der Liste nimmt und später neu abhakt, hat es neu gekauft
     func forget(_ shop: ShoppingState) {
         let now = shop.checked.union(shop.own.filter(\.done).map { "own:\($0.id)" })

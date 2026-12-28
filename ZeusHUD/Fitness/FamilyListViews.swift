@@ -49,7 +49,7 @@ struct FamilyShopping: View {
         }
         .followFamily(every: 3)
         ShopAdd(hint: "Für alle: Milch, Brot …", names: rows.filter { !$0.done }.map(\.name)) { family.add($0) }
-        ShopShelves(rows: rows, note: { r in item(r).map { note($0, s) } ?? "" }, check: { r in if let x = item(r) { family.check(x) } }, remove: { r in { remove(r) } }) { done in
+        ShopShelves(rows: rows, note: { r in item(r).map { note($0, s) } ?? "" }, check: { r in if let x = item(r) { family.check(x); AutoStock.tick(family.stockKey(x.id), r) } }, remove: { r in { remove(r) } }) { done in
             Button("Erledigtes entfernen (\(done.count))") { Router.shared.flash("Erledigtes entfernt", undo: family.remove(done.compactMap { item($0) })) }.buttonStyle(HUDButtonStyle()).padding(.top, 8)
         }
     }
