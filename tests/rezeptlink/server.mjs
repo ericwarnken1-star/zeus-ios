@@ -11,6 +11,7 @@ const seen = [], hop = async (u) => { seen.push(u); return seen.length < 2 ? new
 assert.equal((await recipeBlocks("https://a.de/r", hop, pub)).length, 1); assert.deepEqual(seen, ["https://a.de/r", "https://www.a.de/r"]);
 await assert.rejects(recipeBlocks("https://a.de", async () => new Response(null, { status: 302, headers: { location: "https://127.0.0.1/" } }), pub));
 await assert.rejects(recipeBlocks("https://a.de", async () => html(ld), async () => ["10.0.0.1"]));
+await assert.rejects(recipeBlocks("https://a.de", async () => html(ld), async () => []), /nicht erreichbar/);
 await assert.rejects(recipeBlocks("https://a.de", async () => new Response(null, { status: 302, headers: { location: "/x" } }), pub), /leitet/);
 await assert.rejects(recipeBlocks("https://a.de", async () => new Response("", { status: 403 }), pub), /nicht automatisch/);
 assert.deepEqual(await recipeBlocks("https://a.de", async () => new Response(ld, { headers: { "content-type": "application/pdf" } }), pub), []);

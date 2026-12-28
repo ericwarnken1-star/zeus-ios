@@ -59,7 +59,9 @@ export async function recipeBlocks(text: unknown, get: Fetch, resolve: Resolve):
   let u = checkUrl(text);
   const signal = AbortSignal.timeout(TIMEOUT);
   for (let hop = 0; hop <= MAX_HOPS; hop++) {
-    if ((await resolve(u.hostname)).some(isPrivate)) throw new Refused("Diese Adresse kann DigiFit nicht öffnen.");
+    const ips = await resolve(u.hostname);
+    if (!ips.length) throw new Refused("Diese Seite ist nicht erreichbar. Stimmt der Link?");
+    if (ips.some(isPrivate)) throw new Refused("Diese Adresse kann DigiFit nicht öffnen.");
     const r = await get(u.href, { redirect: "manual", signal, headers: { "User-Agent": UA, Accept: "text/html,application/xhtml+xml", "Accept-Language": "de,en;q=0.5" } });
     if (r.status >= 300 && r.status < 400) {
       await r.body?.cancel();
