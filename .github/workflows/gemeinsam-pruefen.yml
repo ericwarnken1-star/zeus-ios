@@ -100,6 +100,9 @@ jobs:
       - name: Verbindung zur Uhr
         if: '!cancelled()'
         run: tests/verbindung/pruefen.sh
+      - name: Trainings zu Strava
+        if: '!cancelled()'
+        run: tests/strava/pruefen.sh
       - name: Zifferblätter und Smart-Wecker
         if: '!cancelled()'
         run: tests/uhr/pruefen.sh

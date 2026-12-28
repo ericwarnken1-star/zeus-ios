@@ -13,3 +13,6 @@ routen-zeichnen-gross -screen routen-zeichnen -zeus.design cyber -zeus.bigText Y
 routen-eigene -screen routen-eigene -zeus.design hell
 routen-eigene-seite -screen routen-eigene-seite -zeus.design hell -zeus.bigText YES
 routen-gps -screen run -zeus.design glas -scroll.y 400
+smart-wecker -screen smart-wecker -zeus.design glas
+smart-wecker-hell-gross -screen smart-wecker -zeus.design hell -zeus.bigText YES
+smart-klingelt -screen smart-klingelt -zeus.design glas
