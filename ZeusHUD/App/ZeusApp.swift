@@ -47,6 +47,7 @@ struct ZeusApp: App {
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         FamilyList.shared.syncIfOn()
                         Task { await AutoImport.shared.run() }
+                        Strava.shared.open()
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }

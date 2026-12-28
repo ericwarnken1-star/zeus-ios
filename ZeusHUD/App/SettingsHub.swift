@@ -259,6 +259,15 @@ struct NotesOff: View {
     }
 }
 
+private struct StravaRow: View {
+    @State private var open = false
+    @Environment(\.palette) private var pal
+    var body: some View {
+        Following(Strava.shared) { s in SetLink("Trainings von selbst zu Strava", StravaRules.label(s.state)) { open = true } }
+            .sheet(isPresented: $open) { StravaView().environment(\.palette, pal) }
+    }
+}
+
 // MARK: - Alle Einstellungen
 
 @MainActor
@@ -580,8 +589,10 @@ extension SettingsArea {
         let umzug = link("Umzug aufs neue iPhone", "handywechsel datei passwort übertragen backup", .umzug, "Alles in einer Datei, ohne Server")
         let holen = link("Import", "gpx tcx csv strava garmin komoot myfitnesspal", .importieren, "Strava, Garmin, Komoot, MyFitnessPal")
         let selbst = row("Trainings und Gewicht aus anderen Apps", "apple health watch garmin withings waage automatisch import von selbst") { AutoImportSwitch() }
+        // Erst zu sehen, wenn der Server Strava freigegeben hat
+        let strava = Strava.shared.visible ? [row("Trainings von selbst zu Strava", "strava automatisch hochladen verbinden synchronisieren") { StravaRow() }] : []
         let tabelle = row("Messwerte als Tabelle speichern", "export csv excel") { SetShare("Messwerte als Tabelle speichern", "CSV-Datei für Excel und andere Programme") { $0.exportCSV() } }
-        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen, selbst, tabelle])]
+        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen] + strava + [selbst, tabelle])]
     }
 
     private static func app() -> [SettingsBlock] {

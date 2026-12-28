@@ -335,6 +335,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             }
             Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
                                        avgHR: avg.map(Int.init), maxHR: hrs.max().map(Int.init), meters: dist, seconds: secs)
+            Strava.shared.saved(kind: k.id, start: s, seconds: secs, meters: dist, kcal: energy, hr: samples, route: trace)
             Records.shared.noteRun(meters: dist, seconds: secs, splits: self.splits)
             Cloud.shared.postToFeed(sport: k.id, title: self.followRoute.flatMap { $0.own == true ? nil : $0.title } ?? k.name,   // der Name einer eigenen Route bleibt privat
                                       start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: avg)
