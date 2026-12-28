@@ -919,9 +919,9 @@ final class WatchManager: NSObject, ObservableObject {
         let n = NutritionStore.shared
         if n.foods.isEmpty {
             n.foods = [
-                FoodEntry(date: Date(), meal: .breakfast, name: "Haferflocken mit Beeren", grams: 250, kcal100: 150, protein100: 6, carbs100: 24, fat100: 3),
+                FoodEntry(date: Date(), meal: .breakfast, name: "Haferflocken mit Beeren", grams: 250, kcal100: 150, protein100: 6, carbs100: 24, fat100: 3, fiber100: 4.4, sugar100: 3.5, salt100: 0.1),
                 FoodEntry(date: Date(), meal: .lunch, name: "Hähnchen, Reis, Brokkoli", grams: 420, kcal100: 140, protein100: 12, carbs100: 15, fat100: 3),
-                FoodEntry(date: Date(), meal: .snack, name: "Skyr Natur", grams: 150, kcal100: 63, protein100: 11, carbs100: 4, fat100: 0.2),
+                FoodEntry(date: Date(), meal: .snack, name: "Skyr Natur", grams: 150, kcal100: 63, protein100: 11, carbs100: 4, fat100: 0.2, fiber100: 0, sugar100: 4, salt100: 0.12),
             ]
             n.water = [Sample(t: Date(), v: 500), Sample(t: Date(), v: 750)]
             n.weights = (0..<20).map { WeightEntry(date: cal.date(byAdding: .day, value: -$0 * 2, to: Date())!, kg: 82.4 - Double(20 - $0) * 0.12, fatPercent: 19, source: "Demo") }

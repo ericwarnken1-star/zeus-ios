@@ -232,6 +232,7 @@ enum Screenshots {
         case "familie-anlegen": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demoOut() }
         case "familie-einkauf": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
         case "familie-dabei": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
+        case "rezepte-link": NavigationStack { RecipesView(link: true) }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "angebote": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
         case "angebote-pruefen": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { Offers.shared.demo(draft: true) }

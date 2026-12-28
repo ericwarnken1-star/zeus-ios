@@ -213,9 +213,11 @@ enum Everyday {
 
     /// Schon Gegessenes mit der letzten Menge; steht es in der Liste, kennt die App auch Stück und Scheibe
     static func item(_ f: OwnFood, _ fs: FoodSpeech?) -> SpokenItem {
-        let k = FoodSpeech.key(f.name), i = fs.flatMap { fs in fs.foods.first { FoodSpeech.key($0.name) == k }.map(fs.item) }
+        let k = FoodSpeech.key(f.name), listed = fs?.foods.first { FoodSpeech.key($0.name) == k }
+        let i = listed.flatMap { fs?.item($0) }
         var x = SpokenItem(name: f.name, grams: f.grams, kcal100: f.kcal, protein100: f.protein, carbs100: f.carbs, fat100: f.fat, barcode: f.barcode)
         x.drink = i?.drink ?? false; x.step = f.step > 0 ? f.step : i?.step ?? 0; x.unit = f.unit.isEmpty ? i?.unit ?? "" : f.unit
+        x.more = f.filled(listed).more
         return slice(x)
     }
 
@@ -279,7 +281,7 @@ enum Everyday {
     static func portion(_ r: Recipe) -> SpokenItem {
         let g = portionGrams(r), f = 100 / g
         var x = SpokenItem(name: r.title, grams: g, kcal100: r.kcal * f, protein100: (r.protein ?? 0) * f, carbs100: (r.carbs ?? 0) * f, fat100: (r.fat ?? 0) * f)
-        x.step = g; x.unit = "po"
+        x.step = g; x.unit = "po"; x.more = r.more.times(f)
         return x
     }
 }
