@@ -451,6 +451,11 @@ extension SettingsArea {
             }
         }
         let smart = row("Smart-Wecker", "schlafphase leichter schlaf aufwachen sanft wecken") { SmartWakeLink() }
+        let nacht = row("Nachtschutz", "einstellungen sperren verstellen nacht schlaf tastensperre uhr") {
+            WithWatch { w in
+                SetLink("Nachtschutz", w.night.on ? "\(NightLock.clock(w.night.from)) bis \(NightLock.clock(w.night.to))" : "Aus") { Guides.shared.jump = "nachtschutz"; Router.shared.open(.uhr) }
+            }
+        }
         let blatt = row("Zifferblätter", "zifferblatt watchface aussehen der uhr wechseln") {
             SetLink("Zifferblätter") { Guides.shared.jump = "zifferblatt"; Router.shared.open(.uhr) }
         }
@@ -458,7 +463,7 @@ extension SettingsArea {
             SetLink("Nachrichten und Anrufe auf der Uhr", "Schickt das iPhone selbst. So schaltest du es ein.") { Guides.shared.open = "mitteilungen"; Guides.shared.jump = "mitteilungen"; Router.shared.open(.uhr) }
         }
         return [SettingsBlock(title: "Verbindung", items: [verbinden, gurte]),
-                SettingsBlock(title: "Auf der Uhr", note: "Die Erinnerungen laufen von 8 bis 20 Uhr, die Pulsmessung rund um die Uhr.", items: [live, heben, ruhe, bewegen, trinken, puls, ohne, wecker, smart, blatt]),
+                SettingsBlock(title: "Auf der Uhr", note: "Die Erinnerungen laufen von 8 bis 20 Uhr, die Pulsmessung rund um die Uhr.", items: [live, heben, ruhe, bewegen, trinken, puls, ohne, wecker, smart, nacht, blatt]),
                 SettingsBlock(title: "Vom iPhone zur Uhr", items: [texte])]
     }
 
