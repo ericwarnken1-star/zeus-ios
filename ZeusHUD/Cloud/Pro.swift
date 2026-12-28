@@ -68,6 +68,7 @@ final class Pro: ObservableObject {
         guard Cloud.shared.loggedIn else { clear(); return }
         loading = true
         defer { loading = false }
+        await askBoss()
         guard let data = try? await Cloud.shared.raw("/rest/v1/rpc/my_plan", method: "POST", body: [String: Any]()) else { return }
         let dec = JSONDecoder()
         let p = (try? dec.decode(PlanInfo.self, from: data)) ?? (try? dec.decode([PlanInfo].self, from: data))?.first
@@ -79,7 +80,15 @@ final class Pro: ObservableObject {
         d.set(checked, forKey: "pro.checked")
     }
 
+    /// Gehört das Konto dem Chef? Das weiß nur der Server. Ohne Netz bleibt die letzte Antwort stehen.
+    private func askBoss() async {
+        guard let data = try? await Cloud.shared.raw("/rest/v1/rpc/is_admin", method: "POST", body: [String: Any]()),
+              let on = try? JSONDecoder().decode(Bool.self, from: data), Cloud.shared.loggedIn else { return }
+        XP.shared.setBoss(on)
+    }
+
     func clear() {
+        XP.shared.setBoss(false)
         info = nil; checked = nil
         UserDefaults.standard.removeObject(forKey: "pro.info")
         UserDefaults.standard.removeObject(forKey: "pro.checked")
