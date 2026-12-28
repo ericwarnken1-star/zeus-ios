@@ -65,7 +65,7 @@ enum MenuArea: Int, CaseIterable, Identifiable {
         case .wohl: return [.werte, .blutdruck, .stimmung, .medis, .atmen, .zyklus]
         case .coach: return [.kiplan, .essensplan, .geraete]
         case .freunde: return [.routen, .konto, .buddy]
-        case .app: return [.aussehen, .konto, .importieren, .backup, .umzug, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
+        case .app: return [.aussehen, .konto, .importieren, .backup, .umzug, .support, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
         }
     }
 

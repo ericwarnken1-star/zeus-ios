@@ -127,6 +127,36 @@ final class Cloud: ObservableObject {
         try await request(path, method: method, body: data, headers: headers)
     }
 
+    /// Datei hochladen, ohne sie ganz in den Speicher zu holen. `progress`: Anteil 0 bis 1
+    func upload(_ path: String, file: URL, type: String, progress: @escaping @MainActor (Double) -> Void) async throws {
+        try await refreshIfNeeded()
+        var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
+        r.httpMethod = "POST"; r.timeoutInterval = 120
+        r.setValue(Self.anonKey, forHTTPHeaderField: "apikey")
+        r.setValue(type, forHTTPHeaderField: "Content-Type")
+        if let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }
+        let data: Data, resp: URLResponse
+        do { (data, resp) = try await URLSession.shared.upload(for: r, fromFile: file, delegate: UploadWatch(progress)) } catch let e as URLError where e.code != .cancelled {
+            throw CloudError(message: "Die Verbindung ist abgebrochen. Bitte versuch es noch einmal.")
+        }
+        let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        guard (200..<300).contains(code) else {
+            let o = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+            throw CloudError(message: o?["message"] as? String ?? "Serverfehler \(code)", code: code)
+        }
+    }
+
+    /// Meldet, wie viel eines Uploads schon draußen ist
+    private final class UploadWatch: NSObject, URLSessionTaskDelegate {
+        let progress: @MainActor (Double) -> Void
+        init(_ p: @escaping @MainActor (Double) -> Void) { progress = p }
+        func urlSession(_ session: URLSession, task: URLSessionTask, didSendBodyData bytesSent: Int64, totalBytesSent: Int64, totalBytesExpectedToSend: Int64) {
+            guard totalBytesExpectedToSend > 0 else { return }
+            let p = Double(totalBytesSent) / Double(totalBytesExpectedToSend), tell = progress
+            Task { @MainActor in tell(p) }
+        }
+    }
+
     private func json(_ obj: Any) -> Data { (try? JSONSerialization.data(withJSONObject: obj)) ?? Data() }
 
     // MARK: Konto
