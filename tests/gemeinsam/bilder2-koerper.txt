@@ -1,0 +1,6 @@
+koerper-masse -screen masse -neues.demo YES -zeus.design glas
+koerper-verlauf -screen masse -neues.demo YES -zeus.design hell -scroll.y 480
+koerper-fotos -screen masse -neues.demo YES -zeus.design glas -scroll.y 1200
+koerper-fotos-gross -screen masse -neues.demo YES -zeus.design hell -zeus.bigText YES -scroll.y 1500
+koerper-cyber -screen masse -neues.demo YES -zeus.design cyber
+koerper-gewicht -zeus.tab 2 -neues.demo YES -zeus.design glas -scroll.y 1600

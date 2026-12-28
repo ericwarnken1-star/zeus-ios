@@ -1,0 +1,1005 @@
+{
+ "produkte": [
+  [
+   {
+    "fiber_100g": 3.2,
+    "sugars_100g": "4,5",
+    "salt_100g": 0.4
+   },
+   {
+    "fiber": 3.2,
+    "sugar": 4.5,
+    "salt": 0.4
+   }
+  ],
+  [
+   {
+    "sugars_100g": 12
+   },
+   {
+    "fiber": null,
+    "sugar": 12,
+    "salt": null
+   }
+  ],
+  [
+   {
+    "sodium_100g": 0.4
+   },
+   {
+    "fiber": null,
+    "sugar": null,
+    "salt": 1
+   }
+  ],
+  [
+   {
+    "salt_100g": 0,
+    "sodium_100g": 1
+   },
+   {
+    "fiber": null,
+    "sugar": null,
+    "salt": 0
+   }
+  ],
+  [
+   {
+    "fiber_100g": -1,
+    "sugars_100g": 140,
+    "salt_100g": "x"
+   },
+   {
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   }
+  ],
+  [
+   {},
+   {
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   }
+  ]
+ ],
+ "zahlen": [
+  [
+   0,
+   "0"
+  ],
+  [
+   0.04,
+   "0"
+  ],
+  [
+   0.05,
+   "0,1"
+  ],
+  [
+   0.44,
+   "0,4"
+  ],
+  [
+   3.25,
+   "3,3"
+  ],
+  [
+   9.94,
+   "9,9"
+  ],
+  [
+   9.95,
+   "10"
+  ],
+  [
+   9.96,
+   "10"
+  ],
+  [
+   18.4,
+   "18"
+  ],
+  [
+   18.5,
+   "19"
+  ],
+  [
+   120,
+   "120"
+  ]
+ ],
+ "texte": [
+  [
+   {
+    "fiber": 3.2,
+    "sugar": 4,
+    "salt": null
+   },
+   1,
+   "Ballaststoffe 3,2 g · Zucker 4 g · Salz fehlt"
+  ],
+  [
+   {
+    "fiber": 10,
+    "sugar": 1,
+    "salt": 0
+   },
+   0.8,
+   "Ballaststoffe 8 g · Zucker 0,8 g · Salz 0 g"
+  ],
+  [
+   {
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   1,
+   "Ballaststoffe, Zucker, Salz: keine Angabe"
+  ],
+  [
+   {
+    "fiber": null,
+    "sugar": 0.04,
+    "salt": 1.25
+   },
+   2,
+   "Ballaststoffe fehlen · Zucker 0,1 g · Salz 2,5 g"
+  ]
+ ],
+ "tage": [
+  {
+   "items": [],
+   "tiles": {
+    "fiber": {
+     "value": "0 g",
+     "note": "Ziel: ab 30 g",
+     "level": ""
+    },
+    "sugar": {
+     "value": "0 g",
+     "note": "auch aus Obst",
+     "level": ""
+    },
+    "salt": {
+     "value": "0 g",
+     "note": "höchstens 6 g",
+     "level": ""
+    }
+   },
+   "gap": ""
+  },
+  {
+   "items": [
+    {
+     "name": "Haferflocken",
+     "grams": 80,
+     "fiber": 10,
+     "sugar": 1,
+     "salt": 0
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "8 g",
+     "note": "Ziel: ab 30 g",
+     "level": ""
+    },
+    "sugar": {
+     "value": "0,8 g",
+     "note": "auch aus Obst",
+     "level": ""
+    },
+    "salt": {
+     "value": "0 g",
+     "note": "höchstens 6 g",
+     "level": ""
+    }
+   },
+   "gap": ""
+  },
+  {
+   "items": [
+    {
+     "name": "Haferflocken",
+     "grams": 80,
+     "fiber": 10,
+     "sugar": 1,
+     "salt": 0
+    },
+    {
+     "name": "Döner",
+     "grams": 350,
+     "fiber": null,
+     "sugar": null,
+     "salt": null
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "8 g",
+     "note": "1 ohne Angabe",
+     "level": "warn"
+    },
+    "sugar": {
+     "value": "0,8 g",
+     "note": "1 ohne Angabe",
+     "level": "warn"
+    },
+    "salt": {
+     "value": "0 g",
+     "note": "1 ohne Angabe",
+     "level": "warn"
+    }
+   },
+   "gap": "Unvollständig: Döner. Die Summen sind deshalb zu niedrig."
+  },
+  {
+   "items": [
+    {
+     "name": "Döner",
+     "grams": 350,
+     "fiber": null,
+     "sugar": null,
+     "salt": null
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "–",
+     "note": "keine Angabe",
+     "level": "warn"
+    },
+    "sugar": {
+     "value": "–",
+     "note": "keine Angabe",
+     "level": "warn"
+    },
+    "salt": {
+     "value": "–",
+     "note": "keine Angabe",
+     "level": "warn"
+    }
+   },
+   "gap": "Unvollständig: Döner. Die Summen sind deshalb zu niedrig."
+  },
+  {
+   "items": [
+    {
+     "name": "Vollkornbrot",
+     "grams": 400,
+     "fiber": 8,
+     "sugar": 2.5,
+     "salt": 1.6
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "32 g",
+     "note": "Ziel erreicht",
+     "level": "good"
+    },
+    "sugar": {
+     "value": "10 g",
+     "note": "auch aus Obst",
+     "level": ""
+    },
+    "salt": {
+     "value": "6,4 g",
+     "note": "über 6 g",
+     "level": "over"
+    }
+   },
+   "gap": ""
+  },
+  {
+   "items": [
+    {
+     "name": "A · Marke",
+     "grams": 100,
+     "fiber": null,
+     "sugar": 3,
+     "salt": 1
+    },
+    {
+     "name": "B",
+     "grams": 100,
+     "fiber": 1,
+     "sugar": null,
+     "salt": 1
+    },
+    {
+     "name": "C",
+     "grams": 100,
+     "fiber": 1,
+     "sugar": 1,
+     "salt": null
+    },
+    {
+     "name": "D",
+     "grams": 100,
+     "fiber": null,
+     "sugar": null,
+     "salt": null
+    },
+    {
+     "name": "A · Marke",
+     "grams": 50,
+     "fiber": null,
+     "sugar": 3,
+     "salt": 1
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "2 g",
+     "note": "3 ohne Angabe",
+     "level": "warn"
+    },
+    "sugar": {
+     "value": "5,5 g",
+     "note": "2 ohne Angabe",
+     "level": "warn"
+    },
+    "salt": {
+     "value": "2,5 g",
+     "note": "2 ohne Angabe",
+     "level": "warn"
+    }
+   },
+   "gap": "Unvollständig: A, B, C und 1 mehr. Die Summen sind deshalb zu niedrig."
+  },
+  {
+   "items": [
+    {
+     "name": "Brot",
+     "grams": 400,
+     "fiber": 5,
+     "sugar": 2,
+     "salt": 1.5
+    },
+    {
+     "name": "Linsen",
+     "grams": 200,
+     "fiber": 6,
+     "sugar": 1,
+     "salt": null
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "32 g",
+     "note": "Ziel erreicht",
+     "level": "good"
+    },
+    "sugar": {
+     "value": "10 g",
+     "note": "auch aus Obst",
+     "level": ""
+    },
+    "salt": {
+     "value": "6 g",
+     "note": "1 ohne Angabe",
+     "level": "warn"
+    }
+   },
+   "gap": "Unvollständig: Linsen. Die Summen sind deshalb zu niedrig."
+  },
+  {
+   "items": [
+    {
+     "name": "Salz",
+     "grams": 6,
+     "fiber": 0,
+     "sugar": 0,
+     "salt": 100
+    }
+   ],
+   "tiles": {
+    "fiber": {
+     "value": "0 g",
+     "note": "Ziel: ab 30 g",
+     "level": ""
+    },
+    "sugar": {
+     "value": "0 g",
+     "note": "auch aus Obst",
+     "level": ""
+    },
+    "salt": {
+     "value": "6 g",
+     "note": "höchstens 6 g",
+     "level": ""
+    }
+   },
+   "gap": ""
+  }
+ ],
+ "links": [
+  [
+   "https://www.chefkoch.de/rezepte/123/Lasagne.html",
+   "https://www.chefkoch.de/rezepte/123/Lasagne.html",
+   "chefkoch.de"
+  ],
+  [
+   "Schau mal: http://example.com/rezept?id=3, lecker!",
+   "https://example.com/rezept?id=3",
+   "example.com"
+  ],
+  [
+   "chefkoch.de/rezepte/1",
+   "https://chefkoch.de/rezepte/1",
+   "chefkoch.de"
+  ],
+  [
+   "www.lecker.de",
+   "https://www.lecker.de",
+   "lecker.de"
+  ],
+  [
+   "Lasagne",
+   "",
+   ""
+  ],
+  [
+   "ftp://example.com/x",
+   "",
+   ""
+  ],
+  [
+   "https://localhost/x",
+   "",
+   ""
+  ],
+  [
+   "https://127.0.0.1/x",
+   "",
+   ""
+  ],
+  [
+   "https://example.com:8080/x",
+   "",
+   ""
+  ],
+  [
+   "https://user@example.com/x",
+   "",
+   ""
+  ],
+  [
+   "(https://example.com/a)",
+   "https://example.com/a",
+   "example.com"
+  ],
+  [
+   "HTTPS://Example.com/A",
+   "https://Example.com/A",
+   "example.com"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Nudeln mit Soße",
+   "",
+   ""
+  ],
+  [
+   "https://küche.example.de/brot",
+   "https://küche.example.de/brot",
+   "küche.example.de"
+  ]
+ ],
+ "minuten": [
+  [
+   "PT1H30M",
+   90
+  ],
+  [
+   "PT45M",
+   45
+  ],
+  [
+   "P0DT0H20M",
+   20
+  ],
+  [
+   "P1DT2H",
+   1560
+  ],
+  [
+   "PT90M0S",
+   90
+  ],
+  [
+   "PT30S",
+   0
+  ],
+  [
+   "45 min",
+   0
+  ],
+  [
+   "",
+   0
+  ],
+  [
+   null,
+   0
+  ]
+ ],
+ "nummern": [
+  [
+   "ca. 1.250 kcal",
+   1250
+  ],
+  [
+   "12,5 g",
+   12.5
+  ],
+  [
+   "3",
+   3
+  ],
+  [
+   "0.250 g",
+   0.25
+  ],
+  [
+   "1,250",
+   1250
+  ],
+  [
+   "1.5",
+   1.5
+  ],
+  [
+   "keine",
+   null
+  ],
+  [
+   7,
+   7
+  ]
+ ],
+ "personen": [
+  [
+   "4 Portionen",
+   4
+  ],
+  [
+   "4",
+   4
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   [
+    "4",
+    "4 Portionen"
+   ],
+   4
+  ],
+  [
+   [
+    "Kuchen",
+    "12 Stück"
+   ],
+   12
+  ],
+  [
+   "eine Springform",
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   100,
+   0
+  ]
+ ],
+ "gramm": [
+  [
+   "12 g",
+   12
+  ],
+  [
+   "300 mg",
+   0.3
+  ],
+  [
+   12,
+   12
+  ],
+  [
+   "1,5g",
+   1.5
+  ],
+  [
+   "x",
+   null
+  ],
+  [
+   null,
+   null
+  ]
+ ],
+ "seiten": [
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Recipe\",\"name\":\"Omas Apfelkuchen\",\"recipeYield\":\"12 Stücke\",\"totalTime\":\"PT1H15M\",\"recipeIngredient\":[\"200 g Mehl\",\"3 Äpfel\",\"1 Prise(n) Salz\",\"1 Pck. Vanillezucker\",\"Zimt\"],\"recipeInstructions\":[{\"@type\":\"HowToStep\",\"text\":\"Teig kneten.\"},{\"@type\":\"HowToStep\",\"text\":\"Backen.\"}],\"nutrition\":{\"@type\":\"NutritionInformation\",\"servingSize\":\"1 Stück\",\"calories\":\"285 kcal\",\"proteinContent\":\"4,5 g\",\"carbohydrateContent\":\"40 g\",\"fatContent\":\"12 g\",\"fiberContent\":\"2.1 g\",\"sugarContent\":\"18 g\",\"sodiumContent\":\"120 mg\"}}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Omas Apfelkuchen",
+    "people": 12,
+    "minutes": 75,
+    "ingredients": [
+     "200 g Mehl",
+     "3 Äpfel",
+     "1 Prise Salz",
+     "1 Pck. Vanillezucker",
+     "Zimt"
+    ],
+    "steps": "Teig kneten.\nBacken.",
+    "kcal": 285,
+    "protein": 4.5,
+    "carbs": 40,
+    "fat": 12,
+    "fiber": 2.1,
+    "sugar": 18,
+    "salt": 0.3
+   },
+   "zutaten": [
+    {
+     "name": "Mehl",
+     "amount": 200,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Äpfel",
+     "amount": 3,
+     "unit": "Stück",
+     "cat": "obst"
+    },
+    {
+     "name": "Salz",
+     "amount": 1,
+     "unit": "Prise",
+     "cat": "gewuerz"
+    },
+    {
+     "name": "Vanillezucker",
+     "amount": 1,
+     "unit": "Packung",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Zimt",
+     "amount": 0,
+     "unit": "Stück",
+     "cat": "gewuerz"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"name\":\"Seite\"},{\"@type\":[\"Recipe\",\"NewsArticle\"],\"name\":\"Linsen &amp; Reis\",\"recipeYield\":[\"4\",\"4 Portionen\"],\"prepTime\":\"PT10M\",\"cookTime\":\"PT20M\",\"recipeIngredient\":[\"Für die Soße:\",\"250&nbsp;g rote Linsen\",\"2 Zwiebel(n)\",\"1/2 TL K&uuml;mmel\",\"<b>200 g</b> Reis\"],\"recipeInstructions\":[{\"@type\":\"HowToSection\",\"name\":\"Vorbereiten\",\"itemListElement\":[{\"@type\":\"HowToStep\",\"text\":\"Linsen waschen.\"},{\"@type\":\"HowToStep\",\"name\":\"Zwiebeln schneiden.\"}]},{\"@type\":\"HowToStep\",\"text\":\"<p>Alles kochen.</p><p>Servieren.</p>\"}]}]}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Linsen & Reis",
+    "people": 4,
+    "minutes": 30,
+    "ingredients": [
+     "250 g rote Linsen",
+     "2 Zwiebel",
+     "1/2 TL Kümmel",
+     "200 g Reis"
+    ],
+    "steps": "Vorbereiten\nLinsen waschen.\nZwiebeln schneiden.\nAlles kochen.\nServieren.",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Rote Linsen",
+     "amount": 250,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Zwiebel",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "obst"
+    },
+    {
+     "name": "Kümmel",
+     "amount": 0.5,
+     "unit": "TL",
+     "cat": "gewuerz"
+    },
+    {
+     "name": "Reis",
+     "amount": 200,
+     "unit": "g",
+     "cat": "vorrat"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@type\":\"Recipe\",\"name\":\"Roh\nzeile\",\"recipeIngredient\":[\"1 Ei\"],\"recipeInstructions\":\"Kochen.<br>Essen.\"}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Roh zeile",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "1 Ei"
+    ],
+    "steps": "Kochen.\nEssen.",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Ei",
+     "amount": 1,
+     "unit": "Stück",
+     "cat": "kuehl"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\"><!--\n[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"item\":\"x\"}]},{\"@type\":\"http://schema.org/Recipe\",\"name\":\"Suppe\",\"ingredients\":\"1 l Brühe\\n2 Karotten\",\"recipeYield\":100}]\n--></script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Suppe",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "1 l Brühe",
+     "2 Karotten"
+    ],
+    "steps": "",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Brühe",
+     "amount": 1000,
+     "unit": "ml",
+     "cat": "gewuerz"
+    },
+    {
+     "name": "Karotten",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "obst"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{kaputt</script></head><body>x</body></html><html><head><script type=\"application/ld+json\">{\"@type\":\"WebPage\",\"mainEntity\":{\"@type\":\"Recipe\",\"name\":\"Tief\",\"recipeIngredient\":[\"500 g Mehl\",\"2 Eier\"],\"nutrition\":{\"calories\":\"1464 kJ\",\"servingSize\":\"1 Portion\"}}}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Tief",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "500 g Mehl",
+     "2 Eier"
+    ],
+    "steps": "",
+    "kcal": 350,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Mehl",
+     "amount": 500,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Eier",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "kuehl"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@type\":\"Recipe\",\"name\":\"Je 100 g\",\"recipeIngredient\":[\"500 g Mehl\",\"2 Eier\"],\"nutrition\":{\"calories\":\"250 kcal\",\"servingSize\":\"100 g\",\"fatContent\":\"3 g\"}}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Je 100 g",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "500 g Mehl",
+     "2 Eier"
+    ],
+    "steps": "",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Mehl",
+     "amount": 500,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Eier",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "kuehl"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@type\":\"Recipe\",\"name\":\"Ohne Zutaten\",\"recipeIngredient\":[]}</script></head><body>x</body></html>",
+   "rezept": null,
+   "zutaten": []
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@type\":\"Article\",\"name\":\"Kein Rezept\"}</script></head><body>x</body></html>",
+   "rezept": null,
+   "zutaten": []
+  },
+  {
+   "html": "<html><body>Rezept: 500 g Mehl</body></html>",
+   "rezept": null,
+   "zutaten": []
+  },
+  {
+   "html": "",
+   "rezept": null,
+   "zutaten": []
+  },
+  {
+   "html": "<html><head><script data-x='1' type='application/ld+json' class=y>{\"@type\":\"Recipe\",\"name\":\"Doppelt &amp;uuml;ber &#8211; &#x1F355;\",\"recipeIngredient\":[\"500 g Mehl\",\"2 Eier\"],\"recipeYield\":4,\"nutrition\":{\"calories\":\"unbekannt\",\"fatContent\":\"3 g\"}}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Doppelt über – 🍕",
+    "people": 4,
+    "minutes": 0,
+    "ingredients": [
+     "500 g Mehl",
+     "2 Eier"
+    ],
+    "steps": "",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Mehl",
+     "amount": 500,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Eier",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "kuehl"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">//<![CDATA[\n{\"@type\":\"Recipe\",\"name\":null,\"recipeIngredient\":[\"1 kg Kartoffeln\",5,null,\"• 2-3 EL Öl\",\"–\",\"200g Quark\"],\"recipeInstructions\":{\"@type\":\"ItemList\",\"itemListElement\":[\"Eins\",\"Zwei\"]},\"nutrition\":{\"calories\":420}}\n//]]></script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Rezept",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "1 kg Kartoffeln",
+     "2-3 EL Öl",
+     "200g Quark"
+    ],
+    "steps": "Eins\nZwei",
+    "kcal": 420,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Kartoffeln",
+     "amount": 1000,
+     "unit": "g",
+     "cat": "obst"
+    },
+    {
+     "name": "Öl",
+     "amount": 2,
+     "unit": "EL",
+     "cat": "gewuerz"
+    },
+    {
+     "name": "Quark",
+     "amount": 200,
+     "unit": "g",
+     "cat": "kuehl"
+    }
+   ]
+  },
+  {
+   "html": "<html><head><script type=\"application/ld+json\">{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"item\":{\"@type\":\"Recipe\",\"name\":\"Aus Liste\",\"recipeIngredient\":[\"500 g Mehl\",\"2 Eier\"]}}]}</script></head><body>x</body></html>",
+   "rezept": {
+    "title": "Aus Liste",
+    "people": 0,
+    "minutes": 0,
+    "ingredients": [
+     "500 g Mehl",
+     "2 Eier"
+    ],
+    "steps": "",
+    "kcal": 0,
+    "protein": null,
+    "carbs": null,
+    "fat": null,
+    "fiber": null,
+    "sugar": null,
+    "salt": null
+   },
+   "zutaten": [
+    {
+     "name": "Mehl",
+     "amount": 500,
+     "unit": "g",
+     "cat": "vorrat"
+    },
+    {
+     "name": "Eier",
+     "amount": 2,
+     "unit": "Stück",
+     "cat": "kuehl"
+    }
+   ]
+  }
+ ]
+}

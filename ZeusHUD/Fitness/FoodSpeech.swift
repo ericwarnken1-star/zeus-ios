@@ -28,9 +28,13 @@ final class SpokenFood: Decodable {
             if !k.isEmpty, let v = Double(t.dropFirst(k.count)) { n[String(k)] = v }
         }
         nums = n
+        // Ballaststoffe, Zucker und Salz stehen am Ende der Zeile
+        func last() -> Double? { c.isAtEnd ? nil : (try? c.decodeIfPresent(Double.self)) ?? nil }
+        more = Nutrients(fiber: last(), sugar: last(), salt: last())
         ends = list.filter { $0.hasPrefix("X") }.map { $0.count > 1 ? String($0.dropFirst()) : own }
         carries = list.contains("B"); drink = list.contains("G"); hot = list.contains("H"); water = list.contains("W")
     }
+    let more: Nutrients
     func n(_ k: String) -> Double? { nums[k] }
     /// Ein Stück davon; ohne Angabe eine Portion
     var piece: Double { n("st") ?? portion }
@@ -41,6 +45,14 @@ final class SpokenFood: Decodable {
 struct OwnFood {
     var name: String; var grams: Double; var kcal: Double; var protein: Double; var carbs: Double; var fat: Double; var barcode: String?
     var step: Double = 0; var unit = ""
+    var more = Nutrients()
+
+    /// Älteren Einträgen aus der Liste fehlen Ballaststoffe, Zucker und Salz. Stimmen Name und Kalorien noch, gelten die Werte der Liste.
+    func filled(_ f: SpokenFood?) -> OwnFood {
+        guard let f, more.none, f.name == name, f.kcal == kcal else { return self }
+        var x = self; x.more = f.more
+        return x
+    }
 }
 
 /// Ein verstandener Eintrag, noch nicht gespeichert
@@ -70,6 +82,7 @@ struct SpokenItem: Identifiable, Equatable {
     var meal: FoodEntry.Meal?
     /// Tage zurück: gestern = 1; nil = nicht genannt
     var daysAgo: Int?
+    var more = Nutrients()
     var kcal: Double { kcal100 * grams / 100 }
     var count: Double { step > 0 ? grams / step : 0 }
 }
@@ -101,7 +114,8 @@ final class FoodSpeech {
         for f in foods { for w in [f.name] + f.words { let k = Self.key(w); if index[k] == nil { index[k] = f } } }
         let all = foods.flatMap { f in f.ends.map { (end: Self.key($0), food: f) } }
         endings = all.enumerated().sorted { $0.element.end.count != $1.element.end.count ? $0.element.end.count > $1.element.end.count : $0.offset < $1.offset }.map { $0.element }
-        for o in own {
+        for x in own {
+            let o = x.filled(index[Self.key(x.name)])
             for n in [o.name, o.name.components(separatedBy: " · ")[0]] {
                 let k = Self.key(n.replacingOccurrences(of: "[0-9.,]+\\s*%", with: " ", options: .regularExpression))
                 if k.count > 2, mine[k] == nil { mine[k] = o }
@@ -545,7 +559,7 @@ final class FoodSpeech {
             grams = (plural ?? tens(portion * size(false))) * a.vague * a.part
         }
         return SpokenItem(name: "", grams: Self.round(min(9_999, grams)), kcal100: own?.kcal ?? f!.kcal, protein100: own?.protein ?? f!.protein, carbs100: own?.carbs ?? f!.carbs,
-                          fat100: own?.fat ?? f!.fat, barcode: own?.barcode, drink: drink, water: f?.water == true && own == nil, step: step, unit: unit)
+                          fat100: own?.fat ?? f!.fat, barcode: own?.barcode, drink: drink, water: f?.water == true && own == nil, step: step, unit: unit, more: own?.more ?? f!.more)
     }
 
     private func sizeFactor(_ f: SpokenFood?, _ size: Int) -> Double {

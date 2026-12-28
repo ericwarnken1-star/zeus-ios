@@ -66,7 +66,7 @@ struct NutritionTab: View {
     }
 
     private var summary: some View {
-        let t = n.totals(on: day), g = tune.goals(on: day), left = Int(g.kcal) - Int(t.kcal), over = left < 0
+        let t = n.totals(on: day), g = tune.goals(on: day), left = Int(g.kcal.rounded()) - Int(t.kcal.rounded()), over = left < 0
         return Panel {
             VStack(spacing: 12) {
                 HStack(spacing: 20) {
@@ -81,10 +81,11 @@ struct NutritionTab: View {
                     }
                 }
                 VStack(spacing: 2) {
-                    Text("\(Int(t.kcal).formatted()) von \(Int(g.kcal).formatted()) kcal gegessen")
+                    Text("\(Int(t.kcal.rounded()).formatted()) von \(Int(g.kcal.rounded()).formatted()) kcal gegessen")
                     if let x = g.extra { Text("Ziel: \(Int(g.base).formatted()) + \(x.kcal) fürs Training") }
                 }
                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                MoreRow(day: n.more(on: day))
             }
         }
     }
@@ -157,6 +158,7 @@ struct NutritionTab: View {
                         Router.shared.flash("\(comma1(v)) kg eingetragen") { n.removeWeight(e) }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                 }
+                MeasureLink()
                 Button("Bluetooth-Waage / Pulsgurt verbinden") { showDevices = true }.buttonStyle(HUDButtonStyle())
                 if !sensors.info.isEmpty { Text(sensors.info).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
             }
@@ -189,7 +191,7 @@ private struct MealPanel: View {
                     IconChip(symbol: l.symbol, color: Hue.of(l.color, pal), size: 36)
                     Text(meal.label).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text)
                     Spacer()
-                    Text("\(Int(items.reduce(0) { $0 + $1.kcal }).formatted()) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                    Text("\(Int(items.reduce(0.0) { $0 + $1.kcal }.rounded()).formatted()) kcal").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                     plus("\(meal.label) hinzufügen", add)
                 }
                 ForEach(items) { row($0) }
@@ -221,7 +223,7 @@ private struct MealPanel: View {
                 HStack {
                     Text(f.name).font(HUDFont.body(15)).foregroundColor(Palette.text).lineLimit(1)
                     Spacer()
-                    Text("\(fmtGrams(f.grams)) g · \(Int(f.kcal)) kcal").font(HUDFont.body(13)).foregroundColor(Palette.text).lineLimit(1).fixedSize()
+                    Text("\(fmtGrams(f.grams)) g · \(Int(f.kcal.rounded()).formatted()) kcal").font(HUDFont.body(13)).foregroundColor(Palette.text).lineLimit(1).fixedSize()
                         .padding(.horizontal, 10).padding(.vertical, 5).background(Capsule().fill(Palette.fill))
                 }
                 .frame(minHeight: 44).contentShape(Rectangle())
@@ -235,7 +237,7 @@ private struct MealPanel: View {
         HStack(spacing: 10) {
             Button { Router.shared.open(.essensplan) } label: {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Geplant · \(Int(p.kcal).formatted()) kcal").font(HUDFont.body(13)).foregroundColor(Palette.green)
+                    Text("Geplant · \(Int(p.kcal.rounded()).formatted()) kcal").font(HUDFont.body(13)).foregroundColor(Palette.green)
                     Text(p.title).font(HUDFont.body(16)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true)
                 }
                 .multilineTextAlignment(.leading).frame(maxWidth: .infinity, minHeight: 54, alignment: .leading).contentShape(Rectangle())
@@ -325,5 +327,42 @@ struct DevicesView: View {
                 }.padding(16)
             }
         }
+    }
+}
+
+/// Ballaststoffe, Zucker und Salz des Tages. Was fehlt, steht dabei.
+private struct MoreRow: View {
+    let day: NutrientDay
+    @Environment(\.palette) private var pal
+
+    var body: some View {
+        if day.count > 0 {
+            VStack(alignment: .leading, spacing: 10) {
+                Rectangle().fill(Palette.dim.opacity(0.25)).frame(height: 1)
+                HStack(alignment: .top, spacing: 12) { ForEach(Nutrients.Key.allCases, id: \.self) { tile($0) } }
+                if !day.gap.isEmpty { MealNote(text: day.gap + " Tippe unten auf das Lebensmittel, um sie nachzutragen.", size: 13) }
+            }
+        }
+    }
+
+    private func color(_ k: Nutrients.Key) -> Color {
+        switch k {
+        case .fiber: return Hue.of(Hue.food, pal)
+        case .sugar: return Hue.carbs
+        case .salt: return Hue.water
+        }
+    }
+
+    private func tile(_ k: Nutrients.Key) -> some View {
+        let t = day.tile(k)
+        let note: Color = t.level == .good ? Palette.green : t.level == .over ? Palette.red : t.level == .warn ? Palette.amber : Palette.dim
+        return VStack(alignment: .leading, spacing: 4) {
+            Text(k.label).font(HUDFont.body(13)).foregroundColor(Palette.dim).lineLimit(1).minimumScaleFactor(0.7)
+            Text(t.value).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).monospacedDigit()
+            Capsule().fill(color(k)).frame(height: 4)
+            Text(t.note).font(HUDFont.body(13)).foregroundColor(note).fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
     }
 }

@@ -49,7 +49,7 @@ struct PantryView: View {
         Panel {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(spacing: 10) {
-                    TextField("Was hast du da? Z. B. 1 l Milch", text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.done).onSubmit { add(text) }
+                    TextField("Z. B. 1 l Milch", text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.done).onSubmit { add(text) }
                     Button { add(text) } label: {
                         Image(systemName: "plus").font(.system(size: 19, weight: .semibold)).foregroundColor(pal.onAccent).frame(width: 46, height: 46).background(Circle().fill(pal.accent))
                     }

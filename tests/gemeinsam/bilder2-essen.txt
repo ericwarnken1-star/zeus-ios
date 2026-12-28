@@ -1,0 +1,6 @@
+naehrwerte-tag -zeus.tab 2 -zeus.design glas
+naehrwerte-tag-gross -zeus.tab 2 -zeus.design hell -zeus.bigText YES
+naehrwerte-tag-cyber -zeus.tab 2 -zeus.design cyber
+rezept-link -screen rezepte-link -zeus.design glas
+rezept-link-gross -screen rezepte-link -zeus.design hell -zeus.bigText YES
+vorrat-gross -screen vorrat -zeus.design hell -zeus.bigText YES
