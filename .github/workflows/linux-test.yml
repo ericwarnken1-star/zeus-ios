@@ -1,0 +1,32 @@
+name: Linux-Test
+on:
+  push:
+    branches: [runde-training-linux-test]
+permissions:
+  contents: read
+concurrency:
+  group: runde-training
+  cancel-in-progress: true
+jobs:
+  logik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift --version
+      - name: Lesen
+        run: swiftc -frontend -parse $(find ZeusHUD ZeusWidgets Shared -name '*.swift')
+      - name: Typen
+        if: '!cancelled()'
+        run: git fetch -q --depth=1 origin durchsicht-iphone && mkdir -p /tmp/basis && git archive FETCH_HEAD | tar x -C /tmp/basis && bash tests/attrappe/vergleich.sh /tmp/basis .
+      - name: Training
+        if: '!cancelled()'
+        run: bash tests/training/pruefen.sh
+      - name: Rechen-Tests
+        if: '!cancelled()'
+        run: |
+          ls tests/*/pruefen.sh | xargs -P 4 -I{} sh -c 'bash {} > /tmp/$(basename $(dirname {})).aus 2>&1 && echo "OK {}" || { echo "FEHLER {}"; tail -15 /tmp/$(basename $(dirname {})).aus; }' | tee /tmp/alle.txt
+          ! grep -q '^FEHLER' /tmp/alle.txt
+      - name: Einstellungen
+        if: '!cancelled()'
+        run: python3 tests/umzug/schluessel.py
