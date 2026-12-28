@@ -86,6 +86,7 @@ enum WorkoutRescue {
             if a.live { Cloud.shared.stopLive() }
             Cloud.shared.uploadWorkout(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal,
                                        avgHR: avg.map { Int($0) }, maxHR: hrs.max().map { Int($0) }, meters: a.meters, seconds: a.elapsed)
+            Strava.shared.saved(kind: a.sport, start: a.start, seconds: a.elapsed, meters: a.meters, kcal: a.kcal, hr: a.hr, route: a.route.map { TrackPoint($0.location, s: $0.s) })
             Cloud.shared.postToFeed(sport: a.sport, title: sp.name, start: a.start, seconds: Int(a.elapsed), meters: a.meters, kcal: a.kcal, avgHR: avg)
             try? await HealthExporter.shared.saveWorkout(kind: sp.hk, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters,
                                                          hr: a.hr, route: a.route.map(\.location), distanceType: sp.distanceType)

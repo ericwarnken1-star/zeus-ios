@@ -372,6 +372,7 @@ struct PrivacyView: View {
         do {
             do { try await Backup.shared.deleteRemote() }
             catch { msg = "Die Sicherung auf dem Server ließ sich nicht löschen, deshalb wurde abgebrochen: \(error.localizedDescription)"; return }
+            await Strava.shared.leave()
             _ = try await cloud.raw(Legal.deleteRPC, method: "POST", body: [String: Any]())
             FamilyList.shared.clear()
             cloud.signOut()
