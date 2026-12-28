@@ -157,6 +157,7 @@ struct NutritionTab: View {
                         Router.shared.flash("\(comma1(v)) kg eingetragen") { n.removeWeight(e) }
                     }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                 }
+                MeasureLink()
                 Button("Bluetooth-Waage / Pulsgurt verbinden") { showDevices = true }.buttonStyle(HUDButtonStyle())
                 if !sensors.info.isEmpty { Text(sensors.info).font(HUDFont.body(13)).foregroundColor(Palette.dim) }
             }

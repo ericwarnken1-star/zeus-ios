@@ -1,0 +1,611 @@
+{
+ "parse": [
+  {
+   "in": "84,5",
+   "out": 84.5
+  },
+  {
+   "in": " 84.5 ",
+   "out": 84.5
+  },
+  {
+   "in": "84",
+   "out": 84
+  },
+  {
+   "in": "9,9",
+   "out": null
+  },
+  {
+   "in": "10",
+   "out": 10
+  },
+  {
+   "in": "9,96",
+   "out": 10
+  },
+  {
+   "in": "250",
+   "out": 250
+  },
+  {
+   "in": "250,1",
+   "out": null
+  },
+  {
+   "in": "",
+   "out": null
+  },
+  {
+   "in": "abc",
+   "out": null
+  },
+  {
+   "in": "1e2",
+   "out": null
+  },
+  {
+   "in": "-80",
+   "out": null
+  },
+  {
+   "in": "84,55",
+   "out": 84.6
+  },
+  {
+   "in": "84,54",
+   "out": 84.5
+  },
+  {
+   "in": "84,",
+   "out": 84
+  },
+  {
+   "in": "1000",
+   "out": null
+  },
+  {
+   "in": "8 4",
+   "out": null
+  },
+  {
+   "in": "80cm",
+   "out": null
+  },
+  {
+   "in": ",5",
+   "out": null
+  }
+ ],
+ "steps": [
+  {
+   "op": "put",
+   "d": 20815,
+   "v": {
+    "waist": 84.5,
+    "arm": 32
+   },
+   "log": [
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm",
+   "change": {
+    "waist": null,
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20758,
+   "v": {
+    "waist": 88
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20815,
+   "v": {
+    "hip": 101,
+    "arm": 32.5
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20795,
+   "v": {
+    "chest": 99.95
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20795,
+     "v": {
+      "chest": 99.95
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20855,
+   "v": {
+    "waist": 88,
+    "chest": 99
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20795,
+     "v": {
+      "chest": 99.95
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "waist": 88,
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 88 cm, unverändert seit dem 1. November 2026",
+   "change": {
+    "waist": "Unverändert seit dem 1. November 2026",
+    "hip": null,
+    "chest": "1 cm weniger seit dem 8. Dezember 2026",
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "remove",
+   "d": 20855,
+   "part": "waist",
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20795,
+     "v": {
+      "chest": 99.95
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": "1 cm weniger seit dem 8. Dezember 2026",
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "remove",
+   "d": 20795,
+   "part": "chest",
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "remove",
+   "d": 20810,
+   "part": "waist",
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": null,
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20824,
+   "v": {
+    "hip": 100.4,
+    "thigh": 60
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20824,
+     "v": {
+      "hip": 100.4,
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": "0,6 cm weniger seit dem 28. Dezember 2026",
+    "chest": null,
+    "arm": null,
+    "thigh": null
+   }
+  },
+  {
+   "op": "put",
+   "d": 20825,
+   "v": {
+    "thigh": 60
+   },
+   "log": [
+    {
+     "d": 20758,
+     "v": {
+      "waist": 88
+     }
+    },
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20824,
+     "v": {
+      "hip": 100.4,
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20825,
+     "v": {
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm, 3,5 cm weniger seit dem 1. November 2026",
+   "change": {
+    "waist": "3,5 cm weniger seit dem 1. November 2026",
+    "hip": "0,6 cm weniger seit dem 28. Dezember 2026",
+    "chest": null,
+    "arm": null,
+    "thigh": "Unverändert seit dem 6. Januar 2027"
+   }
+  },
+  {
+   "op": "remove",
+   "d": 20758,
+   "part": "waist",
+   "log": [
+    {
+     "d": 20815,
+     "v": {
+      "waist": 84.5,
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20824,
+     "v": {
+      "hip": 100.4,
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20825,
+     "v": {
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Bauch 84,5 cm",
+   "change": {
+    "waist": null,
+    "hip": "0,6 cm weniger seit dem 28. Dezember 2026",
+    "chest": null,
+    "arm": null,
+    "thigh": "Unverändert seit dem 6. Januar 2027"
+   }
+  },
+  {
+   "op": "remove",
+   "d": 20815,
+   "part": "waist",
+   "log": [
+    {
+     "d": 20815,
+     "v": {
+      "arm": 32.5,
+      "hip": 101
+     }
+    },
+    {
+     "d": 20824,
+     "v": {
+      "hip": 100.4,
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20825,
+     "v": {
+      "thigh": 60
+     }
+    },
+    {
+     "d": 20855,
+     "v": {
+      "chest": 99
+     }
+    }
+   ],
+   "summary": "Hüfte 100,4 cm, 0,6 cm weniger seit dem 28. Dezember 2026",
+   "change": {
+    "waist": null,
+    "hip": "0,6 cm weniger seit dem 28. Dezember 2026",
+    "chest": null,
+    "arm": null,
+    "thigh": "Unverändert seit dem 6. Januar 2027"
+   }
+  }
+ ],
+ "date": [
+  {
+   "d": 0,
+   "out": "1. Januar 1970"
+  },
+  {
+   "d": 58,
+   "out": "28. Februar 1970"
+  },
+  {
+   "d": 59,
+   "out": "1. März 1970"
+  },
+  {
+   "d": 20815,
+   "out": "28. Dezember 2026"
+  },
+  {
+   "d": 20819,
+   "out": "1. Januar 2027"
+  }
+ ],
+ "one": [
+  {
+   "in": 84.5,
+   "out": "84,5"
+  },
+  {
+   "in": 84,
+   "out": "84"
+  },
+  {
+   "in": 100.04,
+   "out": "100"
+  },
+  {
+   "in": 0.05,
+   "out": "0,1"
+  },
+  {
+   "in": 3.25,
+   "out": "3,3"
+  }
+ ],
+ "parts": [
+  [
+   "waist",
+   "Bauch",
+   "auf Höhe des Bauchnabels, locker ausgeatmet"
+  ],
+  [
+   "hip",
+   "Hüfte",
+   "an der breitesten Stelle"
+  ],
+  [
+   "chest",
+   "Brust",
+   "an der breitesten Stelle, Arme hängen lassen"
+  ],
+  [
+   "arm",
+   "Oberarm",
+   "an der dicksten Stelle, Arm locker"
+  ],
+  [
+   "thigh",
+   "Oberschenkel",
+   "an der dicksten Stelle, im Stehen"
+  ]
+ ]
+}

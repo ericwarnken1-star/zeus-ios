@@ -172,6 +172,7 @@ enum Screenshots {
         case "start": IntroView(style: style.wrappedValue)
         case "koerper": BodyView()
         case "ziele": GoalsView()
+        case "masse": MeasuresView().environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
         case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
         case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
