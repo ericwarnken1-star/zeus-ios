@@ -549,6 +549,7 @@ struct RunView: View {
         }
         .onDisappear(perform: stopCount)
         .ownRoutes($ownOpen) { prepare() }
+        .onChange(of: ownOpen) { if $0 { stopCount() } }   // sonst startet das Training, während man zeichnet
         .sheet(isPresented: $sharing) {
             ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }

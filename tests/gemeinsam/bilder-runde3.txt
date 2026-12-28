@@ -8,3 +8,8 @@ chef-level -screen level -zeus.design glas -pro.boss YES
 chef-herzen -screen design -zeus.design cyber -pro.boss YES
 lauf-prognose -screen stats -zeus.design hell -scroll.y 9000
 lauf-prognose-gross -screen stats -zeus.design cyber -zeus.bigText YES -scroll.y 9000
+routen-zeichnen -screen routen-zeichnen -zeus.design glas
+routen-zeichnen-gross -screen routen-zeichnen -zeus.design cyber -zeus.bigText YES -scroll.y 500
+routen-eigene -screen routen-eigene -zeus.design hell
+routen-eigene-seite -screen routen-eigene-seite -zeus.design hell -zeus.bigText YES
+routen-gps -screen run -zeus.design glas -scroll.y 400
