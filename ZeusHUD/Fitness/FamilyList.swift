@@ -275,7 +275,7 @@ final class FamilyList: ObservableObject {
         return o.string(from: d)
     }
     var inviteText: String {
-        "Komm in meine Einkaufsliste bei DigiFit.\nCode: \(FamilyRules.show(state.code ?? "")) (gilt bis \(untilText))\nIn der App: Einkaufen › Gemeinsame Liste\nOhne App im Browser: https://ericwarnken1-star.github.io/zeus-ios/app/#liste=\(state.code ?? "")"
+        "Komm in meine Einkaufsliste bei DigiFit.\nCode: \(FamilyRules.show(state.code ?? "")) (gilt bis \(untilText))\nIn der App: Einkaufen › Gemeinsame Liste\nOhne App im Browser: https://digifit-app.github.io/app/#liste=\(state.code ?? "")"
     }
 
     #if targetEnvironment(simulator)

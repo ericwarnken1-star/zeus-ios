@@ -2,7 +2,7 @@ import Foundation
 
 /// Regeln rund ums Konto, die auf iPhone, Android und im Browser gleich sind (geprüft in tests/konto)
 enum AccountRules {
-    static let site = "https://ericwarnken1-star.github.io/zeus-ios"
+    static let site = "https://digifit-app.github.io"
 
     /// So viele Zeichen braucht ein neues Passwort (wie auf der Seite passwort.html). Ältere Konten dürfen kürzere haben.
     static let minPassword = 8

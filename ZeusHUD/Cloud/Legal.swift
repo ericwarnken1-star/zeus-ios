@@ -3,11 +3,11 @@ import SwiftUI
 // MARK: - Rechtstexte
 
 enum Legal {
-    static let impressum = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/impressum.html")!
-    static let datenschutz = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/datenschutz.html")!
-    static let agb = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/agb.html")!
-    static let kuendigen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/kuendigen.html")!
-    static let widerrufen = URL(string: "https://ericwarnken1-star.github.io/zeus-ios/widerrufen.html")!
+    static let impressum = URL(string: "https://digifit-app.github.io/impressum.html")!
+    static let datenschutz = URL(string: "https://digifit-app.github.io/datenschutz.html")!
+    static let agb = URL(string: "https://digifit-app.github.io/agb.html")!
+    static let kuendigen = URL(string: "https://digifit-app.github.io/kuendigen.html")!
+    static let widerrufen = URL(string: "https://digifit-app.github.io/widerrufen.html")!
     /// Server-Funktion zum Löschen des Kontos (wird vom Server-Teil bereitgestellt)
     static let supportMail = "info@immocal.org"
     static let support = URL(string: "mailto:info@immocal.org?subject=DigiFit")!
