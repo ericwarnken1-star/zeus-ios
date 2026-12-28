@@ -85,6 +85,7 @@ struct NutritionTab: View {
                     if let x = g.extra { Text("Ziel: \(Int(g.base).formatted()) + \(x.kcal) fürs Training") }
                 }
                 .font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                MoreRow(day: n.more(on: day))
             }
         }
     }
@@ -325,5 +326,42 @@ struct DevicesView: View {
                 }.padding(16)
             }
         }
+    }
+}
+
+/// Ballaststoffe, Zucker und Salz des Tages. Was fehlt, steht dabei.
+private struct MoreRow: View {
+    let day: NutrientDay
+    @Environment(\.palette) private var pal
+
+    var body: some View {
+        if day.count > 0 {
+            VStack(alignment: .leading, spacing: 10) {
+                Rectangle().fill(Palette.dim.opacity(0.25)).frame(height: 1)
+                HStack(alignment: .top, spacing: 12) { ForEach(Nutrients.Key.allCases, id: \.self) { tile($0) } }
+                if !day.gap.isEmpty { MealNote(text: day.gap + " Tippe unten auf das Lebensmittel, um sie nachzutragen.", size: 13) }
+            }
+        }
+    }
+
+    private func color(_ k: Nutrients.Key) -> Color {
+        switch k {
+        case .fiber: return Hue.of(Hue.food, pal)
+        case .sugar: return Hue.carbs
+        case .salt: return Hue.water
+        }
+    }
+
+    private func tile(_ k: Nutrients.Key) -> some View {
+        let t = day.tile(k)
+        let note: Color = t.level == .good ? Palette.green : t.level == .over ? Palette.red : t.level == .warn ? Palette.amber : Palette.dim
+        return VStack(alignment: .leading, spacing: 4) {
+            Text(k.label).font(HUDFont.body(13)).foregroundColor(Palette.dim).lineLimit(1).minimumScaleFactor(0.7)
+            Text(t.value).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).monospacedDigit()
+            Capsule().fill(color(k)).frame(height: 4)
+            Text(t.note).font(HUDFont.body(13)).foregroundColor(note).fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
     }
 }
