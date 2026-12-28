@@ -217,6 +217,8 @@ enum Screenshots {
         case "rennen": RunView().clockVeil().onAppear { RunSession.shared.demoRace() }
         case "training-liste": WorkoutsView()
         case "training-seite": if let r = WorkoutDemo.run { WorkoutDetailView(workout: r) }
+        case "schuhe": ShoesView()
+        case "schuhe-neu": ShoeEditor(old: ShoeRack.shared.state.shoes.first)
         case "kraft": StrengthView()
         case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
         case "wecker": AlarmEditor(old: nil)

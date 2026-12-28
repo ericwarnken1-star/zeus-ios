@@ -157,6 +157,7 @@ struct StatsView: View {
                          best: resting.map(\.value).min().map { ("Tiefster", number($0)) }, day: { d in value(resting, d).map { (number($0), "BPM") } }) { line(resting, Hue.pressure) }
                     card("SpO₂", "lungs.fill", Hue.oxygen, empty: spo2.isEmpty, average: avgText(spo2.map(\.value)), unit: "% im Schnitt",
                          best: spo2.map(\.value).min().map { ("Tiefster", number($0) + " %") }, day: { d in value(spo2, d).map { (number($0) + " %", "") } }) { line(spo2, Hue.oxygen) }
+                    ForecastCard()
                     if fromHealth {
                         LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
                             StatTile(title: "Ø Distanz", value: String(format: "%.1f", locale: german, avg(reader.distanceKm)), unit: "km/Tag", fraction: avg(reader.distanceKm) / 8, symbol: "map.fill", color: Hue.distance)

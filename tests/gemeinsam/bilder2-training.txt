@@ -1,0 +1,6 @@
+lauf-schuhe -screen schuhe -zeus.design glas
+lauf-schuhe-aendern -screen schuhe-neu -zeus.design cyber -zeus.bigText YES
+lauf-reiter -zeus.tab 1 -zeus.design hell -scroll.y 900
+lauf-training -screen training-seite -zeus.design glas -scroll.y 900
+lauf-prognose -screen stats -zeus.design hell -scroll.y 1500
+lauf-prognose-gross -screen stats -zeus.design cyber -zeus.bigText YES -scroll.y 1900

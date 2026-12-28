@@ -143,6 +143,7 @@ enum Sports {
     static func from(text: String) -> Sport {
         let l = text.lowercased()
         func has(_ w: String...) -> Bool { w.contains { l.contains($0) } }
+        if l == "other" { return by("other") }
         if has("mountain", "mtb") { return by("mtb") }
         if has("rid", "cycl", "bik") { return by("cycle") }
         if has("hik", "wander") { return by("hike") }

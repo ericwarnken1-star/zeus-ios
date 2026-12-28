@@ -33,6 +33,7 @@ struct TrainingTab: View {
                     SectionTitle(text: "Letzte Trainings")
                     RecentWorkouts()
                     AskCard(symbol: Dest.nachtragen.symbol, color: Hue.steps, text: "Training vergessen? Hier nachtragen") { late = true }
+                    ShoeLine()
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
                         ToolTile(symbol: "dumbbell.fill", color: Hue.stress, text: "Kraft-Logbuch", locked: !pro.isPro) { showStrength = true }
