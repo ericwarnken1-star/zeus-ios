@@ -1,3 +1,4 @@
+import CryptoKit
 import SwiftUI
 
 /// Antwort der RPC my_plan()
@@ -66,9 +67,9 @@ final class Pro: ObservableObject {
     /// Status neu holen: beim Start, beim Zurückkehren in die App und nach dem Kauf
     func refresh() async {
         guard Cloud.shared.loggedIn else { clear(); return }
+        XP.shared.setBoss(Self.boss(Cloud.shared.session?.userID))
         loading = true
         defer { loading = false }
-        await askBoss()
         guard let data = try? await Cloud.shared.raw("/rest/v1/rpc/my_plan", method: "POST", body: [String: Any]()) else { return }
         let dec = JSONDecoder()
         let p = (try? dec.decode(PlanInfo.self, from: data)) ?? (try? dec.decode([PlanInfo].self, from: data))?.first
@@ -80,11 +81,13 @@ final class Pro: ObservableObject {
         d.set(checked, forKey: "pro.checked")
     }
 
-    /// Gehört das Konto dem Chef? Das weiß nur der Server. Ohne Netz bleibt die letzte Antwort stehen.
-    private func askBoss() async {
-        guard let data = try? await Cloud.shared.raw("/rest/v1/rpc/is_admin", method: "POST", body: [String: Any]()),
-              let on = try? JSONDecoder().decode(Bool.self, from: data), Cloud.shared.loggedIn else { return }
-        XP.shared.setBoss(on)
+    /// Gehört das Konto dem Chef? Nur für das Level und die Herz-Stile, Rechte gibt es dadurch keine.
+    /// `is_admin` auf dem Server hilft hier nicht: Mit Zwei-Faktor-Anmeldung sagt es in der App immer nein.
+    /// Verglichen wird ein Abdruck, die Kennung selbst steht nicht im Code.
+    nonisolated static func boss(_ user: String?) -> Bool {
+        guard let user else { return false }
+        return SHA256.hash(data: Data("digifit-chef:\(user.lowercased())".utf8)).map { String(format: "%02x", $0) }.joined()
+            == "30a4ab2694a666d5abdc8a5cafdabb31e54e2d0c60805774dc9109c0f8f46fed"
     }
 
     func clear() {

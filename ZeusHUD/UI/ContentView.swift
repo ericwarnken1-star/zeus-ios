@@ -11,6 +11,8 @@ struct ContentView: View {
     @State private var shareURL: URL?
     @State private var beatToken = 0
     @ObservedObject private var router = Router.shared
+    /// Neues Level: Die Schlösser an den Herz-Stilen gehen sofort auf
+    @ObservedObject private var xp = XP.shared
 
     private let kcalGoal = 600.0
     private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
@@ -129,7 +131,7 @@ struct ContentView: View {
     private var stylePicker: some View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
             ForEach(HeartStyle.allCases) { s in
-                let free = XP.shared.unlocked(s) || s == style
+                let free = xp.unlocked(s) || s == style
                 Button { if free { withAnimation { style = s } } } label: {
                     HStack(spacing: 3) {
                         if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)) }
