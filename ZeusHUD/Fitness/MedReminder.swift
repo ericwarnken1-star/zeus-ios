@@ -15,7 +15,7 @@ enum MedReminder {
 
     /// Beim Start: Knöpfe anmelden. Erinnerungen aus älteren Versionen haben noch keine und werden einmal neu geplant.
     static func start() {
-        center.setNotificationCategories([UNNotificationCategory(identifier: category, actions: [
+        center.setNotificationCategories([SmartAlarm.buttons, UNNotificationCategory(identifier: category, actions: [
             UNNotificationAction(identifier: taken, title: "Genommen"),
             UNNotificationAction(identifier: later, title: "In \(snoozeMinutes) Min. erinnern"),
         ], intentIdentifiers: [])])

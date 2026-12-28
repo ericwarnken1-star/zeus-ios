@@ -46,6 +46,9 @@ struct ZeusApp: App {
                         Task { await WeekUi.shared.refresh(watch) }
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         FamilyList.shared.syncIfOn()
+                        Task { await AutoImport.shared.run() }
+                        Strava.shared.open()
+                        Task { await Support.shared.check() }
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -183,6 +186,12 @@ enum Screenshots {
         case "sperrbildschirm": LockscreenPreview()
         case "import": ImportView()
         case "account": AccountView()
+        #if targetEnvironment(simulator)
+        case "support": NavigationStack { SupportView() }.environment(\.pageTint, Dest.support.pageTint)
+        case "support-ki": NavigationStack { SupportView() }.environment(\.pageTint, Dest.support.pageTint).onAppear { Support.shared.sample(chat: true) }
+        case "support-neu": NewTicketView(d: SupportDraft(kind: "uhr", subject: "Uhr verbindet sich nicht", body: "Auch nach dem Neustart nicht.", files: [], hasChat: true)) { _ in }
+        case "support-ticket": TicketView(id: "t1").onAppear { Support.shared.sample(chat: false) }
+        #endif
         case "account-post": AccountView().onAppear { Cloud.shared.waiting = .init(mail: "anna@example.org", sent: Date()) }
         case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()
@@ -219,10 +228,19 @@ enum Screenshots {
         case "training-liste": WorkoutsView()
         case "training-seite": if let r = WorkoutDemo.run { WorkoutDetailView(workout: r) }
         case "schuhe": ShoesView()
+        case "routen-zeichnen": OwnRoutesView(page: .draw).onAppear { OwnRoutes.shared.demo(drawing: true) }
+        case "routen-eigene": OwnRoutesView(page: .list).onAppear { OwnRoutes.shared.demo() }
+        case "routen-eigene-seite": OwnRoutesView(page: .route("demo-a")).onAppear { OwnRoutes.shared.demo() }
         case "schuhe-neu": ShoeEditor(old: ShoeRack.shared.state.shoes.first)
         case "kraft": StrengthView()
+        case "kraft-ablauf": StrengthView().onAppear { if let w = WatchManager.current { LiftFlow.shared.demo(w, running: false) } }
+        case "kraft-lauf": LiftFlowView().clockVeil().onAppear { if let w = WatchManager.current { LiftFlow.shared.demo(w, running: true) } }
+        case "gps-start": RunView(go: true).clockVeil()
         case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
         case "wecker": AlarmEditor(old: nil)
+        case "smart-wecker": UhrNeuesDemo()
+        case "nachtschutz": NachtschutzDemo()
+        case "smart-klingelt": WakeView(reason: .pulse)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }

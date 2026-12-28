@@ -1,0 +1,36 @@
+name: Mac nochmal anfragen
+# GitHub gibt nach 15 Minuten ohne freien Mac auf. Dieser kleine Linux-Job fragt dann von selbst noch einmal an, knapp sechs Stunden lang.
+# Hat ein Mac angefangen, wird für diese Art nichts mehr neu gestartet, auch nicht nach einem echten Fehler.
+on:
+  push:
+    branches: [gemeinsam, testversion]
+permissions:
+  actions: write
+concurrency:
+  group: mac-nochmal-${{ github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  warten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: repos/${{ github.repository }}
+    steps:
+      - run: |
+          sleep 60
+          lauf=$(gh api "$R/actions/runs?head_sha=$GITHUB_SHA&event=push&per_page=20" --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and .head_branch == \"$GITHUB_REF_NAME\")][0].id // empty")
+          [ -n "$lauf" ] || { echo "Kein Lauf gefunden"; exit 0; }
+          for n in $(seq 1 40); do
+            until [ "$(gh api "$R/actions/runs/$lauf" --jq .status || true)" = completed ]; do sleep 60; done
+            # Arten (neu, alt, upload), für die noch nie ein Mac angefangen hat
+            offen=$(gh api "$R/actions/runs/$lauf/jobs?filter=all&per_page=100" --jq '
+              [.jobs[] | select(.name | startswith("iphone ") or startswith("upload"))
+               | {art: (.name | split(" (")[0]), da: ((.steps | length) > 0)}]
+              | group_by(.art) | map(select(any(.[]; .da) | not) | .[0].art) | join(", ")')
+            echo "Lauf $lauf, noch ohne Mac: ${offen:-keine}"
+            [ -n "$offen" ] || exit 0
+            sleep 120
+            gh api -X POST "$R/actions/runs/$lauf/rerun-failed-jobs" >/dev/null
+            sleep 60
+          done

@@ -155,6 +155,7 @@ final class WorkoutSession: ObservableObject {
             WorkoutRescue.clear(WorkoutRescue.free)
             Badges.shared.record(.workout)
             Cloud.shared.uploadWorkout(kind: sp.id, start: s, end: end, kcal: energy, avgHR: self.avgHR, maxHR: self.maxSeen, meters: dist, seconds: secs)
+            Strava.shared.saved(kind: sp.id, start: s, seconds: secs, meters: dist, kcal: energy, hr: hrSamples)
             Cloud.shared.postToFeed(sport: sp.id, title: sp.name, start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: self.avgHR.map(Double.init))
             XP.shared.workout(minutes: secs / 60, meters: dist ?? 0)
             let mins = Int(secs / 60)
@@ -215,7 +216,10 @@ enum WorkoutLog {
         save(list)
     }
 
-    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }); WorkoutTraces.remove(w) }
+    static func remove(_ w: LoggedWorkout) {
+        save(all().filter { $0.id != w.id }); WorkoutTraces.remove(w); AutoImport.forget(w.start)
+        Task { @MainActor in Strava.shared.forget(w) }
+    }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.

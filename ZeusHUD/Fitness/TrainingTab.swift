@@ -10,6 +10,7 @@ struct TrainingTab: View {
     @State private var showGym = false
     @State private var showRun = false
     @State private var showStrength = false
+    @State private var showFlow = false
     @State private var showBreath = false
     @State private var showRoutes = false
     @State private var sport = Sports.recent.first ?? Sports.by("run")
@@ -57,7 +58,8 @@ struct TrainingTab: View {
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $late) { NavigationStack { AddWorkoutView(asSheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
-        .fullScreenCover(isPresented: $showRun) { RunView().clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showRun) { RunView(go: true).clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(isPresented: $showFlow) { LiftFlowView().clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showRoutes) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showBreath) { BreathView().environmentObject(w).environment(\.palette, pal) }
@@ -95,8 +97,9 @@ struct TrainingTab: View {
         }
     }
 
-    /// Öffnet die Vorbereitung mit der gewählten Sportart
+    /// Öffnet die Vorbereitung mit der gewählten Sportart, mit GPS läuft gleich der Countdown. Läuft das Krafttraining Satz für Satz, geht es dort weiter.
     private func start(_ sp: Sport, gps: Bool) {
+        if !gps && w.workout.running && LiftFlow.shared.state != nil { showFlow = true; return }
         Sports.used(sp)
         if gps {
             if !run.running { run.sport = sp }

@@ -19,6 +19,8 @@ struct SharedRoute: Codable, Identifiable, Hashable {
     var ratings: Int?
     var attempts: Int?
     var best_s: Int?
+    /// Selbst gezeichnet: steht nur auf diesem iPhone, der Server kennt sie nicht
+    var own: Bool?
 
     var kindLabel: String { Sports.by(kind).name }
     var icon: String { Sports.by(kind).icon }
@@ -57,17 +59,9 @@ enum RouteMath {
         zip(locs, locs.dropFirst()).reduce(0) { $0 + $1.0.distance(from: $1.1) }
     }
 
-    /// Zeit für eine nachgelaufene Route: vom Start bis zum Ziel, wenn mind. 80 % der Strecke abgedeckt sind
+    /// Zeit für eine nachgelaufene Route: vom Start bis zum Ziel, wenn mind. 80 % der Strecke abgedeckt sind. Regel in RouteDraw, auch für Rundwege.
     static func attempt(route: [CLLocation], path: [CLLocation]) -> (start: Date, seconds: Int)? {
-        guard let rs = route.first, let re = route.last, path.count > 5 else { return nil }
-        guard let si = path.firstIndex(where: { $0.distance(from: rs) < 40 }) else { return nil }
-        guard let ei = path[si...].dropFirst(5).firstIndex(where: { $0.distance(from: re) < 40 }) else { return nil }
-        let seg = Array(path[si...ei])
-        let checks = stride(from: 0, to: route.count, by: max(1, route.count / 40)).map { route[$0] }
-        let covered = checks.filter { c in seg.contains { $0.distance(from: c) < 60 } }.count
-        guard Double(covered) / Double(checks.count) >= 0.8 else { return nil }
-        let secs = Int(path[ei].timestamp.timeIntervalSince(path[si].timestamp))
-        return secs > 0 ? (path[si].timestamp, secs) : nil
+        RouteDraw.attempt(route.map { RoutePoint($0) }, path.map { RoutePoint($0) }).map { (Date(timeIntervalSince1970: Double($0.start) / 1000), $0.seconds) }
     }
 }
 
@@ -192,6 +186,7 @@ struct RoutesView: View {
     @State private var failed = false
     @State private var selected: SharedRoute?
     @State private var showAccount = false
+    @State private var ownOpen = false
 
     var body: some View {
         ZStack {
@@ -203,6 +198,7 @@ struct RoutesView: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
+                    OwnRoutesCard(open: $ownOpen)
                     if !cloud.loggedIn {
                         Text("Melde dich an, um Routen zu sehen, zu teilen und Rekorde aufzustellen.").font(HUDFont.body(15))
                         Button("Anmelden") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
@@ -239,6 +235,7 @@ struct RoutesView: View {
         .onAppear { if cloud.loggedIn { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
         .onChange(of: cloud.loggedIn) { on in if on { loc.request() } }
         .onChange(of: loc.coord?.latitude) { _ in Task { await load() } }
+        .ownRoutes($ownOpen)
         .sheet(item: $selected, onDismiss: { Task { await load() } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
     }
@@ -363,6 +360,8 @@ struct RouteDetail: View {
 struct ShareRouteView: View {
     let path: [CLLocation]
     let kind: String
+    /// Vorschlag für den Namen, lässt sich ändern
+    var name = ""
     @ObservedObject private var cloud = Cloud.shared
     @ObservedObject private var mod = Moderation.shared
     @Environment(\.palette) var pal
@@ -384,7 +383,7 @@ struct ShareRouteView: View {
                     }
                     RouteMap(route: [], color: UIColor(pal.accent), guide: RouteMath.trim(path, meters: hideEnds ? 200 : 0), follow: false)
                         .frame(height: 220).clipShape(ChamferShape())
-                    TextField("Name der Route, z. B. Seerunde", text: $title).textFieldStyle(HUDFieldStyle())
+                    TextField("Name der Route, z. B. Seerunde", text: $title).textFieldStyle(HUDFieldStyle()).onAppear { if title.isEmpty { title = name } }
                     TextField("Beschreibung (optional)", text: $desc, axis: .vertical).lineLimit(2...4).textFieldStyle(HUDFieldStyle())
                     Toggle(isOn: $hideEnds) { Text("Start und Ziel 200 m kürzen (schützt deine Adresse)").font(HUDFont.body(15)) }.tint(pal.accent)
                     Toggle(isOn: $friendsOnly) { Text("Nur für Freunde sichtbar").font(HUDFont.body(15)) }.tint(pal.accent)

@@ -29,6 +29,15 @@ final class StrengthLog: ObservableObject {
         }
         Badges.shared.record(.workout)
     }
+    #if targetEnvironment(simulator)
+    /// Beispiele für die Bilder, werden nicht gespeichert
+    func demo(more: LiftSet? = nil) {
+        if let more { sets.append(more); return }
+        let day = Calendar.current.date(byAdding: .day, value: -4, to: Calendar.current.startOfDay(for: Date()))!.addingTimeInterval(18 * 3600)
+        let plan: [(String, Double, Int)] = [("bb_squat", 60, 8), ("bb_bench", 40, 10), ("pushup", 0, 15), ("plank", 0, 45)]
+        sets = plan.enumerated().flatMap { i, p in (0..<3).map { LiftSet(date: day.addingTimeInterval(Double(i * 3 + $0) * 150), exercise: p.0, kg: p.1, reps: p.2) } }
+    }
+    #endif
     func remove(_ s: LiftSet) { sets.removeAll { $0.id == s.id }; Storage.save(sets, "lifts.json") }
     func restore(_ s: LiftSet) { if !sets.contains(where: { $0.id == s.id }) { sets.append(s); Storage.save(sets, "lifts.json") } }
 
@@ -135,12 +144,7 @@ struct LiftLogger: View {
     private var inputPanel: some View {
         Panel {
             VStack(spacing: 10) {
-                if kind == .time {
-                    step("Gehalten", LiftRules.secs(reps), "5 Sekunden") { reps = min(900, max(5, reps + 5 * $0)) }
-                } else {
-                    step(kind == .body ? "Zusatzgewicht" : "Gewicht", LiftRules.kg(kg), "2,5 Kilo") { kg = min(500, max(0, kg + 2.5 * Double($0))) }
-                    step("Wiederholungen", "\(reps)", "Eine Wiederholung") { reps = min(200, max(1, reps + $0)) }
-                }
+                LiftInput(kind: kind, kg: $kg, reps: $reps)
                 Button("Satz speichern") {
                     Haptic.success()
                     log.add(LiftSet(date: Date(), exercise: exercise.id, kg: kind == .time ? 0 : kg, reps: reps))
@@ -148,16 +152,6 @@ struct LiftLogger: View {
                 }
                 .buttonStyle(HUDButtonStyle(filled: true))
             }
-        }
-    }
-
-    private func step(_ name: String, _ value: String, _ by: String, _ change: @escaping (Int) -> Void) -> some View {
-        HStack {
-            Label2(text: name).lineLimit(1).minimumScaleFactor(0.7)
-            Spacer()
-            Button { change(-1) } label: { Image(systemName: "minus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("\(by) weniger")
-            Text(value).font(HUDFont.display(18)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.7).frame(width: 100)
-            Button { change(1) } label: { Image(systemName: "plus") }.buttonStyle(HUDButtonStyle()).frame(width: 50).accessibilityLabel("\(by) mehr")
         }
     }
 
@@ -174,10 +168,12 @@ struct LiftLogger: View {
 
 /// Übersicht: alle Gym-Übungen, Muskel-Erholung
 struct StrengthView: View {
+    @EnvironmentObject private var w: WatchManager
     @ObservedObject private var log = StrengthLog.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var picked: Exercise?
+    @State private var flow = false
     @State private var query = ""
 
     private struct Block: Identifiable { let id: String; let list: [Exercise] }
@@ -207,6 +203,7 @@ struct StrengthView: View {
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
+                    LiftFlowCard { flow = true }
                     RestCard()
                     recoveryPanel
                     SearchField("Übung oder Muskel suchen", text: $query)
@@ -232,6 +229,8 @@ struct StrengthView: View {
             }
         }
         .sheet(item: $picked) { LiftLogger(exercise: $0).environment(\.palette, pal) }
+        .flashBar()
+        .fullScreenCover(isPresented: $flow) { LiftFlowView().clockVeil().environmentObject(w).environment(\.palette, pal) }
     }
 
     private var recoveryPanel: some View {

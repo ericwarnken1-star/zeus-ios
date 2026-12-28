@@ -104,6 +104,13 @@ struct SettingsBlock: Identifiable {
 // MARK: - Zeilen
 
 /// Zeile, die eine Seite öffnet; darunter steht der aktuelle Stand
+private struct SmartWakeLink: View {
+    @ObservedObject private var s = SmartAlarm.shared
+    var body: some View {
+        SetLink("Smart-Wecker", s.plan.on ? "Spätestens \(SmartWake.clock(s.plan.minute))" : "Aus") { Guides.shared.jump = "smartwecker"; Router.shared.open(.uhr) }
+    }
+}
+
 private struct SetLink: View {
     let title: String
     let value: String
@@ -249,6 +256,15 @@ struct NotesOff: View {
             }
         }
         .task(id: phase) { denied = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus == .denied }
+    }
+}
+
+private struct StravaRow: View {
+    @State private var open = false
+    @Environment(\.palette) private var pal
+    var body: some View {
+        Following(Strava.shared) { s in SetLink("Trainings von selbst zu Strava", StravaRules.label(s.state)) { open = true } }
+            .sheet(isPresented: $open) { StravaView().environment(\.palette, pal) }
     }
 }
 
@@ -434,11 +450,20 @@ extension SettingsArea {
                 SetLink("Wecker", n == 0 ? "Keiner an" : n == 1 ? "1 Wecker an" : "\(n) Wecker an") { Guides.shared.jump = "wecker"; Router.shared.open(.uhr) }
             }
         }
+        let smart = row("Smart-Wecker", "schlafphase leichter schlaf aufwachen sanft wecken") { SmartWakeLink() }
+        let nacht = row("Nachtschutz", "einstellungen sperren verstellen nacht schlaf tastensperre uhr") {
+            WithWatch { w in
+                SetLink("Nachtschutz", w.night.on ? "\(NightLock.clock(w.night.from)) bis \(NightLock.clock(w.night.to))" : "Aus") { Guides.shared.jump = "nachtschutz"; Router.shared.open(.uhr) }
+            }
+        }
+        let blatt = row("Zifferblätter", "zifferblatt watchface aussehen der uhr wechseln") {
+            SetLink("Zifferblätter") { Guides.shared.jump = "zifferblatt"; Router.shared.open(.uhr) }
+        }
         let texte = row("Nachrichten und Anrufe auf der Uhr", "whatsapp mitteilungen weiterleiten apps") {
             SetLink("Nachrichten und Anrufe auf der Uhr", "Schickt das iPhone selbst. So schaltest du es ein.") { Guides.shared.open = "mitteilungen"; Guides.shared.jump = "mitteilungen"; Router.shared.open(.uhr) }
         }
         return [SettingsBlock(title: "Verbindung", items: [verbinden, gurte]),
-                SettingsBlock(title: "Auf der Uhr", note: "Die Erinnerungen laufen von 8 bis 20 Uhr, die Pulsmessung rund um die Uhr.", items: [live, heben, ruhe, bewegen, trinken, puls, ohne, wecker]),
+                SettingsBlock(title: "Auf der Uhr", note: "Die Erinnerungen laufen von 8 bis 20 Uhr, die Pulsmessung rund um die Uhr.", items: [live, heben, ruhe, bewegen, trinken, puls, ohne, wecker, smart, nacht, blatt]),
                 SettingsBlock(title: "Vom iPhone zur Uhr", items: [texte])]
     }
 
@@ -503,10 +528,13 @@ extension SettingsArea {
                 }
             }
         }
+        let hinein = row(Pantry.autoTitle, "abhaken vorrat automatisch einkaufsliste") {
+            Following(Pantry.shared) { p in SetSwitch(Pantry.autoTitle, Pantry.autoHint, on: Binding(get: { p.auto }, set: { p.setAuto($0) })) }
+        }
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, hinein, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {
@@ -565,8 +593,11 @@ extension SettingsArea {
         }
         let umzug = link("Umzug aufs neue iPhone", "handywechsel datei passwort übertragen backup", .umzug, "Alles in einer Datei, ohne Server")
         let holen = link("Import", "gpx tcx csv strava garmin komoot myfitnesspal", .importieren, "Strava, Garmin, Komoot, MyFitnessPal")
+        let selbst = row("Trainings und Gewicht aus anderen Apps", "apple health watch garmin withings waage automatisch import von selbst") { AutoImportSwitch() }
+        // Erst zu sehen, wenn der Server Strava freigegeben hat
+        let strava = Strava.shared.visible ? [row("Trainings von selbst zu Strava", "strava automatisch hochladen verbinden synchronisieren") { StravaRow() }] : []
         let tabelle = row("Messwerte als Tabelle speichern", "export csv excel") { SetShare("Messwerte als Tabelle speichern", "CSV-Datei für Excel und andere Programme") { $0.exportCSV() } }
-        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen, tabelle])]
+        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen] + strava + [selbst, tabelle])]
     }
 
     private static func app() -> [SettingsBlock] {
@@ -575,7 +606,7 @@ extension SettingsArea {
         let stand = row("Version", "update neu aktualisieren build digifit") { SetText(title: version, hint: "Neue Versionen kommen über Apple auf dein iPhone.") }
         let hilfe = link("Anleitungen", "hilfe verbinden schritt für schritt", .anleitung)
         let alle = link("Alle Funktionen", "übersicht liste seiten", .alle)
-        let mail = row("Hilfe und Kontakt", "support e-mail fragen problem") { SetLink("Hilfe und Kontakt", Legal.supportMail) { UIApplication.shared.open(Legal.support) } }
+        let mail = link("Support", "hilfe kontakt ticket e-mail fragen problem fehler melden", .support, "KI-Hilfe und Tickets ans Team")
         let log = row("System-Log teilen", "fehler protokoll support") {
             SetShare("System-Log teilen", "Hilft beim Finden von Fehlern mit der Uhr") { w in
                 let url = FileManager.default.temporaryDirectory.appendingPathComponent("zeus-log.txt")

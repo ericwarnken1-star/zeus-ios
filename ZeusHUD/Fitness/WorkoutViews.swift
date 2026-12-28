@@ -267,6 +267,7 @@ struct WorkoutDetailView: View {
                     PulsePanel(workout: workout, hr: x.hr, zones: x.zones)
                     ShoeOfWorkout(workout: workout)
                     WorkoutFileButton(workout: workout, insight: x)
+                    StravaOfWorkout(workout: workout)
                     if x.route.count > 10 { Button("Als Route teilen") { sharing = true }.buttonStyle(HUDButtonStyle()) }
                     AskButton(title: "Training löschen?", text: "Es verschwindet aus der Liste und aus der Statistik." + (workout.manual == true ? "" : " In Apple Health bleibt es stehen."), yes: "Löschen") {
                         if workout.manual == true { LateWorkout.remove(workout) } else {

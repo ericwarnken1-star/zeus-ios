@@ -21,7 +21,7 @@ struct PantryView: View {
             BoughtPanel()
             input
             if items.isEmpty {
-                MealNote(text: "Noch nichts im Vorrat. Hake auf der Einkaufsliste ab, was du gekauft hast, dann kannst du es hier mit Haltbarkeit übernehmen.", size: 15)
+                MealNote(text: "Noch nichts im Vorrat. Hake auf der Einkaufsliste ab, was du gekauft hast, dann steht es hier mit geschätzter Haltbarkeit.", size: 15)
             }
             if !soon.isEmpty {
                 SectionTitle(text: "Zuerst essen")
@@ -32,6 +32,7 @@ struct PantryView: View {
                 let l = items.filter { i in i.place == p.0 && !soon.contains { $0.id == i.id } }.sorted { $0.until < $1.until }
                 if !l.isEmpty { SectionTitle(text: p.1); rows(l) }
             }
+            AutoStockPanel()
             PantryReminder()
             MealNote(text: "Geschätzte Daten sind nur ein grober Richtwert. Es zählt, was auf der Packung steht. Nach dem Mindesthaltbarkeitsdatum ist vieles noch gut, nach dem Verbrauchsdatum bitte nicht mehr essen. Dein Vorrat bleibt auf diesem iPhone.", size: 13)
         }

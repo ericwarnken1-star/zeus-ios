@@ -11,6 +11,8 @@ struct ContentView: View {
     @State private var shareURL: URL?
     @State private var beatToken = 0
     @ObservedObject private var router = Router.shared
+    /// Neues Level: Die Schlösser an den Herz-Stilen gehen sofort auf
+    @ObservedObject private var xp = XP.shared
 
     private let kcalGoal = 600.0
     private let cols = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
@@ -44,6 +46,12 @@ struct ContentView: View {
                     health
                     SectionTitle(text: "Wecker").id("anleitung-wecker")
                     AlarmPanel()
+                    SectionTitle(text: "Smart-Wecker").id("anleitung-smartwecker")
+                    SmartWakePanel()
+                    SectionTitle(text: "Nachtschutz").id("anleitung-nachtschutz")
+                    NightLockPanel()
+                    SectionTitle(text: "Zifferblätter").id("anleitung-zifferblatt")
+                    FacesPanel()
                     SectionTitle(text: "Erinnerungen & Messung")
                     reminders
                     AskCard(symbol: SettingsArea.setHinweise.symbol, color: SettingsArea.setHinweise.color, text: "Mitteilungen einstellen") { Router.shared.open(.setHinweise) }
@@ -51,6 +59,7 @@ struct ContentView: View {
                     functions
                     SectionTitle(text: "Verbindung")
                     LinkPanel { shareURL = w.linkReport() }
+                    if w.hasLink, let on = w.features { featureView(on) }
                     logView
                 }
                 .padding(.horizontal, 16).padding(.bottom, 30)
@@ -125,7 +134,7 @@ struct ContentView: View {
     private var stylePicker: some View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 8) {
             ForEach(HeartStyle.allCases) { s in
-                let free = XP.shared.unlocked(s) || s == style
+                let free = xp.unlocked(s) || s == style
                 Button { if free { withAnimation { style = s } } } label: {
                     HStack(spacing: 3) {
                         if !free { Image(systemName: "lock.fill").font(.system(size: TextScale.f * 9)) }
@@ -140,10 +149,15 @@ struct ContentView: View {
     }
 
     // MARK: Live
+    /// Ohne Stress rückt der Ruhepuls ins Raster, damit keine Lücke bleibt
+    private var showStress: Bool { w.history.hasStress(live: w.stress) }
+    private var restingTile: some View {
+        StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "BPM", fraction: Double(w.restingHR ?? 0) / 100, symbol: "heart.fill", color: Hue.pulse)
+    }
     private var liveGrid: some View {
         VStack(spacing: 10) {
             tiles
-            StatTile(title: "Ruhepuls", value: w.restingHR.map(String.init) ?? "--", unit: "BPM", fraction: Double(w.restingHR ?? 0) / 100, symbol: "heart.fill", color: Hue.pulse)
+            if showStress { restingTile }
         }
     }
     private var tiles: some View {
@@ -151,11 +165,14 @@ struct ContentView: View {
             StatTile(title: "SpO₂", value: w.spo2.map(String.init) ?? "--", unit: "%", fraction: Double(w.spo2 ?? 0) / 100, live: true, symbol: "lungs.fill", color: Hue.oxygen)
             StatTile(title: "Blutdruck", value: w.bp.map { "\($0.sys)/\($0.dia)" } ?? "--", unit: "", fraction: Double((w.bp?.sys ?? 80) - 80) / 120, live: true, symbol: "waveform.path.ecg", color: Hue.pressure)
             StatTile(title: "Atmung", value: w.resp.map(String.init) ?? "--", unit: "/min", fraction: Double(w.resp ?? 0) * 3 / 100, live: true, symbol: "wind", color: Hue.breath)
-            StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true, symbol: "brain.head.profile", color: Hue.stress)
+            if showStress {
+                StatTile(title: "Stress", value: w.stress.map(String.init) ?? "--", unit: "", fraction: Double(w.stress ?? 0) / 100, live: true, symbol: "brain.head.profile", color: Hue.stress)
+            }
             StatTile(title: "Schritte", value: w.stepsToday.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "", fraction: Double(w.stepsToday ?? 0) / Double(max(1, StepGoal.value)), symbol: "figure.walk", color: Hue.steps)
             StatTile(title: "Distanz", value: w.meters.map { String(format: "%.2f", locale: german, $0 / 1000) } ?? "--", unit: "km", fraction: (w.meters ?? 0) / 8000, symbol: "point.topleft.down.curvedto.point.bottomright.up", color: Hue.distance)
             StatTile(title: "Kalorien", value: w.kcal.map { $0.formatted(.number.locale(german)) } ?? "--", unit: "kcal", fraction: Double(w.kcal ?? 0) / kcalGoal, symbol: "flame.fill", color: Hue.calories)
             StatTile(title: "Akku", value: w.battery.map(String.init) ?? "--", unit: w.charging ? "% lädt" : "%", fraction: Double(w.battery ?? 0) / 100, symbol: "battery.75", color: Hue.battery)
+            if !showStress { restingTile }
         }
     }
 
@@ -296,6 +313,26 @@ struct ContentView: View {
             }
         }
         .padding(.top, 6)
+    }
+
+    /// Nur ansehen: was die Uhr selbst als Funktion angibt
+    private func featureView(_ on: Set<Int>) -> some View {
+        DisclosureGroup {
+            VStack(alignment: .leading, spacing: 6) {
+                Text("Diese Funktionen gibt die Uhr selbst an. DigiFit nutzt nicht alle davon.").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                ForEach(WatchFeatures.list, id: \.name) { f in
+                    let a = WatchFeatures.answer(f.codes, on)
+                    HStack {
+                        Text(f.name).foregroundColor(Palette.text)
+                        Spacer(minLength: 8)
+                        Text(a).foregroundColor(a == "ja" ? Palette.green : Palette.dim)
+                    }
+                    .font(HUDFont.body(15)).accessibilityElement(children: .combine)
+                }
+            }.frame(maxWidth: .infinity, alignment: .leading)
+        } label: {
+            Text("Was deine Uhr meldet").font(HUDFont.mono(11)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
+        }
     }
 
     private var logView: some View {

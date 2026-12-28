@@ -342,7 +342,7 @@ struct ForecastCard: View {
         let day: Int64 = 86_400_000, end = ms(Date()), from = end - Int64(pro.isPro ? RunForecast.days : 7) * day
         let now = RunForecast.of(runs, from: from, to: end)
         let trend = pro.isPro ? RunForecast.trend(now, RunForecast.of(runs, from: from - Int64(RunForecast.days) * day, to: from)) : nil
-        Group {
+        VStack(spacing: 0) {   // keine Group: Ohne Inhalt bekäme sie kein onAppear, und die Läufe würden nie geladen
             if !runs.isEmpty {
                 Panel {
                     VStack(alignment: .leading, spacing: 10) {

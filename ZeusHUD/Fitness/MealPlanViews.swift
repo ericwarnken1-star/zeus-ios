@@ -632,7 +632,7 @@ private struct OwnShopping: View {
             }
         } else { MealNote(text: "Noch nichts auf der Liste. Plane eine Woche, hol dir ein Rezept oder schreib selbst etwas dazu.", size: 15) }
         ShopAdd(hint: "Milch, Brot, 6 Eier …", names: rows.filter { !$0.done }.map(\.name)) { plans.add($0) }
-        ShopShelves(rows: rows, note: { $0.done ? "" : shopHint(Everyday.entry($0.name).name) }, check: { plans.check($0) }, remove: remove) { cleanUp($0) }
+        ShopShelves(rows: rows, note: { $0.done ? "" : shopHint(Everyday.entry($0.name).name) }, check: { plans.check($0); AutoStock.tick($0.own ? "own:\($0.id)" : $0.id, $0) }, remove: remove) { cleanUp($0) }
         RecipesOnList()
         if !family.state.on && family.ready == true { Button("Mit der Familie teilen") { Router.shared.open(.familie) }.buttonStyle(HUDButtonStyle(filled: true)) }
         if open > 0 { ShareLink(item: plans.shareText) { Text("Als Text verschicken") }.buttonStyle(HUDButtonStyle()) }

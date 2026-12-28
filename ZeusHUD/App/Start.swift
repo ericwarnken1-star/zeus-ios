@@ -11,7 +11,7 @@ struct FlashBar: View {
         ZStack {
             if !router.toast.isEmpty {
                 HStack(spacing: 16) {
-                    Text(router.toast).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).lineLimit(2).padding(.vertical, 12)
+                    Text(router.toast).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).lineLimit(3).padding(.vertical, 12)
                     if router.undo != nil {
                         Button("Rückgängig") { router.takeBack() }
                             .font(HUDFont.body(16, bold: true)).foregroundColor(Palette.amber).lineLimit(1).fixedSize()

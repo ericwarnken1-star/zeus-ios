@@ -176,7 +176,7 @@ struct PlanCard: View {
             }
         }
         .sheet(isPresented: $showPicker) { ProGate("Trainingspläne") { PlanPicker(sheet: true) }.environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(item: $runSession) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $runSession) { RunView(plan: $0, go: true).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $gymLog) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
     }

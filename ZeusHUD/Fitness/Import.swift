@@ -113,20 +113,10 @@ enum HealthImporter {
         let workoutList = await samples(HKObjectType.workoutType(), from: from)
         let workouts = workoutList.compactMap { $0 as? HKWorkout }
         let kg = NutritionStore.shared.latestKg ?? 75
-        let logged = workouts.filter { $0.duration >= 60 }.map { wo -> LoggedWorkout in
-            let sport = Sports.from(hk: wo.workoutActivityType), pulse = wo.statistics(for: HKQuantityType(.heartRate))
-            let burned = (wo.statistics(for: HKQuantityType(.activeEnergyBurned))?.sumQuantity() ?? wo.totalEnergyBurned)?.doubleValue(for: .kilocalorie()) ?? 0
-            let pause = wo.endDate.timeIntervalSince(wo.startDate) - wo.duration
-            return LoggedWorkout(kind: sport.id, start: wo.startDate, end: wo.endDate, kcal: burned > 0 ? burned : sport.met * kg * wo.duration / 3600,
-                                 meters: wo.totalDistance?.doubleValue(for: .meter()),
-                                 avgHR: pulse?.averageQuantity()?.doubleValue(for: bpm), maxHR: pulse?.maximumQuantity()?.doubleValue(for: bpm), paused: pause >= 1 ? pause : nil)
-        }
+        let logged = Self.logged(workouts, kg: kg)
         // Nur neue zählen, sonst wüchsen Rekorde und Kilometer mit jedem Import
         let fresh = WorkoutLog.addMany(logged)
-        for x in fresh {
-            if let m = x.meters, m > 0, ["run", "cycle", "walk"].contains(x.kind) { Records.shared.noteRun(meters: m, seconds: x.seconds, splits: [], quiet: true) }
-            if x.end > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: x.start) }
-        }
+        credit(fresh)
 
         r.hr = h.hr.count; r.steps = h.steps.count; r.sleep = h.sleep.count; r.spo2 = h.spo2.count
         r.resting = live.restingHR.count; r.weights = weights.count; r.workouts = fresh.count
@@ -134,6 +124,59 @@ enum HealthImporter {
         w.importHistory(h, live: live)
         await Cloud.shared.sync(history: w.history, live: w.live, full: true)
         return r
+    }
+
+    private static func logged(_ workouts: [HKWorkout], kg: Double) -> [LoggedWorkout] {
+        let bpm = HKUnit.count().unitDivided(by: .minute())
+        return workouts.filter { $0.duration >= 60 }.map { wo -> LoggedWorkout in
+            let sport = Sports.from(hk: wo.workoutActivityType), pulse = wo.statistics(for: HKQuantityType(.heartRate))
+            let burned = (wo.statistics(for: HKQuantityType(.activeEnergyBurned))?.sumQuantity() ?? wo.totalEnergyBurned)?.doubleValue(for: .kilocalorie()) ?? 0
+            let pause = wo.endDate.timeIntervalSince(wo.startDate) - wo.duration
+            return LoggedWorkout(kind: sport.id, start: wo.startDate, end: wo.endDate, kcal: burned > 0 ? burned : sport.met * kg * wo.duration / 3600,
+                                 meters: wo.totalDistance?.doubleValue(for: .meter()),
+                                 avgHR: pulse?.averageQuantity()?.doubleValue(for: bpm), maxHR: pulse?.maximumQuantity()?.doubleValue(for: bpm), paused: pause >= 1 ? pause : nil)
+        }
+    }
+
+    /// Neue Trainings zählen auch für Rekorde und Abzeichen
+    @MainActor private static func credit(_ fresh: [LoggedWorkout]) {
+        for x in fresh {
+            if let m = x.meters, m > 0, ["run", "cycle", "walk"].contains(x.kind) { Records.shared.noteRun(meters: m, seconds: x.seconds, splits: [], quiet: true) }
+            if x.end > Date().addingTimeInterval(-30 * 86_400) { Badges.shared.record(.workout, on: x.start) }
+        }
+    }
+
+    /// Nur Trainings und Gewicht seit `since`, für den automatischen Abruf. `gone`: Beginn gelöschter Trainings, die nicht wiederkommen sollen.
+    /// nil: Apple Health antwortet nicht, zum Beispiel weil das iPhone gerade gesperrt wird.
+    @MainActor static func importRecent(since: Date, gone: Set<Int>) async -> (workouts: Int, weights: Int)? {
+        guard let found = await recent(HKObjectType.workoutType(), from: since), let scales = await recent(HKQuantityType(.bodyMass), from: since) else { return nil }
+        let list = found.compactMap { $0 as? HKWorkout }.filter { !gone.contains(Int($0.startDate.timeIntervalSince1970)) }
+        let running = [RunSession.shared.running ? RunSession.shared.start : nil, WatchManager.current?.workout.running == true ? WatchManager.current?.workout.start : nil].compactMap { $0 }.min()
+        func ms(_ d: Date) -> Int { Int(d.timeIntervalSince1970 * 1000) }
+        var fresh: [LoggedWorkout] = []
+        // Dieselbe Runde zeichnen Uhr und DigiFit oft beide auf, sie zählt dann nur einmal. Läuft gerade ein Training, wartet der Rest bis zum nächsten Mal.
+        for x in logged(list, kg: NutritionStore.shared.latestKg ?? 75).sorted(by: { $0.end.timeIntervalSince($0.start) > $1.end.timeIntervalSince($1.start) }) {
+            if let running, x.end >= running { continue }
+            if FlowRules.twin(ms(x.start), ms(x.end), WorkoutLog.all().map { (ms($0.start), ms($0.end)) }) { continue }
+            fresh += WorkoutLog.addMany([x])
+        }
+        credit(fresh)
+        let before = NutritionStore.shared.weights.count
+        NutritionStore.shared.importWeights(scales.compactMap { $0 as? HKQuantitySample }.map {
+            WeightEntry(date: $0.startDate, kg: $0.quantity.doubleValue(for: .gramUnit(with: .kilo)), fatPercent: nil, source: $0.sourceRevision.source.name)
+        })
+        return (fresh.count, NutritionStore.shared.weights.count - before)
+    }
+
+    /// Wie `samples`, unterscheidet aber „nichts da“ von „keine Antwort“ (nil)
+    private static func recent(_ type: HKSampleType, from: Date) async -> [HKSample]? {
+        await withCheckedContinuation { c in
+            let q = HKSampleQuery(sampleType: type, predicate: HKQuery.predicateForSamples(withStart: from, end: Date()), limit: HKObjectQueryNoLimit,
+                                  sortDescriptors: [NSSortDescriptor(key: HKSampleSortIdentifierStartDate, ascending: true)]) { _, s, _ in
+                c.resume(returning: s?.filter { $0.sourceRevision.source.bundleIdentifier != own })
+            }
+            store.execute(q)
+        }
     }
 }
 
@@ -301,6 +344,7 @@ struct ImportView: View {
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     GuideCard("andere", "strecken", "essen")
+                    Panel { AutoImportSwitch() }
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             Label2(text: "Aus Apple Health")

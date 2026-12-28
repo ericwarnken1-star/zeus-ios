@@ -33,6 +33,8 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var bp: (sys: Int, dia: Int)?
     @Published var resp: Int?
     @Published var stress: Int?
+    /// Kennungen aus der Geräte-Info, siehe WatchFeatures. nil = noch nicht gemeldet (kommt erst nach dem Koppeln)
+    @Published var features: Set<Int>?
     @Published var steps: Int?
     /// Wann der Schrittstand zuletzt von der Uhr kam
     private(set) var stepsAt: Date?
@@ -52,6 +54,17 @@ final class WatchManager: NSObject, ObservableObject {
     @Published private(set) var alarms: [WatchAlarm] = []
     @Published private(set) var alarmNote = AlarmNote.none
     private let alarmSync = AlarmSync()
+    @Published private(set) var faces = FaceState()
+    private let faceControl = FaceControl()
+    @Published private(set) var night = NightState()
+    private let nightLock = NightLock()
+    private var nightRead = 0
+    /// Hat die Uhr eine eigene Code-Sperre? nil = noch nicht bekannt
+    @Published private(set) var pinLock: Bool?
+    /// Smart-Wecker sammelt gerade Pulswerte
+    private var observing = false
+    /// Nur Schlaf für den Smart-Wecker: ohne Anzeige, Schlafbericht und Export
+    private var syncQuiet = false
     @Published var syncProgress: Double = 0
     @Published var syncInfo = "Holt Schritte, Schlaf, Puls, SpO₂ und Stress der letzten Tage von der Uhr und speichert alles in Apple Health."
     @Published var healthInfo = ""
@@ -127,6 +140,9 @@ final class WatchManager: NSObject, ObservableObject {
                                              CBCentralManagerOptionShowPowerAlertKey: true])
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
         startAlarmSync()
+        startFaces()
+        startNight()
+        SmartAlarm.shared.start(self)
         if Screenshots.active {
             journal = LinkJournal.sample()
             seedDemo()
@@ -212,7 +228,7 @@ final class WatchManager: NSObject, ObservableObject {
     func disconnect() {
         note { $0.dropped(Date(), cause: .user, active: self.appActive, battery: self.battery) }
         Notifier.shared.cancel("disc")
-        connectingSince = nil
+        connectingSince = nil; features = nil
         UserDefaults.standard.removeObject(forKey: savedIDKey)
         cleanup()
         if let p = peripheral { central.cancelPeripheralConnection(p) }
@@ -229,6 +245,7 @@ final class WatchManager: NSObject, ObservableObject {
         loginSent = false; loginOpen = false; zeroSince = nil
         if noPulse { noPulse = false }
         alarmSync.offline()
+        faceControl.offline(); observing = false
         sync.type = -1; syncTimer?.invalidate()
         findingWatch = false
         if !SensorManager.shared.hasPulse { bpmStale?.invalidate(); bpm = nil }
@@ -278,7 +295,7 @@ final class WatchManager: NSObject, ObservableObject {
             addLog("Uhr bestätigt das Senden nicht, mache weiter")
             waitingForWrite = false; pump()
         }
-        switch guarding.tick(Date(), writable: writeChar != nil, wantsLive: liveOn && sync.type == -1) {
+        switch guarding.tick(Date(), writable: writeChar != nil, wantsLive: (liveOn || observing) && sync.type == -1) {
         case .none: break
         case .limited:
             addLog("Uhr antwortet nicht auf die Anmeldung")
@@ -342,8 +359,10 @@ final class WatchManager: NSObject, ObservableObject {
     }
 
     // MARK: Senden
-    private func send(_ cmd: FC.Cmd, _ key: UInt8, _ data: [UInt8] = []) {
+    private func send(_ cmd: FC.Cmd, _ key: UInt8, _ data: [UInt8] = [], restore: Bool = false) {
         guard writeChar != nil else { return }
+        // Selbst geändert: Das soll der Nachtschutz nicht zurückstellen
+        if cmd == .settings, !restore, loggedIn, let t = NightLock.type(Int(key)), let v = NightLock.clean(t, data, feat) { nightLock.sent(t, v) }
         let f = FC.encode(cmd: cmd, key: key, data: data, seq: seq)
         seq &+= 1
         // Der Schlüssel der Anmeldung gehört nicht ins Log, das man verschickt
@@ -469,6 +488,17 @@ final class WatchManager: NSObject, ObservableObject {
             setPhoneAlarm(true)
         case (set, FC.Key.findPhoneStop):
             setPhoneAlarm(false)
+        case (set, FC.Key.facesR):
+            guard let i = WatchFaces.parse(d, multi: feat(WatchFaces.multi), canSwitch: feat(WatchFaces.canSwitch), newUi: feat(WatchFaces.newUi), longNo: feat(WatchFaces.longNo)) else {
+                addLog("Zifferblätter: Antwort zu kurz (\(d.count) Byte)"); break
+            }
+            addLog("Zifferblätter: \(i.faces.count), an ist Platz \(i.current) (Nummer \(i.currentNo)), Umschalten \(i.canSwitch ? "erlaubt" : "nicht erlaubt"), Bildschirm \(i.room?.lcd ?? 0), Werkzeug \(i.room?.tool ?? ""), Platz für eigene \(i.room?.kb ?? 0) KB")
+            faceControl.fromWatch(i)
+            // Solange DigiFit selbst umschaltet, meldet die Uhr noch das alte
+            if faceControl.state.note != .switching { nightLock.faces(i.current, canSwitch: i.canSwitch) }
+        case (set, FC.Key.event):
+            // 1 und 9 melden nur den Akku
+            if let a = d.first, a != 1, a != 9 { faceControl.changed() }
         case (syn, FC.Key.syncStart):
             sync.started = true
         case (syn, FC.Key.syncChunk):
@@ -477,6 +507,7 @@ final class WatchManager: NSObject, ObservableObject {
             syncFinish(d)
         case (syn, FC.Key.todayR) where d.count >= 24:
             steps = Int(FC.u32(d, 0)); stepsCame()
+            SmartAlarm.shared.steps(steps ?? 0)
             if (steps ?? 0) >= StepGoal.value { Badges.shared.record(.steps) }
             if Notifier.shared.stepGoal, (steps ?? 0) >= StepGoal.value {
                 Notifier.shared.postOncePerDay("Schrittziel geschafft! 🎉", "\(steps!.formatted()) Schritte heute. Stark!", id: "steps")
@@ -515,14 +546,22 @@ final class WatchManager: NSObject, ObservableObject {
 
     private func parseConfig(_ d: [UInt8]) {
         var o = 0
+        var items: [Int: [UInt8]] = [:]
         while o + 2 <= d.count {
             let ty = d[o], ln = Int(d[o + 1])
             let it = Array(d[min(o + 2, d.count)..<min(o + 2 + ln, d.count)])
             o += 2 + ln
+            if NightLock.labels[Int(ty)] != nil { items[Int(ty)] = it }
             switch ty {
             case 17 where it.count >= 38:
                 devInfo = it
-                addLog("Geräte-Info: Firmware \(it[26]).\(String(format: "%02d", it[27])), Puls \(feat(0)), SpO₂ \(feat(1)), Stress \(feat(13)), REM \(feat(523))")
+                let on = WatchFeatures.read(it)
+                features = on
+                pinLock = feat(NightLock.pin)
+                // Erst jetzt nach den Zifferblättern fragen: Die Geräte-Info sagt, wie die Antwort zu lesen ist
+                if loggedIn { faceControl.changed() }
+                addLog("Geräte-Info: Firmware \(it[26]).\(String(format: "%02d", it[27])), Puls \(feat(0)), SpO₂ \(feat(1)), Stress \(feat(13)), HRV \(feat(594)), REM \(feat(523))")
+                WatchFeatures.log(on).forEach { addLog($0) }
             case 36 where it.count >= 5:
                 hrMonOn = it[0] == 1
                 if it.count >= 7 { hrMonInterval = Int(it[5]) << 8 | Int(it[6]) }
@@ -537,6 +576,10 @@ final class WatchManager: NSObject, ObservableObject {
             default: break
             }
         }
+        // Erst wenn die Geräte-Info da ist: Sie sagt, welche Einstellungen die Uhr wie annimmt
+        guard loggedIn, devInfo != nil else { return }
+        let known = items.compactMap { t, v in NightLock.clean(t, v, feat).map { (t, $0) } }
+        if !known.isEmpty { nightLock.config(Dictionary(uniqueKeysWithValues: known)) }
     }
 
     private func feat(_ f: Int) -> Bool { FC.feature(f, info: devInfo) }
@@ -565,6 +608,7 @@ final class WatchManager: NSObject, ObservableObject {
             n.post("Hoher Puls: \(v) BPM", "Dein Puls liegt über \(n.highHRLimit). Kurz durchatmen?", id: "hr", minGap: 15 * 60)
         }
         checkSustained(v)
+        if !demo { SmartAlarm.shared.bpm(v) }
         workout.add(bpm: v)
         if !demo, Date().timeIntervalSince(liveHR.last?.t ?? .distantPast) >= 60 {
             liveHR.removeAll { !Calendar.current.isDateInToday($0.t) }
@@ -664,21 +708,24 @@ final class WatchManager: NSObject, ObservableObject {
         send(.settings, FC.Key.batt)
         send(.sync, FC.Key.today)
         send(.settings, FC.Key.rhr)
+        nightLock.connected()
         alarmSync.connected()
+        SmartAlarm.shared.ready()
         DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [weak self] in self?.startHistorySync() }
         timers.forEach { $0.invalidate() }
         timers = [
             Timer.scheduledTimer(withTimeInterval: 150, repeats: true) { [weak self] _ in self?.startRealtime() },
             Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { [weak self] _ in self?.send(.sync, FC.Key.today) },
-            Timer.scheduledTimer(withTimeInterval: 300, repeats: true) { [weak self] _ in self?.send(.settings, FC.Key.batt) },
+            Timer.scheduledTimer(withTimeInterval: 300, repeats: true) { [weak self] _ in self?.send(.settings, FC.Key.batt); self?.nightTick() },
             // stündlich Verlauf holen, solange die App läuft
             Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { [weak self] _ in self?.startHistorySync() }
         ]
     }
 
     // MARK: Uhr-Funktionen
-    private func startRealtime() { if liveOn { send(.sync, FC.Key.realtime, [0, 0x43, 5, 3]  /* Puls(1) + SpO₂(2) + Stress(64) */) } }
-    func toggleLive() { liveOn.toggle(); zeroSince = nil; noPulse = false; liveOn ? startRealtime() : send(.sync, FC.Key.realtime, [0, 0, 5, 3]) }
+    private func startRealtime() { if liveOn || observing { send(.sync, FC.Key.realtime, [0, 0x43, 5, 3]  /* Puls(1) + SpO₂(2) + Stress(64) */) } }
+    func toggleLive() { liveOn.toggle(); zeroSince = nil; noPulse = false; measure() }
+    private func measure() { if liveOn || observing { startRealtime() } else { send(.sync, FC.Key.realtime, [0, 0, 5, 3]) } }
     func syncTime() { send(.settings, FC.Key.time, FC.packTime(Date())); flash("Uhrzeit an die Uhr gesendet") }
     func refreshValues() { send(.settings, FC.Key.batt); send(.sync, FC.Key.today); send(.settings, FC.Key.rhr); flash("Werte werden geholt …") }
     func toggleFindWatch() {
@@ -688,7 +735,7 @@ final class WatchManager: NSObject, ObservableObject {
             DispatchQueue.main.asyncAfter(deadline: .now() + 20) { [weak self] in if self?.findingWatch == true { self?.toggleFindWatch() } }
         }
     }
-    func toggleWrist() { wristOn.toggle(); send(.settings, FC.Key.wristW, [UInt8(wristOn ? 1 : 0), 0, 0, 0x05, 0x9F, 0, 0, 0, 0]) }
+    func toggleWrist() { wristOn.toggle(); send(.settings, FC.Key.wristW, [UInt8(wristOn ? 1 : 0)] + FC.be16(nightLock.wristWindow.0) + FC.be16(nightLock.wristWindow.1) + [0, 0, 0, 0]) }
     func toggleDND() { dndOn.toggle(); send(.settings, FC.Key.dndW, [UInt8(dndOn ? 1 : 0), 0, 0x05, 0x28, 0x01, 0x68]) }
 
     /// Erinnerungen aktiv 08:00–20:00, Pulsmessung rund um die Uhr (wie in der Web-App)
@@ -711,6 +758,77 @@ final class WatchManager: NSObject, ObservableObject {
     }
     /// Wecker geändert: geht von selbst an die Uhr. Im Demo-Modus bleibt alles nur auf dem Bildschirm.
     func setAlarms(_ a: [WatchAlarm]) { if demo { alarms = a } else { alarmSync.edit(a) } }
+
+    // MARK: Zifferblätter
+    private func startFaces() {
+        let f = faceControl
+        f.online = { [weak self] in self.map { $0.isConnected && $0.loggedIn } ?? false }
+        f.read = { [weak self] in self?.send(.settings, FC.Key.faces) }
+        // Nur der Platz, die Uhr behält dabei ihre eigenen Einstellungen für das Zifferblatt
+        f.change = { [weak self] in self?.send(.settings, FC.Key.faceSet, [UInt8($0)]) }
+        f.show = { [weak self] s in if let self, !self.demo { self.faces = s } }
+    }
+    func askFaces() { if !demo { faceControl.ask() } }
+    func switchFace(_ slot: Int) {
+        if !demo { nightLock.faceChosen(slot); faceControl.tap(slot); return }
+        faces.info?.current = slot; faces.note = .done
+    }
+
+    // MARK: Nachtschutz
+    private func startNight() {
+        let n = nightLock
+        n.write = { [weak self] type, v in
+            guard let self, self.loggedIn else { return }
+            self.addLog("Nachtschutz: \(NightLock.labels[type] ?? "")")
+            self.send(.settings, UInt8(NightLock.key(type)), v, restore: true)
+        }
+        n.switchFace = { [weak self] in self?.faceControl.tap($0) }
+        n.recheck = { [weak self] in
+            guard let self else { return }
+            self.nightRead += 1
+            let g = self.nightRead
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { [weak self] in
+                if let self, self.nightRead == g, self.loggedIn { self.send(.settings, FC.Key.config) }
+            }
+        }
+        n.save = { [weak self] s in
+            Storage.save(s, "night-lock.json")
+            if let self, !self.demo { self.night = s }
+        }
+        n.load(Storage.load("night-lock.json", as: NightState.self) ?? NightState())
+        night = n.state
+    }
+    private func nightTick() { if nightLock.due() { send(.settings, FC.Key.config); faceControl.ask() } }
+    func nightRecent() -> [String] { nightLock.recent() }
+    /// In der Vorführung bleibt alles nur auf dem Bildschirm
+    func setNight(_ on: Bool) {
+        if demo { night.on = on; return }
+        nightLock.turn(on)
+        if on { faceControl.ask() }
+    }
+    func setNightTimes(_ from: Int, _ to: Int) { if demo { night.from = from; night.to = to } else { nightLock.times(from, to) } }
+
+    // MARK: Smart-Wecker
+    /// Uhr kurz vibrieren lassen, ohne „Uhr finden“ in der App umzuschalten
+    func buzz(_ on: Bool) { send(.settings, on ? FC.Key.findWatch : FC.Key.findWatchStop) }
+    func observe(_ on: Bool) {
+        guard on != observing else { return }
+        observing = on
+        if !liveOn { measure() }
+    }
+    func syncSleep() {
+        guard isConnected, sync.type == -1 else { return }
+        syncQuiet = true
+        sync.queue = [2]; sync.total = 1
+        nextSync()
+    }
+    /// Sicherung für den Smart-Wecker auf die Uhr legen oder wegnehmen. nil = geht gerade nicht (Uhr nicht verbunden)
+    func wakeBackup(own: Int, want: Int) -> SmartWake.Backup? {
+        if demo || (want >= 0 && !isConnected) { return nil }
+        let l = alarmSync.store.mine, b = SmartWake.backup(l, own: own, want: want, max: AlarmSync.max)
+        if b.alarms != l { alarmSync.edit(b.alarms) }
+        return b
+    }
 
     private func flash(_ s: String) {
         message = s
@@ -747,15 +865,16 @@ final class WatchManager: NSObject, ObservableObject {
         if feat(22) && feat(1) { q.append(132) }
         if feat(13) { q.append(18) }
         if feat(22) && feat(13) { q.append(146) }
+        syncQuiet = false
         sync.queue = q; sync.total = q.count
         syncInfo = "Synchronisiere Verlauf …"
         nextSync()
     }
 
     private func nextSync() {
-        syncProgress = sync.total > 0 ? Double(sync.total - sync.queue.count) / Double(sync.total) : 0
+        if !syncQuiet { syncProgress = sync.total > 0 ? Double(sync.total - sync.queue.count) / Double(sync.total) : 0 }
         syncTimer?.invalidate()
-        guard !sync.queue.isEmpty else { sync.type = -1; finishHistory(); return }
+        guard !sync.queue.isEmpty else { sync.type = -1; if !syncQuiet { finishHistory() }; return }
         let t = sync.queue.removeFirst()
         sync.type = Int(t); sync.started = false; sync.buf = []
         send(.sync, FC.Key.syncReq, [t])
@@ -950,9 +1069,12 @@ final class WatchManager: NSObject, ObservableObject {
             // Demo-Werte nicht stehen lassen
             bpm = nil; spo2 = nil; steps = nil; meters = nil; kcal = nil; bp = nil; resp = nil; stress = nil; battery = nil; restingHR = nil
             alarmSync.publish()
+            faces = faceControl.state
             return
         }
         alarmNote = .none
+        faces = FaceState(info: FaceInfo(current: 0, currentNo: 1201, faces: [WatchFace(slot: 0, no: 1201, version: 1, type: 0), WatchFace(slot: 1, no: 1202, version: 1, type: 0),
+                                                                              WatchFace(slot: 2, no: 1203, version: 1, type: 0), WatchFace(slot: 3, no: 5120, version: 1, type: 16)], canSwitch: true))
         var st = 4200
         demoTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
             guard let self else { return }

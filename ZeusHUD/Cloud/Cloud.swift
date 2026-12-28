@@ -127,6 +127,36 @@ final class Cloud: ObservableObject {
         try await request(path, method: method, body: data, headers: headers)
     }
 
+    /// Datei hochladen, ohne sie ganz in den Speicher zu holen. `progress`: Anteil 0 bis 1
+    func upload(_ path: String, file: URL, type: String, progress: @escaping @MainActor (Double) -> Void) async throws {
+        try await refreshIfNeeded()
+        var r = URLRequest(url: URL(string: path, relativeTo: Self.url)!)
+        r.httpMethod = "POST"; r.timeoutInterval = 120
+        r.setValue(Self.anonKey, forHTTPHeaderField: "apikey")
+        r.setValue(type, forHTTPHeaderField: "Content-Type")
+        if let s = session { r.setValue("Bearer \(s.access)", forHTTPHeaderField: "Authorization") }
+        let data: Data, resp: URLResponse
+        do { (data, resp) = try await URLSession.shared.upload(for: r, fromFile: file, delegate: UploadWatch(progress)) } catch let e as URLError where e.code != .cancelled {
+            throw CloudError(message: "Die Verbindung ist abgebrochen. Bitte versuch es noch einmal.")
+        }
+        let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        guard (200..<300).contains(code) else {
+            let o = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+            throw CloudError(message: o?["message"] as? String ?? "Serverfehler \(code)", code: code)
+        }
+    }
+
+    /// Meldet, wie viel eines Uploads schon draußen ist
+    private final class UploadWatch: NSObject, URLSessionTaskDelegate {
+        let progress: @MainActor (Double) -> Void
+        init(_ p: @escaping @MainActor (Double) -> Void) { progress = p }
+        func urlSession(_ session: URLSession, task: URLSessionTask, didSendBodyData bytesSent: Int64, totalBytesSent: Int64, totalBytesExpectedToSend: Int64) {
+            guard totalBytesExpectedToSend > 0 else { return }
+            let p = Double(totalBytesSent) / Double(totalBytesExpectedToSend), tell = progress
+            Task { @MainActor in tell(p) }
+        }
+    }
+
     private func json(_ obj: Any) -> Data { (try? JSONSerialization.data(withJSONObject: obj)) ?? Data() }
 
     // MARK: Konto
@@ -163,7 +193,7 @@ final class Cloud: ObservableObject {
     @Published var waiting: Waiting?
 
     /// Ohne diese Angabe führt der Link in der E-Mail auf eine Seite, die es nicht gibt
-    private static let confirmed = "?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fbestaetigt.html"
+    private static let confirmed = "?redirect_to=https%3A%2F%2Fdigifit-app.github.io%2Fbestaetigt.html"
 
     func signUp(email: String, password: String) async {
         await run {
@@ -209,7 +239,7 @@ final class Cloud: ObservableObject {
     /// „Passwort vergessen“: Supabase schickt einen Link zum Zurücksetzen
     func resetPassword(email: String) async {
         await run {
-            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fpasswort.html", method: "POST", body: self.json(["email": Self.trim(email)]), auth: false)
+            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fdigifit-app.github.io%2Fpasswort.html", method: "POST", body: self.json(["email": Self.trim(email)]), auth: false)
             self.status = "Wenn es ein Konto mit dieser E-Mail gibt, kommt gleich ein Link zum Zurücksetzen des Passworts."
         }
     }
