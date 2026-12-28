@@ -74,7 +74,7 @@ final class Consent: ObservableObject {
 
     /// Fassung der Einwilligungstexte, muss auf Android gleich sein. Bei einer neuen KI-Fassung wird vor der nächsten KI-Anfrage neu gefragt.
     /// 27.12.: Beim Essensplan gehen auch Vorlieben, Unverträglichkeiten und bald ablaufende Lebensmittel an die KI, beim Prospekt-Foto die gewählten Ketten.
-    static let versions = ["health": "2026-12-21", "ai": "2026-12-27"]
+    static let versions = ["health": "2026-12-21", "ai": "2026-12-27", "support_ai": "2026-12-28"]
 
     /// Gesundheitsdaten auf dem eigenen Server speichern (Sync, Workouts, Feed, Sicherung)
     var health: Bool {
@@ -85,10 +85,13 @@ final class Consent: ObservableObject {
         }
     }
     /// Daten an Anthropic (USA) für Coach, Pläne, Fotos
-    var ai: Bool {
-        get { d.bool(forKey: "consent.ai.\(uid)") && d.string(forKey: "consent.ai.version.\(uid)") == Self.versions["ai"] }
-        set { d.set(Self.versions["ai"], forKey: "consent.ai.version.\(uid)"); setLocal("ai", newValue); report("ai", newValue) }
-    }
+    var ai: Bool { get { versioned("ai") } set { setVersioned("ai", newValue) } }
+    /// KI-Hilfe im Support, getrennt von Coach, Plänen und Fotos
+    var supportAI: Bool { get { versioned("support_ai") } set { setVersioned("support_ai", newValue) } }
+
+    private func versioned(_ kind: String) -> Bool { d.bool(forKey: "consent.\(kind).\(uid)") && d.string(forKey: "consent.\(kind).version.\(uid)") == Self.versions[kind] }
+    private func setVersioned(_ kind: String, _ v: Bool) { d.set(Self.versions[kind], forKey: "consent.\(kind).version.\(uid)"); setLocal(kind, v); report(kind, v) }
+    private func granted(_ kind: String) -> Bool { kind == "health" ? health : versioned(kind) }
 
     private func setLocal(_ kind: String, _ v: Bool) { objectWillChange.send(); d.set(v, forKey: "consent.\(kind).\(uid)") }
 
@@ -104,7 +107,7 @@ final class Consent: ObservableObject {
         let key = "consent.pending.\(uid).\(kind)"
         guard Cloud.shared.loggedIn, let granted = d.object(forKey: key) as? Bool else { return true }
         // Eine noch nicht gemeldete Zustimmung zur alten Fassung nicht als neue melden
-        if kind == "ai" && granted && !ai { d.removeObject(forKey: key); return true }
+        if granted && kind != "health" && !versioned(kind) { d.removeObject(forKey: key); return true }
         do {
             _ = try await Cloud.shared.raw("/rest/v1/rpc/set_consent", method: "POST",
                                            body: ["p_kind": kind, "p_version": Self.versions[kind] ?? "", "p_granted": granted])
@@ -116,11 +119,11 @@ final class Consent: ObservableObject {
     /// Beim Start und nach der Anmeldung: Offenes senden, Stand vom Server übernehmen (Widerruf auf einem anderen Gerät)
     func syncWithServer() async {
         guard Cloud.shared.loggedIn else { return }
-        for k in ["health", "ai"] { await sendPending(k) }
+        for k in ["health", "ai", "support_ai"] { await sendPending(k) }
         guard let data = try? await Cloud.shared.raw("/rest/v1/consents?select=kind,version,granted&order=id.desc&limit=20"),
               let rows = try? JSONSerialization.jsonObject(with: data) as? [[String: Any]] else { return }
-        for k in ["health", "ai"] {
-            let local = k == "ai" ? ai : health
+        for k in ["health", "ai", "support_ai"] {
+            let local = granted(k)
             if let latest = rows.first(where: { $0["kind"] as? String == k }), let g = latest["granted"] as? Bool {
                 if !g && local { setLocal(k, false); if k == "health" { RunSession.shared.shareLive = false } }   // auf einem anderen Gerät widerrufen
                 if g && !local && k == "health" { d.set(true, forKey: "consent.health.asked.\(uid)") }

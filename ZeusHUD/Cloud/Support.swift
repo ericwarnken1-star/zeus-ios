@@ -35,11 +35,12 @@ final class SupportDraft: ObservableObject, Identifiable {
     @Published var kind: String
     @Published var subject: String
     @Published var body: String
-    @Published var chat: Bool
+    @Published var chat = false
+    @Published var consent = false
     @Published var files: [SupportAttachment]
     let hasChat: Bool
     init(kind: String, subject: String, body: String, files: [SupportAttachment], hasChat: Bool) {
-        self.kind = kind; self.subject = subject; self.body = body; self.files = files; self.hasChat = hasChat; chat = hasChat
+        self.kind = kind; self.subject = subject; self.body = body; self.files = files; self.hasChat = hasChat
     }
 }
 
@@ -50,7 +51,7 @@ final class Support: ObservableObject {
     static let shared = Support()
 
     /// Zustimmung zur KI-Hilfe, getrennt von der für den Coach
-    @Published private(set) var ai = UserDefaults.standard.bool(forKey: "support.ai")
+    var ai: Bool { Consent.shared.supportAI }
     @Published private(set) var tickets: [SupportTicket]?
     @Published private(set) var error = ""
     @Published private(set) var unread = 0
@@ -59,7 +60,7 @@ final class Support: ObservableObject {
     @Published private(set) var offer: SupportOffer?
     @Published var files: [SupportAttachment] = []
     private var talk = 0
-    private var account: AnyCancellable?
+    private var account: AnyCancellable?, consent: AnyCancellable?
 
     private var me: String? { Cloud.shared.session?.userID }
     nonisolated static var folder: URL {
@@ -70,6 +71,7 @@ final class Support: ObservableObject {
 
     private init() {
         try? FileManager.default.removeItem(at: Self.folder)   // Kopien vom letzten Mal
+        consent = Consent.shared.objectWillChange.sink { [weak self] _ in self?.objectWillChange.send() }
         // Ein anderes Konto sieht nichts vom vorigen
         account = Cloud.shared.$session.map { $0?.userID }.removeDuplicates().dropFirst().receive(on: DispatchQueue.main).sink { [weak self] _ in
             guard let self else { return }
@@ -77,7 +79,7 @@ final class Support: ObservableObject {
         }
     }
 
-    func allowAI(_ on: Bool) { ai = on; UserDefaults.standard.set(on, forKey: "support.ai"); if !on { clearChat() } }
+    func allowAI(_ on: Bool) { Consent.shared.supportAI = on; if !on { clearChat() } }
     func clearChat() { talk += 1; chat = []; files = []; offer = nil; busy = false }
 
     private var info: [String: Any] {
@@ -130,6 +132,12 @@ final class Support: ObservableObject {
         await load()
     }
 
+    /// Widerruf der Einwilligung: weg mit allen Nachrichten und Dateien
+    func delete(_ t: SupportTicket) async throws {
+        _ = try await Cloud.shared.raw("/rest/v1/rpc/support_delete", method: "POST", body: ["p_ticket": t.id])
+        show((tickets ?? []).filter { $0.id != t.id })
+    }
+
     // MARK: KI-Hilfe
 
     /// Falsch, wenn es nichts zu fragen gibt
@@ -140,6 +148,7 @@ final class Support: ObservableObject {
         let no = talk, lines = Array(chat.suffix(12)).map { (mine: $0.mine, text: $0.text, pics: $0.files.filter { !$0.video }.map(\.url)) }, info = info
         Task {
             do {
+                await Consent.shared.sendPending("support_ai")   // Der Server antwortet erst, wenn er die Zustimmung kennt
                 let messages = await Task.detached(priority: .userInitiated) {
                     lines.map { l -> [String: Any] in
                         var m: [String: Any] = ["role": l.mine ? "user" : "assistant", "content": l.text]
@@ -170,7 +179,7 @@ final class Support: ObservableObject {
     func create(_ d: SupportDraft, progress: @escaping @MainActor (Double) -> Void) async throws -> SupportTicket {
         let up = try await upload(d.files, ticket: d.id, progress: progress)
         let t = try await ticket(["mode": "create", "id": d.id, "category": d.kind, "subject": d.subject, "body": d.body,
-                                  "chat": d.chat ? SupportRules.chatText(chat.map { ($0.mine, $0.text) }) as Any : NSNull(), "info": info, "files": up])
+                                  "chat": d.chat ? SupportRules.chatText(chat.map { ($0.mine, $0.text) }) as Any : NSNull(), "info": info, "files": up, "consent": SupportRules.consentVersion])
         clearChat()
         return t
     }
@@ -240,7 +249,7 @@ final class Support: ObservableObject {
     #if targetEnvironment(simulator)
     /// Beispiel für die Bilder der Prüf-Abläufe
     func sample(chat on: Bool) {
-        ai = true
+        Consent.shared.supportAI = true
         if on {
             chat = [SupportChatLine(mine: true, text: "Meine Uhr verbindet sich nicht"), SupportChatLine(mine: false, text: "Schließ zuerst die alte App **FitCloudPro**. Dann:\n1. Bluetooth aus- und einschalten\n2. Uhr nah ans iPhone halten"), SupportChatLine(mine: true, text: "Klappt nicht"), SupportChatLine(mine: false, text: "Das muss sich unser Team ansehen.")]
             offer = SupportOffer(category: "uhr", subject: "Uhr verbindet sich nicht", summary: "Die Uhr verbindet sich nicht, auch nach dem Neustart.")

@@ -5,7 +5,7 @@ import UniformTypeIdentifiers
 
 // Seite „Support“, neues Ticket und ein Ticket mit seinen Antworten. Android: ui/SupportScreen.kt, Web: js/ui-support.js
 
-private let aiNote = "Deine Fragen und Bilder hier beantwortet die KI Claude. Sie gehen dafür an Anthropic in den USA und können dort bis zu 30 Tage gespeichert werden, bei Verdacht auf Missbrauch auch länger. Deine Messwerte schicken wir nicht mit. Schreib bitte keine Passwörter und nur das über deine Gesundheit, was für die Frage nötig ist. Antworten können falsch sein."
+private let aiNote = "Deine Fragen und Bilder hier beantwortet die KI Claude. Sie gehen dafür an Anthropic in den USA und können dort bis zu 30 Tage gespeichert werden, bei Verdacht auf Missbrauch auch länger. Deine Messwerte schicken wir nicht mit. Schreib bitte keine Passwörter und nur das über deine Gesundheit, was für die Frage nötig ist. Mit gehen auch die Version der App, dein Gerät und ob du Pro hast. Mit „Einverstanden, KI fragen“ willigst du ein, dass DigiFit das alles an Anthropic in den USA übermittelt, auch Angaben zu deiner Gesundheit, die du schreibst oder zeigst. Du kannst die KI-Hilfe hier jederzeit wieder ausschalten. Antworten können falsch sein."
 private let questions = ["Meine Uhr verbindet sich nicht", "Ich habe Pro gekauft, es ist aber nicht aktiv", "Wie nehme ich meine Daten auf ein neues Handy mit?"]
 
 private func timeText(_ d: Date) -> String { let f = DateFormatter(); f.locale = Locale(identifier: "de_DE"); f.dateFormat = "dd.MM., HH:mm"; return f.string(from: d) }
@@ -163,19 +163,27 @@ struct NewTicketView: View {
                         .onChange(of: d.body) { if $0.count > 4000 { d.body = String($0.prefix(4000)) } }
                     Picked(files: $d.files)
                     AttachButton(title: "Bilder oder Videos anhängen", files: $d.files)
-                    MealNote(text: "Bis zu \(SupportRules.maxFiles) Anhänge, je Video höchstens 50 MB. Schau vorher, ob etwas zu sehen ist, das wir nicht sehen sollen.", size: 13)
+                    MealNote(text: "Bis zu \(SupportRules.maxFiles) Anhänge, je Video höchstens 50 MB. Schau vorher, ob etwas zu sehen ist, das wir nicht sehen sollen. Videos können den Aufnahmeort enthalten.", size: 13)
                     if d.hasChat { Toggle("Gespräch mit der KI mitschicken", isOn: $d.chat).font(HUDFont.body(16)).foregroundColor(Palette.text) }
+                }
+            }
+            Panel {
+                VStack(alignment: .leading, spacing: 10) {
+                    Toggle(SupportRules.consent, isOn: $d.consent).font(HUDFont.body(15)).foregroundColor(Palette.text)
+                        .onChange(of: d.consent) { if $0 { error = "" } }
+                    LegalLinks()
                 }
             }
             if !error.isEmpty { MealNote(text: error, color: Palette.amber, size: 15) }
             Button(busy.isEmpty ? "Ticket abschicken" : busy) { send() }.buttonStyle(HUDButtonStyle(filled: true)).disabled(!busy.isEmpty)
-            MealNote(text: "Wir sehen dazu deine E-Mail-Adresse, dein iPhone-Modell und die Version der App, aber keine Messwerte. Unsere Antwort steht hier unter Support, einen Hinweis bekommst du per E-Mail.")
+            MealNote(text: "Wir sehen dazu deinen Namen, deine E-Mail-Adresse, ob du Pro hast, dein iPhone-Modell und die Version der App. Messwerte hängen wir nicht an. Unsere Antwort steht hier unter Support, einen Hinweis bekommst du per E-Mail.")
         }
         .interactiveDismissDisabled(!busy.isEmpty)
     }
 
     private func send() {
         guard !d.body.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { error = "Bitte beschreib kurz dein Problem."; return }
+        guard d.consent else { error = "Bitte stimme zuerst der Einwilligung zu."; return }
         error = ""; busy = "Wird gesendet …"
         Task {
             do {
@@ -196,6 +204,8 @@ struct TicketView: View {
     @State private var busy = ""
     @State private var error = ""
     @State private var talk = false
+    @State private var deleting = false
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         Page(title: "Ticket") {
@@ -244,6 +254,11 @@ struct TicketView: View {
             Button { Task { do { try await support.close(t); Router.shared.flash("Danke, das Ticket ist erledigt.") } catch { self.error = error.localizedDescription } } } label: { Label("Hat sich erledigt", systemImage: "checkmark") }
                 .buttonStyle(HUDButtonStyle())
         }
+        Button { deleting = true } label: { Label("Ticket löschen", systemImage: "trash") }.buttonStyle(HUDButtonStyle())
+            .alert("Ticket löschen?", isPresented: $deleting) {
+                Button("Löschen", role: .destructive) { Task { do { try await support.delete(t); Router.shared.flash("Das Ticket ist gelöscht."); dismiss() } catch { self.error = error.localizedDescription } } }
+                Button("Abbrechen", role: .cancel) {}
+            } message: { Text("Alle Nachrichten, Bilder und Videos darin werden gelöscht. Das lässt sich nicht rückgängig machen.") }
     }
 
     private func send() {

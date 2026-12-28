@@ -35,6 +35,9 @@ struct SupportTicket: Identifiable, Hashable {
 
 enum SupportRules {
     static let maxFiles = 6
+    /// Einwilligung im Formular und ihre Fassung, überall gleich (Android: Support.CONSENT, Web: SUPPORT_CONSENT)
+    static let consentVersion = "2026-12-28"
+    static let consent = "Ich willige ein, dass DigiFit meine Nachrichten und Anhänge in diesem Ticket speichert und liest, um mir zu helfen, auch wenn darin Angaben zu meiner Gesundheit stehen. Ich kann das Ticket jederzeit löschen."
     static let maxBytes = 50 * 1024 * 1024
     static let videos = ["mp4": "video/mp4", "m4v": "video/mp4", "mov": "video/quicktime", "webm": "video/webm", "3gp": "video/3gpp"]
 
