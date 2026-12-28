@@ -279,6 +279,7 @@ struct PrivacyView: View {
                             Link(destination: Legal.agb) { row("doc.text.fill", "AGB") }
                             Link(destination: Legal.impressum) { row("building.2.fill", "Impressum") }
                             Link(destination: Legal.kuendigen) { row("xmark.circle.fill", "Abo kündigen") }
+                            Button { Router.shared.open(.support) } label: { row("bubble.left.and.text.bubble.right.fill", "Support") }.buttonStyle(.plain)
                             Link(destination: Legal.widerrufen) { row("arrow.uturn.backward.circle.fill", "Vertrag widerrufen") }
                         }
                     }

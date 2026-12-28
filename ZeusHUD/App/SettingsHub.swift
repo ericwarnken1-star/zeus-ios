@@ -601,7 +601,7 @@ extension SettingsArea {
         let stand = row("Version", "update neu aktualisieren build digifit") { SetText(title: version, hint: "Neue Versionen kommen über Apple auf dein iPhone.") }
         let hilfe = link("Anleitungen", "hilfe verbinden schritt für schritt", .anleitung)
         let alle = link("Alle Funktionen", "übersicht liste seiten", .alle)
-        let mail = row("Hilfe und Kontakt", "support e-mail fragen problem") { SetLink("Hilfe und Kontakt", Legal.supportMail) { UIApplication.shared.open(Legal.support) } }
+        let mail = link("Support", "hilfe kontakt ticket e-mail fragen problem fehler melden", .support, "KI-Hilfe und Tickets ans Team")
         let log = row("System-Log teilen", "fehler protokoll support") {
             SetShare("System-Log teilen", "Hilft beim Finden von Fehlern mit der Uhr") { w in
                 let url = FileManager.default.temporaryDirectory.appendingPathComponent("zeus-log.txt")

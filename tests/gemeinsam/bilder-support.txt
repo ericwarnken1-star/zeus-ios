@@ -1,0 +1,5 @@
+support -screen support -zeus.design glas
+support-ki -screen support-ki -zeus.design glas
+support-ki-gross -screen support-ki -zeus.design hell -zeus.bigText YES
+support-neu -screen support-neu -zeus.design glas
+support-ticket -screen support-ticket -zeus.design cyber

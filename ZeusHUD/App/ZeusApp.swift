@@ -48,6 +48,7 @@ struct ZeusApp: App {
                         FamilyList.shared.syncIfOn()
                         Task { await AutoImport.shared.run() }
                         Strava.shared.open()
+                        Task { await Support.shared.check() }
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -185,6 +186,12 @@ enum Screenshots {
         case "sperrbildschirm": LockscreenPreview()
         case "import": ImportView()
         case "account": AccountView()
+        #if targetEnvironment(simulator)
+        case "support": NavigationStack { SupportView() }.environment(\.pageTint, Dest.support.pageTint)
+        case "support-ki": NavigationStack { SupportView() }.environment(\.pageTint, Dest.support.pageTint).onAppear { Support.shared.sample(chat: true) }
+        case "support-neu": NewTicketView(d: SupportDraft(kind: "uhr", subject: "Uhr verbindet sich nicht", body: "Auch nach dem Neustart nicht.", files: [], hasChat: true)) { _ in }
+        case "support-ticket": TicketView(id: "t1").onAppear { Support.shared.sample(chat: false) }
+        #endif
         case "account-post": AccountView().onAppear { Cloud.shared.waiting = .init(mail: "anna@example.org", sent: Date()) }
         case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()

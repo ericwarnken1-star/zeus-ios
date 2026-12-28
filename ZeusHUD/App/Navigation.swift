@@ -12,7 +12,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
     case freunde, konto, wusel
-    case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung
+    case importieren, aussehen, alle, backup, umzug, pro, datenschutz, anleitung, support
     case einstellungen
     // Bereiche der Einstellungen (`SettingsArea`, gleiche Namen)
     case setIch, setAussehen, setBereiche, setHinweise, setUhr, setTraining, setEssen, setGesundheit, setPrivat, setDaten, setApp
@@ -77,6 +77,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .pro: return "DigiFit Pro"
         case .datenschutz: return "Datenschutz"
         case .anleitung: return "Anleitungen"
+        case .support: return "Support"
         case .einstellungen: return "Einstellungen"
         case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.head ?? "Einstellungen"
         }
@@ -138,6 +139,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .pro: return "crown.fill"
         case .datenschutz: return "hand.raised.fill"
         case .anleitung: return "questionmark"
+        case .support: return "bubble.left.and.text.bubble.right.fill"
         case .einstellungen: return "gearshape.fill"
         case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.symbol ?? "gearshape.fill"
         }
@@ -160,7 +162,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .coach: return Color(hex: 0x5e7bff)
         case .freunde, .konto, .wusel, .fFreunde: return Color(hex: 0x1fb3c9)
         case .importieren, .aussehen, .alle, .einstellungen, .fMehr: return Color(hex: 0x7c7f8a)
-        case .backup, .umzug, .anleitung: return Color(hex: 0x2e8bff)
+        case .backup, .umzug, .anleitung, .support: return Color(hex: 0x2e8bff)
         case .pro: return Color(hex: 0xffb020)
         case .datenschutz: return Color(hex: 0x5b6b86)
         case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: return area?.color ?? Color(hex: 0x7c7f8a)
@@ -216,7 +218,8 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .backup: return "datensicherung backup sichern wiederherstellen"
         case .umzug: return "handywechsel neues iphone altes handy übertragen mitnehmen sichern zurückholen datei passwort export"
         case .pro: return "abo kaufen premium preis kündigen free abonnement bezahlen"
-        case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren hilfe kontakt support e-mail"
+        case .datenschutz: return "impressum agb rechtliches einwilligung konto löschen privatsphäre blockieren"
+        case .support: return "hilfe problem fehler ticket frage kontakt melden kundendienst beschwerde idee e-mail email chat ki"
         case .anleitung: return "hilfe verbinden koppeln schritt für schritt uhr brustgurt waage apple health dexcom strava garmin komoot myfitnesspal fluselo problem"
         case .einstellungen: return "optionen konfiguration mitteilungen benachrichtigungen erinnerungen schalter alter gewicht startseite sprach-coach schrittziel schrift"
         default: return ""
@@ -230,7 +233,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .geraete, .routen, .entdecken, .atmen]
         case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
         case .fFreunde: return [.freunde, .routen, .konto]
-        case .fMehr: return [.einstellungen, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
+        case .fMehr: return [.einstellungen, .support, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
     }
@@ -436,6 +439,7 @@ struct DestView: View {
         case .pro: ProView()
         case .datenschutz: PrivacyView()
         case .anleitung: GuidesView()
+        case .support: SupportView()
         case .einstellungen: SettingsView()
         case .setIch, .setAussehen, .setBereiche, .setHinweise, .setUhr, .setTraining, .setEssen, .setGesundheit, .setPrivat, .setDaten, .setApp: SettingsAreaView(area: d.area ?? .setApp)
         case .gps, .training, .essen, .essenSprache, .fotoEssen, .wasser, .coach, .ernaehrung: EmptyView()
