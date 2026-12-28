@@ -32,6 +32,8 @@ const InstallInfo = () => () => Install.standalone ? P('DigiFit ist hier als App
 const shareWatchCsv = () => shareFile('DigiFit-Verlauf.csv', '\uFEFF' + Watch.csv(), 'text/csv'), shareWatchLog = () => shareFile('DigiFit-Log.txt', Watch.logs.peek().join('\n'), 'text/plain');
 /** Erinnerung an die Schlafenszeit, gehört zu Pro */
 const setBed = Object.assign(v => { if (v === undefined) return BedNote() && Pro.active(); BedNote(v); armBed(); }, { peek: () => BedNote.peek() });
+/** Nur in der Suche und auf der Seite, solange when() stimmt */
+const setWhen = (when, s) => ({ ...s, when, row: () => showIf(when, s.row) });
 const count = (n, none, one, many) => n === 0 ? none : n === 1 ? one : `${n} ${many}`;
 
 // ------------------------------------------------------------ Alle Einstellungen: [Überschrift, Einstellungen, Hinweis darunter]
@@ -168,6 +170,7 @@ const SETTINGS = [
     ]],
     ['Holen und weitergeben', [
       setPage('Import', 'gpx tcx csv strava garmin komoot myfitnesspal', 'IMPORT', 'Strava, Garmin, Komoot, MyFitnessPal'),
+      setWhen(() => Strava.visible(), setLink('Trainings von selbst zu Strava', 'strava automatisch hochladen verbinden teilen', () => StravaRules.label(Strava.now()), () => Nav.open('STRAVA'))),
       setLink('Messwerte als Tabelle speichern', 'export csv excel', 'CSV-Datei für Excel und andere Programme', shareWatchCsv),
       setPage('Daten in diesem Browser löschen', 'alles löschen leeren zurücksetzen', 'KONTO'),
     ]],
@@ -185,7 +188,7 @@ const SETTINGS = [
 ];
 const setArea = id => SETTINGS.find(a => a.id === id) || SETTINGS[0];
 /** Alle Einstellungen für die Suche als [Bereich, Einstellung, Wörter] */
-const allSettings = () => SETTINGS.flatMap(a => a.blocks.flatMap(([head, items]) => items.filter(s => s.words).map(s => [a, s, `${s.words} ${head} ${a.title}`])));
+const allSettings = () => SETTINGS.flatMap(a => a.blocks.flatMap(([head, items]) => items.filter(s => s.words && (!s.when || untrack(s.when))).map(s => [a, s, `${s.words} ${head} ${a.title}`])));
 /** Treffer der Suche als [Bereich, Einstellungen], der beste Bereich zuerst */
 function findSettings(q) {
   const l = allSettings(), out = new Map(); Finder.find(q, l.map(([, s, w]) => [s.title, w])).forEach(i => { const [a, s] = l[i]; out.set(a, [...out.get(a) || [], s]); }); return [...out];

@@ -49,7 +49,7 @@ function WorkoutPage(start) {
     w.route?.length > 1 ? RouteMap(() => w.route, { height: 280 }) : null, line ? Panel(Row(IconChip('trending_up', Hue.training, 34), h('b.grow.wline', line))) : null,
     h('div.tiles3', T('Zeit', hms(secs)), far ? T('Strecke', nf(w.meters / 1000, 2), 'km') : null, w.meters > 500 ? s.pace ? T('Ø Tempo', pace(secs * 1000 / w.meters), '/km') : T('Ø Tempo', nf(w.meters / secs * 3.6, 1), 'km/h') : null, w.avgHr ? T('Ø Puls', w.avgHr, 'BPM') : null, w.maxHr ? T('Max. Puls', w.maxHr, 'BPM') : null, T('Kalorien', nf(w.kcal), 'kcal'), up >= 10 ? T('Anstieg', nf(up), 'm') : null, w.pausedSec >= 60 ? T('Pausen', hms(w.pausedSec)) : null),
     SplitRows(w), w.hr?.length > 5 ? PulseCurve(w) : sum(w.zoneSeconds) ? Panel(L2('Pulszonen'), ZoneBars(w.zoneSeconds)) : null,
-    ShoeOfWorkout(w), WorkoutFile(w),
+    ShoeOfWorkout(w), WorkoutFile(w), StravaOfWorkout(w),
     Btn('Training löschen', async () => { if (!await ask('Training löschen?', `${s.label} vom ${fDT(w.start)} verschwindet aus der Liste und aus der Statistik.`, 'Löschen', { danger: true })) return; Workouts.remove(w); Nav.back(); toast('Training gelöscht.'); }, { icon: 'delete_forever' })];
 }
 // ------------------------------------------------------------ Pausen-Uhr

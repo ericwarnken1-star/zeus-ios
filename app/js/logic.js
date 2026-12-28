@@ -103,11 +103,11 @@ const Workouts = {
     if (!save || this.secs(r) < 60) { this.info(save ? 'Training verworfen (kürzer als 1 Minute).' : 'Training verworfen.'); return; }
     this.save(this.make(r.start, r.now, r.sport, fallback && r.kcal < fallback / 2 ? fallback : r.kcal, r.hr.map(x => x.v), r.zoneSeconds, r.hr, 0, [], r.pausedMs));
   },
-  save(w, day = Date.now(), feed = true) { Badges.record('WORKOUT', day); XP.workout(workSecs(w) / 60, w.meters); this.list([...this.list.peek(), w].sort((a, b) => a.start - b.start).slice(-1500)); this.info('Training gespeichert.'); Cloud.uploadWorkout(w); if (feed) Social.postToFeed(w); },
+  save(w, day = Date.now(), feed = true) { Badges.record('WORKOUT', day); XP.workout(workSecs(w) / 60, w.meters); this.list([...this.list.peek(), w].sort((a, b) => a.start - b.start).slice(-1500)); this.info('Training gespeichert.'); Cloud.uploadWorkout(w); Strava.saved(w); if (feed) Social.postToFeed(w); },
   /** Von Hand nachgetragen: zählt für den Tag, an dem trainiert wurde. Ältere Trainings kommen nicht mehr in den Feed der Freunde. */
   addLate(w) { this.save(w, w.start, Date.now() - w.end < LateWorkout.FEED); this.info(''); },
   importMany(l) { const have = this.list.peek(), seen = new Set(), fresh = l.filter(n => { const k = Math.trunc(n.start / 60000); if (seen.has(k) || have.some(w => Math.abs(w.start - n.start) < 60000)) return false; seen.add(k); return true; }); if (fresh.length) { this.list([...have, ...fresh].sort((a, b) => a.start - b.start).slice(-1500)); fresh.forEach(w => Cloud.uploadWorkout(w)); } return fresh.length; },
-  remove(w) { this.list(this.list.peek().filter(x => x.start !== w.start)); if (w.manual) Cloud.deleteWorkout(w); },
+  remove(w) { Strava.forget(w); this.list(this.list.peek().filter(x => x.start !== w.start)); if (w.manual) Cloud.deleteWorkout(w); },
 };
 /** Trainingszeit ohne Pausen */
 const workSecs = w => Math.trunc((w.end - w.start) / 1000) - (w.pausedSec || 0), durMin = w => Math.trunc(workSecs(w) / 60);
