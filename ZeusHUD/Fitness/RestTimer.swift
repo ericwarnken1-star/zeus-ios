@@ -91,9 +91,9 @@ struct RestCard: View {
                     .accessibilityElement(children: .combine)
                     ValueBar(fraction: Double(rest.left) / Double(max(1, rest.total)), color: pal.accent, height: 6)
                     HStack(spacing: 10) {
-                        Button("− 15 s") { rest.add(-15) }.buttonStyle(HUDButtonStyle()).accessibilityLabel("15 Sekunden kürzer")
-                        Button("+ 15 s") { rest.add(15) }.buttonStyle(HUDButtonStyle()).accessibilityLabel("15 Sekunden länger")
-                        Button("Überspringen") { rest.stop() }.buttonStyle(HUDButtonStyle())
+                        Button("− 15 s") { rest.add(-15) }.buttonStyle(HUDButtonStyle()).frame(width: 92).accessibilityLabel("15 Sekunden kürzer")
+                        Button("+ 15 s") { rest.add(15) }.buttonStyle(HUDButtonStyle()).frame(width: 92).accessibilityLabel("15 Sekunden länger")
+                        Button("Überspringen") { rest.stop() }.buttonStyle(HUDButtonStyle()).lineLimit(1)
                     }
                 }
             }

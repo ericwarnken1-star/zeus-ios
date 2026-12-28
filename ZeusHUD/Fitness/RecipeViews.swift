@@ -105,7 +105,7 @@ private struct RecipeCard: View {
     @Environment(\.palette) private var pal
 
     private var info: String {
-        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal).formatted()) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
+        [persons(recipe.serves), recipe.minutes > 0 ? "\(recipe.minutes) min" : nil, recipe.kcal > 0 ? "\(Int(recipe.kcal.rounded()).formatted()) kcal je Person" : nil].compactMap { $0 }.joined(separator: " · ")
     }
 
     var body: some View {
@@ -146,7 +146,7 @@ private struct RecipeCard: View {
     /// Eine Portion ins Tagebuch
     private func eat(_ r: Recipe) {
         let n = NutritionStore.shared, meal = FoodEntry.Meal.now(), e = n.enter(Everyday.portion(r), meal: meal, day: Date())
-        Router.shared.flash("\(r.title) eingetragen: \(meal.label), \(Int(r.kcal).formatted()) kcal") { n.remove(e) }
+        Router.shared.flash("\(r.title) eingetragen: \(meal.label), \(Int(r.kcal.rounded()).formatted()) kcal") { n.remove(e) }
     }
 
     @ViewBuilder private var details: some View {

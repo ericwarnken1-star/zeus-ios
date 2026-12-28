@@ -23,7 +23,7 @@ struct DoctorPart: Identifiable {
     let rows: [[String]]
 
     static let day: DateFormatter = { let d = DateFormatter(); d.locale = german; d.dateFormat = "dd.MM.yyyy"; return d }()
-    private static func n(_ k: Int, _ one: String, _ many: String) -> String { "\(k) \(k == 1 ? one : many)" }
+    private static func n(_ k: Int, _ one: String, _ many: String) -> String { "\(k.formatted(.number.locale(german))) \(k == 1 ? one : many)" }
 
     /// Nur Abschnitte, zu denen es etwas gibt
     @MainActor

@@ -882,7 +882,7 @@ struct WidgetTile: View {
             if let h = scores.sleepHours { big(comma1(h), "Std." + (Pro.shared.isPro ? (scores.sleepScore.map { " · Score \($0)" } ?? "") : "")) } else { small("Noch keine Nacht") }
         case .gegessen:
             let t = n.totals(on: Date()), g = TuneStore.shared.goals()
-            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal).formatted())") {
+            ringRow(t.kcal / max(1, g.kcal), Int(t.kcal.rounded()).formatted(), size == .small ? "kcal" : "von \(Int(g.kcal.rounded()).formatted())") {
                 VStack(spacing: 9) {
                     MacroBar(label: "Eiweiß", value: t.protein, goal: g.protein, color: Hue.protein, dim: Palette.onGlass)
                     MacroBar(label: "Kohlenhydrate", value: t.carbs, goal: g.carbs, color: Hue.carbs, dim: Palette.onGlass)

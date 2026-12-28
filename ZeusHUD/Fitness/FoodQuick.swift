@@ -29,10 +29,10 @@ struct EditFoodView: View {
                         Button("Abbrechen") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 130)
                     }
                     Text(food.name).font(HUDFont.body(18, bold: true)).foregroundColor(pal.accent)
-                    Text("Pro 100 g: \(Int(food.kcal100)) kcal").font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                    Text("Pro 100 g: \(Int(food.kcal100.rounded())) kcal").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                     HStack {
                         TextField("Gramm", text: $text).keyboardType(.decimalPad).textFieldStyle(HUDFieldStyle()).frame(width: 110)
-                        Text("g  =  \(Int(food.kcal100 * min(g, 9_999) / 100).formatted()) kcal").font(HUDFont.display(17)).foregroundColor(Palette.text)
+                        Text("g  =  \(Int((food.kcal100 * min(g, 9_999) / 100).rounded()).formatted()) kcal").font(HUDFont.display(17)).foregroundColor(Palette.text)
                     }
                     HStack(spacing: 8) {
                         Button("−10 g") { set(g - 10) }.disabled(g <= 10)

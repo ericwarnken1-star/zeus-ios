@@ -363,7 +363,7 @@ enum CoachContext {
             // Fehlt etwas, soll der Coach nicht „0 Stunden geschlafen“ daraus machen
             let sleep = nights[day].map { String(format: "%.1f h Schlaf", $0) } ?? "Schlaf nicht gemessen"
             let kcal = n.totals(on: day).kcal
-            lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(sleep), " + (kcal > 0 ? "\(Int(kcal)) kcal gegessen" : "kein Essen eingetragen"))
+            lines.append("\(day.formatted(.dateTime.weekday(.abbreviated).day().month())): \(steps) Schritte, \(sleep), " + (kcal > 0 ? "\(Int(kcal.rounded())) kcal gegessen" : "kein Essen eingetragen"))
         }
         out.append("Letzte 7 Tage:\n" + lines.joined(separator: "\n"))
         let recent = WorkoutLog.all().filter { $0.start > cal.startOfDay(for: Date()).addingTimeInterval(-14 * 86_400) }
