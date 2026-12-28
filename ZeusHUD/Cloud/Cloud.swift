@@ -193,7 +193,7 @@ final class Cloud: ObservableObject {
     @Published var waiting: Waiting?
 
     /// Ohne diese Angabe führt der Link in der E-Mail auf eine Seite, die es nicht gibt
-    private static let confirmed = "?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fbestaetigt.html"
+    private static let confirmed = "?redirect_to=https%3A%2F%2Fdigifit-app.github.io%2Fbestaetigt.html"
 
     func signUp(email: String, password: String) async {
         await run {
@@ -239,7 +239,7 @@ final class Cloud: ObservableObject {
     /// „Passwort vergessen“: Supabase schickt einen Link zum Zurücksetzen
     func resetPassword(email: String) async {
         await run {
-            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fericwarnken1-star.github.io%2Fzeus-ios%2Fpasswort.html", method: "POST", body: self.json(["email": Self.trim(email)]), auth: false)
+            _ = try await self.request("/auth/v1/recover?redirect_to=https%3A%2F%2Fdigifit-app.github.io%2Fpasswort.html", method: "POST", body: self.json(["email": Self.trim(email)]), auth: false)
             self.status = "Wenn es ein Konto mit dieser E-Mail gibt, kommt gleich ein Link zum Zurücksetzen des Passworts."
         }
     }
