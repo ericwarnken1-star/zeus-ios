@@ -48,6 +48,8 @@ struct ContentView: View {
                     AlarmPanel()
                     SectionTitle(text: "Smart-Wecker").id("anleitung-smartwecker")
                     SmartWakePanel()
+                    SectionTitle(text: "Nachtschutz").id("anleitung-nachtschutz")
+                    NightLockPanel()
                     SectionTitle(text: "Zifferblätter").id("anleitung-zifferblatt")
                     FacesPanel()
                     SectionTitle(text: "Erinnerungen & Messung")

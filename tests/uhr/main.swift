@@ -91,4 +91,32 @@ do {
     c.fromWatch(info(1, false)); let k = sent.count; c.tap(0); eq(sent.count, k, "nicht erlaubt")
     c.offline(); eq(s, FaceState(), "getrennt"); c.ask(); go(8); eq(s.note, .noAnswer, "antwortet nicht"); on = false; c.ask(); eq(sent.count, k + 1, "offline fragt nicht")
 }
-print(bad == 0 ? "Zifferblätter und Smart-Wecker: \(all) Prüfungen in Ordnung" : "\(bad) von \(all) falsch"); exit(bad == 0 ? 0 : 1)
+// Nachtschutz
+for c in load("nachtschutz.json") as! [[String: Any]] {
+    var at = Date(), out: [String] = [], saved = NightState()
+    let l = NightLock(), hex: ([UInt8]) -> String = { $0.map { String(format: "%02x", $0) }.joined() }
+    func bytes(_ s: String) -> [UInt8] { let h = Array(s); return stride(from: 0, to: h.count, by: 2).map { UInt8(String(h[$0...$0 + 1]), radix: 16)! } }
+    l.now = { at }; l.calendar = { berlin }; l.write = { out.append("\($0):\(hex($1))") }; l.switchFace = { out.append("face:\($0)") }; l.save = { saved = $0 }
+    for (i, s) in (c["steps"] as! [[String: Any]]).enumerated() {
+        at = day(s.s("t")); out = []
+        switch s.s("do") {
+        case "connected": l.connected()
+        case "on": l.turn(true)
+        case "off": l.turn(false)
+        case "times": l.times(s.i("from"), s.i("to"))
+        case "sent": l.sent(s.i("type"), bytes(s.s("data")))
+        case "face": l.faces(s.i("slot"), canSwitch: s["no"] == nil)
+        case "chosen": l.faceChosen(s.i("slot"))
+        case "config": l.config(Dictionary(uniqueKeysWithValues: (s["config"] as! [String: String]).map { (Int($0)!, bytes($1)) }))
+        default: eq(s.s("do"), "", "unbekannt")
+        }
+        eq(out, s["want"] as! [String], "\(c.s("name")), Schritt \(i)")
+        if let f = s["fixes"] as? [String] { eq(l.recent(), f, "\(c.s("name")), Schritt \(i), Anzeige") }
+        eq(try! JSONDecoder().decode(NightState.self, from: JSONEncoder().encode(l.state)), l.state, "speichern")
+        if !l.state.base.isEmpty { eq(saved, l.state, "gesichert") }
+    }
+}
+eq(NightLock.labels.keys.map(NightLock.key).sorted(), [24, 34, 37, 40, 43, 76, 123], "Schlüssel"); eq(NightLock.type(123), 122, "Schlüssel"); eq(NightLock.type(1), nil, "Schlüssel")
+eq(NightLock.clean(36, [1, 2, 3, 4, 5, 6, 7], { _ in false })?.count, 5, "kurz"); eq(NightLock.clean(78, [0, 0, 0, 0, 0, 0], { _ in false }), nil, "kann die Uhr nicht"); eq(NightLock.clean(26, [9, 1], { _ in false }), [0, 1], "Format")
+
+print(bad == 0 ? "Zifferblätter, Smart-Wecker und Nachtschutz: \(all) Prüfungen in Ordnung" : "\(bad) von \(all) falsch"); exit(bad == 0 ? 0 : 1)
