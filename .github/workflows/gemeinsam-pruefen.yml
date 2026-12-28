@@ -106,6 +106,9 @@ jobs:
       - name: Trainings zu Strava
         if: '!cancelled()'
         run: tests/strava/pruefen.sh
+      - name: Stress und Funktionen der Uhr
+        if: '!cancelled()'
+        run: tests/stress/pruefen.sh
       - name: Zifferblätter und Smart-Wecker
         if: '!cancelled()'
         run: tests/uhr/pruefen.sh

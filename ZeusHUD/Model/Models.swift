@@ -68,6 +68,14 @@ struct HistoryData: Codable {
     var steps: [StepBlock] = []
     var sleep: [SleepSegment] = []
 
+    /// Liefert die Uhr überhaupt Stress? Manche schicken keinen (bei der Zeus 2.0 kam bisher keiner an), dann bliebe die Kachel immer auf „--“.
+    /// Ja, sobald live ein Wert kam oder in den letzten 7 Tagen einer gespeichert wurde. Regel gleich auf Android, iPhone und Web.
+    func hasStress(live: Int?, now: Date = Date()) -> Bool {
+        if live != nil { return true }
+        guard let last = stress.last else { return false }
+        return last.t > now.addingTimeInterval(-7 * 86400)
+    }
+
     /// Schritte eines Tages. Von hinten gezählt: die Liste ist nach Zeit sortiert und kann Jahre lang sein.
     func steps(on day: Date) -> Int {
         let from = Calendar.current.startOfDay(for: day), to = Calendar.current.date(byAdding: .day, value: 1, to: from) ?? .distantFuture
