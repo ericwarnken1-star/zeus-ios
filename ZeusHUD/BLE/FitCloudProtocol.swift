@@ -29,6 +29,8 @@ enum FC {
         static let dndW: UInt8 = 76, sdk: UInt8 = 80, cfgPush: UInt8 = 81, alarmPush: UInt8 = 109
         static let findPhoneStop: UInt8 = 124, battPush: UInt8 = 172, findWatchStop: UInt8 = 224
         static let rhr: UInt8 = 225, rhrR: UInt8 = 226
+        // Zifferblätter: abfragen, Antwort, umschalten. event: auf der Uhr wurde etwas geändert
+        static let faces: UInt8 = 82, facesR: UInt8 = 83, faceSet: UInt8 = 112, event: UInt8 = 202
         // SYNC
         static let syncReq: UInt8 = 1, syncStart: UInt8 = 7, syncFin: UInt8 = 8, syncAck: UInt8 = 32
         static let today: UInt8 = 33, todayR: UInt8 = 34, realtime: UInt8 = 35, realtimeR: UInt8 = 36

@@ -1,0 +1,166 @@
+[
+ {
+  "name": "Vier Plätze, Umschalten erlaubt, ohne Module",
+  "hex": "0001000204b10001010203040004b0000101000004b1000101000004b20001010010140000020a00",
+  "multi": true,
+  "switch": true,
+  "newUi": false,
+  "longNo": false,
+  "current": 1,
+  "currentNo": 1201,
+  "faces": [
+   [
+    0,
+    1200,
+    1,
+    0
+   ],
+   [
+    1,
+    1201,
+    1,
+    0
+   ],
+   [
+    2,
+    1202,
+    1,
+    0
+   ],
+   [
+    3,
+    5120,
+    2,
+    16
+   ]
+  ],
+  "canSwitch": true,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 320
+ },
+ {
+  "name": "Neue Oberfläche, lange Nummer, Module, leerer Platz",
+  "hex": "000100020001020201020303000005000102018185000000000010ffffff000000100001020708020002000000000001030000000000",
+  "multi": true,
+  "switch": true,
+  "newUi": true,
+  "longNo": false,
+  "current": 2,
+  "currentNo": 131073,
+  "faces": [
+   [
+    0,
+    5,
+    1,
+    0
+   ],
+   [
+    2,
+    131073,
+    7,
+    16
+   ]
+  ],
+  "canSwitch": true,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 256
+ },
+ {
+  "name": "Platz des aktuellen ist leer",
+  "hex": "0001000204b00001010203020004b00001010010ffff00000000",
+  "multi": true,
+  "switch": true,
+  "newUi": false,
+  "longNo": false,
+  "current": -1,
+  "currentNo": 1200,
+  "faces": [
+   [
+    0,
+    1200,
+    1,
+    0
+   ]
+  ],
+  "canSwitch": false,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 0
+ },
+ {
+  "name": "Mehrere Plätze, Umschalten nicht erlaubt",
+  "hex": "0001000204b10003010203020004b00001010004b1000101",
+  "multi": true,
+  "switch": false,
+  "newUi": false,
+  "longNo": false,
+  "current": 1,
+  "currentNo": 1201,
+  "faces": [
+   [
+    0,
+    1200,
+    1,
+    0
+   ],
+   [
+    1,
+    1201,
+    1,
+    0
+   ]
+  ],
+  "canSwitch": false,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 0
+ },
+ {
+  "name": "Nur ein Zifferblatt, lange Nummer",
+  "hex": "0001000204b10105010203",
+  "multi": false,
+  "switch": false,
+  "newUi": false,
+  "longNo": true,
+  "current": -1,
+  "currentNo": 66737,
+  "faces": [],
+  "canSwitch": false,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 0
+ },
+ {
+  "name": "Antwort hört mittendrin auf",
+  "hex": "0001000204b00000010203050004b0000101000004b100",
+  "multi": true,
+  "switch": true,
+  "newUi": false,
+  "longNo": false,
+  "current": 0,
+  "currentNo": 1200,
+  "faces": [
+   [
+    0,
+    1200,
+    1,
+    0
+   ]
+  ],
+  "canSwitch": false,
+  "lcd": 1,
+  "tool": "2.3",
+  "kb": 0
+ },
+ {
+  "name": "Zu kurz",
+  "hex": "00010002000300040102",
+  "multi": true,
+  "switch": true,
+  "newUi": false,
+  "longNo": false,
+  "none": true
+ }
+]

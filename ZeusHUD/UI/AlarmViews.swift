@@ -14,6 +14,8 @@ struct AlarmPanel: View {
     @Environment(\.palette) private var pal
     @State private var edit: WatchAlarm?
     @State private var fresh = false
+    /// Die Sicherung vom Smart-Wecker verwaltet DigiFit selbst
+    @ObservedObject private var smart = SmartAlarm.shared
 
     var body: some View {
         Panel {
@@ -24,7 +26,13 @@ struct AlarmPanel: View {
                 }
                 ForEach(w.alarms) { a in
                     if a.id != w.alarms.first?.id { Divider() }
-                    HStack {
+                    if a.repeatMask == 0, a.hour * 60 + a.minute == smart.plan.backup {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text(a.timeText).font(HUDFont.display(24)).monospacedDigit().foregroundColor(Palette.dim)
+                            Text("Sicherung vom Smart-Wecker").font(HUDFont.body(14)).foregroundColor(Palette.dim)
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 48, alignment: .leading).accessibilityElement(children: .combine)
+                    } else { HStack {
                         Button { edit = a } label: {
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(a.timeText).font(HUDFont.display(24)).monospacedDigit().foregroundColor(a.enabled ? Palette.text : Palette.dim)
@@ -37,7 +45,7 @@ struct AlarmPanel: View {
                             w.setAlarms(w.alarms.map { var x = $0; if x.id == a.id { x.enabled = on }; return x })
                         }))
                         .labelsHidden().tint(Palette.green)
-                    }
+                    } }
                 }
                 if w.alarmNote != .none {
                     Text(w.alarmNote.text).font(HUDFont.body(14))

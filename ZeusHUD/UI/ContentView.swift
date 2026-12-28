@@ -44,6 +44,10 @@ struct ContentView: View {
                     health
                     SectionTitle(text: "Wecker").id("anleitung-wecker")
                     AlarmPanel()
+                    SectionTitle(text: "Smart-Wecker").id("anleitung-smartwecker")
+                    SmartWakePanel()
+                    SectionTitle(text: "Zifferblätter").id("anleitung-zifferblatt")
+                    FacesPanel()
                     SectionTitle(text: "Erinnerungen & Messung")
                     reminders
                     AskCard(symbol: SettingsArea.setHinweise.symbol, color: SettingsArea.setHinweise.color, text: "Mitteilungen einstellen") { Router.shared.open(.setHinweise) }
