@@ -185,7 +185,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .plan: return "trainingsplan couch 5k gym einsteiger wochenplan fertige pläne"
         case .geraete: return "foto fitnessgerät übungen gym kamera"
         case .atmen: return "entspannen meditation stress ruhe"
-        case .routen: return "verzeichnis teilen bewerten rekord bestenliste strecke nachlaufen"
+        case .routen: return "verzeichnis teilen bewerten rekord bestenliste strecke nachlaufen zeichnen"
         case .entdecken: return "suche arzt ärzte zahnarzt physio physiotherapie fitnessstudio sport verein hobby hobbys aktivitäten ausflug freizeit in der nähe umkreis merkliste wunschliste möchte ich machen ideen kurs yoga klettern schwimmbad"
         case .essen: return "kalorien lebensmittel barcode mahlzeit eintragen kcal scannen"
         case .essenSprache: return "sprache sprechen sagen diktieren mikrofon stimme kalorien lebensmittel mahlzeit eintragen satz"

@@ -328,14 +328,16 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             if let won { text += "\n" + won }
             if let save = self.onSaved { if done { save() } else { text += "\nPlan-Einheit noch nicht erledigt (zu kurz)." } }
             if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
-                if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
+                if fr.own == true { text += "\n„\(fr.title)“: \(durationText(att.seconds)) vom Start bis zum Ziel" }
+                else if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
             } else if self.followRoute != nil {
                 text += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
             }
             Cloud.shared.uploadWorkout(kind: k.id, start: s, end: end, kcal: energy,
                                        avgHR: avg.map(Int.init), maxHR: hrs.max().map(Int.init), meters: dist, seconds: secs)
             Records.shared.noteRun(meters: dist, seconds: secs, splits: self.splits)
-            Cloud.shared.postToFeed(sport: k.id, title: self.followRoute?.title ?? k.name, start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: avg)
+            Cloud.shared.postToFeed(sport: k.id, title: self.followRoute.flatMap { $0.own == true ? nil : $0.title } ?? k.name,   // der Name einer eigenen Route bleibt privat
+                                      start: s, seconds: Int(secs), meters: dist, kcal: energy, avgHR: avg)
             XP.shared.workout(minutes: secs / 60, meters: dist)
             self.result = text
             do {
@@ -492,6 +494,7 @@ struct RunView: View {
     @State private var left = 0
     @State private var counting: Task<Void, Never>?
     @State private var sharing = false
+    @State private var ownOpen = false
     @AppStorage(RadarStatus.key) private var radar = true
 
     var body: some View {
@@ -504,7 +507,7 @@ struct RunView: View {
                         Spacer()
                         Button(run.running ? "Minimieren" : "Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: run.running ? 130 : 100)
                     }
-                    if let f = follow { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
+                    if let f = route { Text("\(f.icon) \(f.title)").font(HUDFont.mono(11)).foregroundColor(pal.accent) }
                     RouteMap(route: run.route, color: UIColor(pal.accent), guide: guide, radar: radar, ghost: ghost)
                         .frame(height: 260)
                         .clipShape(ChamferShape())
@@ -523,7 +526,10 @@ struct RunView: View {
                     }
                     if run.authDenied { Text("Standort ist für die App aus. Bitte in Einstellungen › DigiFit › Standort „Beim Verwenden“ erlauben.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     if run.roughOnly { Text("„Genauer Standort“ ist für die App aus, so lässt sich keine Strecke messen. Bitte in Einstellungen › DigiFit › Standort einschalten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                    if !run.running && plan == nil && follow == nil { kindPicker }
+                    if !run.running && plan == nil && follow == nil {
+                        kindPicker
+                        OwnRoutesCard(open: $ownOpen)
+                    }
                     if !run.running { WeatherCard(sport: run.sport) }
                     if !run.running && plan?.intervals.isEmpty ?? true { RaceCard() }
                     options
@@ -538,18 +544,26 @@ struct RunView: View {
         }
         .onAppear {
             guard !run.running else { return }
-            run.intervals = []; run.onSaved = nil; run.followRoute = nil; run.followPoints = []
-            let wm = w
-            run.bpmSource = { [weak wm] in wm?.bpm }
-            run.weightKg = NutritionStore.shared.latestKg ?? 75
-            if let p = plan { run.intervals = p.intervals; run.sport = Sports.by(p.sport ?? "run"); run.onSaved = { Plans.shared.complete(p) } }
-            if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
+            prepare()
             if go && counting == nil { count() }
         }
         .onDisappear(perform: stopCount)
+        .ownRoutes($ownOpen) { prepare() }
+        .onChange(of: ownOpen) { if $0 { stopCount() } }   // sonst startet das Training, während man zeichnet
         .sheet(isPresented: $sharing) {
             ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }
+    }
+
+    /// Was diese Seite aufzeichnen soll. Auch nach der Rückkehr von den eigenen Routen, sonst zählte die letzte davon hier weiter.
+    private func prepare() {
+        guard !run.running else { return }
+        run.intervals = []; run.onSaved = nil; run.followRoute = nil; run.followPoints = []
+        let wm = w
+        run.bpmSource = { [weak wm] in wm?.bpm }
+        run.weightKg = NutritionStore.shared.latestKg ?? 75
+        if let p = plan { run.intervals = p.intervals; run.sport = Sports.by(p.sport ?? "run"); run.onSaved = { Plans.shared.complete(p) } }
+        if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
     }
 
     private func count() {
@@ -568,7 +582,9 @@ struct RunView: View {
     private func stopCount() { counting?.cancel(); left = 0 }
 
     /// Beim Rennen gegen sich selbst liegt die Strecke von damals auf der Karte
-    private var guide: [CLLocation] { followPoints.isEmpty && run.running ? run.raceLine : followPoints }
+    private var guide: [CLLocation] { !run.running || !followPoints.isEmpty ? followPoints : run.followPoints.isEmpty ? run.raceLine : run.followPoints }
+    /// Auch wenn man das laufende Training von einer anderen Stelle aus wieder öffnet
+    private var route: SharedRoute? { follow ?? (run.running ? run.followRoute : nil) }
     private var ghost: RacePoint? {
         guard run.running, let v = run.race, v.state == .race else { return nil }
         return v.ghost
