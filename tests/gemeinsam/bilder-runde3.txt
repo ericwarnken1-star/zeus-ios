@@ -16,3 +16,8 @@ routen-gps -screen run -zeus.design glas -scroll.y 400
 smart-wecker -screen smart-wecker -zeus.design glas
 smart-wecker-hell-gross -screen smart-wecker -zeus.design hell -zeus.bigText YES
 smart-klingelt -screen smart-klingelt -zeus.design glas
+support -screen support -zeus.design glas
+support-ki -screen support-ki -zeus.design glas
+support-ki-gross -screen support-ki -zeus.design hell -zeus.bigText YES
+support-neu -screen support-neu -zeus.design glas
+support-ticket -screen support-ticket -zeus.design cyber
