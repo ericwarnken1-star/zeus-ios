@@ -82,6 +82,9 @@ jobs:
       - name: Rezepte per Link, Ballaststoffe, Zucker und Salz
         if: '!cancelled()'
         run: tests/rezeptlink/pruefen.sh
+      - name: Körpermaße
+        if: '!cancelled()'
+        run: tests/koerper/pruefen.sh
       - name: Meine Bereiche und zusammengelegte Seiten
         if: '!cancelled()'
         run: tests/bereiche/pruefen.sh
