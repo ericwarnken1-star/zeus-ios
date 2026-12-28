@@ -33,6 +33,8 @@ final class WatchManager: NSObject, ObservableObject {
     @Published var bp: (sys: Int, dia: Int)?
     @Published var resp: Int?
     @Published var stress: Int?
+    /// Kennungen aus der Geräte-Info, siehe WatchFeatures. nil = noch nicht gemeldet (kommt erst nach dem Koppeln)
+    @Published var features: Set<Int>?
     @Published var steps: Int?
     /// Wann der Schrittstand zuletzt von der Uhr kam
     private(set) var stepsAt: Date?
@@ -220,7 +222,7 @@ final class WatchManager: NSObject, ObservableObject {
     func disconnect() {
         note { $0.dropped(Date(), cause: .user, active: self.appActive, battery: self.battery) }
         Notifier.shared.cancel("disc")
-        connectingSince = nil
+        connectingSince = nil; features = nil
         UserDefaults.standard.removeObject(forKey: savedIDKey)
         cleanup()
         if let p = peripheral { central.cancelPeripheralConnection(p) }
@@ -541,9 +543,12 @@ final class WatchManager: NSObject, ObservableObject {
             switch ty {
             case 17 where it.count >= 38:
                 devInfo = it
+                let on = WatchFeatures.read(it)
+                features = on
                 // Erst jetzt nach den Zifferblättern fragen: Die Geräte-Info sagt, wie die Antwort zu lesen ist
                 if loggedIn { faceControl.changed() }
-                addLog("Geräte-Info: Firmware \(it[26]).\(String(format: "%02d", it[27])), Puls \(feat(0)), SpO₂ \(feat(1)), Stress \(feat(13)), REM \(feat(523))")
+                addLog("Geräte-Info: Firmware \(it[26]).\(String(format: "%02d", it[27])), Puls \(feat(0)), SpO₂ \(feat(1)), Stress \(feat(13)), HRV \(feat(594)), REM \(feat(523))")
+                WatchFeatures.log(on).forEach { addLog($0) }
             case 36 where it.count >= 5:
                 hrMonOn = it[0] == 1
                 if it.count >= 7 { hrMonInterval = Int(it[5]) << 8 | Int(it[6]) }
