@@ -191,7 +191,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .essenSprache: return "sprache sprechen sagen diktieren mikrofon stimme kalorien lebensmittel mahlzeit eintragen satz"
         case .fotoEssen: return "kalorien schätzen ki foto mahlzeit"
         case .wasser: return "trinken wasser glas getränk"
-        case .ernaehrung: return "kalorien nährwerte fasten gewicht kcal eiweiß essen trinken wiegen eintragen abnehmen"
+        case .ernaehrung: return "kalorien nährwerte fasten gewicht kcal eiweiß essen trinken wiegen eintragen abnehmen körpermaße bauchumfang taille maßband fortschrittsfotos"
         case .ziele: return "kalorienziel wasserziel zielgewicht schrittziel"
         case .essensplan: return "wochenplan essen kochen rezepte ki vorschläge vorlieben allergie mag ich nicht"
         case .essensVorlieben: return "mag ich nicht allergie unverträglichkeit vegetarisch vegan"

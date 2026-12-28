@@ -172,7 +172,7 @@ struct TransferView: View {
                     TransferSave()
                     TransferLoad()
                     TransferUndo()
-                    Text("Nicht in der Datei sind deine Anmeldung, deine Einwilligungen, eigene KI-Schlüssel und die Verbindung zur Uhr. Melde dich auf dem neuen iPhone einfach neu an und verbinde die Uhr. Der Umzug geht von iPhone zu iPhone.")
+                    Text("Nicht in der Datei sind deine Anmeldung, deine Einwilligungen, eigene KI-Schlüssel, deine Fortschrittsfotos und die Verbindung zur Uhr. Fotos sicherst du vorher einzeln unter Essen › Körpermaße und Fotos. Melde dich auf dem neuen iPhone einfach neu an und verbinde die Uhr. Der Umzug geht von iPhone zu iPhone.")
                         .font(HUDFont.body(14)).foregroundColor(Palette.dim)
                 }
                 .padding(16).padding(.bottom, 60).frame(maxWidth: 560).frame(maxWidth: .infinity)

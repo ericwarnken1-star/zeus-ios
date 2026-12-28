@@ -40,7 +40,7 @@ enum TransferFile {
     private static let counted = [
         ("workouts.json", "Training", "Trainings"), ("foods.json", "Essens-Eintrag", "Essens-Einträge"), ("weights.json", "Gewichtswert", "Gewichtswerte"),
         ("bp-diary.json", "Blutdruck-Messung", "Blutdruck-Messungen"), ("labs.json", "Laborbefund", "Laborbefunde"), ("glucose.json", "Zuckerwert", "Zuckerwerte"),
-        ("meds.json", "Medikament", "Medikamente"), ("mood.json", "Stimmungs-Eintrag", "Stimmungs-Einträge"), ("recipes.json", "Rezept", "Rezepte"),
+        ("meds.json", "Medikament", "Medikamente"), ("mood.json", "Stimmungs-Eintrag", "Stimmungs-Einträge"), ("measures.json", "Tag mit Körpermaßen", "Tage mit Körpermaßen"), ("recipes.json", "Rezept", "Rezepte"),
     ]
 
     /// Nur einfache Namen, damit eine fremde Datei nichts außerhalb des App-Ordners schreibt

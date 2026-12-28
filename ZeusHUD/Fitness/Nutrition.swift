@@ -14,7 +14,15 @@ struct FoodEntry: Codable, Identifiable, Hashable {
     var carbs100: Double
     var fat100: Double
     var barcode: String?
+    // nil = unbekannt, auch bei allen älteren Einträgen
+    var fiber100: Double?
+    var sugar100: Double?
+    var salt100: Double?
 
+    var more: Nutrients {
+        get { Nutrients(fiber: fiber100, sugar: sugar100, salt: salt100) }
+        set { fiber100 = newValue.fiber; sugar100 = newValue.sugar; salt100 = newValue.salt }
+    }
     var kcal: Double { kcal100 * grams / 100 }
     var protein: Double { protein100 * grams / 100 }
     var carbs: Double { carbs100 * grams / 100 }
@@ -72,6 +80,8 @@ final class NutritionStore: ObservableObject {
         let f = foods(on: day)
         return (f.reduce(0) { $0 + $1.kcal }, f.reduce(0) { $0 + $1.protein }, f.reduce(0) { $0 + $1.carbs }, f.reduce(0) { $0 + $1.fat })
     }
+    /// Ballaststoffe, Zucker und Salz des Tages
+    func more(on day: Date) -> NutrientDay { NutrientDay(foods(on: day).map { NutrientDay.Item(name: $0.name, grams: $0.grams, more: $0.more) }) }
     /// Zuletzt gegessene Lebensmittel zum schnellen Wiederholen. Was es bei dieser Mahlzeit schon gab, steht zuerst.
     func recents(for meal: FoodEntry.Meal) -> [FoodEntry] {
         var seen = Set<String>(); var out: [FoodEntry] = []
@@ -93,7 +103,8 @@ final class NutritionStore: ObservableObject {
     private func time(_ day: Date) -> Date { cal.isDateInToday(day) ? Date() : cal.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day }
     /// Etwas aus der Suche, von der Prüfliste oder ein Rezept eintragen
     @discardableResult func enter(_ x: SpokenItem, meal: FoodEntry.Meal, day: Date) -> FoodEntry {
-        let e = FoodEntry(date: time(day), meal: meal, name: x.name, grams: x.grams, kcal100: x.kcal100, protein100: x.protein100, carbs100: x.carbs100, fat100: x.fat100, barcode: x.barcode)
+        var e = FoodEntry(date: time(day), meal: meal, name: x.name, grams: x.grams, kcal100: x.kcal100, protein100: x.protein100, carbs100: x.carbs100, fat100: x.fat100, barcode: x.barcode)
+        e.more = x.more
         add(e)
         return e
     }
@@ -103,6 +114,19 @@ final class NutritionStore: ObservableObject {
         foods[i].grams = grams
         let new = foods[i]
         health { await self.removeFromHealth(new.id); await self.writeFood(new) }
+    }
+    /// Fehlende Angaben nachtragen, bei allen Einträgen desselben Lebensmittels. Was schon da ist, bleibt. Liefert, wie es wieder zurückgeht.
+    func setMore(_ e: FoodEntry, _ x: Nutrients) -> () -> Void {
+        let old = foods.filter { $0.name == e.name && $0.kcal100 == e.kcal100 && !$0.more.all }
+        change(old.map { var n = $0; n.more = n.more.filled(x); return n })
+        return { [weak self] in self?.change(old) }
+    }
+    private func change(_ list: [FoodEntry]) {
+        let new = Dictionary(list.map { ($0.id, $0.more) }, uniquingKeysWith: { a, _ in a })
+        var all = foods, touched: [FoodEntry] = []
+        for i in all.indices { if let m = new[all[i].id] { all[i].more = m; touched.append(all[i]) } }
+        foods = all
+        health { for e in touched { await self.removeFromHealth(e.id); await self.writeFood(e) } }
     }
     private var lastHealth: Task<Void, Never>?
     /// Apple Health der Reihe nach, damit schnelles Eintragen, Ändern und Löschen keine doppelten Einträge hinterlässt
@@ -143,7 +167,8 @@ final class NutritionStore: ObservableObject {
     private func removeFromHealth(_ id: UUID) async {
         let pred = HKQuery.predicateForObjects(withMetadataKey: HKMetadataKeyExternalUUID, allowedValues: ["\(id)"])
         let types: [HKObjectType] = [HKCorrelationType(.food), HKQuantityType(.dietaryEnergyConsumed), HKQuantityType(.dietaryProtein),
-                                     HKQuantityType(.dietaryCarbohydrates), HKQuantityType(.dietaryFatTotal)]
+                                     HKQuantityType(.dietaryCarbohydrates), HKQuantityType(.dietaryFatTotal),
+                                     HKQuantityType(.dietaryFiber), HKQuantityType(.dietarySugar), HKQuantityType(.dietarySodium)]
         for t in types { _ = try? await HealthExporter.shared.store.deleteObjects(of: t, predicate: pred) }
     }
     /// Wasser für den gewählten Tag (heute: jetzt, sonst mittags an dem Tag)
@@ -196,8 +221,13 @@ final class NutritionStore: ObservableObject {
         func q(_ t: HKQuantityTypeIdentifier, _ u: HKUnit, _ v: Double) -> HKQuantitySample {
             HKQuantitySample(type: HKQuantityType(t), quantity: HKQuantity(unit: u, doubleValue: v), start: e.date, end: e.date, metadata: meta)
         }
-        let items: Set<HKSample> = [q(.dietaryEnergyConsumed, .kilocalorie(), e.kcal), q(.dietaryProtein, .gram(), e.protein),
+        var items: Set<HKSample> = [q(.dietaryEnergyConsumed, .kilocalorie(), e.kcal), q(.dietaryProtein, .gram(), e.protein),
                                     q(.dietaryCarbohydrates, .gram(), e.carbs), q(.dietaryFatTotal, .gram(), e.fat)]
+        // Nur was bekannt ist. Apple Health kennt Natrium statt Salz.
+        let more = e.more.times(e.grams / 100)
+        if let v = more.fiber { items.insert(q(.dietaryFiber, .gram(), v)) }
+        if let v = more.sugar { items.insert(q(.dietarySugar, .gram(), v)) }
+        if let v = more.salt { items.insert(q(.dietarySodium, .gram(), v / 2.5)) }
         let food = HKCorrelation(type: HKCorrelationType(.food), start: e.date, end: e.date, objects: items, metadata: meta)
         await save([food])
     }
@@ -218,6 +248,7 @@ final class NutritionStore: ObservableObject {
         var allergy: Allergy.Facts?
         /// Portion und Packung in Gramm oder Milliliter, 0 = unbekannt
         var serving = 0.0, pack = 0.0
+        var more = Nutrients()
     }
     private static let fields = "product_name,product_name_de,brands,nutriments,serving_quantity,product_quantity,\(Allergy.fields)"
 
@@ -256,19 +287,19 @@ final class NutritionStore: ObservableObject {
         var kcal = num(n, "energy-kcal_100g")
         if kcal == 0 { kcal = num(n, "energy_100g") / 4.184 }
         return Product(name: name, kcal: kcal, protein: num(n, "proteins_100g"), carbs: num(n, "carbohydrates_100g"), fat: num(n, "fat_100g"), barcode: barcode, allergy: Allergy.facts(p),
-                       serving: Everyday.size(num(p, "serving_quantity"), 1, 2000), pack: Everyday.size(num(p, "product_quantity"), 10, 5000))
+                       serving: Everyday.size(num(p, "serving_quantity"), 1, 2000), pack: Everyday.size(num(p, "product_quantity"), 10, 5000), more: Nutrients.product(n))
     }
 }
 
 extension OwnFood {
-    init(_ f: FoodEntry) { self.init(name: f.name, grams: f.grams, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode) }
-    init(_ x: SpokenItem) { self.init(name: x.name, grams: x.grams, kcal: x.kcal100, protein: x.protein100, carbs: x.carbs100, fat: x.fat100, barcode: x.barcode, step: x.step, unit: x.unit) }
+    init(_ f: FoodEntry) { self.init(name: f.name, grams: f.grams, kcal: f.kcal100, protein: f.protein100, carbs: f.carbs100, fat: f.fat100, barcode: f.barcode, more: f.more) }
+    init(_ x: SpokenItem) { self.init(name: x.name, grams: x.grams, kcal: x.kcal100, protein: x.protein100, carbs: x.carbs100, fat: x.fat100, barcode: x.barcode, step: x.step, unit: x.unit, more: x.more) }
 }
 
 extension SpokenItem {
     /// Ein Produkt von Open Food Facts mit seiner Portion, sonst 100 Gramm
     init(_ p: NutritionStore.Product) {
-        self = Everyday.item(OwnFood(name: p.name, grams: p.serving > 0 ? p.serving : 100, kcal: p.kcal, protein: p.protein, carbs: p.carbs, fat: p.fat, barcode: p.barcode), nil)
+        self = Everyday.item(OwnFood(name: p.name, grams: p.serving > 0 ? p.serving : 100, kcal: p.kcal, protein: p.protein, carbs: p.carbs, fat: p.fat, barcode: p.barcode, more: p.more), nil)
         serving = p.serving; pack = p.pack
     }
 }

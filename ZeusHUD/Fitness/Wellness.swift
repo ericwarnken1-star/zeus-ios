@@ -270,8 +270,21 @@ final class XP: ObservableObject {
 
     /// Level n braucht insgesamt 100·n·(n−1)/2 XP (1: 0, 2: 100, 3: 300, 4: 600 …)
     static func need(_ level: Int) -> Int { 100 * level * (level - 1) / 2 }
-    var level: Int { var l = 1; while points >= Self.need(l + 1) { l += 1 }; return l }
+    /// Chef-Konto (Admin im Backoffice): höchstes Level und alles frei. Nur Anzeige auf diesem iPhone, die echten XP zählen darunter normal weiter.
+    @Published private(set) var boss = UserDefaults.standard.bool(forKey: "pro.boss")
+    func setBoss(_ on: Bool) {
+        guard on != boss else { return }
+        boss = on
+        UserDefaults.standard.set(on, forKey: "pro.boss")
+    }
+    static let maxLevel = 100
+    var levelText: String { boss ? "MAX" : "\(level)" }
+    var pointsText: String { boss ? "∞ XP" : points.formatted(.number.locale(german)) + " XP" }
+    /// „Noch 120 XP bis Level 5“
+    var nextText: String { boss ? "Alles freigeschaltet, Chef" : "Noch \((Self.need(level + 1) - points).formatted(.number.locale(german))) XP bis Level \(level + 1)" }
+    var level: Int { if boss { return Self.maxLevel }; var l = 1; while points >= Self.need(l + 1) { l += 1 }; return l }
     var progress: Double {
+        if boss { return 1 }
         let a = Self.need(level), b = Self.need(level + 1)
         return Double(points - a) / Double(max(1, b - a))
     }
@@ -875,13 +888,13 @@ struct LevelView: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             HStack(alignment: .firstTextBaseline) {
-                                Text("Level \(xp.level)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
+                                Text("Level \(xp.levelText)").font(HUDFont.display(28, black: true)).foregroundColor(pal.accent)
                                 Text(xp.title).font(HUDFont.display(14)).foregroundColor(Palette.text)
                                 Spacer()
-                                Text("\(xp.points.formatted(.number.locale(german))) XP").font(HUDFont.mono(12)).foregroundColor(Palette.dim)
+                                Text(xp.pointsText).font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                             }
                             ProgressView(value: xp.progress).tint(pal.accent)
-                            Text("Noch \((XP.need(xp.level + 1) - xp.points).formatted(.number.locale(german))) XP bis Level \(xp.level + 1)").font(HUDFont.mono(10)).foregroundColor(Palette.dim)
+                            Text(xp.nextText).font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                             Text("XP gibt es für Trainings (2 pro Minute, 5 pro km), erreichte Schrittziele, Serien, Stimmungseinträge und Etappen.")
                                 .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         }

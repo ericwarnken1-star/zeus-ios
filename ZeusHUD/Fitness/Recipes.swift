@@ -14,6 +14,9 @@ struct Recipe: Codable, Equatable, Identifiable {
     var kcal = 0.0
     /// Nährwerte und Gewicht einer Portion, nil = unbekannt. Ältere gespeicherte Rezepte kennen das noch nicht.
     var protein: Double?, carbs: Double?, fat: Double?, grams: Double?
+    var fiber: Double?, sugar: Double?, salt: Double?
+    /// Von dieser Internetseite übernommen
+    var source: String?
     var serves: Int
     var onList = true
 
@@ -26,6 +29,11 @@ struct Recipe: Codable, Equatable, Identifiable {
     init(_ m: PlanMeal, people: Int, onList: Bool) {
         self.init(title: m.title, people: people, ingredients: m.ingredients, steps: m.steps, minutes: m.minutes, kcal: m.kcal, onList: onList)
         protein = m.protein; carbs = m.carbs; fat = m.fat; grams = m.grams
+    }
+
+    var more: Nutrients {
+        get { Nutrients(fiber: fiber, sugar: sugar, salt: salt) }
+        set { fiber = newValue.fiber; sugar = newValue.sugar; salt = newValue.salt }
     }
 
     /// Zutaten umgerechnet auf die gewählte Personenzahl

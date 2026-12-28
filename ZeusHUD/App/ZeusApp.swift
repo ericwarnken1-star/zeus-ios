@@ -172,6 +172,7 @@ enum Screenshots {
         case "start": IntroView(style: style.wrappedValue)
         case "koerper": BodyView()
         case "ziele": GoalsView()
+        case "masse": MeasuresView().environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "anleitungen": NavigationStack { GuidesView() }.environment(\.pageTint, Dest.anleitung.pageTint)
         case "geraete": DevicesView().environment(\.pageTint, Dest.waagen.pageTint)
         case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
@@ -217,6 +218,8 @@ enum Screenshots {
         case "rennen": RunView().clockVeil().onAppear { RunSession.shared.demoRace() }
         case "training-liste": WorkoutsView()
         case "training-seite": if let r = WorkoutDemo.run { WorkoutDetailView(workout: r) }
+        case "schuhe": ShoesView()
+        case "schuhe-neu": ShoeEditor(old: ShoeRack.shared.state.shoes.first)
         case "kraft": StrengthView()
         case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
         case "wecker": AlarmEditor(old: nil)
@@ -232,6 +235,7 @@ enum Screenshots {
         case "familie-anlegen": NavigationStack { FamilyView() }.environment(\.pageTint, Dest.familie.pageTint).onAppear { FamilyList.shared.demoOut() }
         case "familie-einkauf": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo() }
         case "familie-dabei": NavigationStack { TabbedPage(.einkauf) { _ in ShoppingView() } }.onAppear { MealPlans.shared.demo(); FamilyList.shared.demo(owner: false, mine: false) }
+        case "rezepte-link": NavigationStack { RecipesView(link: true) }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "rezepte": NavigationStack { RecipesView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "angebote": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { MealPlans.shared.demo(); Offers.shared.demo() }
         case "angebote-pruefen": NavigationStack { TabbedPage(.angebote) { _ in OffersView(choose: false) } }.onAppear { Offers.shared.demo(draft: true) }

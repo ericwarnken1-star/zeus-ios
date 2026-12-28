@@ -230,6 +230,7 @@ private struct AmountPanel: View {
             VStack(alignment: .leading, spacing: 12) {
                 Text(food.name).font(HUDFont.body(18, bold: true)).foregroundColor(pal.accent)
                 MealNote(text: food.water ? "Zählt zur Trinkmenge" : "Pro 100 \(ml): \(Int(food.kcal100.rounded())) kcal · E \(comma1(food.protein100)) g · K \(comma1(food.carbs100)) g · F \(comma1(food.fat100)) g", size: 13)
+                if !food.water { MealNote(text: food.more.text(), color: food.more.all ? Palette.dim : Palette.amber, size: 13) }
                 AllergyNote(facts: allergy)
                 ForEach(Array(stride(from: 0, to: l.count, by: 2)), id: \.self) { i in
                     HStack(spacing: 8) {
@@ -262,6 +263,7 @@ private struct ManualFood: View {
     @State private var protein = ""
     @State private var carbs = ""
     @State private var fat = ""
+    @State private var more = MoreInput()
 
     var body: some View {
         Panel {
@@ -270,11 +272,16 @@ private struct ManualFood: View {
                 Group {
                     HStack(spacing: 6) { TextField("kcal je 100 g", text: $kcal); TextField("Eiweiß g", text: $protein) }
                     HStack(spacing: 6) { TextField("Kohlenhydrate g", text: $carbs); TextField("Fett g", text: $fat) }
+                    MealNote(text: "Steht auch das auf der Packung? Sonst leer lassen.", size: 13).frame(maxWidth: .infinity, alignment: .leading)
+                    TextField("Ballaststoffe g", text: $more.fiber)
+                    HStack(spacing: 6) { TextField("Zucker g", text: $more.sugar); TextField("Salz g", text: $more.salt) }
                 }.keyboardType(.decimalPad)
                 Button("Weiter") {
                     guard let k = Double(kcal.replacingOccurrences(of: ",", with: ".")) else { Router.shared.flash("Bitte die Kalorien je 100 g eintragen"); return }
                     let n = title.trimmingCharacters(in: .whitespacesAndNewlines)
-                    done(SpokenItem(name: n.isEmpty ? "Eigenes Lebensmittel" : String(n.prefix(80)), grams: 100, kcal100: k, protein100: parseGrams(protein), carbs100: parseGrams(carbs), fat100: parseGrams(fat), barcode: barcode))
+                    var x = SpokenItem(name: n.isEmpty ? "Eigenes Lebensmittel" : String(n.prefix(80)), grams: 100, kcal100: k, protein100: parseGrams(protein), carbs100: parseGrams(carbs), fat100: parseGrams(fat), barcode: barcode)
+                    x.more = more.values
+                    done(x)
                 }
                 .buttonStyle(HUDButtonStyle(filled: true))
             }

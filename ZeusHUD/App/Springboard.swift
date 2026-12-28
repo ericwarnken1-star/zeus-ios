@@ -893,10 +893,10 @@ struct WidgetTile: View {
             Spacer(minLength: 0)
             big(liters(n.waterMl(on: Date())), "von \(liters(n.goals.waterMl)) l")
         case .level:
-            ringRow(xp.progress, "\(xp.level)", size == .small ? xp.title : "Level") {
+            ringRow(xp.progress, xp.levelText, size == .small ? xp.title : "Level") {
                 VStack(alignment: .leading, spacing: 3) {
                     Text(xp.title).font(HUDFont.ui(19, .bold)).foregroundColor(Palette.text)
-                    small("\(xp.points.formatted()) XP · noch \((XP.need(xp.level + 1) - xp.points).formatted()) bis Level \(xp.level + 1)")
+                    small(xp.boss ? "∞ XP" : "\(xp.points.formatted()) XP · noch \((XP.need(xp.level + 1) - xp.points).formatted()) bis Level \(xp.level + 1)")
                 }
             }
         case .abenteuer:

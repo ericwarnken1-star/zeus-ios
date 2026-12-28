@@ -28,6 +28,13 @@ enum WorkoutDemo {
             hr.append(Sample(t: start.addingTimeInterval(s), v: 118 + 44 * (1 - exp(-f * 7)) + 9 * sin(f * 21)))
         }
         WorkoutTraces.keep(kind: "run", start: start, hr: hr, route: route)
+        if ShoeRack.shared.state.shoes.isEmpty {
+            func ms(_ d: Date) -> Int64 { Int64(d.timeIntervalSince1970 * 1000) }
+            ShoeRack.shared.set(ShoeState(shoes: [
+                Shoe(id: "demo-a", name: "Pegasus 40", kind: "run", start: 548, limit: 700, uses: [ms(at(40, 8))], gone: nil),
+                Shoe(id: "demo-b", name: "Wanderschuhe Renegade", kind: "walk", start: 212, limit: 900, uses: [ms(at(40, 8))], gone: nil),
+                Shoe(id: "demo-c", name: "Ghost 13", kind: "run", start: 640, limit: 700, uses: [ms(at(200, 8))], gone: ms(at(41, 8)))]))
+        }
         if StrengthLog.shared.sets.isEmpty {
             for (back, kg) in [(9, 57.5), (4, 60.0)] {
                 for n in 0..<3 { StrengthLog.shared.restore(LiftSet(date: at(back, 19, 5 + n * 4), exercise: "bb_bench", kg: kg, reps: 10 + n % 2)) }
