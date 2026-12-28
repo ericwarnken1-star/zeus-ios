@@ -8,7 +8,7 @@ import UniformTypeIdentifiers
 enum Transfer {
     /// Einstellungen, die mitziehen (Anfang des Namens). Jede neue Einstellung gehört hierher oder in `stay`,
     /// das prüft `tests/umzug/schluessel.py`.
-    static let move = ["adv.", "xp.", "angebote.plz", "areas.off", "backup.auto", "bp.pdf.", "bp.remind.", "bp.toHealth", "cycle.on", "feed.share", "fluselo.", "glucose.hi", "glucose.lo", "glucose.mmol",
+    static let move = ["adv.", "xp.", "angebote.plz", "areas.off", "backup.auto", "bp.pdf.", "bp.remind.", "bp.toHealth", "clock.", "cycle.on", "feed.share", "fluselo.", "glucose.hi", "glucose.lo", "glucose.mmol",
                        "goal.steps", "home.bp", "home.werte", "menu.", "pantry.", "recents", "run.",
                        "zeus.age", "zeus.bigText", "zeus.contrast", "zeus.design", "zeus.fast.", "zeus.heartStyle", "zeus.n.", "zeus.onboarded", "zeus.plan", "zeus.sports.", "zeus.weight"]
     /// Bleibt auf dem alten iPhone: Anmeldung, Einwilligungen, eigene Schlüssel, Pro, gekoppelte Geräte, Merker dieses iPhones und Schalter der Prüf-Abläufe

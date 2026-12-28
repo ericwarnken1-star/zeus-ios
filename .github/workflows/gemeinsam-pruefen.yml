@@ -97,6 +97,9 @@ jobs:
       - name: Verbindung zur Uhr
         if: '!cancelled()'
         run: tests/verbindung/pruefen.sh
+      - name: Zifferblätter und Smart-Wecker
+        if: '!cancelled()'
+        run: tests/uhr/pruefen.sh
       - name: Umzug, jede Einstellung eingeordnet
         if: '!cancelled()'
         run: python3 tests/umzug/schluessel.py

@@ -175,7 +175,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .statistik: return "verlauf woche monat schritte schlaf puls diagramm"
         case .bericht: return "gesundheit hinweise auffällig zusammenfassung auswertung schlaf ruhepuls stress spo2 trend"
         case .level: return "xp punkte abenteuer virtuelle strecken alpen jakobsweg herz stile freischalten"
-        case .uhr: return "zeus verbinden bluetooth herz hud wecker benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress armband smartwatch"
+        case .uhr: return "zeus verbinden bluetooth herz hud wecker smart-wecker schlafphase zifferblatt zifferblätter watchface benachrichtigungen akku wetter live werte puls spo2 sauerstoff blutdruck stress armband smartwatch"
         case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu wandern spazieren gehen walken fahrrad"
         case .training: return "workout puls zonen sportart starten sport herzfrequenz"
         case .nachtragen: return "training vergessen eintragen manuell von hand nachträglich gestern workout hinzufügen"

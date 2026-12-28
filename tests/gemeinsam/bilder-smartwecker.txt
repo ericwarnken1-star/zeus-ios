@@ -1,0 +1,3 @@
+smart-wecker -screen smart-wecker -zeus.design glas
+smart-wecker-hell-gross -screen smart-wecker -zeus.design hell -zeus.bigText YES
+smart-klingelt -screen smart-klingelt -zeus.design glas
