@@ -1,0 +1,6 @@
+ablauf-karte -screen kraft-ablauf -zeus.design glas
+ablauf-lauf -screen kraft-lauf -zeus.design glas
+ablauf-lauf-gross -screen kraft-lauf -zeus.design cyber -zeus.bigText YES
+ablauf-lauf-hell -screen kraft-lauf -zeus.design hell -scroll.y 500
+ablauf-gps -screen gps-start -zeus.design hell
+ablauf-import -screen import -zeus.design hell -zeus.bigText YES

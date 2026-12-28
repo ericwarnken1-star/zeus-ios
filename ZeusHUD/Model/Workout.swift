@@ -215,7 +215,7 @@ enum WorkoutLog {
         save(list)
     }
 
-    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }); WorkoutTraces.remove(w) }
+    static func remove(_ w: LoggedWorkout) { save(all().filter { $0.id != w.id }); WorkoutTraces.remove(w); AutoImport.forget(w.start) }
 
     /// Mehrere auf einmal (Import, höchstens die letzten 2000). Beginnt schon eines keine Minute davor oder danach, ist es dasselbe Training.
     /// Gibt zurück, was wirklich neu war.

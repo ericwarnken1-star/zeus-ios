@@ -183,6 +183,12 @@ final class FamilyList: ObservableObject {
     }
     func check(_ x: FamilyItem) { change([FamilyOp(op: "done", id: x.id, done: !x.done)]) }
 
+    /// Schlüssel für den Vorrat: der eigene Eintrag dahinter, sonst der gemeinsame selbst
+    func stockKey(_ id: String) -> String {
+        guard let k = state.links.first(where: { $0.value.id == id })?.key else { return "fam:\(id)" }
+        return k.hasPrefix("e:") ? "own:" + k.dropFirst(2) : String(k.split(separator: ":", maxSplits: 2).last ?? "")
+    }
+
     /// Von der gemeinsamen Liste nehmen; liefert, wie es zurückgeht
     func remove(_ l: [FamilyItem]) -> () -> Void {
         let before = state, ids = Set(l.map(\.id)), links = before.links.filter { ids.contains($0.value.id) }, own = MealPlans.shared.shop.own

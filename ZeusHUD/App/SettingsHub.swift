@@ -503,10 +503,13 @@ extension SettingsArea {
                 }
             }
         }
+        let hinein = row(Pantry.autoTitle, "abhaken vorrat automatisch einkaufsliste") {
+            Following(Pantry.shared) { p in SetSwitch(Pantry.autoTitle, Pantry.autoHint, on: Binding(get: { p.auto }, set: { p.setAuto($0) })) }
+        }
         let ab = row("Erinnerung, bevor etwas abläuft", "vorrat mhd haltbarkeit") {
             Following(Pantry.shared) { p in SetLink("Erinnerung, bevor etwas abläuft", p.remindOn ? "An, um \(clock(p.remindMinute)) Uhr" : "Aus") { Router.shared.open(.setHinweise) } }
         }
-        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, ab])]
+        return [SettingsBlock(title: "Essensplan", items: [mag, billig, vor, sport, ziel]), SettingsBlock(title: "Einkaufen", items: [plz, familie, teilen, hinein, ab])]
     }
 
     private static func gesundheit() -> [SettingsBlock] {
@@ -565,8 +568,9 @@ extension SettingsArea {
         }
         let umzug = link("Umzug aufs neue iPhone", "handywechsel datei passwort übertragen backup", .umzug, "Alles in einer Datei, ohne Server")
         let holen = link("Import", "gpx tcx csv strava garmin komoot myfitnesspal", .importieren, "Strava, Garmin, Komoot, MyFitnessPal")
+        let selbst = row("Trainings und Gewicht aus anderen Apps", "apple health watch garmin withings waage automatisch import von selbst") { AutoImportSwitch() }
         let tabelle = row("Messwerte als Tabelle speichern", "export csv excel") { SetShare("Messwerte als Tabelle speichern", "CSV-Datei für Excel und andere Programme") { $0.exportCSV() } }
-        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen, tabelle])]
+        return [SettingsBlock(title: "Behalten", items: [auto, sicherung, umzug]), SettingsBlock(title: "Holen und weitergeben", items: [holen, selbst, tabelle])]
     }
 
     private static func app() -> [SettingsBlock] {

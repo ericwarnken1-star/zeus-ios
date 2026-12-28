@@ -36,7 +36,7 @@ private func length(_ s: Int) -> String { s % 60 == 0 || s >= 600 ? "\((s + 30) 
 /// Eine Einheit in einer Woche, zum Öffnen
 struct TrainDay: Identifiable, Hashable { let week: Int; let day: Int; var id: String { "\(week).\(day)" } }
 
-private struct HeroLine: View {
+struct HeroLine: View {
     let text: String
     var dim = false
     var body: some View {
@@ -217,7 +217,7 @@ struct TrainDayView: View {
         }
         .tuneHint($hint)
         .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
-        .fullScreenCover(item: $gps) { RunView(plan: $0).clockVeil().environmentObject(w).environment(\.palette, pal) }
+        .fullScreenCover(item: $gps) { RunView(plan: $0, go: true).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
         .alert("Es läuft schon ein Training", isPresented: $taken) { Button("OK", role: .cancel) {} } message: { Text("Beende es zuerst, dann kannst du diese Einheit starten.") }
     }

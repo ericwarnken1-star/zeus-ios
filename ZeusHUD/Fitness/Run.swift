@@ -31,7 +31,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private var timer: Timer?
     private var lastTick = Date()
     private var lastSplitAt: TimeInterval = 0
-    private var start: Date?
+    private(set) var start: Date?
     private let voice = AVSpeechSynthesizer()
     var bpmSource: () -> Int? = { nil }
     /// Intervalle aus einem Trainingsplan, z. B. [("Laufen", 60), ("Gehen", 90), …]
@@ -486,6 +486,11 @@ struct RunView: View {
     var plan: PlanSession?
     var follow: SharedRoute?
     var followPoints: [CLLocation] = []
+    /// Gleich mit dem Countdown anfangen, wenn man schon auf „Start“ getippt hat
+    var go = false
+    /// Sekunden bis zum Start, 0 = kein Countdown
+    @State private var left = 0
+    @State private var counting: Task<Void, Never>?
     @State private var sharing = false
     @AppStorage(RadarStatus.key) private var radar = true
 
@@ -526,8 +531,9 @@ struct RunView: View {
                 .padding(16)
             }
             .safeAreaInset(edge: .bottom) {
-                TrainDock(running: run.running, paused: run.paused, soFar: String(format: "%.2f km in ", locale: german, run.meters / 1000) + durationText(Int(run.elapsed)),
-                          start: { run.begin() }, pause: { run.togglePause() }, finish: { run.finish() }, discard: { run.discard() })
+                if left > 0 { CountdownBar(left: left, cancel: stopCount) { stopCount(); run.begin() } }
+                else { TrainDock(running: run.running, paused: run.paused, soFar: String(format: "%.2f km in ", locale: german, run.meters / 1000) + durationText(Int(run.elapsed)),
+                          start: count, pause: { run.togglePause() }, finish: { run.finish() }, discard: { run.discard() }) }
             }
         }
         .onAppear {
@@ -538,11 +544,28 @@ struct RunView: View {
             run.weightKg = NutritionStore.shared.latestKg ?? 75
             if let p = plan { run.intervals = p.intervals; run.sport = Sports.by(p.sport ?? "run"); run.onSaved = { Plans.shared.complete(p) } }
             if let f = follow { run.followRoute = f; run.followPoints = followPoints; run.sport = Sports.by(f.kind) }
+            if go && counting == nil { count() }
         }
+        .onDisappear(perform: stopCount)
         .sheet(isPresented: $sharing) {
             ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }
     }
+
+    private func count() {
+        guard !run.running, left == 0 else { return }
+        left = FlowRules.count
+        if Screenshots.active { return }
+        counting = Task { @MainActor in
+            while left > 0 {
+                try? await Task.sleep(nanoseconds: 1_000_000_000)
+                if Task.isCancelled { return }
+                left -= 1
+            }
+            run.begin()
+        }
+    }
+    private func stopCount() { counting?.cancel(); left = 0 }
 
     /// Beim Rennen gegen sich selbst liegt die Strecke von damals auf der Karte
     private var guide: [CLLocation] { followPoints.isEmpty && run.running ? run.raceLine : followPoints }

@@ -273,7 +273,7 @@ final class XP: ObservableObject {
     /// Chef-Konto (Admin im Backoffice): höchstes Level und alles frei. Nur Anzeige auf diesem iPhone, die echten XP zählen darunter normal weiter.
     @Published private(set) var boss = UserDefaults.standard.bool(forKey: "pro.boss")
     func setBoss(_ on: Bool) {
-        guard on != boss else { return }
+        guard on != boss, !Screenshots.active else { return }
         boss = on
         UserDefaults.standard.set(on, forKey: "pro.boss")
     }
