@@ -47,6 +47,7 @@ struct ZeusApp: App {
                         Task { await MealShare.shared.sync() }   // was zuletzt nicht rausging, nachholen
                         FamilyList.shared.syncIfOn()
                         Task { await AutoImport.shared.run() }
+                        Strava.shared.open()
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
                 }
@@ -230,6 +231,8 @@ enum Screenshots {
         case "gps-start": RunView(go: true).clockVeil()
         case "kraft-satz": LiftLogger(exercise: Catalog.exercise("bb_bench")).onAppear { RestTimer.shared.start() }
         case "wecker": AlarmEditor(old: nil)
+        case "smart-wecker": UhrNeuesDemo()
+        case "smart-klingelt": WakeView(reason: .pulse)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }

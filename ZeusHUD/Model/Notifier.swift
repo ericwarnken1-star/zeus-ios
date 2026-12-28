@@ -121,6 +121,7 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         let id = r.notification.request.identifier
         // Erst fertig melden, wenn das Abhaken gespeichert ist: iOS beendet die App sonst womöglich vorher
         if MedReminder.handles(id) { Task { @MainActor in await MedReminder.handle(r); done() }; return }
+        if SmartAlarm.handles(id) { Task { @MainActor in SmartAlarm.shared.answered(r.actionIdentifier); done() }; return }
         if id.hasPrefix(BPReminder.prefix), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
             Task { @MainActor in Router.shared.show(.blutdruck) }
         }
