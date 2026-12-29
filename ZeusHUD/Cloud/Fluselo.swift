@@ -18,6 +18,7 @@ struct FluseloLinkView: View {
             HUDBackground()
             GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.freunde)
                     GuideCard("fluselo")
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {

@@ -172,6 +172,7 @@ struct BPDiaryView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.wohl)
                     Button { camera = true } label: { Label("Messgerät fotografieren", systemImage: "camera.fill") }.buttonStyle(HUDButtonStyle(filled: true))
                     HStack(spacing: 10) {
                         PhotosPicker(selection: $picked, matching: .images) { Text("Aus Fotos") }.buttonStyle(HUDButtonStyle())

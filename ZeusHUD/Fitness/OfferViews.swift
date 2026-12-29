@@ -38,7 +38,7 @@ struct OffersView: View {
     @State private var picked: PhotosPickerItem?
 
     var body: some View {
-        MealPage(title: "Angebote") {
+        MealPage(title: "Angebote", photo: .essen) {
             if choose || offers.prefs.markets.isEmpty { MarketPicker { choose = false } }
             else if let d = offers.draft { DraftPanel(d: d) }
             else { overview }

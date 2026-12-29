@@ -202,6 +202,7 @@ struct PlanPicker: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PhotoSpace(.training)
                     PageHead {
                         HStack {
                             Text("Trainingspläne").font(HUDFont.title).foregroundColor(Palette.text)

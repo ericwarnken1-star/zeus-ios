@@ -112,7 +112,7 @@ struct TrainPlanView: View {
 
     private func page(_ p: TrainPlan) -> some View {
         let week = min(p.weeks - 1, chosen < 0 ? TrainRules.weekNow(p) : chosen), list = TrainRules.sessions(p, week), over = TrainRules.over(p)
-        return MealPage(title: "Trainingsplan") {
+        return MealPage(title: "Trainingsplan", photo: .training) {
             if train.busy == "plan" { planning }
             if !train.error.isEmpty { MealNote(text: train.error, color: Palette.amber, size: 15) }
             if over { MealNote(text: "Dieser Plan ist vorbei. Unten kannst du einen neuen erstellen.", color: Palette.green, size: 15) }
@@ -424,7 +424,7 @@ struct TrainPrefsView: View {
     private var age: Int { w.workout.age }
 
     var body: some View {
-        MealPage(title: train.plan == nil ? "Trainingsplan" : "Vorlieben") {
+        MealPage(title: train.plan == nil ? "Trainingsplan" : "Vorlieben", photo: .training) {
             goalPanel
             weekPanel
             placePanel

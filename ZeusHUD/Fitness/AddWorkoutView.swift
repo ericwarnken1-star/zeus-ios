@@ -77,6 +77,7 @@ struct AddWorkoutView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.training)
                     Text("Uhr vergessen oder ohne Handy trainiert? Sportart, Tag und Dauer reichen, dann zählt das Training überall mit.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.dim).padding(.horizontal, 4)
                     what

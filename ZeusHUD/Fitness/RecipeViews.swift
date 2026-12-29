@@ -14,7 +14,7 @@ struct RecipesView: View {
     init(link: Bool = false) { _way = State(initialValue: link ? .link : .ask) }
 
     var body: some View {
-        MealPage(title: "Rezepte") {
+        MealPage(title: "Rezepte", photo: .essen) {
             Segmented(options: [(Way.ask, "Von der KI"), (.link, "Per Link"), (.own, "Selbst")], selection: $way)
             switch way {
             case .ask: AskRecipe(done: added)

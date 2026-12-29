@@ -50,6 +50,7 @@ struct AddFoodView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.essen, bar: false)
                     HStack {
                         Text(choose ? "Essen hinzufügen" : meal.label).font(HUDFont.title).foregroundColor(Palette.text).minimumScaleFactor(0.7)
                         Spacer()
