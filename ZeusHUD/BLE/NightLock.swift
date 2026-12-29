@@ -15,6 +15,20 @@ struct NightState: Codable, Equatable {
     /// Zeitraum für „Beim Anheben einschalten“, bevor der Nachtschutz ihn geändert hat
     var wristBefore: [UInt8]?
     var fixes: [NightFix] = []
+
+    /// Was der Nachtschutz bei dieser Uhr wirklich schützt, als Sätze für die Karte. Es zählt nur, was die Uhr gemeldet hat.
+    /// `canSwitch`: Zifferblatt umschalten erlaubt, nil = noch nicht gemeldet
+    func cover(canSwitch: Bool?) -> [String] {
+        let yes = (canSwitch == true && face >= 0 ? ["Zifferblatt"] : []) + [78, 45, 36, 39, 42, 26, 122].filter { base[$0] != nil }.compactMap { NightLock.labels[$0] }
+        if yes.isEmpty { return ["Sobald deine Uhr ihre Einstellungen gemeldet hat, steht hier, was geschützt ist. Wecker gehören nicht dazu."] }
+        let no = (canSwitch == false ? ["Zifferblatt"] : []) + (base.isEmpty ? [] : [78, 122].filter { base[$0] == nil }.compactMap { NightLock.labels[$0] })
+        var out = ["Geschützt: \(yes.joined(separator: ", ")).",
+                   "Wecker gehören nicht dazu." + (no.isEmpty ? "" : " Bei deiner Uhr geht es nicht für: \(no.joined(separator: ", ")).")]
+        if let w = base[NightLock.wrist], w.count >= 5, w[0] == 0 || Array(w[1..<5]) == NightLock.span(to, min(from, 1439)) {
+            out.append("In dieser Zeit geht die Anzeige beim Anheben nicht an.")
+        }
+        return out
+    }
 }
 
 /// Nachtschutz: Was sich nachts auf der Uhr verstellt, stellt DigiFit zurück. Dazu geht die Anzeige nachts beim Anheben nicht an.
@@ -164,7 +178,7 @@ final class NightLock {
     }
 
     // MARK: Anheben
-    private static func span(_ a: Int, _ b: Int) -> [UInt8] { [UInt8(a >> 8), UInt8(a & 0xFF), UInt8(b >> 8), UInt8(b & 0xFF)] }
+    static func span(_ a: Int, _ b: Int) -> [UInt8] { [UInt8(a >> 8), UInt8(a & 0xFF), UInt8(b >> 8), UInt8(b & 0xFF)] }
     private var mine: [UInt8] { Self.span(state.to, min(state.from, 1439)) }
     private func with(_ v: [UInt8], _ span: [UInt8]) -> [UInt8] { v.count < 5 || span.count != 4 ? v : [v[0]] + span + v[5...] }
     private func wanted(_ v: [UInt8]) -> [UInt8] {

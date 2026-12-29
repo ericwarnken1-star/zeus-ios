@@ -124,18 +124,9 @@ enum WorkoutDetail {
     }
 }
 
-/// Übungen mit dem eigenen Körper zählen nach Wiederholungen, gehaltene nach Sekunden (stehen in reps), Ausdauergeräte gehören nicht ins Kraft-Logbuch.
-enum LiftKind: String { case kg, body, time, cardio }
-
+/// Die Arten stehen bei der Übung, siehe ExInfo
 enum LiftRules {
-    private static let timed: Set<String> = ["plank", "wallsit", "neckroll"]
-    private static let body: Set<String> = ["squat", "pushup", "lunge", "jumpingjack", "highknees", "glutebridge", "chairdip", "calfraise", "catcow", "mountain", "burpee",
-                                            "bench_dip", "bench_step", "pu_pull", "pu_hang", "dip_dip", "band_pull", "band_walk", "mat_crunch", "mat_superman", "hy_ext"]
-    private static let cardio: Set<String> = ["tm_walk", "tm_interval", "bike_steady", "bike_hiit", "row_steady", "ct_steady", "st_climb"]
-
-    static func kind(_ exercise: String) -> LiftKind {
-        timed.contains(exercise) ? .time : body.contains(exercise) ? .body : cardio.contains(exercise) ? .cardio : .kg
-    }
+    static func kind(_ exercise: String) -> LiftKind { ExInfo.kind(exercise) }
 
     /// Ein Satz ohne Datum: Gewicht und Wiederholungen oder Sekunden
     struct Work: Equatable { let kg: Double; let reps: Int; var rm1: Double { reps <= 1 ? kg : kg * (1 + Double(reps) / 30) } }

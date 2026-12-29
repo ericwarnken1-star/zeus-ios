@@ -201,6 +201,13 @@ final class TrainPlans: ObservableObject {
         }
     }
 
+    /// Eigene Änderung: `f` macht aus der alten Einheit eine neue, sie gilt in allen Wochen mit demselben Buchstaben
+    func edit(ab: Int, day: Int, _ f: (TrainSession) -> TrainSession) {
+        guard var p = plan else { return }
+        p.sessions = p.sessions.map { $0.ab == ab && $0.day == day ? f($0) : $0 }
+        setPlan(p)
+    }
+
     // MARK: Einheiten
 
     nonisolated static func key(_ p: TrainPlan, _ week: Int, _ day: Int) -> String { "kt\(p.id).\(week).\(day)" }
