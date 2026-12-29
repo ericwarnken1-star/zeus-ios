@@ -242,6 +242,8 @@ struct CoachTab: View {
         ZStack {
             HUDBackground()
             VStack(spacing: 10) {
+                // Im Gespräch zählt der Text, das Foto steht nur über der Begrüßung
+                if messages.isEmpty { PhotoSpace(.coach, bar: false) }
                 HStack {
                     TabHeader(title: "Coach", subtitle: "Dein KI-Trainer · Claude")
                     if !messages.isEmpty {
@@ -289,7 +291,7 @@ struct CoachTab: View {
     private var intro: some View {
         VStack(alignment: .leading, spacing: 10) {
             VStack(spacing: 6) {
-                CoachOrb()
+                if !PagePhoto.on { CoachOrb() }
                 Text(greeting).font(HUDFont.display(26)).foregroundColor(Palette.text)
                 Text("Dein Coach kennt deine Werte von Uhr, Apple Health, Training, Ernährung und Tagesform und schreibt dir Pläne und Tipps.")
                     .font(HUDFont.body(16)).foregroundColor(Palette.dim).multilineTextAlignment(.center)

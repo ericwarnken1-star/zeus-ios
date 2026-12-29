@@ -302,6 +302,7 @@ struct DevicesView: View {
             HUDBackground()
             GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.uhr)
                     HStack { Text("Geräte").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                     Text("Hier verbindest du Waagen und Pulsgurte mit Bluetooth. Schalte das Gerät ein und tippe auf „Geräte suchen“.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
