@@ -189,6 +189,7 @@ struct SocialView: View {
         ZStack {
             HUDBackground()
             VStack(spacing: 10) {
+                PhotoSpace(.freunde, compact: true)
                 Segmented(options: [(0, "Feed"), (1, "Challenges"), (2, "Live")], selection: $tab).padding(.horizontal, 16).padding(.top, 8)
                 if !cloud.loggedIn {
                     Panel {

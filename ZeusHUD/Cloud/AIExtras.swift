@@ -74,6 +74,7 @@ struct MealPhotoView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.essen, bar: false)
                     HStack {
                         Text("Foto-Schätzung").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()

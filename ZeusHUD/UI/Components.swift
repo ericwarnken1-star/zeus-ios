@@ -72,9 +72,16 @@ private struct BackgroundLayers: View {
 
 /// Seiten ohne Kopfleiste: Beim Scrollen läuft der Inhalt sonst quer durch Uhrzeit und Akku-Anzeige. Hier liegt oben noch einmal
 /// derselbe Hintergrund darüber, an derselben Stelle, darum sieht man ihn nicht, solange nichts darunter liegt.
+/// Auf einem Foto (`PhotoSpace`) erscheint er erst, wenn der Titel oben ankommt.
 struct ClockVeil: ViewModifier {
+    @State private var edge: CGFloat?
     func body(content: Content) -> some View {
-        content.overlay {
+        content.onPreferenceChange(PhotoEdgeKey.self) { e in
+            // Nur der Bereich rund um die Uhrzeit zählt, sonst zeichnet jedes Scrollen neu
+            let new = e.map { min(200, max(0, $0)) }
+            if new != edge { edge = new }
+        }
+        .overlay {
             GeometryReader { g in
                 let top = g.safeAreaInsets.top
                 if top > 0 {
@@ -85,6 +92,7 @@ struct ClockVeil: ViewModifier {
                                            startPoint: .top, endPoint: .bottom).frame(height: top)
                         }
                         .offset(y: -top)
+                        .opacity(edge.map { Double(min(1, max(0, (top + 40 - $0) / 30))) } ?? 1)
                 }
             }
             .allowsHitTesting(false).accessibilityHidden(true)

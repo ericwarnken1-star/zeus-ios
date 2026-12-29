@@ -37,6 +37,7 @@ struct FoodVoiceView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.essen, bar: false)
                     HStack {
                         Text("Essen ansagen").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()

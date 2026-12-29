@@ -502,6 +502,7 @@ struct FolderView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    PhotoSpace(PagePhoto(folder: folder))
                     TileGrid(items: areas.menu(folder.children)).padding(.top, 12)
                 }.padding(16)
             }

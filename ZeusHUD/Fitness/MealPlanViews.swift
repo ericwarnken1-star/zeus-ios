@@ -68,12 +68,13 @@ struct MealPlanCard: View {
 /// Seite mit Hintergrund und Titel
 struct MealPage<C: View>: View {
     let title: String
+    var photo: PagePhoto? = nil
     @ViewBuilder var content: C
     var body: some View {
         ZStack {
             HUDBackground()
             ScrollView {
-                VStack(alignment: .leading, spacing: 14) { PageHead { TabHeader(title: title) }; content }
+                VStack(alignment: .leading, spacing: 14) { PhotoSpace(photo); PageHead { TabHeader(title: title) }; content }
                     .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }
             .scrollDismissesKeyboard(.interactively)
@@ -123,7 +124,7 @@ struct MealPlanView: View {
     private func page(_ w: MealWeek) -> some View {
         let day = picked ?? MealPlans.todayIndex(w) ?? 0
         let meals = w.meals.filter { $0.day == day }
-        return MealPage(title: "Essensplan") {
+        return MealPage(title: "Essensplan", photo: .essen) {
             if plans.busy == "week" { PlanningNote() }
             if !plans.error.isEmpty { MealNote(text: plans.error, color: Palette.amber, size: 15) }
             strip(w, day)
@@ -295,7 +296,7 @@ struct MealPrefsView: View {
     @State private var startIn = 0
 
     var body: some View {
-        MealPage(title: plans.week == nil ? "Essensplan" : "Vorlieben") {
+        MealPage(title: plans.week == nil ? "Essensplan" : "Vorlieben", photo: .essen) {
             SectionTitle(text: "Was magst du?")
             MealNote(text: "Einmal tippen: mag ich. Zweimal: mag ich nicht. Dreimal: egal.", size: 15)
             ForEach(MealPlans.foods, id: \.0) { group($0.0, $0.1) }
@@ -456,7 +457,7 @@ struct ShoppingView: View {
 
     var body: some View {
         let shared = family.state.on, mine = family.state.mine
-        MealPage(title: "Einkaufsliste") {
+        MealPage(title: "Einkaufsliste", photo: .essen) {
             // Liegt die eigene Liste dabei, reicht die gemeinsame. Sonst lässt sich umschalten.
             if shared && !mine { Segmented(options: [(false, "Gemeinsam"), (true, "Nur meine")], selection: $onlyMine) }
             if shared && (mine || !onlyMine) {

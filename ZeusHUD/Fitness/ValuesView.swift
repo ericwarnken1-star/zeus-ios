@@ -24,6 +24,7 @@ struct ValuesView: View {
             HUDBackground()
             GuideScroll {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.wohl)
                     Segmented(options: [(0, "Übersicht"), (1, "Labor"), (2, "Zucker")], selection: $tab)
                     switch tab {
                     case 0: ValuesOverview(tab: $tab)

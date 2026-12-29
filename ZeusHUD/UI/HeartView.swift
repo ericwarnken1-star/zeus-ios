@@ -1,213 +1,89 @@
 import SwiftUI
-import SceneKit
 
-/// 3D-Herz (SceneKit), schlägt im Takt des Pulses. 8 Stile wie in der Web-App.
-struct HeartView: UIViewRepresentable {
-    let style: HeartStyle
-    let bpm: Int?
-
-    func makeCoordinator() -> HeartScene { HeartScene() }
-
-    func makeUIView(context: Context) -> SCNView {
-        let v = SCNView()
-        v.scene = context.coordinator.scene
-        v.backgroundColor = .clear
-        v.antialiasingMode = .multisampling4X
-        v.isPlaying = true
-        v.allowsCameraControl = false
-        v.preferredFramesPerSecond = 60
-        context.coordinator.fadeIn(v)
-        context.coordinator.apply(style)
-        context.coordinator.setBPM(bpm)
-        return v
-    }
-
-    func updateUIView(_ v: SCNView, context: Context) {
-        context.coordinator.apply(style)
-        context.coordinator.setBPM(bpm)
+/// Bilder aus dem Ordner `bilder`, einmal geladen und dann im Speicher
+enum Picture {
+    private static let cache = NSCache<NSString, UIImage>()
+    static func load(_ name: String) -> UIImage? {
+        if let i = cache.object(forKey: name as NSString) { return i }
+        guard let path = Bundle.main.path(forResource: name, ofType: "webp"), let raw = UIImage(contentsOfFile: path) else { return nil }
+        let i = raw.preparingForDisplay() ?? raw
+        cache.setObject(i, forKey: name as NSString)
+        return i
     }
 }
 
-final class HeartScene: NSObject, SCNSceneRendererDelegate {
-    let scene = SCNScene()
-    private let pivot = SCNNode()      // dreht sich langsam
-    private let beat = SCNNode()       // pulsiert
-    private let body = SCNNode()
-    private let wire = SCNNode()
-    private let ghost = SCNNode()
-    private let shards = SCNNode()
-    private var currentStyle: HeartStyle?
-    private var currentBPM = 0
-    private weak var view: SCNView?
-    private var frames = 0
-    private var shown = false
-    private var deadline = Date.distantPast
-
-    override init() {
-        super.init()
-        scene.background.contents = UIColor.clear
-
-        let cam = SCNNode(); cam.camera = SCNCamera(); cam.camera?.fieldOfView = 38
-        cam.position = SCNVector3(0, 0, 7.2)
-        cam.camera?.wantsHDR = true
-        // Feste Helligkeit: Die Automatik misst den durchsichtigen Hintergrund mit und macht das Herz nach und nach blass
-        cam.camera?.wantsExposureAdaptation = false
-        cam.camera?.bloomIntensity = 1.2
-        cam.camera?.bloomThreshold = 0.55
-        cam.camera?.bloomBlurRadius = 10
-        scene.rootNode.addChildNode(cam)
-
-        func light(_ type: SCNLight.LightType, _ color: UIColor, _ intensity: CGFloat, _ pos: SCNVector3) {
-            let n = SCNNode(); n.light = SCNLight(); n.light!.type = type; n.light!.color = color
-            n.light!.intensity = intensity; n.position = pos; n.look(at: SCNVector3Zero); scene.rootNode.addChildNode(n)
-        }
-        light(.ambient, UIColor(hex: 0x335566), 300, SCNVector3Zero)
-        light(.directional, .white, 1400, SCNVector3(3, 4, 6))
-        light(.omni, UIColor(hex: 0x29d9ff), 900, SCNVector3(-4, 2, -2))
-        light(.omni, UIColor(hex: 0xff1a8c), 700, SCNVector3(2, -3, 4))
-
-        let geo = Self.heartGeometry()
-        body.geometry = geo
-        wire.geometry = geo.copy() as? SCNGeometry
-        ghost.geometry = geo.copy() as? SCNGeometry
-        ghost.scale = SCNVector3(1.06, 1.06, 1.06)
-        beat.addChildNode(body); beat.addChildNode(wire); beat.addChildNode(ghost)
-        pivot.addChildNode(beat)
-        pivot.addChildNode(shards)
-        scene.rootNode.addChildNode(pivot)
-
-        pivot.runAction(.repeatForever(.sequence([
-            .rotateTo(x: 0, y: 0.5, z: 0, duration: 4, usesShortestUnitArc: true),
-            .rotateTo(x: 0, y: -0.5, z: 0, duration: 4, usesShortestUnitArc: true)
-        ])))
-        // Splitter für den Stil SPLITTER
-        for i in 0..<18 {
-            let s = SCNNode(geometry: SCNPyramid(width: 0.12, height: 0.16, length: 0.12))
-            let a = Float(i) / 18 * .pi * 2
-            s.position = SCNVector3(cos(a) * 2.1, sin(a * 1.7) * 1.4, sin(a) * 0.8)
-            s.runAction(.repeatForever(.rotateBy(x: 1, y: 2, z: 0.5, duration: Double.random(in: 2...5))))
-            shards.addChildNode(s)
+private extension HeartStyle {
+    /// Wie stark das Herz bei jedem Schlag aufleuchtet
+    var glow: Double {
+        switch self {
+        case .real: return 0.16
+        case .classic: return 0.3
+        case .holo: return 0.55
+        case .circuit, .shatter: return 0.6
+        case .mech, .neon, .grid: return 0.5
         }
     }
+}
 
-    /// Beim ersten Start zeichnet SceneKit manchmal kurz eine weiße Fläche statt des Herzens (der Leucht-Effekt wird noch vorbereitet).
-    /// Das Herz deshalb erst einblenden, wenn einige Bilder fertig sind und die Ecke nicht mehr weiß ist, spätestens nach 4 Sekunden.
-    func fadeIn(_ v: SCNView) {
-        view = v
-        v.delegate = self
-        v.alpha = 0.01   // nicht 0, damit SceneKit sicher weiter zeichnet
-        deadline = Date().addingTimeInterval(4)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [weak self] in self?.show() }
-    }
+/// Herz, schlägt im Takt des Pulses. 8 Stile wie in der Web-App: ein Bild, das pocht, sich leicht dreht und bei jedem Schlag aufleuchtet.
+struct HeartView: View {
+    let style: HeartStyle
+    let bpm: Int?
+    @Environment(\.palette) private var pal
+    @Environment(\.accessibilityReduceMotion) private var calm
+    @State private var beat = HeartBeat()
 
-    func renderer(_ renderer: SCNSceneRenderer, didRenderScene scene: SCNScene, atTime time: TimeInterval) {
-        guard frames < 5 else { return }
-        frames += 1
-        if frames == 5 { DispatchQueue.main.async { [weak self] in self?.show() } }
-    }
-
-    private func show() {
-        guard let v = view, !shown else { return }
-        if Date() < deadline && Self.cornerIsWhite(v.snapshot()) {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in self?.show() }
-            return
+    var body: some View {
+        let picture = Picture.load("herz-" + style.rawValue)
+        // „Bewegung reduzieren“: Das Herz steht still
+        TimelineView(.animation(minimumInterval: 1 / 60, paused: calm)) { time in
+            let now = calm ? HeartBeat.still : beat.step(time.date, bpm: bpm)
+            GeometryReader { g in
+                let side = min(g.size.width, g.size.height)
+                ZStack {
+                    RadialGradient(colors: [pal.accent.opacity(0.22 * now.scale), .clear], center: .center, startRadius: 0, endRadius: side * 0.56)
+                        .frame(width: side * 1.12, height: side * 1.12)
+                    if let picture {
+                        ZStack {
+                            Image(uiImage: picture).resizable()
+                            Image(uiImage: picture).resizable().blendMode(.plusLighter).opacity(style.glow * now.light)
+                        }
+                        .frame(width: side * 0.92, height: side * 0.92)
+                        .scaleEffect(x: now.scale * now.turn, y: now.scale)
+                    }
+                }
+                .frame(width: g.size.width, height: g.size.height)
+            }
         }
-        shown = true
-        UIView.animate(withDuration: 0.3) { v.alpha = 1 }
+        .allowsHitTesting(false)
+    }
+}
+
+/// Takt des Herzens. Die Phase läuft fortlaufend weiter, damit ein neuer Pulswert nicht ruckelt.
+private final class HeartBeat {
+    struct Moment { let scale, turn, light: Double }
+    static let still = Moment(scale: 1, turn: 1, light: 0)
+    private var last: Date?
+    private var phase = 0.0, light = 0.0, clock = 0.0
+
+    func step(_ now: Date, bpm: Int?) -> Moment {
+        let dt = max(0, min(0.1, last.map { now.timeIntervalSince($0) } ?? 0))
+        last = now
+        clock += dt
+        phase += dt * Double(max(40, min(200, bpm ?? 60))) / 60
+        light = max(0, light - dt * 1.6)
+        if phase >= 1 { phase -= 1; light = 1 }
+        // Leicht hin und her gedreht (8 Sekunden): das Bild wird dabei nur etwas schmaler
+        return Moment(scale: Self.scale(phase), turn: cos(0.32 * sin(clock * 2 * .pi / 8)), light: light)
     }
 
-    /// Oben links liegt nie etwas vom Herz, dort muss das Bild durchsichtig sein
-    private static func cornerIsWhite(_ image: UIImage) -> Bool {
-        guard let corner = image.cgImage?.cropping(to: CGRect(x: 2, y: 2, width: 1, height: 1)) else { return false }
-        var px = [UInt8](repeating: 0, count: 4)
-        guard let c = CGContext(data: &px, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(),
-                                bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return false }
-        c.draw(corner, in: CGRect(x: 0, y: 0, width: 1, height: 1))
-        return px.allSatisfy { $0 > 200 }
-    }
-
-    /// Herzform als extrudierter Bézier-Pfad mit Fase (wie die ExtrudeGeometry der Web-App).
-    static func heartGeometry() -> SCNGeometry {
-        let p = UIBezierPath()
-        p.move(to: CGPoint(x: 0, y: -1.45))
-        p.addCurve(to: CGPoint(x: -1.6, y: 0.45), controlPoint1: CGPoint(x: -0.5, y: -0.95), controlPoint2: CGPoint(x: -1.6, y: -0.35))
-        p.addCurve(to: CGPoint(x: 0, y: 0.95), controlPoint1: CGPoint(x: -1.6, y: 1.45), controlPoint2: CGPoint(x: -0.3, y: 1.6))
-        p.addCurve(to: CGPoint(x: 1.6, y: 0.45), controlPoint1: CGPoint(x: 0.3, y: 1.6), controlPoint2: CGPoint(x: 1.6, y: 1.45))
-        p.addCurve(to: CGPoint(x: 0, y: -1.45), controlPoint1: CGPoint(x: 1.6, y: -0.35), controlPoint2: CGPoint(x: 0.5, y: -0.95))
-        p.close()
-        p.flatness = 0.005
-        let s = SCNShape(path: p, extrusionDepth: 0.55)
-        s.chamferRadius = 0.22
-        s.chamferMode = .both
-        return s
-    }
-
-    func setBPM(_ bpm: Int?) {
-        let b = max(40, min(200, bpm ?? 60))
-        guard b != currentBPM else { return }
-        currentBPM = b
-        let period = 60.0 / Double(b)
-        beat.removeAction(forKey: "beat")
-        let up = SCNAction.scale(to: 1.12, duration: period * 0.12); up.timingMode = .easeOut
-        let down = SCNAction.scale(to: 0.98, duration: period * 0.18); down.timingMode = .easeIn
-        let up2 = SCNAction.scale(to: 1.05, duration: period * 0.1)
-        let rest = SCNAction.scale(to: 1.0, duration: period * 0.6)
-        beat.runAction(.repeatForever(.sequence([up, down, up2, rest])), forKey: "beat")
-    }
-
-    func apply(_ style: HeartStyle) {
-        guard style != currentStyle else { return }
-        currentStyle = style
-        let c = UIColor(hex: style.c), a2 = UIColor(hex: style.a2)
-
-        let m = SCNMaterial()
-        m.lightingModel = .physicallyBased
-        let w = SCNMaterial()
-        w.lightingModel = .constant; w.fillMode = .lines; w.blendMode = .add
-        let g = SCNMaterial()
-        g.lightingModel = .constant; g.blendMode = .add; g.writesToDepthBuffer = false
-        var showWire = true, ghostAlpha: CGFloat = 0, showShards = false, bodyHidden = false
-
-        switch style {
-        case .holo:
-            m.diffuse.contents = UIColor(hex: 0x2a0418); m.emission.contents = UIColor(hex: 0xff0a6c).withAlphaComponent(0.4)
-            m.metalness.contents = 0.85; m.roughness.contents = 0.22; m.transparency = 0.75
-            w.diffuse.contents = c.withAlphaComponent(0.55); ghostAlpha = 0.18; g.diffuse.contents = a2
-        case .neon:
-            m.diffuse.contents = UIColor.black; m.emission.contents = UIColor(hex: 0x064034)   // dunkel, sonst wird das Herz ganz weiß
-            m.metalness.contents = 0.3; m.roughness.contents = 0.4
-            w.diffuse.contents = c; ghostAlpha = 0.22; g.diffuse.contents = UIColor(hex: 0xff2bd6)
-        case .grid:
-            bodyHidden = true; w.diffuse.contents = c
-            ghostAlpha = 0.08; g.diffuse.contents = c
-        case .classic:
-            m.diffuse.contents = UIColor(hex: 0xff1838); m.emission.contents = UIColor(hex: 0x5a0010)
-            m.metalness.contents = 0.1; m.roughness.contents = 0.2; showWire = false
-        case .real:
-            m.diffuse.contents = UIColor(hex: 0x4a0208); m.emission.contents = UIColor(hex: 0x120002)
-            m.metalness.contents = 0.05; m.roughness.contents = 0.3; showWire = false
-            m.clearCoat.contents = 1; m.clearCoatRoughness.contents = 0.05
-        case .mech:
-            m.diffuse.contents = UIColor(hex: 0x1a1d1f); m.metalness.contents = 0.92; m.roughness.contents = 0.32
-            m.emission.contents = UIColor(hex: 0x223300)
-            w.diffuse.contents = c.withAlphaComponent(0.9)
-        case .circuit:
-            m.diffuse.contents = UIColor(hex: 0x14030a); m.metalness.contents = 0.6; m.roughness.contents = 0.35
-            m.emission.contents = UIColor(hex: 0x400a0e)
-            w.diffuse.contents = c; ghostAlpha = 0.1; g.diffuse.contents = a2
-        case .shatter:
-            m.diffuse.contents = UIColor(hex: 0x3a0508); m.emission.contents = UIColor(hex: 0xff3a10).withAlphaComponent(0.5)
-            m.metalness.contents = 0.2; m.roughness.contents = 0.3
-            w.diffuse.contents = UIColor(hex: 0xff7a3a).withAlphaComponent(0.7); showShards = true
-        }
-
-        body.geometry?.materials = [m]; body.isHidden = bodyHidden
-        wire.geometry?.materials = [w]; wire.isHidden = !showWire
-        g.transparency = ghostAlpha
-        ghost.geometry?.materials = [g]; ghost.isHidden = ghostAlpha == 0
-        shards.isHidden = !showShards
-        let sm = SCNMaterial(); sm.diffuse.contents = UIColor(hex: 0x3a0508); sm.emission.contents = UIColor(hex: 0xff2a10)
-        shards.childNodes.forEach { $0.geometry?.materials = [sm] }
+    /// Schnell hoch, runter, kleiner Nachschlag, Ruhe
+    private static func scale(_ p: Double) -> Double {
+        func mix(_ a: Double, _ b: Double, _ x: Double) -> Double { a + (b - a) * x }
+        if p < 0.12 { return mix(1, 1.12, 1 - pow(1 - p / 0.12, 2)) }
+        if p < 0.30 { return mix(1.12, 0.98, pow((p - 0.12) / 0.18, 2)) }
+        if p < 0.40 { return mix(0.98, 1.05, (p - 0.30) / 0.10) }
+        return mix(1.05, 1, (p - 0.40) / 0.60)
     }
 }
 
