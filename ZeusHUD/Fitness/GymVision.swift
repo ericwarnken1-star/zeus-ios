@@ -18,7 +18,7 @@ enum GymVision {
 
     /// Mit Konto: Erkennung über den DigiFit-Coach (Server, kein eigener Schlüssel nötig), inkl. kurzer Erklärung
     static func identifyWithTip(_ image: UIImage) async -> (matches: [Match], source: String, tip: String) {
-        if await Cloud.shared.loggedIn, let jpeg = image.resized(maxSide: 1024).jpegData(compressionQuality: 0.7),
+        if await Cloud.shared.loggedIn, await Consent.shared.ai, let jpeg = image.resized(maxSide: 1024).jpegData(compressionQuality: 0.7),
            let r = try? await Cloud.shared.identifyEquipment(jpeg: jpeg),
            let e = Catalog.equipment.first(where: { $0.id == r.id }) {
             return ([Match(equipment: e, score: 1)], "Coach-Erkennung" + (r.name.isEmpty ? "" : ": \(r.name)"), r.tip)

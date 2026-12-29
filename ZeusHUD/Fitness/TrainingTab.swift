@@ -257,6 +257,7 @@ struct GymView: View {
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var camera = false
+    @State private var pending: UIImage?   // wird ausgewertet, sobald die Kamera zu ist
     @State private var photo: UIImage?
     @State private var matches: [GymVision.Match] = []
     @State private var source = ""
@@ -299,7 +300,7 @@ struct GymView: View {
                     .padding(16)
                 }
             }
-            .sheet(isPresented: $camera) { CameraPicker { img in photo = img; analyse(img) }.ignoresSafeArea() }
+            .sheet(isPresented: $camera, onDismiss: { if let p = pending { pending = nil; check(p) } }) { CameraPicker { pending = $0 }.ignoresSafeArea() }
             .sheet(item: $selected) { EquipmentDetail(equipment: $0).environment(\.palette, pal) }
             .sheet(item: $logEx) { ex in ProGate("Kraft-Logbuch") { LiftLogger(exercise: ex) }.environment(\.palette, pal) }
             .onAppear {
@@ -324,6 +325,14 @@ struct GymView: View {
                 ForEach(matches.dropFirst()) { m in EquipmentTile(equipment: m.equipment) { selected = m.equipment } }
             }
         }
+    }
+
+    /// Mit Konto erst nach der KI-Zustimmung fragen, ohne sie erkennt das iPhone das Gerät selbst
+    private func check(_ img: UIImage) {
+        photo = img; matches = []; tip = ""
+        guard Cloud.shared.loggedIn else { return analyse(img) }
+        busy = true
+        Consent.shared.withAI(otherwise: { analyse(img) }) { analyse(img) }
     }
 
     private func analyse(_ img: UIImage) {

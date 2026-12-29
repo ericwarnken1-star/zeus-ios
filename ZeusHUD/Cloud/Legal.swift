@@ -178,18 +178,20 @@ final class Consent: ObservableObject {
     }
 
     /// Was nach der Zustimmung weitergehen soll
-    private var pending: (kind: Kind, then: () -> Void)?
+    private var pending: (kind: Kind, then: () -> Void, otherwise: (() -> Void)?)?
 
-    /// Fragt wenn nötig nach und macht nach der Zustimmung gleich weiter
-    func withAI(_ then: @escaping () -> Void) {
-        if ai || Screenshots.active { then() } else { pending = (.ai, then); ask = .ai }
+    /// Fragt wenn nötig nach und macht nach der Zustimmung gleich weiter, bei „Nicht jetzt“ mit `otherwise`.
+    /// Nie aufrufen, solange sich noch ein Fenster (z. B. die Kamera) schließt: Es nimmt die Frage sonst mit weg.
+    func withAI(otherwise: (() -> Void)? = nil, _ then: @escaping () -> Void) {
+        if ai || Screenshots.active { then() } else { pending = (.ai, then, otherwise); ask = .ai }
     }
     func withHealth(_ then: @escaping () -> Void) {
-        if health || Screenshots.active { then() } else { pending = (.health, then); ask = .health }
+        if health || Screenshots.active { then() } else { pending = (.health, then, nil); ask = .health }
     }
     fileprivate func answered(_ kind: Kind, _ yes: Bool) {
         let p = pending; pending = nil
-        if yes, let p, p.kind == kind { p.then() }
+        guard let p, p.kind == kind else { return }
+        if yes { p.then() } else { p.otherwise?() }
     }
 }
 
