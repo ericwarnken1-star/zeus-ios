@@ -174,19 +174,8 @@ struct StrengthView: View {
     @Environment(\.dismiss) var dismiss
     @State private var picked: Exercise?
     @State private var flow = false
-    @State private var query = ""
+    @State private var filter = LibFilter()
 
-    private struct Block: Identifiable { let id: String; let list: [Exercise] }
-    private var needle: String { query.trimmingCharacters(in: .whitespaces) }
-    /// Ausdauergeräte haben keine Sätze, dafür gibt es das Training mit Puls. Alte Einträge bleiben erreichbar.
-    private var groups: [Block] {
-        let used = Set(log.sets.map(\.exercise)), find = needle
-        func fit(_ l: [Exercise]) -> [Exercise] {
-            l.filter { (LiftRules.kind($0.id) != .cardio || used.contains($0.id)) && (find.isEmpty || "\($0.name) \($0.muscles)".localizedCaseInsensitiveContains(find)) }
-        }
-        let all = Catalog.equipment.map { Block(id: $0.name, list: fit($0.exercises)) } + [Block(id: "Körpergewicht", list: fit(Catalog.bodyweight.filter { $0.id != "rest" && $0.id != "breath" }))]
-        return all.filter { !$0.list.isEmpty }
-    }
     /// Übungen, die heute im Trainingsplan stehen
     private var planned: [Exercise] {
         if case .gym(let ids)? = Plans.shared.next?.kind { return ids.map(Catalog.exercise) }
@@ -207,8 +196,7 @@ struct StrengthView: View {
                     LiftFlowCard { flow = true }
                     RestCard()
                     recoveryPanel
-                    SearchField("Übung oder Muskel suchen", text: $query)
-                    if needle.isEmpty {
+                    if !filter.active {
                         let plan = planned, last = LiftRules.recent(log.sets.map { (exercise: $0.exercise, t: $0.date.timeIntervalSince1970) }).map(Catalog.exercise)
                         if !plan.isEmpty {
                             SectionTitle(text: "Heute im Plan")
@@ -219,11 +207,11 @@ struct StrengthView: View {
                             ForEach(last) { ex in exerciseRow(ex) }
                         }
                     }
-                    let list = groups
-                    if list.isEmpty { Text("Keine Übung gefunden.").font(HUDFont.body(15)).foregroundColor(Palette.dim) }
-                    ForEach(list) { g in
-                        SectionTitle(text: g.id)
-                        ForEach(g.list) { ex in exerciseRow(ex) }
+                    SectionTitle(text: "Alle Übungen")
+                    // Ausdauergeräte haben keine Sätze, dafür gibt es das Training mit Puls. Alte Einträge bleiben erreichbar.
+                    let used = Set(log.sets.map(\.exercise))
+                    ExerciseFinder(filter: $filter, fits: { id, place in place != "mob" && id != "breath" && (LiftRules.kind(id) != .cardio || used.contains(id)) }) { x in
+                        LibraryRow(entry: x, hint: "Sätze eintragen", value: log.short(x.id)) { picked = x.exercise }
                     }
                 }
                 .padding(16)

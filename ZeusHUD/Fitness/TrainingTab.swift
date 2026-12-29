@@ -8,6 +8,7 @@ struct TrainingTab: View {
     @State private var showWorkout = false
     @State private var mini: MiniWorkout?
     @State private var showGym = false
+    @State private var showExercises = false
     @State private var showRun = false
     @State private var showStrength = false
     @State private var showFlow = false
@@ -38,7 +39,10 @@ struct TrainingTab: View {
                     ShoeLine()
                     SectionTitle(text: "Kraft, Atem und Routen")
                     HStack(spacing: 10) {
+                        ToolTile(symbol: "figure.strengthtraining.traditional", color: Hue.steps, text: "Übungen") { showExercises = true }
                         ToolTile(symbol: "dumbbell.fill", color: Hue.stress, text: "Kraft-Logbuch", locked: !pro.isPro) { showStrength = true }
+                    }
+                    HStack(spacing: 10) {
                         ToolTile(symbol: "wind", color: Hue.breath, text: "Atmen") { showBreath = true }
                         ToolTile(symbol: "map.fill", color: Hue.distance, text: "Routen", locked: !pro.isPro) { showRoutes = true }
                     }
@@ -59,6 +63,7 @@ struct TrainingTab: View {
         .fullScreenCover(item: $mini) { MiniPlayer(workout: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $late) { NavigationStack { AddWorkoutView(asSheet: true) }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showGym) { GymView().environment(\.palette, pal) }
+        .sheet(isPresented: $showExercises) { ExercisesView().environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showRun) { RunView(go: true).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(isPresented: $showFlow) { LiftFlowView().clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showStrength) { ProGate("Kraft-Logbuch") { StrengthView() }.environmentObject(w).environment(\.palette, pal) }
@@ -312,7 +317,7 @@ struct GymView: View {
         SectionTitle(text: best.name)
         Text(best.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim).frame(maxWidth: .infinity, alignment: .leading)
         PictureHint()
-        ForEach(best.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } }
+        LazyVStack(spacing: 14) { ForEach(best.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } } }
         if matches.count > 1 {
             SectionTitle(text: "Doch ein anderes Gerät?")
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
@@ -347,7 +352,7 @@ struct EquipmentDetail: View {
                     }
                     Text(equipment.summary).font(HUDFont.body(16)).foregroundColor(Palette.dim)
                     PictureHint()
-                    ForEach(equipment.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } }
+                    LazyVStack(spacing: 14) { ForEach(equipment.exercises) { ex in ExerciseCard(ex: ex) { logEx = ex } } }
                 }
                 .padding(16)
             }

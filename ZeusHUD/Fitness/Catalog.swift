@@ -32,7 +32,7 @@ struct MiniWorkout: Identifiable, Hashable {
 
 enum Catalog {
     // MARK: Körpergewicht-Übungen (für Mini-Workouts)
-    static let bodyweight: [Exercise] = [
+    private static let baseBody: [Exercise] = [
         Exercise(id: "squat", name: "Kniebeuge", muscles: "Oberschenkel, Po", purpose: "Kräftigt die größten Muskeln, gut für Knie und Kreislauf",
                  how: ["Füße schulterbreit", "Hüfte nach hinten, als würdest du dich setzen", "Knie über den Füßen, Rücken gerade", "Bis Oberschenkel waagerecht, dann hochdrücken"], met: 5),
         Exercise(id: "pushup", name: "Liegestütz", muscles: "Brust, Schultern, Trizeps", purpose: "Oberkörperkraft und Rumpfspannung",
@@ -91,7 +91,7 @@ enum Catalog {
     ]
 
     // MARK: Beweglichkeit und Gleichgewicht
-    static let mobility: [Exercise] = [
+    private static let baseMobility: [Exercise] = [
         Exercise(id: "onelegstand", name: "Einbeinstand", muscles: "Füße, Beine, Gleichgewicht", purpose: "Sicherer Stand in jedem Alter",
                  how: ["Gewicht auf ein Bein", "Das andere Knie bis Hüfthöhe heben", "Einen festen Punkt ansehen und halten"], tip: "Schwerer wird es mit geschlossenen Augen, neben einer Wand.", met: 2.5),
         Exercise(id: "standscale", name: "Standwaage", muscles: "Hinterer Oberschenkel, Po, Rücken", purpose: "Gleichgewicht und Kraft zugleich",
@@ -134,6 +134,27 @@ enum Catalog {
                  how: ["Weiter Schritt, vorderer Fuß zeigt nach vorn", "Vorderes Knie beugen, hinteres Bein lang", "Arme waagerecht, Blick über die vordere Hand"], met: 3),
     ]
 
+    // MARK: Alles zusammen
+    /// Die neuen Übungen aus ExerciseData, sortiert nach Gerät, „body“ oder „mob“
+    private static let more: [String: [Exercise]] = {
+        var out: [String: [Exercise]] = [:]
+        for l in ExerciseData.more.split(separator: "\n") {
+            let w = l.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+            guard w.count == 8 else { continue }
+            out[w[0], default: []].append(Exercise(id: w[1], name: w[2], muscles: w[3], purpose: w[4], how: w[5].components(separatedBy: "~"), tip: w[6], met: Double(w[7]) ?? 5))
+        }
+        return out
+    }()
+    /// „Pause“ muss die letzte bleiben, darauf fällt `exercise` zurück
+    static let bodyweight: [Exercise] = {
+        let i = baseBody.firstIndex { $0.id == "neckroll" } ?? 0
+        return baseBody[..<i] + (more["body"] ?? []) + baseBody[i...]
+    }()
+    static let mobility: [Exercise] = baseMobility + (more["mob"] ?? [])
+    static let equipment: [Equipment] = baseEquipment.map {
+        Equipment(id: $0.id, name: $0.name, keywords: $0.keywords, summary: $0.summary, exercises: $0.exercises + (more[$0.id] ?? []))
+    }
+
     private static let all: [String: Exercise] = Dictionary((bodyweight + mobility + equipment.flatMap(\.exercises)).map { ($0.id, $0) }) { a, _ in a }
     static func exercise(_ id: String) -> Exercise { all[id] ?? bodyweight.last! }
 
@@ -161,7 +182,7 @@ enum Catalog {
     ]
 
     // MARK: Fitnessgeräte
-    static let equipment: [Equipment] = [
+    private static let baseEquipment: [Equipment] = [
         Equipment(id: "dumbbell", name: "Kurzhanteln", keywords: ["dumbbell", "weight", "hand weight"], summary: "Vielseitig für fast alle Muskeln, trainiert auch Gleichgewicht.", exercises: [
             Exercise(id: "db_curl", name: "Bizeps-Curl", muscles: "Bizeps", purpose: "Stärkere Arme, hilft beim Tragen und Ziehen", how: ["Aufrecht stehen, Ellbogen am Körper", "Hanteln zur Schulter beugen", "Langsam ablassen"], met: 3.5),
             Exercise(id: "db_press", name: "Schulterdrücken", muscles: "Schultern, Trizeps", purpose: "Stabile Schultern", how: ["Hanteln auf Schulterhöhe", "Senkrecht nach oben drücken", "Kontrolliert zurück"], met: 4),

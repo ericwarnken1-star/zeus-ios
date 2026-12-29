@@ -1,0 +1,10 @@
+uebungen -screen uebungen -zeus.design glas
+uebungen-hell-gross -screen uebungen -zeus.design hell -zeus.bigText YES
+uebungen-cyber -screen uebungen -zeus.design cyber -scroll.y 500
+plan-tag-unten -screen trainingsplan-tag -zeus.design glas -scroll.y 900
+plan-anpassen -screen trainingsplan-anpassen -zeus.design glas
+plan-anpassen-gross -screen trainingsplan-anpassen -zeus.design hell -zeus.bigText YES
+kraft-logbuch -screen kraft -zeus.design glas -scroll.y 500
+training-reiter -zeus.tab 1 -zeus.design glas -scroll.y 900
+nachtschutz -screen nachtschutz -zeus.design glas
+kraft-oben-gross -screen kraft -zeus.design glas -zeus.bigText YES
