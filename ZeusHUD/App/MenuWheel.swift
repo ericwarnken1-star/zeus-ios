@@ -99,6 +99,7 @@ struct MenuView: View {
     @State private var scores = DayScores()
     @State private var trainings: [LoggedWorkout] = []
     @State private var search = false
+    @ObservedObject private var xp = XP.shared
 
     var body: some View {
         let shown = MenuArea.shown(areas)
@@ -121,8 +122,9 @@ struct MenuView: View {
     private func header(list: Bool, toggle: Bool) -> some View {
         HStack(spacing: 10) {
             Text("Mehr").font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
-                .accessibilityAddTraits(.isHeader)
+                .lineLimit(1).minimumScaleFactor(0.6).accessibilityAddTraits(.isHeader)
             Spacer()
+            if xp.boss { round("shield.fill", "Backoffice öffnen") { UIApplication.shared.open(Legal.backoffice) } }
             round("magnifyingglass", "Suche") { search = true }
             round("pencil", "Meine Bereiche") { Router.shared.open(.setBereiche) }
             if toggle {

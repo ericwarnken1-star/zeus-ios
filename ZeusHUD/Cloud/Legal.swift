@@ -3,6 +3,8 @@ import SwiftUI
 // MARK: - Rechtstexte
 
 enum Legal {
+    /// Backoffice, der Knopf erscheint nur beim Konto vom Chef (Pro.boss)
+    static let backoffice = URL(string: "https://digifit-app.github.io/")!
     static let impressum = URL(string: "https://digifit-app.github.io/impressum.html")!
     static let datenschutz = URL(string: "https://digifit-app.github.io/datenschutz.html")!
     static let agb = URL(string: "https://digifit-app.github.io/agb.html")!
