@@ -2,7 +2,7 @@ import SwiftUI
 
 /// Foto oben auf den Seiten eines Bereichs, wie in der Web-App
 enum PagePhoto: String {
-    case training, essen, wohl, freunde
+    case training, essen, wohl, freunde, tag, coach, entdecken, uhr
 
     /// Nur in den dunklen Designs und nicht mit „Mehr Kontrast“, dort zählt die Lesbarkeit
     static var on: Bool { !TextScale.contrast && [.glas, .cyber, .dunkel].contains(AppDesign.current) }
@@ -12,6 +12,7 @@ enum PagePhoto: String {
         case .fTraining: self = .training
         case .fWohl: self = .wohl
         case .fFreunde: self = .freunde
+        case .fAuswertung: self = .tag
         default: return nil
         }
     }
@@ -23,6 +24,8 @@ enum PagePhoto: String {
         case .essen: return 0.60
         case .wohl: return 0.48
         case .freunde: return 0.62
+        case .tag, .entdecken, .uhr: return 0.40
+        case .coach: return 0.60
         }
     }
 }

@@ -4,3 +4,6 @@ foto-training -zeus.tab 1 -zeus.design glas
 foto-essen -zeus.tab 2 -zeus.design glas
 foto-wohl -screen wellness -zeus.design glas
 foto-kraft -screen kraft -zeus.design glas
+fotos-tag -screen progress -zeus.design glas
+fotos-coach -zeus.tab 3 -zeus.design glas
+fotos-uhr -screen hud -zeus.design glas

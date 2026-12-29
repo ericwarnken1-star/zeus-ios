@@ -1,0 +1,10 @@
+fotos-tag -screen progress -zeus.design glas
+fotos-woche -screen woche -zeus.design glas
+fotos-verlauf -screen stats -zeus.design glas
+fotos-coach -zeus.tab 3 -zeus.design glas
+fotos-coach-cyber -zeus.tab 3 -zeus.design cyber
+fotos-coach-hell -zeus.tab 3 -zeus.design hell
+fotos-entdecken -screen entdecken -zeus.design glas
+fotos-uhr -screen hud -zeus.design glas
+fotos-uhr-cyber -screen hud -zeus.design cyber
+fotos-geraete -screen geraete -zeus.design glas

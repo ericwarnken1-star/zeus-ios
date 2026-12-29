@@ -22,6 +22,7 @@ struct ContentView: View {
             HUDBackground()
             GuideScroll {
                 VStack(spacing: 14) {
+                    PhotoSpace(.uhr)
                     header
                     hero
                     connectButtons
@@ -91,8 +92,8 @@ struct ContentView: View {
     private var header: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text("DigiFit").font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 6)
-                Text("Uhr · Zeus 2.0").font(HUDFont.mono(10, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(Palette.dim)
+                Text("DigiFit").font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text).shadow(color: AppDesign.current.techy ? pal.accent : PagePhoto.on ? .black.opacity(0.7) : .clear, radius: 6)
+                Text("Uhr · Zeus 2.0").font(HUDFont.mono(10, bold: false)).tracking(HUDFont.wide(2)).textCase(HUDFont.textCase).foregroundColor(PagePhoto.on ? Palette.text : Palette.dim)
             }
             Spacer()
             StatusPill(status: w.demo ? .connected : w.status)

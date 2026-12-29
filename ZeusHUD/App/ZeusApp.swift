@@ -170,7 +170,7 @@ enum Screenshots {
 
     @MainActor @ViewBuilder static func view(_ s: String, style: Binding<HeartStyle>) -> some View {
         switch s {
-        case "hud": ContentView(style: style).clockVeil()
+        case "hud": NavigationStack { DestView(dest: .uhr, style: style) }   // wie in der App, mit Kopfleiste
         case "uhr-protokoll": ZStack { HUDBackground(); ScrollView { LinkPanel(open: true, send: {}).padding(16) } }
         case "start": IntroView(style: style.wrappedValue)
         case "koerper": BodyView()
