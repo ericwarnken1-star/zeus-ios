@@ -196,6 +196,7 @@ struct BreathView: View {
     var body: some View {
         ZStack {
             HUDBackground()
+            PhotoBackdrop(photo: .wohl)
             VStack(spacing: 18) {
                 HStack {
                     Text("Atmen").font(HUDFont.title).foregroundColor(Palette.text)

@@ -271,7 +271,7 @@ struct FluseloAtHeart: View {
             Button { Router.shared.open(.buddy) } label: {
                 VStack(spacing: 0) {
                     // Über dem Kopf ist im Bild Platz für Hut und Sprung, die Blase rückt dort hinein
-                    if bubble { FluseloBubble(text: fresh > 1 ? "Neue Outfits!" : fresh == 1 ? "Neues Outfit!" : FluseloRules.say(d.mood)).offset(y: height * 0.08) }
+                    if bubble { FluseloBubble(text: fresh > 1 ? "Neue Outfits!" : fresh == 1 ? "Neues Outfit!" : FluseloRules.say(d.mood)).frame(maxWidth: 112 * TextScale.f).offset(y: height * 0.08) }   // schmal, damit sie neben dem Herz bleibt
                     FluseloFigure(pose: d.mood.rawValue, full: d.today, worn: buddy.worn).frame(width: height * 240 / 256, height: height)
                 }
             }

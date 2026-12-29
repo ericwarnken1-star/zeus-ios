@@ -2,7 +2,7 @@ import SwiftUI
 
 /// Foto oben auf den Seiten eines Bereichs, wie in der Web-App
 enum PagePhoto: String {
-    case training, essen, wohl, freunde, tag, coach, entdecken, uhr
+    case training, essen, wohl, freunde, tag, coach, entdecken, uhr, mehr
 
     /// Nur in den dunklen Designs und nicht mit „Mehr Kontrast“, dort zählt die Lesbarkeit
     static var on: Bool { !TextScale.contrast && [.glas, .cyber, .dunkel].contains(AppDesign.current) }
@@ -13,6 +13,7 @@ enum PagePhoto: String {
         case .fWohl: self = .wohl
         case .fFreunde: self = .freunde
         case .fAuswertung: self = .tag
+        case .fMehr: self = .mehr
         default: return nil
         }
     }
@@ -26,6 +27,7 @@ enum PagePhoto: String {
         case .freunde: return 0.62
         case .tag, .entdecken, .uhr: return 0.40
         case .coach: return 0.60
+        case .mehr: return 0.30
         }
     }
 }
@@ -66,6 +68,26 @@ struct PhotoSpace: View {
                     .offset(y: -above - top)
                 }
                 .allowsHitTesting(false).accessibilityHidden(true)
+        }
+    }
+}
+
+/// Dasselbe Foto fest hinter einer Seite, die oben nicht scrollt (Menü, Atmen). Der Inhalt behält seinen Platz.
+struct PhotoBackdrop: View {
+    let photo: PagePhoto
+    var body: some View {
+        if PagePhoto.on, let picture = Picture.load("seite-" + photo.rawValue) {
+            GeometryReader { g in
+                let side = g.size.width, seen = min(side, 310)
+                Image(uiImage: picture).resizable().frame(width: side, height: side)
+                    .offset(y: -photo.cut * (side - seen))
+                    .frame(width: side, height: seen, alignment: .top).clipped()
+                    .mask(LinearGradient(stops: [.init(color: .black, location: 0.55), .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom))
+            }
+            .ignoresSafeArea()
+            // Die Uhrzeit steht hier auf dem Foto, `ClockVeil` bleibt weg
+            .preference(key: PhotoEdgeKey.self, value: 1000)
+            .allowsHitTesting(false).accessibilityHidden(true)
         }
     }
 }

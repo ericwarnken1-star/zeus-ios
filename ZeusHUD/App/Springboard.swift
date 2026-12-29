@@ -373,7 +373,8 @@ struct PageGrid: View {
         // Symbol (60), Beschriftung und Ränder müssen in die Reihe passen
         let least = max(full * 0.82, 69 + (AppDesign.current.techy ? 17 : 15) * TextScale.f)
         let fitting = (room - fixed) / CGFloat(max(1, rows - flat.count))
-        let row = fitting < full && fitting >= least ? fitting : full
+        // Ist Platz übrig, werden die Reihen höher, damit unten keine Lücke bleibt. Davon hat vor allem das Herz etwas.
+        let row = fitting >= least ? min(fitting, full * 1.22) : full
         return (0..<rows).map { flat.contains($0) ? min(full, 68) : row }
     }
 }
@@ -525,10 +526,10 @@ struct AppIcon: View {
     var body: some View {
         Button(action: action) {
             VStack(spacing: 5) {
-                IconShape(size: size) {
+                IconShape(size: size, tint: dest.color) {
                     ZStack {
                         IconFill(color: dest.color)
-                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.42, weight: .semibold)).foregroundColor(.white)
+                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.42, weight: .semibold)).foregroundColor(IconFill.ink(dest.color))
                     }
                 }
                 .shadow(color: .black.opacity(0.25), radius: 5, y: 3)
@@ -548,12 +549,13 @@ struct AppIcon: View {
 
 struct IconShape<C: View>: View {
     let size: CGFloat
+    var tint: Color? = nil
     @ViewBuilder var content: C
     var body: some View {
         content
             .frame(width: size, height: size)
             .clipShape(IconOutline(size: size))
-            .overlay(IconOutline(size: size).stroke(IconFill.edge, lineWidth: 1))
+            .overlay(IconOutline(size: size).stroke(tint.map(IconFill.rim) ?? IconFill.edge, lineWidth: 1))
     }
 }
 
@@ -571,8 +573,20 @@ struct IconFill: View {
     let color: Color
     /// Lichtkante oben links und unten rechts, wie bei Liquid-Glass-Symbolen
     static let edge = LinearGradient(colors: [.white.opacity(0.6), .white.opacity(0.05), .white.opacity(0.32)], startPoint: .topLeading, endPoint: .bottomTrailing)
+    /// Glas und Schlicht dunkel: dunkles Glas mit farbigem Zeichen, passend zu den Fotos
+    static var deep: Bool { AppDesign.current == .glas || AppDesign.current == .dunkel }
+    /// Farbe des Zeichens auf der Fläche
+    static func ink(_ c: Color) -> Color { deep ? c.blended(.white, 0.38) : .white }
+    /// Rand eines Symbols
+    static func rim(_ c: Color) -> LinearGradient {
+        deep ? LinearGradient(colors: [c.blended(.white, 0.45).opacity(0.55), c.opacity(0.28), c.blended(.white, 0.25).opacity(0.38)], startPoint: .topLeading, endPoint: .bottomTrailing) : edge
+    }
     var body: some View {
-        color.overlay(LinearGradient(colors: [.white.opacity(0.18), .clear, .black.opacity(0.10)], startPoint: .top, endPoint: .bottom))
+        if Self.deep {
+            LinearGradient(colors: [color.blended(UIColor(hex: 0x20222c), 0.66), color.blended(UIColor(hex: 0x101118), 0.87)], startPoint: .topLeading, endPoint: .bottomTrailing)
+        } else {
+            color.overlay(LinearGradient(colors: [.white.opacity(0.18), .clear, .black.opacity(0.10)], startPoint: .top, endPoint: .bottom))
+        }
     }
 }
 
@@ -593,8 +607,8 @@ struct FolderIcon: View {
                         GlassBackground(shape: Rectangle())
                         LazyVGrid(columns: Array(repeating: GridItem(.fixed(13), spacing: 4), count: 3), spacing: 4) {
                             ForEach(item.apps.prefix(9), id: \.self) { d in
-                                RoundedRectangle(cornerRadius: 3.5, style: .continuous).fill(d.color).frame(width: 13, height: 13)
-                                    .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 6.5, weight: .bold)).foregroundColor(.white))
+                                IconFill(color: d.color).frame(width: 13, height: 13).clipShape(RoundedRectangle(cornerRadius: 3.5, style: .continuous))
+                                    .overlay(Image(systemName: d.symbol).font(.system(size: TextScale.f * 6.5, weight: .bold)).foregroundColor(IconFill.ink(d.color)))
                             }
                         }
                     }
@@ -1095,8 +1109,8 @@ struct SwitcherView: View {
         let info = Router.recentInfo(key)
         return VStack(spacing: 10) {
             HStack(spacing: 8) {
-                Image(systemName: info.symbol).font(.system(size: TextScale.f * 13, weight: .bold)).foregroundColor(.white)
-                    .frame(width: 26, height: 26).background(RoundedRectangle(cornerRadius: 7, style: .continuous).fill(info.color))
+                Image(systemName: info.symbol).font(.system(size: TextScale.f * 13, weight: .bold)).foregroundColor(IconFill.ink(info.color))
+                    .frame(width: 26, height: 26).background(IconFill(color: info.color).clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous)))
                 Text(info.title).font(HUDFont.ui(14, .semibold)).foregroundColor(Palette.text)
                 Spacer()
             }

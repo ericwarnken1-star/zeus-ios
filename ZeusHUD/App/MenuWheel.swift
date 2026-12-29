@@ -385,8 +385,8 @@ private struct MenuCard: View {
         let color = area.face.color
         VStack(alignment: .leading, spacing: 0) {
             HStack(spacing: 10) {
-                RoundedRectangle(cornerRadius: 11, style: .continuous).fill(color).frame(width: 34, height: 34)
-                    .overlay(Image(systemName: area.face.symbol).font(.system(size: 16, weight: .semibold)).foregroundColor(.white))
+                IconFill(color: color).frame(width: 34, height: 34).clipShape(RoundedRectangle(cornerRadius: 11, style: .continuous))
+                    .overlay(Image(systemName: area.face.symbol).font(.system(size: 16, weight: .semibold)).foregroundColor(IconFill.ink(color)))
                 Text(area.title).font(HUDFont.ui(17, .semibold)).foregroundColor(Palette.text).lineLimit(1)
                 Spacer(minLength: 0)
                 Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundColor(Palette.dim)

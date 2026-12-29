@@ -126,35 +126,14 @@ struct Mountains: Shape {
     }
 }
 
-/// Hintergrundbild der Startseite: weiche, übereinanderliegende Glaswellen in Blau und Violett
+/// Hintergrund der Startseite im Design Glas: ein stiller Bergsee in der Dämmerung
 struct GlassWallpaper: View {
-    private struct Wave { let y0, y1, bend: CGFloat; let top, bottom: UInt32 }
-    private let waves = [
-        Wave(y0: 0.34, y1: 0.10, bend: 0.16, top: 0x3f7bff, bottom: 0x1b2c86),
-        Wave(y0: 0.62, y1: 0.30, bend: 0.14, top: 0x7a63f2, bottom: 0x27216f),
-        Wave(y0: 0.86, y1: 0.56, bend: 0.12, top: 0xb765c9, bottom: 0x2a1b5c),
-        Wave(y0: 1.02, y1: 0.80, bend: 0.08, top: 0x4a3fb0, bottom: 0x0e1034),
-    ]
     var body: some View {
-        Canvas { ctx, size in
-            let w = size.width, h = size.height
-            ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .linearGradient(
-                Gradient(colors: [Color(hex: 0x0b1b4d), Color(hex: 0x16205e), Color(hex: 0x0a0e2a)]), startPoint: .zero, endPoint: CGPoint(x: w, y: h)))
-            for v in waves {
-                var edge = Path()
-                edge.move(to: CGPoint(x: -w * 0.1, y: h * v.y0))
-                edge.addCurve(to: CGPoint(x: w * 1.1, y: h * v.y1),
-                              control1: CGPoint(x: w * 0.30, y: h * (v.y0 - v.bend)), control2: CGPoint(x: w * 0.55, y: h * (v.y1 + v.bend)))
-                var area = edge
-                area.addLine(to: CGPoint(x: w * 1.1, y: h)); area.addLine(to: CGPoint(x: -w * 0.1, y: h)); area.closeSubpath()
-                ctx.fill(area, with: .linearGradient(Gradient(colors: [Color(hex: v.top), Color(hex: v.bottom)]),
-                                                     startPoint: CGPoint(x: w, y: h * min(v.y0, v.y1)), endPoint: CGPoint(x: 0, y: h)))
-                // helle Glaskante
-                ctx.stroke(edge, with: .linearGradient(Gradient(colors: [.white.opacity(0.04), .white.opacity(0.34), .white.opacity(0.06)]),
-                                                       startPoint: .zero, endPoint: CGPoint(x: w, y: 0)), lineWidth: 1.5)
-            }
-            ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(0.16)))
-        }
+        Color(hex: 0x06070c)
+            .overlay { if let p = Picture.load("start") { Image(uiImage: p).resizable().scaledToFill() } }
+            .overlay(LinearGradient(stops: [.init(color: Palette.bg.opacity(0.12), location: 0), .init(color: .clear, location: 0.30), .init(color: .clear, location: 0.62), .init(color: Palette.bg.opacity(0.55), location: 1)],
+                                    startPoint: .top, endPoint: .bottom))
+            .clipped()
     }
 }
 
