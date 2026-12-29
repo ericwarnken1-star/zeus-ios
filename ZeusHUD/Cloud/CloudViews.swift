@@ -5,6 +5,7 @@ struct AccountView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
     @ObservedObject private var mod = Moderation.shared
+    @ObservedObject private var xp = XP.shared
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var username = ""
@@ -90,6 +91,7 @@ struct AccountView: View {
                     Button("Jetzt sichern") { Task { await cloud.sync(history: w.history, live: w.live) } }.buttonStyle(HUDButtonStyle(filled: true))
                     Button("Abmelden") { cloud.signOut() }.buttonStyle(HUDButtonStyle())
                 }
+                if xp.boss { Button("Backoffice öffnen") { UIApplication.shared.open(Legal.backoffice) }.buttonStyle(HUDButtonStyle()) }
                 Text("Blutdruck-Tagebuch, Laborwerte, Medikamente, Stimmung und Rezepte sind dort nicht dabei. Die nimmst du mit „Umzug aufs neue iPhone“ mit.")
                     .font(HUDFont.body(13)).foregroundColor(Palette.dim)
                 page("Mit Fluselo verbinden", "link", .wusel)
