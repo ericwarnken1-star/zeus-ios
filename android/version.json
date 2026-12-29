@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.5",
-  "notes": "Neu: Live-Regenradar auf der Karte beim GPS-Training (Deutscher Wetterdienst), mit Knopf zum Ein- und Ausschalten. Uhr-Wetter jetzt aus derselben Quelle wie das Trainings-Wetter: braucht den Standort, aktualisiert beim Öffnen der App und beim Verbinden der Uhr (höchstens stündlich) und zeigt die Vorschau für heute.",
-  "url": "https://ericwarnken1-star.github.io/zeus-ios/android/DigiFit.apk"
+  "versionCode": 12,
+  "versionName": "3.0",
+  "notes": "Neu: Frisches Aussehen mit acht schlagenden Herzen und Fotos auf den Seiten.\nTraining: 331 Übungen zum Suchen und Filtern, ein Trainingsplan nach deinen Zielen und eigene Routen zeichnen.\nEssen: Essensplan mit Rezepten, Einkaufsliste auch zu mehreren, Vorrat und Essen ansagen statt tippen.\nGesundheit: Blutdruck-Tagebuch, Laborwerte, Körpermaße und Fortschrittsfotos. Das alles bleibt auf deinem Handy.\nUhr: Zifferblätter wechseln, Smart-Wecker und Nachtschutz.\nDazu Ärzte und Sport in deiner Nähe, dein Wochenrückblick zum Teilen, Umzug aufs neue Handy und Hilfe direkt in der App.\nDeine Daten bleiben beim Update erhalten.",
+  "url": "https://digifit-app.github.io/android/DigiFit.apk"
 }
