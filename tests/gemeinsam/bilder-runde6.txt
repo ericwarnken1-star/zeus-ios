@@ -1,0 +1,9 @@
+herz-mech -screen hud -pro.boss YES -zeus.heartStyle mech -zeus.design glas
+herz-circuit -screen hud -pro.boss YES -zeus.heartStyle circuit -zeus.design glas
+herz-real -screen hud -pro.boss YES -zeus.heartStyle real -zeus.design glas
+herz-shatter -screen hud -pro.boss YES -zeus.heartStyle shatter -zeus.design glas
+herz-neon -screen hud -pro.boss YES -zeus.heartStyle neon -zeus.design glas
+herz-grid -screen hud -pro.boss YES -zeus.heartStyle grid -zeus.design glas
+herz-classic -screen hud -pro.boss YES -zeus.heartStyle classic -zeus.design glas
+herz-uhr-cyber -screen hud -pro.boss YES -zeus.design cyber
+herz-uhr-gross -screen hud -zeus.design hell -zeus.bigText YES
