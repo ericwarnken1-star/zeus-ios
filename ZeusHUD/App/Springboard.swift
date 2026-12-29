@@ -375,6 +375,12 @@ struct PageGrid: View {
         let fitting = (room - fixed) / CGFloat(max(1, rows - flat.count))
         // Ist Platz übrig, werden die Reihen höher, damit unten keine Lücke bleibt. Davon hat vor allem das Herz etwas.
         let row = fitting >= least ? min(fitting, full * 1.22) : full
+        // Kleine iPhones: Reicht es knapp nicht, gibt nur das große Herz nach, die Symbole behalten ihre Mindesthöhe
+        let heart = Set(placed.filter { $0.0.kind == .heart && $0.0.span.w == 4 }.flatMap { $0.2..<($0.2 + $0.0.span.h) })
+        if fitting < least, !heart.isEmpty {
+            let left = (room - fixed - CGFloat(rows - flat.count - heart.count) * least) / CGFloat(heart.count)
+            if left >= full * 0.7 { return (0..<rows).map { flat.contains($0) ? min(full, 68) : heart.contains($0) ? left : least } }
+        }
         return (0..<rows).map { flat.contains($0) ? min(full, 68) : row }
     }
 }
