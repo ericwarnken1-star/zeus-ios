@@ -1,0 +1,6 @@
+herz-start -zeus.tab 0 -zeus.design glas
+herz-uhr -screen hud -zeus.design cyber
+foto-training -zeus.tab 1 -zeus.design glas
+foto-essen -zeus.tab 2 -zeus.design glas
+foto-wohl -screen wellness -zeus.design glas
+foto-kraft -screen kraft -zeus.design glas
