@@ -108,10 +108,12 @@ for c in load("nachtschutz.json") as! [[String: Any]] {
         case "face": l.faces(s.i("slot"), canSwitch: s["no"] == nil)
         case "chosen": l.faceChosen(s.i("slot"))
         case "config": l.config(Dictionary(uniqueKeysWithValues: (s["config"] as! [String: String]).map { (Int($0)!, bytes($1)) }))
+        case "look": break
         default: eq(s.s("do"), "", "unbekannt")
         }
         eq(out, s["want"] as! [String], "\(c.s("name")), Schritt \(i)")
         if let f = s["fixes"] as? [String] { eq(l.recent(), f, "\(c.s("name")), Schritt \(i), Anzeige") }
+        if let v = s["cover"] as? [String] { eq(l.state.cover(canSwitch: s["switch"] as? Bool), v, "\(c.s("name")), Schritt \(i), Umfang") }
         eq(try! JSONDecoder().decode(NightState.self, from: JSONEncoder().encode(l.state)), l.state, "speichern")
         if !l.state.base.isEmpty { eq(saved, l.state, "gesichert") }
     }

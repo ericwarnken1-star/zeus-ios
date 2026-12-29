@@ -1161,5 +1161,130 @@
     "slot": 3
    }
   ]
+ },
+ {
+  "name": "Karte: nur was die Uhr kann",
+  "steps": [
+   {
+    "t": "2026-12-28T21:00",
+    "do": "connected",
+    "want": []
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "on",
+    "want": []
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "look",
+    "want": [],
+    "cover": [
+     "Sobald deine Uhr ihre Einstellungen gemeldet hat, steht hier, was geschützt ist. Wecker gehören nicht dazu."
+    ]
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "config",
+    "want": [
+     "45:0101a4052800000000"
+    ],
+    "config": {
+     "78": "000005280168",
+     "45": "010000059f00000000"
+    }
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "look",
+    "want": [],
+    "cover": [
+     "Geschützt: Nicht stören, Beim Anheben einschalten.",
+     "Wecker gehören nicht dazu. Bei deiner Uhr geht es nicht für: Helligkeit und Vibration.",
+     "In dieser Zeit geht die Anzeige beim Anheben nicht an."
+    ]
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "face",
+    "want": [],
+    "slot": 1
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "chosen",
+    "want": [],
+    "slot": 1,
+    "cover": [
+     "Geschützt: Zifferblatt, Nicht stören, Beim Anheben einschalten.",
+     "Wecker gehören nicht dazu. Bei deiner Uhr geht es nicht für: Helligkeit und Vibration.",
+     "In dieser Zeit geht die Anzeige beim Anheben nicht an."
+    ],
+    "switch": true
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "look",
+    "want": [],
+    "cover": [
+     "Geschützt: Nicht stören, Beim Anheben einschalten.",
+     "Wecker gehören nicht dazu. Bei deiner Uhr geht es nicht für: Zifferblatt, Helligkeit und Vibration.",
+     "In dieser Zeit geht die Anzeige beim Anheben nicht an."
+    ],
+    "switch": false
+   }
+  ]
+ },
+ {
+  "name": "Karte: Uhr kennt keinen Zeitraum beim Anheben",
+  "steps": [
+   {
+    "t": "2026-12-28T21:00",
+    "do": "connected",
+    "want": []
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "on",
+    "want": []
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "config",
+    "want": [
+     "45:0101a4052800000000"
+    ],
+    "config": {
+     "45": "010000059f00000000"
+    }
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "config",
+    "want": [
+     "45:0101a4052800000000"
+    ],
+    "config": {
+     "45": "010000059f00000000"
+    }
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "config",
+    "want": [],
+    "config": {
+     "45": "010000059f00000000"
+    }
+   },
+   {
+    "t": "2026-12-28T21:00",
+    "do": "look",
+    "want": [],
+    "cover": [
+     "Geschützt: Beim Anheben einschalten.",
+     "Wecker gehören nicht dazu. Bei deiner Uhr geht es nicht für: Nicht stören, Helligkeit und Vibration."
+    ]
+   }
+  ]
  }
 ]
