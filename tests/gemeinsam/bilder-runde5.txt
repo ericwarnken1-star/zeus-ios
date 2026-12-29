@@ -1,0 +1,15 @@
+herz-start -zeus.tab 0 -zeus.design glas
+herz-start-hell -zeus.tab 0 -zeus.design hell
+herz-uhr -screen hud -zeus.design cyber
+herz-level -screen level -pro.boss YES -zeus.design glas
+foto-training -zeus.tab 1 -zeus.design glas
+foto-training-gerollt -zeus.tab 1 -zeus.design glas -scroll.y 60
+foto-training-weit -zeus.tab 1 -zeus.design cyber -scroll.y 300
+foto-essen -zeus.tab 2 -zeus.design glas
+foto-essen-gerollt -zeus.tab 2 -zeus.design dunkel -scroll.y 60
+foto-essen-hell -zeus.tab 2 -zeus.design hell
+foto-wohl -screen wellness -zeus.design glas
+foto-freunde -screen social -zeus.design glas
+foto-kraft -screen kraft -zeus.design glas
+foto-tag -screen progress -zeus.design glas -zeus.bigText YES
+foto-plan -screen essensplan -zeus.design cyber

@@ -17,7 +17,7 @@ struct PantryView: View {
 
     var body: some View {
         let items = pantry.state.items + lost, soon = Pantry.soon(items)
-        MealPage(title: "Vorrat") {
+        MealPage(title: "Vorrat", photo: .essen) {
             BoughtPanel()
             input
             if items.isEmpty {

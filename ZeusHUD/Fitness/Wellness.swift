@@ -434,19 +434,18 @@ struct WellnessView: View {
     var body: some View {
         ZStack {
             HUDBackground()
-            VStack(spacing: 10) {
-                Picker("", selection: $tab) {
-                    Text("Stimmung").tag(0); Text("Zyklus").tag(1); Text("Medikamente").tag(2)
-                }.pickerStyle(.segmented).padding(.horizontal, 16).padding(.top, 8)
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 12) {
-                        switch tab {
-                        case 0: MoodPanel()
-                        case 1: CyclePanel()
-                        default: MedsPanel()
-                        }
-                    }.padding(16)
-                }
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.wohl)
+                    Picker("", selection: $tab) {
+                        Text("Stimmung").tag(0); Text("Zyklus").tag(1); Text("Medikamente").tag(2)
+                    }.pickerStyle(.segmented)
+                    switch tab {
+                    case 0: MoodPanel()
+                    case 1: CyclePanel()
+                    default: MedsPanel()
+                    }
+                }.padding(16)
             }
         }
         .navigationTitle("Wohlbefinden")
@@ -885,6 +884,7 @@ struct LevelView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.freunde)
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {
                             HStack(alignment: .firstTextBaseline) {

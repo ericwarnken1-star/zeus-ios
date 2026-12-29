@@ -21,6 +21,7 @@ struct NutritionTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
+                    PhotoSpace(.essen, bar: false)
                     TabHeader(title: "Ernährung", subtitle: "Kalorien · Nährwerte · Wasser · Gewicht")
                     HStack {
                         dayButton("chevron.left", "Ein Tag zurück", -1)
@@ -270,6 +271,7 @@ struct GoalsView: View {
         ZStack {
             HUDBackground()
             ScrollView { VStack(alignment: .leading, spacing: 14) {
+                PhotoSpace(.essen)
                 HStack { Text("Ziele").font(HUDFont.title); Spacer(); Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100) }
                 Stepper(value: Binding(get: { n.goals.kcal }, set: { n.goals.kcal = $0; KcalStore.shared.answered() }), in: 1200...4500, step: 50) { Text("Kalorien: \(Int(n.goals.kcal).formatted()) kcal").font(HUDFont.body(16)) }
                 Stepper(value: $n.goals.proteinPerKg, in: 0.8...2.5, step: 0.1) { Text(String(format: "Eiweiß: %.1f g pro kg (%d g)", locale: german, n.goals.proteinPerKg, Int(n.proteinGoal))).font(HUDFont.body(16)) }

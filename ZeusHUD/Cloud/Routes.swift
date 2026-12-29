@@ -193,6 +193,7 @@ struct RoutesView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.freunde)
                     HStack {
                         Text("Routen").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()

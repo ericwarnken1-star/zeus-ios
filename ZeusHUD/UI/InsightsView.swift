@@ -13,6 +13,7 @@ struct InsightsView: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
+                    PhotoSpace(.wohl)
                     PageHead {
                         HStack {
                             Text("Bericht").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)

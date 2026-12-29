@@ -24,6 +24,7 @@ struct TrainingTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
+                    PhotoSpace(.training, bar: false)
                     TabHeader(title: "Training", subtitle: "Pulszonen · Mini-Workouts · Geräte")
                     hero
                     HStack(spacing: 10) {
@@ -119,8 +120,8 @@ struct TabHeader: View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(HUDFont.largeTitle).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)
-                    .shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 6)
-                if !subtitle.isEmpty && AppDesign.current.techy { Text(subtitle).font(HUDFont.mono(10, bold: false)).tracking(2).textCase(.uppercase).foregroundColor(Palette.dim) }
+                    .shadow(color: AppDesign.current.techy ? pal.accent : PagePhoto.on ? .black.opacity(0.7) : .clear, radius: 6)
+                if !subtitle.isEmpty && AppDesign.current.techy { Text(subtitle).font(HUDFont.mono(10, bold: false)).tracking(2).textCase(.uppercase).foregroundColor(PagePhoto.on ? Palette.text : Palette.dim) }
             }
             Spacer()
         }.padding(.top, 8)
@@ -265,6 +266,7 @@ struct GymView: View {
                 HUDBackground()
                 ScrollView {
                     VStack(spacing: 14) {
+                        PhotoSpace(.training)
                         HStack {
                             Text("Geräte").font(HUDFont.title).foregroundColor(Palette.text)
                             Spacer()
