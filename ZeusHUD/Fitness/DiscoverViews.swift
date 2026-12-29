@@ -35,7 +35,7 @@ struct DiscoverView: View {
 
     var body: some View {
         let open = wishes.list.filter { !$0.done }.count
-        MealPage(title: "Entdecken") {
+        MealPage(title: "Entdecken", photo: .entdecken) {
             Segmented(options: [(0, "Suchen"), (1, "Ideen"), (2, open == 0 ? "Merkliste" : "Merkliste (\(open))")], selection: $tab)
             switch tab {
             case 0: SearchTab(query: $query, group: $group) { place = $0 }

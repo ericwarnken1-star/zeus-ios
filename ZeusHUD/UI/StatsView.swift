@@ -100,7 +100,7 @@ struct StatsView: View {
             HUDBackground()
             ScrollViewReader { proxy in ScrollView {
                 VStack(spacing: 14) {
-                    PhotoSpace(.wohl)
+                    PhotoSpace(.tag)
                     PageHead {
                         HStack {
                             Text("Statistik").font(HUDFont.title).tracking(HUDFont.wide(3)).textCase(HUDFont.textCase).foregroundColor(Palette.text)

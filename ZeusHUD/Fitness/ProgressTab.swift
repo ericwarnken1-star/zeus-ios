@@ -19,7 +19,7 @@ struct ProgressTab: View {
             HUDBackground()
             ScrollView {
                 VStack(spacing: 14) {
-                    PhotoSpace(.wohl)
+                    PhotoSpace(.tag)
                     PageHead {
                         HStack(alignment: .top) {
                             TabHeader(title: "Mein Tag")

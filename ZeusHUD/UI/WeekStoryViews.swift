@@ -533,7 +533,7 @@ struct WeekView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    PhotoSpace(.wohl)
+                    PhotoSpace(.tag)
                     PageHead { EmptyView() }
                     newest(s, WeekStories.key(weeks[0]))
                     if !old.isEmpty {
