@@ -127,9 +127,9 @@ jobs:
       matrix:   # GitHub teilt nicht immer jede Mac-Art zu. Von „neu“ und „alt“ arbeitet je der erste, der einen Mac bekommt.
         include:
           # neu: Xcode 26 oder 27 wie bei Codemagic für den App Store, mit dem Glas-Aussehen von iOS 26
-          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-runde5.txt}
-          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-runde5.txt}
-          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-runde5.txt}
+          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-runde6.txt}
+          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-runde6.txt}
+          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-runde6.txt}
           # alt: Xcode 16.4 mit iOS 18
           - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder5-alt.txt}
           - {os: macos-15-intel, art: alt, bilder: tests/gemeinsam/bilder5-alt.txt}
