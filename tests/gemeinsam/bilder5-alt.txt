@@ -7,3 +7,5 @@ foto-kraft -screen kraft -zeus.design glas
 fotos-tag -screen progress -zeus.design glas
 fotos-coach -zeus.tab 3 -zeus.design glas
 fotos-uhr -screen hud -zeus.design glas
+uebungen -screen uebungen -zeus.design glas
+plan-anpassen -screen trainingsplan-anpassen -zeus.design glas
