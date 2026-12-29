@@ -195,6 +195,7 @@ enum Screenshots {
         case "account-post": AccountView().onAppear { Cloud.shared.waiting = .init(mail: "anna@example.org", sent: Date()) }
         case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()
+        case "uebungen": ExercisesView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
@@ -245,6 +246,7 @@ enum Screenshots {
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }
         case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
+        case "trainingsplan-anpassen": TrainEditView(ref: TrainPlans.shared.demoDay).onAppear { TrainPlans.shared.demo() }
         case "trainingsplan-satz": TrainPlayerView(ref: TrainPlans.shared.demoDay, light: false).onAppear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { TrainRun.shared.demo() } }
         case "essensplan": NavigationStack { MealPlanView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }
         case "vorlieben": NavigationStack { MealPrefsView() }.environment(\.pageTint, Dest.essensplan.pageTint).onAppear { MealPlans.shared.demo() }

@@ -203,6 +203,7 @@ struct TrainDayView: View {
     @State private var taken = false
     @State private var gps: PlanSession?
     @State private var exercise: Exercise?
+    @State private var editing = false
 
     var body: some View {
         ZStack {
@@ -219,6 +220,7 @@ struct TrainDayView: View {
         .fullScreenCover(isPresented: $player) { TrainPlayerView(ref: ref, light: light).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .fullScreenCover(item: $gps) { RunView(plan: $0, go: true).clockVeil().environmentObject(w).environment(\.palette, pal) }
         .sheet(item: $exercise) { TrainExerciseView(exercise: $0).environment(\.palette, pal) }
+        .sheet(isPresented: $editing) { TrainEditView(ref: ref).environment(\.palette, pal) }
         .alert("Es läuft schon ein Training", isPresented: $taken) { Button("OK", role: .cancel) {} } message: { Text("Beende es zuerst, dann kannst du diese Einheit starten.") }
     }
 
@@ -267,6 +269,7 @@ struct TrainDayView: View {
         ForEach(Array(s.blocks.enumerated()), id: \.offset) { _, b in
             BlockPanel(block: TrainRules.block(b, week: ref.week, weeks: p.weeks, adj: adj, light: light)) { exercise = $0 }
         }
+        if !s.blocks.isEmpty { Button { editing = true } label: { Label("Übungen und Sätze anpassen", systemImage: "slider.horizontal.3") }.buttonStyle(HUDButtonStyle()) }
         HStack(spacing: 10) {
             Button(done ? "Doch nicht erledigt" : "Erledigt") { if done { plans.reopen(key) } else { plans.complete(TrainPlans.planSession(p, s, ref.week)) } }.buttonStyle(HUDButtonStyle(active: done))
             Button(train.busy == "\(s.ab).\(s.day)" ? "Sucht …" : "Andere Einheit") {
@@ -363,7 +366,7 @@ private struct BlockPanel: View {
         let side = i.side && (i.secs == 0 || !["circuit", "hiit", "tabata"].contains(block.method)) ? " je Seite" : ""
         switch block.method {
         case "pyramid": return "12, 10, 8, 6"
-        case "sets", "heavy", "superset", "dropset", "slow": return "\(block.rounds) × \(i.reps)\(side)"
+        case "sets", "heavy", "superset", "dropset", "slow": return "\(block.rounds) × \(i.reps == 0 && i.secs > 0 ? "\(i.secs) s" : "\(i.reps)")\(side)"
         case "iso": return "\(block.rounds) × \(i.secs) s\(side)"
         case "emom", "amrap": return "\(i.reps) ×"
         default: return "\(i.secs) s\(side)"
@@ -374,6 +377,8 @@ private struct BlockPanel: View {
 /// Anleitung zu einer Übung, auch ohne Kraft-Logbuch
 struct TrainExerciseView: View {
     let exercise: Exercise
+    /// Aus der Übungs-Bibliothek: mit dem Weg ins Kraft-Logbuch
+    var log = false
     @Environment(\.dismiss) private var dismiss
     var body: some View {
         ZStack {
@@ -387,6 +392,7 @@ struct TrainExerciseView: View {
                     }
                     ExercisePicture(exercise: exercise)
                     HowTo(exercise: exercise)
+                    if log { LogButton(exercise: exercise) }
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }

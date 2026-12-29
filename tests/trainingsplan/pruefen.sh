@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")/../.."
 T=$(mktemp -d)
 swiftc -parse ZeusHUD/Fitness/*.swift ZeusHUD/App/*.swift ZeusHUD/Cloud/*.swift ZeusHUD/Model/*.swift
-cp ZeusHUD/Fitness/TrainRules.swift "$T/"
+cp ZeusHUD/Fitness/{TrainRules,ExerciseData,ExerciseLibrary}.swift "$T/"
 sed -e 's/^import SwiftUI$/import Foundation/' ZeusHUD/Fitness/TrainPlan.swift > "$T/TrainPlan.swift"
 sed -e 's/^import .*/import Foundation/' -e 's/#if targetEnvironment(simulator)/#if true/' ZeusHUD/Fitness/TrainRun.swift > "$T/TrainRun.swift"
 sed -e '/^#if targetEnvironment/d' -e '/^#endif/d' ZeusHUD/Fitness/TrainPlanDemo.swift > "$T/TrainPlanDemo.swift"

@@ -40,6 +40,9 @@ jobs:
       - name: Trainingsplan
         if: '!cancelled()'
         run: tests/trainingsplan/pruefen.sh
+      - name: Übungen und eigene Änderungen am Plan
+        if: '!cancelled()'
+        run: tests/uebungen/pruefen.sh
       - name: Einzelnes Training, Kraft-Logbuch und Wecker
         if: '!cancelled()'
         run: tests/training/pruefen.sh
