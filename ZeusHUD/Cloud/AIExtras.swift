@@ -65,6 +65,8 @@ struct MealPhotoView: View {
     @Environment(\.dismiss) var dismiss
     @State private var camera = true
     @State private var image: UIImage?
+    /// Erst auswerten, wenn die Kamera ganz zu ist: Sonst verschwindet die Frage nach der Zustimmung mit ihr
+    @State private var pending: UIImage?
     @State private var items: [SpokenItem] = []
     @State private var busy = false
     @State private var error = ""
@@ -90,18 +92,21 @@ struct MealPhotoView: View {
                         Text("Geschätzt. Stimmt etwas nicht? Tippe auf den Namen, um das Lebensmittel oder die Menge zu ändern.").font(HUDFont.body(13)).foregroundColor(Palette.dim)
                         Button(items.count == 1 ? "Eintragen" : "Alle \(items.count) eintragen") { Haptic.success(); dismiss(); onDone(); items.enter(open: day) }.buttonStyle(HUDButtonStyle(filled: true))
                     }
+                    if let img = image, items.isEmpty, !busy {
+                        Button("Dieses Foto auswerten") { analyze(img) }.buttonStyle(HUDButtonStyle(filled: true))
+                    }
                     Button("Neues Foto") { camera = true }.buttonStyle(HUDButtonStyle())
                 }.padding(16)
             }
         }
-        .sheet(isPresented: $camera) { CameraPicker { img in analyze(img) }.ignoresSafeArea() }
+        .sheet(isPresented: $camera, onDismiss: { if let p = pending { pending = nil; analyze(p) } }) { CameraPicker { pending = $0 }.ignoresSafeArea() }
     }
 
     private func analyze(_ img: UIImage) {
         image = img; items = []; error = ""
         guard Cloud.shared.loggedIn else { error = "Für die Foto-Schätzung bitte zuerst unter Mehr › Konto anmelden."; return }
         // Fehlt die Zustimmung noch, geht es danach mit diesem Foto weiter
-        Consent.shared.withAI { estimate(img) }
+        Consent.shared.withAI(otherwise: { error = "Ohne Zustimmung wird kein Foto verschickt." }) { error = ""; estimate(img) }
     }
 
     private func estimate(_ img: UIImage) {

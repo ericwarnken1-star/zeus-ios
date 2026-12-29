@@ -1,0 +1,11 @@
+glas-start -zeus.tab 0 -zeus.design glas
+glas-start-seite2 -zeus.tab 0 -home.page 1 -zeus.design glas
+glas-start-dunkel -zeus.tab 0 -zeus.design dunkel
+glas-start-hell -zeus.tab 0 -zeus.design hell
+glas-start-cyber -zeus.tab 0 -zeus.design cyber
+glas-start-gross -zeus.tab 0 -zeus.design glas -zeus.bigText YES
+glas-mehr -zeus.tab 4 -zeus.design glas
+glas-training -zeus.tab 1 -zeus.design glas
+glas-aussehen -screen design -zeus.design glas
+glas-einstellungen -screen einstellungen -zeus.design glas
+glas-konto -screen account -zeus.design glas

@@ -726,6 +726,7 @@ struct SettingsView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PhotoSpace(.mehr)
                     SearchField("Einstellung suchen, z. B. Schrift", text: $q)
                     if q.trimmingCharacters(in: .whitespaces).isEmpty { areas } else { hits }
                 }
@@ -770,6 +771,7 @@ struct SettingsAreaView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.mehr)
                     if area == .setHinweise { NotesOff() }
                     ForEach(area.blocks) { b in
                         SectionTitle(text: b.title)

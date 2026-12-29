@@ -14,6 +14,7 @@ struct MoreTab: View {
         NavigationStack(path: $router.morePath) {
             ZStack {
                 HUDBackground()
+                PhotoBackdrop(photo: .mehr)
                 MenuView()
             }
             .clockVeil()

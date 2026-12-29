@@ -21,6 +21,7 @@ private struct Page<C: View>: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PhotoSpace(.mehr)
                     HStack {
                         Text(title).font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()

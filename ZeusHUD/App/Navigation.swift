@@ -462,16 +462,16 @@ struct RoundTile: View {
                         let kids = Array(Areas.shared.menu(dest.children).prefix(4))
                         LazyVGrid(columns: [GridItem(.fixed(size * 0.24)), GridItem(.fixed(size * 0.24))], spacing: size * 0.06) {
                             ForEach(kids) { k in
-                                RoundedRectangle(cornerRadius: 4).fill(k.color).frame(width: size * 0.24, height: size * 0.24)
-                                    .overlay(Image(systemName: k.symbol).font(.system(size: TextScale.f * size * 0.12, weight: .bold)).foregroundColor(.white))
+                                IconFill(color: k.color).frame(width: size * 0.24, height: size * 0.24).clipShape(RoundedRectangle(cornerRadius: 4))
+                                    .overlay(Image(systemName: k.symbol).font(.system(size: TextScale.f * size * 0.12, weight: .bold)).foregroundColor(IconFill.ink(k.color)))
                             }
                         }
                     } else {
-                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.4, weight: .semibold)).foregroundColor(.white)
+                        Image(systemName: dest.symbol).font(.system(size: TextScale.f * size * 0.4, weight: .semibold)).foregroundColor(IconFill.ink(dest.color))
                     }
                 }
                 .frame(width: size, height: size)
-                .overlay(IconOutline(size: size).stroke(IconFill.edge, lineWidth: 1))
+                .overlay(IconOutline(size: size).stroke(IconFill.rim(dest.color), lineWidth: 1))
                 .overlay(alignment: .topTrailing) { ProLockBadge(dest: dest, size: size) }
                 .shadow(color: .black.opacity(0.2), radius: 5, y: 3)
                 Text(dest.title).font(HUDFont.ui(12, .semibold)).foregroundColor(Palette.text)
@@ -521,6 +521,7 @@ struct AllFunctionsView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PhotoSpace(.mehr)
                     ForEach(folders) { section($0.name, $0.apps) }
                     if !gone.isEmpty { section("Ausgeblendet", gone) }
                     Button("Meine Bereiche") { Router.shared.open(.setBereiche) }.buttonStyle(HUDButtonStyle())
@@ -558,7 +559,7 @@ struct SearchView: View {
         Button(action: action) {
             HStack(spacing: 12) {
                 IconFill(color: color).frame(width: 36, height: 36).clipShape(IconOutline(size: 36))
-                    .overlay(Image(systemName: symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(.white))
+                    .overlay(Image(systemName: symbol).font(.system(size: TextScale.f * 15, weight: .semibold)).foregroundColor(IconFill.ink(color)))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(title).font(HUDFont.ui(16, .medium)).foregroundColor(Palette.text)
                     if !hint.isEmpty { Text(hint).font(HUDFont.ui(13)).foregroundColor(Palette.dim) }
@@ -619,6 +620,7 @@ struct DesignView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.mehr)
                     SectionTitle(text: "Design")
                     ForEach(AppDesign.allCases) { d in
                         Button { design = d.rawValue } label: {
@@ -666,7 +668,7 @@ struct DesignView: View {
     @ViewBuilder private func preview(_ d: AppDesign) -> some View {
         switch d {
         case .cyber: ZStack { Color(hex: 0x02070f); Circle().fill(Color(hex: 0x29d9ff)).frame(width: 18).blur(radius: 6) }
-        case .glas: LinearGradient(colors: [Color(hex: 0x3f7bff), Color(hex: 0x7a63f2), Color(hex: 0xb765c9)], startPoint: .topLeading, endPoint: .bottomTrailing)
+        case .glas: LinearGradient(colors: [Color(hex: 0x12233f), Color(hex: 0x7a2f36), Color(hex: 0x0a0c14)], startPoint: .top, endPoint: .bottom)
         case .warm: LinearGradient(colors: [Color(hex: 0x3a4152), Color(hex: 0x9a6a52), Color(hex: 0x2a1f1c)], startPoint: .top, endPoint: .bottom)
         case .dunkel: Color.black.overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.white.opacity(0.18)))
         case .hell: Color(hex: 0xf2f2f7).overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.gray.opacity(0.3)))

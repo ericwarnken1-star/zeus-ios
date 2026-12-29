@@ -509,8 +509,9 @@ struct WeekBanner: View {
                     .buttonStyle(.plain).accessibilityLabel("Hinweis ausblenden")
             }
             .foregroundColor(.white)
-            .background(LinearGradient(colors: [Color(hex: 0x3a17c9), Color(hex: 0x8a3ffc)], startPoint: .topLeading, endPoint: .bottomTrailing))
+            .background(LinearGradient(colors: IconFill.deep ? [Color(hex: 0x33265f), Color(hex: 0x191629)] : [Color(hex: 0x3a17c9), Color(hex: 0x8a3ffc)], startPoint: .topLeading, endPoint: .bottomTrailing))
             .clipShape(ChamferShape())
+            .overlay { if IconFill.deep { ChamferShape().stroke(Color.white.opacity(0.14), lineWidth: 1).allowsHitTesting(false) } }
             .transition(.move(edge: .top).combined(with: .opacity))
         }
     }
