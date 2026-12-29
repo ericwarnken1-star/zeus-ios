@@ -196,6 +196,7 @@ enum Screenshots {
         case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()
         case "uebungen": ExercisesView()
+        case "atmen": BreathView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)

@@ -80,10 +80,11 @@ struct IconChip: View {
     let color: Color
     var size: CGFloat = 30
     var body: some View {
-        Image(systemName: symbol).font(.system(size: size * 0.5, weight: .semibold)).foregroundColor(.white)
+        Image(systemName: symbol).font(.system(size: size * 0.5, weight: .semibold)).foregroundColor(IconFill.ink(color))
             .frame(width: size, height: size)
-            .background(LinearGradient(colors: [color.blended(.white, 0.20), color.blended(.black, 0.08)], startPoint: .top, endPoint: .bottom))
+            .background(IconFill.deep ? AnyView(IconFill(color: color)) : AnyView(LinearGradient(colors: [color.blended(.white, 0.20), color.blended(.black, 0.08)], startPoint: .top, endPoint: .bottom)))
             .clipShape(IconOutline(size: size))
+            .overlay { if IconFill.deep { IconOutline(size: size).stroke(IconFill.rim(color), lineWidth: 0.8) } }
             .accessibilityHidden(true)
     }
 }
@@ -449,6 +450,23 @@ extension Sport {
     }
 }
 
+/// Fläche einer Farbkarte: in Glas und Schlicht dunkel tief und ruhig mit einem Farbschein oben rechts, sonst kräftig
+struct HeroFill: View {
+    let colors: [Color]
+    let light: Double
+    let reach: CGFloat
+    var body: some View {
+        let a = colors.first ?? .gray, b = colors.last ?? .gray
+        if IconFill.deep {
+            LinearGradient(colors: [a.blended(UIColor(hex: 0x14161f), 0.66), b.blended(UIColor(hex: 0x0d0e14), 0.86)], startPoint: .topLeading, endPoint: .bottomTrailing)
+                .overlay(RadialGradient(colors: [a.opacity(0.48), .clear], center: .topTrailing, startRadius: 0, endRadius: reach))
+        } else {
+            LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+                .overlay(RadialGradient(colors: [.white.opacity(light), .clear], center: .topLeading, startRadius: 0, endRadius: reach))
+        }
+    }
+}
+
 /// Große farbige Karte mit Lichtschein und durchscheinendem Symbol
 struct HeroCard<C: View>: View {
     let colors: [Color]
@@ -461,8 +479,7 @@ struct HeroCard<C: View>: View {
             .background(alignment: .topTrailing) {
                 Image(systemName: symbol).font(.system(size: 150, weight: .bold)).foregroundColor(.white.opacity(0.17)).offset(x: 22, y: 6)
             }
-            .background(RadialGradient(colors: [.white.opacity(0.20), .clear], center: .topLeading, startRadius: 0, endRadius: 330))
-            .background(LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+            .background(HeroFill(colors: colors, light: 0.20, reach: 330))
             .clipShape(shape)
             .overlay(shape.stroke(LinearGradient(colors: [.white.opacity(0.45), .clear, .white.opacity(0.16)], startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 1))
             .shadow(color: (colors.last ?? .black).opacity(AppDesign.current.light ? 0.30 : 0), radius: 14, y: 8)
@@ -560,8 +577,7 @@ struct MiniCard: View {
             .background(alignment: .topTrailing) {
                 Image(systemName: l.symbol).font(.system(size: 88, weight: .bold)).foregroundColor(.white.opacity(0.20)).offset(x: 16, y: -4)
             }
-            .background(RadialGradient(colors: [.white.opacity(0.24), .clear], center: .topLeading, startRadius: 0, endRadius: 150))
-            .background(LinearGradient(colors: techy ? [pal.accent.opacity(0.45), Color(hex: 0x041420)] : l.colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+            .background(HeroFill(colors: techy ? [pal.accent.opacity(0.45), Color(hex: 0x041420)] : l.colors, light: 0.24, reach: 150))
             .clipShape(ChamferShape())
         }
         .buttonStyle(SoftPress()).accessibilityLabel("\(workout.name), \(workout.minutes) Minuten. \(workout.goal)")

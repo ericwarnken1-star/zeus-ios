@@ -214,6 +214,7 @@ struct GuidesView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    PhotoSpace(.mehr)
                     Text("Was möchtest du verbinden? Tippe es an. Du kommst auf die richtige Seite, und die Schritte sind dort schon offen.")
                         .font(HUDFont.body(16)).foregroundColor(Palette.text)
                     ForEach(Guide.all) { g in AskCard(symbol: g.look.symbol, color: g.look.color, text: g.titel) { Guides.shared.show(g) } }

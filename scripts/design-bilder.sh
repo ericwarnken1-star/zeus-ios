@@ -72,6 +72,21 @@ cyber-seite2 -zeus.tab 0 -home.page 1 -zeus.design cyber
 cyber-training -zeus.tab 1 -zeus.design cyber
 LISTE
 fi
+if [ -n "$KLEIN" ]; then   # eigene Liste für ein kleines iPhone (375 x 667 Punkte), zeigt, ob alles auf den Bildschirm passt
+  GROSS="$UDID"
+  if UDID=$(xcrun simctl create klein "iPhone SE (3rd generation)"); then
+    xcrun simctl shutdown "$GROSS" || true
+    xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b
+    xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 || true
+    xcrun simctl install "$UDID" "$(find build/Build/Products -name "ZeusHUD.app" -maxdepth 3 | head -1)"
+    xcrun simctl privacy "$UDID" grant location de.zeushud.app || true
+    shot warm "-zeus.tab 0 -zeus.design glas"; sleep 15; rm "$SHOTS/warm.png"
+    while read -r name args; do [ -n "$name" ] && shot "$name" "$args" </dev/null; done < "$KLEIN"
+    xcrun simctl shutdown "$UDID" || true
+    xcrun simctl delete "$UDID" || true
+  else echo "Kein kleines iPhone da"; fi
+  UDID="$GROSS"; xcrun simctl boot "$UDID" || true; xcrun simctl bootstatus "$UDID" -b
+fi
 if [ -n "$OLD" ]; then
   git worktree add -f ../alt "$OLD" && build ../alt
   shot warm "-zeus.tab 0 -zeus.design glas"; rm "$SHOTS/warm.png"

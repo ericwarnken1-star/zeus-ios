@@ -20,6 +20,7 @@ struct AccountView: View {
             HUDBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    PhotoSpace(.mehr)
                     HStack {
                         Text("Konto & Freunde").font(HUDFont.title).foregroundColor(Palette.text)
                         Spacer()

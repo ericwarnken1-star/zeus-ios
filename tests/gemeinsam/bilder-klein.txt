@@ -1,0 +1,6 @@
+klein-start -zeus.tab 0 -zeus.design glas
+klein-start-gross -zeus.tab 0 -zeus.design glas -zeus.bigText YES
+klein-start-hell -zeus.tab 0 -zeus.design hell
+klein-mehr -zeus.tab 4 -zeus.design glas -pro.boss YES
+klein-coach -zeus.tab 3 -zeus.design glas
+klein-uhr -screen hud -zeus.design glas
