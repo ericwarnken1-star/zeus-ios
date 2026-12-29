@@ -114,11 +114,14 @@ struct ContentView: View {
     }
 
     private var hero: some View {
-        ZStack {
-            HUDRings(beatToken: beatToken)
-            HeartView(style: style, bpm: w.bpm).padding(50)
+        // Der Puls steht unter dem Herz, sonst liegt er auf der Herzspitze und dem Ring
+        VStack(spacing: 6) {
+            ZStack {
+                HUDRings(beatToken: beatToken)
+                HeartView(style: style, bpm: w.bpm).padding(50)
+            }
+            .frame(height: min(UIScreen.main.bounds.width * 0.92, 400))
             VStack(spacing: 4) {
-                Spacer()
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(w.bpm.map(String.init) ?? "--").font(HUDFont.display(64, black: true)).foregroundColor(Palette.text)
                         .shadow(color: AppDesign.current.techy ? pal.accent.opacity(0.9) : .clear, radius: 12)
@@ -128,7 +131,6 @@ struct ContentView: View {
             }
             .padding(.bottom, 4)
         }
-        .frame(height: min(UIScreen.main.bounds.width * 0.92, 400))
     }
 
     private var stylePicker: some View {
