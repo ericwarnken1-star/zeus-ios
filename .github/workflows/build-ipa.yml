@@ -2,7 +2,7 @@ name: iPhone-App bauen (.ipa)
 
 on:
   push:
-    branches-ignore: [gemeinsam, essen-sprache, testversion]   # gemeinsam baut schon in gemeinsam-pruefen.yml, testversion bei Codemagic
+    branches-ignore: [gemeinsam, essen-sprache, testversion, rekorde]   # gemeinsam baut schon in gemeinsam-pruefen.yml, testversion bei Codemagic
   workflow_dispatch:
 
 permissions:
