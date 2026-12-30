@@ -26,10 +26,13 @@ enum ExInfo {
 
 /// Wie man atmet und wie viel man macht, je nach Art der Übung (Web: exBreath und exDose, Android: ExAdvice)
 enum ExAdvice {
+    /// Flotte Übungen: auf Zeit statt auf Wiederholungen
+    private static let tempo = Set("jumpingjack highknees buttkick march stepjack sealjack jumprope mountain skater flutter bicycle swimmer crabwalk band_walk".split(separator: " ").map(String.init))
     static func breath(_ id: String) -> String {
         let g = ExInfo.groups(id)
         if g.contains("dehnen") { return "Tief einatmen, beim Ausatmen etwas weiter in die Dehnung." }
         if g.contains("kampf") { return "Bei jedem Schlag oder Tritt kurz und kräftig ausatmen." }
+        if tempo.contains(id) { return "Ruhig weiteratmen, nie die Luft anhalten." }
         switch ExInfo.kind(id) {
         case .time: return "Ruhig weiteratmen, nie die Luft anhalten."
         case .cardio: return "Gleichmäßig atmen. Kannst du noch sprechen, passt das Tempo."
@@ -40,6 +43,7 @@ enum ExAdvice {
         let g = ExInfo.groups(id), k = ExInfo.kind(id), s = ExInfo.side(id) ? " je Seite" : ""
         if g.contains("dehnen") { return k == .body ? "8 bis 10 langsame Wiederholungen\(s)." : "2 Mal 30 Sekunden\(s)." }
         if g.contains("kampf") { return "3 Runden zu 1 bis 2 Minuten, dazwischen 1 Minute Pause." }
+        if tempo.contains(id) { return "3 Mal 30 bis 45 Sekunden." }
         switch k {
         case .time: return "3 Mal 20 bis 45 Sekunden\(s)."
         case .cardio: return ""

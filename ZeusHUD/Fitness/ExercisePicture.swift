@@ -127,9 +127,9 @@ struct ExercisePicture: View {
                 if kind == "film" { ExerciseFilm(id: exercise.id) }
                 else {
                     ExerciseStill(id: exercise.id, end: kind == "b")
-                        .accessibilityHidden(false).accessibilityLabel("\(exercise.name), \(kind == "b" ? "Ende" : "Start")")
+                        .accessibilityHidden(false).accessibilityLabel("\(exercise.name), \(kind == "b" ? "Ende" : "Anfang")")
                 }
-                HStack(spacing: 8) { thumb("a", "Start"); thumb("b", "Ende"); thumb("film", "Bewegung") }
+                HStack(spacing: 8) { thumb("a", "Anfang"); thumb("b", "Ende"); thumb("film", "Bewegung") }
             }
         }
     }
