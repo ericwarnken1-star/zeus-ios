@@ -392,7 +392,7 @@ struct TrainExerciseView: View {
                     }
                     ExercisePicture(exercise: exercise)
                     HowTo(exercise: exercise)
-                    if log { LogButton(exercise: exercise) }
+                    if log { LogButton(exercise: exercise); RecordsOf(exercise: exercise.id) }
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
             }

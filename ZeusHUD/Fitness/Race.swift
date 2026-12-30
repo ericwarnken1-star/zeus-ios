@@ -77,6 +77,8 @@ final class RaceTrack {
     }
     func seconds(at m: Double) -> Double { mix(m, \.m, \.s) }
     func meters(at s: Double) -> Double { mix(s, \.s, \.m) }
+    /// Alle Punkte der Strecke: Weg (m) und bewegte Zeit (s)
+    func each(_ f: (Double, Double) -> Void) { for p in pts { f(p.m, p.s) } }
     func point(at m: Double) -> RacePoint { place(mix(m, \.m, \.x), mix(m, \.m, \.y)) }
 
     /// Beste Stelle zwischen `lo` und `hi` Metern, höchstens 45 m neben der Strecke; `cost` bewertet Abstand und Stelle

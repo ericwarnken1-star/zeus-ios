@@ -8,30 +8,21 @@ final class Records: ObservableObject {
     struct Run: Codable { var meters: Double = 0; var fastestKm: Double?; var longestMeters: Double = 0; var fastest5k: Double? }
     @Published private(set) var run: Run = Storage.load("records.json", as: Run.self) ?? Run()
 
-    /// `quiet`: ohne Mitteilung, für importierte Trainings von früher
-    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval], quiet: Bool = false) {
+    /// GPS-Kilometer zählen. Neue Rekorde aus Trainings meldet `Rec`.
+    func noteRun(meters: Double, seconds: TimeInterval, splits: [TimeInterval]) {
         var r = run
         r.meters += meters
-        if let f = splits.min(), f < (r.fastestKm ?? .infinity) {
-            r.fastestKm = f
-            Notifier.shared.post("🏆 Neuer Rekord: schnellster Kilometer", paceText(f) + " min", id: "pr.km")
-        }
-        if meters > r.longestMeters {
-            if r.longestMeters > 0, !quiet { Notifier.shared.post("🏆 Neuer Rekord: längste Strecke", String(format: "%.2f km", locale: german, meters / 1000), id: "pr.dist") }
-            r.longestMeters = meters
-        }
-        if splits.count >= 5 {
-            let t = splits.prefix(5).reduce(0, +)
-            if t < (r.fastest5k ?? .infinity) { r.fastest5k = t }
-        }
+        r.fastestKm = [r.fastestKm, splits.min()].compactMap { $0 }.min()
+        r.longestMeters = max(r.longestMeters, meters)
+        if splits.count >= 5 { r.fastest5k = min(r.fastest5k ?? .infinity, splits.prefix(5).reduce(0, +)) }
         run = r
         Storage.save(r, "records.json")
     }
 
     struct Item: Identifiable { let id = UUID(); let title: String; let value: String; let when: Date? }
 
-    /// Rekorde aus Uhr-Verlauf, Lauf-Daten und Kraft-Logbuch
-    func all(history h: HistoryData, live: LiveLog) -> [Item] {
+    /// Bestwerte aus dem Alltag, Training und Kraft stehen in `Rec`
+    func day(history h: HistoryData, live: LiveLog) -> [Item] {
         let cal = Calendar.current
         var out: [Item] = []
         var stepsByDay: [Date: Int] = [:]
@@ -41,18 +32,7 @@ final class Records: ObservableObject {
         var sleepByNight: [Date: Double] = [:]
         for s in h.sleep where s.stage != .awake { sleepByNight[s.night, default: 0] += s.end.timeIntervalSince(s.start) / 3600 }
         if let m = sleepByNight.max(by: { $0.value < $1.value }) { out.append(Item(title: "Längster Schlaf", value: String(format: "%.1f h", locale: german, m.value), when: m.key)) }
-        if let f = run.fastestKm { out.append(Item(title: "Schnellster km", value: paceText(f) + " min", when: nil)) }
-        if let f = run.fastest5k { out.append(Item(title: "Schnellste 5 km", value: String(format: "%d:%02d min", Int(f) / 60, Int(f) % 60), when: nil)) }
-        if run.longestMeters > 0 { out.append(Item(title: "Längste GPS-Strecke", value: String(format: "%.2f km", locale: german, run.longestMeters / 1000), when: nil)) }
         if run.meters > 0 { out.append(Item(title: "GPS-Kilometer gesamt", value: String(format: "%.1f km", locale: german, run.meters / 1000), when: nil)) }
-        let lifts = StrengthLog.shared.sets
-        let byEx = Dictionary(grouping: lifts, by: \.exercise)
-        for (ex, sets) in byEx.sorted(by: { $0.key < $1.key }) {
-            let kind = LiftRules.kind(ex), reps = LiftRules.byReps(kind, sets.map(\.work))
-            if let b = sets.filter({ !reps || $0.kg <= 0 }).max(by: { reps ? $0.reps < $1.reps : $0.oneRM < $1.oneRM }) {
-                out.append(Item(title: Catalog.exercise(ex).name, value: LiftRules.set(kind, b.work), when: b.date))
-            }
-        }
         return out
     }
 }

@@ -14,7 +14,7 @@ final class Backup: ObservableObject {
     @Published var busy = false
 
     /// Feste Liste: nur diese Dateien gehen in die Sicherung. Nicht dabei: Zyklus, Stimmung, Medikamente, Blutdruck-Tagebuch, Laborwerte, Blutzucker, Coach-Verlauf.
-    static let allowedFiles: [String] = ["history.json", "live.json", "workouts.json", "records.json", "badges.json", "lifts.json",
+    static let allowedFiles: [String] = ["history.json", "live.json", "workouts.json", "records.json", "badges.json", "lifts.json", "record-own.json", "record-tries.json",
                                          "plan-ai.json", "plan-done.json", "foods.json", "water.json", "weights.json",
                                          "goals.json", "fasts.json", "home.json"]
     private static let keyPrefixes = ["xp.", "adv.", "zeus.", "feed.", "run.", "backup.auto", "fluselo.", "recents"]

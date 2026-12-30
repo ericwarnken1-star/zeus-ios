@@ -19,7 +19,7 @@ enum AreaRules {
 
     /// Die erste Seite gibt Symbol und Farbe
     static let list = [
-        Area(key: "training", name: "Training", what: "Trainingsplan, GPS, Kraft, Geräte-Scan, Routen", pages: ["training", "kiplan", "plan", "gps", "nachtragen", "kraft", "geraete", "routen"]),
+        Area(key: "training", name: "Training", what: "Trainingsplan, GPS, Kraft, Rekorde, Geräte-Scan, Routen", pages: ["training", "kiplan", "plan", "gps", "nachtragen", "kraft", "rekorde", "geraete", "routen"]),
         Area(key: "food", name: "Essen und Einkaufen", what: "Ernährung, Wasser, Essensplan, Rezepte, Einkaufsliste, Vorrat",
              pages: ["ernaehrung", "essen", "essenSprache", "fotoEssen", "wasser", "ziele", "essensplan", "rezepte", "einkauf", "angebote", "vorrat"]),
         Area(key: "coach", name: "Coach", what: "Fragen an die KI", pages: ["coach"]),

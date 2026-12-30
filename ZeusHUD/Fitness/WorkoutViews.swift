@@ -263,6 +263,7 @@ struct WorkoutDetailView: View {
                         }
                     }
                     ValueTiles(tiles: tiles)
+                    RecordsFrom(workout: workout)
                     SplitRows(route: x.route, meters: workout.meters ?? 0, sport: sport)
                     PulsePanel(workout: workout, hr: x.hr, zones: x.zones)
                     ShoeOfWorkout(workout: workout)

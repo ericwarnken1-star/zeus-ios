@@ -151,6 +151,7 @@ final class WorkoutSession: ObservableObject {
             // Zuerst in der App speichern, Apple Health danach getrennt
             WorkoutLog.add(kind: sp.id, start: s, end: end, kcal: energy, meters: dist, avgHR: self.avgHR.map(Double.init), maxHR: self.maxSeen.map(Double.init), paused: off)
             WorkoutTraces.keep(kind: sp.id, start: s, hr: hrSamples)
+            Rec.shared.saved(kind: sp.id, start: s)
             self.saved = "\(sp.id)-\(Int(s.timeIntervalSince1970))"
             WorkoutRescue.clear(WorkoutRescue.free)
             Badges.shared.record(.workout)

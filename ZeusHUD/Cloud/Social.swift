@@ -191,6 +191,7 @@ struct SocialView: View {
             VStack(spacing: 10) {
                 PhotoSpace(.freunde, compact: true)
                 Segmented(options: [(0, "Feed"), (1, "Challenges"), (2, "Live")], selection: $tab).padding(.horizontal, 16).padding(.top, 8)
+                Button { Rec.shared.tab = 2; Router.shared.open(.rekorde) } label: { Label("Rekord-Duelle", systemImage: "trophy.fill") }.buttonStyle(HUDButtonStyle()).padding(.horizontal, 16)
                 if !cloud.loggedIn {
                     Panel {
                         VStack(alignment: .leading, spacing: 8) {

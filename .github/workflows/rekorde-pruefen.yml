@@ -1,0 +1,21 @@
+name: Rekorde bauen und Bilder machen (Simulator)
+on:
+  push:
+    branches: [rekorde]
+permissions:
+  contents: read
+concurrency:
+  group: rekorde
+  cancel-in-progress: true
+jobs:
+  bilder:
+    runs-on: macos-15-intel   # macos-15 wird zeitweise nicht zugeteilt
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: BILDER=tests/gemeinsam/bilder-rekorde.txt scripts/design-bilder.sh
+      - uses: actions/upload-artifact@v4
+        if: '!cancelled()'
+        with:
+          name: bilder
+          path: shots/*.jpg

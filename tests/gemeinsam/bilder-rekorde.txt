@@ -1,0 +1,10 @@
+rek-meine -screen rekorde -zeus.design glas
+rek-rekord -screen rekord -zeus.design glas
+rek-freunde -screen rekorde-freunde -zeus.design glas
+rek-duelle -screen rekorde-duelle -zeus.design glas
+rek-neu -screen rekord-neu -zeus.design glas
+rek-form -screen rekord-form -zeus.design hell
+rek-duell-neu -screen duell-neu -zeus.design cyber
+rek-meine-gross -screen rekorde -zeus.design hell -zeus.bigText YES
+rek-training -screen training-seite -zeus.design glas -scroll.y 500
+rek-reiter -zeus.tab 1 -zeus.design glas -scroll.y 900

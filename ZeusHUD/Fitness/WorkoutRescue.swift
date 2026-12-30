@@ -65,6 +65,7 @@ enum WorkoutRescue {
         let hrs = a.hr.map(\.v), sp = Sports.by(a.sport)
         WorkoutLog.add(kind: a.sport, start: a.start, end: a.savedAt, kcal: a.kcal, meters: a.meters, avgHR: average(hrs), maxHR: hrs.max(), paused: a.paused ?? 0)
         WorkoutTraces.keep(kind: a.sport, start: a.start, hr: a.hr, route: a.route.map { TrackPoint($0.location, s: $0.s) })
+        Rec.shared.saved(kind: a.sport, start: a.start, route: a.route.map { RacePoint($0.location, s: $0.s) })
         Badges.shared.record(.workout)
         XP.shared.workout(minutes: a.elapsed / 60, meters: a.meters ?? 0)
         if name == gps {

@@ -48,6 +48,7 @@ struct ZeusApp: App {
                         FamilyList.shared.syncIfOn()
                         Task { await AutoImport.shared.run() }
                         Strava.shared.open()
+                        RecordCloud.shared.refresh()
                         Task { await Support.shared.check() }
                         Task { await Pro.shared.refresh(); await Consent.shared.syncWithServer(); Consent.shared.askHealthIfNeeded(); Backup.shared.autoIfDue() }
                     }
@@ -196,6 +197,14 @@ enum Screenshots {
         case "tageskarte": ZStack { HUDBackground(); ShareCard(scores: DayScores(readiness: 82, strain: 11.4, sleepScore: 76), steps: 8420, streak: 4, accent: Color(hex: HeartStyle.holo.c)) }
         case "gym": GymView()
         case "uebungen": ExercisesView()
+        #if targetEnvironment(simulator)
+        case "rekorde", "rekorde-freunde", "rekorde-duelle":
+            NavigationStack { RecordsView() }.environment(\.pageTint, Dest.rekorde.pageTint).onAppear { RecordCloud.shared.sample(tab: s == "rekorde" ? 0 : s == "rekorde-freunde" ? 1 : 2) }
+        case "rekord-neu": NavigationStack { NewRecordView() }.environment(\.pageTint, Dest.rekorde.pageTint)
+        case "rekord-form": NavigationStack { NewRecordView(key: "lift:bb_bench:kg") }.environment(\.pageTint, Dest.rekorde.pageTint)
+        case "rekord": NavigationStack { RecordView(key: "sport:run:5000") }.environment(\.pageTint, Dest.rekorde.pageTint)
+        case "duell-neu": NavigationStack { NewDuelView(key: "sport:run:5000") }.environment(\.pageTint, Dest.rekorde.pageTint).onAppear { RecordCloud.shared.sample(tab: 2) }
+        #endif
         case "atmen": BreathView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])

@@ -6,6 +6,7 @@ extension LateWorkout {
     static func add(_ sport: Sport, start: Date, minutes: Int, kcal: Double, meters: Double?, pulse: Int?) {
         let end = start.addingTimeInterval(Double(minutes) * 60), secs = Double(minutes) * 60
         WorkoutLog.add(kind: sport.id, start: start, end: end, kcal: kcal, meters: meters, avgHR: pulse.map { Double($0) }, maxHR: nil, manual: true)
+        Rec.shared.saved(kind: sport.id, start: start)
         Badges.shared.record(.workout, on: start)
         XP.shared.workout(minutes: Double(minutes), meters: meters ?? 0)
         Cloud.shared.uploadWorkout(kind: sport.id, start: start, end: end, kcal: kcal, avgHR: pulse, maxHR: nil, meters: meters, seconds: secs)
