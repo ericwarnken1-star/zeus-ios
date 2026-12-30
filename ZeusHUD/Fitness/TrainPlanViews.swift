@@ -68,7 +68,7 @@ struct TrainPlanCard: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text("KI-Trainingsplan").font(HUDFont.ui(22, .bold)).foregroundColor(.white)
                 if train.busy == "plan" { HeroLine(text: "Die KI stellt gerade deinen Plan zusammen …") }
-                else if p == nil { HeroLine(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht: Die KI baut deinen Plan für 58 Ziele, von Bodybuilding bis Halbmarathon.") }
+                else if p == nil { HeroLine(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht: Die KI baut deinen Plan für 58 Ziele, einzeln oder kombiniert.") }
                 else if over { HeroLine(text: "Dein Plan ist vorbei. Zeit für einen neuen.") }
                 else if let n {
                     HeroLine(text: when(n.date ?? Date()), dim: true); HeroLine(text: n.title)
@@ -406,9 +406,7 @@ private struct HowTo: View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
                 if exercise.muscles.count > 1 { Label2(text: exercise.muscles) }
-                MealNote(text: exercise.purpose, color: Palette.green, size: 15)
-                ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in MealNote(text: "\(i + 1). \(s)", color: Palette.text, size: 16) }
-                if !exercise.tip.isEmpty { MealNote(text: exercise.tip, color: Palette.amber, size: 15) }
+                HowToText(exercise: exercise)
             }
         }
     }
@@ -421,13 +419,17 @@ struct TrainPrefsView: View {
     @ObservedObject private var train = TrainPlans.shared
     @ObservedObject private var cloud = Cloud.shared
     @Environment(\.palette) private var pal
-    @State private var theme = ""
+    /// Ziele vom Tipp auf eine Gruppe. Das erste, das jemand darin selbst wählt, löst sie ab.
+    @State private var auto: [String] = []
+    /// Aufgeklappte Gruppen. Am Anfang die mit einem gespeicherten Ziel.
+    @State private var shown: [Int]?
     @State private var startIn = 0
     @State private var more: Bool?
     /// Zuletzt gewählte Methode: Bereich und Erklärung
     @State private var about = (area: "", text: "")
 
     private var age: Int { w.workout.age }
+    private var goals: [String] { TrainPlans.goals(train.prefs, age: age) }
 
     var body: some View {
         MealPage(title: train.plan == nil ? "Trainingsplan" : "Vorlieben", photo: .training) {
@@ -461,21 +463,54 @@ struct TrainPrefsView: View {
     }
 
     private var goalPanel: some View {
-        // Erst das Thema, dann die Ziele darin
-        let groups = TrainPlans.goalGroups.map { g in TrainGoalGroup(name: g.name, goals: g.goals.filter { age >= $0.age }) }.filter { !$0.goals.isEmpty }
-        let goal = TrainPlans.goal(train.prefs.goal)
-        let g = groups.first { $0.name == theme } ?? groups.first { $0.goals.contains { $0.id == goal.id } } ?? groups[0]
-        return group("Was ist dein Ziel?") {
-            chips(groups.map { ($0.name, $0.name) }, { $0 == g.name }, color: Hue.training) { t in
-                theme = t
-                // Hat ein Thema nur ein Ziel, ist es damit gewählt
-                if let own = groups.first(where: { $0.name == t })?.goals, own.count == 1 { train.prefs.goal = own[0].id }
-            }
-            if g.goals.count > 1 { Label2(text: g.name); chips(g.goals.map { ($0.id, $0.name) }, { $0 == train.prefs.goal }) { train.prefs.goal = $0 } }
-            MealNote(text: "Dein Ziel: \(goal.name)", color: Palette.text, size: 16)
-            MealNote(text: goal.about, size: 15)
-            if goal.id == "eigen" { note("Z. B. ein Klettersteig im Juli") }
+        let mine = goals
+        let pick = GoalPick(goals: mine, auto: auto, open: shown ?? mine.map(GoalPick.group))
+        let all = TrainPlans.goalGroups
+        let used = Set(mine.map(GoalPick.group))
+        return group("Was sind deine Ziele?", "Wähle bis zu \(GoalPick.limit), auch aus verschiedenen Gruppen. Nichts gewählt heißt: von allem etwas.") {
+            chips(all.indices.map { ("\($0)", all[$0].name) }, { used.contains(Int($0) ?? -1) }, color: Hue.training) { choose(pick.theme(Int($0) ?? 0)) }
+            ForEach(all.indices.filter { used.contains($0) || pick.open.contains($0) }, id: \.self) { i in goalChips(all[i], pick) }
+            goalSummary(mine.map(TrainPlans.goal))
         }
+    }
+    private func choose(_ s: GoalPick?) {
+        guard let s = s else { Router.shared.flash("Drei Ziele sind genug, sonst kommt jedes zu kurz. Nimm erst eins weg."); return }
+        auto = s.auto; shown = s.open
+        train.setGoals(s.goals)
+    }
+    /// Eine aufgeklappte Gruppe: ihre Ziele, bei „Eigenes“ das Wunschfeld
+    private func goalChips(_ g: TrainGoalGroup, _ pick: GoalPick) -> some View {
+        VStack(alignment: .leading, spacing: 13) {
+            Label2(text: g.name)
+            if g.goals.count > 1 { chips(g.goals.filter { age >= $0.age }.map { ($0.id, $0.name) }, { pick.goals.contains($0) }) { choose(pick.goal($0)) } }
+            else { note("Z. B. ein Klettersteig im Juli") }
+        }
+    }
+    /// Was gewählt ist und was es bringt
+    private func goalSummary(_ l: [TrainGoal]) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if l.isEmpty {
+                goalTitle("Von allem etwas")
+                MealNote(text: "Kraft, Ausdauer, Beweglichkeit und Gleichgewicht, gut verteilt.", size: 15)
+            } else if l.count == 1 {
+                goalTitle("Dein Ziel: \(l[0].name)")
+                MealNote(text: goalAbout(l[0]), size: 15)
+            } else {
+                goalTitle("Deine \(l.count) Ziele")
+                MealNote(text: "Die KI verteilt sie auf deine Trainingstage.", size: 15)
+                ForEach(l) { g in
+                    VStack(alignment: .leading, spacing: 2) { goalTitle(g.name); MealNote(text: goalAbout(g), size: 15) }
+                        .padding(.leading, 12)
+                        .overlay(alignment: .leading) { Rectangle().fill(pal.accent).frame(width: 3) }
+                }
+            }
+        }
+    }
+    private func goalTitle(_ s: String) -> some View { Text(s).font(HUDFont.body(16, bold: true)).foregroundColor(Palette.text).fixedSize(horizontal: false, vertical: true) }
+    private func goalAbout(_ g: TrainGoal) -> String {
+        if g.id != "eigen" { return g.about }
+        let empty = train.prefs.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        return empty ? "Beschreib oben kurz, was du vorhast. Ohne Text kann die KI dieses Ziel nicht einplanen." : "So, wie du es beschrieben hast."
     }
 
     private var weekPanel: some View {
@@ -494,6 +529,9 @@ struct TrainPrefsView: View {
                     }
                     .buttonStyle(SoftPress()).accessibilityAddTraits(on ? .isSelected : [])
                 }
+            }
+            if goals.count > train.prefs.days.count {
+                MealNote(text: train.prefs.weeks > 1 ? "Du hast mehr Ziele als Trainingstage. Woche A und B setzen deshalb andere Schwerpunkte." : "Du hast mehr Ziele als Trainingstage. Nicht jedes bekommt dann eine eigene Einheit.", color: Palette.amber, size: 15)
             }
             Stepper(value: $train.prefs.minutes, in: 10...120, step: 5) { Text("Zeit je Training: \(train.prefs.minutes) min").font(HUDFont.body(16)).foregroundColor(Palette.text) }
             Label2(text: "Wie viele Wochen?")
@@ -520,14 +558,14 @@ struct TrainPrefsView: View {
         group("Worauf achten?") {
             Label2(text: "Das möchte ich schonen")
             chips(TrainPlans.avoid, { train.prefs.avoid.contains($0) }, color: Palette.red) { train.prefs.avoid.flip($0) }
-            if train.prefs.goal != "eigen" { note("Noch ein Wunsch? Z. B. samstags Yoga") }
+            if !goals.contains("eigen") { note("Noch ein Wunsch? Z. B. samstags Yoga") }
             Label2(text: "Start")
             Segmented(options: [(0, "Heute"), (1, "Morgen"), (2, "Montag")], selection: $startIn)
         }
     }
 
     private var areaPanel: some View {
-        group("Bereiche", "Nichts gewählt heißt: passend zum Ziel.") {
+        group("Bereiche", "Nichts gewählt heißt: passend zu deinen Zielen.") {
             chips(TrainPlans.areas, { train.prefs.areas.contains($0) }) { train.prefs.areas.flip($0) }
             Label2(text: "Schwerpunkt am Körper")
             chips(TrainPlans.parts, { train.prefs.focus.contains($0) }) { train.prefs.focus.flip($0) }
@@ -539,7 +577,7 @@ struct TrainPrefsView: View {
     }
 
     private var methodPanel: some View {
-        group("Trainingsmethoden", "Nichts gewählt heißt: Die KI wechselt durch alle, die zu dir und deinem Ziel passen.") {
+        group("Trainingsmethoden", "Nichts gewählt heißt: Die KI wechselt durch alle, die zu dir und deinen Zielen passen.") {
             ForEach(TrainPlans.areas, id: \.0) { a in
                 Label2(text: a.1)
                 chips(TrainPlans.methods.filter { $0.area == a.0 }.map { ($0.id, $0.name) }, { train.prefs.methods.contains($0) }) { m in
@@ -658,7 +696,7 @@ struct TrainPlayerView: View {
             Button("Überspringen") { run.next(skip: true) }.buttonStyle(HUDButtonStyle())
         }
         if x.kind == .rest, let n = next { Text("Danach: \(title(n))" + (n.secs == 0 ? ", \(n.reps) ×" : "")).font(HUDFont.body(16)).foregroundColor(Palette.text).multilineTextAlignment(.center) }
-        if let e { ExercisePicture(exercise: e).id(e.id).frame(maxHeight: 230); HowTo(exercise: e) }
+        if let e { ExercisePicture(exercise: e).id(e.id); HowTo(exercise: e) }
         if x.kind != .rest, let n = next { MealNote(text: "Danach: \(title(n))", size: 15) }
         if run.started { Button("Jetzt beenden und speichern") { run.stop(save: true) }.buttonStyle(HUDButtonStyle()) }
     }

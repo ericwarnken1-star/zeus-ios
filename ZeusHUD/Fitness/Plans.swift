@@ -66,7 +66,7 @@ final class Plans: ObservableObject {
             Notifier.shared.post("🏁 Plan geschafft: \(p.name)", "Alle \(p.sessions.count) Einheiten erledigt. Respekt!", id: "plan")
         }
     }
-    /// Mini-Workout beendet: zählt, wenn es die nächste Einheit im Plan ist
+    /// Kurz-Training beendet: zählt, wenn es die nächste Einheit im Plan ist
     func miniFinished(_ id: String) {
         if let n = next, case .mini(let m) = n.kind, m == id { complete(n) }
     }

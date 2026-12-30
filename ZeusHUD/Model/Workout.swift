@@ -49,7 +49,7 @@ final class WorkoutSession: ObservableObject {
     private var startSteps: Int?
     private var startMeters: Double?
     private(set) var kcal: Double = 0
-    /// Kalorien-Schätzung über MET, falls kein Puls kommt (Mini-Workouts)
+    /// Kalorien-Schätzung über MET, falls kein Puls kommt (Kurz-Trainings)
     var fallbackKcal: Double = 0
 
     var maxHR: Int { 220 - age }

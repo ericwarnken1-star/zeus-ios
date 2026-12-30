@@ -126,9 +126,7 @@ struct LiftLogger: View {
                     Panel {
                         VStack(alignment: .leading, spacing: 6) {
                             ExercisePicture(exercise: exercise)
-                            Text("Wofür: \(exercise.purpose)").font(HUDFont.body(15)).foregroundColor(Palette.green)
-                            ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in Text("\(i + 1). \(s)").font(HUDFont.body(15)) }
-                            if !exercise.tip.isEmpty { Text(exercise.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
+                            HowToText(exercise: exercise)
                         }
                     }
                 }

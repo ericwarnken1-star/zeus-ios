@@ -473,6 +473,9 @@ extension SettingsArea {
                 SetSwitch("Sprach-Coach", "Sagt Pulszonen, Kilometer und alle 10 Minuten einen Zwischenstand an", on: Binding(get: { r.voiceZones }, set: { r.voiceZones = $0 }))
             }
         }
+        let kurz = row("Ansagen im Kurz-Training", "ansage stimme töne mini workout büro pause dehnen") {
+            StoredSwitch("Ansagen im Kurz-Training", "Sagt im Kurz-Training die nächste Übung an und zählt mit Tönen herunter", key: "mini.voice", standard: true)
+        }
         let radar = row("Regenradar auf der Karte", "wetter regen karte") { StoredSwitch("Regenradar auf der Karte", key: RadarStatus.key, standard: true) }
         let rennen = row("Rennen gegen dich selbst", "bestzeit letztes mal strecke vergleich schneller") {
             Following(RunSession.shared) { r in
@@ -483,7 +486,11 @@ extension SettingsArea {
             }
         }
         let sperre = row("Training auf dem Sperrbildschirm", "live aktivität dynamic island anzeige") { StoredSwitch("Training auf dem Sperrbildschirm", "Zeit, Puls und Strecke, ohne das iPhone zu entsperren", key: LiveWorkout.key, standard: true) }
-        let plan = link("Vorlieben für den Trainingsplan", "ziel tage geräte schonen ki", .trainVorlieben)
+        let plan = row("Vorlieben für den Trainingsplan", "ziel ziele kombinieren tage geräte schonen ki") {
+            WithBody { s in
+                Following(TrainPlans.shared) { t in SetLink("Vorlieben für den Trainingsplan", TrainPlans.summary(t.prefs, age: s.age)) { Router.shared.open(.trainVorlieben) } }
+            }
+        }
         let zonen = row("Alter und Gewicht für Pulszonen", "körperdaten maximalpuls") {
             WithBody { s in SetLink("Alter und Gewicht für Pulszonen", "\(s.age) Jahre, \(s.weight) kg") { Router.shared.open(.setIch) } }
         }
@@ -493,7 +500,7 @@ extension SettingsArea {
             }
         }
         let nach = link("Training nachtragen", "vergessen eintragen manuell", .nachtragen)
-        return [SettingsBlock(title: "Beim Training", items: [stimme, radar, rennen, sperre]), SettingsBlock(title: "Planen", items: [plan, schlaf, zonen, nach])]
+        return [SettingsBlock(title: "Beim Training", items: [stimme, kurz, radar, rennen, sperre]), SettingsBlock(title: "Planen", items: [plan, schlaf, zonen, nach])]
     }
 
     private static func essen() -> [SettingsBlock] {

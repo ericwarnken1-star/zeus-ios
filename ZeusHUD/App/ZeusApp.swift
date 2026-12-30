@@ -208,6 +208,8 @@ enum Screenshots {
         case "atmen": BreathView()
         case "gym-geraet": EquipmentDetail(equipment: Catalog.equipment.first { $0.id == "barbell" }!)
         case "gym-mini": MiniPlayer(workout: Catalog.minis[2])
+        case "gym-mini-los": MiniPlayer(workout: Catalog.minis[2], demo: true)
+        case "uebung": TrainExerciseView(exercise: Catalog.exercise("jab"), log: true)
         case "essen-neu": AddFoodView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-ansagen": FoodVoiceView(meal: .breakfast, day: Date()).environment(\.pageTint, Dest.ernaehrung.pageTint)
         case "essen-ansagen-liste": FoodVoiceView(meal: .breakfast, day: Date(), text: "Zwei Brötchen mit Käse, ein Kaffee mit Milch, ein Glas Wasser und ein Flurbi").environment(\.pageTint, Dest.ernaehrung.pageTint)
@@ -254,6 +256,7 @@ enum Screenshots {
         case "smart-klingelt": WakeView(reason: .pulse)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
+        case "trainingsplan-ziele": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.setGoals(["bodybuilding", "halbmarathon"]) }
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }
         case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
         case "trainingsplan-anpassen": TrainEditView(ref: TrainPlans.shared.demoDay).onAppear { TrainPlans.shared.demo() }

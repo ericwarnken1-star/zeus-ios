@@ -544,46 +544,6 @@ struct ToolTile: View {
     }
 }
 
-extension MiniWorkout {
-    /// Symbol und Verlauf der Karte
-    var look: (symbol: String, colors: [Color]) {
-        switch id {
-        case "morning": return ("sun.max.fill", [Color(hex: 0xffb63d), Color(hex: 0xf26a3d)])
-        case "office": return ("figure.cooldown", [Color(hex: 0x45b8f0), Color(hex: 0x2e6bd9)])
-        case "hiit7": return ("flame.fill", [Color(hex: 0xff6a5e), Color(hex: 0xc4245c)])
-        case "core": return ("figure.core.training", [Color(hex: 0xb06cf5), Color(hex: 0x6a3fd0)])
-        case "legs": return ("figure.strengthtraining.functional", [Color(hex: 0x3fcf8e), Color(hex: 0x138a72)])
-        default: return ("moon.stars.fill", [Color(hex: 0x6e7bff), Color(hex: 0x3a3aa8)])
-        }
-    }
-}
-
-/// Mini-Workout als farbige Karte zum seitlichen Wischen
-struct MiniCard: View {
-    let workout: MiniWorkout
-    let action: () -> Void
-    @Environment(\.palette) private var pal
-    var body: some View {
-        let l = workout.look, techy = AppDesign.current.techy
-        Button(action: action) {
-            VStack(alignment: .leading, spacing: 3) {
-                Text("\(workout.minutes) min").font(HUDFont.ui(12, .bold))
-                    .padding(.horizontal, 10).padding(.vertical, 4).background(Capsule().fill(.white.opacity(0.24)))
-                Spacer(minLength: 0)
-                Text(workout.name).font(HUDFont.ui(17, .bold)).lineLimit(1).minimumScaleFactor(0.6)
-                Text(workout.goal).font(HUDFont.ui(12)).opacity(0.92).lineLimit(3).multilineTextAlignment(.leading).minimumScaleFactor(0.8)
-            }
-            .foregroundColor(.white).padding(14).frame(width: 158, height: 178, alignment: .leading)
-            .background(alignment: .topTrailing) {
-                Image(systemName: l.symbol).font(.system(size: 88, weight: .bold)).foregroundColor(.white.opacity(0.20)).offset(x: 16, y: -4)
-            }
-            .background(HeroFill(colors: techy ? [pal.accent.opacity(0.45), Color(hex: 0x041420)] : l.colors, light: 0.24, reach: 150))
-            .clipShape(ChamferShape())
-        }
-        .buttonStyle(SoftPress()).accessibilityLabel("\(workout.name), \(workout.minutes) Minuten. \(workout.goal)")
-    }
-}
-
 // MARK: - Karten der Seiten
 
 /// Abzeichen-Serie: Ring bis zum nächsten Abzeichen, in der Mitte das Symbol
