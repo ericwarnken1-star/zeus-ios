@@ -1,0 +1,2 @@
+klein-start -zeus.tab 0 -zeus.design glas
+klein-ziele -screen trainingsplan-ziele -zeus.design glas

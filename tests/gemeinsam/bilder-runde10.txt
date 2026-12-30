@@ -1,0 +1,6 @@
+ziele-leer -screen trainingsplan-neu -zeus.design glas
+ziele-zwei -screen trainingsplan-ziele -zeus.design glas
+ziele-unten -screen trainingsplan-ziele -zeus.design glas -scroll.y 500
+ziele-gross -screen trainingsplan-ziele -zeus.design glas -zeus.bigText YES -scroll.y 200
+ziele-hell -screen trainingsplan-ziele -zeus.design hell
+ziele-einstellungen -screen einstellungen -einstellungen.suche trainingsplan -zeus.design glas
