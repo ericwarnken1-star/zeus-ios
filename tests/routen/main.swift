@@ -35,5 +35,18 @@ for (n, c) in cases("wertung") {
     let got = RouteDraw.attempt(RouteDraw.dense(pts(c["linie"])), pts(c["weg"])), want = c["ergebnis"] as? [Any]
     check(want.map { Int64(d($0[0])) } == got?.start && want.map { Int(d($0[1])) } == got?.seconds, "\(n): \(want ?? []) erwartet, \(String(describing: got)) bekommen")
 }
+
+// Fertige Routen aussuchen: Fälle aus der Web-Fassung (js/ui-routen.js), gleich auf Android (RouteFindTest.kt)
+let find = try! JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[2]))) as! [String: Any]
+for f in find["wertung"] as! [[Any]] { let k = f[0] as! String, s = f[1] as! String; check(RouteFind.fair(k, s) == (f[2] as! Bool), "Wertung \(k) mit \(s)") }
+for f in find["laengen"] as! [[String: Any]] {
+    let got = RouteFind.lengths(f["art"] as? String), want = f["liste"] as! [[Any]]
+    check(got.count == want.count && zip(got, want).allSatisfy { $0.km.lowerBound == d($1[0]) && $0.km.upperBound == d($1[1]) && $0.name == $1[2] as! String }, "Längen \(f["art"] ?? "")")
+}
+for f in find["texte"] as! [[String: Any]] {
+    let r = f["route"] as! [String: Any]
+    let got = RouteFind.text(id: r["id"] as! String, title: r["title"] as! String, meters: d(r["distance_m"]), kind: r["kind"] as! String, place: r["place"] as? String, site: "https://digifit-app.github.io")
+    check(got == f["text"] as! String, "Text: \(got)")
+}
 print(bad == 0 ? "Routen: \(count) Prüfungen in Ordnung" : "Routen: \(bad) von \(count) Prüfungen falsch")
 exit(bad == 0 ? 0 : 1)

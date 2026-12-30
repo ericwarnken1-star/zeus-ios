@@ -1,0 +1,433 @@
+{
+ "wertung": [
+  [
+   "run",
+   "run",
+   true
+  ],
+  [
+   "run",
+   "walk",
+   true
+  ],
+  [
+   "run",
+   "hike",
+   true
+  ],
+  [
+   "run",
+   "trail",
+   true
+  ],
+  [
+   "run",
+   "cycle",
+   false
+  ],
+  [
+   "run",
+   "mtb",
+   false
+  ],
+  [
+   "run",
+   "ebike",
+   false
+  ],
+  [
+   "run",
+   "kayak",
+   false
+  ],
+  [
+   "run",
+   "other",
+   false
+  ],
+  [
+   "hike",
+   "run",
+   true
+  ],
+  [
+   "hike",
+   "walk",
+   true
+  ],
+  [
+   "hike",
+   "hike",
+   true
+  ],
+  [
+   "hike",
+   "trail",
+   true
+  ],
+  [
+   "hike",
+   "cycle",
+   false
+  ],
+  [
+   "hike",
+   "mtb",
+   false
+  ],
+  [
+   "hike",
+   "ebike",
+   false
+  ],
+  [
+   "hike",
+   "kayak",
+   false
+  ],
+  [
+   "hike",
+   "other",
+   false
+  ],
+  [
+   "cycle",
+   "run",
+   false
+  ],
+  [
+   "cycle",
+   "walk",
+   false
+  ],
+  [
+   "cycle",
+   "hike",
+   false
+  ],
+  [
+   "cycle",
+   "trail",
+   false
+  ],
+  [
+   "cycle",
+   "cycle",
+   true
+  ],
+  [
+   "cycle",
+   "mtb",
+   true
+  ],
+  [
+   "cycle",
+   "ebike",
+   false
+  ],
+  [
+   "cycle",
+   "kayak",
+   false
+  ],
+  [
+   "cycle",
+   "other",
+   false
+  ],
+  [
+   "kayak",
+   "run",
+   true
+  ],
+  [
+   "kayak",
+   "walk",
+   true
+  ],
+  [
+   "kayak",
+   "hike",
+   true
+  ],
+  [
+   "kayak",
+   "trail",
+   true
+  ],
+  [
+   "kayak",
+   "cycle",
+   true
+  ],
+  [
+   "kayak",
+   "mtb",
+   true
+  ],
+  [
+   "kayak",
+   "ebike",
+   true
+  ],
+  [
+   "kayak",
+   "kayak",
+   true
+  ],
+  [
+   "kayak",
+   "other",
+   true
+  ],
+  [
+   "trail",
+   "run",
+   true
+  ],
+  [
+   "trail",
+   "walk",
+   true
+  ],
+  [
+   "trail",
+   "hike",
+   true
+  ],
+  [
+   "trail",
+   "trail",
+   true
+  ],
+  [
+   "trail",
+   "cycle",
+   false
+  ],
+  [
+   "trail",
+   "mtb",
+   false
+  ],
+  [
+   "trail",
+   "ebike",
+   false
+  ],
+  [
+   "trail",
+   "kayak",
+   false
+  ],
+  [
+   "trail",
+   "other",
+   false
+  ],
+  [
+   "mtb",
+   "run",
+   false
+  ],
+  [
+   "mtb",
+   "walk",
+   false
+  ],
+  [
+   "mtb",
+   "hike",
+   false
+  ],
+  [
+   "mtb",
+   "trail",
+   false
+  ],
+  [
+   "mtb",
+   "cycle",
+   true
+  ],
+  [
+   "mtb",
+   "mtb",
+   true
+  ],
+  [
+   "mtb",
+   "ebike",
+   false
+  ],
+  [
+   "mtb",
+   "kayak",
+   false
+  ],
+  [
+   "mtb",
+   "other",
+   false
+  ]
+ ],
+ "laengen": [
+  {
+   "art": null,
+   "liste": [
+    [
+     0,
+     5,
+     "bis 5 km"
+    ],
+    [
+     5,
+     10,
+     "5–10 km"
+    ],
+    [
+     10,
+     20,
+     "10–20 km"
+    ],
+    [
+     20,
+     100000,
+     "über 20 km"
+    ]
+   ]
+  },
+  {
+   "art": "run",
+   "liste": [
+    [
+     0,
+     5,
+     "bis 5 km"
+    ],
+    [
+     5,
+     10,
+     "5–10 km"
+    ],
+    [
+     10,
+     20,
+     "10–20 km"
+    ],
+    [
+     20,
+     100000,
+     "über 20 km"
+    ]
+   ]
+  },
+  {
+   "art": "cycle",
+   "liste": [
+    [
+     0,
+     20,
+     "bis 20 km"
+    ],
+    [
+     20,
+     40,
+     "20–40 km"
+    ],
+    [
+     40,
+     80,
+     "40–80 km"
+    ],
+    [
+     80,
+     100000,
+     "über 80 km"
+    ]
+   ]
+  },
+  {
+   "art": "hike",
+   "liste": [
+    [
+     0,
+     5,
+     "bis 5 km"
+    ],
+    [
+     5,
+     10,
+     "5–10 km"
+    ],
+    [
+     10,
+     20,
+     "10–20 km"
+    ],
+    [
+     20,
+     100000,
+     "über 20 km"
+    ]
+   ]
+  },
+  {
+   "art": "kayak",
+   "liste": [
+    [
+     0,
+     5,
+     "bis 5 km"
+    ],
+    [
+     5,
+     10,
+     "5–10 km"
+    ],
+    [
+     10,
+     20,
+     "10–20 km"
+    ],
+    [
+     20,
+     100000,
+     "über 20 km"
+    ]
+   ]
+  }
+ ],
+ "texte": [
+  {
+   "route": {
+    "id": "10000000-0000-0000-0000-000000000001",
+    "title": "Seerunde",
+    "distance_m": 5250,
+    "kind": "hike",
+    "place": "Goslar"
+   },
+   "text": "Seerunde, 5,3 km bei Goslar. Kommst du mit?\nhttps://digifit-app.github.io/app/#route=10000000-0000-0000-0000-000000000001"
+  },
+  {
+   "route": {
+    "id": "10000000-0000-0000-0000-000000000002",
+    "title": "Elbe-Tour",
+    "distance_m": 42000,
+    "kind": "cycle",
+    "place": null
+   },
+   "text": "Elbe-Tour, 42,0 km. Fährst du mit?\nhttps://digifit-app.github.io/app/#route=10000000-0000-0000-0000-000000000002"
+  },
+  {
+   "route": {
+    "id": "10000000-0000-0000-0000-000000000003",
+    "title": "Stadtpark",
+    "distance_m": 3040,
+    "kind": "run",
+    "place": "Hamburg-Winterhude"
+   },
+   "text": "Stadtpark, 3,0 km bei Hamburg-Winterhude. Läufst du mit?\nhttps://digifit-app.github.io/app/#route=10000000-0000-0000-0000-000000000003"
+  }
+ ]
+}

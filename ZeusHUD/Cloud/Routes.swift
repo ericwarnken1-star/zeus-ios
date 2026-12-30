@@ -21,7 +21,13 @@ struct SharedRoute: Codable, Identifiable, Hashable {
     var best_s: Int?
     /// Selbst gezeichnet: steht nur auf diesem iPhone, der Server kennt sie nicht
     var own: Bool?
+    /// „osm“: aus dem Katalog mit Strecken von OpenStreetMap, sonst von einem Nutzer geteilt
+    var source: String?
+    var place: String?
+    var loop: Bool?
+    var my_best_s: Int?
 
+    var osm: Bool { source == "osm" }
     var kindLabel: String { Sports.by(kind).name }
     var icon: String { Sports.by(kind).icon }
 }
@@ -84,12 +90,15 @@ extension Cloud {
         } catch { status = error.localizedDescription; return false }
     }
 
-    /// nil, wenn der Server nicht geantwortet hat
-    func routesNear(_ c: CLLocationCoordinate2D, kind: String?) async -> [SharedRoute]? {
-        var body: [String: Any] = ["lat": c.latitude, "lon": c.longitude, "radius_km": 100]
+    /// Suche nach Umkreis (50 km), Ort oder Name und Länge. nil, wenn der Server nicht geantwortet hat.
+    func searchRoutes(_ at: CLLocationCoordinate2D?, kind: String?, text: String, km: ClosedRange<Double>?, loop: Bool, skip: Int) async -> [SharedRoute]? {
+        var body: [String: Any] = ["only_loop": loop, "skip": skip]
+        if let at { body["lat"] = at.latitude; body["lon"] = at.longitude }
         if let kind { body["k"] = kind }
-        guard let d = try? await raw("/rest/v1/rpc/routes_near", method: "POST", body: body) else { return nil }
-        return (try? JSONDecoder().decode([SharedRoute].self, from: d)) ?? []
+        if !text.isEmpty { body["q"] = text }
+        if let km { body["min_km"] = km.lowerBound; body["max_km"] = km.upperBound }
+        guard let d = try? await raw("/rest/v1/rpc/routes_search", method: "POST", body: body) else { return nil }
+        return try? JSONDecoder().decode([SharedRoute].self, from: d)
     }
 
     func routePoints(_ id: String) async -> [CLLocation] {
@@ -99,8 +108,8 @@ extension Cloud {
         return pts.compactMap { $0.count == 2 ? CLLocation(latitude: $0[0], longitude: $0[1]) : nil }
     }
 
-    func routeLeaderboard(_ id: String) async -> [RouteRank] {
-        guard let d = try? await raw("/rest/v1/rpc/route_leaderboard", method: "POST", body: ["r": id]) else { return [] }
+    func routeLeaderboard(_ id: String, friends: Bool = false) async -> [RouteRank] {
+        guard let d = try? await raw(friends ? "/rest/v1/rpc/route_leaderboard_friends" : "/rest/v1/rpc/route_leaderboard", method: "POST", body: ["r": id]) else { return [] }
         return (try? JSONDecoder().decode([RouteRank].self, from: d)) ?? []
     }
 
@@ -173,6 +182,14 @@ final class OneShotLocation: NSObject, ObservableObject, CLLocationManagerDelega
     }
 }
 
+/// Einstieg auf der GPS-Seite
+struct FindRoutesCard: View {
+    @Binding var open: Bool
+    var body: some View {
+        AskCard(symbol: "map.fill", color: Hue.distance, text: "Fertige Route in der Nähe aussuchen") { open = true }
+    }
+}
+
 struct RoutesView: View {
     @EnvironmentObject var w: WatchManager
     @ObservedObject private var cloud = Cloud.shared
@@ -180,13 +197,30 @@ struct RoutesView: View {
     @StateObject private var loc = OneShotLocation()
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
-    @State private var kind: String? = nil
-    @State private var routes: [SharedRoute] = []
-    @State private var loading = false
+    @State private var kind: String?
+    @State private var length: Int?
+    @State private var loop = false
+    @State private var text = ""
+    /// nil, solange gesucht wird
+    @State private var routes: [SharedRoute]?
+    @State private var more = false
+    @State private var loadingMore = false
     @State private var failed = false
+    @State private var again = 0
     @State private var selected: SharedRoute?
     @State private var showAccount = false
     @State private var ownOpen = false
+
+    /// Alles, wonach gesucht wird. Ändert sich etwas, beginnt die Suche neu.
+    private struct Query: Equatable {
+        var lat: Double?, lon: Double?, kind: String?, length: Int?, loop = false, text = "", again = 0, on = false
+        var here: CLLocationCoordinate2D? { lat.flatMap { a in lon.map { CLLocationCoordinate2D(latitude: a, longitude: $0) } } }
+        var km: ClosedRange<Double>? { length.map { RouteFind.lengths(kind)[$0].km } }
+    }
+    private var query: Query {
+        let t = String(text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(60))
+        return Query(lat: loc.coord?.latitude, lon: loc.coord?.longitude, kind: kind, length: length, loop: loop, text: t.count >= 2 ? t : "", again: again, on: cloud.loggedIn)
+    }
 
     var body: some View {
         ZStack {
@@ -204,51 +238,98 @@ struct RoutesView: View {
                         Text("Melde dich an, um Routen zu sehen, zu teilen und Rekorde aufzustellen.").font(HUDFont.body(15))
                         Button("Anmelden") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
-                        // Fünf Knöpfe nebeneinander sind zu eng für „Wandern“, deshalb lässt sich die Reihe schieben
-                        ScrollView(.horizontal, showsIndicators: false) {
-                            HStack(spacing: 6) {
-                                ForEach([(nil, "Alle"), ("run", "Laufen"), ("cycle", "Rad"), ("hike", "Wandern"), ("kayak", "Paddeln")] as [(String?, String)], id: \.1) { k in
-                                    Button(k.1) { kind = k.0; Task { await load() } }.buttonStyle(HUDButtonStyle(active: kind == k.0)).frame(minWidth: 68)
-                                        .accessibilityAddTraits(kind == k.0 ? .isSelected : [])
-                                }
-                            }.padding(.horizontal, 16)
-                        }
-                        .padding(.horizontal, -16)
-                        if loading { ProgressView().tint(pal.accent) }
-                        if loc.denied { Text("Standort ist aus. Bitte in den Einstellungen erlauben, um Routen in der Nähe zu sehen.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                        if failed { Text("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung und zieh die Seite nach unten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                        if loc.coord == nil && !loc.denied {
-                            Text(loc.failed ? "Dein Standort ließ sich nicht bestimmen. Zieh die Seite nach unten, um es noch einmal zu versuchen." : "Dein Standort wird gesucht …")
-                                .font(HUDFont.body(14)).foregroundColor(loc.failed ? Palette.amber : Palette.dim)
-                        } else if routes.isEmpty && !loading && !failed && !loc.denied {
-                            Text("Noch keine Routen in deiner Nähe. Lauf oder fahr eine Strecke mit GPS und teile sie danach, dann bist du der Erste!")
-                                .font(HUDFont.body(14)).foregroundColor(Palette.dim)
-                        }
-                        ForEach(routes.filter { !Moderation.shared.isBlocked($0.creator) }) { r in row(r) }
+                        TextField("Ort oder Name, z. B. Goslar", text: $text).textFieldStyle(HUDFieldStyle()).submitLabel(.search).autocorrectionDisabled()
+                        kinds
+                        lengths
+                        list
                     }
-                    Text("Geteilte Routen sehen alle mit DigiFit-Konto (oder nur Freunde, wenn du das wählst). Start und Ziel werden beim Teilen standardmäßig um 200 m gekürzt, damit deine Adresse geschützt bleibt.")
-                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                    Text("Die meisten Strecken kommen von [OpenStreetMap](https://www.openstreetmap.org/copyright), dazu Routen anderer DigiFit-Nutzer. Beim Teilen eigener Routen werden Start und Ziel standardmäßig um 200 m gekürzt, damit deine Adresse geschützt bleibt.")
+                        .font(HUDFont.body(13)).foregroundColor(Palette.dim).tint(pal.accent)
                 }
                 .padding(16)
             }
-            .refreshable { if loc.coord == nil, cloud.loggedIn { loc.request() } else { await load() } }
+            .refreshable { reload() }
         }
-        .onAppear { if cloud.loggedIn { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
+        .onAppear { if cloud.loggedIn && loc.coord == nil { loc.request() } }   // ohne Konto gibt es hier keine Routen, also auch keine Frage nach dem Standort
         .onChange(of: cloud.loggedIn) { on in if on { loc.request() } }
-        .onChange(of: loc.coord?.latitude) { _ in Task { await load() } }
+        .task(id: query) { await load(query) }
         .ownRoutes($ownOpen)
-        .sheet(item: $selected, onDismiss: { Task { await load() } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
+        .sheet(item: $selected, onDismiss: { Task { await load(query, quiet: true) } }) { RouteDetail(route: $0).environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $showAccount) { AccountView().environmentObject(w).environment(\.palette, pal) }
     }
 
-    private func load() async {
-        guard let c = loc.coord, cloud.loggedIn else { return }
-        loading = true
-        let k = kind, found = await cloud.routesNear(c, kind: k)
-        guard k == kind else { return }   // inzwischen eine andere Sportart gewählt
-        failed = found == nil
-        if let found { routes = found }
-        loading = false
+    private var kinds: some View {
+        // Fünf Knöpfe nebeneinander sind zu eng für „Wandern“, deshalb lässt sich die Reihe schieben
+        slide {
+            ForEach(RouteFind.kinds, id: \.name) { k in
+                Button(k.name) { if kind != k.id { length = nil; kind = k.id } }.buttonStyle(HUDButtonStyle(active: kind == k.id)).frame(minWidth: 68)
+                    .accessibilityAddTraits(kind == k.id ? .isSelected : [])
+            }
+        }
+    }
+
+    private var lengths: some View {
+        slide {
+            Button("Nur Rundwege") { loop.toggle() }.buttonStyle(HUDButtonStyle(active: loop)).fixedSize().accessibilityAddTraits(loop ? .isSelected : [])
+            ForEach(Array(RouteFind.lengths(kind).enumerated()), id: \.element.name) { i, l in
+                Button(l.name) { length = length == i ? nil : i }.buttonStyle(HUDButtonStyle(active: length == i)).fixedSize()
+                    .accessibilityAddTraits(length == i ? .isSelected : [])
+            }
+        }
+    }
+
+    private func slide<C: View>(@ViewBuilder _ row: () -> C) -> some View {
+        ScrollView(.horizontal, showsIndicators: false) { HStack(spacing: 6) { row() }.padding(.horizontal, 16) }.padding(.horizontal, -16)
+    }
+
+    @ViewBuilder private var list: some View {
+        if loc.coord == nil && query.text.isEmpty {
+            if loc.denied || loc.failed {
+                note(loc.denied ? "Standort ist aus. Erlaube ihn in den Einstellungen, um Routen in der Nähe zu sehen, oder such oben nach einem Ort."
+                                : "Dein Standort ließ sich nicht bestimmen. Zieh die Seite nach unten, um es noch einmal zu versuchen, oder such oben nach einem Ort.", Palette.amber)
+            } else { note("Dein Standort wird gesucht …", Palette.dim) }
+        } else if failed {
+            note("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung.", Palette.amber)
+            Button("Neu laden") { reload() }.buttonStyle(HUDButtonStyle())
+        } else if let routes {
+            let shown = routes.filter { !Moderation.shared.isBlocked($0.creator) }
+            if shown.isEmpty { note("Dazu gibt es hier keine Route. Nimm eine andere Länge oder Sportart, such nach einem Ort oder zeichne deine eigene Strecke.", Palette.dim) }
+            ForEach(shown) { r in row(r) }
+            if more { Button(loadingMore ? "Einen Moment …" : "Mehr Routen") { next() }.buttonStyle(HUDButtonStyle()).disabled(loadingMore) }
+        } else { ProgressView().tint(pal.accent).frame(maxWidth: .infinity) }
+    }
+    private func note(_ t: String, _ c: Color) -> some View { Text(t).font(HUDFont.body(14)).foregroundColor(c) }
+
+    private func reload() { if loc.coord == nil { loc.request() }; again += 1 }
+
+    /// quiet: nur auffrischen, ohne die Liste vorher zu leeren
+    private func load(_ q: Query, quiet: Bool = false) async {
+        guard q.on, q.here != nil || !q.text.isEmpty else { return }
+        if quiet { guard let n = routes?.count, n <= 40 else { return } }   // nach „Mehr Routen“ nicht zurückspringen
+        else {
+            routes = nil; failed = false; more = false
+            if !q.text.isEmpty {   // erst suchen, wenn man kurz nicht tippt
+                try? await Task.sleep(nanoseconds: 500_000_000)
+                if Task.isCancelled { return }
+            }
+        }
+        let found = await cloud.searchRoutes(q.here, kind: q.kind, text: q.text, km: q.km, loop: q.loop, skip: 0)
+        guard !Task.isCancelled, q == query else { return }   // inzwischen etwas anderes gewählt
+        if quiet && found == nil { return }
+        failed = found == nil; routes = found ?? []; more = (found ?? []).count >= 40
+    }
+
+    private func next() {
+        let q = query, old = routes ?? []
+        loadingMore = true
+        Task {
+            let found = await cloud.searchRoutes(q.here, kind: q.kind, text: q.text, km: q.km, loop: q.loop, skip: old.count)
+            loadingMore = false
+            guard q == query else { return }
+            guard let found else { Router.shared.flash("Die Routen ließen sich nicht laden. Prüf deine Internetverbindung."); return }
+            let known = Set(old.map(\.id))
+            routes = old + found.filter { !known.contains($0.id) }; more = found.count >= 40
+        }
     }
 
     private func mark(_ symbol: String, _ text: String, _ spoken: String) -> some View {
@@ -261,21 +342,32 @@ struct RoutesView: View {
             Panel {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack {
-                        Text("\(r.icon) \(r.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text).lineLimit(1)
+                        Text("\(r.icon) \(r.title)").font(HUDFont.body(17, bold: true)).foregroundColor(Palette.text).lineLimit(2).multilineTextAlignment(.leading)
                         Spacer()
-                        Text(String(format: "%.1f km", locale: german, r.distance_m / 1000)).font(HUDFont.mono(12)).foregroundColor(pal.accent)
+                        Text(String(format: "%.1f km", locale: german, r.distance_m / 1000)).font(HUDFont.mono(12)).foregroundColor(pal.accent).fixedSize()
                     }
-                    HStack(spacing: 10) {
-                        if let a = r.away_km { Text(String(format: "%.1f km entfernt", locale: german, a)) }
-                        if let rt = r.rating { mark("star.fill", String(format: "%.1f (%d)", locale: german, rt, r.ratings ?? 0), "Bewertung") }
-                        if let b = r.best_s { mark("trophy.fill", durationText(b), "Bestzeit") }
-                        if r.visibility == "friends" { Image(systemName: "person.2.fill").accessibilityLabel("Nur für Freunde") }
+                    Text(facts(r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim).multilineTextAlignment(.leading)
+                    if r.rating != nil || r.best_s != nil {
+                        HStack(spacing: 10) {
+                            if let rt = r.rating { mark("star.fill", String(format: "%.1f (%d)", locale: german, rt, r.ratings ?? 0), "Bewertung") }
+                            if let b = r.best_s { mark("trophy.fill", durationText(b), "Rekord") }
+                            if let m = r.my_best_s { mark("person.fill", durationText(m), "Deine Bestzeit") }
+                        }
+                        .font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                     }
-                    .font(HUDFont.mono(10)).foregroundColor(Palette.dim)
                 }
             }
         }
         .buttonStyle(.plain)
+    }
+
+    private func facts(_ r: SharedRoute) -> String {
+        var l = [r.kindLabel]
+        if r.loop == true { l.append("Rundweg") }
+        if let p = r.place { l.append(p) }
+        if let a = r.away_km { l.append(String(format: "%.1f km entfernt", locale: german, a)) }
+        if r.visibility == "friends" { l.append("nur Freunde") }
+        return l.joined(separator: " · ")
     }
 }
 
@@ -287,9 +379,12 @@ struct RouteDetail: View {
     @Environment(\.palette) var pal
     @Environment(\.dismiss) var dismiss
     @State private var points: [CLLocation] = []
-    @State private var ranks: [RouteRank] = []
+    @State private var ranks: [RouteRank]?
+    @State private var friends = false
     @State private var stars: Int?
-    @State private var go = false
+    @State private var askWay = false
+    /// Mit dieser Sportart loslegen
+    @State private var start: SharedRoute?
 
     var body: some View {
         ZStack {
@@ -297,23 +392,28 @@ struct RouteDetail: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text(route.title).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text).lineLimit(2)
+                        Text(route.title).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text).lineLimit(3)
                         Spacer()
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     RouteMap(route: [], color: UIColor(pal.accent), guide: points, follow: false)
                         .frame(height: 240).clipShape(ChamferShape())
                     HStack(spacing: 14) {
-                        Text("\(route.icon) \(route.kindLabel)")
-                        Text(String(format: "%.2f km", locale: german, route.distance_m / 1000))
-                        if let n = route.creator_name { Text("von \(n)") }
+                        Text(facts).font(HUDFont.mono(12)).foregroundColor(Palette.dim)
                         Spacer()
-                        ReportMenu(kind: "route", targetID: route.id, user: route.creator)
+                        if route.osm { wayButton } else { ReportMenu(kind: "route", targetID: route.id, user: route.creator) }
                     }
-                    .font(HUDFont.mono(11)).foregroundColor(Palette.dim)
                     if let d = route.description, !d.isEmpty { Text(d).font(HUDFont.body(15)) }
-                    Button("Diese Route starten") { go = true }
-                        .buttonStyle(HUDButtonStyle(filled: true)).disabled(points.count < 2)
+                    startButtons
+                    ShareLink(item: RouteFind.text(id: route.id, title: route.title, meters: route.distance_m, kind: route.kind, place: route.place, site: AccountRules.site)) {
+                        Label("An Freunde schicken", systemImage: "square.and.arrow.up")
+                    }.buttonStyle(HUDButtonStyle())
+                    Button { openStart() } label: { Label("Weg zum Startpunkt", systemImage: "mappin.and.ellipse") }.buttonStyle(HUDButtonStyle())
+                    Text("Los geht es am grünen Punkt. Gewertet wird die Zeit vom Start bis zum Ziel, wenn du mindestens 80 % der Strecke geschafft hast." + (RouteFind.byBike(route.kind) ? " E-Bike-Fahrten zählen nicht für die Bestenliste." : ""))
+                        .font(HUDFont.body(13)).foregroundColor(Palette.dim)
+                    SectionTitle(text: "Bestenliste")
+                    HStack(spacing: 6) { tab("Alle", false); tab("Freunde", true) }
+                    board
                     SectionTitle(text: "Bewerten")
                     HStack(spacing: 6) {
                         ForEach(1...5, id: \.self) { s in
@@ -324,18 +424,9 @@ struct RouteDetail: View {
                         Spacer()
                         if let r = route.rating { Text(String(format: "Ø %.1f", locale: german, r)).font(HUDFont.mono(12)).foregroundColor(Palette.dim) }
                     }
-                    SectionTitle(text: "Bestenliste")
-                    if ranks.isEmpty { EmptyNote("Noch keine Zeiten. Hol dir den Rekord!") }
-                    ForEach(ranks.filter { !Moderation.shared.isBlocked($0.user_id) }) { r in
-                        HStack {
-                            Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)
-                            Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
-                                .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : Palette.text)
-                            Spacer()
-                            Text(durationText(r.best_s)).font(HUDFont.mono(13))
-                            Text("\(r.attempts)×").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
-                            ReportMenu(kind: "user", targetID: r.user_id, user: r.user_id)
-                        }
+                    if route.osm {
+                        Text("Strecke: [© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright) (ODbL). Wege können gesperrt oder geändert sein. Achte auf Schilder und den Verkehr.")
+                            .font(HUDFont.body(13)).foregroundColor(Palette.dim).tint(pal.accent)
                     }
                     if route.creator == cloud.session?.userID {
                         AskButton(title: "Route löschen?", text: "„\(route.title)“ verschwindet aus dem Verzeichnis, mit Bewertungen und Bestenliste.", yes: "Löschen") {
@@ -348,12 +439,78 @@ struct RouteDetail: View {
         }
         .task {
             points = await cloud.routePoints(route.id)
-            ranks = await cloud.routeLeaderboard(route.id)
             stars = await cloud.myRating(route.id)
         }
-        .fullScreenCover(isPresented: $go, onDismiss: { Task { ranks = await cloud.routeLeaderboard(route.id) } }) {
-            RunView(follow: route, followPoints: points).clockVeil().environmentObject(w).environment(\.palette, pal)
+        .task(id: friends) { ranks = nil; await loadRanks() }
+        .fullScreenCover(item: $start, onDismiss: { Task { await loadRanks() } }) { r in
+            RunView(follow: r, followPoints: RouteDraw.dense(points.map { RoutePoint($0) }).map(\.location)).clockVeil().environmentObject(w).environment(\.palette, pal)
         }
+    }
+
+    private var facts: String {
+        var l = [route.kindLabel, String(format: "%.2f km", locale: german, route.distance_m / 1000)]
+        if let p = route.place { l.append(p) }
+        if !route.osm, let n = route.creator_name { l.append("von \(n)") }
+        return l.joined(separator: " · ")
+    }
+
+    @ViewBuilder private var startButtons: some View {
+        if route.osm && RouteFind.onFoot(route.kind) {
+            HStack(spacing: 8) {
+                Button("Laufen") { go("run") }.buttonStyle(HUDButtonStyle(filled: true))
+                Button("Wandern") { go("hike") }.buttonStyle(HUDButtonStyle(filled: route.kind == "hike"))
+            }.disabled(points.count < 2)
+        } else {
+            Button("Diese Route starten") { go(route.kind) }.buttonStyle(HUDButtonStyle(filled: true)).disabled(points.count < 2)
+        }
+    }
+    private func go(_ kind: String) {
+        if RunSession.shared.running { Router.shared.flash("Es läuft schon ein Training. Beende es zuerst."); return }
+        var r = route; r.kind = kind; start = r
+    }
+
+    private func openStart() {
+        let m = MKMapItem(placemark: MKPlacemark(coordinate: CLLocationCoordinate2D(latitude: route.start_lat, longitude: route.start_lon)))
+        m.name = "Start: \(route.title)"
+        m.openInMaps()
+    }
+
+    private func tab(_ name: String, _ on: Bool) -> some View {
+        Button(name) { friends = on }.buttonStyle(HUDButtonStyle(active: friends == on)).accessibilityAddTraits(friends == on ? .isSelected : [])
+    }
+
+    private func loadRanks() async {
+        let f = friends, l = await cloud.routeLeaderboard(route.id, friends: f)
+        if f == friends && !Task.isCancelled { ranks = l }
+    }
+
+    @ViewBuilder private var board: some View {
+        if let ranks {
+            let shown = ranks.filter { !Moderation.shared.isBlocked($0.user_id) }
+            if shown.isEmpty { EmptyNote(friends ? "Von dir und deinen Freunden gibt es hier noch keine Zeit." : "Noch keine Zeiten. Hol dir den Rekord!") }
+            ForEach(shown) { r in
+                HStack {
+                    Text(r.rank == 1 ? "👑" : "\(r.rank).").frame(width: 30, alignment: .leading)
+                    Text(r.name).font(HUDFont.body(16, bold: r.user_id == cloud.session?.userID))
+                        .foregroundColor(r.user_id == cloud.session?.userID ? pal.accent : Palette.text)
+                    Spacer()
+                    Text(durationText(r.best_s)).font(HUDFont.mono(13))
+                    Text("\(r.attempts)×").font(HUDFont.mono(9)).foregroundColor(Palette.dim)
+                    ReportMenu(kind: "user", targetID: r.user_id, user: r.user_id)
+                }
+            }
+        } else { ProgressView().tint(pal.accent).frame(maxWidth: .infinity) }
+    }
+
+    /// Katalog-Route melden: hier geht es um den Weg, nicht um eine Person
+    private var wayButton: some View {
+        Button { askWay = true } label: { Image(systemName: "flag").font(.system(size: 18)).foregroundColor(Palette.dim).frame(minWidth: 44, minHeight: 44).accessibilityLabel("Route melden") }
+            .confirmationDialog("Stimmt etwas nicht?", isPresented: $askWay, titleVisibility: .visible) {
+                ForEach(["Weg gesperrt", "Strecke falsch eingezeichnet", "Zu gefährlich", "Falsche Angaben"], id: \.self) { r in
+                    Button(r) { Task { await Moderation.shared.report(kind: "route", targetID: route.id, reason: r) } }
+                }
+                Button("Abbrechen", role: .cancel) {}
+            }
     }
 }
 

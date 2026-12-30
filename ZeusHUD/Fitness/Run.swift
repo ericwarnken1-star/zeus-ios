@@ -329,6 +329,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             if let save = self.onSaved { if done { save() } else { text += "\nPlan-Einheit noch nicht erledigt (zu kurz)." } }
             if let fr = self.followRoute, let att = RouteMath.attempt(route: self.followPoints, path: pts) {
                 if fr.own == true { text += "\n„\(fr.title)“: \(durationText(att.seconds)) vom Start bis zum Ziel" }
+                else if !RouteFind.fair(fr.kind, k.id) { text += "\n„\(fr.title)“: \(durationText(att.seconds)), ohne Wertung, weil die Sportart nicht zur Route passt." }
                 else if let msg = await Cloud.shared.addAttempt(route: fr, start: att.start, seconds: att.seconds, avgHR: avg) { text += "\n" + msg }
             } else if self.followRoute != nil {
                 text += "\nRoute nicht vollständig abgefahren, keine Zeit gewertet."
@@ -394,6 +395,7 @@ struct RouteMap: UIViewRepresentable {
         context.coordinator.color = color
         context.coordinator.setRadar(radar)
         context.coordinator.setGhost(ghost)
+        context.coordinator.setStart(guide.count > 1 ? guide.first?.coordinate : nil)
         m.removeOverlays(m.overlays.filter { $0 is MKPolyline })
         let g = guide.map(\.coordinate)
         if g.count > 1 {
@@ -423,6 +425,20 @@ struct RouteMap: UIViewRepresentable {
         private var radarOverlay: RadarOverlay?
         private var timer: Timer?
         private var ghost: MKPointAnnotation?
+        private var start: StartPoint?
+
+        /// Grüner Punkt: hier beginnt die Route
+        final class StartPoint: MKPointAnnotation {}
+        func setStart(_ at: CLLocationCoordinate2D?) {
+            guard let at else {
+                if let s = start { map?.removeAnnotation(s); start = nil }
+                return
+            }
+            if let s = start { s.coordinate = at; return }
+            let s = StartPoint()
+            s.coordinate = at; s.title = "Start"
+            map?.addAnnotation(s); start = s
+        }
 
         func setGhost(_ p: RacePoint?) {
             guard let p else {
@@ -437,6 +453,14 @@ struct RouteMap: UIViewRepresentable {
         }
         func mapView(_ m: MKMapView, viewFor a: MKAnnotation) -> MKAnnotationView? {
             guard a is MKPointAnnotation else { return nil }
+            if a is StartPoint {
+                let v = m.dequeueReusableAnnotationView(withIdentifier: "start") ?? MKAnnotationView(annotation: a, reuseIdentifier: "start")
+                v.annotation = a
+                v.frame = CGRect(x: 0, y: 0, width: 16, height: 16)
+                v.backgroundColor = UIColor(red: 0.19, green: 0.82, blue: 0.35, alpha: 1)
+                v.layer.cornerRadius = 8; v.layer.borderWidth = 3; v.layer.borderColor = UIColor.white.cgColor
+                return v
+            }
             let v = m.dequeueReusableAnnotationView(withIdentifier: "ghost") ?? MKAnnotationView(annotation: a, reuseIdentifier: "ghost")
             v.annotation = a
             v.frame = CGRect(x: 0, y: 0, width: 18, height: 18)
@@ -496,6 +520,7 @@ struct RunView: View {
     @State private var counting: Task<Void, Never>?
     @State private var sharing = false
     @State private var ownOpen = false
+    @State private var findOpen = false
     @AppStorage(RadarStatus.key) private var radar = true
 
     var body: some View {
@@ -529,6 +554,7 @@ struct RunView: View {
                     if run.roughOnly { Text("„Genauer Standort“ ist für die App aus, so lässt sich keine Strecke messen. Bitte in Einstellungen › DigiFit › Standort einschalten.").font(HUDFont.body(14)).foregroundColor(Palette.amber) }
                     if !run.running && plan == nil && follow == nil {
                         kindPicker
+                        FindRoutesCard(open: $findOpen)
                         OwnRoutesCard(open: $ownOpen)
                     }
                     if !run.running { WeatherCard(sport: run.sport) }
@@ -551,6 +577,8 @@ struct RunView: View {
         .onDisappear(perform: stopCount)
         .ownRoutes($ownOpen) { prepare() }
         .onChange(of: ownOpen) { if $0 { stopCount() } }   // sonst startet das Training, während man zeichnet
+        .onChange(of: findOpen) { if $0 { stopCount() } else { prepare() } }
+        .sheet(isPresented: $findOpen) { ProGate("Routen") { RoutesView() }.environmentObject(w).environment(\.palette, pal) }
         .sheet(isPresented: $sharing) {
             ProGate("Routen teilen") { ShareRouteView(path: run.route, kind: run.sport.id) }.environment(\.palette, pal)
         }
