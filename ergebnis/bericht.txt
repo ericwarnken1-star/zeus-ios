@@ -3,4 +3,4 @@ Routen: 26300 {'hike': 20841, 'cycle': 5325, 'run': 134} Rundwege: 12555
 Weggelassen: {'Lücken oder Abzweige': 20802, 'zu kurz oder zu lang': 60822, 'Länge passt nicht zur Angabe': 608, 'gesperrt oder nur geplant': 1268, 'doppelt': 40}
 Punkte im Schnitt: 66
     osmosis_replication_timestamp=2026-12-29T21:22:51Z
--rw-r--r-- 1 runner runner 40192058 Dec 30 10:59 /tmp/katalog.jsonl
+-rw-r--r-- 1 runner runner 40182758 Dec 30 11:04 /tmp/katalog.jsonl
