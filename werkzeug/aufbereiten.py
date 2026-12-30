@@ -84,7 +84,8 @@ def main(rel, orte, ziel):
         art = {'run': 'Trimm-Dich-Pfad' if t['route'] == 'fitness_trail' else 'Laufstrecke', 'hike': 'Wanderweg', 'cycle': 'Mountainbike-Strecke' if t['route'] == 'mtb' else 'Radroute'}[kind]
         d = [f'{art}, {"Rundweg" if loop and kind != "cycle" else "Runde" if loop else "Start und Ziel an verschiedenen Orten"}.']
         ends = [t.get('from', '').strip(), t.get('to', '').strip()]
-        if not loop and all(ends) and len(''.join(ends)) < 90: d.append(f'Von {ends[0]} nach {ends[1]}.')
+        if not loop and all(ends) and ends[0].lower() != ends[1].lower() and len(''.join(ends)) < 90: d.append(f'Von {ends[0]} nach {ends[1]}.')
+        for k in ('symbol', 'operator', 'ref'): t[k] = '' if re.search(r'https?:|www\.', t.get(k, ''), re.I) else t.get(k, '')
         if t.get('symbol') and len(t['symbol']) < 90: d.append(f'Markierung: {t["symbol"].strip().rstrip(".")}.')
         elif t.get('ref') and len(t['ref']) < 20: d.append(f'Wegzeichen: {t["ref"]}.')
         if t.get('operator') and len(t['operator']) < 70: d.append(f'Betreut von: {t["operator"].strip().rstrip(".")}.')
