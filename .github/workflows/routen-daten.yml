@@ -1,0 +1,38 @@
+name: Routendaten aus OpenStreetMap
+on:
+  push:
+    branches: [routen-daten]
+    paths: ['werkzeug/**', '.github/**']
+permissions:
+  contents: write
+concurrency:
+  group: routen-daten
+  cancel-in-progress: true
+jobs:
+  daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool python3-pyosmium
+      - id: c
+        uses: actions/cache@v4
+        with: { path: osm, key: osm-de-1 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p osm; df -h . | tail -1
+          curl -fsSL -A route-data-prep/1.0 --retry 3 -o /tmp/de.osm.pbf https://download.geofabrik.de/europe/germany-latest.osm.pbf
+          curl -fsSL -A route-data-prep/1.0 https://download.geofabrik.de/europe/germany-latest.osm.pbf.md5 -o /tmp/md5
+          test "$(cut -d' ' -f1 /tmp/md5)" = "$(md5sum /tmp/de.osm.pbf | cut -d' ' -f1)"
+          osmium fileinfo /tmp/de.osm.pbf | grep -i replication_timestamp | tee osm/stand.txt
+          osmium tags-filter -o osm/r.osm.pbf /tmp/de.osm.pbf r/route=running,fitness_trail,hiking,foot,walking,bicycle,mtb
+          osmium tags-filter -o osm/o.osm.pbf /tmp/de.osm.pbf n/place=city,town,village,suburb
+          rm /tmp/de.osm.pbf; ls -la osm
+      - run: |
+          mkdir -p /tmp/aus ergebnis
+          /usr/bin/python3 -I werkzeug/auszug.py osm/r.osm.pbf osm/o.osm.pbf /tmp/aus | tee ergebnis/bericht.txt
+          /usr/bin/python3 -I werkzeug/aufbereiten.py /tmp/aus/relationen.jsonl /tmp/aus/orte.jsonl /tmp/katalog.jsonl | tee -a ergebnis/bericht.txt
+          cat osm/stand.txt >> ergebnis/bericht.txt; ls -la /tmp/katalog.jsonl | tee -a ergebnis/bericht.txt
+          gzip -9n < /tmp/katalog.jsonl > ergebnis/katalog.jsonl.gz
+          git config user.name routen-daten; git config user.email routen-daten@users.noreply.github.com
+          git add ergebnis; git commit -qm "Katalog"; git push
