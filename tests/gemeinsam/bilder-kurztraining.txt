@@ -1,0 +1,8 @@
+kurz-uebersicht -screen gym-mini -zeus.design glas
+kurz-laeuft -screen gym-mini-los -zeus.design glas
+kurz-laeuft-hell-gross -screen gym-mini-los -zeus.design hell -zeus.bigText YES
+kurz-laeuft-cyber -screen gym-mini-los -zeus.design cyber
+uebung-jab -screen uebung -zeus.design glas
+uebung-jab-unten -screen uebung -zeus.design hell -scroll.y 500
+uebungen-liste -screen uebungen -zeus.design glas
+geraet-langhantel -screen gym-geraet -zeus.design glas

@@ -1,7 +1,7 @@
 import SwiftUI
 import AVFoundation
 
-/// Reiter TRAINING: freies Training mit Pulszonen, Mini-Workouts, Geräte & Übungen.
+/// Reiter TRAINING: freies Training mit Pulszonen, Kurz-Trainings, Geräte & Übungen.
 struct TrainingTab: View {
     @EnvironmentObject var w: WatchManager
     @Environment(\.palette) var pal
@@ -26,7 +26,7 @@ struct TrainingTab: View {
             ScrollView {
                 VStack(spacing: 14) {
                     PhotoSpace(.training, bar: false)
-                    TabHeader(title: "Training", subtitle: "Pulszonen · Mini-Workouts · Geräte")
+                    TabHeader(title: "Training", subtitle: "Pulszonen · Kurz-Trainings · Geräte")
                     hero
                     HStack(spacing: 10) {
                         ForEach(quick) { sp in SportIconTile(sport: sp, active: sp.id == sport.id) { withAnimation(.easeOut(duration: 0.25)) { sport = sp } } }
@@ -46,11 +46,8 @@ struct TrainingTab: View {
                         ToolTile(symbol: "wind", color: Hue.breath, text: "Atmen") { showBreath = true }
                         ToolTile(symbol: "map.fill", color: Hue.distance, text: "Routen", locked: !pro.isPro) { showRoutes = true }
                     }
-                    SectionTitle(text: "Mini-Workouts für den Alltag")
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 12) { ForEach(Catalog.minis) { m in MiniCard(workout: m) { mini = m } } }.padding(.horizontal, 16)
-                    }
-                    .padding(.horizontal, -16)
+                    SectionTitle(text: "Kurz-Trainings")
+                    MiniShelf { mini = $0 }
                     SectionTitle(text: "Geräte & Übungen")
                     AskCard(symbol: "camera.viewfinder", color: Hue.calories, text: "Gerät fotografieren oder wählen") { showGym = true }
                     Text("Mach ein Foto von einem Gerät im Studio. Die App zeigt dir passende Übungen, welche Muskeln sie trainieren und wofür sie gut sind.")
@@ -130,125 +127,6 @@ struct TabHeader: View {
             }
             Spacer()
         }.padding(.top, 8)
-    }
-}
-
-// MARK: - Geführtes Mini-Workout
-struct MiniPlayer: View {
-    let workout: MiniWorkout
-    @EnvironmentObject var w: WatchManager
-    @Environment(\.palette) var pal
-    @Environment(\.dismiss) var dismiss
-    @State private var index = 0
-    @State private var left = 0
-    @State private var running = false
-    @State private var finished = false
-    @State private var ask = false
-    @State private var timer: Timer?
-    @State private var kcal = 0.0
-    @State private var started = false
-    /// Läuft schon ein freies Training, zählt dieses weiter und wird hier weder angehalten noch beendet
-    @State private var own = false
-
-    private var step: MiniStep { workout.steps[min(index, workout.steps.count - 1)] }
-    private var ex: Exercise { Catalog.exercise(step.exercise) }
-
-    var body: some View {
-        ZStack {
-            HUDBackground()
-            VStack(spacing: 16) {
-                HStack {
-                    Text(workout.name).font(HUDFont.display(16, black: true)).foregroundColor(Palette.text)
-                    Spacer()
-                    Button(finished ? "Fertig" : "Abbrechen") {
-                        if started && !finished { if running { pause() }; ask = true } else { dismiss() }
-                    }
-                    .buttonStyle(HUDButtonStyle()).frame(width: 120)
-                    .alert("Workout beenden?", isPresented: $ask) {
-                        Button("Weitermachen", role: .cancel) { start() }
-                        Button("Beenden", role: .destructive) { stop(save: false); dismiss() }
-                    } message: { Text(own ? "Was du bis jetzt geschafft hast, wird gespeichert." : "Dein laufendes Training zählt weiter.") }
-                }
-                ProgressView(value: Double(index) + (step.seconds > 0 ? 1 - Double(left) / Double(step.seconds) : 0), total: Double(workout.steps.count)).tint(pal.accent)
-                if finished {
-                    Spacer()
-                    Text("Geschafft!").font(HUDFont.display(36, black: true)).foregroundColor(Palette.green).shadow(color: Palette.green, radius: 12)
-                    Text(!own || w.workout.result.isEmpty ? "\(Int(kcal).formatted()) kcal" : w.workout.result).font(HUDFont.body(17)).multilineTextAlignment(.center)
-                    Spacer()
-                } else {
-                    Text(ex.name).font(HUDFont.display(26, black: true)).foregroundColor(pal.accent).multilineTextAlignment(.center)
-                    Text("\(left)").font(HUDFont.display(64, black: true)).foregroundColor(Palette.text).monospacedDigit().shadow(color: AppDesign.current.techy ? pal.accent : .clear, radius: 14)
-                    if let b = w.bpm { Text("\(b) BPM").font(HUDFont.mono(14)).foregroundColor(pal.hot) }
-                    // gibt auf kleinen iPhones als Erstes Platz ab
-                    ExercisePicture(exercise: ex).id(ex.id).frame(minHeight: 80, maxHeight: 210).layoutPriority(-1)
-                    Panel {
-                        VStack(alignment: .leading, spacing: 6) {
-                            Label2(text: ex.muscles)
-                            ForEach(Array(ex.how.enumerated()), id: \.offset) { i, s in
-                                Text("\(i + 1). \(s)").font(HUDFont.body(16))
-                            }
-                            if !ex.tip.isEmpty { Text(ex.tip).font(HUDFont.body(14)).foregroundColor(Palette.amber) }
-                        }
-                    }
-                    if index + 1 < workout.steps.count {
-                        Text("Danach: \(Catalog.exercise(workout.steps[index + 1].exercise).name)").font(HUDFont.mono(11)).foregroundColor(Palette.dim)
-                    }
-                    Spacer()
-                    HStack(spacing: 10) {
-                        Button(running ? "Pause" : started ? "Weiter" : "Start") { running ? pause() : start() }
-                            .buttonStyle(HUDButtonStyle(filled: true))
-                        Button("Überspringen") { next() }.buttonStyle(HUDButtonStyle())
-                    }
-                }
-            }
-            .padding(16).frame(maxWidth: 480)
-        }
-        .onAppear { left = workout.steps.first?.seconds ?? 30 }
-        .onDisappear { timer?.invalidate() }
-    }
-
-    private func say(_ s: String) { Speaker.shared.say(s) }
-
-    private func start() {
-        if !started {
-            started = true; own = !w.workout.running
-            if own { w.workout.kind = .hiit; w.workout.begin(steps: w.steps, meters: w.meters) }
-            say(ex.name)
-        } else if own && w.workout.paused { w.workout.togglePause() }
-        running = true
-        UIApplication.shared.isIdleTimerDisabled = true
-        timer?.invalidate()
-        timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in tick() }
-    }
-    private func pause() { running = false; timer?.invalidate(); if own && w.workout.running && !w.workout.paused { w.workout.togglePause() } }
-
-    private func tick() {
-        let weight = Double(w.workout.weight)
-        kcal += ex.met * 3.5 * weight / 200 / 60   // MET-Formel, pro Sekunde
-        left -= 1
-        if left == 3 { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
-        if left <= 0 { next() }
-    }
-
-    private func next() {
-        UINotificationFeedbackGenerator().notificationOccurred(.success)
-        if index + 1 >= workout.steps.count { stop(save: true); return }
-        index += 1; left = step.seconds
-        say(step.exercise == "rest" ? "Pause" : ex.name)
-    }
-
-    private func stop(save: Bool) {
-        timer?.invalidate(); running = false
-        UIApplication.shared.isIdleTimerDisabled = false
-        guard started else { return }
-        if save {
-            finished = true; say("Geschafft. Stark!")
-            if own { w.workout.fallbackKcal = kcal; w.workout.finish(steps: w.steps, meters: nil, notify: false) }
-            Badges.shared.record(.workout)
-            Plans.shared.miniFinished(workout.id)
-        } else if own {
-            w.workout.finish(steps: nil, meters: nil, notify: false)  // kurzes Training trotzdem gespeichert
-        }
     }
 }
 

@@ -106,7 +106,7 @@ struct ExercisesView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     LibraryHead(title: "Übungen")
-                    MealNote(text: "\(ExLib.all.count) Übungen, alle mit Bewegungsbild und Anleitung.", size: 16)
+                    MealNote(text: "\(ExLib.all.count) Übungen, jede mit Fotos, Film und Anleitung.", size: 16)
                     ExerciseFinder(filter: $filter) { x in LibraryRow(entry: x) { picked = x.exercise } }
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
@@ -124,7 +124,8 @@ struct LogButton: View {
     @ObservedObject private var pro = Pro.shared
     @Environment(\.palette) private var pal
     var body: some View {
-        if ExInfo.kind(exercise.id) != .cardio, exercise.id != "breath", !Catalog.mobility.contains(where: { $0.id == exercise.id }) {
+        if ExInfo.kind(exercise.id) != .cardio, exercise.id != "breath", !Catalog.mobility.contains(where: { $0.id == exercise.id }),
+           ExInfo.groups(exercise.id).allSatisfy({ $0 != "kampf" && $0 != "dehnen" }) {
             Button { open = true } label: {
                 HStack(spacing: 6) {
                     if !pro.isPro { Image(systemName: "lock.fill").accessibilityLabel("Pro") }
