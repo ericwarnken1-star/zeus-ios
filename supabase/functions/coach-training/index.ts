@@ -4,7 +4,7 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import Anthropic from "npm:@anthropic-ai/sdk";
-import { clamp, line, patch, planPrompt, readPrefs, resolve, schema, type Session, swapPrompt, SYSTEM, dayName, weekPrefs, words } from "./logic.ts";
+import { arrange, clamp, line, patch, planPrompt, readPrefs, resolve, schema, type Session, short, swapPrefs, swapPrompt, SYSTEM, dayName, weekPrefs, words } from "./logic.ts";
 
 const LIMIT_FREE = 3, LIMIT_PRO = 25, GLOBAL_PER_DAY = 2000; // wie in der Funktion coach
 
@@ -72,9 +72,9 @@ Deno.serve(async (req) => {
   const began = Date.now();
   try {
     if (body.mode === "swap") {
-      const day = clamp(body.day, 0, 6, 0);
-      const r = await ask(swapPrompt(prefs, day, words([body.old], 1)[0] ?? "", words(body.have, 7)), schema(prefs, [day]), 4000);
-      const s = resolve(r.days?.[dayName(day)], day, prefs);
+      const day = clamp(body.day, 0, 6, 0), old = words([body.old], 1)[0] ?? "", have = words(body.have, 7), p = swapPrefs(prefs, old, have);
+      const r = await ask(swapPrompt(p, day, old, have), schema(p, [day]), 4000);
+      const s = resolve(r.days?.[dayName(day)], day, p);
       if (!s) { await giveBack(); return json({ error: "Dafür habe ich gerade nichts Passendes gefunden. Bitte noch einmal versuchen." }, 502); }
       return json({ session: s });
     }
@@ -89,14 +89,20 @@ Deno.serve(async (req) => {
       let r = await get();
       if (empty(r)) { console.log("Trainingsplan: Tage ohne Übungen", empty(r)); const again = await get().catch(() => null); if (again && empty(again) < empty(r)) r = again; }
       const l = p.days.map((d) => resolve(r.days?.[dayName(d)], d, p)).filter((s): s is Session => !!s);
-      return { note: line(r.note, 300), sessions: l.length < p.days.length ? [] : patch(l, p).map((s) => ({ ...s, ab })) };
+      const runs = () => l.filter((s) => s.sport).length, had = runs(); patch(l, p);
+      // Hat der Server Einheiten in Ausdauer oder Kraft verwandelt, passt der Text der KI nicht mehr dazu
+      const many = p.goals.length > 1, note = runs() === had ? line(r.note, 300) : many ? "Die Einheiten wechseln sich ab, damit jedes deiner Ziele drankommt." : "Viel Ausdauer, dazu etwas Kraft, damit dein Körper gut mitkommt.";
+      if (many) console.log("Trainingsplan: Ziele", p.goals.length, "ohne eigene Einheit", p.lead.filter((g) => !p.days.some((d) => r.days?.[dayName(d)]?.goal === short(g))).length);
+      return { note, sessions: l.length < p.days.length ? [] : arrange(l, `${p.note} ${note}`).map((s) => ({ ...s, ab })) };
     };
     const second = prefs.weeks > 1 ? week(1).catch((e) => { console.error("Trainingsplan: Woche B fehlt", String(e)); return null; }) : null;
     const a = await week(0), b = await second;
     if (!a.sessions.length) { await giveBack(); return json({ error: "Der Plan ist nicht vollständig geworden. Bitte noch einmal versuchen." }, 502); }
     const sessions = [...a.sessions, ...(b?.sessions ?? [])];
     console.log(`Trainingsplan: ${sessions.length} Einheiten in ${Date.now() - began} ms, Tokens ${inp}/${outp}`);
-    return json({ note: a.note, sessions });
+    // Der Hinweis stammt aus Woche A. Bei mehr Zielen als Tagen stehen in Woche B andere vorn.
+    const turn = prefs.goals.length > prefs.days.length && b?.sessions.length ? " Woche B hat andere Schwerpunkte, so kommt jedes Ziel dran." : "";
+    return json({ note: a.note + turn, sessions });
   } catch (e) {
     if (e instanceof Refused) return json({ error: "Dazu kann die KI leider nichts vorschlagen. Bitte ändere deine Angaben." }, 422);
     const status = e instanceof Anthropic.APIError ? e.status : undefined;

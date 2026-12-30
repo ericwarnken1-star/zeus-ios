@@ -7,7 +7,7 @@ extension TrainPlans {
 
     func demo() {
         guard plan == nil, let r = try? JSONDecoder().decode(Sample.self, from: Data(Self.sample.utf8)) else { return }
-        prefs.goal = "bodybuilding"; prefs.place = "studio"; prefs.weeks = 8
+        setGoals(["bodybuilding"]); prefs.place = "studio"; prefs.weeks = 8
         let cal = Calendar.current
         let p = TrainPlan(id: 1, start: cal.date(byAdding: .day, value: -8, to: cal.startOfDay(for: Date()))!, weeks: 8, note: r.note, sessions: r.sessions)
         setPlan(p); Plans.shared.start(Self.training(p))
