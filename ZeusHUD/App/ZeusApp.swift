@@ -245,6 +245,7 @@ enum Screenshots {
         case "smart-klingelt": WakeView(reason: .pulse)
         case "umzug": NavigationStack { TransferView() }.environment(\.pageTint, Dest.umzug.pageTint)
         case "trainingsplan-neu": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint)
+        case "trainingsplan-ziele": NavigationStack { TrainPrefsView() }.environment(\.pageTint, Dest.kiplan.pageTint).onAppear { TrainPlans.shared.setGoals(["bodybuilding", "halbmarathon"]) }
         case "trainingsplan": NavigationStack { TabbedPage(.kiplan) { _ in TrainPlanView() } }.onAppear { TrainPlans.shared.demo() }
         case "trainingsplan-tag": TrainDayView(ref: TrainPlans.shared.demoDay)
         case "trainingsplan-anpassen": TrainEditView(ref: TrainPlans.shared.demoDay).onAppear { TrainPlans.shared.demo() }

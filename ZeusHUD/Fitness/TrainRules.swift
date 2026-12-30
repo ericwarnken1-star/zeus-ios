@@ -2,9 +2,12 @@ import Foundation
 
 // KI-Trainingsplan: Daten und Regeln, ohne iOS (Android: fitness/TrainPlan.kt, Web: app/js/train.js). Alle drei prüfen dieselben Fälle aus tests/trainingsplan/trainingsplan.json.
 
-/// Was jemand will und kann. Leere Listen heißen: passend zum Ziel.
+/// Was jemand will und kann. Leere Listen heißen: passend zu den Zielen.
 struct TrainPrefs: Codable, Equatable {
+    /// Erstes Ziel oder „fit“. Ältere Fassungen kennen nur dieses, gelesen wird über `TrainPlans.goals`.
     var goal = "fit"
+    /// Fehlt in Dateien aus älteren Fassungen, deshalb freiwillig: Sonst ließen sich die Vorlieben nicht mehr lesen.
+    var goals: [String]?
     var areas: Set<String> = []
     var focus: Set<String> = []
     var split = "auto"
