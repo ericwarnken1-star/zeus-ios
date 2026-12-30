@@ -2,7 +2,7 @@
 // Mit „neu“ dahinter schreibt es testfaelle.json aus der Vorlage neu.
 const fs = require('fs'), path = require('path'), file = path.join(__dirname, 'testfaelle.json'), R = new Function(fs.readFileSync(process.argv[2], 'utf8') + '; return AreaRules;')();
 const F = (...apps) => ({ kind: 'folder', apps }), A = dest => ({ kind: 'app', dest }), W = dest => ({ kind: 'widget', dest }), C = { kind: 'coach' }, H = { kind: 'heart' };
-const DAY = F('TAGESFORM', 'LIVE', 'LEVEL'), FIT = F('GPS', 'NACHTRAGEN', 'KIPLAN', 'KRAFT', 'GERAETE', 'ROUTEN', 'ENTDECKEN', 'ATMEN'), WOHL = F('BUDDY', 'WERTE', 'BLUTDRUCK', 'STIMMUNG', 'ZYKLUS', 'MEDIS', 'ENTDECKEN', 'ATMEN'), FRIENDS = F('FREUNDE', 'ROUTEN', 'KONTO');
+const DAY = F('TAGESFORM', 'LIVE', 'LEVEL'), FIT = F('GPS', 'NACHTRAGEN', 'KIPLAN', 'KRAFT', 'REKORDE', 'GERAETE', 'ROUTEN', 'ENTDECKEN', 'ATMEN'), WOHL = F('BUDDY', 'WERTE', 'BLUTDRUCK', 'STIMMUNG', 'ZYKLUS', 'MEDIS', 'ENTDECKEN', 'ATMEN'), FRIENDS = F('FREUNDE', 'REKORDE', 'ROUTEN', 'KONTO');
 const start = [[C, H, A('TAGESFORM'), A('GPS'), A('WASSER'), A('UHR'), DAY, FIT, WOHL, FRIENDS], [W('TAGESFORM'), W('STATISTIK'), W('ERNAEHRUNG'), W('LEVEL'), W('PLAN')]], old = [[A('STATISTIK'), F('TAGESFORM', 'WOCHE', 'STATISTIK', 'BERICHT', 'LIVE', 'LEVEL'), F('ANGEBOTE', 'VORRAT'), F('KONTO', 'WUSEL', 'PLAN', 'FOTO_ESSEN')], []];
 const all = [...new Set([...R.LIST.flatMap(a => a[4]), ...R.TABS.flat().map(t => t[0]), ...Object.keys(R.INSIDE), 'UHR', 'LEVEL', 'KONTO', 'ENTDECKEN'])], keys = R.LIST.map(a => a[0]);
 const offs = [[], ['training'], ['food'], ['cycle'], ['friends'], ['training', 'friends'], ['training', 'cycle'], ['mood', 'meds', 'values', 'cycle'], ['mood', 'meds', 'values', 'cycle', 'buddy'], ['coach', 'food'], keys];
