@@ -19,9 +19,13 @@ targets:
     platform: iOS
     sources:
       - path: ZeusHUD
-        excludes: [Resources/orte]
+        excludes: [Resources/orte, Resources/uebungen]
       # Hunderte Kacheln mit Orten: als ganzer Ordner in die App
       - path: ZeusHUD/Resources/orte
+        type: folder
+        buildPhase: resources
+      # Fotos und Filme zu den Übungen, ebenfalls als ganzer Ordner
+      - path: ZeusHUD/Resources/uebungen
         type: folder
         buildPhase: resources
       - path: Shared
