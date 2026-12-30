@@ -1,0 +1,23 @@
+name: Fertige Routen bauen und Bilder machen (Simulator)
+on:
+  push:
+    branches: [fertige-routen]
+permissions:
+  contents: read
+concurrency:
+  group: fertige-routen
+  cancel-in-progress: true
+jobs:
+  bilder:
+    name: iphone fertige-routen (macos-26-intel)   # so fragt mac-nochmal.yml von selbst noch einmal an
+    runs-on: macos-26-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tests/routen/pruefen.sh
+      - run: BILDER=tests/gemeinsam/bilder-fertige-routen.txt scripts/design-bilder.sh
+      - uses: actions/upload-artifact@v4
+        if: '!cancelled()'
+        with:
+          name: bilder
+          path: shots/*.jpg

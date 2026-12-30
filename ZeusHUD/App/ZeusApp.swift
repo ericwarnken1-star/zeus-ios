@@ -182,6 +182,7 @@ enum Screenshots {
         case "fluselo": NavigationStack { FluseloLinkView() }.environment(\.pageTint, Dest.wusel.pageTint)
         case "progress": NavigationStack { TabbedPage(.tagesform) { _ in ProgressTab() } }
         case "routes": RoutesView()
+        case "route": RouteDetail(route: SharedRoute.samples[0])
         case "sports": SportPicker(selected: .constant(Sports.by("sail")))
         case "run": RunView().clockVeil()
         case "sperrbildschirm": LockscreenPreview()

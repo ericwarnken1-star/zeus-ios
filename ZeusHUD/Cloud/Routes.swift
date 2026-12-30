@@ -32,6 +32,20 @@ struct SharedRoute: Codable, Identifiable, Hashable {
     var icon: String { Sports.by(kind).icon }
 }
 
+/// Beispiele nur für die Bildschirmfotos
+extension SharedRoute {
+    static let samples = [
+        SharedRoute(id: "demo-1", title: "Rundweg Schlachtensee", description: "Wanderweg, Rundweg. Markierung: gelber Punkt.", kind: "hike", visibility: "public", distance_m: 5400, start_lat: 52.4400, start_lon: 13.2150, creator: "",
+                    away_km: 0.8, rating: 4.6, ratings: 12, best_s: 1500, source: "osm", place: "Berlin-Nikolassee", loop: true, my_best_s: 1610),
+        SharedRoute(id: "demo-2", title: "Radrunde Havelland", description: "Radroute, Runde.", kind: "cycle", visibility: "public", distance_m: 38200, start_lat: 52.4400, start_lon: 13.2150, creator: "",
+                    away_km: 3.4, source: "osm", place: "Potsdam", loop: true),
+    ]
+    static let samplePoints: [CLLocation] = (0...40).map { i in
+        let a = Double(i) * Double.pi / 20
+        return CLLocation(latitude: 52.44 + 0.005 * sin(a), longitude: 13.21 + 0.012 * cos(a))
+    }
+}
+
 struct RouteRank: Codable, Identifiable, Hashable {
     var user_id: String; var name: String; var best_s: Int; var attempts: Int; var rank: Int
     var id: String { user_id }
@@ -92,6 +106,7 @@ extension Cloud {
 
     /// Suche nach Umkreis (50 km), Ort oder Name und Länge. nil, wenn der Server nicht geantwortet hat.
     func searchRoutes(_ at: CLLocationCoordinate2D?, kind: String?, text: String, km: ClosedRange<Double>?, loop: Bool, skip: Int) async -> [SharedRoute]? {
+        if Screenshots.active { return SharedRoute.samples.filter { kind == nil || $0.kind == kind } }
         var body: [String: Any] = ["only_loop": loop, "skip": skip]
         if let at { body["lat"] = at.latitude; body["lon"] = at.longitude }
         if let kind { body["k"] = kind }
@@ -102,6 +117,7 @@ extension Cloud {
     }
 
     func routePoints(_ id: String) async -> [CLLocation] {
+        if Screenshots.active { return SharedRoute.samplePoints }
         guard let d = try? await raw("/rest/v1/routes?id=eq.\(id)&select=points"),
               let rows = (try? JSONSerialization.jsonObject(with: d)) as? [[String: Any]],
               let pts = rows.first?["points"] as? [[Double]] else { return [] }
@@ -109,6 +125,7 @@ extension Cloud {
     }
 
     func routeLeaderboard(_ id: String, friends: Bool = false) async -> [RouteRank] {
+        if Screenshots.active { return [RouteRank(user_id: "a", name: "Cem", best_s: 1500, attempts: 1, rank: 1), RouteRank(user_id: "b", name: "Anna", best_s: 1610, attempts: 3, rank: 2)] }
         guard let d = try? await raw(friends ? "/rest/v1/rpc/route_leaderboard_friends" : "/rest/v1/rpc/route_leaderboard", method: "POST", body: ["r": id]) else { return [] }
         return (try? JSONDecoder().decode([RouteRank].self, from: d)) ?? []
     }
@@ -219,7 +236,7 @@ struct RoutesView: View {
     }
     private var query: Query {
         let t = String(text.trimmingCharacters(in: .whitespacesAndNewlines).prefix(60))
-        return Query(lat: loc.coord?.latitude, lon: loc.coord?.longitude, kind: kind, length: length, loop: loop, text: t.count >= 2 ? t : "", again: again, on: cloud.loggedIn)
+        return Query(lat: loc.coord?.latitude, lon: loc.coord?.longitude, kind: kind, length: length, loop: loop, text: t.count >= 2 ? t : "", again: again, on: cloud.loggedIn || Screenshots.active)
     }
 
     var body: some View {
@@ -234,7 +251,7 @@ struct RoutesView: View {
                         Button("Fertig") { dismiss() }.buttonStyle(HUDButtonStyle()).frame(width: 100)
                     }
                     OwnRoutesCard(open: $ownOpen)
-                    if !cloud.loggedIn {
+                    if !cloud.loggedIn && !Screenshots.active {
                         Text("Melde dich an, um Routen zu sehen, zu teilen und Rekorde aufzustellen.").font(HUDFont.body(15))
                         Button("Anmelden") { showAccount = true }.buttonStyle(HUDButtonStyle(filled: true))
                     } else {
@@ -283,7 +300,7 @@ struct RoutesView: View {
     }
 
     @ViewBuilder private var list: some View {
-        if loc.coord == nil && query.text.isEmpty {
+        if loc.coord == nil && query.text.isEmpty && !Screenshots.active {
             if loc.denied || loc.failed {
                 note(loc.denied ? "Standort ist aus. Erlaube ihn in den Einstellungen, um Routen in der Nähe zu sehen, oder such oben nach einem Ort."
                                 : "Dein Standort ließ sich nicht bestimmen. Zieh die Seite nach unten, um es noch einmal zu versuchen, oder such oben nach einem Ort.", Palette.amber)
@@ -304,7 +321,7 @@ struct RoutesView: View {
 
     /// quiet: nur auffrischen, ohne die Liste vorher zu leeren
     private func load(_ q: Query, quiet: Bool = false) async {
-        guard q.on, q.here != nil || !q.text.isEmpty else { return }
+        guard q.on, q.here != nil || !q.text.isEmpty || Screenshots.active else { return }
         if quiet { guard let n = routes?.count, n <= 40 else { return } }   // nach „Mehr Routen“ nicht zurückspringen
         else {
             routes = nil; failed = false; more = false
@@ -383,6 +400,7 @@ struct RouteDetail: View {
     @State private var friends = false
     @State private var stars: Int?
     @State private var askWay = false
+    @State private var duel = false
     /// Mit dieser Sportart loslegen
     @State private var start: SharedRoute?
 
@@ -408,6 +426,10 @@ struct RouteDetail: View {
                     ShareLink(item: RouteFind.text(id: route.id, title: route.title, meters: route.distance_m, kind: route.kind, place: route.place, site: AccountRules.site)) {
                         Label("An Freunde schicken", systemImage: "square.and.arrow.up")
                     }.buttonStyle(HUDButtonStyle())
+                    // Freunde müssen die Route auch sehen können
+                    if route.visibility == "public" {
+                        Button { duel = true } label: { Label("Freunde herausfordern", systemImage: "person.2.fill") }.buttonStyle(HUDButtonStyle())
+                    }
                     Button { openStart() } label: { Label("Weg zum Startpunkt", systemImage: "mappin.and.ellipse") }.buttonStyle(HUDButtonStyle())
                     Text("Los geht es am grünen Punkt. Gewertet wird die Zeit vom Start bis zum Ziel, wenn du mindestens 80 % der Strecke geschafft hast." + (RouteFind.byBike(route.kind) ? " E-Bike-Fahrten zählen nicht für die Bestenliste." : ""))
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -442,6 +464,12 @@ struct RouteDetail: View {
             stars = await cloud.myRating(route.id)
         }
         .task(id: friends) { ranks = nil; await loadRanks() }
+        .sheet(isPresented: $duel) {
+            NavigationStack {
+                NewDuelView(key: "route:\(route.id)", title: route.title, unit: "time")
+                    .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { duel = false } } }
+            }.environmentObject(w).environment(\.palette, pal)
+        }
         .fullScreenCover(item: $start, onDismiss: { Task { await loadRanks() } }) { r in
             RunView(follow: r, followPoints: RouteDraw.dense(points.map { RoutePoint($0) }).map(\.location)).clockVeil().environmentObject(w).environment(\.palette, pal)
         }

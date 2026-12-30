@@ -1,0 +1,6 @@
+rou-liste -screen routes -zeus.design glas
+rou-seite -screen route -zeus.design glas
+rou-seite-unten -screen route -zeus.design hell -scroll.y 600
+rou-liste-gross -screen routes -zeus.design hell -zeus.bigText YES
+rou-seite-gross -screen route -zeus.design cyber -zeus.bigText YES
+rou-gps -screen run -zeus.design glas -scroll.y 400
