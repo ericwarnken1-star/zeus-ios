@@ -406,9 +406,7 @@ private struct HowTo: View {
         Panel {
             VStack(alignment: .leading, spacing: 6) {
                 if exercise.muscles.count > 1 { Label2(text: exercise.muscles) }
-                MealNote(text: exercise.purpose, color: Palette.green, size: 15)
-                ForEach(Array(exercise.how.enumerated()), id: \.offset) { i, s in MealNote(text: "\(i + 1). \(s)", color: Palette.text, size: 16) }
-                if !exercise.tip.isEmpty { MealNote(text: exercise.tip, color: Palette.amber, size: 15) }
+                HowToText(exercise: exercise)
             }
         }
     }
@@ -698,7 +696,7 @@ struct TrainPlayerView: View {
             Button("Überspringen") { run.next(skip: true) }.buttonStyle(HUDButtonStyle())
         }
         if x.kind == .rest, let n = next { Text("Danach: \(title(n))" + (n.secs == 0 ? ", \(n.reps) ×" : "")).font(HUDFont.body(16)).foregroundColor(Palette.text).multilineTextAlignment(.center) }
-        if let e { ExercisePicture(exercise: e).id(e.id).frame(maxHeight: 230); HowTo(exercise: e) }
+        if let e { ExercisePicture(exercise: e).id(e.id); HowTo(exercise: e) }
         if x.kind != .rest, let n = next { MealNote(text: "Danach: \(title(n))", size: 15) }
         if run.started { Button("Jetzt beenden und speichern") { run.stop(save: true) }.buttonStyle(HUDButtonStyle()) }
     }

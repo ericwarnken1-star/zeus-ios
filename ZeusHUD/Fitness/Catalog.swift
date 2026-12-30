@@ -1,6 +1,6 @@
 import Foundation
 
-/// Übungen, Geräte und Mini-Workouts – alles lokal in der App, keine Internetverbindung nötig.
+/// Übungen, Geräte und Kurz-Trainings – alles lokal in der App, keine Internetverbindung nötig.
 struct Exercise: Identifiable, Hashable {
     let id: String
     let name: String
@@ -9,6 +9,10 @@ struct Exercise: Identifiable, Hashable {
     let how: [String]
     var tip: String = ""
     var met: Double = 5   // Stoffwechsel-Äquivalent für die Kalorien-Schätzung
+    /// Häufiger Fehler mit Rat, leichtere und schwerere Variante (aus ExerciseData.details)
+    var fault = ""
+    var easy = ""
+    var hard = ""
 }
 
 struct Equipment: Identifiable, Hashable {
@@ -20,6 +24,7 @@ struct Equipment: Identifiable, Hashable {
 }
 
 struct MiniStep: Hashable { let exercise: String; let seconds: Int }
+/// Kurz-Training. `cat`: Bereich aus ExerciseData.miniGroups, `cover`: Übung für das Titelfoto
 struct MiniWorkout: Identifiable, Hashable {
     let id: String
     let name: String
@@ -27,11 +32,14 @@ struct MiniWorkout: Identifiable, Hashable {
     let place: String
     let goal: String
     let steps: [MiniStep]
+    var cat = "", cover = "", level = "", about = ""
+    /// Die Übungen ohne Pausen
+    var work: [MiniStep] { steps.filter { $0.exercise != "rest" } }
     var totalSeconds: Int { steps.reduce(0) { $0 + $1.seconds } }
 }
 
 enum Catalog {
-    // MARK: Körpergewicht-Übungen (für Mini-Workouts)
+    // MARK: Körpergewicht-Übungen
     private static let baseBody: [Exercise] = [
         Exercise(id: "squat", name: "Kniebeuge", muscles: "Oberschenkel, Po", purpose: "Kräftigt die größten Muskeln, gut für Knie und Kreislauf",
                  how: ["Füße schulterbreit", "Hüfte nach hinten, als würdest du dich setzen", "Knie über den Füßen, Rücken gerade", "Bis Oberschenkel waagerecht, dann hochdrücken"], met: 5),
@@ -145,41 +153,38 @@ enum Catalog {
         }
         return out
     }()
+    /// Fehler, leichter, schwerer und ausführlichere Schritte zu jeder Übung
+    private static let details: [String: [String]] = {
+        var out: [String: [String]] = [:]
+        for l in ExerciseData.details.split(separator: "\n") { let f = l.components(separatedBy: "|"); out[f[0]] = f }
+        return out
+    }()
+    private static func full(_ l: [Exercise]) -> [Exercise] {
+        l.map { e in
+            guard let d = details[e.id], d.count > 3 else { return e }
+            return Exercise(id: e.id, name: e.name, muscles: e.muscles, purpose: e.purpose, how: d.count > 4 && !d[4].isEmpty ? d[4].components(separatedBy: "~") : e.how,
+                            tip: e.tip, met: e.met, fault: d[1], easy: d[2], hard: d[3])
+        }
+    }
     /// „Pause“ muss die letzte bleiben, darauf fällt `exercise` zurück
     static let bodyweight: [Exercise] = {
         let i = baseBody.firstIndex { $0.id == "neckroll" } ?? 0
-        return baseBody[..<i] + (more["body"] ?? []) + baseBody[i...]
+        return full(baseBody[..<i] + (more["body"] ?? []) + baseBody[i...])
     }()
-    static let mobility: [Exercise] = baseMobility + (more["mob"] ?? [])
+    static let mobility: [Exercise] = full(baseMobility + (more["mob"] ?? []))
     static let equipment: [Equipment] = baseEquipment.map {
-        Equipment(id: $0.id, name: $0.name, keywords: $0.keywords, summary: $0.summary, exercises: $0.exercises + (more[$0.id] ?? []))
+        Equipment(id: $0.id, name: $0.name, keywords: $0.keywords, summary: $0.summary, exercises: full($0.exercises + (more[$0.id] ?? [])))
     }
 
     private static let all: [String: Exercise] = Dictionary((bodyweight + mobility + equipment.flatMap(\.exercises)).map { ($0.id, $0) }) { a, _ in a }
     static func exercise(_ id: String) -> Exercise { all[id] ?? bodyweight.last! }
 
-    // MARK: Mini-Workouts für den Alltag
-    static let minis: [MiniWorkout] = [
-        MiniWorkout(id: "morning", name: "Morgen-Starter", minutes: 5, place: "Zuhause", goal: "Wach werden, Kreislauf an",
-                    steps: [.init(exercise: "catcow", seconds: 40), .init(exercise: "jumpingjack", seconds: 40), .init(exercise: "squat", seconds: 40), .init(exercise: "rest", seconds: 15),
-                            .init(exercise: "pushup", seconds: 30), .init(exercise: "plank", seconds: 30), .init(exercise: "glutebridge", seconds: 40), .init(exercise: "breath", seconds: 45)]),
-        MiniWorkout(id: "office", name: "Büro-Pause", minutes: 4, place: "Am Schreibtisch", goal: "Gegen Sitzen und Verspannung",
-                    steps: [.init(exercise: "neckroll", seconds: 45), .init(exercise: "calfraise", seconds: 40), .init(exercise: "wallsit", seconds: 40), .init(exercise: "chairdip", seconds: 30), .init(exercise: "squat", seconds: 40), .init(exercise: "breath", seconds: 45)]),
-        MiniWorkout(id: "hiit7", name: "7-Minuten-HIIT", minutes: 7, place: "Überall", goal: "Maximaler Effekt in kurzer Zeit",
-                    steps: [.init(exercise: "jumpingjack", seconds: 30), .init(exercise: "rest", seconds: 10), .init(exercise: "wallsit", seconds: 30), .init(exercise: "rest", seconds: 10),
-                            .init(exercise: "pushup", seconds: 30), .init(exercise: "rest", seconds: 10), .init(exercise: "plank", seconds: 30), .init(exercise: "rest", seconds: 10),
-                            .init(exercise: "highknees", seconds: 30), .init(exercise: "rest", seconds: 10), .init(exercise: "lunge", seconds: 30), .init(exercise: "rest", seconds: 10),
-                            .init(exercise: "chairdip", seconds: 30), .init(exercise: "rest", seconds: 10), .init(exercise: "mountain", seconds: 30), .init(exercise: "rest", seconds: 10),
-                            .init(exercise: "squat", seconds: 30), .init(exercise: "rest", seconds: 10), .init(exercise: "burpee", seconds: 30)]),
-        MiniWorkout(id: "core", name: "Bauch & Rücken", minutes: 5, place: "Zuhause", goal: "Starker Rumpf, weniger Rückenschmerzen",
-                    steps: [.init(exercise: "catcow", seconds: 45), .init(exercise: "plank", seconds: 40), .init(exercise: "rest", seconds: 15), .init(exercise: "glutebridge", seconds: 45),
-                            .init(exercise: "mountain", seconds: 30), .init(exercise: "rest", seconds: 15), .init(exercise: "plank", seconds: 40), .init(exercise: "breath", seconds: 40)]),
-        MiniWorkout(id: "legs", name: "Bein-Booster", minutes: 6, place: "Überall", goal: "Kräftige Beine und Po",
-                    steps: [.init(exercise: "squat", seconds: 45), .init(exercise: "rest", seconds: 15), .init(exercise: "lunge", seconds: 45), .init(exercise: "rest", seconds: 15),
-                            .init(exercise: "wallsit", seconds: 45), .init(exercise: "calfraise", seconds: 45), .init(exercise: "glutebridge", seconds: 45), .init(exercise: "rest", seconds: 15), .init(exercise: "squat", seconds: 45)]),
-        MiniWorkout(id: "calm", name: "Runterkommen", minutes: 3, place: "Überall", goal: "Puls und Stress senken, gut vor dem Schlafen",
-                    steps: [.init(exercise: "neckroll", seconds: 40), .init(exercise: "catcow", seconds: 40), .init(exercise: "breath", seconds: 100)]),
-    ]
+    // MARK: Kurz-Trainings, Daten in ExerciseData.swift
+    static let minis: [MiniWorkout] = ExerciseData.minis.split(separator: "\n").map { l in
+        let f = l.components(separatedBy: "|")
+        let steps = f[9].split(separator: ",").map { x -> MiniStep in let p = x.split(separator: " "); return MiniStep(exercise: String(p[0]), seconds: Int(p[1]) ?? 30) }
+        return MiniWorkout(id: f[0], name: f[1], minutes: Int(f[2]) ?? 0, place: f[3], goal: f[4], steps: steps, cat: f[5], cover: f[6], level: f[7], about: f[8])
+    }
 
     // MARK: Fitnessgeräte
     private static let baseEquipment: [Equipment] = [

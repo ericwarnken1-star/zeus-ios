@@ -647,18 +647,21 @@ struct RunView: View {
 }
 
 
-/// Ansagen für Mini-Workouts: auch bei stummem iPhone, Musik wird nur kurz leiser statt anzuhalten
+/// Ansagen für Kurz-Trainings: auch bei stummem iPhone, Musik wird nur kurz leiser statt anzuhalten
 final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
     static let shared = Speaker()
     private let voice = AVSpeechSynthesizer()
     override init() { super.init(); voice.delegate = self }
-    func say(_ t: String) {
+    /// `now`: bricht ab, was gerade gesagt wird. Im Kurz-Training wäre eine späte Ansage falsch.
+    func say(_ t: String, now: Bool = false) {
         guard !t.isEmpty, !Screenshots.active else { return }
+        if now { quiet() }
         let a = AVAudioSession.sharedInstance()
         try? a.setCategory(.playback, mode: .voicePrompt, options: [.duckOthers, .mixWithOthers])
         try? a.setActive(true)
         let u = AVSpeechUtterance(string: t); u.voice = AVSpeechSynthesisVoice(language: "de-DE"); voice.speak(u)
     }
+    func quiet() { if voice.isSpeaking { voice.stopSpeaking(at: .immediate) } }
     func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) {
         if !s.isSpeaking { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
     }
