@@ -46,6 +46,7 @@ struct TrainingTab: View {
                         ToolTile(symbol: "wind", color: Hue.breath, text: "Atmen") { showBreath = true }
                         ToolTile(symbol: "map.fill", color: Hue.distance, text: "Routen", locked: !pro.isPro) { showRoutes = true }
                     }
+                    AskCard(symbol: Dest.rekorde.symbol, color: Hue.level, text: "Rekorde und Duelle") { Router.shared.open(.rekorde) }
                     SectionTitle(text: "Mini-Workouts für den Alltag")
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 12) { ForEach(Catalog.minis) { m in MiniCard(workout: m) { mini = m } } }.padding(.horizontal, 16)

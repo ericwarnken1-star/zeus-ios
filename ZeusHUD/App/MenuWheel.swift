@@ -59,12 +59,12 @@ enum MenuArea: Int, CaseIterable, Identifiable {
     var items: [Dest] {
         switch self {
         case .tag: return [.level, .buddy, .entdecken]
-        case .training: return [.gps, .kiplan, .kraft, .geraete, .routen, .nachtragen]
+        case .training: return [.gps, .kiplan, .kraft, .rekorde, .routen, .geraete, .nachtragen]
         case .essen: return [.essen, .wasser, .einkauf, .essensplan, .rezepte, .ziele]
         case .uhr: return [.waagen, .importieren, .anleitung]
         case .wohl: return [.werte, .blutdruck, .stimmung, .medis, .atmen, .zyklus]
         case .coach: return [.kiplan, .essensplan, .geraete]
-        case .freunde: return [.routen, .konto, .buddy]
+        case .freunde: return [.rekorde, .routen, .konto, .buddy]
         case .app: return [.aussehen, .konto, .importieren, .backup, .umzug, .support, .anleitung] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz]
         }
     }

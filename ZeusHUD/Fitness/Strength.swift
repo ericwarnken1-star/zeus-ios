@@ -120,6 +120,7 @@ struct LiftLogger: View {
                         SectionTitle(text: "Verlauf")
                         HRChart(values: pts).frame(height: 90)
                     }
+                    RecordsOf(exercise: exercise.id)
                     RestSetup()
                     SectionTitle(text: "So geht’s")
                     Panel {

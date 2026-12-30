@@ -7,7 +7,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     case fAuswertung, fTraining, fWohl, fFreunde, fMehr
     // Seiten
     case tagesform, woche, statistik, bericht, level, uhr
-    case gps, training, nachtragen, kiplan, trainVorlieben, kraft, plan, geraete, atmen, routen, entdecken
+    case gps, training, nachtragen, kiplan, trainVorlieben, kraft, rekorde, plan, geraete, atmen, routen, entdecken
     case essen, essenSprache, fotoEssen, wasser, ernaehrung, ziele, waagen, essensplan, essensVorlieben, einkauf, familie, rezepte, angebote, vorrat
     case coach
     case buddy, stimmung, zyklus, medis, blutdruck, werte
@@ -38,6 +38,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .training: return "Training"
         case .nachtragen: return "Nachtragen"
         case .kraft: return "Kraft"
+        case .rekorde: return "Rekorde"
         case .kiplan: return "Trainingsplan"
         case .trainVorlieben: return "Trainings-Vorlieben"
         case .plan: return "Pläne"
@@ -100,6 +101,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .training: return "stopwatch.fill"
         case .nachtragen: return "clock.arrow.circlepath"
         case .kraft: return "dumbbell.fill"
+        case .rekorde: return "trophy.fill"
         case .kiplan: return "sparkles"
         case .trainVorlieben: return "heart.fill"
         case .plan: return "calendar"
@@ -151,6 +153,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .woche: return Color(hex: 0x8a3ffc)
         case .statistik, .bericht: return Color(hex: 0x2e8bff)
         case .level: return Color(hex: 0xffc02e)
+        case .rekorde: return Color(hex: 0xf2a60c)
         case .uhr, .waagen: return Color(hex: 0x5b6b86)
         case .gps, .routen: return Color(hex: 0x22b573)
         case .training, .nachtragen, .kiplan, .trainVorlieben, .kraft, .plan, .geraete, .fTraining: return Color(hex: 0xff5e3a)
@@ -181,6 +184,7 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
         case .gps: return "laufen joggen radfahren karte strecke tempo segeln kajak kanu wandern spazieren gehen walken fahrrad"
         case .training: return "workout puls zonen sportart starten sport herzfrequenz"
         case .nachtragen: return "training vergessen eintragen manuell von hand nachträglich gestern workout hinzufügen"
+        case .rekorde: return "persönlicher rekord pr bestwert bestzeit bestleistung maximum duell herausfordern wettkampf freunde vergleichen"
         case .kraft: return "gewichte sätze logbuch gym krafttraining hanteln muskeln"
         case .kiplan: return "ki trainingsplan plan erstellen workout kraft ausdauer beweglichkeit dehnen yoga pilates hiit tabata zirkel intervalle supersatz gleichgewicht wochenplan muskelaufbau abnehmen bodybuilding dreikampf calisthenics klimmzug liegestütz halbmarathon marathon triathlon trainingsziel spagat handstand haltung beckenboden"
         case .trainVorlieben: return "ziel tage geräte methoden schonen"
@@ -230,9 +234,9 @@ enum Dest: String, CaseIterable, Identifiable, Codable, Hashable {
     var children: [Dest] {
         switch self {
         case .fAuswertung: return [.tagesform, .level]
-        case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .geraete, .routen, .entdecken, .atmen]
+        case .fTraining: return [.gps, .training, .nachtragen, .kiplan, .kraft, .rekorde, .geraete, .routen, .entdecken, .atmen]
         case .fWohl: return [.buddy, .werte, .blutdruck, .stimmung, .zyklus, .medis, .entdecken, .atmen]
-        case .fFreunde: return [.freunde, .routen, .konto]
+        case .fFreunde: return [.freunde, .rekorde, .routen, .konto]
         case .fMehr: return [.einstellungen, .support, .anleitung, .uhr, .ernaehrung, .essensplan, .rezepte, .einkauf, .ziele, .waagen, .importieren, .backup, .umzug, .aussehen, .konto] + (Pro.salesEnabled ? [.pro] : []) + [.datenschutz, .alle]
         default: return []
         }
@@ -406,6 +410,7 @@ struct DestView: View {
         case .uhr: ContentView(style: $style)
         case .nachtragen: AddWorkoutView()
         case .kraft: StrengthView()
+        case .rekorde: RecordsView()
         case .kiplan: TrainPlanView()
         case .trainVorlieben: TrainPrefsView()
         case .plan: PlanPicker()

@@ -132,6 +132,10 @@ final class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
             let food = r.notification.request.content.userInfo["seite"] as? String == "ernaehrung"
             Task { @MainActor in Router.shared.show(food ? .ernaehrung : .buddy) }
         }
+        if r.actionIdentifier == UNNotificationDefaultActionIdentifier, id.hasPrefix("zeus.pr.") || id.hasPrefix("zeus.duel.") {
+            let duel = id.hasPrefix("zeus.duel.")
+            Task { @MainActor in Rec.shared.tab = duel ? 2 : 0; Router.shared.show(.rekorde) }
+        }
         if WeekUi.handles(id), r.actionIdentifier == UNNotificationDefaultActionIdentifier {
             Task { @MainActor in WeekUi.shared.fromNote() }
         }

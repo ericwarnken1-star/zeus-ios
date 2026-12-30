@@ -62,19 +62,38 @@ enum WorkoutTraces {
 
     static func remove(_ w: LoggedWorkout) { queue.async { try? FileManager.default.removeItem(at: Storage.url(file(w.id))) } }
 
+    private static func read(_ w: LoggedWorkout) async -> WorkoutTrace? {
+        await withCheckedContinuation { (c: CheckedContinuation<WorkoutTrace?, Never>) in
+            queue.async { c.resume(returning: Storage.load(file(w.id), as: WorkoutTrace.self)) }
+        }
+    }
+    private static func points(_ x: WorkoutTrace, _ start: Date) -> [TrackPoint] {
+        let t0 = start.timeIntervalSince1970
+        return x.route.compactMap { (p: [Double]) -> TrackPoint? in
+            guard p.count >= 4 else { return nil }
+            return TrackPoint(lat: p[1], lon: p[2], t: Int64(((t0 + p[0]) * 1000).rounded()), alt: p.count > 4 ? p[4] : nil, s: p[3] >= 0 ? p[3] : nil)
+        }
+    }
+
+    /// Alle früheren Rennen, für `route`
+    static func races() async -> [Int64: RacePast] {
+        await withCheckedContinuation { (c: CheckedContinuation<[Int64: RacePast], Never>) in
+            RaceStore.load { l in c.resume(returning: Dictionary(l.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })) }
+        }
+    }
+    /// Nur die Strecke, für die Rekorde
+    static func route(_ w: LoggedWorkout, races: [Int64: RacePast]) async -> [RacePoint] {
+        if let x = await read(w), x.route.count > 1 { return points(x, w.start).map(\.race) }
+        guard let old = races[Int64((w.start.timeIntervalSince1970 * 1000).rounded())], old.sport == w.kind else { return [] }
+        return old.points
+    }
+
     /// Eigene Aufzeichnung, sonst die Strecke aus den früheren Rennen und der Puls aus dem Verlauf der Uhr oder aus Apple Health
     static func load(_ w: LoggedWorkout, watch: [Sample]) async -> WorkoutInsight {
         var out = WorkoutInsight()
-        let saved: WorkoutTrace? = await withCheckedContinuation { (c: CheckedContinuation<WorkoutTrace?, Never>) in
-            queue.async { c.resume(returning: Storage.load(file(w.id), as: WorkoutTrace.self)) }
-        }
-        if let x = saved {
-            let t0 = w.start.timeIntervalSince1970
+        if let x = await read(w) {
             out.hr = x.hr.compactMap { $0.count == 2 ? Sample(t: w.start.addingTimeInterval($0[0]), v: $0[1]) : nil }
-            out.route = x.route.compactMap { (p: [Double]) -> TrackPoint? in
-                guard p.count >= 4 else { return nil }
-                return TrackPoint(lat: p[1], lon: p[2], t: Int64(((t0 + p[0]) * 1000).rounded()), alt: p.count > 4 ? p[4] : nil, s: p[3] >= 0 ? p[3] : nil)
-            }
+            out.route = points(x, w.start)
             out.climb = x.climb; out.zones = x.zones
         }
         if out.route.isEmpty {

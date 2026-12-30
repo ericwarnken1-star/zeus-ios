@@ -11,7 +11,6 @@ struct ProgressTab: View {
     @State private var shareImage: UIImage?
     @State private var showShare = false
     @State private var week: [WeeklySummary.Line] = []
-    @State private var records: [Records.Item] = []
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -42,7 +41,7 @@ struct ProgressTab: View {
                     SectionTitle(text: "Serien & Abzeichen")
                     badgeGrid
                     SectionTitle(text: "Persönliche Rekorde")
-                    recordsCard
+                    NewestRecords()
                     Button("Tageskarte teilen") { share() }.buttonStyle(HUDButtonStyle())
                     Text("Tagesform, Belastung und Schlaf-Score werden auf deinem iPhone aus Puls, Ruhepuls, Schlaf und (falls vorhanden) HRV aus Apple Health berechnet, verglichen mit deinem eigenen Durchschnitt. Das sind Richtwerte, keine Diagnose.")
                         .font(HUDFont.body(13)).foregroundColor(Palette.dim)
@@ -68,7 +67,6 @@ struct ProgressTab: View {
         scores = Recovery.today(w)
         // Einmal je Minute reicht, beide gehen durch den ganzen Verlauf
         week = WeeklySummary.build(history: w.history, live: w.live)
-        records = Records.shared.all(history: w.history, live: w.live)
         if (scores.sleepHours ?? 0) >= 7 { Badges.shared.record(.sleep) }
         notes.scheduleBedtime(scores.bedtime)
     }
@@ -115,24 +113,6 @@ struct ProgressTab: View {
                 }
                 Text("Vergleich mit der Vorwoche. Jeden Sonntag um 19 Uhr kommt deine Woche als Story.").font(HUDFont.body(12)).foregroundColor(Palette.dim)
                 Button { Router.shared.open(.woche) } label: { Label("Woche als Story", systemImage: "play.fill") }.buttonStyle(HUDButtonStyle())
-            }
-        }
-    }
-
-    private var recordsCard: some View {
-        let items = records
-        return Panel {
-            VStack(alignment: .leading, spacing: 6) {
-                if items.isEmpty { Text("Noch keine Rekorde. Die kommen von selbst.").font(HUDFont.body(14)).foregroundColor(Palette.dim) }
-                ForEach(items) { r in
-                    HStack {
-                        Image(systemName: "trophy.fill").font(.system(size: 14)).foregroundColor(Hue.of(Hue.level, pal)).frame(width: 24)
-                        Text(r.title).font(HUDFont.body(15))
-                        Spacer()
-                        Text(r.value).font(HUDFont.mono(12)).foregroundColor(Palette.text)
-                        if let d = r.when { Text(d.formatted(.dateTime.day().month())).font(HUDFont.mono(9)).foregroundColor(Palette.dim) }
-                    }
-                }
             }
         }
     }

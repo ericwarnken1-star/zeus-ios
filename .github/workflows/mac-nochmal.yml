@@ -3,7 +3,7 @@ name: Mac nochmal anfragen
 # Hat ein Mac angefangen, wird für diese Art nichts mehr neu gestartet, auch nicht nach einem echten Fehler.
 on:
   push:
-    branches: [gemeinsam, testversion]
+    branches: [gemeinsam, testversion, rekorde]
 permissions:
   actions: write
 concurrency:

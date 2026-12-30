@@ -321,6 +321,7 @@ final class RunSession: NSObject, ObservableObject, CLLocationManagerDelegate, A
             WeekStories.keep(pts.map { ($0.coordinate.latitude, $0.coordinate.longitude) }, of: s)
             RaceStore.add(start: s, sport: k.id, route: track)
             WorkoutTraces.keep(kind: k.id, start: s, hr: samples, route: trace)
+            Rec.shared.saved(kind: k.id, start: s, route: track)
             self.saved = "\(k.id)-\(Int(s.timeIntervalSince1970))"
             WorkoutRescue.clear(WorkoutRescue.gps)
             Badges.shared.record(.workout)

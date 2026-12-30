@@ -55,6 +55,9 @@ jobs:
       - name: Rennen gegen sich selbst
         if: '!cancelled()'
         run: tests/rennen/pruefen.sh
+      - name: Persönliche Rekorde
+        if: '!cancelled()'
+        run: tests/rekorde/pruefen.sh
       - name: Essen ansagen
         if: '!cancelled()'
         run: tests/essen-sprache/pruefen.sh
