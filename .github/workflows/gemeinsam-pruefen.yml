@@ -130,9 +130,9 @@ jobs:
       matrix:   # GitHub teilt nicht immer jede Mac-Art zu. Von „neu“ und „alt“ arbeitet je der erste, der einen Mac bekommt.
         include:
           # neu: Xcode 26 oder 27 wie bei Codemagic für den App Store, mit dem Glas-Aussehen von iOS 26
-          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-runde9.txt}
-          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-runde9.txt}
-          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-runde9.txt}
+          - {os: macos-26, art: neu, bilder: tests/gemeinsam/bilder-runde10.txt}
+          - {os: macos-26-intel, art: neu, bilder: tests/gemeinsam/bilder-runde10.txt}
+          - {os: xcode-27, art: neu, bilder: tests/gemeinsam/bilder-runde10.txt}
           # alt: Xcode 16.4 mit iOS 18
           - {os: macos-15, art: alt, bilder: tests/gemeinsam/bilder5-alt.txt}
           - {os: macos-15-intel, art: alt, bilder: tests/gemeinsam/bilder5-alt.txt}
@@ -160,7 +160,7 @@ jobs:
         run: |
           swiftc -O ZeusHUD/Fitness/LabParser.swift ZeusHUD/Fitness/GlucoseFile.swift ZeusHUD/Fitness/LabVision.swift tests/laborwerte/main.swift -o pruefen
           ZEILEN=1 ./pruefen tests/laborwerte || echo "Prüfung mit Fehlern"
-      - run: BILDER=${{ matrix.bilder }} KLEIN=${{ matrix.art == 'neu' && 'tests/gemeinsam/bilder-klein.txt' || '' }} scripts/design-bilder.sh   # alle Seiten stehen in bilder.txt
+      - run: BILDER=${{ matrix.bilder }} KLEIN=${{ matrix.art == 'neu' && 'tests/gemeinsam/bilder-klein2.txt' || '' }} scripts/design-bilder.sh   # alle Seiten stehen in bilder.txt
         if: env.SCHON != 'ja'
       - run: tests/start/simulator.sh
         if: env.SCHON != 'ja'

@@ -8,6 +8,34 @@ struct TrainMethod: Identifiable { let id: String; let name: String; let about: 
 struct TrainGoal: Identifiable { let id: String; let name: String; let about: String; var age = 0 }
 struct TrainGoalGroup: Identifiable { let name: String; var goals: [TrainGoal]; var id: String { name } }
 
+/// Auswahl der Ziele: bis zu drei, auch aus verschiedenen Gruppen. `auto` sind die Ziele vom Tipp auf eine Gruppe, `open` die Gruppen, die auch ohne Ziel offen bleiben.
+/// Muss auf Android, iPhone und Web gleich bleiben (tests/trainingsplan/auswahl.json). nil heißt: Es sind schon drei.
+struct GoalPick: Equatable {
+    static let limit = 3
+    var goals: [String]
+    var auto: [String] = []
+    var open: [Int] = []
+
+    static func group(_ id: String) -> Int { TrainPlans.goalGroups.firstIndex { g in g.goals.contains { $0.id == id } } ?? -1 }
+
+    /// Eine Gruppe geht mit ihrem ersten Ziel an und mit allen ihren Zielen aus
+    func theme(_ i: Int) -> GoalPick? {
+        let rest = goals.filter { Self.group($0) != i }
+        if rest.count < goals.count { return GoalPick(goals: rest, auto: auto.filter { Self.group($0) != i }) }
+        let id = TrainPlans.goalGroups[i].goals[0].id
+        return goals.count >= Self.limit ? nil : GoalPick(goals: goals + [id], auto: auto + [id], open: [i])
+    }
+
+    /// Ein Ziel an- oder abwählen. Das erste ausdrücklich gewählte löst das automatische seiner Gruppe ab.
+    func goal(_ id: String) -> GoalPick? {
+        let i = Self.group(id)
+        let shown = open.contains(i) ? open : open + [i]
+        if goals.contains(id) { return GoalPick(goals: goals.filter { $0 != id }, auto: auto.filter { $0 != id }, open: shown) }
+        if let old = auto.first(where: { Self.group($0) == i }) { return GoalPick(goals: goals.map { $0 == old ? id : $0 }, auto: auto.filter { $0 != old }, open: shown) }
+        return goals.count >= Self.limit ? nil : GoalPick(goals: goals + [id], auto: auto, open: shown)
+    }
+}
+
 @MainActor
 final class TrainPlans: ObservableObject {
     static let shared = TrainPlans()
@@ -87,6 +115,23 @@ final class TrainPlans: ObservableObject {
         ]),
     ]
     nonisolated static func goal(_ id: String) -> TrainGoal { goalGroups.flatMap(\.goals).first { $0.id == id } ?? goalGroups[0].goals[0] }
+    /// Gewählte Ziele, höchstens drei. Leer heißt: von allem etwas. Hat eine ältere Fassung nur `goal` geändert, gilt das.
+    nonisolated static func goals(_ p: TrainPrefs, age: Int) -> [String] {
+        let l = p.goals ?? []
+        let all: [String] = l.first == p.goal ? l : p.goal == "fit" ? [] : [p.goal]
+        var out: [String] = []
+        for id in all where !out.contains(id) && goalGroups.contains(where: { g in g.goals.contains { $0.id == id && age >= $0.age } }) { out.append(id) }
+        return Array(out.prefix(GoalPick.limit))
+    }
+    nonisolated static func goalNames(_ p: TrainPrefs, age: Int) -> String {
+        let l = goals(p, age: age)
+        return l.isEmpty ? "Von allem etwas" : l.map { goal($0).name }.joined(separator: " + ")
+    }
+    /// Kurzfassung der Vorlieben für die Einstellungen
+    nonisolated static func summary(_ p: TrainPrefs, age: Int) -> String {
+        let days = p.days.count == 1 ? "1 Tag" : "\(p.days.count) Tage"
+        return "\(goalNames(p, age: age)), \(days), \(p.minutes) min"
+    }
     nonisolated static let areas = [("kraft", "Kraft"), ("ausdauer", "Ausdauer"), ("beweglich", "Beweglichkeit"), ("balance", "Gleichgewicht"), ("erholung", "Erholung")]
     nonisolated static let parts = [("brust", "Brust"), ("ruecken", "Rücken"), ("schultern", "Schultern"), ("arme", "Arme"), ("bauch", "Bauch"), ("beine", "Beine"), ("po", "Po")]
     nonisolated static let splits = [("auto", "KI entscheidet"), ("ganz", "Ganzkörper"), ("oberunter", "Ober- und Unterkörper"), ("ppl", "Drücken, Ziehen, Beine"), ("split", "Einzelne Muskeln")]
@@ -139,6 +184,12 @@ final class TrainPlans: ObservableObject {
     @Published private(set) var busy = ""
     @Published private(set) var error = ""
 
+    func setGoals(_ l: [String]) {
+        var p = prefs
+        p.goal = l.first ?? "fit"; p.goals = l
+        prefs = p
+    }
+
     func setPlan(_ p: TrainPlan) {
         plan = p; Storage.save(p, "train-plan.json")
         Plans.shared.guided = Self.training(p)
@@ -148,8 +199,9 @@ final class TrainPlans: ObservableObject {
 
     private func ask(_ extra: [String: Any], _ w: WatchManager) async throws -> Data {
         guard Cloud.shared.loggedIn else { throw Cloud.CloudError(message: "Für den KI-Trainingsplan bitte zuerst anmelden.") }
-        let p = prefs
-        let wishes: [String: Any] = ["goal": p.goal, "split": p.split, "place": p.place, "level": p.level, "minutes": p.minutes, "weeks": p.weeks, "note": p.note, "age": w.workout.age, "days": p.days,
+        let p = prefs, goals = Self.goals(p, age: w.workout.age)
+        // Ein Server, der nur ein Ziel kennt, nimmt das erste
+        let wishes: [String: Any] = ["goal": goals.first ?? "fit", "goals": goals, "split": p.split, "place": p.place, "level": p.level, "minutes": p.minutes, "weeks": p.weeks, "note": p.note, "age": w.workout.age, "days": p.days,
                                      "areas": p.areas.sorted(), "focus": p.focus.sorted(), "methods": p.methods.sorted(), "gear": p.gear.sorted(), "sports": p.sports.sorted(), "avoid": p.avoid.sorted()]
         return try await Cloud.shared.raw("/functions/v1/coach-training", method: "POST", body: extra.merging(["prefs": wishes]) { a, _ in a })
     }

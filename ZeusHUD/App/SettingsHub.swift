@@ -483,7 +483,11 @@ extension SettingsArea {
             }
         }
         let sperre = row("Training auf dem Sperrbildschirm", "live aktivität dynamic island anzeige") { StoredSwitch("Training auf dem Sperrbildschirm", "Zeit, Puls und Strecke, ohne das iPhone zu entsperren", key: LiveWorkout.key, standard: true) }
-        let plan = link("Vorlieben für den Trainingsplan", "ziel tage geräte schonen ki", .trainVorlieben)
+        let plan = row("Vorlieben für den Trainingsplan", "ziel ziele kombinieren tage geräte schonen ki") {
+            WithBody { s in
+                Following(TrainPlans.shared) { t in SetLink("Vorlieben für den Trainingsplan", TrainPlans.summary(t.prefs, age: s.age)) { Router.shared.open(.trainVorlieben) } }
+            }
+        }
         let zonen = row("Alter und Gewicht für Pulszonen", "körperdaten maximalpuls") {
             WithBody { s in SetLink("Alter und Gewicht für Pulszonen", "\(s.age) Jahre, \(s.weight) kg") { Router.shared.open(.setIch) } }
         }

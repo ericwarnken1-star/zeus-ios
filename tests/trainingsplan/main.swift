@@ -8,6 +8,14 @@ struct Cases: Decodable {
     struct Case: Decodable { let session: Int, week: Int, weeks: Int, adj: Int, light: Bool, steps: String, minutes: Int }
     let sessions: [TrainSession], cases: [Case], weights: [[Double]]
 }
+/// auswahl.json: Auswahl mehrerer Ziele, erzeugt aus der Web-App
+struct Picks: Decodable {
+    struct State: Decodable { let goals: [String], auto: [String], open: [Int] }
+    struct Pick: Decodable { let name: String, start: State, taps: [String], steps: [State?] }
+    struct Read: Decodable { let name: String, goal: String, goals: [String]?, age: Int, want: [String] }
+    struct Name: Decodable { let goals: [String], want: String }
+    let max: Int, picks: [Pick], reads: [Read], names: [Name]
+}
 func signature(_ l: [TrainStep]) -> String {
     l.map { x in
         let parts = [String(x.kind.rawValue.prefix(1)), x.ex.isEmpty ? x.label : x.ex, "\(x.secs)", "\(x.reps)", "\(x.side)", x.method, "\(x.block)", "\(x.round)", "\(x.rounds)", x.kg ? "1" : "0", x.hint, "\(x.zone)"]
@@ -41,10 +49,32 @@ func signature(_ l: [TrainStep]) -> String {
     for m in TrainPlans.methods { check(TrainPlans.areas.contains { $0.0 == m.area }, "Methode \(m.name)") }
     let ids = TrainPlans.goalGroups.flatMap(\.goals).map(\.id)
     check(ids.count == 58 && Set(ids).count == 58 && TrainPlans.goal("bodybuilding").name == "Bodybuilding", "58 Ziele")
+    // Mehrere Ziele antippen, gespeicherte Stände lesen, Kurzfassung
+    let a = try JSONDecoder().decode(Picks.self, from: Data(contentsOf: URL(fileURLWithPath: "tests/trainingsplan/auswahl.json")))
+    func pick(_ s: Picks.State) -> GoalPick { GoalPick(goals: s.goals, auto: s.auto, open: s.open.sorted()) }
+    for c in a.picks {
+        var now = pick(c.start)
+        for (tap, want) in zip(c.taps, c.steps) {
+            var got = TrainPlans.goalGroups.firstIndex { $0.name == tap }.map { now.theme($0) } ?? now.goal(tap)
+            got?.open.sort()
+            if got != want.map(pick) { check(false, "\(c.name), \(tap): \(String(describing: got)) statt \(String(describing: want))") }
+            now = got ?? now
+        }
+    }
+    check(a.max == GoalPick.limit && a.picks.count >= 12, "\(a.picks.count) Abläufe beim Antippen, gleich wie Android und Web")
+    for r in a.reads {
+        var p = TrainPrefs(); p.goal = r.goal; p.goals = r.goals
+        if TrainPlans.goals(p, age: r.age) != r.want { check(false, "\(r.name): \(TrainPlans.goals(p, age: r.age)) statt \(r.want)") }
+    }
+    check(a.reads.count >= 12, "\(a.reads.count) gespeicherte Stände")
+    for n in a.names { t.setGoals(n.goals); check(TrainPlans.goalNames(t.prefs, age: 30) == n.want, n.want) }
+    let before = try JSONDecoder().decode(TrainPrefs.self, from: Data(#"{"goal":"bodybuilding","areas":[],"focus":[],"split":"auto","methods":[],"place":"studio","gear":[],"sports":[],"level":2,"days":[0,4],"minutes":45,"weeks":8,"avoid":[],"note":""}"#.utf8))
+    check(TrainPlans.goals(before, age: 30) == ["bodybuilding"] && before.minutes == 45 && TrainPlans.summary(before, age: 30) == "Bodybuilding, 2 Tage, 45 min", "Vorlieben aus einer älteren Fassung bleiben erhalten")
+
     let exercises = f.sessions.flatMap(\.blocks).flatMap(\.items).map(\.ex)
     check(exercises.allSatisfy { Catalog.exercise($0).id == $0 }, "Alle Übungen im Katalog")
 
-    t.prefs.goal = "muskeln"; t.prefs.avoid = ["knie"]; t.prefs.weeks = 8
+    t.setGoals(["muskeln", "staerker", "ausdauer"]); t.prefs.avoid = ["knie"]; t.prefs.weeks = 8
     struct Answer: Encodable { let note: String; let sessions: [TrainSession] }
     Cloud.shared.answer = String(decoding: try JSONEncoder().encode(Answer(note: "Los", sessions: [s(1), s(3)])), as: UTF8.self)
     func wait() async throws { while !t.busy.isEmpty { try await Task.sleep(nanoseconds: 5_000_000) } }
@@ -52,7 +82,8 @@ func signature(_ l: [TrainStep]) -> String {
     t.create(w, from: Date()) { done = true }; try await wait()
     let sent = Cloud.shared.body["prefs"] as? [String: Any]
     check(done && t.error.isEmpty && t.plan?.sessions.count == 2 && t.plan?.weeks == 8, "Plan von der KI übernommen")
-    check(sent?["goal"] as? String == "muskeln" && sent?["avoid"] as? [String] == ["knie"] && sent?["age"] as? Int == 30 && Cloud.shared.body["mode"] as? String == "plan" && Cloud.shared.path == "/functions/v1/coach-training", "Wünsche mitgeschickt")
+    check(sent?["goal"] as? String == "muskeln" && sent?["goals"] as? [String] == ["muskeln", "staerker", "ausdauer"], "Alle Ziele mitgeschickt, das erste auch für ältere Server")
+    check(sent?["avoid"] as? [String] == ["knie"] && sent?["age"] as? Int == 30 && Cloud.shared.body["mode"] as? String == "plan" && Cloud.shared.path == "/functions/v1/coach-training", "Wünsche mitgeschickt")
     let plans = Plans.shared
     check(plans.activeID == "kt" && plans.active?.sessions.count == 16 && plans.next?.date.map { $0 >= Calendar.current.startOfDay(for: Date()) } == true, "Als laufender Plan gestartet")
     let first = plans.next!

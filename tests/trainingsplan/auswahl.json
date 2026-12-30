@@ -1,0 +1,809 @@
+{
+ "max": 3,
+ "picks": [
+  {
+   "name": "Drei Gruppen antippen",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "Kraft",
+    "Ausdauer"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker"
+     ],
+     "auto": [
+      "fit",
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "auto": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "open": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eine vierte Gruppe geht nicht mehr",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "Kraft",
+    "Ausdauer",
+    "Sport",
+    "Eigenes"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker"
+     ],
+     "auto": [
+      "fit",
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "auto": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "open": [
+      2
+     ]
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Das ausdrücklich gewählte Ziel löst das automatische ab",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "muskeln",
+    "Kraft",
+    "klimmzug",
+    "Ausdauer",
+    "lauf5"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "staerker"
+     ],
+     "auto": [
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "klimmzug"
+     ],
+     "auto": [],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "klimmzug",
+      "ausdauer"
+     ],
+     "auto": [
+      "ausdauer"
+     ],
+     "open": [
+      2
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "klimmzug",
+      "lauf5"
+     ],
+     "auto": [],
+     "open": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Auch bei drei Zielen lässt sich das automatische noch tauschen",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "Kraft",
+    "Ausdauer",
+    "halbmarathon",
+    "marathon"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker"
+     ],
+     "auto": [
+      "fit",
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "auto": [
+      "fit",
+      "staerker",
+      "ausdauer"
+     ],
+     "open": [
+      2
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker",
+      "halbmarathon"
+     ],
+     "auto": [
+      "fit",
+      "staerker"
+     ],
+     "open": [
+      2
+     ]
+    },
+    null
+   ]
+  },
+  {
+   "name": "Mehrere Ziele aus einer Gruppe",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "muskeln",
+    "bauch",
+    "po",
+    "fit"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "bauch"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "bauch",
+      "po"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    null
+   ]
+  },
+  {
+   "name": "Ziele wieder abwählen, die Gruppe bleibt offen",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Kraft",
+    "staerker",
+    "handstand",
+    "handstand"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "staerker"
+     ],
+     "auto": [
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [],
+     "auto": [],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "handstand"
+     ],
+     "auto": [],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [],
+     "auto": [],
+     "open": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eine leere Gruppe schließt sich beim nächsten Tipp auf eine Gruppe",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Kraft",
+    "staerker",
+    "Gesundheit"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "staerker"
+     ],
+     "auto": [
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [],
+     "auto": [],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "beweglich"
+     ],
+     "auto": [
+      "beweglich"
+     ],
+     "open": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eine Gruppe mit zwei Zielen geht ganz aus",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "muskeln",
+    "bauch",
+    "Ausdauer",
+    "Körper"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "bauch"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "muskeln",
+      "bauch",
+      "ausdauer"
+     ],
+     "auto": [
+      "ausdauer"
+     ],
+     "open": [
+      2
+     ]
+    },
+    {
+     "goals": [
+      "ausdauer"
+     ],
+     "auto": [
+      "ausdauer"
+     ],
+     "open": []
+    }
+   ]
+  },
+  {
+   "name": "Eigenes Ziel dazu und wieder weg",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Eigenes",
+    "Kraft",
+    "Eigenes"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "eigen"
+     ],
+     "auto": [
+      "eigen"
+     ],
+     "open": [
+      6
+     ]
+    },
+    {
+     "goals": [
+      "eigen",
+      "staerker"
+     ],
+     "auto": [
+      "eigen",
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "staerker"
+     ],
+     "auto": [
+      "staerker"
+     ],
+     "open": []
+    }
+   ]
+  },
+  {
+   "name": "Gespeicherte Ziele gelten nicht als automatisch",
+   "start": {
+    "goals": [
+     "fit"
+    ],
+    "auto": [],
+    "open": [
+     0
+    ]
+   },
+   "taps": [
+    "muskeln",
+    "bauch",
+    "Körper"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit",
+      "muskeln"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "muskeln",
+      "bauch"
+     ],
+     "auto": [],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [],
+     "auto": [],
+     "open": []
+    }
+   ]
+  },
+  {
+   "name": "Erstes Ziel weg, das zweite rückt vor",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Körper",
+    "Kraft",
+    "Körper"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "fit"
+     ],
+     "auto": [
+      "fit"
+     ],
+     "open": [
+      0
+     ]
+    },
+    {
+     "goals": [
+      "fit",
+      "staerker"
+     ],
+     "auto": [
+      "fit",
+      "staerker"
+     ],
+     "open": [
+      1
+     ]
+    },
+    {
+     "goals": [
+      "staerker"
+     ],
+     "auto": [
+      "staerker"
+     ],
+     "open": []
+    }
+   ]
+  },
+  {
+   "name": "Alles aus",
+   "start": {
+    "goals": [],
+    "auto": [],
+    "open": []
+   },
+   "taps": [
+    "Ausgleich",
+    "Ausgleich"
+   ],
+   "steps": [
+    {
+     "goals": [
+      "stress"
+     ],
+     "auto": [
+      "stress"
+     ],
+     "open": [
+      5
+     ]
+    },
+    {
+     "goals": [],
+     "auto": [],
+     "open": []
+    }
+   ]
+  }
+ ],
+ "reads": [
+  {
+   "name": "Nichts gewählt",
+   "goal": "fit",
+   "age": 30,
+   "want": []
+  },
+  {
+   "name": "Ältere Fassung mit einem Ziel",
+   "goal": "muskeln",
+   "age": 30,
+   "want": [
+    "muskeln"
+   ]
+  },
+  {
+   "name": "Mehrere Ziele",
+   "goal": "muskeln",
+   "goals": [
+    "muskeln",
+    "ausdauer"
+   ],
+   "age": 30,
+   "want": [
+    "muskeln",
+    "ausdauer"
+   ]
+  },
+  {
+   "name": "Fit ausdrücklich gewählt",
+   "goal": "fit",
+   "goals": [
+    "fit"
+   ],
+   "age": 30,
+   "want": [
+    "fit"
+   ]
+  },
+  {
+   "name": "Eine ältere Fassung hat nur goal geändert",
+   "goal": "lauf5",
+   "goals": [
+    "muskeln",
+    "ausdauer"
+   ],
+   "age": 30,
+   "want": [
+    "lauf5"
+   ]
+  },
+  {
+   "name": "Ältere Fassung hat auf fit zurückgestellt",
+   "goal": "fit",
+   "goals": [
+    "muskeln"
+   ],
+   "age": 30,
+   "want": []
+  },
+  {
+   "name": "Unbekanntes fällt weg",
+   "goal": "muskeln",
+   "goals": [
+    "muskeln",
+    "gibtsnicht",
+    "po"
+   ],
+   "age": 30,
+   "want": [
+    "muskeln",
+    "po"
+   ]
+  },
+  {
+   "name": "Unbekanntes einzelnes Ziel",
+   "goal": "gibtsnicht",
+   "age": 30,
+   "want": []
+  },
+  {
+   "name": "Doppelte und zu viele",
+   "goal": "muskeln",
+   "goals": [
+    "muskeln",
+    "muskeln",
+    "po",
+    "bauch",
+    "fit"
+   ],
+   "age": 30,
+   "want": [
+    "muskeln",
+    "po",
+    "bauch"
+   ]
+  },
+  {
+   "name": "Unter 18 ohne Abnehmen",
+   "goal": "abnehmen",
+   "goals": [
+    "abnehmen",
+    "muskeln"
+   ],
+   "age": 16,
+   "want": [
+    "muskeln"
+   ]
+  },
+  {
+   "name": "Unter 16 ohne Bodybuilding",
+   "goal": "bodybuilding",
+   "age": 15,
+   "want": []
+  },
+  {
+   "name": "Ab 16 mit Bodybuilding",
+   "goal": "bodybuilding",
+   "age": 16,
+   "want": [
+    "bodybuilding"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "goals": [],
+   "want": "Von allem etwas"
+  },
+  {
+   "goals": [
+    "muskeln"
+   ],
+   "want": "Muskeln aufbauen"
+  },
+  {
+   "goals": [
+    "fit",
+    "staerker",
+    "ausdauer"
+   ],
+   "want": "Fit bleiben + Stärker werden + Mehr Ausdauer"
+  }
+ ]
+}
