@@ -106,7 +106,7 @@ struct ExercisesView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     LibraryHead(title: "Übungen")
-                    MealNote(text: "\(ExLib.all.count) Übungen, jede mit Fotos, Film und Anleitung.", size: 16)
+                    MealNote(text: "\(ExLib.all.count) Übungen, jede mit Bildern, Film und Anleitung.", size: 16)
                     ExerciseFinder(filter: $filter) { x in LibraryRow(entry: x) { picked = x.exercise } }
                 }
                 .padding(16).frame(maxWidth: 480).frame(maxWidth: .infinity)
